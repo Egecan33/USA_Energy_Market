@@ -1,0 +1,86 @@
+"""Shared data models. These are the contracts between pipeline stages."""
+
+from __future__ import annotations
+
+from datetime import date, datetime
+from typing import Literal
+
+from pydantic import BaseModel, Field
+
+ShowTier = Literal["core", "extended", "watch"]
+ShowAccess = Literal["open", "partial", "paywalled", "spotify-exclusive"]
+TranscriptSource = Literal[
+    "publisher-rss", "publisher-web", "youtube-captions", "asr-parakeet", "asr-whisper"
+]
+
+
+class Show(BaseModel):
+    """One podcast, as curated in registry/podcasts.yaml."""
+
+    id: str
+    name: str
+    hosts: list[str] = Field(default_factory=list)
+    publisher: str | None = None
+    rss: str | None = None
+    apple_id: int | None = None
+    spotify_url: str | None = None
+    youtube: str | None = None
+    website: str | None = None
+    tier: ShowTier = "extended"
+    access: ShowAccess = "open"
+    pillars: list[str] = Field(default_factory=list)
+    focus: str = ""
+    perspective: str = ""
+    web_transcripts: bool = False
+    relevance_filter: bool = False
+
+
+class TranscriptRef(BaseModel):
+    """A <podcast:transcript> entry from a feed."""
+
+    url: str
+    mime: str | None = None
+    language: str | None = None
+    rel: str | None = None
+
+
+class Episode(BaseModel):
+    """One episode as catalogued from a feed."""
+
+    id: str
+    show_id: str
+    guid: str
+    title: str
+    date: date
+    duration_sec: int | None = None
+    description: str = ""
+    link: str | None = None
+    audio_url: str | None = None
+    season: int | None = None
+    number: int | None = None
+    transcript_refs: list[TranscriptRef] = Field(default_factory=list)
+
+
+class Segment(BaseModel):
+    """A contiguous run of speech. Timing is optional for untimed publisher text."""
+
+    start: float | None = None
+    end: float | None = None
+    speaker: str | None = None
+    text: str
+
+
+class Transcript(BaseModel):
+    """The raw-layer record of one episode's transcript."""
+
+    episode_id: str
+    source: TranscriptSource
+    engine: str | None = None
+    language: str = "en"
+    source_url: str | None = None
+    fetched_at: datetime
+    segments: list[Segment]
+
+    @property
+    def word_count(self) -> int:
+        return sum(len(segment.text.split()) for segment in self.segments)

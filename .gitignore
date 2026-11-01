@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Regenerable local cache: audio, PDFs, fetched HTML, search index
+data/cache/
+
+# OS
+.DS_Store
+
+# Obsidian per-device UI state
+vault/.obsidian/workspace.json
+vault/.obsidian/workspace-mobile.json
+vault/.trash/

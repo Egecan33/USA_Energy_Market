@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Generated data: collapse in diffs, exclude from language stats
+data/catalog/** linguist-generated=true
+data/transcripts/** linguist-generated=true
+data/text/** linguist-generated=true
+data/mined/** linguist-generated=true
+vault/** linguist-documentation=true
