@@ -43,8 +43,8 @@ Academic policy center at Penn; interviews lean toward climate policy and market
 ## Stats
 
 - Catalogued episodes: 237
-- Episode notes: 17
-- Transcripts: 1
+- Episode notes: 30
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes
@@ -66,3 +66,16 @@ Academic policy center at Penn; interviews lean toward climate policy and market
 - [[Energy Policy Now 2025-06-17 Will Big Beautiful Bill” Derail Clean Energy Growth]]
 - [[Energy Policy Now 2025-05-20 Consumers on the Sidelines The Fight Over the Grid’s Future]]
 - [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission]]
+- [[Energy Policy Now 2025-02-11 The Future of Electricity Demand in the AI Era]]
+- [[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid]]
+- [[Energy Policy Now 2024-01-09 FERC Transmission Reform A New Year's Resolution]]
+- [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability]]
+- [[Energy Policy Now 2023-04-25 Energy Transition Puts Grid Reliability to the Test]]
+- [[Energy Policy Now 2023-01-31 Will New Technology and Climate Change Save Nuclear Power]]
+- [[Energy Policy Now 2022-02-08 How Big Is LNG Opportunity for U.S. Natural Gas Industry]]
+- [[Energy Policy Now 2021-11-02 Massive Shift Toward Solar Power Begins In Largest U.S. Electricity Market]]
+- [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid]]
+- [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community]]
+- [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience]]
+- [[Energy Policy Now 2017-12-12 Grid Operator PJM Talks Details of Energy Price Formation]]
+- [[Energy Policy Now 2017-03-14 Clearing the Air - Carbon Tax or Cap and Trade]]

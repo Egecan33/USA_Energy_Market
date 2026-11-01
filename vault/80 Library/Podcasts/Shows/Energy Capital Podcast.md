@@ -50,8 +50,8 @@ Hosts are a UT Austin researcher and a Texas advanced energy trade group leader,
 ## Stats
 
 - Catalogued episodes: 119
-- Episode notes: 69
-- Transcripts: 69
+- Episode notes: 83
+- Transcripts: 77
 - Mined episodes: 13
 
 ## Episodes
@@ -125,3 +125,17 @@ Hosts are a UT Austin researcher and a Texas advanced energy trade group leader,
 - [[Energy Capital Podcast 2025-03-20 New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell]]
 - [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele]]
 - [[Energy Capital Podcast 2025-03-06 Using AI to Strengthen the Grid with Mary Cleary]]
+- [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson]]
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi]]
+- [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas]]
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former]]
+- [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former]]
+- [[Energy Capital Podcast 2024-05-23 Measuring and Valuing Energy Efficiency and DERs with Carmen Best]]
+- [[Energy Capital Podcast 2024-05-01 Oil and Gas in the Energy Transition with Jane Stricker]]
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's]]
+- [[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino]]
+- [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions]]
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand]]
+- [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza]]
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner]]
+- [[Energy Capital Podcast 2024-01-16 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner]]

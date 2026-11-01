@@ -1,0 +1,412 @@
+{
+  "doc_id": "joskow2007reliability",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Reliability under competition depends on pricing and rationing institutions; caps, capacity obligations, ISO procurement and reserve rules jointly shape investment incentives.",
+  "summary": "Joskow and Tirole derive a benchmark for electricity reliability under competition, then examine why non-market rules can change its outcome. The supplied full text is the May 2004 NBER working paper, not a verified copy of the final 2007 journal article. Their benchmark contains both real-time-price-responsive consumers and customers on fixed marginal retail prices. Competing retailers and generators can implement the second-best allocation only if prices equal social opportunity costs, available generation remains usable during rationing, retailers face actual real-time consumption costs, interruption choices are sufficiently flexible, and consumer load profiles share a common shape.\n\nThe two-state model explains how scarcity rents recover peaker investment and why some rationing of fixed-price customers can be optimal. Binding price caps can remove these rents. Capacity obligations can compensate, but only with suitable generator eligibility, coverage of all demand and capacity-price pass-through. With many distorted state prices, a cap and one capacity payment generally cannot reproduce the optimum. Capacity-only contracts may relocate market power into the forward market; contracts fixing energy prices change withholding incentives. Unexpected caps after investment also create regulatory hold-up.\n\nThe authors next separate inefficient dispatch of ISO-procured units from uplift cost recovery. Either can change long-run investment, and charging procurement costs across all hours versus only peak hours changes which capacity is crowded out. Finally, a cascading collapse destroys the usefulness of otherwise available generation and makes reserves a public good. Their uncertain-availability model calls for full service with ample reserves, then reserve reduction, then controlled load shedding. Mandatory reserve purchases address free riding, but small reserve-rule errors can create large price swings. This theoretical implementation problem remains unresolved; the paper supplies neither a calibrated modern reserve curve nor evidence that a current regional market satisfies its assumptions.",
+  "why_it_matters": "Separates missing investment revenue, market power, retail metering constraints and network-collapse externalities before judging capacity or reserve mechanisms. This conditional theory informs mechanism explanations; contemporary tariffs and empirical evidence must establish current regional outcomes.",
+  "signal": 5,
+  "pillars": [
+    "wholesale-design",
+    "capacity-adequacy",
+    "reliability-resilience",
+    "retail-affordability",
+    "regulation-institutions"
+  ],
+  "question": "When can competitive generation and retail supply deliver efficient reliability, and how do price caps, capacity obligations, ISO procurement, uplift and network-collapse risk alter that allocation?",
+  "method": "Read all 52 extracted pages, including references. Analytical welfare optimization and competitive-equilibrium decentralization; two- and three-state examples and comparative statics; a Cournot peaking-sector model; and an uncertain-availability collapse model. No econometric identification or calibrated simulation. The text is NBER Working Paper 10472, May 2004, while the registry uses the final-publication year 2007; all quotes/pages here refer to the supplied working-paper version.",
+  "findings": [
+    {
+      "text": "Proposition 1 (pp.15–16) is a conditional second-best benchmark. Competitive generators and LSEs offering two-part tariffs implement the planner's allocation despite price-insensitive consumers only if wholesale real-time prices equal social opportunity costs; rationing uses available generation; LSEs settle their actual aggregate real-time consumption; responsive customers are never rationed while other customers' LSEs may choose arbitrary state-contingent interruption; and load profiles are identical up to scale. Dispatch is $u_i(c)=1$ for $c<p_i$ and zero for $c>p_i$. Free entry requires $I(c)=E[\\max(p_i-c,0)]$ for positively installed technologies (eqs.1,4; pp.13–14). Here $p_i,c$ are currency per electricity unit, $u_i$ a dimensionless utilization fraction, $I(c)$ investment cost per one-unit-output plant, and $E$ the state-frequency average. Output and the horizon are normalized; this is not directly a dollar-per-MW-year tariff.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "The following proposition shows that, despite rationing and price-insensitive consumptions, retail competition is consistent with Ramsey optimality provided that\nﬁve assumptions are satisﬁed:",
+      "concepts": [
+        "Load-Serving Entity",
+        "Retail Choice",
+        "Resource Adequacy",
+        "Scarcity Pricing",
+        "State-Contingent Rationing"
+      ]
+    },
+    {
+      "text": "The paper defines $\\mathrm{VOLL}_i=(\\partial S_i/\\partial\\alpha_i)/(\\partial D_i/\\partial\\alpha_i)$ (p.11): additional gross surplus per additional electricity unit delivered when the served fraction $\\alpha_i$ rises. $S_i$ is money-valued gross surplus, $D_i$ consumption and $\\alpha_i\\in[0,1]$ dimensionless. If $D_i(p,\\alpha_i)=\\alpha_i D_i(p)$, the denominator is unrationed demand. With fully anticipated rolling outages, $S_i(p,\\alpha_i)=\\alpha_i S_i(D_i(p))$ and VOLL is average gross surplus per unit consumed. Unexpected interruptions can cost more because consumers lose opportunities to change activities in advance (pp.10–12). The planner's interior rationing condition is $p_i=\\mathrm{VOLL}_i$ (pp.14–15). VOLL here is not one universal constant independent of anticipation or outage circumstances.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "The value of lost load (VOLL) is equal to the marginal surplus associated with\na unit increase in supply to these consumers,",
+      "concepts": [
+        "Value of Lost Load",
+        "Value of Service Reliability",
+        "State-Contingent Rationing"
+      ]
+    },
+    {
+      "text": "In section 2.4 (pp.17–18), $f_1+f_2=1$ are off-peak/peak frequencies, $I_1,I_2$ investment costs per unit of baseload/peaker capacity and $c_1,c_2$ operating costs per electricity unit. Free entry requires $f_1(p_1-c_1)+f_2(p_2-c_1)=I_1$ and $f_2(p_2-c_2)=I_2$, hence $p_2=c_2+I_2/f_2$: scarcity rents recover investment. Proposition 2 shows that the second-best optimum can ration fixed-price customers. With anticipated outages, rationing is desirable if $S_2(D_2(p))<p_2D_2(p)$. As peaks become very infrequent, the wholesale peak price can become arbitrarily high while the fixed retail price remains bounded. Rationing partly recreates the response prevented by the tariff/meter. This is a symbolic limiting example, not a numerical reliability target or a recommendation to ration responsive demand.",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "Proposition 2 Rationing (α2 < 1) of price-insensitive consumers may be optimal.",
+      "concepts": [
+        "Scarcity Pricing",
+        "Missing Money",
+        "Dynamic Pricing",
+        "State-Contingent Rationing"
+      ]
+    },
+    {
+      "text": "With competitive baseload but an n-firm Cournot peaking sector, firms first choose available capacity, then supply energy (pp.20–21). More firms, more elastic responsive demand or conversion of fixed-price customers to responsiveness reduces markups. A cap $p^{max}=p_2^*=c_2+I_2/f_2$ restores the two-state benchmark; a lower cap creates a shortage of peakers absent compensation. The required capacity payment satisfies $I_2-p_K=f_2(p^{max}-c_2)$, equivalently $p_K=f_2(p_2^*-p^{max})$. $p_K$ is currency per capacity unit over the normalized horizon. Capacity costs must also enter customer incentives: charging responsive users only capped energy prices causes excess peak consumption (p.22). The result assumes contracted generators must supply when called, excluding ex-post withholding. The horizon is below three years; $I_2$ can represent maintaining existing peakers rather than building new ones.",
+      "kind": "mechanism",
+      "page": 21,
+      "quote": "A price cap pmax = p∗2 = c2 +(I2 /f2 ) restores the Ramsey optimum.",
+      "concepts": [
+        "Market Power Mitigation",
+        "Missing Money",
+        "Capacity Mechanism",
+        "Price Responsive Demand",
+        "Scarcity Pricing"
+      ]
+    },
+    {
+      "text": "Proposition 3 (pp.24–26) limits what one price cap and one capacity payment can accomplish. With competitive baseload, at most three aggregate states and hence at most two market-power states, the Ramsey allocation is attainable if off-peak plants also receive capacity payments, all customer demand including responsive demand counts toward obligations, and capacity prices reach all customers. In the three-state case, set the cap at the competitive price in the lower-demand market-power state and use $p_K=f_3(p_3^*-p^{max})$ for the remaining shortfall (p.25). With more than two distinct distorted state prices, two instruments generally cannot correct entry, dispatch and consumption in every state. This instruments-versus-targets result does not establish the efficiency of a particular modern auction.",
+      "kind": "mechanism",
+      "page": 26,
+      "quote": "Proposition 3 Capacity obligations have the potential to restore investment incentives by compensating generators ex ante for the shortfall in earnings that they will\nincur due to the price cap. Suppose that baseload generation is competitive:",
+      "concepts": [
+        "Capacity Mechanism",
+        "Capacity Market",
+        "Market Power Mitigation",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "Capacity-only contracts can move market power into the forward capacity market instead of eliminating it (pp.22–24). With all consumers responsive and the same n firms in capacity and spot markets, $p_K/f_2+p^{max}=p_2^C$, the uncapped Cournot price: the capacity charge replaces the suppressed energy markup. $p_K/f_2$ converts the normalized capacity payment into its peak-output equivalent. Contracts fixing both capacity and energy prices change spot withholding incentives: a fully contracted seller gains nothing from higher spot prices and must replace withheld supply at those prices. The authors distinguish this incentive effect from whether voluntary forward prices themselves are competitive; they do not assume all capacity contracts automatically mitigate market power.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "If the contract establishes an ex ante price for the right to call on a speciﬁed quantity\nof generating capacity in the future but the price for the energy to be supplied ex\npost is not speciﬁed in the forward contract, then, as shown above, the contracts\nsupporting the capacity obligation are unlikely to be eﬀective in mitigating market\npower unless the market for such contracts is more competitive than the spot market.",
+      "concepts": [
+        "Forward Contract",
+        "Bilateral Capacity Contract",
+        "Market Power Mitigation",
+        "Capacity Mechanism"
+      ]
+    },
+    {
+      "text": "An unannounced cap after peaking investment is sunk can appropriate scarcity rents even with competitive generators (pp.26–27). A cap at the highest peaker's operating cost covers production costs while preventing investment-cost recovery; in the two-state model the compensating payment is $p_K=f_2(p_2^*-p^{max})$. This is regulatory hold-up. When short-run supply and demand are both vertical, an administered VOLL price can provide the investment signal, but commitment is difficult and VOLL is hard to measure. A much lower cap recreates missing money (pp.27–28). Individual LSEs cannot be assumed to fund the entire shortfall voluntarily when other users share the reliability benefit.",
+      "kind": "mechanism",
+      "page": 27,
+      "quote": "The imposition of a price cap in this case is of course a hold-up on peak-load\ninvestments (peakers).",
+      "concepts": [
+        "Regulatory Hold-Up",
+        "Missing Money",
+        "Scarcity Pricing",
+        "Value of Lost Load",
+        "Capacity Mechanism"
+      ]
+    },
+    {
+      "text": "The paper reproduces a 2004 New England market-monitor illustration: marginal resources offer $60/MWh and $65/MWh, clearing initially at $65/MWh. A $100/MWh unit dispatched out of merit is entered as a zero offer; if it displaces all energy from the $65 unit, clearing falls to $60/MWh. The ISO separately compensates the out-of-merit unit. The model extension assumes externally financed procurement $K_2^0\\le K_2^*$ and inefficient off-peak dispatch. Proposition 4 predicts lower off-peak prices and greater off-peak output with capacity fixed; after entry adjusts, prices return to benchmark levels but peakers replace baseload one for one, $K_1^*-K_1^{LT}=K_2^0$, until baseload reaches zero (pp.30–33). The illustration supplies no MW quantities or uplift totals and is not a statement of current settlement rules.",
+      "kind": "mechanism",
+      "page": 29,
+      "quote": "When a $100 per MWh resource is dispatched out-of-merit, it will\n     be treated by the [dispatch] software as a resource with a $0 [per MWh]\n     oﬀer. Assuming the energy produced by the $100 resource displaces all\n     of the energy produced by the $65 resource, the [locational marginal]\n     price will decrease to $60 per MWh.”",
+      "concepts": [
+        "Uplift",
+        "Price Formation",
+        "Missing Money",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "For in-merit procurement financed by a uniform energy uplift $t$, the budget is $t[f_1D_1(p_1+t)+f_2D_2(p_2+t)]=K_2^0I_2$ (pp.34–35). $t,p_i$ are currency per electricity unit, $D_i$ the state output, $f_i$ dimensionless frequencies and $K_2^0I_2$ procured peaking investment cost in the normalized horizon. Producer prices $p_i$ differ from consumer prices $p_i+t$. With small purchases and continuing private peaker entry, producer prices remain at free-entry levels while baseload investment falls. Total peaker capacity is unchanged for equal-slope linear demands, a result explicitly described as not robust. Under Proposition 5's maintained demand conditions, larger purchases eventually remove private peaker entry, raise off-peak producer prices, lower peak producer prices and replace baseload with ISO-procured peakers (pp.35–38).",
+      "kind": "mechanism",
+      "page": 35,
+      "quote": "For small purchases K20 , production prices (p1 , p2 ) don’t move with the size of procurement. This is because the private sector still oﬀers peaking capacity beyond\nK20 and so peak and oﬀ-peak prices must remain consistent with the free-entry conditions.",
+      "concepts": [
+        "Uplift",
+        "Price Formation",
+        "Missing Money",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "With procurement costs recovered only on peak energy, $f_2tD_2(p_2+t)=K_2^0I_2$ and $D_2(p_2+t)=K_1+K_2$ (pp.36–37). Assuming the resulting equation in total capacity has a unique solution decreasing in procurement, small purchases leave both producer prices and baseload capacity unchanged but reduce total peaker capacity: private peakers are crowded out by more than the public addition. Footnote 27 offers peak demand elasticity at most one as a sufficient condition for the required local response. For larger purchases, Proposition 5 states that private peaker entry disappears and the characterization becomes the socialized-uplift case (p.38). The proof's last sentence says the peak price increases, conflicting with its contradiction argument and the proposition; that wording is flagged rather than treated as a separate established result.",
+      "kind": "mechanism",
+      "page": 37,
+      "quote": "K2 decreases as K20 increases : There is more than full crowding out of private\ninvestment in peakers by ISO purchases.",
+      "concepts": [
+        "Uplift",
+        "Resource Adequacy",
+        "Missing Money"
+      ]
+    },
+    {
+      "text": "Controlled rolling blackouts preserve the value of available generation: shedding load lets remaining resources serve high-value demand. A cascading collapse instead trips both generation and load, making otherwise available plants nearly valueless during the collapse (pp.38–39). A plant or transmission failure can impose an externality on other plants that subsequently trip. This difference supplies the model's public-good rationale for network support, distinct from mere scarcity of installed MW. Accounts of the August 2003 Eastern U.S.–Canada and September 2003 Italian blackouts illustrate the distinction historically; they do not estimate contemporary outage probabilities or validate today's reserve margins.",
+      "kind": "mechanism",
+      "page": 39,
+      "quote": "Under a rolling blackout, available generation is extremely valuable (actually, its\nvalue is VOLL). By contrast, available plants are almost valueless when the system\ncollapses.",
+      "concepts": [
+        "Cascading Outage",
+        "Operating Reliability",
+        "Operating Reserve",
+        "Value of Lost Load"
+      ]
+    },
+    {
+      "text": "The collapse model (pp.40–42) has nominal capacity $K$, investment cost $IK$, zero normalized production cost, inelastic requested load $D_i$, dispatched load $d_i\\le D_i$, reserve ratio $r_i\\ge0$, and readiness cost $s$ per unit scheduled capacity. Availability $\\lambda\\in[0,1]$ has CDF $H_i$ and density $h_i$. The operator chooses $(d_i,r_i)$ with $(1+r_i)d_i\\le K$ before availability is revealed; if $\\lambda(1+r_i)<1$, the entire modeled network collapses. With $v$ gross value per kWh served, the planner maximizes $E[\\{[1-H_i(1/(1+r_i))]v-s(1+r_i)\\}d_i]-IK$. Writing $\\nu_i$ for capacity's shadow value and evaluating $h_i$ at $1/(1+r_i)$, interior positive-reserve conditions include $h_iv/(1+r_i)^2-s=\\nu_i$ and $E[\\nu_i]=I$ (eqs.11,13). Capacity, dispatch and scheduling share normalized single-period output units; the source provides no MW-year calibration.",
+      "kind": "mechanism",
+      "page": 42,
+      "quote": "For conciseness, we analyze only the case where it is optimal to accumulate\nreserves in each state.",
+      "concepts": [
+        "Operating Reserve",
+        "Operating Reliability",
+        "Resource Adequacy",
+        "Value of Lost Load"
+      ]
+    },
+    {
+      "text": "With state-independent availability and increasing $\\lambda h(\\lambda)/(1-H(\\lambda))$, optimal dispatch has three regimes (pp.41–46). Off peak, serve all load at a fixed high ratio $r_H$ satisfying $h(1/(1+r_H))v/(1+r_H)^2=s$. At load $K/(1+r_H)$ capacity binds; load still fully dispatches while reserves decline as $r_i=K/D_i-1$. At $K/(1+r_L)$ the ratio reaches $r_L<r_H$, defined by $h(1/(1+r_L))/\\{[1-H(1/(1+r_L))](1+r_L)\\}=1$. Further requested load is curtailed with $d_i=K/(1+r_L)$ and the reserve ratio fixed. Reserve ratios, availability and probabilities are dimensionless; $K,D_i,d_i$ share output units. The source derives these thresholds symbolically without calibrating either ratio.",
+      "kind": "mechanism",
+      "page": 46,
+      "quote": "The socially optimal policy involves, as the forecasted demand grows, three regimes:",
+      "concepts": [
+        "Operating Reserve",
+        "Reserve Shedding",
+        "Resource Adequacy",
+        "Value of Lost Load"
+      ]
+    },
+    {
+      "text": "In the collapse model, each user takes system reliability as exogenous and will not voluntarily pay for enough reserves; market reliability alone is limited to the probability atom at full availability $\\lambda=1$ (p.44). Decentralization therefore requires consumers or LSEs to purchase reserves in proportion to load. The required investment quasi-rents are zero off peak, $h_iv/(1+r_i)^2-s$ during reserve reduction, and $[1-H_i]v/(1+r_L)-s$ during load shedding, averaging to $I$ (pp.44–46). In load-shedding states, consumers pay $v/(1+r_L)$ conditional on being served; its expectation includes survival probability $1-H_i$. This model-specific accounting is not a claim that current energy shortage prices must equal VOLL divided by a modern reserve requirement.",
+      "kind": "mechanism",
+      "page": 44,
+      "quote": "the possibility of system collapses make operating reserves a\npublic good.",
+      "concepts": [
+        "Operating Reserve",
+        "Load-Serving Entity",
+        "Scarcity Pricing",
+        "Value of Lost Load",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "A reserve ratio mandate does not by itself stabilize scarcity prices in the intermediate reserve-shedding regime. With inelastic load, total energy-plus-reserve demand and available supply are vertical and coincide; tiny errors or discretionary ratio changes can swing price between scheduling cost and the load-shedding-region value (pp.45–47). The operator can suppress scarcity rents with almost no change in reliability, weakening investment incentives. An alternative is an administered reserve price that yields the marginal social quasi-rent $h_iv/(1+r_i)^2-s$, evaluated at the collapse threshold. Estimating it still requires substantial discretion. The paper leaves this 'knife edge' pricing and operator-incentive problem open; it supplies no tested numerical reserve-demand curve.",
+      "kind": "mechanism",
+      "page": 45,
+      "quote": "Hence a small\nmistake in the choice of reserve ratio creates wild swings in the market price (from\n(1 + ri ) s to v/ (1 + ri ) conditionally on being served).",
+      "concepts": [
+        "Operating Reserve",
+        "Reserve Shedding",
+        "Scarcity Pricing",
+        "Price Formation",
+        "Missing Money"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The benchmark is an assumption audit",
+      "explanation": "Proposition 1 (pp.15–16) asks whether prices reflect opportunity cost, rationing keeps generation useful, LSEs settle time-specific actual consumption, responsive users can avoid administrative interruption, and interruption contracts match preferences. Failure of a particular assumption suggests a particular intervention; observing rationing alone does not establish a need for capacity payments."
+    },
+    {
+      "name": "Fixed retail tariffs hide state-specific opportunity cost",
+      "explanation": "For unrationed fixed-price customers, eq.5 (p.14) gives $E[(p^*-p_i)D_i'(p^*)]=0$, hence $p^*=E[p_i(-D_i')]/E[-D_i']$ if the denominator is positive. It is a demand-slope-weighted price, not generally load-weighted average wholesale cost. With anticipated rationing, eq.6 is $E[(p-p_i)\\alpha_iD_i'(p)]=0$. Here $p,p_i$ are currency per electricity unit, $D_i'$ demand's price derivative, $\\alpha_i$ the served fraction and $E$ the frequency average. Unexpected interruption costs alter this condition."
+    },
+    {
+      "name": "Cournot peakers price operating and capacity costs",
+      "explanation": "Equation 9 (p.20) is $[p_2-(c_2+I_2/f_2)]/p_2=[\\widetilde D_2(p_2)-\\widetilde D_1(p_1)+D_2(p)-D_1(p)]/[n\\widetilde\\eta_2\\widetilde D_2(p_2)]$. $\\widetilde D_i$ is responsive demand, $D_i$ fixed-price demand, $p$ fixed retail marginal price, $p_1,p_2$ wholesale prices, $n$ symmetric peaker firms and $\\widetilde\\eta_2=-\\widetilde D'_2(p_2)p_2/\\widetilde D_2(p_2)$ peak demand elasticity. Both sides are dimensionless. $I_2/f_2$ converts normalized investment cost into a peak-output charge. Responsiveness reduces residual peak demand under oligopolistic control."
+    },
+    {
+      "name": "Two instruments cannot correct many distorted state prices",
+      "explanation": "A cap and capacity payment can repair a limited number of distorted margins (Proposition 3, pp.24–26). A payment replacing one technology’s expected missing revenue can overcompensate a higher-cost technology with a different operating pattern and still leave consumption incentives wrong. Revenue adequacy, efficient dispatch and state-specific customer incentives are distinct tests."
+    },
+    {
+      "name": "Public procurement changes what the private sector builds",
+      "explanation": "The long-run comparison is public purchases plus the private capacity remaining after entry adjusts. Externally funded out-of-merit procurement can replace baseload with peakers; peak-only uplift can crowd out more private peakers than the public addition. These are conditional equilibrium responses, not arithmetic identities about every backstop procurement (pp.30–38)."
+    },
+    {
+      "name": "Reserve margin is not survival probability",
+      "explanation": "In section 4 (pp.40–46), $K$ is installed capacity, $(1+r_i)d_i$ ready capacity, $r_id_i$ reserves, and $1-H_i(1/(1+r_i))$ the probability of avoiding collapse. A larger ratio lowers the availability threshold needed for survival; it does not make MW certain to be available. Expected gross surplus is $[1-H_i]vd_i$, readiness cost is $s(1+r_i)d_i$, and a probability atom at $\\lambda=1$ represents full availability. The all-or-nothing collapse deliberately abstracts from detailed transmission contingencies."
+    },
+    {
+      "name": "The source illustration has a quantitative boundary",
+      "explanation": "The p.29 illustration has $60/MWh and $65/MWh marginal offers and a $100/MWh out-of-merit unit treated as a zero offer. Under full displacement of the $65 unit, the price-setting offer becomes $60/MWh. No MW blocks, load level or duration are supplied, so total uplift, consumer savings and partial-displacement outcomes cannot be computed from it. No invented MW quantity or numerical reserve calibration is attributed to this source."
+    }
+  ],
+  "limitations": [
+    "Version mismatch: the registry identifies a 2007 paper, but the supplied full text is NBER Working Paper 10472, May 2004 (pp.1–2). No comparison with the final journal article was performed; page-specific findings belong to this version.",
+    "Historical theory is not current institutional evidence. Early-2000s descriptions of price caps, ICAP eligibility, reserve response times, ancillary-service percentages and pending U.S. reliability legislation do not establish 2026 rules.",
+    "The baseline assumes ordered states, no intertemporal demand substitution, constant returns and homogeneous load profiles up to scale. It also assumes gross surplus is concave in the served fraction and that losing an opportunity to consume does not increase consumer net surplus. General heterogeneity and metering/rationing constraints are assigned to the companion retail-competition paper (pp.8–16).",
+    "Capacity results rely on competitive baseload and restricted market-power states. The Cournot model uses a short horizon and enforceable capacity delivery, excluding ex-post withholding and rationing; it is not a model of every modern auction or accreditation method (pp.20–26).",
+    "Procurement effects depend on financing, dispatch, demand slopes, entry and procurement size. Small-purchase peaker invariance with socialized uplift relies on equal-slope linear demand; peak-only uplift assumes a well-behaved unique capacity solution (pp.30–38).",
+    "The p.38 proof ends with the words “Hence p2 increases.” Its contradiction argument and Proposition 5 instead characterize a falling peak price for large purchases. The extraction follows the explicit proposition and retains this internal wording conflict.",
+    "The reserve model has inelastic demand, one technology, zero normalized production cost and an all-or-nothing collapse. Three regimes specialize to state-independent availability and an interior positive-reserve optimum under an increasing scaled-hazard condition; actual discrete contingencies and topology are not modeled (pp.40–46).",
+    "Extracted equations have layout/glyph artifacts. Formulas above transcribe the numbered equations and surrounding prose. The paper supplies no calibrated reserve distribution or numeric reserve thresholds; none were invented.",
+    "The p.29 price illustration comes from a cited 2004 market-monitor review, not a new estimate by these authors. Full displacement is essential; no MW/duration or total-uplift inputs are given.",
+    "All 52 supplied pages were read. This extraction does not establish a current price cap, present regional settlement rule, calibrated reserve-demand curve or empirical effect size."
+  ],
+  "implications": [
+    "Use these results as conditional theoretical mechanisms with working-paper page citations. Establish contemporary regional rules and figures from their dated tariffs/manuals.",
+    "Separate capacity compensation for capped scarcity rents from operating reserves protecting against network collapse; they address different failures in this model.",
+    "A capacity-mechanism explanation should cover resource eligibility, load obligations, customer price pass-through and whether market power shifts to forward contracting.",
+    "For public reliability procurement, trace dispatch treatment, market revenue, uplift allocation and private-entry response before adding purchased MW to a long-run adequacy estimate.",
+    "A scarcity-pricing lesson can explain why administrative reserve rules can move prices sharply with little reliability change; the paper does not provide a modern calibrated curve.",
+    "The source dispatch illustration supports a bounded marginal-price example. Dollar uplift totals, MW quantities and current regional comparisons require separate evidence."
+  ],
+  "concepts": [
+    "Load-Serving Entity",
+    "Retail Choice",
+    "Dynamic Pricing",
+    "Price Responsive Demand",
+    "Resource Adequacy",
+    "Capacity Mechanism",
+    "Capacity Market",
+    "Bilateral Capacity Contract",
+    "Forward Contract",
+    "Market Power Mitigation",
+    "Missing Money",
+    "Scarcity Pricing",
+    "Uplift",
+    "Price Formation",
+    "Value of Lost Load",
+    "Value of Service Reliability",
+    "Operating Reserve",
+    "Operating Reliability",
+    "Cascading Outage",
+    "State-Contingent Rationing",
+    "Reserve Shedding",
+    "Regulatory Hold-Up"
+  ],
+  "new_concepts": [
+    {
+      "name": "State-Contingent Rationing",
+      "definition": "An interruption arrangement in which the fraction of demand served varies with the system state, allowing reliability choices to reflect state-specific scarcity and interruption costs.",
+      "aliases": [
+        "state-contingent interruption",
+        "state-contingent load rationing"
+      ]
+    },
+    {
+      "name": "Reserve Shedding",
+      "definition": "Reducing operating reserves while still dispatching all requested energy as scheduled capacity binds, before curtailing load at a lower reserve threshold.",
+      "aliases": [
+        "reserve reduction regime"
+      ]
+    },
+    {
+      "name": "Regulatory Hold-Up",
+      "definition": "A regulator changes compensation after investment is sunk to appropriate quasi-rents anticipated for capital-cost recovery, weakening incentives for future investment.",
+      "aliases": [
+        "regulatory holdup",
+        "regulatory opportunism"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Paul L. Joskow",
+      "kind": "person"
+    },
+    {
+      "name": "Jean Tirole",
+      "kind": "person"
+    },
+    {
+      "name": "National Bureau of Economic Research",
+      "kind": "organization"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "organization"
+    },
+    {
+      "name": "August 14, 2003 United States–Canada Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "September 28, 2003 Italy Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "title": "Retail Electricity Competition",
+      "author": "Paul Joskow and Jean Tirole",
+      "year": 2004
+    },
+    {
+      "title": "Priority Service: Pricing, Investment, and Market Organization",
+      "author": "Hung-po Chao and Robert Wilson",
+      "year": 1987
+    },
+    {
+      "title": "Resource Adequacy and Market Power Mitigation via Option Contracts",
+      "author": "Hung-po Chao and Robert Wilson",
+      "year": 2003
+    },
+    {
+      "title": "On the Efficiency of Competitive Electricity Markets With Time-Invariant Retail Prices",
+      "author": "Severin Borenstein and Stephen Holland",
+      "year": 2003
+    },
+    {
+      "title": "Cournot Competition, Forward Markets and Efficiency",
+      "author": "Blaise Allaz and Jean-Luc Vila",
+      "year": 1993
+    },
+    {
+      "title": "The Electricity Contract Market in England and Wales",
+      "author": "Richard Green",
+      "year": 1999
+    },
+    {
+      "title": "Competition, Contracts and Entry in the Electricity Spot Market",
+      "author": "David Newbery",
+      "year": 1998
+    },
+    {
+      "title": "Six Month Review of the SMD Markets in New England",
+      "author": "David Patton, P. L. VanSchaick and R. A. Sinclair",
+      "year": 2004
+    },
+    {
+      "title": "Power System Economics",
+      "author": "Steven Stoft",
+      "year": 2002
+    },
+    {
+      "title": "The Demand for Operating Reserves: Key to Price Spikes and Investment",
+      "author": "Steven Stoft",
+      "year": 2003
+    },
+    {
+      "title": "Electricity Economics: Essays and Case Studies",
+      "author": "Ralph Turvey and Dennis Anderson",
+      "year": 1977
+    },
+    {
+      "title": "A Market Approach to Long-Term Security of Supply",
+      "author": "C. Vasquez, M. Rivier and I. Perez-Arriaga",
+      "year": 2001
+    },
+    {
+      "title": "An Empirical Analysis of the Impact of Hedge Contracts on Bidding Behavior in a Competitive Electricity Market",
+      "author": "Frank Wolak",
+      "year": 2000
+    },
+    {
+      "title": "Interim Report: Causes of the August 14 Blackout in the United States and Canada",
+      "author": "U.S.–Canada Power System Outage Task Force",
+      "year": 2003
+    },
+    {
+      "title": "Interim Report of the Investigation Committee of the 28 September 2003 Blackout in Italy",
+      "author": "Union for the Coordination of Electricity Transmission",
+      "year": 2003
+    }
+  ],
+  "open_questions": [
+    "How can a reserve market implement the intermediate reserve-shedding value without prices becoming excessively sensitive to ratio errors or operator discretion (pp.45–48)?",
+    "Which operator rules make scarcity rents credible to investors while preserving necessary emergency actions (pp.45–48)?",
+    "How do general heterogeneity, load profiling and physical limits on individual interruption alter the benchmark? The authors assign those departures to their companion paper (pp.16,48).",
+    "When do voluntary forward contracts produce more competitive total prices rather than shift the stage at which market power is exercised (pp.22–24)?",
+    "Which conclusions or formula statements changed between this May 2004 working paper and the final 2007 publication? The version comparison remains unperformed."
+  ]
+}

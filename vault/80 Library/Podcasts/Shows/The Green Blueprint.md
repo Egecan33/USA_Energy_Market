@@ -40,6 +40,10 @@ Startup-friendly and sponsored; it re-runs at least one Critical Capital episode
 ## Stats
 
 - Catalogued episodes: 178
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The Green Blueprint 2026-08-12 Did someone just figure out how to project finance nuclear]]

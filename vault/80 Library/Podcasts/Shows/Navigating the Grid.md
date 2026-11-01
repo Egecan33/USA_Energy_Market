@@ -37,6 +37,10 @@ Asset services vendor marketing to owners.
 ## Stats
 
 - Catalogued episodes: 42
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Navigating the Grid 2026-05-12 Featured in The Solar Maverick Podcast What Solar Developers Need To]]

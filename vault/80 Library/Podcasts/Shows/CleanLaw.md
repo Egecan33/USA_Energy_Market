@@ -36,6 +36,12 @@ Academic program that tracks [[Electricity Restructuring|deregulation]] closely 
 ## Stats
 
 - Catalogued episodes: 120
-- Episode notes: 0
+- Episode notes: 3
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[CleanLaw 2026-10-01 EP 118 — Powering AI and the Energy Transition Why Permitting Reform Matters]]
+- [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You]]
+- [[CleanLaw 2024-06-11 Ep 94—FERC’s New Approach to Improving Transmission Investment, Order No. 1920]]

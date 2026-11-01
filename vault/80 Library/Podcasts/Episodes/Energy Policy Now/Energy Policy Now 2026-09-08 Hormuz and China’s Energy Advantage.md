@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-09-08'
 duration_min: 34
 episode_url: https://omny.fm/shows/energy-policy-now/hormuz-and-china-s-energy-advantage
+transcript: '[[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-09-08 · [Listen](https://omny.fm/shows/energy-policy-now/hormuz-and-china-s-energy-advantage)
+[[Energy Policy Now]] · 2026-09-08 · [Listen](https://omny.fm/shows/energy-policy-now/hormuz-and-china-s-energy-advantage) · [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)|Transcript]]
 
 The Hormuz crisis tests China’s energy security while highlighting its growing clean-tech advantage.
 

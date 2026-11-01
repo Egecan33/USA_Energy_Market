@@ -44,6 +44,10 @@ Hosted by [[BloombergNEF]]'s founder; pro-[[Electrification|electrification]] an
 ## Stats
 
 - Catalogued episodes: 314
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Cleaning Up Leadership in an Age of Climate Change 2025-05-07 Is Geothermal The Future For Oil & Gas]]

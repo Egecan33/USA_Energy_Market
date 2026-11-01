@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2026-08-20'
 duration_min: 56
 episode_url: https://www.buzzsprout.com/1120160/episodes/19674128-diablo-canyon-is-the-largest-generating-facility-in-california-maureen-zawalick-pg-e-matt-crozat-nei.mp3
+transcript: '[[C.O.B. Tuesday 2026-08-20 Diablo Canyon Is The Largest Generating Facility In California – Maureen (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2026-08-20 · [Listen](https://www.buzzsprout.com/1120160/episodes/19674128-diablo-canyon-is-the-largest-generating-facility-in-california-maureen-zawalick-pg-e-matt-crozat-nei.mp3)
+[[C.O.B. Tuesday]] · 2026-08-20 · [Listen](https://www.buzzsprout.com/1120160/episodes/19674128-diablo-canyon-is-the-largest-generating-facility-in-california-maureen-zawalick-pg-e-matt-crozat-nei.mp3) · [[C.O.B. Tuesday 2026-08-20 Diablo Canyon Is The Largest Generating Facility In California – Maureen (Transcript)|Transcript]]
 
 We are thrilled to share this Special Edition COBT. Continuing our California Series, we had the opportunity to tour the Diablo Canyon Power Plant and sit down with Maureen Zawalick, Senior Vice President and Chief Risk Officer at [[Pacific Gas and Electric|PG&E Corporation]], and Matt Crozat, Executive Director of Strategy and Policy Development at the [[Nuclear Energy Institute]] (NEI). Our visit was particularly timely as the U.S. [[US Department of Energy|Department of Energy]] recently awarded PG&E $271 million to support extended operations at Diablo Canyon, while Governor [[Gavin Newsom]] recently indicated he would leave the decision on extending the plant beyond 2030 to the next administration. Diablo Canyon produces nearly 10% of California’s electricity and is the state’s only operating nuclear power plant.
 

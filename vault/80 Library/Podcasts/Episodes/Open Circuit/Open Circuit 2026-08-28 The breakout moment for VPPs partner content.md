@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-08-28'
 duration_min: 55
 episode_url: https://traffic.megaphone.fm/PSMI1094466969.mp3
+transcript: '[[Open Circuit 2026-08-28 The breakout moment for VPPs partner content (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-08-28 · [Listen](https://traffic.megaphone.fm/PSMI1094466969.mp3)
+[[Open Circuit]] · 2026-08-28 · [Listen](https://traffic.megaphone.fm/PSMI1094466969.mp3) · [[Open Circuit 2026-08-28 The breakout moment for VPPs partner content (Transcript)|Transcript]]
 
 [[Virtual Power Plant|Virtual power plants]] are having a moment. Suddenly, this once-niche solution for the power sector is breaking into mainstream discourse.
 

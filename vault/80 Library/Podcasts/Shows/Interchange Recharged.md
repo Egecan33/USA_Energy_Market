@@ -46,8 +46,8 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 ## Stats
 
 - Catalogued episodes: 357
-- Episode notes: 38
-- Transcripts: 3
+- Episode notes: 51
+- Transcripts: 6
 - Mined episodes: 2
 
 ## Episodes
@@ -90,3 +90,16 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 - [[Interchange Recharged 2025-04-24 Solar and energy storage experts debate the current market what have]]
 - [[Interchange Recharged 2025-04-08 Are current legal frameworks too restrictive for CCUS projects What]]
 - [[Interchange Recharged 2025-03-25 Uncertainty isn’t good for domestic solar manufacturing. How are]]
+- [[Interchange Recharged 2025-02-25 The US needs nuclear energy now, more than ever Are permitting and]]
+- [[Interchange Recharged 2024-07-16 To strengthen American competitiveness in energy, the DOE’s ARPA-E]]
+- [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off]]
+- [[Interchange Recharged 2024-06-14 Demand for solar power and energy storage is only going to increase]]
+- [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar]]
+- [[Interchange Recharged 2023-09-01 From Hours To Days - Reinventing Long-Duration Energy Storage]]
+- [[Interchange Recharged 2023-06-23 The Interchange Live from Wood Mac's Solar & Energy Storage Summit]]
+- [[Interchange Recharged 2023-06-22 The Interchange Live from Woodmac’s Solar & Energy Storage Summit 2023]]
+- [[Interchange Recharged 2023-04-14 Can SMRs Scale Fast Enough To Reach Climate Goals]]
+- [[Interchange Recharged 2021-07-30 Form Energy Unveils Its Iron-Air Battery]]
+- [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work]]
+- [[Interchange Recharged 2019-09-05 How Bad Are Oil & Gas Methane Leaks]]
+- [[Interchange Recharged 2017-08-29 Travis Fisher on DOE's Epic Grid Reliability Report]]

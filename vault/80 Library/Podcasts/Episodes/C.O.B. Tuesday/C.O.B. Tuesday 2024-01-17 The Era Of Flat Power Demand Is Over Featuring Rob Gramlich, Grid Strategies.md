@@ -1,0 +1,22 @@
+---
+type: episode
+title: C.O.B. Tuesday 2024-01-17 The Era Of Flat Power Demand Is Over Featuring Rob Gramlich, Grid Strategies
+show: C.O.B. Tuesday
+date: '2024-01-17'
+duration_min: 60
+episode_url: https://www.buzzsprout.com/1120160/episodes/14320288-the-era-of-flat-power-demand-is-over-featuring-rob-gramlich-grid-strategies.mp3
+status: seed
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+[[C.O.B. Tuesday]] · 2024-01-17 · [Listen](https://www.buzzsprout.com/1120160/episodes/14320288-the-era-of-flat-power-demand-is-over-featuring-rob-gramlich-grid-strategies.mp3)
+
+Today we had the pleasure of hosting [[Rob Gramlich]], Founder and President of [[Grid Strategies]]. Rob previously oversaw transmission and power market policy for the American Wind Energy Association as SVP and Interim CEO, served as Economic Advisor to [[Federal Energy Regulatory Commission|FERC]] Chairman Pat Wood III, and was Senior Economist at [[PJM Interconnection]]. Grid Strategies is a power consulting firm headquartered in Washington, D.C. that helps their clients advance grid integration solutions. Given the recent winter weather much of the US and Canada is experiencing, this was a particularly timely discussion and we were thrilled to hear Rob’s insight on power [[Load Growth|demand growth]], infrastructure buildout, cost, and reliability.
+
+Our discussion with Rob focused on a report Grid Strategies recently published titled “The Era of Flat Power Demand is Over” (linked here). Rob first shares background on the Grid Strategies team and the inspiration behind writing the report. We cover aspects from the report including the need for the power industry as well as legislators and regulators to acknowledge sharply increased demand forecasts and the need for action, factors contributing to increased power demand, including data centers and AI-driven technologies, the influential players in Washington contributing to shaping policies, regions with notable growth, reliability and [[Resource Adequacy|resource adequacy]], and the need for large-scale robust transmission planning. Rob shares his thoughts on regional differences in power markets and some of the unique market designs, concerns about supply and demand challenges and its effect on rising costs, changing dynamics in the power industry and the power “basketball team” lineup, global comparisons, behind-the-fence power generation, and more. Thank you, Rob, for sharing your insights with us all! We learned a lot.
+
+Power has undoubtedly become such an important issue and a topic to which we have dedicated several episodes. The most recent episodes include John Bear from [[Midcontinent Independent System Operator|MISO]] (linked here) and [[Jim Robb]] with [[North American Electric Reliability Corporation|NERC]] (linked here). Last year, we also visited with [[Electric Reliability Council of Texas|ERCOT]] (linked here). You may remember that in the ERCOT show, we called on our friends at Orennia to provide analytics around Texas power. For today’s discussion, the team at Orennia provided additional data on summer and winter [[Effective Load Carrying Capability]] (ELCC) for solar and wind and cumulative coal retirements up to 2040 (linked here).
+
+To kick us off, Mike Bradley highlighted recent key issues across the regulatory, commodity market and energy/electricity space. On the regulatory front, the U.S. [[US Supreme Court|Supreme Court]] will be hearing arguments this week relating to the historical [[Chevron Deference]] decision; a decision to reverse could have huge implications for highly regulated industries, like the energy industry, as power to regulate could shift away from [[Google|Alphabet]]-Letter Agencies (like the [[Environmental Protection Agency|EPA]] and others). On the commodity front, [[West Texas Intermediate|WTI]] oil price continues to be stuck in a bit of a trading range (low-$70s/bbl) given that Red Sea ship rerouting/growing Middle East conflict is getting countered by global crude oil S/D that looks modestly oversupplied in Q1’24 without additional [[OPEC+]] production cuts. He noted that U.S natural gas prices have completely round-tripped this week (down $0.30-$0.35/[[Million British Thermal Units|MMBtu]] to <$3.00/MMBtu) and further noted that in recent days, U.S. natural gas production has plunged (~103bcfpd last week to a low of ~93bcfpd on Monday and now stands at ~97bcfpd) mostly d

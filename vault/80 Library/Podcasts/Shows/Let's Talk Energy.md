@@ -42,6 +42,11 @@ Consultancy promoting its data; global scope.
 ## Stats
 
 - Catalogued episodes: 52
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler]]
+- [[Let's Talk Energy 2025-12-10 The next US shale hotspot Western Haynesville, with Matthew Bernstein]]

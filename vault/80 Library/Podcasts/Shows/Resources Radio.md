@@ -46,6 +46,12 @@ Economics think tank that leans toward market-based policy.
 ## Stats
 
 - Catalogued episodes: 400
-- Episode notes: 0
+- Episode notes: 3
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Resources Radio 2025-10-14 Measuring Emissions from Liquefied Natural Gas, with Arvind Ravikumar]]
+- [[Resources Radio 2025-07-08 Large Loads Who Bears the Costs of Meeting a Growing Demand for Electricity]]
+- [[Resources Radio 2025-02-09 Paying the Price for Inattention Electricity Costs in Retail Choice Markets]]

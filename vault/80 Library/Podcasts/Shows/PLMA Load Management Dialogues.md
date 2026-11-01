@@ -36,6 +36,11 @@ Industry group that promotes [[Load Flexibility|load flexibility]].
 ## Stats
 
 - Catalogued episodes: 30
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[PLMA Load Management Dialogues 2026-10-16 10 15 2026 - PLMA Load Management Dialogue Control vs. Cost]]
+- [[PLMA Load Management Dialogues 2025-09-11 9 11 2025 Load Management Dialogue PLMA Awards Webinar CPUC +]]

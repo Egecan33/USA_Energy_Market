@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-07-30'
 duration_min: 44
 episode_url: https://traffic.megaphone.fm/PSMI5905817899.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-07-30 · [Listen](https://traffic.megaphone.fm/PSMI5905817899.mp3)
+[[Catalyst with Shayle Kann]] · 2026-07-30 · [Listen](https://traffic.megaphone.fm/PSMI5905817899.mp3) · [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)|Transcript]]
 
 Commercial and industrial (C&I) [[Battery Energy Storage System|battery storage]] has long been the missing middle of the energy storage market.  It’s been too complex and expensive to scale like residential systems, but too small to compete with utility-scale projects.
 

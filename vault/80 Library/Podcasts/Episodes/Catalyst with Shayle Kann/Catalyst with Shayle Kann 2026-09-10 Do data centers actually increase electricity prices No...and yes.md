@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-09-10'
 duration_min: 42
 episode_url: https://traffic.megaphone.fm/PSMI5484852563.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-09-10 Do data centers actually increase electricity prices No...and yes (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-09-10 · [Listen](https://traffic.megaphone.fm/PSMI5484852563.mp3)
+[[Catalyst with Shayle Kann]] · 2026-09-10 · [Listen](https://traffic.megaphone.fm/PSMI5484852563.mp3) · [[Catalyst with Shayle Kann 2026-09-10 Do data centers actually increase electricity prices No...and yes (Transcript)|Transcript]]
 
 You don’t have to look far to see the vitriol and backlash ignited by the rapid expansion of hyperscaler data centers. While critics and activists tend to focus their ire on resource consumption and residents’ electricity bills, the reality of [[Data Center|data center]] economics is far more complex.
 

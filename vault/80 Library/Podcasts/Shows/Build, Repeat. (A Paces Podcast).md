@@ -42,6 +42,14 @@ Run by Paces, which sells siting software; some episodes are climate startup pro
 ## Stats
 
 - Catalogued episodes: 160
-- Episode notes: 0
+- Episode notes: 5
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Build, Repeat. (A Paces Podcast) 2026-10-07 Live from Climate Week How Redwood Materials Is Turning Old]]
+- [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on]]
+- [[Build, Repeat. (A Paces Podcast) 2026-04-14 Scaling Distributed Generation Beyond Community Solar with]]
+- [[Build, Repeat. (A Paces Podcast) 2026-03-18 How virtual power plants became a daily grid resource with]]
+- [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the]]

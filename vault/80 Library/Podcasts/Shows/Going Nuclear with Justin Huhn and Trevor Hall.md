@@ -40,6 +40,15 @@ Investor hosts, bullish on uranium.
 ## Stats
 
 - Catalogued episodes: 39
-- Episode notes: 0
+- Episode notes: 6
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-26 The Uranium Market Is Sending Two Very]]
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-15 Russia's Uranium Problem Could Be Bigger Than]]
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2026-09-16 China, Russia & Japan Are Buying]]
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2026-05-22 The Race to Solve Nuclear Waste Storage Rod]]
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2025-09-26 Inside the Uranium Market Surge and Holtec's]]
+- [[Going Nuclear with Justin Huhn and Trevor Hall 2024-05-17 Biden Bans Russian Uranium and a Potential]]

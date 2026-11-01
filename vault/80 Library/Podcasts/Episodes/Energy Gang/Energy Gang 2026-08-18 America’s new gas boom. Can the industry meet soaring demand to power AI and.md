@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-08-18'
 duration_min: 70
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5d9d7bfd-8926-4b37-ae4b-9e89efc56929.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-08-18 America’s new gas boom. Can the industry meet soaring demand to power AI and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-08-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5d9d7bfd-8926-4b37-ae4b-9e89efc56929.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-08-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5d9d7bfd-8926-4b37-ae4b-9e89efc56929.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-08-18 America’s new gas boom. Can the industry meet soaring demand to power AI and (Transcript)|Transcript]]
 
 Gas is back at the center of the energy debate. Surging demand for electricity to power new data centres, and growing fears about global energy security resulting from the conflict in the Middle East, are raising some urgent questions for the US gas industry. Consumers want to know whether the US can produce enough gas for the world without losing the price advantage that has benefited American consumers for many years? Can a new era of gas growth strengthen energy security abroad and support cutting-edge technological innovation at home, while also maintaining affordability for most Americans?
 

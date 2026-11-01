@@ -46,8 +46,8 @@ Law firm marketing its [[Project Finance|project finance]] practice, so the view
 ## Stats
 
 - Catalogued episodes: 373
-- Episode notes: 19
-- Transcripts: 2
+- Episode notes: 34
+- Transcripts: 4
 - Mined episodes: 2
 
 ## Episodes
@@ -71,3 +71,18 @@ Law firm marketing its [[Project Finance|project finance]] practice, so the view
 - [[Currents 2025-06-19 Ep303 Scaling Clean Energy Access Through Community Solar]]
 - [[Currents 2025-05-08 Ep297 Energy Management for Data Centers]]
 - [[Currents 2025-04-17 Ep294 Navigating Utility-Scale Solar and BESS Development in 2025]]
+- [[Currents 2024-07-11 Ep256 Schneider Electric Vice President on Offtake Agreements and Tax Credits]]
+- [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal]]
+- [[Currents 2023-11-02 Ep228 CEO of Spearmint Energy on Battery Energy Storage]]
+- [[Currents 2023-09-07 Ep220 Taking its toll — Tolling Agreements and Offtake Strategies]]
+- [[Currents 2023-07-07 Ep213 Community Solar Update]]
+- [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules]]
+- [[Currents 2022-06-15 Ep193 DOE Loan Program Office Update]]
+- [[Currents 2022-02-09 Ep188 Energy Storage Investment Tax Credits]]
+- [[Currents 2021-05-11 Ep158 Long-Duration Energy Storage with Highview Power]]
+- [[Currents 2020-07-06 Ep107 Energy Storage in ERCOT]]
+- [[Currents 2020-06-03 Ep102 Tax Equity and Carbon Sequestration]]
+- [[Currents 2019-10-24 Ep76 FERC's Proposed Changes to PURPA]]
+- [[Currents 2019-04-16 Ep58 Energy Storage PPAs]]
+- [[Currents 2018-07-30 Ep33 IPPs, PPAs, and Chapter 11]]
+- [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update]]

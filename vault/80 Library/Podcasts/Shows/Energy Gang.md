@@ -44,8 +44,8 @@ Long-running panel on the grid, power demand and policy, recently on transmissio
 ## Stats
 
 - Catalogued episodes: 594
-- Episode notes: 58
-- Transcripts: 9
+- Episode notes: 67
+- Transcripts: 16
 - Mined episodes: 4
 
 ## Episodes
@@ -108,3 +108,12 @@ Long-running panel on the grid, power demand and policy, recently on transmissio
 - [[Energy Gang 2025-04-04 How can the power industry meet the challenge of rising demand In a special live]]
 - [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy]]
 - [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems]]
+- [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy]]
+- [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform]]
+- [[Energy Gang 2024-04-22 Rising electricity demand in Texas the canary in the coalmine for the rest of]]
+- [[Energy Gang 2024-03-19 How will utilities meet surging power demand]]
+- [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power]]
+- [[Energy Gang 2021-08-18 Form Energy's Iron-Air Battery for Multi-Day Storage]]
+- [[Energy Gang 2017-03-01 Is Retail Electricity Choice Coming to California]]
+- [[Energy Gang 2014-07-17 As More Nuclear Plants Shut Down, Can Distributed Energy Fill the Gap]]
+- [[Energy Gang 2013-11-13 How Distributed Generation Will Cause 'Creative Destruction' in Power Markets]]

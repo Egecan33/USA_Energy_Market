@@ -36,8 +36,8 @@ Trade press selling market data to gas professionals, so it reflects the industr
 ## Stats
 
 - Catalogued episodes: 100
-- Episode notes: 39
-- Transcripts: 6
+- Episode notes: 47
+- Transcripts: 11
 - Mined episodes: 4
 
 ## Episodes
@@ -51,12 +51,14 @@ Trade press selling market data to gas professionals, so it reflects the industr
 - [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American]]
 - [[NGI's Hub & Flow 2026-07-23 Heat Wave Bear Market Inside the US Natural Gas Summer Paradox]]
 - [[NGI's Hub & Flow 2026-07-09 Operational Chaos or House Money Inside the Permian’s High-Stakes Waha]]
+- [[NGI's Hub & Flow 2026-06-25 Crawl, Walk, Run Inside the Race to Turn Latin America Into a Global LNG]]
 - [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay]]
 - [[NGI's Hub & Flow 2026-05-28 The Hormuz Paradox Will Higher Crude Oil Output Crush US Natural Gas Prices]]
 - [[NGI's Hub & Flow 2026-04-30 The Second Shock US LNG and the Global Natural Gas Stalemate]]
 - [[NGI's Hub & Flow 2026-04-02 How Does the Iran War Impact the Global Natural Gas and LNG Landscape]]
 - [[NGI's Hub & Flow 2026-03-19 From $30 Spikes to Plummeting Prices The New Reality of U.S. Natural Gas]]
 - [[NGI's Hub & Flow 2026-03-05 A Decade of U.S. LNG Challenges and Opportunities Ahead With Charif Souki]]
+- [[NGI's Hub & Flow 2026-02-19 Will Spot LNG Buying Ever Rebound Exploring Asia’s Role in a Rapidly]]
 - [[NGI's Hub & Flow 2026-02-05 Mexico’s Natural Gas System Survived the Polar Vortex, but What's Next]]
 - [[NGI's Hub & Flow 2026-01-22 Insider Secrets and Infrastructure Squeezes Jay Bhatty on Striking it Rich]]
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook]]
@@ -81,3 +83,9 @@ Trade press selling market data to gas professionals, so it reflects the industr
 - [[NGI's Hub & Flow 2025-03-28 The State of Natural Gas Supply Demand and Price Implications]]
 - [[NGI's Hub & Flow 2025-03-03 Mind the Gap Widening Natural Gas Storage Deficits Create Urgent Summer]]
 - [[NGI's Hub & Flow 2025-02-25 How Will the Trump Administration Impact the Global Natural Gas Market A]]
+- [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest]]
+- [[NGI's Hub & Flow 2024-04-25 Inside the Political Firestorm Assessing the Impacts of Biden's LNG Pause]]
+- [[NGI's Hub & Flow 2024-02-12 LNG in Focus Will the Red Sea Attacks Affect Global Natural Gas Markets]]
+- [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance]]
+- [[NGI's Hub & Flow 2023-05-25 U.S. Underground Natural Gas Storage Capacity - Much More is Needed, But]]
+- [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls]]

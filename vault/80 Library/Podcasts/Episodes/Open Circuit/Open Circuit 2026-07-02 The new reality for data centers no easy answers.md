@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-07-02'
 duration_min: 34
 episode_url: https://traffic.megaphone.fm/PSMI5578717583.mp3
+transcript: '[[Open Circuit 2026-07-02 The new reality for data centers no easy answers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-07-02 · [Listen](https://traffic.megaphone.fm/PSMI5578717583.mp3)
+[[Open Circuit]] · 2026-07-02 · [Listen](https://traffic.megaphone.fm/PSMI5578717583.mp3) · [[Open Circuit 2026-07-02 The new reality for data centers no easy answers (Transcript)|Transcript]]
 
 For 20 years, the blueprint for data centers was simple: find some land, get in line for power, and trust that the utility could deliver. Data centers and power infrastructure got built on separate tracks because the grid had room to spare.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-09-17'
 duration_min: 49
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a41a3559-f714-4d60-91e0-818f95553c53.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-09-17 Climate finance without Washington The new coalition funding community clean (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-09-17 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a41a3559-f714-4d60-91e0-818f95553c53.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-09-17 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a41a3559-f714-4d60-91e0-818f95553c53.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-09-17 Climate finance without Washington The new coalition funding community clean (Transcript)|Transcript]]
 
 As federal support for climate action in the US is cut back, a difficult question is coming into focus: what happens to clean-energy projects that still make economic sense, but no longer have Washington behind them? For low-income communities in particular, this is not just a policy story. It is about electricity bills, resilience during storms and heatwaves, access to financing, and whether practical projects such as solar, storage, and efficiency upgrades can still get built.
 

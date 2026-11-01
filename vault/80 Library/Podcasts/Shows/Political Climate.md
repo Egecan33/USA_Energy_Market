@@ -45,7 +45,7 @@ Bipartisan by design, with an Obama [[US Department of Energy|DOE]] chief of sta
 ## Stats
 
 - Catalogued episodes: 215
-- Episode notes: 11
+- Episode notes: 12
 - Transcripts: 2
 - Mined episodes: 1
 
@@ -62,3 +62,4 @@ Bipartisan by design, with an Obama [[US Department of Energy|DOE]] chief of sta
 - [[Political Climate 2025-11-07 How FERC and Your Home Could Fast-Track AI Power]]
 - [[Political Climate 2025-07-14 The Big Bill Got Done. Now What]]
 - [[Political Climate 2025-06-26 The Grid's 'All Hands on Deck' Moment]]
+- [[Political Climate 2020-07-09 Beginning of the End for New Oil and Gas Pipelines]]

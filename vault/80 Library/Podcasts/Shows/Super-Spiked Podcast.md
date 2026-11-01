@@ -42,8 +42,8 @@ Former [[Goldman Sachs]] oil analyst with a capital-discipline, supply-focused v
 ## Stats
 
 - Catalogued episodes: 124
-- Episode notes: 18
-- Transcripts: 15
+- Episode notes: 21
+- Transcripts: 17
 - Mined episodes: 3
 
 ## Episodes
@@ -66,3 +66,6 @@ Former [[Goldman Sachs]] oil analyst with a capital-discipline, supply-focused v
 - [[Super-Spiked Podcast 2025-07-26 Super-Spiked Videopods (EP72) Obliterating Peak Oil Demand FAQ]]
 - [[Super-Spiked Podcast 2025-05-31 Super-Spiked Videopods (EP67) Lagging Oil and an Evolving Industry]]
 - [[Super-Spiked Podcast 2025-05-10 Super-Spiked Videopods (EP66) Earnings Season Long Takes Peak Shale and]]
+- [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA]]
+- [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles]]
+- [[Super-Spiked Podcast 2023-02-18 Super-Spiked Videopods (EP21) Respect Your Elders Lessons from King]]

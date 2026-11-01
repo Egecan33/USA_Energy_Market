@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-09-09'
 duration_min: 13
 episode_url: https://traffic.megaphone.fm/POLL7573518742.mp3
+transcript: '[[POLITICO Energy 2026-09-09 How solar power is winning over Georgia Republicans (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-09-09 · [Listen](https://traffic.megaphone.fm/POLL7573518742.mp3)
+[[POLITICO Energy]] · 2026-09-09 · [Listen](https://traffic.megaphone.fm/POLL7573518742.mp3) · [[POLITICO Energy 2026-09-09 How solar power is winning over Georgia Republicans (Transcript)|Transcript]]
 
 President [[Donald Trump]] and congressional Republicans have attacked solar power and rolled back key industry tax credits. But now, in conservative Georgia, Republicans are embracing the green technology, exposing a growing divide within the party. POLITICO’s Zack Colman explains why some Georgia Republicans are warming up to solar and what that could say about the future of clean energy for Republicans around the country. Plus, the [[US Department of Energy|Energy Department]] announced recently that it finalized a $1.9 billion loan to help restart a shuttered nuclear power plant in Iowa.
 

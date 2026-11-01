@@ -40,6 +40,11 @@ Advocacy group critical of monopoly utilities, a counterweight to trade group sh
 ## Stats
 
 - Catalogued episodes: 288
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 2
+- Transcripts: 1
 - Mined episodes: 0
+
+## Episodes
+
+- [[Local Energy Rules 2026-08-26 Data Centers, Energy Affordability, and the Case for Homegrown Power —]]
+- [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of]]

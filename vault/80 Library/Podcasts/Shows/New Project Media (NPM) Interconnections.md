@@ -34,6 +34,14 @@ Deal-news publisher whose guests are market participants.
 ## Stats
 
 - Catalogued episodes: 218
-- Episode notes: 0
+- Episode notes: 5
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[New Project Media (NPM) Interconnections 2025-11-04 NPM Interconnections (US) – Episode 171 Onsite]]
+- [[New Project Media (NPM) Interconnections 2025-10-28 NPM Interconnections (US) – Episode 170 Allison]]
+- [[New Project Media (NPM) Interconnections 2025-08-19 NPM Interconnections (US) – Episode 161 Putting the]]
+- [[New Project Media (NPM) Interconnections 2025-06-01 NPM Interconnections (EUR) – Episode 150 Data]]
+- [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center]]

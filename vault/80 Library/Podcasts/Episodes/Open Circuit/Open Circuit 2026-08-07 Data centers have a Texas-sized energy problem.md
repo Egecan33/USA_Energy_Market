@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-08-07'
 duration_min: 66
 episode_url: https://traffic.megaphone.fm/PSMI6406268449.mp3
+transcript: '[[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-08-07 · [Listen](https://traffic.megaphone.fm/PSMI6406268449.mp3)
+[[Open Circuit]] · 2026-08-07 · [Listen](https://traffic.megaphone.fm/PSMI6406268449.mp3) · [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)|Transcript]]
 
 The showdown over data centers is taking a new turn. This week, Texas Governor [[Greg Abbott]] announced a [[Data Center|data center]] pause in order to audit how they’ll impact water supplies and the power grid. This comes weeks after New York issued a moratorium.
 

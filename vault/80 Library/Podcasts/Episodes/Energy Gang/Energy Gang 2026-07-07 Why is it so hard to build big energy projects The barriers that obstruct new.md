@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-07-07'
 duration_min: 66
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7b1aeb69-408e-4e05-8736-f84a6c8612cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-07-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7b1aeb69-408e-4e05-8736-f84a6c8612cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-07-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7b1aeb69-408e-4e05-8736-f84a6c8612cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)|Transcript]]
 
 Whoever you ask, you are likely find broad agreement that the world needs more energy infrastructure. Whether you are worried about ensuring secure supplies, powering new data centres, or cutting greenhouse gas emissions, the answer is most often going to be investing in new assets: power plants, transmission lines, factories, pipelines, ports… the list goes on. But all too often, getting big projects built is painfully slow, expensive and unpredictable. It is particularly difficult in high-income countries, and perhaps in the US most of all.
 

@@ -43,6 +43,21 @@ European lens, pro-renewables, from hosts who work on energy deals.
 ## Stats
 
 - Catalogued episodes: 211
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 12
+- Transcripts: 12
 - Mined episodes: 0
+
+## Episodes
+
+- [[Redefining Energy 2026-10-19 251. Fission Impossible the SMR Gamble - Oct26]]
+- [[Redefining Energy 2026-09-07 245. BESS Who is making money - Sep26]]
+- [[Redefining Energy 2026-07-06 236. The Bankability of Energy Storage (Solar Power Summit) - Jul26]]
+- [[Redefining Energy 2026-04-20 225. US Utilities vs Hyperscalers - Apr26]]
+- [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26]]
+- [[Redefining Energy 2026-03-09 219. Hyperscalers vs US Utilities - Mar26]]
+- [[Redefining Energy 2026-02-09 215. PPAs, FPAs, IPPs, Flex and Capture rates new paradigms - Feb26]]
+- [[Redefining Energy 2025-12-01 206. Renewables Repriced Hedge Funds and Algo power trading - dec25]]
+- [[Redefining Energy 2025-11-03 202. The US Power Industry Mismatch Large Load Growth vs. Investment]]
+- [[Redefining Energy 2025-06-09 182. Broken grids and Datacenters load growth - Jun25]]
+- [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25]]
+- [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24]]

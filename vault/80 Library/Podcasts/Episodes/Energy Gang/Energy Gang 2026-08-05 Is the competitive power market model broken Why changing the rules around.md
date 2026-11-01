@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-08-05'
 duration_min: 69
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57f25cc8-1a8f-4671-b1d4-04694a44c56f.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-08-05 Is the competitive power market model broken Why changing the rules around (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-08-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57f25cc8-1a8f-4671-b1d4-04694a44c56f.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-08-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57f25cc8-1a8f-4671-b1d4-04694a44c56f.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-08-05 Is the competitive power market model broken Why changing the rules around (Transcript)|Transcript]]
 
 US electricity prices are rising at well above the general rate of inflation. The [[Data Center|data center]] investment boom, by adding to electricity demand, points to further upward pressure in the future. Consumers are feeling the strain, and they want politicians and regulators to do something about it. One proposed solution is that the rules around competitive power markets need radical reform. In this episode, the Energy Gang looks at [[PJM Interconnection|PJM]], the largest power market in the US, and debates a possible way to add to electricity supplies without pushing bills even higher.
 

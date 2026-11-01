@@ -42,6 +42,10 @@ Commodity-sector group with close access to the trading floor.
 ## Stats
 
 - Catalogued episodes: 356
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The HC Commodities Podcast 2025-05-13 The Oil Market OPEC+, Tariffs and Recession with Matt Smith]]

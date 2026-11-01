@@ -44,8 +44,8 @@ Newsroom reporting with ad sponsors; strong on Washington process, thin on marke
 ## Stats
 
 - Catalogued episodes: 1600
-- Episode notes: 51
-- Transcripts: 5
+- Episode notes: 71
+- Transcripts: 14
 - Mined episodes: 2
 
 ## Episodes
@@ -101,3 +101,23 @@ Newsroom reporting with ad sponsors; strong on Washington process, thin on marke
 - [[POLITICO Energy 2025-03-18 Why Big Oil is anxious about Trump]]
 - [[POLITICO Energy 2025-03-12 Why America’s gas turbine shortage could upend Trump’s energy plans]]
 - [[POLITICO Energy 2025-03-11 The GOP divide over the IRA green credits is growing]]
+- [[POLITICO Energy 2024-12-18 How Biden’s LNG report could disrupt Trump’s energy policy]]
+- [[POLITICO Energy 2024-12-03 Why Willie Phillips holds the key to FERC under Trump 2.0]]
+- [[POLITICO Energy 2024-11-07 The fate of the Inflation Reduction Act now looks uncertain]]
+- [[POLITICO Energy 2024-10-15 Why DOE’s Turk thinks Congress needs to move on permitting reform]]
+- [[POLITICO Energy 2024-09-03 Why Commissioner Christie thinks FERC has strayed from its mission]]
+- [[POLITICO Energy 2024-08-16 Why America is banking on new-wave nuclear reactor tech]]
+- [[POLITICO Energy 2024-08-02 Permitting reform is heating up again in the Senate. Is this time different]]
+- [[POLITICO Energy 2024-05-29 Biden just took a major step to end coal mining. Washington just shrugged]]
+- [[POLITICO Energy 2024-05-21 Will the nuclear industry go back to bigger plants after Vogtle]]
+- [[POLITICO Energy 2024-04-19 Why Big Tech’s nuclear power bet could raise customer bills]]
+- [[POLITICO Energy 2024-04-02 Why activists hate Biden’s plan to restart a Michigan nuclear plant]]
+- [[POLITICO Energy 2024-03-15 Inside Biden’s daunting FERC mission]]
+- [[POLITICO Energy 2024-02-12 What a shakeup at FERC means for Biden’s clean energy goals]]
+- [[POLITICO Energy 2023-10-17 Inside PJM’s new plan to keep the lights on during extreme weather]]
+- [[POLITICO Energy 2023-03-16 EPA’s pollution plan hits coal plants]]
+- [[POLITICO Energy 2022-11-18 EPA issues permitting hurdles for troubled U.S. Virgin Island refinery]]
+- [[POLITICO Energy 2022-09-13 Why the largest offshore wind project in the U.S. could fall apart]]
+- [[POLITICO Energy 2022-06-29 FERC wants to overhaul the U.S. power grid. But who will pay for it]]
+- [[POLITICO Energy 2021-10-01 FERC’s inaction allows PJM to take action]]
+- [[POLITICO Energy 2021-09-10 Biden taps D.C. utility regulator Phillips for FERC]]

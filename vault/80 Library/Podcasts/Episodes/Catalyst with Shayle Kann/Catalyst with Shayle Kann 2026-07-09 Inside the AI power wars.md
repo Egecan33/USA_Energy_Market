@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-07-09'
 duration_min: 44
 episode_url: https://traffic.megaphone.fm/PSMI4305023470.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-07-09 · [Listen](https://traffic.megaphone.fm/PSMI4305023470.mp3)
+[[Catalyst with Shayle Kann]] · 2026-07-09 · [Listen](https://traffic.megaphone.fm/PSMI4305023470.mp3) · [[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)|Transcript]]
 
 For those steeped in the world of AI development, the major differences between tech giants’ chip strategies are easy enough to see: the speed of [[Google]]’s TPUs, the affordability of [[Amazon]]’s Trainium, and [[NVIDIA|Nvidia]]’s market dominance. But those same companies’ respective energy strategies often fly under the radar.
 

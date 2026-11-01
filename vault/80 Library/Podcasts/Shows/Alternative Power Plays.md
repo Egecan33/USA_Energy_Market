@@ -45,6 +45,14 @@ Law firm marketing its energy practice to market participants.
 ## Stats
 
 - Catalogued episodes: 60
-- Episode notes: 0
+- Episode notes: 5
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Alternative Power Plays 2026-08-19 Inside the World of Competitive Wholesale Power with EPSA’s Todd]]
+- [[Alternative Power Plays 2025-08-13 The Evolution of Wholesale Electricity]]
+- [[Alternative Power Plays 2025-05-21 Solving the Power Demand Challenge with Dynamic Line Rating]]
+- [[Alternative Power Plays 2025-04-02 The Future of Long-duration Energy Storage with Hydrostor]]
+- [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets]]

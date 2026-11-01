@@ -42,6 +42,20 @@ Pro-solar industry media.
 ## Stats
 
 - Catalogued episodes: 989
-- Episode notes: 0
+- Episode notes: 11
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon]]
+- [[SunCast 2026-06-25 943 The Data Center Deal That Could Transform Energy Affordability Molly Bauch]]
+- [[SunCast 2026-05-19 932 The Battery Storage Mistakes Installers Must Avoid Sam Buffington]]
+- [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race]]
+- [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric]]
+- [[SunCast 2025-10-21 866 Are Batteries the New Substations Wärtsilä’s Bold Vision for Grid-Scale Storage]]
+- [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility]]
+- [[SunCast 2024-11-05 759 EPC Strategies for Successful Battery Storage Integration with Chris Finley of]]
+- [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik]]
+- [[SunCast 2024-08-20 731 The BESS Book A Cell to Grid Guide to Utility-Scale Battery Energy Storage]]
+- [[SunCast 2024-08-06 726 Community Solar Renewable Energy At A Discount Everyone Can Afford; Aviv Shalgi]]

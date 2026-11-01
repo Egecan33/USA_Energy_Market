@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-08-13'
 duration_min: 42
 episode_url: https://traffic.megaphone.fm/PSMI8863526704.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-08-13 · [Listen](https://traffic.megaphone.fm/PSMI8863526704.mp3)
+[[Catalyst with Shayle Kann]] · 2026-08-13 · [Listen](https://traffic.megaphone.fm/PSMI8863526704.mp3) · [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)|Transcript]]
 
 A decade ago, DERs were hot. The hype was that things like batteries, smart devices, and other distributed energy technologies would offset the need for expanding traditional grid infrastructure.
 

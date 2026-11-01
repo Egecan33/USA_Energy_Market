@@ -44,6 +44,17 @@ Trade media with an industry-friendly, sponsor-supported view.
 ## Stats
 
 - Catalogued episodes: 273
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 8
+- Transcripts: 3
 - Mined episodes: 0
+
+## Episodes
+
+- [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This]]
+- [[Factor This 2026-10-08 PJM's energy emergency Factor This Policycast]]
+- [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast]]
+- [[Factor This 2026-08-07 This Week in Cleantech (08 07 2026) - With speed to power in mind, data centers]]
+- [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to]]
+- [[Factor This 2025-10-31 This Week in Cleantech (10 31 2025) - Are data centers really to blame for]]
+- [[Factor This 2025-09-08 California utility reflects on learnings from the largest virtual power plant]]
+- [[Factor This 2025-05-14 Utilities, data centers, and grid flexibility How does the customer benefit]]

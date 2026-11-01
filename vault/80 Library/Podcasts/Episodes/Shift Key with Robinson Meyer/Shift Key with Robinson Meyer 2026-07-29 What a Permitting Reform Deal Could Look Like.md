@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-07-29'
 duration_min: 79
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-07-29 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-07-29 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)|Transcript]]
 
 There’s really one one good thing that could happen this year in Congress for clean energy: permitting reform. If lawmakers reached a bipartisan deal on the country’s permitting system, they could make it easier to build solar, wind, and transmission lines — as well as every other kind of infrastructure.
 

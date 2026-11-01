@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2026-06-27'
 duration_min: 37
 episode_url: https://arjunmurti.substack.com/p/ep219-sentiment-check-ai-crude-oil
+transcript: '[[Super-Spiked Podcast 2026-06-27 EP219 Sentiment Check AI, Crude Oil, Price Gouging (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Super-Spiked Podcast]] · 2026-06-27 · [Listen](https://arjunmurti.substack.com/p/ep219-sentiment-check-ai-crude-oil)
+[[Super-Spiked Podcast]] · 2026-06-27 · [Listen](https://arjunmurti.substack.com/p/ep219-sentiment-check-ai-crude-oil) · [[Super-Spiked Podcast 2026-06-27 EP219 Sentiment Check AI, Crude Oil, Price Gouging (Transcript)|Transcript]]
 
 WATCH the video on Substack by clicking the play button above or on YouTube (here).
 

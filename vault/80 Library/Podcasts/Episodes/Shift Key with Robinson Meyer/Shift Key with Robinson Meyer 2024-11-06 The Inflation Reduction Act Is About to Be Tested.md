@@ -1,0 +1,40 @@
+---
+type: episode
+title: Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested
+show: Shift Key with Robinson Meyer
+date: '2024-11-06'
+duration_min: 46
+episode_url: https://heatmap.news/
+status: seed
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+[[Shift Key with Robinson Meyer]] · 2024-11-06 · [Listen](https://heatmap.news/)
+
+Last night, [[Donald Trump]] secured a second term in the White House. He campaigned on an aggressively pro-fossil -fuel agenda, promising to repeal the [[Inflation Reduction Act]], Biden’s landmark 2022 climate law, and roll back [[Environmental Protection Agency]] rules governing power plant and car and truck pollution.
+
+On this week’s episode of Shift Key, Jesse and Rob pick through the results of the election and try to figure out where climate advocates go from here. What will Trump 2.0 mean for the federal government’s climate policy? Did climate policies notch any wins at the state level on Tuesday night? And where should decarbonization advocates focus their energy in the months and years to come? Shift Key is hosted by Robinson Meyer, the founding executive editor of [[Heatmap]], and Jesse Jenkins, a professor of energy systems engineering at Princeton University.
+
+Mentioned:
+
+Rob’s post-election story: Trump Won. Now the Fight Over the Clean Energy Economy Begins.
+
+Heatmap’s rundown of climate election results around the country
+
+How clean energy stocks are faring post-Trump’s win
+
+--
+
+This episode of Shift Key is sponsored by …
+
+Watershed’s climate data engine helps companies measure and reduce their emissions, turning the data they already have into an audit-ready carbon footprint backed by the latest climate science. Get the sustainability data you need in weeks, not months. Learn more at watershed.com.
+
+As a global leader in PV and ESS solutions, Sungrow invests heavily in research and development, constantly pushing the boundaries of solar and battery inverter technology. Discover why Sungrow is the essential component of the clean energy transition by visiting sungrowpower.com.
+
+Intersolar & Energy Storage North America is the premier U.S.-based conference and trade show focused on solar, energy storage, and EV charging infrastructure. To learn more, visit intersolar.us.
+
+Music for Shift Key is by Adam Kromelow.
+
+Hosted on Acast. See acast.com/privacy for more information.

@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-08-21'
 duration_min: 50
 episode_url: https://traffic.megaphone.fm/PSMI8105353862.mp3
+transcript: '[[Open Circuit 2026-08-21 Green Blueprint Form''s storage manufacturing breakthrough (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-08-21 · [Listen](https://traffic.megaphone.fm/PSMI8105353862.mp3)
+[[Open Circuit]] · 2026-08-21 · [Listen](https://traffic.megaphone.fm/PSMI8105353862.mp3) · [[Open Circuit 2026-08-21 Green Blueprint Form's storage manufacturing breakthrough (Transcript)|Transcript]]
 
 We're on vacation through the end of August, so this week we’re featuring an episode of The Green Blueprint.
 

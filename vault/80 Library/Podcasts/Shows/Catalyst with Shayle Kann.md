@@ -46,8 +46,8 @@ Host leads early-stage investing at Energy Impact Partners and the show takes sp
 ## Stats
 
 - Catalogued episodes: 282
-- Episode notes: 79
-- Transcripts: 56
+- Episode notes: 94
+- Transcripts: 65
 - Mined episodes: 4
 
 ## Episodes
@@ -131,3 +131,18 @@ Host leads early-stage investing at Energy Impact Partners and the show takes sp
 - [[Catalyst with Shayle Kann 2025-03-21 Frontier Forum How tax credit transfers are reshaping energy]]
 - [[Catalyst with Shayle Kann 2025-03-20 The coming robotics wave]]
 - [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth]]
+- [[Catalyst with Shayle Kann 2025-02-04 Are utilities ready to fully harness demand flexibility partner]]
+- [[Catalyst with Shayle Kann 2025-01-30 2025 trends aerosols, oil demand, and carbon removal]]
+- [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth]]
+- [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs]]
+- [[Catalyst with Shayle Kann 2024-06-13 Under the hood of data center power demand]]
+- [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar]]
+- [[Catalyst with Shayle Kann 2024-02-20 Frontier Forum Diving into the booming transferable tax credit]]
+- [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of]]
+- [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load]]
+- [[Catalyst with Shayle Kann 2023-04-20 How to build more hydropower]]
+- [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs]]
+- [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs]]
+- [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries]]
+- [[Catalyst with Shayle Kann 2022-08-05 What the Inflation Reduction Act of 2022 would mean for climatetech]]
+- [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems]]

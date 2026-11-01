@@ -39,6 +39,12 @@ Trade group for co-ops, so it argues the co-op case.
 ## Stats
 
 - Catalogued episodes: 99
-- Episode notes: 0
+- Episode notes: 3
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Along Those Lines 2026-04-20 Unpacking the Surge in U.S. Electricity Demand]]
+- [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth]]
+- [[Along Those Lines 2024-12-10 Inside the Palisades Nuclear Plant Recommissioning]]

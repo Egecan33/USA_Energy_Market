@@ -32,6 +32,11 @@ Coal trade group, so expect an advocate's view.
 ## Stats
 
 - Catalogued episodes: 25
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Coal Nation 2026-09-21 Episode 23 Advanced Longwall Tech & Thermal Coal with Eric Anderson]]
+- [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly]]

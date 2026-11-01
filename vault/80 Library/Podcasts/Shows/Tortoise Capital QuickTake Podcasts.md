@@ -38,6 +38,10 @@ Short investor updates on energy infrastructure, oil and power demand.
 ## Stats
 
 - Catalogued episodes: 516
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Tortoise Capital QuickTake Podcasts 2026-03-12 Energy Outperformance, AI Power Demand, and]]

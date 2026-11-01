@@ -43,6 +43,13 @@ Trade journalists from a subscription newsletter publisher.
 ## Stats
 
 - Catalogued episodes: 126
-- Episode notes: 0
+- Episode notes: 4
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[People in Power 2026-08-27 Ziad Alaywan on the Creation of the California Independent System Operator]]
+- [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+]]
+- [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability]]
+- [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​]]

@@ -37,6 +37,10 @@ Data vendor promoting its research.
 ## Stats
 
 - Catalogued episodes: 100
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Enverus Intelligence 2025-11-04 Global Upstream Scouting Sub-Saharan Africa Gunvor Laps Up Lukoil]]

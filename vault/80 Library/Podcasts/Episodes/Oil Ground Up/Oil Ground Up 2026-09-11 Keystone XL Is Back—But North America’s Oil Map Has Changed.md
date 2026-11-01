@@ -5,13 +5,14 @@ show: Oil Ground Up
 date: '2026-09-11'
 duration_min: 54
 episode_url: https://podcasters.spotify.com/pod/show/oilgroundup/episodes/Keystone-XL-Is-BackBut-North-Americas-Oil-Map-Has-Changed-e3onlpa
+transcript: '[[Oil Ground Up 2026-09-11 Keystone XL Is Back—But North America’s Oil Map Has Changed (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Ground Up]] · 2026-09-11 · [Listen](https://podcasters.spotify.com/pod/show/oilgroundup/episodes/Keystone-XL-Is-BackBut-North-Americas-Oil-Map-Has-Changed-e3onlpa)
+[[Oil Ground Up]] · 2026-09-11 · [Listen](https://podcasters.spotify.com/pod/show/oilgroundup/episodes/Keystone-XL-Is-BackBut-North-Americas-Oil-Map-Has-Changed-e3onlpa) · [[Oil Ground Up 2026-09-11 Keystone XL Is Back—But North America’s Oil Map Has Changed (Transcript)|Transcript]]
 
 North America is suddenly facing a wave of new oil pipeline proposals—but which projects actually make commercial sense, and which are being driven by energy security and geopolitics?
 

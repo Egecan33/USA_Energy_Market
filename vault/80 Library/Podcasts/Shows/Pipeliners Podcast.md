@@ -40,6 +40,10 @@ Host runs a pipeline software company, so it leans operator-side.
 ## Stats
 
 - Catalogued episodes: 468
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob]]

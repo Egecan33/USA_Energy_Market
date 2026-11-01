@@ -32,6 +32,10 @@ Research firm marketing to oilfield service investors.
 ## Stats
 
 - Catalogued episodes: 68
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[In-Basin Observations 2026-05-24 Episode 64 Jason Downie on AI, LNG & Energy Infrastructure]]

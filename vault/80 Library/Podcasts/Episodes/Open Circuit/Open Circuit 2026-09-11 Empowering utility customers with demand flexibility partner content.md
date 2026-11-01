@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-09-11'
 duration_min: 21
 episode_url: https://traffic.megaphone.fm/PSMI8252411382.mp3
+transcript: '[[Open Circuit 2026-09-11 Empowering utility customers with demand flexibility partner content (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-09-11 · [Listen](https://traffic.megaphone.fm/PSMI8252411382.mp3)
+[[Open Circuit]] · 2026-09-11 · [Listen](https://traffic.megaphone.fm/PSMI8252411382.mp3) · [[Open Circuit 2026-09-11 Empowering utility customers with demand flexibility partner content (Transcript)|Transcript]]
 
 As data centers, factories, and [[Electrification|electrification]] push growth to unprecedented heights, customers are looking for greater control over their energy use. But the traditional one-size-fits-all approach falls short for customers wanting to know which energy choices will benefit them most, and how those choices will impact their bills.
 

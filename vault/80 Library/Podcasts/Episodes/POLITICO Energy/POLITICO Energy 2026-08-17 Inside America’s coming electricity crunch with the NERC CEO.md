@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-08-17'
 duration_min: 27
 episode_url: https://traffic.megaphone.fm/POLL9462952259.mp3
+transcript: '[[POLITICO Energy 2026-08-17 Inside America’s coming electricity crunch with the NERC CEO (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-08-17 · [Listen](https://traffic.megaphone.fm/POLL9462952259.mp3)
+[[POLITICO Energy]] · 2026-08-17 · [Listen](https://traffic.megaphone.fm/POLL9462952259.mp3) · [[POLITICO Energy 2026-08-17 Inside America’s coming electricity crunch with the NERC CEO (Transcript)|Transcript]]
 
 Today, POLITICO Energy host Arianna Skibell sits down for an extended interview with [[Jim Robb]], the president and CEO of the [[North American Electric Reliability Corporation]], which oversees the reliability and security of North America’s bulk power grid. They discuss how the [[Data Center|data center]] boom is testing America’s power grid, what it will take to meet soaring electricity demand, and how policymakers must balance affordability, cybersecurity and climate change in the coming years.
 

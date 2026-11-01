@@ -35,6 +35,12 @@ Advisory-style brand with only nine episodes, so its slant is unproven.
 ## Stats
 
 - Catalogued episodes: 9
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 3
+- Transcripts: 1
 - Mined episodes: 0
+
+## Episodes
+
+- [[Occam Edge 2026-10-06 Structuring Gigawatts Flexibility for Speed to Power]]
+- [[Occam Edge 2026-08-10 Fervo After the Fervor Is This Geothermal's Fracking Boom]]
+- [[Occam Edge 2026-08-10 FERC FOMO The Fast Lane Won't Instantly Power Your Data Center]]

@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-08-27'
 duration_min: 40
 episode_url: https://traffic.megaphone.fm/PSMI9570128830.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-08-27 · [Listen](https://traffic.megaphone.fm/PSMI9570128830.mp3)
+[[Catalyst with Shayle Kann]] · 2026-08-27 · [Listen](https://traffic.megaphone.fm/PSMI9570128830.mp3) · [[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)|Transcript]]
 
 Diesel generators remain ubiquitous because they offer an unusually powerful combination of low cost, high energy density, [[Long-Duration Energy Storage|long-duration storage]], and reliable off-grid power. But their pollution, noise, maintenance requirements, permitting challenges, and growing footprint are becoming increasingly problematic as data centers drive demand for backup generation.
 

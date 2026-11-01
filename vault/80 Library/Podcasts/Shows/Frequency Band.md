@@ -46,6 +46,11 @@ The market operator's own voice, so it defends [[California Independent System O
 ## Stats
 
 - Catalogued episodes: 8
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 2
+- Transcripts: 2
 - Mined episodes: 0
+
+## Episodes
+
+- [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers]]
+- [[Frequency Band 2026-05-20 Frequency Band - S1 E2 Decoding Ancillary Services with Grid Experts]]

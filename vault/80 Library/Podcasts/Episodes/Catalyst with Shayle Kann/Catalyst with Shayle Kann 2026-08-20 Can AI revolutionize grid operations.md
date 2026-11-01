@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-08-20'
 duration_min: 39
 episode_url: https://traffic.megaphone.fm/PSMI2501113408.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-08-20 · [Listen](https://traffic.megaphone.fm/PSMI2501113408.mp3)
+[[Catalyst with Shayle Kann]] · 2026-08-20 · [Listen](https://traffic.megaphone.fm/PSMI2501113408.mp3) · [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)|Transcript]]
 
 Everyone loves to talk about the “broken grid.” But if you look inside a utility’s planning and operations functions, a different picture emerges: infrastructure that is remarkably reliable, built and run by engineers solving impossibly complex problems with often outdated tools.
 

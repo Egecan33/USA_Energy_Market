@@ -37,6 +37,12 @@ Consultancy promoting its market models, with international guests.
 ## Stats
 
 - Catalogued episodes: 360
-- Episode notes: 0
+- Episode notes: 3
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid]]
+- [[Energy Unplugged by Aurora 2025-09-02 EP.253 Christoph Bellin on Battery Storage and Pumped Hydro in]]
+- [[Energy Unplugged by Aurora 2025-06-24 EP.249 The Data Centre Surge AI’s Impact on Power Demand and Grid]]

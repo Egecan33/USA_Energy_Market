@@ -47,8 +47,8 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 ## Stats
 
 - Catalogued episodes: 463
-- Episode notes: 44
-- Transcripts: 43
+- Episode notes: 71
+- Transcripts: 65
 - Mined episodes: 18
 
 ## Episodes
@@ -97,3 +97,30 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 - [[Volts 2025-04-18 How is decarbonization going in the UK]]
 - [[Volts 2025-03-26 What's going on with public power in New York]]
 - [[Volts 2025-03-12 Who is paying for all that data center power]]
+- [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage]]
+- [[Volts 2024-12-20 The promise of residential VPPs]]
+- [[Volts 2024-12-18 Should we put utilities in charge of distributed energy]]
+- [[Volts 2024-12-13 Time to stop taking hydropower for granted]]
+- [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP]]
+- [[Volts 2024-05-24 FERC's new rule and other exciting transmission news]]
+- [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast]]
+- [[Volts 2024-04-03 Now is the time for distributed energy]]
+- [[Volts 2023-11-25 FERC is about to make some very important decisions about transmission]]
+- [[Volts 2023-09-26 The campaign for public power in Maine]]
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US]]
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could]]
+- [[Volts 2023-08-23 What's the deal with interconnection queues]]
+- [[Volts 2023-06-25 Steps toward a unified electricity market in the western US]]
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy]]
+- [[Volts 2023-06-13 Maryland finds a more just & politically durable way to fund offshore wind]]
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well]]
+- [[Volts 2023-05-01 Getting rooftop solar onto low- and middle-income housing]]
+- [[Volts 2023-04-19 What's going on with hydropower]]
+- [[Volts 2023-03-23 Coal plants are still getting financed, despite pledges otherwise]]
+- [[Volts 2022-02-02 Volts podcast using DOE loan guarantees to accelerate clean energy, with Jigar Shah]]
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity]]
+- [[Volts 2021-11-19 Is 24 7 carbon-free energy the right goal]]
+- [[Volts 2021-11-12 An introduction to energy's hottest new trend 24 7 carbon-free electricity]]
+- [[Volts 2021-08-04 There's real long-duration energy storage now. Can it find a market]]
+- [[Volts 2021-06-09 Long-duration storage can help clean up the electricity grid, but only if it's super]]
+- [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable]]

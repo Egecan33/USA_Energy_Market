@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2026-07-02'
 duration_min: 13
 episode_url: https://globaloil.libsyn.com/how-have-european-fuel-oil-markets-responded-to-the-middle-eastern-conflict
+transcript: '[[Oil Markets 2026-07-02 How have European fuel oil markets responded to the Middle Eastern conflict (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Markets]] · 2026-07-02 · [Listen](https://globaloil.libsyn.com/how-have-european-fuel-oil-markets-responded-to-the-middle-eastern-conflict)
+[[Oil Markets]] · 2026-07-02 · [Listen](https://globaloil.libsyn.com/how-have-european-fuel-oil-markets-responded-to-the-middle-eastern-conflict) · [[Oil Markets 2026-07-02 How have European fuel oil markets responded to the Middle Eastern conflict (Transcript)|Transcript]]
 
 The effective closure of the Strait of Hormuz following escalating tensions in the Middle East sent European fuel oil imports from the Gulf plummeting 95% in the first half of 2026. Supply chains faced unprecedented disruption while risk premiums skyrocketed across the bunker market.
 

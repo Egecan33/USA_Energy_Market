@@ -42,6 +42,10 @@ Former [[Federal Loan Guarantee|DOE loan]] chief and clean energy investor, stro
 ## Stats
 
 - Catalogued episodes: 59
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 1
+- Transcripts: 1
 - Mined episodes: 0
+
+## Episodes
+
+- [[Energy Empire 2026-02-26 The Case Against Off-Grid Data Centers with Tim Hade]]

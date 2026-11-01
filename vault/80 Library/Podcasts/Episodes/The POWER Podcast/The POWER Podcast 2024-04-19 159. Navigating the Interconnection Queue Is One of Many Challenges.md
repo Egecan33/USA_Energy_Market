@@ -1,0 +1,23 @@
+---
+type: episode
+title: The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges
+show: The POWER Podcast
+date: '2024-04-19'
+duration_min: 27
+episode_url: https://soundcloud.com/user-755104578/159-navigating-the-interconnection-queue-is-one-of-many-challenges-clean-energy-projects-face
+status: seed
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+[[The POWER Podcast]] · 2024-04-19 · [Listen](https://soundcloud.com/user-755104578/159-navigating-the-interconnection-queue-is-one-of-many-challenges-clean-energy-projects-face)
+
+There are several obstacles to overcome when building a clean-energy project, but perhaps the biggest is getting through the [[Generator Interconnection|generator interconnection]] queue (GIQ). Every [[Regional Transmission Organization|regional transmission organization]] (RTO) and [[Independent System Operator|independent system operator]] (ISO) in the U.S. has a significant backlog in its GIQ and processing [[Interconnection|interconnection]] requests can take years to complete. This has created a significant barrier to deploying renewable energy, as companies often face long wait times, and high costs for new transmission lines and other upgrades when the local grid is near or at capacity.
+Part of the problem is the complexity of the interconnection process, which involves multiple studies. The [[Midcontinent Independent System Operator]] (MISO) reports that historically about 70% of projects submitted to its queue ultimately withdraw, resulting in extensive rework and delays, as studies must be redone when projects withdraw.
+MISO recognizes change is necessary and has implemented some reforms. On Jan. 19, 2024, the [[Federal Energy Regulatory Commission]] (FERC) accepted MISO’s filing (ER24-340) to increase milestone payments, adopt an automatic [[Withdrawal Penalty|withdrawal penalty]], revise withdrawal penalty provisions, and expand [[Site Control|site control]] requirements. These provisions were designed to help expedite the GIQ process, and maximize transparency and certainty. MISO said the filing was developed through extensive collaboration in the stakeholder process, including multiple discussions in the Planning Advisory Committee and Interconnection Process Working Group. MISO expects these reforms to reduce the number of queue requests withdrawing from the process. It said the fewer projects in studies, the quicker the evaluations can be completed, and the fewer projects that withdraw, the more certain phase 1 and 2 study results are.
+Still, it’s likely that more needs to be done to improve the GIQ process. The Clean Grid Alliance (CGA), a nonprofit organization that works to advance renewable energy in the Midwest, conducted a survey of 14 clean energy developers who’ve had solar, wind, hybrid, and [[Battery Energy Storage System|battery storage]] projects in the MISO [[Interconnection Queue|interconnection queue]] over the last five years to better understand the challenges they’ve faced.
+Aside from interconnection queue challenges, the CGA survey also identified other hindrances to clean-energy project development. Soholt explained that a lot of development work is done face to face. COVID prevented that, which was a big problem that had a ripple effect. Some leases that developers had negotiated began to expire, so they had to go back out to communities and renegotiate.
+“Siting in general is getting more difficult, as we do more volume, as we do transmission in the MISO footprint,” said Soholt. “We need new generation to be sited, we need new transmission, and we have to find a pathway forward on that community acceptance piece,” she said.
+Among other challenges, Soholt said some projects saw generator interconnection agreements (GIAs) timing out and needing MISO extensions. Meanwhile, transmission upgrade delays also presented problems, not only the large backbone transmission upgrades, but also the transmission owners building interconnections for individual projects to connect breakers, transformers, and other equipment. Soholt said longer and longer component lead times presented timing challenges, which were also problematic for developers. These were all important takeaways from the CGA survey, and items the group will work to resolve.
+Yet, for all the difficulties, Soholt seemed optimistic that MISO would continue to find ways to improve the process. “When we get overwhelmed, we really step back and say, ‘What’s going to be the best thing to work on to really make a difference?’ So far, that really has been the big things like transmission planning. We feel good about where that’s at in MISO—they are doing good long-range planning,” Soholt said.

@@ -46,6 +46,10 @@ General markets show with strong energy episodes, such as how electricity rates 
 ## Stats
 
 - Catalogued episodes: 1298
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 1
+- Transcripts: 1
 - Mined episodes: 0
+
+## Episodes
+
+- [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium]]

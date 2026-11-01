@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-07-17'
 duration_min: 71
 episode_url: https://traffic.megaphone.fm/PSMI9921464434.mp3
+transcript: '[[Open Circuit 2026-07-17 The off-grid data center fantasy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-07-17 · [Listen](https://traffic.megaphone.fm/PSMI9921464434.mp3)
+[[Open Circuit]] · 2026-07-17 · [Listen](https://traffic.megaphone.fm/PSMI9921464434.mp3) · [[Open Circuit 2026-07-17 The off-grid data center fantasy (Transcript)|Transcript]]
 
 A major fault line runs through the [[Data Center|data center]] debate: how many will actually go off-grid?
 

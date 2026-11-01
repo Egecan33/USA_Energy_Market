@@ -32,6 +32,10 @@ Trade magazine; many recent episodes are vendor technology features.
 ## Stats
 
 - Catalogued episodes: 300
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The Main Column 2024-09-20 A discussion on how the evolution of the natural gas LNG industry has]]

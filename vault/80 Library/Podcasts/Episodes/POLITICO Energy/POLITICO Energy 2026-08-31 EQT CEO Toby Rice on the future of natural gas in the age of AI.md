@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-08-31'
 duration_min: 24
 episode_url: https://traffic.megaphone.fm/POLL6545303317.mp3
+transcript: '[[POLITICO Energy 2026-08-31 EQT CEO Toby Rice on the future of natural gas in the age of AI (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-08-31 · [Listen](https://traffic.megaphone.fm/POLL6545303317.mp3)
+[[POLITICO Energy]] · 2026-08-31 · [Listen](https://traffic.megaphone.fm/POLL6545303317.mp3) · [[POLITICO Energy 2026-08-31 EQT CEO Toby Rice on the future of natural gas in the age of AI (Transcript)|Transcript]]
 
 Today, POLITICO Energy guest host James Bikales sits down for an extended interview with Toby Rice, the president and CEO of [[EQT Corporation|EQT]], one of the country’s largest natural gas producers and a major potential supplier to data centers. They discuss whether America’s energy industry can meet the growing power demand from artificial intelligence, the political backlash facing data centers, Congress’ failure to pass legislation that would unlock new energy infrastructure, and what the midterm elections could mean for the industry.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-09-14'
 duration_min: 80
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/000b778f-c7d5-49c0-8e82-e0c545a422e2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-09-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/000b778f-c7d5-49c0-8e82-e0c545a422e2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-09-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/000b778f-c7d5-49c0-8e82-e0c545a422e2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)|Transcript]]
 
 Electricity markets are under renewed pressure. Surging demand forecasts from data centres and other [[Large Load|large loads]] are colliding with anxiety over reliability, rising consumer bills, and the pace of new investment. In markets such as [[PJM Interconnection|PJM]] and [[Electric Reliability Council of Texas|ERCOT]], those tensions are turning an arcane debate about market design into a live political question: can competitive power markets still deliver affordable, reliable electricity in a period of rapid growth?
 

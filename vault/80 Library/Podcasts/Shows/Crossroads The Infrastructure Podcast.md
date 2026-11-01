@@ -34,6 +34,11 @@ Trade press for deal makers, with investor and adviser guests.
 ## Stats
 
 - Catalogued episodes: 146
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Crossroads The Infrastructure Podcast 2025-09-18 JP Morgan, Chestnut Carbon discuss pioneering carbon]]
+- [[Crossroads The Infrastructure Podcast 2024-07-12 Igneo Infrastructure Partners discuss data centers]]

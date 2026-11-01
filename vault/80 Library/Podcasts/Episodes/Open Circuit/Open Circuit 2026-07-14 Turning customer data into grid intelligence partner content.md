@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-07-14'
 duration_min: 23
 episode_url: https://traffic.megaphone.fm/PSMI7128137372.mp3
+transcript: '[[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-07-14 · [Listen](https://traffic.megaphone.fm/PSMI7128137372.mp3)
+[[Open Circuit]] · 2026-07-14 · [Listen](https://traffic.megaphone.fm/PSMI7128137372.mp3) · [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)|Transcript]]
 
 Utilities across the country are increasingly turning to time-of-day rates as electricity demand grows and delivery costs rise. But a harder challenge is giving customers the tools to save money under those new rates.
 

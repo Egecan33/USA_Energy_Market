@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-09-17'
 duration_min: 23
 episode_url: https://traffic.megaphone.fm/PSMI1339483038.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-09-17 · [Listen](https://traffic.megaphone.fm/PSMI1339483038.mp3)
+[[Catalyst with Shayle Kann]] · 2026-09-17 · [Listen](https://traffic.megaphone.fm/PSMI1339483038.mp3) · [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)|Transcript]]
 
 As we head into the final quarter of this pivotal and dramatic year for the energy sector, Catalyst host Shayle Kann takes stock of 2026 so far – and considers what’s to come – in this [[Asset Management Arrangement|AMA]]-style episode. He discusses the year’s biggest stories, the trends that have surprised him the most, and his hot takes on the current energy landscape.
 

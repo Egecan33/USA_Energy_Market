@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2026-09-15'
 duration_min: 56
 episode_url: https://columbiaenergyexchange.libsyn.com/six-months-in-iran-war-widens-as-energy-markets-feel-the-shock
+transcript: '[[Columbia Energy Exchange 2026-09-15 Six Months In Iran War Widens as Energy Markets Feel the Shock (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2026-09-15 · [Listen](https://columbiaenergyexchange.libsyn.com/six-months-in-iran-war-widens-as-energy-markets-feel-the-shock)
+[[Columbia Energy Exchange]] · 2026-09-15 · [Listen](https://columbiaenergyexchange.libsyn.com/six-months-in-iran-war-widens-as-energy-markets-feel-the-shock) · [[Columbia Energy Exchange 2026-09-15 Six Months In Iran War Widens as Energy Markets Feel the Shock (Transcript)|Transcript]]
 
 More than six months into the war with Iran, the Strait of Hormuz crisis continues to cause turmoil in the Gulf region and global energy markets with no apparent end in sight.
 

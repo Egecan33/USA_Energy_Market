@@ -46,8 +46,8 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 ## Stats
 
 - Catalogued episodes: 393
-- Episode notes: 82
-- Transcripts: 79
+- Episode notes: 100
+- Transcripts: 81
 - Mined episodes: 28
 
 ## Episodes
@@ -134,3 +134,21 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 - [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary]]
 - [[C.O.B. Tuesday 2025-03-05 It’s About Keeping Your Eyes On The Horizon Featuring Neil Mehta & Carly]]
 - [[C.O.B. Tuesday 2025-02-26 The Troubled Energy Transition Featuring Dr. Dan Yergin, S&P Global]]
+- [[C.O.B. Tuesday 2025-01-22 Large Hyperscalers Have The Healthiest Balance Sheets Of Any Companies In All]]
+- [[C.O.B. Tuesday 2024-12-04 Don’t Shoot At A Nuclear Power Plant Featuring Director General Rafael]]
+- [[C.O.B. Tuesday 2024-11-27 Let The Value Of Reliability Get Back To The Front Of The Line Where It]]
+- [[C.O.B. Tuesday 2024-10-23 None Of It Matters If You Don’t Have Power Featuring Peter Lake, Former]]
+- [[C.O.B. Tuesday 2024-09-18 If You’re Afraid Of Climate Change AND Nuclear Power, You Have A Math Problem]]
+- [[C.O.B. Tuesday 2024-05-15 The West Is Addicted To Russian Oil & Gas Featuring Alexander Zaslavsky]]
+- [[C.O.B. Tuesday 2024-03-06 Almost No One Understands Load Growth Featuring Jigar Shah, US DOE Loan]]
+- [[C.O.B. Tuesday 2024-02-14 Never Ever Ever Make Yourself An Unreliable Supplier Featuring Fred]]
+- [[C.O.B. Tuesday 2024-01-17 The Era Of Flat Power Demand Is Over Featuring Rob Gramlich, Grid Strategies]]
+- [[C.O.B. Tuesday 2023-11-08 Building The Grid We’ll Leave For Our Grandchildren Featuring Jim Robb, North]]
+- [[C.O.B. Tuesday 2023-09-25 In It For The Long Run Featuring Commissioner Jimmy Glotfelty, Public Utility]]
+- [[C.O.B. Tuesday 2023-06-28 The Reliability Burden Rests Squarely On Us Featuring John Bear, MISO]]
+- [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim]]
+- [[C.O.B. Tuesday 2023-02-27 “Almost Everything You're Proud Of Was Invented Here” Featuring Jigar Shah]]
+- [[C.O.B. Tuesday 2022-12-14 The Bacon of The Grid... Making Everything Else A Little Bit Better With]]
+- [[C.O.B. Tuesday 2022-09-28 The Largest Private Debt Fund In The Energy Space Featuring Jigar Shah, U.S]]
+- [[C.O.B. Tuesday 2022-08-31 Striking The Balance How And Where Will Oil & Gas Producers Deploy Their Cash]]
+- [[C.O.B. Tuesday 2022-05-20 No One Is Focused On Capacity Featuring David Tudor, Associated Electric]]

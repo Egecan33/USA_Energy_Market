@@ -35,6 +35,16 @@ Independent oil market commentators with a pro-hydrocarbon tilt.
 ## Stats
 
 - Catalogued episodes: 180
-- Episode notes: 0
+- Episode notes: 7
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The PetroNerds Podcast 2026-07-27 Energy Security Is National Security Oil, Hormuz, China, and LNG]]
+- [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy]]
+- [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop]]
+- [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices]]
+- [[The PetroNerds Podcast 2025-11-07 Oil Prices, China, and the Economy]]
+- [[The PetroNerds Podcast 2025-10-24 Oil Prices and Geopolitical Risk]]
+- [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton]]

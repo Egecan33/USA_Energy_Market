@@ -5,13 +5,14 @@ show: Oil Ground Up
 date: '2026-08-28'
 duration_min: 55
 episode_url: https://podcasters.spotify.com/pod/show/oilgroundup/episodes/The-Oil-Market-Is-Tighter-Than-It-Looks--David-Wech-e3o16gk
+transcript: '[[Oil Ground Up 2026-08-28 The Oil Market Is Tighter Than It Looks David Wech (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Ground Up]] · 2026-08-28 · [Listen](https://podcasters.spotify.com/pod/show/oilgroundup/episodes/The-Oil-Market-Is-Tighter-Than-It-Looks--David-Wech-e3o16gk)
+[[Oil Ground Up]] · 2026-08-28 · [Listen](https://podcasters.spotify.com/pod/show/oilgroundup/episodes/The-Oil-Market-Is-Tighter-Than-It-Looks--David-Wech-e3o16gk) · [[Oil Ground Up 2026-08-28 The Oil Market Is Tighter Than It Looks David Wech (Transcript)|Transcript]]
 
 Rory Johnston returns to Oil Ground Up with David Wech, Chief Economist at [[Vortexa]], for a deep dive into one of the most complicated oil markets in recent memory. With crude and refined products moving through increasingly opaque trade routes, Rory and David examine what tanker data is actually telling us about oil on water, the Strait of Hormuz, Russian exports, diesel shortages, China and the changing global flow of barrels.
 

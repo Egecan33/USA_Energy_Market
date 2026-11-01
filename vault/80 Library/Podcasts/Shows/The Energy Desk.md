@@ -36,6 +36,11 @@ Risk consultancy marketing to energy buyers.
 ## Stats
 
 - Catalogued episodes: 51
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The Energy Desk 2024-11-18 OPEC v. DOE, A Strong Dollar, & TTF's Premium]]
+- [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics]]

@@ -41,8 +41,8 @@ Independent analyst's show; guests are mainly market participants talking their 
 ## Stats
 
 - Catalogued episodes: 72
-- Episode notes: 20
-- Transcripts: 3
+- Episode notes: 21
+- Transcripts: 7
 - Mined episodes: 2
 
 ## Episodes
@@ -67,3 +67,4 @@ Independent analyst's show; guests are mainly market participants talking their 
 - [[Oil Ground Up 2025-05-06 Adi Imsirovic on OPEC's Dilemma Balancing Production, Demand and an Evolving]]
 - [[Oil Ground Up 2025-04-29 Geopolitical Implications of Natural Gas Supply and Shipping Challenges]]
 - [[Oil Ground Up 2025-03-07 Canadian Energy and LNG Outlook with Josef Schachter]]
+- [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production]]

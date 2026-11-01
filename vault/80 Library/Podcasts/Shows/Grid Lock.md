@@ -38,6 +38,10 @@ Academic host with a consulting practice; several episodes cover non-US grids.
 ## Stats
 
 - Catalogued episodes: 8
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 1
+- Transcripts: 1
 - Mined episodes: 0
+
+## Episodes
+
+- [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid]]

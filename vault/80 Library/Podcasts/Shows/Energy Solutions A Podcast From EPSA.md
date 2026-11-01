@@ -38,6 +38,16 @@ Trade group for competitive power suppliers, so it argues for markets that pay t
 ## Stats
 
 - Catalogued episodes: 78
-- Episode notes: 0
+- Episode notes: 7
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy]]
+- [[Energy Solutions A Podcast From EPSA 2026-06-16 Can the Grid Keep Up A Regional Look at Electric]]
+- [[Energy Solutions A Podcast From EPSA 2026-05-18 “I can't believe my utility bill just doubled.” Rising]]
+- [[Energy Solutions A Podcast From EPSA 2025-10-03 From the Summit to the Grid PJM, States & What’s Next]]
+- [[Energy Solutions A Podcast From EPSA 2025-08-05 Forecasting the Future EIA Data on Electricity, Policy]]
+- [[Energy Solutions A Podcast From EPSA 2025-04-28 EPSA Live Energy Regulators and the Power Surge FERC's]]
+- [[Energy Solutions A Podcast From EPSA 2024-05-15 Former FERC Chair Shares the Scoop on Power Markets]]

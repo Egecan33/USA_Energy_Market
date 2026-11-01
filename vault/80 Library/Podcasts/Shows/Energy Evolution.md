@@ -43,6 +43,24 @@ Price reporter's editorial voice with policymaker and industry guests.
 ## Stats
 
 - Catalogued episodes: 375
-- Episode notes: 0
+- Episode notes: 15
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Energy Evolution 2026-10-27 Challenger chemistry One start-up's bullish take on sodium-ion battery]]
+- [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors]]
+- [[Energy Evolution 2026-08-04 Grid operator PJM juggles reforms as power auction results hit price cap]]
+- [[Energy Evolution 2026-07-01 What California's launch of an extended day-ahead market means for the]]
+- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors]]
+- [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid]]
+- [[Energy Evolution 2026-04-28 Southern Company CEO Chris Womack on AI, power demand and affordability]]
+- [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and]]
+- [[Energy Evolution 2026-03-10 PG&E's endeavor to make electrification easier]]
+- [[Energy Evolution 2026-02-19 Big Oil's offshore wind dilemma]]
+- [[Energy Evolution 2026-01-27 From data centers to EVs to wind turbines Copper's critical role in the age]]
+- [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand]]
+- [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids]]
+- [[Energy Evolution 2024-11-08 X-energy CEO talks small nuclear reactors, partnership with Amazon]]
+- [[Energy Evolution 2024-05-31 Microreactors promise nuclear power anywhere, deliverable by truck]]

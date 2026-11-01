@@ -38,6 +38,17 @@ Trade media; some episodes are sponsored.
 ## Stats
 
 - Catalogued episodes: 230
-- Episode notes: 0
+- Episode notes: 8
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[The Data Center Frontier Show 2026-03-03 Powering AI When the Grid Can’t The New Behind-the-Meter]]
+- [[The Data Center Frontier Show 2025-12-12 Beyond the Grid Natural Gas, Speed, and the New Data Center]]
+- [[The Data Center Frontier Show 2025-12-09 Bridging the Data Center Power Gap Utilities, On-Site Power]]
+- [[The Data Center Frontier Show 2025-05-29 Powering the Future with Fuel Cells A Deep Dive into On-Site]]
+- [[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy]]
+- [[The Data Center Frontier Show 2025-02-11 Phill Lawson-Shanks, Chief Innovation Officer, Aligned Data]]
+- [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW]]
+- [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding]]

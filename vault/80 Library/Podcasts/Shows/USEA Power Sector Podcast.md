@@ -41,8 +41,8 @@ Association of energy organizations, so guests are often members and sponsors.
 ## Stats
 
 - Catalogued episodes: 327
-- Episode notes: 28
-- Transcripts: 26
+- Episode notes: 39
+- Transcripts: 27
 - Mined episodes: 6
 
 ## Episodes
@@ -75,3 +75,14 @@ Association of energy organizations, so guests are often members and sponsors.
 - [[USEA Power Sector Podcast 2025-04-15 USEA Power Sector Podcast Episode 130 American Clean Power Pacific]]
 - [[USEA Power Sector Podcast 2025-04-03 USEA Power Sector Podcast 127 Palmetto Chief Government Affairs]]
 - [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition]]
+- [[USEA Power Sector Podcast 2025-02-18 USEA Power Sector Podcast Episode 114 GridPolicy CEO & Former FERC]]
+- [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research]]
+- [[USEA Power Sector Podcast 2024-10-11 USEA Power Sector Podcast Episode 84 R Street Energy &]]
+- [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council]]
+- [[USEA Power Sector Podcast 2024-05-15 USEA Power Sector Podcast Episode 44 ACP Senior Director of Energy]]
+- [[USEA Power Sector Podcast 2024-04-10 USEA Power Sector Podcast Episode 34 California Independent System]]
+- [[USEA Power Sector Podcast 2024-03-28 USEA Power Sector Podcast Episode 21 Senior Vice President and]]
+- [[USEA Power Sector Podcast 2024-01-24 USEA Power Sector Podcast Episode 12 Former FERC Chair Jon]]
+- [[USEA Power Sector Podcast 2024-01-10 USEA Power Sector Podcast Episode 11 Transmission Insights & FERC]]
+- [[USEA Power Sector Podcast 2023-12-06 USEA Power Sector Podcast Episode 6 New Approaches to Address the]]
+- [[USEA Power Sector Podcast 2023-11-29 USEA Power Sector Podcast Episode 5 Why Virtual Power Plants Can]]

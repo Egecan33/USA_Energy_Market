@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-07-01'
 duration_min: 38
 episode_url: https://traffic.megaphone.fm/PSMI1239623090.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-07-01 Inside the most sophisticated plan for solar geoengineering (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-07-01 · [Listen](https://traffic.megaphone.fm/PSMI1239623090.mp3)
+[[Catalyst with Shayle Kann]] · 2026-07-01 · [Listen](https://traffic.megaphone.fm/PSMI1239623090.mp3) · [[Catalyst with Shayle Kann 2026-07-01 Inside the most sophisticated plan for solar geoengineering (Transcript)|Transcript]]
 
 One of the biggest challenges with technologies that reduce greenhouse gas emissions is that they require mass adoption. Solar radiation management (SRM) has the opposite problem.
 

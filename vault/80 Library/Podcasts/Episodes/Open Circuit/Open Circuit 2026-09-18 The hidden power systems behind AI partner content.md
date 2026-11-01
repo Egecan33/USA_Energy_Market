@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-09-18'
 duration_min: 27
 episode_url: https://traffic.megaphone.fm/PSMI1865059036.mp3
+transcript: '[[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-09-18 · [Listen](https://traffic.megaphone.fm/PSMI1865059036.mp3)
+[[Open Circuit]] · 2026-09-18 · [Listen](https://traffic.megaphone.fm/PSMI1865059036.mp3) · [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)|Transcript]]
 
 Data centers are known for their hulking exteriors, rows of blinking servers, and massive cooling equipment. But there’s an entire ecosystem no one gets to see: the electrical architecture that sits between the power source and the GPUs.
 

@@ -46,8 +46,8 @@ Climate-focused publication, openly pro-transition; some episodes are climate po
 ## Stats
 
 - Catalogued episodes: 158
-- Episode notes: 40
-- Transcripts: 3
+- Episode notes: 49
+- Transcripts: 8
 - Mined episodes: 1
 
 ## Episodes
@@ -92,3 +92,12 @@ Climate-focused publication, openly pro-transition; some episodes are climate po
 - [[Shift Key with Robinson Meyer 2025-03-12 How Trump Has All But Halted Offshore Wind]]
 - [[Shift Key with Robinson Meyer 2025-03-05 Why Solar Might Be Better Off Than You Think]]
 - [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’]]
+- [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested]]
+- [[Shift Key with Robinson Meyer 2024-10-16 Talking Permitting Reform, Trade, and More With Biden’s Top]]
+- [[Shift Key with Robinson Meyer 2024-09-11 A Beginner’s Guide to the Interconnection Queue]]
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform]]
+- [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America]]
+- [[Shift Key with Robinson Meyer 2024-06-05 How California Broke Its Electricity Bills]]
+- [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar]]
+- [[Shift Key with Robinson Meyer 2024-03-06 Does Rooftop Solar Actually Help the Climate]]
+- [[Shift Key with Robinson Meyer 2024-02-14 Has Offshore Wind Finally Hit Rock Bottom]]

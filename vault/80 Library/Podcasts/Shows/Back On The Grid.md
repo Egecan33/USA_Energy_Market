@@ -43,6 +43,11 @@ Independent solo show, so it is one person's reading of the market.
 ## Stats
 
 - Catalogued episodes: 15
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Back On The Grid 2025-10-27 PJM Is Dead]]
+- [[Back On The Grid 2024-10-09 Power Plant Retirements and Demand Response]]

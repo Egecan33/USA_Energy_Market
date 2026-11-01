@@ -36,6 +36,10 @@ Practitioner community that favors distributed energy; 6 of 87 items are paid pr
 ## Stats
 
 - Catalogued episodes: 87
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[DER Task Force 2024-08-16 WTF is ELCC with the man who predicted the PJM capacity price spikes, Nic]]

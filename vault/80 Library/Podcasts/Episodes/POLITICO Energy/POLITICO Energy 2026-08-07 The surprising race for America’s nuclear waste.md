@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-08-07'
 duration_min: 13
 episode_url: https://traffic.megaphone.fm/POLL1493332571.mp3
+transcript: '[[POLITICO Energy 2026-08-07 The surprising race for America’s nuclear waste (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-08-07 · [Listen](https://traffic.megaphone.fm/POLL1493332571.mp3)
+[[POLITICO Energy]] · 2026-08-07 · [Listen](https://traffic.megaphone.fm/POLL1493332571.mp3) · [[POLITICO Energy 2026-08-07 The surprising race for America’s nuclear waste (Transcript)|Transcript]]
 
 For decades, nuclear waste was considered one of the biggest political liabilities in American energy policy. Now, Republican-led states are competing to host projects that could eventually bring more nuclear waste home. POLITICO's Nico Portuondo explains why states are embracing what was once politically untouchable and what it all says about the changing politics of nuclear power in America. Plus, Senate negotiators have pushed back their permitting reform deal deadline, and Virginia Gov. [[Abigail Spanberger]] will formally intervene in [[NextEra Energy]]'s proposed $67 billion takeover of [[Dominion Energy]].
 

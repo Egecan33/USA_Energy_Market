@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2026-07-23'
 duration_min: 17
 episode_url: https://hubflow.podbean.com/e/heat-wave-bear-market-inside-the-us-natural-gas-summer-paradox/
+transcript: '[[NGI''s Hub & Flow 2026-07-23 Heat Wave Bear Market Inside the US Natural Gas Summer Paradox (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2026-07-23 · [Listen](https://hubflow.podbean.com/e/heat-wave-bear-market-inside-the-us-natural-gas-summer-paradox/)
+[[NGI's Hub & Flow]] · 2026-07-23 · [Listen](https://hubflow.podbean.com/e/heat-wave-bear-market-inside-the-us-natural-gas-summer-paradox/) · [[NGI's Hub & Flow 2026-07-23 Heat Wave Bear Market Inside the US Natural Gas Summer Paradox (Transcript)|Transcript]]
 
 For much of mid-2026, sweltering summer heat waves and soaring electricity demand across the United States failed to ignite a sustained rally in natural gas pricing, with [[NYMEX Henry Hub Natural Gas Futures|Henry Hub futures]] continuing to face downward pressure. While conventional wisdom points to hot weather driving up [[Front-Month Contract|prompt month]] contracts, expanding renewable generation and stubborn [[Associated Natural Gas|associated gas]] production from oil-heavy basins have steadily altered summer supply-demand balances. As total US storage inventories hover comfortably above historical averages ahead of peak hurricane season, the market faces a delicate balancing act: Can growing [[Feedgas|LNG feedgas]] demand and future [[Computational Load|data center load]] offset an influx of gassier supply, or could infrastructure limits cap upside potential heading into winter?
 

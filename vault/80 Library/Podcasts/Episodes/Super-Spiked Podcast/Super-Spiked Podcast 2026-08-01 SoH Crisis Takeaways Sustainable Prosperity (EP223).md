@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2026-08-01'
 duration_min: 18
 episode_url: https://arjunmurti.substack.com/p/soh-crisis-takeaways-sustainable
+transcript: '[[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Super-Spiked Podcast]] · 2026-08-01 · [Listen](https://arjunmurti.substack.com/p/soh-crisis-takeaways-sustainable)
+[[Super-Spiked Podcast]] · 2026-08-01 · [Listen](https://arjunmurti.substack.com/p/soh-crisis-takeaways-sustainable) · [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)|Transcript]]
 
 We are now recording an audio version of written posts that we will upload to [[Apple]], Spotify, and YouTube, which you can listen to by clicking the play button above.
 

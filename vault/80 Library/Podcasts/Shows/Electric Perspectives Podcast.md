@@ -36,6 +36,11 @@ Trade group for investor-owned utilities, so it carries their view.
 ## Stats
 
 - Catalogued episodes: 100
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Electric Perspectives Podcast 2026-05-07 U.S. Reps. Bruce Westerman and Scott Peters on Permitting]]
+- [[Electric Perspectives Podcast 2025-06-26 EEI 2025 Highlights Grid Resilience, Energy Affordability, and]]

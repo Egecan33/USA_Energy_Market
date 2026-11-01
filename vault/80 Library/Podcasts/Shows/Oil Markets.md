@@ -34,8 +34,8 @@ Price reporter's editorial view that also promotes S&P assessments.
 ## Stats
 
 - Catalogued episodes: 543
-- Episode notes: 17
-- Transcripts: 1
+- Episode notes: 45
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes
@@ -57,3 +57,31 @@ Price reporter's editorial view that also promotes S&P assessments.
 - [[Oil Markets 2025-05-08 Guyana shakes up oil markets as Yellowtail emerges]]
 - [[Oil Markets 2025-04-24 From tariffs to OPEC+ output increase – how will Asia navigate through the]]
 - [[Oil Markets 2025-04-10 More players bring competition to Brazil's refined products markets]]
+- [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war]]
+- [[Oil Markets 2025-01-31 New sanctions on tankers and implications for China and India's oil imports]]
+- [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns]]
+- [[Oil Markets 2024-10-31 Permian production and potential pipeline pileups]]
+- [[Oil Markets 2024-09-26 Oil demand in India and China A tale of two nations in the New Energy age]]
+- [[Oil Markets 2024-05-02 WTI Midland's inclusion into Dated Brent, one year on]]
+- [[Oil Markets 2024-04-11 The price of delaying the US' Strategic Petroleum Reserve refill]]
+- [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek]]
+- [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition]]
+- [[Oil Markets 2024-03-21 Russia's oil market under pressure from tighter sanctions, refinery attacks]]
+- [[Oil Markets 2023-09-21 How high can it go Crude market tightness sparks oil price surge]]
+- [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1)]]
+- [[Oil Markets 2023-06-22 As Asian crude import mix evolves, how relevant are OPEC's cuts still]]
+- [[Oil Markets 2023-05-18 Dangote Refinery Is Africa's largest refinery finally ready]]
+- [[Oil Markets 2023-05-04 Making crude oil history WTI Midland cargoes join Brent benchmark]]
+- [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets]]
+- [[Oil Markets 2023-02-16 Boom in US crude exports WTI Midland flows to Europe set to soar]]
+- [[Oil Markets 2022-09-29 European and African crude oil markets learning to live with reduced supply]]
+- [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost]]
+- [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022]]
+- [[Oil Markets 2021-09-02 Destruction, power outages caused by Ida disrupt oil market]]
+- [[Oil Markets 2020-08-06 Where next for oil prices as OPEC eases cuts]]
+- [[Oil Markets 2020-06-30 Asia's ample US crude imports in H1 unlikely to rattle OPEC producers]]
+- [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off]]
+- [[Oil Markets 2019-03-28 Dated Brent crude oil grades feel impact of strong buying interest]]
+- [[Oil Markets 2017-05-16 What can the oil market expect at the OPEC meeting in Vienna]]
+- [[Oil Markets 2017-04-24 Asian buyers become major players in European crude oil markets]]
+- [[Oil Markets 2017-04-13 May a big month for Iran amid rising crude oil output]]

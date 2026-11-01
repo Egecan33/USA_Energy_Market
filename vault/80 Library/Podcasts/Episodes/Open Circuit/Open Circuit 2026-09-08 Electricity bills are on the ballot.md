@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-09-08'
 duration_min: 30
 episode_url: https://traffic.megaphone.fm/PSMI3429266154.mp3
+transcript: '[[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-09-08 · [Listen](https://traffic.megaphone.fm/PSMI3429266154.mp3)
+[[Open Circuit]] · 2026-09-08 · [Listen](https://traffic.megaphone.fm/PSMI3429266154.mp3) · [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)|Transcript]]
 
 Electricity prices have become a central storyline in upcoming U.S. elections. All over the country, Americans are finding it harder to pay their bills, and they’re getting increasingly cynical about utilities and data centers.
 

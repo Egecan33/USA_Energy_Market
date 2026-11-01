@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-08-20'
 duration_min: 42
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-08-20 Who Pays for Wildfire Prevention If You’re in California, You (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-08-20 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-08-20 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-08-20 Who Pays for Wildfire Prevention If You’re in California, You (Transcript)|Transcript]]
 
 California now has the most expensive electricity in the continental United States. It also has expensive housing … and an increasingly broken home insurance market.
 

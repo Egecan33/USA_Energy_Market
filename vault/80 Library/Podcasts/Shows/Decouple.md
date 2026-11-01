@@ -42,6 +42,10 @@ Openly pro-nuclear host; some episodes drift into industrial politics.
 ## Stats
 
 - Catalogued episodes: 333
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About]]

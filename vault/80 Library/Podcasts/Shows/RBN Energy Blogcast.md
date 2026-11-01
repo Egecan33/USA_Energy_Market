@@ -34,12 +34,13 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 ## Stats
 
 - Catalogued episodes: 300
-- Episode notes: 122
-- Transcripts: 11
+- Episode notes: 133
+- Transcripts: 36
 - Mined episodes: 5
 
 ## Episodes
 
+- [[RBN Energy Blogcast 2026-10-26 Movin’ On – Fractionation, Storage and Exports Keep Permian NGLs Flowing]]
 - [[RBN Energy Blogcast 2026-10-23 Long Time – Why Brownfield Projects Have an Edge in the Ongoing Gulf]]
 - [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for]]
 - [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline]]
@@ -48,6 +49,7 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 - [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target]]
 - [[RBN Energy Blogcast 2026-10-07 Cracking the Code – What 2026’s Record Crack Spreads Tell Us About]]
 - [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping]]
+- [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing]]
 - [[RBN Energy Blogcast 2026-10-02 Black Cat – In Mexico, an Esentia Gas Pipeline Deal Puts a Spotlight on]]
 - [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to]]
 - [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But]]
@@ -62,8 +64,10 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 - [[RBN Energy Blogcast 2026-09-01 Connection – Enbridge’s Deal with Salt Creek Helps Connect Deeper to]]
 - [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos]]
 - [[RBN Energy Blogcast 2026-08-24 Fly Like An Eagle – Second Wave of Natural Gas Pipelines Has the Permian]]
+- [[RBN Energy Blogcast 2026-08-21 Shut Up and Drive – More LNG Export Capacity Is on the Way Along the]]
 - [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with]]
 - [[RBN Energy Blogcast 2026-08-14 Fly Like An Eagle – With New Permian Takeaway Capacity Coming Online]]
+- [[RBN Energy Blogcast 2026-08-13 Shut Up and Drive – Slow to Start on LNG Exports, Canada Now Has Its]]
 - [[RBN Energy Blogcast 2026-08-05 Unstoppable Momentum – What Williams Gains From Its Acquisition of]]
 - [[RBN Energy Blogcast 2026-08-03 Jambalaya on the Bayou – A Drill Down Report on Louisiana’s Crude Oil]]
 - [[RBN Energy Blogcast 2026-07-31 Go With The Flow – Major Changes Disrupting Global Crude Oil and Refined]]
@@ -85,17 +89,23 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 - [[RBN Energy Blogcast 2026-06-11 What’s Left – Delfin Floating LNG Joins the Growing List of Gulf Coast]]
 - [[RBN Energy Blogcast 2026-06-10 Start Me Up – As Venezuela Ramps Up Crude Oil Output, More Barrels]]
 - [[RBN Energy Blogcast 2026-06-09 Calling All NGLs – Permian’s ‘Wellhead-to-Water’ Midstreamers Dominate]]
+- [[RBN Energy Blogcast 2026-06-05 What's Left – Commonwealth, Delfin LNG Add to Wave of U.S. Projects; Are]]
+- [[RBN Energy Blogcast 2026-06-04 Know When to Hold ’Em – U.S. E&Ps Eschew Capex Increases Despite Oil]]
 - [[RBN Energy Blogcast 2026-06-03 Calling All NGLs – Permian’s Rising NGL Output Spurs Another Round of]]
 - [[RBN Energy Blogcast 2026-05-27 Canary in a Coal Mine – The UAE’s OPEC Exit Has Ramifications for Global]]
+- [[RBN Energy Blogcast 2026-05-22 Heat of the Moment — Oil and Gas Prices Supercharge Q1 2026 E&P Results]]
 - [[RBN Energy Blogcast 2026-05-20 We Are the Champions – NextEra Energy Dominion Combo May Accelerate]]
+- [[RBN Energy Blogcast 2026-05-14 Keep Pushin’ – Venezuela’s Crude Oil Terminals Need Minor Fixes, Major]]
 - [[RBN Energy Blogcast 2026-05-11 How High – Surge in U.S. Crude Exports Ups Estimates of What Gulf Coast]]
 - [[RBN Energy Blogcast 2026-05-08 Double-Edged Sword – Refinery ‘Capacity Creep,’ Falling Inventories May]]
 - [[RBN Energy Blogcast 2026-05-06 Don’t You (Forget About Me) – Crude Oil Hogs the Spotlight, But]]
 - [[RBN Energy Blogcast 2026-05-04 Closer to the Heart – Shell’s ARC Resources Deal Affirms Focus on]]
 - [[RBN Energy Blogcast 2026-05-01 The Big Picture – The Coming Battle for Gas Between LNG Exports and]]
 - [[RBN Energy Blogcast 2026-04-30 Two Out of Three Ain’t Bad – U.S. and European Refineries Thriving So]]
+- [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects]]
 - [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian]]
 - [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With]]
+- [[RBN Energy Blogcast 2026-04-09 Eyes of the Ranger – How the Iran War Reshapes Global Gas and LNG This]]
 - [[RBN Energy Blogcast 2026-04-07 Long Time Comin’ – More Permian Gas Takeaway Is Coming. What About]]
 - [[RBN Energy Blogcast 2026-04-06 Upgrade U – Upgrader Repairs Could Offer Surest Route to Higher]]
 - [[RBN Energy Blogcast 2026-04-01 Save Room – More Natural Gas Storage Capacity Planned to Serve Gulf]]
@@ -116,6 +126,7 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 - [[RBN Energy Blogcast 2026-02-10 Fuel – The Pipelines, Tankers and Trucks That Move Refined Products to]]
 - [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas]]
 - [[RBN Energy Blogcast 2026-02-04 Bits and Pieces – LNG Exports, Data Centers Have North American Natural]]
+- [[RBN Energy Blogcast 2026-02-02 A Little Bit More – A Big Push Is On to Pipe More PADD 2 Refined]]
 - [[RBN Energy Blogcast 2026-01-26 Southbound – New Pipelines Push More Haynesville Natural Gas South to]]
 - [[RBN Energy Blogcast 2026-01-21 Private Dancers – Mexico’s Planned Gas-Fired Plants, LNG Export Capacity]]
 - [[RBN Energy Blogcast 2026-01-20 What’s Up - AltaGas Upsizes Midstream Infrastructure as Western Canadian]]

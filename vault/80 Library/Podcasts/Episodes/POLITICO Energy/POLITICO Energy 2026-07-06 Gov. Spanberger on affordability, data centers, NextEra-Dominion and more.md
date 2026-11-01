@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-07-06'
 duration_min: 26
 episode_url: https://traffic.megaphone.fm/POLL9211077225.mp3
+transcript: '[[POLITICO Energy 2026-07-06 Gov. Spanberger on affordability, data centers, NextEra-Dominion and more (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-07-06 · [Listen](https://traffic.megaphone.fm/POLL9211077225.mp3)
+[[POLITICO Energy]] · 2026-07-06 · [Listen](https://traffic.megaphone.fm/POLL9211077225.mp3) · [[POLITICO Energy 2026-07-06 Gov. Spanberger on affordability, data centers, NextEra-Dominion and more (Transcript)|Transcript]]
 
 Today, POLITICO Energy host Josh Siegel sits down for an extended interview with Democratic Gov. [[Abigail Spanberger]] of Virginia. They discuss the state's first-of-its-kind [[Data Center|data center]] energy tax, her affordability agenda and the Democratic party's energy and climate messaging ahead of the midterm elections.
 

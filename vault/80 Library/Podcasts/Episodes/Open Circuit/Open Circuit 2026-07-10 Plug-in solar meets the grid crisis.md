@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-07-10'
 duration_min: 61
 episode_url: https://traffic.megaphone.fm/PSMI6270511182.mp3
+transcript: '[[Open Circuit 2026-07-10 Plug-in solar meets the grid crisis (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-07-10 · [Listen](https://traffic.megaphone.fm/PSMI6270511182.mp3)
+[[Open Circuit]] · 2026-07-10 · [Listen](https://traffic.megaphone.fm/PSMI6270511182.mp3) · [[Open Circuit 2026-07-10 Plug-in solar meets the grid crisis (Transcript)|Transcript]]
 
 America turned 250 years old last week. While local leaders were busy organizing parades, re-enactments, and flyovers, grid operators and emergency officials were dealing with something else entirely: a heat dome settled over the eastern U.S.
 

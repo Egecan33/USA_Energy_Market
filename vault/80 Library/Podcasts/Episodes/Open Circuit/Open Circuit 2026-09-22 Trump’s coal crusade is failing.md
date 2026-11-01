@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-09-22'
 duration_min: 52
 episode_url: https://traffic.megaphone.fm/PSMI7724257822.mp3
+transcript: '[[Open Circuit 2026-09-22 Trump’s coal crusade is failing (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-09-22 · [Listen](https://traffic.megaphone.fm/PSMI7724257822.mp3)
+[[Open Circuit]] · 2026-09-22 · [Listen](https://traffic.megaphone.fm/PSMI7724257822.mp3) · [[Open Circuit 2026-09-22 Trump’s coal crusade is failing (Transcript)|Transcript]]
 
 The biggest story in Washington is [[Donald Trump|President Trump]]'s rejection of AI safety [[Frequency Regulation|regulation]]. But the White House is waging an equally consequential regulatory battle against carbon regulations.
 

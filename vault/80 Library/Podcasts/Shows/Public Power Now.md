@@ -36,6 +36,15 @@ updated: '2026-11-02'
 ## Stats
 
 - Catalogued episodes: 298
-- Episode notes: 0
+- Episode notes: 6
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan]]
+- [[Public Power Now 2026-05-04 MISO President and CEO Discusses Large Load Growth, Details How MISO is]]
+- [[Public Power Now 2025-07-14 Key Takeaways from Groton Electric Light Department Time-of-Use Rate Case]]
+- [[Public Power Now 2025-03-24 FERC Chairman Mark Christie Discusses Priorities, Details Concerns Tied to]]
+- [[Public Power Now 2024-09-02 Battery Energy Storage System Project, Reliability Efforts Detailed by]]
+- [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from]]

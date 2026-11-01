@@ -41,6 +41,10 @@ Law firm marketing to storage developers and investors.
 ## Stats
 
 - Catalogued episodes: 59
-- Episode notes: 0
+- Episode notes: 1
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance]]

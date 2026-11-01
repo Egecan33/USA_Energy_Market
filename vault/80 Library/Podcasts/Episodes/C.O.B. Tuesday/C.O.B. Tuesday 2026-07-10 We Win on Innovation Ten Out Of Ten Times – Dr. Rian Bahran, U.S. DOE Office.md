@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2026-07-10'
 duration_min: 64
 episode_url: https://www.buzzsprout.com/1120160/episodes/19472972-we-win-on-innovation-ten-out-of-ten-times-dr-rian-bahran-u-s-doe-office-of-nuclear-energy.mp3
+transcript: '[[C.O.B. Tuesday 2026-07-10 We Win on Innovation Ten Out Of Ten Times – Dr. Rian Bahran, U.S. DOE Office (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2026-07-10 · [Listen](https://www.buzzsprout.com/1120160/episodes/19472972-we-win-on-innovation-ten-out-of-ten-times-dr-rian-bahran-u-s-doe-office-of-nuclear-energy.mp3)
+[[C.O.B. Tuesday]] · 2026-07-10 · [Listen](https://www.buzzsprout.com/1120160/episodes/19472972-we-win-on-innovation-ten-out-of-ten-times-dr-rian-bahran-u-s-doe-office-of-nuclear-energy.mp3) · [[C.O.B. Tuesday 2026-07-10 We Win on Innovation Ten Out Of Ten Times – Dr. Rian Bahran, U.S. DOE Office (Transcript)|Transcript]]
 
 With the recent wave of milestones across the U.S. nuclear sector, we were eager to better understand what these achievements mean for the future of advanced reactors. Over the past month, [[Antares]], Valar Atomics, Deployable Energy, and Aalo Atomics each achieved criticality, an important technical milestone, through the [[US Department of Energy|Department of Energy]]'s Reactor Pilot Program (RPP) and Nuclear Energy Launch Pad. To help us put these milestones into context, we were delighted to host Dr. Rian Bahran, Deputy Assistant Secretary for Nuclear Reactors in the U.S. Department of Energy’s Office of Nuclear Energy. Rian oversees the Department's portfolio for advanced reactor research, demonstration, and deployment, and is a career member of the Senior Executive Service who has served under both the Biden and Trump Administrations. We were thrilled to visit with Rian to "demystify" the latest developments in U.S. nuclear and discuss what still needs to happen before these technologies reach commercial scale.
 

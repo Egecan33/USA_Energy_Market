@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-08-03'
 duration_min: 33
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-08-03 Permitting Reform, Data Centers, and More With Senator (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-08-03 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-08-03 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-08-03 Permitting Reform, Data Centers, and More With Senator (Transcript)|Transcript]]
 
 The Democratic Party’s climate and energy policy is at a difficult moment. Over the past year and a half, the Trump administration has attacked solar and wind energy, started an inflationary war, and repealed key parts of the [[Inflation Reduction Act]]. And about a year and a half from now, Democrats will pick a presidential candidate and pitch their energy and climate policies to voters again.
 

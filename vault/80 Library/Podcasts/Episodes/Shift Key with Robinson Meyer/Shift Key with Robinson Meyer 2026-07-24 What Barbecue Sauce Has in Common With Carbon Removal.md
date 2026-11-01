@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-07-24'
 duration_min: 64
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-07-24 What Barbecue Sauce Has in Common With Carbon Removal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-07-24 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-07-24 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-07-24 What Barbecue Sauce Has in Common With Carbon Removal (Transcript)|Transcript]]
 
 Charm Industrial is a climate tech company that takes biomass and converts it into a heavy, carbon-rich oil that can be injected underground, transmuting and storing the greenhouse gas far from the atmosphere. They’re scaling up fast and recently announced a new $20 million debt facility with JP Morgan; the bank also agreed to buy more than 60,000 tons worth of removals from them.
 

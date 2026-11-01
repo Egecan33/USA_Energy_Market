@@ -37,6 +37,11 @@ Run by a clean energy investor.
 ## Stats
 
 - Catalogued episodes: 144
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[Experts Only 2026-04-09 138 The Electricity Affordability Challenge with Allison Clements]]
+- [[Experts Only 2026-02-20 135 Understand The Battle over Energy Affordability with the former Secretary]]

@@ -46,6 +46,13 @@ Community for utility professionals, with sponsored content.
 ## Stats
 
 - Catalogued episodes: 329
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 4
+- Transcripts: 4
 - Mined episodes: 0
+
+## Episodes
+
+- [[Energy Central 2026-09-25 Why Utilities Are Turning to DERs as Power Demand Surges]]
+- [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity]]
+- [[Energy Central 2026-07-28 Can Data Centers Actually Lower Your Electric Bill]]
+- [[Energy Central 2026-06-25 Can DERs save the power grid]]

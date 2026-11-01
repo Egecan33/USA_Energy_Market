@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-09-03'
 duration_min: 48
 episode_url: https://traffic.megaphone.fm/PSMI1289665067.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-09-03 · [Listen](https://traffic.megaphone.fm/PSMI1289665067.mp3)
+[[Catalyst with Shayle Kann]] · 2026-09-03 · [Listen](https://traffic.megaphone.fm/PSMI1289665067.mp3) · [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)|Transcript]]
 
 In their early days, data centers were largely welcomed by communities who saw their arrival as an economic boost. Today as concerns around noise levels, power prices, water use, and AI grow, they face fierce opposition.
 

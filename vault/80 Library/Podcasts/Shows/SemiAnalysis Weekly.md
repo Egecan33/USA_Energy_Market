@@ -45,6 +45,11 @@ Semiconductor research firm selling to AI investors, so it sees power through co
 ## Stats
 
 - Catalogued episodes: 42
-- Episode notes: 0
+- Episode notes: 2
 - Transcripts: 0
 - Mined episodes: 0
+
+## Episodes
+
+- [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again]]
+- [[SemiAnalysis Weekly 2026-03-05 Ep. 004 - The Impact of AI Datacenters On Consumer Power Costs]]

@@ -21,7 +21,7 @@ created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-Emily Bartholomew Fisher, Richard P. O’Neill, Michael C. Ferris (2008). *[[Topology Optimization|Optimal Transmission Switching]]*. IEEE Transactions on Power Systems.
+Emily Bartholomew Fisher, Richard P. O’Neill, Michael C. Ferris (2008). *Optimal [[Topology Optimization|Transmission Switching]]*. IEEE Transactions on Power Systems.
 
 [doi:10.1109/tpwrs.2008.922256](https://doi.org/10.1109/tpwrs.2008.922256)
 

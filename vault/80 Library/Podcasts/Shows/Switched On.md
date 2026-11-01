@@ -45,6 +45,12 @@ Paid research provider promoting its notes, transition-minded.
 ## Stats
 
 - Catalogued episodes: 324
-- Episode notes: 0
-- Transcripts: 0
+- Episode notes: 3
+- Transcripts: 3
 - Mined episodes: 0
+
+## Episodes
+
+- [[Switched On 2026-05-07 Data Centers and the Future of Energy Storage]]
+- [[Switched On 2026-04-15 PJM Grapples With Data Center Load and Supply Gaps]]
+- [[Switched On 2024-05-30 Rooftop Solar Boom Turns Australian Power Prices Red]]

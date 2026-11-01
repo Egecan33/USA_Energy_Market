@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-08-10'
 duration_min: 27
 episode_url: https://traffic.megaphone.fm/POLL4291049432.mp3
+transcript: '[[POLITICO Energy 2026-08-10 One of America''s biggest utility CEOs on the electricity bill crisis (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-08-10 · [Listen](https://traffic.megaphone.fm/POLL4291049432.mp3)
+[[POLITICO Energy]] · 2026-08-10 · [Listen](https://traffic.megaphone.fm/POLL4291049432.mp3) · [[POLITICO Energy 2026-08-10 One of America's biggest utility CEOs on the electricity bill crisis (Transcript)|Transcript]]
 
 Today, POLITICO Energy host Zack Colman sits down for an extended interview with Calvin Butler, president and CEO of [[Exelon|Exelon Corporation]], the nation's largest regulated electric utility company serving nearly 11 million customers across the Mid-Atlantic and Midwest. They discuss why utility bills keep rising, the growing strain on America’s power grid, and how utilities are responding to growing public frustration over affordability.
 
