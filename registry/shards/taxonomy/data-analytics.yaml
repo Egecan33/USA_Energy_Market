@@ -1,0 +1,779 @@
+# Vocabulary of the data-analytics pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym out of
+# prose matching where it has another common meaning in this vault. Survey forms, datasets and
+# software sit under concepts because the entity kinds do not cover them.
+
+concepts:
+  # Federal forms and datasets
+  - name: Electric Quarterly Report
+    aliases: [EQR, FERC EQR, Electric Quarterly Reports]
+    definition: "FERC's quarterly filing in which wholesale sellers report contract terms and transaction prices, excluding sales within ERCOT, Alaska and Hawaii."
+  - name: Annual Electric Generator Report
+    aliases: [EIA-860, Form EIA-860]
+    definition: "EIA's annual census of US generators of 1 MW or more, recording capacity, status, technology, cooling, environmental equipment and planned units."
+  - name: Monthly Electric Generator Inventory
+    aliases: [EIA-860M, Form EIA-860M]
+    definition: "EIA's monthly update of generator status, used to track units due online or due to retire within 12 months."
+  - name: State Level Generator Air Permit Inventory Report
+    aliases: [EIA-860S, Form EIA-860S]
+    definition: "EIA's voluntary inventory of state and local air permits, built to find backup generators missing from the EIA-860 sampling frame."
+  - name: Annual Electric Power Industry Report
+    aliases: [EIA-861, Form EIA-861, EIA-861M, EIA-861S]
+    definition: "EIA's utility-level survey of retail sales, revenue, customers, demand response and efficiency."
+  - name: Power Plant Operations Report
+    aliases: [EIA-923, Form EIA-923]
+    definition: "EIA's plant-level survey of generation, fuel consumption, fuel stocks and fuel cost and quality, by prime mover and fuel."
+  - name: Hourly and Daily Balancing Authority Operations Report
+    aliases: [EIA-930, Form EIA-930, EIA-930A]
+    definition: "EIA's form requiring each balancing authority to report hourly demand, day-ahead forecast, net generation by fuel and interchange."
+  - name: Hourly Electric Grid Monitor
+    aliases: [Grid Monitor, EIA Grid Monitor]
+    definition: "EIA's public site and bulk files that publish Form EIA-930 data, carrying raw, imputed and adjusted columns side by side."
+  - name: FERC Form 1
+    aliases: [Form 1, Annual Report of Major Electric Utilities]
+    definition: "The annual financial report filed by major electric utilities and licensees, giving rate base, operating cost and plant cost detail."
+  - name: FERC Form 714
+    aliases: [Form 714, FERC-714]
+    definition: "The annual filing by balancing authorities and planning areas of hourly demand history and load forecasts."
+  - name: Continuous Emissions Monitoring System
+    aliases: [CEMS, EPA CEMS]
+    definition: "Stack and fuel monitoring required of covered units, which yields hourly gross load, heat input and emissions by unit."
+  - name: Clean Air Markets Program Data
+    aliases: [CAMPD]
+    definition: "EPA's public portal and API for hourly unit emissions, compliance and allowance data."
+  - name: Emissions and Generation Resource Integrated Database
+    aliases: [eGRID]
+    definition: "EPA's plant and regional database of generation and emission rates."
+  - name: Annual Energy Outlook
+    aliases: [AEO, AEO2026, AEO2025]
+    definition: "EIA's long-term scenario suite built on NEMS, which EIA describes as alternative futures analysis and not a set of predictions."
+  - name: Short-Term Energy Outlook
+    aliases: [STEO]
+    definition: "EIA's monthly forecast of US energy supply, demand and prices over the next one to two years."
+  - name: Electric Power Monthly
+    aliases: [EPM]
+    definition: "EIA's monthly report of generation, consumption, sales, price and capacity, published about two months after the data month."
+  - name: Greenhouse Gas Reporting Program
+    aliases: [GHGRP]
+    definition: "EPA's annual facility-level emissions reporting program, which EPA proposed in September 2025 to narrow sharply."
+  - name: Commitments of Traders Report
+    aliases: [COT, Commitments of Traders, COT report]
+    definition: "The CFTC's weekly breakdown of open interest by trader category in futures and options markets."
+  - name: Electronic Tag
+    aliases: [e-Tag, eTag, NERC tag]
+    definition: "The electronic record of an interchange transaction, showing its path, parties and scheduled energy, held in databases that are not public."
+  - name: Generating Availability Data System
+    aliases: [GADS]
+    definition: "NERC's confidential database of generator outages and availability."
+  - name: Critical Energy Infrastructure Information
+    aliases: [CEII]
+    definition: "Engineering or vulnerability detail on energy infrastructure that FERC withholds from public release."
+  - name: Extensible Business Reporting Language
+    aliases: [XBRL, XBRL-CSV]
+    definition: "A machine-readable reporting standard, used for FERC financial forms and adopted in its CSV form for the EQR by Order No. 917."
+  - name: Paperwork Burden Estimate
+    aliases: [burden estimate, burden hours, reporting burden]
+    definition: "An agency's published estimate of the hours and dollars that respondents spend on an information collection."
+
+  # Reporting definitions and data quality
+  - name: Net Generation
+    aliases: [net gen]
+    definition: "Gross generation less plant use, in EIA-930 also reduced by electricity known to charge storage."
+  - name: Total Interchange
+    aliases: [net interchange, total net interchange, net actual interchange]
+    definition: "A balancing authority's net electricity flow with its neighbors in an hour, positive for exports in EIA-930."
+  - name: Directly Interconnected Balancing Authority
+    aliases: [DIBA, sum of ties, sum of valid DIBAs]
+    definition: "A neighbor physically tied to a balancing authority, whose reported tie flows should sum to that authority's total interchange."
+  - name: Balance Identity
+    aliases: [demand balance check, energy balance check, balance check]
+    definition: "The requirement that demand equal net generation minus total interchange, used as a first test of a reported hour."
+  - name: Hour-Ending Convention
+    aliases: [hour ending, HE, hour-ending stamp]
+    definition: "Labeling an interval by the end of the hour, so that a join to an hour-beginning series is off by one hour unless shifted."
+    no_autolink: [HE]
+  - name: Repeated Hour
+    aliases: [fall-back hour, 25-hour day, repeated hour flag]
+    definition: "The extra local hour on the day clocks fall back, which produces a 25-hour day and duplicate local timestamps."
+  - name: Gross Load
+    aliases: [gross generation, MWge]
+    definition: "A unit's electrical output before plant use, as reported in CEMS, which runs above the net output reported in EIA-923."
+  - name: Net-to-Gross Ratio
+    aliases: [net to gross factor]
+    definition: "The ratio of a plant's net generation to its gross load, used to scale hourly CEMS shape to net output."
+  - name: Imputed Demand
+    aliases: [adjusted demand, imputed value, demand imputation]
+    definition: "A demand value that replaces a missing or implausible reported value in a published or cleaned series."
+  - name: Anomalous Data Screening
+    aliases: [outlier screening, range check, data screening]
+    definition: "Automated tests that flag implausible reported values before they enter an analysis."
+  - name: Data Reconciliation
+    aliases: [physics-informed reconciliation, energy balance reconciliation]
+    definition: "Adjusting reported values by the smallest amounts needed to satisfy conservation of energy across a network."
+  - name: Redacted Fuel Cost
+    aliases: [protected fuel cost, withheld fuel cost]
+    definition: "Plant fuel cost that EIA keeps confidential, which public datasets replace with regional averages or leave null."
+  - name: Series Break
+    aliases: [structural break, schema break, reporting break]
+    definition: "A dated change in what a data column measures that leaves its name and format unchanged."
+
+  # Market data mechanics
+  - name: Masked Offer Data
+    aliases: [masked bid data, anonymized offers, masked offers]
+    definition: "Historical bids and offers released with participant identities replaced by codes."
+  - name: Offer Disclosure Lag
+    aliases: [offer data lag, bid disclosure lag]
+    definition: "The delay before a market releases its offer data, set by default at three months under 18 CFR 35.28 and varying by market."
+  - name: 60-Day Disclosure Report
+    aliases: [60-day disclosure, 60-day data, SCED disclosure, DAM disclosure]
+    definition: "ERCOT's release of named resource-level offers, status, output limits and state of charge 60 days after the operating day."
+  - name: Ex-Ante Price
+    aliases: [ex-ante LMP, ex ante price]
+    definition: "A price published from the solved dispatch before any after-the-fact pricing or correction step."
+  - name: Ex-Post Price
+    aliases: [ex-post LMP, ex post price]
+    definition: "A price calculated after the operating interval, often first preliminary and then final, which may be the one used for settlement."
+  - name: Price Correction
+    aliases: [price validation, corrected price, price correction report]
+    definition: "An operator's revision of a published price after its release, issued as a new version or a separate report."
+  - name: Pricing Node
+    aliases: [PNode, price node, CPNode, commercial pricing node]
+    definition: "A location at which a market publishes a price, whose identifier and lifetime are operator-specific."
+  - name: Settlement Point
+    aliases: [settlement location, resource node]
+    definition: "A location at which a market settles energy, usually far fewer in number than the buses in its network model."
+  - name: Data Redistribution Restriction
+    aliases: [redistribution terms, data license restriction]
+    definition: "A term of use that bars passing on data that is free to read, as in PJM's rule for Data Miner without active membership."
+
+  # Vintages, backtests and accuracy
+  - name: Data Vintage
+    aliases: [vintaged data, vintaging, revision history, data revision]
+    definition: "A value as it stood at a given publication time, kept alongside later revisions of the same observation."
+  - name: As-Of Query
+    aliases: [point-in-time query, publish-time query, as-of data]
+    definition: "A request for the latest version of a value that had been published by a stated cut-off time."
+  - name: Publish Time
+    aliases: [publication timestamp, publish timestamp]
+    definition: "The moment a value became available to users, distinct from the operating time it describes."
+  - name: Look-Ahead Bias
+    aliases: [hindsight leakage, lookahead bias, data leakage]
+    definition: "An inflated backtest result caused by using information that was not available at decision time."
+  - name: Backtest
+    aliases: [backtesting, historical backtest]
+    definition: "A test of a forecast or trading rule on past data, using only inputs available at each decision time."
+  - name: Persistence Forecast
+    aliases: [naive forecast, same-hour-yesterday forecast]
+    definition: "A benchmark forecast that repeats a recent observation, such as the same hour on the previous day."
+  - name: Forecast Skill Score
+    aliases: [skill score, forecast skill]
+    definition: "A forecast's error relative to a benchmark, computed as one minus the ratio of the two errors, where a value above zero beats the benchmark."
+  - name: Mean Absolute Percentage Error
+    aliases: [MAPE]
+    definition: "The average of absolute forecast errors, each expressed as a percentage of the actual value."
+  - name: Forecast Bias
+    aliases: [mean percentage error]
+    definition: "The average signed forecast error as a percentage of the actual value, which shows a persistent lean high or low."
+  - name: Ensemble Forecast
+    aliases: [ensemble prediction, forecast ensemble]
+    definition: "A set of model runs with varied starting conditions or physics, used to express forecast uncertainty."
+
+  # Cleaning layer
+  - name: Public Utility Data Liberation Project
+    aliases: [PUDL]
+    definition: "Catalyst Cooperative's open pipeline that cleans, links and publishes EIA, FERC, EPA and other US energy data."
+  - name: Extract Transform Load Pipeline
+    aliases: [ETL, ETL pipeline, data pipeline]
+    definition: "The automated process that collects raw data, standardizes it and loads it into analysis-ready tables."
+  - name: Plant Crosswalk
+    aliases: [EPA-EIA crosswalk, plant ID crosswalk, unit crosswalk]
+    definition: "A mapping between identifiers used by different agencies for the same plant or unit."
+  - name: Node-to-Plant Mapping
+    aliases: [node mapping, rto_iso_lmp_node_id]
+    definition: "The join between a generator and its market pricing node, reported in EIA-860 for only a minority of units."
+
+  # Models
+  - name: Production Cost Model
+    aliases: [production cost simulation, production cost modeling]
+    definition: "A simulation that takes the fleet and grid as given and solves least-cost commitment and dispatch by hour to estimate prices and flows."
+  - name: Capacity Expansion Model
+    aliases: [CEM, capacity expansion modeling]
+    definition: "An optimization that chooses which resources to build and retire over a long horizon."
+    no_autolink: [CEM]
+  - name: Power Flow Model
+    aliases: [load flow model, power flow simulation]
+    definition: "A network calculation of voltages and line flows for a given pattern of generation and load."
+  - name: Zonal Model
+    aliases: [zonal simulation, zonal production cost model]
+    definition: "A simulation that treats each region as one point joined by limited transfers, ignoring congestion inside zones."
+  - name: Nodal Model
+    aliases: [nodal simulation, nodal production cost model]
+    definition: "A simulation that represents the transmission network bus by bus, so that it can reproduce location-specific congestion."
+  - name: Deterministic Simulation
+    aliases: [deterministic modeling, deterministic approach]
+    definition: "A model run under one fixed set of inputs, whose result is conditional on those inputs and carries no probabilities."
+  - name: Perfect Foresight
+    aliases: [perfect-foresight dispatch]
+    definition: "A modeling assumption that an operator knows all future prices, which overstates what a real asset can earn."
+  - name: Weather-Synchronous Modeling
+    aliases: [weather-synchronous forecast, weather-synchronized data]
+    definition: "Modeling that draws load, renewable output and prices from the same weather years, so that their correlations are preserved."
+  - name: Electricity Price Forecasting
+    aliases: [EPF, power price forecasting]
+    definition: "Statistical or fundamental prediction of future power prices at a hub, zone or node."
+  - name: Short-Term Load Forecast
+    aliases: [STLF, day-ahead load forecast, day-ahead demand forecast]
+    definition: "A forecast of demand for the coming hours or days, as published by operators and reported in EIA-930."
+  - name: Model Intercomparison
+    aliases: [multi-model comparison, model comparison]
+    definition: "A structured comparison of several models on one question, used to separate robust results from model-specific ones."
+  - name: Counterfactual Baseline
+    aliases: [Counterfactual Baseline case, AEO reference case]
+    definition: "The label EIA gave its base case in AEO2026, in place of the earlier reference case."
+  - name: PLEXOS
+    aliases: [PLEXOS Cloud]
+    definition: "Energy Exemplar's commercial simulation engine for zonal and nodal power market modeling, from intra-hour to long term."
+  - name: PROMOD
+    aliases: [PROMOD IV]
+    definition: "Hitachi Energy's commercial nodal and zonal production cost model."
+  - name: AURORA
+    aliases: [AURORA market model]
+    definition: "Energy Exemplar's market forecasting model, acquired with EPIS and unrelated to Aurora Energy Research."
+    no_autolink: [AURORA]
+  - name: EnCompass
+    aliases: [EnCompass model]
+    definition: "Yes Energy's forecasting and resource planning software, acquired with Anchor Power Solutions."
+  - name: GenX
+    aliases: [GenX.jl]
+    definition: "An open-source capacity expansion model written in Julia and JuMP."
+    no_autolink: [GenX]
+  - name: PyPSA
+    aliases: [Python for Power System Analysis, PyPSA-USA]
+    definition: "An open-source Python framework for power system modeling, with PyPSA-USA as its US bulk system implementation."
+  - name: Regional Energy Deployment System
+    aliases: [ReEDS]
+    definition: "The National Laboratory of the Rockies' open capacity expansion model of the US power sector."
+  - name: National Energy Modeling System
+    aliases: [NEMS]
+    definition: "EIA's open-source integrated energy-economy model and the foundation of the Annual Energy Outlook."
+  - name: Velocity Suite
+    aliases: [Energy Velocity, Hitachi Market Insights, EV Essential]
+    definition: "Hitachi Energy's subscription database linking assets, lines, substations, queues and prices, also called Market Insights."
+
+  # Weather
+  - name: Numerical Weather Prediction
+    aliases: [NWP, physics-based weather model]
+    definition: "Forecasting the atmosphere by solving physical equations on a grid from observed initial conditions."
+  - name: Data-Driven Weather Prediction
+    aliases: [AI weather model, machine learning weather prediction, MLWP]
+    definition: "Forecasting the atmosphere with a model trained on historical analyses, not by solving the physical equations directly."
+  - name: Rapid Refresh Forecast System
+    aliases: [RRFS, REFS, RRFS Ensemble Forecast System]
+    definition: "NOAA's hourly 3 km North America forecast model and ensemble, set to replace the NAM family on November 3, 2026."
+  - name: High-Resolution Rapid Refresh
+    aliases: [HRRR]
+    definition: "NOAA's hourly convection-allowing model, which stays in service and feeds REFS for CONUS and Alaska."
+  - name: North American Mesoscale Forecast System
+    aliases: [NAM, NAM model]
+    definition: "NOAA's legacy regional forecast system, scheduled to end on November 3, 2026."
+    no_autolink: [NAM]
+  - name: Global Forecast System
+    aliases: [GFS, GEFS, Global Ensemble Forecast System]
+    definition: "NOAA's physics-based global forecast model and its ensemble."
+  - name: Artificial Intelligence Global Forecast System
+    aliases: [AIGFS, AIGEFS]
+    definition: "NOAA's operational AI global model and 31-member ensemble, based on Google DeepMind's GraphCast and live since December 17, 2025."
+  - name: Hybrid Global Ensemble Forecast System
+    aliases: [HGEFS]
+    definition: "NOAA's 62-member ensemble that combines 31 AI members from AIGEFS with 31 physics members from GEFS."
+  - name: Integrated Forecasting System
+    aliases: [IFS, ECMWF IFS]
+    definition: "ECMWF's physics-based global forecast model, part of whose output is free under CC-BY-4.0."
+  - name: Artificial Intelligence Forecasting System
+    aliases: [AIFS, ECMWF AIFS]
+    definition: "ECMWF's operational data-driven global forecast model."
+  - name: Hub-Height Wind Speed
+    aliases: [hub height wind, hub-height wind]
+    definition: "Wind speed at turbine rotor height, which drives wind output and differs from the 10-meter wind used in most published skill scores."
+  - name: National Blend of Models
+    aliases: [NBM]
+    definition: "NOAA's calibrated blend of many forecast models into one gridded guidance product."
+
+  # Commercial layer
+  - name: Proprietary Sensor Network
+    aliases: [sensor data, plant monitoring data, real-time plant monitoring]
+    definition: "Privately owned monitors near plants and lines that estimate output in near real time, ahead of any public plant-level data."
+  - name: Bid-to-Bill Software
+    aliases: [bid to bill, bid-to-bill]
+    definition: "Software that runs a market participant's workflow from bidding and scheduling to settlement validation and billing."
+  - name: Price Reporting Agency
+    aliases: [price publisher, price index publisher]
+    definition: "A firm that surveys trades and publishes price assessments, on which FERC must rely as far as possible under FPA section 220."
+  - name: Realized Revenue Benchmark
+    aliases: [realised revenue benchmark, battery revenue index, revenue index]
+    definition: "An index of what assets earned in practice or under calibrated dispatch, used in place of a theoretical spread."
+
+  # Metrics shared with other pillars
+  - name: Net Load
+    aliases: [net peak, net-load peak, net demand]
+    definition: "Load minus wind and solar output, the demand that dispatchable resources must serve."
+  - name: Spark Spread
+    aliases: [clean spark spread]
+    definition: "The power price less the cost of the gas needed to make a MWh at a stated heat rate."
+  - name: Implied Heat Rate
+    aliases: [market implied heat rate]
+    definition: "The power price divided by the gas price, which gives the efficiency at which a gas unit would break even on fuel."
+
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Publishes through Data Miner, limits non-members to 6 connections a minute and bars redistribution without membership."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Labels its data on fixed EST, and its EIA-930 demand sits about 2% below net generation minus interchange."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Publishes named resource offers after 60 days and sits outside FPA section 220 and the EQR."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, CISO]
+    note: "Publishes through OASIS, and its EIA-930 batteries sit in Other Fuel Sources, not Battery Storage."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP, SWPP]
+    note: "Its EIA-930 forecast ran high against reported demand in all 16 months to October 2026, for reasons not established."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO, NYIS]
+    note: "Releases bids after three months with no names and with congestion in the opposite sign to other markets."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE, ISNE]
+    note: "Releases bids on the first day of the fourth month after the bid month, a lag of 93 to 123 days."
+  - name: Extended Day-Ahead Market
+    kind: market
+    aliases: [EDAM]
+    note: "Went live May 1, 2026 with PacifiCorp and changed intertie and LMP data at CAISO."
+  - name: Intercontinental Exchange
+    kind: market
+    aliases: [ICE]
+    note: "Its hub trades reach the public only as data EIA republishes with permission, and FERC buys WebICE seats."
+  - name: Energy Exchange Istanbul
+    kind: market
+    aliases: [EPİAŞ, EPIAS, EXIST, Enerji Piyasaları İşletme A.Ş.]
+    note: "Runs Turkey's single transparency platform, the reference point for US data access in this vault."
+
+  # Agencies
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Runs the core federal energy surveys, with 246 FTEs in FY2026 against 353 in FY2025 on a flat $135 million budget."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Owns the EQR and Forms 1 and 714, and spends about $4.4 million a year on energy data and tools."
+  - name: US Environmental Protection Agency
+    kind: agency
+    aliases: [EPA, Environmental Protection Agency]
+    note: "Runs CEMS, CAMPD, eGRID and the Greenhouse Gas Reporting Program."
+  - name: National Oceanic and Atmospheric Administration
+    kind: agency
+    aliases: [NOAA]
+    note: "Runs the US public weather models that energy desks start from."
+  - name: National Weather Service
+    kind: agency
+    aliases: [NWS]
+    note: "Its Service Change Notices give the dates when model feeds change or end."
+  - name: National Centers for Environmental Prediction
+    kind: agency
+    aliases: [NCEP]
+    note: "Operates RRFS, GFS and the AI forecast systems within NOAA."
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Publishes the Commitments of Traders report, interrupted by the 2025 funding lapse."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE]
+    note: "Parent of EIA and a buyer of PLEXOS, Velocity and Grid Status licenses."
+  - name: Western Area Power Administration
+    kind: agency
+    aliases: [WAPA]
+    note: "Pays about $83,000 a year for Genscape data, a federal price point for a market participant."
+  - name: Tennessee Valley Authority
+    kind: agency
+    aliases: [TVA]
+    note: "Seven corrupted raw EIA-930 rows lifted its 2026 forecast error from 2.41% to 7.96%."
+  - name: Rural Utilities Service
+    kind: agency
+    aliases: [RUS, USDA RUS]
+    note: "Its Forms 7 and 12 reach rural utilities that do not file FERC Form 1."
+
+  # Organizations
+  - name: European Centre for Medium-Range Weather Forecasts
+    kind: organization
+    aliases: [ECMWF]
+    note: "Publishes open IFS and AIFS data under CC-BY-4.0, with 0.1 degree IFS since October 20, 2026."
+  - name: Catalyst Cooperative
+    kind: organization
+    aliases: [Catalyst]
+    note: "Worker cooperative that builds PUDL and published free EQR Parquet files in February 2026."
+    no_autolink: [Catalyst]
+  - name: National Laboratory of the Rockies
+    kind: organization
+    aliases: [NLR, NREL, National Renewable Energy Laboratory]
+    note: "Publishes ReEDS and Cambium, and NREL-era URLs now fail."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Source of the best public US data center estimate, 176 TWh in 2023."
+  - name: National Energy Technology Laboratory
+    kind: organization
+    aliases: [NETL]
+    note: "DOE lab that buys PLEXOS and PROMOD, giving public seat and maintenance prices."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Holds GADS and publishes seasonal reliability assessments."
+  - name: Open Energy Data Initiative
+    kind: organization
+    aliases: [OEDI]
+    note: "DOE-backed archive showing 2,883 datasets and 5 PB on November 1, 2026."
+  - name: Open Energy Transition
+    kind: organization
+    aliases: [OET]
+    note: "Develops open planning models in the PyPSA ecosystem, including Open-TYNDP."
+  - name: Princeton ZERO Lab
+    kind: organization
+    aliases: [ZERO Lab]
+    note: "A lead developer of GenX."
+  - name: GridLab
+    kind: organization
+    aliases: []
+    note: "PUDL sustainer that directly funded the EQR work."
+  - name: RMI
+    kind: organization
+    aliases: [Rocky Mountain Institute]
+    note: "PUDL sustainer."
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "Investor-owned utility trade group that sought at least a year before EQR changes took effect."
+  - name: Electric Power Supply Association
+    kind: organization
+    aliases: [EPSA]
+    note: "Asked FERC to drop zero and negative prices from the EQR and lost."
+  - name: Connected Grid Initiative
+    kind: organization
+    aliases: []
+    note: "Sponsor of Grid Strategies' national load growth report."
+
+  # Vendors and investors
+  - name: S&P Global
+    kind: company
+    aliases: [S&P Global Market Intelligence, SNL Energy]
+    note: "FERC's largest energy data vendor at about $1.7 million a year, 39% of the tally."
+  - name: S&P Global Commodity Insights
+    kind: company
+    aliases: [Platts, S&P Platts]
+    note: "Publishes Platts price assessments, bought by FERC and the CFTC."
+  - name: Yes Energy
+    kind: company
+    aliases: [PowerSignals, DataSignals]
+    note: "Vertically integrated power data vendor, Accel-KKR backed, with six acquisitions from October 2023 to April 2026."
+  - name: Enverus
+    kind: company
+    aliases: []
+    note: "Energy data platform that agreed a Blackstone sale in August 2025; Genstar now lists it as a past holding."
+  - name: Energy Exemplar
+    kind: company
+    aliases: []
+    note: "Owner of PLEXOS and AURORA, bought by Blackstone and Vista in May 2024."
+  - name: Hitachi Energy
+    kind: company
+    aliases: []
+    note: "Sells PROMOD and Velocity Suite, including to FERC at $294,000 a year for Velocity."
+  - name: Wood Mackenzie
+    kind: company
+    aliases: [WoodMac]
+    note: "Sells Lens and sensor-based monitoring, with federal contracts still held under the Genscape name."
+  - name: Genscape
+    kind: company
+    aliases: [Genscape Inc.]
+    note: "Sensor data firm whose federal contracts at FERC and EIA now name Wood Mackenzie."
+  - name: Argus Media
+    kind: company
+    aliases: [Argus]
+    note: "Price reporting agency whose subscription costs EIA about $395,000 a year."
+  - name: Bloomberg
+    kind: company
+    aliases: [Bloomberg Terminal]
+    note: "Terminals sold to FERC at about $54,000 a year."
+  - name: Kpler
+    kind: company
+    aliases: []
+    note: "Commodity flow data bought by DOE, including $420,000 for a year from March 2026."
+  - name: DTN
+    kind: company
+    aliases: [DTN LLC]
+    note: "Sells weather services to federal power marketers and commodity data to the CFTC."
+  - name: Open Access Technology International
+    kind: company
+    aliases: [OATI]
+    note: "Runs e-Tag and OASIS systems, and FERC pays it for that data."
+  - name: Ascend Analytics
+    kind: company
+    aliases: [Ascend, SmartBidder]
+    note: "Battery optimizer claiming 5.2 GW under SmartBidder and a critic of legacy production cost models."
+  - name: Modo Energy
+    kind: company
+    aliases: [Modo]
+    note: "Battery benchmark vendor, FCA-authorised in the UK, whose indices now enter contracts."
+  - name: Aurora Energy Research
+    kind: company
+    aliases: []
+    note: "Subscription analytics firm, unrelated to the AURORA model."
+  - name: Grid Status
+    kind: company
+    aliases: [gridstatus, GridStatus, GridStatus.io]
+    note: "Maintains the open multi-ISO Python client and a hosted archive, and sold 10 seats to DOE."
+  - name: Amperon
+    kind: company
+    aliases: []
+    note: "Load, price and asset forecasting vendor."
+  - name: Tyba
+    kind: company
+    aliases: [Tyba Energy]
+    note: "Project simulation, price forecast and storage bidding vendor with vintaged forecasts."
+  - name: LevelTen Energy
+    kind: company
+    aliases: [LevelTen]
+    note: "Publishes a PPA price index built from developer offers, not closed deals."
+  - name: GridTracker
+    kind: company
+    aliases: [Interconnection.fyi]
+    note: "Interconnection queue data vendor behind the free Interconnection.fyi tracker."
+  - name: RTO Insider
+    kind: company
+    aliases: []
+    note: "Trade news outlet owned by Yes Energy since March 2025."
+  - name: TESLA Inc.
+    kind: company
+    aliases: []
+    note: "Load forecasting firm bought by Yes Energy in January 2024, unrelated to the carmaker."
+  - name: Anchor Power Solutions
+    kind: company
+    aliases: []
+    note: "Developer of EnCompass, bought by Yes Energy in December 2023."
+  - name: The C Three Group
+    kind: company
+    aliases: [C Three Group]
+    note: "Infrastructure data firm bought by Yes Energy in October 2023."
+  - name: Power Settlements
+    kind: company
+    aliases: []
+    note: "Settlement software firm bought by Yes Energy in April 2024."
+  - name: Enelytix
+    kind: company
+    aliases: []
+    note: "Cloud nodal forecasting product bought by Yes Energy in April 2026."
+  - name: Pearl Street Technologies
+    kind: company
+    aliases: [Pearl Street]
+    note: "Interconnection study software firm bought by Enverus in March 2025."
+  - name: Marginal Unit
+    kind: company
+    aliases: []
+    note: "Congestion analytics firm bought by Enverus in June 2021."
+    no_autolink: [Marginal Unit]
+  - name: Blackstone
+    kind: company
+    aliases: []
+    note: "Investor in Energy Exemplar and the agreed buyer of Enverus."
+  - name: Vista Equity Partners
+    kind: company
+    aliases: [Vista]
+    note: "Co-owner of Energy Exemplar."
+    no_autolink: [Vista]
+  - name: Accel-KKR
+    kind: company
+    aliases: []
+    note: "Investor behind Yes Energy since April 2022."
+  - name: Hellman & Friedman
+    kind: company
+    aliases: []
+    note: "A seller of Enverus to Blackstone."
+  - name: Genstar Capital
+    kind: company
+    aliases: [Genstar]
+    note: "A seller of Enverus, whose portfolio page lists it as Past."
+  - name: Google DeepMind
+    kind: company
+    aliases: []
+    note: "Built GraphCast, the basis of NOAA's AIGFS."
+  - name: Grid Strategies
+    kind: company
+    aliases: []
+    note: "Compiles the national load growth tally and the US congestion estimate of about $17.1 billion for 2025."
+  - name: Snowflake
+    kind: company
+    aliases: []
+    note: "Cloud data platform through which Yes Energy and Grid Status deliver data."
+
+  # People
+  - name: Tristan Abbey
+    kind: person
+    aliases: []
+    note: "EIA Administrator, who frames AEO2026 as alternative futures analysis."
+  - name: Max Kanter
+    kind: person
+    aliases: [James Max Kanter]
+    note: "Copyright holder of the gridstatus library."
+  - name: Jacques de Chalendar
+    kind: person
+    aliases: []
+    note: "Lead author of the methods for tracking and reconciling EIA-930 data."
+  - name: Tyler Ruggles
+    kind: person
+    aliases: []
+    note: "Lead author of the standard screening and imputation study of EIA-930 demand."
+  - name: Rafał Weron
+    kind: person
+    aliases: [Rafal Weron]
+    note: "Co-author of the benchmark review of electricity price forecasting."
+
+  # Laws, rules and orders
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute behind FERC's rate filing and transparency authority."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA 205, FPA section 205]
+    note: "Requires rates on file, which is the legal basis of the EQR."
+  - name: Federal Power Act Section 220
+    kind: law
+    aliases: [FPA 220, FPA section 220, 16 USC 824t]
+    note: "Directs FERC to rely on private price publishers to the maximum extent possible and excludes ERCOT."
+  - name: Natural Gas Act Section 23
+    kind: law
+    aliases: [NGA 23, NGA section 23, 15 USC 717t-2]
+    note: "The gas counterpart of FPA section 220."
+  - name: Energy Policy Act of 2005
+    kind: law
+    aliases: [EPAct 2005, EPAct]
+    note: "Added the transparency sections to the Federal Power Act and Natural Gas Act."
+  - name: Paperwork Reduction Act
+    kind: law
+    aliases: [PRA of 1995]
+    note: "Requires the public notices that reveal EIA survey changes months ahead."
+  - name: FERC Order 889
+    kind: law
+    aliases: [Order 889]
+    note: "Created OASIS in 1996."
+  - name: FERC Order 2001
+    kind: law
+    aliases: [Order 2001]
+    note: "Created the EQR in 2002 and treated its lag as the protection for competitors."
+  - name: FERC Order 704
+    kind: law
+    aliases: [Order 704]
+    note: "Created Form 552 for annual gas transaction reporting."
+  - name: FERC Order 719
+    kind: law
+    aliases: [Order 719]
+    note: "Cut the default offer data lag to three months with identities masked."
+  - name: FERC Order 760
+    kind: law
+    aliases: [Order 760]
+    note: "Gives FERC RTO offers, awards and shift factors on a non-public basis."
+  - name: FERC Order 768
+    kind: law
+    aliases: [Order 768]
+    note: "Extended the EQR to non-public utilities above 4,000,000 MWh."
+  - name: FERC Order 844
+    kind: law
+    aliases: [Order 844]
+    note: "Requires public uplift and operator-commitment reports."
+  - name: FERC Order 916
+    kind: law
+    aliases: [Order 916]
+    note: "Moved delegations to FERC's new Office of Technical Reporting and Economics."
+  - name: FERC Order 917
+    kind: law
+    aliases: [Order 917, "194 FERC ¶ 61,195"]
+    note: "Moves the EQR to XBRL-CSV and adds RTO reports; effective May 26, 2026, with the new system still to be built."
+  - name: Texas Pipeline Association v. FERC
+    kind: law
+    aliases: []
+    note: "2011 Fifth Circuit ruling that vacated Orders 720 and 720-A on intrastate gas posting."
+  - name: Docket RM26-12
+    kind: law
+    aliases: [RM26-12, Revisions to Financial Forms]
+    note: "FERC proposal to update Forms 1, 2, 6 and others; replies closed September 22, 2026."
+  - name: 18 CFR 35.28
+    kind: law
+    aliases: []
+    note: "Sets the three-month masked offer release rule and uplift reporting."
+  - name: 18 CFR 35.10b
+    kind: law
+    aliases: []
+    note: "Already prints the new EQR deadlines, which Order 917 defers until the new system is live."
+  - name: 16 TAC 25.506
+    kind: law
+    aliases: [PUCT Rule 25.506]
+    note: "Texas rule requiring 60-day disclosure linked to resource names."
+
+  # Events
+  - name: ERCOT RTC+B Go-Live
+    kind: event
+    aliases: [RTC+B go-live]
+    note: "December 5, 2025 change that removed storage charging from real-time load and broke several ERCOT series."
+  - name: SPP Western Expansion
+    kind: event
+    aliases: [SPP RTO West expansion]
+    note: "April 1, 2026 change that ended EIA codes WACM and WAUW and started SWPW and BHBA."
+  - name: EDAM Launch
+    kind: event
+    aliases: []
+    note: "May 1, 2026 go-live that turned internal interties into transfer locations."
+  - name: RRFS Implementation
+    kind: event
+    aliases: [NAM retirement]
+    note: "Scheduled for November 3, 2026 at 12:00 UTC, when NAM, SREF, HREF, HiresW and NAM MOS end."
+  - name: AIGFS Implementation
+    kind: event
+    aliases: []
+    note: "December 17, 2025 start of NOAA's operational AI forecast systems."
+  - name: Order 917 Effective Date
+    kind: event
+    aliases: []
+    note: "May 26, 2026, when index publisher, brokerage and capacity reassignment fields left the EQR."
+  - name: CAISO EIA-930 Gas Series Break
+    kind: event
+    aliases: []
+    note: "December 16, 2025 drop of about 8.6 GW in CAISO's midday gas column, found in this repo's own analysis and unconfirmed by EIA or CAISO."
+  - name: ERCOT July 2026 Load Record
+    kind: event
+    aliases: []
+    note: "July 22, 2026 peak of 91.1 GW on EIA-930, with batteries charging in the peak hour."
+  - name: October 2025 Funding Lapse
+    kind: event
+    aliases: [2025 federal funding lapse]
+    note: "Stopped CFTC Commitments of Traders publication from October 3 until catch-up began on November 19, 2025."
+  - name: EIA Data Center Pilot Surveys
+    kind: event
+    aliases: []
+    note: "Voluntary pilots launched March 25, 2026 covering 196 companies, with no results published by November 1."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern, Storm Fern]
+    note: "Late January 2026 storm that raised winter questions for ERCOT soon after RTC+B."
+  - name: Strait of Hormuz Closure
+    kind: event
+    aliases: []
+    note: "2026 disruption that led EIA to start its quarterly energy security datasets."

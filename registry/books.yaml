@@ -1,0 +1,1405 @@
+# Generated from registry/shards/library by `kb registry merge`. Edit the shards, not this file.
+books:
+- id: irwin2017clashing
+  title: 'Clashing over Commerce: A History of US Trade Policy'
+  authors:
+  - Douglas A. Irwin
+  year: 2017
+  publisher: University of Chicago Press
+  importance: seminal
+  pillars:
+  - federal-policy-tax
+  why: The standard history of US trade policy, giving the long view on the tariffs, safeguards and antidumping tools now aimed at energy equipment.
+- id: weron2006modeling
+  title: 'Modeling and Forecasting Electricity Loads and Prices: A Statistical Approach'
+  authors:
+  - Rafał Weron
+  year: 2006
+  publisher: Wiley
+  importance: seminal
+  pillars:
+  - data-analytics
+  - demand-load-growth
+  why: The standard monograph on the statistical behaviour of electricity loads and prices and how to model them.
+- id: flyvbjerg2003megaprojects
+  title: 'Megaprojects and Risk: An Anatomy of Ambition'
+  authors:
+  - Bent Flyvbjerg
+  - Nils Bruzelius
+  - Werner Rothengatter
+  year: 2003
+  publisher: Cambridge University Press
+  importance: seminal
+  pillars:
+  - project-finance-development
+  why: The classic account of cost overruns and demand shortfalls in large infrastructure, the starting point for pricing construction risk.
+- id: ellerman2000markets
+  title: 'Markets for Clean Air: The U.S. Acid Rain Program'
+  authors:
+  - A. Denny Ellerman
+  - Paul L. Joskow
+  - Richard Schmalensee
+  - Juan-Pablo Montero
+  - Elizabeth M. Bailey
+  year: 2000
+  publisher: Cambridge University Press
+  importance: seminal
+  pillars:
+  - coal-nuclear-fuel
+  - environmental-markets
+  why: Definitive account of the SO2 allowance program, including the switch to low-sulfur western coal that remade US coal flows.
+- id: adelman1995genie
+  title: 'The Genie out of the Bottle: World Oil since 1970'
+  authors:
+  - M. A. Adelman
+  year: 1995
+  publisher: MIT Press
+  importance: seminal
+  pillars:
+  - oil-refined-products
+  why: Adelman's economic history of world oil after 1970, the classic argument that oil prices reflect market power rather than physical scarcity.
+- id: kundur1994power
+  title: Power System Stability and Control
+  authors:
+  - Prabha Kundur
+  year: 1994
+  publisher: McGraw-Hill
+  importance: seminal
+  pillars:
+  - grid-fundamentals
+  - reliability-resilience
+  why: The standard engineering reference on synchronous machines, controls and stability, cited throughout the field.
+- id: cohen1991technology
+  title: The Technology Pork Barrel
+  authors:
+  - Linda R. Cohen
+  - Roger G. Noll
+  year: 1991
+  publisher: Brookings Institution
+  importance: seminal
+  pillars:
+  - federal-policy-tax
+  why: The classic study of federal technology commercialization programs, the standard lens for judging the politics of programs like the LPO.
+- id: yergin1991prize
+  title: 'The Prize: The Epic Quest for Oil, Money, and Power'
+  authors:
+  - Daniel Yergin
+  year: 1991
+  publisher: Simon & Schuster
+  importance: seminal
+  pillars:
+  - oil-refined-products
+  why: The standard history of the oil industry, and the background for the majors, OPEC and US oil policy.
+- id: hirsh1989technology
+  title: Technology and Transformation in the American Electric Utility Industry
+  authors:
+  - Richard F. Hirsh
+  year: 1989
+  publisher: Cambridge University Press
+  importance: seminal
+  pillars:
+  - demand-load-growth
+  - generation
+  why: The standard history of how the stall in steam turbine scale and efficiency gains undermined the US utility build-and-grow model, which is essential context for today's turbine and new-build debates.
+- id: bonbright1961principles
+  title: Principles of Public Utility Rates
+  authors:
+  - James C. Bonbright
+  - Albert L. Danielsen
+  - David R. Kamerschen
+  year: 1988
+  publisher: Public Utilities Reports
+  importance: seminal
+  pillars:
+  - demand-load-growth
+  - regulation-institutions
+  - retail-affordability
+  - utilities-finance
+  why: The canonical statement of rate design principles, including fair cost allocation among customer classes, that large load tariff cases still argue over.
+- id: kahn1988economics
+  title: 'The Economics of Regulation: Principles and Institutions'
+  authors:
+  - Alfred E. Kahn
+  year: 1988
+  publisher: MIT Press
+  importance: seminal
+  pillars:
+  - regulation-institutions
+  - utilities-finance
+  why: Two-volume standard text on the economic principles and institutions of regulation, first published in 1970-71, including the case for marginal-cost pricing.
+- id: schweppe1988spot-2
+  title: Spot Pricing of Electricity
+  authors:
+  - Fred C. Schweppe
+  - Michael C. Caramanis
+  - Richard D. Tabors
+  - Roger E. Bohn
+  year: 1988
+  publisher: Kluwer Academic Publishers
+  importance: seminal
+  pillars:
+  - capacity-adequacy
+  - wholesale-design
+  why: Founding text of marginal electricity pricing, and the baseline against which energy-only and scarcity pricing arguments are made.
+- id: joskow1983markets
+  title: 'Markets for Power: An Analysis of Electrical Utility Deregulation'
+  authors:
+  - Paul L. Joskow
+  - Richard Schmalensee
+  year: 1983
+  publisher: MIT Press
+  importance: seminal
+  pillars:
+  - regulation-institutions
+  why: Early rigorous assessment of electricity deregulation options, which framed the policy debate more than a decade before Order 888.
+- id: dales1968pollution
+  title: Pollution, Property and Prices
+  authors:
+  - J. H. Dales
+  year: 1968
+  publisher: University of Toronto Press
+  importance: seminal
+  pillars:
+  - environmental-markets
+  why: Early statement of the case for transferable pollution rights, which anticipates the allowance markets that followed.
+- id: raikar2020renewable
+  title: 'Renewable Energy Finance: Theory and Practice'
+  authors:
+  - Santosh Raikar
+  - Seabron Adamson
+  year: 2024
+  publisher: Elsevier
+  importance: core
+  pillars:
+  - federal-policy-tax
+  - project-finance-development
+  why: Second edition of the practitioner text on how renewable project finance deals mix finance, public policy, legal, engineering and environmental issues, with US tax structures, debt service modeling and risk allocation.
+- id: vonmeier2024electric
+  title: 'Electric Power Systems: A Conceptual Introduction, 2nd Edition'
+  authors:
+  - Alexandra von Meier
+  year: 2024
+  publisher: Wiley
+  importance: core
+  pillars:
+  - grid-fundamentals
+  why: The best conceptual entry point to how AC grids work physically, before the mathematics of the engineering texts.
+- id: gatti2023project
+  title: 'Project Finance in Theory and Practice: Designing, Structuring, and Financing Private and Public Projects'
+  authors:
+  - Stefano Gatti
+  year: 2023
+  publisher: Elsevier
+  importance: core
+  pillars:
+  - project-finance-development
+  why: The standard textbook on designing and financing private and public projects, now in its fourth edition.
+- id: schmidt2023monetizing
+  title: 'Monetizing Energy Storage: A Toolkit to Assess Future Cost and Value'
+  authors:
+  - Oliver Schmidt
+  - Iain Staffell
+  year: 2023
+  publisher: Oxford University Press
+  importance: core
+  pillars:
+  - storage-flexibility
+  why: The full treatment of storage cost and value from the authors of the leading experience-curve work.
+- id: aagaard2022electricity
+  title: Electricity Capacity Markets
+  authors:
+  - Todd S. Aagaard
+  - Andrew N. Kleit
+  year: 2022
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - capacity-adequacy
+  - regional-markets
+  why: The only book-length treatment of the subject here, covering capacity market primers and first- and second-generation designs.
+- id: burton2021wind
+  title: Wind Energy Handbook
+  authors:
+  - Tony Burton
+  - Nick Jenkins
+  - Ervin Bossanyi
+  - David Sharpe
+  - Michael Graham
+  year: 2021
+  publisher: Wiley
+  importance: core
+  pillars:
+  - generation
+  why: Third edition of the standard engineering reference on wind turbine aerodynamics, loads and design, the technical base behind capacity factor and cost trends.
+- id: hempling2021regulating
+  title: Regulating Public Utility Performance
+  authors:
+  - Scott Hempling
+  year: 2021
+  publisher: American Bar Association
+  importance: core
+  pillars:
+  - utilities-finance
+  why: Legal treatise on utility regulation, the reference for the law behind market structure, pricing and jurisdiction.
+- id: hyndman2021forecasting
+  title: 'Forecasting: Principles and Practice, Third Edition'
+  authors:
+  - Rob J. Hyndman
+  - George Athanasopoulos
+  year: 2021
+  publisher: OTexts
+  importance: core
+  pillars:
+  - data-analytics
+  why: Free online forecasting text with R code and real data, the statistical grounding an analyst needs before building load or price models.
+- id: imsirovic2021trading
+  title: 'Trading and Price Discovery for Crude Oils: Growth and Development of International Oil Markets'
+  authors:
+  - Adi Imsirovic
+  year: 2021
+  publisher: Palgrave Macmillan
+  importance: core
+  pillars:
+  - oil-refined-products
+  why: Practitioner's history of how crude benchmarks and trading developed, and how price discovery works across physical and financial markets.
+- id: nahm2021collaborative
+  title: 'Collaborative Advantage: Forging Green Industries in the New Global Economy'
+  authors:
+  - Jonas Nahm
+  year: 2021
+  publisher: Oxford University Press
+  importance: core
+  pillars:
+  - federal-policy-tax
+  why: Shows how wind and solar industries developed across China, Germany and the United States, essential background for 45X, domestic content and foreign entity rules.
+- id: sioshansi2021variable
+  title: Variable Generation, Flexible Demand
+  authors:
+  - Fereidoon Sioshansi
+  year: 2021
+  publisher: Academic Press
+  importance: core
+  pillars:
+  - storage-flexibility
+  why: Edited volume on which demand is flexible and how it can be aggregated and delivered, including electric vehicles.
+- id: baringo2020virtual
+  title: 'Virtual Power Plants and Electricity Markets: Decision Making Under Uncertainty'
+  authors:
+  - Luis Baringo
+  - Morteza Rahimiyan
+  year: 2020
+  publisher: Springer
+  importance: core
+  pillars:
+  - storage-flexibility
+  why: Optimization text on how a VPP makes market decisions under uncertainty.
+- id: cullenward2020making
+  title: Making Climate Policy Work
+  authors:
+  - Danny Cullenward
+  - David G. Victor
+  year: 2020
+  publisher: Polity
+  importance: core
+  pillars:
+  - environmental-markets
+  why: Argues that political economy keeps carbon market prices too low to drive deep decarbonization, the sharpest critique of market-led climate policy, with California as a central case.
+- id: hesamzadeh2020transmission
+  title: Transmission Network Investment in Liberalized Power Markets
+  authors:
+  - Mohammad Reza Hesamzadeh
+  - Juan Rosellón
+  - Ingo Vogelsang
+  year: 2020
+  publisher: Springer
+  importance: core
+  pillars:
+  - transmission-interconnection
+  why: The most focused modern volume on transmission investment, covering regulation, merchant models, FTRs and US competition under Order 1000.
+- id: machowski2020power
+  title: 'Power System Dynamics: Stability and Control, 3rd Edition'
+  authors:
+  - Jan Machowski
+  - Zbigniew Lubosny
+  - Janusz W. Bialek
+  - James R. Bumby
+  year: 2020
+  publisher: Wiley
+  importance: core
+  pillars:
+  - grid-fundamentals
+  - reliability-resilience
+  why: Rigorous modern treatment of power system dynamics, stability and control, and a current companion to Kundur.
+- id: sioshansi2020behind
+  title: 'Behind and Beyond the Meter: Digitalization, Aggregation, Optimization, Monetization'
+  authors:
+  - Fereidoon Sioshansi
+  year: 2020
+  publisher: Academic Press
+  importance: core
+  pillars:
+  - storage-flexibility
+  why: Edited volume on how behind-the-meter assets are digitized, aggregated and monetized, the commercial side of DERs and VPPs.
+- id: stokes2020short
+  title: 'Short Circuiting Policy: Interest Groups and the Battle Over Clean Energy and Climate Policy in the American States'
+  authors:
+  - Leah Cardamore Stokes
+  year: 2020
+  publisher: Oxford University Press
+  importance: core
+  pillars:
+  - federal-policy-tax
+  - retail-affordability
+  why: Explains how organized interests weaken clean energy laws after passage, a state-level account that transfers well to the federal retrenchment of 2025.
+- id: wang2020smart
+  title: 'Smart Meter Data Analytics: Electricity Consumer Behavior Modeling, Aggregation, and Forecasting'
+  authors:
+  - Yi Wang
+  - Qixin Chen
+  - Chongqing Kang
+  year: 2020
+  publisher: Springer
+  importance: core
+  pillars:
+  - data-analytics
+  why: Covers consumer behaviour modelling, aggregation and forecasting from smart meter data, the main book on load analytics below the balancing authority level.
+- id: barroso2019datacenter
+  title: 'The Datacenter as a Computer: Designing Warehouse-Scale Machines'
+  authors:
+  - Luiz André Barroso
+  - Urs Hölzle
+  - Parthasarathy Ranganathan
+  year: 2019
+  publisher: Springer
+  importance: core
+  pillars:
+  - demand-load-growth
+  why: Google engineers' standard text on warehouse-scale computing, including power provisioning and efficiency; start here to understand what sits behind a hyperscale load.
+- id: breeze2019power
+  title: Power Generation Technologies
+  authors:
+  - Paul Breeze
+  year: 2019
+  publisher: Newnes (Elsevier)
+  importance: core
+  pillars:
+  - generation
+  why: Third edition of a one-volume survey across thermal, nuclear and renewable generation, and the best quick orientation to the whole scope of this pillar.
+- id: gerrard2019legal
+  title: Legal Pathways to Deep Decarbonization in the United States
+  authors:
+  - Michael B. Gerrard
+  - John C. Dernbach
+  year: 2019
+  publisher: Environmental Law Institute
+  importance: core
+  pillars:
+  - federal-policy-tax
+  why: Broad legal reference on US decarbonization tools, useful for mapping the statutes behind tax, permitting and public lands disputes, though it predates the IRA.
+- id: gulen2019gas
+  title: Gas Turbines for Electric Power Generation
+  authors:
+  - S. Can Gülen
+  year: 2019
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - generation
+  why: A practitioner's reference on heavy-duty gas turbine and combined cycle performance and design, which supports independent judgment on turbine cost and efficiency claims.
+- id: kaiser2019petroleum
+  title: 'Petroleum Refining: Technology, Economics, and Markets'
+  authors:
+  - Mark J. Kaiser
+  - Arno de Klerk
+  - James H. Gary
+  - Glenn E. Handwerk
+  year: 2019
+  publisher: CRC Press
+  importance: core
+  pillars:
+  - oil-refined-products
+  why: Current edition of the Gary and Handwerk text, the reference for refinery configuration, process economics and how margins arise.
+- id: nemet2019how
+  title: 'How Solar Energy Became Cheap: A Model for Low-Carbon Innovation'
+  authors:
+  - Gregory F. Nemet
+  year: 2019
+  publisher: Routledge
+  importance: core
+  pillars:
+  - federal-policy-tax
+  why: The standard history of how solar costs fell, which shows what is at stake when tariffs and localization rules divide a global industry.
+- id: conejo2018power
+  title: Power System Operations
+  authors:
+  - Antonio J. Conejo
+  - Luis Baringo
+  year: 2018
+  publisher: Springer
+  importance: core
+  pillars:
+  - grid-fundamentals
+  - wholesale-design
+  why: Graduate text running from power flow and state estimation through optimal power flow, unit commitment, economic dispatch and market clearing.
+- id: kirschen2018fundamentals
+  title: Fundamentals of Power System Economics, 2nd Edition
+  authors:
+  - Daniel S. Kirschen
+  - Goran Strbac
+  year: 2018
+  publisher: Wiley
+  importance: core
+  pillars:
+  - grid-fundamentals
+  - wholesale-design
+  - transmission-interconnection
+  why: Standard introduction to electricity markets, dispatch and pricing from a power systems perspective, first published in 2004.
+- id: rabe2018price
+  title: Can We Price Carbon?
+  authors:
+  - Barry G. Rabe
+  year: 2018
+  publisher: MIT Press
+  importance: core
+  pillars:
+  - environmental-markets
+  why: Political economy of why some carbon pricing programs take hold and last while others collapse.
+- id: mcnally2017crude
+  title: 'Crude Volatility: The History and the Future of Boom-Bust Oil Prices'
+  authors:
+  - Robert McNally
+  year: 2017
+  publisher: Columbia University Press
+  importance: core
+  pillars:
+  - oil-refined-products
+  why: History of supply management from early US oil through OPEC, arguing that oil prices turn boom-bust when no one can act as swing producer.
+- id: nationalacademies2017enhancing
+  title: Enhancing the Resilience of the Nation's Electricity System
+  authors:
+  - National Academies of Sciences, Engineering, and Medicine
+  year: 2017
+  publisher: National Academies Press
+  importance: core
+  pillars:
+  - reliability-resilience
+  why: The National Academies' reference on preventing, surviving and recovering from large-area, long-duration outages, and the most complete US framing of grid resilience policy.
+- id: villadsen2017risk
+  title: Risk and Return for Regulated Industries
+  authors:
+  - Bente Villadsen
+  - Michael J. Vilbert
+  - Dan Harris
+  - Lawrence Kolbe
+  year: 2017
+  publisher: Elsevier
+  importance: core
+  pillars:
+  - utilities-finance
+  why: Modern reference on cost of capital estimation for regulated firms, the current companion to Morin.
+- id: conejo2016investment
+  title: Investment in Electricity Generation and Transmission
+  authors:
+  - Antonio J. Conejo
+  - Luis Baringo Morales
+  - S. Jalal Kazempour
+  - Afzal S. Siddiqui
+  year: 2016
+  publisher: Springer
+  importance: core
+  pillars:
+  - transmission-interconnection
+  why: Working reference for stochastic and equilibrium models of generation and transmission investment.
+- id: neufeld2016selling
+  title: 'Selling Power: Economics, Policy, and Electric Utilities Before 1940'
+  authors:
+  - John L. Neufeld
+  year: 2016
+  publisher: University of Chicago Press
+  importance: core
+  pillars:
+  - utilities-finance
+  why: Economic history of the industry before 1940, the era that produced state regulation, holding companies and federal power.
+- id: raymond2016reclaiming
+  title: 'Reclaiming the Atmospheric Commons: The Regional Greenhouse Gas Initiative and a New Model of Emissions Trading'
+  authors:
+  - Leigh Raymond
+  year: 2016
+  publisher: MIT Press
+  importance: core
+  pillars:
+  - environmental-markets
+  why: Explains how RGGI broke with free allocation by auctioning allowances as a public asset, and what that changed in the politics of emissions trading.
+- id: weber2016infrastructure
+  title: 'Infrastructure as an Asset Class: Investment Strategy, Sustainability, Project Finance and PPP'
+  authors:
+  - Barbara Weber
+  - Mirjam Staub-Bisang
+  - Hans Wilhelm Alfen
+  year: 2016
+  publisher: John Wiley & Sons
+  importance: core
+  pillars:
+  - project-finance-development
+  why: Second edition of the standard treatment of infrastructure as an investable asset class, bridging investment strategy and project finance.
+- id: bienstock2015electrical
+  title: Electrical Transmission System Cascades and Vulnerability
+  authors:
+  - Daniel Bienstock
+  year: 2015
+  publisher: Society for Industrial and Applied Mathematics
+  importance: core
+  pillars:
+  - reliability-resilience
+  why: Rigorous operations research treatment of cascade dynamics, control and adversarial vulnerability analysis in transmission grids.
+- id: dipippo2015geothermal
+  title: 'Geothermal Power Plants: Principles, Applications, Case Studies and Environmental Impact'
+  authors:
+  - Ronald DiPippo
+  year: 2015
+  publisher: Butterworth-Heinemann
+  importance: core
+  pillars:
+  - generation
+  why: The standard reference on geothermal plant design and operation, with case studies of working plants that ground next-generation claims in engineering.
+- id: rothwell2015economics
+  title: Economics of Nuclear Power
+  authors:
+  - Geoffrey Rothwell
+  year: 2015
+  publisher: Routledge
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  - generation
+  why: Single-volume economics text from the author of the standard paper on enrichment market power, the base for pricing fuel within total nuclear cost.
+- id: thurber2015global
+  title: 'The Global Coal Market: Supplying the Major Fuel for Emerging Economies'
+  authors:
+  - Mark C. Thurber
+  - Richard K. Morse
+  year: 2015
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Edited study of global coal producers, trade and emerging economy demand, the best single book on the market US exporters sell into.
+- id: biggar2014economics
+  title: The Economics of Electricity Markets
+  authors:
+  - Darryl R. Biggar
+  - Mohammad Reza Hesamzadeh
+  year: 2014
+  publisher: Wiley
+  importance: core
+  pillars:
+  - capacity-adequacy
+  - wholesale-design
+  why: Economics-focused treatment of nodal pricing, market power and hedging, with the network mathematics worked through.
+- id: burger2014managing
+  title: 'Managing Energy Risk: A Practical Guide for Risk Management in Power, Gas and Other Energy Markets'
+  authors:
+  - Markus Burger
+  - Bernhard Graeber
+  - Gero Schindlmayr
+  year: 2014
+  publisher: Wiley
+  importance: core
+  pillars:
+  - data-analytics
+  - trading-risk
+  why: Covers energy markets, price modeling and risk management for power and gas in one volume, updating the authors' earlier book of the same main title.
+- id: li2014risk
+  title: 'Risk Assessment of Power Systems: Models, Methods, and Applications'
+  authors:
+  - Wenyuan Li
+  year: 2014
+  publisher: Wiley
+  importance: core
+  pillars:
+  - reliability-resilience
+  why: Standard text on probabilistic power system risk evaluation, covering the outage models and methods used in planning and operations.
+- id: morales2014integrating
+  title: 'Integrating Renewables in Electricity Markets: Operational Problems'
+  authors:
+  - Juan M. Morales
+  - Antonio J. Conejo
+  - Henrik Madsen
+  - Pierre Pinson
+  - Marco Zugno
+  year: 2014
+  publisher: Springer
+  importance: core
+  pillars:
+  - data-analytics
+  why: Connects renewable forecasting to the operational and market problems that use those forecasts, bridging statistics and optimisation.
+- id: swindle2014valuation
+  title: Valuation and Risk Management in Energy Markets
+  authors:
+  - Glen Swindle
+  year: 2014
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - trading-risk
+  why: Connects quantitative methods to desk practice for valuing and risk managing energy positions.
+- id: yescombe2014principles
+  title: Principles of Project Finance
+  authors:
+  - E. R. Yescombe
+  year: 2014
+  publisher: Elsevier
+  importance: core
+  pillars:
+  - project-finance-development
+  why: Second edition of the practitioner standard on how project finance works and how the market operates.
+- id: finnerty2013project
+  title: 'Project Financing: Asset-Based Financial Engineering'
+  authors:
+  - John D. Finnerty
+  year: 2013
+  publisher: John Wiley & Sons
+  importance: core
+  pillars:
+  - project-finance-development
+  why: Third edition of the long-running reference that treats project finance as asset-based financial engineering.
+- id: hempling2013regulating
+  title: 'Regulating Public Utility Performance: The Law of Market Structure, Pricing and Jurisdiction'
+  authors:
+  - Scott Hempling
+  year: 2013
+  publisher: American Bar Association
+  importance: core
+  pillars:
+  - regulation-institutions
+  why: Legal treatise on public utility law, covering market structure, ratemaking and the division of federal and state jurisdiction.
+- id: perezarriaga2013regulation
+  title: Regulation of the Power Sector
+  authors:
+  - Ignacio J. Pérez-Arriaga
+  year: 2013
+  publisher: Springer
+  importance: core
+  pillars:
+  - capacity-adequacy
+  - transmission-interconnection
+  why: Broad regulatory reference that sets security of supply and capacity mechanisms within power sector regulation as a whole.
+- id: rosellon2013financial
+  title: 'Financial Transmission Rights: Analysis, Experiences and Prospects'
+  authors:
+  - Juan Rosellón
+  - Tarjei Kristiansen
+  year: 2013
+  publisher: Springer London
+  importance: core
+  pillars:
+  - trading-risk
+  - transmission-interconnection
+  why: The reference volume on FTR theory and market experience, with chapters on revenue adequacy and on the practical challenges of trading FTRs.
+- id: sioshansi2013evolution
+  title: Evolution of Global Electricity Markets
+  authors:
+  - Fereidoon P. Sioshansi
+  year: 2013
+  publisher: Elsevier
+  importance: core
+  pillars:
+  - regional-markets
+  - wholesale-design
+  why: Edited volume on how liberalized markets adapted, including Bowring's history of the PJM capacity market.
+- id: wood2013power
+  title: Power Generation, Operation, and Control
+  authors:
+  - Allen J. Wood
+  - Bruce F. Wollenberg
+  - Gerald B. Sheblé
+  year: 2013
+  publisher: Wiley
+  importance: core
+  pillars:
+  - generation
+  - grid-fundamentals
+  why: Third edition of the standard engineering text on heat rates, economic dispatch and unit commitment, which explains how generators are actually scheduled.
+- id: crossland2012nuclear
+  title: Nuclear Fuel Cycle Science and Engineering
+  authors:
+  - Ian Crossland
+  year: 2012
+  publisher: Woodhead Publishing
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Modern engineering survey of the whole fuel cycle, from uranium mining through to spent fuel and disposal.
+- id: makholm2012political
+  title: 'The Political Economy of Pipelines: A Century of Comparative Institutional Development'
+  authors:
+  - Jeff D. Makholm
+  year: 2012
+  publisher: University of Chicago Press
+  importance: core
+  pillars:
+  - natural-gas
+  - regulation-institutions
+  why: Institutional history of pipeline regulation and how the US arrived at contract carriage and tradable transport rights.
+- id: nationalresearchcouncil2012terrorism
+  title: Terrorism and the Electric Power Delivery System
+  authors:
+  - National Research Council
+  year: 2012
+  publisher: National Academies Press
+  importance: core
+  pillars:
+  - reliability-resilience
+  why: Assesses how deliberate attacks could cause long, widespread outages, including the difficulty of replacing large transformers, the foundational US study on physical grid vulnerability.
+- id: stern2012pricing
+  title: The Pricing of Internationally Traded Gas
+  authors:
+  - Jonathan Stern
+  year: 2012
+  publisher: Oxford University Press
+  importance: core
+  pillars:
+  - natural-gas
+  why: Edited volume on how gas is priced across world regions, the context for Henry Hub-linked LNG.
+- id: graetz2011end
+  title: 'The End of Energy: The Unmaking of America''s Environment, Security, and Independence'
+  authors:
+  - Michael J. Graetz
+  year: 2011
+  publisher: The MIT Press
+  importance: core
+  pillars:
+  - federal-policy-tax
+  why: A leading tax scholar's history of US energy policy since the 1970s, useful for seeing why federal energy policy keeps defaulting to tax incentives.
+- id: stewart2011fuel
+  title: 'Fuel Cycle to Nowhere: U.S. Law and Policy on Nuclear Waste'
+  authors:
+  - Richard Burleson Stewart
+  - Jane Bloom Stewart
+  year: 2011
+  publisher: Vanderbilt University Press
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Law and policy history of US nuclear waste, explaining how federal disposal policy ended in impasse.
+- id: edwards2010energy
+  title: 'Energy Trading and Investing: Trading, Risk Management, and Structuring Deals in the Energy Markets'
+  authors:
+  - Davis W. Edwards
+  year: 2010
+  publisher: McGraw-Hill
+  importance: core
+  pillars:
+  - trading-risk
+  why: Practitioner guide to energy trading, risk management and deal structuring.
+- id: ellerman2010pricing
+  title: 'Pricing Carbon: The European Union Emissions Trading Scheme'
+  authors:
+  - A. Denny Ellerman
+  - Frank J. Convery
+  - Christian de Perthuis
+  - Emilie Alberola
+  - Barbara K. Buchner
+  - Anaïs Delbosc
+  - Cate Hight
+  - Jan Keppler
+  - Felix Chr. Matthes
+  year: 2010
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - environmental-markets
+  why: Close account of the EU ETS trial period, the main comparator for US programs on allocation, price formation and abatement.
+- id: kiesling2009electricity
+  title: 'Electricity Restructuring: The Texas Story'
+  authors:
+  - L. Lynne Kiesling
+  - Andrew N. Kleit
+  year: 2009
+  publisher: AEI Press
+  importance: core
+  pillars:
+  - regional-markets
+  - regulation-institutions
+  why: Account of how Texas built its competitive market after California's failure.
+- id: walker2009road
+  title: 'The Road to Yucca Mountain: The Development of Radioactive Waste Policy in the United States'
+  authors:
+  - J. Samuel Walker
+  year: 2009
+  publisher: University of California Press
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Historian's account of how US radioactive waste policy developed and converged on Yucca Mountain, the best starting point for the politics.
+- id: benth2008stochastic
+  title: Stochastic Modeling of Electricity and Related Markets
+  authors:
+  - Fred Espen Benth
+  - Jūratė Šaltytė Benth
+  - Steen Koekebakker
+  year: 2008
+  publisher: World Scientific
+  importance: core
+  pillars:
+  - trading-risk
+  why: The main mathematical treatment of electricity spot and forward price dynamics and derivatives pricing.
+- id: hoffman2007law
+  title: The Law and Business of International Project Finance
+  authors:
+  - Scott L. Hoffman
+  year: 2007
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - project-finance-development
+  why: Legal and commercial reference on project contracts, including a chapter on merchant facilities financed without contractually assured revenue.
+- id: macfarlane2006uncertainty
+  title: 'Uncertainty Underground: Yucca Mountain and the Nation''s High-Level Nuclear Waste'
+  authors:
+  - Allison Macfarlane
+  - Rodney Ewing
+  year: 2006
+  publisher: MIT Press
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Edited technical and policy assessment of whether Yucca Mountain could work, still the best single volume on the site's scientific uncertainties.
+- id: morin2006regulatory
+  title: New Regulatory Finance
+  authors:
+  - Roger A. Morin
+  year: 2006
+  publisher: Public Utilities Reports
+  importance: core
+  pillars:
+  - utilities-finance
+  why: The practitioner handbook on estimating the cost of equity for regulated utilities, written for rate case work.
+- id: tietenberg2006emissions
+  title: 'Emissions Trading: Principles and Practice'
+  authors:
+  - Thomas H. Tietenberg
+  year: 2006
+  publisher: Resources for the Future
+  importance: core
+  pillars:
+  - environmental-markets
+  why: The standard treatment of tradable permit design, from allocation and banking to market power and monitoring.
+- id: geman2005commodities
+  title: 'Commodities and Commodity Derivatives: Modeling and Pricing for Agriculturals, Metals and Energy'
+  authors:
+  - Hélyette Geman
+  year: 2005
+  publisher: Wiley
+  importance: core
+  pillars:
+  - trading-risk
+  why: A standard reference on modeling and pricing commodity derivatives across agriculture, metals and energy.
+- id: griffin2005electricity
+  title: 'Electricity Deregulation: Choices and Challenges'
+  authors:
+  - James M. Griffin
+  - Steven L. Puller
+  year: 2005
+  publisher: University of Chicago Press
+  importance: core
+  pillars:
+  - regional-markets
+  - regulation-institutions
+  - retail-affordability
+  - wholesale-design
+  why: Edited volume from the peak of the restructuring debate, combining national assessments with state experience such as Texas and California.
+- id: hyman2005americas
+  title: 'America''s Electric Utilities: Past, Present and Future'
+  authors:
+  - Leonard S. Hyman
+  year: 2005
+  publisher: Public Utilities Reports
+  importance: core
+  pillars:
+  - utilities-finance
+  why: Long-running investor's guide to the electric utility business, covering history, finance and regulation in one volume.
+- id: menon2005gas
+  title: Gas Pipeline Hydraulics
+  authors:
+  - E. Shashi Menon
+  year: 2005
+  publisher: CRC Press
+  importance: core
+  pillars:
+  - natural-gas
+  why: Engineering reference on pressure, flow and compression in gas pipelines, the physics behind capacity limits.
+- id: eydeland2003energy
+  title: 'Energy and Power Risk Management: New Developments in Modeling, Pricing, and Hedging'
+  authors:
+  - Alexander Eydeland
+  - Krzysztof Wolyniec
+  year: 2003
+  publisher: John Wiley & Sons
+  importance: core
+  pillars:
+  - natural-gas
+  - trading-risk
+  why: The standard practitioner text on modeling, pricing and hedging energy positions, including the fuel spreads that tie gas to power.
+- id: mclean2003smartest
+  title: 'The Smartest Guys in the Room: The Amazing Rise and Scandalous Fall of Enron'
+  authors:
+  - Bethany McLean
+  - Peter Elkind
+  year: 2003
+  publisher: Portfolio
+  importance: core
+  pillars:
+  - trading-risk
+  why: The standard narrative of Enron's rise and collapse, the defining blow-up in US energy trading.
+- id: smil2003energy
+  title: 'Energy at the Crossroads: Global Perspectives and Uncertainties'
+  authors:
+  - Vaclav Smil
+  year: 2003
+  publisher: MIT Press
+  importance: core
+  pillars:
+  - demand-load-growth
+  why: Includes the chapter 'Against Forecasting', a blunt account of why long-range energy forecasts fail.
+- id: hunt2002making
+  title: Making Competition Work in Electricity
+  authors:
+  - Sally Hunt
+  year: 2002
+  publisher: John Wiley & Sons
+  importance: core
+  pillars:
+  - regional-markets
+  - wholesale-design
+  why: Practitioner's blueprint for wholesale and retail competition, written against the unfinished US restructuring.
+- id: stoft2002power
+  title: 'Power System Economics: Designing Markets for Electricity'
+  authors:
+  - Steven Stoft
+  year: 2002
+  publisher: Wiley-IEEE Press
+  importance: core
+  pillars:
+  - capacity-adequacy
+  - generation
+  - grid-fundamentals
+  - wholesale-design
+  - regional-markets
+  - transmission-interconnection
+  why: The clearest treatment of screening curves, peaker economics and how plants recover fixed costs, which is the foundation for reasoning about generation investment.
+- id: sweeney2002california
+  title: The California Electricity Crisis
+  authors:
+  - James L. Sweeney
+  year: 2002
+  publisher: Hoover Institution Press
+  importance: core
+  pillars:
+  - regional-markets
+  - regulation-institutions
+  why: Book-length account of California's restructuring and crisis, the event that stalled restructuring across much of the West.
+- id: willis2002spatial
+  title: Spatial Electric Load Forecasting
+  authors:
+  - H. Lee Willis
+  year: 2002
+  publisher: CRC Press
+  importance: core
+  pillars:
+  - demand-load-growth
+  why: The classic utility planning text on forecasting where load will appear, a problem large load siting has made urgent again.
+- id: hobbs2001next
+  title: The Next Generation of Electric Power Unit Commitment Models
+  authors:
+  - Benjamin F. Hobbs
+  - Michael H. Rothkopf
+  - Richard P. O’Neill
+  - Hung-po Chao
+  year: 2001
+  publisher: Kluwer Academic Publishers (now Springer)
+  importance: core
+  pillars:
+  - data-analytics
+  why: Edited volume on unit commitment formulations and solution methods, the algorithmic core of production cost simulators.
+- id: macavoy2001natural
+  title: 'The Natural Gas Market: Sixty Years of Regulation and Deregulation'
+  authors:
+  - Paul W. MacAvoy
+  year: 2001
+  publisher: Yale University Press
+  importance: core
+  pillars:
+  - natural-gas
+  - regulation-institutions
+  why: Economic history of gas price and pipeline regulation from the Natural Gas Act through partial deregulation.
+- id: faruqui2000pricing
+  title: Pricing in Competitive Electricity Markets
+  authors:
+  - Ahmad Faruqui
+  - B. Kelly Eakin
+  year: 2000
+  publisher: Springer
+  importance: core
+  pillars:
+  - retail-affordability
+  why: Early practitioner volume on how retailers price and package electricity under competition, from commodity margins to competitor response.
+- id: hirsh1999power
+  title: 'Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System'
+  authors:
+  - Richard F. Hirsh
+  year: 1999
+  publisher: MIT Press
+  importance: core
+  pillars:
+  - regional-markets
+  - regulation-institutions
+  - retail-affordability
+  - utilities-finance
+  why: History of how the utility system's old consensus broke down, explaining the origins of deregulation and restructuring.
+- id: billinton1996reliability
+  title: Reliability Evaluation of Power Systems
+  authors:
+  - Roy Billinton
+  - Ronald N. Allan
+  year: 1996
+  publisher: Springer
+  importance: core
+  pillars:
+  - capacity-adequacy
+  why: Standard engineering text on the probabilistic methods behind LOLE, reserve margins and capacity value.
+- id: wilson1996nuclear
+  title: The Nuclear Fuel Cycle from Ore to Wastes
+  authors:
+  - P. D. Wilson
+  year: 1996
+  publisher: Oxford University Press
+  importance: core
+  pillars:
+  - coal-nuclear-fuel
+  why: Standard technical text that follows the fuel cycle from ore through enrichment and fabrication to reprocessing and waste.
+- id: tussing1995natural
+  title: 'The Natural Gas Industry: Evolution, Structure, and Economics'
+  authors:
+  - Arlon R. Tussing
+  - Bob Tippee
+  year: 1995
+  publisher: PennWell
+  importance: core
+  pillars:
+  - natural-gas
+  why: Industry-structure text on how the production, pipeline and distribution businesses evolved and fit together.
+- id: phillips1993regulation
+  title: 'The Regulation of Public Utilities: Theory and Practice'
+  authors:
+  - Charles F. Phillips Jr.
+  year: 1993
+  publisher: Public Utilities Reports
+  importance: core
+  pillars:
+  - regulation-institutions
+  why: Comprehensive practitioner treatise on commissions, rate base, rate of return and rate structure.
+- id: williams1991storage
+  title: Storage and Commodity Markets
+  authors:
+  - Jeffrey C. Williams
+  - Brian D. Wright
+  year: 1991
+  publisher: Cambridge University Press
+  importance: core
+  pillars:
+  - oil-refined-products
+  why: The standard treatment of competitive storage, the basis for reading futures curves, convenience yield and inventories at hubs such as Cushing.
+- id: nongena2026project
+  title: 'Project Financing Electricity Projects with Senior Debt: A Practical Guide'
+  authors:
+  - Yandisa Nongena
+  year: 2026
+  publisher: Springer
+  importance: recent
+  pillars:
+  - project-finance-development
+  why: New practical guide aimed squarely at raising senior debt for electricity projects, including how leverage finance differs from project finance.
+- id: hernandez2025powerless
+  title: 'Powerless: The People''s Struggle for Energy'
+  authors:
+  - Diana Hernández
+  - Jennifer Laird
+  year: 2025
+  publisher: Russell Sage Foundation
+  importance: recent
+  pillars:
+  - retail-affordability
+  why: Book-length account of energy insecurity in the United States by two leading researchers on utility shutoffs.
+- id: papavasiliou2024optimization
+  title: Optimization Models in Electricity Markets
+  authors:
+  - Anthony Papavasiliou
+  year: 2024
+  publisher: Cambridge University Press
+  importance: recent
+  pillars:
+  - wholesale-design
+  why: Recent graduate text on the optimization models behind market clearing, including ancillary services.
+- id: yang2024solar
+  title: Solar Irradiance and Photovoltaic Power Forecasting
+  authors:
+  - Dazhi Yang
+  - Jan Kleissl
+  year: 2024
+  publisher: CRC Press
+  importance: recent
+  pillars:
+  - data-analytics
+  why: Current book-length treatment of solar forecasting, with a dedicated chapter on the data the field relies on.
+- id: bouchouev2023virtual
+  title: 'Virtual Barrels: Quantitative Trading in the Oil Market'
+  authors:
+  - Ilia Bouchouev
+  year: 2023
+  publisher: Springer
+  importance: recent
+  pillars:
+  - oil-refined-products
+  why: Former oil trader's account of quantitative trading in oil, covering how paper barrels, curves and financial flows interact with the physical market.
+- id: du2023renewable
+  title: 'Renewable Energy Integration for Bulk Power Systems: ERCOT and the Texas Interconnection'
+  authors:
+  - Pengwei Du
+  year: 2023
+  publisher: Springer
+  importance: recent
+  pillars:
+  - grid-fundamentals
+  - regional-markets
+  why: Practitioner account of a US interconnection at high renewable share, with chapters on ERCOT ancillary services, fast frequency response, critical inertia and reactive power coordination.
+- id: fan2023modeling
+  title: Modeling and Stability Analysis of Inverter-Based Resources
+  authors:
+  - Lingling Fan
+  - Zhixin Miao
+  year: 2023
+  publisher: CRC Press
+  importance: recent
+  pillars:
+  - reliability-resilience
+  why: Technical reference on dynamic modeling and stability of inverter-based resources, the analytical background for ride-through and oscillation events.
+- id: lei2022power
+  title: Power Grid Resilience against Natural Disasters
+  authors:
+  - Shunbo Lei
+  - Chong Wang
+  - Yunhe Hou
+  year: 2022
+  publisher: Wiley
+  importance: recent
+  pillars:
+  - reliability-resilience
+  why: Book-length treatment of resilience measures before, during and after natural disasters, including proactive enhancement and automated restoration methods.
+- id: merrill2022chevron
+  title: 'The Chevron Doctrine: Its Rise and Fall, and the Future of the Administrative State'
+  authors:
+  - Thomas W. Merrill
+  year: 2022
+  publisher: Harvard University Press
+  importance: recent
+  pillars:
+  - regulation-institutions
+  why: History and analysis of Chevron written just before its end, the best background for reading Loper Bright.
+- id: letcher2022storing
+  title: 'Storing Energy: With Special Reference to Renewable Energy Sources'
+  authors:
+  - Trevor M. Letcher
+  year: 2022
+  publisher: Elsevier
+  importance: supporting
+  pillars:
+  - storage-flexibility
+  why: Edited survey of storage technologies for renewable integration, in its second edition.
+- id: glachant2021handbook
+  title: Handbook on Electricity Markets
+  authors:
+  - Jean-Michel Glachant
+  - Paul L. Joskow
+  - Michael G. Pollitt
+  year: 2021
+  publisher: Edward Elgar
+  importance: supporting
+  pillars:
+  - capacity-adequacy
+  why: Edited survey of electricity market design by leading economists, useful for placing capacity mechanisms in the wider market.
+- id: griffith2021electrify
+  title: 'Electrify: An Optimist''s Playbook for Our Clean Energy Future'
+  authors:
+  - Saul Griffith
+  year: 2021
+  publisher: MIT Press
+  importance: supporting
+  pillars:
+  - demand-load-growth
+  why: Accessible, numbers-first case for electrifying US households and vehicles, and a quick way to see the scale of load that implies.
+- id: belu2019energy
+  title: Energy Storage, Grid Integration, Energy Economics, and the Environment
+  authors:
+  - Radian Belu
+  year: 2019
+  publisher: CRC Press
+  importance: supporting
+  pillars:
+  - storage-flexibility
+  why: Single-author text joining storage technology with grid integration and economics.
+- id: gold2019superpower
+  title: 'Superpower: One Man''s Quest to Transform American Energy'
+  authors:
+  - Russell Gold
+  year: 2019
+  publisher: Simon & Schuster
+  importance: supporting
+  pillars:
+  - transmission-interconnection
+  why: Narrative history of Clean Line Energy, the best case study of why merchant interstate HVDC failed on siting and politics.
+- id: greenberg2019sandworm
+  title: 'Sandworm: A New Era of Cyberwar and the Hunt for the Kremlin''s Most Dangerous Hackers'
+  authors:
+  - Andy Greenberg
+  year: 2019
+  publisher: Doubleday
+  importance: supporting
+  pillars:
+  - reliability-resilience
+  why: Reported history of the Russian group behind the 2015 and 2016 Ukraine grid attacks, the most readable account of how a real power grid was taken down by software.
+- id: sioshansi2019consumer
+  title: 'Consumer, Prosumer, Prosumager: How Service Innovations will Disrupt the Utility Business Model'
+  authors:
+  - Fereidoon Sioshansi
+  year: 2019
+  publisher: Academic Press
+  importance: supporting
+  pillars:
+  - retail-affordability
+  why: Edited volume on how distributed resources change the retail relationship, with a California case study on the future of distribution.
+- id: sterner2019handbook
+  title: 'Handbook of Energy Storage: Demand, Technologies, Integration'
+  authors:
+  - Michael Sterner
+  - Ingo Stadler
+  year: 2019
+  publisher: Springer
+  importance: supporting
+  pillars:
+  - storage-flexibility
+  why: Broad reference on storage demand, technologies and integration across energy sectors.
+- id: mclean2018saudi
+  title: 'Saudi America: The Truth About Fracking and How It''s Changing the World'
+  authors:
+  - Bethany McLean
+  year: 2018
+  publisher: Columbia Global Reports
+  importance: supporting
+  pillars:
+  - oil-refined-products
+  why: Short journalistic critique of shale finance, useful for the case that debt-funded growth outran returns before the shift to capital discipline.
+- id: salter2018energy
+  title: 'Energy Justice: US and International Perspectives'
+  authors:
+  - Raya Salter
+  - Carmen G. Gonzalez
+  - Elizabeth Ann Kronk Warner
+  year: 2018
+  publisher: Edward Elgar
+  importance: supporting
+  pillars:
+  - retail-affordability
+  why: Legal and policy essays that set out energy justice frameworks for energy law, useful background for affordability and access arguments.
+- id: khanna2017handbook
+  title: 'Handbook of Bioenergy Economics and Policy: Volume II: Modeling Land Use and Greenhouse Gas Implications'
+  authors:
+  - Madhu Khanna
+  - David Zilberman
+  year: 2017
+  publisher: Springer
+  importance: supporting
+  pillars:
+  - environmental-markets
+  why: Edited reference on modeling bioenergy land use and greenhouse gas effects, the methods behind the RFS and LCFS lifecycle disputes.
+- id: soroudi2017power
+  title: Power System Optimization Modeling in GAMS
+  authors:
+  - Alireza Soroudi
+  year: 2017
+  publisher: Springer
+  importance: supporting
+  pillars:
+  - data-analytics
+  why: Hands-on power system optimisation models written in GAMS, a good way to see what commercial simulators do under the hood.
+- id: bakke2016grid
+  title: 'The Grid: The Fraying Wires Between Americans and Our Energy Future'
+  authors:
+  - Gretchen Bakke
+  year: 2016
+  publisher: Bloomsbury USA
+  importance: supporting
+  pillars:
+  - transmission-interconnection
+  why: Readable institutional history of the US grid, useful context for why its governance and physical structure are so hard to change.
+- id: huggins2016energy
+  title: 'Energy Storage: Fundamentals, Materials and Applications'
+  authors:
+  - Robert Huggins
+  year: 2016
+  publisher: Springer
+  importance: supporting
+  pillars:
+  - storage-flexibility
+  why: Textbook on the physics and materials of storage, for readers who need the technology beneath the economics.
+- id: zuckerman2013frackers
+  title: 'The Frackers: The Outrageous Inside Story of the New Billionaire Wildcatters'
+  authors:
+  - Gregory Zuckerman
+  year: 2013
+  publisher: Portfolio
+  importance: supporting
+  pillars:
+  - natural-gas
+  why: Narrative history of the wildcatters behind the shale breakthrough, useful background to the supply literature.
+- id: nye2010when
+  title: 'When the Lights Went Out: A History of Blackouts in America'
+  authors:
+  - David E. Nye
+  year: 2010
+  publisher: MIT Press
+  importance: supporting
+  pillars:
+  - reliability-resilience
+  why: Social and technical history of American blackouts, showing how each failure reshaped public expectations of the grid.
+- id: tusiani2007lng
+  title: 'LNG: A Nontechnical Guide'
+  authors:
+  - Michael D. Tusiani
+  - Gordon Shearer
+  year: 2007
+  publisher: PennWell
+  importance: supporting
+  pillars:
+  - natural-gas
+  why: Plain-language guide to the LNG chain, useful before reading export contracts or terminal filings.
+- id: harris2006electricity
+  title: 'Electricity Markets: Pricing, Structures and Economics'
+  authors:
+  - Chris Harris
+  year: 2006
+  publisher: Wiley
+  importance: supporting
+  pillars:
+  - wholesale-design
+  why: Broad practitioner reference on market structures, trading and price behavior.
+- id: nye1990electrifying
+  title: 'Electrifying America: Social Meanings of a New Technology, 1880-1940'
+  authors:
+  - David E. Nye
+  year: 1990
+  publisher: MIT Press
+  importance: supporting
+  pillars:
+  - demand-load-growth
+  why: History of how electric load spread through American homes, factories and towns, useful context for the current electrification wave.

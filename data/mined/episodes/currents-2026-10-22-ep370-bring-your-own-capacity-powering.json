@@ -1,0 +1,495 @@
+{
+  "episode_id": "currents-2026-10-22-ep370-bring-your-own-capacity-powering",
+  "one_liner": "Bring-your-own-capacity turns a hyperscaler's 10-15 year fixed payment into bankable distributed batteries and DR that buy faster interconnection, so the constraint moves from financing to execution, accreditation and utility bandwidth.",
+  "summary": "Tom Rowlands-Rees opens with the demand shock: a grid in stasis for decades now faces a BloombergNEF top-down need of about 229 GW by 2033, about 63 GW less bottom-up, and conventional supply cannot scale fast enough. Kevin Berkemeyer defines the two pathways for bringing capacity. In PJM, loads above 50 MW must bring capacity or face curtailment in pre-emergency events, while vertically integrated markets are moving through utility tariffs and VPP programs. Derek Lim Soo adds that regulators want data centers, not ratepayers, to carry the cost, and that the gap between forecast need and what the auction delivered must be filled by every available resource. Marissa Galizia then lays out a deal: the hyperscaler buys accredited capacity from Voltus at an agreed price that can exceed the wholesale clearing price, Voltus recruits and accredits DERs through existing wholesale programs, and that capacity is traded to the utility in exchange for faster interconnection. Kevin and Derek explain the host economics: a fixed capacity payment takes first priority, followed by transmission peak and demand-charge savings, ancillary services and lease income, and the C&I host gets close to a free battery. The BYOC payment is the largest and most financeable stream, because a creditworthy offtaker on a 10-15 year contract lets debt scale. The panel agrees money is not the limit; execution is, including battery and switchgear supply, EPCs and permitting authorities new to lithium-ion. Rowlands-Rees frames BYOC as one bridge in a chain of bottlenecks, with connection flexibility giving way to a shortage of raw megawatt-hours, while Berkemeyer argues the near-term job is a 40-hour problem, not an 8,760-hour one. The panel closes on the slow utility channel, where accreditation must be invented program by program, and asks whether thin regulatory staffing is the real final bottleneck.",
+  "why_it_matters": "BYOC creates a new long-dated, investment-grade revenue line for distributed batteries and DR, and it prices interconnection speed above the capacity auction. Anyone modeling PJM capacity, large-load cost allocation or behind-the-meter project finance should track the contract price against the capped auction price, the legal status of PJM's rules, and whether accreditation paths appear outside organized markets. All panelists but the BNEF analyst sell into this market, so their optimism about demand and financing is evidence of what vendors argue.",
+  "signal": 4,
+  "pillars": ["capacity-adequacy", "demand-load-growth", "storage-flexibility", "project-finance-development", "transmission-interconnection"],
+  "guests": [
+    { "name": "Tom Rowlands-Rees", "role": "Head of power markets analysis", "org": "BloombergNEF" },
+    { "name": "Kevin Berkemeyer", "role": "Founder and CEO", "org": "Station A" },
+    { "name": "Marissa Galizia", "role": "Partnerships lead", "org": "Voltus" },
+    { "name": "Derek Lim Soo", "role": "Founder and CEO", "org": "Peak Power" }
+  ],
+  "sections": [
+    { "at": "00:04:20", "title": "Why BYOC, why now", "summary": "BNEF's load numbers, the PJM large-load construct, utility tariff pathways, ratepayer protection and the shortfall against forecast data center need." },
+    { "at": "00:11:51", "title": "Anatomy of a BYOC deal", "summary": "The hyperscaler buys accredited capacity from Voltus, which recruits DERs, accredits them through wholesale programs and trades the capacity to the utility for faster interconnection. Includes how a smart thermostat is dispatched through partners." },
+    { "at": "00:14:30", "title": "The revenue stack", "summary": "Fixed capacity payment first, then transmission peak and demand-charge savings, ancillary services and lease income, with priorities set by what the financier will underwrite." },
+    { "at": "00:19:13", "title": "Financing and execution", "summary": "Creditworthy offtake makes debt available, so the limit becomes delivery: OEM focus on front-of-meter, Tesla Megapack minimums, switchgear, EPCs and untested permitting authorities." },
+    { "at": "00:22:25", "title": "What hyperscalers diligence", "summary": "Buyers probe economics and delivery; Voltus carries the delivery risk and points to its C&I portfolio and its Brightfield acquisition." },
+    { "at": "00:23:41", "title": "Bridge or permanent feature", "summary": "Rowlands-Rees's chain of bottlenecks, Berkemeyer's 40-hour problem and scepticism about 75 GW of announced behind-the-meter generation, and Lim Soo's view that price, not existence, is the open question." },
+    { "at": "00:29:08", "title": "Utilities and the accreditation bottleneck", "summary": "PJM and MISO are the easiest fit because capacity constructs exist; utility programs must define baselines and accreditation from scratch. Regulator staffing and hyperscaler political leverage come up." },
+    { "at": "00:33:28", "title": "Hot takes", "summary": "SMR spending criticized against deploying existing technology, C&I batteries' small share, and a call for competitors to lobby jointly for export rules." }
+  ],
+  "claims": [
+    {
+      "text": "BloombergNEF analysts estimate that if the US keeps its current share of forecast global AI demand, about 229 GW would need to be added to the US grid by 2033.",
+      "kind": "forecast",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:04:20",
+      "quote": "that would equate to around 229 gigawatts that would need to be added to the grid",
+      "concepts": ["Data Center", "Top-Down Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BloombergNEF's bottom-up view from the actual data center pipeline comes in about 63 GW below its 229 GW top-down figure, and Rowlands-Rees says he is not sure he fully believes either number.",
+      "kind": "forecast",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:05:28",
+      "quote": "actually, it'd be about 63 gigawatts less than that",
+      "concepts": ["Bottom-Up Load Forecast", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's board approved a construct in January under which large loads above 50 MW bring their own capacity to avoid curtailment in pre-emergency demand response events.",
+      "kind": "mechanism",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:06:33",
+      "quote": "large loads greater than 50 megawatts could and should bring their and kind of have to bring their own capacity",
+      "concepts": ["Large Load", "Pre-Emergency Load Management Reduction", "Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Berkemeyer says FERC generally affirmed PJM's bring-your-own-capacity construct but pushed back its effective dates; the transcript of the dates is garbled and the status should be checked against the FERC docket.",
+      "kind": "fact",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:07:38",
+      "quote": "FERC has affirmed, you know, generally speaking, what this looks like",
+      "concepts": ["Bring Your Own New Capacity"],
+      "confidence": "low"
+    },
+    {
+      "text": "Interruption risk has a very large price for AI firms: Berkemeyer puts Anthropic and OpenAI revenue at about $100 billion per GW of installed compute, which is why large loads will pay to avoid curtailment.",
+      "kind": "number",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:07:38",
+      "quote": "making about 100 billion dollars of revenue for every gigawatt",
+      "concepts": ["Data Center", "Speed to Power"],
+      "confidence": "low"
+    },
+    {
+      "text": "Outside wholesale markets, bring-your-own-capacity is emerging less as a defined pathway than as a trend through utility tariffs and VPP programs, such as those at NV Energy, Duke, Georgia Power and Xcel.",
+      "kind": "fact",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:07:38",
+      "quote": "a little bit more of a trend as opposed to like a concrete pathway",
+      "concepts": ["Large Load Tariff", "Virtual Power Plant", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators' main motive for BYOC is cost causation: making data centers pay for grid access instead of passing costs to ratepayers, and Lim Soo links the six-month PJM auction delay to that concern.",
+      "kind": "opinion",
+      "speaker": "Derek Lim Soo",
+      "at": "00:08:38",
+      "quote": "making sure the data centers pay for their their access to the grid",
+      "concepts": ["Cost Shifting", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lim Soo, flagging his figures as unsourced, frames PJM's gap as about 30 GW of data center need by 2031 against about 6.6 GW from the auction, leaving roughly 24 GW to find from every available resource.",
+      "kind": "number",
+      "speaker": "Derek Lim Soo",
+      "at": "00:09:41",
+      "quote": "So then who's covering the 24 gigawatts that's left over?",
+      "concepts": ["Capacity Market", "Data Center", "Demand Response"],
+      "confidence": "low"
+    },
+    {
+      "text": "Berkemeyer says PJM has published a shortfall of 6.8 GW and that the last three PJM capacity auctions all cleared at the price cap, a trend he expects to continue.",
+      "kind": "fact",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:10:48",
+      "quote": "all the last three auctions have hit the price cap",
+      "concepts": ["PJM Capacity Price Collar", "Base Residual Auction", "Reliability Requirement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a Voltus BYOC deal the hyperscaler buys accredited capacity at an agreed price, which can sit above the wholesale auction price; that higher price lets Voltus recruit more resources, from thermostats to C&I batteries, than the capped auction signal would.",
+      "kind": "mechanism",
+      "speaker": "Marissa Galizia",
+      "at": "00:11:51",
+      "quote": "the hyperscaler is purchasing accredited capacity um from Voltus",
+      "concepts": ["Capacity Accreditation", "Distributed Energy Resource", "Bring Your Own New Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "The BYOC value chain runs in steps: recruit DERs, accredit them in the wholesale market through existing programs, trade the capacity with the utility, and the utility then gives the hyperscaler faster interconnection.",
+      "kind": "mechanism",
+      "speaker": "Marissa Galizia",
+      "at": "00:12:52",
+      "quote": "then the utility gets the capacity and then can provide faster um interconnection",
+      "concepts": ["Capacity Accreditation", "Large Load Interconnection", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Residential DR in Voltus's model is dispatched through a chain: the ISO calls an emergency event, Voltus signals its partner, and the partner adjusts individual thermostats for a short period; Voltus has no direct relationship with the homes.",
+      "kind": "mechanism",
+      "speaker": "Marissa Galizia",
+      "at": "00:14:02",
+      "quote": "we would send out a signal to our partner, and then that partner dispatches the individual home",
+      "concepts": ["Emergency Demand Response", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "A behind-the-meter BYOC battery earns a fixed capacity payment from the large load plus site-level value in two forms: lease income that adds to the landlord's NOI, and bill savings for the occupant, largely from coincident peak and demand management.",
+      "kind": "mechanism",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:15:03",
+      "quote": "direct NOI in the form of like a lease payment to the real estate company",
+      "concepts": ["Revenue Stacking", "Behind-the-Meter Storage", "Coincident Peak", "Retail Demand Charge"],
+      "confidence": "high"
+    },
+    {
+      "text": "Because the large load pays the capacity fee, a C&I host gets more or less a free battery plus savings and limited resiliency, such as a ramped exit from a building, though not full backup power.",
+      "kind": "opinion",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:16:05",
+      "quote": "effectively gets you know more or less a free battery",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lim Soo ranks dispatch priorities for a BYOC battery: first respond for the data center contract, second hit the transmission peak charge, and treat everything else, including low PJM ancillary revenue, as icing on the cake.",
+      "kind": "mechanism",
+      "speaker": "Derek Lim Soo",
+      "at": "00:17:07",
+      "quote": "the rest, I think, are just additional icing on the cake",
+      "concepts": ["Revenue Stacking", "Network Service Peak Load", "Ancillary Service"],
+      "confidence": "high"
+    },
+    {
+      "text": "Lim Soo describes the on-bill transmission charge as a NITS peak he believes occurs about once a month, flagging that he may be mistaken, and says it is the second largest piece of the stack.",
+      "kind": "mechanism",
+      "speaker": "Derek Lim Soo",
+      "at": "00:17:07",
+      "quote": "a peak that happens, I think once a month, if I'm not mistaken",
+      "concepts": ["Network Service Peak Load", "Network Integration Transmission Service"],
+      "confidence": "low"
+    },
+    {
+      "text": "BYOC economics vary by site because transmission peak charges differ across places such as Ohio, Virginia and ComEd, and because upfront incentives and energy community status differ.",
+      "kind": "mechanism",
+      "speaker": "Derek Lim Soo",
+      "at": "00:18:08",
+      "quote": "that varies from like Ohio to Virginia to Comed",
+      "concepts": ["Revenue Stacking", "Energy Community Bonus"],
+      "confidence": "high"
+    },
+    {
+      "text": "The BYOC payment is both the largest and the most underwritable revenue stream for a C&I battery, because it adds a creditworthy offtaker that debt can be raised against, which older behind-the-meter revenue could not offer.",
+      "kind": "mechanism",
+      "speaker": "Derek Lim Soo",
+      "at": "00:18:08",
+      "quote": "by far BYOC will be the largest payment that you will see",
+      "concepts": ["Behind-the-Meter Storage", "Bring Your Own New Capacity", "Investment Grade"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A fixed offtake of 10 to 15 years from a creditworthy entity lets developers apply one standard across hundreds of megawatts in a region, which Berkemeyer calls the most exciting change in distributed energy in years.",
+      "kind": "opinion",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:19:13",
+      "quote": "a fixed offtake for you know 10 to 15 years",
+      "concepts": ["Distributed Energy Resource", "Investment Grade"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lim Soo argues the biggest BYOC risk is execution, not capital: the industry must deliver more than ever in the next three to four years, before larger solutions arrive, and on the hyperscaler's interconnection timetable.",
+      "kind": "opinion",
+      "speaker": "Derek Lim Soo",
+      "at": "00:21:15",
+      "quote": "execution is gonna be um the biggest challenge for the industry",
+      "concepts": ["Speed to Power", "Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter supply is tightening because many OEMs moved to front-of-meter work, and Lim Soo says Tesla raised its minimum hurdles for Megapack 2 toward large frameworks; he rates it best of the nine battery vendors his firm integrated.",
+      "kind": "fact",
+      "speaker": "Derek Lim Soo",
+      "at": "00:20:13",
+      "quote": "a lot of of the OEMs exited the buying the meter space and went to front of the meter",
+      "concepts": ["Behind-the-Meter Storage", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BYOC incentives push batteries into geographies whose permitting authorities have never permitted lithium-ion, so education is a required step of deployment.",
+      "kind": "fact",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:21:15",
+      "quote": "AHJs that have never permitted you know lithium ion battery",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the Voltus deal structure the aggregator carries delivery risk, so hyperscalers run heavy due diligence on both economics and execution before signing.",
+      "kind": "fact",
+      "speaker": "Marissa Galizia",
+      "at": "00:22:25",
+      "quote": "Voltus is taking on the risk of saying, like, we will execute this",
+      "concepts": ["Curtailment Service Provider", "Bring Your Own New Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Behind-the-meter generation announced at data centers totals about 75 GW, but Berkemeyer says about 30 GW of it has no site, so counting it as a near-term time-to-power fix overstates what will be built.",
+      "kind": "number",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:25:47",
+      "quote": "people call those wish-a-watts, like 30 gigs of those don't even have a site",
+      "concepts": ["Behind-the-Meter Generation", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lim Soo expects BYOC to remain a tool but its price to be the real question: scarcity for speed to power and a compressed auction schedule push prices up now, with prices settling once alternatives appear.",
+      "kind": "forecast",
+      "speaker": "Derek Lim Soo",
+      "at": "00:27:57",
+      "quote": "When there's alternatives, it's just gonna be a solution, and then the price will settle",
+      "concepts": ["Bring Your Own New Capacity", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility-level capacity programs move slower than wholesale ones because each must define its program rules and baseline calculations through many stakeholders, whereas wholesale BYOC fits existing capacity constructs.",
+      "kind": "mechanism",
+      "speaker": "Marissa Galizia",
+      "at": "00:29:08",
+      "quote": "how baselines are going to be calculated and all of these things",
+      "concepts": ["Customer Baseline", "Vertically Integrated Utility", "Capacity Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Voltus sees the most BYOC activity in PJM and MISO, because their capacity markets suit the construct and hyperscalers want to build there.",
+      "kind": "fact",
+      "speaker": "Marissa Galizia",
+      "at": "00:30:12",
+      "quote": "We're seeing a lot in PJM and MISO",
+      "concepts": ["Capacity Market", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Outside PJM, the main BYOC bottleneck is the lack of a framework to accredit distributed capacity even when a hyperscaler offers to pay for it, along with unresolved questions about what the utility gains.",
+      "kind": "opinion",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:31:19",
+      "quote": "how you would actually accredit that capacity",
+      "concepts": ["Capacity Accreditation", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rowlands-Rees relays a European non-wires provider's market screen: it entered markets by counting regulator staff, on the view that only well-staffed regulators can consider anything new.",
+      "kind": "opinion",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:32:20",
+      "quote": "we look at how many people the regulator employs",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities are under pressure to adopt BYOC-style programs, Berkemeyer argues, since large loads that are refused can build their own generation or move elsewhere, which directly challenges the utility business model.",
+      "kind": "opinion",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:32:20",
+      "quote": "guys are just gonna build their own generation or they're gonna go somewhere else",
+      "concepts": ["Large Load", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Galizia says C&I batteries are about 1% of deployed batteries while C&I accounts for about 60% of consumption, and sees BYOC as the moment that can begin to flip that.",
+      "kind": "number",
+      "speaker": "Marissa Galizia",
+      "at": "00:34:37",
+      "quote": "CNI batteries are like one percent of the deployed batteries and 60% of the consumption",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lim Soo calls limits on exporting during ELRP event windows, when the grid needs the power, senseless, and says more value per site could be captured if such interconnection rules changed through joint industry lobbying.",
+      "kind": "opinion",
+      "speaker": "Derek Lim Soo",
+      "at": "00:35:42",
+      "quote": "the notion of not being able to export when the grid actually needs it doesn't make sense at all",
+      "concepts": ["Interconnection", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "US grid additions implied by BNEF top-down AI demand forecast", "value": "229", "unit": "GW", "as_of": "2033", "region": "US", "speaker": "Tom Rowlands-Rees", "at": "00:04:20" },
+    { "metric": "BNEF bottom-up pipeline view below top-down figure", "value": "63", "unit": "GW", "as_of": "2033", "region": "US", "speaker": "Tom Rowlands-Rees", "at": "00:05:28" },
+    { "metric": "Large load size threshold for PJM's bring-your-own-capacity construct", "value": ">50", "unit": "MW", "as_of": "2026", "region": "PJM", "speaker": "Kevin Berkemeyer", "at": "00:06:33" },
+    { "metric": "AI lab revenue per GW of installed compute", "value": "about 100", "unit": "$ billion/GW", "as_of": "2026", "region": null, "speaker": "Kevin Berkemeyer", "at": "00:07:38" },
+    { "metric": "Data center capacity need in PJM (speaker says unsourced)", "value": "about 30", "unit": "GW", "as_of": "2031", "region": "PJM", "speaker": "Derek Lim Soo", "at": "00:09:41" },
+    { "metric": "Auction figure set against data center need (speaker says unsourced)", "value": "6.6", "unit": "GW", "as_of": "2026", "region": "PJM", "speaker": "Derek Lim Soo", "at": "00:09:41" },
+    { "metric": "Gap attributed to data center need less auction", "value": "24", "unit": "GW", "as_of": "2031", "region": "PJM", "speaker": "Derek Lim Soo", "at": "00:09:41" },
+    { "metric": "PJM published capacity shortfall", "value": "6.8", "unit": "GW", "as_of": "2026", "region": "PJM", "speaker": "Kevin Berkemeyer", "at": "00:10:48" },
+    { "metric": "Consecutive PJM capacity auctions at the price cap", "value": "3", "unit": "auctions", "as_of": "2026", "region": "PJM", "speaker": "Kevin Berkemeyer", "at": "00:10:48" },
+    { "metric": "BYOC offtake tenor", "value": "10 to 15", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Kevin Berkemeyer", "at": "00:19:13" },
+    { "metric": "Voltus DER capacity under management", "value": "over 8", "unit": "GW", "as_of": "2026", "region": "North America", "speaker": "Marissa Galizia", "at": "00:03:20" },
+    { "metric": "Wholesale markets Voltus connects to", "value": "9", "unit": "markets", "as_of": "2026", "region": "North America", "speaker": "Marissa Galizia", "at": "00:02:14" },
+    { "metric": "Solar and storage projects evaluated by Station A", "value": "over 90", "unit": "GW", "as_of": "2026", "region": "US", "speaker": "Kevin Berkemeyer", "at": "00:02:14" },
+    { "metric": "Station A projects transacted", "value": "a little over 400", "unit": "MW", "as_of": "2026", "region": "US", "speaker": "Kevin Berkemeyer", "at": "00:02:14" },
+    { "metric": "Announced behind-the-meter generation at data centers", "value": "about 75", "unit": "GW", "as_of": "2026", "region": "US", "speaker": "Kevin Berkemeyer", "at": "00:25:47" },
+    { "metric": "Announced behind-the-meter generation with no site", "value": "about 30", "unit": "GW", "as_of": "2026", "region": "US", "speaker": "Kevin Berkemeyer", "at": "00:25:47" },
+    { "metric": "Hours of acute capacity need", "value": "about 40", "unit": "hours", "as_of": "2026", "region": null, "speaker": "Kevin Berkemeyer", "at": "00:26:53" },
+    { "metric": "C&I share of deployed batteries", "value": "1", "unit": "%", "as_of": "2026", "region": "US", "speaker": "Marissa Galizia", "at": "00:34:37" },
+    { "metric": "C&I share of electricity consumption", "value": "60", "unit": "%", "as_of": "2026", "region": "US", "speaker": "Marissa Galizia", "at": "00:34:37" },
+    { "metric": "Capital raised and deployed by GDEV", "value": "over 500", "unit": "$ million", "as_of": "2026", "region": null, "speaker": "Jim Berger", "at": "00:00:04" }
+  ],
+  "mental_models": [
+    {
+      "name": "40-hour problem, not an 8,760-hour problem",
+      "explanation": "Near-term grid adequacy for large loads is a matter of covering a few dozen stressed hours, which existing batteries and DR can do, not of supplying every hour of the year. The all-hours problem still arrives later, so the framing sets sequencing and does not dismiss new supply.",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:26:53"
+    },
+    {
+      "name": "Chain of bridges",
+      "explanation": "A system in rapid transition hits one bottleneck after another. Businesses form around each one, attention moves on once it eases, yet the earlier solutions keep their value. Applied here, connection flexibility is the current bottleneck and raw megawatt-hour supply is the next.",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:23:41"
+    },
+    {
+      "name": "Priority waterfall for battery revenue",
+      "explanation": "Treat stacked battery value as an optimization led by contract and financing: rank streams by what was promised and what the financier underwrites, then fit lower streams around them. Here that means the capacity call first, the transmission peak second, then the rest.",
+      "speaker": "Derek Lim Soo",
+      "at": "00:17:07"
+    },
+    {
+      "name": "Rent the credit of the offtaker",
+      "explanation": "A behind-the-meter asset's value to lenders shifts when forecast savings, likened to underwriting a rental on Airbnb income, are replaced by long fixed payments from a hyperscaler. The site-level economics stay the same while debt capacity grows.",
+      "speaker": "Derek Lim Soo",
+      "at": "00:18:08"
+    },
+    {
+      "name": "Count the regulator's staff",
+      "explanation": "Screen a market for new grid products by asking whether the regulator has the people to consider anything new. Institutional bandwidth, not peak demand or other fundamentals, may decide whether a novel program is possible.",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:32:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM capacity auctions will keep clearing at the price cap and the published shortfall will persist in coming auctions.",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:10:48",
+      "quote": "we're expecting to see you know that that same trend continue",
+      "deadline": null
+    },
+    {
+      "text": "The next six months will bring a burst of BYOC contracts at higher prices as buyers experiment.",
+      "speaker": "Derek Lim Soo",
+      "at": "00:27:57",
+      "quote": "a bit of um frenzy in the next six months of a bunch of BYOC contracts, probably higher price",
+      "deadline": "2027-04"
+    },
+    {
+      "text": "BYOC pricing will settle by 2031 and BYOC will remain a tool at a lower scarcity premium, with inflation lifting prices over time.",
+      "speaker": "Derek Lim Soo",
+      "at": "00:27:57",
+      "quote": "it'll it'll settle by 2031, but it'll always be a tool in the toolkit",
+      "deadline": "2031"
+    },
+    {
+      "text": "Much less of the 75 GW of announced behind-the-meter data center generation will be built than the market assumes.",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:25:47",
+      "quote": "we are overestimating how much that will be built",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Size of the near-term problem",
+      "position": "The acute problem is about 40 hours of need that available technology can cover; solving all 8,760 hours is a later job.",
+      "against": "Rowlands-Rees, who debated this with him in the prep session; his side is not stated there and is inferred from his remark that megawatt-hour volume is the coming problem",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:26:53"
+    },
+    {
+      "topic": "Behind-the-meter generation as a time-to-power fix",
+      "position": "Announced on-site generation is overstated as a near-term solution, so distributed resources that deploy quickly will be needed more than assumed.",
+      "against": "Market claims that about 75 GW of announced behind-the-meter projects solve time to power",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:25:47"
+    },
+    {
+      "topic": "Supply chain as the cause of BYOC",
+      "position": "BYOC stems from a grid unprepared for electrification and data center demand, not from supply chain limits.",
+      "against": "The moderator's suggestion that supply chain constraints are driving the structure",
+      "speaker": "Derek Lim Soo",
+      "at": "00:09:41"
+    },
+    {
+      "topic": "Utilities as the last bottleneck",
+      "position": "Even willing utilities may stall against a cost-minimizing regulatory system short of staff, so utility buy-in may not be the final boss.",
+      "against": "Berkemeyer's view that money and competitive pressure will force utilities to change",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:32:20"
+    },
+    {
+      "topic": "SMR spending",
+      "position": "Existing technology can close the shortfall, so the problem is capital and execution and too much money is going to SMRs.",
+      "against": "Investors and backers funding small modular reactors as a needed solution",
+      "speaker": "Kevin Berkemeyer",
+      "at": "00:33:28"
+    }
+  ],
+  "concepts": [
+    "Bring Your Own New Capacity",
+    "Capacity Accreditation",
+    "Capacity Market",
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Pre-Emergency Load Management Reduction",
+    "Emergency Demand Response",
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Generation",
+    "Revenue Stacking",
+    "Coincident Peak",
+    "Network Service Peak Load",
+    "Retail Demand Charge",
+    "Large Load",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Speed to Power",
+    "Cost Shifting",
+    "Customer Baseline",
+    "Small Modular Reactor",
+    "Vertically Integrated Utility"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "PJM", "kind": "market" },
+    { "name": "MISO", "kind": "market" },
+    { "name": "FERC", "kind": "agency" },
+    { "name": "Voltus", "kind": "company" },
+    { "name": "Station A", "kind": "company" },
+    { "name": "Peak Power", "kind": "company" },
+    { "name": "BloombergNEF", "kind": "organization" },
+    { "name": "GDEV Management", "kind": "company" },
+    { "name": "Norton Rose Fulbright", "kind": "company" },
+    { "name": "Brightfield Infrastructure", "kind": "company" },
+    { "name": "Tesla", "kind": "company" },
+    { "name": "NV Energy", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "Georgia Power", "kind": "company" },
+    { "name": "Xcel Energy", "kind": "company" },
+    { "name": "Bring Your Own New Capacity", "kind": "law" },
+    { "name": "Tom Rowlands-Rees", "kind": "person" },
+    { "name": "Kevin Berkemeyer", "kind": "person" },
+    { "name": "Marissa Galizia", "kind": "person" },
+    { "name": "Derek Lim Soo", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "report", "title": "BloombergNEF US AI power demand forecast to 2033", "author": "BloombergNEF", "at": "00:04:20" },
+    { "kind": "other", "title": "Voltus press release on the term BYOC", "author": "Voltus", "at": "00:10:48" }
+  ],
+  "open_questions": [
+    "What is the legal status of PJM's bring-your-own-capacity rules, given the panel's account of FERC affirming them and pushing back effective dates?",
+    "What will a BYOC contract pay relative to the capped PJM auction price once scarcity eases and alternatives arrive?",
+    "How would a vertically integrated utility accredit distributed capacity paid for by a hyperscaler, and what does the utility gain?",
+    "Will regulator staffing, not utility willingness, set the pace of BYOC outside organized markets?",
+    "Can batteries, EPCs, switchgear and permitting support hundreds of megawatts of behind-the-meter deployment within three to four years?",
+    "Should BTM export limits be relaxed during grid emergency windows so a site's battery can deliver more capacity?"
+  ]
+}

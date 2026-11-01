@@ -45,43 +45,23 @@ labs:
       Örnek sonuç, pricing fiyatı: cKomp 65, LMP 65, yük 14300, make-whole 750, LOC 1050, uplift 1800.
     notes: "10-calc-clearing-lmp.md > Calculation 10. Fast-start pricing: integer relaxation and composite offers"
 
-  - id: iki-uzlasma
-    title: "İki aşamalı uzlaştırma"
-    summary: "Beş dakikalık üretimi ve fiyatları değiştir, day-ahead satışın real-time'da nasıl kapandığını gör."
+  - id: iki-uzlastirma
+    title: "İki uzlaştırma"
+    summary: "Üretimi ve fiyatları değiştir, day-ahead satışın real-time'da nasıl kapandığını ve sapma payının neti ne kadar düşürdüğünü gör."
     track: uzlasma
     lesson: iki-asamali-uzlasma
     formula: |-
-      Üretici: Net = qDA × LMPDA + Σ(i=1..12) (qRT_i − qDA) × LMPRT_i / 12.
+      Bu laboratuvar üretici uzlaştırmasını ve PJM sapma payını tek ekranda birleştirir: dashboard/labs/iki-uzlastirma.js.
+      Üretici: Net = qDA × LMPDA + Σ(i=1..n) (qRT_i − qDA) × LMPRT_i / n. n aralık sayısıdır, beş dakikada 12.
       LMP bileşenleri aynı formülle ayrı ayrı hesaplanır, toplamları aynı sonucu verir.
-      Yük: Maliyet = DDA × LMPDA + Σ(i=1..12) (DRT − DDA) × LMPRT_i / 12, DRT = (1 − φ) × InSchedule.
-      Örnek üretici girdi: qDA 100, LMPDA 50. qRT = 100, 100, 100, 90, 90, 85, 85, 90, 95, 100, 100, 100.
+      Sapma payı: |sapma| / plan > 0.05 ve |sapma| ≥ 5 ise |sapma| × ρ, değilse 0. ρ = 1.288 + 0.958 + 0.875 = 3.121 $/MWh.
+      Örnek A1 girdi: qDA 100, LMPDA 50. qRT = 100, 100, 100, 90, 90, 85, 85, 90, 95, 100, 100, 100.
       LMPRT = 48, 47, 50, 62, 70, 75, 72, 66, 58, 52, 50, 49.
-      Örnek üretici sonuç: day-ahead 5000, dengeleme −372.92 (enerji −307.50, tıkanıklık −60.00, kayıp −5.42), net 4627.08, sayaç 94.583 MWh.
-      Tıkanıklık serisi 2, 2, 2, 8, 12, 14, 13, 9, 5, 3, 2, 2, kayıp serisi 12 kez 1. Day-ahead bileşenleri enerji 46, tıkanıklık 3, kayıp 1.
-      Örnek yük girdi: DDA 1000, LMPDA 52, InSchedule 1060, φ 0.02, bölge fiyatı LMPRT + 2.
-      Örnek yük sonuç: DRT 1038.80, day-ahead 52000, dengeleme 2337.70, toplam 54337.70, ortalama 52.3081 $/MWh.
-    notes: "11-calc-settlement-uplift.md > Calculation 1.1: generator ; 11-calc-settlement-uplift.md > Calculation 1.2: load-serving entity (LSE) ; 11-calc-settlement-uplift.md > Code and output for Question 1"
-
-  - id: tr-abd-sapma
-    title: "Aynı santral, aynı sapma: Türkiye ve PJM"
-    summary: "PTF, SMF ve sapmayı gir, aynı santralin Türkiye ve PJM kurallarıyla ne kazandığını karşılaştır."
-    track: uzlasma
-    lesson: k-katsayisi
-    formula: |-
-      Türkiye, 2026-11-01 parametreleri: V 100, B 100, AFL 4500. Açıkta k 0.06, l 0.03. Fazlada k 0.03, l 0.06. m 0.05, n 0.05.
-      Negatif fiyat: max(PTF, SMF) ≥ AFL ise AFL × 1.05 × (1 + k), değilse max(V, PTF, SMF) × (1 + k).
-      Pozitif fiyat: min(PTF, SMF) < V ise −B × (1 + l), değilse min(PTF, SMF) × (1 − l).
-      KÜPST = max(|gerçekleşen − plan| − m × plan, 0) × max(750, PTF, SMF) × n.
-      Net TR = plan × PTF + sapma × (sapma > 0 ise pozitif fiyat, değilse negatif fiyat) − KÜPST.
-      PJM: LMPDA = PTF / kur, LMPRT = SMF / kur, kur 3633.99 / 73.01 = 49.7739 TL/USD. ρ = 1.288 + 0.958 + 0.875 = 3.121 $/MWh.
-      Net PJM = plan × LMPDA + sapma × LMPRT − (|sapma| / plan > 0.05 ve |sapma| ≥ 5 ise |sapma| × ρ, değilse 0).
-      Örnek sonuç (plan 100, PTF 3000), Türkiye ve PJM TL net:
-      gerçekleşen 70, SMF 3400, açık: 187630 ve 193340.
-      gerçekleşen 70, SMF 2500, fazla: 203550 ve 220340.
-      gerçekleşen 130, SMF 3400, açık: 383050 ve 397340.
-      gerçekleşen 130, SMF 2500, fazla: 366750 ve 370340.
-      gerçekleşen 97, SMF 3400, açık: 289188 ve 289800.
-    notes: "11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation ; 11-calc-settlement-uplift.md > Code and output for Question 7"
+      Örnek A1 sonuç: day-ahead 5000, dengeleme −372.92 (enerji −307.50, tıkanıklık −60.00, kayıp −5.42), net 4627.08, sayaç 94.583 MWh.
+      Örnek sapma girdi (PJM): qDA 100, LMPDA 60.27, qRT 70, LMPRT 68.31. Sapma −30 MWh, oran %30, ikisi de eşiği aşar.
+      Örnek sapma sonuç: day-ahead 6027, dengeleme −2049, sapma payı −94, net 3884.
+      Yük tarafı (A2, DRT = (1 − φ) × InSchedule) laboratuvarda yok, derste elle işlenir: toplam 54337.70.
+    notes: "11-calc-settlement-uplift.md > Calculation 1.1: generator ; 11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation ; 11-calc-settlement-uplift.md > Code and output for Question 1 ; 11-calc-settlement-uplift.md > Code and output for Question 7"
 
   - id: uplift-makewhole
     title: "Make-whole ve uplift dağıtımı"
@@ -231,5 +211,4 @@ labs:
       Örnek girdi: P 64.89, G 3.10, Bg 0.45, HR 7.0, V 3, eg 0.053, A 22.
       Örnek sonuç: EIA tarzı brüt 43.19, teslim gazla 40.04, V sonrası 37.04, karbonla 28.88. IHR 20.93, net IHR 17.43, verim %48.7.
       Kömür örneği: pc 52, hc 22, HRc 10.5, Vc 4.50, ec 0.0956. DS 35.57, karbonla 13.49.
-      Türkiye örneği: PTF 3200, ısı oranı 2.05, gaz 1250 TL/MWh-termal, VOM 150. Marj 487.5 TL/MWh.
     notes: "14-calc-ftr-virtuals-hedging.md > 16. Spark spread, dark spread and implied heat rate"

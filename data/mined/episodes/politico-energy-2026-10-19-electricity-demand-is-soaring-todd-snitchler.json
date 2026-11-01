@@ -1,0 +1,548 @@
+{
+  "episode_id": "politico-energy-2026-10-19-electricity-demand-is-soaring-todd-snitchler",
+  "one_liner": "EPSA's Todd Snitchler argues that deposit-backed tariffs can shrink speculative load forecasts, and that bilateral deals and PJM market reform, not curtailing data centers first, should close the supply gap.",
+  "summary": "Arianna Skibell asks Todd Snitchler, who leads the trade group for competitive power suppliers, how the grid should handle demand after more than 20 years of flat load. He starts with forecasting. A forecast will always be wrong, so the aim is to be high by as little as possible, since a utility must line up a megawatt of resource for each forecast megawatt. Data centers shop many sites at once, and each utility counts them, which inflates totals. The cure is entry conditions: signed agreements, power supply, site control and deposits large enough to matter. He says one Ohio utility's tariff cut its pipeline from about 30 GW to about 6 GW. On PJM, he reads the move from record-low $28 capacity prices to an auction at the cap and gigawatts short as the market working: it first signaled retirement, then state policy, onshoring and large loads reversed the balance. He adds that capacity is only 7 to 10% of a bill, that ELCC re-rating shrank the supply total, and that the reserve margin is below target but still substantial. He treats the backstop as a one-time step alongside longer-term market reform. He welcomes FERC's rejection of most of PJM's curtailment filing, except the large load registry, citing Commissioner Rosner: curtailment should not come before voluntary demand response, or investment signals change. His preferred tool is bilateral contracting, with Constellation-Google, Crane and Vistra-Meta as examples of cost causers paying in restructured markets. He says the group has backed a carbon price since 2009, but it is out of favor, and markets have already cut emissions. Gas will stay large alongside solar, storage, nuclear and some wind. His hope is state siting reform such as Ohio's House Bill 15. His worry is the roughly 51 GW cleared by PJM but unbuilt, which he attributes to permitting, supply chain and workforce limits.",
+  "why_it_matters": "This is the competitive generators' position on who should carry large-load risk: screen load at entry with deposits, let bilateral contracts assign costs, and resist mandatory curtailment that would weaken capacity revenue signals. It gives useful figures (30 to 6 GW pipeline, 51 GW cleared but unbuilt, capacity at 7 to 10% of a bill, 890 MW and 433 MW of uprates), but they come from a group whose members earn those capacity prices, so the framing should be checked against consumer and PJM monitor views.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "capacity-adequacy",
+    "regional-markets",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Todd Snitchler",
+      "role": "President and CEO",
+      "org": "Electric Power Supply Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:09",
+      "title": "From flat load to uncertain growth",
+      "summary": "Snitchler describes the turn from two decades of flat load to growth from onshoring and large loads, and ranks reliability first with affordability right behind it."
+    },
+    {
+      "at": "00:03:10",
+      "title": "How a load forecast becomes supply, and how it inflates",
+      "summary": "A utility forecasts customers' arrival and must plan matching resources. Data centers shopping several sites get counted in several forecasts, inflating totals."
+    },
+    {
+      "at": "00:05:11",
+      "title": "Screening speculative load",
+      "summary": "States and utilities now ask for signed agreements, power supply, site control and meaningful deposits. An Ohio utility's tariff shrank its pipeline from about 30 GW to about 6 GW."
+    },
+    {
+      "at": "00:07:29",
+      "title": "PJM capacity prices in context",
+      "summary": "Snitchler traces PJM from record-low prices through retirements and new load to an auction at the cap and short of target, then adds bill share, ELCC re-rating and the reserve margin."
+    },
+    {
+      "at": "00:10:38",
+      "title": "What is driving demand",
+      "summary": "He cannot split load growth between manufacturing and data centers, adds electrification such as New England heat pumps, and explains why lumpy data centers get the attention."
+    },
+    {
+      "at": "00:11:42",
+      "title": "Backstop, curtailment and FERC",
+      "summary": "The reliability backstop is framed as a one-time gap filler beside longer-term market reform. FERC kept the large load registry but rejected the rest of the curtailment filing."
+    },
+    {
+      "at": "00:13:56",
+      "title": "Bilateral deals as the fix",
+      "summary": "Asked why he said the structure is not working, Snitchler points to private contracts, naming nuclear uprates and restarts and new gas plants, and contests the idea that this only works outside the Southeast."
+    },
+    {
+      "at": "00:16:58",
+      "title": "Carbon price and climate",
+      "summary": "EPSA has supported a carbon price since 2009, but it is out of favor. He credits restructured markets and gas for emissions cuts and expects a mixed fleet with gas still large."
+    },
+    {
+      "at": "00:20:17",
+      "title": "Hopes and worries",
+      "summary": "He likes state siting reform such as Ohio House Bill 15 and federal permitting legislation, and worries about about 51 GW that PJM has cleared but that remain unbuilt."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Large parts of the US had more than 20 years of flat to declining load growth before onshored manufacturing and large loads reversed the trend, according to Todd Snitchler.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:02:09",
+      "quote": "it's been more than 20 years of flat to declining load growth in large parts of the country",
+      "concepts": ["Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "A load forecast is built from customers a utility expects to join its system over a time horizon, and each forecast megawatt implies a matching resource: Snitchler's round example is 1,000 MW of load in three years requiring 1,000 MW of new resources.",
+      "kind": "mechanism",
+      "speaker": "Todd Snitchler",
+      "at": "00:04:11",
+      "quote": "That means you're gonna need to make sure that you have a thousand megawatts of new resources that are available",
+      "concepts": ["Long-Term Load Forecast", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load forecasters should accept that they will be wrong and aim to err high by as little as possible, because under-forecasting risks reliability while over-forecasting risks stranded assets and bill impacts from unneeded resources.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:03:10",
+      "quote": "you want to be wrong on the high side by as close as you can be",
+      "concepts": ["Long-Term Load Forecast", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load forecasts inflate because data centers rationally shop several sites for the fastest connection at the best price, and each location counts the same prospective load in its own model.",
+      "kind": "mechanism",
+      "speaker": "Todd Snitchler",
+      "at": "00:04:11",
+      "quote": "they're looking for where they can connect fastest at the best price",
+      "concepts": ["Speculative Load", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities are replacing near-free entry to the load forecast with conditions: signed connection agreements, an identified power supply, site control and a meaningful deposit.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:05:11",
+      "quote": "you've got site control, that you paint a meaningful deposit so that there's real skin in the game",
+      "concepts": ["Speculative Load", "Large Load Tariff", "Site Control", "Commercial Readiness Deposit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A deposit only screens load if it is large relative to the sponsor's balance sheet; Snitchler says $100,000 from a company with billions of dollars is not even a rounding error.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24",
+      "quote": "to put 100,000 down to hold their place in line, that's not even a rounding error",
+      "concepts": ["Commercial Readiness Deposit", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An unnamed Ohio utility's tariff requiring a signed interconnection agreement, site control and financial commitment cut its large-load pipeline from about 30 GW to closer to 6 GW, an 80% drop by my arithmetic, though Snitchler cautions the figure may have changed.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24",
+      "quote": "taken their pipeline from roughly 30 gigawatts a couple, three years ago. Now it's down to closer to six gigawatts",
+      "concepts": ["AEP Ohio Data Center Tariff", "Large Load Tariff", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal legislation and bills in other states on load forecasting are under consideration, which Snitchler describes as a discipline to keep forecasts honest.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:05:11",
+      "quote": "You see federal legislation and other states that are also considering load forecasting legislation",
+      "concepts": ["Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only a few years ago PJM capacity cleared at a record low of $28 (unit not stated on air) and was signaling units to retire, while some parties argued PJM was over-procuring.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:07:29",
+      "quote": "PJM was at record low capacity prices, $28",
+      "concepts": ["Capacity Market", "Reliability Pricing Model"],
+      "confidence": "high"
+    },
+    {
+      "text": "Snitchler reads PJM's capacity price surge as the market working as designed: after state policies drove retirements and onshoring and large loads arrived, prices switched from signaling retirement to paying resources to stay and new ones to enter.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:08:29",
+      "quote": "the market is signaling exactly what it should signal is that we need more resources to come on the system",
+      "concepts": ["Capacity Market", "Reliability Pricing Model"],
+      "confidence": "low"
+    },
+    {
+      "text": "Capacity is roughly 7 to 10% of an electricity bill, depending on the year and the price, alongside transmission, distribution, taxes, state policy costs and energy, according to the head of the generators' trade group.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:09:34",
+      "quote": "Capacity is roughly seven to 10%, depending on the year and the price",
+      "concepts": ["Energy Affordability", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's move to re-rate resources under effective load carrying capability necessarily reduced the total accredited supply at the same time load was rising, which affected the calculated reserve margin and contributed to the auction shortfall.",
+      "kind": "mechanism",
+      "speaker": "Todd Snitchler",
+      "at": "00:09:34",
+      "quote": "rating resources differently than they had in the past",
+      "concepts": ["Effective Load Carrying Capability", "Planning Reserve Margin"],
+      "confidence": "high"
+    },
+    {
+      "text": "Snitchler says PJM is not in a crisis: its reserve margin is fairly substantial though below target, and incremental auctions and other processes can bring it closer to target.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:09:34",
+      "quote": "there's a fairly substantial reserve margin. It's below target",
+      "concepts": ["Planning Reserve Margin", "Incremental Auction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers dominate the load growth debate partly because a single 500 to 1,000 MW addition is a lumpy step in the supply and demand balance, even though Snitchler cannot split growth between manufacturing, large loads and electrification.",
+      "kind": "mechanism",
+      "speaker": "Todd Snitchler",
+      "at": "00:10:38",
+      "quote": "a data center is 500 or a thousand megawatts to the system",
+      "concepts": ["Data Center", "Large Load", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's reliability backstop came out of the agreement between the PJM governors and the White House through the National Energy Dominance Council, and Snitchler presents it as a one-time measure to fill the shortfall.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:11:42",
+      "quote": "this one-time utilization of the reliability backstop hopefully fills that gap",
+      "concepts": ["Reliability Backstop Procurement", "National Energy Dominance Council"],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC signaled support for PJM's large load registry but found the rest of the filing to curtail large loads, called IRIS in the episode, a bridge too far, and left the door open to a refiling that answers its objections.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:12:51",
+      "quote": "they like the large load registry, but the rest of the iris filing is something that they were not supportive of",
+      "concepts": ["Interim Resource Adequacy Service", "Large Load Registry"],
+      "confidence": "high"
+    },
+    {
+      "text": "Citing FERC Commissioner David Rosner's concurrence, Snitchler argues mandatory curtailment should not precede voluntary demand response, because a less efficient path changes the investment signals for new resources.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:12:51",
+      "quote": "we don't want to have curtailments happen ahead of voluntary DR",
+      "concepts": ["Demand Response", "Interim Resource Adequacy Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google and Constellation announced 890 MW of nuclear uprates across Constellation's fleet under a commercial agreement, announced in the week of the interview in October 2026 according to Snitchler.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:13:56",
+      "quote": "Google and Constellation announced their 890 megawatt up rates for the nuclear fleet",
+      "concepts": ["Nuclear Power Uprate", "Power Purchase Agreement"],
+      "confidence": "high"
+    },
+    {
+      "text": "Vistra signed an agreement with Meta that adds 433 MW across its nuclear fleet and extends the life of those units, per Snitchler.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:14:57",
+      "quote": "increasing their nuclear fleet by 433 megawatts as well",
+      "concepts": ["Nuclear Power Uprate", "Power Purchase Agreement"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Crane Clean Energy Center is the first retired US nuclear plant to be returned to service under a commercial agreement and is on schedule, according to Snitchler.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:14:57",
+      "quote": "is actually on schedule to get back into service",
+      "concepts": ["Crane Clean Energy Center Restart", "Nuclear Plant Restart"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Snitchler's answer to the conflict between price concerns and investment signals is bilateral contracts between generators and willing customers, which he says add or upgrade resources and put costs on those who cause them.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:13:56",
+      "quote": "the utilization of bilateral agreements between commercial parties",
+      "concepts": ["Power Purchase Agreement", "Cost Causation", "Ratepayer Protection Pledge"],
+      "confidence": "low"
+    },
+    {
+      "text": "Snitchler says the Constellation, Vistra and West Virginia projects are all in restructured markets, which he offers as proof that markets can deliver existing and new supply with the cost causers paying.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:15:58",
+      "quote": "those are all in restructured markets",
+      "concepts": ["Electricity Restructuring", "Cost Causation"],
+      "confidence": "low"
+    },
+    {
+      "text": "EPSA has supported an economy-wide carbon price since 2009, though Snitchler says the approach is now politically out of favor.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:16:58",
+      "quote": "our organization has supported all the way back to 2009",
+      "concepts": ["Carbon Price"],
+      "confidence": "high"
+    },
+    {
+      "text": "Snitchler credits 20 to 30 years of restructured markets and greater natural gas use for steep falls in carbon, particulate, SOx and NOx emissions, a claim from the trade group for those markets' generators.",
+      "kind": "opinion",
+      "speaker": "Todd Snitchler",
+      "at": "00:17:59",
+      "quote": "you've seen emissions fall precipitously",
+      "concepts": ["Electricity Restructuring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ohio's House Bill 15, passed about a year and a half before the interview, gave investors definitive timelines and permit certainty, and Snitchler says it drew a dramatic response of projects at the Ohio Power Siting Board.",
+      "kind": "fact",
+      "speaker": "Todd Snitchler",
+      "at": "00:20:17",
+      "quote": "House Bill 15 about a year and a half ago",
+      "concepts": ["Ohio House Bill 15"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 51 GW of projects have finished PJM's process and hold interconnection agreements but are not yet built, which Snitchler attributes mainly to state and local permitting and siting, supply chains and workforce.",
+      "kind": "number",
+      "speaker": "Todd Snitchler",
+      "at": "00:21:19",
+      "quote": "the last time I checked was about 51 gigawatts through PJM",
+      "concepts": ["Interconnection Queue", "Cleared but Unbuilt Generation"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Period of flat to declining load growth in large parts of the US",
+      "value": "more than 20",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Todd Snitchler",
+      "at": "00:02:09"
+    },
+    {
+      "metric": "Illustrative load forecast and matching resource need",
+      "value": "1,000 over 3 years",
+      "unit": "MW",
+      "as_of": null,
+      "region": null,
+      "speaker": "Todd Snitchler",
+      "at": "00:04:11"
+    },
+    {
+      "metric": "Example deposit that is too small to screen a large company",
+      "value": "100,000",
+      "unit": "USD",
+      "as_of": null,
+      "region": null,
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24"
+    },
+    {
+      "metric": "Ohio utility large-load pipeline before tariff revision",
+      "value": "about 30",
+      "unit": "GW",
+      "as_of": null,
+      "region": "Ohio",
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24"
+    },
+    {
+      "metric": "Ohio utility large-load pipeline after tariff revision",
+      "value": "closer to 6",
+      "unit": "GW",
+      "as_of": null,
+      "region": "Ohio",
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24"
+    },
+    {
+      "metric": "Record low PJM capacity price, a few years before the interview",
+      "value": "28",
+      "unit": "USD (per-unit basis not stated on air)",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Todd Snitchler",
+      "at": "00:07:29"
+    },
+    {
+      "metric": "Life of power sector investments",
+      "value": "40 to 50",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Todd Snitchler",
+      "at": "00:08:29"
+    },
+    {
+      "metric": "Capacity share of an electricity bill",
+      "value": "7 to 10",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Todd Snitchler",
+      "at": "00:09:34"
+    },
+    {
+      "metric": "Typical large data center addition",
+      "value": "500 to 1,000",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Todd Snitchler",
+      "at": "00:10:38"
+    },
+    {
+      "metric": "Google and Constellation nuclear uprates",
+      "value": "890",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Todd Snitchler",
+      "at": "00:13:56"
+    },
+    {
+      "metric": "Vistra nuclear fleet increase under Meta agreement",
+      "value": "433",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Todd Snitchler",
+      "at": "00:14:57"
+    },
+    {
+      "metric": "PJM projects with completed process and interconnection agreements, not yet built",
+      "value": "about 51",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Todd Snitchler",
+      "at": "00:21:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Err high by as little as possible",
+      "explanation": "A long-term load forecast will be wrong, so choose the direction and size of the error. Slightly high protects reliability. Far too high builds stranded assets and raises bills. The target is the smallest positive error, with a megawatt of resource planned for each forecast megawatt.",
+      "speaker": "Todd Snitchler",
+      "at": "00:03:10"
+    },
+    {
+      "name": "Size the deposit to the balance sheet",
+      "explanation": "A financial screen separates real projects only if the deposit matters to the sponsor. $100,000 is trivial to a company with billions, so a queue priced that low stays full of options. Pair a meaningful deposit with signed agreements, power supply and site control so that the forecast counts commitments rather than inquiries.",
+      "speaker": "Todd Snitchler",
+      "at": "00:06:24"
+    },
+    {
+      "name": "Same load, many forecasts",
+      "explanation": "When one prospective data center approaches several utilities and each adds it to its own plan, the sum of the forecasts counts one load many times. Each actor behaves rationally, and the error appears only in aggregation.",
+      "speaker": "Todd Snitchler",
+      "at": "00:04:11"
+    },
+    {
+      "name": "Capacity price as a two-way signal",
+      "explanation": "On a 40 to 50 year investment horizon, a change in a year or two is overnight. A very low price says retire, and a high price says stay and build. On this reading a price spike is the correction of an earlier surplus signal, and not a market failure. This is a generator-side framing.",
+      "speaker": "Todd Snitchler",
+      "at": "00:08:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Natural gas will remain a large part of the US supply mix in the short and medium term, joined by solar, storage, some wind and nuclear.",
+      "speaker": "Todd Snitchler",
+      "at": "00:19:08",
+      "quote": "you're going to continue to see natural gas be a large portion of that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether PJM's capacity price surge shows failure",
+      "position": "The price increase is the correct signal for retention and new entry, its share of the bill is only 7 to 10%, and the system is below target rather than in crisis.",
+      "against": "The consternation over the dramatic capacity price increase and the auction falling short, as raised by the host and by those who object to the prices.",
+      "speaker": "Todd Snitchler",
+      "at": "00:08:29"
+    },
+    {
+      "topic": "Curtailing large loads in emergencies",
+      "position": "Curtailment should not come ahead of voluntary demand response, because a less efficient path would alter investment signals.",
+      "against": "PJM's IRIS filing, in which curtailment of large loads was part of the design.",
+      "speaker": "Todd Snitchler",
+      "at": "00:12:51"
+    },
+    {
+      "topic": "Where large load is being built",
+      "position": "He does not know the percentages, but notes development in the mid-Atlantic, and says bilateral deals are working in restructured markets.",
+      "against": "The host's understanding that most large load investment is in vertically integrated regions like the Southeast, where such deals are harder.",
+      "speaker": "Todd Snitchler",
+      "at": "00:15:58"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speculative Load",
+    "Large Load",
+    "Large Load Tariff",
+    "AEP Ohio Data Center Tariff",
+    "Site Control",
+    "Commercial Readiness Deposit",
+    "Stranded Cost",
+    "Capacity Market",
+    "Reliability Pricing Model",
+    "2028-2029 Base Residual Auction",
+    "Effective Load Carrying Capability",
+    "Planning Reserve Margin",
+    "Incremental Auction",
+    "Reliability Backstop Procurement",
+    "Interim Resource Adequacy Service",
+    "Large Load Registry",
+    "Demand Response",
+    "Cost Causation",
+    "Ratepayer Protection Pledge",
+    "Power Purchase Agreement",
+    "Nuclear Power Uprate",
+    "Nuclear Plant Restart",
+    "Crane Clean Energy Center Restart",
+    "Duane Arnold Restart",
+    "Electricity Restructuring",
+    "Vertically Integrated Utility",
+    "Carbon Price",
+    "Energy Affordability",
+    "Interconnection Queue",
+    "Independent Power Producer"
+  ],
+  "new_concepts": [
+    {
+      "name": "Ohio House Bill 15",
+      "definition": "Ohio's energy law, passed about a year and a half before October 2026, that set definite timelines and permit certainty to attract generation investment through the Ohio Power Siting Board.",
+      "aliases": ["HB 15", "Ohio HB 15"]
+    },
+    {
+      "name": "Cleared but Unbuilt Generation",
+      "definition": "Generation that has finished an interconnection process and holds an agreement but is not yet constructed and connected, often held back by permitting, supply chains or workforce.",
+      "aliases": ["signed but unbuilt generation", "interconnected but unbuilt projects"]
+    }
+  ],
+  "entities": [
+    { "name": "Todd Snitchler", "kind": "person" },
+    { "name": "Arianna Skibell", "kind": "person" },
+    { "name": "David Rosner", "kind": "person" },
+    { "name": "Electric Power Supply Association", "kind": "organization" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "FERC", "kind": "agency" },
+    { "name": "National Energy Dominance Council", "kind": "agency" },
+    { "name": "Ohio Power Siting Board", "kind": "agency" },
+    { "name": "Constellation Energy", "kind": "company" },
+    { "name": "Vistra", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Meta", "kind": "company" },
+    { "name": "Ohio House Bill 15", "kind": "law" }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "FERC order on PJM's IRIS filing, with Commissioner Rosner's concurrence",
+      "author": "FERC",
+      "at": "00:12:51"
+    }
+  ],
+  "open_questions": [
+    "How much of US load growth is data centers, how much is manufacturing, and how much is electrification? Snitchler says he has no good handle on the split.",
+    "How much of PJM's forecast load survives once deposit and site control tests like the Ohio tariff are applied across the region?",
+    "What curtailment design would satisfy FERC if PJM refiles, and how would it rank against voluntary demand response?",
+    "Why have about 51 GW of cleared PJM projects not been built, and how much is due to each of permitting, supply chain and workforce?",
+    "Can bilateral contracts assign costs to data centers in vertically integrated regions as they are said to in restructured markets?"
+  ]
+}

@@ -307,7 +307,7 @@ $$
 
 $g$ is output in MW, $c$ marginal cost in $/MWh, $d$ load, $f$ line flow and $\bar{f}$ its limit. Each input maps to a layer above: costs to EIA-923 and Form 1, ramps and heat rates to CEMS, limits to outage and constraint data, load and renewables to weather.
 
-| Tool | Type | Owner, licence | Verified use |
+| Tool | Type | Owner, license | Verified use |
 |---|---|---|---|
 | PROMOD | Nodal and zonal PCM | Hitachi Energy, commercial | FERC and NETL contracts; 50+ years of ISO use [vendor] ([Hitachi](https://www.hitachienergy.com/products-and-solutions/energy-portfolio-management/market-analysis/promod)) |
 | PLEXOS | Zonal and nodal simulation | Energy Exemplar (Blackstone, Vista) | DOE's July 2025 reliability study ([DOE, p.17](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf)) |
@@ -407,7 +407,7 @@ Oversight depends on the overseen market's vendors. FERC's view of the market is
 
 | FERC contract | Obligated | Period | Per year |
 |---|---:|---|---:|
-| [S&P Global licences](https://www.usaspending.gov/award/CONT_AWD_89603025P0004_8960_-NONE-_-NONE-/) | $2,313,181 | Mar. 2025 to Feb. 2027 | $1.16M |
+| [S&P Global licenses](https://www.usaspending.gov/award/CONT_AWD_89603025P0004_8960_-NONE-_-NONE-/) | $2,313,181 | Mar. 2025 to Feb. 2027 | $1.16M |
 | [Yes Energy market data](https://www.usaspending.gov/award/CONT_AWD_89603023P0018_8960_-NONE-_-NONE-/) | $2,364,147 | Jun. 2023 to Jun. 2027 | $591K |
 | [Genscape, Wood Mackenzie North America](https://www.usaspending.gov/award/CONT_AWD_89603022P0034_8960_-NONE-_-NONE-/) | $2,620,621 | Oct. 2022 to Sep. 2027 | $524K |
 | [S&P Capital IQ Pro and SNL Energy desktop](https://www.usaspending.gov/award/CONT_AWD_89603026C0001_8960_-NONE-_-NONE-/) | $475,410 | Apr. 2026 to Mar. 2027 | $476K |
@@ -433,7 +433,7 @@ S&P takes 38.6% of that total across three contracts, Yes Energy 14.6% and Wood 
 
 That the S&P contract consolidated the two earlier ones is my inference from matching end and start dates.
 
-**Seat prices.** DOE's three-licence PLEXOS awards rose exactly 5% a year, [$154,000](https://www.usaspending.gov/award/CONT_AWD_89303020PFE000047_8900_-NONE-_-NONE-/), [$161,700](https://www.usaspending.gov/award/CONT_AWD_89303021PFE000064_8900_-NONE-_-NONE-/), [$169,785](https://www.usaspending.gov/award/CONT_AWD_89303022PFE000081_8900_-NONE-_-NONE-/), and included training and databases. A later award ran [$185,644](https://www.usaspending.gov/award/CONT_AWD_89303023PFE000105_8900_-NONE-_-NONE-/), or up to about $62,000 a seat. NETL paid [$213,000 for five single-user licences](https://www.usaspending.gov/award/CONT_AWD_89243320PFE000365_8900_-NONE-_-NONE-/), $42,600 each. FERC paid Hitachi $150,000 to $167,000 a year for PROMOD maintenance through [Mar. 2025](https://www.usaspending.gov/award/CONT_AWD_89603024P0013_8960_-NONE-_-NONE-/), and I found no live FERC PROMOD award on Nov. 1. DOE's Office of Electricity took [10 Grid Status licences for $217,281 with options](https://www.usaspending.gov/award/CONT_AWD_89303026POE000009_8900_-NONE-_-NONE-/) to June 2029, about $6,200 a seat-year. A data seat and a modeling engine are different products, so the two prices are not like for like, but the award shows a low-priced entrant reaching a federal buyer.
+**Seat prices.** DOE's three-license PLEXOS awards rose exactly 5% a year, [$154,000](https://www.usaspending.gov/award/CONT_AWD_89303020PFE000047_8900_-NONE-_-NONE-/), [$161,700](https://www.usaspending.gov/award/CONT_AWD_89303021PFE000064_8900_-NONE-_-NONE-/), [$169,785](https://www.usaspending.gov/award/CONT_AWD_89303022PFE000081_8900_-NONE-_-NONE-/), and included training and databases. A later award ran [$185,644](https://www.usaspending.gov/award/CONT_AWD_89303023PFE000105_8900_-NONE-_-NONE-/), or up to about $62,000 a seat. NETL paid [$213,000 for five single-user licenses](https://www.usaspending.gov/award/CONT_AWD_89243320PFE000365_8900_-NONE-_-NONE-/), $42,600 each. FERC paid Hitachi $150,000 to $167,000 a year for PROMOD maintenance through [Mar. 2025](https://www.usaspending.gov/award/CONT_AWD_89603024P0013_8960_-NONE-_-NONE-/), and I found no live FERC PROMOD award on Nov. 1. DOE's Office of Electricity took [10 Grid Status licenses for $217,281 with options](https://www.usaspending.gov/award/CONT_AWD_89303026POE000009_8900_-NONE-_-NONE-/) to June 2029, about $6,200 a seat-year. A data seat and a modeling engine are different products, so the two prices are not like for like, but the award shows a low-priced entrant reaching a federal buyer.
 
 **What a statistical agency buys.** EIA-linked awards include [Enverus at $708,000](https://www.usaspending.gov/award/CONT_AWD_89303026PEI000119_8900_-NONE-_-NONE-/) for Dec. 2025 to Dec. 2026, whose [predecessor](https://www.usaspending.gov/award/CONT_AWD_89303022PEI000078_8900_-NONE-_-NONE-/) bought well-level oil and gas data, [Argus at about $395K a year](https://www.usaspending.gov/award/CONT_AWD_89303023PEI000102_8900_-NONE-_-NONE-/), and [Genscape at about $152K](https://www.usaspending.gov/award/CONT_AWD_89303026CEI000044_8900_-NONE-_-NONE-/). A market participant pays far less than the regulator for a narrower product: WAPA's [PowerRT and PowerIQ subscription](https://www.usaspending.gov/award/CONT_AWD_89503025PWA000508_8900_-NONE-_-NONE-/) runs about $83K a year **[computed]**.
 
@@ -568,7 +568,7 @@ The session's web search budget was exhausted, so checks used direct fetches and
 
 **Open is real.** EIA says NEMS "is open source" and fully documented, NLR has opened ReEDS, and PyPSA-USA and GenX are public ([AEO2026](https://www.eia.gov/outlooks/aeo/narrative/index.php)). Europe offers a hybrid sign in Open-TYNDP ([repo](https://github.com/Open-Energy-Transition/open-tyndp)).
 
-**My read.** Licences are the smaller issue. Input data is what a challenger cannot rebuild, and a closed input set makes an open solver hard to audit.
+**My read.** Licenses are the smaller issue. Input data is what a challenger cannot rebuild, and a closed input set makes an open solver hard to audit.
 
 ### Are production cost models still fit for price forecasting?
 
@@ -590,15 +590,15 @@ The session's web search budget was exhausted, so checks used direct fetches and
 
 **My read.** Start with PUDL for plants and costs, EIA-930 for system shape and gridstatus for ISO prices. Pay only for what fails those: nodal history with vintages, constraints and outages at speed.
 
-### Battery benchmarks: realised revenue or spreads?
+### Battery benchmarks: realized revenue or spreads?
 
-**Modo.** Realised or calibrated-dispatch indices carry less basis risk than spread proxies, under FCA benchmark regulation [vendor] ([Modo](https://modoenergy.com/product/index-licensing)).
+**Modo.** Realized or calibrated-dispatch indices carry less basis risk than spread proxies, under FCA benchmark regulation [vendor] ([Modo](https://modoenergy.com/product/index-licensing)).
 
 **Why it matters.** ERCOT battery revenue fell from $193/kW-yr in 2023 to $28 in 2025 and $24 annualized through Aug. 16, 2026 ([Modo](https://modoenergy.com/research/en/ercot-bess-buildout-q3-2026)), so index design now affects contract settlement.
 
-**Counterweight.** Ascend's 5.2 GW under optimization gives a rival its own realised view [vendor]. No public settlement data lets a third party audit either.
+**Counterweight.** Ascend's 5.2 GW under optimization gives a rival its own realized view [vendor]. No public settlement data lets a third party audit either.
 
-**My read.** Realised indices beat spreads for settlement, but who controls the sample matters as much as method. See [[Storage and Flexibility Field Guide]].
+**My read.** Realized indices beat spreads for settlement, but who controls the sample matters as much as method. See [[Storage and Flexibility Field Guide]].
 
 ### Are federal data flows safe to depend on?
 
@@ -791,7 +791,7 @@ EIA and DOE
 Federal procurement records, read Nov. 1, 2026
 
 53. Portal. https://www.usaspending.gov/
-54. FERC, S&P Global licences. https://www.usaspending.gov/award/CONT_AWD_89603025P0004_8960_-NONE-_-NONE-/
+54. FERC, S&P Global licenses. https://www.usaspending.gov/award/CONT_AWD_89603025P0004_8960_-NONE-_-NONE-/
 55. FERC, Yes Energy, 2023-27. https://www.usaspending.gov/award/CONT_AWD_89603023P0018_8960_-NONE-_-NONE-/
 56. FERC, Yes Energy, 2018-23. https://www.usaspending.gov/award/CONT_AWD_89603018P0060_8960_-NONE-_-NONE-/
 57. FERC, Yes Energy Infrastructure Insights. https://www.usaspending.gov/award/CONT_AWD_89603025P0011_8960_-NONE-_-NONE-/

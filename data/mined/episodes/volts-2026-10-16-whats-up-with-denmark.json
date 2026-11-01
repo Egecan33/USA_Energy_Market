@@ -1,0 +1,683 @@
+{
+  "episode_id": "volts-2026-10-16-whats-up-with-denmark",
+  "one_liner": "Denmark cleaned up supply with wind and biomass but left end uses behind, so its next stage turns on electrifying heat, transport and industry while rationing grid access away from data centers.",
+  "summary": "David Roberts asks Kristian Jensen, CEO of the trade group Green Power Denmark and a former minister, whether the 70 percent target for 2030 is out of reach after Concito put the odds at about 1 percent. Jensen says it is out of reach only under frozen policy, and that the remaining chance is largely weather. He calls carbon capture a necessary but very large bet that absorbed money with better abatement uses, and says peatland restoration lags, which pushes the job back onto energy. Electrification has stalled because Denmark leaned on biomass and biogas and because heat and transport require high upfront spending. He would save biofuels for windless hours, since Denmark has no hydro and few batteries. Interconnectors do the storage work: wind goes to Norway on windy days and Norway sends hydro back. Requests for 70 GW against a 7 GW peak system are, he says, mostly not real demand, and a bill would rank connections with data centers last. Municipal grid companies invest for the long term under a revenue cap, and smart meters with hourly prices have cut peaks, with district heating thermal storage next. Solar backlash follows from fixed connection and assessment costs that push farms larger; part local ownership is the proposed answer. Large heat pumps in district heating already pay without subsidy, limited by credit and by gas boilers not yet paid off. EV sales grew from tax breaks plus chargers plus culture change, vehicle-to-grid comes next, and per-mile charges remain unresolved. Jensen defends power-to-X for hard-to-abate sectors and says the center right's business and security case plus the center left's climate case should keep the consensus together.",
+  "why_it_matters": "Denmark is a live comparison for US debates on large-load queues, municipal distribution ownership, hourly retail pricing and heat electrification. It shows a high-renewables system where the binding problem moved from supply to end-use electrification, and where a government ranks grid access by social priority rather than arrival order. The show notes say an October 1 agreement has since put most data centers at the back of the queue. Nearly all of it rests on one interested party, the head of the Danish renewables trade group, so treat the figures as his and check them.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "utilities-finance",
+    "transmission-interconnection",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Kristian Jensen",
+      "role": "CEO; former Danish minister of taxation, foreign affairs and finance",
+      "org": "Green Power Denmark"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0001",
+      "title": "Is the 70 percent target out of reach?",
+      "summary": "Denmark has cut emissions about 50 percent since 1990, but watchdogs doubt the 2030 target. Jensen says it is reachable only with new policy on gas heat and industry, and that luck on weather is the rest."
+    },
+    {
+      "at": "p0011",
+      "title": "Carbon capture and the peatlands lag",
+      "summary": "The CCS tender shrank to few projects. Jensen calls CCS a very large bet, and says peatland restoration is stuck on the difficulty of persuading farmers."
+    },
+    {
+      "at": "p0017",
+      "title": "Why electrification lagged: biomass and wood pellets",
+      "summary": "Biomass and biogas let Denmark decarbonize without electrifying, and upfront costs held back heat and transport. Jensen wants biofuels reserved for hours without wind and solar."
+    },
+    {
+      "at": "p0031",
+      "title": "Few batteries, many interconnectors",
+      "summary": "High reliability removes the backup motive for home batteries, and interconnectors to neighboring countries provide two-way balancing, especially with Norwegian hydro."
+    },
+    {
+      "at": "p0045",
+      "title": "Data centers and the connection prioritization bill",
+      "summary": "About 70 GW of requests against a 7 GW peak system led to a pause. Jensen says the real figure is 20 to 25 GW over ten years, and describes a bill ranking who connects first."
+    },
+    {
+      "at": "p0067",
+      "title": "Municipally owned grid companies",
+      "summary": "Local grid monopolies have capped revenue but free choice over spending, which supports long-horizon investment such as fiber. Boards increasingly need outside expertise."
+    },
+    {
+      "at": "p0085",
+      "title": "Smart meters, hourly prices and thermal batteries",
+      "summary": "Smart meters and hourly prices shift household use and cut peaks, automation is spreading, and the larger gain lies in district heating tanks that store cheap power as heat."
+    },
+    {
+      "at": "p0107",
+      "title": "Solar backlash and local ownership",
+      "summary": "Co-op wind gave way to professional developers as requirements rose. Fixed costs push solar farms larger, feeding the fields of iron backlash, and part local ownership is the proposed remedy."
+    },
+    {
+      "at": "p0135",
+      "title": "Agrivoltaics and biodiversity",
+      "summary": "Crop trials are at an early stage and matter partly for local acceptance. Jensen argues solar farms hold more biodiversity than monocrop fields."
+    },
+    {
+      "at": "p0157",
+      "title": "District heating: heat pumps, geothermal and finance",
+      "summary": "District heating moves to heat pumps and electric boilers, with geothermal in a few places. It needs no subsidy but faces credit limits and undepreciated gas boilers. Individual heat pumps get state grants."
+    },
+    {
+      "at": "p0205",
+      "title": "The EV transition and vehicle-to-grid",
+      "summary": "Tax breaks, charging buildout and culture change drove EV sales. Cars must be vehicle-to-grid ready from next year, but household equipment is still being tested."
+    },
+    {
+      "at": "p0239",
+      "title": "Road pricing and fiscal room",
+      "summary": "Fuel tax revenue is falling and per-mile charges have been debated for about 20 years, with trucks already paying. Pension age reform buys Denmark fiscal time."
+    },
+    {
+      "at": "p0263",
+      "title": "Power-to-X and eSAF",
+      "summary": "Jensen concedes direct electrification is best but argues aviation, shipping, steel and chemicals need green fuels, and describes Danish production and an export position toward Germany."
+    },
+    {
+      "at": "p0275",
+      "title": "Can Denmark build enough clean power?",
+      "summary": "New offshore capacity and approved onshore connections mean supply depends on market demand, so the emphasis shifts to consumption, including industrial heat pumps at Arla."
+    },
+    {
+      "at": "p0285",
+      "title": "Will the political consensus hold?",
+      "summary": "Jensen expects the center right's business and security case and the center left's climate case to keep the coalition together, while noting real fights over ambition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Jensen argues Denmark's 70 percent 2030 target is out of reach under frozen policy, and that any remaining chance without new policy depends on the weather because the system leans so heavily on wind and solar.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0004",
+      "quote": "if you have a frozen policy, we should be super optimistic and super lucky if we get to the 70",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Danish think tank Concito's probabilistic projections put the chance of hitting the 70 percent 2030 target at about 1 percent, and the Independent Climate Council said it could not see a government path there.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "p0003",
+      "quote": "put the percentage of hitting that target at about 1%",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen judges that the Danish government took a very large chance on carbon capture and storage, spending sums that could have bought more decarbonization elsewhere, because CCS asked industry to change little.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0012",
+      "quote": "they’ve invested a huge sum on CCS where they could have used that on other areas that are giving them more decarbonization for the same funds",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Danish electrification lagged because biomass and biogas offered another route to lower emissions, and because heat and transport conversion has high upfront investment and low annual cost.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0018",
+      "quote": "the upfront investments are quite big, and then the year-to-year costs are quite low",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen's preferred role for biomass and biogas in a flat country with almost no hydropower is dispatchable backup for hours without wind and solar, because they are easier to store than sunshine.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0030",
+      "quote": "it’s much easier to save biogas than it is to save sunshine",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Green Power Denmark calculates that electricity generated from biomass will fall by a large amount over the next 10 years as wind and solar grow; Jensen's wording, 'drop approximately one-third of what it is today', leaves open whether it falls to or by a third.",
+      "kind": "forecast",
+      "speaker": "Kristian Jensen",
+      "at": "p0022",
+      "quote": "the production of the electricity coming from biomass will drop approximately one-third of what it is today during the next 10 years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-scale and home batteries remain scarce in Denmark partly because supply is available 99.995 percent of the time, so households have no backup motive, and only recently has price arbitrage drawn interest.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0032",
+      "quote": "the amount of time when you have power in the socket in Denmark is 99.995% of the time",
+      "concepts": ["Energy Arbitrage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnectors to Sweden, Germany, the UK, Belgium and Norway substitute for domestic storage: Denmark imports when local output is low and exports on windy days, letting Norway shut hydro and save the water, so the two act as each other's battery.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0040",
+      "quote": "we are sending tons of power to Norway so they can shut down the hydro plants and save the water",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Jensen says Denmark's roughly 70 GW of connection requests overstate real demand because data centers apply at several sites intending to use one and batteries are also speculating; he puts a realistic figure at 20 to 25 GW in 10 years.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0054",
+      "quote": "I think the realistic target in Denmark should be around 20, 25 gigawatts coming 10 years from now",
+      "concepts": ["Speculative Load", "Data Center", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Danish grid connection prioritization bill ranks applicants in tiers: first health, defense and natural consumer growth such as EVs; next industry, district heating, hydrogen and eSAF; then batteries; and data centers last.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0064",
+      "quote": "And in the end, with the lowest priority, data centers",
+      "concepts": ["Large Load Interconnection", "Load Interconnection Queue", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Some existing Danish data centers use far less than their grid connections, for example 200 MW drawn on a 1 GW connection, so data center growth can continue even with last place in new connection priority.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0064",
+      "quote": "Perhaps they have one gigawatt connection, but only using 200 megawatts",
+      "concepts": ["Data Center Utilization", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Danish grid connection requests run through two levels: customers apply to their local grid operator, which collects requests and works out with the TSO Energinet how to manage them.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0066",
+      "quote": "you go to your local grid operator, and they collect all the requests for grid connections",
+      "concepts": ["Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Danish local grid companies are monopolies with regulated limits on revenue, but owners decide freely how to spend it, a structure Jensen credits for long-horizon investment such as fiber to every house that looked uncommercial 20 years ago.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0080",
+      "quote": "there are a regulation to how much they can take in revenue",
+      "concepts": ["Public Power Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The weakness of community-owned Danish grid companies is governance: multi-billion businesses are run by lay boards of teachers, nurses and small business owners, so more boards are adding outside specialists.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0080",
+      "quote": "you’re getting more and more multi-billion companies that are run by people who perhaps just be a school teacher or a nurse",
+      "concepts": ["Public Power Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A roughly 15-year-old Danish decision to give everyone smart meters means most Danes now pay a price set hour by hour, with higher prices in the morning peak and from 5 PM to 8 PM, and Jensen says this has cut peak hours significantly.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0090",
+      "quote": "that has reduced peak hours significantly in Denmark",
+      "concepts": ["Dynamic Pricing", "Advanced Metering Infrastructure", "Peak Demand", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen says household load shifting is small and the larger flexibility gain is industrial: district heating systems make heat when power is cheap and store it in insulated water tanks, cutting customer costs.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0102",
+      "quote": "you produce a lot of heat when prices are low, and saving that heat in thermal batteries and using that for later",
+      "concepts": ["Load Flexibility", "Temporal Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar farms grew large because grid connection cost is high whatever the plant's size, as are environmental assessments, so developers lower cost per kWh by spreading those fixed costs over more output; policy requirements thereby pushed farms larger.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0116",
+      "quote": "So if you want to lower your cost per produced kilowatt hour-",
+      "concepts": ["Point of Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising environmental and technical requirements moved Danish onshore wind from local co-ops to professional developers; some developers restore local ownership by selling on, for example, one of five turbines to residents.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0116",
+      "quote": "So if I create five wind turbines, I own four of them, and the fifth I sell out to the locals",
+      "concepts": ["Onshore Wind Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Denmark's largest onshore wind turbine, an offshore machine placed on land, is owned by 2,800 families in its municipality and drew no complaints, which Jensen offers as evidence that co-ownership removes opposition.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0134",
+      "quote": "It is owned by 2,800 families in the municipality, and it was created with zero complaints",
+      "concepts": ["Onshore Wind Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large heat pumps in Danish district heating save money against natural gas or biogas with no subsidy, so Jensen says access to credit is the main constraint, while individual heat pumps replacing oil or gas receive state grants.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0178",
+      "quote": "the only thing holding them back right now is their access to credit",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "District heating loans can carry a municipal guarantee, which lowers the interest rate because the municipality stands behind the debt.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0184",
+      "quote": "there is a municipality guarantee that are lowering your cost to take that loan",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Jensen says the cheapest Danish heat comes from a district heating system that runs a heat pump on its own wind or solar over a direct line.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0188",
+      "quote": "the cheapest heat system we have in Denmark is a district heating with their own production of the power",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A district heating operator that bought a gas boiler six years ago on a 20-year payback resists early retirement without a further incentive, which is why Jensen says energy transitions run on a timescale of decades even when greenfield economics are clear.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0198",
+      "quote": "perhaps they calculated that it should take 20 years to pay that back",
+      "concepts": ["Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Danish EV adoption started with removal of car taxes on EVs, and Jensen says that with near price parity many models would now win on lifetime cost without the tax break; he also credits charging buildout and a change in social norms.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0212",
+      "quote": "even without the tax break, it would be a better lifetime total cost of ownership",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen says all cars in Denmark must be vehicle-to-grid ready from next year, but household equipment to send power back to the grid is still immature and in large-scale testing.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0228",
+      "quote": "From next year, all cars should be vehicle-to-grid ready in Denmark",
+      "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Danish trucks already pay a per-distance charge because the fleet is small and easy to implement; Jensen sees cars following with rates higher in cities with transit and lower in rural areas, as EVs erode fuel tax revenue.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0248",
+      "quote": "you can charge more in cities with an alternative",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen says Denmark's rising retirement age gives it fiscal room to replace fuel tax revenue that other countries, including Germany, lack.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0262",
+      "quote": "The retirement age reforms in Denmark are giving us room and time to get that into place",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen concedes direct electrification is the best use of power, but argues green fuels must start now for aviation, long-haul shipping, steel and chemicals, as EVs improved from a poor use of power 15 years ago.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0268",
+      "quote": "I agree with those people saying that direct electrification is the best way of using power, so we should do both",
+      "concepts": ["Sustainable Aviation Fuel"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Denmark already produces green hydrogen for refineries, e-methanol for Maersk ships and for Lego, and e-ammonia for fertilizer, and a German company has placed a multi-billion kroner eSAF order there.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0272",
+      "quote": "We have e-ammonia going into the fertilizer industry",
+      "concepts": ["Sustainable Aviation Fuel"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen says Denmark's seabed lets it produce more power than it consumes, and because European grids are congested, converting the surplus to eSAF, e-methanol or hydrogen beats exporting it as electricity.",
+      "kind": "mechanism",
+      "speaker": "Kristian Jensen",
+      "at": "p0274",
+      "quote": "since the grids are connected and congested through Europe",
+      "concepts": ["Offshore Wind Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen says Arla plans to convert all its dairy sites to heat pumps as a business case, because payback now compares with its other investments.",
+      "kind": "fact",
+      "speaker": "Kristian Jensen",
+      "at": "p0280",
+      "quote": "they want to change all the dairy production sites into heat pumps",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jensen, a center-right politician leading a green trade group, explains Danish climate consensus as two arguments that coexist: the center right wants energy independence and a business case, and the center left wants climate action, with the wind industry reinforcing both.",
+      "kind": "opinion",
+      "speaker": "Kristian Jensen",
+      "at": "p0290",
+      "quote": "There’s a consensus from the center left that we need to do this for environmental and climate reasons",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Danish emissions reduction since 1990", "value": "about 50", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0001"},
+    {"metric": "Danish 2030 emissions target against 1990", "value": "70", "unit": "percent", "as_of": "2030", "region": "Denmark", "speaker": "David Roberts", "at": "p0001"},
+    {"metric": "Concito probability of hitting the 2030 target", "value": "about 1", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0003"},
+    {"metric": "Danish 2035 emissions target against 1990", "value": "82 or higher", "unit": "percent", "as_of": "2035", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0008"},
+    {"metric": "Danish climate neutrality target year", "value": "2045", "unit": "year", "as_of": "2045", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0008"},
+    {"metric": "Peatland programme progress against its 2030 goal", "value": "about one third", "unit": null, "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0015"},
+    {"metric": "Electrification progress quoted back to Jensen; transcript text is garbled ('40% of the way to 1930')", "value": "2", "unit": "percent of the way to the electrification needed", "as_of": null, "region": "Denmark", "speaker": "David Roberts", "at": "p0017"},
+    {"metric": "Time with power available at the socket", "value": "99.995", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0032"},
+    {"metric": "Grid connection requests", "value": "about 70", "unit": "GW", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0049"},
+    {"metric": "Grid peak capacity as stated", "value": "about 7", "unit": "GW", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0049"},
+    {"metric": "Realistic new demand in 10 years, per Jensen", "value": "20 to 25", "unit": "GW", "as_of": "2036", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0054"},
+    {"metric": "Illustrative data center use of a 1 GW connection", "value": "200", "unit": "MW", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0064"},
+    {"metric": "Time since the Danish smart meter decision", "value": "about 15", "unit": "years", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0086"},
+    {"metric": "Evening higher-price window", "value": "5 PM to 8 PM", "unit": "local time", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0090"},
+    {"metric": "Local co-owners of Denmark's largest onshore turbine", "value": "2,800", "unit": "families", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0134"},
+    {"metric": "Danish families on district heating", "value": "70", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0157"},
+    {"metric": "Illustrative payback assumed on a gas boiler", "value": "20", "unit": "years", "as_of": null, "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0198"},
+    {"metric": "EV share of private new vehicle sales", "value": "about 96", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0207"},
+    {"metric": "EV share of total new vehicle sales", "value": "80 to 85", "unit": "percent", "as_of": "2026", "region": "Denmark", "speaker": "David Roberts", "at": "p0209"},
+    {"metric": "Distance to a fast charger anywhere in Denmark", "value": "within 10", "unit": "miles", "as_of": "2026", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0224"},
+    {"metric": "Share of world population that has ever flown", "value": "20", "unit": "percent", "as_of": "2026", "region": "World", "speaker": "Kristian Jensen", "at": "p0268"},
+    {"metric": "Homes served by the offshore wind farm due at year end", "value": "1 million", "unit": "homes", "as_of": "2026-12", "region": "Denmark", "speaker": "Kristian Jensen", "at": "p0278"}
+  ],
+  "mental_models": [
+    {
+      "name": "Supply cleaned, demand unchanged",
+      "explanation": "A country can reach high renewable shares and still have barely electrified its end uses, since biomass and biogas lower emissions without moving heat, transport or industry onto the grid. The later stage is an end-use problem where supply depends on market demand.",
+      "speaker": "Kristian Jensen",
+      "at": "p0278"
+    },
+    {
+      "name": "Neighbors as a two-way battery",
+      "explanation": "Well-interconnected systems with different resources can store for each other. Danish wind surplus lets Norway hold back hydro, and Norway returns power when wind is low. This weakens the case for domestic storage, which is partly why Denmark has few batteries.",
+      "speaker": "Kristian Jensen",
+      "at": "p0042"
+    },
+    {
+      "name": "Connection queue ranked by social priority",
+      "explanation": "When requests far exceed grid capacity, rank them by purpose instead of arrival order: essential services and organic growth first, then industry and heat, then batteries, and data centers last. Unused capacity on existing connections remains a path for lower-ranked loads.",
+      "speaker": "Kristian Jensen",
+      "at": "p0064"
+    },
+    {
+      "name": "Fixed costs drive project size, and size drives backlash",
+      "explanation": "With unit cost roughly (fixed connection and assessment costs plus scalable costs) divided by lifetime kWh, a fixed cost per project rewards making each project larger. Requirements meant to protect landscapes can therefore produce the large sites that provoke opposition.",
+      "speaker": "Kristian Jensen",
+      "at": "p0118"
+    },
+    {
+      "name": "Revenue cap plus owner freedom",
+      "explanation": "Regulating how much a local monopoly may collect while leaving spending to its community owners supports patient, multi-decade investment that a quarterly investor would avoid, at the cost of lay boards overseeing multi-billion businesses.",
+      "speaker": "Kristian Jensen",
+      "at": "p0080"
+    },
+    {
+      "name": "Sell a share to end the opposition",
+      "explanation": "A resident who co-owns a project gains income when it produces and loses the standing to oppose it. Pairing a professional developer with a local minority stake keeps technical capacity while addressing acceptance.",
+      "speaker": "Kristian Jensen",
+      "at": "p0130"
+    },
+    {
+      "name": "Greenfield answer against sunk-asset path",
+      "explanation": "What is obviously best on a blank sheet can still wait decades because recent long-lived assets have not been paid off. Measuring a transition by greenfield economics overstates its speed unless an incentive covers early retirement.",
+      "speaker": "Kristian Jensen",
+      "at": "p0202"
+    },
+    {
+      "name": "Tax what you want less of",
+      "explanation": "Denmark's lever is relative price: tax fossil fuels, leave biomass untaxed, remove car taxes on EVs and grant money where upfront cost is large against house value. Subsidy is withdrawn where the economics already work.",
+      "speaker": "Kristian Jensen",
+      "at": "p0168"
+    },
+    {
+      "name": "Consensus from two reasons",
+      "explanation": "A durable energy policy can rest on separate motives for each side: climate for the left, independence and business case for the right. A domestic industry and geopolitical shocks strengthen the second motive.",
+      "speaker": "Kristian Jensen",
+      "at": "p0290"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New Danish electrification rate statistics for 2025, due about two weeks after recording, will show a significant jump.",
+      "speaker": "Kristian Jensen",
+      "at": "p0018",
+      "quote": "it will have a increase, a jump up, that will be significant in Danish terms",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Under frozen policy Denmark has only a very slim chance of reaching its 70 percent target by 2030.",
+      "speaker": "Kristian Jensen",
+      "at": "p0004",
+      "quote": "it’s a very slim chance that we’ll get there",
+      "deadline": "2030"
+    },
+    {
+      "text": "Real new Danish grid demand will reach about 20 to 25 GW within 10 years, far below the 70 GW requested.",
+      "speaker": "Kristian Jensen",
+      "at": "p0054",
+      "quote": "around 20, 25 gigawatts coming 10 years from now",
+      "deadline": "2036"
+    },
+    {
+      "text": "Danish biomass power generation will drop substantially, on Green Power Denmark's calculation by or to about one third, within 10 years.",
+      "speaker": "Kristian Jensen",
+      "at": "p0022",
+      "quote": "will drop approximately one-third of what it is today during the next 10 years",
+      "deadline": "2036"
+    },
+    {
+      "text": "Vehicle-to-grid use will take off in Denmark in 2027.",
+      "speaker": "Kristian Jensen",
+      "at": "p0234",
+      "quote": "I think you’ll see next year that this will actually take off quite tremendously",
+      "deadline": "2027"
+    },
+    {
+      "text": "A Danish offshore wind farm supplying power for 1 million homes will come online by the end of 2026.",
+      "speaker": "Kristian Jensen",
+      "at": "p0278",
+      "quote": "end of this year, we’ll have a new wind farm that will provide power for 1 million Danish homes",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "Denmark will have a system running to add new grid customers within a few weeks of recording.",
+      "speaker": "Kristian Jensen",
+      "at": "p0066",
+      "quote": "we can begin to add new customers onto the grid in a few weeks’ time",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "Thermal storage will spread across Danish district heating in the coming years.",
+      "speaker": "Kristian Jensen",
+      "at": "p0106",
+      "quote": "thermal batteries right now are really gonna spread all over Denmark in the coming years",
+      "deadline": null
+    },
+    {
+      "text": "Denmark will adopt per-mile car charges with rates differentiated by location within some years.",
+      "speaker": "Kristian Jensen",
+      "at": "p0248",
+      "quote": "we’ll get to that point within some years where you can actually do a per mileage payment",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the 2030 target is out of reach",
+      "position": "The target remains reachable if government acts on gas heating and industrial fuel use, though not under frozen policy.",
+      "against": "The Independent Climate Council's finding of no visible path and Concito's roughly 1 percent probability.",
+      "speaker": "Kristian Jensen",
+      "at": "p0004"
+    },
+    {
+      "topic": "Size of the CCS bet",
+      "position": "CCS should succeed for hard-to-decarbonize uses, but the government over-allocated money to it relative to cheaper abatement.",
+      "against": "The Danish government's choice to fund CCS at scale.",
+      "speaker": "Kristian Jensen",
+      "at": "p0012"
+    },
+    {
+      "topic": "Reading of the 70 GW connection queue",
+      "position": "The queue is not real demand, since it includes duplicate sites and speculative batteries, and it should be read as 20 to 25 GW.",
+      "against": "Taking requests at face value, as implied in the host's framing of an oversubscribed grid.",
+      "speaker": "Kristian Jensen",
+      "at": "p0052"
+    },
+    {
+      "topic": "Power-to-X against direct electrification",
+      "position": "Both should proceed; green fuels need to start now for hard-to-abate sectors, as EVs improved with use.",
+      "against": "People who say direct electrification should come first and that power-to-fuel drains momentum, as raised by David Roberts.",
+      "speaker": "Kristian Jensen",
+      "at": "p0266"
+    },
+    {
+      "topic": "Municipal fiber investment",
+      "position": "Local grid companies' fiber buildout proved a fantastic investment despite weak commercial logic at the start.",
+      "against": "Politicians and others who said at the time it was digging money into the ground.",
+      "speaker": "Kristian Jensen",
+      "at": "p0074"
+    },
+    {
+      "topic": "Solar and biodiversity",
+      "position": "Solar farms hold more biodiversity than a monocrop field.",
+      "against": "The rural view, including some of Jensen's farming family, implied by the fields of iron backlash from the populist right.",
+      "speaker": "Kristian Jensen",
+      "at": "p0152"
+    }
+  ],
+  "concepts": [
+    "Electrification",
+    "Data Center",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Data Center Utilization",
+    "Data Center Moratorium",
+    "Carbon Capture and Storage",
+    "Dynamic Pricing",
+    "Advanced Metering Infrastructure",
+    "Demand Response",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Peak Demand",
+    "Energy Arbitrage",
+    "Public Power Utility",
+    "Offshore Wind Power",
+    "Onshore Wind Power",
+    "Sustainable Aviation Fuel",
+    "Electric Vehicle Charging Load",
+    "Stranded Cost",
+    "Point of Interconnection"
+  ],
+  "new_concepts": [
+    {
+      "name": "District Heating",
+      "definition": "A network that delivers hot water from central plants to buildings through insulated pipes, serving about 70 percent of Danish families and offering a large flexible electric load once fed by heat pumps and electric boilers.",
+      "aliases": ["district heat", "district heating network"]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "A machine that moves heat using electricity rather than generating it from fuel, used in homes and at industrial scale in district heating and factories.",
+      "aliases": ["heat pumps", "industrial heat pump"]
+    },
+    {
+      "name": "Thermal Energy Storage",
+      "definition": "Storing energy as heat, commonly in insulated water tanks, so heat can be produced in cheap power hours and used later.",
+      "aliases": ["thermal battery", "thermal batteries"]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Bidirectional charging that lets a parked electric vehicle return power to a home or grid, treating the EV fleet as a distributed battery.",
+      "aliases": ["V2G", "vehicle to grid"]
+    },
+    {
+      "name": "Power-to-X",
+      "definition": "Using electricity to make hydrogen and derived fuels or feedstocks such as e-methanol, e-ammonia, e-methane and eSAF for sectors hard to electrify directly.",
+      "aliases": ["power-to-fuel", "PtX", "indirect electrification"]
+    },
+    {
+      "name": "Grid Connection Prioritization",
+      "definition": "Rationing scarce grid capacity by a policy ranking of customer types rather than by arrival order, as in the Danish bill placing data centers last.",
+      "aliases": ["connection prioritization", "priority queue for grid connections"]
+    },
+    {
+      "name": "Local Co-Ownership of Renewables",
+      "definition": "Selling part of a wind or solar project to nearby residents, as a co-op or a minority stake alongside a developer, to share income and win local acceptance.",
+      "aliases": ["community ownership", "local ownership", "wind co-op"]
+    },
+    {
+      "name": "Biomass Power",
+      "definition": "Electricity generated by burning straw, wood or wood pellets, or by using biogas, which in Denmark serves as dispatchable backup in a system without hydropower.",
+      "aliases": ["biomass generation", "bioenergy"]
+    },
+    {
+      "name": "Road Usage Charge",
+      "definition": "A per-distance charge on vehicles that can replace fuel tax revenue as EVs spread, and may vary by location or by access to alternatives.",
+      "aliases": ["per-mile charge", "mileage tax", "per mileage payment"]
+    }
+  ],
+  "entities": [
+    {"name": "Kristian Jensen", "kind": "person"},
+    {"name": "Green Power Denmark", "kind": "organization"},
+    {"name": "Energinet", "kind": "organization"},
+    {"name": "Independent Climate Council", "kind": "agency"},
+    {"name": "Concito", "kind": "organization"},
+    {"name": "Maersk", "kind": "company"},
+    {"name": "Lego", "kind": "company"},
+    {"name": "Arla", "kind": "company"},
+    {"name": "Danish grid connection prioritization bill", "kind": "law"},
+    {"name": "Russian full-scale invasion of Ukraine", "kind": "event"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Assessment of Denmark's path to the 2030 climate target",
+      "author": "Independent Climate Council",
+      "at": "p0003"
+    },
+    {
+      "kind": "report",
+      "title": "Probabilistic projections of Denmark reaching the 70 percent target",
+      "author": "Concito",
+      "at": "p0003"
+    }
+  ],
+  "open_questions": [
+    "Does the 2025 Danish electrification statistic show the jump Jensen predicted, and does it hold in 2026?",
+    "How many of Denmark's 70 GW of connection requests would be built, and how is a duplicate request identified in practice?",
+    "Will priority by customer type hold up if data centers are last but offer to pay for grid expansion or to be flexible?",
+    "Does hourly household pricing cut peak load measurably, and by how much, given that no figure is given here?",
+    "Can Denmark keep backup biomass and biogas credible if certification of imported wood pellets stays disputed?",
+    "What will pay for early retirement of district heating gas boilers that have not been paid off?",
+    "Who supplies interconnector balancing once Germany, Norway and others electrify and need the same flexibility?"
+  ]
+}

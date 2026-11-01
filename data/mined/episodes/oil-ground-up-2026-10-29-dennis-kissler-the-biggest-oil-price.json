@@ -1,0 +1,636 @@
+{
+  "episode_id": "oil-ground-up-2026-10-29-dennis-kissler-the-biggest-oil-price",
+  "one_liner": "A producer-hedging desk head argues the 2026 oil spike is a repairable transport and diesel problem layered on a structural crude surplus, so the larger price risk is down and producers should lock in the curve.",
+  "summary": "Dennis Kissler, who runs BOK Financial's bona fide hedging desk, opens with why US producers hedge: wells cost millions and carry breakevens that analyst calls for $30 to $40 crude threatened before the war. Since the shale bust, the industry has moved from raising capital on volume to locking in net returns of 12 to 18 percent. At today's prices he pushes clients to sell forward. His central frame is the broken truck. Unlike the post-COVID squeeze, when demand chased supply that took years to replace, the market entered the Iran war about 2 million b/d oversupplied, and those barrels still exist. Supply could return 90 to 120 days after an agreement, while demand destruction takes months to reverse, and non-OPEC producers have ramped up meanwhile. He projects a renewed 2 to 2.5 million b/d surplus and $62 to $65 crude including a $10 to $15 geopolitical premium. Rory Johnston describes a balkanized market in which freight has split WTI from Brent and agrees the surplus is structural, but no longer expects a clean end to the war. Kissler then says the missing variable is the diesel crack, which reached about $120/b against a normal $20 to $25. Europe's refinery closures left it dependent on Russia and the Middle East, and both flows are impaired, so the world lacks 1.3 to 1.6 million b/d of diesel. Diesel reaches inflation with a 9 to 11 month lag, which could push the 10-year yield toward his 6 percent contraction marker. So either deals restore the diesel or a slowdown destroys demand. The Russian cargoes to New York Harbor are too small to matter, and China can fill part of the void but not the gap. Strikes on infrastructure are the main risk to his view. His signpost is the diesel crack falling below $50.",
+  "why_it_matters": "It gives the trading-desk case that crude, not diesel, is the overpriced leg of the 2026 crisis, along with the numbers to test it: crack levels, missing diesel volumes, repair times and the 2 to 2.5 million b/d surplus. It also shows how US producers are actually hedging, and why that selling and their record output could cap the back of the curve. The source sells hedges to producers, so its downside bias needs weighing.",
+  "signal": 4,
+  "pillars": ["oil-refined-products", "trading-risk"],
+  "guests": [
+    { "name": "Dennis Kissler", "role": "Senior Vice President and Head of Trading", "org": "BOK Financial" }
+  ],
+  "sections": [
+    { "at": "00:01:05", "title": "How a bank hedge desk works", "summary": "Kissler describes 40 years in futures and a BOK Financial desk that lays off producer price risk through swaps, futures and options, with physical barrels behind each trade." },
+    { "at": "00:03:08", "title": "Why producers hedge and how that changed", "summary": "The pre-war surplus and $30 to $40 forecasts scared producers, and today's prices let them lock in profit. Since the bust, the industry targets net returns rather than volume." },
+    { "at": "00:07:46", "title": "The broken truck thesis", "summary": "Unlike the post-COVID shortage, the barrels still exist. Kissler walks through supply returning, demand destruction and non-OPEC growth to reach a new surplus and $62 to $65 crude." },
+    { "at": "00:15:33", "title": "Breakevens and the curve", "summary": "Permian breakevens sit in the mid to upper $40s by his base case, higher on new acreage. Johnston notes the belly of the curve lifting, and Kissler describes collars and cost structures such as war insurance." },
+    { "at": "00:22:19", "title": "Reading backwardation in a transport shock", "summary": "Kissler argues backwardation normally signals tight supply, but here it reflects a transportation gap that can close faster. He contrasts Libya in 2011 to 2013 and the far larger US output now." },
+    { "at": "00:24:25", "title": "Balkanized crude and the WTI-Brent split", "summary": "Johnston sets out record WTI Houston-Dated Brent spreads, regional physical premia and discounts, and a much looser WTI curve than Brent." },
+    { "at": "00:26:28", "title": "Diesel cracks as the missing variable", "summary": "Kissler explains the crack calculation, how far it moved from normal, why European refinery closures left the world exposed, and how diesel feeds inflation and rates with a lag." },
+    { "at": "00:30:31", "title": "How the war could end", "summary": "The two compare a clean reopening with a messy, sticky outcome. Kissler centers the fix on 1.3 to 1.6 million b/d of diesel and a higher geopolitical premium, and flags infrastructure strikes as the risk." },
+    { "at": "00:39:24", "title": "Diesel demand and the consumer", "summary": "Johnston says diesel acts like a rate hike on business margins. Kissler shows household fuel spending is below 2006 to 2014 shares, and sets out the choice between a deal and a demand-led correction." },
+    { "at": "00:43:38", "title": "The Russian diesel cargoes", "summary": "They weigh the announced cargoes to New York Harbor, and agree the volumes are small and mainly a local effect. Nobody can add refining capacity in time." },
+    { "at": "00:48:57", "title": "China, India and signposts", "summary": "China can fill a void but not the gap as it rebuilds crude stocks. Kissler wants 75 to 80 percent of Russian and Middle East exports back, and watches for the diesel crack below $50." }
+  ],
+  "claims": [
+    {
+      "text": "BOK Financial's energy desk does not trade speculatively: it hedges producers' forward output, and each trade is tied to physical barrels or molecules.",
+      "kind": "fact",
+      "speaker": "Dennis Kissler",
+      "at": "00:01:05",
+      "quote": "Every time that we do a trade, it actually has molecules or barrels tied to those trades going out.",
+      "concepts": ["Bona Fide Hedge"],
+      "confidence": "high"
+    },
+    {
+      "text": "Before the Iran war the global oil market was about 2 million b/d oversupplied, with crude in the upper $50s to low $60s and some analysts calling for $30 to $40, which pushed producers with $40s to $50s breakevens to lock in two years of prices.",
+      "kind": "fact",
+      "speaker": "Dennis Kissler",
+      "at": "00:03:08",
+      "quote": "we were two million barrels a day globally oversupplied for oil",
+      "concepts": ["New-Well Breakeven", "Forward Curve"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the shale busts, producer hedging shifted from protecting volume-funded growth to securing a net return: producers compare well cost with the curve and hedge when it offers a 12 to 18 percent return.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:07:46",
+      "quote": "Can I lock in a 12%, 14% return?",
+      "concepts": ["New-Well Breakeven", "Tight Oil"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Well productivity has changed the scale of hedging: Kissler says a big producer once made 5,000 to 6,000 barrels a month, while long-lateral producers now make that much in about an hour.",
+      "kind": "fact",
+      "speaker": "Dennis Kissler",
+      "at": "00:04:21",
+      "quote": "Now they're making that every hour, so to speak, with some of these bigger wells with these long laterals",
+      "concepts": ["Lateral Length", "Tight Oil"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kissler's core distinction is that the 2021 to 2022 squeeze was demand chasing supply that took years to replace, whereas the 2026 crisis is a transport failure out of the Middle East with the underlying barrels still in place, which can be repaired much faster.",
+      "kind": "opinion",
+      "speaker": "Dennis Kissler",
+      "at": "00:09:01",
+      "quote": "The supply is there. We fix the wheel on the truck, and all of a sudden the supply can come.",
+      "concepts": ["2026 Iran War", "Strait of Hormuz Closure", "Oil Production Shut-In"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand destroyed by high prices returns slowly, taking months even after pump prices fall, so demand would lag restored supply and the imbalance would tip toward surplus.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:10:13",
+      "quote": "It takes months to bring that demand back.",
+      "concepts": ["Demand Destruction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kissler's balance arithmetic: 2 million b/d of pre-war surplus, 1 to 1.5 million b/d of that supply returning, and at least 1 million b/d of demand destruction give a 2 to 2.5 million b/d surplus again five to six months after reopening.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:11:13",
+      "quote": "we're oversupplied another what? 2 million, 2.5 million barrels a day",
+      "concepts": ["Demand Destruction", "Strait of Hormuz Closure"],
+      "confidence": "low"
+    },
+    {
+      "text": "Kissler argues the crude floor after the war would sit above the pre-war $50s, because Iran has shown it can slow traffic through Hormuz, which adds a lasting $10 to $15/b geopolitical premium.",
+      "kind": "opinion",
+      "speaker": "Dennis Kissler",
+      "at": "00:11:13",
+      "quote": "a geopolitical risk that goes back into this market that's probably another $10 to $15 dollars a barrel",
+      "concepts": ["Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High prices are funding a non-Gulf supply response in the US, Venezuela, Africa and Canada, while Saudi Arabia, Kuwait and Iraq look to expand pipelines around Hormuz, which would take years and would leave Gulf exporters competing for customers.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:12:16",
+      "quote": "They're trying to bring as much production as they can to the market at these prices.",
+      "concepts": ["Hormuz Bypass"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kissler's base-case real breakeven for Permian oil is in the mid to upper $40s/b, and upper $40s to low $50s for crude as a whole, with higher costs for new acreage and wide variation across gas basins.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:15:33",
+      "quote": "our base case is probably somewhere in the mid to upper $40 a barrel area",
+      "concepts": ["New-Well Breakeven", "Permian Basin"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Johnston reconciles Kissler's breakeven with the Dallas Fed survey by definition: new acreage with an IRR and a profit window sits in the high $50s to mid $60s.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:16:34",
+      "quote": "So it really depends on how you define your break-even.",
+      "concepts": ["New-Well Breakeven", "Operating Breakeven"],
+      "confidence": "high"
+    },
+    {
+      "text": "Early in the war about 90 percent of the price gain sat in the first six months of the curve, but over the past month and a half the belly has lifted, which Johnston reads as upside hedging demand outweighing producer selling.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:17:48",
+      "quote": "starting to see that belly of the curve pulling up",
+      "concepts": ["Forward Curve", "Backwardation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As prices reach their targets, US producers are hedging either with fixed-price swaps or with option collars, and Kissler sees more collars now because they keep upside if the disruption persists.",
+      "kind": "fact",
+      "speaker": "Dennis Kissler",
+      "at": "00:19:57",
+      "quote": "they'll buy a floor and leave upside",
+      "concepts": ["Fixed-for-Floating Swap", "Option on Futures"],
+      "confidence": "high"
+    },
+    {
+      "text": "War insurance and related Hormuz transit risk add between about $20 and $40/b in extra transport cost depending on destination, and the market has built part of this into the middle of the curve.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:19:57",
+      "quote": "it ranges between 20 and 35 up to 40 dollars a barrel extra",
+      "concepts": ["Export Arbitrage", "Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Backwardation normally signals tight supply and is bullish, but Kissler argues the signal is weaker here because it reflects a missing transport leg rather than real demand chasing scarce barrels.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:22:19",
+      "quote": "the transportation leg is all that's missing",
+      "concepts": ["Backwardation", "Contango"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The WTI Houston to Dated Brent spread blew out to about $40/b in early October 2026, by Johnston's recollection a record wider than on the day WTI went negative in 2020.",
+      "kind": "number",
+      "speaker": "Rory Johnston",
+      "at": "00:24:25",
+      "quote": "Like record levels larger even than the day that WTI traded negative in 2020.",
+      "concepts": ["Brent-WTI Spread", "Dated Brent", "April 2020 Negative WTI Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Exploded shipping costs have balkanized the oil market: the importing North Sea saw record physical premia to Dated while exporting West Africa saw record physical discounts, so WTI's curve looks far looser than Brent's.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:25:27",
+      "quote": "this exploded shipping costs is effectively really balkanized the oil market",
+      "concepts": ["Export Arbitrage", "Dated-to-Frontline Spread", "Brent-WTI Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "The diesel crack is calculated by multiplying the diesel price in $/gal by 42 gallons per barrel and subtracting the crude price in $/b. It normally runs $20 to $25/b, occasionally the $30s, and reached about $116 to $120/b in this crisis.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:26:28",
+      "quote": "you have to take the price of diesel time is I think 42 to 42 to get to get it converted back to barrels, subtract it from crude oil",
+      "concepts": ["Diesel Crack Spread", "Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "A very high diesel crack supports crude itself, because refiners run flat out and take every barrel they can while the margin lasts, which is why crude stays firm even as flows through Hormuz recover.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:27:28",
+      "quote": "as long as that crack spread stays elevated, you're going to see crude remains supportive",
+      "concepts": ["Diesel Crack Spread", "Refinery Utilization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kissler says Europe closed about 35 refineries in 15 years and lost diesel self-sufficiency, relying first on Russia and then the Middle East, both of which are now impaired.",
+      "kind": "fact",
+      "speaker": "Dennis Kissler",
+      "at": "00:26:28",
+      "quote": "So Europe is basically out of diesel as far as as being self-sufficient.",
+      "concepts": ["Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ukrainian attacks have cut Russian diesel exports to about a third of normal, and Middle East distillate and gasoil exports are off about 90 percent.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:27:28",
+      "quote": "If you go and take the Middle East as as all of their displayets and gas oil exports, they're off 90%.",
+      "concepts": ["Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean tankers that moved diesel have switched to crude because it pays better, which adds a tanker shortage to the product shortage, though more tankers are on order.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:28:29",
+      "quote": "a lot of those tankers that are cleaner that were moving diesel and fuels have changed over to crude oil",
+      "concepts": ["Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High diesel prices usually take 9 to 11 months to reach inflation, because suppliers, retailers and wholesalers absorb the cost first, and Kissler says October 2026 is reaching that window.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:28:29",
+      "quote": "to get over to inflation is normally about a 9 to 11 month time frame",
+      "concepts": ["Diesel Crack Spread"],
+      "confidence": "low"
+    },
+    {
+      "text": "Kissler's macro marker is the 10-year Treasury yield: he expects a US contraction when it gets near 6 percent, the link being that sustained diesel inflation pushes yields up.",
+      "kind": "opinion",
+      "speaker": "Dennis Kissler",
+      "at": "00:29:30",
+      "quote": "We get up to 6%, you're gonna see a contraction, I believe.",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Johnston says shut-in reservoir damage has not materialized in any notable case he has seen, and that Iraq recovered output fastest apart from the UAE because it was the most willing to offer discounts.",
+      "kind": "opinion",
+      "speaker": "Rory Johnston",
+      "at": "00:31:38",
+      "quote": "I'm generally a shorter of shut-in reservoir-based damage.",
+      "concepts": ["Oil Production Shut-In"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Johnston estimates about 17 million b/d of non-Iranian crude is now clearing Hormuz, roughly pre-war levels before counting reroutes.",
+      "kind": "number",
+      "speaker": "Rory Johnston",
+      "at": "00:31:38",
+      "quote": "with 17 million barrels a day of non-Iranian crude clear hormuz",
+      "concepts": ["Strait of Hormuz Closure", "Hormuz Bypass"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Forced rerouting by exporters has eased market pressure on the White House to end the war, which Johnston thinks makes a messy, sticky outcome more likely than a clean reopening.",
+      "kind": "opinion",
+      "speaker": "Rory Johnston",
+      "at": "00:32:43",
+      "quote": "taken some of the pressure off from the market pressure for the White House to end the war",
+      "concepts": ["2026 Iran War", "Hormuz Bypass"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The global market is short 1.3 to 1.6 million b/d of diesel, which must be restored from a mix of Russia and the Middle East, and Kissler regards this rather than crude as the key imbalance.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:33:50",
+      "quote": "we're missing 1.3 to 1.6 million barrels a day of diesel",
+      "concepts": ["Middle Distillate", "Diesel Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The geopolitical premium in oil used to be about $2 to $7/b, and Kissler asks whether it rises to $10 to $15/b, depending on whether any deal holds and Iran restrains proxies from attacking ships.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:33:50",
+      "quote": "It used to be two to five to seven.",
+      "concepts": ["Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kissler infers from crude sitting in the 93rd price percentile that prices have a 93 to 94 percent chance of being lower over 12 months, a statistical reading that assumes history is representative.",
+      "kind": "opinion",
+      "speaker": "Dennis Kissler",
+      "at": "00:35:57",
+      "quote": "we're in the 93 percentile of price right here on the curve",
+      "concepts": ["Forward Curve"],
+      "confidence": "low"
+    },
+    {
+      "text": "The market is pricing a possible larger strike and infrastructure damage, which would turn a 90-day transport fix into a fix of six months to a year and a half, and Kissler sees this as the main case for the middle of the curve.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:38:10",
+      "quote": "Then it becomes a broken infrastructure problem.",
+      "concepts": ["2026 Iran War", "Forward Curve"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Johnston considers the Ras Laffan LNG damage still arguably the most durable upstream damage of the war, a years-long loss after Iran retaliated for the Israeli strike on its gas field.",
+      "kind": "opinion",
+      "speaker": "Rory Johnston",
+      "at": "00:38:10",
+      "quote": "That that was arguably still to date the most durable upstream damage.",
+      "concepts": ["Ras Laffan Attack"],
+      "confidence": "high"
+    },
+    {
+      "text": "Diesel demand is harder to destroy than gasoline demand: a household can pull back on sticker shock, but diesel is a business cost that bites only as margins compress, so Johnston likens it to a Fed rate hike that slows everything.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:40:24",
+      "quote": "When it's a business expense, when it's structural to margin, you need to see kind of overall margin compression",
+      "concepts": ["Demand Destruction", "Diesel Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US households spent 3.4 to 3.6 percent of income on fuel from 2006 to 2014, against no more than 2.5 to 2.6 percent even at today's prices, so Kissler argues the aggregate US consumer has not yet reached a point of pain.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:40:24",
+      "quote": "the US household was spending between 3.4 to 3.6% of their household income on fuel",
+      "concepts": ["Demand Destruction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Announced Russian diesel cargoes of 500,000 tons in November and about 1 million tons in December equal only about 125,000 b/d, and may not even be additional volume.",
+      "kind": "number",
+      "speaker": "Rory Johnston",
+      "at": "00:43:38",
+      "quote": "It's like 125,000 barrels a day in.",
+      "concepts": ["New York Harbor", "Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Russian diesel exports of 800,000 b/d have fallen to 200,000 to 300,000 b/d and must return to 600,000 to 800,000 b/d to matter, alongside 500,000 to 700,000 b/d or more missing from the Middle East.",
+      "kind": "number",
+      "speaker": "Dennis Kissler",
+      "at": "00:44:48",
+      "quote": "that number's gotta get up to six, seven, eight hundred thousand to make any kind of difference at all",
+      "concepts": ["Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Record cracks will not produce new refining supply in time: building a refinery takes so long that the market would correct about halfway through, so the world still depends on Russian and Middle East exports.",
+      "kind": "mechanism",
+      "speaker": "Dennis Kissler",
+      "at": "00:45:51",
+      "quote": "about the time you get that thing about halfway done, the market will correct have already corrected itself",
+      "concepts": ["Crack Spread", "Refinery Utilization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chinese diesel exports rose almost sevenfold in 2022, from about 100,000 b/d in summer to 700,000 to 800,000 b/d by December as Beijing loosened export quotas, which relieved that year's diesel squeeze.",
+      "kind": "fact",
+      "speaker": "Rory Johnston",
+      "at": "00:48:57",
+      "quote": "from about 100,000 barrels a day that summer, upwards of 700 or 800,000 barrels a day by December",
+      "concepts": ["Diesel Export Restriction", "Middle Distillate"],
+      "confidence": "high"
+    },
+    {
+      "text": "China has drawn its crude stocks down and must rebuild, and India is refining near its limit, so Kissler thinks Asian supply can ease the diesel shortage but not close it without Russia and the Middle East.",
+      "kind": "opinion",
+      "speaker": "Dennis Kissler",
+      "at": "00:49:59",
+      "quote": "China can fill in a void, but they can't fill in the gap.",
+      "concepts": ["Diesel Export Restriction"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Pre-war global oil oversupply", "value": "2", "unit": "million b/d", "as_of": "2026-02", "region": "Global", "speaker": "Dennis Kissler", "at": "00:03:08" },
+    { "metric": "Hedging return targets on the curve", "value": "12 to 18", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Dennis Kissler", "at": "00:07:46" },
+    { "metric": "Supply recovery after an agreement", "value": "90 to 120", "unit": "days", "as_of": "2026-10", "region": "Middle East", "speaker": "Dennis Kissler", "at": "00:10:13" },
+    { "metric": "IEA estimate of demand destruction, as cited", "value": "over 2", "unit": "million b/d", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:11:13" },
+    { "metric": "Added post-war geopolitical premium", "value": "10 to 15", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:11:13" },
+    { "metric": "Iran's lost revenue, as reported and later doubted by the speaker", "value": "400 to 430", "unit": "million USD/day", "as_of": "2026-10", "region": "Iran", "speaker": "Dennis Kissler", "at": "00:13:17" },
+    { "metric": "Permian real breakeven, base case", "value": "mid to upper 40s", "unit": "USD/b", "as_of": "2026-10", "region": "Permian Basin", "speaker": "Dennis Kissler", "at": "00:15:33" },
+    { "metric": "Crude real breakeven as a whole", "value": "upper 40s to lower 50s", "unit": "USD/b", "as_of": "2026-10", "region": "US", "speaker": "Dennis Kissler", "at": "00:16:34" },
+    { "metric": "Dallas Fed-style breakeven, new acreage with returns", "value": "high 50s to mid 60s", "unit": "USD/b", "as_of": "2026-10", "region": "US", "speaker": "Rory Johnston", "at": "00:16:34" },
+    { "metric": "Brent deferred price, late 2027 to early 2028", "value": "near 90", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Rory Johnston", "at": "00:16:34" },
+    { "metric": "Share of early-war price gain in first six months of curve", "value": "90", "unit": "percent", "as_of": "2026-04", "region": "Global", "speaker": "Rory Johnston", "at": "00:17:48" },
+    { "metric": "Added transit cost, insurance and risk", "value": "20 to 40", "unit": "USD/b", "as_of": "2026-10", "region": "Strait of Hormuz", "speaker": "Dennis Kissler", "at": "00:19:57" },
+    { "metric": "WTI Houston to Dated Brent spread peak", "value": "about 40", "unit": "USD/b", "as_of": "2026-10", "region": "US and North Sea", "speaker": "Rory Johnston", "at": "00:24:25" },
+    { "metric": "Brent prompt backwardation", "value": "above 4", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Rory Johnston", "at": "00:25:27" },
+    { "metric": "Dated to frontline spread", "value": "7", "unit": "USD/b", "as_of": "2026-10", "region": "North Sea", "speaker": "Rory Johnston", "at": "00:25:27" },
+    { "metric": "WTI prompt spread", "value": "below 2", "unit": "USD/b", "as_of": "2026-10", "region": "US", "speaker": "Rory Johnston", "at": "00:25:27" },
+    { "metric": "Normal diesel crack range", "value": "20 to 25", "unit": "USD/b", "as_of": null, "region": "US", "speaker": "Dennis Kissler", "at": "00:26:28" },
+    { "metric": "Peak diesel crack", "value": "116 to 120", "unit": "USD/b", "as_of": "2026", "region": "US", "speaker": "Dennis Kissler", "at": "00:27:28" },
+    { "metric": "European refinery closures over 15 years, as recalled", "value": "35", "unit": "refineries", "as_of": "2026", "region": "Europe", "speaker": "Dennis Kissler", "at": "00:26:28" },
+    { "metric": "Fall in Middle East distillate and gasoil exports", "value": "90", "unit": "percent", "as_of": "2026-10", "region": "Middle East", "speaker": "Dennis Kissler", "at": "00:27:28" },
+    { "metric": "Diesel to inflation lag", "value": "9 to 11", "unit": "months", "as_of": null, "region": "US", "speaker": "Dennis Kissler", "at": "00:28:29" },
+    { "metric": "10-year yield marker for contraction", "value": "6", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Dennis Kissler", "at": "00:29:30" },
+    { "metric": "Non-Iranian crude clearing Hormuz", "value": "17", "unit": "million b/d", "as_of": "2026-10", "region": "Strait of Hormuz", "speaker": "Rory Johnston", "at": "00:31:38" },
+    { "metric": "Missing global diesel supply", "value": "1.3 to 1.6", "unit": "million b/d", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:33:50" },
+    { "metric": "Former geopolitical premium", "value": "2 to 7", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:33:50" },
+    { "metric": "Crude price percentile", "value": "93", "unit": "percentile", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:35:57" },
+    { "metric": "New York Harbor diesel price", "value": "about 200", "unit": "USD/b", "as_of": "2026-10", "region": "New York Harbor", "speaker": "Rory Johnston", "at": "00:39:24" },
+    { "metric": "All-time high New York Harbor diesel, September contract", "value": "about 220", "unit": "USD/b", "as_of": "2026-09", "region": "New York Harbor", "speaker": "Rory Johnston", "at": "00:39:24" },
+    { "metric": "US household fuel share of income, 2006 to 2014", "value": "3.4 to 3.6", "unit": "percent", "as_of": "2014", "region": "US", "speaker": "Dennis Kissler", "at": "00:40:24" },
+    { "metric": "US household fuel share of income now", "value": "2.5 to 2.6", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Dennis Kissler", "at": "00:41:31" },
+    { "metric": "Announced Russian diesel cargoes, November", "value": "500,000", "unit": "tons", "as_of": "2026-11", "region": "New York Harbor", "speaker": "Rory Johnston", "at": "00:43:38" },
+    { "metric": "Announced Russian diesel volume in flow terms", "value": "125,000", "unit": "b/d", "as_of": "2026-11", "region": "New York Harbor", "speaker": "Rory Johnston", "at": "00:43:38" },
+    { "metric": "Normal Russian diesel exports", "value": "800,000", "unit": "b/d", "as_of": "2026", "region": "Russia", "speaker": "Dennis Kissler", "at": "00:44:48" },
+    { "metric": "Current Russian diesel exports", "value": "200,000 to 300,000", "unit": "b/d", "as_of": "2026-10", "region": "Russia", "speaker": "Dennis Kissler", "at": "00:44:48" },
+    { "metric": "Diesel crack versus Brent", "value": "under 90", "unit": "USD/b", "as_of": "2026-10", "region": "New York Harbor", "speaker": "Rory Johnston", "at": "00:45:51" },
+    { "metric": "Crude range consumers and producers can live with", "value": "65 to 70", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:45:51" },
+    { "metric": "Diesel price relief needed", "value": "60 to 70 cents, really over 1 dollar", "unit": "USD/gal", "as_of": "2026-10", "region": "US", "speaker": "Dennis Kissler", "at": "00:47:57" },
+    { "metric": "Chinese diesel exports, summer to December 2022", "value": "100,000 to 700,000-800,000", "unit": "b/d", "as_of": "2022-12", "region": "China", "speaker": "Rory Johnston", "at": "00:48:57" },
+    { "metric": "Share of Russian and Middle East exports needed back", "value": "75 to 80", "unit": "percent", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:51:04" },
+    { "metric": "Signpost diesel crack level", "value": "below 50", "unit": "USD/b", "as_of": "2026-10", "region": "Global", "speaker": "Dennis Kissler", "at": "00:52:12" }
+  ],
+  "mental_models": [
+    {
+      "name": "Broken truck versus missing supply",
+      "explanation": "Split an oil shock by what failed. If demand is chasing barrels that do not exist, recovery takes years and backwardation is a true bullish signal. If barrels exist but cannot move, repair can take months and prices can overshoot down when flows return. A broken truck factory, meaning damaged infrastructure, moves the case back to a fix of many months.",
+      "speaker": "Dennis Kissler",
+      "at": "00:09:01"
+    },
+    {
+      "name": "Diesel crack as a crude demand signal",
+      "explanation": "Crack spread equals diesel in $/gal times 42 gal/b, minus crude in $/b. While it is far above its normal $20 to $25/b, refiners run at maximum and bid for crude, so crude stays supported even if crude supply has recovered. Watching the crack tells you when that support ends.",
+      "speaker": "Dennis Kissler",
+      "at": "00:26:28"
+    },
+    {
+      "name": "Fix supply or destroy demand",
+      "explanation": "A sustained diesel shortage ends in one of two ways. Either deals restore Russian and Middle East exports, or inflation and rates slow the economy until less freight moves and demand falls. Without a supply repair, the macro channel does the balancing.",
+      "speaker": "Dennis Kissler",
+      "at": "00:42:33"
+    },
+    {
+      "name": "Household expense versus business input",
+      "explanation": "Fuel that households buy can fall quickly on sticker shock. Fuel that is a business input falls only when margins compress across the economy, so its price acts more like a rate hike than a consumer shock, and demand responds later.",
+      "speaker": "Rory Johnston",
+      "at": "00:40:24"
+    },
+    {
+      "name": "Hedging against the cycle's incentives",
+      "explanation": "Hedgers stop after losing on a hedge and hedge less when prices are low or the curve is steeply backwardated, yet that is often when hedging matters most. Each bust restores discipline, and high prices breed the belief that this time is different.",
+      "speaker": "Rory Johnston",
+      "at": "00:06:36"
+    },
+    {
+      "name": "No base case, only scenarios",
+      "explanation": "In a market driven by war and diplomacy, replace a point forecast with named scenarios and a list of road signs that show which one is unfolding.",
+      "speaker": "Rory Johnston",
+      "at": "00:51:04"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Kissler expects the disruption to resolve within three to six months, while noting he would have said the same six months earlier.",
+      "speaker": "Dennis Kissler",
+      "at": "00:34:52",
+      "quote": "If I have to put a time frame on it, I'm going to tell you three to six months.",
+      "deadline": "2027-04-30"
+    },
+    {
+      "text": "Crude is more likely to fall $10 than to rise $10 from late October 2026 levels.",
+      "speaker": "Dennis Kissler",
+      "at": "00:14:19",
+      "quote": "It's probably more apt that we roll down $10 more than we go up $10.",
+      "deadline": "2027-04-30"
+    },
+    {
+      "text": "Six to nine months out, the crude curve is a little overpriced compared with where prices will settle.",
+      "speaker": "Dennis Kissler",
+      "at": "00:22:19",
+      "quote": "six or nine months out, I believe uh I believe the market could be a little overpriced",
+      "deadline": "2027-07-31"
+    },
+    {
+      "text": "If 75 to 80 percent of Russian and Middle East exports return, crude will move back into the $60s.",
+      "speaker": "Dennis Kissler",
+      "at": "00:51:04",
+      "quote": "we'll see crude will go back into the 60s, I think, pretty easy",
+      "deadline": null
+    },
+    {
+      "text": "After supply returns, crude may fall to $62 to $65/b rather than the pre-war $50s.",
+      "speaker": "Dennis Kissler",
+      "at": "00:12:16",
+      "quote": "can we go back to 62, 65? Very possible.",
+      "deadline": null
+    },
+    {
+      "text": "If diesel stays high for 90 days, the 10-year Treasury yield keeps rising as inflation data reflect it.",
+      "speaker": "Dennis Kissler",
+      "at": "00:29:30",
+      "quote": "If diesel prices stay high for the next 90 days, I think you're gonna see that 10-year and the treasury notes continue to move up",
+      "deadline": "2027-01-31"
+    },
+    {
+      "text": "The Russian diesel cargoes will lower US diesel prices by only a few cents, for a few weeks.",
+      "speaker": "Dennis Kissler",
+      "at": "00:47:57",
+      "quote": "maybe a few cents for a few weeks",
+      "deadline": "2027-01-31"
+    },
+    {
+      "text": "Middle East supply can be fixed within 90 days of agreements being reached.",
+      "speaker": "Dennis Kissler",
+      "at": "00:30:31",
+      "quote": "I think we can fix it in 90 days.",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Speed of supply recovery",
+      "position": "A lot of supply can return in 90 to 120 days after an agreement.",
+      "against": "Some analysts who think it will take a year to two years",
+      "speaker": "Dennis Kissler",
+      "at": "00:10:13"
+    },
+    {
+      "topic": "Size of demand destruction",
+      "position": "Demand destruction is real but is closer to 1 million b/d or a bit more.",
+      "against": "The IEA's figure of over 2 million b/d",
+      "speaker": "Dennis Kissler",
+      "at": "00:11:13"
+    },
+    {
+      "topic": "Pricing of the mid-curve",
+      "position": "The curve may be justified three months out but looks overpriced six to nine months out, partly because spec funds and ETFs have been buying it.",
+      "against": "Johnston's reading that the lift reflects fuel consumers' upside hedging and that cost structures are persisting",
+      "speaker": "Dennis Kissler",
+      "at": "00:21:09"
+    },
+    {
+      "topic": "How the war ends",
+      "position": "Eight months in, a clean end followed by a race to restore shut-in output is no longer the assumption, and the outcome looks messy.",
+      "against": "The March and April assumption, including his own and many analysts', of a deal and a clean reopening",
+      "speaker": "Rory Johnston",
+      "at": "00:31:38"
+    },
+    {
+      "topic": "Consumer fuel burden",
+      "position": "Fuel is a smaller share of US household income than in 2006 to 2014, so gasoline prices are not a record burden.",
+      "against": "Press reports that consumer gasoline prices are the highest ever",
+      "speaker": "Dennis Kissler",
+      "at": "00:40:24"
+    },
+    {
+      "topic": "Reservoir damage from shut-ins",
+      "position": "Shut-in reservoir damage has not been demonstrated in notable cases and is overstated.",
+      "against": "Debaters who warn of permanent reservoir damage",
+      "speaker": "Rory Johnston",
+      "at": "00:31:38"
+    },
+    {
+      "topic": "Analyst focus",
+      "position": "The diesel shortage, not crude, is what many analysts are still missing.",
+      "against": "Analysts focused on crude flows",
+      "speaker": "Dennis Kissler",
+      "at": "00:35:57"
+    }
+  ],
+  "concepts": [
+    "Bona Fide Hedge",
+    "Fixed-for-Floating Swap",
+    "Option on Futures",
+    "Forward Curve",
+    "Backwardation",
+    "Contango",
+    "New-Well Breakeven",
+    "Operating Breakeven",
+    "Lateral Length",
+    "Tight Oil",
+    "Demand Destruction",
+    "Oil Production Shut-In",
+    "Hormuz Bypass",
+    "Export Arbitrage",
+    "Brent-WTI Spread",
+    "Dated-to-Frontline Spread",
+    "Crack Spread",
+    "Diesel Crack Spread",
+    "Middle Distillate",
+    "Refinery Utilization",
+    "Diesel Export Restriction"
+  ],
+  "new_concepts": [
+    {
+      "name": "Geopolitical Risk Premium",
+      "definition": "The amount in a crude price, in USD/b, that compensates for possible supply disruption rather than current balances.",
+      "aliases": ["geopolitical premium", "war risk premium in oil"]
+    },
+    {
+      "name": "Producer Option Collar",
+      "definition": "A producer hedge that buys a put floor and sells a call to fund it, setting a price range and keeping some upside compared with a fixed-price swap.",
+      "aliases": ["option collar", "costless collar", "producer collar"]
+    },
+    {
+      "name": "Oil Market Balkanization",
+      "definition": "A state in which high freight and insurance costs break arbitrage between regions, so importers pay record premia and exporters take record discounts to the same benchmarks.",
+      "aliases": ["balkanized oil market", "oil market fragmentation"]
+    }
+  ],
+  "entities": [
+    { "name": "BOK Financial", "kind": "company" },
+    { "name": "Dennis Kissler", "kind": "person" },
+    { "name": "Rory Johnston", "kind": "person" },
+    { "name": "2026 Iran War", "kind": "event" },
+    { "name": "Strait of Hormuz Closure", "kind": "event" },
+    { "name": "Ras Laffan Attack", "kind": "event" },
+    { "name": "UAE Exit from OPEC", "kind": "event" },
+    { "name": "International Energy Agency", "kind": "agency" },
+    { "name": "Federal Reserve Bank of Dallas", "kind": "agency" },
+    { "name": "Permian Basin", "kind": "market" },
+    { "name": "New York Harbor", "kind": "market" },
+    { "name": "Dated Brent", "kind": "market" },
+    { "name": "Haynesville Shale", "kind": "market" },
+    { "name": "Appalachian Basin", "kind": "market" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Dallas Fed Energy Survey", "author": "Federal Reserve Bank of Dallas", "at": "00:16:34" },
+    { "kind": "other", "title": "Trump Truth Social post on Russian diesel cargoes", "author": "Donald Trump", "at": "00:43:38" }
+  ],
+  "open_questions": [
+    "How far away are agreements, and does Iran's position hold out through the US midterm elections?",
+    "Can Iran restrain proxies from one-off attacks on ships once it has a deal?",
+    "Will a re-escalation hit oil and gas infrastructure, turning a transport failure into a damaged-capacity problem?",
+    "How large will the lasting geopolitical premium be once Hormuz normalizes, and does it reach $10 to $15/b?",
+    "Is buying in the belly of the curve commercial hedging, speculative ETF flows, or a real repricing of durable costs?",
+    "Does sending Russian diesel into New York Harbor make commercial sense at current freight, or is it political signaling?",
+    "How quickly can China rebuild crude stocks and loosen export quotas to relieve the diesel market?",
+    "Is a 6 percent 10-year yield a real contraction threshold, or a rule of thumb from one trader?"
+  ]
+}

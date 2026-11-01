@@ -1,7 +1,10 @@
-# Weighted terms that `kb select` looks for in episode titles and descriptions.
+# Weighted terms that `kb select` looks for in episode titles and descriptions, and the sponsor
+# copy it removes from descriptions first.
 #
-# A term scores its weight once per field, and a title hit counts three times. A show with
-# relevance_filter needs a keyword score of 3, so the scale reads:
+# A term scores its weight once per field, and a title hit counts three times. To rank episodes,
+# the hits are sorted, the strongest counts in full, and each later one counts 0.65 of the one
+# before. A show with relevance_filter needs a plain total of 3, before that discount, so the
+# scale reads:
 #   2.0  market vocabulary that rarely means anything else
 #   1.5  a specific energy topic
 #   1.0  energy-specific but broad; a title hit alone just clears the filter
@@ -18,6 +21,41 @@
 #
 # Avoid words with an everyday meaning at high weight. "Power forward" is a basketball position,
 # "rate hike" is the Fed, and bare "oil", "gas", "grid" and "storage" mean too many things.
+
+# Regular expressions, ignoring case, tried on one paragraph at a time with its spaces collapsed.
+# A match removes its sentence and the rest of the paragraph, so ^ means the paragraph's first word.
+#
+# "Supported by", "presented by" and "powered by" are mostly ordinary English here: prices are
+# supported by demand, and risks are presented by climate change. So these need a subject that is
+# the show or a name, never the bare phrase. Keep the repeats bounded and possessive: descriptions
+# are untrusted, and these run on every one of them.
+sponsor_patterns:
+  # Catalyst is brought to you by GridBeyond. | The Uptime Wind Energy Podcast, brought to you by
+  - 'brought to you (?:by|in partnership with)\b'
+  # This episode of Shift Key is sponsored by | Today's show is supported by
+  # The event was made possible thanks to | This podcast is powered by
+  - '\b(?:this|the|today.s|our) (?:\S++ ){0,3}?(?:episode|show|podcast|series|session|segment|conversation|interview|edition|event|conference|discussion|briefing|webinar)\b(?: \S++){0,8}? (?:is|was) (?:also |proudly |proud to be )*(?:sponsored|supported|underwritten|made possible|powered|presented) (?:by|with|through|thanks|in part)\b'
+  # This episode was produced in partnership with | This series is presented in collaboration with
+  - '\b(?:this|the|today.s|our) (?:\S++ ){0,3}?(?:episode|show|podcast|series|session|segment|conversation|interview|edition|event|conference|discussion|briefing|webinar)\b(?: \S++){0,8}? (?:is|was) (?:\S++ )?in (?:partnership|collaboration) with\b'
+  # Catalyst is supported by | Cleaning Up is proud to be supported by | Sea Change is made possible with
+  # A title-case name opening the paragraph, which leaves out "The project is supported by".
+  - '^\W{0,3}(?-i:[A-Z][\w''’.+-]*+(?: (?:[A-Z&][\w''’.+-]*+|of|the|and|for|in|on)){0,6})[^\w\s]? is (?:also |proudly |proud to be )*(?:sponsored|supported|underwritten|made possible|presented) (?:by|with|through|thanks)\b'
+  # Support for Catalyst comes from
+  - '^\W{0,3}support for\b.{0,60}?\bcomes? from\b'
+  # Thanks to our sponsor | A word from our sponsors | Learn more about our sponsor
+  - '\b(?:thanks?(?: you)? to|thank|shout.?out to|word from|about|from) (?:our|today.s) (?:\S++ ){0,6}?sponsors?\b'
+  # Our Platinum Presenting Sponsor for SunCast is | Episode Sponsor: | Sponsored by | Sponsors:
+  - '^\W{0,3}(?:our|episode|podcast|show|today.s) (?:\S++ ){0,3}?sponsors?\b'
+  - '^\W{0,3}sponsored by\b'
+  - '^\W{0,3}sponsors?(?:hip)?\W{0,3}$'
+  # This is a partner episode | This is partner content | This is a paid episode
+  - '\bthis is (?:a )?(?:paid|partner|sponsored|branded) (?:\w+ )?(?:episode|content|podcast)\b'
+  # Use promo code CANARY15 | use code SHIFTKEY20
+  - '\b(?:promo|discount|coupon|offer) code\b'
+  - '\buse (?:the )?code\b'
+  # Calls to action. Only at the start of a paragraph, because one mid-paragraph can be followed by
+  # the notes: "Sign up for our newsletter here. DataOne was fined for running gas turbines."
+  - '^\W{0,3}(?:register (?:here|now|today)|sign up (?:here|now|today|for)|subscribe to|get your tickets?|learn more about how)\b'
 
 terms:
   # grid-fundamentals

@@ -47,10 +47,10 @@ Point it at a podcast feed and you get a transcript, an extraction of every clai
 
 ```mermaid
 pie showData title Where the transcripts came from
-    "Local speech-to-text" : 27
-    "Publisher feeds" : 39
-    "Publisher sites" : 86
-    "YouTube captions" : 193
+    "Local speech-to-text" : 33
+    "Publisher feeds" : 40
+    "Publisher sites" : 104
+    "YouTube captions" : 243
 ```
 
 <details>
@@ -81,7 +81,7 @@ pie showData title Where the transcripts came from
 
 </details>
 
-<sub>This block rebuilds itself with `kb readme build`. Last run 2026-11-01.</sub>
+<sub>This block rebuilds itself with `kb readme build`. Last run 2026-11-02.</sub>
 <!-- kb:readme:end -->
 
 ## From podcast to proof

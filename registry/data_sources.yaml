@@ -1,0 +1,1152 @@
+# Generated from registry/shards/library by `kb registry merge`. Edit the shards, not this file.
+datasets:
+- id: afdc-data
+  name: 'Alternative Fuels Data Center: Maps and Data'
+  publisher: U.S. Department of Energy
+  url: https://afdc.energy.gov/data
+  access: free
+  pillars:
+  - demand-load-growth
+  what: National and state data on light-duty vehicle registrations by fuel and EV charging ports; adoption inputs for EV load modeling.
+- id: berkeley-voluntary-registry-offsets-database
+  name: Voluntary Registry Offsets Database
+  publisher: Berkeley Carbon Trading Project, UC Berkeley
+  url: https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database
+  access: free
+  pillars:
+  - environmental-markets
+  what: All offset projects, issuances and retirements listed by ACR, ART, CAR, Gold Standard, Isometric and Verra, including credits eligible under the California-Québec and Washington programs.
+- id: boem-renewable-energy-gis
+  name: Renewable Energy GIS Data
+  publisher: Bureau of Ocean Energy Management
+  url: https://www.boem.gov/renewable-energy/mapping-and-data/renewable-energy-gis-data
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: GIS boundaries of renewable energy lease areas and wind planning areas, last updated February 5, 2025 according to BOEM; useful for mapping lease exposure to Interior actions and court rulings.
+- id: caiso-oasis
+  name: CAISO OASIS
+  publisher: California ISO
+  url: https://oasis.caiso.com/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  - storage-flexibility
+  - wholesale-design
+  what: CAISO's Open Access Same-time Information System, with LMPs, ancillary service prices and load through a web interface and an API that needs no key.
+- id: cameco-uranium-price
+  name: Uranium Price
+  publisher: Cameco
+  url: https://www.cameco.com/invest/markets/uranium-price
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Monthly spot and long-term uranium prices back to 1988, averaged from month-end UxC and TradeTech quotes, the best free long series on both price benchmarks.
+- id: carb-cap-and-invest-program-data
+  name: California Cap-and-Invest Program Data
+  publisher: California Air Resources Board
+  url: https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/cap-and-trade-program-data
+  access: free
+  pillars:
+  - environmental-markets
+  what: Data dashboard, Compliance Instrument Reports, CITSS registrant lists and market transfer reports, the base for measuring the private allowance bank and market structure.
+- id: carb-lcfs-data-dashboard
+  name: LCFS Data Dashboard
+  publisher: California Air Resources Board
+  url: https://ww2.arb.ca.gov/resources/documents/lcfs-data-dashboard
+  access: free
+  pillars:
+  - environmental-markets
+  what: Interactive LCFS program charts; read it with CARB's Quarterly Data Summaries and Credit Transfer Activity Reports for credit, deficit and price history.
+- id: ceba-deal-tracker
+  name: CEBA Deal Tracker
+  publisher: Corporate Energy Buyers Association
+  url: https://ceba.org/programs/deal-tracker/
+  access: free
+  pillars:
+  - project-finance-development
+  what: Tally of voluntary US corporate clean energy procurement, 153.4 GW since 2014 at the January to September 2026 update; the volume series behind the corporate PPA market.
+- id: cftc-cleared-margin-reports
+  name: Cleared Margin Reports
+  publisher: Commodity Futures Trading Commission
+  url: https://www.cftc.gov/MarketReports/ClearedMarginReports/index.htm
+  access: free
+  pillars:
+  - trading-risk
+  what: Monthly aggregate initial margin at clearing houses including CME, ICE Clear US and ICE Clear Europe, with cumulative data from December 2013, useful for tracking collateral demand.
+- id: cftc-cot
+  name: Commitments of Traders
+  publisher: Commodity Futures Trading Commission
+  url: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  access: free
+  pillars:
+  - natural-gas
+  - trading-risk
+  - oil-refined-products
+  - regulation-institutions
+  what: Weekly positions by trader category in futures and options, with natural gas and electricity groupings and NYMEX and ICE energy contracts, the public view of who is long and short.
+- id: clean-investment-monitor
+  name: Clean Investment Monitor
+  publisher: Rhodium Group and MIT Center for Energy and Environmental Policy Research
+  url: https://www.cleaninvestmentmonitor.org/
+  access: free
+  pillars:
+  - demand-load-growth
+  - federal-policy-tax
+  - project-finance-development
+  what: Facility-level US data on clean manufacturing and deployment investment, by state and congressional district, with federal spending estimates; the main tracker of how investment responded to the IRA and OBBBA.
+- id: courtlistener
+  name: CourtListener
+  publisher: Free Law Project
+  url: https://www.courtlistener.com/help/api/rest/
+  access: api-key
+  pillars:
+  - federal-policy-tax
+  - regulation-institutions
+  what: Federal court opinions and dockets through an API; use it to follow the open cases in this pillar, including Oregon Environmental Council v. IRS, Michigan v. DOE and Renew Northeast v. Interior.
+- id: dallasfed-breakeven-prices
+  name: 'Break-even prices for U.S. oil producers: major shale plays'
+  publisher: Federal Reserve Bank of Dallas
+  url: https://www.dallasfed.org/research/surveys/des/data/breakeven
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Annual survey-based WTI break-even prices by basin; the first-quarter 2026 round put the price needed to profitably drill at $66 per barrel on average and $67 in the Permian.
+- id: damodaran-sector-data
+  name: Damodaran Online Current Data
+  publisher: Aswath Damodaran, NYU Stern
+  url: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html
+  access: free
+  pillars:
+  - project-finance-development
+  - utilities-finance
+  what: Industry-level discount rates, capital structure and excess return data by region, a public check on sponsor hurdle rates for power and infrastructure companies.
+- id: doe-417
+  name: Electric Emergency Incident and Disturbance Reports (Form OE-417)
+  publisher: US Department of Energy
+  url: https://doe417.pnnl.gov/
+  access: free
+  pillars:
+  - reliability-resilience
+  what: Filing system and annual summaries for the federal OE-417 incident form, a public event-level record of major outages, load shed and reported physical or cyber incidents. Good for long-run event counts and causes.
+- id: doe-edf-projects
+  name: EDF Projects
+  publisher: U.S. Department of Energy, Office of Energy Dominance Financing
+  url: https://www.energy.gov/edf/edf-projects
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: DOE's public list of projects in the former Loan Programs Office portfolio; use with the portfolio performance page to follow lending under the Energy Dominance Financing mandate.
+- id: doe-greet
+  name: GREET
+  publisher: U.S. Department of Energy
+  url: https://www.energy.gov/cmei/greet
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: DOE's lifecycle emissions modeling family, the source of the 45VH2-GREET and 45ZCF-GREET variants used for 45V and 45Z; needed to reproduce carbon intensity scores and credit values.
+- id: doe-lead
+  name: Low-Income Energy Affordability Data (LEAD) Tool
+  publisher: U.S. Department of Energy
+  url: https://lead.openei.org/
+  access: free
+  pillars:
+  - retail-affordability
+  what: Average energy costs and energy burden by household characteristics at national, state, county, city, tribal and census tract level, for mapping affordability gaps.
+- id: doe-natural-gas-imports-exports-monthly
+  name: U.S. Natural Gas Imports and Exports Monthly
+  publisher: US Department of Energy
+  url: https://www.energy.gov/hgeo/articles/natural-gas-imports-and-exports-monthly-2026
+  access: free
+  pillars:
+  - natural-gas
+  what: Monthly DOE record of gas trade by mode of transport, with US LNG exports by point of exit, region and country of destination.
+- id: dsire
+  name: Database of State Incentives for Renewables & Efficiency (DSIRE)
+  publisher: NC Clean Energy Technology Center
+  url: https://dsireusa.org/
+  access: free
+  pillars:
+  - retail-affordability
+  what: State and utility policy records, including net metering rules, for tracking which regime applies where and when it changed.
+- id: dtcc-public-price-dissemination
+  name: Public Price Dissemination Dashboard
+  publisher: DTCC
+  url: https://pddata.dtcc.com/ppd/cftcdashboard
+  access: free
+  pillars:
+  - trading-risk
+  what: DTCC's public dashboard of swap transactions reported under CFTC rules, a free look at OTC prints that never appear on an exchange.
+- id: eagle-i-outages
+  name: EAGLE-I Recorded Electricity Outages 2014-2025
+  publisher: Oak Ridge National Laboratory
+  url: https://doi.org/10.6084/m9.figshare.24237376
+  access: free
+  pillars:
+  - reliability-resilience
+  what: County-level outage counts at 15-minute intervals collected from utility outage maps, with coverage and data quality files, released under CC BY 4.0. The main open source for event studies of storms, heat and cold.
+- id: ecology-cap-and-invest-auctions
+  name: Washington Cap-and-Invest Auctions and Market
+  publisher: Washington State Department of Ecology
+  url: https://ecology.wa.gov/air-climate/climate-commitment-act/cap-and-invest/auctions-and-market
+  access: free
+  pillars:
+  - environmental-markets
+  what: Auction notices, past results and market monitoring material for Washington's program, the primary record of its prices and volumes.
+- id: ei-statistical-review
+  name: Statistical Review of World Energy
+  publisher: Energy Institute
+  url: https://www.energyinst.org/statistical-review
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Annual country-level series on oil reserves, production, consumption, refining capacity and trade; the 2026 release is the 75th edition and covers data through 2025.
+- id: eia-112
+  name: Residential Utility Disconnections Survey (Form EIA-112)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/analysis/requests/residential/utility/
+  access: free
+  pillars:
+  - retail-affordability
+  what: Utility-level microdata for 2024 on monthly final notices, disconnections and reconnections for nonpayment, for electric and natural gas companies.
+- id: eia-860
+  name: Form EIA-860 Annual Electric Generator Report
+  publisher: US Energy Information Administration
+  url: https://www.eia.gov/electricity/data/eia860/
+  access: free
+  pillars:
+  - capacity-adequacy
+  - generation
+  - grid-fundamentals
+  - data-analytics
+  - storage-flexibility
+  what: Plant-level generator inventory with a dedicated energy storage schedule covering power, energy and use cases; the base table for any US fleet analysis.
+- id: eia-860m
+  name: Form EIA-860M Preliminary Monthly Electric Generator Inventory
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/electricity/data/eia860m/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  - federal-policy-tax
+  - generation
+  - storage-flexibility
+  what: Monthly update of operating, planned and retired generators, the fastest public way to track additions and retirement delays; EIA's own coal delay analysis uses it.
+- id: eia-861
+  name: Annual Electric Power Industry Report (Form EIA-861)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/electricity/data/eia861/
+  access: free
+  pillars:
+  - demand-load-growth
+  - regulation-institutions
+  - reliability-resilience
+  - retail-affordability
+  - storage-flexibility
+  - utilities-finance
+  what: The Reliability file gives utility-level SAIDI and SAIFI from 2013, with the conditions under which they were collected. The standard public source for distribution reliability trends.
+- id: eia-861m
+  name: Monthly Electric Power Industry Report (Form EIA-861M)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/electricity/data/eia861m/
+  access: free
+  pillars:
+  - retail-affordability
+  what: Monthly sales, revenue and customers by state and for a sample of utilities, the fastest public series for tracking retail prices.
+- id: eia-923
+  name: Form EIA-923 Power Plant Operations Report
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/electricity/data/eia923/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  - generation
+  - grid-fundamentals
+  - data-analytics
+  what: Plant-level generation, fuel consumption and fuel receipts, the base data for delivered coal cost, contract and supplier analysis at US power plants.
+- id: eia-930
+  name: Hourly Electric Grid Monitor (Form EIA-930)
+  publisher: US Energy Information Administration
+  url: https://www.eia.gov/electricity/gridmonitor/
+  access: free
+  pillars:
+  - capacity-adequacy
+  - data-analytics
+  - demand-load-growth
+  - grid-fundamentals
+  - regional-markets
+  - transmission-interconnection
+  - wholesale-design
+  what: Hourly operating data reported by balancing authorities, including demand, generation and interchange; the standard public source for BA-level load and flows, though it needs screening for missing and anomalous values.
+- id: eia-baker-hughes-rig-counts
+  name: Crude Oil and Natural Gas Drilling Activity
+  publisher: U.S. Energy Information Administration, from Baker Hughes
+  url: https://www.eia.gov/dnav/pet/pet_crd_drill_s1_m.htm
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Monthly rotary rig counts from 1973 on, sourced from the Baker Hughes North America Rig Count and used with permission, for tracking drilling activity.
+- id: eia-coal-data-browser
+  name: Coal Data Browser
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/coal/data/browser/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: EIA's interactive tool for US coal data, with production, mine, shipment, price and trade series for charting and download.
+- id: eia-liquids-pipeline-projects
+  name: Liquids Pipeline Projects Database
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/petroleum/xls/EIA_LiqPipProject.xlsx
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Spreadsheet of US crude, product and natural gas liquids pipeline projects with capacity and status, for tracking midstream additions such as Permian takeaway.
+- id: eia-mecs
+  name: Manufacturing Energy Consumption Survey (MECS)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/consumption/manufacturing/
+  access: free
+  pillars:
+  - demand-load-growth
+  what: Periodic survey of US manufacturing energy use by industry, fuel and end use; the baseline for sizing industrial electrification and reshoring load.
+- id: eia-natural-gas-data
+  name: EIA Natural Gas Data
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/naturalgas/data.php
+  access: free
+  pillars:
+  - natural-gas
+  - data-analytics
+  what: Portal for US gas prices, production, storage, trade, consumption and pipeline data, the default public source for fundamentals.
+- id: eia-natural-gas-futures-prices
+  name: Natural Gas Futures Prices (NYMEX)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm
+  access: free
+  pillars:
+  - natural-gas
+  - trading-risk
+  what: Free daily history of NYMEX natural gas futures prices, useful for curve work when licensed exchange data is out of reach.
+- id: eia-natural-gas-pipeline-projects
+  name: Natural Gas Pipeline Projects Tracker
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/naturalgas/pipelines/EIA-NaturalGasPipelineProjects.xlsx
+  access: free
+  pillars:
+  - natural-gas
+  what: Project-level spreadsheet of US transmission additions in MMcf/d from 1996, updated quarterly; compiled from FERC and company sources, it excludes gathering, distribution and LNG terminals and is not a forecast.
+- id: eia-open-data-api
+  name: EIA Open Data API (APIv2)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/opendata/
+  access: api-key
+  pillars:
+  - data-analytics
+  - natural-gas
+  - oil-refined-products
+  what: Free keyed API, with an Excel add-in and bulk files, for EIA's data, including hourly grid data under /electricity/rto and retail sales; the simplest way to script electricity data instead of parsing the form spreadsheets for EIA-860, 861 and 923.
+- id: eia-recs
+  name: Residential Energy Consumption Survey (RECS)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/consumption/residential/
+  access: free
+  pillars:
+  - retail-affordability
+  what: Household microdata on energy use, spending and energy insecurity, including disconnection notices and forgone necessities, behind most US burden studies.
+- id: eia-spent-nuclear-fuel
+  name: Spent Nuclear Fuel (Form GC-859)
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/nuclear/spent_fuel/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Summary tables on spent fuel discharged from and stored at US commercial sites before December 31, 2017, with detailed data available on request.
+- id: eia-weekly-natural-gas-storage
+  name: Weekly Natural Gas Storage Report
+  publisher: U.S. Energy Information Administration
+  url: https://ir.eia.gov/ngs/ngs.html
+  access: free
+  pillars:
+  - natural-gas
+  - trading-risk
+  what: Weekly working gas in underground storage by region, the series behind storage surprise studies and the main scheduled release for Henry Hub futures.
+- id: eia-weekly-petroleum-status-report
+  name: Weekly Petroleum Status Report
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/petroleum/supply/weekly/
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Weekly US crude and product balances, covering commercial stocks, Cushing, the SPR, refinery runs, imports and exports; the main high-frequency read on the market.
+- id: eia-wholesale-markets
+  name: Wholesale Electricity and Natural Gas Markets Data
+  publisher: US Energy Information Administration
+  url: https://www.eia.gov/electricity/wholesale/
+  access: free
+  pillars:
+  - trading-risk
+  - wholesale-design
+  what: Daily volumes and high, low and weighted-average prices for seven major power hubs and their matching gas hubs, republished from ICE and updated biweekly, a free basis for hub-level spark spread work.
+- id: epa-campd
+  name: Clean Air Markets Program Data (CAMPD)
+  publisher: US Environmental Protection Agency
+  url: https://campd.epa.gov/
+  access: free
+  pillars:
+  - environmental-markets
+  - generation
+  - grid-fundamentals
+  - data-analytics
+  - regulation-institutions
+  what: Power plant emissions, compliance and allowance data for EPA's market-based programs, the usual source for plant-level CO2, SO2 and NOx in RGGI and leakage studies.
+- id: epa-egrid
+  name: Emissions & Generation Resource Integrated Database (eGRID)
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/egrid
+  access: free
+  pillars:
+  - environmental-markets
+  what: Environmental characteristics of almost all US electric power generation, currently through data year 2023; its subregion rates are the usual grid factors for US location-based Scope 2 reporting.
+- id: epa-rin-data
+  name: 'RFS Data: RINs Generated, Available RINs, RIN Trades and Price, RIN Use'
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information
+  access: free
+  pillars:
+  - environmental-markets
+  what: Official RIN volumes and prices from the EPA Moderated Transaction System by D-code, with linked pages on small refinery exemptions and renewable volume obligations.
+- id: epoch-ai-data-centers
+  name: AI Data Centers
+  publisher: Epoch AI
+  url: https://epoch.ai/data/ai-data-centers
+  access: free
+  pillars:
+  - demand-load-growth
+  what: Site-level estimates of power, compute and cost for major AI data centers, built from satellite imagery, permits and public documents; an independent check on announced capacity.
+- id: epri-bess-failure-database
+  name: BESS Failure Incident Database
+  publisher: Electric Power Research Institute
+  url: https://energystorage.epri.com/hub/public/en/failure-incident-database.html
+  access: free
+  pillars:
+  - storage-flexibility
+  what: Public log of battery energy storage failure incidents; the reference for safety trends.
+- id: ercot-60-day-sced-disclosure
+  name: ERCOT 60-Day SCED Disclosure Reports (NP3-965-ER)
+  publisher: Electric Reliability Council of Texas
+  url: https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER
+  access: free
+  pillars:
+  - storage-flexibility
+  what: Resource-level offers and dispatch released after 60 days, used to study how batteries bid and earn in ERCOT.
+- id: ercot-data-products
+  name: ERCOT Data Products
+  publisher: Electric Reliability Council of Texas
+  url: https://www.ercot.com/mp/data-products
+  access: api-key
+  pillars:
+  - wholesale-design
+  what: Catalog of ERCOT market data products, including settlement point prices and ancillary service data, with a public API documented at developer.ercot.com.
+- id: ercot-mis
+  name: ERCOT Market Information System (MIS) public reports and Public Data API
+  publisher: Electric Reliability Council of Texas
+  url: https://developer.ercot.com/
+  access: api-key
+  pillars:
+  - data-analytics
+  what: ERCOT's public market reports, listed as EMIL products and reachable through a Public Data API that needs registration, a subscription key and an ID token; the source behind most ERCOT price and load analysis.
+- id: ercot-public-api
+  name: ERCOT Developer Portal and Public API
+  publisher: Electric Reliability Council of Texas
+  url: https://developer.ercot.com/
+  access: api-key
+  pillars:
+  - capacity-adequacy
+  - demand-load-growth
+  - regional-markets
+  - data-analytics
+  what: Programmatic access to ERCOT public reports, including load data; the route for tracking Texas demand against large load forecasts.
+- id: federal-register-api
+  name: Federal Register API
+  publisher: Office of the Federal Register
+  url: https://www.federalregister.gov/api/v1/documents.json
+  access: free
+  pillars:
+  - federal-policy-tax
+  - regulation-institutions
+  what: Programmatic access to rules, proposed rules and notices from FERC, DOE, EPA, the NRC and the CFTC, with links to GovInfo PDFs; the way to track rulemakings across all the agencies in this pillar.
+- id: ferc-714
+  name: 'FERC Form 714: Annual Electric Balancing Authority Area and Planning Area Report'
+  publisher: Federal Energy Regulatory Commission, via Catalyst Cooperative PUDL
+  url: https://docs.catalyst.coop/pudl/en/latest/data_sources/ferc714.html
+  access: free
+  pillars:
+  - demand-load-growth
+  - grid-fundamentals
+  - data-analytics
+  what: Annual balancing authority and planning area filings with hourly load. Good for long-run load shapes by area; this link is PUDL's documentation because ferc.gov blocks automated checks.
+- id: ferc-elibrary
+  name: FERC eLibrary
+  publisher: Federal Energy Regulatory Commission
+  url: https://elibrary.ferc.gov/eLibrary/search
+  access: free
+  pillars:
+  - regulation-institutions
+  what: FERC's docket system of orders, filings and comments, the primary record of every jurisdictional dispute before the Commission.
+- id: ferc-eqr
+  name: 'FERC Form 920: Electric Quarterly Report (EQR)'
+  publisher: Federal Energy Regulatory Commission
+  url: https://www.ferc.gov/industries-data/electric/power-sales-and-markets/electric-quarterly-reports-eqr
+  access: free
+  pillars:
+  - data-analytics
+  - project-finance-development
+  - trading-risk
+  - wholesale-design
+  what: Seller filings of contract terms and transactions, from five-minute sales upward; the main public window on bilateral power prices, especially useful where no organized wholesale market exists. PUDL carries a processed version.
+- id: ferc-form-1
+  name: 'FERC Form 1: Annual Report of Major Electric Utilities'
+  publisher: Federal Energy Regulatory Commission
+  url: https://www.ferc.gov/industries-data/electric/general-information/electric-industry-forms/form-1-electric-utility-annual
+  access: free
+  pillars:
+  - data-analytics
+  - utilities-finance
+  what: Annual financial and operating filings of major electric utilities, in Visual FoxPro files for 1994 to 2020 and XBRL from 2021; the base for plant, cost and rate base work, and easiest to use through PUDL.
+- id: fred-crude-spot-prices
+  name: 'Crude Oil Prices: West Texas Intermediate (DCOILWTICO) and Brent (DCOILBRENTEU)'
+  publisher: Federal Reserve Bank of St. Louis
+  url: https://fred.stlouisfed.org/series/DCOILWTICO
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Daily WTI Cushing and Brent Europe spot prices on FRED, a simple source for the Brent-WTI spread and long price history; Brent is at fred.stlouisfed.org/series/DCOILBRENTEU.
+- id: gem-gipt
+  name: Global Integrated Power Tracker
+  publisher: Global Energy Monitor
+  url: https://globalenergymonitor.org/projects/global-integrated-power-tracker
+  access: free
+  pillars:
+  - generation
+  what: Unit-level tracker of power plants across fuels and project status, useful for coal and gas pipelines and for setting the US in global context.
+- id: gem-global-coal-plant-tracker
+  name: Global Coal Plant Tracker
+  publisher: Global Energy Monitor
+  url: https://globalenergymonitor.org/projects/global-coal-plant-tracker/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Unit-level database of coal plants of 30 MW and above worldwide, covering operating units, units proposed since 2010 and units retired since 2000.
+- id: gridstatus
+  name: gridstatus open-source library
+  publisher: Grid Status
+  url: https://github.com/gridstatus/gridstatus
+  access: free
+  pillars:
+  - capacity-adequacy
+  - data-analytics
+  - grid-fundamentals
+  - regional-markets
+  - storage-flexibility
+  - transmission-interconnection
+  - wholesale-design
+  what: BSD-licensed library that fetches minimally processed market data directly from North American ISOs, RTOs and EIA through one interface; most datasets need no key, and the company also offers a hosted API with consistent schemas.
+- id: halcyon-large-load-tariff-tracker
+  name: Large Load Tariff Tracker
+  publisher: Halcyon
+  url: https://halcyon.io/large-load-tariff-tracker
+  access: paid
+  pillars:
+  - demand-load-growth
+  - retail-affordability
+  what: Tracker of tariff filings and state proceedings on data centers and other large loads, for following how regulators allocate their costs; full data is available on request.
+- id: hifld-transmission-lines
+  name: Electric Power Transmission Lines
+  publisher: Homeland Infrastructure Foundation-Level Data (HIFLD)
+  url: https://hifld-geoplatform.opendata.arcgis.com/datasets/geoplatform::electric-power-transmission-lines/about
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: Geospatial layer of about 52,000 US transmission line segments with owner, voltage and status. The usual base map for routing and reconductoring analysis; the feature service was last edited in 2023, so check vintage.
+- id: iaea-infcis
+  name: Integrated Nuclear Fuel Cycle Information System (INFCIS)
+  publisher: International Atomic Energy Agency
+  url: https://infcis.iaea.org/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: IAEA's databases on fuel cycle activities worldwide as reported to the agency, with NFCFDB covering facilities from uranium ore production to spent fuel storage and UThDEPO covering uranium and thorium deposits.
+- id: iaea-pris
+  name: Power Reactor Information System (PRIS)
+  publisher: International Atomic Energy Agency
+  url: https://pris-stats.iaea.org/
+  access: free
+  pillars:
+  - generation
+  what: Reactor-level status and operating statistics, useful for comparing US nuclear performance with the global fleet.
+- id: ice-calculator
+  name: Interruption Cost Estimate (ICE) Calculator
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://icecalculator.com/
+  access: free
+  pillars:
+  - capacity-adequacy
+  what: Tool for estimating customer interruption costs in the United States, useful for sanity-checking value of lost load assumptions.
+- id: ice-report-center
+  name: ICE Report Center
+  publisher: Intercontinental Exchange
+  url: https://www.ice.com/report-center
+  access: paid
+  pillars:
+  - trading-risk
+  what: End-of-day futures and options reports, settlement prices and delivery data from ICE's exchanges; reports are listed on the site and CSV packages are sold by subscription.
+- id: ijglobal
+  name: IJGlobal (Green Street Infrastructure)
+  publisher: Green Street
+  url: https://www.greenstreet.com/products/infrastructure/
+  access: paid
+  pillars:
+  - project-finance-development
+  what: Infrastructure and project finance data and news, with regional transaction reports on activity, key players and sectors; good for deal-level research on lenders and sponsors.
+- id: interconnection-fyi
+  name: Interconnection.fyi
+  publisher: GridTracker
+  url: https://www.interconnection.fyi/
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: Daily-updated tracker of more than 44,000 interconnection queue requests from 1995 to 2026, with project pages and charts. Good for current status between LBNL's annual releases.
+- id: iso-ne-express
+  name: ISO Express
+  publisher: ISO New England
+  url: https://www.iso-ne.com/isoexpress/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  - wholesale-design
+  what: ISO New England's portal for pricing, load and grid reports, with a web services API documented at webservices.iso-ne.com.
+- id: iso-ne-fcm-results
+  name: ISO New England Forward Capacity Market auction results
+  publisher: ISO New England
+  url: https://www.iso-ne.com/isoexpress/web/reports/auctions/-/tree/fcm-auction-results
+  access: free
+  pillars:
+  - capacity-adequacy
+  what: Forward Capacity Auction results and related reconfiguration auction files, useful for long-run price and quantity series as the market moves to prompt auctions.
+- id: jodi-oil
+  name: JODI-Oil World Database
+  publisher: Joint Organisations Data Initiative
+  url: https://www.jodidata.org/oil/
+  access: free
+  pillars:
+  - oil-refined-products
+  what: Monthly oil production, demand, refinery and stock data reported by member countries, useful for international balances and OPEC+ tracking.
+- id: lbnl-hybrid-power-plants
+  name: Hybrid and Co-located Power Plants Data File
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://emp.lbl.gov/hybrid
+  access: free
+  pillars:
+  - storage-flexibility
+  what: Public data file through 2025 on operating and proposed hybrid plants, including storage capacity, energy and duration by configuration.
+- id: lbnl-interconnection-costs
+  name: Generator Interconnection Costs data
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://eta-publications.lbl.gov/publications/generator-interconnection-costs-0
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: Project-level interconnection cost data drawn from generator studies, here the 2026 non-ISO release with an Excel data file. Good for network upgrade cost benchmarks by region, fuel and service type.
+- id: lbnl-land-based-wind-data
+  name: Land-Based Wind Data Update
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://emp.lbl.gov/wind-technologies-market-report
+  access: free
+  pillars:
+  - project-finance-development
+  what: Excel file with 61 tabs on installations, industry, technology, performance, cost, power sales prices and levelized cost; the main public series for wind contract pricing.
+- id: lbnl-queued-up
+  name: Queued Up interconnection queue data file
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://emp.lbl.gov/queues
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: Project-level interconnection requests from more than 50 grid operators through end-2025, including about 8,244 active and 24,221 withdrawn projects, with fuel, capacity, status and dates. The standard source for queue volumes, completion rates and durations.
+- id: lbnl-state-electricity-resource-standards-data
+  name: State Electricity Resource Standards data files
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://emp.lbl.gov/projects/renewables-portfolio
+  access: free
+  pillars:
+  - environmental-markets
+  what: State-level RPS and clean electricity standard data behind the annual update, covering demand, target achievement, REC prices and compliance costs.
+- id: lbnl-utility-scale-solar-data
+  name: Utility-Scale Solar Data Update
+  publisher: Lawrence Berkeley National Laboratory
+  url: https://emp.lbl.gov/utility-scale-solar
+  access: free
+  pillars:
+  - project-finance-development
+  what: Public data file with 60 tabs and visualizations covering utility-scale PV and PV+battery plants, with plant-level hourly generation and value estimates on OEDI; good for PPA and market value benchmarks.
+- id: levelten-ppa-price-index
+  name: LevelTen PPA Price Index
+  publisher: LevelTen Energy
+  url: https://www.leveltenenergy.com/ppa
+  access: paid
+  pillars:
+  - project-finance-development
+  what: Quarterly PPA price offers from the LevelTen marketplace for North America and Europe, the standard read on current pricing; these are offers, not executed contracts, and the North American method changed in Q3 2026.
+- id: miso-market-reports
+  name: MISO Market Reports
+  publisher: MISO
+  url: https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  - wholesale-design
+  what: MISO's library of downloadable market reports, including day-ahead and real-time LMPs and ancillary service prices.
+- id: mitre-attack-ics
+  name: MITRE ATT&CK for ICS
+  publisher: MITRE
+  url: https://attack.mitre.org/matrices/ics/
+  access: free
+  pillars:
+  - reliability-resilience
+  what: Structured knowledge base of adversary tactics and techniques against industrial control systems. Useful for mapping grid incidents and testing defenses.
+- id: msha-mine-data-retrieval-system
+  name: Mine Data Retrieval System
+  publisher: Mine Safety and Health Administration
+  url: https://www.msha.gov/data-and-reports/mine-data-retrieval-system
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Mine-by-mine records on operators, employment, production hours, accidents, inspections and violations, the public base data for tracking individual coal mines.
+- id: msrb-emma
+  name: Electronic Municipal Market Access (EMMA)
+  publisher: Municipal Securities Rulemaking Board
+  url: https://emma.msrb.org/
+  access: free
+  pillars:
+  - utilities-finance
+  what: Municipal bond disclosures, trade activity and yield curves, the main window on public power debt.
+- id: nccea-cca-database
+  name: National CCA Database
+  publisher: Community Choice Energy Alliance
+  url: https://www.nationalccea.org/database
+  access: paid
+  pillars:
+  - retail-affordability
+  what: State-by-state CCA market status with variables such as customer accounts and annual load, available to Alliance members.
+- id: nepatec
+  name: NEPATEC 1.0 (National Environmental Policy Act Text Corpus)
+  publisher: Pacific Northwest National Laboratory (PolicyAI)
+  url: https://huggingface.co/datasets/PolicyAI/NEPATEC1.0
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: AI-ready corpus of NEPA documents extracted from EPA's Environmental Impact Statement database. Good for text analysis of environmental reviews and permitting language.
+- id: nerc-enforcement
+  name: NERC Enforcement Dispositions
+  publisher: North American Electric Reliability Corporation
+  url: https://www.nerc.com/programs/enforcement/enforcement-actions
+  access: free
+  pillars:
+  - regulation-institutions
+  what: Public record of violations of mandatory reliability standards and their dispositions, showing how section 215 enforcement works; standards are at https://www.nerc.com/standards/us-reliability-standards.
+- id: nerc-gads
+  name: Generating Availability Data System (GADS)
+  publisher: North American Electric Reliability Corporation
+  url: https://www.nerc.com/programs/reliability-assessment--performance-analysis/generating-availability-data-system
+  access: paid
+  pillars:
+  - capacity-adequacy
+  - reliability-resilience
+  what: NERC's generator outage and availability data, the source for forced outage rates and correlated failure research; access terms were not readable from the page, so confirm them with NERC.
+- id: nerc-reliability-standards
+  name: NERC Reliability Standards
+  publisher: North American Electric Reliability Corporation
+  url: https://www.nerc.com/standards/reliability-standards
+  access: free
+  pillars:
+  - reliability-resilience
+  what: The enforceable standards library, with a complete PDF set and spreadsheets on effective dates and applicability. The place to check which version of a standard such as EOP-012 or PRC-029 applies.
+- id: nerc-tads
+  name: Transmission Availability Data System (TADS)
+  publisher: North American Electric Reliability Corporation
+  url: https://www.nerc.com/programs/reliability-assessment--performance-analysis/transmission-availability-data-system
+  access: paid
+  pillars:
+  - reliability-resilience
+  what: NERC's transmission outage data program, the transmission counterpart to GADS; access terms were not readable from the page, so confirm them with NERC.
+- id: ngi-price-index-data
+  name: NGI Price Index Data
+  publisher: Natural Gas Intelligence
+  url: https://naturalgasintel.com/services/ngi-price-index-data/
+  access: paid
+  pillars:
+  - natural-gas
+  - trading-risk
+  what: Daily and bidweek physical gas price indexes at regional hubs such as Henry Hub, Houston Ship Channel and Malin, the practical source for basis work.
+- id: nifc-open-data
+  name: NIFC Open Data
+  publisher: National Interagency Fire Center
+  url: https://data-nifc.opendata.arcgis.com/
+  access: free
+  pillars:
+  - reliability-resilience
+  what: Wildland fire incident and perimeter data. Useful for overlaying fire activity on transmission and distribution lines.
+- id: nlr-atb
+  name: Electricity Annual Technology Baseline
+  publisher: National Laboratory of the Rockies (formerly NREL)
+  url: https://atb.nlr.gov/
+  access: free
+  pillars:
+  - generation
+  - project-finance-development
+  what: Current and projected capital cost, operating cost, capacity factor and LCOE by technology and scenario, the common input for US capacity expansion modeling.
+- id: nlr-sam
+  name: System Advisor Model (SAM)
+  publisher: National Laboratory of the Rockies
+  url: https://sam.nlr.gov/
+  access: free
+  pillars:
+  - project-finance-development
+  what: Free performance and financial model with PPA single owner, leveraged and all-equity partnership flip, sale leaseback and merchant plant structures, useful for testing how tax equity and contract terms change returns.
+- id: noaa-cpc-degree-days
+  name: Degree Days Statistics
+  publisher: NOAA Climate Prediction Center
+  url: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/cdus/degree_days/
+  access: free
+  pillars:
+  - natural-gas
+  - data-analytics
+  what: Heating and cooling degree days, the standard weather measure in gas demand and storage models.
+- id: noaa-ghcnh
+  name: Global Historical Climatology Network hourly (GHCNh)
+  publisher: NOAA National Centers for Environmental Information
+  url: https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly
+  access: free
+  pillars:
+  - data-analytics
+  what: Hourly and synoptic surface observations from fixed land stations, harmonized from NOAA, US Air Force and other sources; NCEI's replacement for the Integrated Surface Dataset and the station base for load and weather models.
+- id: noaa-storm-events
+  name: Storm Events Database
+  publisher: NOAA National Centers for Environmental Information
+  url: https://www.ncei.noaa.gov/access/storm-events-database/
+  access: free
+  pillars:
+  - reliability-resilience
+  what: Event records for storms and other significant weather, with dates, locations and damage. Useful for matching outages to the hazards that caused them.
+- id: nodal-exchange-market-data
+  name: Nodal Exchange Market Data
+  publisher: Nodal Exchange
+  url: https://www.nodalexchange.com/resources/market-data/
+  access: free
+  pillars:
+  - trading-risk
+  what: End-of-day futures and options reports with settlement prices, open interest and volume, plus deliveries and option exercise reports; each download passes a captcha, so it suits manual pulls rather than scripts.
+- id: nrc-reactor-status
+  name: Power Reactor Status Reports
+  publisher: US Nuclear Regulatory Commission
+  url: https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/
+  access: free
+  pillars:
+  - regulation-institutions
+  what: Power level reports for each US commercial reactor, useful with NRC licensing and oversight records for studying plant operations.
+- id: nrel-atb-battery-storage
+  name: 'Annual Technology Baseline: Utility-Scale Battery Storage'
+  publisher: National Laboratory of the Rockies (formerly NREL)
+  url: https://atb.nlr.gov/electricity/2025/utility-scale_battery_storage
+  access: free
+  pillars:
+  - storage-flexibility
+  what: Battery cost and performance projections widely used as capacity expansion inputs; 2025 is the latest edition found online.
+- id: nrel-cambium
+  name: Cambium
+  publisher: National Laboratory of the Rockies
+  url: https://www.nlr.gov/analysis/cambium
+  access: free
+  pillars:
+  - grid-fundamentals
+  - data-analytics
+  what: Modeled hourly data for possible futures of the US electricity sector through 2050, built on the ReEDS capacity expansion model. Good for forward-looking hourly analysis; the current page shows the 2024 release.
+- id: nrel-end-use-load-profiles
+  name: End-Use Load Profiles for the U.S. Building Stock
+  publisher: National Renewable Energy Laboratory (now National Laboratory of the Rockies)
+  url: https://data.openei.org/submissions/4520
+  access: free
+  pillars:
+  - demand-load-growth
+  - grid-fundamentals
+  - data-analytics
+  what: Calibrated 15-minute load profiles for all major residential and commercial building types and end uses across US climate regions. The reference for bottom-up load shapes.
+- id: nyiso-market-data
+  name: NYISO Energy Market and Operational Data
+  publisher: New York ISO
+  url: https://www.nyiso.com/en/energy-market-operational-data
+  access: free
+  pillars:
+  - wholesale-design
+  what: NYISO's public market data, including location-based marginal prices, ancillary service prices and load, useful for shortage pricing and congestion analysis.
+- id: nyiso-mis
+  name: NYISO Market and Operational Data
+  publisher: New York ISO
+  url: http://mis.nyiso.com/public/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  what: NYISO's public CSV archive of zonal and generator prices, load, reserves and fuel mix.
+- id: nysrc-historic-irm
+  name: Historic NYCA Capacity Parameters
+  publisher: New York State Reliability Council
+  url: https://www.nysrc.org/wp-content/uploads/2026/01/Historic-IRMS-and-LCRs-01-15-2026.pdf
+  access: free
+  pillars:
+  - capacity-adequacy
+  what: Compact history of New York installed reserve margins and locational capacity requirements for tracking how requirements have moved.
+- id: oedi
+  name: Open Energy Data Initiative (OEDI)
+  publisher: U.S. Department of Energy
+  url: https://data.openei.org/
+  access: free
+  pillars:
+  - data-analytics
+  what: Open repository and data lakes for energy research, with about 2,900 datasets and 5 PB of data at last check; the place to look for large federal energy datasets.
+- id: open-grid-emissions
+  name: Open Grid Emissions
+  publisher: Singularity Energy
+  url: https://singularity.energy/open-grid-emissions
+  access: free
+  pillars:
+  - environmental-markets
+  what: Consumption-based and generation-based emission factors for US balancing authorities, annual and monthly from 2005 and hourly from 2019, the main open data for testing hourly accounting.
+- id: openei-urdb
+  name: U.S. Utility Rate Database
+  publisher: OpenEI
+  url: https://apps.openei.org/USURDB/
+  access: free
+  pillars:
+  - regulation-institutions
+  - retail-affordability
+  - utilities-finance
+  what: Machine-readable retail tariffs for US utilities, including time-of-use structures, for bill modeling and rate design comparisons.
+- id: ornl-eha
+  name: Existing Hydropower Assets (EHA) Plant Database, 2025
+  publisher: Oak Ridge National Laboratory
+  url: https://hydrosource.ornl.gov/data/datasets/eha-plant-2025/
+  access: free
+  pillars:
+  - generation
+  what: Plant-level inventory of the US hydropower fleet, the base table for hydro capacity and asset analysis.
+- id: pjm-data-miner-2
+  name: PJM Data Miner 2
+  publisher: PJM Interconnection
+  url: https://dataminer2.pjm.com/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  - transmission-interconnection
+  - wholesale-design
+  what: PJM market and operations feeds, including marginal value data on binding transmission constraints. Good for congestion analysis and project benefit work.
+- id: pjm-elcc-data
+  name: PJM ELCC class ratings and model inputs
+  publisher: PJM Interconnection
+  url: https://www.pjm.com/planning/resource-adequacy-planning/effective-load-carrying-capability
+  access: free
+  pillars:
+  - capacity-adequacy
+  what: ELCC class ratings for each auction with hourly inputs such as load scenarios, forced outages, ambient derates and variable output; the 2029/2030 ratings include tracking solar at 7% and 4-hour storage at 57%.
+- id: pjm-ftr-market-data
+  name: PJM Financial Transmission Rights data
+  publisher: PJM Interconnection
+  url: https://www.pjm.com/markets-and-operations/ftr
+  access: free
+  pillars:
+  - trading-risk
+  what: Annual and monthly FTR auction results, valid nodes and paths, modeled contingencies and the participant list in CSV and spreadsheet files, including round-level 2026/2027 annual auction results.
+- id: pjm-rpm-auctions
+  name: PJM Capacity Market (RPM) auction information
+  publisher: PJM Interconnection
+  url: https://www.pjm.com/markets-and-operations/rpm
+  access: free
+  pillars:
+  - capacity-adequacy
+  what: Auction results, planning parameters, VRR curve data, Net CONE files and the auction schedule by delivery year; the primary record for RPM research.
+- id: pnnl-esgc-cost-performance
+  name: Energy Storage Cost and Performance Database
+  publisher: Pacific Northwest National Laboratory
+  url: https://www.pnnl.gov/projects/esgc-cost-performance
+  access: free
+  pillars:
+  - storage-flexibility
+  what: Cost and performance estimates across storage technologies, with a v2024 workbook; the last written report is the 2022 assessment, so use it for comparing lithium-ion with long-duration options.
+- id: poweroutage-us
+  name: PowerOutage.us
+  publisher: PowerOutage.us
+  url: https://poweroutage.us/
+  access: paid
+  pillars:
+  - reliability-resilience
+  what: Live outage tracker that aggregates utility reports by state and county, free to view, with historical data sold separately. Used in academic outage studies.
+- id: pudl
+  name: Public Utility Data Liberation (PUDL)
+  publisher: Catalyst Cooperative
+  url: https://catalyst.coop/pudl/
+  access: free
+  pillars:
+  - data-analytics
+  - generation
+  - grid-fundamentals
+  - regional-markets
+  - regulation-institutions
+  - transmission-interconnection
+  - utilities-finance
+  what: Cleaned and integrated US public energy data, including EIA and FERC filings, as Parquet, DuckDB and SQLite with nightly builds and citable Zenodo releases; the fastest route from raw forms to joined tables.
+- id: reeds
+  name: ReEDS (Regional Energy Deployment System)
+  publisher: National Laboratory of the Rockies (formerly NREL)
+  url: https://github.com/NatLabRockies/ReEDS-2.0
+  access: free
+  pillars:
+  - transmission-interconnection
+  what: Open-source US capacity expansion model with its input data and interregional transmission representation. Good for reproducing long-term planning scenarios.
+- id: rggi-coats
+  name: RGGI CO2 Allowance Tracking System (RGGI COATS)
+  publisher: RGGI, Inc.
+  url: https://www.rggi.org/allowance-tracking/rggi-coats
+  access: free
+  pillars:
+  - environmental-markets
+  what: Records allowance allocation, transfers, compliance and offset projects for each state program; use it with the auction results at rggi.org to track RGGI supply and holdings.
+- id: rmi-utility-transition-hub
+  name: Utility Transition Hub
+  publisher: RMI
+  url: https://utilitytransitionhub.rmi.org/
+  access: free
+  pillars:
+  - utilities-finance
+  what: Tools for regulators, investors and advocates, including utility data downloads, a performance incentive mechanisms database and a docket opportunity tracker.
+- id: rrc-texas-oil-gas-statistics
+  name: Oil and Gas Research and Statistics
+  publisher: Railroad Commission of Texas
+  url: https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/
+  access: free
+  pillars:
+  - natural-gas
+  - data-analytics
+  - oil-refined-products
+  what: Texas gas and oil production, drilling and well data by district and county, useful for Permian and Texas Haynesville work.
+- id: sabin-climate-backtracker
+  name: Climate Backtracker
+  publisher: Sabin Center for Climate Change Law, Columbia University
+  url: https://climate.law.columbia.edu/content/climate-backtracker
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: Running log of federal actions on climate and energy policy, filterable by agency, for building timelines of executive and agency moves; how current its entries are could not be confirmed.
+- id: sec-edgar-apis
+  name: EDGAR Application Programming Interfaces
+  publisher: U.S. Securities and Exchange Commission
+  url: https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+  access: free
+  pillars:
+  - utilities-finance
+  what: Programmatic access to filings and financial data for listed utility holding companies, used to pull 10-Ks, 10-Qs and earnings exhibits.
+- id: spglobal-rra
+  name: Regulatory Research Associates rate case data
+  publisher: S&P Global Market Intelligence
+  url: https://www.spglobal.com/market-intelligence/en
+  access: paid
+  pillars:
+  - utilities-finance
+  what: Subscription record of rate case filings and decisions, including authorized and requested ROEs; the link is the S&P Market Intelligence landing page, since no public product page could be confirmed.
+- id: spp-marketplace-portal
+  name: SPP Marketplace Portal
+  publisher: Southwest Power Pool
+  url: https://portal.spp.org/
+  access: free
+  pillars:
+  - regional-markets
+  - data-analytics
+  - wholesale-design
+  what: Public file browser for SPP Integrated Marketplace data, including settlement location LMPs, generation mix and tie flows.
+- id: stb-carload-waybill-sample
+  name: Carload Waybill Sample and Public Use Waybill File
+  publisher: U.S. Surface Transportation Board
+  url: https://www.stb.gov/reports-data/waybill/
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Stratified sample of US rail carload waybills used in rate cases and costing studies; the downloadable public file supports work on coal rail flows, though its revenue field may be masked.
+- id: tamu-electric-grid-test-cases
+  name: Electric Grid Test Case Repository
+  publisher: Texas A&M University
+  url: https://electricgrids.engr.tamu.edu/
+  access: free
+  pillars:
+  - grid-fundamentals
+  - data-analytics
+  what: Synthetic grid models with power flow and dynamics cases, including Texas 2000-bus cases with 2025-level wind, solar and batteries. Realistic networks for power flow and stability work without confidential grid data.
+- id: treasury-tax-expenditures
+  name: Tax Expenditures
+  publisher: U.S. Department of the Treasury, Office of Tax Analysis
+  url: https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: Treasury's estimates of revenue forgone by tax provision, including energy credits; use it to track the official fiscal cost of the credits over time.
+- id: usgs-uswtdb
+  name: U.S. Wind Turbine Database
+  publisher: U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association
+  url: https://energy.usgs.gov/uswtdb/
+  access: free
+  pillars:
+  - generation
+  what: Turbine-level locations and technical specifications for US wind projects, useful for fleet age, repowering and specific power analysis.
+- id: usitc-dataweb
+  name: USITC DataWeb
+  publisher: U.S. International Trade Commission
+  url: https://dataweb.usitc.gov/
+  access: free
+  pillars:
+  - federal-policy-tax
+  what: US import, export and tariff data by product code; subheadings 8541.42.00 and 8541.43.00 cover solar cells and modules, which makes it possible to track shifts in sourcing after AD/CVD and Section 232 actions.
+- id: utility-disconnections-dashboard
+  name: Utility Disconnections Dashboard
+  publisher: Energy Justice Lab, Indiana University
+  url: https://utilitydisconnections.org/dashboard/index.html
+  access: free
+  pillars:
+  - retail-affordability
+  what: Disconnection data with state and utility views, updated through early 2026, useful for trends that EIA's single-year survey cannot show.
+- id: wildfire-risk-to-communities
+  name: Wildfire Risk to Communities
+  publisher: USDA Forest Service
+  url: https://wildfirerisk.org/
+  access: free
+  pillars:
+  - utilities-finance
+  what: Long-term community wildfire risk data with downloads, useful for mapping exposure across a utility's service territory.
+- id: wna-world-uranium-mining-production
+  name: World Uranium Mining Production
+  publisher: World Nuclear Association
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production
+  access: free
+  pillars:
+  - coal-nuclear-fuel
+  what: Regularly updated production tables and notes by country and mine, showing Kazakhstan at 39 percent of world mine supply in 2024.
+- id: yes-energy-datasignals
+  name: DataSignals
+  publisher: Yes Energy
+  url: https://www.yesenergy.com/products/datasignals
+  access: paid
+  pillars:
+  - data-analytics
+  what: Commercial analytics-ready power market data across prices, transmission, generation, outages, constraints, weather and fuels, with data vintaging and, by the vendor's count, over 15 years of history; what teams buy to avoid building nodal pipelines.

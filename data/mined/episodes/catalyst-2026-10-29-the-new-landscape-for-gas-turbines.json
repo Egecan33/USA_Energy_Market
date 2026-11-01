@@ -1,0 +1,139 @@
+{
+  "episode_id": "catalyst-2026-10-29-the-new-landscape-for-gas-turbines",
+  "one_liner": "With the big three turbine makers sold out to 2030-32, jet-engine conversions look durable, small recips are a shortage artifact, and prices should fall to $800-900/kW.",
+  "summary": "Shayle Kann asks turbine market analyst Tony Brough what has changed since mid-2025. Brough now projects 126 to 132 GW of 2026 gas turbine orders, against his earlier 101 GW call, which puts the market on his upside case. GE Vernova holds about 53 GW of firm orders plus about 63 GW of slot reservations, Siemens Energy about 70 GW and Mitsubishi about 35 GW, so a new buyer waits until 2030 to 2032. The OEMs are adding capacity but staying cautious about an AI bubble. Each reaches 23 to 30 GW a year by 2030 while everyone else stays at 5 GW or less, roughly 75 GW a year of global supply for the big three against 150 to 160 GW of North American data center demand. Kann sorts the entrants into four groups. Brough thinks small recips make sense today, including for N+1 bridge power, but would be the first orders cancelled in a downturn because hundreds of units per site are a logistics nightmare. He doubts clean-sheet turbines from Boom and Parallax, which could take 10 to 20 years, and sees supercritical CO2 as real but small. He is most confident in aero-to-industrial conversions by FTAI, Nova Power and ProEnergy, since only the fan and combustor need solving and tens of thousands of engines will retire. He dismisses Mainspring on footprint. Prices of $1,900 to $2,500/kW compare with $400 to $500 not long ago, and he expects them to settle at $800 to $900, double the old level, which leaves new units permanently profitable. He expects orders to decline from about 2028, as cheap renewables take share, while staying above 2023 levels ten years out.",
+  "why_it_matters": "Turbine price and delivery set the cost and timing of new gas, and so the alternatives for data centers. The episode gives a dated backlog snapshot, a price path and scoreable forecasts. It also separates entrants likely to outlast the shortage from those that exist only because of it. All of it rests on one industry analyst's own tracking, so the figures need checking against OEM filings.",
+  "signal": 4,
+  "pillars": ["generation", "natural-gas", "demand-load-growth", "project-finance-development"],
+  "guests": [
+    {"name": "Tony Brough", "role": "President", "org": "Dora Partners and Company"}
+  ],
+  "sections": [
+    {"at": "00:01:13", "title": "OEM orders and backlog", "summary": "Brough raises his 2026 order forecast from 101 GW to 126-132 GW and gives backlog by OEM. New slots deliver in 2030 to 2032, and some product lines are sold out for five years."},
+    {"at": "00:04:37", "title": "Capacity expansion stays disciplined", "summary": "GE moves from 20 to 30 GW a year and Siemens from 16 to 23 GW, Mitsubishi nearly doubles, and smaller makers grow too. OEMs remain wary of an AI bubble and avoid overbuilding."},
+    {"at": "00:06:41", "title": "Big three against the long tail", "summary": "The big three reach 23 to 30 GW each by 2030 and everyone else stays at 5 GW or less. About 75 GW a year of global supply meets 150 to 160 GW of North American data center demand."},
+    {"at": "00:09:01", "title": "Small recips and bridge power", "summary": "Sites plan 500 to 800 small recips. Kann argues modular units ease N+1 reliability for bridge power. Brough agrees for now but expects these orders to vanish first in a downturn."},
+    {"at": "00:13:14", "title": "What sizes buyers want", "summary": "Data centers mostly buy 7 to 100 MW turbines. Demand clusters at 14-17 MW, 25-35 MW aeroderivatives, and now 40 MW and above."},
+    {"at": "00:15:24", "title": "De novo turbine makers", "summary": "Brough doubts Boom and Parallax because a clean-sheet gas turbine is a 10 to 20 year effort. Supercritical CO2 is a smaller technical leap but a small market impact."},
+    {"at": "00:18:46", "title": "Jet engine conversions", "summary": "FTAI, Nova Power and others convert retired aircraft engines, solving the fan and the combustor. ProEnergy keeps only the outer casing and re-engineers the internals."},
+    {"at": "00:22:06", "title": "Linear generators and fuel cells", "summary": "Brough applies his small-unit objection to Mainspring and similar options, comparing 2.5 MW on 6,000 square feet with 30 to 100 MW of turbines."},
+    {"at": "00:24:09", "title": "Pricing and OEM profit", "summary": "Units of 20 to 35 MW cost $1,900 to $2,500/kW against $400 to $500 recently. New units now out-earn the aftermarket at the largest OEMs, and prices should settle at $800 to $900/kW."},
+    {"at": "00:26:13", "title": "The market in 2030 and beyond", "summary": "Brough expects decline from about 2028, with orders ten years out still above 2023 even in his worst case. Renewables' low cost drives the eventual fall."}
+  ],
+  "claims": [
+    {"text": "Tony Brough projected in October 2026 that 2026 global gas turbine orders would reach about 132 GW, above the 101 GW he had predicted earlier and near his 126 GW upside scenario.", "kind": "forecast", "speaker": "Tony Brough", "at": "00:02:24", "quote": "somewhere between 126 and 132 gigawatts, I expect will be ordered in 2026", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "As of late 2026 GE Vernova had about 53 GW of firm gas turbine orders plus about 63 GW of slot reservations, by Brough's tracking.", "kind": "number", "speaker": "Tony Brough", "at": "00:02:24", "quote": "G Vernovas running at about 53 gigawatts of firm orders", "concepts": ["Slot Reservation Agreement"], "confidence": "medium"},
+    {"text": "Brough says GE Vernova is the only major OEM reporting firm orders separately from slot reservations backed by transferred money, so its figures are not strictly comparable with competitors' backlog figures.", "kind": "fact", "speaker": "Tony Brough", "at": "00:02:24", "quote": "the only ones in the market that kind of track firm orders separate from reservations", "concepts": ["Slot Reservation Agreement"], "confidence": "medium"},
+    {"text": "Brough puts Siemens Energy's gas turbine backlog at about 70 GW and Mitsubishi's at about 35 GW, so GE Vernova's firm-plus-slot position is about equal to both combined.", "kind": "number", "speaker": "Tony Brough", "at": "00:03:27", "quote": "Siemens Energy is around 70 gigawatts uh uh backlog", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "A slot reservation placed with GE Vernova, Siemens Energy or Mitsubishi in late 2026 delivers in 2030 to 2032, and some OEM product lines are sold out for five years.", "kind": "fact", "speaker": "Tony Brough", "at": "00:03:27", "quote": "You're looking at 2030, 2031, 2032", "concepts": ["Slot Reservation Agreement", "Speed to Power"], "confidence": "high"},
+    {"text": "Gas turbine OEMs are adding capacity but deliberately not overbuilding, because they remain wary that an AI bubble could burst.", "kind": "opinion", "speaker": "Tony Brough", "at": "00:04:37", "quote": "they're still weary of a potential AI bubble burst", "concepts": ["Data Center"], "confidence": "medium"},
+    {"text": "Between now and 2030 GE Vernova is projected to raise annual gas turbine capacity from 20 GW to 30 GW and Siemens Energy from about 16 GW to 23 GW, while Mitsubishi Power nearly doubles.", "kind": "number", "speaker": "Tony Brough", "at": "00:04:37", "quote": "increase their capacity from uh 20 gigawatts to 30 gigawatts", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "The gas turbine market stays a three-player market through 2030: the big three project 23 to 30 GW a year each, while every other maker is at 5 GW a year or less.", "kind": "fact", "speaker": "Tony Brough", "at": "00:06:41", "quote": "Everybody else is five gigawatts or less", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "Supply-demand arithmetic for 2030: three makers at about 25 GW each give about 75 GW a year of global turbine capacity serving grid and behind-the-meter customers worldwide, while Brough tracks 150 to 160 GW of North American data center capacity demand by 2030.", "kind": "mechanism", "speaker": "Tony Brough", "at": "00:07:54", "quote": "will have a capacity demand of about 160, 150 between 150 and 160 gigawatts", "concepts": ["Data Center", "Load Growth", "Behind-the-Meter Gas Generation"], "confidence": "medium"},
+    {"text": "Some data center site plans call for 500 to 800 small reciprocating engines per site, all units under about 3 MW, which Brough calls a logistics nightmare.", "kind": "fact", "speaker": "Tony Brough", "at": "00:10:02", "quote": "sites that have between five and eight hundred small recips per site plan", "concepts": ["Reciprocating Internal Combustion Engine", "Behind-the-Meter Gas Generation"], "confidence": "medium"},
+    {"text": "Brough argues that orders for recips and other sub-3 MW units would be the first to be cancelled or stop if data center demand weakens, since the volumes make sense only under today's shortage.", "kind": "forecast", "speaker": "Tony Brough", "at": "00:11:08", "quote": "those orders are gonna go away quick", "concepts": ["Reciprocating Internal Combustion Engine"], "confidence": "medium"},
+    {"text": "For bridge or off-grid power, many small modular units reach N+1 or N+2 reliability more easily than a few large turbines, which add redundancy in chunks of about 50 MW.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:11:08", "quote": "you can get your N plus one, N plus two reliability more easily that way", "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"], "confidence": "medium"},
+    {"text": "Most gas turbines bought for data centers run from about 7 MW to about 100 MW, with the popular classes at 14 to 17 MW, 25 to 35 MW and now 40 MW and above.", "kind": "fact", "speaker": "Tony Brough", "at": "00:13:14", "quote": "are getting gas turbines that are between between seven megawatts and a hundred megawatts", "concepts": ["Combustion Turbine", "Aeroderivative Gas Turbine"], "confidence": "high"},
+    {"text": "The 25 to 35 MW class bought for data centers is mostly aeroderivative machines such as the LM2500, while the 14 to 17 MW class includes Siemens' SGT-400, Baker Hughes' NovaLT16 and Solar's Titan 130.", "kind": "fact", "speaker": "Tony Brough", "at": "00:14:18", "quote": "the 25 to 35 megawatt range. Those are mostly aero derivatives", "concepts": ["Aeroderivative Gas Turbine"], "confidence": "high"},
+    {"text": "Brough doubts Boom Supersonic and Parallax because designing a gas turbine from the ground up with no prior experience can take 10 to 20 years, and he notes Boom lost its largest order.", "kind": "opinion", "speaker": "Tony Brough", "at": "00:15:24", "quote": "very, very difficult to design a gas turbine from the ground up", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "Brough rates supercritical CO2 as a real alternative because it leans on steam-turbine-like technology and so is a much smaller leap than a new gas turbine, though he expects a small market impact.", "kind": "opinion", "speaker": "Tony Brough", "at": "00:17:43", "quote": "the technology leap for doing that is significantly lower", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "Converting an aircraft engine to stationary power has two main technical tasks: replacing the thrust-producing front fan with a way to deliver rotating torque, and reworking the combustion system to burn gas rather than liquid fuel.", "kind": "mechanism", "speaker": "Tony Brough", "at": "00:19:48", "quote": "eliminating the big fan at the front of the engine", "concepts": ["Aeroderivative Gas Turbine"], "confidence": "high"},
+    {"text": "Brough says tens of thousands of aircraft gas turbines could become available for conversion over the next five to ten years as they leave flying service.", "kind": "forecast", "speaker": "Tony Brough", "at": "00:20:52", "quote": "tens of thousands of potential gas turbines that will become available", "concepts": ["Aeroderivative Gas Turbine"], "confidence": "medium"},
+    {"text": "ProEnergy differs from conversion players such as FTAI: it keeps only an aircraft engine's external casing and manufactures re-engineered internal components itself.", "kind": "mechanism", "speaker": "Tony Brough", "at": "00:20:52", "quote": "only using the external carcass of the gas turbine", "concepts": ["Aeroderivative Gas Turbine"], "confidence": "medium"},
+    {"text": "Mainspring's string of 10 linear generators makes 2.5 MW on about 6,000 square feet, where Brough says 30 to 100 MW of gas turbines would fit, a power density gap of about 12 to 40 times.", "kind": "number", "speaker": "Tony Brough", "at": "00:23:08", "quote": "you could put 30 to 100 megawatts of gas turbines on that same uh footprint", "concepts": ["Behind-the-Meter Gas Generation"], "confidence": "medium"},
+    {"text": "Gas turbines of about 20 to 35 MW sold for $1,900 to $2,500/kW in late 2026, against about $400 to $500/kW not long before.", "kind": "number", "speaker": "Tony Brough", "at": "00:24:09", "quote": "those are going anywhere between 1900 and 2500 per kilowatt", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "Gas turbine OEMs historically struggled to profit on new units and earned most of their money in the aftermarket; the largest now make more profit on new units than on the aftermarket, for the first time in the industry's history.", "kind": "fact", "speaker": "Tony Brough", "at": "00:25:12", "quote": "they're making more profit on new units than they are on the aftermarket", "concepts": ["Long-Term Service Agreement"], "confidence": "medium"},
+    {"text": "Brough expects turbine prices of $1,900 to $2,200/kW to settle at about $800 to $900/kW, roughly double what OEMs expected five years ago, which would make new-unit sales structurally profitable.", "kind": "forecast", "speaker": "Tony Brough", "at": "00:25:12", "quote": "eventually I think those prices are going to settle down around eight or 900 a kilowatt", "concepts": ["Combustion Turbine"], "confidence": "medium"},
+    {"text": "Brough argues solar PV additions run an order of magnitude above annual gas turbine additions and that renewables are the lowest-cost power globally including the US, which will eventually pull gas turbine orders down.", "kind": "opinion", "speaker": "Tony Brough", "at": "00:27:15", "quote": "renewables are still the lowest cost source of electricity globally", "concepts": ["Levelized Cost of Energy"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Earlier Brough forecast of 2026 gas turbine orders", "value": "101", "unit": "GW", "as_of": "2026", "region": "Global", "speaker": "Tony Brough", "at": "00:01:13"},
+    {"metric": "Brough projection of 2026 gas turbine orders", "value": "126-132", "unit": "GW", "as_of": "2026", "region": "Global", "speaker": "Tony Brough", "at": "00:02:24"},
+    {"metric": "GE Vernova firm gas turbine orders", "value": "about 53", "unit": "GW", "as_of": "2026-10", "region": "Global", "speaker": "Tony Brough", "at": "00:02:24"},
+    {"metric": "GE Vernova slot reservations", "value": "about 63", "unit": "GW", "as_of": "2026-10", "region": "Global", "speaker": "Tony Brough", "at": "00:02:24"},
+    {"metric": "Siemens Energy gas turbine backlog", "value": "about 70", "unit": "GW", "as_of": "2026-10", "region": "Global", "speaker": "Tony Brough", "at": "00:03:27"},
+    {"metric": "Mitsubishi gas turbine backlog", "value": "about 35", "unit": "GW", "as_of": "2026-10", "region": "Global", "speaker": "Tony Brough", "at": "00:03:27"},
+    {"metric": "Delivery years for a new big-three slot", "value": "2030-2032", "unit": null, "as_of": "2026-10", "region": "Global", "speaker": "Tony Brough", "at": "00:03:27"},
+    {"metric": "GE Vernova annual gas turbine capacity, now to 2030", "value": "20 to 30", "unit": "GW/year", "as_of": "2030", "region": "Global", "speaker": "Tony Brough", "at": "00:04:37"},
+    {"metric": "Siemens Energy annual gas turbine capacity, now to 2030", "value": "about 16 to 23", "unit": "GW/year", "as_of": "2030", "region": "Global", "speaker": "Tony Brough", "at": "00:05:40"},
+    {"metric": "Big three annual capacity per OEM", "value": "23-30", "unit": "GW/year", "as_of": "2030", "region": "Global", "speaker": "Tony Brough", "at": "00:06:41"},
+    {"metric": "Annual capacity of any maker outside the big three", "value": "5 or less", "unit": "GW/year", "as_of": "2030", "region": "Global", "speaker": "Tony Brough", "at": "00:06:41"},
+    {"metric": "Combined big-three annual capacity", "value": "about 75", "unit": "GW/year", "as_of": "2030", "region": "Global", "speaker": "Shayle Kann", "at": "00:06:41"},
+    {"metric": "Data center capacity demand", "value": "150-160", "unit": "GW", "as_of": "2030", "region": "North America", "speaker": "Tony Brough", "at": "00:07:54"},
+    {"metric": "Small recips planned per data center site", "value": "500-800", "unit": "units per site", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:10:02"},
+    {"metric": "Typical gas turbine size bought for data centers", "value": "7-100", "unit": "MW", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:13:14"},
+    {"metric": "Time to design a new gas turbine from scratch", "value": "10-20", "unit": "years", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:17:43"},
+    {"metric": "Mainspring string output", "value": "2.5", "unit": "MW from 10 linear generators", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:23:08"},
+    {"metric": "Mainspring string footprint", "value": "about 6,000", "unit": "square feet", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:23:08"},
+    {"metric": "Price of 20-35 MW gas turbines", "value": "1,900-2,500", "unit": "$/kW", "as_of": "2026-10", "region": null, "speaker": "Tony Brough", "at": "00:24:09"},
+    {"metric": "Recent past price of the same units", "value": "400-500", "unit": "$/kW", "as_of": null, "region": null, "speaker": "Tony Brough", "at": "00:24:09"},
+    {"metric": "Expected settled gas turbine price", "value": "800-900", "unit": "$/kW", "as_of": null, "region": null, "speaker": "Tony Brough", "at": "00:25:12"}
+  ],
+  "mental_models": [
+    {"name": "Margin moves from aftermarket to new units", "explanation": "Turbine OEMs used to sell new units near cost and earn on service. Scarcity reverses this. Even if prices fall by half or more from the peak, a settled price about twice the old level keeps new units profitable, so the shortage leaves a lasting change in OEM economics.", "speaker": "Tony Brough", "at": "00:25:12"},
+    {"name": "Shortage-only versus durable supply", "explanation": "Sort entrants by whether they still make sense once lead times normalize. Solutions justified only by speed, such as hundreds of small units on one site, go first in a downturn. Those with a real cost or scale logic, such as jet engine conversions, can persist.", "speaker": "Tony Brough", "at": "00:12:14"},
+    {"name": "Technology leap test for new turbine entrants", "explanation": "Judge an entrant by how far it stands from proven hardware. Converting a flown engine leaves two problems, the fan and the combustor. Supercritical CO2 borrows from steam turbines. A clean-sheet gas turbine has to solve everything and can take 10 to 20 years.", "speaker": "Tony Brough", "at": "00:17:43"},
+    {"name": "Four buckets of new gas-to-power supply", "explanation": "Kann's map of the entrants: established small-unit makers such as Cummins and Generac; de novo turbine makers; aircraft engine retrofits; and novel gas-to-power such as linear generators and fuel cells.", "speaker": "Shayle Kann", "at": "00:09:01"}
+  ],
+  "predictions": [
+    {"text": "Global gas turbine orders in 2026 will total 126 to 132 GW.", "speaker": "Tony Brough", "at": "00:02:24", "quote": "somewhere between 126 and 132 gigawatts, I expect will be ordered in 2026", "deadline": "2027-03"},
+    {"text": "The overall gas turbine market will begin to shrink in about 2028 and afterwards.", "speaker": "Tony Brough", "at": "00:26:13", "quote": "Uh probably 2028 uh and after you'll start to see the the overall market to come down", "deadline": "2029-12"},
+    {"text": "Even in Brough's worst case, gas turbine order megawatts ten years from now will exceed the 2023 level.", "speaker": "Tony Brough", "at": "00:27:15", "quote": "the 10 years from now, the megawatt order activity is still more than it was in 2023", "deadline": "2036-12"},
+    {"text": "Gas turbine prices of $1,900 to $2,200/kW will eventually settle around $800 to $900/kW.", "speaker": "Tony Brough", "at": "00:25:12", "quote": "eventually I think those prices are going to settle down around eight or 900 a kilowatt", "deadline": null},
+    {"text": "Jet engine conversion players such as FTAI and Nova Power will succeed in stationary power.", "speaker": "Tony Brough", "at": "00:19:48", "quote": "I think that those players are going to be successful", "deadline": null},
+    {"text": "Supercritical CO2 power will have only a small impact on the gas generation market.", "speaker": "Tony Brough", "at": "00:18:46", "quote": "I think it will have a small impact", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Whether small modular units last beyond the shortage", "position": "Brough accepts the reliability case for today but says the logistics of syncing and maintaining hundreds of units on one site means orders fall away first when the market weakens.", "against": "Kann's counterargument that modular units suit bridge and off-grid power in any market because N+1 and N+2 are easier.", "speaker": "Tony Brough", "at": "00:12:14"},
+    {"topic": "Clean-sheet turbine startups", "position": "Designing a gas turbine from scratch is a 10 to 20 year effort, so Boom and Parallax carry high risk.", "against": "The bet by Boom Supersonic, Parallax and their investors that novel designs can challenge the big three soon.", "speaker": "Tony Brough", "at": "00:15:24"},
+    {"topic": "Linear generators as long-term data center power", "position": "Footprint and unit count make these options a reach, with 2.5 MW on land that could host 30 to 100 MW of turbines.", "against": "Mainspring Energy's and similar vendors' pitch of linear generators for data centers.", "speaker": "Tony Brough", "at": "00:23:08"}
+  ],
+  "concepts": [
+    "Combustion Turbine",
+    "Aeroderivative Gas Turbine",
+    "Slot Reservation Agreement",
+    "Behind-the-Meter Gas Generation",
+    "Reciprocating Internal Combustion Engine",
+    "Speed to Power",
+    "Off-Grid Data Center",
+    "Data Center",
+    "Load Growth",
+    "Long-Term Service Agreement",
+    "Levelized Cost of Energy"
+  ],
+  "new_concepts": [
+    {"name": "Bridge Power", "definition": "Temporary onsite generation that runs a large load until its grid connection arrives.", "aliases": ["bridge generation", "bridging power"]},
+    {"name": "Aircraft Engine Conversion", "definition": "Turning a retired jet engine into a stationary gas generator by removing the fan and reworking the combustion system to burn gas.", "aliases": ["jet engine conversion", "aero-to-industrial conversion", "jet engine retrofit"]},
+    {"name": "Supercritical CO2 Power Cycle", "definition": "A power cycle that uses carbon dioxide above its critical point as the working fluid in place of steam.", "aliases": ["sCO2 cycle", "supercritical CO2"]},
+    {"name": "Linear Generator", "definition": "A gas-fired generator in which a moving part travels in a straight line through a coil to make electricity, with no crankshaft or turbine.", "aliases": ["linear generators"]}
+  ],
+  "entities": [
+    {"name": "GE Vernova", "kind": "company"},
+    {"name": "Siemens Energy", "kind": "company"},
+    {"name": "Mitsubishi Power", "kind": "company"},
+    {"name": "Baker Hughes", "kind": "company"},
+    {"name": "Solar Turbines", "kind": "company"},
+    {"name": "Doosan", "kind": "company"},
+    {"name": "Cummins", "kind": "company"},
+    {"name": "Generac", "kind": "company"},
+    {"name": "Boom Supersonic", "kind": "company"},
+    {"name": "Parallax", "kind": "company"},
+    {"name": "FTAI", "kind": "company"},
+    {"name": "Nova Power", "kind": "company"},
+    {"name": "ProEnergy", "kind": "company"},
+    {"name": "Mainspring Energy", "kind": "company"},
+    {"name": "Bloom Energy", "kind": "company"},
+    {"name": "Dora Partners and Company", "kind": "company"},
+    {"name": "Tony Brough", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "podcast", "title": "Catalyst: The gas turbine crunch", "author": "Shayle Kann", "at": "00:00:02"}
+  ],
+  "open_questions": [
+    "How much of GE Vernova's 63 GW of slot reservations converts to firm orders if data center demand weakens?",
+    "Does a large-scale cancellation of small recip orders happen, or do those sites keep the units as permanent backup or peak supply once the grid connects?",
+    "How is the 150 to 160 GW North American data center demand met with so little turbine supply, and what share falls to non-gas sources?",
+    "Which of the announced jet engine conversions has actually solved the combustor for gas at commercial duty and emissions limits?",
+    "Does the settled $800 to $900/kW price hold if aircraft conversions and new entrants add supply while demand falls after 2028?"
+  ]
+}

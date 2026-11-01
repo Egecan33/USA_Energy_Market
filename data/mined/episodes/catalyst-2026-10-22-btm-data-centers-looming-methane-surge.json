@@ -1,0 +1,438 @@
+{
+  "episode_id": "catalyst-2026-10-22-btm-data-centers-looming-methane-surge",
+  "one_liner": "Upstream leaks and engine slip roughly double the warming of behind-the-meter data center gas, and Olya Irzak argues about half of it can be cut for under 1% of build cost with no delay.",
+  "summary": "Shayle Kann takes as given that behind-the-meter gas for data centers will be built and asks how. Olya Irzak of Frost Methane Labs walks the methane value chain. Upstream wellheads and midstream gathering lines lose about 4% of Permian production, long-distance transmission pipelines leak negligibly, facility leaks are the least measured, and four-stroke lean-burn reciprocating engines slip 3% of their fuel unburned at full load per the EPA average, with measurements up to 12% at partial load. Sprawling sites with 35 engines in place of a few turbines multiply welds and connections. Assuming 50 GW of new capacity and 7.5% of methane reaching the atmosphere, she calculates 380 Mt CO2e over the next 18 months at the 100-year equivalency, 40 to 50% of it methane, so the warming is about double a CO2-only view. At the 20-year equivalency the figure is 724 Mt and methane is the majority. She says 40 to 50% is preventable, equal to 15% of US grid emissions. The levers follow the chain: buy from low-leak basins or certified producers, use data center buying power to shift the industry, run fast leak detection and repair, avoid engines where turbines or fuel cells are available, shut engines off instead of running them at partial load, and add oxidation catalysts or leave the hooks to add them later. She estimates all this adds under 1% to data center cost without slowing time to market. Hyperscaler accounting mostly undercounts because it uses averages that satellites contradict. Kann presses on why anyone gets a pass; Irzak names possible scale limits in certified gas and in catalysts, which are not a solved problem. For the remaining half, carbon capture would take about 15% of the energy, leaving offsets, more renewables, grid use, and designs that allow a second stage later for 50% more energy from the same gas.",
+  "why_it_matters": "Anyone sizing the emissions of off-grid data center gas from stack CO2 alone is missing about half the 100-year warming and most of the 20-year warming. Basin choice, engine versus turbine choice, part-load operation and leak contracts become procurement variables, and they change gas sourcing, Scope 1 and upstream reporting, and the demand for certified low-leak gas. The figures come from a founder who sells the third-party standard, so they are a quantified advocacy case to check, not a neutral inventory.",
+  "signal": 4,
+  "pillars": ["natural-gas", "environmental-markets", "demand-load-growth", "generation"],
+  "guests": [
+    { "name": "Olya Irzak", "role": "Founder and CEO", "org": "Frost Methane Labs" }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Framing: how, not whether",
+      "summary": "Kann treats behind-the-meter gas as a given because queues run for years, then Irzak sets out methane's warming potency, its 30% share of current warming, and its air quality damage."
+    },
+    {
+      "at": "00:02:59",
+      "title": "The methane value chain",
+      "summary": "Four sources matter: wellheads, gathering lines, facility leaks and engine slip. Long-distance transmission is negligible. Leakage varies widely by basin and by operator."
+    },
+    {
+      "at": "00:05:05",
+      "title": "Slip, facility leaks and data quality",
+      "summary": "Engine slip is 3% at full load and up to 12% at partial load. Sprawling multi-engine sites raise leak points. Slip and basin data are good; facility data are weakest. Leak effort tracks gas prices, per an RMI study."
+    },
+    {
+      "at": "00:09:17",
+      "title": "Sizing the emissions",
+      "summary": "50 GW and a 7.5% loss give 380 Mt CO2e over 18 months at 100-year equivalency and 724 Mt at 20-year equivalency. Half is preventable, about 15% of US grid emissions."
+    },
+    {
+      "at": "00:12:22",
+      "title": "Mitigation step by step",
+      "summary": "Buy from cleaner basins or certified producers, coordinate buyers to shift the industry, require fast leak detection and repair, avoid partial load, and oxidize methane in the exhaust."
+    },
+    {
+      "at": "00:18:58",
+      "title": "Cost, speed and hyperscaler accounting",
+      "summary": "Measures add under 1% to cost and no delay, but hooks for later retrofits are ignored in the race. Hyperscaler accounting relies on averages and undercounts. A central standard setter would help because almost nobody down the contractor chain understands slip."
+    },
+    {
+      "at": "00:22:10",
+      "title": "Excuses and limits to scale",
+      "summary": "Kann asks what excuse remains. Irzak cites possible shortages of certified gas and catalysts, and declines to name leaders because of NDAs."
+    },
+    {
+      "at": "00:24:20",
+      "title": "The remaining half and spillovers",
+      "summary": "Carbon capture would take about 15% of energy, so offsets, renewables, grid use and second-stage readiness are the options. Buyers paying for scale could spread leak detection and bolt-on catalysts to other industries."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Methane is 28 times more potent than CO2 over 100 years and 84 times more potent over 20 years, and it accounts for 30% of current warming, according to Olya Irzak.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:01:45",
+      "quote": "it accounts for 30% of the warming that we currently experience",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Wellheads plus gathering lines lose about 4% of production in the Permian Basin, a loss Irzak places in upstream and midstream before gas reaches processing.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:02:59",
+      "quote": "between those two things, 4% of production is lost",
+      "concepts": ["Gathering System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-distance gas transmission pipelines leak negligibly, so the methane problem in a behind-the-meter data center supply chain sits in wellheads, gathering lines, the facility and engine slip.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:04:03",
+      "quote": "The long distance transmission pipelines are mostly fine",
+      "concepts": ["Behind-the-Meter Gas Generation", "Interstate Natural Gas Pipeline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Upstream leakage varies widely within a basin: the best operators leak about 0.2% of production while the worst leak at least double the basin average.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:04:03",
+      "quote": "the best players are probably leaking like 0.2% of their production",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Basin choice changes leakage sharply: Irzak names the Permian and Uinta as particularly high leakage and says the Marcellus in Pennsylvania has a much lower rate at both wellheads and gathering lines.",
+      "kind": "fact",
+      "speaker": "Olya Irzak",
+      "at": "00:05:05",
+      "quote": "that's um a much, much lower leakage rate for both the well heads and the gathering pipes",
+      "concepts": ["Gathering System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "For four-stroke lean-burn reciprocating engines, the EPA average methane slip is 3% of incoming methane at full load, and Irzak has seen measurements up to 12% at partial load.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:05:05",
+      "quote": "the EPA average when it's running at full capacity is three percent of the methane coming in",
+      "concepts": ["Reciprocating Internal Combustion Engine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Facility leaks at gas-powered data centers cannot be assumed equal to utility plants, because a campus may use 35 reciprocating engines sprawled over a large area where a utility would use two turbines and a second stage, which multiplies piping, welds and connections.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:06:09",
+      "quote": "the amount of piping and welds and uh connections that you have goes up quite a bit",
+      "concepts": ["Reciprocating Internal Combustion Engine", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Manufacturers typically publish methane slip at full load but not at partial load, which is where slip rises and efficiency falls.",
+      "kind": "fact",
+      "speaker": "Olya Irzak",
+      "at": "00:07:13",
+      "quote": "that's where you typically don't get a characterization from the manufacturer",
+      "concepts": ["Reciprocating Internal Combustion Engine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An RMI study found upstream leakage moves with gas prices: higher prices justify more frequent inspections, and lower prices make an inspector cost more than the gas saved.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:08:14",
+      "quote": "the extractors are willing to spend more money to have people doing more frequent inspections",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Irzak's calculation: 50 GW of new behind-the-meter gas with 7.5% of methane reaching the atmosphere, using optimistic facility assumptions, adds about 380 Mt CO2e to US emissions in the next 18 months, combustion CO2 included.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:10:18",
+      "quote": "we would add basically 380 megatons of CO2E to US emissions in the next 18 months",
+      "concepts": ["Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of the 380 Mt CO2e, 50 to 60% is combustion CO2 and 40 to 50% is methane at 100-year equivalency, so a CO2-only view misses about half the warming.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:11:20",
+      "quote": "between 50 and 60% is CO2 and between 40 and 50% is methane",
+      "concepts": ["Lifecycle Emissions Rate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "At 20-year equivalency the same 50 GW build gives about 724 Mt CO2e, with methane the majority of the total.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:11:20",
+      "quote": "It ends up being like 724 megatons of CO2E",
+      "concepts": ["Lifecycle Emissions Rate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The preventable share of the emissions, about 50% of 380 Mt, equals 15% of US grid emissions by Irzak's comparison.",
+      "kind": "number",
+      "speaker": "Olya Irzak",
+      "at": "00:12:22",
+      "quote": "That's 15% of US grid emissions",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Certified low-leak gas carries a small premium, and because profitable producers exist on both sides of the leak line, inspection costs roughly match the recovered gas revenue, so data center buyers could tip producers into the low-leak regime cheaply.",
+      "kind": "opinion",
+      "speaker": "Olya Irzak",
+      "at": "00:13:26",
+      "quote": "it's very easy for the data center companies to tip everybody into the low leak regime",
+      "concepts": ["Supplier Certification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center gas demand is large enough that a buyer coalition for responsible gas could shift the whole industry, not just direct suppliers.",
+      "kind": "opinion",
+      "speaker": "Olya Irzak",
+      "at": "00:14:45",
+      "quote": "if they got together and did a coalition for responsible gas buying",
+      "concepts": ["Hyperscale Data Center", "Supplier Certification"],
+      "confidence": "low"
+    },
+    {
+      "text": "On-site leaks are a cost to the data center as well as a climate and safety problem, because the owner has already paid for that gas, unlike gas leaked at the wellhead.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:16:52",
+      "quote": "At that point, you've already paid for the methane",
+      "concepts": ["Behind-the-Meter Gas Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Methane slip is not an issue for fuel cells, turbines or combined cycles, though Irzak said she would need to double check aeroderivative turbines and believes they also combust more completely.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:16:52",
+      "quote": "I don't think any turbines have this issue",
+      "concepts": ["Aeroderivative Gas Turbine", "Combined-Cycle Gas Turbine", "Reciprocating Internal Combustion Engine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "To follow solar output with reciprocating engines, operators should shut off half the engines instead of running all of them at partial load, because partial load is surprisingly bad for methane slip.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:17:55",
+      "quote": "shut off half of your reciprocating engines instead of running all of them at partial load",
+      "concepts": ["Reciprocating Internal Combustion Engine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Exhaust methane can be oxidized by catalysts or by regenerative thermal oxidizers, though oxidizers need added energy at the low methane concentrations found in engine exhaust.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:17:55",
+      "quote": "there's regenerative thermal oxidizers, although those would need additional energy input",
+      "concepts": ["Reciprocating Internal Combustion Engine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Irzak estimates low-leak procurement, leak repair and slip controls add no more than 1% to data center cost and do not lengthen time to market; she runs a third-party standard business, so this is an interested estimate.",
+      "kind": "opinion",
+      "speaker": "Olya Irzak",
+      "at": "00:18:58",
+      "quote": "I don't think it would add more than a percent to the cost of the data center",
+      "concepts": ["Speed to Power"],
+      "confidence": "low"
+    },
+    {
+      "text": "Hyperscaler emissions accounting mostly miscounts methane by relying on country-level or other averages, and Irzak says satellite observations do not match the reported numbers.",
+      "kind": "opinion",
+      "speaker": "Olya Irzak",
+      "at": "00:20:02",
+      "quote": "what we're seeing from satellite just does not match",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Catalysts for methane slip are not a solved problem, and at larger scale both catalysts and certified low-leak gas could run into shortages.",
+      "kind": "fact",
+      "speaker": "Olya Irzak",
+      "at": "00:22:10",
+      "quote": "the catalysts for the methane slip, like that's not a solved problem",
+      "concepts": ["Supplier Certification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capturing CO2 on site at behind-the-meter data centers would take about 15% of their energy by Irzak's math, which she thinks buyers will refuse because energy diverted from compute is what they will not give up.",
+      "kind": "mechanism",
+      "speaker": "Olya Irzak",
+      "at": "00:24:20",
+      "quote": "That would take about 15% of their energy",
+      "concepts": ["Carbon Capture and Storage", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers are building structures that cannot accept a later second stage, which Irzak calls one of the biggest mistakes because a second stage would yield 50% more energy from the same gas.",
+      "kind": "opinion",
+      "speaker": "Olya Irzak",
+      "at": "00:25:23",
+      "quote": "getting 50% more energy from exactly the same amount of gas",
+      "concepts": ["Combined-Cycle Gas Turbine", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Methane warming potency relative to CO2, 100-year", "value": "28", "unit": "times CO2", "as_of": "2026-10", "region": "Global", "speaker": "Olya Irzak", "at": "00:01:45" },
+    { "metric": "Methane warming potency relative to CO2, 20-year", "value": "84", "unit": "times CO2", "as_of": "2026-10", "region": "Global", "speaker": "Olya Irzak", "at": "00:01:45" },
+    { "metric": "Methane share of current warming", "value": "30", "unit": "%", "as_of": "2026-10", "region": "Global", "speaker": "Olya Irzak", "at": "00:01:45" },
+    { "metric": "Premature deaths linked to methane as a smog precursor", "value": "850,000", "unit": "deaths per year", "as_of": "2026-10", "region": "Global", "speaker": "Olya Irzak", "at": "00:01:45" },
+    { "metric": "Crop loss linked to methane, unit unclear in transcript", "value": "860 million", "unit": null, "as_of": "2026-10", "region": "Global", "speaker": "Olya Irzak", "at": "00:01:45" },
+    { "metric": "Upstream plus gathering methane loss, average", "value": "4", "unit": "% of production", "as_of": "2026-10", "region": "Permian Basin", "speaker": "Olya Irzak", "at": "00:02:59" },
+    { "metric": "Upstream leak rate, best operators and MiQ-certified producers", "value": "0.2", "unit": "% of production", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:04:03" },
+    { "metric": "Methane slip, four-stroke lean-burn engine at full load, EPA average", "value": "3", "unit": "% of incoming methane", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:05:05" },
+    { "metric": "Methane slip at partial load, highest measurement seen", "value": "12", "unit": "% of incoming methane", "as_of": "2026-10", "region": null, "speaker": "Olya Irzak", "at": "00:06:09" },
+    { "metric": "Reciprocating engines used for about 1 GW at some data centers", "value": "35", "unit": "engines", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:06:09" },
+    { "metric": "New behind-the-meter gas capacity assumed in the calculation", "value": "50", "unit": "GW", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:09:17" },
+    { "metric": "New behind-the-meter gas capacity in latest reports", "value": "75", "unit": "GW", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:09:17" },
+    { "metric": "Installed natural gas generation capacity", "value": "40", "unit": "GW", "as_of": "2026-10", "region": "California", "speaker": "Olya Irzak", "at": "00:09:17" },
+    { "metric": "Total methane reaching the atmosphere, assumed with optimistic inputs", "value": "7.5", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:10:18" },
+    { "metric": "Emissions from 50 GW over 18 months, 100-year equivalency, combustion CO2 included", "value": "380", "unit": "Mt CO2e", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:10:18" },
+    { "metric": "Emissions from 50 GW, 20-year equivalency", "value": "724", "unit": "Mt CO2e", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:11:20" },
+    { "metric": "Combustion CO2 share of the 380 Mt", "value": "50 to 60", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:11:20" },
+    { "metric": "Methane share of the 380 Mt", "value": "40 to 50", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:11:20" },
+    { "metric": "Preventable share of the 380 Mt", "value": "40 to 50", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:10:18" },
+    { "metric": "Preventable emissions as a share of US grid emissions", "value": "15", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:12:22" },
+    { "metric": "Added cost of methane measures, upper estimate", "value": "1", "unit": "% of data center cost", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:18:58" },
+    { "metric": "Energy taken by on-site carbon capture", "value": "15", "unit": "% of energy", "as_of": "2026-10", "region": "US", "speaker": "Olya Irzak", "at": "00:24:20" },
+    { "metric": "Remaining emissions after methane measures", "value": "190", "unit": "Mt CO2e", "as_of": "2026-10", "region": "US", "speaker": "Shayle Kann", "at": "00:24:20" },
+    { "metric": "Added energy from a second stage on the same gas", "value": "50", "unit": "%", "as_of": "2026-10", "region": null, "speaker": "Olya Irzak", "at": "00:25:23" }
+  ],
+  "mental_models": [
+    {
+      "name": "Four-stage methane loss stack",
+      "explanation": "Add losses along the path as a share of methane: upstream wellhead plus midstream gathering (about 4% in the Permian), long-distance transmission (negligible), facility leaks (least measured), and engine slip (3% at full load for a four-stroke lean-burn engine, up to 12% at partial load). Irzak's total is 7.5%, described as using optimistic inputs. That total implies roughly 0.5% for facility leaks, which is my arithmetic and not stated in the episode. Each stage has its own lever, so the stack also serves as the mitigation checklist.",
+      "speaker": "Olya Irzak",
+      "at": "00:10:18"
+    },
+    {
+      "name": "CO2e totals scale with the time horizon",
+      "explanation": "Total CO2e = combustion CO2 + methane mass x GWP, in Mt CO2e, with GWP of 28 at 100 years and 84 at 20 years. Irzak gives 380 Mt at 100 years and 724 Mt at 20 years. Because 84 is three times 28, those two totals imply about 208 Mt CO2 and 172 Mt CO2e of methane at 100 years (45%), and 516 Mt CO2e of methane at 20 years: 208 + 3 x 172 = 724. This decomposition is my arithmetic; it agrees with her stated 40 to 50% methane share.",
+      "speaker": "Olya Irzak",
+      "at": "00:11:20"
+    },
+    {
+      "name": "Inspection economics at the wellhead",
+      "explanation": "A producer inspects as long as the labor costs less than the gas it recovers, so leak rates follow gas prices. Certified producers show that low leakage can be profitable, and a small buyer premium can tip the marginal producer. Gas leaked on site differs because the buyer has already paid for it.",
+      "speaker": "Olya Irzak",
+      "at": "00:08:14"
+    },
+    {
+      "name": "Leave the hooks in",
+      "explanation": "When a mitigation cannot be installed during a speed-to-power build, design in the attachment for it, such as exhaust access for a later catalyst or room for a second stage. The option costs little at construction and is expensive or impossible to retrofit.",
+      "speaker": "Olya Irzak",
+      "at": "00:18:58"
+    },
+    {
+      "name": "Engines off, not engines down",
+      "explanation": "With a fleet of reciprocating engines, follow load by turning units off and keeping the rest at full output. Slip and efficiency both worsen at partial load, so fleet-level part-load operation is the worst way to follow solar.",
+      "speaker": "Olya Irzak",
+      "at": "00:17:55"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Tens of gigawatts of behind-the-meter gas for data centers will arrive in the next couple of years.",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02",
+      "quote": "tens of gigawatts are coming in the next couple of years alone",
+      "deadline": "2028-10"
+    },
+    {
+      "text": "If 50 GW comes online as assumed, US emissions rise by about 380 Mt CO2e within 18 months.",
+      "speaker": "Olya Irzak",
+      "at": "00:10:18",
+      "quote": "add basically 380 megatons of CO2E to US emissions in the next 18 months",
+      "deadline": "2028-04"
+    },
+    {
+      "text": "Hyperscaler emissions accounting will need adjusting as more behind-the-meter gas comes online.",
+      "speaker": "Olya Irzak",
+      "at": "00:21:02",
+      "quote": "there will be a lot of accounting that would need to get adjusted",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Giving builders a pass during the race for power",
+      "position": "If the measures add a fraction of a percent to cost and do not slow projects, the speed-to-power race is no excuse for skipping them.",
+      "against": "Irzak's allowance that suppliers may not be able to act immediately because of the race.",
+      "speaker": "Shayle Kann",
+      "at": "00:22:10"
+    },
+    {
+      "topic": "Hyperscaler methane accounting",
+      "position": "Average-based accounting undercounts methane, and satellite observations do not match it.",
+      "against": "The averages used in hyperscalers' public emissions accounting.",
+      "speaker": "Olya Irzak",
+      "at": "00:20:02"
+    },
+    {
+      "topic": "CO2-only estimates of data center gas",
+      "position": "Warming is about double at 100-year equivalency and much worse at 20-year equivalency once methane is included.",
+      "against": "People who size the impact of new gas capacity from combustion CO2 alone.",
+      "speaker": "Olya Irzak",
+      "at": "00:11:20"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Hyperscale Data Center",
+    "Reciprocating Internal Combustion Engine",
+    "Aeroderivative Gas Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Gathering System",
+    "Interstate Natural Gas Pipeline",
+    "Lifecycle Emissions Rate",
+    "Speed to Power",
+    "Supplier Certification",
+    "Carbon Capture and Storage",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [
+    {
+      "name": "Methane Slip",
+      "definition": "Unburned methane that passes through a gas engine and leaves in the exhaust, expressed as a share of incoming methane and worst in reciprocating engines at partial load.",
+      "aliases": ["methane slippage", "engine slip"]
+    },
+    {
+      "name": "Leak Detection and Repair",
+      "definition": "A program of inspecting gas equipment for methane leaks and fixing them within a required response time.",
+      "aliases": ["LDAR"]
+    },
+    {
+      "name": "Certified Low-Leak Natural Gas",
+      "definition": "Gas sold under a third-party methane intensity certification, such as MiQ, usually at a small premium to uncertified gas.",
+      "aliases": ["certified gas", "low-leak gas", "differentiated gas", "responsibly sourced gas"]
+    },
+    {
+      "name": "Global Warming Potential",
+      "definition": "The warming of a gas relative to CO2 over a set horizon, used to convert methane to CO2e, about 28 at 100 years and 84 at 20 years as cited here.",
+      "aliases": ["GWP", "GWP100", "GWP20"]
+    }
+  ],
+  "entities": [
+    { "name": "Olya Irzak", "kind": "person" },
+    { "name": "Shayle Kann", "kind": "person" },
+    { "name": "Frost Methane Labs", "kind": "company" },
+    { "name": "RMI", "kind": "organization" },
+    { "name": "MiQ", "kind": "organization" },
+    { "name": "BP", "kind": "company" },
+    { "name": "Environmental Protection Agency", "kind": "agency" },
+    { "name": "Permian Basin", "kind": "market" },
+    { "name": "Marcellus Shale", "kind": "market" },
+    { "name": "Uinta Basin", "kind": "market" }
+  ],
+  "references": [
+    { "kind": "report", "title": "RMI study on upstream methane leakage and gas prices", "author": "RMI", "at": "00:08:14" },
+    { "kind": "dataset", "title": "EPA average methane slip for four-stroke lean-burn engines", "author": "Environmental Protection Agency", "at": "00:05:05" },
+    { "kind": "other", "title": "MiQ methane certification", "author": "RMI", "at": "00:13:26" }
+  ],
+  "open_questions": [
+    "How large are facility leaks at sprawling multi-engine data center sites, given that this is the weakest data set in the chain?",
+    "What does the 18-month window in the 380 Mt figure cover: emissions while 50 GW comes online, or a period of full operation?",
+    "What does certified low-leak gas actually supply at volume, and when would data center demand exhaust it?",
+    "How quickly can methane oxidation catalysts for lean-burn exhaust reach commercial scale, and at what cost?",
+    "Do aeroderivative turbines have any material methane slip? Irzak said she would double check.",
+    "Will hyperscalers restate reported emissions once satellite data and project-level measurements replace averages?",
+    "Should reporting use the 100-year or 20-year equivalency when the two change the answer by nearly a factor of two?"
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "episode_id": "energy-capital-2026-10-28-data-centers-have-to-earn-rural",
+  "one_liner": "Texas House energy chair Drew Darby says data centers lost their social license, so the state will set terms, but Batch Zero must proceed and landowners need more time.",
+  "summary": "Joshua Rhodes asks Rep. Drew Darby why Texas moved in 18 months from urging large loads online to an ERCOT audit, a TCEQ permit halt and moratorium talk. Darby's answer is politics: urban and rural voters have jointly rejected unconditioned development, and when social license goes the state must take a strong hand. He would rework, not repeal, the data center equipment tax exemption, which he says grew from about $14 million to perhaps $3.5 billion, and would make projects pay for roads, water, schools and healthcare as well as energy. He frames rural Texas as the supplier of food, fibre and electrons to cities, with only 17 members representing the land west of I-35. HB 3970 was the carrot to SB 6's stick and will return in the next session, but he says discarding Batch Zero would be the worst outcome, because it sorts real projects from paper ones: one hyperscaler shopping five towns turns 1 GW into 5 GW. Beacon's Dove Creek proposal is his example of a developer that failed to answer on water, power, noise and emissions, while Panhandle projects funding water treatment show what the extra mile looks like. On 765-kV lines he contrasts CREZ, with few owners and a 180-day review, with today's route multiplication, where nine route options stir up landowners, 87 percent of whom end up unaffected, and 1,400 were added late with no added time. He wants at least three more months and a pause-and-resume mechanism. He backs grid-enhancing technologies and blames weak utility support for the Senate's inaction. Finally, he argues water must be priced as a resource and produced water, which costs three times injection to treat, could supply data centers directly or through offset credits. Whatever the election brings, he asks members to govern on infrastructure.",
+  "why_it_matters": "This is the chair of the Texas House energy committee previewing the 2027 session: a returning HB 3970-style fast path, tax exemption reform, community support as a de facto siting test, a longer CCN clock for 765-kV lines, and produced water as data center supply. It tells developers and ERCOT watchers which terms are likely to be written into law, while coming from a legislator with Permian and rural constituents to protect.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Drew Darby",
+      "role": "Texas State Representative, District 72; Chairman, House Committee on Energy Resources",
+      "org": "Texas House of Representatives"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0009",
+      "title": "Why data centers lost public support",
+      "summary": "Darby says politics changed, not the engineering: urban and rural Texans now both reject data centers without new rules, and the state steps in when social license disappears."
+    },
+    {
+      "at": "p0014",
+      "title": "Making data centers pay their way",
+      "summary": "Tax exemption reform and a wider definition of fair share, covering roads, schools, healthcare and water as well as power."
+    },
+    {
+      "at": "p0018",
+      "title": "What cities miss about rural Texas",
+      "summary": "Rural Texas supplies food, fibre and electrons to cities, needs schools, water, healthcare and jobs, and has only 17 members for the land west of I-35."
+    },
+    {
+      "at": "p0027",
+      "title": "Keeping data center hookups moving",
+      "summary": "HB 3970 as the carrot to SB 6's stick, its planned return next session, and Darby's objection to delaying Batch Zero."
+    },
+    {
+      "at": "p0032",
+      "title": "Dove Creek and projects on paper",
+      "summary": "Darby's complaint against Beacon's community engagement, the five-town multiplication of speculative load, and Batch Zero's tests of tenant and money."
+    },
+    {
+      "at": "p0036",
+      "title": "What data centers owe host towns",
+      "summary": "Community support going beyond legal minimums becomes the test, with Panhandle projects funding water upgrades as the positive example."
+    },
+    {
+      "at": "p0037",
+      "title": "More time for landowners on power lines",
+      "summary": "CREZ versus the 765-kV build-out, the arithmetic of a 180-day CCN clock, route multiplication, late-added landowners and a pause-and-resume proposal."
+    },
+    {
+      "at": "p0047",
+      "title": "Getting more from existing power lines",
+      "summary": "HB 5200 and Darby's transmission bill stalled in the Senate; he blames thin utility support and argues GETs offset new lines, alongside demand response."
+    },
+    {
+      "at": "p0049",
+      "title": "Oilfield wastewater as new water",
+      "summary": "Valuing water as a resource, the economics of injection versus treatment, seismicity, offset credits, liability for recyclers, and pending TCEQ permits."
+    },
+    {
+      "at": "p0056",
+      "title": "The election and working across the aisle",
+      "summary": "Darby declines to predict November, cites the 76-74 House of 2009, and asks winners to focus on infrastructure over divisive bills."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Drew Darby attributes the shift in Texas from courting large loads to auditing them mainly to election-year politics and to urban and rural Texans jointly rejecting data center development without new regulation.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0010",
+      "quote": "the politics have changed, plain and simple",
+      "concepts": ["Data Center", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby argues that when data centers lose public acceptance, which he calls a social license, the Texas state government has to step in with a strong regulatory hand.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0012",
+      "quote": "the state has to step in when this public support, when this, what I would call a social license, goes away",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes reports that as of October 2026 ERCOT's Batch Zero is paused for an audit, the governor has halted data center permitting at TCEQ, and the lieutenant governor is advocating a moratorium.",
+      "kind": "fact",
+      "speaker": "Joshua Rhodes",
+      "at": "p0009",
+      "quote": "the lieutenant governor is a— you know, advocating for a moratorium",
+      "concepts": ["Batch Zero", "ERCOT Data Center Audit", "Data Center Moratorium"],
+      "confidence": "high"
+    },
+    {
+      "text": "Darby says the Texas data center equipment tax exemption, sold on the House floor as a small cost, went from perhaps $14 million to an estimated $3.5 billion, and he would make it more effective rather than eliminate it. He calls it a franchise tax exemption; the episode notes describe a sales tax exemption pegged at $14.6 million for 2014-2015 and projected at $3.3 billion for 2028-2029.",
+      "kind": "number",
+      "speaker": "Drew Darby",
+      "at": "p0014",
+      "quote": "that small, perhaps $14 million at the time, has now become, estimated, perhaps $3.5 billion",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby's definition of a data center paying its fair share extends past energy and water to the roads used during construction, schools for employees, and local healthcare.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0014",
+      "quote": "there’s a lot of other infrastructure that is necessary for that data center to exist",
+      "concepts": ["Data Center", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Darby's count, 17 Texas legislators represent the two-thirds of the state's land west of Interstate 35, while 25 represent Harris County alone. The 17 is his own tally and may be House members only.",
+      "kind": "number",
+      "speaker": "Drew Darby",
+      "at": "p0020",
+      "quote": "There are 25 that represent Harris County alone",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby says HB 3970 was written to work with SB 6, not replace it: SB 6 was the stick and HB 3970 the carrot, a fast pass for large loads that bring generation or backup power to the grid.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0028",
+      "quote": "SB 6 was a stick and House Bill 3970 was a carrot",
+      "concepts": ["Texas Senate Bill 6", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "The chair of the Texas House Energy Resources Committee faults the delay to Batch Zero and says discarding it would be the worst outcome, because the need behind the Permian Basin Reliability Plan and the wait for connection remain.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0028",
+      "quote": "the worst thing we could do is throw Batch Zero out",
+      "concepts": ["Batch Zero", "Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "Darby's account of phantom load: a hyperscaler pitches a 1 GW data center to five Texas communities, local officials each report it, and forecasts show 5 GW when only one 1 GW facility will be built, overstating demand fivefold.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0034",
+      "quote": "there was only gonna be one, but now we think there’s 5 GW of power needed",
+      "concepts": ["Speculative Load", "Duplicate Load Request"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby describes Batch Zero's function as a screen that moves projects with a tenant and money to the front of the interconnection line.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0034",
+      "quote": "Do you have a tenant? Do you have your money?",
+      "concepts": ["Batch Zero", "Speculative Load", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes puts the ERCOT large-load queue at about 400 GW against a peak demand of about 91.5 GW, roughly 4.4 times the peak, with many projects filed in several places.",
+      "kind": "number",
+      "speaker": "Joshua Rhodes",
+      "at": "p0035",
+      "quote": "ERCOT’s, you know, peak demand’s 91.5 GW or so, and there’s 400 GW of, you know, projects",
+      "concepts": ["Load Interconnection Queue", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby accuses Beacon of not engaging the Dove Creek community timely or truthfully, saying nearly two months passed after his letter on water, power, noise, lights and traffic without real answers. He adds that he is not calling them bad actors; his account is that of an opposing legislator.",
+      "kind": "fact",
+      "speaker": "Drew Darby",
+      "at": "p0033",
+      "quote": "Almost two months passed, and there was no real answers given",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby signals that community support going beyond legal minimums will be his test for data centers, citing Panhandle projects spending millions on water treatment that also serves the community.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0036",
+      "quote": "It’s not what we require you to do. It’s what have you done that go well beyond what we require",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby's CREZ recollection: Texas built about $7 billion of transmission into areas with no generation yet at the end of the lines, dealing with relatively few owners of large ranches through eight developers, on a 180-day review.",
+      "kind": "fact",
+      "speaker": "Drew Darby",
+      "at": "p0038",
+      "quote": "about $7 billion worth of transmission",
+      "concepts": ["Certificate of Public Convenience and Necessity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby's arithmetic on the CCN clock for 765-kV lines: of the 180-day review, 60 days are reserved for the SOAH process, leaving about 120 days, so he wants at least a three-month extension, to about 270 days.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0039",
+      "quote": "180 days, when you have 60 days reserved for the SOAH process",
+      "concepts": ["Certificate of Public Convenience and Necessity", "765-Kilovolt Transmission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Darby explains how route options multiply: a TDU files three routes from point A to point B, each with three sub-routes, creating nine groups of alarmed landowners, and he says 87 percent of them end up unaffected. One of nine routes being built implies about 89 percent unaffected, consistent with his figure.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0039",
+      "quote": "87 percent of the affected landowners are not gonna be affected by the transmission line",
+      "concepts": ["Certificate of Public Convenience and Necessity", "Transmission and Distribution Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby says more than 1,400 landowners were added to one 765-kV CCN case after the original application with no time extension, and he proposes pausing the clock when landowners are added and then resuming it.",
+      "kind": "fact",
+      "speaker": "Drew Darby",
+      "at": "p0039",
+      "quote": "there’s over 1,400 landowners that weren’t a part of the original application",
+      "concepts": ["Certificate of Public Convenience and Necessity", "765-Kilovolt Transmission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby says the Texas Legislature never voted for 765 kV; it left the hardware choice to the TDUs, the PUC and ERCOT, who selected 765 kV as the state's electric spine.",
+      "kind": "fact",
+      "speaker": "Drew Darby",
+      "at": "p0040",
+      "quote": "We never voted on 765",
+      "concepts": ["765-Kilovolt Transmission", "Transmission and Distribution Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Darby believes HB 5200 on grid-enhancing technologies and his own transmission bill died in the Senate because utilities did not support them enough, and he says such technologies offset the need for new lines without replacing transmission. He offers this as a guess, with no evidence on air.",
+      "kind": "opinion",
+      "speaker": "Drew Darby",
+      "at": "p0048",
+      "quote": "They don’t replace transmission. They simply offset the need for new transmission",
+      "concepts": ["Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby's produced water economics: at about 6 million barrels of oil a day, Texas brings up four to five barrels of water per barrel of oil, implying 24 to 30 million barrels of water a day. Injection costs 50 to 75 cents a barrel and treatment for reuse about three times that, implying about $1.50 to $2.25 a barrel.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0051",
+      "quote": "it takes 50 to 75 cents a barrel to inject it, but it takes three times that to treat it",
+      "concepts": ["Permian Basin"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby says Texas is running out of produced water disposal space, so some areas now need high-pressure injection, which costs more and causes seismicity in fault-prone areas.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0051",
+      "quote": "we’re simply running out of places to put produced water",
+      "concepts": ["Permian Basin"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Darby proposes that data centers could use treated produced water directly, draw downstream water after it is released into a stream bed, or, in East Texas, buy credits for treatment in West Texas as an offset. This is an idea, not a program in operation.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0052",
+      "quote": "give credits, if you will, to treating produced water in West Texas",
+      "concepts": ["Data Center", "Data Center Coalition"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the legislation Darby describes, once oil and gas waste goes off the lease to a recycler, the water becomes the recycler's property and any value from treatment goes to the recycler, unless a lease or surface use agreement says otherwise.",
+      "kind": "mechanism",
+      "speaker": "Drew Darby",
+      "at": "p0053",
+      "quote": "that water becomes the property of the recycler",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Darby claims Texas produced water could replace all of Lake Travis once a month. This looks overstated: his own 24 to 30 million barrels a day is about 100,000 acre-feet a month, against a Lake Travis capacity of about 1.1 million acre-feet, a capacity not stated in the episode.",
+      "kind": "number",
+      "speaker": "Drew Darby",
+      "at": "p0055",
+      "quote": "replace all the water in Lake Travis once a month",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Darby says about three permits are pending to discharge treated produced water into the Pecos River basin, and that an actual TCEQ permit remains elusive with billions of dollars at risk.",
+      "kind": "fact",
+      "speaker": "Drew Darby",
+      "at": "p0055",
+      "quote": "three permits pending to reintroduce that back into the Pecos River basin",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Data center equipment tax exemption, original cost as Darby recalls", "value": "14", "unit": "$ million", "as_of": "2013", "region": "Texas", "speaker": "Drew Darby", "at": "p0014" },
+    { "metric": "Data center equipment tax exemption, current estimate as Darby recalls", "value": "3.5", "unit": "$ billion", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0014" },
+    { "metric": "Rural legislators west of I-35", "value": "17", "unit": "members", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0020" },
+    { "metric": "Legislators representing Harris County", "value": "25", "unit": "members", "as_of": "2026", "region": "Harris County, Texas", "speaker": "Drew Darby", "at": "p0020" },
+    { "metric": "Share of Texas land west of I-35", "value": "two-thirds", "unit": "share of land mass", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0020" },
+    { "metric": "Hypothetical hyperscaler project pitched to five communities", "value": "1", "unit": "GW", "as_of": "2025", "region": "Texas", "speaker": "Drew Darby", "at": "p0034" },
+    { "metric": "Apparent demand after five-town shopping", "value": "5", "unit": "GW", "as_of": "2025", "region": "Texas", "speaker": "Drew Darby", "at": "p0034" },
+    { "metric": "ERCOT peak demand", "value": "91.5", "unit": "GW", "as_of": "2026", "region": "ERCOT", "speaker": "Joshua Rhodes", "at": "p0035" },
+    { "metric": "ERCOT large-load projects in the queue", "value": "400", "unit": "GW", "as_of": "2026", "region": "ERCOT", "speaker": "Joshua Rhodes", "at": "p0035" },
+    { "metric": "CREZ transmission investment", "value": "about 7", "unit": "$ billion", "as_of": "2005", "region": "Texas", "speaker": "Drew Darby", "at": "p0038" },
+    { "metric": "CREZ transmission developers", "value": "8", "unit": "developers", "as_of": "2005", "region": "Texas", "speaker": "Drew Darby", "at": "p0038" },
+    { "metric": "Texas population at CREZ approval", "value": "22", "unit": "million people", "as_of": "2005", "region": "Texas", "speaker": "Drew Darby", "at": "p0038" },
+    { "metric": "Texas population today", "value": "31 to 32", "unit": "million people", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0038" },
+    { "metric": "CCN review period", "value": "180", "unit": "days", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0039" },
+    { "metric": "Part of the CCN review reserved for SOAH", "value": "60", "unit": "days", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0039" },
+    { "metric": "Proposed minimum CCN extension", "value": "3", "unit": "months", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0038" },
+    { "metric": "Route options in a typical 3 by 3 filing", "value": "9", "unit": "route groups", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0039" },
+    { "metric": "Noticed landowners who end up unaffected by the line", "value": "87", "unit": "percent", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0039" },
+    { "metric": "Landowners added late to one 765-kV case", "value": "over 1,400", "unit": "landowners", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0039" },
+    { "metric": "Participants in a 765-kV docket Rhodes joined", "value": "about 5,000", "unit": "people", "as_of": "2026", "region": "Texas", "speaker": "Joshua Rhodes", "at": "p0041" },
+    { "metric": "Texas oil production", "value": "6", "unit": "million barrels per day", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0051" },
+    { "metric": "Produced water per barrel of oil", "value": "4 to 5", "unit": "barrels of water per barrel of oil", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0051" },
+    { "metric": "Produced water injection cost", "value": "0.50 to 0.75", "unit": "$/barrel", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0051" },
+    { "metric": "Treatment cost relative to injection", "value": "3", "unit": "multiple of injection cost", "as_of": "2026", "region": "Texas", "speaker": "Drew Darby", "at": "p0051" },
+    { "metric": "Permits pending for Pecos River basin discharge", "value": "3", "unit": "permits", "as_of": "2026", "region": "Pecos River basin", "speaker": "Drew Darby", "at": "p0055" },
+    { "metric": "Texas population projection", "value": "50", "unit": "million people", "as_of": "2046", "region": "Texas", "speaker": "Drew Darby", "at": "p0055" },
+    { "metric": "Texas House split in 2009", "value": "76-74", "unit": "seats", "as_of": "2009", "region": "Texas", "speaker": "Drew Darby", "at": "p0057" }
+  ],
+  "mental_models": [
+    {
+      "name": "Stick and carrot for large loads",
+      "explanation": "Pair a mandatory regime that imposes duties and discipline on large loads (SB 6) with a voluntary fast lane for those that bring generation or backup power (HB 3970). The two are complements, so reading one as a replacement for the other misreads the design.",
+      "speaker": "Drew Darby",
+      "at": "p0028"
+    },
+    {
+      "name": "Phantom multiplication of load",
+      "explanation": "Apparent demand equals project size times the number of sites being shopped: 1 GW pitched to 5 towns reads as 5 GW. Local officials each report a real-sounding prospect, so the forecast counts one project several times until a screen on tenant and financing removes the duplicates.",
+      "speaker": "Drew Darby",
+      "at": "p0034"
+    },
+    {
+      "name": "Social license as a policy trigger",
+      "explanation": "Legal permission to build is not enough. When a community stops seeing value in an industry, the state replaces private negotiation with stronger rules, so going beyond legal minimums protects the developer's own room to operate.",
+      "speaker": "Drew Darby",
+      "at": "p0012"
+    },
+    {
+      "name": "Route multiplication and notice cost",
+      "explanation": "Filing R routes with S sub-routes each notifies landowners on R times S options while only one is built. With 3 by 3, 8 of 9 groups mobilize lawyers for nothing. More routes improve siting choice, but they raise the conflict and shrink each owner's real time within a fixed clock.",
+      "speaker": "Drew Darby",
+      "at": "p0039"
+    },
+    {
+      "name": "Pause-and-resume CCN clock",
+      "explanation": "When a revised route adds new landowners, stop the statutory clock, give them adequate time to respond, then resume, so each party's effective review time stays constant rather than shrinking with late notice.",
+      "speaker": "Drew Darby",
+      "at": "p0040"
+    },
+    {
+      "name": "Price the resource, not just the delivery",
+      "explanation": "Oil is priced at each stage from the barrel to the pump, but water bills cover only treatment and distribution, never the resource. Valuing water as a commodity is what would justify paying for new supply such as treated produced water.",
+      "speaker": "Drew Darby",
+      "at": "p0050"
+    },
+    {
+      "name": "Produced water treatment gap",
+      "explanation": "Reuse competes with disposal: treatment at about three times the injection cost leaves a gap of roughly $1.00 to $1.50 a barrel on Darby's figures. The gap closes through higher disposal costs as pore space fills and pressure rises, or through buyers such as data centers paying for water or offset credits.",
+      "speaker": "Drew Darby",
+      "at": "p0051"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Darby says a bill with the aims of HB 3970, a fast path for large loads bringing generation or backup, will return in the next Texas legislative session.",
+      "speaker": "Drew Darby",
+      "at": "p0028",
+      "quote": "I think we’re gonna work on a similar project next session",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "Darby expects Texas to take a strong hand on data centers as the issue moves forward, with the 2027 session covering tax policy and fair share of infrastructure.",
+      "speaker": "Drew Darby",
+      "at": "p0012",
+      "quote": "the state is gonna take a very strong hand with regard to this issue",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "Darby expects the two 765-kV lines closing the loop into East Texas between Houston and Dallas to be even more contentious than the West Texas lines.",
+      "speaker": "Drew Darby",
+      "at": "p0044",
+      "quote": "just wait till they build the loop into East Texas",
+      "deadline": null
+    },
+    {
+      "text": "Darby assumes Texas may grow to 50 million people over the next 15 to 20 years, which frames the water supply need.",
+      "speaker": "Drew Darby",
+      "at": "p0055",
+      "quote": "Texas is gonna grow to 50 million people over the next 15, 20 years",
+      "deadline": "2046"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether to keep Batch Zero moving",
+      "position": "Delaying or discarding Batch Zero only extends the wait, and at most SB 6 needs a tweak or two; the process should proceed as quickly as possible.",
+      "against": "The pause tied to Gov. Abbott's audit, and any move to reinvent the process while it is being ironed out.",
+      "speaker": "Drew Darby",
+      "at": "p0028"
+    },
+    {
+      "topic": "Whether HB 3970 competed with SB 6",
+      "position": "HB 3970 was never meant to supplant or replace SB 6; the two were designed to work in tandem.",
+      "against": "Conflicting messaging during the 2025 session that presented HB 3970 as a replacement for SB 6.",
+      "speaker": "Drew Darby",
+      "at": "p0028"
+    },
+    {
+      "topic": "Who chose 765 kV",
+      "position": "The legislature never voted on 765 kV; the TDUs, the PUC and ERCOT chose the hardware.",
+      "against": "People who say the legislature approved a 765-kV line.",
+      "speaker": "Drew Darby",
+      "at": "p0040"
+    },
+    {
+      "topic": "Length of the CCN review",
+      "position": "The 180-day review is too short for the many landowners on 765-kV routes and should grow by at least three months, with a pause when landowners are added.",
+      "against": "The current 180-day statutory clock, and those who see extensions as a threat to reliability and economic development.",
+      "speaker": "Drew Darby",
+      "at": "p0038"
+    },
+    {
+      "topic": "Grid-enhancing technologies",
+      "position": "Utilities have no more excuses: the old system is not working, and GETs can offset new transmission and lower some costs.",
+      "against": "Utilities that he believes withheld support from HB 5200 and his transmission bill.",
+      "speaker": "Drew Darby",
+      "at": "p0048"
+    },
+    {
+      "topic": "Beacon's Dove Creek proposal",
+      "position": "Beacon did not engage in time or truthfully and left basic questions unanswered, and a site without answers may be the wrong site.",
+      "against": "Beacon's development approach, which he compares to going fast and breaking things.",
+      "speaker": "Drew Darby",
+      "at": "p0033"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Large Load",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Batch Zero",
+    "Batch Study",
+    "ERCOT Data Center Audit",
+    "Data Center Moratorium",
+    "Texas Senate Bill 6",
+    "765-Kilovolt Transmission",
+    "Certificate of Public Convenience and Necessity",
+    "Transmission and Distribution Utility",
+    "Grid-Enhancing Technology",
+    "Demand Response",
+    "Permian Basin",
+    "Data Center Coalition"
+  ],
+  "new_concepts": [
+    {
+      "name": "Produced Water",
+      "definition": "Brine brought to the surface with oil and gas, traditionally reinjected and increasingly considered for treatment and reuse.",
+      "aliases": ["oilfield produced water", "oilfield wastewater"]
+    },
+    {
+      "name": "Competitive Renewable Energy Zones",
+      "definition": "The Texas transmission program approved in 2005 that built about $7 billion of lines to move West Texas wind to load centers ahead of generation.",
+      "aliases": ["CREZ"]
+    },
+    {
+      "name": "Permian Basin Reliability Plan",
+      "definition": "The Texas transmission plan for meeting oil, gas and other load growth in the Permian Basin, tied to the state's 765-kV build-out.",
+      "aliases": ["Permian Reliability Plan", "Permian Reliability Project"]
+    },
+    {
+      "name": "Texas Data Center Sales Tax Exemption",
+      "definition": "The 2013 Texas exemption on data center equipment purchases, whose projected cost grew from about $14.6 million to about $3.3 billion a biennium.",
+      "aliases": ["data center sales tax exemption", "HB 1223"]
+    },
+    {
+      "name": "Texas House Bill 3970",
+      "definition": "Darby's 2025 bill offering an expedited interconnection path for large loads that bring their own generation or agree to curtail on ERCOT's call.",
+      "aliases": ["HB 3970"]
+    },
+    {
+      "name": "Social License to Operate",
+      "definition": "Ongoing community acceptance of a project or industry, distinct from legal permits, whose loss invites stronger regulation.",
+      "aliases": ["social license"]
+    }
+  ],
+  "entities": [
+    { "name": "Drew Darby", "kind": "person" },
+    { "name": "Joshua Rhodes", "kind": "person" },
+    { "name": "Rafael Anchía", "kind": "person" },
+    { "name": "Greg Abbott", "kind": "person" },
+    { "name": "Pablo Vegas", "kind": "person" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "Texas Commission on Environmental Quality", "kind": "agency" },
+    { "name": "State Office of Administrative Hearings", "kind": "agency" },
+    { "name": "Beacon Data Centers", "kind": "company" },
+    { "name": "Data Center Coalition", "kind": "organization" },
+    { "name": "Texas Produced Water Consortium", "kind": "organization" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Texas House Bill 3970", "kind": "law" },
+    { "name": "Texas House Bill 5200", "kind": "law" },
+    { "name": "Abbott Data Center Audit", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "other", "title": "Texas HB 3970 (89R), expedited large-load interconnection", "author": "Drew Darby", "at": "p0027" },
+    { "kind": "other", "title": "Texas SB 6 (89R)", "author": null, "at": "p0027" },
+    { "kind": "other", "title": "Texas HB 5200 (89R), grid-enhancing technologies", "author": "Rafael Anchía", "at": "p0047" },
+    { "kind": "other", "title": "Darby letters to Beacon on the Dove Creek data center", "author": "Drew Darby", "at": "p0033" },
+    { "kind": "podcast", "title": "Energy Capital Podcast interview with Drew Darby, May 2025", "author": "Doug Lewin", "at": "p0009" },
+    { "kind": "podcast", "title": "Energy Capital Podcast interview with Pablo Vegas", "author": "Joshua Rhodes", "at": "p0030" },
+    { "kind": "other", "title": "Texas legislation aligning produced water liability (HB 49, 89R, per the episode notes)", "author": "Drew Darby", "at": "p0052" }
+  ],
+  "open_questions": [
+    "Will Abbott's audit and the TCEQ halt end in time for Batch Zero to keep its value, or does the delay Darby faults change who is at the front of the line?",
+    "What is the right number of proposed routes in a CCN, trading route choice against the 87 percent of noticed landowners who end up unaffected?",
+    "Can a three-month CCN extension coexist with the timelines of the Permian Basin Reliability Plan and the 765-kV build-out?",
+    "How would the data center tax exemption be redesigned, and what would it require in return for staying in place?",
+    "How much produced water could data centers actually use, given that Darby's Lake Travis comparison does not match his own barrels per day?",
+    "Will TCEQ issue a permit to discharge treated produced water into the Pecos River basin, and at what treatment standard?",
+    "Would an offset credit for produced water treatment have any real link to the water a distant data center consumes?"
+  ]
+}

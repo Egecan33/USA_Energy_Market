@@ -1,0 +1,872 @@
+{
+  "episode_id": "energy-markets-podcast-2026-10-19-s5e11-p3-s-glen-thomas-sees",
+  "one_liner": "PJM's generator trade group argues the market is answering load growth, with 168 GW queued and bilateral deals, so states should work on large-load rules, not governance reform.",
+  "summary": "Glen Thomas, president of the generator trade group P3 and a former Pennsylvania PUC chair, argues that PJM's market is responding to data-center load rather than failing. Load growth ran near 1% a year for two decades until data centers arrived. Early-decade regulatory decisions and delayed auctions pushed capacity prices so low that resources retired just before demand jumped, so the move from the high $20s to about $275/MW-day was volatility from an underpriced base, not an expensive price. He defends the capacity market as the revenue that pays for a fleet of which half can sit idle on a mild day, and contrasts PJM's roughly 15% cleared reserve margin with Texas summers at 7% to 8%. He then lists the supply response: three Expedited Interconnection Track projects totalling 2,100 MW, 2.6 GW of nuclear restarts and uprates, Homer City at 4.4 GW, a 10 GW Ohio project under the State Agreement Approach, and 168 GW in Cycle 1, mostly gas and storage. Bilateral contracts between data centers and queued projects are his answer to the load-forecast, adequacy and affordability problems at once. He treats governance reform as a distraction, since PJM's structure is sound even when its decisions are poor. FERC's rejection of the Interim Resource Adequacy Service pushes large-load interconnection, curtailment priority and bring-your-own-capacity rules to the states, which he calls the legally correct home and a big new workload. He expects the backstop's roughly 6 GW shortfall to shrink before a spring auction. On retail, he credits restructuring with moving Pennsylvania from 15% to 20% above the national rate average to below it, but sees no political path to removing utility default service, and he says Exelon's push to rate-base generation is unneeded and hurting its brand.",
+  "why_it_matters": "This is the merchant generators' case in one place, dated just after FERC rejected the Interim Resource Adequacy Service. It gives a dated Cycle 1 fuel mix, EIT project figures and the backstop timing, and it signals that fights over large-load curtailment and bring-your-own-capacity now move to state capitals. Every optimistic reading should be weighed against Thomas's stake: his members sell into this market and oppose utility-owned generation.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Glen Thomas",
+      "role": "President of P3 and principal of GT Power Group; former chair of the Pennsylvania Public Utility Commission",
+      "org": "PJM Power Providers Group (P3)"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0007",
+      "title": "Load growth and how the capacity price shock happened",
+      "summary": "Thomas attributes nearly all of PJM's load growth to data centers, after two decades near 1% a year, and blames early-decade regulatory decisions and delayed auctions for retirements just before demand rose. He says the $275 clearing price was reasonable and the tenfold jump is what drew political attention."
+    },
+    {
+      "at": "p0013",
+      "title": "Why keep a capacity market",
+      "summary": "Asked why PJM does not drop energy price caps, Thomas says consumers would dislike that result too. Half the fleet can be idle on a given day but must still recover its costs. He compares PJM's reserve margin with Texas summers."
+    },
+    {
+      "at": "p0025",
+      "title": "Supply response: EIT, nuclear, Homer City and Ohio",
+      "summary": "A tour of projects: three EIT projects at 2,100 MW, the Constellation and Vistra nuclear additions at 2.6 GW, Homer City at 4.4 GW, and a 10 GW Ohio project using the State Agreement Approach. Thomas contrasts the developer-funded nuclear work with ratepayer-funded Vogtle."
+    },
+    {
+      "at": "p0046",
+      "title": "Queue composition and bilateral contracts",
+      "summary": "Thomas credits PJM-region legislators for keeping the restructured model, gives the Cycle 1 fuel mix, questions load forecasts for 2030 and beyond, and argues bilateral contracts between data centers and queued projects solve several problems at once."
+    },
+    {
+      "at": "p0057",
+      "title": "PJM governance debate",
+      "summary": "Thomas says PJM's governance is not structurally flawed and that the debate distracts from load growth. He describes the board's role as quasi-adjudicatory, defends the decision by PJM states not to vote, and welcomes the governors' coalition into the tent."
+    },
+    {
+      "at": "p0067",
+      "title": "Reliability backstop and the rejection of IRIS",
+      "summary": "FERC's handling of the backstop moves it to spring, after the January load forecast adjustment and with more Cycle 1 cost information. FERC rejected most of the Interim Resource Adequacy Service, leaving large-load interconnection, curtailment and bring-your-own-capacity rules with the states."
+    },
+    {
+      "at": "p0074",
+      "title": "Thirty years of Pennsylvania retail restructuring",
+      "summary": "Thomas, who helped draft the restructuring legislation, credits it with lower relative rates, a generation surplus and faster coal-to-gas replacement. Lee presses for removing utilities from commodity supply on the Texas model. Thomas says the politics in the General Assembly will not allow it, even with utilities unpopular."
+    },
+    {
+      "at": "p0098",
+      "title": "Exelon, P3 membership and data centers as competitors",
+      "summary": "Thomas dismisses Exelon's push to own rate-based generation as unneeded given the queue. He describes P3's 22 members and closes by saying the states must now fill the regulatory gaps."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's load grew about 1% a year for roughly two decades before the data center boom, and Glen Thomas attributes most of the current large-load additions in the forecast to data centers rather than electrification or onshoring.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0009",
+      "quote": "PJM has been chugging along with somewhere around 1% growth annually for the better part of two decades",
+      "concepts": ["Data Center", "Load Adjustment", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas argues that early-2020s regulatory decisions and delayed PJM auctions produced very low capacity prices, which signalled retirements and left the market short of the regular price discovery investors rely on, just before load growth arrived.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0011",
+      "quote": "auctions were delayed, so you lost that you know sort of regular cadence of price discovery",
+      "concepts": ["Capacity Market", "Reliability Pricing Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity price jumped from the high $20s to the high $200s per MW-day, and Thomas argues the roughly $275 clearing price was pro-consumer by most measures, with the tenfold increase rather than the level being what drew political attention. He speaks for generators who benefit from that price.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0012",
+      "quote": "Prices jumped from you know the high twenties to the high two hundreds",
+      "concepts": ["Capacity Market", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas benchmarks PJM's capacity price against Appalachian Power, a Fixed Resource Requirement entity in Virginia whose capacity rates he puts at $400 to $450, roughly 1.5 times the $275 PJM auction result.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0012",
+      "quote": "their capacity rates range between $400 and $450",
+      "concepts": ["Fixed Resource Requirement", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The capacity market's job follows from fleet utilization: PJM procures about 160 GW of capacity commitments, but on a mild day the grid runs at 80 to 90 GW of demand, so close to half the fleet earns no energy revenue while still carrying the cost of being available for peak hours.",
+      "kind": "mechanism",
+      "speaker": "Glen Thomas",
+      "at": "p0020",
+      "quote": "The grid's probably running at 80 to 90 gigawatts of demand right now. So that means close to half of the fleet is sitting idle",
+      "concepts": ["Capacity Market", "Missing Money"],
+      "confidence": "high"
+    },
+    {
+      "text": "Thomas says the missing money comes from energy market price caps, and removing them would not be better for consumers, because a fixed amount of revenue is needed to keep the system reliable and consumers would dislike the energy prices that result.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0020",
+      "quote": "you need a certain amount of revenue to keep the system reliable",
+      "concepts": ["Missing Money", "Energy-Only Market", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas contrasts ERCOT summers with reserve margins of about 7% to 8% against PJM's short auction, which he says still cleared at nearly a 15% reserve margin, so PJM is eating into its target rather than running out of resources.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0024",
+      "quote": "it cleared short with like nearly a 15% reserve margin",
+      "concepts": ["Planning Reserve Margin", "Energy-Only Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's Expedited Interconnection Track is limited to 10 projects, each over 250 MW, with strong state support and a significant financial commitment from the developer in exchange for moving through the queue faster.",
+      "kind": "mechanism",
+      "speaker": "Glen Thomas",
+      "at": "p0028",
+      "quote": "limited to 10 projects. It's projects that are over 250 megawatts",
+      "concepts": ["Expedited Interconnection Track", "Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM had three projects in the Expedited Interconnection Track as of October 2026, totalling about 2,100 MW: an upgrade to the Hunterstown gas combined cycle plant in Pennsylvania and storage projects in Ohio and Pennsylvania, which Thomas says are each over 800 MW.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0029",
+      "quote": "combined EIT is up to about 2,100 megawatts",
+      "concepts": ["Expedited Interconnection Track"],
+      "confidence": "high"
+    },
+    {
+      "text": "The State Agreement Approach was designed mostly for offshore wind, so that a sponsoring state agency's transmission is modeled and paid for by that sponsor. Thomas credits the idea to former FERC Chair Mark Christie and says Ohio is now using it for a data center generation project.",
+      "kind": "mechanism",
+      "speaker": "Glen Thomas",
+      "at": "p0037",
+      "quote": "allow for the transmission to be basically modeled and paid for by the sponsoring state agency",
+      "concepts": ["State Agreement Approach", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Thomas compares 2.6 GW of planned PJM nuclear additions from Constellation and Vistra, built under data center PPAs, with Vogtle units 3 and 4 at about 2.2 GW, 15 years and $36 billion, to argue that merchant nuclear is arriving without captive ratepayer funding.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0042",
+      "quote": "Vogtle units 3 and 4 down in Georgia were about 2.2 gigawatts",
+      "concepts": ["Nuclear Power Uprate", "Power Purchase Agreement", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas says PJM's data center nuclear PPAs still benefit the grid, since the buyers will not use the full capacity all year, so the surplus is bid as low-cost energy and adds capacity. This is his inference, and no contract terms are given.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0045",
+      "quote": "a lot of low-cost energy being bid into the market, keeping energy prices in check",
+      "concepts": ["Power Purchase Agreement", "Co-Location"],
+      "confidence": "low"
+    },
+    {
+      "text": "PJM's Cycle 1 queue holds 168 GW, about the size of the 168 GW all-time summer peak Thomas says PJM hit in 2026, and it comes on top of about 50 GW that has already cleared the queue.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0049",
+      "quote": "that's on top of the 50 that have already gotten through the queue",
+      "concepts": ["PJM Cycle 1", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas's Cycle 1 mix for PJM is 81 GW gas, 50 GW storage, 17 GW nuclear, 9 GW solar, 6 GW solar plus storage, 3 GW wind, and under 1 GW of hydro and other, so gas and storage are about 78% of the 168 GW.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0052",
+      "quote": "Eighty-one of those gigawatts are natural gas, 50 GW are storage, 17 GW are nuclear",
+      "concepts": ["PJM Cycle 1", "Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "Thomas doubts PJM load forecasts for 2030 and beyond, and notes the error matters more for transmission planning than for the capacity market, because transmission planners look 20 years out.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0050",
+      "quote": "the transmission planners are planning the system 20 years out",
+      "concepts": ["Long-Term Load Forecast", "Load Adjustment"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas argues bilateral contracts between data centers and queued PJM generation solve load-forecasting, resource adequacy and affordability problems together, because the party creating the load commits to paying for its own supply. This favours his members, who would sell under those contracts.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0050",
+      "quote": "bilateral contracts solve a lot of problems",
+      "concepts": ["Bilateral Capacity Contract", "Power Purchase Agreement", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas says Maryland, Illinois, Pennsylvania and New Jersey legislators resisted utility pressure to abandon the restructured model when load forecasts were high and queues thin, and that they will be better off for it.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0047",
+      "quote": "these were states that were under pressure to maybe revisit that model",
+      "concepts": ["Electricity Restructuring", "Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas argues PJM's governance is not structurally flawed, that poor outcomes reflect individual decisions made inside the structure, and that the debate draws attention away from load growth and state action.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0058",
+      "quote": "I don't necessarily see it being structurally flawed",
+      "concepts": ["RTO Governance", "Organization of PJM States"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM-area state regulators decided early in the 2000s not to vote in PJM stakeholder meetings, while MISO states chose to vote and hold about 16% of the vote. Thomas, who took part, judges the non-voting path gave PJM states the stronger voice, and says others disagree.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0062",
+      "quote": "they have about a 16% vote in MISO",
+      "concepts": ["Organization of PJM States", "Organization of MISO States", "RTO Governance"],
+      "confidence": "high"
+    },
+    {
+      "text": "The PJM governors' coalition now has a memorandum of understanding, and Thomas expects its views to be folded with regulators' into a single organizational voice at OPSI, though the states have not published details.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0064",
+      "quote": "They have now a memorandum of understanding in place to formalize the structure",
+      "concepts": ["Organization of PJM States", "RTO Governance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC's treatment of PJM's Reliability Backstop Procurement moves the auction to spring 2027, after the January load forecast adjustment and when Cycle 1 projects know more about their transmission costs, which Thomas says should improve participation.",
+      "kind": "mechanism",
+      "speaker": "Glen Thomas",
+      "at": "p0068",
+      "quote": "they'll be having the auction after the January load forecast adjustment",
+      "concepts": ["Reliability Backstop Procurement", "Load Adjustment", "PJM Cycle 1"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's Interim Resource Adequacy Service grew out of non-capacity-backed load and then connect and manage. It would have required new large loads either to bring new generation or be curtailed first. FERC rejected most of it around 9 October 2026 while accepting pieces such as a large load registry.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0070",
+      "quote": "they either had to bring their own new generation, or they had to be subject to curtailment first",
+      "concepts": ["Interim Resource Adequacy Service", "Connect and Manage", "Bring Your Own New Capacity", "Large Load Registry"],
+      "confidence": "high"
+    },
+    {
+      "text": "After FERC's Interim Resource Adequacy Service ruling, Thomas reads large-load interconnection terms, curtailment priority and bring-your-own-capacity requirements as state decisions, and says he knows of no state that yet tells a new large load to show its new generation.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0071",
+      "quote": "I'm not aware of any state that basically says to a new large load, if you want to interconnect, show me your new generation",
+      "concepts": ["Interim Resource Adequacy Service", "Large Load Interconnection", "Bring Your Own New Capacity", "Resource Adequacy Jurisdiction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas credits Pennsylvania's restructuring with moving all-in rates from 15% to 20% above the national average to consistently below it, and with annual generation 40% above in-state consumption. He helped draft the law, so this is a participant's account.",
+      "kind": "number",
+      "speaker": "Glen Thomas",
+      "at": "p0077",
+      "quote": "Pennsylvania's rates consistently were 15% to 20% above the national average",
+      "concepts": ["Electricity Restructuring", "Retail Choice", "Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas argues vertically integrated utilities would have run older coal plants to the end of their useful life and full depreciation, while restructuring retired them at the end of their economic life, which sped up coal-to-gas replacement and emissions cuts.",
+      "kind": "mechanism",
+      "speaker": "Glen Thomas",
+      "at": "p0078",
+      "quote": "those assets would have run to their end of their useful life, not to the end of their economic life",
+      "concepts": ["Vertically Integrated Utility", "Electricity Restructuring", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas says default service in Pennsylvania is a pass-through on which utilities earn no profit, so resistance to removing it comes from legislators who want to promise voters they can stay with their utility, rather than from utility lobbying.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0086",
+      "quote": "they don't make money on that default service",
+      "concepts": ["Default Service", "Retail Choice"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bills to cap utility ROE and otherwise squeeze utilities have passed the Pennsylvania House, and Thomas ranks public utilities second only to data centers in political unpopularity in the state.",
+      "kind": "fact",
+      "speaker": "Glen Thomas",
+      "at": "p0086",
+      "quote": "They've actually gotten out of the House to cap their ROE",
+      "concepts": ["Authorized Return on Equity", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thomas says Exelon's proposal to own rate-based generation got little legislative hearing, barely in Maryland and not at all in Pennsylvania or New Jersey, and argues it is not needed given 168 GW in the queue. His members compete directly with such generation.",
+      "kind": "opinion",
+      "speaker": "Glen Thomas",
+      "at": "p0099",
+      "quote": "It barely got a hearing in Maryland. It didn't get a hearing in Pennsylvania or New Jersey.",
+      "concepts": ["Utility-Owned Generation in Restructured States", "Rate Base", "Electricity Restructuring"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM annual load growth before the data center boom",
+      "value": "about 1",
+      "unit": "percent per year",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0009"
+    },
+    {
+      "metric": "PJM capacity price before the jump",
+      "value": "high twenties",
+      "unit": "$/MW-day",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0012"
+    },
+    {
+      "metric": "First PJM capacity auction clearing price after the jump, as stated",
+      "value": "275",
+      "unit": "$/MW-day",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0012"
+    },
+    {
+      "metric": "Appalachian Power FRR capacity rates",
+      "value": "400 to 450",
+      "unit": "$/MW-day",
+      "as_of": "2026-10",
+      "region": "Virginia",
+      "speaker": "Glen Thomas",
+      "at": "p0012"
+    },
+    {
+      "metric": "PJM capacity commitments procured",
+      "value": "about 160",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0020"
+    },
+    {
+      "metric": "PJM demand on a mild October day",
+      "value": "80 to 90",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0020"
+    },
+    {
+      "metric": "ERCOT summer reserve margin in some years",
+      "value": "7 to 8",
+      "unit": "percent",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Glen Thomas",
+      "at": "p0024"
+    },
+    {
+      "metric": "PJM cleared reserve margin in a short auction",
+      "value": "nearly 15",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0024"
+    },
+    {
+      "metric": "Expedited Interconnection Track project limit",
+      "value": "10",
+      "unit": "projects",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0028"
+    },
+    {
+      "metric": "Expedited Interconnection Track minimum project size",
+      "value": "over 250",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0028"
+    },
+    {
+      "metric": "Projects in the Expedited Interconnection Track",
+      "value": "3",
+      "unit": "projects",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0028"
+    },
+    {
+      "metric": "Combined Expedited Interconnection Track capacity",
+      "value": "about 2,100",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0029"
+    },
+    {
+      "metric": "Vistra DOE loan for nuclear upgrades",
+      "value": "4.2",
+      "unit": "$ billion",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Bryan Lee",
+      "at": "p0034"
+    },
+    {
+      "metric": "Vistra nuclear capacity upgrade",
+      "value": "433",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Bryan Lee",
+      "at": "p0034"
+    },
+    {
+      "metric": "Tradespeople on site at Homer City",
+      "value": "1,800",
+      "unit": "people",
+      "as_of": "2026-10",
+      "region": "Pennsylvania",
+      "speaker": "Glen Thomas",
+      "at": "p0037"
+    },
+    {
+      "metric": "Ohio State Agreement Approach project capacity by 2032",
+      "value": "over 10",
+      "unit": "GW",
+      "as_of": "2032",
+      "region": "Ohio",
+      "speaker": "Glen Thomas",
+      "at": "p0038"
+    },
+    {
+      "metric": "Homer City natural gas capacity",
+      "value": "4.4",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "Pennsylvania",
+      "speaker": "Glen Thomas",
+      "at": "p0040"
+    },
+    {
+      "metric": "Constellation and Vistra nuclear additions combined",
+      "value": "2.6",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0040"
+    },
+    {
+      "metric": "Vogtle units 3 and 4 capacity",
+      "value": "about 2.2",
+      "unit": "GW",
+      "as_of": null,
+      "region": "Georgia",
+      "speaker": "Glen Thomas",
+      "at": "p0042"
+    },
+    {
+      "metric": "Vogtle units 3 and 4 cost",
+      "value": "36",
+      "unit": "$ billion",
+      "as_of": null,
+      "region": "Georgia",
+      "speaker": "Glen Thomas",
+      "at": "p0042"
+    },
+    {
+      "metric": "Vogtle units 3 and 4 process duration",
+      "value": "about 15",
+      "unit": "years",
+      "as_of": null,
+      "region": "Georgia",
+      "speaker": "Glen Thomas",
+      "at": "p0042"
+    },
+    {
+      "metric": "PJM all-time summer peak as stated",
+      "value": "168",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0043"
+    },
+    {
+      "metric": "PJM Cycle 1 queue total",
+      "value": "168",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Capacity already through the PJM queue",
+      "value": "about 50",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0049"
+    },
+    {
+      "metric": "Cycle 1 natural gas",
+      "value": "81",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Cycle 1 storage",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Cycle 1 nuclear",
+      "value": "17",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Cycle 1 solar",
+      "value": "9",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Cycle 1 solar plus storage",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "Cycle 1 wind",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0052"
+    },
+    {
+      "metric": "MISO states' share of the vote",
+      "value": "about 16",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "MISO",
+      "speaker": "Glen Thomas",
+      "at": "p0062"
+    },
+    {
+      "metric": "Shortfall the PJM backstop is procuring for",
+      "value": "about 6",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0068"
+    },
+    {
+      "metric": "Pennsylvania all-in rates versus national average before restructuring",
+      "value": "15 to 20 above",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Pennsylvania",
+      "speaker": "Glen Thomas",
+      "at": "p0077"
+    },
+    {
+      "metric": "Pennsylvania annual generation surplus over consumption",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "Pennsylvania",
+      "speaker": "Glen Thomas",
+      "at": "p0077"
+    },
+    {
+      "metric": "P3 member companies",
+      "value": "22",
+      "unit": "companies",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Glen Thomas",
+      "at": "p0101"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Half the fleet sits idle",
+      "explanation": "Compare capacity commitments with demand on an ordinary day. If 160 GW is committed and 80 to 90 GW is running, about half the fleet earns no energy revenue yet carries the cost of being available. That gap is what capacity payments cover, and it holds wherever peak demand far exceeds typical demand.",
+      "speaker": "Glen Thomas",
+      "at": "p0024"
+    },
+    {
+      "name": "Capacity price as entry and exit signal",
+      "explanation": "Thomas treats the capacity price as a two-way signal: low prices move resources off the system, high prices bring new ones on, and the value depends on a regular auction cadence. Delays remove the price discovery investors need, so he reads an unstable schedule as a market failure of its own.",
+      "speaker": "Glen Thomas",
+      "at": "p0024"
+    },
+    {
+      "name": "Bad outcomes do not prove a bad structure",
+      "explanation": "Congress does not always pass perfect laws, and that does not mean the Constitution is broken. Thomas uses this to separate decisions from the institution that made them: judge an RTO's governance by whether its process is sound, not only by whether a recent result was poor.",
+      "speaker": "Glen Thomas",
+      "at": "p0058"
+    },
+    {
+      "name": "RTO board as quasi-adjudicator",
+      "explanation": "Stakeholders with competing claims to matter present their cases, and the board weighs them and files what it believes serves the market, leaving final approval to the regulator. On this view, no sector winning every vote is the expected result, and feeling underrepresented is universal rather than evidence of capture.",
+      "speaker": "Glen Thomas",
+      "at": "p0061"
+    },
+    {
+      "name": "Useful life versus economic life",
+      "explanation": "A rate-based plant tends to run until it is fully depreciated, its useful life. A merchant plant leaves when its revenue no longer justifies staying, its economic life. Market structure therefore sets the pace of fleet turnover, independent of technology cost.",
+      "speaker": "Glen Thomas",
+      "at": "p0078"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The roughly 6 GW shortfall the PJM reliability backstop is procuring for will fall, perhaps dramatically, before the auction is held because the load forecast will be adjusted.",
+      "speaker": "Glen Thomas",
+      "at": "p0068",
+      "quote": "I highly suspect that that number is going to go down perhaps dramatically",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "A few more projects will enter PJM's Expedited Interconnection Track as Cycle 1 moves forward, taking it above the current three.",
+      "speaker": "Glen Thomas",
+      "at": "p0028",
+      "quote": "I suspect we might see a few more get in",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "The Ohio State Agreement Approach project will have over 10 GW of power online by 2032.",
+      "speaker": "Glen Thomas",
+      "at": "p0038",
+      "quote": "over 10 gigawatts of power being online by 2032",
+      "deadline": "2032-12-31"
+    },
+    {
+      "text": "Some of the 168 GW in PJM's queue will be coming online within two to three years of October 2026.",
+      "speaker": "Glen Thomas",
+      "at": "p0099",
+      "quote": "some of which is going to be coming online in the next two to three years",
+      "deadline": "2029-10"
+    },
+    {
+      "text": "The two large storage projects in the PJM Expedited Interconnection Track will complete the process, given the financial consequences of dropping out.",
+      "speaker": "Glen Thomas",
+      "at": "p0042",
+      "quote": "those projects are going to get through",
+      "deadline": "2028-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Priority of PJM governance reform",
+      "position": "Governance is important but not structurally flawed, and the reform effort takes intellectual capital away from load growth and state large-load rules.",
+      "against": "FERC's governance focus, and critics including Bryan Lee's summary view that transmission and generation owners outweigh consumers and regulators",
+      "speaker": "Glen Thomas",
+      "at": "p0059"
+    },
+    {
+      "topic": "Removing utilities from retail commodity supply",
+      "position": "Politically unrealistic in Pennsylvania, because legislators want to tell constituents they can always get power from their utility, even though he does not dispute the policy case.",
+      "against": "Bryan Lee's argument that Pennsylvania should follow Texas and bar utilities from the commodity market, assigning a supplier to customers who do not choose",
+      "speaker": "Glen Thomas",
+      "at": "p0084"
+    },
+    {
+      "topic": "Rate-based utility generation in restructured states",
+      "position": "Clearly not needed with 168 GW in the queue, and looks opportunistic. The issue is how resources reach market, not whether enough exist.",
+      "against": "Exelon's proposal and advocacy that there will not be enough power without utility-built generation",
+      "speaker": "Glen Thomas",
+      "at": "p0099"
+    },
+    {
+      "topic": "FERC's reaction to the PJM backstop filing",
+      "position": "The filing was not far from what FERC wanted, and the delay is useful, so the critical rhetoric from commissioners was confusing.",
+      "against": "FERC commissioners who sharply criticized the backstop, including the chairman, who per Bryan Lee called it a mess",
+      "speaker": "Glen Thomas",
+      "at": "p0068"
+    },
+    {
+      "topic": "Whether state regulators should vote at PJM",
+      "position": "PJM states' choice not to vote gave them a stronger voice than the voting model used in MISO.",
+      "against": "Unnamed critics, and the MISO approach under which states hold about a 16% vote",
+      "speaker": "Glen Thomas",
+      "at": "p0062"
+    },
+    {
+      "topic": "Removing energy price caps instead of running a capacity market",
+      "position": "Consumers would dislike that outcome too, and the capacity market gives durable revenue certainty when it works well.",
+      "against": "Bryan Lee's challenge that price caps create the missing money and could simply be removed",
+      "speaker": "Glen Thomas",
+      "at": "p0020"
+    }
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Reliability Pricing Model",
+    "Missing Money",
+    "Energy-Only Market",
+    "Fixed Resource Requirement",
+    "Planning Reserve Margin",
+    "Resource Adequacy",
+    "Resource Adequacy Jurisdiction",
+    "Data Center",
+    "Load Adjustment",
+    "Long-Term Load Forecast",
+    "Expedited Interconnection Track",
+    "Interconnection Queue",
+    "PJM Cycle 1",
+    "State Agreement Approach",
+    "Transmission Cost Allocation",
+    "Nuclear Power Uprate",
+    "Crane Clean Energy Center Restart",
+    "Power Purchase Agreement",
+    "Bilateral Capacity Contract",
+    "Co-Location",
+    "Merchant Generation",
+    "Reliability Backstop Procurement",
+    "Interim Resource Adequacy Service",
+    "Connect and Manage",
+    "Bring Your Own New Capacity",
+    "Large Load Interconnection",
+    "Large Load Registry",
+    "Organization of PJM States",
+    "Organization of MISO States",
+    "PJM Board of Managers",
+    "Electricity Restructuring",
+    "Retail Choice",
+    "Default Service",
+    "Competitive Retail Supplier",
+    "Vertically Integrated Utility",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Energy Affordability",
+    "Ratepayer Protection Pledge"
+  ],
+  "new_concepts": [
+    {
+      "name": "RTO Governance",
+      "definition": "The rules that set how an RTO's board, stakeholder committees, sector votes and state bodies make decisions and file them at FERC.",
+      "aliases": ["PJM governance", "RTO stakeholder governance", "stakeholder process"]
+    },
+    {
+      "name": "Purchase of Receivables",
+      "definition": "A retail program in which a utility buys a competitive supplier's customer receivables and takes on collection, so the supplier avoids uncollectible risk.",
+      "aliases": ["POR", "purchase of accounts receivable", "utility consolidated billing with POR"]
+    },
+    {
+      "name": "Utility-Owned Generation in Restructured States",
+      "definition": "Proposals to let wires utilities in restructured states build generation and recover it through rate base, reversing part of the separation of generation from delivery.",
+      "aliases": ["rate-based generation", "utility-owned generation", "utility re-entry into generation"]
+    }
+  ],
+  "entities": [
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "MISO", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "FERC", "kind": "agency" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Pennsylvania Public Utility Commission", "kind": "agency" },
+    { "name": "PJM Power Providers Group", "kind": "organization" },
+    { "name": "GT Power Group", "kind": "company" },
+    { "name": "Organization of PJM States", "kind": "organization" },
+    { "name": "Organization of MISO States", "kind": "organization" },
+    { "name": "Constellation", "kind": "company" },
+    { "name": "Vistra", "kind": "company" },
+    { "name": "Exelon", "kind": "company" },
+    { "name": "Appalachian Power", "kind": "company" },
+    { "name": "OpenAI", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Meta", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Glen Thomas", "kind": "person" },
+    { "name": "Bryan Lee", "kind": "person" },
+    { "name": "Josh Shapiro", "kind": "person" },
+    { "name": "Mark Christie", "kind": "person" },
+    { "name": "Pat Wood", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "FERC order rejecting most of PJM's Interim Resource Adequacy Service",
+      "author": "FERC",
+      "at": "p0070"
+    },
+    {
+      "kind": "other",
+      "title": "FERC order on PJM's Reliability Backstop Procurement filing",
+      "author": "FERC",
+      "at": "p0067"
+    },
+    {
+      "kind": "other",
+      "title": "Governors' memorandum of understanding on PJM",
+      "author": null,
+      "at": "p0064"
+    },
+    {
+      "kind": "other",
+      "title": "LinkedIn posts on meeting the challenge of unprecedented load growth in PJM",
+      "author": "Glen Thomas",
+      "at": "p0030"
+    },
+    {
+      "kind": "dataset",
+      "title": "PJM Cycle 1 queue fuel mix",
+      "author": "PJM Interconnection",
+      "at": "p0052"
+    }
+  ],
+  "open_questions": [
+    "How much of the 168 GW in Cycle 1 will actually reach commercial operation, given Thomas's own admission of challenges ahead?",
+    "Which state will first require new large loads to bring new generation, and how will curtailment priority be set across states sharing one PJM footprint?",
+    "How accurate are PJM load forecasts for 2030 and beyond, and how much transmission will be planned on them?",
+    "How far will the roughly 6 GW backstop target fall after the January load forecast adjustment?",
+    "Will data centers that build grid-connected generation become competitors to merchant generators as Bryan Lee suggests?",
+    "What will the proposed PJM governance changes and the combined states and governors structure at OPSI look like in detail?"
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "episode_id": "energy-markets-podcast-2026-11-01-s5e12-public-citizen-s-tyson-slocum",
+  "one_liner": "Slocum argues speculative AI data centers leave 30-to-40-year grid assets for ratepayers to fund, and that RTO governance and FERC's public-interest tests are too weak to stop it.",
+  "summary": "Tyson Slocum, a consumer advocate, opens with process: FERC's Office of Public Participation now exists, but intervenor funding is discretionary and unpaid, while utilities recover their lawyers' bills from ratepayers. He then calls much of the data center buildout speculative. Proposals often lack clients, developers are chasing real estate returns, and announcements serve AI company valuations. The core mismatch is duration: computing needs may change within four years, while steel and power assets last 30 to 40. Debt held off balance sheet through private equity vehicles spreads the risk to pensions. Large-load tariffs and interconnection payments help, he says, but cannot capture indirect costs: competition for labor and equipment, and higher wholesale prices. PJM's capacity auction turns short-term demand changes into immediate prices. That leads to governance. FERC's Order 2000 outsourced oversight to RTOs whose disinterested boards answer to nobody in the footprint, so he wants states electing board seats, citing California's 2001 takeover of the CAISO board. Bryan Lee, a former FERC media manager, disputes his claim that manipulation caused the Western crisis, blaming market design, drought and the spot-purchase mandate. Slocum replies that FERC approved it all. Slocum then argues that market-based rates have eroded Federal Power Act protections, while conceding regulated utilities suffer capture. On NextEra-Dominion, he contends the deal uses Dominion's credit and cash flows to hedge unregulated data center bets, without ring-fencing, and that FERC's competition-focused Section 203 review misses this. Climate hardening in rate base makes ratepayers de facto insurers, he says, and should be partly federalized. The last third turns to coal emergency orders and partisan politics.",
+  "why_it_matters": "It gives the strongest consumer-side case against large-load tariffs being sufficient, and frames the next fights: PJM board accountability, ring-fencing in NextEra-Dominion, and a wider Section 203 test. Slocum is an active party against the merger and PSE&G, so treat his claims as advocacy, and his AI finance figures as unverified.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "regulation-institutions",
+    "utilities-finance",
+    "capacity-adequacy",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Tyson Slocum",
+      "role": "Energy Program Director",
+      "org": "Public Citizen"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "FERC's Office of Public Participation and intervenor funding",
+      "summary": "The office created after decades of non-appropriation survives under Republicans, but FERC has not used its discretionary intervenor compensation, leaving public interest parties outspent by utilities that recover legal fees in rates."
+    },
+    {
+      "at": "p0011",
+      "title": "Why the data center buildout looks speculative",
+      "summary": "Slocum links projected load to AI valuations and real estate speculation, and warns of a mismatch between short-lived computing needs and long-lived energy assets, with the debt moved off balance sheet."
+    },
+    {
+      "at": "p0018",
+      "title": "Direct versus indirect data center costs",
+      "summary": "Tariffs and pending legislation can assign interconnection costs to data centers, but not the upward pressure on equipment, labor and wholesale power, which shows most sharply in PJM's capacity auction."
+    },
+    {
+      "at": "p0021",
+      "title": "RTO governance and accountability",
+      "summary": "Order 2000 treated RTOs as a route to lighter-handed oversight. Slocum proposes state-elected board seats, using the California ISO precedent, and agrees transmission owners hold outsized influence."
+    },
+    {
+      "at": "p0027",
+      "title": "Dispute over the Western energy crisis",
+      "summary": "Slocum says manipulation caused the crisis and the Enron tapes proved it. Lee counters with FERC staff's finding of bad market design, drought and a spot purchase mandate, and the two agree to disagree."
+    },
+    {
+      "at": "p0036",
+      "title": "Competition, regulated utilities and capture",
+      "summary": "Slocum says market-based rates dissolved the Federal Power Act's rate protections, yet regulated utilities are better only on transparency and depend on regulators who can be captured by later job offers."
+    },
+    {
+      "at": "p0045",
+      "title": "The NextEra-Dominion merger",
+      "summary": "Slocum, a protester at FERC and an expert witness in Virginia, frames the deal as NextEra using Dominion's credit and cash flows to back unregulated data center ventures without ring-fencing."
+    },
+    {
+      "at": "p0050",
+      "title": "Climate costs in rate base",
+      "summary": "Wildfire, storm rebuild and hardening costs have been a structural driver of bills since before the data center boom, and Slocum wants part of that risk federalized and shared by other liable companies."
+    },
+    {
+      "at": "p0052",
+      "title": "Coal orders and election politics",
+      "summary": "The speakers attack emergency orders that keep aged coal plants open, then move to the election, broken promises on energy bills and general politics with little energy content."
+    }
+  ],
+  "claims": [
+    {
+      "text": "FERC's Office of Public Participation was authorized by statute in 1978 but was never funded or created until a spending bill at the end of the first Trump administration led Chair Glick to set it up.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0003",
+      "quote": "which of course was authorized in statute going back to 1978, but had never been appropriated or created",
+      "concepts": ["Office of Public Participation"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Federal Power Act's intervenor compensation language is permissive, so FERC may pay public interest intervenors but has not done so despite requests from Public Citizen.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0005",
+      "quote": "it says that FERC may provide intervenor compensation",
+      "concepts": ["Intervenor Compensation", "Federal Power Act"],
+      "confidence": "high"
+    },
+    {
+      "text": "In July 2026 FERC agreed with Slocum's complaint that New Jersey utility PSE&G improperly inflated transmission costs, and the case moved to settlement proceedings in which ratepayers fund all of PSE&G's legal fees while public interest intervenors get no such recovery.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0007",
+      "quote": "PSEG has an army of lawyers, and they are all 100% paid for by ratepayers",
+      "concepts": ["Consumer Advocate", "Rate Case Settlement"],
+      "confidence": "high"
+    },
+    {
+      "text": "A private equity executive's chart, shown at a New York panel in about 2025, projected that data centers plus building electrification and EVs would require the US to add the equivalent of Japan's entire generating capacity within five years; Slocum rejects this as unrealistic.",
+      "kind": "forecast",
+      "speaker": "Tyson Slocum",
+      "at": "p0011",
+      "quote": "the United States would have to add the entire existing generation capacity of Japan in the next five years",
+      "concepts": ["Data Center", "Long-Term Load Forecast"],
+      "confidence": "low"
+    },
+    {
+      "text": "Slocum argues hyperscale data center announcements work as a signal of AI market share: announced capacity raises an AI company's valuation whether or not the demand materializes, so announcements overstate real load.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0011",
+      "quote": "Data centers sort of represent the physical manifestation of market perception of market share",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum says many data center proposals have no client and that strip-mall developers have moved into data centers because money per square foot beats any other real estate venture, which he calls a speculation boom.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0012",
+      "quote": "A lot of data center proposals don't even have a client lined up yet",
+      "concepts": ["Data Center", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum gives FERC under Chairman Swett qualified credit for pushing RTOs to take on more responsibility for connecting data centers without disrupting supply or causing punishing rate increases, though he says it has made missteps.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0012",
+      "quote": "they're trying to thread this needle, to have the RTOs take on more responsibility",
+      "concepts": ["Large Load Interconnection", "Regional Transmission Organization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum claims major US AI labs earned about $600 billion in AI revenue last year and need over $2 trillion within a couple of years to cover data center debt costs; these unsourced figures should be checked before reuse.",
+      "kind": "number",
+      "speaker": "Tyson Slocum",
+      "at": "p0016",
+      "quote": "They're going to need more than $2 trillion in revenue in the next couple of years",
+      "concepts": ["Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "According to Slocum, nearly all major AI companies except Oracle keep data center debt off their books through special purpose entities financed largely by private equity, which moves exposure to institutional investors such as municipal firefighter pensions.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0016",
+      "quote": "They've set up these special purpose entities, and private equity largely has taken on that debt burden",
+      "concepts": ["Special Purpose Vehicle", "Off-Balance-Sheet Data Center Financing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The stranded cost risk from data centers is a duration mismatch: chips and computing needs may look radically different by 2030, while the steel and power infrastructure built for them lasts 30 to 40 years.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0016",
+      "quote": "the steel and the power infrastructure that we're building to meet today's AI demand is going to be there for the next 30, 40 years",
+      "concepts": ["Stranded Cost", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A permitting bill parked in the US Senate, with votes due Nov. 9, 2026, contains data center provisions requiring them to pay all incremental costs of connecting to the grid.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0019",
+      "quote": "would require data centers to pay, you know, all incremental and other costs associated with hooking up to the grid",
+      "concepts": ["Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even a well-designed large-load tariff leaves indirect costs on others, because data centers compete with IPPs and utilities for labor, materials and equipment, raising prices for substations, copper and generation for everyone.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0019",
+      "quote": "that's pushing up the price of everything across the board",
+      "concepts": ["Large Load Tariff", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Paying all interconnection costs does not insulate other customers, because a data center still buys through wholesale power markets and its demand pushes the market price up for all buyers.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0019",
+      "quote": "you're still competing with with access to wholesale power markets, which end up pushing the price of electric power up",
+      "concepts": ["Large Load Tariff", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity market immediately monetizes short-term supply and demand changes, so fast data center load growth passes straight into auction prices; Slocum says the market monitor estimates tens of billions of dollars in higher capacity prices due to data centers.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0020",
+      "quote": "the market monitor for PJM has estimated tens of billions of dollars in higher capacity prices just because of data centers",
+      "concepts": ["Reliability Pricing Model", "Capacity Market", "Independent Market Monitor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum reads FERC's Order 2000 of December 1999 as deregulating oversight as well as markets, leaving FERC largely a bystander that approves or rejects tariffs after the substantive work is done at the RTO.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0022",
+      "quote": "It wasn't just about deregulation of power markets; it was about deregulation of oversight",
+      "concepts": ["FERC Order 2000", "Regional Transmission Organization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RTO stakeholder processes are so resource-intensive that even a national consumer advocate cannot attend one RTO's meetings and relies on reports from allies, which limits public participation.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0022",
+      "quote": "It is extremely resource intensive to participate in an RTO stakeholder process",
+      "concepts": ["Regional Transmission Organization", "Consumer Advocate"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's independent board was built to be disinterested, but Slocum says this has become a political liability because it is unaccountable to the 65 million people in its footprint; he proposes letting states elect board seats in proportion to load or population.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0023",
+      "quote": "states are allocated rights to elect board seats in proportion to their electricity load, or their population",
+      "concepts": ["PJM Board of Managers", "State Role in RTO Governance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "During its energy crisis in January 2001, California replaced the CAISO board by law and gave the governor the right to appoint all members; Slocum says FERC fought this and lost in federal court, leaving state and market objectives aligned.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0023",
+      "quote": "we're going to vest in the governor of California the right to appoint all of the board members",
+      "concepts": ["California Independent System Operator", "California Electricity Crisis", "State Role in RTO Governance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because Congress never explicitly authorized RTOs, membership is technically voluntary, and the theoretical threat that transmission owners can leave gives them enormous political and operational weight in multi-state RTOs.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0026",
+      "quote": "because Congress never explicitly authorized RTOs, they are technically a voluntary structure",
+      "concepts": ["Regional Transmission Organization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum says FERC shielded energy traders' data during the Western crisis, and that the Enron tapes, released only after Snohomish won a federal court decision, shifted public debate to intentional scarcity created to raise prices.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0028",
+      "quote": "a company intentionally created power shortages for the sole purpose of making electricity scarce",
+      "concepts": ["California Electricity Crisis", "Enron Tapes"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bryan Lee, FERC's former media affairs manager, says FERC staff found the primary cause of the Western crisis was a badly designed market, with drought as a major contributor, and that Snohomish was itself involved and Enron may have lost more than it made.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0033",
+      "quote": "found that the primary cause of the crisis was the bad market structure",
+      "concepts": ["California Electricity Crisis"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lee says California's requirement that utilities buy all their power in the spot market was the flaw most directly behind the crisis, since spot markets were meant to anchor bilateral trade rather than serve as the primary supply source.",
+      "kind": "mechanism",
+      "speaker": "Bryan Lee",
+      "at": "p0035",
+      "quote": "they required -- the utilities to buy all of their power directly from the spot market",
+      "concepts": ["California Electricity Crisis"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum argues that replacing cost-of-service limits on profit with unregulated margins in exchange for accepting risk created perverse incentives and strayed from Federal Power Act mandates, whose Section 201 declares the industry affected with a public interest.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0036",
+      "quote": "the entire electric industry is affected with a public interest",
+      "concepts": ["Federal Power Act", "Cost-of-Service Regulation", "Market-Based Rate Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity is unusually open to gaming because storage remains small relative to other commodities and supply must match demand almost instantly, which creates gaps a company can exploit.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0039",
+      "quote": "the need for almost instantaneous matches between supply and demand create all sorts of gaps and opportunities for exploitation",
+      "concepts": ["Just and Reasonable Standard"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulated utilities draw more scrutiny partly because their finances are public record, while IPP margins such as those of Blackstone's fleet are proprietary, so the visible record of wrongdoing does not measure actual relative conduct.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0041",
+      "quote": "the average policymaker does not have a window into how Blackstone's profit margins are for its IPP fleet",
+      "concepts": ["Independent Power Producer", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulatory capture in state commissions rests on career incentives: regulators may be accommodating because a utility or RTO job can pay about $700,000 a year, a multiple of public service pay.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0044",
+      "quote": "do I want to make $700,000 a year working for a utility or an RTO",
+      "concepts": ["Regulatory Capture", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum says the proposed NextEra acquisition of Dominion would create the world's largest private utility system, and that Dominion's service area has more data center load, including projects under construction, than any other US utility.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0046",
+      "quote": "would create the largest private utility system in the world",
+      "concepts": ["NextEra-Dominion Merger"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum, testifying against the deal, argues NextEra would use Dominion's strong credit and regulated cash flows as a hedge for unregulated data center ventures, while no ring-fencing isolates regulated assets and no mechanism shares profits with Dominion ratepayers.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0047",
+      "quote": "taking in Dominion strong credit and guaranteed cash flows, and use it essentially as a hedge against risk exposure",
+      "concepts": ["NextEra-Dominion Merger", "Ring-Fencing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum reads the 20-something-percent premium NextEra is paying for Dominion's stock as evidence that the buyer expects returns above the market's valuation, which he attributes to shifting risk onto ratepayers.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0047",
+      "quote": "That's why they're paying a 20-something-percent premium on Dominion's stock price",
+      "concepts": ["NextEra-Dominion Merger"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum argues FERC's Section 203 merger review is stuck in the early 2000s, testing mainly effects on market competition, and should add how holding company financial structures create risks to regulated operations.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0048",
+      "quote": "how the holding company financial structure presents risks to regulated structures",
+      "concepts": ["Federal Power Act Section 203", "Utility Holding Company"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before the data center boom, climate risk was already a driving force in higher rates, because wildfire mitigation, storm rebuilds and hardening such as replacing wooden poles with steel are all placed in rate base.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0050",
+      "quote": "electric rates are now reflective of climate risk and mitigation",
+      "concepts": ["Rate Base", "Storm Cost Recovery", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum argues ratepayers now act as a de facto insurance policy against utility climate exposure and that part of this risk should be federalized, with other companies held liable as well.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0051",
+      "quote": "having rate payers serve as essentially a de facto insurance policy against utility risk exposure",
+      "concepts": ["Energy Affordability", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum criticizes DOE's coal emergency orders because some arrived hours before closure at plants around 50 years old with deferred maintenance and no coal piles, given their agreed shutdown dates.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0053",
+      "quote": "literally hours before the plant was slated to be closed",
+      "concepts": ["Federal Power Act Section 202(c)"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slocum says the Trump campaign pledged in an Oct. 1, 2024 Newsweek op-ed that all energy costs, including utilities, would be cut in half within 12 months of taking office.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0060",
+      "quote": "all of your energy costs, including utilities, will be cut in half",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projected US capacity addition from data centers, electrification and EVs",
+      "value": "Equivalent of Japan's entire existing generation capacity within five years",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0011"
+    },
+    {
+      "metric": "Share of S&P 500 value held by a handful of AI companies",
+      "value": "more than a third",
+      "unit": "share of index value",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0014"
+    },
+    {
+      "metric": "AI revenue of major US AI labs last year",
+      "value": "about 600",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0016"
+    },
+    {
+      "metric": "Revenue needed to cover data center infrastructure debt costs in the next couple of years",
+      "value": "more than 2",
+      "unit": "$ trillion",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0016"
+    },
+    {
+      "metric": "Service life of power infrastructure built for AI demand",
+      "value": "30 to 40",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0016"
+    },
+    {
+      "metric": "PJM capacity price increase attributed to data centers by the market monitor",
+      "value": "tens of billions",
+      "unit": "$",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Tyson Slocum",
+      "at": "p0020"
+    },
+    {
+      "metric": "Population in PJM's footprint",
+      "value": "65 million",
+      "unit": "people",
+      "as_of": "2026-10",
+      "region": "PJM",
+      "speaker": "Tyson Slocum",
+      "at": "p0023"
+    },
+    {
+      "metric": "Illustrative pay for a former regulator working at a utility or RTO",
+      "value": "700,000",
+      "unit": "$ per year",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0044"
+    },
+    {
+      "metric": "Premium NextEra is paying on Dominion's stock price",
+      "value": "20-something",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "Dominion service territory",
+      "speaker": "Tyson Slocum",
+      "at": "p0047"
+    },
+    {
+      "metric": "Age of coal plant in Slocum's emergency order example",
+      "value": "50",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0053"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Asset duration mismatch",
+      "explanation": "Compare how long a demand driver may last with how long the assets built for it must be paid for. When chips turn over within years but steel and wires last 30 to 40, the gap is where stranded cost arises, and the question is who holds the long end.",
+      "speaker": "Tyson Slocum",
+      "at": "p0016"
+    },
+    {
+      "name": "Direct versus indirect large-load costs",
+      "explanation": "Split a large load's cost into what a tariff can assign (interconnection, transmission, some generation) and what it cannot (competition for labor and equipment, higher wholesale and capacity prices). A tariff that covers the first set can still raise everyone's bill through the second.",
+      "speaker": "Tyson Slocum",
+      "at": "p0019"
+    },
+    {
+      "name": "Disinterested versus accountable governance",
+      "explanation": "An RTO board insulated from local outcomes can optimize efficiency, but has no political accountability when prices jump. Allocating board seats to states by load or population trades some independence for alignment between state and market objectives.",
+      "speaker": "Tyson Slocum",
+      "at": "p0023"
+    },
+    {
+      "name": "Regulated utility as a parent's hedge",
+      "explanation": "In a merger, read the regulated subsidiary as a financial tool of the parent. Its credit and steady cash flows support the parent's unregulated risk taking, so unless ring-fencing or profit sharing exists, ratepayers carry risk while shareholders keep the reward.",
+      "speaker": "Tyson Slocum",
+      "at": "p0047"
+    },
+    {
+      "name": "Ratepayers as de facto insurers",
+      "explanation": "When every storm rebuild and hardening project goes into rate base, customers function as an insurance pool for climate exposure. Asking who should bear that risk reframes a rate case as a question of risk allocation.",
+      "speaker": "Tyson Slocum",
+      "at": "p0051"
+    },
+    {
+      "name": "Transparency bias in judging utility models",
+      "explanation": "Regulated utilities produce paper trails and IPPs do not, so more documented wrongdoing among utilities may reflect visibility rather than behavior. Compare models only after adjusting for what each is required to disclose.",
+      "speaker": "Tyson Slocum",
+      "at": "p0041"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Chips and computing power needed for LLM models in October 2026 will look radically different by October 2030.",
+      "speaker": "Tyson Slocum",
+      "at": "p0016",
+      "quote": "is going to look radically different in October of 2030",
+      "deadline": "2030-10"
+    },
+    {
+      "text": "If Democrats secure some control of Congress in the 2026 election, there will be significant scrutiny of executive branch actions that raise consumer costs.",
+      "speaker": "Tyson Slocum",
+      "at": "p0053",
+      "quote": "you're going to see significant scrutiny of executive branch abuses",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "States within RTOs such as PJM will ultimately have to take an active role in RTO governance.",
+      "speaker": "Tyson Slocum",
+      "at": "p0023",
+      "quote": "states within an RTO are going to have to play a role in active PJM governance",
+      "deadline": null
+    },
+    {
+      "text": "The recusal question over the Virginia commission chairman, a former NextEra executive, could become part of judicial review, depending on the commission's vote.",
+      "speaker": "Tyson Slocum",
+      "at": "p0050",
+      "quote": "could be subject to part of a judicial review process",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cause of the 2000-01 Western energy crisis",
+      "position": "Manipulation caused the crisis, as the Enron tapes showed by revealing intentional shortages.",
+      "against": "The FERC staff view, defended by Bryan Lee, that bad market structure and drought were primary.",
+      "speaker": "Tyson Slocum",
+      "at": "p0028"
+    },
+    {
+      "topic": "Cause of the 2000-01 Western energy crisis",
+      "position": "Bad market design, drought and the mandated spot market purchases were the main causes, and Snohomish was itself involved in the conduct.",
+      "against": "Slocum's claim that manipulation was the cause and that Snohomish's exposure of the tapes settles it.",
+      "speaker": "Bryan Lee",
+      "at": "p0033"
+    },
+    {
+      "topic": "Who is responsible for California's market design",
+      "position": "FERC is to blame because it approved every design as just and reasonable and granted market-based rate authority to all sellers.",
+      "against": "Lee's view that the fault lies with market design as such.",
+      "speaker": "Tyson Slocum",
+      "at": "p0034"
+    },
+    {
+      "topic": "Who is responsible for California's market design",
+      "position": "Commissioners disliked the design and deferred to California, so FERC's fault is failing to act for months while state officials kept the spot mandate.",
+      "against": "Slocum's view that FERC bears blame for approving the design.",
+      "speaker": "Bryan Lee",
+      "at": "p0035"
+    },
+    {
+      "topic": "Whether competition produces just and reasonable rates",
+      "position": "Competition can bring benefits but does not automatically produce just and reasonable rates, and it depends on participants not gaming the system.",
+      "against": "The FERC market-based rate premise, and Lee's reply that it works if the market is designed properly.",
+      "speaker": "Tyson Slocum",
+      "at": "p0042"
+    },
+    {
+      "topic": "Data center demand projections",
+      "position": "Projections are unrealistic and rest on speculation and AI valuations.",
+      "against": "A private equity executive's chart showing the US must add Japan's generating capacity in five years.",
+      "speaker": "Tyson Slocum",
+      "at": "p0011"
+    },
+    {
+      "topic": "Standard for FERC merger review",
+      "position": "Section 203 review should go beyond competition to cover holding company financial risks to regulated utilities.",
+      "against": "FERC's existing merger guidelines, focused on competitive effects.",
+      "speaker": "Tyson Slocum",
+      "at": "p0048"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Stranded Cost",
+    "Large Load Tariff",
+    "Large Load Rate Impact",
+    "Large Load Interconnection",
+    "Reliability Pricing Model",
+    "Capacity Market",
+    "Independent Market Monitor",
+    "Regional Transmission Organization",
+    "FERC Order 2000",
+    "PJM Board of Managers",
+    "California Electricity Crisis",
+    "California Independent System Operator",
+    "Federal Power Act",
+    "Federal Power Act Section 203",
+    "Federal Power Act Section 202(c)",
+    "Just and Reasonable Standard",
+    "Market-Based Rate Authority",
+    "Cost-of-Service Regulation",
+    "Vertically Integrated Utility",
+    "Independent Power Producer",
+    "NextEra-Dominion Merger",
+    "Ring-Fencing",
+    "Utility Holding Company",
+    "Public Utility Holding Company Act of 1935",
+    "Postage Stamp Allocation",
+    "Rate Base",
+    "Storm Cost Recovery",
+    "Energy Affordability",
+    "Special Purpose Vehicle",
+    "Consumer Advocate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Office of Public Participation",
+      "definition": "A FERC office authorized in 1978 and set up decades later that does outreach to communities and helps the public take part in FERC proceedings.",
+      "aliases": ["FERC Office of Public Participation", "OPP"]
+    },
+    {
+      "name": "Intervenor Compensation",
+      "definition": "Payment of public interest parties' costs of participating in regulatory proceedings, which the Federal Power Act allows FERC to provide but does not require.",
+      "aliases": ["intervener compensation"]
+    },
+    {
+      "name": "Regulatory Capture",
+      "definition": "The tendency of regulators to favor the firms they oversee, for example because of the prospect of lucrative later employment.",
+      "aliases": []
+    },
+    {
+      "name": "Enron Tapes",
+      "definition": "Recordings of Enron traders made public after a federal court decision won by Snohomish, which changed public understanding of the Western energy crisis.",
+      "aliases": []
+    },
+    {
+      "name": "State Role in RTO Governance",
+      "definition": "Giving states formal power over an RTO's board, such as electing seats by load or population, as California did by having its governor appoint the CAISO board.",
+      "aliases": ["state-elected RTO board seats"]
+    },
+    {
+      "name": "Off-Balance-Sheet Data Center Financing",
+      "definition": "Funding data center buildouts through special purpose entities and private credit so that the debt does not appear on the AI or hyperscale company's balance sheet.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    { "name": "Tyson Slocum", "kind": "person" },
+    { "name": "Bryan Lee", "kind": "person" },
+    { "name": "Public Citizen", "kind": "organization" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "California ISO", "kind": "market" },
+    { "name": "NextEra Energy", "kind": "company" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "Public Service Electric and Gas", "kind": "company" },
+    { "name": "Enron", "kind": "company" },
+    { "name": "Snohomish County Public Utility District", "kind": "organization" },
+    { "name": "Blackstone", "kind": "company" },
+    { "name": "Virginia State Corporation Commission", "kind": "agency" },
+    { "name": "Federal Power Act", "kind": "law" },
+    { "name": "California Electricity Crisis", "kind": "event" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "PJM market monitor estimates of data center effects on capacity prices",
+      "author": "PJM market monitor",
+      "at": "p0020"
+    },
+    {
+      "kind": "report",
+      "title": "FERC staff investigation of the Western energy crisis",
+      "author": "FERC staff",
+      "at": "p0033"
+    },
+    {
+      "kind": "other",
+      "title": "FERC Order 2000",
+      "author": "FERC",
+      "at": "p0022"
+    },
+    {
+      "kind": "other",
+      "title": "Enron tapes",
+      "author": null,
+      "at": "p0028"
+    },
+    {
+      "kind": "other",
+      "title": "Slocum initial testimony on NextEra-Dominion at the Virginia commission",
+      "author": "Tyson Slocum",
+      "at": "p0046"
+    },
+    {
+      "kind": "other",
+      "title": "Newsweek op-ed by the Trump campaign, Oct. 1, 2024",
+      "author": "Donald Trump campaign",
+      "at": "p0060"
+    }
+  ],
+  "open_questions": [
+    "How much announced data center load has a real client, and how could regulators screen speculative projects before committing long-lived assets?",
+    "Who pays for stranded grid assets if the AI investment thesis fails, given that tariffs cover only direct costs?",
+    "Can large-load tariffs address indirect costs such as equipment inflation and higher capacity prices at all?",
+    "Would state-elected RTO board seats improve accountability, or would they import state politics into market design?",
+    "Will FERC broaden its Section 203 test to cover holding company financial risk in NextEra-Dominion?",
+    "How should climate hardening costs be split between ratepayers, federal funds and other liable companies?",
+    "Was the Western energy crisis primarily manipulation or market design, and how should that history inform today's spot versus long-term contract debate in PJM?"
+  ]
+}

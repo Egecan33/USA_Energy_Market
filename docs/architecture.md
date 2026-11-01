@@ -9,7 +9,8 @@ machine-checkable evidence sits behind the prose.
 ## Principles
 
 1. **Raw is immutable.** `data/transcripts/`, `data/text/`, and `data/catalog/` are
-   written only by `kb`. Agents never edit them.
+   written only by `kb`. Agents never edit them. One command changes stored text:
+   `kb transcripts recorrect` respells transcripts, and it skips any with an extraction.
 2. **Extract, then render.** Agents write structured JSON to `data/mined/`. `kb render`
    turns it into notes, so layout is uniform and can change without re-mining.
 3. **Every claim has provenance.** A claim cites a source note, and a podcast claim
@@ -125,6 +126,21 @@ Transcript tiers, tried in order, keeping the first that passes the quality gate
 
 The gate requires at least 0.5 words per second of audio when the duration is known,
 and at least 500 words otherwise. Paywalled pages are skipped, never bypassed.
+
+Every tier applies `registry/asr_corrections.yaml` as it saves a transcript, so publisher
+text that spells CAISO as "Kaiso" is repaired like an engine's. The stored text, the search
+index and the quote gate therefore read one spelling. Rules change the words of a segment and
+never its speaker, timing or place. The transcript's `corrections` field holds a fingerprint of
+the rules that ran, and `kb transcripts recorrect` brings older transcripts up to the current
+rules, leaving alone any that have an extraction, because its quotes were checked against that
+text. Follow it with `kb render run` and `kb search index`.
+
+`kb asr run --shard I/N` lets N processes share the queue. A shard takes the selection
+positions where `position % N == I`, counted over the whole selection, so an episode stays in
+one shard as others finish. Each shard has its own lock, in-flight marker and part files.
+Runs that could reach for one episode refuse each other, so a run with no flag waits for every
+shard, and N cannot change while a shard is alive. Any run that starts clears up after dead
+ones, so a crash is still counted if N changes in between.
 
 ### Papers and reports
 

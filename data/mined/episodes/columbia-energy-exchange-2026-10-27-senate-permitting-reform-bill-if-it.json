@@ -1,0 +1,596 @@
+{
+  "episode_id": "columbia-energy-exchange-2026-10-27-senate-permitting-reform-bill-if-it",
+  "one_liner": "CGEP scholars argue BAAJA would make federal approvals faster and harder to reverse, mostly by cutting worst-case delays, while bill savings stay conditional and arrive years after households start paying.",
+  "summary": "Bill Loveless and three Center on Global Energy Policy scholars test whether the Senate's Bipartisan American Affordability and Jobs Act would work, not just what it contains. All three support the bill, arguing that load growth, rising prices and permit reversals by both parties have created a rare political opening. Robin Millican explains that NEPA is a process law, then walks through the bill's front-end changes (firm deadlines, narrower scope, more categorical exclusions) and back-end changes (a 150-day filing window instead of six years, tighter standing, no vacatur for NEPA defects alone). The net effect moves accountability from proving compliance before construction to punishing substantive harm afterward. Jack Andreasen Cavanaugh shows that the Clean Water Act and Endangered Species Act changes shift leverage from states and wildlife agencies, while tribes get a firmer floor but less leverage in any single review. Noah Kaufman says the direction of supply and price effects is safe to claim but the magnitude is not, because nobody knows how much these barriers actually hold back building. Millican adds that new poles and wires reach the rate base years before savings appear, though grid-enhancing technology and large-load cost assignment can blunt the hit. She details the transmission package and the 20 MW computational-load floor, which leaves wholesale energy and capacity price effects unaddressed. Kaufman argues that the bill is not a climate policy centerpiece but subtracts nothing of real value from a climate portfolio. Millican and Kaufman flag the permit-certainty sections, including possible regulatory immunity and damages of 50 to 100 percent of construction costs, as the language most in need of repair. Cavanaugh lays out what would have to be true for waiting until a later Congress to beat this deal, and reports from his 144-project tool that savings concentrate in bad cases and in transmission.",
+  "why_it_matters": "This is a scholar-level reading of the leading 2026 federal permitting vehicle, timed for a lame-duck vote. It separates what the bill reaches (federal review, litigation, FERC siting, cost allocation, queue rules) from what it leaves alone (state and local approvals, supply chains, financing, PJM wholesale and capacity price effects). Anyone modelling transmission timelines, large-load tariffs or permit risk gets a provision-level map, with specific deadlines and thresholds to track if text changes. The authors work at a center that published the analysis and generally favor the bill, so treat the conclusions as an informed but interested reading.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "project-finance-development",
+    "retail-affordability"
+  ],
+  "guests": [
+    { "name": "Robin Millican", "role": "Scholar", "org": "Center on Global Energy Policy, Columbia University" },
+    { "name": "Noah Kaufman", "role": "Scholar", "org": "Center on Global Energy Policy, Columbia University" },
+    { "name": "Jack Andreasen Cavanaugh", "role": "Scholar", "org": "Center on Global Energy Policy, Columbia University" }
+  ],
+  "sections": [
+    { "at": "00:00:03", "title": "Framing: speed and certainty, and who pays", "summary": "Loveless sets out the CGEP finding that approvals become faster but harder to reverse, with leverage moving to applicants and accountability moving after construction." },
+    { "at": "00:00:14", "title": "Why the guests back acting now", "summary": "Record sales, rising prices, data center growth, NERC peak forecasts and security concerns make the case, and the bill is framed as the product of years of failed attempts." },
+    { "at": "00:00:36", "title": "Why the politics changed", "summary": "Load growth, permit reversals by both parties and the scaled-back IRA credits make permit durability and lower soft costs useful to both sides." },
+    { "at": "00:00:42", "title": "NEPA and the bill's front-end and back-end changes", "summary": "Millican explains NEPA as a process law, then the deadlines, scope limits, categorical exclusions, 150-day window, standing rules and loss of vacatur for NEPA-only defects." },
+    { "at": "00:00:56", "title": "Avoiding federal review and the dark matter debate", "summary": "The Crux survey and the argument over the 99 percent statistic show why the true cost of NEPA is hard to measure." },
+    { "at": "00:01:10", "title": "Clean Water Act and ESA leverage", "summary": "Section 401 denial and condition rules tighten, with special nine-month limits for interstate gas pipelines and transmission, while ESA consultation shortens and the jeopardy standard stays." },
+    { "at": "00:01:20", "title": "Tribes and Section 106", "summary": "Tribes gain statutory recognition and funding authorizations but lose leverage through optional consultation, the 30-day window and agency closure discretion." },
+    { "at": "00:01:28", "title": "Economists' letter and affordability timing", "summary": "Kaufman reads the letter as consensus but declines to size benefits, and Millican explains why rate-base costs precede savings and which provisions soften that." },
+    { "at": "00:01:50", "title": "Transmission package and what it cannot reach", "summary": "Four linked changes on planning, siting, cost allocation and existing capacity are described, plus queue rules, while state approvals, supply chains and financing remain outside the bill." },
+    { "at": "00:02:04", "title": "Data center ratepayer floor", "summary": "The 20 MW covered-load rule, exit fees and transmission pricing are explained, along with the wholesale price gap and the risk of pushing load behind the meter." },
+    { "at": "00:02:12", "title": "Climate portfolio framing", "summary": "Kaufman uses a Thanksgiving dinner analogy to argue that the bill adds enabling policy without emissions policy and subtracts little of value." },
+    { "at": "00:02:26", "title": "Permit certainty and forever permits", "summary": "Millican separates a real problem from an overstated label, and flags full-capacity interference language, undefined improper denial, and uncapped damages." },
+    { "at": "00:02:40", "title": "Lame-duck politics and the wait-for-a-better-deal logic tree", "summary": "Cavanaugh avoids a vote forecast but lists what must be true for a later Congress to deliver a better deal." },
+    { "at": "00:02:48", "title": "Interactive permitting tool results", "summary": "A 144-project back-cast finds savings concentrated in bad cases and transmission, and notes that today's deadlines are often missed." },
+    { "at": "00:02:56", "title": "One change each would make", "summary": "Millican and Kaufman would revisit permit certainty, and Cavanaugh would make state and tribal resources concrete." }
+  ],
+  "claims": [
+    {
+      "text": "CGEP's analysis finds BAAJA changes how quickly energy infrastructure is approved and built rather than what gets built: federal approvals become faster to obtain but harder to reverse.",
+      "kind": "opinion",
+      "speaker": "Bill Loveless",
+      "at": "00:00:03",
+      "quote": "federal approvals would become faster to obtain, but harder to reverse",
+      "concepts": ["Bipartisan American Affordability and Jobs Act", "Project Certainty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NEPA is a process law covering major federal actions, from projects on federal land to projects with federal financial support, and it does not require any particular environmental outcome.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:00:42",
+      "quote": "it doesn't require any particular environmental outcome",
+      "concepts": ["National Environmental Policy Act", "Federal Permitting Nexus"],
+      "confidence": "high"
+    },
+    {
+      "text": "The most extensive NEPA review, the environmental impact statement, can reach 10,000 pages; these reviews once took four to five years and recently take about two.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:42",
+      "quote": "More recently, those reviews are down to about two years",
+      "concepts": ["National Environmental Policy Act", "Environmental Impact Statement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA's front-end NEPA changes set firm record-of-decision deadlines, codifying court decisions and executive actions, and add categorical exclusions for projects where the federal stake is minor and non-controlling, such as a loan guarantee.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:00:42",
+      "quote": "if you give a project a loan guarantee, it would exclude those types of projects from the review",
+      "concepts": ["National Environmental Policy Act", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA replaces the six-year Administrative Procedure Act limit on NEPA suits with a 150-day filing window, and limits standing to parties who filed a substantive comment during review and can state specific harms.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:00:42",
+      "quote": "It would say it's 150 days to file",
+      "concepts": ["National Environmental Policy Act", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under BAAJA, courts could only order an agency to fix a deficient NEPA review while the project proceeds; vacatur stays available for violations of substantive statutes such as the Endangered Species Act and Clean Water Act.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:04",
+      "quote": "be able to tell an agency to fix a deficient review while that project moves forward",
+      "concepts": ["National Environmental Policy Act", "Endangered Species Act", "Clean Water Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a Crux survey of about 50 project developers, 80 percent said they deliberately try to avoid federal reviews, which Millican reads as evidence of perceived scope and litigation risk.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:56",
+      "quote": "80% of respondents in that survey said that they deliberately try and avoid federal reviews",
+      "concepts": ["Federal Permitting Nexus", "National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The statistic that 99 percent of projects get a categorical exclusion or environmental assessment understates NEPA's burden, because its denominator includes many routine federal actions and it cannot count projects that never entered the pipeline.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:00:56",
+      "quote": "You don't even know how many projects never even decided to get into the pipeline",
+      "concepts": ["National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean Water Act Section 401 denials are rare: of about 7,500 state decisions from 2023 to 2025, about 0.8 percent were denials and 67 percent were approvals with conditions, so conditions are the main source of state leverage.",
+      "kind": "number",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:10",
+      "quote": "Less than 1%, about 0.8% were denials and 67% were approvals with conditions",
+      "concepts": ["Clean Water Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA would allow a Section 401 denial only on clear and convincing evidence that no condition would work, require conditions to be the least burdensome option, and for interstate gas pipelines and transmission lines cap review at nine months and limit it to direct discharges.",
+      "kind": "mechanism",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:10",
+      "quote": "the review under section 401 is capped at nine months and is also limited to direct discharges",
+      "concepts": ["Clean Water Act", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once FERC holds a usable transmission backstop, Section 401 would be a state's last way to block an interstate line, which is why the bill closes that path as well.",
+      "kind": "mechanism",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:10",
+      "quote": "401 would become the last way for a state to block an interstate pipeline",
+      "concepts": ["Clean Water Act", "Backstop Siting Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA cuts formal Endangered Species Act consultation from 90 to 60 days and leaves the jeopardy standard unchanged; since the median formal consultation already runs about 60 days, the limit mainly binds the slow tail.",
+      "kind": "mechanism",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:10",
+      "quote": "the median formal consultations under ESA generally run about 60 days",
+      "concepts": ["Endangered Species Act", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Section 106 of the National Historic Preservation Act covers about 120,000 projects a year, about 2,000 of which end in an adverse-effect finding; the consultation is procedural, gives no veto and has no statutory deadline, so reviews can run for several years.",
+      "kind": "fact",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:20",
+      "quote": "about 120,000 projects are reviewed each year, and about 2,000 of those result in a finding of adverse effects",
+      "concepts": ["National Historic Preservation Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA names tribes in Section 106 and authorizes $20 million a year for tribal databases and up to $200 million a year for the Historic Preservation Fund, but it makes consultation on identifying properties optional and lets a party that misses a 30-day comment window be bypassed.",
+      "kind": "mechanism",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:20",
+      "quote": "consultation on identifying historic properties becomes optional",
+      "concepts": ["National Historic Preservation Act", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under BAAJA, an agency can close an NHPA review by finding the harm would not make a property ineligible for the national register, or at its sole discretion that other considerations outweigh preservation; most visual effects are excluded and the court remedy is remand to the agency.",
+      "kind": "mechanism",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:20",
+      "quote": "This bill also excludes most visual effects",
+      "concepts": ["National Historic Preservation Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Economists can safely say BAAJA should unleash supply and push prices down over time, but nobody can yet say by how much, because it is unknown how far these specific barriers hold back building.",
+      "kind": "opinion",
+      "speaker": "Noah Kaufman",
+      "at": "00:01:32",
+      "quote": "the only way we're going to figure that out is to run the experiment",
+      "concepts": ["Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Households may pay before they benefit because new infrastructure enters the rate base and can reach them through cost allocation years before the lower costs it enables show up.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:40",
+      "quote": "that will get added to the rate base that will get passed on potentially to households",
+      "concepts": ["Rate Base", "Cost Shifting", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "high"
+    },
+    {
+      "text": "Millican cites a Proceedings of the National Academy of Sciences estimate that wider deployment of advanced conductors could save about $180 billion by 2050, as evidence that grid-enhancing provisions can matter in the short to medium term.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:01:40",
+      "quote": "advanced conductors could save something on the order of $180 billion by 2050",
+      "concepts": ["Advanced Conductor", "Grid-Enhancing Technology", "Dynamic Line Rating"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Natural Gas Act gives pipelines stronger federal siting and eminent domain authority than transmission lines have, and FERC's transmission backstop has never been used because it depended on a DOE needs study, DOE corridor designation and a developer willing to cross state regulators.",
+      "kind": "fact",
+      "speaker": "Robin Millican",
+      "at": "00:01:50",
+      "quote": "that's why that backstop siding authority has never been used",
+      "concepts": ["Backstop Siting Authority", "National Interest Electric Transmission Corridor", "National Transmission Needs Study", "Federal Power Act Section 216"],
+      "confidence": "high"
+    },
+    {
+      "text": "BAAJA's transmission package has four linked parts: durable regional and interregional planning, a usable FERC backstop without the DOE corridor step and with parallel state and federal processing, clear cost allocation rules, and incentives to get more capacity from existing infrastructure.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:50",
+      "quote": "it removes that basically corridor designation step in the Department of Energy",
+      "concepts": ["Regional Transmission Planning", "Interregional Transmission Planning", "Backstop Siting Authority", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA would direct integrated forecasting of generation, transmission and demand, and create planned interconnection locations with published upfront connection cost estimates so developers can choose sites with predictable costs.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:50",
+      "quote": "there are upfront estimates of connection costs that are published",
+      "concepts": ["Interconnection", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA would codify the cluster studies of FERC Order 2023, require meaningful non-refundable deposits to enter the queue, and mandate AI and automation for standardizing studies, against a queue wait now expected to exceed five years.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:58",
+      "quote": "getting in line, you expect a five-year plus delay",
+      "concepts": ["FERC Order 2023", "Cluster Study", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even if passed, BAAJA leaves state and local project approvals, supply chain constraints and financing challenges unresolved, so it cannot address every grid bottleneck.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:01:58",
+      "quote": "you're still going to have issues with state and local project approvals",
+      "concepts": ["Interconnection Queue", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA bars utilities from passing the incremental generation, storage, transmission and distribution costs of covered computational loads above 20 MW to other customers, requires financial assurances and exit fees, and directs FERC to have large loads pay incremental as well as embedded transmission costs.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:04",
+      "quote": "large loads pay not just embedded costs, but also incremental transmission costs",
+      "concepts": ["Computational Load", "Ratepayer Protection Act", "Exit Fee", "Embedded Cost Pricing", "Incremental Cost Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA's data center protection mainly covers utilities' direct costs, so in markets like PJM data centers can still raise household bills through wholesale energy and capacity prices.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:04",
+      "quote": "data centers can also raise household bills through wholesale energy and capacity prices",
+      "concepts": ["Large Load Rate Impact", "PJM Interconnection", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charging data centers both embedded and incremental costs could exceed the cost they impose and push them behind the meter, which would remove shared grid investment and could raise emissions if they build dedicated gas.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:02:04",
+      "quote": "they just decide it's easier to build behind the meter",
+      "concepts": ["Behind-the-Meter Gas Generation", "Speed to Power", "Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA is a climate step forward because it eases building of clean resources without removing anything of real value, since blocking fossil projects does little to move global production or emissions and imposes real local costs.",
+      "kind": "opinion",
+      "speaker": "Noah Kaufman",
+      "at": "00:02:12",
+      "quote": "really not effective at moving the needle when it comes to global production or emissions",
+      "concepts": ["Bipartisan American Affordability and Jobs Act", "Carbon Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BAAJA restricts revocation, suspension, amendment or interference with covered permits, subject to exceptions such as fraud, material breach, court order or urgent harm based on new information.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:26",
+      "quote": "fraud, a material breach, a court order, or certain urgent harms based on new information",
+      "concepts": ["Project Certainty", "Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill's bar on interfering with a project operating at full capacity could be read to reach methane, air pollution, noise or worker safety rules, creating an inadvertent regulatory immunity.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:02:26",
+      "quote": "an inadvertent regulatory immunity provision",
+      "concepts": ["Project Certainty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The disparate-treatment provision lets sponsors sue on a pattern measured against a five-year baseline, with damages of 50 to 100 percent of construction costs not subject to appropriation, but it does not define an improper denial, so a legitimate policy change may look like bias.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:26",
+      "quote": "damages to be paid 50 to 100% of construction costs",
+      "concepts": ["Disparate Treatment Claim", "Project Certainty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cavanaugh's back-cast of 144 projects (141 historical, three in process) across gas pipelines, geothermal, onshore and offshore wind, solar and transmission finds BAAJA's largest savings in bad cases with missed deadlines and post-permit litigation.",
+      "kind": "number",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:48",
+      "quote": "you see the most savings in the bad cases",
+      "concepts": ["Bipartisan American Affordability and Jobs Act", "National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission shows some of the largest timeline gains in the CGEP tool, largely because of FERC authority to site lines when states do not act.",
+      "kind": "opinion",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:48",
+      "quote": "Transmission has some of the largest gains in timeline savings",
+      "concepts": ["Backstop Siting Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Existing permitting deadlines are not enforced as written: a Bipartisan Policy Center analysis cited on air found that only 39 percent of environmental impact statements finished from 2023 to 2025 met the two-year NEPA limit.",
+      "kind": "number",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:48",
+      "quote": "only 39% of those EIAs finished since they had met from 2023 to 2025",
+      "concepts": ["National Environmental Policy Act", "Environmental Impact Statement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Waiting for a Democratic trifecta in 2028 would lose about three years, two of waiting and at least one of agency implementation, and still requires 60 Senate votes or a filibuster change; Democrats held a trifecta before without passing permitting reform.",
+      "kind": "opinion",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:40",
+      "quote": "by that time you have essentially lost three years",
+      "concepts": ["Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Data center share of grid electricity consumption", "value": "about 4 to 5", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "Robin Millican", "at": "00:00:14" },
+    { "metric": "NERC projected summer peak demand growth, 2025 to 2035", "value": "224", "unit": "GW", "as_of": "2025", "region": "US", "speaker": "Robin Millican", "at": "00:00:14" },
+    { "metric": "Maximum length of the most extensive NEPA environmental impact statements", "value": "10,000", "unit": "pages", "as_of": "2026", "region": "US", "speaker": "Robin Millican", "at": "00:00:42" },
+    { "metric": "NEPA review time, past peak", "value": "4 to 5", "unit": "years", "as_of": null, "region": "US", "speaker": "Robin Millican", "at": "00:00:42" },
+    { "metric": "NEPA review time, recent", "value": "about 2", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Robin Millican", "at": "00:00:42" },
+    { "metric": "Current statute of limitations for NEPA suits under the APA", "value": "6", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Robin Millican", "at": "00:00:42" },
+    { "metric": "Proposed BAAJA filing window for NEPA suits", "value": "150", "unit": "days", "as_of": "2026-10", "region": "US", "speaker": "Robin Millican", "at": "00:00:42" },
+    { "metric": "Developers in Crux survey saying they deliberately avoid federal review", "value": "80", "unit": "percent of about 50 respondents", "as_of": null, "region": "US", "speaker": "Robin Millican", "at": "00:00:56" },
+    { "metric": "Projects receiving a categorical exclusion or environmental assessment, as cited by NEPA defenders", "value": "99", "unit": "percent", "as_of": null, "region": "US", "speaker": "Robin Millican", "at": "00:00:56" },
+    { "metric": "State Clean Water Act Section 401 decisions studied", "value": "about 7,500", "unit": "decisions", "as_of": "2025", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Section 401 decisions that were denials, 2023 to 2025", "value": "about 0.8", "unit": "percent", "as_of": "2025", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Section 401 decisions that were approvals with conditions, 2023 to 2025", "value": "67", "unit": "percent", "as_of": "2025", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Proposed Section 401 review cap for interstate gas pipelines and transmission", "value": "9", "unit": "months", "as_of": "2026-10", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Formal ESA consultation deadline, current and proposed", "value": "90 to 60", "unit": "days", "as_of": "2026-10", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Median formal ESA consultation length", "value": "about 60", "unit": "days", "as_of": "2026", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:10" },
+    { "metric": "Projects reviewed under NHPA Section 106", "value": "about 120,000", "unit": "projects per year", "as_of": "2026", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:20" },
+    { "metric": "Section 106 reviews with an adverse-effect finding", "value": "about 2,000", "unit": "projects per year", "as_of": "2026", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:20" },
+    { "metric": "Authorized funding for tribal databases", "value": "20", "unit": "million USD per year", "as_of": "2026-10", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:20" },
+    { "metric": "Authorized Historic Preservation Fund", "value": "up to 200", "unit": "million USD per year", "as_of": "2026-10", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:01:20" },
+    { "metric": "Estimated advanced conductor savings by 2050", "value": "180", "unit": "billion USD", "as_of": "2050", "region": "US", "speaker": "Robin Millican", "at": "00:01:40" },
+    { "metric": "Covered computational load threshold", "value": "more than 20", "unit": "MW", "as_of": "2026-10", "region": "US", "speaker": "Robin Millican", "at": "00:02:04" },
+    { "metric": "Expected wait in the interconnection queue", "value": "more than 5", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Robin Millican", "at": "00:01:58" },
+    { "metric": "Disparate-treatment damages share of construction costs", "value": "50 to 100", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Robin Millican", "at": "00:02:26" },
+    { "metric": "Baseline period for disparate-treatment claims", "value": "5", "unit": "years", "as_of": "2026-10", "region": "US", "speaker": "Robin Millican", "at": "00:02:26" },
+    { "metric": "Projects in CGEP interactive permitting tool", "value": "144", "unit": "projects", "as_of": "2026-10", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:02:48" },
+    { "metric": "Environmental impact statements meeting the two-year NEPA limit, 2023 to 2025", "value": "39", "unit": "percent", "as_of": "2025", "region": "US", "speaker": "Jack Andreasen Cavanaugh", "at": "00:02:48" },
+    { "metric": "Senate votes needed", "value": "60", "unit": "votes", "as_of": "2026-10", "region": "US", "speaker": "Bill Loveless", "at": "00:00:03" }
+  ],
+  "mental_models": [
+    {
+      "name": "Precaution versus punish-harm permitting",
+      "explanation": "Permitting regimes differ on when compliance is tested. The status quo asks a project to show compliance before construction. BAAJA presumes compliance and relies on suits under substantive statutes afterward. Assess any reform by asking where accountability sits in time, not by counting pages or days.",
+      "speaker": "Robin Millican",
+      "at": "00:01:04"
+    },
+    {
+      "name": "Tail versus median deadlines",
+      "explanation": "A statutory deadline set near the current median changes little in the typical case and a lot in the slow tail. ESA consultation is the example: the median is about 60 days and the new limit is 60. To size a reform, compare the deadline with the distribution of outcomes, not with the old limit.",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:10"
+    },
+    {
+      "name": "Denominator and dark matter tests for permitting statistics",
+      "explanation": "Before accepting a share-of-projects statistic, ask what the denominator includes and what it cannot see. Routine federal actions inflate the easy share, and projects abandoned before filing never appear, so published completion rates can understate a process's real cost.",
+      "speaker": "Robin Millican",
+      "at": "00:00:56"
+    },
+    {
+      "name": "Firmer floor, lower ceiling",
+      "explanation": "A reform can protect a party's standing against rollback while reducing what it can extract in any single case. Tribes under BAAJA are named in statute with funding and definitions, but consultation is optional and windows are short. Separate the party's durable rights from its case-level leverage.",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:01:20"
+    },
+    {
+      "name": "Climate portfolio test",
+      "explanation": "Judge a non-climate energy bill by what it adds to and subtracts from the climate policy portfolio you want, not by whether it is the centerpiece. Emissions policy is the turkey and enabling policy is the side dishes, so a bill with only sides can still be a net step forward.",
+      "speaker": "Noah Kaufman",
+      "at": "00:02:12"
+    },
+    {
+      "name": "What you would have to believe",
+      "explanation": "Test a wait-for-a-better-deal strategy by listing every condition it needs in order: winning both chambers, reaching 60 Senate votes, getting a signature, then waiting out agency implementation. Compare the joint outcome and lost years with the deal on the table.",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:40"
+    },
+    {
+      "name": "Spend money to make money on the grid",
+      "explanation": "Infrastructure investment raises rate base first and lowers delivered cost later, so a build-out policy can raise bills during the same period that it is justified by affordability. Promised savings need a timeline and a cost allocation rule attached.",
+      "speaker": "Robin Millican",
+      "at": "00:01:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NERC projects about 224 GW of US summer peak demand growth between 2025 and 2035.",
+      "speaker": "Robin Millican",
+      "at": "00:00:14",
+      "quote": "224 gigawatts of summer peak demand growth will occur between 2025 and 2035",
+      "deadline": "2035"
+    },
+    {
+      "text": "Forecasts cited by Millican show data centers growing from about 4 to 5 percent of grid electricity consumption to triple or quadruple that share within five years.",
+      "speaker": "Robin Millican",
+      "at": "00:00:14",
+      "quote": "they could be triple or quadruple that amount within the next five years",
+      "deadline": "2031"
+    },
+    {
+      "text": "Kaufman expects no emissions-focused federal climate policy anytime soon, with or without BAAJA.",
+      "speaker": "Noah Kaufman",
+      "at": "00:02:12",
+      "quote": "we're not going to have them anytime soon with or without this bill",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether NEPA is a large problem",
+      "position": "The 99 percent easy-review figure says little, because routine actions swell the denominator and abandoned projects are invisible.",
+      "against": "Proponents of keeping NEPA as it is, who argue that 99 percent of projects get a categorical exclusion or environmental assessment",
+      "speaker": "Robin Millican",
+      "at": "00:00:56"
+    },
+    {
+      "topic": "Whether BAAJA creates forever permits",
+      "position": "There is a real drafting problem, but the term overstates what the bill does and the problem is inartful language rather than a design for permanent immunity.",
+      "against": "Critics who warn that the bill creates forever permits binding future administrations",
+      "speaker": "Robin Millican",
+      "at": "00:02:26"
+    },
+    {
+      "topic": "Damages for disparate treatment",
+      "position": "Damages should be tied to actual demonstrated losses instead of a guaranteed 50 to 100 percent of construction costs, uncapped and not subject to appropriation.",
+      "against": "The damages design in BAAJA's permit certainty title",
+      "speaker": "Robin Millican",
+      "at": "00:02:26"
+    },
+    {
+      "topic": "Climate case against the bill",
+      "position": "Climate is not a good reason to oppose the bill, because it subtracts nothing of real value and makes clean building easier.",
+      "against": "Climate advocates who say that perpetual fossil build-out in the bill conflicts with rapid decarbonization",
+      "speaker": "Noah Kaufman",
+      "at": "00:02:12"
+    },
+    {
+      "topic": "Waiting for a new Congress",
+      "position": "A later deal needs a chain of unlikely conditions and costs about three years, so the claim that a better deal is available must meet that test.",
+      "against": "Some Democrats who suggest waiting for the midterm results or a 2028 trifecta",
+      "speaker": "Jack Andreasen Cavanaugh",
+      "at": "00:02:40"
+    },
+    {
+      "topic": "Skepticism of the economists' letter",
+      "position": "The signers' agreement across political lines should be read as an economic consensus that process has gone too far, and not dismissed because of who signed.",
+      "against": "People who reject the bill because they strongly disagree with a particular signer",
+      "speaker": "Noah Kaufman",
+      "at": "00:01:28"
+    }
+  ],
+  "concepts": [
+    "Bipartisan American Affordability and Jobs Act",
+    "National Environmental Policy Act",
+    "Environmental Impact Statement",
+    "Federal Permitting Nexus",
+    "Clean Water Act",
+    "Endangered Species Act",
+    "National Historic Preservation Act",
+    "Project Certainty",
+    "Disparate Treatment Claim",
+    "Backstop Siting Authority",
+    "National Interest Electric Transmission Corridor",
+    "National Transmission Needs Study",
+    "Federal Power Act Section 216",
+    "Regional Transmission Planning",
+    "Interregional Transmission Planning",
+    "FERC Order 2023",
+    "Cluster Study",
+    "Interconnection Queue",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Dynamic Line Rating",
+    "Rate Base",
+    "Cost Shifting",
+    "Computational Load",
+    "Ratepayer Protection Act",
+    "Exit Fee",
+    "Embedded Cost Pricing",
+    "Incremental Cost Pricing",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Behind-the-Meter Gas Generation",
+    "Speed to Power",
+    "Load Growth",
+    "Carbon Price",
+    "One Big Beautiful Bill Act",
+    "Inflation Reduction Act"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Water Act Section 401 Certification",
+      "definition": "A state's power to certify, condition or deny a federally permitted project that may result in a discharge into navigable waters.",
+      "aliases": ["Section 401 certification", "401 water quality certification"]
+    },
+    {
+      "name": "Vacatur",
+      "definition": "A court remedy that sets aside an agency decision or permit, which BAAJA would remove for defects in NEPA review alone.",
+      "aliases": ["vacatur remedy"]
+    },
+    {
+      "name": "Categorical Exclusion",
+      "definition": "A category of federal action excused from detailed NEPA review, the lightest of the NEPA review levels.",
+      "aliases": ["NEPA categorical exclusion", "CatEx"]
+    },
+    {
+      "name": "Planned Interconnection Location",
+      "definition": "A BAAJA-directed grid site with upfront published connection cost estimates, where developers can propose projects with predictable costs.",
+      "aliases": []
+    },
+    {
+      "name": "Dark Matter of NEPA",
+      "definition": "Projects never proposed or abandoned before review because of expected permitting burden, which published NEPA statistics cannot count.",
+      "aliases": ["NEPA dark matter", "silent graveyard of NEPA reviews"]
+    }
+  ],
+  "entities": [
+    { "name": "Bipartisan American Affordability and Jobs Act", "kind": "law" },
+    { "name": "National Environmental Policy Act", "kind": "law" },
+    { "name": "Clean Water Act", "kind": "law" },
+    { "name": "Endangered Species Act", "kind": "law" },
+    { "name": "National Historic Preservation Act", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "CHIPS and Science Act", "kind": "law" },
+    { "name": "Administrative Procedure Act", "kind": "law" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Advisory Council on Historic Preservation", "kind": "agency" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Center on Global Energy Policy", "kind": "organization" },
+    { "name": "Bipartisan Policy Center", "kind": "organization" },
+    { "name": "Crux", "kind": "company" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Shelley Moore Capito", "kind": "person" },
+    { "name": "Sheldon Whitehouse", "kind": "person" },
+    { "name": "Janet Yellen", "kind": "person" },
+    { "name": "Michael Gerrard", "kind": "person" },
+    { "name": "Keystone XL pipeline", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Center on Global Energy Policy analysis of the Bipartisan American Affordability and Jobs Act", "author": "Millican, Kaufman, Cavanaugh, Shastry, Moerenhout, Joseph, Bermel", "at": "00:00:03" },
+    { "kind": "dataset", "title": "CGEP interactive permitting tool", "author": "Jack Andreasen Cavanaugh", "at": "00:02:48" },
+    { "kind": "report", "title": "Center on Global Energy Policy research on drivers of electricity price increases (June 2026)", "author": "Robin Millican and colleagues", "at": "00:00:14" },
+    { "kind": "report", "title": "Crux survey of project developers on federal review", "author": "Crux", "at": "00:00:56" },
+    { "kind": "report", "title": "Bipartisan Policy Center analysis of EIS timelines, 2023 to 2025", "author": "Bipartisan Policy Center", "at": "00:02:48" },
+    { "kind": "report", "title": "NERC summer peak demand growth projection, 2025 to 2035", "author": "North American Electric Reliability Corporation", "at": "00:00:14" },
+    { "kind": "paper", "title": "Proceedings of the National Academy of Sciences estimate of advanced conductor savings by 2050", "author": null, "at": "00:01:40" },
+    { "kind": "other", "title": "Economists' and national security officials' letter endorsing BAAJA", "author": "Janet Yellen and other signatories", "at": "00:01:26" },
+    { "kind": "other", "title": "Michael Gerrard's analysis of the bill's permit certainty language", "author": "Michael Gerrard (spelled Gerard in the transcript)", "at": "00:02:26" },
+    { "kind": "podcast", "title": "Earlier Columbia Energy Exchange episode walking through the bill", "author": "Columbia Energy Exchange", "at": "00:00:03" }
+  ],
+  "open_questions": [
+    "How much of the shortfall in US energy infrastructure is actually caused by the barriers BAAJA addresses rather than state approvals, supply chains or financing?",
+    "How many projects are never proposed because of federal review, and can that number be measured at all?",
+    "Would requiring both embedded and incremental costs from large loads push enough data centers behind the meter to reduce shared grid investment and raise emissions?",
+    "How can a court distinguish disparate treatment from a legitimate policy, safety or economic change without a definition of improper denial?",
+    "Would the full-capacity interference language limit routine methane, air, noise or worker safety regulation?",
+    "Will the authorized state and tribal funding be appropriated and adequate under shorter deadlines?",
+    "Would continuing action against offshore wind erode the good faith needed to reach 60 Senate votes and a House agreement?",
+    "When would household bill savings actually appear after new infrastructure enters the rate base?"
+  ]
+}

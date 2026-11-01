@@ -1,0 +1,616 @@
+{
+  "episode_id": "open-circuit-2026-10-20-live-a-new-era-for-grid",
+  "one_liner": "Load growth has made flexibility politically necessary, but policy wins mean little until rules, data feeds and utility planning pay for it, and a utility sees only a location-specific slice as harvestable.",
+  "summary": "Recorded live at Latitude Media's Flex Summit in Austin, the episode argues that flexibility has moved from white papers to necessity, then tests how much of that survives contact with implementation. Jigar Shah frames Virginia's new energy plan as a choice between the N minus one approach and a default where large loads are interruptible and buy their way out of curtailment with batteries or onsite gas. Jen Downing puts numbers on it: about 30 GW installed against 60 to 120 GW of additions, with a distributed scenario that allows 5 GW of non-combustion gas and trades away nuclear and offshore wind. She lays out the chain from modeling to legislation, regulators and utilities, and Shah adds that governors must fight this rate case by rate case. On the federal permitting bill, Shah says the VPP language exists because nothing else delivers fast enough. Downing is warier after Order 2222, since accreditation and failed utility data feeds can still erode the business. In California, she calls the taxpayer-funded DSGS program odd and prefers making utilities count DERs toward resource adequacy and publish utilization, citing Massachusetts, though that leaves VPP companies dependent on distribution utilities. Xcel's Todd Conner then reframes the debate. Flexibility is a tool, not a scorecard. Of 1 to 1.5 GW of theoretical distribution headroom in one area, perhaps 30 to 40 percent is economically harvestable, about 300 MW, and he measures success by incremental dollars per next megawatt served, not percent of peak. Shah counters that hedging by utilities is why people hate data centers and that only billion-dollar programs count. They close split on throttled flat-rate service: Shah expects it, Conner rejects it as treating an essential service badly.",
+  "why_it_matters": "The episode separates three things often blurred together: legal access for DERs, the operational plumbing that decides whether they get paid, and the utility's own test of whether flexibility beats wires at a specific location. Anyone sizing the VPP or flexible-load opportunity should note that a percent-of-peak potential of 10 to 20 percent and a utility executive's roughly 300 MW in one jurisdiction are measuring different things, and that the loss of California's DSGS funding moves VPP revenue risk onto distribution utilities' spending decisions.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "regulation-institutions",
+    "transmission-interconnection",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Jen Downing",
+      "role": "Operating partner; guest co-host; former senior advisor at the DOE Loan Programs Office and lead of its VPP liftoff reports",
+      "org": "Ara Partners"
+    },
+    {
+      "name": "Todd Conner",
+      "role": "Senior vice president, electric distribution",
+      "org": "Xcel Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:10",
+      "title": "From the white paper era to momentum",
+      "summary": "Stephen Lacey sets up the live Flex Summit show: load growth is pushing policymakers toward DERs and flexibility, and the question is whether utilities can count on them. Banter and the guest backgrounds follow."
+    },
+    {
+      "at": "00:06:22",
+      "title": "Virginia's energy plan and its flexibility pathway",
+      "summary": "The plan's flexibility pathway, the trade-offs against nuclear and offshore wind, the load forecast, and Jigar Shah's case for interruptible-by-default large load service over N minus one planning."
+    },
+    {
+      "at": "00:12:46",
+      "title": "Who actually implements a state plan",
+      "summary": "Rate case intervention, a State Corporation Commission the governor does not appoint, Dominion's seven-year wait, and Jen Downing's chain from modeling to legislation, regulators, utilities and permitting."
+    },
+    {
+      "at": "00:16:57",
+      "title": "The federal permitting bill and VPP access",
+      "summary": "The bill's dispatchable energy system language, its limits on utility hurdles, the non-firm transmission discount, and whether this repeats the disappointment of Order 2222. Shah says it is there because nothing else will work; Downing points to accreditation and data feeds."
+    },
+    {
+      "at": "00:22:17",
+      "title": "California after DSGS",
+      "summary": "Two signed VPP bills, Downing's critique of taxpayer-funded DSGS, Massachusetts as a model for publishing constrained nodes, Shah's account of the California politics and the CPUC's valuation of DERs, and the new revenue risk for VPP companies."
+    },
+    {
+      "at": "00:32:03",
+      "title": "Xcel's Todd Conner on harvesting flexibility",
+      "summary": "Conner explains why this load wave differs from past ones and treats utilization as a segment-level lens for placing load, not as a score for the whole grid."
+    },
+    {
+      "at": "00:37:22",
+      "title": "Is flexibility the number one solution?",
+      "summary": "Shah praises Xcel's programs and attacks other utilities on speed to power. Conner defends the tariff at Pine Island, insists large loads pay their own way, and rejects blanket judgments of the industry."
+    },
+    {
+      "at": "00:44:41",
+      "title": "How much flexibility, and measured how",
+      "summary": "Downing asks for a percent-of-peak goal. Conner rejects the metric and walks through theoretical versus harvestable headroom, then defines value as incremental dollars per next megawatt served. Shah insists on billion-dollar scale."
+    },
+    {
+      "at": "00:55:19",
+      "title": "Would you rather",
+      "summary": "Cheap batteries versus fast interconnection, nuclear in 2035 versus flexibility in 2028, and surge pricing versus a flat subscription with throttling, which draws a real split on service as an essential good."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Virginia's energy plan models a flexibility pathway with 10 GW of distributed resources by 2045 and flexible data centers cutting the equivalent of 10% of peak demand.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:06:22",
+      "quote": "10 gigawatts of distributed resources by 2045, flexible data centers cutting the equivalent of 10% of peak demand",
+      "concepts": ["Distributed Energy Resource", "Flexible Data Center", "Peak Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "Virginia's plan recommends requiring data centers to be flexible while letting them satisfy the requirement by investing in off-site VPPs and distributed batteries.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:24",
+      "quote": "letting them meet that flexibility requirement through investing in off-site resources like VPPs and distributed batteries",
+      "concepts": ["Flexible Data Center", "Virtual Power Plant", "Bring Your Own New Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah's alternative to N-1 planning makes interruptibility the default condition of a large load tariff, so the customer chooses batteries, onsite gas or similar assets to avoid curtailment, and turns down compute if those fail.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:08:28",
+      "quote": "The large load tariff now says that you will be interruptible.",
+      "concepts": ["Large Load Tariff", "N-1 Criterion", "Load Flexibility", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia has about 30 GW of nameplate capacity installed, and the plan's scenarios add 60 to 120 GW, so the system at least triples and could quintuple.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:10:37",
+      "quote": "Virginia has about 30 gigawatts of nameplate capacity installed today.",
+      "concepts": ["Load Growth", "Integrated Resource Plan"],
+      "confidence": "high"
+    },
+    {
+      "text": "Virginia's distributed flexibility scenario lets the model build up to 5 GW of non-combustion distributed gas such as fuel cells, which the current policy scenario excludes because Virginia is in RGGI; that scenario instead ends with more nuclear and offshore wind at higher cost.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:10:37",
+      "quote": "allowing the model to build up to five gigawatts of distributed gas",
+      "concepts": ["Regional Greenhouse Gas Initiative", "Offshore Wind Power", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah says Virginia governor's office staff intervened in a rate case and persuaded the SCC to reallocate transmission cost onto data centers and away from residential customers, saving households about $3 a month.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:12:46",
+      "quote": "they saved everybody three dollars a month",
+      "concepts": ["Cost Shifting", "Transmission Cost Allocation", "Virginia State Corporation Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says Google and AWS accepted the Virginia cost reallocation while Microsoft is suing the regulator over it; the transcript says SEC, which from context is the Virginia SCC.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:12:46",
+      "quote": "Microsoft is suing the SEC",
+      "concepts": ["Ratepayer Protection Pledge", "Virginia State Corporation Commission"],
+      "confidence": "low"
+    },
+    {
+      "text": "Virginia's utility regulator is nominated and approved by the legislature, not the governor, which limits how much a governor's energy plan can direct it.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:12:46",
+      "quote": "the regulator is nominated and approved by the legislature",
+      "concepts": ["Virginia State Corporation Commission", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah says Dominion quotes a seven-year wait even for an existing customer such as a warehouse doubling its interconnection for automation, not only for data centers, and that Virginia's plan aims to cut speed to power from seven years to one.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:15:54",
+      "quote": "double your interconnection with Dominion, seven year wait",
+      "concepts": ["Speed to Power", "Load Interconnection Queue", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The federal permitting bill's dispatchable energy systems section would require grid operators to open markets to DER aggregations within 18 months, bar requirements for utility-owned metering equipment, set strict double compensation rules and require aggregations to report publicly what they deliver.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:16:57",
+      "quote": "open their markets to aggregations of DERs uh within 18 months",
+      "concepts": ["DER Aggregation", "FERC Order 2222", "Double Compensation", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "The federal permitting bill also offers data centers a discount on transmission service for accepting non-firm service and requires utilities to deploy advanced transmission technologies when benefits exceed costs.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:18:00",
+      "quote": "offers data centers a discount on transmission service if they accept non-firm service",
+      "concepts": ["Non-Firm Transmission Service", "Grid-Enhancing Technology", "Flexible Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jen Downing judges the bill's most consequential flexibility provisions to be those stopping distribution utilities from blocking DERs in wholesale markets, such as demanding a physical meter on each device or preventing export.",
+      "kind": "opinion",
+      "speaker": "Jen Downing",
+      "at": "00:18:00",
+      "quote": "can't require uh, you know, a VPP company to add a physical meter onto a device",
+      "concepts": ["DER Aggregation", "Distributed Energy Resource", "FERC Order 2222"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even with market access granted, VPP margins can be eroded by giving DER aggregations too little accredited capacity, so access rules alone do not secure a wholesale business model.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:19:02",
+      "quote": "not giving these distributed uh these DER aggregations sufficient um, you know, accredited capacity",
+      "concepts": ["Capacity Accreditation", "DER Aggregation", "FERC Order 2222"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah argues VPP language reached the permitting bill because gas cannot deliver in time, with pipeline upgrades taking five to seven years, leaving more output from the existing system as the only route to serving AI load.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:21:07",
+      "quote": "the pipelines are gonna take five to seven years to upgrade",
+      "concepts": ["Load Flexibility", "Speed to Power", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A VPP company told Jen Downing that the utility data feed it depends on to measure DER impact and get paid goes down 65 of 365 days a year, showing that operational data failures can block payment regardless of market rules.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:22:17",
+      "quote": "65 out of 365 days of the year, the data feed coming from the utility just goes down",
+      "concepts": ["Virtual Power Plant", "Customer Baseline", "DER Aggregation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jen Downing criticizes California's DSGS design because it left utility planning unchanged, kept charging ratepayers over 30 cents/kWh, and used taxpayer money to pay DERs during grid stress, though it did prove DERs can perform at scale.",
+      "kind": "opinion",
+      "speaker": "Jen Downing",
+      "at": "00:23:19",
+      "quote": "use taxpayer dollars to create this pool of money to pay DERs",
+      "concepts": ["Demand Side Grid Support", "Virtual Power Plant", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As Jen Downing describes them, California Senate Bill 913 lets utilities count DERs toward the resource adequacy requirement and Senate Bill 905 has the CPUC require utilities to publish grid utilization data; the bill numbers are as transcribed.",
+      "kind": "fact",
+      "speaker": "Jen Downing",
+      "at": "00:24:36",
+      "quote": "count DERs towards the resource adequacy requirement",
+      "concepts": ["Resource Adequacy", "Grid Utilization Metric", "California Public Utilities Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Massachusetts requires utilities to publish the 10% most constrained distribution nodes, and reducing peak at those nodes in peak hours pays double under its clean peak program, which steers VPP customer acquisition to the highest-value locations.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:25:44",
+      "quote": "you'll get paid double",
+      "concepts": ["Virtual Power Plant", "Grid Utilization Metric", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E's DC Flex connects a large load now but withholds its full power allocation in the hours the grid cannot supply it, leaving the customer to arrange its own way through those hours.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:26:48",
+      "quote": "for the hours that we can't give you the full allocation of power, we will deny you access to that power",
+      "concepts": ["Large Load Tariff", "Flexible Data Center", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah alleges the CPUC deliberately valued DERs so low that almost no one joins CAISO's Order 2222 program, and that CAISO only implements the rule without setting the value; this is an interested party's charge of intent.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:26:48",
+      "quote": "I don't set what they're worth",
+      "concepts": ["California Public Utilities Commission", "FERC Order 2222", "Capacity Accreditation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Ending DSGS funding removes a state budget line VPP companies could show investors as an addressable market, leaving their revenue dependent on how much distribution utilities choose to spend on grid services.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:28:55",
+      "quote": "your fate is in the hands of the of the distribution utilities",
+      "concepts": ["Demand Side Grid Support", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Todd Conner treats utilization as a tool for viewing the grid segment by segment, used to steer load to places it can connect faster with less capital and less revenue demand, not as a system-wide score.",
+      "kind": "mechanism",
+      "speaker": "Todd Conner",
+      "at": "00:35:15",
+      "quote": "utilization is a lens through which we can look at the grid at segment by segment, element by element level",
+      "concepts": ["Grid Utilization Metric", "System Headroom", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Todd Conner says Xcel's distribution system has the third-lowest O&M expense per customer among utilities and that its territory has the lowest share of household wallet going to electric bills in the US; this is the company's own self-description.",
+      "kind": "number",
+      "speaker": "Todd Conner",
+      "at": "00:38:23",
+      "quote": "we're the third lowest OM expense per customer utility anywhere",
+      "concepts": ["Revenue Requirement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Todd Conner says large loads must pay their own way, because otherwise past payers merely create space on the socialized grid for them and future customers find no room; Xcel's Minnesota tariff also sets entry criteria such as cooling type.",
+      "kind": "mechanism",
+      "speaker": "Todd Conner",
+      "at": "00:44:41",
+      "quote": "those that paid in the past are just creating space for them",
+      "concepts": ["Large Load Tariff", "Cost Shifting", "Pine Island Battery Deal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "DOE's VPP work found 10% and possibly 15 to 20% of peak could be flexed, based on device nameplate capacity, a reasonable enrollment rate and load growth trends, while best-in-class investor-owned utilities reach 1 to 2% and some co-ops manage 10%.",
+      "kind": "number",
+      "speaker": "Jen Downing",
+      "at": "00:45:50",
+      "quote": "10, maybe even 15, 20% of peak could be flexed",
+      "concepts": ["Virtual Power Plant", "Peak Demand", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Todd Conner sizes flexibility as theoretical headroom times a harvestable share: in one area, 1 to 1.5 GW of headroom would exist if the peak were eliminated, about 30 to 40% of it is economically reachable, and he uses about 300 MW as the result. That sits at the low end of the 300 to 600 MW those inputs give.",
+      "kind": "mechanism",
+      "speaker": "Todd Conner",
+      "at": "00:46:51",
+      "quote": "30 to 40 percent of that uh, you know, in that jurisdiction is potentially achievable",
+      "concepts": ["System Headroom", "Curtailment-Enabled Headroom", "Peak Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "Todd Conner compares 300 MW of harvestable headroom with Xcel's 19 to 20 GW system peak and calls it one and a quarter percent, to argue percent of peak undersells the value; 300 MW over 20 GW is actually 1.5%.",
+      "kind": "number",
+      "speaker": "Todd Conner",
+      "at": "00:47:53",
+      "quote": "300 megawatts compared to 20 gigawatts is what one and a quarter percent",
+      "concepts": ["Peak Demand", "System Headroom"],
+      "confidence": "low"
+    },
+    {
+      "text": "When flexible load lands in harvested headroom, a utility serves it without wires construction or a new revenue requirement, so the new revenue puts downward pressure on rates; Todd Conner's measure is the incremental dollar per next megawatt served.",
+      "kind": "mechanism",
+      "speaker": "Todd Conner",
+      "at": "00:47:53",
+      "quote": "I don't have a new revenue requirement, but the revenue that does come in now creates downward rate pressure",
+      "concepts": ["Revenue Requirement", "System Headroom", "Large Load Rate Impact"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jigar Shah claims unlocking 300 MW of headroom at Xcel is worth about $1 billion in contracts for flexibility vendors, which implies roughly $3.3 million per MW; he gave no build-up and speaks as an investor in the sector.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:50:01",
+      "quote": "unlocking 300 megawatts worth of headroom for you guys is a billion dollars in contracts",
+      "concepts": ["System Headroom", "Virtual Power Plant"],
+      "confidence": "low"
+    },
+    {
+      "text": "AMI load flow data, better RTU data and AI tools let Xcel calculate utilization on a subset of feeders in minutes, work that could take weeks for a single day.",
+      "kind": "fact",
+      "speaker": "Todd Conner",
+      "at": "00:52:09",
+      "quote": "It could take weeks to calculate the utilization on you know a subset of feeders for one day.",
+      "concepts": ["Advanced Metering Infrastructure", "Grid Utilization Metric"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jen Downing proposes a thought experiment where bills charge for maximum kW instead of kWh, which would invite business models in which software and smart devices manage appliances and EVs within that capacity.",
+      "kind": "mechanism",
+      "speaker": "Jen Downing",
+      "at": "00:58:29",
+      "quote": "paying for, you know, the kilowatt max rather than the kilowatt-hours",
+      "concepts": ["Retail Demand Charge", "Load Flexibility"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Distributed resources in Virginia's flexibility pathway", "value": "10", "unit": "GW by 2045", "as_of": "2045", "region": "Virginia", "speaker": "Stephen Lacey", "at": "00:06:22" },
+    { "metric": "Flexible data center reduction in Virginia's plan", "value": "10", "unit": "% of peak demand equivalent", "as_of": "2026-10", "region": "Virginia", "speaker": "Stephen Lacey", "at": "00:06:22" },
+    { "metric": "Installed nameplate capacity", "value": "about 30", "unit": "GW", "as_of": "2026-10", "region": "Virginia", "speaker": "Jen Downing", "at": "00:10:37" },
+    { "metric": "Capacity additions across plan scenarios", "value": "60 to 120", "unit": "GW", "as_of": "2026-10", "region": "Virginia", "speaker": "Jen Downing", "at": "00:10:37" },
+    { "metric": "Distributed non-combustion gas allowed in flexibility scenario", "value": "up to 5", "unit": "GW", "as_of": "2026-10", "region": "Virginia", "speaker": "Jen Downing", "at": "00:10:37" },
+    { "metric": "Household savings from transmission cost reallocation", "value": "3", "unit": "$/month", "as_of": "2026", "region": "Virginia", "speaker": "Jigar Shah", "at": "00:12:46" },
+    { "metric": "Dominion interconnection wait", "value": "7", "unit": "years", "as_of": "2026-10", "region": "Virginia", "speaker": "Jigar Shah", "at": "00:14:51" },
+    { "metric": "Target speed to power under Virginia's plan", "value": "1", "unit": "year", "as_of": "2026-10", "region": "Virginia", "speaker": "Jigar Shah", "at": "00:16:57" },
+    { "metric": "Permitting bill deadline for opening markets to DER aggregations", "value": "18", "unit": "months", "as_of": "2026-10", "region": "US", "speaker": "Stephen Lacey", "at": "00:16:57" },
+    { "metric": "Gas pipeline upgrade timeline", "value": "5 to 7", "unit": "years", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:21:07" },
+    { "metric": "Days a utility data feed was down for one VPP company", "value": "65", "unit": "days per year", "as_of": "2026-10", "region": null, "speaker": "Jen Downing", "at": "00:22:17" },
+    { "metric": "California retail rates charged to ratepayers", "value": "over 30", "unit": "cents/kWh", "as_of": "2026-10", "region": "California", "speaker": "Jen Downing", "at": "00:23:19" },
+    { "metric": "Tesla capacity shown in California DER program", "value": "1.2", "unit": "GW", "as_of": "2026-10", "region": "California", "speaker": "Jigar Shah", "at": "00:24:36" },
+    { "metric": "Share of most constrained distribution nodes utilities must publish", "value": "10", "unit": "%", "as_of": "2026-10", "region": "Massachusetts", "speaker": "Jen Downing", "at": "00:24:36" },
+    { "metric": "Behind-the-meter batteries already paid for", "value": "3", "unit": "GW", "as_of": "2026-10", "region": "California", "speaker": "Jigar Shah", "at": "00:27:50" },
+    { "metric": "Xcel distribution workforce under Todd Conner", "value": "about 4,400", "unit": "people", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Stephen Lacey", "at": "00:32:03" },
+    { "metric": "Flexible share of peak from DOE VPP analysis", "value": "10 to 20", "unit": "% of peak", "as_of": "2026-10", "region": "US", "speaker": "Jen Downing", "at": "00:45:50" },
+    { "metric": "Best-in-class investor-owned utility flexibility", "value": "1 to 2", "unit": "% of peak", "as_of": "2026-10", "region": "US", "speaker": "Jen Downing", "at": "00:45:50" },
+    { "metric": "Flexibility managed by some co-ops", "value": "10", "unit": "% of peak", "as_of": "2026-10", "region": "US", "speaker": "Jen Downing", "at": "00:45:50" },
+    { "metric": "Xcel total system peak", "value": "19 to 20", "unit": "GW", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Todd Conner", "at": "00:46:51" },
+    { "metric": "Theoretical distribution headroom in one area", "value": "1 to 1.5", "unit": "GW", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Todd Conner", "at": "00:46:51" },
+    { "metric": "Harvestable share of theoretical headroom", "value": "30 to 40", "unit": "%", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Todd Conner", "at": "00:46:51" },
+    { "metric": "Harvestable headroom used in the discussion", "value": "about 300", "unit": "MW", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Todd Conner", "at": "00:46:51" },
+    { "metric": "Contract value claimed for 300 MW of headroom", "value": "1", "unit": "$ billion", "as_of": "2026-10", "region": "Xcel Energy", "speaker": "Jigar Shah", "at": "00:50:01" },
+    { "metric": "Regular renewable share at Xcel and in SPP, versus a once-claimed 5% limit", "value": "90", "unit": "%", "as_of": "2026-10", "region": "Xcel Energy and SPP", "speaker": "Jigar Shah", "at": "00:50:01" }
+  ],
+  "mental_models": [
+    {
+      "name": "Theoretical versus harvestable headroom",
+      "explanation": "Harvestable flexibility = headroom if the peak vanished × the share that is reachable at reasonable cost. Conner's example is 1 to 1.5 GW × 30 to 40%. The gap between the two terms explains why potential studies and utility plans give very different numbers, and the result only counts where a flexible load actually lands.",
+      "speaker": "Todd Conner",
+      "at": "00:46:51"
+    },
+    {
+      "name": "Incremental dollar per next megawatt served",
+      "explanation": "Judge flexibility and wires on the same test: what it costs to serve the next megawatt, and whether the customer base ends up better off. Load that arrives without a new revenue requirement lowers rate pressure, which is why a small share of peak can matter more than the percentage suggests.",
+      "speaker": "Todd Conner",
+      "at": "00:47:53"
+    },
+    {
+      "name": "Flexibility as a commodity to be harvested",
+      "explanation": "Flexibility is an input to customer value, not a scorecard or goal. DERs, wires and transformers are competing tools, and the utility should be indifferent among them, choosing by value at each location. Buying DERs is neither an objective nor an anti-objective.",
+      "speaker": "Todd Conner",
+      "at": "00:34:13"
+    },
+    {
+      "name": "Highway at rush hour",
+      "explanation": "Average utilization misleads. A four-lane highway with two cars looks underused, yet the same road at rush hour moves at five miles an hour. Grid utilization is an optimization across time and location, so raising it is not automatically good.",
+      "speaker": "Todd Conner",
+      "at": "00:36:17"
+    },
+    {
+      "name": "Chain of implementation",
+      "explanation": "A state plan becomes grid change in sequence: modeling informs legislation, legislation forces regulators, regulators set requirements or incentives for utilities, utilities build differently, and DER deployment then meets local permitting. A failure at any link leaves the plan on the shelf.",
+      "speaker": "Jen Downing",
+      "at": "00:14:51"
+    },
+    {
+      "name": "Access is not revenue",
+      "explanation": "A DER can have legal wholesale access and still earn too little, because accreditation, baselines and data feeds set the margin. Read market rules at the level of implementation details, not at the level of the statute or the FERC order.",
+      "speaker": "Jen Downing",
+      "at": "00:21:07"
+    },
+    {
+      "name": "Publish constraints to steer DERs",
+      "explanation": "Requiring utilities to disclose utilization or their most constrained nodes, paired with a location-based payment, lets DER companies find the highest-value customers themselves. Disclosure substitutes for central direction of where DERs should go.",
+      "speaker": "Jen Downing",
+      "at": "00:24:36"
+    },
+    {
+      "name": "Grid neutrality throttling",
+      "explanation": "Jigar Shah's end state is a flat subscription in which every digital device asks permission to draw power at peak and is refused when none is available. He compares it to net neutrality, and it replaces price signals with admission control.",
+      "speaker": "Jigar Shah",
+      "at": "00:57:25"
+    },
+    {
+      "name": "Billion-dollar test",
+      "explanation": "Jigar Shah's test of seriousness is program size: a $20 million pilot shows a utility is not committed, and a $1 billion program shows it is.",
+      "speaker": "Jigar Shah",
+      "at": "00:51:04"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Jigar Shah predicts that within a year the interconnection process will be eliminated for devices that do not backfeed the grid, treating them as appliances.",
+      "speaker": "Jigar Shah",
+      "at": "00:56:23",
+      "quote": "we're gonna eliminate the interconnection process altogether",
+      "deadline": "2027-10"
+    },
+    {
+      "text": "Jigar Shah predicts the US grid and Virginia's grid will double in size.",
+      "speaker": "Jigar Shah",
+      "at": "00:08:28",
+      "quote": "we are gonna double the size of the grid in the United States",
+      "deadline": null
+    },
+    {
+      "text": "Jigar Shah predicts batteries will have to rescue PJM, as he says they did the Texas grid.",
+      "speaker": "Jigar Shah",
+      "at": "00:21:07",
+      "quote": "gonna have to save the PJM",
+      "deadline": null
+    },
+    {
+      "text": "Jigar Shah predicts interruptible service will extend from large loads to everyone, including EV chargers.",
+      "speaker": "Jigar Shah",
+      "at": "00:08:28",
+      "quote": "that will trickle down to everybody from EV chargers to everything else",
+      "deadline": null
+    },
+    {
+      "text": "Jigar Shah predicts California's flexibility companies, who he says cannot do business in their home state today, will now be able to.",
+      "speaker": "Jigar Shah",
+      "at": "00:27:50",
+      "quote": "This is now going to change.",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the permitting bill's VPP language is a victory",
+      "position": "Cautiously optimistic only, because Order 2222 disappointed and accreditation and technical rules can still block DERs.",
+      "against": "Jigar Shah's view that this is the moment for flexibility because nothing else will work.",
+      "speaker": "Jen Downing",
+      "at": "00:19:02"
+    },
+    {
+      "topic": "Value of California's DSGS program",
+      "position": "DSGS was an odd design; DERs should be built into utility planning, not paid from a taxpayer pool while utility planning stays the same.",
+      "against": "The common view among VPP advocates that the program's funding loss is simply a setback.",
+      "speaker": "Jen Downing",
+      "at": "00:23:19"
+    },
+    {
+      "topic": "Whether flexibility is the top priority",
+      "position": "DERs and interconnection studies are not the number one growth problem, and it is unfair to call utilities bad for solving other problems first.",
+      "against": "Jigar Shah's view that flexibility is the number one solution and that utilities ignoring it are failing.",
+      "speaker": "Todd Conner",
+      "at": "00:42:36"
+    },
+    {
+      "topic": "Utility responsibility for data center backlash",
+      "position": "People hate data centers because utilities failed to use flexibility to the maximum, despite more than 20 years of FERC signals, and that failure is theirs to own.",
+      "against": "Todd Conner's position that utilities should not be judged as a group and are trying to lead by example.",
+      "speaker": "Jigar Shah",
+      "at": "00:42:36"
+    },
+    {
+      "topic": "Percent of peak as the flexibility metric",
+      "position": "Percent of peak is the wrong measure; the right one is value and the incremental dollar per next megawatt served.",
+      "against": "Jen Downing's framing of flexibility as a share of peak, with 10 to 20% possible.",
+      "speaker": "Todd Conner",
+      "at": "00:46:51"
+    },
+    {
+      "topic": "Scale of DER spending as a test",
+      "position": "How much is spent on DERs is not the objective; customer value is, whichever tool delivers it.",
+      "against": "Jigar Shah's insistence that flexibility programs must reach billion-dollar scale.",
+      "speaker": "Todd Conner",
+      "at": "00:51:04"
+    },
+    {
+      "topic": "Throttled electricity service",
+      "position": "Electricity is an essential service like water, and the grid should find ways to fully serve demand instead of rationing it.",
+      "against": "Jigar Shah's expectation that devices will be refused power at peak under a flat subscription.",
+      "speaker": "Todd Conner",
+      "at": "00:58:29"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Large Load Tariff",
+    "Speed to Power",
+    "System Headroom",
+    "Curtailment-Enabled Headroom",
+    "Grid Utilization Metric",
+    "N-1 Criterion",
+    "FERC Order 2222",
+    "Double Compensation",
+    "Capacity Accreditation",
+    "Resource Adequacy",
+    "Demand Side Grid Support",
+    "Non-Firm Transmission Service",
+    "Grid-Enhancing Technology",
+    "Cost Shifting",
+    "Ratepayer Protection Pledge",
+    "Revenue Requirement",
+    "Advanced Metering Infrastructure",
+    "Pine Island Battery Deal",
+    "Load Growth",
+    "Peak Demand",
+    "Virginia State Corporation Commission"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "A DER, flexibility or efficiency option a utility chooses instead of building or upgrading wires or substations, when it meets the same grid need at lower cost.",
+      "aliases": ["non-wires solution", "NWA", "non-wires"]
+    },
+    {
+      "name": "Capacity*Connect",
+      "definition": "Xcel Energy's Minnesota program for distributed batteries, discussed here as a case of a utility rate-basing flexibility assets instead of contracting for them.",
+      "aliases": ["Capacity Connect", "capacity connect program"]
+    },
+    {
+      "name": "Massachusetts Clean Peak Program",
+      "definition": "A Massachusetts program that pays for reducing peak, with double payment for reductions at the published 10% most constrained distribution nodes during peak hours.",
+      "aliases": ["Clean Peak program", "Clean Peaks program"]
+    },
+    {
+      "name": "DC Flex",
+      "definition": "PG&E's approach of connecting a large load before upgrades finish while withholding its full power allocation in constrained hours, which the customer covers with its own batteries or by reducing load.",
+      "aliases": ["DCFlex", "PG&E DC Flex"]
+    }
+  ],
+  "entities": [
+    { "name": "Virginia State Corporation Commission", "kind": "agency" },
+    { "name": "California Public Utilities Commission", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Xcel Energy", "kind": "company" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "Pacific Gas and Electric", "kind": "company" },
+    { "name": "Entergy", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Tesla", "kind": "company" },
+    { "name": "Voltus", "kind": "company" },
+    { "name": "Ara Partners", "kind": "company" },
+    { "name": "Abigail Spanberger", "kind": "person" },
+    { "name": "Gavin Newsom", "kind": "person" },
+    { "name": "Elliot Mainzer", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Jen Downing", "kind": "person" },
+    { "name": "Todd Conner", "kind": "person" },
+    { "name": "FERC Order 2222", "kind": "law" },
+    { "name": "Demand Side Grid Support", "kind": "law" },
+    { "name": "Ratepayer Protection Pledge", "kind": "law" },
+    { "name": "Flex Summit", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Virginia energy plan (2026)", "author": "Commonwealth of Virginia", "at": "00:06:22" },
+    { "kind": "report", "title": "Pathways to Commercial Liftoff: Virtual Power Plants", "author": "US Department of Energy", "at": "00:04:12" },
+    { "kind": "podcast", "title": "Jigar Shah's interview with Governor Spanberger", "author": "Jigar Shah", "at": "00:07:24" },
+    { "kind": "other", "title": "Federal permitting bill, dispatchable energy systems section", "author": null, "at": "00:16:57" },
+    { "kind": "other", "title": "Grid 2.0 task force", "author": null, "at": "00:57:25" }
+  ],
+  "open_questions": [
+    "Will the federal permitting bill's VPP provisions avoid the implementation failures that followed Order 2222?",
+    "After DSGS, how much will California's distribution utilities actually spend on VPP grid services?",
+    "Can Virginia's plan get through a legislature and an SCC the governor does not control?",
+    "How should flexibility be measured so that percent-of-peak potential and location-specific harvestable headroom can be compared?",
+    "Should flexibility assets be rate-based by utilities, as in Capacity*Connect, or contracted from the private sector?",
+    "Is throttled flat-rate service compatible with treating electricity as an essential service?"
+  ]
+}

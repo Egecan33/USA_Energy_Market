@@ -16,7 +16,7 @@ sources: []
 - Reliability is four separate problems. Adequacy asks whether enough MW and MWh exist, and states mostly own it. Operating reliability asks whether the grid survives the next fault, and NERC and FERC own it. Resilience asks whether it survives and recovers from a correlated shock, and no single body owns it. Distribution is where customers actually lose power, and state commissions own it. Most public arguments slide between these without saying so.
 - Bulk supply explains little of what customers feel. US SAIDI was 662.6 minutes in 2024 and 269.2 in 2025. Removing loss of supply leaves 646.1 and 246.8, so upstream problems were about 2.5% and 8.3% of minutes (my arithmetic on [EIA Table 11.1](https://www.eia.gov/electricity/annual/html/epa_11_01.html)). Even in Uri's year the share was about 15%.
 - The failures that matter are correlated. Planning starts from independent failures, such as N-1 and random forced outages. Elliott took 90.5 GW offline, 13% of Eastern capacity ([Utility Dive, 2023-09-22](https://www.utilitydive.com/news/winter-storm-elliott-ferc-nerc-report-power-plant-outages/694451/)). One 230 kV fault dropped about 1,500 MW of data centers in 2024 ([NERC incident review](https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf)).
-- Cold-weather performance did improve. January 2026 outages peaked near 49,700 MW in the Eastern Interconnection against 90,500 MW in Elliott, and 19,420 MW in ERCOT against 35,300 MW in Uri, with no manual load shed and US demand peaking at 666 GW ([Utility Dive, 2026-09-11](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/)). NERC's CEO still called Fern a near miss ([Robb testimony, 2026-03-17](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf)).
+- Cold-weather performance did improve. January 2026 outages peaked near 49,700 MW in the Eastern Interconnection against 90,500 MW in Elliott, and 19,420 MW in ERCOT against 35,300 MW in Uri, with no manual load shed and US demand peaking at 666 GW ([Utility Dive, 2026-09-11](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/)). NERC's CEO still called Fern a near miss, because the storm was not as cold as forecast and closures cut demand ([Robb testimony, 2026-03-17](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf)).
 - Forced outages rose in 2025 without a big storm. WEFOR reached 9.2% from 7.6%, which NERC measures as 68,440 GWh more lost production ([SOR Technical, Table 4.5](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf)). That is 7.8 GW on average across the year, and coal was 58% of it (my arithmetic).
 - Risk has moved into shoulder months and the hours after sunset. On Oct. 12-14, 2026 PJM had more than 61,000 MW out and worked with 66% of its fleet, using emergency procedures in weather it called "unseasonably warm, but not extreme" ([PJM, 2026-10-15](https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/)).
 - NERC's warnings are conditional. It says 13 of 23 areas face adequacy challenges, but a High label needs only 2.4 modeled hours a year or 20 ppm of unserved energy, on data frozen at July 2025 ([2025 LTRA, pp.5-6, 12-13](https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf)). The same report shows why one number misleads: WECC-Basin passes its reserve margin in 2029 and still shows 310 lost-load hours.
@@ -139,7 +139,7 @@ The 2025 rise had no storm behind it. NERC says it was spread across most months
 An Energy Emergency Alert is the formal language between Reliability Coordinators. [EOP-011-4, Attachment 1](https://www.nerc.com/globalassets/standards/reliability-standards/eop/eop-011-4.pdf) defines three levels.
 
 | Level | Title | Condition |
-|---|---|---:|
+|---|---|---|
 | EEA 1 | All available generation resources in use | All available resources are committed to firm load, firm transactions and reserves, and the BA is concerned about sustaining Contingency Reserves |
 | EEA 2 | Load management procedures in effect | The BA is energy deficient and has implemented its plans, but still holds minimum Contingency Reserves |
 | EEA 3 | Firm Load interruption is imminent or in progress | The BA cannot meet minimum Contingency Reserve requirements |
@@ -203,7 +203,7 @@ Fern shows which fixes worked. PJM's event outages fell from 47,000 MW to 24,273
 
 ### Heat, shoulder seasons and net load
 
-Risk now follows net load, meaning load minus wind and solar. ERCOT's 2026 summer risk hour is 9 p.m. and WECC-Northwest's is about 6 p.m. in early September ([NERC 2026 SRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf)). PJM used emergency procedures in September for the hours just after sunset ([PJM, 2026-10-12](https://insidelines.pjm.com/pjm-reviews-september-hot-weather-operations/)).
+Risk now follows net load, meaning load minus wind and solar. ERCOT's 2026 summer risk hour is 9 p.m. and WECC-Northwest's is about 6 p.m. in early September ([NERC 2026 SRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf)). PJM used emergency procedures in September for the hours just after sunset ([PJM, 2026-10-12](https://insidelines.pjm.com/pjm-reviews-september-hot-weather-operations/)). Heat alone is still survivable: operators declared twenty EEAs during June and July 2025 without shedding load ([SOR Technical](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf)).
 
 Shoulder seasons have a different cause. Spring and fall are when owners take equipment out, and data centers raise the floor in every hour. "It really is like a rising sea level," PJM's Christopher Pilong told FERC. "It is every hour of the day" ([PJM, 2026-10-22](https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/)). NERC now reports "several recent instances" of pre-contingent load shed risk, where real-time analysis showed cascading on the next contingency ([SOR Technical](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf)).
 
@@ -399,10 +399,10 @@ Read that next to this guide and three US stories appear. Shoulder-season outage
 
 | Actor | Role | Incentive and pressure |
 |---|---|---|
-| NERC and six Regional Entities | Write and enforce standards, assess risk, run E-ISAC, for a system serving nearly 400 million people ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)) | Warns on adequacy without power to fix it. Robb frames the core issue as supply and demand |
+| NERC and six Regional Entities | Write and enforce standards, assess risk, run E-ISAC, for a system serving nearly 400 million people ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)) | Warns on adequacy without power to fix it. Robb frames the core issue as supply and demand and warns of "national consequence events" |
 | FERC, chaired by Laura Swett | Approves and directs standards, co-leads event reviews. Maximum penalty was $1,584,648 per violation per day as of January 2025 ([Order 906](https://www.federalregister.gov/d/2025-00516)) | Holds bulk-system authority but only "peripheral" reach over adequacy |
 | States | In the court's words, "bear the responsibility to plan for and avert reliability risks on an ongoing basis" ([Utility Dive](https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/)) | Own adequacy and distribution, and answer for bills |
-| DOE | 202(c) orders, the EO 14262 method, rules under EO 14421 | Wants plants kept open, and now faces a narrowed statute |
+| DOE | 202(c) orders, its 2025 adequacy report, rules under EO 14421 | Wants plants kept open, and now faces a narrowed statute |
 | RTOs and operators | Call procedures and manage outages | Judged on blackouts, not uplift, so they lean toward over-commitment |
 | Generators | Sell capacity and energy, and face performance charges | Elliott penalties were cut by about a third in settlement |
 | Gas producers and pipelines | Supply the fuel for the largest generation source | No reliability regulator, and little exposure to an electric shortfall |
@@ -565,7 +565,7 @@ The stay-open orders continue. I read these end dates in each order.
 
 A text search of orders 202-26-44 through -50 finds no mention of the case name, the docket number or "D.C. Circuit." The Campbell renewal is widely treated as the first test, but those orders are already a partial answer. My read is that DOE is treating the ruling as narrow and will make challengers litigate plant by plant. See the [[Regulation and Institutions Field Guide]] for the legal detail, including the Ninth Circuit Centralia case. DOE issued twenty 202(c) orders during Fern, 15 of them first-ever backup generation authorities at large loads, and none of those was used ([Robb testimony](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf); [Utility Dive](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/)).
 
-Output tells its own story. Five plants under orders generated 1.5 million MWh in Q1 2026, down 65% from 4.3 million a year earlier, and two produced nothing in the quarter ([Utility Dive, June 2026](https://www.utilitydive.com/news/doe-202c-power-plants-centralia-campbell-schahfer/822062/)).
+Plants under orders have also run less. Five of them generated 1.5 million MWh in Q1 2026, down 65% from 4.3 million a year earlier, and two produced nothing in the quarter ([Utility Dive, June 2026](https://www.utilitydive.com/news/doe-202c-power-plants-centralia-campbell-schahfer/822062/)).
 
 ### Large loads and inverters
 
@@ -765,7 +765,170 @@ Pending with no date found: FERC action on the computational load standards and 
 - [*Michigan v. DOE*](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf). Forty readable pages on who owns adequacy.
 - [ENTSO-E Iberian final report](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf). The modern reference on voltage collapse in the upward direction.
 - [ENTSO-E report on the Turkish blackout](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf). The home-market case, and it reads like a preview of US shoulder-season risk.
-- [NERC incident review on large load loss](https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf). Seven pages that explain the data center problem.
+- [NERC incident review on large load loss](https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf). A short read that explains the data center problem, including the three-strike scheme.
 - [CEA SB 254 report](https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/sb-254-natcatresiliencyreport4-7-26.pdf). The options California has actually been handed on wildfire liability.
 
-<!-- SOURCES -->
+## Sources
+
+Page numbers are PDF page indices. sec.gov refused automated access when I rechecked it, so every 10-Q and 10-K below was read at the source by the research pass behind this guide and not reread by me. RTO Insider items are lead only because the articles are paywalled. Wikipedia appears once and is marked in the text. ferc.gov blocked access, so FERC orders are read from PJM-hosted copies, the Federal Register or trade press.
+
+NERC standards, alerts and assessments
+
+1. NERC, 2025 Long-Term Reliability Assessment, January 2026. https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf
+2. NERC, 2026 Summer Reliability Assessment. https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf
+3. NERC, 2025-26 Winter Reliability Assessment, November 2025. https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf
+4. NERC, 2026 State of Reliability Overview, 2026-06-24. https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf
+5. NERC, 2026 State of Reliability Technical Assessment. https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf
+6. NERC, Level 3 Alert on computational loads, 2026-05-04. https://www.nerc.com/globalassets/programs/bpsa/alerts/level-3-computational-load-alert.pdf
+7. NERC, Incident Review, Considering Simultaneous Voltage-Sensitive Load Reductions. https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf
+8. NERC, BAL-003-2 Frequency Response Obligation Allocation for Operating Year 2026, corrected 2025-11-14. https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/rs/ba-fro-allocations-for-oy2026.pdf
+9. NERC, Large Loads Action Plan Q3 2026 Update. https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/llap-quarterly-update-q3-2026.pdf
+10. NERC, EOP-011-4, Emergency Operations. https://www.nerc.com/globalassets/standards/reliability-standards/eop/eop-011-4.pdf
+11. NERC, EOP-012-2, Extreme Cold Weather Preparedness and Operations. https://www.nerc.com/globalassets/standards/reliability-standards/eop/eop-012-2.pdf
+12. NERC, EOP-005-3, System Restoration from Blackstart Resources. https://www.nerc.com/globalassets/standards/reliability-standards/eop/eop-005-3.pdf
+13. NERC, TPL-008-1, Extreme Temperature Events. https://www.nerc.com/globalassets/standards/reliability-standards/tpl/tpl-008-1.pdf
+14. NERC, PRC-006-5, Underfrequency Load Shedding. https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-006-5.pdf
+15. NERC, PRC-024-4, Frequency and Voltage Protection Settings. https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-024-4.pdf
+16. NERC, PRC-028-1, Disturbance Monitoring for Inverter-Based Resources. https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-028-1.pdf
+17. NERC, PRC-029-1, Ride-through Requirements for Inverter-Based Resources. https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-029-1.pdf
+18. NERC, PRC-029-2, Ride-through Requirements for Inverter-Based Resources. https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-029-2.pdf
+19. NERC, CIP-003-11. https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-003-11.pdf
+20. NERC, CIP-015-1. https://www.nerc.com/globalassets/standards/reliability-standards/cip/cip-015-1.pdf
+21. NERC, CLO-001-1, final ballot text, October 2026. https://www.nerc.com/globalassets/standards/projects/2026-02/final-ballots/project-2026-02-computational-loads-clo-001-1-final-clean.pdf
+22. NERC, CLO-001-1 Implementation Plan. https://www.nerc.com/globalassets/standards/projects/2026-02/final-ballots/project-2026-02-computational-loads-clo-001-1-implementation-plan-final-clean.pdf
+23. NERC, CLO-002-1 Implementation Plan. https://www.nerc.com/globalassets/standards/projects/2026-02/final-ballots/project-2026-02-computational-loads-clo-002-1-implementation-plan-final-clean.pdf
+24. J. Robb, testimony to the House Energy and Commerce Subcommittee on Energy, 2026-03-17. https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf
+
+Law, orders and courts
+
+25. 16 U.S.C. § 824o, Federal Power Act Section 215. https://www.law.cornell.edu/uscode/text/16/824o
+26. *Michigan v. Department of Energy*, No. 25-1159 (D.C. Cir. 2026-09-11). https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf
+27. FERC, Order 901, FR 2023-23581. https://www.federalregister.gov/d/2023-23581
+28. FERC, Order 906, FR 2025-00516. https://www.federalregister.gov/d/2025-00516
+29. FERC, Order 907, FR 2025-12309. https://www.federalregister.gov/d/2025-12309
+30. FERC, Order 909, FR 2025-14304. https://www.federalregister.gov/d/2025-14304
+31. FERC, Order 918, FR 2026-05711. https://www.federalregister.gov/d/2026-05711
+32. FERC, 196 FERC ¶ 61,214, order in EL26-67, 2026-09-21. https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf
+33. FERC, 197 FERC ¶ 61,019, order in ER26-3515, 2026-10-09. https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf
+34. FERC, Reliability Technical Conference notice, AD26-8, FR 2026-10-20. https://www.govinfo.gov/content/pkg/FR-2026-10-20/html/2026-21435.htm
+35. Executive Order 14421, FR 2026-17843. https://www.federalregister.gov/d/2026-17843
+36. 16 Tex. Admin. Code § 25.55, Weather Emergency Preparedness. https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-55
+
+DOE
+
+37. DOE, Report on Evaluating US Grid Reliability and Security, July 2025. https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20%28FINAL%20JULY%207%29.pdf
+38. DOE, Order 202-26-39, Campbell. https://www.energy.gov/documents/doe-order-no-202-26-39
+39. DOE, Order 202-26-40, Eddystone. https://www.energy.gov/documents/doe-order-no-202-26-40
+40. DOE, Order 202-26-42, Stanton. https://www.energy.gov/documents/doe-order-no-202-26-42
+41. DOE, Order 202-26-44, Centralia. https://www.energy.gov/documents/doe-order-no-202-26-44
+42. DOE, Order 202-26-46, Schahfer. https://www.energy.gov/documents/doe-order-no-202-26-46
+43. DOE, Order 202-26-47, Culley. https://www.energy.gov/documents/doe-order-no-202-26-47
+44. DOE, Order 202-26-49, Craig. https://www.energy.gov/documents/doe-order-no-202-26-49
+45. DOE, Order 202-26-50, PJM backup generation, effective 2026-10-13 to 10-16. https://www.energy.gov/documents/doe-order-no-202-26-50
+46. DOE, statement on Campbell during Winter Storm Fern. https://www.energy.gov/articles/energy-secretary-prevents-closure-coal-plant-provided-essential-power-during-winter-storm
+
+PJM and its monitor
+
+47. PJM, Manual 13: Emergency Operations, Rev. 98, effective 2026-06-24. https://www.pjm.com/-/media/DotCom/documents/manuals/m13.pdf
+48. PJM, Manual 18: PJM Capacity Market, Rev. 63, effective 2026-09-24. https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf
+49. PJM, Winter Storm Elliott Event Analysis and Recommendation Report, 2023-07-17. https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf
+50. PJM, Cold Weather Update to the Operating Committee, 2026-02-05. https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260205/20260205-item-03---cold-weather-update.pdf
+51. Monitoring Analytics, Winter Storm Fern analysis, 2026-04-08. https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf
+52. Monitoring Analytics, Q2 2026 State of the Market, Section 4. https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf
+53. PJM, prefiled statement in AD26-8, 2026-10-14. https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261014-ad26-8-000.pdf
+54. PJM, 2028/2029 BRA Report, 2026-07-14. https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf
+55. PJM, RPM auction schedule. https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf
+56. PJM Inside Lines, Providing Reliable Electricity in a New Reality, 2026-10-15. https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/
+57. PJM Inside Lines, PJM, FERC Focus on Large Load Challenges at Tech Conference, 2026-10-22. https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/
+58. PJM Inside Lines, PJM Reviews September Hot Weather Operations, 2026-10-12. https://insidelines.pjm.com/pjm-reviews-september-hot-weather-operations/
+59. PJM Inside Lines, operations update on the Maximum Generation Alert, October 2026. https://insidelines.pjm.com/operations-update-extends-maximum-generation-alert-calls-on-demand-response/
+60. PJM Inside Lines, Reliability Standards to Manage Large Load Disconnection Events, September 2026. https://insidelines.pjm.com/reliability-standards-to-manage-large-load-disconnection-events-proposed-by-pjm/
+61. PJM Inside Lines, PJM Files Amended Reliability Backstop Proposal, 2026-10-29. https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/
+
+Europe and Turkey
+
+62. ENTSO-E Expert Panel, final report media briefing, 2026-03-20. https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/260318_Final%20report_press%20briefing%20PPT_Final.pdf
+63. ENTSO-E Expert Panel, Final Report on the Grid Incident in Spain and Portugal on 28 April 2025. https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf
+64. ENTSO-E Project Group Turkey, Report on Blackout in Turkey on 31st March 2015, 2015-09-21. https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf
+65. Elektrik Piyasası Yan Hizmetler Yönetmeliği, consolidated text. https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24112.pdf
+66. Law 6446, Elektrik Piyasası Kanunu. https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6446.pdf
+
+EIA and research
+
+67. EIA, Electric Power Annual Table 11.1. https://www.eia.gov/electricity/annual/html/epa_11_01.html
+68. EIA, Electric Power Annual Table 11.2. https://www.eia.gov/electricity/annual/html/epa_11_02.html
+69. EIA, Today in Energy 67046, Henry Hub in January 2026. https://www.eia.gov/todayinenergy/detail.php?id=67046
+70. EIA, Today in Energy 67084, coal in the January storm. https://www.eia.gov/todayinenergy/detail.php?id=67084
+71. EIA, Today in Energy 67104, New England's generation mix. https://www.eia.gov/todayinenergy/detail.php?id=67104
+72. EIA, Today in Energy 67124, record storage withdrawal. https://www.eia.gov/todayinenergy/detail.php?id=67124
+73. EIA, Today in Energy 67906, ERCOT record peak. https://www.eia.gov/todayinenergy/detail.php?id=67906
+74. EIA, Today in Energy 68305, PJM, ERCOT and SWPP records. https://www.eia.gov/todayinenergy/detail.php?id=68305
+75. Golding, Kumar and Mertens, Cost of Texas' 2021 deep freeze justifies weatherization, Dallas Fed, 2021-04-15. https://www.dallasfed.org/research/economics/2021/0415
+76. University of Texas at Austin, The Timeline and Events of the February 2021 Texas Electric Grid Blackouts, 2021-07. https://energy.utexas.edu/sites/default/files/UTAustin%20%282021%29%20EventsFebruary2021TexasBlackout%2020210714.pdf
+77. LBNL, Assessing Changes in the Reliability of the US Electric Power System, LBNL-188741. https://eta-publications.lbl.gov/sites/default/files/lbnl-188741.pdf
+78. LBNL, Updated Value of Service Reliability Estimates, LBNL-6941E. https://eta-publications.lbl.gov/sites/default/files/lbnl-6941e.pdf
+79. Energy Institute at Haas, Who Should Pay for Utility-Ignited Wildfires?, 2026-08-24. https://energyathaas.wordpress.com/2026/08/24/who-should-pay-for-utility-ignited-wildfires/
+80. California Earthquake Authority, SB 254 report, 2026-04-07. https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/sb-254-natcatresiliencyreport4-7-26.pdf
+81. Grid Strategies, Review of NERC's 2026 SRA, 2026-07-01. https://gridstrategiesllc.com/wp-content/uploads/NERC-2026-SRA-Review_260701.pdf
+82. Niskanen Center and Grid Strategies, Winter Storm Fern report, 2026-03-25. https://www.niskanencenter.org/wp-content/uploads/2026/03/Niskanen-Grid-Strategies-Fern-Report.pdf
+
+Company filings
+
+83. Edison International, 10-K for 2025. https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm
+84. Edison International, 10-Q for Q3 2026. https://www.sec.gov/Archives/edgar/data/827052/000082705226000073/eix-20260930.htm
+85. PG&E, 10-Q for Q3 2026. https://www.sec.gov/Archives/edgar/data/1004980/000100498026000055/pcg-20260930.htm
+86. PG&E, Q3 2026 earnings presentation. https://s21.q4cdn.com/673114418/files/content_files/Q3_26-Earnings-Presentation.pdf
+87. Berkshire Hathaway Energy, 10-Q for Q2 2026. https://www.sec.gov/Archives/edgar/data/1081316/000108131626000017/bhe-20260630.htm
+88. Hawaiian Electric, 10-Q for Q2 2026. https://www.sec.gov/Archives/edgar/data/354707/000035470726000054/he-20260630.htm
+89. Xcel Energy, 10-Q for Q3 2026. https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm
+
+Trade press and secondary
+
+90. POWER, DOE 202(c) orders log. https://www.powermag.com/doe-has-issued-more-than-40-section-202c-emergency-orders-since-may-2025-heres-an-updated-log
+91. POWER, FERC Orders Mandatory NERC Reliability Standards for Data Center and Other Computational Loads, July 2026. https://www.powermag.com/ferc-orders-mandatory-nerc-reliability-standards-for-data-center-and-other-computational-loads/
+92. POWER, NERC Reliability Standards for Data Centers and Crypto Loads Pass Final Ballot, October 2026. https://www.powermag.com/nerc-reliability-standards-for-data-centers-and-crypto-loads-pass-final-ballot-advance-to-board-review/
+93. POWER, 3 GW Off PJM, Again, August 2026. https://www.powermag.com/3-gw-off-pjm-again-what-nercs-2024-investigation-already-told-us/
+94. T&D World, FERC, NERC Staff Review 2021 Winter Freeze. https://www.tdworld.com/disaster-response/article/21176437/ferc-nerc-staff-review-2021-winter-freeze-recommend-standards-improvements
+95. T&D World, FERC-NERC review of the 2026 Arctic cold period, 2026-09-23. https://www.tdworld.com/reliability-and-resiliency/news/55407322/ferc-nerc-review-finds-bulk-power-system-improvements-during-winter-2026-arctic-cold-period
+96. ArentFox Schiff, DC Circuit Decision Emphasizes Limits on DOE's Emergency Grid Authority. https://www.afslaw.com/perspectives/energy-cleantech-counsel/dc-circuit-decision-emphasizes-limits-does-emergency-grid
+97. RTO Insider, NERC Standards Committee approves large load project, lead only. https://www.rtoinsider.com/149147-nerc-standards-committee-approves-large-load-project/
+98. Wikipedia, 2021 Texas power crisis. https://en.wikipedia.org/wiki/2021_Texas_power_crisis
+99. Utility Dive, Winter Storm Elliott FERC-NERC report, 2023-09-22. https://www.utilitydive.com/news/winter-storm-elliott-ferc-nerc-report-power-plant-outages/694451/
+100. Utility Dive, PJM Elliott penalties settlement, 2023-10-02. https://www.utilitydive.com/news/pjm-calpine-talen-winter-storm-elliott-penalties-settlement-agreement-ferc/695296/
+101. Utility Dive, substation attacks and FERC's directive, 2022-12-16. https://www.utilitydive.com/news/substation-attacks-ferc-nerc-physical-security-grid-duke-pge/638948/
+102. Utility Dive, NERC on physical security rules, 2023-04-17. https://www.utilitydive.com/news/nerc-physical-security-rules-critical-substations-duke-puget-sound-energy-attacks/647779/
+103. Utility Dive, NERC reclassifies MISO, 2025-06-18. https://www.utilitydive.com/news/nerc-reclassifies-miso-reliability-risk-data-error/751015/
+104. Utility Dive, DOE report on load growth and retirements, 2025-07-08. https://www.utilitydive.com/news/load-growth-plant-retirements-blackouts-doe/752408/
+105. Utility Dive, Texas regulators approve CenterPoint's resiliency plan, 2025-08-25. https://www.utilitydive.com/news/texas-regulators-trim-approve-27b-centerpoint-system-resiliency-plan/758476/
+106. Utility Dive, Shareholder earnings shouldn't be default source for wildfire costs, 2025-10-06. https://www.utilitydive.com/news/shareholder-earnings-shouldnt-be-default-source-for-wildfire-costs-brattl/801979/
+107. Utility Dive, China and utility cyber threats, 2025-12-03. https://www.utilitydive.com/news/china-energy-utility-cyber-threat-typhoon/806893/
+108. Utility Dive, California ROE decision, 2025-12-19. https://www.utilitydive.com/news/california-public-utilities-commission-return-equity-wildfires/808346/
+109. Utility Dive, Portland General and PacifiCorp's Washington utility, 2026-02-18. https://www.utilitydive.com/news/pge-portland-general-pacificorp-washington-utility/812422/
+110. Utility Dive, NERC and FERC on DOE's emergency orders, 2026-02-20. https://www.utilitydive.com/news/doe-emergency-power-plant-orders-grid-reliability-nerc-ferc/812660/
+111. Utility Dive, drones, Iran and the grid, 2026-03-05. https://www.utilitydive.com/news/utilities-power-grid-drone-attacks-nerc-iran/813873/
+112. Utility Dive, NERC overstates reliability risks, 2026-03-10. https://www.utilitydive.com/news/nerc-overstates-reliability-risks-in-long-term-assessment-grid-strategies/814292/
+113. Utility Dive, Sierra Club on 202(c) costs, 2026-03-18. https://www.utilitydive.com/news/doe-202c-cost-235m-coal-sierra-club/815045/
+114. Utility Dive, Fern a classic near-miss, 2026-03-20. https://www.utilitydive.com/news/januarys-winter-storm-fern-was-classic-near-miss-for-us-grid-says-nerc/815291/
+115. Utility Dive op-ed, data and gas-electric coordination, 2026-03-30. https://www.utilitydive.com/news/better-data-pipelines-gas-electric-coordination/812084/
+116. Utility Dive, NERC, CISA and Iranian actors, 2026-04-08. https://www.utilitydive.com/news/nerc-cisa-iran-war-cyber-hacking/816914/
+117. Utility Dive, Defense Production Act and transformers, 2026-04-22. https://www.utilitydive.com/news/what-does-trumps-wartime-powers-flex-mean-for-the-transformer-shortage/818159/
+118. Utility Dive op-ed, low impact and risk, 2026-05-14. https://www.utilitydive.com/news/when-low-impact-doesnt-mean-low-risk-cyber-nerc/819730/
+119. Utility Dive, PJM's DOE order to curtail data centers, May 2026. https://www.utilitydive.com/news/pjm-doe-emergency-order-curtail-data-centers/820571/
+120. Utility Dive, output at plants under 202(c), June 2026. https://www.utilitydive.com/news/doe-202c-power-plants-centralia-campbell-schahfer/822062/
+121. Utility Dive, PJM anticipates a new record, 2026-07-02. https://www.utilitydive.com/news/heat-wave-tests-power-grid-pjm-anticipates-new-record/824329/
+122. Utility Dive, CPS Energy to pay for Uri gas, 2026-07-07. https://www.utilitydive.com/news/cps-energy-pay-around-400m-winter-storm-uri-gas/824589/
+123. Utility Dive, Texas PUC approves ride-through rules, 2026-07-13. https://www.utilitydive.com/news/texas-puc-approves-ride-through-rules-data-centers/825051/
+124. Utility Dive, California utility credit downgrades, 2026-07-31. https://www.utilitydive.com/news/california-utilities-credit-downgrades-wildfire-liability-edison/826678/
+125. Utility Dive, Trump declares emergency on foreign-made equipment, 2026-08-27. https://www.utilitydive.com/news/trump-declares-emergency-moves-to-block-some-foreign-made-equipment-from-g/828959/
+126. Utility Dive, Wildfire costs loom over California session, 2026-09-01. https://www.utilitydive.com/news/wildfire-costs-california-legislature-solar/829295/
+127. Utility Dive, Unplanned power plant outages fell sharply, 2026-09-11. https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/
+128. Utility Dive, Appeals court vacates DOE order, 2026-09-11. https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/
+129. Utility Dive, FERC rejects TransAlta plan, October 2026. https://www.utilitydive.com/news/ferc-transalta-202c-cost-recovery-centralia/832001/
+130. Utility Dive, Virginia approves Dominion fuel securitization, 2026-10-07. https://www.utilitydive.com/news/virginia-regulators-approve-dominions-fuel-cost-recovery-securitization/832387/
+131. Utility Dive, California ISO, shutoffs and heat, 2026-10-13. https://www.utilitydive.com/news/california-iso-planned-shutoffs-heat-wave-wind/832865/
+132. Utility Dive, PG&E needs wildfire policy reform, 2026-10-23. https://www.utilitydive.com/news/pge-needs-wildfire-policy-reform-to-manage-tail-risk-ceo-says/833845/
+133. Utility Dive, Reliability standards for AI data centers, updated 2026-10-27. https://www.utilitydive.com/news/reliability-standards-ai-data-centers-crypto-miners-pass-final-nerc-ba/833094/
+134. Utility Dive, PJM urges FERC to dismiss Mon Power, 2026-10-27. https://www.utilitydive.com/news/pjm-ferc-mon-power-winter-storm-fern-complaint/872855/
+135. Utility Dive, CMS Energy CEO on data centers and Campbell, October 2026. https://www.utilitydive.com/news/cms-energy-ceo-predicts-data-center-progress-after-midterms/873057/
+136. Utility Dive, Chinese-linked developer loses appeal, 2026-10-29. https://www.utilitydive.com/news/chinese-linked-solar-developer-loses-appeal-to-connect-to-texas-grid/873178/
+137. Utility Dive, Lack of wildfire reform, 2026-10-30. https://www.utilitydive.com/news/wildfire-reform-sce-edison-international-earnings/873322/

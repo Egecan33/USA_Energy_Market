@@ -1,0 +1,589 @@
+{
+  "episode_id": "energy-gang-2026-10-29-the-future-of-the-grid-can",
+  "one_liner": "Forecast-based line ratings, battery-backed flexible data centers and solid-state transformers can buy time on the existing grid, but only permitting reform and durable bipartisan policy deliver the long-term build.",
+  "summary": "Recorded at the ACORE Grid Forum about two weeks before the 2026 midterms, the episode tests how much capacity can be found without new wires. Georg Rute of Gridraven argues that dynamic line ratings were held back by a technical problem, not just utility conservatism: operators need trustworthy forecasts hours and days ahead, including wind in sheltered spans. Europe has moved first, and he frames the technology as buying time, adding 10 to 20 percent of capacity quickly while new transmission is built, with congestion savings of a quarter to half of PJM's roughly $200 per household. Jeff Bladen of Verrus argues the grid is short of capacity for only a few dozen hours a year. Verrus therefore uses a half-gigawatt, four-hour battery as primary backup at a half-gigawatt campus, lets utilities dispatch the load down through OpenADR, and seeks connection ahead of upgrades it pays for. He calls islanded power a missed opportunity that can require up to twice the infrastructure and removes capital from the shared grid, and says flexible loads should be studied differently and connected first, though the White House's 60-day idea is not happening. Carla Pinzón of Expand Power pitches stacked wide-bandgap modules as a solid-state transformer that handles AC and DC and consolidates solar balance-of-plant for a claimed 30 percent capex saving; none are widely deployed yet, so she starts with solar to build a track record before data centers. Ray Long of ACORE closes on politics: a 417-page bipartisan permitting bill faces a first Senate vote on November 9, and it would bound federal reviews and limit appeals. He argues that the IRA's reversal by the One Big Beautiful Bill Act makes durability, meaning bipartisanship and no reliance on later guidance, the first principle of any future tax credit, and that the industry is losing the perception fight on reliability and cost.",
+  "why_it_matters": "The episode gives concrete sizing for near-term grid capacity options: DLR at 10 to 20 percent, a congestion bill of $17 to 20 billion, a four-hour battery giving five to six hours of ride at realistic data center load, and off-grid builds of up to twice the infrastructure. It also shows what the argument for flexible-load fast-tracking looks like from an operator with PJM and MISO experience, and dates the permitting bill's Senate path. Nearly every figure comes from an interested party, and ACORE sponsored the show, so these are vendor and trade-group positions to check against FERC, PJM market monitor and LBNL data.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "storage-flexibility",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "retail-affordability"
+  ],
+  "guests": [
+    { "name": "Georg Rute", "role": "Chief executive", "org": "Gridraven" },
+    { "name": "Jeff Bladen", "role": "Head of energy and policy", "org": "Verrus" },
+    { "name": "Carla Pinzón", "role": "Founder and chief executive", "org": "Expand Power Technologies" },
+    { "name": "Ray Long", "role": "President and chief executive", "org": "American Council on Renewable Energy" }
+  ],
+  "sections": [
+    { "at": "00:02:01", "title": "How dynamic line ratings work and why they stalled", "summary": "Rute explains the weather sensitivity of transmission lines, why sheltered-span wind forecasting is the hard part, and why utilities distrusted earlier measurements and forecasts." },
+    { "at": "00:06:09", "title": "Europe first, US utility incentives", "summary": "Germany and Finland as forecast-based deployments, the US as already aggressive on ratings, and why utilities in a growth period can use DLR to justify rather than replace new lines." },
+    { "at": "00:12:35", "title": "What is driving bills and how much congestion GETs can save", "summary": "Rute decomposes the 15 percent bill rise into wires, wholesale energy and congestion, and sizes the DLR saving as a quarter to half of congestion cost." },
+    { "at": "00:18:54", "title": "Verrus and the battery-backed flexible data center", "summary": "Bladen sets out peak-only scarcity, a redesigned electrical topology, utility-scale batteries as primary backup, and a third to 50 percent more servers per interconnection." },
+    { "at": "00:27:24", "title": "Battery duration, high-voltage reliability and control", "summary": "Why four-hour batteries suffice given 70 to 90 percent load and reliable high-voltage connections, and how the PowerFlow platform plugs into utility DERMS over OpenADR." },
+    { "at": "00:30:46", "title": "The case against islanded data centers", "summary": "Bladen argues off-grid systems duplicate generation, cost more, are less reliable and divert capital from the shared grid; ride-through events in Virginia and NERC standards follow." },
+    { "at": "00:38:15", "title": "Fast-tracking flexible load interconnection", "summary": "Flexible loads should go first, the 60-day federal ambition is unmet, and Virginia, Portland General, community acceptance and state policy are the routes forward." },
+    { "at": "00:44:39", "title": "Solid-state transformers", "summary": "Pinzon contrasts passive oil-filled transformers with stacked power electronics modules, and explains the solar-first go-to-market and reliability strategy." },
+    { "at": "00:56:23", "title": "The bipartisan permitting bill", "summary": "Long gives the bill's history, Senate timetable, project permitting durations, and the federal review and judicial review provisions." },
+    { "at": "01:04:05", "title": "Midterms and durable policy after the OBBBA", "summary": "Long argues deliverable resources are politically neutral, and that any IRA 2.0 must start from bipartisan durability and minimal reliance on guidance." },
+    { "at": "01:12:48", "title": "Perception of renewables and land use", "summary": "Long contrasts the facts on price with polling that shows eroded support, and the land-rights contrast between oil and gas and solar." }
+  ],
+  "claims": [
+    {
+      "text": "Transmission line capacity is highly weather dependent: Rute says wind cooling a line can allow up to twice the power, and cold weather about 20 percent more.",
+      "kind": "mechanism",
+      "speaker": "Georg Rute",
+      "at": "00:02:01",
+      "quote": "cools down those wires so you can push up to twice as much power through",
+      "concepts": ["Dynamic Line Rating", "Transmission Line Rating"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dynamic line ratings need a detailed weather forecast, especially of wind in sheltered spans such as forests, because a hundred-mile line is sheltered in parts and generic forecasts cannot rate it accurately.",
+      "kind": "mechanism",
+      "speaker": "Georg Rute",
+      "at": "00:03:02",
+      "quote": "if a hundred-mile transmission line goes through a country, it will be sheltered in some parts",
+      "concepts": ["Dynamic Line Rating"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rute says DLR adoption has been slow mainly for a technical reason: sensor measurements show only the present, while RTOs and ISOs need ratings hours and days ahead, and utility trials repeatedly found the measurements and forecasts untrustworthy.",
+      "kind": "opinion",
+      "speaker": "Georg Rute",
+      "at": "00:04:07",
+      "quote": "utilities have concluded that they cannot really trust those measurements and forecasts",
+      "concepts": ["Dynamic Line Rating", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rute says roughly a third of Europe already uses some form of weather forecasting to rate transmission lines, with Germany first because its single national price leaves heavy north-south congestion.",
+      "kind": "fact",
+      "speaker": "Georg Rute",
+      "at": "00:06:09",
+      "quote": "roughly a third of Europe is already using some some form of weather forecasting to rate their lines",
+      "concepts": ["Dynamic Line Rating", "Transmission Congestion"],
+      "confidence": "medium"
+    },
+    {
+      "text": "German grid operators correct weather forecasts using weather stations placed at sheltered locations along lines, then offer the additional capacity to day-ahead energy markets.",
+      "kind": "mechanism",
+      "speaker": "Georg Rute",
+      "at": "00:07:12",
+      "quote": "correcting the weather forecast on the basis of those measurements",
+      "concepts": ["Dynamic Line Rating"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gridraven's deployment with Finland's national grid covers the full network with no sensors or hardware and yields about 10 percent more capacity, according to the vendor.",
+      "kind": "number",
+      "speaker": "Georg Rute",
+      "at": "00:07:12",
+      "quote": "There's no sensors or hardware installed",
+      "concepts": ["Dynamic Line Rating", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rute argues the rate-base objection to grid-enhancing technology is weaker in a load-growth period: regulators want utilities to justify new lines, and showing DLR has been applied first strengthens that case while build needs remain large.",
+      "kind": "opinion",
+      "speaker": "Georg Rute",
+      "at": "00:09:22",
+      "quote": "the best justification for for requiring to build new lines is to say we've done everything possible",
+      "concepts": ["Grid-Enhancing Technology", "Rate Base", "Averch-Johnson Effect"],
+      "confidence": "low"
+    },
+    {
+      "text": "Rute says US retail bills rose about 15 percent in three years, with more than half from grid building and about a third from wholesale energy prices, largely tied to gas prices.",
+      "kind": "number",
+      "speaker": "Georg Rute",
+      "at": "00:12:35",
+      "quote": "bills have gone up by about 15% in three years, and more than half of that has been building the grid",
+      "concepts": ["Energy Affordability", "Average Retail Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Congestion cost is the extra fuel cost of running a more expensive nearby plant when cheaper power cannot be delivered; Rute puts it at $17 to 20 billion a year in the US and around $200 per household a year in PJM, a figure he says has doubled.",
+      "kind": "mechanism",
+      "speaker": "Georg Rute",
+      "at": "00:13:36",
+      "quote": "So we had to turn on a more expensive power plant, and that's an extra fuel cost that's a congestion cost",
+      "concepts": ["Transmission Congestion"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rute estimates grid-enhancing technologies could save a quarter to half of congestion cost, and says that is five to ten percent of the overall bill increase, on a claim that congestion was about a tenth of that increase; those inputs multiply to only 2.5 to 5 percent, so his arithmetic does not close.",
+      "kind": "number",
+      "speaker": "Georg Rute",
+      "at": "00:15:38",
+      "quote": "around a tenth of that has been congestion in the grid specifically",
+      "concepts": ["Grid-Enhancing Technology", "Transmission Congestion", "Energy Affordability"],
+      "confidence": "low"
+    },
+    {
+      "text": "Rute frames DLR as a bridge rather than a substitute for wires: a data-only forecast feed can add 10 to 20 percent of capacity in a few days and hold congestion cost down while new transmission is built.",
+      "kind": "opinion",
+      "speaker": "Georg Rute",
+      "at": "00:14:36",
+      "quote": "you can almost add 10 to 20 percent of transmission capacity in a few days",
+      "concepts": ["Dynamic Line Rating", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bladen argues that capacity is scarce for only a few dozen hours a year because the grid was designed for the most extreme peak hours, so flexibility in those hours unlocks room for large loads.",
+      "kind": "opinion",
+      "speaker": "Jeff Bladen",
+      "at": "00:22:10",
+      "quote": "but for a few dozen hours of the year, there's plenty of capacity on the grid",
+      "concepts": ["Load Flexibility", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Verrus sizes utility-scale batteries as primary backup at parity with the campus, so a half-gigawatt data center has a half gigawatt of batteries lasting four hours or more, replacing the usual backup role.",
+      "kind": "fact",
+      "speaker": "Jeff Bladen",
+      "at": "00:24:14",
+      "quote": "if you have a half gigawatt data center, that means you have a half gigawatt of battery energy storage",
+      "concepts": ["Flexible Data Center", "Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Verrus lets an RTO or local utility dispatch its grid draw down by discharging the batteries without interrupting compute, which allows connection on constrained grid before an upgrade that Verrus pays for is complete.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:24:14",
+      "quote": "we can accomplish that by dispatching the batteries without interrupting any of the computing workloads",
+      "concepts": ["Flexible Data Center", "Load Flexibility", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bladen claims Verrus's redesigned electrical topology plus batteries allows a third to 50 percent more servers behind the same utility interconnection, by removing legacy data center inefficiency.",
+      "kind": "number",
+      "speaker": "Jeff Bladen",
+      "at": "00:25:16",
+      "quote": "something on the order of a third to 50 percent more computing servers",
+      "concepts": ["Data Center Utilization", "Flexible Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "A four-hour battery at a data center gives five to six hours of practical duration because load runs at 70 to 90 percent of nameplate; duration is roughly nameplate hours divided by the load factor, so 4 h / 0.7 is about 5.7 h.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:28:35",
+      "quote": "between uh five to six hours of life out of the batteries",
+      "concepts": ["Flexible Data Center", "Data Center Utilization", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bladen argues batteries can replace long-duration backup because large data centers connect at the highest voltages, where unplanned multi-hour outages are very rare, unlike the distribution-level outages people experience at home.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:28:35",
+      "quote": "haven't seen unplanned multi-hour outages for 20 years or more",
+      "concepts": ["Flexible Data Center", "Distribution Reliability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Verrus's PowerFlow optimization platform integrates with utility distribution energy management systems through the open OpenADR protocol, so utilities can dispatch the data center as flexible load from existing platforms.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:30:46",
+      "quote": "a standard open protocol for dispatching flexible loads",
+      "concepts": ["Flexible Data Center", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "A reliable islanded data center needs several generators for each unit of load because of maintenance and forced outages, so Bladen says it can take up to twice the infrastructure a grid connection would need.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:35:09",
+      "quote": "as much as twice the amount of infrastructure you need for this islanded system",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bladen argues capital spent on islanded power is deployed exclusively for private interest and is lost to the shared grid, so off-grid data centers are a missed opportunity for affordability and reliability.",
+      "kind": "opinion",
+      "speaker": "Jeff Bladen",
+      "at": "00:31:55",
+      "quote": "capital that is being deployed exclusively for a private interest",
+      "concepts": ["Off-Grid Data Center", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bladen says studies, mostly from Virginia, show power bills in Northern Virginia rose far more slowly than in the rest of PJM, in part because data centers pay for more of the grid; he speaks as a data center executive and cites no named study.",
+      "kind": "fact",
+      "speaker": "Jeff Bladen",
+      "at": "00:34:06",
+      "quote": "have gone up far more slowly than the rest of PJM",
+      "concepts": ["Large Load Rate Impact", "Cost Shifting"],
+      "confidence": "low"
+    },
+    {
+      "text": "Large data centers tripped offline in Virginia because a minor fault made them read the whole grid as failing; Bladen calls this bad technical design, says NERC is addressing it through ride-through standards, and says Verrus batteries also react to counteract such events.",
+      "kind": "mechanism",
+      "speaker": "Jeff Bladen",
+      "at": "00:36:11",
+      "quote": "a minor fault on the system causes the data centers to think the whole grid is going down",
+      "concepts": ["Load Ride-Through", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Bladen argues flexible loads should be studied differently and connected first, because they need few upgrades, add a grid resource, and add revenue toward existing grid cost without new infrastructure cost.",
+      "kind": "opinion",
+      "speaker": "Jeff Bladen",
+      "at": "00:39:19",
+      "quote": "we should not make the flexible loads wait in line",
+      "concepts": ["Large Load Interconnection", "Flexible Data Center", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of October 2026, Bladen says the 60-day interconnection for flexible data centers described by White House Energy Dominance Council officials is not happening, for technical and legal or regulatory reasons, even in states legislating for it.",
+      "kind": "fact",
+      "speaker": "Jeff Bladen",
+      "at": "00:40:21",
+      "quote": "No, it's not happening.",
+      "concepts": ["Large Load Interconnection", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Virginia legislation passed after Governor Spanberger took office requires utilities to measure how efficiently they use the existing grid and directs the commission to create fast-track interconnection for flexible loads.",
+      "kind": "fact",
+      "speaker": "Jeff Bladen",
+      "at": "00:40:21",
+      "quote": "requiring the utilities to both measure how efficiently they're using the grid",
+      "concepts": ["Large Load Interconnection", "Expedited Interconnection Track"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Incumbent transformers are passive oil-immersed devices of metal wrapped in wire that only step AC voltage, cannot be controlled or handle DC, and carry lead times over two years because of bespoke manufacturing.",
+      "kind": "mechanism",
+      "speaker": "Carla Pinzón",
+      "at": "00:46:51",
+      "quote": "this big piece of metal with wire wrapped around it, immersed in oil",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "A solid-state transformer places wide-bandgap semiconductor switches in software-defined modules, then stacks the modules to reach grid voltage and power, offering a smaller footprint, control and AC and DC capability.",
+      "kind": "mechanism",
+      "speaker": "Carla Pinzón",
+      "at": "00:47:52",
+      "quote": "stack those modules together to get the higher voltages, higher power that the grid requires",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Solid-state transformers have been researched for decades but are not yet in widespread commercial deployment as of October 2026, according to one of their vendors.",
+      "kind": "fact",
+      "speaker": "Carla Pinzón",
+      "at": "00:48:56",
+      "quote": "SSTs have been researched for decades, but they haven't quite made that commercial leap yet",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Expand Power claims a 30 percent capex saving for solar developers by consolidating the inverter, combiner, disconnect, switchgear and transformer into a single solid-state unit; this is an unproven vendor claim before commercial deployment.",
+      "kind": "number",
+      "speaker": "Carla Pinzón",
+      "at": "00:51:58",
+      "quote": "we save 30% on CapEx",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Expand Power is entering solar before data centers because Pinzon sees solar as a low barrier to entry with acute pain, whereas data centers are more risk-averse and need a field track record first.",
+      "kind": "opinion",
+      "speaker": "Carla Pinzón",
+      "at": "00:53:03",
+      "quote": "Data centers are historically much more risk-averse",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long says a transmission line can take from seven to 17 years to permit and build, and a supply project at least about five years before construction, too slow for the power needed in the next four years.",
+      "kind": "number",
+      "speaker": "Ray Long",
+      "at": "01:01:52",
+      "quote": "seven years up to 17 years in the case of some major projects",
+      "concepts": ["Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bipartisan permitting bill would streamline federal reviews such as NEPA, historic preservation and Clean Water Act processes toward a go or no-go decision in a finite time, and limit appeals in judicial review.",
+      "kind": "mechanism",
+      "speaker": "Ray Long",
+      "at": "01:02:54",
+      "quote": "it would limit the amount of appeals that can be launched against a particular project",
+      "concepts": ["Bipartisan American Affordability and Jobs Act", "National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long says the bill has been about four years in the making since the failed EPRA effort, runs to 417 pages, and came from four senators on two committees working with the White House; ACORE has endorsed it.",
+      "kind": "fact",
+      "speaker": "Ray Long",
+      "at": "00:58:33",
+      "quote": "417 pages, it's very comprehensive",
+      "concepts": ["Bipartisan American Affordability and Jobs Act"],
+      "confidence": "high"
+    },
+    {
+      "text": "Long argues the 10-year IRA incentives drew investment and manufacturing, and that the One Big Beautiful Bill Act reversal two and a half years later left a large risk for capital committed on the basis of a reconciliation bill.",
+      "kind": "opinion",
+      "speaker": "Ray Long",
+      "at": "01:07:15",
+      "quote": "there's a tremendous amount of risk for any developer",
+      "concepts": ["Inflation Reduction Act", "One Big Beautiful Bill Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long's test for future clean energy policy starts with durability, meaning bipartisan passage rather than reconciliation, and with little reliance on later guidance, since investors want final guidance before committing capital.",
+      "kind": "opinion",
+      "speaker": "Ray Long",
+      "at": "01:08:21",
+      "quote": "And durability for us means bipartisan.",
+      "concepts": ["Inflation Reduction Act", "One Big Beautiful Bill Act", "Investment Tax Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long says only transmission, wind, solar, storage and a little natural gas can be built in the next four years, a claim from the head of a renewable trade group.",
+      "kind": "opinion",
+      "speaker": "Ray Long",
+      "at": "01:05:06",
+      "quote": "transmissions number one, then wind, solar, storage, batteries, and a little bit of natural gas",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Long cites a 2025 Pew poll showing that Republican and Democratic voters alike view renewables less favorably than 10 years ago, and reads the crosstabs as showing the reliability and cost message took hold.",
+      "kind": "fact",
+      "speaker": "Ray Long",
+      "at": "01:15:01",
+      "quote": "renewables are not reliable and too expensive was permeating",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Line capacity uplift from wind cooling", "value": "up to 2x", "unit": "multiple of power", "as_of": "2026-10", "region": null, "speaker": "Georg Rute", "at": "00:02:01" },
+    { "metric": "Line capacity uplift in cold weather", "value": "20", "unit": "percent", "as_of": "2026-10", "region": null, "speaker": "Georg Rute", "at": "00:02:01" },
+    { "metric": "Share of Europe using weather-forecast line ratings", "value": "about one third", "unit": null, "as_of": "2026-10", "region": "Europe", "speaker": "Georg Rute", "at": "00:06:09" },
+    { "metric": "Capacity gain from Gridraven forecast ratings", "value": "10", "unit": "percent", "as_of": "2026-10", "region": "Finland", "speaker": "Georg Rute", "at": "00:07:12" },
+    { "metric": "Fast capacity addition from DLR", "value": "10 to 20", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Georg Rute", "at": "00:14:36" },
+    { "metric": "Rise in electricity bills", "value": "about 15", "unit": "percent over three years", "as_of": "2026-10", "region": "US", "speaker": "Georg Rute", "at": "00:12:35" },
+    { "metric": "Grid building share of bill increase", "value": "more than half", "unit": null, "as_of": "2026-10", "region": "US", "speaker": "Georg Rute", "at": "00:12:35" },
+    { "metric": "Wholesale energy share of bill increase", "value": "about one third", "unit": null, "as_of": "2026-10", "region": "US", "speaker": "Georg Rute", "at": "00:12:35" },
+    { "metric": "Annual congestion cost", "value": "17 to 20", "unit": "billion USD", "as_of": "2026-10", "region": "US", "speaker": "Georg Rute", "at": "00:13:36" },
+    { "metric": "Congestion cost per household", "value": "about 200", "unit": "USD per household per year", "as_of": "2026-10", "region": "PJM", "speaker": "Georg Rute", "at": "00:13:36" },
+    { "metric": "Share of congestion GETs could save", "value": "a quarter to half", "unit": null, "as_of": "2026-10", "region": "PJM", "speaker": "Georg Rute", "at": "00:15:38" },
+    { "metric": "Hours when grid capacity is constrained", "value": "a few dozen", "unit": "hours per year", "as_of": "2026-10", "region": "US", "speaker": "Jeff Bladen", "at": "00:22:10" },
+    { "metric": "Verrus battery duration specification", "value": "4", "unit": "hours minimum", "as_of": "2026-10", "region": "US", "speaker": "Jeff Bladen", "at": "00:27:24" },
+    { "metric": "Typical data center load against nameplate", "value": "70 to 90", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Jeff Bladen", "at": "00:27:24" },
+    { "metric": "Practical battery duration at that load", "value": "5 to 6", "unit": "hours", "as_of": "2026-10", "region": "US", "speaker": "Jeff Bladen", "at": "00:28:35" },
+    { "metric": "Extra servers per interconnection claimed by Verrus", "value": "33 to 50", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Jeff Bladen", "at": "00:25:16" },
+    { "metric": "Federal ambition for flexible data center connection", "value": "60", "unit": "days", "as_of": "2026-10", "region": "US", "speaker": "Ed Crooks", "at": "00:40:21" },
+    { "metric": "Incumbent transformer lead time", "value": "over 2, up to 3 to 5 for large units", "unit": "years", "as_of": "2026-10", "region": "US", "speaker": "Carla Pinzón", "at": "00:47:52" },
+    { "metric": "Claimed solar capex saving from SST", "value": "30", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Carla Pinzón", "at": "00:51:58" },
+    { "metric": "Expand Power letter of intent", "value": "13", "unit": "million USD per year", "as_of": "2026-10", "region": "US", "speaker": "Carla Pinzón", "at": "00:51:58" },
+    { "metric": "Permitting bill length", "value": "417", "unit": "pages", "as_of": "2026-10", "region": "US", "speaker": "Ray Long", "at": "00:58:33" },
+    { "metric": "Transmission permitting duration", "value": "7 to 17", "unit": "years", "as_of": "2026-10", "region": "US", "speaker": "Ray Long", "at": "01:01:52" },
+    { "metric": "Generation project permitting minimum", "value": "about 5", "unit": "years", "as_of": "2026-10", "region": "US", "speaker": "Ray Long", "at": "01:01:52" },
+    { "metric": "ACORE members' share of 2025 clean energy projects", "value": "more than 80", "unit": "percent", "as_of": "2025", "region": "US", "speaker": "Ed Crooks", "at": "00:43:37" }
+  ],
+  "mental_models": [
+    {
+      "name": "Slow until proven, then fast",
+      "explanation": "Utilities carry asymmetric risk: a success earns a pat on the shoulder and a blackout earns lasting public shame. Adoption therefore stays flat through trials, then spreads quickly once a technology is proven, since everyone meets at the same conferences.",
+      "speaker": "Georg Rute",
+      "at": "00:06:09"
+    },
+    {
+      "name": "Grid-enhancing technology as buying time",
+      "explanation": "Treat DLR as a bridge: a quick 10 to 20 percent capacity gain that limits congestion cost while long-lead transmission is built, rather than as a competitor to new wires.",
+      "speaker": "Georg Rute",
+      "at": "00:14:36"
+    },
+    {
+      "name": "Scarcity versus abundance mindset for load",
+      "explanation": "When load was falling, optimization solved no problem and fell on deaf ears. With load growth, optimizing and building are complements, and utilities do not lose business by optimizing because the build need remains large.",
+      "speaker": "Georg Rute",
+      "at": "00:10:30"
+    },
+    {
+      "name": "Practical battery duration equals rated duration over load factor",
+      "explanation": "A battery rated at campus nameplate lasts longer than its rating because real load sits below nameplate: at 70 to 90 percent load, a four-hour battery gives five to six hours by Bladen's account. Inputs are nameplate MW, battery MWh and load factor.",
+      "speaker": "Jeff Bladen",
+      "at": "00:27:24"
+    },
+    {
+      "name": "Islanding loses the portfolio effect",
+      "explanation": "An off-grid plant must carry its own redundancy for maintenance and forced outages, so 200 MW of load can need up to double the generation, and that generation no longer helps anyone else. Interconnection shares reserves and capital across all users.",
+      "speaker": "Jeff Bladen",
+      "at": "00:35:09"
+    },
+    {
+      "name": "Durability is the first test of energy policy",
+      "explanation": "Assess policy by how much investor risk it leaves: bipartisan passage over reconciliation and final rules over pending guidance. Start from these principles and work back to what the balance of power permits.",
+      "speaker": "Ray Long",
+      "at": "01:08:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Widespread deployment of grid-enhancing technologies across the United States will arrive within one or two years.",
+      "speaker": "Georg Rute",
+      "at": "00:16:50",
+      "quote": "In in one or two years.",
+      "deadline": "2028"
+    },
+    {
+      "text": "Expand Power will have solid-state transformers in the hands of customers by 2028.",
+      "speaker": "Carla Pinzón",
+      "at": "00:55:22",
+      "quote": "get our SSTs in the hands of customers by 2028",
+      "deadline": "2028"
+    },
+    {
+      "text": "Long's stated hope is that the permitting bill gets about 70 Senate votes, then passes the House and reaches the president by December or by the end of 2026.",
+      "speaker": "Ray Long",
+      "at": "00:59:36",
+      "quote": "get to the president, hopefully in December, maybe by the end of the year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Many more transmission lines will be announced as rated with dynamic ratings in the next few months.",
+      "speaker": "Georg Rute",
+      "at": "00:15:38",
+      "quote": "in the next few months or weeks there are many, many more transmission lines",
+      "deadline": "2027-03"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether utilities resist GETs to protect rate base",
+      "position": "Regulators require justification and build needs are so large that optimizing costs utilities nothing, so they have reason to apply DLR first.",
+      "against": "The industry quip, relayed by Ed Crooks, that utilities prefer expensive rate-based wires over grid-enhancing technologies.",
+      "speaker": "Georg Rute",
+      "at": "00:09:22"
+    },
+    {
+      "topic": "Whether data centers caused recent bill increases",
+      "position": "Bill rises come mostly from grid investment, cost of capital and wholesale gas-linked prices rather than data centers, though there are some supply and demand effects.",
+      "against": "The public view that data centers are behind rising power bills.",
+      "speaker": "Georg Rute",
+      "at": "00:12:35"
+    },
+    {
+      "topic": "Off-grid data centers",
+      "position": "Islanded data centers are inefficient and less reliable, and they waste capital that could strengthen the shared grid.",
+      "against": "Developers pursuing behind-the-meter or islanded power to avoid queues and deflect bill concerns.",
+      "speaker": "Jeff Bladen",
+      "at": "00:31:55"
+    },
+    {
+      "topic": "Subsidy of data centers by other customers",
+      "position": "Bladen is convinced no subsidy exists and that Northern Virginia data shows bills rising more slowly than in the rest of PJM.",
+      "against": "The concern among the public that data centers receive subsidies through the power grid.",
+      "speaker": "Jeff Bladen",
+      "at": "00:33:04"
+    },
+    {
+      "topic": "Odds of permitting reform",
+      "position": "Long is more optimistic because Washington acts under crisis, and the bill is more comprehensive than EPRA.",
+      "against": "Ed Crooks's skepticism after repeated cycles of hope and disappointment.",
+      "speaker": "Ray Long",
+      "at": "00:57:24"
+    },
+    {
+      "topic": "Reviving tax credits through an IRA 2.0",
+      "position": "Any new package should start from durability principles, not a repeat of a reconciliation bill.",
+      "against": "People calling for an IRA 2.0 or 3.0 to restore wind, solar and storage tax credits.",
+      "speaker": "Ray Long",
+      "at": "01:07:15"
+    }
+  ],
+  "concepts": [
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Transmission Line Rating",
+    "Transmission Congestion",
+    "Energy Affordability",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Large Load Interconnection",
+    "Off-Grid Data Center",
+    "Load Ride-Through",
+    "Large Load Rate Impact",
+    "Battery Energy Storage System",
+    "Speed to Power",
+    "Bipartisan American Affordability and Jobs Act",
+    "National Environmental Policy Act",
+    "Inflation Reduction Act",
+    "One Big Beautiful Bill Act",
+    "Advanced Manufacturing Production Credit",
+    "Advanced Conductor"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solid-State Transformer",
+      "definition": "A transformer built from stacked modules of semiconductor switches rather than an iron core in oil, able to control power flow and to handle both AC and DC.",
+      "aliases": ["SST", "smart transformer", "power electronics transformer"]
+    },
+    {
+      "name": "Forecast-Based Line Rating",
+      "definition": "A dynamic line rating derived from a weather forecast, usually without line-mounted sensors, that gives operators ratings hours or days ahead for market and operational use.",
+      "aliases": ["weather-forecast line rating", "sensorless dynamic line rating"]
+    },
+    {
+      "name": "OpenADR",
+      "definition": "An open communications standard that utilities use to send dispatch signals to flexible loads and demand response resources.",
+      "aliases": ["Open Automated Demand Response", "open ADR protocol"]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that monitors and dispatches distributed resources and flexible loads on the distribution system.",
+      "aliases": ["DERMS", "distribution energy management system"]
+    }
+  ],
+  "entities": [
+    { "name": "Gridraven", "kind": "company" },
+    { "name": "Verrus", "kind": "company" },
+    { "name": "Expand Power Technologies", "kind": "company" },
+    { "name": "Sidewalk Infrastructure", "kind": "company" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Portland General Electric", "kind": "company" },
+    { "name": "American Council on Renewable Energy", "kind": "organization" },
+    { "name": "North American Electric Reliability Corporation", "kind": "agency" },
+    { "name": "National Energy Dominance Council", "kind": "agency" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Georg Rute", "kind": "person" },
+    { "name": "Jeff Bladen", "kind": "person" },
+    { "name": "Carla Pinzón", "kind": "person" },
+    { "name": "Ray Long", "kind": "person" },
+    { "name": "Ed Crooks", "kind": "person" },
+    { "name": "Abigail Spanberger", "kind": "person" },
+    { "name": "John Thune", "kind": "person" },
+    { "name": "Bipartisan American Affordability and Jobs Act", "kind": "law" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Energy Permitting Reform Act", "kind": "law" },
+    { "name": "ACORE Grid Forum 2026", "kind": "event" },
+    { "name": "2026 Iran War", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Pew poll on views of renewable energy, summer 2025", "author": "Pew Research Center", "at": "01:13:54" },
+    { "kind": "other", "title": "NERC large load ride-through standards", "author": "North American Electric Reliability Corporation", "at": "00:36:11" },
+    { "kind": "other", "title": "European grid package", "author": null, "at": "00:16:50" }
+  ],
+  "open_questions": [
+    "How does forecast-based DLR perform against a measured line sag or temperature limit, and who bears liability if a forecast rating proves too high?",
+    "Can Rute's claimed saving of a quarter to half of congestion cost be reproduced from PJM market monitor data?",
+    "Will utilities in practice grant firm-like reliability to a flexible data center before its upgrade is finished, and on what contract terms?",
+    "What is the correct reliability assumption when a data center replaces conventional backup with a battery that the grid operator may already have discharged during a stress event?",
+    "Will solid-state transformers reach the reliability that utilities and data centers demand, given limited field life?",
+    "If the permitting bill passes, how much would it cut real transmission timelines, given that state siting and cost allocation remain?",
+    "Do studies of Northern Virginia bills separate the data center effect from other rate design factors?"
+  ]
+}

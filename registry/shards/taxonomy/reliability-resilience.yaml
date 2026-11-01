@@ -1,0 +1,778 @@
+concepts:
+  # The reliability stack
+  - name: Bulk Power System
+    aliases: [BPS]
+    definition: "The generation and high-voltage transmission facilities covered by NERC's reliability framework, as distinct from local distribution."
+  - name: Bulk Electric System
+    aliases: [BES]
+    definition: "The subset of the bulk power system defined in NERC's glossary, to which most mandatory reliability standards apply."
+  - name: Operating Reliability
+    aliases: [operational reliability]
+    definition: "The ability of the interconnected system to withstand the next sudden disturbance without cascading, instability or uncontrolled separation."
+  - name: Grid Resilience
+    aliases: [power system resilience, bulk system resilience]
+    definition: "The ability of a power system to withstand and recover from a correlated or long-duration shock, for which the US has no agreed metric."
+  - name: Distribution Reliability
+    aliases: [distribution system reliability]
+    definition: "The continuity of service on local wires, measured by SAIDI, SAIFI and CAIDI and overseen by state commissions."
+  - name: Correlated Failure
+    aliases: [correlated outage, common-cause failure]
+    definition: "The simultaneous loss of many resources from one shared cause, such as cold across fuels or one fault across thousands of devices, which independent-failure planning does not capture."
+  - name: Mandatory Reliability Standard
+    aliases: [reliability standard, NERC standard, NERC reliability standard]
+    definition: "A NERC rule approved by FERC that binds users, owners and operators of the bulk power system."
+  - name: NERC Level 3 Alert
+    aliases: [Level 3 alert, essential action alert]
+    definition: "NERC's highest alert level, which lists essential actions and requires responses but states that it does not itself create a mandatory obligation."
+
+  # Reading adequacy numbers
+  - name: Anticipated Reserve Margin
+    aliases: [ARM]
+    definition: "NERC's measure of anticipated resources less net internal demand, as a percentage of net internal demand."
+  - name: Reference Margin Level
+    aliases: [RML, reference margin]
+    definition: "The target reserve margin each NERC assessment area uses, set on its own deterministic or probabilistic basis, so levels do not compare across areas."
+  - name: Net Internal Demand
+    aliases: []
+    definition: "Forecast peak demand in an assessment area after subtracting load available for reduction, the denominator of NERC's reserve margins."
+  - name: Probabilistic Assessment
+    aliases: [ProbA, NERC ProbA]
+    definition: "NERC's simulation of supply and demand across hours, weather and outages, which reports loss-of-load hours and unserved energy for selected years."
+  - name: Loss of Load Hours
+    aliases: [LOLH, loss-of-load hours]
+    definition: "The expected number of hours per year in which available capacity falls short of load."
+  - name: Loss of Load Expectation
+    aliases: [LOLE, loss-of-load expectation]
+    definition: "The expected number of days or events per year in which available capacity falls short of load."
+  - name: One-Day-in-Ten-Years Criterion
+    aliases: [1-in-10, 0.1 LOLE]
+    definition: "The planning standard that load shed from inadequate capacity should occur no more than once per decade, which limits frequency and ignores depth and duration."
+  - name: Expected Unserved Energy
+    aliases: [EUE]
+    definition: "The expected MWh of demand per year that goes unserved because capacity is short, which captures depth as well as frequency."
+  - name: Normalized Expected Unserved Energy
+    aliases: [NEUE, normalized EUE, normalized unserved energy]
+    definition: "Expected unserved energy as a share of annual energy, reported in parts per million, with 20 ppm equal to 0.002%."
+  - name: Value of Lost Load
+    aliases: [VOLL, VoLL]
+    definition: "The dollar value per MWh that customers place on avoiding an interruption of service."
+  - name: Value of Service Reliability
+    aliases: [interruption cost estimate, ICE Calculator]
+    definition: "Survey-based customer cost of an interruption by class and duration, which LBNL says is not appropriate for resiliency planning."
+  - name: Expected Annual Loss
+    aliases: []
+    definition: "Event probability per year times the dollar loss, the benefit against which an annualized resilience investment is tested."
+
+  # Generator performance
+  - name: Forced Outage Rate
+    aliases: [EFOR, WEFOR, equivalent forced outage rate, weighted equivalent forced outage rate]
+    definition: "The share of exposed unit time lost to unplanned outages and derates, with NERC's WEFOR weighting each unit by net maximum capacity."
+  - name: Reserve Shutdown Hours
+    aliases: [RSH]
+    definition: "Hours a unit is available but not running for economic reasons, which fall outside the exposure base of a forced outage rate."
+  - name: Generating Availability Data System
+    aliases: [GADS]
+    definition: "NERC's database of generator outages and availability, mandatory for units above 20 MW owned by registered Generator Owners."
+
+  # The emergency ladder
+  - name: Energy Emergency Alert
+    aliases: [EEA, EEA 3]
+    definition: "NERC's three-level alert in which level 1 means all resources are in use, level 2 means load management is in effect, and level 3 means firm load interruption is imminent or in progress."
+  - name: Firm Load Shed
+    aliases: [load shed, rotating outage, rolling blackout, load dump]
+    definition: "Operator-ordered disconnection of firm customers to keep the system within limits."
+  - name: Pre-Contingent Load Shed
+    aliases: [pre-contingency load shedding]
+    definition: "Shedding load before any fault occurs because real-time analysis shows cascading risk on the next contingency."
+  - name: Conservative Operations
+    aliases: [conservative commitment, conservative operation]
+    definition: "Operator decisions that commit more supply or hold more margin than market clearing alone would, ahead of forecast stress."
+  - name: Advance Commitment
+    aliases: [advance scheduling, advance unit commitment]
+    definition: "Committing long-lead gas units before the day-ahead market so they can secure fuel, whose cost appears mainly as uplift."
+  - name: Maximum Generation Emergency Alert
+    aliases: [Maximum Generation Alert, Max Gen Alert]
+    definition: "A PJM day-ahead notice that it may need generation above economic limits, used in shoulder months as well as at peaks by 2026."
+  - name: Maximum Generation Emergency Action
+    aliases: [Maximum Generation Action, Maximum Emergency Generation Action]
+    definition: "A real-time PJM step that raises output above economic maximum and triggers a Performance Assessment Interval when reserves are short."
+  - name: Pre-Emergency Load Management Reduction
+    aliases: [Pre-Emergency Load Management, pre-emergency load response]
+    definition: "The first real-time rung of PJM's ladder, which dispatches demand resources and is not by itself a trigger for EEA 2."
+  - name: Voltage Reduction Action
+    aliases: [voltage reduction]
+    definition: "A PJM step that lowers distribution voltage to cut demand, with tests yielding about a 0.7% load reduction."
+  - name: Deploy All Resources Action
+    aliases: []
+    definition: "A PJM real-time step for fast events that calls all generation and load management at once and triggers a Performance Assessment Interval."
+  - name: Manual Load Dump Action
+    aliases: [Manual Load Dump]
+    definition: "The last step of PJM's capacity emergency ladder, in which transmission owners shed firm load on instruction."
+  - name: Emergency Use of Back-up Generators
+    aliases: [Emergency Use of Backup Generators]
+    definition: "A PJM procedure in Manual 13 Attachment O that moves large loads onto backup within 15 minutes, under a DOE order, before a Manual Load Dump Warning."
+  - name: Backup Generation Order
+    aliases: [large load backup generation order]
+    definition: "A short DOE 202(c) order letting a grid operator direct backup generators at data centers and other large loads as a last resort before load shed."
+  - name: Maintenance Outage Recall
+    aliases: [outage recall]
+    definition: "An operator request that owners return equipment from planned maintenance early, as PJM did for about 10,000 MW in October 2026."
+  - name: Restricted Maintenance Operations
+    aliases: [RMO]
+    definition: "A CAISO notice asking owners to postpone discretionary maintenance ahead of expected stress."
+  - name: Flex Alert
+    aliases: []
+    definition: "A CAISO public call for voluntary conservation during grid stress."
+
+  # Frequency and voltage defenses
+  - name: Underfrequency Load Shedding
+    aliases: [UFLS, under-frequency load shed]
+    definition: "Automatic disconnection of customers at preset frequencies, 59.5 Hz in most of the US and 59.3 Hz in Texas."
+  - name: No-Trip Zone
+    aliases: [PRC-024 no-trip zone]
+    definition: "The frequency and voltage range and duration in PRC-024 within which a generator's protection must not trip it offline."
+  - name: Interconnection Frequency Response Obligation
+    aliases: [IFRO, frequency response obligation, FRO]
+    definition: "The minimum frequency response an interconnection must hold, sized so a design loss is arrested above the first load-shedding step and allocated among Balancing Authorities."
+  - name: Per-Unit Voltage
+    aliases: [per unit, per-unit]
+    definition: "Actual voltage divided by nominal voltage, so 435 kV on a 400 kV base is 1.0875 per unit."
+  - name: Voltage Stability
+    aliases: [voltage collapse, voltage security]
+    definition: "The system's ability to hold acceptable voltages after a disturbance, whose failure is a progressive voltage collapse."
+  - name: Overvoltage Collapse
+    aliases: [overvoltage cascade, overvoltage blackout]
+    definition: "A cascade in which tripped generators remove reactive absorption, voltage rises, and further overvoltage trips follow, as in Iberia in 2025."
+  - name: Fixed Power Factor Control
+    aliases: [fixed power factor]
+    definition: "An inverter control mode that keeps reactive power proportional to active power, so the plant gives no response to voltage changes."
+  - name: Shunt Reactor
+    aliases: []
+    definition: "A device connected to the grid to absorb reactive power and hold voltage down, often switched manually."
+  - name: Angular Instability
+    aliases: [loss of synchronism, angle instability]
+    definition: "The failure of parts of a synchronous grid to hold step with each other, which ends in out-of-step separation."
+  - name: Cascading Outage
+    aliases: [cascading failure]
+    definition: "An uncontrolled chain of element losses in which each failure overloads others."
+  - name: Remedial Action Scheme
+    aliases: [RAS, special protection system, SPS]
+    definition: "An automatic scheme that takes preset actions after a defined event to keep the system within limits."
+  - name: Real-Time Contingency Analysis
+    aliases: [RTCA]
+    definition: "Control room software that tests the present system against simulated failures, which misled Wyoming's operator in 2025 through disabled alarms and wrong limits."
+  - name: Sub-Synchronous Oscillation
+    aliases: [SSO]
+    definition: "A power oscillation below system frequency, whose protection tripped 1,132 MW of generation in a 2025 event."
+  - name: System Defense Plan
+    aliases: [system defence plan]
+    definition: "A European transmission operator's set of automatic measures, chiefly load shedding, to arrest a major disturbance."
+
+  # Ride-through and large loads
+  - name: Ride-Through
+    aliases: [voltage ride-through, frequency ride-through]
+    definition: "A resource's or load's ability to stay connected and keep operating through a voltage or frequency disturbance."
+  - name: Load Ride-Through
+    aliases: [large load ride-through]
+    definition: "A load's ability to stay connected through a grid disturbance, which NERC's first computational load standards leave without an industry minimum."
+  - name: Momentary Cessation
+    aliases: []
+    definition: "An inverter or load behavior of stopping current during a voltage excursion and resuming afterward."
+  - name: Customer-Initiated Load Reduction
+    aliases: [CILR]
+    definition: "NERC's term for load that drops itself off the grid, such as data centers transferring to backup after a fault."
+  - name: Large Load Loss Event
+    aliases: [large load trip, data center load drop, voltage-sensitive load loss]
+    definition: "A sudden loss of many MW of load when customer-side protection moves it to backup power, which raises frequency and voltage instead of lowering them."
+  - name: Uninterruptible Power Supply Transfer
+    aliases: [UPS transfer]
+    definition: "A data center's automatic move onto backup, commonly after three voltage disturbances in one minute, that stays in place until manually reversed."
+  - name: Automatic Reclosing
+    aliases: [auto-reclose, autoreclose]
+    definition: "A line protection function that re-energizes a circuit after a fault, which can repeat a disturbance if the fault persists."
+  - name: Computational Load
+    aliases: [large computational load, LCL]
+    definition: "Load from data centers, crypto mining and similar computing facilities, treated as a distinct class by NERC and Texas regulators."
+  - name: Computational Load Entity
+    aliases: []
+    definition: "A proposed NERC registration class for sites of at least 50 MW at 100 kV or above, raised from a draft of 20 MW and 60 kV."
+  - name: Category 2 Generator Owner
+    aliases: [Category 2 GO, Category 2 GO/GOP]
+    definition: "A NERC registration class for inverter plants outside the Bulk Electric System definition, which took effect in May 2026."
+  - name: Inverter-Based Resource
+    aliases: [IBR, inverter-based resources]
+    definition: "A resource such as wind, solar or a battery that connects through power electronics rather than a synchronous machine."
+  - name: Grid-Forming Inverter
+    aliases: [GFM, grid-forming, advanced grid support]
+    definition: "An inverter controlled to set its own voltage and frequency reference instead of following the grid's."
+
+  # Cold weather and gas
+  - name: Extreme Cold Weather Temperature
+    aliases: [ECWT]
+    definition: "A unit-specific low temperature, recalculated at least every five years under EOP-012, at which a generator must plan to run for 12 hours with 20 mph wind."
+  - name: Generator Cold Weather Critical Component
+    aliases: []
+    definition: "Equipment whose freezing would cause a unit to trip, derate or fail to start, and which EOP-012 requires owners to protect."
+  - name: Cold Weather Operating Limit
+    aliases: [CWOL]
+    definition: "A temperature below which a PJM generator reports it cannot operate or start reliably."
+  - name: Freeze-Off
+    aliases: [production freeze-off, wellhead freeze-off]
+    definition: "A loss of gas production when water or liquids freeze in wellhead or gathering equipment during extreme cold."
+  - name: Gas-Electric Coordination
+    aliases: [gas-electric harmonization, gas-electric interdependence]
+    definition: "Alignment of gas and power operations, schedules and data, needed because each system depends on the other in cold weather."
+  - name: Extreme Temperature Assessment
+    aliases: []
+    definition: "The TPL-008-1 study, due at least every five calendar years, that tests planning cases against one extreme heat and one extreme cold benchmark."
+  - name: Benchmark Temperature Event
+    aliases: []
+    definition: "A heat or cold event drawn from at least 40 years of data and used as the reference case in an Extreme Temperature Assessment."
+
+  # Performance money
+  - name: Capacity Performance
+    aliases: []
+    definition: "PJM's capacity product since 2018/19, which exposes committed resources to Non-Performance Charges during emergencies throughout the year."
+  - name: Performance Assessment Interval
+    aliases: [PAI]
+    definition: "A five-minute settlement interval during a PJM emergency in which committed resources are assessed against expected performance."
+  - name: Non-Performance Charge
+    aliases: [Non-Performance Charge Rate]
+    definition: "The penalty for a Performance Shortfall, priced per MW-interval at annualized Net CONE divided by 30 hours and 12 intervals."
+  - name: Bonus Performance Credit
+    aliases: [bonus performance]
+    definition: "A payment funded by Non-Performance Charges to resources that deliver more than expected in an emergency."
+  - name: Balancing Ratio
+    aliases: [PJM balancing ratio]
+    definition: "The ratio of actual generation performance, net imports and demand response bonus to committed UCAP in an emergency, which scales each resource's expected performance."
+  - name: Stop-Loss Limit
+    aliases: [stop-loss provision, maximum yearly Non-Performance Charge]
+    definition: "The annual ceiling on PJM Non-Performance Charges, now 1.5 times the BRA clearing price times days times committed UCAP."
+
+  # Distribution metrics and hardening
+  - name: System Average Interruption Duration Index
+    aliases: [SAIDI]
+    definition: "Total customer minutes of non-momentary interruption in a year divided by customers served."
+  - name: System Average Interruption Frequency Index
+    aliases: [SAIFI]
+    definition: "The number of non-momentary interruptions the average customer sees in a year."
+  - name: Customer Average Interruption Duration Index
+    aliases: [CAIDI]
+    definition: "SAIDI divided by SAIFI, the average minutes to restore an interrupted customer."
+  - name: Major Event Day
+    aliases: [MED]
+    definition: "A day whose system SAIDI exceeds the IEEE 1366 threshold, reported separately so storms do not swamp the underlying trend."
+  - name: Major Event Day Threshold
+    aliases: [TMED, Tmed, 2.5 beta method]
+    definition: "The IEEE 1366 daily SAIDI limit, e raised to alpha plus 2.5 beta, from the log-normal mean and standard deviation of five years of daily SAIDI."
+  - name: Loss of Supply
+    aliases: []
+    definition: "An EIA reliability category for customer interruptions caused by the high-voltage bulk system rather than local distribution."
+  - name: Undergrounding
+    aliases: [strategic undergrounding, undergrounding of lines]
+    definition: "Moving overhead distribution lines below ground to reduce wildfire and storm exposure at high capital cost."
+  - name: Covered Conductor
+    aliases: []
+    definition: "Insulated overhead wire used to lower ignition risk from contact with vegetation or other lines."
+  - name: System Resiliency Plan
+    aliases: [Texas resiliency plan]
+    definition: "A Texas utility filing for hardening capex with accelerated recovery, as in CenterPoint's plan approved at about $2.7 billion."
+
+  # Wildfire liability
+  - name: Public Safety Power Shutoff
+    aliases: [PSPS]
+    definition: "Deliberate de-energization of lines during extreme fire weather, used as a last resort to prevent ignition."
+  - name: Inverse Condemnation
+    aliases: [strict liability for wildfire]
+    definition: "A constitutional doctrine under which California holds utilities liable for property damage caused by their facilities whether or not they were negligent."
+  - name: Wildfire Liability Cap
+    aliases: [shareholder reimbursement cap, AB 1054 cap]
+    definition: "California's limit on what a utility must reimburse the Wildfire Fund, 20% of its T&D equity rate base unless it acted with conscious or willful disregard."
+  - name: Customer-Funded Self-Insurance
+    aliases: [wildfire self-insurance]
+    definition: "A customer-funded reserve that covers the first layer of a California utility's wildfire claims in place of commercial insurance, $1.0 billion for SCE."
+  - name: Claims-Paying Capacity
+    aliases: []
+    definition: "The resources a wildfire fund has available to pay eligible claims, the number that rating agencies track."
+  - name: Prudence Review
+    aliases: [prudency review, prudent investment standard]
+    definition: "A commission's examination of whether a utility's costs were reasonably incurred, which can lead to a disallowance."
+  - name: Subrogation
+    aliases: [subrogation claim, subrogation rights]
+    definition: "An insurer's right to pursue the party that caused a loss after paying its policyholder."
+
+  # Restoration and security
+  - name: Black Start Service
+    aliases: [black start, blackstart, system restoration]
+    definition: "The ability of designated units to restart without grid power and re-energize the system after a blackout."
+  - name: Blackstart Resource
+    aliases: []
+    definition: "A unit named in a restoration plan that EOP-005-3 requires to be tested at least once every three calendar years."
+  - name: Critical Infrastructure Protection Standard
+    aliases: [CIP standard, NERC CIP]
+    definition: "A mandatory NERC standard for the cyber and physical security of bulk system assets."
+  - name: Internal Network Security Monitoring
+    aliases: [INSM]
+    definition: "Monitoring of traffic inside a trusted network zone, required by CIP-015-1 to catch intrusions that pass the perimeter."
+  - name: Low-Impact BES Cyber System
+    aliases: [low-impact cyber asset]
+    definition: "A NERC category for cyber systems at smaller sites, whose aggregate risk from coordinated attacks is the basis for Order 918."
+
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Largest US grid operator and the leading case for shoulder-season stress, with 66% of its fleet available in October 2026."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Uri's grid, now first to adopt ride-through rules for large computational loads."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "High risk from 2028 in NERC's LTRA, and home to the Campbell plant."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "Runs the Flex Alert and Restricted Maintenance Operations notices."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE, ISONE]
+    note: "Elevated summer risk in NERC's 2026 assessment, with stored fuel a winter concern."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO, New York ISO]
+    note: "Elevated risk from 2026 in NERC's LTRA."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Set a 58.0 GW peak record in July 2026."
+
+  # Reliability institutions
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC, Electric Reliability Organization, ERO]
+    note: "The certified ERO that writes and enforces mandatory reliability standards and publishes the main risk assessments."
+  - name: Midwest Reliability Organization
+    kind: organization
+    aliases: [MRO]
+    note: "One of NERC's six Regional Entities."
+  - name: Northeast Power Coordinating Council
+    kind: organization
+    aliases: [NPCC]
+    note: "One of NERC's six Regional Entities."
+  - name: ReliabilityFirst
+    kind: organization
+    aliases: [RF, ReliabilityFirst Corporation]
+    note: "One of NERC's six Regional Entities."
+  - name: SERC Reliability Corporation
+    kind: organization
+    aliases: [SERC]
+    note: "One of NERC's six Regional Entities."
+  - name: Texas Reliability Entity
+    kind: organization
+    aliases: [Texas RE]
+    note: "NERC's Regional Entity for the ERCOT interconnection."
+  - name: Western Electricity Coordinating Council
+    kind: organization
+    aliases: [WECC]
+    note: "NERC's Regional Entity for the West, co-author of the Wyoming disturbance report."
+  - name: Electricity Information Sharing and Analysis Center
+    kind: organization
+    aliases: [E-ISAC]
+    note: "NERC's security information hub, with over 17,000 incidents shared since 2021."
+  - name: Electricity Subsector Coordinating Council
+    kind: organization
+    aliases: [ESCC]
+    note: "CEO-led liaison with the federal government, which convened ahead of a winter storm for the first time for Fern."
+  - name: European Network of Transmission System Operators for Electricity
+    kind: organization
+    aliases: [ENTSO-E]
+    note: "Investigated the Iberian blackout and the 2015 Turkish blackout."
+  - name: North American Energy Standards Board
+    kind: organization
+    aliases: [NAESB, Wholesale Gas Quadrant]
+    note: "Writes the gas-electric scheduling standards that FERC adopts."
+
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Approves NERC standards, co-leads event reviews and allocates 202(c) costs."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Issues 202(c) emergency orders and writes rules under EO 14421."
+  - name: Cybersecurity and Infrastructure Security Agency
+    kind: agency
+    aliases: [CISA]
+    note: "Joined the 2026 advisory on Iranian-affiliated attacks on US programmable logic controllers."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "Approved ride-through rules for large computational loads in July 2026 and sets Texas weatherization rules."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Judges wildfire cost prudence after the Wildfire Fund pays."
+  - name: California Earthquake Authority
+    kind: agency
+    aliases: []
+    note: "Administers the Wildfire Fund and wrote the April 2026 SB 254 report."
+
+  # Analysts and monitors
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's independent monitor, whose Fern analysis credits conservative operations and criticizes PAI incentives."
+  - name: Grid Strategies
+    kind: company
+    aliases: []
+    note: "Consultancy that argues NERC's assessments are too pessimistic, often writing for clean energy advocates."
+  - name: Niskanen Center
+    kind: organization
+    aliases: []
+    note: "Co-published the advocacy report comparing Fern output against accredited capacity."
+  - name: Fitch Ratings
+    kind: company
+    aliases: [Fitch]
+    note: "Moved PG&E to negative outlook at BBB- on Sept. 16, 2026."
+  - name: S&P Global
+    kind: company
+    aliases: [S&P Global Market Intelligence, SNL Energy]
+    note: "Rates SCE at BBB-, one notch above non-investment grade."
+  - name: Data Center Coalition
+    kind: organization
+    aliases: [DCC]
+    note: "Trade group arguing that Texas regulators lack authority over retail customers."
+  - name: Texas Industrial Energy Consumers
+    kind: organization
+    aliases: [TIEC]
+    note: "Industrial group opposing ERCOT ride-through requirements on load equipment."
+
+  # Companies
+  - name: Southern California Edison
+    kind: company
+    aliases: [SCE]
+    note: "Eaton Fire defendant with $12.9 billion of cumulative wildfire losses at Sept. 30, 2026."
+  - name: Edison International
+    kind: company
+    aliases: [EIX]
+    note: "SCE's parent, whose stock fell 23% when California's reform failed."
+  - name: Pacific Gas and Electric
+    kind: company
+    aliases: [PG&E]
+    note: "Cut 2027 capex by $2 billion after the failed reform and carries a $16.6 billion undergrounding plan."
+  - name: PacifiCorp
+    kind: company
+    aliases: []
+    note: "Carries $2.85 billion of estimated wildfire losses and is selling its Washington operations."
+  - name: Berkshire Hathaway Energy
+    kind: company
+    aliases: [BHE]
+    note: "PacifiCorp's parent."
+  - name: Hawaiian Electric Industries
+    kind: company
+    aliases: [HEI, Hawaiian Electric]
+    note: "Paying $1.99 billion of the $4.04 billion Maui settlement in installments."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Carries Marshall Fire and Smokehouse Creek liabilities in Colorado and Texas."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "Won about $2.7 billion of a $5.75 billion Texas resiliency request."
+  - name: Oncor Electric Delivery
+    kind: company
+    aliases: [Oncor]
+    note: "Won about $3 billion for its Texas resiliency plan."
+  - name: Consumers Energy
+    kind: company
+    aliases: [Consumers]
+    note: "Operates the Campbell plant under DOE orders at a net cost of $303 million through Sept. 30, 2026."
+  - name: TransAlta
+    kind: company
+    aliases: [TransAlta Corporation]
+    note: "Owner of Centralia, whose 202(c) cost recovery plan FERC rejected as too broad."
+  - name: CPS Energy
+    kind: company
+    aliases: []
+    note: "San Antonio utility ordered in 2026 to pay about $391 million for Uri gas."
+  - name: Energy Transfer
+    kind: company
+    aliases: []
+    note: "Pipeline company that won the Uri gas judgment against CPS Energy."
+  - name: Monongahela Power
+    kind: company
+    aliases: [Mon Power]
+    note: "FirstEnergy subsidiary seeking $145 million from PJM over Fern commitment costs."
+  - name: TEİAŞ
+    kind: company
+    aliases: [TEIAS, Türkiye Elektrik İletim]
+    note: "Turkey's transmission owner and system operator, which plays the US Balancing Authority and Reliability Coordinator roles in one company."
+
+  # People
+  - name: Jim Robb
+    kind: person
+    aliases: [James Robb]
+    note: "NERC's CEO, who called Winter Storm Fern a near miss."
+  - name: Laura Swett
+    kind: person
+    aliases: [Laura V. Swett, Chairman Swett]
+    note: "FERC chair, who calls NERC's outlook a call to action rather than a forecast of failure."
+  - name: Chris Wright
+    kind: person
+    aliases: [Secretary Wright, Christopher Wright]
+    note: "Energy Secretary who signs 202(c) orders."
+  - name: Patti Poppe
+    kind: person
+    aliases: [Poppe]
+    note: "PG&E's CEO, who puts the cost of sub-investment-grade debt to customers at $4 billion."
+  - name: Pedro Pizarro
+    kind: person
+    aliases: [Pizarro]
+    note: "Edison International's CEO, who cites a Nov. 15 California deadline for wildfire reform."
+  - name: Gavin Newsom
+    kind: person
+    aliases: [Governor Newsom]
+    note: "California governor whose bid to amend SB 492 failed in 2026."
+  - name: Robert Rivas
+    kind: person
+    aliases: [Speaker Rivas]
+    note: "California Assembly Speaker who said the wildfire proposal fell short."
+  - name: Chris Pilong
+    kind: person
+    aliases: [Christopher Pilong]
+    note: "PJM operations planning executive who described data center load as a rising sea level."
+
+  # Statutes, orders and cases
+  - name: Federal Power Act Section 215
+    kind: law
+    aliases: [FPA section 215, section 215]
+    note: "Creates the ERO and mandatory reliability standards, and bars them from reaching adequacy or new construction."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), 202(c)]
+    note: "DOE's emergency power, used more than 40 times since May 2025 against 20 events from 2000 through June 2025."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "D.C. Circuit decision of Sept. 11, 2026 vacating the first Campbell order and limiting 202(c) to risks needing immediate DOE action."
+  - name: FERC Order 901
+    kind: law
+    aliases: [Order 901]
+    note: "Directed NERC to write inverter-based resource standards."
+  - name: FERC Order 906
+    kind: law
+    aliases: [Order 906]
+    note: "Set FERC's civil penalty maximum at $1,584,648 per violation per day in January 2025."
+  - name: FERC Order 907
+    kind: law
+    aliases: [Order 907]
+    note: "Approved CIP-015-1 on internal network security monitoring."
+  - name: FERC Order 909
+    kind: law
+    aliases: [Order 909]
+    note: "Approved PRC-024-4 and PRC-029-1 and sent NERC back on legacy equipment exemptions."
+  - name: FERC Order 918
+    kind: law
+    aliases: [Order 918]
+    note: "Approved CIP-003-11 to address coordinated attacks on low-impact sites."
+  - name: FERC Order 587-AB
+    kind: law
+    aliases: [Order 587-AB]
+    note: "Streamlined access to public gas-electric coordination data during cold or emergencies."
+  - name: NERC Standard EOP-011-4
+    kind: law
+    aliases: [EOP-011-4, EOP-011]
+    note: "Defines emergency operating plans and the three EEA levels."
+  - name: NERC Standard EOP-012-3
+    kind: law
+    aliases: [EOP-012-3, EOP-012]
+    note: "Generator cold weather preparedness standard, effective Oct. 1, 2025."
+  - name: NERC Standard EOP-005-3
+    kind: law
+    aliases: [EOP-005-3, EOP-005]
+    note: "Requires restoration plans and blackstart testing every three calendar years."
+  - name: NERC Standard TPL-008-1
+    kind: law
+    aliases: [TPL-008-1, TPL-008]
+    note: "Extreme temperature planning standard, approved by FERC on Feb. 20, 2025."
+  - name: NERC Standard PRC-006-5
+    kind: law
+    aliases: [PRC-006-5, PRC-006]
+    note: "Governs underfrequency load shedding programs."
+  - name: NERC Standard PRC-024-4
+    kind: law
+    aliases: [PRC-024-4, PRC-024]
+    note: "Sets frequency and voltage no-trip boundaries for synchronous generators."
+  - name: NERC Standard PRC-028-1
+    kind: law
+    aliases: [PRC-028-1, PRC-028]
+    note: "Requires disturbance monitoring at inverter plants."
+  - name: NERC Standard PRC-029-1
+    kind: law
+    aliases: [PRC-029-1, PRC-029]
+    note: "First inverter ride-through standard, approved by FERC on July 24, 2025."
+  - name: NERC Standard PRC-029-2
+    kind: law
+    aliases: [PRC-029-2]
+    note: "Revised ride-through standard adopted by NERC's board on Aug. 18, 2026, with FERC approval pending."
+  - name: NERC Standard PRC-030-1
+    kind: law
+    aliases: [PRC-030-1, PRC-030]
+    note: "Requires owners to analyze and mitigate unexpected inverter output changes."
+  - name: NERC Standard CIP-003-11
+    kind: law
+    aliases: [CIP-003-11]
+    note: "Security controls for low-impact cyber systems."
+  - name: NERC Standard CIP-014-3
+    kind: law
+    aliases: [CIP-014-3, CIP-014]
+    note: "Physical security standard for critical substations, reviewed after Moore County."
+  - name: NERC Standard CIP-015-1
+    kind: law
+    aliases: [CIP-015-1]
+    note: "Requires internal network security monitoring."
+  - name: NERC Standard CLO-001-1
+    kind: law
+    aliases: [CLO-001-1, CLO-001]
+    note: "Computational load interconnection, studies and modeling data, adopted by NERC's board on Oct. 26, 2026."
+  - name: NERC Standard CLO-002-1
+    kind: law
+    aliases: [CLO-002-1, CLO-002]
+    note: "Computational load operational data, communications and operating instructions."
+  - name: NERC Standard CLO-003-1
+    kind: law
+    aliases: [CLO-003-1, CLO-003]
+    note: "Computational load protection coordination and disturbance monitoring."
+  - name: NERC Computational Load Standards
+    kind: law
+    aliases: [NERC large load standards]
+    note: "The Project 2026-02 package FERC ordered filed by Dec. 31, 2026, which sets no minimum ride-through."
+  - name: Executive Order 14156
+    kind: law
+    aliases: [EO 14156, national energy emergency order]
+    note: "Declared the National Energy Emergency in January 2025."
+  - name: Executive Order 14262
+    kind: law
+    aliases: [EO 14262]
+    note: "Directed DOE's grid reliability methodology in April 2025."
+  - name: Executive Order 14421
+    kind: law
+    aliases: [EO 14421]
+    note: "Declares a national emergency over the bulk power system and targets some foreign-made equipment, published Aug. 31, 2026."
+  - name: California Assembly Bill 1054
+    kind: law
+    aliases: [AB 1054]
+    note: "Created California's Wildfire Fund and the shareholder reimbursement cap."
+  - name: California Senate Bill 254
+    kind: law
+    aliases: [SB 254]
+    note: "Added $18 billion to the Wildfire Fund through a Continuation Account in 2025."
+  - name: California Senate Bill 492
+    kind: law
+    aliases: [SB 492]
+    note: "The vehicle for Newsom's failed 2026 attempt to limit utility wildfire liability."
+  - name: Texas Lone Star Infrastructure Protection Act
+    kind: law
+    aliases: [Lone Star Infrastructure Protection Act, LSIPA]
+    note: "Texas law barring grid access for some foreign-linked firms, upheld by the Fifth Circuit in October 2026."
+  - name: Texas Weather Emergency Preparedness Rule
+    kind: law
+    aliases: [16 TAC 25.55]
+    note: "Requires seasonal declarations and independent root cause analysis after repeated or major weather failures."
+  - name: Cybersecurity Information Sharing Act of 2015
+    kind: law
+    aliases: [CISA 2015]
+    note: "Liability protection for threat sharing that lapsed in October 2025."
+  - name: Defense Production Act
+    kind: law
+    aliases: [DPA]
+    note: "Used in April 2026 for grid equipment amid year-long transformer backlogs."
+
+  # Funds and orders
+  - name: Wildfire Fund
+    kind: organization
+    aliases: [California Wildfire Fund]
+    note: "California's fund that pays eligible utility wildfire claims above self-insurance, with at least $21 billion available for Eaton."
+  - name: J.H. Campbell Emergency Orders
+    kind: event
+    aliases: [Campbell order]
+    note: "DOE's rolling orders keeping a 1,420 MW Michigan coal plant open, with the current one ending Nov. 14, 2026."
+
+  # Events
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 freeze that shed 20,000 MW in ERCOT and came within minutes of a full blackout."
+  - name: Winter Storm Elliott
+    kind: event
+    aliases: [Elliott]
+    note: "December 2022 storm that took 90.5 GW offline and produced $1.8 billion of PJM penalties."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 storm with 49.7 GW of Eastern outages, two EEA 3s and no load shed."
+  - name: Northeast Blackout of 2003
+    kind: event
+    aliases: [2003 blackout, August 2003 blackout]
+    note: "The event that led to mandatory reliability standards."
+  - name: Iberian Blackout
+    kind: event
+    aliases: [April 28 2025 blackout, Spain blackout]
+    note: "April 2025 collapse of Spain and Portugal, the first of its kind by overvoltage."
+  - name: 2015 Turkey Blackout
+    kind: event
+    aliases: [March 31 2015 blackout, Turkish blackout]
+    note: "Spring outages on the East-West corridor led to N-1 non-compliance, separation and total collapse."
+  - name: November 2025 Wyoming Disturbance
+    kind: event
+    aliases: [Wyoming System Event, Wyoming disturbance]
+    note: "A planned 500 kV outage collapsed voltage, tripped 4,800 MW and hit about 250,000 customers."
+  - name: July 2024 Data Center Load Loss
+    kind: event
+    aliases: [July 10 2024 load loss]
+    note: "A 230 kV fault dropped about 1,500 MW of data centers, the case behind NERC's incident review."
+  - name: July 2026 PJM Large Load Loss
+    kind: event
+    aliases: [July 22 2026 load loss]
+    note: "About 3,900 MW of large load moved to backup after routine transmission events."
+  - name: October 2026 PJM Emergency
+    kind: event
+    aliases: []
+    note: "PJM used emergency procedures on Oct. 13-14 with more than 61,000 MW of outages in unseasonably warm weather."
+  - name: Eaton Fire
+    kind: event
+    aliases: [2025 Eaton Fire]
+    note: "January 2025 fire that killed 19 and left SCE facing about 38,000 plaintiffs."
+  - name: Palisades Fire
+    kind: event
+    aliases: [2025 Palisades Fire]
+    note: "January 2025 Los Angeles fire, part of the $20.4 billion insured total that exceeded the Wildfire Fund addition."
+  - name: Marshall Fire
+    kind: event
+    aliases: [2021 Marshall Fire]
+    note: "Colorado fire settled by Xcel for $640 million with no customer funds."
+  - name: Smokehouse Creek Fire
+    kind: event
+    aliases: []
+    note: "Texas fire with $410 million of Xcel settlements."
+  - name: 2023 Maui Wildfires
+    kind: event
+    aliases: [Lahaina fire, Maui fire]
+    note: "Led to a $4.04 billion global settlement including Hawaiian Electric."
+  - name: Moss Landing Battery Fire
+    kind: event
+    aliases: [Moss Landing fire]
+    note: "January 2025 fire at a 300 MW California battery plant."
+  - name: Moore County Substation Attack
+    kind: event
+    aliases: [Moore County attack]
+    note: "December 2022 shooting that cut power to about 45,000 customers and prompted FERC's CIP-014 review."
+  - name: GridEx VIII
+    kind: event
+    aliases: []
+    note: "NERC's November 2025 grid security exercise, which flagged drones."

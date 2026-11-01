@@ -1,0 +1,547 @@
+{
+  "episode_id": "open-circuit-2026-10-27-ai-bubble-fears-are-derailing-energy",
+  "one_liner": "The stalled energy IPO window is investors restoring scrutiny after learning how hard large power plants are to build, while rate-based gas at $3,500/kW shows the same AI bet moving onto ratepayers.",
+  "summary": "Stephen Lacey frames the turn with three numbers: AI data center owners need $8.5 trillion of revenue by 2030 and Gartner sees them nearly $5 trillion short, the 10-year Treasury passed 5%, and Gallup finds 71% of Americans oppose local data centers. Holtec, The Nuclear Company, SB Energy and Form Energy have shelved IPOs and Fervo is down 70%. Caroline Golin says the market gave the AI race a long leash, valuing potential and letter-of-intent deals, and that the leash has tightened. She names three drivers of lower valuations: low market prices, slipping construction timelines from politics and supply chains, and doubt that chip demand is the hockey stick promised. Jigar Shah argues that compute not online earns no token revenue, that off-grid projects were predictably delayed, and that buyers are ignoring five-megawatt substation sites in favor of gigawatt campuses. Fervo's raised $2.2 billion matters more to him than its share price. The sharpest mechanics concern gas: NIPSCO seeks to rate base $3,500/kW, which Shah equates to $400,000 per MW-year against a PJM cap of $140,000, while earlier plans carried $1,100/kW. Golin replies that the cap does not reflect new-build cost, and that capital and milestone costs rose about 20% in a year. They contrast no-regrets flexibility such as Voltus with bets on specific hyperscaler load, then weigh private equity platforms against public listings for bridge-to-bankability technologies after the IRA. Golin says populism is the underweighted variable, and that IPPs are caught between merchant steadiness and bilateral deals, with PJM and ERCOT each envying the other's design. Wild cards are China's AI progress undermining the case for hosting vast infrastructure and edge data centers traded for building upgrades. Shah closes that people assumed a turbine contract meant turbines would get built.",
+  "why_it_matters": "For anyone tracking load-growth-driven investment, this episode separates three things that often get blurred: equity market repricing of unproven companies, real cost inflation in new gas, and political limits on large-load siting. Its best figure, the $3,500/kW NIPSCO comparison with the PJM capacity cap, is a usable test of whether regulated build costs are outrunning market signals. The views come from interested parties: Golin is an executive at NRG, an IPP, and Shah's firm Multiplier advises companies on exactly these exit pathways.",
+  "signal": 3,
+  "pillars": ["demand-load-growth", "project-finance-development", "capacity-adequacy", "utilities-finance", "storage-flexibility"],
+  "guests": [
+    { "name": "Caroline Golin", "role": "Chief Growth and Policy Officer", "org": "NRG Energy" },
+    { "name": "Jigar Shah", "role": "Co-Managing Partner", "org": "Multiplier" }
+  ],
+  "sections": [
+    { "at": "00:02:09", "title": "Three numbers behind the shelved IPOs", "summary": "Lacey sets out the AI revenue gap, the 5% 10-year Treasury yield and Gallup's 71% local opposition, and lists the companies that shelved listings." },
+    { "at": "00:06:58", "title": "The leash tightens on the AI trade", "summary": "Golin says investors moved from valuing potential and LOIs to demanding returns and demonstrated progress; Shah says compute that is not online cannot earn token revenue, and mocks off-grid projects that were delayed about a year." },
+    { "at": "00:11:05", "title": "Company by company: Fervo, geothermal peers, Holtec", "summary": "Shah argues Fervo's $2.2 billion raise matters more than its stock, peers with about $200 million face cash runway risk, and Holtec's Palisades restart and SMR plans remain unproven." },
+    { "at": "00:14:12", "title": "Why valuations fell and how durable AI demand is", "summary": "Golin gives three causes of lower valuations. The hosts debate revenue concentration, whether this resembles railroads or telecom fiber, and gigawatt campuses versus five-megawatt substation sites." },
+    { "at": "00:19:43", "title": "Capex discipline and who is most exposed", "summary": "The group notes SpaceX cutting capex and negative cash flow at the most profitable firms. Neoclouds and gigafactory developers look most exposed; energy firms are debating how much balance sheet to risk." },
+    { "at": "00:27:10", "title": "No-regrets flexibility versus overpaying for gas", "summary": "Hundreds of billions in projects are frozen while VPP and battery suppliers still benefit. Shah contrasts Voltus-style flexibility with NIPSCO and Duke gas costs, and Golin disputes that the PJM cap reflects new-build cost." },
+    { "at": "00:31:32", "title": "Sorting the IPO retreats", "summary": "Golin says the cost of raising capital and meeting year-old projections rose 20%, and scrutiny is returning to historic norms. Shah says Form, X-energy and others have yet to prove at-scale operation." },
+    { "at": "00:37:00", "title": "Exit pathways: IPO, private equity, bridge to bankability", "summary": "Shah sees the IPO window as paused, with capacity shortages giving flexibility firms a chance to prove themselves. Golin raises private equity platforms; Shah asks who funds unproven technologies now that the IRA is effectively dead." },
+    { "at": "00:44:40", "title": "Populism as the underpriced variable", "summary": "Golin says politics is now the top challenge across the power sector and that the industry underestimated being tied to AI in the public mind." },
+    { "at": "00:45:49", "title": "IPP valuations and market design", "summary": "Merchant IPPs face soft prices and split investors over bilateral deals. ERCOT storage returns are falling, and PJM and ERCOT each see faults in their own designs." },
+    { "at": "00:51:13", "title": "Wild cards: China, regulators, edge data centers", "summary": "Topics include AI cyber events, China closing the gap, doubts about who polices markets, whether moratoria are negotiations, and edge sites traded for building upgrades. Shah closes on the difficulty of building large power plants." }
+  ],
+  "claims": [
+    {
+      "text": "AI data center owners need about $8.5 trillion of revenue by 2030 to cover spending, debt and a reasonable return, and Gartner projects they will fall nearly $5 trillion short.",
+      "kind": "forecast",
+      "speaker": "Stephen Lacey",
+      "at": "00:02:09",
+      "quote": "Gartner says they're gonna come up nearly $5 trillion short",
+      "concepts": ["Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gallup found 71% of Americans oppose data centers in their communities, and the backlash is stalling projects and forcing investors to rethink growth rates for data center suppliers.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:03:10",
+      "quote": "That's the share of Americans who oppose data centers in their communities, according to Gallup",
+      "concepts": ["Data Center", "Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investors gave the AI race an unusually long leash, valuing potential and tolerating leverage on letters of intent or possible partnerships, and now require demonstrated returns and more than early-stage progress.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:08:01",
+      "quote": "the market gave the AI race a really, really long leash",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid data center projects have been delayed by about a year rather than six months, and some are trucking in natural gas because pipelines are late, according to Jigar Shah.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:10:04",
+      "quote": "now they're trucking in natural gas to those projects because the pipelines are delayed",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo's success should be judged by its raising $2.2 billion, which gives it about four years to prove its technology and replicate it across five more projects, rather than by its share price.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:11:05",
+      "quote": "Now they've got four years to prove whether they can use that $2.2 billion",
+      "concepts": ["Enhanced Geothermal System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal developers other than Fervo that did not list have raised perhaps $200 million, so they face a cash-runway test depending on whether markets are open when funds run out.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:12:07",
+      "quote": "So we'll see when they run out of cash",
+      "concepts": ["Enhanced Geothermal System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of late October 2026, Holtec had not restarted Palisades and had filed for two new Holtec 300 MW reactors at the site; investors doubted the story that hyperscalers would pay 15 cents/kWh.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:12:07",
+      "quote": "the hyperscalers were going to pay 15 cents a kilowatt-hour for all that power",
+      "concepts": ["Palisades Restart", "Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower valuations across the sector come from three causes: low market prices nationally, construction timelines slipping because of politics and supply chains, and skepticism about demand for stockpiled chips.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:14:12",
+      "quote": "lower valuation is a result of three things",
+      "concepts": ["Merchant Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chips waiting in warehouses are usually blamed on a power shortage, but Golin says part of the cause may be that AI demand is not the hockey stick many expected.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:15:19",
+      "quote": "demand is is potentially not the hockey stick",
+      "concepts": ["Data Center", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI spending is highly concentrated: a very small number of companies represent most of the industry's AI spend, and durable revenue across a wide spectrum of industries is not yet proven.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:16:19",
+      "quote": "you have a very small number of companies that represent the bulk of AI spend",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities are offering spare capacity for five-megawatt data centers at substations, which Shah says would cut costs for all customers, while developers still push for 1,000 MW campuses that he compares to building Cincinnati at each site.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:39",
+      "quote": "here's where we have excess capacity",
+      "concepts": ["Hyperscale Data Center", "Large Load Rate Impact"],
+      "confidence": "low"
+    },
+    {
+      "text": "Among data center infrastructure players, neoclouds have taken the biggest hit so far, and developers that went all in on gigafactories are probably the most exposed.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:20:55",
+      "quote": "the development companies that went all in on the on the gigafactories are probably most exposed",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy suppliers and smaller IPPs now weigh how much balance sheet to commit to AI load, and many of their investors are urging them not to leverage much of it.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:21:56",
+      "quote": "please don't leverage a lot of your balance sheet",
+      "concepts": ["Independent Power Producer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexibility deals such as Voltus's are no-regrets investments because using the existing grid better does not lose money even if the forecast AI load fails to appear.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:28:12",
+      "quote": "using the grid that we already have more efficiently doesn't lose money",
+      "concepts": ["Load Flexibility", "Google-Voltus Capacity Agreement", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NIPSCO's proposed $3,500/kW gas cost, which is $3,500,000/MW, translates per Shah to $400,000 per MW-year of capacity, about 2.9 times the $140,000 per MW-year PJM cap he cites, a gap he rounds to 3x; the figures imply an annual charge near 11.4% of capital cost (miner's arithmetic, not stated on air).",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:29:20",
+      "quote": "that's $400,000 a megawatt year for the capacity",
+      "concepts": ["Rate Base", "Fixed Charge Rate", "Capital Recovery Factor", "PJM Capacity Price Collar", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas plant cost estimates have roughly tripled in four years: NIPSCO went from $1,100/kW in its IRP to $3,500/kW, and Duke from $850/kW to $3,000/kW, according to Shah.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:30:20",
+      "quote": "Duke's at $3,000 a KW now",
+      "concepts": ["Integrated Resource Plan", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The risk of rate-basing gas for AI load is stranded payment: over 30 years, if the load does not arrive, a hyperscaler or other customer could pay most of the capacity charge for a turbine that does not run.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:30:20",
+      "quote": "pays for 80% of their capacity payment for a turbine that doesn't run",
+      "concepts": ["Rate Base", "Large Load Tariff", "Stranded Cost"],
+      "confidence": "low"
+    },
+    {
+      "text": "Golin says the PJM price cap does not reflect the cost of building new gas, so the cap cannot serve as a benchmark of overpayment.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:30:20",
+      "quote": "I don't think the PJM cap or the market is reflective of what it costs to build new gas",
+      "concepts": ["PJM Capacity Price Collar", "Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over the past year the cost of raising capital and of meeting year-old projections rose about 20% across the board, by Golin's estimate, raising the bar for any company preparing an IPO.",
+      "kind": "number",
+      "speaker": "Caroline Golin",
+      "at": "00:31:32",
+      "quote": "went up by 20% across the board",
+      "concepts": ["Weighted Average Cost of Capital"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golin says that at Google some energy deals were being made or broken just on letters of intent, and that the market is returning to the scrutiny it held for decades.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:33:51",
+      "quote": "we are kind of making and breaking things just on LOIs",
+      "concepts": ["Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Form Energy has no very large project operating at scale and collecting data, and its Great River Energy project was not yet running as of October 2026, according to Shah.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:34:51",
+      "quote": "they do not have a very large project up and running at scale that's collecting data",
+      "concepts": ["Iron-Air Battery", "Long-Duration Energy Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "One hyperscaler is short 10,000 MW of capacity because signed contracts are arriving late or being indefinitely delayed, per Shah, yet buyers doubt that commercial-customer flexibility can reach that scale rather than about 1,000 MW.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:38:04",
+      "quote": "the one of the hyperscalers is short 10,000 megawatts of capacity",
+      "concepts": ["Load Flexibility", "Google-Voltus Capacity Agreement", "Demand Response"],
+      "confidence": "low"
+    },
+    {
+      "text": "With the IRA effectively dead and the Loan Programs Office less active, technologies that have not proven themselves lack a clear funding path, because private equity is unlikely to fund firms that lose money systematically for years.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:43:30",
+      "quote": "private equity is gonna give a lot of money to companies that lose money systematically",
+      "concepts": ["Inflation Reduction Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large private equity platforms such as KKR, BlackRock and Blackstone are consolidating development, giving mid-sized developers an exit besides IPOs; Invenergy took a $3 billion private equity stake rather than listing.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:40:14",
+      "quote": "three billion dollar stake in Inventergy from private equity",
+      "concepts": ["Independent Power Producer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The power industry underestimated populist pushback: Golin says energy executives now name politics as their biggest challenge and that power plants have become linked in the public mind with AI.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:45:49",
+      "quote": "the power industry underestimated the strength of the populist pushback",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas and new nuclear uprates do not pencil without a long-term hyperscaler offtake that guarantees a return, so the Constellation-Google deal signaled those uprates would not clear on market prices alone.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:47:54",
+      "quote": "none of those things pencil without a long-term off-tick agreement",
+      "concepts": ["Nuclear Power Uprate", "Power Purchase Agreement", "Merchant Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT battery returns are falling because a storage fleet competes away the peak-to-off-peak margin it chases, which Golin calls natural for storage unless it is paired or integrated with other assets.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:49:06",
+      "quote": "if you look at returns in ERCOT for the for storage, it's decreasing",
+      "concepts": ["Battery Cannibalization", "Merchant Storage", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM participants blame the capacity market and envy ERCOT, while some ERCOT entities fear that falling prices without a capacity signal will push plants offline, and Golin says neither design is right.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:50:08",
+      "quote": "without a capacity signal, we're gonna erode plants",
+      "concepts": ["Capacity Market", "Energy-Only Market", "Reliability Pricing Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says traders no longer believe Brent reflects the cost of oil, after CFTC-related trades went unprosecuted, which undermines a benchmark behind billions of dollars of contracts.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:53:20",
+      "quote": "people no longer believe that Brent",
+      "concepts": ["Brent Crude Oil"],
+      "confidence": "low"
+    },
+    {
+      "text": "Office buildings that are 50% empty can have 3,000 amps of unused electrical service, so mayors could allow data centers there in exchange for energy and water efficiency upgrades, according to Shah.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:57:55",
+      "quote": "They have 3,000 amps of unused service",
+      "concepts": ["Data Center", "AI Inference Workload"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah argues the market correction traces to developers underestimating how hard it is to build large centralized power plants, assuming that holding a turbine contract meant turbines would be built.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "01:00:57",
+      "quote": "if they had a contract for turbines, then the turbines would get built",
+      "concepts": ["Combined-Cycle Gas Turbine", "Hyperscale Data Center"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Revenue AI data center owners need by 2030", "value": "8.5", "unit": "trillion USD", "as_of": "2026-10", "region": "Global", "speaker": "Stephen Lacey", "at": "00:02:09" },
+    { "metric": "Gartner projected AI revenue shortfall", "value": "nearly 5", "unit": "trillion USD", "as_of": "2026-10", "region": "Global", "speaker": "Stephen Lacey", "at": "00:02:09" },
+    { "metric": "10-year Treasury yield breached, highest in three years", "value": "5", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Stephen Lacey", "at": "00:02:09" },
+    { "metric": "Share of Americans opposing data centers in their communities (Gallup)", "value": "71", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Stephen Lacey", "at": "00:03:10" },
+    { "metric": "Fervo stock decline from first day of trading", "value": "70", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Stephen Lacey", "at": "00:02:09" },
+    { "metric": "Planned Anthropic IPO size as described by host", "value": "1.5", "unit": "trillion USD", "as_of": "2026-10", "region": "US", "speaker": "Stephen Lacey", "at": "00:06:58" },
+    { "metric": "Fervo capital raised", "value": "2.2", "unit": "billion USD", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:11:05" },
+    { "metric": "Capital raised by other geothermal names", "value": "about 200", "unit": "million USD", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:12:07" },
+    { "metric": "Holtec SMR planned size at Palisades, two units filed", "value": "300", "unit": "MW", "as_of": "2026-10", "region": "Michigan", "speaker": "Jigar Shah", "at": "00:12:07" },
+    { "metric": "Hyperscaler power price in the Holtec investor story", "value": "15", "unit": "cents/kWh", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:12:07" },
+    { "metric": "Tesla one-time tariff refund gain in the last quarter", "value": "700", "unit": "million USD", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:20:55" },
+    { "metric": "NIPSCO proposed rate-based gas cost", "value": "3,500", "unit": "USD/kW", "as_of": "2026-10", "region": "Indiana", "speaker": "Jigar Shah", "at": "00:29:20" },
+    { "metric": "NIPSCO proposed gas capacity cost, annualized", "value": "400,000", "unit": "USD/MW-year", "as_of": "2026-10", "region": "Indiana", "speaker": "Jigar Shah", "at": "00:29:20" },
+    { "metric": "PJM capacity price at the cap", "value": "140,000", "unit": "USD/MW-year", "as_of": "2026-10", "region": "PJM", "speaker": "Jigar Shah", "at": "00:29:20" },
+    { "metric": "Rate-basing period for the gas plant", "value": "30", "unit": "years", "as_of": "2026-10", "region": "Indiana", "speaker": "Jigar Shah", "at": "00:29:20" },
+    { "metric": "NIPSCO IRP gas plant cost four years earlier", "value": "1,100", "unit": "USD/kW", "as_of": "2022", "region": "Indiana", "speaker": "Jigar Shah", "at": "00:30:20" },
+    { "metric": "Duke gas cost now", "value": "3,000", "unit": "USD/kW", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:30:20" },
+    { "metric": "Duke gas cost four years ago", "value": "850", "unit": "USD/kW", "as_of": "2022", "region": "US", "speaker": "Jigar Shah", "at": "00:30:20" },
+    { "metric": "Reported SB Energy valuation sought, with pushback", "value": "50", "unit": "billion USD", "as_of": "2026-10", "region": "US", "speaker": "Stephen Lacey", "at": "00:31:32" },
+    { "metric": "One-year rise in cost of raising capital and meeting projections", "value": "20", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Caroline Golin", "at": "00:31:32" },
+    { "metric": "Capacity shortfall at one hyperscaler", "value": "10,000", "unit": "MW", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:38:04" },
+    { "metric": "Private equity stake in Invenergy", "value": "3", "unit": "billion USD", "as_of": "2026-10", "region": "US", "speaker": "Caroline Golin", "at": "00:40:14" },
+    { "metric": "Merchant share of the IPP industry", "value": "90", "unit": "percent", "as_of": "2026-10", "region": "US", "speaker": "Caroline Golin", "at": "00:47:54" },
+    { "metric": "Largest frontier model training compute, disputed", "value": "less than 1", "unit": "GW", "as_of": "2026-10", "region": "Global", "speaker": "Jigar Shah", "at": "00:55:36" },
+    { "metric": "Edge data center size in the building-upgrade trade", "value": "500", "unit": "kW", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:56:38" },
+    { "metric": "Unused electrical service in half-empty offices", "value": "3,000", "unit": "amps", "as_of": "2026-10", "region": "US", "speaker": "Jigar Shah", "at": "00:57:55" },
+    { "metric": "Existing large AI campuses", "value": "36", "unit": "campuses", "as_of": "2026-10", "region": null, "speaker": "Jigar Shah", "at": "00:58:56" },
+    { "metric": "AI infrastructure spend", "value": "about 1", "unit": "trillion USD/year", "as_of": "2026-10", "region": "Global", "speaker": "Jigar Shah", "at": "00:59:56" }
+  ],
+  "mental_models": [
+    {
+      "name": "Translate rate-based capex into a capacity price",
+      "explanation": "Convert a utility's $/kW build cost into $/MW-year and compare it directly with the market capacity price. Shah turns $3,500/kW into $400,000 per MW-year against PJM's $140,000 cap. Golin's caveat is that a capped market price may understate new-entry cost, so the benchmark is contested.",
+      "speaker": "Jigar Shah",
+      "at": "00:29:20"
+    },
+    {
+      "name": "No-regrets versus bet-the-load investments",
+      "explanation": "Sort investments by whether they still pay if AI load does not appear. Storage and load flexibility keep value on the existing grid; a 30-year rate-based gas plant built for specific load does not.",
+      "speaker": "Jigar Shah",
+      "at": "00:29:20"
+    },
+    {
+      "name": "Three drivers of lower valuations",
+      "explanation": "Separate a sector de-rating into market prices, execution timelines and demand doubt. They do not act equally on each company, so an IPO retreat should be diagnosed by which driver bites.",
+      "speaker": "Caroline Golin",
+      "at": "00:14:12"
+    },
+    {
+      "name": "Scrutiny failure versus hyperscaler tie",
+      "explanation": "Two different reasons to delay an IPO: a company cannot meet today's diligence, which is healthy, or it is attached to specific hyperscaler load and damned either way until that resolves.",
+      "speaker": "Caroline Golin",
+      "at": "00:28:12"
+    },
+    {
+      "name": "Law of capitalism versus bridge to bankability",
+      "explanation": "Technologies that save customers money attract contracts on their own. Unproven technologies need patient capital to prove cost and manufacturing, so each group needs a different funding path, and public markets or private equity may not serve the second.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:30"
+    },
+    {
+      "name": "Filthy rich versus filthy comfortable",
+      "explanation": "An IPO offers a chance at outsized founder wealth; a private equity platform offers ample capital and a good salary without that upside. Founders choose between these when deciding what to do with a platform.",
+      "speaker": "Jigar Shah",
+      "at": "00:41:22"
+    },
+    {
+      "name": "Political efficiency of the edge",
+      "explanation": "Small sites let a community extract something concrete. A 500 kW data center paying for $1 million in upgrades to a building is an easy political trade, whereas communities get little from gigawatt campuses.",
+      "speaker": "Jigar Shah",
+      "at": "00:56:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Texas will see legislation in 2027 that asks whether the ERCOT market design is what it needs going forward.",
+      "speaker": "Caroline Golin",
+      "at": "00:50:08",
+      "quote": "there will be legislation in in Texas next year",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "Within a year to a year and a half, the narrative that China is months behind the US in AI will fall away, raising the question of whether a country must host all the infrastructure to benefit.",
+      "speaker": "Caroline Golin",
+      "at": "00:53:20",
+      "quote": "the card that plays out within the next year, year and a half",
+      "deadline": "2028-04"
+    },
+    {
+      "text": "If Voltus delivers its Google contract within 12 months, which Shah expects, it will get the chance to quadruple or 10x that contract.",
+      "speaker": "Jigar Shah",
+      "at": "00:38:04",
+      "quote": "if Voltus is able to meet this Google contract in the next 12 months",
+      "deadline": "2027-10"
+    },
+    {
+      "text": "Politics around AI and data centers will not change after the 2026 midterms, whether or not there is a blue wave.",
+      "speaker": "Caroline Golin",
+      "at": "00:09:02",
+      "quote": "irrespective of whether there's a blue wave",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "Small data centers traded for building upgrades will become common.",
+      "speaker": "Jigar Shah",
+      "at": "00:57:55",
+      "quote": "you're gonna see that all day long",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "PJM cap as a benchmark for gas cost",
+      "position": "The PJM cap and market prices do not reflect what new gas costs to build, so comparing NIPSCO's cost with the cap proves little.",
+      "against": "Jigar Shah's view that $3,500/kW gas overpays by 3x relative to PJM's cap",
+      "speaker": "Caroline Golin",
+      "at": "00:30:20"
+    },
+    {
+      "topic": "AI build-out as a railroad-style bubble",
+      "position": "Unlike small railroad firms building to nowhere, the most highly capitalized companies in the world are building to meet actual compute demand.",
+      "against": "Jigar Shah's framing that the build-out repeats past over-investment",
+      "speaker": "Stephen Lacey",
+      "at": "00:17:36"
+    },
+    {
+      "topic": "Need for gigawatt-scale compute",
+      "position": "Models are getting so large that big centralized campuses are still needed for training, though the conversion from parameters to gigawatts is an open question.",
+      "against": "Jigar Shah's argument that value comes from an integration layer that does not need 1,000 MW data centers",
+      "speaker": "Stephen Lacey",
+      "at": "00:58:56"
+    },
+    {
+      "topic": "Off-grid data centers",
+      "position": "Off-grid data centers do not work on the promised timelines, and those who believe otherwise are wrong.",
+      "against": "Technology sellers and backers of off-grid projects",
+      "speaker": "Jigar Shah",
+      "at": "00:10:04"
+    },
+    {
+      "topic": "Reading of data center moratoria",
+      "position": "The debate is less a bargaining pause than a real question of whether large data centers are needed at all.",
+      "against": "The view, attributed to Jennifer Granholm, that moratoria are a negotiation",
+      "speaker": "Jigar Shah",
+      "at": "00:54:33"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Off-Grid Data Center",
+    "Data Center Moratorium",
+    "AI Inference Workload",
+    "Rate Base",
+    "Integrated Resource Plan",
+    "Fixed Charge Rate",
+    "Capital Recovery Factor",
+    "Combined-Cycle Gas Turbine",
+    "PJM Capacity Price Collar",
+    "Cost of New Entry",
+    "Capacity Market",
+    "Energy-Only Market",
+    "Reliability Pricing Model",
+    "Independent Power Producer",
+    "Merchant Generation",
+    "Merchant Storage",
+    "Battery Cannibalization",
+    "Load Flexibility",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Enhanced Geothermal System",
+    "Long-Duration Energy Storage",
+    "Iron-Air Battery",
+    "Small Modular Reactor",
+    "Nuclear Power Uprate",
+    "Power Purchase Agreement",
+    "Weighted Average Cost of Capital",
+    "Stranded Cost",
+    "Speculative Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "Substation-Sited Data Center",
+      "definition": "A small data center, around five megawatts, placed at a substation with spare capacity so that it uses existing grid headroom rather than requiring new large-load infrastructure.",
+      "aliases": ["Edge Data Center at Substation", "Five-Megawatt Data Center"]
+    },
+    {
+      "name": "Bridge to Bankability",
+      "definition": "The stage in which an energy technology has not yet proven cost, performance and manufacturability and so needs patient capital before lenders will finance it on normal project terms.",
+      "aliases": ["Valley of Death Financing"]
+    }
+  ],
+  "entities": [
+    { "name": "Fervo Energy", "kind": "company" },
+    { "name": "Holtec International", "kind": "company" },
+    { "name": "SB Energy", "kind": "company" },
+    { "name": "Form Energy", "kind": "company" },
+    { "name": "The Nuclear Company", "kind": "company" },
+    { "name": "Voltus", "kind": "company" },
+    { "name": "Northern Indiana Public Service Company", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "NRG Energy", "kind": "company" },
+    { "name": "Vistra", "kind": "company" },
+    { "name": "Talen Energy", "kind": "company" },
+    { "name": "Constellation Energy", "kind": "company" },
+    { "name": "Invenergy", "kind": "company" },
+    { "name": "X-energy", "kind": "company" },
+    { "name": "Kairos Power", "kind": "company" },
+    { "name": "Crusoe", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Anthropic", "kind": "company" },
+    { "name": "KKR", "kind": "company" },
+    { "name": "BlackRock", "kind": "company" },
+    { "name": "Blackstone", "kind": "company" },
+    { "name": "Multiplier", "kind": "company" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Commodity Futures Trading Commission", "kind": "agency" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "Public Utility Regulatory Policies Act", "kind": "law" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Caroline Golin", "kind": "person" },
+    { "name": "Jennifer Granholm", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Gartner forecast of the AI data center revenue gap", "author": "Gartner", "at": "00:02:09" },
+    { "kind": "dataset", "title": "Gallup poll on local data center opposition", "author": "Gallup", "at": "00:03:10" },
+    { "kind": "other", "title": "Anthropic S-1 filing", "author": "Anthropic", "at": "00:15:19" },
+    { "kind": "other", "title": "NIPSCO gas plant rate filing", "author": "Northern Indiana Public Service Company", "at": "00:29:20" },
+    { "kind": "other", "title": "NIPSCO integrated resource plan", "author": "Northern Indiana Public Service Company", "at": "00:30:20" }
+  ],
+  "open_questions": [
+    "How many gigawatts of centralized compute does frontier AI training actually need, and does the US need more than the 36 large campuses Shah cites?",
+    "Can a country lead an AI-integrated economy without hosting most of the data centers?",
+    "Can commercial-customer flexibility scale toward 10,000 MW for a single hyperscaler, or will it stop nearer 1,000 MW?",
+    "What is the right funding path for unproven clean firm technologies now that IRA support and Loan Programs Office lending have faded?",
+    "What capacity market structure should replace or sit between PJM's capped auction and ERCOT's energy-only design?",
+    "Who would pay for rate-based gas at $3,500/kW over 30 years if AI load does not arrive?",
+    "How much has private equity platform consolidation changed the exit goals of mid-sized developers?"
+  ]
+}

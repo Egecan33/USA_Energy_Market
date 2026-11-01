@@ -1,0 +1,914 @@
+concepts:
+  # Bill anatomy
+  - name: Average Retail Price
+    aliases: [average price of electricity, average revenue per kWh, EIA average price]
+    definition: "Total customer revenue divided by kilowatt-hours sold, which embeds fixed and demand charges and matches no single tariff rate."
+  - name: Residential Electric Bill
+    aliases: [average monthly bill, monthly electric bill]
+    definition: "What a household pays in a billing period, equal to its use times its rates plus fixed charges, riders and taxes."
+  - name: Supply Charge
+    aliases: [generation charge, supply rate, energy supply charge]
+    definition: "The part of a retail bill that pays for electricity and capacity rather than for delivery."
+  - name: Delivery Charge
+    aliases: [distribution charge, wires charge, delivery rate]
+    definition: "The regulated part of a retail bill that pays for transmission and distribution service."
+  - name: Fixed Customer Charge
+    aliases: [fixed charge, customer charge, basic charge]
+    definition: "A flat monthly charge that does not vary with the amount of electricity used."
+  - name: Income-Graduated Fixed Charge
+    aliases: [Base Services Charge, income-based fixed charge]
+    definition: "A fixed monthly charge whose level depends on household income, as adopted in California."
+  - name: Minimum Bill
+    aliases: [minimum charge]
+    definition: "A floor on a customer's total periodic charges regardless of usage."
+  - name: Volumetric Rate
+    aliases: [per-kWh rate, volumetric charge]
+    definition: "A charge billed per kilowatt-hour, the way most US utilities recover largely fixed costs."
+  - name: Retail Demand Charge
+    aliases: [residential demand charge, retail kW charge]
+    definition: "A retail charge based on a customer's highest measured kilowatts in a billing period."
+  - name: Inclining Block Rate
+    aliases: [tiered rate, tiered pricing]
+    definition: "A rate in which the price per kilowatt-hour rises as monthly use crosses set thresholds."
+  - name: Rate Design
+    aliases: [retail rate design]
+    definition: "Turning a customer class's allocated costs into the fixed, volumetric and demand charges on a bill."
+  - name: Straight Fixed Variable Rate Design
+    aliases: [SFV, straight fixed variable]
+    definition: "A rate design that recovers all fixed costs through fixed charges and only variable costs through usage charges."
+  # Time-varying pricing and metering
+  - name: Time-of-Use Rate
+    aliases: [TOU, TOU rate, time-of-use pricing]
+    definition: "A retail rate that charges different preset prices for different hours or seasons."
+  - name: Dynamic Pricing
+    aliases: [time-varying pricing, dynamic rate]
+    definition: "Retail pricing that varies over time, a category EIA-861 reports as a single count mixing several program types."
+  - name: Critical Peak Pricing
+    aliases: [critical-peak pricing]
+    definition: "A rate that raises the price sharply during a limited number of utility-called peak events."
+  - name: Peak Time Rebate
+    aliases: [peak-time rebate]
+    definition: "A payment to customers for reducing use during utility-called peak events."
+  - name: Seasonal Heat Pump Rate
+    aliases: [heat pump rate]
+    definition: "A discounted winter electric rate for homes that heat with heat pumps, required of major utilities in Massachusetts."
+  - name: Advanced Metering Infrastructure
+    aliases: [AMI, smart meter, advanced meter]
+    definition: "Interval meters and their communications network, which make time-varying billing and remote disconnection possible."
+  # Revenue, rate cases and cost recovery
+  - name: General Rate Case
+    aliases: [base rate case, rate case]
+    definition: "A full proceeding in which a commission sets a utility's revenue requirement and rates."
+  - name: Revenue Requirement
+    aliases: [RR, cost of service]
+    definition: "The annual revenue a utility is allowed to collect, equal to return on rate base plus operating costs, depreciation and taxes."
+  - name: Rate Base
+    aliases: [regulated rate base]
+    definition: "The depreciated investment on which a regulated utility earns its authorized return."
+  - name: Cost-of-Service Study
+    aliases: [class cost-of-service study, COSS]
+    definition: "The analysis that allocates a revenue requirement among customer classes."
+  - name: Rate Rider
+    aliases: [rider, tracker, adjustment clause, cost tracker]
+    definition: "A separate bill charge that recovers a defined cost between rate cases."
+  - name: Fuel Adjustment Clause
+    aliases: [fuel clause, fuel factor, fuel rider]
+    definition: "A mechanism that passes fuel and purchased power costs to customers at cost, without utility profit or loss."
+  - name: Under-Recovered Fuel Balance
+    aliases: [deferred fuel balance, under-recovered fuel]
+    definition: "Fuel cost already incurred but not yet collected from customers, which reaches bills in a later period."
+  - name: Storm Cost Recovery
+    aliases: [storm surcharge, storm recovery charge]
+    definition: "A temporary or securitized charge that recovers utility repair costs after storm damage."
+  - name: Ratepayer-Backed Securitization
+    aliases: [utility securitization, rate reduction bonds]
+    definition: "Issuing low-cost bonds repaid by a dedicated customer charge to spread a utility cost over many years."
+  - name: Revenue Decoupling
+    aliases: [decoupling]
+    definition: "A mechanism that separates a utility's allowed revenue from its sales volume."
+  - name: Regulatory Lag
+    aliases: [rate lag]
+    definition: "The delay between a change in a utility's costs and the change in its rates, which hurts it when costs rise and helps it when they fall."
+  - name: Rate Request
+    aliases: [rate increase request, revenue increase request]
+    definition: "A utility's proposal to raise revenue, of which commissions recently grant about 58% to 66% of the dollars."
+  - name: Rate Freeze
+    aliases: [base rate freeze]
+    definition: "A commitment or order that holds base rates flat for a set period, often deferring rather than removing cost."
+  - name: Cost Shifting
+    aliases: [cost shift, ratepayer cost shift]
+    definition: "Moving the cost of serving one customer group onto others through rates or shared markets, with no change in total cost."
+  - name: Universal Bill Credit
+    aliases: [Residential Universal Bill Credit, RUBC, bill credit]
+    definition: "A flat credit applied to every residential account regardless of income, as New Jersey used in 2025 and 2026."
+  - name: Societal Benefits Charge
+    aliases: [public benefits charge, system benefits charge]
+    definition: "A bill charge that funds public programs such as efficiency, clean energy and low-income assistance."
+  - name: Real Electricity Price
+    aliases: [inflation-adjusted electricity price]
+    definition: "An electricity price adjusted for general inflation, which can be flat or falling while the nominal price rises."
+  - name: Rate Case Settlement
+    aliases: [settlement agreement, rate settlement]
+    definition: "A negotiated agreement among parties that resolves a rate case, subject to commission approval."
+  # Returns and utility incentives
+  - name: Authorized Return on Equity
+    aliases: [authorized ROE, allowed ROE]
+    definition: "The rate of return on common equity a regulator allows a utility the opportunity to earn."
+  - name: Earned Return on Equity
+    aliases: [earned ROE, realized ROE]
+    definition: "The return on equity a utility actually achieves, which differs from the authorized figure."
+  - name: Default Authorized Return on Equity
+    aliases: [Treasury-plus-2% ROE, formula ROE]
+    definition: "A statutory ROE set by formula, in Pennsylvania's H.B. 2224 the 10-year Treasury yield plus 2% reset each January."
+  - name: Competitive Equity Auction
+    aliases: [equity auction]
+    definition: "A commission-run auction proposed in Pennsylvania that sets a market-based cost of equity for a regulated service."
+  - name: Performance-Based Regulation
+    aliases: [PBR, performance-based ratemaking]
+    definition: "Regulation that ties part of a utility's revenue to measured outcomes rather than to capital spending."
+  - name: Multi-Year Rate Plan
+    aliases: [MYRP, multiyear rate plan]
+    definition: "A rate plan that sets revenues for several years in advance instead of through annual cases."
+  - name: Grid Utilization Metric
+    aliases: [grid utilization reporting]
+    definition: "A measure of how fully a utility uses existing wires, reported to expose lower-cost options to new build."
+  - name: Affordability Metric
+    aliases: [energy affordability metric]
+    definition: "A regulatory measure of bills against income, used to test rate proposals and programs."
+  # Supply regimes
+  - name: Retail Choice
+    aliases: [retail competition, retail access, customer choice]
+    definition: "A state policy that lets customers buy electricity from competing suppliers while the wires stay regulated."
+  - name: Default Service
+    aliases: [provider of last resort, POLR, standard offer service, basic service, standard service offer]
+    definition: "The regulated supply offered to retail customers who do not choose a competitive supplier."
+  - name: Basic Generation Service
+    aliases: [BGS]
+    definition: "New Jersey's default electricity supply, bought through annual descending clock auctions."
+  - name: Laddered Procurement
+    aliases: [procurement ladder, laddered auction]
+    definition: "Buying default supply in overlapping multi-year tranches so that only part of the load reprices each year."
+  - name: Full-Requirements Contract
+    aliases: [full-requirements product, full requirements service]
+    definition: "A supply contract that obliges the seller to serve a set share of actual load, including its energy, capacity and renewable obligations."
+  - name: Descending Clock Auction
+    aliases: [clock auction]
+    definition: "An auction in which the price ticks down each round until offered supply matches the amount sought."
+  - name: Capacity Proxy Price
+    aliases: [capacity proxy]
+    definition: "A placeholder capacity price in New Jersey's BGS supplier agreements, trued up to the actual PJM price when that is unknown at bidding."
+  - name: Price to Compare
+    aliases: [price-to-compare]
+    definition: "The default-service supply rate that a competitive offer has to beat for a customer to save money."
+  - name: Competitive Retail Supplier
+    aliases: [retail electric supplier, competitive electric supplier, third-party supplier, retail power marketer, ESCO]
+    definition: "A non-utility company that sells electricity to end users while the incumbent utility delivers it."
+  - name: Retail Electric Provider
+    aliases: [REP, Texas retail electric provider]
+    definition: "A company that sells electricity to customers in ERCOT's competitive areas, billing an all-in price."
+  - name: Transmission and Distribution Utility
+    aliases: [TDU, TDSP, poles-and-wires company]
+    definition: "A regulated Texas company that owns the wires and charges a delivery fee that retail providers pass through."
+  - name: Texas Provider of Last Resort
+    aliases: [Texas POLR, large service provider, volunteer retail electric provider]
+    definition: "The Texas backstop for customers of a failed provider, priced by rule at a customer charge plus 120% of last month's real-time price."
+  - name: Electricity Facts Label
+    aliases: [EFL]
+    definition: "The standard Texas plan disclosure, which states the average price at exactly 500, 1,000 and 2,000 kWh."
+  - name: Bill Credit Plan
+    aliases: [usage credit plan]
+    definition: "A retail plan that pays a credit inside a usage band, which lowers its advertised price at a disclosure point."
+  - name: Teaser Rate
+    aliases: [introductory rate]
+    definition: "A low initial retail price that rolls to a higher or variable rate after a set term."
+  - name: Supplier Premium
+    aliases: [competitive supply premium, shopping premium]
+    definition: "The amount customers of competitive suppliers pay above what they would have paid on default service."
+  - name: Customer Inertia
+    aliases: [consumer inertia, switching inertia]
+    definition: "The tendency of retail customers to stay with their current plan or incumbent because of search costs and inattention."
+  - name: Municipal Aggregation
+    aliases: [governmental aggregation, opt-out aggregation]
+    definition: "A local government buying supply for its residents on an opt-out basis, usually through a broker."
+  - name: Community Choice Aggregation
+    aliases: [CCA, community choice aggregator]
+    definition: "A program that lets a local government buy power on behalf of its residents."
+  - name: Power Charge Indifference Adjustment
+    aliases: [PCIA]
+    definition: "California's charge on departing load that recovers the above-market cost of utility contracts signed for those customers."
+  - name: Stranded Cost
+    aliases: [stranded cost risk]
+    definition: "The unrecovered cost of assets built for load that did not arrive or that left early."
+  - name: Peak Load Contribution
+    aliases: [PLC, capacity ticket, capacity tag]
+    definition: "An end-use customer's share of its zone's weather-normalized summer peak, which sets its capacity obligation."
+  - name: Load-Serving Entity
+    aliases: [LSE]
+    definition: "A utility or retail supplier that buys wholesale power to serve end-use customers."
+  # Distributed generation
+  - name: Net Energy Metering
+    aliases: [NEM, net metering]
+    definition: "A billing rule that credits a customer's exported generation at or near the full retail rate."
+  - name: Net Billing
+    aliases: [Net Billing Tariff, NEM 3.0, net energy billing]
+    definition: "A billing rule that pays exports at an avoided-cost value instead of the retail rate."
+  - name: Avoided Cost Calculator
+    aliases: [California Avoided Cost Calculator]
+    definition: "The California model that sets hourly values for exported electricity under the Net Billing Tariff."
+  - name: Export Compensation Rate
+    aliases: [export credit, export rate]
+    definition: "The price paid for each kilowatt-hour a customer sends to the grid."
+  - name: Plug-In Solar
+    aliases: [balcony solar, plug-and-play solar]
+    definition: "Small solar panels that connect through a household outlet, legalized by a growing number of states since 2025."
+  - name: Third-Party-Owned Solar
+    aliases: [TPO solar, residential solar lease]
+    definition: "Rooftop solar owned by a company that sells the output or leases the system to the household."
+  - name: Virtual Power Plant
+    aliases: [VPP]
+    definition: "An aggregation of distributed resources dispatched together as a single resource."
+  # Hardship and assistance
+  - name: Energy Affordability
+    aliases: [utility affordability]
+    definition: "Whether households can pay for the energy they need without giving up other necessities."
+  - name: Energy Burden
+    aliases: [home energy burden]
+    definition: "The share of household income spent on home energy."
+  - name: Electricity Burden
+    aliases: [electric burden]
+    definition: "The share of household income or spending that goes to electricity alone, which LBNL put at 1.8% of pre-tax income in 2025."
+  - name: Energy Insecurity
+    aliases: [energy poverty]
+    definition: "Being unable to meet home energy needs, shown by cutting other spending, keeping unsafe temperatures or missing bills."
+  - name: Utility Arrearage
+    aliases: [arrears, utility debt, arrearage]
+    definition: "Unpaid utility balances past their due date."
+  - name: Final Notice
+    aliases: [disconnection notice, final disconnection notice]
+    definition: "A utility's last warning before it disconnects service for nonpayment."
+  - name: Utility Disconnection
+    aliases: [utility shutoff, disconnection for nonpayment, shutoff]
+    definition: "Ending a customer's service for nonpayment, counted by EIA as events rather than households."
+  - name: Service Reconnection
+    aliases: [reconnection]
+    definition: "Restoring service after a disconnection, which followed about 85% of US electric shutoffs in 2024."
+  - name: Seasonal Shutoff Protection
+    aliases: [disconnection moratorium, shutoff moratorium, winter moratorium]
+    definition: "A rule barring disconnection during set dates or extreme weather, which 31 states lack for summer."
+  - name: Arrearage Management Program
+    aliases: [arrearage forgiveness, debt forgiveness program]
+    definition: "A program that forgives part of a customer's overdue balance in exchange for on-time payments."
+  - name: Percentage of Income Payment Plan
+    aliases: [PIPP, percentage-of-income plan]
+    definition: "A plan that caps a low-income customer's bill at a fixed share of household income."
+  - name: Low-Income Discount Rate
+    aliases: [low-income rate, discounted utility rate]
+    definition: "A reduced tariff for customers below an income limit, funded by other ratepayers."
+  - name: California Alternate Rates for Energy
+    aliases: [CARE]
+    definition: "California's income-qualified discount program for electric and gas customers."
+  - name: Deferred Payment Plan
+    aliases: [payment plan, payment arrangement]
+    definition: "An agreement to pay a past-due balance in installments to avoid disconnection."
+  - name: Prepaid Electricity Service
+    aliases: [prepaid electricity, prepay plan]
+    definition: "Service paid for in advance, where the balance running out can trigger a remote disconnection."
+  # Large loads and special costs
+  - name: Large Load Tariff
+    aliases: [LLT, large-load tariff, data center tariff]
+    definition: "A retail rate schedule with special terms for large customers, such as minimum contract terms, minimum bills and collateral."
+  - name: Minimum Billing Demand
+    aliases: [minimum take, minimum demand charge]
+    definition: "The share of contracted demand a large customer must pay for whether or not it uses it."
+  - name: Large Load Rate Impact
+    aliases: [data center bill impact]
+    definition: "The effect of new large loads on other customers' rates, which depends on spare capacity and tariff terms."
+  - name: Data Center Consumption Fee
+    aliases: [Pennsylvania data center fee, energy consumption fee]
+    definition: "A per-kWh fee on large data centers with revenue rebated to households, proposed at 2 cents in Pennsylvania's H.B. 1667."
+  - name: Inverse Condemnation
+    aliases: [inverse condemnation liability]
+    definition: "A California doctrine holding utilities strictly liable for property damage their equipment causes, regardless of negligence."
+  - name: Renewable Portfolio Standard
+    aliases: [RPS]
+    definition: "A state mandate that retail suppliers source a set share of electricity from eligible renewable resources."
+  - name: Alternative Compliance Payment
+    aliases: [alternative compliance payments, solar ACP, RPS ACP]
+    definition: "A per-MWh payment that an RPS supplier may make instead of retiring a REC, a pool New Jersey and Massachusetts have tapped for bill relief."
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The center of the current bill shock, with capacity prices at the cap and retail increases concentrated in its states."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Home of the Retail Electric Provider model, with no default utility supply in its competitive areas."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "Had the largest real transmission cost increase over 2019-2025, at 0.8 cents per kWh."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "Wholesale prices rose 2.7 cents per kWh in 2025 on gas, feeding retail prices."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Its capacity auction cleared at $6.5/kW-month for 2025-26, against $0.1 for 2019-20."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "Region with the highest distribution-related prices, driven by wildfire costs."
+  # Federal agencies
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Publishes the price, bill, shopping and disconnection data this pillar runs on."
+  - name: Bureau of Labor Statistics
+    kind: agency
+    aliases: [BLS]
+    note: "Publishes the electricity CPI, up 4.4% on the year in September 2026."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE]
+    note: "Urged PJM on Oct. 7, 2026 to prevent large-load cost shifts."
+  - name: US Department of Health and Human Services
+    kind: agency
+    aliases: [HHS]
+    note: "Administers LIHEAP."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Sets the wholesale and transmission rates that flow into retail bills."
+  # State regulators and advocates
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Sets the Net Billing Tariff, the income-graduated fixed charge and the PCIA."
+  - name: New Jersey Board of Public Utilities
+    kind: agency
+    aliases: [NJBPU, BPU]
+    note: "Certifies BGS auction results and ordered the $25 bill credit in August 2026."
+  - name: Massachusetts Department of Public Utilities
+    kind: agency
+    aliases: [Massachusetts DPU]
+    note: "Approved National Grid's and Unitil's lower heat pump rates from Nov. 1, 2026."
+  - name: Massachusetts Attorney General's Office
+    kind: agency
+    aliases: [Massachusetts AG]
+    note: "Publishes the long-running supplier premium series, $87.4 million net in the year to June 2025."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT]
+    note: "Writes the Electricity Facts Label, Provider of Last Resort and disconnection rules."
+  - name: Pennsylvania Public Utility Commission
+    kind: agency
+    aliases: [PA PUC]
+    note: "Would administer the ROE default in H.B. 2224 and the rebates in H.B. 1667."
+  - name: Public Utilities Commission of Ohio
+    kind: agency
+    aliases: [PUCO]
+    note: "Oversees FirstEnergy's rate case and large-load tariffs that require competitive supply."
+  - name: Michigan Public Service Commission
+    kind: agency
+    aliases: [MPSC]
+    note: "Proposed multi-year rate plans with performance-based ratemaking in July 2026."
+  - name: Indiana Utility Regulatory Commission
+    kind: agency
+    aliases: [IURC]
+    note: "Set 16 action items in 2026, including ROE and tracker investigations."
+  - name: Illinois Commerce Commission
+    kind: agency
+    aliases: [ICC]
+    note: "Oversees Illinois retail suppliers and low-income discount filings."
+  - name: New York State Public Service Commission
+    kind: agency
+    aliases: [NYPSC]
+    note: "Regulates utilities in a state with 12.1% year-to-date residential price growth."
+  - name: Georgia Public Service Commission
+    kind: agency
+    aliases: [Georgia PSC]
+    note: "Approved about 10 GW of gas and batteries in December 2025 and could flip on Nov. 3, 2026."
+  - name: Virginia State Corporation Commission
+    kind: agency
+    aliases: [SCC]
+    note: "Approved Dominion's $922 million fuel securitization and is reviewing the NextEra merger."
+  - name: Maine Public Utilities Commission
+    kind: agency
+    aliases: [Maine PUC]
+    note: "Opened an inquiry on municipal CCA on July 30, 2026."
+  - name: Connecticut Public Utilities Regulatory Authority
+    kind: agency
+    aliases: [PURA]
+    note: "Oversees the state with the largest year-to-date residential price fall, 9.1%, which remains unexplained."
+  - name: New Jersey Division of Rate Counsel
+    kind: agency
+    aliases: [NJ Rate Counsel]
+    note: "Consumer advocate whose BGS comments document the Capacity Proxy Price and a decade of auction prices."
+  - name: Pennsylvania Office of Consumer Advocate
+    kind: agency
+    aliases: [Pennsylvania OCA]
+    note: "Could petition for a competitive equity auction under H.B. 2224."
+  # Organizations
+  - name: National Energy Assistance Directors Association
+    kind: organization
+    aliases: [NEADA]
+    note: "State LIHEAP directors' group, the main source for seasonal bill and arrears estimates."
+  - name: PowerLines
+    kind: organization
+    aliases: []
+    note: "Consumer group whose quarterly tracker counted $23.1 billion of rate requests through Q3 2026."
+  - name: North Carolina Clean Energy Technology Center
+    kind: organization
+    aliases: [NCCETC]
+    note: "Tracks state affordability actions, 269 rows in its September 2026 dataset."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Co-author with Brattle of the standard retail price driver analysis."
+  - name: Energy Institute at Haas
+    kind: organization
+    aliases: [Energy at Haas, Haas Energy Institute]
+    note: "UC Berkeley center publishing on fixed costs, wires pricing and wildfire liability."
+  - name: California Community Choice Association
+    kind: organization
+    aliases: [CalCCA]
+    note: "CCA trade group challenging the PCIA methodology change."
+  - name: LEAN Energy US
+    kind: organization
+    aliases: [Community Choice Energy Alliance]
+    note: "Tracks CCA programs across 11 enabling states."
+  - name: Regulatory Assistance Project
+    kind: organization
+    aliases: [RAP]
+    note: "Author of the standard guide to US rate regulation."
+  - name: National Association of Regulatory Utility Commissioners
+    kind: organization
+    aliases: [NARUC]
+    note: "Association of the state commissions that set retail rates."
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "Investor-owned utility trade group, source of the replacement share of grid spending."
+  - name: Solar Energy Industries Association
+    kind: organization
+    aliases: [SEIA]
+    note: "A linked super PAC is spending $250,000 on Georgia PSC races."
+  - name: RMI
+    kind: organization
+    aliases: []
+    note: "Its Joe Daniel argues middle-income families now feel the price rise."
+  - name: American Economic Liberties Project
+    kind: organization
+    aliases: [Economic Liberties]
+    note: "Published Gov. Shapiro's utility profit letter and backs ROE limits."
+  - name: Third Way
+    kind: organization
+    aliases: []
+    note: "Polled 1,000 voters in March 2026 on data centers and bills."
+  - name: Heatmap
+    kind: organization
+    aliases: [Heatmap News, Heatmap Pro]
+    note: "Polled 4,118 voters in May 2026 on who is to blame for electricity prices."
+  - name: Energy Innovation
+    kind: organization
+    aliases: []
+    note: "Estimated $170 a year more per household by 2035 from federal policy."
+  - name: GridLab
+    kind: organization
+    aliases: []
+    note: "Co-author of an op-ed arguing that freezes will not fix California's costs."
+  - name: Energy Systems Integration Group
+    kind: organization
+    aliases: [ESIG]
+    note: "Commissioned Brattle's modeling of large loads and rates."
+  - name: Halcyon
+    kind: organization
+    aliases: []
+    note: "Tracker that logged 264 large-load tariff filings by Aug. 17, 2026."
+  - name: Mass Save
+    kind: organization
+    aliases: []
+    note: "Massachusetts' ratepayer-funded efficiency program, which the House bill cuts by $1 billion."
+  - name: Redwood Coast Energy Authority
+    kind: organization
+    aliases: [RCEA]
+    note: "California CCA whose PCIA rose over 200% in a year and which now budgets above PG&E's generation rate."
+  - name: Orange County Power Authority
+    kind: organization
+    aliases: [OCPA]
+    note: "California CCA that held 2026 rates and blamed the PCIA method change."
+  # Companies
+  - name: The Brattle Group
+    kind: company
+    aliases: [Brattle]
+    note: "Co-author of the price driver work and the study showing large loads can cut or raise rates."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's market monitor, which attributes $29.4 billion of four auctions to data centers."
+  - name: S&P Regulatory Research Associates
+    kind: company
+    aliases: [RRA, Regulatory Research Associates]
+    note: "Tabulates rate cases and authorized ROEs, with a 9.75% general-case median in H1 2026."
+  - name: Wood Mackenzie
+    kind: company
+    aliases: [WoodMac]
+    note: "Forecasts a 23% fall in residential solar installs for 2026."
+  - name: NERA Economic Consulting
+    kind: company
+    aliases: [NERA]
+    note: "Runs New Jersey's BGS descending clock auctions."
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    note: "Generator and retailer whose brands lead the Texas residential market."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "Generator and retailer with about 5 million customers and $841 million of H1 2026 Retail Adjusted EBITDA."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Among the winning bidders in New Jersey's 2026 BGS auctions."
+  - name: NextEra Energy
+    kind: company
+    aliases: [NextEra]
+    note: "Seeks to buy Dominion, and its marketing arm won BGS tranches in 2026."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion, Dominion Energy Virginia]
+    note: "Securitized about $922 million of fuel costs and plans $54.8 billion of capex through 2030."
+  - name: Reliant Energy
+    kind: company
+    aliases: [Reliant]
+    note: "Largest Texas REP, with 1.55 million residential customers in 2025."
+  - name: TXU Energy
+    kind: company
+    aliases: [TXU]
+    note: "Second-largest Texas REP, with 1.44 million residential customers in 2025."
+  - name: Just Energy
+    kind: company
+    aliases: []
+    note: "Third-largest Texas REP by residential customers in 2025, at 0.44 million."
+  - name: Ambit Energy
+    kind: company
+    aliases: [Ambit]
+    note: "Texas REP with 0.36 million residential customers in 2025."
+  - name: Gexa Energy
+    kind: company
+    aliases: [Gexa]
+    note: "Texas REP with 0.31 million residential customers in 2025."
+  - name: Green Mountain Energy
+    kind: company
+    aliases: [Green Mountain]
+    note: "Texas REP with 0.27 million residential customers in 2025."
+  - name: Direct Energy
+    kind: company
+    aliases: []
+    note: "Texas REP with 0.26 million residential customers in 2025."
+  - name: Pacific Gas and Electric
+    kind: company
+    aliases: [PG&E]
+    note: "Began its $24.15 Base Services Charge on Mar. 1, 2026, and its bundled average was 39.25 cents."
+  - name: Southern California Edison
+    kind: company
+    aliases: [SCE]
+    note: "Recorded $1.8 billion of Eaton Fire losses by Sept. 30, 2026."
+  - name: Edison International
+    kind: company
+    aliases: [EIX]
+    note: "SCE's parent, whose stock fell 23% when California's wildfire liability bill failed."
+  - name: San Diego Gas & Electric
+    kind: company
+    aliases: [SDG&E]
+    note: "Pays about 3.7 cents on average for exports under net billing."
+  - name: Jersey Central Power & Light
+    kind: company
+    aliases: [JCP&L]
+    note: "Filed the largest Q3 2026 request at $700 million, about $170 a year per customer."
+  - name: Public Service Electric and Gas
+    kind: company
+    aliases: [PSE&G]
+    note: "New Jersey's largest electric utility, with a 2026 BGS closing price of 10.938 cents."
+  - name: Atlantic City Electric
+    kind: company
+    aliases: [Atlantic City Electric Company]
+    note: "Petitioned on July 24, 2026 to own up to 500 MW of batteries in New Jersey."
+  - name: Rockland Electric
+    kind: company
+    aliases: [RECO]
+    note: "Smallest New Jersey utility in the BGS auction, with a 12.057 cent closing price in 2026."
+  - name: Oncor Electric Delivery
+    kind: company
+    aliases: [Oncor]
+    note: "Largest Texas TDU, with a $1.2 billion request in April 2026 and 35.7 shutoffs per 100 customers in 2024."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "Texas TDU charging $4.90 a month plus 6.5333 cents per kWh as of September 2026."
+  - name: AEP Texas
+    kind: company
+    aliases: []
+    note: "Texas TDU with Central and North rate zones."
+  - name: Texas-New Mexico Power
+    kind: company
+    aliases: [TNMP]
+    note: "Highest-cost Texas TDU at $7.56 a month plus 7.7710 cents per kWh."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Claims up to $21 billion of fixed-cost offsets from large loads."
+  - name: FirstEnergy
+    kind: company
+    aliases: []
+    note: "Its Ohio rate case seeks about $5 a month for each of three years from July 2027."
+  - name: Duke Energy
+    kind: company
+    aliases: [Duke]
+    note: "Filed over $0.8 billion for fuel in the Carolinas on top of a $1.7 billion base case."
+  - name: DTE Energy
+    kind: company
+    aliases: [DTE]
+    note: "Estimates data center contracts will lower residential costs by 8%."
+  - name: Consumers Energy
+    kind: company
+    aliases: []
+    note: "Michigan utility with a request of about $0.5 billion in 2026."
+  - name: Southern Company
+    kind: company
+    aliases: [Southern Co, Georgia Power]
+    note: "Parent of Georgia Power, which raised its 2029-2031 residential savings commitment from $8.50 to at least $15 a month."
+  - name: Northern Indiana Public Service Company
+    kind: company
+    aliases: [NIPSCO]
+    note: "Estimates data center bill credits of $7 to $9 a month from 2032."
+  - name: Eversource Energy
+    kind: company
+    aliases: [Eversource]
+    note: "Proposed a performance-based multi-year rate plan in Connecticut in July 2026."
+  - name: National Grid
+    kind: company
+    aliases: []
+    note: "Cut its Massachusetts heat pump rate again from Nov. 1, 2026."
+  - name: Unitil
+    kind: company
+    aliases: []
+    note: "Cut its Massachusetts heat pump rate again from Nov. 1, 2026."
+  - name: Central Maine Power
+    kind: company
+    aliases: [CMP]
+    note: "Its storm cost surcharge reached 2.5 cents per kWh in 2025."
+  - name: New York State Electric & Gas
+    kind: company
+    aliases: [NYSEG]
+    note: "Carries a 0.9 cent securitized storm surcharge that can last up to 12 years."
+  - name: Consolidated Edison
+    kind: company
+    aliases: [Con Edison]
+    note: "Among the lowest shutoff rates in EIA-112, at 0.41 per 100 customers."
+  - name: Florida Power & Light
+    kind: company
+    aliases: [FPL]
+    note: "1,229,818 residential disconnections in 2024, or 23.2 per 100 customers."
+  - name: Public Service Company of Oklahoma
+    kind: company
+    aliases: [PSO]
+    note: "Highest large-utility shutoff rate in EIA-112, at 58.3 per 100 customers."
+  - name: Memphis Light, Gas and Water
+    kind: company
+    aliases: [MLGW]
+    note: "47.9 disconnections per 100 customers in 2024."
+  - name: Delmarva Power
+    kind: company
+    aliases: []
+    note: "Delaware's governor called for a reset of its profit model on June 16, 2026."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Filed changes to its Colorado percentage-of-income payment plan in 2025."
+  - name: Sunrun
+    kind: company
+    aliases: []
+    note: "Largest third-party solar owner, reporting declining additions in Q2 2026."
+  # People
+  - name: Mikie Sherrill
+    kind: person
+    aliases: [Gov. Sherrill]
+    note: "New Jersey governor who declared a state of emergency on utility costs on Jan. 20, 2026."
+  - name: Abigail Spanberger
+    kind: person
+    aliases: [Gov. Spanberger]
+    note: "Virginia governor seeking a six-year base-rate freeze as a merger condition."
+  - name: Josh Shapiro
+    kind: person
+    aliases: [Gov. Shapiro, Governor Shapiro]
+    note: "Pennsylvania governor who told utilities in April 2026 to justify ROE competitively or accept a formula."
+  - name: Maura Healey
+    kind: person
+    aliases: [Gov. Healey]
+    note: "Massachusetts governor who declared an energy emergency over oil prices in October 2026."
+  - name: Gavin Newsom
+    kind: person
+    aliases: [Gov. Newsom]
+    note: "California governor whose wildfire liability proposal failed in September 2026."
+  - name: Matt Meyer
+    kind: person
+    aliases: [Gov. Meyer]
+    note: "Delaware governor who called for a reset of Delmarva's profit model."
+  - name: Gretchen Whitmer
+    kind: person
+    aliases: [Gov. Whitmer]
+    note: "Michigan governor who requested the MPSC's multi-year rate plan proposal."
+  - name: Greg Abbott
+    kind: person
+    aliases: [Gov. Abbott]
+    note: "Texas governor whose June 2026 directive said interconnections must reduce residential bills."
+  - name: Xavier Becerra
+    kind: person
+    aliases: []
+    note: "California gubernatorial candidate proposing a rate freeze and two free midday hours."
+  - name: Severin Borenstein
+    kind: person
+    aliases: []
+    note: "Haas economist who argues fixed costs should come off the per-kWh price."
+  - name: Charles Hua
+    kind: person
+    aliases: []
+    note: "Executive director of PowerLines."
+  - name: Mark Wolfe
+    kind: person
+    aliases: []
+    note: "Executive director of NEADA."
+  - name: Andrea Campbell
+    kind: person
+    aliases: []
+    note: "Massachusetts Attorney General whose office publishes the supplier premium reports."
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Joe Bowring]
+    note: "PJM's market monitor, who says the data center pledge cannot be met under current rules."
+  - name: Ali Hortaçsu
+    kind: person
+    aliases: [Ali Hortacsu]
+    note: "Lead author of the study showing inertia in Texas retail choice."
+  - name: Meredith Fowlie
+    kind: person
+    aliases: []
+    note: "Lead author of the trial showing default enrollment drives time-varying pricing."
+  - name: Guy Caruso
+    kind: person
+    aliases: []
+    note: "Argues deregulated regions have a worse affordability record."
+  - name: Jigar Shah
+    kind: person
+    aliases: []
+    note: "Argues the planning model rewards building for a handful of congested hours."
+  - name: Ray Gifford
+    kind: person
+    aliases: []
+    note: "Former Colorado chair who sees no hidden costs to squeeze out of the system."
+  - name: Peter Hubbard
+    kind: person
+    aliases: []
+    note: "Georgia PSC Democrat who must run again on Nov. 3, 2026."
+  - name: Shelia Edwards
+    kind: person
+    aliases: []
+    note: "Democrat running for an open Georgia PSC seat on Nov. 3, 2026."
+  - name: Tricia Pridemore
+    kind: person
+    aliases: []
+    note: "Georgia commissioner who resigned on Sept. 4, 2026 and began lobbying for DC Blox."
+  - name: Michael Barrett
+    kind: person
+    aliases: [Mike Barrett]
+    note: "Massachusetts state senator leading the Senate side of the energy conference committee."
+  - name: Josh Becker
+    kind: person
+    aliases: []
+    note: "California state senator behind SB 905 and SB 913."
+  # Laws and programs
+  - name: Low Income Home Energy Assistance Program
+    kind: law
+    aliases: [LIHEAP]
+    note: "Federal bill aid of about $4.1 billion, proposed for elimination in the FY2027 budget."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, P.L. 119-21]
+    note: "2025 law that ended residential and other clean energy tax credits."
+  - name: Internal Revenue Code Section 25D
+    kind: law
+    aliases: [Section 25D, 25D]
+    note: "The homeowner solar credit, ended for spending after Dec. 31, 2025."
+  - name: Ratepayer Protection Pledge
+    kind: law
+    aliases: [build bring or buy pledge]
+    note: "Voluntary March 2026 White House pledge that large loads build, bring or buy generation."
+  - name: Pennsylvania House Bill 1667
+    kind: law
+    aliases: [H.B. 1667, HB 1667]
+    note: "Tax code bill whose Oct. 19, 2026 print (PN 4052) struck the July ROE article and instead sets a 2 cent per kWh fee on data centers of 25 MW or more, rebated to households. Not law."
+  - name: Pennsylvania House Bill 2224
+    kind: law
+    aliases: [H.B. 2224, HB 2224]
+    note: "Treasury-plus-2% ROE default with an equity auction, passed the House 202-0 and sits in a Senate committee."
+  - name: Massachusetts House Bill 5175
+    kind: law
+    aliases: [H. 5175]
+    note: "House energy affordability bill, passed 128-27 on Feb. 26, 2026, now in conference."
+  - name: Massachusetts Senate Bill 3166
+    kind: law
+    aliases: [S. 3166]
+    note: "Senate energy affordability bill, passed July 1, 2026, now in conference."
+  - name: Maine Legislative Document 2112
+    kind: law
+    aliases: [L.D. 2112, LD 2112]
+    note: "2026 law that lets Maine municipalities form community choice aggregations."
+  - name: New Hampshire Senate Bill 538
+    kind: law
+    aliases: [S.B. 538]
+    note: "July 2026 law setting long-term net metering eligibility for some customers."
+  - name: California Senate Bill 905
+    kind: law
+    aliases: [SB 905]
+    note: "2026 law curbing utility profit on some risk-reduction spending and adding grid utilization reporting."
+  - name: California Senate Bill 913
+    kind: law
+    aliases: [SB 913]
+    note: "2026 law barring duplicate compensation when net metering customers join wholesale aggregations."
+  - name: California Assembly Bill 1761
+    kind: law
+    aliases: [AB 1761]
+    note: "Bill to make the PCIA calculation public."
+  - name: CPUC Decision 22-12-056
+    kind: law
+    aliases: [D.22-12-056]
+    note: "The decision adopting California's Net Billing Tariff."
+  - name: New Jersey Executive Order 1
+    kind: law
+    aliases: [Executive Order No. 1]
+    note: "Jan. 20, 2026 order declaring a utility-cost emergency and mandating bill credits."
+  - name: Texas Substantive Rule 25.43
+    kind: law
+    aliases: [16 TAC 25.43]
+    note: "Sets the Texas Provider of Last Resort rate formula."
+  - name: Texas Substantive Rule 25.475
+    kind: law
+    aliases: [16 TAC 25.475]
+    note: "Requires Electricity Facts Labels with prices at 500, 1,000 and 2,000 kWh."
+  - name: Texas Substantive Rule 25.483
+    kind: law
+    aliases: [16 TAC 25.483]
+    note: "Bars Texas disconnections on extreme weather emergency days."
+  - name: Turkish Electricity Market Law 6446
+    kind: law
+    aliases: [Law 6446]
+    note: "Defines Turkish retail tariffs, eligible consumers and last-resort supply, for comparison with the US."
+  # Events
+  - name: Eaton Fire
+    kind: event
+    aliases: []
+    note: "January 2025 fire, with 19 dead, that left SCE with $1.8 billion of recorded losses by Sept. 30, 2026."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 storm whose fuel costs reached bills through later filings in Virginia and North Carolina."
+  - name: 2026 Iran War
+    kind: event
+    aliases: [Iran war]
+    note: "Began Feb. 28, 2026, and lifted heating oil costs and Hawaii's electricity prices."
+  - name: 2026 Midterm Elections
+    kind: event
+    aliases: [2026 midterms]
+    note: "Nov. 3, 2026 vote in which nine states pick utility regulators."
+  - name: 2026 Georgia Public Service Commission Election
+    kind: event
+    aliases: []
+    note: "Nov. 3, 2026 contest that could flip control of the commission."
+  - name: NextEra-Dominion Merger
+    kind: event
+    aliases: []
+    note: "$67 billion deal on which Virginia's governor seeks a six-year base-rate freeze."
+  - name: 2025-2026 Base Residual Auction
+    kind: event
+    aliases: [2025/26 BRA]
+    note: "July 2024 PJM auction that cleared at $269.92, up from $28.92, and set off the retail bill shock."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA]
+    note: "PJM auction that cleared at the $325 cap, with $16.4 billion of charges."
+  - name: 2029-2030 Base Residual Auction
+    kind: event
+    aliases: [2029/30 BRA]
+    note: "PJM auction with a Dec. 9-15, 2026 window and results on Dec. 22, under a $337.83 cap."
+  - name: 2025 New Jersey Basic Generation Service Auction
+    kind: event
+    aliases: [2025 BGS auction]
+    note: "February 2025 auction after which New Jersey bills were set to rise 17% to 20% from June 1."
+  - name: Massachusetts Energy Bill Conference Committee
+    kind: event
+    aliases: []
+    note: "Conference that first met July 29, 2026 to reconcile H. 5175 and S. 3166."

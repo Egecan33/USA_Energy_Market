@@ -1,0 +1,440 @@
+{
+  "episode_id": "interchange-recharged-2026-10-20-re-release-fuel-cells-are-powering",
+  "one_liner": "Bloom Energy argues that time to power, not fuel cost, has turned solid oxide fuel cells into a primary on-site power option for data centers, with supercapacitors covering millisecond AI load swings.",
+  "summary": "Host Bridget van Dorsten frames the problem: about 175 GW of committed or under-construction large load, gas turbine lead times of five to six years, and interconnection queues longer still. Akhil Batheja, Bloom Energy's director of technology strategy, explains that a fuel cell converts fuel to electricity continuously and without combustion, which makes it primary power rather than storage or backup. He cites a lifetime average efficiency in the mid-50s, against high-30s to low-40s for simple-cycle turbines, and says heat reuse can approach 90 percent. Data center buyers rank time to power first, then reliability, lifetime cost, sustainability and site factors, and the host says Wood Mackenzie research finds the same order. Bloom's survey shows willingness to run a site entirely on on-site power rising from 1 percent in April 2024 to 33 percent, although the host notes that hyperscalers still prefer the grid. Against turbines, Batheja claims delivery in months, easier air permitting, and less overbuild because small reliable blocks need fewer spares than 50 MW units. Pressed for the catch, he concedes lower power density in flat layouts and a shorter operating record. Stacks degrade, but 65 kW modules are swapped while the site runs and returned to Delaware for recycling. Bloom says it is doubling factory capacity from 1 GW to 2 GW a year. AI loads swing within seconds and faster, so fuel cells cover seconds and supercapacitors cover milliseconds, with sizing dependent on each load profile. Fuel cells also make DC natively, which fits a future high-voltage DC data center, although that is likely to arrive first with new chips rather than as a retrofit. Finally, Batheja says a higher CO2 concentration in the exhaust makes capture cheaper. Almost every performance figure comes from the vendor and is not independently tested on air.",
+  "why_it_matters": "The episode is a clear statement of the vendor case for on-site non-combustion power at large loads. It shows why speed can outweigh energy cost for AI sites, and it gives a checkable manufacturing target of 2 GW a year. It also explains how block size drives overbuild and why fast AI load swings change what on-site generation must do, which matters for anyone modelling off-grid campuses, gas demand and the load a utility may never serve.",
+  "signal": 3,
+  "pillars": ["demand-load-growth", "generation", "reliability-resilience", "storage-flexibility"],
+  "guests": [
+    { "name": "Akhil Batheja", "role": "Director of Technology Strategy", "org": "Bloom Energy" }
+  ],
+  "sections": [
+    { "at": "00:01:03", "title": "The scale of AI power demand", "summary": "Host sets out 435 MW a month of announcements, 175 GW of committed large load, long turbine lead times and interconnection queues, and the risk of gas-price pressure from on-site gas." },
+    { "at": "00:03:17", "title": "What Bloom does and why fuel cells took off", "summary": "Batheja introduces Bloom and its non-combustion pitch. The host cites the 2025 stock rise and the Brookfield, Oracle and AEP deals, and he attributes the change to the AI race meeting a strained grid." },
+    { "at": "00:06:27", "title": "Fuel cell basics: primary power, fuels and efficiency", "summary": "Fuel cells versus batteries, primary power versus baseload and backup, fuel blending, and efficiency against simple-cycle turbines, engines and combined cycle." },
+    { "at": "00:10:40", "title": "What data center buyers want", "summary": "Buyers rank time to power, reliability, lifetime economics, sustainability, then density, noise and water. Bloom's role ranges from part of a mix to fully islanded sites, and willingness to go fully on-site is rising." },
+    { "at": "00:17:05", "title": "Fuel cells against gas turbines", "summary": "The case on delivery time, permitting, unit reliability and block-size overbuild, followed by the concessions on power density and perceived technology risk." },
+    { "at": "00:20:28", "title": "Degradation, modular replacement and scale", "summary": "Stacks degrade and are replaced module by module, then recycled in Delaware. Modular growth tracks phased data center build-out, and factory capacity is doubling to 2 GW a year." },
+    { "at": "00:25:40", "title": "AI load following and supercapacitors", "summary": "AI loads swing quickly, fuel cells respond in seconds, and supercapacitors take the millisecond swings. Bloom gives no sizing rule because needs depend on the load profile." },
+    { "at": "00:32:18", "title": "DC power and high-voltage DC data centers", "summary": "Why rising chip power pushes voltage up, why the AC to DC conversion chain may be dropped, and why fuel cells only need the inverter removed. The host doubts retrofits, and Batheja expects the first use where new chips are deployed." },
+    { "at": "00:36:26", "title": "Pathways to cleaner fuels and carbon capture", "summary": "Hydrogen, biogas and renewable natural gas are used where available and economic. Concentrated CO2 in the exhaust reduces capture equipment and energy, and momentum on capture is described as slow." }
+  ],
+  "claims": [
+    {
+      "text": "US committed and under-construction large-load capacity is about 175 GW, equal to 24% of 2024 US peak load, and most of it is new data center demand from the past couple of years.",
+      "kind": "number",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:01:03",
+      "quote": "we've got about 175 gigawatts, which is 24% of 2024 US peak load",
+      "concepts": ["Large Load", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of January 2026, natural gas turbines carried a five to six year lead time and US grid interconnection queues were said to be longer, which pushes data center developers toward faster alternatives.",
+      "kind": "fact",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:01:03",
+      "quote": "Natural gas turbines have a five to six year lead time. Grid interconnection queues are backed up for even longer than that.",
+      "concepts": ["Interconnection Queue", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most data centers planning on-site power intend to use natural gas, which the host expects to raise gas prices and strain permitting and construction timelines.",
+      "kind": "opinion",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:01:03",
+      "quote": "a majority of them are planning on using natural gas as their feedstock, which is going to drive up gas prices",
+      "concepts": ["Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A fuel cell differs from a battery because it continuously converts incoming fuel into power rather than releasing stored energy, so Bloom configures its units as primary power that is always on and ramps to the load.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:06:27",
+      "quote": "A fuel cell, conversely, is continuously converting the chemical energy that comes in in the form of a fuel into power.",
+      "concepts": ["Behind-the-Meter Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Primary power differs from baseload: baseload holds a constant output, while a primary source is always available and is the first supply used, in contrast to a backup asset bought in the hope of never using it.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:07:29",
+      "quote": "A backup device is, you know, a capital investment you make and hope to never use.",
+      "concepts": ["Behind-the-Meter Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Bloom says its solid oxide fuel cells run in the field on hydrogen, natural gas, biogas and blends of these, so a site could add hydrogen gradually as its economics improve. This is a vendor claim about future-proofing.",
+      "kind": "fact",
+      "speaker": "Akhil Batheja",
+      "at": "00:07:29",
+      "quote": "in the field we're running on hydrogen, on natural gas, on biogas",
+      "concepts": ["Behind-the-Meter Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electrical efficiency is chemical energy in versus electrical energy out. Bloom claims a lifetime average in the mid-50s percent, against high-30s to low-40s for simple-cycle turbines, slightly lower for gas engines, and the high 50s to 60 percent for combined cycle.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:09:39",
+      "quote": "a single cycle gas turbine is in the high 30s, low 40s, and a gas engine is just slightly below that",
+      "concepts": ["Combustion Turbine", "Reciprocating Internal Combustion Engine", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because solid oxide cells run very hot, most lost energy leaves as heat, and Bloom claims that reusing it can lift overall efficiency to close to 90 percent or beyond. That figure counts useful heat, so it is not comparable with electrical efficiency.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:09:39",
+      "quote": "you can boost the overall efficiency to close to 90% and beyond",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center buyers rank time to power first by a long way, followed by reliability, lifetime cost and sustainability, with density, noise and water as site-specific factors. The guest says this and the host reports the same order from Wood Mackenzie research.",
+      "kind": "opinion",
+      "speaker": "Akhil Batheja",
+      "at": "00:11:42",
+      "quote": "the most important one by a long shot is that time to power",
+      "concepts": ["Speed to Power", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Wood Mackenzie research finds big tech hyperscalers prefer grid power as the simplest and most reliable source, while larger, less developed projects are the ones more interested in going off grid.",
+      "kind": "fact",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:13:54",
+      "quote": "these big tech hyperscalers prefer grid power as the simplest and the most reliable source",
+      "concepts": ["Hyperscale Data Center", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bloom's own Power Report survey found 1% of data center developers in April 2024 would consider a 100% on-site powered data center, rising to 33% in the January 2026 edition. The source is a vendor survey with an interest in the result.",
+      "kind": "number",
+      "speaker": "Akhil Batheja",
+      "at": "00:16:05",
+      "quote": "that number's already up to 33%",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batheja argues that political pressure over rising rates and community pushback are adding to grid shortfalls in pushing developers to bring their own on-site power, and that fully islanded design is harder but has no showstopper.",
+      "kind": "opinion",
+      "speaker": "Akhil Batheja",
+      "at": "00:16:05",
+      "quote": "there's this big trend towards it being your own power",
+      "concepts": ["Off-Grid Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Host says gas turbine prices have nearly tripled, or risen about 250%, over the past two to three years since the market was declared dead in 2021, with a wait of about six years.",
+      "kind": "number",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:17:05",
+      "quote": "prices have nearly uh tripled or increased by 250%",
+      "concepts": ["Combustion Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bloom says it delivers power in months rather than years through available factory capacity, an invested supply chain, and faster air permitting, because non-combustion output of NOx, SOx and particulates stays below key thresholds.",
+      "kind": "opinion",
+      "speaker": "Akhil Batheja",
+      "at": "00:18:07",
+      "quote": "We can do it in in in in months, not years.",
+      "concepts": ["Speed to Power"],
+      "confidence": "low"
+    },
+    {
+      "text": "Block size sets overbuild: a 100 MW data center built from 50 MW turbines needs about 50% extra capacity to survive one unit failing, while smaller and more reliable blocks need a smaller percentage, which feeds through to total cost.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:19:09",
+      "quote": "if you need a hundred megawatt data center and you have a 50 megawatt building block you you need like a 50% overbuild",
+      "concepts": ["Combustion Turbine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batheja places gas turbine and engine reliability in the mid to high 90s percent and Bloom's in the multiple nines at unit level. This is a vendor comparison with no test data given, and the terms are not defined.",
+      "kind": "opinion",
+      "speaker": "Akhil Batheja",
+      "at": "00:19:09",
+      "quote": "they're in the the the mid to high 90s",
+      "concepts": ["Combustion Turbine", "Reciprocating Internal Combustion Engine"],
+      "confidence": "low"
+    },
+    {
+      "text": "Fuel cells' admitted weaknesses against turbines and engines are lower power density in a flat layout, which Bloom answers by stacking units, and a perceived risk from about 25 years of history against 150 to 200 years for turbines and engines.",
+      "kind": "fact",
+      "speaker": "Akhil Batheja",
+      "at": "00:19:09",
+      "quote": "the turbines and engines have a little bit of an advantage there",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Bloom fuel cells degrade, but each cabinet-sized module of about 65 kW can be replaced in a couple of hours while the site runs, and stacks return to the Delaware factory, where the guest believes 98% by weight is recycled or reused.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:21:30",
+      "quote": "we can come in and do a replacement on a single 65 kilowatt module while the rest of the site operates",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modular fuel cells let a site add capacity in step with phased demand, for example a couple hundred MW in year one and double that by year three, instead of committing to the whole build at the start.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:23:37",
+      "quote": "we can often build to match their needs",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bloom says it exited 2025 with about 1 GW a year of manufacturing capacity, is doubling that to 2 GW a year in 2026, and that its CEO said this could be doubled again if needed.",
+      "kind": "number",
+      "speaker": "Akhil Batheja",
+      "at": "00:24:39",
+      "quote": "we exited last year with about a gigawatt a year of capacity",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI server power can swing from 15 kW to 30 kW within seconds, which the host says scales to swings from 50 MW to 100 MW at data center level, citing a Bloom white paper.",
+      "kind": "number",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:25:40",
+      "quote": "server power can swing from 15 kilowatts to 30 kilowatts in seconds",
+      "concepts": ["AI Training Workload", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI load swings because GPUs run in parallel and pause together for memory access and checks, causing a large power drop and a quick ramp back, unlike the fairly flat load of traditional data centers.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:26:51",
+      "quote": "that causes like a huge reduction in the power, and then it comes quickly ramping back up",
+      "concepts": ["AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combustion generation passes through chemical to thermal to mechanical to electrical stages, so a load change must cascade back through each one, whereas a fuel cell's single electrochemical step gives tighter feedback and ramps within seconds.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:27:55",
+      "quote": "Because that's an electrochemical reaction happening on the cell is just one step.",
+      "concepts": ["Combustion Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fuel cells respond in seconds, which is too slow for some AI sites, so Bloom specifies supercapacitors for millisecond fluctuations. Supercapacitors store less energy than batteries but respond faster, and they sit on the DC bus or after the inverter.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:27:55",
+      "quote": "they store less energy than batteries, but they're much faster at responding than batteries are",
+      "concepts": ["AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Supercapacitor sizing has no general rule. It depends on the measured load profile, because training share varies and CPUs, cooling and other infrastructure dilute GPU swings at facility level.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:29:01",
+      "quote": "it's only partly the GPUs",
+      "concepts": ["AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising chip power forces higher distribution voltage: rack power is delivered at 48 V today, and at a fixed voltage more power means more current, with losses proportional to current squared, adding heat and copper.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:33:21",
+      "quote": "at the same voltage, you know, your current goes up a lot and your losses are proportional to your current squared",
+      "concepts": ["Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Powering a whole data center on DC would remove repeated AC and DC conversions along with transformers, power conversion equipment, switchgear and copper. Anything that spins makes AC, while fuel cells make DC and need only drop the inverter.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:34:24",
+      "quote": "anything that spins traditionally produces AC power",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-efficiency, non-combustion fuel cell exhaust carries less CO2 at a higher concentration, so bringing it to usable purity takes less equipment and less parasitic energy than for combustion plant. No percentages were given on air.",
+      "kind": "mechanism",
+      "speaker": "Akhil Batheja",
+      "at": "00:37:49",
+      "quote": "even though there's less CO2 it's coming out at a much higher concentration",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "US data center announcements, average", "value": "435", "unit": "MW per month", "as_of": "2026-01", "region": "US", "speaker": "Bridget van Dorsten", "at": "00:01:03" },
+    { "metric": "Committed and under-construction large-load capacity", "value": "175", "unit": "GW", "as_of": "2026-01", "region": "US", "speaker": "Bridget van Dorsten", "at": "00:01:03" },
+    { "metric": "Committed large load as share of 2024 peak load", "value": "24", "unit": "percent", "as_of": "2024", "region": "US", "speaker": "Bridget van Dorsten", "at": "00:01:03" },
+    { "metric": "Natural gas turbine lead time", "value": "5 to 6", "unit": "years", "as_of": "2026-01", "region": "US", "speaker": "Bridget van Dorsten", "at": "00:01:03" },
+    { "metric": "Bloom Energy stock gain", "value": "over 360", "unit": "percent", "as_of": "2025", "region": null, "speaker": "Bridget van Dorsten", "at": "00:04:19" },
+    { "metric": "Bloom Energy deal with Brookfield", "value": "5", "unit": "billion (currency not stated)", "as_of": "2025", "region": null, "speaker": "Bridget van Dorsten", "at": "00:04:19" },
+    { "metric": "Bloom Energy deal with AEP", "value": "2.6", "unit": "billion as spoken, unit inferred", "as_of": "2025", "region": null, "speaker": "Bridget van Dorsten", "at": "00:04:19" },
+    { "metric": "Bloom fuel cell electrical efficiency, lifetime average", "value": "mid-50s", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:08:37" },
+    { "metric": "Simple-cycle gas turbine electrical efficiency", "value": "high 30s to low 40s", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:09:39" },
+    { "metric": "Combined-cycle gas turbine electrical efficiency", "value": "high 50s to 60", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:09:39" },
+    { "metric": "Fuel cell overall efficiency with heat reuse", "value": "close to 90 and beyond", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:09:39" },
+    { "metric": "Developers who would consider a 100% on-site powered data center, Bloom survey", "value": "1", "unit": "percent", "as_of": "2024-04", "region": null, "speaker": "Akhil Batheja", "at": "00:16:05" },
+    { "metric": "Developers who would consider a 100% on-site powered data center, Bloom survey", "value": "33", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:16:05" },
+    { "metric": "Gas turbine price increase over two to three years", "value": "about 250 (nearly tripled)", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Bridget van Dorsten", "at": "00:17:05" },
+    { "metric": "Gas turbine and engine reliability", "value": "mid to high 90s", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:19:09" },
+    { "metric": "Illustrative overbuild for a 100 MW site using 50 MW turbine blocks", "value": "50", "unit": "percent", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:19:09" },
+    { "metric": "Bloom fuel cell module size", "value": "about 65", "unit": "kW", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:21:30" },
+    { "metric": "Bloom stack material recycled or reused", "value": "98", "unit": "percent by weight", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:21:30" },
+    { "metric": "Bloom annual manufacturing capacity at end of 2025", "value": "about 1", "unit": "GW per year", "as_of": "2025-12", "region": null, "speaker": "Akhil Batheja", "at": "00:24:39" },
+    { "metric": "Bloom annual manufacturing capacity target for 2026", "value": "2", "unit": "GW per year", "as_of": "2026", "region": null, "speaker": "Akhil Batheja", "at": "00:24:39" },
+    { "metric": "AI server power swing", "value": "15 to 30", "unit": "kW, within seconds", "as_of": "2024-02", "region": null, "speaker": "Bridget van Dorsten", "at": "00:25:40" },
+    { "metric": "AI power swing at data center level", "value": "50 to 100", "unit": "MW", "as_of": "2024-02", "region": null, "speaker": "Bridget van Dorsten", "at": "00:25:40" },
+    { "metric": "Rack-level DC voltage in a traditional data center", "value": "48", "unit": "V", "as_of": "2026-01", "region": null, "speaker": "Akhil Batheja", "at": "00:33:21" },
+    { "metric": "High-voltage DC data center level under discussion", "value": "800 plus", "unit": "V", "as_of": "2026-01", "region": null, "speaker": "Bridget van Dorsten", "at": "00:36:26" }
+  ],
+  "mental_models": [
+    {
+      "name": "Time to power as the lead buying criterion",
+      "explanation": "When the compute behind a data center is the costly asset, delay outweighs differences in fuel cost. Buyers therefore screen on delivery date, then reliability, then lifetime cost, then sustainability, and any supply technology is judged in that order.",
+      "speaker": "Akhil Batheja",
+      "at": "00:10:40"
+    },
+    {
+      "name": "Block size drives overbuild",
+      "explanation": "Required spare capacity depends on the largest unit that can fail. Serving 100 MW with 50 MW blocks needs one spare block, or 50% extra capacity, while many smaller, more reliable blocks need a much smaller percentage. Compare technologies by total installed capacity for a target reliability, not by cost per nameplate kW.",
+      "speaker": "Akhil Batheja",
+      "at": "00:19:09"
+    },
+    {
+      "name": "Layered response by timescale",
+      "explanation": "Match each device to the speed of the load change: supercapacitors for milliseconds, fuel cells for seconds, and batteries where more stored energy is needed. Size the fast layer from the actual load profile, since it is diluted by non-GPU load.",
+      "speaker": "Akhil Batheja",
+      "at": "00:27:55"
+    },
+    {
+      "name": "Primary, baseload and backup are different roles",
+      "explanation": "Baseload means constant output, primary means first-choice supply that follows the load, and backup means idle insurance. Separating these roles avoids treating a load-following on-site source as either flat generation or standby plant.",
+      "speaker": "Akhil Batheja",
+      "at": "00:07:29"
+    },
+    {
+      "name": "Current-squared logic for DC voltage",
+      "explanation": "For a given power, current falls as voltage rises, and resistive losses scale with current squared. As rack power rises, higher distribution voltage cuts heat and copper, which is what drives chip makers toward higher-voltage DC.",
+      "speaker": "Akhil Batheja",
+      "at": "00:33:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Bloom Energy will reach 2 GW a year of manufacturing capacity by the end of 2026, double its exit rate for 2025.",
+      "speaker": "Akhil Batheja",
+      "at": "00:24:39",
+      "quote": "this year we're doubling that to two gigawatts a year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Upcoming chip generations will move to higher DC voltages, so high-voltage DC will first be adopted where those new chips are deployed rather than through retrofits of existing data centers.",
+      "speaker": "Akhil Batheja",
+      "at": "00:35:25",
+      "quote": "it'll be at least initially more towards somewhere those new chips are being deployed",
+      "deadline": null
+    },
+    {
+      "text": "More data centers will move to on-site, fully islanded power solutions.",
+      "speaker": "Akhil Batheja",
+      "at": "00:16:05",
+      "quote": "we're seeing more and more move towards this on-site, these fully islanded solutions",
+      "deadline": null
+    },
+    {
+      "text": "Supercapacitors will be used increasingly to handle rapid data center load responses.",
+      "speaker": "Akhil Batheja",
+      "at": "00:30:01",
+      "quote": "you'll see more and more uh supercapacitors being used",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Grid versus on-site power for large data centers",
+      "position": "The paradigm is shifting because the grid is not there, so fully islanded sites are growing and are technically solvable.",
+      "against": "The Wood Mackenzie view, voiced by host Bridget van Dorsten, that hyperscalers prefer grid power and that on-site generation adds engineering, operational and emissions risk.",
+      "speaker": "Akhil Batheja",
+      "at": "00:16:05"
+    },
+    {
+      "topic": "Complexity of fuel cell plus supercapacitor systems",
+      "position": "The combination is not very complex, since supercapacitors sit on the DC bus or after the inverter and are long established in industry.",
+      "against": "The host's suggestion that the pairing is a platinum-grade solution reserved for the hardest workloads because of system complexity.",
+      "speaker": "Akhil Batheja",
+      "at": "00:31:17"
+    },
+    {
+      "topic": "Feasibility of high-voltage DC in existing data centers",
+      "position": "Replacing installed power equipment with high-voltage DC seems unlikely, so it is more a greenfield and future vision, with 800 V safety standards still to settle.",
+      "against": "The suggestion by Akhil Batheja that the whole data center could move to DC and shed its conversion equipment.",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:35:25"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Speed to Power",
+    "Off-Grid Data Center",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Interconnection Queue",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Reciprocating Internal Combustion Engine",
+    "Carbon Capture and Storage",
+    "AI Training Workload"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solid Oxide Fuel Cell",
+      "definition": "A high-temperature fuel cell with a ceramic electrolyte that turns fuels such as natural gas, biogas or hydrogen into DC electricity without combustion.",
+      "aliases": ["SOFC", "solid oxide fuel cells"]
+    },
+    {
+      "name": "Supercapacitor",
+      "definition": "An energy storage device that holds less energy than a battery but responds faster, used for millisecond load fluctuations.",
+      "aliases": ["ultracapacitor", "supercapacitors"]
+    },
+    {
+      "name": "High-Voltage DC Data Center Architecture",
+      "definition": "A data center power design that distributes high-voltage DC, around 800 V, in place of repeated AC and DC conversions down to 48 V at the rack.",
+      "aliases": ["800 V DC data center", "HVDC data center power"]
+    }
+  ],
+  "entities": [
+    { "name": "Bloom Energy", "kind": "company" },
+    { "name": "Brookfield Asset Management", "kind": "company" },
+    { "name": "Oracle", "kind": "company" },
+    { "name": "American Electric Power", "kind": "company" },
+    { "name": "NVIDIA", "kind": "company" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Akhil Batheja", "kind": "person" },
+    { "name": "Bridget van Dorsten", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Bloom Energy Power Report", "author": "Bloom Energy", "at": "00:13:54" },
+    { "kind": "paper", "title": "Bloom Energy supercapacitor white paper", "author": "Bloom Energy", "at": "00:25:40" }
+  ],
+  "open_questions": [
+    "How much supercapacitor capacity does a 500 MW AI campus actually need, given that Bloom offers no sizing rule?",
+    "Can Bloom's reliability and fast-permitting claims be confirmed by independent operating data and permit records?",
+    "Will high-voltage DC stay confined to new chip deployments, or will it spread to existing data centers?",
+    "Will hyperscalers accept fully islanded power, or will on-site generation remain mainly for riskier and less developed projects?",
+    "What CO2 concentration does fuel cell exhaust reach, and what does capture cost compared with combustion plant?"
+  ]
+}

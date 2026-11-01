@@ -34,4 +34,5 @@ is what makes a large archive practical.
 The sample is one short episode, and the reference is itself machine-generated, so the
 similarity scores compare engines and do not measure absolute accuracy. Few domain terms
 appeared in the window. Parakeet has no vocabulary prompt, so `registry/asr_corrections.yaml`
-repairs known mishearings after transcription.
+repairs known mishearings after transcription. Publisher transcripts turned out to carry the
+same mishearings, so the rules now run on every tier as a transcript is saved.

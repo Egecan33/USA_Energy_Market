@@ -1,0 +1,932 @@
+{
+  "episode_id": "energy-capital-2026-10-21-texas-energy-heads-into-the-2027",
+  "one_liner": "Texas Rep. Rafael Anchía argues the 2027 session must align utility incentives so grid-enhancing technologies compete with new 765-kV lines, while keeping market rules predictable and shielding ratepayers from data center risk.",
+  "summary": "Joshua Rhodes interviews State Rep. Rafael Anchía before the 2027 Texas session. Anchía opens by saying the Legislature is built to kill bills rather than pass them: nearly 9,000 were filed last session and just over 1,000 reached the governor, most stopped by procedure or the clock. He uses his own HB 5200 on grid-enhancing technologies as the case study. It passed the House 128-0 but never got a Senate hearing, and he plans to return with a Senate author and an argument aimed at rural Republicans who object to high-voltage lines on their land. He traces his view of energy from deregulation and CREZ to Winter Storm Uri, and wants proof that the Railroad Commission's 2022 gas weatherization rules hold in a real storm, since experts now fear winter more than summer. On the large-load queue, close to 500 GW, he says much of it is speculative or duplicated across markets, and that SB 6's fees and security separate real projects from paper ones, although he thinks they are steep for developers. He cites the governor's audit and permitting halt as evidence of a public backlash against data centers. He then says what harms the competitive market he once doubted: shifting tariffs, threats to re-regulate, and favoring particular fuels. He supports 765-kV lines, citing about $3 billion a year in bottleneck costs, but says the certificate process rewards new lines over efficiency in the existing system, because upgrades must go through a rate case. He lists conditions, deemed reimbursement, cost-benefit formulas and shared savings as ways to fix that. His 2027 list covers data center disclosure, ending subsidies, a temporary bill-assistance fund, keeping efficiency programs and targeted SB 6 fixes. He closes with election predictions favorable to Democrats.",
+  "why_it_matters": "This is a senior Texas energy legislator's plan for the 2027 session, heard just before the election that could reshape it. Followers of ERCOT should watch whether HB 5200 returns with a Senate author, whether new-line approvals get tied to grid-enhancing technologies, and whether SB 6 gets targeted fixes. His account of why wires companies prefer capital projects covered by a certificate over upgrades reviewed in a rate case is a useful statement of the incentive problem, though it comes from a partisan candidate-year interview and most figures are from memory.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "transmission-interconnection",
+    "demand-load-growth",
+    "regional-markets",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Rafael Anchía",
+      "role": "State Representative, House District 103 (D-Dallas)",
+      "org": "Texas House of Representatives"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0007",
+      "title": "How a bill becomes law in Texas",
+      "summary": "Anchía walks through drafting at the Texas Legislative Council, prefiling, referral, committee hearing and vote, the Calendars Committee, the Senate and conference, and argues the process is designed to kill bills."
+    },
+    {
+      "at": "p0019",
+      "title": "When public input matters",
+      "summary": "Advocates should work the interim year, meet committee members and staff beforehand, and build coalitions that cross party lines, since he puts about 85 percent of the work as nonpartisan."
+    },
+    {
+      "at": "p0023",
+      "title": "Why HB 5200 stalled in the Senate",
+      "summary": "The grid-enhancing technologies bill passed State Affairs 15-0 and the House 128-0 with no opposing testimony but got no Senate hearing. Anchía speculates about the lieutenant governor's control and quiet industry resistance, and plans to refile with a Senate author."
+    },
+    {
+      "at": "p0039",
+      "title": "Twenty years of Texas energy policy",
+      "summary": "From deregulation, the TXU buyout and wind through CREZ, fracking and methane to Uri, which he calls the turning point that put energy on the front page."
+    },
+    {
+      "at": "p0051",
+      "title": "Winter risk after Uri",
+      "summary": "The 2022 Railroad Commission weatherization rules are progress, but Anchía wants to see enforcement and a real test. Rhodes recalls the gas production and fuel losses from the post-Uri review."
+    },
+    {
+      "at": "p0057",
+      "title": "The large-load queue and SB 6",
+      "summary": "A queue near 500 GW, mostly data centers, is heavily discounted by ERCOT. Anchía weighs underbuilding against stranded transmission costs and lists the SB 6 fees, security and hookup obligations."
+    },
+    {
+      "at": "p0071",
+      "title": "Why the governor paused data centers",
+      "summary": "Investment, drought, AI competition, neighbor concerns and population growth arrive together. The governor's audit and permitting halt reflect a public backlash, and the outcome of the election leaves the rules unclear."
+    },
+    {
+      "at": "p0090",
+      "title": "Predictable rules versus picking winners",
+      "summary": "Anchía says shifting tariffs, threats to re-regulate, a state-favored dispatchable fleet and fuel preferences all undercut a competitive market he no longer doubts."
+    },
+    {
+      "at": "p0102",
+      "title": "765-kV lines and getting more from the grid",
+      "summary": "He backs new lines for bottleneck costs, oil patch electrification and growth, but wants utilities required to install grid-enhancing technologies in their existing systems as a condition of building import paths."
+    },
+    {
+      "at": "p0116",
+      "title": "Realigning utility incentives",
+      "summary": "Options include stair-stepped conditions on greenfield lines, deemed reimbursement with an adder, a cost-benefit formula mandate, and sharing in the upside of selling less electricity."
+    },
+    {
+      "at": "p0128",
+      "title": "Priorities for the 2027 session",
+      "summary": "Ratepayer protection, data center transparency, ending taxpayer subsidies, a temporary bill-assistance fund, grid-enhancing technologies, preserving efficiency programs and targeted SB 6 fixes."
+    },
+    {
+      "at": "p0142",
+      "title": "Elections and federal consequences",
+      "summary": "Anchía predicts Democratic gains in the Texas House and statewide and control of Congress, and says ERCOT's islanding does not insulate Texas from federal tax, tariff, environmental and LNG decisions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rep. Anchía says the Texas legislative process is built to stop bills rather than pass them, with one route to passage and many points of failure.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0010",
+      "quote": "It is a mechanism designed to kill legislation.",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "A Texas House bill must clear referral by the speaker, a committee chair's choice to hold a hearing and a vote, a committee vote, the Calendars Committee and a floor vote, then the same path in the Senate, plus a conference committee if the versions differ.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0011",
+      "quote": "the first gating item is that the speaker has to refer the bill",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 2025 Texas session members filed almost 9,000 bills and only a little over 1,000 reached the governor, with most failing on procedure or time rather than on a vote; the episode notes give about 8,700 and 1,200.",
+      "kind": "number",
+      "speaker": "Rafael Anchía",
+      "at": "p0012",
+      "quote": "members filed almost 9,000 bills last session",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía estimates about 85 percent of what the Texas Legislature handles is nonpartisan, so advocates should build coalitions across party during the interim year, for example between rural Republicans and urban Democrats.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0020",
+      "quote": "about 85 percent of the things that we deal with in the Legislature are nonpartisan",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas HB 5200 on grid-enhancing technologies passed House State Affairs 15-0 and the House 128-0 in 2025 but never received a Senate hearing.",
+      "kind": "fact",
+      "speaker": "Joshua Rhodes",
+      "at": "p0023",
+      "quote": "passed State Affairs 15-0, passed the House 128-0",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía speculates that HB 5200 may have died quietly in the Senate because senators defer to the lieutenant governor and industry groups preferred not to oppose him openly, but he says he does not know the reason.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0026",
+      "quote": "senators have de— devolved a lot of their independence to the presiding officer",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Anchía says HB 5200 incorporated all comments from Texas transmission and distribution utilities, so nobody testified against it in committee.",
+      "kind": "fact",
+      "speaker": "Rafael Anchía",
+      "at": "p0032",
+      "quote": "We incorporated all of their comments to where we had nobody testifying against it in committee.",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rural Republicans hearing objections to high-voltage lines across their land make a receptive audience for using the existing grid harder, which Anchía expects to help grid-enhancing technologies in 2027.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0034",
+      "quote": "let’s try to squeeze as much as we can out of our existing system",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "765-Kilovolt Transmission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía argues that during Winter Storm Uri companies captured large profits while losses were socialized, and that Texans are still paying for the storm's cost.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0048",
+      "quote": "Texans are still paying for the cost of Uri today",
+      "concepts": [
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Railroad Commission of Texas adopted its first gas weatherization rules in 2022, covering critical gas facilities with fines of up to $1 million, after generators had to weatherize first.",
+      "kind": "fact",
+      "speaker": "Rafael Anchía",
+      "at": "p0052",
+      "quote": "It covers the critical gas facilities, fines up to $1 million",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía describes the Texas 1-in-10 standard as meaning one Uri-type event every ten years. That reading is likely loose, since a 1-in-10 standard normally refers to a loss-of-load frequency target rather than a storm return period.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0056",
+      "quote": "We have what’s called a 1-in-10 standard in Texas",
+      "concepts": [
+        "Loss of Load Expectation",
+        "Resource Adequacy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "According to Anchía, experts he speaks with now worry less about ERCOT summer peaks than winter peaks, because solar and batteries have carried summer records with margin.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0056",
+      "quote": "Solar and batteries have saved the day.",
+      "concepts": [
+        "Winter Peaking",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes, who worked on the official post-Uri review for the Texas PUC, recalls that about 85 percent of Permian natural gas production was lost and about 6,000 MW of gas plants reported they could not get fuel.",
+      "kind": "number",
+      "speaker": "Joshua Rhodes",
+      "at": "p0057",
+      "quote": "I think we lost like 85 percent of our natural gas production in Permian",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's large-load queue has reached 410 GW or more and is close to 500 GW, roughly 90 percent data centers, which Rhodes says would about quadruple the grid at its peak if all of it were built.",
+      "kind": "number",
+      "speaker": "Joshua Rhodes",
+      "at": "p0059",
+      "quote": "if you take 500,000 MW, I mean, that like quadruples the size of the ERCOT grid",
+      "concepts": [
+        "Large Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT heavily discounts its large-load queue, by 60 or 80 percent as Anchía recalls from Pablo Vegas, because many requests are speculative or duplicate requests in other markets made to secure speed to market.",
+      "kind": "number",
+      "speaker": "Rafael Anchía",
+      "at": "p0064",
+      "quote": "I can’t remember if he said they haircut it by like 60 percent or 80 percent",
+      "concepts": [
+        "Speculative Load",
+        "Duplicate Load Request",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía frames large-load planning as a two-sided risk: underbuilding brings scarcity and high prices, while overbuilding transmission for projects that never arrive leaves ordinary customers with the bill.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0068",
+      "quote": "if you overbuild for transmission for projects that never show up, my constituents bear the brunt of that",
+      "concepts": [
+        "Large Load",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía says the Texas PUC's forecasting rule counts only large loads with a signed interconnection agreement that meet the new standards.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0068",
+      "quote": "only large loads with a signed interconnection agreement",
+      "concepts": [
+        "Large Load",
+        "Speculative Load",
+        "Adjusted Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As Anchía lists them, SB 6 large-load obligations are study fees of $100,000 to $300,000, security of $50,000 per megawatt, 100 percent of hookup cost, and penalties for walking away; the episode notes state a $100,000 fee. By simple multiplication, not stated on air, a 1,000 MW project would post $50 million in security.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0068",
+      "quote": "They had to post $50,000 of security per megawatt, 100 percent of the cost of their hookup",
+      "concepts": [
+        "Large Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Although he backs screening large loads, Anchía warns that SB 6 requirements are steep enough that developers cannot commit that capital on spec and must be well advanced before they do.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0070",
+      "quote": "it is hard to put that much of a financial commitment at stake on spec",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía attributes Gov. Abbott's August audit and later halt of state permitting to data centers becoming publicly unpopular, comparable to the early public reaction to fracking, even though Abbott had championed their tax breaks.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0086",
+      "quote": "the governor just ordered an audit in August, and he halted state permitting in September",
+      "concepts": [
+        "Data Center",
+        "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía says Texas has added 2.5 million people since the last census, a load growth source separate from data centers.",
+      "kind": "number",
+      "speaker": "Rafael Anchía",
+      "at": "p0084",
+      "quote": "grown by 2.5 million people since the last census",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once skeptical of the Texas competitive market, Anchía now says it largely works if participants can respond to predictable rules, and that frequent market-design changes and re-regulation threats undercut it.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0098",
+      "quote": "I was skeptical of the competitive market. I am no longer.",
+      "concepts": [
+        "Electricity Restructuring",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía says a prominent senator threatened in conference committee on the Texas Energy Fund that the Senate would re-regulate if its approach was not taken.",
+      "kind": "fact",
+      "speaker": "Rafael Anchía",
+      "at": "p0096",
+      "quote": "You better take the Senate approach or we’re just gonna re-reg.",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under Anchía's account, a Texas certificate of convenience and necessity for a new import path gives the utility new revenue without a rate case, whereas grid-enhancing technologies on the existing system go through a rate case with no assurance of full recovery, so the wires company prefers the new line.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0107",
+      "quote": "then they have to go to a rate case and they may not get a, you know, full reimbursement on it",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Certificate of Public Convenience and Necessity",
+        "General Rate Case",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía wants the Texas PUC to require grid-enhancing technologies on a utility's existing system as a condition of developing an import path, naming Oncor, LCRA and AEP as examples.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0105",
+      "quote": "you have to install grid-enhancing technology in your existing system",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "765-Kilovolt Transmission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía puts Texas bottleneck costs at about $3 billion a year and calculates that removing them would save about $15 billion over five years, which he says covers a large part but not all of the 765-kV import path cost.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0109",
+      "quote": "That’s $3 billion, not per biennium, it’s $3 billion a year.",
+      "concepts": [
+        "765-Kilovolt Transmission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía says oil patch operators without predictable grid power run on inefficient diesel generation with high emissions and cost, which is one case for new transmission.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0109",
+      "quote": "they’re running on diesel generation, tons of methane emissions",
+      "concepts": [
+        "Oil and Gas Electrification",
+        "765-Kilovolt Transmission"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes states that regulated wires companies earn more the more they spend on capital, while operating expenses pass through without a return, which tilts them toward greenfield lines.",
+      "kind": "mechanism",
+      "speaker": "Joshua Rhodes",
+      "at": "p0116",
+      "quote": "they make more money the more money they spend",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Anchía offers four ways to align wires-company incentives with grid-enhancing technologies: stair-stepped conditions on greenfield lines, deeming them reimbursable with a small adder, a formula that mandates them above a cost-benefit test, and sharing in savings from selling less.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0117",
+      "quote": "You condition the building of greenfield lines on a stair-stepped implementation of grid-enhancing technologies.",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Performance-Based Regulation",
+        "Revenue Decoupling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía says the Texas PUC is reported to be considering ending energy efficiency and load management programs, which he opposes as the highest-return option on electricity.",
+      "kind": "fact",
+      "speaker": "Rafael Anchía",
+      "at": "p0139",
+      "quote": "the PUC is looking at possibly ending energy efficiency and load management programs",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Anchía proposes a new temporary fund, modeled on the old System Benefit Fund, to protect the Texans least able to absorb electricity price shocks; he says the old fund mainly served to balance the budget.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0137",
+      "quote": "That was used to balance the budget primarily",
+      "concepts": [
+        "Energy Insecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía argues that industrial customers push costs onto average Texas consumers because they are able to arbitrage the energy market, and suggests either ending that or opening it to consumer demand response.",
+      "kind": "opinion",
+      "speaker": "Rafael Anchía",
+      "at": "p0143",
+      "quote": "industrials pushing more costs onto average Texas consumers",
+      "concepts": [
+        "Cost Shifting",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Anchía says ERCOT's islanding gives Texas its own grid rules, but Washington still sets its energy economics through tax credits, tariffs, environmental rules, permitting and LNG exports.",
+      "kind": "mechanism",
+      "speaker": "Rafael Anchía",
+      "at": "p0156",
+      "quote": "However, Washington sets the economics",
+      "concepts": [
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Bills filed in the Texas Legislature, 2025 session",
+      "value": "almost 9,000 (episode notes: 8,700)",
+      "unit": "bills",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0012"
+    },
+    {
+      "metric": "Bills reaching the governor, 2025 session",
+      "value": "a little over 1,000 (episode notes: about 1,200)",
+      "unit": "bills",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0012"
+    },
+    {
+      "metric": "Length of Texas regular legislative session",
+      "value": "140",
+      "unit": "days, odd-numbered years",
+      "as_of": "2026-10",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0011"
+    },
+    {
+      "metric": "Start of 2027 session as stated on air (episode notes say Jan. 12)",
+      "value": "January 17, 2027",
+      "unit": null,
+      "as_of": "2026-10",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0011"
+    },
+    {
+      "metric": "Texas House and Senate seats",
+      "value": "150 and 31",
+      "unit": "members",
+      "as_of": "2026-10",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0011"
+    },
+    {
+      "metric": "Share of legislative work that is nonpartisan, by Anchía's estimate",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0020"
+    },
+    {
+      "metric": "HB 5200 vote, House State Affairs",
+      "value": "15-0",
+      "unit": "votes",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Joshua Rhodes",
+      "at": "p0023"
+    },
+    {
+      "metric": "HB 5200 vote, Texas House floor",
+      "value": "128-0",
+      "unit": "votes",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Joshua Rhodes",
+      "at": "p0023"
+    },
+    {
+      "metric": "Maximum fine under Railroad Commission gas weatherization rules",
+      "value": "1 million",
+      "unit": "USD",
+      "as_of": "2022",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0052"
+    },
+    {
+      "metric": "Permian natural gas production lost during Winter Storm Uri",
+      "value": "about 85",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "ERCOT, Permian Basin",
+      "speaker": "Joshua Rhodes",
+      "at": "p0057"
+    },
+    {
+      "metric": "Gas plant capacity reporting no fuel during Winter Storm Uri",
+      "value": "about 6,000",
+      "unit": "MW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0057"
+    },
+    {
+      "metric": "ERCOT large-load queue",
+      "value": "410 at the April hearing; close to 500 by the recording",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0057"
+    },
+    {
+      "metric": "Data center share of ERCOT large-load queue",
+      "value": "roughly 90",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0059"
+    },
+    {
+      "metric": "ERCOT discount applied to large-load requests, as recalled",
+      "value": "60 or 80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0064"
+    },
+    {
+      "metric": "SB 6 large-load study fee, as stated on air (episode notes: $100,000)",
+      "value": "100,000 to 300,000",
+      "unit": "USD",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0068"
+    },
+    {
+      "metric": "SB 6 large-load security",
+      "value": "50,000",
+      "unit": "USD per MW",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0068"
+    },
+    {
+      "metric": "Share of hookup cost paid by the large load",
+      "value": "100",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0068"
+    },
+    {
+      "metric": "Texas population growth since the last census",
+      "value": "2.5 million",
+      "unit": "people",
+      "as_of": "2026-10",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0084"
+    },
+    {
+      "metric": "Annual cost of Texas transmission bottlenecks",
+      "value": "about 3 billion",
+      "unit": "USD per year",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0109"
+    },
+    {
+      "metric": "Five-year savings from eliminating bottlenecks ($3 billion times five)",
+      "value": "about 15 billion",
+      "unit": "USD",
+      "as_of": "2026-10",
+      "region": "ERCOT",
+      "speaker": "Rafael Anchía",
+      "at": "p0109"
+    },
+    {
+      "metric": "Diesel retail price at recording",
+      "value": "6 to 7",
+      "unit": "USD per gallon",
+      "as_of": "2026-10",
+      "region": null,
+      "speaker": "Joshua Rhodes",
+      "at": "p0142"
+    },
+    {
+      "metric": "Gasoline retail price at recording",
+      "value": "4",
+      "unit": "USD per gallon",
+      "as_of": "2026-10",
+      "region": null,
+      "speaker": "Joshua Rhodes",
+      "at": "p0142"
+    },
+    {
+      "metric": "Texas House partisan split in 2009",
+      "value": "76 Republicans, 74 Democrats",
+      "unit": "seats",
+      "as_of": "2009",
+      "region": "Texas",
+      "speaker": "Rafael Anchía",
+      "at": "p0152"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Legislature as a bill-killing machine",
+      "explanation": "Treat lawmaking as a series of gates where each presiding officer, chair and calendar can stop a bill silently. There is one way to pass and many ways to fail, so an idea usually needs two or three sessions, and advocates should plan for that.",
+      "speaker": "Rafael Anchía",
+      "at": "p0010"
+    },
+    {
+      "name": "Two-sided large-load build risk",
+      "explanation": "Underbuilding brings scarcity and high prices. Overbuilding transmission for phantom load leaves ordinary customers with stranded cost. Screening with fees, security and signed agreements is how a regulator tries to narrow both errors before spending starts.",
+      "speaker": "Rafael Anchía",
+      "at": "p0068"
+    },
+    {
+      "name": "Certificate versus rate case incentive gap",
+      "explanation": "Judge a wires company's choice by its recovery path. A new line with a certificate brings new revenue with little public review, whereas an efficiency upgrade to the existing system faces a rate case and uncertain recovery. The cheaper option can lose for that reason alone.",
+      "speaker": "Rafael Anchía",
+      "at": "p0107"
+    },
+    {
+      "name": "Predictability over preferred outcomes",
+      "explanation": "A competitive market works when participants can plan against stable rules. Rhodes adds that business would rather have bad policy than uncertain policy: fixed goalposts can be planned around, moving ones cannot.",
+      "speaker": "Joshua Rhodes",
+      "at": "p0101"
+    },
+    {
+      "name": "Bottleneck cost as a transmission payback test",
+      "explanation": "Compare annual congestion or bottleneck cost against line cost. At $3 billion a year, five years of avoided cost is about $15 billion, which can be set against the capital cost of a corridor program as a rough payback.",
+      "speaker": "Rafael Anchía",
+      "at": "p0109"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "After the November 2026 election Democrats will hold the Texas House majority or be very close to it.",
+      "speaker": "Rafael Anchía",
+      "at": "p0148",
+      "quote": "we’re either gonna be in the majority or really darn close after election night",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "James Talarico will win the 2026 US Senate race in Texas unless conditions change materially.",
+      "speaker": "Rafael Anchía",
+      "at": "p0147",
+      "quote": "I think we will have a Democratic senator unless things change",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "Democrats will win control of the US Senate in November 2026, producing divided government.",
+      "speaker": "Rafael Anchía",
+      "at": "p0156",
+      "quote": "I think Democrats will also win the Senate, by the way.",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "The 2027 Texas Legislature will require more transparency on data center energy and water use and will eliminate taxpayer subsidies for data centers.",
+      "speaker": "Rafael Anchía",
+      "at": "p0133",
+      "quote": "We’ll eliminate taxpayer subsidies. I’m fairly certain all those things get done.",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "The Texas Legislature will return to SB 6 in 2027 with targeted fixes rather than reopening the whole law.",
+      "speaker": "Rafael Anchía",
+      "at": "p0139",
+      "quote": "on SB 6, I think we’re gonna have to come back to it and make some targeted fixes",
+      "deadline": "2027-06"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Oil and gas responsibility for Uri",
+      "position": "Gas production failed along with generators, so weatherization rules were warranted and must be proven.",
+      "against": "The oil and gas industry's stance that it was part of the solution and bore no culpability.",
+      "speaker": "Rafael Anchía",
+      "at": "p0052"
+    },
+    {
+      "topic": "Re-regulation and a state-favored fleet",
+      "position": "Re-regulation threats and a favored state-dispatchable system competing with private supply undermine market predictability.",
+      "against": "A prominent senator's re-regulation threat and the Berkshire Hathaway plan proposed by members of the Texas Senate.",
+      "speaker": "Rafael Anchía",
+      "at": "p0096"
+    },
+    {
+      "topic": "Fuel preference",
+      "position": "The market should pick the fuel, and legislators should not pick winners and losers, even though combined cycle plants are needed.",
+      "against": "The narrative among Texas legislators that the state needs baseload combined cycle.",
+      "speaker": "Rafael Anchía",
+      "at": "p0100"
+    },
+    {
+      "topic": "Efficiency programs",
+      "position": "Texas should double down on energy efficiency and load management rather than end them.",
+      "against": "The Texas PUC's reported consideration of ending those programs.",
+      "speaker": "Rafael Anchía",
+      "at": "p0139"
+    },
+    {
+      "topic": "Wires versus efficiency",
+      "position": "New lines and grid-enhancing technologies are not a binary choice, and new builds should be conditioned on upgrades.",
+      "against": "Rural Republican objections to new high-voltage lines, and the wires-company preference for new lines over upgrades.",
+      "speaker": "Rafael Anchía",
+      "at": "p0036"
+    }
+  ],
+  "concepts": [
+    "Grid-Enhancing Technology",
+    "765-Kilovolt Transmission",
+    "Large Load",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Data Center",
+    "Data Center Moratorium",
+    "Certificate of Public Convenience and Necessity",
+    "General Rate Case",
+    "Averch-Johnson Effect",
+    "Performance-Based Regulation",
+    "Revenue Decoupling",
+    "Electricity Restructuring",
+    "Energy-Only Market",
+    "Cost Shifting",
+    "Gas-Electric Coordination",
+    "Winter Peaking",
+    "Resource Adequacy",
+    "Loss of Load Expectation",
+    "Oil and Gas Electrification",
+    "Demand Response",
+    "Energy Insecurity",
+    "Federal-State Jurisdictional Divide"
+  ],
+  "new_concepts": [
+    {
+      "name": "System Benefit Fund",
+      "definition": "A former Texas fund tied to electricity customers, which Anchía says was used primarily to balance the state budget and which he offers as the model for temporary bill help.",
+      "aliases": [
+        "Texas System Benefit Fund"
+      ]
+    },
+    {
+      "name": "Gas Facility Weatherization Rules",
+      "definition": "Railroad Commission of Texas rules adopted in 2022 after Winter Storm Uri that require critical natural gas facilities to prepare for extreme weather, with fines of up to $1 million.",
+      "aliases": [
+        "Railroad Commission weatherization rules"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rafael Anchía",
+      "kind": "person"
+    },
+    {
+      "name": "Joshua Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Legislative Council",
+      "kind": "agency"
+    },
+    {
+      "name": "Oncor Electric Delivery",
+      "kind": "company"
+    },
+    {
+      "name": "Berkshire Hathaway Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Texas House Bill 5200",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Batch Zero",
+      "kind": "event"
+    },
+    {
+      "name": "ERCOT Data Center Audit",
+      "kind": "event"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Dan Patrick",
+      "kind": "person"
+    },
+    {
+      "name": "Drew Darby",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Post-Uri review for the Public Utility Commission of Texas",
+      "author": "Three-person team including Joshua Rhodes",
+      "at": "p0057"
+    },
+    {
+      "kind": "other",
+      "title": "Texas House Bill 5200 (2025), grid-enhancing technologies",
+      "author": "Rafael Anchía",
+      "at": "p0023"
+    },
+    {
+      "kind": "other",
+      "title": "Railroad Commission of Texas 2022 weatherization rules",
+      "author": "Railroad Commission of Texas",
+      "at": "p0052"
+    },
+    {
+      "kind": "other",
+      "title": "Texas PUC large-load rule adopted September 2026 under SB 6",
+      "author": "Public Utility Commission of Texas",
+      "at": "p0071"
+    },
+    {
+      "kind": "other",
+      "title": "Republican autopsy after the 2012 election",
+      "author": null,
+      "at": "p0145"
+    }
+  ],
+  "open_questions": [
+    "Will HB 5200 find a Senate author in 2027, and would its language tie 765-kV approvals to grid-enhancing technologies?",
+    "How much of ERCOT's near-500 GW queue is real, and what discount does ERCOT actually apply?",
+    "Do the 2022 Railroad Commission weatherization rules hold gas supply through a Uri-scale storm, and how strongly are they enforced?",
+    "Would a re-elected Gov. Abbott or a new governor end the data center permitting pause, and on what terms?",
+    "Are SB 6's security and penalty terms too steep for developers, and which gaps will the 2027 session address?",
+    "Can a cost-benefit formula or shared savings give wires companies a return on grid-enhancing technologies without raising ratepayer costs?",
+    "Will the Texas PUC end energy efficiency and load management programs?"
+  ]
+}

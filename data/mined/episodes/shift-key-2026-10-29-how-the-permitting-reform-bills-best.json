@@ -1,0 +1,775 @@
+{
+  "episode_id": "shift-key-2026-10-29-how-the-permitting-reform-bills-best",
+  "one_liner": "Utility watchdog David Pomerantz argues regional transmission stalled mainly because incumbent utilities block it to protect their assets, and that the Senate permitting bill's FERC powers target that obstruction.",
+  "summary": "Robinson Meyer opens by noting that the grid section of the Bipartisan American Affordability and Jobs Act wins praise even from the bill's critics, and so gets little coverage. David Pomerantz of the Energy and Policy Institute frames utilities as organized around their monopoly more than around any view of decarbonization: blue-state utilities accept climate policy in exchange for a larger ownership share of new assets. He then walks through the bill. FERC can approve a line when a state refuses or stalls, with 345 kV and larger lines filing in parallel. Grid regions must plan on congruent terms and align with neighbors. Reconductoring in existing rights of way skips NEPA, and investor-owned utilities must use advanced transmission technologies. Asked why a planning mandate would produce lines, he points to MISO's Multi-Value Project process, while conceding that FERC must use its powers well. His core claim is that utility resistance, more than landowners or tribes, stopped regional transmission, because imported cheap power undercuts incumbent generation. His evidence is NextEra's spending against the Maine line, Entergy's conduct inside MISO, and Southern Company's FERC advocacy. He singles out the provision letting states refer local transmission planning to FERC, which could cut profit rates or issue fines. He credits the bill's timing to a bipartisan ratepayer revolt, since investor-owned rates outpaced inflation while public power's did not. Pressed by Meyer on why this started now, he cites compounding returns, necessary replacement capital and weak regulation. On data centers, he says the bill favors on-grid load that pays for the existing grid over off-grid gas. He ends by calling the bill necessary and insufficient, and by warning that fossil provisions may take effect sooner than transmission ones.",
+  "why_it_matters": "The episode gives the utility-obstruction reading of US transmission failure and a provision-level map of the Senate bill's grid title as of late October 2026, including which sections utilities are expected to attack. Anyone following FERC, MISO South, the Southeast or large-load tariffs can use it to watch what survives the lobbying. It comes from an advocate with a stated anti-monopoly mission and rests on a public draft.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "regulation-institutions",
+    "utilities-finance",
+    "federal-policy-tax",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "David Pomerantz",
+      "role": "Executive Director",
+      "org": "Energy and Policy Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "Why the bill's grid section goes uncovered",
+      "summary": "Meyer introduces the bill, notes praise for its grid policies from the NRDC and John Podesta, and argues the media under-covers what nobody disputes."
+    },
+    {
+      "at": "00:05:19",
+      "title": "EPI and how utilities view the energy transition",
+      "summary": "Pomerantz describes EPI's watchdog work, the split between investor-owned and public power, and holding companies with mixed electric and gas incentives. He argues the monopoly, not climate, is the organizing interest."
+    },
+    {
+      "at": "00:14:48",
+      "title": "Natural monopoly and how far it should extend",
+      "summary": "The origin of the utility franchise in early electrification, and whether monopoly is still justified for generation, transmission or billing rather than only distribution wires."
+    },
+    {
+      "at": "00:17:05",
+      "title": "Transmission provisions: permitting, planning, technology",
+      "summary": "FERC backstop approval, parallel filing at 345 kV and above, consolidated planning, comparison with the Natural Gas Act, landowner trade-offs, the reconductoring NEPA exemption and advanced transmission technology requirements."
+    },
+    {
+      "at": "00:28:59",
+      "title": "How rate base makes utilities prefer capital spending",
+      "summary": "Meyer and Pomerantz explain the capital-return model and why it makes a cheaper non-capital fix unattractive to a utility."
+    },
+    {
+      "at": "00:33:09",
+      "title": "Will planning reform actually produce lines",
+      "summary": "MISO's Multi-Value Project process as proof of concept, the failure to extend it south, risk that FERC misuses new powers, and competitive developers as a stick."
+    },
+    {
+      "at": "00:38:48",
+      "title": "Utility resistance as the main cause",
+      "summary": "Why owners of expensive generation oppose imports, with case studies on NextEra in Maine, Entergy in MISO and Southern Company at FERC."
+    },
+    {
+      "at": "00:44:20",
+      "title": "The Southeast and the local transmission referral",
+      "summary": "The bill covers non-RTO Southeastern utilities, lobbying totals for Q3 2026, and a new path for states to refer local transmission planning to FERC for investigation and penalties."
+    },
+    {
+      "at": "00:50:53",
+      "title": "Why utilities are politically weak now",
+      "summary": "Ratepayer anger, Republican shift against utilities, the DOJ anti-competitive regulations task force, and whether the decline in clout outlasts the midterm elections."
+    },
+    {
+      "at": "00:58:37",
+      "title": "What changed in utility rates",
+      "summary": "Meyer asks why rate increases accelerated. Pomerantz points to returns that compound for decades, needed grid replacement and weather hardening, and weak state and federal regulation."
+    },
+    {
+      "at": "01:01:43",
+      "title": "Data centers in the bill",
+      "summary": "Off-grid gas as a failure mode, gas price spillovers, data center financing that displaces utility capital, and the provision charging data centers for existing grid costs."
+    },
+    {
+      "at": "01:08:03",
+      "title": "Timing asymmetry and what comes after",
+      "summary": "Pomerantz concedes transmission benefits arrive slower than fossil provisions and calls the bill a start. Meyer calls it the opening for a macro grid."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Roughly two-thirds of Americans are served by investor-owned electric utilities, with the remaining third split among cooperative and municipal public power entities.",
+      "kind": "number",
+      "speaker": "David Pomerantz",
+      "at": "00:10:40",
+      "quote": "you have about two-thirds of America is served by investor-owned electric utilities",
+      "concepts": ["Investor-Owned Utility", "Public Power Utility", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Holding companies that own both electric and gas businesses have mixed incentives on electrification: Berkshire Hathaway Energy owns electric utilities while its pipeline group runs about 20,000 miles of pipe and moved about 15% of US gas consumed in 2024.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:11:40",
+      "quote": "their pipeline group runs about 20,000 miles of pipe and moved about 15% of the gas consumed in the US in 2024",
+      "concepts": ["Utility Holding Company"],
+      "confidence": "high"
+    },
+    {
+      "text": "Pomerantz argues utilities in blue states accept faster renewable mandates only in exchange for reinforcing their monopoly, typically a larger ownership share of the new clean assets.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:13:46",
+      "quote": "we want to increase our ownership share of that new clean energy system of assets",
+      "concepts": ["Investor-Owned Utility", "Natural Monopoly"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the bill, when a state refuses or takes too long to decide on a multi-state high-voltage line, federal regulators may step in and approve it on finding that it benefits the public, replacing the status quo in which each crossed state must permit the line.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:19:06",
+      "quote": "federal regulators can step in and approve the line if they find that it benefits the public",
+      "concepts": ["Backstop Siting Authority", "Federal Energy Regulatory Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the bill, lines of 345 kV or more may file at FERC in parallel with their state applications rather than waiting for the state process to end.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:19:40",
+      "quote": "those lines can actually file at FERC in parallel at the same time as they're filing for permissions at the state",
+      "concepts": ["Backstop Siting Authority"],
+      "confidence": "high"
+    },
+    {
+      "text": "Interregional transmission crossing between grid regions, for example from PJM to MISO, is being built at essentially zero volume, according to Pomerantz, and the bill's consolidated planning requires regions to plan in congruent ways to address that.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:21:50",
+      "quote": "It gets the country's various grid regions to plan in congruent ways",
+      "concepts": ["Interregional Transmission Planning", "Consolidated Planning Process", "Regional Transmission Organization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill's transmission permitting probably does not make an interstate line as easy to permit as an interstate gas pipeline, but brings it much closer; Meyer says FERC would be directed that a line meeting set criteria must be found in the national interest, as with pipelines.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:22:16",
+      "quote": "probably don't make it quite as easy to permit",
+      "concepts": ["Natural Gas Act", "Backstop Siting Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meyer argues the pipeline-transmission permitting gap reflects age as much as influence: the Natural Gas Act's developer powers date to the 1930s and might not pass Congress for any linear infrastructure today.",
+      "kind": "opinion",
+      "speaker": "Robinson Meyer",
+      "at": "00:23:31",
+      "quote": "the law that gives them all that authority was written in the 1930s",
+      "concepts": ["Natural Gas Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill exempts a transmission owner from NEPA review for reconductoring a line inside an existing right of way, on the reasoning that the corridor has already been permitted.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:27:56",
+      "quote": "It exempts the transmission owner from having to go through NEPA review for that",
+      "concepts": ["Reconductoring", "National Environmental Policy Act"],
+      "confidence": "high"
+    },
+    {
+      "text": "The bill requires investor-owned utilities to use advanced transmission technologies, including the best available conductor, on all new lines, to upgrade existing lines where benefits exceed costs, and treats that spending as prudent.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:27:56",
+      "quote": "including the best available conductor technology",
+      "concepts": ["Advanced Conductor", "Grid-Enhancing Technology", "Reconductoring", "Prudence Review"],
+      "confidence": "high"
+    },
+    {
+      "text": "A utility's profit comes from rate-basing capital: the asset is spread into roughly 30-year payments, a guaranteed return now often in the 8 to 12% range is added, and that is charged to captive customers on top of operating expenses.",
+      "kind": "mechanism",
+      "speaker": "Robinson Meyer",
+      "at": "00:28:59",
+      "quote": "break it up into 30-year payments, add a guaranteed profit on top of it, often now in the eight to 12% range",
+      "concepts": ["Rate Base", "Authorized Return on Equity", "Averch-Johnson Effect"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities earn only on the equity share of capital investment, at a rate of return set administratively by regulators, so unlike ordinary firms they want higher capital costs where funded by investors.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:29:30",
+      "quote": "Utilities make money from the equity share of their capital investments at a rate of return that is administratively set by regulators",
+      "concepts": ["Rate Base", "Authorized Return on Equity", "Averch-Johnson Effect"],
+      "confidence": "high"
+    },
+    {
+      "text": "MISO's Multi-Value Project process, begun around 2011, is Pomerantz's main evidence that planning reform yields actual lines, because the RTO agreed how to value projects and allocate costs and lines are now being developed, though slowly.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:34:17",
+      "quote": "They had their MVP process to plan regional transmission",
+      "concepts": ["Multi-Value Project", "Regional Transmission Planning", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "MISO has a physical bottleneck between MISO North and MISO South that blocks cheap wind from the Dakotas and Minnesota reaching Arkansas, Louisiana and Mississippi, and Pomerantz blames Entergy for the failure to build across it.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:34:50",
+      "quote": "There's a big physical bottleneck there",
+      "concepts": ["Midcontinent Independent System Operator", "Transmission Congestion"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill shifts some planning and permitting power from utilities and RTOs to FERC, so its efficacy depends on whether FERC uses those powers well; Pomerantz names that as a real threat while citing recent bipartisan FERC action as a reason for optimism.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:36:25",
+      "quote": "will FERC use those new powers effectively and responsibly",
+      "concepts": ["Federal Energy Regulatory Commission", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill provides a competitive backstop: if an RTO and incumbent utilities do not step up to build a needed line and competitive developers can, there is a pathway for those developers to build it.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:37:40",
+      "quote": "if an RTO and the incumbent utilities don't step up to build these lines and competitive developers can, then there's a pathway for that to happen",
+      "concepts": ["Competitive Transmission Process", "Merchant Transmission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Pomerantz argues utility resistance, not landowner, conservation or tribal opposition, is the main reason the US has not built regional and interregional transmission in recent decades. This is the view of a utility watchdog, not a neutral finding.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:38:48",
+      "quote": "the big reason we haven't built regional and interregional transmission in the last couple of decades has actually been utility resistance",
+      "concepts": ["Regional Transmission Planning", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interregional lines lower rates by importing power from a cheaper place to a dearer one, and that same price effect is why owners of the expensive local generation lose and oppose the lines even if they would earn on building transmission.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:39:20",
+      "quote": "you're importing electricity from a place where it's cheaper to a place where it's more expensive",
+      "concepts": ["Interregional Transmission Planning", "Transmission Congestion"],
+      "confidence": "high"
+    },
+    {
+      "text": "NextEra gave over $20 million to Mainers for Local Power, most of what the group spent backing a 2021 referendum to ban a line carrying Canadian hydropower to New England; Pomerantz says NextEra owned New England nuclear and gas assets that the power would undercut. The referendum won and courts later overruled it.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:39:52",
+      "quote": "contributed over 20 million dollars to a group called Mainers for Local Power",
+      "concepts": ["Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Entergy committed to join an RTO while facing a DOJ antitrust investigation of alleged anti-competitive transmission practices, choosing MISO and joining in 2013; Pomerantz says MISO planning hours then rose from about 1,000 in 2014 to almost 6,000 by 2018, which he reads as Entergy gumming up the works.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:42:01",
+      "quote": "from a thousand hours to by 2018 almost 6,000 hours",
+      "concepts": ["Regional Transmission Organization", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "MISO approved over $20 billion of regional lines in 2024, all in the Midwest and none in the South where they might compete with Entergy's plants, according to Pomerantz.",
+      "kind": "number",
+      "speaker": "David Pomerantz",
+      "at": "00:42:20",
+      "quote": "MISO approved over 20 billion dollars in regional lines in 2024",
+      "concepts": ["Long Range Transmission Planning", "Midcontinent Independent System Operator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A paper by economist Catherine Hausman, as Pomerantz recalls it, estimated Entergy would lose about $850 million in net revenues if cheaper electricity were imported into its region.",
+      "kind": "number",
+      "speaker": "David Pomerantz",
+      "at": "00:42:45",
+      "quote": "$850 million in net revenues that the company would lose out on",
+      "concepts": ["Transmission Congestion"],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPI reporting showed Entergy coordinating with Mississippi PSC staff and the PSC's outside consultants to push back on MISO long-range planning, and Pomerantz says an undisclosed former Entergy executive attended MISO meetings on its behalf. EPI is the source of the first claim, and both are one-sided.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:43:10",
+      "quote": "Entergy coordinated with the Mississippi PSC staff and the PSC's outside consultants to push back on MISO's long-range planning",
+      "concepts": ["Long Range Transmission Planning", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill as publicly drafted covers Southeastern non-RTO utilities such as Southern Company and Duke, without drawing a distinction from RTO regions: they must do consolidated planning and then align planning with their neighbors.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:47:26",
+      "quote": "It says they have to do consolidated planning and then they have to sync up with their neighbors",
+      "concepts": ["Consolidated Planning Process", "Vertically Integrated Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Southeastern utilities do build transmission, Pomerantz argues, but the local kind, which he says earns high profits, has questionable need and is easier to permit. The bill's distinction therefore targets the mix of spending rather than the amount.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:46:24",
+      "quote": "they build local transmission, right? That enjoys really high profits",
+      "concepts": ["Supplemental Transmission Project", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Q3 2026 Senate disclosures, Southern Company's in-house team alone reported over $3 million of federal lobbying and listed transmission planning, interconnection and permitting, EEI reported $1.6 million and Entergy a little over half a million; disclosures show topics but not positions or per-bill amounts.",
+      "kind": "number",
+      "speaker": "David Pomerantz",
+      "at": "00:47:26",
+      "quote": "spent over three million dollars in the third quarter of this year on federal lobbying",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "New in the bill, a state can refer a utility's local transmission planning to FERC if it finds the projects inefficient or not cost-effective, or that they obstruct regional planning; a joint FERC-state team then investigates and can cut the profit rate on those local lines or issue fines.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:48:31",
+      "quote": "would allow states to refer to FERC, a utility's local transmission planning",
+      "concepts": ["Supplemental Transmission Project", "Federal Energy Regulatory Commission", "Authorized Return on Equity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Pomerantz says investor-owned utility rates have risen faster than inflation while cooperative and municipal rates have risen slower, and he treats that gap as evidence the increases are not simply higher equipment costs. No dataset is cited on air.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:51:20",
+      "quote": "they have not raised rates faster than inflation",
+      "concepts": ["Investor-Owned Utility", "Public Power Utility", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility return decisions compound: a high return on equity secured in one year can still lift profit margins 15 to 20 years later, Pomerantz says, which makes it hard to tie today's profits to a specific regulatory period.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "00:59:40",
+      "quote": "you're still seeing that drive its profit margins up like 15, 20 years later",
+      "concepts": ["Authorized Return on Equity", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pomerantz attributes recent rate growth to needed capital spending for aging infrastructure, storms in the South and wildfires in the West, combined with poor oversight by state commissions and FERC that lets utilities earn full returns on that spending.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "01:01:43",
+      "quote": "really poor regulation at the state level by public utility commissions",
+      "concepts": ["Public Utility Commission", "Energy Affordability", "Storm Cost Recovery"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early 2025 DOJ anti-competitive regulations task force sought comment on laws that protect incumbent electricity providers from competition, which Pomerantz reads as a Republican shift. He adds that utility giving favors Republicans about two to one in most cycles.",
+      "kind": "fact",
+      "speaker": "David Pomerantz",
+      "at": "00:54:08",
+      "quote": "protecting incumbent electric city providers from competition or disruptive innovation",
+      "concepts": ["Natural Monopoly"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pomerantz argues investor-owned utilities hold a ratepayer-subsidized pool of money for politics that almost no other industry has, so counting them out after the current backlash would be a mistake.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "00:57:33",
+      "quote": "a publicly subsidized pool of money of ratepayer money to spend on politics",
+      "concepts": ["Investor-Owned Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pomerantz calls off-grid gas data centers the worst outcome, since they emit heavily, remove any chance of on-grid load lowering rates, and still compete with utilities for turbines and transformers, so they do not fully hold ratepayers harmless.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "01:02:43",
+      "quote": "they're still buying up all the turbines and all the transformers",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because data centers are more speed-sensitive than price-sensitive and utility capital is expensive, some in Virginia, and some hyperscalers in selected cases, propose replacing utility financing of grid investment with data center financing, which removes the utility's return on that capital.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "01:04:51",
+      "quote": "why don't you displace all that utility financing with data center financing",
+      "concepts": ["Large Load Tariff", "Large Load Rate Impact", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bill would let utilities charge data center customers for both the specific transmission their projects cause to be built and the cost of the existing power grid.",
+      "kind": "mechanism",
+      "speaker": "David Pomerantz",
+      "at": "01:05:54",
+      "quote": "but also the cost of the existing power grid",
+      "concepts": ["Cost Causation", "Large Load Rate Impact", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Pomerantz concedes a real time asymmetry in the bill: provisions easing fossil fuel infrastructure could take effect quickly, while its transmission provisions will take longer to produce results.",
+      "kind": "opinion",
+      "speaker": "David Pomerantz",
+      "at": "01:08:03",
+      "quote": "there's an asymmetrical like time horizon issue in the bill",
+      "concepts": ["Bipartisan American Affordability and Jobs Act"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of Americans served by investor-owned electric utilities",
+      "value": "about two-thirds",
+      "unit": "share of US population",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:10:40"
+    },
+    {
+      "metric": "Berkshire Hathaway pipeline group network length",
+      "value": "about 20,000",
+      "unit": "miles of pipe",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:11:40"
+    },
+    {
+      "metric": "Share of US gas consumed moved by Berkshire Hathaway pipelines",
+      "value": "about 15",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:11:40"
+    },
+    {
+      "metric": "Voltage threshold for parallel filing at FERC under the bill",
+      "value": "345",
+      "unit": "kV or more",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:19:40"
+    },
+    {
+      "metric": "Period over which rate-based assets are recovered, as described",
+      "value": "30",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:28:59"
+    },
+    {
+      "metric": "Guaranteed utility return, as described on air",
+      "value": "8 to 12",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:28:59"
+    },
+    {
+      "metric": "NextEra contribution to Mainers for Local Power",
+      "value": "over 20 million",
+      "unit": "USD",
+      "as_of": "2021",
+      "region": "Maine",
+      "speaker": "David Pomerantz",
+      "at": "00:39:52"
+    },
+    {
+      "metric": "MISO transmission planning hours before Entergy's effect",
+      "value": "1,000",
+      "unit": "hours",
+      "as_of": "2014",
+      "region": "MISO",
+      "speaker": "David Pomerantz",
+      "at": "00:42:01"
+    },
+    {
+      "metric": "MISO transmission planning hours after Entergy joined",
+      "value": "almost 6,000",
+      "unit": "hours",
+      "as_of": "2018",
+      "region": "MISO",
+      "speaker": "David Pomerantz",
+      "at": "00:42:01"
+    },
+    {
+      "metric": "MISO regional lines approved",
+      "value": "over 20 billion",
+      "unit": "USD",
+      "as_of": "2024",
+      "region": "MISO Midwest",
+      "speaker": "David Pomerantz",
+      "at": "00:42:20"
+    },
+    {
+      "metric": "Entergy net revenue loss from imported cheaper power, per Hausman as recalled",
+      "value": "850 million",
+      "unit": "USD",
+      "as_of": null,
+      "region": "Entergy service territory",
+      "speaker": "David Pomerantz",
+      "at": "00:42:45"
+    },
+    {
+      "metric": "Southern Company in-house federal lobbying, quarter",
+      "value": "over 3 million",
+      "unit": "USD per quarter",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:47:26"
+    },
+    {
+      "metric": "Edison Electric Institute federal lobbying, quarter",
+      "value": "1.6 million",
+      "unit": "USD per quarter",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:48:31"
+    },
+    {
+      "metric": "Entergy federal lobbying, quarter",
+      "value": "a little over 0.5 million",
+      "unit": "USD per quarter",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:48:31"
+    },
+    {
+      "metric": "Utility political giving to Republicans versus Democrats",
+      "value": "about 2 to 1",
+      "unit": "ratio",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "David Pomerantz",
+      "at": "00:54:08"
+    },
+    {
+      "metric": "Gas demand the administration is expediting in Ohio",
+      "value": "9",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "Ohio",
+      "speaker": "Robinson Meyer",
+      "at": "01:02:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Monopoly first, climate second",
+      "explanation": "Read a utility's stance on climate policy as a function of how it affects the monopoly. Outsiders on both sides over-weight decarbonization as the driver, while the utility will trade acceptance of clean mandates for more ownership of the assets.",
+      "speaker": "David Pomerantz",
+      "at": "00:12:45"
+    },
+    {
+      "name": "Transmission value equals incumbent loss",
+      "explanation": "A line's ratepayer benefit comes from importing cheaper power, so the same price difference measures the revenue loss to whoever owns the expensive local generation. The owner can rationally oppose a line it could also build. Hausman's estimate for Entergy prices one such case.",
+      "speaker": "David Pomerantz",
+      "at": "00:39:20"
+    },
+    {
+      "name": "Spending mix, not spending level",
+      "explanation": "Utilities are not failing to spend on transmission. They spend on local lines that earn returns without threatening their generation, and avoid regional lines that do. Policy that only raises planning output misses this, which is why the bill targets local project selection.",
+      "speaker": "David Pomerantz",
+      "at": "00:49:49"
+    },
+    {
+      "name": "Capex as profit base",
+      "explanation": "Profit is roughly the regulator-set return times the equity-funded capital in rate base, recovered from captive customers over about 30 years, with operating costs passed through. Ordinary firms minimize cost; a utility has reason to prefer capital solutions, so the cheapest fix is often not chosen.",
+      "speaker": "Robinson Meyer",
+      "at": "00:28:59"
+    },
+    {
+      "name": "Shrinking natural monopoly",
+      "explanation": "Split the value chain into generation, transmission, distribution wires, billing and customer relationship, and ask which still meet the natural-monopoly test. Pomerantz suggests perhaps only the distribution wires do, while competition has worked elsewhere.",
+      "speaker": "David Pomerantz",
+      "at": "00:15:53"
+    },
+    {
+      "name": "Lungs versus viewshed",
+      "explanation": "When weighing opposition to a line, compare viewshed harm with the health harm of the coal plants the line would help retire by undercutting their value. It is a way to frame the trade-off rather than dismiss landowner concerns.",
+      "speaker": "David Pomerantz",
+      "at": "00:25:44"
+    },
+    {
+      "name": "Off-grid as failure mode",
+      "explanation": "Off-grid gas campuses fail every party: operators want speed on the grid, utilities want the load, the climate gets the emissions and ratepayers still see equipment and fuel competition. Policy should steer load onto the grid at a price above its fair share.",
+      "speaker": "David Pomerantz",
+      "at": "01:03:49"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Congress will take up the bipartisan permitting reform package in November 2026.",
+      "speaker": "Robinson Meyer",
+      "at": "00:02:05",
+      "quote": "Congress will take up bipartisan permitting reform next month",
+      "deadline": "2026-11-30"
+    },
+    {
+      "text": "Southern Company and Duke Energy will lobby in the coming weeks to be exempted from the bill's planning provisions.",
+      "speaker": "David Pomerantz",
+      "at": "00:45:22",
+      "quote": "Southern Company and Duke Energy, I expect will try to get themselves exempted",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Investor-owned utilities will keep seeking rate and bill increases for at least the next couple of years and so keep running into political trouble.",
+      "speaker": "David Pomerantz",
+      "at": "00:56:14",
+      "quote": "they're gonna keep getting themselves into trouble politically by going for rate increases and bill increases",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "If the bill passes, utilities will still work to subvert its transmission reforms, opening a new series of fights rather than ending the matter.",
+      "speaker": "David Pomerantz",
+      "at": "01:10:07",
+      "quote": "That will open a whole series of new fights",
+      "deadline": null
+    },
+    {
+      "text": "More regional transmission would eventually cause coal plants to shut down by undercutting their value.",
+      "speaker": "David Pomerantz",
+      "at": "00:25:44",
+      "quote": "allows coal plants to shut down, which it would in the long run",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Main cause of stalled transmission",
+      "position": "Utility resistance, not landowner, conservation or tribal opposition, is the main reason regional and interregional lines have not been built.",
+      "against": "The common permitting-debate framing that centers on local and landowner opposition.",
+      "speaker": "David Pomerantz",
+      "at": "00:38:48"
+    },
+    {
+      "topic": "Value of regional transmission in the Southeast",
+      "position": "The Southeast needs regional planning, and Southern Company's claim otherwise protects its position.",
+      "against": "Southern Company's decade-long position at FERC that regional transmission adds no new value to the Southeast.",
+      "speaker": "David Pomerantz",
+      "at": "00:44:20"
+    },
+    {
+      "topic": "Greed as the explanation for rate increases",
+      "position": "Greed should be roughly constant over time, so something specific must explain why rates outran inflation only recently.",
+      "against": "Pomerantz's corporate-greed account of investor-owned utility rate increases.",
+      "speaker": "Robinson Meyer",
+      "at": "00:58:37"
+    },
+    {
+      "topic": "Whether ratepayer anger will fade",
+      "position": "Affordability anger will not fade after the election, because bills are forcing households into hard choices.",
+      "against": "The Eversource CEO's reported reassurance to investors that governors' criticism will blow over after the election.",
+      "speaker": "David Pomerantz",
+      "at": "00:57:33"
+    },
+    {
+      "topic": "Bill's effect on data centers",
+      "position": "Making the grid easier to join while charging data centers more is progress, and it can coexist with supporting a moratorium.",
+      "against": "Opponents who judge the bill as a giveaway because they want to stop all data centers.",
+      "speaker": "David Pomerantz",
+      "at": "01:05:54"
+    }
+  ],
+  "concepts": [
+    "Backstop Siting Authority",
+    "Regional Transmission Planning",
+    "Interregional Transmission Planning",
+    "Consolidated Planning Process",
+    "Regional Transmission Organization",
+    "Competitive Transmission Process",
+    "Multi-Value Project",
+    "Long Range Transmission Planning",
+    "Transmission Cost Allocation",
+    "Supplemental Transmission Project",
+    "Reconductoring",
+    "Advanced Conductor",
+    "Grid-Enhancing Technology",
+    "Natural Monopoly",
+    "Investor-Owned Utility",
+    "Public Power Utility",
+    "Electric Cooperative",
+    "Vertically Integrated Utility",
+    "Utility Holding Company",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Averch-Johnson Effect",
+    "Prudence Review",
+    "Energy Affordability",
+    "Off-Grid Data Center",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Data Center Moratorium",
+    "Cost Causation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Local Transmission Referral",
+      "definition": "A proposed mechanism in the Bipartisan American Affordability and Jobs Act letting a state refer a utility's local transmission planning to FERC for joint investigation, with possible return cuts or fines if projects are inefficient or obstruct regional planning.",
+      "aliases": ["state referral to FERC", "local transmission planning referral"]
+    },
+    {
+      "name": "Incumbent Transmission Obstruction",
+      "definition": "Opposition by a utility to regional or interregional lines because imported cheaper power would undercut its generation or monopoly, even when it could profit from building transmission.",
+      "aliases": ["utility transmission obstruction", "utility opposition to regional transmission"]
+    }
+  ],
+  "entities": [
+    { "name": "Bipartisan American Affordability and Jobs Act", "kind": "law" },
+    { "name": "Natural Gas Act", "kind": "law" },
+    { "name": "National Environmental Policy Act", "kind": "law" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Department of Justice Antitrust Division", "kind": "agency" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Energy and Policy Institute", "kind": "organization" },
+    { "name": "Natural Resources Defense Council", "kind": "organization" },
+    { "name": "Edison Electric Institute", "kind": "organization" },
+    { "name": "Mainers for Local Power", "kind": "organization" },
+    { "name": "Entergy", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "NextEra Energy", "kind": "company" },
+    { "name": "Florida Power & Light", "kind": "company" },
+    { "name": "Berkshire Hathaway Energy", "kind": "company" },
+    { "name": "Eversource Energy", "kind": "company" },
+    { "name": "New England Clean Energy Connect", "kind": "event" },
+    { "name": "David Pomerantz", "kind": "person" },
+    { "name": "Catherine Hausman", "kind": "person" },
+    { "name": "John Podesta", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Paper on what transmission lines would cost Entergy in net revenues",
+      "author": "Catherine Hausman",
+      "at": "00:42:45"
+    },
+    {
+      "kind": "report",
+      "title": "Energy and Policy Institute reporting on Entergy's coordination with Mississippi PSC staff on MISO planning",
+      "author": "Energy and Policy Institute",
+      "at": "00:43:10"
+    },
+    {
+      "kind": "other",
+      "title": "DOJ Anti-Competitive Regulations Task Force request for comment",
+      "author": "US Department of Justice",
+      "at": "00:53:06"
+    },
+    {
+      "kind": "dataset",
+      "title": "Senate lobbying disclosures, Q3 2026",
+      "author": "US Senate",
+      "at": "00:47:26"
+    }
+  ],
+  "open_questions": [
+    "Will FERC use new transmission planning and backstop powers effectively, and would a later commission do the same?",
+    "Will the Southeastern non-RTO utilities win an exemption from the bill's planning provisions?",
+    "Does the decline in utility political clout outlast the 2026 midterms if the bill fails?",
+    "Will the local transmission referral survive utility lobbying, and would states like Georgia or Louisiana whose regulators are close to utilities actually use it?",
+    "How much of the investor-owned versus public power rate gap is explained by returns rather than by regional capital needs?",
+    "How long will transmission benefits lag the fossil infrastructure provisions, and what does that do to net emissions?",
+    "Should natural monopoly status still extend to transmission and billing, or only to distribution wires?"
+  ]
+}

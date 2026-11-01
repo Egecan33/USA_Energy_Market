@@ -1,0 +1,545 @@
+---
+id: piyasa-haritasi
+track: gecis
+title: "Yedi piyasa ve RTO dışındaki bölgeler"
+minutes: 20
+status: taslak
+as_of: 2026-11-01
+labs: []
+sources:
+  - title: "MISO IMM, 2025 State of the Market Report"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    section: "LMP tanımı; PRA ve demand curve; all-in price s. 7, 30; Temmuz 2026"
+  - title: "ISO-NE External Market Monitor, 2025 Report"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
+    section: "All-in price tanımı; kapasite fiyatları; Haziran 2026"
+  - title: "ERCOT IMM, 2025 State of the Market Report"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    section: "§V.E kıtlık fiyatı, PNM ve SWCAP; all-in price s. 23, 25; Haziran 2026"
+  - title: "NYISO MMU, 2025 State of the Market Report"
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
+    section: "Table 9 spot fiyatlar; Appendix VI ICAP yapısı; Mayıs 2026"
+  - title: "SPP MMU, 2025 Annual State of the Market Report"
+    url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
+    section: "s. 14, 157; 2025 enerji fiyatı ve all-in"
+  - title: "PJM, 2028/2029 Base Residual Auction Report, 2026-07-14"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    section: "Temizlenen fiyat, FPR 0.9401, 6,831 MW açık, FRR"
+  - title: "PJM Manual 18: PJM Capacity Market"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
+    section: "§1.2.1 Locational Reliability Charge, §2.1.4 FPR, §7.5 günlük yükümlülük"
+  - title: "PJM Manual 11: Energy and Ancillary Services Market Operations"
+    url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
+    section: "Day-ahead takvimi ve real-time dispatch"
+  - title: "PJM, 2029/2030 parameters report"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
+    section: "Collar, referans kaynak katsayısı 0.79'dan 0.76'ya"
+  - title: "PJM, 2029/2030 parameters workbook"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
+    section: "FPR 0.9232, UCAP katsayısı 0.7668; 2026-10-26 güncellemesi"
+  - title: "PJM, RPM auction schedule"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx"
+    section: "2029/30 BRA penceresi, 9-15 Aralık 2026"
+  - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
+    section: "Kapasite $19.61/MWh, total wholesale cost $114.50/MWh, s. 5, 29"
+  - title: "ISO-NE IMM, markets primer"
+    url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
+    section: "LMP bileşenleri"
+  - title: "ISO-NE key stats"
+    url: "https://www.iso-ne.com/about/key-stats/"
+    section: "2025 enerji 117,744 GWh, zirve 28,130 MW"
+  - title: "EIA, Today in Energy, 2026 peak loads"
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=68305"
+    section: "SPP 58.0 GW, CAISO 51.1 GW rekoru"
+  - title: "MISO, 2026 Planning Resource Auction Results, 2026-04-28"
+    url: "https://cdn.misoenergy.org/2026%20Planning%20Resource%20Auction%20Results754649.pdf"
+    section: "Mevsimlik sonuçlar"
+  - title: "Enel North America, MISO 2026-2027 capacity auction results"
+    url: "https://www.enelnorthamerica.com/insights/blogs/miso-2026-2027-capacity-auction-results"
+    section: "İkincil kaynak: gün ağırlıklı yıllık değer"
+  - title: "NYISO Market Services Tariff"
+    url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
+    section: "§5.14.1.2, §5.14.1.2.1 ICAP demand curve, §17.1.1 LBMP; 2026-08-25 ve 2026-09-16 yürürlük başlıkları"
+  - title: "ISO-NE Market Rule 1, Section III.13"
+    url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
+    section: "III.13.7.2.3 Capacity Balancing Ratio, III.13.7.2.5 ödeme oranı"
+  - title: "FERC, ISO-NE Capacity Auction Reforms emri, 194 FERC ¶ 61,249, 2026-03-30"
+    url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
+    section: "ER26-925-000, prompt Annual Capacity Auction"
+  - title: "16 TAC §25.509, PUCT Substantive Rule"
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509"
+    section: "Peaking operating cost, peaker net margin, offer cap"
+  - title: "SPP, Resource Adequacy Workbook Instruction Manual v11, 2025-12-05"
+    url: "https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx"
+    section: "NPD, RAR ve deficiency tanımları"
+  - title: "SPP Fast Facts"
+    url: "https://www.spp.org/about-us/fast-facts/"
+    section: "2025 enerji ve Haziran 2025 accredited capacity karışımı"
+  - title: "SPP, RTO Expansion"
+    url: "https://www.spp.org/western-services/rto-expansion/"
+    section: "2026-04-01 Batı genişlemesi, yedi eyalet"
+  - title: "SPP, WEIS"
+    url: "https://www.spp.org/western-services/weis/"
+    section: "2026-04-01 itibarıyla kapatıldı"
+  - title: "SPP, Markets+"
+    url: "https://www.spp.org/western-services/marketsplus/"
+    section: "Phase Two, Ekim 2027 hedefi"
+  - title: "Utility Dive, SPP Western balancing area resource adequacy, 2026-09-28"
+    url: "https://www.utilitydive.com/news/spp-resource-adequacy-western-balancing-area-baa-ferc/831482/"
+    section: "İkincil kaynak: 2027-06-01'e kadar RA şartı yok"
+  - title: "Analysis Group, CAISO resource adequacy construct, 2025-10-29"
+    url: "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/sacmstf/2025/20251029/20251029-item-02---analysis-group-education-on-caiso-resource-adequacy-construct---presentation.pdf"
+    section: "İkincil kaynak: LSE sözleşmeleri, yerel düzenleyiciler"
+  - title: "CPUC, Track 3 fact sheet, R.23-10-011"
+    url: "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/oga-fact-sheet-on-track-3-decision-final.pdf"
+    section: "Yalnız arama özeti: PRM yüzde 17'den 18'e, 2026 ve 2027"
+  - title: "BPA, proposed decision to join Markets+, 2026-03-16"
+    url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/2026/bpa-proposed-decision-to-join-Markets-plus-letter-031626.pdf"
+    section: "Wave 1 ve Wave 2 listeleri, WEIM çıkış planı"
+  - title: "BPA, 2025 Day-Ahead Market policy, 2025-05-09"
+    url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf"
+    section: "EDAM ve Markets+ tasarım farkları, WEIM üyeliği"
+  - title: "BPA, Day-Ahead Market projesi"
+    url: "https://www.bpa.gov/learn-and-participate/projects/day-ahead-market"
+    section: "Kavulla incelemesi, yıl sonundan önce taslak"
+  - title: "RTO Insider, BPA to issue draft day-ahead market decision in early December, 2026-10-30"
+    url: "https://www.rtoinsider.com/150279-bpa-to-issue-draft-day-ahead-market-decision-in-early-december/"
+    section: "Yalnız açık özet okundu: taslak Aralık başı, nihai karar Şubat 2027"
+  - title: "Utility Dive, EDAM is solid and stable so far, 2026-05-07"
+    url: "https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/"
+    section: "İkincil kaynak: 2026-05-01 PacifiCorp ile başlangıç"
+  - title: "RTO Insider, PGE EDAM entry, 2026-10-01"
+    url: "https://www.rtoinsider.com/147173-pge-edam-entry-smooth-huge-opportunities"
+    section: "Yalnız açık özet okundu: 2026-10-01 PGE girişi"
+  - title: "BPA, Day-Ahead Market readiness workshop, 2026-03-12"
+    url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/2026/20260312-dam-readiness-workshop-presentation.pdf"
+    section: "WRAP bağlayıcı işletme takvimi"
+  - title: "Utility Dive, BPA, Markets+, EDAM and Kavulla, 2026-09-08"
+    url: "https://www.utilitydive.com/news/bpa-bonneville-markets-plus-caiso-edam-kavulla/829789/"
+    section: "İkincil kaynak: Kavulla incelemesi, BPA'nın payı"
+  - title: "Utility Dive, Nevada PUC and NV Energy EDAM plan, 2026-04-06"
+    url: "https://www.utilitydive.com/news/nevada-puc-nv-energy-caiso-edam-day-ahead-market/816690/"
+    section: "İkincil kaynak: EDAM kuyruğu"
+  - title: "REglobal, New US Western grid: EDAM and Markets+"
+    url: "https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/"
+    section: "İkincil kaynak: EDAM kuyruğu, platform farkı"
+  - title: "SEEM Market Rules"
+    url: "https://southeastenergymarket.com/wp-content/uploads/SEEM-Market-Rules-1.pdf"
+    section: "IV.C fiyat kuralı, V raporlar, VI.A saklama; Mayıs 2024 PDF"
+  - title: "SEEM Business Practices Manual"
+    url: "https://southeastenergymarket.com/wp-content/uploads/SEEM-Business-Practices-Manual.pdf"
+    section: "3.6.1 zamanlama"
+  - title: "SEEM, 2025 Annual Report"
+    url: "https://southeastenergymarket.com/wp-content/uploads/2025-Annual-Report.pdf"
+    section: "Bağımsız denetçi: 2025 hacmi, fiyat aralığı, başarısız eşleşmeler"
+  - title: "SEEM, FERC Accepts Settlement"
+    url: "https://southeastenergymarket.com/wp-content/uploads/FERC-Accepts-Southeast-Energy-Exchange-Market-Settlement.pdf"
+    section: "2026-01-05 kabul, saatlik ortalama fiyat yayımı"
+  - title: "SEEM FAQ"
+    url: "https://southeastenergymarket.com/faq/"
+    section: "Ürün, başlangıç tarihi, üçüncü taraf yönetici"
+  - title: "WRI, Southeast Energy Market missed cost savings"
+    url: "https://www.wri.org/technical-perspectives/southeast-energy-market-missed-cost-savings"
+    section: "İkincil kaynak: saatlik ortalama fiyatın yayımı başladı"
+  - title: "EIA, Wholesale Electricity and Natural Gas Market Data"
+    url: "https://www.eia.gov/electricity/wholesale/"
+    section: "ICE hub listesi, iki haftada bir güncelleme"
+  - title: "EIA, ice_electric-2026.xlsx"
+    url: "https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx"
+    section: "İşlem tarihi 2025-12-26 ile 2026-10-27 arası"
+  - title: "EIA-930 BALANCE, Temmuz-Aralık 2026"
+    url: "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv"
+    section: "2026-11-01 15:42 UTC anlık görüntüsü"
+  - title: "EIA-930 Reference Tables"
+    url: "https://www.eia.gov/electricity/930-content/EIA930_Reference_Tables.xlsx"
+    section: "BA kodları, CISO notu, 2026-04-01 kod değişiklikleri"
+  - title: "18 CFR 35.10b, Electric Quarterly Reports"
+    url: "https://www.law.cornell.edu/cfr/text/18/35.10b"
+    section: "Son tarihler; Order 917 ile yeni tarihler henüz uygulanmıyor"
+  - title: "FERC Order 917, Federal Register, 2026-03-24"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm"
+    section: "P 64, EQR tarih değişikliğinin ertelenmesi"
+  - title: "16 U.S.C. § 824t, Market transparency rules"
+    url: "https://www.law.cornell.edu/uscode/text/16/824t"
+    section: "(f) ERCOT istisnası"
+  - title: "PUDL, FERC EQR veri sayfası"
+    url: "https://catalystcoop-pudl.readthedocs.io/en/latest/data_sources/ferceqr.html"
+    section: "İkincil kaynak: tablo adları, boyut, revizyon"
+  - title: "BPA Transmission Operations, Wind and load data"
+    url: "https://transmission.bpa.gov/Business/Operations/Wind/default.aspx"
+    section: "baltwg.txt, twndbspt.txt; 2026-11-01'de okundu"
+quiz:
+  - q: "New York City spot kapasite fiyatı 2025/26 için $10.98/kW-month ortalamıştır. Bu fiyat $/MW-day cinsinden kaç eder?"
+    choices: ["$131.76", "$329.40", "$360.99", "$366.00"]
+    answer: 2
+    why: "Bir yılda 12 ay, 365 gün vardır, 1 MW da 1,000 kW eder: 10.98 × 12,000 / 365 = 360.99. Ayı 30 gün sayarsan 366.00 çıkar, yani yüzde 1.4 hata yaparsın. 131.76 aynı fiyatın $/kW-yr karşılığıdır. 329.40 ise yanlış yönde çarpımdır."
+  - q: "Bir kapasite fiyatı $300/MW-day, F = 1. Yük faktörü yüzde 50 olan müşteri için bu kaç $/MWh eder?"
+    choices: ["$12.50", "$20.83", "$25.00", "$50.00"]
+    answer: 2
+    why: "c = 365 × 300 / (8,760 × 0.50) = 25.00. Fiyat zirve MW üzerinden ödenir, enerjiye bölününce yük faktörü paydaya girer. Aynı müşteri yüzde 100 yük faktörüyle 12.50 öder. Düz yükün MWh başına kapasite maliyeti bu yüzden düşüktür."
+  - q: "SEEM'de bid $50, offer $38. Satıcının kaybı $1.20, alıcının kaybı $0.40. Energy Exchange Price kaçtır ve iki tarafın kazancı nasıl bölünür?"
+    choices: ["$44.00; satıcı 4.80, alıcı 5.60", "$44.40; ikisi de 5.20", "$44.80; satıcı 5.60, alıcı 4.80", "$38.00; bütün kazanç alıcının"]
+    answer: 1
+    why: "Fiyat (50 + 38) / 2 + ½ × (1.20 - 0.40) = 44.40. Satıcı kaybını ödeyince 43.20 alır, 38'e göre 5.20 kazanır. Alıcı kaybıyla 44.80 öder, 50'ye göre 5.20 kazanır. Toplam 10.40, spread 12 eksi kayıplar 1.60'a eşittir. Pay-as-clear değildir, her eşleşmenin kendi fiyatı vardır."
+  - q: "PJM H1 2026 için $114.50/MWh, MISO 2025 için yaklaşık $53/MWh, ERCOT 2025 için yaklaşık $38/MWh yayımlar. Doğru okuma hangisi?"
+    choices: ["PJM en pahalı, ERCOT en ucuz piyasadır", "Sıralama yapılamaz: dönemler farklı, PJM rakamı iletimi içerir, ERCOT'ta kapasite kalemi yoktur", "Üçü de all-in price'tır ama para birimleri farklıdır", "ERCOT rakamına kapasite eklersen PJM'e eşit olur"]
+    answer: 1
+    why: "MISO ve ERCOT rakamları iletim ve dağıtımı dışlayan all-in price'tır. PJM'in rakamı iletimi de içeren total wholesale cost'tur ve Winter Storm Fern'in etkilediği bir yarıyılı kapsar. ERCOT'ta kapasite ürünü olmadığı için fark tasarımdan da gelir. Karşılaştırmadan önce tanımı ve dönemi eşitlemek gerekir."
+  - q: "PacifiCorp 2026-05-01'de EDAM'a girdi. Bu giriş için hangisi doğrudur?"
+    choices: ["PacifiCorp artık CAISO'nun RTO üyesidir ve iletimini CAISO işletir", "EDAM bir capacity market'tir, yeterliliği müzayedeyle satın alır", "EDAM bir day-ahead katmanıdır; ortak RA ölçütü yoktur, yeterliliği resource sufficiency testi sınar", "EDAM WEIM'in yerini alır, WEIM kapanır"]
+    answer: 2
+    why: "EDAM ve Markets+ day-ahead katmanıdır, RTO ya da capacity market değildir. Yönetim bugün CAISO Board ve WEM Governing Body'dedir. EDAM'da resource sufficiency testi vardır, ceza Assistance Energy Transfers üzerinden işler. EDAM katılımcısı WEIM'de de kalmak zorundadır."
+---
+
+ABD'de tek bir elektrik piyasası yoktur. Yedi organize piyasa vardır: PJM, MISO, ERCOT, CAISO, SPP, NYISO ve ISO-NE. Her birini bir RTO (Regional Transmission Organization) ya da ISO (Independent System Operator) işletir. Bu kurum bir bölgenin şebekesini ve toptan piyasasını birlikte yürütür. Yedisi de enerjiyi LMP (locational marginal price, bir düğümdeki bir sonraki megavatın değeri) ile fiyatlar. Asıl ayrım güvenilirliğin parasını kimin, nasıl ödediğidir. Güneydoğu'da merkezi piyasa yoktur, Batı'nın geri kalanı hangi piyasaya gireceğini seçmektedir. Aynı veri merkezi yükü bu yüzden PJM'de kapasite fiyatı krizi, Teksas'ta bağlantı kuyruğu kavgası, Carolina'larda tarife davası olur. Bu ders haritayı çizer ve yedi piyasanın fiyatını aynı cetvele koyan hesapları verir.
+
+## Nasıl çalışır
+
+### Ortak makine
+
+Yedi piyasanın enerji tarafı aynı mantıkla çalışır. Day-ahead piyasası ertesi günün programını kurar. Real-time dispatch her beş dakikada çalışır ve sapmaları fiyatlar. PJM'de teklifler bir gün önce 11:00'de kapanır, sonuçlar 13:30 civarında çıkar. Öteki RTO'ların saatleri farklıdır, iki ayaklı uzlaştırma (two-settlement) aynıdır.
+
+Şebeke kısıtı bağlanınca düğüm fiyatları ayrılır. Yükün ödediği para üreticinin aldığından fazla olur. Bu farka congestion rent denir. Rent, ERCOT'ta CRR (congestion revenue right), başka yerlerde FTR (financial transmission right) sahiplerine gider. Bu yapı her yerde vardır. Farklar takvimde, fiyat düğümlerinin adında ve kapasite tarafındadır.
+
+### Yedi piyasa, güvenilirliğin yedi yolu
+
+Resource adequacy, zirvede yetecek kaynağın önceden garanti edilmesidir. UCAP (unforced capacity) bir kaynağın arıza ve performansa göre düzeltilmiş, yani accredited MW değeridir. ICAP (installed capacity) düzeltilmemiş kurulu MW'tır. LSE (load-serving entity) son kullanıcıya elektrik sağlayan tedarikçidir.
+
+| Piyasa | Alan, tarihli | Güvenilirlik nasıl ödenir | Son durum |
+|---|---|---|---|
+| PJM | 13 eyalet ve D.C. | İleri kapasite müzayedesi (RPM, Reliability Pricing Model). Normalde 3 yıldan fazla önce, son ikisi yaklaşık 23 ay önce çalıştı. LSE, Fixed Resource Requirement (FRR) ile çıkıp kendi kaynağını gösterebilir | 2028/29 \$325.00/MW-day UCAP, tavanda. Hedefin 6,831 MW altında kaldı. Sonraki pencere 9-15 Aralık 2026, sonuç 22 Aralık |
+| MISO | Montana, Michigan ve Louisiana arası, 10 bölge, 2025 ortalama yük yaklaşık 78 GW | LSE, tarifenin Module E şartını ikili sözleşme, öz üretim ya da prompt mevsimsel Planning Resource Auction ile karşılar | 2026/27 yaz \$424.30, yıllık \$126.19/MW-day. Marjinal Direct Loss of Load accreditation 2028/29 için planlı |
+| NYISO | New York, dört kapasite bölgesi | Aylık spot, demand curve ile. Yanında altı aylık strip ve aylık forward müzayedeler | 2025/26 NYC \$10.98, öteki bölgeler \$4.28/kW-month |
+| ISO-NE | Altı eyalet, tüm zamanların zirvesi 28,130 MW | İleri müzayede kalkıyor, prompt Annual Capacity Auction geliyor. Asıl teşvik Pay-for-Performance'tadır | Son ileri müzayede Şubat 2024, 2027/28 için \$3.58/kW-month. İlk prompt müzayede Mayıs 2028 |
+| ERCOT | Teksas talebinin yaklaşık yüzde 90'ı, 27 milyondan fazla müşteri | Kapasite ürünü yok. Yatırım sinyali enerji ve reserve fiyatından gelir | Offer cap \$5,000/MWh. Real-time co-optimization 2025-12-05'te başladı |
+| CAISO | California; EDAM ve WEIM'in işletmecisi. Rekor yük 51.1 GW, 2022-09-06 | LSE'ler ikili sözleşmeyle zirve artı planning reserve margin (PRM) kadar kaynak alır. Kuralı CPUC gibi yerel düzenleyiciler koyar | Yayımlanan clearing price yok |
+| SPP | 17 eyalet, 2026-04-01'den beri iki interconnection. Zirve 58.0 GW, 2026-07-27 | Her LRE (Load Responsible Entity) mevsimlik yeterlilik testine girer, açığı için deficiency payment öder | Müzayede yok. Batı alanında 2027-06-01'e kadar RA şartı yok |
+
+Tablo üç modele iner. PJM, MISO, NYISO ve ISO-NE'de müzayede kapasiteye fiyat koyar. CAISO ve SPP'de yükümlülük vardır, yayımlanan fiyat yoktur. ERCOT'ta kapasite ürünü yoktur. Yatırımcı enerji ve reserve gelirine, özellikle kıtlık saatlerine bakar.
+
+### Batı: üst üste binen katmanlar
+
+Batı'da piyasa RTO sınırıyla bitmez. Balancing authority (BA), kendi alanında üretim ve tüketimi dengede tutmakla yükümlü kurumdur. Bir BA dışarıdaki bir katmana girerken BA olarak kalır.
+
+| Katman | Ne yapar | Durum, 2026-11-01 |
+|---|---|---|
+| WEIM | CAISO'nun gerçek zaman dengesizlik piyasası | 2014'ten beri çalışıyor. Mayıs 2025'te 21 BA vardı. BPA 2022-05-03'te girdi |
+| EDAM | CAISO platformunda day-ahead piyasası. Katılımcı WEIM'de de olmak zorundadır | 2026-05-01'de PacifiCorp ile başladı, PGE 2026-10-01'de girdi. 2027: BANC, LADWP, PNM, TID. 2028: IID, NV Energy, PowerWatch. Idaho Power niyet bildirdi, imzalı anlaşma yok |
+| Markets+ | SPP'nin ayrı day-ahead ve real-time piyasası, yeni platform | Canlı değil, veri yok. Wave 1 hedefi 2027-10-01: APS, SRP, TEP, Powerex, Xcel Colorado (liste Mart 2026 tarihli). Wave 2 2028-10-01 |
+| SPP RTO West | Tam RTO, yedi eyalet: AZ, CO, MT, NE, NM, UT, WY | 2026-04-01'de başladı. Eski WEIS aynı gün kapandı |
+| WRAP | Western Power Pool'un kaynak yeterliliği programı | BPA planına göre bağlayıcı işletme Kasım 2027, 2027/28 sezonu |
+| İkili hub'lar | Mid-C ve Palo Verde'de bire bir ticaret | Saatlik kamu fiyatı yok |
+
+BPA (Bonneville Power Administration) iki day-ahead piyasası arasındaki kararı belirleyecek oyuncudur. Federal bir kurumdur, Kuzeybatı gücünün yaklaşık üçte birini sağlar. Mart 2026 önerisi Wave 2 ile Markets+'a girmek ve WEIM'den Ekim 2027 civarında çıkmaktı. Yeni yönetici Travis Kavulla bunu yeniden inceliyor. Taslak karar Aralık 2026 başında, nihai karar Şubat 2027'de bekleniyor. Bu takvim RTO Insider'ın açık özetine dayanır.
+
+EDAM ve Markets+ capacity market değildir. EDAM'da ortak RA ölçütü yoktur, resource sufficiency testi vardır. Markets+ teklif zorunluluğunu WRAP'a bağlar. Bu fark BPA'nın 2025 politika belgesindedir.
+
+### Güneydoğu: merkezi fiyat yok
+
+Güneydoğu'da dikey bütünleşik şirketler (Southern, Duke, TVA gibi) kendi santrallerini kendileri dağıtır. Yatırım kararı IRP (integrated resource plan) ve eyalet tarife davasıyla alınır. Bu nedenle hiçbir clearing price, hiçbir LMP yoktur. İletimi her sağlayıcı kendi tarifesine göre satar ve ATC'yi (available transfer capability) FERC OASIS sitesinde yayımlar.
+
+SEEM (Southeast Energy Exchange Market) bu boşluğu kısmen doldurur, ama bir RTO değildir. Kullanılmayan iletim üzerinden 15 dakikalık, firm olmayan (non-firm) enerji eşleştiren bir platformdur. Asgari miktar 4 MW'tır, Kasım 2022'de başladı. İletim bedeli \$0/MWh, kayıplar ayrıdır. Teklifler teslimattan 7 gün ile 15 dakika önce arasında girilir. Merkezi dispatch yoktur.
+
+SEEM'in sitesi yaklaşık 23 kurum, 12 eyaletin bir kısmı, yazın 180,000 MW'tan fazla kapasite ve 36 milyondan fazla müşteri verir. Bu sayfa tarihsizdir, altbilgisi 2022'dir.
+
+### Kalan bölgeler
+
+Alaska, Hawaii ve Porto Riko'da organize piyasa yoktur. EIA-930 bölgelerinin de dışındadırlar. Bu bölgeler için elde EIA-860 ve EIA-923 kalır. ABD geneli bir rapor bu sınırı belirtmelidir.
+
+### Şu an değişenler
+
+- **ISO-NE:** FERC prompt reformu CAR-PD'yi 2026-03-30'da ER26-925 dosyasında kabul etti. Mevsimsel ve accreditation aşaması CAR-SA henüz önerilme aşamasındadır, FERC başvurusu 2026 sonuna kadar bekleniyor.
+- **PJM:** FERC 15 yıllık backstop alımını 2026-09-29'da kabul etti, 2027-02-28'e kadar askıya aldı. PJM 2026-10-29'da değiştirilmiş başvuru yaptı. Hesabı kapasite dersindedir.
+- **MISO:** Dikey demand curve 2025/26 müzayedesinde eğimli Reliability-Based Demand Curve ile değişti.
+- **SEEM:** FERC 2026-01-05'te bir uzlaşmayı kabul etti. SEEM bir önceki saatin ortalama fiyatını yayımlayacaktır. WRI bunun başladığını yazıyor, biz canlı akışı görmedik.
+
+## Hesap
+
+### Ortak enerji hesabı
+
+::: formul
+$$p_{n} = \lambda - \sum_{k} \phi_{n,k}\,\mu_{k} + \ell_{n}$$
+
+$$S = q_{1}\,p_{1} + \left(q_{2} - q_{1}\right) p_{2}$$
+:::
+
+| Terim | Anlam | Birim |
+|---|---|---|
+| $p_n$ | $n$ düğümünün fiyatı | \$/MWh |
+| $\lambda$ | Referans baradaki enerji fiyatı | \$/MWh |
+| $\phi_{n,k}$ | $n$'ye verilen ve referansta çekilen 1 MW'ın $k$ kısıtına yüklediği akış | MW/MW |
+| $\mu_k$ | $k$ kısıtının gölge fiyatı, kısıt bağlamazsa sıfır | \$/MWh |
+| $\ell_n$ | Marjinal kayıp terimi | \$/MWh |
+| $S$ | İki ayağın toplam nakdi | \$ |
+| $q_1$, $p_1$ | Day-ahead temizlenen miktar ve fiyat | MWh, \$/MWh |
+| $q_2$, $p_2$ | Ölçülen miktar ve real-time fiyat | MWh, \$/MWh |
+
+Kaynak: LMP için ISO-NE IMM primer'ı, PJM takvimi için Manual 11, NYISO için MST §17.1.1.
+
+Piyasalar bu formülü farklı yazar ve yayımlar:
+
+| Piyasa | Fark |
+|---|---|
+| NYISO | Adı LBMP'dir. Ham dosyadaki congestion sütununda negatif sayı daha yüksek fiyat demektir |
+| MISO | Dosyada `LMP`, `MCC`, `MLC` satırları vardır. Enerji bileşeni `LMP - MCC - MLC` ile bulunur |
+| ERCOT | Real-time uzlaştırma fiyatı SCED (dispatch motoru) LMP'lerinin 15 dakikalık zaman ağırlıklı ortalamasıdır, adder'lar eklenir |
+| CAISO | Dördüncü bileşen vardır: `MGHG`. LMP = `MCE` + `MCC` + `MCL` + `MGHG`. Bu toplam veriyle sınanamadı |
+
+### Kapasiteyi ortak cetvele koymak
+
+Her piyasa kendi biriminde yayımlar. PJM ve MISO \$/MW-day, NYISO ve ISO-NE \$/kW-month kullanır. Karşılaştırma üç dönüşümle yapılır.
+
+::: formul
+$$P_{\text{day}} = P_{\text{month}} \times \frac{12 \times 1000}{365} \approx 32.88\,P_{\text{month}}$$
+
+$$P_{\text{year}} = \frac{365\,P_{\text{day}}}{1000}$$
+
+$$\bar{Z} = \frac{\sum_{s} d_{s}\,Z_{s}}{\sum_{s} d_{s}}$$
+
+$$c = \frac{365\,Z\,F}{8760\,h}$$
+:::
+
+| Terim | Anlam | Birim | Kaynak |
+|---|---|---|---|
+| $P_{\text{month}}$ | Aylık fiyat | \$/kW-month | NYISO MMU Table 9, ISO-NE EMM |
+| $P_{\text{day}}$ | Günlük fiyat | \$/MW-day | PJM BRA raporu |
+| $P_{\text{year}}$ | Yıllık fiyat | \$/kW-yr | Hesap |
+| $\bar{Z}$ | Gün ağırlıklı yıllık fiyat | \$/MW-day | Enel, MISO sonuçları |
+| $Z_s$ | $s$ mevsiminin fiyatı | \$/MW-day | MISO PRA sonuçları |
+| $d_s$ | $s$ mevsiminin gün sayısı | gün | 2026/27: 92, 91, 90, 92 |
+| $c$ | Kapasitenin enerji başına örtük maliyeti | \$/MWh | PJM Manual 18 §7.5'ten türetilir |
+| $Z$ | Bölgesel kapasite fiyatı | \$/MW-day | PJM BRA raporu |
+| $F$ | Forecast Pool Requirement, zirve MW başına UCAP | MW/MW | PJM Manual 18 §2.1.4 |
+| $h$ | Müşterinin yük faktörü | oran | Varsayım |
+
+$F$ PJM'in parametresidir. Bu derste öteki piyasalar için karşılığı verilmez, $F = 1$ alınır. Yani çapraz tablo 1 zirve MW için değil, 1 MW accredited kapasite için hesaplanır.
+
+::: dikkat
+\$/MW-day aynı birim gibi görünür, ama aynı malı ölçmez. Her piyasa kendi accredited MW'ını kullanır. PJM'de havuz accreditation katsayısı bir yılda 0.7834'ten 0.7668'e düştü. NYISO demand curve'ü ICAP ile yazar, PJM ve MISO UCAP ile. Bu cetvel büyüklük mertebesini karşılaştırır, aynı güvenilirlik değerini değil.
+:::
+
+### Yedi piyasanın kendi denklemi
+
+Her satır, o piyasanın güvenilirlik parasını üreten çekirdek hesaptır. Ayrıntılar kapasite izindedir.
+
+::: formul
+**PJM**
+
+$$R = L\,F, \qquad F = (1 + m)\,a$$
+
+**MISO**
+
+$$\bar{Z} = \frac{\sum_{s} d_{s} Z_{s}}{\sum_{s} d_{s}}$$
+
+**NYISO**
+
+$$P^{\text{ICAP}}(x) = \min\left[P_{\max},\ \max\left(0,\ P_{100}\,\frac{X - x}{X - 1}\right)\right]$$
+
+**ISO-NE**
+
+$$B = \min\left(1,\ \frac{D + U}{\sum_{r} K_{r}}\right), \qquad V_{r} = \left(A_{r} - K_{r} B\right) W$$
+
+**ERCOT**
+
+$$\text{POC}_{d} = 10\,G_{d}, \qquad \text{PNM}_{y} = \sum_{t} \max\left(p_{t} - \text{POC}_{d},\ 0\right) \frac{\tau_{t}}{60}$$
+
+**CAISO**
+
+$$\sum_{r} Q_{r,h} \ge L_{h}\,(1 + m_{c})$$
+
+**SPP**
+
+$$\text{NPD} = \text{Peak} - \text{Buy} + \text{Sell} - \text{DR}, \qquad \text{RAR} = \text{NPD}\,(1 + m_{s}), \qquad \Delta = \max(\text{RAR} - C,\ 0)$$
+:::
+
+| Piyasa | Terim | Anlam | Birim | Kural |
+|---|---|---|---|---|
+| PJM | $R$ | Reliability requirement | MW UCAP | Manual 18 §2.1.4 |
+| PJM | $L$ | Tahmini zirve | MW | Aynı |
+| PJM | $m$, $a$ | Installed Reserve Margin; havuz UCAP katsayısı | oran | Aynı |
+| NYISO | $x$ | ICAP arzının gereksinime oranı. Gereksinim (1 + IRM) × zirvedir | oran | MST §5.14.1.2 |
+| NYISO | $P_{100}$ | Yüzde 100 noktasındaki fiyat | \$/kW-month ICAP | Aynı |
+| NYISO | $X$ | Fiyatın sıfıra indiği nokta (zero crossing) | oran | Aynı |
+| NYISO | $P_{\max}$ | Tavan, yeni peaker aylık maliyetinin 1.5 katı | \$/kW-month ICAP | Aynı |
+| ISO-NE | $B$ | Capacity Balancing Ratio | oran | MR1 III.13.7.2.3 |
+| ISO-NE | $D$ | Sağlanan fiili kapasite toplamı, reserve atamaları hariç. Sistem yükü değildir | MW | Aynı |
+| ISO-NE | $U$ | İhlal edilen şarta göre reserve gereksinimi | MW | Aynı |
+| ISO-NE | $K_r$, $A_r$ | Capacity Supply Obligation; fiili sağlanan kapasite | MW | Aynı |
+| ISO-NE | $W$, $V_r$ | Performans ödeme oranı; kaynağın ödemesi | \$/MWh; \$ | III.13.7.2.5 |
+| ERCOT | $G_d$ | Günlük gaz endeksi | \$/MMBtu | 16 TAC §25.509 |
+| ERCOT | POC | Peaking operating cost | \$/MWh | Aynı |
+| ERCOT | $p_t$, $\tau_t$ | Sistem real-time fiyatı; aralık süresi | \$/MWh; dakika | Aynı |
+| ERCOT | PNM | Peaker net margin | \$/MW | Aynı |
+| CAISO | $Q_{r,h}$ | $r$ kaynağının $h$ saatinde sayılan kapasitesi | MW | CPUC, yalnız özet |
+| CAISO | $L_h$, $m_c$ | LSE'nin saatlik yük tahmini; planning reserve margin | MW; oran | Aynı |
+| SPP | Peak, Buy, Sell, DR | Zirve; firm alım; firm satış; demand response | MW | Workbook manual v11 |
+| SPP | NPD, RAR | Net zirve; yükümlülük | MW | Aynı |
+| SPP | $m_s$, $C$, $\Delta$ | PRM; toplam kapasite; açık | oran; MW; MW | Aynı |
+
+Beş sınır bilinmelidir.
+
+- **PJM tavanı.** $R$ miktarı verir, fiyat bu hedef etrafındaki demand curve'den çıkar. Fiyat aralığı (collar) kurulu kapasite bazında \$256.75/MW-day'de sabittir. UCAP fiyatı bunu referans kaynağın accredited katsayısına böler: 256.75 / 0.79 = \$325.00, 256.75 / 0.76 = \$337.83. Yani Aralık müzayedesinin tavanı bir zam değil, yeniden ifadedir.
+- **ERCOT tetiği.** PNM \$315/kW-yr'yi, yani \$315,000/MW'ı geçerse offer cap yılın kalanında \$5,000'dan \$2,000/MWh'ye düşer. Tetik eski \$105/kW-yr CONE'un (cost of new entry) üç katıdır. Planlama CONE'u Temmuz 2024'ten beri \$140/kW-yr'dir.
+- **ISO-NE oranı.** $W$, 2025-06-01 ile 2026-08-31 arası \$9,337/MWh idi. 2026-09-01'den beri \$3,500/MWh'dir. Kaynak Market Rule 1'dir. ISO-NE'nin FCM sayfası 2026-11-01'de hâlâ 9,337 gösteriyordu. Tarife web tablosundan üstündür. Oranı koyan başvuruyu okumadık.
+- **SPP.** Dolar formülü Attachment AA §14'tedir ve okunamadı. Güncel PRM de doğrulanmadı. Örnekteki yüzde 16 varsayımdır.
+- **CAISO.** Saatlik test CPUC özetine dayanan bir taslaktır. Depolamanın işlenmesi bu formüle dahil değildir. PRM 2026 ve 2027 uyum yılları için yüzde 18'dir, kaynağı yine özettir.
+
+### All-in price
+
+Piyasalar arası standart ölçü all-in price'tır. Load-weighted real-time enerji fiyatına MWh başına kapasite, yan hizmet (ancillary services) ve uplift eklenir. İletim ve dağıtım hariçtir.
+
+::: formul
+$$A = \bar{p}^{\,RT} + \frac{C + S_{a} + U_{p}}{E}$$
+:::
+
+| Terim | Anlam | Birim |
+|---|---|---|
+| $A$ | All-in price | \$/MWh |
+| $\bar{p}^{\,RT}$ | Yük ağırlıklı real-time enerji fiyatı | \$/MWh |
+| $C$ | Dönemin kapasite maliyeti | \$ |
+| $S_a$ | Ancillary services maliyeti | \$ |
+| $U_p$ | Uplift, yani piyasa fiyatının karşılamadığı ek ödeme | \$ |
+| $E$ | Dönemin yük enerjisi | MWh |
+
+Tanım ISO-NE EMM 2025'tendir. Her izleyici kendi kalemlerini seçer, formül bir şablondur. PJM'in izleyicisi başka bir sayı yayımlar: total wholesale cost. O sayı iletimi de içerir ve all-in price ile doğrudan karşılaştırılamaz.
+
+### RTO dışı hesaplar
+
+SEEM'de tek bir clearing price yoktur. Algoritma toplam faydayı en büyük yapar: (Bid - Offer) × MW, eksi kontrat yolu üzerindeki iletim kayıpları. Fiyat her eşleşme için ayrı hesaplanır.
+
+::: formul
+$$\text{EEP} = \frac{b + o}{2} + \frac{1}{2}\left(\ell_{s} - \ell_{b}\right)$$
+
+$$\text{D} = \text{NG} - \text{TI}$$
+:::
+
+| Terim | Anlam | Birim | Kaynak |
+|---|---|---|---|
+| EEP | Energy Exchange Price | \$/MWh | SEEM Market Rules IV.C |
+| $b$, $o$ | Alıcının bid'i; satıcının offer'ı | \$/MWh | Aynı |
+| $\ell_s$, $\ell_b$ | Satıcının ve alıcının ödediği kayıp | \$/MWh | Aynı |
+| D | BA talebi | MW | EIA-930, `Demand (MW)` |
+| NG | Net üretim | MW | `Net Generation (MW)` |
+| TI | Toplam interchange, dışarı akış pozitif | MW | `Total Interchange (MW)` |
+
+Fiyat bir offer'ın belirttiği üst sınırı aşarsa o sınıra iner. Fayda alıcıya kayar, toplam fayda değişmez. Güneydoğu'da fiyat olmadığı için fiziksel denge eşitliği D = NG - TI önem kazanır. Bu eşitlik EIA-930 verisinin kalitesini sınar.
+
+## Örnek
+
+::: ornek
+**Sayıların türü.** A, B, C ve G bölümlerindeki fiyat ve miktarlar yayımlanmış gerçek verilerdir. D, E ve F'de girdiler örnektir, her adımda belirtilir. Bütün hesaplar Python ile çalıştırıldı.
+
+**A. Fiyatları aynı cetvele koymak (gerçek fiyatlar).** Dönüşüm katsayısı 12,000 / 365 = 32.8767. Son iki sütun $F = 1$ varsayar, yük faktörü yüzde 60 ve yüzde 90'dır.
+
+| Piyasa ve dönem | Yerel fiyat | \$/MW-day | \$/kW-yr | \$/MWh, %60 | \$/MWh, %90 |
+|---|---|---:|---:|---:|---:|
+| PJM 2028/29 | \$325.00/MW-day | 325.00 | 118.63 | 22.57 | 15.05 |
+| PJM 2029/30 tavanı | \$337.83/MW-day | 337.83 | 123.31 | 23.46 | 15.64 |
+| MISO 2026/27, Zone 1-7 | \$126.19/MW-day | 126.19 | 46.06 | 8.76 | 5.84 |
+| MISO 2026/27, Zone 8, 10 | \$116.06/MW-day | 116.06 | 42.36 | 8.06 | 5.37 |
+| NYISO NYC 2025/26 | \$10.98/kW-month | 360.99 | 131.76 | 25.07 | 16.71 |
+| NYISO öteki 2025/26 | \$4.28/kW-month | 140.71 | 51.36 | 9.77 | 6.51 |
+| ISO-NE 2027/28 | \$3.58/kW-month | 117.70 | 42.96 | 8.17 | 5.45 |
+| ERCOT 2025 | Kapasite yok | yok | yok | yok | yok |
+| CAISO, SPP | Yayımlanan fiyat yok | yok | yok | yok | yok |
+
+1. NYC: 10.98 × 32.8767 = **\$360.99/MW-day**. PJM'in \$325.00'ının üstündedir.
+2. ISO-NE: 3.58 × 32.8767 = **\$117.70/MW-day**. Bu, MISO'nun yıllık değerine yakındır, PJM'in üçte birinden biraz fazladır.
+3. Dönemler aynı değildir. Tablo 2025/26 ile 2029/30 arasına yayılır. Bunu fiyat farkı diye okuma.
+4. ERCOT'ta karşılaştırılabilecek en yakın sayı fiyat değildir, gelirdir. Bir gaz türbininin 2025 net geliri Houston'da yaklaşık \$59, Batı Teksas'ta \$177/kW-yr oldu.
+
+**B. MISO'nun başlığı ile yıllığı (gerçek fiyatlar).** Zone 1-7, 2026/27.
+
+| Mevsim | Fiyat | Gün | Fiyat × gün |
+|---|---:|---:|---:|
+| Yaz | 424.30 | 92 | 39,035.60 |
+| Sonbahar | 33.92 | 91 | 3,086.72 |
+| Kış | 35.97 | 90 | 3,237.30 |
+| İlkbahar | 7.61 | 92 | 700.12 |
+| Toplam | | 365 | 46,059.74 |
+
+1. Yıllık: 46,059.74 / 365 = **\$126.19/MW-day**.
+2. Yazın payı: 39,035.60 / 46,059.74 = yüzde **84.7**. \$424.30 üç aylık bir sayıdır.
+3. Sadece fiyat ortalaması \$125.45 verir. Fark burada küçüktür, ama yöntem gün ağırlıklıdır.
+4. Sağlama: yaz fiyatı \$412.10 olan Zone 9 için aynı hesap \$123.12, \$384.10 olan Zone 8 ve 10 için \$116.06 verir. İkisi de yayımlanan değerdir.
+
+**C. PJM'de zirve MW'a dönüş (gerçek parametreler).** $F$ = 0.9401, 2028/29.
+
+1. Yıllık: 325.00 × 365 × 0.9401 = **\$111,519** zirve MW başına.
+2. Yük faktörü yüzde 60: 5,256 MWh, **\$21.22/MWh**. Yüzde 90: 7,884 MWh, **\$14.15/MWh**.
+3. 2024/25 fiyatı \$28.92 ile yüzde 60'lık müşteri \$1.89/MWh ödüyordu.
+4. Sağlama: PJM izleyicisi kapasite maliyetini H1 2026 için tüm yük üzerinden \$19.61/MWh ölçtü. Dönem \$269.92 ve \$329.17 fiyatlı iki teslimat yılını kapsar. Mertebe tutuyor.
+5. Gereksinim: 165,953.5 × 0.9401 = **156,013 MW UCAP**. Yayımlanan değerle aynıdır.
+
+**D. Beş piyasa, beş denklem (örnek girdiler).**
+
+1. **NYISO.** Eğri gerçektir: NYCA Winter 2026/27, yüzde 100'de \$4.13, sıfır noktası yüzde 112, tavan \$14.16. Arz yüzde 105.8 varsayılsın. Fiyat 4.13 × (1.12 - 1.058) / 0.12 = **\$2.134/kW-month ICAP**. Peaker derating 0.35 varsayılırsa UCAP karşılığı 2.134 / 0.65 = **\$3.283**. Tavan yüzde 70.9'un altında bağlar.
+2. **ISO-NE.** $D$ = 20,000, $U$ = 2,300, toplam yükümlülük 28,000 MW. $B$ = 22,300 / 28,000 = **0.7964**. Yükümlülüğü 300 MW olan kaynağın payı 300 × 0.7964 = 238.93 MW. 340 MW sağlarsa beş dakikada (340 - 238.93) × 5/60 × 3,500 = **\$29,479** alır. Arızalıysa **\$69,688** öder. \$9,337 ile bu sayılar \$78,642 ve \$185,906 olurdu, yani 2.67 kat. 5/60 çevrimi bizim okumamızdır, kural metni bunu yazmaz.
+3. **ERCOT.** Gaz \$3.20/MMBtu olsun. POC = 10 × 3.20 = \$32/MWh. 15 dakikalık dört aralıkta fiyat \$5,000, \$2,500, \$60, \$25 olsun. PNM = (4,968 + 2,468 + 28 + 0) × 0.25 = **\$1,866/MW**. \$25 POC'un altında olduğu için sıfır katkı verir. \$5,000'da \$315,000/MW'a varmak **63.4 saat**, yani 254 aralık alır. Gerçek 2025 değeri yaklaşık \$79/kW'tır, tetiğin yüzde 25.1'i.
+4. **CAISO.** Saatlik yük tahmini 973 MW, PRM yüzde 18. Gereksinim 973 × 1.18 = **1,148 MW**. Yüzde 17'de 1,138 MW olurdu.
+5. **SPP.** Zirve 2,000, firm alım 100, firm satış 40, DR 60 MW. NPD = 2,000 - 100 + 40 - 60 = 1,880 MW. PRM yüzde 16 varsayımıyla RAR = 1,880 × 1.16 = **2,180.8 MW**. Kapasite 2,110 MW ise açık **70.8 MW**.
+
+**E. All-in price (örnek).** Yıllık yük 100 TWh, yük ağırlıklı real-time fiyat \$40/MWh, kapasite \$1.0 milyar, ancillary \$100 milyon, uplift \$50 milyon. Ek maliyet 1,150,000,000 / 100,000,000 = \$11.50. All-in **\$51.50/MWh**.
+
+Gerçek sayılarla: ERCOT 2025 ortalama enerji \$36.94, all-in yaklaşık \$38, fark yaklaşık \$1.06. SPP 2025 real-time \$32.78, all-in \$33.85, fark \$1.07. İki piyasada da kapasite kalemi yoktur. ERCOT'un \$36.94'ü sistem ortalamasıdır, all-in sayısı yuvarlaktır. Fark yalnız mertebe gösterir.
+
+**F. SEEM eşleşmesi (örnek).** Bid \$40, offer \$30, satıcı kaybı \$1.00, alıcı kaybı \$0.50, 15 dakika 4 MW.
+
+1. Fiyat: (40 + 30) / 2 + ½ × (1.00 - 0.50) = **\$35.25/MWh**.
+2. Enerji: 4 MW × 0.25 saat = 1 MWh.
+3. Satıcı kaybını öder, net 35.25 - 1.00 = \$34.25 alır. Offer'a göre kazancı **\$4.25**.
+4. Alıcı kaybıyla 35.25 + 0.50 = \$35.75 öder. Bid'e göre kazancı **\$4.25**.
+5. Toplam fayda 8.50, yani spread 10.00 eksi kayıplar 1.50. Formül faydayı tam ikiye böler.
+6. Denetçi notu: 2025'te \$3'ün altındaki spread'ler büyük olasılıkla kayıplar yüzünden eşleşemedi.
+
+**G. RTO dışının ölçeği (gerçek veriler).**
+
+1. SEEM 2025 hacmi 1,303,000 MWh. 8,760 saate bölünce ortalama **148.7 MW** eder. Bu, 180,000 MW'lık alanın yüzde **0.083**'üdür.
+2. Aynı hacim ISO-NE'nin 2025 enerjisinin (117,744 GWh) yüzde **1.11**'i, SPP'nin (300,382 GWh) yüzde **0.43**'üdür.
+3. SEEM'in fiyatı bu yüzden bölgenin fiyatı değildir. Sistemin küçük bir fazlasının fiyatıdır.
+4. EIA-930, 2026-11-01 anlık görüntüsü, SOCO: 21,761 - 2,080 = **19,681 MW**. Yayımlanan talebe tam eşittir.
+5. ICE dosyası, işlem tarihi 2026-10-27: Mid-C \$55.20, 25,200 MWh, 57 işlem. Palo Verde \$27.83, 2,400 MWh, 6 işlem. O gün fark \$27.37, ama 187 ortak teslimat gününde ortalama fark yalnız +\$0.30'dur. Tek gün ile ortalama arasındaki bu mesafe ince hub'ın riskidir.
+6. 2026 ortalama günlük hacim: Mid-C 23,731 MWh, Palo Verde 4,351 MWh, oran 5.45. Medyan işlem sayısı 46 ve 7, oran 6.57.
+:::
+
+## Veride nerede görürsün
+
+::: veri
+| Sistem | Rapor veya akış | Alan |
+|---|---|---|
+| PJM | Data Miner 2 `da_hrl_lmps`, `rt_hrl_lmps`. Kapasite: BRA results report | `total_lmp_da`, `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da` |
+| MISO | `YYYYMMDD_da_expost_lmp.csv`. Kapasite: PRA results | `Node`, `Type`, `Value`, `HE 1` ile `HE 24` |
+| ERCOT | NP4-190-CD `/np4-190-cd/dam_stlmnt_pnt_prices`, NP6-905-CD. PNM §25.509 gereği günlük yayımlanır | `settlementPoint`, `settlementPointPrice` |
+| CAISO | OASIS `PRC_LMP` v12, market run `DAM` | `MW`, `LMP_TYPE` |
+| WEIM | CAISO OASIS `ENE_EIM_TRANSFER_TIE` | `FROM_BAA`, `TO_BAA`, `DIRECTION`, `VALUE`, `MARKET_TYPE` |
+| EDAM | CAISO OASIS grubu `EDAM_WND_SLR_FORECAST_GRP`. Ayrı bir site yok | `BAA_GRP_ID`, `SOLAR`, `WIND` |
+| SPP | Portal `DA-LMP-SL-*.csv`, `RTBM-LMP-SL-*.csv` | `LMP`, `MEC`, `MCC`, `MLC` |
+| NYISO | MIS `damlbmp_zone`, `damlbmp_gen`. Kapasite: aylık ICAP raporları | `LBMP ($/MWHr)` |
+| ISO-NE | `WW_DALMP_ISO_YYYYMMDD.csv`, API `hourlylmp/da/final`. Kapasite: `fca_obligations.xlsx` | `Locational Marginal Price` |
+| SEEM | Günlük rapor 06:00 Central, aylık rapor beşinci iş günü. Ücretsiz hesap gerekir | Saatlik ağırlıklı ortalama match price; aylık asgari, azami, ortalama |
+| Tüm BA'lar | EIA-930 `EIA930_BALANCE_2026_Jul_Dec.csv`, 60 BA, fiyat yok | `Demand (MW)`, `Net Generation (MW)`, `Total Interchange (MW)` |
+| İkili hub | EIA `ice_electric-2026.xlsx` | `Price hub`, `Wtd avg price`, `Daily volume MWh`, `Number of trades` |
+| İkili işlem | FERC EQR, PUDL `core_ferceqr__transactions` | Satıcı adı, fiyat, miktar. Çeyrek bitiminden bir ay sonra dosyalanır |
+| BPA | `transmission.bpa.gov` `Wind/baltwg.txt`, `Wind/twndbspt.txt` | 5 dakikalık yük ve üretim; `Basepoint`, WEIM dispatch'lerinin toplamıdır |
+
+**Southeast fiyatı için yol.** Son gösterge SEEM'in önceki saat ortalamasıdır. Saatlik geçmiş için SEEM günlük raporu, gerçek ikili fiyat için FERC EQR gerekir. Kamuya açık işlem gören bir endeks yoktur.
+
+**Erişim, 2026-11-01.** EIA, BPA, ISO-NE CSV, MISO ve SEEM PDF dosyaları açıldı. CAISO ve NYISO adresleri bu ağdan DNS'te kaldı, `portal.spp.org` zaman aşımına uğradı. PJM API ve ERCOT 403 döndü. Bu sistemlerin alan adları belgelerden ya da `gridstatus` istemcisinden alındı, canlı satırla sınanmadı. EQR indirme yolu da sınanmadı.
+:::
+
+::: dikkat
+**CISO satırını EIA-930'da dengeye sokma.** D = NG - TI çoğu BA'da tam tutar. CISO'da tutmaz: fark medyanda 1,441 MW, 99. yüzdelikte 11,484 MW'tır. Ekim 2026 ortalamasında öğlen saatinde (HE12) fark -8,650 MW'tır. `Battery Storage` sütunu boştur, batarya "Other" içinde görünür. Şarj talebe eklenmiş gibi durmaktadır. Bu son cümle verinin çıkarımıdır, EIA'nın ifadesi değildir.
+:::
+
+::: dikkat
+**Aynı ad, farklı şey.** CAISO OASIS bir piyasa veri sitesidir. FERC OASIS ise iletim sağlayıcılarının rezervasyon sistemidir. SPP de iki ayrı şey işletir: RTO West tam bir RTO'dur, Markets+ ise bir day-ahead ve real-time katmanıdır. Eski kodlar da ölüdür: `WACM` ve `WAUW` 2026-04-01'de kalktı, `SWPW` geldi. SPP'nin Batı alanı `SWPW` ise EIA dosyasında Central saatiyle etiketlidir.
+:::
+
+::: dikkat
+**ICE listesi söylediğinden kısadır.** EIA sayfası ERCOT North'u sayar, ama 2022-2026 dosyalarında satırı yoktur. Dosyalarda yedi ürün vardır: PJM West, Mid-C, Palo Verde, SP15, NP15, Mass Hub, Indiana Hub. Güneydoğu ve New York yoktur. Dosya yalnız peak blok verir. Mid-C'de bazı satırlar iki ya da üç teslimat gününü kapsar. Her hacim 400 MWh'in katıdır. 25 MW × 16 saat okuması verinin çıkarımıdır, ICE belgesi değildir.
+:::
+
+::: dikkat
+**EQR her yeri kapsamaz.** Kanun ERCOT'u dışarıda bırakır, 16 U.S.C. § 824t(f). Alaska ve Hawaii'de yalnız eyalet içinde satanlar da dışarıdadır. Geçmiş dosyalar yıllar sonra revize edilebilir. Son tarihler bugün 30 Nisan, 31 Temmuz, 31 Ekim ve 31 Ocak'tır. CFR metni yeni tarihleri gösterir, ama FERC Order 917 P 64 bunları yeni XBRL-CSV sistemi çalışana kadar ertelemiştir.
+:::

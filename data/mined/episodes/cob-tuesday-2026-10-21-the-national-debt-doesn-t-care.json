@@ -1,0 +1,963 @@
+{
+  "episode_id": "cob-tuesday-2026-10-21-the-national-debt-doesn-t-care",
+  "one_liner": "Former DOGE official Tyler Hassen argues federal waste is an organizational failure, using Interior's budget, contracts and 19 disconnected permitting systems, and says efficiency work must become permanent and bipartisan.",
+  "summary": "Tyler Hassen, an oilfield services CFO and CEO turned DOGE staffer and Interior assistant secretary, frames his book around the national debt: $8 trillion in 2005, over $40 trillion now, and by his projection over $100 trillion in 20 years. He then shows what fighting that looks like inside one department. Interior's quoted $18 billion budget is really about $35 billion once off-appropriation programs are added, against about $22 billion of revenue, mostly oil and gas. He says he worked through about 10,000 contracts worth $10 billion, cutting about $4 billion in six months, and screened grants for discretionary money going to bodies that were nonprofits in name only. A plan to take appropriations from $18 billion to $12.5 billion was called unserious and Congress defaulted to a continuing resolution. His main diagnosis is organizational: 50 HR offices, 18 chief information officers, and 19 permitting systems that did not talk to each other, which he links to a queue of over 160,000 permits and a four-year average wait. DOGE engineers connected them with APIs in weeks. Nobody could be named as accountable for many contracts, so he demanded a name on each and set a $50,000 approval gate; over 90% still passed. Consolidation of agencies, such as BOEM and BSEE, and a national valuation of federal land stalled or remain unfinished. Hassen concedes DOGE did not cut the deficit, but says it proved waste and showed technology could be modernized. He blames weak communication and the April 2025 shift to tariffs for lost public support. He wants a permanent, bipartisan version with liaisons in the states. Michael Bradley adds that the debt problem is current, since AI-driven corporate borrowing now competes with Treasury issuance and lifts rates.",
+  "why_it_matters": "For energy readers the useful part is Interior: it collects oil and gas revenue and holds up federal permits, so a fragmented IT estate has a direct effect on drilling and power projects on federal land, as in Carlsbad. The figures come from a participant defending his own work and promoting a book, so treat them as his account. The episode also records the macro backdrop of 5.1% ten-year yields and a repricing of the AI power trade in October 2026.",
+  "signal": 2,
+  "pillars": [
+    "federal-policy-tax",
+    "regulation-institutions",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Tyler Hassen",
+      "role": "CEO; author of Inside DOGE; former Assistant Secretary for Policy, Management and Budget at the Department of the Interior",
+      "org": "Zone Frontier"
+    },
+    {
+      "name": "Deborah Byers",
+      "role": "Senior Advisor",
+      "org": "Veriten"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "Market open: yields, oil and the AI trade",
+      "summary": "Bradley reviews falling bond yields ahead of an expected Fed hike, WTI near $102, Halliburton's results, refining margins, and a sell-off in IPPs, distributed generation and SMR stocks tied to doubts about AI."
+    },
+    {
+      "at": "00:05:14",
+      "title": "Why an oilfield executive joined DOGE",
+      "summary": "Hassen explains his motive through the growth of the debt and his cost-cutting background, and points to the 1990s Clinton and Gingrich balanced budget as the bipartisan model."
+    },
+    {
+      "at": "00:09:35",
+      "title": "Interior's real budget and how money leaves",
+      "summary": "The $18 billion appropriation versus $35 billion of total spending, $22 billion of revenue, the contract and grant review, the nonprofit test, and the rejected plan for a $12.5 billion budget."
+    },
+    {
+      "at": "00:16:14",
+      "title": "Budget process and organizational fragmentation",
+      "summary": "Three overlapping budget cycles, staffing for peak load, 50 HR offices, 4,400 HR and IT staff, 18 CIOs and 19 permitting systems behind a queue of 160,000 permits."
+    },
+    {
+      "at": "00:21:35",
+      "title": "Accountability and defending the spend",
+      "summary": "Nobody could be named for many contracts, so Hassen required a name per contract and later a $50,000 approval gate; the practice spread to other departments through DOGE meetings."
+    },
+    {
+      "at": "00:32:48",
+      "title": "Structure: consolidate or break up departments",
+      "summary": "Hassen argues Interior is too fragmented rather than too consolidated, citing BOEM and BSEE overlap and the split between Commerce and Fish and Wildlife on protected species."
+    },
+    {
+      "at": "00:34:34",
+      "title": "Federal assets and the land valuation that stalled",
+      "summary": "The idea of a national valuation of 500 million acres, the failure of Senator Lee's land-sale provision, and the idea of treating underused federal buildings as a real estate portfolio."
+    },
+    {
+      "at": "00:38:46",
+      "title": "Making it durable, and what DOGE achieved",
+      "summary": "A call for a permanent bipartisan body with state liaisons, an admission that the deficit was not cut, and the view that the government's AI tools were too old to use."
+    },
+    {
+      "at": "00:45:10",
+      "title": "How public support faded",
+      "summary": "Hassen dates the peak of attention to late March 2025, then tariffs and the One Big Beautiful Bill took over; he says DOGE should have told its story more often."
+    },
+    {
+      "at": "00:56:15",
+      "title": "Crowding out and DOGE 2.0",
+      "summary": "Bradley argues AI borrowing already competes with government debt; Hassen describes a multi-skilled team in each department and concedes Washington's view of DOGE is negative for now."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hassen says US federal debt was $8 trillion against $13 trillion of GDP when he graduated in 2005, and is now over $40 trillion.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35",
+      "quote": "we had $8 trillion dollars of debt but we had $13 trillion of GDP. Today we have over $40 trillion in debt",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Hassen projects US federal debt above $100 trillion in about 20 years, with annual interest of $3.5 trillion or more, which he puts at three times today's defense spending.",
+      "kind": "forecast",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35",
+      "quote": "we're going to have over $100 trillion in debt. We're going to be spending 3 and 1/2 or more trillion in interest.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen argues the 1990s balanced budget, the last one the US achieved, came from a workforce reduction under Clinton and cooperation with Speaker Gingrich, and that the debt needs both parties again.",
+      "kind": "opinion",
+      "speaker": "Tyler Hassen",
+      "at": "00:07:48",
+      "quote": "we got to a balanced budget and that was the last time we did that and it was working together",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interior's headline budget understates its spending: Congress appropriates about $18 billion a year, but programs such as the Great American Outdoors Act and the Bipartisan Infrastructure Law add about $17 billion, for $35 billion in total.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37",
+      "quote": "you actually have the $18 billion of appropriated, $35 billion total, so $17 billion on top of that",
+      "concepts": [
+        "US Department of the Interior",
+        "Infrastructure Investment and Jobs Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hassen says Interior took in about $22 billion of revenue, mostly from oil and gas plus park fees, and he proposed cutting spending below $30 billion and raising revenue to $30 billion so that the department would be cash flow positive.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37",
+      "quote": "bring this 35 below 30 and our revenue up to 30, and we could be cash flow positive",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen cites an $830 million request for customer service surveys about government websites as an easy cut at Interior; the machine transcript splits the figure across two blocks and it looks large, so it needs checking.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:12:37",
+      "quote": "million request for customer service surveys",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Interior had about 10,000 contracts worth $10 billion, or about $1 million each, and Hassen says his team cut about $4 billion of them in six months, focusing on outsourced consulting, special studies and unused technology such as landlines.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48",
+      "quote": "we were able to cut about $4 billion of contracts during 6 months",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen's grant screen had three steps: separate formula grants on autopilot from those the department could direct, then flag recipients getting over 70% of their money from federal taxpayers with head count of 30% or higher, on the logic that a business would consolidate such an entity.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48",
+      "quote": "with over 70% of their money coming from federal taxpayer dollars",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says DOGE found a so-called nonprofit that drew 96% of its funds from taxpayers and whose president earned more than the Interior Secretary.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:15:08",
+      "quote": "we found one where 96% of the the dollars were coming from taxpayer dollars",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interior proposed cutting its appropriation from $18 billion to $12.5 billion; Hassen says Congress called the plan unserious and funding simply continued under a continuing resolution.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:15:08",
+      "quote": "take our appropriated dollars down from 18 billion to 12 and a half",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Federal budget offices work on the current, next and following fiscal years at once and stay staffed for peak load, and Hassen says much of that work is wasted when Congress keeps existing funding.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:16:14",
+      "quote": "a lot of times our budget officers are working on three different budgets all at the same time",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Interior had about 65,000 staff, 50 separate HR offices and about 4,400 HR and IT professionals, a duplication Hassen attributes to 10 offices and bureaus operating independently; he thinks about a quarter of those staff would be enough.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:18:29",
+      "quote": "we had about 4,400 HR and IT professionals for 65,000 people",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen attributes Interior's permitting delays to IT fragmentation: 18 chief information officers, 19 systems that did not talk to each other, $1.2 billion spent on them, and over 160,000 permits in the queue, which he says explains stalled projects in places such as Carlsbad, New Mexico.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34",
+      "quote": "we had 19 permitting systems that we found that were being used for the Department of Interior and the Bureau of Land Management",
+      "concepts": [
+        "US Department of the Interior",
+        "Bureau of Land Management"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says the backlog of over 160,000 permits meant an average, not a median, permitting time of four years at Interior.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34",
+      "quote": "the average not the median permit to 4 years",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says DOGE engineers connected all 19 Interior permitting systems within a few weeks using APIs; he offers no measure of whether the queue or the wait then fell.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34",
+      "quote": "got all 19 systems to talk to each other within a few weeks using APIs",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen calls lack of accountability the most worrying thing he found in government, since he could not find who decided many contracts and even contracting officers said they had not made the decision.",
+      "kind": "opinion",
+      "speaker": "Tyler Hassen",
+      "at": "00:21:35",
+      "quote": "the most worrying thing is the lack of accountability",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen imposed a $50,000 approval process on all new Interior contracts and grants, across about $36 billion of existing awards, because nothing stopped new contracts while old ones were being cut; bureaus had to defend the spend.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:30:10",
+      "quote": "I put a $50,000 approval process in place for all contracts and grants",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hassen says he approved over 90% of the requests that passed through his $50,000 gate, so the control worked more through scrutiny than through refusal.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:31:29",
+      "quote": "I approved over 90% of them",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen sizes a small cut in taxpayer terms: at a studied average of $500,000 in lifetime taxes, cancelling the $4.2 million Mauritania groundwater contract equals the lifetime taxes of about eight people.",
+      "kind": "mechanism",
+      "speaker": "Tyler Hassen",
+      "at": "00:27:57",
+      "quote": "the average American taxpayer pays $500,000 in their lifetime",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says the permitting agencies grew through reaction rather than design: BOEM and BSEE were split after Macondo, overlapped heavily, and were consolidated again.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:32:48",
+      "quote": "there was so much overlap on what they were doing and it came out of Macondo",
+      "concepts": [
+        "Bureau of Ocean Energy Management",
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen argues species rules should sit with one body, because Commerce's Office of Protected Resources and Interior's Fish and Wildlife Service apply different rules and their disagreements cause major problems for federal water in California.",
+      "kind": "opinion",
+      "speaker": "Tyler Hassen",
+      "at": "00:32:48",
+      "quote": "there's an office in the Department of Commerce called the Office of Protected Resources",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says Interior's 500 million acres should get a national valuation backed by investment banks, as a basis for selling marginal land to help housing and the deficit, and that the value would shock people.",
+      "kind": "opinion",
+      "speaker": "Tyler Hassen",
+      "at": "00:34:34",
+      "quote": "a few investment banks put their name on a national valuation",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen says the federal land sale effort lost momentum when Senator Mike Lee's portion of the budget bill was defeated; he says opponents framed it as selling national treasures, while he says much of the land is roadside parcels.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:36:07",
+      "quote": "portion of the bill got shot down pretty hard",
+      "concepts": [
+        "One Big Beautiful Bill Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hassen says 10 of Interior's top 15 grants went to states, where he could not trace the money, which is why he wants a mandated liaison in each state.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:38:46",
+      "quote": "10 of the top 15 grants that came out of Interior went to states",
+      "concepts": [
+        "US Department of the Interior"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hassen concedes DOGE did not cut the deficit; he claims success in proving waste, exposing inefficient organizations and showing that young engineers can modernize government technology.",
+      "kind": "opinion",
+      "speaker": "Tyler Hassen",
+      "at": "00:41:33",
+      "quote": "we didn't we didn't cut the deficit",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Hassen did not use AI at Interior because the tool available was roughly a 2022 version, which he says was too far behind to be useful.",
+      "kind": "fact",
+      "speaker": "Tyler Hassen",
+      "at": "00:44:01",
+      "quote": "we had basically a 2022 version",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Government shutdown lists show how much staff is deemed critical: Hassen says the Fish and Wildlife Service falls from 9,000 employees to about 400, a figure he says he does not recall exactly, and asks what the rest are for.",
+      "kind": "number",
+      "speaker": "Tyler Hassen",
+      "at": "00:52:07",
+      "quote": "we have 9,000 employees. In a government shutdown, it goes down to about 400",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Michael Bradley argues government borrowing is already competing with the AI sector, because about 30% of the S&P has moved from free cash flow to heavy borrowing, and that this keeps rates higher than they would otherwise be.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:56:15",
+      "quote": "30% of the S&P who has now gone from a free cash flow position to a massive amount of debt",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bradley says utilities outperformed in the week to October 21, 2026 because bond yields fell, while IPP, distributed generation and SMR stocks fell because of doubts about the AI trade.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03",
+      "quote": "the reason these other companies are getting hit is because of the AI trade",
+      "concepts": [
+        "Independent Power Producer",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Halliburton's stated US frac outlook into 2027 was flat, though Bradley reads the company as more positive than the statement and as being conservative.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:03:01",
+      "quote": "their outlook is flat into 2027",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US federal debt at graduation",
+      "value": "8",
+      "unit": "$ trillion",
+      "as_of": "2005",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35"
+    },
+    {
+      "metric": "US GDP",
+      "value": "13",
+      "unit": "$ trillion",
+      "as_of": "2005",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35"
+    },
+    {
+      "metric": "US federal debt",
+      "value": "over 40",
+      "unit": "$ trillion",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35"
+    },
+    {
+      "metric": "Projected US federal debt in 20 years",
+      "value": "over 100",
+      "unit": "$ trillion",
+      "as_of": "2046",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35"
+    },
+    {
+      "metric": "Projected annual federal interest cost",
+      "value": "3.5 or more",
+      "unit": "$ trillion per year",
+      "as_of": "2046",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35"
+    },
+    {
+      "metric": "Pete Peterson projection of debt in 20 years, as recalled",
+      "value": "about 108",
+      "unit": "$ trillion",
+      "as_of": "2046",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:48:48"
+    },
+    {
+      "metric": "Interior annual congressional appropriation",
+      "value": "18",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37"
+    },
+    {
+      "metric": "Interior total annual spending",
+      "value": "35",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37"
+    },
+    {
+      "metric": "Interior annual revenue, mostly oil and gas",
+      "value": "about 22",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37"
+    },
+    {
+      "metric": "Interior proposed appropriation",
+      "value": "12.5",
+      "unit": "$ billion per year",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:15:08"
+    },
+    {
+      "metric": "Interior contracts reviewed",
+      "value": "10,000 contracts worth $10 billion",
+      "unit": null,
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48"
+    },
+    {
+      "metric": "Interior contracts cut in six months",
+      "value": "about 4",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48"
+    },
+    {
+      "metric": "Interior existing contracts and grants under the approval gate",
+      "value": "about 36",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:30:10"
+    },
+    {
+      "metric": "Approval threshold for new contracts and grants",
+      "value": "50,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:30:10"
+    },
+    {
+      "metric": "Share of gated requests approved",
+      "value": "over 90",
+      "unit": "%",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:31:29"
+    },
+    {
+      "metric": "Grant screen: federal share of funding",
+      "value": "over 70",
+      "unit": "%",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48"
+    },
+    {
+      "metric": "Interior staff",
+      "value": "65,000",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:18:29"
+    },
+    {
+      "metric": "Interior HR offices",
+      "value": "50",
+      "unit": "offices",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:18:29"
+    },
+    {
+      "metric": "Interior HR and IT professionals",
+      "value": "about 4,400",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:18:29"
+    },
+    {
+      "metric": "Interior chief information officers",
+      "value": "18",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Interior permitting systems",
+      "value": "19",
+      "unit": "systems",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Spending on Interior permitting systems",
+      "value": "1.2",
+      "unit": "$ billion",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Permits in the Interior queue",
+      "value": "over 160,000",
+      "unit": "permits",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Average permit time at Interior",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Verizon contracts in one department",
+      "value": "1,200",
+      "unit": "contracts",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:24:58"
+    },
+    {
+      "metric": "Offshore acreage managed by BOEM",
+      "value": "2 billion",
+      "unit": "acres",
+      "as_of": "2025",
+      "region": "US offshore",
+      "speaker": "Tyler Hassen",
+      "at": "00:32:48"
+    },
+    {
+      "metric": "Federal land held by Interior",
+      "value": "500 million",
+      "unit": "acres",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:34:34"
+    },
+    {
+      "metric": "Federal share of land in Utah",
+      "value": "60% plus",
+      "unit": "%",
+      "as_of": "2025",
+      "region": "Utah",
+      "speaker": "Tyler Hassen",
+      "at": "00:36:07"
+    },
+    {
+      "metric": "Fish and Wildlife Service staff, normal versus shutdown",
+      "value": "9,000 versus about 400",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Tyler Hassen",
+      "at": "00:52:07"
+    },
+    {
+      "metric": "10-year Treasury yield",
+      "value": "5.1, down from 5.2 to 5.25",
+      "unit": "%",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "WTI crude price",
+      "value": "about 102",
+      "unit": "$/bbl",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "IPP stocks, one-week change",
+      "value": "down 7 to 8",
+      "unit": "%",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03"
+    },
+    {
+      "metric": "Distributed generation stocks, one-week change",
+      "value": "down 17 to 18",
+      "unit": "%",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03"
+    },
+    {
+      "metric": "SMR stocks, one-week change",
+      "value": "down 9 to 10",
+      "unit": "%",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03"
+    },
+    {
+      "metric": "Share of the S&P moved from free cash flow to heavy borrowing for AI",
+      "value": "30",
+      "unit": "%",
+      "as_of": "2026-10-21",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:56:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three ways government spends",
+      "explanation": "Hassen splits a department's outflows into contracts, grants and workforce, and looks in each for what is truly discretionary rather than on autopilot, instead of applying one percentage cut.",
+      "speaker": "Tyler Hassen",
+      "at": "00:13:48"
+    },
+    {
+      "name": "Department as a cash flow statement",
+      "explanation": "Compare total spending, not the headline appropriation, against revenue. At Interior that was $35 billion out against $22 billion in, with a goal of under $30 billion out and $30 billion in.",
+      "speaker": "Tyler Hassen",
+      "at": "00:10:37"
+    },
+    {
+      "name": "Consolidation test for nonprofits",
+      "explanation": "Borrow the accounting logic for consolidating a subsidiary: an entity that gets over 70% of its funds from government and has head count of 30% or higher is effectively part of the government, not independent.",
+      "speaker": "Tyler Hassen",
+      "at": "00:15:08"
+    },
+    {
+      "name": "Defend the spend",
+      "explanation": "A low approval threshold works even if nearly everything is approved, because each requester must explain the money and put a name on it. Stopping new awards matters as much as cutting old ones.",
+      "speaker": "Tyler Hassen",
+      "at": "00:30:10"
+    },
+    {
+      "name": "Cut functions, not missions",
+      "explanation": "Any cut to a named mission such as parks draws an outcry, so aim at shared functions such as HR, IT and procurement, where fragmentation leaves duplicate staff and systems.",
+      "speaker": "Tyler Hassen",
+      "at": "00:18:29"
+    },
+    {
+      "name": "Shutdown list as an audit tool",
+      "explanation": "Government shutdowns force each bureau to name who is critical, so the gap between normal staffing and shutdown staffing can prompt a question about what the remainder does.",
+      "speaker": "Tyler Hassen",
+      "at": "00:52:07"
+    },
+    {
+      "name": "Debt as a tsunami behind a nice beach",
+      "explanation": "The debt attracts little public concern because the cost has not been felt yet, so warnings sound like spoiling a good day until the bill arrives.",
+      "speaker": "Tyler Hassen",
+      "at": "00:41:33"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US federal debt will exceed $100 trillion in about 20 years, with annual interest of $3.5 trillion or more.",
+      "speaker": "Tyler Hassen",
+      "at": "00:06:35",
+      "quote": "we're going to have over $100 trillion in debt",
+      "deadline": "2046"
+    },
+    {
+      "text": "Most market expectations are that the Federal Reserve will raise rates again at its October 28, 2026 meeting.",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14",
+      "quote": "the Fed is going to raise rates again",
+      "deadline": "2026-10-28"
+    },
+    {
+      "text": "Valero will say on its third-quarter 2026 earnings call that refining margins stay elevated for quite some time.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:01",
+      "quote": "they're going to stay, you know, elevated for quite some time",
+      "deadline": "2026-10-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether DOGE was a failure",
+      "position": "DOGE did not cut the deficit, but it did not cut indiscriminately, and it proved waste and modernized technology in ways the public does not know about.",
+      "against": "The view in the media and among critics that DOGE was a huge failure of slash-and-burn cutting.",
+      "speaker": "Tyler Hassen",
+      "at": "00:07:48"
+    },
+    {
+      "topic": "Interior's budget proposal",
+      "position": "Appropriations could come down from $18 billion to $12.5 billion, and Congress should be serious enough to try.",
+      "against": "Congress, which told Interior the plan was unserious and kept funding under a continuing resolution.",
+      "speaker": "Tyler Hassen",
+      "at": "00:15:08"
+    },
+    {
+      "topic": "Size of federal departments",
+      "position": "At Interior the problem is too much fragmentation, so the department needs more consolidation rather than less.",
+      "against": "Maynard Holt's suggestion that breaking sub-departments out as standalone entities could make government easier to manage.",
+      "speaker": "Tyler Hassen",
+      "at": "00:32:48"
+    },
+    {
+      "topic": "How to deal with the debt",
+      "position": "The debt is a spending problem and partly a fraud problem, mostly at state and local levels, not one that needs dramatic tax rises.",
+      "against": "The unnamed view that large tax increases are needed.",
+      "speaker": "Tyler Hassen",
+      "at": "00:40:17"
+    },
+    {
+      "topic": "Timing of the debt problem",
+      "position": "The debt already affects rates today, because government borrowing is competing with heavy AI-related corporate borrowing.",
+      "against": "The common framing, including in this conversation, of the debt as a problem 10 to 30 years out.",
+      "speaker": "Michael Bradley",
+      "at": "00:56:15"
+    }
+  ],
+  "concepts": [
+    "US Department of the Interior",
+    "Bureau of Land Management",
+    "Bureau of Ocean Energy Management",
+    "US Department of the Treasury",
+    "Federal Reserve",
+    "One Big Beautiful Bill Act",
+    "Infrastructure Investment and Jobs Act",
+    "Independent Power Producer",
+    "Small Modular Reactor",
+    "Hyperscale Data Center",
+    "Crack Spread"
+  ],
+  "new_concepts": [
+    {
+      "name": "Continuing Resolution",
+      "definition": "A stopgap act of Congress that keeps federal agencies funded at existing levels when regular appropriations have not passed.",
+      "aliases": [
+        "CR",
+        "continuing appropriations"
+      ]
+    },
+    {
+      "name": "Crowding Out",
+      "definition": "Competition for capital in which heavy borrowing by one group, usually the government, raises rates and reduces funds for other borrowers.",
+      "aliases": [
+        "crowded out"
+      ]
+    },
+    {
+      "name": "Department of Government Efficiency",
+      "definition": "Trump administration initiative launched in 2025, associated with Elon Musk, that placed teams in federal departments to review spending, staffing and technology.",
+      "aliases": [
+        "DOGE"
+      ]
+    },
+    {
+      "name": "Federal Land Sale",
+      "definition": "Disposal of surplus federal land to raise revenue or support housing, as in the proposal Senator Mike Lee advanced in the 2025 budget bill.",
+      "aliases": [
+        "federal land disposal",
+        "public land sale"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Tyler Hassen",
+      "kind": "person"
+    },
+    {
+      "name": "Elon Musk",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Joe Gebbia",
+      "kind": "person"
+    },
+    {
+      "name": "Department of Government Efficiency",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Ocean Energy Management",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Safety and Environmental Enforcement",
+      "kind": "agency"
+    },
+    {
+      "name": "US Fish and Wildlife Service",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Reserve",
+      "kind": "agency"
+    },
+    {
+      "name": "Congressional Budget Office",
+      "kind": "agency"
+    },
+    {
+      "name": "Zone Frontier",
+      "kind": "company"
+    },
+    {
+      "name": "Halliburton",
+      "kind": "company"
+    },
+    {
+      "name": "Valero Energy",
+      "kind": "company"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Great American Outdoors Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Macondo",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Inside DOGE",
+      "author": "Tyler Hassen",
+      "at": "00:00:12"
+    },
+    {
+      "kind": "dataset",
+      "title": "Pete Peterson national debt projection charts",
+      "author": "Peter G. Peterson Foundation",
+      "at": "00:48:48"
+    },
+    {
+      "kind": "book",
+      "title": "The Musk book, a biography discussed for its demon mode passage",
+      "author": null,
+      "at": "00:47:44"
+    }
+  ],
+  "open_questions": [
+    "Did connecting Interior's 19 permitting systems actually shrink the queue of 160,000 permits or the four-year average wait?",
+    "How much of the $4 billion of cancelled Interior contracts became realized savings rather than deferred or re-awarded spending?",
+    "Can a permanent, bipartisan efficiency body survive changes of administration without a law behind it?",
+    "Can federal land be valued and sold selectively without the politics that defeated Senator Lee's provision?",
+    "How large is the effect of AI-related corporate borrowing on Treasury yields compared with the government's own deficit?"
+  ]
+}

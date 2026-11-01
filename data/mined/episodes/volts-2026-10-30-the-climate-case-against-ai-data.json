@@ -1,0 +1,372 @@
+{
+  "episode_id": "volts-2026-10-30-the-climate-case-against-ai-data",
+  "one_liner": "Ketan Joshi argues data centers are a material climate threat because new gas plants and existing fossil-heavy grids serve their load, which slows the power sector's emissions decline; the feed stops at the 13-minute free preview.",
+  "summary": "This extraction covers only the free preview, about the first 13 minutes of an episode whose chapters run past 1:09. David Roberts opens by noting that earlier Volts guests argued data centers can help the grid if done right, and that the public disagrees: three in four Americans would oppose one nearby, and about $260 billion of projects were canceled this year. Ketan Joshi, a former Australian wind-industry advocate turned corporate-accountability writer, says climate barely features in public data center debate, so he focuses on it narrowly despite the charge of carbon tunnel vision. His case has two channels. Some data centers get new fossil plants built beside them, burning fuel that otherwise would not be burned. Others draw from a grid that must respond, and it mostly responds from whatever it already runs, often coal and gas. He then cites BloombergNEF estimates: US grid emissions about 10% above prior projections, and about 3 gigatons of added cumulative US emissions over ten years. Measured consumption in places like Australia and Norway is running above early projections. Absent policy that incentivizes renewables, he says, models solve for the added demand with existing and new fossil fuel. Falling emissions are no comfort, because the atmosphere responds to the cumulative total, so a slower decline is a worse outcome. Roberts pushes back: decarbonization requires radically higher electricity demand, so casting demand growth as bad makes him nervous, and clean energy advocates argue data centers merely force changes needed anyway. The preview ends on that question, before Joshi answers. The chapter list shows later sections on AI climate claims, the gas rush, flexibility and a possible bubble, none of which are in this transcript.",
+  "why_it_matters": "It gives the critic's frame for attributing emissions to data center load: separate new dedicated fossil plants from the grid response, then compare against a counterfactual. Anyone following load growth should treat these figures as a skeptic's reading of BloombergNEF scenarios, recalled on air, and should note that the answer to the central objection is behind the paywall.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Ketan Joshi",
+      "role": "Freelance writer and analyst tracking Big Tech climate claims; former wind-industry analyst",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:07",
+      "title": "Why hear the case against data centers",
+      "summary": "Roberts sets up the episode against prior sympathetic guests, citing polling and canceled project value, and introduces Joshi as a critic of Big Tech climate claims."
+    },
+    {
+      "at": "00:02:10",
+      "title": "How Joshi became a Big Tech critic",
+      "summary": "Joshi moves from eight years of wind advocacy to corporate accountability, and explains his narrow focus by the absence of climate from public data center debate."
+    },
+    {
+      "at": "00:05:22",
+      "title": "The two-part case against data centers",
+      "summary": "Joshi splits the case into new fossil plants built for data centers and the emissions from existing fossil-heavy grids responding to new demand."
+    },
+    {
+      "at": "00:07:39",
+      "title": "What data centers add to emissions",
+      "summary": "Joshi cites BloombergNEF scenarios, consumption running above early projections, and how models fill added demand with fossil fuel when policy does not drive renewables."
+    },
+    {
+      "at": "00:11:15",
+      "title": "Slower decline as lost progress",
+      "summary": "Joshi argues a slower emissions decline still harms the atmosphere and diverts the power sector's progress, which he says can be avoided."
+    },
+    {
+      "at": "00:12:17",
+      "title": "Is more electricity demand not good?",
+      "summary": "Roberts raises the objection that decarbonization needs far more electricity demand. The preview ends before Joshi replies."
+    }
+  ],
+  "claims": [
+    {
+      "text": "As of October 2026, three in four Americans say they would oppose a data center near them.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:00:07",
+      "quote": "Three in four Americans now say they would oppose a data center near them.",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roughly $260 billion of US data center projects were canceled in 2026 as of late October, mainly because of local backlash.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:00:07",
+      "quote": "Something like $260 billion worth of projects have been canceled this year alone, mainly in the face of local backlash.",
+      "concepts": [
+        "Data Center",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ketan Joshi judges that climate is not among the leading reasons US communities oppose data centers, and that public coverage of AI and data center growth rarely mentions emissions or fossil fuels. This is his impression, not survey data.",
+      "kind": "opinion",
+      "speaker": "Ketan Joshi",
+      "at": "00:05:22",
+      "quote": "I don't think that communities are out there protesting data centers because they're worried about the heating of the atmosphere",
+      "concepts": [
+        "Data Center Community Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The first channel of data center emissions is new fossil plants built beside data centers, which burn fuel that would not have been burned if the facility had not been built at that size and speed.",
+      "kind": "mechanism",
+      "speaker": "Ketan Joshi",
+      "at": "00:05:22",
+      "quote": "it's just burning through fuels that wouldn't have been burned if that data center wasn't built at that size with that level of impatience",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The second channel of data center emissions is the grid response: a new load forces the grid to change, and the predominant response is to serve it from whatever already runs, which on many grids means coal and gas. Joshi says that increase can be attributed a number.",
+      "kind": "mechanism",
+      "speaker": "Ketan Joshi",
+      "at": "00:06:32",
+      "quote": "The predominant way that we're seeing is from whatever's currently on the grid.",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center growth does not reverse falling emissions where they were falling, but it slows the rate of decline. In Australia, Joshi says, it sits on top of a pre-existing slowdown in renewable growth.",
+      "kind": "mechanism",
+      "speaker": "Ketan Joshi",
+      "at": "00:07:39",
+      "quote": "the rate at which it falls kind of decelerates a bit",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A BloombergNEF estimate from recent weeks or months put US power grid emissions about 10% above prior projections once data center emissions are added to grids, as recalled by Ketan Joshi.",
+      "kind": "forecast",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57",
+      "quote": "US power grid emissions could rise by 10% from what they were projected to be",
+      "concepts": [
+        "BloombergNEF",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A BloombergNEF comparison of no-data-center and with-data-center scenarios for the whole US economy adds about 3 gigatons of cumulative greenhouse gas emissions over ten years, which Joshi recalls as a three to four percent rise in US totals.",
+      "kind": "forecast",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57",
+      "quote": "the with data center scenario adds on a total of cumulatively three gigatons of greenhouse gas emissions",
+      "concepts": [
+        "BloombergNEF",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Measured data center electricity consumption in places such as Australia and Norway is running above the first published projections of recent years, according to Joshi.",
+      "kind": "fact",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57",
+      "quote": "measured electrical energy consumption being higher than even the first set of projections",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy models respond to added data center demand by solving for supply; without policies that truly incentivize more renewables, the model solution uses existing and new fossil fuels, which is why emissions projections worsen.",
+      "kind": "mechanism",
+      "speaker": "Ketan Joshi",
+      "at": "00:10:09",
+      "quote": "you kind of just have to solve your model using existing fossil fuels on new fossil fuels",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Joshi says a government climate change agency, unnamed in the preview and described in a Greenpeace report, has worsened its own emissions projections and attributes this to data center growth without matching renewable growth.",
+      "kind": "fact",
+      "speaker": "Ketan Joshi",
+      "at": "00:10:09",
+      "quote": "this is data center growth without associated renewable energy growth",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A still-declining emissions line does not settle the climate question, because the atmosphere responds to the cumulative amount emitted, so a slower decline produces a worse outcome.",
+      "kind": "mechanism",
+      "speaker": "Ketan Joshi",
+      "at": "00:11:15",
+      "quote": "the atmosphere responds to how much you pump into it",
+      "concepts": [
+        "Cumulative Emissions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "David Roberts argues there is no route to decarbonization without radically higher electricity demand, because end uses are switching to electricity, so treating demand growth as bad is dangerous.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:12:17",
+      "quote": "There is no road to decarbonization that does not involve radically increased demand for electricity",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy advocates, as Roberts characterizes them, argue that data center demand only exposes unreadiness and forces grid changes that would be needed anyway, since electricity demand is coming regardless.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:12:17",
+      "quote": "This is just forcing a lot of changes that we would have to do anyway",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of Americans who would oppose a data center near them",
+      "value": "three in four",
+      "unit": "share of respondents",
+      "as_of": "2026-10",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:00:07"
+    },
+    {
+      "metric": "Value of data center projects canceled, mainly on local backlash",
+      "value": "about 260",
+      "unit": "USD billion",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:00:07"
+    },
+    {
+      "metric": "BloombergNEF estimate of US power grid emissions rise over prior projection from data centers",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "BloombergNEF added cumulative economy-wide greenhouse gas emissions over ten years, with versus without data centers",
+      "value": "3",
+      "unit": "gigatons",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57"
+    },
+    {
+      "metric": "Rise in US total emissions from the BloombergNEF with-data-center scenario, as recalled",
+      "value": "3 to 4",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Ketan Joshi",
+      "at": "00:08:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two channels of data center emissions",
+      "explanation": "Split attribution into dedicated new fossil plants built for the facility and the grid response, where new load is met from the existing and often fossil-heavy mix. Each channel gets a counterfactual: what would have burned without the facility.",
+      "speaker": "Ketan Joshi",
+      "at": "00:05:22"
+    },
+    {
+      "name": "Added demand as a model solve",
+      "explanation": "To judge a load forecast's emissions, add the demand to an energy model and see what the model builds and dispatches. Without renewable incentives, the solution defaults to existing and new fossil fuel, so emissions depend on policy as well as on the load.",
+      "speaker": "Ketan Joshi",
+      "at": "00:10:09"
+    },
+    {
+      "name": "Judge the area, not the slope",
+      "explanation": "A falling emissions line can still be a worse outcome than a steeper fall, because the climate responds to cumulative emissions. Compare the area under the path, not just the direction of the line.",
+      "speaker": "Ketan Joshi",
+      "at": "00:11:15"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether data center demand growth is good for decarbonization",
+      "position": "Joshi treats data center load as the wrong sort of growth, one that is met largely with fossil fuel and slows the emissions decline.",
+      "against": "Clean energy advocates, and earlier Volts guests, who say data centers can be good for the grid and force changes needed anyway",
+      "speaker": "Ketan Joshi",
+      "at": "00:06:32"
+    },
+    {
+      "topic": "Casting electricity demand growth as bad",
+      "position": "Roberts says he gets nervous when demand growth is cast as bad, because there is no decarbonization without radically more electricity use.",
+      "against": "The critics' framing of data center demand as harmful, put to Ketan Joshi; his reply falls after the preview ends",
+      "speaker": "David Roberts",
+      "at": "00:12:17"
+    },
+    {
+      "topic": "Whether a narrow focus on carbon is a fault",
+      "position": "Joshi accepts the label and keeps the narrow focus because he sees no one else covering data center emissions.",
+      "against": "Unnamed critics who derisively call the focus on emissions carbon tunnel vision",
+      "speaker": "Ketan Joshi",
+      "at": "00:05:22"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Behind-the-Meter Gas Generation",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Cumulative Emissions",
+      "definition": "The total greenhouse gas emitted over a period, which drives warming, as distinct from the annual rate of emissions.",
+      "aliases": [
+        "cumulative greenhouse gas emissions"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to proposed data centers through protests, permit fights and public hearings, which can cancel projects.",
+      "aliases": [
+        "data center backlash",
+        "local opposition to data centers"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Ketan Joshi",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "BloombergNEF",
+      "kind": "organization"
+    },
+    {
+      "name": "Greenpeace",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "BloombergNEF estimate of US power grid emissions with data centers",
+      "author": "BloombergNEF",
+      "at": "00:08:57"
+    },
+    {
+      "kind": "report",
+      "title": "BloombergNEF no-data-center and with-data-center scenarios for the US economy",
+      "author": "BloombergNEF",
+      "at": "00:08:57"
+    },
+    {
+      "kind": "report",
+      "title": "Greenpeace report on data center growth and government emissions projections",
+      "author": "Greenpeace",
+      "at": "00:10:09"
+    }
+  ],
+  "open_questions": [
+    "Does data center demand build clean capacity that later electrification can use, or lock in gas first?",
+    "What share of the emissions added to BloombergNEF scenarios comes from new dedicated plants rather than existing grid generation?",
+    "Is the 3 gigaton figure a three to four percent rise against cumulative US emissions, or against some other base?"
+  ]
+}

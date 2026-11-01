@@ -1,0 +1,755 @@
+{
+  "episode_id": "energy-gang-2026-10-27-building-americas-new-power-grid-can",
+  "one_liner": "Agreement that the US needs more transmission will not build it; lines need paid-for capacity value, cap-and-floor style de-risking, cost certainty before the queue, and probably federal permitting reform.",
+  "summary": "Recorded at the ACORE Grid Forum and sponsored by ACORE, the episode takes the broad consensus for more transmission as given and asks why lines still do not get built. Madeline Gould Laughlin of Grid United describes a landowner-first development sequence on the 3,000 MW North Plains Connector, then argues the main remaining gap is that utilities cannot count interregional transmission toward resource adequacy, so they would pay twice. Grid operators model their own systems and credit generators, not lines; she wants rules from MISO and SPP by early 2027, either by a transmission resource class or by accrediting resources behind the line. Jenny Chen of RAP sets out two US models, cost-allocated planning that stalls on multi-state agreement and merchant lines that carry all the risk, and proposes Great Britain's cap and floor as a hybrid. A floor near project cost is backed by ratepayers or any creditworthy party, who collect revenue above a cap. She concedes de-risking does not create revenue, so market rules must also pay transmission for services. Adam Stern of Clearway says queues remain broken because developers learn connection costs only inside the queue, so they over-submit, clusters swell, withdrawals reassign costs, and upgrades grow because regional lines were never built. SPP's Consolidated Planning Process offers a binding, known fee, though an expensive one, while he criticizes MISO's utility-applied LARS fast lane as skipping competition. Colin Meehan of ACORE closes by calling transmission the linchpin for cost and reliability, praises the SPP-MISO coordinated plan as modest progress, and says the Senate's BAAJA bill would move the country from a walk to a run, though state and regional work must continue either way.",
+  "why_it_matters": "It shows where the transmission debate has moved: from whether lines are needed to which specific rule pays for them. Three items are worth tracking and can be checked soon: whether MISO and SPP accredit HVDC capacity, whether SPP's binding interconnection fee proves affordable or spreads to other RTOs, and whether BAAJA passes the Senate. Cap and floor gives US regulators a concrete alternative to fights over ex ante cost allocation. All four guests have a stake, and the episode's host organization paid for it, so the benefit claims are advocacy rather than evidence.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "capacity-adequacy",
+    "regulation-institutions",
+    "project-finance-development",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Madeline Gould Laughlin",
+      "role": "Director of regulatory affairs",
+      "org": "Grid United"
+    },
+    {
+      "name": "Jenny Chen",
+      "role": "Principal",
+      "org": "Regulatory Assistance Project"
+    },
+    {
+      "name": "Adam Stern",
+      "role": "Director of market policy",
+      "org": "Clearway Energy"
+    },
+    {
+      "name": "Colin Meehan",
+      "role": "Vice president for grid campaigns",
+      "org": "American Council on Renewable Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:03",
+      "title": "Landowner-first development at Grid United",
+      "summary": "Gould Laughlin explains the North Plains Connector and how starting with landowners and local grants, not commissions, built support and avoided eminent domain."
+    },
+    {
+      "at": "00:07:47",
+      "title": "Capacity value of interregional transmission",
+      "summary": "Utilities cannot count HVDC lines toward resource adequacy. Accreditation rules credit resources, not lines, and capturing the value needs multi-system LOLE modelling and new tariff rules in MISO and SPP."
+    },
+    {
+      "at": "00:17:49",
+      "title": "Development timelines and permitting reform",
+      "summary": "Lines take 16 to 20 years; a 21-month EIS suggests the timeline can shrink. Grid United plans on the status quo and treats permitting reform as upside."
+    },
+    {
+      "at": "00:22:03",
+      "title": "Two US transmission models and the British hybrid",
+      "summary": "Chen contrasts cost-allocated planning with merchant lines and explains Great Britain's cap and floor: who backs the floor, who takes above-cap revenue, and why the developer is pushed toward high-value projects."
+    },
+    {
+      "at": "00:28:17",
+      "title": "Can cap and floor work across US jurisdictions",
+      "summary": "Crooks challenges the analogy. Chen answers that Ofgem also negotiates with neighbours, that any creditworthy entity can back the floor, and that state authorities or data centers could use variants."
+    },
+    {
+      "at": "00:36:15",
+      "title": "De-risking does not create revenue",
+      "summary": "Chen says any financing mechanism still needs market rules that pay transmission for services, citing British revenue streams beyond congestion rent."
+    },
+    {
+      "at": "00:42:32",
+      "title": "Why interconnection queues stay broken",
+      "summary": "Stern traces the failure from unknown connection costs through over-submission, mega clusters and withdrawals to late surprise costs."
+    },
+    {
+      "at": "00:48:11",
+      "title": "SPP's Consolidated Planning Process",
+      "summary": "SPP plans transmission and interconnection together and publishes a binding fee before queue entry. The first fee is high because it includes overdue regional transmission."
+    },
+    {
+      "at": "00:53:37",
+      "title": "Market structure, MISO fast lanes and the role of the queue",
+      "summary": "Stern compares MISO and PJM and objects to the utility-only LARS process, saying the queue is where competition lowers cost. Crooks argues no market design removes the need to pay for investment."
+    },
+    {
+      "at": "01:01:36",
+      "title": "ACORE's macro grid campaign and BAAJA",
+      "summary": "Meehan sets out interregional planning priorities, the SPP-MISO coordinated system plan, what BAAJA would require, and the cost of failing to build, using Winter Storm Fern."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Grid United reversed the usual transmission development order on the North Plains Connector by securing local landowners and communities first and using them to bring in grid operators and state commissions afterwards.",
+      "kind": "mechanism",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:04:18",
+      "quote": "started with the local landowner communities, gotten their buy-in",
+      "concepts": ["North Plains Connector", "Merchant Transmission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid United says land rights on the North Plains Connector are all voluntary commitments rather than eminent domain, a result of direct payments to hosts, local grants through a third-party disburser, and hundreds of route changes.",
+      "kind": "fact",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:06:46",
+      "quote": "this is all voluntary uh landowner commitment",
+      "concepts": ["North Plains Connector"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interregional transmission may be among the cheapest resource adequacy options, but no market rule lets a utility claim its capacity value, so a utility investing in a line could have to pay again for capacity to meet its obligation.",
+      "kind": "opinion",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:07:47",
+      "quote": "there are not current market rules that allow them to capture that direct capacity benefit",
+      "concepts": ["Capacity Accreditation", "Resource Adequacy", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators credit interregional transmission with no capacity partly because they model only their own system; measuring the value requires loss of load expectation runs that model the connected systems at the same time.",
+      "kind": "mechanism",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:10:17",
+      "quote": "you're having to model systems simultaneously",
+      "concepts": ["Loss of Load Expectation", "Capacity Accreditation", "High-Voltage Direct Current Transmission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid United argues a bidirectional line can earn capacity value near or above its 3,000 MW rating, split 1,500 MW into MISO and 1,500 MW into SPP, because power can flow either way. This comes from the developer's own modelling.",
+      "kind": "number",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:10:17",
+      "quote": "it it might be very close to that 3,000 megawatts total or even higher",
+      "concepts": ["North Plains Connector", "Capacity Accreditation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Over a span of about 400 miles, the difference in when load peaks between regions is often a stronger source of capacity value for an interregional line than generation diversity.",
+      "kind": "mechanism",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:11:23",
+      "quote": "it's it's oftentimes that load profile that's even more uh diverse than the generation",
+      "concepts": ["High-Voltage Direct Current Transmission", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission capacity can be credited in three ways: a new resource class for lines, accrediting the resources behind the line as a proxy (which MISO is examining), or a payout route that depends on who funded the line.",
+      "kind": "mechanism",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:13:26",
+      "quote": "it's it's almost a proxy for for the line itself of the power that's flowing",
+      "concepts": ["Capacity Accreditation", "Midcontinent Independent System Operator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The value of accredited transmission can reach payers in two ways: a regionally funded portfolio lowers the reserve margin for everyone in the footprint, while a participant-funded line passes accredited capacity to its funders, who can lower their own margin or offer it in an auction.",
+      "kind": "mechanism",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:13:26",
+      "quote": "having that accredited capacity flow back to the specific funders",
+      "concepts": ["Planning Reserve Margin", "Participant Funding", "Capacity Accreditation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-distance HVDC projects are assembled from slices: the North Plains Connector has nine utility partners, with a 3,000 MW line needing a couple hundred megawatts from each of several participants, so utility investment decisions drive financing.",
+      "kind": "fact",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:15:37",
+      "quote": "a consortium of nine different utility partners",
+      "concepts": ["North Plains Connector", "Participant Funding"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid United received a final environmental impact statement from the Department of Energy for its project in 21 months, against a typical three to five years, which it credits partly to a large and diverse group of supporters.",
+      "kind": "fact",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:17:49",
+      "quote": "final environmental impact statement from the Department of Energy in just 21 months",
+      "concepts": ["Environmental Impact Statement", "North Plains Connector"],
+      "confidence": "high"
+    },
+    {
+      "text": "A Quebec to New York line that recently entered service took about 16 years from launch to commercial operation, and some US transmission projects have taken more than 20 years.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:17:49",
+      "quote": "That one I think took 16 years from project launch to commercial operations date.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long lines that link regions with cheap resources to distant load stall in cost-allocated planning because decision makers in several states, or several RTOs and ISOs, must agree how to divide costs among their customers.",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:24:42",
+      "quote": "a lot of different decision makers in different states must agree on how they're going to allocate costs",
+      "concepts": ["Transmission Cost Allocation", "Interregional Transmission Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under cap and floor, the developer sells into markets and keeps its revenue between two bounds. If market revenue R is below floor F, the backer pays F minus R. If R is above cap C, the backer receives R minus C. So developer revenue equals min(max(R, F), C).",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:25:42",
+      "quote": "the ratepayers would be on the hook to pay the amount up to the floor",
+      "concepts": ["Merchant Transmission", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "The floor in a cap-and-floor regime is set at roughly the project's total cost, perhaps slightly more, while the cap can sit above a regulated return of something like 10% in US terms, which pushes developers to propose high-value projects and use them fully.",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:25:42",
+      "quote": "something like a 10% uh return",
+      "concepts": ["Authorized Return on Equity", "Merchant Transmission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under Great Britain's regime, no one has yet had to pay for a floor, and some revenue above the cap has reached customers, according to RAP's Jenny Chen.",
+      "kind": "fact",
+      "speaker": "Jenny Chen",
+      "at": "00:25:42",
+      "quote": "no one's had to pay for a floor yet",
+      "concepts": ["Merchant Transmission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ofgem must negotiate cross-border interconnector terms with regulators in France, Norway, Ireland and others, and the two sides typically split the risk of paying for the floor 50-50, so a single regulator is not a precondition for cap and floor.",
+      "kind": "fact",
+      "speaker": "Jenny Chen",
+      "at": "00:29:24",
+      "quote": "typically they split the risk of paying for the floor 50-50",
+      "concepts": ["Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "A floor need not be backed by ratepayers: an infrastructure fund, the Transmission Facilitation Program, a data center company or any creditworthy entity could underwrite it, and ratepayers who do back it carry a contingent risk rather than a 100% upfront charge plus return.",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:30:27",
+      "quote": "It could be an infrastructure fund, it could be the transmission facilitation program.",
+      "concepts": ["Data Center", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center company could underwrite a floor and hand the above-cap revenue to a host community in exchange for permission to site there, turning the mechanism into a siting tool.",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:31:42",
+      "quote": "we'll transfer the above cap revenues to you, the community",
+      "concepts": ["Data Center", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "De-risking mechanisms lower the revenue a project must earn to break even but do not enlarge its revenue streams, so cap and floor needs market rules that compensate transmission for the services it provides.",
+      "kind": "mechanism",
+      "speaker": "Jenny Chen",
+      "at": "00:36:15",
+      "quote": "What it doesn't do is to improve the revenue streams.",
+      "concepts": ["Merchant Transmission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Lines between Great Britain and its neighbours can earn from capacity and ancillary services markets as well as congestion rents, whereas congestion rent may be one of the primary revenue streams for a US line.",
+      "kind": "fact",
+      "speaker": "Jenny Chen",
+      "at": "00:37:40",
+      "quote": "it doesn't only include congestion rents, which might be one of the primary revenue streams available here",
+      "concepts": ["Congestion Revenue", "Capacity Market", "Ancillary Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In most US queues a developer learns its interconnection cost, both the direct connection and network upgrades, only from study results, so the queue itself acts as a cost discovery tool, and a surprise $20 million to $30 million can kill a project.",
+      "kind": "mechanism",
+      "speaker": "Adam Stern",
+      "at": "00:44:46",
+      "quote": "you have to use the queue process as somewhat of a cost discovery tool",
+      "concepts": ["Interconnection Queue", "Network Upgrade", "Point of Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Cost uncertainty produces a loop in cluster studies: developers over-submit, clusters grow, upgrades grow and models struggle to solve, and when a large share withdraws, such as 70% in Stern's example, their assigned costs move to the remaining projects as late surprises.",
+      "kind": "mechanism",
+      "speaker": "Adam Stern",
+      "at": "00:46:58",
+      "quote": "the costs that were associated or assigned to those projects now get transferred to the projects that remain",
+      "concepts": ["Cluster Study", "Cluster Restudy", "Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "SPP's FERC-approved Consolidated Planning Process studies regional transmission and generator interconnection needs together and produces a binding interconnection fee known before a project enters the queue.",
+      "kind": "mechanism",
+      "speaker": "Adam Stern",
+      "at": "00:48:11",
+      "quote": "an interconnection fee that that is known ahead of time before you enter the queue",
+      "concepts": ["Consolidated Planning Process", "Southwest Power Pool", "Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "SPP's first Consolidated Planning Process fee is very high, partly because it includes regional transmission that should have been built years ago and partly as a premium for certainty that Clearway says it will accept unless it blocks projects.",
+      "kind": "fact",
+      "speaker": "Adam Stern",
+      "at": "00:49:12",
+      "quote": "it includes a lot of regional transmission that probably should have been built over the years",
+      "concepts": ["Consolidated Planning Process", "Southwest Power Pool"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Proactive planning can replace piecemeal queue upgrades with cheaper backbone lines, one or two backbone lines rather than 30 or 40 network upgrades in Stern's illustration, and that gain could justify adopting a version of SPP's process elsewhere.",
+      "kind": "opinion",
+      "speaker": "Adam Stern",
+      "at": "00:51:16",
+      "quote": "building one or two backbone lines as opposed to you know 30 or 40 network upgrades",
+      "concepts": ["Consolidated Planning Process", "Regional Transmission Planning", "Network Upgrade"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clearway opposes MISO's proposed Large Load Addition Resource Study because utilities alone could apply and so move past the queue, which it argues removes the competition that lowers costs.",
+      "kind": "opinion",
+      "speaker": "Adam Stern",
+      "at": "00:56:02",
+      "quote": "you essentially be bypassing the queue",
+      "concepts": ["Large Load Addition Resource Study", "Vertically Integrated Utility", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some public utility commissioners in MISO states, though supportive of vertically integrated utilities, are pressing MISO not to make an expedited interconnection process permanent, according to Clearway's Adam Stern.",
+      "kind": "fact",
+      "speaker": "Adam Stern",
+      "at": "00:57:05",
+      "quote": "they are pushing MISO to not have a permanent expedited process",
+      "concepts": ["Expedited Resource Addition Study", "Midcontinent Independent System Operator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection network upgrades keep growing partly because too little regional transmission is built, so projects in the queue are assigned work that belongs in regional planning.",
+      "kind": "mechanism",
+      "speaker": "Adam Stern",
+      "at": "01:00:24",
+      "quote": "we're building a transmission system that probably should be built in the regional process",
+      "concepts": ["Network Upgrade", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "SPP and MISO are selecting lines through a coordinated system plan, their version of interregional planning, but ACORE says the two do not fully evaluate the benefits, which keeps the outcome modest.",
+      "kind": "fact",
+      "speaker": "Colin Meehan",
+      "at": "01:07:00",
+      "quote": "They're not really fully evaluating all the potential benefits of those interregional transmission lines.",
+      "concepts": ["Interregional Transmission Planning", "Southwest Power Pool", "Midcontinent Independent System Operator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As described by ACORE, BAAJA would require all states and RTOs to commit to interregional transmission planning and require states to evaluate advanced transmission technologies and deploy them where customers benefit.",
+      "kind": "fact",
+      "speaker": "Colin Meehan",
+      "at": "01:09:07",
+      "quote": "they will they are required to deploy it",
+      "concepts": ["Bipartisan American Affordability and Jobs Act", "Grid-Enhancing Technology", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ACORE claims one extra gigawatt of interregional transmission during Winter Storm Fern would have saved PJM ratepayers tens of millions of dollars over a few days. The figure is unsourced in the episode and comes from an advocate for such lines.",
+      "kind": "number",
+      "speaker": "Colin Meehan",
+      "at": "01:12:15",
+      "quote": "over just tens of millions of dollars over just a few days",
+      "concepts": ["Winter Storm Fern", "PJM Interconnection", "Interregional Transmission Planning"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "North Plains Connector length",
+      "value": "420",
+      "unit": "miles",
+      "as_of": "2026-10",
+      "region": "Northern US, Western Interconnection to SPP and MISO",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:03:14"
+    },
+    {
+      "metric": "North Plains Connector capacity",
+      "value": "3,000",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "Northern US, Western Interconnection to SPP and MISO",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:03:14"
+    },
+    {
+      "metric": "North Plains Connector split into MISO",
+      "value": "1,500",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "MISO",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "North Plains Connector split into SPP",
+      "value": "1,500",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "SPP",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:10:17"
+    },
+    {
+      "metric": "North Plains Connector utility partners",
+      "value": "9",
+      "unit": "utilities",
+      "as_of": "2026-10",
+      "region": "Pacific Northwest to North Dakota and Montana",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "Typical share taken by each participating utility in a 3,000 MW line",
+      "value": "a couple hundred",
+      "unit": "MW",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "Time to final environmental impact statement, North Plains Connector",
+      "value": "21",
+      "unit": "months",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:17:49"
+    },
+    {
+      "metric": "Typical time to final environmental impact statement",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:17:49"
+    },
+    {
+      "metric": "Quebec to New York line, project launch to commercial operation",
+      "value": "16",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "Quebec and New York",
+      "speaker": "Ed Crooks",
+      "at": "00:17:49"
+    },
+    {
+      "metric": "Longest US transmission project durations",
+      "value": "more than 20",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Ed Crooks",
+      "at": "00:17:49"
+    },
+    {
+      "metric": "Illustrative regulated utility return, as a reference point for a cap",
+      "value": "about 10",
+      "unit": "%",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Jenny Chen",
+      "at": "00:25:42"
+    },
+    {
+      "metric": "Typical share of floor risk borne by each side of a British interconnector",
+      "value": "50",
+      "unit": "%",
+      "as_of": "2026-10",
+      "region": "Great Britain and neighbours",
+      "speaker": "Jenny Chen",
+      "at": "00:29:24"
+    },
+    {
+      "metric": "Clearway operating capacity",
+      "value": "over 14",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "27 US states",
+      "speaker": "Adam Stern",
+      "at": "00:40:11"
+    },
+    {
+      "metric": "Surprise interconnection cost that can end a project",
+      "value": "20 to 30",
+      "unit": "$ million",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Adam Stern",
+      "at": "00:45:54"
+    },
+    {
+      "metric": "Illustrative share of cluster projects dropping out",
+      "value": "70",
+      "unit": "%",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Adam Stern",
+      "at": "00:46:58"
+    },
+    {
+      "metric": "Current queue process duration",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026-10",
+      "region": "US",
+      "speaker": "Adam Stern",
+      "at": "00:49:12"
+    },
+    {
+      "metric": "Claimed savings from 1 GW more interregional transmission during Winter Storm Fern",
+      "value": "tens of millions",
+      "unit": "$ over a few days",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Colin Meehan",
+      "at": "01:12:15"
+    },
+    {
+      "metric": "ACORE members' share of US clean energy infrastructure projects added in 2025, sponsor statement",
+      "value": "more than 80",
+      "unit": "%",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Unclear speaker",
+      "at": "00:33:52"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Paying twice for resource adequacy",
+      "explanation": "If a utility funds a line that delivers capacity but the rules give it no credit, it must still buy or build accredited capacity. The line's reliability value is real but unrecognized, so the rational choice tilts to local peakers even when the line is cheaper.",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:07:47"
+    },
+    {
+      "name": "Accreditation as a reliability score",
+      "explanation": "Capacity accreditation scores how much a resource counts toward keeping the lights on in the toughest hours. Asking who gets scored, and on which modelling boundary, shows why an asset that spans two systems earns nothing when each system is modelled alone.",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:08:58"
+    },
+    {
+      "name": "Cap and floor payoff",
+      "explanation": "Developer revenue is min(max(R, F), C), where R is market revenue, F the floor and C the cap. The backer sells a put at F and receives a call at C. Developers keep incentive between the bounds, and the backer's cost is contingent rather than upfront. The speaker gave this verbally; the notation is the miner's.",
+      "speaker": "Jenny Chen",
+      "at": "00:25:42"
+    },
+    {
+      "name": "Cost allocating through the markets",
+      "explanation": "Instead of regulators agreeing shares in advance, a cap-and-floor line is paid by whoever buys its services. Ex ante allocation only matters for the contingent floor, which shrinks the dispute from who pays 100% to who bears the residual risk.",
+      "speaker": "Jenny Chen",
+      "at": "00:30:27"
+    },
+    {
+      "name": "De-risking versus revenue",
+      "explanation": "Separate two levers. Financing tools lower the break-even revenue, while market rules raise the revenue available. Neither replaces the other, so a de-risked line can still be undersized or idle if it cannot be paid for services.",
+      "speaker": "Jenny Chen",
+      "at": "00:36:15"
+    },
+    {
+      "name": "The queue as a cost discovery tool",
+      "explanation": "When price is only revealed by entering a process, participants enter many times to find it. Speculative volume is then a rational response to missing information, not just bad behaviour, and publishing the price before entry removes the reason to over-submit.",
+      "speaker": "Adam Stern",
+      "at": "00:44:46"
+    },
+    {
+      "name": "Certainty premium",
+      "explanation": "A developer may rationally accept a higher fixed interconnection fee in place of a lower uncertain cost, up to the point where projects stop being viable. A high fee should be judged against avoided restudies, delay and withdrawal, not just against past queue costs.",
+      "speaker": "Adam Stern",
+      "at": "00:50:13"
+    },
+    {
+      "name": "Bigger than the weather",
+      "explanation": "A grid large enough to span weather systems can import from unaffected regions during a storm, so the planning unit for reliability should be at least as large as the weather event.",
+      "speaker": "Colin Meehan",
+      "at": "01:03:44"
+    },
+    {
+      "name": "Prices as warning sign",
+      "explanation": "Rising scarcity prices come before physical reliability problems, so sustained price spikes during stress events should be read as an early signal of inadequate grid rather than only as a bill problem.",
+      "speaker": "Colin Meehan",
+      "at": "01:12:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "MISO and SPP will have rules recognizing HVDC capacity value by the end of 2026 or early 2027, subject to stakeholder process and likely FERC filings.",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:14:35",
+      "quote": "we are looking to see rules in MISO and SPP by the end of this year, early next year",
+      "deadline": "2027-03"
+    },
+    {
+      "text": "The US Senate will take up the BAAJA permitting bill by about November 10, 2026.",
+      "speaker": "Colin Meehan",
+      "at": "01:08:00",
+      "quote": "the Senate is going to take up the Baja bill",
+      "deadline": "2026-11-10"
+    },
+    {
+      "text": "If BAAJA passes, within five years all states and RTOs will be committed to interregional transmission planning because they will be required to.",
+      "speaker": "Colin Meehan",
+      "at": "01:09:07",
+      "quote": "you have all states and regional transmission organizations committed to and invested in interregional transmission planning",
+      "deadline": "2031"
+    },
+    {
+      "text": "Without federal permitting reform in the next five years, the US risks failing to meet demand growth, leading to higher prices and lower reliability.",
+      "speaker": "Colin Meehan",
+      "at": "01:11:14",
+      "quote": "we really risk not being able to meet the demand growth",
+      "deadline": "2031"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Capacity credit for interregional transmission",
+      "position": "Interregional lines deliver real capacity benefits and must be accredited, directly or through the resources behind them.",
+      "against": "Current grid operator accreditation rules, which credit resources and model each system alone",
+      "speaker": "Madeline Gould Laughlin",
+      "at": "00:10:17"
+    },
+    {
+      "topic": "Whether cap and floor can be imported to the US",
+      "position": "Great Britain also negotiates with neighbouring regulators and splits floor risk, and non-ratepayer backers can sidestep allocation disputes.",
+      "against": "Ed Crooks's challenge that Britain's single regulator makes the analogy weak and that US jurisdictions would still fight over who pays",
+      "speaker": "Jenny Chen",
+      "at": "00:29:24"
+    },
+    {
+      "topic": "Over-submission of projects to the queue",
+      "position": "Submitting more projects than will be built is a forced response to unknown costs, not reckless speculation.",
+      "against": "Regulators who criticize developers for throwing projects at the queue to see what sticks",
+      "speaker": "Adam Stern",
+      "at": "00:45:54"
+    },
+    {
+      "topic": "MISO's Large Load Addition Resource Study",
+      "position": "A utility-only route to the front of the line bypasses competition and raises costs; the queue should stay the main route for utility and independent projects alike.",
+      "against": "MISO's LARS proposal and the utilities that would use it",
+      "speaker": "Adam Stern",
+      "at": "00:56:02"
+    },
+    {
+      "topic": "Scope of the SPP-MISO coordinated system plan",
+      "position": "The plan is progress but its outlook is too modest because it does not count all the benefits of interregional lines.",
+      "against": "The benefit evaluation used by SPP and MISO",
+      "speaker": "Colin Meehan",
+      "at": "01:07:00"
+    }
+  ],
+  "concepts": [
+    "Interregional Transmission Planning",
+    "High-Voltage Direct Current Transmission",
+    "Capacity Accreditation",
+    "Resource Adequacy",
+    "Loss of Load Expectation",
+    "Planning Reserve Margin",
+    "Participant Funding",
+    "Merchant Transmission",
+    "Transmission Cost Allocation",
+    "Congestion Revenue",
+    "Interconnection Queue",
+    "Cluster Study",
+    "Cluster Restudy",
+    "Network Upgrade",
+    "Consolidated Planning Process",
+    "Regional Transmission Planning",
+    "Expedited Resource Addition Study",
+    "Large Load Addition Resource Study",
+    "Vertically Integrated Utility",
+    "Environmental Impact Statement",
+    "Grid-Enhancing Technology",
+    "Energy Affordability",
+    "Load Growth",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Cap and Floor Regime",
+      "definition": "A transmission revenue model from Great Britain in which a developer earns market revenue, a backer tops revenue up to a floor near project cost, and revenue above a cap goes back to the backer.",
+      "aliases": ["cap and floor", "cap-and-floor", "floor and cap"]
+    },
+    {
+      "name": "Transmission Capacity Accreditation",
+      "definition": "Crediting a transmission line, or the resources it enables, toward resource adequacy, usually through multi-system loss of load modelling.",
+      "aliases": ["capacity value of transmission", "HVDC capacity accreditation"]
+    },
+    {
+      "name": "Interconnection Cost Discovery",
+      "definition": "The use of queue entry and study results to learn connection and network upgrade costs, which encourages developers to submit more projects than they plan to build.",
+      "aliases": ["queue cost discovery"]
+    },
+    {
+      "name": "Coordinated System Plan",
+      "definition": "The joint SPP and MISO interregional transmission planning effort that selects lines across their seam.",
+      "aliases": ["CSP", "SPP-MISO Coordinated System Plan"]
+    }
+  ],
+  "entities": [
+    { "name": "Grid United", "kind": "company" },
+    { "name": "North Plains Connector", "kind": "organization" },
+    { "name": "Clearway Energy", "kind": "company" },
+    { "name": "Regulatory Assistance Project", "kind": "organization" },
+    { "name": "American Council on Renewable Energy", "kind": "organization" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Ofgem", "kind": "agency" },
+    { "name": "Bipartisan American Affordability and Jobs Act", "kind": "law" },
+    { "name": "Winter Storm Fern", "kind": "event" },
+    { "name": "ACORE Grid Forum", "kind": "event" },
+    { "name": "Ed Crooks", "kind": "person" },
+    { "name": "Madeline Gould Laughlin", "kind": "person" },
+    { "name": "Jenny Chen", "kind": "person" },
+    { "name": "Adam Stern", "kind": "person" },
+    { "name": "Colin Meehan", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Final environmental impact statement for the North Plains Connector",
+      "author": "US Department of Energy",
+      "at": "00:17:49"
+    },
+    {
+      "kind": "report",
+      "title": "SPP-MISO Coordinated System Plan",
+      "author": "Southwest Power Pool and Midcontinent Independent System Operator",
+      "at": "01:07:00"
+    },
+    {
+      "kind": "other",
+      "title": "Bipartisan American Affordability and Jobs Act bill text",
+      "author": "US Senate",
+      "at": "01:08:00"
+    }
+  ],
+  "open_questions": [
+    "Will MISO and SPP accredit transmission directly, or only through the resources behind it, and will FERC accept either in time for early 2030s projects?",
+    "Who would back a US cap-and-floor floor where several states share a line, and how would it fit with existing FERC cost allocation rules?",
+    "How much of the value of a cap-and-floor line can be earned in US markets if congestion rent is its main revenue stream?",
+    "Is SPP's binding interconnection fee low enough for projects to go ahead, and how much of it is overdue regional transmission?",
+    "Can a Consolidated Planning Process style fee work in restructured markets such as PJM, where the planner and the generation owners differ?",
+    "How would expedited routes such as ERAS and LARS affect competition and queue costs if they became permanent?",
+    "What happens to interregional planning if BAAJA fails, given past bipartisan permitting bills that stalled?"
+  ]
+}

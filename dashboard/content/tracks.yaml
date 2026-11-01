@@ -1,24 +1,25 @@
 # Müfredat: izler ve dersler okuma sırasıyla. Tasarım docs/dashboard.md içinde.
 #
 # notes alanı derslerin dayandığı notları "dosya > başlık" biçiminde verir.
-#   - 00 ile 16 arası dosyalar: data/research_notes/EPTR benzeri ABD veri sistemleri/
+#   - 01 ile 16 arası dosyalar: data/research_notes/EPTR benzeri ABD veri sistemleri/
 #   - "Field Guide" ile biten dosyalar: vault/70 Field Guides/
 #   - öteki dosyalar: data/research_notes/
 # Uzun başlıkların yalnız başı yazılmış olabilir. Aynı başlık bir notta birden çok
-# kez geçiyorsa yol "dosya > bölüm sorusu > başlık" olur.
+# kez geçiyorsa yol "dosya > bölüm sorusu > başlık" olur. Notlar ABD dışı karşılaştırmalar da
+# içerir. Dersler bu bölümlerin yalnız ABD tarafını işler.
 #
-# Her ders en çok üç dört hesabı tam işler: formül, terimler, kaynak, örnek, veri yeri.
-# Bu yüzden ders sayısı ilk hedefin üstünde. Hangi hesabın hangi derste olduğu
-# dashboard/content/coverage.md içinde.
+# Her hesap tam işlenir: formül, terimler, kaynak, örnek, veri yeri. Hesap taşıyan 60 dersin
+# ortalaması 3 hesaptır, en kalabalık ders 6 hesap taşır. Bu yüzden ders sayısı ilk hedefin
+# üstünde. Hangi hesabın hangi derste olduğu dashboard/content/coverage.md içinde.
 
 tracks:
   - id: gecis
-    title: "EPİAŞ'tan ABD'ye"
-    summary: "Bildiğin kurumları, piyasaları ve günlük takvimi ABD'deki karşılıklarıyla eşleştirir."
+    title: "ABD piyasasına giriş"
+    summary: "Kurumları, yedi piyasayı, para akışını ve bir piyasa gününü baştan kurar."
     hue: 1
     lessons:
       - id: kurumlar
-        title: "TEİAŞ ve EPİAŞ'ın ABD karşılığı: RTO, FERC, NERC"
+        title: "Kim ne yapar: FERC, NERC, RTO ve eyaletler"
         minutes: 20
         labs: []
         notes:
@@ -28,8 +29,6 @@ tracks:
           - "regional-markets.md > Who sets the rules"
           - "wholesale-design.md > Independent market monitors"
           - "02-ercot-spp.md > ERCOT sits largely outside FERC: what does that mean for its data rules?"
-          - "Regulation and Institutions Field Guide.md > Mapping to the Turkish system"
-        bridge: "TEİAŞ sistemi, EPİAŞ piyasayı işletir, EPDK düzenler. ABD'de ilk ikisi çoğu bölgede tek RTO'da birleşir."
       - id: piyasa-haritasi
         title: "Yedi piyasa ve RTO dışındaki bölgeler"
         minutes: 20
@@ -39,11 +38,9 @@ tracks:
           - "regional-markets.md > How each market pays for reliability"
           - "regional-markets.md > Market snapshots, with generation or supply mix where available"
           - "US Regional Markets Field Guide.md > Seven markets buy reliability seven ways"
-          - "US Regional Markets Field Guide.md > Mapping for a PTF and SMF reader"
           - "03-caiso-west.md > How are WEIM and EDAM data published, and what is the status of EDAM and Markets+ as of November 2026?"
           - "03-caiso-west.md > What is available for the non-market West: BPA, WECC, and bilateral hubs such as Mid-C and Palo Verde?"
           - "04-nyiso-isone-southeast.md > What exists in the Southeast and other non-RTO regions"
-        bridge: "Türkiye'de tek sistem, tek piyasa işletmecisi ve tek PTF var."
       - id: para-akisi
         title: "Kim kime öder: enerji, kapasite, iletim, uplift"
         minutes: 15
@@ -55,7 +52,6 @@ tracks:
           - "wholesale-design.md > Incentives by player"
           - "regional-markets.md > Who pays whom: the money flow"
           - "grid-fundamentals.md > Who pays whom: PJM as the worked ledger (H1 2026 against H1 2025)"
-        bridge: "Tedarikçinin GÖP alımı, dengesizlik tutarı, YEKDEM payı ve dağıtım bedeli."
       - id: piyasa-takvimi
         title: "Bir piyasa günü: day-ahead'den beş dakikalık dağıtıma"
         minutes: 20
@@ -66,23 +62,19 @@ tracks:
           - "01-pjm-miso.md > PJM daily cycle"
           - "01-pjm-miso.md > MISO daily cycle"
           - "Wholesale Power Market Design Field Guide.md > The daily sequence in PJM"
-          - "00-baseline-eptr2.md > 1. PTF, the day-ahead clearing price"
-        bridge: "GÖP kapanışı, KGÜP, GİP ve DGP takvimi."
       - id: nodal-tek-fiyat
-        title: "Tek fiyattan düğümsel fiyata: iki baralı ilk örnek"
+        title: "Neden düğümsel fiyat: iki baralı ilk örnek"
         minutes: 15
         labs: []
         notes:
           - "wholesale-design.md > What an LMP is"
           - "wholesale-design.md > Worked numeric example"
           - "grid-fundamentals.md > Power flow and transmission constraints"
-          - "Wholesale Power Market Design Field Guide.md > Mapping to the Turkish market"
-          - "00-baseline-eptr2.md > 1. PTF, the day-ahead clearing price"
-        bridge: "Tek PTF, K.PTF ve kâğıt üzerinde duran teklif bölgeleri."
+          - "10-calc-clearing-lmp.md > Calculation 19. The same case under single-zone clearing with redispatch"
 
   - id: fiyat
     title: "Fiyat nasıl oluşur"
-    summary: "SCUC, SCED ve LMP'yi adım adım kurar, hub, tavan ve piyasa gücü kurallarını PTF ile karşılaştırır."
+    summary: "SCUC, SCED ve LMP'yi adım adım kurar, hub, teklif tavanı ve piyasa gücü kurallarını işler."
     hue: 2
     lessons:
       - id: scuc-sced
@@ -94,8 +86,6 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 2. SCED, security-constrained economic dispatch"
           - "10-calc-clearing-lmp.md > What changed in 2025 and 2026?"
           - "grid-fundamentals.md > Unit commitment, dispatch and price formation"
-          - "00-baseline-eptr2.md > 1. PTF, the day-ahead clearing price"
-        bridge: "GÖP'ün MIQP çözümü, blok teklifler ve katılımcının kendi KGÜP kararı."
       - id: lmp-bilesenleri
         title: "LMP'nin üç bileşeni"
         minutes: 25
@@ -108,7 +98,6 @@ tracks:
           - "03-caiso-west.md > 1. LMP and its components"
           - "04-nyiso-isone-southeast.md > 1. LBMP, NYISO"
           - "04-nyiso-isone-southeast.md > 2. LMP, ISO-NE"
-        bridge: "PTF bir karar değişkeni olarak bulunur, LMP ise modelin dual değişkenidir."
       - id: marjinal-kayip
         title: "Marjinal kayıp ve kayıp bileşeni"
         minutes: 20
@@ -116,7 +105,6 @@ tracks:
         notes:
           - "10-calc-clearing-lmp.md > Calculation 4. Marginal losses and the loss surplus"
           - "11-calc-settlement-uplift.md > Calculation 5.3: marginal loss surplus"
-        bridge: "İSKK: kaybı fiyatta değil, miktarda düzelten katsayı."
       - id: hub-bolge-fiyati
         title: "Hub, bölge ve saatlik fiyat"
         minutes: 25
@@ -133,7 +121,6 @@ tracks:
           - "04-nyiso-isone-southeast.md > 3. Hub Price"
           - "04-nyiso-isone-southeast.md > 4. Real-time hourly from 5-minute prices"
           - "04-nyiso-isone-southeast.md > 5. Zonal price, ISO-NE"
-        bridge: "PTF ülke çapında bir hub gibidir ve saatte tek değer alır."
       - id: pricing-run
         title: "Dispatch run, pricing run ve fast-start"
         minutes: 30
@@ -143,7 +130,6 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 11. ELMP, and ex-ante against ex-post prices"
           - "11-calc-settlement-uplift.md > Calculation 4.2: PJM lost opportunity cost and fast-start pricing"
           - "wholesale-design.md > 5. Fast-start and extended pricing"
-        bridge: "GÖP blok teklifi, paradoksal kabul ve Fark Tutarı. K.PTF ile PTF ikilisi ex-ante ile ex-post değildir."
       - id: teklif-siniri-negatif
         title: "Teklif tavanı, teklif tabanı ve negatif LMP"
         minutes: 25
@@ -152,9 +138,6 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 14. Offer caps"
           - "10-calc-clearing-lmp.md > Calculation 18. Negative LMP"
           - "wholesale-design.md > Offer caps"
-          - "00-baseline-eptr2.md > 4. Positive and negative imbalance prices"
-          - "00-baseline-eptr2.md > 10. Other derived values"
-        bridge: "GÖP'te 0 ile 4.500 TL/MWh limiti. Pozitif dengesizlik fiyatı ise formülle −106 TL/MWh'e inebiliyor."
       - id: piyasa-gucu
         title: "Maliyet bazlı teklif ve piyasa gücü testleri"
         minutes: 30
@@ -165,18 +148,6 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 17. Conduct and impact tests"
           - "16-calc-gas-fuel.md > Calculation 6.3: from gas index to a PJM cost-based offer"
           - "wholesale-design.md > Market power mitigation"
-        bridge: "DGP tekliflerindeki %50 bant conduct testine en yakın kural. Türkiye'de yapısal teklif testi yok."
-      - id: ptf-lmp-kiyas
-        title: "Aynı şebeke, iki piyasa: PTF ve LMP"
-        minutes: 25
-        labs: [lmp-3bara]
-        notes:
-          - "10-calc-clearing-lmp.md > Calculation 19. The same case under single-zone clearing with redispatch"
-          - "10-calc-clearing-lmp.md > Calculation 20. SMF as a stack lookup against a real-time dual"
-          - "11-calc-settlement-uplift.md > Calculation 5.2: balancing congestion, and the Turkish alternative"
-          - "00-baseline-eptr2.md > 1. PTF, the day-ahead clearing price"
-          - "00-baseline-eptr2.md > 2. SMF, the system marginal price"
-        bridge: "PTF, 1 etiketli talimatlardan doğan kısıt maliyeti ve SMF yığını."
 
   - id: uzlasma
     title: "Uzlaştırma ve uplift"
@@ -186,15 +157,15 @@ tracks:
       - id: iki-asamali-uzlasma
         title: "İki aşamalı uzlaştırma: üretici ve yük"
         minutes: 25
-        labs: [iki-uzlasma]
+        labs: [iki-uzlastirma]
         notes:
           - "11-calc-settlement-uplift.md > Calculation 1.1: generator"
           - "11-calc-settlement-uplift.md > Calculation 1.2: load-serving entity (LSE)"
           - "10-calc-clearing-lmp.md > Calculation 5. Congestion surplus and two-settlement dollars"
           - "11-calc-settlement-uplift.md > Code and output for Question 1"
           - "wholesale-design.md > Two-settlement"
-          - "00-baseline-eptr2.md > 5. Imbalance quantity and amounts"
-        bridge: "GÖP satışı artı enerji dengesizlik tutarı. ABD'de açık ve fazla aynı fiyattan kapanır."
+          - "11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation"
+          - "11-calc-settlement-uplift.md > Code and output for Question 7"
       - id: uzlasma-araligi
         title: "Beş dakika, on beş dakika ve WEIM katmanları"
         minutes: 20
@@ -207,9 +178,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 2"
           - "03-caiso-west.md > 3. WEIM generator: FMM, RTD and uninstructed imbalance"
           - "03-caiso-west.md > 4. WEIM load"
-        bridge: "Saatlik PTF ve SMF, KGÜP'ten KUDÜP'e revizyon ve en erken 2027'de gelecek 15 dakikalık DGP."
       - id: talimat-sapmasi
-        title: "Talimata uymamanın bedeli: KÜPST'ün ABD'deki akrabaları"
+        title: "Talimata uymamanın bedeli"
         minutes: 30
         labs: []
         notes:
@@ -219,21 +189,9 @@ tracks:
           - "11-calc-settlement-uplift.md > Calculation 3.4: PJM and ISO-NE: no penalty, but the MWh join the uplift allocation"
           - "11-calc-settlement-uplift.md > ERCOT and CAISO: what the evidence supports"
           - "11-calc-settlement-uplift.md > The same miss under every rule"
+          - "11-calc-settlement-uplift.md > Why no k: the evidence"
           - "11-calc-settlement-uplift.md > Code and output for Question 3"
           - "02-ercot-spp.md > 6. SPP deviation and uplift"
-          - "00-baseline-eptr2.md > 6. KÜPST, the plan deviation charge"
-        bridge: "KÜPST: toleransı aşan plan sapmasının bedeli."
-      - id: k-katsayisi
-        title: "ABD'de neden k katsayısı yok"
-        minutes: 20
-        labs: [tr-abd-sapma]
-        notes:
-          - "11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation"
-          - "11-calc-settlement-uplift.md > Why no k: the evidence"
-          - "11-calc-settlement-uplift.md > Which US tools do what k does (my mapping, not a sourced table)"
-          - "11-calc-settlement-uplift.md > Code and output for Question 7"
-          - "00-baseline-eptr2.md > 4. Positive and negative imbalance prices"
-        bridge: "Pozitif ve negatif dengesizlik fiyatındaki k ve l katsayıları."
       - id: uplift-mantigi
         title: "Uplift neden var: make-whole ve PJM operating reserve"
         minutes: 30
@@ -244,8 +202,6 @@ tracks:
           - "11-calc-settlement-uplift.md > Why the netting window matters"
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
           - "wholesale-design.md > Uplift"
-          - "00-baseline-eptr2.md > 10. Other derived values"
-        bridge: "GÖP Fark Tutarı (dam-diff): aynı fikir, ama yalnız day-ahead'de ve hacme göre."
       - id: uplift-isolar
         title: "Her ISO'da uplift: RSG, NCPC, BPCG, DAMAP, RUC"
         minutes: 30
@@ -259,7 +215,6 @@ tracks:
           - "11-calc-settlement-uplift.md > CAISO bid cost recovery"
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
           - "04-nyiso-isone-southeast.md > 9. NCPC and BPCG"
-        bridge: "Fark Tutarı'nın real-time karşılığı yok. YAT alan santral kendi aşağı teklifiyle marjını korur."
       - id: kayip-firsat
         title: "Kayıp fırsat maliyeti kredisi"
         minutes: 15
@@ -268,20 +223,17 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 12. Lost opportunity cost credits"
           - "11-calc-settlement-uplift.md > Calculation 4.2: PJM lost opportunity cost and fast-start pricing"
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
-        bridge: "Türkiye'de LOC yok: DGP'de aşağı talimat alan santral PTF'den sattığı enerjiyi kendi teklifiyle geri alır."
       - id: artik-paralar
         title: "Artan para nereye gider: rant, kayıp fazlası, nötrlük"
         minutes: 30
         labs: []
         notes:
           - "11-calc-settlement-uplift.md > Calculation 5.1: congestion rent and FTR funding"
-          - "11-calc-settlement-uplift.md > Calculation 5.2: balancing congestion, and the Turkish alternative"
+          - "11-calc-settlement-uplift.md > Calculation 5.2: balancing congestion"
           - "11-calc-settlement-uplift.md > Calculation 5.3: marginal loss surplus"
           - "11-calc-settlement-uplift.md > Calculation 5.4: revenue neutrality and residuals"
           - "11-calc-settlement-uplift.md > Code and output for Question 5"
           - "10-calc-clearing-lmp.md > Calculation 5. Congestion surplus and two-settlement dollars"
-          - "00-baseline-eptr2.md > 10. Other derived values"
-        bridge: "Sıfır Bakiye Düzeltme Tutarı ve kısıt maliyeti."
       - id: uzlasma-takvimi
         title: "Uzlaştırma takvimi: ilk fatura, düzeltme, yeniden hesap"
         minutes: 15
@@ -292,7 +244,6 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 6"
           - "01-pjm-miso.md > Preliminary, final, corrections and versions"
           - "06-aggregators.md > Price corrections, resettlement and versions"
-        bridge: "İzleyen ayın 15'ine kadar uzlaştırma ve 12 döneme kadar geriye GDDK."
 
   - id: rezerv
     title: "Rezerv ve kıtlık fiyatlaması"
@@ -309,7 +260,6 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 13. Co-optimized reserves and shortage pricing"
           - "12-calc-reserves-scarcity-as.md > Code"
           - "wholesale-design.md > Ancillary services and co-optimization"
-        bridge: "PFK ve SFK ayrı ihalede alınır, rezerv fiyatı PTF'ye girmez."
       - id: ercot-kitlik
         title: "ERCOT: ORDC'den ASDC'ye"
         minutes: 30
@@ -321,7 +271,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 4.1: Shortage pricing"
           - "12-calc-reserves-scarcity-as.md > Code"
           - "wholesale-design.md > Current status: ERCOT after RTC+B"
-        bridge: "4.500 TL/MWh tavanı, orantılı kesinti ve AFL × 1,05 dengesizlik dalı."
       - id: ceza-faktorleri
         title: "PJM ve ISO-NE: ceza faktörleri ve kıtlık LMP'si"
         minutes: 25
@@ -334,7 +283,6 @@ tracks:
           - "wholesale-design.md > Scarcity pricing and operating reserve demand curves (ORDCs)"
           - "04-nyiso-isone-southeast.md > 7. Reserve pricing"
           - "04-nyiso-isone-southeast.md > 8. Day-ahead ancillary options, ISO-NE"
-        bridge: "Türkiye'de eksik rezervin bir fiyatı yok. Ceza yalnız teslim etmeyen sağlayıcıya yazılır."
       - id: rezerv-egrileri
         title: "MISO, NYISO, SPP: rezerv talep eğrileri"
         minutes: 25
@@ -344,10 +292,9 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 2.3: NYISO operating reserve demand curves and cascading"
           - "12-calc-reserves-scarcity-as.md > Calculation 2.5: SPP scarcity pricing"
           - "12-calc-reserves-scarcity-as.md > Calculation 2.6: CAISO, what could and could not be confirmed"
-          - "12-calc-reserves-scarcity-as.md > Live endpoint tests, 2026-11-01, about 21:30 Istanbul time"
+          - "12-calc-reserves-scarcity-as.md > Live endpoint tests, 2026-11-01"
           - "02-ercot-spp.md > 3. SPP operating reserve prices"
           - "02-ercot-spp.md > 4. SPP scarcity pricing"
-        bridge: "TEİAŞ'ın ilan ettiği asgari ve azami rezerv aralığı, fiyat limiti usulündeki VoLL."
       - id: regulasyon-pjm
         title: "Regülasyon ödemesi: Order 755 ve PJM"
         minutes: 30
@@ -357,7 +304,6 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 4.2: PJM regulation today (Phase 1 rules, since 2025-10-01)"
           - "12-calc-reserves-scarcity-as.md > Calculation 4.3: the PJM redesign"
           - "12-calc-reserves-scarcity-as.md > Code"
-        bridge: "SFK kapasite ödemesi: saatlik uniform fiyat, katılım 0 ya da 1."
       - id: regulasyon-diger
         title: "NYISO, MISO ve SPP'de regülasyon"
         minutes: 20
@@ -366,7 +312,6 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 4.4: NYISO regulation capacity and movement"
           - "12-calc-reserves-scarcity-as.md > Calculation 4.5: MISO regulation and mileage"
           - "12-calc-reserves-scarcity-as.md > Calculation 4.6: SPP mileage"
-        bridge: "SFK enerji iadesi (Madde 28): hareketi enerji dengesizliği üzerinden düzeltir."
       - id: talep-tarafi
         title: "Talep tarafı: Order 745 ve net fayda testi"
         minutes: 20
@@ -375,22 +320,6 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 5.1: the billing unit effect and the net benefit condition"
           - "12-calc-reserves-scarcity-as.md > Calculation 5.2: the monthly threshold"
           - "12-calc-reserves-scarcity-as.md > Calculation 5.3: paying and allocating demand response"
-          - "12-calc-reserves-scarcity-as.md > Calculation 6.4: Talep Tarafı Katılımı Hizmeti (Art. 31/B to 31/G)"
-        bridge: "Talep Tarafı Katılımı Hizmeti: TEİAŞ kritik günlerde toplayıcıdan yük düşümü alır."
-      - id: pfk-sfk-kiyas
-        title: "PFK ve SFK ile yan yana"
-        minutes: 25
-        labs: []
-        notes:
-          - "12-calc-reserves-scarcity-as.md > Calculation 6.1: PFK and SFK capacity payment (Art. 18, 19, 26, 27)"
-          - "12-calc-reserves-scarcity-as.md > Calculation 6.2: the SFK imbalance refund (Art. 28)"
-          - "12-calc-reserves-scarcity-as.md > Calculation 6.3: non-delivery (Art. 30, 31)"
-          - "12-calc-reserves-scarcity-as.md > Calculation 6.4: Talep Tarafı Katılımı Hizmeti (Art. 31/B to 31/G)"
-          - "12-calc-reserves-scarcity-as.md > Mapping table"
-          - "12-calc-reserves-scarcity-as.md > Turkish changes, dated"
-          - "12-calc-reserves-scarcity-as.md > Code"
-          - "00-baseline-eptr2.md > 9. Ancillary service capacity"
-        bridge: "PFK ve SFK kapasite bedeli, katılım faktörü ve %25 teslim etmeme bedeli."
 
   - id: kapasite
     title: "Kapasite ve kaynak yeterliliği"
@@ -406,7 +335,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 2.2: ELCC class rating"
           - "13-calc-capacity-adequacy.md > Calculation 1.4: ICAP to Accredited UCAP"
           - "13-calc-capacity-adequacy.md > Code and output: ELCC"
-        bridge: "KKO: kaynak türüne göre sabit oran. Güvenilirlik değeri değildir. Rüzgâr, hidro ve güneş kapsam dışıdır."
       - id: rpm-talep-egrisi
         title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
         minutes: 30
@@ -416,7 +344,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 1.2: Gross CONE, E&AS offset and Net CONE"
           - "13-calc-capacity-adequacy.md > Calculation 1.3: The VRR curve and the collar"
           - "13-calc-capacity-adequacy.md > Code and output: PJM"
-        bridge: "SMB, DMB, TMB ve EPDK'nın aylık bütçesi. Türkiye'de güvenilirlik hedefi yok."
       - id: rpm-muzayede
         title: "RPM müzayedesi: teklif tavanı, takas, yükün faturası"
         minutes: 30
@@ -430,7 +357,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Code and output: PJM"
           - "regional-markets.md > Worked numeric example 1: What $325/MW-day means on a bill"
           - "regional-markets.md > Worked numeric example 3: PJM's backstop as a contract for differences"
-        bridge: "Türkiye'de kapasite teklifi yok. Bedel iletim tarifesine yazılır, tepe yüke bağlanmaz."
       - id: performans-cezalari
         title: "Kıtlık anının hesabı: PAI ve Pay-for-Performance"
         minutes: 25
@@ -440,7 +366,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 5.2: ISO-NE Pay-for-Performance"
           - "12-calc-reserves-scarcity-as.md > Calculation 2.4: ISO-NE reserve constraint penalty factors, capacity performance and DASI"
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
-        bridge: "KÜPST ve Kapasite Yönetmeliği'nin %20 teslim etmeme kuralı."
       - id: miso-pra
         title: "MISO: mevsimsel müzayede ve RBDC"
         minutes: 25
@@ -451,7 +376,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 3.2: PRA clearing, the ACP and accreditation"
           - "13-calc-capacity-adequacy.md > Calculation 3.3: Capacity Deficiency Charge and RBDC Opt-Out"
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
-        bridge: "Türkiye'de tedarikçinin kapasite yükümlülüğü yok. MISO'da yük kapasitesini kendi getirir ya da müzayededen alır."
       - id: nyiso-isone-kapasite
         title: "NYISO ICAP eğrisi ve ISO-NE'nin yeni müzayedesi"
         minutes: 25
@@ -464,7 +388,6 @@ tracks:
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
           - "04-nyiso-isone-southeast.md > 10. Capacity, ISO-NE"
           - "04-nyiso-isone-southeast.md > 11. Capacity, NYISO"
-        bridge: "Aylık kapasite ödemesi ve bütçenin sabit yarı yarıya bölünmesi."
       - id: muzayedesiz-yeterlilik
         title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
         minutes: 25
@@ -479,21 +402,10 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 3.7: SPP requirement and deficiency"
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
           - "02-ercot-spp.md > 7. ERCOT offer caps and peaker net margin"
-        bridge: "Güvenilirliği yalnız enerji fiyatı taşısaydı: PTF tavanı ve askıdaki 20 saat kuralı."
-      - id: tr-kapasite-kiyas
-        title: "Türkiye kapasite mekanizmasıyla yan yana"
-        minutes: 20
-        labs: []
-        notes:
-          - "13-calc-capacity-adequacy.md > Calculation 6.1: Turkish capacity payment"
-          - "14-calc-ftr-virtuals-hedging.md > 30. Capacity mechanism as a put spread on PTF"
-          - "13-calc-capacity-adequacy.md > Code and output: other markets"
-          - "00-baseline-eptr2.md > 8. Capacity mechanism payment"
-        bridge: "Kapasite Mekanizması: yarısı kaynak türüne, yarısı saatlik PTF formülüne göre dağıtılan aylık bütçe."
 
   - id: ftr
     title: "FTR, sanal işlemler ve riskten korunma"
-    summary: "Türkiye'de olmayan konum riskini, day-ahead ile real-time arasındaki pozisyonu ve vadeli araçları fiyatlar."
+    summary: "Konum riskini, day-ahead ile real-time arasındaki pozisyonu ve vadeli araçları fiyatlar."
     hue: 6
     lessons:
       - id: ftr-temelleri
@@ -506,7 +418,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Live tests for this note"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
           - "wholesale-design.md > Congestion rights"
-        bridge: "Tek PTF'de konum farkı sıfırdır. Amaçça en yakın araç sınır kapasitesi tahsisi, ama o fiziksel bir haktır."
       - id: sft-muzayede
         title: "Fizibilite testi, FTR müzayedesi, gelir yeterliliği"
         minutes: 30
@@ -516,7 +427,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 4. FTR auction clearing"
           - "14-calc-ftr-virtuals-hedging.md > 7. Revenue adequacy"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
-        bridge: "KPTF'nin bölgeler arası akış kontrolü ve sınır hatlarındaki NTC limitleri."
       - id: arr-fonlama
         title: "ARR ve eksik fonlama: açığı kim taşır"
         minutes: 30
@@ -528,7 +438,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 for transmission rights"
           - "11-calc-settlement-uplift.md > Calculation 5.1: congestion rent and FTR funding"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
-        bridge: "Fark Tutarı'nın alıcılara paylaştırılması ve operatörü sıfırda tutan SBDT."
       - id: sanal-islemler
         title: "Sanal teklifler: INC, DEC, UTC"
         minutes: 30
@@ -541,7 +450,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 for virtuals"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 2"
           - "11-calc-settlement-uplift.md > Code and output for Question 1"
-        bridge: "GÖP'te alıp GİP'te satmak. Varlıksız kalan pozisyon ise dengesizlikte hep zarar eder."
       - id: teminat-kurallari
         title: "Teminat ve müsadere kuralları"
         minutes: 25
@@ -552,7 +460,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 14. FTR forfeiture rule"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 2"
-        bridge: "GÖP, GİP ve VEP teminatları. RG 33168 piyasa suistimali kuralı davranışa bakar, otomatik hesap yapmaz."
       - id: baz-riski
         title: "Hub'dan düğüme baz riski"
         minutes: 15
@@ -560,7 +467,6 @@ tracks:
         notes:
           - "14-calc-ftr-virtuals-hedging.md > 15. Hub-to-node basis"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
-        bridge: "VEP'in tek teklif bölgesi Türkiye'dir, bu yüzden baz yoktur."
       - id: vadeli-urunler
         title: "Vadeli ürünler: 5x16, aylık future, opsiyon"
         minutes: 30
@@ -571,7 +477,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 22. Options: monthly, average-price and daily"
           - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 for forwards"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 4"
-        bridge: "VİOP ve VEP yalnız baz yük sunar. Saat değişiminde 23 ve 25 saatlik günler orada da sayılır."
       - id: ppa
         title: "PPA ve sanal PPA: baz, şekil, hacim"
         minutes: 30
@@ -582,22 +487,6 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 25. Shape and volume risk"
           - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 for PPAs"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 5"
-        bridge: "YEKDEM: PTF üzerine yazılmış devlet fark sözleşmesi."
-      - id: tr-korunma-kiyas
-        title: "VİOP, VEP ve YEKDEM ile yan yana"
-        minutes: 25
-        labs: []
-        notes:
-          - "14-calc-ftr-virtuals-hedging.md > 26. VİOP base-load electricity future"
-          - "14-calc-ftr-virtuals-hedging.md > 27. VEP base-load physical future"
-          - "14-calc-ftr-virtuals-hedging.md > 28. Bilateral contracts"
-          - "14-calc-ftr-virtuals-hedging.md > 29. The imbalance formula as an anti-virtual"
-          - "14-calc-ftr-virtuals-hedging.md > 30. Capacity mechanism as a put spread on PTF"
-          - "14-calc-ftr-virtuals-hedging.md > 31. YEKDEM as a CfD on PTF"
-          - "14-calc-ftr-virtuals-hedging.md > Side-by-side"
-          - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 in Turkey that affects these calculations"
-          - "14-calc-ftr-virtuals-hedging.md > Code for question 6"
-        bridge: "VİOP, VEP, ikili anlaşma, dengesizlik formülü, kapasite ödemesi ve YEKDEM."
 
   - id: tarife
     title: "Tarife, perakende ve politika"
@@ -615,7 +504,6 @@ tracks:
           - "15-calc-utility-retail-policy.md > How is a utility revenue requirement built, and how does it become a rate per kWh? > Code and output for this question **[L]**"
           - "regulation-institutions.md > State cost-of-service ratemaking, step by step"
           - "regulation-institutions.md > Worked example B: a revenue requirement"
-        bridge: "EPDK'nın dağıtım bedeli ve gelir tavanı. Türkiye'de açık bir getiri davası yok."
       - id: iletim-bedeli
         title: "Formül tarifesi ve iletim bedeli"
         minutes: 30
@@ -626,7 +514,6 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 8: regional cost allocation (PJM DFAX, Order 1920)"
           - "15-calc-utility-retail-policy.md > How is a utility revenue requirement built, and how does it become a rate per kWh? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > How are transmission charges computed? > Code and output for this question **[L]**"
-        bridge: "TEİAŞ iletim tarifesi ve GDDK'daki önce tahmin, sonra düzeltme mantığı."
       - id: zirve-bedelleri
         title: "Zirve saatleri: 4CP, 12CP ve kapasite bileti"
         minutes: 25
@@ -635,7 +522,6 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 6: ERCOT 4CP and the proposed 12CP"
           - "15-calc-utility-retail-policy.md > Calculation 7: PJM peak load contribution and the capacity charge"
           - "15-calc-utility-retail-policy.md > How are transmission charges computed? > Code and output for this question **[L]**"
-        bridge: "Türkiye'de birkaç zirve saate bağlı bedel yok. En yakın yük tarafı kalemi 2027'de başlayacak tüketim KÜPST'ü."
       - id: perakende-fatura
         title: "ABD faturası satır satır"
         minutes: 25
@@ -643,10 +529,7 @@ tracks:
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 9: restructured bill"
           - "15-calc-utility-retail-policy.md > Calculation 10: vertically integrated bill"
-          - "15-calc-utility-retail-policy.md > Calculation 22: a Turkish tariff against a US bill, line by line"
           - "15-calc-utility-retail-policy.md > What is inside a retail bill, and how do net metering and net billing work? > Code and output for this question **[L]**"
-          - "15-calc-utility-retail-policy.md > How do these compare with the YEKDEM unit cost and Turkish tariff structure? > Code and output for this question **[L]**"
-        bridge: "Aktif enerji bedeli, dağıtım bedeli, ETV ve KDV."
       - id: net-metering
         title: "Net metering ve net billing"
         minutes: 20
@@ -654,7 +537,6 @@ tracks:
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 11: net metering and net billing"
           - "15-calc-utility-retail-policy.md > What is inside a retail bill, and how do net metering and net billing work? > Code and output for this question **[L]**"
-        bridge: "Lisanssız üretimde fazla enerjinin PTF ve p katsayısıyla değerlenmesi."
       - id: vergi-kredileri
         title: "Vergi kredileri: 45Y, 48E, 45X ve yabancı varlık testi"
         minutes: 30
@@ -666,7 +548,6 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 15: foreign-entity test and transferability"
           - "15-calc-utility-retail-policy.md > How do the federal tax credits work after the 2025 budget law, and how is LCOE computed with and without them? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > What changed in 2025 and 2026"
-        bridge: "YEKDEM fiyatı ve yerli katkı ilaveleri: destek kWh başına ve tüketiciden."
       - id: lcoe
         title: "LCOE: kredili ve kredisiz"
         minutes: 25
@@ -674,7 +555,6 @@ tracks:
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 16: LCOE with and without credits"
           - "15-calc-utility-retail-policy.md > How do the federal tax credits work after the 2025 budget law, and how is LCOE computed with and without them? > Code and output for this question **[L]**"
-        bridge: "YEKF'nin hedef fiyat rolü ve kapasite mekanizmasındaki TMB."
       - id: karbon-fiyati
         title: "Karbon fiyatı teklife nasıl girer: RGGI ve Kaliforniya"
         minutes: 20
@@ -684,7 +564,6 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 18: California cap-and-invest"
           - "15-calc-utility-retail-policy.md > How do RECs, RPS, RGGI, California cap-and-invest, LCFS and RINs enter power and fuel prices? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > Live fetch log, 2026-11-01 **[L]**"
-        bridge: "ETS maliyeti Türkiye'de henüz teklifte yok. Geldiğinde gaz santralinin PTF teklifine aynı biçimde girecek."
       - id: rec-rps-yakit
         title: "REC, RPS, LCFS ve RIN"
         minutes: 25
@@ -692,11 +571,7 @@ tracks:
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 19: RECs and RPS"
           - "15-calc-utility-retail-policy.md > Calculation 20: LCFS and RINs"
-          - "15-calc-utility-retail-policy.md > Calculation 21: YEKDEM unit cost against RPS unit cost"
           - "15-calc-utility-retail-policy.md > How do RECs, RPS, RGGI, California cap-and-invest, LCFS and RINs enter power and fuel prices? > Code and output for this question **[L]**"
-          - "15-calc-utility-retail-policy.md > How do these compare with the YEKDEM unit cost and Turkish tariff structure? > Code and output for this question **[L]**"
-          - "00-baseline-eptr2.md > 7. YEKDEM unit cost"
-        bridge: "YEKDEM birim maliyeti ve YEK-G sertifikası."
 
   - id: gaz
     title: "Gaz ve yakıt"
@@ -712,9 +587,6 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 1.2: splitting a power schedule across two gas days"
           - "16-calc-gas-fuel.md > How does the gas day and nomination cycle work, and how does it collide with the power market day? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How does the gas day and nomination cycle work, and how does it collide with the power market day? > Code for this question"
-          - "16-calc-gas-fuel.md > Terms"
-          - "16-calc-gas-fuel.md > Side by side"
-        bridge: "08:00'de başlayan gaz günü, G-1 16:45 TMB onayı ve G 15:45'e kadar TMDB."
       - id: henry-hub
         title: "Henry Hub, Inside FERC ve Gas Daily"
         minutes: 30
@@ -724,7 +596,6 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 2.2: Inside FERC first-of-month index"
           - "16-calc-gas-fuel.md > Calculation 2.3: Gas Daily and NGI daily indices"
           - "16-calc-gas-fuel.md > How are Henry Hub futures settled, how does basis work, and how are indices such as Inside FERC and Gas Daily formed? > Code for this question"
-        bridge: "GRF: borsa işlemlerinin ağırlıklı ortalaması. Anket yok, kural herkese açık."
       - id: gaz-bazi
         title: "Gaz bazı, swing ve gerçek 2026 farkları"
         minutes: 25
@@ -733,9 +604,7 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 2.4: basis, and the ICE basis future"
           - "16-calc-gas-fuel.md > Calculation 2.5: index and swing futures (daily against monthly)"
           - "16-calc-gas-fuel.md > Calculation 2.6: real next-day basis, 2026 data"
-          - "16-calc-gas-fuel.md > Calculation 2.7: the Turkish references: GRF, GGF and VGP base price"
           - "16-calc-gas-fuel.md > How are Henry Hub futures settled, how does basis work, and how are indices such as Inside FERC and Gas Daily formed? > Code for this question"
-        bridge: "Tek sanal noktalı STP'de baz piyasası yok. Referanslar GRF, GGF ve VGP baz fiyatı."
       - id: boru-hatti
         title: "Boru hattı faturası: rezervasyon, yakıt, kapasite devri"
         minutes: 30
@@ -745,10 +614,8 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 3.2: usage charges, in-kind fuel and the flow decision"
           - "16-calc-gas-fuel.md > Calculation 3.3: how the fuel percentage is set"
           - "16-calc-gas-fuel.md > Calculation 3.4: capacity release"
-          - "16-calc-gas-fuel.md > Calculation 3.5: the Turkish transmission tariff"
           - "16-calc-gas-fuel.md > How are pipeline charges computed: reservation and usage charges, fuel retention and capacity release? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How are pipeline charges computed: reservation and usage charges, fuel retention and capacity release? > Code for this question"
-        bridge: "BOTAŞ giriş-çıkış tarifesi: kapasite bedeli artı hizmet bedeli."
       - id: cash-out
         title: "Gaz dengesizliği: kademeli cash-out"
         minutes: 30
@@ -759,22 +626,18 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 4.3: TGP's daily imbalance charge"
           - "16-calc-gas-fuel.md > Calculation 4.5: SNG's majority and minority test"
           - "16-calc-gas-fuel.md > Calculation 4.6: EPNG's carried thresholds"
-          - "16-calc-gas-fuel.md > Turkish electricity rules against gas rules, same formula family"
           - "16-calc-gas-fuel.md > How do imbalance cash-outs and operational flow order penalties work? > Code for this question"
-        bridge: "DGAF ve DGSF: GRF'nin ±%5'i, günlük hesap, aylara taşınmaz."
       - id: ofo-cezalari
         title: "OFO, kritik gün ve cezanın gittiği yer"
         minutes: 20
         labs: []
         notes:
           - "16-calc-gas-fuel.md > Calculation 4.4: OFO and critical-day penalties"
-          - "16-calc-gas-fuel.md > Calculation 4.7: Turkish DGAF and DGSF (the direct analog of cash-out)"
           - "16-calc-gas-fuel.md > Calculation 4.8: where the money goes"
           - "16-calc-gas-fuel.md > One worked comparison, same-size shortfall"
           - "16-calc-gas-fuel.md > How do imbalance cash-outs and operational flow order penalties work? > Code for this question"
           - "16-calc-gas-fuel.md > Changes in 2025 and 2026, all topics"
           - "16-calc-gas-fuel.md > Live test log [L]"
-        bridge: "Operasyonel Akış Tedbirleri, Zor Gün ve BAST."
       - id: gaz-depolama
         title: "Depolama değeri: intrinsic ve extrinsic"
         minutes: 30
@@ -786,7 +649,6 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 5.4: reading storage data"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Code for this question"
-        bridge: "BOTAŞ'ın Silivri ve Tuz Gölü depoları ile VGP'nin aylık eğrisi. BOTAŞ tarifesi bu eğrideki farkı sınırlar."
       - id: lng-netback
         title: "LNG: FOB fiyatı ve netback"
         minutes: 20
@@ -796,7 +658,6 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 5.6: LNG netback"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Code for this question"
-        bridge: "GRF'nin USD/MMBtu karşılığı ve BOTAŞ'ın yayımlanmayan ithalat fiyatları."
       - id: spark-isi-orani
         title: "Spark spread ve ısı oranı"
         minutes: 25
@@ -805,10 +666,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 16. Spark spread, dark spread and implied heat rate"
           - "16-calc-gas-fuel.md > Calculation 6.1: spark spread and implied heat rate, live EIA data"
           - "16-calc-gas-fuel.md > Calculation 6.2: real example, New England 2021 to 2025, with emissions"
-          - "16-calc-gas-fuel.md > Calculation 6.6: the Turkish version on live data"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
           - "16-calc-gas-fuel.md > How does the marginal heat rate link gas to power prices? Work a real example with numbers. > Code for this question"
-        bridge: "PTF eksi ısı oranı çarpı gaz fiyatı, gaz fiyatı olarak GRF ya da BOTAŞ tarifesi."
       - id: gazdan-lmp-ye
         title: "Gaz fiyatı LMP'ye nasıl geçer"
         minutes: 25
@@ -818,7 +677,6 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 6.4: dispatch LP: LMP as a dual, and a heat rate that jumps"
           - "16-calc-gas-fuel.md > Calculation 6.5: when gas stops being marginal: fuel switching and Winter Storm Fern"
           - "16-calc-gas-fuel.md > How does the marginal heat rate link gas to power prices? Work a real example with numbers. > Code for this question"
-        bridge: "GÖP ve DGP tekliflerinde maliyet kuralı yok. PTF tavanı gaz maliyetinin fiyata geçişini keser."
       - id: tolling
         title: "Santrali değerlemek: tolling ve spread opsiyonu"
         minutes: 30
@@ -828,23 +686,20 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 18. Tolling value: commitment-constrained intrinsic, solved with a MILP"
           - "14-calc-ftr-virtuals-hedging.md > 19. Spread option value of a toll (Kirk approximation)"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
-        bridge: "KGÜP planı, blok teklifler ve kapasite mekanizmasının sabit maliyet ödemesi."
 
   - id: veriye-dokunma
     title: "Veriye dokunma"
-    summary: "EPTR'de yaptığını ABD'de yapar: her sistemden veri çeker, eptr2 karşılığını bulur, sayıları doğrular."
+    summary: "Her operatörden ve federal sistemden veri çeker, sürüm tuzaklarını gösterir, sayıları doğrular."
     hue: 9
     lessons:
-      - id: eptr-abd-haritasi
-        title: "EPTR'nin ABD haritası: neden tek platform yok"
+      - id: veri-haritasi
+        title: "ABD veri haritası: neden tek platform yok"
         minutes: 20
         labs: []
         notes:
-          - "05-federal.md > What is the legal basis for US transparency, and how does it compare with Turkey's single-platform obligation?"
-          - "05-federal.md > For each Turkish data type in the baseline, what is the closest dataset here?"
-          - "06-aggregators.md > Which eptr2 features already have a US match, and which do not?"
-          - "00-baseline-eptr2.md > What is unusual about EPTR compared with a typical market data system?"
-        bridge: "EPTR: tek platform, tek düzenleme ve EPDK'nın yazdığı veri listesi."
+          - "05-federal.md > What is the legal basis for US transparency"
+          - "05-federal.md > Access test results, 2026-11-01"
+          - "06-aggregators.md > How gridstatus reaches each operator"
       - id: pjm-miso-veri
         title: "PJM ve MISO'dan veri çekmek"
         minutes: 25
@@ -853,18 +708,14 @@ tracks:
           - "01-pjm-miso.md > What public data systems does each operator run?"
           - "01-pjm-miso.md > Which systems need an account or membership, and what stays closed to the public?"
           - "01-pjm-miso.md > When are offers, bids and unit-level data released, at what lag and masking?"
-          - "01-pjm-miso.md > How do the eptr2 data types map onto PJM and MISO?"
-        bridge: "eptr2'deki mcp ve rt-cons çağrıları: burada her biri ayrı besleme."
       - id: ercot-spp-veri
         title: "ERCOT ve SPP'den veri çekmek"
         minutes: 25
         labs: []
         notes:
           - "02-ercot-spp.md > What public data systems does each operator run, and how do you start pulling from each?"
-          - "02-ercot-spp.md > ERCOT publishes unit-level data after a lag: how close is that to KGÜP and UEVM, and what exactly is published?"
-          - "02-ercot-spp.md > For each Turkish data type, what is the closest dataset, its name, granularity and delay?"
+          - "02-ercot-spp.md > ERCOT publishes unit-level data after a lag"
           - "02-ercot-spp.md > ERCOT sits largely outside FERC: what does that mean for its data rules?"
-        bridge: "KGÜP ve UEVM: ERCOT'un 60 gün gecikmeli birim verisi en yakın karşılık."
       - id: caiso-bati-veri
         title: "CAISO, WEIM ve Batı'dan veri çekmek"
         minutes: 20
@@ -873,9 +724,7 @@ tracks:
           - "03-caiso-west.md > From Tideseed's network, which Western systems can actually be reached?"
           - "03-caiso-west.md > What does CAISO publish, system by system?"
           - "03-caiso-west.md > What are the OASIS API limits and the common failures practitioners hit?"
-          - "03-caiso-west.md > For each EPTR data type, what is the closest Western dataset?"
           - "03-caiso-west.md > What is available for the non-market West: BPA, WECC, and bilateral hubs such as Mid-C and Palo Verde?"
-        bridge: "EPTR'ye Türkiye'den TGT ile girersin. caiso.com ise bu ağdan DNS aşamasında açılmadı."
       - id: nyiso-isone-veri
         title: "NYISO, ISO-NE ve Güneydoğu'dan veri çekmek"
         minutes: 25
@@ -885,28 +734,32 @@ tracks:
           - "04-nyiso-isone-southeast.md > What does ISO-NE publish?"
           - "04-nyiso-isone-southeast.md > What exists in the Southeast and other non-RTO regions"
           - "04-nyiso-isone-southeast.md > When are offers and bids released in NYISO and ISO-NE, at what lag and masking?"
-          - "04-nyiso-isone-southeast.md > How do EPTR's key data types map to these systems?"
-        bridge: "Madde 6/4 kimlik açıklayan veriyi kısıtlar. ISO-NE ise isimli uplift raporu yayımlar."
       - id: federal-veri
         title: "EIA, FERC, EPA: federal veri katmanı"
         minutes: 25
         labs: []
         notes:
           - "05-federal.md > What do the federal systems offer, and how does each one work inside?"
-          - "05-federal.md > How close is EPA CAMPD to a plant-level generation feed such as UEVM or real-time generation by plant?"
-          - "05-federal.md > EPTR also covers gas: what are the gas equivalents, and what is free and what is paid?"
+          - "05-federal.md > How close is EPA CAMPD to a plant-level generation feed"
+          - "05-federal.md > EIA Weekly Natural Gas Storage Report"
+          - "05-federal.md > Other free EIA gas data"
+          - "05-federal.md > Interstate pipeline electronic bulletin boards"
+          - "05-federal.md > CFTC Commitments of Traders"
+          - "05-federal.md > Free against paid"
           - "05-federal.md > What is the status of these sources after the 2025 budget and staffing changes?"
-        bridge: "uevm, rt-gen, gen-uevcb ve ng-tr-stock-amount anahtarları."
       - id: gridstatus
-        title: "gridstatus: eptr2'nin ABD akrabası"
+        title: "gridstatus: operatörleri tek istemciyle okumak"
         minutes: 20
         labs: []
         notes:
-          - "06-aggregators.md > What is the closest US counterpart of eptr2, and how do gridstatus and the hosted GridStatus.io API work inside?"
+          - "06-aggregators.md > Card: gridstatus (open-source client)"
+          - "06-aggregators.md > Card: Grid Status hosted API and gridstatusio"
+          - "06-aggregators.md > How gridstatus reaches each operator"
+          - "06-aggregators.md > How it normalizes time and columns"
+          - "06-aggregators.md > The hosted call pattern"
+          - "06-aggregators.md > CLI and MCP"
           - "06-aggregators.md > What other open projects matter, and which are maintained as of 2026?"
           - "06-aggregators.md > What do professionals pay for, what does each vendor add, and at what price level?"
-          - "00-baseline-eptr2.md > What does eptr2 add: the one-call pattern, composite functions, cost calculators, CLI, MCP server, agent skills?"
-        bridge: "eptr2: EPTR2.call, composite fonksiyonlar ve maliyet hesaplayıcılar."
       - id: surum-saat-tuzaklari
         title: "Run, sürüm ve saat tuzakları"
         minutes: 20
@@ -917,7 +770,6 @@ tracks:
           - "06-aggregators.md > Retention and file traps"
           - "01-pjm-miso.md > How are the datasets produced, and how do they change after first posting?"
           - "03-caiso-west.md > How do the markets create the data: runs, timing, IDs, preliminary and final values, corrections, resettlement and versions?"
-        bridge: "K.PTF'den PTF'ye geçiş, GDDK revizyonları ve saat değişiminde 23 ile 25 saatlik günler."
       - id: lmp-dogrulama
         title: "Bir LMP dosyasını kendin doğrula"
         minutes: 25
@@ -928,4 +780,3 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 6"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
           - "06-aggregators.md > Calculations the aggregators do"
-        bridge: "eptr2 çıktısını regülasyon formülüyle karşılaştırmak: aynı alışkanlık, başka dosyalar."

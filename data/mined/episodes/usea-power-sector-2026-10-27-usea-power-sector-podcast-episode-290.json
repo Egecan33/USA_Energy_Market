@@ -1,0 +1,290 @@
+{
+  "episode_id": "usea-power-sector-2026-10-27-usea-power-sector-podcast-episode-290",
+  "one_liner": "CTC Global's CEO, on a podcast his company sponsored, argues that swapping conductors on existing towers doubles capacity faster than new lines, and that fiber-sensing conductors let operators use the margin they now hold back.",
+  "summary": "Herman Trabish, in a CTC Global sponsored episode, asks CEO J.D. Sitton why transmission is the bottleneck for new load. Sitton says the US grid was planned for basically flat demand for over 20 years, so it has little room left. Every new generator or load therefore gets a 'maybe' while the utility studies whether the system can take it and who pays. Demand projections jumped within 12 to 24 months, and he calls utility planning tools overmatched. The queue topped 2,000 GW at the end of last year, and he says the constraint is the ability to say yes with confidence, not capital. Large off-grid systems are being built because utilities cannot respond quickly enough, not because sponsors prefer them, which costs uptime and removes load that could dilute system costs. He rejects the idea that off-grid power in itself shows utility failure. He then splits advanced transmission technologies in two: sensors strung on existing lines, which can free 10 to 15% on a good day but can also tighten operations, and replacement conductors on existing towers, which he says double capacity in 12 to 18 months against 5 to 7 years for a rebuild or 10 to 15 years for a new line. Grid Vista combines the two by running data-grade fiber through the conductor, so the whole line acts as a sensor for temperature, sag, weather, strikes and gunshots. He reports three utility motivations: wildfire awareness, using perhaps 20% of capability held back as margin, and cutting inspection cost. Finally he welcomes the Senate permitting reform bill, seen on the 30 September recording day, for bipartisan support, for pushing use of the existing system first, and for siting changes and advantages for advanced transmission technologies. Every performance figure comes from the vendor.",
+  "why_it_matters": "It sets out the conductor-vendor case for reconductoring as the fast route to transmission capacity, with figures to test: 10 to 15% from sensors, 100% from conductors, 12 to 18 months against a decade. It also records an interested party's reading of the Senate permitting bill as of 30 September 2026, including its existing-system-first provisions. None of the figures should be used without independent checking, since the sponsor is the source.",
+  "signal": 2,
+  "pillars": ["transmission-interconnection", "demand-load-growth", "federal-policy-tax", "reliability-resilience"],
+  "guests": [
+    { "name": "J.D. Sitton", "role": "CEO", "org": "CTC Global" }
+  ],
+  "sections": [
+    { "at": "00:01:08", "title": "Why transmission is the bottleneck", "summary": "Sitton says two decades of planning for flat demand left little spare capacity, so each new request needs a study, and planning tools are overmatched by the sudden rise in projected demand." },
+    { "at": "00:03:58", "title": "Queues and their scale", "summary": "Trabish frames queues as necessary but in need of a fix. Sitton puts the national queue above 2,000 GW and says the constraint is confidence to connect reliably, not capital." },
+    { "at": "00:06:16", "title": "Off-grid data centers", "summary": "Sitton rejects the view that off-grid power proves utility failure, but says today's large systems exist because utilities are too slow, with costs to uptime and to other ratepayers." },
+    { "at": "00:08:38", "title": "Reconductoring versus rebuilding", "summary": "Sitton compares replacing conductors on existing towers with a full rebuild and a new parallel circuit, on capacity and on time." },
+    { "at": "00:12:31", "title": "Two categories of advanced transmission technology", "summary": "Sensors on existing lines give 10 to 15% on a good day and can cut output when weather is adverse. Replacement conductors give 100%, by Sitton's account." },
+    { "at": "00:14:47", "title": "Grid Vista and fiber sensing", "summary": "Sitton describes advanced conductors carrying data-grade fiber that is interrogated to report temperature, sag, weather and external events anywhere on the line." },
+    { "at": "00:19:03", "title": "Why utilities want line visibility", "summary": "Sitton lists three motivations: wildfire awareness, using capability held back as a safety margin, and replacing helicopter, drone and foot inspections." },
+    { "at": "00:21:40", "title": "The Senate permitting reform bill", "summary": "Recorded 30 September, the conversation turns to the Senate bill. Sitton praises its bipartisan backing, existing-system-first provisions, siting changes and advantages for advanced transmission technologies." }
+  ],
+  "claims": [
+    {
+      "text": "US transmission plans reflected basically flat demand for well over 20 years, so the grid has little room for additional load in its current form.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:01:08",
+      "quote": "those plans have reflected basically flat demand for well over 20 years",
+      "concepts": ["Load Growth", "Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a new generator or load asks to connect, the utility has to study whether the system can take it and decide who pays, so that rates stay just and reasonable for existing users.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:02:30",
+      "quote": "who gets the privilege of paying for it",
+      "concepts": ["Interconnection", "Just and Reasonable Standard"],
+      "confidence": "high"
+    },
+    {
+      "text": "J.D. Sitton says utility planning tools and approaches are completely overmatched by a rise in projected demand that appeared within 12 to 24 months, which delays capital for AI and for the system.",
+      "kind": "opinion",
+      "speaker": "J.D. Sitton",
+      "at": "00:02:30",
+      "quote": "completely completely overmatched to the opportunity",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The nationwide US interconnection queue totaled over 2,000 GW of generation and storage at the end of the last year, by J.D. Sitton's figure.",
+      "kind": "number",
+      "speaker": "J.D. Sitton",
+      "at": "00:05:03",
+      "quote": "that interconnection queue totaled over 2,000 gigawatts",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "J.D. Sitton says the queue's constraint is not capital or potential demand but the ability to say with confidence that a generator or load can connect reliably at a given point.",
+      "kind": "opinion",
+      "speaker": "J.D. Sitton",
+      "at": "00:05:03",
+      "quote": "It's simply being able to say yes with confidence",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Very large off-grid power systems are being built for data centers because transmission planning and utilities cannot respond quickly enough, not because the sponsors prefer them, according to J.D. Sitton.",
+      "kind": "opinion",
+      "speaker": "J.D. Sitton",
+      "at": "00:07:26",
+      "quote": "the transmission planning process and the utilities are unable to respond to the load quickly enough",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid data center supply has two drawbacks: uptime and reliability for the site, and the loss of load and resources that could back up the system and dilute costs for other users.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:07:26",
+      "quote": "dilute the costs for the system operation",
+      "concepts": ["Off-Grid Data Center", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CTC Global's CEO says replacing conductors while keeping the towers and right-of-way gives twice the capacity in 12 to 18 months, against 5 to 7 years for a tear-down rebuild and 10 to 15 years for a new parallel circuit. These are vendor figures.",
+      "kind": "number",
+      "speaker": "J.D. Sitton",
+      "at": "00:08:38",
+      "quote": "you can do it in about between 12 and 18 months",
+      "concepts": ["Reconductoring", "Advanced Conductor", "Right-of-Way"],
+      "confidence": "low"
+    },
+    {
+      "text": "Sensors strung on existing lines tell operators how close they are to design margin, which can free 10 to 15% of capacity, but when weather is adverse the same data makes operators reduce loading.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:12:31",
+      "quote": "that can often free up 10 to 15%",
+      "concepts": ["Grid-Enhancing Technology", "Dynamic Line Rating"],
+      "confidence": "medium"
+    },
+    {
+      "text": "J.D. Sitton describes conventional line sensing as coarse, with perhaps one sensor per kilometer and little granularity.",
+      "kind": "fact",
+      "speaker": "J.D. Sitton",
+      "at": "00:13:46",
+      "quote": "you might have a sensor every kilometer or something",
+      "concepts": ["Grid-Enhancing Technology"],
+      "confidence": "low"
+    },
+    {
+      "text": "J.D. Sitton says sensors provide 10 to 15% extra capacity on a good day, while replacing the conductors provides 100% more because the line itself is physically better.",
+      "kind": "number",
+      "speaker": "J.D. Sitton",
+      "at": "00:14:47",
+      "quote": "our product uh the second category uh provides 100% more",
+      "concepts": ["Reconductoring", "Advanced Conductor", "Grid-Enhancing Technology"],
+      "confidence": "low"
+    },
+    {
+      "text": "CTC Global claims a deployment record of over 300 utilities and 2,000 projects worldwide.",
+      "kind": "number",
+      "speaker": "J.D. Sitton",
+      "at": "00:14:47",
+      "quote": "over 300 utilities, 2,000 projects all around the world",
+      "concepts": ["Advanced Conductor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid Vista runs a data-grade fiber optic line down the middle of an advanced conductor and interrogates the fiber, so conditions are known anywhere along the line, not only at sensors a kilometer apart.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:16:48",
+      "quote": "a data grade fiber optic line down the middle of them",
+      "concepts": ["Advanced Conductor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "J.D. Sitton says Grid Vista reports line temperature, sag or sag tension, ambient weather and external events such as tree strikes and rifle shots, with the time and place of each.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:14:47",
+      "quote": "they know the sag or the sag tension of the line",
+      "concepts": ["Advanced Conductor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some utilities believe they have perhaps 20% more capability installed on their lines than they can use, because regulators require a reserve margin or safety factor in operation.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:19:03",
+      "quote": "maybe another 20% of capability on their lines",
+      "concepts": ["Transmission Line Rating"],
+      "confidence": "low"
+    },
+    {
+      "text": "Temperature is the primary limit on how much current a line can carry, so knowing actual line temperature shows how much more current can flow safely.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:20:14",
+      "quote": "they know what the temperatures are, which is the primary",
+      "concepts": ["Thermal Limit", "Transmission Line Rating"],
+      "confidence": "high"
+    },
+    {
+      "text": "A fiber-sensing conductor can detect nearby wildfire activity from elevated temperature and report it, which J.D. Sitton says matters to almost any transmission operator in the western US.",
+      "kind": "mechanism",
+      "speaker": "J.D. Sitton",
+      "at": "00:19:03",
+      "quote": "it'll see the elevated temperature",
+      "concepts": ["Advanced Conductor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "J.D. Sitton says an intelligent conductor reduces the need for helicopter, drone and foot inspections by spotting hot spots that lead to line failure before a person could see them.",
+      "kind": "opinion",
+      "speaker": "J.D. Sitton",
+      "at": "00:20:14",
+      "quote": "We can see it before any human being can see it",
+      "concepts": ["Advanced Conductor"],
+      "confidence": "low"
+    },
+    {
+      "text": "The Senate permitting reform bill, whose details appeared around 30 September, has provisions that require and encourage operators to make the most of the existing system before adding to it, according to J.D. Sitton.",
+      "kind": "fact",
+      "speaker": "J.D. Sitton",
+      "at": "00:21:40",
+      "quote": "make the most use out of their existing system",
+      "concepts": ["Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "J.D. Sitton says the Senate permitting bill changes how siting is done and gives advantages to projects that use advanced transmission technologies, including his company's product.",
+      "kind": "fact",
+      "speaker": "J.D. Sitton",
+      "at": "00:21:40",
+      "quote": "There are advantages to projects that are being proposed that use advanced transmission technologies",
+      "concepts": ["Advanced Conductor", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Nationwide interconnection queue, generation and storage", "value": "over 2,000", "unit": "GW", "as_of": "2025", "region": "United States", "speaker": "J.D. Sitton", "at": "00:05:03" },
+    { "metric": "Period of basically flat demand reflected in transmission plans", "value": "well over 20", "unit": "years", "as_of": null, "region": "United States", "speaker": "J.D. Sitton", "at": "00:01:08" },
+    { "metric": "Window in which projected demand picked up", "value": "12 to 24", "unit": "months", "as_of": "2026", "region": "United States", "speaker": "J.D. Sitton", "at": "00:02:30" },
+    { "metric": "Reconductoring time, vendor figure", "value": "12 to 18", "unit": "months", "as_of": "2026", "region": "United States", "speaker": "J.D. Sitton", "at": "00:08:38" },
+    { "metric": "Tear-down and rebuild of a line, vendor figure", "value": "5 to 7", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "J.D. Sitton", "at": "00:08:38" },
+    { "metric": "New parallel circuit, vendor figure", "value": "10 to 15", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "J.D. Sitton", "at": "00:08:38" },
+    { "metric": "Capacity freed by sensors on existing lines", "value": "10 to 15", "unit": "%", "as_of": "2026", "region": null, "speaker": "J.D. Sitton", "at": "00:12:31" },
+    { "metric": "Capacity added by advanced conductor replacement, vendor figure", "value": "100", "unit": "%", "as_of": "2026", "region": null, "speaker": "J.D. Sitton", "at": "00:14:47" },
+    { "metric": "Typical sensor spacing on conventional line sensing", "value": "about 1", "unit": "km", "as_of": "2026", "region": null, "speaker": "J.D. Sitton", "at": "00:13:46" },
+    { "metric": "Utilities that have used CTC Global conductors", "value": "over 300", "unit": "utilities", "as_of": "2026", "region": "Global", "speaker": "J.D. Sitton", "at": "00:14:47" },
+    { "metric": "CTC Global conductor projects", "value": "2,000", "unit": "projects", "as_of": "2026", "region": "Global", "speaker": "J.D. Sitton", "at": "00:14:47" },
+    { "metric": "Installed capability some utilities believe is held back as margin", "value": "maybe 20", "unit": "%", "as_of": "2026", "region": null, "speaker": "J.D. Sitton", "at": "00:19:03" }
+  ],
+  "mental_models": [
+    {
+      "name": "Three tiers of line capacity upgrade",
+      "explanation": "Rank options by capacity gained and time taken on the same corridor: sensing on existing wire gives 10 to 15% and depends on weather; new conductors on existing towers give 100% in 12 to 18 months; rebuilds take 5 to 7 years and new circuits 10 to 15 years. All figures are the vendor's.",
+      "speaker": "J.D. Sitton",
+      "at": "00:14:47"
+    },
+    {
+      "name": "Why utilities buy line visibility",
+      "explanation": "Sort the value of line sensing into three buyer motives: wildfire safety, extra throughput from using margin held in reserve, and lower operating cost from fewer physical inspections.",
+      "speaker": "J.D. Sitton",
+      "at": "00:19:03"
+    },
+    {
+      "name": "Sensing cuts both ways",
+      "explanation": "Better line data removes the need for conservative assumptions, so it can raise usable capacity in good conditions and lower it when conditions are worse than assumed. The gain is not a one-way uplift.",
+      "speaker": "J.D. Sitton",
+      "at": "00:12:31"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether off-grid data center power shows the utility system failed",
+      "position": "Sitton disagrees as a general statement, since on-site or parallel supply can be a good and responsible solution, though he adds that today's large systems exist because utilities respond too slowly.",
+      "against": "An unnamed speaker, relayed by Trabish, who called off-grid power a failure of the power system.",
+      "speaker": "J.D. Sitton",
+      "at": "00:06:16"
+    }
+  ],
+  "concepts": [
+    "Reconductoring",
+    "Advanced Conductor",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Transmission Line Rating",
+    "Thermal Limit",
+    "Interconnection Queue",
+    "Interconnection",
+    "Load Growth",
+    "Data Center",
+    "Off-Grid Data Center",
+    "Behind-the-Meter Generation",
+    "Right-of-Way",
+    "Just and Reasonable Standard",
+    "Regional Transmission Planning",
+    "Large Load Rate Impact"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Fiber Optic Line Sensing",
+      "definition": "Using an optical fiber inside or along a power line as a continuous sensor, read by interrogating the fiber, to report temperature, strain and events at any point instead of at spaced devices.",
+      "aliases": ["fiber optic line sensing", "intelligent conductor"]
+    }
+  ],
+  "entities": [
+    { "name": "CTC Global", "kind": "company" },
+    { "name": "J.D. Sitton", "kind": "person" },
+    { "name": "Herman K. Trabish", "kind": "person" },
+    { "name": "United States Energy Association", "kind": "organization" },
+    { "name": "Southern California Edison", "kind": "company" },
+    { "name": "US Senate", "kind": "agency" }
+  ],
+  "references": [
+    { "kind": "other", "title": "Senate permitting reform bill, details released around 30 September 2026", "author": null, "at": "00:20:14" }
+  ],
+  "open_questions": [
+    "Does a conductor swap really double usable corridor capacity once terminal equipment, system limits and N-1 constraints are counted, not just the thermal rating of the wire?",
+    "How much of the 2,000 GW queue would be relieved by reconductoring, given that much of it may be speculative or blocked by constraints elsewhere?",
+    "Would regulators let operators reduce their safety margin on the basis of continuous fiber sensing, and on what evidence?",
+    "How much of the Senate permitting bill's advanced transmission technology language survives the rest of the process?",
+    "What does Grid Vista cost relative to a plain advanced conductor? The episode gives no cost figures for any option."
+  ]
+}

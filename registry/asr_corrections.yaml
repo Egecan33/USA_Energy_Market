@@ -1,11 +1,16 @@
-# Repairs for likely speech-to-text mishearings of energy jargon. `kb asr run` applies
-# these to every segment on word boundaries, top to bottom, so a later rule sees the
-# output of an earlier one.
+# Repairs for likely mishearings of energy jargon, people and places. Every transcript
+# passes through these when it is saved, whichever tier it came from, and
+# `kb transcripts recorrect` brings older ones up to date. They apply to the text of each
+# segment on word boundaries, top to bottom, so a later rule sees the output of an earlier
+# one. Links are left alone.
 #
-# Each rule must be safe in energy talk, because a wrong rewrite corrupts the raw
-# transcript and a missed fix only leaves a typo. Ordinary words and first names ("miso",
-# "spot", "Reggie", "Bess") never get a bare rule. Pair them with a word that fixes the
-# meaning, as in "Miso footprint". Quote every value so YAML keeps it a string.
+# Each rule must be safe in energy talk, both in an engine's output and in text a person
+# typed, because a wrong rewrite corrupts the raw transcript and a missed fix only leaves a
+# typo. Ordinary words and first names ("miso", "spot", "Reggie", "Bess") never get a bare
+# rule. Pair them with a word that fixes the meaning, as in "Miso footprint", or keep the
+# capitals that mark a name, as in "Shale Khan". Before adding a rule, try it on the show
+# notes in data/catalog, which are real text a person wrote. Quote every value so YAML
+# keeps it a string.
 
 # Regulators and reliability bodies
 - {from: "Ferc", to: "FERC", ignore_case: true}
@@ -17,6 +22,7 @@
 - {from: "Nerc", to: "NERC", ignore_case: true}
 - {from: "Nerk", to: "NERC", ignore_case: true}
 - {from: "Nurk", to: "NERC", ignore_case: true}
+- {from: "NURC", to: "NERC", ignore_case: false}
 - {from: "N.E.R.C.", to: "NERC", ignore_case: true}
 - {from: "N E R C", to: "NERC", ignore_case: false}
 - {from: "Wecc", to: "WECC", ignore_case: true}
@@ -36,6 +42,10 @@
 - {from: "Ur cot", to: "ERCOT", ignore_case: true}
 - {from: "Air cot", to: "ERCOT", ignore_case: true}
 - {from: "E.R.C.O.T.", to: "ERCOT", ignore_case: true}
+- {from: "Urkott", to: "ERCOT", ignore_case: true}
+- {from: "ERCOP", to: "ERCOT", ignore_case: false}
+- {from: "ERCOD", to: "ERCOT", ignore_case: false}
+- {from: "RCOT", to: "ERCOT", ignore_case: false}
 
 # CAISO
 - {from: "Caiso", to: "CAISO", ignore_case: true}
@@ -43,13 +53,16 @@
 - {from: "Kaiso", to: "CAISO", ignore_case: true}
 - {from: "Kayso", to: "CAISO", ignore_case: true}
 - {from: "Kyso", to: "CAISO", ignore_case: true}
+- {from: "KISO", to: "CAISO", ignore_case: false}
 
-# NYISO. "Nye so" is left out: it would rewrite "Bill Nye so".
+# NYISO. "Nye so" is left out: it would rewrite "Bill Nye so". Bare "NISO" is also Nigeria's
+# grid operator, so it needs a context word.
 - {from: "Nyiso", to: "NYISO", ignore_case: true}
 - {from: "Nyso", to: "NYISO", ignore_case: true}
 - {from: "Nysso", to: "NYISO", ignore_case: true}
 - {from: "NY ISO", to: "NYISO", ignore_case: true}
 - {from: "N Y ISO", to: "NYISO", ignore_case: true}
+- {from: "importing from NISO", to: "importing from NYISO", ignore_case: false}
 
 # ISO-NE
 - {from: "ISO NE", to: "ISO-NE", ignore_case: true}
@@ -65,9 +78,12 @@
 - {from: "P J M", to: "PJM", ignore_case: false}
 - {from: "PJ M", to: "PJM", ignore_case: false}
 - {from: "PJ&M", to: "PJM", ignore_case: false}
+- {from: "P Jam", to: "PJM", ignore_case: false}
+- {from: "Eastern PJ", to: "Eastern PJM", ignore_case: false}
 
 # MISO. Bare "miso" is food and "my so" is ordinary speech, so these need a context word.
-# All-capitals "MESO" is safe: engines capitalize only what they hear as an acronym.
+# All-capitals "MESO" is safe: engines capitalize only what they hear as an acronym, and it
+# appears in none of the show notes.
 - {from: "M.I.S.O.", to: "MISO", ignore_case: true}
 - {from: "M I S O", to: "MISO", ignore_case: false}
 - {from: "MESO", to: "MISO", ignore_case: false}
@@ -101,12 +117,12 @@
 - {from: "South West Power Pool", to: "Southwest Power Pool", ignore_case: true}
 - {from: "Southwest Powerpool", to: "Southwest Power Pool", ignore_case: true}
 
-# Plural acronyms that come back in all capitals
+# Plural acronyms that come back in all capitals. "RECS" is not here, because it is also
+# RECS International and the EIA's housing survey.
 - {from: "LMPS", to: "LMPs", ignore_case: true}
 - {from: "ISOS", to: "ISOs", ignore_case: false}
 - {from: "RTOS", to: "RTOs", ignore_case: false}
 - {from: "PPAS", to: "PPAs", ignore_case: false}
-- {from: "RECS", to: "RECs", ignore_case: false}
 - {from: "RINS", to: "RINs", ignore_case: false}
 - {from: "VPPS", to: "VPPs", ignore_case: false}
 - {from: "SMRS", to: "SMRs", ignore_case: false}
@@ -124,8 +140,17 @@
 - {from: "O.R.D.C.", to: "ORDC", ignore_case: true}
 - {from: "E.L.C.C.", to: "ELCC", ignore_case: true}
 - {from: "Derms", to: "DERMS", ignore_case: true}
+- {from: "Durms", to: "DERMS", ignore_case: true}
+- {from: "Hub's Durham's", to: "Hub's DERMS", ignore_case: false}
+- {from: "Beyond's Durham's", to: "Beyond's DERMS", ignore_case: false}
+- {from: "DRMs and VPP", to: "DERMS and VPP", ignore_case: false}
+- {from: "edgerm's", to: "edge DERMS", ignore_case: true}
+- {from: "edgerms", to: "edge DERMS", ignore_case: true}
+- {from: "edgerm", to: "edge DERMS", ignore_case: true}
 - {from: "contengo", to: "contango", ignore_case: true}
 - {from: "kontango", to: "contango", ignore_case: true}
+- {from: "picker plant", to: "peaker plant", ignore_case: true}
+- {from: "force major event", to: "force majeure event", ignore_case: true}
 
 # RGGI. "Reggie" is also a first name, so it needs a context word.
 - {from: "RGGI", to: "RGGI", ignore_case: true}
@@ -169,6 +194,8 @@
 - {from: "OPEC plus", to: "OPEC+", ignore_case: true}
 - {from: "MMBTU", to: "MMBtu", ignore_case: true}
 - {from: "M M B T U", to: "MMBtu", ignore_case: false}
+- {from: "MMBT", to: "MMBtu", ignore_case: false}
+- {from: "MMB2", to: "MMBtu", ignore_case: false}
 - {from: "Bakkan", to: "Bakken", ignore_case: true}
 - {from: "Baaken", to: "Bakken", ignore_case: true}
 - {from: "Hainesville", to: "Haynesville", ignore_case: true}
@@ -176,8 +203,17 @@
 - {from: "Chenier", to: "Cheniere", ignore_case: true}
 - {from: "Shenier", to: "Cheniere", ignore_case: true}
 - {from: "Sheniere", to: "Cheniere", ignore_case: true}
+- {from: "Hannesville", to: "Haynesville", ignore_case: true}
+- {from: "Perian", to: "Permian", ignore_case: true}
+- {from: "Waja hub", to: "Waha hub", ignore_case: true}
+# "Peran", "Marcelus" and "Bakan" are also names, so they need a context word.
+- {from: "Peran Basin", to: "Permian Basin", ignore_case: true}
+- {from: "the Marcelus", to: "the Marcellus", ignore_case: false}
+- {from: "the Marcellis", to: "the Marcellus", ignore_case: false}
+- {from: "the Bakan", to: "the Bakken", ignore_case: false}
 
-# Units. Join split words first, so the "hour" rules below can match the result.
+# Units. Join split words first, so the "hour" rules below can match the result. Those keep
+# their case, because The Megawatt Hour is a company.
 - {from: "kilo watt", to: "kilowatt", ignore_case: true}
 - {from: "kilo watts", to: "kilowatts", ignore_case: true}
 - {from: "kilo-watt", to: "kilowatt", ignore_case: true}
@@ -202,20 +238,20 @@
 - {from: "jiggawatts", to: "gigawatts", ignore_case: true}
 - {from: "tera watt", to: "terawatt", ignore_case: true}
 - {from: "tera watts", to: "terawatts", ignore_case: true}
-- {from: "kilowatt hour", to: "kilowatt-hour", ignore_case: true}
-- {from: "kilowatt hours", to: "kilowatt-hours", ignore_case: true}
+- {from: "kilowatt hour", to: "kilowatt-hour", ignore_case: false}
+- {from: "kilowatt hours", to: "kilowatt-hours", ignore_case: false}
 - {from: "kilowatt our", to: "kilowatt-hour", ignore_case: true}
 - {from: "kilowatt ours", to: "kilowatt-hours", ignore_case: true}
-- {from: "megawatt hour", to: "megawatt-hour", ignore_case: true}
-- {from: "megawatt hours", to: "megawatt-hours", ignore_case: true}
+- {from: "megawatt hour", to: "megawatt-hour", ignore_case: false}
+- {from: "megawatt hours", to: "megawatt-hours", ignore_case: false}
 - {from: "megawatt our", to: "megawatt-hour", ignore_case: true}
 - {from: "megawatt ours", to: "megawatt-hours", ignore_case: true}
-- {from: "gigawatt hour", to: "gigawatt-hour", ignore_case: true}
-- {from: "gigawatt hours", to: "gigawatt-hours", ignore_case: true}
+- {from: "gigawatt hour", to: "gigawatt-hour", ignore_case: false}
+- {from: "gigawatt hours", to: "gigawatt-hours", ignore_case: false}
 - {from: "gigawatt our", to: "gigawatt-hour", ignore_case: true}
 - {from: "gigawatt ours", to: "gigawatt-hours", ignore_case: true}
-- {from: "terawatt hour", to: "terawatt-hour", ignore_case: true}
-- {from: "terawatt hours", to: "terawatt-hours", ignore_case: true}
+- {from: "terawatt hour", to: "terawatt-hour", ignore_case: false}
+- {from: "terawatt hours", to: "terawatt-hours", ignore_case: false}
 - {from: "terawatt our", to: "terawatt-hour", ignore_case: true}
 - {from: "terawatt ours", to: "terawatt-hours", ignore_case: true}
 
@@ -245,6 +281,7 @@
 - {from: "Noper", to: "NOPR", ignore_case: true}
 - {from: "Nopper", to: "NOPR", ignore_case: true}
 - {from: "Nopr", to: "NOPR", ignore_case: true}
+- {from: "anoper", to: "ANOPR", ignore_case: true}
 - {from: "Purpa", to: "PURPA", ignore_case: true}
 - {from: "Perpa", to: "PURPA", ignore_case: true}
 - {from: "Puhca", to: "PUHCA", ignore_case: true}
@@ -252,11 +289,24 @@
 - {from: "Feoc", to: "FEOC", ignore_case: true}
 - {from: "Fee Ock", to: "FEOC", ignore_case: true}
 - {from: "Fiok", to: "FEOC", ignore_case: true}
-- {from: "45 Y", to: "45Y", ignore_case: false}
-- {from: "48 E", to: "48E", ignore_case: false}
-- {from: "45 X", to: "45X", ignore_case: false}
-- {from: "45 Q", to: "45Q", ignore_case: false}
-- {from: "45 V", to: "45V", ignore_case: false}
+
+# Tax credits. A bare "48 E" would rewrite "Lower 48 E&Ps" and a bare "45 Q" would rewrite
+# "00:45 Q&A", so each needs a word that fixes the meaning.
+- {from: "Section 45 Y", to: "Section 45Y", ignore_case: true}
+- {from: "45 Y credit", to: "45Y credit", ignore_case: false}
+- {from: "45 Y credits", to: "45Y credits", ignore_case: false}
+- {from: "Section 48 E", to: "Section 48E", ignore_case: true}
+- {from: "48 E credit", to: "48E credit", ignore_case: false}
+- {from: "48 E credits", to: "48E credits", ignore_case: false}
+- {from: "Section 45 X", to: "Section 45X", ignore_case: true}
+- {from: "45 X credit", to: "45X credit", ignore_case: false}
+- {from: "45 X credits", to: "45X credits", ignore_case: false}
+- {from: "Section 45 Q", to: "Section 45Q", ignore_case: true}
+- {from: "45 Q credit", to: "45Q credit", ignore_case: false}
+- {from: "45 Q credits", to: "45Q credits", ignore_case: false}
+- {from: "Section 45 V", to: "Section 45V", ignore_case: true}
+- {from: "45 V credit", to: "45V credit", ignore_case: false}
+- {from: "45 V credits", to: "45V credits", ignore_case: false}
 
 # Nuclear fuel
 - {from: "Haleu", to: "HALEU", ignore_case: true}
@@ -268,7 +318,39 @@
 - {from: "Edam participants", to: "EDAM participants", ignore_case: true}
 - {from: "CAISO Edam", to: "CAISO EDAM", ignore_case: true}
 - {from: "CAISO's Edam", to: "CAISO's EDAM", ignore_case: true}
+- {from: "E Dam", to: "EDAM", ignore_case: false}
 
 # Winter storms, where the name alone would be ambiguous
 - {from: "Storm Yuri", to: "Storm Uri", ignore_case: true}
 - {from: "Storm Elliot", to: "Storm Elliott", ignore_case: true}
+
+# Companies and agencies
+- {from: "Woodmack", to: "WoodMac", ignore_case: true}
+- {from: "Vernovas", to: "Vernova's", ignore_case: true}
+- {from: "G Vernova", to: "GE Vernova", ignore_case: false}
+- {from: "Mitsuvichi", to: "Mitsubishi", ignore_case: true}
+- {from: "Aranco", to: "Aramco", ignore_case: true}
+- {from: "Inventergy", to: "Invenergy", ignore_case: true}
+- {from: "Pacific Court West", to: "PacifiCorp West", ignore_case: false}
+- {from: "Portland Jetter Electric", to: "Portland General Electric", ignore_case: false}
+- {from: "so Cal Edison", to: "SoCal Edison", ignore_case: true}
+- {from: "So-Cal Edison", to: "SoCal Edison", ignore_case: true}
+- {from: "Brewer of Reclamation", to: "Bureau of Reclamation", ignore_case: true}
+- {from: "a Boolean Insights", to: "Ebullient Insights", ignore_case: true}
+- {from: "a bullion insights", to: "Ebullient Insights", ignore_case: true}
+
+# People. "Shale" and "Khan" are both ordinary, and Lina Khan comes up in energy talk, so
+# these keep their capitals. Spoken alone, "Shale" and "Shail" stay as they are.
+- {from: "Shale Khan", to: "Shayle Kann", ignore_case: false}
+- {from: "Shale Kahn", to: "Shayle Kann", ignore_case: false}
+- {from: "I'm shale con", to: "I'm Shayle Kann", ignore_case: false}
+- {from: "Oya Urzek", to: "Olya Irzak", ignore_case: false}
+- {from: "Tim Shad", to: "Tim Shedd", ignore_case: false}
+- {from: "Stephen Lacy", to: "Stephen Lacey", ignore_case: false}
+
+# Equipment. "Iraq" needs its unit: a bare rule would rewrite the country.
+- {from: "aeroderives", to: "aeroderivatives", ignore_case: true}
+- {from: "photovolactic", to: "photovoltaic", ignore_case: true}
+- {from: "reardoor", to: "rear-door", ignore_case: true}
+- {from: "MVL72", to: "NVL72", ignore_case: false}
+- {from: "kilowatts Iraq", to: "kilowatts a rack", ignore_case: true}

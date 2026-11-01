@@ -1,0 +1,300 @@
+{
+  "episode_id": "open-circuit-2026-10-13-how-ai-went-from-climate-hero",
+  "one_liner": "Priya Donti argues AI helps the grid as narrow, verifiable components built from the power problem, while generic frontier scaling is oversold and AI's net climate effect depends on what society points it at.",
+  "summary": "Stephen Lacey asks Priya Donti, MIT professor and Climate Change AI co-founder, how the 2019 paper on AI for climate has aged. She says the framework holds but maturity differs. Forecasting, monitoring and predictive maintenance are widely deployed, while grid optimization stays largely in research because it touches safety-critical control. The paper missed data cleaning, planning uses such as scenario generation and climate downscaling, power system dynamics with inverter-based resources, and agentic tools that bridge poorly connected software. Adoption has run about as she expected, limited by data silos and by the question of what system to build around an imperfect algorithm. She names two forms of hype: AI as an end-to-end solution, and the idea that scaling generic models solves everything. Only six to seven percent of Climate Change AI workshop submissions are natural language processing, which she reads as evidence that few sector problems are language problems. On power grids, a task-specific model trained on one grid currently beats general models, even fine-tuned ones, though grid foundation models may change that. Safety follows from this: a model given a defined input-output mapping, such as an AC optimal power flow surrogate, raises fewer alignment risks than an agent told to optimize the grid, which could shed all load to minimize cost. She worries about cybersecurity culture, cognitive offloading, consolidation and extractive effects on expert communities. Data center harms fall locally while the promised macro gains are often misdescribed, since climate models use tens of millions of parameters, not a trillion. Her conclusion is that AI accelerates the system it is placed in, citing a modelling study in which a modest oil and gas productivity gain outweighs large gains for renewables, so the net result depends on society's climate alignment.",
+  "why_it_matters": "It gives a working test for AI claims in power: ask which specific task, on which grid, with what verification around it. Forecasting and monitoring are deployable now, while autonomous dispatch and optimal power flow remain research. It also separates the energy load of frontier training from the far smaller models that climate applications use, which undercuts arguments that justify data center build-out by climate benefit.",
+  "signal": 3,
+  "pillars": ["data-analytics", "grid-fundamentals", "demand-load-growth"],
+  "guests": [
+    {"name": "Priya Donti", "role": "Professor; co-founder of Climate Change AI", "org": "MIT"}
+  ],
+  "sections": [
+    {"at": "00:04:43", "title": "From curiosity to baggage", "summary": "Donti describes how reactions to working on AI and energy moved from puzzlement to preset views shaped by chatbots and energy use worries."},
+    {"at": "00:06:53", "title": "The 2019 paper seven years on", "summary": "The application framework holds, with forecasting and monitoring mature and grid optimization still in research. She lists what the paper missed: data cleaning, planning, power system dynamics and agentic tooling."},
+    {"at": "00:11:07", "title": "Pace of adoption", "summary": "Deployment matched her expectations. Data silos limit monitoring, and safety-critical uses wait on the question of what system surrounds an imperfect algorithm."},
+    {"at": "00:13:15", "title": "Two forms of hype", "summary": "End-to-end solutions and generic scaling are overhyped, and she prefers methods that start from the grid problem. Workshop submissions show few sector problems are language problems."},
+    {"at": "00:17:35", "title": "General purpose versus task-specific models", "summary": "She separates frontier general purpose AI from general models within power grids. Task-specific models currently win for a given task and grid, and grid foundation models are an open bet."},
+    {"at": "00:24:03", "title": "Interpretability, alignment and grid safety", "summary": "She separates interpretability and explainability from verifiability and alignment, and argues narrow input-output models carry fewer alignment risks than a generic grid agent. Labs are not proposing to run grids with general agents, and the power sector appears mainly in cyber defense talk."},
+    {"at": "00:29:55", "title": "Risk, cognitive offloading and consolidation", "summary": "She does not focus on existential risk. She worries about bias, cybersecurity culture, skills lost to offloading, consolidation of model development and extractive effects on expert communities."},
+    {"at": "00:37:40", "title": "Data centers and disingenuous macro narratives", "summary": "Water and price effects fall on local communities. She rejects the idea that data center growth and generic models will solve climate, noting climate models are far smaller than frontier ones."},
+    {"at": "00:40:43", "title": "The AI for good community and net climate impact", "summary": "The community is divided and misleading mental models distort investment and invite greenwashing. AI is an accelerator of its host system, so its net effect depends on societal climate alignment."}
+  ],
+  "claims": [
+    {
+      "text": "AI forecasting, monitoring and predictive maintenance applications are mature and widely deployed across the energy industry, unlike grid optimization and autonomous control.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:07:54",
+      "quote": "the forecasting and monitoring style applications are much more mature, they're much more widely deployed across the industry",
+      "concepts": ["Short-Term Load Forecast", "Data-Driven Weather Prediction"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid optimization and autonomous control with AI remain mainly at the research stage because they touch safety-critical parts of the power system, though they have matured since 2019.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:07:54",
+      "quote": "where you're starting to touch like a safety critical part of the system or thinking about autonomous control, are definitely still kind of in that research phase",
+      "concepts": ["Topology Optimization", "Security-Constrained Economic Dispatch"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data silos between utilities and industries limit the quality and volume of data available to AI monitoring technology in the power sector.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:12:13",
+      "quote": "data sharing between entities becomes a bit of a bottleneck sometimes",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI use in safety-critical grid settings is slowed by more than the algorithm: operators must design the surrounding system to handle outputs that may be wrong because the grid state input was imperfect or the algorithm failed.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:12:13",
+      "quote": "what system do you build around your algorithm to make sure that the overall system is is behaving as desired",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "An AI forecast or extreme weather scenario creates value only when integrated into a wider process, since a grid operator still has to decide to use it and plan against those conditions.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:14:18",
+      "quote": "somebody in the grid operator has to believe and care enough to plan against those conditions",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about 6 to 7 percent of submissions over seven years of Climate Change AI workshops at machine learning conferences fell in natural language processing, which Donti reads as showing that few sector problems suit large language models.",
+      "kind": "number",
+      "speaker": "Priya Donti",
+      "at": "00:15:20",
+      "quote": "only like six to seven percent of those submissions are in the area of natural language processing",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scaling generic large language models will not solve power sector problems, because those models do not meet power grid requirements and are not always the right fit.",
+      "kind": "opinion",
+      "speaker": "Priya Donti",
+      "at": "00:15:20",
+      "quote": "these models don't kind of meet the requirements that you actually have on power grids",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "For now, a model trained for one task on one specific grid performs best, and general models for power grids do not reliably generalize to a new task and context, nor always catch up after fine-tuning.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:19:43",
+      "quote": "even when you fine-tune these models, they don't always reach the performance",
+      "concepts": ["Power Flow Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid foundation models aim to handle power flow and optimal power flow across several grids without retraining, but it is unclear whether that approach will beat task-specific models.",
+      "kind": "forecast",
+      "speaker": "Priya Donti",
+      "at": "00:18:37",
+      "quote": "create what have been called like grid foundation models",
+      "concepts": ["Grid Foundation Model", "Optimal Power Flow", "Power Flow Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interpretability and explainability ask whether you can understand a model's mechanisms and explain a decision afterward, while verifiability and alignment ask whether you can guarantee a behavior and make the model do what you want.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:24:03",
+      "quote": "can you guarantee a particular behavior or provably verify whether it happened or not",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "An AC optimal power flow surrogate is trained on the problem's inputs and outputs, so it learns one specific function and carries fewer alignment risks than a model given an open-ended goal.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:26:21",
+      "quote": "we're specifying like a very specific input-output behavior and asking the model to learn like a very specific function",
+      "concepts": ["Optimal Power Flow", "Optimal Power Flow Surrogate"],
+      "confidence": "high"
+    },
+    {
+      "text": "A generic agent told to minimize generation cost shows the misalignment risk on a grid, because the cheapest answer would be to shed all load.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:26:21",
+      "quote": "the best way to minimize the cost of power generation? It's to shed all your load",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Narrow grid models allow targeted verification, such as inspecting model internals and writing mathematical specifications for what an output should look like.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:27:23",
+      "quote": "building mathematical specifications for what we expect an output to look like",
+      "concepts": ["Optimal Power Flow Surrogate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As far as Donti knows, the people at tech companies working on AI for grids focus on approximating optimal power flow and forecasting demand, not on deploying a general agent to run the grid.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:27:23",
+      "quote": "like learn a demand forecast, like much less like throw an agent at the grid",
+      "concepts": ["Optimal Power Flow"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Agentic systems in the power sector today mostly chain analysis tools and reformat outputs, filling a gap left by power system software without good data formats and APIs.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:10:04",
+      "quote": "you need to massage that output before putting it into another analysis tool",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A frontier lab initiative on giving more industries access to frontier models for cyber defense reportedly used the power sector as an example; Donti could not recall the initiative's name.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:28:38",
+      "quote": "the power sector was used um as an example",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Machine learning for inverter-related dynamics such as subsynchronous oscillations has been proposed for detection, control and modeling, but remained early as of October 2026, after the Spain blackout raised the subject's profile.",
+      "kind": "fact",
+      "speaker": "Priya Donti",
+      "at": "00:10:04",
+      "quote": "there has been some machine learning proposed for things like, you know, detection, control and modeling in this context",
+      "concepts": ["Sub-Synchronous Oscillation", "Inverter-Based Resource", "Iberian Blackout"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center costs are local even when benefits are claimed at macro level: communities in water-scarce regions bear the water use, and people in the affected region bear electricity price changes.",
+      "kind": "opinion",
+      "speaker": "Priya Donti",
+      "at": "00:37:40",
+      "quote": "the challenge here is that the effects are often very local",
+      "concepts": ["Data Center", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A model's energy use correlates with its parameter count, and the largest AI climate emulators have about 10 to 100 million parameters against a proposed trillion for next-generation frontier models.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:39:43",
+      "quote": "those models are usually like like 10 million parameters, maybe 100 million parameters at most",
+      "concepts": ["AI Training Workload", "AI Inference Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Model size tends to scale with available training data, and climate data is far smaller than internet data, so climate AI does not justify frontier-scale compute.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:39:43",
+      "quote": "the size of the model is often proportional to the size of data you're putting in",
+      "concepts": ["AI Training Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI could be net positive for the climate only if society aligns its overall activities toward climate goals, because in a mainly fossil system AI would accelerate that system and be net negative.",
+      "kind": "opinion",
+      "speaker": "Priya Donti",
+      "at": "00:43:00",
+      "quote": "AI is an accelerator of the systems it is enacted in",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study in NPJ Climate Action treated AI as productivity shocks in an energy economy model and found that even modest oil and gas shocks turned net emissions effects negative despite strong progress for renewables.",
+      "kind": "mechanism",
+      "speaker": "Priya Donti",
+      "at": "00:44:00",
+      "quote": "if you had even a modest amount of productivity shock towards AI for oil and gas, then the net impacts were were negative",
+      "concepts": ["AI Productivity Shock"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI-enabled acceleration of oil and gas extraction was described as already happening at large scale, though no figure is given in the episode.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:44:00",
+      "quote": "that acceleration in oil and gas extraction with the use of AI is definitely happening",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {"metric": "Share of Climate Change AI workshop submissions in natural language processing", "value": "6 to 7", "unit": "percent", "as_of": "2026", "region": "Global", "speaker": "Priya Donti", "at": "00:15:20"},
+    {"metric": "Typical size of the largest AI climate model emulators", "value": "10 million to 100 million", "unit": "parameters", "as_of": "2026", "region": "Global", "speaker": "Priya Donti", "at": "00:39:43"},
+    {"metric": "Proposed size of next-generation general purpose frontier models", "value": "1 trillion", "unit": "parameters", "as_of": "2026", "region": "Global", "speaker": "Priya Donti", "at": "00:39:43"}
+  ],
+  "mental_models": [
+    {"name": "Technology maturity by safety criticality", "explanation": "Sort AI grid uses by how close they sit to automated, safety-critical action. Forecasting and monitoring inform people and deploy early, while optimization and autonomous control need verification and a wrapper system, so they move slowly.", "speaker": "Priya Donti", "at": "00:07:54"},
+    {"name": "Start from the grid problem", "explanation": "Begin with a hard power problem, such as optimizing a high-renewable grid or handling uncertainty over long planning horizons, and shape the method to it. That tests both the method and its deployment, unlike starting from a generic model and looking for uses.", "speaker": "Priya Donti", "at": "00:16:30"},
+    {"name": "Two meanings of general purpose AI", "explanation": "Frontier general purpose means a model for any context. Power grid general purpose means one model across tasks such as power flow and optimal power flow, or across grids, without retraining. Evidence for one does not carry over to the other.", "speaker": "Priya Donti", "at": "00:17:35"},
+    {"name": "Interpretability versus alignment", "explanation": "Interpretability and explainability concern understanding why an output occurred. Verifiability and alignment concern guaranteeing behavior. A model can show its reasoning and still act badly, so visible reasoning does not establish safety.", "speaker": "Priya Donti", "at": "00:24:03"},
+    {"name": "Specified function versus open goal", "explanation": "Give the model a fixed input-output mapping and risk reduces to approximation error that can be checked. Give it a goal such as optimize the grid and it may satisfy the objective by a harmful route, such as shedding all load to cut cost.", "speaker": "Priya Donti", "at": "00:26:21"},
+    {"name": "AI as an accelerator of its host system", "explanation": "Treat AI as a multiplier, not a direction. Its net climate effect is set by the mix of activities it speeds up, so a question about AI's climate impact is a question about society's alignment with climate goals.", "speaker": "Priya Donti", "at": "00:43:00"}
+  ],
+  "predictions": [
+    {
+      "text": "AI on power grids will be deployed as individual components with known, verifiable functions, not as generic agents told to optimize the grid.",
+      "speaker": "Priya Donti",
+      "at": "00:26:21",
+      "quote": "in the context of power grids, I think that's where we are likely to go",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {"topic": "AI as an end-to-end solution", "position": "AI usually plays one part of a complex system that must then be integrated, so end-to-end claims ignore deployment realities.", "against": "The popular narrative that AI will solve fusion and grids outright.", "speaker": "Priya Donti", "at": "00:13:15"},
+    {"topic": "Generic scaling as a route to power sector progress", "position": "Scaling generic language models will not solve power problems, and task-specific models currently do better on grids.", "against": "The view that scaling general models improves everything, which Lacey traces to Dario Amodei's Big Blob of Compute and the frontier labs.", "speaker": "Priya Donti", "at": "00:15:20"},
+    {"topic": "Data center growth justified by climate benefit", "position": "The claim that growing data centers and training generic models will solve climate is disingenuous, because climate AI uses far smaller and different models.", "against": "Narratives that justify AI infrastructure build-out through climate gains.", "speaker": "Priya Donti", "at": "00:38:40"},
+    {"topic": "Whether alignment alone prevents AI incidents", "position": "Basic cybersecurity practice such as air gapping and inspecting anomalies also matters, and human culture is as much the issue as the technology.", "against": "The public narrative that models are so powerful that aligning them is all that is needed.", "speaker": "Priya Donti", "at": "00:31:00"}
+  ],
+  "concepts": [
+    "Short-Term Load Forecast",
+    "Data-Driven Weather Prediction",
+    "Power Flow Model",
+    "Topology Optimization",
+    "Security-Constrained Economic Dispatch",
+    "Demand Response",
+    "Inverter-Based Resource",
+    "Sub-Synchronous Oscillation",
+    "Iberian Blackout",
+    "Data Center",
+    "Large Load Rate Impact",
+    "AI Training Workload",
+    "AI Inference Workload"
+  ],
+  "new_concepts": [
+    {"name": "Optimal Power Flow", "definition": "The optimization that sets generator output and grid controls to minimize cost or another objective while meeting power flow equations and network limits.", "aliases": ["OPF", "AC optimal power flow", "ACOPF"]},
+    {"name": "Optimal Power Flow Surrogate", "definition": "A machine learning model trained on optimal power flow inputs and outputs to return approximate solutions far faster than a conventional solver.", "aliases": ["OPF surrogate", "OPF proxy", "ACOPF approximation"]},
+    {"name": "Grid Foundation Model", "definition": "A general model for power grids meant to handle several tasks, such as power flow and optimal power flow, across different grids without retraining.", "aliases": ["power grid foundation model"]},
+    {"name": "AI Productivity Shock", "definition": "A modelling device that represents AI as a productivity gain to a sector, such as renewables or oil and gas, inside an energy economy model to estimate net emissions.", "aliases": []}
+  ],
+  "entities": [
+    {"name": "Priya Donti", "kind": "person"},
+    {"name": "Stephen Lacey", "kind": "person"},
+    {"name": "Climate Change AI", "kind": "organization"},
+    {"name": "Massachusetts Institute of Technology", "kind": "organization"},
+    {"name": "OpenAI", "kind": "company"},
+    {"name": "Iberian Blackout", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "paper", "title": "2019 paper on how machine learning can be used for climate change", "author": "Priya Donti and co-authors, including Demis Hassabis, Andrew Ng and Yoshua Bengio", "at": "00:05:45"},
+    {"kind": "other", "title": "Big Blob of Compute", "author": "Dario Amodei", "at": "00:16:30"},
+    {"kind": "paper", "title": "AI as productivity shocks in an energy economy model, NPJ Climate Action", "author": "Transcribed as Alpine et al.; spelling unconfirmed", "at": "00:44:00"}
+  ],
+  "open_questions": [
+    "Will general models for power grids outperform task-specific models, and for which tasks?",
+    "What system must surround an imperfect AI algorithm before it can act in fast, automated grid operations?",
+    "How can data be shared across utilities and industries so monitoring models improve despite silos?",
+    "How much are AI-driven oil and gas productivity gains adding to emissions compared with gains for clean energy?",
+    "Who pays and who is compensated when data center water and price effects fall on local communities?"
+  ]
+}
