@@ -12,7 +12,7 @@ Track discoveries as separate issues when they require an independent fix or aud
 | Issue | Work |
 |---|---|
 | [#1](https://github.com/Tideseed/USA_Energy_Market/issues/1) | Dashboard: finish the English/Turkish language foundation |
-| [#2](https://github.com/Tideseed/USA_Energy_Market/issues/2) | Translate the71 lessons into source-checked English |
+| [#2](https://github.com/Tideseed/USA_Energy_Market/issues/2) | Translate the 71 lessons into source-checked English |
 | [#3](https://github.com/Tideseed/USA_Energy_Market/issues/3) | Complete primary-source audits and mechanics passes for guides and lessons |
 | [#4](https://github.com/Tideseed/USA_Energy_Market/issues/4) | Adversarially review remaining transcript and registry subsystems |
 | [#5](https://github.com/Tideseed/USA_Energy_Market/issues/5) | Repair or explicitly invalidate publisher-compressed Columbia timestamps |
@@ -35,9 +35,16 @@ Track discoveries as separate issues when they require an independent fix or aud
 | [#22](https://github.com/Tideseed/USA_Energy_Market/issues/22) | Hide stale calculator outputs and expose reset for invalid drafts |
 | [#23](https://github.com/Tideseed/USA_Energy_Market/issues/23) | Retain expanded course-map sections when switching language |
 
-The verified language candidate is pushed on `feat/dashboard-languages`; remote CI/main integration
-remain. Its review defects close when the checked code reaches main. Current issue states are on
-GitHub. English lesson prose is a separate issue; four temporary drafts are under preparation/review.
+| [#24](https://github.com/Tideseed/USA_Energy_Market/issues/24) | Keep bibliography annotation language faithful in translated lessons |
+| [#25](https://github.com/Tideseed/USA_Energy_Market/issues/25) | Correct paired money-flow payment direction, scope and units |
+| [#26](https://github.com/Tideseed/USA_Energy_Market/issues/26) | Correct paired market-map interval and dated-model qualifications |
+| [#27](https://github.com/Tideseed/USA_Energy_Market/issues/27) | Clarify institutions' annual decimal refund-rate notation |
+| [#28](https://github.com/Tideseed/USA_Energy_Market/issues/28) | Label global transcript inventory independently of selected coverage |
+
+The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
+#13–#23 closed on integration. English lesson prose (#2) remains separate: the first four
+reviewed drafts and paired fixes (#24–#28) are being integrated on `feat/english-lessons`.
+Current issue states are on GitHub; do not close the 71-lesson parent for a four-lesson batch.
 
 Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.
 Use the repository rules and acceptance criteria above; external GSD contribution approval labels

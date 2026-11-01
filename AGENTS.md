@@ -145,26 +145,35 @@ that status promises.
 
 ## Progress
 
-Language-switch foundation is verified and pushed as `2d05742` on `feat/dashboard-languages`.
-Remote CI run `41362248941` is in progress; main integration follows its result.
-All four task reviews and final integration review passed. Fresh CPython 3.12.11 clone: Ruff,
-3,667 Python tests, 571 Node tests, 121 mined gates and vault lint 0 errors; nine actual Chrome
-integration cases also passed. The earlier matrix covered 696 route/layout/language/theme
-combinations and 142 lesson opens. HTML is 5,713,806 bytes, retaining all 6,524 evidence records.
-All 13 calculators/UI/catalogues are bilingual; 71 Turkish lessons retain their original bytes,
-with 0 English prose versions integrated so far. The first English institutions draft has passed
-independent fidelity/writing review under `/private/tmp/usa-english-drafts/`; market-map, money-flow
-and two-bus drafts are prepared or finishing there. No English prose has been integrated yet.
-GitHub tracking is active with 23 issues in `docs/github-tracking.md`; #1 and #13–#23 are ready to
-close once the tested feature reaches main. Remote CI is not yet claimed green for this new batch.
-Receipts are in `docs/handoff/dashboard-language-check.md` and its linked review/clean reports.
-The owner-requested backup 21a0047 and main ASR checkpoint b40a21f remain in history. Live ASR was
-rechecked as PID 72679: done 367, pending 638, failed 0; its old queue is preserved.
+Language-switch foundation is published on main at `83949de`; main CI `41362881890` is green.
+The functional batch passed Ruff, 3,667 Python tests, 571 Node tests, 121 mined gates and vault
+lint with 0 errors in a fresh CPython 3.12.11 clone. Nine actual offline Chrome integration
+cases also passed. The earlier matrix covered 696 route/layout/language/theme combinations
+and 142 lesson opens. Verified HTML was 5,713,806 bytes with all 6,524 evidence records.
+All 13 calculators/UI/catalogues are bilingual. The original 71-file Turkish lesson move was
+byte-preserving; no English prose is published yet. Four reviewed English drafts and paired
+content corrections are being integrated on `feat/english-lessons` in the managed worktree
+`/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`. Plan:
+`docs/superpowers/plans/2026-11-02-english-lessons.md` there. Temporary drafts/reviews live in
+`/private/tmp/usa-english-drafts/`. Keep draft status and source-access limits.
+GitHub tracking is active: #1 and #13–#23 closed when the foundation reached main; #2–#12 and
+#24–#28 track remaining work. Receipts: `docs/handoff/dashboard-language-check.md` and linked
+review/clean-environment reports. Historical backup `21a0047` is not the tested release.
+
+ASR snapshot at 2026-11-02 03:00 local: original PID 72679 is alive; selected inventory is
+404 with transcript files, 601 pending, 0 latest failures. `audio_h=327.83` estimates PENDING
+audio, not processed hours. File existence does not establish transcript completeness.
+The one-shot local continuation watcher PID 30073 is confirmed waiting for that exact original
+process identity to end. Inspect `data/cache/asr-continuation/state.json` and `watch.log` before
+manually starting another run. It then invokes `caffeinate -i uv run kb asr run` once under the
+normal ASR lock; output goes to `refreshed-asr.log`. It never removes locks or runs recorrect.
+A run may leave failed/skipped sources; inspect status afterwards. Local processing uses no
+model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
 
 Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 68% at 2026-11-01 23:20 UTC.
-Recheck the live session rate-limit record before each substantial new batch and record the latest
-value here when stopping. Local ASR does not depend on continued model work.
+used to allow measurement headroom. Latest observed weekly usage was 73% at 2026-11-01 23:58 UTC.
+At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
+records before substantial batches and record the latest value when stopping.
 
 Last updated 2026-11-02. Work resumed with the selection scoring/cross-post rework already
 applied. Sponsor-text failures and two real-feed review findings are fixed; 3,633 tests passed here and in a clean
@@ -189,18 +198,18 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working; remote CI green at `10a7307`, including 3,633 tests and vault lint. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
+| `kb` software | Working; language foundation on main `83949de`, remote CI green including 3,667 tests and vault lint. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
-| Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | After the existing ASR run finishes, run `caffeinate -i uv run kb asr run` to cover the new queue. Then `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
+| Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | Check the armed one-shot watcher state before manual continuation (#10). After processing, stop mining before `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
 | Selection | Complete and published in `ac0e6dc`: ranking/cross-post rework and sponsor fixes pass 3,633 tests here and in a fresh clone. Independent real-feed review findings fixed and rechecked; refreshed selection includes 290 extended-show episodes. Historical patch: `docs/handoff/selection-wip.patch`; do not reapply | Rerun selection when registries or relevance terms change |
 | Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
 | Document mining | First seminal source complete and integrated: `joskow2007reliability`, 15 findings and 7 mental models; all 121 extractions validate. Supplied text is May 2004 NBER WP10472, not the final 2007 article. Render/stubs/link/search/stats done; one capacity lesson refreshed without changing its examples or quizzes | Mine more `seminal`/`core` documents with "Mine a source". Use "Refresh a lesson from evidence" for relevant non-redundant findings |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
-| Dashboard | Turkish foundation published: 71 draft lessons, 13 calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 507 node tests and 348 populated browser combinations pass; refreshed capacity lesson also checked in six layouts. Source links clickable, mobile facts stacked. See `docs/handoff/dashboard-quality-check.md`. Build stays under 16,000,000 bytes with explicit evidence cap | Publish the verified language foundation (#1), then "Translate a lesson" (#2); continue refreshing lessons after validated mining batches |
+| Dashboard | Language foundation published on main `83949de`: English-default UI, 71 Turkish draft lessons with explicit fallback, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 571 Node tests; fresh clone and actual Chrome checks pass. See `docs/handoff/dashboard-language-check.md`. Full-evidence build is 5,713,806 bytes | Integrate the first four reviewed English lessons (#2, #24–#28), then continue "Translate a lesson"; continue refreshing lessons after validated mining batches |
 | Vault notes | Pipeline refreshed: 6,918 notes indexed (41,411 search rows), 2,921 links added. Five alias collisions fixed. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | Functional batch verified: ruff passes; 3,633 tests pass here, in a fresh clone and remote CI (`10a7307`); all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English language support, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
+| Final checks | Language foundation verified: Ruff passes; 3,667 Python and 571 Node tests pass in a fresh clone and remote CI (`83949de`); all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English lesson prose, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
 
 Known problems found while mining and writing lessons:
 
@@ -348,7 +357,7 @@ Give one agent one item. Each prompt stands alone with this file.
 <claude-mem-context>
 # Memory Context
 
-# [USA_Energy_Market] recent context, 2026-11-02 1:40am GMT+3
+# [USA_Energy_Market] recent context, 2026-11-02 2:59am GMT+3
 
 Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
 Format: ID TIME TYPE TITLE
