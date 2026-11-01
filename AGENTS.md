@@ -71,6 +71,7 @@ kb lint run              # broken links, bad frontmatter, duplicate titles
 kb graph run             # orphans and hubs
 kb search index          # rebuild the search index
 kb stats run             # refresh Home and the Index
+kb readme build          # redraw the README status board and numbers
 ```
 
 ## Common Jobs

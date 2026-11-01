@@ -1,18 +1,20 @@
 # Dashboard Design
 
-A single HTML file that teaches the US electricity market to someone who already knows the
-Turkish market, and keeps the whole knowledge base one click away. `kb dashboard build`
-regenerates it from the repo, so it grows with the knowledge base.
+A single HTML file that teaches how the US energy market works, down to the calculations, and
+keeps the whole knowledge base one click away. `kb dashboard build` regenerates it from the repo,
+so it grows with the knowledge base.
 
 ## Intent
 
-The reader is the owner: an expert on EPİAŞ, PTF, SMF, GİP, KGÜP and EPTR who is new to US
-markets. The job of the page is to take them from "I know PTF" to "I can compute any US market
-number, say which tariff section defines it and find it in published data."
+The reader is the owner, who knows electricity markets and wants full command of the US one. The
+job of the page is to get them to "I can compute any US market number, say which tariff section
+defines it and find it in published data."
 
 Three things define success:
 
-1. Every lesson starts from what the reader knows in Turkey.
+1. Every lesson is about the US market and stands on its own. Lessons do not compare with Turkey
+   or any other market. EPTR appears in one place, the data atlas, because the owner asked what
+   the US has in its place.
 2. Every calculation is shown in full and can be run by hand: formula, terms, units, source,
    worked example, where it appears in published data.
 3. Nothing is frozen. New transcripts, papers and mined evidence appear on the next build.
@@ -54,7 +56,8 @@ Hash routes use ASCII letters, digits and hyphens only.
 
 Every lesson has the same order, because the reader will use lessons as reference later:
 
-1. **Türkiye'de bildiğin**: the nearest Turkish concept, and where the analogy breaks.
+1. **Giriş**: an opening paragraph with no heading: what the thing is and why it matters in the
+   US market.
 2. **Nasıl çalışır**: the mechanism in plain language.
 3. **Hesap**: the exact formula in LaTeX, every term with units, the tariff or manual section.
 4. **Örnek**: a worked example whose arithmetic was run in code.
@@ -109,9 +112,7 @@ quiz:
     why: "..."
 ---
 
-::: kopru
-Türkiye'de ...
-:::
+LMP, bir baradan alınacak bir sonraki megavatın maliyetidir. ...
 
 ## Nasıl çalışır
 
@@ -122,7 +123,7 @@ $$LMP_i = \lambda + MCC_i + MLC_i$$
 {{lab:lmp-3bara}}
 ```
 
-Containers: `kopru`, `formul`, `ornek`, `veri`, `dikkat`. Math uses `$...$` and `$$...$$` with
+Containers: `formul`, `ornek`, `veri`, `dikkat`. Math uses `$...$` and `$$...$$` with
 the Pandoc rule, so `$269.92/MW-day and $300` stays text. `{{lab:<id>}}` embeds a calculator.
 
 ### Calculators
@@ -213,7 +214,7 @@ Rules for the generator:
 **Idea.** A control-room mimic board. The course is drawn as a one-line diagram, the single-line
 schematic every grid engineer reads, and it is the first thing on the page.
 
-**The course map.** A source symbol labelled with the Turkish market feeds a main busbar. Each
+**The course map.** A source symbol labelled Başlangıç feeds a main busbar. Each
 track is a feeder dropping from that busbar. Each lesson is a breaker on its feeder. Finishing a
 lesson closes its breaker and energises the section behind it. Breakers follow the North American
 control-room convention, red closed and green open, and the legend says so. On load, the current

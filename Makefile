@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 .NOTPARALLEL:
-.PHONY: help setup test check feeds select transcripts asr papers render link index stats all
+.PHONY: help setup test check feeds select transcripts asr papers render link index stats dashboard readme all
 
 help: ## List the targets
 	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  %-12s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -47,4 +47,10 @@ index: ## Rebuild the search index
 stats: ## Refresh Home stats and the Index catalog
 	uv run kb stats run
 
-all: feeds select transcripts asr papers render link index stats ## Run the whole pipeline in order
+dashboard: ## Build the teaching dashboard into dashboard/dist/index.html
+	uv run kb dashboard build
+
+readme: ## Redraw the status board and refresh the numbers in README.md
+	uv run kb readme build
+
+all: feeds select transcripts asr papers render link index stats dashboard readme ## Run the whole pipeline in order
