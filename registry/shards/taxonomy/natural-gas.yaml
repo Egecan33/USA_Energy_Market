@@ -1,0 +1,927 @@
+# Vocabulary of the natural-gas pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym or an
+# everyday word out of prose matching. Concepts already defined in the grid-fundamentals shard
+# (Heat Rate, Implied Heat Rate, Spark Spread, Coal-Gas Switching) are not repeated here.
+
+concepts:
+  # Supply and measurement
+  - name: Gross Withdrawal
+    aliases: [gross withdrawals, gross gas production]
+    definition: "The full well stream volume of natural gas from oil and gas wells before any removals."
+  - name: Marketed Natural Gas Production
+    aliases: [marketed production, marketed gas]
+    definition: "Gross withdrawals less gas used for repressuring, vented and flared gas, and nonhydrocarbon gases removed."
+  - name: Dry Natural Gas Production
+    aliases: [dry production, dry gas production, dry gas]
+    definition: "Marketed production after natural gas liquids are removed, leaving consumer-grade gas."
+  - name: Natural Gas Liquid
+    aliases: [NGL, NGLs, natural gas liquids]
+    definition: "A hydrocarbon such as ethane or propane separated from the raw gas stream at a processing plant."
+  - name: Associated Natural Gas
+    aliases: [associated gas, casinghead gas]
+    definition: "Gas produced from oil wells, which EIA defines as wells with a gas-to-oil ratio at or below 6.0 Mcf per barrel."
+  - name: Gas-to-Oil Ratio
+    aliases: [GOR, gas-oil ratio]
+    definition: "The volume of gas produced per barrel of oil, usually in cubic feet or Mcf per barrel."
+  - name: Legacy Production Decline
+    aliases: [base decline, well decline, supply treadmill]
+    definition: "The yearly fall in output from existing wells that new wells must replace before production can grow."
+  - name: Freeze-Off
+    aliases: [production freeze-off, wellhead freeze-off]
+    definition: "A loss of gas production when water or liquids freeze in wellhead or gathering equipment during extreme cold."
+  - name: Producer Curtailment
+    aliases: [production curtailment, withheld production, shut-in production]
+    definition: "A producer's choice to hold gas back from the market when prices or takeaway make selling unattractive."
+  - name: Negative Gas Price
+    aliases: [negative Waha, negative gas prices]
+    definition: "A hub price below zero, where sellers pay buyers to take gas because stopping the flow costs them more."
+  - name: Takeaway Capacity
+    aliases: [egress capacity, basin takeaway, takeaway]
+    no_autolink: [takeaway]
+    definition: "The pipeline capacity available to move gas out of a producing basin."
+  - name: Heat Content
+    aliases: [Btu content, heating value]
+    definition: "The energy in a unit of gas, about 1.04 MMBtu per Mcf in recent EIA data."
+  - name: Million British Thermal Units
+    aliases: [MMBtu]
+    definition: "The standard energy unit for North American gas prices, equal to one dekatherm."
+  - name: Dekatherm
+    aliases: [Dth]
+    definition: "The pipeline billing unit for gas energy, equal to one MMBtu."
+  - name: Thousand Cubic Feet
+    aliases: [Mcf]
+    definition: "A volume unit for gas, used in retail prices and EIA quantity tables."
+  - name: Billion Cubic Feet per Day
+    aliases: [Bcf/d, bcfd]
+    definition: "The standard flow-rate unit for national and regional gas balances."
+  - name: Million Tonnes per Annum
+    aliases: [mtpa, Mt/y]
+    definition: "The LNG industry's capacity unit, with 1 mtpa equal to about 0.13 Bcf/d."
+  - name: Heating Degree Day
+    aliases: [HDD, heating degree days]
+    definition: "A measure of heating demand equal to the amount a day's mean temperature falls below 65 degrees Fahrenheit."
+
+  # Network and access
+  - name: Interstate Natural Gas Pipeline
+    aliases: [interstate pipeline, interstate pipelines]
+    definition: "A pipeline crossing state or national borders, regulated by FERC."
+  - name: Intrastate Natural Gas Pipeline
+    aliases: [intrastate pipeline, intrastate pipelines]
+    definition: "A pipeline within one state, regulated by state agencies and outside FERC's certificate jurisdiction."
+  - name: Gathering System
+    aliases: [gathering line, gathering lines]
+    definition: "The small-diameter pipe network that moves gas from wells to processing plants or transmission lines."
+  - name: Local Distribution Company
+    aliases: [LDC, LDCs, gas utility]
+    definition: "The regulated utility that delivers gas from the citygate to homes and businesses."
+  - name: Citygate
+    aliases: [city gate]
+    definition: "The point where a transmission pipeline hands gas to a local distribution company."
+  - name: Natural Gas Market Center
+    aliases: [gas hub, gas market center, gas trading hub]
+    definition: "A pipeline interconnect or zone where buyers and sellers transfer title and a price forms."
+  - name: Open-Access Transportation
+    aliases: [open access]
+    definition: "The rule that a pipeline must offer transport to any eligible shipper on non-discriminatory terms."
+  - name: Pipeline Unbundling
+    aliases: [unbundling, unbundled transportation]
+    definition: "The separation of gas sales from transportation that Order 636 required of interstate pipelines."
+  - name: Firm Transportation
+    aliases: [FT, firm transport, firm service]
+    no_autolink: [FT]
+    definition: "Pipeline service with a paid capacity reservation that has priority over interruptible flows."
+  - name: Interruptible Transportation
+    aliases: [IT, interruptible service, non-firm transport, interruptible gas]
+    no_autolink: [IT]
+    definition: "Pipeline service without a reservation, scheduled only when firm shippers leave capacity unused."
+  - name: No-Notice Service
+    aliases: [no-notice transportation]
+    definition: "Firm service that lets a shipper take gas without a prior nomination, within contract limits."
+  - name: Reservation Charge
+    aliases: [demand charge, capacity charge, reservation rate]
+    definition: "The fixed fee a firm shipper pays for capacity whether or not gas flows."
+  - name: Usage Charge
+    aliases: [commodity charge, variable charge]
+    definition: "The per-unit fee a shipper pays on gas actually moved."
+  - name: Straight Fixed Variable Rate Design
+    aliases: [SFV, straight-fixed-variable]
+    definition: "The rate design that places a pipeline's fixed costs in the reservation charge and its variable costs in the usage charge."
+  - name: Maximum Daily Quantity
+    aliases: [MDQ, contract quantity, firm contract quantity]
+    definition: "The daily volume a firm contract entitles a shipper to move."
+  - name: Fuel Retention
+    aliases: [fuel reimbursement, compressor fuel, retainage]
+    definition: "The share of shipped gas a pipeline keeps to run compressors and cover losses."
+  - name: Capacity Release
+    aliases: [released capacity, capacity release market]
+    definition: "A firm shipper's resale of unused pipeline capacity to another shipper."
+  - name: Asset Management Arrangement
+    aliases: [AMA, asset manager]
+    definition: "A release in which a shipper hands capacity to a manager who supplies its gas, exempt from bidding."
+  - name: Right of First Refusal
+    aliases: [ROFR, right-of-first-refusal]
+    definition: "A long-term firm shipper's right to keep its capacity at contract end by matching a competing rate and term."
+  - name: Pipeline Open Season
+    aliases: [open season, binding open season]
+    definition: "A set period when a pipeline offers capacity on an existing or proposed project to bidders."
+  - name: Certificate of Public Convenience and Necessity
+    aliases: [Section 7 certificate, NGA certificate, certificate order]
+    definition: "The FERC authorization required to build or operate an interstate gas pipeline."
+  - name: Blanket Certificate
+    aliases: [blanket authorization, blanket certificate program]
+    definition: "A standing FERC authorization that lets a pipeline do defined small projects under cost limits without a case-specific certificate."
+  - name: Pipeline Shipper
+    aliases: [shipper, gas shipper, shippers]
+    no_autolink: [shipper, shippers]
+    definition: "A party that holds transport rights and nominates gas on a pipeline."
+  - name: Quarterly Index of Customers
+    aliases: [index of customers, firm customer index]
+    definition: "The FERC filing that lists a pipeline's firm shippers and their contract quantities."
+
+  # Scheduling and balancing
+  - name: Gas Day
+    aliases: [gas flow day]
+    definition: "The 24-hour delivery period that starts at 9:00 a.m. Central Clock Time on interstate pipelines."
+  - name: Gas Nomination
+    aliases: [nomination, nominations, nom]
+    no_autolink: [nomination, nominations, nom]
+    definition: "A shipper's request that a pipeline move a stated daily quantity from a receipt point to a delivery point."
+  - name: Nomination Cycle
+    aliases: [Timely cycle, Evening cycle, Intraday 1, Intraday 2, Intraday 3]
+    definition: "One of the five standard scheduling rounds set by NAESB standards and Order 809."
+  - name: Interruptible Bumping
+    aliases: [bumping, bump]
+    no_autolink: [bumping, bump]
+    definition: "The displacement of scheduled interruptible gas by a higher-priority firm nomination in a cycle that allows it."
+  - name: Ratable Flow
+    aliases: [ratable take, non-ratable flow]
+    definition: "Even hourly flow across the Gas Day, which a pipeline may relax under its tariff."
+  - name: Operational Flow Order
+    aliases: [OFO]
+    definition: "A pipeline order that restricts shipper flows or imbalances to protect system integrity."
+  - name: Critical Notice
+    aliases: [pipeline critical notice, critical notices]
+    definition: "A pipeline posting on conditions that affect scheduling or operations."
+  - name: Operational Balancing Agreement
+    aliases: [OBA]
+    definition: "An agreement between interconnected operators that settles differences between scheduled and actual flows."
+  - name: Imbalance Cash-Out
+    aliases: [cash-out, cashout, imbalance penalty]
+    definition: "The settlement of a shipper's difference between gas received and gas delivered at a tariff price."
+  - name: Parking and Lending
+    aliases: [PAL, park and loan]
+    no_autolink: [PAL]
+    definition: "A pipeline service that lets shippers temporarily leave gas on the system or borrow gas from it."
+  - name: Line Pack
+    aliases: [linepack]
+    definition: "The gas held inside a pipeline, which operators raise or lower to meet short-term swings."
+  - name: Pipeline Force Majeure
+    aliases: [gas force majeure]
+    definition: "A declared event that excuses a pipeline from delivering contracted service."
+
+  # Prices and trading
+  - name: Natural Gas Basis
+    aliases: [basis, basis differential, location basis, gas basis]
+    no_autolink: [basis]
+    definition: "The local gas price minus the Henry Hub price."
+  - name: Basis Futures
+    aliases: [basis swap, basis contract, basis contracts]
+    definition: "A cash-settled contract on the difference between a hub price and Henry Hub."
+  - name: Bidweek
+    aliases: [bid week]
+    definition: "The end-of-month window when most next-month physical gas is priced, five business days by FERC's description and three in Platts and NGI usage."
+  - name: First-of-Month Index
+    aliases: [FOM index, monthly index, bidweek index]
+    definition: "A monthly hub price built from fixed-price next-month deals done in bidweek."
+  - name: Daily Gas Index
+    aliases: [daily index, next-day index, Gas Daily index]
+    definition: "A hub price built from fixed-price next-day deals."
+  - name: Price Index Developer
+    aliases: [index developer, index developers, index publisher]
+    definition: "A firm such as Platts, NGI or Argus that compiles gas indices from reported trades."
+  - name: Index Gas
+    aliases: [index-priced gas]
+    definition: "Physical gas sold at a published index rather than at a negotiated fixed price."
+  - name: Front-Month Contract
+    aliases: [prompt month, prompt contract, Contract 1]
+    definition: "The futures contract for the next delivery month."
+  - name: Futures Strip
+    aliases: [12-month strip, strip price]
+    definition: "The average of consecutive futures contracts, commonly the next 12 months."
+  - name: Look-Alike Contract
+    aliases: [look-alike futures, look-alike]
+    definition: "A cash-settled contract whose final settlement equals the settlement of a reference futures contract."
+  - name: Contango
+    aliases: [contango curve]
+    definition: "A curve shape in which later delivery costs more than nearer delivery."
+  - name: Backwardation
+    aliases: [backwardated curve]
+    definition: "A curve shape in which nearer delivery costs more than later delivery."
+  - name: Seasonal Spread
+    aliases: [summer-winter spread, winter-summer spread]
+    definition: "The price difference between an injection-season delivery and a withdrawal-season delivery."
+  - name: Managed Money Position
+    aliases: [managed money, fund position, managed money net short]
+    definition: "The futures position of registered money managers in the CFTC's disaggregated report."
+  - name: Commitments of Traders Report
+    aliases: [COT report, Commitments of Traders, CFTC COT]
+    definition: "The CFTC's weekly breakdown of futures positions by trader category, as of Tuesday."
+  - name: Historical Volatility
+    aliases: [realized volatility]
+    definition: "The annualized standard deviation of daily price changes over a past window."
+
+  # Storage
+  - name: Working Gas
+    aliases: [working gas in storage, working gas stocks]
+    definition: "Gas in storage that can be withdrawn and sold, excluding base gas."
+  - name: Base Gas
+    aliases: [cushion gas]
+    definition: "Gas left in a storage reservoir to maintain pressure and deliverability."
+  - name: Working Gas Design Capacity
+    aliases: [design capacity]
+    definition: "The working gas volume storage fields are engineered to hold, 4,683 Bcf in the Lower 48 as of November 2025."
+  - name: Demonstrated Peak Capacity
+    aliases: [demonstrated peak]
+    definition: "The highest working gas level storage operators have actually reached, usually below design capacity."
+  - name: Salt Cavern Storage
+    aliases: [salt storage, salt stocks, South Central salt]
+    definition: "Storage in caverns leached from salt, which EIA reports separately within South Central."
+  - name: Nonsalt Storage
+    aliases: [nonsalt, depleted reservoir storage]
+    definition: "Storage in depleted fields or aquifers, which EIA reports as a group within South Central."
+  - name: Injection Season
+    aliases: [summer injection]
+    definition: "The period from about April through October when storage fills."
+  - name: Withdrawal Season
+    aliases: [heating season]
+    definition: "The period from about November through March when storage draws."
+  - name: Implied Flow
+    aliases: [implied flow estimate]
+    definition: "EIA's estimate of the weekly change in working gas once reclassifications are set aside."
+  - name: Storage Intrinsic Value
+    aliases: [intrinsic storage value, intrinsic margin]
+    definition: "The margin locked by buying forward for injection and selling forward for withdrawal, net of costs."
+
+  # LNG
+  - name: Liquefied Natural Gas
+    aliases: [LNG]
+    definition: "Natural gas cooled to a liquid for shipment by sea."
+  - name: Feedgas
+    aliases: [LNG feedgas, feed gas]
+    definition: "The pipeline gas delivered to a liquefaction plant."
+  - name: Liquefaction Train
+    aliases: [LNG train, LNG trains]
+    definition: "A single processing unit at an LNG plant."
+  - name: Peak Liquefaction Capacity
+    aliases: [peak LNG capacity]
+    definition: "The most an LNG plant can produce under best conditions, above its nominal rating."
+  - name: Sale and Purchase Agreement
+    aliases: [SPA, SPAs, LNG SPA]
+    no_autolink: [SPA]
+    definition: "The long-term LNG contract that sets volumes, length, price and liquefaction fees."
+  - name: Liquefaction Fee
+    aliases: [tolling fee, LNG fixed fee]
+    definition: "The fixed per-MMBtu payment in an LNG contract, owed on top of the gas-linked price."
+  - name: Free on Board
+    aliases: [FOB]
+    definition: "A sale in which the buyer takes LNG at the loading port and arranges shipping."
+  - name: Destination Flexibility
+    aliases: [destination-free LNG]
+    definition: "A buyer's right to send cargoes to any market that complies with DOE authorization and US law."
+  - name: LNG Netback
+    aliases: [netback]
+    definition: "The price an LNG seller gets after subtracting shipping and regasification from a destination price."
+  - name: Final Investment Decision
+    aliases: [FID]
+    definition: "A sponsor's commitment to fund construction of a project."
+  - name: Free Trade Agreement Authorization
+    aliases: [FTA authorization, FTA approval]
+    definition: "DOE approval to export to countries that have a qualifying free trade agreement with the US."
+  - name: Non-Free Trade Agreement Authorization
+    aliases: [non-FTA approval, non-FTA export authorization, non-FTA order]
+    definition: "DOE approval to export to all other countries, which decides most US LNG sales."
+  - name: Export Commencement Deadline
+    aliases: [commencement deadline]
+    definition: "The date by which an LNG project must begin exports under its DOE authorization."
+
+  # Gas and power
+  - name: Power Burn
+    aliases: [gas burn, power sector gas demand]
+    definition: "Gas consumed to generate electricity."
+  - name: Gas-Electric Coordination
+    aliases: [gas-electric harmonization, gas-electric interdependence]
+    definition: "The alignment of pipeline scheduling with power market timing and information."
+  - name: Firm Fuel
+    aliases: [firm gas, firm fuel supply]
+    definition: "A generator's contracted right to gas supply and delivery during peak conditions."
+  - name: Dual-Fuel Capability
+    aliases: [dual fuel, dual-fuel, oil backup]
+    definition: "A generator's ability to switch between gas and oil."
+  - name: Behind-the-Meter Gas Generation
+    aliases: [onsite gas, onsite gas power, behind-the-meter gas]
+    definition: "Gas-fired generation built at a large load such as a data center, usually to avoid waiting for grid service."
+
+entities:
+  # Hubs, benchmarks, basins and exchanges
+  - name: Henry Hub
+    kind: market
+    aliases: [HH]
+    no_autolink: [HH]
+    note: "Louisiana hub behind NYMEX futures; spot set a series record of $30.72/MMBtu on Jan. 23, 2026 and was $2.76 on Oct. 27."
+  - name: Waha Hub
+    kind: market
+    aliases: [Waha]
+    note: "West Texas hub for Permian gas; negative on 118 of the first 131 days of 2026 and averaged a record minus $3.70/MMBtu in March."
+  - name: Houston Ship Channel
+    kind: market
+    aliases: [HSC]
+    note: "Gulf Coast hub and the second-largest ICE basis contract by open interest on Oct. 27, 2026."
+  - name: Agua Dulce Hub
+    kind: market
+    aliases: [Agua Dulce]
+    note: "South Texas hub where Permian pipelines reach Gulf Coast demand."
+  - name: Katy Hub
+    kind: market
+    aliases: []
+    note: "Houston-area hub tied to Agua Dulce by the Traverse pipeline."
+  - name: Gillis Hub
+    kind: market
+    aliases: []
+    note: "Louisiana delivery area for the Haynesville pipelines built in 2025."
+  - name: Transco Zone 6
+    kind: market
+    aliases: [Transco Z6, Transco Zone 6 New York]
+    note: "New York area price point and an ICE basis contract."
+  - name: Tetco M3
+    kind: market
+    aliases: [Texas Eastern M3]
+    note: "Mid-Atlantic price point and an ICE basis contract, used here as the hedging example."
+  - name: Tetco M2
+    kind: market
+    aliases: [Texas Eastern M2]
+    note: "Appalachian price point with 573,365 ICE basis lots open on Oct. 27, 2026."
+  - name: Eastern Gas South
+    kind: market
+    aliases: [Dominion South, Dominion South Point]
+    note: "Appalachian supply hub and the fourth-largest ICE basis contract on Oct. 27, 2026."
+  - name: TCO Appalachia
+    kind: market
+    aliases: [TCO, Columbia Gas Appalachia]
+    note: "Appalachian price point on the Columbia Gas system and an ICE basis contract."
+  - name: Algonquin Citygate
+    kind: market
+    aliases: [Algonquin]
+    note: "New England benchmark, averaging $0.43 under Henry Hub in April to July 2026."
+  - name: Chicago Citygate
+    kind: market
+    aliases: []
+    note: "Midwest benchmark and an ICE basis contract."
+  - name: AECO Hub
+    kind: market
+    aliases: [AECO]
+    note: "Alberta hub and the largest ICE basis contract by open interest on Oct. 27, 2026."
+  - name: NGPL TexOk
+    kind: market
+    aliases: [TexOk]
+    note: "Mid-continent price point with 641,124 ICE basis lots open on Oct. 27, 2026."
+  - name: CIG Rockies
+    kind: market
+    aliases: []
+    note: "Rockies price point and an ICE basis contract."
+  - name: NWP Rockies
+    kind: market
+    aliases: []
+    note: "Rockies price point on Northwest Pipeline and an ICE basis contract."
+  - name: SoCal Border
+    kind: market
+    aliases: [Southern California Border]
+    note: "Southern California price point in EIA's California composite."
+  - name: PG&E Citygate
+    kind: market
+    aliases: []
+    note: "Northern California price point in EIA's California composite."
+  - name: Title Transfer Facility
+    kind: market
+    aliases: [TTF]
+    note: "Dutch hub and Europe's gas benchmark, $14.80/MMBtu on Apr. 24, 2026."
+  - name: Japan Korea Marker
+    kind: market
+    aliases: [JKM]
+    note: "Asian spot LNG benchmark, $16.02/MMBtu on Apr. 24, 2026."
+  - name: New York Mercantile Exchange
+    kind: market
+    aliases: [NYMEX]
+    note: "CME Group exchange that lists the physically delivered Henry Hub future."
+  - name: Intercontinental Exchange
+    kind: market
+    aliases: [ICE]
+    no_autolink: [ICE]
+    note: "Exchange that lists the LD1 look-alike and the main gas basis contracts."
+  - name: NYMEX Henry Hub Natural Gas Futures
+    kind: market
+    aliases: [NYMEX natural gas, Henry Hub futures]
+    note: "10,000 MMBtu benchmark future with 1,681,043 contracts open on Oct. 27, 2026 and under 2% going to delivery."
+  - name: ICE Henry LD1 Futures
+    kind: market
+    aliases: [ICE LD1, Henry LD1, LD1]
+    note: "2,500 MMBtu cash-settled look-alike, with more open interest in MMBtu than NYMEX on Oct. 27, 2026."
+  - name: Permian Basin
+    kind: market
+    aliases: [Permian]
+    note: "West Texas and New Mexico basin where gas follows oil; EIA has it rising from 27.6 to 32.0 Bcf/d between 2025 and 2027."
+  - name: Delaware Basin
+    kind: market
+    aliases: []
+    note: "Western Permian sub-basin, with a $63/b breakeven among Dallas Fed respondents."
+  - name: Midland Basin
+    kind: market
+    aliases: []
+    note: "Eastern Permian sub-basin, with a $69/b breakeven among Dallas Fed respondents."
+  - name: Appalachian Basin
+    kind: market
+    aliases: [Appalachia, Marcellus, Utica]
+    note: "Largest gas region at 36.6 Bcf/d in 2025, limited by pipeline takeaway."
+  - name: Haynesville Shale
+    kind: market
+    aliases: [Haynesville]
+    note: "Deep Louisiana and East Texas play near LNG; its rigs doubled to 62 by Q3 2026, making it the swing basin."
+  - name: Spot Natural Gas Market
+    kind: market
+    aliases: [SGP, Spot Doğal Gaz Piyasası]
+    no_autolink: [SGP]
+    note: "EPİAŞ's continuous Turkish spot gas market, opened Sept. 1, 2018, used here as the comparator."
+  - name: Natural Gas Futures Market
+    kind: market
+    aliases: [VGP, Vadeli Doğal Gaz Piyasası]
+    no_autolink: [VGP]
+    note: "EPİAŞ's physically delivered Turkish gas futures market, opened Oct. 1, 2021."
+
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Certificates interstate pipelines, sites onshore LNG terminals and sets Part 284 open-access rules."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy, Energy Department]
+    note: "Authorizes LNG exports under Natural Gas Act section 3."
+  - name: Hydrocarbons and Geothermal Energy Office
+    kind: agency
+    aliases: [HGEO, FECM]
+    note: "DOE office, formerly FECM, that handles export authorizations and the monthly trade report."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Publishes the storage report, the STEO, Henry Hub series and the pipeline and LNG trackers."
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Oversees futures markets and publishes the weekly Commitments of Traders report."
+  - name: Maritime Administration
+    kind: agency
+    aliases: [MARAD]
+    note: "Licenses offshore LNG projects, which sit outside FERC's siting role."
+  - name: Railroad Commission of Texas
+    kind: agency
+    aliases: [Texas RRC]
+    note: "Handles Texas intrastate pipeline projects through T-4 permits, per EIA's tracker."
+  - name: Louisiana Department of Natural Resources
+    kind: agency
+    aliases: [LA DNR]
+    note: "State agency named on Louisiana projects in EIA's pipeline tracker."
+  - name: Pipeline and Hazardous Materials Safety Administration
+    kind: agency
+    aliases: [PHMSA]
+    note: "Federal pipeline safety regulator; its rules were not researched for this pillar."
+
+  # Organizations
+  - name: North American Energy Standards Board
+    kind: organization
+    aliases: [NAESB, Wholesale Gas Quadrant]
+    note: "Writes the pipeline business standards FERC adopts, now WGQ Version 4.0."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Reliability regulator whose assessments document gas plants' reliance on non-firm fuel."
+  - name: Interstate Natural Gas Association of America
+    kind: organization
+    aliases: [INGAA]
+    note: "Pipeline trade group that sought $100 million prior-notice blanket limits, and the petitioner in the 2010 Order 712 case."
+  - name: American Gas Association
+    kind: organization
+    aliases: [AGA]
+    note: "LDC trade group that opposes automatic authorization for mainline work."
+  - name: Process Gas Consumers Group
+    kind: organization
+    aliases: [PGC]
+    note: "Industrial buyers warning that automatic rolled-in rates could shift costs to existing customers."
+  - name: Environmental Defense Fund
+    kind: organization
+    aliases: [EDF]
+    note: "Found average blanket projects cost $1.4 to $3.3 million in 2022-24, against higher limits."
+  - name: Federal Reserve Bank of Dallas
+    kind: organization
+    aliases: [Dallas Fed]
+    note: "Runs the Energy Survey that gives producer breakevens and price expectations."
+  - name: US Court of Appeals for the D.C. Circuit
+    kind: organization
+    aliases: [D.C. Circuit]
+    note: "Upheld Order 636's core, Order 712 and, on Aug. 25, 2026, FERC's CP2 approval."
+  - name: Niskanen Center
+    kind: organization
+    aliases: []
+    note: "Co-author of the March 2026 Fern report arguing LNG is tethering US gas to global prices."
+  - name: Energy Exchange Istanbul
+    kind: organization
+    aliases: [EPİAŞ, EPIAS, EXIST]
+    note: "Operates Turkey's spot and futures gas markets and publishes GRF, used here as the comparator."
+
+  # Producers, midstream and LNG companies
+  - name: EQT Corporation
+    kind: company
+    aliases: [EQT]
+    note: "Appalachian producer whose merger with Range is expected to create the largest US gas company."
+  - name: Expand Energy
+    kind: company
+    aliases: []
+    note: "Described as the largest US gas producer in October 2026, and cutting activity into year-end."
+  - name: Range Resources
+    kind: company
+    aliases: []
+    note: "Appalachian producer merging with EQT, with close expected in early 2027."
+  - name: Diamondback Energy
+    kind: company
+    aliases: [Diamondback]
+    note: "Permian producer adding long-haul transport and power projects to cut its Waha exposure."
+  - name: Devon Energy
+    kind: company
+    aliases: [Devon]
+    no_autolink: [Devon]
+    note: "Permian producer with contracted space on Blackcomb."
+  - name: ExxonMobil
+    kind: company
+    aliases: [Exxon]
+    note: "Holds 30% of Golden Pass LNG."
+  - name: QatarEnergy
+    kind: company
+    aliases: []
+    note: "Former top LNG seller now buying US LNG, with 4 mtpa from Cheniere through 2054 and 70% of Golden Pass."
+  - name: Cheniere Energy
+    kind: company
+    aliases: [Cheniere]
+    note: "Operator of Sabine Pass and Corpus Christi; Q3 2026 Adjusted EBITDA was $1.90 billion on 684 TBtu."
+  - name: Venture Global
+    kind: company
+    aliases: [Venture Global LNG]
+    note: "Developer of Calcasieu Pass, Plaquemines and CP2."
+  - name: Williams Companies
+    kind: company
+    aliases: [Williams]
+    no_autolink: [Williams]
+    note: "Owner of Transco, building Southeast Supply Enhancement."
+  - name: Kinder Morgan
+    kind: company
+    aliases: [KMI]
+    note: "Pipeline builder of Mississippi Crossing, South System Expansion 4, Trident, the GCX expansion and Southeast Connector."
+  - name: Energy Transfer
+    kind: company
+    aliases: []
+    note: "Builder of Hugh Brinson and Desert Southwest, sponsor of suspended Lake Charles LNG, and the winner of the $263 million CPS Energy Uri judgment."
+  - name: WhiteWater
+    kind: company
+    aliases: [WhiteWater Midstream]
+    note: "Developer of Matterhorn, Blackcomb, Traverse, Eiger Express and Blackfin."
+  - name: Boardwalk Pipelines
+    kind: company
+    aliases: [Boardwalk]
+    note: "Pipeline operator behind Texas Gateway and Kosciusko Junction."
+  - name: DT Midstream
+    kind: company
+    aliases: [DTM]
+    note: "Midstream operator that expects Appalachian producers to hold gas back through Q4 2026."
+  - name: TC Energy
+    kind: company
+    aliases: []
+    note: "Pipeline owner listed among current builders in EIA's tracker."
+  - name: Enbridge
+    kind: company
+    aliases: []
+    note: "Holds 19% of the WhiteWater-led WPC joint venture behind Blackcomb and Traverse."
+  - name: MPLX
+    kind: company
+    aliases: []
+    note: "Partner in the WPC joint venture and a direct owner of Blackcomb and Traverse."
+  - name: Targa Resources
+    kind: company
+    aliases: [Targa]
+    note: "Permian processor with an ownership stake and contracted space on Blackcomb."
+  - name: GE Vernova
+    kind: company
+    aliases: [GEV]
+    note: "Gas turbine maker whose contracts rose 6 GW to 122 GW in Q3 2026."
+  - name: BOTAŞ
+    kind: company
+    aliases: [BOTAS]
+    note: "Turkish gas transmission operator, referenced in the Turkish mapping."
+
+  # Data and index publishers
+  - name: S&P Global Commodity Insights
+    kind: company
+    aliases: [Platts, S&P Global Platts]
+    note: "Publishes Inside FERC and Gas Daily indices."
+  - name: Natural Gas Intelligence
+    kind: company
+    aliases: [NGI]
+    note: "Price index developer and trade press; EIA used its daily index in the weekly update."
+  - name: Argus Media
+    kind: company
+    aliases: [Argus]
+    no_autolink: [Argus]
+    note: "Price index developer named by FERC."
+  - name: RBN Energy
+    kind: company
+    aliases: [RBN]
+    note: "Midstream analysis firm and a common source on Permian takeaway; refused automated access in this research."
+  - name: RBAC
+    kind: company
+    aliases: [RBAC Inc.]
+    note: "Vendor of the Gas Pipeline Competition Model and source of the 2024 and 2025 Waha negative-day counts."
+
+  # Pipelines
+  - name: Transcontinental Gas Pipe Line
+    kind: company
+    aliases: [Transco]
+    note: "Williams' interstate mainline, being expanded by Southeast Supply Enhancement."
+  - name: Algonquin Gas Transmission
+    kind: company
+    aliases: []
+    note: "New England pipeline behind Project Beacon (0.3 Bcf/d, announced for 2030)."
+  - name: Mountain Valley Pipeline
+    kind: company
+    aliases: [MVP]
+    note: "303-mile, 2.0 Bcf/d Appalachian line authorized for service on June 11, 2024."
+  - name: Matterhorn Express Pipeline
+    kind: company
+    aliases: [Matterhorn]
+    note: "2.5 Bcf/d Permian line whose late-2024 startup cut negative Waha days from 172 to 105."
+  - name: Blackcomb Pipeline
+    kind: company
+    aliases: [Blackcomb]
+    note: "2.5 Bcf/d WhiteWater-led line to Agua Dulce; still under construction in EIA's August tracker and in-service date unconfirmed."
+  - name: Hugh Brinson Pipeline
+    kind: company
+    aliases: [Hugh Brinson]
+    note: "Energy Transfer's 2.2 Bcf/d Permian line, which began flowing ahead of schedule in summer 2026."
+  - name: Gulf Coast Express Pipeline
+    kind: company
+    aliases: [GCX, Gulf Coast Express]
+    note: "Kinder Morgan-operated Permian line, whose 0.57 Bcf/d expansion was the first 2026 relief."
+  - name: Traverse Pipeline
+    kind: company
+    aliases: []
+    note: "Bi-directional line of about 2.5 Bcf/d linking Katy and Agua Dulce, due in 2027."
+  - name: Eiger Express Pipeline
+    kind: company
+    aliases: [Eiger Express]
+    note: "3.7 Bcf/d Permian line due in 2028."
+  - name: Desert Southwest Pipeline
+    kind: company
+    aliases: [Desert Southwest]
+    note: "2.3 Bcf/d $5.6 billion Energy Transfer project, in pre-filing for 2029."
+  - name: Southeast Supply Enhancement
+    kind: company
+    aliases: [SESE]
+    note: "1.6 Bcf/d Transco expansion under construction, due in 2027 at $1.53 billion."
+  - name: Southeast Connector
+    kind: company
+    aliases: []
+    note: "Kinder Morgan's 2.6 Bcf/d project, with 1.12 million Dth/d awarded to 20 bidders in October 2026."
+  - name: Mississippi Crossing
+    kind: company
+    aliases: []
+    note: "2.1 Bcf/d Kinder Morgan project, approved and due in 2028."
+  - name: Northeast Supply Enhancement
+    kind: company
+    aliases: [NESE]
+    note: "Proposed New York area pipeline whose status could not be confirmed."
+  - name: Constitution Pipeline
+    kind: company
+    aliases: []
+    note: "Revived 0.65 Bcf/d Northeast project, pre-applied for 2028."
+
+  # LNG terminals
+  - name: Sabine Pass LNG
+    kind: company
+    aliases: [Sabine Pass]
+    note: "Cheniere's Louisiana terminal, 3.6 Bcf/d nominal and 4.6 peak."
+  - name: Corpus Christi LNG
+    kind: company
+    aliases: []
+    note: "Cheniere's Texas terminal, second-largest in the US at 3.1 Bcf/d nominal after Stage 3 finished on Aug. 28, 2026."
+  - name: Plaquemines LNG
+    kind: company
+    aliases: [Plaquemines]
+    note: "Venture Global's Louisiana terminal, still commissioning, with the highest FOB price in August 2026 at $10.64."
+  - name: Calcasieu Pass LNG
+    kind: company
+    aliases: [Calcasieu Pass]
+    note: "Venture Global's Louisiana terminal, with the lowest FOB price in August 2026 at $4.84."
+  - name: Golden Pass LNG
+    kind: company
+    aliases: [Golden Pass]
+    note: "Ninth US terminal, 70% QatarEnergy, first cargo on Apr. 22, 2026."
+  - name: CP2 LNG
+    kind: company
+    aliases: [CP2]
+    note: "Venture Global project whose FERC approval the D.C. Circuit upheld on Aug. 25, 2026."
+  - name: Rio Grande LNG
+    kind: company
+    aliases: []
+    note: "South Texas project expecting feedgas before year-end 2026 and first LNG in Q2 2027."
+  - name: Port Arthur LNG
+    kind: company
+    aliases: []
+    note: "Texas project with Phase 1 due in 2027 and Phase 2 in 2031."
+  - name: Cameron LNG
+    kind: company
+    aliases: []
+    note: "Louisiana terminal with Train 4 approved but without FID."
+  - name: Freeport LNG
+    kind: company
+    aliases: []
+    note: "Texas terminal whose feedgas nearly halted on Oct. 26-27, 2026."
+  - name: Cove Point LNG
+    kind: company
+    aliases: [Cove Point]
+    note: "Maryland terminal, with a $6.87/MMBtu FOB price in August 2026."
+  - name: Elba Island LNG
+    kind: company
+    aliases: []
+    note: "Georgia terminal raised by 0.1 Bcf/d by DOE in spring 2026."
+  - name: Commonwealth LNG
+    kind: company
+    aliases: []
+    note: "Louisiana project under construction, dated 2030 in EIA's file."
+  - name: Woodside Louisiana LNG
+    kind: company
+    aliases: []
+    note: "Project with Phase 1 due in 2029 and a commencement deadline extended to Dec. 31, 2029."
+  - name: Lake Charles LNG
+    kind: company
+    aliases: []
+    note: "Fully approved Energy Transfer project, suspended on Dec. 18, 2025."
+  - name: Energia Costa Azul
+    kind: company
+    aliases: [Energia Costa Azul LNG, ECA LNG]
+    note: "Mexico's first Pacific LNG terminal, fed by US gas, first cargo July 8, 2026."
+
+  # People
+  - name: Laura Swett
+    kind: person
+    aliases: [Chairman Swett]
+    note: "FERC Chairman."
+  - name: David Rosner
+    kind: person
+    aliases: []
+    note: "FERC Commissioner."
+  - name: Lindsay See
+    kind: person
+    aliases: []
+    note: "FERC Commissioner."
+  - name: Judy Chang
+    kind: person
+    aliases: []
+    note: "FERC Commissioner."
+  - name: David LaCerte
+    kind: person
+    aliases: []
+    note: "FERC Commissioner."
+  - name: Douglas Ginsburg
+    kind: person
+    aliases: [Senior Judge Ginsburg]
+    note: "Wrote the D.C. Circuit's Aug. 25, 2026 opinion upholding FERC's CP2 approval."
+
+  # Laws, rules and cases
+  - name: Natural Gas Act
+    kind: law
+    aliases: [NGA]
+    note: "The 1938 statute behind FERC's pipeline and LNG authority and DOE's export authority."
+  - name: Natural Gas Act Section 3
+    kind: law
+    aliases: [NGA section 3, 15 USC 717b]
+    note: "Presumes export approval unless inconsistent with the public interest, and gives FERC exclusive LNG siting authority."
+  - name: Natural Gas Act Section 7
+    kind: law
+    aliases: [NGA section 7]
+    note: "Requires a certificate for interstate pipeline construction and service."
+  - name: Natural Gas Wellhead Decontrol Act
+    kind: law
+    aliases: [Wellhead Decontrol Act]
+    note: "1989 statute that ended wellhead price controls."
+  - name: 18 CFR Part 284
+    kind: law
+    aliases: [Part 284]
+    note: "FERC's open-access rules on firm service, capacity release, standards and postings."
+  - name: FERC Order 436
+    kind: law
+    aliases: [Order 436]
+    note: "1985 rule that made pipeline open access voluntary."
+  - name: FERC Order 636
+    kind: law
+    aliases: [Order 636]
+    note: "1992 rule that unbundled pipeline sales from transport and created national capacity release."
+  - name: FERC Order 637
+    kind: law
+    aliases: [Order 637]
+    note: "2000 rule that lifted short-term capacity release ceilings for an experimental two years."
+  - name: FERC Order 704
+    kind: law
+    aliases: [Order 704]
+    note: "Created the Form 552 annual reporting of physical gas transactions."
+  - name: FERC Order 712
+    kind: law
+    aliases: [Order 712]
+    note: "2008 rule that permanently lifted ceilings on short-term releases by shippers and kept them on pipelines."
+  - name: FERC Order 809
+    kind: law
+    aliases: [Order 809]
+    note: "2015 rule that moved the Timely deadline to 1:00 p.m. Central and added a third intraday cycle."
+  - name: FERC Order 871
+    kind: law
+    aliases: [Order 871]
+    note: "Barred construction while rehearing was pending; FERC removed it effective Nov. 10, 2025."
+  - name: FERC Order 587-AB
+    kind: law
+    aliases: [Order 587-AB]
+    note: "May 2026 rule adopting revised NAESB WGQ v4.0 standards on gas-electric coordination data."
+  - name: FERC Form 552
+    kind: law
+    aliases: [Form 552]
+    note: "Annual report from participants trading over 2.2 trillion Btu of physical gas."
+  - name: Blanket Certificate NOPR
+    kind: law
+    aliases: [RM25-12-001, Revisions to the Blanket Certificate Program]
+    note: "May 27, 2026 proposal to raise limits to $86 million, $30 million and $17 million."
+  - name: LNG Blanket NOPR
+    kind: law
+    aliases: [RM26-2-001]
+    note: "Oct. 20, 2026 proposal for tiered LNG authorizations with no cost limits; comments due Dec. 21."
+  - name: Air Dispersion Modeling Draft Policy
+    kind: law
+    aliases: [PL26-3-000]
+    note: "Oct. 20, 2026 FERC draft dropping routine modeling for compressor stations and LNG; comments due Nov. 16."
+  - name: Export Commencement Deadline Policy Rescission
+    kind: law
+    aliases: []
+    note: "DOE's Apr. 2, 2025 notice returning extensions to case-by-case decisions."
+  - name: United Distribution Companies v. FERC
+    kind: law
+    aliases: [UDC v. FERC, UDC]
+    no_autolink: [UDC]
+    note: "1996 D.C. Circuit decision that upheld Order 636's core."
+  - name: INGAA v. FERC
+    kind: law
+    aliases: [Interstate Natural Gas Association of America v. FERC]
+    note: "2010 D.C. Circuit decision that upheld Order 712's split between shippers and pipelines."
+  - name: CP2 LNG Appeal
+    kind: law
+    aliases: [CP2 decision]
+    note: "D.C. Circuit decision of Aug. 25, 2026 that denied all petitions against FERC's 2025 approval."
+
+  # Events
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 storm with record Henry Hub spot of $30.72, a record 360 Bcf weekly draw and Northeast gas above $100."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 storm, with the prior Henry Hub spot record of $23.86 and a gas supply collapse in Texas."
+  - name: Winter Storm Elliott
+    kind: event
+    aliases: [Elliott]
+    note: "December 2022 storm in which about 10 GW of gas outages came with firm supply curtailed."
+  - name: Strait of Hormuz Closure
+    kind: event
+    aliases: [Hormuz closure]
+    note: "Feb. 28, 2026 closure that affected about 20% of global LNG while Henry Hub fell."
+  - name: Ras Laffan Attack
+    kind: event
+    aliases: []
+    note: "Mar. 18, 2026 attack that damaged 17% of Qatar's export capacity, with repairs of up to five years."
+  - name: 2024 LNG Permit Pause
+    kind: event
+    aliases: [DOE LNG pause]
+    note: "DOE pause on LNG permit reviews, later lifted."
+  - name: 2024 LNG Export Study
+    kind: event
+    aliases: []
+    note: "DOE study noticed on Dec. 20, 2024, with a response to comments on May 22, 2025."
+  - name: Lake Charles LNG Suspension
+    kind: event
+    aliases: []
+    note: "Energy Transfer's Dec. 18, 2025 decision, the main counterexample to the LNG boom."
+  - name: EQT-Range Merger
+    kind: event
+    aliases: []
+    note: "Merger expected to close in early 2027; terms unconfirmed."

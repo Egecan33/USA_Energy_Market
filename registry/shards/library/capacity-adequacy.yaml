@@ -1,0 +1,783 @@
+papers:
+  - id: calabrese1947generating
+    title: "Generating Reserve Capacity Determined by the Probability Method"
+    authors: [Giuseppe Calabrese]
+    year: 1947
+    venue: "Transactions of the American Institute of Electrical Engineers"
+    doi: "10.1109/t-aiee.1947.5059596"
+    url: "https://doi.org/10.1109/t-aiee.1947.5059596"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Early probabilistic method for sizing generating reserves, the line of work behind loss-of-load expectation and the 1-in-10 criterion."
+  - id: boiteux1960peak
+    title: "Peak-Load Pricing"
+    authors: [M. Boiteux]
+    year: 1960
+    venue: "The Journal of Business"
+    doi: "10.1086/294331"
+    url: "https://doi.org/10.1086/294331"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Classic theory of why peak users should carry capacity costs, the economic logic behind any payment for capacity."
+  - id: garver1966effective
+    title: "Effective Load Carrying Capability of Generating Units"
+    authors: [L. Garver]
+    year: 1966
+    venue: "IEEE Transactions on Power Apparatus and Systems"
+    doi: "10.1109/tpas.1966.291652"
+    url: "https://doi.org/10.1109/tpas.1966.291652"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Origin of effective load carrying capability, the metric PJM and MISO now use in their adequacy studies and accreditation."
+  - id: telson1975economics
+    title: "The Economics of Alternative Levels of Reliability for Electric Power Generation Systems"
+    authors: [Michael L. Telson]
+    year: 1975
+    venue: "The Bell Journal of Economics"
+    doi: "10.2307/3003250"
+    url: "https://doi.org/10.2307/3003250"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Foundational cost-benefit argument for setting reliability levels by weighing added reserves against the value of service, rather than taking the standard as given."
+  - id: vazquez2002market
+    title: "A market approach to long-term security of supply"
+    authors: [C. Vazquez, M. Rivier, I. J. Perez-Arriaga]
+    year: 2002
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2002.1007903"
+    url: "https://doi.org/10.1109/tpwrs.2002.1007903"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Proposed reliability options, the template for option-based capacity mechanisms and the main alternative to plain capacity payments."
+  - id: cramton2005capacity
+    title: "A Capacity Market that Makes Sense"
+    authors: [Peter Cramton, Steven Stoft]
+    year: 2005
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2005.07.003"
+    url: "https://doi.org/10.1016/j.tej.2005.07.003"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Influential case for a well-designed capacity market as the practical answer to inadequate investment revenue when energy prices are capped."
+  - id: hobbs2007dynamic
+    title: "A Dynamic Analysis of a Demand Curve-Based Capacity Market Proposal: The PJM Reliability Pricing Model"
+    authors: [Benjamin F. Hobbs, Ming-Che Hu, Javier G. Inon, Steven E. Stoft, Murty P. Bhavaraju]
+    year: 2007
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2006.887954"
+    url: "https://doi.org/10.1109/tpwrs.2006.887954"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Dynamic simulation of the sloped demand curve at the heart of PJM's RPM, showing how the curve shapes prices, investment and reliability."
+  - id: joskow2007reliability
+    title: "Reliability and competitive electricity markets"
+    authors: [Paul Joskow, Jean Tirole]
+    year: 2007
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2007.tb00044.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2007.tb00044.x"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Core theory of how price caps, reserve requirements and non-price rationing distort competitive outcomes, and when reliability needs non-market support."
+  - id: cramton2008forward
+    title: "Forward reliability markets: Less risk, less market power, more efficiency"
+    authors: [Peter Cramton, Steven Stoft]
+    year: 2008
+    venue: "Utilities Policy"
+    doi: "10.1016/j.jup.2008.01.007"
+    url: "https://doi.org/10.1016/j.jup.2008.01.007"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Makes the case for procuring reliability through forward markets, the reasoning behind forward capacity constructs now being revisited."
+  - id: joskow2008capacity
+    title: "Capacity payments in imperfect electricity markets: Need and design"
+    authors: [Paul L. Joskow]
+    year: 2008
+    venue: "Utilities Policy"
+    doi: "10.1016/j.jup.2007.10.003"
+    url: "https://doi.org/10.1016/j.jup.2007.10.003"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Standard statement of why imperfect energy markets leave investors short of revenue, and how capacity payments should be designed in response."
+  - id: keane2011capacity
+    title: "Capacity Value of Wind Power"
+    authors: [A. Keane, M. Milligan, C. J. Dent, B. Hasche, C. D'Annunzio, K. Dragoon, H. Holttinen, N. Samaan, L. Soder, M. O'Malley]
+    year: 2011
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2010.2062543"
+    url: "https://doi.org/10.1109/tpwrs.2010.2062543"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Standard reference on measuring the capacity value of wind, and the starting point for accreditation of variable resources."
+  - id: bowring2013capacity
+    title: "Capacity Markets in PJM"
+    authors: [Joseph Bowring]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.3"
+    url: "https://doi.org/10.5547/2160-5890.2.2.3"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "History of the PJM capacity market from a retail-competition tool to a core investment mechanism, written by its market monitor."
+  - id: cramton2013capacity
+    title: "Capacity Market Fundamentals"
+    authors: [Peter Cramton, Axel Ockenfels, Steven Stoft]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.2"
+    url: "https://doi.org/10.5547/2160-5890.2.2.2"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Compact account of the market failures that justify capacity markets, including low demand flexibility, and the design principles that follow."
+  - id: hogan2013electricity
+    title: "Electricity Scarcity Pricing Through Operating Reserves"
+    authors: [William W. Hogan]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.4"
+    url: "https://doi.org/10.5547/2160-5890.2.2.4"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Derives the operating reserve demand curve from first principles, the main scarcity pricing alternative to capacity markets and the idea behind ERCOT's ORDC."
+  - id: spees2013capacity
+    title: "Capacity Markets - Lessons Learned from the First Decade"
+    authors: [Kathleen Spees, Samuel A. Newell, Johannes P. Pfeifenberger]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.1"
+    url: "https://doi.org/10.5547/2160-5890.2.2.1"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Best single introduction to US capacity markets: why they exist, how they work and how they performed in their first decade."
+  - id: schwenen2015strategic
+    title: "Strategic bidding in multi-unit auctions with capacity constrained bidders: the New York capacity market"
+    authors: [Sebastian Schwenen]
+    year: 2015
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/1756-2171.12104"
+    url: "https://doi.org/10.1111/1756-2171.12104"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Empirical study of New York City capacity auctions finding that bidders use simple strategies to coordinate on a high-rent equilibrium."
+  - id: newbery2016missing
+    title: "Missing money and missing markets: Reliability, capacity auctions and interconnectors"
+    authors: [David Newbery]
+    year: 2016
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2015.10.028"
+    url: "https://doi.org/10.1016/j.enpol.2015.10.028"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Ties missing money to missing markets and assesses capacity auctions and interconnectors in that frame, a key non-US reference for the US debate."
+  - id: bothwell2017crediting
+    title: "Crediting Wind and Solar Renewables in Electricity Capacity Markets: The Effects of Alternative Definitions upon Market Efficiency"
+    authors: [Cynthia Bothwell, Benjamin F. Hobbs]
+    year: 2017
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.38.si1.cbot"
+    url: "https://doi.org/10.5547/01956574.38.si1.cbot"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Shows how the definition of a capacity credit changes market efficiency, with inaccurate credits subsidizing or penalizing resources, which frames the accreditation reforms."
+  - id: mastropietro2017performance
+    title: "Performance Incentives in Capacity Mechanisms: Conceptual Considerations and Empirical Evidence"
+    authors: [Paolo Mastropietro, Pablo Rodilla, Carlos Batlle]
+    year: 2017
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.6.1.pmas"
+    url: "https://doi.org/10.5547/2160-5890.6.1.pmas"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Sets out how capacity mechanisms can make committed resources perform when the system is tight, the issue behind pay-for-performance rules."
+  - id: byers2018capacity
+    title: "Capacity market design and renewable energy: Performance incentives, qualifying capacity, and demand curves"
+    authors: [Conleigh Byers, Todd Levin, Audun Botterud]
+    year: 2018
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2018.01.006"
+    url: "https://doi.org/10.1016/j.tej.2018.01.006"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Reviews the three design choices that most affect renewables in capacity markets: performance incentives, qualifying capacity and demand curves."
+  - id: fabra2018primer
+    title: "A primer on capacity mechanisms"
+    authors: [Natalia Fabra]
+    year: 2018
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2018.08.003"
+    url: "https://doi.org/10.1016/j.eneco.2018.08.003"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Short theoretical guide to how capacity mechanisms interact with price caps, market power and investment incentives."
+  - id: murphy2018resource
+    title: "Resource adequacy risks to the bulk power system in North America"
+    authors: [Sinnott Murphy, Jay Apt, John Moura, Fallaw Sowell]
+    year: 2018
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2017.12.097"
+    url: "https://doi.org/10.1016/j.apenergy.2017.12.097"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Key empirical challenge to the assumption of independent generator outages, which standard reserve margin analysis depends on."
+  - id: bublitz2019survey
+    title: "A survey on electricity market design: Insights from theory and real-world implementations of capacity remuneration mechanisms"
+    authors: [Andreas Bublitz, Dogan Keles, Florian Zimmermann, Christoph Fraunholz, Wolf Fichtner]
+    year: 2019
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2019.01.030"
+    url: "https://doi.org/10.1016/j.eneco.2019.01.030"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "The most useful survey of capacity remuneration mechanisms in theory and practice, and a strong entry point to the older literature."
+  - id: joskow2019challenges
+    title: "Challenges for wholesale electricity markets with intermittent renewable generation at scale: the US experience"
+    authors: [Paul L. Joskow]
+    year: 2019
+    venue: "Oxford Review of Economic Policy"
+    doi: "10.1093/oxrep/grz001"
+    url: "https://doi.org/10.1093/oxrep/grz001"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Sets out how zero-marginal-cost wind and solar strain both short-run pricing and long-run investment incentives in US markets."
+  - id: mays2019asymmetric
+    title: "Asymmetric risk and fuel neutrality in electricity capacity markets"
+    authors: [Jacob Mays, David P. Morton, Richard P. O'Neill]
+    year: 2019
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-019-0476-1"
+    url: "https://doi.org/10.1038/s41560-019-0476-1"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Shows that capacity markets presented as fuel neutral can favor some technologies because investors face asymmetric risk."
+  - id: denholm2020potential
+    title: "The potential for battery energy storage to provide peaking capacity in the United States"
+    authors: [Paul Denholm, Jacob Nunemaker, Pieter Gagnon, Wesley Cole]
+    year: 2020
+    venue: "Renewable Energy"
+    doi: "10.1016/j.renene.2019.11.117"
+    url: "https://doi.org/10.1016/j.renene.2019.11.117"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "National estimate of how much peaking capacity batteries can supply, the basis for reasoning about storage duration and saturation."
+  - id: kwon2020resource
+    title: "Resource Adequacy in Electricity Markets With Renewable Energy"
+    authors: [Jonghwan Kwon, Zhi Zhou, Todd Levin, Audun Botterud]
+    year: 2020
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2019.2930934"
+    url: "https://doi.org/10.1109/tpwrs.2019.2930934"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Market-based adequacy framework testing how high renewable shares and different market designs affect whether adequacy is achieved."
+  - id: zarnikau2020texas
+    title: "Texas's operating reserve demand curve's generation investment incentive"
+    authors: [J. Zarnikau, S. Zhu, C. K. Woo, C. H. Tsai]
+    year: 2020
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2019.111143"
+    url: "https://doi.org/10.1016/j.enpol.2019.111143"
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Empirical look at the investment incentive created by ERCOT's ORDC, the central scarcity mechanism in the energy-only design."
+  - id: busby2021cascading
+    title: "Cascading risks: Understanding the 2021 winter blackout in Texas"
+    authors: [Joshua W. Busby, Kyri Baker, Morgan D. Bazilian, Alex Q. Gilbert, Emily Grubert, Varun Rai, Joshua D. Rhodes, Sarang Shidore, Caitlin A. Smith, Michael E. Webber]
+    year: 2021
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2021.102106"
+    url: "https://doi.org/10.1016/j.erss.2021.102106"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Most-cited account of Winter Storm Uri in Texas, and the shared reference for debates on what failed in the energy-only market."
+  - id: gorman2022quest
+    title: "The quest to quantify the value of lost load: A critical review of the economics of power outages"
+    authors: [Will Gorman]
+    year: 2022
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2022.107187"
+    url: "https://doi.org/10.1016/j.tej.2022.107187"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Critical review arguing that value of lost load is too often treated as a single number, which matters for any economic reliability standard."
+  - id: levin2022extreme
+    title: "Extreme weather and electricity markets: Key lessons from the February 2021 Texas crisis"
+    authors: [Todd Levin, Audun Botterud, W. Neal Mann, Jonghwan Kwon, Zhi Zhou]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.12.015"
+    url: "https://doi.org/10.1016/j.joule.2021.12.015"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Draws the market design lessons of the 2021 Texas crisis for how electricity markets should handle extreme weather."
+  - id: wolak2022long
+    title: "Long-Term Resource Adequacy in Wholesale Electricity Markets with Significant Intermittent Renewables"
+    authors: [Frank A. Wolak]
+    year: 2022
+    venue: "Environmental and Energy Policy and the Economy"
+    doi: "10.1086/717221"
+    url: "https://doi.org/10.1086/717221"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Argues from California 2020 and Texas 2021 that intermittent systems make adequacy an energy question, not only a capacity question."
+  - id: aagaard2023marginal
+    title: "Marginal vs. average effective load carrying capability: How should capacity markets deal with alternative generation forms?"
+    authors: [Todd Aagaard, Andrew N. Kleit]
+    year: 2023
+    venue: "Utilities Policy"
+    doi: "10.1016/j.jup.2023.101654"
+    url: "https://doi.org/10.1016/j.jup.2023.101654"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Directly addresses the live accreditation question of whether capacity markets should use marginal or average ELCC."
+  - id: mays2023financial
+    title: "Financial Risk and Resource Adequacy in Markets With High Renewable Penetration"
+    authors: [Jacob Mays, Jesse D. Jenkins]
+    year: 2023
+    venue: "IEEE Transactions on Energy Markets, Policy and Regulation"
+    doi: "10.1109/tempr.2023.3322531"
+    url: "https://doi.org/10.1109/tempr.2023.3322531"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Shows why growing price volatility from wind and solar makes financial risk, which risk-neutral models ignore, central to adequacy."
+  - id: sundar2023meteorological
+    title: "Meteorological drivers of resource adequacy failures in current and high renewable Western U.S. power systems"
+    authors: [Srihari Sundar, Michael T. Craig, Ashley E. Payne, David J. Brayshaw, Flavio Lehner]
+    year: 2023
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-023-41875-6"
+    url: "https://doi.org/10.1038/s41467-023-41875-6"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Links adequacy failures to large-scale circulation patterns, moving adequacy analysis from peak hours toward weather regimes."
+  - id: biggar2024crises
+    title: "Crises in Texas and Australia: Failures of energy-only markets or unforeseen consequences of price caps?"
+    authors: [Darryl R. Biggar, Mohammad Reza Hesamzadeh]
+    year: 2024
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2024.107810"
+    url: "https://doi.org/10.1016/j.eneco.2024.107810"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Tests whether the Texas and Australian crises discredit the energy-only model or point instead to the role of price caps."
+  - id: kapeller2026review
+    title: "A review of determining reliability standards for electricity supply via value of lost load and cost of new entry in the EU"
+    authors: [Rudolf Kapeller, Jakob Kulawik, Katharina Rusch, Melanie Knöbl, Christina Kockel, Jan Priesmann, Johannes Reichl, Aaron Praktiknjo]
+    year: 2026
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2025.114875"
+    url: "https://doi.org/10.1016/j.enpol.2025.114875"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Current review of deriving a reliability standard from value of lost load and cost of new entry, the economic alternative to a fixed 1-in-10 rule."
+  - id: mantegna2026electric
+    title: "Electric Grid Reliability in an Era of Unprecedented Uncertainty: A Review of Advances in Electric Sector Resource Adequacy Assessment and Planning"
+    authors: [Gabriel Mantegna, Ziting Huang, Guillaume Van Caelenberg, Bethany Frew, Muireann Lynch, Mark O'Malley]
+    year: 2026
+    venue: "IEEE Transactions on Energy Markets, Policy and Regulation"
+    doi: "10.1109/tempr.2025.3640116"
+    url: "https://doi.org/10.1109/tempr.2025.3640116"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Review of how adequacy assessment and procurement are changing as the causes of energy shortage events shift."
+  - id: tillmanns2026review
+    title: "A review of probabilistic resource adequacy assessments in power systems: Methods, applications, and future challenges"
+    authors: [M. Tillmanns, J. Schöttler, A. Praktiknjo]
+    year: 2026
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2025.114924"
+    url: "https://doi.org/10.1016/j.enpol.2025.114924"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Up-to-date methods review of probabilistic adequacy assessment under storage, flexibility, sector coupling and correlated weather events."
+  - id: zhang2026reformulating
+    title: "Reformulating Energy Storage Capacity Accreditation Problem with Marginal Reliability Impact"
+    authors: [Qian Zhang, Feng Zhao, Tongxin Zheng, Le Xie]
+    year: 2026
+    venue: "IEEE Transactions on Energy Markets, Policy and Regulation"
+    doi: "10.1109/tempr.2026.3701308"
+    url: "https://doi.org/10.1109/tempr.2026.3701308"
+    importance: recent
+    pillars: [capacity-adequacy]
+    why: "Frontier treatment of storage accreditation using marginal reliability impact, the approach behind US marginal accreditation reforms."
+
+reports:
+  - id: pjm-2026-bra-2028-2029-report
+    title: "2028/2029 Base Residual Auction Report"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Official July 2026 results: all prices cleared at the $325/MW-day cap, total capacity fell 6,831 MW UCAP short of the reliability requirement, and an appendix simulates clearing without the collar."
+  - id: pjm-2026-bra-2027-2028-shortfall-report
+    title: "2027/2028 Base Residual Auction Reserve Target Shortfall Report"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-reserve-target-shortfall-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-reserve-target-shortfall-report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "PJM's tariff-required root-cause investigation, blaming a surge in data center load and supply chain friction; the October 2026 2028/2029 shortfall report keeps these findings unchanged."
+  - id: pjm-2026-board-large-load-decision
+    title: "Board Decisional Letter on Critical Issue Fast Path - Large Load Additions"
+    publisher: "PJM Board of Managers"
+    year: 2026
+    url: "https://www.pjm.com/committees-and-groups/cifp-lla"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20260116-pjm-board-letter-re-results-of-the-cifp-process-large-load-additions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "January 2026 decision setting PJM's response to data center growth: forecasting changes, bring your own generation, connect and manage, backstop procurement, and feedback on the price collar."
+  - id: pjm-2026-bra-2029-2030-parameters
+    title: "2029/2030 RPM Base Residual Auction Planning Period Parameters"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Inputs for the December 2026 auction, including the collar approved in FERC docket ER26-1556 with a $337.83/MW-day cap and $181.91/MW-day floor."
+  - id: pjm-2026-elcc-reserve-requirement-study
+    title: "2026 PJM Effective Load Carrying Capability and Reserve Requirement Study (ELCC/RRS)"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Sets the installed reserve margin, forecast pool requirement and ELCC class ratings under a one-occurrence-in-ten-years LOLE criterion, showing the 1-in-10 standard at work."
+  - id: brattle-2025-pjm-cone
+    title: "Brattle 2025 CONE Report for PJM"
+    publisher: "The Brattle Group and Sargent & Lundy"
+    year: 2025
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/reliability-pricing-model/brattle-cone-report-28-29-reference-resource-and-vrr-curve.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/reliability-pricing-model/brattle-cone-report-28-29-reference-resource-and-vrr-curve.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Periodic cost of new entry estimate informing RPM parameters for delivery years 2028/29 through 2031/32, including gas turbine and combined cycle costs under supply chain scarcity."
+  - id: monitoring-analytics-2026-bra-2028-2029-part-a
+    title: "Analysis of the 2028/2029 RPM Base Residual Auction - Part A"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/Reports/2026.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/Reports/2026/IMM_Analysis_of_the_20282029_RPM_Base_Residual_Auction_Part_A_20261030.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Market monitor's counterfactual analysis, dated October 30, 2026, attributing the shortfalls in the last three auctions to data center load, with 21,470 MW in the forecast."
+  - id: monitoring-analytics-2026-som-2025-capacity
+    title: "2025 State of the Market Report for PJM, Section 5: Capacity Market"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec5.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Deepest annual record of RPM structure, conduct and performance; concludes that failing to address large data center loads directly raises prices, with quarterly updates to the same section."
+  - id: potomac-economics-2026-miso-som-2025
+    title: "2025 State of the Market Report for the MISO Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for MISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/miso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Reports 2025/26 and 2026/27 Planning Resource Auction results and records how the reliability-based demand curve introduced in 2025 changed capacity pricing."
+  - id: miso-2026-lole-study
+    title: "Planning Year 2026-2027 Loss of Load Expectation Study Report"
+    publisher: "Midcontinent Independent System Operator"
+    year: 2026
+    url: "https://www.misoenergy.org/planning/resource-adequacy2/resource-adequacy/"
+    pdf_url: "https://cdn.misoenergy.org/PY%202026-2027%20LOLE%20Study%20Report728909.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Sets seasonal planning reserve margins from 7.9% in summer to 23.4% in spring, including ELCC results, and reports risk shifting partly from summer to winter."
+  - id: potomac-economics-2026-nyiso-som-2025
+    title: "2025 State of the Market Report for the New York ISO Markets"
+    publisher: "Potomac Economics (Market Monitoring Unit for the NYISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/new-york-iso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Best annual assessment of the NYISO capacity market, covering recent results, locational pricing, capacity accreditation and the seasonal capacity framework."
+  - id: nysrc-2025-irm-study
+    title: "New York Control Area Installed Capacity Requirement for the Period May 2026 to April 2027: Technical Study Report"
+    publisher: "New York State Reliability Council"
+    year: 2025
+    url: "https://www.nysrc.org/documents/reports/nysrc-new-york-control-area-installed-capacity-requirement-reports/"
+    pdf_url: "https://www.nysrc.org/wp-content/uploads/2025/12/2026-IRM-Study-Technical-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Annual study behind New York's installed reserve margin, with a 25.6% final base case for 2026-2027, and a worked example of a statewide reserve requirement."
+  - id: ferc-2026-iso-ne-capacity-auction-reforms-order
+    title: "Order Accepting Tariff Revisions, ISO New England Inc., Docket No. ER26-925-000, 194 FERC 61,249"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2026
+    url: "https://www.iso-ne.com/committees/key-projects/capacity-auction-reforms-key-project"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Replaces the Forward Capacity Market with a prompt auction about a month before each commitment period; seasonal and accreditation reforms follow in a second filing."
+  - id: potomac-economics-2026-iso-ne-assessment-2025
+    title: "2025 Assessment of the ISO New England Electricity Markets"
+    publisher: "Potomac Economics (External Market Monitor for ISO-NE)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/iso-new-england/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Annual external review recommending marginal capacity accreditation and a prompt seasonal auction, the two aims of the Capacity Auction Reforms."
+  - id: california-assembly-2026-ab-2369-analysis
+    title: "AB 2369 (Rogers) Bill Analysis: Electricity: resource adequacy requirements: transmission facility planning"
+    publisher: "California Assembly Committee on Utilities and Energy"
+    year: 2026
+    url: "https://autl.assembly.ca.gov/media/1468"
+    pdf_url: "https://autl.assembly.ca.gov/system/files/2026-04/ab-2369-rogers.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Concise official description of CPUC resource adequacy: system, local and flexible requirements, an 18% planning reserve margin and the slice-of-day shift, plus the deliverability debate."
+  - id: analysis-group-2025-california-slice-of-day
+    title: "Evaluation of Sub-Annual Designs for PJM's RPM: Education on California Slice of Day"
+    publisher: "Analysis Group"
+    year: 2025
+    url: "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/sacmstf/2025/20251029/20251029-item-02---analysis-group-education-on-caiso-resource-adequacy-construct---presentation.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/sacmstf/2025/20251029/20251029-item-02---analysis-group-education-on-caiso-resource-adequacy-construct---presentation.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Short practitioner explanation of California's bilateral resource adequacy program and slice-of-day design, written to compare it with centralized capacity markets."
+  - id: potomac-economics-2026-ercot-som-2025
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for ERCOT)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Annual review of the energy-only market covering ORDC effects, net revenue, cost of new entry, the reliability standard and the 2026 assessment."
+  - id: puct-2024-ercot-reliability-standard
+    title: "16 Tex. Admin. Code 25.508: Reliability Standard for the Electric Reliability Council of Texas (ERCOT) Region"
+    publisher: "Public Utility Commission of Texas"
+    year: 2024
+    url: "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-508"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Legal text of ERCOT's three-part standard: 0.1 LOLE frequency, duration under 12 hours and magnitude below the load that can be safely rotated."
+  - id: utility-dive-2024-performance-credit-mechanism
+    title: "Texas slows development of annual $1B performance credit mechanism designed to boost grid"
+    publisher: "Utility Dive"
+    year: 2024
+    url: "https://www.utilitydive.com/news/texas-regulators-slow-development-performance-credit-mechanism-PCM/709705/"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Trade press account of regulators slowing the $1 billion a year Performance Credit Mechanism in March 2024; the primary PUCT dockets could not be reached for this list."
+  - id: nerc-2026-long-term-reliability-assessment
+    title: "2025 Long-Term Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Finds that 13 of 23 assessment areas face resource adequacy challenges over the next 10 years, as data centers and other large loads push up demand forecasts."
+  - id: doe-2025-resource-adequacy-report
+    title: "Resource Adequacy Report: Evaluating the Reliability and Security of the United States Electric Grid"
+    publisher: "US Department of Energy"
+    year: 2025
+    url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    pdf_url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Federal assessment projecting a hundredfold rise in annual loss-of-load hours by 2030 with 104 GW of firm retirements, a scenario result that should be read with its assumptions."
+  - id: haas-2017-capacity-markets-at-a-crossroads
+    title: "Capacity Markets at a Crossroads"
+    publisher: "Energy Institute at Haas"
+    year: 2017
+    url: "https://haas.berkeley.edu/wp-content/uploads/WP278Updated.pdf"
+    pdf_url: "https://haas.berkeley.edu/wp-content/uploads/WP278Updated.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Working paper 278 by Bushnell, Flagg and Mansur comparing US energy-only, bilateral and centralized capacity regimes, and the pressures from low energy prices and alternative resources."
+  - id: e3-2020-elcc-resource-adequacy
+    title: "Capacity and Reliability Planning in the Era of Decarbonization: Practical Application of Effective Load Carrying Capability in Resource Adequacy"
+    publisher: "Energy and Environmental Economics (E3)"
+    year: 2020
+    url: "https://www.ethree.com/elcc-resource-adequacy/"
+    pdf_url: "https://www.ethree.com/wp-content/uploads/2020/08/E3-Practical-Application-of-ELCC.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Practitioner guide to applying ELCC in resource adequacy planning for decarbonizing systems, useful as a bridge from theory to accreditation practice."
+  - id: lbnl-2015-value-of-service-reliability
+    title: "Updated Value of Service Reliability Estimates for Electric Utility Customers in the United States"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2015
+    url: "https://eta-publications.lbl.gov/sites/default/files/lbnl-6941e.pdf"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/lbnl-6941e.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Standard US source for customer outage costs, used to ground value of lost load in reliability economics."
+  - id: lazard-2026-lcoe-plus
+    title: "Levelized Cost of Energy+ (LCOE+)"
+    publisher: "Lazard"
+    year: 2026
+    url: "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/"
+    pdf_url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    cadence: annual
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "July 2026 edition with LCOE v19.0, LCOS v11.0 and a cost of firming intermittency analysis, a banker's benchmark for what firm capacity costs."
+
+books:
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "The classic market design text, and the fullest treatment of reliability policy, price caps and the case for capacity markets."
+  - id: aagaard2022electricity
+    title: "Electricity Capacity Markets"
+    authors: [Todd S. Aagaard, Andrew N. Kleit]
+    year: 2022
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "The only book-length treatment of the subject here, covering capacity market primers and first- and second-generation designs."
+  - id: billinton1996reliability
+    title: "Reliability Evaluation of Power Systems"
+    authors: [Roy Billinton, Ronald N. Allan]
+    year: 1996
+    publisher: "Springer"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Standard engineering text on the probabilistic methods behind LOLE, reserve margins and capacity value."
+  - id: schweppe1988spot
+    title: "Spot Pricing of Electricity"
+    authors: [Fred C. Schweppe, Michael C. Caramanis, Richard D. Tabors, Roger E. Bohn]
+    year: 1988
+    publisher: "Kluwer Academic Publishers"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "Founding text of marginal electricity pricing, and the baseline against which energy-only and scarcity pricing arguments are made."
+  - id: biggar2014economics
+    title: "The Economics of Electricity Markets"
+    authors: [Darryl R. Biggar, Mohammad Reza Hesamzadeh]
+    year: 2014
+    publisher: "Wiley"
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "Rigorous graduate text that gives the investment and pricing theory needed to read the capacity literature."
+  - id: glachant2021handbook
+    title: "Handbook on Electricity Markets"
+    authors: [Jean-Michel Glachant, Paul L. Joskow, Michael G. Pollitt]
+    year: 2021
+    publisher: "Edward Elgar"
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Edited survey of electricity market design by leading economists, useful for placing capacity mechanisms in the wider market."
+  - id: perezarriaga2013regulation
+    title: "Regulation of the Power Sector"
+    authors: [Ignacio J. Pérez-Arriaga]
+    year: 2013
+    publisher: "Springer"
+    importance: supporting
+    pillars: [capacity-adequacy]
+    why: "Broad regulatory reference that sets security of supply and capacity mechanisms within power sector regulation as a whole."
+
+datasets:
+  - id: pjm-rpm-auctions
+    name: "PJM Capacity Market (RPM) auction information"
+    publisher: "PJM Interconnection"
+    url: "https://www.pjm.com/markets-and-operations/rpm"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Auction results, planning parameters, VRR curve data, Net CONE files and the auction schedule by delivery year; the primary record for RPM research."
+  - id: pjm-elcc-data
+    name: "PJM ELCC class ratings and model inputs"
+    publisher: "PJM Interconnection"
+    url: "https://www.pjm.com/planning/resource-adequacy-planning/effective-load-carrying-capability"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "ELCC class ratings for each auction with hourly inputs such as load scenarios, forced outages, ambient derates and variable output; the 2029/2030 ratings include tracking solar at 7% and 4-hour storage at 57%."
+  - id: iso-ne-fcm-results
+    name: "ISO New England Forward Capacity Market auction results"
+    publisher: "ISO New England"
+    url: "https://www.iso-ne.com/isoexpress/web/reports/auctions/-/tree/fcm-auction-results"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Forward Capacity Auction results and related reconfiguration auction files, useful for long-run price and quantity series as the market moves to prompt auctions."
+  - id: nysrc-historic-irm
+    name: "Historic NYCA Capacity Parameters"
+    publisher: "New York State Reliability Council"
+    url: "https://www.nysrc.org/wp-content/uploads/2026/01/Historic-IRMS-and-LCRs-01-15-2026.pdf"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Compact history of New York installed reserve margins and locational capacity requirements for tracking how requirements have moved."
+  - id: eia-860
+    name: "Form EIA-860 Annual Electric Generator Report"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860/"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Generator-level capacity, status, planned additions and retirements, the base data for reserve margin and fleet analysis."
+  - id: eia-930
+    name: "Hourly Electric Grid Monitor (Form EIA-930)"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Hourly demand, generation and interchange by balancing authority, useful for studying peak and scarcity conditions across regions."
+  - id: ice-calculator
+    name: "Interruption Cost Estimate (ICE) Calculator"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://icecalculator.com/"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Tool for estimating customer interruption costs in the United States, useful for sanity-checking value of lost load assumptions."
+  - id: ercot-public-api
+    name: "ERCOT Developer Portal and Public API"
+    publisher: "Electric Reliability Council of Texas"
+    url: "https://developer.ercot.com/"
+    access: api-key
+    pillars: [capacity-adequacy]
+    what: "Documentation and API access for ERCOT market data, the route to prices and reserve data for energy-only market analysis."
+  - id: gridstatus
+    name: "gridstatus open-source library"
+    publisher: "Grid Status"
+    url: "https://github.com/gridstatus/gridstatus"
+    access: free
+    pillars: [capacity-adequacy]
+    what: "Python library that extracts data from ISOs and other grid sources through one interface, handy for cross-market work."
+  - id: nerc-gads
+    name: "Generating Availability Data System (GADS)"
+    publisher: "North American Electric Reliability Corporation"
+    url: "https://www.nerc.com/programs/reliability-assessment--performance-analysis/generating-availability-data-system"
+    access: paid
+    pillars: [capacity-adequacy]
+    what: "NERC's generator outage and availability data, the source for forced outage rates and correlated failure research; access terms were not readable from the page, so confirm them with NERC."

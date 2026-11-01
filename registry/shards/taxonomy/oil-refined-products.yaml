@@ -1,0 +1,805 @@
+# Vocabulary of the oil-refined-products pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym or an
+# everyday word out of prose matching. Concepts already defined in other shards (Backwardation,
+# Contango, Takeaway Capacity, Gas-to-Oil Ratio, Legacy Production Decline and Commitments of
+# Traders Report in natural-gas, Spark Spread in grid-fundamentals) are not repeated here.
+# Shared entities keep the names and kinds those shards use.
+
+concepts:
+  - name: Shale Treadmill
+    aliases: [drilling treadmill, shale decline treadmill]
+    definition: "The need to keep bringing on new wells just to offset the fast decline of existing shale output."
+  - name: Production Decline Rate
+    aliases: [decline rate, annual decline rate]
+    definition: "The percentage of a well's or a field's output lost over a period if no new wells are added."
+  - name: Tight Oil
+    aliases: [shale oil, light tight oil, LTO]
+    definition: "Light crude produced from low-permeability rock through horizontal drilling and hydraulic fracturing."
+  - name: Hydraulic Fracturing
+    aliases: [fracking, fracture stimulation]
+    definition: "Pumping fluid and sand into rock at high pressure to open cracks that let oil and gas flow to a well."
+  - name: Refracturing
+    aliases: [refrac, refrack]
+    definition: "Fracturing an existing well a second time to restore its output."
+  - name: Horizontal Well
+    aliases: [horizontal drilling, horizontal wells]
+    definition: "A well that turns to run sideways through the target rock, which raises output and also raises the decline rate."
+  - name: Lateral Length
+    aliases: [lateral, super-lateral, super-laterals]
+    no_autolink: [lateral]
+    definition: "The length of the horizontal section of a well, the main driver of output per well in the Permian."
+  - name: Simultaneous Completion
+    aliases: [simul-frac, simulfrac, simultaneous fracturing]
+    definition: "Fracturing several wells at one location at the same time, which speeds first production and cuts cost per well."
+  - name: Drilled but Uncompleted Well
+    aliases: [DUC, DUC well, DUCs]
+    definition: "A well that has been drilled but not yet fractured, which works as an inventory of near-term production."
+  - name: Rig Count
+    aliases: [Baker Hughes rig count, oil rig count]
+    definition: "The weekly number of active drilling rigs, a measure of activity that no longer tracks oil supply closely."
+  - name: Frac Spread Count
+    aliases: [frac spreads, frac spread, FSC]
+    no_autolink: [FSC]
+    definition: "A weekly count of active hydraulic fracturing crews, closer to near-term completions than the rig count."
+  - name: New-Well Breakeven
+    aliases: [drilling breakeven, new well breakeven, full-cycle breakeven]
+    definition: "The oil price a firm needs to profitably drill a new well, 66 USD/b on average in the Dallas Fed's March 2026 survey."
+  - name: Operating Breakeven
+    aliases: [existing-well breakeven, shut-in price]
+    definition: "The oil price that covers operating expenses on wells already producing, about 43 USD/b in the Dallas Fed's March 2026 survey."
+  - name: Reserve Replacement Ratio
+    aliases: [reserve replacement, reserves replacement]
+    definition: "Reserves added in a period divided by production in that period."
+  - name: Stripper Well
+    aliases: [marginal well, stripper wells]
+    definition: "A low-output well near the end of its life, the type that dominates the US operator count."
+  - name: Lease Operating Expense
+    aliases: [LOE, lifting cost]
+    definition: "The cost of running wells that are already producing."
+  - name: Finding and Development Cost
+    aliases: [F&D cost, finding and development costs]
+    definition: "The cost of adding new reserves, expressed per barrel."
+  - name: Capital Discipline
+    aliases: [shareholder returns model, capital return model]
+    definition: "The practice of directing cash flow to shareholders and debt rather than to production growth."
+  - name: Royalty Interest
+    aliases: [royalty, royalty owner, mineral royalty]
+    no_autolink: [royalty]
+    definition: "A mineral owner's share of production or revenue, paid free of drilling and operating cost."
+  - name: Crude Oil Benchmark
+    aliases: [marker crude, oil benchmark, crude benchmark]
+    definition: "A published crude price that physical grades and contracts reference through differentials."
+  - name: Crude Oil Differential
+    aliases: [crude differential, location differential, quality differential, crude basis]
+    definition: "The premium or discount of a crude stream to a benchmark, reflecting its quality and location."
+  - name: API Gravity
+    aliases: [degrees API, API degree]
+    definition: "A measure of crude density in which a higher number means a lighter oil."
+  - name: Sweet Crude Oil
+    aliases: [sweet crude, low-sulfur crude]
+    definition: "Crude with low sulfur content, below about 0.5% by weight in EIA's usage."
+  - name: Sour Crude Oil
+    aliases: [sour crude, high-sulfur crude]
+    definition: "Crude with sulfur of about 0.5% by weight or more, which needs more processing to meet fuel specifications."
+  - name: Light Crude Oil
+    aliases: [light crude]
+    definition: "Low-density crude with a high API gravity that yields more light products on simple distillation."
+  - name: Heavy Crude Oil
+    aliases: [heavy crude]
+    definition: "High-density crude with a low API gravity that needs conversion units to yield light products."
+  - name: Crude Slate
+    aliases: [refinery slate, crude diet]
+    definition: "The mix of crude grades a refinery runs, usually set by the units it was built around."
+  - name: Official Selling Price
+    aliases: [OSP, OSPs]
+    definition: "The monthly differential to a benchmark at which a national oil company such as Saudi Aramco sells its crude grades."
+  - name: Brent-WTI Spread
+    aliases: [Brent-WTI, WTI-Brent spread, WTI-Brent]
+    definition: "The price of Brent less the price of WTI, which widens with seaborne shocks and narrows when Cushing tightens."
+  - name: Dated-to-Frontline Spread
+    aliases: [Dated to frontline, dated-to-frontline, DFL]
+    no_autolink: [DFL]
+    definition: "The gap between Dated Brent and the front-month Brent future, a measure of prompt physical tightness."
+  - name: Export Arbitrage
+    aliases: [arbitrage window, arb, export arb]
+    no_autolink: [arb]
+    definition: "The trade that moves barrels between regions when the price gap exceeds the cost of freight, insurance and port charges."
+  - name: Export Netback
+    aliases: [crude netback, refinery netback]
+    definition: "The delivered price of a crude or product cargo less transport and other costs back to its origin."
+  - name: Physical Delivery
+    aliases: [physically delivered contract, physical settlement]
+    definition: "Settling a futures contract by transferring the commodity, as NYMEX WTI does at Cushing."
+  - name: Tank Bottom
+    aliases: [tank bottoms, operational floor]
+    definition: "The minimum volume a tank or terminal must hold to keep operating, below which pump suction becomes ineffective."
+  - name: Working Storage Capacity
+    aliases: [working capacity, working storage]
+    definition: "The maximum safe fill of a storage facility less its tank bottom capacity."
+  - name: Shell Storage Capacity
+    aliases: [shell capacity, net available shell capacity]
+    definition: "The total volume a storage facility can hold by design."
+  - name: Days of Supply
+    aliases: [days of cover, stock cover]
+    definition: "Stocks divided by daily demand, a way of expressing inventory against use."
+  - name: Crack Spread
+    aliases: [crack, refining crack, crack spreads]
+    no_autolink: [crack]
+    definition: "The wholesale price of a refined product less the price of crude, a proxy for refinery margin and not a measure of profit."
+  - name: 3-2-1 Crack Spread
+    aliases: [3-2-1 crack, three-two-one crack, 3-2-1]
+    no_autolink: [3-2-1]
+    definition: "The value of two barrels of gasoline and one of diesel, less three barrels of crude, divided by three."
+  - name: Diesel Crack Spread
+    aliases: [ULSD crack, distillate crack, diesel crack]
+    definition: "The wholesale price of diesel less the price of crude, expressed per barrel or per gallon."
+  - name: Gasoline Crack Spread
+    aliases: [gasoline crack]
+    definition: "The wholesale price of gasoline less the price of crude, expressed per barrel or per gallon."
+  - name: Margin Capture Rate
+    aliases: [refining capture rate, margin capture, crack capture]
+    definition: "The share of a benchmark crack spread a refinery actually realizes, about 60% for Valero's West Coast system since 2019."
+  - name: Refinery Utilization
+    aliases: [refinery utilization rate, percent operable utilization, refinery run rate]
+    definition: "Gross inputs to distillation units divided by operable calendar-day capacity."
+  - name: Calendar-Day Capacity
+    aliases: [barrels per calendar day, b/cd]
+    definition: "The input a distillation unit can process in 24 hours under usual conditions, allowing for maintenance."
+  - name: Stream-Day Capacity
+    aliases: [barrels per stream day, b/sd]
+    definition: "The maximum a distillation unit can process in 24 hours with no allowance for downtime, typically about 6% above calendar-day capacity."
+  - name: Refinery Yield
+    aliases: [product yield, product slate]
+    definition: "The share of each refined product in a refinery's output."
+  - name: Processing Gain
+    aliases: [refinery gain, refinery processing gain]
+    definition: "The increase in volume between crude input and product output, about 6.3% at US refineries in 2023."
+  - name: Atmospheric Distillation
+    aliases: [crude distillation unit, CDU, crude unit]
+    no_autolink: [CDU]
+    definition: "The first refining step, which separates crude by boiling range and defines headline refinery capacity."
+  - name: Fluid Catalytic Cracking
+    aliases: [FCC unit, FCCU, cat cracker]
+    definition: "A conversion process that uses a catalyst to break heavy feed into gasoline and other light products."
+  - name: Hydrocracking
+    aliases: [hydrocracker]
+    definition: "A conversion process that uses hydrogen and a catalyst to break heavy feed into diesel, jet and other light products."
+  - name: Delayed Coking
+    aliases: [coker, coking]
+    definition: "A conversion process that turns the heaviest residual feed into lighter streams and petroleum coke."
+  - name: Refinery Complexity
+    aliases: [complex refinery, conversion capacity]
+    definition: "The extent of a refinery's conversion units, which sets how much heavy crude it can turn into light products."
+  - name: Refinery Turnaround
+    aliases: [turnaround, turnarounds, planned maintenance]
+    no_autolink: [turnaround, turnarounds]
+    definition: "A scheduled shutdown of refinery units for maintenance, which refiners deferred in 2026 to keep making diesel."
+  - name: Middle Distillate
+    aliases: [middle distillates, distillate fuel oil, distillate]
+    definition: "The product group that includes diesel, heating oil and jet fuel."
+  - name: Ultra-Low-Sulfur Diesel
+    aliases: [ULSD, ultra low sulfur diesel, ultra-low sulfur diesel]
+    definition: "Diesel with 15 ppm sulfur or less, the on-highway US standard and the fuel behind the main NYMEX distillate price."
+  - name: Heating Oil
+    aliases: [home heating oil, No. 2 heating oil]
+    definition: "A distillate used for space heating, the main heating fuel for about 3% of US households, mostly in the Northeast."
+  - name: Jet Fuel
+    aliases: [kerosene-type jet fuel, jet kerosene]
+    definition: "Kerosene-range fuel for aircraft that competes with diesel for the same part of the barrel."
+  - name: Reformulated Blendstock for Oxygenate Blending
+    aliases: [RBOB]
+    definition: "Gasoline blendstock made to be mixed with ethanol at the terminal."
+  - name: Reid Vapor Pressure
+    aliases: [RVP]
+    definition: "A measure of gasoline volatility, which seasonal fuel rules cap to limit evaporative emissions."
+  - name: Boutique Fuel
+    aliases: [boutique fuels, state boutique fuel]
+    definition: "A gasoline or diesel specification required only in a particular state or area, which fragments the supply pool."
+  - name: Texas Low Emission Diesel
+    aliases: [TxLED, TX-Low Emissions Diesel]
+    definition: "A Texas diesel specification that EPA waived in October 2026 to ease supply."
+  - name: Renewable Diesel
+    aliases: [hydrotreated vegetable oil, HVO]
+    no_autolink: [HVO]
+    definition: "A diesel substitute made by hydrotreating fats and oils, chemically close to petroleum diesel and worth 1.6 to 1.7 RINs per gallon."
+  - name: Biodiesel
+    aliases: [FAME, fatty acid methyl ester]
+    no_autolink: [FAME]
+    definition: "A diesel blend component made by transesterifying fats and oils, worth 1.5 RINs per gallon."
+  - name: Fuel Ethanol
+    aliases: [ethanol]
+    definition: "An alcohol blended into gasoline, worth 1.0 RIN per gallon."
+  - name: E15 Gasoline
+    aliases: [E15]
+    definition: "Gasoline blended with 15% ethanol, allowed nationally in summer 2026 under EPA waivers."
+  - name: Renewable Identification Number
+    aliases: [RIN, RINs, D4 RIN, D6 RIN]
+    definition: "A tradable credit generated with each gallon of renewable fuel and retired to show compliance with the Renewable Fuel Standard."
+  - name: Renewable Volume Obligation
+    aliases: [RVO, RVOs]
+    definition: "The volume of renewable fuel an obligated party must account for, set as a percentage of its gasoline and diesel volume."
+  - name: Obligated Party
+    aliases: [obligated parties]
+    definition: "A refiner or importer of gasoline or diesel that must meet a Renewable Volume Obligation."
+  - name: Small Refinery Exemption
+    aliases: [SRE, SREs, small refinery exemptions]
+    no_autolink: [SRE, SREs]
+    definition: "A waiver of a small refinery's Renewable Fuel Standard obligation, whose volumes EPA can reallocate to other parties."
+  - name: Refiner Margin Cap
+    aliases: [margin cap, California margin cap]
+    definition: "A limit on refining margins with penalties above it, which SB X1-2 authorized the California Energy Commission to set."
+  - name: Petroleum Administration for Defense District
+    aliases: [PADD, PADDs, PAD District]
+    definition: "One of five US regions used to report petroleum data: East Coast, Midwest, Gulf Coast, Rocky Mountain and West Coast."
+  - name: Cabotage
+    aliases: [cabotage law, coastwise trade]
+    definition: "The reservation of shipping between a country's own ports for its own vessels."
+  - name: Rack Price
+    aliases: [terminal rack price, wholesale rack, rack]
+    no_autolink: [rack]
+    definition: "The wholesale price at which fuel is sold into trucks at a terminal."
+  - name: Very Large Crude Carrier
+    aliases: [VLCC, VLCCs]
+    definition: "A tanker that carries about 2 million barrels of crude, the standard unit for long-haul US exports."
+  - name: Ship-to-Ship Transfer
+    aliases: [STS transfer, ship-to-ship transfers]
+    definition: "Moving cargo between tankers at sea, used heavily along Oman's coast in 2026 to work around Hormuz."
+  - name: Hormuz Bypass
+    aliases: [bypass exports, bypass route, bypass pipeline]
+    definition: "Export routes that avoid the Strait of Hormuz, chiefly Saudi Arabia's East-West Pipeline and the UAE's line to Fujairah."
+  - name: Oil Pipeline Index
+    aliases: [FERC oil index, index ceiling, oil index, ceiling level]
+    definition: "The annual multiplier, tied to PPI-FG, by which interstate oil pipelines may raise rate ceilings without a cost-of-service filing."
+  - name: Kahn Methodology
+    aliases: [Kahn method]
+    definition: "FERC's calculation of the oil index adjustment, comparing a composite of trimmed per-barrel-mile cost changes with the change in PPI-FG."
+  - name: Affiliate Committed Service
+    aliases: [committed service]
+    definition: "Priority oil pipeline capacity contracted to a pipeline's own affiliate, on which FERC withdrew a proposed policy in 2026."
+  - name: Emergency Fuel Waiver
+    aliases: [EPA fuel waiver, fuel waiver, fuel waivers]
+    definition: "A temporary EPA suspension of a fuel requirement under the Clean Air Act, limited to 20 days at a time."
+  - name: Strategic Petroleum Reserve Exchange
+    aliases: [SPR exchange, emergency exchange, exchange barrels]
+    definition: "A loan of reserve crude that the borrower repays later in barrels, with a premium."
+  - name: Effective Spare Capacity
+    aliases: [spare capacity, OPEC spare capacity]
+    definition: "Output a producer could add quickly and sustain, which the IEA put at only 0.27 million b/d in September 2026 because Gulf barrels were stranded."
+  - name: Required Production
+    aliases: [OPEC+ quota, production target, output target]
+    definition: "The monthly output level assigned to an OPEC+ member under its agreements."
+  - name: Oil Production Shut-In
+    aliases: [oil shut-ins, shut-ins, forced shut-in]
+    definition: "Oil output stopped because barrels cannot reach a market or storage is full, as in the Gulf during the Hormuz closure."
+  - name: Demand Destruction
+    aliases: [demand loss]
+    definition: "A lasting fall in consumption caused by high prices or restricted supply."
+  - name: Asymmetric Price Pass-Through
+    aliases: [rockets and feathers, price pass-through]
+    definition: "The tendency of retail fuel prices to rise faster when costs rise than they fall when costs fall."
+  - name: Retail Fuel Margin
+    aliases: [retail margin, distribution margin]
+    definition: "The retail pump price less wholesale price and taxes, which covers distribution, marketing and station costs."
+  - name: Diesel Export Restriction
+    aliases: [diesel export ban, diesel export limit, diesel export limits]
+    definition: "A proposed cap or ban on US diesel exports, floated in September 2026 and not enacted as of 2026-11-01."
+  - name: Oil Supply Shock
+    aliases: [oil shock, supply shock]
+    definition: "An unexpected change in oil availability, which has different price and economic effects from a demand shock."
+
+entities:
+  - name: West Texas Intermediate
+    kind: market
+    aliases: [WTI, WTI Cushing]
+    note: "The main US crude benchmark, priced FOB Cushing. Spot was 103.37 USD/b on 2026-10-27 and peaked at 114.58 on 2026-04-07."
+  - name: WTI Midland
+    kind: market
+    aliases: [Midland WTI]
+    note: "Permian light sweet crude priced at Midland, part of the Brent assessment since 2023."
+  - name: NYMEX Light Sweet Crude Oil Futures
+    kind: market
+    aliases: [NYMEX WTI, NYMEX crude, CL contract]
+    note: "The physically delivered WTI contract at Cushing, 0.42% sulfur or less and 37 to 42 degrees API, which settled at 104.12 USD/b on 2026-10-30."
+  - name: Brent Crude Oil
+    kind: market
+    aliases: [Brent, BFOET, North Sea crude]
+    note: "The world's main crude reference, based on Brent, Forties, Oseberg, Ekofisk and Troll."
+  - name: Dated Brent
+    kind: market
+    aliases: [North Sea Dated, Dated]
+    no_autolink: [Dated]
+    note: "An assessment of prompt physical North Sea cargoes. EIA's Brent spot series hit 138.21 USD/b on 2026-04-07."
+  - name: ICE Brent Futures
+    kind: market
+    aliases: [ICE Brent, Brent futures]
+    note: "The most widely used Brent contract. December 2026 expired at 117.64 USD/b on 2026-10-30."
+  - name: Western Canadian Select
+    kind: market
+    aliases: [WCS]
+    note: "The heavy Canadian benchmark whose discount feeds PADD 2 and PADD 4 refining margins."
+  - name: Louisiana Light Sweet
+    kind: market
+    aliases: [LLS, Louisiana Light]
+    no_autolink: [LLS]
+    note: "The Gulf Coast light sweet benchmark."
+  - name: Mars Blend
+    kind: market
+    aliases: [Mars]
+    no_autolink: [Mars]
+    note: "The US Gulf offshore medium sour benchmark."
+  - name: Alaska North Slope
+    kind: market
+    aliases: [ANS, ANS West Coast]
+    no_autolink: [ANS]
+    note: "The West Coast crude reference, used against LA prices in Haas's California crack."
+  - name: Arab Light
+    kind: market
+    aliases: [Arab Light crude]
+    note: "Saudi Arabia's main export grade, priced for Asia at Oman/Dubai less 5 USD/b for November 2026."
+  - name: Oman/Dubai
+    kind: market
+    aliases: [Dubai crude, Dubai benchmark]
+    note: "The Middle East sour reference for crude sold to Asia."
+  - name: Cushing Hub
+    kind: market
+    aliases: [Cushing, "Cushing, Oklahoma"]
+    note: "The Oklahoma tank farm where WTI delivers. Stocks were 27.0 million barrels on 2026-10-23, with a 2026 low of 18.6 on Jul 24."
+  - name: New York Harbor
+    kind: market
+    aliases: [NYH, NY Harbor]
+    note: "The East Coast product pricing point. ULSD was 4.687 USD/gal on 2026-10-27."
+  - name: US Gulf Coast
+    kind: market
+    aliases: [USGC, Gulf Coast]
+    note: "The center of US refining and exports, with more than half of refining capacity in PADD 3."
+  - name: Mont Belvieu
+    kind: market
+    aliases: [Mont Belvieu hub]
+    note: "The Texas NGL hub. Propane was 1.125 USD/gal on 2026-10-23."
+  - name: Permian Basin
+    kind: market
+    aliases: [Permian]
+    note: "The largest US oil basin, 6.58 million b/d in 2025 in EIA's estimate, with a 67 USD/b new-well breakeven in March 2026."
+  - name: Midland Basin
+    kind: market
+    aliases: [Midland basin]
+    note: "Eastern Permian sub-basin with a 69 USD/b breakeven in the March 2026 Dallas Fed survey."
+  - name: Delaware Basin
+    kind: market
+    aliases: [Delaware basin]
+    note: "Western Permian sub-basin with a 63 USD/b breakeven in the March 2026 Dallas Fed survey."
+  - name: Eagle Ford Shale
+    kind: market
+    aliases: [Eagle Ford]
+    note: "South Texas basin, 1.15 million b/d in 2025 in EIA's estimate, and the site of Crescent's 4.2 billion USD purchase from Devon."
+  - name: Bakken Formation
+    kind: market
+    aliases: [Bakken, Bakken shale]
+    note: "Williston Basin play, 1.23 million b/d in 2025 in EIA's estimate."
+  - name: Federal Gulf of America
+    kind: market
+    aliases: [Federal Gulf of Mexico, federal Gulf, Gulf of Mexico offshore]
+    note: "Offshore federal waters producing 1.94 million b/d in 2025 in EIA's estimate."
+  - name: New York Mercantile Exchange
+    kind: market
+    aliases: [NYMEX]
+    note: "CME Group exchange that lists WTI, RBOB and ULSD futures."
+  - name: Intercontinental Exchange
+    kind: market
+    aliases: [ICE]
+    no_autolink: [ICE]
+    note: "Exchange that lists Brent futures."
+  - name: CME Group
+    kind: market
+    aliases: [Chicago Mercantile Exchange, CME]
+    note: "Owner of NYMEX."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Publisher of the Weekly Petroleum Status Report, the STEO and the spot price series behind most US oil analysis."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy, Energy Department]
+    note: "Runs the SPR and finished awarding its 172 million barrel exchange on 2026-10-29."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates interstate oil pipeline rates and set the PPI-FG-0.55% index for 2026 to 2031."
+  - name: US Environmental Protection Agency
+    kind: agency
+    aliases: [EPA, Environmental Protection Agency]
+    note: "Runs the Renewable Fuel Standard and issued serial fuel waivers through 2026-11-13."
+  - name: US Department of the Interior
+    kind: agency
+    aliases: [Interior Department, Department of the Interior]
+    note: "Runs federal onshore and offshore oil leasing."
+  - name: Bureau of Land Management
+    kind: agency
+    aliases: [BLM]
+    note: "Issued NPR-A categorical exclusions on 2026-10-08."
+  - name: Marine Minerals Administration
+    kind: agency
+    aliases: [MMA]
+    no_autolink: [MMA]
+    note: "Interior agency that ran the BBG3 offshore lease sale, per OGJ."
+  - name: Maritime Administration
+    kind: agency
+    aliases: [MARAD]
+    note: "Reviews US vessel availability in Jones Act waiver cases."
+  - name: US Department of Homeland Security
+    kind: agency
+    aliases: [DHS, Department of Homeland Security]
+    note: "Issues Jones Act waivers."
+  - name: US Department of the Treasury
+    kind: agency
+    aliases: [Treasury Department, US Treasury]
+    note: "Its secretary said in September 2026 that a full or partial diesel export ban was being examined."
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Regulates oil futures and publishes the Commitments of Traders report."
+  - name: Government Accountability Office
+    kind: agency
+    aliases: [GAO]
+    note: "Warned in May 2026 that the SPR could withdraw at only 61% of its design rate."
+  - name: California Energy Commission
+    kind: agency
+    aliases: [CEC]
+    no_autolink: [CEC]
+    note: "Holds margin cap authority under SB X1-2."
+  - name: California Division of Petroleum Market Oversight
+    kind: agency
+    aliases: [Division of Petroleum Market Oversight, DPMO]
+    note: "Oversight office created by SB X1-2."
+  - name: Strategic Petroleum Reserve
+    kind: organization
+    aliases: [SPR]
+    note: "US crude stock of 282.6 million barrels on 2026-10-23, down from 415.4 million before the war, with 714 million barrels of authorized capacity."
+  - name: Northeast Home Heating Oil Reserve
+    kind: organization
+    aliases: [NEHHOR, Northeast reserve]
+    note: "About 1 million barrels of ultra low sulfur distillate at four Northeast locations."
+  - name: Organization of the Petroleum Exporting Countries
+    kind: organization
+    aliases: [OPEC]
+    note: "The producer cartel that the UAE left effective 2026-05-01."
+  - name: OPEC+
+    kind: organization
+    aliases: [OPEC Plus, Declaration of Cooperation]
+    note: "OPEC and its allies, 21 countries. Seven core members held December 2026 targets on Nov 1, and all meet on Nov 29."
+  - name: International Energy Agency
+    kind: organization
+    aliases: [IEA]
+    note: "Coordinated a 400 million barrel release on 2026-03-11 and publishes the Oil Market Report."
+  - name: Federal Reserve Bank of Dallas
+    kind: organization
+    aliases: [Dallas Fed]
+    note: "Publisher of the quarterly Dallas Fed Energy Survey, the standard source on shale breakevens."
+  - name: Liquid Energy Pipeline Association
+    kind: organization
+    aliases: [LEPA]
+    note: "The oil pipeline trade group whose ROE adjustment FERC adopted in the 2026 index."
+  - name: Canadian Association of Petroleum Producers
+    kind: organization
+    aliases: [CAPP]
+    note: "Shipper-side participant in the 2026 FERC index review."
+  - name: AAA
+    kind: organization
+    aliases: [American Automobile Association]
+    no_autolink: [AAA]
+    note: "Publishes daily retail fuel averages. Record diesel was 6.5276 USD/gal on 2026-09-22."
+  - name: Energy Institute at Haas
+    kind: organization
+    aliases: [Energy at Haas, Haas]
+    no_autolink: [Haas]
+    note: "UC Berkeley center whose blog supplied the 2026 refinery counterfactual and reported the Brown fuel cost tracker."
+  - name: Morningstar DBRS
+    kind: organization
+    aliases: [DBRS]
+    note: "Credit rater that called the refining windfall likely temporary and warned on diesel export limits."
+  - name: S&P Global Commodity Insights
+    kind: company
+    aliases: [Platts, S&P Global Platts]
+    note: "Price reporting agency behind Dated Brent assessments."
+  - name: Argus Media
+    kind: company
+    aliases: [Argus]
+    no_autolink: [Argus]
+    note: "Price reporting agency for US crude and product differentials."
+  - name: RBN Energy
+    kind: company
+    aliases: [RBN]
+    note: "Energy market analysis firm tracking US crude, freight and basis, which refused automated access in this research."
+  - name: Vortexa
+    kind: organization
+    aliases: [Vortexa tanker tracking]
+    note: "Ship tracking firm that EIA and the IEA cite on Hormuz flows."
+  - name: Primary Vision
+    kind: organization
+    aliases: [Primary Vision Network]
+    note: "Publisher of the weekly Frac Spread Count."
+  - name: Kimmeridge
+    kind: company
+    aliases: [Kimmeridge Energy]
+    note: "Energy investor whose reports question shale inventory quality."
+  - name: Baker Hughes
+    kind: company
+    aliases: [BKR]
+    note: "Publisher of the weekly rig count, 603 US rigs on 2026-10-30."
+  - name: ExxonMobil
+    kind: company
+    aliases: [Exxon]
+    note: "Q3 2026 earnings of 15.4 billion USD, with Energy Products at 9.1 billion above Upstream at 7.3 billion."
+  - name: Chevron Corporation
+    kind: company
+    aliases: [Chevron]
+    note: "Q3 2026 net income of 9.9 billion USD, and the buyer of Hess."
+  - name: ConocoPhillips
+    kind: company
+    aliases: [Conoco]
+    note: "Bought Marathon Oil in November 2024. Its chairman sees a midcycle WTI of 65 to 70 USD/b."
+  - name: Devon Energy
+    kind: company
+    aliases: [Devon]
+    note: "Combining with Coterra and selling its Eagle Ford assets to Crescent to refocus on the Permian."
+  - name: Coterra Energy
+    kind: company
+    aliases: [Coterra]
+    note: "Stopped independent reporting in May 2026."
+  - name: Crescent Energy
+    kind: company
+    aliases: [Crescent]
+    no_autolink: [Crescent]
+    note: "Buying 90,000 net Eagle Ford acres and about 68,000 boe/d from Devon for about 4.2 billion USD."
+  - name: Pioneer Natural Resources
+    kind: company
+    aliases: [Pioneer]
+    no_autolink: [Pioneer]
+    note: "Permian producer bought by ExxonMobil."
+  - name: Hess Corporation
+    kind: company
+    aliases: [Hess]
+    note: "Bought by Chevron, with NYSE delisting on 2025-07-18."
+  - name: Marathon Oil
+    kind: company
+    aliases: [Marathon Oil Corporation]
+    note: "Bought by ConocoPhillips on 2024-11-22."
+  - name: Civitas Resources
+    kind: company
+    aliases: [Civitas]
+    note: "Stopped independent reporting in February 2026."
+  - name: Marathon Petroleum
+    kind: company
+    aliases: [MPC, Marathon Petroleum Corporation]
+    no_autolink: [MPC]
+    note: "The largest US refiner by capacity, whose Galveston Bay site leads by stream day at 678,000 b/sd."
+  - name: Valero Energy
+    kind: company
+    aliases: [Valero]
+    note: "Q3 2026 refining operating income of 8.8 billion USD. Agreed on 2026-10-30 to buy the shut LyondellBasell Houston site."
+  - name: Phillips 66
+    kind: company
+    aliases: [P66]
+    note: "Closed its Los Angeles refinery in October 2025 and ended petroleum refining at Rodeo in early 2024."
+  - name: PBF Energy
+    kind: company
+    aliases: [PBF]
+    note: "Independent refiner with California plants, passed by Chevron in EIA's 2026 capacity ranking."
+  - name: HF Sinclair
+    kind: company
+    aliases: [HF Sinclair Corporation]
+    note: "Independent refiner in the US midcontinent and Rockies."
+  - name: Motiva Enterprises
+    kind: company
+    aliases: [Motiva]
+    note: "Owner of Port Arthur, the largest US refinery at 656,000 b/cd."
+  - name: LyondellBasell
+    kind: company
+    aliases: [LyondellBasell Industries]
+    note: "Closed its Houston refinery in March 2025 and agreed to sell it to Valero for 320.5 million USD."
+  - name: Energy Transfer
+    kind: company
+    aliases: []
+    note: "Paying 2.625 billion USD for Vaquero's Delaware Basin contracts, with an average 10 years remaining."
+  - name: Enbridge
+    kind: company
+    aliases: []
+    note: "Owner of the Mainline, the main route for Canadian crude into the US."
+  - name: Kinder Morgan
+    kind: company
+    aliases: [KMI]
+    no_autolink: [KMI]
+    note: "Pipeline owner that backed LEPA's position in the 2026 index review."
+  - name: Colonial Pipeline
+    kind: company
+    aliases: [Colonial Pipeline Company]
+    note: "The main route for Gulf Coast products to the East Coast."
+  - name: Trans Mountain Pipeline
+    kind: company
+    aliases: [Trans Mountain]
+    note: "Canadian line whose capacity tripled from 300,000 b/d in May 2024."
+  - name: Saudi Aramco
+    kind: company
+    aliases: [Aramco]
+    note: "Cut November Arab Light to Asia by 3 USD/b, and evacuated its Dhahran headquarters after Houthi attacks in October 2026."
+  - name: Abu Dhabi National Oil Company
+    kind: company
+    aliases: [ADNOC]
+    note: "Says a second Fujairah pipeline will be operational in early 2027."
+  - name: Overseas Shipholding Group
+    kind: company
+    aliases: [OSG]
+    note: "Jones Act tanker owner whose CEO argues the waiver helped refiners more than consumers."
+  - name: Sable Offshore
+    kind: company
+    aliases: [Sable]
+    no_autolink: [Sable]
+    note: "Restarted California's Santa Ynez system under a March 2026 Defense Production Act order."
+  - name: Chris Wright
+    kind: person
+    aliases: [Secretary Wright, Energy Secretary Wright]
+    note: "US Energy Secretary, who rejected a flat diesel export ban and said on 2026-10-18 that pump prices had peaked."
+  - name: Scott Bessent
+    kind: person
+    aliases: [Secretary Bessent, Treasury Secretary Bessent]
+    note: "US Treasury Secretary who said in September 2026 that a full or partial diesel export ban was being examined."
+  - name: Chuck Grassley
+    kind: person
+    aliases: [Sen. Grassley, Senator Grassley]
+    note: "Iowa senator who called for an embargo on diesel exports in September 2026."
+  - name: Ryan Lance
+    kind: person
+    aliases: [Lance]
+    no_autolink: [Lance]
+    note: "ConocoPhillips chairman who sees an oil price floor rising toward 70 USD/b."
+  - name: Lane Riggs
+    kind: person
+    aliases: [Riggs]
+    no_autolink: [Riggs]
+    note: "Valero chairman and CEO."
+  - name: Jones Act
+    kind: law
+    aliases: [Merchant Marine Act of 1920]
+    note: "Requires cargo between US ports to move on US-built, US-owned and US-crewed ships."
+  - name: Merchant Marine Act Section 501
+    kind: law
+    aliases: [Section 501 waiver, Section 501]
+    no_autolink: [Section 501]
+    note: "The authority for Jones Act waivers."
+  - name: Renewable Fuel Standard
+    kind: law
+    aliases: [RFS, RFS program]
+    note: "Biofuel blending mandate, with total standards of 15.50% for 2026 and 15.78% for 2027."
+  - name: 2026 and 2027 RFS Rule
+    kind: law
+    aliases: [Set 2 Rule, RFS Set 2]
+    note: "EPA rule published 2026-04-01 and effective Jun 15, which removed eRINs and partly waived the 2025 cellulosic volume."
+  - name: Energy Policy and Conservation Act
+    kind: law
+    aliases: [EPCA]
+    note: "The 1975 law behind the SPR and the Northeast Home Heating Oil Reserve."
+  - name: Energy Policy Act of 1992
+    kind: law
+    aliases: [EPAct 1992, EPAct of 1992]
+    note: "The law that FERC's oil pipeline indexing implements."
+  - name: Clean Air Act
+    kind: law
+    aliases: [CAA]
+    note: "The source of EPA's 20-day fuel waiver authority."
+  - name: Defense Production Act
+    kind: law
+    aliases: [DPA]
+    no_autolink: [DPA]
+    note: "Used in March 2026 to restart Sable's Santa Ynez system."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21]
+    note: "2025 law cited in EPA's RFS rule."
+  - name: FERC Order No. 561
+    kind: law
+    aliases: [Order 561, Order No. 561]
+    note: "The order that created oil pipeline rate indexing."
+  - name: Five-Year Review of the Oil Pipeline Index
+    kind: law
+    aliases: [RM26-6-000, "195 FERC ¶ 61,062", 2026 oil index order]
+    note: "Order of 2026-04-24 setting PPI-FG-0.55% for July 2026 through June 2031, up from a proposed PPI-FG-1.42%."
+  - name: Liquid Energy Pipeline Association v. FERC
+    kind: law
+    aliases: [LEPA v. FERC, "109 F.4th 543"]
+    note: "2024 D.C. Circuit decision that vacated FERC's January 2022 oil index rehearing order."
+  - name: SB X1-2
+    kind: law
+    aliases: [California SB X1-2, Senate Bill X1-2]
+    note: "2023 California law that created petroleum market oversight and margin cap authority."
+  - name: ABX2-1
+    kind: law
+    aliases: [California ABX2-1, Assembly Bill X2-1]
+    note: "2024 California law that opened the way to refinery inventory and maintenance requirements."
+  - name: 2015 Crude Oil Export Ban Repeal
+    kind: law
+    aliases: [crude export ban repeal, crude oil export ban]
+    note: "Removed the restrictions on US crude exports, which then grew 85-fold from 2011 to 2025."
+  - name: 2026 Iran War
+    kind: event
+    aliases: [Iran war]
+    note: "Began 2026-02-28 with US and Israeli strikes on Iran, which led to the effective closure of Hormuz."
+  - name: Strait of Hormuz Closure
+    kind: event
+    aliases: [Hormuz closure]
+    note: "Began Feb. 28, 2026 and cut flows from about 20 million b/d. IEA put total oil flows at 10.9 million b/d in September."
+  - name: East-West Pipeline Bombing
+    kind: event
+    aliases: [September 11 East-West attack, East-West Pipeline attack]
+    note: "Bombing of the Saudi line on 2026-09-11, which had been carrying more than 5 million b/d to Yanbu."
+  - name: June 2026 US-Iran Memorandum of Understanding
+    kind: event
+    aliases: [June 17 MOU, US-Iran MOU]
+    note: "Signed 2026-06-17 and took Brent to 72 USD/b before strikes resumed on Jul 7."
+  - name: 2026 IEA Collective Action
+    kind: event
+    aliases: [IEA collective action, 400 million barrel release]
+    note: "Pledged 2026-03-11, with about 325 million barrels out by Oct 2."
+  - name: 2026 SPR Emergency Exchange
+    kind: event
+    aliases: [172 million barrel release, SPR emergency exchange]
+    note: "172 million barrels lent, with more than 216 million due back from early 2027."
+  - name: 2026 Jones Act Waiver
+    kind: event
+    aliases: [Jones Act waiver]
+    note: "Issued 2026-03-17 and extended on Aug 10 for 90 days from Aug 17, the longest suspension in the law's history."
+  - name: 2026 Cushing Tank Bottoms Episode
+    kind: event
+    aliases: [June 2026 WTI inversion]
+    note: "Cushing fell below 20 million barrels from June and WTI traded above Brent, by 2.45 USD/b at the extreme on Jun 22."
+  - name: 2026 US-Russia Diesel Deal
+    kind: event
+    aliases: [Trump-Moscow diesel deal, Trump-Putin diesel deal]
+    note: "First cargo due in New York on 2026-11-07, with initial volumes under a tenth of daily US use."
+  - name: UAE Exit from OPEC
+    kind: event
+    aliases: [UAE OPEC exit]
+    note: "Announced 2026-04-28, effective May 1."
+  - name: Hurricane Isaias
+    kind: event
+    aliases: [Isaias]
+    note: "October 2026 storm that shut in US Gulf production."
+  - name: April 2020 Negative WTI Price
+    kind: event
+    aliases: [negative oil prices, negative WTI, April 20 2020 WTI]
+    note: "WTI spot printed -36.98 USD/b on 2020-04-20 as positions met limited Cushing storage."
+  - name: Big Beautiful Gulf Lease Sales
+    kind: event
+    aliases: [BBG1, BBG2, BBG3]
+    note: "Offshore sales that raised 300 million USD in December 2025, 47 million in March 2026 and 82.7 million on 2026-08-12."
+  - name: ExxonMobil-Pioneer Merger
+    kind: event
+    aliases: [Exxon-Pioneer]
+    note: "Valued at 64.5 billion USD by EIA, with Pioneer's Form 15 filed on 2024-05-13."
+  - name: Chevron-Hess Merger
+    kind: event
+    aliases: [Chevron-Hess]
+    note: "Valued at 60 billion USD by EIA, with Hess delisted on 2025-07-18."
+  - name: ConocoPhillips-Marathon Oil Merger
+    kind: event
+    aliases: [ConocoPhillips-Marathon Oil]
+    note: "Completed 2024-11-22."
+  - name: Crescent-Devon Eagle Ford Sale
+    kind: event
+    aliases: [Crescent-Devon]
+    note: "Agreed 2026-10-08 for about 4.2 billion USD."
+  - name: Valero-LyondellBasell Houston Acquisition
+    kind: event
+    aliases: [Valero Houston acquisition]
+    note: "Agreed 2026-10-30 for 320.5 million USD, to restart 165,000 b/d by year-end 2027."
+  - name: LyondellBasell Houston Refinery Closure
+    kind: event
+    aliases: [Houston refinery closure]
+    note: "Closed March 2025, 263,776 b/cd at EIA."
+  - name: Phillips 66 Los Angeles Refinery Closure
+    kind: event
+    aliases: [Phillips 66 Los Angeles closure]
+    note: "Closed October 2025, 138,700 b/cd."
+  - name: Valero Benicia Refinery Closure
+    kind: event
+    aliases: [Benicia closure]
+    note: "Left EIA's monthly capacity in March 2026, 145,000 b/d."

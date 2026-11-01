@@ -1,0 +1,788 @@
+papers:
+  - id: macavoy1973alternative
+    title: "Alternative Regulatory Policies for Dealing with the Natural Gas Shortage"
+    authors: [Paul W. MacAvoy, Robert S. Pindyck]
+    year: 1973
+    venue: "The Bell Journal of Economics and Management Science"
+    doi: "10.2307/3003049"
+    url: "https://doi.org/10.2307/3003049"
+    importance: seminal
+    pillars: [natural-gas, regulation-institutions]
+    why: "Classic analysis of the policy options for the 1970s wellhead shortage, the starting point of the deregulation debate."
+  - id: crocker1988mitigating
+    title: "Mitigating Contractual Hazards: Unilateral Options and Contract Length"
+    authors: [Keith J. Crocker, Scott E. Masten]
+    year: 1988
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2555660"
+    url: "https://doi.org/10.2307/2555660"
+    importance: seminal
+    pillars: [natural-gas, regulation-institutions]
+    why: "Shows that wellhead price regulation distorted gas contract terms, raising the cost of long-term agreements and shortening their duration."
+  - id: devany1993pipeline
+    title: "Pipeline Access and Market Integration in the Natural Gas Industry: Evidence from Cointegration Tests"
+    authors: [Arthur De Vany, W. David Walls]
+    year: 1993
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol14-no4-1"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol14-no4-1"
+    importance: seminal
+    pillars: [natural-gas, regulation-institutions]
+    why: "Introduced cointegration tests on daily spot prices as the way to measure whether FERC's open-access policy created competition between gas markets."
+  - id: doane1994open
+    title: "Open Access and the Evolution of the U. S. Spot Market for Natural Gas"
+    authors: [Michael J. Doane, Daniel F. Spulber]
+    year: 1994
+    venue: "The Journal of Law and Economics 37(2), 477-517"
+    doi: "10.1086/467321"
+    url: "https://doi.org/10.1086/467321"
+    importance: seminal
+    pillars: [natural-gas, regulation-institutions]
+    why: "Tests with 1984-91 wellhead spot prices whether open-access transportation widened the geographic scope of the US spot market."
+  - id: linn2004natural
+    title: "Natural gas prices and the gas storage report: Public news and volatility in energy futures markets"
+    authors: [Scott C. Linn, Zhen Zhu]
+    year: 2004
+    venue: "Journal of Futures Markets"
+    doi: "10.1002/fut.10115"
+    url: "https://doi.org/10.1002/fut.10115"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Intraday NYMEX evidence that the weekly storage report, from the AGA and then from EIA after May 2002, drives a volatility burst at release."
+  - id: shahidehpour2005impact
+    title: "Impact of Natural Gas Infrastructure on Electric Power Systems"
+    authors: [M. Shahidehpour, Yong Fu, T. Wiedman]
+    year: 2005
+    venue: "Proceedings of the IEEE"
+    doi: "10.1109/jproc.2005.847253"
+    url: "https://doi.org/10.1109/jproc.2005.847253"
+    importance: seminal
+    pillars: [natural-gas, reliability-resilience]
+    why: "Early systematic statement of how pipeline capability, contracting and tariffs create security risks for gas-fired power."
+  - id: mu2007weather
+    title: "Weather, storage, and natural gas price dynamics: Fundamentals and volatility"
+    authors: [Xiaoyi Mu]
+    year: 2007
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2006.04.003"
+    url: "https://doi.org/10.1016/j.eneco.2006.04.003"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Standard reference tying weather and storage fundamentals to natural gas price dynamics and volatility."
+  - id: brown2008what
+    title: "What Drives Natural Gas Prices?"
+    authors: [Stephen P.A. Brown, Mine K. Yücel]
+    year: 2008
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol29-no2-3"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol29-no2-3"
+    importance: core
+    pillars: [natural-gas]
+    why: "Error-correction evidence that crude oil prices shape US gas prices once weather and inventories are accounted for, the pre-shale baseline for the oil-gas link."
+  - id: suenaga2008volatility
+    title: "Volatility dynamics of NYMEX natural gas futures prices"
+    authors: [Hiroaki Suenaga, Aaron Smith, Jeffrey Williams]
+    year: 2008
+    venue: "Journal of Futures Markets"
+    doi: "10.1002/fut.20317"
+    url: "https://doi.org/10.1002/fut.20317"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Documents that NYMEX gas volatility is higher in winter than summer and that shock persistence and correlations across contracts vary, which matters for hedging along the curve."
+  - id: engelder2009joint
+    title: "Joint sets that enhance production from Middle and Upper Devonian gas shales of the Appalachian Basin"
+    authors: [Terry Engelder, Gary G. Lash, Redescal S. Uzcátegui]
+    year: 2009
+    venue: "AAPG Bulletin"
+    doi: "10.1306/03230908032"
+    url: "https://doi.org/10.1306/03230908032"
+    importance: core
+    pillars: [natural-gas]
+    why: "Describes the regional joint sets in Appalachian Devonian shales, the geology behind Marcellus well productivity."
+  - id: liu2009security
+    title: "Security-Constrained Unit Commitment With Natural Gas Transmission Constraints"
+    authors: [Cong Liu, M. Shahidehpour, Yong Fu, Zuyi Li]
+    year: 2009
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2009.2023262"
+    url: "https://doi.org/10.1109/tpwrs.2009.2023262"
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Embedded a nonlinear gas transmission model in security-constrained unit commitment, the template for gas-aware power system scheduling."
+  - id: neumann2009linking
+    title: "Linking Natural Gas Markets - Is LNG Doing its Job?"
+    authors: [Anne Neumann]
+    year: 2009
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol30-nosi-12"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol30-nosi-12"
+    importance: core
+    pillars: [natural-gas]
+    why: "Tests transatlantic price integration as LNG trade grew, the reference point for how LNG links previously separate regional markets."
+  - id: secomandi2010optimal
+    title: "Optimal Commodity Trading with a Capacitated Storage Asset"
+    authors: [Nicola Secomandi]
+    year: 2010
+    venue: "Management Science"
+    doi: "10.1287/mnsc.1090.1049"
+    url: "https://doi.org/10.1287/mnsc.1090.1049"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Shows that optimal merchant storage trading under space and injection limits has a basestock structure with buy-and-inject, hold and withdraw-and-sell regions."
+  - id: secomandi2010pricing
+    title: "On the Pricing of Natural Gas Pipeline Capacity"
+    authors: [Nicola Secomandi]
+    year: 2010
+    venue: "Manufacturing & Service Operations Management"
+    doi: "10.1287/msom.1090.0273"
+    url: "https://doi.org/10.1287/msom.1090.0273"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Normative analysis of how merchants, producers and local distribution companies should each value pipeline capacity, the link between basis spreads and what transport is worth."
+  - id: hammes2011geologic
+    title: "Geologic analysis of the Upper Jurassic Haynesville Shale in east Texas and west Louisiana"
+    authors: [Ursula Hammes, H. Scott Hamlin, Thomas E. Ewing]
+    year: 2011
+    venue: "AAPG Bulletin"
+    doi: "10.1306/02141110128"
+    url: "https://doi.org/10.1306/02141110128"
+    importance: core
+    pillars: [natural-gas]
+    why: "Geological reference for the Haynesville across 16-plus counties on the Texas-Louisiana line, the play now closest to Gulf Coast LNG demand."
+  - id: hibbard2012interdependence
+    title: "The Interdependence of Electricity and Natural Gas: Current Factors and Future Prospects"
+    authors: [Paul J. Hibbard, Todd Schatzki]
+    year: 2012
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2012.04.012"
+    url: "https://doi.org/10.1016/j.tej.2012.04.012"
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Practitioner overview of the operational and market links between the gas and electric sectors as gas-fired generation grew."
+  - id: ramberg2012weak
+    title: "The Weak Tie Between Natural Gas and Oil Prices"
+    authors: [David J. Ramberg, John E. Parsons]
+    year: 2012
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.33.2.2"
+    url: "https://doi.org/10.5547/01956574.33.2.2"
+    importance: core
+    pillars: [natural-gas]
+    why: "Shows oil and gas prices can be cointegrated while the relationship shifts over time and leaves much short-run gas volatility unexplained, which is why simple price rules fail."
+  - id: joskow2013natural
+    title: "Natural Gas: From Shortages to Abundance in the United States"
+    authors: [Paul L. Joskow]
+    year: 2013
+    venue: "American Economic Review 103(3), 338-343"
+    doi: "10.1257/aer.103.3.338"
+    url: "https://doi.org/10.1257/aer.103.3.338"
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "Short history of wellhead and pipeline regulation and reform, and how those reforms gave the shale boom a working market platform."
+  - id: oliver2014pipeline
+    title: "Pipeline congestion and basis differentials"
+    authors: [Matthew E. Oliver, Charles F. Mason, David Finnoff]
+    year: 2014
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-014-9256-9"
+    url: "https://doi.org/10.1007/s11149-014-9256-9"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Shows with a network model and a Rocky Mountain route that rising congestion lifts the scarcity value of pipeline capacity and drives a wedge between hub prices."
+  - id: mason2015economics
+    title: "The Economics of Shale Gas Development"
+    authors: [Charles F. Mason, Lucija A. Muehlenbachs, Sheila M. Olmstead]
+    year: 2015
+    venue: "Annual Review of Resource Economics"
+    doi: "10.1146/annurev-resource-100814-125023"
+    url: "https://doi.org/10.1146/annurev-resource-100814-125023"
+    importance: core
+    pillars: [natural-gas]
+    why: "Survey of shale gas economics across production, markets and external costs, with a reference list that works as a research map."
+  - id: riosmercado2015optimization
+    title: "Optimization problems in natural gas transportation systems: A state-of-the-art review"
+    authors: [Roger Z. Ríos-Mercado, Conrado Borraz-Sánchez]
+    year: 2015
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2015.03.017"
+    url: "https://doi.org/10.1016/j.apenergy.2015.03.017"
+    importance: core
+    pillars: [natural-gas]
+    why: "State-of-the-art review of optimization problems in gas pipeline networks, the entry point to the operations side of transportation."
+  - id: avalos2016measuring
+    title: "Measuring the effects of natural gas pipeline constraints on regional pricing and market integration"
+    authors: [Roger Avalos, Timothy Fitzgerald, Randal R. Rucker]
+    year: 2016
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2016.09.017"
+    url: "https://doi.org/10.1016/j.eneco.2016.09.017"
+    importance: core
+    pillars: [natural-gas]
+    why: "Uses daily pipeline flows and capacities to estimate that congestion raised citygate prices by at least 11% in Florida and 6% in Southern California."
+  - id: hausman2016welfare
+    title: "Welfare and Distributional Implications of Shale Gas"
+    authors: [Catherine Hausman, Ryan Kellogg]
+    year: 2016
+    venue: "Brookings Papers on Economic Activity"
+    doi: "10.1353/eca.2016.0001"
+    url: "https://doi.org/10.1353/eca.2016.0001"
+    importance: core
+    pillars: [natural-gas]
+    why: "First broad estimates of the welfare and distributional effects of the shale gas boom, with new supply and demand elasticities."
+  - id: marks2017vertical
+    title: "Vertical Market Power in Interconnected Natural Gas and Electricity Markets"
+    authors: [Levi Marks, Charles F. Mason, Kristina Mohlin, Matthew Zaragoza-Watkins]
+    year: 2017
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.3072237"
+    url: "https://doi.org/10.2139/ssrn.3072237"
+    importance: core
+    pillars: [natural-gas, regional-markets, wholesale-design]
+    why: "Estimates that New England gas distribution firms withholding pipeline capacity raised average gas and electricity prices by 38% and 20% over the period studied."
+  - id: zlotnik2017coordinated
+    title: "Coordinated Scheduling for Interdependent Electric Power and Natural Gas Infrastructures"
+    authors: [Anatoly Zlotnik, Line Roald, Scott Backhaus, Michael Chertkov, Goran Andersson]
+    year: 2017
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2016.2545522"
+    url: "https://doi.org/10.1109/tpwrs.2016.2545522"
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Applies dynamic gas flow control to day-ahead scheduling of generators and compressors, showing what coordination could achieve across two systems that run on different time scales."
+  - id: ederington2019eia
+    title: "EIA Storage Announcements, Analyst Storage Forecasts, and Energy Prices"
+    authors: [Louis H. Ederington, Fang Lin, Scott C. Linn, Lisa (Zongfei) Yang]
+    year: 2019
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.40.5.lede"
+    url: "https://doi.org/10.5547/01956574.40.5.lede"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Finds analyst forecasts add information beyond seasonal patterns and that prices absorb them before the EIA release, so the market trades the surprise against consensus."
+  - id: newell2019trophy
+    title: "Trophy Hunting versus Manufacturing Energy: The Price Responsiveness of Shale Gas"
+    authors: [Richard G. Newell, Brian C. Prest, Ashley B. Vissing]
+    year: 2019
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/701531"
+    url: "https://doi.org/10.1086/701531"
+    importance: core
+    pillars: [natural-gas]
+    why: "Finds drilling is the margin that responds to gas prices, while output from existing wells and completion timing do not respond strongly."
+  - id: freeman2020what
+    title: "What causes natural gas fuel shortages at U.S. power plants?"
+    authors: [Gerad M. Freeman, Jay Apt, John Moura]
+    year: 2020
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2020.111805"
+    url: "https://doi.org/10.1016/j.enpol.2020.111805"
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Uses 2012-2018 NERC failure data to show physical pipeline disruptions account for no more than 5% of MWh lost to fuel shortages, which points to operational causes such as curtailment priority."
+  - id: lade2020costs
+    title: "Costs of inefficient regulation: Evidence from the Bakken"
+    authors: [Gabriel E. Lade, Ivan Rudik]
+    year: 2020
+    venue: "Journal of Environmental Economics and Management"
+    doi: "10.1016/j.jeem.2020.102336"
+    url: "https://doi.org/10.1016/j.jeem.2020.102336"
+    importance: core
+    pillars: [natural-gas, environmental-markets]
+    why: "Studies North Dakota's flaring rule and finds a tax on flared gas could have delivered the same cuts at 44% lower cost, a reference case for associated gas policy."
+  - id: zhang2020quantifying
+    title: "Quantifying methane emissions from the largest oil-producing basin in the United States from space"
+    authors: [Yuzhong Zhang, Ritesh Gautam, Sudhanshu Pandey, Mark Omara, Joannes D. Maasakkers, Pankaj Sadavarte, David Lyon, Hannah Nesser, Melissa P. Sulprizio, Daniel J. Varon, Ruixiong Zhang, Sander Houweling, Daniel Zavala-Araiza, Ramon A. Alvarez, Alba Lorente, Steven P. Hamburg, Ilse Aben, Daniel J. Jacob]
+    year: 2020
+    venue: "Science Advances"
+    doi: "10.1126/sciadv.aaz5120"
+    url: "https://doi.org/10.1126/sciadv.aaz5120"
+    importance: core
+    pillars: [natural-gas, environmental-markets]
+    why: "Satellite estimate that Permian methane emissions equal 3.7% of gross gas extracted, likely driven by venting and flaring where infrastructure cannot process and move associated gas."
+  - id: rubaszek2021dynamics
+    title: "The dynamics and elasticities on the U.S. natural gas market. A Bayesian Structural VAR analysis"
+    authors: [Michał Rubaszek, Karol Szafranek, Gazi Salah Uddin]
+    year: 2021
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2021.105526"
+    url: "https://doi.org/10.1016/j.eneco.2021.105526"
+    importance: recent
+    pillars: [natural-gas]
+    why: "Bayesian structural VAR that finds low short-run supply elasticity and shows market-specific demand shocks explain most gas price variability."
+  - id: chen2022gas
+    title: "Gas-Power Coordination: From Day-Ahead Scheduling to Actual Operation"
+    authors: [Sheng Chen, Antonio J. Conejo, Zhinong Wei]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2021.3098768"
+    url: "https://doi.org/10.1109/tpwrs.2021.3098768"
+    importance: recent
+    pillars: [natural-gas, reliability-resilience]
+    why: "Follows gas-fired units from day-ahead scheduling into actual operation, where balancing renewables creates gas demand swings that put the gas system at risk."
+  - id: zahur2022long
+    title: "Long-term Contracts and Efficiency in the Liquefied Natural Gas Industry"
+    authors: [Nahim Bin Zahur]
+    year: 2022
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.4222408"
+    url: "https://doi.org/10.2139/ssrn.4222408"
+    importance: recent
+    pillars: [natural-gas]
+    why: "Structural model of the investment-flexibility trade-off in an industry where long-term contracts cover over 70% of trade: removing their rigidities cuts investment 30% but raises welfare 21%."
+  - id: agerton2023economics
+    title: "The Economics of Natural Gas Flaring and Methane Emissions in US Shale: An Agenda for Research and Policy"
+    authors: [Mark Agerton, Ben Gilbert, Gregory B. Upton]
+    year: 2023
+    venue: "Review of Environmental Economics and Policy"
+    doi: "10.1086/725004"
+    url: "https://doi.org/10.1086/725004"
+    importance: recent
+    pillars: [natural-gas, environmental-markets]
+    why: "Research and policy agenda on why flaring and methane are linked in shale, including the regulatory, infrastructure and market constraints that strand gas produced with oil."
+  - id: chen2023temperature
+    title: "Temperature, storage, and natural gas futures prices"
+    authors: [Yanting Chen, Peter R. Hartley, Yihui Lan]
+    year: 2023
+    venue: "Journal of Futures Markets"
+    doi: "10.1002/fut.22402"
+    url: "https://doi.org/10.1002/fut.22402"
+    importance: recent
+    pillars: [natural-gas, trading-risk]
+    why: "Replaces standard heating and cooling degree days with hourly temperature measures to better capture weather effects on gas futures."
+  - id: smillie2023how
+    title: "How vulnerable are US natural gas pipelines to electric outages?"
+    authors: [Sean Smillie, M. Granger Morgan, Jay Apt]
+    year: 2023
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2023.107251"
+    url: "https://doi.org/10.1016/j.tej.2023.107251"
+    importance: recent
+    pillars: [natural-gas, reliability-resilience]
+    why: "First rigorous count of US electric compressor stations, finding 10% are electric, which maps the reverse dependency of gas pipelines on the grid."
+  - id: howarth2024greenhouse
+    title: "The greenhouse gas footprint of liquefied natural gas (LNG) exported from the United States"
+    authors: [Robert W. Howarth]
+    year: 2024
+    venue: "Energy Science & Engineering"
+    doi: "10.1002/ese3.1934"
+    url: "https://doi.org/10.1002/ese3.1934"
+    importance: recent
+    pillars: [natural-gas, environmental-markets]
+    why: "Finds end-use CO2 is only 34% of the LNG footprint on a 20-year basis, a contested result in the climate debate over US exports."
+  - id: stock2024market
+    title: "The Market and Climate Implications of U.S. LNG Exports"
+    authors: [James Stock, Matthew Zaragoza-Watkins]
+    year: 2024
+    venue: "NBER Working Paper 32228"
+    doi: "10.3386/w32228"
+    url: "https://doi.org/10.3386/w32228"
+    importance: recent
+    pillars: [natural-gas, environmental-markets]
+    why: "Argues LNG exports have reconnected US gas prices to world prices, with a domestic price effect comparable to a $30 per ton carbon tax."
+  - id: prest2026where
+    title: "Where Does the Marginal Methane Molecule Come From? Implications of LNG Exports for US Natural Gas Supply and Methane Emissions"
+    authors: [Brian C. Prest]
+    year: 2026
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.6671473"
+    url: "https://doi.org/10.2139/ssrn.6671473"
+    importance: recent
+    pillars: [natural-gas, environmental-markets]
+    why: "Uses over 1 million wells to show gas export demand draws mostly on low-leak Appalachian supply while oil export demand draws on the Permian, and estimates a 2.5% gas price rise per Bcf/d of exports."
+  - id: vu2026market
+    title: "Market Integration in U.S. Natural Gas: The Role of Pipeline Contracting and LNG Export Demand"
+    authors: [Ninh Vu, Michael Pavlin, Ignacia Mercadal, Ali Hortaçsu, John R. Birge]
+    year: 2026
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.7553540"
+    url: "https://doi.org/10.2139/ssrn.7553540"
+    importance: recent
+    pillars: [natural-gas]
+    why: "Finds Southern and Western hubs more segmented after 2017 and models how stable LNG demand can pull upstream pipeline capacity away from domestic markets, repeating congestion and price divergence."
+reports:
+  - id: ferc-1992-order-636
+    title: "Order No. 636: Pipeline Service Obligations and Revisions to Regulations Governing Self-Implementing Transportation Under Part 284 of the Commission's Regulations"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 1992
+    url: "https://www.govinfo.gov/content/pkg/FR-1992-04-16/pdf/FR-1992-04-16.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-1992-04-16/pdf/FR-1992-04-16.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [natural-gas, regulation-institutions]
+    why: "The restructuring rule that unbundled pipeline sales from transportation and created capacity release; the link is the full 417 MB Federal Register issue of April 16, 1992, with the order at 57 FR 13267."
+  - id: senate-2007-excessive-speculation
+    title: "Excessive Speculation in the Natural Gas Market"
+    publisher: "US Senate Permanent Subcommittee on Investigations"
+    year: 2007
+    url: "https://www.govinfo.gov/app/details/CHRG-110shrg36616"
+    pdf_url: "https://www.govinfo.gov/content/pkg/CHRG-110shrg36616/pdf/CHRG-110shrg36616.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, trading-risk, regulation-institutions]
+    why: "Hearing record on Amaranth showing how positions could move to ICE without NYMEX or CFTC scrutiny or limits, the core case on how the two venues interact in Henry Hub pricing."
+  - id: eia-2009-natural-gas-market-centers
+    title: "Natural Gas Market Centers: A 2008 Update"
+    publisher: "U.S. Energy Information Administration"
+    year: 2009
+    url: "https://www.eia.gov/naturalgas/archive/feature_articles/2009/ngmarketcenter/ngmarketcenter.pdf"
+    pdf_url: "https://www.eia.gov/naturalgas/archive/feature_articles/2009/ngmarketcenter/ngmarketcenter.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas]
+    why: "Explains how market centers such as Henry Hub grew out of FERC's open-access orders, why 13 of the 36 centers open by 1998 had closed by 2003, and what services hubs provide."
+  - id: ferc-2015-order-809
+    title: "Order No. 809: Coordination of the Scheduling Processes of Interstate Natural Gas Pipelines and Public Utilities"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2015
+    url: "https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "The rule behind today's nomination clock: it moved the Timely cycle deadline from 11:30 a.m. to 1:00 p.m. CCT and added an intraday cycle, but declined to move the 9:00 a.m. CCT Gas Day start."
+  - id: isone-2018-operational-fuel-security
+    title: "Operational Fuel-Security Analysis"
+    publisher: "ISO New England"
+    year: 2018
+    url: "https://www.iso-ne.com/static-assets/documents/2018/01/20180117_operational_fuel-security_analysis.pdf"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/2018/01/20180117_operational_fuel-security_analysis.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, reliability-resilience, regional-markets]
+    why: "Tested 23 resource and fuel scenarios for winter 2024/2025, the reference study of how a pipeline-constrained region can slide into emergency actions."
+  - id: eia-2018-weekly-storage-methodology
+    title: "Methodology for EIA Weekly Underground Natural Gas Storage Estimates"
+    publisher: "U.S. Energy Information Administration"
+    year: 2018
+    url: "https://ir.eia.gov/ngs/methodology.html"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, data-analytics]
+    why: "Explains the survey, sampling and estimation behind the weekly storage figure that gas futures react to, last updated September 10, 2018."
+  - id: netl-2019-lng-life-cycle-ghg
+    title: "Life Cycle Greenhouse Gas Perspective on Exporting Liquefied Natural Gas from the United States: 2019 Update"
+    publisher: "National Energy Technology Laboratory"
+    year: 2019
+    url: "https://www.energy.gov/sites/prod/files/2019/09/f66/2019%20NETL%20LCA-GHG%20Report.pdf"
+    pdf_url: "https://www.energy.gov/sites/prod/files/2019/09/f66/2019%20NETL%20LCA-GHG%20Report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, environmental-markets]
+    why: "National lab baseline comparing US LNG with regional coal, other LNG and Russian pipeline gas for power in Europe and Asia, the counterpart to later critiques such as Howarth (2024)."
+  - id: usgs-2019-marcellus-assessment
+    title: "Assessment of Undiscovered Gas Resources in the Middle Devonian Marcellus Shale of the Appalachian Basin Province, 2019"
+    publisher: "U.S. Geological Survey"
+    year: 2019
+    url: "https://pubs.usgs.gov/publication/fs20193050"
+    pdf_url: "https://pubs.usgs.gov/fs/2019/3050/fs20193050.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas]
+    why: "Geology-based estimate of 96.5 trillion cubic feet of undiscovered, technically recoverable gas in the Marcellus, the resource base behind Appalachian supply."
+  - id: ferc-nerc-2023-winter-storm-elliott
+    title: "Inquiry into Bulk-Power System Operations During December 2022 Winter Storm Elliott"
+    publisher: "FERC, NERC and Regional Entity Staff"
+    year: 2023
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/winter_storm_elliot_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Documents the gas side of the December 2022 event, including production drops of 23 to 54 percent in the Marcellus and Utica while generators lost fuel."
+  - id: naesb-2023-gas-electric-harmonization
+    title: "Gas Electric Harmonization Forum Report"
+    publisher: "North American Energy Standards Board"
+    year: 2023
+    url: "https://www.naesb.org/pdf4/geh_final_report_072823.pdf"
+    pdf_url: "https://www.naesb.org/pdf4/geh_final_report_072823.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, reliability-resilience]
+    why: "Forum report of July 28, 2023, at the request of FERC and NERC after Uri, on information sharing and gas reliability for power generation in extreme cold."
+  - id: doe-2024-lng-export-study
+    title: "Energy, Economic, and Environmental Assessment of U.S. LNG Exports"
+    publisher: "US Department of Energy (prepared by OnLocation, Inc.)"
+    year: 2024
+    url: "https://www.energy.gov/articles/doe-finalizes-2024-lng-export-study-paving-way-stronger-american-energy-exports"
+    pdf_url: "https://www.energy.gov/sites/default/files/2024-12/LNGUpdate_SummaryReport_Dec2024_230pm.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "Summary report of DOE's 2024 LNG Export Study for non-FTA public interest reviews; DOE's May 2025 response to over 100,000 comments left it unrevised and cleared the way for final orders."
+  - id: eia-2025-regional-hub-prices-2024
+    title: "Natural gas spot prices fell across key regional trading hubs in 2024"
+    publisher: "U.S. Energy Information Administration"
+    year: 2025
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=64445"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [natural-gas]
+    why: "Hub-by-hub view of regional pricing, including Waha trading below zero on 42% of trading days in 2024 as Permian output outran takeaway until Matterhorn Express entered service."
+  - id: eia-2025-natural-gas-annual
+    title: "Natural Gas Annual 2024"
+    publisher: "U.S. Energy Information Administration"
+    year: 2025
+    url: "https://www.eia.gov/naturalgas/annual/"
+    pdf_url: "https://www.eia.gov/naturalgas/annual/pdf/nga24.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas, data-analytics]
+    why: "Reference statistics on US gas supply, transmission, consumption and prices by state, with data for 2024 (released November 28, 2025, corrected February 6, 2026, next edition due November 2026)."
+  - id: ferc-2025-18-cfr-part-284
+    title: "18 CFR Part 284: Certain Sales and Transportation of Natural Gas Under the Natural Gas Policy Act of 1978 and Related Authorities"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2025
+    url: "https://www.law.cornell.edu/cfr/text/18/part-284"
+    pdf_url: "https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-part284.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "The open-access rules themselves, including capacity release and the NAESB business standards behind nominations; the PDF is the April 1, 2025 edition, the latest on govinfo."
+  - id: eia-2026-annual-energy-outlook
+    title: "Annual Energy Outlook 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/aeo/"
+    pdf_url: "https://www.eia.gov/outlooks/aeo/pdf/AEO_Narrative.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas, demand-load-growth]
+    why: "Long-range federal projections released April 8, 2026, with an accompanying fact sheet on how EIA now models LNG export capacity in its natural gas module."
+  - id: eia-2026-underground-storage-capacity
+    title: "Underground Natural Gas Working Storage Capacity"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/naturalgas/storagecapacity/"
+    pdf_url: "https://www.eia.gov/naturalgas/storagecapacity/pdf/ngstoragecapacity.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas]
+    why: "Annual Lower 48 storage capability on two measures, demonstrated peak and working gas design capacity, with data for November 2025 (released May 21, 2026)."
+  - id: eia-2026-planned-pipeline-capacity
+    title: "Most planned natural gas pipeline capacity additions in 2026 and 2027 originate in Texas"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67707"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [natural-gas]
+    why: "Sizes the build-out meant to debottleneck Waha: about 44.9 Bcf/d planned for 2026 and 2027, with 29.7 Bcf/d originating in Texas."
+  - id: eia-2026-short-term-energy-outlook
+    title: "Short-Term Energy Outlook"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/steo/"
+    pdf_url: "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+    cadence: monthly
+    importance: core
+    pillars: [natural-gas]
+    why: "EIA's monthly near-term forecast, the public baseline for Henry Hub, production, storage and LNG exports; the latest issue checked was dated October 6, 2026."
+  - id: doe-2026-lng-export-applications
+    title: "Long Term Applications Received by DOE to Export Domestically Produced LNG, CNG, CGL from the Lower-48 States"
+    publisher: "US Department of Energy"
+    year: 2026
+    url: "https://www.energy.gov/hgeo/articles/summary-lng-export-applications-lower-48-states"
+    pdf_url: "https://www.energy.gov/sites/default/files/2026-09/Summary%20of%20LNG%20Export%20Applications_9.30.26_1.pdf"
+    cadence: quarterly
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "The running ledger of FTA and non-FTA authorizations by project and volume, as of September 30, 2026, and the fastest way to see what is approved or pending."
+  - id: iea-2026-gas-market-report-q3
+    title: "Gas Market Report, Q3-2026"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/gas-market-report-q3-2026"
+    pdf_url: "https://www.iea.org/files/72079a0a-ec1e-48a1-b8e9-3042160b9378/GasMarketReport,Q3-2026.pdf"
+    cadence: quarterly
+    importance: recent
+    pillars: [natural-gas]
+    why: "Latest quarterly global gas balance (July 7, 2026), covering the Strait of Hormuz disruption and damage to regional LNG export facilities that changed the medium-term outlook."
+  - id: igu-2026-world-lng-report
+    title: "World LNG Report 2026"
+    publisher: "International Gas Union"
+    year: 2026
+    url: "https://www.igu.org/igu-reports/2026-world-lng-report"
+    pdf_url: "https://www.datocms-assets.com/146580/1783403747-igu-world-lng-report-2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas]
+    why: "Annual industry survey of global LNG trade and infrastructure, the standard context for sizing the US export build-out."
+  - id: isone-2026-annual-markets-report
+    title: "2025 Annual Markets Report"
+    publisher: "ISO New England Internal Market Monitor"
+    year: 2026
+    url: "https://www.iso-ne.com/markets-operations/market-monitoring-mitigation/internal-monitor"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [natural-gas, regional-markets]
+    why: "Market monitor's measure of gas-to-power pass-through: gas prices rose 105% to $6.27/MMBtu in 2025 and were the principal driver of higher New England wholesale costs."
+  - id: vaneck-2026-waha
+    title: "Waha: No Longer Just Giving Natural Gas Away"
+    publisher: "VanEck"
+    year: 2026
+    url: "https://www.vaneck.com/offshore/en/news-and-insights/blogs/natural-resources/waha-no-longer-just-giving-natural-gas-away/"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [natural-gas]
+    why: "Investor account of the 2026 Waha collapse, with a -$10.03/MMBtu settlement on April 24 and, by its count, 134 straight negative days, and of why associated gas flows regardless of gas prices."
+  - id: dallasfed-2026-energy-survey
+    title: "Dallas Fed Energy Survey"
+    publisher: "Federal Reserve Bank of Dallas"
+    year: 2026
+    url: "https://www.dallasfed.org/research/surveys/des"
+    pdf_url: null
+    cadence: quarterly
+    importance: supporting
+    pillars: [natural-gas]
+    why: "Quarterly survey of energy firms with their Henry Hub price expectations; the September 2026 round of 125 firms saw $3.29/MMBtu at year-end 2026 and $4.28 in five years."
+  - id: ice-2026-henry-ld1-contract
+    title: "Henry LD1 Fixed Price Future"
+    publisher: "Intercontinental Exchange"
+    year: 2026
+    url: "https://www.ice.com/products/6590258/Henry-LD1-Fixed-Price-Future"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Contract terms for ICE's cash-settled Henry Hub look-alike: 2,500 MMBtu, last trading three business days before the contract period, settled on the NYMEX reference price."
+books:
+  - id: tussing1995natural
+    title: "The Natural Gas Industry: Evolution, Structure, and Economics"
+    authors: [Arlon R. Tussing, Bob Tippee]
+    year: 1995
+    publisher: "PennWell"
+    importance: core
+    pillars: [natural-gas]
+    why: "Industry-structure text on how the production, pipeline and distribution businesses evolved and fit together."
+  - id: macavoy2001natural
+    title: "The Natural Gas Market: Sixty Years of Regulation and Deregulation"
+    authors: [Paul W. MacAvoy]
+    year: 2001
+    publisher: "Yale University Press"
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "Economic history of gas price and pipeline regulation from the Natural Gas Act through partial deregulation."
+  - id: eydeland2003energy
+    title: "Energy and Power Risk Management: New Developments in Modeling, Pricing, and Hedging"
+    authors: [Alexander Eydeland, Krzysztof Wolyniec]
+    year: 2003
+    publisher: "John Wiley & Sons"
+    importance: core
+    pillars: [natural-gas, trading-risk]
+    why: "Practitioner text on modeling, pricing and hedging energy positions, including the fuel spreads that tie gas to power."
+  - id: menon2005gas
+    title: "Gas Pipeline Hydraulics"
+    authors: [E. Shashi Menon]
+    year: 2005
+    publisher: "CRC Press"
+    importance: core
+    pillars: [natural-gas]
+    why: "Engineering reference on pressure, flow and compression in gas pipelines, the physics behind capacity limits."
+  - id: tusiani2007lng
+    title: "LNG: A Nontechnical Guide"
+    authors: [Michael D. Tusiani, Gordon Shearer]
+    year: 2007
+    publisher: "PennWell"
+    importance: supporting
+    pillars: [natural-gas]
+    why: "Plain-language guide to the LNG chain, useful before reading export contracts or terminal filings."
+  - id: makholm2012political
+    title: "The Political Economy of Pipelines: A Century of Comparative Institutional Development"
+    authors: [Jeff D. Makholm]
+    year: 2012
+    publisher: "University of Chicago Press"
+    importance: core
+    pillars: [natural-gas, regulation-institutions]
+    why: "Institutional history of pipeline regulation and how the US arrived at contract carriage and tradable transport rights."
+  - id: stern2012pricing
+    title: "The Pricing of Internationally Traded Gas"
+    authors: [Jonathan Stern]
+    year: 2012
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [natural-gas]
+    why: "Edited volume on how gas is priced across world regions, the context for Henry Hub-linked LNG."
+  - id: zuckerman2013frackers
+    title: "The Frackers: The Outrageous Inside Story of the New Billionaire Wildcatters"
+    authors: [Gregory Zuckerman]
+    year: 2013
+    publisher: "Portfolio"
+    importance: supporting
+    pillars: [natural-gas]
+    why: "Narrative history of the wildcatters behind the shale breakthrough, useful background to the supply literature."
+datasets:
+  - id: eia-natural-gas-data
+    name: "EIA Natural Gas Data"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/naturalgas/data.php"
+    access: free
+    pillars: [natural-gas, data-analytics]
+    what: "Portal for US gas prices, production, storage, trade, consumption and pipeline data, the default public source for fundamentals."
+  - id: eia-open-data-api
+    name: "EIA Open Data API"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/opendata/"
+    access: api-key
+    pillars: [natural-gas, data-analytics]
+    what: "Programmatic access to EIA series, suited to automated refreshes of storage, price and production data."
+  - id: eia-weekly-natural-gas-storage
+    name: "Weekly Natural Gas Storage Report"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://ir.eia.gov/ngs/ngs.html"
+    access: free
+    pillars: [natural-gas, trading-risk]
+    what: "Weekly working gas in underground storage by region, the series behind storage surprise studies and the main scheduled release for Henry Hub futures."
+  - id: eia-natural-gas-futures-prices
+    name: "Natural Gas Futures Prices (NYMEX)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm"
+    access: free
+    pillars: [natural-gas, trading-risk]
+    what: "Free daily history of NYMEX natural gas futures prices, useful when licensed exchange data is out of reach."
+  - id: eia-natural-gas-pipeline-projects
+    name: "Natural Gas Pipeline Projects Tracker"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/naturalgas/pipelines/EIA-NaturalGasPipelineProjects.xlsx"
+    access: free
+    pillars: [natural-gas]
+    what: "Project-level spreadsheet of US transmission additions in MMcf/d from 1996, updated quarterly; compiled from FERC and company sources, it excludes gathering, distribution and LNG terminals and is not a forecast."
+  - id: doe-natural-gas-imports-exports-monthly
+    name: "U.S. Natural Gas Imports and Exports Monthly"
+    publisher: "US Department of Energy"
+    url: "https://www.energy.gov/hgeo/articles/natural-gas-imports-and-exports-monthly-2026"
+    access: free
+    pillars: [natural-gas]
+    what: "Monthly DOE record of gas trade by mode of transport, with US LNG exports by point of exit, region and country of destination."
+  - id: cftc-cot
+    name: "Commitments of Traders"
+    publisher: "Commodity Futures Trading Commission"
+    url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    access: free
+    pillars: [natural-gas, trading-risk]
+    what: "Weekly positions by trader category in futures and options, used to track who holds natural gas contracts."
+  - id: ngi-price-index-data
+    name: "NGI Price Index Data"
+    publisher: "Natural Gas Intelligence"
+    url: "https://naturalgasintel.com/services/ngi-price-index-data/"
+    access: paid
+    pillars: [natural-gas, trading-risk]
+    what: "Daily and bidweek physical price indexes, the regional hub data EIA itself cites and the practical source for basis work."
+  - id: noaa-cpc-degree-days
+    name: "Degree Days Statistics"
+    publisher: "NOAA Climate Prediction Center"
+    url: "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/cdus/degree_days/"
+    access: free
+    pillars: [natural-gas, data-analytics]
+    what: "Heating and cooling degree days, the standard weather measure in gas demand and storage models."
+  - id: rrc-texas-oil-gas-statistics
+    name: "Oil and Gas Research and Statistics"
+    publisher: "Railroad Commission of Texas"
+    url: "https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/"
+    access: free
+    pillars: [natural-gas, data-analytics]
+    what: "Texas gas and oil production, drilling and well data by district and county, useful for Permian and Texas Haynesville work."

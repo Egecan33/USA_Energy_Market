@@ -10,7 +10,7 @@ from pathlib import Path
 import frontmatter
 import yaml
 
-from kb.io import atomic_write_text
+from kb.io import atomic_write_text, write_new_text
 
 # Matches [[target]], [[target#heading]], [[target#^block|alias]] and embeds.
 WIKILINK = re.compile(r"!?\[\[([^\]\[|#]+)(?:#([^\]\[|]*))?(?:\|([^\]\[]*))?\]\]")
@@ -46,6 +46,11 @@ def render_note(meta: dict, body: str) -> str:
 
 def write_note(path: Path, meta: dict, body: str) -> None:
     atomic_write_text(path, render_note(meta, body))
+
+
+def write_new_note(path: Path, meta: dict, body: str) -> bool:
+    """Write a note unless the file system already holds one at `path`. Return whether it did."""
+    return write_new_text(path, render_note(meta, body))
 
 
 def find_wikilinks(text: str) -> list[WikiLink]:

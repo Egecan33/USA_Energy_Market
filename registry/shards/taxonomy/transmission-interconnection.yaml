@@ -1,0 +1,709 @@
+concepts:
+  # Planning and project classes
+  - name: Regional Transmission Planning
+    aliases: [regional planning process]
+    definition: "The FERC-required process in which a region's transmission providers jointly identify transmission needs and evaluate solutions."
+  - name: Long-Term Regional Transmission Planning
+    aliases: [long-term transmission planning, Order 1920 planning]
+    definition: "The Order 1920 process that plans at least 20 years ahead, using at least three scenarios and a set of seven required benefits."
+  - name: Required Transmission Benefit
+    aliases: [seven required benefits]
+    definition: "One of the seven benefit categories that Order 1920 requires transmission providers to measure when evaluating long-term regional facilities."
+  - name: Transmission Benefit-Cost Ratio
+    aliases: [benefit-cost threshold, benefit to cost ratio]
+    definition: "The present value of a transmission project's measured benefits divided by the present value of its revenue requirement."
+  - name: Right-Sized Replacement Facility
+    aliases: [right-sizing, right-sized facility]
+    definition: "A replacement transmission facility built larger than like-for-like so that it also meets long-term regional needs."
+  - name: Interregional Transmission Planning
+    aliases: [interregional planning]
+    definition: "Coordinated study of transmission across the boundary between planning regions, which in the US remains largely voluntary."
+  - name: Reliability Baseline Project
+    aliases: [baseline project, baseline upgrade, reliability upgrade]
+    definition: "A transmission project an RTO requires to resolve a violation of a planning reliability criterion."
+  - name: Market Efficiency Project
+    aliases: [economic transmission project]
+    definition: "A transmission project selected because its production-cost or capacity benefits pass a benefit-cost test."
+  - name: Supplemental Transmission Project
+    aliases: [supplemental project]
+    definition: "A project a PJM transmission owner plans on its own judgment, outside PJM's reliability, economic and operational criteria, with cost charged to its zone."
+  - name: Asset Condition Project
+    aliases: [asset condition transmission, end-of-life transmission project, local transmission project]
+    definition: "An owner-planned project that repairs or replaces aging transmission equipment, usually with less regional review than other projects."
+  - name: Regional Transmission Expansion Plan
+    aliases: [RTEP]
+    definition: "PJM's rolling plan of transmission upgrades, approved by its Board and allocated under Schedule 12 of its tariff."
+  - name: Long Range Transmission Planning
+    aliases: [LRTP, MISO long range plan]
+    definition: "MISO's multi-tranche planning process for regional backbone transmission."
+  - name: Integrated Transmission Plan
+    aliases: [ITP, SPP transmission plan]
+    definition: "SPP's recurring regional transmission plan, approved by its Board of Directors."
+  # The bare acronym MVP is left out: it collides with Mountain Valley Pipeline.
+  - name: Multi-Value Project
+    aliases: [Multi-Value Projects, MISO MVP]
+    definition: "A MISO project category for regional lines justified by several benefit types, with a method that spreads cost beyond the host zone."
+  - name: State Agreement Approach
+    aliases: [SAA]
+    definition: "A PJM mechanism under which a state sponsors and pays for transmission that the regional plan would not otherwise include."
+  - name: Competitive Transmission Process
+    aliases: [competitive planning window, Order 1000 competition]
+    definition: "A regional process that lets non-incumbent developers bid to build selected transmission projects."
+  - name: Right of First Refusal
+    aliases: [ROFR]
+    definition: "An incumbent utility's preferential right to build a transmission project in its footprint, granted by tariff or state law."
+  - name: Relevant State Entity
+    aliases: [Relevant State Entities]
+    definition: "A state regulator or siting body that Order 1920 lets negotiate long-term cost allocation with transmission providers."
+  - name: Engagement Period
+    aliases: [state engagement period]
+    definition: "The six-month window under Order 1920, extendable on request, in which Relevant State Entities negotiate long-term cost allocation."
+  - name: National Transmission Needs Study
+    aliases: [DOE Needs Study, Transmission Needs Study]
+    definition: "DOE's three-year statutory assessment of transmission constraints, which informs any corridor designation."
+  # Generator interconnection
+  - name: Generator Interconnection
+    aliases: [generation interconnection]
+    definition: "The study and agreement process that lets a power plant connect to the transmission system."
+  - name: Interconnection Queue
+    aliases: [generator queue, interconnection request queue]
+    definition: "The list of generation and storage requests waiting for study and an interconnection agreement."
+  - name: First-Ready First-Served Process
+    aliases: ["first-ready, first-served", first-ready first-served]
+    definition: "An interconnection design that orders requests by demonstrated readiness instead of filing date, as adopted in Order 2023."
+  - name: Serial Interconnection Study
+    aliases: [first-come first-served interconnection, serial queue]
+    definition: "The pre-Order 2023 practice of studying interconnection requests one at a time in filing order."
+  - name: Cluster Study
+    aliases: [interconnection cluster study]
+    definition: "A single study of a group of interconnection requests that assigns shared upgrades among them."
+  - name: Cluster Restudy
+    aliases: [restudy]
+    definition: "A repeat of a cluster study after withdrawals or changes, which Order 2023 requires within 150 calendar days."
+  - name: Interconnection Facilities Study
+    aliases: [facilities study]
+    definition: "The final engineering study that produces cost estimates of plus or minus 20% in 90 days or plus or minus 10% in 180 days."
+  - name: Commercial Readiness Deposit
+    aliases: [readiness deposit]
+    definition: "Cash posted to stay in the queue, set at twice the study deposit at entry and rising to 5% and then 10% of assigned upgrade cost."
+  - name: Site Control
+    aliases: [site control requirement]
+    definition: "Proof of a right to use the project site, required at 90% to enter study and 100% from the facilities study onward."
+  - name: Withdrawal Penalty
+    aliases: [interconnection withdrawal penalty]
+    definition: "A charge on a customer that leaves the queue after the first study starts, rising with the stage reached and assigned upgrade cost."
+  - name: Network Upgrade
+    aliases: [system network upgrade, substation network upgrade]
+    definition: "An addition to the shared transmission system beyond the point of interconnection that a new request makes necessary."
+  - name: Interconnection Facility
+    aliases: [interconnection facilities]
+    definition: "Equipment between a generator and the point where network upgrades begin, built for that one customer."
+  - name: Proportional Impact Method
+    aliases: [proportional impact]
+    definition: "A technical analysis of how much each generator in a cluster contributes to the need for a system network upgrade, used to split its cost."
+  - name: Affected System Study
+    aliases: [affected system]
+    definition: "A study of the impact of an interconnection on a neighboring transmission system that is not the host."
+  - name: Point of Interconnection
+    aliases: [POI]
+    definition: "The physical location where a generator or load connects to the transmission system."
+  - name: Large Generator Interconnection Agreement
+    aliases: [LGIA, generator interconnection agreement, GIA]
+    definition: "The pro forma contract that sets the terms, schedule and cost responsibility for connecting a large generator."
+  - name: Large Generator Interconnection Procedures
+    aliases: [LGIP]
+    definition: "The pro forma tariff procedures that govern interconnection requests, studies, deposits and withdrawal."
+  - name: Energy Resource Interconnection Service
+    aliases: [ERIS]
+    definition: "Interconnection service that lets a generator deliver its output on an as-available basis using existing capacity."
+  - name: Network Resource Interconnection Service
+    aliases: [NRIS]
+    definition: "Interconnection service that integrates a generator in the same manner as Network Resources, without itself conveying transmission service."
+  - name: Capacity Interconnection Right
+    aliases: [CIR, capacity interconnection rights]
+    definition: "A PJM right that lets a generator inject at a point as a capacity resource."
+  - name: Surplus Interconnection Service
+    aliases: [surplus interconnection]
+    definition: "Use of an existing plant's unused interconnection capacity by a new generator or storage resource."
+  - name: Connect and Manage
+    aliases: [connect-and-manage]
+    definition: "ERCOT's approach of connecting generators without assigning them network upgrade costs and managing congestion through dispatch."
+  - name: Expedited Interconnection Track
+    aliases: [EIT]
+    definition: "PJM's temporary process for up to 10 large requests a year, with heavy deposits and about 10 months to an agreement, expiring at the end of 2027."
+  - name: Expedited Resource Addition Study
+    aliases: [ERAS, Expedited Resource Adequacy Study]
+    definition: "A temporary fast lane for resources that serve resource adequacy needs, named the Addition Study in MISO and the Adequacy Study in SPP."
+  - name: Reliability Resource Initiative
+    aliases: [RRI]
+    definition: "PJM's one-time fast-track process for projects of high resource adequacy value."
+  - name: Consolidated Planning Process
+    aliases: [SPP Consolidated Planning Process]
+    definition: "SPP's merged transmission planning and interconnection process, launched in March 2026."
+  - name: Generalized Rate for Interconnection Development Contribution
+    aliases: [GRID-C]
+    definition: "The per-MW fee in SPP's Consolidated Planning Process that replaces much of the study-based upgrade assignment."
+  # Large load
+  - name: Large Load Interconnection
+    aliases: [large-load interconnection, load interconnection]
+    definition: "The process for connecting a very large customer to the grid, which has no federal pro forma as of 2026."
+  - name: Transmission Security Agreement
+    aliases: [TSA]
+    definition: "A bilateral contract that secures a large load's transmission costs through credit, revenue commitments, shortfall payments and termination fees."
+  - name: Co-Located Load
+    aliases: [co-location, co-located large load]
+    definition: "A large load sited at or beside a generator, often served in part without using the network."
+  - name: High Impact Large Load
+    aliases: [HILL]
+    definition: "SPP's category and study process for large loads, designed for decisions within 90 days."
+  - name: Conditional High Impact Large Load Service
+    aliases: [CHILLS]
+    definition: "SPP's non-firm transmission service for large loads, available for up to seven years."
+  - name: Large Load Addition Resource Study
+    aliases: [LARS]
+    definition: "MISO's proposed 120-day joint study of loads over 200 MW with generation in the same local resource zone."
+  - name: Interim Resource Adequacy Service
+    aliases: [IRAS]
+    definition: "PJM's proposed service letting large loads connect without matching capacity if curtailable, largely rejected by FERC on Oct. 9, 2026."
+  - name: Bring Your Own New Capacity
+    aliases: [BYONC, bring-your-own-new-capacity]
+    definition: "A rule under which a large load secures matching new generation as a condition of service."
+  - name: Speculative Load Request
+    aliases: [phantom load, speculative load]
+    definition: "A large-load request filed in several places or with no firm project behind it, which inflates load forecasts."
+  - name: Computational Load
+    aliases: [computational load standards]
+    definition: "NERC's term for data centers, crypto miners and similar loads whose electronics can drop or oscillate as a block."
+  - name: Contribution in Aid of Construction
+    aliases: [CIAC]
+    definition: "An upfront customer payment toward a facility that keeps its cost out of rate base."
+  # Service and rates
+  - name: Open Access Transmission Tariff
+    aliases: [OATT, open access tariff]
+    definition: "The FERC-filed tariff that sets non-discriminatory terms and rates for transmission service."
+  - name: Network Integration Transmission Service
+    aliases: [NITS, network service]
+    definition: "Transmission service that lets a customer integrate and dispatch its resources to serve its load, billed on peak load share."
+  - name: Point-to-Point Transmission Service
+    aliases: [point-to-point service, PTP service]
+    definition: "Transmission service reserved in MW over a defined path, offered as firm or non-firm."
+  - name: Available Transfer Capability
+    aliases: [ATC]
+    definition: "The transfer capacity left on a path for further commercial use after existing commitments and margins."
+  - name: Open Access Same-Time Information System
+    aliases: [OASIS]
+    definition: "The FERC-mandated website where transmission providers post capability and take reservations."
+  - name: Network Service Peak Load
+    aliases: [NSPL]
+    definition: "A customer's or zone's peak load contribution, which sets its network transmission charge in PJM."
+  - name: Annual Transmission Revenue Requirement
+    aliases: [ATRR, transmission revenue requirement]
+    definition: "The total annual cost of an owner's transmission system, including return, depreciation, taxes and O&M, that rates must recover."
+  - name: Transmission Formula Rate
+    aliases: [formula rate]
+    definition: "A FERC-filed template that updates a transmission revenue requirement without a new rate case."
+  - name: Transmission Incentive Adder
+    aliases: [ROE adder, RTO adder, RTO-participation adder]
+    definition: "Extra return on equity that FERC grants for steps such as joining an RTO or taking on project risk."
+  - name: Construction Work in Progress Recovery
+    aliases: [CWIP, CWIP incentive]
+    definition: "A rate treatment that lets an owner earn a return on a project before it enters service."
+  - name: Coincident Peak Transmission Allocation
+    aliases: [4CP, 12CP, four coincident peak, twelve coincident peak]
+    definition: "Allocation of transmission cost by a customer's load during system peak hours, as ERCOT does with four monthly peaks."
+  # Cost allocation
+  - name: Transmission Cost Allocation
+    aliases: [cost allocation method]
+    definition: "The rule that divides a transmission project's cost among zones, customers or generators."
+  - name: Cost Causation
+    aliases: [cost causation principle, beneficiary pays]
+    definition: "The principle that costs should be assigned roughly in line with who causes them or benefits from them."
+  - name: Postage Stamp Allocation
+    aliases: [postage stamp rate, postage-stamp cost allocation]
+    definition: "Spreading a cost uniformly over all load in a region, regardless of location."
+  - name: Load-Ratio Share
+    aliases: [load ratio share]
+    definition: "A zone's or customer's fraction of total regional load, used to split shared cost."
+  - name: Solution-Based Distribution Factor Allocation
+    aliases: [solution-based DFAX, solution based DFAX]
+    definition: "PJM's method of assigning a project's cost by how much each zone uses the new facility, measured with distribution factors."
+  - name: Highway-Byway Allocation
+    aliases: ["Highway/Byway"]
+    definition: "SPP's method that allocates the cost of facilities at or above 300 kV regionally and lower-voltage facilities more locally."
+  - name: Participant Funding
+    aliases: [participant-funded upgrade]
+    definition: "An approach in which the party requesting an upgrade pays for it directly."
+  - name: Transmission Free-Rider Problem
+    aliases: [transmission free rider]
+    definition: "The tendency of diffuse line benefits to go to parties that have no duty to pay, which leaves projects unfunded."
+  # Prices on the wires
+  - name: Locational Marginal Pricing
+    aliases: [LMP, nodal pricing, locational marginal price]
+    definition: "A price at each bus equal to the marginal cost of serving one more MWh there, built from energy, congestion and loss components."
+  - name: Transmission Congestion
+    aliases: [grid congestion, congestion cost]
+    definition: "The condition in which a binding transmission limit forces costlier dispatch and separates prices across the grid."
+  - name: Shadow Price
+    aliases: [constraint shadow price]
+    definition: "The change in total dispatch cost from relaxing a binding constraint by one MW."
+  - name: Power Transfer Distribution Factor
+    aliases: [PTDF, shift factor]
+    definition: "The share of a one-MW transfer that flows over a given line or constraint."
+  - name: Distribution Factor Analysis
+    aliases: [DFAX, distribution factor]
+    definition: "A study of the share of a generator's or load's flow on a given facility, used in interconnection and cost allocation."
+  - name: Financial Transmission Right
+    aliases: [FTR, transmission congestion contract, TCC, congestion revenue right, CRR]
+    definition: "A financial contract that pays the congestion price difference between two points for a fixed MW amount."
+  - name: Auction Revenue Right
+    aliases: [ARR]
+    definition: "A right to a share of FTR auction revenue, allocated in PJM to load to return congestion."
+  # Capacity of the wires
+  - name: Transmission Line Rating
+    aliases: [line rating, thermal rating]
+    definition: "The maximum power a line can safely carry under stated conditions."
+  - name: Ambient-Adjusted Line Rating
+    aliases: [AAR, ambient-adjusted rating]
+    definition: "A line rating updated at least hourly for ambient air temperature, required by Order 881."
+  - name: Dynamic Line Rating
+    aliases: [DLR]
+    definition: "A line rating updated with measured conditions such as wind, temperature and conductor state."
+  - name: Grid-Enhancing Technology
+    aliases: [GETs, grid-enhancing technologies, advanced transmission technology]
+    definition: "Hardware or software that raises the capacity or use of existing transmission without new lines."
+  - name: Reconductoring
+    aliases: [transmission reconductoring]
+    definition: "Replacing a line's conductors, often with advanced types, to raise capacity within the existing right-of-way."
+  - name: Advanced Conductor
+    aliases: [composite-core conductor, advanced composite conductor]
+    definition: "A conductor with a composite or other high-performance core that carries more current than a conventional steel-core wire."
+  - name: Advanced Power Flow Control
+    aliases: [power flow controller]
+    definition: "Devices that push power away from overloaded lines and onto paths with room."
+  - name: Topology Optimization
+    aliases: [transmission switching, optimal transmission switching]
+    definition: "Reconfiguring the network by switching lines to route flow around constraints."
+  - name: High-Voltage Direct Current Transmission
+    aliases: [HVDC]
+    definition: "Point-to-point DC transmission that moves bulk power with controllable flow and can link asynchronous grids."
+  - name: 765-Kilovolt Transmission
+    aliases: [765 kV, 765-kV]
+    definition: "The highest AC voltage class in common US use, which carries far more power per right-of-way than 345 kV."
+  - name: Right-of-Way
+    aliases: [ROW, transmission right-of-way]
+    definition: "The strip of land a transmission line legally occupies."
+  # Siting and development
+  - name: Merchant Transmission
+    aliases: [merchant line]
+    definition: "A line financed by subscribers or negotiated contracts rather than regulated cost recovery."
+  - name: National Interest Electric Transmission Corridor
+    aliases: [NIETC]
+    definition: "A DOE-designated corridor inside which FERC may permit a line when state siting fails."
+  - name: Backstop Siting Authority
+    aliases: [federal backstop siting, FERC backstop siting]
+    definition: "FERC's power under FPA section 216 to permit a line when states lack authority, delay a year or deny it."
+  - name: Certificate of Public Convenience and Necessity
+    aliases: [CPCN]
+    definition: "The state approval that typically authorizes a utility to build a transmission line."
+
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Largest US RTO, the 2026 stress case on load growth, queue backlog and Order 1920 cost allocation."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Runs the Long Range Transmission Planning tranches and the most contested regional cost allocation case."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Merged planning and interconnection in 2026 and leads on 765-kV planning relative to load."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Outside FERC, uses connect and manage, and tracks the largest large-load queue."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "Top-graded regional planner, with postage-stamp style allocation and a Subscriber PTO model."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "New York's market, with state-driven transmission and Champlain Hudson deliveries."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "Has the highest US transmission charge per MWh and the first FERC-approved asset condition reviewer."
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Sets transmission rates and terms and wrote Orders 1920 and 2023."
+  - name: United States Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Designates corridors, runs the Needs Study and funds grid programs."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [Loan Programs Office, LPO]
+    note: "DOE lender, formerly the Loan Programs Office, that terminated Grain Belt's $4.9B loan and financed AEP lines."
+  - name: Council on Environmental Quality
+    kind: agency
+    aliases: [CEQ]
+    note: "Removed its NEPA regulations effective Jan. 8, 2026."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT]
+    note: "Approved Texas's first 765-kV lines and adopted large-load standards in 2026."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Gains a transmission development monitor under AB 2493."
+  - name: Virginia State Corporation Commission
+    kind: agency
+    aliases: [Virginia SCC]
+    note: "Weighing how Dominion's data center transmission cost is allocated."
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Reliability regulator whose board adopted computational load standards on Oct. 26, 2026."
+  - name: Organization of PJM States
+    kind: organization
+    aliases: [OPSI]
+    note: "Coalition of PJM state regulators."
+  - name: PJM Area Relevant State Entities Committee
+    kind: organization
+    aliases: [PARSEC]
+    note: "PJM states' body for Order 1920 cost allocation, which deadlocked with transmission owners in Sept. 2026."
+  - name: Organization of MISO States
+    kind: organization
+    aliases: [OMS]
+    note: "MISO's state regulators, a majority of whom raised concerns about LARS."
+  - name: Western Transmission Expansion Coalition
+    kind: organization
+    aliases: [WestTEC]
+    note: "Voluntary west-wide transmission planning process."
+  - name: Southeastern Regional Transmission Planning
+    kind: organization
+    aliases: [SERTP]
+    note: "Non-RTO planning region in the Southeast."
+  - name: Americans for a Clean Energy Grid
+    kind: organization
+    aliases: [ACEG]
+    note: "Coalition behind the Transmission Report Card and Fewer New Miles."
+  - name: Advanced Energy United
+    kind: organization
+    aliases: [AEU]
+    note: "Trade group that challenged late-stage penalties in Order 2023 and tracks interconnection progress."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Publishes Queued Up and the interconnection cost series."
+  - name: Monitoring Analytics
+    kind: organization
+    aliases: [PJM market monitor, PJM IMM]
+    note: "PJM's independent market monitor and the leading skeptic on congestion and supplemental spending."
+  - name: Potomac Economics
+    kind: organization
+    aliases: []
+    note: "Market monitor for MISO, ERCOT and NYISO, and external monitor for ISO-NE."
+  - name: Center for Public Enterprise
+    kind: organization
+    aliases: [CPE]
+    note: "Think tank that says BAAJA's interregional mechanism lacks a forcing function."
+  - name: Bipartisan Policy Center
+    kind: organization
+    aliases: [BPC]
+    note: "Tracks the Senate permitting bill and reported the Nov. 9 cloture date."
+  - name: R-CALF USA
+    kind: organization
+    aliases: [R-CALF]
+    note: "Ranchers' group that praised DOE's corridor cancellations."
+  - name: Office of the Ohio Consumers' Counsel
+    kind: organization
+    aliases: [Ohio Consumers' Counsel]
+    note: "Ratepayer advocate behind the FERC complaint on local transmission."
+  # Companies
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Owns about 90% of US 765-kV lines and has $37B of transmission in a $100B five-year plan."
+  - name: Exelon
+    kind: company
+    aliases: [Exelon Corporation]
+    note: "Parent of ComEd and PECO, holding about 4 GW of signed Transmission Security Agreements."
+  - name: Commonwealth Edison
+    kind: company
+    aliases: [ComEd]
+    note: "Exelon utility with five FERC-approved Transmission Security Agreements and a forecast cut flagged in 2026."
+  - name: PECO Energy
+    kind: company
+    aliases: [PECO]
+    note: "Exelon utility whose Amazon agreement FERC approved in Nov. 2025."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Northern Virginia utility at the center of data center transmission cost allocation."
+  # The bare acronym ITC is left out: it collides with the investment tax credit.
+  - name: ITC Holdings
+    kind: company
+    aliases: [ITC Holdings Corp.]
+    note: "Independent transmission company that opposes the complaint against MISO's Tranche 2.1."
+  - name: Oncor Electric Delivery
+    kind: company
+    aliases: [Oncor]
+    note: "Builder of Texas's first 765-kV lines."
+  - name: Eversource Energy
+    kind: company
+    aliases: [Eversource]
+    note: "New England utility whose roughly $360M asset condition project drew a FERC complaint."
+  - name: Entergy
+    kind: company
+    aliases: [Entergy Corporation]
+    note: "Southern utility that backs MISO's LARS proposal."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Upper Midwest and Southwest utility that announced a $70B five-year plan in Oct. 2026."
+  - name: Grid United
+    kind: company
+    aliases: [Grid United LLC]
+    note: "Merchant developer of the North Plains Connector."
+  - name: Invenergy
+    kind: company
+    aliases: [Invenergy LLC]
+    note: "Developer of Grain Belt Express."
+  - name: Pattern Energy
+    kind: company
+    aliases: [Pattern Energy Group]
+    note: "Developer of SunZia."
+  - name: GE Vernova
+    kind: company
+    aliases: [GEV]
+    note: "Grid equipment maker buying Trench Group for $9B."
+  - name: Trench Group
+    kind: company
+    aliases: []
+    note: "Maker of bushings, instrument transformers and coils."
+  - name: SB Energy
+    kind: company
+    aliases: [SoftBank Energy]
+    note: "SoftBank company developing the Flagship data center and gas project in Ohio."
+  - name: New England Clean Energy Connect
+    kind: company
+    aliases: [NECEC]
+    note: "1,200 MW line to New England, in commercial operation since Jan. 16, 2026."
+  - name: Champlain Hudson Power Express
+    kind: company
+    aliases: [CHPE]
+    note: "Line delivering Canadian power to New York City, in commercial operation since May 2026."
+  - name: SunZia
+    kind: company
+    aliases: [SunZia Transmission, SunZia Wind]
+    note: "New Mexico wind project of 3,650 MW and line to Arizona and California, after almost two decades of planning."
+  - name: Grain Belt Express
+    kind: company
+    aliases: [Grain Belt]
+    note: "Invenergy's HVDC project that lost its $4.9B DOE loan."
+  - name: North Plains Connector
+    kind: company
+    aliases: [North Plains]
+    note: "420-mile, 3 GW HVDC project linking Western and Eastern grids, with a $700M DOE grant."
+  # People
+  - name: Laura Swett
+    kind: person
+    aliases: [Chairman Swett]
+    note: "FERC chairman as of Oct. 2026."
+  - name: David Rosner
+    kind: person
+    aliases: [Commissioner Rosner]
+    note: "FERC commissioner who urged other regions to adopt asset condition reviews."
+  - name: Lindsay See
+    kind: person
+    aliases: [Commissioner See]
+    note: "FERC commissioner."
+  - name: Judy Chang
+    kind: person
+    aliases: [Commissioner Chang]
+    note: "FERC commissioner and transmission economist, skeptical that bilateral load deals protect customers."
+  - name: David LaCerte
+    kind: person
+    aliases: [Commissioner LaCerte]
+    note: "FERC commissioner."
+  - name: Rob Gramlich
+    kind: person
+    aliases: [Gramlich]
+    note: "Founder of Grid Strategies and a leading transmission advocate."
+  - name: Martin Heinrich
+    kind: person
+    aliases: [Sen. Heinrich]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Sheldon Whitehouse
+    kind: person
+    aliases: [Sen. Whitehouse]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Mike Lee
+    kind: person
+    aliases: [Sen. Lee]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Shelley Moore Capito
+    kind: person
+    aliases: [Sen. Capito]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Angus King
+    kind: person
+    aliases: [Sen. King]
+    note: "Senator who pressed FERC on gold plating and shared savings for grid-enhancing technology."
+  - name: Greg Abbott
+    kind: person
+    aliases: [Gov. Abbott]
+    note: "Texas governor who ordered the data center queue audit on Aug. 3, 2026."
+  - name: Josh Harder
+    kind: person
+    aliases: [Rep. Harder]
+    note: "House Build America Caucus chair and BAAJA supporter."
+  # Statutes, orders, rules, cases
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "Gives FERC transmission and wholesale jurisdiction and leaves siting and retail to states."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA section 205, section 205]
+    note: "Lets a utility file its rates, so the holder of this right gets to propose."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [FPA section 206, section 206]
+    note: "Lets FERC or a complainant replace an unjust rate, and is the basis of Order 1920 and the show-cause orders."
+  - name: Federal Power Act Section 216
+    kind: law
+    aliases: [FPA section 216, section 216]
+    note: "Creates corridors and FERC's backstop siting authority."
+  - name: Infrastructure Investment and Jobs Act
+    kind: law
+    aliases: [IIJA, Bipartisan Infrastructure Law]
+    note: "2021 law that amended FPA section 216."
+  - name: National Environmental Policy Act
+    kind: law
+    aliases: [NEPA]
+    note: "Federal review statute for lines on federal land or with federal actions."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "Senate permitting bill introduced Sept. 30, 2026 that would widen FERC siting and require consolidated planning."
+  - name: SPEED Act
+    kind: law
+    aliases: [H.R. 4776]
+    note: "House-passed NEPA bill of Dec. 2025, since stalled."
+  - name: FERC Order 888
+    kind: law
+    aliases: [Order 888, Order No. 888]
+    note: "1996 rule that created open access transmission."
+  - name: FERC Order 890
+    kind: law
+    aliases: [Order 890, Order No. 890]
+    note: "2007 rule that reformed open access and required coordinated, open planning."
+  - name: FERC Order 1000
+    kind: law
+    aliases: [Order 1000, Order No. 1000]
+    note: "2011 rule on regional planning, cost allocation and competition."
+  - name: FERC Order 2003
+    kind: law
+    aliases: [Order 2003, Order No. 2003]
+    note: "2003 rule that created the pro forma LGIP and LGIA."
+  - name: FERC Order 845
+    kind: law
+    aliases: [Order 845, Order No. 845]
+    note: "2018 interconnection rule that created surplus interconnection service."
+  - name: FERC Order 881
+    kind: law
+    aliases: [Order 881, Order No. 881]
+    note: "2021 rule requiring ambient-adjusted line ratings by July 12, 2025."
+  - name: FERC Order 679
+    kind: law
+    aliases: [Order 679, Order No. 679]
+    note: "2006 rule that set transmission incentives."
+  - name: FERC Order 2023
+    kind: law
+    aliases: [Order 2023, Order No. 2023]
+    note: "2023 rule that moved interconnection to first-ready clusters, upheld by the D.C. Circuit on July 31, 2026."
+  - name: FERC Order 1920
+    kind: law
+    aliases: [Order 1920, Order No. 1920]
+    note: "2024 long-term regional planning rule, argued at the 4th Circuit on Sept. 15, 2026."
+  - name: FERC Order 1920-A
+    kind: law
+    aliases: [Order 1920-A, Order No. 1920-A]
+    note: "Nov. 2024 rehearing order that strengthened the state role."
+  - name: FERC Order 1920-B
+    kind: law
+    aliases: [Order 1920-B, Order No. 1920-B]
+    note: "Apr. 2025 further rehearing order."
+  - name: FERC Order 1977
+    kind: law
+    aliases: [Order 1977, Order No. 1977]
+    note: "2024 rule that revised FERC's backstop permit regulations."
+  - name: Advanced Energy United v. FERC
+    kind: law
+    aliases: [No. 23-1282]
+    note: "D.C. Circuit decision upholding Order 2023 on July 31, 2026."
+  - name: Appalachian Voices v. FERC
+    kind: law
+    aliases: [No. 24-1650]
+    note: "4th Circuit challenge to Order 1920, argued Sept. 15, 2026."
+  - name: Seven County Infrastructure Coalition v. Eagle County
+    kind: law
+    aliases: [Seven County]
+    note: "May 2025 Supreme Court decision that narrowed NEPA review."
+  - name: Trump v. Slaughter
+    kind: law
+    aliases: [Slaughter decision]
+    note: "June 2026 Supreme Court decision on for-cause removal, with untested effect on FERC."
+  - name: Texas House Bill 5066
+    kind: law
+    aliases: [HB 5066]
+    note: "2023 law that led to the Permian Basin reliability plan."
+  - name: California Assembly Bill 2493
+    kind: law
+    aliases: [AB 2493]
+    note: "2026 law requiring schedules for major upgrades and creating a CPUC transmission monitor."
+  # Events
+  - name: June 2026 Large Load Show-Cause Orders
+    kind: event
+    aliases: [large load show-cause orders]
+    note: "Six FERC section 206 orders of June 18, 2026 covering about two-thirds of jurisdictional load."
+  - name: PJM Cycle 1
+    kind: event
+    aliases: [Cycle 1 queue window]
+    note: "First PJM queue opening since 2022, announced Apr. 29, 2026, with 220 GW of requests."
+  - name: MISO Tranche 2.1 Approval
+    kind: event
+    aliases: [Tranche 2.1, LRTP Tranche 2.1]
+    note: "Dec. 2024 approval of a $21.8B portfolio, challenged in docket EL25-109."
+  - name: ISO-NE Transitional Cluster Study
+    kind: event
+    aliases: [Transitional Cluster Study]
+    note: "First ISO-NE cluster under Order 2023 rules, in which most new projects withdrew by Oct. 2026."
+  - name: DOE Corridor Cancellation of August 2026
+    kind: event
+    aliases: [NIETC cancellation]
+    note: "DOE dropped three proposed corridors around Aug. 12, 2026."
+  - name: ERCOT Batch Zero
+    kind: event
+    aliases: [Batch Zero]
+    note: "ERCOT's first batch study of large loads of 75 MW and up, delayed by the 2026 audit."
+  - name: Abbott Data Center Audit
+    kind: event
+    aliases: [Texas data center audit]
+    note: "Audit of ERCOT's large-load queue ordered Aug. 3, 2026."
+  - name: DOE SPARK Selections
+    kind: event
+    aliases: [SPARK]
+    note: "DOE's Sept. 24, 2026 selection of 31 grid projects with $1.9B of federal funds."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 Texas crisis that sharpened the case for interregional transfer capacity."

@@ -1,0 +1,70 @@
+filters:
+  and:
+    - note.type == "paper"
+properties:
+  file.name:
+    displayName: Paper
+  note.authors:
+    displayName: Authors
+  note.year:
+    displayName: Year
+  note.importance:
+    displayName: Importance
+  note.pillars:
+    displayName: Pillars
+  note.fulltext:
+    displayName: Full text read
+  note.signal:
+    displayName: Signal
+views:
+  - type: table
+    name: Seminal
+    filters:
+      and:
+        - note.importance == "seminal"
+    order:
+      - file.name
+      - authors
+      - year
+      - pillars
+    sort:
+      - property: year
+        direction: ASC
+  - type: table
+    name: Recent frontier
+    filters:
+      and:
+        - note.year >= 2022
+    order:
+      - file.name
+      - authors
+      - year
+      - importance
+      - pillars
+    sort:
+      - property: year
+        direction: DESC
+  - type: table
+    name: Abstract only
+    filters:
+      and:
+        - note.fulltext == false
+    order:
+      - file.name
+      - year
+      - importance
+    sort:
+      - property: importance
+        direction: ASC
+  - type: table
+    name: All
+    order:
+      - file.name
+      - authors
+      - year
+      - importance
+      - fulltext
+      - pillars
+    sort:
+      - property: year
+        direction: DESC

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Grid Talk</title>
+    <link>https://gridtalk.example/</link>
+    <description>Last page of a paginated feed.</description>
+    <atom:link rel="self" type="application/rss+xml" href="https://feeds.example/gridtalk/rss.xml?page=2"/>
+    <atom:link rel="first" href="https://feeds.example/gridtalk/rss.xml"/>
+    <atom:link rel="prev" href="rss.xml"/>
+    <item>
+      <title>Third newest</title>
+      <guid>p2-a</guid>
+      <pubDate>Fri, 06 Feb 2026 09:30:00 GMT</pubDate>
+      <enclosure url="https://cdn.example/p2-a.mp3" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Oldest</title>
+      <guid>p2-b</guid>
+      <pubDate>Fri, 23 Jan 2026 09:30:00 GMT</pubDate>
+      <enclosure url="audio/p2-b.mp3" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,29 @@
+{
+  "doc_id": "examplelab-2025-queue-review",
+  "kind": "report",
+  "fulltext": false,
+  "one_liner": "A survey of why interconnection queues keep growing nationwide.",
+  "summary": "This report reviews the state of interconnection queues across the country using public filings and a survey of grid operators, and it argues that the backlog of proposed projects now exceeds the installed capacity of the whole system by a wide margin. The abstract describes a steady rise in withdrawals, which the authors link to late cost assignments and to the weak signal that early deposits send to developers. It also reports that the median time from request to operation has doubled over the last decade, although only the abstract was read here, so the supporting tables and the regional detail could not be checked. The report recommends earlier cost estimates, larger deposits that rise at each study stage, and better public data so that developers can screen sites before they apply to join the queue.",
+  "why_it_matters": "It is a widely cited baseline for how long new projects wait to connect.",
+  "signal": 3,
+  "pillars": ["transmission-interconnection"],
+  "question": "Why do interconnection queues keep growing across the country?",
+  "method": "A review of public filings and a survey of grid operators.",
+  "findings": [
+    {
+      "text": "The median wait from request to operation has doubled in a decade.",
+      "kind": "number",
+      "page": null,
+      "quote": null,
+      "concepts": ["interconnection backlog"]
+    }
+  ],
+  "mental_models": [],
+  "limitations": ["Only the abstract was read."],
+  "implications": ["Deposits should rise at each study stage."],
+  "concepts": ["Interconnection Queue"],
+  "new_concepts": [],
+  "entities": [],
+  "references": [],
+  "open_questions": ["Which regions have improved the most?"]
+}

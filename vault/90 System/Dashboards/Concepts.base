@@ -1,0 +1,52 @@
+filters:
+  and:
+    - note.type == "concept"
+formulas:
+  links: file.backlinks.length
+properties:
+  file.name:
+    displayName: Concept
+  note.pillars:
+    displayName: Pillars
+  note.status:
+    displayName: Status
+  note.updated:
+    displayName: Updated
+  formula.links:
+    displayName: Backlinks
+views:
+  - type: table
+    name: Most linked
+    limit: 200
+    order:
+      - file.name
+      - formula.links
+      - status
+      - pillars
+    sort:
+      - property: formula.links
+        direction: DESC
+  - type: table
+    name: Seeds to write
+    filters:
+      and:
+        - note.status == "seed"
+    order:
+      - file.name
+      - formula.links
+      - pillars
+    sort:
+      - property: formula.links
+        direction: DESC
+  - type: table
+    name: By pillar
+    groupBy:
+      property: note.pillars
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - formula.links
+    sort:
+      - property: file.name
+        direction: ASC

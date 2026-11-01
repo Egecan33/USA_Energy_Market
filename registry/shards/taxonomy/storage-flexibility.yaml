@@ -1,0 +1,873 @@
+# Vocabulary of the storage-flexibility pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a short alias out of
+# prose matching where it has another common meaning in this vault. Shared entities reuse the
+# names and aliases in wholesale-design.yaml, so the two shards merge without conflict.
+
+concepts:
+  # Physics and cost
+  - name: Battery Energy Storage System
+    aliases: [BESS, grid battery, battery storage, utility-scale battery]
+    definition: "A grid-connected battery plant that buys and sells electricity through inverters and is sized by both its power in MW and its energy in MWh."
+  - name: State of Charge
+    aliases: [SOC, battery state of charge]
+    definition: "The energy held in a battery at a given moment, which limits what it can sell or promise next."
+  - name: Round-Trip Efficiency
+    aliases: [RTE, round trip efficiency, roundtrip efficiency]
+    definition: "The share of charging energy that a storage asset returns on discharge, about 85% for lithium-ion in common use."
+  - name: Storage Duration
+    aliases: [battery duration, energy-to-power ratio, discharge duration]
+    definition: "The number of hours a storage asset can discharge at full power, equal to its energy capacity divided by its power capacity."
+  - name: Cycle Aging
+    aliases: [battery degradation, cycle degradation, cycle life]
+    definition: "The loss of usable capacity caused by charging and discharging, which puts a cost on every cycle."
+  - name: Battery Augmentation
+    aliases: [augmentation, capacity augmentation]
+    definition: "Adding or replacing cells over a project's life to hold its contracted energy capacity."
+  - name: Capital Recovery Factor
+    aliases: [CRF]
+    definition: "The share of an upfront investment that must be recovered each year to repay it at a given discount rate and life."
+  - name: Levelized Cost of Storage
+    aliases: [LCOS]
+    definition: "The lifetime cost of a storage asset per unit of energy discharged, including capital, charging and operating cost."
+  - name: Value of Stored Energy
+    aliases: [storage opportunity cost, opportunity cost of stored energy, battery water value]
+    definition: "The price a battery expects to earn later for the last MWh it holds, which acts as its marginal cost in an offer."
+  - name: Thermal Runaway
+    aliases: [battery thermal runaway]
+    definition: "A self-sustaining overheating reaction in a battery cell that can spread to neighboring cells and cause a fire."
+  - name: Grid-Forming Inverter
+    aliases: [grid-forming, GFM inverter, grid-forming capability]
+    definition: "An inverter that sets its own voltage and frequency reference, so a battery can support a weak grid."
+    no_autolink: [grid-forming]
+
+  # Technologies and configuration
+  - name: Long-Duration Energy Storage
+    aliases: [LDES, long duration storage, long-duration storage]
+    definition: "Storage designed to discharge for roughly eight hours or more, a service that can be met by more than one technology."
+  - name: Multi-Day Storage
+    aliases: [multiday storage, 100-hour storage]
+    definition: "Storage that can discharge for days rather than hours, aimed at long energy shortages."
+  - name: Lithium Iron Phosphate Battery
+    aliases: [LFP, lithium iron phosphate, LFP battery]
+    definition: "The lithium-ion chemistry that dominates new grid storage."
+  - name: Sodium-Ion Battery
+    aliases: [sodium ion battery, sodium-ion]
+    definition: "A battery that uses sodium in place of lithium, offered partly as a route around lithium supply chains."
+  - name: Iron-Air Battery
+    aliases: [iron air battery]
+    definition: "A low-cost multi-day battery that stores energy by reversibly rusting iron, the technology behind Form Energy."
+  - name: Zinc Battery
+    aliases: [zinc-based battery, zinc hybrid battery]
+    definition: "A non-lithium battery built on zinc chemistry, sold for four-hour to multi-hour grid use."
+  - name: Compressed Air Energy Storage
+    aliases: [CAES, A-CAES, advanced compressed air energy storage]
+    definition: "Storage that compresses air into a cavern when power is cheap and expands it through a turbine when power is dear."
+  - name: Pumped Storage Hydropower
+    aliases: [PSH, pumped hydro, pumped storage]
+    definition: "Storage that pumps water uphill and releases it through turbines, the largest legacy form of grid storage."
+  - name: Second-Life Battery
+    aliases: [second life battery, second-life EV battery]
+    definition: "A used electric vehicle battery redeployed for stationary grid storage."
+  - name: Standalone Storage
+    aliases: [standalone battery, stand-alone storage]
+    definition: "A battery with its own grid connection and no paired generator, which charges from the grid."
+  - name: Co-Located Storage
+    aliases: [co-located battery, solar-plus-storage, hybrid plant]
+    definition: "A battery sited with a generator, usually solar, and sharing its interconnection."
+  - name: Behind-the-Meter Storage
+    aliases: [BTM storage, behind-the-meter battery, home battery]
+    definition: "A battery on the customer side of the retail meter, used for bill savings, backup or aggregation."
+
+  # Revenue mechanics
+  - name: Energy Arbitrage
+    aliases: [battery arbitrage, storage arbitrage]
+    definition: "Buying energy at low prices and selling it at higher ones, net of round-trip losses."
+  - name: Top-Bottom Spread
+    aliases: [TB spread, TBx spread, TB1, TB2, TB4, top-bottom four spread]
+    definition: "The sum of a day's x highest hourly prices less the sum of its x lowest, the standard proxy for arbitrage value."
+  - name: Spread Capture
+    aliases: [spread capture rate, TB capture]
+    definition: "The share of a theoretical top-bottom spread that a battery actually earns."
+  - name: Revenue Stacking
+    aliases: [value stacking, stacked revenue, revenue stack]
+    definition: "Combining energy, ancillary and capacity income on one asset, subject to state of charge and duration."
+  - name: Merchant Storage
+    aliases: [merchant battery, merchant exposure]
+    definition: "A battery that takes market prices with no fixed offtake, so its owner holds the price risk."
+  - name: Modeled Battery Benchmark
+    aliases: [vBESS, virtual BESS benchmark]
+    definition: "An estimate of what a hypothetical battery could have earned under a stated dispatch model, distinct from settled revenue."
+  - name: Battery Cannibalization
+    aliases: [spread cannibalization, storage cannibalization, spread compression]
+    definition: "The tendency of added batteries to narrow the price spreads they depend on."
+  - name: Ancillary Service Saturation
+    aliases: [AS saturation, ancillary saturation]
+    definition: "The point at which storage can fill a fixed-MW reserve product, so its price falls toward the opportunity cost of holding capacity back."
+  - name: Duration Requirement
+    aliases: [state-of-charge duration requirement, ancillary duration rule]
+    definition: "The hours of energy a resource must hold behind each MW of an ancillary award."
+  - name: Hurdle Revenue
+    aliases: [required battery revenue, revenue hurdle]
+    definition: "The annual revenue per kW a storage project needs to recover capital at a given cost of capital, before operating cost."
+
+  # ERCOT products
+  - name: Responsive Reserve Service
+    aliases: [RRS]
+    definition: "An ERCOT reserve deployed within 10 minutes, which includes Fast Frequency Response and load resources on under-frequency relays."
+  - name: Fast Frequency Response
+    aliases: [FFR]
+    definition: "A reserve that responds within 30 cycles to a frequency drop, capped at 450 MW in ERCOT's RRS."
+  - name: ERCOT Contingency Reserve Service
+    aliases: [ECRS, Contingency Reserve Service]
+    definition: "An ERCOT reserve deployed within 10 minutes, introduced in June 2023, whose duration requirement fell from two hours to one with RTC."
+  - name: Non-Spinning Reserve Service
+    aliases: [NSRS]
+    definition: "An ERCOT reserve deployed within 30 minutes that carries a four-hour duration requirement."
+  - name: Single-Model Energy Storage Resource
+    aliases: [single model, single-model ESR, combo model]
+    definition: "ERCOT's treatment of a battery as one resource with positive or negative output, which replaced the two-resource combo model."
+  - name: Multi-Interval Real-Time Market
+    aliases: [MIRTM, multi-interval dispatch]
+    definition: "A real-time optimization across several future intervals, urged by ERCOT's monitor so that state of charge is managed in dispatch."
+  - name: Four Coincident Peak
+    aliases: [4CP, four CP]
+    definition: "ERCOT's allocation of transmission cost on each customer's demand in the highest 15-minute interval of each month from June to September."
+  - name: Load Resource
+    aliases: [ERCOT load resource]
+    definition: "An ERCOT load qualified to provide reserves, split into controllable and non-controllable types."
+  - name: Non-Controllable Load Resource
+    aliases: [NCLR]
+    definition: "An ERCOT load that provides Responsive Reserve Service through an under-frequency relay."
+  - name: Controllable Load Resource
+    aliases: [CLR]
+    definition: "An ERCOT load dispatched like a generator in the real-time market, in practice crypto mines."
+  - name: Emergency Response Service
+    aliases: [ERS]
+    definition: "An ERCOT reliability service that pays loads and generators to stand by for deployment in an emergency."
+  - name: Aggregate Distributed Energy Resource
+    aliases: [ADER, ADER pilot]
+    definition: "A group of homes or small sites that a scheduling entity offers into ERCOT as one load resource."
+  - name: Aggregate Distributed Energy Storage Resource
+    aliases: [ADESR]
+    definition: "A storage-only resource proposed for ADER Phase 4, dispatched by node with state of charge telemetry and settled at the load zone."
+
+  # PJM regulation and interconnection
+  - name: Effective Megawatt
+    aliases: [effective MW, effective MW-hour]
+    definition: "PJM's cleared regulation MW multiplied by the unit's performance score, the unit in which regulation clears and settles."
+  - name: Regulation Performance Score
+    aliases: [performance score, actual performance score]
+    definition: "A 0 to 1 measure of how closely a resource follows the regulation signal, with no PJM credit below 0.25."
+  - name: Regulation Mileage
+    aliases: [mileage, mileage ratio]
+    definition: "The total MW movement requested by the regulation signal, which scales the performance part of settlement."
+    no_autolink: [mileage]
+  - name: Regulation Market Capability Clearing Price
+    aliases: [RMCCP, capability clearing price]
+    definition: "The part of PJM's regulation price paid per effective MW of capability, equal to the total price less the highest cleared performance offer."
+  - name: Regulation Market Performance Clearing Price
+    aliases: [RMPCP, RMMCP, mileage clearing price]
+    definition: "The part of PJM's regulation price paid for mileage, set by the highest performance offer among cleared units."
+  - name: Regulation Up and Regulation Down
+    aliases: [RegUp, RegDn, Reg-Up, Reg-Down]
+    definition: "Separate upward and downward regulation products with their own requirements and prices, live in ERCOT and due in PJM on 2026-12-01."
+  - name: Regulation-Only Resource
+    aliases: [regulation only resource, regulation-only participant]
+    definition: "A PJM resource that offers only regulation, for which settlement sets intra-commitment and shoulder opportunity cost to zero."
+  - name: Surplus Interconnection Service
+    aliases: [surplus interconnection, SIS]
+    definition: "Use of an existing plant's unused grid connection for a new resource, usually a battery, without a full queue study."
+    no_autolink: [SIS]
+  - name: Wholesale Market Participation Agreement
+    aliases: [WMPA]
+    definition: "A PJM agreement that lets a small distribution-connected resource reach wholesale markets without transmission service."
+  - name: Expedited Interconnection Track
+    aliases: [EIT]
+    definition: "A PJM fast route for large capacity projects, with first acceptances on 2026-10-08 and a sunset at end-2027."
+    no_autolink: [EIT]
+
+  # Capacity and accreditation
+  - name: Resource Adequacy
+    aliases: [RA, resource adequacy requirement]
+    definition: "The requirement that load-serving entities hold enough capacity for peak plus a margin, met in California by bilateral contracts."
+    no_autolink: [RA]
+  - name: Slice of Day
+    aliases: [Slice-of-Day, slice-of-day framework]
+    definition: "California's RA framework, which replaces a monthly peak target with a 24-hour obligation and makes storage show its charging need."
+  - name: Must-Offer Obligation
+    aliases: [must offer obligation, MOO]
+    definition: "A duty to offer contracted capacity into the market in the hours the contract covers."
+    no_autolink: [MOO]
+  - name: Effective Load Carrying Capability
+    aliases: [ELCC]
+    definition: "The share of a resource's nameplate that counts toward reliability, measured by its modeled contribution in high-risk hours."
+  - name: Capacity Accreditation
+    aliases: [accreditation, capacity credit]
+    definition: "The process that converts installed MW into the MW a resource can sell as capacity."
+    no_autolink: [accreditation]
+  - name: Unforced Capacity
+    aliases: [UCAP, unforced capacity MW]
+    definition: "Capacity after accreditation, the quantity PJM's auction buys and pays for."
+  - name: Installed Capacity
+    aliases: [ICAP, installed capacity MW]
+    definition: "A resource's capacity before accreditation."
+  - name: Capacity Accreditation Factor
+    aliases: [CAF]
+    definition: "NYISO's duration-specific and zone-specific percentage that sets how much of a resource's capacity can be sold."
+  - name: Direct Loss of Load Accreditation
+    aliases: [DLOL, marginal DLOL]
+    definition: "A marginal accreditation method based on performance in loss-of-load hours, planned by MISO from 2028/29."
+
+  # Contracts and finance
+  - name: Battery Toll
+    aliases: [battery tolling agreement, BESS toll, storage toll]
+    definition: "A contract in which an offtaker pays a fixed fee per MW and takes the battery's market upside and downside."
+  - name: Physical Toll
+    aliases: [physical tolling agreement]
+    definition: "A toll in which the offtaker schedules, bids and controls the asset."
+  - name: Virtual Toll
+    aliases: [virtual tolling agreement, financial toll]
+    definition: "A toll in which the owner operates the asset and the offtaker takes market risk through a swap."
+  - name: Floor and Revenue Share
+    aliases: [floor plus share, floor-and-share agreement, revenue floor]
+    definition: "An offtake that pays a minimum amount plus a percentage of revenue above it."
+  - name: Revenue Share Agreement
+    aliases: [revenue share, revenue-share offtake]
+    definition: "An offtake with no floor, in which owner and optimizer split market revenue."
+  - name: Optimization Agreement
+    aliases: [optimizer agreement, optimizer fee]
+    definition: "A contract in which an owner pays a fee for trading and dispatch and keeps the merchant risk."
+  - name: Top-Bottom Swap
+    aliases: [TBx swap, Day-Ahead TBx swap, capacity swap]
+    definition: "A financial contract that exchanges a fixed payment for a realized top-bottom spread."
+  - name: Index Storage Credit
+    aliases: [ISC, Indexed Storage Credit]
+    definition: "A two-way contract for difference in which a storage project is paid, or pays back, the gap between a strike and a modeled reference price."
+    no_autolink: [ISC]
+  - name: Reference Price
+    aliases: [storage reference price, ISC reference price]
+    definition: "An estimate of what a model battery could earn from energy and capacity, used to settle an Index Storage Credit."
+  - name: Contract for Difference
+    aliases: [CfD, two-way contract for difference]
+    definition: "A contract that pays one party the gap between a strike and an index, and pays the other party when the sign flips."
+  - name: Tax Credit Transfer
+    aliases: [transferability, credit transfer, ITC transfer]
+    definition: "The sale of a federal energy tax credit to an unrelated buyer for cash."
+  - name: Material Assistance Cost Ratio
+    aliases: [MACR]
+    definition: "The share of a project's manufactured-product cost not from prohibited foreign entities, which must clear a yearly threshold for the credit."
+  - name: Prohibited Foreign Entity
+    aliases: [PFE, Foreign Entity of Concern, FEOC]
+    definition: "A foreign-linked party whose involvement limits federal energy tax credits under the 2025 tax law."
+    no_autolink: [PFE]
+
+  # Demand side
+  - name: Demand Response
+    aliases: [DR, load response]
+    definition: "A paid reduction in electricity use relative to what a customer would otherwise have consumed."
+    no_autolink: [DR]
+  - name: Economic Demand Response
+    aliases: [economic DR, Economic Load Response]
+    definition: "Demand response offered into the energy market and paid when the price clears."
+  - name: Emergency Demand Response
+    aliases: [emergency DR, Emergency Load Response]
+    definition: "Demand response sold as capacity and called by the operator in or before an emergency."
+  - name: Curtailment Service Provider
+    aliases: [CSP, demand response aggregator]
+    definition: "A PJM market participant that aggregates customers' load reductions."
+    no_autolink: [CSP]
+  - name: Customer Baseline
+    aliases: [CBL, customer baseline load]
+    definition: "An estimate of what a customer would have used absent a demand response event."
+  - name: Peak Load Contribution
+    aliases: [PLC, capacity tag, capacity ticket]
+    definition: "A customer's share of PJM's coincident peak, the starting point of Firm Service Level measurement."
+    no_autolink: [PLC]
+  - name: Firm Service Level
+    aliases: [FSL]
+    definition: "The load level a PJM demand resource must reduce to when called."
+  - name: Guaranteed Load Drop
+    aliases: [GLD]
+    definition: "A PJM measurement option in which a demand resource commits to reduce by a fixed amount."
+    no_autolink: [GLD]
+  - name: Net Benefits Test
+    aliases: [net benefit test]
+    definition: "The monthly price threshold above which paying LMP to economic demand response is deemed cost-effective under Order 745."
+  - name: Statistical Sampling
+    aliases: [demand response sampling, sampling of interval data]
+    definition: "Estimating a group's load reduction from a metered sample, allowed by PJM at 90% confidence and 10% precision."
+  - name: Direct Load Control
+    aliases: [DLC]
+    definition: "Remote control of a customer's appliance or thermostat by an aggregator or utility."
+    no_autolink: [DLC]
+  - name: Distributed Energy Resource
+    aliases: [DER, distributed resource]
+    definition: "A small generator, battery or controllable load connected at distribution level or behind the meter."
+  - name: DER Aggregation
+    aliases: [DERA, distributed energy resource aggregation]
+    definition: "A group of distributed resources offered to an RTO as one market participant."
+  - name: Virtual Power Plant
+    aliases: [VPP, virtual power plants]
+    definition: "A software-controlled network of homes and businesses paid to change their consumption or discharge on request."
+  - name: Double Compensation
+    aliases: [duplicate compensation, double payment]
+    definition: "Paying one service twice, for example at retail through net metering and again in a wholesale market."
+
+  # Large loads
+  - name: Flexible Data Center
+    aliases: [data center flexibility, flexible large load]
+    definition: "A data center that can reliably cut grid draw during system stress, through workload shifting, onsite supply or a battery."
+  - name: Non-Firm Load Service
+    aliases: [curtailable load service]
+    definition: "Grid service for a large load that may be interrupted when the system is stressed, in exchange for faster connection."
+  - name: AI UPS
+    aliases: [grid-isolating UPS, battery UPS]
+    definition: "A battery placed between the grid and a data center so that the grid sees steady charging and the campus sees clean power."
+
+entities:
+  # Markets, zones and benchmarks
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The largest US RTO, with 666 MW of batteries in September 2026, a 750 MW regulation market and capacity at its cap."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "The largest US battery fleet at 19.2 GW, the merchant test case, with revenue down to about $24/kW-yr in 2026."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "The largest US fleet by energy at 59.7 GWh, where capacity contracts are about 80% of battery revenue."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "An early-stage battery market where almost 95% of demand response is Load Modifying Resources."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO, New York ISO]
+    note: "A capacity-led battery market where the Index Storage Credit fills the gap to financing."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE, ISONE]
+    note: "A small market whose battery net revenue fell from about $26 to under $10/kW-month between 2021 and 2025."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP, SWPP]
+    note: "A market where first battery capacity contracts priced at $7.98 to $9.69/kW-month."
+  - name: Extended Day-Ahead Market
+    kind: market
+    aliases: [EDAM]
+    note: "CAISO's western day-ahead market, live 2026-05-01, which changes what California batteries can hedge."
+  - name: New York City Zone
+    kind: market
+    aliases: [Zone J, NYC zone]
+    note: "NYISO's highest capacity price zone, $12.39/kW-month in September 2026, and with Zone K 54% of the first ISC awards."
+  - name: Long Island Zone
+    kind: market
+    aliases: [Zone K]
+    note: "NYISO zone whose 4-hour storage accreditation of 87.1% exceeds New York City's 78.5%."
+  - name: ComEd Locational Deliverability Area
+    kind: market
+    aliases: [ComEd LDA, COMED LDA, ComEd zone]
+    note: "PJM zone that contracted 80 of 588 MW sought in Illinois's first ISC round."
+  - name: Ameren Illinois Zone
+    kind: market
+    aliases: [Ameren zone]
+    note: "MISO zone that contracted 520 of 450 MW sought in Illinois's first ISC round."
+  - name: ME BESS ERCOT Index
+    kind: market
+    aliases: [Modo ERCOT index, ERCOT BESS index]
+    note: "Modo's benchmark of ERCOT battery revenue and the source of the $193 to $24/kW-yr series."
+  - name: ME BESS CAISO Index
+    kind: market
+    aliases: [Modo CAISO index, CAISO BESS index]
+    note: "Modo's benchmark of CAISO merchant battery revenue."
+
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Author of Orders 745, 841 and 2222 and of the 2026 rulings on demand response measurement and large loads."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "ERCOT's regulator, which implements SB 6 and sets its large-load threshold."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Sets California RA rules and has until June 2028 to let DER aggregations qualify as RA."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Owes rules under EO 14421 by 2026-12-24."
+  - name: US Department of the Treasury
+    kind: agency
+    aliases: [Treasury, Treasury Department]
+    note: "Owes foreign-entity safe-harbor tables by 2026-12-31 under the 2025 tax law."
+  - name: Internal Revenue Service
+    kind: agency
+    aliases: [IRS]
+    note: "Issued Notice 2026-15, the interim guidance on material assistance."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Publisher of Form EIA-860M, the base table for US battery fleet counts."
+  - name: Illinois Commerce Commission
+    kind: agency
+    aliases: [ICC]
+    note: "Approved Illinois's first 600 MW of ISC contracts on 2026-09-01."
+    no_autolink: [ICC]
+  - name: Illinois Power Agency
+    kind: agency
+    aliases: [IPA]
+    note: "Runs Illinois's ISC procurement toward 3 GW by 2030."
+    no_autolink: [IPA]
+  - name: New York State Energy Research and Development Authority
+    kind: agency
+    aliases: [NYSERDA]
+    note: "Runs New York's ISC program, with 950 MW awarded on 2026-09-23."
+  - name: Massachusetts Department of Public Utilities
+    kind: agency
+    aliases: [Massachusetts DPU]
+    note: "Reviews Massachusetts storage contracts, 1,068 MW filed by July 2026."
+  - name: Tennessee Valley Authority
+    kind: agency
+    aliases: [TVA]
+    note: "Counterparty on the 20-year deal behind Plus Power's Crawfish Creek."
+
+  # Companies
+  - name: Modo Energy
+    kind: company
+    aliases: [Modo]
+    note: "Commercial benchmark and forecast vendor whose public pages are often the only dated battery revenue series."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor, PJM IMM]
+    note: "PJM's monitor, which rates regulation design flawed and calls the DR rating overstated."
+  - name: Potomac Economics
+    kind: company
+    aliases: [Potomac]
+    note: "Monitor for ERCOT, NYISO and MISO and external monitor for ISO-NE, and the main source on battery saturation."
+  - name: Yes Energy
+    kind: company
+    aliases: []
+    note: "Data vendor whose review documents RTC+B's single-model and load-definition changes."
+  - name: Grid Status
+    kind: company
+    aliases: [gridstatus, GridStatus]
+    note: "Data publisher that reported ERCOT's 11,980 MW battery discharge record on 2026-07-22."
+  - name: Tesla
+    kind: company
+    aliases: [Tesla Energy, Megapack]
+    note: "Largest storage integrator, with 13.7 GWh deployed globally in Q3 2026."
+  - name: Fluence Energy
+    kind: company
+    aliases: [Fluence]
+    note: "Integrator with a 10.1 GW contracted backlog at 2026-03-31 and supply agreements with two hyperscalers."
+  - name: Form Energy
+    kind: company
+    aliases: [Form]
+    note: "Iron-air developer with 42 GWh of announced orders and a first commercial plant unfinished in spring 2026."
+    no_autolink: [Form]
+  - name: Eos Energy Enterprises
+    kind: company
+    aliases: [Eos, Eos Energy]
+    note: "Zinc battery maker aiming to double capacity to 8 GWh within two years."
+  - name: ESS Tech
+    kind: company
+    aliases: [ESS Inc]
+    note: "Launched a sodium-ion block on 2026-07-08 and plans to buy 8.5 GWh of cells from Alsym."
+  - name: Hydrostor
+    kind: company
+    aliases: []
+    note: "Developer of Willow Rock, 500 MW and 4 GWh of compressed air storage in California."
+  - name: Redwood Materials
+    kind: company
+    aliases: [Redwood]
+    note: "Argues second-life EV packs could be the cheapest long-duration option."
+    no_autolink: [Redwood]
+  - name: Voltus
+    kind: company
+    aliases: [Voltus Inc]
+    note: "Aggregator with 8.5 GW claimed under contract, Google's PJM counterparty and co-complainant in EL26-4."
+  - name: CPower Energy
+    kind: company
+    aliases: [CPower, Enerwise Global Technologies, Enerwise]
+    note: "Demand response provider whose 2024 complaint on sampling FERC denied."
+  - name: Base Power
+    kind: company
+    aliases: []
+    note: "Texas retail provider that owns home batteries and holds about 70% of ERCOT's ADER pilot."
+  - name: Sunrun
+    kind: company
+    aliases: []
+    note: "Residential solar firm with 4.6 GWh of networked storage."
+  - name: Renew Home
+    kind: company
+    aliases: []
+    note: "Thermostat aggregator and partner in the 16.8 GW offer to utilities."
+  - name: Google
+    kind: company
+    aliases: []
+    note: "Pays Voltus for 1,170 MW in PJM and funds a 300 MW, 30 GWh Form battery with Xcel."
+  - name: xAI
+    kind: company
+    aliases: []
+    note: "Bought $430M of Megapacks in 2025 for its Memphis campus, a test of batteries as data center buffers."
+  - name: Crusoe
+    kind: company
+    aliases: [Crusoe Energy]
+    note: "Data center developer with a 5 GW ON.Energy order and 120 MW, 12 GWh of Form batteries."
+  - name: ON.Energy
+    kind: company
+    aliases: []
+    note: "Maker of the AI UPS, which sits between the grid and a data center campus."
+  - name: Rev Renewables
+    kind: company
+    aliases: [REV]
+    note: "Owner of Tumbleweed and a Maryland procurement winner."
+    no_autolink: [REV]
+  - name: Plus Power
+    kind: company
+    aliases: []
+    note: "Developer whose Crawfish Creek project rests on a 20-year TVA contract."
+  - name: Jupiter Power
+    kind: company
+    aliases: []
+    note: "ERCOT battery owner with a toll to Equilibrium on Crossett 1."
+  - name: Eolian
+    kind: company
+    aliases: []
+    note: "ERCOT owner that contracted 400 MW to CPS Energy."
+  - name: Lydian Energy
+    kind: company
+    aliases: [Lydian]
+    note: "Top ERCOT battery completer in Q3 2026, with 564 MW."
+  - name: Greenflash Infrastructure
+    kind: company
+    aliases: [Greenflash]
+    note: "Second ERCOT battery completer in Q3 2026, with 409 MW."
+  - name: Flatiron Energy
+    kind: company
+    aliases: [Flatiron]
+    note: "Winner in Maryland's first bulk storage procurement."
+  - name: Key Capture Energy
+    kind: company
+    aliases: [KCE]
+    note: "Winner of two 100 MW projects in Illinois's first ISC round."
+  - name: Invenergy
+    kind: company
+    aliases: []
+    note: "Winner of the 185 MW Gatehouse project in Illinois's first ISC round."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Energy]
+    note: "Owner of Moss Landing, the source of the 2025 and 2026 fires."
+  - name: Gridmatic
+    kind: company
+    aliases: []
+    note: "Trader and optimizer that wrote a floor contract with Energy Vault in ERCOT."
+  - name: Equilibrium Energy
+    kind: company
+    aliases: [Equilibrium]
+    note: "Trader that tolls ERCOT batteries from Jupiter Power and Ormat."
+    no_autolink: [Equilibrium]
+  - name: Commonwealth Edison
+    kind: company
+    aliases: [ComEd]
+    note: "Illinois utility on the PJM side, counterparty for ISC contracts and host of a scheduled-dispatch VPP."
+  - name: Ameren Illinois
+    kind: company
+    aliases: [Ameren]
+    note: "Illinois utility on the MISO side and counterparty for ISC contracts."
+  - name: Consolidated Edison
+    kind: company
+    aliases: [Con Edison, Con Ed]
+    note: "New York utility in a dispute with developers over nearly 600 MW of battery interconnection."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Utility hosting the Google-funded Pine Island Form battery in Minnesota."
+  - name: Pacific Gas and Electric
+    kind: company
+    aliases: [PG&E]
+    note: "California utility, owner of Elkhorn and partner in Google's SHARE VPP."
+  - name: CPS Energy
+    kind: company
+    aliases: []
+    note: "San Antonio utility and an active ERCOT battery offtaker."
+  - name: Exelon
+    kind: company
+    aliases: []
+    note: "Utility whose high-probability data center load fell nearly 40% to 11 GW."
+  - name: MUFG
+    kind: company
+    aliases: [Mitsubishi UFJ]
+    note: "Top US battery lender in Q1 2026, with 821 MW."
+  - name: Societe Generale
+    kind: company
+    aliases: [Société Générale, SocGen]
+    note: "Second US battery lender in Q1 2026, with 713 MW."
+  - name: BloombergNEF
+    kind: company
+    aliases: [BNEF]
+    note: "Forecasts 213.9 GW of US storage by 2030 and 434.4 GW by 2036."
+  - name: Wood Mackenzie
+    kind: company
+    aliases: [WoodMac]
+    note: "Co-publisher of the US Energy Storage Monitor, forecasting 200 GW and 655 GWh by 2031."
+  - name: Brattle Group
+    kind: company
+    aliases: [Brattle]
+    note: "Consultancy whose October 2026 work says VPPs can cut rates."
+  - name: Lazard
+    kind: company
+    aliases: []
+    note: "Publisher of the LCOE+ study, whose reference after-tax WACC was 7.7% in 2026."
+
+  # Organizations
+  - name: Electric Power Research Institute
+    kind: organization
+    aliases: [EPRI]
+    note: "Author of the FlexMosaic framework and the battery failure database showing a 98% fall per GWh."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Reliability body that says batteries are not a complete solution for major winter storms."
+  - name: Solar Energy Industries Association
+    kind: organization
+    aliases: [SEIA]
+    note: "Co-publisher of quarterly US storage figures, including the record 20.2 GWh of Q2 2026."
+  - name: American Clean Power Association
+    kind: organization
+    aliases: [ACP]
+    note: "Co-publisher of the US Energy Storage Monitor."
+    no_autolink: [ACP]
+  - name: Mission:data Coalition
+    kind: organization
+    aliases: ["Mission:data"]
+    note: "Co-complainant in EL26-4 on access to smart-meter data."
+  - name: Ember
+    kind: organization
+    aliases: []
+    note: "Think tank estimating that about 3% of global data center capacity can shift load by 2030."
+    no_autolink: [Ember]
+  - name: Nicholas Institute for Energy, Environment & Sustainability
+    kind: organization
+    aliases: [Duke Nicholas Institute]
+    note: "Publisher of Rethinking Load Growth and its figure of nearly 100 GW of flexible new load."
+  - name: National Laboratory of the Rockies
+    kind: organization
+    aliases: [NLR, NREL, National Renewable Energy Laboratory]
+    note: "Source of the 85% round-trip efficiency used in ERCOT's monitor report."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Tracks hybrid plants and estimates 24 GW of surplus interconnection storage potential in PJM."
+
+  # People
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Joe Bowring]
+    note: "PJM's market monitor, the leading critic of the regulation price and DR accreditation."
+  - name: David Patton
+    kind: person
+    aliases: [David B. Patton]
+    note: "Head of Potomac Economics and author of the case against ERCOT's reserve quantities."
+  - name: Laura Swett
+    kind: person
+    aliases: [Laura V. Swett]
+    note: "FERC chair who called PJM's capacity situation a mess."
+  - name: Judy Chang
+    kind: person
+    aliases: [Judy W. Chang]
+    note: "FERC commissioner who warned MISO's penalties could push good performers out."
+  - name: David Rosner
+    kind: person
+    aliases: []
+    note: "FERC commissioner who joined the warning on MISO's demand-side penalties."
+  - name: David LaCerte
+    kind: person
+    aliases: []
+    note: "FERC commissioner who dissented in EL26-4, arguing data access belongs with the states."
+  - name: Umed Paliwal
+    kind: person
+    aliases: []
+    note: "LBNL researcher who estimated 24 GW of storage potential from surplus interconnection in PJM."
+  - name: Keith Martin
+    kind: person
+    aliases: []
+    note: "Project finance lawyer who argues no clear alternative exists to solar, wind and storage this decade."
+  - name: Karl Li
+    kind: person
+    aliases: []
+    note: "Author of the -$54/MWh per GW ERCOT estimate and of a later preprint arguing that figure cannot be identified."
+  - name: Gautam Gowrisankaran
+    kind: person
+    aliases: []
+    note: "Co-author of the reference equilibrium study of batteries in California."
+
+  # Laws, orders, rules and programs
+  - name: FERC Order 745
+    kind: law
+    aliases: [Order 745, Order No. 745]
+    note: "The 2011 rule requiring LMP payment to demand response that passes the net benefits test."
+  - name: FERC Order 755
+    kind: law
+    aliases: [Order 755, Order No. 755]
+    note: "The 2011 rule behind pay-for-performance in regulation markets and mileage settlement."
+  - name: FERC Order 841
+    kind: law
+    aliases: [Order 841, Order No. 841]
+    note: "The 2018 rule requiring RTO participation models for storage with a minimum size of no more than 100 kW."
+  - name: FERC Order 2222
+    kind: law
+    aliases: [Order 2222, Order No. 2222]
+    note: "The 2020 rule that opens RTO markets to distributed energy resource aggregations."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21]
+    note: "The 2025 tax law that kept the storage credit, added foreign-entity limits and ended the 25D credit."
+  - name: Inflation Reduction Act
+    kind: law
+    aliases: [IRA]
+    note: "The 2022 law that created the standalone storage credit."
+    no_autolink: [IRA]
+  - name: Clean Electricity Investment Credit
+    kind: law
+    aliases: [Section 48E, 48E]
+    note: "The storage investment credit, full value for construction starts through 2033, then 75%, 50% and zero."
+  - name: Internal Revenue Code Section 25D
+    kind: law
+    aliases: [Section 25D, 25D, Residential Clean Energy Credit]
+    note: "The homeowner credit, which ended for spending after 2025-12-31."
+  - name: Executive Order 14421
+    kind: law
+    aliases: [EO 14421]
+    note: "The 2026-08-26 emergency order over foreign-produced bulk-power equipment, which names battery storage systems."
+  - name: IRS Notice 2026-15
+    kind: law
+    aliases: [Notice 2026-15]
+    note: "Interim safe harbors for material assistance until Treasury's tables are issued."
+  - name: Texas Senate Bill 6
+    kind: law
+    aliases: [SB 6, Texas SB 6]
+    note: "The 2025 law imposing curtailment protocols on new large loads of 75 MW or more."
+  - name: California Senate Bill 913
+    kind: law
+    aliases: [SB 913]
+    note: "Signed 2026-09-30, gives the CPUC until June 2028 to let DER aggregations count as RA."
+  - name: California Senate Bill 905
+    kind: law
+    aliases: [SB 905]
+    note: "Signed 2026-09-30 alongside SB 913."
+  - name: California Senate Bill 283
+    kind: law
+    aliases: [SB 283]
+    note: "California battery safety law cited in local siting fights."
+  - name: Clean and Reliable Grid Affordability Act
+    kind: law
+    aliases: [CRGA, Illinois CRGA]
+    note: "The Illinois law signed in January 2026 behind ComEd's VPP and the state's storage procurement."
+  - name: Demand Side Grid Support
+    kind: law
+    aliases: [DSGS]
+    note: "California's largest VPP program, with more than 1 GW and no assured funding."
+  - name: Voltus and Mission:data v. PJM
+    kind: law
+    aliases: [EL26-4, "196 FERC ¶ 61,074"]
+    note: "FERC order of 2026-07-29 finding PJM's meter data rule unjust and unreasonable where data is not reasonably available."
+  - name: Enerwise v. PJM
+    kind: law
+    aliases: [CPower Order, "188 FERC ¶ 61,191"]
+    note: "The 2024 FERC order denying a similar sampling complaint for lack of evidence."
+  - name: Interim Resource Adequacy Service
+    kind: law
+    aliases: [IRAS]
+    note: "PJM's proposed service for new large loads without capacity, rejected by FERC on 2026-10-09."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [show-cause orders, large-load show-cause orders]
+    note: "FERC orders of 2026-06-18 to six operators on how they serve large loads."
+  - name: NPRR 1296
+    kind: law
+    aliases: []
+    note: "ERCOT proposal for residential demand response outside the market, opposed by the monitor."
+  - name: NPRR 1186
+    kind: law
+    aliases: []
+    note: "ERCOT change that put state of charge into reliability commitment in 2024."
+  - name: NOGRR272
+    kind: law
+    aliases: [PGRR121]
+    note: "ERCOT rule requiring grid-forming capability from new batteries with agreements dated on or after 2026-04-01."
+
+  # Dated events
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern, Storm Fern]
+    note: "January 2026 storm in which PJM's dispatched DR delivered 58.1% on the monitor's measure."
+  - name: Moss Landing Battery Fire
+    kind: event
+    aliases: [Moss Landing fire]
+    note: "January 2025 fire that functionally destroyed a 300 MW facility, followed by a smaller fire on 2026-09-18 during decommissioning."
+  - name: ERCOT RTC+B Go-Live
+    kind: event
+    aliases: [RTC+B go-live]
+    note: "The 2025-12-05 start of real-time co-optimization and the single-model battery in ERCOT."
+  - name: PJM Regulation Phase 1
+    kind: event
+    aliases: [Regulation Redesign Phase 1]
+    note: "The 2025-10-01 redesign that merged two signals and put LOC in the clearing price."
+  - name: PJM Regulation Phase 2
+    kind: event
+    aliases: [Regulation Redesign Phase 2]
+    note: "The 2026-12-01 split into RegUp and RegDn, moved from 2026-10-01."
+  - name: July 2026 ERCOT Record Peak
+    kind: event
+    aliases: [ERCOT record peak]
+    note: "The 2026-07-22 peak of about 91 GW, with record battery discharge of 11,980 MW."
+  - name: August 2026 ERCOT Price Spikes
+    kind: event
+    aliases: []
+    note: "Evening spikes on August 23 and 26 that came after battery discharge had peaked, a warning on state of charge."
+  - name: September 2026 PJM Shortage
+    kind: event
+    aliases: []
+    note: "The 2026-09-16 event with real-time prices of $3,479/MWh that modeled batteries mostly missed."
+  - name: July 2026 PJM Large Load Trip
+    kind: event
+    aliases: []
+    note: "About 3,900 MW of large load lost on 2026-07-22, causing voltage fluctuations."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA, 2028/2029 BRA]
+    note: "PJM auction that cleared at the $325/MW-day cap with 478.3 MW of battery UCAP and no DER offers."
+  - name: 2029-2030 Base Residual Auction
+    kind: event
+    aliases: [2029/30 BRA, 2029/2030 BRA]
+    note: "PJM auction scheduled for December 9 to 15, 2026, with 4-hour storage rated at 57%."
+  - name: Illinois ISC Awards 2026
+    kind: event
+    aliases: []
+    note: "ICC approval on 2026-09-01 of 600 MW at a $442/MW-day average strike."
+  - name: New York ISC Awards 2026
+    kind: event
+    aliases: []
+    note: "NYSERDA awards on 2026-09-23 of 950 MW and 4,360 MWh from 6.3 GW of bids."
+  - name: Maryland Bulk Storage Procurement 2026
+    kind: event
+    aliases: []
+    note: "Awards on 2026-10-01 of 440 MW and 1,760 MWh against an 800 MW target."
+  - name: Google-Voltus Capacity Agreement
+    kind: event
+    aliases: []
+    note: "The 2026-10-22 expansion to 1,170 MW of distributed capacity in PJM through 2040."
+  - name: Pine Island Battery Deal
+    kind: event
+    aliases: [Pine Island]
+    note: "The 2026-02-24 deal for a 300 MW, 30 GWh Form battery funded by Google at Xcel."
+  - name: Tumbleweed Energy Storage Start
+    kind: event
+    aliases: [Tumbleweed]
+    note: "The 2026-06-01 start of a 125 MW, 8-hour lithium project, the first major US 8-hour battery."

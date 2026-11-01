@@ -1,0 +1,3576 @@
+# Podcast registry for the US energy market knowledge base, read by `kb feeds sync`.
+# Feeds, Apple IDs and Spotify URLs were checked live on 2026-11-01. The raw results and the shows
+# dropped along the way are in data/manifests/podcast_verification.json.
+# Sorted by tier (core, extended, watch), then name. rss is null when no open feed was found.
+shows:
+  # Core tier
+  - id: cob-tuesday
+    name: C.O.B. Tuesday
+    hosts: [Maynard Holt, Michael Bradley]
+    publisher: Veriten
+    rss: https://rss.buzzsprout.com/1120160.rss
+    apple_id: 1605818635
+    spotify_url: https://open.spotify.com/show/5Ypjz9lOsAbIn6PRlIkw9i
+    youtube: https://www.youtube.com/@veriten
+    website: https://veriten.com/cobt-guest/
+    tier: core
+    access: open
+    pillars: [natural-gas, oil-refined-products, generation, trading-risk]
+    focus: Weekly hour with energy CEOs, investors and analysts on oil, gas and power supply.
+    perspective: Run by Veriten, an energy research and investment platform, so it is investor-minded and pro-industry.
+    web_transcripts: false
+    relevance_filter: false
+  - id: catalyst
+    name: Catalyst with Shayle Kann
+    hosts: [Shayle Kann]
+    publisher: Latitude Media
+    rss: https://feeds.megaphone.fm/catalyst
+    apple_id: 1593204897
+    spotify_url: https://open.spotify.com/show/4C5Qx3wJn0GeTnDxIVYcAR
+    youtube: https://www.youtube.com/@LatitudeMediaInc
+    website: https://www.latitudemedia.com/podcasts/catalyst/
+    tier: core
+    access: open
+    pillars: [generation, storage-flexibility, demand-load-growth, transmission-interconnection, project-finance-development]
+    focus: Expert interviews on energy technology economics, such as gas turbine supply and data center power.
+    perspective: Host leads early-stage investing at Energy Impact Partners and the show takes sponsors, so it favors investable technology.
+    web_transcripts: true
+    relevance_filter: false
+  - id: columbia-energy-exchange
+    name: Columbia Energy Exchange
+    hosts: [Jason Bordoff, Bill Loveless, Daniel Sternoff]
+    publisher: Center on Global Energy Policy, Columbia University
+    rss: https://columbiaenergyexchange.libsyn.com/rss
+    apple_id: 1081481629
+    spotify_url: https://open.spotify.com/show/4AnIQG21dDcwNSHwMcW4yh
+    youtube: https://www.youtube.com/channel/UC5vAhRqHufSZNB9coZG5t6Q
+    website: https://www.energypolicy.columbia.edu/series/columbia-energy-exchange/
+    tier: core
+    access: open
+    pillars: [federal-policy-tax, oil-refined-products, natural-gas, coal-nuclear-fuel, regulation-institutions]
+    focus: Long interviews with senior officials and executives on permitting, nuclear finance and oil geopolitics.
+    perspective: University think tank with corporate partners, led by a former Obama White House official.
+    web_transcripts: true
+    relevance_filter: false
+  - id: currents
+    name: Currents
+    hosts: [Jim Berger, Todd Alexander]
+    publisher: Norton Rose Fulbright
+    rss: https://www.spreaker.com/show/5703572/episodes/feed
+    apple_id: 1167164482
+    spotify_url: https://open.spotify.com/show/26mivUIMwbPXJpmEwZBxyg
+    youtube: https://www.youtube.com/@nortonrosefulbright
+    website: https://www.projectfinance.law/podcasts/
+    tier: core
+    access: open
+    pillars: [project-finance-development, federal-policy-tax, storage-flexibility, coal-nuclear-fuel]
+    focus: Project finance for energy and infrastructure, including tax credits, new nuclear and bring-your-own-capacity.
+    perspective: Law firm marketing its project finance practice, so the view is deal counsel's.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-capital
+    name: Energy Capital Podcast
+    hosts: [Josh Rhodes, Matt Boms]
+    publisher: Texas Energy and Power
+    rss: https://api.substack.com/feed/podcast/1180283.rss
+    apple_id: 1726252628
+    spotify_url: https://open.spotify.com/show/2OvbX7q5TLJDKNeFR8rFd5
+    youtube: https://www.youtube.com/playlist?list=PL7TXJm-ABnBLlIX-Ajo6cTDUOn0mZUIPe
+    website: https://www.texasenergyandpower.com/podcast
+    tier: core
+    access: partial
+    pillars: [regional-markets, regulation-institutions, demand-load-growth, capacity-adequacy, retail-affordability, reliability-resilience]
+    focus: The main ERCOT source, on Texas grid policy, market mechanics and reliability with regulators and researchers.
+    perspective: Hosts are a UT Austin researcher and a Texas advanced energy trade group leader, so it leans pro-clean-energy; 19 older items are paid previews.
+    web_transcripts: true
+    relevance_filter: false
+  - id: energy-gang
+    name: Energy Gang
+    hosts: [Ed Crooks]
+    publisher: Wood Mackenzie
+    rss: https://rss.art19.com/the-energy-gang
+    apple_id: 663379413
+    spotify_url: https://open.spotify.com/show/0GT5BuD33AiPnqOzQE7YAE
+    youtube: https://www.youtube.com/@WoodMackenzieChannel
+    website: https://www.woodmac.com/podcasts/energy-gang/
+    tier: core
+    access: open
+    pillars: [transmission-interconnection, federal-policy-tax, generation, demand-load-growth]
+    focus: Long-running panel on the grid, power demand and policy, recently on transmission buildout.
+    perspective: Wood Mackenzie's own show, so the analysis also markets its research.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-policy-now
+    name: Energy Policy Now
+    hosts: [Andy Stone]
+    publisher: Kleinman Center for Energy Policy, University of Pennsylvania
+    rss: https://www.omnycontent.com/d/playlist/182d3041-06f0-44f2-aa30-ae4701632434/0f8df80e-5106-4b79-8c16-ae4b015080db/afbc6eae-9913-468e-9903-ae4b015080e4/podcast.rss
+    apple_id: 1191681161
+    spotify_url: https://open.spotify.com/show/412CObeZ1SFKJyTCHNssTq
+    youtube: null
+    website: https://kleinmanenergy.upenn.edu/podcast/
+    tier: core
+    access: open
+    pillars: [regulation-institutions, federal-policy-tax, environmental-markets, retail-affordability]
+    focus: US energy policy interviews, including market governance topics such as PJM reform.
+    perspective: Academic policy center at Penn; interviews lean toward climate policy and market reform.
+    web_transcripts: true
+    relevance_filter: false
+  - id: interchange-recharged
+    name: Interchange Recharged
+    hosts: [Sylvia Leyva Martinez]
+    publisher: Wood Mackenzie
+    rss: https://rss.art19.com/the-interchange
+    apple_id: 1221460035
+    spotify_url: https://open.spotify.com/show/19HNFf7SZ2ox90YqVC4RUt
+    youtube: https://www.youtube.com/woodmackenziechannel
+    website: https://www.woodmac.com/podcasts/interchange-recharged/
+    tier: core
+    access: open
+    pillars: [demand-load-growth, transmission-interconnection, storage-flexibility, generation, project-finance-development]
+    focus: Analyst-led show on load growth, speed to power, storage and grid technology.
+    perspective: Wood Mackenzie analysts promoting the firm's research; includes re-releases and non-US episodes.
+    web_transcripts: false
+    relevance_filter: false
+  - id: hub-and-flow
+    name: NGI's Hub & Flow
+    hosts: []
+    publisher: "NGI: Natural Gas Intelligence"
+    rss: https://feed.podbean.com/hubflow/feed.xml
+    apple_id: 1502823902
+    spotify_url: https://open.spotify.com/show/286tDz9FmYIQEqZuOepAsI
+    youtube: null
+    website: https://hubflow.podbean.com/
+    tier: core
+    access: open
+    pillars: [natural-gas, demand-load-growth, regional-markets]
+    focus: Short takes on North American gas and LNG supply, demand and prices from NGI reporters and analysts.
+    perspective: Trade press selling market data to gas professionals, so it reflects the industry's framing.
+    web_transcripts: false
+    relevance_filter: false
+  - id: oil-ground-up
+    name: Oil Ground Up
+    hosts: [Rory Johnston]
+    publisher: Oil Ground Up
+    rss: https://anchor.fm/s/be62e120/podcast/rss
+    apple_id: 1666068669
+    spotify_url: https://open.spotify.com/show/6TmpuAGFd9FVFCFJdpk2iB
+    youtube: null
+    website: https://creators.spotify.com/pod/profile/oilgroundup
+    tier: core
+    access: open
+    pillars: [oil-refined-products, natural-gas, trading-risk]
+    focus: Oil and gas fundamentals and price action, with traders and analysts as guests.
+    perspective: Independent analyst's show; guests are mainly market participants talking their own book.
+    web_transcripts: false
+    relevance_filter: false
+  - id: oil-markets
+    name: Oil Markets
+    hosts: []
+    publisher: S&P Global Energy
+    rss: https://rss.libsyn.com/shows/228503/destinations/1681175.xml
+    apple_id: 1166332602
+    spotify_url: https://open.spotify.com/show/1YxOPV2vUz0WlDm0EQk45Q
+    youtube: null
+    website: https://www.spglobal.com/commodity-insights
+    tier: core
+    access: open
+    pillars: [oil-refined-products, trading-risk]
+    focus: S&P analysis of oil price moves and refined product supply, global with regular US angles.
+    perspective: Price reporter's editorial view that also promotes S&P assessments.
+    web_transcripts: false
+    relevance_filter: false
+  - id: open-circuit
+    name: Open Circuit
+    hosts: [Stephen Lacey, Jigar Shah, Caroline Golin]
+    publisher: Latitude Media
+    rss: https://feeds.megaphone.fm/opencircuit
+    apple_id: 1794164180
+    spotify_url: https://open.spotify.com/show/2HZmokyIl2h4UuiO1qx5XP
+    youtube: https://www.youtube.com/@LatitudeMediaInc
+    website: https://www.latitudemedia.com/podcasts/open-circuit/
+    tier: core
+    access: open
+    pillars: [demand-load-growth, utilities-finance, federal-policy-tax, project-finance-development, storage-flexibility]
+    focus: Weekly panel on energy business models, market shifts and policy fights.
+    perspective: Pro-deployment panel of clean energy insiders, including former DOE loan chief Jigar Shah; sponsored.
+    web_transcripts: true
+    relevance_filter: false
+  - id: political-climate
+    name: Political Climate
+    hosts: [Julia Pyper, Brandon Hurlbut, Neil Chatterjee]
+    publisher: Political Climate
+    rss: https://feeds.megaphone.fm/PSMI4986994512
+    apple_id: 1371456031
+    spotify_url: https://open.spotify.com/show/66I35H7m6Sz826sBM7Pce9
+    youtube: null
+    website: https://www.latitudemedia.com/podcasts/political-climate/
+    tier: core
+    access: open
+    pillars: [federal-policy-tax, regulation-institutions, environmental-markets]
+    focus: Insider view of federal energy and climate policy, with FERC and permitting in recent episodes.
+    perspective: Bipartisan by design, with an Obama DOE chief of staff and a former Republican FERC chair as hosts.
+    web_transcripts: true
+    relevance_filter: false
+  - id: politico-energy
+    name: POLITICO Energy
+    hosts: [Nirmal Mulaikal]
+    publisher: POLITICO
+    rss: https://feeds.megaphone.fm/ASD3100338491
+    apple_id: 1480605295
+    spotify_url: https://open.spotify.com/show/4XuLxfr13yHdvhJck8DKZt
+    youtube: https://www.youtube.com/@POLITICO
+    website: https://politico-energy.simplecast.com
+    tier: core
+    access: open
+    pillars: [federal-policy-tax, regulation-institutions, environmental-markets, demand-load-growth]
+    focus: Short, frequent episodes on federal energy and climate politics.
+    perspective: Newsroom reporting with ad sponsors; strong on Washington process, thin on market mechanics.
+    web_transcripts: false
+    relevance_filter: false
+  - id: rbn-blogcast
+    name: RBN Energy Blogcast
+    hosts: []
+    publisher: RBN Energy
+    rss: https://rbnenergy.com/blogcast.rss
+    apple_id: 1482934081
+    spotify_url: https://open.spotify.com/show/4iUwQr0rCZFn5s3CvstBwi
+    youtube: null
+    website: https://rbnenergy.com/
+    tier: core
+    access: open
+    pillars: [natural-gas, oil-refined-products]
+    focus: Audio of RBN's analysis of US gas, crude, NGLs, pipelines, tankers and LNG fundamentals.
+    perspective: Consultancy marketing for RBN's paid research, written for midstream and trading clients.
+    web_transcripts: false
+    relevance_filter: false
+  - id: shift-key
+    name: Shift Key with Robinson Meyer
+    hosts: [Robinson Meyer]
+    publisher: Heatmap News
+    rss: https://feeds.acast.com/public/shows/shift-key
+    apple_id: 1728932037
+    spotify_url: https://open.spotify.com/show/0war1dXXCEEZNpZ3H7kRid
+    youtube: https://www.youtube.com/@HeatmapNews
+    website: https://heatmap.news/podcast
+    tier: core
+    access: open
+    pillars: [federal-policy-tax, transmission-interconnection, generation, demand-load-growth, regulation-institutions]
+    focus: Weekly analysis of US energy policy and power, strongest on permitting and federal reform.
+    perspective: Climate-focused publication, openly pro-transition; some episodes are climate politics, not markets.
+    web_transcripts: true
+    relevance_filter: true
+  - id: super-spiked
+    name: Super-Spiked Podcast
+    hosts: [Arjun Murti]
+    publisher: Arjun Murti
+    rss: https://api.substack.com/feed/podcast/567871.rss
+    apple_id: 1599740437
+    spotify_url: https://open.spotify.com/show/1qNFqvxdZUR1UXkDmDQXl2
+    youtube: https://www.youtube.com/@super-spiked
+    website: https://arjunmurti.substack.com/podcast
+    tier: core
+    access: open
+    pillars: [oil-refined-products, natural-gas, trading-risk]
+    focus: Oil and gas supply economics, corporate strategy and commodity cycles.
+    perspective: Former Goldman Sachs oil analyst with a capital-discipline, supply-focused view of the sector.
+    web_transcripts: true
+    relevance_filter: false
+  - id: energy-markets-podcast
+    name: The Energy Markets Podcast
+    hosts: [Bryan Lee]
+    publisher: Bryan Lee
+    rss: https://rss.buzzsprout.com/1568110.rss
+    apple_id: 1550604075
+    spotify_url: https://open.spotify.com/show/7HoVTC81FG0Bk92iadJqbQ
+    youtube: null
+    website: https://energymarketspodcast.buzzsprout.com/
+    tier: core
+    access: open
+    pillars: [wholesale-design, capacity-adequacy, regional-markets, regulation-institutions, retail-affordability]
+    focus: The closest fit to the wholesale pillars, on FERC, PJM and state policy at least cost to consumers.
+    perspective: Hosted by an energy policy consultant; guests favor competitive markets and consumer protection.
+    web_transcripts: true
+    relevance_filter: false
+  - id: power-podcast
+    name: The POWER Podcast
+    hosts: [Aaron Larson]
+    publisher: POWER
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:333595429/sounds.rss
+    apple_id: 1288196696
+    spotify_url: https://open.spotify.com/show/1TH8rH9YohjVmIrSxGMhQu
+    youtube: https://www.youtube.com/channel/UCX8O7Orp9dYdUqRniNGhc-g
+    website: https://www.powermag.com/
+    tier: core
+    access: open
+    pillars: [generation, coal-nuclear-fuel, demand-load-growth, reliability-resilience]
+    focus: POWER magazine's executive editor on generation technology, operations and the utility business.
+    perspective: Trade magazine with vendor and utility guests; engineering-led and generally pro-industry.
+    web_transcripts: false
+    relevance_filter: false
+  - id: usea-power-sector
+    name: USEA Power Sector Podcast
+    hosts: []
+    publisher: United States Energy Association
+    rss: https://anchor.fm/s/f4299cb8/podcast/rss
+    apple_id: 1778696682
+    spotify_url: https://open.spotify.com/show/0tArW551HVnTwG4lqSWw6t
+    youtube: https://www.youtube.com/user/USEnergyAssociation
+    website: https://usea.org/podcasts
+    tier: core
+    access: open
+    pillars: [transmission-interconnection, regulation-institutions, reliability-resilience, generation, demand-load-growth]
+    focus: 15-minute expert interviews on where and how generation and transmission should be built.
+    perspective: Association of energy organizations, so guests are often members and sponsors.
+    web_transcripts: false
+    relevance_filter: false
+  - id: volts
+    name: Volts
+    hosts: [David Roberts]
+    publisher: David Roberts
+    rss: https://api.substack.com/feed/podcast/193024.rss
+    apple_id: 1548554104
+    spotify_url: https://open.spotify.com/show/3dYMY5T3UZJLDKFQaA3tFS
+    youtube: null
+    website: https://www.volts.wtf/podcast
+    tier: core
+    access: partial
+    pillars: [regulation-institutions, transmission-interconnection, retail-affordability, storage-flexibility, federal-policy-tax, grid-fundamentals]
+    focus: Long interviews on how the US grid, utilities and clean energy policy work.
+    perspective: Independent, reader-funded journalist, openly pro-electrification; 12 of 463 items are paid-episode previews.
+    web_transcripts: true
+    relevance_filter: false
+  # Extended tier
+  - id: ai-energy-climate
+    name: AI, Energy and Climate Podcast
+    hosts: [David Sandalow]
+    publisher: The DSR Network
+    rss: https://feeds.megaphone.fm/TRGM5790325105
+    apple_id: 1798264288
+    spotify_url: https://open.spotify.com/show/0LYXQQn69zz4i4R5MY1BL5
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [demand-load-growth, federal-policy-tax]
+    focus: David Sandalow's series on AI's effects on power demand, emissions and energy policy.
+    perspective: Former US energy official on a policy podcast network; leans toward climate policy.
+    web_transcripts: false
+    relevance_filter: true
+  - id: along-those-lines
+    name: Along Those Lines
+    hosts: []
+    publisher: NRECA
+    rss: https://rss.libsyn.com/shows/131401/destinations/800500.xml
+    apple_id: 1436857701
+    spotify_url: https://open.spotify.com/show/3W0inRR6llFNLxd1LOC5KV
+    youtube: https://www.youtube.com/electriccoops
+    website: https://www.electric.coop/podcast
+    tier: extended
+    access: open
+    pillars: [utilities-finance, retail-affordability, reliability-resilience, federal-policy-tax]
+    focus: Electric cooperatives and rural power, including federal grid policy.
+    perspective: Trade group for co-ops, so it argues the co-op case.
+    web_transcripts: false
+    relevance_filter: false
+  - id: alternative-power-plays
+    name: Alternative Power Plays
+    hosts: [Alan Seltzer, John Povilaitis]
+    publisher: Buchanan Ingersoll & Rooney
+    rss: https://feeds.transistor.fm/alternative-power-plays
+    apple_id: 1752915002
+    spotify_url: https://open.spotify.com/show/1lHYkXLBBV9m3Lt6Mbj1Ro
+    youtube: null
+    website: https://www.bipc.com
+    tier: extended
+    access: open
+    pillars: [wholesale-design, regional-markets, regulation-institutions, generation]
+    focus: Energy lawyers on generation trends and competitive wholesale power, with trade group guests.
+    perspective: Law firm marketing its energy practice to market participants.
+    web_transcripts: false
+    relevance_filter: false
+  - id: arc-energy-ideas
+    name: ARC Energy Ideas
+    hosts: [Peter Tertzakian, Jackie Forrest]
+    publisher: ARC Energy Research Institute
+    rss: https://rss.buzzsprout.com/1961019.rss
+    apple_id: 1438664577
+    spotify_url: https://open.spotify.com/show/2ojVqYF8HKRLHLxMb06RlK
+    youtube: https://www.youtube.com/channel/UCn7gH70KaRdmKiVCahDKTbQ
+    website: https://www.arcenergyinstitute.com/section/podcasts/
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, demand-load-growth]
+    focus: North American oil, gas and pipeline economics from a Calgary research institute.
+    perspective: Canadian lens from an energy investor's institute, so it leans pro-producer.
+    web_transcripts: true
+    relevance_filter: true
+  - id: argus-media
+    name: Argus Media
+    hosts: []
+    publisher: Argus Media
+    rss: https://feed.podbean.com/argusmedia/feed.xml
+    apple_id: 1475539856
+    spotify_url: https://open.spotify.com/show/5txf9Hgeu2vhYXDoLsr4N4
+    youtube: https://www.youtube.com/@Argus-Media
+    website: https://argusmedia.podbean.com/
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, trading-risk]
+    focus: Price-reporter briefings; filter to The Crude Report, Fuels Focus and other energy series.
+    perspective: Price reporter promoting its assessments; one feed also mixes metals, chemicals and fertilizer.
+    web_transcripts: false
+    relevance_filter: true
+  - id: back-on-the-grid
+    name: Back On The Grid
+    hosts: [Nick Sorokin]
+    publisher: Nick Sorokin
+    rss: https://anchor.fm/s/dcf3479c/podcast/rss
+    apple_id: 1764167879
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [grid-fundamentals, wholesale-design, capacity-adequacy, regional-markets, regulation-institutions]
+    focus: Plain, market-literate explainers on US electricity; small archive, quiet since 2025-10.
+    perspective: Independent solo show, so it is one person's reading of the market.
+    web_transcripts: false
+    relevance_filter: false
+  - id: battery-storage-podcast
+    name: Battery + Storage Podcast
+    hosts: [Bill Derasmo]
+    publisher: Troutman Pepper Locke
+    rss: https://feeds.simplecast.com/W_n2CU68
+    apple_id: 1561047978
+    spotify_url: https://open.spotify.com/show/33P5ZunWBc3LvGNl75JDNt
+    youtube: null
+    website: https://www.troutman.com/insights/battery-storage-podcast.html
+    tier: extended
+    access: open
+    pillars: [storage-flexibility, regulation-institutions, project-finance-development]
+    focus: Energy lawyers with storage professionals on FERC, ERCOT, tax credits and deals.
+    perspective: Law firm marketing to storage developers and investors.
+    web_transcripts: false
+    relevance_filter: false
+  - id: build-repeat
+    name: Build, Repeat. (A Paces Podcast)
+    hosts: [James McWalter]
+    publisher: Paces
+    rss: https://rss.buzzsprout.com/1146566.rss
+    apple_id: 1518148418
+    spotify_url: https://open.spotify.com/show/0sDXbaMYkc0RLMUq4pbw3U
+    youtube: https://www.youtube.com/@PacesLive
+    website: https://www.buzzsprout.com/1146566
+    tier: extended
+    access: open
+    pillars: [project-finance-development, transmission-interconnection, demand-load-growth]
+    focus: Developers on siting, interconnection and speed to power, with grid planning guests.
+    perspective: Run by Paces, which sells siting software; some episodes are climate startup profiles.
+    web_transcripts: false
+    relevance_filter: true
+  - id: capitol-crude
+    name: "Capitol Crude: The US Energy Policy Podcast"
+    hosts: [Jasmin Melvin]
+    publisher: S&P Global Commodity Insights
+    rss: https://rss.libsyn.com/shows/228506/destinations/1681190.xml
+    apple_id: 1165562661
+    spotify_url: null
+    youtube: null
+    website: https://www.spglobal.com
+    tier: extended
+    access: open
+    pillars: [federal-policy-tax, oil-refined-products]
+    focus: Weekly US energy policy analysis from S&P's Washington editors; dormant archive, last episode 2024-05.
+    perspective: Price-reporter newsroom, fairly neutral, with an oil market angle.
+    web_transcripts: false
+    relevance_filter: false
+  - id: cleaning-up
+    name: "Cleaning Up: Leadership in an Age of Climate Change"
+    hosts: [Michael Liebreich, Bryony Worthington]
+    publisher: Cleaning Up
+    rss: https://feeds.simplecast.com/j3au6_cC
+    apple_id: 1524683327
+    spotify_url: https://open.spotify.com/show/0msi0HzVNM05S6rMO5bbpn
+    youtube: https://www.youtube.com/channel/UC5acEOF6mIIj1Ae3B2oeRrw
+    website: https://cleaning-up-leadership-in-the-age-of-climate-change.simplecast.com/episodes
+    tier: extended
+    access: open
+    pillars: [generation, transmission-interconnection, environmental-markets]
+    focus: Long interviews with global clean energy leaders, useful for system thinking.
+    perspective: Hosted by BloombergNEF's founder; pro-electrification and UK-based, with many non-US guests.
+    web_transcripts: false
+    relevance_filter: true
+  - id: cleanlaw
+    name: CleanLaw
+    hosts: []
+    publisher: Harvard Law School Environmental & Energy Law Program
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:434200260/sounds.rss
+    apple_id: 1403938340
+    spotify_url: null
+    youtube: https://www.youtube.com/channel/UC8Nxn7VZANkuCM2hlFJMAmA
+    website: https://eelp.law.harvard.edu/post-type/podcast/
+    tier: extended
+    access: open
+    pillars: [federal-policy-tax, regulation-institutions, environmental-markets]
+    focus: Legal analysis of federal environmental and energy regulation, including permitting.
+    perspective: Academic program that tracks deregulation closely and leans pro-climate regulation.
+    web_transcripts: false
+    relevance_filter: true
+  - id: climate-positive
+    name: Climate Positive
+    hosts: [Gil Jenkins, Guy Van Syckle, Hilary Langer, Kenny Gayles]
+    publisher: HASI
+    rss: https://feeds.simplecast.com/8eCPN80Z
+    apple_id: 1559600038
+    spotify_url: https://open.spotify.com/show/2ntvddex9eSgtCjCjkqVN4
+    youtube: https://www.youtube.com/@HASI_Inc
+    website: https://climate-positive.simplecast.com
+    tier: extended
+    access: open
+    pillars: [project-finance-development, generation]
+    focus: Clean energy deployment and manufacturing from an infrastructure investor's view.
+    perspective: Produced by HASI, which invests in these assets.
+    web_transcripts: false
+    relevance_filter: true
+  - id: coal-nation
+    name: Coal Nation
+    hosts: []
+    publisher: American Coal Council
+    rss: https://rss.libsyn.com/shows/567185/destinations/4905260.xml
+    apple_id: 1795800478
+    spotify_url: https://open.spotify.com/show/5eJq9vOmmFdmVRFCWF1P3G
+    youtube: null
+    website: https://sites.libsyn.com/567185
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel]
+    focus: The US coal industry, useful because coal coverage is thin.
+    perspective: Coal trade group, so expect an advocate's view.
+    web_transcripts: false
+    relevance_filter: false
+  - id: commodities-focus
+    name: Commodities Focus
+    hosts: []
+    publisher: S&P Global Energy
+    rss: https://rss.libsyn.com/shows/228494/destinations/1681127.xml
+    apple_id: 1166317889
+    spotify_url: https://open.spotify.com/show/3GiTlGlvvDjmFctw4naowq
+    youtube: null
+    website: https://www.spglobal.com/commodity-insights
+    tier: extended
+    access: open
+    pillars: [natural-gas, coal-nuclear-fuel, trading-risk]
+    focus: S&P pricing analysis across gas, power, coal and shipping; recent episodes lean agricultural.
+    perspective: Price reporter promoting its own assessments.
+    web_transcripts: false
+    relevance_filter: true
+  - id: critical-capital
+    name: Critical Capital
+    hosts: [Alfred Johnson]
+    publisher: Crux and Latitude Studios
+    rss: https://feeds.megaphone.fm/criticalcapital
+    apple_id: 1892925092
+    spotify_url: https://open.spotify.com/show/1SgET3FAhi7Jmk3VF0onAT
+    youtube: https://www.youtube.com/@LatitudeMediaInc
+    website: https://crux.com/critical-capital
+    tier: extended
+    access: open
+    pillars: [project-finance-development, federal-policy-tax, demand-load-growth]
+    focus: How markets, policy and capital flows shape clean and critical infrastructure.
+    perspective: Hosted by the CEO of Crux, a tax credit marketplace, so it talks its own market.
+    web_transcripts: false
+    relevance_filter: false
+  - id: crossroads-infrastructure
+    name: "Crossroads: The Infrastructure Podcast"
+    hosts: []
+    publisher: ION Analytics
+    rss: https://fast.wistia.com/channels/z8h3prypqf/rss
+    apple_id: 1481576272
+    spotify_url: https://open.spotify.com/show/1GBReNV8ut2aC44PT99m7M
+    youtube: null
+    website: https://fast.wistia.com/embed/channel/z8h3prypqf
+    tier: extended
+    access: open
+    pillars: [project-finance-development, utilities-finance]
+    focus: Infralogic editors on buying and financing energy and infrastructure assets.
+    perspective: Trade press for deal makers, with investor and adviser guests.
+    web_transcripts: false
+    relevance_filter: true
+  - id: decouple
+    name: Decouple
+    hosts: [Chris Keefer]
+    publisher: Decouple Media
+    rss: https://anchor.fm/s/23775178/podcast/rss
+    apple_id: 1516526694
+    spotify_url: https://open.spotify.com/show/6PNr3ml8nEQotWWavE9kQz
+    youtube: https://www.youtube.com/@decouplemedia
+    website: https://www.decouplemedia.org
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel, generation, grid-fundamentals]
+    focus: Long technical interviews on nuclear, gas turbines and grids.
+    perspective: Openly pro-nuclear host; some episodes drift into industrial politics.
+    web_transcripts: false
+    relevance_filter: true
+  - id: der-task-force
+    name: DER Task Force
+    hosts: []
+    publisher: DER Task Force
+    rss: https://api.substack.com/feed/podcast/369900.rss
+    apple_id: 1511642490
+    spotify_url: https://open.spotify.com/show/6EUoh4j79apWnlWuJMp1dQ
+    youtube: null
+    website: https://www.dertaskforce.com/podcast
+    tier: extended
+    access: partial
+    pillars: [storage-flexibility, demand-load-growth, retail-affordability]
+    focus: Long founder and operator interviews on distributed energy, flexibility and capital.
+    perspective: Practitioner community that favors distributed energy; 6 of 87 items are paid previews.
+    web_transcripts: false
+    relevance_filter: false
+  - id: electric-perspectives
+    name: Electric Perspectives Podcast
+    hosts: []
+    publisher: Edison Electric Institute
+    rss: https://feed.podbean.com/ElectricPerspectives/feed.xml
+    apple_id: 1556912920
+    spotify_url: https://open.spotify.com/show/3qatxIi70MCnMKW4pCUBDi
+    youtube: null
+    website: https://www.electricperspectives.com/podcast/
+    tier: extended
+    access: open
+    pillars: [utilities-finance, regulation-institutions, reliability-resilience]
+    focus: Investor-owned utility executives and officials on reliability and data center costs.
+    perspective: Trade group for investor-owned utilities, so it carries their view.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-cast
+    name: Energy Cast
+    hosts: [Jay Dauenhauer]
+    publisher: Jay Dauenhauer
+    rss: https://www.energy-cast.com/podcasts/podcast_rss.xml
+    apple_id: 1217320964
+    spotify_url: https://open.spotify.com/show/22LS9nzP8is549WdD5hAMh
+    youtube: null
+    website: https://www.energy-cast.com
+    tier: extended
+    access: open
+    pillars: [regulation-institutions, transmission-interconnection, coal-nuclear-fuel]
+    focus: Interviews on energy business, policy and economics; dormant archive, last episode 2025-03.
+    perspective: Independent host; no sponsor identified.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-central
+    name: Energy Central
+    hosts: [Matt Chester, Jason Price]
+    publisher: Energy Central
+    rss: https://rss2.flightcast.com/j7yoaxkwpw5ryrunt2qwt4w4.xml
+    apple_id: 1488804391
+    spotify_url: https://open.spotify.com/show/5jiUn8vzSq1t99WtECLn1j
+    youtube: https://www.youtube.com/channel/UCk_kXjxPN3FuvDNXS-g_Pyw
+    website: https://www.energycentral.com/podcasts
+    tier: extended
+    access: open
+    pillars: [utilities-finance, regulation-institutions, demand-load-growth, retail-affordability]
+    focus: Utility operators and planners on data centers, grid operations and strategy.
+    perspective: Community for utility professionals, with sponsored content.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-empire
+    name: Energy Empire
+    hosts: [Jigar Shah]
+    publisher: Energy Empire
+    rss: https://anchor.fm/s/10f8b78f0/podcast/rss
+    apple_id: 1876036518
+    spotify_url: null
+    youtube: null
+    website: http://energyempire.fm
+    tier: extended
+    access: open
+    pillars: [project-finance-development, generation, retail-affordability, federal-policy-tax]
+    focus: High-cadence show on US clean energy deployment, capital and company building.
+    perspective: Former DOE loan chief and clean energy investor, strongly pro-deployment.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-evolution
+    name: Energy Evolution
+    hosts: [Eklavya Gupte]
+    publisher: S&P Global Energy
+    rss: https://rss.libsyn.com/shows/228500/destinations/1681160.xml
+    apple_id: 1485337462
+    spotify_url: https://open.spotify.com/show/1hBfrTaP5TwpsIvx51fTN9
+    youtube: null
+    website: https://energyevolution.libsyn.com/website/
+    tier: extended
+    access: open
+    pillars: [environmental-markets, generation, demand-load-growth, storage-flexibility]
+    focus: S&P interviews on the energy transition, mixing US and global topics.
+    perspective: Price reporter's editorial voice with policymaker and industry guests.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-in-transition
+    name: Energy in Transition Podcast
+    hosts: [Josh Lowrey, Dan Pickering]
+    publisher: Upright Digital
+    rss: https://anchor.fm/s/f473fc90/podcast/rss
+    apple_id: 1534902741
+    spotify_url: https://open.spotify.com/show/1nzFsVmkSMb3wOkc6RRlI5
+    youtube: https://www.youtube.com/@energyintransitionpodcast
+    website: null
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, project-finance-development]
+    focus: Energy executives interviewed by investors; dormant archive, last episode 2025-04.
+    perspective: Hosts come from the oil and gas finance world.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-solutions-epsa
+    name: "Energy Solutions: A Podcast From EPSA"
+    hosts: []
+    publisher: Electric Power Supply Association
+    rss: https://rss.buzzsprout.com/1731509.rss
+    apple_id: 1669791715
+    spotify_url: https://open.spotify.com/show/3IJP2hhoA7MGFPIn0FGuVW
+    youtube: null
+    website: https://epsapod.buzzsprout.com
+    tier: extended
+    access: open
+    pillars: [wholesale-design, generation, regulation-institutions, reliability-resilience]
+    focus: Competitive generators on wholesale markets, capacity and reliability.
+    perspective: Trade group for competitive power suppliers, so it argues for markets that pay them.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-transition-solutions
+    name: Energy Transition Solutions
+    hosts: [Joe Batir]
+    publisher: Oil and Gas Global Network
+    rss: https://feeds.oggn.com/category/ets/feed/
+    apple_id: 1580441929
+    spotify_url: https://open.spotify.com/show/7zmywlBc48HShTeX3RgfgX
+    youtube: https://www.youtube.com/@officialoggn
+    website: null
+    tier: extended
+    access: open
+    pillars: [generation]
+    focus: Low-carbon energy interviews with a strong geothermal thread.
+    perspective: Oil and gas media network with vendor and company guests.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-unplugged-aurora
+    name: Energy Unplugged by Aurora
+    hosts: []
+    publisher: Aurora Energy Research
+    rss: https://feed.podbean.com/aercommercial/feed.xml
+    apple_id: 1453416874
+    spotify_url: https://open.spotify.com/show/1n105pjBpsiBJ004p7Y7Rn
+    youtube: https://www.youtube.com/@auroraenergyresearch
+    website: https://auroraer.com/podcast/
+    tier: extended
+    access: open
+    pillars: [wholesale-design, storage-flexibility, generation]
+    focus: Power market analysts on batteries, capacity and market design; filter for US episodes.
+    perspective: Consultancy promoting its market models, with international guests.
+    web_transcripts: false
+    relevance_filter: true
+  - id: enverus-intelligence
+    name: Enverus Intelligence
+    hosts: []
+    publisher: Enverus
+    rss: https://feed.podbean.com/enverus-intelligence/feed.xml
+    apple_id: 1582193637
+    spotify_url: https://open.spotify.com/show/5dJL2CvOThPDjrNKsNVnfA
+    youtube: https://www.youtube.com/channel/UC_-BVuHroo1TQBKtoQNi_Mw
+    website: https://enverus-intelligence.podbean.com
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, data-analytics]
+    focus: Analysts on upstream research, supply, demand and pricing; much of the scouting is non-US.
+    perspective: Data vendor promoting its research.
+    web_transcripts: false
+    relevance_filter: true
+  - id: environmental-insights
+    name: "Environmental Insights: Conversations on policy and practice from the Harvard Environmental Economics Program"
+    hosts: [Robert N. Stavins]
+    publisher: Harvard Environmental Economics Program
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:188195295/sounds.rss
+    apple_id: 1482761966
+    spotify_url: https://open.spotify.com/show/6WBWmeXTH90a3DoOYpXlhX
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [environmental-markets, federal-policy-tax]
+    focus: Academic interviews on environmental economics and carbon pricing.
+    perspective: Economist-led, favors market-based climate policy.
+    web_transcripts: false
+    relevance_filter: true
+  - id: epri-current
+    name: EPRI Current
+    hosts: []
+    publisher: EPRI
+    rss: https://feed.podbean.com/epricurrent/feed.xml
+    apple_id: 1675933233
+    spotify_url: null
+    youtube: null
+    website: https://epricurrent.podbean.com
+    tier: extended
+    access: open
+    pillars: [grid-fundamentals, reliability-resilience, generation]
+    focus: R&D affecting how power is made, moved and used.
+    perspective: Utility-funded research institute, technically strong and industry-aligned.
+    web_transcripts: false
+    relevance_filter: false
+  - id: everything-energy
+    name: Everything Energy
+    hosts: [Dan Hewitt]
+    publisher: International Energy Agency
+    rss: https://feeds.transistor.fm/everything-energy
+    apple_id: 1512991587
+    spotify_url: https://open.spotify.com/show/0vO151tF787AJKATkt4LCJ
+    youtube: https://www.youtube.com/@IeaOrg
+    website: https://www.iea.org/podcasts/everything-energy/
+    tier: extended
+    access: open
+    pillars: [demand-load-growth, oil-refined-products, natural-gas]
+    focus: IEA experts on global demand and fuel markets.
+    perspective: Intergovernmental agency presenting official positions.
+    web_transcripts: false
+    relevance_filter: true
+  - id: experts-only
+    name: Experts Only
+    hosts: []
+    publisher: CleanCapital
+    rss: https://api.riverside.com/hosting/E2roH2Yo.rss
+    apple_id: 1277844958
+    spotify_url: https://open.spotify.com/show/6ibwkZR41WsSY5AssY4vPV
+    youtube: https://www.youtube.com/@expertsonly
+    website: https://www.cleancapital.com/experts-only
+    tier: extended
+    access: open
+    pillars: [project-finance-development, federal-policy-tax, retail-affordability]
+    focus: Energy, finance and innovation interviews, including affordability.
+    perspective: Run by a clean energy investor.
+    web_transcripts: false
+    relevance_filter: false
+  - id: factor-this
+    name: Factor This
+    hosts: [Paul Gerke]
+    publisher: Factor This
+    rss: https://rss.buzzsprout.com/1977342.rss
+    apple_id: 1620424225
+    spotify_url: https://open.spotify.com/show/7KCxKg4yuGphEJQc7UhVan
+    youtube: https://www.youtube.com/@factorthismedia
+    website: https://factorthis.com/podcasts
+    tier: extended
+    access: open
+    pillars: [generation, storage-flexibility, project-finance-development, transmission-interconnection]
+    focus: Renewable energy trade news and interviews, with a weekly roundup.
+    perspective: Trade media with an industry-friendly, sponsor-supported view.
+    web_transcripts: false
+    relevance_filter: false
+  - id: frequency-band
+    name: Frequency Band
+    hosts: [Paul Dockery, Becky Robinson]
+    publisher: California ISO
+    rss: https://feeds.transistor.fm/frequency-band
+    apple_id: 1887688441
+    spotify_url: null
+    youtube: null
+    website: https://www.caiso.com/frequency-band-podcast
+    tier: extended
+    access: open
+    pillars: [wholesale-design, regional-markets, transmission-interconnection, capacity-adequacy, grid-fundamentals]
+    focus: CAISO on the physics, economics and governance of the Western grid.
+    perspective: The market operator's own voice, so it defends CAISO's designs.
+    web_transcripts: true
+    relevance_filter: false
+  - id: going-nuclear
+    name: Going Nuclear with Justin Huhn and Trevor Hall
+    hosts: [Justin Huhn, Trevor Hall]
+    publisher: Going Nuclear
+    rss: https://anchor.fm/s/aa38f4/podcast/rss
+    apple_id: 1660633132
+    spotify_url: https://open.spotify.com/show/6QAKNtCsXExOBKV8y6cwCu
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel, trading-risk]
+    focus: Uranium market signals, fuel supply and nuclear investing.
+    perspective: Investor hosts, bullish on uranium.
+    web_transcripts: false
+    relevance_filter: false
+  - id: green-giants
+    name: "Green Giants: Titans of Clean Energy Podcast"
+    hosts: [Wes Ashworth]
+    publisher: Wes Ashworth
+    rss: https://rss.buzzsprout.com/2277253.rss
+    apple_id: 1719286995
+    spotify_url: https://open.spotify.com/show/1iRMIsVABfgaUjNqhsG8r2
+    youtube: null
+    website: https://leegroupsearch.com/green-giants-podcast/
+    tier: extended
+    access: open
+    pillars: [generation, project-finance-development]
+    focus: Clean energy executives on nuclear, geothermal and utilities.
+    perspective: Tied to an executive search firm, so guests may be prospects or clients.
+    web_transcripts: false
+    relevance_filter: false
+  - id: grid-lock
+    name: Grid Lock
+    hosts: [Paul Moses]
+    publisher: Dr. Paul Moses
+    rss: https://api.riverside.com/hosting/bt4hp4Gw.rss
+    apple_id: 6793708698
+    spotify_url: null
+    youtube: null
+    website: https://www.mosesconsulting.net
+    tier: extended
+    access: open
+    pillars: [grid-fundamentals, reliability-resilience]
+    focus: An electrical engineering professor interviews grid experts on power quality and cooperatives.
+    perspective: Academic host with a consulting practice; several episodes cover non-US grids.
+    web_transcripts: false
+    relevance_filter: false
+  - id: gt-power-hour
+    name: GT Power Hour
+    hosts: []
+    publisher: GT Power Hour
+    rss: http://www.rorydsweeney.com/power-prose-blog?format=rss
+    apple_id: 1487568075
+    spotify_url: https://open.spotify.com/show/4TDKQhnoi5i7anqkkaFRxy
+    youtube: null
+    website: https://www.rorydsweeney.com/power-prose-blog/
+    tier: extended
+    access: open
+    pillars: [wholesale-design, regional-markets, regulation-institutions]
+    focus: Monthly news on organized US power markets, FERC and PJM; dormant archive, last episode 2022-05.
+    perspective: Backing not confirmed; reads as a trade-news digest.
+    web_transcripts: false
+    relevance_filter: false
+  - id: hydrocarbon-engineering
+    name: Hydrocarbon Engineering Podcast
+    hosts: []
+    publisher: Palladian Publications Ltd.
+    rss: https://feeds.transistor.fm/hydrocarbon-engineering-podcast
+    apple_id: 1791960261
+    spotify_url: https://open.spotify.com/show/7La6SSCXhrfwEZ0shBdcrs
+    youtube: null
+    website: https://www.hydrocarbonengineering.com/podcasts/
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Refining, petrochemical and gas processing professionals, with some market content.
+    perspective: Trade magazine, often operational and vendor-led.
+    web_transcripts: true
+    relevance_filter: true
+  - id: in-basin-observations
+    name: In-Basin Observations
+    hosts: []
+    publisher: Upright Digital
+    rss: https://anchor.fm/s/f4a87c68/podcast/rss
+    apple_id: 1574400057
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Daniel Energy Partners' oil service research from in-basin field trips.
+    perspective: Research firm marketing to oilfield service investors.
+    web_transcripts: false
+    relevance_filter: false
+  - id: know-power
+    name: Know Power
+    hosts: [Noha Sidhom, Mike Borgatti]
+    publisher: Noha Sidhom and Mike Borgatti
+    rss: https://feeds.captivate.fm/know-power/
+    apple_id: 1689676748
+    spotify_url: https://open.spotify.com/show/6oLx4Y0exReyWRf7LvJXit
+    youtube: null
+    website: https://knowpower.com
+    tier: extended
+    access: open
+    pillars: [regional-markets, wholesale-design, capacity-adequacy, regulation-institutions]
+    focus: Explains how power markets work, with guests such as PJM's Asim Haque; quiet since 2025-09.
+    perspective: Industry insiders with little editorial distance from guests.
+    web_transcripts: false
+    relevance_filter: false
+  - id: lets-talk-energy
+    name: Let's Talk Energy
+    hosts: [Noah Brenner]
+    publisher: Rystad Energy
+    rss: https://feed.pod.space/letstalkenergy
+    apple_id: 1831520791
+    spotify_url: https://open.spotify.com/show/0CmueIcbPEH2ks5ZCh0n5U
+    youtube: https://www.youtube.com/@Rystad.Energy
+    website: https://www.rystadenergy.com
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, demand-load-growth]
+    focus: Rystad analysts on oil, gas and data center power.
+    perspective: Consultancy promoting its data; global scope.
+    web_transcripts: false
+    relevance_filter: true
+  - id: local-energy-rules
+    name: Local Energy Rules
+    hosts: [John Farrell]
+    publisher: Institute for Local Self-Reliance
+    rss: https://feeds.transistor.fm/local-energy-rules
+    apple_id: 595698022
+    spotify_url: https://open.spotify.com/show/5c0yZRVKrhvFT0HsIM87xH
+    youtube: null
+    website: null
+    tier: extended
+    access: open
+    pillars: [retail-affordability, regulation-institutions, utilities-finance]
+    focus: Local power and utility accountability, such as cities trying to leave Duke Energy.
+    perspective: Advocacy group critical of monopoly utilities, a counterweight to trade group shows.
+    web_transcripts: false
+    relevance_filter: false
+  - id: navigating-the-grid
+    name: Navigating the Grid
+    hosts: []
+    publisher: Radian Generation
+    rss: https://anchor.fm/s/e5c5ced0/podcast/rss
+    apple_id: 1697573026
+    spotify_url: https://open.spotify.com/show/6atSbuVIA24iKebYb389ZW
+    youtube: https://www.youtube.com/@radiangen
+    website: https://radiangen.com/
+    tier: extended
+    access: open
+    pillars: [reliability-resilience, regulation-institutions, generation]
+    focus: Renewable asset operations, with NERC and transmission topics; latest 2026-05.
+    perspective: Asset services vendor marketing to owners.
+    web_transcripts: false
+    relevance_filter: false
+  - id: npm-interconnections
+    name: New Project Media (NPM) Interconnections
+    hosts: []
+    publisher: New Project Media
+    rss: https://rss.buzzsprout.com/1720229.rss
+    apple_id: 1555973538
+    spotify_url: https://open.spotify.com/show/54X1g7mvDxLwwtxwWLHmON
+    youtube: null
+    website: https://newprojectmedia.buzzsprout.com/
+    tier: extended
+    access: open
+    pillars: [project-finance-development, generation]
+    focus: Power, storage and data center developers, financiers and M&A insiders, with a US edition.
+    perspective: Deal-news publisher whose guests are market participants.
+    web_transcripts: false
+    relevance_filter: false
+  - id: nuclear-barbarians
+    name: Nuclear Barbarians
+    hosts: [Emmet Penney]
+    publisher: Emmet Penney
+    rss: https://feeds.simplecast.com/WKRJIZqi
+    apple_id: 1590198129
+    spotify_url: https://open.spotify.com/show/6UGiicfEnm7Id0nrK2LaJY
+    youtube: null
+    website: https://nuclearbarbarians.substack.com/podcast
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel, regulation-institutions, generation]
+    focus: Nuclear energy and industrial policy interviews.
+    perspective: Pro-build and pro-nuclear, with an industrial-policy slant.
+    web_transcripts: false
+    relevance_filter: false
+  - id: occam-edge
+    name: Occam Edge
+    hosts: []
+    publisher: Occam Edge
+    rss: https://rss.buzzsprout.com/2633191.rss
+    apple_id: 6795655123
+    spotify_url: null
+    youtube: null
+    website: http://www.occam-edge.com
+    tier: extended
+    access: open
+    pillars: [project-finance-development, transmission-interconnection, demand-load-growth]
+    focus: The gap between energy infrastructure capital and delivery, including bankability.
+    perspective: Advisory-style brand with only nine episodes, so its slant is unproven.
+    web_transcripts: false
+    relevance_filter: false
+  - id: odd-lots
+    name: Odd Lots
+    hosts: [Joe Weisenthal, Tracy Alloway]
+    publisher: Bloomberg
+    rss: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss
+    apple_id: 1056200096
+    spotify_url: https://open.spotify.com/show/1te7oSFyRVekxMBJUSethH
+    youtube: https://www.youtube.com/@BloombergPodcasts
+    website: https://bloomberg.com/podcasts/odd_lots
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas, demand-load-growth, trading-risk]
+    focus: General markets show with strong energy episodes, such as how electricity rates are set.
+    perspective: Bloomberg journalists with a curious, market-friendly framing.
+    web_transcripts: false
+    relevance_filter: true
+  - id: ogj-reenterprised
+    name: Oil & Gas Journal ReEnterprised
+    hosts: []
+    publisher: Endeavor Business Media
+    rss: https://feed.podbean.com/oilandgasjournal/feed.xml
+    apple_id: 1768339876
+    spotify_url: https://open.spotify.com/show/3WqKHckC2lECFFVGl9NZ0M
+    youtube: null
+    website: https://oilandgasjournal.podbean.com
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Oil & Gas Journal editors on refining, shale, the Permian and LNG.
+    perspective: Trade journal writing for the industry it covers.
+    web_transcripts: false
+    relevance_filter: false
+  - id: oies-podcast
+    name: Oxford Institute for Energy Studies Podcast
+    hosts: []
+    publisher: Oxford Institute for Energy Studies
+    rss: https://www.oxfordenergy.org/publication-category/podcast/feed/
+    apple_id: 1230521700
+    spotify_url: https://open.spotify.com/show/4hyJ9cEnVRimL0pbQ4UJZv
+    youtube: null
+    website: https://www.oxfordenergy.org/publication-topic/podcasts/
+    tier: extended
+    access: open
+    pillars: [natural-gas, oil-refined-products, environmental-markets, trading-risk]
+    focus: Oxford researchers on global gas, LNG and oil; the feed keeps only the latest 12 episodes.
+    perspective: Independent research institute with a non-US framing.
+    web_transcripts: false
+    relevance_filter: true
+  - id: people-in-power
+    name: People in Power
+    hosts: [Jason Fordney, Abigail Sawyer]
+    publisher: NewsData
+    rss: https://feeds.transistor.fm/newsdata-s-energy-west
+    apple_id: 1609965533
+    spotify_url: https://open.spotify.com/show/46ii1KtxCofX9XUmcu8ePZ
+    youtube: null
+    website: https://www.newsdata.com/
+    tier: extended
+    access: open
+    pillars: [regional-markets, wholesale-design, regulation-institutions]
+    focus: Western utility and regulatory leaders, strong on Western market history and choices.
+    perspective: Trade journalists from a subscription newsletter publisher.
+    web_transcripts: false
+    relevance_filter: false
+  - id: phases-and-stages
+    name: "Phases and Stages: The Texas Energy Story"
+    hosts: [Andy Uhler]
+    publisher: Energy Institute, University of Texas at Austin
+    rss: https://rss.libsyn.com/shows/598900/destinations/5210475.xml
+    apple_id: 1851588064
+    spotify_url: https://open.spotify.com/show/14oj8tsxxVXQJFBszel5Be
+    youtube: https://www.youtube.com/@utenergyinstitute
+    website: https://energy.utexas.edu/phases-and-stages-texas-energy-story
+    tier: extended
+    access: open
+    pillars: [regional-markets, generation, natural-gas, oil-refined-products]
+    focus: Reported series on the Texas energy system, 11 episodes so far.
+    perspective: University-backed journalism.
+    web_transcripts: false
+    relevance_filter: false
+  - id: pipeliners-podcast
+    name: Pipeliners Podcast
+    hosts: [Russel Treat]
+    publisher: Russel Treat
+    rss: https://rss.libsyn.com/shows/348149/destinations/2844245.xml
+    apple_id: 1310041506
+    spotify_url: null
+    youtube: null
+    website: https://pipelinepodcastnetwork.com/
+    tier: extended
+    access: open
+    pillars: [natural-gas, oil-refined-products, reliability-resilience]
+    focus: Weekly pipeline operations and regulation, including PHMSA updates.
+    perspective: Host runs a pipeline software company, so it leans operator-side.
+    web_transcripts: false
+    relevance_filter: false
+  - id: plma-dialogues
+    name: "PLMA: Load Management Dialogues"
+    hosts: []
+    publisher: PLMA
+    rss: https://rss.buzzsprout.com/278744.rss
+    apple_id: 1460064467
+    spotify_url: https://open.spotify.com/show/1iGuHPp5zPG0uTeT7DPtbM
+    youtube: null
+    website: https://plma.buzzsprout.com/
+    tier: extended
+    access: open
+    pillars: [storage-flexibility, demand-load-growth, retail-affordability]
+    focus: Practitioner views on load management and demand response.
+    perspective: Industry group that promotes load flexibility.
+    web_transcripts: false
+    relevance_filter: false
+  - id: powering-sustainable-ideas
+    name: Powering Sustainable Ideas
+    hosts: []
+    publisher: RBC Capital Markets
+    rss: https://feeds.captivate.fm/powering-sustainable-ideas/
+    apple_id: 1590581755
+    spotify_url: null
+    youtube: null
+    website: https://www.rbccm.com
+    tier: extended
+    access: open
+    pillars: [utilities-finance, project-finance-development, coal-nuclear-fuel]
+    focus: Investment bank leaders on nuclear, grids and data centers.
+    perspective: Sell-side bank view; includes UK topics.
+    web_transcripts: false
+    relevance_filter: true
+  - id: public-power-now
+    name: Public Power Now
+    hosts: []
+    publisher: American Public Power Association
+    rss: https://rss.buzzsprout.com/1452280.rss
+    apple_id: 1538014714
+    spotify_url: https://open.spotify.com/show/5UWxYRL4gSrDNZVTfm2VH6
+    youtube: null
+    website: https://www.publicpower.org/public-power-now
+    tier: extended
+    access: open
+    pillars: [utilities-finance, retail-affordability, transmission-interconnection]
+    focus: Public power executives on resource plans, finance and transmission.
+    perspective: Municipal utility trade group.
+    web_transcripts: false
+    relevance_filter: false
+  - id: redefining-energy
+    name: Redefining Energy
+    hosts: [Laurent Segalen, Gerard Reid]
+    publisher: Laurent Segalen and Gerard Reid
+    rss: https://www.spreaker.com/show/3170008/episodes/feed
+    apple_id: 1439197083
+    spotify_url: https://open.spotify.com/show/4FDIRo16s1C9Fpc9v1HyGi
+    youtube: null
+    website: https://redefining-energy.com/
+    tier: extended
+    access: open
+    pillars: [generation, storage-flexibility, project-finance-development]
+    focus: Two investment bankers on energy finance, markets and regulation.
+    perspective: European lens, pro-renewables, from hosts who work on energy deals.
+    web_transcripts: false
+    relevance_filter: true
+  - id: resources-radio
+    name: Resources Radio
+    hosts: [Kristin Hayes, Daniel Raimi]
+    publisher: Resources for the Future
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:549843489/sounds.rss
+    apple_id: 1445582279
+    spotify_url: https://open.spotify.com/show/6fghi2TGef8cuPP9jEjZKg
+    youtube: https://www.youtube.com/@ResourcesftFuture
+    website: https://www.resources.org/resources-radio/
+    tier: extended
+    access: open
+    pillars: [environmental-markets, federal-policy-tax, retail-affordability, regulation-institutions]
+    focus: Research interviews on electricity prices, climate policy and data center flexibility.
+    perspective: Economics think tank that leans toward market-based policy.
+    web_transcripts: false
+    relevance_filter: true
+  - id: rto-insider-daily
+    name: RTO Insider Daily Headlines
+    hosts: []
+    publisher: RTO Insider
+    rss: https://podcast.rtoinsider.com/podcast/daily/feed.xml
+    apple_id: 6802372836
+    spotify_url: https://open.spotify.com/show/3LiauWXUgruTzd7CXYH6D7
+    youtube: null
+    website: https://www.rtoinsider.com/daily-headlines/
+    tier: extended
+    access: open
+    pillars: [regional-markets, wholesale-design, regulation-institutions, capacity-adequacy]
+    focus: Three-minute weekday headlines across every RTO plus FERC and NERC; a news signal only.
+    perspective: Subscription trade press promoting its articles; the feed keeps only 20 episodes.
+    web_transcripts: false
+    relevance_filter: false
+  - id: schweitzer-drive
+    name: Schweitzer Drive
+    hosts: [Dave Whitehead]
+    publisher: Schweitzer Engineering Laboratories
+    rss: https://rss.libsyn.com/shows/291047/destinations/2278295.xml
+    apple_id: 1527481570
+    spotify_url: https://open.spotify.com/show/0TabGmHqo3Xcl8OiEQt013
+    youtube: null
+    website: https://schweitzerdrive.libsyn.com/website
+    tier: extended
+    access: open
+    pillars: [grid-fundamentals, reliability-resilience]
+    focus: Grid protection and power system engineering, useful for technical fundamentals.
+    perspective: Relay manufacturer's company show.
+    web_transcripts: false
+    relevance_filter: false
+  - id: semianalysis-weekly
+    name: SemiAnalysis Weekly
+    hosts: [Jordan Nanos, Doug O'Laughlin]
+    publisher: SemiAnalysis
+    rss: https://anchor.fm/s/10fbee758/podcast/rss
+    apple_id: 1877544643
+    spotify_url: null
+    youtube: https://www.youtube.com/@SemiAnalysis
+    website: https://rss.com/podcasts/semianalysis-weekly
+    tier: extended
+    access: open
+    pillars: [demand-load-growth, capacity-adequacy, regional-markets, data-analytics]
+    focus: Bottom-up data center analysis that reaches grid detail, such as PJM capacity modeling.
+    perspective: Semiconductor research firm selling to AI investors, so it sees power through compute demand.
+    web_transcripts: false
+    relevance_filter: true
+  - id: smartermarkets
+    name: SmarterMarkets
+    hosts: []
+    publisher: Abaxx Technologies Inc.
+    rss: https://feed.podbean.com/smartermarkets/feed.xml
+    apple_id: 1541404399
+    spotify_url: https://open.spotify.com/show/2EXhvCQW0IEIDdCWik66tA
+    youtube: https://www.youtube.com/@smartermarkets
+    website: https://www.smartermarkets.media/
+    tier: extended
+    access: open
+    pillars: [environmental-markets, trading-risk, natural-gas]
+    focus: Commodity and capital market insiders on energy, carbon and market structure.
+    perspective: Run by an exchange technology company with a commercial stake in market structure.
+    web_transcripts: false
+    relevance_filter: true
+  - id: solar-maverick
+    name: Solar Maverick Podcast
+    hosts: [Benoy Thanjan]
+    publisher: Benoy Thanjan
+    rss: https://feed.podbean.com/solarmaverick/feed.xml
+    apple_id: 1441876259
+    spotify_url: https://open.spotify.com/show/3T0E57gGrigys11jHVg2rc
+    youtube: null
+    website: https://solarmaverick.podbean.com
+    tier: extended
+    access: open
+    pillars: [project-finance-development, generation]
+    focus: Solar and storage development and finance from an insider's view.
+    perspective: Host works in solar development, so it is pro-solar.
+    web_transcripts: false
+    relevance_filter: false
+  - id: suncast
+    name: SunCast
+    hosts: [Nico Johnson]
+    publisher: Nico Johnson
+    rss: https://feeds.captivate.fm/suncast/
+    apple_id: 1045871373
+    spotify_url: https://open.spotify.com/show/393EtixYJ7mvRZA7fwei8o
+    youtube: https://www.youtube.com/c/SunCastMedia
+    website: https://mysuncast.com/suncast-episodes
+    tier: extended
+    access: open
+    pillars: [generation, storage-flexibility, project-finance-development]
+    focus: Interviews with solar and storage leaders on deployment and policy.
+    perspective: Pro-solar industry media.
+    web_transcripts: false
+    relevance_filter: false
+  - id: switched-on
+    name: Switched On
+    hosts: [Dana Perkins, Tom Rowlands-Rees]
+    publisher: BloombergNEF
+    rss: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/01a10738-3608-4dec-883c-ae3c00026b36/6d114f63-833d-4b78-bbf5-ae3c00026b44/podcast.rss
+    apple_id: 1469286286
+    spotify_url: https://open.spotify.com/show/5P3uXhpfC8kSLVCRRkgGnj
+    youtube: null
+    website: https://www.bnef.com/
+    tier: extended
+    access: open
+    pillars: [generation, storage-flexibility, demand-load-growth, environmental-markets]
+    focus: BNEF analysts on their own research, including gas turbines and data centers.
+    perspective: Paid research provider promoting its notes, transition-minded.
+    web_transcripts: false
+    relevance_filter: true
+  - id: td-world-live
+    name: T&D World Live
+    hosts: []
+    publisher: Endeavor Business Media
+    rss: https://feed.podbean.com/tanddworld/feed.xml
+    apple_id: 1792297709
+    spotify_url: https://open.spotify.com/show/6YlVcE11rsqNBBduQGAdjQ
+    youtube: https://www.youtube.com/channel/UCD6JFCCOwOPu2v-KBcww_qw
+    website: https://www.tdworld.com/podcasts
+    tier: extended
+    access: open
+    pillars: [transmission-interconnection, reliability-resilience, demand-load-growth]
+    focus: Utility professionals on power delivery, who pays for grid growth, and data centers.
+    perspective: Trade magazine with some sponsored episodes.
+    web_transcripts: false
+    relevance_filter: true
+  - id: big-switch
+    name: The Big Switch
+    hosts: [Melissa Lott]
+    publisher: Center on Global Energy Policy, Columbia University
+    rss: https://rss.libsyn.com/shows/351275/destinations/2870417.xml
+    apple_id: 1571177675
+    spotify_url: https://open.spotify.com/show/3wgqiNgOydzUFD4Mb3M1KU
+    youtube: https://www.youtube.com/channel/UC5vAhRqHufSZNB9coZG5t6Q
+    website: http://thebigswitch.libsyn.com/
+    tier: extended
+    access: open
+    pillars: [storage-flexibility, grid-fundamentals, generation]
+    focus: Explainer seasons on rebuilding energy systems; dormant archive, last episode 2024-03.
+    perspective: Academic host, pro-decarbonization, aimed at learners.
+    web_transcripts: false
+    relevance_filter: false
+  - id: coal-trader
+    name: The Coal Trader
+    hosts: [Matt Warder, Joe Aldina]
+    publisher: Clear Commodity Network
+    rss: https://anchor.fm/s/107bd6714/podcast/rss
+    apple_id: 1829483385
+    spotify_url: null
+    youtube: null
+    website: https://clearcommodity.net/
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel, trading-risk]
+    focus: Thermal and met coal pricing and trade from industry veterans.
+    perspective: Commodity media network whose hosts come from the trade.
+    web_transcripts: false
+    relevance_filter: false
+  - id: data-center-frontier
+    name: The Data Center Frontier Show
+    hosts: [Matt Vincent]
+    publisher: Endeavor Business Media
+    rss: https://feed.podbean.com/thedatacenterfrontiershow/feed.xml
+    apple_id: 1696782356
+    spotify_url: https://open.spotify.com/show/5qxWrsglkwyOXVGzjBbZzO
+    youtube: https://www.youtube.com/@datacenterfrontier5212
+    website: https://thedatacenterfrontiershow.podbean.com/
+    tier: extended
+    access: open
+    pillars: [demand-load-growth]
+    focus: Data center trade show useful for load growth and on-site power.
+    perspective: Trade media; some episodes are sponsored.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-desk
+    name: The Energy Desk
+    hosts: []
+    publisher: Mobius Risk Group
+    rss: https://api.riverside.fm/hosting/jfugdkPS.rss
+    apple_id: 1764128493
+    spotify_url: https://open.spotify.com/show/16ltovqTYNctSGimlQm3Ju
+    youtube: null
+    website: https://www.mobiusriskgroup.com/podcast
+    tier: extended
+    access: open
+    pillars: [trading-risk, natural-gas, oil-refined-products]
+    focus: Market briefing on fundamentals, pricing and risk; latest 2026-08, so it may be paused.
+    perspective: Risk consultancy marketing to energy buyers.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-flux
+    name: The Energy Flux podcast
+    hosts: [Seb Kennedy]
+    publisher: Energy Flux
+    rss: https://api.riverside.fm/hosting/BG3NnpGu.rss
+    apple_id: 1795806284
+    spotify_url: https://open.spotify.com/show/45u2QbOOtfXDwLZ6oDyvuW
+    youtube: null
+    website: https://www.energyflux.news/
+    tier: extended
+    access: partial
+    pillars: [natural-gas, trading-risk]
+    focus: Critical analysis of natural gas and LNG, relevant to US exporters.
+    perspective: Independent newsletter writer, skeptical of LNG hype; 8 of 18 items point to paid content.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-pragmatist
+    name: The Energy Pragmatist
+    hosts: [Amy Miller, Ben West]
+    publisher: PRAGMA Energy
+    rss: https://anchor.fm/s/101158360/podcast/rss
+    apple_id: 1804320227
+    spotify_url: null
+    youtube: null
+    website: https://www.pragma-energy.com/
+    tier: extended
+    access: open
+    pillars: [project-finance-development, oil-refined-products, natural-gas]
+    focus: Oil and gas leaders and private capital, including GP-led energy deals.
+    perspective: Consultancy-run and pro-oil-and-gas.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-transition-show
+    name: The Energy Transition Show with Chris Nelder
+    hosts: [Chris Nelder]
+    publisher: XE Network
+    rss: https://feeds.feedburner.com/TheEnergyTransitionShow
+    apple_id: 1042713378
+    spotify_url: https://open.spotify.com/show/0KREPYRAQorrSYIedTnBel
+    youtube: null
+    website: https://xenetwork.org/ets/
+    tier: extended
+    access: partial
+    pillars: [grid-fundamentals, generation, storage-flexibility]
+    focus: Technically deep interviews across grid, generation and fuels.
+    perspective: Member-funded; the site reserves full episodes and transcripts for members, so public audio runs shorter.
+    web_transcripts: false
+    relevance_filter: false
+  - id: green-blueprint
+    name: The Green Blueprint
+    hosts: [Lara Pierpoint]
+    publisher: Latitude Media
+    rss: https://feeds.megaphone.fm/carboncopy
+    apple_id: 1593203014
+    spotify_url: https://open.spotify.com/show/6EMtQqUCZLBwS8FCC2g07e
+    youtube: https://www.youtube.com/@LatitudeMediaInc
+    website: https://www.latitudemedia.com/podcasts/
+    tier: extended
+    access: open
+    pillars: [generation, project-finance-development]
+    focus: Founders and investors scaling clean energy, on the former Carbon Copy feed.
+    perspective: Startup-friendly and sponsored; it re-runs at least one Critical Capital episode.
+    web_transcripts: false
+    relevance_filter: true
+  - id: hc-commodities
+    name: The HC Commodities Podcast
+    hosts: [Paul Chapman]
+    publisher: HC Group
+    rss: https://feeds.simplecast.com/QXaWSc4o
+    apple_id: 1512721188
+    spotify_url: https://open.spotify.com/show/30yYeZ11BgDxkHPJvIthFe
+    youtube: https://www.youtube.com/c/HCInsider
+    website: https://www.hcgroup.global/
+    tier: extended
+    access: open
+    pillars: [trading-risk, natural-gas, oil-refined-products]
+    focus: One-on-one talks with commodity traders, including power and gas.
+    perspective: Commodity-sector group with close access to the trading floor.
+    web_transcripts: false
+    relevance_filter: true
+  - id: main-column
+    name: The Main Column
+    hosts: []
+    publisher: Hydrocarbon Processing
+    rss: https://feeds.blubrry.com/feeds/themaincolumn.xml
+    apple_id: 1491355879
+    spotify_url: https://open.spotify.com/show/6nwWfGp2ugN5ZISUBAioAJ
+    youtube: null
+    website: https://podcast.show/themaincolumn/
+    tier: extended
+    access: open
+    pillars: [oil-refined-products]
+    focus: One of the few shows on refining and gas processing.
+    perspective: Trade magazine; many recent episodes are vendor technology features.
+    web_transcripts: false
+    relevance_filter: true
+  - id: petronerds
+    name: The PetroNerds Podcast
+    hosts: []
+    publisher: The PetroNerds Podcast
+    rss: https://petronerds.com/feed/podcast/
+    apple_id: 1551192680
+    spotify_url: https://open.spotify.com/show/0RTxe0wNx12E6pSTUgzHYP
+    youtube: https://www.youtube.com/channel/UCHPx_sYrXJ1LmK__fXjWPfA
+    website: https://petronerds.com/podcast-2/
+    tier: extended
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Long discussions of oil, diesel and gas markets and geopolitics.
+    perspective: Independent oil market commentators with a pro-hydrocarbon tilt.
+    web_transcripts: false
+    relevance_filter: false
+  - id: uptime-wind
+    name: The Uptime Wind Energy Podcast
+    hosts: [Allen Hall, Rosemary Barnes]
+    publisher: Weather Guard Lightning Tech
+    rss: https://weatherguardwind.com/feed/podcast
+    apple_id: 1504249857
+    spotify_url: https://open.spotify.com/show/3ltsVGHBNlefwiF2NzEFUv
+    youtube: null
+    website: https://weatherguardwind.com
+    tier: extended
+    access: open
+    pillars: [generation]
+    focus: Wind energy operations and technology from practitioners.
+    perspective: Company show from a wind blade protection vendor.
+    web_transcripts: true
+    relevance_filter: false
+  - id: titans-of-nuclear
+    name: Titans Of Nuclear
+    hosts: [Bret Kugelmass]
+    publisher: Energy Impact Center
+    rss: https://rss.libsyn.com/shows/107828/destinations/585143.xml
+    apple_id: 1331598443
+    spotify_url: https://open.spotify.com/show/0HWsEdbyLQEjNHHk625hWP
+    youtube: null
+    website: https://www.titansofnuclear.com/
+    tier: extended
+    access: open
+    pillars: [coal-nuclear-fuel, generation]
+    focus: Largest interview archive on nuclear technology and economics; dormant, last episode 2024-10.
+    perspective: Host founded a nuclear developer, so it is firmly pro-nuclear.
+    web_transcripts: false
+    relevance_filter: false
+  - id: tortoise-quicktake
+    name: Tortoise Capital QuickTake Podcasts
+    hosts: []
+    publisher: Tortoise Capital
+    rss: https://feeds.simplecast.com/lVSYQ1b_
+    apple_id: 1042052904
+    spotify_url: https://open.spotify.com/show/78xPCzxDUOlqnCabkdJHQl
+    youtube: null
+    website: https://podcasts.tortoiseecofin.com/
+    tier: extended
+    access: open
+    pillars: [natural-gas, utilities-finance, oil-refined-products, project-finance-development]
+    focus: Short investor updates on energy infrastructure, oil and power demand.
+    perspective: Asset manager commentary tied to its funds.
+    web_transcripts: false
+    relevance_filter: true
+  - id: transmission-modo
+    name: Transmission
+    hosts: [Ed Porter]
+    publisher: Modo Energy
+    rss: https://fast.wistia.com/channels/vtx0dp52da/rss
+    apple_id: 1613338951
+    spotify_url: https://open.spotify.com/show/72xGXuV2vYokrR0jQGEcfU
+    youtube: https://www.youtube.com/@modoenergy
+    website: https://modoenergy.com/transmission-podcast
+    tier: extended
+    access: open
+    pillars: [storage-flexibility, trading-risk, wholesale-design, regional-markets]
+    focus: Battery revenues and power market dynamics, not US transmission; filter for ERCOT and US episodes.
+    perspective: Battery analytics vendor; recent episodes are mostly European and the feed lists some twice.
+    web_transcripts: false
+    relevance_filter: true
+  - id: with-great-power
+    name: With Great Power
+    hosts: []
+    publisher: GridX and Latitude Studios
+    rss: https://feeds.simplecast.com/_NR1_RZa
+    apple_id: 1653296244
+    spotify_url: https://open.spotify.com/show/2CoX6RLcB0Eh5pcyfCON0T
+    youtube: null
+    website: https://with-great-power.simplecast.com
+    tier: extended
+    access: open
+    pillars: [retail-affordability, utilities-finance, grid-fundamentals]
+    focus: People building the future grid, recently on utility bills and affordability.
+    perspective: Branded show from GridX, a utility billing vendor.
+    web_transcripts: false
+    relevance_filter: false
+  # Watch tier
+  - id: accelerating-energy
+    name: "Accelerating Energy: Powering Business Through the Energy Transition"
+    hosts: [Ken Irvin]
+    publisher: Sidley Austin LLP
+    rss: https://rss.buzzsprout.com/2276624.rss
+    apple_id: 1717481984
+    spotify_url: https://open.spotify.com/show/4z680Gxx0dvl6S2mtqZj9n
+    youtube: null
+    website: https://www.sidley.com
+    tier: watch
+    access: open
+    pillars: [project-finance-development, demand-load-growth]
+    focus: Energy lawyers on large-load policy, FERC and PJM; small but on point.
+    perspective: Law firm marketing to energy clients.
+    web_transcripts: false
+    relevance_filter: false
+  - id: advanced-nuclear-ucan
+    name: Advanced Nuclear, the Official Podcast of UCAN Power
+    hosts: []
+    publisher: UCAN Power
+    rss: https://media.rss.com/ucanpowerorgpodcast/feed.xml
+    apple_id: 1802398245
+    spotify_url: https://open.spotify.com/show/2GQlDedfR6ElKnsgy4yrnE
+    youtube: null
+    website: https://ucanpower.org/podcast/
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel, federal-policy-tax]
+    focus: Advanced nuclear policy and deployment.
+    perspective: Pro-nuclear advocacy group.
+    web_transcripts: false
+    relevance_filter: false
+  - id: allstream-insiders
+    name: Allstream Insiders
+    hosts: [Efrain Garcia]
+    publisher: Allstream Energy
+    rss: https://anchor.fm/s/10ed0bab0/podcast/rss
+    apple_id: 1799169377
+    spotify_url: https://open.spotify.com/show/0cE0St89GYaf4dYgkZGDpa
+    youtube: null
+    website: https://allstreaminsiders.com/
+    tier: watch
+    access: open
+    pillars: [natural-gas, oil-refined-products]
+    focus: Monthly oil and gas news roundup with a midstream focus.
+    perspective: Company-run show, so expect an industry-friendly view.
+    web_transcripts: false
+    relevance_filter: false
+  - id: at-any-rate
+    name: At Any Rate
+    hosts: []
+    publisher: J.P. Morgan Research
+    rss: https://feed.podbean.com/atanyrate/feed.xml
+    apple_id: 1481423053
+    spotify_url: null
+    youtube: null
+    website: https://jpmorgan.com/global/research
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas, trading-risk]
+    focus: Recurring Global Commodities segment on oil and gas prices.
+    perspective: Sell-side bank research; the feed keeps only 100 episodes.
+    web_transcripts: false
+    relevance_filter: true
+  - id: atomically-speaking
+    name: Atomically Speaking
+    hosts: []
+    publisher: Nuclear Energy and National Security Coalition
+    rss: https://media.rss.com/nensc-podcast/feed.xml
+    apple_id: 1830329446
+    spotify_url: https://open.spotify.com/show/4DBH6wiAszhzo1pfpcmJNG
+    youtube: null
+    website: https://rss.com/podcasts/nensc-podcast
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel, federal-policy-tax]
+    focus: Nuclear energy and national security policy, including plant restarts.
+    perspective: Pro-nuclear coalition.
+    web_transcripts: false
+    relevance_filter: false
+  - id: baker-briefing
+    name: Baker Briefing
+    hosts: []
+    publisher: Rice University's Baker Institute for Public Policy
+    rss: https://feed.podbean.com/bakerbriefing/feed.xml
+    apple_id: 1668671313
+    spotify_url: https://open.spotify.com/show/1HLgLgaZDq5zmssZv2BVXk
+    youtube: https://www.youtube.com/user/bakerinstitute
+    website: https://bakerbriefing.podbean.com
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, federal-policy-tax]
+    focus: Think-tank briefings with occasional energy episodes, such as Venezuelan oil.
+    perspective: Houston university think tank.
+    web_transcripts: false
+    relevance_filter: true
+  - id: battery-insiders
+    name: Battery Insiders
+    hosts: [Simon Engelke]
+    publisher: Battery Associates
+    rss: https://anchor.fm/s/415260e8/podcast/rss
+    apple_id: 1558821769
+    spotify_url: https://open.spotify.com/show/5c08SzuQiMtIWfgWSEr9uX
+    youtube: null
+    website: https://www.batteryinsiders.com/
+    tier: watch
+    access: open
+    pillars: [storage-flexibility]
+    focus: Battery founders on cells, storage, raw materials and policy; latest 2026-08.
+    perspective: Consultancy-run, global and supply-side rather than US markets.
+    web_transcripts: false
+    relevance_filter: true
+  - id: behind-the-meter-mpsc
+    name: "Behind the Meter: An MPSC Podcast"
+    hosts: []
+    publisher: Michigan Public Service Commission
+    rss: https://rss.buzzsprout.com/2549921.rss
+    apple_id: 1800217998
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [regulation-institutions, retail-affordability]
+    focus: A state regulator's own show on affordability and regulatory process.
+    perspective: Official agency voice.
+    web_transcripts: false
+    relevance_filter: true
+  - id: between-two-cacti
+    name: Between Two Cacti
+    hosts: [Brian Korgel]
+    publisher: Energy Institute, University of Texas at Austin
+    rss: https://rss.libsyn.com/shows/618235/destinations/5391865.xml
+    apple_id: 1896062252
+    spotify_url: https://open.spotify.com/show/6KPmAhhbDAZvvn9Ui0SlXD
+    youtube: https://www.youtube.com/@utenergyinstitute
+    website: https://energy.utexas.edu/between-two-cacti
+    tier: watch
+    access: open
+    pillars: [regional-markets, generation, demand-load-growth]
+    focus: UT Energy Institute's director talks with energy sector leaders in Austin.
+    perspective: University show, new in 2026, so its value is unproven.
+    web_transcripts: false
+    relevance_filter: false
+  - id: big-digital-energy
+    name: Big Digital Energy
+    hosts: [Chuck Yates, Mark Meyer, Kirk Coburn]
+    publisher: collide. (Digital Wildcatters)
+    rss: https://feeds.transistor.fm/big-digital-energy
+    apple_id: 1540898594
+    spotify_url: https://open.spotify.com/show/0YfbnABMudeJ3nx4inMMcL
+    youtube: null
+    website: https://collide.io
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Weekly oil and gas news banter, including M&A.
+    perspective: Insider commentary from an oil and gas media community, more opinion than analysis.
+    web_transcripts: false
+    relevance_filter: false
+  - id: big-take
+    name: Big Take
+    hosts: [K. Oanh Ha, David Gura, Sarah Holder]
+    publisher: Bloomberg
+    rss: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/825d4e29-b616-46f4-afd7-ae2b0013005c/8b1dd624-a026-43e9-8b57-ae2b00130066/podcast.rss
+    apple_id: 1578096201
+    spotify_url: https://open.spotify.com/show/3xau7gwFqr29suMARYPkww
+    youtube: null
+    website: http://www.bloomberg.com/
+    tier: watch
+    access: open
+    pillars: [retail-affordability, demand-load-growth, oil-refined-products]
+    focus: Bloomberg's daily narrative show; keep power bill, data center and oil episodes.
+    perspective: Newsroom reporting for a general business audience.
+    web_transcripts: false
+    relevance_filter: true
+  - id: business-breakdowns
+    name: Business Breakdowns
+    hosts: []
+    publisher: Colossus
+    rss: https://feeds.megaphone.fm/breakdowns
+    apple_id: 1559120677
+    spotify_url: https://open.spotify.com/show/417NPBWqtMbDU0FlWZTRDC
+    youtube: https://www.youtube.com/@joincolossus
+    website: https://www.joincolossus.com/episodes
+    tier: watch
+    access: open
+    pillars: [utilities-finance, generation, natural-gas, oil-refined-products]
+    focus: Company teardowns, useful as primers on Vistra, NextEra, Siemens Energy and CNX.
+    perspective: Investor-pitch framing; guests often own the stock.
+    web_transcripts: false
+    relevance_filter: true
+  - id: carbon-exposure
+    name: Carbon Exposure
+    hosts: []
+    publisher: Carbon Exposure
+    rss: https://anchor.fm/s/eacef7d0/podcast/rss
+    apple_id: 1795424679
+    spotify_url: null
+    youtube: null
+    website: https://www.carbonexposureproject.com
+    tier: watch
+    access: open
+    pillars: [environmental-markets]
+    focus: How carbon trades, such as whether it behaves like a commodity or a bond.
+    perspective: Made by carbon market participants.
+    web_transcripts: false
+    relevance_filter: true
+  - id: carbon-market-conversations
+    name: "Carbon Market Conversations: A Podcast by ICAP"
+    hosts: []
+    publisher: International Carbon Action Partnership
+    rss: https://icapsecretariatpodcast.podomatic.com/rss2.xml
+    apple_id: 1741546916
+    spotify_url: https://open.spotify.com/show/0J0VHCNrinIVMokH2X6MPw
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [environmental-markets]
+    focus: Emissions trading design, with lessons for US programs.
+    perspective: Partnership of governments that run carbon markets.
+    web_transcripts: false
+    relevance_filter: true
+  - id: chuck-yates
+    name: Chuck Yates Got A Job
+    hosts: [Chuck Yates]
+    publisher: collide. (Digital Wildcatters)
+    rss: https://feeds.transistor.fm/chuck-yates-needs-a-job
+    apple_id: 1536448009
+    spotify_url: https://open.spotify.com/show/4nNGHRuGBSAGsb9jAf14LZ
+    youtube: https://www.youtube.com/channel/UCvwkhwbzXsHMZLCKyO2LcYw
+    website: https://cynaj.collide.io
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas, project-finance-development]
+    focus: Informal oil and gas insider conversations, mixed with careers and AI topics.
+    perspective: Former energy investor, pro-industry and promotional of the collide community.
+    web_transcripts: false
+    relevance_filter: true
+  - id: clean-power-hour
+    name: Clean Power Hour
+    hosts: [Tim Montague, John Weaver]
+    publisher: Tim Montague, John Weaver
+    rss: https://rss.buzzsprout.com/1765472.rss
+    apple_id: 1582667621
+    spotify_url: https://open.spotify.com/show/4QpRZoiYIV72ZNz7hTYX0W
+    youtube: https://www.youtube.com/@cleanpowerhour
+    website: https://cleanpowerhour.com/episodes/
+    tier: watch
+    access: open
+    pillars: [generation, storage-flexibility, project-finance-development]
+    focus: Commercial solar, storage and microgrid interviews.
+    perspective: Pro-solar hosts from the trade.
+    web_transcripts: false
+    relevance_filter: false
+  - id: climate-rising
+    name: Climate Rising
+    hosts: []
+    publisher: Harvard Business School Business & Environment Initiative
+    rss: https://feeds.megaphone.fm/TPG7476737324
+    apple_id: 1482781075
+    spotify_url: https://open.spotify.com/show/1HdsWBxHggXj7WdhoWfd3k
+    youtube: null
+    website: https://www.hbs.edu/environment/podcast
+    tier: watch
+    access: open
+    pillars: [environmental-markets, project-finance-development]
+    focus: How businesses respond to climate change, with occasional energy items.
+    perspective: Business school framing, mostly corporate strategy.
+    web_transcripts: false
+    relevance_filter: true
+  - id: complex-systems
+    name: Complex Systems with Patrick McKenzie (patio11)
+    hosts: [Patrick McKenzie]
+    publisher: Patrick McKenzie
+    rss: https://feeds.transistor.fm/complex-systems-with-patrick-mckenzie-patio11
+    apple_id: 1753399812
+    spotify_url: https://open.spotify.com/show/3Mos4VE3figVXleHDqfXOH
+    youtube: null
+    website: https://www.complexsystemspodcast.com/
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals]
+    focus: Explains how systems work; keep the grid economics and AI power episodes.
+    perspective: Tech and finance generalist, not an energy specialist.
+    web_transcripts: true
+    relevance_filter: true
+  - id: conversations-with-tyler
+    name: Conversations with Tyler
+    hosts: [Tyler Cowen]
+    publisher: Mercatus Center
+    rss: https://rss.libsyn.com/shows/137081/destinations/850607.xml
+    apple_id: 983795625
+    spotify_url: null
+    youtube: null
+    website: https://www.conversationswithtyler.com
+    tier: watch
+    access: open
+    pillars: [trading-risk, natural-gas]
+    focus: Kept for the John Arnold episode on trading and energy.
+    perspective: Market-oriented economist at a free-market research center.
+    web_transcripts: false
+    relevance_filter: true
+  - id: critical-mass
+    name: Critical Mass
+    hosts: []
+    publisher: null
+    rss: null
+    apple_id: null
+    spotify_url: https://open.spotify.com/show/0hROVvv9BoJnzsYZVPpKVT
+    youtube: null
+    website: null
+    tier: watch
+    access: spotify-exclusive
+    pillars: [coal-nuclear-fuel, trading-risk]
+    focus: Long-form talks on nuclear energy, geopolitics and uranium as an asset class.
+    perspective: Investor-leaning; publisher not confirmed and no open feed was found.
+    web_transcripts: false
+    relevance_filter: true
+  - id: data-center-counsel
+    name: Data Center Counsel
+    hosts: [Jared Berg, Bryan Clark]
+    publisher: Bracewell
+    rss: https://feeds.cohostpodcasting.com/ZMZUAA5D
+    apple_id: 1873059098
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, project-finance-development, regulation-institutions]
+    focus: Law of large-load projects, including FERC issues and financeable structures; latest 2026-06.
+    perspective: Law firm marketing to data center developers.
+    web_transcripts: false
+    relevance_filter: false
+  - id: data-center-richness
+    name: Data Center Richness
+    hosts: [Rich Miller]
+    publisher: Rich Miller
+    rss: https://rss.libsyn.com/shows/570070/destinations/4932555.xml
+    apple_id: 1806129744
+    spotify_url: null
+    youtube: https://www.youtube.com/@DataCenterRichness
+    website: https://datacenter.libsyn.com
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, transmission-interconnection]
+    focus: Data center industry show, best on speed to power.
+    perspective: Veteran trade journalist close to the industry.
+    web_transcripts: false
+    relevance_filter: true
+  - id: datacenterhawk
+    name: datacenterHawk
+    hosts: []
+    publisher: datacenterHawk
+    rss: https://anchor.fm/s/8bc316e0/podcast/rss
+    apple_id: 1367207055
+    spotify_url: https://open.spotify.com/show/4XbizLxptwmlJ68qMg76aR
+    youtube: https://www.youtube.com/c/datacenterHawk
+    website: https://www.datacenterhawk.com
+    tier: watch
+    access: open
+    pillars: [demand-load-growth]
+    focus: Data center market analytics, useful for load location and timing.
+    perspective: Data vendor promoting its market reports.
+    web_transcripts: false
+    relevance_filter: true
+  - id: dcd-zero-downtime
+    name: "DCD Zero Downtime: The Bi-Weekly Data Center Show"
+    hosts: []
+    publisher: DatacenterDynamics
+    rss: https://anchor.fm/s/7d6b7a10/podcast/rss
+    apple_id: 1607349232
+    spotify_url: https://open.spotify.com/show/0bghTSNNUUOsIKJkDVPOUi
+    youtube: null
+    website: https://www.datacenterdynamics.com/en/podcasts/zero-downtime/
+    tier: watch
+    access: open
+    pillars: [demand-load-growth]
+    focus: Data center trade show, useful only for power episodes.
+    perspective: Trade media.
+    web_transcripts: false
+    relevance_filter: true
+  - id: digital-innovations-oil-gas
+    name: Digital Innovations in Oil and Gas with Geoffrey Cann
+    hosts: [Geoffrey Cann]
+    publisher: Geoffrey Cann
+    rss: https://anchor.fm/s/117f48a7c/podcast/rss
+    apple_id: 1196314462
+    spotify_url: https://open.spotify.com/show/2Yr7qXy2Wd27zRe59rR1tj
+    youtube: null
+    website: https://geoffreycann.com/broadcast
+    tier: watch
+    access: open
+    pillars: [data-analytics, oil-refined-products]
+    focus: Digital technology in oil and gas, a rare data and analytics angle.
+    perspective: Consultant promoting digital adoption.
+    web_transcripts: false
+    relevance_filter: false
+  - id: direct-current
+    name: Direct Current - An Energy.gov Podcast
+    hosts: []
+    publisher: U.S. Department of Energy
+    rss: https://feeds.transistor.fm/direct-current-an-energy-gov-podcast
+    apple_id: 1110797865
+    spotify_url: null
+    youtube: null
+    website: https://www.energy.gov/podcasts/direct-current-energygov-podcast
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals, generation, federal-policy-tax]
+    focus: DOE's general-audience energy stories; dormant archive, last episode 2025-01.
+    perspective: Official government communications.
+    web_transcripts: true
+    relevance_filter: true
+  - id: dwarkesh
+    name: Dwarkesh Podcast
+    hosts: [Dwarkesh Patel]
+    publisher: Dwarkesh Patel
+    rss: https://api.substack.com/feed/podcast/69345.rss
+    apple_id: 1516093381
+    spotify_url: https://open.spotify.com/show/4JH4tybY1zX6e5hjCwU6gF
+    youtube: https://www.youtube.com/@DwarkeshPatel
+    website: https://www.dwarkesh.com/podcast
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, demand-load-growth, generation]
+    focus: Long interviews; keep the small energy set, such as Daniel Yergin and Casey Handmer.
+    perspective: AI-centered generalist.
+    web_transcripts: true
+    relevance_filter: true
+  - id: energized-foley
+    name: Energized with Foley
+    hosts: [Joel Meister, David Markey]
+    publisher: Foley & Lardner
+    rss: https://feeds.resonaterecordings.com/powered-by-foley
+    apple_id: 1629499243
+    spotify_url: https://open.spotify.com/show/0JpxuoK3MduB01B6u9jWxU
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [project-finance-development, regulation-institutions]
+    focus: Energy security, tax credits and commodities from a law firm.
+    perspective: Law firm marketing.
+    web_transcripts: false
+    relevance_filter: false
+  - id: energy-council-investors
+    name: Energy Council Investor Series Podcast
+    hosts: []
+    publisher: Energy Council
+    rss: https://anchor.fm/s/1dfdc498/podcast/rss
+    apple_id: 1510153951
+    spotify_url: null
+    youtube: null
+    website: https://energycouncil.com/
+    tier: watch
+    access: open
+    pillars: [project-finance-development, oil-refined-products]
+    focus: Oil and gas investor interviews; dormant archive, last episode 2024-11.
+    perspective: Conference organizer promoting its events.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-economics-podcast
+    name: Energy Economics Podcast
+    hosts: []
+    publisher: International Association for Energy Economics
+    rss: null
+    apple_id: null
+    spotify_url: null
+    youtube: https://www.youtube.com/channel/UC0VjZaxH465a-cMOneim91w
+    website: https://iaee.org/resources/podcasts
+    tier: watch
+    access: partial
+    pillars: [data-analytics, environmental-markets]
+    focus: Research from IAEE conferences and journals; episodes sit on its site, with no feed found.
+    perspective: Academic association.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-intelligence
+    name: Energy Intelligence
+    hosts: []
+    publisher: Energy Intelligence
+    rss: https://feed.podbean.com/energyintelwebinars/feed.xml
+    apple_id: 1090955805
+    spotify_url: null
+    youtube: null
+    website: https://www.energyintel.com/ei-interactive/podcasts/oil-markets
+    tier: watch
+    access: partial
+    pillars: [natural-gas, oil-refined-products, trading-risk, environmental-markets]
+    focus: Webinar archive on gas, LNG and OPEC to 2022-11; its current site podcasts have no open feed.
+    perspective: Subscription publisher.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-news-beat
+    name: Energy News Beat Podcast
+    hosts: [Stuart Turley]
+    publisher: Energy News Beat
+    rss: https://feeds.blubrry.com/feeds/energynewsbeat.xml
+    apple_id: 1564334366
+    spotify_url: https://open.spotify.com/show/1U7XQGjzNfvyHtpN0TGwbu
+    youtube: https://www.youtube.com/@energynewsbeat
+    website: https://podcast.show/energynewsbeat/
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Daily oil and gas news with commentary guests.
+    perspective: Political, pro-fossil viewpoint, so check facts.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-security-cubed
+    name: Energy Security Cubed
+    hosts: [Joe Calnan]
+    publisher: Canadian Global Affairs Institute
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:232306367/sounds.rss
+    apple_id: 1127937496
+    spotify_url: https://open.spotify.com/show/7fFE7az7vPBXWqeJQG4jkk
+    youtube: null
+    website: https://www.cgai.ca/energy_security3_podcast
+    tier: watch
+    access: open
+    pillars: [natural-gas, oil-refined-products, regulation-institutions]
+    focus: Canadian energy security view on cross-border oil and gas; the feed is the mixed CGAI network.
+    perspective: Canadian foreign policy think tank.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-switch
+    name: Energy Switch
+    hosts: []
+    publisher: Switch Energy Alliance
+    rss: https://feeds.blubrry.com/feeds/3738639.xml
+    apple_id: 1741830343
+    spotify_url: https://open.spotify.com/show/3gWsHHweYEvnYruAPhSeFo
+    youtube: https://www.youtube.com/@SwitchEnergyAlliance
+    website: null
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals, generation]
+    focus: Accessible energy and climate explainers.
+    perspective: Education group, aimed at a general audience.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-vs-climate
+    name: "Energy vs Climate: How climate is changing our energy systems"
+    hosts: [David Keith, Sara Hastings-Simon]
+    publisher: Energy vs Climate
+    rss: https://rss.buzzsprout.com/1850047.rss
+    apple_id: 1528368796
+    spotify_url: https://open.spotify.com/show/2KEf1p0PtD4iqt7GczdAMO
+    youtube: https://www.youtube.com/@energyvsclimate
+    website: https://www.energyvsclimate.com
+    tier: watch
+    access: open
+    pillars: [generation, environmental-markets, federal-policy-tax]
+    focus: Energy system trade-offs from academic experts, with a partly Canadian frame.
+    perspective: Academic hosts, pro-decarbonization but pragmatic.
+    web_transcripts: false
+    relevance_filter: true
+  - id: eesi
+    name: Environmental and Energy Study Institute (EESI)
+    hosts: []
+    publisher: Environmental and Energy Study Institute
+    rss: https://feed.podbean.com/eesibriefings/feed.xml
+    apple_id: 944019710
+    spotify_url: null
+    youtube: null
+    website: https://eesibriefings.podbean.com
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax, transmission-interconnection]
+    focus: Audio of long policy briefings; many cover non-energy environmental topics.
+    perspective: Environmental policy nonprofit.
+    web_transcripts: false
+    relevance_filter: true
+  - id: ercot-powercast
+    name: ERCOT PowerCast
+    hosts: [Gordon Drake]
+    publisher: ERCOT
+    rss: https://feeds.transistor.fm/ercot-powercast
+    apple_id: 6807502934
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [regional-markets, wholesale-design]
+    focus: ERCOT's own show; only a trailer so far, ahead of a planned 2027 launch.
+    perspective: The market operator's own voice.
+    web_transcripts: false
+    relevance_filter: false
+  - id: everything-about-hydrogen
+    name: Everything About Hydrogen
+    hosts: []
+    publisher: Hydrogen Media Ltd
+    rss: https://feeds.captivate.fm/everything-about-hydrogen/
+    apple_id: 1475783473
+    spotify_url: https://open.spotify.com/show/2GjMjxgaN3KT7JQVxNjbUo
+    youtube: null
+    website: https://h2podcast.com
+    tier: watch
+    access: open
+    pillars: [generation, natural-gas]
+    focus: Hydrogen economy interviews with a global scope.
+    perspective: Pro-hydrogen industry media.
+    web_transcripts: false
+    relevance_filter: true
+  - id: exchanges-goldman
+    name: Exchanges
+    hosts: [Allison Nathan]
+    publisher: Goldman Sachs
+    rss: https://feeds.megaphone.fm/GLD9218176758
+    apple_id: 948913991
+    spotify_url: null
+    youtube: https://www.youtube.com/@GoldmanSachs
+    website: https://www.goldmansachs.com/insights/series/exchanges-at-goldman-sachs/index.html
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, natural-gas, oil-refined-products, trading-risk]
+    focus: Goldman Sachs research conversations; keep data center power, gas and oil episodes.
+    perspective: Sell-side bank view.
+    web_transcripts: false
+    relevance_filter: true
+  - id: eye-on-the-market
+    name: Eye On The Market
+    hosts: [Michael Cembalest]
+    publisher: J.P. Morgan
+    rss: https://feed.podbean.com/eyeonthemarket/feed.xml
+    apple_id: 1367963156
+    spotify_url: null
+    youtube: null
+    website: http://jpmorgan.com/eotm
+    tier: watch
+    access: open
+    pillars: [generation, demand-load-growth, environmental-markets, federal-policy-tax]
+    focus: Michael Cembalest's research commentary, including his work on the energy transition.
+    perspective: Bank strategist writing for wealth clients; the feed keeps only 100 episodes.
+    web_transcripts: false
+    relevance_filter: true
+  - id: ferc-open-access
+    name: "FERC: Open Access"
+    hosts: []
+    publisher: "FERC: Open Access"
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:956439799/sounds.rss
+    apple_id: 1565027353
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [regulation-institutions]
+    focus: FERC commissioner interviews; four episodes, dormant since 2022-12.
+    perspective: Commissioners speaking for themselves.
+    web_transcripts: false
+    relevance_filter: false
+  - id: fire2fission
+    name: Fire2Fission Podcast
+    hosts: [Mark Hinaman]
+    publisher: Mark Hinaman
+    rss: https://anchor.fm/s/101678390/podcast/rss
+    apple_id: 1689588827
+    spotify_url: https://open.spotify.com/show/29x30920w9t8rB71QNuqQe
+    youtube: https://www.youtube.com/@fire2fission
+    website: https://www.fire2fission.com/podcast
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel, natural-gas, oil-refined-products]
+    focus: Energy-dense fuels, covering oil, gas and nuclear.
+    perspective: Run by a company focused on industrial power and nuclear development.
+    web_transcripts: false
+    relevance_filter: true
+  - id: fissionary
+    name: Fissionary
+    hosts: [Mary Carpenter, Jordan Houghton]
+    publisher: Nuclear Energy Institute
+    rss: https://feeds.cohostpodcasting.com/r0HoISmM
+    apple_id: 1704664428
+    spotify_url: https://open.spotify.com/show/22oHUlO0Cx7gFJ2izixieu
+    youtube: null
+    website: https://www.nei.org/news/fissionary
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel]
+    focus: Nuclear industry outreach, recently on international programs.
+    perspective: Nuclear trade group, so expect advocacy.
+    web_transcripts: false
+    relevance_filter: false
+  - id: flux-capacitor
+    name: Flux Capacitor
+    hosts: [Francis Bradley]
+    publisher: Francis Bradley
+    rss: https://media.rss.com/fluxcapacitor/feed.xml
+    apple_id: 1450945949
+    spotify_url: https://open.spotify.com/show/7cMJ3saXZFm0Ka5TEFCmWy
+    youtube: null
+    website: https://rss.com/podcasts/fluxcapacitor
+    tier: watch
+    access: open
+    pillars: [utilities-finance, reliability-resilience, demand-load-growth]
+    focus: Electricity business leaders on how power is created, moved, traded and used.
+    perspective: Canadian utility industry view.
+    web_transcripts: false
+    relevance_filter: false
+  - id: fuelscast
+    name: FUELSCast
+    hosts: []
+    publisher: Mansfield Energy
+    rss: https://2617806.hs-sites.com/podcasts/189312914045/rss.xml
+    apple_id: 1760146525
+    spotify_url: https://open.spotify.com/show/5fqhpb4YYLg7wZ4kkbg5ro
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk]
+    focus: Fuel distributor's market updates on diesel and gasoline.
+    perspective: Fuel supplier talking to its customers.
+    web_transcripts: false
+    relevance_filter: false
+  - id: grid-alpha
+    name: "Grid Alpha: Daily Power Market Briefing"
+    hosts: []
+    publisher: Grid Alpha
+    rss: https://feed.gridalpha.us/podcast-en.rss
+    apple_id: 1876643262
+    spotify_url: null
+    youtube: null
+    website: https://gridalpha.us
+    tier: watch
+    access: open
+    pillars: [wholesale-design, regional-markets, trading-risk, data-analytics]
+    focus: Daily read of LMP and DART spreads, congestion and fuel mix across nine markets.
+    perspective: Data product marketing; the format suggests automated production, so spot-check claims.
+    web_transcripts: false
+    relevance_filter: false
+  - id: grid-talk
+    name: Grid Talk
+    hosts: [Marty Rosenberg]
+    publisher: US Department of Energy
+    rss: null
+    apple_id: 1488961716
+    spotify_url: https://open.spotify.com/show/1FHoJT7MAzyoRFqZFZ8sUi
+    youtube: null
+    website: null
+    tier: watch
+    access: partial
+    pillars: [grid-fundamentals, reliability-resilience]
+    focus: DOE grid research interviews; Apple's listed feed now returns 404, latest listed episode 2025-01.
+    perspective: Government program show.
+    web_transcripts: false
+    relevance_filter: true
+  - id: hidden-forces
+    name: Hidden Forces
+    hosts: [Demetri Kofinas]
+    publisher: Demetri Kofinas
+    rss: https://rss.libsyn.com/shows/91567/destinations/457899.xml
+    apple_id: 1205359334
+    spotify_url: https://open.spotify.com/show/0TK6u251zGSlMgJKH6cOaP
+    youtube: https://www.youtube.com/c/HiddenForces
+    website: https://www.hiddenforces.io
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, transmission-interconnection, oil-refined-products]
+    focus: Deep single-guest interviews; keep the grid and oil episodes.
+    perspective: Macro-investor audience with subscriber extras.
+    web_transcripts: false
+    relevance_filter: true
+  - id: hydrogen-rising
+    name: Hydrogen Rising
+    hosts: []
+    publisher: K&L Gates LLP
+    rss: https://rss.libsyn.com/shows/305690/destinations/2444693.xml
+    apple_id: 1537788794
+    spotify_url: https://open.spotify.com/show/5djco9Syb1mXqOns7XjPfM
+    youtube: null
+    website: https://www.klgates.com/Hydrogen-Rising
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax]
+    focus: Hydrogen policy, including 45V guidance; dormant archive, last episode 2024-01.
+    perspective: Law firm marketing.
+    web_transcripts: false
+    relevance_filter: false
+  - id: icis-energy
+    name: ICIS - energy podcasts
+    hosts: []
+    publisher: ICIS Energy
+    rss: https://icisenergynews.podomatic.com/rss2.xml
+    apple_id: 1458867724
+    spotify_url: https://open.spotify.com/show/4k9uA2cuW8kxJs8RRDWk3J
+    youtube: https://www.youtube.com/@ICISOfficial
+    website: https://www.podomatic.com/podcasts/icisenergynews
+    tier: watch
+    access: open
+    pillars: [natural-gas, trading-risk]
+    focus: European gas, LNG and power prices, useful for LNG read-through; latest 2026-07.
+    perspective: Price reporter promoting its data.
+    web_transcripts: false
+    relevance_filter: true
+  - id: in-a-nutshell-ngw
+    name: In a Nutshell by Natural Gas World
+    hosts: []
+    publisher: Natural Gas World
+    rss: null
+    apple_id: null
+    spotify_url: https://open.spotify.com/show/1hNiyWCjDY56gU9zvOQBMl
+    youtube: null
+    website: https://www.naturalgasworld.com/podcasts
+    tier: watch
+    access: spotify-exclusive
+    pillars: [natural-gas]
+    focus: Natural Gas World editors on gas and LNG developments.
+    perspective: Global gas trade press; no open feed was found.
+    web_transcripts: false
+    relevance_filter: true
+  - id: inevitable
+    name: Inevitable
+    hosts: [Cody Simms]
+    publisher: MCJ
+    rss: https://feeds.simplecast.com/XFfCG1w8
+    apple_id: 1462776122
+    spotify_url: https://open.spotify.com/show/0H5VL0zvqrygm9JRE7Id2o
+    youtube: https://www.youtube.com/@mcjvc
+    website: https://www.mcjcollective.com/episodes
+    tier: watch
+    access: open
+    pillars: [project-finance-development, storage-flexibility, generation]
+    focus: Climate tech founders and investors; keep the grid and energy episodes.
+    perspective: Venture investor interviewing its own sector.
+    web_transcripts: false
+    relevance_filter: true
+  - id: infra-dig
+    name: Infra Dig - A Green Street Podcast
+    hosts: [Angus Leslie Melville, Ila Patel]
+    publisher: Green Street Infrastructure
+    rss: https://rss.buzzsprout.com/1877467.rss
+    apple_id: 1629398463
+    spotify_url: https://open.spotify.com/show/3TmP2Da8IdzOzLjXTuds2a
+    youtube: null
+    website: https://infrastructure.greenstreet.com/podcasts
+    tier: watch
+    access: open
+    pillars: [project-finance-development]
+    focus: Infrastructure finance news, formerly The IJGlobal Podcast.
+    perspective: Trade press, global and UK-weighted.
+    web_transcripts: false
+    relevance_filter: true
+  - id: invest-like-the-best
+    name: Invest Like the Best with Patrick O'Shaughnessy
+    hosts: [Patrick O'Shaughnessy]
+    publisher: Colossus
+    rss: https://feeds.megaphone.fm/CLS2859450455
+    apple_id: 1154105909
+    spotify_url: https://open.spotify.com/show/22fi0RqfoBACCuQDv97wFO
+    youtube: https://www.youtube.com/@ILTB_Podcast
+    website: https://colossus.com/
+    tier: watch
+    access: open
+    pillars: [natural-gas, trading-risk, coal-nuclear-fuel]
+    focus: Rare but strong energy guests, such as John Arnold and Matthew Smith.
+    perspective: Investor audience; guests pitch their own theses.
+    web_transcripts: false
+    relevance_filter: true
+  - id: liquid-currents
+    name: Liquid Currents
+    hosts: [Randa Elbarari]
+    publisher: Vortexa
+    rss: https://feeds.captivate.fm/vortexa-liquid-currents/
+    apple_id: 1815357282
+    spotify_url: https://open.spotify.com/show/4Q91PzV2kUov0XMuS7MCmT
+    youtube: null
+    website: https://www.vortexa.com/liquid-currents-podcast/
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk, data-analytics]
+    focus: Traders and shipping participants on Gulf oil flows; the feed is now its MENA edition.
+    perspective: Cargo-tracking data vendor.
+    web_transcripts: false
+    relevance_filter: true
+  - id: lng-industry-podcast
+    name: LNG Industry Podcast
+    hosts: []
+    publisher: Palladian Publications
+    rss: https://feeds.transistor.fm/lng-industry-podcast
+    apple_id: 1895824505
+    spotify_url: https://open.spotify.com/show/5TDKVF2L5AqmYBK1x29Kab
+    youtube: null
+    website: https://www.lngindustry.com/podcasts/
+    tier: watch
+    access: open
+    pillars: [natural-gas]
+    focus: New LNG trade podcast, five episodes so far, leaning to shipping and technology.
+    perspective: Trade magazine.
+    web_transcripts: true
+    relevance_filter: true
+  - id: lng-tv
+    name: LNG TV
+    hosts: []
+    publisher: LNG TV
+    rss: https://anchor.fm/s/4ac6e5a4/podcast/rss
+    apple_id: 1564907983
+    spotify_url: https://open.spotify.com/show/0ZV1gFtn3cPaiI7AA8h9Ut
+    youtube: null
+    website: https://creators.spotify.com/pod/profile/lngtv
+    tier: watch
+    access: open
+    pillars: [natural-gas]
+    focus: Gas and LNG industry interviews; dormant archive, last episode 2022-04.
+    perspective: Industry media.
+    web_transcripts: false
+    relevance_filter: true
+  - id: macro-voices
+    name: Macro Voices
+    hosts: [Erik Townsend]
+    publisher: Erik Townsend
+    rss: https://feed.podbean.com/macrovoices/feed.xml
+    apple_id: 1079172742
+    spotify_url: https://open.spotify.com/show/6DX9sYVSZq4YqbpGuxRg6f
+    youtube: https://www.youtube.com/@macrovoices7508
+    website: https://www.macrovoices.com/podcasts-collection/macrovoices-podcasts
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk]
+    focus: Macro show with a heavy energy slate on oil and uranium fundamentals.
+    perspective: Hedge fund audience; guests talk their book.
+    web_transcripts: false
+    relevance_filter: true
+  - id: making-sense-jpm
+    name: Making Sense
+    hosts: []
+    publisher: J.P. Morgan
+    rss: https://feed.podbean.com/marketmatters/feed.xml
+    apple_id: 1456184829
+    spotify_url: null
+    youtube: null
+    website: https://www.jpmorgan.com/country/US/en/jpmorgan
+    tier: watch
+    access: open
+    pillars: [trading-risk, wholesale-design, demand-load-growth, project-finance-development]
+    focus: J.P. Morgan markets feed with rare coverage of US power trading and derivatives.
+    perspective: Sell-side bank view.
+    web_transcripts: false
+    relevance_filter: true
+  - id: molecules-electrons
+    name: Molecules & Electrons
+    hosts: [James Cater, J.W. Hackett]
+    publisher: Global Partners
+    rss: https://rss.buzzsprout.com/2318801.rss
+    apple_id: 1733371562
+    spotify_url: https://open.spotify.com/show/4gcbn8LdD2jTn8DtkigCm9
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [regional-markets, natural-gas, oil-refined-products]
+    focus: Energy markets in the US Northeast and beyond.
+    perspective: Company-sponsored by a fuel distributor.
+    web_transcripts: false
+    relevance_filter: true
+  - id: monetary-matters
+    name: Monetary Matters with Jack Farley
+    hosts: [Jack Farley]
+    publisher: Jack Farley
+    rss: https://feeds.megaphone.fm/EWWMN1909747317
+    apple_id: 1769093906
+    spotify_url: null
+    youtube: https://www.youtube.com/@MonetaryMatters
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk, demand-load-growth, natural-gas]
+    focus: Trader and allocator interviews with frequent oil and tanker coverage.
+    perspective: Macro-investor audience; guests talk their book.
+    web_transcripts: false
+    relevance_filter: true
+  - id: morning-energy-live
+    name: Morning Energy Live
+    hosts: []
+    publisher: Enverus
+    rss: https://fast.wistia.com/channels/56bb1b1137/rss
+    apple_id: 1712700756
+    spotify_url: https://open.spotify.com/show/0p4afW1NsBbj9Tb3FAO4fl
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [natural-gas, oil-refined-products, data-analytics]
+    focus: Monthly Enverus web series of market updates; latest 2026-03.
+    perspective: Data vendor marketing.
+    web_transcripts: false
+    relevance_filter: false
+  - id: naked-nuclear
+    name: Naked Nuclear
+    hosts: [Danielle Allen]
+    publisher: Danielle Allen
+    rss: https://anchor.fm/s/fbd10938/podcast/rss
+    apple_id: 1781924674
+    spotify_url: https://open.spotify.com/show/7LB4VTrCdHQTPGQXOzbJeQ
+    youtube: null
+    website: https://nakednuclear.com
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel]
+    focus: Plain-language nuclear technology explainers.
+    perspective: Pro-nuclear educator.
+    web_transcripts: false
+    relevance_filter: false
+  - id: new-nuclear-now
+    name: New Nuclear Now
+    hosts: []
+    publisher: PACE People
+    rss: null
+    apple_id: null
+    spotify_url: https://open.spotify.com/show/4BjFY8HdNUvLxnXcRQaiZt
+    youtube: null
+    website: null
+    tier: watch
+    access: spotify-exclusive
+    pillars: [coal-nuclear-fuel, generation]
+    focus: Small modular reactors and nuclear's role in net zero.
+    perspective: Recruitment firm's show; no open feed was found.
+    web_transcripts: false
+    relevance_filter: true
+  - id: not-your-fathers-data-center
+    name: Not Your Father's Data Center
+    hosts: []
+    publisher: Compass Datacenters
+    rss: https://feeds.transistor.fm/not-your-father-s-data-center-podcast
+    apple_id: 1499664084
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, storage-flexibility]
+    focus: Data center industry talk with selective value on load flexibility.
+    perspective: Data center developer's company show.
+    web_transcripts: false
+    relevance_filter: true
+  - id: nuclear-investing
+    name: Nuclear Investing Podcast
+    hosts: [Brennan Moore]
+    publisher: Brennan Moore
+    rss: https://feeds.transistor.fm/nuclear-investing-podcast
+    apple_id: 1848219069
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel, trading-risk]
+    focus: Nuclear equity investing, 29 episodes since 2025-10.
+    perspective: Investor-promotional and too young to assess.
+    web_transcripts: true
+    relevance_filter: false
+  - id: odds-on-open
+    name: Odds on Open
+    hosts: [Ethan Kho]
+    publisher: Ethan Kho
+    rss: https://anchor.fm/s/101506278/podcast/rss
+    apple_id: 1802640849
+    spotify_url: null
+    youtube: https://www.youtube.com/@OddsOnOpen
+    website: https://podcasters.spotify.com/pod/show/odds-on-open
+    tier: watch
+    access: open
+    pillars: [trading-risk, oil-refined-products]
+    focus: Trader interviews with unusual access to oil derivatives desks.
+    perspective: Trading-culture show with clickbait titles, so check claims.
+    web_transcripts: false
+    relevance_filter: true
+  - id: oil-and-gas-this-week
+    name: Oil and Gas This Week
+    hosts: [Mark LaCour, Paige Wilson]
+    publisher: Oil & Gas Global Network
+    rss: https://feeds.oggn.com/category/ogtw/feed/
+    apple_id: 972712230
+    spotify_url: https://open.spotify.com/show/5abw6M8GZWklf4SueAu19v
+    youtube: https://www.youtube.com/@OfficialOGGN
+    website: https://feeds.oggn.com/category/ogtw/
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Short weekly industry news update.
+    perspective: Industry-friendly media network.
+    web_transcripts: false
+    relevance_filter: false
+  - id: oil-and-gas-upstream
+    name: Oil and Gas Upstream
+    hosts: [Elena Melchert]
+    publisher: Oil and Gas Global Network
+    rss: https://feeds.oggn.com/category/ogu/feed/
+    apple_id: 1450833136
+    spotify_url: https://open.spotify.com/show/7eRh4NVBEwmeAQ1UryNysE
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Upstream basics rather than markets.
+    perspective: Industry media network.
+    web_transcripts: false
+    relevance_filter: false
+  - id: oilfield-360
+    name: Oilfield 360 Podcast
+    hosts: []
+    publisher: Upright Digital
+    rss: https://anchor.fm/s/f4a84fe0/podcast/rss
+    apple_id: 1458912788
+    spotify_url: https://open.spotify.com/show/3yL1aTRmunj3hK61Lo9kIM
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Oilfield services leadership interviews, recently on gas compression.
+    perspective: Industry media with company guests.
+    web_transcripts: false
+    relevance_filter: true
+  - id: peaks-to-power
+    name: Peaks to Power
+    hosts: [Kerrin Jeromin, Taylor Mankle]
+    publisher: National Laboratory of the Rockies
+    rss: https://rss.buzzsprout.com/2202535.rss
+    apple_id: 1695907716
+    spotify_url: https://open.spotify.com/show/0qKZKi2rUJKlHukK9WfL1j
+    youtube: https://www.youtube.com/@nationallaboratoryoftherockies
+    website: https://www.nlr.gov
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals, generation, storage-flexibility]
+    focus: National lab research updates, formerly Transforming Energy.
+    perspective: Government lab communications.
+    web_transcripts: false
+    relevance_filter: true
+  - id: petroleum-economist
+    name: Petroleum Economist Podcast
+    hosts: [Paul Hickin, Simon Ferrie, Stuart Penson]
+    publisher: Petroleum Economist
+    rss: https://feeds.blubrry.com/feeds/pe_media_network.xml
+    apple_id: 1648879281
+    spotify_url: https://open.spotify.com/show/3xh5FIGlWY1vcYJbeYSV5G
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Trade-journal oil and gas analysis with a global scope.
+    perspective: Trade journal.
+    web_transcripts: false
+    relevance_filter: false
+  - id: plugged-in-ier
+    name: Plugged In
+    hosts: []
+    publisher: Institute for Energy Research
+    rss: https://anchor.fm/s/10a46fe64/podcast/rss
+    apple_id: 1421352702
+    spotify_url: https://open.spotify.com/show/0VYA07FEQha0H5pWdTU9iH
+    youtube: null
+    website: https://instituteforenergyresearch.org/
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax, oil-refined-products]
+    focus: Energy news updates from a free-market view; latest 2026-05, so it may be paused.
+    perspective: Free-market think tank favoring fossil fuels, kept for balance.
+    web_transcripts: false
+    relevance_filter: true
+  - id: plugged-in-montel
+    name: "Plugged In: the energy news podcast"
+    hosts: []
+    publisher: Montel News
+    rss: https://rss.buzzsprout.com/257968.rss
+    apple_id: 1456653433
+    spotify_url: https://open.spotify.com/show/3Rst8V4BDqICiSTcfNhrUy
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [natural-gas, trading-risk]
+    focus: European energy news with useful cross-Atlantic LNG and power episodes.
+    perspective: Market news agency with a European lens.
+    web_transcripts: false
+    relevance_filter: true
+  - id: polaris-energy-finance
+    name: Polaris Energy Finance
+    hosts: []
+    publisher: Polaris Energy Finance
+    rss: https://anchor.fm/s/10e7b83d8/podcast/rss
+    apple_id: 1873126087
+    spotify_url: https://open.spotify.com/show/0ulPzMVK4h2KHn2XWLhurh
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [project-finance-development, utilities-finance, coal-nuclear-fuel, demand-load-growth]
+    focus: Energy and mining finance conversations, seven episodes so far.
+    perspective: Young finance-focused show; backing not confirmed.
+    web_transcripts: false
+    relevance_filter: true
+  - id: power-hour-epstein
+    name: Power Hour with Alex Epstein
+    hosts: [Alex Epstein]
+    publisher: Alex Epstein
+    rss: https://anchor.fm/s/2056e4e0/podcast/rss
+    apple_id: 465769847
+    spotify_url: https://open.spotify.com/show/3nutN8m7MBBHXOfnYb7EGm
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax, oil-refined-products]
+    focus: Arguments for fossil fuels; a perspective source, not market analysis.
+    perspective: Openly pro-fossil-fuel advocate.
+    web_transcripts: false
+    relevance_filter: true
+  - id: power-map
+    name: Power Map
+    hosts: []
+    publisher: CSIS
+    rss: https://feeds.megaphone.fm/CSIS5054691119
+    apple_id: 1227481277
+    spotify_url: https://open.spotify.com/show/5exvPpkifBfxvL62LWlbbr
+    youtube: null
+    website: https://www.csis.org/podcasts/power-map
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax, natural-gas]
+    focus: Formerly Energy 360, on energy policy and geopolitics; appears finished, last episode 2025-05.
+    perspective: Washington think tank.
+    web_transcripts: false
+    relevance_filter: true
+  - id: power-pulse
+    name: Power Pulse
+    hosts: []
+    publisher: Hitachi Energy
+    rss: https://rss.libsyn.com/shows/222542/destinations/1625309.xml
+    apple_id: 1485283360
+    spotify_url: https://open.spotify.com/show/0kIEDYUKBg7JR0deg2jCaF
+    youtube: https://www.youtube.com/c/HitachiEnergy
+    website: https://www.hitachienergy.com/powerpulse
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals, transmission-interconnection]
+    focus: Grid automation and high-voltage equipment.
+    perspective: Equipment vendor's company show.
+    web_transcripts: false
+    relevance_filter: true
+  - id: regulated-capital
+    name: Regulated Capital Conversations
+    hosts: [Blake Andrews]
+    publisher: Blake Andrews
+    rss: https://anchor.fm/s/f190a1f4/podcast/rss
+    apple_id: 1705110384
+    spotify_url: null
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [utilities-finance, federal-policy-tax, regulation-institutions]
+    focus: Interviews with utility finance professionals; ten episodes, last 2025-06.
+    perspective: Practitioner-run niche show.
+    web_transcripts: false
+    relevance_filter: true
+  - id: sea-change
+    name: Sea Change
+    hosts: []
+    publisher: WWNO & WRKF
+    rss: https://publicfeeds.net/f/3426/feed-rss.xml
+    apple_id: 1676690009
+    spotify_url: https://open.spotify.com/show/5AuMyBgicMF34ZHLWBnitt
+    youtube: null
+    website: https://www.wwno.org/podcast/sea-change
+    tier: watch
+    access: open
+    pillars: [natural-gas]
+    focus: Louisiana public radio; keep the All Gassed Up series on the US LNG boom.
+    perspective: Public radio reporting, critical of LNG.
+    web_transcripts: false
+    relevance_filter: true
+  - id: sean-white-solar
+    name: Sean White's Solar and Energy Storage Podcast
+    hosts: [Sean White]
+    publisher: whitehousesolar
+    rss: https://feed.podbean.com/whitehousesolar/feed.xml
+    apple_id: 1441958371
+    spotify_url: https://open.spotify.com/show/1lv8HM0GcDDCaX9Yv2ZJJX
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [generation, storage-flexibility]
+    focus: Solar and storage interviews for installers and trainers.
+    perspective: Trainer's view, technical rather than market-focused.
+    web_transcripts: false
+    relevance_filter: true
+  - id: southwest-economy
+    name: Southwest Economy Podcast
+    hosts: [Pia Orrenius]
+    publisher: Federal Reserve Bank of Dallas
+    rss: https://rss.libsyn.com/shows/249485/destinations/1878452.xml
+    apple_id: 1500074240
+    spotify_url: https://open.spotify.com/show/6ZgsdCXWXggbEhRl0y6hQO
+    youtube: null
+    website: https://www.dallasfed.org/research/swe/podcast
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas, demand-load-growth, regional-markets]
+    focus: Dallas Fed regional economy show with Permian and data center debt episodes.
+    perspective: Central bank researchers.
+    web_transcripts: false
+    relevance_filter: true
+  - id: talking-global-infrastructure
+    name: Talking Global Infrastructure
+    hosts: []
+    publisher: Global Infrastructure Investor Association
+    rss: https://feed.podbean.com/giia/feed.xml
+    apple_id: 1657204533
+    spotify_url: null
+    youtube: null
+    website: https://giia.podbean.com
+    tier: watch
+    access: open
+    pillars: [project-finance-development, demand-load-growth]
+    focus: Investor association show on data centers, power and permitting; mostly global.
+    perspective: Trade group for infrastructure investors.
+    web_transcripts: false
+    relevance_filter: true
+  - id: the-360-energy-carbon
+    name: The 360 on Energy and Carbon
+    hosts: [David Arkell]
+    publisher: 360 Energy
+    rss: https://anchor.fm/s/60223cb4/podcast/rss
+    apple_id: 1573283942
+    spotify_url: https://open.spotify.com/show/53JLpEfnSjlf1Lg1avIsbl
+    youtube: null
+    website: https://360energy.net
+    tier: watch
+    access: open
+    pillars: [environmental-markets, trading-risk]
+    focus: Conversations on energy and carbon, with hedging topics; latest 2026-01.
+    perspective: Advisory firm marketing.
+    web_transcripts: false
+    relevance_filter: true
+  - id: a16z-show
+    name: The a16z Show
+    hosts: []
+    publisher: Andreessen Horowitz
+    rss: https://feeds.simplecast.com/JGE3yC0V
+    apple_id: 842818711
+    spotify_url: https://open.spotify.com/show/5bC65RDvs3oxnLyqqvkUYX
+    youtube: https://www.youtube.com/@a16z
+    website: https://a16z.simplecast.com
+    tier: watch
+    access: open
+    pillars: [grid-fundamentals, demand-load-growth, generation, coal-nuclear-fuel]
+    focus: Venture lens on the grid and electrification; keep the energy episodes.
+    perspective: Venture firm promoting its investment themes.
+    web_transcripts: false
+    relevance_filter: true
+  - id: atomic-show
+    name: The Atomic Show
+    hosts: [Rod Adams]
+    publisher: Atomic Insights
+    rss: https://atomicinsights.com/feed/podcast
+    apple_id: 552797011
+    spotify_url: null
+    youtube: null
+    website: https://atomicinsights.com/category/podcast
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel]
+    focus: Long-running independent nuclear show; the feed keeps the latest 20 episodes.
+    perspective: Pro-nuclear host.
+    web_transcripts: false
+    relevance_filter: false
+  - id: the-bid
+    name: The Bid - An Investing Podcast from BlackRock
+    hosts: [Oscar Pulido]
+    publisher: BlackRock
+    rss: https://rss.art19.com/the-bid
+    apple_id: 1441032838
+    spotify_url: https://open.spotify.com/show/56rc5KHG6Btk19lEAmw7I2
+    youtube: https://www.youtube.com/user/blackrock
+    website: https://www.blackrock.com/thebid
+    tier: watch
+    access: open
+    pillars: [project-finance-development, demand-load-growth]
+    focus: Investing show with a recurring AI, infrastructure and energy thread.
+    perspective: Asset manager marketing.
+    web_transcripts: false
+    relevance_filter: true
+  - id: commodity-exchange
+    name: The Commodity Exchange
+    hosts: []
+    publisher: WisdomTree
+    rss: https://anchor.fm/s/dc99cf50/podcast/rss
+    apple_id: 1681850906
+    spotify_url: https://open.spotify.com/show/1A6ASgDZHNpoAolQebmaRT
+    youtube: null
+    website: https://www.wisdomtree.eu
+    tier: watch
+    access: open
+    pillars: [trading-risk]
+    focus: Commodity market drivers with a broad scope.
+    perspective: Asset manager selling commodity products.
+    web_transcripts: false
+    relevance_filter: true
+  - id: data-center-daily
+    name: The Data Center Daily
+    hosts: []
+    publisher: Lantern Podcasts
+    rss: https://www.lanternpodcasts.com/topfive/podcast/data-center-daily/feed.xml
+    apple_id: 1896355970
+    spotify_url: null
+    youtube: null
+    website: https://www.lanternpodcasts.com/podcasts/data-center-daily
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, transmission-interconnection, regulation-institutions]
+    focus: Daily digest of hyperscaler capex, RTO queues and FERC orders, with source links.
+    perspective: Looks like an automated news digest, so use it for leads only.
+    web_transcripts: false
+    relevance_filter: true
+  - id: economics-show
+    name: The Economics Show with Soumaya Keynes
+    hosts: [Soumaya Keynes]
+    publisher: Financial Times
+    rss: https://feeds.acast.com/public/shows/664394a442f6710013618119
+    apple_id: 1746352576
+    spotify_url: https://open.spotify.com/show/64rPqCkSSBkuSJpkMLRe9i
+    youtube: null
+    website: https://shows.acast.com/the-economics-show-with-soumaya-keynes
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: FT economics interviews with strong energy guests, such as Daniel Yergin.
+    perspective: FT newsroom.
+    web_transcripts: false
+    relevance_filter: true
+  - id: energy-mixx
+    name: The Energy Mixx Radio Show
+    hosts: []
+    publisher: KTRH
+    rss: https://www.spreaker.com/show/2368198/episodes/feed
+    apple_id: null
+    spotify_url: https://open.spotify.com/show/4SCAqZ1rSzvc6iff5nUYXN
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: Houston radio program on the oil, gas and energy business.
+    perspective: Commercial local radio, industry-friendly.
+    web_transcripts: false
+    relevance_filter: false
+  - id: shell-energy-podcast
+    name: The Energy Podcast
+    hosts: []
+    publisher: Shell
+    rss: https://www.omnycontent.com/d/playlist/d3a1c8e3-08db-4e5a-bf9a-b2f0011e8193/5588c3b4-56c0-4fc0-925c-b30f00ac30a7/d135ee5d-8fed-4279-99bf-b30f00ac30c5/podcast.rss
+    apple_id: 1458208265
+    spotify_url: https://open.spotify.com/show/5MZ49KQvbHjt4PIGQ3yFqn
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [natural-gas, environmental-markets]
+    focus: Shell's corporate show on LNG, AI and carbon capture.
+    perspective: An oil major's own communications.
+    web_transcripts: false
+    relevance_filter: true
+  - id: future-of-nuclear-energy
+    name: The Future of Nuclear Energy
+    hosts: [Phil Zeringue]
+    publisher: Phil Zeringue
+    rss: https://rss.buzzsprout.com/2429938.rss
+    apple_id: 1783347430
+    spotify_url: https://open.spotify.com/show/2TO4DFp2u1PkHUoCklfmHt
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel, generation]
+    focus: Conversations on nuclear advances and industry challenges, 15 episodes so far.
+    perspective: Pro-nuclear host.
+    web_transcripts: false
+    relevance_filter: true
+  - id: great-simplification
+    name: The Great Simplification with Nate Hagens
+    hosts: [Nate Hagens]
+    publisher: Nate Hagens
+    rss: https://rss.libsyn.com/shows/393380/destinations/3235040.xml
+    apple_id: 1604218333
+    spotify_url: https://open.spotify.com/show/0ZFJIjuJwh3XeMqrguiXNR
+    youtube: https://www.youtube.com/@thegreatsimplification
+    website: http://thegreatsimplification.com
+    tier: watch
+    access: open
+    pillars: [demand-load-growth]
+    focus: Big-picture energy and society, outside the practitioner target.
+    perspective: Limits-to-growth worldview.
+    web_transcripts: false
+    relevance_filter: true
+  - id: infrastructure-investor
+    name: The Infrastructure Investor Podcast
+    hosts: []
+    publisher: PEI Group
+    rss: https://feed.podbean.com/infrastructureinvestorpodcast/feed.xml
+    apple_id: 1768817670
+    spotify_url: https://open.spotify.com/show/0xUgS4ovdt2SXKWkmrWJJz
+    youtube: null
+    website: https://infrastructureinvestorpodcast.podbean.com
+    tier: watch
+    access: open
+    pillars: [project-finance-development, utilities-finance]
+    focus: Private infrastructure investors, including the Critical Load series on data center power.
+    perspective: Trade press for fund managers.
+    web_transcripts: false
+    relevance_filter: true
+  - id: lng-wrap
+    name: The LNG Wrap
+    hosts: [Pat Roberts]
+    publisher: World LNG & Gas Series
+    rss: null
+    apple_id: null
+    spotify_url: https://open.spotify.com/show/2FB2BqPf6Ofokdnod2Di4F
+    youtube: null
+    website: null
+    tier: watch
+    access: spotify-exclusive
+    pillars: [natural-gas]
+    focus: Weekly LNG and gas news roundup.
+    perspective: Conference brand; no open feed was found.
+    web_transcripts: false
+    relevance_filter: true
+  - id: minerals-royalties
+    name: The Minerals and Royalties Podcast
+    hosts: []
+    publisher: Minerals & Royalties Authority
+    rss: https://anchor.fm/s/14a201c0/podcast/rss
+    apple_id: 1502759760
+    spotify_url: https://open.spotify.com/show/2uiMdKFVMq7hWv1EBCDLsI
+    youtube: null
+    website: https://podcasters.spotify.com/pod/show/mineralsauthority
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, natural-gas]
+    focus: US minerals and non-operated interests for executives and investors.
+    perspective: Narrow niche, written for investors.
+    web_transcripts: false
+    relevance_filter: true
+  - id: offshore-wind-gwec
+    name: The Offshore Wind Podcast from GWEC
+    hosts: [Stewart Mullin]
+    publisher: Global Wind Energy Council
+    rss: https://rss.buzzsprout.com/1229717.rss
+    apple_id: 1524290782
+    spotify_url: https://open.spotify.com/show/03ceVtSHU2jvBmcpz165X0
+    youtube: null
+    website: https://gwec-offshore.buzzsprout.com
+    tier: watch
+    access: open
+    pillars: [generation, project-finance-development]
+    focus: Offshore wind including financing, from a global view.
+    perspective: Wind trade group.
+    web_transcripts: false
+    relevance_filter: true
+  - id: power-walk-naruc
+    name: "The Power Walk: A NARUC Podcast"
+    hosts: [Regina Davis]
+    publisher: National Association of Regulatory Utility Commissioners
+    rss: https://media.rss.com/powerwalk/feed.xml
+    apple_id: null
+    spotify_url: null
+    youtube: null
+    website: https://rss.com/podcasts/powerwalk/
+    tier: watch
+    access: open
+    pillars: [regulation-institutions, retail-affordability]
+    focus: State regulators on what matters to utilities and customers; nine episodes, last 2025-07.
+    perspective: State commissioners' association.
+    web_transcripts: false
+    relevance_filter: false
+  - id: riglogix
+    name: The RigLogix Podcast
+    hosts: []
+    publisher: Westwood Global Energy Group
+    rss: https://rss.buzzsprout.com/2014544.rss
+    apple_id: 1634169310
+    spotify_url: https://open.spotify.com/show/62kP2vFAqsTW2VaxhTRvPX
+    youtube: null
+    website: https://www.buzzsprout.com/2014544
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, data-analytics]
+    focus: Short offshore rig market news roundups.
+    perspective: Data vendor.
+    web_transcripts: false
+    relevance_filter: false
+  - id: robert-bryce-show
+    name: The Robert Bryce Show
+    hosts: [Robert Bryce]
+    publisher: Robert Bryce
+    rss: https://api.substack.com/feed/podcast/630873.rss
+    apple_id: 1785509514
+    spotify_url: https://open.spotify.com/show/3IaY4rkl4rDCwN4iuy6XWe
+    youtube: https://www.youtube.com/@robertbryce
+    website: https://robertbryce.substack.com/podcast
+    tier: watch
+    access: partial
+    pillars: [reliability-resilience, demand-load-growth]
+    focus: Commentary on power and nuclear; seven items here, and his Power Hungry feed was not found.
+    perspective: Skeptical of wind, solar and transition claims.
+    web_transcripts: false
+    relevance_filter: true
+  - id: spillover
+    name: The Spillover
+    hosts: [Rebecca Patterson]
+    publisher: Council on Foreign Relations
+    rss: https://feed.podbean.com/thespillover/feed.xml
+    apple_id: 1876886182
+    spotify_url: https://open.spotify.com/show/46ph5UiKNXaGxJCUPNCblG
+    youtube: null
+    website: https://thespillover.podbean.com
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk]
+    focus: How geopolitics reaches markets, including the Hormuz shock.
+    perspective: Foreign policy think tank.
+    web_transcripts: false
+    relevance_filter: true
+  - id: unregulated-podcast
+    name: The Unregulated Podcast
+    hosts: []
+    publisher: American Energy Alliance
+    rss: https://anchor.fm/s/10a536f28/podcast/rss
+    apple_id: 1482840247
+    spotify_url: https://open.spotify.com/show/22IXwqeUbKekpPpIFhwivT
+    youtube: null
+    website: https://www.americanenergyalliance.org/the-unregulated-podcast/
+    tier: watch
+    access: open
+    pillars: [federal-policy-tax, regulation-institutions]
+    focus: Political talk on free-market energy politics.
+    perspective: Advocacy group; opinion more than analysis.
+    web_transcripts: false
+    relevance_filter: true
+  - id: wharton-current
+    name: The Wharton Current
+    hosts: []
+    publisher: The Wharton Current
+    rss: https://feeds.soundcloud.com/users/soundcloud:users:783683590/sounds.rss
+    apple_id: 1500054302
+    spotify_url: https://open.spotify.com/show/2L37J1Z0FSqFMd3fkQ2GL7
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [regulation-institutions]
+    focus: Found through an episode on US electricity policy and governance.
+    perspective: Business school show; wider scope not assessed.
+    web_transcripts: false
+    relevance_filter: true
+  - id: zenergy
+    name: "The ZENERGY Podcast: Energy Leadership, Finance, and Technology"
+    hosts: [Karan Takhar]
+    publisher: Karan Takhar
+    rss: https://anchor.fm/s/4f1a4e20/podcast/rss
+    apple_id: 1556215421
+    spotify_url: https://open.spotify.com/show/5HEZXoEfuDa548Ty81gBWN
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [project-finance-development, utilities-finance]
+    focus: Energy leadership and finance interviews.
+    perspective: Host-run show built on industry leader guests.
+    web_transcripts: false
+    relevance_filter: false
+  - id: this-week-in-carbon
+    name: This Week in Carbon
+    hosts: []
+    publisher: This Week In Carbon
+    rss: https://anchor.fm/s/f35ad52c/podcast/rss
+    apple_id: 1795427142
+    spotify_url: https://open.spotify.com/show/5uiCzUwPqaK1twb0opucdj
+    youtube: https://www.youtube.com/@thisweekincarbon
+    website: https://thisweekincarbon.com
+    tier: watch
+    access: open
+    pillars: [environmental-markets]
+    focus: Carbon market news and discussion.
+    perspective: Carbon market insiders, pro-market.
+    web_transcripts: false
+    relevance_filter: true
+  - id: thoughts-on-the-market
+    name: Thoughts on the Market
+    hosts: []
+    publisher: Morgan Stanley
+    rss: https://rss.art19.com/thoughts-on-the-market
+    apple_id: 1466686717
+    spotify_url: null
+    youtube: null
+    website: https://art19.com/shows/thoughts-on-the-market
+    tier: watch
+    access: open
+    pillars: [demand-load-growth, utilities-finance, oil-refined-products, natural-gas]
+    focus: Short Morgan Stanley research notes on AI power, utilities and oil.
+    perspective: Sell-side bank view.
+    web_transcripts: false
+    relevance_filter: true
+  - id: top-traders-unplugged
+    name: Top Traders Unplugged
+    hosts: [Niels Kaastrup-Larsen]
+    publisher: Top Traders Unplugged
+    rss: https://feeds.captivate.fm/top-traders-unplugged/
+    apple_id: 888420325
+    spotify_url: https://open.spotify.com/show/2OnOvLbIV3AttbFLxuoaBW
+    youtube: https://www.youtube.com/@TopTradersUnplugged
+    website: https://www.toptradersunplugged.com
+    tier: watch
+    access: open
+    pillars: [trading-risk]
+    focus: Systematic trading show with occasional power trading and commodity guests.
+    perspective: Hosted from inside the managed futures business.
+    web_transcripts: false
+    relevance_filter: true
+  - id: txoga-talks
+    name: TXOGA Talks
+    hosts: []
+    publisher: Texas Oil & Gas Association
+    rss: https://feeds.transistor.fm/txoga-talks
+    apple_id: 1718954401
+    spotify_url: https://open.spotify.com/show/3IZUcBkfQ9istILN8sgdwz
+    youtube: https://www.youtube.com/c/TexasOilGasAssociation
+    website: https://www.txoga.org/
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, regulation-institutions]
+    focus: Texas oil and gas state policy.
+    perspective: Trade association.
+    web_transcripts: false
+    relevance_filter: false
+  - id: unhedged
+    name: Unhedged
+    hosts: [Ethan Wu]
+    publisher: Financial Times
+    rss: https://feeds.acast.com/public/shows/6478a825654260001190a7cb
+    apple_id: 1691284824
+    spotify_url: null
+    youtube: null
+    website: https://shows.acast.com/unhedged
+    tier: watch
+    access: open
+    pillars: [oil-refined-products, trading-risk]
+    focus: FT markets show; keep oil and energy equity episodes.
+    perspective: FT newsroom with an investor's view.
+    web_transcripts: false
+    relevance_filter: true
+  - id: untangling-climate-finance
+    name: Untangling Climate Finance
+    hosts: []
+    publisher: Gordian Knot Strategies
+    rss: https://anchor.fm/s/e44572b8/podcast/rss
+    apple_id: 1702400955
+    spotify_url: https://open.spotify.com/show/0W3k2OGRDWRZjWt3e5tCRl
+    youtube: null
+    website: null
+    tier: watch
+    access: open
+    pillars: [project-finance-development, environmental-markets]
+    focus: Climate finance, such as the state of the voluntary carbon market.
+    perspective: Advisory firm's show.
+    web_transcripts: false
+    relevance_filter: true
+  - id: vedeni-deep-dive
+    name: Vedeni Energy's Deep Dive
+    hosts: []
+    publisher: Vedeni Energy
+    rss: https://feed.podbean.com/vedenienergy/feed.xml
+    apple_id: 1840854765
+    spotify_url: null
+    youtube: null
+    website: https://vedenienergy.podbean.com
+    tier: watch
+    access: open
+    pillars: [regulation-institutions, transmission-interconnection, demand-load-growth]
+    focus: Frequent episodes on FERC large-load rules and transmission permitting.
+    perspective: Consultancy brand; cadence suggests automated production, not confirmed.
+    web_transcripts: false
+    relevance_filter: true
+  - id: watt-it-takes
+    name: Watt It Takes
+    hosts: [Emily Kirsch]
+    publisher: Powerhouse
+    rss: https://feeds.simplecast.com/vP_9pXZm
+    apple_id: 1554962073
+    spotify_url: null
+    youtube: null
+    website: https://www.powerhouse.fund/wattittakes
+    tier: watch
+    access: open
+    pillars: [project-finance-development, generation]
+    focus: Founder stories from energy startups.
+    perspective: Venture investor profiling its network.
+    web_transcripts: false
+    relevance_filter: true
+  - id: what-if-it-works
+    name: What if it works?
+    hosts: [Rob Stoner, Kara Miller]
+    publisher: MIT Energy Initiative
+    rss: https://rss.buzzsprout.com/2626416.rss
+    apple_id: 1772326078
+    spotify_url: https://open.spotify.com/show/6XFHd2GuTuCEBsqRlilohd
+    youtube: https://www.youtube.com/playlist?list=PLPhedGFHe8CnuwbG6eZVy4_kgfKC4goFX
+    website: https://energy.mit.edu/news-events/podcast
+    tier: watch
+    access: open
+    pillars: [generation, storage-flexibility, coal-nuclear-fuel, environmental-markets]
+    focus: MIT faculty on energy science and policy; latest 2025-11.
+    perspective: Academic and technology-first, with little market detail.
+    web_transcripts: false
+    relevance_filter: false
+  - id: serc-bright-idea
+    name: What's the Bright Idea with SERC
+    hosts: []
+    publisher: SERC Reliability Corporation
+    rss: https://rss.buzzsprout.com/2408187.rss
+    apple_id: 1774507127
+    spotify_url: https://open.spotify.com/show/3W77F68YM6Lv5WgSIkoqbS
+    youtube: null
+    website: https://www.serc.org/podcast/
+    tier: watch
+    access: open
+    pillars: [reliability-resilience, regulation-institutions, regional-markets]
+    focus: Compliance-level view from inside a regional reliability entity.
+    perspective: The reliability entity's own voice.
+    web_transcripts: false
+    relevance_filter: false
+  - id: wind-power
+    name: Wind Power
+    hosts: []
+    publisher: Windpower Monthly
+    rss: https://access.acast.com/rss/625e72f91e711d00136af36e/default
+    apple_id: 1620000588
+    spotify_url: https://open.spotify.com/show/1kxLpovgVdxJ9Dl6zbfBNk
+    youtube: null
+    website: https://shows.acast.com/windpower
+    tier: watch
+    access: open
+    pillars: [generation]
+    focus: Global wind industry, including turbine makers' results.
+    perspective: Trade magazine with limited US market content.
+    web_transcripts: false
+    relevance_filter: true
+  - id: world-nuclear-news
+    name: World Nuclear News
+    hosts: []
+    publisher: World Nuclear News
+    rss: https://rss.buzzsprout.com/1976153.rss
+    apple_id: 1621952595
+    spotify_url: https://open.spotify.com/show/4s1Jg4XoaR7xVGc8zLO9n7
+    youtube: null
+    website: https://www.world-nuclear-news.org/
+    tier: watch
+    access: open
+    pillars: [coal-nuclear-fuel]
+    focus: News and interviews from the global nuclear sector.
+    perspective: Nuclear industry news service.
+    web_transcripts: false
+    relevance_filter: false
+  - id: world-oil-deep-dive
+    name: World Oil Deep Dive
+    hosts: []
+    publisher: World Oil
+    rss: https://feeds.blubrry.com/feeds/worldoildeepdive.xml
+    apple_id: 1434330823
+    spotify_url: https://open.spotify.com/show/5aE2gBd2D0nFMOJNEH99em
+    youtube: null
+    website: https://www.worldoil.com/podcasts/world-oil-deep-dive-the-technology-shaping-the-upstream
+    tier: watch
+    access: open
+    pillars: [oil-refined-products]
+    focus: Upstream technology interviews, engineering rather than markets.
+    perspective: Trade magazine, vendor-led.
+    web_transcripts: false
+    relevance_filter: false
+  - id: world-pipelines
+    name: World Pipelines Podcast
+    hosts: [Elizabeth Corner]
+    publisher: Palladian Publications Ltd.
+    rss: https://feeds.transistor.fm/world-pipelines-podcast
+    apple_id: 1790890103
+    spotify_url: https://open.spotify.com/show/62YEQO6DKJ1uhJjxssHBk2
+    youtube: null
+    website: https://www.worldpipelines.com
+    tier: watch
+    access: open
+    pillars: [natural-gas, oil-refined-products]
+    focus: Pipeline professionals' trade show, often technology-focused.
+    perspective: Trade magazine.
+    web_transcripts: true
+    relevance_filter: false
+  - id: zero-climate-race
+    name: "Zero: The Climate Race"
+    hosts: []
+    publisher: Bloomberg
+    rss: https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/37c6caa7-d377-4c08-b479-af9d012ed5ad/a7faefb0-28ec-4b1d-85f3-af9d012ed5c9/podcast.rss
+    apple_id: 1621556928
+    spotify_url: https://open.spotify.com/show/5rHwnJEjFRnivIdpWwnZyZ
+    youtube: null
+    website: https://www.iheart.com/podcast/1119-zero-109889882
+    tier: watch
+    access: open
+    pillars: [environmental-markets, generation]
+    focus: Bloomberg climate interviews, broader than US energy markets.
+    perspective: Newsroom with a decarbonization beat.
+    web_transcripts: false
+    relevance_filter: true

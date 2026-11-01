@@ -1,0 +1,634 @@
+# Vocabulary of the wholesale-design pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym out of
+# prose matching where it has another common meaning in this vault.
+
+concepts:
+  - name: Locational Marginal Pricing
+    aliases: [LMP, nodal pricing, locational marginal price, location-based marginal price, LBMP]
+    definition: "A pricing method that sets the price at each network node equal to the marginal cost of serving one more MW there, given offers, transmission limits and losses."
+  - name: System Energy Price
+    aliases: [energy component of LMP, marginal energy component]
+    definition: "The component of an LMP that is the same at every node and equals the marginal cost of energy at the market's reference point."
+  - name: Marginal Congestion Component
+    aliases: [MCC, congestion component, congestion price]
+    definition: "The component of an LMP equal to the shadow prices of binding constraints weighted by the node's distribution factors on them."
+  - name: Marginal Loss Component
+    aliases: [MLC, loss component, marginal loss price]
+    definition: "The component of an LMP that reflects the change in system losses from serving one more MW at a node."
+  - name: Shadow Price
+    aliases: [dual value, constraint shadow price, marginal value of a constraint]
+    definition: "The change in an optimization's total cost from relaxing a constraint by one unit, which is the source of every price the clearing engine publishes."
+  - name: Reference Point
+    aliases: [reference bus, slack bus]
+    definition: "The location against which an LMP is split into energy and congestion components, whose choice changes the split but not the LMP."
+  - name: Power Transfer Distribution Factor
+    aliases: [PTDF, shift factor, distribution factor]
+    definition: "The share of a 1 MW transfer between two points that flows on a given transmission element."
+  - name: Security-Constrained Unit Commitment
+    aliases: [SCUC]
+    definition: "The optimization that decides which units start and run, at least cost, subject to transmission and contingency limits."
+  - name: Security-Constrained Economic Dispatch
+    aliases: [SCED]
+    definition: "The optimization that sets each committed unit's output at least cost, subject to transmission and contingency limits, every few minutes in real time."
+  - name: Day-Ahead Market
+    aliases: [DAM, day-ahead energy market]
+    definition: "A forward clearing, run the day before delivery, that sets commitment, financial positions and hourly LMPs."
+  - name: Real-Time Market
+    aliases: [RTM, real-time energy market]
+    definition: "The clearing that dispatches the system every few minutes and prices deviations from day-ahead positions."
+  - name: Two-Settlement System
+    aliases: [two-settlement, two-settlement market]
+    definition: "A settlement design in which day-ahead positions are paid at day-ahead prices and only deviations from them settle at real-time prices."
+  - name: Pricing Run
+    aliases: [pricing-run LMP, PLMP, dispatch LMP, DLMP]
+    definition: "A second solution that computes published prices from a solved dispatch under relaxed assumptions, so that the price can differ from the dispatch signal."
+    no_autolink: [DLMP]
+  - name: Reliability Unit Commitment
+    aliases: [RUC, Reliability Assessment and Commitment, RAC run]
+    definition: "An operator-run commitment after the day-ahead market that adds units to cover expected real-time needs."
+  - name: Interval Settlement
+    aliases: [five-minute settlement, sub-hourly settlement]
+    definition: "Paying real-time deviations at the same interval length the system is dispatched."
+  - name: Congestion Revenue
+    aliases: [congestion rent, merchandising surplus]
+    definition: "The money left with the market operator when load pays more at constrained nodes than generators receive at their own nodes."
+  - name: Balancing Congestion
+    aliases: [negative balancing congestion, balancing congestion cost]
+    definition: "The congestion revenue from real-time deviations, which turns negative when limits are cut after day-ahead and flow must be bought back."
+  - name: Financial Transmission Right
+    aliases: [FTR, transmission congestion contract, TCC]
+    definition: "A contract that pays its holder the day-ahead congestion price difference between a source and a sink, times its MW."
+  - name: Congestion Revenue Right
+    aliases: [CRR]
+    definition: "ERCOT's and CAISO's name for a financial right to congestion revenue between two points, sold through auctions."
+  - name: Auction Revenue Right
+    aliases: [ARR]
+    definition: "A PJM right allocated to load that entitles the holder to a share of FTR auction revenue."
+  - name: Virtual Bidding
+    aliases: [virtual trading, convergence bidding, virtual transaction, virtuals]
+    definition: "Buying or selling in the day-ahead market with no physical position and closing the trade at the real-time price."
+  - name: Increment Offer
+    aliases: [INC, increment bid, virtual supply offer]
+    definition: "A virtual offer to sell at a node day-ahead and buy back in real time."
+    no_autolink: [INC]
+  - name: Decrement Bid
+    aliases: [DEC, decrement offer, virtual demand bid]
+    definition: "A virtual bid to buy at a node day-ahead and sell back in real time."
+    no_autolink: [DEC]
+  - name: Up-to Congestion Transaction
+    aliases: [UTC, UTC transaction, up-to congestion, UTC bid]
+    definition: "A PJM virtual position on the price spread between two nodes, with bids limited to plus or minus 50 USD/MWh."
+    no_autolink: [UTC]
+  - name: Price Convergence
+    aliases: [DA-RT convergence, day-ahead to real-time convergence]
+    definition: "The tendency of day-ahead prices to approach expected real-time prices as traders arbitrage the difference."
+  - name: Day-Ahead to Real-Time Spread
+    aliases: [DART spread, DA-RT spread, DART]
+    definition: "The difference between the day-ahead and real-time price for the same location and hour."
+  - name: Cross-Product Manipulation
+    aliases: [cross-market manipulation]
+    definition: "Taking a loss in one product, such as a virtual bid, to move a price that benefits a related position, such as an FTR."
+  - name: Co-Optimization
+    aliases: [joint optimization, energy and reserve co-optimization, co-optimized]
+    definition: "Scheduling energy and reserves in one solve so that a MW goes to whichever use has the higher value."
+  - name: Real-Time Co-Optimization
+    aliases: [RTC, RTC+B, real-time co-optimization plus batteries]
+    definition: "Co-optimization of energy and ancillary services in the five-minute dispatch, live in ERCOT since 2025-12-05 as RTC+B."
+  - name: Ancillary Service
+    aliases: [ancillary services, A/S]
+    definition: "A grid support product, such as regulation or reserves, procured to keep supply and demand balanced within reliability limits."
+  - name: Operating Reserve
+    aliases: [operating reserves]
+    definition: "Capacity held back from energy so that it can respond within a set time to an outage or forecast error."
+  - name: Frequency Regulation
+    aliases: [regulation service, regulation reserve, regulation market]
+    definition: "Capacity that follows an automatic signal second by second to hold system frequency."
+  - name: Synchronized Reserve
+    aliases: [spinning reserve, ten-minute spinning reserve, TMSR]
+    definition: "Reserve from resources already synchronized to the grid that can deliver within about ten minutes."
+  - name: Non-Synchronized Reserve
+    aliases: [non-spinning reserve, Non-Spin, TMNSR]
+    definition: "Reserve from offline or non-synchronized resources that can start and deliver within a set time."
+  - name: Thirty-Minute Reserve
+    aliases: [30-minute reserve, TMOR]
+    definition: "Reserve that can be delivered within thirty minutes, usually to replace faster reserves after an event."
+  - name: Primary Frequency Response
+    aliases: [PFR]
+    definition: "The automatic governor reaction of generators to a frequency deviation, before any dispatch signal arrives."
+  - name: Black Start Service
+    aliases: [black start, blackstart]
+    definition: "The capability to restart without outside power and help re-energize the grid after a collapse."
+  - name: Ramp Capability Product
+    aliases: [ramp product, flexible ramping product, ramp and uncertainty product]
+    definition: "A market product that pays resources to hold ramping headroom for forecast net load changes and uncertainty."
+  - name: Imbalance Reserve
+    aliases: [imbalance reserves]
+    definition: "A CAISO day-ahead product, up and down, that procures ramp capability against net load uncertainty between day-ahead and real time."
+  - name: Reliability Capacity
+    aliases: [reliability capacity product]
+    definition: "A CAISO day-ahead product, up and down, that procures capacity to cover the gap between bid-in demand and the operator's forecast."
+  - name: Energy Imbalance Reserve
+    aliases: [EIR, energy imbalance reserves]
+    definition: "An ISO-NE day-ahead product that covers the gap between cleared physical supply and forecast load."
+    no_autolink: [EIR]
+  - name: Day-Ahead Ancillary Service
+    aliases: [DA A/S, DAAS, day-ahead ancillary services]
+    definition: "An ISO-NE market, live since 2025-03-01, that co-optimizes reserve products with day-ahead energy as call options on real-time energy."
+  - name: Participation Payment Principle
+    aliases: []
+    definition: "The rule that a reserve product is paid for each reserve constraint it helps satisfy."
+  - name: Reserve Penalty Factor
+    aliases: [reserve constraint penalty factor, RCPF]
+    definition: "The administrative value at which a clearing engine prices deficient reserves, which also caps what it will pay to procure them."
+  - name: Transmission Constraint Penalty Factor
+    aliases: [transmission penalty factor, TCPF, constraint penalty factor]
+    definition: "The maximum cost a clearing engine will incur to control a line, which becomes the constraint's marginal value when the line is violated."
+  - name: Transmission Constraint Demand Curve
+    aliases: [TCDC]
+    definition: "A stepped schedule of penalty values that rises with the size of a transmission overload, in place of a single penalty factor."
+  - name: Control Limit
+    aliases: [SCED line limit, transmission control limit]
+    definition: "The transmission limit an operator enters into the dispatch engine, which can sit below the line's actual rating."
+  - name: Operating Reserve Demand Curve
+    aliases: [ORDC]
+    definition: "A schedule that values reserves by their reliability worth, so that reserve and energy prices rise as reserves thin."
+  - name: Ancillary Service Demand Curve
+    aliases: [ASDC]
+    definition: "A schedule of value by product and quantity, used in ERCOT since 2025-12-05 to price ancillary services in co-optimization."
+  - name: Scarcity Pricing
+    aliases: [shortage pricing, scarcity price, shortage price]
+    definition: "Administrative price formation that lifts energy and reserve prices when the system is short of reserves or energy."
+  - name: Value of Lost Load
+    aliases: [VOLL, VoLL]
+    definition: "An estimate of what customers would pay, in USD/MWh, to avoid an interruption."
+  - name: Reliability Deployment Price Adder
+    aliases: [RDPA]
+    definition: "An ERCOT adder that lifts real-time prices when reliability deployments would otherwise depress them."
+  - name: Soft Offer Cap
+    aliases: [soft cap, "$1,000 offer cap"]
+    definition: "The Order 831 limit on incremental energy offers, set at the higher of 1,000 USD/MWh or a resource's verified cost-based offer."
+  - name: Hard Offer Cap
+    aliases: [hard cap, "$2,000 hard cap"]
+    definition: "The Order 831 limit of 2,000 USD/MWh on verified cost-based offers used to calculate LMP, which does not limit make-whole recovery."
+  - name: System-Wide Offer Cap
+    aliases: [SWCAP, HCAP, LCAP]
+    definition: "ERCOT's market-wide offer limit, 5,000 USD/MWh, which falls to 2,000 USD/MWh once peaker net margin passes a set threshold."
+  - name: Peaker Net Margin
+    aliases: [PNM]
+    definition: "A benchmark for the annual net revenue a hypothetical gas peaker could earn in ERCOT, used to trigger the lower offer cap."
+    no_autolink: [PNM]
+  - name: Cost of New Entry
+    aliases: [CONE]
+    definition: "The annualized cost of building a reference new generator, in USD per kW-year or per MW-day."
+  - name: Net Cost of New Entry
+    aliases: [Net CONE]
+    definition: "The cost of new entry less expected energy and ancillary service revenue, the amount a capacity price must cover."
+  - name: Energy and Ancillary Services Offset
+    aliases: [EAS offset, E&AS offset, net revenue offset]
+    definition: "The expected market revenue subtracted from CONE, which links energy market reforms to capacity prices."
+  - name: Uplift
+    aliases: [uplift payment, make-whole uplift]
+    definition: "A payment outside the market price that keeps a resource whole for following operator instructions, recovered from other participants."
+  - name: Make-Whole Payment
+    aliases: [make-whole, make whole payment]
+    definition: "The payment that covers the gap between a committed resource's as-offered cost and its market revenue."
+  - name: Net Commitment Period Compensation
+    aliases: [NCPC]
+    definition: "ISO-NE's name for uplift."
+  - name: Bid Production Cost Guarantee
+    aliases: [BPCG]
+    definition: "NYISO's name for uplift."
+  - name: Revenue Sufficiency Guarantee
+    aliases: [RSG]
+    definition: "MISO's guarantee that a committed resource recovers its offered production cost."
+  - name: Day-Ahead Margin Assurance Payment
+    aliases: [DAMAP]
+    definition: "A MISO payment that protects a resource's day-ahead margin when it is dispatched below its schedule."
+  - name: Revenue Neutrality Uplift
+    aliases: [RNU]
+    definition: "An SPP charge that collects settlement residuals so that the market operator neither gains nor loses."
+  - name: Lost Opportunity Cost
+    aliases: [lost opportunity cost credit, LOC credit]
+    definition: "The margin a resource forgoes by following an instruction that holds it below its economic output."
+  - name: Bid Cost Recovery
+    aliases: [BCR]
+    definition: "CAISO's name for uplift."
+    no_autolink: [BCR]
+  - name: Non-Convexity
+    aliases: [nonconvexity, non-convex cost]
+    definition: "A lumpy cost or constraint, such as a start cost or minimum run time, that a marginal price cannot fully recover."
+  - name: Fast-Start Pricing
+    aliases: [fast start pricing]
+    definition: "A pricing rule that lets inflexible fast units set price by treating their start and no-load costs as if they were divisible."
+  - name: Extended Locational Marginal Pricing
+    aliases: [ELMP]
+    definition: "MISO's pricing method that lets online fast-start peakers and emergency supply set prices when economic."
+  - name: Three Pivotal Supplier Test
+    aliases: [TPS test, three pivotal supplier]
+    definition: "PJM's structural test of whether three suppliers are jointly required to relieve a constraint or meet demand."
+  - name: Pivotal Supplier
+    aliases: [pivotal supplier test]
+    definition: "A supplier without whose capacity demand cannot be met, which gives it the ability to set the price."
+  - name: Conduct and Impact Test
+    aliases: [conduct and impact framework, structure conduct and impact test]
+    definition: "A mitigation test that replaces an offer only if it departs from a reference level and also moves the price by a set amount."
+  - name: Offer Capping
+    aliases: [offer cap mitigation, cost capping]
+    definition: "Replacing a failing unit's market offer with a competitive or cost-based offer."
+  - name: Market Power Mitigation
+    aliases: [local market power mitigation]
+    definition: "Rules that restrain offers from suppliers holding market power, usually triggered by a structural or conduct test."
+  - name: Voluntary Mitigation Plan
+    aliases: [VMP]
+    definition: "A plan a large ERCOT supplier files with the PUCT that gives a safe harbor for specified offers."
+  - name: Herfindahl-Hirschman Index
+    aliases: [HHI]
+    definition: "A concentration measure equal to the sum of squared market shares, which ignores load and reserve obligations."
+  - name: Economic Withholding
+    aliases: []
+    definition: "Offering above competitive levels to raise the clearing price on the rest of a supplier's portfolio."
+  - name: Physical Withholding
+    aliases: []
+    definition: "Keeping available capacity out of the market in order to raise the clearing price."
+  - name: Price-Cost Markup
+    aliases: [price-cost mark-up]
+    definition: "The percentage gap between the market price and the price a competitive offer stack would have produced."
+  - name: Independent Market Monitor
+    aliases: [IMM, market monitor, market monitoring unit, MMU, External Market Monitor, EMM]
+    definition: "The entity that monitors an organized market for design flaws and market power and reports to the RTO board and regulator."
+  - name: Price Formation
+    aliases: []
+    definition: "The rules that decide how operator actions, commitments and shortages enter published prices."
+  - name: Energy-Only Market
+    aliases: [energy-only design]
+    definition: "A market with no capacity payment, where resources recover fixed costs from energy and ancillary prices."
+  - name: Capacity Market
+    aliases: [capacity auction]
+    definition: "An administered market that pays resources to be available in a future period in order to meet a reliability target."
+  - name: Pay-for-Performance
+    aliases: [PFP, pay for performance]
+    definition: "An ISO-NE capacity market rule that pays or charges resources by their delivery during reserve shortages, at a rate of 9,337 USD/MWh since June 2025."
+  - name: Performance Assessment Interval
+    aliases: [PAI]
+    definition: "A PJM shortage interval during which capacity resources are charged or credited for their actual performance."
+  - name: Conservative Operations
+    aliases: [conservative commitment, conservative operation]
+    definition: "Operator decisions that commit more supply or hold more margin than the market clearing alone would, ahead of forecast stress."
+  - name: Physical Responsive Capability
+    aliases: [PRC]
+    definition: "ERCOT's real-time measure of online capacity available to respond quickly to a frequency drop."
+    no_autolink: [PRC]
+  - name: Load-Serving Entity
+    aliases: [LSE]
+    definition: "A utility or retail supplier that buys wholesale power to serve end-use customers."
+  - name: Load Modifying Resource
+    aliases: [LMR]
+    definition: "A MISO capacity resource, mostly demand response and behind-the-meter generation, that reduces load when called."
+  - name: Market-to-Market Coordination
+    aliases: [M2M, market-to-market]
+    definition: "A process in which neighboring RTOs jointly manage a constraint and share the redispatch value."
+  - name: Market Seam
+    aliases: [market seams]
+    definition: "A boundary between two market footprints where scheduling and pricing rules do not line up."
+  - name: Coordinated Transaction Scheduling
+    aliases: [CTS, interchange optimization]
+    definition: "Intra-hour scheduling of interchange between neighboring markets based on their forecast price difference."
+  - name: Trading Hub
+    aliases: [pricing hub, hub price]
+    definition: "A published average of nodal prices used as the settlement point for bilateral and derivative contracts."
+  - name: All-In Price
+    aliases: [all-in electricity price, all-in cost]
+    definition: "A per-MWh total that adds energy, capacity, ancillary and uplift costs, defined differently by each monitor."
+  - name: Net Load Ramp
+    aliases: [evening ramp, evening net load ramp]
+    definition: "The rise in load net of wind and solar over a few hours, steepest around sunset."
+  - name: Negative Pricing
+    aliases: [negative price, negative LMP]
+    definition: "A clearing price below zero, set when oversupply means generators would pay to keep running."
+  - name: Large Load
+    aliases: [New Large Load, large loads]
+    definition: "A single-site consumer such as a data center, defined in PJM's tariff since 2026-10-12, whose size strains forecasts and adequacy."
+
+entities:
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The largest US RTO, with the most detailed public price data and the center of the 2026 capacity and large-load fights."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "RTO from the Upper Midwest to the Gulf, which raised shortage pricing to 10,000 USD/MWh in September 2025."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "The energy-only Texas market, regulated by the PUCT rather than FERC, co-optimized in real time since 2025-12-05."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE, ISONE]
+    note: "New England's RTO, which has an internal and an external monitor and the strongest shortage signal through Pay-for-Performance."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO, New York ISO]
+    note: "New York's market, whose monitor says its shortage prices are too low against its neighbors."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Central US RTO that expanded into the Western Interconnection on 2026-04-01 and runs Markets+ development."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "California's market and the operator of the Western Energy Imbalance Market and EDAM."
+  - name: Western Energy Imbalance Market
+    kind: market
+    aliases: [WEIM, EIM]
+    note: "CAISO's real-time market across the West, which EDAM extends to the day-ahead timeframe."
+  - name: Extended Day-Ahead Market
+    kind: market
+    aliases: [EDAM]
+    note: "CAISO's Western day-ahead market, live 2026-05-01 with PacifiCorp, with Portland General Electric joining 2026-10-01."
+  - name: Markets+
+    kind: market
+    aliases: [Markets Plus]
+    note: "SPP's rival Western day-ahead market, in Phase Two with an October 2027 go-live target."
+  - name: PJM Western Hub
+    kind: market
+    aliases: [Western Hub]
+    note: "PJM's main trading hub for bilateral and derivative contracts."
+  - name: ISO-NE Internal Hub
+    kind: market
+    aliases: [New England Hub, Mass Hub]
+    note: "The uncongested reference price used for New England power derivatives."
+  - name: Indiana Hub
+    kind: market
+    aliases: [MISO Indiana Hub]
+    note: "A MISO trading hub used for bilateral and derivative contracts."
+  - name: SP15
+    kind: market
+    aliases: [SP-15]
+    note: "The Southern California trading hub in CAISO."
+  - name: NP15
+    kind: market
+    aliases: [NP-15]
+    note: "The Northern California trading hub in CAISO."
+  - name: Mid-Columbia
+    kind: market
+    aliases: [Mid-C]
+    note: "The Pacific Northwest trading hub, one of the 11 hubs in EIA's wholesale forecast."
+  - name: ERCOT West Zone
+    kind: market
+    aliases: [ERCOT West, West Load Zone]
+    note: "ERCOT load zone that averaged 41.59 USD/MWh in 2025 against 36.94 systemwide on Permian import constraints."
+  - name: Henry Hub
+    kind: market
+    aliases: [HH]
+    note: "The US gas benchmark, which sets the level of power prices wherever gas units are marginal."
+    no_autolink: [HH]
+  - name: Panhandle Eastern
+    kind: market
+    aliases: [PEPL]
+    note: "Gas index used for SPP, at 2.97 USD/MMBtu in 2025."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates every RTO except ERCOT and approves their tariffs under the Federal Power Act."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "ERCOT's regulator."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Issues Federal Power Act 202(c) emergency orders that keep retiring plants running."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Publishes the monthly Short-Term Energy Outlook with its 11-hub wholesale price forecast."
+  - name: Bonneville Power Administration
+    kind: agency
+    aliases: [BPA, Bonneville]
+    note: "The largest open Western market commitment, with a draft day-ahead decision due in early December 2026."
+  - name: National Energy Dominance Council
+    kind: agency
+    aliases: [NEDC]
+    note: "White House body that issued January 2026 principles with PJM's governors, which led to PJM's backstop."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's independent market monitor and the author of its State of the Market reports."
+  - name: Potomac Economics
+    kind: company
+    aliases: [Potomac]
+    note: "Monitor for ERCOT, MISO and NYISO and external monitor for ISO-NE, which concentrates oversight in one firm."
+    no_autolink: [Potomac]
+  - name: PacifiCorp
+    kind: company
+    aliases: []
+    note: "The first EDAM participant, from 2026-05-01."
+  - name: Portland General Electric
+    kind: company
+    aliases: [PGE]
+    note: "The second EDAM participant, from 2026-10-01."
+  - name: Luminant
+    kind: company
+    aliases: []
+    note: "Holder of the only ERCOT Voluntary Mitigation Plan in effect at the end of 2025."
+  - name: Mon Power
+    kind: company
+    aliases: [Monongahela Power]
+    note: "Complained to FERC that PJM's Fern actions cost its customers 145 million USD."
+  - name: Yes Energy
+    kind: company
+    aliases: []
+    note: "Data vendor whose review gives the main public price comparison for ERCOT after RTC+B."
+  - name: Grid Strategies
+    kind: company
+    aliases: []
+    note: "Consultancy behind the estimate that US congestion cost over 17 billion USD in 2025."
+  - name: EY-Parthenon
+    kind: company
+    aliases: []
+    note: "Hired by MISO to examine its oversight of its market monitor."
+  - name: Regional Organization for Western Energy
+    kind: organization
+    aliases: [ROWE]
+    note: "The new body preparing to take over governance of CAISO's energy markets."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "The reliability standards body whose assessments frame adequacy debates."
+  - name: Maryland Office of People's Counsel
+    kind: organization
+    aliases: [Maryland OPC]
+    note: "Asked PJM on 2026-08-28 to act against excessive prices in the 2029/30 auction."
+  - name: Niskanen Center
+    kind: organization
+    aliases: []
+    note: "Co-author of a March 2026 Winter Storm Fern review that advocates transmission and resource diversification."
+  - name: US Court of Appeals for the D.C. Circuit
+    kind: organization
+    aliases: [D.C. Circuit]
+    note: "Vacated DOE's first Campbell order on 2026-09-11."
+  - name: William Hogan
+    kind: person
+    aliases: [William W. Hogan, Bill Hogan]
+    note: "Harvard economist behind contract networks, financial transmission rights and the ORDC argument."
+  - name: Fred Schweppe
+    kind: person
+    aliases: [Fred C. Schweppe]
+    note: "Co-author of the 1984 paper on spot pricing over space and time that underlies LMP."
+  - name: Paul Joskow
+    kind: person
+    aliases: [Paul L. Joskow]
+    note: "MIT economist who questions whether current designs give good long-term signals at high renewable shares."
+  - name: Frank Wolak
+    kind: person
+    aliases: [Frank A. Wolak]
+    note: "Stanford economist known for California market power measurement and evidence on financial trading."
+  - name: Severin Borenstein
+    kind: person
+    aliases: []
+    note: "Lead author of the 2002 study that set the competitive-benchmark method for market power."
+  - name: Steven Stoft
+    kind: person
+    aliases: []
+    note: "Author of the 2003 paper on operating reserve demand and investment."
+  - name: Robert Wilson
+    kind: person
+    aliases: [Robert B. Wilson]
+    note: "Author of Architecture of Power Markets, a standard map of market design choices."
+  - name: David Patton
+    kind: person
+    aliases: [David B. Patton]
+    note: "President of Potomac Economics."
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Joe Bowring]
+    note: "Leads Monitoring Analytics, PJM's market monitor."
+  - name: Laura Swett
+    kind: person
+    aliases: [Laura V. Swett]
+    note: "FERC Chairman as of the 2026-10-09 order."
+  - name: David Rosner
+    kind: person
+    aliases: []
+    note: "FERC Commissioner as of the 2026-10-09 order."
+  - name: Lindsay See
+    kind: person
+    aliases: [Lindsay S. See]
+    note: "FERC Commissioner as of the 2026-10-09 order."
+  - name: Judy Chang
+    kind: person
+    aliases: [Judy W. Chang]
+    note: "FERC Commissioner as of the 2026-10-09 order."
+  - name: David LaCerte
+    kind: person
+    aliases: []
+    note: "FERC Commissioner as of the 2026-10-09 order."
+  - name: David Mills
+    kind: person
+    aliases: []
+    note: "PJM President and CEO as of August 2026."
+  - name: Travis Kavulla
+    kind: person
+    aliases: []
+    note: "BPA Administrator since 2026-06-29, who is reviewing its choice of Markets+."
+  - name: Elliot Mainzer
+    kind: person
+    aliases: []
+    note: "CAISO's CEO during the EDAM launch."
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute under which FERC regulates wholesale power and transmission."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), 202(c)]
+    note: "DOE's emergency authority, used to keep plants running and narrowed by Michigan v. DOE."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA section 205, section 205]
+    note: "The route by which a utility or RTO files rates and tariff changes with FERC."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [FPA section 206, section 206]
+    note: "The route by which FERC can find a rate unjust and replace it, used in the 2026 show-cause orders."
+  - name: FERC Order 719
+    kind: law
+    aliases: [Order 719, Order No. 719]
+    note: "The 2008 rule that set the access, reporting lines and functions of market monitors."
+  - name: FERC Order 825
+    kind: law
+    aliases: [Order 825, Order No. 825]
+    note: "The 2016 rule requiring settlement at the dispatch interval and shortage pricing for short intervals."
+  - name: FERC Order 831
+    kind: law
+    aliases: [Order 831, Order No. 831]
+    note: "The 2016 rule that set the 1,000 USD soft offer cap and the 2,000 USD hard cap for LMP."
+  - name: FERC Order 844
+    kind: law
+    aliases: [Order 844, Order No. 844]
+    note: "The 2018 rule requiring monthly public uplift reports and penalty factors in tariffs."
+  - name: FERC Order 2222
+    kind: law
+    aliases: [Order 2222, Order No. 2222]
+    note: "The 2020 rule that opens RTO markets to distributed energy resource aggregations."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "The D.C. Circuit decision of 2026-09-11 that vacated DOE's first Campbell order."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [show-cause orders, large-load show-cause orders]
+    note: "FERC's six section 206 orders of 2026-06-18 to the jurisdictional RTOs and ISOs on large and co-located load."
+  - name: Large Load Interconnection Rulemaking
+    kind: law
+    aliases: [RM26-4, large load ANOPR]
+    note: "The docket opened after DOE's October 2025 directive, with no final rule found as of 2026-11-01."
+  - name: Reliability Backstop Procurement
+    kind: law
+    aliases: [RBP, ER26-3380]
+    note: "PJM's one-time procurement of new capacity, accepted by FERC and suspended to 2027-02-28."
+  - name: Interim Resource Adequacy Service
+    kind: law
+    aliases: [IRAS, ER26-3515]
+    note: "PJM's proposed service for new large loads without capacity, rejected by FERC on 2026-10-09."
+  - name: Bring Your Own New Capacity
+    kind: law
+    aliases: [BYONC]
+    note: "PJM's proposed rules for loads that supply their own capacity, rejected with IRAS on 2026-10-09."
+  - name: PJM Capacity Price Collar
+    kind: law
+    aliases: [PJM collar, capacity price collar]
+    note: "The cap and floor on PJM auction prices, 337.83 and 181.91 USD/MW-day for 2029/30."
+  - name: California Electricity Crisis
+    kind: event
+    aliases: [California crisis]
+    note: "The 2000 and 2001 price and supply crisis that remains the reference case for market power."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 storm, the benchmark for extreme uplift and load shed."
+  - name: Winter Storm Elliott
+    kind: event
+    aliases: []
+    note: "December 2022 storm that exposed reliance on PJM's Performance Assessment Interval incentives."
+  - name: Winter Storm Enzo
+    kind: event
+    aliases: [Enzo]
+    note: "January 2025 storm in which MISO's uplift was just 2.6 million USD."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 storm that drove gas above 66 USD/MMBtu in the Midwest and most of PJM's penalty factor cost."
+  - name: 2025 PJM June Heat Wave
+    kind: event
+    aliases: [June 2025 heat wave]
+    note: "Set PJM's 2025 peak of 156,256 MW on June 23 and 79 of the year's 147 shortage intervals."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA, 2028/2029 BRA]
+    note: "PJM auction posted 2026-07-14 that cleared at the 325 USD/MW-day cap, 6,831.3 MW short of the requirement."
+  - name: 2029-2030 Base Residual Auction
+    kind: event
+    aliases: [2029/30 BRA, 2029/2030 BRA]
+    note: "PJM auction scheduled for December 9 to 15, 2026."

@@ -1,0 +1,274 @@
+# Repairs for likely speech-to-text mishearings of energy jargon. `kb asr run` applies
+# these to every segment on word boundaries, top to bottom, so a later rule sees the
+# output of an earlier one.
+#
+# Each rule must be safe in energy talk, because a wrong rewrite corrupts the raw
+# transcript and a missed fix only leaves a typo. Ordinary words and first names ("miso",
+# "spot", "Reggie", "Bess") never get a bare rule. Pair them with a word that fixes the
+# meaning, as in "Miso footprint". Quote every value so YAML keeps it a string.
+
+# Regulators and reliability bodies
+- {from: "Ferc", to: "FERC", ignore_case: true}
+- {from: "Ferk", to: "FERC", ignore_case: true}
+- {from: "Furk", to: "FERC", ignore_case: true}
+- {from: "Firk", to: "FERC", ignore_case: true}
+- {from: "F.E.R.C.", to: "FERC", ignore_case: true}
+- {from: "F E R C", to: "FERC", ignore_case: false}
+- {from: "Nerc", to: "NERC", ignore_case: true}
+- {from: "Nerk", to: "NERC", ignore_case: true}
+- {from: "Nurk", to: "NERC", ignore_case: true}
+- {from: "N.E.R.C.", to: "NERC", ignore_case: true}
+- {from: "N E R C", to: "NERC", ignore_case: false}
+- {from: "Wecc", to: "WECC", ignore_case: true}
+- {from: "Weck", to: "WECC", ignore_case: true}
+- {from: "Serc", to: "SERC", ignore_case: true}
+- {from: "Serk", to: "SERC", ignore_case: true}
+
+# ERCOT
+- {from: "Ercot", to: "ERCOT", ignore_case: true}
+- {from: "Ercott", to: "ERCOT", ignore_case: true}
+- {from: "Ercet", to: "ERCOT", ignore_case: true}
+- {from: "Erkot", to: "ERCOT", ignore_case: true}
+- {from: "Erkott", to: "ERCOT", ignore_case: true}
+- {from: "Urkot", to: "ERCOT", ignore_case: true}
+- {from: "Urcot", to: "ERCOT", ignore_case: true}
+- {from: "Er cot", to: "ERCOT", ignore_case: true}
+- {from: "Ur cot", to: "ERCOT", ignore_case: true}
+- {from: "Air cot", to: "ERCOT", ignore_case: true}
+- {from: "E.R.C.O.T.", to: "ERCOT", ignore_case: true}
+
+# CAISO
+- {from: "Caiso", to: "CAISO", ignore_case: true}
+- {from: "Cayso", to: "CAISO", ignore_case: true}
+- {from: "Kaiso", to: "CAISO", ignore_case: true}
+- {from: "Kayso", to: "CAISO", ignore_case: true}
+- {from: "Kyso", to: "CAISO", ignore_case: true}
+
+# NYISO. "Nye so" is left out: it would rewrite "Bill Nye so".
+- {from: "Nyiso", to: "NYISO", ignore_case: true}
+- {from: "Nyso", to: "NYISO", ignore_case: true}
+- {from: "Nysso", to: "NYISO", ignore_case: true}
+- {from: "NY ISO", to: "NYISO", ignore_case: true}
+- {from: "N Y ISO", to: "NYISO", ignore_case: true}
+
+# ISO-NE
+- {from: "ISO NE", to: "ISO-NE", ignore_case: true}
+- {from: "ISO N E", to: "ISO-NE", ignore_case: true}
+- {from: "ISONE", to: "ISO-NE", ignore_case: true}
+- {from: "Iso New England", to: "ISO New England", ignore_case: true}
+- {from: "I so New England", to: "ISO New England", ignore_case: true}
+
+# PJM
+- {from: "PJM", to: "PJM", ignore_case: true}
+- {from: "P.J.M.", to: "PJM", ignore_case: true}
+- {from: "P. J. M.", to: "PJM", ignore_case: true}
+- {from: "P J M", to: "PJM", ignore_case: false}
+- {from: "PJ M", to: "PJM", ignore_case: false}
+- {from: "PJ&M", to: "PJM", ignore_case: false}
+
+# MISO. Bare "miso" is food and "my so" is ordinary speech, so these need a context word.
+# All-capitals "MESO" is safe: engines capitalize only what they hear as an acronym.
+- {from: "M.I.S.O.", to: "MISO", ignore_case: true}
+- {from: "M I S O", to: "MISO", ignore_case: false}
+- {from: "MESO", to: "MISO", ignore_case: false}
+- {from: "Myso", to: "MISO", ignore_case: true}
+- {from: "Mysso", to: "MISO", ignore_case: true}
+- {from: "Miso footprint", to: "MISO footprint", ignore_case: true}
+- {from: "Miso's footprint", to: "MISO's footprint", ignore_case: true}
+- {from: "Miso market", to: "MISO market", ignore_case: true}
+- {from: "Miso markets", to: "MISO markets", ignore_case: true}
+- {from: "Miso region", to: "MISO region", ignore_case: true}
+- {from: "Miso territory", to: "MISO territory", ignore_case: true}
+- {from: "Miso grid", to: "MISO grid", ignore_case: true}
+- {from: "Miso queue", to: "MISO queue", ignore_case: true}
+- {from: "Miso capacity", to: "MISO capacity", ignore_case: true}
+- {from: "Miso auction", to: "MISO auction", ignore_case: true}
+- {from: "Miso interconnection", to: "MISO interconnection", ignore_case: true}
+- {from: "Miso South", to: "MISO South", ignore_case: true}
+- {from: "Miso North", to: "MISO North", ignore_case: true}
+- {from: "Miso Central", to: "MISO Central", ignore_case: true}
+- {from: "PJM and Miso", to: "PJM and MISO", ignore_case: true}
+- {from: "Miso and PJM", to: "MISO and PJM", ignore_case: true}
+- {from: "SPP and Miso", to: "SPP and MISO", ignore_case: true}
+- {from: "Miso and SPP", to: "MISO and SPP", ignore_case: true}
+- {from: "ERCOT and Miso", to: "ERCOT and MISO", ignore_case: true}
+- {from: "Miso and ERCOT", to: "MISO and ERCOT", ignore_case: true}
+
+# SPP
+- {from: "SPP", to: "SPP", ignore_case: true}
+- {from: "S.P.P.", to: "SPP", ignore_case: true}
+- {from: "S P P", to: "SPP", ignore_case: false}
+- {from: "South West Power Pool", to: "Southwest Power Pool", ignore_case: true}
+- {from: "Southwest Powerpool", to: "Southwest Power Pool", ignore_case: true}
+
+# Plural acronyms that come back in all capitals
+- {from: "LMPS", to: "LMPs", ignore_case: true}
+- {from: "ISOS", to: "ISOs", ignore_case: false}
+- {from: "RTOS", to: "RTOs", ignore_case: false}
+- {from: "PPAS", to: "PPAs", ignore_case: false}
+- {from: "RECS", to: "RECs", ignore_case: false}
+- {from: "RINS", to: "RINs", ignore_case: false}
+- {from: "VPPS", to: "VPPs", ignore_case: false}
+- {from: "SMRS", to: "SMRs", ignore_case: false}
+- {from: "CCGTS", to: "CCGTs", ignore_case: false}
+
+# Market terms
+- {from: "LMP", to: "LMP", ignore_case: true}
+- {from: "L.M.P.", to: "LMP", ignore_case: true}
+- {from: "L M P", to: "LMP", ignore_case: false}
+- {from: "Sked", to: "SCED", ignore_case: true}
+- {from: "Sced", to: "SCED", ignore_case: true}
+- {from: "Skuck", to: "SCUC", ignore_case: true}
+- {from: "Scuck", to: "SCUC", ignore_case: true}
+- {from: "Scuc", to: "SCUC", ignore_case: true}
+- {from: "O.R.D.C.", to: "ORDC", ignore_case: true}
+- {from: "E.L.C.C.", to: "ELCC", ignore_case: true}
+- {from: "Derms", to: "DERMS", ignore_case: true}
+- {from: "contengo", to: "contango", ignore_case: true}
+- {from: "kontango", to: "contango", ignore_case: true}
+
+# RGGI. "Reggie" is also a first name, so it needs a context word.
+- {from: "RGGI", to: "RGGI", ignore_case: true}
+- {from: "R.G.G.I.", to: "RGGI", ignore_case: true}
+- {from: "R G G I", to: "RGGI", ignore_case: false}
+- {from: "Reggi", to: "RGGI", ignore_case: false}
+- {from: "Reggie state", to: "RGGI state", ignore_case: true}
+- {from: "Reggie states", to: "RGGI states", ignore_case: true}
+- {from: "Reggie program", to: "RGGI program", ignore_case: true}
+- {from: "Reggie market", to: "RGGI market", ignore_case: true}
+- {from: "Reggie auction", to: "RGGI auction", ignore_case: true}
+- {from: "Reggie auctions", to: "RGGI auctions", ignore_case: true}
+- {from: "Reggie allowance", to: "RGGI allowance", ignore_case: true}
+- {from: "Reggie allowances", to: "RGGI allowances", ignore_case: true}
+- {from: "Reggie revenue", to: "RGGI revenue", ignore_case: true}
+- {from: "Reggie revenues", to: "RGGI revenues", ignore_case: true}
+- {from: "Reggie proceeds", to: "RGGI proceeds", ignore_case: true}
+- {from: "Reggie compliance", to: "RGGI compliance", ignore_case: true}
+- {from: "Reggie participation", to: "RGGI participation", ignore_case: true}
+- {from: "join Reggie", to: "join RGGI", ignore_case: true}
+- {from: "joined Reggie", to: "joined RGGI", ignore_case: true}
+- {from: "joining Reggie", to: "joining RGGI", ignore_case: true}
+- {from: "rejoin Reggie", to: "rejoin RGGI", ignore_case: true}
+- {from: "rejoined Reggie", to: "rejoined RGGI", ignore_case: true}
+- {from: "rejoining Reggie", to: "rejoining RGGI", ignore_case: true}
+- {from: "leave Reggie", to: "leave RGGI", ignore_case: true}
+- {from: "leaving Reggie", to: "leaving RGGI", ignore_case: true}
+- {from: "withdraw from Reggie", to: "withdraw from RGGI", ignore_case: true}
+
+# Oil and gas
+- {from: "WTI", to: "WTI", ignore_case: true}
+- {from: "W.T.I.", to: "WTI", ignore_case: true}
+- {from: "W T I", to: "WTI", ignore_case: false}
+- {from: "LNG", to: "LNG", ignore_case: true}
+- {from: "L.N.G.", to: "LNG", ignore_case: true}
+- {from: "L N G", to: "LNG", ignore_case: false}
+- {from: "Henry Hub", to: "Henry Hub", ignore_case: true}
+- {from: "Henry Hubb", to: "Henry Hub", ignore_case: true}
+- {from: "Henryhub", to: "Henry Hub", ignore_case: true}
+- {from: "Opec", to: "OPEC", ignore_case: true}
+- {from: "OPEC plus", to: "OPEC+", ignore_case: true}
+- {from: "MMBTU", to: "MMBtu", ignore_case: true}
+- {from: "M M B T U", to: "MMBtu", ignore_case: false}
+- {from: "Bakkan", to: "Bakken", ignore_case: true}
+- {from: "Baaken", to: "Bakken", ignore_case: true}
+- {from: "Hainesville", to: "Haynesville", ignore_case: true}
+- {from: "Haynes Ville", to: "Haynesville", ignore_case: true}
+- {from: "Chenier", to: "Cheniere", ignore_case: true}
+- {from: "Shenier", to: "Cheniere", ignore_case: true}
+- {from: "Sheniere", to: "Cheniere", ignore_case: true}
+
+# Units. Join split words first, so the "hour" rules below can match the result.
+- {from: "kilo watt", to: "kilowatt", ignore_case: true}
+- {from: "kilo watts", to: "kilowatts", ignore_case: true}
+- {from: "kilo-watt", to: "kilowatt", ignore_case: true}
+- {from: "kilo-watts", to: "kilowatts", ignore_case: true}
+- {from: "mega watt", to: "megawatt", ignore_case: true}
+- {from: "mega watts", to: "megawatts", ignore_case: true}
+- {from: "mega-watt", to: "megawatt", ignore_case: true}
+- {from: "mega-watts", to: "megawatts", ignore_case: true}
+- {from: "megawat", to: "megawatt", ignore_case: true}
+- {from: "megawats", to: "megawatts", ignore_case: true}
+- {from: "giga watt", to: "gigawatt", ignore_case: true}
+- {from: "giga watts", to: "gigawatts", ignore_case: true}
+- {from: "giga-watt", to: "gigawatt", ignore_case: true}
+- {from: "giga-watts", to: "gigawatts", ignore_case: true}
+- {from: "gig a watt", to: "gigawatt", ignore_case: true}
+- {from: "gig a watts", to: "gigawatts", ignore_case: true}
+- {from: "gigawat", to: "gigawatt", ignore_case: true}
+- {from: "gigawats", to: "gigawatts", ignore_case: true}
+- {from: "jigawatt", to: "gigawatt", ignore_case: true}
+- {from: "jigawatts", to: "gigawatts", ignore_case: true}
+- {from: "jiggawatt", to: "gigawatt", ignore_case: true}
+- {from: "jiggawatts", to: "gigawatts", ignore_case: true}
+- {from: "tera watt", to: "terawatt", ignore_case: true}
+- {from: "tera watts", to: "terawatts", ignore_case: true}
+- {from: "kilowatt hour", to: "kilowatt-hour", ignore_case: true}
+- {from: "kilowatt hours", to: "kilowatt-hours", ignore_case: true}
+- {from: "kilowatt our", to: "kilowatt-hour", ignore_case: true}
+- {from: "kilowatt ours", to: "kilowatt-hours", ignore_case: true}
+- {from: "megawatt hour", to: "megawatt-hour", ignore_case: true}
+- {from: "megawatt hours", to: "megawatt-hours", ignore_case: true}
+- {from: "megawatt our", to: "megawatt-hour", ignore_case: true}
+- {from: "megawatt ours", to: "megawatt-hours", ignore_case: true}
+- {from: "gigawatt hour", to: "gigawatt-hour", ignore_case: true}
+- {from: "gigawatt hours", to: "gigawatt-hours", ignore_case: true}
+- {from: "gigawatt our", to: "gigawatt-hour", ignore_case: true}
+- {from: "gigawatt ours", to: "gigawatt-hours", ignore_case: true}
+- {from: "terawatt hour", to: "terawatt-hour", ignore_case: true}
+- {from: "terawatt hours", to: "terawatt-hours", ignore_case: true}
+- {from: "terawatt our", to: "terawatt-hour", ignore_case: true}
+- {from: "terawatt ours", to: "terawatt-hours", ignore_case: true}
+
+# BESS. "Bess" is also a first name, so it needs a context word.
+- {from: "B.E.S.S.", to: "BESS", ignore_case: true}
+- {from: "B E S S", to: "BESS", ignore_case: false}
+- {from: "standalone Bess", to: "standalone BESS", ignore_case: true}
+- {from: "stand-alone Bess", to: "stand-alone BESS", ignore_case: true}
+- {from: "co-located Bess", to: "co-located BESS", ignore_case: true}
+- {from: "grid-scale Bess", to: "grid-scale BESS", ignore_case: true}
+- {from: "utility-scale Bess", to: "utility-scale BESS", ignore_case: true}
+- {from: "Bess project", to: "BESS project", ignore_case: true}
+- {from: "Bess projects", to: "BESS projects", ignore_case: true}
+- {from: "Bess system", to: "BESS system", ignore_case: true}
+- {from: "Bess systems", to: "BESS systems", ignore_case: true}
+- {from: "Bess capacity", to: "BESS capacity", ignore_case: true}
+- {from: "Bess market", to: "BESS market", ignore_case: true}
+- {from: "Bess asset", to: "BESS asset", ignore_case: true}
+- {from: "Bess assets", to: "BESS assets", ignore_case: true}
+- {from: "Bess owners", to: "BESS owners", ignore_case: true}
+- {from: "Bess developers", to: "BESS developers", ignore_case: true}
+- {from: "Bess operators", to: "BESS operators", ignore_case: true}
+- {from: "Bess revenue", to: "BESS revenue", ignore_case: true}
+- {from: "Bess revenues", to: "BESS revenues", ignore_case: true}
+
+# Policy and tax
+- {from: "Noper", to: "NOPR", ignore_case: true}
+- {from: "Nopper", to: "NOPR", ignore_case: true}
+- {from: "Nopr", to: "NOPR", ignore_case: true}
+- {from: "Purpa", to: "PURPA", ignore_case: true}
+- {from: "Perpa", to: "PURPA", ignore_case: true}
+- {from: "Puhca", to: "PUHCA", ignore_case: true}
+- {from: "Pooka", to: "PUHCA", ignore_case: true}
+- {from: "Feoc", to: "FEOC", ignore_case: true}
+- {from: "Fee Ock", to: "FEOC", ignore_case: true}
+- {from: "Fiok", to: "FEOC", ignore_case: true}
+- {from: "45 Y", to: "45Y", ignore_case: false}
+- {from: "48 E", to: "48E", ignore_case: false}
+- {from: "45 X", to: "45X", ignore_case: false}
+- {from: "45 Q", to: "45Q", ignore_case: false}
+- {from: "45 V", to: "45V", ignore_case: false}
+
+# Nuclear fuel
+- {from: "Haleu", to: "HALEU", ignore_case: true}
+- {from: "Hayloo", to: "HALEU", ignore_case: true}
+- {from: "Hay Lou", to: "HALEU", ignore_case: true}
+
+# Western day-ahead market. Bare "Edam" is a cheese, so it needs a context word.
+- {from: "Edam market", to: "EDAM market", ignore_case: true}
+- {from: "Edam participants", to: "EDAM participants", ignore_case: true}
+- {from: "CAISO Edam", to: "CAISO EDAM", ignore_case: true}
+- {from: "CAISO's Edam", to: "CAISO's EDAM", ignore_case: true}
+
+# Winter storms, where the name alone would be ambiguous
+- {from: "Storm Yuri", to: "Storm Uri", ignore_case: true}
+- {from: "Storm Elliot", to: "Storm Elliott", ignore_case: true}

@@ -1,0 +1,805 @@
+concepts:
+  # Measuring demand
+  - name: Load Growth
+    aliases: [demand growth, electricity demand growth]
+    definition: "A sustained increase in electricity consumption or peak demand over time, measured in percent a year or in added GW."
+  - name: Peak Demand
+    aliases: [peak load, system peak]
+    definition: "The highest load on a system over a defined interval within a period, usually an hour in a season or a year."
+  - name: Net Energy for Load
+    aliases: [NEL, net energy]
+    definition: "Net generation plus energy receipts minus energy deliveries for a system, so transmission and distribution losses are included."
+  - name: Sales to Ultimate Customers
+    aliases: [retail sales, retail electricity sales]
+    definition: "Electricity billed to retail end users, which excludes direct use and demand met by customer-sited resources."
+  - name: Direct Use of Electricity
+    aliases: [direct use]
+    definition: "Electricity consumed at the site of generation by commercial and industrial producers instead of being sold."
+  - name: Load Factor
+    aliases: [system load factor]
+    definition: "Average demand over a period divided by peak demand in that period."
+  - name: Coincident Peak
+    aliases: [CP, coincident demand]
+    definition: "A customer's or zone's demand at the moment of the larger system's peak."
+  - name: Non-Coincident Peak
+    aliases: [NCP]
+    definition: "A customer's or zone's own highest demand, whenever it occurs."
+  - name: Unrestricted Peak Load
+    aliases: [unrestricted peak]
+    definition: "Peak load before any reduction from load management or voltage reduction."
+  - name: Weather Normalization
+    aliases: [weather normalized load, weather-normalized peak]
+    definition: "Restating observed load as what it would have been under median weather."
+  - name: 50/50 Peak Forecast
+    aliases: [50/50 forecast, median peak forecast]
+    definition: "The peak load forecast with an equal chance of being exceeded or not, given the range of historical weather."
+  - name: 90/10 Peak Forecast
+    aliases: [90/10 forecast, 90/10 weather band]
+    definition: "The peak load forecast at the 90th percentile of simulated weather, which is exceeded about one year in ten."
+  - name: Behind-the-Meter Solar
+    aliases: [BTM solar, distributed solar, small-scale solar, rooftop solar]
+    definition: "Customer-sited solar that lowers metered demand and retail sales without appearing in utility-scale supply."
+  - name: Electrification
+    aliases: [beneficial electrification]
+    definition: "Replacing direct fossil fuel use in transport, buildings or industry with electricity."
+  - name: Winter Peaking
+    aliases: [winter-peaking system, winter peak shift]
+    definition: "A system condition in which the highest annual load falls in winter and not in summer."
+
+  # Forecasting
+  - name: Long-Term Load Forecast
+    aliases: [LTLF, load forecast, long-range load forecast]
+    definition: "A multi-year projection of peak demand and energy by zone, used to set capacity targets and transmission plans."
+  - name: Large Load Adjustment
+    aliases: [LLA, load forecast adjustment, load adjustment]
+    definition: "A manual addition to an econometric load forecast for known large load changes that the model cannot capture."
+  - name: Firm Load Adjustment
+    aliases: [Firm load, Firm large load]
+    definition: "In PJM, a load adjustment backed by an Electric Service Obligation, Construction Commitment or long-term supply commitment plus a financial commitment, the only kind that counts in auction years."
+  - name: Non-Firm Load Adjustment
+    aliases: [Non-Firm load, Non-Firm large load]
+    definition: "In PJM, a load adjustment without those commitments, which may count only in years beyond the capacity auction horizon."
+  - name: Electric Service Obligation
+    aliases: [ESO]
+    definition: "A binding commitment by a prospective retail customer to build facilities, take electric service and pay the associated charges."
+  - name: Construction Commitment
+    aliases: [CC]
+    definition: "A utility's legal obligation to build system facilities to serve load, typically with a customer contribution in aid of construction."
+  - name: Officer Letter
+    aliases: [TSP officer letter]
+    definition: "An attestation from a transmission service provider's officer that ERCOT accepts, alongside contracts, as support for including load in its forecast."
+  - name: Adjusted Load Forecast
+    aliases: [ERCOT adjusted forecast]
+    definition: "ERCOT's discounted view of the load reported by transmission service providers."
+  - name: Top-Down Load Forecast
+    aliases: [top-down forecast]
+    definition: "A forecast that derives regional load from national demand and supply chain limits, not from a project list."
+  - name: Bottom-Up Load Forecast
+    aliases: [bottom-up forecast, project-level forecast]
+    definition: "A forecast built by screening and summing individual projects."
+  - name: Supply-Constrained Load Forecast
+    aliases: [hard supply constraint]
+    definition: "A load forecast capped at what the system can serve at its reliability standard."
+  - name: Speculative Load
+    aliases: [phantom load, ghost load, phantom data center, speculative request]
+    definition: "A load request unlikely to be built, often filed to hold a position or to test several sites."
+  - name: Duplicate Load Request
+    aliases: [duplicative request, duplicative load request]
+    definition: "The same project seeking interconnection at more than one utility or location, so that only a subset can reach operation."
+  - name: Project Realization
+    aliases: [project attrition, success rate]
+    definition: "The share of requested large load projects that are actually built."
+  - name: Load Realization
+    aliases: [realized load]
+    definition: "The share of a completed project's requested MW that appears as actual demand."
+  - name: Load Ramp
+    aliases: [ramp schedule, ramp period, load ramp period]
+    definition: "The time a new load takes to go from first energization to full expected demand."
+
+  # Connecting a large load
+  - name: Large Load
+    aliases: [new large load, large electric load, large energy user]
+    definition: "A single-site customer above a size threshold set by rule or tariff, commonly 25 to 100 MW."
+  - name: Computational Load
+    aliases: [large computational load, LCL]
+    definition: "Load from data centers, crypto mining and similar computing facilities, treated as a distinct class by NERC and Texas regulators."
+  - name: Large Load Interconnection
+    aliases: [load interconnection]
+    definition: "The process of studying and connecting a large customer to the transmission system."
+  - name: Load Interconnection Queue
+    aliases: [load queue, large load queue]
+    definition: "An ordered list of large load requests awaiting study, which ERCOT tracks and PJM does not have."
+  - name: Batch Study
+    aliases: [large load batch study, batch process]
+    definition: "Studying many load requests together so that upgrades and allocations are decided as a group."
+  - name: Transmission Security Agreement
+    aliases: [TSA]
+    definition: "A contract in which a large customer posts security for a transmission owner's costs before energization."
+  - name: Electric Service Agreement
+    aliases: [ESA]
+    definition: "The contract between a utility and a customer that sets contract demand, term and payment obligations."
+  - name: Letter of Authorization
+    aliases: [LOA, letter of agreement]
+    definition: "An early utility-customer agreement, usually with a deposit, that starts engineering before a service agreement is signed."
+  - name: Cost Recovery Agreement
+    aliases: [pro forma cost recovery agreement]
+    definition: "FERC's proposed standard agreement among host utility, transmission owner and RTO that secures a minimum contribution to transmission costs."
+  - name: Speed to Power
+    aliases: [time to power]
+    definition: "The time from site selection to energized supply, which many developers value above the price of power."
+
+  # Tariffs and who pays
+  - name: Large Load Tariff
+    aliases: [LLT, large-load tariff, data center tariff]
+    definition: "A retail rate schedule with special terms for large customers, such as minimum contract terms, minimum bills and collateral."
+  - name: Contract Demand
+    aliases: [contract capacity, contracted capacity]
+    definition: "The MW a customer reserves and commits to pay for in its service agreement."
+  - name: Minimum Billing Demand
+    aliases: [minimum demand charge, minimum take, minimum demand]
+    definition: "A floor on billed demand, set as a share of contract demand regardless of metered use."
+  - name: Minimum Bill
+    aliases: [minimum charge]
+    definition: "A floor on a customer's total periodic charges regardless of usage."
+  - name: Exit Fee
+    aliases: [termination payment, exit charge]
+    definition: "A payment owed if a customer leaves or reduces its load before the contract ends."
+  - name: Collateral Requirement
+    aliases: [financial security, credit support]
+    definition: "Security a customer posts so that a utility can recover costs if the customer defaults."
+  - name: Hold Harmless Provision
+    aliases: [hold harmless]
+    definition: "A term requiring that existing customers not bear the costs of serving a new load."
+  - name: Direct Assignment of Costs
+    aliases: [direct assignment]
+    definition: "Charging specific interconnection, transmission or generation costs to the customer that causes them."
+  - name: Stranded Cost
+    aliases: [stranded asset, stranded cost risk]
+    definition: "The unrecovered cost of assets built for load that did not arrive or that left early."
+  - name: Cost Shifting
+    aliases: [cost shift, cross-subsidy]
+    definition: "Moving the cost of serving one customer group onto others through rates or shared markets."
+  - name: System Headroom
+    aliases: [headroom, grid headroom]
+    definition: "Spare generation and delivery capacity that can serve new load without new investment."
+  - name: Embedded Cost Pricing
+    aliases: [embedded cost rate]
+    definition: "Charging a customer a share of the average cost of the existing system."
+  - name: Incremental Cost Pricing
+    aliases: [incremental pricing]
+    definition: "Charging a customer the added cost of the facilities needed to serve it."
+  - name: And Pricing
+    aliases: [embedded and incremental pricing, double charging]
+    definition: "Charging a new load both incremental costs and a share of embedded system costs, a departure from traditional practice."
+  - name: Large Load Rate Impact
+    aliases: [rate impact]
+    definition: "The change in existing customers' rates from adding a large load, equal to its incremental cost less its revenue, spread over their sales."
+
+  # Peak-based allocation
+  - name: Five Coincident Peak
+    aliases: [5CP]
+    definition: "PJM's five highest non-holiday weekday RTO daily peaks in a summer, published to help allocate capacity obligations."
+  - name: One Coincident Peak
+    aliases: [1CP]
+    definition: "A zone's contribution at a single annual peak, used for PJM network transmission billing."
+  - name: Four Coincident Peak
+    aliases: [4CP]
+    definition: "The average of ERCOT's coincident peaks in June through September, which allocates transmission costs."
+  - name: Twelve Coincident Peak
+    aliases: [12CP]
+    definition: "A transmission allocation method using the peak of each month, advanced in Texas to replace 4CP."
+  - name: Peak Load Contribution
+    aliases: [PLC, capacity ticket, capacity tag]
+    definition: "A customer's share of its zone's weather-normalized peak, which sets its capacity obligation in PJM."
+  - name: Network Service Peak Load
+    aliases: [NSPL]
+    definition: "A customer's daily contribution to zonal peak, used to bill PJM network transmission service."
+  - name: Obligation Peak Load
+    aliases: [OPL]
+    definition: "The sum of the Peak Load Contributions of a load-serving entity's customers in a PJM zone or area."
+  - name: Zonal RPM Scaling Factor
+    aliases: [RPM scaling factor, final zonal scaling factor]
+    definition: "The multiplier that converts prior-summer weather-normalized peaks into delivery-year capacity obligations in PJM."
+  - name: Load Adjustment Obligation Peak Load
+    aliases: [LAOPL]
+    definition: "A zonal load adjustment restated to the weather-normalized base and added to that zone or area's Obligation Peak Load."
+  - name: Locational Reliability Charge
+    aliases: [LRC]
+    definition: "The daily amount a load-serving entity pays in PJM, equal to its unforced capacity obligation times the zonal capacity price."
+  - name: Forecast Pool Requirement
+    aliases: [FPR]
+    definition: "The factor that converts forecast peak load into required unforced capacity in PJM."
+
+  # Flexibility and self-supply
+  - name: Load Flexibility
+    aliases: [demand flexibility, flexible load, large load flexibility]
+    definition: "A load's ability to reduce or move demand when the grid is stressed."
+  - name: Curtailment-Enabled Headroom
+    aliases: [curtailment enabled headroom]
+    definition: "The new load a system can add without new capacity if that load accepts limited curtailment."
+  - name: Temporal Flexibility
+    aliases: [compute load shifting, workload shifting]
+    definition: "Moving compute workloads to other hours to lower grid demand at stressed times."
+  - name: Spatial Flexibility
+    aliases: [geographic load shifting]
+    definition: "Moving compute workloads to other locations to use cheaper or less constrained power."
+  - name: Bring Your Own Capacity
+    aliases: [BYOC, BYOG, BYOP, BYONC, BYODC, bring your own generation, bring your own new capacity, bring your own power, bring your own distributed capacity]
+    definition: "An arrangement in which a new load supplies or contracts for new capacity matching its demand."
+  - name: Co-Location
+    aliases: [co-located load]
+    definition: "End-use load physically connected to a customer facility on the interconnection customer's side of the point of interconnection."
+  - name: Behind-the-Meter Generation
+    aliases: [BTMG, BTM generation, onsite generation]
+    definition: "Generation at a customer's site that serves its load without flowing through the transmission system."
+  - name: Off-Grid Data Center
+    aliases: [islanded data center, islanded facility]
+    definition: "A data center served entirely by onsite power with no grid connection."
+  - name: Connect and Manage
+    aliases: [non-capacity-backed load]
+    definition: "Connecting new load without matching capacity on condition that it can be curtailed before other customers."
+  - name: Non-Firm Transmission Service
+    aliases: [Non-Firm Contract Demand, non-firm service]
+    definition: "Transmission service a customer accepts may be curtailed, in exchange for lower cost or earlier connection."
+  - name: Interim Network Integration Transmission Service
+    aliases: [Interim NITS]
+    definition: "A PJM service for co-located load that converts to firm network service when upgrades finish."
+  - name: Interim Resource Adequacy Service
+    aliases: [IRAS]
+    definition: "PJM's rejected proposal to have electric distributors reduce new large load lacking capacity before emergency load management."
+  - name: Large Load Registry
+    aliases: [PJM large load registry]
+    definition: "PJM's accepted record of each large load's location, ramp schedule and capacity supply."
+  - name: Reliability Backstop Procurement
+    aliases: [RBP, backstop procurement]
+    definition: "A one-time PJM procurement of new capacity to cover an auction shortfall, with costs aimed at large load growth."
+  - name: Expedited Interconnection Track
+    aliases: [EIT]
+    definition: "A temporary PJM path for large generation projects able to reach commercial operation within three years."
+  - name: Virtual Power Plant
+    aliases: [VPP]
+    definition: "An aggregation of distributed resources dispatched together as a single resource."
+  - name: Demand Response
+    aliases: [DR, load management]
+    definition: "Customer load reductions made on request or in response to price, usually for payment."
+  - name: Large Load Demand Management Service
+    aliases: [LLDMS]
+    definition: "An ERCOT service created by SB 6 that competitively procures reductions from loads of 75 MW or more."
+  - name: Controllable Load Resource
+    aliases: [CLR]
+    definition: "A load in ERCOT that can be dispatched directly in the real-time market."
+
+  # Data centers and other sources of load
+  - name: Data Center
+    aliases: [datacenter]
+    definition: "A facility housing computing equipment together with its power and cooling systems."
+  - name: Hyperscale Data Center
+    aliases: [hyperscale campus]
+    definition: "A very large data center campus built and run by, or for, a major cloud or AI company."
+  - name: Power Usage Effectiveness
+    aliases: [PUE]
+    definition: "Total facility electricity divided by the electricity used by IT equipment."
+  - name: IT Load
+    aliases: [IT capacity, critical IT load]
+    definition: "The power drawn, or available to be drawn, by servers, storage and networking equipment."
+  - name: Data Center Utilization
+    aliases: [utilization rate, utilization factor]
+    definition: "A site's demand divided by its capacity."
+  - name: AI Training Workload
+    aliases: [AI training]
+    definition: "Compute used to build AI models, usually in long batch runs."
+  - name: AI Inference Workload
+    aliases: [AI inference, inference load]
+    definition: "Compute that answers live AI requests and so follows user demand."
+  - name: Load Ride-Through
+    aliases: [large load ride-through]
+    definition: "A load's ability to stay connected through a grid disturbance."
+  - name: Large Load Loss Event
+    aliases: [large load trip, data center load drop]
+    definition: "A sudden loss of many MW of load when customer-side protection moves it to backup power."
+  - name: Data Center Moratorium
+    aliases: [local data center moratorium]
+    definition: "A temporary government hold on permits or approvals for data centers."
+  - name: Reshoring
+    aliases: [onshoring]
+    definition: "Moving manufacturing back to the US, which adds industrial load once plants energize."
+  - name: Oil and Gas Electrification
+    aliases: [Permian electrification]
+    definition: "Replacing gas or diesel drives in oil and gas operations with grid power."
+  - name: Cryptocurrency Mining Load
+    aliases: [crypto mining load, bitcoin mining load]
+    definition: "Highly price-responsive computing load from cryptocurrency mining."
+  - name: Electric Vehicle Charging Load
+    aliases: [EV charging load, EV load]
+    definition: "Electricity used to charge plug-in vehicles, which EIA estimates separately from its sector surveys."
+
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Largest US RTO and the main test case, with no load queue and a forecast that sets capacity costs."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Texas grid with no capacity market, a 474.7 GW large-load queue in June 2026 and a state-ordered audit."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Seeks a 120-day study for loads above 200 MW paired with same-zone generation."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Set a 58.0 GW peak record in 2026 and has approved HILL and CHILLS large-load services."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "Board approved a large loads proposal in October 2026 ahead of its show-cause response."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "Its transmission owners plan a separate FERC filing on large-load cost recovery."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "FERC granted its show-cause abeyance, with responses due Nov. 16, 2026."
+  - name: PJM Western Hub
+    kind: market
+    aliases: [PJM West, Western Hub]
+    note: "The benchmark PJM power price, forecast at $84.95/MWh for 2026, up 41%."
+  - name: ERCOT North Hub
+    kind: market
+    aliases: [ERCOT North]
+    note: "The Texas benchmark, forecast at $33.68/MWh for 2026, showing how supply response limits price effects."
+  - name: Permian Basin
+    kind: market
+    aliases: [Permian]
+    note: "Oil and gas electrification drives West Texas load and the contested 765-kV transmission plan."
+
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates transmission and wholesale markets, and its large-load authority stops at the retail meter."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE]
+    note: "Directed FERC to act on large load interconnection and has issued emergency orders on data center backup generation."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Publishes STEO, AEO and EIA-930, the core public demand data."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "Implements SB 6 and adopted softened large-load interconnection standards in September 2026."
+  - name: Virginia State Corporation Commission
+    kind: agency
+    aliases: [Virginia SCC, SCC]
+    note: "Regulates Dominion, reviews its forecast and approved rate class GS-5."
+  - name: Pennsylvania Public Utility Commission
+    kind: agency
+    aliases: [PA PUC]
+    note: "Publishes a load forecast accountability report and faces pressure to curtail data centers first."
+  - name: Bonneville Power Administration
+    kind: agency
+    aliases: [BPA]
+    note: "Aims for a large-load decision by spring 2027."
+  - name: US Census Bureau
+    kind: agency
+    aliases: [Census]
+    note: "Its C30 series carries the monthly private data center construction line."
+
+  # Tech companies and developers
+  - name: Amazon
+    kind: company
+    aliases: [AWS, Amazon Web Services]
+    note: "Guides about $220 billion of 2026 capex and had trailing free cash flow of -$42.4 billion."
+  - name: Google
+    kind: company
+    aliases: [Alphabet]
+    note: "Parent Alphabet spent $51.36 billion in Q3 2026, and Google contracted over 7.8 GW in ERCOT and raised its PJM VPP goal to 1 GW."
+  - name: Microsoft
+    kind: company
+    aliases: []
+    note: "Spent $39.37 billion in fiscal Q1 2027 and signed over 5 GW of behind-the-meter nameplate in 2026."
+  - name: Meta Platforms
+    kind: company
+    aliases: [Meta]
+    note: "Guides $135-$145 billion of 2026 capex and took Williams' onsite gas deal in Ohio."
+  - name: SpaceX
+    kind: company
+    aliases: []
+    note: "Acquired xAI and expects at least 10 GW of added compute in 2027."
+  - name: Anthropic
+    kind: company
+    aliases: []
+    note: "Its IPO filing lists energy delays as a risk, and it plans $50 billion of its own data centers."
+  - name: SB Energy
+    kind: company
+    aliases: []
+    note: "Developer of the 10.4 GW Ohio site that drove AEP's contracted load to 84 GW."
+  - name: Compass Datacenters
+    kind: company
+    aliases: [Compass]
+    note: "Publicly argued that ghost loads received ERCOT allocations while real projects were excluded."
+
+  # Utilities
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Serves the largest data center market, with 53.8 GW under contract and 4.8 GW billed in August 2026."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Reports 84 GW of incremental contracted load by 2031 and a $100 billion capital plan."
+  - name: Exelon
+    kind: company
+    aliases: []
+    note: "Parent of ComEd and PECO, which cut high-probability capacity from 19 GW to 12 GW after requiring TSAs and letters of credit."
+  - name: FirstEnergy
+    kind: company
+    aliases: []
+    note: "Reports about 8 GW contracted, a 19 GW pipeline and 117 GW in load studies."
+  - name: PPL Corporation
+    kind: company
+    aliases: [PPL]
+    note: "Received over 240 GW of requests since 2024 and asked PJM for 12.8 GW of 2030 demand."
+  - name: Oncor Electric Delivery
+    kind: company
+    aliases: [Oncor]
+    note: "Holds 298 GW of service requests, with 44 GW in ERCOT Batch Zero."
+  - name: Sempra
+    kind: company
+    aliases: []
+    note: "Oncor's parent, which publicly supported Abbott's pause."
+  - name: NextEra Energy
+    kind: company
+    aliases: [NextEra]
+    note: "Merging with Dominion in a deal that would hold more than 130 GW of large-load pipeline."
+  - name: Duke Energy
+    kind: company
+    aliases: [Duke]
+    note: "FERC approved its large-load measures on Oct. 9, 2026, a template outside RTOs."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Announced a $70 billion five-year capital plan in October 2026."
+  - name: Ameren Missouri
+    kind: company
+    aliases: []
+    note: "Expects to serve 30% more load within four years."
+
+  # Generators and suppliers
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    note: "Its Bring Your Own Power model targets a 12%-15% pretax IRR on a 1.2 GW Texas plant."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Closed Calpine in January 2026 and benefits from high PJM capacity prices."
+  - name: Vistra
+    kind: company
+    aliases: []
+    note: "Independent power producer with long-term nuclear contracts for hyperscalers."
+  - name: Talen Energy
+    kind: company
+    aliases: [Talen]
+    note: "PJM-focused independent power producer exposed to capacity prices."
+  - name: GE Vernova
+    kind: company
+    aliases: [GEV]
+    note: "Bellwether turbine maker, with 64 GW of firm gas backlog and 58 GW of slots at Q3 2026."
+  - name: Siemens Energy
+    kind: company
+    aliases: []
+    note: "Second major turbine supplier, with about 70 GW of backlog."
+  - name: Mitsubishi Heavy Industries
+    kind: company
+    aliases: [Mitsubishi]
+    note: "Third major turbine supplier, with about 35 GW of backlog."
+  - name: Williams Companies
+    kind: company
+    aliases: [Williams]
+    note: "Builds onsite gas for data centers, including a reported $140-$160/MWh deal for Meta."
+  - name: Kinder Morgan
+    kind: company
+    aliases: []
+    note: "Its record $14.4 billion project backlog is a gas-delivery read on power demand."
+  - name: Bloom Energy
+    kind: company
+    aliases: []
+    note: "Supplies fuel cells for onsite power, including AEP's 702 MW Wyoming project."
+  - name: Voltus
+    kind: company
+    aliases: []
+    note: "Aggregator behind Google's 1 GW distributed capacity goal in PJM."
+  - name: Intersect Power
+    kind: company
+    aliases: [Intersect]
+    note: "Developer acquired by Google, integrating data center and power plant design."
+  - name: Emerald AI
+    kind: company
+    aliases: []
+    note: "Testing compute flexibility with PJM, including at an NVIDIA facility in Manassas."
+  - name: Hubbell
+    kind: company
+    aliases: []
+    note: "Electrical equipment maker reporting data center purchases up 80% since 2025."
+
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Adopted computational load standards on Oct. 26, 2026 and publishes the LTRA."
+  - name: Monitoring Analytics
+    kind: organization
+    aliases: [PJM market monitor, PJM IMM]
+    note: "PJM's monitor, which attributes $29.37 billion over four auctions to data center load and wants a load queue."
+  - name: Potomac Economics
+    kind: organization
+    aliases: [ERCOT IMM, ERCOT market monitor]
+    note: "ERCOT's monitor, a long-standing critic of 4CP."
+  - name: Charles River Associates
+    kind: organization
+    aliases: [CRA]
+    note: "PJM's third-party reviewer, forecasting 30 GW of data center demand in 2030 and an 11.5 GW gap at 1-in-10."
+  - name: PJM Load Analysis Subcommittee
+    kind: organization
+    aliases: [LAS, Load Analysis Subcommittee]
+    note: "Stakeholder forum where utility load adjustments and CRA's forecast are presented in public."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Author of the standard US data center energy estimates and the large-load tariff reviews."
+  - name: The Brattle Group
+    kind: organization
+    aliases: [Brattle, Brattle Group]
+    note: "Co-author of the LBNL tariff brief and the ESIG rate impact modeling."
+  - name: Energy Systems Integration Group
+    kind: organization
+    aliases: [ESIG]
+    note: "Runs the task force showing one 500 MW load can move rates either way."
+  - name: Electric Power Research Institute
+    kind: organization
+    aliases: [EPRI]
+    note: "Publishes Powering Intelligence and causal work finding data centers lowered average rates through 2024."
+  - name: Energy and Environmental Economics
+    kind: organization
+    aliases: [E3]
+    note: "Consultancy behind cost-of-service studies of data center load, including one funded by CloudHQ."
+  - name: Grid Strategies
+    kind: company
+    aliases: []
+    note: "Compiles the national load forecast aggregate of 166 GW over five years."
+  - name: Federal Reserve Bank of Dallas
+    kind: organization
+    aliases: [Dallas Fed]
+    note: "Its 2026 working paper estimates data centers raised wholesale prices 2-6% nationally."
+  - name: Ember
+    kind: organization
+    aliases: []
+    note: "Estimates only about 3% of data center capacity can shift load by 2030."
+  - name: SemiAnalysis
+    kind: organization
+    aliases: []
+    note: "Satellite-based tracker forecasting +38 GW of US IT capacity in 2027, and a seller of that model."
+  - name: BloombergNEF
+    kind: company
+    aliases: [BNEF]
+    note: "Tracks a 253 GW US data center pipeline and sized the ERCOT audit's exposure at 49.8 GW."
+  - name: Cleanview
+    kind: organization
+    aliases: []
+    note: "Tracks about 110 GW of onsite gas underway for data centers."
+  - name: Ascend Analytics
+    kind: company
+    aliases: [Ascend]
+    note: "Estimates ERCOT peak of 120 GW by 2030 at a 55.4% project success rate."
+  - name: Halcyon
+    kind: organization
+    aliases: []
+    note: "Tracker holding 264 large-load tariff filings at Aug. 17, 2026."
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "Counts over $1 trillion and 68 GW of announced large-load projects at member utilities."
+  - name: Data Center Coalition
+    kind: organization
+    aliases: [DCC]
+    note: "Industry group that had not endorsed BAAJA as of Oct. 29, 2026."
+  - name: Electricity Customer Alliance
+    kind: organization
+    aliases: []
+    note: "Tech and customer coalition endorsing BAAJA, led by Jeff Dennis."
+  - name: Corporate Energy Buyers Association
+    kind: organization
+    aliases: [CEBA]
+    note: "Buyer group representing hyperscalers that endorsed BAAJA."
+  - name: RMI
+    kind: organization
+    aliases: [Rocky Mountain Institute]
+    note: "Published a widely used explainer of FERC's large-load orders."
+  - name: Maryland Office of People's Counsel
+    kind: organization
+    aliases: [Maryland OPC]
+    note: "Leading ratepayer challenger of PJM's load adjustments and the 2029/30 target."
+  - name: Organization of MISO States
+    kind: organization
+    aliases: [OMS]
+    note: "State regulators' group coordinating on MISO's show-cause response."
+
+  # People
+  - name: Greg Abbott
+    kind: person
+    aliases: [Gov. Abbott]
+    note: "Texas governor who ordered the Aug. 3, 2026 audit of data centers in ERCOT's process."
+  - name: Josh Shapiro
+    kind: person
+    aliases: [Gov. Shapiro]
+    note: "Pennsylvania governor behind EO 2026-05 and a backer of curtailing uncovered data centers first."
+  - name: Abigail Spanberger
+    kind: person
+    aliases: [Gov. Spanberger]
+    note: "Virginia governor who signed EO 22 and seeks a six-year rate freeze in the NextEra-Dominion review."
+  - name: Laura Swett
+    kind: person
+    aliases: []
+    note: "FERC Chairman during the 2026 large-load orders."
+  - name: David Rosner
+    kind: person
+    aliases: []
+    note: "FERC commissioner who warned about excluding curtailable load from the capacity demand curve."
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Joe Bowring]
+    note: "President of Monitoring Analytics, PJM's market monitor."
+  - name: Tyler Norris
+    kind: person
+    aliases: []
+    note: "Lead author of Rethinking Load Growth, the curtailment-enabled headroom study."
+  - name: Jeff Dennis
+    kind: person
+    aliases: []
+    note: "Executive director of the Electricity Customer Alliance."
+  - name: Thomas Gleeson
+    kind: person
+    aliases: []
+    note: "PUCT chairman overseeing SB 6 implementation and the audit."
+  - name: Pablo Vegas
+    kind: person
+    aliases: []
+    note: "ERCOT chief executive and an addressee of Abbott's directives."
+  - name: Chad Seely
+    kind: person
+    aliases: []
+    note: "ERCOT general counsel who told the PUCT the April 9, 2027 study date would be missed."
+  - name: Christopher Pilong
+    kind: person
+    aliases: []
+    note: "PJM executive who called constant data center load a rising sea level."
+  - name: Bill Barnes
+    kind: person
+    aliases: []
+    note: "NRG executive who says financial screens rewarded those with the most money."
+
+  # Laws, orders and rules
+  - name: Texas Senate Bill 6
+    kind: law
+    aliases: [SB 6]
+    note: "2025 statute on large loads of 75 MW and up, covering disclosure, curtailment and demand management."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "Senate permitting bill that would make computational loads above 20 MW pay embedded and incremental grid costs."
+  - name: Ratepayer Protection Act
+    kind: law
+    aliases: [H.R. 9340]
+    note: "Passed the House 417-3 and failed 57-43 in the Senate on Sept. 30, 2026."
+  - name: GRID Savings Act
+    kind: law
+    aliases: []
+    note: "Sen. Heinrich's alternative directing FERC to require large customers to pay for grid upgrades."
+  - name: Ratepayer Protection Pledge
+    kind: law
+    aliases: []
+    note: "March 2026 White House pledge that new large loads build, bring or buy generation."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [FERC Large Load Show Cause Orders, June 18 show-cause orders, EL26-67, EL26-72]
+    note: "Six section 206 orders of June 18, 2026 to all jurisdictional RTOs, changing no tariff yet."
+  - name: Large Load Interconnection Rulemaking
+    kind: law
+    aliases: [RM26-4, FERC Docket RM26-4, DOE large load ANOPR]
+    note: "The large-load rulemaking DOE directed, with no final rule found as of Nov. 1, 2026."
+  - name: PJM Interim Resource Adequacy Service Order
+    kind: law
+    aliases: ["197 FERC ¶ 61,019", ER26-3515, FERC IRAS rejection order]
+    note: "Oct. 9, 2026 order rejecting IRAS and accepting PJM's large-load definition and registry."
+  - name: FERC PJM Co-Location Order
+    kind: law
+    aliases: [ER26-1088]
+    note: "Dec. 18, 2025 order requiring three new transmission services, with compliance accepted in part in April 2026."
+  - name: FERC 1994 Transmission Pricing Policy
+    kind: law
+    aliases: []
+    note: "The embedded-or-incremental rule that BAAJA would have FERC rewrite."
+  - name: 16 TAC §25.192
+    kind: law
+    aliases: [Texas transmission service rule]
+    note: "Texas rule that sets transmission rates on the 4CP average."
+  - name: 16 TAC §25.194
+    kind: law
+    aliases: [Texas large load interconnection standards]
+    note: "PUCT rule adopted Sept. 18, 2026 with a flat $100,000 study fee."
+  - name: PGRR145
+    kind: law
+    aliases: [Planning Guide Revision Request 145]
+    note: "ERCOT planning rule behind Batch Zero, paired with NPRR1325."
+  - name: NPRR1325
+    kind: law
+    aliases: []
+    note: "ERCOT protocol change that accompanies PGRR145 in the batch study design."
+  - name: New York Executive Order 62
+    kind: law
+    aliases: [EO 62]
+    note: "July 14, 2026 order holding permits for hyperscale sites of 50 MW or more, the only statewide moratorium."
+  - name: Pennsylvania Executive Order 2026-05
+    kind: law
+    aliases: [EO 2026-05]
+    note: "Aug. 18, 2026 order applying above 25 MW and pressing the PUC to curtail data centers first."
+  - name: Virginia Executive Order 22
+    kind: law
+    aliases: [EO 22]
+    note: "September 2026 order that removes by-right approval above 25 MW."
+  - name: Florida Senate Bill 484
+    kind: law
+    aliases: [SB 484]
+    note: "Bars shifting service costs to small customers for sites of 50 MW or more from July 1, 2026."
+  - name: NERC Computational Load Standards
+    kind: law
+    aliases: [NERC large load standards]
+    note: "CLO-001-1, CLO-002-1 and CLO-003-1, for loads of 50 MW and up at 100 kV, adopted Oct. 26, 2026 and bound for FERC."
+  - name: Dominion Rate Schedule GS-5
+    kind: law
+    aliases: [GS-5]
+    note: "Virginia rate class with 14-year terms and $1.5 million per MW of collateral."
+  - name: AEP Ohio Data Center Tariff
+    kind: law
+    aliases: [AEP Ohio DCT]
+    note: "Early large-load tariff with a 25 MW threshold and an exit fee of 36 months of minimum charges."
+
+  # Events
+  - name: Batch Zero
+    kind: event
+    aliases: [ERCOT Batch Zero]
+    note: "ERCOT's first large-load batch study, approved June 18, 2026, with 362 requests and 191.8 GW conditionally classified."
+  - name: ERCOT Data Center Audit
+    kind: event
+    aliases: [Abbott audit, Batch Zero audit]
+    note: "Ordered Aug. 3, 2026, pausing energization approvals, with a report due Dec. 10."
+  - name: July 2024 Data Center Load Loss
+    kind: event
+    aliases: []
+    note: "About 1,500 MW of data center load dropped on July 10, 2024 after six faults in 82 seconds."
+  - name: July 2026 PJM Large Load Loss
+    kind: event
+    aliases: []
+    note: "About 3,900 MW of large load moved to backup on July 22, 2026 after routine transmission events."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA, PJM 2028/2029 Base Residual Auction]
+    note: "Cleared at the $325/MW-day cap and 6,831 MW short of the reliability requirement."
+  - name: 2029-2030 Base Residual Auction
+    kind: event
+    aliases: [2029/30 BRA, PJM 2029/2030 Base Residual Auction]
+    note: "Scheduled for Dec. 9-15, 2026 on the January 2026 forecast."
+  - name: FERC October 2026 Large Load Technical Conference
+    kind: event
+    aliases: []
+    note: "Oct. 21, 2026 conference where PJM described near-constant load as a rising sea level."
+  - name: Summer 2026 Peak Load Records
+    kind: event
+    aliases: []
+    note: "PJM, ERCOT and SPP set records in what EIA called the hottest summer on record nationally."

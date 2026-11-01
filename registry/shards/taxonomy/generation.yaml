@@ -1,0 +1,760 @@
+# Taxonomy shard for the generation pillar: Generation Technologies and Economics.
+# Canonical naming authority for this pillar. Checked 2026-11-01.
+# Ambiguous short forms are left out on purpose: "CT" and "CC" collide with everyday text, and
+# "EDF" is used by both DOE's financing office and the Environmental Defense Fund.
+
+concepts:
+  # Cost and value metrics
+  - name: Levelized Cost of Energy
+    aliases: [LCOE, levelized cost of electricity]
+    definition: "The constant $/MWh price that recovers a plant's capital, fixed and variable costs over its life at a stated capacity factor and discount rate."
+  - name: Levelized Cost of Storage
+    aliases: [LCOS]
+    definition: "The levelized $/MWh or $/kW-year cost of owning, charging and operating a storage system over its life."
+  - name: Levelized Firming Cost
+    aliases: [firming cost, cost of firming intermittency]
+    definition: "The $/MWh cost of buying, at a grid operator's Net CONE, the capacity a resource does not provide after its accreditation."
+  - name: System Levelized Cost of Energy
+    aliases: [System LCOE]
+    definition: "LCOE plus the integration costs a variable resource imposes on the wider power system."
+  - name: Fixed Charge Rate
+    aliases: [FCR]
+    definition: "The annual share of capital cost needed to cover return, depreciation and tax, used to turn $/kW of capex into $/kW-year."
+  - name: Capital Recovery Factor
+    aliases: [CRF]
+    definition: "The annuity factor that converts a present capital cost into equal annual payments at a given discount rate and life."
+  - name: Overnight Capital Cost
+    aliases: [overnight cost]
+    definition: "The cost of building a plant as if it were completed instantly, excluding interest during construction."
+  - name: Interest During Construction
+    aliases: [IDC, allowance for funds used during construction, AFUDC]
+    definition: "Financing cost accrued on capital spent before a plant enters service, which is added to its all-in cost."
+  - name: Weighted Average Cost of Capital
+    aliases: [WACC]
+    definition: "The blended after-tax return required by a project's debt and equity providers, weighted by their shares of financing."
+  - name: Generator Net Revenue
+    aliases: [net revenue]
+    definition: "A plant's revenue from energy, capacity, ancillary services and subsidies less its short-run marginal cost of production."
+  - name: Levelized Total Cost
+    aliases: [levelized revenue requirement]
+    definition: "The annual $/MW-year revenue a new plant needs over its life to cover all costs and earn its target return."
+  - name: Avoidable Cost Rate
+    aliases: [ACR, avoidable cost, going-forward cost]
+    definition: "The annual cost an existing plant would escape by retiring or mothballing for a year."
+  - name: Short-Run Marginal Cost
+    aliases: [SRMC]
+    definition: "The cost of producing one more MWh from a running plant, mainly fuel, emissions and variable maintenance."
+  - name: Cost of New Entry
+    aliases: [CONE, Gross CONE]
+    definition: "An administrative estimate of the annual revenue a reference new plant needs to enter a market."
+  - name: Net Cost of New Entry
+    aliases: [Net CONE]
+    definition: "Cost of New Entry less the energy and ancillary margin a reference plant is expected to earn."
+  - name: Missing Money
+    aliases: [missing money problem]
+    definition: "The gap between a plant's total cost and what it earns in energy and ancillary markets alone."
+  - name: Reliability Pricing Model
+    aliases: [RPM, PJM capacity market]
+    definition: "PJM's forward capacity market, which buys unforced capacity through a Base Residual Auction and later incremental auctions."
+  - name: Base Residual Auction
+    aliases: [BRA]
+    definition: "PJM's main capacity auction for a delivery year, which cleared at the $325/MW-day cap for 2028/29."
+  - name: Market Value of Renewable Generation
+    aliases: [capture price, solar market value, wind market value]
+    definition: "The output-weighted revenue a wind or solar plant earns per MWh, often including capacity value."
+  - name: Value Factor
+    aliases: [capture rate]
+    definition: "A variable resource's output-weighted average price divided by the time-weighted average price in the same market."
+  - name: Stranded Cost
+    aliases: [stranded asset]
+    definition: "Capital cost that can no longer be recovered from the revenue an asset earns."
+  - name: Learning Rate
+    aliases: [experience curve, learning curve]
+    definition: "The percentage fall in unit cost for each doubling of cumulative production of a technology."
+  - name: Time to Power
+    aliases: [speed to power]
+    definition: "The elapsed time from a decision to build until a project delivers electricity to its buyer."
+  - name: Clean Firm Power
+    aliases: [firm clean power, clean firm resource]
+    definition: "Zero-carbon generation that can run on demand for long periods regardless of weather, such as nuclear or geothermal."
+
+  # Operating and capacity measures
+  - name: Capacity Factor
+    aliases: [net capacity factor, NCF]
+    definition: "Actual output over a period divided by the output at full rated power for the entire period."
+  - name: Heat Rate
+    aliases: [plant heat rate]
+    definition: "The fuel energy a plant burns per unit of electricity, stated in Btu/kWh or MMBtu/MWh."
+  - name: Effective Load Carrying Capability
+    aliases: [ELCC]
+    definition: "The share of a resource's capacity that counts toward reliability, based on its contribution during hours of greatest risk."
+  - name: Capacity Accreditation
+    aliases: [resource accreditation, capacity credit]
+    definition: "The process of converting a resource's installed capacity into the amount it may sell or count for resource adequacy."
+  - name: Unforced Capacity
+    aliases: [UCAP]
+    definition: "Installed capacity after derating for accreditation, the unit in which PJM capacity clears."
+  - name: Installed Capacity Rating
+    aliases: [ICAP]
+    definition: "A resource's rated generating capability before any derate for availability or accreditation."
+  - name: Nameplate Capacity
+    aliases: [nameplate rating]
+    definition: "The maximum output a generator is rated for by its manufacturer."
+  - name: Net Summer Capacity
+    aliases: [summer capacity]
+    definition: "The maximum net output a plant can sustain at summer peak, the basis of EIA's fleet tables."
+  - name: Equivalent Forced Outage Rate Demand
+    aliases: [EFORd]
+    definition: "The probability a unit fails to deliver when called on, which PJM used to derate thermal units before ELCC."
+  - name: Minimum Stable Generation
+    aliases: [minimum load, Pmin]
+    definition: "The lowest output at which a thermal unit can run steadily."
+  - name: Ramp Rate
+    aliases: [ramping capability]
+    definition: "The speed at which a unit can change output, in MW per minute."
+  - name: Start-Up Cost
+    aliases: [start cost]
+    definition: "The fuel, power and wear cost of bringing a unit from offline to its minimum load."
+  - name: Cycling Cost
+    aliases: [cycling wear]
+    definition: "The added maintenance and lost efficiency from starting, stopping and ramping a thermal plant."
+  - name: Renewable Curtailment
+    aliases: [wind curtailment, solar curtailment]
+    definition: "A reduction in wind or solar output below what is available, because of grid limits or low prices."
+
+  # Spreads, contracts and business models
+  - name: Spark Spread
+    aliases: [clean spark spread]
+    definition: "The power price less the cost of the gas needed to make a MWh at a stated heat rate."
+  - name: Dark Spread
+    aliases: [clean dark spread]
+    definition: "The power price less the cost of the coal needed to make a MWh at a stated heat rate."
+  - name: Quark Spread
+    aliases: [nuclear spread]
+    definition: "The power price less the cost of nuclear fuel per MWh."
+  - name: Tolling Agreement
+    aliases: [tolling contract, power toll]
+    definition: "A contract in which a buyer pays for a plant's capacity, supplies or pays for fuel, and takes its output."
+  - name: Power Purchase Agreement
+    aliases: [PPA, offtake agreement]
+    definition: "A long-term contract to buy a project's electricity or attributes at a set price."
+  - name: Virtual Power Purchase Agreement
+    aliases: [VPPA, financial PPA]
+    definition: "A financially settled PPA in which the buyer and project exchange the difference between a fixed price and a floating market price."
+  - name: Merchant Generation
+    aliases: [merchant plant, merchant power]
+    definition: "A plant that sells into wholesale markets without a long-term contract or regulated cost recovery."
+  - name: Rate Base
+    aliases: [utility rate base]
+    definition: "The regulated asset value on which a utility earns its authorized return from customers."
+  - name: Integrated Resource Plan
+    aliases: [IRP]
+    definition: "A utility's long-range plan, usually reviewed by a state commission, for meeting demand with supply and retirements."
+  - name: Behind-the-Meter Generation
+    aliases: [BTM generation, on-site generation, onsite power]
+    definition: "Generation that serves a load directly on the customer side of the grid connection."
+  - name: Co-Location
+    aliases: [co-located generation, colocation]
+    definition: "A large load sited at or beside a generator, sometimes sharing its grid connection."
+  - name: Availability Payment
+    aliases: [capacity payment under contract]
+    definition: "A contract payment for keeping a plant available, which does not depend on how much the buyer actually runs it."
+  - name: Reliability Must-Run
+    aliases: [RMR, RMR agreement]
+    definition: "A contract that pays a plant to stay open past its planned retirement for local reliability."
+  - name: Retirement Deferral
+    aliases: [delayed retirement, retirement delay]
+    definition: "A decision or order that keeps a plant running past its announced retirement date."
+
+  # Gas and coal technology and procurement
+  - name: Combined-Cycle Gas Turbine
+    aliases: [CCGT, combined cycle, combined-cycle plant]
+    definition: "A plant that burns gas in a turbine and uses the exhaust heat to raise steam for a second generator."
+  - name: Combustion Turbine
+    aliases: [simple-cycle gas turbine, simple-cycle turbine]
+    definition: "A gas turbine that generates power without recovering its exhaust heat, giving fast starts at a higher heat rate."
+  - name: Aeroderivative Gas Turbine
+    aliases: [aeroderivative, aero turbine]
+    definition: "A light, fast-starting gas turbine adapted from a jet engine."
+  - name: Reciprocating Internal Combustion Engine
+    aliases: [RICE, reciprocating engine, recip]
+    definition: "A piston engine generator that runs on gas, often used in modular blocks for peaking or on-site power."
+  - name: Heat Recovery Steam Generator
+    aliases: [HRSG]
+    definition: "The boiler in a combined-cycle plant that turns turbine exhaust heat into steam."
+  - name: Peaking Power Plant
+    aliases: [peaker, peaker plant]
+    definition: "A plant built to run mainly in the highest-demand hours, typically at low capacity factors."
+  - name: Dual-Fuel Capability
+    aliases: [dual fuel]
+    definition: "The ability of a gas unit to switch to stored oil, which raises its firmness when gas supply fails."
+  - name: Selective Catalytic Reduction
+    aliases: [SCR]
+    definition: "A catalyst system that removes nitrogen oxides from a plant's exhaust."
+  - name: Slot Reservation Agreement
+    aliases: [SRA, turbine slot, manufacturing slot]
+    definition: "A paid reservation for a place in a turbine maker's production schedule, ahead of a firm order."
+  - name: Long-Term Service Agreement
+    aliases: [LTSA]
+    definition: "A multi-year contract in which a turbine maker maintains a plant for fixed and usage-based fees."
+  - name: Engineering Procurement and Construction Contract
+    aliases: [EPC, EPC contract]
+    definition: "A contract in which one party designs, buys and builds a plant, usually on a fixed price and schedule."
+  - name: Final Investment Decision
+    aliases: [FID]
+    definition: "The point at which sponsors commit capital to build a project."
+
+  # Nuclear
+  - name: Pressurized Water Reactor
+    aliases: [PWR]
+    definition: "A light-water reactor that keeps primary coolant under pressure and raises steam in separate steam generators."
+  - name: Boiling Water Reactor
+    aliases: [BWR]
+    definition: "A light-water reactor in which water boils in the core and drives the turbine directly."
+  - name: Small Modular Reactor
+    aliases: [SMR]
+    definition: "A factory-oriented reactor design of roughly 300 MWe or less per unit."
+  - name: High-Temperature Gas-Cooled Reactor
+    aliases: [HTGR]
+    definition: "A reactor cooled by helium and fueled with coated particles, operating at high outlet temperature."
+  - name: Microreactor
+    aliases: [micro reactor]
+    definition: "A very small transportable or factory-built reactor, with NRC's proposed Part 57 aimed at this class."
+  - name: Nuclear Power Uprate
+    aliases: [power uprate, nuclear uprate]
+    definition: "An NRC-approved increase in the licensed output of an existing reactor."
+  - name: Nuclear Plant Restart
+    aliases: [reactor restart]
+    definition: "Returning a shut-down reactor to service, which requires NRC approvals, refurbishment and fuel reload."
+  - name: Subsequent License Renewal
+    aliases: [SLR]
+    definition: "An NRC license extension that takes a reactor from 60 to 80 years of operation."
+  - name: First-of-a-Kind Plant
+    aliases: [FOAK, first of a kind]
+    definition: "The first commercial unit of a design, which carries design and construction risk that later units may avoid."
+
+  # Renewables, hydro, geothermal and storage
+  - name: Single-Axis Tracking
+    aliases: [solar tracker, tracking solar]
+    definition: "A solar mounting system that rotates panels through the day on one axis to raise output."
+  - name: Inverter Loading Ratio
+    aliases: [ILR, DC-to-AC ratio]
+    definition: "The ratio of a solar plant's DC panel capacity to its AC inverter capacity."
+  - name: Hybrid Power Plant
+    aliases: [solar plus storage, PV plus storage, wind plus storage]
+    definition: "A project that pairs generation with storage behind a shared grid connection."
+  - name: Onshore Wind Power
+    aliases: [land-based wind, onshore wind]
+    definition: "Wind generation sited on land."
+  - name: Offshore Wind Power
+    aliases: [offshore wind]
+    definition: "Wind generation sited at sea, in the US under federal leases from BOEM."
+  - name: Wind Repowering
+    aliases: [repowering]
+    definition: "Replacing turbines or major parts at an existing wind farm to raise output and extend life."
+  - name: Construction and Operations Plan
+    aliases: [COP]
+    definition: "The BOEM-approved plan that authorizes building and running an offshore wind project."
+  - name: Conventional Hydropower
+    aliases: [hydroelectric power, hydropower]
+    definition: "Generation from water falling through turbines at a dam or run-of-river site."
+  - name: Pumped Storage Hydropower
+    aliases: [PSH, pumped hydro, pumped storage]
+    definition: "Storage that pumps water uphill at low prices and releases it through turbines at high prices."
+  - name: Hydropower Relicensing
+    aliases: [FERC relicensing]
+    definition: "The multi-year FERC process that renews a non-federal hydropower license."
+  - name: Hydrothermal Geothermal Power
+    aliases: [conventional geothermal]
+    definition: "Generation from natural reservoirs of hot water or steam, usually near tectonic boundaries."
+  - name: Enhanced Geothermal System
+    aliases: [EGS, enhanced geothermal]
+    definition: "Geothermal power from reservoirs created in hot dry rock by drilling and hydraulic stimulation."
+  - name: Superhot Rock Geothermal
+    aliases: [superhot rock]
+    definition: "Geothermal development in rock hot enough for supercritical water, promising more power per well but largely unproven."
+  - name: Battery Energy Storage System
+    aliases: [BESS, battery storage, utility-scale battery]
+    definition: "A grid-connected battery plant with inverters and controls, rated in MW and hours of duration."
+
+  # Tax and trade mechanics
+  - name: Production Tax Credit
+    aliases: [PTC]
+    definition: "A federal income tax credit paid per kWh of qualifying generation for ten years."
+  - name: Investment Tax Credit
+    aliases: [ITC]
+    definition: "A federal income tax credit equal to a percentage of a project's eligible capital cost."
+  - name: Beginning of Construction
+    aliases: [begin construction, start of construction]
+    definition: "The IRS test that fixes which year's tax credit rules apply to a project."
+  - name: Physical Work Test
+    aliases: [physical work of a significant nature]
+    definition: "The way to show construction began by doing significant physical work, now the main test for wind and solar."
+  - name: Continuity Safe Harbor
+    aliases: [continuity requirement]
+    definition: "The rule that treats a project as continuously built if it enters service within four calendar years after the year construction began."
+  - name: Prohibited Foreign Entity
+    aliases: [PFE, foreign entity of concern, FEOC]
+    definition: "An entity tied to a covered foreign nation that disqualifies or limits federal energy tax credits."
+  - name: Material Assistance Cost Ratio
+    aliases: [MACR]
+    definition: "The share of a project's manufactured-product cost that does not come from prohibited foreign entities."
+  - name: Tax Credit Transfer
+    aliases: [transferability, credit transfer]
+    definition: "The sale of a federal energy tax credit for cash to an unrelated taxpayer, usually at a discount."
+  - name: Prevailing Wage and Apprenticeship Requirement
+    aliases: [PWA, prevailing wage and apprenticeship]
+    definition: "The labor conditions that raise a federal credit from its base amount to five times that amount."
+  - name: Minimum Import Price
+    aliases: [MIP]
+    definition: "A floor price for imports below which a duty applies, used for polysilicon and its derivatives since the 2026 proclamation."
+  - name: Antidumping and Countervailing Duty
+    aliases: [AD/CVD, antidumping duty, countervailing duty]
+    definition: "A trade remedy that offsets imports sold below fair value or supported by foreign subsidies."
+  - name: Renewable Energy Certificate
+    aliases: [REC, renewable energy credit]
+    definition: "A tradable certificate for the renewable attribute of one MWh, used for state compliance or voluntary claims."
+  - name: Zero-Emission Credit
+    aliases: [ZEC]
+    definition: "A state payment per MWh to nuclear plants for their carbon-free attribute."
+
+entities:
+  # Markets, hubs and basins
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Largest US RTO and the market with the best public generator economics, through its monitor's Section 7."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Energy-only Texas market where solar, batteries and contracted gas compete without a capacity auction."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Central US market, home of the Campbell dispute and much of the coal fleet."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "Market with among the deepest US solar penetration, and where firmed solar is cheapest in Lazard's six-market comparison."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Wind-heavy central market with the lowest 2025 wind market value, at $15/MWh."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "Market with marginal capacity accreditation since 2024/25."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "Highest 2025 wind market value, at $69/MWh, with wind output up 68% through nine months of 2026."
+  - name: Reliability Backstop Procurement
+    kind: law
+    aliases: [RBP, PJM backstop]
+    note: "PJM procurement of up to 15-year terms for new supply, accepted and suspended by FERC, with a window planned for March 2027."
+  - name: PJM Western Hub
+    kind: market
+    aliases: [Western Hub]
+    note: "Liquid PJM trading hub and the reference for spreads and forwards."
+  - name: Henry Hub
+    kind: market
+    aliases: [Henry Hub spot price]
+    note: "US gas benchmark in Louisiana, which averaged $7.72/MMBtu in January 2026."
+  - name: Mid-Columbia
+    kind: market
+    aliases: [Mid-C, Mid-Columbia Hub]
+    note: "Pacific Northwest hydro-driven trading hub, where EIA expects 2026 prices to fall 23%."
+  - name: Powder River Basin
+    kind: market
+    aliases: [PRB]
+    note: "Wyoming and Montana coal basin that sets delivered coal cost for much of the central US."
+
+  # Agencies and public bodies
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Holds 202(c) emergency power, federal lending and nuclear demonstration funding."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [Loan Programs Office, LPO, DOE lending office]
+    note: "DOE's lender, now directed toward gas, nuclear and grid assets. Do not abbreviate to EDF in the vault."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates wholesale markets, RTO tariffs and non-federal hydropower licenses."
+  - name: Nuclear Regulatory Commission
+    kind: agency
+    aliases: [NRC]
+    note: "Licenses reactors and rewrote much of its rulebook in 2026."
+  - name: Environmental Protection Agency
+    kind: agency
+    aliases: [EPA, US Environmental Protection Agency]
+    note: "Sets air and water rules that drive coal compliance costs, several repealed or delayed since 2025."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Publishes capacity, generation and planned-unit data, including the status codes in Form 860M."
+  - name: Internal Revenue Service
+    kind: agency
+    aliases: [IRS]
+    note: "Writes the beginning-of-construction and foreign-entity guidance that sets credit eligibility."
+  - name: US Department of the Interior
+    kind: agency
+    aliases: [Interior Department, Department of the Interior]
+    note: "Controls offshore wind permits and federal land access for wind, solar and geothermal."
+  - name: Bureau of Ocean Energy Management
+    kind: agency
+    aliases: [BOEM]
+    note: "Interior bureau that leases and permits offshore wind."
+  - name: Bureau of Land Management
+    kind: agency
+    aliases: [BLM]
+    note: "Runs federal geothermal lease sales, where 2026 bids averaged about $112/acre."
+  - name: Bureau of Industry and Security
+    kind: agency
+    aliases: [BIS]
+    note: "Commerce bureau running Section 232 investigations and the polysilicon anti-stockpiling rule."
+  - name: Federal Communications Commission
+    kind: agency
+    aliases: [FCC]
+    note: "Added foreign-produced inverters to its covered list in July 2026."
+  - name: Tennessee Valley Authority
+    kind: agency
+    aliases: [TVA]
+    note: "Federal utility with large reported gas plans and a planned BWRX-300."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Publishes the empirical US solar and wind cost and value reports."
+  - name: National Laboratory of the Rockies
+    kind: organization
+    aliases: [NLR, NREL, National Renewable Energy Laboratory]
+    note: "Publishes the Annual Technology Baseline and geothermal drilling cost curves."
+
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Sets reliability standards and publishes the long-term resource adequacy assessment."
+  - name: Nuclear Energy Institute
+    kind: organization
+    aliases: [NEI]
+    note: "Publishes the fleet cost data behind the $31.88/MWh figure."
+  - name: Organization of MISO States
+    kind: organization
+    aliases: [OMS]
+    note: "Its annual MISO survey was cited by DOE and later showed a turnaround."
+  - name: Environmental Defense Fund
+    kind: organization
+    aliases: []
+    note: "Advocacy group whose analysis counts 90 of 184 coal plants as federally supported."
+  - name: Sierra Club
+    kind: organization
+    aliases: []
+    note: "Tracks the cost of 202(c) orders, about $552 million through Sept. 14, 2026."
+  - name: Earthjustice
+    kind: organization
+    aliases: []
+    note: "Public-interest law group active in the Campbell case and a source of its daily cost figures."
+
+  # Equipment makers
+  - name: GE Vernova
+    kind: company
+    aliases: [GEV]
+    note: "Largest gas turbine maker, with 122 GW under contract at Q3 2026."
+  - name: Siemens Energy
+    kind: company
+    aliases: [Omterra]
+    note: "Second-largest turbine supplier, rebranding as Omterra."
+  - name: Mitsubishi Heavy Industries
+    kind: company
+    aliases: [MHI, Mitsubishi Power]
+    note: "Third of the big three turbine makers."
+  - name: Ansaldo Energia
+    kind: company
+    aliases: [Ansaldo]
+    note: "New entrant back in the US turbine market with a Texas data center order."
+  - name: Trench Group
+    kind: company
+    aliases: []
+    note: "Bushing and instrument transformer maker that GE Vernova agreed to buy for $9 billion."
+  - name: First Solar
+    kind: company
+    aliases: []
+    note: "Domestic-content module incumbent with a 58% gross margin in Q3 2026."
+  - name: Westinghouse Electric Company
+    kind: company
+    aliases: [Westinghouse]
+    note: "AP1000 designer, whose certification renewal runs through 2066."
+  - name: GE Vernova Hitachi Nuclear Energy
+    kind: company
+    aliases: [GVH, GE Hitachi]
+    note: "BWRX-300 vendor, with deliveries set for Ontario in 2030 and TVA in 2032."
+
+  # Generators and utilities
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Largest US nuclear operator, owner of Calpine and sponsor of the Crane restart."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "IPP with gas and nuclear fleets and a conditional $4.2 billion DOE commitment."
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    note: "IPP that bought LS Power assets and sells availability-based new gas to data centers."
+  - name: Talen Energy
+    kind: company
+    aliases: [Talen]
+    note: "IPP built on existing PJM plants and data center contracts."
+  - name: Calpine
+    kind: company
+    aliases: []
+    note: "Gas fleet of about 27 GW bought by Constellation for $26.6 billion."
+  - name: LS Power
+    kind: company
+    aliases: []
+    note: "Private owner buying divested Constellation plants at about $1,142/kW."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Virginia utility building Coastal Virginia Offshore Wind and the 3-GW Cumberland gas center."
+  - name: Duke Energy
+    kind: company
+    aliases: [Duke]
+    note: "Lost its 255-MW North Carolina CT case on Sept. 18, 2026."
+  - name: Southern Company
+    kind: company
+    aliases: [Southern Co]
+    note: "Owner of Vogtle, the last large US reactors completed."
+  - name: Entergy
+    kind: company
+    aliases: [Entergy Louisiana]
+    note: "Largest utility in reported gas plans, with 8.8 GW at Entergy Louisiana."
+  - name: Alliant Energy
+    kind: company
+    aliases: [Alliant]
+    note: "Closed a $5.1 billion DOE package for gas, upgrades and batteries in October 2026."
+  - name: Consumers Energy
+    kind: company
+    aliases: [CMS Energy]
+    note: "Owner of the J.H. Campbell plant and recovering its cost of the DOE orders."
+  - name: Fermi America
+    kind: company
+    aliases: [Project Matador]
+    note: "Largest single entry in reported gas plans, at 11.6 GW, plus four planned reactors."
+  - name: Ørsted
+    kind: company
+    aliases: [Orsted]
+    note: "Developer of Revolution Wind and Sunrise Wind."
+
+  # Nuclear and geothermal developers
+  - name: Holtec International
+    kind: company
+    aliases: [Holtec]
+    note: "Owner of Palisades, attempting the first US reload after decommissioning status."
+  - name: TerraPower
+    kind: company
+    aliases: []
+    note: "Natrium developer and one of two holders of an NRC construction permit as of Sept. 2026."
+  - name: X-energy
+    kind: company
+    aliases: []
+    note: "Xe-100 developer, expecting its Seadrift permit in early 2027."
+  - name: Kairos Power
+    kind: company
+    aliases: [Kairos]
+    note: "Fluoride salt reactor developer holding an NRC construction permit."
+  - name: Oklo
+    kind: company
+    aliases: []
+    note: "Its Groves pilot reached criticality in August 2026, on private land."
+  - name: Fervo Energy
+    kind: company
+    aliases: [Fervo]
+    note: "Leading enhanced geothermal developer, with Cape Station's first unit in service about Oct. 1, 2026."
+
+  # Buyers and benchmark publishers
+  - name: Google
+    kind: company
+    aliases: [Alphabet]
+    note: "Hyperscaler buying firm clean supply across uprates, Duane Arnold and Fervo."
+  - name: Amazon
+    kind: company
+    aliases: [Amazon Web Services, AWS]
+    note: "Contracted for 190 MW of Calvert Cliffs uprates and backs the 12-unit Xe-100 plan in Indiana."
+  - name: Meta Platforms
+    kind: company
+    aliases: [Meta]
+    note: "Buyer in Williams' Ohio on-site gas deal."
+  - name: Williams Companies
+    kind: company
+    aliases: [Williams]
+    note: "Pipeline operator selling on-site gas power, reportedly at $140-160/MWh."
+  - name: Lazard
+    kind: company
+    aliases: []
+    note: "Publisher of the annual LCOE+ benchmark."
+  - name: BloombergNEF
+    kind: company
+    aliases: [BNEF]
+    note: "Source of the $2,157/kW new-gas capex estimate."
+  - name: LevelTen Energy
+    kind: company
+    aliases: [LevelTen]
+    note: "Publishes the PPA offer index, with a new P25 series from Q3 2026."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM Independent Market Monitor, PJM IMM]
+    note: "PJM's market monitor and author of the Section 7 net revenue analysis."
+  - name: Dora Partners
+    kind: company
+    aliases: []
+    note: "Gas turbine market consultancy behind the widely quoted capacity and order estimates."
+
+  # People
+  - name: Scott Strazik
+    kind: person
+    aliases: []
+    note: "GE Vernova CEO, whose earnings calls set the turbine market's tone."
+  - name: Chris Wright
+    kind: person
+    aliases: [Christopher Wright]
+    note: "US Energy Secretary, who signs the 202(c) orders."
+  - name: Tony Brough
+    kind: person
+    aliases: []
+    note: "Dora Partners president and the most-quoted turbine market analyst."
+  - name: Paul Joskow
+    kind: person
+    aliases: []
+    note: "MIT economist who set out why LCOE misleads across dispatchable and intermittent plants."
+  - name: Lion Hirth
+    kind: person
+    aliases: []
+    note: "Economist behind the value factor and the decline of renewable market value with penetration."
+
+  # Laws, orders and cases
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21]
+    note: "2025 law that ended long-run wind and solar credits and added foreign-entity limits."
+  - name: Inflation Reduction Act
+    kind: law
+    aliases: [IRA]
+    note: "2022 law that created the technology-neutral credits and the nuclear production credit."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [Section 202(c), 202(c)]
+    note: "Emergency power DOE uses to keep retiring plants running."
+  - name: Clean Electricity Production Credit
+    kind: law
+    aliases: [Section 45Y, 45Y]
+    note: "Technology-neutral PTC, worth 3.1 cents/kWh in 2026 with labor rules met."
+  - name: Clean Electricity Investment Credit
+    kind: law
+    aliases: [Section 48E, 48E]
+    note: "Technology-neutral ITC, with the same wind and solar cutoff and phase-down as 45Y."
+  - name: Zero-Emission Nuclear Power Production Credit
+    kind: law
+    aliases: [Section 45U, 45U, nuclear production tax credit]
+    note: "Revenue floor for existing reactors, which falls away at current PJM prices."
+  - name: Advanced Manufacturing Production Credit
+    kind: law
+    aliases: [Section 45X, 45X]
+    note: "Credit for US-made components, and a route out of the FCC's foreign inverter ban."
+  - name: IRS Notice 2025-42
+    kind: law
+    aliases: [Notice 2025-42]
+    note: "Removed the 5% safe harbor for most wind and solar and kept four-year continuity."
+  - name: IRS Notice 2026-15
+    kind: law
+    aliases: [Notice 2026-15]
+    note: "Interim material assistance guidance, with final tables due by Dec. 31, 2026."
+  - name: Section 232 of the Trade Expansion Act
+    kind: law
+    aliases: [Section 232]
+    note: "National security tariff authority behind the metals, polysilicon and wind actions."
+  - name: Section 301 of the Trade Act
+    kind: law
+    aliases: [Section 301]
+    note: "Tariff authority now used at 10-12.5% on most partners, replacing the Section 122 surcharge."
+  - name: Proclamation 11052
+    kind: law
+    aliases: [polysilicon proclamation]
+    note: "Sets minimum import prices, including $0.38/W for modules, from Dec. 4, 2026."
+  - name: Proclamation 11074
+    kind: law
+    aliases: [wind proclamation]
+    note: "Finds wind imports a security threat and orders negotiations, not duties."
+  - name: Executive Order 14300
+    kind: law
+    aliases: [EO 14300]
+    note: "May 2025 order that set NRC's rewrite deadlines and 18-month reactor reviews."
+  - name: NRC Part 53
+    kind: law
+    aliases: [Part 53, 10 CFR Part 53]
+    note: "NRC's technology-inclusive licensing rule, effective Apr. 29, 2026."
+  - name: NRC Part 57
+    kind: law
+    aliases: [Part 57, 10 CFR Part 57]
+    note: "NRC's proposed framework for microreactors."
+  - name: Carbon Pollution Standards
+    kind: law
+    aliases: [power plant carbon rule]
+    note: "EPA power plant carbon limits, partially repealed on Sept. 17, 2026."
+  - name: Mercury and Air Toxics Standards
+    kind: law
+    aliases: [MATS]
+    note: "Air toxics rule whose 2024 update was rescinded in February 2026."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "Sept. 11, 2026 D.C. Circuit ruling that vacated the first Campbell order and narrowed 202(c)."
+  - name: Learning Resources v. Trump
+    kind: law
+    aliases: [Learning Resources]
+    note: "Feb. 20, 2026 Supreme Court ruling that IEEPA does not authorize tariffs."
+
+  # Dated events
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Storm Fern]
+    note: "January 2026 storm that spiked gas and power prices and inflated first-half 2026 net revenue."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Storm Uri]
+    note: "February 2021 Texas freeze and the reference case for gas supply failure."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA]
+    note: "Cleared at $325/MW-day, 6,831 MW short, with 524.7 MW of new and uprated generation."
+  - name: Vogtle Units 3 and 4 Completion
+    kind: event
+    aliases: [Vogtle 3 and 4]
+    note: "Last large US reactors completed, the basis of Lazard's new nuclear cost."
+  - name: Palisades Restart
+    kind: event
+    aliases: [Palisades]
+    note: "First attempted US reload after decommissioning status, held in September 2026 after an assembly tilted."
+  - name: Crane Clean Energy Center Restart
+    kind: event
+    aliases: [Crane restart, Crane Clean Energy Center]
+    note: "Former Three Mile Island Unit 1, targeted for 2027."
+  - name: Duane Arnold Restart
+    kind: event
+    aliases: [Duane Arnold]
+    note: "615-MW Iowa restart with a 25-year Google PPA, targeted for Q1 2029."
+  - name: J.H. Campbell Emergency Orders
+    kind: event
+    aliases: [Campbell order, Campbell plant]
+    note: "Series of DOE orders from May 2025 keeping a Michigan coal plant open, the current one expiring Nov. 14, 2026."
+  - name: Cape Station First Power
+    kind: event
+    aliases: [Cape Station]
+    note: "Fervo's Utah project, the first commercial-scale enhanced geothermal delivery, from fall 2026."
+  - name: Revolution Wind Permit Remand
+    kind: event
+    aliases: [Revolution Wind]
+    note: "October 2026 move to reopen a finished project's federal plan, a test of permit finality."

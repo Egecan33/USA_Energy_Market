@@ -1,0 +1,823 @@
+# Reading list: Regulation and Institutions (regulation-institutions). Checked 2026-11-01.
+#
+# Papers: every DOI was confirmed by exact lookup in Crossref, except welton2021rethinking,
+# confirmed in DataCite and OpenAlex. boyd2016accidents and rossi2016brave have no DOI and were
+# confirmed in Semantic Scholar and on the journal page. Where venue says "DOI is the SSRN
+# version", the DOI is the preprint record and the journal version has none. Crossref stores
+# hirsh1999purpa's title only as "PURPA"; the subtitle given here is not in that record.
+#
+# Report URLs: fetched directly and the document title checked, except for the items below.
+# Not confirmed by a direct fetch:
+#   - ferc-2026-state-of-the-markets (url, pdf_url): ferc.gov refuses automated clients (HTTP 403).
+#     Both URLs came from a web search listing with a matching title.
+#   - nrc-2024-short-history (pdf_url): the landing page resolved and lists this path, but the
+#     PDF itself is behind a bot block for automated clients.
+#   - lbnl-2024-retail-price-trends (url): returned 200 early in the run, then 403 on later
+#     requests. The "2024 Update" was the edition shown then, so a newer one may exist.
+#   - ferc-elibrary (dataset): same ferc.gov refusal. The URL is from memory, not from a listing.
+#   - naruc-1992-cost-allocation-manual: the URL resolves to a scanned PDF with no readable text,
+#     so its title was not read directly. RAP's 2020 cost allocation manual cites this exact URL
+#     for this title in its bibliography.
+#
+# Coverage limits:
+#   - "CCI v. PJM Interconnection" is named in the pillar scope but could not be confirmed as a
+#     real case, so it is not listed. One web search found no such caption, and CourtListener
+#     requires a token. Hughes v. Talen's companion case was CPV Maryland v. Talen Energy
+#     Marketing, which may be what was meant.
+#   - The web search budget ran out partway through, so no consultancy or bank report was found
+#     for this pillar. Most later report candidates came from direct fetches of known URLs and
+#     the Federal Register API.
+#   - Reports include statutes, orders and opinions because the scope names them and no other
+#     section fits them.
+
+papers:
+  - id: averch1962behavior
+    title: "Behavior of the Firm Subject to External Regulatory Constraint"
+    authors: [Harvey Averch, Leland Johnson]
+    year: 1962
+    venue: "RAND Paper P-2488-1 (journal version: American Economic Review 52(5), 1962)"
+    doi: "10.7249/p2488-1"
+    url: "https://doi.org/10.7249/p2488-1"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Shows that a rate-of-return constrained monopolist over-invests in capital when the allowed return exceeds the cost of capital, the Averch-Johnson effect behind every argument about rate-base bias."
+  - id: stigler1962regulators
+    title: "What Can Regulators Regulate? The Case of Electricity"
+    authors: [George J. Stigler, Claire Friedland]
+    year: 1962
+    venue: "The Journal of Law and Economics 5, 1-16"
+    doi: "10.1086/466579"
+    url: "https://doi.org/10.1086/466579"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Finds no measurable effect of early state commission regulation on electricity prices, the founding empirical challenge to the idea that regulators constrain utilities."
+  - id: stigler1971theory
+    title: "The Theory of Economic Regulation"
+    authors: [George J. Stigler]
+    year: 1971
+    venue: "The Bell Journal of Economics and Management Science 2(1), 3-21"
+    doi: "10.2307/3003160"
+    url: "https://doi.org/10.2307/3003160"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Argues that regulation is acquired by the industry and run for its benefit, the capture theory behind later work on commissions and utility influence."
+  - id: peltzman1976general
+    title: "Toward a More General Theory of Regulation"
+    authors: [Sam Peltzman]
+    year: 1976
+    venue: "The Journal of Law and Economics 19(2), 211-240"
+    doi: "10.1086/466865"
+    url: "https://doi.org/10.1086/466865"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Formalizes capture as a political-support problem in which regulators balance producer and consumer interests, which explains why regulated prices cross-subsidize and buffer shocks."
+  - id: joskow1974inflation
+    title: "Inflation and Environmental Concern: Structural Change in the Process of Public Utility Price Regulation"
+    authors: [Paul L. Joskow]
+    year: 1974
+    venue: "The Journal of Law and Economics 17(2), 291-327"
+    doi: "10.1086/466794"
+    url: "https://doi.org/10.1086/466794"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Shows that commissions reviewed rates mainly when firms sought nominal price increases, so inflation and environmental costs turned a dormant process into the modern rate-case cycle."
+  - id: baron1982regulating
+    title: "Regulating a Monopolist with Unknown Costs"
+    authors: [David P. Baron, Roger B. Myerson]
+    year: 1982
+    venue: "Econometrica 50(4), 911-930"
+    doi: "10.2307/1912769"
+    url: "https://doi.org/10.2307/1912769"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Founds modern incentive regulation by treating the regulator's problem as one of asymmetric information about the firm's costs."
+  - id: priest1993origins
+    title: "The Origins of Utility Regulation and the \"Theories of Regulation\" Debate"
+    authors: [George L. Priest]
+    year: 1993
+    venue: "The Journal of Law and Economics 36(1, Part 2), 289-323"
+    doi: "10.1086/467276"
+    url: "https://doi.org/10.1086/467276"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Reassesses how utility regulation grew out of municipal franchise contracting and why neither the public-interest nor the capture story explains it cleanly."
+  - id: hausman2011politics
+    title: "How politics, economics, and institutions shaped electric utility regulation in the United States: 1879-2009"
+    authors: [William J. Hausman, John L. Neufeld]
+    year: 2011
+    venue: "Business History 53(5), 723-746"
+    doi: "10.1080/00076791.2011.599589"
+    url: "https://doi.org/10.1080/00076791.2011.599589"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "History of state and national electric utility regulation from the industry's start through the aftermath of the California crisis, tying institutions to the sector's cost structure and politics."
+  - id: kearney1998great
+    title: "The Great Transformation of Regulated Industries Law"
+    authors: [Joseph D. Kearney, Thomas W. Merrill]
+    year: 1998
+    venue: "Columbia Law Review 98(6), 1323-1409"
+    doi: "10.2307/1123301"
+    url: "https://doi.org/10.2307/1123301"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Legal account of the shift from the filed-rate, common-carrier model toward mandatory access and competition across regulated industries."
+  - id: datla2012deconstructing
+    title: "Deconstructing Independent Agencies (and Executive Agencies)"
+    authors: [Kirti Datla, Richard L. Revesz]
+    year: 2012
+    venue: "SSRN (published in Cornell Law Review 98, 2013)"
+    doi: "10.2139/ssrn.2125194"
+    url: "https://doi.org/10.2139/ssrn.2125194"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Catalogues the statutory features of federal agencies, including removal protection and partisan-balance rules, and treats independence as a spectrum, which frames the position of FERC and the NRC after Trump v. Slaughter."
+  - id: besley2003elected
+    title: "Elected versus Appointed Regulators: Theory and Evidence"
+    authors: [Timothy Besley, Stephen Coate]
+    year: 2003
+    venue: "Journal of the European Economic Association 1(5), 1176-1206"
+    doi: "10.1162/154247603770383424"
+    url: "https://doi.org/10.1162/154247603770383424"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Finds that states electing their utility commissioners have lower electricity prices and more pro-consumer regulation than appointing states, the reference result on how PUC selection matters."
+  - id: fremeth2014impact
+    title: "The impact of consumer advocates on regulatory policy in the electric utility sector"
+    authors: [Adam R. Fremeth, Guy L. F. Holburn, Pablo T. Spiller]
+    year: 2014
+    venue: "Public Choice 161(1-2), 157-181"
+    doi: "10.1007/s11127-013-0145-z"
+    url: "https://doi.org/10.1007/s11127-013-0145-z"
+    importance: supporting
+    pillars: [regulation-institutions]
+    why: "Empirical study of state consumer advocates as participants in utility regulation and of how their presence shapes regulatory outcomes."
+  - id: joskow1989regulatory
+    title: "Regulatory Failure, Regulatory Reform, and Structural Change in the Electrical Power Industry"
+    authors: [Paul L. Joskow, Douglas R. Bohi, Frank M. Gollop]
+    year: 1989
+    venue: "Brookings Papers on Economic Activity. Microeconomics 1989, 125-208"
+    doi: "10.2307/2534721"
+    url: "https://doi.org/10.2307/2534721"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Diagnoses the failure of cost-of-service regulation in the 1970s and 1980s and sets out the structural options that framed the restructuring debate."
+  - id: joskow1997restructuring
+    title: "Restructuring, Competition and Regulatory Reform in the U.S. Electricity Sector"
+    authors: [Paul L. Joskow]
+    year: 1997
+    venue: "Journal of Economic Perspectives 11(3), 119-138"
+    doi: "10.1257/jep.11.3.119"
+    url: "https://doi.org/10.1257/jep.11.3.119"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Standard account of why the US moved from vertically integrated monopolies toward competitive generation, written as Order 888 and the first state programs took effect."
+  - id: borenstein2002trouble
+    title: "The Trouble With Electricity Markets: Understanding California's Restructuring Disaster"
+    authors: [Severin Borenstein]
+    year: 2002
+    venue: "Journal of Economic Perspectives 16(1), 191-211"
+    doi: "10.1257/0895330027175"
+    url: "https://doi.org/10.1257/0895330027175"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Explains how market design, tight supply and retail rate rules combined in the 2000-01 California crisis, the episode that stalled restructuring and reshaped FERC market-power policy."
+  - id: fabrizio2007markets
+    title: "Do Markets Reduce Costs? Assessing the Impact of Regulatory Restructuring on US Electric Generation Efficiency"
+    authors: [Kira R. Fabrizio, Nancy L. Rose, Catherine D. Wolfram]
+    year: 2007
+    venue: "American Economic Review 97(4), 1250-1277"
+    doi: "10.1257/aer.97.4.1250"
+    url: "https://doi.org/10.1257/aer.97.4.1250"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Finds that plants in restructured states cut labor and non-fuel operating costs relative to regulated plants, the key evidence that restructuring raised operating efficiency."
+  - id: borenstein2015electricity
+    title: "The US Electricity Industry After 20 Years of Restructuring"
+    authors: [Severin Borenstein, James Bushnell]
+    year: 2015
+    venue: "Annual Review of Economics 7(1), 437-463"
+    doi: "10.1146/annurev-economics-080614-115630"
+    url: "https://doi.org/10.1146/annurev-economics-080614-115630"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Reviews the case for restructuring and its results, arguing that the main political motive was shifting rents rather than expected efficiency gains."
+  - id: cicala2022imperfect
+    title: "Imperfect Markets versus Imperfect Regulation in US Electricity Generation"
+    authors: [Steve Cicala]
+    year: 2022
+    venue: "American Economic Review 112(2), 409-441"
+    doi: "10.1257/aer.20172034"
+    url: "https://doi.org/10.1257/aer.20172034"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Uses the staggered 1999-2012 transition to markets to estimate that market dispatch lowers production costs, the strongest causal evidence on what organized markets add over cost-of-service operation."
+  - id: joskow2025cost
+    title: "Cost-of-service regulation of electricity distribution services in the US"
+    authors: [Paul L. Joskow, Richard Schmalensee]
+    year: 2025
+    venue: "Handbook on Electricity Regulation, Edward Elgar, 44-67"
+    doi: "10.4337/9781035314355.00008"
+    url: "https://doi.org/10.4337/9781035314355.00008"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Current treatment of how cost-of-service regulation is applied to US electricity distribution, by two of the field's leading economists."
+  - id: lim2018dynamic
+    title: "Dynamic Natural Monopoly Regulation: Time Inconsistency, Moral Hazard, and Political Environments"
+    authors: [Claire S. H. Lim, Ali Yurukoglu]
+    year: 2018
+    venue: "Journal of Political Economy 126(1), 263-312"
+    doi: "10.1086/695474"
+    url: "https://doi.org/10.1086/695474"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Quantifies time inconsistency, moral hazard and political ideology in distribution regulation, finding underinvestment and a measurable value of regulatory commitment."
+  - id: borenstein2016economics
+    title: "The economics of fixed cost recovery by utilities"
+    authors: [Severin Borenstein]
+    year: 2016
+    venue: "The Electricity Journal 29(7), 5-12"
+    doi: "10.1016/j.tej.2016.07.013"
+    url: "https://doi.org/10.1016/j.tej.2016.07.013"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Sets out the economics of recovering fixed utility costs through rates, the conceptual base for disputes over fixed charges and rate design in rate cases."
+  - id: dunklewerner2026rate
+    title: "Rate of return regulation revisited"
+    authors: [Karl Dunkle Werner, Stephen Jarvis]
+    year: 2026
+    venue: "Journal of Public Economics 259, 105654"
+    doi: "10.1016/j.jpubeco.2026.105654"
+    url: "https://doi.org/10.1016/j.jpubeco.2026.105654"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Uses a comprehensive rate-case database to find a premium in allowed equity returns over capital-cost benchmarks, strategic timing of rate cases, and 3-4% more capital per percentage point of return on equity."
+  - id: gowrisankaran2026energy
+    title: "Energy Transitions in Regulated Markets"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Mar Reguant]
+    year: 2026
+    venue: "American Economic Review 116(8), 2928-2961"
+    doi: "10.1257/aer.20240094"
+    url: "https://doi.org/10.1257/aer.20240094"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Structural model of rate-of-return regulation during the coal-to-gas transition, built to explain why utilities in regulated states retired coal more slowly than others."
+  - id: davis2022legacy
+    title: "Who Will Pay for Legacy Utility Costs?"
+    authors: [Lucas W. Davis, Catherine Hausman]
+    year: 2022
+    venue: "Journal of the Association of Environmental and Resource Economists 9(6), 1047-1085"
+    doi: "10.1086/719793"
+    url: "https://doi.org/10.1086/719793"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Shows from US gas utilities that networks are rarely removed as customers leave, so fixed costs fall on those who remain, a core cost-recovery problem for regulators during electrification."
+  - id: breyer1973natural
+    title: "The Natural Gas Shortage and the Regulation of Natural Gas Producers"
+    authors: [Stephen Breyer, Paul W. MacAvoy]
+    year: 1973
+    venue: "Harvard Law Review 86(6), 941-987"
+    doi: "10.2307/1340084"
+    url: "https://doi.org/10.2307/1340084"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Classic legal and economic critique of producer price regulation under the Natural Gas Act, linking wellhead price ceilings to the interstate gas shortage."
+  - id: doane1994open
+    title: "Open Access and the Evolution of the U. S. Spot Market for Natural Gas"
+    authors: [Michael J. Doane, Daniel F. Spulber]
+    year: 1994
+    venue: "The Journal of Law and Economics 37(2), 477-517"
+    doi: "10.1086/467321"
+    url: "https://doi.org/10.1086/467321"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Tests how open access on interstate pipelines integrated gas spot markets, the empirical record for the gas restructuring that later informed electricity."
+  - id: joskow2013natural
+    title: "Natural Gas: From Shortages to Abundance in the United States"
+    authors: [Paul L. Joskow]
+    year: 2013
+    venue: "American Economic Review 103(3), 338-343"
+    doi: "10.1257/aer.103.3.338"
+    url: "https://doi.org/10.1257/aer.103.3.338"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Short overview of the move from regulation-induced shortages to shale abundance, including the role of wellhead deregulation and pipeline regulation."
+  - id: hirsh1999purpa
+    title: "PURPA: The Spur to Competition and Utility Restructuring"
+    authors: [Richard F. Hirsh]
+    year: 1999
+    venue: "The Electricity Journal 12(7), 60-72"
+    doi: "10.1016/s1040-6190(99)00060-3"
+    url: "https://doi.org/10.1016/s1040-6190(99)00060-3"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Traces how PURPA's qualifying-facility provisions, passed as an energy conservation measure, opened generation to non-utility entry and prepared the ground for restructuring."
+  - id: schmalensee2019policy
+    title: "Policy Evolution under the Clean Air Act"
+    authors: [Richard Schmalensee, Robert N. Stavins]
+    year: 2019
+    venue: "Journal of Economic Perspectives 33(4), 27-50"
+    doi: "10.1257/jep.33.4.27"
+    url: "https://doi.org/10.1257/jep.33.4.27"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Outlines the Clean Air Act's provisions and amendments and assesses its programs, the background to EPA's authority over the power sector."
+  - id: gowrisankaran2025policy
+    title: "Policy Uncertainty in the Market for Coal Electricity: The Case of Air Toxics Standards"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Wendan Zhang]
+    year: 2025
+    venue: "Journal of Political Economy 133(6), 1757-1795"
+    doi: "10.1086/734779"
+    url: "https://doi.org/10.1086/734779"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Recovers generators' beliefs about enforcement of EPA's Mercury and Air Toxics Standards with a dynamic oligopoly model, quantifying what regulatory uncertainty does to coal plant decisions."
+  - id: hausman2014corporate
+    title: "Corporate Incentives and Nuclear Safety"
+    authors: [Catherine Hausman]
+    year: 2014
+    venue: "American Economic Journal: Economic Policy 6(3), 178-206"
+    doi: "10.1257/pol.6.3.178"
+    url: "https://doi.org/10.1257/pol.6.3.178"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Tests whether the sale of about half of US reactors from regulated utilities to independent producers harmed safety, central evidence on NRC-regulated plants under merchant ownership."
+  - id: ledgerwood2012framework
+    title: "A Framework for the Analysis of Market Manipulation"
+    authors: [Shaun D. Ledgerwood, Paul R. Carpenter]
+    year: 2012
+    venue: "Review of Law & Economics 8(1), 253-295"
+    doi: "10.1515/1555-5879.1577"
+    url: "https://doi.org/10.1515/1555-5879.1577"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Adds uneconomic trading to fraud and market power as a category of manipulation, a framework that maps closely onto FERC and CFTC anti-manipulation enforcement."
+  - id: boyd2016accidents
+    title: "Accidents of Federalism: Ratemaking and Policy Innovation in Public Utility Law"
+    authors: [William Boyd, Ann E. Carlson]
+    year: 2016
+    venue: "UCLA Law Review 63(4), 810"
+    doi: null
+    url: "https://www.uclalawreview.org/accidents-federalism-ratemaking-policy-innovation-public-utility-law/"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Argues that the lack of a single national electricity regime has let states choose market structures and innovate, so the critique of fragmented regulation is overstated."
+  - id: rossi2016brave
+    title: "The Brave New Path of Energy Federalism"
+    authors: [Jim Rossi]
+    year: 2016
+    venue: "Texas Law Review 95(2), 399"
+    doi: null
+    url: "https://texaslawreview.org/the-brave-new-path-of-energy-federalism/"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Shows how three Supreme Court decisions limit dual sovereignty as the organizing principle of New Deal energy statutes and treat federal-state jurisdiction as concurrent for many transactions."
+  - id: welton2021rethinking
+    title: "Rethinking Grid Governance for the Climate Change Era"
+    authors: [Shelley Welton]
+    year: 2021
+    venue: "California Law Review 109"
+    doi: "10.15779/Z381R6N18B"
+    url: "https://www.californialawreview.org/print/rethinking-grid-governance-for-the-climate-change-era"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Argues that fossil fuel incumbents use the governance of regional grid bodies to impede clean energy, and examines how these FERC-regulated institutions could be reformed."
+  - id: peskoe2021utility
+    title: "Is the Utility Transmission Syndicate Forever?"
+    authors: [Ari Peskoe]
+    year: 2021
+    venue: "SSRN (published in Energy Law Journal 42, 2021)"
+    doi: "10.2139/ssrn.3770740"
+    url: "https://doi.org/10.2139/ssrn.3770740"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Traces how investor-owned utilities turned local monopolies into interstate transmission control, and asks whether FERC and states can open that control to competition."
+  - id: klass2022grid
+    title: "Grid Reliability Through Clean Energy"
+    authors: [Alexandra B. Klass, Joshua Macey, Shelley Welton, Hannah Jacobs Wiseman]
+    year: 2022
+    venue: "Stanford Law Review 74(5), 969 (DOI is the SSRN version)"
+    doi: "10.2139/ssrn.3900194"
+    url: "https://www.stanfordlawreview.org/print/article/grid-reliability-through-clean-energy/"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Rejects the claimed tension between clean energy and reliability, arguing that fossil reliance worsens climate-driven outages and that reliability institutions need reform."
+  - id: klass2026president
+    title: "The President and the Power Grid"
+    authors: [Alexandra B. Klass, Dave Owen]
+    year: 2026
+    venue: "Michigan Law Review (essay; DOI is the SSRN version)"
+    doi: "10.2139/ssrn.6509640"
+    url: "https://doi.org/10.2139/ssrn.6509640"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Examines how the second Trump administration used wartime and emergency authority through DOE to stop coal plant retirements, raising the President's role in grid governance and reducing FERC's."
+  - id: gocke2025loper
+    title: "Loper Bright and Judicial Review of Ratemaking"
+    authors: [Alison Gocke, Nathaniel Glass]
+    year: 2025
+    venue: "Seton Hall Law Review 55(5), 1533-1575"
+    doi: "10.60095/awad4940"
+    url: "https://doi.org/10.60095/awad4940"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Addresses how Loper Bright applies to judicial review of ratemaking, the question that decides how much of FERC's just-and-reasonable authority changes after Chevron."
+  - id: busby2021cascading
+    title: "Cascading risks: Understanding the 2021 winter blackout in Texas"
+    authors: [Joshua W. Busby, Kyri Baker, Morgan D. Bazilian, Alex Q. Gilbert, Emily Grubert, Varun Rai, Joshua D. Rhodes, Sarang Shidore, Caitlin A. Smith, Michael E. Webber]
+    year: 2021
+    venue: "Energy Research & Social Science 77, 102106"
+    doi: "10.1016/j.erss.2021.102106"
+    url: "https://doi.org/10.1016/j.erss.2021.102106"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Highly cited analysis of the February 2021 Texas blackout, the reference case for debates on winterization rules and ERCOT's separation from FERC jurisdiction."
+
+reports:
+  - id: uscode-2023-federal-power-act-part-ii
+    title: "Federal Power Act, Part II: Regulation of Electric Utility Companies Engaged in Interstate Commerce (16 U.S.C. ch. 12, subch. II)"
+    publisher: "US Government Publishing Office (GovInfo)"
+    year: 2023
+    url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title16/pdf/USCODE-2023-title16-chap12-subchapII.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title16/pdf/USCODE-2023-title16-chap12-subchapII.pdf"
+    cadence: annual
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Primary text of FERC's electric jurisdiction: section 201 divides federal and state authority, sections 205 and 206 set the just-and-reasonable standard, and sections 202(c) and 215 cover emergencies and reliability."
+  - id: uscode-2023-natural-gas-act
+    title: "Natural Gas Act (15 U.S.C. ch. 15B)"
+    publisher: "US Government Publishing Office (GovInfo)"
+    year: 2023
+    url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/pdf/USCODE-2023-title15-chap15B.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/pdf/USCODE-2023-title15-chap15B.pdf"
+    cadence: annual
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Primary text of FERC's gas jurisdiction, with rate regulation in sections 4 and 5 and pipeline certificates in section 7."
+  - id: congress-2005-energy-policy-act
+    title: "Energy Policy Act of 2005 (Public Law 109-58)"
+    publisher: "US Congress"
+    year: 2005
+    url: "https://www.congress.gov/109/plaws/publ58/PLAW-109publ58.pdf"
+    pdf_url: "https://www.congress.gov/109/plaws/publ58/PLAW-109publ58.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Repealed PUHCA 1935, created mandatory reliability standards under an electric reliability organization, added backstop transmission siting, and gave FERC anti-manipulation authority and larger penalties."
+  - id: scotus-2016-hughes-v-talen
+    title: "Hughes v. Talen Energy Marketing, LLC, 578 U.S. 150 (2016)"
+    publisher: "Supreme Court of the United States"
+    year: 2016
+    url: "https://www.law.cornell.edu/supremecourt/text/14-614"
+    pdf_url: "https://www.supremecourt.gov/opinions/boundvolumes/578bv.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Holds that Maryland's contract-for-differences program intruded on FERC's wholesale authority, the controlling limit on state generation support tethered to wholesale market outcomes."
+  - id: scotus-2016-ferc-v-epsa
+    title: "FERC v. Electric Power Supply Association, 577 U.S. 260 (2016)"
+    publisher: "Supreme Court of the United States"
+    year: 2016
+    url: "https://www.law.cornell.edu/supremecourt/text/14-840"
+    pdf_url: "https://www.supremecourt.gov/opinions/boundvolumes/577bv.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Upholds FERC Order 745 on demand response in wholesale markets, the leading modern statement of where the Federal Power Act draws the federal-state line."
+  - id: scotus-2022-west-virginia-v-epa
+    title: "West Virginia v. EPA, 597 U.S. 697 (2022)"
+    publisher: "Supreme Court of the United States"
+    year: 2022
+    url: "https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Applies the major questions doctrine to reject EPA's generation-shifting approach under Clean Air Act section 111(d), limiting sector-wide power regulation."
+  - id: scotus-2024-loper-bright
+    title: "Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)"
+    publisher: "Supreme Court of the United States"
+    year: 2024
+    url: "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Overrules Chevron so courts decide statutory meaning independently, changing how FERC, EPA, the NRC and the CFTC must defend new readings of their statutes."
+  - id: scotus-2026-trump-v-slaughter
+    title: "Trump v. Slaughter, No. 25-332 (June 29, 2026)"
+    publisher: "Supreme Court of the United States"
+    year: 2026
+    url: "https://www.supremecourt.gov/opinions/25pdf/25-332_new_geil.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/25pdf/25-332_new_geil.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Holds the FTC's for-cause removal provision unconstitutional and overrules what remained of Humphrey's Executor, which puts the removal protections of commissions such as FERC and the NRC in question."
+  - id: ferc-1996-order-888
+    title: "Order No. 888: Promoting Wholesale Competition Through Open Access Non-Discriminatory Transmission Services by Public Utilities; Recovery of Stranded Costs by Public Utilities and Transmitting Utilities"
+    publisher: "Federal Energy Regulatory Commission (Federal Register, 61 FR 21540)"
+    year: 1996
+    url: "https://www.govinfo.gov/content/pkg/FR-1996-05-10/pdf/96-10694.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-1996-05-10/pdf/96-10694.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Requires functional unbundling and non-discriminatory open access tariffs and addresses stranded costs, the foundation of wholesale electricity competition."
+  - id: ferc-2020-order-872
+    title: "Order No. 872: Qualifying Facility Rates and Requirements; Implementation Issues Under the Public Utility Regulatory Policies Act of 1978"
+    publisher: "Federal Energy Regulatory Commission (Federal Register, 85 FR 54638)"
+    year: 2020
+    url: "https://www.govinfo.gov/content/pkg/FR-2020-09-02/pdf/2020-15902.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2020-09-02/pdf/2020-15902.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Major revision of FERC's PURPA regulations, changing how states may set avoided-cost rates and which qualifying facilities keep mandatory purchase rights."
+  - id: ferc-2024-order-1920
+    title: "Order No. 1920: Building for the Future Through Electric Regional Transmission Planning and Cost Allocation"
+    publisher: "Federal Energy Regulatory Commission (Federal Register, 89 FR 49280)"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-06-11/pdf/2024-10872.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-06-11/pdf/2024-10872.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Requires long-term regional transmission planning and cost allocation, modified by Order 1920-A (89 FR 97174), and tests FERC's section 206 authority after Loper Bright."
+  - id: ferc-2026-state-of-the-markets
+    title: "2025 State of the Markets"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2026
+    url: "https://www.ferc.gov/news-events/news/report-3-state-markets-report-2025"
+    pdf_url: "https://www.ferc.gov/sites/default/files/2026-03/26_State-of-the-Market_0324_1430.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regulation-institutions]
+    why: "FERC staff's annual review of gas and electricity markets; the March 2026 edition covers data center demand and historically high interconnection queue withdrawals."
+  - id: doe-2025-large-load-directive
+    title: "Secretary of Energy's Direction that the Federal Energy Regulatory Commission Initiate Rulemaking Procedures and Proposal Regarding the Interconnection of Large Loads Pursuant to the Secretary's Authority Under Section 403 of the Department of Energy Organization Act"
+    publisher: "US Department of Energy"
+    year: 2025
+    url: "https://www.energy.gov/sites/default/files/2025-10/403%20Large%20Loads%20Letter.pdf"
+    pdf_url: "https://www.energy.gov/sites/default/files/2025-10/403%20Large%20Loads%20Letter.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "DOE's section 403 direction to FERC on large-load interconnection, which opened docket RM26-4 and led to six show-cause orders to RTOs on June 18, 2026, testing the line between DOE, FERC and state retail authority."
+  - id: doe-2025-resource-adequacy
+    title: "Resource Adequacy Report: Evaluating the Reliability and Security of the United States Electric Grid"
+    publisher: "US Department of Energy"
+    year: 2025
+    url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    pdf_url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Written under the 2025 executive order on grid reliability, it sets the uniform methodology for identifying at-risk regions and guiding federal reliability interventions."
+  - id: nerc-2026-long-term-reliability-assessment
+    title: "2025 Long-Term Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regulation-institutions]
+    why: "The reliability organization's ten-year resource adequacy outlook; the January 2026 edition calls the outlook worsening, with large loads driving demand growth."
+  - id: cftc-2013-rto-iso-exemption
+    title: "Final Order in Response to a Petition From Certain Independent System Operators and Regional Transmission Organizations To Exempt Specified Transactions Authorized by a Tariff or Protocol Approved by the Federal Energy Regulatory Commission or the Public Utility Commission of Texas From Certain Provisions of the Commodity Exchange Act Pursuant to the Authority Provided in the Act"
+    publisher: "Commodity Futures Trading Commission (Federal Register, 78 FR 19880)"
+    year: 2013
+    url: "https://www.govinfo.gov/content/pkg/FR-2013-04-02/pdf/2013-07634.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2013-04-02/pdf/2013-07634.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Exempts specified RTO and ISO transactions from most of the Commodity Exchange Act, the main document on the boundary between CFTC and FERC oversight of power markets."
+  - id: nrc-2024-short-history
+    title: "A Short History of Nuclear Regulation, 1946-2024 (NUREG/BR-0175, Revision 3)"
+    publisher: "US Nuclear Regulatory Commission"
+    year: 2024
+    url: "https://www.nrc.gov/reading-rm/doc-collections/nuregs/brochures/br0175/"
+    pdf_url: "https://www.nrc.gov/docs/ML2421/ML24211A051.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "The NRC's own institutional history by its staff historians, the quickest route into how nuclear licensing and safety oversight developed."
+  - id: epa-2026-carbon-standards-partial-repeal
+    title: "Partial Repeal of the Carbon Pollution Standards for Fossil Fuel-Fired Electric Generating Units"
+    publisher: "US Environmental Protection Agency (Federal Register, 91 FR 58954)"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Repeals most of the 2024 Carbon Pollution Standards for power plants, after EPA's February 2026 rescission of the greenhouse gas endangerment finding (91 FR 7686), and marks the current state of power-sector carbon rules."
+  - id: eia-1993-puhca
+    title: "Public Utility Holding Company Act of 1935: 1935-1992"
+    publisher: "US Energy Information Administration"
+    year: 1993
+    url: "https://www.eia.gov/electricity/archive/0563.pdf"
+    pdf_url: "https://www.eia.gov/electricity/archive/0563.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Federal statistical agency's history of the 1935 act and its administration, a concise public account of why utility holding companies were broken up."
+  - id: eia-2000-changing-structure
+    title: "The Changing Structure of the Electric Power Industry 2000: An Update"
+    publisher: "US Energy Information Administration"
+    year: 2000
+    url: "https://www.eia.gov/electricity/archive/056200.pdf"
+    pdf_url: "https://www.eia.gov/electricity/archive/056200.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Agency reference on industry ownership, federal policy and state restructuring as of 2000, useful for dating who changed what and when."
+  - id: rap-2016-electricity-regulation-guide
+    title: "Electricity Regulation In the US: A Guide (Second Edition)"
+    publisher: "Regulatory Assistance Project"
+    year: 2016
+    url: "https://www.raponline.org/knowledge-center/electricity-regulation-in-the-us-a-guide-2/"
+    pdf_url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Practical guide to how US electricity regulation works, including revenue requirements, rate cases and rate design, and a common first read for commission staff and advocates."
+  - id: naruc-1992-cost-allocation-manual
+    title: "Electric Utility Cost Allocation Manual"
+    publisher: "National Association of Regulatory Utility Commissioners"
+    year: 1992
+    url: "https://pubs.naruc.org/pub/53A3986F-2354-D714-51BD-23412BCFEDFD"
+    pdf_url: "https://pubs.naruc.org/pub/53A3986F-2354-D714-51BD-23412BCFEDFD"
+    cadence: one-off
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Standard reference for embedded and marginal cost-of-service studies, and the last comprehensive publication on the topic before RAP's 2020 manual."
+  - id: lbnl-2024-retail-price-trends
+    title: "Retail Electricity Price and Cost Trends: 2024 Update"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2024
+    url: "https://emp.lbl.gov/publications/retail-electricity-price-and-cost"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Tracks retail electricity prices and the utility cost components behind them, the reference for current affordability debates at state commissions."
+  - id: monitoringanalytics-2026-pjm-state-of-the-market
+    title: "2025 State of the Market Report for PJM"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol1.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Market monitor's annual review of competitiveness and market power in PJM, including the capacity market at the center of the Hughes and state-subsidy disputes."
+  - id: harvard-2025-extracting-profits
+    title: "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power"
+    publisher: "Harvard Electricity Law Initiative"
+    year: 2025
+    url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    pdf_url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "Eliza Martin and Ari Peskoe show how utility ratemaking can shift the cost of serving data centers onto other ratepayers, a leading analysis for large-load tariff cases."
+
+books:
+  - id: bonbright1961principles
+    title: "Principles of Public Utility Rates"
+    authors: [James C. Bonbright]
+    year: 1961
+    publisher: "Columbia University Press"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Foundational statement of the attributes of a sound rate structure; a 1988 second edition with Danielsen and Kamerschen is still cited in rate cases."
+  - id: kahn1988economics
+    title: "The Economics of Regulation: Principles and Institutions"
+    authors: [Alfred E. Kahn]
+    year: 1988
+    publisher: "MIT Press"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Two-volume standard text on the economic principles and institutions of regulation, first published in 1970-71, including the case for marginal-cost pricing."
+  - id: phillips1993regulation
+    title: "The Regulation of Public Utilities: Theory and Practice"
+    authors: [Charles F. Phillips Jr.]
+    year: 1993
+    publisher: "Public Utilities Reports"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Comprehensive practitioner treatise on commissions, rate base, rate of return and rate structure."
+  - id: joskow1983markets
+    title: "Markets for Power: An Analysis of Electrical Utility Deregulation"
+    authors: [Paul L. Joskow, Richard Schmalensee]
+    year: 1983
+    publisher: "MIT Press"
+    importance: seminal
+    pillars: [regulation-institutions]
+    why: "Early rigorous assessment of electricity deregulation options, which framed the policy debate more than a decade before Order 888."
+  - id: hirsh1999power
+    title: "Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System"
+    authors: [Richard F. Hirsh]
+    year: 1999
+    publisher: "MIT Press"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Historical account of how the utility consensus broke down, from PURPA and non-utility generators to restructuring."
+  - id: hempling2013regulating
+    title: "Regulating Public Utility Performance: The Law of Market Structure, Pricing and Jurisdiction"
+    authors: [Scott Hempling]
+    year: 2013
+    publisher: "American Bar Association"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Legal treatise on public utility law, covering market structure, ratemaking and the division of federal and state jurisdiction."
+  - id: macavoy2001natural
+    title: "The Natural Gas Market: Sixty Years of Regulation and Deregulation"
+    authors: [Paul W. MacAvoy]
+    year: 2001
+    publisher: "Yale University Press"
+    importance: core
+    pillars: [regulation-institutions]
+    why: "Economic history of gas price and pipeline regulation from the Natural Gas Act through partial deregulation."
+  - id: merrill2022chevron
+    title: "The Chevron Doctrine: Its Rise and Fall, and the Future of the Administrative State"
+    authors: [Thomas W. Merrill]
+    year: 2022
+    publisher: "Harvard University Press"
+    importance: recent
+    pillars: [regulation-institutions]
+    why: "History and analysis of Chevron written just before its end, the best background for reading Loper Bright."
+
+datasets:
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Cleaned and linked open data from FERC Form 1 and Form 714, EIA-860, EIA-861 and EIA-923, and EPA CEMS; the easiest route to utility rate base, expense and plant data for cost-of-service work."
+  - id: eia-861
+    name: "Annual Electric Power Industry Report, Form EIA-861"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Annual utility-level retail sales, revenue, customers and ownership type by state; the base panel for comparing regulated, restructured and public power utilities."
+  - id: openei-urdb
+    name: "U.S. Utility Rate Database"
+    publisher: "OpenEI"
+    url: "https://apps.openei.org/USURDB/"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Public collection of retail electricity tariffs by utility, for rate design and bill analysis."
+  - id: federal-register-api
+    name: "Federal Register API"
+    publisher: "Office of the Federal Register"
+    url: "https://www.federalregister.gov/api/v1/documents.json"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Programmatic access to rules, proposed rules and notices from FERC, DOE, EPA, the NRC and the CFTC, with links to GovInfo PDFs; the way to track rulemakings across all the agencies in this pillar."
+  - id: courtlistener
+    name: "CourtListener REST API"
+    publisher: "Free Law Project"
+    url: "https://www.courtlistener.com/help/api/rest/"
+    access: api-key
+    pillars: [regulation-institutions]
+    what: "Court opinions and dockets, useful for following D.C. Circuit and other appeals from FERC, EPA and NRC actions."
+  - id: ferc-elibrary
+    name: "FERC eLibrary"
+    publisher: "Federal Energy Regulatory Commission"
+    url: "https://elibrary.ferc.gov/eLibrary/search"
+    access: free
+    pillars: [regulation-institutions]
+    what: "FERC's docket system of orders, filings and comments, the primary record of every jurisdictional dispute before the Commission."
+  - id: cftc-cot
+    name: "Commitments of Traders"
+    publisher: "Commodity Futures Trading Commission"
+    url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Weekly positions by trader category in futures and options markets, including energy contracts, for studying the markets the CFTC oversees."
+  - id: epa-campd
+    name: "Clean Air Markets Program Data (CAMPD)"
+    publisher: "US Environmental Protection Agency"
+    url: "https://campd.epa.gov/"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Power plant emissions, compliance and allowance data for EPA's market-based programs, useful for measuring what EPA rules did to the fleet."
+  - id: nerc-enforcement
+    name: "NERC Enforcement Dispositions"
+    publisher: "North American Electric Reliability Corporation"
+    url: "https://www.nerc.com/programs/enforcement/enforcement-actions"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Public record of violations of mandatory reliability standards and their dispositions, showing how section 215 enforcement works; standards are at https://www.nerc.com/standards/us-reliability-standards."
+  - id: nrc-reactor-status
+    name: "Power Reactor Status Reports"
+    publisher: "US Nuclear Regulatory Commission"
+    url: "https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/"
+    access: free
+    pillars: [regulation-institutions]
+    what: "Power level reports for each US commercial reactor, useful with NRC licensing and oversight records for studying plant operations."

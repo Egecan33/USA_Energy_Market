@@ -14,7 +14,10 @@ from kb.textutil import block_id, parse_ts
 
 TARGET_PARAGRAPH_SEC = 60.0
 TARGET_PARAGRAPH_WORDS = 220
+# A paragraph waits for a sentence end, but automatic captions may never reach one.
+MAX_OVERRUN = 2
 _SENTENCE_END = re.compile(r"[.!?][\"')\]]*$")
+_SENTENCE_BREAK = re.compile(r"(?<=[.!?])\s+")
 _PARAGRAPH_ID = re.compile(r"^p(\d{4})$")
 
 
@@ -33,11 +36,14 @@ def _is_timed(segments: list[Segment]) -> bool:
 def _should_break(run: list[Segment], next_segment: Segment, timed: bool) -> bool:
     if next_segment.speaker != run[0].speaker:
         return True
-    if not _SENTENCE_END.search(run[-1].text.strip()):
-        return False
     if timed:
-        return next_segment.start - run[0].start >= TARGET_PARAGRAPH_SEC
-    return sum(len(segment.text.split()) for segment in run) >= TARGET_PARAGRAPH_WORDS
+        size, target = next_segment.start - run[0].start, TARGET_PARAGRAPH_SEC
+    else:
+        size = sum(len(segment.text.split()) for segment in run)
+        target = TARGET_PARAGRAPH_WORDS
+    if size >= target * MAX_OVERRUN:
+        return True
+    return size >= target and bool(_SENTENCE_END.search(run[-1].text.strip()))
 
 
 def _unique_timed_block(start: float, used: set[str]) -> str:
@@ -50,10 +56,23 @@ def _unique_timed_block(start: float, used: set[str]) -> str:
     return block
 
 
-def to_paragraphs(transcript: Transcript) -> list[Paragraph]:
-    """Split a transcript at speaker changes and at sentence ends near the target length."""
+def _sentences(segment: Segment) -> list[Segment]:
+    """Split a long untimed segment, since publishers can write a whole turn on one line.
+
+    Timed segments stay whole, because a sentence inside one has no time of its own.
+    """
+    if len(segment.text.split()) < TARGET_PARAGRAPH_WORDS:
+        return [segment]
+    parts = _SENTENCE_BREAK.split(segment.text.strip())
+    return [segment.model_copy(update={"text": part}) for part in parts]
+
+
+def paragraph_runs(transcript: Transcript) -> list[list[Segment]]:
+    """Return the segments behind each paragraph of `to_paragraphs`, in the same order."""
     segments = [segment for segment in transcript.segments if segment.text.strip()]
     timed = _is_timed(segments)
+    if not timed:
+        segments = [part for segment in segments for part in _sentences(segment)]
 
     runs: list[list[Segment]] = []
     for segment in segments:
@@ -61,6 +80,13 @@ def to_paragraphs(transcript: Transcript) -> list[Paragraph]:
             runs[-1].append(segment)
         else:
             runs.append([segment])
+    return runs
+
+
+def to_paragraphs(transcript: Transcript) -> list[Paragraph]:
+    """Split a transcript at speaker changes and at sentence ends near the target length."""
+    runs = paragraph_runs(transcript)
+    timed = _is_timed([segment for run in runs for segment in run])
 
     paragraphs: list[Paragraph] = []
     used: set[str] = set()

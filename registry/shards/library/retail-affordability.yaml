@@ -1,0 +1,819 @@
+papers:
+  # Pricing theory and how households respond to price
+  - id: boiteux1960peak
+    title: "Peak-Load Pricing"
+    authors: [M. Boiteux]
+    year: 1960
+    venue: "The Journal of Business"
+    doi: "10.1086/294331"
+    url: "https://doi.org/10.1086/294331"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "The marginal-cost result that prices should track the cost of serving each period, the theoretical root of every time-of-use and peak tariff."
+  - id: feldstein1972equity
+    title: "Equity and Efficiency in Public Sector Pricing: The Optimal Two-Part Tariff"
+    authors: [Martin S. Feldstein]
+    year: 1972
+    venue: "The Quarterly Journal of Economics"
+    doi: "10.2307/1880558"
+    url: "https://doi.org/10.2307/1880558"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Shows that once equity matters the best two-part tariff can set price above marginal cost with a lower fixed fee, the argument that still frames fixed charge fights."
+  - id: reiss2008what
+    title: "What changes energy consumption? Prices and public pressures"
+    authors: [Peter C. Reiss, Matthew W. White]
+    year: 2008
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2008.00032.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2008.00032.x"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Household data from California's 2000 to 2001 energy crisis show that capping prices after a shock gives up large demand reductions, a classic on the politics of retail rate spikes."
+  - id: ito2014consumers
+    title: "Do Consumers Respond to Marginal or Average Price? Evidence from Nonlinear Electricity Pricing"
+    authors: [Koichiro Ito]
+    year: 2014
+    venue: "American Economic Review"
+    doi: "10.1257/aer.104.2.537"
+    url: "https://doi.org/10.1257/aer.104.2.537"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Finds California households respond to average rather than marginal price, which undercuts the conservation case for steeply tiered residential rates."
+  - id: borenstein2005long
+    title: "The Long-Run Efficiency of Real-Time Electricity Pricing"
+    authors: [Severin Borenstein]
+    year: 2005
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol26-no3-5"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol26-no3-5"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Quantifies the long-run gains from real-time retail pricing, the standard reference for what flat retail rates cost the system."
+
+  # Retail choice and restructured states
+  - id: joskow2006retail
+    title: "Retail electricity competition"
+    authors: [Paul Joskow, Jean Tirole]
+    year: 2006
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2006.tb00058.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2006.tb00058.x"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Examines competitive retail supply when consumers lack real-time meters and are billed on load profiles, setting out when retail competition can and cannot improve on regulation."
+  - id: borenstein2015us
+    title: "The US Electricity Industry After 20 Years of Restructuring"
+    authors: [Severin Borenstein, James Bushnell]
+    year: 2015
+    venue: "Annual Review of Economics"
+    doi: "10.1146/annurev-economics-080614-115630"
+    url: "https://doi.org/10.1146/annurev-economics-080614-115630"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Argues that restructuring was driven by the gap between regulated rates and marginal cost and that its gains did not clearly reach retail prices, the standard account of what deregulation did for consumers."
+  - id: dormady2019who
+    title: "Who Pays for Retail Electric Deregulation? Evidence of Cross-Subsidization from Complete Bill Data"
+    authors: [Noah Dormady, Matthew Hoyt, Alfredo Roa-Henriquez, William Welch]
+    year: 2019
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.40.2.ndor"
+    url: "https://doi.org/10.5547/01956574.40.2.ndor"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Uses complete Ohio bills, including the riders and surcharges EIA averages miss, to identify cross-subsidies that generally cancelled the favorable effects of restructuring."
+  - id: rose2024retail
+    title: "Retail Electricity Market Restructuring and Retail Rates"
+    authors: [Kenneth Rose, Brittany L. Tarufelli, Gregory B. Upton]
+    year: 2024
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.45.1.kros"
+    url: "https://doi.org/10.5547/01956574.45.1.kros"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Finds rates rose in restructured states relative to counterfactuals, with the gap gone twelve years later, and that restructuring made retail prices more responsive to natural gas prices."
+
+  # Texas and the ERCOT retail market
+  - id: hortacsu2017power
+    title: "Power to Choose? An Analysis of Consumer Inertia in the Residential Electricity Market"
+    authors: [Ali Hortaçsu, Seyed Ali Madanizadeh, Steven L. Puller]
+    year: 2017
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20150235"
+    url: "https://doi.org/10.1257/pol.20150235"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Household data from Texas show inertia and a lasting brand advantage for incumbent retailers, the core evidence on why retail choice delivers less than price comparisons imply."
+  - id: hartley2019electricity
+    title: "Electricity reform and retail pricing in Texas"
+    authors: [Peter R. Hartley, Kenneth B. Medlock, Olivera Jankovska]
+    year: 2019
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2018.12.024"
+    url: "https://doi.org/10.1016/j.eneco.2018.12.024"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Finds that post-reform retail prices in Texas track wholesale prices more closely and that reform reduced retailer costs, the main positive evidence for the ERCOT retail model."
+  - id: brown2020residential
+    title: "Residential electricity pricing in Texas's competitive retail market"
+    authors: [David P. Brown, Chen-Hao Tsai, C.K. Woo, Jay Zarnikau, S. Zhu]
+    year: 2020
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2020.104953"
+    url: "https://doi.org/10.1016/j.eneco.2020.104953"
+    importance: core
+    pillars: [retail-affordability]
+    why: "A panel of plans from the Power to Choose website for 2014 to 2018 shows only 43 to 45 percent of projected wholesale price changes pass through to advertised REP prices."
+
+  # Community choice aggregation
+  - id: deryugina2020long
+    title: "The Long-Run Dynamics of Electricity Demand: Evidence from Municipal Aggregation"
+    authors: [Tatyana Deryugina, Alexander MacKay, Julian Reif]
+    year: 2020
+    venue: "American Economic Journal: Applied Economics"
+    doi: "10.1257/app.20180256"
+    url: "https://doi.org/10.1257/app.20180256"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Uses municipal aggregation in over 250 Illinois communities as a natural experiment, with the price elasticity of residential demand growing from -0.09 in six months to -0.27 after two years."
+  - id: hess2019coalitions
+    title: "Coalitions, framing, and the politics of energy transitions: Local democracy and community choice in California"
+    authors: [David J. Hess]
+    year: 2019
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2018.11.013"
+    url: "https://doi.org/10.1016/j.erss.2018.11.013"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Case study of the coalitions and local democracy framing behind community choice in California, useful for reading CCA politics in other states."
+  - id: diezmartinez2023powering
+    title: "Powering just energy transitions: A review of the justice implications of community choice aggregation"
+    authors: [Claudia V. Diezmartínez, A. Zhang]
+    year: 2023
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2023.103221"
+    url: "https://doi.org/10.1016/j.erss.2023.103221"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Reviews the evidence on the justice implications of CCAs, the best single entry point on whether they deliver for affordability and participation."
+
+  # Net metering and rooftop solar
+  - id: darghouth2011impact
+    title: "The impact of rate design and net metering on the bill savings from distributed PV for residential customers in California"
+    authors: [Naïm R. Darghouth, Galen Barbose, Ryan Wiser]
+    year: 2011
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2011.05.040"
+    url: "https://doi.org/10.1016/j.enpol.2011.05.040"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Shows that residential PV bill savings in California depend heavily on rate design and the net metering structure, the founding analysis behind later net billing reforms."
+  - id: darghouth2016net
+    title: "Net metering and market feedback loops: Exploring the impact of retail rate design on distributed PV deployment"
+    authors: [Naïm R. Darghouth, Ryan H. Wiser, Galen Barbose, Andrew D. Mills]
+    year: 2016
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2015.10.120"
+    url: "https://doi.org/10.1016/j.apenergy.2015.10.120"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Models the feedback between retail rates, rate design and distributed PV deployment, the reference test of the utility death spiral argument."
+  - id: brown2017designing
+    title: "Designing Compensation for Distributed Solar Generation: Is Net Metering Ever Optimal?"
+    authors: [David P. Brown, David E. M. Sappington]
+    year: 2017
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.38.3.dbro"
+    url: "https://doi.org/10.5547/01956574.38.3.dbro"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Derives the optimal payment for distributed solar and shows when paying the full retail rate, as net metering does, is and is not optimal, the theory under NEM successor tariffs."
+  - id: borenstein2017private
+    title: "Private Net Benefits of Residential Solar PV: The Role of Electricity Tariffs, Tax Incentives, and Rebates"
+    authors: [Severin Borenstein]
+    year: 2017
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/691978"
+    url: "https://doi.org/10.1086/691978"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Separates the roles of tariffs, tax incentives and rebates in rooftop solar's private value, including how California's nonlinear rates steered benefits toward higher-income adopters."
+  - id: sunter2019disparities
+    title: "Disparities in rooftop photovoltaics deployment in the United States by race and ethnicity"
+    authors: [Deborah A. Sunter, Sergio Castellanos, Daniel M. Kammen]
+    year: 2019
+    venue: "Nature Sustainability"
+    doi: "10.1038/s41893-018-0204-z"
+    url: "https://doi.org/10.1038/s41893-018-0204-z"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Finds rooftop PV deployment lags in Black and Hispanic majority census tracts even after accounting for income and home ownership, the key equity fact in the net metering debate."
+
+  # Time-of-use rates and residential rate design
+  - id: faruqui2010household
+    title: "Household response to dynamic pricing of electricity: a survey of 15 experiments"
+    authors: [Ahmad Faruqui, Sanem Sergici]
+    year: 2010
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-010-9127-y"
+    url: "https://doi.org/10.1007/s11149-010-9127-y"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Survey of 15 experiments showing households shift usage under time-varying rates, with peak reductions that grow with enabling technology, the go-to evidence for TOU and critical peak pricing."
+  - id: burger2020efficiency
+    title: "The Efficiency and Distributional Effects of Alternative Residential Electricity Rate Designs"
+    authors: [Scott P. Burger, Christopher R. Knittel, Ignacio J. Pérez-Arriaga, Ian Schneider, Frederik vom Scheidt]
+    year: 2020
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.41.1.sbur"
+    url: "https://doi.org/10.5547/01956574.41.1.sbur"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Uses household data to quantify how more efficient rate designs would change bills across income groups, the reference for the trade-off between efficient rates and regressive impacts."
+  - id: borenstein2022electricity
+    title: "Do Two Electricity Pricing Wrongs Make a Right? Cost Recovery, Externalities, and Efficiency"
+    authors: [Severin Borenstein, James B. Bushnell]
+    year: 2022
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20190758"
+    url: "https://doi.org/10.1257/pol.20190758"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Compares retail prices with social marginal cost across the US and finds large gaps in both directions by region, which shows how volumetric recovery of fixed costs distorts electrification choices."
+  - id: fowlie2021default
+    title: "Default Effects And Follow-On Behaviour: Evidence From An Electricity Pricing Program"
+    authors: [Meredith Fowlie, Catherine Wolfram, Patrick Baylis, C Anna Spurlock, Annika Todd-Blick, Peter Cappers]
+    year: 2021
+    venue: "The Review of Economic Studies"
+    doi: "10.1093/restud/rdab018"
+    url: "https://doi.org/10.1093/restud/rdab018"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Randomized trial comparing opt-in and default enrollment in time-varying pricing, showing a dramatic default effect on participation and tracing what defaulted customers then do, the key evidence for default TOU."
+  - id: white2019health
+    title: "Health and financial impacts of demand-side response measures differ across sociodemographic groups"
+    authors: [Lee V. White, Nicole D. Sintov]
+    year: 2019
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-019-0507-y"
+    url: "https://doi.org/10.1038/s41560-019-0507-y"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Finds the health and financial effects of time-varying rates differ across groups, with risks concentrated among vulnerable households such as older and disabled residents, the main equity caution on TOU."
+  - id: schittekatte2024electricity
+    title: "Electricity Retail Rate Design in a Decarbonizing Economy: An Analysis of Time-of-Use and Critical Peak Pricing"
+    authors: [Tim Schittekatte, Dharik Mallapragada, Paul L. Joskow, Richard Schmalensee]
+    year: 2024
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.45.3.tsch"
+    url: "https://doi.org/10.5547/01956574.45.3.tsch"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Finds TOU rates can reasonably replicate the intra-day load-shifting incentives of spot pricing, and are considerably more valuable than earlier estimates when paired with critical peak pricing."
+  - id: levinson2022electric
+    title: "The Electric Gini: Income Redistribution through Energy Prices"
+    authors: [Arik Levinson, Emilson Silva]
+    year: 2022
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20200543"
+    url: "https://doi.org/10.1257/pol.20200543"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Measures how far tariffs redistribute, showing utilities with more unequal ratepayers shift more cost to high users, yet the transfer is poorly targeted because demand is only loosely tied to income."
+
+  # Energy burden, insecurity and disconnections
+  - id: hernandez2016understanding
+    title: "Understanding 'energy insecurity' and why it matters to health"
+    authors: [Diana Hernández]
+    year: 2016
+    venue: "Social Science & Medicine"
+    doi: "10.1016/j.socscimed.2016.08.029"
+    url: "https://doi.org/10.1016/j.socscimed.2016.08.029"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "Defines energy insecurity through its economic, physical and behavioral dimensions and ties it to health, the conceptual base for US work on the topic."
+  - id: memmott2021sociodemographic
+    title: "Sociodemographic disparities in energy insecurity among low-income households before and during the COVID-19 pandemic"
+    authors: [Trevor Memmott, Sanya Carley, Michelle Graff, David M. Konisky]
+    year: 2021
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-020-00763-9"
+    url: "https://doi.org/10.1038/s41560-020-00763-9"
+    importance: core
+    pillars: [retail-affordability]
+    why: "National survey of low-income households documenting how energy insecurity spread during the pandemic and fell hardest on Black and Hispanic households."
+  - id: cong2022unveiling
+    title: "Unveiling hidden energy poverty using the energy equity gap"
+    authors: [Shuchen Cong, Destenie Nock, Yueming Lucy Qiu, Bo Xing]
+    year: 2022
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-022-30146-5"
+    url: "https://doi.org/10.1038/s41467-022-30146-5"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Smart-meter data show low-income households wait for hotter temperatures before cooling, so spending-based burden measures miss under-consumption, the gap this metric is built to reveal."
+  - id: brown2020high
+    title: "High energy burden and low-income energy affordability: conclusions from a literature review"
+    authors: [Marilyn A. Brown, Anmol Soni, Melissa V. Lapsa, Katie Southworth, Matt Cox]
+    year: 2020
+    venue: "Progress in Energy"
+    doi: "10.1088/2516-1083/abb954"
+    url: "https://doi.org/10.1088/2516-1083/abb954"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Broad literature review of the causes of high energy burden and the available remedies, and the best entry point into the field."
+  - id: hernandez2021surviving
+    title: "Surviving a Shut-Off: U.S. Households at Greatest Risk of Utility Disconnections and How They Cope"
+    authors: [Diana Hernández, Jennifer Laird]
+    year: 2021
+    venue: "American Behavioral Scientist"
+    doi: "10.1177/00027642211013401"
+    url: "https://doi.org/10.1177/00027642211013401"
+    importance: core
+    pillars: [retail-affordability]
+    why: "The first known national estimate of who faces disconnection and how households cope, built on the 2015 Residential Energy Consumption Survey."
+  - id: memmott2024assessing
+    title: "Assessing demographic vulnerability and weather impacts on utility disconnections in California"
+    authors: [Trevor Memmott, David M. Konisky, Sanya Carley]
+    year: 2024
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-024-53913-y"
+    url: "https://doi.org/10.1038/s41467-024-53913-y"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Zip-code records from four large California utilities show more disconnections where Black, Hispanic and young-child households live, even after extensive controls, moving the evidence from surveys to utility data."
+  - id: parinandi2025lights
+    title: "Lights Out: Political and Economic Determinants of Electricity Shutoffs in the United States"
+    authors: [Srinivas Parinandi, Katherine Sevin, Tessa Provins]
+    year: 2025
+    venue: "Publius: The Journal of Federalism"
+    doi: "10.1093/publius/pjaf022"
+    url: "https://doi.org/10.1093/publius/pjaf022"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Two decades of disconnection data show investor-owned utilities disconnect less than municipal utilities, a political account of who protects customers and why."
+  - id: knasin2026levers
+    title: "Levers to address energy insecurity in the United States"
+    authors: [Alison Knasin, Sanya R. Carley, Alexandra B. Klass, David M. Konisky, Shelley Welton]
+    year: 2026
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-025-01959-7"
+    url: "https://doi.org/10.1038/s41560-025-01959-7"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Recent Nature Energy piece on the policy levers available against US energy insecurity, a current map of options for regulators and legislators."
+
+  # What drives retail prices
+  - id: wiser2025factors
+    title: "Factors influencing recent trends in retail electricity prices in the United States"
+    authors: [Ryan Wiser, Eric O'Shaughnessy, Galen Barbose, Peter Cappers, Will Gorman]
+    year: 2025
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2025.107516"
+    url: "https://doi.org/10.1016/j.tej.2025.107516"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Regression study of state price trends finding the sharpest increases came where customer loads shrank, partly from net-metered solar, and where renewables standards met costly supply, while the national rise largely tracked inflation."
+  - id: davis2022legacy
+    title: "Who Will Pay for Legacy Utility Costs?"
+    authors: [Lucas W. Davis, Catherine Hausman]
+    year: 2022
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/719793"
+    url: "https://doi.org/10.1086/719793"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Using shrinking US gas utilities, shows that pipes are rarely retired and revenues fall less than one for one, so bills rise for the customers left behind as others electrify."
+
+  # Data centers and cost shifts
+  - id: kay2026processing
+    title: "Processing Power: The Effect of Data Centers on Wholesale Electricity Markets"
+    authors: [Owen Kay, Robert Reaser, Reid Taylor]
+    year: 2026
+    venue: "Federal Reserve Bank of Dallas Working Paper 2606"
+    doi: "10.24149/wp2606r1"
+    url: "https://doi.org/10.24149/wp2606r1"
+    importance: recent
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Estimates with a 23-region dispatch model that data centers raised wholesale prices 6.9 percent nationally by 2025 and 15.0 percent in northern Virginia, the wholesale channel behind retail cost-shift claims."
+  - id: watten2026have
+    title: "Have Data Centers Raised Your Electric Bill? Causal Evidence from the United States"
+    authors: [Asa Watten, John Bistline, Geoffrey Blanford]
+    year: 2026
+    venue: "arXiv"
+    doi: "10.48550/arXiv.2606.19777"
+    url: "https://arxiv.org/abs/2606.19777"
+    importance: recent
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Instrumental variables study by EPRI researchers estimating that data centers modestly lowered average retail rates from 2015 to 2024 through fixed cost spreading and scale economies, a leading counterpoint to cost-shift claims."
+  - id: meeks2026who
+    title: "Who Pays for Growth? Evidence from Data Centers and the Grid"
+    authors: [Robyn Meeks, Jacquelyn Pless, Zhiyuan Qi, Zhenxuan Wang]
+    year: 2026
+    venue: "MIT CEEPR Working Paper 2026-13"
+    doi: "10.2139/ssrn.6967558"
+    url: "https://ceepr.mit.edu/workingpaper/who-pays-for-growth-evidence-from-datacenters-and-the-grid/"
+    importance: recent
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Links data center entry from 2010 to 2024 to utility outcomes and finds retail rates up 2.7 percent on average and 5.6 percent at investor-owned utilities, the main counterweight to the EPRI estimate."
+
+reports:
+  # Retail price and bill trends
+  - id: lbnl-2026-retail-price-trends
+    title: "Retail Electricity Price Trends and Drivers: Data Update−2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/retail-electricity-price-trends-and"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-03/retail_price_trends_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [retail-affordability, utilities-finance]
+    why: "Berkeley Lab's data briefing on national and state retail price trends and their drivers, the first stop for separating bill growth from general inflation."
+  - id: eia-2026-short-term-energy-outlook
+    title: "Short-Term Energy Outlook"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/steo/"
+    pdf_url: "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+    cadence: monthly
+    importance: core
+    pillars: [retail-affordability]
+    why: "Monthly federal forecast covering residential electricity prices and consumption, the standard near-term reference for where bills are heading."
+  - id: eia-2025-electric-sales-revenue-price
+    title: "Electric Sales, Revenue, and Average Price"
+    publisher: "U.S. Energy Information Administration"
+    year: 2025
+    url: "https://www.eia.gov/electricity/sales_revenue_price/"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [retail-affordability]
+    why: "Annual tables with average residential bills by state and sales by power marketers and energy service providers, the national base for comparing restructured and regulated states; the latest release covers 2024."
+  - id: lao-2025-residential-electricity-rates
+    title: "Assessing California's Climate Policies—Residential Electricity Rates in California"
+    publisher: "California Legislative Analyst's Office"
+    year: 2025
+    url: "https://lao.ca.gov/Publications/Report/4950"
+    pdf_url: "https://lao.ca.gov/reports/2025/4950/Residential-Electricity-Rates-010725.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Nonpartisan legislative review of why California residential rates run close to double the rest of the nation, pointing to wildfire costs, climate policy and cost-reduction programs for low-income and rooftop solar customers that other ratepayers fund."
+  - id: powerlines-2026-utility-bills-rising
+    title: "Utility Bills Are Rising: Q3 2026"
+    publisher: "PowerLines"
+    year: 2026
+    url: "https://powerlines.org/reports/"
+    pdf_url: "https://powerlines.org/wp-content/uploads/2026/10/PowerLines_UBAR-Q3-2026_.pdf"
+    cadence: quarterly
+    importance: core
+    pillars: [retail-affordability]
+    why: "Quarterly tracker of electric and gas rate increase requests, counting $23.1 billion through the third quarter of 2026 after $31 billion in 2025, the series behind much of the press coverage of affordability."
+  - id: powerlines-2026-capex-review
+    title: "Utility Spending is Rising: A Review of Utility Capital Expenditure Plans"
+    publisher: "PowerLines"
+    year: 2026
+    url: "https://powerlines.org/reports/"
+    pdf_url: "https://powerlines.org/wp-content/uploads/2026/04/0413_PowerLines-CapEx-Report.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [retail-affordability, utilities-finance]
+    why: "Review of 51 investor-owned utility earnings calls finding at least $1.4 trillion in proposed capital spending through 2030, over $0.7 trillion of which could fall on residential customers."
+  - id: bofa-2026-energy-bills
+    title: "Energy Bills: Short-term relief, longer-term challenges"
+    publisher: "Bank of America Institute"
+    year: 2026
+    url: "https://institute.bankofamerica.com/economic-insights/energy-bills.html"
+    pdf_url: "https://institute.bankofamerica.com/content/dam/economic-insights/energy-bills.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Deposit data showing average utility payments up 5 percent year over year from June through August 2026 and more than 10 percent in Detroit, Baltimore and Washington DC, a view of actual payments that rate data cannot give."
+
+  # Disconnections and energy burden
+  - id: eia-2026-residential-utility-disconnections
+    title: "2024 Residential Utility Disconnections Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/analysis/requests/residential/utility/"
+    pdf_url: "https://www.eia.gov/analysis/requests/residential/utility/pdf/Residential%20Utility%20Disconnections%20Report%20-%20April%202026.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "First national count from Form EIA-112, reporting 13.4 million residential electricity disconnections and 94.9 million final notices in 2024, the new baseline for shutoff analysis."
+  - id: neada-2026-summer-cooling-outlook
+    title: "Summer Residential Cooling Outlook: Residential Electric Utility Expenditures Projected to Increase by 10.5% this Summer"
+    publisher: "National Energy Assistance Directors Association"
+    year: 2026
+    url: "https://neada.org/summer-cooling-costs-projected-to-hit-record-highs-as-household-electric-bills-rise-10-5-june-price-update/"
+    pdf_url: "https://neada.org/wp-content/uploads/2026/06/NEADA-CEPC-Summer-Cooling-Update.pdf"
+    cadence: annual
+    importance: core
+    pillars: [retail-affordability]
+    why: "Projects average summer electricity spending rising from $717 in 2025 to about $792 in 2026 and reports one in six households behind on utility bills, the standard hardship reference from state energy assistance directors."
+  - id: aceee-2020-energy-burdens
+    title: "How High Are Household Energy Burdens? An Assessment of National and Metropolitan Energy Burdens across the United States"
+    publisher: "American Council for an Energy-Efficient Economy"
+    year: 2020
+    url: "https://www.aceee.org/resource/u2006/"
+    pdf_url: "https://www.aceee.org/wp-content/uploads/2026/05/o-z/u2006.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "A widely used benchmark for national and metropolitan energy burden gaps, later extended by ACEEE's 2024 city energy burden data update."
+  - id: indiana-2023-disconnection-protections
+    title: "Electric Utility Disconnections: Legal Protections & Policy Recommendations"
+    publisher: "Energy Justice Lab, Indiana University"
+    year: 2023
+    url: "https://utilitydisconnections.org/"
+    pdf_url: "https://utilitydisconnections.org/doc/electric-utility-disconnections-legal-protections-and-policy-recommendations.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Summary of state disconnection rules by Carley, Konisky and Nash, with recommendations on medical protections, vulnerable households and minimum arrearage thresholds."
+
+  # Net metering and rooftop solar
+  - id: lbnl-2024-nem-3-one-year-in
+    title: "One Year In: Tracking the Impacts of NEM 3.0 on California's Residential Solar Market"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2024
+    url: "https://eta-publications.lbl.gov/publications/one-year-tracking-impacts-nem-30"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Early empirical read on California's net billing tariff, showing installations lagging historical rates and battery attachment near 60 percent against about 10 percent under net metering."
+  - id: lbnl-2024-tracking-the-sun
+    title: "Tracking the Sun: Pricing and Design Trends for Distributed Photovoltaic Systems in the United States, 2024 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2024
+    url: "https://eta-publications.lbl.gov/publications/tracking-sun-pricing-and-design-3"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2024-10/tracking_the_sun_2024_report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [retail-affordability]
+    why: "Annual project-level series on distributed PV pricing and system design, the reference for what rooftop solar costs customers as net metering rules change."
+  - id: nccetc-2026-50-states-of-solar
+    title: "The 50 States of Solar: Q3 2026"
+    publisher: "NC Clean Energy Technology Center"
+    year: 2026
+    url: "https://nccleantech.ncsu.edu/2026/10/15/the-50-states-of-solar-states-expand-distributed-generation-opportunities-by-enabling-meter-socket-adapters-and-storage-integration-in-q3-2026/"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [retail-affordability]
+    why: "Quarterly tracker of state distributed solar policy actions, the fastest way to follow net metering successor fights; the summary is free and the full report is paid."
+
+  # Rate design and cost allocation
+  - id: rap-2015-smart-rate-design
+    title: "Smart Rate Design for a Smart Future"
+    publisher: "Regulatory Assistance Project"
+    year: 2015
+    url: "https://www.raponline.org/knowledge-center/smart-rate-design-for-a-smart-future/"
+    pdf_url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-gonzalez-smart-rate-design-july2015.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Lazar and Gonzalez make the case for time-varying volumetric rates with minimal fixed charges, the reference position in residential rate design disputes."
+  - id: rap-2020-electric-cost-allocation
+    title: "Electric Cost Allocation for a New Era: A Manual"
+    publisher: "Regulatory Assistance Project"
+    year: 2020
+    url: "https://www.raponline.org/knowledge-center/electric-cost-allocation-new-era/"
+    pdf_url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-chernick-marcus-lebel-electric-cost-allocation-new-era-2020-january.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Practitioner manual on how costs are divided among customer classes, the method underneath every cost-shift claim from net metering to data centers."
+  - id: next10-2021-designing-electricity-rates
+    title: "Designing Electricity Rates for An Equitable Energy Transition"
+    publisher: "Next 10 and Energy Institute at Haas"
+    year: 2021
+    url: "https://www.next10.org/publications/electricity-rates"
+    pdf_url: "https://www.next10.org/sites/default/files/2024-05/Next10-electricity-rates-v2.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "Borenstein, Fowlie and Sallee argue that California rates sit far above social marginal cost and act like a regressive tax, the analysis behind income-graduated fixed charges."
+
+  # Data centers and cost shifts
+  - id: monitoring-analytics-2026-bra-2028-2029-part-a
+    title: "Analysis of the 2028/2029 RPM Base Residual Auction - Part A"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/Reports/2026.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/Reports/2026/IMM_Analysis_of_the_20282029_RPM_Base_Residual_Auction_Part_A_20261030.pdf"
+    cadence: annual
+    importance: core
+    pillars: [retail-affordability, capacity-adequacy]
+    why: "Market monitor attributes $29.4 billion of capacity cost increases across the last four PJM auctions to data center load, the hardest available number on how large load growth reaches customers."
+  - id: harvard-2025-extracting-profits
+    title: "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power"
+    publisher: "Harvard Electricity Law Initiative"
+    year: 2025
+    url: "https://eelp.law.harvard.edu/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-techs-power/"
+    pdf_url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Legal analysis of how special contracts and cost allocation can leave ratepayers carrying data center power costs, the leading statement of the cost-shift case."
+  - id: e3-2025-tailored-for-scale
+    title: "Tailored for Scale: Designing Electric Rates and Tariffs for Large Loads"
+    publisher: "Energy and Environmental Economics (E3)"
+    year: 2025
+    url: "https://www.ethree.com/wp-content/uploads/2025/12/RatepayerStudy.pdf"
+    pdf_url: "https://www.ethree.com/wp-content/uploads/2025/12/RatepayerStudy.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Guidebook built on Amazon data center case studies that projects $33,500 per MW of surplus value in 2025 for other customers, the industry-side counterpoint on large load tariffs."
+  - id: lbnl-2026-large-load-rate-designs
+    title: "Electricity Rate Designs for Large Loads: Evolving Practices and Opportunities 2026 Update"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/electricity-rate-designs-large-0"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Berkeley Lab's August 2026 update on how utilities and regulators are structuring rates for large loads, the current reference on tariff practice."
+  - id: njspl-2026-data-centers-electric-bill
+    title: "Are Data Centers Raising Your Electric Bill? Mostly Not. Yet."
+    publisher: "New Jersey State Policy Lab, Rutgers University"
+    year: 2026
+    url: "https://policylab.rutgers.edu/publication/are-data-centers-raising-your-electric-bill-mostly-not-yet/"
+    pdf_url: "https://gvrkiran.github.io/content/AI_data_centers_electricity_bills.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [retail-affordability, demand-load-growth]
+    why: "Garimella's brief on a ZIP-level panel linking 2,277 data centers in 24 states to household bills, finding weak and small effects through 2024; the PDF is the underlying preliminary draft."
+
+  # Retail choice, CCAs and politics
+  - id: resa-2026-energy-trend-report
+    title: "2025 Energy Trend Report"
+    publisher: "Retail Energy Supply Association"
+    year: 2026
+    url: "https://www.resausa.org/resas-2025-energy-trend-report-finds-electricity-prices-rising-twice-as-fast-in-monopoly-states/"
+    pdf_url: null
+    cadence: annual
+    importance: supporting
+    pillars: [retail-affordability]
+    why: "The supplier trade group's EIA-based claim that prices in monopoly states have risen more than twice as fast as in competitive states since 2008, to be read as advocacy against Dormady and Rose."
+  - id: nrel-2019-community-choice-aggregation
+    title: "Community Choice Aggregation: Challenges, Opportunities, and Impacts on Renewable Energy Markets"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2019
+    url: "https://docs.nlr.gov/docs/fy19osti/72195.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy19osti/72195.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [retail-affordability]
+    why: "National lab overview of how CCAs work and what they mean for renewable energy markets, a useful national primer on the model."
+  - id: ipsos-2026-powerlines-utility-bills-poll
+    title: "Three in four concerned their gas, electricity utility bills will increase this year"
+    publisher: "Ipsos for PowerLines"
+    year: 2026
+    url: "https://www.ipsos.com/en-us/three-four-concerned-their-gas-electricity-utility-bills-will-increase-year"
+    pdf_url: "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-05/Topline_PowerLines_UtilityBill_040226.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [retail-affordability]
+    why: "National poll from March 2026 finding 77 percent worried about bill increases and only 38 percent saying they understand what drives their costs, evidence for the 2026 affordability politics."
+
+books:
+  - id: bonbright1988principles
+    title: "Principles of Public Utility Rates"
+    authors: [James C. Bonbright, Albert L. Danielsen, David R. Kamerschen]
+    year: 1988
+    publisher: "Public Utilities Reports"
+    importance: seminal
+    pillars: [retail-affordability]
+    why: "The canonical statement of ratemaking principles, including the fairness and affordability tests that commissions and witnesses still cite."
+  - id: griffin2005electricity
+    title: "Electricity Deregulation: Choices and Challenges"
+    authors: [James M. Griffin, Steven L. Puller]
+    year: 2005
+    publisher: "University of Chicago Press"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Edited volume on how restructuring was meant to work, including Borenstein's chapter on time-varying retail electricity prices."
+  - id: faruqui2000pricing
+    title: "Pricing in Competitive Electricity Markets"
+    authors: [Ahmad Faruqui, B. Kelly Eakin]
+    year: 2000
+    publisher: "Springer"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Early practitioner volume on how retailers price and package electricity under competition, from commodity margins to competitor response."
+  - id: hirsh1999power
+    title: "Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System"
+    authors: [Richard F. Hirsh]
+    year: 1999
+    publisher: "MIT Press"
+    importance: core
+    pillars: [retail-affordability]
+    why: "History of how the utility consensus broke down, explaining the origins of the retail choice laws of the late 1990s."
+  - id: stokes2020short
+    title: "Short Circuiting Policy: Interest Groups and the Battle Over Clean Energy and Climate Policy in the American States"
+    authors: [Leah Cardamore Stokes]
+    year: 2020
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [retail-affordability]
+    why: "Shows how utilities and allied groups fought state clean energy laws, including net metering, the best book on the politics of rooftop solar rates."
+  - id: hernandez2025powerless
+    title: "Powerless: The People's Struggle for Energy"
+    authors: [Diana Hernández, Jennifer Laird]
+    year: 2025
+    publisher: "Russell Sage Foundation"
+    importance: recent
+    pillars: [retail-affordability]
+    why: "Book-length account of energy insecurity in the United States by two leading researchers on utility shutoffs."
+  - id: sioshansi2019consumer
+    title: "Consumer, Prosumer, Prosumager: How Service Innovations will Disrupt the Utility Business Model"
+    authors: [Fereidoon Sioshansi]
+    year: 2019
+    publisher: "Academic Press"
+    importance: supporting
+    pillars: [retail-affordability]
+    why: "Edited volume on how distributed resources change the retail relationship, with a California case study on the future of distribution."
+  - id: salter2018energy
+    title: "Energy Justice: US and International Perspectives"
+    authors: [Raya Salter, Carmen G. Gonzalez, Elizabeth Ann Kronk Warner]
+    year: 2018
+    publisher: "Edward Elgar"
+    importance: supporting
+    pillars: [retail-affordability]
+    why: "Legal and policy essays that set out energy justice frameworks for energy law, useful background for affordability and access arguments."
+
+datasets:
+  - id: eia-861
+    name: "Annual Electric Power Industry Report (Form EIA-861)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Annual utility-level sales, revenue and customers by class, plus net metering and dynamic pricing files, the base for most US retail rate and rooftop solar studies."
+  - id: eia-861m
+    name: "Monthly Electric Power Industry Report (Form EIA-861M)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861m/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Monthly sales, revenue and customers by state and for a sample of utilities, the fastest public series for tracking retail prices."
+  - id: eia-112
+    name: "Residential Utility Disconnections Survey (Form EIA-112)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/analysis/requests/residential/utility/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Utility-level microdata for 2024 on monthly final notices, disconnections and reconnections for nonpayment, for electric and natural gas companies."
+  - id: eia-recs
+    name: "Residential Energy Consumption Survey (RECS)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/consumption/residential/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Household microdata on energy use, spending and energy insecurity, including disconnection notices and forgone necessities, behind most US burden studies."
+  - id: doe-lead
+    name: "Low-Income Energy Affordability Data (LEAD) Tool"
+    publisher: "U.S. Department of Energy"
+    url: "https://lead.openei.org/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Average energy costs and energy burden by household characteristics at national, state, county, city, tribal and census tract level, for mapping affordability gaps."
+  - id: openei-urdb
+    name: "U.S. Utility Rate Database"
+    publisher: "OpenEI"
+    url: "https://apps.openei.org/USURDB/"
+    access: free
+    pillars: [retail-affordability]
+    what: "Machine-readable retail tariffs for US utilities, including time-of-use structures, for bill modeling and rate design comparisons."
+  - id: dsire
+    name: "Database of State Incentives for Renewables & Efficiency (DSIRE)"
+    publisher: "NC Clean Energy Technology Center"
+    url: "https://dsireusa.org/"
+    access: free
+    pillars: [retail-affordability]
+    what: "State and utility policy records, including net metering rules, for tracking which regime applies where and when it changed."
+  - id: utility-disconnections-dashboard
+    name: "Utility Disconnections Dashboard"
+    publisher: "Energy Justice Lab, Indiana University"
+    url: "https://utilitydisconnections.org/dashboard/index.html"
+    access: free
+    pillars: [retail-affordability]
+    what: "Disconnection data with state and utility views, updated through early 2026, useful for trends that EIA's single-year survey cannot show."
+  - id: nccea-cca-database
+    name: "National CCA Database"
+    publisher: "Community Choice Energy Alliance"
+    url: "https://www.nationalccea.org/database"
+    access: paid
+    pillars: [retail-affordability]
+    what: "State-by-state CCA market status with variables such as customer accounts and annual load, available to Alliance members."
+  - id: halcyon-large-load-tariff-tracker
+    name: "Large Load Tariff Tracker"
+    publisher: "Halcyon"
+    url: "https://halcyon.io/large-load-tariff-tracker"
+    access: paid
+    pillars: [retail-affordability, demand-load-growth]
+    what: "Tracker of tariff filings and state proceedings on data centers and other large loads, for following how regulators allocate their costs; full data is available on request."

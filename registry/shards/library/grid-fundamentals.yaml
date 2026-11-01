@@ -1,0 +1,823 @@
+# Reading list for the grid-fundamentals pillar. Verified 2026-11-01.
+# Papers: title, year and DOI confirmed against Crossref and an OpenAlex DOI lookup.
+# Reports: every URL fetched directly, and every pdf_url opened and matched to its title.
+# nrel.gov no longer resolves. NREL is now the National Laboratory of the Rockies, so its
+# reports are linked at docs.nlr.gov and keep their original publisher name.
+
+papers:
+  # Power flow and optimal power flow
+  - id: tinney1967power
+    title: "Power Flow Solution by Newton's Method"
+    authors: [W.F. Tinney, Clifford Hart]
+    year: 1967
+    venue: "IEEE Transactions on Power Apparatus and Systems"
+    doi: "10.1109/TPAS.1967.291823"
+    url: "https://doi.org/10.1109/TPAS.1967.291823"
+    importance: seminal
+    pillars: [grid-fundamentals]
+    why: "Established Newton's method as the practical way to solve AC power flow on large networks, which remains the core calculation of grid analysis."
+  - id: dommel1968optimal
+    title: "Optimal Power Flow Solutions"
+    authors: [Hermann W. Dommel, W.F. Tinney]
+    year: 1968
+    venue: "IEEE Transactions on Power Apparatus and Systems"
+    doi: "10.1109/TPAS.1968.292150"
+    url: "https://doi.org/10.1109/TPAS.1968.292150"
+    importance: seminal
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Turned economic dispatch on a real network into a constrained optimization built on Newton power flow, the starting point for modern OPF."
+  - id: stott2009dc
+    title: "DC Power Flow Revisited"
+    authors: [B. Stott, Jorge L. Jardim, O. Alsaç]
+    year: 2009
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2009.2021235"
+    url: "https://doi.org/10.1109/TPWRS.2009.2021235"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Standard reference on the linear DC model used across market clearing and contingency screening, including its variants and where its accuracy breaks down."
+  - id: zimmerman2011matpower
+    title: "MATPOWER: Steady-State Operations, Planning, and Analysis Tools for Power Systems Research and Education"
+    authors: [Ray Daniel Zimmerman, Carlos Edmundo Murillo-Sanchez, Robert John Thomas]
+    year: 2011
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2010.2051168"
+    url: "https://doi.org/10.1109/TPWRS.2010.2051168"
+    importance: core
+    pillars: [grid-fundamentals, data-analytics]
+    why: "The standard open-source toolbox for power flow and OPF studies, used as the common baseline across the research literature."
+  - id: molzahn2019survey
+    title: "A Survey of Relaxations and Approximations of the Power Flow Equations"
+    authors: [Daniel K. Molzahn, Ian A. Hiskens]
+    year: 2019
+    venue: "Foundations and Trends in Electric Energy Systems"
+    doi: "10.1561/3100000012"
+    url: "https://doi.org/10.1561/3100000012"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Comprehensive survey of the convex relaxations and linear approximations used to make the nonconvex AC power flow equations tractable."
+  - id: khaloie2025review
+    title: "Review of machine learning techniques for optimal power flow"
+    authors: [Hooman Khaloie, Mihály Dolányi, Jean-François Toubeau, François Vallée]
+    year: 2025
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2025.125637"
+    url: "https://doi.org/10.1016/j.apenergy.2025.125637"
+    importance: recent
+    pillars: [grid-fundamentals, data-analytics]
+    why: "Current review of machine learning methods for optimal power flow, the main research route to faster solutions of the dispatch problem."
+
+  # Spot pricing, transmission economics and the merit order
+  - id: schweppe1988spot
+    title: "Spot Pricing of Electricity"
+    authors: [Fred C. Schweppe, Michael C. Caramanis, Richard D. Tabors, Roger E. Bohn]
+    year: 1988
+    venue: "Kluwer"
+    doi: "10.1007/978-1-4613-1683-1"
+    url: "https://doi.org/10.1007/978-1-4613-1683-1"
+    importance: seminal
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Founded nodal spot pricing, deriving time-varying prices from system marginal cost and network conditions, the theory behind US locational marginal pricing."
+  - id: hogan1992contract
+    title: "Contract networks for electric power transmission"
+    authors: [William W. Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/BF00133621"
+    url: "https://doi.org/10.1007/BF00133621"
+    importance: seminal
+    pillars: [grid-fundamentals, wholesale-design, transmission-interconnection]
+    why: "Showed how transmission rights can be defined on a meshed network where power follows physics rather than contract paths, the basis for financial transmission rights."
+  - id: sensfuss2008merit
+    title: "The merit-order effect: A detailed analysis of the price effect of renewable electricity generation on spot market prices in Germany"
+    authors: [Frank Sensfuß, Mario Ragwitz, Massimo Genoese]
+    year: 2008
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2008.03.035"
+    url: "https://doi.org/10.1016/j.enpol.2008.03.035"
+    importance: seminal
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "The defining study of the merit-order effect, quantifying how low marginal cost renewables shift the supply curve and lower spot prices."
+  - id: mills2021impact
+    title: "The impact of wind, solar, and other factors on the decline in wholesale power prices in the United States"
+    authors: [Andrew Mills, Ryan Wiser, Dev Millstein, Juan Pablo Carvallo, Will Gorman, Joachim Seel, Seongeun Jeong]
+    year: 2021
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2020.116266"
+    url: "https://doi.org/10.1016/j.apenergy.2020.116266"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Separates the drivers of falling US wholesale prices, giving the main US evidence on how wind, solar and other factors have moved the merit order."
+  - id: cicala2022imperfect
+    title: "Imperfect Markets versus Imperfect Regulation in US Electricity Generation"
+    authors: [Steve Cicala]
+    year: 2022
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20172034"
+    url: "https://doi.org/10.1257/aer.20172034"
+    importance: recent
+    pillars: [grid-fundamentals, wholesale-design, regional-markets]
+    why: "Uses the staggered US move to markets from 1999 to 2012 to show market dispatch cut production costs by 5 percent by reallocating output, including through trade across service areas."
+
+  # Economic dispatch and unit commitment
+  - id: chowdhury1990review
+    title: "A review of recent advances in economic dispatch"
+    authors: [Badrul Chowdhury, Saifur Rahman]
+    year: 1990
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/59.99376"
+    url: "https://doi.org/10.1109/59.99376"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Classic survey of economic dispatch formulations and methods, useful for seeing how the operating problem was framed before markets."
+  - id: carrion2006computationally
+    title: "A Computationally Efficient Mixed-Integer Linear Formulation for the Thermal Unit Commitment Problem"
+    authors: [Miguel Carrión, José M. Arroyo]
+    year: 2006
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2006.876672"
+    url: "https://doi.org/10.1109/TPWRS.2006.876672"
+    importance: seminal
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Gave unit commitment a compact mixed-integer linear form with far fewer binary variables, which made solving it directly with commercial solvers practical."
+  - id: chen2016improving
+    title: "Improving Large Scale Day-Ahead Security Constrained Unit Commitment Performance"
+    authors: [Yonghong Chen, Aaron Casto, Fengyu Wang, Qianfan Wang, Xing Wang, Jie Wan]
+    year: 2016
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2016.2530811"
+    url: "https://doi.org/10.1109/TPWRS.2016.2530811"
+    importance: core
+    pillars: [grid-fundamentals, regional-markets]
+    why: "Operator's account of what makes MISO's day-ahead security constrained unit commitment hard to solve and the techniques developed to clear it on time."
+  - id: knueven2020mixed
+    title: "On Mixed-Integer Programming Formulations for the Unit Commitment Problem"
+    authors: [Bernard Knueven, James Ostrowski, Jean-Paul Watson]
+    year: 2020
+    venue: "INFORMS Journal on Computing"
+    doi: "10.1287/ijoc.2019.0944"
+    url: "https://doi.org/10.1287/ijoc.2019.0944"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Capstone comparison of unit commitment formulations, with computational tests and public reference implementations of each."
+  - id: yang2022comprehensive
+    title: "A Comprehensive Review of Security-constrained Unit Commitment"
+    authors: [Nan Yang, Zhenqiang Dong, Lei Wu, Lei Zhang, Xun Shen, Daojun Chen, Binxin Zhu, Yikui Liu]
+    year: 2022
+    venue: "Journal of Modern Power Systems and Clean Energy"
+    doi: "10.35833/mpce.2021.000255"
+    url: "https://doi.org/10.35833/mpce.2021.000255"
+    importance: recent
+    pillars: [grid-fundamentals]
+    why: "Recent review of the standard SCUC model, its extensions for emerging grids and future research directions."
+
+  # Frequency control, inertia and reserves
+  - id: jaleeli1992understanding
+    title: "Understanding automatic generation control"
+    authors: [Nasser Jaleeli, Louis S. VanSlyck, D.N. Ewart, L.H. Fink, A.G. Hoffmann]
+    year: 1992
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/59.207324"
+    url: "https://doi.org/10.1109/59.207324"
+    importance: seminal
+    pillars: [grid-fundamentals]
+    why: "Standard explanation of automatic generation control, the mechanism by which balancing areas hold frequency and scheduled interchange."
+  - id: rebours2007survey
+    title: "A Survey of Frequency and Voltage Control Ancillary Services—Part I: Technical Features"
+    authors: [Yann G. Rebours, Daniel S. Kirschen, Marc Trotignon, Sébastien Rossignol]
+    year: 2007
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2006.888963"
+    url: "https://doi.org/10.1109/TPWRS.2006.888963"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Compares the technical definitions of frequency and voltage control services across systems, the reference for what reserve products physically do."
+  - id: tielens2016relevance
+    title: "The relevance of inertia in power systems"
+    authors: [Pieter Tielens, Dirk Van Hertem]
+    year: 2016
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2015.11.016"
+    url: "https://doi.org/10.1016/j.rser.2015.11.016"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Reviews what system inertia does for power system dynamics and what its decline means as non-synchronous generation grows."
+  - id: milano2018foundations
+    title: "Foundations and Challenges of Low-Inertia Systems (Invited Paper)"
+    authors: [Federico Milano, Florian Dörfler, Gabriela Hug, David J. Hill, Gregor Verbič]
+    year: 2018
+    venue: "2018 Power Systems Computation Conference (PSCC)"
+    doi: "10.23919/PSCC.2018.8450880"
+    url: "https://doi.org/10.23919/PSCC.2018.8450880"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Set the research agenda for replacing synchronous machines and their well-known dynamics with power electronics whose grid behavior is less understood."
+  - id: liu2018frequency
+    title: "Frequency Response Assessment and Enhancement of the U.S. Power Grids Toward Extra-High Photovoltaic Generation Penetrations—An Industry Perspective"
+    authors: [Yong Liu, Shutang You, Jin Tan, Yingchen Zhang, Yilu Liu]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2018.2799744"
+    url: "https://doi.org/10.1109/TPWRS.2018.2799744"
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Uses industry interconnection models validated against synchrophasor measurements to assess US frequency response at very high solar penetration."
+  - id: badesa2019simultaneous
+    title: "Simultaneous Scheduling of Multiple Frequency Services in Stochastic Unit Commitment"
+    authors: [Luis Badesa, Fei Teng, Goran Strbac]
+    year: 2019
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2019.2905037"
+    url: "https://doi.org/10.1109/TPWRS.2019.2905037"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Links frequency dynamics to scheduling in a frequency-constrained stochastic unit commitment that co-optimizes energy with multiple frequency services."
+  - id: mehrtash2023reserve
+    title: "Reserve and energy scarcity pricing in United States power markets: A comparative review of principles and practices"
+    authors: [Mahdi Mehrtash, Benjamin F. Hobbs, Erik Ela]
+    year: 2023
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2023.113465"
+    url: "https://doi.org/10.1016/j.rser.2023.113465"
+    importance: recent
+    pillars: [grid-fundamentals, wholesale-design, regional-markets]
+    why: "Compares how US power markets price reserves and energy under scarcity, tying reserve physics to market practice."
+
+  # Stability, voltage and blackouts
+  - id: kundur2004definition
+    title: "Definition and Classification of Power System Stability IEEE/CIGRE Joint Task Force on Stability Terms and Definitions"
+    authors: [Prabha Kundur, John J. Paserba, V. Ajjarapu, G. Andersson, A. Bose, Claudio A. Cañizares, Nikos D. Hatziargyriou, David John Hill, A.M. Stanković, Carson W. Taylor, Thierry Van Cutsem, Vijay Vittal]
+    year: 2004
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2004.825981"
+    url: "https://doi.org/10.1109/TPWRS.2004.825981"
+    importance: seminal
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "The joint IEEE/CIGRE classification of stability into rotor angle, frequency and voltage, still the shared vocabulary of the field."
+  - id: vancutsem2000voltage
+    title: "Voltage instability: phenomena, countermeasures, and analysis methods"
+    authors: [Thierry Van Cutsem]
+    year: 2000
+    venue: "Proceedings of the IEEE"
+    doi: "10.1109/5.823999"
+    url: "https://doi.org/10.1109/5.823999"
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Standard overview of how voltage instability develops, how it is analyzed and what operators can do to counter it."
+  - id: andersson2005causes
+    title: "Causes of the 2003 Major Grid Blackouts in North America and Europe, and Recommended Means to Improve System Dynamic Performance"
+    authors: [G. Andersson, P. Donalek, R. Farmer, N. Hatziargyriou, I. Kamwa, P. Kundur, N. Martins, J. Paserba, P. Pourbeik, J. Sanchez-Gasca, R. Schulz, A. Stankovic, C. Taylor, V. Vittal]
+    year: 2005
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2005.857942"
+    url: "https://doi.org/10.1109/TPWRS.2005.857942"
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Explains the dynamics of the 2003 blackouts and the measures that improve system dynamic performance, written by the leading stability engineers of the period."
+  - id: hatziargyriou2021definition
+    title: "Definition and Classification of Power System Stability – Revisited & Extended"
+    authors: [Nikos Hatziargyriou, Jovica Milanovic, Claudia Rahmann, Venkataramana Ajjarapu, Claudio Canizares, Istvan Erlich, David Hill, Ian Hiskens, Innocent Kamwa, Bikash Pal, Pouyan Pourbeik, Juan Sanchez-Gasca, Aleksandar Stankovic, Thierry Van Cutsem, Vijay Vittal, Costas Vournas]
+    year: 2021
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2020.3041774"
+    url: "https://doi.org/10.1109/TPWRS.2020.3041774"
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Updates the 2004 classification for inverter-rich grids by adding resonance and converter-driven stability."
+
+  # Inverter-based resources
+  - id: kroposki2017achieving
+    title: "Achieving a 100% Renewable Grid: Operating Electric Power Systems with Extremely High Levels of Variable Renewable Energy"
+    authors: [Benjamin Kroposki, Brian Johnson, Yingchen Zhang, Vahan Gevorgian, Paul Denholm, Bri-Mathias Hodge, Bryan Hannegan]
+    year: 2017
+    venue: "IEEE Power and Energy Magazine"
+    doi: "10.1109/MPE.2016.2637122"
+    url: "https://doi.org/10.1109/MPE.2016.2637122"
+    importance: core
+    pillars: [grid-fundamentals, generation]
+    why: "Frames the operating problems of grids dominated by power electronics and was the paper most often shared across the survey reference lists snowballed for this pillar."
+  - id: lasseter2020grid
+    title: "Grid-Forming Inverters: A Critical Asset for the Power Grid"
+    authors: [Robert H. Lasseter, Zhe Chen, Dinesh Pattabiraman]
+    year: 2020
+    venue: "IEEE Journal of Emerging and Selected Topics in Power Electronics"
+    doi: "10.1109/JESTPE.2019.2959271"
+    url: "https://doi.org/10.1109/JESTPE.2019.2959271"
+    importance: core
+    pillars: [grid-fundamentals, generation]
+    why: "Makes the engineering case for grid-forming inverters as a critical asset as synchronous machines leave the system."
+  - id: rosso2021grid
+    title: "Grid-Forming Converters: Control Approaches, Grid-Synchronization, and Future Trends—A Review"
+    authors: [Roberto Rosso, Xiongfei Wang, Marco Liserre, Xiaonan Lu, Soenke Engelken]
+    year: 2021
+    venue: "IEEE Open Journal of Industry Applications"
+    doi: "10.1109/OJIA.2021.3074028"
+    url: "https://doi.org/10.1109/OJIA.2021.3074028"
+    importance: core
+    pillars: [grid-fundamentals, generation]
+    why: "The most-cited review of grid-forming control approaches and synchronization among the candidates screened for this pillar."
+  - id: li2022revisiting
+    title: "Revisiting Grid-Forming and Grid-Following Inverters: A Duality Theory"
+    authors: [Yitong Li, Yunjie Gu, Timothy C. Green]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2022.3151851"
+    url: "https://doi.org/10.1109/TPWRS.2022.3151851"
+    importance: recent
+    pillars: [grid-fundamentals]
+    why: "Unifies the grid interfacing and synchronization behavior of the two inverter types through duality, clarifying how they relate."
+  - id: gu2023power
+    title: "Power System Stability With a High Penetration of Inverter-Based Resources"
+    authors: [Yunjie Gu, Timothy C. Green]
+    year: 2023
+    venue: "Proceedings of the IEEE"
+    doi: "10.1109/JPROC.2022.3179826"
+    url: "https://doi.org/10.1109/JPROC.2022.3179826"
+    importance: recent
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Examines how inverter dynamics fit the long-standing categories of angle, frequency and voltage stability as their frequency ranges change."
+  - id: cheng2023real
+    title: "Real-World Subsynchronous Oscillation Events in Power Grids With High Penetrations of Inverter-Based Resources"
+    authors: [Yunzhi Cheng, Lingling Fan, Jonathan Rose, Shun-Hsien Huang, John Schmall, Xiaoyu Wang, Xiaorong Xie, Jan Shair, Jayanth R. Ramamurthy, Nilesh Modi, Chun Li, Chen Wang, Shahil Shah, Bikash Pal, Zhixin Miao, Andrew Isaacs, Jean Mahseredjian, Jenny Zhou]
+    year: 2023
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2022.3161418"
+    url: "https://doi.org/10.1109/TPWRS.2022.3161418"
+    importance: recent
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Surveys a decade of real subsynchronous oscillation events involving inverters and their links to series compensation and low system strength."
+
+  # Load shapes and balancing authority data
+  - id: denholm2007evaluating
+    title: "Evaluating the limits of solar photovoltaics (PV) in traditional electric power systems"
+    authors: [Paul Denholm, Robert M. Margolis]
+    year: 2007
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2006.10.014"
+    url: "https://doi.org/10.1016/j.enpol.2006.10.014"
+    importance: core
+    pillars: [grid-fundamentals, generation]
+    why: "Early analysis of how the load shape and limits on conventional generation cap the solar a traditional system can absorb, the logic later popularized as the duck curve."
+  - id: ruggles2020developing
+    title: "Developing reliable hourly electricity demand data through screening and imputation"
+    authors: [Tyler H. Ruggles, David J. Farnham, Dan Tong, Ken Caldeira]
+    year: 2020
+    venue: "Scientific Data"
+    doi: "10.1038/s41597-020-0483-x"
+    url: "https://doi.org/10.1038/s41597-020-0483-x"
+    importance: core
+    pillars: [grid-fundamentals, data-analytics]
+    why: "Screens and imputes the hourly demand EIA collects from balancing authorities, finding 2.2 percent of values missing, and is the reference for working with that data."
+  - id: chen2026electricity
+    title: "Electricity demand and grid impacts of AI data centers: Challenges and prospects"
+    authors: [Xin Chen, Xiaoyang Wang, Ana Colacelli, Matt Lee, Le Xie]
+    year: 2026
+    venue: "Nexus"
+    doi: "10.1016/j.ynexs.2026.100162"
+    url: "https://doi.org/10.1016/j.ynexs.2026.100162"
+    importance: recent
+    pillars: [grid-fundamentals, demand-load-growth]
+    why: "Reviews the characteristics of AI data center loads and how they interact with the grid, the newest load shape operators must plan around."
+  - id: gyang2026dynamic
+    title: "Dynamic Modeling of a Data Center for Power System Stability Studies"
+    authors: [Pam Paul Gyang, Pratyush Chakraborty, Lasantha Meegahapola, Xinghuo Yu]
+    year: 2026
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2025.3639163"
+    url: "https://doi.org/10.1109/TPWRS.2025.3639163"
+    importance: recent
+    pillars: [grid-fundamentals, demand-load-growth, reliability-resilience]
+    why: "Builds a dynamic model of a 10 MW data center with 44,250 servers, an early reference for representing such loads in stability studies."
+
+  # Interconnections and transmission constraints
+  - id: bloom2022value
+    title: "The Value of Increased HVDC Capacity Between Eastern and Western U.S. Grids: The Interconnections Seam Study"
+    authors: [Aaron Bloom, Josh Novacheck, Greg Brinkman, James McCalley, Armando Figueroa-Acevedo, Ali Jahanbani-Ardakani, Hussam Nosair, Abhinav Venkatraman, Jay Caspary, Dale Osborn, Jessica Lau]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2021.3115092"
+    url: "https://doi.org/10.1109/TPWRS.2021.3115092"
+    importance: recent
+    pillars: [grid-fundamentals, transmission-interconnection]
+    why: "The Interconnections Seam Study, which values HVDC links across the seam that separates the Eastern and Western interconnections."
+  - id: millstein2021solar
+    title: "Solar and wind grid system value in the United States: The effect of transmission congestion, generation profiles, and curtailment"
+    authors: [Dev Millstein, Ryan Wiser, Andrew D. Mills, Mark Bolinger, Joachim Seel, Seongeun Jeong]
+    year: 2021
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.05.009"
+    url: "https://doi.org/10.1016/j.joule.2021.05.009"
+    importance: core
+    pillars: [grid-fundamentals, transmission-interconnection, generation]
+    why: "Measures wind and solar value at about 2,100 US plants and separates the losses from congestion, generation profile and curtailment."
+  - id: davis2023transmission
+    title: "Transmission Impossible? Prospects for Decarbonizing the US Grid"
+    authors: [Lucas W. Davis, Catherine Hausman, Nancy L. Rose]
+    year: 2023
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.37.4.155"
+    url: "https://doi.org/10.1257/jep.37.4.155"
+    importance: recent
+    pillars: [grid-fundamentals, transmission-interconnection]
+    why: "Economists' account of why the US has too little transmission and why current investment falls short of what decarbonization requires."
+
+reports:
+  # Operating record and system performance
+  - id: nerc-2026-state-of-reliability
+    title: "2026 State of Reliability: Technical Assessment of 2025 Bulk Power System Performance"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/reports/state-of-reliability"
+    pdf_url: "https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf"
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "NERC's measured record of bulk power system performance in 2025, covering interconnection frequency response, operating limit exceedances, forced outages and extreme days."
+  - id: nerc-2024-frequency-response-annual-analysis
+    title: "2024 Frequency Response Annual Analysis"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2024
+    url: "https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/rs/2024_fraa_report_final_draft.pdf"
+    pdf_url: "https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/rs/2024_fraa_report_final_draft.pdf"
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Sets the frequency response obligation for each of the four North American interconnections for operating year 2025; the newest edition found on NERC's site at verification."
+  - id: nerc-2024-interregional-transfer-capability
+    title: "Interregional Transfer Capability Study: Strengthening Reliability Through the Energy Transformation"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2024
+    url: "https://www.nerc.com/initiatives/additional-initiatives/interregional-transfer-capability-study-itcs"
+    pdf_url: "https://www.nerc.com/globalassets/initiatives/itcs/itcs_final_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, transmission-interconnection, reliability-resilience]
+    why: "Congressionally directed assessment of transfer capability between neighboring planning regions, recommending 35 GW of additions to strengthen energy adequacy under extreme conditions."
+  - id: doe-2024-national-transmission-planning-study
+    title: "National Transmission Planning Study"
+    publisher: "U.S. Department of Energy"
+    year: 2024
+    url: "https://www.energy.gov/oe/national-transmission-planning-study-0"
+    pdf_url: "https://www.energy.gov/sites/default/files/2024-10/NationalTransmissionPlanningStudy-ExecutiveSummary.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, transmission-interconnection]
+    why: "National modeling in which the contiguous US transmission system grows to 2.1 to 2.6 times its 2020 size by 2050, with interregional transmission growing 1.9 to 3.5 times; the PDF is the executive summary."
+  - id: eia-2025-electric-power-annual
+    title: "Electric Power Annual 2025"
+    publisher: "U.S. Energy Information Administration"
+    year: 2025
+    url: "https://www.eia.gov/electricity/annual/"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, data-analytics]
+    why: "Baseline national statistics on capacity, generation, fuel use and emissions for 2015 to 2025, released October 21, 2026 with no PDF of this edition linked at verification."
+  - id: eia-2016-interconnections-balancing-authorities
+    title: "U.S. electric system is made up of interconnections and balancing authorities"
+    publisher: "U.S. Energy Information Administration"
+    year: 2016
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=27152"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [grid-fundamentals]
+    why: "Short primer on the three Lower 48 interconnections and the balancing authorities inside them, though its counts date from 2016."
+
+  # Frequency, inertia and reserves
+  - id: nrel-2020-inertia-guide
+    title: "Inertia and the Power Grid: A Guide Without the Spin"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2020
+    url: "https://docs.nlr.gov/docs/fy20osti/73856.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy20osti/73856.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "Clear explanation of inertia as kinetic energy stored in synchronized generators, and of how fast frequency response from electronic resources can work alongside it."
+  - id: lbnl-2018-primary-frequency-response
+    title: "Primary Frequency Response and Control of Power System Frequency"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2018
+    url: "https://eta-publications.lbl.gov/publications/primary-frequency-response-and"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/primary_frequency_response_lbnl-2001105.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "John Undrill's primer for FERC on governors, droop and how system frequency is controlled after a disturbance."
+  - id: nrel-2011-operating-reserves
+    title: "Operating Reserves and Variable Generation"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2011
+    url: "https://docs.nlr.gov/docs/fy11osti/51978.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy11osti/51978.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Comprehensive review of operating reserve strategies and definitions across North American balancing authorities and of how variable generation changes them."
+  - id: pjm-2026-manual-12-balancing-operations
+    title: "PJM Manual 12: Balancing Operations (Revision 57)"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/library/manuals"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf"
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, regional-markets]
+    why: "The operator's working rulebook, showing how PJM calculates area control error, assigns regulation, loads synchronized reserves and manages congestion with MISO; revised as needed, this revision effective April 22, 2026."
+
+  # Inverter-based resources
+  - id: nerc-2017-solar-interruption-blue-cut
+    title: "1,200 MW Fault Induced Solar Photovoltaic Resource Interruption Disturbance Report"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2017
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/1200_mw_fault_induced_solar_photovoltaic_resource_interruption_final.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Blue Cut fire analysis showing inverters tripping on erroneous frequency measurements during faults and entering momentary cessation at low voltage, findings that warranted a NERC alert."
+  - id: nerc-2025-western-ibr-disturbances
+    title: "Inverter-Based Resource Disturbances in the Western Interconnection"
+    publisher: "CAISO, NERC and WECC"
+    year: 2025
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/ibr_disturbances_wi_20251105.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [grid-fundamentals, reliability-resilience, regional-markets]
+    why: "Staff review of 2024 events including Vincent, Red Butte and Windhub, where a single grid fault or equipment trip took out 532 to 1,046 MW of solar and wind."
+  - id: nrel-2020-grid-forming-roadmap
+    title: "Research Roadmap on Grid-Forming Inverters"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2020
+    url: "https://docs.nlr.gov/docs/fy21osti/73476.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy21osti/73476.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, generation]
+    why: "Lays out research pathways on grid-forming controls, their impact on grid stability and interactions such as protection."
+  - id: unifi-2026-gfm-specifications-v3
+    title: "UNIFI Specifications for Grid-Forming Inverter-Based Resources: Version 3"
+    publisher: "UNIFI Consortium"
+    year: 2026
+    url: "https://unificonsortium.org/resources/"
+    pdf_url: "https://docs.nlr.gov/docs/fy26osti/98381.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [grid-fundamentals, generation]
+    why: "Latest grid-forming specification from the consortium co-led by the National Laboratory of the Rockies, UT Austin and EPRI, succeeding the 2024 Version 2."
+
+  # Load shapes and large loads
+  - id: nrel-2015-duck-chart
+    title: "Overgeneration from Solar Energy in California: A Field Guide to the Duck Chart"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2015
+    url: "https://docs.nlr.gov/docs/fy16osti/65023.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy16osti/65023.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, storage-flexibility]
+    why: "The standard explanation of the duck chart and of net load overgeneration as solar grows in California."
+  - id: nerc-2025-voltage-sensitive-load-review
+    title: "Incident Review: Considering Simultaneous Voltage-Sensitive Load Reductions"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [grid-fundamentals, demand-load-growth, reliability-resilience]
+    why: "Documents a 230 kV fault that led to the simultaneous loss of about 1,500 MW of voltage-sensitive load, something the grid had not historically experienced."
+  - id: nerc-2025-emerging-large-loads
+    title: "Characteristics and Risks of Emerging Large Loads"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/initiatives/large-loads-action-plan"
+    pdf_url: "https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/whitepaper-characteristics-and-risks-of-emerging-large-loads.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [grid-fundamentals, demand-load-growth, reliability-resilience]
+    why: "Large Loads Task Force white paper on how data centers differ from conventional demand, including a recorded training run ramping at 1.9 per unit per second."
+  - id: grid-strategies-2025-load-growth
+    title: "Power Demand Forecasts Revised Up for Third Year Running, Led by Data Centers"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/project/load-growth-forecast/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [grid-fundamentals, demand-load-growth]
+    why: "Tracks the end of flat load, with the five-year forecast of utility peak growth rising from 24 GW to 166 GW over three years."
+
+  # Merit order, prices and congestion
+  - id: monitoring-analytics-2025-pjm-state-of-market
+    title: "2025 State of the Market Report for PJM"
+    publisher: "Monitoring Analytics"
+    year: 2025
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol2.pdf"
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, regional-markets, wholesale-design]
+    why: "Shows the merit order at work in the largest US market: gas was 77.0 percent of real-time marginal resources in 2025, wind 11.1 percent and coal 7.9 percent; published March 2026 with quarterly updates."
+  - id: potomac-2025-ercot-state-of-market
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics"
+    year: 2025
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [grid-fundamentals, regional-markets, wholesale-design]
+    why: "Independent market monitor's review of the Texas system, covering real-time pricing, the operating reserve demand curve and transmission congestion; published May 2026."
+  - id: grid-strategies-2025-transmission-congestion
+    title: "Transmission Congestion for 2025"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/project/transmission-congestion-in-the-u-s/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Transmission-Congestion-for-2025-Final.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [grid-fundamentals, transmission-interconnection]
+    why: "Puts a price on transmission constraints, estimating US congestion costs above $17 billion in 2025, up from $12 billion in 2024; published September 2026."
+  - id: lazard-2026-lcoeplus
+    title: "Levelized Cost of Energy+ (LCOE+)"
+    publisher: "Lazard"
+    year: 2026
+    url: "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/"
+    pdf_url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    cadence: annual
+    importance: supporting
+    pillars: [grid-fundamentals, generation, storage-flexibility]
+    why: "July 2026 benchmark of generation and storage costs (LCOE v19.0, LCOS v11.0) that includes the cost of firming intermittency, useful context for the long-run supply stack."
+
+  # Major disturbances
+  - id: us-canada-task-force-2004-blackout-final-report
+    title: "Final Report on the August 14, 2003 Blackout in the United States and Canada: Causes and Recommendations"
+    publisher: "U.S.-Canada Power System Outage Task Force"
+    year: 2004
+    url: "https://www.energy.gov/oe/articles/blackout-2003-final-report-august-14-2003-blackout-united-states-and-canada-causes-and"
+    pdf_url: "https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "The canonical investigation of how a cascade unfolds on the Eastern Interconnection and the reference case for operating failures in US grid history."
+  - id: ferc-2021-cold-weather-outages
+    title: "The February 2021 Cold Weather Outages in Texas and the South Central United States"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2021
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience, natural-gas]
+    why: "Authoritative account of the largest controlled firm load shed in US history, 23,418 MW across ERCOT, SPP and MISO South."
+  - id: entsoe-2026-iberian-blackout-final-report
+    title: "Grid Incident in Spain and Portugal on 28 April 2025: ICS Investigation Expert Panel Final Report"
+    publisher: "ENTSO-E"
+    year: 2026
+    url: "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+    pdf_url: "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Not a US event, but the reference case for overvoltage collapse: voltage rose sharply in southern Spain and triggered a cascade of generation losses."
+
+books:
+  - id: kundur1994power
+    title: "Power System Stability and Control"
+    authors: [Prabha Kundur]
+    year: 1994
+    publisher: "McGraw-Hill"
+    importance: seminal
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "The standard engineering reference on synchronous machines, controls and stability, cited throughout the field."
+  - id: wood2013power
+    title: "Power Generation, Operation, and Control, 3rd Edition"
+    authors: [Allen J. Wood, Bruce F. Wollenberg, Gerald B. Sheblé]
+    year: 2013
+    publisher: "Wiley"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "The standard text on economic dispatch, unit commitment, generation control and security analysis."
+  - id: vonmeier2024electric
+    title: "Electric Power Systems: A Conceptual Introduction, 2nd Edition"
+    authors: [Alexandra von Meier]
+    year: 2024
+    publisher: "Wiley"
+    importance: core
+    pillars: [grid-fundamentals]
+    why: "The best conceptual entry point to how AC grids work physically, before the mathematics of the engineering texts."
+  - id: machowski2020power
+    title: "Power System Dynamics: Stability and Control, 3rd Edition"
+    authors: [Jan Machowski, Zbigniew Lubosny, Janusz W. Bialek, James R. Bumby]
+    year: 2020
+    publisher: "Wiley"
+    importance: core
+    pillars: [grid-fundamentals, reliability-resilience]
+    why: "Rigorous modern treatment of power system dynamics, stability and control, and a current companion to Kundur."
+  - id: conejo2018power
+    title: "Power System Operations"
+    authors: [Antonio J. Conejo, Luis Baringo]
+    year: 2018
+    publisher: "Springer"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Graduate text running from power flow and state estimation through optimal power flow, unit commitment, economic dispatch and market clearing."
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design, capacity-adequacy]
+    why: "The foundational text linking power system engineering to market design."
+  - id: kirschen2018fundamentals
+    title: "Fundamentals of Power System Economics, 2nd Edition"
+    authors: [Daniel S. Kirschen, Goran Strbac]
+    year: 2018
+    publisher: "Wiley"
+    importance: core
+    pillars: [grid-fundamentals, wholesale-design]
+    why: "Clear textbook treatment of how dispatch, reserves and networks shape electricity prices."
+  - id: du2023renewable
+    title: "Renewable Energy Integration for Bulk Power Systems: ERCOT and the Texas Interconnection"
+    authors: [Pengwei Du]
+    year: 2023
+    publisher: "Springer"
+    importance: recent
+    pillars: [grid-fundamentals, regional-markets]
+    why: "Practitioner account of a US interconnection at high renewable share, with chapters on ERCOT ancillary services, fast frequency response, critical inertia and reactive power coordination."
+
+datasets:
+  - id: eia-930
+    name: "Hourly Electric Grid Monitor (Form EIA-930)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [grid-fundamentals, data-analytics]
+    what: "Hourly and daily balancing authority operations data for the Lower 48, including demand, generation and interchange. The main public view of how each balancing authority balances; screen it using Ruggles et al. 2020."
+  - id: ferc-714
+    name: "FERC Form 714: Annual Electric Balancing Authority Area and Planning Area Report"
+    publisher: "Federal Energy Regulatory Commission, published cleaned by Catalyst Cooperative"
+    url: "https://docs.catalyst.coop/pudl/en/latest/data_sources/ferc714.html"
+    access: free
+    pillars: [grid-fundamentals, data-analytics]
+    what: "Annual balancing authority and planning area filings with hourly load. Good for long-run load shapes by area; this link is PUDL's documentation because ferc.gov blocks automated checks."
+  - id: eia-860
+    name: "Annual Electric Generator Report (Form EIA-860)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860/"
+    access: free
+    pillars: [grid-fundamentals, generation, data-analytics]
+    what: "Generator-level inventory of US power plants with capacity, technology, fuel and status. The base table for building a merit-order stack."
+  - id: eia-923
+    name: "Power Plant Operations Report (Form EIA-923)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia923/"
+    access: free
+    pillars: [grid-fundamentals, generation, data-analytics]
+    what: "Plant-level generation, fuel consumption and fuel receipts. Pairs with EIA-860 to estimate heat rates and fuel costs for dispatch models."
+  - id: epa-campd
+    name: "Clean Air Markets Program Data (CAMPD)"
+    publisher: "U.S. Environmental Protection Agency"
+    url: "https://campd.epa.gov/"
+    access: free
+    pillars: [grid-fundamentals, environmental-markets, data-analytics]
+    what: "Unit-level hourly emissions and operating data from continuous monitors at large fossil plants. A direct public record of how thermal units actually run."
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [grid-fundamentals, data-analytics]
+    what: "Open pipeline that cleans, links and standardizes US utility filings on fuel use, generation, operating costs and emissions. Saves the joining work behind any plant-level dispatch or cost analysis."
+  - id: gridstatus
+    name: "gridstatus Python library"
+    publisher: "Grid Status"
+    url: "https://github.com/gridstatus/gridstatus"
+    access: free
+    pillars: [grid-fundamentals, regional-markets, data-analytics]
+    what: "BSD-licensed library that extracts data from ISOs and other grid sources. A uniform route to operating data across US markets without writing a scraper for each."
+  - id: nrel-end-use-load-profiles
+    name: "End-Use Load Profiles for the U.S. Building Stock"
+    publisher: "National Renewable Energy Laboratory"
+    url: "https://data.openei.org/submissions/4520"
+    access: free
+    pillars: [grid-fundamentals, demand-load-growth, data-analytics]
+    what: "Calibrated 15-minute load profiles for all major residential and commercial building types and end uses across US climate regions. The reference for bottom-up load shapes."
+  - id: nrel-cambium
+    name: "Cambium"
+    publisher: "National Laboratory of the Rockies"
+    url: "https://www.nlr.gov/analysis/cambium"
+    access: free
+    pillars: [grid-fundamentals, data-analytics]
+    what: "Modeled hourly data for possible futures of the US electricity sector through 2050, built on the ReEDS capacity expansion model. Good for forward-looking hourly analysis; the current page shows the 2024 release."
+  - id: tamu-electric-grid-test-cases
+    name: "Electric Grid Test Case Repository"
+    publisher: "Texas A&M University"
+    url: "https://electricgrids.engr.tamu.edu/"
+    access: free
+    pillars: [grid-fundamentals, data-analytics]
+    what: "Synthetic grid models with power flow and dynamics cases, including Texas 2000-bus cases with 2025-level wind, solar and batteries. Realistic networks for power flow and stability work without confidential grid data."

@@ -1,0 +1,40 @@
+filters:
+  and:
+    - note.type == "report"
+properties:
+  file.name:
+    displayName: Report
+  note.publisher:
+    displayName: Publisher
+  note.year:
+    displayName: Year
+  note.importance:
+    displayName: Importance
+  note.pillars:
+    displayName: Pillars
+  note.fulltext:
+    displayName: Full text read
+views:
+  - type: table
+    name: Newest
+    order:
+      - file.name
+      - publisher
+      - year
+      - importance
+      - pillars
+    sort:
+      - property: year
+        direction: DESC
+  - type: table
+    name: By publisher
+    groupBy:
+      property: note.publisher
+      direction: ASC
+    order:
+      - file.name
+      - year
+      - importance
+    sort:
+      - property: year
+        direction: DESC

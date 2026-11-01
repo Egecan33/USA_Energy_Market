@@ -1,0 +1,788 @@
+papers:
+  - id: hortacsu2008understanding
+    title: "Understanding strategic bidding in multi-unit auctions: a case study of the Texas electricity spot market"
+    authors: [Ali Hortaçsu, Steven L. Puller]
+    year: 2008
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.0741-6261.2008.00005.x"
+    url: "https://doi.org/10.1111/j.0741-6261.2008.00005.x"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Compares firm bids in the ERCOT balancing market with theoretical benchmarks, the early proof that disclosed offer data can test how market participants actually behave."
+  - id: foley2010strategic
+    title: "A strategic review of electricity systems models"
+    authors: [A.M. Foley, B.P. Ó Gallachóir, J. Hur, R. Baldick, E.J. McKeogh]
+    year: 2010
+    venue: "Energy"
+    doi: "10.1016/j.energy.2010.03.057"
+    url: "https://doi.org/10.1016/j.energy.2010.03.057"
+    importance: core
+    pillars: [data-analytics]
+    why: "Traces how electricity system modelling changed with liberalisation and surveys key proprietary models used in the USA and Europe, a rare academic look at the commercial tool class."
+  - id: smith2011integrated
+    title: "The Integrated Surface Database: Recent Developments and Partnerships"
+    authors: [Adam Smith, Neal Lott, Russ Vose]
+    year: 2011
+    venue: "Bulletin of the American Meteorological Society"
+    doi: "10.1175/2011bams3015.1"
+    url: "https://doi.org/10.1175/2011bams3015.1"
+    importance: core
+    pillars: [data-analytics]
+    why: "Describes NOAA's Integrated Surface Database of station observations, the source behind years of load and weather work, which NCEI now says GHCNh replaces."
+  - id: deane2012soft
+    title: "Soft-linking of a power systems model to an energy systems model"
+    authors: [J.P. Deane, Alessandro Chiodi, Maurizio Gargiulo, Brian P. Ó Gallachóir]
+    year: 2012
+    venue: "Energy"
+    doi: "10.1016/j.energy.2012.03.052"
+    url: "https://doi.org/10.1016/j.energy.2012.03.052"
+    importance: core
+    pillars: [data-analytics]
+    why: "Links PLEXOS to the Irish TIMES energy system model, the reference method for testing whether long-run pathways hold up in a detailed power system simulation."
+  - id: menne2012overview
+    title: "An Overview of the Global Historical Climatology Network-Daily Database"
+    authors: [Matthew J. Menne, Imke Durre, Russell S. Vose, Byron E. Gleason, Tamara G. Houston]
+    year: 2012
+    venue: "Journal of Atmospheric and Oceanic Technology"
+    doi: "10.1175/jtech-d-11-00103.1"
+    url: "https://doi.org/10.1175/jtech-d-11-00103.1"
+    importance: core
+    pillars: [data-analytics]
+    why: "Describes NOAA's GHCN-Daily station database, the long record that analysts use for daily temperature history and degree day normals."
+  - id: pfenninger2014energy
+    title: "Energy systems modeling for twenty-first century energy challenges"
+    authors: [Stefan Pfenninger, Adam Hawkes, James Keirstead]
+    year: 2014
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2014.02.003"
+    url: "https://doi.org/10.1016/j.rser.2014.02.003"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Frames the central modelling challenges of resolving time and space, balancing uncertainty and transparency, managing complexity and representing human behaviour, and remains the standard map of the field."
+  - id: weron2014electricity
+    title: "Electricity price forecasting: A review of the state-of-the-art with a look into the future"
+    authors: [Rafał Weron]
+    year: 2014
+    venue: "International Journal of Forecasting"
+    doi: "10.1016/j.ijforecast.2014.08.008"
+    url: "https://doi.org/10.1016/j.ijforecast.2014.08.008"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "The reference review of electricity price forecasting, explaining the available methods, their strengths and weaknesses, and where the field should go next."
+  - id: draxl2015wind
+    title: "The Wind Integration National Dataset (WIND) Toolkit"
+    authors: [Caroline Draxl, Andrew Clifton, Bri-Mathias Hodge, Jim McCaa]
+    year: 2015
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2015.03.121"
+    url: "https://doi.org/10.1016/j.apenergy.2015.03.121"
+    importance: core
+    pillars: [data-analytics]
+    why: "Introduces NREL's WIND Toolkit, the simulated US wind resource and power dataset that serves as a standard input for integration studies."
+  - id: hong2016energy
+    title: "Probabilistic energy forecasting: Global Energy Forecasting Competition 2014 and beyond"
+    authors: [Tao Hong, Pierre Pinson, Shu Fan, Hamidreza Zareipour, Alberto Troccoli, Rob J. Hyndman]
+    year: 2016
+    venue: "International Journal of Forecasting"
+    doi: "10.1016/j.ijforecast.2016.02.001"
+    url: "https://doi.org/10.1016/j.ijforecast.2016.02.001"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Reports GEFCom2014, the competition that gave probabilistic load, price, wind and solar forecasting a shared open benchmark."
+  - id: decarolis2017formalizing
+    title: "Formalizing best practice for energy system optimization modelling"
+    authors: [Joseph DeCarolis, Hannah Daly, Paul Dodds, Ilkka Keppo, Francis Li, Will McDowall, Steve Pye, Neil Strachan, Evelina Trutnevyte, Will Usher, Matthew Winning, Sonia Yeh, Marianne Zeyringer]
+    year: 2017
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2017.03.001"
+    url: "https://doi.org/10.1016/j.apenergy.2017.03.001"
+    importance: core
+    pillars: [data-analytics]
+    why: "Sets out best practice for building and using energy system optimisation models, which makes it a working checklist for reviewing any capacity expansion study."
+  - id: pfenninger2017importance
+    title: "The importance of open data and software: Is energy research lagging behind?"
+    authors: [Stefan Pfenninger, Joseph DeCarolis, Lion Hirth, Sylvain Quoilin, Iain Staffell]
+    year: 2017
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2016.11.046"
+    url: "https://doi.org/10.1016/j.enpol.2016.11.046"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Argues that energy models and their data must be openly available for better science and less duplicated effort, the position paper behind the open energy modelling movement."
+  - id: brown2018pypsa
+    title: "PyPSA: Python for Power System Analysis"
+    authors: [Thomas Brown, Jonas Hörsch, David Schlachtberger]
+    year: 2018
+    venue: "Journal of Open Research Software"
+    doi: "10.5334/jors.188"
+    url: "https://doi.org/10.5334/jors.188"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Introduces PyPSA, the free Python toolbox for multi-period power system simulation and optimisation, with unit commitment, storage, sector coupling and mixed AC and DC networks."
+  - id: hirth2018entso
+    title: "The ENTSO-E Transparency Platform – A review of Europe’s most ambitious electricity data platform"
+    authors: [Lion Hirth, Jonathan Mühlenpfordt, Marisa Bulkeley]
+    year: 2018
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2018.04.048"
+    url: "https://doi.org/10.1016/j.apenergy.2018.04.048"
+    importance: core
+    pillars: [data-analytics]
+    why: "Assesses the data quality and usability of Europe's main power data platform, the best worked example of how to audit an official data source before relying on it."
+  - id: ringkjob2018review
+    title: "A review of modelling tools for energy and electricity systems with large shares of variable renewables"
+    authors: [Hans-Kristian Ringkjøb, Peter M. Haugan, Ida Marie Solbrekke]
+    year: 2018
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2018.08.002"
+    url: "https://doi.org/10.1016/j.rser.2018.08.002"
+    importance: core
+    pillars: [data-analytics]
+    why: "Reviews 75 energy and electricity modelling tools and their capabilities, the quickest way to place any planning or dispatch tool among its peers."
+  - id: sengupta2018national
+    title: "The National Solar Radiation Data Base (NSRDB)"
+    authors: [Manajit Sengupta, Yu Xie, Anthony Lopez, Aron Habte, Galen Maclaurin, James Shelby]
+    year: 2018
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2018.03.003"
+    url: "https://doi.org/10.1016/j.rser.2018.03.003"
+    importance: core
+    pillars: [data-analytics]
+    why: "Describes the NSRDB, the publicly open solar radiation and meteorological dataset for the US and nearby regions, along with the observations, models and satellite data behind it."
+  - id: sepulveda2018role
+    title: "The Role of Firm Low-Carbon Electricity Resources in Deep Decarbonization of Power Generation"
+    authors: [Nestor A. Sepulveda, Jesse D. Jenkins, Fernando J. de Sisternes, Richard K. Lester]
+    year: 2018
+    venue: "Joule"
+    doi: "10.1016/j.joule.2018.08.006"
+    url: "https://doi.org/10.1016/j.joule.2018.08.006"
+    importance: core
+    pillars: [data-analytics]
+    why: "Runs the GenX capacity expansion model across nearly 1,000 cases and finds firm low-carbon resources cut decarbonized system costs by 10 to 62 percent, the best-known demonstration of the model."
+  - id: dechalendar2019tracking
+    title: "Tracking emissions in the US electricity system"
+    authors: [Jacques A. de Chalendar, John Taggart, Sally M. Benson]
+    year: 2019
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.1912950116"
+    url: "https://doi.org/10.1073/pnas.1912950116"
+    importance: core
+    pillars: [data-analytics]
+    why: "Adapts input-output methods to trace emissions through the grid and releases an hourly dataset for the 66 continental US balancing authorities, showing what public hourly grid data can support."
+  - id: barrows2020ieee
+    title: "The IEEE Reliability Test System: A Proposed 2019 Update"
+    authors: [Clayton Barrows, Eugene Preston, Andrea Staid, Gord Stephen, Jean-Paul Watson, Aaron Bloom, Ali Ehlen, Jussi Ikaheimo, Jennie Jorgenson, Dheepak Krishnamurthy, Jessica Lau, Brendan McBennett, Matthew O'Connell]
+    year: 2020
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2019.2925557"
+    url: "https://doi.org/10.1109/tpwrs.2019.2925557"
+    importance: core
+    pillars: [data-analytics]
+    why: "Modernises the IEEE test system with gas, wind, solar and storage and a real geographic location, giving production cost modellers an open benchmark to test methods against."
+  - id: hersbach2020era5
+    title: "The ERA5 global reanalysis"
+    authors: [Hans Hersbach, Bill Bell, Paul Berrisford, Shoji Hirahara, András Horányi, Joaquín Muñoz-Sabater, Julien Nicolas, Carole Peubey, Raluca Radu, Dinand Schepers, Adrian Simmons, Cornel Soci, Saleh Abdalla, Xavier Abellan, Gianpaolo Balsamo, Peter Bechtold, Gionata Biavati, Jean Bidlot, Massimo Bonavita, Giovanna De Chiara, Per Dahlgren, Dick Dee, Michail Diamantakis, Rossana Dragani, Johannes Flemming, Richard Forbes, Manuel Fuentes, Alan Geer, Leo Haimberger, Sean Healy, Robin J. Hogan, Elías Hólm, Marta Janisková, Sarah Keeley, Patrick Laloyaux, Philippe Lopez, Cristina Lupu, Gabor Radnoti, Patricia de Rosnay, Iryna Rozum, Freja Vamborg, Sebastien Villaume, Jean-Noël Thépaut]
+    year: 2020
+    venue: "Quarterly Journal of the Royal Meteorological Society"
+    doi: "10.1002/qj.3803"
+    url: "https://doi.org/10.1002/qj.3803"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "Describes ERA5, the global reanalysis record from 1950 onward that underlies much modern wind, solar and weather-driven demand modelling."
+  - id: hoffmann2020review
+    title: "A Review on Time Series Aggregation Methods for Energy System Models"
+    authors: [Maximilian Hoffmann, Leander Kotzur, Detlef Stolten, Martin Robinius]
+    year: 2020
+    venue: "Energies"
+    doi: "10.3390/en13030641"
+    url: "https://doi.org/10.3390/en13030641"
+    importance: core
+    pillars: [data-analytics]
+    why: "Reviews the time series aggregation methods that keep energy system models solvable, the technique behind representative-period capacity expansion."
+  - id: hong2020energy
+    title: "Energy Forecasting: A Review and Outlook"
+    authors: [Tao Hong, Pierre Pinson, Yi Wang, Rafal Weron, Dazhi Yang, Hamidreza Zareipour]
+    year: 2020
+    venue: "IEEE Open Access Journal of Power and Energy"
+    doi: "10.1109/oajpe.2020.3029979"
+    url: "https://doi.org/10.1109/oajpe.2020.3029979"
+    importance: core
+    pillars: [data-analytics]
+    why: "Reviews influential load, price and renewable forecasting papers, stresses reproducible research and points to six valuable open data sources."
+  - id: ruggles2020developing
+    title: "Developing reliable hourly electricity demand data through screening and imputation"
+    authors: [Tyler H. Ruggles, David J. Farnham, Dan Tong, Ken Caldeira]
+    year: 2020
+    venue: "Scientific Data"
+    doi: "10.1038/s41597-020-0483-x"
+    url: "https://doi.org/10.1038/s41597-020-0483-x"
+    importance: core
+    pillars: [data-analytics]
+    why: "Finds 2.2 percent of EIA hourly balancing authority demand data missing and 0.5 percent negative or outlying, then screens and imputes a continuous series, the essential paper for anyone using EIA-930."
+  - id: brinkerink2021building
+    title: "Building and Calibrating a Country-Level Detailed Global Electricity Model Based on Public Data"
+    authors: [Maarten Brinkerink, Brian Ó Gallachóir, Paul Deane]
+    year: 2021
+    venue: "Energy Strategy Reviews"
+    doi: "10.1016/j.esr.2020.100592"
+    url: "https://doi.org/10.1016/j.esr.2020.100592"
+    importance: core
+    pillars: [data-analytics]
+    why: "Builds the PLEXOS-World model from public data, with over 30,000 plants in 164 countries benchmarked against historical records, and shows how far open inputs can take a commercial simulator."
+  - id: dechalendar2021physics
+    title: "A physics-informed data reconciliation framework for real-time electricity and emissions tracking"
+    authors: [Jacques A. de Chalendar, Sally M. Benson]
+    year: 2021
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2021.117761"
+    url: "https://doi.org/10.1016/j.apenergy.2021.117761"
+    importance: core
+    pillars: [data-analytics]
+    why: "Replaces manual cleaning of real-time grid data with an optimisation that makes the smallest adjustments needed to satisfy energy conservation, demonstrated on the continental US network."
+  - id: lago2021forecasting
+    title: "Forecasting day-ahead electricity prices: A review of state-of-the-art algorithms, best practices and an open-access benchmark"
+    authors: [Jesus Lago, Grzegorz Marcjasz, Bart De Schutter, Rafał Weron]
+    year: 2021
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2021.116983"
+    url: "https://doi.org/10.1016/j.apenergy.2021.116983"
+    importance: core
+    pillars: [data-analytics]
+    why: "Sets evaluation best practices and an open-access benchmark for day-ahead price forecasting, answering a field where new methods were often tested on private or short samples."
+  - id: seel2021plentiful
+    title: "Plentiful electricity turns wholesale prices negative"
+    authors: [Joachim Seel, Dev Millstein, Andrew Mills, Mark Bolinger, Ryan Wiser]
+    year: 2021
+    venue: "Advances in Applied Energy"
+    doi: "10.1016/j.adapen.2021.100073"
+    url: "https://doi.org/10.1016/j.adapen.2021.100073"
+    importance: core
+    pillars: [data-analytics]
+    why: "Finds negative real-time prices in about 4 percent of all hours and market nodes in 2020, a clear case for working with nodal data rather than regional averages."
+  - id: borenstein2022electricity
+    title: "Do Two Electricity Pricing Wrongs Make a Right? Cost Recovery, Externalities, and Efficiency"
+    authors: [Severin Borenstein, James B. Bushnell]
+    year: 2022
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20190758"
+    url: "https://doi.org/10.1257/pol.20190758"
+    importance: core
+    pillars: [data-analytics]
+    why: "Uses Form EIA-861 as its primary sales source, with FERC Form 714 load shapes, to compare retail rates with social marginal cost across the US, a model of what these public forms can do."
+  - id: cicala2022imperfect
+    title: "Imperfect Markets versus Imperfect Regulation in US Electricity Generation"
+    authors: [Steve Cicala]
+    year: 2022
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20172034"
+    url: "https://doi.org/10.1257/aer.20172034"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Builds a comprehensive hourly panel of demand, generator costs, capacities and output to estimate that market dispatch cut production costs by 5 percent, showing how much US power data can support causal work."
+  - id: craig2022overcoming
+    title: "Overcoming the disconnect between energy system and climate modeling"
+    authors: [Michael T. Craig, Jan Wohland, Laurens P. Stoop, Alexander Kies, Bryn Pickering, Hannah C. Bloomfield, Jethro Browell, Matteo De Felice, Chris J. Dent, Adrien Deroubaix, Felix Frischmuth, Paula L.M. Gonzalez, Aleksander Grochowicz, Katharina Gruber, Philipp Härtel, Martin Kittel, Leander Kotzur, Inga Labuhn, Julie K. Lundquist, Noah Pflugradt, Karin van der Wiel, Marianne Zeyringer, David J. Brayshaw]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2022.05.010"
+    url: "https://doi.org/10.1016/j.joule.2022.05.010"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Evaluates the gaps between energy system and climate modelling and lays out a research agenda to close them, the main guide to using climate data in power system models."
+  - id: dowell2022high
+    title: "The High-Resolution Rapid Refresh (HRRR): An Hourly Updating Convection-Allowing Forecast Model. Part I: Motivation and System Description"
+    authors: [David C. Dowell, Curtis R. Alexander, Eric P. James, Stephen S. Weygandt, Stanley G. Benjamin, Geoffrey S. Manikin, Benjamin T. Blake, John M. Brown, Joseph B. Olson, Ming Hu, Tatiana G. Smirnova, Terra Ladwig, Jaymes S. Kenyon, Ravan Ahmadov, David D. Turner, Jeffrey D. Duda, Trevor I. Alcott]
+    year: 2022
+    venue: "Weather and Forecasting"
+    doi: "10.1175/waf-d-21-0151.1"
+    url: "https://doi.org/10.1175/waf-d-21-0151.1"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Documents NOAA's HRRR, the 3-km hourly updating forecast model operational since 2014, a key public input for short-term load, wind and solar forecasts."
+  - id: levin2023energy
+    title: "Energy storage solutions to decarbonize electricity through enhanced capacity expansion modelling"
+    authors: [Todd Levin, John Bistline, Ramteen Sioshansi, Wesley J. Cole, Jonghwan Kwon, Scott P. Burger, George W. Crabtree, Jesse D. Jenkins, Rebecca O’Neil, Magnus Korpås, Sonja Wogrin, Benjamin F. Hobbs, Robert Rosner, Venkat Srinivasan, Audun Botterud]
+    year: 2023
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01340-6"
+    url: "https://doi.org/10.1038/s41560-023-01340-6"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Explains how capacity expansion models need to change to represent energy storage properly, a reference for anyone interpreting storage results from long-term planning tools."
+  - id: olivares2023neural
+    title: "Neural basis expansion analysis with exogenous variables: Forecasting electricity prices with NBEATSx"
+    authors: [Kin G. Olivares, Cristian Challu, Grzegorz Marcjasz, Rafał Weron, Artur Dubrawski]
+    year: 2023
+    venue: "International Journal of Forecasting"
+    doi: "10.1016/j.ijforecast.2022.03.001"
+    url: "https://doi.org/10.1016/j.ijforecast.2022.03.001"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Extends NBEATS to take exogenous variables and tests it on electricity prices, a strong deep learning baseline for price forecasting."
+  - id: zhang2023dataset
+    title: "A Dataset for Electricity Market Studies on Western and Northeastern Power Grids in the United States"
+    authors: [Qiwei Zhang, Fangxing Li]
+    year: 2023
+    venue: "Scientific Data"
+    doi: "10.1038/s41597-023-02448-w"
+    url: "https://doi.org/10.1038/s41597-023-02448-w"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Publishes generator, cost, transmission and load data for WECC and NPCC based on 2020 grid operations, an open case for market studies whose simulated prices track real ones reasonably well."
+  - id: brelsford2024dataset
+    title: "A dataset of recorded electricity outages by United States county 2014–2022"
+    authors: [Christa Brelsford, Sarah Tennille, Aaron Myers, Supriya Chinthavali, Varisara Tansakul, Matthew Denman, Mark Coletti, Joshua Grant, Sangkeun Lee, Karl Allen, Evelyn Johnson, Jonathan Huihui, Alec Hamaker, Scott Newby, Kyle Medlen, Dakotah Maguire, Chelsey Dunivan Stahl, Jessica Moehl, Daniel Redmon, Jibonananda Sanyal, Budhendra Bhaduri]
+    year: 2024
+    venue: "Scientific Data"
+    doi: "10.1038/s41597-024-03095-5"
+    url: "https://doi.org/10.1038/s41597-024-03095-5"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Releases Oak Ridge's EAGLE-I county-level outage estimates at 15-minute intervals, covering 92 percent of customers by 2022, the main public record for outage analytics."
+  - id: majumder2024exploring
+    title: "Exploring the capabilities and limitations of large language models in the electric energy sector"
+    authors: [Subir Majumder, Lin Dong, Fatemeh Doudi, Yuting Cai, Chao Tian, Dileep Kalathil, Kevin Ding, Anupam A. Thatte, Na Li, Le Xie]
+    year: 2024
+    venue: "Joule"
+    doi: "10.1016/j.joule.2024.05.009"
+    url: "https://doi.org/10.1016/j.joule.2024.05.009"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Examines what large language models can and cannot yet do for electric energy work, an early reality check for AI-assisted grid analytics."
+  - id: masanet2024better
+    title: "To better understand AI’s growing energy use, analysts need a data revolution"
+    authors: [Eric Masanet, Nuoa Lei, Jonathan Koomey]
+    year: 2024
+    venue: "Joule"
+    doi: "10.1016/j.joule.2024.07.018"
+    url: "https://doi.org/10.1016/j.joule.2024.07.018"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Argues that analysts need far better data to understand AI's energy use, a direct statement of the evidence gap behind today's data center load forecasts."
+  - id: price2024probabilistic
+    title: "Probabilistic weather forecasting with machine learning"
+    authors: [Ilan Price, Alvaro Sanchez-Gonzalez, Ferran Alet, Tom R. Andersson, Andrew El-Kadi, Dominic Masters, Timo Ewalds, Jacklynn Stott, Shakir Mohamed, Peter Battaglia, Remi Lam, Matthew Willson]
+    year: 2024
+    venue: "Nature"
+    doi: "10.1038/s41586-024-08252-9"
+    url: "https://doi.org/10.1038/s41586-024-08252-9"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Presents GenCast, a machine learning ensemble trained on reanalysis that beats the leading operational medium-range system on skill and speed, a preview of the weather inputs energy forecasters will use."
+  - id: tehranchi2024pypsa
+    title: "PyPSA-USA: A Flexible Open-Source Energy System Model and Optimization Tool for the United States"
+    authors: [Kamran Tehranchi, Trevor Barnes, Martha Frysztacki, Ines Azevedo]
+    year: 2024
+    venue: "SSRN"
+    doi: "10.2139/ssrn.5029120"
+    url: "https://doi.org/10.2139/ssrn.5029120"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Preprint describing PyPSA-USA, which carries the PyPSA-Eur workflow to the US bulk grid for capacity expansion, production cost and power flow studies on open data."
+  - id: ghelasi2026data
+    title: "A data-driven merit order: Learning a fundamental electricity price model"
+    authors: [Paul Ghelasi, Florian Ziel]
+    year: 2026
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.109114"
+    url: "https://doi.org/10.1016/j.eneco.2025.109114"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Estimates plant efficiencies, bidding behaviour and available capacity directly from data inside a merit order model, bridging statistical and fundamental approaches to price forecasting."
+  - id: obika2026estimated
+    title: "Estimated hourly electricity demand profiles for each county in the contiguous United States"
+    authors: [Kodi Obika, Wesley Cole, Marie Rivers]
+    year: 2026
+    venue: "Scientific Data"
+    doi: "10.1038/s41597-026-07693-3"
+    url: "https://doi.org/10.1038/s41597-026-07693-3"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Publishes hourly demand for every contiguous US county from 2016 to 2023 by scaling balancing authority profiles to county retail sales, a new public spatial layer for load modelling."
+reports:
+  - id: eia-2026-form-860-instructions
+    title: "Form EIA-860 Instructions: Annual Electric Generator Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+    pdf_url: "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "The codebook for EIA-860, defining what is reported on existing plants and equipment and on projects scheduled within 5 or 10 years; approved through July 2029."
+  - id: eia-2026-form-861-instructions
+    title: "Form EIA-861 Instructions: Annual Electric Power Industry Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/survey/form/eia_861/instructions.pdf"
+    pdf_url: "https://www.eia.gov/survey/form/eia_861/instructions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "The codebook for EIA-861, the survey of participants in generation, transmission, distribution and sale of electricity, which is needed to read its sales and revenue tables correctly."
+  - id: eia-2026-form-923-instructions
+    title: "Form EIA-923 Instructions: Power Plant Operations Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/survey/form/eia_923/instructions.pdf"
+    pdf_url: "https://www.eia.gov/survey/form/eia_923/instructions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Defines the schedules for plant generation, fuel use, stocks and delivered fuel, and shows which plants report monthly and which only annually, a distinction that matters for recent months of data."
+  - id: eia-2026-form-930-instructions
+    title: "Form EIA-930 Instructions: Hourly and Daily Balancing Authority Operations Report, Data Format and Transmittal"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/survey/form/eia_930/instructions.pdf"
+    pdf_url: "https://www.eia.gov/survey/form/eia_930/instructions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Sets out the same-day hourly files and daily files that balancing authorities submit, the official statement of what EIA-930 values are and when they arrive."
+  - id: eia-2026-opendata-api-documentation
+    title: "EIA's API Technical Documentation"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/opendata/documentation.php"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Reference for APIv2 routes, parameters and keys, with patch notes through March 2026 that record changes such as the sub-BA data points added under /electricity/rto."
+  - id: eia-2026-electric-power-annual
+    title: "Electric Power Annual 2025"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/electricity/annual/"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "EIA's annual statistical summary of the US power sector, released October 21, 2026 with data for 2025; the PDF at the usual path was still the 2024 edition when checked, so none is listed."
+  - id: eia-2026-electric-power-monthly
+    title: "Electric Power Monthly"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/electricity/monthly/"
+    pdf_url: "https://www.eia.gov/electricity/monthly/archive/july2026.pdf"
+    cadence: monthly
+    importance: core
+    pillars: [data-analytics]
+    why: "EIA's monthly power statistics, with the October 23, 2026 release carrying data for August 2026; the linked PDF is the July 2026 issue, the newest one found."
+  - id: noaa-2026-ghcnh-documentation
+    title: "Global Historical Climatology Network hourly (GHCNh) Documentation, Version 1.1.0"
+    publisher: "NOAA National Centers for Environmental Information"
+    year: 2026
+    url: "https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly"
+    pdf_url: "https://www.ncei.noaa.gov/oa/global-historical-climatology-network/hourly/doc/ghcnh_DOCUMENTATION.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Field documentation, updated March 10, 2026, for the hourly station product that NCEI says replaces the Integrated Surface Dataset, so load and weather pipelines need it now."
+  - id: epa-2026-ipm-2025-reference-case
+    title: "EPA's Power Sector Modeling Platform Using IPM: 2025 Reference Case"
+    publisher: "U.S. Environmental Protection Agency"
+    year: 2026
+    url: "https://www.epa.gov/power-sector-modeling/2025-reference-case"
+    pdf_url: "https://www.epa.gov/system/files/documents/2025-12/epa-2025-reference-case-incremental-documentation.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Released February 20, 2026 with inputs, outputs and documentation for the Integrated Planning Model, including 2025 federal legislation and projected data center demand; the PDF lists changes from the 2023 case."
+  - id: pjm-2026-data-miner-api-guide
+    title: "Data Miner API Guide"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.ashx"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.ashx"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Explains registration, subscription keys and calling conventions for scripted PJM data access, the practical starting point for any PJM pipeline."
+  - id: pjm-2026-market-efficiency-assumptions
+    title: "Market Efficiency Process Scope and Input Assumptions"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/planning/rtep-development/market-efficiency"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/planning/rtep-dev/market-efficiency/informational-market-efficiency-analysis-assumptions-july-2026.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "States that PJM's primary market efficiency tool is PROMOD V from Hitachi Energy and lists the inputs, one of the clearest public views of how an RTO uses that production cost model."
+  - id: potomac-economics-2026-ercot-som-2025
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for ERCOT)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "The ERCOT monitor's May 2026 assessment, a useful independent check on any analysis built from ERCOT market data."
+  - id: monitoring-analytics-2026-pjm-som
+    title: "2025 State of the Market Report for PJM"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol2.pdf"
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "One of the most detailed public records of a US RTO, and a benchmark for anyone reproducing statistics from PJM data."
+  - id: lbnl-2026-retail-price-trends
+    title: "Retail Electricity Price Trends and Drivers: Data Update−2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory and The Brattle Group"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/retail-electricity-price-trends-and"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-03/retail_price_trends_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "Combines EIA retail data with FERC Form 1 utility costs, showing how the two sources work together and warning where estimates from Form 1 cost data are only rough."
+  - id: lbnl-2026-wep-tool
+    title: "Wholesale Electricity Prices (WEP) Tool, Version 2026.1"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/wholesale-electricity-prices-wep-tool"
+    pdf_url: "https://emp.lbl.gov/sites/default/files/2026-04/wholesale_tool_readme_20260403_0.pdf"
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "Free tool with data download for nodal wholesale prices across the country and over time, which exposes patterns that regional averages hide; the PDF is its method note."
+  - id: nrel-2025-cambium-documentation
+    title: "Cambium 2024 Scenario Descriptions and Documentation"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2025
+    url: "https://www.nlr.gov/analysis/cambium"
+    pdf_url: "https://docs.nlr.gov/docs/fy25osti/93005.pdf"
+    cadence: annual
+    importance: core
+    pillars: [data-analytics]
+    why: "Documents the Cambium scenarios built on the public ReEDS capacity expansion model, the latest edition the lab listed as of its May 2026 page update."
+  - id: nrel-2011-ewits
+    title: "Eastern Wind Integration and Transmission Study"
+    publisher: "EnerNex Corporation for the National Renewable Energy Laboratory"
+    year: 2011
+    url: "https://docs.nlr.gov/docs/fy11osti/47078.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy11osti/47078.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Landmark integration study that used the PROMOD IV chronological production cost model to evaluate transmission needs, a worked public example of the tool at interconnection scale."
+  - id: nrel-2021-naris
+    title: "The North American Renewable Integration Study: A U.S. Perspective"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2021
+    url: "https://docs.nlr.gov/docs/fy21osti/79224.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy21osti/79224.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Continental study that documents production cost modelling in PLEXOS and resource adequacy modelling in PRAS, a detailed public example of a PLEXOS workflow."
+  - id: doe-2024-ntp-chapter-3
+    title: "National Transmission Planning Study. Chapter 3: Transmission Portfolios and Operations for 2035 Scenarios"
+    publisher: "U.S. Department of Energy"
+    year: 2024
+    url: "https://www.energy.gov/oe/national-transmission-planning-study-0"
+    pdf_url: "https://www.energy.gov/sites/default/files/2024-10/NationalTransmissionPlanningStudy-Chapter3.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Shows how national scenarios are translated into nodal transmission portfolios, using Sienna and GridView for production cost modelling, PSS/E and PowerWorld for power flow."
+  - id: catalyst-2026-pudl-ferc-eqr
+    title: "FERC Form 920: Electric Quarterly Report (EQR)"
+    publisher: "Catalyst Cooperative"
+    year: 2026
+    url: "https://docs.catalyst.coop/pudl/en/stable/data_sources/ferceqr.html"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [data-analytics]
+    why: "The best public technical guide to the roughly 120 GB EQR, covering its contracts and transactions tables, its 2013Q3 to 2026Q2 span and the fact that filings can be revised years later."
+  - id: genx-2026-documentation
+    title: "GenX Documentation"
+    publisher: "GenX Project (Princeton ZERO Lab, MIT, NYU and Binghamton University contributors)"
+    year: 2026
+    url: "https://genxproject.github.io/GenX.jl/stable/"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [data-analytics]
+    why: "Reference manual for the open-source GenX capacity expansion model, first developed by Jenkins and Sepulveda at MIT and the primary source on its inputs and formulation."
+  - id: modo-2026-ercot-index-methodology
+    title: "ERCOT Methodology"
+    publisher: "Modo Energy"
+    year: 2026
+    url: "https://modoenergy.com/benchmarks/methodology/asset/ercot"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [data-analytics]
+    why: "Shows how a vendor reconstructs ERCOT battery revenue from public 60-day disclosure reports, a useful template for rebuilding asset performance from market data; updated October 23, 2026."
+  - id: modo-2026-modelling-hub
+    title: "Modelling Hub"
+    publisher: "Modo Energy"
+    year: 2026
+    url: "https://docs.modoenergy.com/"
+    pdf_url: null
+    cadence: quarterly
+    importance: supporting
+    pillars: [data-analytics]
+    why: "Versioned vendor documentation of capacity expansion, production cost and dispatch models by market, including nodal ERCOT pricing with DC power flow, unusually open for a commercial forecast."
+  - id: ascend-2026-opportunity-cost-framework
+    title: "Why do Today's Power Markets Require an Evolved Approach to Forecasting?"
+    publisher: "Ascend Analytics"
+    year: 2026
+    url: "https://www.ascendanalytics.com/blog/enhanced-opportunity-cost-forecasting-framework"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [data-analytics]
+    why: "Vendor paper from September 2026 arguing that nodal production cost precision erodes over long horizons and proposing a shift toward opportunity cost logic, a candid view of those tools' limits."
+  - id: aurora-2026-nodal-explorer
+    title: "Nodal Explorer: Nodal Forecasting"
+    publisher: "Aurora Energy Research"
+    year: 2026
+    url: "https://auroraer.com/software/nodalexplorer"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [data-analytics]
+    why: "Product page stating that Aurora's nodal basis forecasts rest on security-constrained economic dispatch power flow modelling rather than top-down regression; marketing material, not a technical paper."
+books:
+  - id: hobbs2001next
+    title: "The Next Generation of Electric Power Unit Commitment Models"
+    authors: [Benjamin F. Hobbs, Michael H. Rothkopf, Richard P. O’Neill, Hung-po Chao]
+    year: 2001
+    publisher: "Kluwer Academic Publishers (now Springer)"
+    importance: core
+    pillars: [data-analytics]
+    why: "Edited volume on unit commitment formulations and solution methods, the algorithmic core of production cost simulators."
+  - id: weron2006modeling
+    title: "Modeling and Forecasting Electricity Loads and Prices: A Statistical Approach"
+    authors: [Rafał Weron]
+    year: 2006
+    publisher: "Wiley"
+    importance: seminal
+    pillars: [data-analytics]
+    why: "The standard monograph on the statistical behaviour of electricity loads and prices and how to model them."
+  - id: burger2014managing
+    title: "Managing Energy Risk: A Practical Guide for Risk Management in Power, Gas and Other Energy Markets"
+    authors: [Markus Burger, Bernhard Graeber, Gero Schindlmayr]
+    year: 2014
+    publisher: "Wiley"
+    importance: core
+    pillars: [data-analytics]
+    why: "Practitioner text on risk in power and gas markets, the frame in which market and nodal data get used on trading desks."
+  - id: morales2014integrating
+    title: "Integrating Renewables in Electricity Markets: Operational Problems"
+    authors: [Juan M. Morales, Antonio J. Conejo, Henrik Madsen, Pierre Pinson, Marco Zugno]
+    year: 2014
+    publisher: "Springer"
+    importance: core
+    pillars: [data-analytics]
+    why: "Connects renewable forecasting to the operational and market problems that use those forecasts, bridging statistics and optimisation."
+  - id: soroudi2017power
+    title: "Power System Optimization Modeling in GAMS"
+    authors: [Alireza Soroudi]
+    year: 2017
+    publisher: "Springer"
+    importance: supporting
+    pillars: [data-analytics]
+    why: "Hands-on power system optimisation models written in GAMS, a good way to see what commercial simulators do under the hood."
+  - id: wang2020smart
+    title: "Smart Meter Data Analytics: Electricity Consumer Behavior Modeling, Aggregation, and Forecasting"
+    authors: [Yi Wang, Qixin Chen, Chongqing Kang]
+    year: 2020
+    publisher: "Springer"
+    importance: core
+    pillars: [data-analytics]
+    why: "Covers consumer behaviour modelling, aggregation and forecasting from smart meter data, the main book on load analytics below the balancing authority level."
+  - id: hyndman2021forecasting
+    title: "Forecasting: Principles and Practice, Third Edition"
+    authors: [Rob J. Hyndman, George Athanasopoulos]
+    year: 2021
+    publisher: "OTexts"
+    importance: core
+    pillars: [data-analytics]
+    why: "Free online forecasting text with R code and real data, the statistical grounding an analyst needs before building load or price models."
+  - id: yang2024solar
+    title: "Solar Irradiance and Photovoltaic Power Forecasting"
+    authors: [Dazhi Yang, Jan Kleissl]
+    year: 2024
+    publisher: "CRC Press"
+    importance: recent
+    pillars: [data-analytics]
+    why: "Current book-length treatment of solar forecasting, with a dedicated chapter on the data the field relies on."
+datasets:
+  - id: eia-open-data-api
+    name: "EIA Open Data API (APIv2)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/opendata/"
+    access: api-key
+    pillars: [data-analytics]
+    what: "Free keyed API, with an Excel add-in and bulk files, for EIA's data, including hourly grid data under /electricity/rto and retail sales; the simplest way to script electricity data instead of parsing the form spreadsheets for EIA-860, 861 and 923."
+  - id: eia-930
+    name: "Hourly Electric Grid Monitor (Form EIA-930)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [data-analytics]
+    what: "Hourly operating data reported by balancing authorities, including demand, generation and interchange; the standard public source for BA-level load and flows, though it needs screening for missing and anomalous values."
+  - id: ferc-form-1
+    name: "FERC Form 1: Annual Report of Major Electric Utilities"
+    publisher: "Federal Energy Regulatory Commission"
+    url: "https://www.ferc.gov/industries-data/electric/general-information/electric-industry-forms/form-1-electric-utility-annual"
+    access: free
+    pillars: [data-analytics]
+    what: "Annual financial and operating filings of major electric utilities, in Visual FoxPro files for 1994 to 2020 and XBRL from 2021; the base for plant, cost and rate base work, and easiest to use through PUDL."
+  - id: ferc-eqr
+    name: "FERC Form 920: Electric Quarterly Report (EQR)"
+    publisher: "Federal Energy Regulatory Commission"
+    url: "https://www.ferc.gov/industries-data/electric/power-sales-and-markets/electric-quarterly-reports-eqr"
+    access: free
+    pillars: [data-analytics]
+    what: "Seller filings of contract terms and transactions, from five-minute sales upward; the main public window on bilateral power prices, especially useful where no organized wholesale market exists. PUDL carries a processed version."
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [data-analytics]
+    what: "Cleaned and integrated US public energy data, including EIA and FERC filings, as Parquet, DuckDB and SQLite with nightly builds and citable Zenodo releases; the fastest route from raw forms to joined tables."
+  - id: gridstatus
+    name: "gridstatus Python library"
+    publisher: "Grid Status"
+    url: "https://github.com/gridstatus/gridstatus"
+    access: free
+    pillars: [data-analytics]
+    what: "BSD-licensed library that fetches minimally processed market data directly from North American ISOs, RTOs and EIA through one interface; most datasets need no key, and the company also offers a hosted API with consistent schemas."
+  - id: oedi
+    name: "Open Energy Data Initiative (OEDI)"
+    publisher: "U.S. Department of Energy"
+    url: "https://data.openei.org/"
+    access: free
+    pillars: [data-analytics]
+    what: "Open repository and data lakes for energy research, with about 2,900 datasets and 5 PB of data at last check; the place to look for large federal energy datasets."
+  - id: noaa-ghcnh
+    name: "Global Historical Climatology Network hourly (GHCNh)"
+    publisher: "NOAA National Centers for Environmental Information"
+    url: "https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly"
+    access: free
+    pillars: [data-analytics]
+    what: "Hourly and synoptic surface observations from fixed land stations, harmonized from NOAA, US Air Force and other sources; NCEI's replacement for the Integrated Surface Dataset and the station base for load and weather models."
+  - id: ercot-mis
+    name: "ERCOT Market Information System (MIS) public reports and Public Data API"
+    publisher: "Electric Reliability Council of Texas"
+    url: "https://developer.ercot.com/"
+    access: api-key
+    pillars: [data-analytics]
+    what: "ERCOT's public market reports, listed as EMIL products and reachable through a Public Data API that needs registration, a subscription key and an ID token; the source behind most ERCOT price and load analysis."
+  - id: yes-energy-datasignals
+    name: "DataSignals"
+    publisher: "Yes Energy"
+    url: "https://www.yesenergy.com/products/datasignals"
+    access: paid
+    pillars: [data-analytics]
+    what: "Commercial analytics-ready power market data across prices, transmission, generation, outages, constraints, weather and fuels, with data vintaging and, by the vendor's count, over 15 years of history; what teams buy to avoid building nodal pipelines."

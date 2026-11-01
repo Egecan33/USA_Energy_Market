@@ -1,0 +1,1055 @@
+# Vocabulary of the regulation-institutions pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym or word out
+# of prose matching where it has another common meaning in this vault. Names shared with other
+# pillar shards use the same canonical spelling so they merge cleanly.
+
+concepts:
+  - name: Federal-State Jurisdictional Divide
+    aliases: [bright line, FPA jurisdictional split, federal-state divide, jurisdictional divide]
+    definition: "The split in the Federal Power Act that gives FERC interstate transmission and wholesale sales and leaves retail sales, local distribution and generation facilities outside its reach."
+    no_autolink: [bright line]
+  - name: Cooperative Federalism
+    aliases: [cooperative federalism approach]
+    definition: "The arrangement in which FERC and state regulators act on separate parts of one problem, a phrase FERC uses to describe its large-load approach."
+  - name: Attleboro Gap
+    aliases: [interstate wholesale gap]
+    definition: "The hole in state authority left by a 1927 ruling that states could not set rates on interstate wholesale sales, which Congress filled with the Federal Power Act."
+  - name: Affecting Jurisdiction
+    aliases: [directly affecting test, practices affecting rates]
+    definition: "FERC's authority over practices that directly affect wholesale rates, limited by the Supreme Court in EPSA so that it does not reach retail sales."
+  - name: Field Preemption
+    aliases: [field-preempted]
+    definition: "The doctrine that federal law displaces state action in an area Congress has occupied, such as wholesale rate setting."
+  - name: Conflict Preemption
+    aliases: [conflict-preempted]
+    definition: "The doctrine that federal law displaces state action that conflicts with it or obstructs its purposes."
+  - name: Tethering Test
+    aliases: [Hughes tethering test, tethered to wholesale market participation]
+    definition: "The Hughes v. Talen question of whether a state support program is conditioned on a generator's participation in the wholesale market."
+  - name: Just and Reasonable Standard
+    aliases: [just and reasonable, unjust and unreasonable]
+    definition: "The statutory test that every FERC-jurisdictional rate, term and practice must meet."
+  - name: Undue Discrimination
+    aliases: [unduly discriminatory, undue preference]
+    definition: "A difference in rates or terms between similarly situated customers without adequate justification, which the Federal Power Act forbids."
+  - name: Filed Rate Doctrine
+    aliases: [filed-rate doctrine]
+    definition: "The rule that a utility may charge only the rate on file with its regulator."
+  - name: Rule Against Retroactive Ratemaking
+    aliases: [retroactive ratemaking]
+    definition: "The principle that a regulator cannot change a past rate or recover past losses through future rates, outside defined exceptions."
+  - name: Mobile-Sierra Presumption
+    aliases: [Mobile-Sierra, Mobile-Sierra doctrine]
+    definition: "The presumption that a freely negotiated wholesale contract rate is just and reasonable unless it seriously harms the public interest."
+  - name: Refund Effective Date
+    aliases: [RED, Section 206 refund date]
+    definition: "The date set in a Section 206 case from which refunds can run, no earlier than the complaint or notice and no later than five months after it."
+    no_autolink: [RED]
+  - name: Section 206 Show-Cause Proceeding
+    aliases: [show-cause proceeding, show cause proceeding]
+    definition: "A FERC proceeding that makes preliminary findings about a tariff and requires the utility to defend it or propose changes."
+  - name: Abeyance
+    aliases: [held in abeyance, abeyance order]
+    definition: "A pause in a proceeding, which FERC uses to hold a Section 206 case while parties prepare a Section 205 filing."
+  - name: Paper Hearing
+    aliases: [paper hearing procedures]
+    definition: "A FERC procedure that resolves disputed issues on written submissions instead of a trial-type hearing."
+  - name: Rate Suspension
+    aliases: [suspension period, accepted and suspended, five-month suspension]
+    definition: "FERC's power to delay a filed rate for up to five months and then let it take effect subject to refund."
+  - name: Denial by Operation of Law
+    aliases: [deemed denied, denied by operation of law]
+    definition: "The automatic denial of a rehearing request when the agency does not act within 30 days."
+  - name: Section 205 Filing Right
+    aliases: [filing rights, Section 205 rights]
+    definition: "The right of a utility, transmission owner or RTO under a tariff or agreement to propose changes to a rate or term under Section 205."
+  - name: Major Questions Doctrine
+    aliases: [major questions]
+    definition: "The rule that agencies need clear congressional authorization for decisions of vast economic or political significance."
+  - name: Chevron Deference
+    aliases: [Chevron doctrine]
+    definition: "The former rule, overruled by Loper Bright in 2024, that courts defer to an agency's reasonable reading of an ambiguous statute."
+  - name: For-Cause Removal Protection
+    aliases: [for-cause removal, removal protection, for-cause tenure]
+    definition: "A statutory limit on removing an officer except for inefficiency, neglect of duty or malfeasance, which Trump v. Slaughter held unconstitutional for the FTC."
+  - name: Independent Regulatory Agency
+    aliases: [independent agency, independent regulatory commission]
+    definition: "A multi-member agency given fixed terms and party-balance rules to insulate it from direct presidential control."
+  - name: OIRA Review
+    aliases: [regulatory review by OIRA]
+    definition: "Review of significant draft rules by the White House Office of Information and Regulatory Affairs, extended to independent agencies by Executive Order 14215."
+  - name: Regional Transmission Organization
+    aliases: [RTO, regional transmission operator]
+    definition: "An independent entity that operates the grid and runs wholesale markets across a region under a FERC-approved tariff."
+  - name: Functional Unbundling
+    aliases: [functional separation, open access unbundling]
+    definition: "Separating a utility's transmission operations from its generation and sales functions without selling the assets, as Order 888 required."
+  - name: Market-Based Rate Authority
+    aliases: [market-based rates, MBR authority]
+    definition: "FERC permission to sell wholesale power at negotiated or market prices instead of cost-based rates."
+  - name: Eligible Customer
+    aliases: [transmission Eligible Customer]
+    definition: "A party entitled to take transmission service under an open access tariff, which FERC uses as its jurisdictional hook for service to large loads."
+  - name: Mandatory Reliability Standard
+    aliases: [reliability standard, NERC standard, NERC reliability standard]
+    definition: "A NERC rule approved by FERC that binds users, owners and operators of the bulk power system."
+  - name: NERC Level 3 Alert
+    aliases: [Level 3 alert, essential action alert]
+    definition: "NERC's highest alert level, which lists essential actions and requires responses but states that it does not itself create a mandatory obligation."
+  - name: Resource Adequacy Jurisdiction
+    aliases: [adequacy jurisdiction, state resource adequacy authority]
+    definition: "The allocation of authority over whether enough capacity exists, which sits largely with states and outside Section 215."
+  - name: Section 202(c) Emergency
+    aliases: [202(c) emergency, statutory emergency, grid-reliability emergency]
+    definition: "A grid-reliability risk that calls for an immediate response by DOE in particular, as the D.C. Circuit defined it on Sept. 11, 2026."
+  - name: Stay-Open Order
+    aliases: [retirement-deferral order, forced-run order, stay-open orders]
+    definition: "A Section 202(c) order that keeps a generating unit available past its planned retirement, renewed in periods of up to 90 days."
+  - name: Section 403 Proposal
+    aliases: [Section 403 directive, DOE 403 proposal]
+    definition: "A rule the Energy Secretary proposes to FERC under the DOE Organization Act, on which FERC must take final action within the Secretary's reasonable time limits."
+  - name: Certificate of Public Convenience and Necessity
+    aliases: [CPCN, Section 7 certificate, pipeline certificate]
+    definition: "The authorization a natural gas pipeline needs under Natural Gas Act Section 7, which carries federal eminent domain."
+  - name: LNG Export Public Interest Test
+    aliases: [public interest determination, Section 3 public interest review]
+    definition: "DOE's review of gas exports under Natural Gas Act Section 3, under which exports to free trade agreement countries are deemed in the public interest."
+  - name: Blanket Certificate
+    aliases: [blanket certificate program, LNG blanket]
+    definition: "Standing FERC authorization to do defined categories of work without a separate certificate for each project."
+  - name: Anti-Manipulation Rule
+    aliases: [Rule 1c.2, anti-manipulation authority]
+    definition: "FERC's ban on fraud in connection with jurisdictional energy or transmission transactions, using the language of Section 10(b) of the Exchange Act."
+  - name: Cross-Subsidization
+    aliases: [cross-subsidy, improper cross-subsidization]
+    definition: "A transfer of costs from a regulated utility's customers to an affiliate or owner, which FERC must screen for in merger review."
+  - name: Qualifying Facility
+    aliases: [QF, PURPA qualifying facility]
+    definition: "A small power producer or cogenerator that PURPA entitles to sell to a utility at a rate capped by avoided cost."
+  - name: Avoided Cost
+    aliases: [avoided cost rate, incremental cost of alternative energy]
+    definition: "The incremental cost to a utility of alternative electric energy, which caps the PURPA purchase rate."
+  - name: Mandatory Purchase Obligation
+    aliases: [PURPA must-buy, must-purchase obligation]
+    definition: "PURPA's duty on utilities to buy from qualifying facilities, which can be lifted where they have nondiscriminatory access to competitive wholesale markets."
+  - name: Cost-of-Service Regulation
+    aliases: [cost-of-service ratemaking, rate-of-return regulation, traditional ratemaking]
+    definition: "Setting a utility's rates to recover its prudent costs plus a return on invested capital."
+  - name: General Rate Case
+    aliases: [rate case, GRC]
+    definition: "The formal proceeding in which a commission resets a utility's revenue requirement and rates."
+  - name: Revenue Requirement
+    aliases: [annual revenue requirement, required revenue]
+    definition: "The total annual revenue a utility may collect, equal to the return on rate base plus taxes, depreciation and operating costs."
+  - name: Rate Base
+    aliases: [net rate base]
+    definition: "The net investment on which a utility may earn a return, generally plant at original cost less depreciation and deferred taxes, plus working capital."
+  - name: Test Year
+    aliases: [forward test year, historical test year, future test year]
+    definition: "The historical or forecast 12-month period whose costs and sales a commission uses to set rates."
+  - name: Used and Useful
+    aliases: [used-and-useful test]
+    definition: "The standard that an investment must be serving customers before it can enter rate base."
+  - name: Prudence Review
+    aliases: [prudency review, prudent investment standard]
+    definition: "A commission's examination of whether a utility's costs were reasonably incurred, which can lead to a disallowance."
+  - name: Authorized Return on Equity
+    aliases: [ROE, authorized ROE, allowed ROE, return on equity, allowed return on equity]
+    definition: "The percentage return a commission allows on the equity share of rate base, which is an opportunity and not a guarantee."
+  - name: Earned Return on Equity
+    aliases: [earned ROE, achieved ROE]
+    definition: "The return a utility actually achieves on its equity, which can sit above or below the authorized level."
+  - name: Weighted Average Cost of Capital
+    aliases: [WACC, overall rate of return]
+    definition: "The blended return on debt and equity, weighted by the regulatory capital structure, that a commission applies to rate base."
+  - name: Regulatory Capital Structure
+    aliases: [equity ratio, equity layer, capital structure]
+    definition: "The mix of debt and equity a commission assumes when setting rates, where more equity raises the revenue requirement."
+  - name: Income Tax Gross-Up
+    aliases: [tax gross-up, income tax allowance]
+    definition: "The addition to the revenue requirement that lets a utility pay income tax on its equity return and still earn it."
+  - name: Regulatory Lag
+    aliases: [rate lag]
+    definition: "The delay between a change in a utility's costs and the change in its rates, which hurts it when costs rise and helps it when costs fall."
+  - name: Rate Rider
+    aliases: [rider, tracker, adjustment clause, cost tracker]
+    definition: "A separate bill charge that recovers a defined cost between rate cases."
+    no_autolink: [rider, tracker]
+  - name: Multi-Year Rate Plan
+    aliases: [MYRP, multiyear rate plan]
+    definition: "A rate order that sets revenues for several years in advance, often with performance terms."
+  - name: Performance-Based Regulation
+    aliases: [PBR, performance-based ratemaking]
+    definition: "Ratemaking that ties part of a utility's earnings to measured outcomes instead of only to capital deployed."
+  - name: Revenue Decoupling
+    aliases: [decoupling]
+    definition: "A mechanism that separates a utility's allowed revenue from its sales volume."
+    no_autolink: [decoupling]
+  - name: Cost-of-Service Study
+    aliases: [class cost-of-service study, COSS]
+    definition: "The analysis that allocates a revenue requirement among customer classes."
+  - name: Rate Design
+    aliases: [retail rate design]
+    definition: "Turning a customer class's allocated costs into the fixed, volumetric and demand charges on a bill."
+  - name: Cost Causation
+    aliases: [cost causation principle, cost causer]
+    definition: "The principle that costs should be borne by the customers who cause them."
+  - name: Rate Case Settlement
+    aliases: [black-box settlement, stipulated settlement]
+    definition: "An agreement among parties that resolves a rate case, often without stating how individual issues were decided."
+  - name: Consumer Advocate
+    aliases: [ratepayer advocate, utility consumer advocate, people's counsel]
+    definition: "A state office that represents ratepayers before commissions and FERC."
+  - name: Averch-Johnson Effect
+    aliases: [A-J effect, capital bias]
+    definition: "The tendency of a rate-regulated firm to overinvest in capital when its allowed return depends on its capital base."
+  - name: Regulatory Compact
+    aliases: [regulatory bargain]
+    definition: "The informal idea that a utility accepts regulation in exchange for a monopoly and a chance to recover costs, which no binding agreement establishes."
+  - name: Natural Monopoly
+    aliases: [natural monopolies]
+    definition: "A market where scale economies make one supplier cheaper than several, the classic rationale for regulating wires."
+  - name: End-Result Test
+    aliases: [Hope end-result test, end result doctrine]
+    definition: "The Hope standard that a rate is lawful if its total effect is just and reasonable, whatever method produced it."
+  - name: Capital Attraction Standard
+    aliases: [comparable earnings standard, Hope and Bluefield standard]
+    definition: "The requirement that a return match those on investments of corresponding risk and be enough to maintain credit and attract capital."
+  - name: Regulatory Asset
+    aliases: [regulatory deferral, deferred cost recovery]
+    definition: "A cost a commission lets a utility defer on its balance sheet for later recovery from customers."
+  - name: Ratepayer-Backed Securitization
+    aliases: [securitization, rate reduction bonds, ratepayer-backed bonds]
+    definition: "Bonds repaid by a non-bypassable customer charge, used to refinance costs such as storm or wildfire losses at lower interest."
+    no_autolink: [securitization]
+  - name: Integrated Resource Plan
+    aliases: [IRP, integrated resource planning]
+    definition: "A utility's long-range plan for meeting demand, reviewed by a state regulator."
+  - name: Large-Load Tariff
+    aliases: [large load tariff, data center tariff]
+    definition: "A retail tariff that sets special terms for very large customers, such as minimum charges, contract length and collateral."
+  - name: Cost Recovery Agreement
+    aliases: [pro forma cost recovery agreement]
+    definition: "A contract under which a transmission customer funds the network upgrades needed for a large load, to limit cost shifting among transmission customers."
+  - name: Retail Choice
+    aliases: [retail competition, retail access, customer choice]
+    definition: "A state policy that lets customers buy electricity from competing suppliers while the wires stay regulated."
+  - name: Default Service
+    aliases: [provider of last resort, POLR, standard offer service]
+    definition: "The regulated supply offered to retail customers who do not choose a competitive supplier."
+  - name: Electricity Restructuring
+    aliases: [restructuring, deregulation, electric restructuring]
+    definition: "The move, mainly in the 1990s, to separate generation and retail supply from regulated monopoly wires."
+    no_autolink: [restructuring]
+  - name: Vertically Integrated Utility
+    aliases: [vertical integration, vertically integrated]
+    definition: "A single utility that owns generation, transmission and distribution under one rate regime."
+  - name: Investor-Owned Utility
+    aliases: [IOU, investor owned utility]
+    definition: "A shareholder-owned utility that earns a regulated return."
+  - name: Public Power Utility
+    aliases: [public power, municipal utility, muni, consumer-owned utility]
+    definition: "A utility owned by a municipality or other public body, generally outside state rate regulation."
+    no_autolink: [muni]
+  - name: Electric Cooperative
+    aliases: [co-op, electric co-op, rural electric cooperative]
+    definition: "A member-owned utility, generally governed by its own board and not by a state commission."
+    no_autolink: [co-op]
+  - name: Independent Power Producer
+    aliases: [IPP, merchant generator]
+    definition: "A generation owner without a captive retail base that sells into wholesale markets."
+  - name: Community Choice Aggregation
+    aliases: [CCA, community choice aggregator]
+    definition: "A program that lets a local government buy power on behalf of its residents."
+  - name: Public Utility Commission
+    aliases: [PUC, public service commission, PSC, state utility commission]
+    definition: "The state agency that regulates utility rates and service."
+  - name: Elected Utility Commission
+    aliases: [elected PUC, elected public service commission]
+    definition: "A state commission whose members are chosen by voters, as in 10 states."
+  - name: Stranded Asset
+    aliases: [stranded cost, stranded investment]
+    definition: "Investment approved under regulation that market prices can no longer recover."
+  - name: Utility Holding Company
+    aliases: [holding company]
+    definition: "A parent company that owns one or more utilities, overseen since PUHCA's repeal mainly through books-and-records access and merger review."
+    no_autolink: [holding company]
+  - name: Merger Condition
+    aliases: [merger commitment]
+    definition: "A commitment a regulator requires in exchange for approving a utility deal, such as a rate freeze or bill credit."
+  - name: Take-Private
+    aliases: [take-private deal, utility take-private]
+    definition: "The purchase of a listed utility by infrastructure or private capital."
+  - name: Endangerment Finding
+    aliases: [GHG endangerment finding]
+    definition: "EPA's determination that greenhouse gases endanger public health and welfare, the legal basis for its GHG rules, rescinded on Feb. 12, 2026."
+  - name: Generation Shifting
+    aliases: [beyond-the-fence]
+    definition: "Moving output from dirtier to cleaner generators to cut emissions, to which West Virginia v. EPA applied the major questions doctrine."
+  - name: Best System of Emission Reduction
+    aliases: [BSER]
+    definition: "The Clean Air Act Section 111 basis on which EPA sets performance standards."
+  - name: Linear No-Threshold Model
+    aliases: [LNT, linear no-threshold]
+    definition: "The assumption that radiation risk rises in proportion to dose with no safe threshold."
+  - name: As Low As Reasonably Achievable
+    aliases: [ALARA]
+    definition: "The NRC radiation protection principle of keeping doses as low as practical, which a July 2026 proposed rule would replace."
+  - name: Environmental Impact Statement
+    aliases: [EIS]
+    definition: "The detailed review NEPA requires for major federal actions, on which Seven County gave agencies substantial deference."
+
+entities:
+  # Markets
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The largest US RTO and the center of the 2026 fights over capacity, large loads and governance."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "RTO where the Campbell, Schahfer and Culley orders apply and where 11 of 15 states urged rejection of its large-load study."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Sits outside FERC's rate jurisdiction and answers to the Public Utility Commission of Texas."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "Show-cause proceeding held in abeyance to Nov. 16, 2026, at 196 FERC ¶ 61,132."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "Show-cause proceeding held in abeyance to Nov. 16, 2026, at 196 FERC ¶ 61,130."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Received a show-cause order on June 18, 2026; its stakeholders endorsed a $23.7B transmission plan in October 2026."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "Received a show-cause order on June 18, 2026, and was named in FERC's rejection of TransAlta's Centralia cost plan."
+
+  # Federal agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates interstate transmission and wholesale sales, 3-2 Republican under Chairman Swett on 2026-11-01."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Issues Section 202(c) orders, authorizes LNG exports and can propose rules to FERC under Section 403."
+  - name: Nuclear Regulatory Commission
+    kind: agency
+    aliases: [NRC]
+    note: "Licenses reactors and is rewriting its rules under EO 14300, with an 18-month mark on Nov. 23, 2026."
+  - name: US Environmental Protection Agency
+    kind: agency
+    aliases: [EPA, Environmental Protection Agency]
+    note: "Rescinded the endangerment finding on Feb. 12, 2026 and signed a partial repeal of power plant carbon standards on Sept. 14, 2026."
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Holds exclusive jurisdiction over futures and swaps, with one sitting member on 2026-11-01."
+  - name: Office of Information and Regulatory Affairs
+    kind: agency
+    aliases: [OIRA]
+    note: "White House office that now reviews significant rules from independent agencies, including the NRC."
+  - name: Council on Environmental Quality
+    kind: agency
+    aliases: [CEQ]
+    note: "Removed all its NEPA regulations effective Jan. 8, 2026."
+  - name: National Energy Dominance Council
+    kind: agency
+    aliases: [NEDC]
+    note: "White House body that joined all 13 PJM governors in the January 2026 Statement of Principles."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [Loan Programs Office, LPO]
+    note: "DOE lender with authority above $300 billion, which announced $10.1B in one week of October 2026."
+  - name: Rural Utilities Service
+    kind: agency
+    aliases: [RUS]
+    note: "Lender whose financing is one basis for a co-op's exemption from most of FPA Part II."
+  - name: Securities and Exchange Commission
+    kind: agency
+    aliases: [SEC]
+    note: "Ran holding-company regulation under PUHCA 1935 until repeal in 2005."
+  - name: Federal Power Commission
+    kind: agency
+    aliases: [FPC]
+    note: "FERC's predecessor."
+  - name: Department of Justice Antitrust Division
+    kind: agency
+    aliases: [DOJ Antitrust]
+    note: "Could challenge NextEra-Dominion, according to Public Citizen."
+
+  # State regulators
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT]
+    note: "Regulates ERCOT and adopted large-load ride-through rules in July 2026."
+  - name: Georgia Public Service Commission
+    kind: agency
+    aliases: [Georgia PSC]
+    note: "Elected commission, 3-2 Republican, with two seats on the Nov. 3, 2026 ballot."
+  - name: Virginia State Corporation Commission
+    kind: agency
+    aliases: [Virginia SCC]
+    note: "Reviewing the NextEra-Dominion merger."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Cut California IOU ROEs by 0.30 points in December 2025."
+  - name: New Jersey Board of Public Utilities
+    kind: agency
+    aliases: [NJ BPU, New Jersey BPU]
+    note: "Carrying out the governor's January 2026 emergency order on utility costs."
+  - name: Michigan Public Service Commission
+    kind: agency
+    aliases: [MPSC]
+    note: "Oversees Michigan's resource planning, and its Consumers Energy rate order is expected by early April 2027."
+  - name: Indiana Utility Regulatory Commission
+    kind: agency
+    aliases: [IURC]
+    note: "Its July 2026 affordability report said multi-year plans may justify lower ROEs."
+
+  # Courts
+  - name: US Supreme Court
+    kind: organization
+    aliases: [Supreme Court, SCOTUS]
+    note: "Decided Loper Bright, Seven County and Trump v. Slaughter."
+  - name: US Court of Appeals for the D.C. Circuit
+    kind: organization
+    aliases: [D.C. Circuit]
+    note: "Vacated the first Campbell order and denied the petitions against Order 2023."
+  - name: US Court of Appeals for the Fourth Circuit
+    kind: organization
+    aliases: [Fourth Circuit, 4th Circuit]
+    note: "Heard argument on Order 1920 on Sept. 15, 2026."
+  - name: US Court of Appeals for the Ninth Circuit
+    kind: organization
+    aliases: [Ninth Circuit, 9th Circuit]
+    note: "Where Washington challenged the Centralia order."
+
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC, Electric Reliability Organization, ERO]
+    note: "The certified Electric Reliability Organization, whose board adopted computational-load standards on Oct. 26, 2026."
+  - name: National Association of Regulatory Utility Commissioners
+    kind: organization
+    aliases: [NARUC]
+    note: "The trade body of state utility commissioners."
+  - name: Organization of PJM States
+    kind: organization
+    aliases: [OPSI]
+    note: "The state regulators' body in PJM."
+  - name: Organization of MISO States
+    kind: organization
+    aliases: [OMS]
+    note: "The state regulators' body in MISO."
+  - name: PJM Area Relevant State Entities Committee
+    kind: organization
+    aliases: [PARSEC]
+    note: "State committee that deadlocked with PJM transmission owners on Order 1920 cost allocation."
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "The IOU trade group, projecting $1.36 trillion of capex for 2026-2030."
+  - name: Electric Power Supply Association
+    kind: organization
+    aliases: [EPSA]
+    note: "The IPP trade group and the respondent in FERC v. EPSA."
+    no_autolink: [EPSA]
+  - name: Regulatory Assistance Project
+    kind: organization
+    aliases: [RAP]
+    note: "Publisher of the standard guide to US electricity regulation."
+    no_autolink: [RAP]
+  - name: PowerLines
+    kind: organization
+    aliases: [PowerLines report]
+    note: "Advocacy group that counts utility rate requests, at $23.1B through Q3 2026."
+  - name: Nuclear Innovation Alliance
+    kind: organization
+    aliases: [NIA]
+    note: "Pro-reform group that tracks NRC rulemakings and defends agency independence."
+  - name: Data Center Coalition
+    kind: organization
+    aliases: [DCC]
+    note: "Data center trade group that protested parts of PJM's large-load proposals."
+  - name: Corporate Energy Buyers Association
+    kind: organization
+    aliases: [CEBA]
+    note: "Large-buyer group that objected to PJM's combined load and generation study plan in October 2026."
+  - name: Sierra Club
+    kind: organization
+    aliases: []
+    note: "Runs a cost tally of Section 202(c) orders, above $620M net in late October 2026, as an interested party."
+  - name: Public Citizen
+    kind: organization
+    aliases: []
+    note: "Consumer group active on NextEra-Dominion and data center cost allocation."
+  - name: North Carolina Clean Energy Technology Center
+    kind: organization
+    aliases: [NCCETC]
+    note: "Counts state affordability actions, at 362 in its June 2026 report."
+
+  # Companies
+  - name: NextEra Energy
+    kind: company
+    aliases: [NextEra]
+    note: "Buying Dominion in a $66.8B all-stock deal that would create a $138B rate base."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Virginia's main regulated utility and the target of NextEra's bid."
+  - name: Florida Power & Light
+    kind: company
+    aliases: [FPL]
+    note: "NextEra's regulated utility, with an 11.8% retail regulatory ROE in Q3 2026."
+  - name: Southern Company
+    kind: company
+    aliases: [Georgia Power]
+    note: "Parent of Georgia Power, whose data center expansion is the central issue in Georgia's 2026 PSC race."
+  - name: Exelon
+    kind: company
+    aliases: [Exelon Corporation]
+    note: "Argued on rehearing that FERC's PJM show-cause order violated the major questions doctrine."
+  - name: FirstEnergy
+    kind: company
+    aliases: [FirstEnergy Corp]
+    note: "Joined Exelon's rehearing request and protested the backstop's co-op opt-out as discriminatory."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Raised its five-year plan 30% to $100B in October 2026."
+  - name: Duke Energy
+    kind: company
+    aliases: [Duke]
+    note: "North Carolina rejected its $584M combustion turbine on Sept. 18, 2026."
+  - name: Consumers Energy
+    kind: company
+    aliases: [CMS Energy]
+    note: "Operates Campbell under DOE orders at $303M net cost through Sept. 30, 2026."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Closed its Calpine purchase in January 2026 and operates Eddystone."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "IPP that opposes a market rerun for Winter Storm Fern."
+  - name: AES Corporation
+    kind: company
+    aliases: [AES]
+    note: "Target of a GIP-led take-private valued at $48B, of which $10.7B is equity."
+  - name: TXNM Energy
+    kind: company
+    aliases: [TXNM]
+    note: "Target of a Blackstone purchase with an outside date of May 31, 2027."
+  - name: Allete
+    kind: company
+    aliases: [ALLETE]
+    note: "Sold to CPP and GIP with Minnesota conditions including an ROE cut to 9.65%."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "Announced a $70B five-year plan in October 2026."
+  - name: Northern Indiana Public Service Company
+    kind: company
+    aliases: [NIPSCO]
+    note: "Operates Schahfer under a stay-open order and paid part of a $66.7M MISO settlement with Linde."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "Operates Culley under a stay-open order."
+  - name: TransAlta
+    kind: company
+    aliases: [TransAlta Corporation]
+    note: "Owner of Centralia, whose cost plan FERC rejected for reaching too far."
+  - name: Northern Virginia Electric Cooperative
+    kind: company
+    aliases: [NOVEC]
+    note: "Argued its highest backstop collateral, about $1.95B, would exceed its total assets."
+  - name: Jersey Central Power & Light
+    kind: company
+    aliases: [JCP&L]
+    note: "Filed the largest Q3 2026 rate request, per PowerLines."
+  - name: Oncor Electric Delivery
+    kind: company
+    aliases: [Oncor]
+    note: "Filed the largest rate request of H1 2026, at $1.2B."
+  - name: Mon Power
+    kind: company
+    aliases: [Monongahela Power]
+    note: "FirstEnergy utility seeking to recover a $145M Winter Storm Fern loss through a FERC complaint against PJM."
+  - name: Voltus
+    kind: company
+    aliases: []
+    note: "Paid a $10.9M penalty and $7.1M in profits in a MISO demand response case."
+  - name: Global Infrastructure Partners
+    kind: company
+    aliases: [GIP]
+    note: "BlackRock's infrastructure arm, buying AES and Allete."
+  - name: Blackstone
+    kind: company
+    aliases: [Blackstone Infrastructure]
+    note: "Buying TXNM Energy."
+  - name: S&P Regulatory Research Associates
+    kind: company
+    aliases: [RRA, Regulatory Research Associates]
+    note: "Publishes the semiannual authorized ROE series."
+
+  # People
+  - name: Laura Swett
+    kind: person
+    aliases: [Swett]
+    note: "FERC chairman, who called PJM's backstop filing a 'mess' in her Sept. 29, 2026 concurrence."
+  - name: David Rosner
+    kind: person
+    aliases: [Rosner]
+    note: "FERC commissioner, Democrat, term ending June 30, 2027."
+  - name: Lindsay See
+    kind: person
+    aliases: []
+    note: "FERC commissioner, Republican, term ending June 30, 2028."
+  - name: Judy Chang
+    kind: person
+    aliases: []
+    note: "FERC commissioner, Democrat, term ending June 30, 2029."
+  - name: David LaCerte
+    kind: person
+    aliases: [LaCerte]
+    note: "FERC commissioner, Republican, term ending June 30, 2031."
+  - name: Ho Nieh
+    kind: person
+    aliases: [Nieh]
+    note: "NRC chairman since Jan. 8, 2026."
+  - name: David Wright
+    kind: person
+    aliases: []
+    note: "NRC commissioner."
+  - name: Bradley Crowell
+    kind: person
+    aliases: []
+    note: "NRC commissioner."
+  - name: Matthew Marzano
+    kind: person
+    aliases: []
+    note: "NRC commissioner."
+  - name: Douglas Weaver
+    kind: person
+    aliases: []
+    note: "NRC commissioner."
+  - name: Chris Wright
+    kind: person
+    aliases: []
+    note: "Energy Secretary, who signs the Section 202(c) orders."
+  - name: Lee Zeldin
+    kind: person
+    aliases: [Zeldin]
+    note: "EPA administrator."
+  - name: Michael Selig
+    kind: person
+    aliases: [Selig]
+    note: "CFTC chairman since Dec. 22, 2025 and the only listed commissioner."
+  - name: David Mills
+    kind: person
+    aliases: []
+    note: "PJM president and CEO."
+  - name: Paula Conboy
+    kind: person
+    aliases: []
+    note: "Chair of PJM's Board of Managers."
+  - name: Jim Robb
+    kind: person
+    aliases: []
+    note: "NERC CEO."
+  - name: Abigail Spanberger
+    kind: person
+    aliases: [Spanberger]
+    note: "Virginia governor seeking a six-year rate freeze as a condition on NextEra-Dominion."
+  - name: Josh Shapiro
+    kind: person
+    aliases: []
+    note: "Pennsylvania governor who told utilities in April 2026 to justify their ROE competitively or accept a formula cap."
+  - name: Mikie Sherrill
+    kind: person
+    aliases: []
+    note: "New Jersey governor who declared a state of emergency on utility costs on Jan. 20, 2026."
+  - name: Dana Nessel
+    kind: person
+    aliases: []
+    note: "Michigan attorney general who led the challenge to the Campbell orders."
+  - name: Sheldon Whitehouse
+    kind: person
+    aliases: []
+    note: "Senate sponsor of BAAJA."
+  - name: Martin Heinrich
+    kind: person
+    aliases: []
+    note: "Senate sponsor of BAAJA."
+  - name: Mike Lee
+    kind: person
+    aliases: []
+    note: "Senate sponsor of BAAJA."
+  - name: Shelley Moore Capito
+    kind: person
+    aliases: []
+    note: "Senate sponsor of BAAJA."
+  - name: Neil Chatterjee
+    kind: person
+    aliases: []
+    note: "Former FERC chair who called near-term effects of Slaughter unlikely."
+  - name: Richard Glick
+    kind: person
+    aliases: []
+    note: "Former FERC chair who called near-term effects of Slaughter unlikely."
+  - name: Tyson Slocum
+    kind: person
+    aliases: []
+    note: "Public Citizen energy lead and frequent FERC intervenor."
+  - name: Jim Lazar
+    kind: person
+    aliases: []
+    note: "Author of RAP's guide to US electricity regulation."
+  - name: Severin Borenstein
+    kind: person
+    aliases: []
+    note: "Berkeley economist and co-author of the main critique of restructuring's consumer promise."
+
+  # Statutes
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute under which FERC regulates wholesale power and transmission."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), 202(c)]
+    note: "DOE's emergency power, narrowed by the D.C. Circuit on Sept. 11, 2026."
+  - name: Federal Power Act Section 203
+    kind: law
+    aliases: [FPA section 203, section 203]
+    note: "FERC merger review for transactions above $10 million, deemed granted after 180 days absent action or good cause."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA section 205, section 205]
+    note: "The route by which a utility or RTO files a rate change."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [FPA section 206, section 206]
+    note: "The route by which FERC or a complainant attacks an existing rate, with refunds normally capped at 15 months."
+  - name: Federal Power Act Section 215
+    kind: law
+    aliases: [FPA section 215, section 215]
+    note: "Creates mandatory reliability standards and bars FERC and NERC from ordering new capacity."
+  - name: Natural Gas Act
+    kind: law
+    aliases: [NGA]
+    note: "The 1938 statute under which FERC regulates interstate pipelines."
+  - name: Natural Gas Act Section 3
+    kind: law
+    aliases: [NGA section 3]
+    note: "Governs gas exports and LNG terminal siting."
+  - name: Natural Gas Act Section 7
+    kind: law
+    aliases: [NGA section 7]
+    note: "Governs pipeline certificates and carries eminent domain."
+  - name: Natural Gas Policy Act
+    kind: law
+    aliases: [NGPA]
+    note: "The 1978 law that began phasing out wellhead price controls."
+  - name: Public Utility Regulatory Policies Act
+    kind: law
+    aliases: [PURPA]
+    note: "The 1978 law requiring utilities to buy from qualifying facilities."
+  - name: Public Utility Holding Company Act of 1935
+    kind: law
+    aliases: [PUHCA, PUHCA 1935]
+    note: "Regulated utility holding companies through the SEC until repeal in 2005."
+  - name: Energy Policy Act of 1992
+    kind: law
+    aliases: [EPAct 1992]
+    note: "Opened wholesale generation by exempting competitive generators from PUHCA."
+  - name: Energy Policy Act of 2005
+    kind: law
+    aliases: [EPAct 2005]
+    note: "Created the reliability regime, repealed PUHCA and added backstop siting, penalties and LNG siting authority."
+  - name: Department of Energy Organization Act
+    kind: law
+    aliases: [DOE Organization Act]
+    note: "Created DOE and FERC and sets FERC's structure."
+  - name: Energy Reorganization Act of 1974
+    kind: law
+    aliases: []
+    note: "Created the NRC."
+  - name: Nuclear Energy Innovation and Modernization Act
+    kind: law
+    aliases: [NEIMA]
+    note: "The 2019 law behind NRC Part 53."
+  - name: Clean Air Act
+    kind: law
+    aliases: [CAA]
+    note: "EPA's main lever on vehicles, power plants and hazardous air pollutants."
+  - name: Clean Water Act
+    kind: law
+    aliases: [CWA]
+    note: "One of the statutes under which states keep rights over gas infrastructure."
+  - name: Coastal Zone Management Act
+    kind: law
+    aliases: [CZMA]
+    note: "One of the statutes under which states keep rights over gas infrastructure."
+  - name: National Environmental Policy Act
+    kind: law
+    aliases: [NEPA]
+    note: "The federal environmental review statute, read with substantial deference after Seven County."
+  - name: Commodity Exchange Act
+    kind: law
+    aliases: [CEA]
+    note: "Gives the CFTC exclusive jurisdiction over futures and swaps, with a carve-out for approved tariffs."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "Pending Senate permitting bill introduced Sept. 30, 2026, with cloture on the motion to proceed scheduled for Nov. 9, 2026."
+
+  # FERC orders and proceedings
+  - name: FERC Order 436
+    kind: law
+    aliases: [Order 436, Order No. 436]
+    note: "Made gas pipeline unbundling voluntary."
+  - name: FERC Order 636
+    kind: law
+    aliases: [Order 636, Order No. 636]
+    note: "Made gas pipeline unbundling mandatory in 1992."
+  - name: FERC Order 871
+    kind: law
+    aliases: [Order 871, Order No. 871]
+    note: "Barred construction during rehearing; FERC removed the rule effective Nov. 10, 2025."
+  - name: FERC Order 872
+    kind: law
+    aliases: [Order 872, Order No. 872]
+    note: "PURPA rule whose later status was not researched for this pillar."
+  - name: FERC Order 888
+    kind: law
+    aliases: [Order 888, Order No. 888]
+    note: "Required open-access tariffs and functional separation in 1996."
+  - name: FERC Order 2000
+    kind: law
+    aliases: [Order 2000, Order No. 2000]
+    note: "Encouraged RTOs in 1999 without mandating them."
+  - name: FERC Order 1000
+    kind: law
+    aliases: [Order 1000, Order No. 1000]
+    note: "Transmission planning and cost allocation rule."
+  - name: FERC Order 1920
+    kind: law
+    aliases: [Order 1920, Order No. 1920]
+    note: "Long-range transmission planning rule, argued at the Fourth Circuit on Sept. 15, 2026."
+  - name: FERC Order 2023
+    kind: law
+    aliases: [Order 2023, Order No. 2023]
+    note: "Generator interconnection rule, upheld by the D.C. Circuit on July 31, 2026."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [show-cause orders, large-load show-cause orders]
+    note: "Six Section 206 orders of June 18, 2026, at 195 FERC ¶¶ 61,211-61,216, which changed no tariff."
+  - name: Large Load Interconnection Rulemaking
+    kind: law
+    aliases: [RM26-4, large load ANOPR]
+    note: "DOE's Section 403 docket, with no final rule on 2026-11-01."
+  - name: Reliability Backstop Procurement
+    kind: law
+    aliases: [RBP, ER26-3380]
+    note: "PJM's one-time procurement, accepted and suspended to Feb. 28, 2027 at 196 FERC ¶ 61,245 and amended on Oct. 29, 2026."
+  - name: Interim Resource Adequacy Service
+    kind: law
+    aliases: [IRAS, ER26-3515]
+    note: "PJM's curtailable service for new large loads, rejected on Oct. 9, 2026 at 197 FERC ¶ 61,019."
+  - name: Bring Your Own New Capacity
+    kind: law
+    aliases: [BYONC]
+    note: "PJM rules rejected with IRAS on Oct. 9, 2026."
+  - name: 10 CFR Part 53
+    kind: law
+    aliases: [Part 53, NRC Part 53]
+    note: "Risk-informed licensing framework finalized in March 2026."
+  - name: 10 CFR Part 57
+    kind: law
+    aliases: [Part 57, NRC Part 57]
+    note: "Proposed high-volume microreactor licensing rule, expected final in early 2027."
+
+  # Executive orders and EPA actions
+  - name: Executive Order 14215
+    kind: law
+    aliases: [EO 14215]
+    note: "Sends independent agencies' significant rules to OIRA, signed Feb. 18, 2025."
+  - name: Executive Order 14262
+    kind: law
+    aliases: [EO 14262]
+    note: "Grid reliability order of April 2025."
+  - name: Executive Order 14300
+    kind: law
+    aliases: [EO 14300]
+    note: "Ordered a wholesale revision of NRC rules, signed May 23, 2025."
+  - name: Executive Order 14421
+    kind: law
+    aliases: [EO 14421]
+    note: "Declared a national emergency over the bulk-power system, published Aug. 31, 2026, with DOE rules due in 120 days."
+  - name: Partial Repeal of the Carbon Pollution Standards
+    kind: law
+    aliases: [carbon standards partial repeal]
+    note: "EPA final rule signed Sept. 14, 2026, challenged in the D.C. Circuit."
+  - name: CFTC RTO Exemption Order
+    kind: law
+    aliases: [78 FR 19880, 2013 RTO exemption]
+    note: "The 2013 order exempting four RTO product groups while keeping anti-fraud authority."
+
+  # Court decisions
+  - name: Munn v. Illinois
+    kind: law
+    aliases: []
+    note: "The 1877 starting point of US rate regulation doctrine."
+  - name: Bluefield Water Works v. Public Service Commission
+    kind: law
+    aliases: [Bluefield, Bluefield decision]
+    note: "1923 case setting the return standard of corresponding risks."
+    no_autolink: [Bluefield]
+  - name: Public Utilities Commission v. Attleboro Steam and Electric
+    kind: law
+    aliases: [Attleboro, Attleboro decision]
+    note: "1927 case that barred states from setting interstate wholesale rates."
+    no_autolink: [Attleboro]
+  - name: Federal Power Commission v. Hope Natural Gas
+    kind: law
+    aliases: [FPC v. Hope, Hope Natural Gas, Hope decision]
+    note: "1944 case holding that the end result of a rate order governs."
+  - name: Phillips Petroleum v. Wisconsin
+    kind: law
+    aliases: [Phillips decision]
+    note: "1954 case extending federal price control to wellhead sales into interstate pipelines."
+  - name: Duquesne Light v. Barasch
+    kind: law
+    aliases: [Duquesne decision]
+    note: "1989 case holding that no single ratemaking method is constitutionally required."
+  - name: New York v. FERC
+    kind: law
+    aliases: []
+    note: "2002 case upholding open access for unbundled retail transmission."
+  - name: Morgan Stanley v. Snohomish
+    kind: law
+    aliases: [Morgan Stanley Capital Group v. PUD No. 1 of Snohomish County]
+    note: "2008 case applying the Mobile-Sierra presumption."
+  - name: Hunter v. FERC
+    kind: law
+    aliases: []
+    note: "2013 D.C. Circuit case placing gas futures manipulation with the CFTC."
+  - name: ONEOK v. Learjet
+    kind: law
+    aliases: [Oneok v. Learjet]
+    note: "2015 case on the Natural Gas Act's limits on preemption."
+  - name: FERC v. Electric Power Supply Association
+    kind: law
+    aliases: [FERC v. EPSA, EPSA decision]
+    note: "2016 case upholding FERC's demand response compensation rule."
+  - name: Hughes v. Talen Energy Marketing
+    kind: law
+    aliases: [Hughes v. Talen, Hughes decision]
+    note: "2016 case striking a Maryland program tethered to wholesale market participation."
+  - name: Calpine Corp. v. PJM Interconnection
+    kind: law
+    aliases: [Calpine v. PJM]
+    note: "FERC capacity-market complaint on state-subsidized resources, led to the 2019 auction postponement."
+  - name: Allegheny Defense Project v. FERC
+    kind: law
+    aliases: [Allegheny Defense]
+    note: "2020 en banc D.C. Circuit case behind FERC's denial of rehearing by operation of law."
+  - name: PennEast Pipeline v. New Jersey
+    kind: law
+    aliases: [PennEast, PennEast decision]
+    note: "2021 case holding that certificate holders' eminent domain reaches state-owned land."
+  - name: West Virginia v. EPA
+    kind: law
+    aliases: []
+    note: "2022 case applying the major questions doctrine to generation shifting."
+  - name: Loper Bright Enterprises v. Raimondo
+    kind: law
+    aliases: [Loper Bright]
+    note: "2024 case that ended default deference to agency readings of statutes."
+  - name: SEC v. Jarkesy
+    kind: law
+    aliases: [Jarkesy]
+    note: "2024 case giving a jury right when the SEC seeks civil penalties for securities fraud."
+  - name: Seven County Infrastructure Coalition v. Eagle County
+    kind: law
+    aliases: [Seven County]
+    note: "2025 case giving agencies substantial deference on NEPA."
+  - name: Humphrey's Executor v. United States
+    kind: law
+    aliases: [Humphrey's Executor]
+    note: "1935 case protecting independent commissioners, overruled in Trump v. Slaughter."
+  - name: Trump v. Slaughter
+    kind: law
+    aliases: [Slaughter decision]
+    note: "6-3 ruling of June 29, 2026 that struck the FTC's for-cause clause, with reasoning that likely reaches FERC and the NRC."
+  - name: Trump v. Cook
+    kind: law
+    aliases: [Cook decision]
+    note: "5-4 ruling of June 29, 2026 keeping Fed Governor Lisa Cook in office while her case proceeds."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "D.C. Circuit ruling of Sept. 11, 2026, No. 25-1159, that vacated the first Campbell order."
+  - name: Advanced Energy United v. FERC
+    kind: law
+    aliases: [No. 23-1282]
+    note: "D.C. Circuit decision of July 31, 2026 denying petitions against Order 2023."
+  - name: Appalachian Voices v. FERC
+    kind: law
+    aliases: [No. 24-1650]
+    note: "Fourth Circuit challenge to Order 1920, argued Sept. 15, 2026 and pending."
+  - name: American Public Health Association v. EPA
+    kind: law
+    aliases: [APHA v. EPA, No. 26-1037]
+    note: "D.C. Circuit challenge to the endangerment finding rescission."
+
+  # Events
+  - name: Northeast Blackout of 2003
+    kind: event
+    aliases: [2003 Northeast blackout, 2003 blackout]
+    note: "Drove Congress to make reliability standards mandatory."
+  - name: California Electricity Crisis
+    kind: event
+    aliases: [2000 California crisis]
+    note: "The reference case for market power in restructured markets."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 Texas grid emergency."
+    no_autolink: [Uri]
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 cold event, the subject of Mon Power's $145M complaint and a set of DOE emergency orders."
+    no_autolink: [Fern]
+  - name: Ratepayer Protection Pledge
+    kind: event
+    aliases: [White House ratepayer pledge]
+    note: "Voluntary March 2026 pledge that large loads will build, bring or buy their own generation."
+  - name: PJM Statement of Principles
+    kind: law
+    aliases: [Statement of Principles Regarding PJM]
+    note: "January 2026 statement by the National Energy Dominance Council and all 13 PJM governors urging a backstop."
+  - name: NextEra-Dominion Merger
+    kind: event
+    aliases: [Dominion-NextEra merger]
+    note: "Proposed in May 2026 at $66.8B, under review at the Virginia SCC and FERC."
+  - name: Constellation-Calpine Merger
+    kind: event
+    aliases: [Calpine acquisition]
+    note: "Closed in January 2026."
+  - name: 2026 Georgia Public Service Commission Election
+    kind: event
+    aliases: [2026 Georgia PSC election]
+    note: "Nov. 3, 2026 vote on Districts 3 and 5 that could flip the commission."

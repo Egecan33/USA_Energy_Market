@@ -1,0 +1,31 @@
+{
+  "doc_id": "doe2021scarcity",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Scarcity rents drive entry in thin wholesale electricity markets.",
+  "summary": "The paper asks how scarcity prices shape entry decisions in thin wholesale electricity markets, where a small number of suppliers set the price in most hours and where a single large plant can change the supply balance. Using a panel of auctions, the authors show that entry responds strongly to scarcity rents, and that the response is larger where forward contracts are thin.",
+  "why_it_matters": "Scarcity pricing is the main alternative to paying for capacity directly.",
+  "signal": 3,
+  "pillars": ["wholesale-design"],
+  "question": "How do scarcity prices affect entry in thin markets?",
+  "method": "A panel of capacity auctions with an instrument for scarcity rents.",
+  "findings": [
+    {
+      "text": "Entry responds strongly to scarcity rents in thin markets.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "entry responds strongly to scarcity rents",
+      "concepts": ["Capacity Market"]
+    }
+  ],
+  "mental_models": [
+    {"name": "Scarcity rent", "explanation": "The margin a plant earns in the few hours when supply is tight."}
+  ],
+  "limitations": ["The panel covers only thin markets."],
+  "implications": ["Scarcity pricing may replace part of a capacity payment."],
+  "concepts": ["LMP"],
+  "new_concepts": [],
+  "entities": [],
+  "references": [],
+  "open_questions": ["Do the results hold in deep markets?"]
+}

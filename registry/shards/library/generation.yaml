@@ -1,0 +1,830 @@
+# Library shard for the generation pillar: Generation Technologies and Economics.
+# Checked 2026-11-01. Paper titles, years and DOIs confirmed against Crossref and OpenAlex.
+# Report and dataset URLs confirmed by direct fetch. Report year is the publication year,
+# so an edition named for the prior data year (such as "2025 Update") can show 2026.
+
+papers:
+  # Cost, value and learning
+  - id: christensen1976economies
+    title: "Economies of Scale in U.S. Electric Power Generation"
+    authors: [Laurits R. Christensen, William H. Greene]
+    year: 1976
+    venue: "Journal of Political Economy"
+    doi: "10.1086/260470"
+    url: "https://doi.org/10.1086/260470"
+    importance: seminal
+    pillars: [generation]
+    why: "Finds that by 1970 most US generation came from firms on the flat part of the average cost curve, which undercut the scale case for very large firms and supported competition in generation."
+  - id: joskow2011comparing
+    title: "Comparing the Costs of Intermittent and Dispatchable Electricity Generating Technologies"
+    authors: [Paul L. Joskow]
+    year: 2011
+    venue: "American Economic Review"
+    doi: "10.1257/aer.101.3.238"
+    url: "https://doi.org/10.1257/aer.101.3.238"
+    importance: seminal
+    pillars: [generation]
+    why: "Shows that levelized cost per MWh is the wrong metric for comparing intermittent and dispatchable plants because it overvalues intermittent output, the starting point of the LCOE versus value debate."
+  - id: borenstein2012private
+    title: "The Private and Public Economics of Renewable Electricity Generation"
+    authors: [Severin Borenstein]
+    year: 2012
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.26.1.67"
+    url: "https://doi.org/10.1257/jep.26.1.67"
+    importance: core
+    pillars: [generation]
+    why: "Explains why the market value and pollution benefits of renewable output depend on when and where it is produced, which is the core framing for judging renewable economics beyond headline cost."
+  - id: hirth2013market
+    title: "The market value of variable renewables"
+    authors: [Lion Hirth]
+    year: 2013
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2013.02.004"
+    url: "https://doi.org/10.1016/j.eneco.2013.02.004"
+    importance: seminal
+    pillars: [generation]
+    why: "Shows that the market value of wind and solar falls as their share of generation rises, and established the value factor as the standard measure of that decline."
+  - id: ueckerdt2013system
+    title: "System LCOE: What are the costs of variable renewables?"
+    authors: [Falko Ueckerdt, Lion Hirth, Gunnar Luderer, Ottmar Edenhofer]
+    year: 2013
+    venue: "Energy"
+    doi: "10.1016/j.energy.2013.10.072"
+    url: "https://doi.org/10.1016/j.energy.2013.10.072"
+    importance: core
+    pillars: [generation]
+    why: "Proposes System LCOE, which adds integration costs to conventional LCOE so that variable renewables can be compared with dispatchable plants at the system level."
+  - id: rubin2015review
+    title: "A review of learning rates for electricity supply technologies"
+    authors: [Edward S. Rubin, Inês M.L. Azevedo, Paulina Jaramillo, Sonia Yeh]
+    year: 2015
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2015.06.011"
+    url: "https://doi.org/10.1016/j.enpol.2015.06.011"
+    importance: core
+    pillars: [generation]
+    why: "Reviews reported learning rates across fossil, nuclear and renewable generation, giving one reference for how costs have moved with experience and how much the estimates vary."
+  - id: sepulveda2018role
+    title: "The Role of Firm Low-Carbon Electricity Resources in Deep Decarbonization of Power Generation"
+    authors: [Nestor A. Sepulveda, Jesse D. Jenkins, Fernando J. de Sisternes, Richard K. Lester]
+    year: 2018
+    venue: "Joule"
+    doi: "10.1016/j.joule.2018.08.006"
+    url: "https://doi.org/10.1016/j.joule.2018.08.006"
+    importance: core
+    pillars: [generation]
+    why: "Finds that firm low-carbon resources such as nuclear, geothermal and gas with carbon capture substantially lower the cost of deep decarbonization, which anchors the case for valuing firm capacity."
+  - id: millstein2021solar
+    title: "Solar and wind grid system value in the United States: The effect of transmission congestion, generation profiles, and curtailment"
+    authors: [Dev Millstein, Ryan Wiser, Andrew D. Mills, Mark Bolinger, Joachim Seel, Seongeun Jeong]
+    year: 2021
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.05.009"
+    url: "https://doi.org/10.1016/j.joule.2021.05.009"
+    importance: recent
+    pillars: [generation]
+    why: "Measures wind and solar value at about 2,100 US plants using local prices, separating the effects of output profile, congestion and curtailment, and is the main empirical US study of value decline."
+  - id: way2022empirically
+    title: "Empirically grounded technology forecasts and the energy transition"
+    authors: [Rupert Way, Matthew C. Ives, Penny Mealy, J. Doyne Farmer]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2022.08.009"
+    url: "https://doi.org/10.1016/j.joule.2022.08.009"
+    importance: recent
+    pillars: [generation]
+    why: "Applies probabilistic cost forecasts backtested on more than 50 technologies and shows how energy-economy models have overestimated renewable costs, with direct implications for long-range cost assumptions."
+
+  # Gas
+  - id: gonzalezsalazar2018review
+    title: "Review of the operational flexibility and emissions of gas- and coal-fired power plants in a future with growing renewables"
+    authors: [Miguel Angel Gonzalez-Salazar, Trevor Kirsten, Lubos Prchlik]
+    year: 2018
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2017.05.278"
+    url: "https://doi.org/10.1016/j.rser.2017.05.278"
+    importance: core
+    pillars: [generation]
+    why: "Compares flexibility and emissions across heavy-duty simple and combined cycle, aero-derivative and coal plants, mainly from manufacturer data, and is the main academic reference on thermal plant flexibility."
+  - id: murphy2020resource
+    title: "Resource adequacy implications of temperature-dependent electric generator availability"
+    authors: [Sinnott Murphy, Luke Lavin, Jay Apt]
+    year: 2020
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2019.114424"
+    url: "https://doi.org/10.1016/j.apenergy.2019.114424"
+    importance: recent
+    pillars: [generation]
+    why: "Uses observed temperature-dependent forced outage rates in PJM to show that correlated failures raise the required reserve margin from 15.9% to 22.9%, which challenges the independent-outage assumption behind firm capacity values."
+  - id: porzio2023private
+    title: "Private and External Costs and Benefits of Replacing High-Emitting Peaker Plants with Batteries"
+    authors: [Jason Porzio, Derek Wolfson, Maximilian Auffhammer, Corinne D. Scown]
+    year: 2023
+    venue: "Environmental Science & Technology"
+    doi: "10.1021/acs.est.2c09319"
+    url: "https://doi.org/10.1021/acs.est.2c09319"
+    importance: recent
+    pillars: [generation]
+    why: "Finds that replacing California's 19 highest-emitting peakers with lithium-ion batteries is at an economic disadvantage, though 5 of the 19 reach positive net present value once climate and health benefits are counted."
+
+  # Coal
+  - id: joskow1985effects
+    title: "The Effects of Technological Change, Experience, and Environmental Regulation on the Construction Cost of Coal-Burning Generating Units"
+    authors: [Paul L. Joskow, Nancy L. Rose]
+    year: 1985
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2555585"
+    url: "https://doi.org/10.2307/2555585"
+    importance: seminal
+    pillars: [generation]
+    why: "Estimates scale economies, learning effects and environmental regulation costs in coal plant construction from over 400 units, the template for later empirical work on generation build costs."
+  - id: fell2018fall
+    title: "The Fall of Coal: Joint Impacts of Fuel Prices and Renewables on Generation and Emissions"
+    authors: [Harrison Fell, Daniel T. Kaffine]
+    year: 2018
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20150321"
+    url: "https://doi.org/10.1257/pol.20150321"
+    importance: core
+    pillars: [generation]
+    why: "Uses daily unit-level data to show that low gas prices and wind generation interact in displacing coal, which explains why the decline after 2007 was steeper than either factor alone implies."
+  - id: davis2022coal
+    title: "Coal-Fired Power Plant Retirements in the United States"
+    authors: [Rebecca J. Davis, J. Scott Holladay, Charles Sims]
+    year: 2022
+    venue: "Environmental and Energy Policy and the Economy"
+    doi: "10.1086/717217"
+    url: "https://doi.org/10.1086/717217"
+    importance: recent
+    pillars: [generation]
+    why: "Forecasts remaining life for every operating US coal generator and finds policy has limited leverage, with a $20/MWh subsidy adding about 6 years; read its fast retirement forecast against the delays seen since 2025."
+  - id: gowrisankaran2026energy
+    title: "Energy Transitions in Regulated Markets"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Mar Reguant]
+    year: 2026
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20240094"
+    url: "https://doi.org/10.1257/aer.20240094"
+    importance: recent
+    pillars: [generation]
+    why: "Builds a structural model of rate-of-return regulation that explains why utilities in regulated states have retired coal more slowly, showing that regulation itself keeps legacy capacity running."
+
+  # Nuclear
+  - id: grubler2010costs
+    title: "The costs of the French nuclear scale-up: A case of negative learning by doing"
+    authors: [Arnulf Grubler]
+    year: 2010
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2010.05.003"
+    url: "https://doi.org/10.1016/j.enpol.2010.05.003"
+    importance: seminal
+    pillars: [generation]
+    why: "Shows that real construction costs rose as France scaled up a standardized reactor program, the classic case of negative learning in nuclear power."
+  - id: davis2012deregulation
+    title: "Deregulation, Consolidation, and Efficiency: Evidence from US Nuclear Power"
+    authors: [Lucas W. Davis, Catherine Wolfram]
+    year: 2012
+    venue: "American Economic Journal: Applied Economics"
+    doi: "10.1257/app.4.4.194"
+    url: "https://doi.org/10.1257/app.4.4.194"
+    importance: core
+    pillars: [generation]
+    why: "Finds that deregulation and consolidation raised US reactor operating performance by 10 percent, mainly through shorter outages, which is central to understanding modern nuclear capacity factors."
+  - id: ramana2013licensing
+    title: "Licensing small modular reactors"
+    authors: [M.V. Ramana, Laura Berzak Hopkins, Alexander Glaser]
+    year: 2013
+    venue: "Energy"
+    doi: "10.1016/j.energy.2013.09.010"
+    url: "https://doi.org/10.1016/j.energy.2013.09.010"
+    importance: supporting
+    pillars: [generation]
+    why: "An early academic treatment of how SMRs fit a US licensing regime built around large reactors, useful background for reading Part 53 and current NRC reform."
+  - id: lovering2016historical
+    title: "Historical construction costs of global nuclear power reactors"
+    authors: [Jessica R. Lovering, Arthur Yip, Ted Nordhaus]
+    year: 2016
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2016.01.011"
+    url: "https://doi.org/10.1016/j.enpol.2016.01.011"
+    importance: core
+    pillars: [generation]
+    why: "Expands reactor-level construction cost data well beyond the US and France, widening a literature that had covered only 26% of reactors built from 1960 to 2010, and is the main counterpoint to Grubler."
+  - id: mignacca2020economics
+    title: "Economics and finance of Small Modular Reactors: A systematic review and research agenda"
+    authors: [B. Mignacca, G. Locatelli]
+    year: 2020
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2019.109519"
+    url: "https://doi.org/10.1016/j.rser.2019.109519"
+    importance: core
+    pillars: [generation]
+    why: "Systematic review of what is and is not known about SMR economics, showing that size is only one factor alongside co-siting, modularization and learning."
+  - id: eashgates2020sources
+    title: "Sources of Cost Overrun in Nuclear Power Plant Construction Call for a New Approach to Engineering Design"
+    authors: [Philip Eash-Gates, Magdalena M. Klemun, Goksin Kavlak, James McNerney, Jacopo Buongiorno, Jessika E. Trancik]
+    year: 2020
+    venue: "Joule"
+    doi: "10.1016/j.joule.2020.10.001"
+    url: "https://doi.org/10.1016/j.joule.2020.10.001"
+    importance: core
+    pillars: [generation]
+    why: "Traces US nuclear cost overruns through long-run cost data and bottom-up modeling, and argues for designs that are more resilient to site and construction conditions, which bears directly on restart and new-build expectations."
+  - id: stewart2022capital
+    title: "Capital cost estimation for advanced nuclear power plants"
+    authors: [W.R. Stewart, K. Shirvan]
+    year: 2022
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2021.111880"
+    url: "https://doi.org/10.1016/j.rser.2021.111880"
+    importance: recent
+    pillars: [generation]
+    why: "Quantifies how multi-unit siting, factory production, shorter schedules, design simplification and unit timing affect SMR cost, starting from first-of-a-kind plants that ran about twice over budget and schedule."
+  - id: steigerwald2023uncertainties
+    title: "Uncertainties in estimating production costs of future nuclear technologies: A model-based analysis of small modular reactors"
+    authors: [Björn Steigerwald, Jens Weibezahn, Martin Slowik, Christian von Hirschhausen]
+    year: 2023
+    venue: "Energy"
+    doi: "10.1016/j.energy.2023.128204"
+    url: "https://doi.org/10.1016/j.energy.2023.128204"
+    importance: recent
+    pillars: [generation]
+    why: "Estimates construction costs for 15 SMR projects and uses Monte Carlo simulation to benchmark manufacturer claims against investment cost, cost of capital, capacity factor and wholesale price."
+
+  # Wind
+  - id: veers2019grand
+    title: "Grand challenges in the science of wind energy"
+    authors: [Paul Veers, Katherine Dykes, Eric Lantz, Stephan Barth, Carlo L. Bottasso, Ola Carlson, Andrew Clifton, Johney Green, Peter Green, Hannele Holttinen, Daniel Laird, Ville Lehtomäki, Julie K. Lundquist, James Manwell, Melinda Marquis, Charles Meneveau, Patrick Moriarty, Xabier Munduate, Michael Muskulus, Jonathan Naughton, Lucy Pao, Joshua Paquette, Joachim Peinke, Amy Robertson, Javier Sanz Rodrigo, Anna Maria Sempreviva, J. Charles Smith, Aidan Tuohy, Ryan Wiser]
+    year: 2019
+    venue: "Science"
+    doi: "10.1126/science.aau2027"
+    url: "https://doi.org/10.1126/science.aau2027"
+    importance: core
+    pillars: [generation]
+    why: "Sets out the science challenges in atmospheric flow, turbine structures and grid integration that bound further wind cost and performance gains, and is the field's standard research agenda."
+  - id: hamilton2020wind
+    title: "How Does Wind Project Performance Change with Age in the United States?"
+    authors: [Sofia D. Hamilton, Dev Millstein, Mark Bolinger, Ryan Wiser, Seongeun Jeong]
+    year: 2020
+    venue: "Joule"
+    doi: "10.1016/j.joule.2020.04.005"
+    url: "https://doi.org/10.1016/j.joule.2020.04.005"
+    importance: core
+    pillars: [generation]
+    why: "Uses generation records from 917 US plants to measure age-related decline of 0.53% a year for older plants and 0.17% a year for newer ones over the first 10 years, a direct input to capacity factor and lifetime assumptions."
+  - id: wiser2021expert
+    title: "Expert elicitation survey predicts 37% to 49% declines in wind energy costs by 2050"
+    authors: [Ryan Wiser, Joseph Rand, Joachim Seel, Philipp Beiter, Erin Baker, Eric Lantz, Patrick Gilman]
+    year: 2021
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-021-00810-z"
+    url: "https://doi.org/10.1038/s41560-021-00810-z"
+    importance: recent
+    pillars: [generation]
+    why: "Elicits expert views across onshore and offshore wind and projects cost declines of 37% to 49% by 2050, the standard long-run cost benchmark for wind, though it predates recent inflation and supply chain stress."
+  - id: beiter2023expanded
+    title: "Expanded modelling scenarios to understand the role of offshore wind in decarbonizing the United States"
+    authors: [Philipp Beiter, Trieu Mai, Matthew Mowers, John Bistline]
+    year: 2023
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01364-y"
+    url: "https://doi.org/10.1038/s41560-023-01364-y"
+    importance: recent
+    pillars: [generation]
+    why: "Estimates offshore wind at 1% to 8% of US generation by 2050, or 31 to 256 GW, across cost, transmission and policy scenarios, which frames it as an uncertain but potentially important regional resource."
+
+  # Solar
+  - id: nemet2006beyond
+    title: "Beyond the learning curve: factors influencing cost reductions in photovoltaics"
+    authors: [Gregory F. Nemet]
+    year: 2006
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2005.06.020"
+    url: "https://doi.org/10.1016/j.enpol.2005.06.020"
+    importance: seminal
+    pillars: [generation]
+    why: "Breaks PV module cost decline into plant size, efficiency and silicon cost and shows that experience alone explains little of it, a lasting caution on reading experience curves as causal."
+  - id: bolinger2022levelized
+    title: "Levelized cost-based learning analysis of utility-scale wind and solar in the United States"
+    authors: [Mark Bolinger, Ryan Wiser, Eric O'Shaughnessy]
+    year: 2022
+    venue: "iScience"
+    doi: "10.1016/j.isci.2022.104378"
+    url: "https://doi.org/10.1016/j.isci.2022.104378"
+    importance: recent
+    pillars: [generation]
+    why: "Estimates US wind and solar learning from plant-level LCOE rather than capital cost and identifies change points, which captures gains in capacity factor and operating cost that capex curves miss."
+  - id: jordan2013photovoltaic
+    title: "Photovoltaic Degradation Rates—an Analytical Review"
+    authors: [D. C. Jordan, S. R. Kurtz]
+    year: 2013
+    venue: "Progress in Photovoltaics: Research and Applications"
+    doi: "10.1002/pip.1182"
+    url: "https://doi.org/10.1002/pip.1182"
+    importance: core
+    pillars: [generation]
+    why: "Assembles nearly 2,000 reported degradation rates from 40 years of field testing, the standard source for how PV output declines over a project's life."
+
+  # Supply chains and tariffs
+  - id: helveston2022quantifying
+    title: "Quantifying the cost savings of global solar photovoltaic supply chains"
+    authors: [John Paul Helveston, Gang He, Michael R. Davidson]
+    year: 2022
+    venue: "Nature"
+    doi: "10.1038/s41586-022-05316-6"
+    url: "https://doi.org/10.1038/s41586-022-05316-6"
+    importance: recent
+    pillars: [generation]
+    why: "Estimates that globalized PV module supply chains saved installers US$24 billion in the US, US$7 billion in Germany and US$36 billion in China from 2008 to 2020, the main quantified reference for reshoring debates."
+  - id: wang2026incidence
+    title: "The Incidence of the US-China Solar Trade War"
+    authors: [Wenjun Wang, Sébastien Houde]
+    year: 2026
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/736763"
+    url: "https://doi.org/10.1086/736763"
+    importance: recent
+    pillars: [generation]
+    why: "Studies the incidence of the US-China solar trade war, meaning who bore its cost, which makes it direct academic evidence on how tariffs pass through the PV market."
+
+  # Hydro
+  - id: moran2018sustainable
+    title: "Sustainable hydropower in the 21st century"
+    authors: [Emilio F. Moran, Maria Claudia Lopez, Nathan Moore, Norbert Müller, David W. Hyndman]
+    year: 2018
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.1809426115"
+    url: "https://doi.org/10.1073/pnas.1809426115"
+    importance: core
+    pillars: [generation]
+    why: "Explains why big dam building ended in North America and Europe and moved to developing countries, and is a widely cited framing of hydropower's environmental and social limits."
+  - id: turner2019compound
+    title: "Compound climate events transform electrical power shortfall risk in the Pacific Northwest"
+    authors: [S. W. D. Turner, N. Voisin, J. Fazio, D. Hua, M. Jourabchi]
+    year: 2019
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-018-07894-4"
+    url: "https://doi.org/10.1038/s41467-018-07894-4"
+    importance: core
+    pillars: [generation]
+    why: "Shows that combined climate effects on load and hydropower could reverse the seasonality of Pacific Northwest shortfall risk, with events that occur more readily but are less severe."
+  - id: wang2025value
+    title: "The value of hydropower flexibility for electricity system decarbonization"
+    authors: [Yiwen Wang, Todd Levin, Jonghwan Kwon, Erin Baker]
+    year: 2025
+    venue: "Energy Reports"
+    doi: "10.1016/j.egyr.2025.02.019"
+    url: "https://doi.org/10.1016/j.egyr.2025.02.019"
+    importance: recent
+    pillars: [generation]
+    why: "Uses a two-zone model of the Pacific Northwest and California to show that more flexible reservoir hydropower increases wind investment, reduces gas investment and lowers system cost."
+
+  # Geothermal
+  - id: majer2007induced
+    title: "Induced seismicity associated with Enhanced Geothermal Systems"
+    authors: [Ernest L. Majer, Roy Baria, Mitch Stark, Stephen Oates, Julian Bommer, Bill Smith, Hiroshi Asanuma]
+    year: 2007
+    venue: "Geothermics"
+    doi: "10.1016/j.geothermics.2007.03.003"
+    url: "https://doi.org/10.1016/j.geothermics.2007.03.003"
+    importance: seminal
+    pillars: [generation]
+    why: "The baseline review of induced seismicity at EGS projects, and the most shared citation across the geothermal surveys snowballed for this list; it frames the technology's main public risk."
+  - id: norbeck2023commercial
+    title: "Commercial-Scale Demonstration of a First-of-a-Kind Enhanced Geothermal System"
+    authors: [Jack Norbeck, Timothy Latimer]
+    year: 2023
+    venue: "EarthArXiv (preprint)"
+    doi: "10.31223/x52x0b"
+    url: "https://doi.org/10.31223/x52x0b"
+    importance: recent
+    pillars: [generation]
+    why: "Reports production testing of Fervo Energy's horizontal doublet EGS project in Nevada, the field result that moved next-generation geothermal from concept toward commercial plants."
+  - id: ricks2024role
+    title: "The role of flexible geothermal power in decarbonized electricity systems"
+    authors: [Wilson Ricks, Katharine Voller, Gerame Galban, Jack H. Norbeck, Jesse D. Jenkins]
+    year: 2024
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01437-y"
+    url: "https://doi.org/10.1038/s41560-023-01437-y"
+    importance: recent
+    pillars: [generation]
+    why: "Shows for the western US that load-following and in-reservoir storage raise EGS deployment and lower bulk supply cost compared with inflexible EGS, with round-trip storage efficiencies of 59% to 93%."
+  - id: horne2025enhanced
+    title: "Enhanced geothermal systems for clean firm energy generation"
+    authors: [Roland Horne, Albert Genter, Mark McClure, William Ellsworth, Jack Norbeck, Eva Schill]
+    year: 2025
+    venue: "Nature Reviews Clean Technology"
+    doi: "10.1038/s44359-024-00019-9"
+    url: "https://doi.org/10.1038/s44359-024-00019-9"
+    importance: recent
+    pillars: [generation]
+    why: "Current review of how EGS developed and its role in providing clean firm energy, written by leading field researchers and practitioners, and the best single entry point to the topic."
+
+reports:
+  # Cost and value benchmarks
+  - id: lazard-2026-lcoe-plus
+    title: "Levelized Cost of Energy+ (LCOE+), July 2026"
+    publisher: "Lazard"
+    year: 2026
+    url: "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/"
+    pdf_url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The benchmark bank cost comparison: finds renewables remain the lowest-cost new build unsubsidized, while gas combined cycle is the lowest-cost dispatchable option where gas is cheap but faces constrained turbine supply."
+  - id: eia-2026-levelized-costs
+    title: "Levelized Costs of New Generation Resources in the Annual Energy Outlook 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/aeo/electricity_generation/"
+    pdf_url: "https://www.eia.gov/outlooks/aeo/electricity_generation/pdf/LCOE_report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "Reports LCOE beside levelized avoided cost (LACE) for plants entering service in 2031 and uses their ratio as a value-cost measure, the official US treatment of LCOE versus value."
+  - id: eia-2026-annual-energy-outlook
+    title: "Annual Energy Outlook 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/aeo/"
+    pdf_url: "https://www.eia.gov/outlooks/aeo/pdf/AEO_Narrative.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The federal baseline projection for the US power mix, with installed capacity rising 50% to 90% by 2050 across cases and gas, solar and wind supplying most additions."
+  - id: nlr-2026-annual-technology-baseline
+    title: "Electricity Annual Technology Baseline (ATB): 2025 Update"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    year: 2026
+    url: "https://atb.nlr.gov/electricity/2025/about"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The standard public source of current and projected cost and performance by technology, now representing enhanced geothermal systems; released September 2026 despite its 2025 label."
+  - id: eia-2024-capital-cost
+    title: "Capital Cost and Performance Characteristics for Utility-Scale Electric Power Generating Technologies"
+    publisher: "U.S. Energy Information Administration, prepared by Sargent & Lundy"
+    year: 2024
+    url: "https://www.eia.gov/analysis/studies/powerplants/capitalcost/"
+    pdf_url: "https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2025.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "Bottom-up overnight cost and performance estimates for 19 generator types behind AEO2025, updated every few years; released January 2024, so it predates the turbine price surge."
+
+  # Gas
+  - id: brattle-2025-pjm-cone
+    title: "Brattle 2025 CONE Report for PJM"
+    publisher: "The Brattle Group and Sargent & Lundy, for PJM Interconnection"
+    year: 2025
+    url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2025/20250411-special/item-01-2-cone-report-final.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2025/20250411-special/item-01-2-cone-report-final.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "Engineering-based cost of new entry for the 2028/29 delivery year onward, the best public view of new gas plant cost in a US market; PJM later reported revisions to the CT and CC values, so check later filings."
+  - id: woodmac-2026-gas-turbine-prices
+    title: "Gas turbine prices soar 195% as market faces supply-demand crisis"
+    publisher: "Wood Mackenzie"
+    year: 2026
+    url: "https://www.woodmac.com/press-releases/gas-turbine-prices-soar-195-as-market-faces-supply-demand-crisis"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Puts global turbine orders at 110 GW at end-2025 against 60 to 70 GW of manufacturing capacity and projects US$600/kW by end-2027; a free summary of the paid report on the US gas turbine market."
+  - id: monitoring-analytics-2026-pjm-state-of-the-market
+    title: "2025 State of the Market Report for PJM, Volume 2: Detailed Analysis"
+    publisher: "Monitoring Analytics, Independent Market Monitor for PJM"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol2.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The market monitor's record of net revenue, capacity market outcomes and generation planning in the largest US market, the best evidence of what plants earn; quarterly updates run through 2026."
+  - id: nrel-2012-power-plant-cycling-costs
+    title: "Power Plant Cycling Costs"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2012
+    url: "https://docs.nlr.gov/docs/fy12osti/55433.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy12osti/55433.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [generation]
+    why: "Still the standard public source on what starts and load following cost gas and coal units, which is needed to value flexibility and peaker operation."
+
+  # Coal
+  - id: eia-2026-coal-retirements-2025
+    title: "U.S. coal-fired generating capacity retired in 2025 was the least in 15 years"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67427"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Documents the coal delay trend: 2.6 GW retired in 2025 against 8.5 GW planned, with 4.8 GW delayed and 1.1 GW cancelled."
+  - id: doe-2026-202c-orders
+    title: "2026 DOE 202(c) Orders"
+    publisher: "U.S. Department of Energy, Office of Cybersecurity, Energy Security, and Emergency Response"
+    year: 2026
+    url: "https://www.energy.gov/ceser/2026-doe-202c-orders"
+    pdf_url: null
+    cadence: annual
+    importance: recent
+    pillars: [generation]
+    why: "The primary docket of Federal Power Act emergency orders, the federal tool used to hold retiring plants online; DOE keeps one page per calendar year."
+
+  # Nuclear
+  - id: mit-2018-future-of-nuclear
+    title: "The Future of Nuclear Energy in a Carbon-Constrained World"
+    publisher: "MIT Energy Initiative"
+    year: 2018
+    url: "https://energy.mit.edu/research/publications-reports/future-nuclear-energy-carbon-constrained-world"
+    pdf_url: "https://energy.mit.edu/system/files/resources/migrated/The-Future-of-Nuclear-Energy-in-a-Carbon-Constrained-World.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [generation]
+    why: "The reference study on nuclear's value in decarbonization and on high construction cost as its main barrier, including the design and delivery changes needed to reduce it."
+  - id: inl-2024-advanced-reactor-cost-meta-analysis
+    title: "Meta-Analysis of Advanced Nuclear Reactor Cost Estimations"
+    publisher: "Idaho National Laboratory"
+    year: 2024
+    url: "https://inldigitallibrary.inl.gov/sites/sti/sti/Sort_107010.pdf"
+    pdf_url: "https://inldigitallibrary.inl.gov/sites/sti/sti/Sort_107010.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "Compiles and compares cost estimates for advanced reactor designs that have not yet been built (INL/RPT-24-77048 Rev. 2), the main public reference for SMR and advanced reactor cost ranges."
+  - id: nrc-2026-part-53-final-rule
+    title: "Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors"
+    publisher: "U.S. Nuclear Regulatory Commission"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-03-30/pdf/2026-06048.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-03-30/pdf/2026-06048.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "The Part 53 final rule (91 FR 15696), effective April 29, 2026, adds a technology-inclusive licensing framework and is the central text of NRC reform; later corrections appear at 91 FR 18772 and 91 FR 47128."
+  - id: nrc-2026-crane-restart-environmental-assessment
+    title: "Constellation Energy Generation, LLC; Christopher M. Crane Clean Energy Center; Environmental Assessment and Finding of No Significant Impact"
+    publisher: "U.S. Nuclear Regulatory Commission and U.S. Department of Energy"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19603.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-09-25/pdf/2026-19603.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Federal finding (91 FR 60988) on reauthorizing power operations at Crane, showing the exemption, license amendments and DOE financing decision that make up a US reactor restart."
+  - id: nrc-2026-power-uprate-status
+    title: "Status of Power Uprate Applications"
+    publisher: "U.S. Nuclear Regulatory Commission"
+    year: 2026
+    url: "https://www.nrc.gov/licensing-applications/operating-reactor-licensing/power-uprates/status-power-uprate-applications"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [generation]
+    why: "A rolling NRC record of approved, pending and expected uprates, the primary source for how much capacity the existing fleet has added and has in the pipeline."
+
+  # Wind
+  - id: lbnl-2026-land-based-wind
+    title: "Land-Based Wind Energy Technology Update: 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/land-based-wind-energy-technology-0"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-08/figure_file_land-based_wind_energy_technology_update_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The empirical record for US wind installations, technology, performance, cost, power prices and value, formerly the Land-Based Wind Market Report and now issued as a figure file and data workbook."
+  - id: nrel-2024-offshore-wind-market-report
+    title: "Offshore Wind Market Report: 2024 Edition"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2024
+    url: "https://www.nlr.gov/wind/offshore-market-assessment"
+    pdf_url: "https://www.nlr.gov/docs/fy24osti/90525.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "US offshore wind pipeline, technology and cost trends, with 80,523 MW in the pipeline as of May 2024; it is the latest edition NLR lists, so treat it as a 2024 baseline."
+
+  # Solar
+  - id: lbnl-2026-utility-scale-solar
+    title: "U.S. Utility-Scale Solar, 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/us-utility-scale-solar-2026-edition"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    cadence: annual
+    importance: core
+    pillars: [generation]
+    why: "The empirical record for ground-mounted projects above 5 MWac, covering cost, capacity factors, PPA prices, market value and PV+battery hybrids; plant-level data is on OEDI."
+  - id: nrel-2025-solar-supply-chain
+    title: "The Crystalline Silicon Solar PV Supply Chain and U.S. Market Cost Scenarios"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2025
+    url: "https://www.nlr.gov/solar/market-research-analysis/solar-storage-manufacturing-cost-analysis"
+    pdf_url: "https://docs.nlr.gov/docs/fy25osti/96077.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Stage-by-stage cost analysis of the crystalline silicon supply chain, including how the 45X credit offsets higher US manufacturing cost; it predates the 2026 polysilicon measures."
+
+  # Hydro
+  - id: ornl-2026-hydropower-market-report
+    title: "U.S. Hydropower Market Report, 2026 Edition"
+    publisher: "Oak Ridge National Laboratory"
+    year: 2026
+    url: "https://hydrosource.ornl.gov/publications/u-s-hydropower-market-report-2026-update-publication/"
+    pdf_url: "https://hydrosource.s3.us-east-2.amazonaws.com/files/data/publications/US-Hydropower-Market-Report-2026-update/US_Hydropower_Market_Report_2026Edition.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "The US fleet reference, with 2,258 plants and 80.55 GW at end-2025 supplying 5.6% of electricity, plus pumped storage and investment trends; a recurring series issued about every three years."
+
+  # Geothermal
+  - id: mit-2006-future-of-geothermal
+    title: "The Future of Geothermal Energy: Impact of Enhanced Geothermal Systems (EGS) on the United States in the 21st Century"
+    publisher: "Massachusetts Institute of Technology, for Idaho National Laboratory"
+    year: 2006
+    url: "https://energy.mit.edu/research/publications-reports/future-geothermal-energy"
+    pdf_url: "https://energy.mit.edu/system/files/resources/migrated/MITEI-The-Future-of-Geothermal-Energy.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [generation]
+    why: "The study that put EGS on the US agenda by assessing the national resource and its potential scale, and the reference point for later geothermal cost and resource work."
+  - id: iea-2024-future-of-geothermal
+    title: "The Future of Geothermal Energy"
+    publisher: "International Energy Agency"
+    year: 2024
+    url: "https://www.iea.org/reports/the-future-of-geothermal-energy"
+    pdf_url: "https://www.iea.org/files/cbe6ad3a-eb3e-463f-8b2a-5d1fa4ce39bf/TheFutureofGeothermal.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [generation]
+    why: "The current global assessment of geothermal potential and costs, including next-generation systems, and a useful outside check on US cost claims."
+
+  # Tariffs
+  - id: eop-2026-polysilicon-section-232
+    title: "Adjusting Imports of Polysilicon and Its Derivatives Into the United States (Proclamation 11052)"
+    publisher: "Executive Office of the President"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Sets Section 232 minimum import prices of $0.22/W for cells and $0.38/W for modules from December 4, 2026, plus a 15% ad valorem duty on polysilicon derivatives, a direct input to US solar project cost."
+  - id: eop-2026-wind-turbine-section-232
+    title: "Adjusting Imports of Wind Turbines and Their Parts and Components Into the United States (Proclamation 11074)"
+    publisher: "Executive Office of the President"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-22049.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-10-28/pdf/2026-22049.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [generation]
+    why: "Finds wind turbine imports threaten national security but sets no new duty, directing negotiations with an update due within 180 days and leaving existing Section 232 tariffs in place."
+
+books:
+  - id: hirsh1989technology
+    title: "Technology and Transformation in the American Electric Utility Industry"
+    authors: [Richard F. Hirsh]
+    year: 1989
+    publisher: "Cambridge University Press"
+    importance: seminal
+    pillars: [generation]
+    why: "The standard history of how the stall in steam turbine scale and efficiency gains undermined the US utility build-and-grow model, which is essential context for today's turbine and new-build debates."
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "IEEE Press and Wiley-Interscience"
+    importance: core
+    pillars: [generation]
+    why: "The clearest treatment of screening curves, peaker economics and how plants recover fixed costs, which is the foundation for reasoning about generation investment."
+  - id: wood2013power
+    title: "Power Generation, Operation, and Control"
+    authors: [Allen J. Wood, Bruce F. Wollenberg, Gerald B. Sheblé]
+    year: 2013
+    publisher: "Wiley"
+    importance: core
+    pillars: [generation]
+    why: "Third edition of the standard engineering text on heat rates, economic dispatch and unit commitment, which explains how generators are actually scheduled."
+  - id: rothwell2015economics
+    title: "Economics of Nuclear Power"
+    authors: [Geoffrey Rothwell]
+    year: 2015
+    publisher: "Routledge"
+    importance: core
+    pillars: [generation]
+    why: "A single-volume economics text on nuclear plant cost and risk, useful as the analytical base for reading SMR and restart claims."
+  - id: dipippo2015geothermal
+    title: "Geothermal Power Plants: Principles, Applications, Case Studies and Environmental Impact"
+    authors: [Ronald DiPippo]
+    year: 2015
+    publisher: "Butterworth-Heinemann"
+    importance: core
+    pillars: [generation]
+    why: "The standard reference on geothermal plant design and operation, with case studies of working plants that ground next-generation claims in engineering."
+  - id: breeze2019power
+    title: "Power Generation Technologies"
+    authors: [Paul Breeze]
+    year: 2019
+    publisher: "Newnes (Elsevier)"
+    importance: core
+    pillars: [generation]
+    why: "Third edition of a one-volume survey across thermal, nuclear and renewable generation, and the best quick orientation to the whole scope of this pillar."
+  - id: gulen2019gas
+    title: "Gas Turbines for Electric Power Generation"
+    authors: [S. Can Gülen]
+    year: 2019
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [generation]
+    why: "A practitioner's reference on heavy-duty gas turbine and combined cycle performance and design, which supports independent judgment on turbine cost and efficiency claims."
+  - id: burton2021wind
+    title: "Wind Energy Handbook"
+    authors: [Tony Burton, Nick Jenkins, Ervin Bossanyi, David Sharpe, Michael Graham]
+    year: 2021
+    publisher: "Wiley"
+    importance: core
+    pillars: [generation]
+    why: "Third edition of the standard engineering reference on wind turbine aerodynamics, loads and design, the technical base behind capacity factor and cost trends."
+
+datasets:
+  - id: eia-860
+    name: "Form EIA-860 Annual Electric Generator Report"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860/"
+    access: free
+    pillars: [generation]
+    what: "Generator-level inventory of US plants with capacity, technology, fuel, and online and planned retirement dates; the base table for any fleet analysis."
+  - id: eia-860m
+    name: "Form EIA-860M Preliminary Monthly Electric Generator Inventory"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860m/"
+    access: free
+    pillars: [generation]
+    what: "Monthly update of operating, planned and retired generators, the fastest public way to track additions and retirement delays; EIA's own coal delay analysis uses it."
+  - id: eia-923
+    name: "Form EIA-923 Power Plant Operations Report"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia923/"
+    access: free
+    pillars: [generation]
+    what: "Plant-level generation and fuel consumption, which gives capacity factors and heat rates when joined with EIA-860."
+  - id: epa-campd
+    name: "Clean Air Markets Program Data (CAMPD)"
+    publisher: "U.S. Environmental Protection Agency"
+    url: "https://campd.epa.gov/"
+    access: free
+    pillars: [generation]
+    what: "Hourly emissions and operating data from continuous monitors at fossil units, useful for measuring starts, ramping and cycling at gas and coal plants."
+  - id: nlr-atb
+    name: "Electricity Annual Technology Baseline"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    url: "https://atb.nlr.gov/"
+    access: free
+    pillars: [generation]
+    what: "Current and projected capital cost, operating cost, capacity factor and LCOE by technology and scenario, the common input for US capacity expansion modeling."
+  - id: usgs-uswtdb
+    name: "U.S. Wind Turbine Database"
+    publisher: "U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association"
+    url: "https://energy.usgs.gov/uswtdb/"
+    access: free
+    pillars: [generation]
+    what: "Turbine-level locations and technical specifications for US wind projects, useful for fleet age, repowering and specific power analysis."
+  - id: ornl-eha
+    name: "Existing Hydropower Assets (EHA) Plant Database, 2025"
+    publisher: "Oak Ridge National Laboratory"
+    url: "https://hydrosource.ornl.gov/data/datasets/eha-plant-2025/"
+    access: free
+    pillars: [generation]
+    what: "Plant-level inventory of the US hydropower fleet, the base table for hydro capacity and asset analysis."
+  - id: iaea-pris
+    name: "Power Reactor Information System (PRIS)"
+    publisher: "International Atomic Energy Agency"
+    url: "https://pris-stats.iaea.org/"
+    access: free
+    pillars: [generation]
+    what: "Reactor-level status and operating statistics, useful for comparing US nuclear performance with the global fleet."
+  - id: gem-gipt
+    name: "Global Integrated Power Tracker"
+    publisher: "Global Energy Monitor"
+    url: "https://globalenergymonitor.org/projects/global-integrated-power-tracker"
+    access: free
+    pillars: [generation]
+    what: "Unit-level tracker of power plants across fuels and project status, useful for coal and gas pipelines and for setting the US in global context."
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [generation]
+    what: "Cleaned and linked open US utility data, which saves much of the work of joining EIA, FERC and EPA plant records."

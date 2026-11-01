@@ -1,0 +1,821 @@
+papers:
+  # Project finance theory and structure
+  - id: shah1987optimal
+    title: "Optimal capital structure and project financing"
+    authors: [Salman Shah, Anjan V. Thakor]
+    year: 1987
+    venue: "Journal of Economic Theory"
+    doi: "10.1016/0022-0531(87)90086-x"
+    url: "https://doi.org/10.1016/0022-0531(87)90086-x"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Founding theory of project finance: separating a risky project into its own entity lets it carry more debt than it could on the sponsor's balance sheet."
+  - id: brealey1996using
+    title: "Using Project Finance to Fund Infrastructure Investments"
+    authors: [Richard A. Brealey, Ian A. Cooper, Michel A. Habib]
+    year: 1996
+    venue: "Journal of Applied Corporate Finance"
+    doi: "10.1111/j.1745-6622.1996.tb00296.x"
+    url: "https://doi.org/10.1111/j.1745-6622.1996.tb00296.x"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Classic account of why private infrastructure is financed through ring-fenced projects, with contracts and debt used to align incentives and put each risk on the party best able to bear it."
+  - id: esty2004why
+    title: "Why Study Large Projects? An Introduction to Research on Project Finance"
+    authors: [Benjamin C. Esty]
+    year: 2004
+    venue: "European Financial Management"
+    doi: "10.1111/j.1354-7798.2004.00247.x"
+    url: "https://doi.org/10.1111/j.1354-7798.2004.00247.x"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Makes the case for project finance as its own field of study, noting that more than $200 billion of capital investment ran through project companies in 2001 with very little academic research behind it."
+  - id: corielli2010risk
+    title: "Risk Shifting through Nonfinancial Contracts: Effects on Loan Spreads and Capital Structure of Project Finance Deals"
+    authors: [Francesco Corielli, Stefano Gatti, Alessandro Steffanoni]
+    year: 2010
+    venue: "Journal of Money, Credit and Banking"
+    doi: "10.1111/j.1538-4616.2010.00342.x"
+    url: "https://doi.org/10.1111/j.1538-4616.2010.00342.x"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Studies more than 1,000 project loans worth about $195 billion and finds lenders rely on the network of nonfinancial contracts to control agency costs and project risk, the empirical case for why offtake and construction contracts affect loan terms."
+  - id: meng2026infrastructure
+    title: "Infrastructure Project Finance and Investment Management: Bankability, Risk Allocation, and Capital Recycling"
+    authors: [Ziming Meng]
+    year: 2026
+    venue: "Journal of Economic Surveys"
+    doi: "10.1111/joes.70150"
+    url: "https://doi.org/10.1111/joes.70150"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Current survey organized around bankability: how special purpose vehicles, contractual risk allocation, cash-flow controls, credit structuring and capital recycling turn long-lived assets into investable claims."
+
+  # Renewable project finance, tax equity and transfers
+  - id: steffen2018importance
+    title: "The importance of project finance for renewable energy projects"
+    authors: [Bjarne Steffen]
+    year: 2018
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2017.11.006"
+    url: "https://doi.org/10.1016/j.eneco.2017.11.006"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Tests eight reasons for using project finance on German power plant investments from 2010 to 2015 and finds it matters far more for renewables than fossil plants, driven by the debt overhang of non-utility sponsors such as independent developers rather than contamination risk or agency conflicts."
+  - id: wiser1998financing
+    title: "Financing investments in renewable energy: the impacts of policy design"
+    authors: [Ryan H. Wiser, Steven J. Pickle]
+    year: 1998
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/s1364-0321(98)00007-0"
+    url: "https://doi.org/10.1016/s1364-0321(98)00007-0"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Early US analysis of how financing terms and policy design interact to set the cost of renewable projects, still the starting point for judging support schemes by whether they can be financed."
+  - id: bolinger2009review
+    title: "A review of wind project financing structures in the USA"
+    authors: [Mark Bolinger, John Harper, Matt Karcher]
+    year: 2009
+    venue: "Wind Energy"
+    doi: "10.1002/we.289"
+    url: "https://doi.org/10.1002/we.289"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Documents how US wind developers, short of equity and unable to use tax benefits efficiently, created structures that pair them with third-party tax-oriented investors; the peer-reviewed account of the origins of tax equity."
+  - id: johnston2019nonrefundable
+    title: "Nonrefundable Tax Credits versus Grants: The Impact of Subsidy Form on the Effectiveness of Subsidies for Renewable Energy"
+    authors: [Sarah Johnston]
+    year: 2019
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/702736"
+    url: "https://doi.org/10.1086/702736"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Uses a temporary option to pick a nonrefundable production credit or a cost-based grant to measure how much less a credit can be worth to wind developers than cash, the friction that tax equity and later transferability address."
+  - id: aldy2023investment
+    title: "Investment versus Output Subsidies: Implications of Alternative Incentives for Wind Energy"
+    authors: [Joseph E. Aldy, Todd D. Gerarden, Richard L. Sweeney]
+    year: 2023
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/723142"
+    url: "https://doi.org/10.1086/723142"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Natural experiment showing wind farms claiming the investment subsidy produce 10 to 12 percent less power than under the output subsidy, the key evidence on how the ITC or PTC election changes project behavior."
+  - id: garrett2023power
+    title: "Power banks: do tax equity investors add value to renewable power projects?"
+    authors: [Daniel Garrett, Sophie Shive]
+    year: 2023
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.4344966"
+    url: "https://doi.org/10.2139/ssrn.4344966"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Asks whether tax equity investors add value to renewable power projects or only use their credits, one of the few empirical studies of tax equity itself."
+  - id: talaverazabre2026market
+    title: "A Market for Investment Tax Credits: Lessons From Clean Energy Infrastructure and the Diluting Impact of Pre-Existing Tax Provisions"
+    authors: [David Talavera-Zabre]
+    year: 2026
+    venue: "Public Budgeting & Finance"
+    doi: "10.1111/pbaf.70036"
+    url: "https://doi.org/10.1111/pbaf.70036"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Project-level analysis of how credit design, existing tax provisions and timing reduce credit value and shift the relative present benefit of transferability against tax equity, one of the few academic treatments of the transfer market."
+  - id: barradale2010impact
+    title: "Impact of public policy uncertainty on renewable energy investment: Wind power and the production tax credit"
+    authors: [Merrill Jones Barradale]
+    year: 2010
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2010.08.021"
+    url: "https://doi.org/10.1016/j.enpol.2010.08.021"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Highly cited study of how uncertainty over renewal of the production tax credit moves wind investment, useful for reading any deadline-driven rush to start construction."
+  - id: bistline2026impacts
+    title: "Impacts of the Inflation Reduction Act and One Big Beautiful Bill Act on the US energy system"
+    authors: [John E. T. Bistline, Maxwell Brown, Ryna Cui, Allen Fawcett, Hannah Hess, Gokul Iyer, Hannah Kolus, Megan Mahajan, Daniel J. O'Brien, Robbie Orvis, Kristina Pitman, Silas Swanson, Aranya Venkatesh, Alicia Zhao]
+    year: 2026
+    venue: "Nature Reviews Clean Technology"
+    doi: "10.1038/s44359-026-00168-z"
+    url: "https://doi.org/10.1038/s44359-026-00168-z"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Review of the US energy system under the IRA and the OBBBA, the best current read on how the credit rollback changes the pipeline that tax equity and transfers finance."
+
+  # Cost of capital and who supplies it
+  - id: schmidt2014low
+    title: "Low-carbon investment risks and de-risking"
+    authors: [Tobias S. Schmidt]
+    year: 2014
+    venue: "Nature Climate Change"
+    doi: "10.1038/nclimate2112"
+    url: "https://doi.org/10.1038/nclimate2112"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Frames low-carbon investment as a risk problem, especially in developing countries, and sets the agenda on how to address those risks, the reference point for later de-risking and cost of capital work."
+  - id: egli2018dynamic
+    title: "A dynamic analysis of financing conditions for renewable energy technologies"
+    authors: [Florian Egli, Bjarne Steffen, Tobias S. Schmidt]
+    year: 2018
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-018-0277-y"
+    url: "https://doi.org/10.1038/s41560-018-0277-y"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Uses 133 German utility-scale PV and onshore wind projects over 18 years to show financing conditions improved strongly, driven by general interest rates and experience within the renewable finance industry."
+  - id: steffen2020estimating
+    title: "Estimating the cost of capital for renewable energy projects"
+    authors: [Bjarne Steffen]
+    year: 2020
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2020.104783"
+    url: "https://doi.org/10.1016/j.eneco.2020.104783"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Reviews the methods for estimating the private cost of capital of renewable projects and evaluates evidence from 46 countries for 2009 to 2017, finding cost of capital rises from solar PV to onshore wind to offshore wind."
+  - id: schmidt2019adverse
+    title: "Adverse effects of rising interest rates on sustainable energy transitions"
+    authors: [Tobias S. Schmidt, Bjarne Steffen, Florian Egli, Michael Pahle, Oliver Tietjen, Ottmar Edenhofer]
+    year: 2019
+    venue: "Nature Sustainability"
+    doi: "10.1038/s41893-019-0375-2"
+    url: "https://doi.org/10.1038/s41893-019-0375-2"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Shows rising interest rates can reverse falling renewable costs, adding 11 percent to solar and 25 percent to onshore wind levelized cost in a German scenario, the reference for reading the post-2022 rate cycle."
+  - id: mazzucato2018financing
+    title: "Financing renewable energy: Who is financing what and why it matters"
+    authors: [Mariana Mazzucato, Gregor Semieniuk]
+    year: 2018
+    venue: "Technological Forecasting and Social Change"
+    doi: "10.1016/j.techfore.2017.05.021"
+    url: "https://doi.org/10.1016/j.techfore.2017.05.021"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Builds a global dataset of renewable asset finance from 2004 to 2014 to show which types of financial actors fund which technologies, and why the identity of the investor matters."
+
+  # PPAs, offtake and hedging
+  - id: bessembinder2002equilibrium
+    title: "Equilibrium Pricing and Optimal Hedging in Electricity Forward Markets"
+    authors: [Hendrik Bessembinder, Michael L. Lemmon]
+    year: 2002
+    venue: "The Journal of Finance"
+    doi: "10.1111/1540-6261.00463"
+    url: "https://doi.org/10.1111/1540-6261.00463"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Equilibrium model of power forwards in which the forward premium depends on the level and risk of demand, the theory behind what hedge and PPA counterparties pay for price certainty."
+  - id: neuhoff2004insufficient
+    title: "Insufficient incentives for investment in electricity generations"
+    authors: [Karsten Neuhoff, Laurens De Vries]
+    year: 2004
+    venue: "Utilities Policy"
+    doi: "10.1016/j.jup.2004.06.002"
+    url: "https://doi.org/10.1016/j.jup.2004.06.002"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Argues that generators cannot hedge investment risk because long-term contracting is incomplete, so markets under-invest; the core argument for why long-term offtake matters."
+  - id: hundt2021power
+    title: "Power Purchase Agreements and Financing Renewables: An Interdependency"
+    authors: [Steffen Hundt, Johanna Jahnel, Andreas Horsch]
+    year: 2021
+    venue: "The Journal of Structured Finance"
+    doi: "10.3905/jsf.2020.1.119"
+    url: "https://doi.org/10.3905/jsf.2020.1.119"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Links PPA pricing to debt sizing with a project model, then uses credit data and a survey of international banks to show bankability depends strongly on offtaker credit and that corporates can stand in for utilities."
+  - id: trivella2023meeting
+    title: "Meeting Corporate Renewable Power Targets"
+    authors: [Alessio Trivella, Danial Mohseni-Taheri, Selvaprabu Nadarajah]
+    year: 2023
+    venue: "Management Science"
+    doi: "10.1287/mnsc.2022.4354"
+    url: "https://doi.org/10.1287/mnsc.2022.4354"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Formulates corporate procurement through a portfolio of virtual PPAs as a Markov decision process, with uncertainty in generator availability and in the prices of electricity, renewable energy certificates and VPPAs."
+  - id: qorbanian2025valuation
+    title: "Valuation of power purchase agreements for corporate renewable energy procurement"
+    authors: [Roozbeh Qorbanian, Nils Löhndorf, David Wozabal]
+    year: 2025
+    venue: "European Journal of Operational Research"
+    doi: "10.1016/j.ejor.2025.05.054"
+    url: "https://doi.org/10.1016/j.ejor.2025.05.054"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Values corporate PPAs from the buyer's side by modeling the capture price, the gap between the fixed price and the market value of the produced volume, over the life of the contract."
+
+  # Merchant and hybrid revenue
+  - id: deng2001exotic
+    title: "Exotic electricity options and the valuation of electricity generation and transmission assets"
+    authors: [Shi-Jie Deng, Blake Johnson, Aram Sogomonian]
+    year: 2001
+    venue: "Decision Support Systems"
+    doi: "10.1016/s0167-9236(00)00112-3"
+    url: "https://doi.org/10.1016/s0167-9236(00)00112-3"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Values generation and transmission assets as spread options across fuel, power and location, the standard real-options way to price merchant capacity."
+  - id: gohdes2022renewable
+    title: "Renewable entry costs, project finance and the role of revenue quality in Australia's National Electricity Market"
+    authors: [Nicholas Gohdes, Paul Simshauser, Clevo Wilson]
+    year: 2022
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2022.106312"
+    url: "https://doi.org/10.1016/j.eneco.2022.106312"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Uses confidential capital market data to quantify how PPAs and counterparty credit quality set the cost of capital in an energy-only market, finding higher credit quality drives higher gearing and lower expected equity returns."
+  - id: simshauser2020merchant
+    title: "Merchant renewables and the valuation of peaking plant in energy-only markets"
+    authors: [Paul Simshauser]
+    year: 2020
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2020.104888"
+    url: "https://doi.org/10.1016/j.eneco.2020.104888"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Values a merchant gas turbine, merchant wind and an integrated portfolio of both in South Australia, showing the combined portfolio tightens valuation metrics significantly; a template for merchant plus firming structures."
+  - id: gorman2020motivations
+    title: "Motivations and options for deploying hybrid generator-plus-battery projects within the bulk power system"
+    authors: [Will Gorman, Andrew Mills, Mark Bolinger, Ryan Wiser, Nikita G. Singhal, Erik Ela, Eric O'Shaughnessy]
+    year: 2020
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2020.106739"
+    url: "https://doi.org/10.1016/j.tej.2020.106739"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Explains why developers pair generators with batteries and finds the added revenue from a 4-hour battery on solar can exceed the added cost at US wholesale prices."
+  - id: seel2022influence
+    title: "Influence of business models on PV-battery dispatch decisions and market value: A pilot study of operating plants"
+    authors: [Joachim Seel, Cody Warner, Andrew Mills]
+    year: 2022
+    venue: "Advances in Applied Energy"
+    doi: "10.1016/j.adapen.2021.100076"
+    url: "https://doi.org/10.1016/j.adapen.2021.100076"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Interviews operators and analyzes dispatch data for eleven US PV-battery hybrids to show how the business model shapes dispatch and how much market value the battery adds."
+
+  # Development stages, site control and EPC
+  - id: johnston2023empirical
+    title: "An Empirical Analysis of the Interconnection Queue"
+    authors: [Sarah Johnston, Yifei Liu, Chenyu Yang]
+    year: 2023
+    venue: "NBER Working Paper 31946"
+    doi: "10.3386/w31946"
+    url: "https://doi.org/10.3386/w31946"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Finds most wind and solar generators that enter the queue never finish, with long waits and high interconnection costs driving withdrawals, then estimates a dynamic model of reforms; the central attrition fact of development."
+  - id: lopez2023impact
+    title: "Impact of siting ordinances on land availability for wind and solar development"
+    authors: [Anthony Lopez, Wesley Cole, Brian Sergi, Aaron Levine, Jesse Carey, Cailee Mangan, Trieu Mai, Travis Williams, Pavlo Pinchuk, Jianyu Gu]
+    year: 2023
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01319-3"
+    url: "https://doi.org/10.1038/s41560-023-01319-3"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Surveys over 1,800 wind and more than 800 solar local ordinances and finds extending their setbacks nationally could cut wind and solar resource by up to 87 and 38 percent, the key evidence on siting as a limit on site control."
+  - id: susskind2022sources
+    title: "Sources of opposition to renewable energy projects in the United States"
+    authors: [Lawrence Susskind, Jungwoo Chun, Alexander Gant, Chelsea Hodgkins, Jessica Cohen, Sarah Lohmar]
+    year: 2022
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2022.112922"
+    url: "https://doi.org/10.1016/j.enpol.2022.112922"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Studies 53 wind, solar and geothermal projects delayed or blocked between 2008 and 2021, of which 49 percent were cancelled permanently, and identifies seven sources of local opposition that development plans must address."
+  - id: bajari2001incentives
+    title: "Incentives versus Transaction Costs: A Theory of Procurement Contracts"
+    authors: [Patrick Bajari, Steven Tadelis]
+    year: 2001
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2696361"
+    url: "https://doi.org/10.2307/2696361"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Explains when buyers choose fixed-price or cost-plus contracts by trading incentives against renegotiation costs, the theory behind the form of an EPC contract."
+  - id: sovacool2014international
+    title: "An international comparative assessment of construction cost overruns for electricity infrastructure"
+    authors: [Benjamin K. Sovacool, Alex Gilbert, Daniel Nugent]
+    year: 2014
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2014.07.016"
+    url: "https://doi.org/10.1016/j.erss.2014.07.016"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Draws on 401 electricity projects representing $820 billion of investment and a mean overrun of 66.3 percent per project, the base rate for pricing construction risk."
+
+  # Independent power producers
+  - id: joskow1989regulatory
+    title: "Regulatory Failure, Regulatory Reform, and Structural Change in the Electrical Power Industry"
+    authors: [Paul L. Joskow]
+    year: 1989
+    venue: "Brookings Papers on Economic Activity: Microeconomics"
+    doi: "10.2307/2534721"
+    url: "https://doi.org/10.2307/2534721"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Diagnoses the breakdown of cost-of-service regulation and the structural change that opened generation to new entrants, the historical starting point for the independent power model."
+  - id: ishii2007does
+    title: "Does divestiture crowd out new investment? The \"make or buy\" decision in the U.S. electricity generation industry"
+    authors: [Jun Ishii, Jingming Yan]
+    year: 2007
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2007.tb00051.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2007.tb00051.x"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Models the make-or-buy choice facing US independent power producers from 1996 to 2000 and finds utility plant divestiture crowded out little new investment while encouraging short-run entry."
+
+  # Private infrastructure capital
+  - id: andonov2021institutional
+    title: "Institutional Investors and Infrastructure Investing"
+    authors: [Aleksandar Andonov, Roman Kräussl, Joshua Rauh]
+    year: 2021
+    venue: "The Review of Financial Studies"
+    doi: "10.1093/rfs/hhab048"
+    url: "https://doi.org/10.1093/rfs/hhab048"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Shows infrastructure funds deliver cash flows as volatile and cyclical as other private equity, with weak risk-adjusted performance and returns that depend on quick exits, even though investors buy them for long-term stability."
+  - id: andonov2024shifting
+    title: "The Shifting Finance of Electricity Generation"
+    authors: [Aleksandar Andonov, Joshua Rauh]
+    year: 2024
+    venue: "NBER Working Paper 32733"
+    doi: "10.3386/w32733"
+    url: "https://doi.org/10.3386/w32733"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Finds private equity, institutional investors and foreign corporations own 58 percent of wind, 47 percent of solar and 34 percent of gas generation and are twice as likely as listed utilities to build new plants, the best map of who now owns the fleet."
+  - id: bai2026private
+    title: "Private Equity and Gas Emissions: Evidence from Electric Power Plants"
+    authors: [Xuanyu Bai, Youchang Wu]
+    year: 2026
+    venue: "Journal of Financial and Quantitative Analysis"
+    doi: "10.1017/s0022109026103159"
+    url: "https://doi.org/10.1017/s0022109026103159"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Finds output-scaled CO2 emissions at US fossil plants fall 4.2 percent after private equity buyouts, mainly through efficiency gains, showing what operating changes financial sponsors actually make."
+
+  # Data center energy demand
+  - id: kay2026processing
+    title: "Processing Power: The Effect of Data Centers on Wholesale Electricity Markets"
+    authors: [Owen Kay, Robert Reaser, Reid Taylor]
+    year: 2026
+    venue: "Federal Reserve Bank of Dallas Working Paper 2606"
+    doi: "10.24149/wp2606r1"
+    url: "https://doi.org/10.24149/wp2606r1"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Hourly dispatch model of 23 US regional markets estimating that data centers raised wholesale prices 6.9 percent nationally by 2025 and 15.0 percent in northern Virginia, the revenue backdrop for load-driven power deals."
+
+reports:
+  # PPA pricing and offtake
+  - id: levelten-2026-ppa-price-index
+    title: "LevelTen North American PPA Price Index, Q3 2026"
+    publisher: "LevelTen Energy"
+    year: 2026
+    url: "https://www.leveltenenergy.com/post/levelten-north-american-ppa-price-index-q3-2026"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [project-finance-development]
+    why: "The market's reference for offered PPA prices, built from developer offers on LevelTen's marketplace; Q3 2026 put P25 solar up 4.9 percent on Section 232 tariffs and introduced a Core-Markets P25 solar price of $64.23/MWh, with the full report for subscribers."
+  - id: lbnl-2026-utility-scale-solar
+    title: "U.S. Utility-Scale Solar, 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/us-utility-scale-solar-2026-edition"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Empirical record for ground-mounted projects above 5 MWac, including cost, PPA prices and market value for PV and PV+battery plants; the free counterpart to subscription price indices."
+  - id: lbnl-2026-land-based-wind
+    title: "Land-Based Wind Energy Technology Update: 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/land-based-wind-energy-technology-0"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-08/figure_file_land-based_wind_energy_technology_update_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Annual record of US wind installations, cost, performance and power sales prices, the public source for what wind projects actually sell power for."
+  - id: lbnl-2026-hybrid-power-plants
+    title: "Hybrid Power Plants: Status of Operating and Proposed Plants, Data Update: 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/hybrid"
+    pdf_url: "https://emp.lbl.gov/sites/default/files/2026-09/Hybrid_Plant_Tracking_2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Annual tracker of operating and proposed hybrids; the 2026 edition puts them at 419 GW, or 32 percent, of active generation capacity in queues and 358 GW, or 48 percent, of active storage capacity."
+
+  # Tax equity and transfers
+  - id: crux-2026-mid-year-market-intelligence
+    title: "The State of Clean Energy Finance: 2026 Mid-Year Market Intelligence Report"
+    publisher: "Crux"
+    year: 2026
+    url: "https://www.crux.com/reports/2026-mid-year-market-intelligence-report"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Twice-yearly report built on $85 billion of proprietary capital activity across debt, tax equity, preferred equity and transferable credits, the broadest public view of the clean energy capital stack; the executive summary is free and Crux is a market participant."
+  - id: reunion-2026-market-monitor
+    title: "Reunion Market Monitor"
+    publisher: "Reunion"
+    year: 2026
+    url: "https://www.reunioninfra.com/resources/reunion-market-monitor"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [project-finance-development]
+    why: "Transfer pricing and deal term benchmarks built on over 350 verified transfers above $30 billion, with pricing by credit type and data on fee reimbursements, deal durations and adders; Reunion is a marketplace with a stake in the numbers."
+  - id: treasury-2024-transfer-final-regulations
+    title: "Transfer of Certain Credits (T.D. 9993)"
+    publisher: "U.S. Department of the Treasury and Internal Revenue Service"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-04-30/pdf/2024-08926.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-04-30/pdf/2024-08926.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [project-finance-development]
+    why: "Final rules for the election to transfer eligible credits under the Inflation Reduction Act, the legal base of the market that now sits alongside tax equity."
+  - id: lbnl-2007-wind-project-financing-structures
+    title: "Wind Project Financing Structures: A Review & Comparative Analysis"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2007
+    url: "https://eta-publications.lbl.gov/sites/default/files/report-lbnl-63434.pdf"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/report-lbnl-63434.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "Practitioner-authored history of how wind equity moved from strategic to institutional investors after 2002 with a comparison of the structures, the fullest public primer on how tax equity came to exist."
+
+  # Cost of capital and project economics
+  - id: nrel-2020-renewable-project-finance-costs
+    title: "Current and Future Costs of Renewable Energy Project Finance Across Technologies"
+    publisher: "National Renewable Energy Laboratory"
+    year: 2020
+    url: "https://docs.nlr.gov/docs/fy20osti/76881.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy20osti/76881.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [project-finance-development]
+    why: "Technology-specific US financing cost benchmarks written for the Annual Technology Baseline, with independent power producers as the reference owner; a transparent starting point for debt and equity assumptions."
+  - id: norton-rose-2026-cost-of-capital-outlook
+    title: "Cost Of Capital: 2026 Outlook"
+    publisher: "Norton Rose Fulbright"
+    year: 2026
+    url: "https://www.projectfinance.law/publications/cost-of-capital-2026-outlook"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Annual banker panel with the market's working numbers: term loan spreads of 162.5 to 187.5 basis points, 25 basis points more at 10 to 20 percent merchant revenue and another 25 at 30 to 40 percent, and about $260 billion of 2025 North American deal volume."
+  - id: irena-2023-cost-of-financing
+    title: "The cost of financing for renewable power"
+    publisher: "International Renewable Energy Agency"
+    year: 2023
+    url: "https://www.irena.org/Publications/2023/May/The-cost-of-financing-for-renewable-power"
+    pdf_url: "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/May/IRENA_The_cost_of_financing_renewable_power_2023.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [project-finance-development]
+    why: "Cost of capital data from an expert survey and interviews covering all major regions for onshore wind, offshore wind and solar PV, among the widest public benchmarks for discount rates."
+  - id: lazard-2026-lcoe-plus
+    title: "Levelized Cost of Energy+ (LCOE+), July 2026"
+    publisher: "Lazard"
+    year: 2026
+    url: "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/"
+    pdf_url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "LCOE v19.0, LCOS v11.0 and a cost of firming intermittency analysis, the banker's benchmark, with sensitivities for federal tax subsidies, fuel prices, carbon pricing and cost of capital."
+
+  # Development and construction
+  - id: lbnl-2026-queued-up
+    title: "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/queued-2026-edition-characteristics"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Annual count of queued, operational and withdrawn projects with completion rates and time in queue, the hard data on how many projects survive the development stage."
+  - id: norton-rose-2026-construction-challenges
+    title: "Construction Challenges"
+    publisher: "Norton Rose Fulbright"
+    year: 2026
+    url: "https://www.projectfinance.law/publications/construction-challenges"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Developer and contractor panel on data center competition for labor and equipment, delays and thin EPC margins that limit how much risk contractors will take, noting roughly 24 percent of US counties restrict new utility-scale solar and wind."
+
+  # Merchant, hybrid and IPP economics
+  - id: norton-rose-2026-ma-market-conditions
+    title: "M&A: Current Market Conditions"
+    publisher: "Norton Rose Fulbright"
+    year: 2026
+    url: "https://www.projectfinance.law/publications/ma-current-market-conditions"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Deal-maker panel on why independent power company valuations are falling as demand soars, what discount rates buyers use, and why behind-the-meter data center power contracts can take as long as 15 months to negotiate."
+  - id: norton-rose-2026-battery-gold-rush
+    title: "Battery Gold Rush"
+    publisher: "Norton Rose Fulbright"
+    year: 2026
+    url: "https://www.projectfinance.law/publications/battery-gold-rush"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Storage panel on the shift from merchant arbitrage and ancillary revenue toward long-term contracts with utilities and hyperscalers, with tolling agreements usually at 15 years or more and short bridge deals for hyperscalers."
+  - id: monitoring-analytics-2026-pjm-som-net-revenue
+    title: "2025 State of the Market Report for PJM, Section 7: Net Revenue"
+    publisher: "Monitoring Analytics"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec7.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "The market monitor's test of merchant economics: for 2025, combustion turbines and combined cycles each covered levelized cost in only five zones and onshore wind in none of the four analyzed, with RECs about 35 percent of wind net revenue."
+
+  # Private capital sponsors
+  - id: brookfield-2026-bep-annual-report
+    title: "Brookfield Renewable Partners L.P. 2025 Annual Report"
+    publisher: "Brookfield Renewable Partners"
+    year: 2026
+    url: "https://bep.brookfield.com/bep/reports-filings/annual-reports"
+    pdf_url: "https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/annual-reports/bep-2025-annual-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [project-finance-development]
+    why: "Primary record of a leading renewables sponsor, with 2025 FFO of $1,334 million, a Hydro Framework Agreement with Google for up to 3,000 MW and the Westinghouse investment, the model for hyperscaler contracting at scale."
+  - id: brookfield-2025-building-backbone-ai
+    title: "Building the backbone of AI"
+    publisher: "Brookfield"
+    year: 2025
+    url: "https://www.brookfield.com/views-news/insights/building-backbone-ai"
+    pdf_url: "https://www.brookfield.com/sites/default/files/documents/Brookfield_Building_the_Backbone_of_AI.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [project-finance-development]
+    why: "Sponsor white paper estimating AI-related infrastructure spending will exceed $1 trillion this decade and $7 trillion over the next 10 years; read as the investment thesis, not independent analysis."
+  - id: blackstone-2026-betp-v-final-close
+    title: "Blackstone Announces $8.7 Billion Final Close for Blackstone Energy Transition Partners V"
+    publisher: "Blackstone"
+    year: 2026
+    url: "https://www.blackstone.com/news/press/blackstone-announces-8-7-billion-final-close-for-blackstone-energy-transition-partners-v/"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [project-finance-development]
+    why: "Primary record of the fund, more than 50 percent larger than its predecessor, backing Kindle, Fisterra and Viridon to develop and operate new generation and transmission."
+  - id: kkr-2026-infrastructure-outlook
+    title: "2026 Infrastructure Outlook: Infrastructure Is No Longer Optional"
+    publisher: "KKR"
+    year: 2026
+    url: "https://www.kkr.com/insights/2026-infrastructure-outlook"
+    pdf_url: "https://www.kkr.com/content/dam/kkr/insights/pdf/2026-infrastructure-outlook.pdf"
+    cadence: annual
+    importance: supporting
+    pillars: [project-finance-development]
+    why: "KKR's view that value is migrating to integrators of power, compute and connectivity, citing CyrusOne's 288 MW Bosque County, Texas campus powered by Calpine's adjacent Thad Hill plant as a repeatable co-location template."
+
+  # Data center energy deals
+  - id: norton-rose-2026-racing-electricity-demand
+    title: "Racing To Meet Electricity Demand"
+    publisher: "Norton Rose Fulbright"
+    year: 2026
+    url: "https://www.projectfinance.law/publications/2026/january/racing-to-meet-electricity-demand"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Renewable developer chiefs, including those of EDP Renewables North America and Arevon, on competing for data center load and why a renewables company cannot serve it behind the meter and must build grid-connected solar-plus-storage portfolios instead."
+  - id: harvard-2025-extracting-profits
+    title: "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power"
+    publisher: "Harvard Environmental and Energy Law Program"
+    year: 2025
+    url: "https://eelp.law.harvard.edu/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-techs-power/"
+    pdf_url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [project-finance-development]
+    why: "Legal analysis of how utilities offer discounted rates to technology companies for data centers while socializing the cost of new plants and lines, the main critique any large-load deal now has to answer."
+  - id: bis-2026-financing-ai-boom
+    title: "Financing the AI boom: from cash flows to debt"
+    publisher: "Bank for International Settlements"
+    year: 2026
+    url: "https://www.bis.org/publications/bulletin-120-financing-ai-boom-cash-flows-debt"
+    pdf_url: "https://www.bis.org/publications/bulletin-120-financing-ai-boom-cash-flows-debt.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "BIS Bulletin 120 shows AI investment needs pushing firms from operating cash flow to debt, with private credit playing a rapidly increasing role; the credit backdrop for the offtakers behind data center power contracts."
+  - id: rmi-2026-ferc-large-load-orders
+    title: "Understanding FERC's Large Load Orders"
+    publisher: "RMI"
+    year: 2026
+    url: "https://rmi.org/resources/understanding-fercs-large-load-orders/"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [project-finance-development]
+    why: "Summary of FERC's orders on large load interconnection and transmission service, including rules for co-location agreements, behind-the-meter generation and new services for co-located and flexible loads."
+
+books:
+  - id: gatti2023project
+    title: "Project Finance in Theory and Practice: Designing, Structuring, and Financing Private and Public Projects"
+    authors: [Stefano Gatti]
+    year: 2023
+    publisher: "Elsevier"
+    importance: core
+    pillars: [project-finance-development]
+    why: "The standard textbook on designing and financing private and public projects, now in its fourth edition."
+  - id: yescombe2014principles
+    title: "Principles of Project Finance"
+    authors: [E. R. Yescombe]
+    year: 2014
+    publisher: "Elsevier"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Second edition of the practitioner standard on how project finance works and how the market operates."
+  - id: finnerty2013project
+    title: "Project Financing: Asset-Based Financial Engineering"
+    authors: [John D. Finnerty]
+    year: 2013
+    publisher: "John Wiley & Sons"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Third edition of the long-running reference that treats project finance as asset-based financial engineering."
+  - id: hoffman2007law
+    title: "The Law and Business of International Project Finance"
+    authors: [Scott L. Hoffman]
+    year: 2007
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Legal and commercial reference on project contracts, including a chapter on merchant facilities financed without contractually assured revenue."
+  - id: raikar2024renewable
+    title: "Renewable Energy Finance: Theory and Practice"
+    authors: [Santosh Raikar, Seabron Adamson]
+    year: 2024
+    publisher: "Elsevier"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Second edition of the practitioner text on how renewable project finance deals mix finance, public policy, legal, engineering and environmental issues, with US tax structures, debt service modeling and risk allocation."
+  - id: nongena2026project
+    title: "Project Financing Electricity Projects with Senior Debt: A Practical Guide"
+    authors: [Yandisa Nongena]
+    year: 2026
+    publisher: "Springer"
+    importance: recent
+    pillars: [project-finance-development]
+    why: "New practical guide aimed squarely at raising senior debt for electricity projects, including how leverage finance differs from project finance."
+  - id: weber2016infrastructure
+    title: "Infrastructure as an Asset Class: Investment Strategy, Sustainability, Project Finance and PPP"
+    authors: [Barbara Weber, Mirjam Staub-Bisang, Hans Wilhelm Alfen]
+    year: 2016
+    publisher: "John Wiley & Sons"
+    importance: core
+    pillars: [project-finance-development]
+    why: "Second edition of the standard treatment of infrastructure as an investable asset class, bridging investment strategy and project finance."
+  - id: flyvbjerg2003megaprojects
+    title: "Megaprojects and Risk: An Anatomy of Ambition"
+    authors: [Bent Flyvbjerg, Nils Bruzelius, Werner Rothengatter]
+    year: 2003
+    publisher: "Cambridge University Press"
+    importance: seminal
+    pillars: [project-finance-development]
+    why: "The classic account of cost overruns and demand shortfalls in large infrastructure, the starting point for pricing construction risk."
+
+datasets:
+  - id: levelten-ppa-price-index
+    name: "LevelTen PPA Price Index"
+    publisher: "LevelTen Energy"
+    url: "https://www.leveltenenergy.com/ppa"
+    access: paid
+    pillars: [project-finance-development]
+    what: "Quarterly PPA price offers from the LevelTen marketplace for North America and Europe, the standard read on current pricing; these are offers, not executed contracts, and the North American method changed in Q3 2026."
+  - id: lbnl-utility-scale-solar-data
+    name: "Utility-Scale Solar Data Update"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://emp.lbl.gov/utility-scale-solar"
+    access: free
+    pillars: [project-finance-development]
+    what: "Public data file with 60 tabs and visualizations covering utility-scale PV and PV+battery plants, with plant-level hourly generation and value estimates on OEDI; good for PPA and market value benchmarks."
+  - id: lbnl-land-based-wind-data
+    name: "Land-Based Wind Data Update"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://emp.lbl.gov/wind-technologies-market-report"
+    access: free
+    pillars: [project-finance-development]
+    what: "Excel file with 61 tabs on installations, industry, technology, performance, cost, power sales prices and levelized cost; the main public series for wind contract pricing."
+  - id: ferc-eqr
+    name: "FERC Form 920 Electric Quarterly Report (EQR)"
+    publisher: "Federal Energy Regulatory Commission, processed by Catalyst Cooperative"
+    url: "https://docs.catalyst.coop/pudl/en/latest/data_sources/ferceqr.html"
+    access: free
+    pillars: [project-finance-development]
+    what: "Seller filings of contract terms and transactions for short-term and long-term power sales, 2013 Q3 to 2026 Q2 in PUDL; the raw way to see actual wholesale contracts rather than offer prices."
+  - id: nlr-atb
+    name: "Electricity Annual Technology Baseline"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    url: "https://atb.nlr.gov/"
+    access: free
+    pillars: [project-finance-development]
+    what: "Annual cost and performance projections by technology, the open default for LCOE and project finance modeling inputs."
+  - id: nlr-sam
+    name: "System Advisor Model (SAM)"
+    publisher: "National Laboratory of the Rockies"
+    url: "https://sam.nlr.gov/"
+    access: free
+    pillars: [project-finance-development]
+    what: "Free performance and financial model with PPA single owner, leveraged and all-equity partnership flip, sale leaseback and merchant plant structures, useful for testing how tax equity and contract terms change returns."
+  - id: ceba-deal-tracker
+    name: "CEBA Deal Tracker"
+    publisher: "Corporate Energy Buyers Association"
+    url: "https://ceba.org/programs/deal-tracker/"
+    access: free
+    pillars: [project-finance-development]
+    what: "Tally of voluntary US corporate clean energy procurement, 153.4 GW since 2014 at the January to September 2026 update; the volume series behind the corporate PPA market."
+  - id: ijglobal
+    name: "IJGlobal (Green Street Infrastructure)"
+    publisher: "Green Street"
+    url: "https://www.greenstreet.com/products/infrastructure/"
+    access: paid
+    pillars: [project-finance-development]
+    what: "Infrastructure and project finance data and news, with regional transaction reports on activity, key players and sectors; good for deal-level research on lenders and sponsors."
+  - id: damodaran-sector-data
+    name: "Damodaran Online Current Data"
+    publisher: "Aswath Damodaran, NYU Stern"
+    url: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+    access: free
+    pillars: [project-finance-development]
+    what: "Industry-level discount rates, capital structure and excess return data by region, a public check on sponsor hurdle rates for power and infrastructure companies."
+  - id: clean-investment-monitor
+    name: "Clean Investment Monitor"
+    publisher: "Rhodium Group and MIT CEEPR"
+    url: "https://www.cleaninvestmentmonitor.org/"
+    access: free
+    pillars: [project-finance-development]
+    what: "Facility-level data on investment in the manufacture and deployment of clean energy and decarbonization technologies, useful for tracking capital formation as tax rules change."

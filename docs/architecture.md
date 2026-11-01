@@ -150,7 +150,8 @@ taxonomy. `kb lint` gates the result.
 
 - Show ID: stable kebab slug, for example `volts`.
 - Episode ID: `<show>-<YYYY-MM-DD>-<slug>`, where the slug is at most 6 title words.
-  Assigned once per feed GUID and never regenerated, so it survives title edits.
+  Assigned once per feed GUID and never regenerated, so it survives title edits. IDs name
+  files, so one that would pass 120 characters is cut and ends in a hash of the full title.
 - Paper ID: `<firstauthor><year><firstword>`, for example `schweppe1988spot`.
 - Report ID: `<publisher>-<year>-<slug>`, for example `lbnl-2025-queued-up`.
 
@@ -191,8 +192,8 @@ Type-specific keys are defined in the schema. Examples: `doi`, `year`, `authors`
 
 ## Mining output
 
-`schemas/episode_mining.schema.json` and `schemas/paper_mining.schema.json` are the
-contract. An episode extraction holds a one-liner, narrative summary, why it matters,
+`schemas/episode_mining.schema.json` and `schemas/document_mining.schema.json` are the
+contract, and `docs/mining-guide.md` is how agents meet it. An episode extraction holds a one-liner, narrative summary, why it matters,
 guests, timestamped sections, claims, numbers, mental models, predictions,
 disagreements, concepts, entities, references and open questions.
 

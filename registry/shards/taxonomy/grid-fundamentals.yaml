@@ -1,0 +1,675 @@
+# Vocabulary of the grid-fundamentals pillar: physics and economics of the grid,
+# dispatch, merit order and reserves. Canonical naming authority for this pillar.
+# As of 2026-11-01.
+
+concepts:
+  # Grid structure and network limits
+  - name: Interconnection
+    aliases: [synchronous interconnection, synchronous grid, synchronous area]
+    definition: "A set of generators and loads tied together by alternating current that operate in step at one common frequency."
+  - name: Bulk Power System
+    aliases: [BPS]
+    definition: "The generation and high-voltage transmission facilities covered by NERC's reliability framework, as distinct from local distribution."
+  - name: Bulk Electric System
+    aliases: [BES]
+    definition: "The NERC-defined set of elements, generally operated at 100 kV or higher, to which mandatory reliability standards apply."
+  - name: Balancing Authority
+    aliases: [BA, balancing area, balancing authority area, BAA, control area]
+    definition: "The entity that keeps generation, load and interchange in balance within its area in real time."
+  - name: Reliability Coordinator
+    aliases: [RC]
+    definition: "The entity with the wide-area view and the authority to direct actions that keep a region of the bulk power system within operating limits."
+  - name: Direct Current Tie
+    aliases: [DC tie, HVDC tie, back-to-back tie, back-to-back converter]
+    definition: "A converter link that transfers power between two asynchronous grids without tying their frequencies together."
+  - name: Real Power
+    aliases: [active power]
+    definition: "The component of electric power that does work, measured in megawatts."
+  - name: Reactive Power
+    aliases: [VAR, MVAR, Mvar, reactive support]
+    definition: "The component of alternating-current power, measured in megavars, that sustains electric and magnetic fields and supports voltage."
+  - name: Impedance
+    aliases: [reactance, line impedance]
+    definition: "A line's opposition to alternating current, which determines how power divides across parallel paths."
+  - name: Loop Flow
+    aliases: [parallel path flow, unscheduled flow]
+    definition: "Power that follows parallel network paths set by impedance rather than the path named in a contract or schedule."
+  - name: Power Transfer Distribution Factor
+    aliases: [PTDF, shift factor, distribution factor, Dfax, DFAX]
+    definition: "The share of a 1 MW injection at a bus, withdrawn at a reference bus, that flows across a given line or interface."
+  - name: Thermal Limit
+    aliases: [thermal rating, line rating, facility rating]
+    definition: "The maximum loading a line or transformer can carry without overheating, stated for normal and emergency durations."
+  - name: Dynamic Line Rating
+    aliases: [DLR]
+    definition: "A line rating that updates with actual conditions such as ambient temperature, wind and solar irradiance instead of fixed assumptions."
+  - name: N-1 Criterion
+    aliases: [N-1, N minus one, single contingency criterion]
+    definition: "The operating rule that the system must stay within limits after the loss of any single element."
+  - name: Most Severe Single Contingency
+    aliases: [MSSC, largest contingency, largest single hazard]
+    definition: "The largest loss of supply that a single event could cause, which sizes contingency reserves."
+  - name: System Operating Limit
+    aliases: [SOL]
+    definition: "A limit on flow, voltage or stability that keeps the system within its reliable operating envelope."
+  - name: Interconnection Reliability Operating Limit
+    aliases: [IROL]
+    definition: "A system operating limit whose exceedance could cause instability, uncontrolled separation or cascading, and which may be exceeded for no more than 30 minutes."
+  - name: Phase-Angle Regulator
+    aliases: [PAR, phase shifter, phase-shifting transformer]
+    definition: "A transformer that shifts voltage angle to push power onto or off a path."
+  - name: Remedial Action Scheme
+    aliases: [RAS, special protection system, SPS]
+    definition: "An automatic scheme that takes preset actions after a defined event to keep the system within limits."
+  - name: Reactive Transfer Interface
+    aliases: [reactive interface, transfer interface]
+    definition: "A group of lines whose combined flow is limited by voltage or reactive security rather than thermal rating, such as AP South in PJM."
+  - name: Voltage Stability
+    aliases: [voltage collapse, voltage security]
+    definition: "The system's ability to hold acceptable voltages after a disturbance, whose failure is a progressive voltage collapse."
+  - name: Cascading Outage
+    aliases: [cascading failure]
+    definition: "An uncontrolled chain of element losses in which each failure overloads others."
+  - name: Black Start Service
+    aliases: [black start, blackstart, system restoration]
+    definition: "The ability of designated units to restart without grid power and re-energize the system after a blackout."
+
+  # Frequency and balancing control
+  - name: Grid Frequency
+    aliases: [system frequency, nominal frequency, 60 Hz]
+    definition: "The electrical speed shared by an interconnection, 60 Hz in North America, which falls when load exceeds generation and rises when generation exceeds load."
+  - name: Inertia
+    aliases: [system inertia, synchronous inertia, rotational inertia, stored kinetic energy]
+    definition: "Kinetic energy in synchronized rotating machines, which slows a frequency change after an imbalance but cannot stop or reverse it."
+  - name: Critical Inertia
+    aliases: [minimum inertia, critical inertia threshold]
+    definition: "The lowest inertia at which the system can lose its design contingency and still arrest frequency above the first load-shedding step."
+  - name: Rate of Change of Frequency
+    aliases: [RoCoF, ROCOF]
+    definition: "How fast frequency moves after an imbalance, in Hz per second, roughly the lost power times 60 Hz divided by twice the stored kinetic energy."
+  - name: Frequency Nadir
+    aliases: [Point C, frequency minimum]
+    definition: "The lowest frequency reached after a loss of supply, before response arrests the decline."
+  - name: Primary Frequency Response
+    aliases: [PFR, governor response, primary frequency control]
+    definition: "The automatic, local output change from governors and similar controls that arrests a frequency deviation within seconds."
+  - name: Governor Droop
+    aliases: [droop control, droop setting]
+    definition: "The setting that fixes how much a unit's output changes for a given frequency deviation."
+  - name: Fast Frequency Response
+    aliases: [FFR]
+    definition: "Power injected or load dropped within about a second of a frequency deviation, typically from inverters or interruptible load."
+  - name: Frequency Response Measure
+    aliases: [FRM]
+    definition: "A balancing authority's annual measure of delivered frequency response under BAL-003, in MW per 0.1 Hz."
+  - name: Interconnection Frequency Response Obligation
+    aliases: [IFRO, frequency response obligation, FRO]
+    definition: "The minimum frequency response an interconnection must hold, sized so a design loss is arrested above the first load-shedding step and allocated among balancing authorities."
+  - name: Resource Loss Protection Criteria
+    aliases: [RLPC, design contingency, design loss]
+    definition: "The loss of resources, generally the two largest or the largest N-2 remedial action scheme loss, used to size the frequency response obligation."
+  - name: Frequency Bias
+    aliases: [frequency bias setting, FBS]
+    definition: "The MW per 0.1 Hz term in the ACE equation that stops automatic generation control from undoing governor response to a distant imbalance."
+  - name: Area Control Error
+    aliases: [ACE, Reporting ACE]
+    definition: "A balancing authority's real-time imbalance in MW, computed from interchange error, frequency error times bias, and meter correction."
+  - name: Automatic Generation Control
+    aliases: [AGC]
+    definition: "The control system that sends setpoints to regulating resources every few seconds to drive area control error toward zero."
+  - name: Balancing Authority ACE Limit
+    aliases: [BAAL]
+    definition: "A frequency-dependent limit on a balancing authority's ACE that may not be exceeded for more than 30 consecutive clock-minutes under BAL-001-2."
+  - name: Underfrequency Load Shedding
+    aliases: [UFLS, under-frequency load shed]
+    definition: "Automatic disconnection of customers at preset frequencies, 59.5 Hz in most of the US and 59.3 Hz in Texas."
+  - name: Firm Load Shed
+    aliases: [load shed, rotating outage, rolling blackout, load dump]
+    definition: "Operator-ordered disconnection of firm customers to keep the system within limits."
+  - name: Energy Emergency Alert
+    aliases: [EEA, EEA 3]
+    definition: "NERC's three-level alert for energy shortfalls, in which level 3 means firm load interruption is imminent or under way."
+
+  # Reserves and ancillary services
+  - name: Operating Reserve
+    aliases: [operating reserves]
+    definition: "Generation or demand capability held back in real time to respond to imbalances and contingencies."
+  - name: Contingency Reserve
+    aliases: [contingency reserves]
+    definition: "Operating reserve held to replace supply lost in a contingency and restore ACE under BAL-002."
+  - name: Synchronized Reserve
+    aliases: [spinning reserve, spinning reserves, sync reserve]
+    definition: "Reserve from resources already synchronized to the grid that can deliver within 10 minutes."
+  - name: Non-Synchronized Reserve
+    aliases: [non-spinning reserve, non-spin, NSR]
+    definition: "Reserve from offline resources that can start and deliver within a set time, commonly 10 or 30 minutes."
+  - name: Primary Reserve
+    aliases: [PJM primary reserve, 10-minute reserve]
+    definition: "In PJM, the 10-minute reserve product made up of synchronized and non-synchronized capability, not to be confused with primary frequency response."
+  - name: Secondary Reserve
+    aliases: [secondary reserves]
+    definition: "In PJM, additional capability deliverable within 30 minutes, used with primary reserve to meet the 30-minute reserve requirement."
+  - name: Frequency Regulation
+    aliases: [regulation, regulation service, regulation up, regulation down]
+    definition: "The fast, automatic raising and lowering of output or load under AGC to follow minute-to-minute imbalance."
+  - name: Responsive Reserve Service
+    aliases: [RRS]
+    definition: "An ERCOT ancillary service that provides fast response to arrest frequency decline after a contingency."
+  - name: ERCOT Contingency Reserve Service
+    aliases: [ECRS]
+    definition: "An ERCOT ancillary service, introduced in June 2023, that holds capacity for contingency and net-load needs."
+  - name: Imbalance Reserve
+    aliases: [CAISO imbalance reserve]
+    definition: "A CAISO day-ahead product that procures upward and downward capability for uncertainty between the day-ahead and real-time markets."
+  - name: Operating Reserve Demand Curve
+    aliases: [ORDC]
+    definition: "An administrative curve that sets the price of reserves by how far available reserves fall below target."
+  - name: Ancillary Service Demand Curve
+    aliases: [ASDC]
+    definition: "ERCOT's administrative price curves for each ancillary service, which replaced the ORDC on Dec. 5, 2025."
+  - name: Real-Time Co-Optimization
+    aliases: [RTC, RTC+B]
+    definition: "Clearing energy and reserves together in real time so that capacity goes to whichever product is worth more."
+  - name: Reserve Penalty Factor
+    aliases: [reserve penalty, shortage penalty factor]
+    definition: "The administrative price, such as $850/MWh in PJM, above which the market engine stops buying a reserve product and lets it run short."
+
+  # Commitment, dispatch and price formation
+  - name: Security-Constrained Unit Commitment
+    aliases: [SCUC, unit commitment]
+    definition: "The optimization that decides which units run over a horizon at least cost while respecting unit parameters and transmission security."
+  - name: Security-Constrained Economic Dispatch
+    aliases: [SCED, economic dispatch]
+    definition: "The optimization that sets each online unit's output at least cost while respecting transmission limits, every five minutes in real time."
+  - name: Reliability Unit Commitment
+    aliases: [RUC, RAC, Reliability Assessment and Commitment]
+    definition: "A post-market commitment run that adds units when day-ahead results leave too little capacity for forecast load."
+  - name: Day-Ahead Market
+    aliases: [DAM, day-ahead energy market]
+    definition: "The forward market that clears the day before delivery and sets financially binding schedules and prices."
+  - name: Real-Time Market
+    aliases: [RTM, balancing market, real-time energy market]
+    definition: "The spot market that dispatches the system and settles deviations from day-ahead positions."
+  - name: Two-Settlement System
+    aliases: [two settlement, two-settlement]
+    definition: "The design in which day-ahead positions settle at day-ahead prices and deviations settle at real-time prices."
+  - name: Pricing Run
+    aliases: [LPC pricing run, price run]
+    definition: "The separate optimization pass in PJM that computes prices after the dispatch run sets schedules."
+  - name: Locational Marginal Pricing
+    aliases: [LMP, nodal pricing, locational marginal price]
+    definition: "Pricing energy at each bus by the marginal cost of serving one more MWh there, made up of energy, congestion and loss components."
+  - name: System Energy Price
+    aliases: [energy component, marginal energy component, MEC]
+    definition: "The component of LMP common to all buses, the cost of the next MWh ignoring congestion and losses."
+  - name: Marginal Congestion Component
+    aliases: [congestion component, congestion price, MCC]
+    definition: "The component of LMP that reflects binding transmission constraints, equal to distribution factors times shadow prices."
+  - name: Marginal Loss Component
+    aliases: [loss component, loss price, marginal loss price, MLC]
+    definition: "The component of LMP that reflects the change in system losses from serving one more MWh at a bus."
+  - name: Transmission Congestion
+    aliases: [congestion, binding constraint]
+    definition: "The condition in which a transmission limit forces dearer generation to run in place of cheaper generation."
+  - name: Shadow Price
+    aliases: [constraint shadow price, constraint marginal value]
+    definition: "The change in total production cost from relaxing a binding constraint by 1 MW."
+  - name: Transmission Constraint Penalty Factor
+    aliases: [penalty factor, TCPF, constraint penalty factor]
+    definition: "The cap on what the market engine will spend to control a constraint, which sets the shadow price when dispatch cannot relieve it."
+  - name: Congestion Revenue
+    aliases: [congestion rent, merchandising surplus]
+    definition: "The difference between what load pays and what generators receive at nodal prices, equal to shadow prices times constraint flows."
+  - name: Financial Transmission Right
+    aliases: [FTR, TCC, transmission congestion contract]
+    definition: "A financial contract that pays the holder the congestion price difference between two points."
+  - name: Auction Revenue Right
+    aliases: [ARR]
+    definition: "A PJM entitlement that returns FTR auction revenue to load."
+  - name: Uplift
+    aliases: [operating reserve credit, energy uplift]
+    definition: "A payment outside the energy price that covers a unit's offered costs when market revenue falls short, charged across the market."
+  - name: Scarcity Pricing
+    aliases: [shortage pricing]
+    definition: "Administrative price adders that raise energy and reserve prices when reserves fall short of requirements."
+
+  # Merit order and fuel economics
+  - name: Merit Order
+    aliases: [supply stack, dispatch stack, bid stack]
+    definition: "The ranking of generation by short-run cost, which determines dispatch order and the marginal unit."
+  - name: Marginal Unit
+    aliases: [marginal resource, price-setting unit, marginal generator]
+    definition: "The resource whose output would change to serve the next MWh and whose offer therefore sets the price."
+  - name: Heat Rate
+    aliases: [Btu/kWh, tested heat rate]
+    definition: "The fuel energy a plant burns per unit of electricity, in Btu per kWh or MMBtu per MWh."
+  - name: Implied Heat Rate
+    aliases: [market implied heat rate]
+    definition: "The power price divided by the gas price, which gives the efficiency at which a gas unit would break even on fuel."
+  - name: Spark Spread
+    aliases: [clean spark spread]
+    definition: "The power price minus heat rate times gas price, a gas plant's gross fuel margin."
+  - name: Dark Spread
+    aliases: [clean dark spread]
+    definition: "The power price minus heat rate times coal price, a coal plant's gross fuel margin."
+  - name: Coal-Gas Switching
+    aliases: [fuel switching, gas-coal switching, coal-to-gas switching]
+    definition: "The shift in dispatch between coal and gas units as their relative fuel costs cross."
+  - name: Inframarginal Rent
+    aliases: [infra-marginal rent, energy margin]
+    definition: "The margin earned by a unit whose cost sits below the clearing price."
+
+  # Load shape and availability
+  - name: Net Load
+    aliases: [net peak, net-load peak, net demand]
+    definition: "Load minus wind and solar output, the demand that dispatchable resources must serve."
+  - name: Duck Curve
+    aliases: [belly of the duck]
+    definition: "The daily net-load shape with a midday trough from solar and a steep evening ramp."
+  - name: Load Factor
+    aliases: [LF]
+    definition: "Average load divided by peak load over a period."
+  - name: Planning Reserve Margin
+    aliases: [reserve margin, PRM, installed reserve margin, IRM]
+    definition: "Capacity above forecast peak, as a percent of peak, that planners target years ahead."
+  - name: Nameplate Capacity
+    aliases: [nameplate, installed capacity]
+    definition: "A resource's rated maximum output, which can far exceed what it delivers at peak."
+  - name: Forced Outage Rate
+    aliases: [EFOR, WEFOR, equivalent forced outage rate, weighted equivalent forced outage rate]
+    definition: "The share of time a unit is unavailable from unplanned failures, with NERC's WEFOR weighting by unit size."
+  - name: Planned Outage
+    aliases: [maintenance outage, scheduled outage]
+    definition: "A scheduled removal of generation or transmission from service, usually in shoulder months."
+
+  # Inverters and new load behavior
+  - name: Inverter-Based Resource
+    aliases: [IBR, inverter-based resources]
+    definition: "A resource such as wind, solar or a battery that connects through power electronics rather than a synchronous machine."
+  - name: Grid-Following Inverter
+    aliases: [GFL]
+    definition: "An inverter that synchronizes to an existing voltage waveform and injects current against it."
+  - name: Grid-Forming Inverter
+    aliases: [GFM, grid-forming, advanced grid support]
+    definition: "An inverter controlled to set its own voltage and frequency reference instead of following the grid's."
+  - name: Virtual Inertia
+    aliases: [synthetic inertia]
+    definition: "Inverter control that mimics inertial response, at the opportunity cost of holding power back."
+  - name: Ride-Through
+    aliases: [voltage ride-through, frequency ride-through]
+    definition: "A resource's or load's ability to stay connected and keep operating through a voltage or frequency disturbance."
+  - name: Sub-Synchronous Oscillation
+    aliases: [SSO]
+    definition: "A power system oscillation below 60 Hz, which can trip inverter plants on protection."
+  - name: Common-Mode Tripping
+    aliases: [common-mode failure]
+    definition: "Many plants dropping at once for one shared cause, such as the same protection setting."
+  - name: Computational Load
+    aliases: [data center load, large computational load]
+    definition: "Demand from servers, storage and networking equipment, including data center and crypto sites."
+  - name: Large Load Loss Event
+    aliases: [voltage-sensitive load reduction, data center trip, load-loss event]
+    definition: "A sudden drop in load, typically data centers moving to backup power after a fault, that pushes frequency and voltage up."
+
+entities:
+  # Markets, grids and benchmarks
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM, PJM RTO]
+    note: "The largest US RTO and the 2026 stress case, with record load, emergency procedures and capacity auctions clearing at the cap."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Central US RTO where coal beat gas during Winter Storm Fern and where DOE's Campbell orders apply."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "The one RTO that is also its own interconnection and balancing authority, and the test bed for co-optimization, batteries and large-load ride-through."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "The high-solar, high-battery market and operator of EDAM, flagged as a low-inertia subregion in Oak Ridge work."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Central US RTO that set a 58.0 GW record in 2026 and expanded into the West in April 2026."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    note: "New York's ISO, where small-scale solar visibly reshapes spring load."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "New England's ISO, where petroleum led the mix for parts of Winter Storm Fern."
+  - name: Extended Day-Ahead Market
+    kind: market
+    aliases: [EDAM]
+    note: "CAISO's western day-ahead market, live May 1, 2026 with PacifiCorp and joined by Portland General Electric on Oct. 1, 2026."
+  - name: Markets+
+    kind: market
+    aliases: [Markets Plus]
+    note: "SPP's rival western day-ahead market, due in 2027."
+  - name: Eastern Interconnection
+    kind: market
+    aliases: [EI]
+    note: "The largest US synchronous grid, with 606,718 MW of summed BA peak in NERC's 2026 allocation."
+  - name: Western Interconnection
+    kind: market
+    aliases: [WI]
+    note: "The western synchronous grid, with 189,584 MW of summed BA peak and the largest frequency response obligation."
+  - name: Texas Interconnection
+    kind: market
+    aliases: [TI, ERCOT Interconnection]
+    note: "ERCOT's own synchronous grid, with a -459 MW/0.1 Hz frequency response obligation."
+  - name: Québec Interconnection
+    kind: market
+    aliases: [QI, Quebec Interconnection]
+    note: "NERC's fourth interconnection, whose inertia metric is rated Actionable because of low hydro."
+  - name: PJM Western Hub
+    kind: market
+    aliases: [PJM West, West Hub]
+    note: "PJM's main trading hub, forecast at $84.95/MWh for 2026 by EIA."
+  - name: ERCOT North Hub
+    kind: market
+    aliases: [ERCOT North]
+    note: "Texas benchmark hub, forecast at $33.68/MWh for 2026 by EIA."
+  - name: Mid-Columbia
+    kind: market
+    aliases: [Mid-C, Mid-Columbia Hub]
+    note: "Pacific Northwest power benchmark in EIA's hub table."
+  - name: Palo Verde
+    kind: market
+    aliases: [Palo Verde Hub]
+    note: "Desert Southwest power benchmark in EIA's hub table."
+  - name: Henry Hub
+    kind: market
+    aliases: [HH]
+    note: "US gas benchmark that anchors the marginal cost of power in most hours."
+
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates wholesale markets and transmission and approves NERC standards."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy, Energy Department]
+    note: "Holds Federal Power Act Section 202(c) emergency authority, used more than 40 times since May 2025."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA, US Energy Information Administration]
+    note: "Publisher of the STEO, EIA-930, EIA-860M and most public series used in this pillar."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "ERCOT's regulator, which approves its market and reliability rule changes."
+  - name: Bonneville Power Administration
+    kind: agency
+    aliases: [BPA]
+    note: "Federal hydro marketer and inertia-rich balancing authority from which CAISO buys frequency response."
+
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC, Electric Reliability Organization, ERO]
+    note: "Writes and enforces reliability standards subject to FERC approval, and publishes the LTRA and State of Reliability."
+  - name: Midwest Reliability Organization
+    kind: organization
+    aliases: [MRO]
+    note: "One of NERC's six Regional Entities."
+  - name: Northeast Power Coordinating Council
+    kind: organization
+    aliases: [NPCC]
+    note: "One of NERC's six Regional Entities."
+  - name: ReliabilityFirst
+    kind: organization
+    aliases: [RF, ReliabilityFirst Corporation]
+    note: "NERC Regional Entity whose criteria PJM's contingency reserves must satisfy."
+  - name: SERC Reliability Corporation
+    kind: organization
+    aliases: [SERC]
+    note: "One of NERC's six Regional Entities."
+  - name: Texas Reliability Entity
+    kind: organization
+    aliases: [Texas RE]
+    note: "NERC Regional Entity for Texas."
+  - name: Western Electricity Coordinating Council
+    kind: organization
+    aliases: [WECC]
+    note: "NERC Regional Entity for the Western Interconnection."
+  - name: European Network of Transmission System Operators for Electricity
+    kind: organization
+    aliases: [ENTSO-E]
+    note: "Author of the final report on the Iberian blackout."
+  - name: National Laboratory of the Rockies
+    kind: organization
+    aliases: [NLR, NREL, National Renewable Energy Laboratory]
+    note: "Publisher, as NREL, of the standard primer on inertia."
+  - name: Oak Ridge National Laboratory
+    kind: organization
+    aliases: [ORNL, Oak Ridge]
+    note: "Source of 2026 inertia findings for ERCOT and CAISO, known here only through a trade summary."
+  - name: National Hydropower Association
+    kind: organization
+    aliases: [NHA]
+    note: "Trade group whose meeting summary carries the Oak Ridge inertia findings."
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "Investor-owned utility trade group that publishes the industry capex series."
+  - name: Ember
+    kind: organization
+    aliases: []
+    note: "Think tank estimating that only about 3% of global data center capacity can shift load by 2030."
+
+  # Companies
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor, PJM IMM, Independent Market Monitor for PJM]
+    note: "PJM's independent market monitor, source of the cost ledger and the penalty-factor challenge."
+  - name: Potomac Economics
+    kind: company
+    aliases: []
+    note: "Market monitor behind the ERCOT State of the Market reports."
+  - name: Grid Strategies
+    kind: company
+    aliases: []
+    note: "Consultancy whose critique of NERC's long-term assessment anchors the skeptic case."
+  - name: Consumers Energy
+    kind: company
+    aliases: [CMS Energy]
+    note: "Owner of the Campbell coal plant, held open by DOE orders."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "PJM generator and co-sponsor of a $420/MW-day backstop proposal."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "Generator, co-sponsor of a PJM backstop proposal and owner of Moss Landing."
+  - name: PacifiCorp
+    kind: company
+    aliases: []
+    note: "First EDAM participant, live May 1, 2026."
+  - name: Portland General Electric
+    kind: company
+    aliases: [PGE, Portland General]
+    note: "Second EDAM participant, live Oct. 1, 2026."
+  - name: ENGIE
+    kind: company
+    aliases: []
+    note: "Developer of the two batteries in PJM's first Expedited Interconnection Track cohort."
+  - name: Plus Power
+    kind: company
+    aliases: []
+    note: "Battery developer that asked ERCOT to limit its grid-forming rule."
+  - name: Google
+    kind: company
+    aliases: []
+    note: "Raised a PJM virtual power plant plan tenfold in October 2026."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Large PJM utility and transmission owner raising capital plans on load growth."
+
+  # People
+  - name: Laura Swett
+    kind: person
+    aliases: [Chairman Swett]
+    note: "FERC Chairman."
+  - name: Jim Robb
+    kind: person
+    aliases: [James Robb]
+    note: "NERC President and CEO, and the voice of the thermal-first reliability case."
+  - name: Michael Goggin
+    kind: person
+    aliases: []
+    note: "Grid Strategies analyst and the voice of the diversity-first reliability case."
+  - name: Chris Wright
+    kind: person
+    aliases: [Secretary Wright]
+    note: "US Energy Secretary who issues the Section 202(c) orders."
+  - name: Greg Abbott
+    kind: person
+    aliases: [Gov. Abbott]
+    note: "Texas governor who ordered the audit of ERCOT's large-load queue on Aug. 3, 2026."
+  - name: William Hogan
+    kind: person
+    aliases: [William W. Hogan]
+    note: "Author of the contract networks paper that underpins LMP and FTRs."
+  - name: Fred Schweppe
+    kind: person
+    aliases: [Fred C. Schweppe]
+    note: "Lead author of Spot Pricing of Electricity, the origin of nodal pricing."
+  - name: Steven Stoft
+    kind: person
+    aliases: []
+    note: "Author of Power System Economics, the standard text on market design."
+
+  # Laws, orders, rules and cases
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute behind FERC's wholesale authority and DOE's emergency orders."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [Section 202(c), 202(c), 202(c) order]
+    note: "DOE's emergency authority, read narrowly by the D.C. Circuit on Sept. 11, 2026."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [Section 205, FPA 205]
+    note: "How utilities and RTOs file rate and tariff changes at FERC."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [Section 206, FPA 206]
+    note: "How FERC finds an existing rate unjust and orders a change, the basis of the June 2026 show-cause orders."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [People of the State of Michigan v. DOE, Michigan v. DOE, No. 25-1159]
+    note: "D.C. Circuit decision of Sept. 11, 2026 vacating DOE's first Campbell order."
+  - name: FERC Order 901
+    kind: law
+    aliases: [Order 901]
+    note: "Directs NERC to write reliability standards for inverter-based resources in milestones."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [FERC Large Load Show Cause Orders, show-cause orders, EL26-67]
+    note: "Six tailored Section 206 orders of June 18, 2026 that change no tariff yet."
+  - name: Large Load Interconnection Rulemaking
+    kind: law
+    aliases: [RM26-4, FERC Docket RM26-4, large load rulemaking]
+    note: "The large-load interconnection docket that followed DOE's Oct. 23, 2025 proposal."
+  - name: NERC Standard BAL-001-2
+    kind: law
+    aliases: [BAL-001-2, BAL-001]
+    note: "Real power balancing control performance, including the 30-minute BAAL rule."
+  - name: NERC Standard BAL-002-3
+    kind: law
+    aliases: [BAL-002-3, BAL-002]
+    note: "Contingency reserve and ACE recovery after a reportable event."
+  - name: NERC Standard BAL-003-2
+    kind: law
+    aliases: [BAL-003-2, BAL-003]
+    note: "Frequency response and frequency bias settings."
+  - name: NERC Standard PRC-006-5
+    kind: law
+    aliases: [PRC-006-5, PRC-006]
+    note: "Underfrequency load shedding program design."
+  - name: NERC Standard PRC-029-1
+    kind: law
+    aliases: [PRC-029-1, PRC-029]
+    note: "Frequency and voltage ride-through for inverter-based resources."
+  - name: NERC Standard TPL-001-5.1
+    kind: law
+    aliases: [TPL-001-5.1, TPL-001]
+    note: "Transmission planning performance requirements, including single-contingency tests."
+  - name: NERC Standard CLO-001-1
+    kind: law
+    aliases: [CLO-001-1, CLO-001]
+    note: "Interconnection studies, commissioning and planning data for computational loads, adopted by NERC's board Oct. 26, 2026 and not yet FERC-approved."
+  - name: NERC Standard CLO-002-1
+    kind: law
+    aliases: [CLO-002-1, CLO-002]
+    note: "Operational data, communications and operating instructions for computational loads, not yet FERC-approved."
+  - name: NERC Standard CLO-003-1
+    kind: law
+    aliases: [CLO-003-1, CLO-003]
+    note: "Protection coordination and disturbance monitoring for computational loads, not yet FERC-approved."
+  - name: NOGRR272
+    kind: law
+    aliases: [Nodal Operating Guide Revision Request 272]
+    note: "ERCOT rule requiring new batteries with agreements on or after Apr. 1, 2026 to demonstrate grid-forming capability."
+  - name: NOGRR282
+    kind: law
+    aliases: [Nodal Operating Guide Revision Request 282]
+    note: "ERCOT large-load ride-through requirements, effective Aug. 1, 2026."
+  - name: Reliability Backstop Procurement
+    kind: law
+    aliases: [PJM Reliability Backstop Procurement, RBP, ER26-3380]
+    note: "One-time PJM procurement accepted and suspended by FERC on Sept. 29, 2026, now targeted to open Mar. 1, 2027."
+  - name: Interim Resource Adequacy Service
+    kind: law
+    aliases: [IRAS, ER26-3515]
+    note: "PJM proposal rejected by FERC on Oct. 9, 2026 for reaching into retail curtailment."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "Senate permitting bill that would make data centers pay for new lines and existing grid use, with a vote set for Nov. 9, 2026."
+
+  # Events
+  - name: Northeast Blackout of 2003
+    kind: event
+    aliases: [2003 blackout, August 2003 blackout]
+    note: "The cascade of Aug. 14, 2003 that led to mandatory US reliability standards."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "February 2021 storm that dominates NERC's 2021 total of 71 hours of load shed."
+  - name: Winter Storm Elliott
+    kind: event
+    aliases: [Elliott]
+    note: "December 2022 storm and a benchmark for generator outage rates."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "Late January 2026 storm that took PJM day-ahead LMP to an average of $362/MWh and produced $805 million of uplift in 10 days."
+  - name: Iberian Blackout
+    kind: event
+    aliases: [April 28 2025 blackout, Spain blackout]
+    note: "Apr. 28, 2025 collapse in Spain and Portugal whose final report centers on voltage control and cascading disconnections."
+  - name: July 2024 Data Center Load Loss
+    kind: event
+    aliases: [July 10 2024 event]
+    note: "A 230 kV fault sent about 1,500 MW of data centers to backup, the event behind NERC's incident review."
+  - name: July 2026 PJM Large Load Event
+    kind: event
+    aliases: [July 22 2026 event]
+    note: "About 3,900 MW of large loads moved to backup on July 22, 2026, causing concerning voltage fluctuations."
+  - name: October 2026 PJM Emergency
+    kind: event
+    aliases: [October 2026 heat event]
+    note: "On Oct. 13-14, 2026 PJM ran emergency procedures with more than 61,000 MW out."
+  - name: Moss Landing Battery Fire
+    kind: event
+    aliases: [Moss Landing fire]
+    note: "January 2025 fire that destroyed a 300 MW plant, followed by a new fire on Sept. 18, 2026 during decommissioning."

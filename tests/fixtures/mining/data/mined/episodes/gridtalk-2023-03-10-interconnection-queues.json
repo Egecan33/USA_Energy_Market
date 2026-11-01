@@ -1,0 +1,58 @@
+{
+  "episode_id": "gridtalk-2023-03-10-interconnection-queues",
+  "one_liner": "How cluster studies and firm deadlines are meant to clear the queue.",
+  "summary": "Queues for new generation have grown because each project has traditionally been studied one at a time, which leaves every later request waiting on the outcome of the one before it. Ben Okafor explains how the new federal order moves the whole industry toward cluster studies with firm deadlines, higher deposits and penalties for delay. The host presses on whether developers will accept the larger deposits, and Okafor argues that serious developers will welcome them because speculative requests will finally leave the line. The discussion then turns to timing. Okafor expects the backlog to shrink noticeably within five years, but he warns that the real constraint will move from the study process to the supply of transformers and to the pace of building new transmission, so the reform alone cannot solve the whole problem of connecting new supply.",
+  "why_it_matters": "The queue decides how fast any new generation can actually reach the grid.",
+  "signal": 3,
+  "pillars": ["transmission-interconnection"],
+  "guests": [{"name": "Ben Okafor", "role": null, "org": null}],
+  "sections": [
+    {"at": "p0001", "title": "Introduction", "summary": "The host opens the show."}
+  ],
+  "claims": [
+    {
+      "text": "Order 2023 moves interconnection to cluster studies with firm deadlines.",
+      "kind": "fact",
+      "speaker": "Ben Okafor",
+      "at": "p0004",
+      "quote": "Order 2023 moves the industry to cluster studies with firm deadlines",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [],
+  "mental_models": [
+    {
+      "name": "Serial study trap",
+      "explanation": "Studying one project at a time makes every request wait on the last.",
+      "speaker": "Ben Okafor",
+      "at": "p0002"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The interconnection backlog will shrink noticeably within five years.",
+      "speaker": "Ben Okafor",
+      "at": "p0008",
+      "quote": "Expect the backlog to shrink noticeably within five years",
+      "deadline": "2028"
+    }
+  ],
+  "disagreements": [],
+  "concepts": ["Interconnection Queue"],
+  "new_concepts": [
+    {
+      "name": "capacity shortfall premium",
+      "definition": "A premium paid when too little capacity clears.",
+      "aliases": ["short premium"]
+    },
+    {
+      "name": "Readiness Deposit",
+      "definition": "Money a developer posts to hold a place in the study cluster.",
+      "aliases": []
+    }
+  ],
+  "entities": [],
+  "references": [],
+  "open_questions": ["Will transformers become the next bottleneck?"]
+}

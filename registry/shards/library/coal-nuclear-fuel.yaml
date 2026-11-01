@@ -1,0 +1,788 @@
+papers:
+  - id: deffeyes1980world
+    title: "World Uranium Resources"
+    authors: [Kenneth S. Deffeyes, Ian D. MacGregor]
+    year: 1980
+    venue: "Scientific American"
+    doi: "10.1038/scientificamerican0180-66"
+    url: "https://doi.org/10.1038/scientificamerican0180-66"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Classic argument that recoverable uranium grows sharply as mined ore grades fall, the starting point for treating uranium limits as an economic question rather than a geological one."
+  - id: joskow1985vertical
+    title: "Vertical Integration and Long-term Contracts: The Case of Coal-burning Electric Generating Plants"
+    authors: [Paul L. Joskow]
+    year: 1985
+    venue: "The Journal of Law, Economics, and Organization"
+    doi: "10.1093/oxfordjournals.jleo.a036889"
+    url: "https://doi.org/10.1093/oxfordjournals.jleo.a036889"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Foundational study of why coal plants rely on vertical integration and long-term contracts with mines, which still explains how mine-mouth and captive supply are organized."
+  - id: slovic1991perceived
+    title: "Perceived Risk, Trust, and the Politics of Nuclear Waste"
+    authors: [Paul Slovic, James H. Flynn, Mark Layman]
+    year: 1991
+    venue: "Science"
+    doi: "10.1126/science.254.5038.1603"
+    url: "https://doi.org/10.1126/science.254.5038.1603"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Landmark study of public opposition to a Nevada repository, showing how perceived risk and lost trust can defeat a siting program whatever its technical merits."
+  - id: ellerman1998declining
+    title: "The Declining Trend in Sulfur Dioxide Emissions: Implications for Allowance Prices"
+    authors: [A. Denny Ellerman, Juan-Pablo Montero]
+    year: 1998
+    venue: "Journal of Environmental Economics and Management"
+    doi: "10.1006/jeem.1998.1033"
+    url: "https://doi.org/10.1006/jeem.1998.1033"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Shows that cheaper rail delivery of low-sulfur Powder River Basin coal drove much of the fall in SO2 emissions, the core result on how rail rates reshaped US coal geography."
+  - id: mudd2001critical
+    title: "Critical review of acid in situ leach uranium mining: 1. USA and Australia"
+    authors: [Gavin M. Mudd]
+    year: 2001
+    venue: "Environmental Geology"
+    doi: "10.1007/s002540100406"
+    url: "https://doi.org/10.1007/s002540100406"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Standard critical review of acid in situ leach mining in the USA and Australia, useful background on in situ extraction and its groundwater questions now that most producing US uranium facilities use it."
+  - id: alvarez2003reducing
+    title: "Reducing the Hazards from Stored Spent Power-Reactor Fuel in the United States"
+    authors: [Robert Alvarez, Jan Beyea, Klaus Janberg, Jungmin Kang, Ed Lyman, Allison Macfarlane, Gordon Thompson, Frank N. von Hippel]
+    year: 2003
+    venue: "Science & Global Security"
+    doi: "10.1080/08929880309006"
+    url: "https://doi.org/10.1080/08929880309006"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Argued that densely packed US spent fuel pools carry a serious fire risk and that older fuel should move to dry casks, opening the debate that still shapes on-site storage policy."
+  - id: black2005economic
+    title: "The Economic Impact of the Coal Boom and Bust"
+    authors: [Dan Black, Terra McKinnish, Seth Sanders]
+    year: 2005
+    venue: "The Economic Journal"
+    doi: "10.1111/j.1468-0297.2005.00996.x"
+    url: "https://doi.org/10.1111/j.1468-0297.2005.00996.x"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Uses the 1970s coal boom and 1980s bust to estimate local labor market spillovers in Kentucky, Ohio, Pennsylvania and West Virginia, the standard reference for what coal cycles do to coal counties."
+  - id: bunn2005economics
+    title: "The Economics of Reprocessing versus Direct Disposal of Spent Nuclear Fuel"
+    authors: [Matthew Bunn, John P. Holdren, Steve Fetter, Bob van der Zwaan]
+    year: 2005
+    venue: "Nuclear Technology"
+    doi: "10.13182/nt05-a3618"
+    url: "https://doi.org/10.13182/nt05-a3618"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Estimates the uranium price at which reprocessing and recycling would beat direct disposal, the benchmark cost comparison for any US debate over closing the fuel cycle."
+  - id: busse2007market
+    title: "Market effects of environmental regulation: coal, railroads, and the 1990 Clean Air Act"
+    authors: [Meghan R. Busse, Nathaniel O. Keohane]
+    year: 2007
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.0741-6261.2007.00130.x"
+    url: "https://doi.org/10.1111/j.0741-6261.2007.00130.x"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Finds that the two railroads carrying low-sulfur coal could price discriminate by regulation and location under the SO2 trading program, the classic evidence of rail market power in delivered coal prices."
+  - id: glaser2008characteristics
+    title: "Characteristics of the Gas Centrifuge for Uranium Enrichment and Their Relevance for Nuclear Weapon Proliferation"
+    authors: [Alexander Glaser]
+    year: 2008
+    venue: "Science & Global Security"
+    doi: "10.1080/08929880802335998"
+    url: "https://doi.org/10.1080/08929880802335998"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Open analytical model of gas centrifuge performance that works through design, cascade and breakout scenarios, the standard public reference on how enrichment plants behave."
+  - id: ewing2009nuclear
+    title: "Nuclear Waste Management in the United States—Starting Over"
+    authors: [Rodney C. Ewing, Frank N. von Hippel]
+    year: 2009
+    venue: "Science"
+    doi: "10.1126/science.1174594"
+    url: "https://doi.org/10.1126/science.1174594"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Policy reset written as Yucca Mountain stalled, making the case that the US had to rethink how it stores and disposes of spent fuel and waste."
+  - id: rothwell2009market
+    title: "Market Power in Uranium Enrichment"
+    authors: [Geoffrey Rothwell]
+    year: 2009
+    venue: "Science & Global Security"
+    doi: "10.1080/08929880903423586"
+    url: "https://doi.org/10.1080/08929880903423586"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Shows how nonproliferation barriers and increasing returns to scale let four firms dominate enrichment, the baseline for thinking about SWU pricing and new Western capacity."
+  - id: palmer2010mountaintop
+    title: "Mountaintop Mining Consequences"
+    authors: [M. A. Palmer, E. S. Bernhardt, W. H. Schlesinger, K. N. Eshleman, E. Foufoula-Georgiou, M. S. Hendryx, A. D. Lemly, G. E. Likens, O. L. Loucks, M. E. Power, P. S. White, P. R. Wilcock]
+    year: 2010
+    venue: "Science"
+    doi: "10.1126/science.1180543"
+    url: "https://doi.org/10.1126/science.1180543"
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Science review finding severe and lasting environmental damage from mountaintop mining with valley fills, the key reference on the limits to surface mining in central Appalachia."
+  - id: haftendorn2010modeling
+    title: "Modeling and Analysis of the International Steam Coal Trade"
+    authors: [Clemens Haftendorn, Franziska Holz]
+    year: 2010
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol31-no4-10"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol31-no4-10"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Partial-equilibrium models of the global steam coal trade and its market structure, a template for analyzing how thermal coal exporters compete."
+  - id: epstein2011full
+    title: "Full cost accounting for the life cycle of coal"
+    authors: [Paul R. Epstein, Jonathan J. Buonocore, Kevin Eckerle, Michael Hendryx, Benjamin M. Stout III, Richard Heinberg, Richard W. Clapp, Beverly May, Nancy L. Reinhart, Melissa M. Ahern, Samir K. Doshi, Leslie Glustrom]
+    year: 2011
+    venue: "Annals of the New York Academy of Sciences"
+    doi: "10.1111/j.1749-6632.2010.05890.x"
+    url: "https://doi.org/10.1111/j.1749-6632.2010.05890.x"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Estimates coal's life-cycle externalities at a third to over one-half of a trillion dollars a year, a widely cited and debated full-cost figure used in retirement and regulatory arguments."
+  - id: milici2013coal
+    title: "Coal resources, reserves and peak coal production in the United States"
+    authors: [Robert C. Milici, Romeo M. Flores, Gary D. Stricker]
+    year: 2013
+    venue: "International Journal of Coal Geology"
+    doi: "10.1016/j.coal.2012.10.002"
+    url: "https://doi.org/10.1016/j.coal.2012.10.002"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Assessment of US coal resources, reserves and peak production, linking geological tonnage to what can actually be mined."
+  - id: truby2013strategic
+    title: "Strategic behaviour in international metallurgical coal markets"
+    authors: [Johannes Trüby]
+    year: 2013
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2012.12.006"
+    url: "https://doi.org/10.1016/j.eneco.2012.12.006"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Models strategic behaviour among seaborne metallurgical coal exporters, useful background for the export market that matters most to Appalachian producers."
+  - id: mudd2014future
+    title: "The future of Yellowcake: A global assessment of uranium resources and mining"
+    authors: [Gavin M. Mudd]
+    year: 2014
+    venue: "Science of The Total Environment"
+    doi: "10.1016/j.scitotenv.2013.11.070"
+    url: "https://doi.org/10.1016/j.scitotenv.2013.11.070"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Global assessment of uranium resources and mining, a useful independent check on the tonnage and ore-grade picture in the Red Book."
+  - id: rooney2015dynamic
+    title: "A dynamic model of the global uranium market and the nuclear fuel cycle"
+    authors: [Matthew Rooney, William J. Nuttall, Nikolaos Kazantzis]
+    year: 2015
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2014.11.003"
+    url: "https://doi.org/10.1016/j.resourpol.2014.11.003"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "One of few formal models tying uranium market dynamics to the rest of the fuel cycle, a template for price and supply scenario work."
+  - id: cicala2015when
+    title: "When Does Regulation Distort Costs? Lessons from Fuel Procurement in US Electricity Generation"
+    authors: [Steve Cicala]
+    year: 2015
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20131377"
+    url: "https://doi.org/10.1257/aer.20131377"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Shows that plants leaving cost-of-service regulation paid substantially less for coal, evidence that procurement incentives shape delivered fuel costs."
+  - id: ewing2015long
+    title: "Long-term storage of spent nuclear fuel"
+    authors: [Rodney C. Ewing]
+    year: 2015
+    venue: "Nature Materials"
+    doi: "10.1038/nmat4226"
+    url: "https://doi.org/10.1038/nmat4226"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Materials science account of how spent fuel behaves over very long timescales, essential reading now that extended on-site storage is the de facto US policy."
+  - id: monnet2017long
+    title: "Long-term availability of global uranium resources"
+    authors: [Antoine Monnet, Sophie Gabriel, Jacques Percebois]
+    year: 2017
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2017.07.008"
+    url: "https://doi.org/10.1016/j.resourpol.2017.07.008"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Long-run assessment of global uranium availability, a natural academic companion to the Red Book's resource tables."
+  - id: fell2018fall
+    title: "The Fall of Coal: Joint Impacts of Fuel Prices and Renewables on Generation and Emissions"
+    authors: [Harrison Fell, Daniel T. Kaffine]
+    year: 2018
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20150321"
+    url: "https://doi.org/10.1257/pol.20150321"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Uses daily unit-level data to show that low gas prices and wind interact in displacing coal, helping explain the 25 percent fall in US coal generation after 2007."
+  - id: linn2019roles
+    title: "The roles of energy markets and environmental regulation in reducing coal-fired plant profits and electricity sector emissions"
+    authors: [Joshua Linn, Kristen McCormack]
+    year: 2019
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/1756-2171.12294"
+    url: "https://doi.org/10.1111/1756-2171.12294"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Finds that electricity consumption and natural gas prices explain nearly all the decline in coal plant profits and the resulting retirements, while environmental regulations had little effect."
+  - id: considine2019market
+    title: "The market impacts of US uranium import quotas"
+    authors: [Timothy J. Considine]
+    year: 2019
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2019.101445"
+    url: "https://doi.org/10.1016/j.resourpol.2019.101445"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Estimates the market effects of US uranium import quotas, a useful precedent for reading the Russian ban and any further trade protection for domestic miners."
+  - id: shawhan2019costs
+    title: "Costs and benefits of saving unprofitable generators: A simulation case study for US coal and nuclear power plants"
+    authors: [Daniel L. Shawhan, Paul D. Picciano]
+    year: 2019
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2018.07.040"
+    url: "https://doi.org/10.1016/j.enpol.2018.07.040"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Simulates the costs and benefits of keeping unprofitable coal and nuclear plants running, the most direct peer-reviewed test of the case for federal rescue."
+  - id: coglianese2020effects
+    title: "The Effects of Fuel Prices, Environmental Regulations, and Other Factors on U.S. Coal Production, 2008-2016"
+    authors: [John Coglianese, Todd D. Gerarden, James H. Stock]
+    year: 2020
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.41.1.jcog"
+    url: "https://doi.org/10.5547/01956574.41.1.jcog"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Attributes 92 percent of the 2008 to 2016 decline in US coal production to gas prices falling relative to coal and 6 percent to environmental regulation, the standard decomposition."
+  - id: gerarden2020federal
+    title: "Federal Coal Program Reform, the Clean Power Plan, and the Interaction of Upstream and Downstream Climate Policies"
+    authors: [Todd D. Gerarden, W. Spencer Reeder, James H. Stock]
+    year: 2020
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20160246"
+    url: "https://doi.org/10.1257/pol.20160246"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Finds that a carbon surcharge on federal coal royalties at the social cost of carbon would deliver three-quarters of the emissions cuts projected for the Clean Power Plan, the key study of federal coal supply policy."
+  - id: krall2022nuclear
+    title: "Nuclear waste from small modular reactors"
+    authors: [Lindsay M. Krall, Allison M. Macfarlane, Rodney C. Ewing]
+    year: 2022
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2111833119"
+    url: "https://doi.org/10.1073/pnas.2111833119"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Compares three SMR designs with a large PWR and finds they would increase the volume of nuclear waste needing management and disposal by factors of 2 to 30, a necessary check on back-end claims for advanced reactors."
+  - id: carlson2022implications
+    title: "Implications of HALEU fuel on the design of SMRs and micro-reactors"
+    authors: [Liam Carlson, James Miller, Zeyun Wu]
+    year: 2022
+    venue: "Nuclear Engineering and Design"
+    doi: "10.1016/j.nucengdes.2022.111648"
+    url: "https://doi.org/10.1016/j.nucengdes.2022.111648"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Reviews how HALEU changes SMR and microreactor design, which explains why advanced reactor demand falls on this fuel grade."
+  - id: davis2022coal
+    title: "Coal-Fired Power Plant Retirements in the United States"
+    authors: [Rebecca J. Davis, J. Scott Holladay, Charles Sims]
+    year: 2022
+    venue: "Environmental and Energy Policy and the Economy"
+    doi: "10.1086/717217"
+    url: "https://doi.org/10.1086/717217"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Documents the retirement of nearly one-third of the coal fleet in the 2010s and forecasts remaining operating life for every operating coal-fired generator."
+  - id: szulecki2023russian
+    title: "Russian nuclear energy diplomacy and its implications for energy security in the context of the war in Ukraine"
+    authors: [Kacper Szulecki, Indra Overland]
+    year: 2023
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01228-5"
+    url: "https://doi.org/10.1038/s41560-023-01228-5"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Maps Russia's role across the global nuclear sector and what it means for energy security after the invasion of Ukraine, the main academic account of the dependence behind the US ban."
+  - id: meyer2023assessing
+    title: "Assessing the weaponability of enriched uranium trade in the geopolitics of nuclear energy: The EU-Russia interrelations"
+    authors: [Teva Meyer]
+    year: 2023
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2023.104318"
+    url: "https://doi.org/10.1016/j.resourpol.2023.104318"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Asks how far the enriched uranium trade between the EU and Russia can be used as a political weapon, the closest academic treatment of the leverage question behind import bans."
+  - id: henneman2023mortality
+    title: "Mortality risk from United States coal electricity generation"
+    authors: [Lucas Henneman, Christine Choirat, Irene Dedoussi, Francesca Dominici, Jessica Roberts, Corwin Zigler]
+    year: 2023
+    venue: "Science"
+    doi: "10.1126/science.adf4915"
+    url: "https://doi.org/10.1126/science.adf4915"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Attributes 460,000 deaths from 1999 to 2020 to PM2.5 from coal plant SO2 across 480 US units, the strongest current estimate of what retirements are worth in health terms."
+  - id: preonas2024market
+    title: "Market Power in Coal Shipping and Implications for U.S. Climate Policy"
+    authors: [Louis Preonas]
+    year: 2024
+    venue: "Review of Economic Studies"
+    doi: "10.1093/restud/rdad090"
+    url: "https://doi.org/10.1093/restud/rdad090"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Estimates how railroad markups on coal shipments respond to coal demand, and what that market power means for US climate policy and delivered coal costs."
+  - id: kemp2024weapons
+    title: "The weapons potential of high-assay low-enriched uranium"
+    authors: [R. Scott Kemp, Edwin S. Lyman, Mark R. Deinert, Richard L. Garwin, Frank N. von Hippel]
+    year: 2024
+    venue: "Science"
+    doi: "10.1126/science.ado8693"
+    url: "https://doi.org/10.1126/science.ado8693"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Argues that HALEU carries real weapons potential and that civilian enrichment limits should be lowered to 10 or 12 percent, the center of the current debate over advanced reactor fuel."
+  - id: gathrid2025strategies
+    title: "Strategies to accelerate US coal power phase-out using contextual retirement vulnerabilities"
+    authors: [Sidney Gathrid, Jeremy Wayland, Stuart Wayland, Ranjit Deshmukh, Grace C. Wu]
+    year: 2025
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-025-01871-0"
+    url: "https://doi.org/10.1038/s41560-025-01871-0"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Classifies the US coal fleet into eight groups with graph and topological methods and scores each non-retiring plant's vulnerability to retirement, a fresh framework for targeting phase-out policy."
+  - id: gowrisankaran2025policy
+    title: "Policy Uncertainty in the Market for Coal Electricity: The Case of Air Toxics Standards"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Wendan Zhang]
+    year: 2025
+    venue: "Journal of Political Economy"
+    doi: "10.1086/734779"
+    url: "https://doi.org/10.1086/734779"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Recovers generators' beliefs about enforcement of EPA's Mercury and Air Toxics Standards with a dynamic oligopoly model, showing how regulatory uncertainty bears on the coal fleet."
+  - id: holland2026feasibility
+    title: "On the Feasibility, Costs, and Benefits of an Immediate Phasedown of Coal for US Electricity Generation"
+    authors: [Stephen P. Holland, Matthew J. Kotchen, Erin T. Mansur, Andrew J. Yates]
+    year: 2026
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/736754"
+    url: "https://doi.org/10.1086/736754"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Finds that 66 to 94 percent of US coal generation could be replaced immediately by prioritizing the existing gas fleet at $49 to $92 per ton of CO2, a frontier benchmark for how much coal the system still needs."
+  - id: decrescenzo2026energy
+    title: "Energy, uncertainty and geopolitics: A SHAP-based tail analysis of spot and futures uranium markets"
+    authors: [Ivan De Crescenzo, Lyubov Doroshenko, Loretta Mastroeni, Alessandro Mazzoccoli]
+    year: 2026
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2025.105812"
+    url: "https://doi.org/10.1016/j.resourpol.2025.105812"
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Recent empirical study of how energy, uncertainty and geopolitical factors relate to extreme moves in uranium spot and futures prices."
+reports:
+  - id: eia-2025-annual-coal-report
+    title: "Annual Coal Report 2024"
+    publisher: "U.S. Energy Information Administration"
+    year: 2025
+    url: "https://www.eia.gov/coal/annual/"
+    pdf_url: "https://www.eia.gov/coal/annual/pdf/acr.pdf"
+    cadence: annual
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Official statistics on US coal mines, employment, productivity, stocks and prices, showing 2024 output down 11.3 percent to 512.5 million short tons from 524 mines; the next edition is due in November 2026."
+  - id: eia-2026-quarterly-coal-report
+    title: "Quarterly Coal Report: April-June 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/coal/production/quarterly/"
+    pdf_url: "https://www.eia.gov/coal/production/quarterly/pdf/qcr-all.pdf"
+    cadence: quarterly
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Latest official quarterly data on US coal production, exports, imports, receipts, prices, consumption, quality and stocks, and the best primary source on exports."
+  - id: usgs-2015-powder-river-basin-coal
+    title: "Coal geology and assessment of coal resources and reserves in the Powder River Basin, Wyoming and Montana"
+    publisher: "U.S. Geological Survey"
+    year: 2015
+    url: "https://pubs.usgs.gov/publication/pp1809"
+    pdf_url: "https://pubs.usgs.gov/pp/1809/pdf/pp1809.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "The definitive basin assessment: about 1.15 trillion short tons in place, 162 billion short tons recoverable at a 10:1 stripping ratio or less, and only 25 billion short tons that met the definition of reserves."
+  - id: iea-2025-coal
+    title: "Coal 2025: Analysis and forecast to 2030"
+    publisher: "International Energy Agency"
+    year: 2025
+    url: "https://www.iea.org/reports/coal-2025"
+    pdf_url: "https://www.iea.org/files/113a8274-500c-4684-951f-947d25bef3c9/Coal2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Reference global forecast of coal demand, supply and trade to 2030, which flags strong new policy support for coal in the United States after 15 years of demand falling about 6 percent a year."
+  - id: iea-2026-coal-mid-year-update
+    title: "Coal Mid-Year Update 2026"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/coal-mid-year-update-2026"
+    pdf_url: "https://www.iea.org/files/567e2760-0394-4d51-a74b-d3343c7b389d/CoalMid-YearUpdate2026.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Latest IEA read on coal markets, reporting that strong electricity demand, higher gas prices and policy support lifted US coal consumption and output in 2025."
+  - id: energy-innovation-2023-coal-cost-crossover
+    title: "Coal Cost Crossover 3.0: Local Renewables Plus Storage Create New Opportunities for Customer Savings and Community Reinvestment"
+    publisher: "Energy Innovation"
+    year: 2023
+    url: "https://energyinnovation.org/wp-content/uploads/2023/01/Coal-Cost-Crossover-3.0.pdf"
+    pdf_url: "https://energyinnovation.org/wp-content/uploads/2023/01/Coal-Cost-Crossover-3.0.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Plant-level comparison from a clean energy policy think tank, finding 99 percent of US coal plants more expensive to operate on a forward-looking basis than the all-in cost of replacement renewables."
+  - id: doe-2017-grid-resiliency-pricing-rule
+    title: "Grid Resiliency Pricing Rule"
+    publisher: "U.S. Department of Energy"
+    year: 2017
+    url: "https://www.govinfo.gov/content/pkg/FR-2017-10-10/pdf/2017-21396.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2017-10-10/pdf/2017-21396.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "DOE's proposal to reward plants holding a 90-day on-site fuel supply, in practice coal and nuclear; FERC rejected it in January 2018, and it remains the reference point for later federal intervention."
+  - id: whitehouse-2025-clean-coal-executive-order
+    title: "Reinvigorating America's Beautiful Clean Coal Industry and Amending Executive Order 14241"
+    publisher: "The White House"
+    year: 2025
+    url: "https://www.whitehouse.gov/presidential-actions/2025/04/reinvigorating-americas-beautiful-clean-coal-industry-and-amending-executive-order-14241/"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2025-04-14/pdf/2025-06380.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Executive Order 14261 declares coal essential to national and economic security, directs that coal be designated a mineral under Executive Order 14241 and tells Interior and Agriculture to prioritize coal leasing."
+  - id: grid-strategies-2025-federal-mandates
+    title: "The Cost of Federal Mandates to Retain Fossil-Burning Power Plants"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://earthjustice.org/document/report-the-cost-of-federal-mandates-to-retain-fossil-burning-power-plants"
+    pdf_url: "https://earthjustice.org/wp-content/uploads/2025/08/grid-strategies_cost-of-federal-mandates-to-retain-fossil-burning-power-plants.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Estimates that DOE mandates to keep fossil plants open would cost ratepayers $3.1 billion to $5.9 billion a year, using recent reliability-must-run contract costs as a proxy; commissioned by Earthjustice, EDF, NRDC and Sierra Club."
+  - id: doe-2026-202c-orders
+    title: "2026 DOE 202(c) Orders"
+    publisher: "U.S. Department of Energy, Office of Cybersecurity, Energy Security, and Emergency Response"
+    year: 2026
+    url: "https://www.energy.gov/ceser/2026-doe-202c-orders"
+    pdf_url: null
+    cadence: annual
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "DOE's running list of 2026 emergency orders through No. 202-26-50 of October 12, including the repeated orders holding the J.H. Campbell, Craig and Schahfer coal units open past planned retirement."
+  - id: dc-circuit-2026-michigan-v-doe
+    title: "People of the State of Michigan v. United States Department of Energy (No. 25-1159)"
+    publisher: "U.S. Court of Appeals for the D.C. Circuit"
+    year: 2026
+    url: "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159.pdf"
+    pdf_url: "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Decided September 11, 2026: vacates DOE's first Campbell order and holds that a section 202(c) emergency means a grid-reliability risk calling for an immediate response by DOE in particular, the first appellate test of the retirement-blocking orders."
+  - id: nea-2025-uranium-2024
+    title: "Uranium 2024: Resources, Production and Demand"
+    publisher: "OECD Nuclear Energy Agency and International Atomic Energy Agency"
+    year: 2025
+    url: "https://www.oecd-nea.org/jcms/pl_103179/uranium-2024-resources-production-and-demand"
+    pdf_url: null
+    cadence: biennial
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "The Red Book, in its 30th edition and the standard global reference on uranium, with undiscovered resources of just over 7.9 million tU on top of a similar total of identified resources."
+  - id: wna-2025-world-nuclear-fuel-report
+    title: "World Nuclear Fuel Report: Global Scenarios for Demand and Supply Availability 2025-2040"
+    publisher: "World Nuclear Association"
+    year: 2025
+    url: "https://world-nuclear.org/our-association/publications/global-trends-reports/world-nuclear-fuel-report-2025"
+    pdf_url: null
+    cadence: biennial
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "The 22nd edition of the industry's biennial outlook, assessing demand and the availability of uranium, conversion, enrichment and fabrication under Reference, Lower and Upper scenarios to 2040; it sells for 1,500 pounds sterling, so no free PDF exists."
+  - id: eia-2026-uranium-marketing-annual-report
+    title: "2025 Uranium Marketing Annual Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/uranium/marketing/"
+    pdf_url: "https://www.eia.gov/uranium/marketing/pdf/umar.pdf"
+    cadence: annual
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Primary record of what US reactor owners buy: 46.9 million pounds U3O8e delivered in 2025 at a weighted-average $58.46 per pound, with Russia supplying 26 percent of SWU."
+  - id: eia-2026-domestic-uranium-production-report
+    title: "2025 Domestic Uranium Production Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/uranium/production/annual/"
+    pdf_url: "https://www.eia.gov/uranium/production/annual/pdf/dupr.pdf"
+    cadence: annual
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Official count of US uranium output and facilities, showing about 2.1 million pounds of U3O8 concentrate in 2025, up from 657,000 pounds in 2024; a quarterly companion put Q2 2026 at 1,087,504 pounds."
+  - id: cameco-2026-annual-report
+    title: "Cameco 2025 Annual Report"
+    publisher: "Cameco"
+    year: 2026
+    url: "https://www.cameco.com/invest/financial-information/annual-reports/2025"
+    pdf_url: "https://www.cameco.com/sites/default/files/documents/CCO-2025-Q4-MDA-FS-Notes.pdf"
+    cadence: annual
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Best public window on the Western uranium and conversion business from a major producer, covering term contracting, a record 11.2 million kgU of UF6 at Port Hope and a 2025 average spot price of US$73.54 per pound."
+  - id: sprott-2026-q2-report
+    title: "Sprott Physical Uranium Trust Q2 2026 Report"
+    publisher: "Sprott Asset Management"
+    year: 2026
+    url: "https://sprott.com/media/kmvk2q4g/sput-q2-2026.pdf"
+    pdf_url: "https://sprott.com/media/kmvk2q4g/sput-q2-2026.pdf"
+    cadence: quarterly
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Quarterly report of the main physical uranium trust, which held 81.4 million pounds of U3O8 at June 30, 2026, up from 74.8 million at year-end 2025; the key input for tracking financial demand in the spot market."
+  - id: congress-2024-prohibiting-russian-uranium-imports-act
+    title: "Prohibiting Russian Uranium Imports Act (Public Law 118-62)"
+    publisher: "U.S. Congress"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/PLAW-118publ62/html/PLAW-118publ62.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/PLAW-118publ62/pdf/PLAW-118publ62.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "The ban itself: waivers end no later than January 1, 2028, with caps of 464,183 kg in 2026 and 459,083 kg in 2027, and the import prohibition terminates on December 31, 2040."
+  - id: cgep-2022-reducing-russian-involvement
+    title: "Reducing Russian Involvement in Western Nuclear Power Markets"
+    publisher: "Center on Global Energy Policy, Columbia University"
+    year: 2022
+    url: "https://www.energypolicy.columbia.edu/publications/reducing-russian-involvement-western-nuclear-power-markets/"
+    pdf_url: "https://www.energypolicy.columbia.edu/wp-content/uploads/2022/05/RussiaNuclearMarkets_CGEP_Commentary_051822-2.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Matt Bowen and Paul Dabbar's primer on where Russia sits in the fuel chain, including nearly 40 percent of global conversion services in 2020 and the spare Western conversion capacity that could replace it."
+  - id: doe-2026-haleu-availability-program
+    title: "HALEU Availability Program"
+    publisher: "U.S. Department of Energy, Office of Nuclear Energy"
+    year: 2026
+    url: "https://www.energy.gov/ne/haleu-availability-program"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "DOE's hub for the program the Energy Act of 2020 created, tracking the allocation process, the HALEU consortium, environmental review and funding notices for the fuel advanced reactors need."
+  - id: centrus-2026-q2-form-10-q
+    title: "Centrus Energy Corp. Form 10-Q for the quarter ended June 30, 2026"
+    publisher: "Centrus Energy Corp."
+    year: 2026
+    url: "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026053863/leu-20260630.htm"
+    pdf_url: null
+    cadence: quarterly
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Centrus's own account of its Piketon, Ohio expansion, covering the $900 million DOE HALEU task order, the Fluor construction contract and the lack of FY2027 budget funding for the demonstration cascade."
+  - id: nasem-2023-nuclear-fuel-cycles
+    title: "Merits and Viability of Different Nuclear Fuel Cycles and Technology Options and the Waste Aspects of Advanced Nuclear Reactors"
+    publisher: "National Academies of Sciences, Engineering, and Medicine"
+    year: 2023
+    url: "https://doi.org/10.17226/26500"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Consensus study comparing fuel cycles and reactor technologies, including the waste aspects of advanced reactors, the fullest independent US assessment of those options."
+  - id: brc-2012-report-to-the-secretary
+    title: "Report to the Secretary of Energy"
+    publisher: "Blue Ribbon Commission on America's Nuclear Future"
+    year: 2012
+    url: "https://www.energy.gov/ne/articles/blue-ribbon-commission-americas-nuclear-future-report-secretary-energy"
+    pdf_url: "https://www.energy.gov/ne/articles/blue-ribbon-commission-americas-nuclear-future-report-secretary-energy"
+    cadence: one-off
+    importance: seminal
+    pillars: [coal-nuclear-fuel]
+    why: "Post-Yucca blueprint recommending consent-based siting, a new waste management organization and consolidated storage, still the template for US reform proposals."
+  - id: gao-2021-commercial-spent-nuclear-fuel
+    title: "Commercial Spent Nuclear Fuel: Congressional Action Needed to Break Impasse and Develop a Permanent Disposal Solution"
+    publisher: "U.S. Government Accountability Office"
+    year: 2021
+    url: "https://www.gao.gov/assets/gao-21-603.pdf"
+    pdf_url: "https://www.gao.gov/assets/gao-21-603.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Sizes the problem: about 86,000 metric tons of spent fuel stored at 75 sites in 33 states, almost $9 billion in damages paid by September 2020 and about $30.6 billion in estimated remaining federal liability."
+  - id: scotus-2025-nrc-v-texas
+    title: "Nuclear Regulatory Commission v. Texas (No. 23-1300)"
+    publisher: "Supreme Court of the United States"
+    year: 2025
+    url: "https://www.law.cornell.edu/supremecourt/text/23-1300"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [coal-nuclear-fuel]
+    why: "Decided June 18, 2025: Texas and Fasken, as non-parties to the licensing proceeding, could not obtain judicial review of the Interim Storage Partners license, the key ruling for private consolidated spent fuel storage."
+books:
+  - id: wilson1996nuclear
+    title: "The Nuclear Fuel Cycle from Ore to Wastes"
+    authors: [P. D. Wilson]
+    year: 1996
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Standard technical text that follows the fuel cycle from ore through enrichment and fabrication to reprocessing and waste."
+  - id: ellerman2000markets
+    title: "Markets for Clean Air: The U.S. Acid Rain Program"
+    authors: [A. Denny Ellerman, Paul L. Joskow, Richard Schmalensee, Juan-Pablo Montero, Elizabeth M. Bailey]
+    year: 2000
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Definitive account of the SO2 allowance program, including the switch to low-sulfur western coal that remade US coal flows."
+  - id: macfarlane2006uncertainty
+    title: "Uncertainty Underground: Yucca Mountain and the Nation's High-Level Nuclear Waste"
+    authors: [Allison Macfarlane, Rodney Ewing]
+    year: 2006
+    publisher: "MIT Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Edited technical and policy assessment of whether Yucca Mountain could work, still the best single volume on the site's scientific uncertainties."
+  - id: walker2009road
+    title: "The Road to Yucca Mountain: The Development of Radioactive Waste Policy in the United States"
+    authors: [J. Samuel Walker]
+    year: 2009
+    publisher: "University of California Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Historian's account of how US radioactive waste policy developed and converged on Yucca Mountain, the best starting point for the politics."
+  - id: stewart2011fuel
+    title: "Fuel Cycle to Nowhere: U.S. Law and Policy on Nuclear Waste"
+    authors: [Richard Burleson Stewart, Jane Bloom Stewart]
+    year: 2011
+    publisher: "Vanderbilt University Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Law and policy history of US nuclear waste, explaining how federal disposal policy ended in impasse."
+  - id: crossland2012nuclear
+    title: "Nuclear Fuel Cycle Science and Engineering"
+    authors: [Ian Crossland]
+    year: 2012
+    publisher: "Woodhead Publishing"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Modern engineering survey of the whole fuel cycle, from uranium mining through to spent fuel and disposal."
+  - id: rothwell2015economics
+    title: "Economics of Nuclear Power"
+    authors: [Geoffrey Rothwell]
+    year: 2015
+    publisher: "Routledge"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Single-volume economics text from the author of the standard paper on enrichment market power, the base for pricing fuel within total nuclear cost."
+  - id: thurber2015global
+    title: "The Global Coal Market: Supplying the Major Fuel for Emerging Economies"
+    authors: [Mark C. Thurber, Richard K. Morse]
+    year: 2015
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [coal-nuclear-fuel]
+    why: "Edited study of global coal producers, trade and emerging economy demand, the best single book on the market US exporters sell into."
+datasets:
+  - id: eia-coal-data-browser
+    name: "Coal Data Browser"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/coal/data/browser/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "EIA's interactive tool for US coal data, with production, mine, shipment, price and trade series for charting and download."
+  - id: eia-923
+    name: "Form EIA-923 Power Plant Operations Report"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia923/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Plant-level generation, fuel consumption and fuel receipts, the base data for delivered coal cost, contract and supplier analysis at US power plants."
+  - id: eia-860m
+    name: "Form EIA-860M Preliminary Monthly Electric Generator Inventory"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860m/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Monthly generator inventory with operating status and planned retirement dates, the fastest public record of coal units delaying or bringing forward retirement."
+  - id: msha-mine-data-retrieval-system
+    name: "Mine Data Retrieval System"
+    publisher: "Mine Safety and Health Administration"
+    url: "https://www.msha.gov/data-and-reports/mine-data-retrieval-system"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Mine-by-mine records on operators, employment, production hours, accidents, inspections and violations, the public base data for tracking individual coal mines."
+  - id: stb-carload-waybill-sample
+    name: "Carload Waybill Sample and Public Use Waybill File"
+    publisher: "U.S. Surface Transportation Board"
+    url: "https://www.stb.gov/reports-data/waybill/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Stratified sample of US rail carload waybills used in rate cases and costing studies; the downloadable public file supports work on coal rail flows, though its revenue field may be masked."
+  - id: gem-global-coal-plant-tracker
+    name: "Global Coal Plant Tracker"
+    publisher: "Global Energy Monitor"
+    url: "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Unit-level database of coal plants of 30 MW and above worldwide, covering operating units, units proposed since 2010 and units retired since 2000."
+  - id: cameco-uranium-price
+    name: "Uranium Price"
+    publisher: "Cameco"
+    url: "https://www.cameco.com/invest/markets/uranium-price"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Monthly spot and long-term uranium prices back to 1988, averaged from month-end UxC and TradeTech quotes, the best free long series on both price benchmarks."
+  - id: wna-world-uranium-mining-production
+    name: "World Uranium Mining Production"
+    publisher: "World Nuclear Association"
+    url: "https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/world-uranium-mining-production"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Regularly updated production tables and notes by country and mine, showing Kazakhstan at 39 percent of world mine supply in 2024."
+  - id: iaea-infcis
+    name: "Integrated Nuclear Fuel Cycle Information System (INFCIS)"
+    publisher: "International Atomic Energy Agency"
+    url: "https://infcis.iaea.org/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "IAEA's databases on fuel cycle activities worldwide as reported to the agency, with NFCFDB covering facilities from uranium ore production to spent fuel storage and UThDEPO covering uranium and thorium deposits."
+  - id: eia-spent-nuclear-fuel
+    name: "Spent Nuclear Fuel (Form GC-859)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/nuclear/spent_fuel/"
+    access: free
+    pillars: [coal-nuclear-fuel]
+    what: "Summary tables on spent fuel discharged from and stored at US commercial sites before December 31, 2017, with detailed data available on request."

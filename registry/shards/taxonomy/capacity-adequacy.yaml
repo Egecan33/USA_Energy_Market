@@ -1,0 +1,735 @@
+concepts:
+  # Foundations and reliability metrics
+  - name: Resource Adequacy
+    aliases: [RA, resource adequacy requirement]
+    definition: "The condition of having enough capacity, at the right times and places, to meet demand at an accepted level of risk, along with the rules that secure it."
+  - name: Capacity Market
+    aliases: [capacity auction]
+    definition: "A central market that pays resources a price per MW of commitment to be available in a future period, funded by load."
+  - name: Capacity Mechanism
+    aliases: [capacity construct, capacity remuneration mechanism]
+    definition: "Any rule set that turns a reliability target into a MW obligation on load, whether by auction, bilateral showing, administered payment or regulated planning."
+  - name: Missing Money
+    aliases: [missing money problem]
+    definition: "The gap between a plant's total fixed costs and the margin it earns from energy and ancillary services markets."
+  - name: Loss of Load Expectation
+    aliases: [LOLE, loss-of-load expectation]
+    definition: "The expected number of days or events per year in which available capacity falls short of load."
+  - name: One-Day-in-Ten-Years Criterion
+    aliases: [1-in-10, one day in ten years, one-in-ten standard, 0.1 LOLE]
+    definition: "The planning standard that load shed from inadequate capacity should occur no more than once per decade, or 0.1 events per year."
+  - name: Loss of Load Probability
+    aliases: [LOLP]
+    definition: "The probability that available capacity falls short of load in a given hour or day."
+  - name: Loss of Load Hours
+    aliases: [LOLH, loss-of-load hours]
+    definition: "The expected number of hours per year in which available capacity falls short of load."
+  - name: Expected Unserved Energy
+    aliases: [EUE]
+    definition: "The expected MWh of demand per year that goes unserved because capacity is short, which captures depth as well as frequency."
+  - name: Value of Lost Load
+    aliases: [VOLL, VoLL]
+    definition: "The dollar value per MWh that customers place on avoiding an interruption of service."
+  - name: Winter Risk Share
+    aliases: [seasonal risk share]
+    definition: "The fraction of modeled loss-of-load risk that falls in winter, which drives how accreditation ratings move between classes."
+  - name: Credibility Trap
+    aliases: [PJM credibility trap]
+    definition: "PJM's term for the bind in which scarcity prices needed to signal investment trigger the government intervention that undermines belief in them."
+  # Sizing the requirement
+  - name: Planning Reserve Margin
+    aliases: [reserve margin, PRM, installed reserve margin, IRM]
+    definition: "The capacity a system must hold above its forecast peak to meet its reliability standard, expressed as a percentage of that peak."
+  - name: Forecast Pool Requirement
+    aliases: [FPR]
+    definition: "PJM's reserve requirement in UCAP terms, equal to one plus the Installed Reserve Margin times the pool-wide accredited UCAP factor."
+  - name: Reliability Requirement
+    aliases: [RTO Reliability Requirement, PJM Reliability Requirement]
+    definition: "PJM's target quantity of UCAP for a region or LDA, equal to forecast peak load times the Forecast Pool Requirement before FRR is removed."
+  - name: Reserve Requirement Study
+    aliases: [PJM Reserve Requirement Study, ELCC/RRS]
+    definition: "PJM's annual probabilistic study that sets the Installed Reserve Margin, the Forecast Pool Requirement and accreditation ratings."
+  - name: Capacity Benefit of Ties
+    aliases: [capacity benefit of ties margin, PJM CBOT]
+    definition: "The reliability value PJM assigns to emergency imports from neighboring regions when it sets reserve requirements."
+  - name: Load Adjustment
+    aliases: [Large Load Adjustment, LLA, LA adder]
+    definition: "An addition to PJM's zonal load forecast for specific large loads that the forecast model would not otherwise capture."
+  # Accreditation
+  - name: Installed Capacity Rating
+    aliases: [ICAP]
+    definition: "A resource's tested or rated MW before any discount for outages or for its contribution in risky hours."
+  - name: Unforced Capacity
+    aliases: [UCAP]
+    definition: "Capacity after discounting installed MW for expected unavailability or for reliability contribution, and the unit that capacity markets trade."
+  - name: Accredited Unforced Capacity
+    aliases: [Accredited UCAP, AUCAP]
+    definition: "The UCAP that PJM assigns a resource through ELCC analysis, used as the quantity it can sell."
+  - name: Capacity Accreditation
+    aliases: [resource accreditation, capacity credit]
+    definition: "The process of converting a resource's installed MW into the MW it counts for toward a reliability requirement."
+  - name: Effective Load Carrying Capability
+    aliases: [ELCC, effective load carrying capacity]
+    definition: "A measure of how much a resource improves system reliability relative to perfect capacity, expressed as a share of its installed MW."
+  - name: ELCC Class Rating
+    aliases: [class rating]
+    definition: "PJM's published ELCC percentage for a resource type in a given delivery year."
+  - name: Marginal Capacity Accreditation
+    aliases: [marginal ELCC, marginal accreditation]
+    definition: "Accreditation based on the reliability value of the next increment of a resource type rather than the class average."
+  - name: Pool-Wide Accredited UCAP Factor
+    aliases: [pool-wide AUCAP factor, pool-wide average UCAP factor]
+    definition: "The ratio of total Accredited UCAP to total installed capacity in PJM's portfolio, which converts ICAP reserves into UCAP terms."
+  - name: Equivalent Forced Outage Rate Demand
+    aliases: [EFORd]
+    definition: "The probability that a unit fails to meet demand when needed, which PJM used to set UCAP through the 2024/25 delivery year."
+  - name: Direct Loss of Load Accreditation
+    aliases: [DLOL]
+    definition: "MISO's accreditation method, starting with the 2028/29 planning year, that values a resource by its availability in the highest-risk periods."
+  - name: Capacity Accreditation Factor
+    aliases: [CAF]
+    definition: "NYISO's percentage that scales a resource's capacity payment by its marginal reliability value, set by duration and location."
+  - name: Reference Resource
+    aliases: [reference unit]
+    definition: "The hypothetical new plant whose cost sets CONE and whose accredited factor converts PJM's ICAP prices into UCAP prices."
+  # Price and demand curve
+  - name: Cost of New Entry
+    aliases: [CONE, Gross CONE]
+    definition: "The annualized revenue requirement of a new reference plant, used as a benchmark for capacity prices."
+  - name: Net Cost of New Entry
+    aliases: [Net CONE]
+    definition: "Gross CONE minus the energy and ancillary services margin the reference plant is expected to earn."
+  - name: Energy and Ancillary Services Offset
+    aliases: [EAS offset, E&AS offset, net revenue offset]
+    definition: "The margin a reference plant is projected to earn from energy and ancillary services, subtracted from Gross CONE to get Net CONE."
+  - name: Variable Resource Requirement Curve
+    aliases: [VRR curve, VRR]
+    definition: "PJM's administratively set downward-sloping demand curve for capacity, anchored on CONE and the Reliability Requirement."
+  - name: Reliability-Based Demand Curve
+    aliases: [RBDC]
+    definition: "MISO's sloped capacity demand curve, used since the 2025/26 auction, that prices capacity by its marginal reliability value."
+  - name: Reliability Option
+    aliases: [reliability options]
+    definition: "A capacity product structured as a call option in which suppliers receive a premium and refund energy revenue above a strike price."
+  # PJM auction mechanics
+  - name: Reliability Pricing Model
+    aliases: [RPM]
+    definition: "PJM's capacity market, built on annual, locational, single-price auctions against a sloped demand curve."
+  - name: Base Residual Auction
+    aliases: [BRA]
+    definition: "PJM's main capacity auction for a delivery year, nominally held three years ahead."
+  - name: Incremental Auction
+    aliases: [RPM Incremental Auction, Third Incremental Auction]
+    definition: "A PJM auction after the Base Residual Auction that lets sellers buy replacement capacity and lets PJM procure or release capacity as requirements change."
+  - name: Delivery Year
+    aliases: [DY]
+    definition: "The June 1 to May 31 period for which PJM capacity is committed."
+  - name: Locational Deliverability Area
+    aliases: [LDA]
+    definition: "A PJM sub-region with its own reliability requirement and an import limit that can make it clear at a higher capacity price."
+  - name: Capacity Emergency Transfer Objective
+    aliases: [CETO]
+    definition: "The MW an LDA needs to import under emergency conditions to meet its reliability criterion."
+  - name: Capacity Emergency Transfer Limit
+    aliases: [CETL]
+    definition: "The MW the transmission system can actually import into an LDA under emergency conditions."
+  - name: Capacity Transfer Right
+    aliases: [CTR]
+    definition: "A credit that returns to LSEs in a constrained LDA the value of importing capacity at the lower price outside it."
+  - name: Locational Price Adder
+    aliases: [capacity price adder]
+    definition: "The difference in capacity clearing price between a constrained LDA and its parent area."
+  - name: Fixed Resource Requirement
+    aliases: [FRR]
+    definition: "A PJM option that lets an LSE meet its capacity obligation with its own plan instead of buying through the auction."
+  - name: Capacity Interconnection Right
+    aliases: [CIR, capacity interconnection rights]
+    definition: "The right to inject a stated MW quantity at a point of interconnection when capacity is needed, which limits what a resource can sell in PJM."
+  - name: Market Seller Offer Cap
+    aliases: [MSOC]
+    definition: "The maximum price at which a mitigated existing resource may offer into a PJM capacity auction."
+  - name: Avoidable Cost Rate
+    aliases: [ACR]
+    definition: "The fixed costs a resource would avoid by not committing as capacity for a year, an input to offer caps."
+  - name: Minimum Offer Price Rule
+    aliases: [MOPR]
+    definition: "A PJM floor on certain capacity offers intended to stop subsidized entry from suppressing the clearing price."
+  - name: Three Pivotal Supplier Test
+    aliases: [TPS test, three pivotal supplier]
+    definition: "A market power test that fails when three suppliers are jointly needed to meet demand, which triggers offer mitigation."
+  - name: Capacity Must-Offer Requirement
+    aliases: [must-offer requirement, capacity must-offer]
+    definition: "A rule requiring eligible existing capacity to offer into the auction unless it qualifies for an exception."
+  - name: Reliability Must-Run
+    aliases: [RMR]
+    definition: "An arrangement that keeps a unit in service past its planned retirement for reliability, paid through a separate contract."
+  - name: Reliability Backstop Auction
+    aliases: [legacy reliability backstop]
+    definition: "PJM's long-standing, never-used tariff procurement triggered when three consecutive auctions clear more than one percentage point below the Installed Reserve Margin."
+  - name: Expedited Interconnection Track
+    aliases: [EIT]
+    definition: "PJM's temporary process that speeds up to 10 interconnection requests a year for large capacity projects of at least 250 MW UCAP."
+  # Who pays
+  - name: Load-Serving Entity
+    aliases: [LSE]
+    definition: "A utility or supplier that buys power for end users and carries their capacity obligation."
+  - name: Locational Reliability Charge
+    aliases: [LRC]
+    definition: "The daily PJM charge to an LSE, equal to its Daily Unforced Capacity Obligation times the Final Zonal Capacity Price."
+  - name: Peak Load Contribution
+    aliases: [PLC, capacity ticket, capacity tag]
+    definition: "An end-use customer's share of its zone's weather-normalized summer peak, which sets its capacity obligation."
+  - name: Obligation Peak Load
+    aliases: [LSE obligation peak load]
+    definition: "The sum of Peak Load Contributions for an LSE's customers, on which its capacity obligation is based."
+  - name: Daily Unforced Capacity Obligation
+    aliases: [Daily UCAP Obligation]
+    definition: "An LSE's daily capacity obligation, equal to Obligation Peak Load times the Final Zonal RPM Scaling Factor times the Forecast Pool Requirement."
+  - name: Zonal RPM Scaling Factor
+    aliases: [Final Zonal RPM Scaling Factor]
+    definition: "The ratio that scales a zone's peak allocation so LSE obligations sum to the zone's UCAP obligation."
+  - name: Final Zonal Capacity Price
+    aliases: [zonal capacity price]
+    definition: "The blended price per MW-day that PJM charges load in a zone after all auctions for a delivery year."
+  - name: Bilateral Capacity Contract
+    aliases: [RA contract, capacity contract]
+    definition: "A direct contract in which a resource sells capacity to a load-serving entity outside any central auction."
+  # Performance
+  - name: Capacity Performance
+    aliases: [Capacity Performance Resource, PJM Capacity Performance]
+    definition: "PJM's capacity product that requires delivery during emergencies year-round, backed by charges for shortfalls and credits for extra output."
+  - name: Performance Assessment Interval
+    aliases: [PAI]
+    definition: "A five-minute settlement interval during a PJM emergency in which committed resources are assessed against expected performance."
+  - name: Balancing Ratio
+    aliases: [PJM balancing ratio]
+    definition: "The ratio of actual generation performance, net imports and demand response bonus to committed UCAP in an emergency, which scales each resource's expected performance."
+  - name: Performance Shortfall
+    aliases: [PAI shortfall]
+    definition: "Expected Performance minus Actual Performance for a resource in a Performance Assessment Interval."
+  - name: Non-Performance Charge
+    aliases: [Non-Performance Charge Rate]
+    definition: "The penalty for a Performance Shortfall, priced at the annualized RTO Net CONE divided by 30 hours."
+  - name: Bonus Performance Credit
+    aliases: [bonus performance]
+    definition: "A payment funded by Non-Performance Charges to resources that deliver more than expected in an emergency."
+  - name: Stop-Loss Limit
+    aliases: [capacity stop-loss, annual stop-loss]
+    definition: "The cap on a resource's yearly charges, set in PJM at 1.5 times the auction price times days in the year times committed UCAP."
+  - name: Pay-for-Performance
+    aliases: [PFP, pay for performance]
+    definition: "ISO-NE's two-settlement design that charges capacity resources for shortfalls in scarcity and pays those that over-deliver."
+  # Other market designs
+  - name: Forward Capacity Market
+    aliases: [FCM]
+    definition: "ISO-NE's former design of annual descending-clock auctions held about three years ahead."
+  - name: Forward Capacity Auction
+    aliases: [FCA]
+    definition: "An ISO-NE auction under the Forward Capacity Market, the last being FCA 18 for 2027/28."
+  - name: Prompt Capacity Auction
+    aliases: [prompt capacity market, Annual Capacity Auction]
+    definition: "A capacity auction held shortly before the commitment period, as in ISO-NE's design four weeks ahead of each June-to-May period."
+  - name: Seasonal Capacity Product
+    aliases: [seasonal capacity market, seasonal capacity]
+    definition: "A capacity commitment defined for part of a year so that winter and summer risk can be priced separately."
+  - name: Planning Resource Auction
+    aliases: [PRA]
+    definition: "MISO's annual capacity auction with four seasonal products."
+  - name: Planning Reserve Margin Requirement
+    aliases: [PRMR]
+    definition: "MISO's capacity requirement for a zone or season, equal to its peak demand plus the UCAP planning reserve margin."
+  - name: Zonal Resource Credit
+    aliases: [ZRC]
+    definition: "MISO's unit of capacity, equal to one MW of UCAP from a planning resource in a local resource zone."
+  - name: Load Modifying Resource
+    aliases: [LMR]
+    definition: "A MISO capacity resource, such as demand response or behind-the-meter generation, that reduces load when called."
+  - name: Installed Capacity Spot Auction
+    aliases: [ICAP Spot Auction, NYISO spot auction]
+    definition: "NYISO's monthly capacity auction, which clears against demand curves for each locality."
+  - name: Capability Period
+    aliases: [NYISO capability period]
+    definition: "NYISO's six-month summer or winter capacity period, with capability years running May to April."
+  - name: Locational Capacity Requirement
+    aliases: [LCR]
+    definition: "The minimum share of a New York locality's peak load that must be met by capacity located inside it."
+  - name: Transmission Security Limit
+    aliases: [TSL]
+    definition: "A NYISO floor on a Locational Capacity Requirement that reflects the capacity needed to keep the transmission system secure."
+  - name: Resource Adequacy Showing
+    aliases: [RA showing, year-ahead showing]
+    definition: "A California LSE's filing that demonstrates it has contracted the capacity it is required to hold."
+  - name: Slice of Day
+    aliases: [SOD, Slice-of-Day]
+    definition: "California's framework, in force since 2025, that requires LSEs to cover each hour of each month's worst day."
+  - name: Local Resource Adequacy
+    aliases: [local RA]
+    definition: "California's requirement to hold capacity inside constrained areas, sized by CAISO at 1-in-10 weather and N-1-1 contingencies."
+  - name: Flexible Resource Adequacy
+    aliases: [flexible RA]
+    definition: "California's requirement to hold capacity able to meet the largest three-hour ramp."
+  - name: Market Price Benchmark
+    aliases: [MPB, RA Market Price Benchmark]
+    definition: "The CPUC's annual estimate of the market value of resource adequacy."
+  - name: Capacity Deliverability
+    aliases: [deliverability requirement]
+    definition: "The test that a resource's output can reach load in a capacity shortage, which is a precondition for counting as capacity."
+  - name: Energy-Only Resource
+    aliases: [energy-only deliverability status]
+    definition: "A resource interconnected without capacity deliverability, so it sells energy but does not count toward California resource adequacy."
+  - name: Energy-Only Market
+    aliases: [energy-only design]
+    definition: "A market design with no capacity product, in which energy and ancillary prices alone must support investment."
+  - name: Scarcity Pricing
+    aliases: [shortage pricing, scarcity price, shortage price]
+    definition: "Administrative price increases during reserve shortages that signal the value of capacity in tight hours."
+  - name: Operating Reserve Demand Curve
+    aliases: [ORDC]
+    definition: "A price schedule for reserves that rises as reserves fall, and the main scarcity signal in ERCOT."
+  - name: Peaker Net Margin
+    aliases: [PNM]
+    definition: "ERCOT's annual measure of what a hypothetical peaker earned above fuel cost, which lowers the offer cap when it exceeds a threshold."
+  - name: Performance Credit Mechanism
+    aliases: [PCM]
+    definition: "A Texas proposal, shelved on 2024-12-19, to credit resources for availability in the riskiest hours."
+  - name: Reliability Standard Assessment
+    aliases: [RSA, ERCOT reliability assessment]
+    definition: "ERCOT's probabilistic test, run at least every three years, of whether the region meets the Texas reliability standard."
+  # Demand-side
+  - name: Large Load
+    aliases: [New Large Load, large loads]
+    definition: "In PJM, a load or collection of loads with 50 MW or more of combined peak demand, mostly data centers in current filings."
+  - name: Demand Resource
+    aliases: [PJM Demand Resource, capacity demand resource]
+    definition: "Load reduction sold as capacity in PJM by a provider that holds the right to curtail it."
+  - name: Price Responsive Demand
+    aliases: [PRD]
+    definition: "A PJM commitment by a provider that retail load will reduce automatically in response to wholesale prices, which shifts the demand curve left."
+  - name: Pre-Emergency Load Management Reduction
+    aliases: [Pre-Emergency Load Management, pre-emergency load response]
+    definition: "A PJM operating procedure that calls demand resources before a declared emergency."
+
+entities:
+  # Markets, regions and capacity zones
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The largest US capacity market and the center of the 2026 fight over price caps, backstops and data center load."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "Runs a seasonal capacity auction with a sloped curve, alongside a largely regulated utility footprint."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO, New York ISO]
+    note: "Runs monthly spot capacity auctions with locational demand curves."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE, ISONE]
+    note: "Replaced its forward capacity auctions with a prompt auction in 2026 and has the strongest shortage penalty."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "Operates the grid under a bilateral resource adequacy program set mainly by the CPUC."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "The main US energy-only market, with a reliability standard but no capacity product."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Relies on bilateral capacity, and its West footprint has no adequacy requirement until 2027-06-01."
+  - name: New York Control Area
+    kind: market
+    aliases: [NYCA]
+    note: "The statewide capacity region to which New York's Installed Reserve Margin applies."
+  - name: G-J Locality
+    kind: market
+    aliases: [G-J]
+    note: "One of NYISO's four capacity price locations, covering the lower Hudson Valley and New York City."
+  - name: MAAC Locational Deliverability Area
+    kind: market
+    aliases: [MAAC]
+    note: "A PJM LDA that is always modeled in the auction."
+  - name: EMAAC Locational Deliverability Area
+    kind: market
+    aliases: [EMAAC]
+    note: "PJM's eastern Mid-Atlantic LDA, always modeled in the auction."
+  - name: SWMAAC Locational Deliverability Area
+    kind: market
+    aliases: [SWMAAC]
+    note: "PJM's Baltimore and Washington LDA, always modeled, whose CETL rose 37% for 2029/30."
+  - name: ComEd Locational Deliverability Area
+    kind: market
+    aliases: [ComEd LDA]
+    note: "CETL fell 68% to 500 MW for 2029/30, leaving it unable to import what it needs under emergency conditions."
+  - name: Dominion Locational Deliverability Area
+    kind: market
+    aliases: [DOM LDA, DOM zone]
+    note: "PJM's data center hub, with a CETL/CETO ratio of 0.71 for 2029/30."
+  - name: PJM WEST Locational Deliverability Area
+    kind: market
+    aliases: [PJM WEST LDA]
+    note: "Newly modeled for 2029/30 after its CETL/CETO ratio fell below the 115% threshold."
+  # Agencies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Approves capacity market tariffs and is drawing the line between wholesale cost allocation and state retail authority."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Issues 202(c) emergency orders and has intervened on PJM's backstop cost allocation."
+  - name: National Energy Dominance Council
+    kind: agency
+    aliases: [NEDC]
+    note: "White House body that joined all 13 PJM governors in the January 2026 Statement of Principles."
+  - name: Public Utility Commission of Texas
+    kind: agency
+    aliases: [PUCT, Texas PUC]
+    note: "Sets the Texas reliability standard and shelved the Performance Credit Mechanism."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Sets resource adequacy obligations for LSEs serving about 90% of California peak load."
+  - name: California Energy Commission
+    kind: agency
+    aliases: [CEC]
+    note: "Produces the demand forecast behind California's system resource adequacy requirement."
+  - name: Energy Market Regulatory Authority of Turkey
+    kind: agency
+    aliases: [EPDK, EMRA]
+    note: "Approves the annual budget of Turkey's capacity mechanism, the comparison case for PJM's auction."
+  # Organizations
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC, Electric Reliability Organization, ERO]
+    note: "Publishes the long-term and seasonal assessments that rate each region's adequacy risk."
+  - name: ReliabilityFirst
+    kind: organization
+    aliases: [RF, ReliabilityFirst Corporation]
+    note: "Regional entity whose standard BAL-502-RFC-03 requires PJM's one-in-ten reserve study."
+  - name: New York State Reliability Council
+    kind: organization
+    aliases: [NYSRC]
+    note: "Sets New York's Installed Reserve Margin each year."
+  - name: Organization of MISO States
+    kind: organization
+    aliases: [OMS]
+    note: "Runs the annual OMS-MISO survey, the main public outlook on MISO capacity balance."
+  - name: New England Power Pool
+    kind: organization
+    aliases: [NEPOOL]
+    note: "The stakeholder body that votes on ISO-NE capacity reforms."
+  - name: Data Center Coalition
+    kind: organization
+    aliases: [DCC]
+    note: "Co-sponsored the subscription backstop plan that won 75% sector-weighted support in PJM."
+  - name: Western Resource Adequacy Program
+    kind: organization
+    aliases: [WRAP, Western Power Pool RA program]
+    note: "A regional adequacy program for the West, approaching its first binding season."
+  - name: PJM Board of Managers
+    kind: organization
+    aliases: [PJM Board]
+    note: "Directed the backstop and IRAS filings over stakeholder preferences."
+  - name: Maryland Office of People's Counsel
+    kind: organization
+    aliases: [Maryland OPC]
+    note: "Asked PJM to prevent excessive 2029/30 prices, citing an overstated load forecast."
+  - name: US Court of Appeals for the D.C. Circuit
+    kind: organization
+    aliases: [D.C. Circuit]
+    note: "Vacated DOE's Campbell order and held that states bear responsibility for planning adequacy."
+  # Companies
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's independent market monitor and the source of the most detailed capacity auction analysis."
+  - name: Potomac Economics
+    kind: company
+    aliases: [Potomac]
+    note: "Market monitor for MISO, NYISO and ERCOT and external monitor for ISO-NE."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Nuclear-heavy PJM generator that challenged backstop eligibility rules for resources seeking new CIRs."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "Independent power producer with PJM capacity exposure and a Texas Energy Fund sponsor."
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    note: "Independent power producer with PJM exposure and Texas Energy Fund plants."
+  - name: Talen Energy
+    kind: company
+    aliases: [Talen]
+    note: "Independent power producer that analysts cite as a beneficiary of longer high capacity prices."
+  - name: Exelon
+    kind: company
+    aliases: [Exelon Corporation]
+    note: "Wires-only utility that backed the collar and cut high-probability large-load projects from 18 GW to 11 GW."
+  - name: FirstEnergy
+    kind: company
+    aliases: [FirstEnergy Corp]
+    note: "PJM utility whose data center pipeline headline reached 26 GW in Q3 2026."
+  - name: Mon Power
+    kind: company
+    aliases: [Monongahela Power]
+    note: "Filed a 2026 complaint on PJM's Winter Storm Fern commitment strategy."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Utility in the DOM zone, which holds PJM's largest Load Adjustment at 8,213 MW for 2029/30."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Utility whose AEP zone holds PJM's second-largest Load Adjustment at 6,311 MW for 2029/30."
+  - name: Amazon
+    kind: company
+    aliases: [Amazon Web Services]
+    note: "Protested the backstop's cost allocation as inconsistent with cost causation."
+  - name: Google
+    kind: company
+    aliases: [Google Energy]
+    note: "Hyperscaler contracting for capacity directly, including battery deals in SPP."
+  - name: Consumers Energy
+    kind: company
+    aliases: [Consumers]
+    note: "Majority owner of the J.H. Campbell plant at the center of Michigan v. DOE."
+  - name: Analysis Group
+    kind: company
+    aliases: [AGI]
+    note: "Consultant behind ISO-NE's prompt market report and PJM's education on California's construct."
+  - name: The Brattle Group
+    kind: company
+    aliases: [Brattle]
+    note: "Consultant whose accelerated CONE study in Texas could exceed $200/kW-yr."
+  - name: Jefferies
+    kind: company
+    aliases: [Jefferies Group]
+    note: "Sell-side analysts whose notes frame how capacity rulings hit independent power producers."
+  - name: TEİAŞ
+    kind: company
+    aliases: [TEIAS, Türkiye Elektrik İletim]
+    note: "Turkey's transmission system operator, which runs its capacity mechanism."
+  # People
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Joe Bowring]
+    note: "Head of PJM's market monitor and author of its capacity market history."
+  - name: David Patton
+    kind: person
+    aliases: [David B. Patton]
+    note: "Leads Potomac Economics, which monitors MISO, NYISO and ERCOT."
+  - name: Laura Swett
+    kind: person
+    aliases: [Laura V. Swett, Chairman Swett]
+    note: "FERC Chairman who called PJM's backstop filing deeply flawed."
+  - name: David Rosner
+    kind: person
+    aliases: [Commissioner Rosner]
+    note: "FERC commissioner whose concurrences set out the case for market discipline and state curtailment rules."
+  - name: Lindsay See
+    kind: person
+    aliases: [Lindsay S. See]
+    note: "FERC commissioner on the backstop and IRAS orders."
+  - name: Judy Chang
+    kind: person
+    aliases: [Judy W. Chang]
+    note: "FERC commissioner on the backstop and IRAS orders."
+  - name: David LaCerte
+    kind: person
+    aliases: [Commissioner LaCerte]
+    note: "FERC commissioner whose concurrence cited the Ratepayer Protection Pledge."
+  - name: David Mills
+    kind: person
+    aliases: [David E. Mills]
+    note: "PJM President and CEO, named in 2026."
+  - name: Paula Conboy
+    kind: person
+    aliases: [Conboy]
+    note: "PJM Board Chair who signed the July 2026 decisional letter on the backstop."
+  - name: Josh Shapiro
+    kind: person
+    aliases: [Governor Shapiro]
+    note: "Pennsylvania governor whose complaint led to the PJM price collar."
+  - name: Thomas Gleeson
+    kind: person
+    aliases: [Chair Gleeson]
+    note: "PUCT Chair who wrote that the Performance Credit Mechanism would not deliver reliability benefits."
+  - name: Paul Joskow
+    kind: person
+    aliases: [Joskow]
+    note: "Economist whose 2008 paper is the standard statement on the need for capacity payments."
+  - name: Peter Cramton
+    kind: person
+    aliases: [Cramton]
+    note: "Economist behind forward capacity market design."
+  - name: Steven Stoft
+    kind: person
+    aliases: [Stoft]
+    note: "Author of Power System Economics and co-author of the dynamic analysis of PJM's sloped demand curve."
+  - name: Frank Wolak
+    kind: person
+    aliases: [Wolak]
+    note: "Economist who argues intermittent systems need a new approach to long-term adequacy."
+  - name: William Hogan
+    kind: person
+    aliases: [Bill Hogan]
+    note: "Economist behind the operating reserve demand curve, the main scarcity alternative to capacity payments."
+  - name: Giuseppe Calabrese
+    kind: person
+    aliases: [Calabrese]
+    note: "Author of the 1947 paper on probabilistic generating reserves."
+  - name: L. L. Garver
+    kind: person
+    aliases: [Garver]
+    note: "Author of the 1966 paper that introduced effective load carrying capability."
+  # Laws, orders, rules and programs
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute that divides wholesale authority from state retail and generation authority."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), 202(c)]
+    note: "DOE's emergency power, used in 2026 to direct PJM generators and narrowed by Michigan v. DOE."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA section 205, section 205]
+    note: "The route by which PJM files tariff changes such as the amended backstop."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [FPA section 206, section 206]
+    note: "FERC's authority to replace a rate it finds unjust, used to open EL26-108."
+  - name: FERC Order 2222
+    kind: law
+    aliases: [Order 2222, Order No. 2222]
+    note: "DER aggregation rule, under which PJM received no offers in the 2028/29 auction."
+  - name: PJM Capacity Price Collar
+    kind: law
+    aliases: [PJM collar, capacity price collar]
+    note: "Cap of $256.75 and floor of $138.25 per ICAP MW-day for the 2026/27 through 2029/30 auctions."
+  - name: Reliability Backstop Procurement
+    kind: law
+    aliases: [RBP, ER26-3380]
+    note: "PJM's one-time, up to 15-year procurement of new capacity, accepted and suspended on 2026-09-29 and refiled on 2026-10-29."
+  - name: Interim Resource Adequacy Service
+    kind: law
+    aliases: [IRAS, ER26-3515]
+    note: "PJM's curtail-first plan for new large loads, rejected by FERC on 2026-10-09."
+  - name: Bring Your Own New Capacity
+    kind: law
+    aliases: [BYONC]
+    note: "PJM rules for loads supplying their own new capacity, rejected with IRAS."
+  - name: Large Load Show-Cause Orders
+    kind: law
+    aliases: [show-cause orders, large-load show-cause orders]
+    note: "FERC's 2026-06-18 orders to all six RTOs on large load integration."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "The D.C. Circuit's 2026-09-11 decision vacating DOE's Campbell order and limiting 202(c)."
+  - name: ISO-NE Capacity Auction Reforms
+    kind: law
+    aliases: [CAR, CAR-PD, CAR-SA, ER26-925]
+    note: "ISO-NE's move to prompt auctions, accepted 2026-03-30, with the seasonal and accreditation half pending."
+  - name: PJM Tariff Attachment DD
+    kind: law
+    aliases: [Attachment DD]
+    note: "The tariff section that holds the RPM rules, including the demand curve and backstop provisions."
+  - name: PJM Reliability Assurance Agreement
+    kind: law
+    aliases: [RAA]
+    note: "The agreement that sets load's capacity obligations in PJM."
+  - name: BAL-502-RFC-03
+    kind: law
+    aliases: [BAL-502]
+    note: "The ReliabilityFirst standard that requires PJM's loss-of-load study at one occurrence in ten years."
+  - name: Texas Reliability Standard Rule
+    kind: law
+    aliases: [16 TAC 25.508]
+    note: "The three-part ERCOT standard on frequency, duration and magnitude of load shed."
+  - name: Texas Senate Bill 6
+    kind: law
+    aliases: [SB 6]
+    note: "The Texas large-load law whose rulemakings shape ERCOT's demand forecast."
+  - name: Texas Energy Fund
+    kind: law
+    aliases: [TEF]
+    note: "State loan program for dispatchable plants, with $3.65 billion committed to 4,994 MW as of 2026-06-24."
+  - name: California Assembly Bill 2369
+    kind: law
+    aliases: [AB 2369]
+    note: "Energy-only resource bill vetoed on 2026-09-27 as premature."
+  - name: CPUC Decision D.26-07-008
+    kind: law
+    aliases: [D.26-07-008]
+    note: "California's 2026 resource adequacy decision on local and flexible obligations."
+  - name: Statement of Principles Regarding PJM
+    kind: law
+    aliases: [Statement of Principles]
+    note: "January 2026 White House and governors' statement urging a 15-year backstop with costs on data centers."
+  - name: Ratepayer Protection Pledge
+    kind: law
+    aliases: [build bring or buy pledge]
+    note: "The March 2026 pledge that large loads build, bring or buy new generation."
+  - name: Turkish Capacity Mechanism Regulation
+    kind: law
+    aliases: [Kapasite Mekanizması, Elektrik Piyasası Kapasite Mekanizması Yönetmeliği]
+    note: "The 2018 regulation that sets Turkey's budgeted, formula-based capacity payment."
+  # Events
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    note: "The February 2021 Texas crisis that drove ERCOT's reliability standard and market redesign."
+  - name: Winter Storm Elliott
+    kind: event
+    aliases: [Elliott]
+    note: "The December 2022 PJM event behind performance penalties and much of the winter risk in ELCC."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 cold event in which PJM declared no PAI and the monitor measured weak demand response delivery."
+  - name: 2014 Polar Vortex
+    kind: event
+    aliases: [Polar Vortex, PV1]
+    note: "The January 2014 cold event that led to Capacity Performance and still shapes ELCC risk hours."
+  - name: 2025-2026 Base Residual Auction
+    kind: event
+    aliases: [2025/26 BRA]
+    note: "Cleared $269.92/MW-day on 2024-07-30, up from $28.92, and started the price fight."
+  - name: 2026-2027 Base Residual Auction
+    kind: event
+    aliases: [2026/27 BRA]
+    note: "First auction under the collar, cleared at the $329.17 cap."
+  - name: 2027-2028 Base Residual Auction
+    kind: event
+    aliases: [2027/28 BRA]
+    note: "Cleared at the $333.44 cap on 2025-12-17, 6,516.6 MW short."
+  - name: 2028-2029 Base Residual Auction
+    kind: event
+    aliases: [2028/29 BRA]
+    note: "Cleared at the $325.00 cap, 6,831.3 MW short, with results on 2026-07-14."
+  - name: 2029-2030 Base Residual Auction
+    kind: event
+    aliases: [2029/30 BRA]
+    note: "Window December 9 to 15, 2026, with a $337.83 cap and results on December 22."
+  - name: 2030-2031 Base Residual Auction
+    kind: event
+    aliases: [2030/31 BRA]
+    note: "Window opens 2027-05-12 with no approved collar."
+  - name: 2025-2026 MISO Planning Resource Auction
+    kind: event
+    aliases: [2025/26 PRA]
+    note: "First auction with a sloped curve, cleared $666.50/MW-day in summer and was later resettled."
+  - name: 2026-2027 MISO Planning Resource Auction
+    kind: event
+    aliases: [2026/27 PRA]
+    note: "Cleared $424.30/MW-day in summer and $126.19 on the year, posted 2026-04-28."
+  - name: Forward Capacity Auction 18
+    kind: event
+    aliases: [FCA 18]
+    note: "ISO-NE's last forward auction, cleared at $3.58/kW-month for 2027/28."

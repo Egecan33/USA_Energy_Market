@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Grid Talk</title>
+    <link>https://gridtalk.example/</link>
+    <language>en-us</language>
+    <description>Conversations about how the grid really works.</description>
+    <atom:link rel="self" type="application/rss+xml" href="https://feeds.example/gridtalk/rss.xml"/>
+    <itunes:author>Example Media</itunes:author>
+    <itunes:summary>A show summary that must never reach an episode.</itunes:summary>
+    <item>
+      <title>PJM Capacity Auction: What the 2026 Results Really Mean for Ratepayers</title>
+      <guid isPermaLink="false">gridtalk-0142</guid>
+      <pubDate>Tue, 03 Mar 2026 09:30:00 -0500</pubDate>
+      <link>https://gridtalk.example/episodes/142</link>
+      <enclosure url="https://cdn.example/gridtalk/142.mp3" length="48123456" type="audio/mpeg"/>
+      <itunes:duration>01:02:03</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <itunes:episode>142</itunes:episode>
+      <itunes:summary>Summary text that must lose to content:encoded.</itunes:summary>
+      <description>Description text that must lose as well.</description>
+      <content:encoded><![CDATA[<p>Prices cleared at <b>$329</b> per MW-day.</p><p>Here's why.</p>]]></content:encoded>
+      <podcast:transcript url="https://cdn.example/gridtalk/142.vtt" type="text/vtt" language="en" rel="captions"/>
+      <podcast:transcript url="https://cdn.example/gridtalk/142.json" type="application/json"/>
+      <podcast:transcript url="https://cdn.example/gridtalk/142.html" type="text/html" language="en"/>
+    </item>
+    <item>
+      <title><![CDATA[ERCOT & the Heat Dome]]></title>
+      <guid>gridtalk-0141</guid>
+      <pubDate>Fri, 20 Feb 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://cdn.example/gridtalk/141.mp3" length="30123456" type="audio/mpeg"/>
+      <itunes:duration>45:30</itunes:duration>
+      <itunes:summary>Scarcity pricing, explained.</itunes:summary>
+      <description>Description text that must lose to the summary.</description>
+    </item>
+    <item>
+      <title>Trailer</title>
+      <guid>gridtalk-0000</guid>
+      <pubDate>Fri, 06 Feb 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://cdn.example/gridtalk/000.mp3" length="1234567" type="audio/mpeg"/>
+      <itunes:duration>3600</itunes:duration>
+      <description>&lt;p&gt;Welcome to &lt;em&gt;Grid Talk&lt;/em&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

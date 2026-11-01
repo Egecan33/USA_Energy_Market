@@ -1,0 +1,788 @@
+papers:
+  - id: hotelling1931economics
+    title: "The Economics of Exhaustible Resources"
+    authors: [Harold Hotelling]
+    year: 1931
+    venue: "Journal of Political Economy"
+    doi: "10.1086/254195"
+    url: "https://doi.org/10.1086/254195"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Sets the rule that the net price of an exhaustible resource rises at the rate of interest, the starting point for later models of oil extraction and of OPEC."
+  - id: salant1976exhaustible
+    title: "Exhaustible Resources and Industrial Structure: A Nash-Cournot Approach to the World Oil Market"
+    authors: [Stephen W. Salant]
+    year: 1976
+    venue: "Journal of Political Economy"
+    doi: "10.1086/260497"
+    url: "https://doi.org/10.1086/260497"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Models the world oil market as a cartel facing a competitive fringe, the template for later work on OPEC against non-OPEC and shale supply."
+  - id: teisberg1981dynamic
+    title: "A Dynamic Programming Model of the U. S. Strategic Petroleum Reserve"
+    authors: [Thomas J. Teisberg]
+    year: 1981
+    venue: "The Bell Journal of Economics"
+    doi: "10.2307/3003570"
+    url: "https://doi.org/10.2307/3003570"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Uses dynamic programming to set the size, fill and drawdown of the Strategic Petroleum Reserve under disruption risk, the classic formal treatment of SPR policy."
+  - id: hamilton1983oil
+    title: "Oil and the Macroeconomy since World War II"
+    authors: [James D. Hamilton]
+    year: 1983
+    venue: "Journal of Political Economy"
+    doi: "10.1086/261140"
+    url: "https://doi.org/10.1086/261140"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Showed that almost every US recession after World War II followed a jump in crude prices, which opened the literature on oil and the macroeconomy."
+  - id: weiner1991world
+    title: "Is the World Oil Market \"One Great Pool\"?"
+    authors: [Robert J. Weiner]
+    year: 1991
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol12-no3-7"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol12-no3-7"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Tests the claim that the world oil market is one great pool and finds regional price behavior, the question behind every later study of Brent, WTI and benchmark integration."
+  - id: borenstein1997gasoline
+    title: "Do Gasoline Prices Respond Asymmetrically to Crude Oil Price Changes?"
+    authors: [Severin Borenstein, A. Colin Cameron, Richard Gilbert]
+    year: 1997
+    venue: "The Quarterly Journal of Economics"
+    doi: "10.1162/003355397555118"
+    url: "https://doi.org/10.1162/003355397555118"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Established the rockets-and-feathers result that retail gasoline rises faster after crude increases than it falls after decreases, the reference point for product pass-through."
+  - id: kilian2009oil
+    title: "Not All Oil Price Shocks Are Alike: Disentangling Demand and Supply Shocks in the Crude Oil Market"
+    authors: [Lutz Kilian]
+    year: 2009
+    venue: "American Economic Review"
+    doi: "10.1257/aer.99.3.1053"
+    url: "https://doi.org/10.1257/aer.99.3.1053"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Separates crude supply shocks, global demand shocks and oil-specific demand shocks, which changed how oil price moves are explained and remains the workhorse framework."
+  - id: anderson2018hotelling
+    title: "Hotelling under Pressure"
+    authors: [Soren T. Anderson, Ryan Kellogg, Stephen W. Salant]
+    year: 2018
+    venue: "Journal of Political Economy"
+    doi: "10.1086/697203"
+    url: "https://doi.org/10.1086/697203"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Shows with Texas data that output from existing wells barely responds to price while drilling does, and rewrites Hotelling's model around the drilling decision, which is central to reading shale supply."
+  - id: haigh2002crack
+    title: "Crack spread hedging: accounting for time-varying volatility spillovers in the energy futures markets"
+    authors: [Michael S. Haigh, Matthew T. Holt]
+    year: 2002
+    venue: "Journal of Applied Econometrics"
+    doi: "10.1002/jae.628"
+    url: "https://doi.org/10.1002/jae.628"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Builds crack spread hedges across crude, gasoline and heating oil futures that allow for time-varying volatility spillovers, a reference for hedging refining margins."
+  - id: hosken2011concentration
+    title: "Does Concentration Matter? Measurement of Petroleum Merger Price Effects"
+    authors: [Daniel Hosken, Louis Silvia, Christopher Taylor]
+    year: 2011
+    venue: "American Economic Review"
+    doi: "10.1257/aer.101.3.45"
+    url: "https://doi.org/10.1257/aer.101.3.45"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Uses two changes in San Francisco Bay refinery ownership to test whether concentration moves prices and does not find the pattern a price-concentration link would predict."
+  - id: fattouh2013opec
+    title: "OPEC: What Difference Has It Made?"
+    authors: [Bassam Fattouh, Lavan Mahadeva]
+    year: 2013
+    venue: "Annual Review of Resource Economics"
+    doi: "10.1146/annurev-resource-091912-151901"
+    url: "https://doi.org/10.1146/annurev-resource-091912-151901"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Survey of how economists have tried to measure OPEC's influence on prices and behavior, and a useful map of the cartel-versus-competition debate."
+  - id: buyuksahin2013physical
+    title: "Physical Markets, Paper Markets and the WTI-Brent Spread"
+    authors: [Bahattin Büyükşahin, Thomas K. Lee, James T. Moser, Michel A. Robe]
+    year: 2013
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.34.3.7"
+    url: "https://doi.org/10.5547/01956574.34.3.7"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Documents the unusual WTI discount to Brent from late 2008 and links it to inventory conditions and financial trader activity, tying the spread to both physical and paper markets."
+  - id: kellogg2014effect
+    title: "The Effect of Uncertainty on Investment: Evidence from Texas Oil Drilling"
+    authors: [Ryan Kellogg]
+    year: 2014
+    venue: "American Economic Review"
+    doi: "10.1257/aer.104.6.1698"
+    url: "https://doi.org/10.1257/aer.104.6.1698"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Shows with Texas drilling data and futures-implied volatility that operators delay drilling when expected price volatility rises, strong evidence that real options shape rig decisions."
+  - id: kilian2014role
+    title: "The Role of Inventories and Speculative Trading in the Global Market for Crude Oil"
+    authors: [Lutz Kilian, Daniel P. Murphy]
+    year: 2014
+    venue: "Journal of Applied Econometrics"
+    doi: "10.1002/jae.2322"
+    url: "https://doi.org/10.1002/jae.2322"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Adds inventories to a structural oil market model to separate speculative demand from flow demand, and attributes the 2003 to 2008 price surge to flow demand rather than speculation."
+  - id: borenstein2014incidence
+    title: "The Incidence of an Oil Glut: Who Benefits from Cheap Crude Oil in the Midwest?"
+    authors: [Severin Borenstein, Ryan Kellogg]
+    year: 2014
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.35.1.2"
+    url: "https://doi.org/10.5547/01956574.35.1.2"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Shows that the post-2010 midcontinent crude glut did not lower Midwest gasoline prices, so the gains from discounted crude went to refiners rather than drivers."
+  - id: chesnes2015impact
+    title: "The impact of outages on prices and investment in the U.S. oil refining industry"
+    authors: [Matthew Chesnes]
+    year: 2015
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2015.05.008"
+    url: "https://doi.org/10.1016/j.eneco.2015.05.008"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Connects refinery outages to fuel prices and to refiners' incentives to invest, the question raised by every loss of US capacity."
+  - id: baumeister2016forty
+    title: "Forty Years of Oil Price Fluctuations: Why the Price of Oil May Still Surprise Us"
+    authors: [Christiane Baumeister, Lutz Kilian]
+    year: 2016
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.30.1.139"
+    url: "https://doi.org/10.1257/jep.30.1.139"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Accessible history of oil price swings since the 1970s that explains each episode by its mix of supply and demand drivers, and a good entry point to the empirical literature."
+  - id: kilian2016impact
+    title: "The Impact of the Shale Oil Revolution on U.S. Oil and Gasoline Prices"
+    authors: [Lutz Kilian]
+    year: 2016
+    venue: "Review of Environmental Economics and Policy"
+    doi: "10.1093/reep/rew001"
+    url: "https://doi.org/10.1093/reep/rew001"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Reviews how the shale boom, the crude export ban, refining and transport constraints and post-2010 regional fragmentation shaped US crude and gasoline prices."
+  - id: behar2017opec
+    title: "OPEC vs US shale: Analyzing the shift to a market-share strategy"
+    authors: [Alberto Behar, Robert A. Ritz]
+    year: 2017
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2016.12.021"
+    url: "https://doi.org/10.1016/j.eneco.2016.12.021"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Explains OPEC's 2014 switch from defending price to defending market share as a response to US shale, the key case study of OPEC and shale interaction."
+  - id: khalifa2017relationship
+    title: "The relationship between oil prices and rig counts: The importance of lags"
+    authors: [Ahmed Khalifa, Massimiliano Caporin, Shawkat Hammoudeh]
+    year: 2017
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2017.01.015"
+    url: "https://doi.org/10.1016/j.eneco.2017.01.015"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Tests how rig counts and crude prices relate across lags, the reason rig data has to be read with a delay rather than as a same-month signal."
+  - id: mcrae2017crude
+    title: "Crude Oil Price Differentials and Pipeline Infrastructure"
+    authors: [Shaun McRae]
+    year: 2017
+    venue: "NBER Working Paper No. 24170"
+    doi: "10.3386/w24170"
+    url: "https://doi.org/10.3386/w24170"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Shows that pipeline expansion cut mean state-level crude differentials from about $10 per barrel in 2011 to about $1 in 2016, core evidence on how infrastructure closes basin discounts such as Midland."
+  - id: covert2017environmental
+    title: "Environmental Consequences of Hydrocarbon Infrastructure Policy"
+    authors: [Thomas Covert, Ryan Kellogg]
+    year: 2017
+    venue: "NBER Working Paper No. 23855"
+    doi: "10.3386/w23855"
+    url: "https://doi.org/10.3386/w23855"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Models how pipeline investment and crude-by-rail use are set together, showing how rail's flexibility competes with pipelines and how rail policy shifts oil onto pipe."
+  - id: kleinberg2018tight
+    title: "Tight oil market dynamics: Benchmarks, breakeven points, and inelasticities"
+    authors: [Robert L. Kleinberg, Sergey Paltsev, Charles K. E. Ebinger, David A. Hobbs, Tim Boersma]
+    year: 2018
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2017.11.018"
+    url: "https://doi.org/10.1016/j.eneco.2017.11.018"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Sorts out the competing definitions of breakeven price for tight oil and explains why the usual figures have been unreliable predictors of producer response."
+  - id: baumeister2018product
+    title: "Are Product Spreads Useful for Forecasting Oil Prices? An Empirical Evaluation of the Verleger Hypothesis"
+    authors: [Christiane Baumeister, Lutz Kilian, Xiaoqing Zhou]
+    year: 2018
+    venue: "Macroeconomic Dynamics"
+    doi: "10.1017/s1365100516000237"
+    url: "https://doi.org/10.1017/s1365100516000237"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Tests the industry view that product spreads predict crude prices and finds that some spread models beat a no-change forecast, even at horizons of one to two years."
+  - id: newell2019unconventional
+    title: "The Unconventional Oil Supply Boom: Aggregate Price Response from Microdata"
+    authors: [Richard G. Newell, Brian C. Prest]
+    year: 2019
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.40.3.rnew"
+    url: "https://doi.org/10.5547/01956574.40.3.rnew"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Estimates supply response across drilling, completion and production, finding drilling the main margin and that shale responds more in barrels than conventional supply despite similar elasticities."
+  - id: agerton2019decomposing
+    title: "Decomposing Crude Price Differentials: Domestic Shipping Constraints or the Crude Oil Export Ban?"
+    authors: [Mark Agerton, Gregory B. Upton]
+    year: 2019
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.40.3.mage"
+    url: "https://doi.org/10.5547/01956574.40.3.mage"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Finds that scarce domestic pipeline capacity explains half to three quarters of the deviation of midcontinent crude from Brent, a direct test of takeaway limits against the export ban."
+  - id: olney2020cabotage
+    title: "Cabotage sabotage? The curious case of the Jones Act"
+    authors: [William W. Olney]
+    year: 2020
+    venue: "Journal of International Economics"
+    doi: "10.1016/j.jinteco.2020.103378"
+    url: "https://doi.org/10.1016/j.jinteco.2020.103378"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Shows that the rising cost of US-built ships has made the Jones Act more onerous over time and has reduced domestic waterborne shipments into US states relative to other transport modes."
+  - id: kanzig2021macroeconomic
+    title: "The Macroeconomic Effects of Oil Supply News: Evidence from OPEC Announcements"
+    authors: [Diego R. Känzig]
+    year: 2021
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20190964"
+    url: "https://doi.org/10.1257/aer.20190964"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Uses oil futures moves around OPEC announcements to identify supply news shocks and traces their effects, now a widely used way to measure what OPEC decisions do."
+  - id: melek2021resource
+    title: "Resource booms and the macroeconomy: The case of U.S. shale oil"
+    authors: [Nida Çakır Melek, Michael Plante, Mine K. Yücel]
+    year: 2021
+    venue: "Review of Economic Dynamics"
+    doi: "10.1016/j.red.2020.11.006"
+    url: "https://doi.org/10.1016/j.red.2020.11.006"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Finds that the shale boom had sizable effects on the energy sector, GDP and trade flows, and that the crude export ban created large distortions in the energy sector."
+  - id: stevens2021buyer
+    title: "Buyer Beware: The Asymmetric Impact of the Strategic Petroleum Reserve on Crude Oil Prices"
+    authors: [Reid B. Stevens, Jeffery Y. Zhang]
+    year: 2021
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.42.6.rste"
+    url: "https://doi.org/10.5547/01956574.42.6.rste"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Finds with a structural VAR that unanticipated SPR releases have no measurable effect on oil prices, while unanticipated purchases raise them by about 1 percent."
+  - id: shakya2022shale
+    title: "Shale revolution, oil and gas prices, and drilling activities in the United States"
+    authors: [Shishir Shakya, Bingxin Li, Xiaoli Etienne]
+    year: 2022
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2022.105877"
+    url: "https://doi.org/10.1016/j.eneco.2022.105877"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Re-examines how oil and gas prices drive US drilling activity in the shale era, building directly on the rig-count literature."
+  - id: kilian2022understanding
+    title: "Understanding the estimation of oil demand and oil supply elasticities"
+    authors: [Lutz Kilian]
+    year: 2022
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2022.105844"
+    url: "https://doi.org/10.1016/j.eneco.2022.105844"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Reconciles conflicting estimates of oil supply and demand elasticities and reaffirms that the one-month supply elasticity is close to zero, which matters for any SPR or OPEC analysis."
+  - id: bornstein2023world
+    title: "A World Equilibrium Model of the Oil Market"
+    authors: [Gideon Bornstein, Per Krusell, Sergio Rebelo]
+    year: 2023
+    venue: "The Review of Economic Studies"
+    doi: "10.1093/restud/rdac019"
+    url: "https://doi.org/10.1093/restud/rdac019"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Embeds field-level oil data in a world general-equilibrium model with OPEC as a cartel and finds that fracking weakens the cartel, lowers long-run prices and reduces price volatility."
+  - id: ozgur2023upstream
+    title: "Upstream oil and gas mergers and acquisitions: Domestic transactions in the U.S"
+    authors: [Şevkat Özgür Speitmann]
+    year: 2023
+    venue: "Resources Policy"
+    doi: "10.1016/j.resourpol.2023.103594"
+    url: "https://doi.org/10.1016/j.resourpol.2023.103594"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Studies what drives upstream mergers and acquisitions using two decades of domestic US deals, one of few academic treatments of shale-era consolidation."
+  - id: kilian2024heterogeneity
+    title: "Heterogeneity in the pass-through from oil to gasoline prices: A new instrument for estimating the price elasticity of gasoline demand"
+    authors: [Lutz Kilian, Xiaoqing Zhou]
+    year: 2024
+    venue: "Journal of Public Economics"
+    doi: "10.1016/j.jpubeco.2024.105099"
+    url: "https://doi.org/10.1016/j.jpubeco.2024.105099"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Uses differences in how oil prices pass through to gasoline prices to build a new instrument for estimating gasoline demand elasticity."
+  - id: almutairi2025pandemic
+    title: "Pandemic, Ukraine, OPEC+ and strategic stockpiles: Taming the oil market in turbulent times"
+    authors: [Hossa Almutairi, Axel Pierru, James L. Smith]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.108319"
+    url: "https://doi.org/10.1016/j.eneco.2025.108319"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Estimates monthly demand and non-OPEC+ supply shifts since 2010 and finds that OPEC+ aimed to stabilize prices well below what market observers assumed, with larger judgment errors after the pandemic."
+  - id: colina2025california
+    title: "California gasoline demand elasticity estimated using refinery outages"
+    authors: [Armando R. Colina, Bulat Gafarov, Jens Hilscher]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.108489"
+    url: "https://doi.org/10.1016/j.eneco.2025.108489"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Uses refinery outages to estimate California gasoline demand elasticity, a direct input for assessing what the state's refinery closures do to prices."
+  - id: aastveit2026price
+    title: "The price responsiveness of shale producers: Evidence from micro data"
+    authors: [Knut Are Aastveit, Hilde C. Bjørnland, Thomas S. Gundersen]
+    year: 2026
+    venue: "Quantitative Economics"
+    doi: "10.3982/qe2544"
+    url: "https://doi.org/10.3982/qe2544"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Uses more than 200,000 shale wells in ten states to show that producers respond to favorable price signals mainly by timing completions and refracturing, consistent with Hotelling."
+  - id: gilje2026benchmarks
+    title: "When Benchmarks Fail: The Causes and Consequences of Negative Oil Prices"
+    authors: [Erik P. Gilje, Robert Ready, Nikolai L. Roussanov, Jérôme P. Taillard]
+    year: 2026
+    venue: "NBER Working Paper No. 34905"
+    doi: "10.3386/w34905"
+    url: "https://doi.org/10.3386/w34905"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Argues that large long positions in the expiring contract, held by financial traders unable to take delivery, pushed WTI below zero against limited Cushing storage in April 2020, and that the dislocation changed production decisions."
+  - id: gius2013regulatory
+    title: "Regulatory restrictions and energy: The impact of the Jones Act on spot gasoline prices"
+    authors: [Mark Gius]
+    year: 2013
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2013.07.086"
+    url: "https://doi.org/10.1016/j.enpol.2013.07.086"
+    importance: supporting
+    pillars: [oil-refined-products]
+    why: "Tests the effect of the Jones Act on spot gasoline prices, one of few econometric studies that tie the law directly to fuel markets."
+reports:
+  - id: eia-2026-annual-energy-outlook
+    title: "Annual Energy Outlook 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/aeo/"
+    pdf_url: "https://www.eia.gov/outlooks/aeo/pdf/AEO_Narrative.pdf"
+    cadence: annual
+    importance: core
+    pillars: [oil-refined-products]
+    why: "EIA's long-range baseline, released April 8, 2026, in which US crude output stays broadly stable and slips slightly by 2050 as prime drilling acreage dwindles."
+  - id: eia-2026-short-term-energy-outlook
+    title: "Short-Term Energy Outlook"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/steo/"
+    pdf_url: "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf"
+    cadence: monthly
+    importance: core
+    pillars: [oil-refined-products]
+    why: "EIA's monthly forecast of Brent, WTI, US crude output, refinery runs and product balances; the edition checked was released October 6, 2026, with the next due November 10."
+  - id: eia-2026-refinery-capacity-report
+    title: "Refinery Capacity Report"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/petroleum/refinerycapacity/"
+    pdf_url: "https://www.eia.gov/petroleum/refinerycapacity/refcap26.pdf"
+    cadence: annual
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Plant-level census showing 18.2 million barrels per calendar day at 130 operable refineries on January 1, 2026, after the LyondellBasell Houston and Phillips 66 Los Angeles closures."
+  - id: iea-2026-oil-market-report-october
+    title: "Oil Market Report - October 2026"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/oil-market-report-october-2026"
+    pdf_url: null
+    cadence: monthly
+    importance: core
+    pillars: [oil-refined-products]
+    why: "The IEA's monthly account of world oil supply, demand, inventories, prices and refining, published here on October 14, 2026 and the reference series for tracking the Hormuz disruption."
+  - id: iea-2025-oil
+    title: "Oil 2025"
+    publisher: "International Energy Agency"
+    year: 2025
+    url: "https://www.iea.org/reports/oil-2025"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [oil-refined-products]
+    why: "The IEA's medium-term view of supply, demand, refining and trade through 2030, published June 17, 2025; it is the latest edition located and it predates the 2026 Hormuz shock."
+  - id: dallasfed-2026-energy-survey-q3
+    title: "Dallas Fed Energy Survey, Third Quarter 2026"
+    publisher: "Federal Reserve Bank of Dallas"
+    year: 2026
+    url: "https://www.dallasfed.org/research/surveys/des/2026/2603"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Quarterly survey of oil and gas executives on activity, costs and price expectations, and a regular public read on operator behavior; the first-quarter round adds an annual update on breakeven prices."
+  - id: iea-2026-sheltering-from-oil-shocks
+    title: "Sheltering From Oil Shocks"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/sheltering-from-oil-shocks"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Published March 20, 2026, it calls the Hormuz halt the largest supply disruption in the history of the global oil market, notes the sharpest strain in diesel, jet fuel and LPG, and sets out 10 demand-side responses."
+  - id: eia-2026-uae-exit-opec
+    title: "UAE's exit from OPEC+ reduced the group's share of crude oil production and capacity"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67804"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Records the UAE's departure from OPEC, announced April 28, 2026 and effective May 1, and what it did to the group's share of output and capacity, a basic input to any current view of OPEC+."
+  - id: eia-2026-spr-release
+    title: "DOE has released 17.5 million barrels from the Strategic Petroleum Reserve since March"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67625"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Tracks the US drawdown from the week ending March 20 to the week ending April 24, 2026, an early record of how the SPR was used during the Hormuz crisis."
+  - id: eia-2026-record-petroleum-exports
+    title: "U.S. exports of crude oil and petroleum products reached record in April"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=67825"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Hormuz disruptions pulled US crude and product exports to a record 13.6 million barrels per day in April 2026, 15% above the March record, a measure of how far the US now helps balance world markets."
+  - id: eia-2026-crack-spreads
+    title: "Elevated crack spreads and crude oil prices contribute to higher prices at the pump"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=68104"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "September 2026 note that splits pump prices into crude cost and refinery margin, measured as New York Harbor gasoline against Brent, during the 2026 squeeze on product supply."
+  - id: eia-2016-upstream-costs
+    title: "Trends in U.S. Oil and Natural Gas Upstream Costs"
+    publisher: "U.S. Energy Information Administration"
+    year: 2016
+    url: "https://www.eia.gov/analysis/studies/drilling/"
+    pdf_url: "https://www.eia.gov/analysis/studies/drilling/pdf/upstream.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Public breakdown of well costs in five onshore areas, showing 2015 costs 25% to 30% below their 2012 peak, and a baseline for shale cost structure."
+  - id: iea-2025-decline-rates
+    title: "The Implications of Oil and Gas Field Decline Rates"
+    publisher: "International Energy Agency"
+    year: 2025
+    url: "https://www.iea.org/reports/the-implications-of-oil-and-gas-field-decline-rates"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Draws on production records from about 15,000 oil and gas fields to show how fast existing output falls, central to understanding the drilling treadmill in shale."
+  - id: gao-2004-petroleum-mergers
+    title: "Energy Markets: Effects of Mergers and Market Concentration in the U.S. Petroleum Industry"
+    publisher: "U.S. General Accounting Office"
+    year: 2004
+    url: "https://www.gao.gov/assets/gao-04-96.pdf"
+    pdf_url: "https://www.gao.gov/assets/gao-04-96.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Found that six of eight mergers it modeled raised wholesale gasoline prices, by about 1 to 2 cents per gallon on average, a baseline federal study of downstream consolidation."
+  - id: eia-2024-oil-gas-consolidation
+    title: "M&A activity in 2023 furthers consolidation of U.S. crude oil and natural gas firms"
+    publisher: "U.S. Energy Information Administration"
+    year: 2024
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=61603"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Sizes the 2023 deal wave at $234 billion, the most in real terms since 2012, led by ExxonMobil's $64.5 billion Pioneer deal and Chevron's $60 billion Hess deal."
+  - id: cftc-2020-wti-negative-price
+    title: "Trading in NYMEX WTI Crude Oil Futures Contract Leading up to, on, and around April 20, 2020"
+    publisher: "U.S. Commodity Futures Trading Commission"
+    year: 2020
+    url: "https://www.cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download"
+    pdf_url: "https://www.cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Interim staff chronology of the first negative WTI settlement, covering supply and demand fundamentals, storage and trading activity, and the primary regulatory record of the event."
+  - id: oies-2011-crude-oil-pricing-system
+    title: "An Anatomy of the Crude Oil Pricing System"
+    publisher: "Oxford Institute for Energy Studies"
+    year: 2011
+    url: "https://www.oxfordenergy.org/publications/an-anatomy-of-the-crude-oil-pricing-system/"
+    pdf_url: "https://www.oxfordenergy.org/wpcms/wp-content/uploads/2011/03/WPM40-AnAnatomyoftheCrudeOilPricingSystem-BassamFattouh-2011.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Fattouh's primer on how the Brent, WTI and Dubai-Oman benchmarks work and how the financial layers built around them link to physical crude pricing."
+  - id: eia-2015-crude-oil-exports
+    title: "Effects of Removing Restrictions on U.S. Crude Oil Exports"
+    publisher: "U.S. Energy Information Administration"
+    year: 2015
+    url: "https://www.eia.gov/analysis/requests/crude-exports/"
+    pdf_url: "https://www.eia.gov/analysis/requests/crude-exports/pdf/fullreport.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Released months before the ban was lifted, it examines what ending export limits would mean for marker crude prices, gasoline prices, production, refining and trade."
+  - id: crs-2020-strategic-petroleum-reserve
+    title: "The Strategic Petroleum Reserve: Background, Authorities, and Considerations"
+    publisher: "Congressional Research Service"
+    year: 2020
+    url: "https://www.congress.gov/crs_external_products/R/PDF/R46355/R46355.2.pdf"
+    pdf_url: "https://www.congress.gov/crs_external_products/R/PDF/R46355/R46355.2.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Primer on the SPR's history, drawdown authorities and policy questions, useful for reading any release or refill decision."
+  - id: gao-2013-jones-act-puerto-rico
+    title: "Puerto Rico: Characteristics of the Island's Maritime Trade and Potential Effects of Modifying the Jones Act"
+    publisher: "U.S. Government Accountability Office"
+    year: 2013
+    url: "https://www.gao.gov/products/gao-13-260"
+    pdf_url: "https://www.gao.gov/assets/gao-13-260.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Federal review that concludes the effects of modifying the Jones Act for Puerto Rico are highly uncertain and involve real trade-offs, a caution against simple cost estimates."
+  - id: crs-2019-jones-act
+    title: "Shipping Under the Jones Act: Legislative and Regulatory Background"
+    publisher: "Congressional Research Service"
+    year: 2019
+    url: "https://www.congress.gov/crs_external_products/R/PDF/R45725/R45725.5.pdf"
+    pdf_url: "https://www.congress.gov/crs_external_products/R/PDF/R45725/R45725.5.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Lays out the law's requirements and exemptions, including waivers, which have most often been used to speed fuel deliveries to a region after a disruption."
+  - id: eia-2024-california-refinery-closure
+    title: "California law and refinery closure reflect ongoing challenges for the state's fuel market"
+    publisher: "U.S. Energy Information Administration"
+    year: 2024
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=63944"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Links California's ABx2-1 inventory law to Phillips 66's planned Los Angeles closure, the start of the West Coast capacity losses that the 2026 Refinery Capacity Report records."
+  - id: npc-2019-dynamic-delivery
+    title: "Dynamic Delivery: America's Evolving Oil and Natural Gas Transportation Infrastructure"
+    publisher: "National Petroleum Council"
+    year: 2019
+    url: "https://dynamicdelivery.npc.org/downloads.php"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "The National Petroleum Council's study of how US oil and gas moves, a broad public survey of the midstream system."
+  - id: eia-2019-permian-takeaway
+    title: "Permian region crude oil prices have increased with additional pipeline takeaway capacity"
+    publisher: "U.S. Energy Information Administration"
+    year: 2019
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=38832"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Compact case study of the 2018 Permian bottleneck, showing the WTI Midland discount narrowing as new pipeline capacity eased takeaway limits."
+  - id: deloitte-2025-oil-gas-industry-outlook
+    title: "2026 Oil and Gas Industry Outlook"
+    publisher: "Deloitte"
+    year: 2025
+    url: "https://www.deloitte.com/us/en/insights/industry/oil-and-gas/oil-and-gas-industry-outlook.html"
+    pdf_url: null
+    cadence: annual
+    importance: supporting
+    pillars: [oil-refined-products]
+    why: "Consulting view of the sector's policy, cost and capital-discipline pressures going into 2026, useful as a snapshot of industry thinking just before the Hormuz shock."
+books:
+  - id: williams1991storage
+    title: "Storage and Commodity Markets"
+    authors: [Jeffrey C. Williams, Brian D. Wright]
+    year: 1991
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "The standard treatment of competitive storage, the basis for reading futures curves, convenience yield and inventories at hubs such as Cushing."
+  - id: yergin1991prize
+    title: "The Prize: The Epic Quest for Oil, Money, and Power"
+    authors: [Daniel Yergin]
+    year: 1991
+    publisher: "Simon & Schuster"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "The standard history of the oil industry, and the background for the majors, OPEC and US oil policy."
+  - id: adelman1995genie
+    title: "The Genie out of the Bottle: World Oil since 1970"
+    authors: [M. A. Adelman]
+    year: 1995
+    publisher: "MIT Press"
+    importance: seminal
+    pillars: [oil-refined-products]
+    why: "Adelman's economic history of world oil after 1970, the classic argument that oil prices reflect market power rather than physical scarcity."
+  - id: mcnally2017crude
+    title: "Crude Volatility: The History and the Future of Boom-Bust Oil Prices"
+    authors: [Robert McNally]
+    year: 2017
+    publisher: "Columbia University Press"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "History of supply management from early US oil through OPEC, arguing that oil prices turn boom-bust when no one can act as swing producer."
+  - id: mclean2018saudi
+    title: "Saudi America: The Truth About Fracking and How It's Changing the World"
+    authors: [Bethany McLean]
+    year: 2018
+    publisher: "Columbia Global Reports"
+    importance: supporting
+    pillars: [oil-refined-products]
+    why: "Short journalistic critique of shale finance, useful for the case that debt-funded growth outran returns before the shift to capital discipline."
+  - id: kaiser2019petroleum
+    title: "Petroleum Refining: Technology, Economics, and Markets"
+    authors: [Mark J. Kaiser, Arno de Klerk, James H. Gary, Glenn E. Handwerk]
+    year: 2019
+    publisher: "CRC Press"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Current edition of the Gary and Handwerk text, the reference for refinery configuration, process economics and how margins arise."
+  - id: imsirovic2021trading
+    title: "Trading and Price Discovery for Crude Oils: Growth and Development of International Oil Markets"
+    authors: [Adi Imsirovic]
+    year: 2021
+    publisher: "Palgrave Macmillan"
+    importance: core
+    pillars: [oil-refined-products]
+    why: "Practitioner's history of how crude benchmarks and trading developed, and how price discovery works across physical and financial markets."
+  - id: bouchouev2023virtual
+    title: "Virtual Barrels: Quantitative Trading in the Oil Market"
+    authors: [Ilia Bouchouev]
+    year: 2023
+    publisher: "Springer"
+    importance: recent
+    pillars: [oil-refined-products]
+    why: "Former oil trader's account of quantitative trading in oil, covering how paper barrels, curves and financial flows interact with the physical market."
+datasets:
+  - id: eia-open-data
+    name: "EIA Open Data API"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/opendata/"
+    access: api-key
+    pillars: [oil-refined-products]
+    what: "Scripted access to EIA's petroleum series, including prices, production, stocks, refinery operations, imports and exports, and the best single feed for automated updates."
+  - id: eia-weekly-petroleum-status-report
+    name: "Weekly Petroleum Status Report"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/petroleum/supply/weekly/"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Weekly US crude and product balances, covering commercial stocks, Cushing, the SPR, refinery runs, imports and exports; the main high-frequency read on the market."
+  - id: eia-baker-hughes-rig-counts
+    name: "Crude Oil and Natural Gas Drilling Activity"
+    publisher: "U.S. Energy Information Administration, from Baker Hughes"
+    url: "https://www.eia.gov/dnav/pet/pet_crd_drill_s1_m.htm"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Monthly rotary rig counts from 1973 on, sourced from the Baker Hughes North America Rig Count and used with permission, for tracking drilling activity."
+  - id: fred-crude-spot-prices
+    name: "Crude Oil Prices: West Texas Intermediate (DCOILWTICO) and Brent (DCOILBRENTEU)"
+    publisher: "Federal Reserve Bank of St. Louis"
+    url: "https://fred.stlouisfed.org/series/DCOILWTICO"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Daily WTI Cushing and Brent Europe spot prices on FRED, a simple source for the Brent-WTI spread and long price history; Brent is at fred.stlouisfed.org/series/DCOILBRENTEU."
+  - id: cftc-commitments-of-traders
+    name: "Commitments of Traders"
+    publisher: "U.S. Commodity Futures Trading Commission"
+    url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Weekly positions by trader type in futures markets, including crude oil and refined products, for studying hedging and financial flows."
+  - id: jodi-oil
+    name: "JODI-Oil World Database"
+    publisher: "Joint Organisations Data Initiative"
+    url: "https://www.jodidata.org/oil/"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Monthly oil production, demand, refinery and stock data reported by member countries, useful for international balances and OPEC+ tracking."
+  - id: ei-statistical-review
+    name: "Statistical Review of World Energy"
+    publisher: "Energy Institute"
+    url: "https://www.energyinst.org/statistical-review"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Annual country-level series on oil reserves, production, consumption, refining capacity and trade; the 2026 release is the 75th edition and covers data through 2025."
+  - id: texas-rrc-oil-gas-statistics
+    name: "Oil and Gas Research and Statistics"
+    publisher: "Railroad Commission of Texas"
+    url: "https://www.rrc.texas.gov/oil-and-gas/research-and-statistics/"
+    access: free
+    pillars: [oil-refined-products]
+    what: "State production, well and drilling records for Texas, the primary source behind much Permian and Eagle Ford research."
+  - id: dallasfed-breakeven-prices
+    name: "Break-even prices for U.S. oil producers: major shale plays"
+    publisher: "Federal Reserve Bank of Dallas"
+    url: "https://www.dallasfed.org/research/surveys/des/data/breakeven"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Annual survey-based WTI break-even prices by basin; the first-quarter 2026 round put the price needed to profitably drill at $66 per barrel on average and $67 in the Permian."
+  - id: eia-liquids-pipeline-projects
+    name: "Liquids Pipeline Projects Database"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/petroleum/xls/EIA_LiqPipProject.xlsx"
+    access: free
+    pillars: [oil-refined-products]
+    what: "Spreadsheet of US crude, product and natural gas liquids pipeline projects with capacity and status, for tracking midstream additions such as Permian takeaway."

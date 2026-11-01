@@ -1,0 +1,81 @@
+{
+  "episode_id": "gridtalk-2024-05-22-capacity-markets",
+  "one_liner": "Why capacity prices jumped in PJM and who ends up paying for the increase.",
+  "summary": "The episode argues that capacity markets exist because energy revenues alone rarely cover the fixed costs of the plants a reliable grid needs. Ben Okafor walks through the latest PJM auction, which cleared at a record price, and explains why the jump reflects a tighter supply stack and not a design failure. He then traces who pays, showing that the increase reaches retail customers through their monthly electric bills after a delay of about a year.",
+  "why_it_matters": "Capacity prices feed directly into retail bills and shape what new supply gets built.",
+  "signal": 4,
+  "pillars": ["capacity-adequacy", "regional-markets"],
+  "guests": [{"name": "Ben Okafor", "role": "Analyst", "org": "Example Research"}],
+  "sections": [
+    {"at": "00:00:00", "title": "Introduction", "summary": "The host frames the question."},
+    {"at": "00:01:02", "title": "The auction result", "summary": "Why the price jumped this year."}
+  ],
+  "claims": [
+    {
+      "text": "The latest PJM capacity auction cleared at 270 dollars per megawatt day.",
+      "kind": "number",
+      "speaker": "Ben Okafor",
+      "at": "00:01:02",
+      "quote": "The PJM capacity auction cleared at 270 dollars per megawatt day this year",
+      "concepts": ["Capacity Market", "PJM Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Retail customers ultimately pay for capacity price increases on their bills.",
+      "kind": "mechanism",
+      "speaker": "Ben Okafor",
+      "at": "00:02:45",
+      "quote": "Retail customers pay for it through their monthly electric bills",
+      "concepts": ["capacity auction"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity clearing price",
+      "value": "270",
+      "unit": "$/MW-day",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Ben Okafor",
+      "at": "00:01:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Missing money",
+      "explanation": "Energy revenues alone leave too little margin to pay for firm capacity.",
+      "speaker": "Ann Rivera",
+      "at": "00:00:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center demand will double by the end of 2030.",
+      "speaker": "Ben Okafor",
+      "at": "00:08:20",
+      "quote": "I think data center demand will double by the end of 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Sloped demand curves",
+      "position": "A sloped curve does little to change investment.",
+      "against": "Designers who say the curve drives entry.",
+      "speaker": "Ann Rivera",
+      "at": "00:07:50"
+    }
+  ],
+  "concepts": ["Capacity Market", "LMP"],
+  "new_concepts": [
+    {
+      "name": "Capacity Shortfall Premium",
+      "definition": "The extra price paid when an auction clears short of its target.",
+      "aliases": ["shortfall premium"]
+    }
+  ],
+  "entities": [{"name": "PJM Interconnection", "kind": "market"}],
+  "references": [{"kind": "report", "title": "Auction Report", "author": null, "at": "00:01:35"}],
+  "open_questions": ["Will cluster studies really shorten the queue?"]
+}

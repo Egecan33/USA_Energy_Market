@@ -40,6 +40,25 @@ def test_paragraph_does_not_break_mid_sentence():
     assert len(paragraphs) == 1
 
 
+def test_unpunctuated_captions_break_at_twice_the_target_length():
+    # YouTube's automatic captions have no sentence ends at all, and an hour must not be one block.
+    captions = [timed(second, "some words with no punctuation") for second in range(0, 600, 5)]
+    paragraphs = to_paragraphs(make_transcript(captions))
+    assert [paragraph.block for paragraph in paragraphs] == [
+        "t000000",
+        "t000200",
+        "t000400",
+        "t000600",
+        "t000800",
+    ]
+
+
+def test_unpunctuated_untimed_text_breaks_at_twice_the_target_length():
+    lines = [Segment(text=" ".join(["word"] * 100)) for _ in range(12)]
+    paragraphs = to_paragraphs(make_transcript(lines))
+    assert [len(paragraph.text.split()) for paragraph in paragraphs] == [500, 500, 200]
+
+
 def test_speaker_change_always_breaks():
     paragraphs = to_paragraphs(
         make_transcript([timed(0, "Hello", "Ann"), timed(1, "Hi there", "Bob")])
@@ -63,6 +82,30 @@ def test_untimed_transcripts_use_paragraph_ids():
     )
     assert [paragraph.block for paragraph in paragraphs] == ["p0001", "p0002"]
     assert paragraphs[0].start is None
+
+
+def monologue(sentences: int) -> str:
+    return " ".join(f"Sentence {index} has eight plain words in it." for index in range(sentences))
+
+
+def test_long_untimed_turn_breaks_at_sentence_ends_near_the_target_length():
+    # Publishers can write a whole turn on one line, which is minutes of speech to cite.
+    turn = monologue(100)
+    paragraphs = to_paragraphs(make_transcript([Segment(text=turn, speaker="Ann")]))
+    assert [paragraph.block for paragraph in paragraphs] == ["p0001", "p0002", "p0003", "p0004"]
+    assert {paragraph.speaker for paragraph in paragraphs} == {"Ann"}
+    assert all(paragraph.text.endswith(".") for paragraph in paragraphs)
+    assert " ".join(paragraph.text for paragraph in paragraphs) == turn
+
+
+def test_short_untimed_turn_stays_whole():
+    paragraphs = to_paragraphs(make_transcript([Segment(text=monologue(20), speaker="Ann")]))
+    assert len(paragraphs) == 1
+
+
+def test_long_timed_segment_stays_whole_because_its_sentences_have_no_times():
+    paragraphs = to_paragraphs(make_transcript([timed(0, monologue(100))]))
+    assert len(paragraphs) == 1
 
 
 def test_blank_segments_are_dropped():

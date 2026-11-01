@@ -1,0 +1,827 @@
+papers:
+  # IRA and OBBBA system-level evidence
+  - id: bistline2023emissions
+    title: "Emissions and energy impacts of the Inflation Reduction Act"
+    authors: [John Bistline, Geoffrey Blanford, Maxwell Brown, Dallas Burtraw, Maya Domeshek, Jamil Farbes, Allen Fawcett, Anne Hamilton, Jesse Jenkins, Ryan Jones, Ben King, Hannah Kolus, John Larsen, Amanda Levin, Megan Mahajan, Cara Marcy, Erin Mayfield, James McFarland, Haewon McJeon, Robbie Orvis, Neha Patankar, Kevin Rennert, Christopher Roney, Nicholas Roy, Greg Schivley, Daniel Steinberg, Nadejda Victor, Shelley Wenzel, John Weyant, Ryan Wiser, Mei Yuan, Alicia Zhao]
+    year: 2023
+    venue: "Science"
+    doi: "10.1126/science.adg3781"
+    url: "https://doi.org/10.1126/science.adg3781"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Multi-model assessment putting economy-wide emissions 43 to 48 percent below 2005 levels by 2035, the reference point for what the IRA was expected to deliver before the 2025 rewrite."
+  - id: bistline2023economic
+    title: "Economic Implications of the Climate Provisions of the Inflation Reduction Act"
+    authors: [John E. T. Bistline, Neil R. Mehrotra, Catherine Wolfram]
+    year: 2023
+    venue: "Brookings Papers on Economic Activity"
+    doi: "10.1353/eca.2023.a919359"
+    url: "https://doi.org/10.1353/eca.2023.a919359"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The standard economic assessment of the climate provisions, and among the most-cited sources across the surveys snowballed for this list."
+  - id: bistline2023power
+    title: "Power sector impacts of the Inflation Reduction Act of 2022"
+    authors: [John E T Bistline, Maxwell Brown, Maya Domeshek, Cara Marcy, Nicholas Roy, Geoffrey Blanford, Dallas Burtraw, Jamil Farbes, Allen Fawcett, Anne Hamilton, Jesse Jenkins, Ryan Jones, Ben King, Hannah Kolus, John Larsen, Amanda Levin, Megan Mahajan, Erin Mayfield, James McFarland, Haewon McJeon, Robbie Orvis, Neha Patankar, Kevin Rennert, Sally Robson, Christopher Roney, Ethan Russell, Greg Schivley, Daniel Shawhan, Daniel Steinberg, Nadejda Victor, Shelley Wenzel, John Weyant, Ryan Wiser, Mei Yuan, Alicia Zhao]
+    year: 2023
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ad0d3b"
+    url: "https://doi.org/10.1088/1748-9326/ad0d3b"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Compares 11 models of the US energy system to separate robust findings from model-dependent ones on power sector investment, emissions and costs."
+  - id: bistline2025inflation
+    title: "Inflation Reduction Act: Origins, Policy Implications, and Research Gaps"
+    authors: [John E. T. Bistline, Catherine Wolfram]
+    year: 2025
+    venue: "Review of Environmental Economics and Policy"
+    doi: "10.1086/736701"
+    url: "https://doi.org/10.1086/736701"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Survey of the law's political origins, projected emissions and energy effects, and the open research questions."
+  - id: bistline2026impacts
+    title: "Impacts of the Inflation Reduction Act and One Big Beautiful Bill Act on the US energy system"
+    authors: [John E. T. Bistline, Maxwell Brown, Ryna Cui, Allen Fawcett, Hannah Hess, Gokul Iyer, Hannah Kolus, Megan Mahajan, Daniel J. O'Brien, Robbie Orvis, Kristina Pitman, Silas Swanson, Aranya Venkatesh, Alicia Zhao]
+    year: 2026
+    venue: "Nature Reviews Clean Technology"
+    doi: "10.1038/s44359-026-00168-z"
+    url: "https://doi.org/10.1038/s44359-026-00168-z"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Review of clean energy deployment under the IRA through mid-2025 and of projections under both the IRA and the OBBBA, the best current entry point to the post-2025 literature."
+  - id: aldy2025how
+    title: "How Big is the \"Biggest Climate Spending Bill Ever\"? Key Factors Influencing the Inflation Reduction Act's Clean Energy Impacts"
+    authors: [Joseph E. Aldy]
+    year: 2025
+    venue: "National Tax Journal"
+    doi: "10.1086/733762"
+    url: "https://doi.org/10.1086/733762"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Explains why the fiscal and emissions outcomes were so uncertain, tracing them to politics, overlapping regulation, innovation and energy networks rather than to the credit rates alone."
+
+  # Subsidy design, credit form and incidence
+  - id: fischer2008environmental
+    title: "Environmental and technology policies for climate mitigation"
+    authors: [Carolyn Fischer, Richard G. Newell]
+    year: 2008
+    venue: "Journal of Environmental Economics and Management"
+    doi: "10.1016/j.jeem.2007.11.001"
+    url: "https://doi.org/10.1016/j.jeem.2007.11.001"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "Canonical comparison of emissions pricing with renewable subsidies and R&D support under learning and spillovers, the benchmark for judging subsidy-led climate policy."
+  - id: metcalf2010investment
+    title: "Investment in Energy Infrastructure and the Tax Code"
+    authors: [Gilbert E. Metcalf]
+    year: 2010
+    venue: "Tax Policy and the Economy"
+    doi: "10.1086/649826"
+    url: "https://doi.org/10.1086/649826"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "Early framework for comparing how federal tax provisions change the economics of investment across energy technologies."
+  - id: borenstein2012private
+    title: "The Private and Public Economics of Renewable Electricity Generation"
+    authors: [Severin Borenstein]
+    year: 2012
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.26.1.67"
+    url: "https://doi.org/10.1257/jep.26.1.67"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "Separates the private and social value of renewable generation and tests the common arguments for subsidizing it, the starting point for evaluating any production or investment credit."
+  - id: borenstein2016distributional
+    title: "The Distributional Effects of US Clean Energy Tax Credits"
+    authors: [Severin Borenstein, Lucas W. Davis]
+    year: 2016
+    venue: "Tax Policy and the Economy"
+    doi: "10.1086/685597"
+    url: "https://doi.org/10.1086/685597"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The standard evidence that US income tax credits for clean energy have flowed disproportionately to higher-income households."
+  - id: newell2019us
+    title: "U.S. federal government subsidies for clean energy: Design choices and implications"
+    authors: [Richard G. Newell, William A. Pizer, Daniel Raimi]
+    year: 2019
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2019.02.018"
+    url: "https://doi.org/10.1016/j.eneco.2019.02.018"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Lays out the design choices in federal clean energy subsidies and what makes them more cost-effective, written as a guide for the post-Recovery Act period."
+  - id: aldy2023investment
+    title: "Investment versus Output Subsidies: Implications of Alternative Incentives for Wind Energy"
+    authors: [Joseph E. Aldy, Todd D. Gerarden, Richard L. Sweeney]
+    year: 2023
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/723142"
+    url: "https://doi.org/10.1086/723142"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Natural-experiment evidence that wind farms taking the investment subsidy produce 10 to 12 percent less power than under the output subsidy, the key empirical input to the ITC versus PTC choice in 45Y and 48E."
+  - id: johnston2019nonrefundable
+    title: "Nonrefundable Tax Credits versus Grants: The Impact of Subsidy Form on the Effectiveness of Subsidies for Renewable Energy"
+    authors: [Sarah Johnston]
+    year: 2019
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/702736"
+    url: "https://doi.org/10.1086/702736"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Quantifies how delivering wind subsidies as nonrefundable tax credits rather than grants can weaken them, the problem that transferability and elective pay later addressed."
+  - id: gerarden2023demanding
+    title: "Demanding Innovation: The Impact of Consumer Subsidies on Solar Panel Production Costs"
+    authors: [Todd D. Gerarden]
+    year: 2023
+    venue: "Management Science"
+    doi: "10.1287/mnsc.2022.4662"
+    url: "https://doi.org/10.1287/mnsc.2022.4662"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Dynamic structural model of solar panel makers linking demand-side subsidies to manufacturing innovation and cost, relevant to weighing deployment credits against manufacturing credits."
+
+  # Begin-construction deadlines, expiration risk and credit elections
+  - id: wiser2007using
+    title: "Using the Federal Production Tax Credit to Build a Durable Market for Wind Power in the United States"
+    authors: [Ryan Wiser, Mark Bolinger, Galen Barbose]
+    year: 2007
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2007.10.002"
+    url: "https://doi.org/10.1016/j.tej.2007.10.002"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The classic account of how short, repeatedly lapsing PTC extensions shaped the US wind market, the background to today's begin-construction and safe harbor fights."
+  - id: barradale2010impact
+    title: "Impact of public policy uncertainty on renewable energy investment: Wind power and the production tax credit"
+    authors: [Merrill Jones Barradale]
+    year: 2010
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2010.08.021"
+    url: "https://doi.org/10.1016/j.enpol.2010.08.021"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "Highly cited study of how uncertainty over PTC renewal affects wind investment, and the natural reference for reading the 2025 and 2026 deadline rush."
+  - id: bolinger2009ptc
+    title: "PTC, ITC, or Cash Grant? An Analysis of the Choice Facing Renewable Power Projects in the United States"
+    authors: [Mark Bolinger, Ryan Wiser, Karlynn Cory, Ted James]
+    year: 2009
+    venue: "Lawrence Berkeley National Laboratory"
+    doi: "10.2172/950222"
+    url: "https://doi.org/10.2172/950222"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Works through the project-level election among the PTC, ITC and Section 1603 grant, still the template for how developers value credit options."
+
+  # Tax equity and transferability
+  - id: garrett2023power
+    title: "Power banks: do tax equity investors add value to renewable power projects?"
+    authors: [Daniel Garrett, Sophie Shive]
+    year: 2023
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.4344966"
+    url: "https://doi.org/10.2139/ssrn.4344966"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Using 652 US plants from 2006 to 2024, finds wind plants produce 6 to 9 percent closer to capacity until the tax equity investor exits, while solar plants show no such effect, direct evidence of how credit financing changes operations."
+  - id: talaverazabre2026market
+    title: "A Market for Investment Tax Credits: Lessons From Clean Energy Infrastructure and the Diluting Impact of Pre-Existing Tax Provisions"
+    authors: [David Talavera-Zabre]
+    year: 2026
+    venue: "Public Budgeting & Finance"
+    doi: "10.1111/pbaf.70036"
+    url: "https://doi.org/10.1111/pbaf.70036"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Project-level analysis of how existing tax provisions and timing reduce credit value, and how that shifts the relative benefit of transferability against tax equity; one of very few academic studies of the transfer market."
+
+  # 45X, foreign entity rules and domestic content
+  - id: rodrik2014green
+    title: "Green industrial policy"
+    authors: [Dani Rodrik]
+    year: 2014
+    venue: "Oxford Review of Economic Policy"
+    doi: "10.1093/oxrep/gru025"
+    url: "https://doi.org/10.1093/oxrep/gru025"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The foundational statement of the case for green industrial policy and of how to manage its risks, the conceptual frame for 45X and domestic content rules."
+  - id: helveston2022quantifying
+    title: "Quantifying the cost savings of global solar photovoltaic supply chains"
+    authors: [John Paul Helveston, Gang He, Michael R. Davidson]
+    year: 2022
+    venue: "Nature"
+    doi: "10.1038/s41586-022-05316-6"
+    url: "https://doi.org/10.1038/s41586-022-05316-6"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Estimates what a globalized module supply chain saved, the baseline cost against which localization rules, tariffs and foreign entity limits should be weighed."
+  - id: allcott2024effects
+    title: "The Effects of \"Buy American\": Electric Vehicles and the Inflation Reduction Act"
+    authors: [Hunt Allcott, Reigner Kane, Maximilian Maydanchik, Joseph Shapiro, Felix Tintelnot]
+    year: 2024
+    venue: "NBER Working Paper 33032"
+    doi: "10.3386/w33032"
+    url: "https://doi.org/10.3386/w33032"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "First ex post welfare analysis of the IRA's EV credits, valuing domestic benefits per public dollar and showing that the leasing route around domestic content rules created negative domestic benefits."
+  - id: cheng2024us
+    title: "US industrial policy may reduce electric vehicle battery supply chain vulnerabilities and influence technology choice"
+    authors: [Anthony L. Cheng, Erica R. H. Fuchs, Jeremy J. Michalek]
+    year: 2024
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-024-01649-w"
+    url: "https://doi.org/10.1038/s41560-024-01649-w"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Finds that IRA cell and module credits alone bring estimated US battery costs in line with China, while foreign entity limits in the since-terminated EV credit pushed supply chain diversification, a useful template for how such provisions interact."
+  - id: allan2026us
+    title: "U.S. clean energy supply chains after the Inflation Reduction Act"
+    authors: [Bentley Allan, Jonas Goldman, Shreyas Shende]
+    year: 2026
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ae2698"
+    url: "https://doi.org/10.1088/1748-9326/ae2698"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Measures how far onshoring had gone before the OBBBA, with the US slated to make 61 percent of expected 2025 module demand but only 37 percent of cells and 11 percent of ingots and wafers."
+
+  # 45V clean hydrogen
+  - id: ricks2023minimizing
+    title: "Minimizing emissions from grid-based hydrogen production in the United States"
+    authors: [Wilson Ricks, Qingyu Xu, Jesse D. Jenkins]
+    year: 2023
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/acacb5"
+    url: "https://doi.org/10.1088/1748-9326/acacb5"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The influential modeling case that grid electrolysis needs strict accounting to deserve the top 45V tier, which shaped the three-pillars debate behind the final rules."
+  - id: giovanniello2024influence
+    title: "The influence of additionality and time-matching requirements on the emissions from grid-connected hydrogen production"
+    authors: [Michael A. Giovanniello, Anna N. Cybulsky, Tim Schittekatte, Dharik S. Mallapragada]
+    year: 2024
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01435-0"
+    url: "https://doi.org/10.1038/s41560-023-01435-0"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Shows that conflicting findings on hourly versus annual matching come largely from different interpretations of additionality, the essential counterpoint to Ricks et al."
+
+  # 45Q carbon capture
+  - id: olmstead2025how
+    title: "How to design better incentives for carbon capture and storage in the United States"
+    authors: [Sheila M. Olmstead, Benjamin D. Leibowicz, Charles F. Mason, Andrew R. Waxman, Emily Grubert, HR Huber-Rodriguez, Joseph Stemmler]
+    year: 2025
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2404677122"
+    url: "https://doi.org/10.1073/pnas.2404677122"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Recent high-profile treatment of how US carbon capture incentives should be redesigned, useful for judging 45Q after the OBBBA gave utilization and enhanced oil recovery parity with storage."
+  - id: grubert2023us
+    title: "US power sector carbon capture and storage under the Inflation Reduction Act could be costly with limited or negative abatement potential"
+    authors: [Emily Grubert, Frances Sawyer]
+    year: 2023
+    venue: "Environmental Research: Infrastructure and Sustainability"
+    doi: "10.1088/2634-4505/acbed9"
+    url: "https://doi.org/10.1088/2634-4505/acbed9"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Argues that 45Q rewards producing and storing carbon oxides rather than abatement, so capture can be profitable for generators with little or negative climate benefit."
+
+  # 45Z and biofuel credits
+  - id: degorter2009welfare
+    title: "The Welfare Economics of a Biofuel Tax Credit and the Interaction Effects with Price Contingent Farm Subsidies"
+    authors: [Harry de Gorter, David R. Just]
+    year: 2009
+    venue: "American Journal of Agricultural Economics"
+    doi: "10.1111/j.1467-8276.2008.01190.x"
+    url: "https://doi.org/10.1111/j.1467-8276.2008.01190.x"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The foundational welfare analysis of biofuel tax credits and their interaction with farm supports, the analytical ancestor of debates over 45Z."
+  - id: wu2025policy
+    title: "Policy Options to Achieve US Sustainable Aviation Fuel Targets"
+    authors: [Mengying Wu, Kristen McCormack, William Scott, Aaron Smith, Jingran Zhang, James Stock]
+    year: 2025
+    venue: "NBER Working Paper 34326"
+    doi: "10.3386/w34326"
+    url: "https://doi.org/10.3386/w34326"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Examines how aviation fuel policy interacts with the Renewable Fuel Standard, state low carbon fuel standards and state and federal tax credits, the stack that 45Z now sits in."
+
+  # Tariffs, Section 232 and AD/CVD
+  - id: fajgelbaum2020return
+    title: "The Return to Protectionism"
+    authors: [Pablo D. Fajgelbaum, Pinelopi K. Goldberg, Patrick J. Kennedy, Amit K. Khandelwal]
+    year: 2020
+    venue: "The Quarterly Journal of Economics"
+    doi: "10.1093/qje/qjz036"
+    url: "https://doi.org/10.1093/qje/qjz036"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The leading evidence on the 2018 tariffs, finding complete pass-through to duty-inclusive prices, which sets the prior for who pays Section 232 and AD/CVD duties on energy equipment."
+  - id: flaaen2020production
+    title: "The Production Relocation and Price Effects of US Trade Policy: The Case of Washing Machines"
+    authors: [Aaron Flaaen, Ali Hortaçsu, Felix Tintelnot]
+    year: 2020
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20190611"
+    url: "https://doi.org/10.1257/aer.20190611"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Shows country-specific antidumping duties moved production to other export platforms while broad tariffs raised prices, the same pattern seen as solar supply moved from China to Southeast Asia and then to India, Indonesia and Laos."
+  - id: wang2026incidence
+    title: "The Incidence of the US-China Solar Trade War"
+    authors: [Wenjun Wang, Sébastien Houde]
+    year: 2026
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/736763"
+    url: "https://doi.org/10.1086/736763"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Structural model of upstream manufacturers and downstream installers finding that the US solar tariffs had a large negative effect on US consumers, the most direct evidence on who bears these duties."
+  - id: blonigen2015dumping
+    title: "Dumping and Antidumping Duties"
+    authors: [Bruce Blonigen, Thomas Prusa]
+    year: 2015
+    venue: "NBER Working Paper 21573"
+    doi: "10.3386/w21573"
+    url: "https://doi.org/10.3386/w21573"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Survey of the economics of antidumping by two leading scholars of the field, the grounding needed to read the US solar AD/CVD cases."
+
+  # DOE 202(c) emergency orders
+  - id: baker2026fossil
+    title: "Fossil-Fuel Plant Retirement Disputes and Grid Reliability During the Energy Transition"
+    authors: [Peter C. Baker]
+    year: 2026
+    venue: "SocArXiv preprint"
+    doi: "10.31235/osf.io/bkvqw_v2"
+    url: "https://doi.org/10.31235/osf.io/bkvqw_v2"
+    importance: supporting
+    pillars: [federal-policy-tax]
+    why: "Not peer reviewed, and listed because no journal article on the current 202(c) orders was found; frames Eddystone and Campbell as a coordination failure among plant owners, states, grid operators, FERC, NERC and DOE."
+
+  # Federal permitting and Interior
+  - id: bennon2023hazard
+    title: "A hazard analysis of federal permitting under the national environmental policy act of 1970"
+    authors: [Michael Bennon, Daniel De La Hormaza, R. Richard Geddes]
+    year: 2023
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-023-09465-y"
+    url: "https://doi.org/10.1007/s11149-023-09465-y"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Duration analysis of environmental impact statements, which it reports now typically take about four and a half years and run over 600 pages."
+  - id: mance2025real
+    title: "The Real Story of NEPA Litigation in Clean Energy Permitting"
+    authors: [Anna Mance]
+    year: 2025
+    venue: "Seton Hall Law Review"
+    doi: "10.60095/fihu3839"
+    url: "https://doi.org/10.60095/fihu3839"
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Uses over 2,000 challenges to federal environmental reviews from 2009 to 2023 to argue that critics distort what NEPA litigation does to clean energy, a needed empirical check on the reform debate."
+  - id: scott2020nepa
+    title: "NEPA and National Trends in Federal Infrastructure Siting in the United States"
+    authors: [Tyler Andrew Scott, Nicola Ulibarri, Omar Perez Figueroa]
+    year: 2020
+    venue: "Review of Policy Research"
+    doi: "10.1111/ropr.12399"
+    url: "https://doi.org/10.1111/ropr.12399"
+    importance: supporting
+    pillars: [federal-policy-tax]
+    why: "Maps environmental impact statements from 2013 to 2019 by place, topic and agency, showing that three agencies write most of them; the closest available academic view of how review concentrates, as no paper on the 2025 Interior actions was found."
+
+  # LPO, federal credit and demonstration finance
+  - id: aldy2013preliminary
+    title: "Policy Monitor: A Preliminary Assessment of the American Recovery and Reinvestment Act's Clean Energy Package"
+    authors: [Joseph E. Aldy]
+    year: 2013
+    venue: "Review of Environmental Economics and Policy"
+    doi: "10.1093/reep/res014"
+    url: "https://doi.org/10.1093/reep/res014"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The main early assessment of the Recovery Act clean energy package, the policy episode behind Section 1603 and the first era of large-scale federal clean energy finance."
+  - id: hart2018beyond
+    title: "Beyond the Technology Pork Barrel? An assessment of the Obama administration's energy demonstration projects"
+    authors: [David M. Hart]
+    year: 2018
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2018.04.047"
+    url: "https://doi.org/10.1016/j.enpol.2018.04.047"
+    importance: supporting
+    pillars: [federal-policy-tax]
+    why: "Scores 53 DOE demonstration projects from 2009 to 2011 on selection, termination, cost-sharing and partnerships, the nearest academic evaluation of DOE project finance, as no study of LPO lending itself was found."
+
+reports:
+  # Statutes
+  - id: congress-2025-public-law-119-21
+    title: "An Act to provide for reconciliation pursuant to title II of H. Con. Res. 14 (Public Law 119-21, One Big Beautiful Bill Act)"
+    publisher: "U.S. Congress"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "Primary text of the 2025 rewrite: sections 70511 to 70514, 70521 and 70522 amend 45V, 45Y, 48E, 45X, 45Z and 45Q and add the prohibited foreign entity rules, while section 50403 creates Energy Dominance Financing."
+  - id: congress-2022-public-law-117-169
+    title: "Inflation Reduction Act of 2022 (Public Law 117-169)"
+    publisher: "U.S. Congress"
+    year: 2022
+    url: "https://www.govinfo.gov/content/pkg/PLAW-117publ169/pdf/PLAW-117publ169.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/PLAW-117publ169/pdf/PLAW-117publ169.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The baseline that all later rules amend, creating 45Y, 48E, 45X, 45V and 45Z, enlarging 45Q, and adding elective pay and transferability in sections 6417 and 6418."
+
+  # Treasury and IRS rules
+  - id: treasury-2025-45y-48e-final-regulations
+    title: "Section 45Y Clean Electricity Production Credit and Section 48E Clean Electricity Investment Credit (T.D. 10024)"
+    publisher: "U.S. Department of the Treasury, Internal Revenue Service"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00196.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00196.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Final rules (90 FR 4006) for the technology-neutral credits, issued before the OBBBA, so they must be read alongside its wind and solar termination and foreign entity limits."
+  - id: irs-2025-notice-2025-42
+    title: "Beginning of Construction Requirements for Purposes of the Termination of Clean Electricity Production Credits and Clean Electricity Investment Credits for Applicable Wind and Solar Facilities (Notice 2025-42)"
+    publisher: "Internal Revenue Service"
+    year: 2025
+    url: "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
+    pdf_url: "https://www.irs.gov/pub/irs-drop/n-25-42.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Vacated in full on June 6, 2026, but still the key text for the physical work test: it removed the 5 percent safe harbor for wind and for solar above 1.5 MW, effective September 2, 2025, so many projects were structured under it."
+  - id: ddc-2026-oregon-environmental-council-v-irs
+    title: "Oregon Environmental Council v. Internal Revenue Service, No. 25-4400 (CKK), Memorandum Opinion"
+    publisher: "U.S. District Court for the District of Columbia"
+    year: 2026
+    url: "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv4400-50"
+    pdf_url: "https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv4400-50"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Held Notice 2025-42 arbitrary and capricious and vacated it, reviving the 5 percent safe harbor; Clifford Chance reported no notice of appeal as of September 4, 2026, and no replacement turned up among IRS notices 2026-28 to 2026-75 that resolved on November 1, 2026, so check the docket before relying on this."
+  - id: irs-2026-notice-2026-15
+    title: "Guidance to Apply Interim Safe Harbors for Purposes of Determining a Taxpayer's Material Assistance from a Prohibited Foreign Entity; Other Prohibited Foreign Entity Guidance (Notice 2026-15)"
+    publisher: "Internal Revenue Service"
+    year: 2026
+    url: "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"
+    pdf_url: "https://www.irs.gov/pub/irs-drop/n-26-15.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The main guidance so far on the OBBBA's foreign entity rules, with interim safe harbors for the material assistance cost ratio built on the domestic content tables; firm summaries say the statute calls for dedicated tables by December 31, 2026, and ownership and effective control questions remain open."
+  - id: treasury-2024-transfer-final-regulations
+    title: "Transfer of Certain Credits (T.D. 9993)"
+    publisher: "U.S. Department of the Treasury, Internal Revenue Service"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-04-30/pdf/2024-08926.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-04-30/pdf/2024-08926.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Final section 6418 rules (89 FR 34770, corrected at 89 FR 67859), the legal base of the transfer market; the OBBBA keeps that market but bars transfers to specified foreign entities."
+  - id: treasury-2024-45x-final-regulations
+    title: "Advanced Manufacturing Production Credit (T.D. 10010)"
+    publisher: "U.S. Department of the Treasury, Internal Revenue Service"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-10-28/pdf/2024-24840.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-10-28/pdf/2024-24840.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Final 45X rules (89 FR 85798), to be read with the OBBBA changes that end the credit for wind components produced and sold after 2027 and phase critical minerals down from 2031 to zero after 2033."
+  - id: treasury-2025-45v-final-regulations
+    title: "Credit for Production of Clean Hydrogen and Energy Credit (T.D. 10023)"
+    publisher: "U.S. Department of the Treasury, Internal Revenue Service"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Final 45V rules (90 FR 2224) that keep the three pillars of additionality, deliverability and temporal matching; the OBBBA moved the begin-construction deadline from January 1, 2033 to January 1, 2028."
+  - id: treasury-2026-45z-proposed-regulations
+    title: "Section 45Z Clean Fuel Production Credit (REG-121244-23, Proposed Rule)"
+    publisher: "U.S. Department of the Treasury, Internal Revenue Service"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-02-04/pdf/2026-02246.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-02-04/pdf/2026-02246.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Proposed rules (91 FR 5160) for a credit the OBBBA extended through 2029 and limited to North American feedstocks; no final rule appeared in the Federal Register index on November 1, 2026, and Notice 2026-53 covers the latest emissions rate guidance."
+  - id: irs-2026-notice-2026-50
+    title: "Safe Harbor for the Credit for Carbon Oxide Sequestration under Section 45Q for Qualified Carbon Oxide Reported under Subpart RR (Notice 2026-50)"
+    publisher: "Internal Revenue Service"
+    year: 2026
+    url: "https://www.irs.gov/pub/irs-drop/n-26-50.pdf"
+    pdf_url: "https://www.irs.gov/pub/irs-drop/n-26-50.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Current 45Q guidance, extending the Notice 2026-1 safe harbor to enhanced oil recovery injectant and recapture, read against the OBBBA's parity for utilization and its foreign entity bars."
+
+  # Trade
+  - id: eop-2026-polysilicon-section-232
+    title: "Adjusting Imports of Polysilicon and Its Derivatives Into the United States (Proclamation 11052)"
+    publisher: "Executive Office of the President"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16400.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "The Section 232 action on the solar supply chain, setting minimum import prices and a 15 percent duty on downstream derivatives and replacing the Section 201 solar safeguard that expired in February 2026."
+  - id: ita-2026-solar-cells-india-indonesia-laos
+    title: "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules From India: Final Affirmative Determination of Sales at Less Than Fair Value, and Final Affirmative Determination of Critical Circumstances, In Part"
+    publisher: "U.S. Department of Commerce, International Trade Administration"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-16/pdf/2026-18945.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-09-16/pdf/2026-18945.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Lead notice of six AD/CVD finals (91 FR 58633 to 58658), with India at 123.04 percent AD and 126.09 percent CVD and Indonesia at 94.36 percent AD; the USITC voted affirmative on October 14, 2026, with orders expected around November 2 but not yet confirmed."
+  - id: scotus-2026-learning-resources-v-trump
+    title: "Learning Resources, Inc. v. Trump (No. 24-1287)"
+    publisher: "Supreme Court of the United States"
+    year: 2026
+    url: "https://www.supremecourt.gov/opinions/25pdf/24-1287_new_3135.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/25pdf/24-1287_new_3135.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Held on February 20, 2026 that IEEPA does not authorize tariffs, which puts more weight on statutory tools such as Section 232 and AD/CVD for energy equipment; a temporary Section 122 surcharge followed days later (91 FR 9339)."
+  - id: wto-2026-ds623-panel-report
+    title: "United States - Certain Tax Credits Under the Inflation Reduction Act (DS623), Panel Report"
+    publisher: "World Trade Organization"
+    year: 2026
+    url: "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds623_e.htm"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Circulated January 30, 2026, finding the ITC and PTC domestic content bonuses inconsistent with GATT, TRIMs and SCM rules; the United States appealed on February 23, 2026 while the Appellate Body is non-operational."
+
+  # 202(c)
+  - id: cadc-2026-michigan-v-doe
+    title: "People of the State of Michigan v. United States Department of Energy, No. 25-1159"
+    publisher: "U.S. Court of Appeals for the District of Columbia Circuit"
+    year: 2026
+    url: "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf"
+    pdf_url: "https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Vacated the first Campbell order on September 11, 2026, finding no section 202(c) emergency in the circumstances DOE cited, the first appellate ruling on these orders; DOE has kept issuing new ones, and further review was not confirmed."
+  - id: doe-2026-202c-orders
+    title: "2026 DOE 202(c) Orders"
+    publisher: "U.S. Department of Energy, Office of Cybersecurity, Energy Security, and Emergency Response"
+    year: 2026
+    url: "https://www.energy.gov/ceser/2026-doe-202c-orders"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Primary order-by-order record, with one page per calendar year and numbering through 202-26-50 by October 12, 2026; it covers plant retention renewals such as Campbell, Eddystone, Craig, Schahfer, Culley and TransAlta alongside weather event orders."
+  - id: grid-strategies-2025-federal-mandates-cost
+    title: "The Cost of Federal Mandates to Retain Fossil-Burning Power Plants"
+    publisher: "Grid Strategies LLC"
+    year: 2025
+    url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies_Cost-of-Federal-Mandates-to-Retain-Fossil-Burning-Power-Plants.pdf"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies_Cost-of-Federal-Mandates-to-Retain-Fossil-Burning-Power-Plants.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [federal-policy-tax]
+    why: "Estimates ratepayer costs could exceed $3 billion a year if DOE keeps large fossil plants due to retire through 2028 online; written for Earthjustice, EDF, NRDC and Sierra Club, so treat it as advocacy-commissioned."
+
+  # Permitting and Interior
+  - id: scotus-2025-seven-county
+    title: "Seven County Infrastructure Coalition v. Eagle County (No. 23-975)"
+    publisher: "Supreme Court of the United States"
+    year: 2025
+    url: "https://www.supremecourt.gov/opinions/24pdf/605us1r34_h3ci.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/24pdf/605us1r34_h3ci.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The leading NEPA ruling of this era, requiring substantial deference to agencies on the scope of environmental review, which frames every federal permitting dispute that followed."
+  - id: dmass-2026-renew-northeast-v-interior
+    title: "Renew Northeast v. United States Department of Interior, No. 25-cv-13961-DJC, Memorandum and Order"
+    publisher: "U.S. District Court for the District of Massachusetts"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-0.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-13961/pdf/USCOURTS-mad-1_25-cv-13961-0.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The fullest primary account of Interior's wind and solar actions, preliminarily enjoining on April 21, 2026 the July 2025 secretarial review memo, the IPaC ban and the capacity density test in Secretary's Order 3438; Interior said it would appeal, and the outcome was not confirmed."
+  - id: dmass-2025-new-york-v-trump
+    title: "State of New York v. Trump, No. 25-cv-11221-PBS, Memorandum and Order"
+    publisher: "U.S. District Court for the District of Massachusetts"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-11221/pdf/USCOURTS-mad-1_25-cv-11221-1.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_25-cv-11221/pdf/USCOURTS-mad-1_25-cv-11221-1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Vacated on December 8, 2025 the agency Wind Order that followed the January 2025 wind memorandum (90 FR 8363); the separate December 22, 2025 offshore stop-work orders were enjoined by early February 2026, and the appeals' status was not confirmed."
+
+  # LPO
+  - id: doe-2026-edf-portfolio-performance
+    title: "EDF Portfolio Performance"
+    publisher: "U.S. Department of Energy, Office of Energy Dominance Financing"
+    year: 2026
+    url: "https://www.energy.gov/edf/edf-portfolio-performance"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The former Loan Programs Office's own ledger under its new name: as of September 30, 2026, $132.0 billion issued, $47.5 billion in conditional commitments, $53.2 billion disbursed, and losses of 1.9 percent of disbursements."
+
+  # Modeling and market evidence
+  - id: rhodium-2026-taking-stock
+    title: "Taking Stock 2026: US Energy and Emissions Outlook"
+    publisher: "Rhodium Group"
+    year: 2026
+    url: "https://rhg.com/research/taking-stock-2026/"
+    pdf_url: "https://rhg.com/wp-content/uploads/2026/07/Taking-Stock-2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Independent post-OBBBA baseline of federal and state policy as of June 2026, projecting US emissions 27 to 41 percent below 2005 levels in 2040."
+  - id: crux-2026-mid-year-market-intelligence
+    title: "The State of Clean Energy Finance: 2026 Mid-Year Market Intelligence Report"
+    publisher: "Crux"
+    year: 2026
+    url: "https://www.crux.com/reports/2026-mid-year-market-intelligence-report"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Best public transfer market data, issued as an annual and a mid-year edition, with 2026 averages of $0.913 for ITCs and $0.930 for PTCs and foreign entity discounts of about $0.015 and $0.02; Crux is a market participant."
+  - id: cim-2026-us-clean-energy-supply-chains
+    title: "The State of US Clean Energy Supply Chains in 2026"
+    publisher: "Clean Investment Monitor (Rhodium Group and MIT CEEPR)"
+    year: 2026
+    url: "https://www.cleaninvestmentmonitor.org/reports/us-clean-energy-supply-chains-2026"
+    pdf_url: "https://cdn.prod.website-files.com/6980f98b3ac99646cf221b98/6ad0efc3ae5de3c1d2d641f1_The%20State%20of%20US%20Clean%20Energy%20Supply%20Chains%20in%202026.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [federal-policy-tax]
+    why: "Finds domestic battery module, battery cell and solar cell capacity roughly doubled from Q1 2025 to Q3 2026 even as projected demand fell, the best current test of 45X and foreign entity policy."
+
+books:
+  - id: graetz2011end
+    title: "The End of Energy: The Unmaking of America's Environment, Security, and Independence"
+    authors: [Michael J. Graetz]
+    year: 2011
+    publisher: "The MIT Press"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "A leading tax scholar's history of US energy policy since the 1970s, useful for seeing why federal energy policy keeps defaulting to tax incentives."
+  - id: stokes2020short
+    title: "Short Circuiting Policy: Interest Groups and the Battle Over Clean Energy and Climate Policy in the American States"
+    authors: [Leah Cardamore Stokes]
+    year: 2020
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Explains how organized interests weaken clean energy laws after passage, a state-level account that transfers well to the federal retrenchment of 2025."
+  - id: nahm2021collaborative
+    title: "Collaborative Advantage: Forging Green Industries in the New Global Economy"
+    authors: [Jonas Nahm]
+    year: 2021
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Shows how wind and solar industries developed across China, Germany and the United States, essential background for 45X, domestic content and foreign entity rules."
+  - id: nemet2019how
+    title: "How Solar Energy Became Cheap: A Model for Low-Carbon Innovation"
+    authors: [Gregory F. Nemet]
+    year: 2019
+    publisher: "Routledge"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "The standard history of how solar costs fell, which shows what is at stake when tariffs and localization rules divide a global industry."
+  - id: irwin2017clashing
+    title: "Clashing over Commerce: A History of US Trade Policy"
+    authors: [Douglas A. Irwin]
+    year: 2017
+    publisher: "University of Chicago Press"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The standard history of US trade policy, giving the long view on the tariffs, safeguards and antidumping tools now aimed at energy equipment."
+  - id: gerrard2019legal
+    title: "Legal Pathways to Deep Decarbonization in the United States"
+    authors: [Michael B. Gerrard, John C. Dernbach]
+    year: 2019
+    publisher: "Environmental Law Institute"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Broad legal reference on US decarbonization tools, useful for mapping the statutes behind tax, permitting and public lands disputes, though it predates the IRA."
+  - id: raikar2020renewable
+    title: "Renewable Energy Finance: Theory and Practice"
+    authors: [Santosh Raikar, Seabron Adamson]
+    year: 2020
+    publisher: "Elsevier"
+    importance: core
+    pillars: [federal-policy-tax]
+    why: "Practitioner text with a dedicated chapter on US tax structures for financing renewable projects; it predates transferability."
+  - id: cohen1991technology
+    title: "The Technology Pork Barrel"
+    authors: [Linda R. Cohen, Roger G. Noll]
+    year: 1991
+    publisher: "Brookings Institution"
+    importance: seminal
+    pillars: [federal-policy-tax]
+    why: "The classic study of federal technology commercialization programs, the standard lens for judging the politics of programs like the LPO."
+
+datasets:
+  - id: clean-investment-monitor
+    name: "Clean Investment Monitor"
+    publisher: "Rhodium Group and MIT CEEPR"
+    url: "https://www.cleaninvestmentmonitor.org/"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "Facility-level US data on clean manufacturing and deployment investment, by state and congressional district, with federal spending estimates; the main tracker of how investment responded to the IRA and OBBBA."
+  - id: courtlistener
+    name: "CourtListener"
+    publisher: "Free Law Project"
+    url: "https://www.courtlistener.com/help/api/rest/"
+    access: api-key
+    pillars: [federal-policy-tax]
+    what: "Federal court opinions and dockets through an API; use it to follow the open cases in this pillar, including Oregon Environmental Council v. IRS, Michigan v. DOE and Renew Northeast v. Interior."
+  - id: eia-860m
+    name: "Preliminary Monthly Electric Generator Inventory (Form EIA-860M)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860m/"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "Monthly generator-level data on operating, planned and retiring capacity; use it to test how credit deadlines and 202(c) orders change build and retirement plans."
+  - id: usitc-dataweb
+    name: "USITC DataWeb"
+    publisher: "U.S. International Trade Commission"
+    url: "https://dataweb.usitc.gov/"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "US import, export and tariff data by product code; subheadings 8541.42.00 and 8541.43.00 cover solar cells and modules, which makes it possible to track shifts in sourcing after AD/CVD and Section 232 actions."
+  - id: federal-register-api
+    name: "Federal Register API"
+    publisher: "Office of the Federal Register"
+    url: "https://www.federalregister.gov/api/v1/documents.json"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "Structured access to proclamations, Treasury rules and Commerce and USITC trade notices; the fastest way to find the current primary text in this pillar."
+  - id: doe-edf-projects
+    name: "EDF Projects"
+    publisher: "U.S. Department of Energy, Office of Energy Dominance Financing"
+    url: "https://www.energy.gov/edf/edf-projects"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "DOE's public list of projects in the former Loan Programs Office portfolio; use with the portfolio performance page to follow lending under the Energy Dominance Financing mandate."
+  - id: sabin-climate-backtracker
+    name: "Climate Backtracker"
+    publisher: "Sabin Center for Climate Change Law, Columbia University"
+    url: "https://climate.law.columbia.edu/content/climate-backtracker"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "Running log of federal actions on climate and energy policy, filterable by agency, for building timelines of executive and agency moves; how current its entries are could not be confirmed."
+  - id: treasury-tax-expenditures
+    name: "Tax Expenditures"
+    publisher: "U.S. Department of the Treasury, Office of Tax Analysis"
+    url: "https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "Treasury's estimates of revenue forgone by tax provision, including energy credits; use it to track the official fiscal cost of the credits over time."
+  - id: boem-renewable-energy-gis
+    name: "Renewable Energy GIS Data"
+    publisher: "Bureau of Ocean Energy Management"
+    url: "https://www.boem.gov/renewable-energy/mapping-and-data/renewable-energy-gis-data"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "GIS boundaries of renewable energy lease areas and wind planning areas, last updated February 5, 2025 according to BOEM; useful for mapping lease exposure to Interior actions and court rulings."
+  - id: doe-greet
+    name: "GREET"
+    publisher: "U.S. Department of Energy"
+    url: "https://www.energy.gov/cmei/greet"
+    access: free
+    pillars: [federal-policy-tax]
+    what: "DOE's lifecycle emissions modeling family, the source of the 45VH2-GREET and 45ZCF-GREET variants used for 45V and 45Z; needed to reproduce carbon intensity scores and credit values."

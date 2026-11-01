@@ -1,0 +1,788 @@
+papers:
+  - id: montgomery1972markets
+    title: "Markets in licenses and efficient pollution control programs"
+    authors: [W. David Montgomery]
+    year: 1972
+    venue: "Journal of Economic Theory"
+    doi: "10.1016/0022-0531(72)90049-x"
+    url: "https://doi.org/10.1016/0022-0531(72)90049-x"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "Proves that a competitive market in pollution licenses can reach a target at least cost, the formal basis for every cap-and-trade program in this pillar."
+  - id: weitzman1974prices
+    title: "Prices vs. Quantities"
+    authors: [Martin L. Weitzman]
+    year: 1974
+    venue: "The Review of Economic Studies"
+    doi: "10.2307/2296698"
+    url: "https://doi.org/10.2307/2296698"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "Shows when a price or a quantity instrument gives lower expected losses under cost uncertainty, the framing behind carbon tax versus cap-and-trade debates and hybrid price collars."
+  - id: schmalensee1998interim
+    title: "An Interim Evaluation of Sulfur Dioxide Emissions Trading"
+    authors: [Richard Schmalensee, Paul L. Joskow, A. Denny Ellerman, Juan Pablo Montero, Elizabeth M. Bailey]
+    year: 1998
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.12.3.53"
+    url: "https://doi.org/10.1257/jep.12.3.53"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "First major evidence from the Acid Rain Program: an efficient permit market formed within a few years and costs came in below projections, though over-investment left permit prices below abatement costs."
+  - id: pizer2002combining
+    title: "Combining price and quantity controls to mitigate global climate change"
+    authors: [William A. Pizer]
+    year: 2002
+    venue: "Journal of Public Economics"
+    doi: "10.1016/s0047-2727(01)00118-9"
+    url: "https://doi.org/10.1016/s0047-2727(01)00118-9"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Makes the case for hybrid price and quantity controls under uncertainty, the idea behind the price ceilings and reserves now built into US carbon markets."
+  - id: schmalensee2017lessons
+    title: "Lessons Learned from Three Decades of Experience with Cap and Trade"
+    authors: [Richard Schmalensee, Robert N. Stavins]
+    year: 2017
+    venue: "Review of Environmental Economics and Policy"
+    doi: "10.1093/reep/rew017"
+    url: "https://doi.org/10.1093/reep/rew017"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Overview of the design and performance of seven major emissions trading programs, and the most efficient single summary of what has worked and why."
+  - id: dobbelinghildebrandt2024systematic
+    title: "Systematic review and meta-analysis of ex-post evaluations on the effectiveness of carbon pricing"
+    authors: [Niklas Döbbeling-Hildebrandt, Klaas Miersch, Tarun M. Khanna, Marion Bachelet, Stephan B. Bruns, Max Callaghan, Ottmar Edenhofer, Christian Flachsland, Piers M. Forster, Matthias Kalkuhl, Nicolas Koch, William F. Lamb, Nils Ohlendorf, Jan Christoph Steckel, Jan C. Minx]
+    year: 2024
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-024-48512-w"
+    url: "https://doi.org/10.1038/s41467-024-48512-w"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Pools 483 effect sizes from 80 causal evaluations across 21 carbon pricing schemes and finds immediate, substantial emission cuts for at least 17 of them, even at low prices."
+  - id: murray2015greenhouse
+    title: "Why have greenhouse emissions in RGGI states declined? An econometric attribution to economic, energy market, and policy factors"
+    authors: [Brian C. Murray, Peter T. Maniloff]
+    year: 2015
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2015.07.013"
+    url: "https://doi.org/10.1016/j.eneco.2015.07.013"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Separates RGGI from the recession, companion programs and cheap gas, and finds regional emissions would have been 24% higher without the program, about half of the observed reduction."
+  - id: fell2018leakage
+    title: "Leakage in regional environmental policy: The case of the regional greenhouse gas initiative"
+    authors: [Harrison Fell, Peter Maniloff]
+    year: 2018
+    venue: "Journal of Environmental Economics and Management"
+    doi: "10.1016/j.jeem.2017.10.007"
+    url: "https://doi.org/10.1016/j.jeem.2017.10.007"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Uses generation and transmission data to show RGGI cut coal-fired output inside the region while raising combined-cycle gas output in surrounding regions, the main evidence on RGGI leakage."
+  - id: chan2019unintended
+    title: "Unintended consequences of cap-and-trade? Evidence from the Regional Greenhouse Gas Initiative"
+    authors: [Nathan W. Chan, John W. Morrow]
+    year: 2019
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2019.01.007"
+    url: "https://doi.org/10.1016/j.eneco.2019.01.007"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Finds RGGI lowered SO2 emissions and damages, but trading moved generation toward places with higher marginal damages and some output leaked to nearby states, though less than ex ante studies predicted."
+  - id: burtraw2022price
+    title: "Price-Responsive Allowance Supply in Emissions Markets"
+    authors: [Dallas Burtraw, Charles Holt, Karen Palmer, William Shobe]
+    year: 2022
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/720690"
+    url: "https://doi.org/10.1086/720690"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Proposes allowance supply that responds to price at auction and shows in experiments and simulations that it outperforms fixed-price and fixed-quantity instruments, the logic behind stepped reserves such as RGGI's."
+  - id: borenstein2019expecting
+    title: "Expecting the Unexpected: Emissions Uncertainty and Environmental Market Design"
+    authors: [Severin Borenstein, James Bushnell, Frank A. Wolak, Matthew Zaragoza-Watkins]
+    year: 2019
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20161218"
+    url: "https://doi.org/10.1257/aer.20161218"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Shows that business-as-usual uncertainty in California dwarfs price-responsive abatement, so the allowance price is very likely to be set by an administrative floor or ceiling."
+  - id: hernandezcortes2023environmental
+    title: "Do environmental markets cause environmental injustice? Evidence from California's carbon market"
+    authors: [Danae Hernandez-Cortes, Kyle C. Meng]
+    year: 2023
+    venue: "Journal of Public Economics"
+    doi: "10.1016/j.jpubeco.2022.104786"
+    url: "https://doi.org/10.1016/j.jpubeco.2022.104786"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Estimates that California's program cut GHG and local pollutants 3-9% a year at industrial facilities regulated only by the carbon market and narrowed environmental justice gaps by 6-10% annually."
+  - id: cullenward2019tracking
+    title: "Tracking banking in the Western Climate Initiative cap-and-trade program"
+    authors: [Danny Cullenward, Mason Inman, Michael D. Mastrandrea]
+    year: 2019
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ab50df"
+    url: "https://doi.org/10.1088/1748-9326/ab50df"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Presents methods for tracking banking in the California-Quebec market and finds that by end-2018 participants held more unused instruments than the regulator anticipated for 2020, the core of the overallocation debate."
+  - id: lessmann2024effect
+    title: "The effect of cap-and-trade on sectoral emissions: Evidence from California"
+    authors: [Christian Lessmann, Niklas Kramer]
+    year: 2024
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2024.114066"
+    url: "https://doi.org/10.1016/j.enpol.2024.114066"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Synthetic control study for 2005-2019 that puts California power emissions 48% below the counterfactual and industrial emissions 6% above it, crediting complementary policies for the power sector result."
+  - id: gillenwater2008redefining
+    title: "Redefining RECs—Part 1: Untangling attributes and offsets"
+    authors: [Michael Gillenwater]
+    year: 2008
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2008.02.036"
+    url: "https://doi.org/10.1016/j.enpol.2008.02.036"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Separates the attributes a renewable energy certificate conveys from the reductions an offset claims, the starting point for any serious discussion of what a REC is."
+  - id: brander2018creative
+    title: "Creative accounting: A critical perspective on the market-based method for reporting purchased electricity (scope 2) emissions"
+    authors: [Matthew Brander, Michael Gillenwater, Francisco Ascui]
+    year: 2018
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2017.09.051"
+    url: "https://doi.org/10.1016/j.enpol.2017.09.051"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Argues that buying contractual emission factors is very unlikely to increase renewable generation, the critique of the market-based Scope 2 method that still frames the GHG Protocol revision."
+  - id: bjorn2022renewable
+    title: "Renewable energy certificates threaten the integrity of corporate science-based targets"
+    authors: [Anders Bjørn, Shannon M. Lloyd, Matthew Brander, H. Damon Matthews]
+    year: 2022
+    venue: "Nature Climate Change"
+    doi: "10.1038/s41558-022-01379-5"
+    url: "https://doi.org/10.1038/s41558-022-01379-5"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Shows that without REC-based claims, corporate 2015-2019 Scope 2 trajectories no longer align with 1.5 C, and that 42% of committed reductions would not be real-world mitigation if the trend continues."
+  - id: miller2022hourly
+    title: "Hourly accounting of carbon emissions from electricity consumption"
+    authors: [Gregory J. Miller, Kevin Novan, Alan Jenn]
+    year: 2022
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ac6147"
+    url: "https://doi.org/10.1088/1748-9326/ac6147"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Shows that annual-average accounting can over- or under-estimate carbon inventories by as much as 35% in some settings and barely at all in others, the empirical case for hourly inventories."
+  - id: xu2024system
+    title: "System-level impacts of voluntary carbon-free electricity procurement strategies"
+    authors: [Qingyu Xu, Wilson Ricks, Aneesha Manocha, Neha Patankar, Jesse D. Jenkins]
+    year: 2024
+    venue: "Joule"
+    doi: "10.1016/j.joule.2023.12.007"
+    url: "https://doi.org/10.1016/j.joule.2023.12.007"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Models the system-level effects of voluntary procurement strategies, including 24/7 carbon-free matching, and is a leading modeling reference in the hourly matching debate."
+  - id: giovanniello2024influence
+    title: "The influence of additionality and time-matching requirements on the emissions from grid-connected hydrogen production"
+    authors: [Michael A. Giovanniello, Anna N. Cybulsky, Tim Schittekatte, Dharik S. Mallapragada]
+    year: 2024
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01435-0"
+    url: "https://doi.org/10.1038/s41560-023-01435-0"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Explains conflicting time-matching results by differences in how additionality is modeled, with far lower consequential emissions under annual matching in a non-compete framework, which matters well beyond hydrogen."
+  - id: scholta2025temporal
+    title: "Temporal matching as an accounting principle for green electricity claims"
+    authors: [Hanna F. Scholta, Maximilian J. Blaschke]
+    year: 2025
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-025-65125-z"
+    url: "https://doi.org/10.1038/s41467-025-65125-z"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Uses European certificate and market data to expose seasonal and intra-day mismatches hidden by annual matching and proposes moving through quarterly or monthly matching to hourly."
+  - id: holland2022marginal
+    title: "Why marginal CO2 emissions are not decreasing for US electricity: Estimates and implications for climate policy"
+    authors: [Stephen P. Holland, Matthew J. Kotchen, Erin T. Mansur, Andrew J. Yates]
+    year: 2022
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2116632119"
+    url: "https://doi.org/10.1073/pnas.2116632119"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Estimates US marginal CO2 rates by region, hour and year and traces their persistence to greater reliance on coal at the margin, a key input for consequential accounting of load and procurement."
+  - id: yin2010state
+    title: "Do state renewable portfolio standards promote in-state renewable generation?"
+    authors: [Haitao Yin, Nicholas Powers]
+    year: 2010
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2009.10.067"
+    url: "https://doi.org/10.1016/j.enpol.2009.10.067"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Introduces a design-aware measure of RPS stringency and finds a significant positive effect on in-state renewables, one that free trade in RECs can significantly weaken."
+  - id: greenstone2019renewable
+    title: "Do Renewable Portfolio Standards Deliver Cost-Effective Carbon Abatement?"
+    authors: [Michael Greenstone, Ishan Nath]
+    year: 2019
+    venue: "SSRN Electronic Journal"
+    doi: "10.2139/ssrn.3374942"
+    url: "https://doi.org/10.2139/ssrn.3374942"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Working paper finding electricity prices 11% higher seven years after RPS passage and carbon emissions 11-24% lower, implying $80-$210 per ton of CO2 abated in preferred specifications."
+  - id: deschenes2023causal
+    title: "Causal effects of Renewable Portfolio Standards on renewable investments and generation: The role of heterogeneity and dynamics"
+    authors: [Olivier Deschenes, Christopher Malloy, Gavin McDonald]
+    year: 2023
+    venue: "Resource and Energy Economics"
+    doi: "10.1016/j.reseneeco.2023.101393"
+    url: "https://doi.org/10.1016/j.reseneeco.2023.101393"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Applies staggered-adoption methods to 1990-2019 state data and finds RPS policies raised wind capacity by 600-1200 MW, about 44%, with no significant effect on solar and most additions arriving after five years."
+  - id: borenstein2023carbon
+    title: "Carbon Pricing, Clean Electricity Standards, and Clean Electricity Subsidies on the Path to Zero Emissions"
+    authors: [Severin Borenstein, Ryan Kellogg]
+    year: 2023
+    venue: "Environmental and Energy Policy and the Economy"
+    doi: "10.1086/722675"
+    url: "https://doi.org/10.1086/722675"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Compares the main power sector decarbonization instruments and finds the emissions gap between a carbon tax and a clean electricity standard on the same phase-out timeline may be quite small."
+  - id: searchinger2008use
+    title: "Use of U.S. Croplands for Biofuels Increases Greenhouse Gases Through Emissions from Land-Use Change"
+    authors: [Timothy Searchinger, Ralph Heimlich, R. A. Houghton, Fengxia Dong, Amani Elobeid, Jacinto Fabiosa, Simla Tokgoz, Dermot Hayes, Tun-Hsiang Yu]
+    year: 2008
+    venue: "Science"
+    doi: "10.1126/science.1151861"
+    url: "https://doi.org/10.1126/science.1151861"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "Put indirect land-use change at the center of biofuel accounting by showing corn ethanol can raise greenhouse gases once cropland conversion is counted, which reshaped RFS and LCFS lifecycle rules."
+  - id: knittel2017pass
+    title: "The Pass-Through of RIN Prices to Wholesale and Retail Fuels under the Renewable Fuel Standard"
+    authors: [Christopher R. Knittel, Ben S. Meiselman, James H. Stock]
+    year: 2017
+    venue: "Journal of the Association of Environmental and Resource Economists"
+    doi: "10.1086/692071"
+    url: "https://doi.org/10.1086/692071"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Estimates long-run pass-through of RIN prices to wholesale fuel spreads of 1.00, with retail E85 the one clear failure, the baseline evidence on who bears RIN costs."
+  - id: lade2018policy
+    title: "Policy Shocks and Market-Based Regulations: Evidence from the Renewable Fuel Standard"
+    authors: [Gabriel E. Lade, C.-Y. Cynthia Lin Lawell, Aaron Smith]
+    year: 2018
+    venue: "American Journal of Agricultural Economics"
+    doi: "10.1093/ajae/aax097"
+    url: "https://doi.org/10.1093/ajae/aax097"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Uses three 2013 policy shocks to show how regulatory news moves RIN markets; the largest cut the value of the industry's compliance obligation by $7 billion."
+  - id: lark2022environmental
+    title: "Environmental outcomes of the US Renewable Fuel Standard"
+    authors: [Tyler J. Lark, Nathan P. Hendricks, Aaron Smith, Nicholas Pates, Seth A. Spawn-Lee, Matthew Bougie, Eric G. Booth, Christopher J. Kucharik, Holly K. Gibbs]
+    year: 2022
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2101084119"
+    url: "https://doi.org/10.1073/pnas.2101084119"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Field-scale estimate that the RFS raised corn prices 30% and expanded cropland by 2.1 Mha, leaving corn ethanol's carbon intensity no less than gasoline and likely at least 24% higher."
+  - id: holland2009greenhouse
+    title: "Greenhouse Gas Reductions under Low Carbon Fuel Standards?"
+    authors: [Stephen P. Holland, Jonathan E. Hughes, Christopher R. Knittel]
+    year: 2009
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.1.1.106"
+    url: "https://doi.org/10.1257/pol.1.1.106"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "Foundational economics of the LCFS: it decreases high-carbon fuel output but increases low-carbon output, can in principle raise net emissions, and carries large average abatement costs."
+  - id: yeh2016review
+    title: "A review of low carbon fuel policies: Principles, program status and future directions"
+    authors: [Sonia Yeh, Julie Witcover, Gabriel E. Lade, Daniel Sperling]
+    year: 2016
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2016.07.029"
+    url: "https://doi.org/10.1016/j.enpol.2016.07.029"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Reviews the principles, program status and future directions of low carbon fuel policies, the standard entry point to how LCFS-type credit markets work."
+  - id: bushnell2017strategic
+    title: "Strategic Policy Choice in State-Level Regulation: The EPA's Clean Power Plan"
+    authors: [James B. Bushnell, Stephen P. Holland, Jonathan E. Hughes, Christopher R. Knittel]
+    year: 2017
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20150237"
+    url: "https://doi.org/10.1257/pol.20150237"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Shows that inefficient rate standards can be a dominant state strategy under the Clean Power Plan, and that uncoordinated choices lower welfare and raise emissions, a warning for any state-implemented federal rule."
+  - id: driscoll2015us
+    title: "US power plant carbon standards and clean air and health co-benefits"
+    authors: [Charles T. Driscoll, Jonathan J. Buonocore, Jonathan I. Levy, Kathleen F. Lambert, Dallas Burtraw, Stephen B. Reid, Habibollah Fakhraei, Joel Schwartz]
+    year: 2015
+    venue: "Nature Climate Change"
+    doi: "10.1038/nclimate2598"
+    url: "https://doi.org/10.1038/nclimate2598"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Compares three designs for US power plant carbon standards and finds health co-benefits depend on design, with a stringent but flexible policy that counts demand-side efficiency yielding the most."
+  - id: duffy2019strengthened
+    title: "Strengthened scientific support for the Endangerment Finding for atmospheric greenhouse gases"
+    authors: [Philip B. Duffy, Christopher B. Field, Noah S. Diffenbaugh, Scott C. Doney, Zoe Dutton, Sherri Goodman, Lisa Heinzerling, Solomon Hsiang, David B. Lobell, Loretta J. Mickley, Samuel Myers, Susan M. Natali, Camille Parmesan, Susan Tierney, A. Park Williams]
+    year: 2019
+    venue: "Science"
+    doi: "10.1126/science.aat5982"
+    url: "https://doi.org/10.1126/science.aat5982"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Reviews the post-2009 evidence and concludes it lends increased support to the finding that six well-mixed greenhouse gases endanger public health and welfare, the peer-reviewed companion to the endangerment record."
+  - id: west2023action
+    title: "Action needed to make carbon offsets from forest conservation work for climate change mitigation"
+    authors: [Thales A. P. West, Sven Wunder, Erin O. Sills, Jan Börner, Sami W. Rifai, Alexandra N. Neidermeier, Gabriel P. Frey, Andreas Kontoleon]
+    year: 2023
+    venue: "Science"
+    doi: "10.1126/science.ade3535"
+    url: "https://doi.org/10.1126/science.ade3535"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Synthetic control evaluation of 26 voluntary avoided-deforestation sites in six countries finding that most did not significantly reduce deforestation, and that those that did fell well short of their claims."
+  - id: probst2024systematic
+    title: "Systematic assessment of the achieved emission reductions of carbon crediting projects"
+    authors: [Benedict S. Probst, Malte Toetzke, Andreas Kontoleon, Laura Díaz Anadón, Jan C. Minx, Barbara K. Haya, Lambert Schneider, Philipp A. Trotter, Thales A. P. West, Annelise Gill-Wiehl, Volker H. Hoffmann]
+    year: 2024
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-024-53645-z"
+    url: "https://doi.org/10.1038/s41467-024-53645-z"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Estimates that less than 16% of credits issued to the projects studied are real reductions, with results by project type from 68% for HFC-23 to no significant effect for wind and improved forest management."
+  - id: badgley2021systematic
+    title: "Systematic over-crediting in California's forest carbon offsets program"
+    authors: [Grayson Badgley, Jeremy Freeman, Joseph J. Hamman, Barbara Haya, Anna T. Trugman, William R. L. Anderegg, Danny Cullenward]
+    year: 2021
+    venue: "Global Change Biology"
+    doi: "10.1111/gcb.15943"
+    url: "https://doi.org/10.1111/gcb.15943"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Shows that crediting forest projects against coarse regional carbon averages allows adverse selection, so California's compliance offsets fall far short of their climate-equivalence claims."
+  - id: trencher2024demand
+    title: "Demand for low-quality offsets by major companies undermines climate integrity of the voluntary carbon market"
+    authors: [Gregory Trencher, Sascha Nick, Jordan Carlson, Matthew Johnson]
+    year: 2024
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-024-51151-w"
+    url: "https://doi.org/10.1038/s41467-024-51151-w"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Traces corporate offset purchases and finds 87% carry a high risk of not providing real and additional reductions, showing that buyer demand helps sustain low quality."
+  - id: tang2025tropical
+    title: "Tropical forest carbon offsets deliver partial gains amid persistent over-crediting"
+    authors: [Yuzhi Tang, Chao Yang, Haishan Wu, Zihao Xu, Linlin Tan, Wei Tu, Bowen Li, Zhaopeng Li, Zhijun Wang, Kai Guo, Siting Xiong, Shoubin Chen, Bo Zhang, Jindong Tian, Yu Hu, Zhipeng Chen, Jonathan M. Chase, Qingquan Li]
+    year: 2025
+    venue: "Science"
+    doi: "10.1126/science.adw4094"
+    url: "https://doi.org/10.1126/science.adw4094"
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Evaluates 52 voluntary REDD+ projects in 12 countries: only 19% met their reported targets and about 13.2% of tradable credits are supported, though climate benefits exceed some earlier assessments."
+reports:
+  - id: potomac-2026-rggi-annual-market-report
+    title: "Annual Report on the Market for RGGI CO2 Allowances: 2025"
+    publisher: "Potomac Economics (RGGI market monitor)"
+    year: 2026
+    url: "https://www.rggi.org/auctions/market-monitor-reports"
+    pdf_url: "https://www.rggi.org/sites/default/files/Uploads/Market-Monitor/Annual-Reports/MM_2025_Annual_Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "The independent monitor's yearly record of auctions, secondary trading and emissions; by the end of 2025 RGGI had held 70 auctions selling 1.51 billion allowances for $10.1 billion."
+  - id: rggi-2025-third-program-review-model-rule
+    title: "RGGI 2025 Model Rule (Third Program Review)"
+    publisher: "RGGI, Inc."
+    year: 2025
+    url: "https://www.rggi.org/program-overview-and-design/program-review"
+    pdf_url: "https://www.rggi.org/sites/default/files/Uploads/Program-Review/Release/Model_Rule_2025_07_03.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Sets the design from 2027: an 11-state cap of 90.2 million tons falling through 2037, two cost containment reserve tiers at $19.50 and $29.25, a $9.00 minimum reserve price replacing the emissions containment reserve, and no new offsets."
+  - id: carb-2026-cap-and-invest-regulation
+    title: "California Cap on Greenhouse Gas Emissions and Market-Based Compliance Mechanisms Regulation (2026 Cap-and-Invest amendments)"
+    publisher: "California Air Resources Board"
+    year: 2026
+    url: "https://ww2.arb.ca.gov/rulemaking/2026/cap-and-invest2026"
+    pdf_url: "https://ww2.arb.ca.gov/sites/default/files/cap-and-trade/regulation/Cap-and-Invest%20Regulation%20Unofficial%20Sept%201%202026.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Current rule text after the AB 1207 reauthorization: allowance budgets through 2045 lose over 1 billion allowances and allocation changes, approved by OAL on August 31 and effective September 1, 2026."
+  - id: carb-2025-lcfs-regulation
+    title: "Low Carbon Fuel Standard Regulation (unofficial version effective July 1, 2025)"
+    publisher: "California Air Resources Board"
+    year: 2025
+    url: "https://ww2.arb.ca.gov/our-work/programs/low-carbon-fuel-standard/lcfs-regulation"
+    pdf_url: "https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Current rule text after the 2024 amendments, with gasoline benchmarks falling to 69.40 gCO2e/MJ in 2030 and 9.91 in 2045 and an Automatic Acceleration Mechanism assessed quarterly from May 2027."
+  - id: ecology-2026-linkage-agreement
+    title: "Agreement on the Harmonization of Carbon Market Programs for Reducing Greenhouse Gas Emissions (Washington-California-Québec linkage agreement)"
+    publisher: "Washington State Department of Ecology"
+    year: 2026
+    url: "https://apps.ecology.wa.gov/publications/summarypages/2614018.html"
+    pdf_url: "https://apps.ecology.wa.gov/publications/parts/2614018part2.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Signed in June 2026 to harmonize the three programs and allow joint auctions; Washington finished its rule changes in September 2026, while California and Québec are still completing theirs ahead of an expected 2027 shared market."
+  - id: ecology-2026-linkage-criteria-findings
+    title: "Cap-and-Invest Linkage Criteria Findings"
+    publisher: "Washington State Department of Ecology"
+    year: 2026
+    url: "https://apps.ecology.wa.gov/publications/SummaryPages/2614020.html"
+    pdf_url: "https://apps.ecology.wa.gov/publications/documents/2614020.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Ecology's 211-page evaluation of the Climate Commitment Act's linkage criteria, published with the Director's June 2026 decision to link and the best official account of how the Washington program works."
+  - id: rff-2025-washington-linkage-negotiations
+    title: "Considerations for Washington's Linkage Negotiations with California and Québec"
+    publisher: "Resources for the Future"
+    year: 2025
+    url: "https://www.rff.org/publications/reports/considerations-for-washingtons-linkage-negotiations-with-california-and-quebec/"
+    pdf_url: "https://media.rff.org/documents/Report_25-05_Bu5rhlh.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Independent analysis of auction revenue and emissions with and without linkage, and of effects on overburdened communities; no peer-reviewed Washington market study was found, so this fills that gap."
+  - id: ghgp-2015-scope-2-guidance
+    title: "GHG Protocol Scope 2 Guidance"
+    publisher: "GHG Protocol (World Resources Institute and WBCSD)"
+    year: 2015
+    url: "https://ghgprotocol.org/scope-2-guidance"
+    pdf_url: "https://ghgprotocol.org/sites/default/files/2023-03/Scope%202%20Guidance.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "The standard still in force, requiring dual location-based and market-based reporting; nearly every corporate REC and clean energy claim rests on its market-based method."
+  - id: ghgp-2025-scope-2-public-consultation
+    title: "Public Consultation: Scope 2"
+    publisher: "GHG Protocol"
+    year: 2025
+    url: "https://ghgprotocol.org/feedback-opportunities"
+    pdf_url: "https://ghgprotocol.org/sites/default/files/2025-10/GHG-Protocol-Scope2-Public-Consultation.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "The draft revision open from October 2025 to January 2026, which would count certificates in the market-based method only if hourly matched and from deliverable grid regions, with exemptions and a legacy clause."
+  - id: ghgp-2026-scope-2-consultation-summary
+    title: "Scope 2 Public Consultation Summary"
+    publisher: "GHG Protocol"
+    year: 2026
+    url: "https://ghgprotocol.org/blog/scope-2-market-based-method-update-2025-2026-public-consultation-current-status"
+    pdf_url: "https://ghgprotocol.org/sites/default/files/2026-08/S2-PublicConsultationSummaryofFeedback-2026.08.25.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Nearly 1,100 responses from 56 countries showed low support for hourly matching and deliverability as proposed; the linked October 2026 status note covers a two-method option, a Q2 2027 consultation and a Q4 2028 joint ISO standard."
+  - id: iea-2022-clean-electricity-procurement
+    title: "Advancing Decarbonisation through Clean Electricity Procurement"
+    publisher: "International Energy Agency"
+    year: 2022
+    url: "https://www.iea.org/reports/advancing-decarbonisation-through-clean-electricity-procurement"
+    pdf_url: "https://www.iea.org/files/4a07d1b5-1beb-4611-874d-7acd4f21d9eb/AdvancingDecarbonisationthroughCleanElectricityProcurement.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Models how procurement strategies affect emissions, cost and technology deployment, and finds that granular goals such as hourly matching stimulate the wider portfolio of flexible technologies."
+  - id: treasury-2025-45v-final-regulations
+    title: "Credit for Production of Clean Hydrogen and Energy Credit"
+    publisher: "US Department of the Treasury and Internal Revenue Service (Federal Register, 90 FR 2224)"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Final 45V rules built on incrementality, temporal matching and deliverability tests for energy attribute certificates, with hourly matching required from January 1, 2030, and the closest regulatory precedent for the Scope 2 debate."
+  - id: nlr-2025-voluntary-power-market
+    title: "The State of the U.S. Voluntary Power Market (2024 Data)"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    year: 2025
+    url: "https://www.nlr.gov/analysis/voluntary-power-procurement"
+    pdf_url: "https://www.nlr.gov/docs/libraries/analysis/the-state-of-the-us-voluntary-power-market-2024-data.pdf?sfvrsn=883c6642_4"
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "Annual sizing of the voluntary market: about 9.2 million customers procured about 315 million MWh of renewable energy in 2024, roughly 8% of US retail sales."
+  - id: lbnl-2026-state-electricity-resource-standards
+    title: "U.S. State Electricity Resource Standards: 2026 Data Update"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/projects/renewables-portfolio"
+    pdf_url: "https://emp.lbl.gov/sites/default/files/2026-06/State%20Electricity%20Resource%20Standards-2026%20Data%20Update.pdf"
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "The reference tracker for state standards, formerly the RPS status update: 27 states plus DC with an RPS, 16 states with broader clean standards, about 15 GW added for compliance in 2025, plus REC price and cost trends."
+  - id: epa-2026-rfs-set-2-final-rule
+    title: "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement, and Other Changes"
+    publisher: "US Environmental Protection Agency (Federal Register, 91 FR 16388)"
+    year: 2026
+    url: "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "The Set 2 rule behind current RIN demand: 2026-2027 volumes with a 70 percent reallocation of small refinery exemptions granted for 2023-2025, plus removal of renewable electricity as a qualifying fuel."
+  - id: crs-2026-renewable-fuel-standard-overview
+    title: "The Renewable Fuel Standard (RFS): An Overview"
+    publisher: "Congressional Research Service"
+    year: 2026
+    url: "https://www.congress.gov/crs-product/R43325"
+    pdf_url: "https://www.congress.gov/crs_external_products/R/PDF/R43325/R43325.57.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [environmental-markets]
+    why: "Short primer on the statute, compliance and the Set 1 and Set 2 rules, updated for Congress and the quickest way into RFS mechanics."
+  - id: epa-2009-endangerment-finding
+    title: "Endangerment and Cause or Contribute Findings for Greenhouse Gases Under Section 202(a) of the Clean Air Act"
+    publisher: "US Environmental Protection Agency (Federal Register, 74 FR 66496)"
+    year: 2009
+    url: "https://www.govinfo.gov/content/pkg/FR-2009-12-15/pdf/E9-29537.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2009-12-15/pdf/E9-29537.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "The original finding that well-mixed greenhouse gases endanger public health and welfare, which underpinned federal vehicle GHG standards until EPA rescinded it in 2026."
+  - id: epa-2026-endangerment-rescission
+    title: "Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act"
+    publisher: "US Environmental Protection Agency (Federal Register, 91 FR 7686)"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-02-18/pdf/2026-03157.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-02-18/pdf/2026-03157.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Rescinds the 2009 findings and repeals all vehicle GHG standards, effective April 20, 2026, on the reading that section 202(a)(1) does not authorize standards in response to global climate change concerns."
+  - id: epa-2026-carbon-standards-partial-repeal
+    title: "Partial Repeal of the Carbon Pollution Standards for Fossil Fuel-Fired Electric Generating Units"
+    publisher: "US Environmental Protection Agency (Federal Register, 91 FR 58954)"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [environmental-markets]
+    why: "Repeals most of the 2024 Carbon Pollution Standards, effective November 16, 2026; a concurrent supplemental proposal (91 FR 59002) argues section 111 does not authorize power plant GHG regulation at all."
+  - id: nasem-2025-ghg-effects
+    title: "Effects of Human-Caused Greenhouse Gas Emissions on U.S. Climate, Health, and Welfare"
+    publisher: "National Academies of Sciences, Engineering, and Medicine"
+    year: 2025
+    url: "https://doi.org/10.17226/29239"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Consensus study prompted by EPA's August 2025 proposal, finding the 2009 endangerment finding accurate, durable and now reinforced by even stronger evidence."
+  - id: scotus-2022-west-virginia-v-epa
+    title: "West Virginia v. EPA, 597 U.S. 697 (2022)"
+    publisher: "Supreme Court of the United States"
+    year: 2022
+    url: "https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf"
+    pdf_url: "https://www.supremecourt.gov/opinions/21pdf/20-1530_n758.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "Bars generation shifting under section 111(d) through the major questions doctrine, the holding EPA invokes in its 2026 repeal and the boundary for any future power plant carbon rule."
+  - id: ecosystem-marketplace-2025-sovcm
+    title: "2025 State of the Voluntary Carbon Market (SOVCM): Meeting the Moment: Renewing Trust in Carbon Finance"
+    publisher: "Ecosystem Marketplace"
+    year: 2025
+    url: "https://www.ecosystemmarketplace.com/publications/2025-state-of-the-voluntary-carbon-market-sovcm/"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "The annual supply and demand survey of voluntary credits, combining participant disclosures with registry data; this is the latest edition listed on the publisher's site."
+  - id: icvcm-2024-core-carbon-principles
+    title: "Core Carbon Principles, Assessment Framework and Assessment Procedure (Version 1.1)"
+    publisher: "Integrity Council for the Voluntary Carbon Market"
+    year: 2024
+    url: "https://icvcm.org/assessment-framework/"
+    pdf_url: "https://icvcm.org/wp-content/uploads/2024/02/CCP-Book-V1.1-FINAL-LowRes-15May24.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [environmental-markets]
+    why: "The main supply-side integrity benchmark for voluntary credits; the same page carries the August 2026 CCP Rule Architecture on how the rules are interpreted and maintained."
+  - id: icap-2026-status-report
+    title: "Emissions Trading Worldwide: ICAP Status Report 2026"
+    publisher: "International Carbon Action Partnership"
+    year: 2026
+    url: "https://icapcarbonaction.com/en/publications/emissions-trading-worldwide-icap-status-report-2026"
+    pdf_url: "https://icapcarbonaction.com/system/files/document/260610_ICAP_SR26_Web.pdf"
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "Annual survey with a factsheet per system, the quickest way to compare RGGI, California and Washington with the 41 systems now in force, which cover 26% of global GHG emissions."
+  - id: world-bank-2026-state-and-trends
+    title: "State and Trends of Carbon Pricing 2026"
+    publisher: "World Bank"
+    year: 2026
+    url: "https://www.worldbank.org/en/publication/state-and-trends-of-carbon-pricing"
+    pdf_url: "https://openknowledge.worldbank.org/server/api/core/bitstreams/9ae836ed-db57-4766-92a5-4616cb1e81f9/content"
+    cadence: annual
+    importance: core
+    pillars: [environmental-markets]
+    why: "Annual global view of carbon taxes, emissions trading and crediting: 2025 government revenues exceeded US$107 billion, and credit retirements ran about 10% below 2024."
+books:
+  - id: dales1968pollution
+    title: "Pollution, Property and Prices"
+    authors: [J. H. Dales]
+    year: 1968
+    publisher: "University of Toronto Press"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "Early statement of the case for transferable pollution rights, which anticipates the allowance markets that followed."
+  - id: ellerman2000markets
+    title: "Markets for Clean Air: The U.S. Acid Rain Program"
+    authors: [A. Denny Ellerman, Paul L. Joskow, Richard Schmalensee, Juan-Pablo Montero, Elizabeth M. Bailey]
+    year: 2000
+    publisher: "Cambridge University Press"
+    importance: seminal
+    pillars: [environmental-markets]
+    why: "The definitive evaluation of the first large US allowance market, and the template for how to judge any later one."
+  - id: tietenberg2006emissions
+    title: "Emissions Trading: Principles and Practice"
+    authors: [Thomas H. Tietenberg]
+    year: 2006
+    publisher: "Resources for the Future"
+    importance: core
+    pillars: [environmental-markets]
+    why: "The standard treatment of tradable permit design, from allocation and banking to market power and monitoring."
+  - id: ellerman2010pricing
+    title: "Pricing Carbon: The European Union Emissions Trading Scheme"
+    authors: [A. Denny Ellerman, Frank J. Convery, Christian de Perthuis, Emilie Alberola, Barbara K. Buchner, Anaïs Delbosc, Cate Hight, Jan Keppler, Felix Chr. Matthes]
+    year: 2010
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Close account of the EU ETS trial period, the main comparator for US programs on allocation, price formation and abatement."
+  - id: raymond2016reclaiming
+    title: "Reclaiming the Atmospheric Commons: The Regional Greenhouse Gas Initiative and a New Model of Emissions Trading"
+    authors: [Leigh Raymond]
+    year: 2016
+    publisher: "MIT Press"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Explains how RGGI broke with free allocation by auctioning allowances as a public asset, and what that changed in the politics of emissions trading."
+  - id: rabe2018price
+    title: "Can We Price Carbon?"
+    authors: [Barry G. Rabe]
+    year: 2018
+    publisher: "MIT Press"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Political economy of why some carbon pricing programs take hold and last while others collapse."
+  - id: cullenward2020making
+    title: "Making Climate Policy Work"
+    authors: [Danny Cullenward, David G. Victor]
+    year: 2020
+    publisher: "Polity"
+    importance: core
+    pillars: [environmental-markets]
+    why: "Argues that political economy keeps carbon market prices too low to drive deep decarbonization, the sharpest critique of market-led climate policy, with California as a central case."
+  - id: khanna2017handbook
+    title: "Handbook of Bioenergy Economics and Policy: Volume II: Modeling Land Use and Greenhouse Gas Implications"
+    authors: [Madhu Khanna, David Zilberman]
+    year: 2017
+    publisher: "Springer"
+    importance: supporting
+    pillars: [environmental-markets]
+    why: "Edited reference on modeling bioenergy land use and greenhouse gas effects, the methods behind the RFS and LCFS lifecycle disputes."
+datasets:
+  - id: rggi-coats
+    name: "RGGI CO2 Allowance Tracking System (RGGI COATS)"
+    publisher: "RGGI, Inc."
+    url: "https://www.rggi.org/allowance-tracking/rggi-coats"
+    access: free
+    pillars: [environmental-markets]
+    what: "Records allowance allocation, transfers, compliance and offset projects for each state program; use it with the auction results at rggi.org to track RGGI supply and holdings."
+  - id: carb-cap-and-invest-program-data
+    name: "California Cap-and-Invest Program Data"
+    publisher: "California Air Resources Board"
+    url: "https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/cap-and-trade-program-data"
+    access: free
+    pillars: [environmental-markets]
+    what: "Data dashboard, Compliance Instrument Reports, CITSS registrant lists and market transfer reports, the base for measuring the private allowance bank and market structure."
+  - id: ecology-cap-and-invest-auctions
+    name: "Washington Cap-and-Invest Auctions and Market"
+    publisher: "Washington State Department of Ecology"
+    url: "https://ecology.wa.gov/air-climate/climate-commitment-act/cap-and-invest/auctions-and-market"
+    access: free
+    pillars: [environmental-markets]
+    what: "Auction notices, past results and market monitoring material for Washington's program, the primary record of its prices and volumes."
+  - id: epa-campd
+    name: "Clean Air Markets Program Data (CAMPD)"
+    publisher: "US Environmental Protection Agency"
+    url: "https://campd.epa.gov/"
+    access: free
+    pillars: [environmental-markets]
+    what: "Power plant emissions, compliance and allowance data for EPA's market-based programs, the usual source for plant-level CO2, SO2 and NOx in RGGI and leakage studies."
+  - id: epa-egrid
+    name: "Emissions & Generation Resource Integrated Database (eGRID)"
+    publisher: "US Environmental Protection Agency"
+    url: "https://www.epa.gov/egrid"
+    access: free
+    pillars: [environmental-markets]
+    what: "Environmental characteristics of almost all US electric power generation, currently through data year 2023; its subregion rates are the usual grid factors for US location-based Scope 2 reporting."
+  - id: epa-rin-data
+    name: "RFS Data: RINs Generated, Available RINs, RIN Trades and Price, RIN Use"
+    publisher: "US Environmental Protection Agency"
+    url: "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information"
+    access: free
+    pillars: [environmental-markets]
+    what: "Official RIN volumes and prices from the EPA Moderated Transaction System by D-code, with linked pages on small refinery exemptions and renewable volume obligations."
+  - id: carb-lcfs-data-dashboard
+    name: "LCFS Data Dashboard"
+    publisher: "California Air Resources Board"
+    url: "https://ww2.arb.ca.gov/resources/documents/lcfs-data-dashboard"
+    access: free
+    pillars: [environmental-markets]
+    what: "Interactive LCFS program charts; read it with CARB's Quarterly Data Summaries and Credit Transfer Activity Reports for credit, deficit and price history."
+  - id: lbnl-state-electricity-resource-standards-data
+    name: "State Electricity Resource Standards data files"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://emp.lbl.gov/projects/renewables-portfolio"
+    access: free
+    pillars: [environmental-markets]
+    what: "State-level RPS and clean electricity standard data behind the annual update, covering demand, target achievement, REC prices and compliance costs."
+  - id: berkeley-voluntary-registry-offsets-database
+    name: "Voluntary Registry Offsets Database"
+    publisher: "Berkeley Carbon Trading Project, UC Berkeley"
+    url: "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database"
+    access: free
+    pillars: [environmental-markets]
+    what: "All offset projects, issuances and retirements listed by ACR, ART, CAR, Gold Standard, Isometric and Verra, including credits eligible under the California-Québec and Washington programs."
+  - id: open-grid-emissions
+    name: "Open Grid Emissions"
+    publisher: "Singularity Energy"
+    url: "https://singularity.energy/open-grid-emissions"
+    access: free
+    pillars: [environmental-markets]
+    what: "Consumption-based and generation-based emission factors for US balancing authorities, annual and monthly from 2005 and hourly from 2019, the main open data for testing hourly accounting."

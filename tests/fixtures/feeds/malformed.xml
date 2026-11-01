@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Broken & Proud</title>
+    <item>
+      <title>First episode survives</title>
+      <guid>broken-1</guid>
+      <pubDate>Tue, 03 Mar 2026 09:30:00 GMT</pubDate>
+      <description>Unescaped <b>markup</b> and an & ampersand.</description>
+    </item>
+    <item>
+      <title>Undeclared prefixes survive</title>
+      <guid>broken-2</guid>
+      <pubDate>Mon, 02 Mar 2026 09:30:00 GMT</pubDate>
+      <dc:date>this tag has no declared namespace</dc:date>
+      <podcast:transcript url="https://cdn.example/broken-2.vtt" type="text/vtt"/>
+      <itunes:duration>10:00</itunes:duration>
+    </item>
+    <item>
+      <title>Unclosed title swallows the rest of this item
+      <guid>broken-3</guid>
+      <pubDate>Sun, 01 Mar 2026 09:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Truncated final item</title>
+      <guid>broken-4</guid>
+      <pubDate>Fri, 27 Feb 2026 09:30:00 GMT</pubDate>
+      <description>The download stopped he

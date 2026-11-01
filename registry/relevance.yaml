@@ -1,0 +1,418 @@
+# Weighted terms that `kb select` looks for in episode titles and descriptions.
+#
+# A term scores its weight once per field, and a title hit counts three times. A show with
+# relevance_filter needs a keyword score of 3, so the scale reads:
+#   2.0  market vocabulary that rarely means anything else
+#   1.5  a specific energy topic
+#   1.0  energy-specific but broad; a title hit alone just clears the filter
+#   0.5  common in other fields; supports an episode but cannot carry a filtered one alone
+# Keep the top of the scale low: the keyword score caps at 10, and heavier weights would
+# push every on-topic episode to the cap and leave only recency to separate them.
+#
+# Matching:
+#   An all-caps form (PJM, ISO-NE, 45Y, RECs) matches exactly, including case. Its plural
+#   is a separate spelling, so list it as an alias.
+#   Any other form ignores case and stops at word boundaries. It also covers its plural in -s
+#   and its hyphenated and closed-up spellings: "data center" finds data-center, datacenters.
+#   Aliases are other spellings of one term and count once between them.
+#
+# Avoid words with an everyday meaning at high weight. "Power forward" is a basketball position,
+# "rate hike" is the Fed, and bare "oil", "gas", "grid" and "storage" mean too many things.
+
+terms:
+  # grid-fundamentals
+  - {term: merit order, weight: 2.0, pillar: grid-fundamentals}
+  - {term: economic dispatch, weight: 2.0, pillar: grid-fundamentals, aliases: [SCED]}
+  - {term: unit commitment, weight: 2.0, pillar: grid-fundamentals, aliases: [SCUC]}
+  - {term: operating reserve, weight: 1.5, pillar: grid-fundamentals, aliases: [spinning reserve, non-spinning reserve]}
+  - {term: frequency regulation, weight: 1.5, pillar: grid-fundamentals, aliases: [frequency response, grid frequency]}
+  - {term: system inertia, weight: 1.5, pillar: grid-fundamentals, aliases: [grid inertia, synthetic inertia]}
+  - {term: inverter-based resource, weight: 2.0, pillar: grid-fundamentals, aliases: [IBR, IBRs, grid-forming inverter]}
+  - {term: baseload, weight: 1.5, pillar: grid-fundamentals, aliases: [base load]}
+  - {term: dispatchable, weight: 1.5, pillar: grid-fundamentals, aliases: [firm power, firm generation, firm capacity]}
+  - {term: duck curve, weight: 2.0, pillar: grid-fundamentals}
+  - {term: net load, weight: 1.5, pillar: grid-fundamentals}
+  - {term: curtailment, weight: 1.5, pillar: grid-fundamentals}
+  - {term: capacity factor, weight: 1.5, pillar: grid-fundamentals}
+  - {term: levelized cost, weight: 1.5, pillar: grid-fundamentals, aliases: [levelised cost, LCOE]}
+  - {term: power grid, weight: 1.0, pillar: grid-fundamentals, aliases: [electric grid, electrical grid, electricity grid, US grid, U.S. grid, American grid]}
+  - {term: grid operator, weight: 1.5, pillar: grid-fundamentals, aliases: [system operator, balancing authority]}
+  - {term: power system, weight: 1.0, pillar: grid-fundamentals, aliases: [electric power, electric system]}
+  - {term: peak demand, weight: 1.0, pillar: grid-fundamentals, aliases: [peak load]}
+  - {term: electricity, weight: 1.0, pillar: grid-fundamentals}
+  - {term: power plant, weight: 1.0, pillar: grid-fundamentals, aliases: [power station]}
+
+  # wholesale-design
+  - {term: LMP, weight: 2.0, pillar: wholesale-design, aliases: [LMPs, locational marginal price, locational marginal pricing, nodal price, nodal pricing, nodal market]}
+  - {term: day-ahead market, weight: 2.0, pillar: wholesale-design, aliases: [day-ahead price, day-ahead pricing, day-ahead auction]}
+  - {term: real-time market, weight: 1.5, pillar: wholesale-design, aliases: [real-time energy market, real-time power price]}
+  - {term: ancillary service, weight: 2.0, pillar: wholesale-design}
+  - {term: scarcity pricing, weight: 2.0, pillar: wholesale-design, aliases: [scarcity price, scarcity adder, ORDC, operating reserve demand curve]}
+  - {term: market power mitigation, weight: 2.0, pillar: wholesale-design, aliases: [offer mitigation, mitigated offer]}
+  - {term: market power, weight: 0.5, pillar: wholesale-design}
+  - {term: energy-only market, weight: 2.0, pillar: wholesale-design}
+  - {term: wholesale electricity, weight: 2.0, pillar: wholesale-design, aliases: [wholesale power, wholesale energy market]}
+  - {term: electricity market, weight: 1.5, pillar: wholesale-design, aliases: [power market, energy market]}
+  - {term: power price, weight: 1.5, pillar: wholesale-design, aliases: [electricity price, electricity cost, power cost, energy price]}
+  - {term: negative price, weight: 1.5, pillar: wholesale-design, aliases: [negative pricing]}
+  - {term: price formation, weight: 1.5, pillar: wholesale-design}
+  - {term: uplift payment, weight: 1.5, pillar: wholesale-design}
+  - {term: offer cap, weight: 1.5, pillar: wholesale-design}
+  - {term: price cap, weight: 0.5, pillar: wholesale-design}
+  - {term: value of lost load, weight: 2.0, pillar: wholesale-design, aliases: [VOLL]}
+  - {term: transmission congestion, weight: 1.5, pillar: wholesale-design, aliases: [grid congestion, congestion cost, congestion rent]}
+  - {term: independent market monitor, weight: 1.5, pillar: wholesale-design, aliases: [Monitoring Analytics]}
+
+  # capacity-adequacy
+  - {term: capacity market, weight: 2.0, pillar: capacity-adequacy, aliases: [capacity auction]}
+  - {term: base residual auction, weight: 2.0, pillar: capacity-adequacy, aliases: [BRA]}
+  - {term: ELCC, weight: 2.0, pillar: capacity-adequacy, aliases: [effective load carrying capability]}
+  - {term: resource adequacy, weight: 2.0, pillar: capacity-adequacy}
+  - {term: reserve margin, weight: 2.0, pillar: capacity-adequacy}
+  - {term: loss of load, weight: 2.0, pillar: capacity-adequacy, aliases: [LOLE, LOLP]}
+  - {term: capacity accreditation, weight: 2.0, pillar: capacity-adequacy}
+  - {term: reliability standard, weight: 1.5, pillar: capacity-adequacy}
+  - {term: MOPR, weight: 2.0, pillar: capacity-adequacy, aliases: [minimum offer price rule]}
+  - {term: capacity price, weight: 2.0, pillar: capacity-adequacy, aliases: [capacity payment, capacity revenue, capacity cost]}
+  - {term: cost of new entry, weight: 2.0, pillar: capacity-adequacy, aliases: [Net CONE]}
+  - {term: capacity performance, weight: 1.5, pillar: capacity-adequacy}
+  - {term: reliability must-run, weight: 2.0, pillar: capacity-adequacy, aliases: [RMR]}
+  - {term: capacity shortfall, weight: 1.5, pillar: capacity-adequacy, aliases: [capacity shortage]}
+  - {term: UCAP, weight: 1.5, pillar: capacity-adequacy, aliases: [ICAP, unforced capacity, installed capacity]}
+  - {term: price collar, weight: 1.5, pillar: capacity-adequacy}
+  - {term: reliability backstop, weight: 1.5, pillar: capacity-adequacy, aliases: [backstop procurement]}
+
+  # regional-markets
+  - {term: PJM, weight: 2.0, pillar: regional-markets}
+  - {term: MISO, weight: 2.0, pillar: regional-markets, aliases: [Midcontinent ISO, Midcontinent Independent System Operator]}
+  - {term: ERCOT, weight: 2.0, pillar: regional-markets, aliases: [Electric Reliability Council of Texas]}
+  - {term: CAISO, weight: 2.0, pillar: regional-markets, aliases: [California ISO, California Independent System Operator]}
+  - {term: SPP, weight: 2.0, pillar: regional-markets, aliases: [Southwest Power Pool]}
+  - {term: NYISO, weight: 2.0, pillar: regional-markets, aliases: [New York ISO, New York Independent System Operator]}
+  - {term: ISO-NE, weight: 2.0, pillar: regional-markets, aliases: [ISO New England]}
+  - {term: EDAM, weight: 2.0, pillar: regional-markets, aliases: [Extended Day-Ahead Market]}
+  - {term: "Markets+", weight: 2.0, pillar: regional-markets}
+  - {term: WEIM, weight: 2.0, pillar: regional-markets, aliases: [EIM, energy imbalance market]}
+  - {term: regional transmission organization, weight: 2.0, pillar: regional-markets, aliases: [independent system operator]}
+  - {term: RTO, weight: 0.5, pillar: regional-markets, aliases: [RTOs]}
+  - {term: Western Resource Adequacy Program, weight: 2.0, pillar: regional-markets}
+  - {term: Pathways Initiative, weight: 1.5, pillar: regional-markets, aliases: [West-Wide Governance Pathways]}
+  - {term: Southeast Energy Exchange Market, weight: 2.0, pillar: regional-markets, aliases: [SEEM]}
+  - {term: Western Interconnection, weight: 1.5, pillar: regional-markets, aliases: [Eastern Interconnection, western grid]}
+  - {term: Texas grid, weight: 1.5, pillar: regional-markets, aliases: [Texas power market, Texas electricity market]}
+  - {term: Texas Energy Fund, weight: 1.5, pillar: regional-markets}
+  - {term: Tennessee Valley Authority, weight: 1.5, pillar: regional-markets, aliases: [TVA]}
+  - {term: Bonneville Power Administration, weight: 1.5, pillar: regional-markets}
+
+  # transmission-interconnection
+  - {term: interconnection queue, weight: 2.0, pillar: transmission-interconnection, aliases: [interconnection backlog, queue reform]}
+  - {term: interconnection, weight: 1.0, pillar: transmission-interconnection}
+  - {term: transmission planning, weight: 2.0, pillar: transmission-interconnection, aliases: [long-range transmission]}
+  - {term: transmission line, weight: 1.5, pillar: transmission-interconnection, aliases: [transmission project, transmission capacity, transmission build-out, transmission grid, transmission system, transmission owner, transmission siting, transmission permitting]}
+  - {term: transmission, weight: 0.5, pillar: transmission-interconnection}
+  - {term: cost allocation, weight: 2.0, pillar: transmission-interconnection}
+  - {term: grid-enhancing technologies, weight: 2.0, pillar: transmission-interconnection, aliases: [grid-enhancing technology, GETs]}
+  - {term: reconductoring, weight: 2.0, pillar: transmission-interconnection}
+  - {term: dynamic line rating, weight: 2.0, pillar: transmission-interconnection, aliases: [DLR]}
+  - {term: permitting reform, weight: 2.0, pillar: transmission-interconnection, aliases: [SPEED Act]}
+  - {term: permitting, weight: 0.5, pillar: transmission-interconnection}
+  - {term: Order 2023, weight: 2.0, pillar: transmission-interconnection, aliases: [Order No. 2023]}
+  - {term: Order 1920, weight: 2.0, pillar: transmission-interconnection, aliases: [Order No. 1920]}
+  - {term: Order 1000, weight: 1.5, pillar: transmission-interconnection, aliases: [Order No. 1000]}
+  - {term: HVDC, weight: 2.0, pillar: transmission-interconnection, aliases: [high-voltage direct current]}
+  - {term: NIETC, weight: 2.0, pillar: transmission-interconnection, aliases: [national interest electric transmission corridor]}
+  - {term: Grain Belt Express, weight: 2.0, pillar: transmission-interconnection}
+  - {term: SunZia, weight: 2.0, pillar: transmission-interconnection}
+  - {term: cluster study, weight: 2.0, pillar: transmission-interconnection, aliases: [cluster studies, interconnection study, interconnection studies]}
+  - {term: surplus interconnection, weight: 2.0, pillar: transmission-interconnection}
+  - {term: transformer shortage, weight: 1.5, pillar: transmission-interconnection, aliases: [transformer lead time, transformer supply, transformer backlog, transformer manufacturing, large power transformer]}
+  - {term: NEPA, weight: 1.0, pillar: transmission-interconnection, aliases: [National Environmental Policy Act]}
+  - {term: substation, weight: 1.0, pillar: transmission-interconnection}
+  - {term: grid modernization, weight: 1.0, pillar: transmission-interconnection, aliases: [grid upgrade]}
+
+  # regulation-institutions
+  - {term: FERC, weight: 2.0, pillar: regulation-institutions, aliases: [Federal Energy Regulatory Commission]}
+  - {term: Federal Power Act, weight: 2.0, pillar: regulation-institutions, aliases: [FPA]}
+  - {term: Natural Gas Act, weight: 1.5, pillar: regulation-institutions}
+  - {term: public utility commission, weight: 2.0, pillar: regulation-institutions, aliases: [public utilities commission, public service commission, utility commission, PUC, PUCs, PSC, PSCs, CPUC, PUCT]}
+  - {term: utility regulator, weight: 1.5, pillar: regulation-institutions}
+  - {term: rate case, weight: 2.0, pillar: regulation-institutions}
+  - {term: electricity restructuring, weight: 2.0, pillar: regulation-institutions, aliases: [electric restructuring, electricity deregulation, deregulated market, restructured market]}
+  - {term: deregulation, weight: 0.5, pillar: regulation-institutions}
+  - {term: PURPA, weight: 2.0, pillar: regulation-institutions, aliases: [Public Utility Regulatory Policies Act]}
+  - {term: Chevron deference, weight: 1.0, pillar: regulation-institutions}
+  - {term: Loper Bright, weight: 1.0, pillar: regulation-institutions}
+  - {term: filed rate doctrine, weight: 2.0, pillar: regulation-institutions}
+  - {term: Mobile-Sierra, weight: 2.0, pillar: regulation-institutions}
+  - {term: just and reasonable, weight: 1.5, pillar: regulation-institutions}
+  - {term: NOPR, weight: 1.5, pillar: regulation-institutions}
+  - {term: OATT, weight: 2.0, pillar: regulation-institutions, aliases: [open access transmission tariff]}
+  - {term: Order 888, weight: 2.0, pillar: regulation-institutions, aliases: [Order No. 888]}
+  - {term: NARUC, weight: 1.5, pillar: regulation-institutions}
+  - {term: Hughes v. Talen, weight: 2.0, pillar: regulation-institutions, aliases: [FERC v. EPSA]}
+
+  # utilities-finance
+  - {term: investor-owned utility, weight: 2.0, pillar: utilities-finance, aliases: [investor-owned utilities]}
+  - {term: electric utility, weight: 1.5, pillar: utilities-finance, aliases: [electric utilities, power company, power companies, electric company, utility company, utility companies]}
+  - {term: utility, weight: 0.5, pillar: utilities-finance, aliases: [utilities]}
+  - {term: return on equity, weight: 1.0, pillar: utilities-finance, aliases: [ROE]}
+  - {term: rate base, weight: 2.0, pillar: utilities-finance}
+  - {term: utility capex, weight: 2.0, pillar: utilities-finance, aliases: [utility spending, utility earnings, utility stock]}
+  - {term: electric cooperative, weight: 2.0, pillar: utilities-finance, aliases: [electric co-op]}
+  - {term: municipal utility, weight: 2.0, pillar: utilities-finance, aliases: [municipal utilities, public power]}
+  - {term: wildfire liability, weight: 2.0, pillar: utilities-finance, aliases: [wildfire fund, inverse condemnation, wildfire mitigation]}
+  - {term: securitization, weight: 0.5, pillar: utilities-finance}
+  - {term: ratepayer, weight: 1.5, pillar: utilities-finance, aliases: [rate payer]}
+  - {term: performance-based regulation, weight: 2.0, pillar: utilities-finance}
+  - {term: cost-of-service regulation, weight: 1.5, pillar: utilities-finance, aliases: [cost-of-service ratemaking]}
+  - {term: PG&E, weight: 1.5, pillar: utilities-finance, aliases: [Pacific Gas and Electric]}
+  - {term: Southern California Edison, weight: 1.5, pillar: utilities-finance, aliases: [Edison International]}
+  - {term: NextEra, weight: 1.5, pillar: utilities-finance}
+  - {term: Duke Energy, weight: 1.5, pillar: utilities-finance}
+  - {term: Dominion Energy, weight: 1.5, pillar: utilities-finance}
+  - {term: Southern Company, weight: 1.5, pillar: utilities-finance, aliases: [Georgia Power]}
+  - {term: American Electric Power, weight: 1.5, pillar: utilities-finance, aliases: [AEP]}
+  - {term: Entergy, weight: 1.5, pillar: utilities-finance}
+  - {term: Xcel Energy, weight: 1.5, pillar: utilities-finance}
+  - {term: Exelon, weight: 1.5, pillar: utilities-finance}
+
+  # generation
+  - {term: gas plant, weight: 1.5, pillar: generation, aliases: [gas-fired, gas power plant, gas generation, gas generator]}
+  - {term: combined cycle, weight: 2.0, pillar: generation, aliases: [CCGT]}
+  - {term: gas turbine, weight: 2.0, pillar: generation, aliases: [turbine backlog, turbine shortage]}
+  - {term: peaker, weight: 2.0, pillar: generation, aliases: [peaking plant]}
+  - {term: GE Vernova, weight: 1.5, pillar: generation, aliases: [Siemens Energy, Mitsubishi Power]}
+  - {term: nuclear power, weight: 2.0, pillar: generation, aliases: [nuclear energy, nuclear plant, nuclear reactor, nuclear generation]}
+  - {term: nuclear, weight: 0.5, pillar: generation}
+  - {term: small modular reactor, weight: 2.0, pillar: generation, aliases: [SMR, SMRs]}
+  - {term: advanced nuclear, weight: 2.0, pillar: generation, aliases: [advanced reactor, microreactor]}
+  - {term: nuclear restart, weight: 2.0, pillar: generation, aliases: [reactor restart, Crane Clean Energy Center, Three Mile Island, Palisades nuclear, Palisades plant, Duane Arnold]}
+  - {term: Vogtle, weight: 2.0, pillar: generation, aliases: [AP1000]}
+  - {term: Diablo Canyon, weight: 2.0, pillar: generation}
+  - {term: Nuclear Regulatory Commission, weight: 1.5, pillar: generation, aliases: [NRC]}
+  - {term: TerraPower, weight: 1.5, pillar: generation, aliases: [X-energy, Kairos Power, NuScale, Oklo, Holtec]}
+  - {term: wind power, weight: 1.5, pillar: generation, aliases: [wind energy, wind farm, wind turbine, wind project, wind generation]}
+  - {term: offshore wind, weight: 2.0, pillar: generation}
+  - {term: onshore wind, weight: 1.5, pillar: generation}
+  - {term: solar power, weight: 1.5, pillar: generation, aliases: [solar energy, solar farm, solar project, solar panel, utility-scale solar, solar generation, solar module, solar manufacturing]}
+  - {term: solar, weight: 0.5, pillar: generation}
+  - {term: hydropower, weight: 2.0, pillar: generation, aliases: [hydro power, hydroelectric, hydroelectricity]}
+  - {term: geothermal, weight: 1.5, pillar: generation, aliases: [Fervo]}
+  - {term: renewable energy, weight: 1.0, pillar: generation, aliases: [renewables, renewable power, renewable generation]}
+  - {term: clean firm, weight: 1.5, pillar: generation}
+  - {term: fusion energy, weight: 1.0, pillar: generation, aliases: [fusion power, Commonwealth Fusion]}
+  - {term: repowering, weight: 1.5, pillar: generation}
+  - {term: plant retirement, weight: 1.5, pillar: generation}
+
+  # storage-flexibility
+  - {term: battery storage, weight: 2.0, pillar: storage-flexibility, aliases: [battery energy storage, BESS, grid-scale battery, grid-scale batteries, grid-scale storage, utility-scale battery, utility-scale batteries, utility-scale storage, grid battery, grid batteries]}
+  - {term: energy storage, weight: 2.0, pillar: storage-flexibility}
+  - {term: long-duration storage, weight: 2.0, pillar: storage-flexibility, aliases: [long-duration energy storage, LDES]}
+  - {term: pumped storage, weight: 1.5, pillar: storage-flexibility, aliases: [pumped hydro]}
+  - {term: tolling, weight: 2.0, pillar: storage-flexibility}
+  - {term: revenue stack, weight: 2.0, pillar: storage-flexibility, aliases: [revenue stacking, value stack, value stacking]}
+  - {term: battery arbitrage, weight: 2.0, pillar: storage-flexibility, aliases: [energy arbitrage]}
+  - {term: virtual power plant, weight: 2.0, pillar: storage-flexibility, aliases: [VPP, VPPs]}
+  - {term: demand response, weight: 2.0, pillar: storage-flexibility, aliases: [demand-side management]}
+  - {term: load flexibility, weight: 2.0, pillar: storage-flexibility, aliases: [flexible load, demand flexibility, flexible demand, grid flexibility]}
+  - {term: distributed energy, weight: 2.0, pillar: storage-flexibility, aliases: [DER, DERs, distributed generation]}
+  - {term: Order 2222, weight: 2.0, pillar: storage-flexibility, aliases: [Order No. 2222]}
+  - {term: battery, weight: 0.5, pillar: storage-flexibility, aliases: [batteries]}
+  - {term: lithium-ion, weight: 0.5, pillar: storage-flexibility, aliases: [lithium iron phosphate, LFP]}
+  - {term: Megapack, weight: 1.5, pillar: storage-flexibility, aliases: [Powerwall, Fluence Energy, Form Energy]}
+  - {term: iron-air, weight: 1.5, pillar: storage-flexibility, aliases: [sodium-ion, flow battery, flow batteries]}
+
+  # demand-load-growth
+  - {term: data center, weight: 1.5, pillar: demand-load-growth, aliases: [data centre]}
+  - {term: hyperscaler, weight: 2.0, pillar: demand-load-growth, aliases: [hyperscale]}
+  - {term: large load, weight: 2.0, pillar: demand-load-growth}
+  - {term: load growth, weight: 2.0, pillar: demand-load-growth, aliases: [electricity demand, power demand, load forecast, load forecasting]}
+  - {term: co-location, weight: 2.0, pillar: demand-load-growth, aliases: [co-located, co-locate]}
+  - {term: behind-the-meter, weight: 2.0, pillar: demand-load-growth, aliases: [on-site generation, on-site power]}
+  - {term: bring your own generation, weight: 2.0, pillar: demand-load-growth, aliases: [bring your own power, BYOG, speed to power]}
+  - {term: AI electricity, weight: 1.5, pillar: demand-load-growth, aliases: [AI energy, AI power demand]}
+  - {term: electrification, weight: 1.5, pillar: demand-load-growth}
+  - {term: heat pump, weight: 1.5, pillar: demand-load-growth}
+  - {term: electric vehicle, weight: 1.0, pillar: demand-load-growth, aliases: [EV charging, EV charger, EV adoption, EV sales]}
+  - {term: bitcoin mining, weight: 1.0, pillar: demand-load-growth, aliases: [crypto mining]}
+  - {term: industrial load, weight: 1.0, pillar: demand-load-growth, aliases: [industrial electricity]}
+
+  # natural-gas
+  - {term: Henry Hub, weight: 2.0, pillar: natural-gas}
+  - {term: natural gas, weight: 1.5, pillar: natural-gas, aliases: [nat gas]}
+  - {term: LNG, weight: 2.0, pillar: natural-gas, aliases: [liquefied natural gas]}
+  - {term: basis differential, weight: 2.0, pillar: natural-gas, aliases: [gas basis, basis blowout]}
+  - {term: Waha, weight: 2.0, pillar: natural-gas}
+  - {term: Marcellus, weight: 1.5, pillar: natural-gas, aliases: [Utica Shale, Appalachian Basin, Appalachian gas]}
+  - {term: Haynesville, weight: 1.5, pillar: natural-gas}
+  - {term: gas pipeline, weight: 2.0, pillar: natural-gas, aliases: [interstate pipeline, pipeline capacity, Mountain Valley Pipeline, Constitution Pipeline]}
+  - {term: gas storage, weight: 2.0, pillar: natural-gas, aliases: [storage injection, storage withdrawal]}
+  - {term: gas production, weight: 1.5, pillar: natural-gas, aliases: [gas producer, gas drilling, associated gas]}
+  - {term: gas price, weight: 1.0, pillar: natural-gas}
+  - {term: Cheniere, weight: 1.5, pillar: natural-gas, aliases: [Venture Global, Sabine Pass, Plaquemines, Golden Pass]}
+  - {term: Kinder Morgan, weight: 1.5, pillar: natural-gas, aliases: [Williams Companies, Energy Transfer, Enbridge, TC Energy]}
+  - {term: Algonquin Citygate, weight: 2.0, pillar: natural-gas}
+  - {term: NGL, weight: 1.0, pillar: natural-gas, aliases: [natural gas liquids]}
+  - {term: gas-electric coordination, weight: 2.0, pillar: natural-gas}
+  - {term: midstream, weight: 1.5, pillar: natural-gas}
+
+  # oil-refined-products
+  - {term: crude oil, weight: 2.0, pillar: oil-refined-products}
+  - {term: WTI, weight: 2.0, pillar: oil-refined-products, aliases: [West Texas Intermediate]}
+  - {term: Brent crude, weight: 2.0, pillar: oil-refined-products, aliases: [Brent oil, Brent futures]}
+  - {term: Cushing, weight: 1.5, pillar: oil-refined-products}
+  - {term: oil market, weight: 2.0, pillar: oil-refined-products, aliases: [oil price, oil demand, oil supply, oil production, oil futures, oil producer, oil output, oil and gas, "oil & gas"]}
+  - {term: oil major, weight: 1.5, pillar: oil-refined-products, aliases: [oil company, oil companies, big oil, oil industry, oil field]}
+  - {term: shale, weight: 1.5, pillar: oil-refined-products, aliases: [fracking, hydraulic fracturing]}
+  - {term: Permian, weight: 2.0, pillar: oil-refined-products, aliases: [Bakken, Eagle Ford, DJ Basin]}
+  - {term: refinery, weight: 2.0, pillar: oil-refined-products, aliases: [refineries, oil refining, refined products, crack spread]}
+  - {term: Strategic Petroleum Reserve, weight: 2.0, pillar: oil-refined-products, aliases: [SPR]}
+  - {term: OPEC, weight: 2.0, pillar: oil-refined-products}
+  - {term: crude export, weight: 2.0, pillar: oil-refined-products, aliases: [oil export, crude import, oil import]}
+  - {term: gasoline, weight: 1.0, pillar: oil-refined-products, aliases: [diesel, jet fuel, pump price, heating oil]}
+  - {term: ExxonMobil, weight: 1.0, pillar: oil-refined-products, aliases: [Exxon, Chevron, ConocoPhillips, Occidental Petroleum, Diamondback Energy]}
+  - {term: Jones Act, weight: 1.0, pillar: oil-refined-products}
+  - {term: Strait of Hormuz, weight: 1.0, pillar: oil-refined-products, aliases: [oil tanker, tanker market, Russian oil, Iranian oil, Venezuelan oil]}
+  - {term: rig count, weight: 1.5, pillar: oil-refined-products, aliases: [DUC, DUCs, drilled but uncompleted]}
+  - {term: oil sands, weight: 1.0, pillar: oil-refined-products, aliases: [Trans Mountain, Keystone XL]}
+
+  # coal-nuclear-fuel
+  - {term: coal plant, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [coal-fired, coal power, coal generation, coal retirement, coal mine, coal miner, coal mining, coal unit]}
+  - {term: coal, weight: 1.0, pillar: coal-nuclear-fuel}
+  - {term: thermal coal, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [metallurgical coal, met coal, Powder River Basin, coal export]}
+  - {term: coal ash, weight: 1.0, pillar: coal-nuclear-fuel}
+  - {term: uranium, weight: 2.0, pillar: coal-nuclear-fuel}
+  - {term: uranium enrichment, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [enriched uranium, enrichment capacity, enrichment plant, enrichment bottleneck, uranium conversion]}
+  - {term: HALEU, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [high-assay low-enriched uranium]}
+  - {term: nuclear fuel, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [fuel cycle, spent fuel, nuclear waste]}
+  - {term: Centrus, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [Urenco, Orano, Cameco, Kazatomprom, enCore Energy, Uranium Energy Corp, Energy Fuels]}
+  - {term: Russian uranium, weight: 2.0, pillar: coal-nuclear-fuel, aliases: [Tenex, Rosatom]}
+  - {term: Yucca Mountain, weight: 1.5, pillar: coal-nuclear-fuel}
+
+  # environmental-markets
+  - {term: RGGI, weight: 2.0, pillar: environmental-markets, aliases: [Regional Greenhouse Gas Initiative]}
+  - {term: cap-and-invest, weight: 2.0, pillar: environmental-markets, aliases: [cap-and-trade, Climate Commitment Act]}
+  - {term: carbon market, weight: 1.5, pillar: environmental-markets, aliases: [carbon price, carbon pricing, carbon tax, carbon offset, carbon credit]}
+  - {term: renewable energy certificate, weight: 2.0, pillar: environmental-markets, aliases: [renewable energy credit, REC, RECs, SREC, SRECs]}
+  - {term: hourly matching, weight: 2.0, pillar: environmental-markets, aliases: [24/7 carbon-free, 24/7 CFE, time-matched, temporal matching, hourly accounting]}
+  - {term: Renewable Fuel Standard, weight: 2.0, pillar: environmental-markets, aliases: [RFS]}
+  - {term: RINs, weight: 2.0, pillar: environmental-markets, aliases: [RIN, renewable identification number]}
+  - {term: Low Carbon Fuel Standard, weight: 2.0, pillar: environmental-markets, aliases: [LCFS]}
+  - {term: renewable portfolio standard, weight: 2.0, pillar: environmental-markets, aliases: [RPS, clean energy standard, clean electricity standard]}
+  - {term: EPA, weight: 1.0, pillar: environmental-markets, aliases: [Environmental Protection Agency]}
+  - {term: endangerment finding, weight: 2.0, pillar: environmental-markets}
+  - {term: Clean Air Act, weight: 1.5, pillar: environmental-markets, aliases: [Clean Power Plan, West Virginia v. EPA, power plant rule, carbon rule]}
+  - {term: CARB, weight: 1.5, pillar: environmental-markets, aliases: [California Air Resources Board]}
+  - {term: carbon capture, weight: 1.5, pillar: environmental-markets, aliases: [CCS, CCUS, carbon sequestration, direct air capture, carbon removal]}
+  - {term: methane rule, weight: 1.5, pillar: environmental-markets, aliases: [methane emissions, methane fee, methane leak, waste emissions charge]}
+  - {term: Scope 2, weight: 1.5, pillar: environmental-markets, aliases: [Greenhouse Gas Protocol, GHG Protocol]}
+  - {term: biofuel, weight: 1.0, pillar: environmental-markets, aliases: [renewable diesel, biodiesel, ethanol, sustainable aviation fuel]}
+
+  # federal-policy-tax
+  - {term: Inflation Reduction Act, weight: 2.0, pillar: federal-policy-tax}
+  - {term: IRA, weight: 0.5, pillar: federal-policy-tax}
+  - {term: OBBBA, weight: 2.0, pillar: federal-policy-tax, aliases: [Big Beautiful Bill]}
+  - {term: "45Y", weight: 2.0, pillar: federal-policy-tax}
+  - {term: "48E", weight: 2.0, pillar: federal-policy-tax}
+  - {term: "45X", weight: 2.0, pillar: federal-policy-tax}
+  - {term: "45Q", weight: 2.0, pillar: federal-policy-tax}
+  - {term: "45V", weight: 2.0, pillar: federal-policy-tax}
+  - {term: production tax credit, weight: 2.0, pillar: federal-policy-tax}
+  - {term: investment tax credit, weight: 2.0, pillar: federal-policy-tax}
+  - {term: PTC, weight: 0.5, pillar: federal-policy-tax, aliases: [PTCs]}
+  - {term: ITC, weight: 0.5, pillar: federal-policy-tax, aliases: [ITCs]}
+  - {term: tax credit, weight: 0.5, pillar: federal-policy-tax}
+  - {term: tax credit transfer, weight: 2.0, pillar: federal-policy-tax, aliases: [transferable tax credit, transferable credit]}
+  - {term: transferability, weight: 1.0, pillar: federal-policy-tax}
+  - {term: FEOC, weight: 2.0, pillar: federal-policy-tax, aliases: [foreign entity of concern, foreign entities of concern, prohibited foreign entity]}
+  - {term: beginning of construction, weight: 2.0, pillar: federal-policy-tax}
+  - {term: tariff, weight: 0.5, pillar: federal-policy-tax}
+  - {term: solar tariff, weight: 1.5, pillar: federal-policy-tax, aliases: [AD/CVD]}
+  - {term: "202(c)", weight: 2.0, pillar: federal-policy-tax, aliases: [national energy emergency, DOE emergency order]}
+  - {term: Department of Energy, weight: 1.5, pillar: federal-policy-tax, aliases: [DOE, Energy Department]}
+  - {term: Energy Secretary, weight: 1.0, pillar: federal-policy-tax, aliases: [Secretary of Energy, Chris Wright, Jennifer Granholm]}
+  - {term: Loan Programs Office, weight: 2.0, pillar: federal-policy-tax, aliases: [DOE loan]}
+  - {term: energy dominance, weight: 1.0, pillar: federal-policy-tax}
+  - {term: energy policy, weight: 1.0, pillar: federal-policy-tax, aliases: [energy legislation]}
+  - {term: energy security, weight: 0.5, pillar: federal-policy-tax, aliases: [energy independence]}
+  - {term: energy transition, weight: 0.5, pillar: federal-policy-tax, aliases: [clean energy, clean power, decarbonization, decarbonisation, net zero]}
+
+  # trading-risk
+  - {term: power trading, weight: 2.0, pillar: trading-risk, aliases: [energy trading, electricity trading, power trader, energy trader]}
+  - {term: FTR, weight: 2.0, pillar: trading-risk, aliases: [FTRs, CRR, CRRs, financial transmission right, congestion revenue right]}
+  - {term: virtual bidding, weight: 2.0, pillar: trading-risk, aliases: [virtual bid]}
+  - {term: spark spread, weight: 2.0, pillar: trading-risk, aliases: [dark spread]}
+  - {term: heat rate, weight: 2.0, pillar: trading-risk}
+  - {term: basis risk, weight: 2.0, pillar: trading-risk}
+  - {term: power futures, weight: 2.0, pillar: trading-risk, aliases: [electricity futures, energy derivatives, energy futures]}
+  - {term: forward curve, weight: 0.5, pillar: trading-risk}
+  - {term: hedging, weight: 0.5, pillar: trading-risk}
+  - {term: commodity trading, weight: 1.0, pillar: trading-risk, aliases: [commodity trader, commodity market, Vitol, Trafigura, Gunvor, Mercuria, Glencore]}
+  - {term: NYMEX, weight: 1.5, pillar: trading-risk}
+  - {term: load-serving entity, weight: 2.0, pillar: trading-risk, aliases: [load-serving entities]}
+  - {term: weather derivative, weight: 1.5, pillar: trading-risk}
+  - {term: power price spike, weight: 1.5, pillar: trading-risk, aliases: [electricity price spike]}
+
+  # project-finance-development
+  - {term: tax equity, weight: 2.0, pillar: project-finance-development}
+  - {term: PPA, weight: 2.0, pillar: project-finance-development, aliases: [PPAs, power purchase agreement, offtake agreement]}
+  - {term: offtaker, weight: 1.5, pillar: project-finance-development, aliases: [offtake]}
+  - {term: project finance, weight: 2.0, pillar: project-finance-development, aliases: [project financing]}
+  - {term: merchant risk, weight: 2.0, pillar: project-finance-development, aliases: [merchant power, merchant generation, merchant plant, merchant exposure]}
+  - {term: EPC, weight: 1.0, pillar: project-finance-development}
+  - {term: renewable developer, weight: 1.5, pillar: project-finance-development, aliases: [project developer, solar developer, wind developer, storage developer, power developer]}
+  - {term: independent power producer, weight: 2.0, pillar: project-finance-development, aliases: [IPP, IPPs]}
+  - {term: Constellation Energy, weight: 1.5, pillar: project-finance-development}
+  - {term: Vistra, weight: 1.5, pillar: project-finance-development}
+  - {term: Talen, weight: 1.5, pillar: project-finance-development}
+  - {term: NRG Energy, weight: 1.5, pillar: project-finance-development}
+  - {term: Calpine, weight: 1.5, pillar: project-finance-development}
+  - {term: solar-plus-storage, weight: 2.0, pillar: project-finance-development}
+  - {term: final investment decision, weight: 1.5, pillar: project-finance-development, aliases: [FID]}
+  - {term: energy infrastructure, weight: 1.0, pillar: project-finance-development}
+  - {term: local opposition, weight: 0.5, pillar: project-finance-development, aliases: [community opposition]}
+
+  # retail-affordability
+  - {term: retail choice, weight: 2.0, pillar: retail-affordability, aliases: [retail electricity, retail electric provider, retail energy provider]}
+  - {term: community choice, weight: 2.0, pillar: retail-affordability, aliases: [CCA, CCAs]}
+  - {term: net metering, weight: 2.0, pillar: retail-affordability, aliases: [net energy metering, net billing, NEM 3.0]}
+  - {term: rooftop solar, weight: 2.0, pillar: retail-affordability, aliases: [residential solar, community solar, home solar]}
+  - {term: rate design, weight: 2.0, pillar: retail-affordability, aliases: [time-of-use, demand charge, fixed charge]}
+  - {term: electricity bill, weight: 2.0, pillar: retail-affordability, aliases: [electric bill, power bill, energy bill, utility bill]}
+  - {term: energy affordability, weight: 2.0, pillar: retail-affordability, aliases: [electricity affordability, energy burden, energy poverty, utility shutoff, utility disconnection]}
+  - {term: electricity rate, weight: 1.5, pillar: retail-affordability, aliases: [electric rate, power rate, utility rate, retail rate]}
+  - {term: LIHEAP, weight: 2.0, pillar: retail-affordability, aliases: [Low Income Home Energy Assistance]}
+
+  # reliability-resilience
+  - {term: NERC, weight: 2.0, pillar: reliability-resilience, aliases: [North American Electric Reliability]}
+  - {term: grid reliability, weight: 2.0, pillar: reliability-resilience, aliases: [electric reliability, power reliability, system reliability]}
+  - {term: grid resilience, weight: 2.0, pillar: reliability-resilience, aliases: [grid hardening, grid security, grid cybersecurity, substation attack]}
+  - {term: Volt Typhoon, weight: 1.0, pillar: reliability-resilience}
+  - {term: Winter Storm Uri, weight: 2.0, pillar: reliability-resilience, aliases: [Texas freeze, Texas blackout]}
+  - {term: Winter Storm Elliott, weight: 2.0, pillar: reliability-resilience}
+  - {term: rolling blackout, weight: 2.0, pillar: reliability-resilience, aliases: [load shedding, load shed, rotating outage]}
+  - {term: power outage, weight: 1.0, pillar: reliability-resilience, aliases: [brownout]}
+  - {term: blackout, weight: 0.5, pillar: reliability-resilience}
+  - {term: wildfire, weight: 0.5, pillar: reliability-resilience}
+  - {term: public safety power shutoff, weight: 2.0, pillar: reliability-resilience, aliases: [PSPS]}
+  - {term: extreme weather, weight: 0.5, pillar: reliability-resilience, aliases: [heat dome, polar vortex, winter storm]}
+  - {term: weatherization, weight: 1.5, pillar: reliability-resilience}
+  - {term: black start, weight: 2.0, pillar: reliability-resilience}
+  - {term: SAIDI, weight: 1.5, pillar: reliability-resilience, aliases: [SAIFI]}
+  - {term: reliability, weight: 0.5, pillar: reliability-resilience}
+  - {term: grid emergency, weight: 1.5, pillar: reliability-resilience, aliases: [energy emergency alert]}
+
+  # data-analytics
+  - {term: EIA, weight: 2.0, pillar: data-analytics, aliases: [Energy Information Administration]}
+  - {term: Annual Energy Outlook, weight: 2.0, pillar: data-analytics, aliases: [AEO, Short-Term Energy Outlook, STEO]}
+  - {term: gridstatus, weight: 2.0, pillar: data-analytics, aliases: [Grid Status]}
+  - {term: PUDL, weight: 2.0, pillar: data-analytics, aliases: [Public Utility Data Liberation, Catalyst Cooperative]}
+  - {term: FERC Form 1, weight: 2.0, pillar: data-analytics, aliases: [FERC Form 714, EIA-860, EIA-923, EIA-930, Form 860, Form 923]}
+  - {term: capacity expansion model, weight: 2.0, pillar: data-analytics, aliases: [capacity expansion modeling, production cost model, production cost modeling, PLEXOS, PyPSA]}
+  - {term: energy modeling, weight: 1.5, pillar: data-analytics, aliases: [energy model, power system model, power system modeling, grid model, grid modeling]}
+  - {term: energy data, weight: 1.5, pillar: data-analytics, aliases: [grid data, electricity data]}
+  - {term: NREL, weight: 1.5, pillar: data-analytics, aliases: [National Renewable Energy Laboratory]}
+  - {term: LBNL, weight: 1.5, pillar: data-analytics, aliases: [Lawrence Berkeley National Laboratory, Berkeley Lab]}
+  - {term: International Energy Agency, weight: 0.5, pillar: data-analytics, aliases: [IEA]}
+  - {term: EPRI, weight: 1.5, pillar: data-analytics, aliases: [Electric Power Research Institute]}
+  - {term: Rhodium Group, weight: 1.0, pillar: data-analytics, aliases: [ZERO Lab, REPEAT Project]}

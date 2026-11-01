@@ -32,6 +32,26 @@ def write_model(path: Path, model: BaseModel) -> None:
     atomic_write_text(path, model.model_dump_json(indent=2) + "\n")
 
 
+def write_new_text(path: Path, text: str) -> bool:
+    """Write `text` atomically, unless `path` exists. Return whether it was written."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    handle, temp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+            stream.write(text)
+        os.link(temp_name, path)  # Unlike a rename, this refuses to replace the target.
+    except FileExistsError:
+        return False
+    finally:
+        Path(temp_name).unlink(missing_ok=True)
+    return True
+
+
+def write_new_model(path: Path, model: BaseModel) -> bool:
+    """Write `model` as `write_model` does, unless `path` exists. Return whether it was written."""
+    return write_new_text(path, model.model_dump_json(indent=2) + "\n")
+
+
 def read_model[ModelT: BaseModel](path: Path, model_type: type[ModelT]) -> ModelT:
     return model_type.model_validate_json(path.read_text(encoding="utf-8"))
 

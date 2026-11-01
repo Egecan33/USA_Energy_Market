@@ -1,0 +1,806 @@
+papers:
+  # The regulated utility model
+  - id: averch1962behavior
+    title: "Behavior of the Firm Under Regulatory Constraint"
+    authors: [Harvey Averch, Leland L. Johnson]
+    year: 1962
+    venue: "American Economic Review"
+    doi: null
+    url: "https://www.rand.org/pubs/papers/P2488-1.html"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Shows that a firm allowed a return above its cost of capital has an incentive to overinvest in capital, the Averch-Johnson effect behind every later rate base debate; the AER article has no registered DOI, so the link is the RAND working paper."
+  - id: stigler1962regulators
+    title: "What Can Regulators Regulate? The Case of Electricity"
+    authors: [George J. Stigler, Claire Friedland]
+    year: 1962
+    venue: "The Journal of Law and Economics"
+    doi: "10.1086/466579"
+    url: "https://doi.org/10.1086/466579"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Early empirical test finding little measurable effect of state commissions on electricity prices, the starting point for asking what rate regulation actually does."
+  - id: goldberg1976regulation
+    title: "Regulation and Administered Contracts"
+    authors: [Victor P. Goldberg]
+    year: 1976
+    venue: "The Bell Journal of Economics"
+    doi: "10.2307/3003265"
+    url: "https://doi.org/10.2307/3003265"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Recasts regulation as an administered long-term contract between utility and customers, the intellectual root of the regulatory compact."
+  - id: hausman2002market
+    title: "The Market for Capital and the Origins of State Regulation of Electric Utilities in the United States"
+    authors: [William J. Hausman, John L. Neufeld]
+    year: 2002
+    venue: "The Journal of Economic History"
+    doi: "10.1017/s002205070200164x"
+    url: "https://doi.org/10.1017/s002205070200164x"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Uses 1910 to 1919 bond data to show utilities embraced state rate-of-return regulation for a secure monopoly and cheaper capital, and that the borrowing-cost gain was real but small."
+  - id: joskow2007regulation
+    title: "Regulation of Natural Monopoly"
+    authors: [Paul L. Joskow]
+    year: 2007
+    venue: "Handbook of Law and Economics"
+    doi: "10.1016/s1574-0730(07)02016-6"
+    url: "https://doi.org/10.1016/s1574-0730(07)02016-6"
+    importance: core
+    pillars: [utilities-finance]
+    why: "The standard survey of natural monopoly regulation, covering cost of service, incentive schemes and how regulators set prices and returns in practice."
+
+  # Rate base, allowed ROE and the cost of capital
+  - id: myers1972application
+    title: "The Application of Finance Theory to Public Utility Rate Cases"
+    authors: [Stewart C. Myers]
+    year: 1972
+    venue: "The Bell Journal of Economics and Management Science"
+    doi: "10.2307/3003071"
+    url: "https://doi.org/10.2307/3003071"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Brings modern finance theory into rate cases and turns the fair return standard into a capital market cost of equity question."
+  - id: joskow1972determination
+    title: "The Determination of the Allowed Rate of Return in a Formal Regulatory Hearing"
+    authors: [Paul L. Joskow]
+    year: 1972
+    venue: "The Bell Journal of Economics and Management Science"
+    doi: "10.2307/3003042"
+    url: "https://doi.org/10.2307/3003042"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Models New York rate hearings and shows the allowed return depends consistently on the size and reasonableness of the request and on cost of capital testimony, which makes outcomes predictable."
+  - id: joskow1974inflation
+    title: "Inflation and Environmental Concern: Structural Change in the Process of Public Utility Price Regulation"
+    authors: [Paul L. Joskow]
+    year: 1974
+    venue: "The Journal of Law and Economics"
+    doi: "10.1086/466794"
+    url: "https://doi.org/10.1086/466794"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Explains how inflation and environmental costs turned rate of return regulation into an active process of repeated filings, the classic account of regulatory lag and the rate case cycle."
+  - id: schmalensee1989expository
+    title: "An expository note on depreciation and profitability under rate-of-return regulation"
+    authors: [Richard Schmalensee]
+    year: 1989
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/bf00134962"
+    url: "https://doi.org/10.1007/bf00134962"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Proves the invariance result: if allowed earnings equal the cost of capital on depreciated original cost, investments have zero NPV under any depreciation method, the core logic of the rate base."
+  - id: brigham1985risk
+    title: "The Risk Premium Approach to Measuring a Utility's Cost of Equity"
+    authors: [Eugene F. Brigham, Dilip K. Shome, Steve R. Vinson]
+    year: 1985
+    venue: "Financial Management"
+    doi: "10.2307/3665359"
+    url: "https://doi.org/10.2307/3665359"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Sets out the risk premium method of estimating a utility's cost of equity, one of the standard approaches in rate case testimony."
+  - id: guthrie2006regulating
+    title: "Regulating Infrastructure: The Impact on Risk and Investment"
+    authors: [Graeme Guthrie]
+    year: 2006
+    venue: "Journal of Economic Literature"
+    doi: "10.1257/jel.44.4.925"
+    url: "https://doi.org/10.1257/jel.44.4.925"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Survey of how regulatory design shapes risk and investment in infrastructure industries, the place to start on the link between regulation and firm risk."
+  - id: rode2019regulated
+    title: "Regulated equity returns: A puzzle"
+    authors: [David C. Rode, Paul S. Fischbeck]
+    year: 2019
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2019.110891"
+    url: "https://doi.org/10.1016/j.enpol.2019.110891"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Uses nearly four decades of rate cases to show authorized ROEs carry a large and growing premium over the riskless rate that traditional asset pricing models do not explain."
+  - id: dunklewerner2026rate
+    title: "Rate of return regulation revisited"
+    authors: [Karl Dunkle Werner, Stephen Jarvis]
+    year: 2026
+    venue: "Journal of Public Economics"
+    doi: "10.1016/j.jpubeco.2026.105654"
+    url: "https://doi.org/10.1016/j.jpubeco.2026.105654"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Finds a significant ROE premium over capital cost benchmarks, strategic rate case timing, 3 to 4 percent more capital per point of ROE, and excess consumer costs averaging $7 billion a year."
+
+  # Capex, regulatory risk and the supercycle
+  - id: lyon2000regulatory
+    title: "Regulatory Opportunism and Investment Behavior: Evidence from the U.S. Electric Utility Industry"
+    authors: [Thomas P. Lyon, John W. Mayo]
+    year: 2000
+    venue: "SSRN"
+    doi: "10.2139/ssrn.224258"
+    url: "https://doi.org/10.2139/ssrn.224258"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Tests for regulatory opportunism using the investment consequences of $19 billion in 1980s cost disallowances and finds evidence of it for nuclear technology."
+  - id: lim2018dynamic
+    title: "Dynamic Natural Monopoly Regulation: Time Inconsistency, Moral Hazard, and Political Environments"
+    authors: [Claire S. H. Lim, Ali Yurukoglu]
+    year: 2018
+    venue: "Journal of Political Economy"
+    doi: "10.1086/695474"
+    url: "https://doi.org/10.1086/695474"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Estimates a dynamic model of utility regulation, finds underinvestment in distribution capital, and shows more conservative political environments grant higher regulated returns."
+  - id: gowrisankaran2026energy
+    title: "Energy Transitions in Regulated Markets"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Mar Reguant]
+    year: 2026
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20240094"
+    url: "https://doi.org/10.1257/aer.20240094"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Structural model showing rate-of-return regulation slows the transition: thirty years after a sudden shift, a cost minimizer has retired 71 percent more coal capacity than a regulated utility."
+  - id: cicala2026regulating
+    title: "Regulating the Energy Transition: Lessons from Electricity Sector Restructuring"
+    authors: [Steve Cicala]
+    year: 2026
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574261460234"
+    url: "https://doi.org/10.1177/01956574261460234"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Draws on restructuring evidence to show regulated utilities overspend when allowed returns exceed their costs, and asks who should make grid investment decisions."
+  - id: wiser2025factors
+    title: "Factors influencing recent trends in retail electricity prices in the United States"
+    authors: [Ryan Wiser, Eric O’Shaughnessy, Galen Barbose, Peter Cappers, Will Gorman]
+    year: 2025
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2025.107516"
+    url: "https://doi.org/10.1016/j.tej.2025.107516"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Regression analysis of state retail price trends that ties the largest increases to shrinking loads, costly renewables portfolio standards, and storm and wildfire costs."
+
+  # Capital structure, equity issuance, credit and holding companies
+  - id: taggart1985effects
+    title: "Effects of Regulation on Utility Financing: Theory and Evidence"
+    authors: [Robert A. Taggart]
+    year: 1985
+    venue: "The Journal of Industrial Economics"
+    doi: "10.2307/2098536"
+    url: "https://doi.org/10.2307/2098536"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Theory and evidence from US electric utilities since 1912 on how the regulatory process shapes financing choices, including strategic financing to influence the regulated price."
+  - id: spiegel1994capital
+    title: "The Capital Structure of a Regulated Firm"
+    authors: [Yossef Spiegel, Daniel F. Spulber]
+    year: 1994
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2555770"
+    url: "https://doi.org/10.2307/2555770"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Shows debt raises the regulated price and so mitigates regulatory opportunism, which explains why regulated firms choose capital structure strategically."
+  - id: hansen1994dividend
+    title: "Dividend Policy and Corporate Monitoring: Evidence from the Regulated Electric Utility Industry"
+    authors: [Robert S. Hansen, Raman Kumar, Dilip K. Shome]
+    year: 1994
+    venue: "Financial Management"
+    doi: "10.2307/3666052"
+    url: "https://doi.org/10.2307/3666052"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Asks why utilities are among the largest suppliers of dividends and also among the largest sellers of common stock, the puzzle at the center of the utility financing model."
+  - id: pettway1985impacts
+    title: "Impacts of New Equity Sales upon Electric Utility Share Prices"
+    authors: [Richard H. Pettway, Robert C. Radcliffe]
+    year: 1985
+    venue: "Financial Management"
+    doi: "10.2307/3665357"
+    url: "https://doi.org/10.2307/3665357"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Studies how electric utility share prices respond to new equity sales, a direct reference for the dilution question behind today's equity needs."
+  - id: prager1989effects
+    title: "The Effects of Regulatory Policies on the Cost of Debt for Electric Utilities: An Empirical Investigation"
+    authors: [Robin A. Prager]
+    year: 1989
+    venue: "The Journal of Business"
+    doi: "10.1086/296450"
+    url: "https://doi.org/10.1086/296450"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Shows regulatory decisions materially affect utility cost of debt, above all the treatment of construction work in progress, regulatory delay and interim rate relief."
+  - id: reiter1991bond
+    title: "Bond Yields, Ratings, and Financial Information: Evidence from Public Utility Issues"
+    authors: [Sara A. Reiter, David A. Ziebart]
+    year: 1991
+    venue: "Financial Review"
+    doi: "10.1111/j.1540-6288.1991.tb00369.x"
+    url: "https://doi.org/10.1111/j.1540-6288.1991.tb00369.x"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Separates the roles of ratings and financial information in public utility bond yields, finding both matter and that split-rated issues price to the higher rating."
+  - id: jandik2005diversification
+    title: "Can Diversification Create Value? Evidence from the Electric Utility Industry"
+    authors: [Tomas Jandik, Anil K. Makhija]
+    year: 2005
+    venue: "Financial Management"
+    doi: "10.1111/j.1755-053x.2005.tb00092.x"
+    url: "https://doi.org/10.1111/j.1755-053x.2005.tb00092.x"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Finds electric utilities that diversified into unregulated businesses were rewarded with higher firm values, unlike the discounts seen in other industries, a key test of the holding company model."
+  - id: kandel2019great
+    title: "The great pyramids of America: A revised history of U.S. business groups, corporate ownership, and regulation, 1926–1950"
+    authors: [Eugene Kandel, Konstantin Kosenko, Randall Morck, Yishay Yafeh]
+    year: 2019
+    venue: "Strategic Management Journal"
+    doi: "10.1002/smj.2992"
+    url: "https://doi.org/10.1002/smj.2992"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Documents how pyramidal groups spread through the 1930s economy and how New Deal reforms, including the proscription of public utility pyramids, were aimed at them, the finance history behind PUHCA."
+  - id: hanser2026diversification
+    title: "Diversification, Default Puts, and the Allowed Return on Equity of Regulated Utilities: A Structural Cross-Subsidy from Operating-Company Ratepayers to Holding-Company Shareholders"
+    authors: [Philip Hanser, Christopher Harris]
+    year: 2026
+    venue: "SSRN"
+    doi: "10.2139/ssrn.6997163"
+    url: "https://doi.org/10.2139/ssrn.6997163"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Preprint arguing that parent-level debt at a diversified holding company uses the operating company's low-risk equity as collateral, creating a cross-subsidy from ratepayers to holding company shareholders."
+
+  # IOUs, municipals, cooperatives and federal power
+  - id: peltzman1971pricing
+    title: "Pricing in Public and Private Enterprises: Electric Utilities in the United States"
+    authors: [Sam Peltzman]
+    year: 1971
+    venue: "The Journal of Law and Economics"
+    doi: "10.1086/466705"
+    url: "https://doi.org/10.1086/466705"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "Classic comparison of pricing by publicly and privately owned electric utilities, the starting point for the municipal versus investor-owned debate."
+  - id: kwoka2005comparative
+    title: "The comparative advantage of public ownership: evidence from U.S. electric utilities"
+    authors: [John E. Kwoka]
+    year: 2005
+    venue: "Canadian Journal of Economics/Revue canadienne d'économique"
+    doi: "10.1111/j.0008-4085.2005.00296.x"
+    url: "https://doi.org/10.1111/j.0008-4085.2005.00296.x"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Estimates cost functions across US utilities and finds private systems achieve lower costs in generation while public systems generally have the advantage in distribution."
+  - id: berry1994private
+    title: "Private ownership form and productive efficiency: Electric cooperatives versus investor-owned utilities"
+    authors: [Michael Dan Berry]
+    year: 1994
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/bf01418234"
+    url: "https://doi.org/10.1007/bf01418234"
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Compares cost functions for rural electric cooperatives and investor-owned utilities and finds the cooperative sector much less efficient, testing property rights theory on a member-owned form."
+  - id: kline2014local
+    title: "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority"
+    authors: [Patrick Kline, Enrico Moretti]
+    year: 2014
+    venue: "The Quarterly Journal of Economics"
+    doi: "10.1093/qje/qjt034"
+    url: "https://doi.org/10.1093/qje/qjt034"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Long-run evaluation of the Tennessee Valley Authority as a regional development program, the main academic reference on what federal power did for its service area."
+
+  # Mergers and acquisitions
+  - id: kwoka2010mergers
+    title: "Do mergers improve efficiency? Evidence from restructuring the US electric power sector"
+    authors: [John Kwoka, Michael Pollitt]
+    year: 2010
+    venue: "International Journal of Industrial Organization"
+    doi: "10.1016/j.ijindorg.2010.03.001"
+    url: "https://doi.org/10.1016/j.ijindorg.2010.03.001"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Tests whether electric utility mergers during restructuring improved efficiency, the evidence to set against synergy claims in merger filings."
+  - id: beckerblease2008mergers
+    title: "Mergers and acquisitions as a response to the deregulation of the electric power industry: value creation or value destruction?"
+    authors: [John R. Becker-Blease, Lawrence G. Goldberg, Fred R. Kaen]
+    year: 2008
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-007-9047-7"
+    url: "https://doi.org/10.1007/s11149-007-9047-7"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Finds little evidence that utility mergers created long-term value for a diversified investor, with acquirers underperforming on stock price and operating measures."
+
+  # Securitization and stranded costs
+  - id: fichera2025ratepayer
+    title: "Ratepayer-backed bonds for utility financings"
+    authors: [Joseph Fichera, Paul Sutherland, Martin J. Luby, Varun Rai, Matthew Zachary]
+    year: 2025
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-025-01755-3"
+    url: "https://doi.org/10.1038/s41560-025-01755-3"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Comment outlining best practices for commissions and ratepayer advocates to reduce financing costs and protect customers as utilities use ratepayer-backed bonds more widely."
+  - id: brennan1997stranded
+    title: "Stranded Costs, Takings, and the Law and Economics of Implicit Contracts"
+    authors: [Timothy J. Brennan, James Boyd]
+    year: 1997
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1023/a:1007998128416"
+    url: "https://doi.org/10.1023/a:1007998128416"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Frames the stranded cost dispute as a question of implicit contracts and takings, the law and economics behind whether shareholders are owed unrecovered costs."
+  - id: appel2025solving
+    title: "Solving the Stranded Asset Problem of Retiring Coal Plants: An Evaluation of Regulatory Approaches"
+    authors: [Matthew Appel]
+    year: 2025
+    venue: "Michigan Journal of Environmental & Administrative Law"
+    doi: "10.36640/mjeal.14.1.solving"
+    url: "https://doi.org/10.36640/mjeal.14.1.solving"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Evaluates regulatory approaches to the undepreciated book value of coal plants retiring early in regulated states, where stranded assets can turn utilities against the transition."
+
+  # Wildfire liability
+  - id: malloy2026consequences
+    title: "The consequences of wildfire liability for firm precaution: Evidence from power shutoffs in California"
+    authors: [Christopher Malloy]
+    year: 2026
+    venue: "Journal of Public Economics"
+    doi: "10.1016/j.jpubeco.2025.105552"
+    url: "https://doi.org/10.1016/j.jpubeco.2025.105552"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Causal evidence from California power line fires: utilities raised precaution 130 percent in response to a $680 million increase in liability, with short-run welfare costs up to $7 billion."
+  - id: warner2025dynamic
+    title: "Dynamic grid management reduces wildfire adaptation costs in the electric power sector"
+    authors: [Cody Warner, Duncan Callaway, Meredith Fowlie]
+    year: 2025
+    venue: "Nature Climate Change"
+    doi: "10.1038/s41558-025-02436-5"
+    url: "https://doi.org/10.1038/s41558-025-02436-5"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Evaluates the largest US utility wildfire program and finds adjusting protective device sensitivity cuts more risk at lower cost than undergrounding, warning that capital-intensive measures may be over-incentivized."
+  - id: singh2025wires
+    title: "Wires and fire: Wildfire investment and network cost differences across California’s power providers"
+    authors: [Madalsa Singh, Alison Ong, Rayan Sud]
+    year: 2025
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2025.107475"
+    url: "https://doi.org/10.1016/j.tej.2025.107475"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Compares California IOUs, public utilities and CCAs: IOU and CCA residential baseline rates rose 44 to 80 percent in real terms since 2019 while public utility prices stayed nearly unchanged."
+  - id: macomber2026rethinking
+    title: "Rethinking Utility Wildfire Risk in California"
+    authors: [Eric Macomber, Michael W. Wara, Michael D. Mastrandrea]
+    year: 2026
+    venue: "SSRN"
+    doi: "10.2139/ssrn.7119759"
+    url: "https://doi.org/10.2139/ssrn.7119759"
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Stanford preprint tracing how inverse condemnation liability drove heavy utility fire prevention spending and higher bills in California, and rethinking how that risk is managed."
+
+reports:
+  - id: eei-2026-financial-review
+    title: "2025 Financial Review: Annual Report of the U.S. Investor-Owned Electric Utility Industry"
+    publisher: "Edison Electric Institute"
+    year: 2026
+    url: "https://www.eei.org/issues-and-policy/finance-and-tax"
+    pdf_url: "https://www.eei.org/-/media/Project/EEI/Documents/Issues-and-Policy/Finance-And-Tax/Financial_Review/FinancialReview_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "The trade association's annual financial report on US investor-owned electric utilities, covering capital spending, credit ratings, dividends and mergers, the baseline for reading a company against its peers."
+  - id: eei-2026-capital-expenditures
+    title: "EEI Industry Capital Expenditures with Functional Detail (September 2026)"
+    publisher: "Edison Electric Institute"
+    year: 2026
+    url: "https://www.eei.org/issues-and-policy/finance-and-tax"
+    pdf_url: "https://www.eei.org/-/media/Project/EEI/Documents/Issues-and-Policy/Finance-And-Tax/EEI-Industry-Capital-Expenditures.pdf"
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "Consolidated IOU capex for 2016 to 2030, up from about $113 billion in 2016 to $178 billion in 2024, the cleanest public chart of the capex supercycle."
+  - id: eei-2026-quarterly-financial-updates
+    title: "Quarterly Financial Updates: Credit Ratings, Dividends, Stock Performance and Rate Reviews"
+    publisher: "Edison Electric Institute"
+    year: 2026
+    url: "https://www.eei.org/issues-and-policy/finance-and-tax"
+    pdf_url: "https://www.eei.org/-/media/Project/EEI/Documents/Issues-and-Policy/Finance-And-Tax/Quarterly-Financial-Updates/2025_Q4_Credit_Ratings_Summary.pdf"
+    cadence: quarterly
+    importance: core
+    pillars: [utilities-finance]
+    why: "Free summaries and Excel data on IOU credit ratings, dividends, stock performance and rate reviews; the PDF link is the 2025 Q4 credit summary, the newest quarter posted when checked."
+  - id: spglobal-2026-rate-case-activity
+    title: "Rate case activity remains elevated, with affordability shaping regulation"
+    publisher: "S&P Global Market Intelligence, Regulatory Research Associates"
+    year: 2026
+    url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/10/rate-case-activity-remains-elevated-with-affordability-shaping-regulation"
+    pdf_url: null
+    cadence: quarterly
+    importance: recent
+    pillars: [utilities-finance]
+    why: "As of Oct. 12, 2026, 131 major rate proceedings were pending across 40 states seeking about $18.5 billion, with requested ROEs from 9.50 to 13.20 percent."
+  - id: spglobal-2026-authorized-roe-h1
+    title: "Average gas ROE edges down as electric holds firm in H1 2026"
+    publisher: "S&P Global Market Intelligence, Regulatory Research Associates"
+    year: 2026
+    url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/average-gas-roe-edges-down-as-electric-holds-firm-in-h1-2026"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [utilities-finance]
+    why: "The benchmark review of authorized ROEs: in the first half of 2026 the electric average held at its full-year 2025 level while the gas average declined."
+  - id: spglobal-2023-earned-vs-authorized
+    title: "Electric beats gas in exceeding authorized equity returns over past 15 years"
+    publisher: "S&P Global Market Intelligence, Regulatory Research Associates"
+    year: 2023
+    url: "https://www.spglobal.com/market-intelligence/en/news-insights/research/electric-beats-gas-in-exceeding-authorized-equity-returns-over-past-15-years"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Compares earned with authorized equity returns over 15 years, a check on how far the ROE in a rate order differs from what utilities actually earn."
+  - id: lbnl-2026-retail-price-trends
+    title: "Retail Electricity Price Trends and Drivers: Data Update−2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/retail-electricity-price-trends-and"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-03/retail_price_trends_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "Berkeley Lab's data briefing on retail electricity price trends and their drivers, a national lab reference on how utility spending feeds into customer bills."
+  - id: eia-2026-electric-power-annual
+    title: "Electric Power Annual 2025"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/electricity/annual/"
+    pdf_url: "https://www.eia.gov/electricity/annual/pdf/epa.pdf"
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "EIA's annual statistics on the US power sector, with data for 2025 released October 21, 2026."
+  - id: pwc-2026-power-utilities-deals-midyear
+    title: "Power and Utilities: US Deals 2026 midyear outlook"
+    publisher: "PwC"
+    year: 2026
+    url: "https://www.pwc.com/us/en/industries/energy-utilities-resources/library/power-utilities-deals-outlook.html"
+    pdf_url: null
+    cadence: annual
+    importance: recent
+    pillars: [utilities-finance]
+    why: "PwC's June 2026 read on US power and utility M&A, arguing AI-driven load growth is fueling a new deal cycle; updated at year-end and midyear."
+  - id: deloitte-2025-power-utilities-outlook
+    title: "2026 Power and Utilities Industry Outlook"
+    publisher: "Deloitte"
+    year: 2025
+    url: "https://www.deloitte.com/us/en/insights/industry/power-and-utilities/power-and-utilities-industry-outlook.html"
+    pdf_url: null
+    cadence: annual
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Annual sector outlook on how utilities can meet the demands of the AI economy while keeping prices affordable."
+  - id: harvard-2025-extracting-profits
+    title: "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power"
+    publisher: "Harvard Electricity Law Initiative"
+    year: 2025
+    url: "https://eelp.law.harvard.edu/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-techs-power/"
+    pdf_url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Legal analysis of how special contracts and cost allocation can leave ratepayers carrying data center power costs, and what regulators can do about it."
+  - id: lbnl-2021-future-electric-utility-regulation
+    title: "Future Electric Utility Regulation Series"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2021
+    url: "https://emp.lbl.gov/projects/feur"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Report series bringing diverse perspectives on the future of electric utility regulation and business models."
+  - id: eia-1993-puhca
+    title: "Public Utility Holding Company Act of 1935: 1935-1992"
+    publisher: "U.S. Energy Information Administration"
+    year: 1993
+    url: "https://www.eia.gov/electricity/archive/0563.pdf"
+    pdf_url: "https://www.eia.gov/electricity/archive/0563.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "EIA special report on the 1935 Act through 1992, the primary government history of holding company regulation."
+  - id: eia-2000-changing-structure
+    title: "The Changing Structure of the Electric Power Industry 2000: An Update"
+    publisher: "U.S. Energy Information Administration"
+    year: 2000
+    url: "https://www.eia.gov/electricity/archive/056200.pdf"
+    pdf_url: "https://www.eia.gov/electricity/archive/056200.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "EIA's 153-page account of how investor-owned, public, cooperative and federal utilities and holding companies were organized as restructuring took hold."
+  - id: eia-2019-iou-customers
+    title: "Investor-owned utilities served 72% of U.S. electricity customers in 2017"
+    publisher: "U.S. Energy Information Administration"
+    year: 2019
+    url: "https://www.eia.gov/todayinenergy/detail.php?id=40913"
+    pdf_url: null
+    cadence: one-off
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Short EIA note on the ownership mix of US electric customers across utility types."
+  - id: crs-2019-power-marketing-administrations
+    title: "The Power Marketing Administrations: Background and Current Issues"
+    publisher: "Congressional Research Service"
+    year: 2019
+    url: "https://www.congress.gov/crs-product/R45548"
+    pdf_url: "https://www.congress.gov/crs_external_products/R/PDF/R45548/R45548.2.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "CRS background on the four federal power marketing administrations at the Department of Energy and the policy issues around them."
+  - id: tva-2025-form-10k
+    title: "Tennessee Valley Authority Annual Report on Form 10-K"
+    publisher: "Tennessee Valley Authority"
+    year: 2025
+    url: "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1376986&type=10-K&dateb=&owner=include&count=10"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "TVA's SEC filing list, where the annual report gives the primary record of a federal corporation's finances; the newest listed when checked was filed in 2025."
+  - id: bpa-2025-annual-report
+    title: "2025 Annual Report"
+    publisher: "Bonneville Power Administration"
+    year: 2025
+    url: "https://www.bpa.gov/about/finance/annual-reports"
+    pdf_url: "https://www.bpa.gov/-/media/Aep/finance/annual-reports/ar2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [utilities-finance]
+    why: "BPA's annual report, with audited financial statements and federal repayment data, the primary source on how federal power marketing is financed in the Northwest."
+  - id: appa-2024-stats-and-facts
+    title: "Stats and Facts"
+    publisher: "American Public Power Association"
+    year: 2024
+    url: "https://www.publicpower.org/public-power/stats-and-facts"
+    pdf_url: null
+    cadence: annual
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "The trade association's rolling reference page on community-owned utilities, one of the three primary utility types, reporting a 2024 average residential rate of 14 cents per kWh."
+  - id: nreca-2026-facts-and-figures
+    title: "Electric Co-op Facts & Figures"
+    publisher: "National Rural Electric Cooperative Association"
+    year: 2026
+    url: "https://www.electric.coop/electric-cooperative-fact-sheet"
+    pdf_url: "https://www.electric.coop/wp-content/uploads/2026/09/2026_NCS6568_Coop_FactsAndFigures_9.9.26.pdf"
+    cadence: annual
+    importance: supporting
+    pillars: [utilities-finance]
+    why: "Current fact sheet on the cooperative sector, which reports serving 42 million people."
+  - id: lao-2019-allocating-wildfire-costs
+    title: "Allocating Utility Wildfire Costs: Options and Issues for Consideration"
+    publisher: "California Legislative Analyst's Office"
+    year: 2019
+    url: "https://lao.ca.gov/Publications/Report/4079"
+    pdf_url: "https://lao.ca.gov/reports/2019/4079/allocating-wildfire-costs-062119.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "Nonpartisan California paper on who should bear utility wildfire costs, covering the credit downgrades after PG&E's bankruptcy and the option of securitizing a dedicated rate component."
+  - id: cwf-2026-annual-report
+    title: "Wildfire Fund Administrator's Annual Report to the California Catastrophe Response Council and the California Legislature"
+    publisher: "California Wildfire Fund"
+    year: 2026
+    url: "https://www.cawildfirefund.com/annual-reports"
+    pdf_url: "https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/2026-cwf-annual-report.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [utilities-finance]
+    why: "Covers July 2025 to June 2026 under the SB 254 amendments, the primary source on the fund behind California utility wildfire liability."
+  - id: wharton-2019-financing-wildfire-damages
+    title: "Financing Third Party Wildfire Damages: Options for California's Electric Utilities"
+    publisher: "Wharton Risk Management and Decision Processes Center"
+    year: 2019
+    url: "https://impact.wharton.upenn.edu/wp-content/uploads/2023/07/Financing-Third-Party-Wildfire-Damages-Options-for-Californias-Electric-Utilities-1.pdf"
+    pdf_url: "https://impact.wharton.upenn.edu/wp-content/uploads/2023/07/Financing-Third-Party-Wildfire-Damages-Options-for-Californias-Electric-Utilities-1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "Kousky, Greig and Lingle weigh ways to fund third-party wildfire liability, including self-insurance, commercial insurance and catastrophe bonds."
+  - id: aep-2026-3q-earnings-presentation
+    title: "Third Quarter 2026 Earnings"
+    publisher: "American Electric Power"
+    year: 2026
+    url: "https://www.aep.com/investors/events/"
+    pdf_url: "https://docs.aep.com/docs/newsroom/resources/earnings/2026-10/3Q26EarningsReleasePresentation.pdf"
+    cadence: quarterly
+    importance: core
+    pillars: [utilities-finance]
+    why: "Worked specimen of a utility investor deck: a $100 billion capital plan, 13 percent-plus rate base CAGR, 9.5 percent earned ROE, 14 to 15 percent FFO/debt target and ATM equity issuance."
+  - id: rap-2016-electricity-regulation-guide
+    title: "Electricity Regulation In the US: A Guide (Second Edition)"
+    publisher: "Regulatory Assistance Project"
+    year: 2016
+    url: "https://www.raponline.org/knowledge-center/electricity-regulation-in-the-us-a-guide-2/"
+    pdf_url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [utilities-finance]
+    why: "Jim Lazar's free 228-page primer on how US electricity regulation works, a practical starting point for the vocabulary of rate cases."
+
+books:
+  - id: bonbright1988principles
+    title: "Principles of Public Utility Rates"
+    authors: [James C. Bonbright, Albert L. Danielsen, David R. Kamerschen]
+    year: 1988
+    publisher: "Public Utilities Reports"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "The canonical statement of ratemaking principles, first published in 1961 and still cited by commissions and witnesses."
+  - id: kahn1988economics
+    title: "The Economics of Regulation: Principles and Institutions"
+    authors: [Alfred E. Kahn]
+    year: 1988
+    publisher: "MIT Press"
+    importance: seminal
+    pillars: [utilities-finance]
+    why: "The standard treatment of regulatory economics, first published in 1970, from marginal cost pricing to the institutional failures of regulation."
+  - id: morin2006regulatory
+    title: "New Regulatory Finance"
+    authors: [Roger A. Morin]
+    year: 2006
+    publisher: "Public Utilities Reports"
+    importance: core
+    pillars: [utilities-finance]
+    why: "The practitioner handbook on estimating the cost of equity for regulated utilities, written for rate case work."
+  - id: villadsen2017risk
+    title: "Risk and Return for Regulated Industries"
+    authors: [Bente Villadsen, Michael J. Vilbert, Dan Harris, Lawrence Kolbe]
+    year: 2017
+    publisher: "Elsevier"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Modern reference on cost of capital estimation for regulated firms, the current companion to Morin."
+  - id: hyman2005americas
+    title: "America's Electric Utilities: Past, Present and Future"
+    authors: [Leonard S. Hyman]
+    year: 2005
+    publisher: "Public Utilities Reports"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Long-running investor's guide to the electric utility business, covering history, finance and regulation in one volume."
+  - id: hempling2021regulating
+    title: "Regulating Public Utility Performance"
+    authors: [Scott Hempling]
+    year: 2021
+    publisher: "American Bar Association"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Legal treatise on utility regulation, the reference for the law behind market structure, pricing and jurisdiction."
+  - id: hirsh1999power
+    title: "Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System"
+    authors: [Richard F. Hirsh]
+    year: 1999
+    publisher: "MIT Press"
+    importance: core
+    pillars: [utilities-finance]
+    why: "History of how the utility system's old consensus broke down, explaining the origins of deregulation and restructuring."
+  - id: neufeld2016selling
+    title: "Selling Power: Economics, Policy, and Electric Utilities Before 1940"
+    authors: [John L. Neufeld]
+    year: 2016
+    publisher: "University of Chicago Press"
+    importance: core
+    pillars: [utilities-finance]
+    why: "Economic history of the industry before 1940, the era that produced state regulation, holding companies and federal power."
+
+datasets:
+  - id: eia-861
+    name: "Annual Electric Power Industry Report (Form EIA-861)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [utilities-finance]
+    what: "Utility-level sales, revenue, customers and ownership type, the base for comparing IOUs, municipals, cooperatives and federal entities."
+  - id: ferc-form-1
+    name: "FERC Form 1: Annual Report of Major Electric Utilities"
+    publisher: "Federal Energy Regulatory Commission"
+    url: "https://www.ferc.gov/industries-data/electric/general-information/electric-industry-forms/form-1-electric-utility-annual"
+    access: free
+    pillars: [utilities-finance]
+    what: "Annual financial and operating reports of major electric utilities, the source for plant, expenses and the accounts behind rate base."
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [utilities-finance]
+    what: "Cleaned and linked FERC Form 1, EIA and other public energy data, for utility-level financial analysis without parsing raw filings."
+  - id: rmi-utility-transition-hub
+    name: "Utility Transition Hub"
+    publisher: "RMI"
+    url: "https://utilitytransitionhub.rmi.org/"
+    access: free
+    pillars: [utilities-finance]
+    what: "Tools for regulators, investors and advocates, including utility data downloads, a performance incentive mechanisms database and a docket opportunity tracker."
+  - id: sec-edgar-apis
+    name: "EDGAR Application Programming Interfaces"
+    publisher: "U.S. Securities and Exchange Commission"
+    url: "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+    access: free
+    pillars: [utilities-finance]
+    what: "Programmatic access to filings and financial data for listed utility holding companies, used to pull 10-Ks, 10-Qs and earnings exhibits."
+  - id: spglobal-rra
+    name: "Regulatory Research Associates rate case data"
+    publisher: "S&P Global Market Intelligence"
+    url: "https://www.spglobal.com/market-intelligence/en"
+    access: paid
+    pillars: [utilities-finance]
+    what: "Subscription record of rate case filings and decisions, including authorized and requested ROEs; the link is the S&P Market Intelligence landing page, since no public product page could be confirmed."
+  - id: openei-urdb
+    name: "Utility Rate Database"
+    publisher: "OpenEI"
+    url: "https://openei.org/wiki/Utility_Rate_Database"
+    access: free
+    pillars: [utilities-finance]
+    what: "Open database of US utility retail tariffs, useful for comparing rate structures across utilities and ownership types."
+  - id: msrb-emma
+    name: "Electronic Municipal Market Access (EMMA)"
+    publisher: "Municipal Securities Rulemaking Board"
+    url: "https://emma.msrb.org/"
+    access: free
+    pillars: [utilities-finance]
+    what: "Municipal bond disclosures, trade activity and yield curves, the main window on public power debt."
+  - id: damodaran-sector-data
+    name: "Data for current year"
+    publisher: "Aswath Damodaran, NYU Stern"
+    url: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+    access: free
+    pillars: [utilities-finance]
+    what: "Sector-level risk, discount rate and return data, a quick market check on allowed ROEs."
+  - id: wildfire-risk-to-communities
+    name: "Wildfire Risk to Communities"
+    publisher: "USDA Forest Service"
+    url: "https://wildfirerisk.org/"
+    access: free
+    pillars: [utilities-finance]
+    what: "Long-term community wildfire risk data with downloads, useful for mapping exposure across a utility's service territory."

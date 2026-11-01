@@ -1,0 +1,788 @@
+papers:
+  - id: fink1978operating
+    title: "Operating under stress and strain [electrical power systems control under emergency conditions]"
+    authors: [Lester H. Fink, Kjell Carlsen]
+    year: 1978
+    venue: "IEEE Spectrum"
+    doi: "10.1109/mspec.1978.6369445"
+    url: "https://doi.org/10.1109/mspec.1978.6369445"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Classic framing of power system operating states from normal through emergency to restoration, the vocabulary most later security and resilience work builds on."
+  - id: rinaldi2001identifying
+    title: "Identifying, understanding, and analyzing critical infrastructure interdependencies"
+    authors: [Steven M. Rinaldi, James P. Peerenboom, Terrence K. Kelly]
+    year: 2001
+    venue: "IEEE Control Systems"
+    doi: "10.1109/37.969131"
+    url: "https://doi.org/10.1109/37.969131"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Standard framework for physical, cyber, geographic and logical interdependencies between infrastructures, the usual starting point for gas-electric and cross-sector risk analysis."
+  - id: salmeron2004analysis
+    title: "Analysis of Electric Grid Security Under Terrorist Threat"
+    authors: [J. Salmeron, K. Wood, R. Baldick]
+    year: 2004
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2004.825888"
+    url: "https://doi.org/10.1109/tpwrs.2004.825888"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Introduced the attacker-defender bilevel model for finding which grid components an adversary would target, the basis of later physical attack vulnerability studies."
+  - id: shahidehpour2005impact
+    title: "Impact of Natural Gas Infrastructure on Electric Power Systems"
+    authors: [M. Shahidehpour, Yong Fu, T. Wiedman]
+    year: 2005
+    venue: "Proceedings of the IEEE"
+    doi: "10.1109/jproc.2005.847253"
+    url: "https://doi.org/10.1109/jproc.2005.847253"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Early treatment of how gas pipeline limits and contingencies constrain electric system security, written before gas overtook coal as the leading US generation fuel."
+  - id: dobson2007complex
+    title: "Complex systems analysis of series of blackouts: Cascading failure, critical points, and self-organization"
+    authors: [Ian Dobson, Benjamin A. Carreras, Vickie E. Lynch, David E. Newman]
+    year: 2007
+    venue: "Chaos: An Interdisciplinary Journal of Nonlinear Science"
+    doi: "10.1063/1.2737822"
+    url: "https://doi.org/10.1063/1.2737822"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Shows that blackout sizes have heavy-tailed distributions and ties this to cascading failure near critical loading, the core argument for treating blackout risk as a system property."
+  - id: hines2009large
+    title: "Large blackouts in North America: Historical trends and policy implications"
+    authors: [Paul Hines, Jay Apt, Sarosh Talukdar]
+    year: 2009
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2009.07.049"
+    url: "https://doi.org/10.1016/j.enpol.2009.07.049"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Uses NERC disturbance data from 1984 to 2006 to show that large US blackouts had not become less frequent, with more events at peak hours, in late summer and in mid-winter."
+  - id: buldyrev2010catastrophic
+    title: "Catastrophic cascade of failures in interdependent networks"
+    authors: [Sergey V. Buldyrev, Roni Parshani, Gerald Paul, H. Eugene Stanley, Shlomo Havlin]
+    year: 2010
+    venue: "Nature"
+    doi: "10.1038/nature08932"
+    url: "https://doi.org/10.1038/nature08932"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Shows that coupled networks fail more abruptly than isolated ones, the theoretical basis for treating power, gas and communications interdependence as its own source of fragility."
+  - id: liu2011false
+    title: "False data injection attacks against state estimation in electric power grids"
+    authors: [Yao Liu, Peng Ning, Michael K. Reiter]
+    year: 2011
+    venue: "ACM Transactions on Information and System Security"
+    doi: "10.1145/1952982.1952995"
+    url: "https://doi.org/10.1145/1952982.1952995"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Showed that an attacker who knows the grid model can inject false measurements that pass bad-data detection in state estimation, the result that opened this research field."
+  - id: sridhar2012cyber
+    title: "Cyber–Physical System Security for the Electric Power Grid"
+    authors: [Siddharth Sridhar, Adam Hahn, Manimaran Govindarasu]
+    year: 2012
+    venue: "Proceedings of the IEEE"
+    doi: "10.1109/jproc.2011.2165269"
+    url: "https://doi.org/10.1109/jproc.2011.2165269"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Widely used overview of how cyber compromise maps onto power system control functions across generation, transmission and distribution."
+  - id: vaiman2012risk
+    title: "Risk Assessment of Cascading Outages: Methodologies and Challenges"
+    authors: [Marianna Vaiman, Keith Bell, Yousu Chen, Badrul Chowdhury, Ian Dobson, Paul Hines, Milorad Papic, Stephanie Miller, Pei Zhang]
+    year: 2012
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2011.2177868"
+    url: "https://doi.org/10.1109/tpwrs.2011.2177868"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "IEEE task force review of cascading outage methods, tools and open problems, still a standard entry point for planners assessing cascade risk."
+  - id: mitchell2013power
+    title: "Power line failures and catastrophic wildfires under extreme weather conditions"
+    authors: [Joseph W. Mitchell]
+    year: 2013
+    venue: "Engineering Failure Analysis"
+    doi: "10.1016/j.engfailanal.2013.07.006"
+    url: "https://doi.org/10.1016/j.engfailanal.2013.07.006"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Documents how power line failures under extreme wind conditions have ignited catastrophic wildfires, the failure-mode reference behind later utility wildfire risk work."
+  - id: panteli2015grid
+    title: "The Grid: Stronger, Bigger, Smarter?: Presenting a Conceptual Framework of Power System Resilience"
+    authors: [Mathaios Panteli, Pierluigi Mancarella]
+    year: 2015
+    venue: "IEEE Power and Energy Magazine"
+    doi: "10.1109/mpe.2015.2397334"
+    url: "https://doi.org/10.1109/mpe.2015.2397334"
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Separates resilience from reliability and frames it as a system's path through an extreme event and recovery, one of the most cited conceptual starting points for the topic."
+  - id: bartos2016impacts
+    title: "Impacts of rising air temperatures on electric transmission ampacity and peak electricity load in the United States"
+    authors: [Matthew Bartos, Mikhail Chester, Nathan Johnson, Brandon Gorman, Daniel Eisenberg, Igor Linkov, Matthew Bates]
+    year: 2016
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/11/11/114008"
+    url: "https://doi.org/10.1088/1748-9326/11/11/114008"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Quantifies the double hit of rising air temperatures, which reduce transmission ampacity while raising peak load, across the United States."
+  - id: watson2017nerc
+    title: "NERC mandatory reliability standards: A 10-year assessment"
+    authors: [William F. Watson]
+    year: 2017
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2017.01.013"
+    url: "https://doi.org/10.1016/j.tej.2017.01.013"
+    importance: supporting
+    pillars: [reliability-resilience]
+    why: "Rare scholarly look back at the first decade of mandatory NERC standards, useful context for how the enforcement regime created after the 2003 blackout has worked."
+  - id: panteli2017metrics
+    title: "Metrics and Quantification of Operational and Infrastructure Resilience in Power Systems"
+    authors: [Mathaios Panteli, Pierluigi Mancarella, Dimitris N. Trakas, Elias Kyriakides, Nikos D. Hatziargyriou]
+    year: 2017
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2664141"
+    url: "https://doi.org/10.1109/tpwrs.2017.2664141"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Proposes the resilience trapezoid and metrics for how fast and how low performance falls, how extensive the degraded state is and how promptly the system recovers."
+  - id: liang2017ukraine
+    title: "The 2015 Ukraine Blackout: Implications for False Data Injection Attacks"
+    authors: [Gaoqi Liang, Steven R. Weller, Junhua Zhao, Fengji Luo, Zhao Yang Dong]
+    year: 2017
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2016.2631891"
+    url: "https://doi.org/10.1109/tpwrs.2016.2631891"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Uses the first publicly confirmed cyberattack-caused blackout to assess how realistic false data injection attacks are in practice."
+  - id: zlotnik2017coordinated
+    title: "Coordinated Scheduling for Interdependent Electric Power and Natural Gas Infrastructures"
+    authors: [Anatoly Zlotnik, Line Roald, Scott Backhaus, Michael Chertkov, Goran Andersson]
+    year: 2017
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2016.2545522"
+    url: "https://doi.org/10.1109/tpwrs.2016.2545522"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Quantifies the efficiency and security gains from coordinating electric dispatch with dynamic gas pipeline operation, the technical case behind gas-electric harmonization."
+  - id: yan2018anatomy
+    title: "The Anatomy of the 2016 South Australia Blackout: A Catastrophic Event in a High Renewable Network"
+    authors: [Ruifeng Yan, Nahid-Al-Masood, Tapan Kumar Saha, Feifei Bai, Huajie Gu]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2018.2820150"
+    url: "https://doi.org/10.1109/tpwrs.2018.2820150"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Reconstructs the 2016 South Australia blackout, the reference case for how wind farm ride-through limits can turn a run of transmission faults into system collapse."
+  - id: trakas2018optimal
+    title: "Optimal Distribution System Operation for Enhancing Resilience Against Wildfires"
+    authors: [Dimitris N. Trakas, Nikos D. Hatziargyriou]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2733224"
+    url: "https://doi.org/10.1109/tpwrs.2017.2733224"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Optimization model for operating a distribution system ahead of an approaching wildfire, and one of the papers cited most often across recent wildfire and resilience reviews."
+  - id: murphy2019time
+    title: "A time-dependent model of generator failures and recoveries captures correlated events and quantifies temperature dependence"
+    authors: [Sinnott Murphy, Fallaw Sowell, Jay Apt]
+    year: 2019
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2019.113513"
+    url: "https://doi.org/10.1016/j.apenergy.2019.113513"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Replaces the assumption that generators fail independently with a model fitted to 23 years of data for 1,845 PJM generators, showing temperature-dependent failure that is strongest for gas and diesel units in the cold."
+  - id: larsen2020severe
+    title: "Severe weather, utility spending, and the long-term reliability of the U.S. power system"
+    authors: [Peter H. Larsen, Megan Lawson, Kristina H. LaCommare, Joseph H. Eto]
+    year: 2020
+    venue: "Energy"
+    doi: "10.1016/j.energy.2020.117387"
+    url: "https://doi.org/10.1016/j.energy.2020.117387"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Analyzes up to 16 years of data from 203 US utilities, finding interruption frequency falling, no significant trend in duration, and reliability correlated with severe weather."
+  - id: bialek2020what
+    title: "What does the GB power outage on 9 August 2019 tell us about the current state of decarbonised power systems?"
+    authors: [Janusz Bialek]
+    year: 2020
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2020.111821"
+    url: "https://doi.org/10.1016/j.enpol.2020.111821"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Explains the 9 August 2019 Great Britain outage and the role of embedded generation losses, a close analog for ride-through problems as inverter-connected capacity grows."
+  - id: alshetwi2020grid
+    title: "Grid-connected renewable energy sources: Review of the recent integration requirements and control methods"
+    authors: [Ali Q. Al-Shetwi, M.A. Hannan, Pin Jern Ker, M. Mansur, T.M.I. Mahlia]
+    year: 2020
+    venue: "Journal of Cleaner Production"
+    doi: "10.1016/j.jclepro.2019.119831"
+    url: "https://doi.org/10.1016/j.jclepro.2019.119831"
+    importance: supporting
+    pillars: [reliability-resilience]
+    why: "Comparative review of grid code requirements for wind and solar and the control methods used to meet them, a quick guide to how ride-through and voltage rules differ across jurisdictions."
+  - id: busby2021cascading
+    title: "Cascading risks: Understanding the 2021 winter blackout in Texas"
+    authors: [Joshua W. Busby, Kyri Baker, Morgan D. Bazilian, Alex Q. Gilbert, Emily Grubert, Varun Rai, Joshua D. Rhodes, Sarang Shidore, Caitlin A. Smith, Michael E. Webber]
+    year: 2021
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2021.102106"
+    url: "https://doi.org/10.1016/j.erss.2021.102106"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Multidisciplinary account of the February 2021 Texas blackout linking weather, gas and power failures, planning gaps and policy, and the most cited academic paper on the event."
+  - id: dossgollin2021how
+    title: "How unprecedented was the February 2021 Texas cold snap?"
+    authors: [James Doss-Gollin, David J. Farnham, Upmanu Lall, Vijay Modi]
+    year: 2021
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ac0278"
+    url: "https://doi.org/10.1088/1748-9326/ac0278"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Finds that Texas saw more severe cold and per-capita heating demand in December 1989 and nearly as severe events in 1951 and 1983, so Uri was extreme but not unprecedented."
+  - id: stone2021compound
+    title: "Compound Climate and Infrastructure Events: How Electrical Grid Failure Alters Heat Wave Risk"
+    authors: [Brian Stone, Evan Mallen, Mayuri Rajput, Carina J. Gronlund, Ashley M. Broadbent, E. Scott Krayenhoff, Godfried Augenbroe, Marie S. O'Neill, Matei Georgescu]
+    year: 2021
+    venue: "Environmental Science & Technology"
+    doi: "10.1021/acs.est.1c00024"
+    url: "https://doi.org/10.1021/acs.est.1c00024"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Models a concurrent heat wave and multi-day blackout in Atlanta, Detroit and Phoenix, showing how losing air conditioning turns a heat wave into a far larger public health emergency."
+  - id: rhodes2021balancing
+    title: "Balancing Wildfire Risk and Power Outages Through Optimized Power Shut-Offs"
+    authors: [Noah Rhodes, Lewis Ntaimo, Line Roald]
+    year: 2021
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2020.3046796"
+    url: "https://doi.org/10.1109/tpwrs.2020.3046796"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Formulates the optimal power shut-off problem, which weighs wildfire ignition risk against load served, and became a reference model for public safety power shutoff decisions."
+  - id: levin2022extreme
+    title: "Extreme weather and electricity markets: Key lessons from the February 2021 Texas crisis"
+    authors: [Todd Levin, Audun Botterud, W. Neal Mann, Jonghwan Kwon, Zhi Zhou]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.12.015"
+    url: "https://doi.org/10.1016/j.joule.2021.12.015"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Examines how ERCOT's energy-only market performed during the February 2021 crisis and what it implies for scarcity pricing and reliability under extreme weather."
+  - id: gruber2022profitability
+    title: "Profitability and investment risk of Texan power system winterization"
+    authors: [Katharina Gruber, Tobias Gauster, Gregor Laaha, Peter Regner, Johannes Schmidt]
+    year: 2022
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-022-00994-y"
+    url: "https://doi.org/10.1038/s41560-022-00994-y"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Shows that winterizing much of Texas capacity had positive expected profit but high investment risk because freezes are rare, which helps explain underinvestment in an energy-only market."
+  - id: mays2022private
+    title: "Private risk and social resilience in liberalized electricity markets"
+    authors: [Jacob Mays, Michael T. Craig, Lynne Kiesling, Joshua C. Macey, Blake Shaffer, Han Shu]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2022.01.004"
+    url: "https://doi.org/10.1016/j.joule.2022.01.004"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Argues that liberalized markets leave tail-event risk poorly hedged, so private incentives can fall short of the resilience society wants, a key framing after Uri."
+  - id: vazquez2022wildfire
+    title: "Wildfire Mitigation Plans in Power Systems: A Literature Review"
+    authors: [Daniel A. Zuniga Vazquez, Feng Qiu, Neng Fan, Kevin Sharp]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2022.3142086"
+    url: "https://doi.org/10.1109/tpwrs.2022.3142086"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Review of the power systems literature on wildfire mitigation plans, the quickest way into the modeling and operational options utilities now use."
+  - id: do2023spatiotemporal
+    title: "Spatiotemporal distribution of power outages with climate events and social vulnerability in the USA"
+    authors: [Vivian Do, Heather McBrien, Nina M. Flores, Alexander J. Northrop, Jeffrey Schlegelmilch, Mathew V. Kiang, Joan A. Casey]
+    year: 2023
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-023-38084-6"
+    url: "https://doi.org/10.1038/s41467-023-38084-6"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "County-level analysis of 2018 to 2020 US outages, finding an average of 520 million customer-hours without power a year and examining how long outages overlap with climate events and social vulnerability."
+  - id: stankovic2023methods
+    title: "Methods for Analysis and Quantification of Power System Resilience"
+    authors: [Aleksandar M. Stanković, Kevin L. Tomsovic, Fabrizio De Caro, Martin Braun, Joe H. Chow, Ninel Čukalevski, Ian Dobson, Joseph Eto, Blair Fink, Christian Hachmann, David Hill, Chuanyi Ji, James A. Kavicky, Victor Levi, Chen-Ching Liu, Lamine Mili, Rodrigo Moreno, Mathaios Panteli, Frederic D. Petit, Giovanni Sansavini, Chanan Singh, Anurag K. Srivastava, Kai Strunz, Hongbo Sun, Yin Xu, Shijia Zhao]
+    year: 2023
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2022.3212688"
+    url: "https://doi.org/10.1109/tpwrs.2022.3212688"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Broad 26-author survey of methods and metrics for analyzing and quantifying power system resilience, a strong single reference on how to measure it."
+  - id: li2023cybersecurity
+    title: "Cybersecurity of Smart Inverters in the Smart Grid: A Survey"
+    authors: [Yuanliang Li, Jun Yan]
+    year: 2023
+    venue: "IEEE Transactions on Power Electronics"
+    doi: "10.1109/tpel.2022.3206239"
+    url: "https://doi.org/10.1109/tpel.2022.3206239"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Survey of attack surfaces and defenses for smart inverters, the security counterpart to the ride-through problem as solar and storage fleets grow."
+  - id: xu2024resilience
+    title: "Resilience of renewable power systems under climate risks"
+    authors: [Luo Xu, Kairui Feng, Ning Lin, A.T.D. Perera, H. Vincent Poor, Le Xie, Chuanyi Ji, X. Andy Sun, Qinglai Guo, Mark O'Malley]
+    year: 2024
+    venue: "Nature Reviews Electrical Engineering"
+    doi: "10.1038/s44287-023-00003-8"
+    url: "https://doi.org/10.1038/s44287-023-00003-8"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Perspective on how climate change, extreme weather and renewable integration combine to affect resilience, using US tropical cyclone outage data to show the role of inertia and flexibility."
+  - id: vahedi2025wildfire
+    title: "Wildfire and power grid nexus in a changing climate"
+    authors: [Soroush Vahedi, Junbo Zhao, Brian Pierre, Fangni Lei, Emmanouil Anagnostou, Kang He, Charles Jones, Bin Wang]
+    year: 2025
+    venue: "Nature Reviews Electrical Engineering"
+    doi: "10.1038/s44287-025-00150-0"
+    url: "https://doi.org/10.1038/s44287-025-00150-0"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Review of the two-way link between wildfire and the grid, from power line ignition and infrastructure damage to operational and vegetation management risks."
+  - id: gunda2025resource
+    title: "A resource adequacy assessment of correlated wide-area outages in the power grid"
+    authors: [Thushara Gunda, Allen G. Moore, Nicole D. Jackson, Surya C. Dhulipala, Sarah Awara]
+    year: 2025
+    venue: "Environmental Research: Energy"
+    doi: "10.1088/2753-3751/add465"
+    url: "https://doi.org/10.1088/2753-3751/add465"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Runs a resource adequacy study with hurricane-inspired correlated outages on a 2035 synthetic US grid, testing a failure mode that few adequacy analyses cover."
+  - id: rouco2026overvoltage
+    title: "The overvoltage-driven blackout of the Iberian Peninsula on 28th April 2025"
+    authors: [L. Rouco, F.M. Echavarren, E. Lobato]
+    year: 2026
+    venue: "Sustainable Energy, Grids and Networks"
+    doi: "10.1016/j.segan.2026.102125"
+    url: "https://doi.org/10.1016/j.segan.2026.102125"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Engineering reconstruction of the Iberian blackout as an overvoltage-driven collapse, the failure mode ENTSO-E's final report also identifies."
+  - id: hou2026complex
+    title: "Complex systems engineering for grid resilience: Insights from the 2025 Iberian blackout"
+    authors: [Yudan Hou, Alexis Pengfei Zhao, Qian Tao, Jiarong Li, Ignacio Hernando-Gil, Xiangjun Li, Da Xie]
+    year: 2026
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2026.116976"
+    url: "https://doi.org/10.1016/j.rser.2026.116976"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Review with 182 references that reads the Iberian blackout through complex systems engineering to draw wider lessons for grid resilience."
+  - id: konstantinoudis2026excess
+    title: "Excess mortality attributable to the 2025 Iberian Peninsula blackout"
+    authors: [Garyfallos Konstantinoudis, Julien Riou]
+    year: 2026
+    venue: "Nature Communications"
+    doi: "10.1038/s41467-026-75581-w"
+    url: "https://doi.org/10.1038/s41467-026-75581-w"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Estimates 167 excess deaths in Spain over the two days after the blackout and none detectable in Portugal, showing that outage harm can lag the event."
+reports:
+  - id: nerc-2026-long-term-reliability-assessment
+    title: "2025 Long-Term Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/assessments/long-term-reliability-assessments"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [reliability-resilience]
+    why: "NERC's ten-year outlook, finding 13 of 23 assessment areas face resource adequacy challenges as data center demand outruns new resources and transmission, the baseline reference for US reliability debates."
+  - id: nerc-2026-summer-reliability-assessment
+    title: "2026 Summer Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/assessments/summer-reliability-assessments"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Latest seasonal check on June to September adequacy, flagging rising demand, hydro conditions and unpredictable large loads, and the annual reference for summer heat risk by region."
+  - id: nerc-2025-winter-reliability-assessment
+    title: "2025-2026 Winter Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/our-work/assessments/winter-reliability-assessments"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Latest winter outlook as of November 2026, reporting a 20 GW rise in aggregate peak demand since the prior winter against 9.4 GW of added resources."
+  - id: nerc-2026-state-of-reliability
+    title: "2026 State of Reliability: Technical Assessment of 2025 Bulk Power System Performance"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/reports/state-of-reliability"
+    pdf_url: "https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf"
+    cadence: annual
+    importance: core
+    pillars: [reliability-resilience]
+    why: "NERC's annual record of measured system performance, with indicators for frequency response, protection misoperations, transmission outages and energy emergencies, plus 2025 data center load reductions above 1,000 MW."
+  - id: doe-2025-resource-adequacy-report
+    title: "Resource Adequacy Report: Evaluating the Reliability and Security of the United States Electric Grid"
+    publisher: "US Department of Energy"
+    year: 2025
+    url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    pdf_url: "https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Federal assessment issued under Executive Order 14262, projecting a hundredfold rise in annual loss-of-load hours by 2030 with 104 GW of firm retirements, a scenario result that frames current federal reliability policy and should be read with its assumptions."
+  - id: ferc-nerc-2021-cold-weather-outages
+    title: "The February 2021 Cold Weather Outages in Texas and the South Central United States"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2021
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Official inquiry into Winter Storm Uri, which documents 23,418 MW of manual firm load shed, the largest controlled load shed in US history, and whose recommendations led to NERC's cold weather standards."
+  - id: ut-austin-2021-texas-blackouts-timeline
+    title: "The Timeline and Events of the February 2021 Texas Electric Grid Blackouts"
+    publisher: "The University of Texas at Austin Energy Institute"
+    year: 2021
+    url: "https://energy.utexas.edu/research/ercot-blackout-2021"
+    pdf_url: "https://energy.utexas.edu/sites/default/files/UTAustin%20%282021%29%20EventsFebruary2021TexasBlackout%2020210714.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Independent reconstruction of the Uri blackouts from pre-storm forecasts through load shed, a useful companion to the federal inquiry because it adds ERCOT planning and market context."
+  - id: ferc-nerc-2023-winter-storm-elliott
+    title: "Inquiry into Bulk-Power System Operations During December 2022 Winter Storm Elliott"
+    publisher: "FERC, NERC and Regional Entity Staff"
+    year: 2023
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/winter_storm_elliot_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Joint inquiry into Elliott, which saw over 5,400 MW of firm load shed, the largest controlled load shed recorded in the Eastern Interconnection, and the anchor source on gas-fired generator failures in extreme cold."
+  - id: pjm-2023-winter-storm-elliott
+    title: "Winter Storm Elliott Event Analysis and Recommendation Report"
+    publisher: "PJM Interconnection"
+    year: 2023
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "PJM's account of Elliott, reporting that gas generators made up 70% of outages on December 24 and that most outages were equipment failures likely caused by the extreme cold, key RTO evidence in the gas-electric debate."
+  - id: ferc-nerc-2025-january-arctic-events
+    title: "January 2025 Arctic Events: A System Performance Review"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2025
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/programs/event-analysis/25_arctic_storms_performance_review_0416.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Joint staff review of Winter Storms Blair, Cora, Demi and Enzo, recording which operating practices worked after Uri and Elliott and which gas-electric gaps remain."
+  - id: ferc-nerc-2026-winter-arctic-events
+    title: "Arctic Events: A System Performance Review, Winter 2026"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2026
+    url: "https://www.ferc.gov/media/report-system-performance-review-winter-2026-arctic-cold-period"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Joint review of Winter Storms Fern and Gianna, which credits earlier winter storm recommendations and DOE 202(c) orders for avoiding major disruption while noting generator outages similar to January 2025 and continuing gas-electric gaps."
+  - id: nerc-2025-eop-012-3-extreme-cold-weather
+    title: "EOP-012-3: Extreme Cold Weather Preparedness and Operations"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/standards/reliability-standards"
+    pdf_url: "https://www.nerc.com/globalassets/standards/approved-standards/eop/eop-012-3.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "The mandatory cold weather standard that came out of the Uri inquiry, requiring Generator Owners to plan for extreme cold at their units; version 3 was adopted by the NERC Board in April 2025."
+  - id: nerc-2025-tpl-008-1-extreme-temperature-planning
+    title: "TPL-008-1: Transmission System Planning Performance Requirements for Extreme Temperature Events"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/standards/reliability-standards"
+    pdf_url: "https://www.nerc.com/globalassets/standards/reliability-standards/tpl/tpl-008-1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "New NERC planning standard for extreme heat and cold, written in response to FERC Order 896 and approved in February 2025, with assessments organized by temperature zone."
+  - id: nerc-2017-natural-gas-system-disruptions
+    title: "Special Reliability Assessment: Potential Bulk Power System Impacts Due to Severe Disruptions on the Natural Gas System"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2017
+    url: "https://www.nerc.com/our-work/assessments/special-reliability-assessments"
+    pdf_url: "https://www.nerc.com/globalassets/programs/rapa/ra/nerc_spod_11142017_final.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "NERC's study of how a single large gas system disruption, such as Aliso Canyon, could affect the bulk power system, still the reference on gas contingency risk."
+  - id: naesb-2023-gas-electric-harmonization
+    title: "Gas-Electric Harmonization Forum Report"
+    publisher: "North American Energy Standards Board"
+    year: 2023
+    url: "https://www.naesb.org/pdf4/geh_final_report_072823.pdf"
+    pdf_url: "https://www.naesb.org/pdf4/geh_final_report_072823.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Industry forum report following FERC and NERC's Uri recommendations, with 20 recommendations and voting results across gas and electric participants on winter coordination."
+  - id: nerc-2026-load-pocket-shoulder-season
+    title: "Incident Review: Load-Pocket Shoulder Season Challenges"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/programs/event-analysis"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/incident-review-load-pocket-shoulder-season-challenges.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Reviews shoulder-season incidents where operators shed load before any contingency because outages, unusual temperatures and higher than forecast load left too little margin, a warning that stress events are no longer confined to summer and winter peaks."
+  - id: entsoe-2026-iberian-blackout-final-report
+    title: "Grid Incident in Spain and Portugal on 28 April 2025: ICS Investigation Expert Panel Final Report"
+    publisher: "ENTSO-E"
+    year: 2026
+    url: "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+    pdf_url: "https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Final report on the first blackout of its kind in Europe, finding a cascade of overvoltage generator disconnections from several interacting voltage control failures rather than one root cause, with lessons for any inverter-heavy grid."
+  - id: nerc-2022-odessa-disturbance
+    title: "2022 Odessa Disturbance: Texas Event: June 4, 2022"
+    publisher: "NERC and Texas RE"
+    year: 2022
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/white-papers/nerc_2022_odessa_disturbance_report-1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Joint staff report on a normally cleared fault that caused widespread loss of solar PV and synchronous generation, a near repeat of the 2021 event at the same location and the clearest evidence for mandatory ride-through rules."
+  - id: ferc-2025-order-909-ride-through
+    title: "Reliability Standards for Frequency and Voltage Protection Settings and Ride-Through for Inverter-Based Resources (Order No. 909)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2025
+    url: "https://www.govinfo.gov/content/pkg/FR-2025-07-29/pdf/2025-14304.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2025-07-29/pdf/2025-14304.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Approves PRC-029-1, PRC-024-4 and a definition of ride-through, making ride-through a mandatory requirement for inverter-based resources while directing NERC to tighten documentation for legacy equipment exemptions."
+  - id: nerc-2026-wildfire-ignition-bulk-power-system
+    title: "Reducing the Risk of Wildfire Ignition by the Bulk Power System"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/reducing-the-risk-of-wildfire-ignition-by-the-bulk-power-system.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "NERC's May 2026 report on reducing ignition risk from bulk power facilities, prompted by the January 2025 California fires and Executive Order 14308, and the ERO's current position on wildfire."
+  - id: pnnl-2026-burn-rate
+    title: "The Burn Rate: How Wildfire Impacts Energy Affordability"
+    publisher: "Pacific Northwest National Laboratory"
+    year: 2026
+    url: "https://www.pnnl.gov/sites/default/files/media/file/PNNL_Burn_Rate_Wildfire_and_Energy_Affordability_June2026.pdf"
+    pdf_url: "https://www.pnnl.gov/sites/default/files/media/file/PNNL_Burn_Rate_Wildfire_and_Energy_Affordability_June2026.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "National lab analysis of wildfire as a national reliability and rate problem, noting that about 96% of 2025 ignitions were within ten miles of transmission and that risk is moving west to east."
+  - id: ferc-2026-cip-014-4-order
+    title: "North American Electric Reliability Corporation; Order Approving Reliability Standard CIP-014-4"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-09-15/pdf/2026-18868.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-09-15/pdf/2026-18868.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Approves the CIP-014-4 physical security standard and retires CIP-014-3 after NERC found utility risk assessments inconsistent, the successor rule following the late 2022 substation attacks."
+  - id: nerc-2023-cip-014-3-evaluation
+    title: "Evaluation of the Physical Security Reliability Standard and Physical Security Attacks to the Bulk-Power System"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2023
+    url: "https://www.nerc.com/globalassets/who-we-are/legal--regulatory/filings--orders/nerc-filings-to-ferc/2023/nerc-report-on-cip-014-3.pdf"
+    pdf_url: "https://www.nerc.com/globalassets/who-we-are/legal--regulatory/filings--orders/nerc-filings-to-ferc/2023/nerc-report-on-cip-014-3.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [reliability-resilience]
+    why: "NERC's FERC-ordered study after the rise in substation attacks in late 2022, which kept the CIP-014 applicability criteria but flagged weaknesses in the required risk assessments, the key public source on US substation security."
+  - id: e-isac-2016-ukraine-grid-attack
+    title: "Analysis of the Cyber Attack on the Ukrainian Power Grid: Defense Use Case"
+    publisher: "E-ISAC and SANS ICS"
+    year: 2016
+    url: "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2016/05/20081514/E-ISAC_SANS_Ukraine_DUC_5.pdf"
+    pdf_url: "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2016/05/20081514/E-ISAC_SANS_Ukraine_DUC_5.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [reliability-resilience]
+    why: "Canonical technical account of the December 2015 Ukraine grid attack, mapping attacker steps onto the ICS cyber kill chain with defense lessons for grid operators."
+  - id: dragos-2026-ot-cybersecurity-year-in-review
+    title: "2026 OT/ICS Cybersecurity Report: A Year in Review"
+    publisher: "Dragos"
+    year: 2026
+    url: "https://www.dragos.com/blog/dragos-2026-ot-cybersecurity-year-in-review"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Ninth annual industrial threat review, covering VOLTZITE's move into operational systems and ELECTRUM's December 2025 attack on Polish distributed energy resources, a leading public read on grid-focused threat groups."
+books:
+  - id: nationalacademies2017enhancing
+    title: "Enhancing the Resilience of the Nation's Electricity System"
+    authors: ["National Academies of Sciences, Engineering, and Medicine"]
+    year: 2017
+    publisher: "National Academies Press"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "The National Academies' reference on preventing, surviving and recovering from large-area, long-duration outages, and the most complete US framing of grid resilience policy."
+  - id: nationalresearchcouncil2012terrorism
+    title: "Terrorism and the Electric Power Delivery System"
+    authors: [National Research Council]
+    year: 2012
+    publisher: "National Academies Press"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Assesses how deliberate attacks could cause long, widespread outages, including the difficulty of replacing large transformers, the foundational US study on physical grid vulnerability."
+  - id: bienstock2015electrical
+    title: "Electrical Transmission System Cascades and Vulnerability"
+    authors: [Daniel Bienstock]
+    year: 2015
+    publisher: "Society for Industrial and Applied Mathematics"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Rigorous operations research treatment of cascade dynamics, control and adversarial vulnerability analysis in transmission grids."
+  - id: li2014risk
+    title: "Risk Assessment of Power Systems: Models, Methods, and Applications"
+    authors: [Wenyuan Li]
+    year: 2014
+    publisher: "Wiley"
+    importance: core
+    pillars: [reliability-resilience]
+    why: "Standard text on probabilistic power system risk evaluation, covering the outage models and methods used in planning and operations."
+  - id: lei2022power
+    title: "Power Grid Resilience against Natural Disasters"
+    authors: [Shunbo Lei, Chong Wang, Yunhe Hou]
+    year: 2022
+    publisher: "Wiley"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Book-length treatment of resilience measures before, during and after natural disasters, including proactive enhancement and automated restoration methods."
+  - id: fan2023modeling
+    title: "Modeling and Stability Analysis of Inverter-Based Resources"
+    authors: [Lingling Fan, Zhixin Miao]
+    year: 2023
+    publisher: "CRC Press"
+    importance: recent
+    pillars: [reliability-resilience]
+    why: "Technical reference on dynamic modeling and stability of inverter-based resources, the analytical background for ride-through and oscillation events."
+  - id: nye2010when
+    title: "When the Lights Went Out: A History of Blackouts in America"
+    authors: [David E. Nye]
+    year: 2010
+    publisher: "MIT Press"
+    importance: supporting
+    pillars: [reliability-resilience]
+    why: "Social and technical history of American blackouts, showing how each failure reshaped public expectations of the grid."
+  - id: greenberg2019sandworm
+    title: "Sandworm: A New Era of Cyberwar and the Hunt for the Kremlin's Most Dangerous Hackers"
+    authors: [Andy Greenberg]
+    year: 2019
+    publisher: "Doubleday"
+    importance: supporting
+    pillars: [reliability-resilience]
+    why: "Reported history of the Russian group behind the 2015 and 2016 Ukraine grid attacks, the most readable account of how a real power grid was taken down by software."
+datasets:
+  - id: doe-417
+    name: "Electric Emergency Incident and Disturbance Reports (Form OE-417)"
+    publisher: "US Department of Energy"
+    url: "https://doe417.pnnl.gov/"
+    access: free
+    pillars: [reliability-resilience]
+    what: "Filing system and annual summaries for the federal OE-417 incident form, a public event-level record of major outages, load shed and reported physical or cyber incidents. Good for long-run event counts and causes."
+  - id: eagle-i-outages
+    name: "EAGLE-I Recorded Electricity Outages 2014-2025"
+    publisher: "Oak Ridge National Laboratory"
+    url: "https://doi.org/10.6084/m9.figshare.24237376"
+    access: free
+    pillars: [reliability-resilience]
+    what: "County-level outage counts at 15-minute intervals collected from utility outage maps, with coverage and data quality files, released under CC BY 4.0. The main open source for event studies of storms, heat and cold."
+  - id: eia-861
+    name: "Annual Electric Power Industry Report, Form EIA-861"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [reliability-resilience]
+    what: "The Reliability file gives utility-level SAIDI and SAIFI from 2013, with the conditions under which they were collected. The standard public source for distribution reliability trends."
+  - id: nerc-gads
+    name: "Generating Availability Data System (GADS)"
+    publisher: "North American Electric Reliability Corporation"
+    url: "https://www.nerc.com/programs/reliability-assessment--performance-analysis/generating-availability-data-system"
+    access: paid
+    pillars: [reliability-resilience]
+    what: "NERC's generator outage and availability data, the source for forced outage rates and correlated failure research; access terms were not readable from the page, so confirm them with NERC."
+  - id: nerc-tads
+    name: "Transmission Availability Data System (TADS)"
+    publisher: "North American Electric Reliability Corporation"
+    url: "https://www.nerc.com/programs/reliability-assessment--performance-analysis/transmission-availability-data-system"
+    access: paid
+    pillars: [reliability-resilience]
+    what: "NERC's transmission outage data program, the transmission counterpart to GADS; access terms were not readable from the page, so confirm them with NERC."
+  - id: nerc-reliability-standards
+    name: "NERC Reliability Standards"
+    publisher: "North American Electric Reliability Corporation"
+    url: "https://www.nerc.com/standards/reliability-standards"
+    access: free
+    pillars: [reliability-resilience]
+    what: "The enforceable standards library, with a complete PDF set and spreadsheets on effective dates and applicability. The place to check which version of a standard such as EOP-012 or PRC-029 applies."
+  - id: poweroutage-us
+    name: "PowerOutage.us"
+    publisher: "PowerOutage.us"
+    url: "https://poweroutage.us/"
+    access: paid
+    pillars: [reliability-resilience]
+    what: "Live outage tracker that aggregates utility reports by state and county, free to view, with historical data sold separately. Used in academic outage studies."
+  - id: noaa-storm-events
+    name: "Storm Events Database"
+    publisher: "NOAA National Centers for Environmental Information"
+    url: "https://www.ncei.noaa.gov/access/storm-events-database/"
+    access: free
+    pillars: [reliability-resilience]
+    what: "Event records for storms and other significant weather, with dates, locations and damage. Useful for matching outages to the hazards that caused them."
+  - id: nifc-open-data
+    name: "NIFC Open Data"
+    publisher: "National Interagency Fire Center"
+    url: "https://data-nifc.opendata.arcgis.com/"
+    access: free
+    pillars: [reliability-resilience]
+    what: "Wildland fire incident and perimeter data. Useful for overlaying fire activity on transmission and distribution lines."
+  - id: mitre-attack-ics
+    name: "MITRE ATT&CK for ICS"
+    publisher: "MITRE"
+    url: "https://attack.mitre.org/matrices/ics/"
+    access: free
+    pillars: [reliability-resilience]
+    what: "Structured knowledge base of adversary tactics and techniques against industrial control systems. Useful for mapping grid incidents and testing defenses."

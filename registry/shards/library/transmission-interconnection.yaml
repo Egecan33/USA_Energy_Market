@@ -1,0 +1,791 @@
+papers:
+  - id: hogan1992contract
+    title: "Contract networks for electric power transmission"
+    authors: [William W. Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/bf00133621"
+    url: "https://doi.org/10.1007/bf00133621"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Defines point-to-point financial transmission rights settled on locational price differences, the design behind US FTR and CRR markets and the reference point for congestion hedging."
+  - id: bushnell1996electric
+    title: "Electric grid investment under a contract network regime"
+    authors: [James B. Bushnell, Steven E. Stoft]
+    year: 1996
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/bf00133358"
+    url: "https://doi.org/10.1007/bf00133358"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Analyzes how rights allocated under a contract network regime shape incentives for grid expansion, which frames the debate over market-driven transmission upgrades."
+  - id: joskow2000transmission
+    title: "Transmission Rights and Market Power on Electric Power Networks"
+    authors: [Paul L. Joskow, Jean Tirole]
+    year: 2000
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2600996"
+    url: "https://doi.org/10.2307/2600996"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Shows that the form and allocation of financial or physical transmission rights can enhance market power, so rights design is not neutral."
+  - id: borenstein2000competitive
+    title: "The Competitive Effects of Transmission Capacity in a Deregulated Electricity Industry"
+    authors: [Severin Borenstein, James Bushnell, Steven Stoft]
+    year: 2000
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2601042"
+    url: "https://doi.org/10.2307/2601042"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Shows that transmission capacity can discipline local market power even when little power flows, which is why flow-based measures can understate transmission value."
+  - id: joskow2005merchant
+    title: "Merchant Transmission Investment"
+    authors: [Paul Joskow, Jean Tirole]
+    year: 2005
+    venue: "Journal of Industrial Economics"
+    doi: "10.1111/j.0022-1821.2005.00253.x"
+    url: "https://doi.org/10.1111/j.0022-1821.2005.00253.x"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "The standard critique of the merchant model, setting out how market imperfections can keep private lines from delivering efficient expansion."
+  - id: hogan2010toward
+    title: "Toward a combined merchant-regulatory mechanism for electricity transmission expansion"
+    authors: [William Hogan, Juan Rosellón, Ingo Vogelsang]
+    year: 2010
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-010-9123-2"
+    url: "https://doi.org/10.1007/s11149-010-9123-2"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Proposes a hybrid that pairs merchant-style FTR incentives with price-cap regulation of a transmission company in meshed networks."
+  - id: littlechild2012merchant
+    title: "Merchant and regulated transmission: theory, evidence and policy"
+    authors: [Stephen Littlechild]
+    year: 2012
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-012-9189-0"
+    url: "https://doi.org/10.1007/s11149-012-9189-0"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Tests the theory against Australian and Argentine experience and finds merchant interconnectors generally avoided the standard market failures while regulated transmission showed regulatory failure."
+  - id: garver1970transmission
+    title: "Transmission Network Estimation Using Linear Programming"
+    authors: [Len Garver]
+    year: 1970
+    venue: "IEEE Transactions on Power Apparatus and Systems"
+    doi: "10.1109/tpas.1970.292825"
+    url: "https://doi.org/10.1109/tpas.1970.292825"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Foundational linear-programming formulation of transmission expansion planning and the source of the Garver test system still used to benchmark planning models."
+  - id: lumbreras2016new
+    title: "The new challenges to transmission expansion planning. Survey of recent practice and literature review"
+    authors: [Sara Lumbreras, Andrés Ramos]
+    year: 2016
+    venue: "Electric Power Systems Research"
+    doi: "10.1016/j.epsr.2015.10.013"
+    url: "https://doi.org/10.1016/j.epsr.2015.10.013"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Survey of planning practice and models, and the best entry point for snowballing the transmission expansion modeling literature."
+  - id: vanderweijde2012economics
+    title: "The economics of planning electricity transmission to accommodate renewables: Using two-stage optimisation to evaluate flexibility and the cost of disregarding uncertainty"
+    authors: [Adriaan Hendrik van der Weijde, Benjamin F. Hobbs]
+    year: 2012
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2012.02.015"
+    url: "https://doi.org/10.1016/j.eneco.2012.02.015"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Uses two-stage stochastic optimization to price the cost of disregarding uncertainty in transmission plans, the analytical case for scenario-based long-term planning."
+  - id: spyrou2017benefits
+    title: "What are the Benefits of Co-Optimizing Transmission and Generation Investment? Eastern Interconnection Case Study"
+    authors: [Evangelia Spyrou, Jonathan L. Ho, Benjamin F. Hobbs, Randell M. Johnson, James D. McCalley]
+    year: 2017
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2660249"
+    url: "https://doi.org/10.1109/tpwrs.2017.2660249"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Quantifies at Eastern Interconnection scale what co-optimizing transmission and generation investment is worth to planners."
+  - id: bialek1996tracing
+    title: "Tracing the flow of electricity"
+    authors: [J. Bialek]
+    year: 1996
+    venue: "IEE Proceedings - Generation, Transmission and Distribution"
+    doi: "10.1049/ip-gtd:19960461"
+    url: "https://doi.org/10.1049/ip-gtd:19960461"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Introduces proportional-sharing flow tracing, the best-known engineering basis for allocating network usage and cost to individual users."
+  - id: hogan2018primer
+    title: "A Primer on Transmission Benefits and Cost Allocation"
+    authors: [William W. Hogan]
+    year: 2018
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.7.1.whog"
+    url: "https://doi.org/10.5547/2160-5890.7.1.whog"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Concise economic treatment of transmission benefits and beneficiary-based cost allocation, the concepts that drive regional allocation disputes."
+  - id: macey2024law
+    title: "The Law and Economics of Transmission Planning and Cost Allocation"
+    authors: [Joshua Macey, Jacob Mays]
+    year: 2024
+    venue: "SSRN Electronic Journal"
+    doi: "10.2139/ssrn.5018777"
+    url: "https://doi.org/10.2139/ssrn.5018777"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Joint law and economics treatment of transmission planning and cost allocation, released while Order 1920 was on rehearing."
+  - id: joskow2020competition
+    title: "Competition for Electric Transmission Projects in the USA: FERC Order 1000"
+    authors: [Paul L. Joskow]
+    year: 2020
+    venue: "Transmission Network Investment in Liberalized Power Markets (Lecture Notes in Energy, Springer)"
+    doi: "10.1007/978-3-030-47929-9_10"
+    url: "https://doi.org/10.1007/978-3-030-47929-9_10"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Assesses FERC's attempt in Order 1000 to extend competition into developing and owning high-voltage transmission, the baseline for later right-of-first-refusal fights."
+  - id: joskow2022facilitating
+    title: "Facilitating Transmission Expansion to Support Efficient Decarbonization of the Electricity Sector"
+    authors: [Paul L. Joskow]
+    year: 2022
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.10.2.pjos"
+    url: "https://doi.org/10.5547/2160-5890.10.2.pjos"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Compact policy framing of what must change for efficient US transmission expansion, a good single-paper overview of the pillar."
+  - id: davis2023transmission
+    title: "Transmission Impossible? Prospects for Decarbonizing the US Grid"
+    authors: [Lucas W. Davis, Catherine Hausman, Nancy L. Rose]
+    year: 2023
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.37.4.155"
+    url: "https://doi.org/10.1257/jep.37.4.155"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Accessible economic survey of why the US builds so little high-voltage transmission and what that means for decarbonization, with a reference list worth mining."
+  - id: peskoe2021utility
+    title: "Is the Utility Transmission Syndicate Forever?"
+    authors: [Ari Peskoe]
+    year: 2021
+    venue: "SSRN Electronic Journal"
+    doi: "10.2139/ssrn.3770740"
+    url: "https://doi.org/10.2139/ssrn.3770740"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Traces how investor-owned utilities built and kept collective control over transmission, the institutional history behind incumbent resistance to competition and regional planning reform."
+  - id: klass2012interstate
+    title: "Interstate Transmission Challenges for Renewable Energy: A Federalism Mismatch"
+    authors: [Alexandra B. Klass, Elizabeth J. Wilson]
+    year: 2012
+    venue: "Vanderbilt Law Review"
+    doi: null
+    url: "https://scholarship.law.vanderbilt.edu/vlr/vol65/iss6/10/"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Core legal account of the mismatch between state siting authority and interstate lines, the problem behind federal backstop siting proposals."
+  - id: macdonald2016future
+    title: "Future cost-competitive electricity systems and their impact on US CO2 emissions"
+    authors: [Alexander E. MacDonald, Christopher T. M. Clack, Anneliese Alexander, Adam Dunbar, James Wilczak, Yuanfu Xie]
+    year: 2016
+    venue: "Nature Climate Change"
+    doi: "10.1038/nclimate2921"
+    url: "https://doi.org/10.1038/nclimate2921"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Influential modeling result that a national HVDC overlay lets low-cost wind and solar cut US power sector CO2 deeply at competitive cost."
+  - id: brown2021value
+    title: "The Value of Inter-Regional Coordination and Transmission in Decarbonizing the US Electricity System"
+    authors: [Patrick R. Brown, Audun Botterud]
+    year: 2021
+    venue: "Joule"
+    doi: "10.1016/j.joule.2020.11.013"
+    url: "https://doi.org/10.1016/j.joule.2020.11.013"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Measures how much of the value of a decarbonized US grid depends on inter-regional coordination and transmission."
+  - id: gonzales2023investment
+    title: "The Investment Effects of Market Integration: Evidence From Renewable Energy Expansion in Chile"
+    authors: [Luis E. Gonzales, Koichiro Ito, Mar Reguant]
+    year: 2023
+    venue: "Econometrica"
+    doi: "10.3982/ecta20769"
+    url: "https://doi.org/10.3982/ecta20769"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Leading causal evidence that integrating separated markets through transmission induces new renewable investment."
+  - id: millstein2021solar
+    title: "Solar and wind grid system value in the United States: The effect of transmission congestion, generation profiles, and curtailment"
+    authors: [Dev Millstein, Ryan Wiser, Andrew D. Mills, Mark Bolinger, Joachim Seel, Seongeun Jeong]
+    year: 2021
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.05.009"
+    url: "https://doi.org/10.1016/j.joule.2021.05.009"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Decomposes market value at about 2,100 US wind and solar plants and isolates how much transmission congestion and curtailment take away."
+  - id: senga2025implications
+    title: "Implications of policy-driven transmission expansion for costs, emissions and reliability in the USA"
+    authors: [Juan Ramon L. Senga, Audun Botterud, John E. Parsons, S. Drew Story, Christopher R. Knittel]
+    year: 2025
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-025-01921-7"
+    url: "https://doi.org/10.1038/s41560-025-01921-7"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Uses the GenX model to compare interregional transmission proposals before Congress with a cost-optimal build, testing policy-driven expansion on cost, emissions and reliability."
+  - id: safavi2025interregional
+    title: "Interregional Electricity Transmission in the United States: Realized Savings and Opportunities for Increased Value, 2014 to 2023"
+    authors: [Leila Safavi, Julie Mulvaney Kemp, Will Gorman, Dev Millstein, Ryan Wiser]
+    year: 2025
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574251399644"
+    url: "https://doi.org/10.1177/01956574251399644"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Measures 32 US grid and market seams and finds existing interregional trade saves at least $1.2 billion a year while uneconomic interchange gives back about $550 million."
+  - id: johnston2023empirical
+    title: "An Empirical Analysis of the Interconnection Queue"
+    authors: [Sarah Johnston, Yifei Liu, Chenyu Yang]
+    year: 2023
+    venue: "NBER Working Paper 31946"
+    doi: "10.3386/w31946"
+    url: "https://doi.org/10.3386/w31946"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Estimates a dynamic model of the queue and finds waiting times and interconnection costs drive withdrawals, with alternative queue mechanisms and flat entry fees raising completed capacity."
+  - id: gorman2025grid
+    title: "Grid connection barriers to renewable energy deployment in the United States"
+    authors: [Will Gorman, Julie Mulvaney Kemp, Joseph Rand, Joachim Seel, Ryan Wiser, Nick Manderlink, Fredrich Kahrl, Kevin Porter, Will Cotton]
+    year: 2025
+    venue: "Joule"
+    doi: "10.1016/j.joule.2024.11.008"
+    url: "https://doi.org/10.1016/j.joule.2024.11.008"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Builds two project-level datasets with more than 38,000 observations and shows active requests at about twice the installed fleet and connection times up 70% in a decade."
+  - id: armstrong2024federal
+    title: "Can federal grid reforms solve the interconnection problem?"
+    authors: [Les Armstrong, Alexa Canaan, Christopher Knittel, Gilbert Metcalf, Tim Schittekatte]
+    year: 2024
+    venue: "Science"
+    doi: "10.1126/science.ado9254"
+    url: "https://doi.org/10.1126/science.ado9254"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Short assessment of federal interconnection reform arguing that queue fixes need coordinated, comprehensive planning to work."
+  - id: mays2023generator
+    title: "Generator Interconnection, Network Expansion, and Energy Transition"
+    authors: [Jacob Mays]
+    year: 2023
+    venue: "IEEE Transactions on Energy Markets, Policy and Regulation"
+    doi: "10.1109/tempr.2023.3274227"
+    url: "https://doi.org/10.1109/tempr.2023.3274227"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Proposes inverting the generator interconnection process and changing the financial rights tied to transmission service, to break the coordination failure between generation and network expansion."
+  - id: gorman2020motivations
+    title: "Motivations and options for deploying hybrid generator-plus-battery projects within the bulk power system"
+    authors: [Will Gorman, Andrew Mills, Mark Bolinger, Ryan Wiser, Nikita G. Singhal, Erik Ela, Eric O'Shaughnessy]
+    year: 2020
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2020.106739"
+    url: "https://doi.org/10.1016/j.tej.2020.106739"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Explains why developers pair generators with batteries and how the configuration options compare, background for hybrids and surplus interconnection."
+  - id: chojkiewicz2026leveraging
+    title: "Leveraging existing grid infrastructure for rapid US renewable and storage deployment"
+    authors: [Emilia Chojkiewicz, Umed Paliwal, Duncan Callaway, Amol Phadke]
+    year: 2026
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2603919123"
+    url: "https://doi.org/10.1073/pnas.2603919123"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Assesses colocating renewables and storage at 3,890 existing US plants to use spare grid capacity, a national quantification of the surplus interconnection opportunity."
+  - id: fisher2008optimal
+    title: "Optimal Transmission Switching"
+    authors: [E.B. Fisher, R.P. O'Neill, M.C. Ferris]
+    year: 2008
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2008.922256"
+    url: "https://doi.org/10.1109/tpwrs.2008.922256"
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Formulates dispatch with line status as a decision variable, the origin of topology optimization as a low-cost way to relieve congestion."
+  - id: fernandez2016review
+    title: "Review of dynamic line rating systems for wind power integration"
+    authors: [E. Fernandez, I. Albizu, M.T. Bedialauneta, A.J. Mazon, P.T. Leite]
+    year: 2016
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2015.07.149"
+    url: "https://doi.org/10.1016/j.rser.2015.07.149"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Standard review of dynamic line rating systems, including their use for integrating wind."
+  - id: su2025grid
+    title: "Grid-enhancing technologies for clean energy systems"
+    authors: [Tong Su, Junbo Zhao, Antonio Gomez-Exposito, Yousu Chen, Vladimir Terzija, Jake P. Gentle]
+    year: 2025
+    venue: "Nature Reviews Clean Technology"
+    doi: "10.1038/s44359-024-00001-5"
+    url: "https://doi.org/10.1038/s44359-024-00001-5"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Current review of dynamic line and transformer ratings, power flow control, topology optimization and advanced conductors, and what deploying them together offers."
+  - id: chojkiewicz2024accelerating
+    title: "Accelerating transmission capacity expansion by using advanced conductors in existing right-of-way"
+    authors: [Emilia Chojkiewicz, Umed Paliwal, Nikit Abhyankar, Casey Baker, Ric O'Connell, Duncan Callaway, Amol Phadke]
+    year: 2024
+    venue: "Proceedings of the National Academy of Sciences"
+    doi: "10.1073/pnas.2411207121"
+    url: "https://doi.org/10.1073/pnas.2411207121"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Finds that advanced composite-core reconductoring can cost-effectively double transmission capacity within existing rights-of-way with limited additional permitting."
+  - id: vajjhala2007quantifying
+    title: "Quantifying siting difficulty: A case study of US transmission line siting"
+    authors: [Shalini P. Vajjhala, Paul S. Fischbeck]
+    year: 2007
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2005.12.026"
+    url: "https://doi.org/10.1016/j.enpol.2005.12.026"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Early quantitative study of what makes US transmission lines hard to site, still cited in the economics of permitting."
+  - id: cain2013drives
+    title: "What drives opposition to high-voltage transmission lines?"
+    authors: [Nicholas L. Cain, Hal T. Nelson]
+    year: 2013
+    venue: "Land Use Policy"
+    doi: "10.1016/j.landusepol.2013.01.003"
+    url: "https://doi.org/10.1016/j.landusepol.2013.01.003"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Core reference on local opposition to high-voltage lines, the social constraint that permitting reform alone does not remove."
+  - id: bennon2023hazard
+    title: "A hazard analysis of federal permitting under the national environmental policy act of 1970"
+    authors: [Michael Bennon, Daniel De La Hormaza, R. Richard Geddes]
+    year: 2023
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-023-09465-y"
+    url: "https://doi.org/10.1007/s11149-023-09465-y"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Examines 1,269 Environmental Impact Statement processes, giving an empirical baseline for how long NEPA review takes."
+  - id: chen2026electricity
+    title: "Electricity demand and grid impacts of AI data centers: Challenges and prospects"
+    authors: [Xin Chen, Xiaoyang Wang, Ana Colacelli, Matt Lee, Le Xie]
+    year: 2026
+    venue: "Nexus"
+    doi: "10.1016/j.ynexs.2026.100162"
+    url: "https://doi.org/10.1016/j.ynexs.2026.100162"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Reviews AI data center load characteristics and their interactions with the grid, a technical primer for the large-load interconnection debate."
+  - id: knittel2025flexible
+    title: "Flexible Data Centers and the Grid: Lower Costs, Higher Emissions?"
+    authors: [Christopher Knittel, Juan Ramon Senga, Shen Wang]
+    year: 2025
+    venue: "NBER Working Paper 34065"
+    doi: "10.3386/w34065"
+    url: "https://doi.org/10.3386/w34065"
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Models flexible data centers in the Mid-Atlantic, Texas and WECC and weighs the system cost savings against the emissions effects."
+
+reports:
+  - id: ferc-2024-order-1920
+    title: "Building for the Future Through Electric Regional Transmission Planning and Cost Allocation (Order No. 1920)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-06-11/pdf/2024-10872.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-06-11/pdf/2024-10872.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Primary text (89 FR 49280) of the long-term regional planning rule, amended on rehearing by Orders 1920-A (89 FR 97174) and 1920-B (90 FR 17692); petitions are consolidated at the Fourth Circuit as Appalachian Voices v. FERC, No. 24-1650, and no decision was found as of 2026-11-01, with FERC's brief filed in January 2026."
+  - id: ferc-2023-order-2023
+    title: "Improvements to Generator Interconnection Procedures and Agreements (Order No. 2023)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2023
+    url: "https://www.govinfo.gov/content/pkg/FR-2023-09-06/pdf/2023-16628.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2023-09-06/pdf/2023-16628.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [transmission-interconnection]
+    why: "Primary text (88 FR 61014) of the queue reform rule that moved interconnection to cluster studies with readiness requirements, modified by Order 2023-A (89 FR 27006); per Harvard EELP's tracker the D.C. Circuit denied all petitions for review on July 31, 2026."
+  - id: ferc-2024-dynamic-line-ratings-anopr
+    title: "Implementation of Dynamic Line Ratings (Advance Notice of Proposed Rulemaking)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2024
+    url: "https://www.govinfo.gov/content/pkg/FR-2024-07-15/pdf/2024-14666.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2024-07-15/pdf/2024-14666.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "FERC's opening step (89 FR 57690, RM24-6) toward requiring dynamic line ratings beyond the ambient-adjusted ratings of Order 881; the Federal Register shows no later document in that docket as of 2026-11-01."
+  - id: bracewell-2026-ferc-large-load-show-cause
+    title: "FERC Issues Show Cause Order on Large Load Interconnection Reforms to Support Data Centers and Advanced Manufacturing"
+    publisher: "Bracewell"
+    year: 2026
+    url: "https://www.bracewell.com/resources/ferc-issues-show-cause-order-on-large-load-interconnection-reforms-to-support-data-centers-and-advanced-manufacturing/"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Law-firm summary of FERC's June 18, 2026 show cause orders to the six RTOs/ISOs, covering the 50 MW large-load definition, the five reform categories and the ANOPR docket left open for non-RTO regions; go to FERC eLibrary for the primary orders and the RTO responses."
+  - id: ceq-2026-nepa-regulations-removal
+    title: "Removal of National Environmental Policy Act Implementing Regulations"
+    publisher: "Council on Environmental Quality"
+    year: 2026
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-01-08/pdf/2026-00178.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2026-01-08/pdf/2026-00178.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "January 2026 rule (91 FR 618) following the February 2025 interim final rule (90 FR 10610) that removed CEQ's government-wide NEPA regulations, which leaves transmission reviews to agency-specific procedures."
+  - id: scotus-2025-seven-county
+    title: "Seven County Infrastructure Coalition v. Eagle County (No. 23-975)"
+    publisher: "Supreme Court of the United States (via Cornell Legal Information Institute)"
+    year: 2025
+    url: "https://www.law.cornell.edu/supremecourt/text/23-975"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "May 29, 2025 decision directing courts to give agencies substantial deference on the scope and detail of NEPA review, now the controlling standard for litigation risk on federally permitted lines."
+  - id: doe-2024-national-transmission-planning-study
+    title: "National Transmission Planning Study"
+    publisher: "US Department of Energy"
+    year: 2024
+    url: "https://www.energy.gov/oe/national-transmission-planning-study-0"
+    pdf_url: "https://www.energy.gov/sites/default/files/2024-10/NationalTransmissionPlanningStudy-ExecutiveSummary.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "DOE's national planning study, which puts system cost savings from accelerated transmission expansion at $270 to $490 billion through 2050."
+  - id: doe-2023-national-transmission-needs-study
+    title: "National Transmission Needs Study"
+    publisher: "US Department of Energy"
+    year: 2023
+    url: "https://www.energy.gov/oe/national-transmission-needs-study"
+    pdf_url: "https://www.energy.gov/sites/default/files/2023-12/National%20Transmission%20Needs%20Study%20-%20Final_2023.12.1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Statutory congestion and needs assessment, issued on a multi-year cycle, that informed DOE's corridor process and documents how little interregional transmission gets built."
+  - id: doe-2026-nietc-designation-process
+    title: "National Interest Electric Transmission Corridor Designation Process"
+    publisher: "US Department of Energy"
+    year: 2026
+    url: "https://www.energy.gov/oe/national-interest-electric-transmission-corridor-designation-process"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "Records the end of the process begun in December 2023: on August 12, 2026 DOE said it would not designate any of the three corridors that reached Phase 3, so federal backstop siting has no designated corridor from this round."
+  - id: doe-2024-citap
+    title: "Coordinated Interagency Transmission Authorizations and Permits Program"
+    publisher: "US Department of Energy"
+    year: 2024
+    url: "https://www.energy.gov/oe/coordinated-interagency-transmission-authorizations-and-permits-program"
+    pdf_url: "https://www.energy.gov/sites/default/files/2024-04/CITAPFinalRuleDOE.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "DOE's program under Federal Power Act section 216(h), with DOE as lead agency and a two-year binding schedule for federal authorizations of qualifying lines; the PDF is the 2024 final rule."
+  - id: nerc-2024-interregional-transfer-capability-study
+    title: "Interregional Transfer Capability Study (ITCS): Strengthening Reliability Through the Energy Transformation"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2024
+    url: "https://www.nerc.com/initiatives/additional-initiatives/interregional-transfer-capability-study-itcs"
+    pdf_url: "https://www.nerc.com/globalassets/initiatives/itcs/itcs_final_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Congressionally directed reliability study recommending 35 GW of additional transfer capability across the US to strengthen energy adequacy under extreme conditions."
+  - id: monitoring-analytics-2026-pjm-state-of-the-market
+    title: "2025 State of the Market Report for PJM, Volume 2: Detailed Analysis"
+    publisher: "Monitoring Analytics (PJM Independent Market Monitor)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol2.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "The market monitor's detailed annual record for PJM, with dedicated sections on congestion and marginal losses, generation and transmission planning, and FTRs, plus quarterly updates on the same site."
+  - id: potomac-economics-2026-miso-state-of-the-market
+    title: "2025 State of the Market Report for the MISO Electricity Markets"
+    publisher: "Potomac Economics (MISO Independent Market Monitor)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/miso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Independent annual view of MISO congestion and market performance, a useful check on the benefit claims in MISO's transmission planning."
+  - id: lbnl-2026-queued-up
+    title: "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "The reference queue statistics: about 2,061 GW active at end-2025, more capacity withdrawn than added for a second year, and a median of 61 months from request to operation for projects built in 2025."
+  - id: lbnl-2026-interconnection-costs-non-iso
+    title: "Generator Interconnection Costs to the Transmission System in non-ISO Balancing Authorities"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://eta-publications.lbl.gov/publications/generator-interconnection-costs-0"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-02/lbnl_2026.02.23_ba_interconnection_costs.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Latest in LBNL's interconnection cost series, extending the ISO-level analyses for PJM, SPP, NYISO and ISO-NE to non-ISO regions and separating network upgrade costs by service type."
+  - id: lbnl-2022-empirical-transmission-value
+    title: "Empirical Estimates of Transmission Value using Locational Marginal Prices"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2022
+    url: "https://eta-publications.lbl.gov/publications/empirical-estimates-transmission"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/lbnl-empirical_transmission_value_study-august_2022.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Estimates transmission value from observed locational price differences, the standard empirical complement to model-based benefit studies."
+  - id: grid-strategies-2025-fewer-new-miles
+    title: "Fewer New Miles: Strategic Industries Held Back by Slow Pace of Transmission"
+    publisher: "Grid Strategies and Americans for a Clean Energy Grid"
+    year: 2025
+    url: "https://gridstrategiesllc.com/wp-content/uploads/ACEG_Grid-Strategies_Fewer-New-Miles-2025_Rev-1.pdf"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/ACEG_Grid-Strategies_Fewer-New-Miles-2025_Rev-1.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Tracks high-voltage construction: 322 miles of 345 kV and above in 2024, against nearly 4,000 miles in 2013 and a need of roughly 5,000 miles a year."
+  - id: aceg-2026-transmission-report-card
+    title: "2025 Transmission Planning and Development Report Card"
+    publisher: "Americans for a Clean Energy Grid and Grid Strategies"
+    year: 2026
+    url: "https://gridstrategiesllc.com/project/transmission-report-card/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/ACEG_2025-Transmission-Planning-and-Development-Report-Card.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Grades each US region on regional planning, interregional planning, engagement and outcomes, the fastest cross-regional benchmark of planning practice."
+  - id: grid-strategies-2026-transmission-congestion
+    title: "Transmission Congestion for 2025"
+    publisher: "Grid Strategies"
+    year: 2026
+    url: "https://gridstrategiesllc.com/project/transmission-congestion-in-the-u-s/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Transmission-Congestion-for-2025-Final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "National congestion tally built from market monitor data, estimating costs above $17 billion in 2025, up from $12 billion in 2024."
+  - id: grid-strategies-2025-load-growth
+    title: "Power Demand Forecasts Revised Up for Third Year Running, Led by Data Centers"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/project/load-growth-forecast/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Aggregates utility forecasts to 166 GW of five-year peak growth, about 90 GW linked to data centers, and argues the data center share is overstated by roughly 25 GW."
+  - id: grid-strategies-2026-interconnection-progress
+    title: "Generator Interconnection Interim Progress Report: Customer Reviews of the Seven U.S. Regional Transmission System Operators"
+    publisher: "Grid Strategies and The Brattle Group, for Advanced Energy United"
+    year: 2026
+    url: "https://gridstrategiesllc.com/generator-interconnection-interim-progress-report/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/GS_Generator-Interconnection-Interim-Progress-Report.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [transmission-interconnection]
+    why: "June 2026 qualitative review of queue reform in each RTO after Order 2023, updating the 2024 Generator Interconnection Scorecard."
+  - id: gridlab-2024-reconductoring
+    title: "Reconductoring with Advanced Conductors Can Accelerate the Rapid Transmission Expansion Required for a Clean Grid"
+    publisher: "GridLab and UC Berkeley 2035 Report"
+    year: 2024
+    url: "https://www.2035report.com/wp-content/uploads/2024/04/GridLab_2035-Reconductoring-Technical-Report.pdf"
+    pdf_url: "https://www.2035report.com/wp-content/uploads/2024/04/GridLab_2035-Reconductoring-Technical-Report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Technical report behind the 2024 PNAS paper, with the cost and capacity detail practitioners need to evaluate reconductoring."
+  - id: breakthrough-2024-understanding-nepa-litigation
+    title: "Understanding NEPA Litigation"
+    publisher: "The Breakthrough Institute"
+    year: 2024
+    url: "https://thebreakthrough.org/issues/energy/understanding-nepa-litigation"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Reviews NEPA appellate cases from 2013 to 2022, about 39 a year with agencies winning roughly 80%, the data behind claims about litigation risk."
+  - id: goldman-sachs-2024-generational-growth
+    title: "Generational Growth: AI, data centers and the coming US power demand surge"
+    publisher: "Goldman Sachs Equity Research"
+    year: 2024
+    url: "https://www.goldmansachs.com/insights/goldman-sachs-research/generational-growth-ai-data-centers-and-the-coming-us-power-demand-surge"
+    pdf_url: "https://www.goldmansachs.com/pdfs/insights/pages/generational-growth-ai-data-centers-and-the-coming-us-power-surge/report.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [transmission-interconnection]
+    why: "Widely circulated sell-side view of data center load that flags interconnection queues and transmission constraints as bottlenecks, useful as the investor framing of large-load growth."
+  - id: miso-2024-lrtp-tranche-2-1
+    title: "Long Range Transmission Planning (LRTP) Tranche 2.1"
+    publisher: "Midcontinent Independent System Operator"
+    year: 2024
+    url: "https://www.misoenergy.org/planning/long-range-transmission-planning/"
+    pdf_url: "https://cdn.misoenergy.org/LRTP%20Tranche%202.1666573.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "A leading example of long-term regional planning: 24 projects, $21.8 billion and a 3,631-mile 765 kV and 345 kV backbone targeted for 2032 to 2034; the PDF is the fact sheet."
+
+books:
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Standard text on electricity market design, with a clear treatment of locational pricing, congestion and transmission rights."
+  - id: kirschen2018fundamentals
+    title: "Fundamentals of Power System Economics (2nd edition)"
+    authors: [Daniel S. Kirschen, Goran Strbac]
+    year: 2018
+    publisher: "Wiley"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Textbook bridge between power engineering and economics, with transmission network pricing and investment treated in depth."
+  - id: perezarriaga2013regulation
+    title: "Regulation of the Power Sector"
+    authors: [Ignacio J. Pérez-Arriaga]
+    year: 2013
+    publisher: "Springer London"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Comprehensive edited reference on power sector regulation, including network regulation and transmission charging."
+  - id: hesamzadeh2020transmission
+    title: "Transmission Network Investment in Liberalized Power Markets"
+    authors: [Mohammad Reza Hesamzadeh, Juan Rosellón, Ingo Vogelsang]
+    year: 2020
+    publisher: "Springer"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "The most focused modern volume on transmission investment, covering regulation, merchant models, FTRs and US competition under Order 1000."
+  - id: rosellon2013financial
+    title: "Financial Transmission Rights: Analysis, Experiences and Prospects"
+    authors: [Juan Rosellón, Tarjei Kristiansen]
+    year: 2013
+    publisher: "Springer London"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Reference volume on FTR theory and practice, including their use to fund transmission expansion."
+  - id: conejo2016investment
+    title: "Investment in Electricity Generation and Transmission"
+    authors: [Antonio J. Conejo, Luis Baringo Morales, S. Jalal Kazempour, Afzal S. Siddiqui]
+    year: 2016
+    publisher: "Springer"
+    importance: core
+    pillars: [transmission-interconnection]
+    why: "Working reference for stochastic and equilibrium models of generation and transmission investment."
+  - id: gold2019superpower
+    title: "Superpower: One Man's Quest to Transform American Energy"
+    authors: [Russell Gold]
+    year: 2019
+    publisher: "Simon & Schuster"
+    importance: supporting
+    pillars: [transmission-interconnection]
+    why: "Narrative history of Clean Line Energy, the best case study of why merchant interstate HVDC failed on siting and politics."
+  - id: bakke2016grid
+    title: "The Grid: The Fraying Wires Between Americans and Our Energy Future"
+    authors: [Gretchen Bakke]
+    year: 2016
+    publisher: "Bloomsbury USA"
+    importance: supporting
+    pillars: [transmission-interconnection]
+    why: "Readable institutional history of the US grid, useful context for why its governance and physical structure are so hard to change."
+
+datasets:
+  - id: lbnl-queued-up
+    name: "Queued Up interconnection queue data file"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://emp.lbl.gov/queues"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Project-level interconnection requests from more than 50 grid operators through end-2025, including about 8,244 active and 24,221 withdrawn projects, with fuel, capacity, status and dates. The standard source for queue volumes, completion rates and durations."
+  - id: lbnl-interconnection-costs
+    name: "Generator Interconnection Costs data"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://eta-publications.lbl.gov/publications/generator-interconnection-costs-0"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Project-level interconnection cost data drawn from generator studies, here the 2026 non-ISO release with an Excel data file. Good for network upgrade cost benchmarks by region, fuel and service type."
+  - id: interconnection-fyi
+    name: "Interconnection.fyi"
+    publisher: "GridTracker"
+    url: "https://www.interconnection.fyi/"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Daily-updated tracker of more than 44,000 interconnection queue requests from 1995 to 2026, with project pages and charts. Good for current status between LBNL's annual releases."
+  - id: gridstatus
+    name: "Grid Status"
+    publisher: "Grid Status"
+    url: "https://www.gridstatus.io/"
+    access: api-key
+    pillars: [transmission-interconnection]
+    what: "Normalized ISO market and operations data through a hosted API, with the open-source gridstatus Python library alongside it. Good for prices, load and queue snapshots across US ISOs."
+  - id: eia-930
+    name: "EIA-930 Hourly Electric Grid Monitor"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Hourly demand, net generation and interchange by balancing authority. Good for studying interregional flows, seams and transfer use."
+  - id: hifld-transmission-lines
+    name: "Electric Power Transmission Lines"
+    publisher: "Homeland Infrastructure Foundation-Level Data (HIFLD)"
+    url: "https://hifld-geoplatform.opendata.arcgis.com/datasets/geoplatform::electric-power-transmission-lines/about"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Geospatial layer of about 52,000 US transmission line segments with owner, voltage and status. The usual base map for routing and reconductoring analysis; the feature service was last edited in 2023, so check vintage."
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Cleaned and linked FERC Form 1, FERC-714 and EIA utility data. Good for transmission plant, cost and load analysis without parsing the raw filings."
+  - id: pjm-data-miner
+    name: "PJM Data Miner 2"
+    publisher: "PJM Interconnection"
+    url: "https://dataminer2.pjm.com/list"
+    access: api-key
+    pillars: [transmission-interconnection]
+    what: "PJM market and operations feeds, including marginal value data on binding transmission constraints. Good for congestion analysis and project benefit work."
+  - id: nepatec
+    name: "NEPATEC 1.0 (National Environmental Policy Act Text Corpus)"
+    publisher: "Pacific Northwest National Laboratory (PolicyAI)"
+    url: "https://huggingface.co/datasets/PolicyAI/NEPATEC1.0"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "AI-ready corpus of NEPA documents extracted from EPA's Environmental Impact Statement database. Good for text analysis of environmental reviews and permitting language."
+  - id: reeds
+    name: "ReEDS (Regional Energy Deployment System)"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    url: "https://github.com/NatLabRockies/ReEDS-2.0"
+    access: free
+    pillars: [transmission-interconnection]
+    what: "Open-source US capacity expansion model with its input data and interregional transmission representation. Good for reproducing long-term planning scenarios."

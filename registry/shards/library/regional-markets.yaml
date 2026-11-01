@@ -1,0 +1,880 @@
+# Reading list for the regional-markets pillar. Built 2026-11-01.
+# Papers: every DOI is registered at doi.org and was matched on title and year in
+# Crossref, OpenAlex or Semantic Scholar.
+# Reports: URLs were fetched from the publisher unless noted below.
+# Not directly fetchable from the build machine (hostnames do not resolve or the
+# request timed out), so check these from a US network:
+#   - caiso-dmm-2026-annual-report: URLs taken from live search results
+#   - caiso-oasis, nyiso-mis: URLs taken from the maintained gridstatus source code
+#   - spp-marketplace-portal: URL taken from the link on spp.org/markets-operations
+
+papers:
+  - id: schweppe1988spot
+    title: "Spot Pricing of Electricity"
+    authors: [Fred C. Schweppe, Michael C. Caramanis, Richard D. Tabors, Roger E. Bohn]
+    year: 1988
+    venue: "Kluwer Academic Publishers"
+    doi: "10.1007/978-1-4613-1683-1"
+    url: "https://doi.org/10.1007/978-1-4613-1683-1"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design]
+    why: "Sets out the spot-pricing theory behind the locational marginal prices now used in every US RTO market."
+
+  - id: hogan1992contract
+    title: "Contract networks for electric power transmission"
+    authors: [William W. Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/bf00133621"
+    url: "https://doi.org/10.1007/bf00133621"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design, transmission-interconnection]
+    why: "Introduces the contract-network model of nodal prices and transmission rights that PJM-style markets were built on."
+
+  - id: joskow1997restructuring
+    title: "Restructuring, Competition and Regulatory Reform in the U.S. Electricity Sector"
+    authors: [Paul L. Joskow]
+    year: 1997
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/jep.11.3.119"
+    url: "https://doi.org/10.1257/jep.11.3.119"
+    importance: seminal
+    pillars: [regional-markets, regulation-institutions]
+    why: "Describes the regulated industry and the reform pressures that set the starting point for today's split between restructured and vertically integrated regions."
+
+  - id: fabrizio2007markets
+    title: "Do Markets Reduce Costs? Assessing the Impact of Regulatory Restructuring on US Electric Generation Efficiency"
+    authors: [Kira R. Fabrizio, Nancy L. Rose, Catherine D. Wolfram]
+    year: 2007
+    venue: "American Economic Review"
+    doi: "10.1257/aer.97.4.1250"
+    url: "https://doi.org/10.1257/aer.97.4.1250"
+    importance: seminal
+    pillars: [regional-markets, regulation-institutions]
+    why: "Uses the move from cost-of-service regulation to market environments to measure plant-level efficiency gains, the baseline evidence on what restructuring delivered."
+
+  - id: bushnell2008vertical
+    title: "Vertical Arrangements, Market Structure, and Competition: An Analysis of Restructured US Electricity Markets"
+    authors: [James B. Bushnell, Erin T. Mansur, Celeste Saravia]
+    year: 2008
+    venue: "American Economic Review"
+    doi: "10.1257/aer.98.1.237"
+    url: "https://doi.org/10.1257/aer.98.1.237"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Simulates three restructured markets (PJM, New England, California) and concludes that market structure predicts performance only once vertical integration and long-term contracts are counted."
+
+  - id: borenstein2015us
+    title: "The US Electricity Industry After 20 Years of Restructuring"
+    authors: [Severin Borenstein, James Bushnell]
+    year: 2015
+    venue: "Annual Review of Economics"
+    doi: "10.1146/annurev-economics-080614-115630"
+    url: "https://doi.org/10.1146/annurev-economics-080614-115630"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Surveys what two decades of US restructuring did and did not deliver on efficiency, prices and market power."
+
+  - id: litvinov2019electricity
+    title: "Electricity Markets in the United States: Power Industry Restructuring Processes for the Present and Future"
+    authors: [Eugene Litvinov, Feng Zhao, Tongxin Zheng]
+    year: 2019
+    venue: "IEEE Power and Energy Magazine"
+    doi: "10.1109/mpe.2018.2872300"
+    url: "https://doi.org/10.1109/mpe.2018.2872300"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "ISO New England authors trace how US wholesale market design evolved after FERC Order 888."
+
+  - id: cicala2022imperfect
+    title: "Imperfect Markets versus Imperfect Regulation in US Electricity Generation"
+    authors: [Steve Cicala]
+    year: 2022
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20172034"
+    url: "https://doi.org/10.1257/aer.20172034"
+    importance: recent
+    pillars: [regional-markets, regulation-institutions]
+    why: "Uses the staggered transition to markets from 1999 to 2012 to estimate how market dispatch changed generation costs, the sharpest evidence on RTO versus non-RTO operation."
+
+  - id: seel2021plentiful
+    title: "Plentiful electricity turns wholesale prices negative"
+    authors: [Joachim Seel, Dev Millstein, Andrew Mills, Mark Bolinger, Ryan Wiser]
+    year: 2021
+    venue: "Advances in Applied Energy"
+    doi: "10.1016/j.adapen.2021.100073"
+    url: "https://doi.org/10.1016/j.adapen.2021.100073"
+    importance: recent
+    pillars: [regional-markets, wholesale-design]
+    why: "Documents the record-low US wholesale prices of 2020 and regional clusters of negative prices, which exceeded 25 percent of hours in parts of west Texas and SPP."
+
+  - id: ott2003experience
+    title: "Experience with PJM market operation, system design, and implementation"
+    authors: [Andrew L. Ott]
+    year: 2003
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2003.810698"
+    url: "https://doi.org/10.1109/tpwrs.2003.810698"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design]
+    why: "First-hand description of PJM's day-ahead and real-time energy markets, the template for later US LMP markets."
+
+  - id: mansur2008measuring
+    title: "Measuring Welfare in Restructured Electricity Markets"
+    authors: [Erin T. Mansur]
+    year: 2008
+    venue: "Review of Economics and Statistics"
+    doi: "10.1162/rest.90.2.369"
+    url: "https://doi.org/10.1162/rest.90.2.369"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Shows for PJM that the standard market-power method overstates welfare loss by ignoring production constraints, cutting the estimated excess cost after restructuring from 13-21 percent to 3-8 percent."
+
+  - id: hobbs2007dynamic
+    title: "A Dynamic Analysis of a Demand Curve-Based Capacity Market Proposal: The PJM Reliability Pricing Model"
+    authors: [Benjamin F. Hobbs, Ming-Che Hu, Javier G. Inon, Steven E. Stoft, Murty P. Bhavaraju]
+    year: 2007
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2006.887954"
+    url: "https://doi.org/10.1109/tpwrs.2006.887954"
+    importance: core
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Analyzes the sloped demand curve proposed for PJM's Reliability Pricing Model, an early assessment of the design behind today's capacity auction."
+
+  - id: bowring2013evolution
+    title: "The Evolution of the PJM Capacity Market"
+    authors: [Joseph E. Bowring]
+    year: 2013
+    venue: "Evolution of Global Electricity Markets (Elsevier)"
+    doi: "10.1016/b978-0-12-397891-2.00009-2"
+    url: "https://doi.org/10.1016/b978-0-12-397891-2.00009-2"
+    importance: core
+    pillars: [regional-markets, capacity-adequacy]
+    why: "PJM's independent market monitor recounts how the capacity market rules developed."
+
+  - id: kay2026processing
+    title: "Processing Power: The Effect of Data Centers on Wholesale Electricity Markets"
+    authors: [Owen Kay, Robert Reaser, Reid Taylor]
+    year: 2026
+    venue: "Federal Reserve Bank of Dallas Working Paper 2606"
+    doi: "10.24149/wp2606r1"
+    url: "https://www.dallasfed.org/research/papers/2026/wp2606"
+    importance: recent
+    pillars: [regional-markets, demand-load-growth]
+    why: "Estimates with a 23-region dispatch model that data centers raised wholesale prices 6.9 percent nationally by 2025 and 15.0 percent in northern Virginia, with trade spreading the effect across regions."
+
+  - id: birge2018limits
+    title: "Limits to arbitrage in electricity markets: A case study of MISO"
+    authors: [John R. Birge, Ali Hortaçsu, Ignacia Mercadal, J. Michael Pavlin]
+    year: 2018
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2018.08.024"
+    url: "https://doi.org/10.1016/j.eneco.2018.08.024"
+    importance: core
+    pillars: [regional-markets, trading-risk]
+    why: "Shows that financial traders in MISO had only a weak effect on price gaps, held back by transaction costs and by positions taken against the gap."
+
+  - id: mercadal2022dynamic
+    title: "Dynamic Competition and Arbitrage in Electricity Markets: The Role of Financial Players"
+    authors: [Ignacia Mercadal]
+    year: 2022
+    venue: "American Economic Journal: Microeconomics"
+    doi: "10.1257/mic.20190276"
+    url: "https://doi.org/10.1257/mic.20190276"
+    importance: recent
+    pillars: [regional-markets, trading-risk]
+    why: "Uses MISO data and a rule change that increased financial trading to show that trading reduced generators' market power and raised consumer surplus, with effects that depend on the kind of equilibrium firms are in."
+
+  - id: fell2021emissions
+    title: "Emissions, Transmission, and the Environmental Value of Renewable Energy"
+    authors: [Harrison Fell, Daniel T. Kaffine, Kevin Novan]
+    year: 2021
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20190258"
+    url: "https://doi.org/10.1257/pol.20190258"
+    importance: recent
+    pillars: [regional-markets, transmission-interconnection]
+    why: "Finds that relaxing transmission constraints raises the non-market value of wind by at least 30 percent in Texas and 17 percent in the midcontinent market."
+
+  - id: hortacsu2008understanding
+    title: "Understanding strategic bidding in multi-unit auctions: a case study of the Texas electricity spot market"
+    authors: [Ali Hortaçsu, Steven L. Puller]
+    year: 2008
+    venue: "RAND Journal of Economics"
+    doi: "10.1111/j.0741-6261.2008.00005.x"
+    url: "https://doi.org/10.1111/j.0741-6261.2008.00005.x"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design]
+    why: "Compares firm bids in the ERCOT spot market with equilibrium benchmarks and shows that large firms bid close to theory while small firms do not."
+
+  - id: zarnikau2014introduction
+    title: "Did the introduction of a nodal market structure impact wholesale electricity prices in the Texas (ERCOT) market?"
+    authors: [J. Zarnikau, C. K. Woo, R. Baldick]
+    year: 2014
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-013-9240-9"
+    url: "https://doi.org/10.1007/s11149-013-9240-9"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Estimates how ERCOT's move from zonal to nodal pricing changed wholesale price levels."
+
+  - id: hogan2013electricity
+    title: "Electricity Scarcity Pricing Through Operating Reserves"
+    authors: [William W. Hogan]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.4"
+    url: "https://doi.org/10.5547/2160-5890.2.2.4"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design]
+    why: "Lays out the operating reserve demand curve that ERCOT later adopted and that frames scarcity pricing debates across the RTOs."
+
+  - id: levin2022extreme
+    title: "Extreme weather and electricity markets: Key lessons from the February 2021 Texas crisis"
+    authors: [Todd Levin, Audun Botterud, W. Neal Mann, Jonghwan Kwon, Zhi Zhou]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.12.015"
+    url: "https://doi.org/10.1016/j.joule.2021.12.015"
+    importance: recent
+    pillars: [regional-markets, reliability-resilience]
+    why: "Draws market-design lessons from the February 2021 Texas crisis on how markets handle extreme weather."
+
+  - id: busby2021cascading
+    title: "Cascading risks: Understanding the 2021 winter blackout in Texas"
+    authors: [Joshua W. Busby, Kyri Baker, Morgan D. Bazilian, Alex Q. Gilbert, Emily Grubert, Varun Rai, Joshua D. Rhodes, Sarang Shidore, Caitlin A. Smith, Michael E. Webber]
+    year: 2021
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2021.102106"
+    url: "https://doi.org/10.1016/j.erss.2021.102106"
+    importance: recent
+    pillars: [regional-markets, reliability-resilience]
+    why: "The most cited account of the 2021 Texas blackout, tracing how failures across fuel, power and institutions compounded."
+
+  - id: borenstein2002measuring
+    title: "Measuring Market Inefficiencies in California's Restructured Wholesale Electricity Market"
+    authors: [Severin Borenstein, James B. Bushnell, Frank A. Wolak]
+    year: 2002
+    venue: "American Economic Review"
+    doi: "10.1257/000282802762024557"
+    url: "https://doi.org/10.1257/000282802762024557"
+    importance: seminal
+    pillars: [regional-markets, wholesale-design]
+    why: "Decomposes California wholesale payments into production costs, competitive rents and market power, the reference method and result for the crisis period."
+
+  - id: borenstein2002trouble
+    title: "The Trouble With Electricity Markets: Understanding California's Restructuring Disaster"
+    authors: [Severin Borenstein]
+    year: 2002
+    venue: "Journal of Economic Perspectives"
+    doi: "10.1257/0895330027175"
+    url: "https://doi.org/10.1257/0895330027175"
+    importance: seminal
+    pillars: [regional-markets, regulation-institutions]
+    why: "The standard readable explanation of why California's market failed and what that reveals about electricity market fragility."
+
+  - id: jha2023forward
+    title: "Can Forward Commodity Markets Improve Spot Market Performance? Evidence from Wholesale Electricity"
+    authors: [Akshaya Jha, Frank A. Wolak]
+    year: 2023
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20200234"
+    url: "https://doi.org/10.1257/pol.20200234"
+    importance: recent
+    pillars: [regional-markets, trading-risk]
+    why: "Shows that day-ahead prices better reflected real-time prices across California after financial trading began, with evidence that operating costs and fuel use fell."
+
+  - id: butters2025soaking
+    title: "Soaking up the Sun: Battery Investment, Renewable Energy, and Market Equilibrium"
+    authors: [R. Andrew Butters, Jackson Dorsey, Gautam Gowrisankaran]
+    year: 2025
+    venue: "Econometrica"
+    doi: "10.3982/ecta20411"
+    url: "https://doi.org/10.3982/ecta20411"
+    importance: recent
+    pillars: [regional-markets, storage-flexibility]
+    why: "Estimates the equilibrium effects of large-scale batteries on California data, showing that storage lowers wholesale prices less at each step of scale and cuts revenue for both dispatchable and renewable generators."
+
+  - id: lenhart2016electricity
+    title: "Electricity governance and the Western energy imbalance market in the United States: The necessity of interorganizational collaboration"
+    authors: [Stephanie Lenhart, Natalie Nelson-Marsh, Elizabeth J. Wilson, David Solan]
+    year: 2016
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2016.05.015"
+    url: "https://doi.org/10.1016/j.erss.2016.05.015"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Examines how energy imbalance services were extended across Western utilities and states through collaboration between organizations, the governance precedent for EDAM and Pathways."
+
+  - id: carvallo2021implications
+    title: "Implications of a regional resource adequacy program for utility integrated resource planning"
+    authors: [Juan Pablo Carvallo, Nan Zhang, Benjamin D. Leibowicz, Thomas Carr, Maury Galbraith, Peter H. Larsen]
+    year: 2021
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2021.106960"
+    url: "https://doi.org/10.1016/j.tej.2021.106960"
+    importance: recent
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Studies what the Northwest Power Pool's regional resource adequacy proposal, now the Western Resource Adequacy Program, means for state-overseen utility planning in the non-RTO West."
+
+  - id: park2025competitive
+    title: "Do Competitive Markets Clean Up the US Electricity Sector?: Evidence From the Southwest Power Pool"
+    authors: [Doyoung Park, Daniel T. Kaffine]
+    year: 2025
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574241305584"
+    url: "https://doi.org/10.1177/01956574241305584"
+    importance: recent
+    pillars: [regional-markets, environmental-markets]
+    why: "Uses SPP to decompose how wholesale competition changes generator emission rates through process, reallocation and selection effects."
+
+  - id: hadsell2006electricity
+    title: "Electricity Price Volatility and the Marginal Cost of Congestion: An Empirical Study of Peak Hours on the NYISO Market, 2001-2004"
+    authors: [Lester Hadsell, Hany A. Shawky]
+    year: 2006
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol27-no2-9"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol27-no2-9"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Measures price volatility across NYISO zones in the day-ahead and real-time markets and links it to the cost of congestion."
+
+  - id: zhao2018constructing
+    title: "Constructing Demand Curves in Forward Capacity Market"
+    authors: [Feng Zhao, Tongxin Zheng, Eugene Litvinov]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2686785"
+    url: "https://doi.org/10.1109/tpwrs.2017.2686785"
+    importance: core
+    pillars: [regional-markets, capacity-adequacy]
+    why: "ISO New England authors give an economic framework for Forward Capacity Market demand curves that reflect load's willingness to pay for reliability."
+
+  - id: akdemir2022assessing
+    title: "Assessing risks for New England's wholesale electricity market from wind power losses during extreme winter storms"
+    authors: [Kerem Ziya Akdemir, Jordan D. Kern, Jonathan Lamontagne]
+    year: 2022
+    venue: "Energy"
+    doi: "10.1016/j.energy.2022.123886"
+    url: "https://doi.org/10.1016/j.energy.2022.123886"
+    importance: recent
+    pillars: [regional-markets, reliability-resilience]
+    why: "Quantifies the market risk to ISO New England from wind output lost during extreme winter storms."
+
+  - id: spees2013capacity
+    title: "Capacity Markets - Lessons Learned from the First Decade"
+    authors: [Kathleen Spees, Samuel A. Newell, Johannes P. Pfeifenberger]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.1"
+    url: "https://doi.org/10.5547/2160-5890.2.2.1"
+    importance: core
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Standard introduction to why US capacity markets exist, how they function and what their first decade taught."
+
+  - id: zuo2025revisiting
+    title: "Revisiting capacity market fundamentals"
+    authors: [Ke Xin Zuo, Joshua C. Macey, Jacob Mays]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.108771"
+    url: "https://doi.org/10.1016/j.eneco.2025.108771"
+    importance: recent
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Recent reassessment of the economic case for capacity markets, the central rule dispute in the eastern RTOs."
+
+  - id: lenhart2022participatory
+    title: "Participatory democracy in dynamic contexts: A review of regional transmission organization governance in the United States"
+    authors: [Stephanie Lenhart, Dalten Fox]
+    year: 2022
+    venue: "Energy Research & Social Science"
+    doi: "10.1016/j.erss.2021.102345"
+    url: "https://doi.org/10.1016/j.erss.2021.102345"
+    importance: recent
+    pillars: [regional-markets, regulation-institutions]
+    why: "Compares how each of the seven RTOs makes decisions and how those processes emerged from political negotiation and regional context."
+
+  - id: yoo2018capacity
+    title: "Can capacity markets be designed by democracy?"
+    authors: [Kyungjin Yoo, Seth Blumsack]
+    year: 2018
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-018-9354-1"
+    url: "https://doi.org/10.1007/s11149-018-9354-1"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Models PJM's stakeholder voting process to predict outcomes and identify the coalitions that shape its rules."
+
+  - id: welton2021rethinking
+    title: "Rethinking Grid Governance for the Climate Change Era"
+    authors: [Shelley Welton]
+    year: 2021
+    venue: "California Law Review"
+    doi: "10.15779/Z381R6N18B"
+    url: "https://www.californialawreview.org/print/rethinking-grid-governance-for-the-climate-change-era"
+    importance: recent
+    pillars: [regional-markets, regulation-institutions]
+    why: "Argues that most RTOs are private industry clubs whose members vote on market rules, and that this governance model is failing the clean energy transition."
+
+  - id: simeone2021reforming
+    title: "Reforming FERC's RTO/ISO stakeholder governance principles"
+    authors: [Christina E. Simeone]
+    year: 2021
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2021.106954"
+    url: "https://doi.org/10.1016/j.tej.2021.106954"
+    importance: recent
+    pillars: [regional-markets, regulation-institutions]
+    why: "Reviews FERC's governance orders since Order 719 and proposes new principles drawn from governance problems at PJM."
+
+  - id: gowrisankaran2024energy
+    title: "Energy Transitions in Regulated Markets"
+    authors: [Gautam Gowrisankaran, Ashley Langer, Mar Reguant]
+    year: 2024
+    venue: "NBER Working Paper 32088"
+    doi: "10.3386/w32088"
+    url: "https://doi.org/10.3386/w32088"
+    importance: recent
+    pillars: [regional-markets, utilities-finance]
+    why: "Models rate-of-return regulation during the energy transition and why utilities in regulated states retire coal more slowly, the core economics of non-RTO regions."
+
+  - id: safavi2025interregional
+    title: "Interregional Electricity Transmission in the United States: Realized Savings and Opportunities for Increased Value, 2014 to 2023"
+    authors: [Leila Safavi, Julie Mulvaney Kemp, Will Gorman, Dev Millstein, Ryan Wiser]
+    year: 2025
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574251399644"
+    url: "https://doi.org/10.1177/01956574251399644"
+    importance: recent
+    pillars: [regional-markets, transmission-interconnection]
+    why: "Measures realized savings and uneconomic flows across 32 interfaces crossing US grid and market seams, pricing what regional fragmentation costs."
+
+reports:
+  - id: monitoring-analytics-2026-pjm-som
+    title: "2025 State of the Market Report for PJM"
+    publisher: "Monitoring Analytics"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol1.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "PJM's independent market monitor assesses 2025 market performance and recommends rule changes (dated March 12, 2026, volume 1 is the introduction, volume 2 the detail, with quarterly updates between editions)."
+
+  - id: potomac-2026-miso-som
+    title: "2025 State of the Market Report for the MISO Electricity Markets"
+    publisher: "Potomac Economics"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/miso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "MISO's independent market monitor assesses 2025 market performance and recommends rule changes (dated June 2026)."
+
+  - id: potomac-2026-ercot-som
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "ERCOT's independent market monitor reviews 2025 prices, ancillary services and investment signals in the energy-only market (dated May 2026)."
+
+  - id: caiso-dmm-2026-annual-report
+    title: "2025 Annual Report on Market Issues and Performance"
+    publisher: "California ISO Department of Market Monitoring"
+    year: 2026
+    url: "https://www.caiso.com/market-operations/market-monitoring"
+    pdf_url: "https://www.caiso.com/documents/2025-annual-report-on-market-issues-and-performance.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "CAISO's internal monitor reviews 2025 market performance, including prices by balancing area across the Western real-time market, and open design issues (dated June 2026)."
+
+  - id: spp-mmu-2026-som
+    title: "State of the Market 2025"
+    publisher: "Southwest Power Pool Market Monitoring Unit"
+    year: 2026
+    url: "https://www.spp.org/spp-documents-filings/?id=18512"
+    pdf_url: "https://www.spp.org/documents/76798/2025_annual_state_of_the_market_report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "SPP's market monitor assesses 2025 market performance (published May 27, 2026), covering the last full year before the western expansion."
+
+  - id: potomac-2026-nyiso-som
+    title: "2025 State of the Market Report for the New York ISO Markets"
+    publisher: "Potomac Economics"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/new-york-iso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "NYISO's market monitoring unit assesses 2025 market performance and recommends rule changes (dated May 2026)."
+
+  - id: iso-ne-imm-2026-annual-markets-report
+    title: "2025 Annual Markets Report"
+    publisher: "ISO New England Internal Market Monitor"
+    year: 2026
+    url: "https://www.iso-ne.com/markets-operations/market-monitoring-mitigation/internal-monitor"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets]
+    why: "ISO New England's internal monitor assesses 2025 market performance (dated May 29, 2026)."
+
+  - id: pjm-2026-bra-2028-2029
+    title: "2028/2029 Base Residual Auction Report"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/markets-and-operations/rpm"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [regional-markets, capacity-adequacy]
+    why: "July 2026 capacity auction results: total procured capacity came in 6,831.3 MW UCAP below the reliability requirement, similar to the 6,516 MW shortfall in the prior auction."
+
+  - id: pjm-2026-load-forecast
+    title: "2026 PJM Load Forecast Report"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [regional-markets, demand-load-growth]
+    why: "PJM's January 2026 forecast by transmission zone, the demand input behind its capacity and transmission planning."
+
+  - id: miso-2026-lole-study
+    title: "Planning Year 2026-2027 Loss of Load Expectation Study Report"
+    publisher: "MISO"
+    year: 2026
+    url: "https://www.misoenergy.org/planning/resource-adequacy2/resource-adequacy/"
+    pdf_url: "https://cdn.misoenergy.org/PY%202026-2027%20LOLE%20Study%20Report728909.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Sets MISO's seasonal planning reserve margins (summer 7.9, fall 11.6, winter 18.9, spring 23.4 percent) and reports a partial shift of annual risk from summer to winter."
+
+  - id: wwgpi-2024-step-2-final-proposal
+    title: "Step 2 Final Proposal"
+    publisher: "West-Wide Governance Pathways Initiative Launch Committee"
+    year: 2024
+    url: "https://www.westernenergyboard.org/wwgpi/"
+    pdf_url: "https://www.westernenergyboard.org/wp-content/uploads/Pathways-Initiative-Step-2-Final-Proposal.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "The Pathways blueprint for an independent regional organization to govern West-wide voluntary markets, the design behind ROWE."
+
+  - id: rowe-2026-briefing-book-governance
+    title: "Draft Chapter 2: ROWE Corporate Organization and Governance"
+    publisher: "Regional Organization for Western Energy"
+    year: 2026
+    url: "https://rowesternenergy.org/"
+    pdf_url: "https://www.westernenergyboard.org/wp-content/uploads/DRAFT-Chapter-2_Corporate-Organization-and-Governance.docx.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regional-markets, regulation-institutions]
+    why: "Draft 2026 board briefing chapter on how ROWE, the new body created to govern voluntary Western markets including the Western Energy Imbalance Market and Day-Ahead Market, will be organized and run."
+
+  - id: bpa-2025-day-ahead-market-policy
+    title: "Day-Ahead Market Policy"
+    publisher: "Bonneville Power Administration"
+    year: 2025
+    url: "https://www.bpa.gov/learn-and-participate/projects/day-ahead-market"
+    pdf_url: "https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets]
+    why: "BPA's May 2025 comparison of EDAM and Markets+, which set its direction toward Markets+ and led to its March 2026 proposed decision to join, anchoring the Northwest side of the Western market split."
+
+  - id: spp-2026-western-expansion
+    title: "SPP and member utilities successfully complete historic western expansion"
+    publisher: "Southwest Power Pool"
+    year: 2026
+    url: "https://spp.org/news-list/spp-and-member-utilities-successfully-complete-historic-western-expansion/"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [regional-markets]
+    why: "Records the April 1, 2026 start of SPP RTO operations in the Western Interconnection, making it a 17-state RTO and the first to span two interconnections."
+
+  - id: spp-2025-markets-plus-tariff
+    title: "Markets+ Tariff"
+    publisher: "Southwest Power Pool"
+    year: 2025
+    url: "https://www.spp.org/western-services/marketsplus/"
+    pdf_url: "https://www.spp.org/documents/73635/markets%20plus%20tariff_with%20compliance%20filing%20language_april%2018.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "The governing tariff for SPP's Western day-ahead market, the primary source for how Markets+ rules work."
+
+  - id: grid-strategies-2025-managing-seams
+    title: "Managing Seams: Market Coordination in Western Wholesale Energy Markets"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/reports/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/WRA-GS-Seams-Report.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [regional-markets, transmission-interconnection]
+    why: "August 2025 analysis of how fragmenting Western markets creates seams, covering congestion, reserves, resource adequacy and planning, with recommended fixes."
+
+  - id: guidehouse-2020-seem-benefits
+    title: "Southeast EEM Benefits and Non-Centralized Costs"
+    publisher: "Guidehouse and Charles River Associates"
+    year: 2020
+    url: "https://southeastenergymarket.com/filings/"
+    pdf_url: "https://southeastenergymarket.com/wp-content/uploads/20210212-5033_8_Att.-E-1_Benefits-Analysis.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets]
+    why: "The benefits analysis filed at FERC for SEEM, the main quantitative case for the Southeast's automated intra-hour exchange; the SEEM site also records FERC's January 2026 acceptance of the settlement on price transparency."
+
+  - id: nerc-2026-ltra
+    title: "2025 Long-Term Reliability Assessment"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2026
+    url: "https://www.nerc.com/our-work/assessments/long-term-reliability-assessments"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets, reliability-resilience]
+    why: "Ten-year adequacy outlook by assessment area, one comparable risk view across RTO and non-RTO regions (dated January 2026)."
+
+  - id: ferc-nerc-2023-winter-storm-elliott
+    title: "Inquiry into Bulk-Power System Operations During December 2022 Winter Storm Elliott"
+    publisher: "FERC, NERC and Regional Entity Staff"
+    year: 2023
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/winter_storm_elliot_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets, reliability-resilience]
+    why: "Joint inquiry into December 2022, the largest controlled firm load shed recorded in the Eastern Interconnection, with TVA and Southeast utilities among those shedding load."
+
+  - id: ferc-nerc-2021-cold-weather-outages
+    title: "The February 2021 Cold Weather Outages in Texas and the South Central United States"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2021
+    url: "https://www.nerc.com/our-work/reports/event-analysis-reports"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets, reliability-resilience]
+    why: "The joint staff account of the February 2021 outages across ERCOT, SPP and MISO, with root causes and recommendations."
+
+  - id: lbnl-2026-queued-up
+    title: "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/publications/queued-2026-edition-characteristics"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+    cadence: annual
+    importance: core
+    pillars: [regional-markets, transmission-interconnection]
+    why: "Annual region-by-region picture of interconnection queues across the ISOs and the non-ISO West and Southeast."
+
+  - id: grid-strategies-2025-load-growth
+    title: "Power Demand Forecasts Revised Up for Third Year Running, Led by Data Centers"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/project/load-growth-forecast/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [regional-markets, demand-load-growth]
+    why: "Annual review of the near-term load forecasts published by utilities and RTOs (November 2025 edition)."
+
+  - id: aceg-2026-transmission-report-card
+    title: "2025 Transmission Planning and Development Report Card"
+    publisher: "Americans for a Clean Energy Grid and Grid Strategies"
+    year: 2026
+    url: "https://gridstrategiesllc.com/project/transmission-report-card/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/ACEG_2025-Transmission-Planning-and-Development-Report-Card.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [regional-markets, transmission-interconnection]
+    why: "Grades each planning region on transmission planning and development, putting the RTOs side by side with the Northwest, Southwest and Southeast planning regions (dated February 2026)."
+
+  - id: rap-2016-electricity-regulation
+    title: "Electricity Regulation in the US: A Guide"
+    publisher: "Regulatory Assistance Project"
+    year: 2016
+    url: "https://www.raponline.org/knowledge-center/electricity-regulation-in-the-us-a-guide-2/"
+    pdf_url: "https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Practitioner guide to who regulates what across federal and state bodies, the starting point for how the rule-setters differ by region."
+
+  - id: goldman-2024-generational-growth
+    title: "Generational Growth: AI, Data Centers and the Coming US Power Demand Surge"
+    publisher: "Goldman Sachs"
+    year: 2024
+    url: "https://www.goldmansachs.com/insights/goldman-sachs-research/generational-growth-ai-data-centers-and-the-coming-us-power-demand-surge"
+    pdf_url: "https://www.goldmansachs.com/pdfs/insights/pages/generational-growth-ai-data-centers-and-the-coming-us-power-surge/report.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [regional-markets, demand-load-growth]
+    why: "Bank equity research on data center power demand growth, with PJM and Virginia among its regional examples."
+
+books:
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "The standard text on energy and capacity market design, needed to read any RTO's rulebook."
+
+  - id: griffin2005electricity
+    title: "Electricity Deregulation: Choices and Challenges"
+    authors: [James M. Griffin, Steven L. Puller]
+    year: 2005
+    publisher: "University of Chicago Press"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Edited volume from the peak of the restructuring debate, combining national assessments with state experience such as Texas and California."
+
+  - id: hirsh1999power
+    title: "Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System"
+    authors: [Richard F. Hirsh]
+    year: 1999
+    publisher: "MIT Press"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "History of how the utility consensus broke down and opened the way to restructuring."
+
+  - id: hunt2002making
+    title: "Making Competition Work in Electricity"
+    authors: [Sally Hunt]
+    year: 2002
+    publisher: "John Wiley & Sons"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Practitioner's blueprint for wholesale and retail competition, written against the unfinished US restructuring."
+
+  - id: sweeney2002california
+    title: "The California Electricity Crisis"
+    authors: [James L. Sweeney]
+    year: 2002
+    publisher: "Hoover Institution Press"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Book-length account of California's restructuring and crisis, the event that stalled restructuring across much of the West."
+
+  - id: kiesling2009electricity
+    title: "Electricity Restructuring: The Texas Story"
+    authors: [L. Lynne Kiesling, Andrew N. Kleit]
+    year: 2009
+    publisher: "AEI Press"
+    importance: core
+    pillars: [regional-markets, regulation-institutions]
+    why: "Account of how Texas built its competitive market after California's failure."
+
+  - id: sioshansi2013evolution
+    title: "Evolution of Global Electricity Markets"
+    authors: [Fereidoon P. Sioshansi]
+    year: 2013
+    publisher: "Elsevier"
+    importance: core
+    pillars: [regional-markets, wholesale-design]
+    why: "Edited volume on how liberalized markets adapted, including Bowring's history of the PJM capacity market."
+
+  - id: aagaard2022electricity
+    title: "Electricity Capacity Markets"
+    authors: [Todd S. Aagaard, Andrew N. Kleit]
+    year: 2022
+    publisher: "Cambridge University Press"
+    importance: recent
+    pillars: [regional-markets, capacity-adequacy]
+    why: "Book-length treatment of capacity markets, the largest rule difference between the eastern RTOs and ERCOT."
+
+datasets:
+  - id: eia-930
+    name: "EIA-930 Hourly Electric Grid Monitor"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "Hourly demand, generation by fuel and interchange for every US balancing authority, the one common source across RTO and non-RTO regions."
+
+  - id: pudl
+    name: "Public Utility Data Liberation (PUDL)"
+    publisher: "Catalyst Cooperative"
+    url: "https://catalyst.coop/pudl/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "Cleaned and linked EIA, FERC and EPA utility and plant data, good for regions with no ISO data feed such as the non-RTO West and Southeast."
+
+  - id: gridstatus
+    name: "GridStatus"
+    publisher: "Grid Status"
+    url: "https://www.gridstatus.io/"
+    access: api-key
+    pillars: [regional-markets, data-analytics]
+    what: "Normalized prices, load and fuel mix across the US ISOs through a hosted API, with an open-source Python library at github.com/gridstatus/gridstatus."
+
+  - id: pjm-data-miner-2
+    name: "PJM Data Miner 2"
+    publisher: "PJM Interconnection"
+    url: "https://dataminer2.pjm.com/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "PJM market and operations data, including LMPs, load and generation, for price and congestion analysis."
+
+  - id: ercot-public-api
+    name: "ERCOT Public API and Data Products"
+    publisher: "ERCOT"
+    url: "https://developer.ercot.com/"
+    access: api-key
+    pillars: [regional-markets, data-analytics]
+    what: "ERCOT's developer portal for programmatic access to market data such as settlement point prices, load and ancillary services."
+
+  - id: caiso-oasis
+    name: "CAISO OASIS"
+    publisher: "California ISO"
+    url: "https://oasis.caiso.com/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "CAISO's Open Access Same-time Information System, the primary source for CAISO prices, demand, schedules and Western real-time market data."
+
+  - id: miso-market-reports
+    name: "MISO Market Reports"
+    publisher: "MISO"
+    url: "https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "MISO's published market report files, including day-ahead and real-time prices, load and generation."
+
+  - id: spp-marketplace-portal
+    name: "SPP Marketplace Portal"
+    publisher: "Southwest Power Pool"
+    url: "https://portal.spp.org/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "Public file browser for SPP Integrated Marketplace data, including settlement location LMPs, generation mix and tie flows."
+
+  - id: nyiso-mis
+    name: "NYISO Market and Operational Data"
+    publisher: "New York ISO"
+    url: "http://mis.nyiso.com/public/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "NYISO's public CSV archive of zonal and generator prices, load, reserves and fuel mix."
+
+  - id: iso-ne-express
+    name: "ISO Express"
+    publisher: "ISO New England"
+    url: "https://www.iso-ne.com/isoexpress/"
+    access: free
+    pillars: [regional-markets, data-analytics]
+    what: "ISO New England's real-time and historical market and system data, including prices, demand and generation fuel mix."

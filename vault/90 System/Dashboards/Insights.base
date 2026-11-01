@@ -1,0 +1,32 @@
+filters:
+  and:
+    - note.type == "insight"
+properties:
+  file.name:
+    displayName: Insight
+  note.confidence:
+    displayName: Confidence
+  note.pillars:
+    displayName: Pillars
+  note.as_of:
+    displayName: As of
+views:
+  - type: table
+    name: All insights
+    order:
+      - file.name
+      - confidence
+      - as_of
+      - pillars
+    sort:
+      - property: as_of
+        direction: DESC
+  - type: table
+    name: By confidence
+    groupBy:
+      property: note.confidence
+      direction: ASC
+    order:
+      - file.name
+      - as_of
+      - pillars

@@ -1,0 +1,781 @@
+papers:
+  - id: bohn1984optimal
+    title: "Optimal Pricing in Electrical Networks over Space and Time"
+    authors: [Roger E. Bohn, Michael C. Caramanis, Fred C. Schweppe]
+    year: 1984
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2555444"
+    url: "https://doi.org/10.2307/2555444"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Derives optimal electricity spot prices across locations and time with network losses and constraints, the theoretical basis for nodal pricing."
+  - id: hogan1992contract
+    title: "Contract networks for electric power transmission"
+    authors: [William W. Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/BF00133621"
+    url: "https://doi.org/10.1007/BF00133621"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Proposes contract networks, in which point-to-point transmission rights are settled at locational price differences, the model for financial transmission rights in US nodal markets."
+  - id: green1992competition
+    title: "Competition in the British Electricity Spot Market"
+    authors: [Richard J. Green, David M. Newbery]
+    year: 1992
+    venue: "Journal of Political Economy"
+    doi: "10.1086/261846"
+    url: "https://doi.org/10.1086/261846"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Applies supply function equilibrium to the British spot market and finds prices well above marginal cost, the starting point for modeling strategic bidding in power pools."
+  - id: wilson2002architecture
+    title: "Architecture of Power Markets"
+    authors: [Robert Wilson]
+    year: 2002
+    venue: "Econometrica"
+    doi: "10.1111/1468-0262.00334"
+    url: "https://doi.org/10.1111/1468-0262.00334"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Uses game theory to examine how the organization and procedures of wholesale power markets affect efficiency and incentives, and remains a standard map of market design choices."
+  - id: borenstein2002measuring
+    title: "Measuring Market Inefficiencies in California's Restructured Wholesale Electricity Market"
+    authors: [Severin Borenstein, James B. Bushnell, Frank A. Wolak]
+    year: 2002
+    venue: "American Economic Review"
+    doi: "10.1257/000282802762024557"
+    url: "https://doi.org/10.1257/000282802762024557"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Separates California wholesale payments into production costs, competitive rents and market power rents, and set the competitive-benchmark method used in later market power studies."
+  - id: stoft2003demand
+    title: "The demand for operating reserves: key to price spikes and investment"
+    authors: [Steven Stoft]
+    year: 2003
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2003.810679"
+    url: "https://doi.org/10.1109/TPWRS.2003.810679"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Shows that prices paid during reserve shortages link operating-reserve policy to the revenue that pays for new peakers, the argument behind later demand curves for reserves."
+  - id: oneill2005efficient
+    title: "Efficient market-clearing prices in markets with nonconvexities"
+    authors: [Richard P. O'Neill, Paul M. Sotkiewicz, Benjamin F. Hobbs, Michael H. Rothkopf, William R. Stewart]
+    year: 2005
+    venue: "European Journal of Operational Research"
+    doi: "10.1016/j.ejor.2003.12.011"
+    url: "https://doi.org/10.1016/j.ejor.2003.12.011"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Shows how to support a unit commitment solution with prices by pricing integer decisions as well as energy, the starting point for work on nonconvexities and uplift."
+  - id: joskow2007reliability
+    title: "Reliability and competitive electricity markets"
+    authors: [Paul L. Joskow, Jean Tirole]
+    year: 2007
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2007.tb00044.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2007.tb00044.x"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Bridges economics and power engineering by asking when competitive prices deliver efficient reliability given price-insensitive consumers, price caps, reserve requirements and rationing protocols."
+  - id: gribik2007market
+    title: "Market-Clearing Electricity Prices and Energy Uplift"
+    authors: [Paul R. Gribik, William W. Hogan, Susan L. Pope]
+    year: 2007
+    venue: "Working paper, John F. Kennedy School of Government, Harvard University"
+    doi: null
+    url: "https://www.semanticscholar.org/paper/69578a6c6c9fcfdc686c0e0633fa360ac4f3fa4a"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Introduces the convex hull approach of choosing prices to minimize uplift, the idea behind extended LMP methods such as MISO's ELMP."
+  - id: hogan2013electricity
+    title: "Electricity Scarcity Pricing Through Operating Reserves"
+    authors: [William W. Hogan]
+    year: 2013
+    venue: "Economics of Energy & Environmental Policy"
+    doi: "10.5547/2160-5890.2.2.4"
+    url: "https://doi.org/10.5547/2160-5890.2.2.4"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "Derives an operating reserve demand curve from first principles to fix suppressed real-time prices within economic dispatch, and is the main reference for ORDC designs."
+  - id: ott2003experience
+    title: "Experience with PJM market operation, system design, and implementation"
+    authors: [Andrew L. Ott]
+    year: 2003
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2003.810698"
+    url: "https://doi.org/10.1109/TPWRS.2003.810698"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Operator's description of PJM's day-ahead and real-time energy markets, including voluntary security-constrained unit commitment and dispatch, an early template for US two-settlement markets."
+  - id: gan2003energy
+    title: "Energy and reserve market designs with explicit consideration to lost opportunity costs"
+    authors: [Deqiang Gan, Eugene Litvinov]
+    year: 2003
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2002.807052"
+    url: "https://doi.org/10.1109/TPWRS.2002.807052"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Derives marginal costs of energy and reserves under several market designs and models the lost opportunity cost of reserve allocation, the analytical core of co-optimized dispatch."
+  - id: hortacsu2008understanding
+    title: "Understanding strategic bidding in multi-unit auctions: a case study of the Texas electricity spot market"
+    authors: [Alı Hortaçsu, Steven L. Puller]
+    year: 2008
+    venue: "The RAND Journal of Economics"
+    doi: "10.1111/j.0741-6261.2008.00005.x"
+    url: "https://doi.org/10.1111/j.0741-6261.2008.00005.x"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Compares actual bids in the Texas spot market with equilibrium benchmarks and finds large firms bid close to the static optimum while smaller firms fall short, a key result on bidding sophistication and efficiency."
+  - id: borenstein2008inefficiencies
+    title: "Inefficiencies and Market Power in Financial Arbitrage: A Study of California's Electricity Markets"
+    authors: [Severin Borenstein, James Bushnell, Christopher R. Knittel, Catherine Wolfram]
+    year: 2008
+    venue: "The Journal of Industrial Economics"
+    doi: "10.1111/j.1467-6451.2008.00344.x"
+    url: "https://doi.org/10.1111/j.1467-6451.2008.00344.x"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Shows that California forward and spot prices differed in predictable ways and ties the persistence to market power in arbitrage, an early empirical case for studying limits to price convergence."
+  - id: rahimi2003effective
+    title: "Effective market monitoring in deregulated electricity markets"
+    authors: [A. F. Rahimi, Anjali Sheffrin]
+    year: 2003
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2003.810680"
+    url: "https://doi.org/10.1109/TPWRS.2003.810680"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Explains why competitive outcomes cannot be assumed and gives an overview of monitoring systems and procedures at US ISOs and RTOs."
+  - id: helman2006market
+    title: "Market power monitoring and mitigation in the US wholesale power markets"
+    authors: [Udi Helman]
+    year: 2006
+    venue: "Energy"
+    doi: "10.1016/j.energy.2005.05.011"
+    url: "https://doi.org/10.1016/j.energy.2005.05.011"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Reviews how market power is monitored and mitigated across US wholesale power markets, a baseline for comparing today's monitor and mitigation rules."
+  - id: litvinov2010design
+    title: "Design and operation of the locational marginal prices-based electricity markets"
+    authors: [Eugene Litvinov]
+    year: 2010
+    venue: "IET Generation, Transmission & Distribution"
+    doi: "10.1049/iet-gtd.2009.0046"
+    url: "https://doi.org/10.1049/iet-gtd.2009.0046"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Practitioner's explanation of how LMP-based markets are designed and operated, written to correct common misconceptions about LMP properties."
+  - id: zottl2011optimal
+    title: "On optimal scarcity prices"
+    authors: [Gregor Zöttl]
+    year: 2011
+    venue: "International Journal of Industrial Organization"
+    doi: "10.1016/j.ijindorg.2011.01.002"
+    url: "https://doi.org/10.1016/j.ijindorg.2011.01.002"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Analyzes how a regulated cap on scarcity prices affects strategic pricing and investment incentives, which bears directly on how high offer and price caps should be set."
+  - id: navid2012market
+    title: "Market Solutions for Managing Ramp Flexibility With High Penetration of Renewable Resource"
+    authors: [Nivad Navid, Gary Rosenwald]
+    year: 2012
+    venue: "IEEE Transactions on Sustainable Energy"
+    doi: "10.1109/TSTE.2012.2203615"
+    url: "https://doi.org/10.1109/TSTE.2012.2203615"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Argues for market incentives that reward load-following flexibility as renewables increase variability, and is an early reference on ramp products in US ISO markets."
+  - id: chen2014incorporating
+    title: "Incorporating Post Zonal Reserve Deployment Transmission Constraints Into Energy and Ancillary Service Co-Optimization"
+    authors: [Yonghong Chen, Paul R. Gribik, Joe Gardner]
+    year: 2014
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2013.2284791"
+    url: "https://doi.org/10.1109/TPWRS.2013.2284791"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Documents how MISO added post-deployment transmission constraints to its energy and ancillary service co-optimization to keep zonal reserves deliverable, in both day-ahead and real-time clearing."
+  - id: ito2016sequential
+    title: "Sequential Markets, Market Power, and Arbitrage"
+    authors: [Koichiro Ito, Mar Reguant]
+    year: 2016
+    venue: "American Economic Review"
+    doi: "10.1257/aer.20141529"
+    url: "https://doi.org/10.1257/aer.20141529"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Models how market power and restricted arbitrage produce a price premium between sequential markets and tests it on Iberian data, the main framework for day-ahead and real-time price gaps."
+  - id: hogan2016virtual
+    title: "Virtual bidding and electricity market design"
+    authors: [William W. Hogan]
+    year: 2016
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2016.05.009"
+    url: "https://doi.org/10.1016/j.tej.2016.05.009"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Argues that virtual bidding belongs in an efficient day-ahead and real-time design and takes up the Parsons et al. critique of purely financial trades."
+  - id: liberopoulos2016critical
+    title: "Critical Review of Pricing Schemes in Markets with Non-Convex Costs"
+    authors: [George Liberopoulos, Panagiotis Andrianesis]
+    year: 2016
+    venue: "Operations Research"
+    doi: "10.1287/opre.2015.1451"
+    url: "https://doi.org/10.1287/opre.2015.1451"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Compares the main pricing schemes for markets with fixed costs on a common model, showing how each handles the losses that marginal-cost pricing leaves uncovered."
+  - id: schiro2016convex
+    title: "Convex Hull Pricing in Electricity Markets: Formulation, Analysis, and Implementation Challenges"
+    authors: [Dane A. Schiro, Tongxin Zheng, Feng Zhao, Eugene Litvinov]
+    year: 2016
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2015.2486380"
+    url: "https://doi.org/10.1109/TPWRS.2015.2486380"
+    importance: core
+    pillars: [wholesale-design]
+    why: "ISO New England authors give a new formulation of convex hull pricing and set out its implementation challenges, the main practitioner critique of the method."
+  - id: cramton2017electricity
+    title: "Electricity market design"
+    authors: [Peter Cramton]
+    year: 2017
+    venue: "Oxford Review of Economic Policy"
+    doi: "10.1093/oxrep/grx041"
+    url: "https://doi.org/10.1093/oxrep/grx041"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Explains how day-ahead and real-time markets serve short-run efficiency and what is needed for long-run investment, a compact statement of standard design."
+  - id: loprete2019virtual
+    title: "Virtual Bidding and Financial Transmission Rights: An Equilibrium Model for Cross-Product Manipulation in Electricity Markets"
+    authors: [Chiara Lo Prete, Nongchao Guo, Uday V. Shanbhag]
+    year: 2019
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2018.2875624"
+    url: "https://doi.org/10.1109/TPWRS.2018.2875624"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Builds an equilibrium model of how unprofitable virtual trades can move day-ahead prices to raise the value of FTRs, the core cross-product manipulation concern."
+  - id: joskow2019challenges
+    title: "Challenges for wholesale electricity markets with intermittent renewable generation at scale: the US experience"
+    authors: [Paul L. Joskow]
+    year: 2019
+    venue: "Oxford Review of Economic Policy"
+    doi: "10.1093/oxrep/grz001"
+    url: "https://doi.org/10.1093/oxrep/grz001"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Sets out the challenges zero-marginal-cost intermittent generation creates for US short-term energy and ancillary service markets and for long-term investment incentives."
+  - id: zarnikau2020texas
+    title: "Texas's operating reserve demand curve's generation investment incentive"
+    authors: [Jay Zarnikau, Siyuan Zhu, C.K. Woo, Chen-Hao Tsai]
+    year: 2020
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2019.111143"
+    url: "https://doi.org/10.1016/j.enpol.2019.111143"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Backcasts ERCOT's 2019 ORDC shift with 15-minute data and finds higher real-time prices and investment incentives that planned renewable growth is expected to erode."
+  - id: graf2021market
+    title: "Market Power Mitigation Mechanisms for Wholesale Electricity Markets: Status Quo and Challenges"
+    authors: [Christoph Graf, Emilio La Pera, Federico Quaglia, Frank A. Wolak]
+    year: 2021
+    venue: "Working paper"
+    doi: null
+    url: "https://www.semanticscholar.org/paper/657ff3dd7ca8271a7196fc74c8f8954a8d198fe5"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Surveys market power mitigation mechanisms in wholesale markets and their open problems, a useful cross-market comparison of how mitigation works in practice."
+  - id: triolo2022quantifying
+    title: "Quantifying the benefits of a nodal market design in the Texas electricity market"
+    authors: [Ryan C. Triolo, Frank A. Wolak]
+    year: 2022
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2022.106154"
+    url: "https://doi.org/10.1016/j.eneco.2022.106154"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Estimates that ERCOT's move to a nodal design cut daily variable thermal generation costs by 3.9% while heat input and CO2 rose, key US evidence on nodal benefits and their limits."
+  - id: mercadal2022dynamic
+    title: "Dynamic Competition and Arbitrage in Electricity Markets: The Role of Financial Players"
+    authors: [Ignacia Mercadal]
+    year: 2022
+    venue: "American Economic Journal: Microeconomics"
+    doi: "10.1257/mic.20190276"
+    url: "https://doi.org/10.1257/mic.20190276"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Uses firm-level data and a rule change that increased financial trading to show that more trading reduced generators' market power and raised consumer surplus."
+  - id: levin2022extreme
+    title: "Extreme weather and electricity markets: Key lessons from the February 2021 Texas crisis"
+    authors: [Todd Levin, Audun Botterud, W. Neal Mann, Jonghwan Kwon, Zhi Zhou]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.12.015"
+    url: "https://doi.org/10.1016/j.joule.2021.12.015"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Draws market design lessons from the February 2021 ERCOT crisis, a reference point for debates on scarcity pricing and reliability under extreme weather."
+  - id: hogan2022electricity
+    title: "Electricity Market Design and Zero-Marginal Cost Generation"
+    authors: [William W. Hogan]
+    year: 2022
+    venue: "Current Sustainable/Renewable Energy Reports"
+    doi: "10.1007/s40518-021-00200-9"
+    url: "https://doi.org/10.1007/s40518-021-00200-9"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Argues that zero-marginal-cost generation does not change the fundamentals of efficient market design and raises the importance of scarcity pricing and demand participation."
+  - id: jha2023forward
+    title: "Can Forward Commodity Markets Improve Spot Market Performance? Evidence from Wholesale Electricity"
+    authors: [Akshaya Jha, Frank A. Wolak]
+    year: 2023
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20200234"
+    url: "https://doi.org/10.1257/pol.20200234"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Finds that day-ahead prices better reflected real-time prices across California after financial trading began, and that operating costs and fuel use fell on days when nonconvexities matter most."
+  - id: mehrtash2023reserve
+    title: "Reserve and energy scarcity pricing in United States power markets: A comparative review of principles and practices"
+    authors: [Mahdi Mehrtash, Benjamin F. Hobbs, Erik Ela]
+    year: 2023
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2023.113465"
+    url: "https://doi.org/10.1016/j.rser.2023.113465"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Compares how US markets price reserves and energy during scarcity, in principle and in practice, and serves as a current survey of ORDC and shortage pricing rules."
+  - id: bichler2023pricing
+    title: "Pricing in Nonconvex Markets: How to Price Electricity in the Presence of Demand Response"
+    authors: [Martin Bichler, Johannes Knörr, Felipe Maldonado]
+    year: 2023
+    venue: "Information Systems Research"
+    doi: "10.1287/isre.2022.1139"
+    url: "https://doi.org/10.1287/isre.2022.1139"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Shows that with price-sensitive demand no linear pricing rule can avoid make-whole payments at the welfare-maximizing allocation, and proposes a rule that minimizes them."
+  - id: mallapragada2023electricity
+    title: "Electricity pricing challenges in future renewables-dominant power systems"
+    authors: [Dharik S. Mallapragada, Cristian Junge, Cathy Wang, Hannes Pfeifenberger, Paul L. Joskow, Richard Schmalensee]
+    year: 2023
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2023.106981"
+    url: "https://doi.org/10.1016/j.eneco.2023.106981"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Models deeply decarbonized US regions and finds very low and very high marginal energy values both become more frequent, with cost recovery resting on a small number of hours."
+  - id: adelowo2024redesigning
+    title: "Redesigning automated market power mitigation in electricity markets"
+    authors: [Jacqueline Adelowo, Moritz Bohland]
+    year: 2024
+    venue: "International Journal of Industrial Organization"
+    doi: "10.1016/j.ijindorg.2024.103108"
+    url: "https://doi.org/10.1016/j.ijindorg.2024.103108"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Shows that better marginal cost estimates can improve the automated mitigation procedures used in US markets, testing them on Iberian auction data and finding sizeable welfare gains in simulation."
+  - id: loprete2025time
+    title: "Time for a market upgrade? A review of wholesale electricity market designs for the future"
+    authors: [Chiara Lo Prete, Karen Palmer, Molly Robertson]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.108640"
+    url: "https://doi.org/10.1016/j.eneco.2025.108640"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Reviews proposed wholesale market designs for the future grid, an up-to-date map of the reform options under debate."
+  - id: brown2025price
+    title: "Price formation without fuel costs: The interaction of demand elasticity with storage bidding"
+    authors: [Tom Brown, Fabian Neumann, Iegor Riepin]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2025.108483"
+    url: "https://doi.org/10.1016/j.eneco.2025.108483"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Argues that reported breakdowns of energy-only markets in high-renewables models come from assuming inelastic demand, and shows demand willingness to pay plus storage opportunity costs give stable prices."
+
+reports:
+  - id: monitoring-analytics-2026-pjm-som
+    title: "2025 State of the Market Report for PJM"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-vol2.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "The independent monitor's annual review of PJM's markets, dated March 12, 2026, which found the 2025 energy market competitive and is one of the most detailed public records of a US RTO."
+  - id: monitoring-analytics-2026-pjm-q2-som
+    title: "2026 Quarterly State of the Market Report for PJM: January through June"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm.pdf"
+    cadence: quarterly
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Latest quarterly update from the PJM monitor, for tracking market results between annual reports."
+  - id: potomac-2026-ercot-som
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for ERCOT)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "First monitor review to cover real-time co-optimization, which went live on December 5, 2025 and replaced the earlier ORDC price adder."
+  - id: potomac-2026-miso-som
+    title: "2025 State of the Market Report for the MISO Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for MISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/miso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "Reviews MISO's markets including day-ahead and real-time uplift, and assesses ELMP and the recent ORDC reforms as key to efficient price formation."
+  - id: potomac-2026-nyiso-som
+    title: "2025 State of the Market Report for the New York ISO Markets"
+    publisher: "Potomac Economics (Market Monitoring Unit for NYISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/new-york-iso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "Reviews NYISO market outcomes and compares its shortage pricing with neighboring markets and with an economic ORDC built by the monitor."
+  - id: potomac-2026-isone-emm-assessment
+    title: "2025 Assessment of the ISO New England Electricity Markets"
+    publisher: "Potomac Economics (External Market Monitor for ISO-NE)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/iso-new-england/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "External monitor's yearly assessment of New England, including market power mitigation under the day-ahead ancillary services market."
+  - id: isone-2026-annual-markets-report
+    title: "2025 Annual Markets Report"
+    publisher: "ISO New England Internal Market Monitor"
+    year: 2026
+    url: "https://www.iso-ne.com/markets-operations/market-monitoring-mitigation/internal-monitor"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "Internal monitor's annual findings on New England market outcomes, competitiveness and design changes, dated May 29, 2026."
+  - id: spp-2026-state-of-the-market
+    title: "State of the Market 2025"
+    publisher: "SPP Market Monitoring Unit"
+    year: 2026
+    url: "https://www.spp.org/spp-documents-filings/?id=18512"
+    pdf_url: "https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [wholesale-design]
+    why: "Annual review of the SPP market with sections on uplift costs, scarcity patterns, mitigation performance and output gap measures of withholding."
+  - id: isone-2025-markets-primer
+    title: "An Overview of New England's Wholesale Electricity Markets: A Market Primer"
+    publisher: "ISO New England Internal Market Monitor"
+    year: 2025
+    url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
+    pdf_url: "https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Internal monitor's primer on how the New England markets work, a good entry point to day-ahead and real-time market mechanics."
+  - id: ferc-2008-order-719
+    title: "Wholesale Competition in Regions With Organized Electric Markets (Order No. 719)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2008
+    url: "https://www.govinfo.gov/content/pkg/FR-2008-10-28/html/E8-25246.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2008-10-28/pdf/E8-25246.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Sets FERC policy on market monitoring alongside rules on demand response and pricing during operating reserve shortages, the regulatory base for today's monitors and shortage pricing."
+  - id: ferc-2014-price-formation-notice
+    title: "Price Formation in Energy and Ancillary Services Markets Operated by Regional Transmission Organizations and Independent System Operators"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2014
+    url: "https://www.govinfo.gov/content/pkg/FR-2014-06-25/html/2014-14845.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2014-06-25/pdf/2014-14845.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Notice opening Docket AD14-14, the price formation proceeding that Orders 825, 831 and 844 later cite."
+  - id: ferc-2016-order-825
+    title: "Settlement Intervals and Shortage Pricing in Markets Operated by Regional Transmission Organizations and Independent System Operators (Order No. 825)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2016
+    url: "https://www.govinfo.gov/content/pkg/FR-2016-06-30/html/2016-15196.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Requires real-time settlement intervals to match dispatch and pricing intervals, and requires shortage pricing in any interval with a shortage of energy or operating reserves."
+  - id: ferc-2016-order-831
+    title: "Offer Caps in Markets Operated by Regional Transmission Organizations and Independent System Operators (Order No. 831)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2016
+    url: "https://www.govinfo.gov/content/pkg/FR-2016-12-05/html/2016-28320.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Caps incremental energy offers at the higher of $1,000/MWh or a verified cost-based offer, and caps verified offers at $2,000/MWh for LMP calculation; Order No. 831-A (2017) resolved rehearing."
+  - id: ferc-2016-fast-start-nopr
+    title: "Fast-Start Pricing in Markets Operated by Regional Transmission Organizations and Independent System Operators (Docket RM17-3)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2016
+    url: "https://www.govinfo.gov/content/pkg/FR-2016-12-30/html/2016-30971.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2016-12-30/pdf/2016-30971.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Proposed fast-start pricing rules to reduce uplift and make prices reflect the marginal cost of serving load; FERC withdrew it in December 2017 and addressed the issue in separate NYISO, PJM and SPP orders."
+  - id: ferc-2018-order-844
+    title: "Uplift Cost Allocation and Transparency in Markets Operated by Regional Transmission Organizations and Independent System Operators (Order No. 844)"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2018
+    url: "https://www.govinfo.gov/content/pkg/FR-2018-04-25/html/2018-08609.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2018-04-25/pdf/2018-08609.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Requires monthly public reporting of uplift by zone, category and resource and of operator-initiated commitments, and withdrew the proposal on allocating real-time uplift costs."
+  - id: ferc-2021-modernizing-market-design
+    title: "Modernizing Electricity Market Design; Notice Inviting Post-Technical Conference Comments"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2021
+    url: "https://www.govinfo.gov/content/pkg/FR-2021-12-10/html/2021-26751.htm"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2021-12-10/pdf/2021-26751.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Sets out the questions from FERC's 2021 technical conferences on energy and ancillary services markets, a guide to the issues FERC saw as open in Docket AD21-10."
+  - id: ferc-nerc-2021-cold-weather-outages
+    title: "The February 2021 Cold Weather Outages in Texas and the South Central United States"
+    publisher: "FERC, NERC and Regional Entities"
+    year: 2021
+    url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf"
+    pdf_url: "https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Joint staff report on the event behind the ERCOT scarcity pricing debate, needed to separate market design questions from generator outage causes."
+  - id: pjm-2023-winter-storm-elliott
+    title: "Winter Storm Elliott Event Analysis and Recommendation Report"
+    publisher: "PJM Interconnection"
+    year: 2023
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "PJM's own analysis of the December 2022 storm and its recommendations, a case study of market and operational performance under extreme cold."
+  - id: anl-2016-ancillary-services-survey
+    title: "Survey of U.S. Ancillary Services Markets"
+    publisher: "Argonne National Laboratory"
+    year: 2016
+    url: "https://doi.org/10.2172/1327815"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Compares ancillary service markets across the US, a standard starting point for cross-market reserve and regulation design."
+  - id: nrel-2014-wholesale-market-design
+    title: "Evolution of Wholesale Electricity Market Design with Increasing Levels of Renewable Generation"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2014
+    url: "https://docs.nlr.gov/docs/fy14osti/61765.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy14osti/61765.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [wholesale-design]
+    why: "Reviews how US wholesale market design may need to evolve as renewable generation grows, a baseline for the later literature."
+  - id: nrel-2011-operating-reserves
+    title: "Operating Reserves and Variable Generation"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2011
+    url: "https://docs.nlr.gov/docs/fy11osti/51978.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy11osti/51978.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Comprehensive review of strategies, studies and research on how variable renewable generation affects operating reserves, useful background for reserve product design."
+  - id: lbnl-2018-high-vre-wholesale-prices
+    title: "Impacts of High Variable Renewable Energy Futures on Wholesale Electricity Prices, and on Electric-Sector Decision Making"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2018
+    url: "https://eta-publications.lbl.gov/sites/default/files/report_pdf_0.pdf"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/report_pdf_0.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Examines how high wind and solar shares change wholesale prices and what that means for electric-sector decisions."
+  - id: grid-strategies-2026-transmission-congestion
+    title: "Transmission Congestion for 2025"
+    publisher: "Grid Strategies"
+    year: 2026
+    url: "https://gridstrategiesllc.com/project/transmission-congestion-in-the-u-s/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Transmission-Congestion-for-2025-Final.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Estimates US grid congestion costs exceeded $17 billion in 2025, up from $12 billion in 2024, a yearly measure of what locational price separation costs."
+  - id: potomac-2026-isone-daas-comments
+    title: "Motion to Intervene and Comments of the ISO New England External Market Monitor, Docket No. ER26-3176-000"
+    publisher: "Potomac Economics (External Market Monitor for ISO-NE)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/wp-content/uploads/2026/08/EMM-Comments-on-DAAS-Reforms_8-06-2026.pdf"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/08/EMM-Comments-on-DAAS-Reforms_8-06-2026.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Monitor's August 2026 comments on ISO-NE's proposed reforms to its day-ahead ancillary services market, including the strike price, a live case of post-launch redesign."
+
+books:
+  - id: schweppe1988spot
+    title: "Spot Pricing of Electricity"
+    authors: [Fred C. Schweppe, Michael C. Caramanis, Richard D. Tabors, Roger E. Bohn]
+    year: 1988
+    publisher: "Kluwer Academic Publishers (now Springer)"
+    importance: seminal
+    pillars: [wholesale-design]
+    why: "The founding text on spot pricing of electricity, from which locational marginal pricing descends."
+  - id: stoft2002power
+    title: "Power System Economics: Designing Markets for Electricity"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Standard textbook on electricity market design, covering market fundamentals, reliability policy, market architecture, market power and locational pricing."
+  - id: hunt2002making
+    title: "Making Competition Work in Electricity"
+    authors: [Sally Hunt]
+    year: 2002
+    publisher: "Wiley"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Practitioner's account of what competitive electricity markets require at the wholesale and retail levels."
+  - id: griffin2005electricity
+    title: "Electricity Deregulation: Choices and Challenges"
+    authors: [James M. Griffin, Steven L. Puller]
+    year: 2005
+    publisher: "University of Chicago Press"
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Edited volume on the restructuring experience, including Wolak's chapter on lessons from the California electricity crisis."
+  - id: harris2006electricity
+    title: "Electricity Markets: Pricing, Structures and Economics"
+    authors: [Chris Harris]
+    year: 2006
+    publisher: "Wiley"
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "Broad practitioner reference on market structures, trading and price behavior."
+  - id: biggar2014economics
+    title: "The Economics of Electricity Markets"
+    authors: [Darryl R. Biggar, Mohammad Reza Hesamzadeh]
+    year: 2014
+    publisher: "Wiley-IEEE Press"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Economics-focused treatment of nodal pricing, market power and hedging, with the network mathematics worked through."
+  - id: kirschen2018fundamentals
+    title: "Fundamentals of Power System Economics (2nd edition)"
+    authors: [Daniel S. Kirschen, Goran Strbac]
+    year: 2018
+    publisher: "Wiley"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Standard introduction to electricity markets, dispatch and pricing from a power systems perspective, first published in 2004."
+  - id: papavasiliou2024optimization
+    title: "Optimization Models in Electricity Markets"
+    authors: [Anthony Papavasiliou]
+    year: 2024
+    publisher: "Cambridge University Press"
+    importance: recent
+    pillars: [wholesale-design]
+    why: "Recent graduate text on the optimization models behind market clearing, including ancillary services."
+
+datasets:
+  - id: pjm-data-miner-2
+    name: "PJM Data Miner 2"
+    publisher: "PJM Interconnection"
+    url: "https://dataminer2.pjm.com/"
+    access: api-key
+    pillars: [wholesale-design]
+    what: "PJM's data portal for LMPs, load, generation and other market feeds, with scripted access through an API that needs a registered key."
+  - id: ercot-data-products
+    name: "ERCOT Data Products"
+    publisher: "Electric Reliability Council of Texas"
+    url: "https://www.ercot.com/mp/data-products"
+    access: api-key
+    pillars: [wholesale-design]
+    what: "Catalog of ERCOT market data products, including settlement point prices and ancillary service data, with a public API documented at developer.ercot.com."
+  - id: caiso-oasis
+    name: "CAISO OASIS"
+    publisher: "California ISO"
+    url: "http://oasis.caiso.com/mrioasis/logon.do"
+    access: free
+    pillars: [wholesale-design]
+    what: "CAISO's Open Access Same-time Information System, with LMPs, ancillary service prices and load through a web interface and an API that needs no key."
+  - id: miso-market-reports
+    name: "MISO Market Reports"
+    publisher: "Midcontinent ISO"
+    url: "https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/"
+    access: free
+    pillars: [wholesale-design]
+    what: "MISO's library of downloadable market reports, including day-ahead and real-time LMPs and ancillary service prices."
+  - id: nyiso-market-data
+    name: "NYISO Energy Market and Operational Data"
+    publisher: "New York ISO"
+    url: "https://www.nyiso.com/en/energy-market-operational-data"
+    access: free
+    pillars: [wholesale-design]
+    what: "NYISO's public market data, including location-based marginal prices, ancillary service prices and load, useful for shortage pricing and congestion analysis."
+  - id: isone-iso-express
+    name: "ISO Express"
+    publisher: "ISO New England"
+    url: "https://www.iso-ne.com/markets-operations/iso-express"
+    access: free
+    pillars: [wholesale-design]
+    what: "ISO New England's portal for pricing, load and grid reports, with a web services API documented at webservices.iso-ne.com."
+  - id: spp-marketplace-portal
+    name: "SPP Integrated Marketplace Portal"
+    publisher: "Southwest Power Pool"
+    url: "https://portal.spp.org"
+    access: free
+    pillars: [wholesale-design]
+    what: "SPP's public file browser for Integrated Marketplace data, including LMPs and operating reserve prices."
+  - id: eia-930
+    name: "Hourly Electric Grid Monitor (Form EIA-930)"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [wholesale-design]
+    what: "Hourly demand, forecast demand, net generation and interchange for US balancing authorities, useful for cross-region comparison, including areas without an organized market."
+  - id: eia-wholesale-markets
+    name: "Wholesale Electricity and Natural Gas Markets Data"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/wholesale/"
+    access: free
+    pillars: [wholesale-design]
+    what: "EIA's wholesale data page, with traded prices and volumes at major electricity and natural gas hubs, useful as a benchmark against ISO prices."
+  - id: gridstatus
+    name: "gridstatus"
+    publisher: "Grid Status"
+    url: "https://github.com/gridstatus/gridstatus"
+    access: free
+    pillars: [wholesale-design]
+    what: "Open-source Python library that pulls data from the US ISOs through one interface, useful for building cross-market LMP, load and fuel mix datasets; gridstatus.io offers a hosted service."

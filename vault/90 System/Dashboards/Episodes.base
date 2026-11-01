@@ -1,0 +1,69 @@
+filters:
+  and:
+    - note.type == "episode"
+properties:
+  file.name:
+    displayName: Episode
+  note.show:
+    displayName: Show
+  note.date:
+    displayName: Date
+  note.signal:
+    displayName: Signal
+  note.pillars:
+    displayName: Pillars
+  note.status:
+    displayName: Status
+views:
+  - type: table
+    name: Highest signal
+    filters:
+      and:
+        - note.signal >= 4
+    order:
+      - file.name
+      - show
+      - date
+      - signal
+      - pillars
+    sort:
+      - property: signal
+        direction: DESC
+      - property: date
+        direction: DESC
+  - type: table
+    name: Newest
+    limit: 200
+    order:
+      - file.name
+      - show
+      - date
+      - signal
+      - pillars
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: By show
+    groupBy:
+      property: note.show
+      direction: ASC
+    order:
+      - file.name
+      - date
+      - signal
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Not yet mined
+    filters:
+      and:
+        - note.status == "seed"
+    order:
+      - file.name
+      - show
+      - date
+    sort:
+      - property: date
+        direction: DESC

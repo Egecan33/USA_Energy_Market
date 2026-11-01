@@ -1,0 +1,801 @@
+# Verified 2026-11-01. Papers confirmed by DOI in Crossref and OpenAlex; Semantic Scholar was rate limited (429).
+# Report and dataset URLs were fetched directly unless the entry carries a comment saying otherwise.
+papers:
+  - id: walawalkar2007economics
+    title: "Economics of electric energy storage for energy arbitrage and regulation in New York"
+    authors: [Rahul Walawalkar, Jay Apt, Rick Mancini]
+    year: 2007
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2006.09.005"
+    url: "https://doi.org/10.1016/j.enpol.2006.09.005"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Early empirical test of storage economics on New York ISO prices, comparing arbitrage with regulation and setting the template for later merchant revenue studies."
+  - id: sioshansi2009estimating
+    title: "Estimating the value of electricity storage in PJM: Arbitrage and some welfare effects"
+    authors: [Ramteen Sioshansi, Paul Denholm, Thomas Jenkin, Jurgen Weiss]
+    year: 2009
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2008.10.005"
+    url: "https://doi.org/10.1016/j.eneco.2008.10.005"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Benchmarks arbitrage value on PJM prices and shows that storage at scale moves prices, so private revenue and social welfare diverge."
+  - id: dunn2011electrical
+    title: "Electrical Energy Storage for the Grid: A Battery of Choices"
+    authors: [Bruce Dunn, Haresh Kamath, Jean-Marie Tarascon]
+    year: 2011
+    venue: "Science"
+    doi: "10.1126/science.1212741"
+    url: "https://doi.org/10.1126/science.1212741"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "The most cited overview of batteries for grid use, setting out the high-value roles they can play alongside pumped hydro if costs fall."
+  - id: schmidt2017future
+    title: "The future cost of electrical energy storage based on experience rates"
+    authors: [O. Schmidt, A. Hawkes, A. Gambhir, I. Staffell]
+    year: 2017
+    venue: "Nature Energy"
+    doi: "10.1038/nenergy.2017.110"
+    url: "https://doi.org/10.1038/nenergy.2017.110"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Builds experience curves for 11 storage technologies and shows capital costs falling with cumulative deployment, the standard reference for storage cost forecasting."
+  - id: ziegler2021reexamining
+    title: "Re-examining rates of lithium-ion battery technology improvement and cost decline"
+    authors: [Micah S. Ziegler, Jessika E. Trancik]
+    year: 2021
+    venue: "Energy & Environmental Science"
+    doi: "10.1039/d0ee02681f"
+    url: "https://doi.org/10.1039/d0ee02681f"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Rebuilds the lithium-ion cost and performance record and finds that earlier metrics can understate improvement rates for stationary storage."
+  - id: sioshansi2022energy
+    title: "Energy-Storage Modeling: State-of-the-Art and Future Research Directions"
+    authors: [Ramteen Sioshansi, Paul Denholm, Juan Arteaga, Sarah Awara, Shubhrajit Bhattacharjee, Audun Botterud, Wesley Cole, Andres Cortes, Anderson de Queiroz, Joseph DeCarolis, Zhenhuan Ding, Nicholas DiOrio, Yury Dvorkin, Udi Helman, Jeremiah X. Johnson, Ioannis Konstantelos, Trieu Mai, Hrvoje Pandzic, Daniel Sodano, Gord Stephen, Alva Svoboda, Hamidreza Zareipour, Ziang Zhang]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2021.3104768"
+    url: "https://doi.org/10.1109/tpwrs.2021.3104768"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Survey of what operational, planning and resource adequacy models need to represent storage properly, and where existing tools fall short."
+  - id: krishnamurthy2018energy
+    title: "Energy Storage Arbitrage Under Day-Ahead and Real-Time Price Uncertainty"
+    authors: [Dheepak Krishnamurthy, Canan Uckun, Zhi Zhou, Prakash R. Thimmapuram, Audun Botterud]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2685347"
+    url: "https://doi.org/10.1109/tpwrs.2017.2685347"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Stochastic formulation of a storage owner's arbitrage across day-ahead and real-time prices, a reference point for bidding and viability analysis."
+  - id: xu2018factoring
+    title: "Factoring the Cycle Aging Cost of Batteries Participating in Electricity Markets"
+    authors: [Bolun Xu, Jinye Zhao, Tongxin Zheng, Eugene Litvinov, Daniel S. Kirschen]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2733339"
+    url: "https://doi.org/10.1109/tpwrs.2017.2733339"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Shows how to express battery cycle aging as a cost that can be built into market bids, the basis for degradation-aware offers."
+  - id: shi2018using
+    title: "Using Battery Storage for Peak Shaving and Frequency Regulation: Joint Optimization for Superlinear Gains"
+    authors: [Yuanyuan Shi, Bolun Xu, Di Wang, Baosen Zhang]
+    year: 2018
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2017.2749512"
+    url: "https://doi.org/10.1109/tpwrs.2017.2749512"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Joint optimization of peak shaving and frequency regulation shows that savings from stacking can exceed the sum of the two services alone, the clearest early result on superlinear value stacking."
+  - id: zheng2023energy
+    title: "Energy Storage State-of-Charge Market Model"
+    authors: [Ningkun Zheng, Xin Qin, Di Wu, Gabe Murtaugh, Bolun Xu]
+    year: 2023
+    venue: "IEEE Transactions on Energy Markets, Policy and Regulation"
+    doi: "10.1109/tempr.2023.3238135"
+    url: "https://doi.org/10.1109/tempr.2023.3238135"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Proposes bidding and clearing storage on state-of-charge dependent offers, a leading design answer to how batteries should reflect opportunity cost in markets."
+  - id: bae2026cost
+    title: "Cost-Saving Synergy: Energy Stacking in Battery Energy Storage Systems"
+    authors: [Joonho Bae, Roman Kapuscinski, John Silberholz]
+    year: 2026
+    venue: "Management Science"
+    doi: "10.1287/mnsc.2022.03477"
+    url: "https://doi.org/10.1287/mnsc.2022.03477"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Analytically identifies cost-saving synergy as the mechanism behind energy stacking: running two services together can cost less than the sum of running each alone."
+  - id: butters2025soaking
+    title: "Soaking up the Sun: Battery Investment, Renewable Energy, and Market Equilibrium"
+    authors: [R. Andrew Butters, Jackson Dorsey, Gautam Gowrisankaran]
+    year: 2025
+    venue: "Econometrica"
+    doi: "10.3982/ecta20411"
+    url: "https://doi.org/10.3982/ecta20411"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Equilibrium model on California data showing that batteries erode their own value as they scale: the first 5,000 MWh cuts wholesale prices 5.6%, but going from 25,000 to 50,000 MWh cuts them only 2.6%."
+  - id: kirkpatrick2026estimating
+    title: "Estimating the Congestion Benefits of Batteries When Network Connections Are Unobserved"
+    authors: [A. Justin Kirkpatrick]
+    year: 2026
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574261469461"
+    url: "https://doi.org/10.1177/01956574261469461"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Estimates node-level effects of early California batteries, with 1 MW cutting local evening peak prices by $1.11/MWh and saving about $123,700 per MW-year in the cost of serving load, similar to private arbitrage revenue."
+  - id: li2026battery
+    title: "Battery storage cannibalization of price spreads in the Electric Reliability Council of Texas"
+    authors: [Karl Li]
+    year: 2026
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2026.109588"
+    url: "https://doi.org/10.1016/j.eneco.2026.109588"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "ERCOT hub evidence, reporting in its working-paper version that arbitrage revenue fell from $213 to $61/kW-yr between 2023 and 2025 as capacity grew; read it with li2026collinear, where the same author disputes that a per-GW battery effect can be separated from solar."
+  - id: li2026collinear
+    title: "Collinear by Construction: Why Battery Cannibalization Cannot Be Identified from Price Spreads"
+    authors: [Karl Li]
+    year: 2026
+    venue: "SSRN working paper"
+    doi: "10.2139/ssrn.6907297"
+    url: "https://doi.org/10.2139/ssrn.6907297"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Argues that battery and solar capacity are collinear at 0.98, so per-GW cannibalization figures from price spreads are not identified and credible estimates must come from the timing of entry; it also puts arbitrage revenue down about two-thirds in ERCOT and half in CAISO from peak."
+  # Abstract not retrievable; this entry rests on the title and venue.
+  - id: stolte2026beyond
+    title: "Beyond Ancillary Services: Market Saturation and the Transition to Longer Battery Storage Durations"
+    authors: [Marcel Stolte, Elena Rozzi, Aurelio Zizzo, Francesco Demetrio Minuto, Andrea Lanzini, Daniele Salvatore Schiera]
+    year: 2026
+    venue: "2026 International Conference on Smart Energy Systems and Technologies (SEST)"
+    doi: "10.1109/sest67798.2026.11712288"
+    url: "https://doi.org/10.1109/sest67798.2026.11712288"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "One of the few papers to take ancillary market saturation as its subject, linking it to the transition toward longer battery durations."
+  # Abstract not retrievable; this entry rests on the title and venue.
+  - id: taromboli2026investing
+    title: "Investing in Batteries or Choosing Tolling? Storage Strategies for Risk-Aware PPA Portfolios in Renewable Energy Communities"
+    authors: [Giulia Taromboli, Diego Andreotti, Filippo Bovera]
+    year: 2026
+    venue: "2026 22nd International Conference on the European Energy Market (EEM)"
+    doi: "10.1109/eem68581.2026.11589769"
+    url: "https://doi.org/10.1109/eem68581.2026.11589769"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Rare academic comparison of owning a battery against tolling one, set in renewable energy community PPA portfolios at a European markets conference rather than in US merchant markets."
+  - id: delabarra2026contract
+    title: "Contract Design for Battery Energy Storage Systems under Uncertainty: The Role of Risk Preferences, Bargaining Power, and Revenue Requirements"
+    authors: [Joaquín de la Barra, Christian Soto Ruiz, Esteban Gil, César Vásquez]
+    year: 2026
+    venue: "SSRN working paper"
+    doi: "10.2139/ssrn.7416924"
+    url: "https://doi.org/10.2139/ssrn.7416924"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Bargaining model of storage contracts spanning full merchant to full tolling, finding that under common revenue beliefs the gains come from risk transfer and no contract beats merchant operation unless the owner is risk averse."
+  - id: ziegler2019storage
+    title: "Storage Requirements and Costs of Shaping Renewable Energy Toward Grid Decarbonization"
+    authors: [Micah S. Ziegler, Joshua M. Mueller, Gonçalo D. Pereira, Juhyun Song, Marco Ferrara, Yet-Ming Chiang, Jessika E. Trancik]
+    year: 2019
+    venue: "Joule"
+    doi: "10.1016/j.joule.2019.06.012"
+    url: "https://doi.org/10.1016/j.joule.2019.06.012"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Quantifies how far storage energy-capacity costs must fall for wind and solar to supply baseload-like output, a widely used benchmark for long-duration cost targets."
+  - id: albertus2020long
+    title: "Long-Duration Electricity Storage Applications, Economics, and Technologies"
+    authors: [Paul Albertus, Joseph S. Manser, Scott Litzelman]
+    year: 2020
+    venue: "Joule"
+    doi: "10.1016/j.joule.2019.11.009"
+    url: "https://doi.org/10.1016/j.joule.2019.11.009"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "ARPA-E authors set out the applications, economics and candidate technologies for long-duration storage."
+  - id: sepulveda2021design
+    title: "The design space for long-duration energy storage in decarbonized power systems"
+    authors: [Nestor A. Sepulveda, Jesse D. Jenkins, Aurora Edington, Dharik S. Mallapragada, Richard K. Lester]
+    year: 2021
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-021-00796-8"
+    url: "https://doi.org/10.1038/s41560-021-00796-8"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Maps which combinations of cost and efficiency make long-duration storage valuable in deeply decarbonized systems, and finds energy-capacity cost matters most."
+  - id: twitchell2023defining
+    title: "Defining long duration energy storage"
+    authors: [Jeremy Twitchell, Kyle DeSomber, Dhruv Bhatnagar]
+    year: 2023
+    venue: "Journal of Energy Storage"
+    doi: "10.1016/j.est.2022.105787"
+    url: "https://doi.org/10.1016/j.est.2022.105787"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Reviews how industry and academia define long duration, useful because the term covers very different durations and services."
+  - id: denholm2020potential
+    title: "The potential for battery energy storage to provide peaking capacity in the United States"
+    authors: [Paul Denholm, Jacob Nunemaker, Pieter Gagnon, Wesley Cole]
+    year: 2020
+    venue: "Renewable Energy"
+    doi: "10.1016/j.renene.2019.11.117"
+    url: "https://doi.org/10.1016/j.renene.2019.11.117"
+    importance: core
+    pillars: [storage-flexibility, capacity-adequacy]
+    why: "Estimates how much US peak capacity 4-hour batteries can serve and how solar extends it, the reference point for duration-limited capacity value."
+  - id: schweppe1980homeostatic
+    title: "Homeostatic Utility Control"
+    authors: [Fred Schweppe, Richard Tabors, James Kirtley, Hugh Outhred, Frederick Pickel, Alan Cox]
+    year: 1980
+    venue: "IEEE Transactions on Power Apparatus and Systems"
+    doi: "10.1109/tpas.1980.319745"
+    url: "https://doi.org/10.1109/tpas.1980.319745"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Origin of the idea that customers should respond to system conditions through prices and automation, decades before demand response and transactive energy had names."
+  - id: borenstein2005long
+    title: "The Long-Run Efficiency of Real-Time Electricity Pricing"
+    authors: [Severin Borenstein]
+    year: 2005
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol26-no3-5"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol26-no3-5"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Separates efficiency gains from wealth transfers and shows that real-time retail pricing can deliver large long-run gains even at modest demand elasticity."
+  - id: albadi2008summary
+    title: "A summary of demand response in electricity markets"
+    authors: [M.H. Albadi, E.F. El-Saadany]
+    year: 2008
+    venue: "Electric Power Systems Research"
+    doi: "10.1016/j.epsr.2008.04.002"
+    url: "https://doi.org/10.1016/j.epsr.2008.04.002"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "The standard taxonomy of price-based and incentive-based demand response programs and their benefits."
+  - id: faruqui2010household
+    title: "Household response to dynamic pricing of electricity: a survey of 15 experiments"
+    authors: [Ahmad Faruqui, Sanem Sergici]
+    year: 2010
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-010-9127-y"
+    url: "https://doi.org/10.1007/s11149-010-9127-y"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Survey of 15 pricing experiments showing that households cut peak demand under time-varying rates, the evidence base cited in most rate design debates."
+  - id: chao2011demand
+    title: "Demand response in wholesale electricity markets: the choice of customer baseline"
+    authors: [Hung-po Chao]
+    year: 2011
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-010-9135-y"
+    url: "https://doi.org/10.1007/s11149-010-9135-y"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Shows that wholesale demand response hinges on the customer baseline, and that administrative baselines invite gaming and, with full LMP payment, double-payment incentives, the crux of the Order 745 dispute."
+  - id: callaway2009tapping
+    title: "Tapping the energy storage potential in electric loads to deliver load following and regulation, with application to wind energy"
+    authors: [Duncan S. Callaway]
+    year: 2009
+    venue: "Energy Conversion and Management"
+    doi: "10.1016/j.enconman.2008.12.012"
+    url: "https://doi.org/10.1016/j.enconman.2008.12.012"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Shows that aggregated thermostatic loads can be controlled to follow fast renewable fluctuations, the starting point for treating load as a virtual battery."
+  - id: pudjianto2007virtual
+    title: "Virtual power plant and system integration of distributed energy resources"
+    authors: [D. Pudjianto, C. Ramsay, G. Strbac]
+    year: 2007
+    venue: "IET Renewable Power Generation"
+    doi: "10.1049/iet-rpg:20060023"
+    url: "https://doi.org/10.1049/iet-rpg:20060023"
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Defines the virtual power plant as the vehicle for integrating distributed resources into power systems, and the distinction between commercial and technical VPPs."
+  - id: naval2021virtual
+    title: "Virtual power plant models and electricity markets - A review"
+    authors: [Natalia Naval, Jose M. Yusta]
+    year: 2021
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2021.111393"
+    url: "https://doi.org/10.1016/j.rser.2021.111393"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Review of VPP models and how aggregated resources operate in electricity markets, and a good entry point to that literature."
+  - id: burger2017review
+    title: "A review of the value of aggregators in electricity systems"
+    authors: [Scott Burger, Jose Pablo Chaves-Ávila, Carlos Batlle, Ignacio J. Pérez-Arriaga]
+    year: 2017
+    venue: "Renewable and Sustainable Energy Reviews"
+    doi: "10.1016/j.rser.2017.04.014"
+    url: "https://doi.org/10.1016/j.rser.2017.04.014"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Sorts aggregator value into fundamental, transitory and opportunistic, the clearest test for which aggregator business models survive market reform."
+  - id: burger2019why
+    title: "Why Distributed?: A Critical Review of the Tradeoffs Between Centralized and Decentralized Resources"
+    authors: [Scott P. Burger, Jesse D. Jenkins, Samuel C. Huntington, Ignacio J. Perez-Arriaga]
+    year: 2019
+    venue: "IEEE Power and Energy Magazine"
+    doi: "10.1109/mpe.2018.2885203"
+    url: "https://doi.org/10.1109/mpe.2018.2885203"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Weighs lost economies of scale against locational value to ask when distributed resources beat centralized ones, a useful corrective to blanket claims for DERs."
+  - id: sakti2018review
+    title: "Review of wholesale markets and regulations for advanced energy storage services in the United States: Current status and path forward"
+    authors: [Apurba Sakti, Audun Botterud, Francis O’Sullivan]
+    year: 2018
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2018.06.001"
+    url: "https://doi.org/10.1016/j.enpol.2018.06.001"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Reviews US wholesale market rules for advanced storage services and the path forward, a snapshot of the regime around Order 841."
+  - id: chen2024wholesale
+    title: "Wholesale Market Participation of DERAs: DSO-DERA-ISO Coordination"
+    authors: [Cong Chen, Subhonmesh Bose, Timothy D. Mount, Lang Tong]
+    year: 2024
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2024.3352003"
+    url: "https://doi.org/10.1109/tpwrs.2024.3352003"
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Proposes a forward auction for allocating distribution network access to DER aggregators, giving operating envelopes that let them join ISO markets without real-time DSO intervention, a concrete answer to the coordination problem Order 2222 raises."
+  - id: wierman2014opportunities
+    title: "Opportunities and challenges for data center demand response"
+    authors: [Adam Wierman, Zhenhua Liu, Iris Liu, Hamed Mohsenian-Rad]
+    year: 2014
+    venue: "International Green Computing Conference"
+    doi: "10.1109/igcc.2014.7039172"
+    url: "https://doi.org/10.1109/igcc.2014.7039172"
+    importance: core
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Early survey of data center demand response, framing the opportunities and obstacles now central to the flexible load debate."
+  - id: radovanovic2023carbon
+    title: "Carbon-Aware Computing for Datacenters"
+    authors: [Ana Radovanović, Ross Koningstein, Ian Schneider, Bokan Chen, Alexandre Duarte, Binz Roy, Diyue Xiao, Maya Haridasan, Patrick Hung, Nick Care, Saurav Talukdar, Eric Mullen, Kendal Smith, MariEllen Cottman, Walfredo Cirne]
+    year: 2023
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2022.3173250"
+    url: "https://doi.org/10.1109/tpwrs.2022.3173250"
+    importance: core
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Documents Google's system for shifting flexible compute against grid carbon signals, an operating example of hyperscale load shifting."
+  - id: colangelo2025ai
+    title: "AI data centres as grid-interactive assets"
+    authors: [Philip Colangelo, Ayse K. Coskun, Jack Megrue, Ciaran Roberts, Shayan Sengupta, Varun Sivaram, Ethan Tiao, Aroon Vijaykar, Chris Williams, Daniel C. Wilson, Brandon Records, Zack MacFarland, Daniel Dreiling, Nathan Morey, Anuja Ratnayake, Baskar Vairamohan]
+    year: 2025
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-025-01927-1"
+    url: "https://doi.org/10.1038/s41560-025-01927-1"
+    importance: recent
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Field demonstration on a 256-GPU cluster in Phoenix that cut power 25% for 3 hours during peak demand through software alone, with AI service quality maintained."
+  - id: crozier2025potential
+    title: "The Potential of Data Center Energy Demand To Provide Grid Flexibility"
+    authors: [Constance Crozier, Matthew Liska]
+    year: 2025
+    venue: "Current Sustainable/Renewable Energy Reports"
+    doi: "10.1007/s40518-025-00258-9"
+    url: "https://doi.org/10.1007/s40518-025-00258-9"
+    importance: recent
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Review warning that the scale and cost of data center flexibility remain poorly understood, with real usage data suggesting centers rarely respond to price outside extreme events."
+  - id: knittel2025flexible
+    title: "Flexible Data Centers and the Grid: Lower Costs, Higher Emissions?"
+    authors: [Christopher Knittel, Juan Ramon Senga, Shen Wang]
+    year: 2025
+    venue: "NBER Working Paper 34065"
+    doi: "10.3386/w34065"
+    url: "https://doi.org/10.3386/w34065"
+    importance: recent
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Models the Mid-Atlantic, Texas and WECC and finds flexible data centers lower system costs in every scenario, while the emissions effect depends on whether renewable integration or baseload utilization dominates."
+reports:
+  - id: ferc-2020-order-2222
+    title: "Order No. 2222: Participation of Distributed Energy Resource Aggregations in Markets Operated by Regional Transmission Organizations and Independent System Operators"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2020
+    url: "https://www.govinfo.gov/content/pkg/FR-2020-10-21/pdf/2020-20973.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2020-10-21/pdf/2020-20973.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Requires RTOs and ISOs to let DER aggregations participate in their markets, with a minimum size of no more than 100 kW, the rule behind every regional compliance plan."
+  - id: ferc-2018-order-841
+    title: "Order No. 841: Electric Storage Participation in Markets Operated by Regional Transmission Organizations and Independent System Operators"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2018
+    url: "https://www.govinfo.gov/content/pkg/FR-2018-03-06/pdf/2018-03708.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2018-03-06/pdf/2018-03708.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "Requires each RTO and ISO to adopt a participation model for storage, the rule that opened energy, capacity and ancillary markets to batteries on their physical terms."
+  - id: ferc-2011-order-745
+    title: "Order No. 745: Demand Response Compensation in Organized Wholesale Energy Markets"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2011
+    url: "https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Pays demand response the full LMP when a net benefits test is met; the Supreme Court upheld FERC's authority over it in FERC v. EPSA (2016)."
+  # ferc.gov returned 403 to scripted fetches; URLs come from a WebSearch listing that showed the report cover.
+  - id: ferc-2025-demand-response-assessment
+    title: "2025 Assessment of Demand Response and Advanced Metering"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2025
+    url: "https://www.ferc.gov/reports-demand-response-and-advanced-metering"
+    pdf_url: "https://www.ferc.gov/sites/default/files/2025-12/25_Annual%20Assessment%20of%20Demand%20Response_1212.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Annual staff report required by the Energy Policy Act of 2005 tracking demand response and advanced metering, the long-running federal record."
+  # pdf_url stays null: the PDF path on this page still serves the July 2020 edition.
+  - id: eia-2026-battery-storage-market-trends
+    title: "Battery Storage in the United States: An Update on Market Trends"
+    publisher: "US Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/analysis/studies/electricity/batterystorage/"
+    pdf_url: null
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "EIA survey data on large-scale battery capacity by region and ownership, co-location, applications, installation costs and small-scale trends; the March 2026 release is web and spreadsheet only."
+  # liftoff.energy.gov does not resolve on this network; URL and figures come from a WebSearch listing.
+  - id: doe-2025-vpp-liftoff
+    title: "Pathways to Commercial Liftoff: Virtual Power Plants 2025 Update"
+    publisher: "US Department of Energy"
+    year: 2025
+    url: "https://liftoff.energy.gov/vpp/"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility]
+    why: "DOE's market assessment, putting North American VPPs at 33 GW against a target of 80 to 160 GW by 2030, enough to serve 10 to 20% of peak load."
+  - id: potomac-2026-ercot-som
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility, regional-markets]
+    why: "The market monitor's record of the ERCOT battery shift: over 17 GW and 31,500 MWh by end-2025, revenue per MW down 37% as ancillary prices fell, and average duration up from 1.67 to 1.83 hours as fleets move to arbitrage."
+  # caiso.com does not resolve on this network; URL and figures come from a WebSearch listing. A 2025 edition may exist.
+  - id: caiso-dmm-2025-battery-storage
+    title: "2024 Special Report on Battery Storage"
+    publisher: "California ISO Department of Market Monitoring"
+    year: 2025
+    url: "https://www.caiso.com/documents/2024-special-report-on-battery-storage-may-29-2025.pdf"
+    pdf_url: "https://www.caiso.com/documents/2024-special-report-on-battery-storage-may-29-2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility, regional-markets]
+    why: "The monitor's annual review of battery participation and performance in CAISO and the WEIM, covering a fleet that grew from about 500 MW in 2020 to 13,000 MW by December 2024."
+  - id: monitoring-analytics-2026-pjm-som-demand-response
+    title: "2025 State of the Market Report for PJM, Section 6: Demand Response"
+    publisher: "Monitoring Analytics"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec6.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "The PJM monitor's annual audit of demand response activity and revenue, arguing that current programs do not produce a functional demand side of the market."
+  - id: nrel-2025-battery-cost-projections
+    title: "Cost Projections for Utility-Scale Battery Storage: 2025 Update"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2025
+    url: "https://research-hub.nlr.gov/en/publications/cost-projections-for-utility-scale-battery-storage-2025-update/"
+    pdf_url: "https://docs.nlr.gov/docs/fy25osti/93281.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Literature-based cost and performance projections for utility-scale lithium-ion systems, focused on 4-hour duration, that feed the Annual Technology Baseline."
+  - id: nrel-2022-storage-futures
+    title: "Storage Futures Study: Key Learnings for the Coming Decades"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2022
+    url: "https://docs.nlr.gov/docs/fy22osti/81779.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy22osti/81779.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Synthesis of NREL's multi-volume study on how storage deployment could evolve on the US grid over the coming decades."
+  - id: nrel-2023-moving-beyond-4-hour
+    title: "Moving Beyond 4-Hour Li-Ion Batteries: Challenges and Opportunities for Long(er)-Duration Energy Storage"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2023
+    url: "https://docs.nlr.gov/docs/fy23osti/85878.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy23osti/85878.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Starts from the fact that more than 90% of new US storage through 2022 ran 4 hours or less, then examines the challenges and opportunities for longer durations."
+  - id: lbnl-2026-hybrid-power-plants
+    title: "Hybrid Power Plants: Status of Operating and Proposed Plants, Data Update: 2026 Edition"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2026
+    url: "https://emp.lbl.gov/hybrid"
+    pdf_url: "https://emp.lbl.gov/sites/default/files/2026-09/Hybrid_Plant_Tracking_2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Annual tracker of hybrid and co-located plants; the 2026 edition puts hybrids at 358 GW, or 48%, of active storage capacity in interconnection queues at the end of 2025."
+  # osti.gov timed out from this network; series and issue dates confirmed in Crossref (bimonthly, nearest cadence value used).
+  - id: pnnl-2026-ferc-2222-der-policy-report
+    title: "FERC 2222 & DER Policy and Implementation Report"
+    publisher: "Pacific Northwest National Laboratory"
+    year: 2026
+    url: "https://www.osti.gov/biblio/3362584"
+    pdf_url: null
+    cadence: monthly
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Recurring PNNL tracker of Order 2222 and DER policy implementation, with issues registered roughly every two months from May 2025 and March 2026 the latest found."
+  # osti.gov timed out from this network; record confirmed in Crossref and OpenAlex.
+  - id: lbnl-2025-vpp-profiles-inventory
+    title: "Virtual Power Plant Profiles and Inventory"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2025
+    url: "https://www.osti.gov/biblio/2502074"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Companion to LBNL's Insights into Scaling Virtual Power Plants, which draws on interviews with more than twenty VPP experts; this volume profiles and inventories VPPs."
+  - id: sandia-2015-electricity-storage-handbook
+    title: "DOE/EPRI Electricity Storage Handbook in Collaboration with NRECA"
+    publisher: "Sandia National Laboratories"
+    year: 2015
+    url: "https://www.sandia.gov/ess-ssl/publications/SAND2015-1002.pdf"
+    pdf_url: "https://www.sandia.gov/ess-ssl/publications/SAND2015-1002.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [storage-flexibility]
+    why: "The standard practitioner reference on grid services, storage technologies and how to evaluate a project."
+  - id: brattle-2023-real-reliability
+    title: "Real Reliability: The Value of Virtual Power"
+    publisher: "The Brattle Group"
+    year: 2023
+    url: "https://www.brattle.com/insights-events/publications/real-reliability-the-value-of-virtual-power/"
+    pdf_url: "https://www.brattle.com/wp-content/uploads/2023/04/Real-Reliability-The-Value-of-Virtual-Power_5.3.2023.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Finds the net cost of resource adequacy from a VPP is roughly 40 to 60% of the alternatives, implying $15 to $35 billion of savings from 60 GW over a decade."
+  - id: lazard-2026-lcoeplus
+    title: "Levelized Cost of Energy+ (LCOE+)"
+    publisher: "Lazard"
+    year: 2026
+    url: "https://www.lazard.com/research-insights/levelized-cost-of-energyplus-lcoeplus/"
+    pdf_url: "https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf"
+    cadence: annual
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Bank benchmark whose Levelized Cost of Storage section (version 11.0) shows utility-scale standalone storage costs rising in 2026, reversing the previous year's declines."
+  - id: cra-2025-ercot-value-stacking
+    title: "Energy and Ancillary Services Value Stacking in ERCOT"
+    publisher: "Charles River Associates"
+    year: 2025
+    url: "https://www.crai.com/insights-events/publications/energy-and-ancillary-services-value-stacking-in-ercot/"
+    pdf_url: "https://media.crai.com/wp-content/uploads/2025/08/14100602/CRA-whitepaper-Energy-and-ancillary-services-value-stacking-in-ERCOT-August-2025.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Compares three gas and three battery resources on historical ERCOT data, finding that batteries earn higher revenue but gas, with lower fixed costs, delivers more value overall and outperforms in sustained price spikes such as Winter Storm Uri."
+  - id: modo-2025-ercot-ancillary-services
+    title: "ERCOT: Ancillary Services are flooded, but still relevant to BESS revenues"
+    publisher: "Modo Energy"
+    year: 2025
+    url: "https://modoenergy.com/research/en/ercot-battery-energy-storage-ancillary-service-offers-volumes-prices-saturation-opportunities-engie-jupiter-power-hunt-energy"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Practitioner account of ancillary saturation: battery offer volumes nearly tripled in 2024, pushing clearing prices down, with value left only in certain hours and conditions."
+  - id: modo-2026-ercot-ader-pilot
+    title: "ERCOT's ADER pilot: how home batteries operate in the wholesale market"
+    publisher: "Modo Energy"
+    year: 2026
+    url: "https://modoenergy.com/research/en/ercot-ader-pilot-home-batteries-2026"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [storage-flexibility]
+    why: "Tracks ERCOT's aggregated DER pilot from 8 MW of discharge capacity in June 2025 to 171 MW in September 2026, useful because Order 2222 does not apply in ERCOT."
+  # The site returns an Anubis bot check to scripts; title and authors confirmed in the Crossref reference lists of colangelo2025ai and crozier2025potential.
+  - id: duke-2025-rethinking-load-growth
+    title: "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems"
+    publisher: "Nicholas Institute for Energy, Environment & Sustainability, Duke University"
+    year: 2025
+    url: "https://nicholasinstitute.duke.edu/publications/rethinking-load-growth"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "The reference analysis of how much new large load existing US systems could absorb if that load accepts limited curtailment, cited by both Colangelo et al. and Crozier and Liska."
+  - id: lumen-2024-scaling-up-crossing-bounds
+    title: "Scaling Up and Crossing Bounds: Energy Storage in California"
+    publisher: "Lumen Energy Strategy"
+    year: 2024
+    url: "https://lumenenergystrategy.com/energystorage.html"
+    pdf_url: "https://lumenenergystrategy.com/uploads/1/3/6/3/136375767/2024-05-01_lumen_scaling-up-and-crossing-bounds-reportfinal.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [storage-flexibility, regional-markets]
+    why: "CPUC-commissioned follow-up to the 2023 procurement study, showing what a scaled-up fleet means for California energy, ancillary and resource adequacy markets and how multiple-use applications can work."
+  - id: texas-2025-sb6
+    title: "Senate Bill 6, 89th Texas Legislature: Planning for, Interconnection and Operation of, and Costs Related to Providing Service for Certain Electrical Loads"
+    publisher: "Texas Legislature"
+    year: 2025
+    url: "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6"
+    pdf_url: "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00006F.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [storage-flexibility, demand-load-growth]
+    why: "Sets a default 75 MW threshold for large load standards in ERCOT and lets the grid operator direct large loads with backup generation to deploy it or curtail around energy emergencies, making flexibility a legal obligation in Texas."
+  - id: woodmac-2026-us-energy-storage-monitor
+    title: "US Energy Storage Monitor"
+    publisher: "Wood Mackenzie Power & Renewables and American Clean Power Association"
+    year: 2026
+    url: "https://www.woodmac.com/industry/power-and-renewables/us-energy-storage-monitor/"
+    pdf_url: null
+    cadence: quarterly
+    importance: core
+    pillars: [storage-flexibility]
+    why: "The quarterly US deployment count with pricing, policy and financing trends; the executive summary is free, the full report is paid, and Q3 2026 is the current issue."
+books:
+  - id: schmidt2023monetizing
+    title: "Monetizing Energy Storage: A Toolkit to Assess Future Cost and Value"
+    authors: [Oliver Schmidt, Iain Staffell]
+    year: 2023
+    publisher: "Oxford University Press"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "The full treatment of storage cost and value from the authors of the leading experience-curve work."
+  - id: sioshansi2020behind
+    title: "Behind and Beyond the Meter: Digitalization, Aggregation, Optimization, Monetization"
+    authors: [Fereidoon Sioshansi]
+    year: 2020
+    publisher: "Academic Press"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Edited volume on how behind-the-meter assets are digitized, aggregated and monetized, the commercial side of DERs and VPPs."
+  - id: sioshansi2021variable
+    title: "Variable Generation, Flexible Demand"
+    authors: [Fereidoon Sioshansi]
+    year: 2021
+    publisher: "Academic Press"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Edited volume on which demand is flexible and how it can be aggregated and delivered, including electric vehicles."
+  - id: baringo2020virtual
+    title: "Virtual Power Plants and Electricity Markets: Decision Making Under Uncertainty"
+    authors: [Luis Baringo, Morteza Rahimiyan]
+    year: 2020
+    publisher: "Springer"
+    importance: core
+    pillars: [storage-flexibility]
+    why: "Optimization text on how a VPP makes market decisions under uncertainty."
+  - id: sterner2019handbook
+    title: "Handbook of Energy Storage: Demand, Technologies, Integration"
+    authors: [Michael Sterner, Ingo Stadler]
+    year: 2019
+    publisher: "Springer"
+    importance: supporting
+    pillars: [storage-flexibility]
+    why: "Broad reference on storage demand, technologies and integration across energy sectors."
+  - id: letcher2022storing
+    title: "Storing Energy: With Special Reference to Renewable Energy Sources"
+    authors: [Trevor M. Letcher]
+    year: 2022
+    publisher: "Elsevier"
+    importance: supporting
+    pillars: [storage-flexibility]
+    why: "Edited survey of storage technologies for renewable integration, in its second edition."
+  - id: huggins2016energy
+    title: "Energy Storage: Fundamentals, Materials and Applications"
+    authors: [Robert Huggins]
+    year: 2016
+    publisher: "Springer"
+    importance: supporting
+    pillars: [storage-flexibility]
+    why: "Textbook on the physics and materials of storage, for readers who need the technology beneath the economics."
+  - id: belu2019energy
+    title: "Energy Storage, Grid Integration, Energy Economics, and the Environment"
+    authors: [Radian Belu]
+    year: 2019
+    publisher: "CRC Press"
+    importance: supporting
+    pillars: [storage-flexibility]
+    why: "Single-author text joining storage technology with grid integration and economics."
+datasets:
+  - id: eia-860
+    name: "Form EIA-860 Annual Electric Generator Data"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860/"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Plant-level generator inventory with a dedicated energy storage schedule covering power, energy and use cases; the base table for any US fleet analysis."
+  - id: eia-860m
+    name: "Form EIA-860M Preliminary Monthly Electric Generator Inventory"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia860m/"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Monthly status of operating and planned generators including batteries; the fastest public view of storage additions and the pipeline."
+  - id: eia-861
+    name: "Form EIA-861 Annual Electric Power Industry Report"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Utility-level files on demand response, dynamic pricing, advanced metering and net metering; the main public source for retail flexibility."
+  # ercot.com returned 403 to scripted fetches, so this product page is unconfirmed; developer.ercot.com resolves.
+  - id: ercot-60-day-sced-disclosure
+    name: "ERCOT 60-Day SCED Disclosure Reports (NP3-965-ER)"
+    publisher: "Electric Reliability Council of Texas"
+    url: "https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Resource-level offers and dispatch released after 60 days, used to study how batteries bid and earn in ERCOT."
+  # caiso.com does not resolve on this network; other shards list the same portal.
+  - id: caiso-oasis
+    name: "CAISO OASIS"
+    publisher: "California ISO"
+    url: "https://oasis.caiso.com/"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Prices, ancillary service awards, load and system data for CAISO; the raw material for California fleet analysis."
+  - id: lbnl-hybrid-power-plants
+    name: "Hybrid and Co-located Power Plants Data File"
+    publisher: "Lawrence Berkeley National Laboratory"
+    url: "https://emp.lbl.gov/hybrid"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Public data file through 2025 on operating and proposed hybrid plants, including storage capacity, energy and duration by configuration."
+  - id: pnnl-esgc-cost-performance
+    name: "Energy Storage Cost and Performance Database"
+    publisher: "Pacific Northwest National Laboratory"
+    url: "https://www.pnnl.gov/projects/esgc-cost-performance"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Cost and performance estimates across storage technologies, with a v2024 workbook; the last written report is the 2022 assessment, so use it for comparing lithium-ion with long-duration options."
+  - id: nrel-atb-battery-storage
+    name: "Annual Technology Baseline: Utility-Scale Battery Storage"
+    publisher: "National Laboratory of the Rockies (formerly NREL)"
+    url: "https://atb.nlr.gov/electricity/2025/utility-scale_battery_storage"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Battery cost and performance projections widely used as capacity expansion inputs; 2025 is the latest edition found online."
+  - id: epri-bess-failure-database
+    name: "BESS Failure Incident Database"
+    publisher: "Electric Power Research Institute"
+    url: "https://energystorage.epri.com/hub/public/en/failure-incident-database.html"
+    access: free
+    pillars: [storage-flexibility]
+    what: "Public log of battery energy storage failure incidents; the reference for safety trends."
+  - id: gridstatus
+    name: "Grid Status"
+    publisher: "Grid Status"
+    url: "https://www.gridstatus.io/"
+    access: api-key
+    pillars: [storage-flexibility]
+    what: "Normalized live and historical data across US ISOs through dashboards and an API, useful when raw ERCOT and CAISO portals are slow to work with."

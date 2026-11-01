@@ -1,0 +1,848 @@
+concepts:
+  # Coal product and quality
+  - name: Thermal Coal
+    aliases: [steam coal]
+    definition: "Coal burned for its heat, mainly to raise steam in power plant boilers."
+  - name: Metallurgical Coal
+    aliases: [met coal, coking coal]
+    definition: "Coal with the coking properties needed to make coke for blast furnace steelmaking."
+  - name: Coal Rank
+    aliases: [rank of coal]
+    definition: "The classification of coal by carbon content and heat value, from lignite through subbituminous and bituminous to anthracite."
+  - name: Bituminous Coal
+    aliases: [bituminous]
+    definition: "High-heat coal mined mainly in Appalachia and the Illinois Basin, which averaged 86.72 USD per short ton in 2024."
+  - name: Subbituminous Coal
+    aliases: [subbituminous]
+    definition: "Lower-heat, low-sulfur coal, typified by the 8,800 Btu/lb Powder River Basin benchmark, which averaged 18.06 USD per short ton in 2024."
+  - name: Lignite
+    aliases: [brown coal]
+    definition: "The lowest rank of coal, with low heat content that makes it uneconomic to ship far."
+  - name: Coal Heat Content
+    aliases: [Btu per pound, Btu/lb, calorific value]
+    definition: "The energy in a unit of coal, in Btu per pound in the US, which sets how many tons a plant burns per MWh."
+  - name: Coal Sulfur Content
+    aliases: [SO2 content, lb SO2/MMBtu]
+    definition: "The sulfur dioxide a coal releases per MMBtu burned, which decides which plants can burn it and with what scrubbing."
+  - name: Short Ton
+    aliases: [MMst, million short tons]
+    definition: "The US coal unit of 2,000 pounds, about 0.907 of a metric tonne."
+  # Coal mining and supply
+  - name: Longwall Mining
+    aliases: [longwall]
+    definition: "Underground mining in which a shearer cuts long panels of coal under powered roof supports, and the roof collapses behind them."
+  - name: Surface Coal Mining
+    aliases: [strip mining, open-pit coal mining]
+    definition: "Mining that removes overburden to reach coal near the surface, the dominant method in the Powder River Basin."
+  - name: Coal Mine Productivity
+    aliases: [tons per miner hour, miner productivity]
+    definition: "Coal output per labor hour, which EIA forecasts falling from 6.27 to 5.76 tons per hour in 2026."
+  - name: Coal Productive Capacity
+    aliases: [productive capacity]
+    definition: "The most coal a mine can produce in a year with its existing equipment and workforce, as reported to EIA."
+  - name: Coal Supply Agreement
+    aliases: [coal contract]
+    definition: "A bilateral contract setting the tons, quality, price and delivery terms between a coal producer and a buyer."
+  - name: Committed and Priced Coal Sales
+    aliases: [committed and priced tons, priced tons]
+    definition: "Future coal volumes already sold at a fixed price, which show how much of a producer's next-year revenue is locked in."
+  - name: Prompt Quarter Coal Price
+    aliases: [prompt quarter]
+    definition: "A spot coal price for delivery in the quarter after the current one, the basis of EIA's weekly benchmarks."
+  - name: Federal Coal Lease
+    aliases: [lease by application, LBA, federal lease sale]
+    definition: "A competitively sold right to mine federal coal, issued by the Bureau of Land Management under the Mineral Leasing Act."
+  - name: Federal Coal Royalty
+    aliases: [coal royalty]
+    definition: "The share of coal value paid to the government on federal leases, cut from 12.5% to no more than 7% through Sept. 30, 2034."
+  - name: Maximum Economic Recovery
+    aliases: []
+    definition: "The BLM standard requiring a federal coal lease to be mined so that the most coal economically recoverable is produced."
+  - name: Fair Market Value of Federal Coal
+    aliases: [federal coal fair market value]
+    definition: "The minimum value a bid must meet before the government may accept it for a federal coal lease."
+  # Delivery and stocks
+  - name: Delivered Coal Price
+    aliases: [delivered cost of coal, cost of coal to utilities]
+    definition: "The cost of coal at the plant gate in USD per MMBtu, combining mine price, freight and heat content."
+  - name: Coal Transportation Cost
+    aliases: [coal freight, coal rail rate]
+    definition: "The cost of moving coal from mine to plant by rail, barge or truck, which averaged 17.55 USD per ton to the power sector in 2024."
+  - name: Captive Rail Shipper
+    aliases: [captive shipper, captive rail]
+    definition: "A plant or mine served by only one railroad, which leaves it little leverage over freight rates."
+  - name: Mine-Mouth Plant
+    aliases: [mine-mouth generation]
+    definition: "A coal plant built next to its mine, which avoids most freight cost and usually burns low-value coal."
+  - name: Coal Stockpile
+    aliases: [coal stocks, coal inventory, coal pile]
+    definition: "The coal held at a plant or mine, which builds in fall and spring and draws in peak seasons."
+  - name: Days of Burn
+    aliases: [days of coal supply]
+    definition: "Coal stocks divided by the daily burn rate, the standard measure of how long a pile would last."
+  # Dispatch, retirement and stay-open orders
+  - name: Heat Rate
+    aliases: [Btu/kWh, tested heat rate]
+    definition: "The fuel energy a plant burns per unit of electricity, in Btu per kWh or MMBtu per MWh."
+  - name: Dark Spread
+    aliases: [clean dark spread]
+    definition: "The power price minus heat rate times coal price, a coal plant's gross fuel margin."
+  - name: Coal-Gas Switching
+    aliases: [fuel switching, gas-coal switching, coal-to-gas switching, switch price]
+    definition: "The shift in dispatch between coal and gas units as their relative fuel costs cross."
+  - name: Going-Forward Margin
+    aliases: [going-forward test, retire or retain test]
+    definition: "Expected energy margin plus capacity revenue minus avoidable fixed cost, the test of whether a plant is worth keeping open."
+  - name: Planned Coal Retirement
+    aliases: [coal retirement, planned retirement]
+    definition: "A retirement an owner has reported to EIA, usually after state and RTO review, which can be delayed or cancelled."
+  - name: Stay-Open Order
+    aliases: [202(c) stay-open order, retirement deferral order, retention order]
+    definition: "A DOE emergency order under Federal Power Act section 202(c) that keeps a plant available past its planned retirement date."
+  - name: Net Compliance Cost
+    aliases: [202(c) net cost, net cost of compliance]
+    definition: "An owner's cost of complying with a stay-open order minus its market revenue, which is the amount it seeks to recover."
+  - name: Section 202(c) Cost Allocation
+    aliases: [202(c) cost allocation, emergency order cost allocation]
+    definition: "FERC's assignment of a stay-open order's net cost to load, which follows the region named in DOE's rationale."
+  - name: Presidential Clean Air Act Exemption
+    aliases: [regulatory relief proclamation, presidential exemption]
+    definition: "A presidential proclamation that temporarily relieves named stationary sources from a Clean Air Act standard."
+  # Seaborne and metallurgical markets
+  - name: Seaborne Coal Market
+    aliases: [seaborne coal, seaborne thermal coal]
+    definition: "The international trade in coal by ship, priced at ports such as Newcastle and Richards Bay rather than by US rail economics."
+  - name: Coal Export Terminal
+    aliases: [coal terminal]
+    definition: "A port facility that moves coal from rail to ship, a capacity constraint on how much US coal can reach the seaborne market."
+  - name: Metallurgical Coal Price Realization
+    aliases: [PLV realization, index realization]
+    definition: "What a met coal producer actually earns as a share of the headline index, which fell to 66% of PLV at Warrior in Q2 2026."
+  - name: Second-Tier Metallurgical Coal
+    aliases: [second-tier met coal, second tier relativities]
+    definition: "Met coal of lower coking quality that prices at a discount, or relativity, to the premium hard coking coal index."
+  - name: Hot Metal Output
+    aliases: [hot metal, blast furnace iron output]
+    definition: "Iron produced by blast furnaces, the main physical driver of metallurgical coal demand."
+  - name: Metallurgical Coke
+    aliases: [met coke]
+    definition: "The carbon fuel and reductant made by baking met coal, charged into blast furnaces."
+  # Nuclear fuel chain
+  - name: Nuclear Fuel Cycle
+    aliases: [fuel cycle]
+    definition: "The full chain of steps that takes uranium from the mine through a reactor to storage or disposal."
+  - name: Front End of the Fuel Cycle
+    aliases: [fuel cycle front end]
+    definition: "The steps before irradiation: mining, conversion, enrichment and fabrication."
+  - name: Back End of the Fuel Cycle
+    aliases: [fuel cycle back end]
+    definition: "The steps after irradiation: storage, transport, reprocessing and disposal of used fuel."
+  - name: Uranium Ore Concentrate
+    aliases: [U3O8, yellowcake, UOC, uranium concentrate]
+    definition: "Milled uranium oxide, the product that miners sell and that uranium prices quote in USD per pound."
+  - name: In Situ Recovery
+    aliases: [ISR, in situ leaching, ISL]
+    definition: "Mining that dissolves uranium in place with circulated solutions and pumps it to the surface, used for over 55% of world output."
+  - name: Uranium Conversion
+    aliases: [UF6 conversion]
+    definition: "The chemical step that turns uranium concentrate into uranium hexafluoride, sold in USD per kgU."
+  - name: Uranium Hexafluoride
+    aliases: [UF6]
+    definition: "The uranium compound fed to enrichers, used because it becomes a gas at low temperature."
+  - name: Uranium Enrichment
+    aliases: [enrichment]
+    definition: "Raising the U-235 share of uranium from about 0.7% to reactor levels, sold in separative work units."
+  - name: Separative Work Unit
+    aliases: [SWU, separative work]
+    definition: "The measure of effort needed to separate U-235 from U-238, which depends on feed, product and tails assays."
+  - name: Tails Assay
+    aliases: [enrichment tails assay]
+    definition: "The U-235 fraction left in the depleted stream, a choice that trades uranium feed against separative work."
+  - name: Depleted Uranium Tails
+    aliases: [DUF6, tails stock, depleted uranium]
+    definition: "The uranium hexafluoride left after enrichment, stored in cylinders and now a feedstock for re-enrichment."
+  - name: Tails Re-Enrichment
+    aliases: [re-enrichment, high-assay tails]
+    definition: "Enriching depleted tails back to natural grade, which yields material that competes with mined uranium."
+  - name: Overfeeding
+    aliases: [underfeeding]
+    definition: "Running an enricher at higher tails so that it uses more uranium and less separative work, which makes sense when SWU is dear."
+  - name: Gas Centrifuge Enrichment
+    aliases: [centrifuge enrichment, gas centrifuge]
+    definition: "Enrichment by spinning UF6 gas through linked centrifuges, the only commercial method in use today."
+  - name: Laser Enrichment
+    aliases: [SILEX, CRISLA, laser isotope separation]
+    definition: "Enrichment that uses tuned lasers to separate uranium isotopes, unproven at commercial scale as of 2026."
+  - name: Low-Enriched Uranium
+    aliases: [LEU]
+    definition: "Uranium enriched up to 5% U-235, the standard fuel for today's reactors."
+  - name: Low-Enriched Uranium Plus
+    aliases: [LEU+, LEU Plus, higher-enriched LEU]
+    definition: "Uranium enriched above 5% and up to about 10% U-235, intended for longer fuel cycles in existing reactors."
+  - name: High-Assay Low-Enriched Uranium
+    aliases: [HALEU]
+    definition: "Uranium enriched above 5% and below 20% U-235, required by many advanced reactor designs."
+  - name: Enriched Uranium Product
+    aliases: [EUP]
+    definition: "Uranium sold with its enrichment already included, as opposed to enrichment bought alone."
+  - name: Separative Work Unit Contract
+    aliases: [SWU contract, SWU-only contract]
+    definition: "An enrichment deal in which the buyer supplies the natural uranium feed and pays only for the separative work."
+  - name: Deconversion
+    aliases: [HALEU deconversion]
+    definition: "Turning enriched UF6 back into a solid oxide or metal so that it can be fabricated into fuel."
+  - name: Nuclear Fuel Fabrication
+    aliases: [fuel fabrication]
+    definition: "Making enriched uranium into pellets, rods and assemblies built to a specific reactor design."
+  - name: Tristructural Isotropic Fuel
+    aliases: [TRISO, TRISO fuel]
+    definition: "Fuel made of coated uranium particles, used in several high-temperature advanced reactor designs."
+  - name: Fuel Burnup
+    aliases: [burnup, MWd/t]
+    definition: "The thermal energy extracted per tonne of fuel, which converts a fuel price per kg into a cost per MWh."
+  - name: Refueling Outage
+    aliases: [fuel reload]
+    definition: "A planned reactor shutdown to replace part of the core, which sets the timing of a utility's fuel deliveries."
+  - name: Unobligated Uranium
+    aliases: [unobligated fuel]
+    definition: "Uranium that carries no foreign-government restrictions on its use, which US defense needs require."
+  # Uranium and fuel markets
+  - name: Uranium Spot Price
+    aliases: [spot U3O8, spot uranium price]
+    definition: "An assessed price for near-term uranium delivery, published by UxC and TradeTech from private deals and offers."
+  - name: Long-Term Uranium Price
+    aliases: [term uranium price]
+    definition: "An assessed price for deliveries starting more than two years out, which stood at 96.50 USD/lb at Sept. 30, 2026."
+  - name: Base-Escalated Contract
+    aliases: [base-escalated pricing]
+    definition: "A long-term fuel contract with a base price raised by an inflation index, so it ignores later market moves."
+  - name: Market-Related Contract
+    aliases: [market-related pricing]
+    definition: "A long-term fuel contract priced off a market reference at delivery, often within a floor and ceiling."
+  - name: Uranium Contract Cover
+    aliases: [covered requirements]
+    definition: "The share of a utility's future uranium needs already under contract, about 48% for US owners for 2026-2035 at end-2025."
+  - name: Unfilled Uranium Requirement
+    aliases: [unfilled requirements, uncovered requirements]
+    definition: "Future reactor uranium needs not yet under contract, which stood at 186 Mlb for US owners at end-2025."
+  - name: Uranium Contracting Cycle
+    aliases: [term contracting]
+    definition: "The multi-year swing in utility long-term buying that drives producer investment and the term price."
+  - name: Book Transfer
+    aliases: [book transfer delivery, UF6 book transfer]
+    definition: "Delivering uranium by changing ownership on a converter's or enricher's accounts, with no physical shipment."
+  - name: Secondary Uranium Supply
+    aliases: [secondary uranium]
+    definition: "Uranium from inventories, downblending, tails or recycling rather than from new mine production."
+  - name: Physical Uranium Fund
+    aliases: [physical uranium trust, uranium holding vehicle]
+    definition: "An investment vehicle that holds uranium for investors and buys in the spot market when it can raise capital."
+  - name: Discount to Net Asset Value
+    aliases: [NAV discount, premium to NAV]
+    definition: "The gap between a fund's market price and the value of its holdings, which governs whether it can issue units accretively."
+  - name: Russian Low-Enriched Uranium Waiver
+    aliases: [Russian LEU waiver, DOE waiver]
+    definition: "A capped DOE exemption allowing Russian LEU imports under the 2024 ban, available only until Jan. 1, 2028."
+  - name: Strategic Uranium Reserve
+    aliases: [domestic uranium reserve, national uranium reserve]
+    definition: "A government-held uranium stock meant to support domestic producers and supply security."
+  - name: Contingent Backlog
+    aliases: [contingent LEU sales]
+    definition: "Booked sales that depend on a seller building capacity, about 3.0 billion USD of Centrus's 3.7 billion USD backlog."
+  - name: Milestone-Based Enrichment Award
+    aliases: [DOE task order, milestone award]
+    definition: "Federal enrichment funding paid as a project reaches set milestones rather than up front."
+  - name: Nuclear Power Uprate
+    aliases: [power uprate, nuclear uprate]
+    definition: "An NRC-approved increase in the licensed output of an existing reactor."
+  - name: Nuclear Plant Restart
+    aliases: [reactor restart]
+    definition: "Returning a shut-down reactor to service, which requires NRC approvals, refurbishment and fuel reload."
+  # Back end
+  - name: Spent Nuclear Fuel
+    aliases: [used fuel, SNF, used nuclear fuel]
+    definition: "Fuel removed from a reactor after irradiation, of which about 95,000 tonnes sit in the US."
+  - name: Spent Fuel Pool
+    aliases: [wet storage, fuel pool]
+    definition: "A water-filled basin at a reactor that cools used fuel after discharge."
+  - name: Dry Cask Storage
+    aliases: [dry storage, ISFSI, independent spent fuel storage installation]
+    definition: "Storing cooled used fuel in sealed casks on site, which holds about 56% of US used fuel."
+  - name: Consolidated Interim Storage
+    aliases: [interim storage, away-from-reactor storage, CISF]
+    definition: "Moving used fuel from reactor sites to a central facility pending disposal, which has not been built in the US."
+  - name: Deep Geological Repository
+    aliases: [geologic repository]
+    definition: "A permanent underground disposal site for high-level waste, which US law assigned to Yucca Mountain in 1987."
+  - name: Nuclear Fuel Reprocessing
+    aliases: [reprocessing, fuel recycling]
+    definition: "Chemically separating usable uranium and plutonium from used fuel to make new fuel."
+  - name: Standard Contract for Spent Fuel
+    aliases: [DOE standard contract]
+    definition: "The agreement under which each utility paid DOE a fee and DOE undertook to begin removing used fuel by 1998."
+  - name: Nuclear Waste Fee
+    aliases: [waste fee, 0.1 cent per kWh fee]
+    definition: "The 0.1 cent per kWh charge on nuclear generation that built the Nuclear Waste Fund."
+  - name: Partial Breach Damages
+    aliases: [spent fuel damages, utility damages]
+    definition: "Court-awarded payments to utilities for storage costs caused by DOE missing its 1998 pickup date."
+  - name: Nuclear Lifecycle Innovation Campus
+    aliases: [lifecycle campus, nuclear campus]
+    definition: "A proposed DOE site that would co-locate fuel fabrication, enrichment, reprocessing and waste disposition."
+  - name: Surplus Plutonium Disposition
+    aliases: [surplus plutonium]
+    definition: "Disposing of or reusing weapons-program plutonium, which DOE offered in 2025 as a feedstock for advanced reactor fuel."
+
+entities:
+  # Basins, benchmarks and markets
+  - name: Powder River Basin
+    kind: market
+    aliases: [PRB]
+    note: "Largest US coal basin, low in heat and sulfur, with spot near 0.83 USD/MMBtu and freight that can exceed the coal."
+  - name: Central Appalachia
+    kind: market
+    aliases: [Central Appalachian Basin]
+    note: "EIA's 12,500 Btu benchmark, the priciest US thermal grade at 87 USD/st in Oct. 2026."
+  - name: Northern Appalachia
+    kind: market
+    aliases: [NAPP]
+    note: "EIA's 13,000 Btu benchmark and the high-heat supply for mid-Atlantic plants and exports."
+  - name: Illinois Basin
+    kind: market
+    aliases: [ILB]
+    note: "High-sulfur, low-cost basin that earns margin at scrubbed plants, and Alliance's main base."
+  - name: Uinta Basin
+    kind: market
+    aliases: [Uinta]
+    note: "Western basin whose EIA spot series stopped in April 2024, so the 25.30 USD/st quote is stale."
+  - name: Athabasca Basin
+    kind: market
+    aliases: [Athabasca]
+    note: "Canadian high-grade uranium district behind Canada's 24% share of 2024 world mine supply."
+  - name: Newcastle Thermal Coal Benchmark
+    kind: market
+    aliases: [Newcastle, Newcastle coal]
+    note: "Asia's FOB thermal coal benchmark at 6,000 kcal/kg, which averaged 147.1 USD/mt in Sept. 2026."
+  - name: Richards Bay Coal Benchmark
+    kind: market
+    aliases: [API4, API 4, Richards Bay]
+    note: "South African FOB thermal benchmark, 98.2 USD/mt in Sept. 2026, a relevant marker for Turkish importers."
+  - name: API2 Coal Benchmark
+    kind: market
+    aliases: [API2, API 2]
+    note: "Northwest Europe delivered thermal coal benchmark, with no free primary series in these sources."
+  - name: Platts Premium Low-Vol Index
+    kind: market
+    aliases: [PLV, Platts PLV]
+    note: "Australian met coal index that producers quote their realizations against."
+  - name: Ux U3O8 Price
+    kind: market
+    aliases: [Ux spot price, UxC spot price]
+    note: "UxC's uranium spot indicator and one of two assessments behind Cameco's published average."
+  - name: Lambert Point Coal Terminal
+    kind: market
+    aliases: [Lambert Point]
+    note: "Norfolk terminal that handled about 58% of US met coal exports over 2021-2025."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "RTO hosting Campbell, Schahfer and Culley, and the region where stay-open costs get allocated."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "RTO tied to Craig and one of the regions FERC ruled TransAlta could not charge for Centralia."
+  - name: MISO North and Central
+    kind: market
+    aliases: [MISO North, MISO Central]
+    note: "The footprint FERC named for sharing Campbell's cost, which reaches Illinois and Minnesota load."
+  # Agencies
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy, Energy Department]
+    note: "Issues 202(c) orders, funds new enrichers and grants Russian LEU waivers."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Decides who pays for stay-open orders, including Schedule 55 and the Centralia allocation."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Publishes the core public data: STEO, Quarterly Coal Report, UMAR and DUPR."
+  - name: Nuclear Regulatory Commission
+    kind: agency
+    aliases: [NRC]
+    note: "Licenses enrichers, fabricators and storage sites, with GLE and Orano decisions due in 2026-2027."
+  - name: Environmental Protection Agency
+    kind: agency
+    aliases: [EPA]
+    note: "Repealed the 2024 MATS amendments and most of the Carbon Pollution Standards."
+  - name: Bureau of Land Management
+    kind: agency
+    aliases: [BLM]
+    note: "Runs federal coal lease sales, three of which failed in October 2025."
+  - name: Surface Transportation Board
+    kind: agency
+    aliases: [STB]
+    note: "Rail regulator reviewing the Union Pacific and Norfolk Southern merger."
+  - name: Mine Safety and Health Administration
+    kind: agency
+    aliases: [MSHA]
+    note: "Federal mine safety regulator whose orders can halt production."
+  - name: National Nuclear Security Administration
+    kind: agency
+    aliases: [NNSA]
+    note: "Needs US-technology enrichment and unobligated uranium for defense uses."
+  - name: Office of Cybersecurity, Energy Security, and Emergency Response
+    kind: agency
+    aliases: [CESER]
+    note: "DOE office whose news page is where 202(c) orders appear first."
+  - name: Tennessee Valley Authority
+    kind: agency
+    aliases: [TVA]
+    note: "Reversed Cumberland and Kingston retirements in a Feb. 2026 supplemental EIS."
+  # Coal producers, carriers and plant owners
+  - name: Peabody Energy
+    kind: company
+    aliases: [Peabody]
+    note: "Largest PRB producer, with Q2 2026 revenue of 13.63 USD/ton against 14.06 USD/ton cost."
+  - name: Core Natural Resources
+    kind: company
+    aliases: [Core Natural]
+    note: "Product of the January 2025 CONSOL and Arch merger, with PRB, met and export terminal positions."
+  - name: Alliance Resource Partners
+    kind: company
+    aliases: [ARLP]
+    note: "Illinois Basin and Appalachian producer with 31.7 million tons priced for 2027."
+  - name: Alpha Metallurgical Resources
+    kind: company
+    aliases: [Alpha Met]
+    note: "Met producer whose preliminary Q3 2026 margin was about 14 USD/t."
+  - name: Warrior Met Coal
+    kind: company
+    aliases: [Warrior Met]
+    note: "Alabama met producer ramping Blue Creek, with 2026 guidance of 13.0 to 14.0 Mst."
+  - name: Navajo Transitional Energy Company
+    kind: company
+    aliases: [NTEC]
+    note: "Sole bidder at Spring Creek, rejected at about a tenth of a cent per ton."
+  - name: Ramaco Resources
+    kind: company
+    aliases: [Ramaco]
+    note: "Subject of the only 2026 federal lease-by-application hearing notice found, in West Virginia."
+  - name: BNSF Railway
+    kind: company
+    aliases: [BNSF]
+    note: "Main western coal carrier, and an opponent of the UP-NS merger."
+  - name: Union Pacific
+    kind: company
+    aliases: [Union Pacific Railroad]
+    note: "Western carrier seeking an 85 billion USD merger with Norfolk Southern."
+  - name: Norfolk Southern
+    kind: company
+    aliases: [Norfolk Southern Railway]
+    note: "Eastern carrier in the merger under STB review, with final briefs due May 28, 2027."
+  - name: Consumers Energy
+    kind: company
+    aliases: [CMS Energy]
+    note: "Majority owner of Campbell, seeking 303 million USD net through Sept. 30, 2026, per its parent's 10-Q."
+  - name: Northern Indiana Public Service Company
+    kind: company
+    aliases: [NIPSCO]
+    note: "Schahfer owner with 141.4 million USD deferred at Sept. 30, 2026."
+  - name: NiSource
+    kind: company
+    aliases: [NiSource Inc.]
+    note: "NIPSCO's parent, whose 10-Q reports Schahfer costs and billing conditions."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "Culley 2 owner, which asked DOE not to renew and called the unit unreliable and unnecessary."
+  - name: TransAlta
+    kind: company
+    aliases: [TransAlta Corporation]
+    note: "Centralia owner whose 19.9 million USD recovery plan FERC rejected as too broad."
+  - name: Tri-State Generation and Transmission Association
+    kind: company
+    aliases: [Tri-State]
+    note: "Lead owner of Craig 1, where two co-op owners petitioned DOE to reconsider."
+  - name: Orlando Utilities Commission
+    kind: company
+    aliases: [OUC]
+    note: "Municipal owner of Stanton 1, ordered to keep it available from June 2026."
+  # Uranium, conversion, enrichment and fuel suppliers
+  - name: Cameco
+    kind: company
+    aliases: [Cameco Corporation]
+    note: "Leading Western uranium producer, ConverDyn rival and GLE's exclusive offtaker."
+  - name: Kazatomprom
+    kind: company
+    aliases: [KAP, NAC Kazatomprom]
+    note: "World's largest producer at 12,463 tU in 2024, with TQZ acid supply a key 2027 risk."
+  - name: Orano
+    kind: company
+    aliases: [Orano Federal Services]
+    note: "French fuel cycle group building Project Ike, with Malvési disruptions cutting 2026 UF6 output."
+  - name: Uranium One
+    kind: company
+    aliases: []
+    note: "Rosatom-linked miner and the fourth-largest producer in 2024 at 5,829 tU."
+  - name: China General Nuclear
+    kind: company
+    aliases: [CGN]
+    note: "Chinese group and the fifth-largest uranium producer in 2024 at 5,761 tU."
+  - name: Navoiyuran
+    kind: company
+    aliases: [Navoi]
+    note: "Uzbek producer at 4,000 tU in 2024, and Uzbekistan supplied 7% of US deliveries in 2025."
+  - name: Energy Fuels
+    kind: company
+    aliases: [Energy Fuels Inc.]
+    note: "US producer whose Pinyon Plain run yielded about 2.3 Mlb at about 23 USD/lb recovered."
+  - name: Uranium Energy Corp
+    kind: company
+    aliases: [UEC]
+    note: "Self-described 100% unhedged US producer, also pursuing refining and conversion."
+  - name: Ur-Energy
+    kind: company
+    aliases: [URG]
+    note: "Lost Creek producer whose 66.85 USD/lb Q2 2026 sale shows the contract lag."
+  - name: enCore Energy
+    kind: company
+    aliases: [enCore]
+    note: "US in situ recovery producer."
+  - name: Sprott Physical Uranium Trust
+    kind: company
+    aliases: [SPUT]
+    note: "Largest uranium holding vehicle at 81.4 Mlb on June 30, 2026, whose buying moves spot."
+  - name: Yellow Cake plc
+    kind: company
+    aliases: [Yellow Cake]
+    note: "Holds 24.37 Mlb, with a framework to buy from Kazatomprom through 2027."
+  - name: ConverDyn
+    kind: company
+    aliases: [Metropolis Works]
+    note: "Sells conversion from Metropolis, Illinois, the only US plant."
+  - name: Solstice Advanced Materials
+    kind: company
+    aliases: []
+    note: "Owns 50% of ConverDyn, and agreed in July 2026 to merge with Element Solutions."
+  - name: General Atomics
+    kind: company
+    aliases: []
+    note: "ConverDyn partner whose affiliate was owed 73 million USD of accrued standby costs at June 30, 2026."
+  - name: Urenco
+    kind: company
+    aliases: [Urenco USA, Louisiana Energy Services, LES]
+    note: "Runs the only US commercial LEU plant at Eunice, New Mexico, at 4.3 million SWU/yr."
+  - name: Centrus Energy
+    kind: company
+    aliases: [Centrus, American Centrifuge Operating, USEC]
+    note: "Resells mostly TENEX SWU today and is building HALEU cascades at Piketon, Ohio."
+  - name: TENEX
+    kind: company
+    aliases: [Techsnabexport]
+    note: "Rosatom's export arm and supplier of over half of Centrus's LEU deliveries through 2027."
+  - name: Rosatom
+    kind: company
+    aliases: [Rusatom, Russian state nuclear corporation]
+    note: "Holds 43% of world enrichment capacity and supplies Akkuyu's fuel."
+  - name: General Matter
+    kind: company
+    aliases: []
+    note: "HALEU entrant at Paducah with a 900 million USD DOE award and a first NRC application in Sept. 2026."
+  - name: Global Laser Enrichment
+    kind: company
+    aliases: [GLE, Paducah Laser Enrichment Facility, PLEF]
+    note: "Plans to re-enrich DOE tails at Paducah, with an NRC license expected in early 2027."
+  - name: LIS Technologies
+    kind: company
+    aliases: [LIST, LIST Island]
+    note: "Early-stage laser enricher proposing up to 5.5 million SWU/yr at Oak Ridge."
+  - name: Westinghouse Electric Company
+    kind: company
+    aliases: [Westinghouse]
+    note: "Announced a 1 billion USD LEU+ plant at Columbia, South Carolina, on Oct. 21, 2026."
+  - name: Global Nuclear Fuel Americas
+    kind: company
+    aliases: [GNF-A]
+    note: "Wilmington fuel fabricator licensed to 8% enrichment."
+  - name: Framatome
+    kind: company
+    aliases: [Framatome Richland]
+    note: "Richland fuel fabricator licensed below 10% enrichment."
+  - name: TRISO-X
+    kind: company
+    aliases: []
+    note: "Received a conditional HALEU allocation in DOE's first round."
+  - name: Holtec International
+    kind: company
+    aliases: [Holtec]
+    note: "Dropped its licensed New Mexico storage project in Oct. 2025 after state law blocked it."
+  - name: Oklo
+    kind: company
+    aliases: [Oklo Inc.]
+    note: "Signed a HALEU letter of intent with Centrus and plans an Oak Ridge recycling and fuel plant."
+  - name: X-energy
+    kind: company
+    aliases: [X energy]
+    note: "Signed a HALEU offtake with Centrus in Aug. 2026."
+  - name: TerraPower
+    kind: company
+    aliases: []
+    note: "HALEU allocation recipient in DOE's first round."
+  - name: Kairos Power
+    kind: company
+    aliases: [Kairos]
+    note: "HALEU allocation recipient in DOE's first round."
+  - name: Radiant Industries
+    kind: company
+    aliases: [Radiant Nuclear]
+    note: "HALEU buyer with a Centrus prepayment deal and allocations in DOE's first and third rounds."
+  - name: Antares
+    kind: company
+    aliases: [Antares Nuclear]
+    note: "HALEU buyer with a Centrus prepayment deal, signed Sept. 17, 2026."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Largest US reactor fleet owner, with a conditional DOE loan of up to 5 billion USD for uprates."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "Reactor owner with a conditional DOE loan of up to 4.2 billion USD in Oct. 2026."
+  - name: UxC
+    kind: company
+    aliases: [Ux Consulting]
+    note: "Paid nuclear fuel price reporter whose spot and term indicators the market uses."
+  - name: TradeTech
+    kind: company
+    aliases: [TradeTech LLC]
+    note: "Paid uranium price reporter, with spot at 92.50 USD/lb on Oct. 28, 2026."
+  # Organizations
+  - name: World Nuclear Association
+    kind: organization
+    aliases: [WNA]
+    note: "Industry body whose fuel report and information library are the best free overview."
+  - name: Nuclear Energy Institute
+    kind: organization
+    aliases: [NEI]
+    note: "Trade group whose plant cost data put most multi-unit plants at 31.88 USD/MWh in 2024."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Its adequacy assessments anchor DOE's emergency rationale and FERC's allocation geography."
+  - name: OECD Nuclear Energy Agency
+    kind: organization
+    aliases: [NEA, Red Book publisher]
+    note: "Co-publishes the biennial Red Book on uranium resources, updated in Sept. 2026."
+  - name: Michigan Public Service Commission
+    kind: agency
+    aliases: [MPSC]
+    note: "Approved Campbell's replacement plan before DOE's first order."
+  - name: Sierra Club
+    kind: organization
+    aliases: [Beyond Coal]
+    note: "Tallied stay-open costs at about 552 million USD as of Sept. 14, 2026."
+  - name: Environmental Defense Fund
+    kind: organization
+    aliases: [EDF]
+    note: "Counts 90 of 184 operating coal plants as propped up by federal action."
+  - name: Earthjustice
+    kind: organization
+    aliases: [Earthjustice Legal Defense Fund]
+    note: "Environmental law firm in the Campbell case and related challenges."
+  - name: Judgment Fund
+    kind: organization
+    aliases: [Treasury Judgment Fund]
+    note: "Taxpayer fund that paid 12.2 billion USD in used-fuel damages through Sept. 30, 2025."
+  - name: Nuclear Waste Fund
+    kind: organization
+    aliases: [NWF]
+    note: "Ringfenced for disposal, and it does not pay utilities' damages."
+  # People
+  - name: Chris Wright
+    kind: person
+    aliases: [Secretary Wright, Christopher Wright]
+    note: "Energy Secretary who issues the stay-open orders."
+  - name: Dana Nessel
+    kind: person
+    aliases: [Attorney General Nessel]
+    note: "Michigan Attorney General and lead petitioner against the Campbell orders."
+  - name: Cornelia Pillard
+    kind: person
+    aliases: [Judge Pillard]
+    note: "D.C. Circuit judge who wrote the Michigan v. DOE opinion."
+  # Statutes, rules and court cases
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "The statute behind both DOE's emergency orders and FERC's cost recovery."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), 202(c), 16 U.S.C. 824a(c)]
+    note: "DOE's emergency authority, with 90-day limits where an order may conflict with environmental law."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE, Michigan v. Wright]
+    note: "The D.C. Circuit decision of 2026-09-11 that vacated DOE's first Campbell order."
+  - name: Prohibiting Russian Uranium Imports Act
+    kind: law
+    aliases: [P.L. 118-62, Russian uranium ban]
+    note: "2024 law banning Russian LEU to 2040, with capped waivers ending by Jan. 1, 2028."
+  - name: Russian Suspension Agreement
+    kind: law
+    aliases: [Suspension Agreement]
+    note: "Separate trade quotas on Russian enrichment, falling to about 15% of US demand by 2028."
+  - name: Russian Decree 1544
+    kind: law
+    aliases: [Decree 1544]
+    note: "Nov. 14, 2024 decree that rescinded TENEX's general license to export LEU to the US."
+  - name: Russian Decree 1516
+    kind: law
+    aliases: [Decree 1516]
+    note: "Oct. 2, 2025 decree extending the export restriction through Dec. 31, 2027."
+  - name: Nuclear Waste Policy Act
+    kind: law
+    aliases: [NWPA]
+    note: "Set DOE's 1998 used-fuel obligation, and its 1987 amendment named Yucca Mountain."
+  - name: Mineral Leasing Act
+    kind: law
+    aliases: [MLA]
+    note: "Governs federal coal leasing and was the basis for rejecting the Spring Creek bid."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21]
+    note: "2025 law that cut the federal coal royalty and added a met coal credit."
+  - name: Advanced Manufacturing Production Credit
+    kind: law
+    aliases: [Section 45X, 45X]
+    note: "Now gives metallurgical coal a 2.5% credit, ending for coal produced after 2029."
+  - name: Zero-Emission Nuclear Power Production Credit
+    kind: law
+    aliases: [Section 45U, 45U, nuclear production tax credit]
+    note: "Revenue floor for existing reactors, which supports fuel demand."
+  - name: Mercury and Air Toxics Standards
+    kind: law
+    aliases: [MATS]
+    note: "EPA repealed the 2024 amendments, effective Apr. 27, 2026."
+  - name: Carbon Pollution Standards
+    kind: law
+    aliases: [carbon standards]
+    note: "Partial repeal removing existing-unit guidelines takes effect Nov. 16, 2026."
+  - name: Endangerment Finding
+    kind: law
+    aliases: [greenhouse gas endangerment finding]
+    note: "EPA rescinded it for vehicles in Feb. 2026."
+  - name: Clean Air Act
+    kind: law
+    aliases: [CAA]
+    note: "EDF counts 70 coal plants with exemptions from standards under it."
+  - name: Executive Order 14156
+    kind: law
+    aliases: [EO 14156, national energy emergency order]
+    note: "January 2025 national energy emergency declaration that opened the policy chain."
+  - name: Executive Order 14261
+    kind: law
+    aliases: [EO 14261]
+    note: "April 2025 order on reinvigorating the coal industry."
+  - name: Executive Order 14262
+    kind: law
+    aliases: [EO 14262]
+    note: "April 2025 grid reliability order behind DOE's adequacy methodology."
+  - name: Executive Order 14302
+    kind: law
+    aliases: [EO 14302]
+    note: "May 2025 nuclear industrial base order, which required a spent-fuel policy report."
+  - name: Executive Order 14386
+    kind: law
+    aliases: [EO 14386]
+    note: "Feb. 2026 order directing long-term PPAs between military installations and coal plants."
+  - name: Proclamation 10914
+    kind: law
+    aliases: [Proc. 10914]
+    note: "April 2025 start of presidential regulatory relief for stationary sources."
+  - name: Proclamation 11001
+    kind: law
+    aliases: [Proc. 11001]
+    note: "Jan. 2026 Section 232 action on processed critical minerals, which named uranium and chose negotiation."
+  - name: NRC v. Texas
+    kind: law
+    aliases: [Nuclear Regulatory Commission v. Texas]
+    note: "June 18, 2025 Supreme Court ruling on party status that left interim storage authority undecided."
+  - name: Loper Bright Enterprises v. Raimondo
+    kind: law
+    aliases: [Loper Bright]
+    note: "Supreme Court rule that courts decide the scope of agency authority independently."
+  - name: MISO Schedule 55
+    kind: law
+    aliases: [Schedule 55]
+    note: "MISO tariff mechanism for Campbell costs, whose revised filing was pending at Sept. 30, 2026."
+  - name: MISO Schedule 56
+    kind: law
+    aliases: [Schedule 56]
+    note: "Follow-on mechanism for Schahfer and Culley costs, due after FERC acts on Schedule 55."
+  # Events
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "Jan. 2026 storm in which the MISO gap between gas and coal generation cost reached 530 USD/MWh."
+  - name: J.H. Campbell Emergency Orders
+    kind: event
+    aliases: [Campbell order, Campbell plant, J.H. Campbell]
+    note: "Six orders since May 23, 2025, with the latest expiring Nov. 14, 2026."
+  - name: Schahfer Emergency Orders
+    kind: event
+    aliases: [R.M. Schahfer, Schahfer]
+    note: "Orders on Indiana units 17 and 18, the latest in effect through Dec. 18, 2026."
+  - name: Culley 2 Emergency Orders
+    kind: event
+    aliases: [F.B. Culley, Culley 2]
+    note: "Orders on a 90 MW Indiana unit, the latest in effect through Dec. 18, 2026."
+  - name: Centralia Emergency Orders
+    kind: event
+    aliases: [Centralia 2, Centralia]
+    note: "Orders on a Washington unit that produced zero output through July 2026."
+  - name: Craig 1 Emergency Orders
+    kind: event
+    aliases: [Craig 1, Craig Station]
+    note: "Orders on a Colorado unit, the latest in effect through Dec. 25, 2026."
+  - name: Stanton 1 Emergency Orders
+    kind: event
+    aliases: [Stanton 1, Stanton Energy Center]
+    note: "Orders on a Florida municipal unit, the latest in effect through Nov. 30, 2026."
+  - name: Eddystone Emergency Orders
+    kind: event
+    aliases: [Eddystone]
+    note: "Orders on a Pennsylvania oil-and-gas plant, the seventh fossil plant under retention orders."
+  - name: January 2026 Enrichment Awards
+    kind: event
+    aliases: [DOE enrichment awards, 2.7 billion USD enrichment awards]
+    note: "Jan. 5, 2026 milestone awards of 900 million USD each to Centrus, General Matter and Orano, plus 28 million USD to GLE."
+  - name: Piketon HALEU Contract Amendment
+    kind: event
+    aliases: [HALEU cascade stand-down, June 2026 HALEU amendment]
+    note: "June 30, 2026 change that moved the only US HALEU cascade to maintenance with no production."
+  - name: October 2025 Federal Coal Lease Failures
+    kind: event
+    aliases: [Spring Creek lease sale, Spring Creek bid, West Antelope III postponement]
+    note: "Three western sales that drew rejected low bids or were postponed."
+  - name: Russian LEU Waiver Expiry
+    kind: event
+    aliases: [January 2028 cliff, Russian waiver cliff]
+    note: "All US waivers end by Jan. 1, 2028, one day after Russia's export decree period."
+  - name: Malvési Conversion Disruption
+    kind: event
+    aliases: [Malvési]
+    note: "2026 disruptions that cut Orano's UF6 output to about 9 million kgU against a target of 13 million."
+  - name: TQZ Sulphuric Acid Plant Delay
+    kind: event
+    aliases: [TQZ delay]
+    note: "Slip to Q3 2027 through Q1 2028 that Kazatomprom will factor into 2027 guidance."
+  - name: SOMAÏR Permit Transfer
+    kind: event
+    aliases: [SOMAIR, Tsumco permit]
+    note: "Niger gave the former SOMAÏR permit to state-owned Tsumco in Aug. 2026."
+  - name: China Tariffs on US Coal
+    kind: event
+    aliases: [2025 China coal tariffs]
+    note: "Tariffs of 15% in Feb. 2025 and 34% in Apr. 2025 cut China's purchases 92%."

@@ -1,0 +1,38 @@
+{
+  "doc_id": "doe2021scarcity",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Scarcity rents drive entry in thin wholesale electricity markets.",
+  "summary": "The paper asks how scarcity prices shape entry decisions in thin wholesale electricity markets, where a small number of suppliers set the price in most hours and where a single large plant can change the supply balance. Using a panel of auctions, the authors show that entry responds strongly to scarcity rents, and that the response is larger where forward contracts are thin. They then study operating reserve demand curves and find that such curves raise average prices by about twelve percent while reducing the number of administrative price caps that bind in tight hours. The authors read these results as evidence that well designed scarcity pricing can replace part of a capacity payment, though they caution that the panel covers only thin markets and that investor expectations about future rule changes remain difficult to measure directly with the available data.",
+  "why_it_matters": "Scarcity pricing is the main alternative to paying for capacity directly.",
+  "signal": 3,
+  "pillars": ["wholesale-design"],
+  "question": "How do scarcity prices affect entry in thin markets?",
+  "method": "A panel of capacity auctions with an instrument for scarcity rents.",
+  "findings": [
+    {
+      "text": "Entry responds strongly to scarcity rents in thin markets.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "entry responds strongly to scarcity rents",
+      "concepts": ["Capacity Market"]
+    },
+    {
+      "text": "Reserve demand curves raise average energy prices by about 12 percent.",
+      "kind": "number",
+      "page": 5,
+      "quote": "Operating reserve demand curves raise average prices by about 12 percent",
+      "concepts": []
+    }
+  ],
+  "mental_models": [
+    {"name": "Scarcity rent", "explanation": "The margin a plant earns in the few hours when supply is tight."}
+  ],
+  "limitations": ["The panel covers only thin markets."],
+  "implications": ["Scarcity pricing may replace part of a capacity payment."],
+  "concepts": ["LMP"],
+  "new_concepts": [],
+  "entities": [],
+  "references": [{"title": "Earlier work on entry", "author": null, "year": 2019}],
+  "open_questions": ["Do the results hold in deep markets?"]
+}

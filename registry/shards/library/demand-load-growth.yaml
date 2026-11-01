@@ -1,0 +1,791 @@
+papers:
+  - id: koomey2008worldwide
+    title: "Worldwide electricity used in data centers"
+    authors: [Jonathan G. Koomey]
+    year: 2008
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/3/3/034008"
+    url: "https://doi.org/10.1088/1748-9326/3/3/034008"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "First widely used global estimate of data center electricity, finding it doubled worldwide from 2000 to 2005; later studies start from this baseline."
+  - id: fan2007power
+    title: "Power provisioning for a warehouse-sized computer"
+    authors: [Xiaobo Fan, Wolf-Dietrich Weber, Luiz Andre Barroso]
+    year: 2007
+    venue: "Proceedings of the 34th Annual International Symposium on Computer Architecture"
+    doi: "10.1145/1250662.1250665"
+    url: "https://doi.org/10.1145/1250662.1250665"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "Explains why uncertain equipment power ratings and varying compute activity make rated capacity a poor guide to real draw, the reason utilization assumptions matter in any data center forecast."
+  - id: masanet2020recalibrating
+    title: "Recalibrating global data center energy-use estimates"
+    authors: [Eric Masanet, Arman Shehabi, Nuoa Lei, Sarah Smith, Jonathan Koomey]
+    year: 2020
+    venue: "Science"
+    doi: "10.1126/science.aba3758"
+    url: "https://doi.org/10.1126/science.aba3758"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "Bottom-up estimate showing growth in global data center energy use slowed because of efficiency gains, the record that AI load now tests."
+  - id: mytton2022sources
+    title: "Sources of data center energy estimates: A comprehensive review"
+    authors: [David Mytton, Masaō Ashtine]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2022.07.011"
+    url: "https://doi.org/10.1016/j.joule.2022.07.011"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Traces published data center energy estimates back to their sources, a guide for judging how much evidence stands behind a headline number."
+  - id: koomey2021compute
+    title: "Does not compute: Avoiding pitfalls assessing the Internet's energy and carbon impacts"
+    authors: [Jonathan Koomey, Eric Masanet]
+    year: 2021
+    venue: "Joule"
+    doi: "10.1016/j.joule.2021.05.007"
+    url: "https://doi.org/10.1016/j.joule.2021.05.007"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Sets out the recurring errors in estimating internet energy use, such as extrapolating from thin data; apply the same checklist to current AI load claims."
+  - id: devries2023growing
+    title: "The growing energy footprint of artificial intelligence"
+    authors: [Alex de Vries]
+    year: 2023
+    venue: "Joule"
+    doi: "10.1016/j.joule.2023.09.004"
+    url: "https://doi.org/10.1016/j.joule.2023.09.004"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Early AI-specific estimate of electricity demand built from projected AI server shipments."
+  - id: devriesgao2025artificial
+    title: "Artificial intelligence: Supply chain constraints and energy implications"
+    authors: [Alex de Vries-Gao]
+    year: 2025
+    venue: "Joule"
+    doi: "10.1016/j.joule.2025.101961"
+    url: "https://doi.org/10.1016/j.joule.2025.101961"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Uses chip supply chain capacity as a limit on AI hardware deployment and its power draw, a bottom-up check on top-down load claims."
+  - id: xiao2025environmental
+    title: "Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA"
+    authors: [Tianqi Xiao, Francesco Fuso Nerini, H. Damon Matthews, Massimo Tavoni, Fengqi You]
+    year: 2025
+    venue: "Nature Sustainability"
+    doi: "10.1038/s41893-025-01681-y"
+    url: "https://doi.org/10.1038/s41893-025-01681-y"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Projects US AI server deployment from 2024 to 2030 and its footprint, 24 to 44 Mt CO2-equivalent and 731 to 1,125 million cubic meters of water a year depending on the scale of expansion."
+  - id: chen2026electricity
+    title: "Electricity demand and grid impacts of AI data centers: Challenges and prospects"
+    authors: [Xin Chen, Xiaoyang Wang, Ana Colacelli, Matt Lee, Le Xie]
+    year: 2026
+    venue: "Nexus"
+    doi: "10.1016/j.ynexs.2026.100162"
+    url: "https://doi.org/10.1016/j.ynexs.2026.100162"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Reviews how AI data center loads behave and interact with the grid; a technical primer whose 162 references are a good place to snowball from."
+  - id: patel2024characterizing
+    title: "Characterizing Power Management Opportunities for LLMs in the Cloud"
+    authors: [Pratyush Patel, Esha Choukse, Chaojie Zhang, Íñigo Goiri, Brijesh Warrier, Nithish Mahalingam, Ricardo Bianchini]
+    year: 2024
+    venue: "Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 3"
+    doi: "10.1145/3620666.3651329"
+    url: "https://doi.org/10.1145/3620666.3651329"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Measures how large language model workloads draw power in the cloud and how much room exists to manage peaks, which feeds directly into load factor assumptions for AI sites."
+  - id: wierman2014opportunities
+    title: "Opportunities and challenges for data center demand response"
+    authors: [Adam Wierman, Zhenhua Liu, Iris Liu, Hamed Mohsenian-Rad]
+    year: 2014
+    venue: "International Green Computing Conference"
+    doi: "10.1109/igcc.2014.7039172"
+    url: "https://doi.org/10.1109/igcc.2014.7039172"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Survey that framed data center demand response as a research area, explaining why these loads can flex and what stands in the way."
+  - id: radovanovic2023carbon
+    title: "Carbon-Aware Computing for Datacenters"
+    authors: [Ana Radovanović, Ross Koningstein, Ian Schneider, Bokan Chen, Alexandre Duarte, Binz Roy, Diyue Xiao, Maya Haridasan, Patrick Hung, Nick Care, Saurav Talukdar, Eric Mullen, Kendal Smith, MariEllen Cottman, Walfredo Cirne]
+    year: 2023
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2022.3173250"
+    url: "https://doi.org/10.1109/tpwrs.2022.3173250"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Describes Google's production system for moving flexible compute against grid carbon intensity, published evidence from a hyperscaler that load can follow grid signals."
+  - id: senga2026flexible
+    title: "Flexible data centers reduce power system costs but can increase emissions"
+    authors: [Juan Ramon L. Senga, Shen Wang, Christopher R. Knittel]
+    year: 2026
+    venue: "iScience"
+    doi: "10.1016/j.isci.2026.116497"
+    url: "https://doi.org/10.1016/j.isci.2026.116497"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Models the Mid-Atlantic, Texas and the Western Interconnect and finds flexibility cuts system costs in every scenario but can raise emissions; the peer-reviewed version of NBER working paper 34065."
+  - id: colangelo2025turning
+    title: "Turning AI Data Centers into Grid-Interactive Assets: Results from a Field Demonstration in Phoenix, Arizona"
+    authors: [Philip Colangelo, Ayse K. Coskun, Jack Megrue, Ciaran Roberts, Shayan Sengupta, Varun Sivaram, Ethan Tiao, Aroon Vijaykar, Chris Williams, Daniel C. Wilson, Zack MacFarland, Daniel Dreiling, Nathan Morey, Anuja Ratnayake, Baskar Vairamohan]
+    year: 2025
+    venue: "arXiv"
+    doi: "10.48550/arXiv.2507.00909"
+    url: "https://arxiv.org/abs/2507.00909"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Vendor-led field trial that cut a 256-GPU cluster's power 25 percent for three hours during grid peaks using software alone, while holding AI service levels; rare measured evidence of AI load flexibility."
+  - id: bjorn2022renewable
+    title: "Renewable energy certificates threaten the integrity of corporate science-based targets"
+    authors: [Anders Bjørn, Shannon M. Lloyd, Matthew Brander, H. Damon Matthews]
+    year: 2022
+    venue: "Nature Climate Change"
+    doi: "10.1038/s41558-022-01379-5"
+    url: "https://doi.org/10.1038/s41558-022-01379-5"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Shows how renewable energy certificates can let companies report emissions cuts that may not be real, the accounting problem underneath corporate clean power claims."
+  - id: xu2024system
+    title: "System-level impacts of voluntary carbon-free electricity procurement strategies"
+    authors: [Qingyu Xu, Wilson Ricks, Aneesha Manocha, Neha Patankar, Jesse D. Jenkins]
+    year: 2024
+    venue: "Joule"
+    doi: "10.1016/j.joule.2023.12.007"
+    url: "https://doi.org/10.1016/j.joule.2023.12.007"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Compares voluntary clean power procurement strategies, including annual and hourly matching, in a system model; the core study on what hyperscaler buying changes on the grid."
+  - id: riepin2025spatio
+    title: "Spatio-temporal load shifting for truly clean computing"
+    authors: [Iegor Riepin, Tom Brown, Victor M. Zavala]
+    year: 2025
+    venue: "Advances in Applied Energy"
+    doi: "10.1016/j.adapen.2024.100202"
+    url: "https://doi.org/10.1016/j.adapen.2024.100202"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Models how moving data center workloads across time and location supports 24/7 carbon-free matching, which ties procurement strategy directly to load flexibility."
+  - id: craig2002history
+    title: "What Can History Teach Us? A Retrospective Examination of Long-Term Energy Forecasts for the United States"
+    authors: [Paul P. Craig, Ashok Gadgil, Jonathan G. Koomey]
+    year: 2002
+    venue: "Annual Review of Energy and the Environment"
+    doi: "10.1146/annurev.energy.27.122001.083425"
+    url: "https://doi.org/10.1146/annurev.energy.27.122001.083425"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "Reviews long-term forecasts of US energy use for 2000 and finds forecasters of 1950 to 1980 underestimated unmodeled surprises, the classic caution for reading today's load forecasts."
+  - id: carvallo2018long
+    title: "Long term load forecasting accuracy in electric utility integrated resource planning"
+    authors: [Juan Pablo Carvallo, Peter H. Larsen, Alan H. Sanstad, Charles A. Goldman]
+    year: 2018
+    venue: "Energy Policy"
+    doi: "10.1016/j.enpol.2018.04.060"
+    url: "https://doi.org/10.1016/j.enpol.2018.04.060"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Tests load forecasts from utility integrated resource plans against what happened, the empirical baseline for how far utility planning numbers can be trusted."
+  - id: hirsh2015electricity
+    title: "Electricity Consumption and Economic Growth: A New Relationship with Significant Consequences?"
+    authors: [Richard F. Hirsh, Jonathan G. Koomey]
+    year: 2015
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2015.10.002"
+    url: "https://doi.org/10.1016/j.tej.2015.10.002"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Documents the weakening link between US electricity use and economic growth, the flat-demand era that current load growth interrupted."
+  - id: hong2016probabilistic
+    title: "Probabilistic electric load forecasting: A tutorial review"
+    authors: [Tao Hong, Shu Fan]
+    year: 2016
+    venue: "International Journal of Forecasting"
+    doi: "10.1016/j.ijforecast.2015.11.011"
+    url: "https://doi.org/10.1016/j.ijforecast.2015.11.011"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "Standard tutorial on probabilistic load forecasting, covering the methods and evaluation tools needed to move past single-point forecasts."
+  - id: borenstein2022electricity
+    title: "Do Two Electricity Pricing Wrongs Make a Right? Cost Recovery, Externalities, and Efficiency"
+    authors: [Severin Borenstein, James B. Bushnell]
+    year: 2022
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20190758"
+    url: "https://doi.org/10.1257/pol.20190758"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Shows residential rates exceed social marginal cost across most of the US, which helps explain why retail pricing can work against electrifying heat and transport."
+  - id: wiser2025factors
+    title: "Factors influencing recent trends in retail electricity prices in the United States"
+    authors: [Ryan Wiser, Eric O'Shaughnessy, Galen Barbose, Peter Cappers, Will Gorman]
+    year: 2025
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2025.107516"
+    url: "https://doi.org/10.1016/j.tej.2025.107516"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "State-level regressions finding the largest price increases where customer loads shrank, a central input to the argument over whether load growth raises rates."
+  - id: kay2026processing
+    title: "Processing Power: The Effect of Data Centers on Wholesale Electricity Markets"
+    authors: [Owen Kay, Robert Reaser, Reid Taylor]
+    year: 2026
+    venue: "Federal Reserve Bank of Dallas Working Paper 2606"
+    doi: "10.24149/wp2606r1"
+    url: "https://doi.org/10.24149/wp2606r1"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Dispatch model of 23 US regions estimating data centers raised wholesale prices 6.9 percent nationally by 2025 and 15.0 percent in northern Virginia, with trade spreading the effect to regions that host few of them."
+  - id: yang2026pays
+    title: "Who Pays When the Data Center Never Comes? Contract Design and Stranded-Cost Risk in U.S. Large-Load Electricity Tariffs"
+    authors: [Fuli Yang, Tingting Qiu, Jing Huang]
+    year: 2026
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.7250402"
+    url: "https://doi.org/10.2139/ssrn.7250402"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Codes clauses from 27 US utility-state docket chains to ask who pays if a data center is delayed, downsized or cancelled; an early empirical treatment of stranded-cost protection in large-load tariffs."
+  - id: johnson2026power
+    title: "Power system costs and emissions from data center and cryptocurrency mining expansion in the United States"
+    authors: [Jeremiah X. Johnson, Cameron Wade, Michael Blackhurst, Joseph F. DeCarolis, Anderson R. de Queiroz, I. Daniel Posen, Paulina Jaramillo]
+    year: 2026
+    venue: "Environmental Research Letters"
+    doi: "10.1088/1748-9326/ae6c3d"
+    url: "https://doi.org/10.1088/1748-9326/ae6c3d"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Capacity expansion model of 26 US regions finding data center and crypto demand could raise 2030 power sector CO2 by up to 28 percent and average prices by 6 to 29 percent across scenarios."
+  - id: joskow1983simple
+    title: "The Simple Economics of Industrial Cogeneration"
+    authors: [Paul L. Joskow, Donald R. Jones]
+    year: 1983
+    venue: "The Energy Journal"
+    doi: "10.5547/issn0195-6574-ej-vol4-no1-1"
+    url: "https://doi.org/10.5547/issn0195-6574-ej-vol4-no1-1"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Classic economic treatment of when an industrial customer should generate its own power, the framing that behind-the-meter data center decisions inherit."
+  - id: morstyn2026multiscale
+    title: "Multiscale Grid Intelligence to Fight Artificial Intelligence Data Center Grid Defection: Unlocking a Faster, Cheaper, and Cleaner On-Grid AI Rollout"
+    authors: [Thomas Morstyn, Yihong Zhou, Ian Whitfield]
+    year: 2026
+    venue: "IEEE Energy Sustainability Magazine"
+    doi: "10.1109/esm.2025.3628276"
+    url: "https://doi.org/10.1109/esm.2025.3628276"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Argues that connection delays are pushing data centers toward partial or full grid defection through on-site microgrids, and that a grid connection is the better outcome for most sites."
+  - id: menati2023high
+    title: "High resolution modeling and analysis of cryptocurrency mining's impact on power grids: Carbon footprint, reliability, and electricity price"
+    authors: [Ali Menati, Xiangtian Zheng, Kiyeob Lee, Ranyu Shi, Pengwei Du, Chanan Singh, Le Xie]
+    year: 2023
+    venue: "Advances in Applied Energy"
+    doi: "10.1016/j.adapen.2023.100136"
+    url: "https://doi.org/10.1016/j.adapen.2023.100136"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "High-resolution study of mining load on the Texas grid showing location shifts its carbon footprint by up to 50 percent of the system average and flexibility can ease shortages; a precursor to the ERCOT large flexible load debate."
+  - id: pratson2026ercot
+    title: "ERCOT as a candidate for allocating large load interconnection rights through nodal capacity auctions"
+    authors: [Lincoln Pratson]
+    year: 2026
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.7570225"
+    url: "https://doi.org/10.2139/ssrn.7570225"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Runs ERCOT load and capacity forecasts for 2027 to 2030 through a dispatch model, finds balance may require load cuts of tens of gigawatts on peak days, and puts forward nodal capacity auctions to allocate connection rights."
+  - id: de2026probabilistic
+    title: "Probabilistic Assessment of Interconnection Cost Exposure for ERCOT Data Centers under Senate Bill 6"
+    authors: [Aritro De]
+    year: 2026
+    venue: "SSRN Working Paper"
+    doi: "10.2139/ssrn.7303000"
+    url: "https://doi.org/10.2139/ssrn.7303000"
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Monte Carlo estimate of what a 75 to 200 MW ERCOT data center pays to interconnect under SB 6, with a median of $19.1M, set against a queue that grew from about 63 GW to over 233 GW during 2025."
+  - id: williams2012technology
+    title: "The Technology Path to Deep Greenhouse Gas Emissions Cuts by 2050: The Pivotal Role of Electricity"
+    authors: [James H. Williams, Andrew DeBenedictis, Rebecca Ghanadan, Amber Mahone, Jack Moore, William R. Morrow, Snuller Price, Margaret S. Torn]
+    year: 2012
+    venue: "Science"
+    doi: "10.1126/science.1208365"
+    url: "https://doi.org/10.1126/science.1208365"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "California pathway study showing deep decarbonization needs widespread electrification of end uses, the origin of electrification-led load growth scenarios."
+  - id: waite2020electricity
+    title: "Electricity Load Implications of Space Heating Decarbonization Pathways"
+    authors: [Michael Waite, Vijay Modi]
+    year: 2020
+    venue: "Joule"
+    doi: "10.1016/j.joule.2019.11.011"
+    url: "https://doi.org/10.1016/j.joule.2019.11.011"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Models the hourly load effects of electrifying space heating, which can move system peaks to winter."
+  - id: clementnyns2010impact
+    title: "The Impact of Charging Plug-In Hybrid Electric Vehicles on a Residential Distribution Grid"
+    authors: [K. Clement-Nyns, E. Haesen, J. Driesen]
+    year: 2010
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/tpwrs.2009.2036481"
+    url: "https://doi.org/10.1109/tpwrs.2009.2036481"
+    importance: seminal
+    pillars: [demand-load-growth]
+    why: "Foundational feeder study showing uncoordinated home charging raises losses and voltage deviations and that coordination limits both."
+  - id: muratori2018impact
+    title: "Impact of uncoordinated plug-in electric vehicle charging on residential power demand"
+    authors: [Matteo Muratori]
+    year: 2018
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-017-0074-z"
+    url: "https://doi.org/10.1038/s41560-017-0074-z"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "High-resolution US simulation of how uncoordinated home charging changes the size and shape of residential demand."
+  - id: powell2022charging
+    title: "Charging infrastructure access and operation to reduce the grid impacts of deep electric vehicle adoption"
+    authors: [Siobhan Powell, Gustavo Vianna Cezar, Liang Min, Inês M. L. Azevedo, Ram Rajagopal]
+    year: 2022
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-022-01105-7"
+    url: "https://doi.org/10.1038/s41560-022-01105-7"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Western Interconnection model for 2035 in which EVs raise peak net demand up to 25 percent under forecast adoption, and daytime charging beats heavy home charging on storage needs and emissions."
+  - id: borlaug2021heavy
+    title: "Heavy-duty truck electrification and the impacts of depot charging on electricity distribution systems"
+    authors: [Brennan Borlaug, Matteo Muratori, Madeline Gilleran, David Woody, William Muston, Thomas Canada, Andrew Ingram, Hal Gresham, Charlie McQueen]
+    year: 2021
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-021-00855-0"
+    url: "https://doi.org/10.1038/s41560-021-00855-0"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Estimates depot charging loads for heavy-duty trucks and their effect on distribution systems, the freight side of EV load."
+  - id: rissman2020technologies
+    title: "Technologies and policies to decarbonize global industry: Review and assessment of mitigation drivers through 2070"
+    authors: [Jeffrey Rissman, Chris Bataille, Eric Masanet, Nate Aden, William R. Morrow, Nan Zhou, Neal Elliott, Rebecca Dell, Niko Heeren, Brigitta Huckestein, Joe Cresko, Sabbie A. Miller, Joyashree Roy, Paul Fennell, Betty Cremmins, Thomas Koch Blank, David Hone, Ellen D. Williams, Stephane de la Rue du Can, Bill Sisson, Mike Williams, John Katzenberger, Dallas Burtraw, Girish Sethi, He Ping, David Danielson, Hongyou Lu, Tom Lorber, Jens Dinkel, Jonas Helseth]
+    year: 2020
+    venue: "Applied Energy"
+    doi: "10.1016/j.apenergy.2020.114848"
+    url: "https://doi.org/10.1016/j.apenergy.2020.114848"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Broad review of technical and policy routes to net zero industry, including electrification, for judging how much industrial energy could move onto the grid."
+  - id: degen2023energy
+    title: "Energy consumption of current and future production of lithium-ion and post lithium-ion battery cells"
+    authors: [F. Degen, M. Winter, D. Bendig, J. Tübke]
+    year: 2023
+    venue: "Nature Energy"
+    doi: "10.1038/s41560-023-01355-z"
+    url: "https://doi.org/10.1038/s41560-023-01355-z"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Estimates global battery cell production would use 130,000 GWh a year by 2040 without efficiency measures, a way to size the load from new gigafactories."
+  - id: arezki2017comparative
+    title: "On the comparative advantage of U.S. manufacturing: Evidence from the shale gas revolution"
+    authors: [Rabah Arezki, Thiemo Fetzer, Frank Pisch]
+    year: 2017
+    venue: "Journal of International Economics"
+    doi: "10.1016/j.jinteco.2017.03.002"
+    url: "https://doi.org/10.1016/j.jinteco.2017.03.002"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Finds US manufacturing exports grew about 10 percent on account of energy intensity after the shale revolution, evidence that cheap energy can pull industrial activity back to the US."
+
+reports:
+  - id: lbnl-2024-data-center-energy-usage
+    title: "2024 United States Data Center Energy Usage Report"
+    publisher: "Lawrence Berkeley National Laboratory"
+    year: 2024
+    url: "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report"
+    pdf_url: "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The reference US estimate: 176 TWh in 2023, or 4.4 percent of national use, rising to 325 to 580 TWh by 2028, or 6.7 to 12 percent."
+  - id: iea-2026-key-questions-energy-ai
+    title: "Key Questions on Energy and AI"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+    pdf_url: "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "World Energy Outlook special report that updates the 2025 Energy and AI study: data center use grew 17 percent in 2025, 485 TWh doubles to 950 TWh by 2030, and 15 to 27 GW of onsite gas may run data centers by 2030, mostly in the US."
+  - id: epri-2024-powering-intelligence
+    title: "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption"
+    publisher: "Electric Power Research Institute"
+    year: 2024
+    url: "https://www.epri.com/research/products/3002028905"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Utility-sector scenarios for data center electricity use through 2030 (EPRI white paper 3002028905), cited throughout the later forecasting literature."
+  - id: goldman-2024-generational-growth
+    title: "Generational Growth: AI, Data Centers and the Coming US Power Demand Surge"
+    publisher: "Goldman Sachs"
+    year: 2024
+    url: "https://www.goldmansachs.com/insights/goldman-sachs-research/generational-growth-ai-data-centers-and-the-coming-us-power-demand-surge"
+    pdf_url: "https://www.goldmansachs.com/pdfs/insights/pages/generational-growth-ai-data-centers-and-the-coming-us-power-surge/report.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Sell-side baseline from April 2024: data centers rising from about 3 to 8 percent of US demand by 2030 and load growing 2.4 percent a year after a flat decade, useful for testing the investor story against outcomes."
+  - id: grid-strategies-2025-load-growth
+    title: "Power Demand Forecasts Revised Up for Third Year Running, Led by Data Centers"
+    publisher: "Grid Strategies"
+    year: 2025
+    url: "https://gridstrategiesllc.com/project/load-growth-forecast/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Tracks filed utility forecasts: five-year peak growth went from 24 GW to 166 GW in three years, while market analyst data suggests the data center share is overstated by about 25 GW, or 40 percent; one of the few public estimates of forecast inflation."
+  - id: pjm-2026-load-forecast
+    title: "2026 PJM Load Forecast Report"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Official forecast with data center adjustments in most zones; updates to EV, economic and large load inputs cut the 2028 summer peak 4,414 MW from the prior report, and energy still reaches 1,437,629 GWh by 2036."
+  - id: pjm-2025-load-adjustment-requests
+    title: "Load Adjustment Requests Summary for 2026 Load Forecast - Preliminary"
+    publisher: "PJM Interconnection"
+    year: 2025
+    url: "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20251124/20251124-item-03---large-load-adjustment-requests-summary.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20251124/20251124-item-03---large-load-adjustment-requests-summary.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Shows how PJM screens utility large load requests: a firm versus non-firm split, 70 percent utilization unless supported, cuts for national constraints, and a review of the economic model to mitigate double counting."
+  - id: eia-2026-annual-energy-outlook
+    title: "Annual Energy Outlook 2026"
+    publisher: "U.S. Energy Information Administration"
+    year: 2026
+    url: "https://www.eia.gov/outlooks/aeo/"
+    pdf_url: "https://www.eia.gov/outlooks/aeo/pdf/AEO_Narrative.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Federal baseline: after 15 flat years, demand grew 2.1 percent a year over the last five, and EIA projects 0.9 to 1.6 percent annual growth through 2050 with data center servers a major factor."
+  - id: harvard-2025-extracting-profits
+    title: "Extracting Profits from the Public: How Utility Ratepayers Are Paying for Big Tech's Power"
+    publisher: "Harvard Environmental and Energy Law Program"
+    year: 2025
+    url: "https://eelp.law.harvard.edu/extracting-profits-from-the-public-how-utility-ratepayers-are-paying-for-big-techs-power/"
+    pdf_url: "https://eelp.law.harvard.edu/wp-content/uploads/2025/03/Harvard-ELI-Extracting-Profits-from-the-Public.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Legal critique of how existing rate structures and secret special contracts could move Big Tech's energy costs onto other ratepayers, with recommendations to limit hidden subsidies."
+  - id: e3-2025-tailored-for-scale
+    title: "Tailored for Scale: Designing Electric Rates and Tariffs for Large Loads"
+    publisher: "Energy and Environmental Economics (E3)"
+    year: 2025
+    url: "https://www.ethree.com/wp-content/uploads/2025/12/RatepayerStudy.pdf"
+    pdf_url: "https://www.ethree.com/wp-content/uploads/2025/12/RatepayerStudy.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Tariff design guidebook built on Amazon data center case studies, reporting $33,500/MW of surplus value in 2025; Amazon funded it, so read it against the Harvard critique."
+  - id: e3-2026-large-load-tariff-whitepaper
+    title: "Large Load Tariff Whitepaper"
+    publisher: "Energy and Environmental Economics (E3)"
+    year: 2026
+    url: "https://www.ethree.com/wp-content/uploads/2026/05/E3_Large-Load-Tariff-Whitepaper-1.pdf"
+    pdf_url: "https://www.ethree.com/wp-content/uploads/2026/05/E3_Large-Load-Tariff-Whitepaper-1.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Prices identical load shapes across US large load tariffs using Halcyon tracker data and finds bills differ materially with demand charges, minimum billing and wholesale market exposure."
+  - id: monitoring-analytics-2026-som-2025-capacity
+    title: "2025 State of the Market Report for PJM, Section 5: Capacity Market"
+    publisher: "Monitoring Analytics"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec5.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The market monitor's finding that data center load is the core reliability issue in PJM and a direct cause of higher capacity prices, with customers already bearing billions in added cost."
+  - id: doe-2025-large-load-directive
+    title: "Secretary of Energy's Direction that the Federal Energy Regulatory Commission Initiate Rulemaking Procedures and Proposal Regarding the Interconnection of Large Loads Pursuant to the Secretary's Authority Under Section 403 of the Department of Energy Organization Act"
+    publisher: "U.S. Department of Energy"
+    year: 2025
+    url: "https://www.energy.gov/sites/default/files/2025-10/403%20Large%20Loads%20Letter.pdf"
+    pdf_url: "https://www.energy.gov/sites/default/files/2025-10/403%20Large%20Loads%20Letter.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The October 23, 2025 section 403 directive that opened the federal fight, proposing FERC jurisdiction over large load interconnection above 20 MW and asking for final action by April 30, 2026."
+  - id: ferc-2025-pjm-co-location-order
+    title: "Order on Show Cause Proceeding, Directing Compliance Filings, Establishing Paper Hearing, and Granting in Part and Denying in Part Complaint, PJM Interconnection, L.L.C., 193 FERC ¶ 61,217"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2025
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2025/20251218-el25-49-000.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2025/20251218-el25-49-000.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Finds PJM's tariff unjust and unreasonable for lacking transmission services that fit co-located load and orders new terms (Docket EL25-49); the ruling that sets co-location policy in PJM. Copy hosted by PJM."
+  - id: ferc-2026-pjm-large-load-show-cause
+    title: "Order Instituting Proceeding Under Section 206 of the Federal Power Act, PJM Interconnection, L.L.C., 195 FERC ¶ 61,211"
+    publisher: "Federal Energy Regulatory Commission"
+    year: 2026
+    url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260618-el26-67-000.pdf"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260618-el26-67-000.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "PJM's copy of one of six June 18, 2026 show cause orders issued instead of a generic rule: it defines a large load as 50 MW or more at over 69 kV and gives PJM 60 days to justify or reform its tariff (Docket EL26-67; sister orders are EL26-68 to EL26-72)."
+  - id: rmi-2026-ferc-large-load-orders
+    title: "Understanding FERC's Large Load Orders"
+    publisher: "RMI"
+    year: 2026
+    url: "https://rmi.org/resources/understanding-fercs-large-load-orders/"
+    pdf_url: null
+    cadence: one-off
+    importance: recent
+    pillars: [demand-load-growth]
+    why: "Explains what the six show cause orders require by reform area, including why PJM's co-location docket and SPP's HILL and CHILLS processes were treated separately."
+  - id: willkie-2026-pjm-co-located-load
+    title: "FERC Greenlights PJM Co-Located Load Framework in Part, Calls for Further Tariff Updates"
+    publisher: "Willkie Farr & Gallagher"
+    year: 2026
+    url: "https://www.willkie.com/publications/2026/07/ferc-greenlights-pjm-co-located-load-framework-in-part-calls-for-further-tariff-updates"
+    pdf_url: "https://www.willkie.com/-/media/files/publications/2026/07/ferc-greenlights-pjm-co-located-load-framework-in-part-calls-for-further-tariff-updates.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [demand-load-growth]
+    why: "Follows the co-location docket through the April and June 2026 orders (195 FERC ¶ 61,030 and 61,209), including the anti-toggling rule and FERC's rejection of non-firm service limited to generator outages."
+  - id: pjm-2026-board-large-load-decision
+    title: "Board Decisional Letter on Critical Issue Fast Path - Large Load Additions"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/committees-and-groups/cifp-lla"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20260116-pjm-board-letter-re-results-of-the-cifp-process-large-load-additions.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The Board's January 2026 decision: forecasting reforms including state review and handling of duplicative requests, voluntary bring-your-own generation with an expedited track, connect and manage for loads that do not, and backstop procurement."
+  - id: texas-2025-sb6
+    title: "Senate Bill 6, 89th Texas Legislature: Planning for, Interconnection and Operation of, and Costs Related to Providing Service for Certain Electrical Loads"
+    publisher: "Texas Legislature"
+    year: 2025
+    url: "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00006F.pdf"
+    pdf_url: "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00006F.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The statute behind Texas large load rules: a 75 MW threshold, a $100,000 minimum study fee, site control and financial commitment standards, disclosure of duplicate service requests, and emergency curtailment or backup deployment."
+  - id: willkie-2026-ercot-batch-zero
+    title: "ERCOT Approves Implementing New \"Batch Zero Process\" for Large Load Interconnections"
+    publisher: "Willkie Farr & Gallagher"
+    year: 2026
+    url: "https://www.willkie.com/publications/2026/06/ercot-approves-implementing-new-batch-zero-process-for-large-load-interconnections"
+    pdf_url: "https://www.willkie.com/-/media/files/publications/2026/06/ercot-approves-implementing-new-batch-zero-process-for-large-load-interconnections.pdf"
+    cadence: one-off
+    importance: supporting
+    pillars: [demand-load-growth]
+    why: "Explains NPRR 1325 and PGRR 145, the ERCOT Board's June 2, 2026 move from project-by-project studies to a one-time system-wide batch, with new registration, dispatch and ramp rate duties for large loads."
+  - id: duke-2025-rethinking-load-growth
+    title: "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems"
+    publisher: "Nicholas Institute for Energy, Environment & Sustainability, Duke University"
+    year: 2025
+    url: "https://nicholasinstitute.duke.edu/publications/rethinking-load-growth"
+    pdf_url: "https://nicholasinstitute.duke.edu/sites/default/files/publications/rethinking-load-growth.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Estimates 76 GW of new load could fit on the existing system at 0.25 percent annual curtailment and 126 GW at 1 percent, the study that put load flexibility into the policy debate."
+  - id: nerc-2025-emerging-large-loads
+    title: "Characteristics and Risks of Emerging Large Loads"
+    publisher: "North American Electric Reliability Corporation"
+    year: 2025
+    url: "https://www.nerc.com/initiatives/large-loads-action-plan"
+    pdf_url: "https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/whitepaper-characteristics-and-risks-of-emerging-large-loads.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "NERC task force white paper that characterizes data centers, crypto mining, industrial and hydrogen loads and defines the reliability risks they pose, with the 1,500 MW load-loss event as a case in point."
+  - id: nrel-2018-electrification-futures
+    title: "Electrification Futures Study: Scenarios of Electric Technology Adoption and Power Consumption for the United States"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    year: 2018
+    url: "https://docs.nlr.gov/docs/fy18osti/71500.pdf"
+    pdf_url: "https://docs.nlr.gov/docs/fy18osti/71500.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [demand-load-growth]
+    why: "National scenarios for electrifying transport, buildings and industry through 2050, the usual reference for how far electrification could push US demand and change peak timing."
+  - id: iea-2026-global-ev-outlook
+    title: "Global EV Outlook 2026"
+    publisher: "International Energy Agency"
+    year: 2026
+    url: "https://www.iea.org/reports/global-ev-outlook-2026"
+    pdf_url: "https://www.iea.org/files/857aa690-2a43-453f-9f12-147cc8f0a1dd/GlobalEVOutlook2026.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Annual reference on EV sales, charging and policy by region; the 2026 edition has EV electricity demand above 1,500 TWh by 2035 under current policies, about 4 percent of global demand."
+  - id: reshoring-initiative-2026-annual-report
+    title: "Reshoring Initiative 2025 Annual Report"
+    publisher: "Reshoring Initiative"
+    year: 2026
+    url: "https://reshorenow.org/content/pdf/2025_Reshoring_Initiative_Annual_Report.pdf"
+    pdf_url: "https://reshorenow.org/content/pdf/2025_Reshoring_Initiative_Annual_Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Annual count of announced reshoring and foreign direct investment jobs, 247,000 in 2025 with over four in five in high or medium-high tech products; an early indicator of where factory load may land."
+
+books:
+  - id: barroso2019datacenter
+    title: "The Datacenter as a Computer: Designing Warehouse-Scale Machines"
+    authors: [Luiz André Barroso, Urs Hölzle, Parthasarathy Ranganathan]
+    year: 2019
+    publisher: "Springer"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Google engineers' standard text on warehouse-scale computing, including power provisioning and efficiency; start here to understand what sits behind a hyperscale load."
+  - id: willis2002spatial
+    title: "Spatial Electric Load Forecasting"
+    authors: [H. Lee Willis]
+    year: 2002
+    publisher: "CRC Press"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The classic utility planning text on forecasting where load will appear, a problem large load siting has made urgent again."
+  - id: weron2006modeling
+    title: "Modeling and Forecasting Electricity Loads and Prices: A Statistical Approach"
+    authors: [Rafał Weron]
+    year: 2006
+    publisher: "Wiley"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Standard statistical reference for load and price forecasting methods."
+  - id: smil2003energy
+    title: "Energy at the Crossroads: Global Perspectives and Uncertainties"
+    authors: [Vaclav Smil]
+    year: 2003
+    publisher: "MIT Press"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "Includes the chapter 'Against Forecasting', a blunt account of why long-range energy forecasts fail."
+  - id: hirsh1989technology
+    title: "Technology and Transformation in the American Electric Utility Industry"
+    authors: [Richard F. Hirsh]
+    year: 1989
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "History of how the utility build-and-grow model broke down when technology and demand growth stalled, the closest precedent for reading today's growth plans."
+  - id: bonbright1961principles
+    title: "Principles of Public Utility Rates"
+    authors: [James C. Bonbright]
+    year: 1961
+    publisher: "Columbia University Press"
+    importance: core
+    pillars: [demand-load-growth]
+    why: "The canonical statement of rate design principles, including fair cost allocation among customer classes, that large load tariff cases still argue over."
+  - id: nye1990electrifying
+    title: "Electrifying America: Social Meanings of a New Technology, 1880-1940"
+    authors: [David E. Nye]
+    year: 1990
+    publisher: "MIT Press"
+    importance: supporting
+    pillars: [demand-load-growth]
+    why: "History of how electric load spread through American homes, factories and towns, useful context for the current electrification wave."
+  - id: griffith2021electrify
+    title: "Electrify: An Optimist's Playbook for Our Clean Energy Future"
+    authors: [Saul Griffith]
+    year: 2021
+    publisher: "MIT Press"
+    importance: supporting
+    pillars: [demand-load-growth]
+    why: "Accessible, numbers-first case for electrifying US households and vehicles, and a quick way to see the scale of load that implies."
+
+datasets:
+  - id: eia-930
+    name: "Hourly Electric Grid Monitor (Form EIA-930)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/gridmonitor/"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Hourly demand, day-ahead demand forecasts, net generation and interchange by balancing authority; a near real time check on whether forecast load is showing up."
+  - id: eia-861
+    name: "Annual Electric Power Industry Report (Form EIA-861)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/electricity/data/eia861/"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Utility-level retail sales, revenue and customers by sector each year; use it to track where commercial and industrial load is growing and how average rates respond."
+  - id: ferc-714
+    name: "FERC Form 714: Annual Electric Balancing Authority Area and Planning Area Report"
+    publisher: "Federal Energy Regulatory Commission, via Catalyst Cooperative PUDL"
+    url: "https://docs.catalyst.coop/pudl/en/latest/data_sources/ferc714.html"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Hourly planning area demand and multi-year peak and energy forecasts as filed by balancing authorities and planning areas; the raw material for forecast versus actual studies."
+  - id: ercot-public-api
+    name: "ERCOT Developer Portal and Public API"
+    publisher: "Electric Reliability Council of Texas"
+    url: "https://developer.ercot.com/"
+    access: api-key
+    pillars: [demand-load-growth]
+    what: "Programmatic access to ERCOT public reports, including load data; the route for tracking Texas demand against large load forecasts."
+  - id: nrel-end-use-load-profiles
+    name: "End-Use Load Profiles for the U.S. Building Stock"
+    publisher: "National Renewable Energy Laboratory (now National Laboratory of the Rockies)"
+    url: "https://data.openei.org/submissions/4520"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Hourly end-use load profiles for US residential and commercial buildings; a base for modeling heat pump and other building electrification."
+  - id: eia-mecs
+    name: "Manufacturing Energy Consumption Survey (MECS)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/consumption/manufacturing/"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Periodic survey of US manufacturing energy use by industry, fuel and end use; the baseline for sizing industrial electrification and reshoring load."
+  - id: clean-investment-monitor
+    name: "Clean Investment Monitor"
+    publisher: "Rhodium Group and MIT Center for Energy and Environmental Policy Research"
+    url: "https://www.cleaninvestmentmonitor.org/"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Quarterly tracking of US investment in clean energy manufacturing and deployment, including the EV supply chain; a leading indicator for new factory load."
+  - id: epoch-ai-data-centers
+    name: "AI Data Centers"
+    publisher: "Epoch AI"
+    url: "https://epoch.ai/data/ai-data-centers"
+    access: free
+    pillars: [demand-load-growth]
+    what: "Site-level estimates of power, compute and cost for major AI data centers, built from satellite imagery, permits and public documents; an independent check on announced capacity."
+  - id: halcyon-large-load-tariff-tracker
+    name: "Large Load Tariff Tracker"
+    publisher: "Halcyon"
+    url: "https://halcyon.io/large-load-tariff-tracker"
+    access: paid
+    pillars: [demand-load-growth]
+    what: "Tracker of 292 tariff filings and related state proceedings on data centers and other large loads, last updated October 2026; full data is available on request."
+  - id: afdc-data
+    name: "Alternative Fuels Data Center: Maps and Data"
+    publisher: "U.S. Department of Energy"
+    url: "https://afdc.energy.gov/data"
+    access: free
+    pillars: [demand-load-growth]
+    what: "National and state data on light-duty vehicle registrations by fuel and EV charging ports; adoption inputs for EV load modeling."

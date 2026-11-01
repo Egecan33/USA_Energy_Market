@@ -1,0 +1,788 @@
+papers:
+  - id: black1976pricing
+    title: "The pricing of commodity contracts"
+    authors: [Fischer Black]
+    year: 1976
+    venue: "Journal of Financial Economics"
+    doi: "10.1016/0304-405X(76)90024-6"
+    url: "https://doi.org/10.1016/0304-405X(76)90024-6"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Derives the option formula for forwards and futures, the Black-76 model that remains the market convention for quoting power and gas options."
+  - id: margrabe1978value
+    title: "The Value of an Option to Exchange One Asset for Another"
+    authors: [William Margrabe]
+    year: 1978
+    venue: "The Journal of Finance"
+    doi: "10.1111/j.1540-6261.1978.tb03397.x"
+    url: "https://doi.org/10.1111/j.1540-6261.1978.tb03397.x"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Prices the right to swap one asset for another, the closed-form starting point for spark spread and heat rate options."
+  - id: schwartz1997stochastic
+    title: "The Stochastic Behavior of Commodity Prices: Implications for Valuation and Hedging"
+    authors: [Eduardo S. Schwartz]
+    year: 1997
+    venue: "The Journal of Finance"
+    doi: "10.1111/j.1540-6261.1997.tb02721.x"
+    url: "https://doi.org/10.1111/j.1540-6261.1997.tb02721.x"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Compares one-, two- and three-factor mean-reverting commodity price models on futures pricing and on the valuation of financial and real assets."
+  - id: schwartz2000short
+    title: "Short-Term Variations and Long-Term Dynamics in Commodity Prices"
+    authors: [Eduardo S. Schwartz, James E. Smith]
+    year: 2000
+    venue: "Management Science"
+    doi: "10.1287/mnsc.46.7.893.12034"
+    url: "https://doi.org/10.1287/mnsc.46.7.893.12034"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Splits commodity prices into a mean-reverting short-term deviation and a long-term equilibrium level, the two-factor model behind much forward curve work."
+  - id: bessembinder2002equilibrium
+    title: "Equilibrium Pricing and Optimal Hedging in Electricity Forward Markets"
+    authors: [Hendrik Bessembinder, Michael L. Lemmon]
+    year: 2002
+    venue: "The Journal of Finance"
+    doi: "10.1111/1540-6261.00463"
+    url: "https://doi.org/10.1111/1540-6261.00463"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Builds the equilibrium model of power forward pricing in which the forward premium depends on the variance and skewness of spot prices, the reference point for most empirical work on risk premia."
+  - id: longstaff2004electricity
+    title: "Electricity Forward Prices: A High-Frequency Empirical Analysis"
+    authors: [Francis A. Longstaff, Ashley W. Wang]
+    year: 2004
+    venue: "The Journal of Finance"
+    doi: "10.1111/j.1540-6261.2004.00682.x"
+    url: "https://doi.org/10.1111/j.1540-6261.2004.00682.x"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Uses hourly PJM day-ahead and real-time prices to document forward premia that vary with risk, the classic US evidence that a day-ahead position earns a risk premium."
+  - id: hogan1992contract
+    title: "Contract networks for electric power transmission"
+    authors: [William W. Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/BF00133621"
+    url: "https://doi.org/10.1007/BF00133621"
+    importance: seminal
+    pillars: [trading-risk, wholesale-design, transmission-interconnection]
+    why: "Defines point-to-point contracts settled on locational price differences, the instrument that became FTRs and CRRs."
+  - id: joskow2000transmission
+    title: "Transmission Rights and Market Power on Electric Power Networks"
+    authors: [Paul L. Joskow, Jean Tirole]
+    year: 2000
+    venue: "The RAND Journal of Economics"
+    doi: "10.2307/2600996"
+    url: "https://doi.org/10.2307/2600996"
+    importance: seminal
+    pillars: [trading-risk, transmission-interconnection]
+    why: "Shows that who holds transmission rights, and in what form, can strengthen market power rather than simply hedge congestion."
+  - id: deng2001exotic
+    title: "Exotic electricity options and the valuation of electricity generation and transmission assets"
+    authors: [Shi-Jie Deng, Blake Johnson, Aram Sogomonian]
+    year: 2001
+    venue: "Decision Support Systems"
+    doi: "10.1016/S0167-9236(00)00112-3"
+    url: "https://doi.org/10.1016/S0167-9236(00)00112-3"
+    importance: seminal
+    pillars: [trading-risk]
+    why: "Values generation as a spark spread option and transmission as a locational spread option, the template for reading plants and lines as options on price spreads."
+  - id: deng2006electricity
+    title: "Electricity derivatives and risk management"
+    authors: [Shi-Jie Deng, Shmuel S. Oren]
+    year: 2006
+    venue: "Energy"
+    doi: "10.1016/j.energy.2005.02.015"
+    url: "https://doi.org/10.1016/j.energy.2005.02.015"
+    importance: core
+    pillars: [trading-risk]
+    why: "Surveys electricity derivatives and how they are used for risk management, a good entry point to the field's reference trail."
+  - id: deschatre2021survey
+    title: "A survey of electricity spot and futures price models for risk management applications"
+    authors: [Thomas Deschatre, Olivier Féron, Pierre Gruet]
+    year: 2021
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2021.105504"
+    url: "https://doi.org/10.1016/j.eneco.2021.105504"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Classifies the power price models proposed since markets opened by their ability to capture price behavior, which helps a risk team choose a model for the job."
+  - id: jacobs2022supply
+    title: "Supply, demand, and risk premiums in electricity markets"
+    authors: [Kris Jacobs, Yu Li, Craig Pirrong]
+    year: 2022
+    venue: "Journal of Banking & Finance"
+    doi: "10.1016/j.jbankfin.2021.106390"
+    url: "https://doi.org/10.1016/j.jbankfin.2021.106390"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Models how supply and demand drive electricity futures risk premiums on 2003 to 2014 data and finds the premium large, negative on average, time-varying and strongly seasonal."
+  - id: jha2023forward
+    title: "Can Forward Commodity Markets Improve Spot Market Performance? Evidence from Wholesale Electricity"
+    authors: [Akshaya Jha, Frank A. Wolak]
+    year: 2023
+    venue: "American Economic Journal: Economic Policy"
+    doi: "10.1257/pol.20200234"
+    url: "https://doi.org/10.1257/pol.20200234"
+    importance: recent
+    pillars: [trading-risk, regional-markets]
+    why: "Shows that financial trading in California brought day-ahead prices closer to real-time prices and cut operating costs and fuel use, direct evidence that virtual trading has physical effects."
+  - id: tseng2002short
+    title: "Short-Term Generation Asset Valuation: A Real Options Approach"
+    authors: [Chung-Li Tseng, Graydon Barz]
+    year: 2002
+    venue: "Operations Research"
+    doi: "10.1287/opre.50.2.297.429"
+    url: "https://doi.org/10.1287/opre.50.2.297.429"
+    importance: core
+    pillars: [trading-risk]
+    why: "Values a plant against hourly power and fuel prices under unit commitment limits such as minimum run times and start-up costs, the operating detail that separates a tolling valuation from a plain spread option."
+  - id: emery2002analysis
+    title: "An analysis of the relationship between electricity and natural-gas futures prices"
+    authors: [Gary W. Emery, Qingfeng (Wilson) Liu]
+    year: 2002
+    venue: "Journal of Futures Markets"
+    doi: "10.1002/fut.2209"
+    url: "https://doi.org/10.1002/fut.2209"
+    importance: core
+    pillars: [trading-risk, natural-gas]
+    why: "Finds NYMEX California-Oregon Border and Palo Verde power futures cointegrated with natural gas futures, early evidence for the implied heat rate relationship that spark spread trades rely on."
+  - id: nadarajah2023review
+    title: "A review of the operations literature on real options in energy"
+    authors: [Selvaprabu Nadarajah, Nicola Secomandi]
+    year: 2023
+    venue: "European Journal of Operational Research"
+    doi: "10.1016/j.ejor.2022.09.014"
+    url: "https://doi.org/10.1016/j.ejor.2022.09.014"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Reviews the operations literature on real options in energy, where operators value the flexibility of assets against traded market prices."
+  - id: fanelli2025modelling
+    title: "Modelling the counterparty credit risk of a swap on the spark spread"
+    authors: [Viviana Fanelli, Silvana Musti, Valerio Potì]
+    year: 2025
+    venue: "Annals of Operations Research"
+    doi: "10.1007/s10479-025-06500-3"
+    url: "https://doi.org/10.1007/s10479-025-06500-3"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Computes the credit valuation adjustment on a spark spread swap in a Heath-Jarrow-Morton setting, tying counterparty credit directly to an energy spread position."
+  - id: oum2006hedging
+    title: "Hedging quantity risks with standard power options in a competitive wholesale electricity market"
+    authors: [Yumi Oum, Shmuel Oren, Shijie Deng]
+    year: 2006
+    venue: "Naval Research Logistics"
+    doi: "10.1002/nav.20184"
+    url: "https://doi.org/10.1002/nav.20184"
+    importance: core
+    pillars: [trading-risk]
+    why: "Shows how a load-serving entity can use the correlation between volume and price to hedge quantity risk with standard options, a starting point for load-following and shaped hedge design."
+  - id: lucy2021analysis
+    title: "Analysis of fixed volume swaps for hedging financial risk at large-scale wind projects"
+    authors: [Zachary Lucy, Jordan Kern]
+    year: 2021
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2021.105603"
+    url: "https://doi.org/10.1016/j.eneco.2021.105603"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Examines the liabilities of the fixed volume price swap widely used by merchant wind projects and explores alternatives, the practical question behind shape and volume risk."
+  - id: kim2023rethinking
+    title: "Rethinking the Role of Financial Transmission Rights in Wind-Rich Electricity Markets in the Central U.S."
+    authors: [James Hyungkwan Kim, Mark Bolinger, Andrew D. Mills, Ryan Wiser]
+    year: 2023
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.44.6.jkim"
+    url: "https://doi.org/10.5547/01956574.44.6.jkim"
+    importance: recent
+    pillars: [trading-risk, transmission-interconnection]
+    why: "Finds that wind plants face a larger and more negative basis than thermal plants and that fixed-volume FTRs do not effectively hedge it, a core result on hub-to-node basis risk."
+  - id: billimoria2025hedging
+    title: "Hedging and tail risk in electricity markets"
+    authors: [Farhad Billimoria, Jacob Mays, Rahmat Poudineh]
+    year: 2025
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2024.108132"
+    url: "https://doi.org/10.1016/j.eneco.2024.108132"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Addresses hedging under tail risk in electricity markets, the exposure behind scarcity-event losses."
+  - id: mays2022private
+    title: "Private risk and social resilience in liberalized electricity markets"
+    authors: [Jacob Mays, Michael T. Craig, Lynne Kiesling, Joshua C. Macey, Blake Shaffer, Han Shu]
+    year: 2022
+    venue: "Joule"
+    doi: "10.1016/j.joule.2022.01.004"
+    url: "https://doi.org/10.1016/j.joule.2022.01.004"
+    importance: recent
+    pillars: [trading-risk, reliability-resilience]
+    why: "Links private risk management to system resilience in liberalized markets, drawing on the February 2021 Texas crisis."
+  - id: leslie2021benefits
+    title: "Who benefits from ratepayer-funded auctions of transmission congestion contracts? Evidence from New York"
+    authors: [Gordon W. Leslie]
+    year: 2021
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2020.105025"
+    url: "https://doi.org/10.1016/j.eneco.2020.105025"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Tests who captures the value of congestion contracts auctioned on ratepayers' behalf in New York, the empirical case in the debate over whether these auctions shortchange load."
+  - id: opgrand2022price
+    title: "Price Formation in Auctions for Financial Transmission Rights"
+    authors: [Jeff Opgrand, Paul V. Preckel, Douglas J. Gotham, Andrew L. Liu]
+    year: 2022
+    venue: "The Energy Journal"
+    doi: "10.5547/01956574.43.3.jopg"
+    url: "https://doi.org/10.5547/01956574.43.3.jopg"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Studies why customers' congestion payments exceed FTR auction reimbursements across US markets by tracing how the ARR process shapes supply in the auction."
+  - id: okeefe2025unilateral
+    title: "Unilateral Market Power in Financial Transmission Rights Auctions"
+    authors: [Matthew O'Keefe]
+    year: 2025
+    venue: "The Energy Journal"
+    doi: "10.1177/01956574241303737"
+    url: "https://doi.org/10.1177/01956574241303737"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Models strategic bidding in FTR auctions and shows that cross-path competition limits demand reduction, which cautions against reforms such as bidding-path restrictions."
+  - id: gauthier2023pricing
+    title: "Pricing inconsistency between the futures and Financial Transmission Right markets in North America"
+    authors: [Geneviève Gauthier, Frédéric Godin, Gabrielle Trudeau]
+    year: 2023
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2023.106945"
+    url: "https://doi.org/10.1016/j.eneco.2023.106945"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Compares NYISO congestion contract and futures prices, whose payoffs overlap, to test whether the two are priced consistently, a direct look at relative value across the venues."
+  - id: borenstein2008inefficiencies
+    title: "Inefficiencies and Market Power in Financial Arbitrage: A Study of California's Electricity Markets"
+    authors: [Severin Borenstein, James Bushnell, Christopher R. Knittel, Catherine Wolfram]
+    year: 2008
+    venue: "The Journal of Industrial Economics"
+    doi: "10.1111/j.1467-6451.2008.00344.x"
+    url: "https://doi.org/10.1111/j.1467-6451.2008.00344.x"
+    importance: core
+    pillars: [trading-risk, wholesale-design]
+    why: "Finds that predictable forward-spot price gaps persisted in California because most firms believed trading them would draw regulatory penalties, and that the few who traded had no reason to close the gap fully."
+  - id: hogan2016virtual
+    title: "Virtual bidding and electricity market design"
+    authors: [William W. Hogan]
+    year: 2016
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2016.05.009"
+    url: "https://doi.org/10.1016/j.tej.2016.05.009"
+    importance: core
+    pillars: [trading-risk, wholesale-design]
+    why: "Makes the case that virtual bidding belongs in an efficient two-settlement design, answering the critique of purely financial trades."
+  - id: birge2018limits
+    title: "Limits to arbitrage in electricity markets: A case study of MISO"
+    authors: [John R. Birge, Ali Hortaçsu, Ignacia Mercadal, J. Michael Pavlin]
+    year: 2018
+    venue: "Energy Economics"
+    doi: "10.1016/j.eneco.2018.08.024"
+    url: "https://doi.org/10.1016/j.eneco.2018.08.024"
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "Finds that financial traders only weakly closed price gaps in MISO, held back by transaction costs and by positions taken against the gap."
+  - id: mercadal2022dynamic
+    title: "Dynamic Competition and Arbitrage in Electricity Markets: The Role of Financial Players"
+    authors: [Ignacia Mercadal]
+    year: 2022
+    venue: "American Economic Journal: Microeconomics"
+    doi: "10.1257/mic.20190276"
+    url: "https://doi.org/10.1257/mic.20190276"
+    importance: recent
+    pillars: [trading-risk, regional-markets]
+    why: "Uses MISO data and a rule change that increased financial trading to show that more trading reduced generators' market power and raised consumer surplus."
+  - id: ledgerwood2013using
+    title: "Using Virtual Bids to Manipulate the Value of Financial Transmission Rights"
+    authors: [Shaun D. Ledgerwood, Johannes P. Pfeifenberger]
+    year: 2013
+    venue: "The Electricity Journal"
+    doi: "10.1016/j.tej.2013.09.014"
+    url: "https://doi.org/10.1016/j.tej.2013.09.014"
+    importance: core
+    pillars: [trading-risk]
+    why: "Sets out how virtual bids can be used to move the value of FTR positions, a cross-product manipulation pattern that has become a FERC enforcement concern."
+  - id: li2022machine
+    title: "Machine Learning-Driven Virtual Bidding With Electricity Market Efficiency Analysis"
+    authors: [Yinglun Li, Nanpeng Yu, Wei Wang]
+    year: 2022
+    venue: "IEEE Transactions on Power Systems"
+    doi: "10.1109/TPWRS.2021.3096469"
+    url: "https://doi.org/10.1109/TPWRS.2021.3096469"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Builds a virtual bidding portfolio from the viewpoint of a proprietary trading firm, using neural network spread forecasts, and tests its profitability on PJM, ISO-NE and CAISO."
+  - id: oliver2014pipeline
+    title: "Pipeline congestion and basis differentials"
+    authors: [Matthew E. Oliver, Charles F. Mason, David Finnoff]
+    year: 2014
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/s11149-014-9256-9"
+    url: "https://doi.org/10.1007/s11149-014-9256-9"
+    importance: core
+    pillars: [trading-risk, natural-gas]
+    why: "Shows with a network model and a Rocky Mountain route that rising congestion lifts the scarcity value of pipeline capacity and drives a wedge between hub prices, the mechanics of gas basis."
+  - id: secomandi2010optimal
+    title: "Optimal Commodity Trading with a Capacitated Storage Asset"
+    authors: [Nicola Secomandi]
+    year: 2010
+    venue: "Management Science"
+    doi: "10.1287/mnsc.1090.1049"
+    url: "https://doi.org/10.1287/mnsc.1090.1049"
+    importance: core
+    pillars: [trading-risk, natural-gas]
+    why: "Shows that merchant storage trading under space and injection limits has a basestock structure of buy, hold and sell regions, the foundation for valuing a storage position."
+  - id: gu2026trader
+    title: "Trader Attention and Market Reaction to Fundamental News: Evidence From Natural Gas Futures"
+    authors: [Chen Gu, Alexander Kurov, Raluca Stan]
+    year: 2026
+    venue: "Journal of Futures Markets"
+    doi: "10.1002/fut.70104"
+    url: "https://doi.org/10.1002/fut.70104"
+    importance: recent
+    pillars: [trading-risk, natural-gas]
+    why: "Finds the natural gas futures market responds 74 percent less to EIA storage announcements released on Fridays than on Thursdays, which it attributes to lower trader attention."
+  - id: brunetti2016speculators
+    title: "Speculators, Prices, and Market Volatility"
+    authors: [Celso Brunetti, Bahattin Büyükşahin, Jeffrey H. Harris]
+    year: 2016
+    venue: "Journal of Financial and Quantitative Analysis"
+    doi: "10.1017/S0022109016000569"
+    url: "https://doi.org/10.1017/S0022109016000569"
+    importance: core
+    pillars: [trading-risk]
+    why: "Uses trader-level data for 2005 to 2009 to find little evidence that speculators destabilize markets, with hedge fund position changes negatively related to volatility in corn, crude oil and natural gas futures, the empirical backdrop to the position limit debate."
+  - id: pirrong2017economics
+    title: "The economics of commodity market manipulation: A survey"
+    authors: [Craig Pirrong]
+    year: 2017
+    venue: "Journal of Commodity Markets"
+    doi: "10.1016/j.jcomm.2017.02.001"
+    url: "https://doi.org/10.1016/j.jcomm.2017.02.001"
+    importance: core
+    pillars: [trading-risk]
+    why: "Surveys the economics of commodity market manipulation, the conceptual base for reading CFTC and FERC enforcement cases."
+  - id: chincarini2007amaranth
+    title: "The Amaranth Debacle: A Failure of Risk Measures or a Failure of Risk Management?"
+    authors: [Ludwig B. Chincarini]
+    year: 2007
+    venue: "The Journal of Alternative Investments"
+    doi: "10.3905/jai.2007.700227"
+    url: "https://doi.org/10.3905/jai.2007.700227"
+    importance: core
+    pillars: [trading-risk, natural-gas]
+    why: "Reconstructs how Amaranth lost roughly $4.35 billion over three weeks in September 2006 on natural gas positions, the standard case on spread, concentration and liquidity risk."
+  - id: culp1995metallgesellschaft
+    title: "Metallgesellschaft and the Economics of Synthetic Storage"
+    authors: [Christopher L. Culp, Merton H. Miller]
+    year: 1995
+    venue: "Journal of Applied Corporate Finance"
+    doi: "10.1111/j.1745-6622.1995.tb00263.x"
+    url: "https://doi.org/10.1111/j.1745-6622.1995.tb00263.x"
+    importance: core
+    pillars: [trading-risk]
+    why: "Defends the stack-and-roll futures hedge of long-dated energy supply contracts behind the Metallgesellschaft losses, the classic debate on hedge maturity and funding risk."
+  - id: westgaard2022fourteen
+    title: "Fourteen large commodity trading disasters: What happened and what can we learn?"
+    authors: [Sjur Westgaard, Stein Frydenberg, Sunil K. Mohanty]
+    year: 2022
+    venue: "Journal of Commodity Markets"
+    doi: "10.1016/j.jcomm.2021.100221"
+    url: "https://doi.org/10.1016/j.jcomm.2021.100221"
+    importance: recent
+    pillars: [trading-risk]
+    why: "Compares fourteen large commodity trading disasters and the lessons from each, a compact map of how trading operations fail."
+reports:
+  - id: monitoring-analytics-2026-som-2025-ftr
+    title: "2025 State of the Market Report for PJM, Section 13: Financial Transmission and Auction Revenue Rights"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec13.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "The monitor's annual audit of PJM's FTR and ARR markets, which recommends replacing the design with rights to the actual congestion revenue paid by load, a recommendation first reported in 2015 and not adopted."
+  - id: monitoring-analytics-2026-som-2025-energy
+    title: "2025 State of the Market Report for PJM, Section 3: Energy Market"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec3.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "Tracks increment offers, decrement bids and up-to-congestion transactions in PJM, including top locations such as Western Hub, and shows cleared up-to-congestion volume down 6.8 percent in 2025."
+  - id: monitoring-analytics-2026-q2-som-ftr
+    title: "2026 Quarterly State of the Market Report for PJM: January through June, Section 13: Financial Transmission and Auction Revenue Rights"
+    publisher: "Monitoring Analytics (Independent Market Monitor for PJM)"
+    year: 2026
+    url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026.shtml"
+    pdf_url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf"
+    cadence: quarterly
+    importance: recent
+    pillars: [trading-risk, regional-markets]
+    why: "The latest FTR read available, covering the first half of 2026, when the monitor rated auction results only partially competitive and recorded two collateral defaults and four payment defaults."
+  - id: potomac-2026-miso-som
+    title: "2025 State of the Market Report for the MISO Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for MISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/miso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "Finds that virtual transactions supplied essential liquidity and that 57 percent of them improved price convergence, and covers FTR funding and the matched virtual positions traders use to arbitrage congestion."
+  - id: potomac-2026-ercot-som
+    title: "2025 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for ERCOT)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "Treats the day-ahead and CRR markets as ERCOT's forward markets, reports CRR outcomes and revenue sufficiency, and documents real-time co-optimization, the most noteworthy real-time market change of 2025."
+  - id: potomac-2026-nyiso-som
+    title: "2025 State of the Market Report for the New York ISO Markets"
+    publisher: "Potomac Economics (Market Monitoring Unit for the NYISO)"
+    year: 2026
+    url: "https://www.potomaceconomics.com/markets-monitored/new-york-iso/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, regional-markets]
+    why: "Reports transmission congestion contract costs and profits, and shows how virtual traders correct day-ahead and real-time divergence while creating balancing congestion shortfalls that are uplifted to load."
+  - id: potomac-2022-ercot-som
+    title: "2021 State of the Market Report for the ERCOT Electricity Markets"
+    publisher: "Potomac Economics (Independent Market Monitor for ERCOT)"
+    year: 2022
+    url: "https://www.potomaceconomics.com/markets-monitored/ercot/"
+    pdf_url: "https://www.potomaceconomics.com/wp-content/uploads/2022/05/2021-State-of-the-Market-Report.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk, reliability-resilience]
+    why: "The Winter Storm Uri edition, kept beside the latest report as the record of the blow-up: electricity was valued at $59 billion during the event, ERCOT short payments exceeded $3 billion, several retail electric providers left the market and a large cooperative sought bankruptcy protection."
+  - id: grid-strategies-2026-transmission-congestion
+    title: "Transmission Congestion for 2025"
+    publisher: "Grid Strategies"
+    year: 2026
+    url: "https://gridstrategiesllc.com/project/transmission-congestion-in-the-u-s/"
+    pdf_url: "https://gridstrategiesllc.com/wp-content/uploads/Transmission-Congestion-for-2025-Final.pdf"
+    cadence: annual
+    importance: recent
+    pillars: [trading-risk, transmission-interconnection]
+    why: "Estimates US congestion costs above $17 billion in 2025, up from $12 billion in 2024, which sizes the value at stake in FTR, CRR and basis positions."
+  - id: pjm-2026-manual-06
+    title: "PJM Manual 06: Financial Transmission Rights"
+    publisher: "PJM Interconnection"
+    year: 2026
+    url: "https://www.pjm.com/markets-and-operations/ftr"
+    pdf_url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf"
+    cadence: annual
+    importance: core
+    pillars: [trading-risk]
+    why: "PJM's working rulebook for ARRs and FTRs, at revision 35 effective September 24, 2026, and the place to check how the rights actually operate."
+  - id: pjm-2019-greenhat-recommendations
+    title: "FRMSTF Recommendations Dashboard: Report of the Independent Consultants on the GreenHat Default"
+    publisher: "PJM Interconnection"
+    year: 2019
+    url: "https://www.pjm.com/committees-and-groups/closed-groups/frmstf/recommendations-dashboard"
+    pdf_url: null
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk]
+    why: "Sets out the independent consultants' findings on the GreenHat FTR default, including that PJM's credit policy failed to address critical risks and that market design flaws gave GreenHat room to develop, beside the recommended fixes; the report's own PDF link no longer resolves."
+  - id: cftc-2021-position-limits
+    title: "Position Limits for Derivatives"
+    publisher: "Commodity Futures Trading Commission (Federal Register, 86 FR 3236)"
+    year: 2021
+    url: "https://www.govinfo.gov/content/pkg/FR-2021-01-14/pdf/2020-25332.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2021-01-14/pdf/2020-25332.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "Sets federal spot-month limits for 25 physical commodity derivatives, NYMEX Henry Hub Natural Gas among them, reaches economically equivalent swaps and revises the bona fide hedge exemptions."
+  - id: cftc-2013-rto-iso-exemption
+    title: "Final Order in Response to a Petition From Certain Independent System Operators and Regional Transmission Organizations To Exempt Specified Transactions Authorized by a Tariff or Protocol Approved by the Federal Energy Regulatory Commission or the Public Utility Commission of Texas From Certain Provisions of the Commodity Exchange Act Pursuant to the Authority Provided in the Act"
+    publisher: "Commodity Futures Trading Commission (Federal Register, 78 FR 19880)"
+    year: 2013
+    url: "https://www.govinfo.gov/content/pkg/FR-2013-04-02/pdf/2013-07634.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2013-04-02/pdf/2013-07634.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "Exempts FTRs, energy transactions, forward capacity transactions and reserve or regulation transactions under RTO and ISO tariffs from most of the Commodity Exchange Act while keeping the CFTC's anti-fraud and anti-manipulation authority."
+  - id: cftc-2012-swap-definition
+    title: "Further Definition of \"Swap,\" \"Security-Based Swap,\" and \"Security-Based Swap Agreement\"; Mixed Swaps; Security-Based Swap Agreement Recordkeeping"
+    publisher: "Commodity Futures Trading Commission and Securities and Exchange Commission (Federal Register, 77 FR 48208)"
+    year: 2012
+    url: "https://www.govinfo.gov/content/pkg/FR-2012-08-13/pdf/2012-18003.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2012-08-13/pdf/2012-18003.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "Draws the line between swaps and physical forwards, including contracts with embedded volumetric optionality, and takes up commercial arrangements such as tolling and energy management agreements."
+  - id: cftc-2011-anti-manipulation
+    title: "Prohibition on the Employment, or Attempted Employment, of Manipulative and Deceptive Devices and Prohibition on Price Manipulation"
+    publisher: "Commodity Futures Trading Commission (Federal Register, 76 FR 41398)"
+    year: 2011
+    url: "https://www.govinfo.gov/content/pkg/FR-2011-07-14/pdf/2011-17549.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2011-07-14/pdf/2011-17549.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "Adopts Rule 180.1 under the Dodd-Frank Act, which prohibits fraud and manipulation in swaps and commodity contracts and reaches reckless conduct whether or not an artificial price results."
+  - id: ferc-2006-order-670
+    title: "Order No. 670: Prohibition of Energy Market Manipulation"
+    publisher: "Federal Energy Regulatory Commission (Federal Register, 71 FR 4244)"
+    year: 2006
+    url: "https://www.govinfo.gov/content/pkg/FR-2006-01-26/pdf/06-716.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2006-01-26/pdf/06-716.pdf"
+    cadence: one-off
+    importance: seminal
+    pillars: [trading-risk, regulation-institutions]
+    why: "Creates 18 CFR Part 1c, FERC's anti-manipulation rule and the legal basis for its market manipulation cases in power and gas."
+  - id: ferc-2010-order-741
+    title: "Order No. 741: Credit Reforms in Organized Wholesale Electric Markets"
+    publisher: "Federal Energy Regulatory Commission (Federal Register, 75 FR 65942)"
+    year: 2010
+    url: "https://www.govinfo.gov/content/pkg/FR-2010-10-27/pdf/2010-27129.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2010-10-27/pdf/2010-27129.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "Requires each RTO and ISO to show that its tariff meets rules on managing risk and using credit, the baseline for collateral practice in US organized markets."
+  - id: frb-2016-physical-commodities
+    title: "Regulations Q and Y; Risk-Based Capital and Other Regulatory Requirements for Activities of Financial Holding Companies Related to Physical Commodities and Risk-Based Capital Requirements for Merchant Banking Investments"
+    publisher: "Board of Governors of the Federal Reserve System (Federal Register, 81 FR 67220)"
+    year: 2016
+    url: "https://www.govinfo.gov/content/pkg/FR-2016-09-30/pdf/2016-23349.pdf"
+    pdf_url: "https://www.govinfo.gov/content/pkg/FR-2016-09-30/pdf/2016-23349.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, utilities-finance]
+    why: "Proposed limits on physical commodity trading by financial holding companies, including rescinding the findings behind orders that let some of them do energy management and energy tolling, a window on how banks built physical power and gas books."
+  - id: senate-2007-excessive-speculation
+    title: "Excessive Speculation in the Natural Gas Market"
+    publisher: "US Senate Permanent Subcommittee on Investigations"
+    year: 2007
+    url: "https://www.govinfo.gov/app/details/CHRG-110shrg36616"
+    pdf_url: "https://www.govinfo.gov/content/pkg/CHRG-110shrg36616/pdf/CHRG-110shrg36616.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, natural-gas, regulation-institutions]
+    why: "Hearing record from June and July 2007 on Amaranth, with exhibits including NYMEX warning letters, showing how positions could move to ICE without NYMEX or CFTC scrutiny or limits."
+  - id: gao-2007-energy-derivatives
+    title: "Commodity Futures Trading Commission: Trends in Energy Derivatives Markets Raise Questions about CFTC's Oversight"
+    publisher: "US Government Accountability Office"
+    year: 2007
+    url: "https://www.govinfo.gov/app/details/GAOREPORTS-GAO-08-25"
+    pdf_url: "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-25/pdf/GAOREPORTS-GAO-08-25.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "GAO-08-25 asked Congress to explore the CFTC's authority over energy derivatives trading, especially in exempt commercial markets, and recommended better public information and enforcement measures."
+  - id: cftc-2007-exempt-commercial-markets
+    title: "Report on the Oversight of Trading on Regulated Futures Exchanges and Exempt Commercial Markets"
+    publisher: "Commodity Futures Trading Commission"
+    year: 2007
+    url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/pr5403-07_ecmreport.pdf"
+    pdf_url: "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/pr5403-07_ecmreport.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, regulation-institutions]
+    why: "CFTC review after a September 2007 hearing, which singled out ICE's look-alike natural gas contract, settled against the NYMEX benchmark, as a sign that exempt markets had taken on the characteristics of exchanges."
+  - id: cftc-2020-wti-negative-price
+    title: "Trading in NYMEX WTI Crude Oil Futures Contract Leading up to, on, and around April 20, 2020"
+    publisher: "U.S. Commodity Futures Trading Commission"
+    year: 2020
+    url: "https://www.cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download"
+    pdf_url: "https://www.cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk, oil-refined-products]
+    why: "Staff chronology of the first negative WTI settlement, a stress case for expiry, storage and position risk that carries over to any physically delivered energy future."
+  - id: fsb-2023-commodities-markets
+    title: "The Financial Stability Aspects of Commodities Markets"
+    publisher: "Financial Stability Board"
+    year: 2023
+    url: "https://www.fsb.org/2023/02/the-financial-stability-aspects-of-commodities-markets/"
+    pdf_url: "https://www.fsb.org/uploads/P200223-2.pdf"
+    cadence: one-off
+    importance: recent
+    pillars: [trading-risk]
+    why: "Shows how the 2022 commodity shock produced a spike in margin calls and liquidity strains for commodities firms, the main reference for collateral as a source of market stress."
+  - id: rff-2019-merchant-hedges
+    title: "Reducing Risk in Merchant Wind and Solar Projects through Financial Hedges"
+    publisher: "Resources for the Future"
+    year: 2019
+    url: "https://www.rff.org/publications/working-papers/reducing-risk-merchant-wind-and-solar-projects-through-financial-hedges/"
+    pdf_url: "https://media.rff.org/documents/WP_19-06_Bartlett.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk]
+    why: "Working paper by Jay Bartlett comparing five hedge designs for merchant wind, including the risks each one does and does not hedge, using project data."
+  - id: trafigura-2015-commodity-trading-firms
+    title: "The Economics of Commodity Trading Firms: Abridged White Paper Summary"
+    publisher: "Trafigura (author Craig Pirrong, University of Houston)"
+    year: 2015
+    url: "https://www.trafigura.com/news-and-insights/publications/white-papers/2015/the-economics-of-commodity-trading-firms-abridged-version/"
+    pdf_url: "https://www.trafigura.com/media/k4ocz3zq/2015_trafigura_economics_of_commodity_trading_firms_abridged_en.pdf"
+    cadence: one-off
+    importance: core
+    pillars: [trading-risk]
+    why: "Pirrong's account of how trading firms earn their margin by transforming commodities in space, time and form, and of the risks and financing that come with it; Trafigura funded the research."
+  - id: nodal-exchange-2026-september-volumes
+    title: "Nodal Exchange achieves growth in all markets in September 2026"
+    publisher: "Nodal Exchange"
+    year: 2026
+    url: "https://www.nodalexchange.com/nodal-exchange-achieves-growth-in-all-markets-in-september-2026/"
+    pdf_url: "https://www.nodalexchange.com/wp-content/uploads/Nodal-Exchange-achieves-growth-in-all-markets-in-September-2026.pdf"
+    cadence: monthly
+    importance: recent
+    pillars: [trading-risk]
+    why: "Monthly volume release in which the exchange reports itself as the largest US power futures venue at the end of September 2026, with 1.431 billion MWh of open interest and about 55 percent market share."
+books:
+  - id: eydeland2003energy
+    title: "Energy and Power Risk Management: New Developments in Modeling, Pricing, and Hedging"
+    authors: [Alexander Eydeland, Krzysztof Wolyniec]
+    year: 2003
+    publisher: "John Wiley & Sons"
+    importance: core
+    pillars: [trading-risk, natural-gas]
+    why: "The standard practitioner text on modeling, pricing and hedging energy positions, including the fuel spreads that tie gas to power."
+  - id: burger2014managing
+    title: "Managing Energy Risk: A Practical Guide for Risk Management in Power, Gas and Other Energy Markets"
+    authors: [Markus Burger, Bernhard Graeber, Gero Schindlmayr]
+    year: 2014
+    publisher: "Wiley"
+    importance: core
+    pillars: [trading-risk]
+    why: "Covers energy markets, price modeling and risk management for power and gas in one volume, updating the authors' earlier book of the same main title."
+  - id: geman2005commodities
+    title: "Commodities and Commodity Derivatives: Modeling and Pricing for Agriculturals, Metals and Energy"
+    authors: [Hélyette Geman]
+    year: 2005
+    publisher: "Wiley"
+    importance: core
+    pillars: [trading-risk]
+    why: "A standard reference on modeling and pricing commodity derivatives across agriculture, metals and energy."
+  - id: swindle2014valuation
+    title: "Valuation and Risk Management in Energy Markets"
+    authors: [Glen Swindle]
+    year: 2014
+    publisher: "Cambridge University Press"
+    importance: core
+    pillars: [trading-risk]
+    why: "Connects quantitative methods to desk practice for valuing and risk managing energy positions."
+  - id: benth2008stochastic
+    title: "Stochastic Modeling of Electricity and Related Markets"
+    authors: [Fred Espen Benth, Jūratė Šaltytė Benth, Steen Koekebakker]
+    year: 2008
+    publisher: "World Scientific"
+    importance: core
+    pillars: [trading-risk]
+    why: "The main mathematical treatment of electricity spot and forward price dynamics and derivatives pricing."
+  - id: rosellon2013financial
+    title: "Financial Transmission Rights: Analysis, Experiences and Prospects"
+    authors: [Juan Rosellón, Tarjei Kristiansen]
+    year: 2013
+    publisher: "Springer London"
+    importance: core
+    pillars: [trading-risk, transmission-interconnection]
+    why: "The reference volume on FTR theory and market experience, with chapters on revenue adequacy and on the practical challenges of trading FTRs."
+  - id: edwards2010energy
+    title: "Energy Trading and Investing: Trading, Risk Management, and Structuring Deals in the Energy Markets"
+    authors: [Davis W. Edwards]
+    year: 2010
+    publisher: "McGraw-Hill"
+    importance: core
+    pillars: [trading-risk]
+    why: "Practitioner guide to energy trading, risk management and deal structuring."
+  - id: mclean2003smartest
+    title: "The Smartest Guys in the Room: The Amazing Rise and Scandalous Fall of Enron"
+    authors: [Bethany McLean, Peter Elkind]
+    year: 2003
+    publisher: "Portfolio"
+    importance: core
+    pillars: [trading-risk]
+    why: "The standard narrative of Enron's rise and collapse, the defining blow-up in US energy trading."
+datasets:
+  - id: cftc-cot
+    name: "Commitments of Traders"
+    publisher: "Commodity Futures Trading Commission"
+    url: "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm"
+    access: free
+    pillars: [trading-risk, natural-gas]
+    what: "Weekly positions by trader category in futures and options, with natural gas and electricity groupings and NYMEX and ICE energy contracts, the public view of who is long and short."
+  - id: cftc-cleared-margin-reports
+    name: "Cleared Margin Reports"
+    publisher: "Commodity Futures Trading Commission"
+    url: "https://www.cftc.gov/MarketReports/ClearedMarginReports/index.htm"
+    access: free
+    pillars: [trading-risk]
+    what: "Monthly aggregate initial margin at clearing houses including CME, ICE Clear US and ICE Clear Europe, with cumulative data from December 2013, useful for tracking collateral demand."
+  - id: dtcc-public-price-dissemination
+    name: "Public Price Dissemination Dashboard"
+    publisher: "DTCC"
+    url: "https://pddata.dtcc.com/ppd/cftcdashboard"
+    access: free
+    pillars: [trading-risk]
+    what: "DTCC's public dashboard of swap transactions reported under CFTC rules, a free look at OTC prints that never appear on an exchange."
+  - id: eia-wholesale-markets
+    name: "Wholesale Electricity and Natural Gas Markets Data"
+    publisher: "US Energy Information Administration"
+    url: "https://www.eia.gov/electricity/wholesale/"
+    access: free
+    pillars: [trading-risk, wholesale-design]
+    what: "Daily volumes and high, low and weighted-average prices for seven major power hubs and their matching gas hubs, republished from ICE and updated biweekly, a free basis for hub-level spark spread work."
+  - id: eia-natural-gas-futures-prices
+    name: "Natural Gas Futures Prices (NYMEX)"
+    publisher: "U.S. Energy Information Administration"
+    url: "https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm"
+    access: free
+    pillars: [trading-risk, natural-gas]
+    what: "Free daily history of NYMEX natural gas futures prices, useful for curve work when licensed exchange data is out of reach."
+  - id: pjm-ftr-market-data
+    name: "PJM Financial Transmission Rights data"
+    publisher: "PJM Interconnection"
+    url: "https://www.pjm.com/markets-and-operations/ftr"
+    access: free
+    pillars: [trading-risk]
+    what: "Annual and monthly FTR auction results, valid nodes and paths, modeled contingencies and the participant list in CSV and spreadsheet files, including round-level 2026/2027 annual auction results."
+  - id: ice-report-center
+    name: "ICE Report Center"
+    publisher: "Intercontinental Exchange"
+    url: "https://www.ice.com/report-center"
+    access: paid
+    pillars: [trading-risk]
+    what: "End-of-day futures and options reports, settlement prices and delivery data from ICE's exchanges; reports are listed on the site and CSV packages are sold by subscription."
+  - id: nodal-exchange-market-data
+    name: "Nodal Exchange Market Data"
+    publisher: "Nodal Exchange"
+    url: "https://www.nodalexchange.com/resources/market-data/"
+    access: free
+    pillars: [trading-risk]
+    what: "End-of-day futures and options reports with settlement prices, open interest and volume, plus deliveries and option exercise reports; each download passes a captcha, so it suits manual pulls rather than scripts."
+  - id: ferc-eqr
+    name: "FERC Form 920 Electric Quarterly Report (EQR)"
+    publisher: "FERC, distributed by Catalyst Cooperative through PUDL"
+    url: "https://docs.catalyst.coop/pudl/en/latest/data_sources/ferceqr.html"
+    access: free
+    pillars: [trading-risk, wholesale-design]
+    what: "Seller-reported contract terms and transactions for bilateral power sales, covering 2013Q3 to 2026Q2 at about 120 GB, the main public window on OTC power trading."
+  - id: ngi-price-index-data
+    name: "NGI Price Index Data"
+    publisher: "Natural Gas Intelligence"
+    url: "https://naturalgasintel.com/services/ngi-price-index-data/"
+    access: paid
+    pillars: [trading-risk, natural-gas]
+    what: "Daily and bidweek physical gas price indexes at regional hubs such as Henry Hub, Houston Ship Channel and Malin, the practical source for basis work."

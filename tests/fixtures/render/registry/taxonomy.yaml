@@ -1,0 +1,16 @@
+concepts:
+  - name: Capacity Market
+    aliases: [capacity auction, RPM, capacity]
+    no_autolink: [capacity]
+    pillars: [capacity-adequacy]
+  - name: Locational Marginal Pricing
+    aliases: [LMP, nodal pricing]
+    pillars: [wholesale-design]
+  - name: Interconnection Queue
+    aliases: [interconnection backlog]
+    pillars: [transmission-interconnection]
+entities:
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    pillars: [regional-markets]
