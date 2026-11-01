@@ -7,7 +7,6 @@ import unicodedata
 from datetime import UTC, date, datetime
 from pathlib import Path
 
-import click
 import pytest
 import typer
 import yaml
@@ -2079,4 +2078,4 @@ def test_cli_is_registered_with_the_main_app():
     result = CliRunner().invoke(app, ["render", "run", "--help"])
     assert result.exit_code == 0
     # Typer forces colour under GitHub Actions, which splits the flag across escape codes.
-    assert "--only" in click.unstyle(result.output)
+    assert "--only" in re.sub(r"\x1b\[[0-9;]*m", "", result.output)
