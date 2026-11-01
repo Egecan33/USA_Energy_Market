@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frontmatter.schema.json",
+  "title": "NoteFrontmatter",
+  "description": "Frontmatter contract for every vault note. Dates are validated as strings after YAML parsing.",
+  "type": "object",
+  "required": ["type", "title", "status", "created", "updated"],
+  "properties": {
+    "type": {
+      "enum": [
+        "moc", "concept", "market", "agency", "company", "organization", "person", "law",
+        "event", "insight", "playbook", "guide", "paper", "report", "book", "dataset", "show",
+        "episode", "transcript", "system"
+      ]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "pillars": { "type": "array", "items": { "$ref": "episode_mining.schema.json#/$defs/pillar" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "status": { "enum": ["seed", "draft", "solid", "verified"] },
+    "created": { "$ref": "#/$defs/date" },
+    "updated": { "$ref": "#/$defs/date" },
+    "as_of": { "$ref": "#/$defs/date" },
+    "sources": { "type": "array", "items": { "type": "string" } },
+    "generated": { "type": "boolean", "description": "True for notes owned by `kb render`. Hand edits are overwritten." },
+    "confidence": { "enum": ["low", "medium", "high"] },
+    "signal": { "type": "integer", "minimum": 1, "maximum": 5 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "paper" } } },
+      "then": { "required": ["authors", "year", "importance", "fulltext"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "report" } } },
+      "then": { "required": ["publisher", "year", "importance", "fulltext"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "episode" } } },
+      "then": { "required": ["show", "date"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "transcript" } } },
+      "then": { "required": ["show", "date", "episode", "transcript_source"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "show" } } },
+      "then": { "required": ["tier", "hosts"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "insight" } } },
+      "then": { "required": ["confidence", "sources"] }
+    }
+  ],
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+  }
+}

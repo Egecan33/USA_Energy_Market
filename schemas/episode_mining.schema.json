@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_mining.schema.json",
+  "title": "EpisodeMining",
+  "description": "Structured knowledge extracted from one podcast transcript. `at` is HH:MM:SS for timed transcripts, or a paragraph ID such as p0012 for untimed ones.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id", "one_liner", "summary", "why_it_matters", "signal", "pillars", "guests",
+    "sections", "claims", "numbers", "mental_models", "predictions", "disagreements",
+    "concepts", "new_concepts", "entities", "references", "open_questions"
+  ],
+  "properties": {
+    "episode_id": { "type": "string", "minLength": 3 },
+    "one_liner": { "type": "string", "minLength": 20, "maxLength": 240 },
+    "summary": { "type": "string", "minLength": 300, "description": "150 to 350 word narrative of the argument, not a topic list." },
+    "why_it_matters": { "type": "string", "minLength": 40 },
+    "signal": { "type": "integer", "minimum": 1, "maximum": 5, "description": "Durable insight density. 5 is a must-listen, 1 is news recap or promotion." },
+    "pillars": { "type": "array", "minItems": 1, "maxItems": 5, "items": { "$ref": "#/$defs/pillar" } },
+    "guests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role", "org"],
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "role": { "type": ["string", "null"] },
+          "org": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["at", "title", "summary"],
+        "properties": {
+          "at": { "$ref": "#/$defs/at" },
+          "title": { "type": "string", "minLength": 3 },
+          "summary": { "type": "string", "minLength": 10 }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "kind", "speaker", "at", "quote", "concepts", "confidence"],
+        "properties": {
+          "text": { "type": "string", "minLength": 20, "description": "Self-contained statement readable with no surrounding context." },
+          "kind": { "enum": ["fact", "mechanism", "number", "forecast", "opinion"] },
+          "speaker": { "type": "string", "minLength": 2 },
+          "at": { "$ref": "#/$defs/at" },
+          "quote": { "type": "string", "minLength": 15, "description": "Verbatim words copied from the transcript." },
+          "concepts": { "type": "array", "items": { "type": "string" } },
+          "confidence": { "enum": ["high", "medium", "low"], "description": "How well supported the claim is, not how sure the speaker sounds." }
+        }
+      }
+    },
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["metric", "value", "unit", "as_of", "region", "speaker", "at"],
+        "properties": {
+          "metric": { "type": "string", "minLength": 3 },
+          "value": { "type": "string", "minLength": 1 },
+          "unit": { "type": ["string", "null"] },
+          "as_of": { "type": ["string", "null"], "description": "When the number applies, in YYYY, YYYY-MM or YYYY-MM-DD form." },
+          "region": { "type": ["string", "null"] },
+          "speaker": { "type": "string", "minLength": 2 },
+          "at": { "$ref": "#/$defs/at" }
+        }
+      }
+    },
+    "mental_models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "explanation", "speaker", "at"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "explanation": { "type": "string", "minLength": 20 },
+          "speaker": { "type": "string", "minLength": 2 },
+          "at": { "$ref": "#/$defs/at" }
+        }
+      }
+    },
+    "predictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "speaker", "at", "quote", "deadline"],
+        "properties": {
+          "text": { "type": "string", "minLength": 15 },
+          "speaker": { "type": "string", "minLength": 2 },
+          "at": { "$ref": "#/$defs/at" },
+          "quote": { "type": "string", "minLength": 15 },
+          "deadline": { "type": ["string", "null"], "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$", "description": "Date by which the prediction can be scored." }
+        }
+      }
+    },
+    "disagreements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "position", "against", "speaker", "at"],
+        "properties": {
+          "topic": { "type": "string", "minLength": 3 },
+          "position": { "type": "string", "minLength": 10 },
+          "against": { "type": "string", "minLength": 3, "description": "The view being challenged, and who holds it." },
+          "speaker": { "type": "string", "minLength": 2 },
+          "at": { "$ref": "#/$defs/at" }
+        }
+      }
+    },
+    "concepts": { "type": "array", "items": { "type": "string" }, "description": "Canonical names from registry/taxonomy.yaml." },
+    "new_concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "definition", "aliases"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "definition": { "type": "string", "minLength": 15 },
+          "aliases": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "kind"],
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "kind": { "enum": ["market", "agency", "company", "organization", "person", "law", "event"] }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "title", "author", "at"],
+        "properties": {
+          "kind": { "enum": ["paper", "report", "book", "podcast", "dataset", "other"] },
+          "title": { "type": "string", "minLength": 3 },
+          "author": { "type": ["string", "null"] },
+          "at": { "$ref": "#/$defs/at" }
+        }
+      }
+    },
+    "open_questions": { "type": "array", "items": { "type": "string", "minLength": 10 } }
+  },
+  "$defs": {
+    "at": { "type": "string", "pattern": "^(\\d{2}:\\d{2}:\\d{2}|p\\d{4})$" },
+    "pillar": {
+      "enum": [
+        "grid-fundamentals", "wholesale-design", "capacity-adequacy", "regional-markets",
+        "transmission-interconnection", "regulation-institutions", "utilities-finance",
+        "generation", "storage-flexibility", "demand-load-growth", "natural-gas",
+        "oil-refined-products", "coal-nuclear-fuel", "environmental-markets",
+        "federal-policy-tax", "trading-risk", "project-finance-development",
+        "retail-affordability", "reliability-resilience", "data-analytics"
+      ]
+    }
+  }
+}
