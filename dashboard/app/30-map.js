@@ -8,7 +8,7 @@
   const KB = window.KB;
   const { h, s, fmt } = KB;
 
-  const SOURCE_LABEL = 'Başlangıç';
+  const SOURCE_LABEL = () => KB.t('view.start');
   const LABEL_FONT = '600 14px "Barlow Semi Condensed", Barlow, system-ui, sans-serif';
   const LABEL_FONT_SMALL = '600 13px "Barlow Semi Condensed", Barlow, system-ui, sans-serif';
   const ROW_FONT = '500 15px Barlow, system-ui, sans-serif';
@@ -69,7 +69,7 @@
     return lesson.status === 'plan' ? 'plan' : 'open';
   }
 
-  const STATE_WORD = { closed: 'bitti', open: 'okunmadı', plan: 'planlı, metni yok' };
+  const STATE_WORD = () => ({ closed: KB.t('view.complete'), open: KB.t('view.unread'), plan: KB.t('view.planned.text.pending') });
 
   // Walks a feeder from the bus. Power passes a breaker only when it is closed, so a section
   // stays dead behind any open breaker, even when a later lesson is already finished.
@@ -294,7 +294,7 @@
 
   function ariaFor(breaker, isPosition) {
     const { lesson, state } = breaker;
-    return `${lesson.code} ${lesson.title}, ${STATE_WORD[state]}${isPosition ? ', sıradaki ders' : ''}`;
+    return `${lesson.code} ${lesson.title}, ${STATE_WORD()[state]}${isPosition ? KB.t('view.next.lesson') : ''}`;
   }
 
   function paint(geo, options) {
@@ -305,7 +305,7 @@
       width: geo.width,
       height: geo.height,
       role: 'group',
-      'aria-label': 'Ders haritası. Ok tuşlarıyla dersler arasında gezin, Enter ile aç.',
+      'aria-label': KB.t('view.course.map.use.arrow.keys.to.move.between.lessons.and.enter.to.open.on'),
     });
 
     const liveLength = (feeder) => feeder.segments
@@ -327,7 +327,7 @@
       s('path', {
         d: `M${source.x - source.r * 0.6} ${source.y}c${source.r * 0.3} ${-source.r * 0.9} ${source.r * 0.3} ${-source.r * 0.9} ${source.r * 0.6} 0s${source.r * 0.3} ${source.r * 0.9} ${source.r * 0.6} 0`,
       })));
-    svg.append(s('text', { class: 'cm-source-name', x: source.labelX, y: source.labelY }, SOURCE_LABEL));
+    svg.append(s('text', { class: 'cm-source-name', x: source.labelX, y: source.labelY }, SOURCE_LABEL()));
 
     if (geo.bus) {
       const { x1, x2, y, sourceX } = geo.bus;
@@ -362,13 +362,13 @@
 
       if (feeder.toggle) {
         const { toggle } = feeder;
-        const word = toggle.open ? 'daralt' : 'aç';
+        const word = toggle.open ? KB.t('view.collapse') : KB.t('view.expand');
         const button = s('g', {
           class: 'cm-toggle',
           role: 'button',
           tabindex: focusKey === toggle.key ? '0' : '-1',
           'aria-expanded': String(toggle.open),
-          'aria-label': `${feeder.track.number} ${feeder.track.title}, ${toggle.count.text} ders bitti, ${word}`,
+          'aria-label': KB.t('view.map.toggle', { number: feeder.track.number, title: feeder.track.title, count: toggle.count.text, action: word }),
           'data-col': toggle.col,
           'data-row': toggle.row,
           'data-key': toggle.key,
@@ -400,7 +400,7 @@
         s('rect', { class: 'cm-hit', ...breaker.hit }),
         breakerMark(breaker, isPosition),
         breaker.code ? s('text', { class: 'cm-code', x: breaker.code.x, y: breaker.code.y }, breaker.code.text) : null,
-        breaker.flag ? s('text', { class: 'cm-flag', x: breaker.flag.x, y: breaker.flag.y }, 'sıradaki') : null,
+        breaker.flag ? s('text', { class: 'cm-flag', x: breaker.flag.x, y: breaker.flag.y }, KB.t('view.next.2')) : null,
         breaker.title ? textLines(breaker.title, isPosition ? 'cm-title is-position' : 'cm-title') : null);
         group.append(link);
       }
@@ -429,39 +429,39 @@
     const firstHue = KB.data.tracks[0] ? KB.data.tracks[0].hueVar : 'var(--ink)';
     return h('div', { class: 'cmap__legend' },
       h('ul', null,
-        h('li', null, legendSymbol('cm-bk cm-bk--closed'), 'Kapalı kesici: ders bitti'),
-        h('li', null, legendSymbol('cm-bk cm-bk--open'), 'Açık kesici: ders okunmadı'),
-        h('li', null, legendSymbol('cm-bk cm-bk--plan'), 'Kesik çizgi: planlı ders, metni henüz yok'),
-        h('li', null, legendLine('cm-line is-live', firstHue), 'Renkli hat: enerjili bölüm'),
-        h('li', null, legendLine('cm-line'), 'Gri hat: enerjisiz bölüm')),
-      h('p', null, 'Renkler Kuzey Amerika kontrol odası kuralını izler: kırmızı kapalı, yeşil açık. Yeşil burada "bitti" demek değildir. Her hattın rengi yalnızca hattı tanıtır.'));
+        h('li', null, legendSymbol('cm-bk cm-bk--closed'), KB.t('view.closed.breaker.lesson.complete')),
+        h('li', null, legendSymbol('cm-bk cm-bk--open'), KB.t('view.open.breaker.lesson.unread')),
+        h('li', null, legendSymbol('cm-bk cm-bk--plan'), KB.t('view.dashed.outline.planned.lesson.text.pending')),
+        h('li', null, legendLine('cm-line is-live', firstHue), KB.t('view.colored.line.energized.section')),
+        h('li', null, legendLine('cm-line'), KB.t('view.gray.line.de.energized.section'))),
+      h('p', null, KB.t('view.colors.follow.the.north.american.control.room.convention.red.means.clo')));
   }
 
   // The text equivalent of the drawing, also useful as a plain contents list.
   function textList() {
     return h('details', { class: 'cmap__list' },
-      h('summary', null, 'Haritayı liste olarak göster'),
+      h('summary', null, KB.t('view.show.the.map.as.a.list')),
       h('ol', null, KB.data.tracks.map((track) => {
         const rows = feederStates(track);
         const done = rows.filter((row) => row.state === 'closed').length;
         return h('li', null,
-          h('p', { class: 'cmap__list-track' }, `${track.title}: ${rows.length} dersten ${done} tanesi bitti`),
+          h('p', { class: 'cmap__list-track' }, KB.t('view.map.track.progress', { title: track.title, done: fmt.int(done), total: fmt.int(rows.length) })),
           h('ol', null, rows.map(({ lesson, state }) => h('li', null,
-            h('a', { href: `#ders-${lesson.id}` }, lesson.title), ` (${STATE_WORD[state]})`))));
+            h('a', { href: `#ders-${lesson.id}` }, lesson.title), ` (${STATE_WORD()[state]})`))));
       })));
   }
 
   function tipFor(lesson, state) {
-    const minutes = lesson.minutes ? `${fmt.int(lesson.minutes)} dakika` : '';
+    const minutes = lesson.minutes ? KB.t('view.minutes', { count: fmt.int(lesson.minutes) }) : '';
     return [
       h('strong', null, `${lesson.code} ${lesson.title}`),
-      h('span', null, [STATE_WORD[state], minutes].filter(Boolean).join(', ')),
+      h('span', null, [STATE_WORD()[state], minutes].filter(Boolean).join(', ')),
     ];
   }
 
   KB.courseMap = function courseMap(host) {
     const draw = h('div', { class: 'cmap__draw' });
-    const root = h('section', { class: 'cmap', 'aria-label': 'Ders haritası' }, draw, legend());
+    const root = h('section', { class: 'cmap', 'aria-label': KB.t('view.course.map') }, draw, legend());
     let list = textList();
     root.append(list);
     host.append(root);

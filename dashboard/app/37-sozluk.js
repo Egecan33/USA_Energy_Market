@@ -8,6 +8,7 @@
   const PAGE = 50;
   const filters = { text: '', pillar: '', page: 0 };
   let sorted = null;
+  KB.on('language', () => { sorted = null; });
 
   function allTerms() {
     if (!sorted) {
@@ -32,22 +33,22 @@
   function row(term) {
     return h('li', { class: 'row row--tight' },
       h('h2', { class: 'row__title', lang: 'en' }, h('a', { href: `#terim-${term.id}` }, term.name)),
-      term.tr ? h('p', { class: 'term-tr' }, term.tr) : null,
-      definitionOf(term) ? h('p', { class: 'muted', lang: 'en' }, definitionOf(term)) : null);
+      term.tr ? h('p', { class: 'term-tr', lang: 'tr' }, term.tr) : null,
+      definitionOf(term) ? h('p', { class: 'muted', lang: term.definition_lang || 'en' }, definitionOf(term)) : null);
   }
 
   KB.route('sozluk', {
     nav: 'sozluk',
-    title: 'Sözlük',
+    title: () => KB.t('view.glossary'),
     render(main) {
       const sheet = h('div', { class: 'sheet' },
-        KB.ui.pageHead('Sözlük', 'ABD terimleri İngilizce kalır. Türkçe karşılığı varsa yanında yazar. Tanımlar kaynak dilindedir.'));
+        KB.ui.pageHead(KB.t('view.glossary'), KB.t('view.us.terms.retain.their.english.names.turkish.equivalents.appear.alongsi')));
       main.append(sheet);
       if (!KB.data.terms.length) {
         sheet.append(KB.ui.empty({
-          title: 'Sözlük boş',
-          text: 'Terimler henüz derlenmedi.',
-          how: 'registry/taxonomy.yaml veya registry/shards/taxonomy/ dolunca terimler buraya gelir.',
+          title: KB.t('view.the.glossary.is.empty'),
+          text: KB.t('view.terms.have.not.been.built.yet'),
+          how: KB.t('view.add.terms.to.registry.taxonomy.yaml.or.registry.shards.taxonomy.to.pop'),
         }));
         return;
       }
@@ -59,7 +60,7 @@
         const start = filters.page * PAGE;
         results.replaceChildren(
           found.length ? h('ul', { class: 'rows' }, found.slice(start, start + PAGE).map(({ term }) => row(term)))
-            : KB.ui.empty({ title: 'Eşleşen terim yok', text: 'Başka bir yazım dene ya da konu süzgecini kaldır.' }),
+            : KB.ui.empty({ title: KB.t('view.no.matching.terms'), text: KB.t('view.try.another.spelling.or.remove.the.topic.filter') }),
           found.length > PAGE ? KB.ui.pager({
             page: filters.page,
             size: PAGE,
@@ -75,8 +76,8 @@
       sheet.append(
         h('div', { class: 'filters' },
           KB.ui.textField({
-            label: 'Terim ara',
-            placeholder: 'LMP, uplift, kapasite',
+            label: KB.t('view.search.terms'),
+            placeholder: KB.t('view.lmp.uplift.capacity'),
             value: filters.text,
             onInput: (value) => {
               filters.text = value;
@@ -85,16 +86,16 @@
             },
           }),
           KB.ui.select({
-            label: 'Konu',
+            label: KB.t('view.topic'),
             value: filters.pillar,
-            options: [{ value: '', label: 'Bütün konular' }, ...KB.data.pillars.map((pillar) => ({ value: pillar.id, label: pillar.name }))],
+            options: [{ value: '', label: KB.t('view.all.topics') }, ...KB.data.pillars.map((pillar) => ({ value: pillar.id, label: pillar.name }))],
             onChange: (value) => {
               filters.pillar = value;
               filters.page = 0;
               draw();
             },
           })),
-        h('p', { class: 'muted count-line num' }, `${fmt.int(KB.data.terms.length)} terim`),
+        h('p', { class: 'muted count-line num' }, KB.t('view.glossary.count', { count: fmt.int(KB.data.terms.length) })),
         results,
       );
       draw();
@@ -103,15 +104,15 @@
 
   KB.routePrefix('terim-', {
     nav: 'sozluk',
-    title: 'Terim',
+    title: () => KB.t('view.term'),
     render(main, id) {
       const term = KB.idx.term.get(id);
       if (!term) {
         main.append(h('div', { class: 'sheet' }, KB.ui.empty({
-          title: 'Bu terim yok',
+          title: KB.t('view.term.not.found'),
           page: true,
-          text: 'Sözlükte bu adla bir terim bulunamadı.',
-          action: h('a', { class: 'btn', href: '#sozluk' }, 'Sözlüğe dön'),
+          text: KB.t('view.no.term.with.this.name.was.found.in.the.glossary'),
+          action: h('a', { class: 'btn', href: '#sozluk' }, KB.t('view.back.to.glossary')),
         })));
         return;
       }
@@ -120,14 +121,14 @@
       const definition = definitionOf(term);
       main.append(h('div', { class: 'sheet' },
         h('article', { class: 'read-column' },
-          h('p', { class: 'lesson-where' }, h('a', { href: '#sozluk' }, 'Sözlük')),
+          h('p', { class: 'lesson-where' }, h('a', { href: '#sozluk' }, KB.t('view.glossary'))),
           h('h1', { lang: 'en' }, term.name),
-          term.tr ? h('p', { class: 'lede' }, term.tr) : null,
-          definition ? h('p', { class: 'term-definition', lang: 'en' }, definition)
-            : h('p', { class: 'muted' }, 'Bu terimin tanımı henüz yazılmadı. Tanım taksonomi kaydından gelir.'),
+          term.tr ? h('p', { class: 'lede', lang: 'tr' }, term.tr) : null,
+          definition ? h('p', { class: 'term-definition', lang: term.definition_lang || 'en' }, definition)
+            : h('p', { class: 'muted' }, KB.t('view.no.definition.has.been.written.for.this.term.yet.definitions.come.from')),
           KB.ui.facts([
-            ['Diğer adlar', aliases.join(', ')],
-            ['Konu', KB.ui.pillarList(term.pillars)],
+            [KB.t('view.aliases'), aliases.join(', ')],
+            [KB.t('view.topic'), KB.ui.pillarList(term.pillars)],
           ]))));
     },
   });

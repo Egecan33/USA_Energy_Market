@@ -1,4 +1,4 @@
-// Turkish text helpers and the prefix index. Pure code, covered by dashboard/tests/text.test.mjs.
+// Locale-aware text helpers and the prefix index. Pure code, covered by dashboard/tests/text.test.mjs.
 (function () {
   'use strict';
 
@@ -23,6 +23,7 @@
     return KB.fold(text).split(/[^a-z0-9]+/).filter(Boolean);
   };
 
+  const EN_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 
   function number(value, decimals) {
@@ -30,7 +31,7 @@
     const numeric = Number(value);
     if (!Number.isFinite(numeric)) return '';
     const rounded = Number(numeric.toFixed(digits));
-    const text = new Intl.NumberFormat('tr-TR', {
+    const text = new Intl.NumberFormat(KB.language === 'tr' ? 'tr-TR' : 'en-US', {
       minimumFractionDigits: digits,
       maximumFractionDigits: digits,
     }).format(rounded === 0 ? 0 : rounded);
@@ -45,8 +46,8 @@
     // Axis ticks: in full under 10.000, then compact.
     compact(value) {
       const size = Math.abs(value);
-      if (size >= 1e6) return `${number(value / 1e6, size % 1e6 === 0 ? 0 : 1)} mn`;
-      if (size >= 1e4) return `${number(value / 1e3, size % 1e3 === 0 ? 0 : 1)} bin`;
+      if (size >= 1e6) return `${number(value / 1e6, size % 1e6 === 0 ? 0 : 1)}${KB.language === 'tr' ? ' mn' : 'm'}`;
+      if (size >= 1e4) return `${number(value / 1e3, size % 1e3 === 0 ? 0 : 1)}${KB.language === 'tr' ? ' bin' : 'k'}`;
       return number(value, 0);
     },
 
@@ -55,15 +56,15 @@
       const match = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?/.exec(String(value === null || value === undefined ? '' : value));
       if (!match) return value ? String(value) : '';
       const [, year, month, day] = match;
-      const monthName = month ? MONTHS[Number(month) - 1] : '';
+      const monthName = month ? (KB.language === 'tr' ? MONTHS : EN_MONTHS)[Number(month) - 1] : '';
       if (month && !monthName) return String(value);
-      if (day) return `${Number(day)} ${monthName} ${year}`;
+      if (day) return KB.language === 'tr' ? `${Number(day)} ${monthName} ${year}` : `${monthName} ${Number(day)}, ${year}`;
       return month ? `${monthName} ${year}` : year;
     },
   };
 
-  const collator = new Intl.Collator('tr', { sensitivity: 'base', numeric: true });
-  KB.compare = (a, b) => collator.compare(String(a === null || a === undefined ? '' : a), String(b === null || b === undefined ? '' : b));
+  const collators = Object.fromEntries(['en', 'tr'].map((lang) => [lang, new Intl.Collator(lang, { sensitivity: 'base', numeric: true })]));
+  KB.compare = (a, b) => collators[KB.language === 'tr' ? 'tr' : 'en'].compare(String(a === null || a === undefined ? '' : a), String(b === null || b === undefined ? '' : b));
 
   const STOP = new Set([
     'bir', 'bu', 'de', 'da', 've', 'ile', 'icin', 'olan', 'gibi', 'daha',

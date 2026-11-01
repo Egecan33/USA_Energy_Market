@@ -71,7 +71,8 @@
     return element.getAttribute('data-lab') || element.getAttribute('data-id') || '';
   }
 
-  function mountLabs(root) {
+  function mountLabs(root, options) {
+    const occurrences = new Map();
     const stops = [];
     for (const element of root.querySelectorAll('.lab-embed')) {
       const id = labIdOf(element);
@@ -79,7 +80,10 @@
       const meta = KB.idx.lab.get(id);
       const lab = KB.getLab(id);
       const title = (meta && meta.title) || (lab && lab.title) || id;
-      stops.push(KB.mountLab(element, id, { title }));
+      const occurrence = occurrences.get(id) || 0;
+      occurrences.set(id, occurrence + 1);
+      const instanceKey = options && options.lessonId ? `lesson:${options.lessonId}:${id}:${occurrence}` : undefined;
+      stops.push(KB.mountLab(element, id, { title, instanceKey }));
     }
     return () => stops.forEach((stop) => stop());
   }
@@ -87,7 +91,7 @@
   function wrapTables(root) {
     for (const table of root.querySelectorAll('table')) {
       if (table.parentElement && table.parentElement.classList.contains('table-wrap')) continue;
-      const wrap = h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': 'Tablo' });
+      const wrap = h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': KB.t('view.table') });
       table.replaceWith(wrap);
       wrap.append(table);
     }
@@ -110,7 +114,7 @@
       openLinksSafely(root);
       const stopTerms = options && options.terms ? KB.terms.link(root) : () => {};
       KB.renderMath(root);
-      const stopLabs = mountLabs(root);
+      const stopLabs = mountLabs(root, options);
       return () => {
         stopTerms();
         stopLabs();

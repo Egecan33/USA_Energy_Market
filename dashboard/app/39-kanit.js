@@ -7,8 +7,8 @@
   const { h, fmt } = KB;
 
   const PAGE = 30;
-  const KINDS = { claim: 'İddia', number: 'Sayı', prediction: 'Tahmin' };
-  const CONFIDENCE = { high: 'Yüksek', medium: 'Orta', low: 'Düşük' };
+  const KINDS = () => ({ claim: KB.t('view.claim'), number: KB.t('view.number'), prediction: KB.t('view.prediction') });
+  const CONFIDENCE = () => ({ high: KB.t('view.high'), medium: KB.t('view.medium'), low: KB.t('view.low') });
 
   const state = { kind: '', pillar: '', confidence: '', text: '', page: 0 };
   const folded = new WeakMap();
@@ -39,14 +39,14 @@
     return h('li', { class: 'row' },
       h('p', { class: 'evidence__text', lang: 'en' }, item.text || ''),
       h('p', { class: 'evidence__source' },
-        h('span', { class: 'muted' }, 'Kaynak: '),
+        h('span', { class: 'muted' }, KB.t('view.source.2')),
         sourceLink(item),
         item.citation ? h('span', { class: 'muted', lang: 'en' }, ` (${item.citation})`) : null),
       KB.ui.facts([
-        ['Tür', KINDS[item.kind] || item.kind],
-        ['Güven', CONFIDENCE[item.confidence] || item.confidence],
-        ['Tarih', fmt.date(item.as_of)],
-        ['Konu', KB.ui.pillarList(item.pillars)],
+        [KB.t('view.type'), KINDS()[item.kind] || item.kind],
+        [KB.t('view.confidence'), CONFIDENCE()[item.confidence] || item.confidence],
+        [KB.t('view.date'), fmt.date(item.as_of)],
+        [KB.t('view.topic'), KB.ui.pillarList(item.pillars)],
       ]));
   }
 
@@ -54,26 +54,26 @@
     const { totals, shown } = KB.data.evidence;
     const total = totals.claims + totals.numbers + totals.predictions;
     const held = shown.claims + shown.numbers + shown.predictions;
-    const parts = `${fmt.int(totals.claims)} iddia, ${fmt.int(totals.numbers)} sayı, ${fmt.int(totals.predictions)} tahmin`;
+    const parts = KB.t('view.evidence.parts', { claims: fmt.int(totals.claims), numbers: fmt.int(totals.numbers), predictions: fmt.int(totals.predictions) });
     if (held < total) {
-      return `Bilgi tabanında toplam ${fmt.int(total)} kanıt var: ${parts}. Dosya boyutu sınırı yüzünden sayfada en değerli ${fmt.int(held)} tanesi duruyor.`;
+      return KB.t('view.evidence.limited', { total: fmt.int(total), parts, held: fmt.int(held) });
     }
-    return `Bilgi tabanında toplam ${fmt.int(total)} kanıt var: ${parts}.`;
+    return KB.t('view.evidence.total', { total: fmt.int(total), parts });
   }
 
   KB.route('kanit', {
     nav: 'kanit',
-    title: 'Kanıt',
+    title: () => KB.t('view.evidence'),
     render(main) {
       const { items } = KB.data.evidence;
       const sheet = h('div', { class: 'sheet' },
-        KB.ui.pageHead('Kanıt', 'Kaynaklardan çıkarılan iddialar, sayılar ve tahminler. Bir alıntı birinin bunu söylediğini kanıtlar, doğru olduğunu değil.'));
+        KB.ui.pageHead(KB.t('view.evidence'), KB.t('view.claims.numbers.and.predictions.extracted.from.sources.a.quotation.show')));
       main.append(sheet);
       if (!items.length) {
         sheet.append(KB.ui.empty({
-          title: 'Henüz kanıt yok',
-          text: 'Madencilik tamamlanan kaynak olmadığı için liste boş.',
-          how: 'kb mined todo sıradaki kaynakları gösterir. data/mined/ doldukça kanıtlar bir sonraki derlemede burada görünür.',
+          title: KB.t('view.no.evidence.yet'),
+          text: KB.t('view.the.list.is.empty.because.no.sources.have.been.mined.yet'),
+          how: KB.t('view.kb.mined.todo.lists.the.next.sources.extractions.in.data.mined.appear.'),
         }));
         return;
       }
@@ -84,10 +84,10 @@
         const pages = Math.max(1, Math.ceil(found.length / PAGE));
         state.page = Math.min(state.page, pages - 1);
         const start = state.page * PAGE;
-        countLine.textContent = `${fmt.int(items.length)} kanıttan ${fmt.int(found.length)} tanesi gösteriliyor`;
+        countLine.textContent = KB.t('view.evidence.count', { shown: fmt.int(found.length), total: fmt.int(items.length) });
         results.replaceChildren(
           found.length ? h('ul', { class: 'rows' }, found.slice(start, start + PAGE).map(row))
-            : KB.ui.empty({ title: 'Eşleşen kanıt yok', text: 'Süzgeçleri gevşet ya da başka bir yazım dene.' }),
+            : KB.ui.empty({ title: KB.t('view.no.matching.evidence'), text: KB.t('view.broaden.the.filters.or.try.another.spelling') }),
           found.length > PAGE ? KB.ui.pager({
             page: state.page,
             size: PAGE,
@@ -107,7 +107,7 @@
       const option = (key, label, values) => KB.ui.select({
         label,
         value: state[key],
-        options: [{ value: '', label: 'Hepsi' }, ...values],
+        options: [{ value: '', label: KB.t('view.all') }, ...values],
         onChange: (value) => {
           state[key] = value;
           refilter();
@@ -117,17 +117,17 @@
         h('p', { class: 'read-text' }, totalsLine()),
         h('div', { class: 'filters' },
           KB.ui.textField({
-            label: 'Kanıtlarda ara',
-            placeholder: 'Sözcük veya kaynak adı',
+            label: KB.t('view.search.evidence'),
+            placeholder: KB.t('view.word.or.source.name'),
             value: state.text,
             onInput: (value) => {
               state.text = value;
               refilter();
             },
           }),
-          option('kind', 'Tür', Object.entries(KINDS).map(([value, label]) => ({ value, label }))),
-          option('pillar', 'Konu', KB.data.pillars.map((pillar) => ({ value: pillar.id, label: pillar.name }))),
-          option('confidence', 'Güven', Object.entries(CONFIDENCE).map(([value, label]) => ({ value, label })))),
+          option('kind', KB.t('view.type'), Object.entries(KINDS()).map(([value, label]) => ({ value, label }))),
+          option('pillar', KB.t('view.topic'), KB.data.pillars.map((pillar) => ({ value: pillar.id, label: pillar.name }))),
+          option('confidence', KB.t('view.confidence'), Object.entries(CONFIDENCE()).map(([value, label]) => ({ value, label })))),
         countLine,
         results,
       );

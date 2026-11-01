@@ -12,6 +12,10 @@
   const GAP = /^[\s -]{1,2}$/;
 
   let table = null;
+  KB.on('language', () => {
+    table = null;
+    KB.ui.tip.hide();
+  });
 
   function addName(term, name, blocked) {
     const raw = String(name || '').trim();
@@ -93,7 +97,7 @@
     const definition = term.definition || '';
     return [
       h('strong', null, term.name),
-      term.tr ? h('span', null, term.tr) : null,
+      term.tr ? h('span', { lang: 'tr' }, term.tr) : null,
       definition ? h('p', { class: 'tip__text', lang: term.definition_lang || 'en' }, definition) : null,
     ].filter(Boolean);
   }

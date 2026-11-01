@@ -12,6 +12,7 @@ import base64
 import json
 import math
 import re
+import zlib
 from collections import Counter
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
@@ -40,7 +41,7 @@ from kb.selection import estimated_seconds
 from kb.textutil import block_id, normalize_for_match, parse_ts, printable_line, safe_title, slugify
 from kb.transcripts.store import transcript_path
 
-PAGE_TITLE = "ABD Enerji Bilgi Bankası"
+PAGE_TITLE = "US Energy Knowledge Base"
 MAX_PAGE_BYTES = 16_000_000
 
 _LESSON_STATUSES = ("taslak", "dogrulandi")
@@ -718,6 +719,7 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
         # Anything else reads as taslak, since only a check earns dogrulandi.
         "status": status if status in _LESSON_STATUSES else _LESSON_STATUSES[0],
         "as_of": _text(meta.get("as_of")),
+        "updated": _text(meta.get("updated")),
         "html": rendered.html,
         "headings": rendered.headings,
         "labs": _texts(meta.get("labs")),
@@ -736,26 +738,61 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
 
 
 def _lessons(run: _Run, targets: Mapping[str, str]) -> dict[str, dict]:
+    """Keep only actual usable variants; projection chooses a fallback at read time."""
+    root = run.paths.dashboard_content / "lessons"
+    # Flat lessons are a legacy Turkish input. A tr/ file always takes precedence.
+    files = {"tr": {path.stem: path for path in sorted(root.glob("*.md"))}}
+    for language in ("en", "tr"):
+        files.setdefault(language, {}).update(
+            (path.stem, path) for path in sorted((root / language).glob("*.md"))
+        )
     lessons = {}
-    for path in sorted((run.paths.dashboard_content / "lessons").glob("*.md")):
-        note = run.read_note(path)
-        if note is not None:
-            lessons[path.stem] = _lesson_row(run, path.stem, note, targets)
+    for lesson_id in sorted(files["en"].keys() | files["tr"].keys()):
+        variants: dict = {"id": lesson_id, "en": None, "tr": None}
+        quizzes = {}
+        for language in ("en", "tr"):
+            path = files[language].get(lesson_id)
+            if path is None:
+                continue
+            note = run.read_note(path)
+            if note is None:
+                continue
+            if not note.body.strip():
+                run.warn(f"{run.relative(path)}: empty lesson, so this language is absent")
+                continue
+            row = _lesson_row(run, lesson_id, note, targets)
+            if not row["html"].strip():
+                run.warn(f"{run.relative(path)}: empty rendered lesson, so this language is absent")
+                continue
+            variants[language] = row
+            quizzes[language] = [
+                (len(_texts(item.get("choices"))), item.get("answer"))
+                for item in _items(note.meta, "quiz")
+            ]
+        if variants["en"] is not None and variants["tr"] is not None:
+            if quizzes["en"] != quizzes["tr"]:
+                raise ValueError(f"lesson {lesson_id}: quiz question/choice counts or answers differ")
+        if variants["en"] is not None or variants["tr"] is not None:
+            lessons[lesson_id] = variants
     return lessons
 
 
-def _track_lesson(plan: dict, written: dict | None) -> dict:
-    """Describe a lesson on the course map. A written lesson speaks for itself."""
+def _track_lesson(plan: dict, variants: dict | None) -> dict:
+    """Keep both catalogue labels, and describe each written lesson only once."""
     lesson_id = _text(plan.get("id"))
-    written = written or {}
+    variants = variants or {}
+    english = variants.get("en") or {}
+    turkish = variants.get("tr") or {}
+    written = english or turkish
     return {
         "id": lesson_id,
-        "title": written.get("title") or _text(plan.get("title")) or lesson_id,
+        "title": english.get("title") or _text(plan.get("title")) or lesson_id,
+        "title_tr": turkish.get("title") or _text(plan.get("title_tr")),
         "minutes": written.get("minutes") or _number(plan.get("minutes")),
         "status": written.get("status", _PLANNED),
         "labs": written.get("labs") or _texts(plan.get("labs")),
-        # Not in the contract, but it is all a planned lesson's page has to say.
         "bridge": _text(plan.get("bridge")),
+        "bridge_tr": _text(plan.get("bridge_tr")),
     }
 
 
@@ -767,7 +804,7 @@ def _tracks(run: _Run, lessons: dict[str, dict]) -> list[dict]:
         placed |= {_text(plan.get("id")) for plan in plans}
         tracks.append(
             {
-                **_fields(track, ("id", "title", "summary")),
+                **_fields(track, ("id", "title", "title_tr", "summary", "summary_tr")),
                 "hue": _number(track.get("hue")) or position % _HUES + 1,
                 "lessons": [
                     _track_lesson(plan, lessons.get(_text(plan.get("id")))) for plan in plans
@@ -780,7 +817,7 @@ def _tracks(run: _Run, lessons: dict[str, dict]) -> list[dict]:
 
 
 def _labs(run: _Run) -> list[dict]:
-    keys = ("id", "title", "summary", "track", "lesson")
+    keys = ("id", "title", "title_tr", "summary", "summary_tr", "track", "lesson")
     return [_fields(entry, keys) for entry in _listed(run.content("labs.yaml"), "labs")]
 
 
@@ -960,12 +997,9 @@ def _evidence(
     return {"totals": counts, "shown": dict(counts), "items": items}
 
 
-def _trim_evidence(run: _Run, evidence: dict, excess: int) -> dict:
-    """Drop the weakest items until `excess` bytes are gone. The real totals stay on show."""
-    items = list(evidence["items"])
-    while items and excess > 0:
-        excess -= len(embed_json(items.pop()).encode("utf-8")) + len(",")
-    run.warn(f"evidence capped to fit the page: {len(items)} of {len(evidence['items'])} shown")
+def _trim_evidence(evidence: dict, count: int) -> dict:
+    """Keep a prefix of the strongest evidence, with the original totals visible."""
+    items = evidence["items"][:count]
     return {"totals": evidence["totals"], "shown": _evidence_counts(items), "items": items}
 
 
@@ -1010,7 +1044,12 @@ def _collect(run: _Run) -> dict:
         "as_of": _as_of(
             (episode.date.isoformat() for episode in catalog.values()),
             (guide["as_of"] for guide in guides),
-            (lesson["as_of"] for lesson in lessons.values()),
+            (
+                row["as_of"]
+                for variants in lessons.values()
+                for language in ("en", "tr")
+                if (row := variants[language]) is not None
+            ),
         ),
         "stats": {
             "shows": len(shows),
@@ -1119,12 +1158,16 @@ def _page_shell(run: _Run) -> tuple[str, str]:
     app_js = _read_all(paths.dashboard_app.glob("*.js"))
     labs_js = _read_all(paths.dashboard_labs.glob("*.js"))
     katex_css, katex_js = _katex(run)
+    inflater_path = paths.dashboard_vendor / "fflate" / "fflate-0.8.2.min.js"
+    inflater_js = inflater_path.read_text(encoding="utf-8") if inflater_path.is_file() else ""
+    if not inflater_js:
+        run.warn("vendored fflate decoder is absent; packed data requires DecompressionStream")
     if not app_js:
         run.warn("dashboard/app has no scripts, so the page stays blank")
 
     head = [
         "<!doctype html>",
-        '<html lang="tr">',
+        '<html lang="en">',
         "<head>",
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
@@ -1134,7 +1177,7 @@ def _page_shell(run: _Run) -> tuple[str, str]:
     head.append(f"<title>{PAGE_TITLE}</title>")
     head += [_inline_style(css) for css in (_font_faces(run), katex_css, *app_css) if css]
     head += ["</head>", "<body>", '<div id="app"></div>']
-    head += [_inline_script(script) for script in (katex_js, *app_js, *labs_js) if script]
+    head += [_inline_script(script) for script in (katex_js, inflater_js, *app_js, *labs_js) if script]
     head.append('<script type="application/json" id="kb-data">')
     return "\n".join(head), "</script>\n</body>\n</html>\n"
 
@@ -1160,16 +1203,40 @@ def build_dashboard(
     data = _collect(run)
     before, after = _page_shell(run)
 
-    embedded = embed_json(data)
-    excess = _byte_size(before + embedded + after) - max_bytes
-    if excess > 0:
-        data["evidence"] = _trim_evidence(run, data["evidence"], excess)
-        embedded = embed_json(data)
-    page = before + embedded + after
-    total = _byte_size(page)
-    if total > max_bytes:
-        run.warn(f"the page is {total} bytes, over the budget of {max_bytes}, with evidence cut")
+    def packed_page() -> str:
+        # zlib has no clock/header filename, so identical input gives identical bytes.
+        raw = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+        payload = zlib.compress(raw.encode("utf-8", "replace"), level=9)
+        envelope = {"encoding": "deflate-base64", "data": base64.b64encode(payload).decode("ascii")}
+        return before + embed_json(envelope) + after
 
+    page = packed_page()
+    if _byte_size(page) > max_bytes:
+        evidence = data["evidence"]
+        data["evidence"] = _trim_evidence(evidence, 0)
+        page = packed_page()
+        mandatory_size = _byte_size(page)
+        if mandatory_size > max_bytes:
+            raise ValueError(
+                f"mandatory dashboard content is {mandatory_size} bytes, "
+                f"over the budget of {max_bytes}; no output written"
+            )
+        # Measure actual compressed, assembled bytes. Always retain a known fitting prefix;
+        # compression need not save the same number of bytes for each evidence item.
+        lower, upper = 0, len(evidence["items"])
+        while lower + 1 < upper:
+            count = (lower + upper) // 2
+            data["evidence"] = _trim_evidence(evidence, count)
+            candidate = packed_page()
+            if _byte_size(candidate) <= max_bytes:
+                lower, page = count, candidate
+            else:
+                upper = count
+        data["evidence"] = _trim_evidence(evidence, lower)
+        run.warn(
+            f"evidence capped to fit the page: {lower} of {len(evidence['items'])} shown"
+        )
+    total = _byte_size(page)
     atomic_write_text(run.paths.dashboard_output, page)
     sections = {key: _byte_size(embed_json(value)) for key, value in data.items()}
-    return BuildReport(run.paths.dashboard_output, total, sections, run.warnings, total > max_bytes)
+    return BuildReport(run.paths.dashboard_output, total, sections, run.warnings, False)

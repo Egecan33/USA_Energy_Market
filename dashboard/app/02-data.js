@@ -58,7 +58,7 @@
       stats: Object.fromEntries(STAT_KEYS.map((key) => [key, count(stats[key])]).concat(
         stats.notes === undefined ? [] : [['notes', count(stats.notes)]],
       )),
-      pillars: list(source.pillars).map((pillar) => ({ ...pillar, name: PILLAR_NAMES[pillar.id] || pillar.name })),
+      pillars: list(source.pillars).map((pillar) => ({ ...pillar, name: KB.language === 'tr' ? (PILLAR_NAMES[pillar.id] || pillar.name) : pillar.name })),
       tracks: list(source.tracks).map((track) => ({ ...track, lessons: list(object(track).lessons) })),
       lessons: object(source.lessons),
       labs: list(source.labs),
@@ -124,28 +124,79 @@
     };
   }
 
-  KB.loadData = function loadData() {
-    const node = document.getElementById('kb-data');
-    let raw = null;
-    KB.dataProblem = '';
-    if (!node) {
-      KB.dataProblem = 'Sayfada veri bloğu yok.';
-    } else {
-      try {
-        raw = JSON.parse(node.textContent);
-      } catch (error) {
-        KB.dataProblem = 'Veri bloğu okunamadı.';
+  function localized(row, language) {
+    const result = { ...object(row) };
+    for (const field of ['title', 'summary', 'bridge']) {
+      if (language === 'tr' && typeof result[`${field}_tr`] === 'string' && result[`${field}_tr`]) {
+        result[field] = result[`${field}_tr`];
       }
     }
-    KB.data = normalize(raw);
+    return result;
+  }
+
+  // A projection is disposable. No index or view may write back into canonical source data.
+  KB.projectData = function projectData(raw, language) {
+    const source = JSON.parse(JSON.stringify(object(raw)));
+    const data = normalize(source);
+    data.pillars = list(source.pillars).map((pillar) => ({
+      ...pillar,
+      name: language === 'tr' ? (PILLAR_NAMES[pillar.id] || pillar.name) : pillar.name,
+    }));
+    data.lessons = {};
+    for (const [id, record] of Object.entries(object(source.lessons))) {
+      const row = object(record);
+      // Pre-language builds stored Turkish lessons flat; accept them without mislabelling them.
+      const variants = row.en || row.tr || 'en' in row || 'tr' in row ? row : { tr: row };
+      const usable = (value) => value && typeof value.html === 'string' && value.html.trim();
+      const other = language === 'en' ? 'tr' : 'en';
+      const selected = usable(variants[language]) ? language : usable(variants[other]) ? other : null;
+      if (!selected) continue;
+      data.lessons[id] = { ...variants[selected], id, contentLanguage: selected, isFallback: selected !== language };
+    }
+    data.tracks = data.tracks.map((track) => ({
+      ...localized(track, language),
+      lessons: track.lessons.map((lesson) => {
+        const row = localized(lesson, language);
+        const written = data.lessons[row.id];
+        if (!row.title) row.title = written ? written.title : row.id;
+        row.status = written ? written.status || row.status || 'taslak' : 'plan';
+        return row;
+      }),
+    }));
+    data.labs = data.labs.map((lab) => localized(lab, language));
+    return data;
+  };
+
+  KB.applyLanguageData = function applyLanguageData() {
+    KB.data = KB.projectData(KB.rawData, KB.language);
     KB.idx = buildIndex(KB.data);
+    if (KB.dataProblemKey) KB.dataProblem = KB.t(KB.dataProblemKey);
     return KB.data;
+  };
+
+  KB.loadData = async function loadData() {
+    const node = document.getElementById('kb-data');
+    let raw = null;
+    KB.dataProblemKey = '';
+    KB.dataProblem = '';
+    if (!node) {
+      KB.dataProblemKey = 'data.missing';
+    } else {
+      try {
+        const value = JSON.parse(node.textContent);
+        raw = KB.decodeData ? await KB.decodeData(value) : value;
+      } catch (error) {
+        KB.dataProblemKey = 'data.unreadable';
+      }
+    }
+    KB.rawData = object(raw);
+    return KB.applyLanguageData();
   };
 
   KB.pillarName = function pillarName(id) {
     const pillar = KB.idx.pillar.get(id);
     if (pillar && pillar.name) return pillar.name;
-    return PILLAR_NAMES[id] || String(id);
+    return (KB.language === 'tr' ? PILLAR_NAMES[id] : '') || String(id);
   };
 
   // A lesson's neighbours along the course, for the previous and next links.

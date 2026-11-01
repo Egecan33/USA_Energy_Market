@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 import sys
+import zlib
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -74,9 +75,9 @@ STATS = {
     "lessons_planned",
     "labs",
 }
-TRACK = {"id", "title", "summary", "hue", "lessons"}
+TRACK = {"id", "title", "title_tr", "summary", "summary_tr", "hue", "lessons"}
 # The contract leaves out `bridge`, which tracks.yaml holds and a planned lesson's page shows.
-TRACK_LESSON = {"id", "title", "minutes", "status", "labs", "bridge"}
+TRACK_LESSON = {"id", "title", "title_tr", "minutes", "status", "labs", "bridge", "bridge_tr"}
 LESSON = {
     "id",
     "track",
@@ -84,6 +85,7 @@ LESSON = {
     "minutes",
     "status",
     "as_of",
+    "updated",
     "html",
     "headings",
     "labs",
@@ -94,7 +96,7 @@ HEADING = {"id", "text", "level"}
 # The contract leaves out `date`, but the lesson shape wants each source dated.
 SOURCE = {"title", "url", "section", "date"}
 QUIZ = {"q", "choices", "answer", "why"}
-LAB = {"id", "title", "summary", "track", "lesson"}
+LAB = {"id", "title", "title_tr", "summary", "summary_tr", "track", "lesson"}
 MARKET = {"id", "name", "states", "summary", "facts", "guide"}
 FACT = {"label", "value"}
 SYSTEM = {"id", "name", "owner", "kind", "url", "access", "auth", "summary", "html"}
@@ -186,7 +188,10 @@ def script_tags(page: str) -> list[dict]:
 def page_data(page: str) -> dict:
     match = re.search(r'<script type="application/json" id="kb-data">(.*?)</script>', page, re.S)
     assert match, "the page has no kb-data block"
-    return json.loads(match[1])
+    value = json.loads(match[1])
+    if value.get("encoding") == "deflate-base64":
+        return json.loads(zlib.decompress(base64.b64decode(value["data"])))
+    return value
 
 
 def build(paths: Paths, **options) -> tuple[str, dict]:
@@ -233,10 +238,12 @@ def test_every_section_matches_the_contract_key_for_key(paths):
     assert data["lessons"]
     for lesson_id, lesson in data["lessons"].items():
         assert lesson["id"] == lesson_id
-        assert set(lesson) == LESSON
-        assert all(set(heading) == HEADING for heading in lesson["headings"])
-        assert all(set(source) == SOURCE for source in lesson["sources"])
-        assert all(set(question) == QUIZ for question in lesson["quiz"])
+        assert set(lesson) == {"id", "en", "tr"}
+        assert lesson["en"] is None
+        assert set(lesson["tr"]) == LESSON
+        assert all(set(heading) == HEADING for heading in lesson["tr"]["headings"])
+        assert all(set(source) == SOURCE for source in lesson["tr"]["sources"])
+        assert all(set(question) == QUIZ for question in lesson["tr"]["quiz"])
 
     assert data["markets"]
     for market in data["markets"]:
@@ -454,6 +461,8 @@ def test_a_lesson_without_a_file_is_planned(paths):
     assert data["tracks"][0]["lessons"][1] == {
         "id": "ftr-temelleri",
         "title": "FTR temelleri",
+        "title_tr": "",
+        "bridge_tr": "",
         "minutes": 25,
         "status": "plan",
         "labs": ["ftr-odeme"],
@@ -466,7 +475,9 @@ def test_a_written_lesson_overrides_its_plan(paths):
     _, data = build(paths)
     assert data["tracks"][0]["lessons"][0] == {
         "id": "lmp-bilesenleri",
-        "title": "LMP'nin üç bileşeni",
+        "title": "Planlanan başlık",
+        "title_tr": "LMP'nin üç bileşeni",
+        "bridge_tr": "",
         "minutes": 20,
         "status": "taslak",
         "labs": ["lmp-3bara"],
@@ -483,7 +494,7 @@ def test_tracks_carry_their_order_and_hue(paths):
 
 def test_a_lesson_is_rendered_with_its_metadata(paths):
     _, data = build(paths)
-    lesson = data["lessons"]["lmp-bilesenleri"]
+    lesson = data["lessons"]["lmp-bilesenleri"]["tr"]
     assert lesson["track"] == "fiyat"
     assert lesson["as_of"] == "2026-10-30"
     assert lesson["labs"] == ["lmp-3bara"]
@@ -498,7 +509,7 @@ def test_a_lesson_is_rendered_with_its_metadata(paths):
 
 def test_lesson_sources_keep_their_section_and_lose_bad_links(paths):
     _, data = build(paths)
-    assert data["lessons"]["lmp-bilesenleri"]["sources"] == [
+    assert data["lessons"]["lmp-bilesenleri"]["tr"]["sources"] == [
         {
             "title": "PJM Manual 28: Operating Agreement Accounting",
             "url": "https://example.com/m28.pdf",
@@ -512,7 +523,7 @@ def test_lesson_sources_keep_their_section_and_lose_bad_links(paths):
 def test_a_quiz_question_with_a_bad_answer_is_dropped_and_reported(paths):
     report = build_dashboard(paths)
     data = page_data(report.output.read_text(encoding="utf-8"))
-    assert data["lessons"]["lmp-bilesenleri"]["quiz"] == [
+    assert data["lessons"]["lmp-bilesenleri"]["tr"]["quiz"] == [
         {
             "q": "LMP kaç bileşenden oluşur?",
             "choices": ["Bir", "İki", "Üç"],
@@ -524,10 +535,10 @@ def test_a_quiz_question_with_a_bad_answer_is_dropped_and_reported(paths):
 
 
 def test_a_lesson_status_other_than_the_two_allowed_reads_as_taslak(paths):
-    lesson = paths.dashboard_content / "lessons" / "lmp-bilesenleri.md"
+    lesson = paths.dashboard_content / "lessons" / "tr" / "lmp-bilesenleri.md"
     replace_in(lesson, "status: taslak", "status: verified")
     _, data = build(paths)
-    assert data["lessons"]["lmp-bilesenleri"]["status"] == "taslak"
+    assert data["lessons"]["lmp-bilesenleri"]["tr"]["status"] == "taslak"
     assert data["tracks"][0]["lessons"][0]["status"] == "taslak"
 
 
@@ -536,12 +547,12 @@ def test_a_lesson_outside_the_curriculum_is_kept_and_reported(paths):
     stray.write_text("---\ntitle: Kayıp ders\ntrack: fiyat\n---\n\nMetin.\n", encoding="utf-8")
     report = build_dashboard(paths)
     data = page_data(report.output.read_text(encoding="utf-8"))
-    assert data["lessons"]["kayip-ders"]["title"] == "Kayıp ders"
+    assert data["lessons"]["kayip-ders"]["tr"]["title"] == "Kayıp ders"
     assert any("kayip-ders" in warning for warning in report.warnings)
 
 
 def test_a_lesson_that_cannot_be_read_stays_planned(paths):
-    lesson = paths.dashboard_content / "lessons" / "lmp-bilesenleri.md"
+    lesson = paths.dashboard_content / "lessons" / "tr" / "lmp-bilesenleri.md"
     lesson.write_text("---\ntitle: [unclosed\n---\n\nMetin.\n", encoding="utf-8")
     report = build_dashboard(paths)
     data = page_data(report.output.read_text(encoding="utf-8"))
@@ -556,6 +567,8 @@ def test_labs_markets_and_atlas_come_from_content(paths):
         {
             "id": "lmp-3bara",
             "title": "3 baralı LMP",
+            "title_tr": "",
+            "summary_tr": "",
             "summary": "Üç baralı bir ağda LMP hesabı.",
             "track": "fiyat",
             "lesson": "lmp-bilesenleri",
@@ -739,13 +752,10 @@ def test_the_size_cap_keeps_the_strongest_evidence_and_records_real_totals(paths
     assert CAPACITY in {item["source"] for item in evidence["items"]}
 
 
-def test_a_page_too_large_without_evidence_is_reported(paths):
-    report = build_dashboard(paths, max_bytes=1000)
-    data = page_data(report.output.read_text(encoding="utf-8"))
-    assert data["evidence"]["shown"] == {"claims": 0, "numbers": 0, "predictions": 0}
-    assert data["evidence"]["totals"]["claims"] == 3
-    assert report.over_budget
-    assert any("1000" in warning or "budget" in warning for warning in report.warnings)
+def test_a_page_too_large_without_evidence_is_rejected(paths):
+    with pytest.raises(ValueError, match="budget of 1000"):
+        build_dashboard(paths, max_bytes=1000)
+    assert not paths.dashboard_output.exists()
 
 
 def test_the_limit_is_the_page_contract_limit():
@@ -1036,8 +1046,8 @@ def test_guides_link_to_guides_and_terms_they_know(paths):
 def test_the_page_follows_the_page_contract(paths):
     page, _ = build(paths)
     assert page.startswith("<!doctype html>")
-    assert '<html lang="tr">' in page
-    assert "<title>ABD Enerji Bilgi Bankası</title>" in page[:8192]
+    assert '<html lang="en">' in page
+    assert "<title>US Energy Knowledge Base</title>" in page[:8192]
     assert 'name="viewport"' in page[:8192]
     assert "viewport-fit=cover" in page[:8192]
     assert '<meta charset="utf-8">' in page[:1024]
@@ -1178,7 +1188,7 @@ def test_the_command_fails_when_the_page_is_over_the_limit(paths, monkeypatch):
 
 def test_vendor_keeps_licences_and_a_readme():
     assert (VENDOR / "README.md").is_file()
-    for family in ("katex", "fonts/barlow", "fonts/barlow-semi-condensed", "fonts/source-serif-4"):
+    for family in ("fflate", "katex", "fonts/barlow", "fonts/barlow-semi-condensed", "fonts/source-serif-4"):
         assert (VENDOR / family / "LICENSE").is_file(), family
 
 
@@ -1210,3 +1220,96 @@ def test_the_real_vendor_folder_inlines_completely(paths):
     assert page.count("data:font/woff2;base64,") == 38
     assert "url(fonts/" not in page
     assert ".ttf" not in page
+
+
+# Bilingual source and transport regression coverage.
+
+
+def language_lesson(paths, language, text=None):
+    root = paths.dashboard_content / "lessons"
+    path = root / language / "lmp-bilesenleri.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if text is None:
+        text = (root / "tr" / "lmp-bilesenleri.md").read_text(encoding="utf-8")
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+def test_bilingual_lessons_keep_full_actual_variants_and_unique_counts(paths):
+    tr = language_lesson(paths, "tr")
+    english = tr.read_text(encoding="utf-8").replace("LMP'nin üç bileşeni", "The three LMP components")
+    english = english.replace("status: taslak", "status: dogrulandi").replace("as_of: 2026-10-30", "as_of: 2026-10-31")
+    english = english.replace("minutes: 20", "minutes: 20\nupdated: 2026-11-01")
+    language_lesson(paths, "en", english)
+    _, data = build(paths)
+    lesson = data["lessons"]["lmp-bilesenleri"]
+    assert set(lesson) == {"id", "en", "tr"}
+    assert lesson["en"]["status"] == "dogrulandi"
+    assert lesson["en"]["updated"] == "2026-11-01"
+    assert lesson["en"]["as_of"] == "2026-10-31"
+    assert lesson["tr"]["status"] == "taslak"
+    assert lesson["tr"]["title"] == "LMP'nin üç bileşeni"
+    assert lesson["en"]["sources"] == lesson["tr"]["sources"]
+    assert data["stats"]["lessons_written"] == 1
+    assert data["as_of"] == "2026-10-31"
+
+
+@pytest.mark.parametrize("invalid", ["", "---\ntitle: [broken\n---\nBody", "---\ntitle: Empty\n---\n   "])
+def test_unusable_translation_is_absent_while_turkish_remains(paths, invalid):
+    language_lesson(paths, "tr")
+    language_lesson(paths, "en", invalid)
+    _, data = build(paths)
+    assert data["lessons"]["lmp-bilesenleri"]["en"] is None
+    assert data["lessons"]["lmp-bilesenleri"]["tr"]["html"]
+
+
+def test_language_folder_has_priority_over_legacy_flat_file(paths):
+    flat = paths.dashboard_content / "lessons" / "lmp-bilesenleri.md"
+    flat.write_text("---\ntitle: Legacy loses\n---\nOld body", encoding="utf-8")
+    language_lesson(paths, "tr", "---\ntitle: Folder wins\n---\nActual body")
+    _, data = build(paths)
+    assert data["lessons"]["lmp-bilesenleri"]["tr"]["title"] == "Folder wins"
+    assert data["lessons"]["lmp-bilesenleri"]["en"] is None
+
+
+def test_catalogues_preserve_both_language_labels(paths):
+    edit_yaml(paths.dashboard_content / "tracks.yaml", lambda raw: raw["tracks"][0].update(title="Pricing", title_tr="Fiyat", summary="Prices", summary_tr="Fiyatlar"))
+    edit_yaml(paths.dashboard_content / "tracks.yaml", lambda raw: raw["tracks"][0]["lessons"][1].update(title="FTR basics", title_tr="FTR temelleri", bridge_tr="Türkçe açıklama"))
+    edit_yaml(paths.dashboard_content / "labs.yaml", lambda raw: raw["labs"][0].update(title="LMP lab", title_tr="LMP deneyi", summary_tr="Türkçe özet"))
+    _, data = build(paths)
+    assert data["tracks"][0]["title_tr"] == "Fiyat"
+    assert data["tracks"][0]["summary_tr"] == "Fiyatlar"
+    assert data["tracks"][0]["lessons"][1]["title"] == "FTR basics"
+    assert data["tracks"][0]["lessons"][1]["title_tr"] == "FTR temelleri"
+    assert data["tracks"][0]["lessons"][1]["bridge_tr"] == "Türkçe açıklama"
+    assert data["labs"][0]["title_tr"] == "LMP deneyi"
+    assert data["labs"][0]["summary_tr"] == "Türkçe özet"
+
+
+@pytest.mark.parametrize("old,new", [("answer: 2", "answer: 1"), ('choices: ["Bir", "İki", "Üç"]', 'choices: ["Bir", "İki", "Üç", "Dört"]')])
+def test_bilingual_quiz_shape_or_answer_disagreement_rejects_build(paths, old, new):
+    tr = language_lesson(paths, "tr")
+    language_lesson(paths, "en", tr.read_text(encoding="utf-8").replace(old, new))
+    with pytest.raises(ValueError, match="quiz.*lmp-bilesenleri|lmp-bilesenleri.*quiz"):
+        build_dashboard(paths)
+
+
+def test_build_uses_deterministic_deflate_transport(paths):
+    first, decoded = build(paths)
+    second, again = build(paths)
+    assert first == second
+    assert decoded == again
+    match = re.search(r'<script type="application/json" id="kb-data">(.*?)</script>', first, re.S)
+    packed = json.loads(match[1])
+    assert packed["encoding"] == "deflate-base64"
+    assert isinstance(packed["data"], str)
+    assert '<html lang="en">' in first
+    assert '<title>US Energy Knowledge Base</title>' in first
+
+
+def test_mandatory_content_over_budget_rejects_without_replacing_output(paths):
+    report = build_dashboard(paths)
+    before = report.output.read_bytes()
+    with pytest.raises(ValueError, match="budget"):
+        build_dashboard(paths, max_bytes=100)
+    assert report.output.read_bytes() == before

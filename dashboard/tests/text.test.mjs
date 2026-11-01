@@ -11,6 +11,7 @@ function loadKB() {
   for (const file of ['00-core.js', '01-text.js']) {
     vm.runInContext(readFileSync(new URL(`../app/${file}`, import.meta.url), 'utf8'), context);
   }
+  context.window.KB.language = 'tr';
   return context.window.KB;
 }
 

@@ -21,8 +21,8 @@
       h('h3', { class: 'row__title' }, h('a', { href: `#lab-${lab.id}` }, lab.title || lab.id)),
       lab.summary ? h('p', null, lab.summary) : null,
       KB.ui.facts([
-        ['Durum', lab.ready ? 'Hazır' : 'Kodu henüz yazılmadı'],
-        ['Ders', lesson ? h('a', { href: `#ders-${lesson.id}` }, lesson.title) : ''],
+        [KB.t('view.status'), lab.ready ? KB.t('view.ready') : KB.t('view.code.pending')],
+        [KB.t('view.lesson'), lesson ? h('a', { href: `#ders-${lesson.id}` }, lesson.title) : ''],
       ]));
   }
 
@@ -34,17 +34,17 @@
 
   KB.route('laboratuvar', {
     nav: 'laboratuvar',
-    title: 'Laboratuvar',
+    title: () => KB.t('view.lab'),
     render(main) {
       const entries = metaEntries();
       const sheet = h('div', { class: 'sheet' },
-        KB.ui.pageHead('Laboratuvar', 'Hesapları elinle çalıştır. Her hesaplayıcı gerçekçi bir örnekle açılır, formülü senin sayılarınla yazar.'));
+        KB.ui.pageHead(KB.t('view.lab'), KB.t('view.explore.the.calculations.each.calculator.opens.with.a.realistic.exampl')));
       main.append(sheet);
       if (!entries.length) {
         sheet.append(KB.ui.empty({
-          title: 'Laboratuvar boş',
-          text: 'Henüz hesaplayıcı yok.',
-          how: 'dashboard/content/labs.yaml listesi ve dashboard/labs/ altındaki dosyalar dolunca burada görünür.',
+          title: KB.t('view.no.labs.yet'),
+          text: KB.t('view.no.calculators.are.available.yet'),
+          how: KB.t('view.add.entries.to.dashboard.content.labs.yaml.and.calculator.files.under.'),
         }));
         return;
       }
@@ -54,22 +54,22 @@
       }
       const known = new Set(KB.data.tracks.map((track) => track.id));
       const rest = entries.filter((entry) => !known.has(entry.track));
-      if (rest.length) sheet.append(group('Hatta bağlı olmayanlar', null, rest));
+      if (rest.length) sheet.append(group(KB.t('view.other.calculators'), null, rest));
     },
   });
 
   KB.routePrefix('lab-', {
     nav: 'laboratuvar',
-    title: 'Laboratuvar',
+    title: () => KB.t('view.lab'),
     render(main, id) {
       const meta = KB.idx.lab.get(id);
       const lab = KB.getLab(id);
       if (!meta && !lab) {
         main.append(h('div', { class: 'sheet' }, KB.ui.empty({
-          title: 'Bu hesaplayıcı yok',
+          title: KB.t('view.calculator.not.found'),
           page: true,
-          text: 'Listede bu adla bir hesaplayıcı bulunamadı.',
-          action: h('a', { class: 'btn', href: '#laboratuvar' }, 'Laboratuvara dön'),
+          text: KB.t('view.no.calculator.with.this.name.was.found'),
+          action: h('a', { class: 'btn', href: '#laboratuvar' }, KB.t('view.back.to.labs')),
         })));
         return null;
       }
@@ -80,9 +80,9 @@
       const host = h('div', { class: 'lab-page' });
       main.append(h('div', { class: 'sheet' },
         KB.ui.pageHead(title, (meta && meta.summary) || lab.summary || '',
-          lesson ? h('p', null, 'Ders: ', h('a', { href: `#ders-${lesson.id}` }, lesson.title)) : null),
+          lesson ? h('p', null, KB.t('view.lesson.2'), h('a', { href: `#ders-${lesson.id}` }, lesson.title)) : null),
         host));
-      return KB.mountLab(host, id);
+      return KB.mountLab(host, id, { title, instanceKey: `page:${id}` });
     },
   });
 })();

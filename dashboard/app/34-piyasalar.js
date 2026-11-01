@@ -72,7 +72,7 @@
     const stripe = CELL / slots.length;
     const dimmed = highlight && !owners.some((market) => market.id === highlight);
     const single = slots.length === 1;
-    const label = owners.length ? owners.map((market) => market.name).join(', ') : 'RTO dışı';
+    const label = owners.length ? owners.map((market) => market.name).join(', ') : KB.t('view.non.rto');
     return s('a', {
       class: `tile${dimmed ? ' is-dim' : ''}`,
       href: owners.length ? `#piyasa-${owners[0].id}` : '#piyasalar',
@@ -103,7 +103,7 @@
       class: 'tilemap',
       viewBox: `0 0 ${size} ${height}`,
       role: 'group',
-      'aria-label': 'Eyaletlerin RTO\'lara göre şematik haritası',
+      'aria-label': KB.t('view.schematic.map.of.states.by.rto'),
     }, Object.keys(TILES).map((code) => tile(code, owners.get(code) || [], highlight)));
 
     KB.ui.rovingGrid(svg, '.tile');
@@ -114,7 +114,7 @@
       const list = owners.get(code) || [];
       KB.ui.tip.show(link, [
         h('strong', null, NAMES[code]),
-        h('span', null, list.length ? list.map((market) => market.name).join(', ') : 'RTO dışı bölge'),
+        h('span', null, list.length ? list.map((market) => market.name).join(', ') : KB.t('view.non.rto.region')),
       ]);
     };
     svg.addEventListener('pointerover', show);
@@ -134,7 +134,7 @@
         onblur: () => focusMarket(svg, null),
       },
       h('span', { class: 'swatch', style: `background:${fill(slotOf(market))}` }), market.name)));
-    items.push(h('li', null, h('span', { class: 'swatch', style: `background:${fill(0)}` }), 'RTO dışı bölge'));
+    items.push(h('li', null, h('span', { class: 'swatch', style: `background:${fill(0)}` }), KB.t('view.non.rto.region')));
     return h('ul', { class: 'tile-legend' }, items);
   }
 
@@ -148,19 +148,18 @@
   function marketTable(markets) {
     return h('div', { class: 'table-wrap' },
       h('table', { class: 'data-table market-table' },
-        h('caption', null, 'Haritanın tablo hali'),
+        h('caption', null, KB.t('view.map.as.a.table')),
         h('thead', null, h('tr', null,
-          h('th', { scope: 'col' }, 'Piyasa'),
-          h('th', { scope: 'col' }, 'Eyaletler'),
-          h('th', { scope: 'col' }, 'Özet'))),
+          h('th', { scope: 'col' }, KB.t('view.market')),
+          h('th', { scope: 'col' }, KB.t('view.states')),
+          h('th', { scope: 'col' }, KB.t('view.summary')))),
         h('tbody', null, markets.map((market) => h('tr', null,
           h('th', { scope: 'row' }, h('a', { href: `#piyasa-${market.id}` }, market.name)),
           h('td', null, codesOf(market).join(', ')),
-          h('td', null, market.summary || ''))))));
+          h('td', { lang: 'tr' }, market.summary || ''))))));
   }
 
-  const SCHEMATIC = 'Şematik harita. RTO sınırları eyalet sınırlarını izlemez. Bir karo eyaletin tamamını gösterir; '
-    + 'iki renkli karo, eyaletin birden çok piyasaya bölündüğünü söyler.';
+  const SCHEMATIC = () => KB.t('view.market.schematic');
 
   function factContent(fact) {
     const text = String(fact.value || '');
@@ -172,17 +171,18 @@
 
   KB.route('piyasalar', {
     nav: 'piyasalar',
-    title: 'Piyasalar',
+    title: () => KB.t('view.markets'),
     render(main) {
       const markets = KB.data.markets.filter((market) => market && market.id);
       const sheet = h('div', { class: 'sheet' },
-        KB.ui.pageHead('Piyasalar', 'ABD\'de yedi piyasa işletmecisi ve RTO\'su olmayan geniş bölgeler var.'));
+        KB.ui.sourceNotice('tr'),
+        KB.ui.pageHead(KB.t('view.markets'), KB.t('view.the.us.has.seven.iso.rto.market.operators.and.large.regions.outside.an')));
       main.append(sheet);
       if (!markets.length) {
         sheet.append(KB.ui.empty({
-          title: 'Piyasa profili yok',
-          text: 'Harita, piyasaların eyalet listesinden çizilir. Liste henüz gelmedi.',
-          how: 'dashboard/content/markets.yaml dolunca harita ve profiller burada görünür.',
+          title: KB.t('view.no.market.profiles.yet'),
+          text: KB.t('view.the.map.uses.the.markets.state.lists.these.lists.are.not.available.yet'),
+          how: KB.t('view.add.profiles.to.dashboard.content.markets.yaml.to.populate.the.map.and'),
         }));
         return;
       }
@@ -190,7 +190,7 @@
       sheet.append(
         h('figure', { class: 'tile-figure' },
           svg,
-          h('figcaption', null, SCHEMATIC)),
+          h('figcaption', null, SCHEMATIC())),
         legend(markets, svg),
         marketTable(markets),
       );
@@ -199,15 +199,15 @@
 
   KB.routePrefix('piyasa-', {
     nav: 'piyasalar',
-    title: 'Piyasa',
+    title: () => KB.t('view.market'),
     render(main, id) {
       const market = KB.idx.market.get(id);
       if (!market) {
         main.append(h('div', { class: 'sheet' }, KB.ui.empty({
-          title: 'Bu piyasa yok',
+          title: KB.t('view.market.not.found'),
           page: true,
-          text: 'Listede bu adla bir piyasa bulunamadı.',
-          action: h('a', { class: 'btn', href: '#piyasalar' }, 'Piyasalara dön'),
+          text: KB.t('view.no.market.with.this.name.was.found'),
+          action: h('a', { class: 'btn', href: '#piyasalar' }, KB.t('view.back.to.markets')),
         })));
         return;
       }
@@ -216,18 +216,19 @@
       const guide = market.guide ? KB.idx.guide.get(market.guide) : null;
       const codes = codesOf(market);
       main.append(h('div', { class: 'sheet' },
-        KB.ui.pageHead(market.name, market.summary || ''),
+        KB.ui.sourceNotice('tr'),
+        h('div', { lang: 'tr' }, KB.ui.pageHead(market.name, market.summary || '')),
         h('div', { class: 'market-grid' },
           h('div', { class: 'market-facts' },
-            facts.length ? h('dl', { class: 'fact-table' }, facts.map((fact) => h('div', null,
-              h('dt', null, fact.label), h('dd', null, factContent(fact))))) : h('p', { class: 'muted' }, 'Bu piyasa için sayısal özet henüz yok.'),
-            guide ? h('p', null, 'Rehber: ', h('a', { href: `#rehber-${guide.id}` }, guide.title)) : null,
-            h('p', null, h('a', { href: '#piyasalar' }, 'Bütün piyasalar'))),
+            facts.length ? h('dl', { class: 'fact-table', lang: 'tr' }, facts.map((fact) => h('div', null,
+              h('dt', null, fact.label), h('dd', null, factContent(fact))))) : h('p', { class: 'muted' }, KB.t('view.no.numeric.summary.is.available.for.this.market.yet')),
+            guide ? h('p', null, KB.t('view.guide'), h('a', { href: `#rehber-${guide.id}` }, guide.title)) : null,
+            h('p', null, h('a', { href: '#piyasalar' }, KB.t('view.all.markets')))),
           h('figure', { class: 'tile-figure tile-figure--small' },
             tileMap(KB.data.markets, { highlight: id }),
             h('figcaption', null, codes.length
-              ? `${market.name}: ${codes.map((code) => NAMES[code]).join(', ')}. Şematik: sınırlar eyalet sınırlarını izlemez.`
-              : 'Bu piyasa için eyalet listesi yok.')))));
+              ? KB.t('view.market.states', { market: market.name, states: codes.map((code) => NAMES[code]).join(', ') })
+              : KB.t('view.no.state.list.is.available.for.this.market'))))));
     },
   });
 })();

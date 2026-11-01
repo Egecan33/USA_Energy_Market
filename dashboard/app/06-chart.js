@@ -34,7 +34,7 @@
     return values;
   }
 
-  function lineChart(host, spec) {
+  function lineChart(host, spec, state) {
     const { series } = spec;
     const width = Math.max(260, host.clientWidth || 520);
     const xs = series[0] ? series[0].points.map((point) => point[0]) : [];
@@ -65,7 +65,7 @@
       height: bottom + AXIS_BAND,
       tabindex: '0',
       role: 'img',
-      'aria-label': `${spec.title}. Sol ve sağ ok tuşlarıyla değerleri oku.`,
+      'aria-label': KB.t('chart.keyboard', { title: spec.title }),
     });
 
     for (const value of yTicks) {
@@ -133,6 +133,8 @@
     }
 
     function showAt(index) {
+      state.cursor = xs[index];
+      state.visible = true;
       drawCross(crosshair, index, 'chart__hair');
       readout.replaceChildren(
         h('p', { class: 'chart__readout-x' }, `${spec.x.label || ''}: ${xText(xs[index])}`),
@@ -151,6 +153,7 @@
     function hideReadout() {
       crosshair.replaceChildren();
       readout.hidden = true;
+      state.visible = false;
     }
 
     if (spec.marker !== undefined && spec.marker !== null) {
@@ -159,12 +162,14 @@
       drawCross(fixed, nearestIndex(spec.marker), 'chart__mark-line');
     }
 
-    let keyIndex = nearestIndex(spec.marker === undefined || spec.marker === null ? xs[0] : spec.marker);
+    let keyIndex = nearestIndex(state.cursor ?? spec.marker ?? xs[0]);
+    if (state.visible) showAt(keyIndex);
 
     svg.addEventListener('pointermove', (event) => {
       const box = svg.getBoundingClientRect();
       const px = ((event.clientX - box.left) / box.width) * width;
-      showAt(nearestIndex(xMin + ((px - left) / (right - left || 1)) * (xMax - xMin)));
+      keyIndex = nearestIndex(xMin + ((px - left) / (right - left || 1)) * (xMax - xMin));
+      showAt(keyIndex);
     });
     svg.addEventListener('pointerleave', hideReadout);
     svg.addEventListener('focus', () => showAt(keyIndex));
@@ -186,16 +191,16 @@
       series.length > 1 ? h('ul', { class: 'chart__legend' }, series.map((one, i) => h('li', null,
         h('span', { class: 'key-line', style: `background:${seriesColor(i)}` }), one.name))) : null,
       h('div', { class: 'chart__plot' }, svg, readout),
-      tableTwin(spec, xs, xText, yText),
+      tableTwin(spec, xs, xText, yText, state),
     );
   }
 
   // The table view: every series at a thinned-out set of x values.
-  function tableTwin(spec, xs, xText, yText) {
+  function tableTwin(spec, xs, xText, yText, state) {
     const stride = Math.max(1, Math.ceil(xs.length / 12));
     const rows = xs.map((value, i) => ({ value, i })).filter((row) => row.i % stride === 0);
-    return h('details', { class: 'chart__table' },
-      h('summary', null, 'Tablo olarak gör'),
+    const details = h('details', { class: 'chart__table' },
+      h('summary', null, KB.t('chart.table')),
       h('div', { class: 'table-wrap' },
         h('table', { class: 'data-table' },
           h('thead', null, h('tr', null,
@@ -204,6 +209,9 @@
           h('tbody', null, rows.map((row) => h('tr', null,
             h('th', { scope: 'row' }, xText(row.value)),
             spec.series.map((one) => h('td', { class: 'is-right' }, one.points[row.i] ? yText(one.points[row.i][1]) : ''))))))));
+    details.open = Boolean(state.tableOpen);
+    details.addEventListener('toggle', () => { state.tableOpen = details.open; });
+    return details;
   }
 
   // Horizontal bars from one zero baseline. Labels and values are always printed.
@@ -232,13 +240,13 @@
   }
 
   KB.chart = {
-    draw(host, spec) {
+    draw(host, spec, state = {}) {
       if (!spec) {
         host.replaceChildren();
         return;
       }
       if (spec.type === 'bar') barChart(host, spec);
-      else lineChart(host, spec);
+      else lineChart(host, spec, state);
     },
   };
 })();

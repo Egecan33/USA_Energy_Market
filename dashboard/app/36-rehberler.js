@@ -5,44 +5,44 @@
   const KB = window.KB;
   const { h, fmt } = KB;
 
-  const NOTE = 'Rehberler kaynak metindir ve İngilizcedir. Türkçe anlatım derslerde.';
+  const NOTE = () => KB.t('view.field.guides.are.source.texts.in.english.lessons.offer.the.teaching.ma');
 
   KB.route('rehberler', {
     nav: 'rehberler',
-    title: 'Rehberler',
+    title: () => KB.t('view.field.guides'),
     render(main) {
       const guides = KB.data.guides.filter((guide) => guide && guide.id)
         .sort((a, b) => KB.compare(a.title, b.title));
-      const sheet = h('div', { class: 'sheet' }, KB.ui.pageHead('Rehberler', NOTE));
+      const sheet = h('div', { class: 'sheet' }, KB.ui.pageHead(KB.t('view.field.guides'), NOTE()));
       main.append(sheet);
       if (!guides.length) {
         sheet.append(KB.ui.empty({
-          title: 'Rehber yok',
-          text: 'Saha rehberleri henüz derlenmedi.',
-          how: 'vault/70 Field Guides/ altındaki notlar kb dashboard build ile buraya gelir.',
+          title: KB.t('view.no.field.guides.yet'),
+          text: KB.t('view.field.guides.have.not.been.built.yet'),
+          how: KB.t('view.run.kb.dashboard.build.to.include.notes.from.vault.70.field.guides.her'),
         }));
         return;
       }
       sheet.append(h('ul', { class: 'rows' }, guides.map((guide) => h('li', { class: 'row' },
         h('h2', { class: 'row__title', lang: 'en' }, h('a', { href: `#rehber-${guide.id}` }, guide.title)),
         KB.ui.facts([
-          ['Konu', KB.ui.pillarList(guide.pillars)],
-          ['Tarih', fmt.date(guide.as_of)],
+          [KB.t('view.topic'), KB.ui.pillarList(guide.pillars)],
+          [KB.t('view.date'), fmt.date(guide.as_of)],
         ])))));
     },
   });
 
   KB.routePrefix('rehber-', {
     nav: 'rehberler',
-    title: 'Rehber',
+    title: () => KB.t('view.field.guide'),
     render(main, id) {
       const guide = KB.idx.guide.get(id);
       if (!guide) {
         main.append(h('div', { class: 'sheet' }, KB.ui.empty({
-          title: 'Bu rehber yok',
+          title: KB.t('view.field.guide.not.found'),
           page: true,
-          text: 'Listede bu adla bir rehber bulunamadı.',
-          action: h('a', { class: 'btn', href: '#rehberler' }, 'Rehberlere dön'),
+          text: KB.t('view.no.field.guide.with.this.name.was.found'),
+          action: h('a', { class: 'btn', href: '#rehberler' }, KB.t('view.back.to.field.guides')),
         })));
         return null;
       }
@@ -50,12 +50,12 @@
       const body = h('div', { class: 'prose prose--source', lang: 'en' });
       const grid = h('div', { class: 'read-grid' },
         h('article', { class: 'lesson' },
-          h('p', { class: 'lesson-where' }, h('a', { href: '#rehberler' }, 'Rehberler')),
+          h('p', { class: 'lesson-where' }, h('a', { href: '#rehberler' }, KB.t('view.field.guides'))),
           h('h1', { lang: 'en' }, guide.title),
           KB.ui.facts([
-            ['Dil', 'İngilizce kaynak metin'],
-            ['Konu', KB.ui.pillarList(guide.pillars)],
-            ['Tarih', fmt.date(guide.as_of)],
+            [KB.t('view.language'), KB.t('view.english.source.text')],
+            [KB.t('view.topic'), KB.ui.pillarList(guide.pillars)],
+            [KB.t('view.date'), fmt.date(guide.as_of)],
           ]),
           body));
       main.append(h('div', { class: 'sheet' }, grid));

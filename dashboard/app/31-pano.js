@@ -8,57 +8,57 @@
   function score() {
     const { total, written, done, minutesLeft } = KB.progress.summary();
     if (!total) return null;
-    const parts = [`${fmt.int(total)} dersten ${fmt.int(done)} tanesi bitti`];
-    if (written < total) parts.push(`${fmt.int(written)} tanesi yazıldı`);
-    if (minutesLeft) parts.push(`okunacak ${fmt.int(minutesLeft)} dakika kaldı`);
+    const parts = [KB.t('view.progress.done', { done: fmt.int(done), total: fmt.int(total) })];
+    if (written < total) parts.push(KB.t('view.progress.written', { count: fmt.int(written) }));
+    if (minutesLeft) parts.push(KB.t('view.progress.remaining', { count: fmt.int(minutesLeft) }));
     return parts.join(', ');
   }
 
   function nextLesson() {
     const next = KB.progress.next();
-    const title = h('h2', { class: 'section-title' }, 'Sıradaki ders');
+    const title = h('h2', { class: 'section-title' }, KB.t('view.next.lesson.2'));
     if (!next) {
       return h('section', { class: 'next-lesson' }, title,
-        h('p', null, 'Bütün dersler bitti. Yeni dersler eklendikçe burada görünür.'));
+        h('p', null, KB.t('view.all.lessons.are.complete.new.lessons.will.appear.here.as.they.are.adde')));
     }
     const written = next.status !== 'plan';
     return h('section', { class: 'next-lesson' },
       title,
       h('p', { class: 'next-lesson__name' }, h('a', { href: `#ders-${next.id}` }, next.title)),
       KB.ui.facts([
-        ['Hat', next.track.title],
-        ['Süre', next.minutes ? `${fmt.int(next.minutes)} dakika` : ''],
-        ['Durum', KB.ui.statusName(next.status)],
+        [KB.t('view.track'), next.track.title],
+        [KB.t('view.duration'), next.minutes ? KB.t('view.minutes', { count: fmt.int(next.minutes) }) : ''],
+        [KB.t('view.status'), KB.ui.statusName(next.status)],
       ]),
       h('p', null, written
         ? next.track.summary || ''
-        : 'Bu ders planda ama metni henüz yazılmadı. Metin eklenince buradan açılır.'),
+        : KB.t('view.this.lesson.is.planned.its.text.will.be.available.here.when.written')),
       h('div', { class: 'next-lesson__actions' },
-        h('a', { class: written ? 'btn btn--primary' : 'btn', href: `#ders-${next.id}` }, written ? 'Dersi aç' : 'Plana bak')));
+        h('a', { class: written ? 'btn btn--primary' : 'btn', href: `#ders-${next.id}` }, written ? KB.t('view.open.lesson') : KB.t('view.view.plan'))));
   }
 
   function pipeline() {
     const { stats, as_of: asOf } = KB.data;
     const notes = stats.notes === undefined ? stats.terms + stats.guides : stats.notes;
     const stations = [
-      { count: stats.shows_with_feed, label: 'Akış', note: `${fmt.int(stats.shows)} program içinden` },
+      { count: stats.shows_with_feed, label: KB.t('view.feed'), note: KB.t('view.pipeline.shows', { count: fmt.int(stats.shows) }) },
       {
         count: stats.selected,
-        label: 'Seçilen bölüm',
-        note: `${fmt.int(stats.episodes)} bölüm içinden, ${fmt.int(stats.selected_hours)} saat`,
+        label: KB.t('view.selected.episodes'),
+        note: KB.t('view.pipeline.episodes', { count: fmt.int(stats.episodes), hours: fmt.int(stats.selected_hours) }),
       },
-      { count: stats.transcripts, label: 'Transkript', note: 'seçilen bölümler için' },
+      { count: stats.transcripts, label: KB.t('view.transcript'), note: KB.t('view.for.selected.episodes') },
       {
         count: stats.mined_episodes + stats.mined_documents,
-        label: 'Madenlenen kaynak',
-        note: `${fmt.int(stats.mined_episodes)} bölüm, ${fmt.int(stats.mined_documents)} belge`,
+        label: KB.t('view.mined.sources'),
+        note: KB.t('view.pipeline.mined', { episodes: fmt.int(stats.mined_episodes), documents: fmt.int(stats.mined_documents) }),
       },
-      { count: notes, label: 'Not', note: `${fmt.int(stats.terms)} terim, ${fmt.int(stats.guides)} rehber` },
-      { count: stats.lessons_written, label: 'Yazılan ders', note: `${fmt.int(stats.lessons_planned)} ders planlı` },
+      { count: notes, label: KB.t('view.notes'), note: KB.t('view.pipeline.notes', { terms: fmt.int(stats.terms), guides: fmt.int(stats.guides) }) },
+      { count: stats.lessons_written, label: KB.t('view.written.lessons'), note: KB.t('view.pipeline.planned', { count: fmt.int(stats.lessons_planned) }) },
     ];
     return h('section', { class: 'pipeline' },
-      h('h2', { class: 'section-title' }, 'Bilgi tabanı'),
-      asOf ? h('p', { class: 'muted' }, `Son derleme: ${fmt.date(asOf)}. Her derlemede yeniden sayılır.`) : null,
+      h('h2', { class: 'section-title' }, KB.t('view.knowledge.base')),
+      asOf ? h('p', { class: 'muted' }, KB.t('view.pipeline.date', { date: fmt.date(asOf) })) : null,
       h('ol', null, stations.map((station) => h('li', null,
         h('span', { class: 'pipeline__count' }, fmt.int(station.count)),
         h('span', { class: 'pipeline__wire', 'aria-hidden': 'true' }),
@@ -68,19 +68,19 @@
 
   function footer() {
     return h('section', { class: 'pano-foot' },
-      KB.progress.persisted ? null : h('p', null, 'Tarayıcı kaydı kapalı. İlerleme bu sekme kapanınca silinir.'),
+      KB.progress.persisted ? null : h('p', null, KB.t('view.browser.storage.is.unavailable.progress.will.be.lost.when.this.tab.clo')),
       h('button', {
         class: 'btn btn--small',
         type: 'button',
         onclick: async () => {
           const yes = await KB.ui.confirm({
-            title: 'İlerleme sıfırlansın mı?',
-            text: 'Biten dersler ve sınav cevapları bu tarayıcıdan silinir. Geri alınamaz.',
-            confirmLabel: 'İlerlemeyi sıfırla',
+            title: KB.t('view.reset.progress'),
+            text: KB.t('view.completed.lessons.and.quiz.answers.will.be.deleted.from.this.browser.t'),
+            confirmLabel: KB.t('view.reset.progress.2'),
           });
           if (yes) KB.progress.reset();
         },
-      }, 'İlerlemeyi sıfırla'));
+      }, KB.t('view.reset.progress.2')));
   }
 
   KB.route('pano', {
@@ -93,11 +93,11 @@
       const mapHost = h('div');
       const board = h('div', { class: 'board' },
         h('header', { class: 'pano-head' },
-          h('h1', null, 'ABD elektrik piyasası'),
+          h('h1', null, KB.t('view.us.electricity.markets')),
           scoreLine,
           h('p', { class: 'lede' }, tracks.length
-            ? 'Bu hatlar ABD elektrik piyasasını fiyattan uzlaştırmaya, kapasiteden tarifeye kadar anlatır. Bir dersi bitirdikçe kesicisi kapanır ve hat enerjilenir.'
-            : 'Dersler eklenince buradan fiyat, uzlaştırma ve kapasite hatları çıkar.')),
+            ? KB.t('view.these.tracks.explain.us.electricity.markets.from.pricing.and.settlemen')
+            : KB.t('view.tracks.on.pricing.settlement.and.capacity.will.appear.here.as.lessons.'))),
         mapHost,
         lower);
       main.append(board);
@@ -114,9 +114,9 @@
         stopMap = KB.courseMap(mapHost);
       } else {
         mapHost.append(KB.ui.empty({
-          title: 'Müfredat yok',
-          text: 'Hatlar ve dersler henüz derlenmedi.',
-          how: 'dashboard/content/tracks.yaml dolunca kb dashboard build haritayı buraya çizer.',
+          title: KB.t('view.no.curriculum.yet'),
+          text: KB.t('view.tracks.and.lessons.have.not.been.built.yet'),
+          how: KB.t('view.add.tracks.to.dashboard.content.tracks.yaml.and.run.kb.dashboard.build'),
         }));
       }
       return () => {

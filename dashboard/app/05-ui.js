@@ -74,20 +74,20 @@
     const pages = Math.max(1, Math.ceil(total / size));
     const first = total ? page * size + 1 : 0;
     const last = Math.min(total, (page + 1) * size);
-    return h('nav', { class: 'pager', 'aria-label': 'Sayfalar' },
+    return h('nav', { class: 'pager', 'aria-label': KB.t('view.pages') },
       h('button', {
         class: 'btn btn--small',
         type: 'button',
         disabled: page <= 0,
         onclick: () => onPage(page - 1),
-      }, 'Önceki'),
-      h('span', { class: 'pager__where num' }, `${fmt.int(first)} ile ${fmt.int(last)} arası, toplam ${fmt.int(total)}`),
+      }, KB.t('view.previous')),
+      h('span', { class: 'pager__where num' }, KB.t('view.page.range', { first: fmt.int(first), last: fmt.int(last), total: fmt.int(total) })),
       h('button', {
         class: 'btn btn--small',
         type: 'button',
         disabled: page >= pages - 1,
         onclick: () => onPage(page + 1),
-      }, 'Sonraki'));
+      }, KB.t('view.next')));
   }
 
   // Arrow keys move between tabs, as the ARIA tab pattern expects. The bar updates itself,
@@ -174,8 +174,8 @@
     }
 
     return {
-      element: h('nav', { class: 'toc', 'aria-label': 'Bu sayfadaki başlıklar' },
-        h('p', { class: 'toc__title' }, 'Bu sayfada'), list),
+      element: h('nav', { class: 'toc', 'aria-label': KB.t('view.headings.on.this.page') },
+        h('p', { class: 'toc__title' }, KB.t('view.on.this.page')), list),
       destroy() {
         if (observer) observer.disconnect();
       },
@@ -191,7 +191,7 @@
         dialog.remove();
         resolve(answer);
       };
-      const cancel = h('button', { class: 'btn', type: 'button', onclick: () => finish(false) }, cancelLabel || 'Vazgeç');
+      const cancel = h('button', { class: 'btn', type: 'button', onclick: () => finish(false) }, cancelLabel || KB.t('view.cancel'));
       dialog.append(
         h('h2', { id: 'confirm-title' }, title),
         h('p', null, text),
@@ -283,7 +283,7 @@
     });
   }
 
-  const STATUS = { plan: 'Planlı', taslak: 'Taslak', dogrulandi: 'Doğrulandı' };
+  const STATUS = () => ({ plan: KB.t('view.planned'), taslak: KB.t('view.draft'), dogrulandi: KB.t('view.verified') });
 
   KB.ui = {
     nextId,
@@ -299,7 +299,9 @@
     confirm,
     tip,
     rovingGrid,
-    statusName: (status) => STATUS[status] || status || '',
+    sourceNotice: (language) => language !== KB.language && language === 'tr'
+      ? h('p', { class: 'source-language', lang: KB.language, role: 'note' }, KB.t('view.source.turkish')) : null,
+    statusName: (status) => STATUS()[status] || status || '',
     pillarList: (pillars) => (Array.isArray(pillars) ? pillars.map(KB.pillarName).join(', ') : ''),
   };
 })();

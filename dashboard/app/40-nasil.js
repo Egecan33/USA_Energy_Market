@@ -23,23 +23,23 @@
 
   function fallback() {
     return h('div', { class: 'prose' },
-      step('Harita', 'Pano bir tek hat şemasıdır. Her besleyici bir hat, her kesici bir derstir. Bir dersi bitirince kesicisi kapanır, enerji bir sonraki derse kadar ilerler.'),
-      step('Dersler', 'Her ders aynı sırayı izler: giriş, nasıl çalışır, hesap, örnek, laboratuvar, veride nerede görürsün, kendini sına, kaynaklar. Sonradan başvurmak için de bu sırayı kullanabilirsin.'),
-      step('Laboratuvar', 'Hesaplayıcılar gerçekçi bir örnekle açılır. Girdileri değiştirince formül senin sayılarınla yeniden yazılır.'),
-      step('Arama', `${KB.search.shortcutLabel()} ile derslerde, hesaplayıcılarda, terimlerde, rehberlerde, kaynaklarda ve kanıtlarda ararsın. Türkçe harfleri yazmak zorunda değilsin: uzlastirma da bulur.`),
-      step('İlerleme', 'İlerleme yalnızca bu tarayıcıda durur. Hesap yok, sunucu yok. Sayfa internet olmadan da çalışır.'),
+      step(KB.t('view.map'), KB.t('view.the.dashboard.is.a.one.line.diagram.each.feeder.is.a.track.and.each.br')),
+      step(KB.t('view.lessons'), KB.t('view.every.lesson.follows.the.same.sequence.introduction.mechanism.calculat')),
+      step(KB.t('view.lab'), KB.t('view.calculators.open.with.a.realistic.example.change.the.inputs.to.see.the')),
+      step(KB.t('view.search'), KB.t('view.howto.search', { shortcut: KB.search.shortcutLabel() })),
+      step(KB.t('view.progress'), KB.t('view.progress.stays.in.this.browser.no.account.or.server.is.needed.the.page')),
       h('section', null,
-        h('h2', null, 'Sayfayı yenilemek'),
-        h('p', null, 'Yeni transkript, makale ve kanıtlar bir sonraki derlemede sayfaya girer.'),
+        h('h2', null, KB.t('view.rebuild.the.page')),
+        h('p', null, KB.t('view.new.transcripts.papers.and.evidence.appear.after.the.next.build')),
         h('ul', null, code('uv run kb dashboard build'), code('make dashboard'))));
   }
 
   KB.route('nasil', {
     nav: 'nasil',
-    title: 'Nasıl kullanılır',
+    title: () => KB.t('view.how.to.use.this.page'),
     render(main) {
       const html = howtoHtml();
-      const column = h('article', { class: 'read-column' }, KB.ui.pageHead('Nasıl kullanılır', ''));
+      const column = h('article', { class: 'read-column' }, KB.ui.pageHead(KB.t('view.how.to.use.this.page'), ''));
       main.append(h('div', { class: 'sheet' }, column));
       if (html) {
         const body = h('div', { class: 'prose' });

@@ -48,8 +48,61 @@
     host.replaceChildren(h('code', null, tex));
   }
 
-  function createApi(lab, parts) {
-    const values = copy(lab.defaults || {});
+  // A presentation-only adapter: it never traverses compute inputs or results.
+  // The tr catalogue supplies source phrases and named-placeholder templates; the en
+  // catalogue supplies their translations. Captured fragments are themselves presented,
+  // so conditional labels inside a sentence are translated without changing machine enums.
+  const translators = new WeakMap();
+  const escapePattern = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  function translator(lab) {
+    if (translators.has(lab)) return translators.get(lab);
+    const source = lab.strings && lab.strings.tr || {};
+    const target = lab.strings && lab.strings.en || {};
+    const pairs = Object.entries(source).filter(([key, text]) => text && target[key] && text !== target[key]);
+    const exact = new Map(pairs.map(([key, text]) => [text, target[key]]));
+    const templates = pairs.filter(([, text]) => /\{p\d+\}/.test(text)).map(([key, text]) => {
+      const names = [...text.matchAll(/\{(p\d+)\}/g)].map((match) => match[1]);
+      const chunks = text.split(/\{p\d+\}/);
+      const pattern = chunks.map(escapePattern).join('([\\s\\S]*?)');
+      return { pattern, names, translated: target[key], weight: chunks.join('').length };
+    }).sort((a, b) => b.weight - a.weight);
+    const words = [...exact.keys()].filter((text) => !/\{p\d+\}/.test(text)).sort((a, b) => b.length - a.length);
+    const staticPattern = words.length ? new RegExp(words.map(escapePattern).join('|'), 'g') : null;
+    function present(value, depth = 0) {
+      if (typeof value !== 'string' || KB.language === 'tr') return value;
+      if (exact.has(value) && !/\{p\d+\}/.test(value)) return exact.get(value);
+      let text = value;
+      if (depth < 8) for (const rule of templates) {
+        const whole = new RegExp(`^${rule.pattern}$`);
+        const partial = new RegExp(rule.pattern + (rule.pattern.endsWith('([\\s\\S]*?)') ? '$' : ''), 'g');
+        const apply = (...args) => {
+          const params = Object.fromEntries(rule.names.map((name, i) => [name, present(args[i + 1], depth + 1)]));
+          return rule.translated.replace(/\{(p\d+)\}/g, (_, name) => params[name]);
+        };
+        text = text.replace(whole.test(text) ? whole : partial, apply);
+      }
+      return staticPattern ? text.replace(staticPattern, (match) => exact.get(match)) : text;
+    }
+    translators.set(lab, present);
+    return present;
+  }
+  KB.labText = (lab, text) => translator(lab)(text);
+
+  const snapshots = new Map();
+  const mountedHosts = new WeakMap();
+
+  function createApi(lab, parts, state) {
+    const values = copy(state.values || lab.defaults || {});
+    state.values = values;
+    const drafts = state.drafts || (state.drafts = {});
+    const present = translator(lab);
+    const display = (value) => {
+      if (typeof value === 'string') return present(value);
+      if (Array.isArray(value)) return value.map(display);
+      if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, display(item)]));
+      return value;
+    };
+    let chartIndex = 0;
     const inputs = [];
     const outputs = [];
     let targetInputs = parts.inputs;
@@ -65,7 +118,7 @@
         failure = error;
       }
       parts.problem.hidden = !failure;
-      parts.problem.textContent = failure ? `Bu girdilerle hesap yapılamadı: ${failure.message}` : '';
+      parts.problem.textContent = failure ? KB.t('lab.failed', { message: present(failure.message) }) : '';
       // A refused input must not sit beside numbers from the input before it.
       parts.outputs.hidden = Boolean(failure);
       if (result) outputs.forEach((update) => update(values, result));
@@ -78,6 +131,7 @@
 
     function setValue(key, value) {
       values[key] = value;
+      delete drafts[key];
       inputs.forEach((sync) => sync(key));
       refresh();
     }
@@ -88,9 +142,9 @@
       const helpId = help ? `${id}-help` : null;
       if (helpId) control.setAttribute('aria-describedby', helpId);
       targetInputs.append(h('div', { class: 'lab-field' },
-        h('label', { class: 'field__label', for: id }, label),
-        h('div', { class: 'lab-field__control' }, control, unit ? h('span', { class: 'lab-field__unit' }, unit) : null),
-        help ? h('p', { class: 'lab-field__help', id: helpId }, help) : null));
+        h('label', { class: 'field__label', for: id }, present(label)),
+        h('div', { class: 'lab-field__control' }, control, unit ? h('span', { class: 'lab-field__unit' }, present(unit)) : null),
+        help ? h('p', { class: 'lab-field__help', id: helpId }, present(help)) : null));
     }
 
     function numberInput(key, options, id) {
@@ -106,12 +160,14 @@
           const valid = Number.isFinite(next);
           input.setAttribute('aria-invalid', String(!valid));
           if (valid) setValue(key, next);
+          else drafts[key] = input.value;
         },
       });
       inputs.push((changed) => {
         if ((changed === undefined || changed === key) && document.activeElement !== input) {
-          input.value = inputText(values[key], options.decimals);
-          input.removeAttribute('aria-invalid');
+          input.value = Object.hasOwn(drafts, key) ? drafts[key] : inputText(values[key], options.decimals);
+          if (Object.hasOwn(drafts, key)) input.setAttribute('aria-invalid', 'true');
+          else input.removeAttribute('aria-invalid');
         }
       });
       return input;
@@ -119,6 +175,11 @@
 
     const api = {
       values,
+      t(key, params = {}) {
+        const strings = lab.strings || {};
+        const text = (strings[KB.language] || strings.en || {})[key] ?? (strings.tr || {})[key] ?? key;
+        return text.replace(/\{(\w+)\}/g, (_, name) => params[name] === undefined ? `{${name}}` : String(params[name]));
+      },
       format: { num: fmt.num, money: fmt.money, int: fmt.int },
 
       example(text) {
@@ -127,17 +188,18 @@
           type: 'button',
           onclick: () => {
             Object.assign(values, copy(lab.defaults));
+            Object.keys(drafts).forEach((key) => delete drafts[key]);
             inputs.forEach((sync) => sync());
             refresh();
           },
-        }, 'Örneğe dön');
-        const note = h('span', null, text);
+        }, KB.t('lab.reset'));
+        const note = h('span', null, present(text));
         const bar = h('p', { class: 'lab__example' }, note, ' ', reset);
         parts.head.append(bar);
         exampleBar = () => {
           const untouched = JSON.stringify(values) === JSON.stringify(lab.defaults);
           reset.hidden = untouched;
-          note.textContent = untouched ? text : 'Değerleri değiştirdin, sonuçlar artık örnek değil.';
+          note.textContent = untouched ? present(text) : KB.t('lab.changed');
         };
       },
 
@@ -149,18 +211,19 @@
             'aria-pressed': 'false',
             onclick: () => {
               Object.assign(values, copy(preset.values));
+              Object.keys(drafts).forEach((key) => delete drafts[key]);
               inputs.forEach((sync) => sync());
               refresh();
             },
-          }, preset.label);
+          }, present(preset.label));
           presetButtons.push({ button, preset: preset.values });
           return button;
         });
-        parts.head.append(h('div', { class: 'lab__presets', role: 'group', 'aria-label': 'Hazır durumlar' }, buttons));
+        parts.head.append(h('div', { class: 'lab__presets', role: 'group', 'aria-label': KB.t('lab.presets') }, buttons));
       },
 
       group(title) {
-        targetInputs = h('fieldset', { class: 'lab-group' }, h('legend', null, title));
+        targetInputs = h('fieldset', { class: 'lab-group' }, h('legend', null, present(title)));
         parts.inputs.append(targetInputs);
       },
 
@@ -181,14 +244,14 @@
           class: 'lab-range',
           type: 'range',
           step: options.step === undefined ? 1 : options.step,
-          'aria-label': options.label,
+          'aria-label': present(options.label),
           oninput: () => setValue(key, range.valueAsNumber),
         });
         inputs.push((changed) => {
           range.min = limit('min', 0);
           range.max = limit('max', 100);
           if (changed === undefined || changed === key) range.value = values[key];
-          range.setAttribute('aria-valuetext', `${fmt.num(values[key], options.decimals || 0)} ${options.unit || ''}`.trim());
+          range.setAttribute('aria-valuetext', `${fmt.num(values[key], options.decimals || 0)} ${present(options.unit || '')}`.trim());
         });
         row(options.label, options.unit, options.help, box, id);
         targetInputs.lastChild.insertBefore(range, targetInputs.lastChild.children[2] || null);
@@ -200,7 +263,7 @@
           class: 'select',
           id,
           onchange: () => setValue(key, control.value),
-        }, options.options.map((option) => h('option', { value: option.value }, option.label)));
+        }, options.options.map((option) => h('option', { value: option.value }, present(option.label))));
         inputs.push((changed) => {
           if (changed === undefined || changed === key) control.value = values[key];
         });
@@ -213,7 +276,7 @@
         outputs.push((v, result) => {
           box.replaceChildren(...[].concat(fn(v, result, texNumber)).filter(Boolean).map((tex) => {
             const line = h('div', { class: 'lab__formula-line' });
-            renderTex(line, tex);
+            renderTex(line, present(tex));
             return line;
           }));
         });
@@ -223,7 +286,7 @@
         const box = h('div', { class: 'table-wrap' });
         parts.outputs.append(box);
         outputs.push((v, result) => {
-          const table = fn(v, result);
+          const table = display(fn(v, result));
           box.replaceChildren(h('table', { class: 'data-table' },
             table.caption ? h('caption', null, table.caption) : null,
             h('thead', null, h('tr', null, table.columns.map((column, i) => h('th', {
@@ -242,17 +305,18 @@
       chart(fn) {
         const box = h('div', { class: 'chart' });
         let latest = null;
+        const chartState = state.charts[chartIndex++] || (state.charts[chartIndex - 1] = {});
         parts.outputs.append(box);
         outputs.push((v, result) => {
-          latest = fn(v, result);
-          KB.chart.draw(box, latest);
+          latest = display(fn(v, result));
+          KB.chart.draw(box, latest, chartState);
         });
         if ('ResizeObserver' in window) {
           let width = 0;
           const observer = new ResizeObserver(() => {
             if (box.clientWidth !== width) {
               width = box.clientWidth;
-              if (latest) KB.chart.draw(box, latest);
+              if (latest) KB.chart.draw(box, latest, chartState);
             }
           });
           observer.observe(box);
@@ -266,12 +330,12 @@
         outputs.push((v, result) => {
           const text = fn(v, result);
           line.hidden = !text;
-          line.textContent = text || '';
+          line.textContent = present(text) || '';
         });
       },
 
       note(text) {
-        parts.outputs.append(h('p', { class: 'lab__note' }, text));
+        parts.outputs.append(h('p', { class: 'lab__note' }, present(text)));
       },
 
       start() {
@@ -287,11 +351,14 @@
   KB.mountLab = function mountLab(host, id, options) {
     const lab = KB.getLab(id);
     const settings = options || {};
+    if (mountedHosts.has(host)) mountedHosts.get(host)();
+    const key = settings.instanceKey || host;
+    const state = snapshots.get(key) || { charts: [] };
+    snapshots.set(key, state);
     if (!lab) {
       const meta = KB.idx ? KB.idx.lab.get(id) : null;
       host.replaceChildren(h('p', { class: 'lab-missing' },
-        `${meta && meta.title ? meta.title : id} için hesaplayıcı henüz yazılmadı. `
-        + `Dosya dashboard/labs/${id}.js olarak eklenince burada açılır.`));
+        KB.t('lab.missing', { title: meta && meta.title ? meta.title : id, id })));
       return () => {};
     }
     const parts = {
@@ -301,20 +368,28 @@
       problem: h('p', { class: 'lab__problem', role: 'alert', hidden: true }),
       teardown: [],
     };
-    const root = h('section', { class: 'lab', 'aria-label': `Hesaplayıcı: ${lab.title}` });
+    const root = h('section', { class: 'lab', 'aria-label': KB.t('lab.label', { title: translator(lab)(lab.title) }) });
     if (settings.title) {
       root.append(h('h3', { class: 'lab__title' }, h('a', { href: `#lab-${id}` }, settings.title)));
     }
     root.append(parts.head, h('div', { class: 'lab__grid' }, parts.inputs, h('div', { class: 'lab__results' }, parts.problem, parts.outputs)));
     host.replaceChildren(root);
     try {
-      const api = createApi(lab, parts);
+      const api = createApi(lab, parts, state);
       lab.mount(root, api);
       api.start();
     } catch (error) {
       console.error(error);
-      host.replaceChildren(h('p', { class: 'lab-missing' }, `${lab.title} açılamadı. Ayrıntı tarayıcı konsolunda.`));
+      host.replaceChildren(h('p', { class: 'lab-missing' }, KB.t('lab.openFailed', { title: translator(lab)(lab.title) })));
     }
-    return () => parts.teardown.forEach((stop) => stop());
+    let stopped = false;
+    const stop = () => {
+      if (stopped) return;
+      stopped = true;
+      parts.teardown.forEach((cleanup) => cleanup());
+      if (mountedHosts.get(host) === stop) mountedHosts.delete(host);
+    };
+    mountedHosts.set(host, stop);
+    return stop;
   };
 })();
