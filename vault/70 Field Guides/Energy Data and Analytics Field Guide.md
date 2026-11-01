@@ -122,7 +122,7 @@ Most production failures are boring. The 2026 gridstatus changelog is the best f
 |---|---|---|
 | Day length | Nov. 1, 2026 has 25 hours, and PJM's hours 1 and 2 both show 1:00 a.m. local in EIA-930 **[computed]** | Key on UTC. Expect 23, 24 or 25 hours, so 276, 288 or 300 five-minute intervals |
 | Fixed offsets | MISO runs on EST all year, so its label equals Central time only in summer | Read each feed's clock |
-| Interval stamps | MISO and NYISO real-time series were five minutes late in client code because intervals are labeled by their end | Validate stamps against a second dataset |
+| Interval stamps | gridstatus had MISO real-time intervals and NYISO limiting constraints five minutes late; MISO labels each interval by its end | Validate stamps against a second dataset |
 | Stale API results | PJM Data Miner can return a cached result set, so a pull could mix old and new after the Sept. 15, 2026 bus model update | Never trust `next` links |
 | Retired nodes | gridstatus inner-merged on active PJM nodes, so retired nodes lost their history; a fix raised one hour from 11,681 to 13,018 nodes | Keep node effective dates |
 | Sign flips | NYISO's raw congestion has the opposite sign, so hosted data flips it | Undo it before joining raw files |
@@ -163,7 +163,7 @@ $W$ and $S$ are wind and solar in MW. Both appear in the [EIA-930 balance file](
 
 Check 1, balance: 90,714 - (-360) = 91,074, within 1 MW of demand. Check 2, fuels: the rows sum to 90,714. Check 3, outside source: EIA publishes 91.1 GW ([EIA, Oct. 15, 2026](https://www.eia.gov/todayinenergy/detail.php?id=68305)), and Grid Status reports 91,308 MW and net load of 75,733 MW around 8 p.m. ([Grid Status, Aug. 3, 2026](https://blog.gridstatus.io/ercot-record-july-2026/)). I read the 233 MW gap as finer-interval data against an hourly integrated value, though the post does not state its interval.
 
-The insight sits in the change column. Net load rose 17,495 MW in three hours. Batteries covered 67.5% of that ramp, gas 22.1%, coal 6.8%, imports 2.6% and hydro plus other 1.1% **[computed]**. Prices barely reacted: real-time tracked below day-ahead through the net load peak, and the day-ahead high was about $300/MWh under the Aug. 20, 2024 record day ([Grid Status](https://blog.gridstatus.io/ercot-record-july-2026/)). A record that once meant scarcity did not, because the fleet had changed.
+The insight sits in the change column. Net load rose 17,495 MW in three hours. Batteries covered 67.5% of that ramp, gas 22.1%, coal 6.8%, imports 2.6% and hydro plus other 1.1% **[computed]**. Prices barely reacted: real-time tracked below day-ahead through the net load peak, and the day-ahead high was about $300/MWh under the Aug. 20, 2024 record day ([Grid Status](https://blog.gridstatus.io/ercot-record-july-2026/)). My reading is that batteries moved the tight hours later in the evening and absorbed much of them, so a load record no longer signals scarcity on its own.
 
 ### Worked example 2: what a forecast column really measures
 
@@ -187,7 +187,7 @@ Persistence uses the same hour yesterday as the forecast, so skill above zero me
 | SPP | 7.24 | +6.81 | 3.83 | **-0.89** |
 | CAISO | 8.08 | -7.27 | 4.95 | **-0.63** |
 
-Worked for ERCOT: skill is 1 - 1.45/2.93 = 0.50. SPP and CAISO lose to persistence. Nobody at those operators forecasts worse than yesterday's load, so the columns must not measure the same thing. Testing that across 16 months of files ([2025 H2](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv), [2026 H1](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv), [2026 H2](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv)) shows four different failures. ERCOT, NYISO, ISO-NE and Southern close the balance within rounding at the median hour.
+Worked for ERCOT: skill is 1 - 1.45/2.93, about 0.5. SPP and CAISO lose to persistence. It is implausible that those operators forecast worse than yesterday's load, so the forecast and demand columns probably do not measure the same thing. Testing that across 16 months of files ([2025 H2](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv), [2026 H1](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv), [2026 H2](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jul_Dec.csv)) shows four different failures. ERCOT, NYISO, ISO-NE and Southern close the balance within rounding at the median hour.
 
 | BA | Symptom | Test | Reading |
 |---|---|---|---|
@@ -195,11 +195,11 @@ Worked for ERCOT: skill is 1 - 1.45/2.93 = 0.50. SPP and CAISO lose to persisten
 | PJM | Median gap of -2.61%, seasonal: about -3,500 MW in July to September, near zero in October | Using the sum of reported ties instead of total interchange cuts the gap to -0.78%, and it stays between -438 and -1,324 MW in all 16 months | The total interchange column drifts from PJM's own ties in summer |
 | CAISO, demand | Forecast 9.13% off demand, Jan. 5 to Oct. 31, 2026 | Against demand minus storage charging the error is 2.72% | The demand column appears to include charging, which EIA's instructions say to exclude |
 | CAISO, generation | Balance gap jumped from -168 MW to +8,362 MW at midday between Dec. 15 and 16, 2025 | Midday gas fell from 12,870 to 4,242 MW in one day, while demand, forecast and solar were flat | A dated break in the gas column. See below |
-| SPP | Balance closes at exactly 0, yet the forecast runs 6.81% high | Bias was +4.5% to +16.1% in all 16 months, so it predates the April 2026 expansion. Changing the target does not help | Unexplained. Reported interchange also differs from ties by a mean 3,281 MW, median 140 MW, so a closed balance proves little |
+| SPP | Balance closes at a median of 0, yet the forecast runs 6.81% high | Bias was +4.5% to +16.1% in all 16 months, so it predates the April 2026 expansion. Changing the target does not help | Unexplained. Reported interchange also differs from ties by a mean 3,281 MW, median 140 MW, so a closed balance proves little |
 
-CAISO's battery data is itself a trap. The Battery Storage column is blank, and storage sits in Other Fuel Sources, at a median -6.7 GW at noon and +8.5 GW at 9 p.m. in April to June 2026 **[computed]**. I used the negative part of that column as the charging proxy. A regression of the balance gap on it gives a slope of 1.16 and an $R^2$ of 0.93 **[computed]**.
+CAISO's battery data is itself a trap. The Battery Storage column is blank, and storage sits in Other Fuel Sources, at a median -6.7 GW at noon and +8.5 GW at 9 p.m. in April to June 2026 **[computed]**. I used the negative part of that column as the charging proxy. For Jan. 5 to Oct. 31, 2026, a regression of the balance gap on it gives a slope of 1.16, an intercept of about 1,030 MW and an $R^2$ of 0.93 **[computed]**. That fits a demand column carrying charging while net generation nets it out, so the gap is roughly the charging itself.
 
-To size the gas break I compared the EIA-930 column with metered [EIA-923 gas](https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_eia923__monthly_generation_fuel.parquet) at plants EIA assigns to CISO. The EIA-930 column ran 24% to 41% high from July to November 2025, and 8% to 25% low from January to June 2026 **[computed]**. EIA-923's 2026 rows cover 121 plants against 304 in final 2025 data, so the later shortfall is likely understated. I found no EIA or CAISO notice of the change. EIA's known-issues path returned HTTP 403, so none of these readings is confirmed by the reporter.
+To size the gas break I compared the EIA-930 column with metered [EIA-923 gas](https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_eia923__monthly_generation_fuel.parquet) at plants EIA assigns to CISO. The EIA-930 column ran 24% to 41% high from July to November 2025, and 8% to 25% low from January to June 2026 **[computed]**. EIA-923's 2026 rows cover 121 plants against 304 in final 2025 data, so the later shortfall is likely understated. My reading is that the gas column absorbed the difference before the break, which is why the balance closed, and stopped doing so on Dec. 16. Neither side of the break matches metered output. I found no EIA or CAISO notice of the change. EIA's known-issues path returned HTTP 403, so none of these readings is confirmed by the reporter.
 
 The bad-row case makes the same point from the other side. TVA's row for Sept. 11, hour 21 shows demand of 1,860,402 MW and net generation of 1,858,555 MW, with interchange of -1,842 MW. The identity closes to 5 MW **[computed]**, so a balance check passes on garbage. Add a range check. TVA has seven such rows in the window, three negative and four over 100,000 MW, and they lift its error from 2.41% to 7.96% and swing its bias from +1.24% to -4.52% **[computed]**. All seven adjusted values equal the day-ahead forecast exactly, as do 221 of 385 imputed demand rows across all BAs **[computed]**. EIA's imputation therefore appears to lean on the forecast in many cases, which would flatter accuracy tests run on the adjusted column. The academic baseline is older: Ruggles et al. found 2.2% of demand data missing and 0.5% negative or outlying as of Sept. 2019 ([Scientific Data, 2020](https://doi.org/10.1038/s41597-020-0483-x)). De Chalendar and Benson show a method that minimizes adjustments needed to satisfy energy conservation across the network ([Applied Energy, 2021](https://arxiv.org/abs/2103.05663)).
 
@@ -249,7 +249,7 @@ Take a toy system, which is illustrative and not market data. Plant A at node 1 
 | 700 MW | 700 / 200 | $22.72 / $40.00 | 17.28 | $12,096 | $23,904 |
 | 1,000 MW | 900 / 0 | $22.72 / $22.72 | 0 | $0 | $20,448 |
 
-With the node 1 reference, node 2's PTDF is -1, so $MCC_2 = 17.28$ and $LMP_2 = 22.72 + 17.28 = 40.00$. A 100 MW rating error leaves both prices unchanged but moves rent 16.7% and dispatch cost $1,728 an hour. Removing the constraint moves node 2 by $17.28. Errors on line ratings and outages therefore show up as sudden jumps at specific nodes, not as small smooth misses. That is why desks pay for outage and constraint data at speed.
+With the node 1 reference, node 2's PTDF is -1, so $MCC_2 = 17.28$ and $LMP_2 = 22.72 + 17.28 = 40.00$. A 100 MW rating error leaves both prices unchanged but moves rent 16.7% and dispatch cost $1,728 an hour. Removing the constraint moves node 2 by $17.28. Errors on line ratings and outages therefore show up as sudden jumps at specific nodes instead of small smooth misses, which is why desks pay for outage and constraint data at speed.
 
 ### Worked example 5: one plant in three federal datasets
 
@@ -267,7 +267,7 @@ $$
 \hat{G}^{\text{net}}_{u,h} = \kappa_{p,m}\,G^{\text{gross}}_{u,h}, \qquad \kappa_{p,m} = \frac{G^{\text{EIA-923}}_{p,m}}{\sum_{u \in p}\sum_{h \in m} G^{\text{gross}}_{u,h}}
 $$
 
-$\kappa$ is a plant $p$, month $m$ factor. It was 0.9728 for Forney in 2025 and 0.93 for W. A. Parish, and stable within about 1.5 points by month on the plants tested. Timing matters as much as level. On ERCOT coal in July 2025, joining CEMS to EIA-930 on raw stamps gave a correlation of 0.915, and shifting CEMS one hour gave 0.986, because the two use different hour conventions. CEMS covers fuel-burning units only and arrives about two to three months after quarter end, so it behaves like a late meter read, not a live feed.
+$\kappa$ is a plant $p$, month $m$ factor. It was 0.9728 for Forney in 2025 and 0.93 for W. A. Parish, and stable within about 1.5 points by month on the plants tested. Timing matters as much as level. On ERCOT coal in July 2025, joining CEMS to EIA-930 on raw stamps gave a correlation of 0.915, and shifting CEMS one hour gave 0.986, because the two use different hour conventions. CEMS covers fuel-burning units only and arrives about two to three months after quarter end, so it behaves like a late meter read.
 
 ### Worked example 6: one quarter under Order 917
 
@@ -285,7 +285,7 @@ Today Q1 is due April 30 ([¶58](https://www.govinfo.gov/content/pkg/FR-2026-03-
 
 ### The weather layer
 
-Weather is the largest input to load, wind and solar forecasts, and US desks rely on public models.
+Weather drives load, wind and solar forecasts, and US energy desks start from public models.
 
 - RRFS is NOAA's new hourly 3 km North America model, running to 84 hours at 00, 06, 12 and 18 UTC and to 18 hours otherwise, with an ensemble (REFS) ([SCN 26-48](https://www.weather.gov/media/notification/pdf_2026/scn26-048_Updated_RRFS_and_REFS_Implementation.aaf.pdf)). It goes live on Nov. 3, 2026 at 12:00 UTC, when NAM, SREF, HREF, HiresW and NAM MOS end. The date slips to the next clear weekday if weather intervenes ([SCN 26-47](https://www.weather.gov/media/notification/pdf_2026/scn26-47_Updated_Retirement_of_NAM_SREF_HREF_HiresW_NAM_MOS_aac.pdf)). A parallel feed has run since Aug. 12, 2026.
 - HRRR survives, supplying two REFS members for CONUS and Alaska ([SCN 26-48, p.4](https://www.weather.gov/media/notification/pdf_2026/scn26-048_Updated_RRFS_and_REFS_Implementation.aaf.pdf)).
@@ -310,7 +310,7 @@ $g$ is output in MW, $c$ marginal cost in $/MWh, $d$ load, $f$ line flow and $\b
 | Tool | Type | Owner, licence | Verified use |
 |---|---|---|---|
 | PROMOD | Nodal and zonal PCM | Hitachi Energy, commercial | FERC and NETL contracts; 50+ years of ISO use [vendor] ([Hitachi](https://www.hitachienergy.com/products-and-solutions/energy-portfolio-management/market-analysis/promod)) |
-| PLEXOS | Zonal and nodal simulation | Energy Exemplar (Blackstone, Vista) | DOE's July 2025 reliability study ([DOE, p.10](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf)) |
+| PLEXOS | Zonal and nodal simulation | Energy Exemplar (Blackstone, Vista) | DOE's July 2025 reliability study ([DOE, p.17](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf)) |
 | AURORA | Market forecasting | Energy Exemplar | On PLEXOS Cloud since Dec. 2024 ([Energy Exemplar](https://www.energyexemplar.com/product-news/introducing-the-next-generation-of-aurora-on-plexos-cloud)) |
 | EnCompass, Enelytix | Planning; cloud nodal forecasts | Yes Energy | Bought Dec. 2023 and Apr. 2026 ([Yes Energy](https://www.yesenergy.com/news/yes-energy-acquires-enelytix)) |
 | GenX | CEM | Open source; Princeton, MIT, NYU, Binghamton | 368 GitHub stars, Nov. 1, 2026 ([GenX](https://github.com/GenXProject/GenX.jl)) |
@@ -318,7 +318,7 @@ $g$ is output in MW, $c$ marginal cost in $/MWh, $d$ load, $f$ line flow and $\b
 | ReEDS | CEM | National Laboratory of the Rockies, open | Standard Scenarios, Cambium ([NLR](https://www.nlr.gov/analysis/reeds/)) |
 | NEMS | Integrated energy-economy | EIA, open source | Foundation of AEO2026 ([AEO2026](https://www.eia.gov/outlooks/aeo/narrative/index.php)) |
 
-Model output is a conditional statement. DOE's July 2025 study used a zonal, deterministic PLEXOS model of 23 subregions run over 12 weather years ([DOE, p.10](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf)). Across 11 models of the same policy, Bistline et al. found 2030 power sector CO2 cuts from 47% to 83% below 2005 ([ERL, 2023](https://doi.org/10.1088/1748-9326/ad0d3b)). That spread is the honest size of structural uncertainty. PJM's planning manual still uses 8,760-hour production cost simulation in market-efficiency tests ([M14B](https://www.pjm.com/-/media/DotCom/documents/manuals/m14b.pdf)). I could not confirm which software each RTO runs today.
+Model output is a conditional statement. DOE's July 2025 study used a zonal, deterministic PLEXOS model of 23 subregions run over 12 weather years ([DOE, pp.17, 20](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20(FINAL%20JULY%207).pdf)). Across 11 models of the same policy, Bistline et al. found 2030 power sector CO2 cuts from 47% to 83% below 2005 ([ERL, 2023](https://doi.org/10.1088/1748-9326/ad0d3b)). That spread is the honest size of structural uncertainty. PJM's planning manual still uses 8,760-hour production cost simulation in market-efficiency tests ([M14B](https://www.pjm.com/-/media/DotCom/documents/manuals/m14b.pdf)). I could not confirm which software each RTO runs today.
 
 ### A working sequence
 
@@ -339,7 +339,7 @@ Turkey and the US make opposite bets. Turkey publishes less, sooner, in one plac
 | Turkey | Closest US equivalent | What differs |
 |---|---|---|
 | EPTR, one operator, one account, a regulator-written list of 151 rows from 2027 | Seven operator portals, EIA, FERC, EPA | No common login, no list. Each form and tariff defines its own data |
-| `eptr2`, 234 keys through one call | `gridstatus`, 527 per-dataset methods; hosted GridStatus.io for one-call access | No open US settlement calculators, CLI or open MCP server found ([comparison in repo note](https://github.com/gridstatus/gridstatus)) |
+| `eptr2`, 234 keys through one call | `gridstatus`, 527 per-dataset methods; hosted GridStatus.io for one-call access | This repo's aggregator note found no open US settlement calculators, CLI or open MCP server over ISO data ([gridstatus](https://github.com/gridstatus/gridstatus)) |
 | PTF (`mcp`) | Day-ahead LMP | National against nodal |
 | K.PTF against PTF | MISO ex-ante against ex-post day-ahead | Partial match |
 | SMF (`smp`) | Real-time LMP | SMF has no location and is a stack lookup |
@@ -347,7 +347,7 @@ Turkey and the US make opposite bets. Turkey publishes less, sooner, in one plac
 | KGÜP, EAK, D-1 by plant | None public before delivery. ERCOT's COP appears at D+60 with status and limits | This is Turkey's largest advantage |
 | UEVM | CEMS (gross, late), ERCOT 60-day metered output, EQR by node | US analogues exist but arrive later or cover less |
 | `rt-gen` by plant at D+1 | No public federal equivalent. Sensor networks fill this gap commercially | US analysts pay for what EPTR gives free |
-| MMS outage messages | No federal feed by named plant. GADS is confidential | Yes Energy and Wood Mackenzie sell it |
+| MMS outage messages | No federal feed by named plant. GADS is confidential | Sensor vendors such as Yes Energy and Wood Mackenzie sell real-time plant monitoring instead |
 | Kısıt Maliyeti | Binding constraints and shadow prices | The US prices congestion in every LMP |
 | Bilateral volume, no price | EQR gives seller, customer, node, volume and price | The US discloses more with a lag. Order 2001 says the lag is what limits competitive harm |
 | Company-level matched volumes | EQR seller rows, published FTR positions | Turkey's 2027 list appears to drop organization-level wording |
@@ -366,7 +366,7 @@ Turkey and the US make opposite bets. Turkey publishes less, sooner, in one plac
 |---|---|---|---|
 | S&P Global | Public company | Platts, Market Intelligence, SNL Energy | FERC's largest energy data vendor by spend **[computed]** |
 | Yes Energy | [Accel-KKR investment, Apr. 2022](https://www.yesenergy.com/news/yes-energy-announces-significant-investment-from-accel-kkr) | PowerSignals, DataSignals, Live Power sensors, EnCompass, PowerCore, RTO Insider | Claims 90,000+ nodes and 175M+ rows a day [vendor] ([PowerSignals](https://www.yesenergy.com/products/power-signals); [DataSignals](https://www.yesenergy.com/products/datasignals)); offers an MCP connection ([Yes Energy AI](https://www.yesenergy.com/solutions/yes-energy-ai)) |
-| Enverus | [Blackstone agreement, Aug. 6, 2025](https://www.blackstone.com/news/press/blackstone-announces-agreement-to-acquire-enverus/), terms undisclosed | Oil, gas and power data, 8,000 customers [vendor] | Genstar now lists it as "Past" ([Genstar](https://www.gencap.com/portfolio/)), which implies the sale closed. Bought Pearl Street (Mar. 2025) and agreed to buy SBS (Mar. 2026) |
+| Enverus | [Blackstone agreement, Aug. 6, 2025](https://www.blackstone.com/news/press/blackstone-announces-agreement-to-acquire-enverus/), terms undisclosed | Oil, gas and power data, 8,000 customers in 50 countries [vendor] | Genstar now lists it as "Past" ([Genstar](https://www.gencap.com/portfolio/)), which implies the sale closed. Bought [Pearl Street](https://www.enverus.com/newsroom/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid/) (Mar. 2025) and agreed to buy [SBS](https://www.enverus.com/newsroom/enverus-to-acquire-sbs-to-power-ai-driven-utility-planning-and-engineering/) (Mar. 2026) |
 | Wood Mackenzie | Not checked | Lens, sensor monitoring | Federal records still show the seller as Genscape, Inc., selling "Wood Mackenzie North America" ([USAspending](https://www.usaspending.gov/award/CONT_AWD_89603022P0034_8960_-NONE-_-NONE-/)) |
 | Energy Exemplar | [Blackstone and Vista, May 2024](https://www.energyexemplar.com/blog/blackstone-and-vista-complete-energy-exemplar-acquisition) | PLEXOS, AURORA | The two Auroras are unrelated |
 | Hitachi Energy | Corporate | PROMOD, Velocity Suite, now also called Market Insights ([Hitachi](https://www.hitachienergy.com/products-and-solutions/energy-portfolio-management/market-intelligence-services/velocity-suite)) | Sold to FERC and NETL |
@@ -397,7 +397,7 @@ Vendors sell against free data. Yes Energy writes that "raw ISO information has 
 
 Stacks are also vertically integrating. Yes Energy now spans news, data, forecasts, models and settlements, and calls itself one of the most vertically integrated platforms in power markets [vendor] ([Yes Energy, Apr. 2026](https://www.yesenergy.com/news/yes-energy-acquires-enelytix)). It says RTO Insider will keep "unbiased coverage" ([Yes Energy, Mar. 2025](https://www.yesenergy.com/news/yes-energy-acquires-rto-insider)), but readers should know who owns the outlet. If the Enverus deal closed, Blackstone funds hold stakes in both a leading simulation engine and a large data platform. I found no evidence the two are linked operationally.
 
-Oversight depends on the overseen market's vendors. FERC's view of the market is partly a vendor product. That is a practical constraint, not evidence of capture.
+Oversight depends on the overseen market's vendors. FERC's view of the market is partly a vendor product. I read that as a practical constraint, and I have no evidence of capture.
 
 ## Where the Money Is
 
@@ -416,7 +416,7 @@ Oversight depends on the overseen market's vendors. FERC's view of the market is
 | [OATI transmission service requests](https://www.usaspending.gov/award/CONT_AWD_89603024P0004_8960_-NONE-_-NONE-/) | $515,981 | Dec. 2023 to Dec. 2027 | $129K |
 | [OATI e-Tag database](https://www.usaspending.gov/award/CONT_AWD_89603023P0009_8960_-NONE-_-NONE-/) | $330,068 | Mar. 2023 to Mar. 2027 | $83K |
 | [Yes Energy Infrastructure Insights](https://www.usaspending.gov/award/CONT_AWD_89603025P0011_8960_-NONE-_-NONE-/) | $95,295 | May 2025 to May 2027 | $48K |
-| 14 smaller energy data and tool contracts, including gas models and news | | | $566K |
+| 14 smaller energy data and tool contracts, including gas models and news | | | $920K |
 | **23 contracts** | | | **About $4.38M** |
 
 S&P takes 38.6% of that total across three contracts, Yes Energy 14.6% and Wood Mackenzie 12.0% **[computed]**. The tally is a floor. It covers prime awards under names I queried, and it leaves out the S&P ratings subscription and general IT. Awards may bundle support, and modifications change totals.
@@ -433,7 +433,7 @@ S&P takes 38.6% of that total across three contracts, Yes Energy 14.6% and Wood 
 
 That the S&P contract consolidated the two earlier ones is my inference from matching end and start dates.
 
-**Seat prices.** DOE's three-licence PLEXOS awards rose exactly 5% a year, [$154,000](https://www.usaspending.gov/award/CONT_AWD_89303020PFE000047_8900_-NONE-_-NONE-/), [$161,700](https://www.usaspending.gov/award/CONT_AWD_89303021PFE000064_8900_-NONE-_-NONE-/), [$169,785](https://www.usaspending.gov/award/CONT_AWD_89303022PFE000081_8900_-NONE-_-NONE-/), and included training and databases. A later award ran [$185,644](https://www.usaspending.gov/award/CONT_AWD_89303023PFE000105_8900_-NONE-_-NONE-/), or up to about $62,000 a seat. NETL paid [$213,000 for five single-user licences](https://www.usaspending.gov/award/CONT_AWD_89243320PFE000365_8900_-NONE-_-NONE-/), $42,600 each. FERC paid Hitachi $150,000 to $167,000 a year for PROMOD maintenance through [Mar. 2025](https://www.usaspending.gov/award/CONT_AWD_89603024P0013_8960_-NONE-_-NONE-/), and I found no live FERC PROMOD award on Nov. 1. DOE's Office of Electricity took [10 Grid Status licences for $217,281 with options](https://www.usaspending.gov/award/CONT_AWD_89303026POE000009_8900_-NONE-_-NONE-/) to June 2029, about $6,200 a seat-year. That is data against a modeling engine, so it is not like for like, but it shows a low-priced entrant reaching a federal buyer.
+**Seat prices.** DOE's three-licence PLEXOS awards rose exactly 5% a year, [$154,000](https://www.usaspending.gov/award/CONT_AWD_89303020PFE000047_8900_-NONE-_-NONE-/), [$161,700](https://www.usaspending.gov/award/CONT_AWD_89303021PFE000064_8900_-NONE-_-NONE-/), [$169,785](https://www.usaspending.gov/award/CONT_AWD_89303022PFE000081_8900_-NONE-_-NONE-/), and included training and databases. A later award ran [$185,644](https://www.usaspending.gov/award/CONT_AWD_89303023PFE000105_8900_-NONE-_-NONE-/), or up to about $62,000 a seat. NETL paid [$213,000 for five single-user licences](https://www.usaspending.gov/award/CONT_AWD_89243320PFE000365_8900_-NONE-_-NONE-/), $42,600 each. FERC paid Hitachi $150,000 to $167,000 a year for PROMOD maintenance through [Mar. 2025](https://www.usaspending.gov/award/CONT_AWD_89603024P0013_8960_-NONE-_-NONE-/), and I found no live FERC PROMOD award on Nov. 1. DOE's Office of Electricity took [10 Grid Status licences for $217,281 with options](https://www.usaspending.gov/award/CONT_AWD_89303026POE000009_8900_-NONE-_-NONE-/) to June 2029, about $6,200 a seat-year. A data seat and a modeling engine are different products, so the two prices are not like for like, but the award shows a low-priced entrant reaching a federal buyer.
 
 **What a statistical agency buys.** EIA-linked awards include [Enverus at $708,000](https://www.usaspending.gov/award/CONT_AWD_89303026PEI000119_8900_-NONE-_-NONE-/) for Dec. 2025 to Dec. 2026, whose [predecessor](https://www.usaspending.gov/award/CONT_AWD_89303022PEI000078_8900_-NONE-_-NONE-/) bought well-level oil and gas data, [Argus at about $395K a year](https://www.usaspending.gov/award/CONT_AWD_89303023PEI000102_8900_-NONE-_-NONE-/), and [Genscape at about $152K](https://www.usaspending.gov/award/CONT_AWD_89303026CEI000044_8900_-NONE-_-NONE-/). A market participant pays far less than the regulator for a narrower product: WAPA's [PowerRT and PowerIQ subscription](https://www.usaspending.gov/award/CONT_AWD_89503025PWA000508_8900_-NONE-_-NONE-/) runs about $83K a year **[computed]**.
 
@@ -485,7 +485,7 @@ RM26-12 would update Forms 1, 1-F, 2, 2-A, 6, 60, 3-Q and 6-Q ([FR, Jun. 24, 202
 |---|---|---|
 | Dec. 5, 2025 | ERCOT RTC+B | Real-time load stopped including storage charging. The gap had been about 900 MW to 1 GW a day by Oct. 2025. `as_responsibility` split into `as_awards` and `as_capability` ([Grid Status](https://blog.gridstatus.io/rtc-b-60-days-later-in-ercot/)) |
 | Dec. 16, 2025 | CAISO gas column in EIA-930 | Dated break, midday gas down 8.6 GW in a day **[computed]** |
-| Apr. 1, 2026 | SPP western expansion | EIA codes WACM and WAUW end Mar. 31, SWPW and BHBA start. WACM averaged 5,509 MW against 2,843 MW for SWPW and 865 MW for BHBA, so this is not a rename **[computed]**; separate reference points by region ([Yes Energy](https://www.yesenergy.com/blog/faqs-about-early-market-impacts-of-spp-rtoe)) |
+| Apr. 1, 2026 | SPP western expansion | EIA codes WACM and WAUW end Mar. 31, SWPW and BHBA start. WACM averaged 5,509 MW in Q1 against 3,045 MW for SWPW and 914 MW for BHBA from April to October, so this is not a rename **[computed]**; separate reference points by region ([Yes Energy](https://www.yesenergy.com/blog/faqs-about-early-market-impacts-of-spp-rtoe)) |
 | May 1, 2026 | CAISO EDAM with PacifiCorp | Internal interties became transfer locations, and LMP components changed ([Yes Energy](https://www.yesenergy.com/blog/faqs-about-early-market-impacts-of-caiso-edam-dame)) |
 | Aug. 27, 2026 | ERCOT capped and uncapped prices | Columns renamed `Capped*` ([CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)) |
 | Oct. 2026 | NYISO and MISO hosts | NYISO stopped updating files on mis.nyiso.com; MISO changed its API certificate chain ([CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)) |
@@ -532,7 +532,7 @@ The session's web search budget was exhausted, so checks used direct fetches and
 
 ### How much EQR detail is worth the burden?
 
-**Filers.** EEI asked for at least a year after the final rule. ECC wanted to stop reporting five-minute RTO data and negative sales. EPSA wanted zero and negative prices out. BPA and IGS warned of cost and time. CAISO said the NOPR's $25,000 five-year estimate for RTO reports was "likely off by an order of magnitude" ([Order 917, ¶¶92, 96-97, 356](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm)).
+**Filers.** EEI wanted changes to take effect no sooner than one year after the rule. ECC wanted to stop reporting five-minute RTO data and negative sales. EPSA wanted zero and negative prices out. BPA and IGS warned of cost and time. CAISO said the NOPR's $25,000 five-year estimate for RTO reports was "likely off by an order of magnitude", and noted that its settlement timeline runs 24 months from a trading day ([Order 917, ¶¶29, 92, 96-97, 356](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm)).
 
 **FERC.** Aggregation "may hinder" oversight, and zero or negative prices "reflect valid market transactions". It put the added filer cost at $2.87 million a year ([Order 917](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm)).
 
@@ -617,7 +617,7 @@ The session's web search budget was exhausted, so checks used direct fetches and
 | Nov. 2, 2026 (Mon.) | Q3 EQR, Oct. 31 rolled forward, my reading | Seller and contract data |
 | Nov. 3, 12:00 UTC | [RRFS and REFS live, NAM family ends](https://www.weather.gov/media/notification/pdf_2026/scn26-47_Updated_Retirement_of_NAM_SREF_HREF_HiresW_NAM_MOS_aac.pdf); slips on a critical weather day | Weather pipelines break |
 | Nov. 10 | [EIA STEO](https://www.eia.gov/outlooks/steo/) | Demand, gas and generation view |
-| By Nov. 15 | [PUDL EQR refresh](https://catalyst.coop/2026/02/23/ferc-eqr-in-pudl/) | First free cut of Q2 or Q3 filings |
+| By Nov. 15 | [PUDL EQR refresh](https://catalyst.coop/2026/02/23/ferc-eqr-in-pudl/) | First free cut of newly filed data |
 | November | [PUDL v2026.11.0](https://catalystcoop-pudl.readthedocs.io/en/latest/release_notes.html) | Monthly data update |
 | About mid-Nov. | NERC Winter Reliability Assessment, estimated; not posted on Nov. 1 per this repo's reliability note ([last year's](https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf)) | Winter risk framing |
 | Nov. 24 | [Electric Power Monthly](https://www.eia.gov/electricity/monthly/), [EIA-860M](https://www.eia.gov/electricity/data/eia860m/) | Build and retirement tracking |
@@ -663,7 +663,7 @@ The session's web search budget was exhausted, so checks used direct fetches and
 | CAISO demand-column gap | Midday gap about 9.2 GW, Jan. 2026 **[computed]** | EIA-930 |
 | PPA offers | LevelTen Q3 2026 core-market P25 solar $64.23/MWh, offers and not closed deals | [LevelTen](https://www.leveltenenergy.com/post/levelten-north-american-ppa-price-index-q3-2026) |
 
-Three more are worth building. EIA-860M planned dates tend to show a project slipping before anything else public. EIA-930A spinning-reserve answers, once published, will show hours below target ([FR](https://www.federalregister.gov/documents/2026/03/23/2026-05643/agency-information-collection-extension)). CEMS-derived operating characteristics show how units actually ramp ([PUDL](https://catalystcoop-pudl.readthedocs.io/en/latest/release_notes.html)).
+Three more are worth building. EIA-860M planned dates tend to show a project slipping before anything else public. EIA-930A spinning-reserve answers, once published, will show hours below target ([FR](https://www.federalregister.gov/documents/2026/03/23/2026-05643/agency-information-collection-extension)). CEMS-derived operating characteristics show how units ramp in practice ([PUDL](https://catalystcoop-pudl.readthedocs.io/en/latest/release_notes.html)).
 
 In the next 30 days the highest-value check is operational: confirm no production job reads NAM, SREF or HREF, and compare RRFS with the old feeds. The first winter test of its ice forecasts comes right after a late post-processing change.
 
@@ -681,7 +681,7 @@ In the next 30 days the highest-value check is operational: confirm no productio
 **Data handling**
 
 1. **"Raw EIA-930 is usable as is."** TVA's raw demand reads 1.86 million MW on one row. Use adjusted columns and your own range checks **[computed]**.
-2. **"If the balance closes, the row is right."** TVA's bad row closes to 5 MW and SPP closes at exactly zero with interchange that disagrees with its ties **[computed]**.
+2. **"If the balance closes, the row is right."** TVA's bad row closes to 5 MW, and SPP closes at a median of zero with interchange that disagrees with its ties **[computed]**.
 3. **"The forecast column shows forecast skill."** At SPP and CAISO it loses to persistence, because forecast and demand are not defined alike **[computed]**.
 4. **"The Battery Storage column holds the batteries."** It is blank for CAISO, whose storage sits in Other Fuel Sources **[computed]**.
 5. **"ERCOT load is one continuous series."** Real-time load included storage charging before Dec. 5, 2025 and does not after. Summing a fuel mix with negative storage also misleads ([Grid Status](https://blog.gridstatus.io/rtc-b-60-days-later-in-ercot/)).
@@ -719,7 +719,7 @@ In the next 30 days the highest-value check is operational: confirm no productio
 1. [PUDL data dictionary and release notes](https://catalystcoop-pudl.readthedocs.io/en/latest/release_notes.html). The fastest way to learn what is wrong with federal energy data.
 2. [gridstatus CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md). A dated catalogue of how seven markets break a client.
 3. [EIA-930 instructions](https://www.eia.gov/survey/form/eia_930/instructions.pdf). Ten pages that define every column in the Grid Monitor.
-4. [Order 917](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm). The filers' objections explain how the EQR actually works.
+4. [Order 917](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm). The filers' objections explain how the EQR works in practice.
 5. [Grid Status LMP guide](https://docs.gridstatus.io/data-guides/lmp-dataset-overviews.md) and [Publish Time concept](https://docs.gridstatus.io/developers/concepts/publish-time.md). The clearest public description of runs and vintages.
 6. [Ruggles et al., 2020](https://doi.org/10.1038/s41597-020-0483-x) and [de Chalendar and Benson, 2021](https://arxiv.org/abs/2103.05663). How to screen, impute and reconcile EIA-930.
 7. [Lago et al., 2021](https://doi.org/10.1016/j.apenergy.2021.116983). What a credible price forecast backtest requires.
@@ -935,3 +935,5 @@ Companies and commentary
 180. Grid Strategies, load growth project page. https://gridstrategiesllc.com/project/load-growth-forecast/
 181. Grid Strategies, load growth report 2025. https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf
 182. Latitude Media, Apr. 18, 2025. https://www.latitudemedia.com/news/eia-long-awaited-annual-report-released-under-difficult-circumstances/
+183. Enverus, Pearl Street acquisition, Mar. 13, 2025. https://www.enverus.com/newsroom/undo-the-queue-enverus-acquires-pearl-street-technologies-to-solve-for-a-more-reliable-resilient-grid/
+184. Enverus, SBS agreement, Mar. 4, 2026. https://www.enverus.com/newsroom/enverus-to-acquire-sbs-to-power-ai-driven-utility-planning-and-engineering/

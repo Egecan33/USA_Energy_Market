@@ -378,4 +378,394 @@ TPL-008-1 is the nearest thing to a resilience planning standard. It requires a 
 
 Mandatory Critical Infrastructure Protection standards cover cyber and physical security, and E-ISAC shares threat information. The record so far: "No U.S. blackouts have been attributed to a cyberattack," E-ISAC's CEO told Congress in December 2025 ([Utility Dive](https://www.utilitydive.com/news/china-energy-utility-cyber-threat-typhoon/806893/)). On the physical side, NERC reports 75 transmission outages from physical causes over 2021-25, with average duration up from 80 to 92 hours, and rates the metric Stable. More than 17,000 E-ISAC incidents since 2021 were about 91% voluntarily shared, and under 3% had operational impact ([SOR Technical](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf)). Rising impact comes from copper theft and vandalism rather than gunfire.
 
-<!-- CONTINUE -->
+### Mapping to the Turkish system
+
+Turkey compresses most of this stack into one company. TEİAŞ owns transmission and dispatches the system ([Law 6446, Art. 8](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6446.pdf)), so one set of control rooms plays the US roles of Balancing Authority, Reliability Coordinator and Transmission Operator. Wyoming's failure at a seam between two Reliability Coordinators has no direct Turkish analog. The Turkish column rests on the [Yan Hizmetler Yönetmeliği](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24112.pdf) and [ENTSO-E's blackout report](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf), and the comparisons are mine. I did not source EPDK's distribution continuity indices, so SAIDI has no row here.
+
+| Turkey | Closest US equivalent | What differs |
+|---|---|---|
+| TEİAŞ national and nine regional control centers | Balancing Authority, Reliability Coordinator, Transmission Operator | One operator, so no seam between Reliability Coordinators |
+| Şebeke Yönetmeliği generator limits | PRC-024-4 | Turkey requires 1 hour at 48.5-49 Hz, 20 minutes at 48-48.5 Hz and 10 minutes at 47.5-48 Hz ([ENTSO-E, p.23](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf)). ERCOT asks for 540 s at 59.4 Hz and 30 s at 58.4 Hz |
+| Anlık talep kontrol yedeği | Underfrequency load shedding under [PRC-006-5](https://www.nerc.com/globalassets/standards/reliability-standards/prc/prc-006-5.pdf) | Turkish consumers offer it voluntarily through a tender, and relays cut them automatically. US UFLS is a mandatory protection program |
+| Oturan sistemin toparlanması | Black start under EOP-005-3 | Plants in TEİAŞ's restoration plan must sign an ancillary service agreement (Art. 47). The US standard fixes a test cadence of three calendar years |
+| Bölgesel kapasite kiralama | Reliability must-run contracts and PJM's backstop | TEİAŞ leases capacity by tender for regional shortfalls. A DOE 202(c) order is a command, and FERC allocates its cost afterward |
+| Talep Tarafı Katılımı | PJM emergency load management | Pricing detail is in the [[Storage and Flexibility Field Guide]] |
+
+The closest Turkish case is the blackout of March 31, 2015. Spring hydro was running hard in the east, and four 400 kV lines plus all 16 series capacitor banks on the East-West corridor were out, three of the lines for construction. About 4,700 MW was moving over that weakened path. The system "was not compliant with the (N-1) dynamic security criterion." The Osmanca-Kurşunlu line, carrying 1,127 MW, tripped on overload, East and West lost synchronism, and the parallel lines opened within 1.9 seconds. The West faced a 21% deficit and the East a 42% surplus. Underfrequency relays shed about 4,800 MW between 49 and 48.4 Hz, but large thermal units tripped above the 47.5 Hz the grid code requires, and both islands collapsed. TEİAŞ restored from nine islands, took power from Bulgaria 18 minutes after the blackout, and resynchronized at Kayseri about 6.5 hours later with 80% of the grid energized ([ENTSO-E, pp.7-9](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf)).
+
+Read that next to this guide and three US stories appear. Shoulder-season outages weakened a critical path, which is PJM's problem today. The control center lacked online contingency analysis, which echoes Wyoming's blind tools. And generators left earlier than the rules allow, as in Iberia and Elliott.
+
+## Who Matters
+
+| Actor | Role | Incentive and pressure |
+|---|---|---|
+| NERC and six Regional Entities | Write and enforce standards, assess risk, run E-ISAC, for a system serving nearly 400 million people ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)) | Warns on adequacy without power to fix it. Robb frames the core issue as supply and demand |
+| FERC, chaired by Laura Swett | Approves and directs standards, co-leads event reviews. Maximum penalty was $1,584,648 per violation per day as of January 2025 ([Order 906](https://www.federalregister.gov/d/2025-00516)) | Holds bulk-system authority but only "peripheral" reach over adequacy |
+| States | In the court's words, "bear the responsibility to plan for and avert reliability risks on an ongoing basis" ([Utility Dive](https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/)) | Own adequacy and distribution, and answer for bills |
+| DOE | 202(c) orders, the EO 14262 method, rules under EO 14421 | Wants plants kept open, and now faces a narrowed statute |
+| RTOs and operators | Call procedures and manage outages | Judged on blackouts, not uplift, so they lean toward over-commitment |
+| Generators | Sell capacity and energy, and face performance charges | Elliott penalties were cut by about a third in settlement |
+| Gas producers and pipelines | Supply the fuel for the largest generation source | No reliability regulator, and little exposure to an electric shortfall |
+| Inverter plant owners | 531 Category 2 facilities identified for registration by May 15, 2026 ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)) | New compliance cost, and ride-through retrofits |
+| Data centers | The new regulated class, at 50 MW and 100 kV in NERC's standards | Protect their equipment first, and resist retail-level rules |
+| Wires utilities | Distribution reliability and wildfire risk | Earn on capex, and carry tail liability |
+| Rating agencies and insurers | Fitch moved PG&E to negative outlook at BBB- on Sept. 16, and SCE is BBB- at S&P with "nowhere to go in investment grade" ([Utility Dive](https://www.utilitydive.com/news/pge-needs-wildfire-policy-reform-to-manage-tail-risk-ceo-says/833845/); [Utility Dive](https://www.utilitydive.com/news/california-utilities-credit-downgrades-wildfire-liability-edison/826678/)). Insurers had paid $22.4 billion to LA fire survivors by the end of 2025 and hold subrogation claims ([CEA report, p.16](https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/sb-254-natcatresiliencyreport4-7-26.pdf)) | De facto reliability actors, since their reactions set the cost of grid capital |
+| ESCC and E-ISAC | Sector-government coordination and threat sharing. Fern was the first time the ESCC convened ahead of a winter storm ([Robb testimony](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf)) | Rely on voluntary sharing |
+| Advocates and analysts | Grid Strategies, Niskanen and Sierra Club on one side, DOE and much of the coal sector on the other | Read all of them with their sponsors in mind |
+
+### Who pays whom
+
+Each seam has a misaligned incentive.
+
+- Gas to power: a gas producer bears little of an electric shortfall's cost, and contracts survive the crisis. A Texas court ordered CPS Energy in July 2026 to pay Energy Transfer more than $263 million for Uri gas, plus $119 million of interest and $9.3 million of fees, about $391 million in all ([Utility Dive](https://www.utilitydive.com/news/cps-energy-pay-around-400m-winter-storm-uri-gas/824589/)).
+- Generator to generator: PJM's Non-Performance Charges go to resources that beat expectations, so the penalty is a transfer inside the supply stack, not a refund to load.
+- Operator to load: conservative commitment shows up as uplift, while the reliability benefit is spread and invisible. PJM's monitor says the Fern results "vindicated PJM's strategy" ([IMM Q2 2026 §4, p.2](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf)), and Mon Power's $145 million complaint is the view from the other side.
+- DOE to everyone: a 202(c) order creates a cost with no market signal behind it, and FERC allocates it afterward.
+- Wildfire: customers fund the first layer and much of the fund, shareholders carry the capped risk, and when the cap looks weak, credit spreads pass the cost back to customers.
+
+## Where the Money Is
+
+| Flow | Amount | Payer and recipient | Date |
+|---|---:|---|---|
+| PJM Non-Performance Charges, Elliott | $1.80B, proposed settlement $1.2B | Under-performers to over-performers | Dec. 2022, settlement 2023 |
+| PJM uplift, Fern | $805M | Market participants to committed units | Jan. 24-Feb. 2, 2026 |
+| Mon Power complaint, Fern | $145M claimed | Asks to recoup from PJM's market | Filed Oct. 6, 2026 |
+| Campbell net cost | $303M after $344M of MISO revenue | Recovery pending at FERC | Through Sept. 30, 2026 |
+| Centralia recovery plan | $19.9M plus $23M of repairs | Rejected as too broad | Oct. 2026 |
+| Uri gas judgment | About $391M | CPS Energy to Energy Transfer | July 2026 |
+| SCE wildfire losses | $12.9B gross | Insurance, rates, fund, shareholders | Through Sept. 30, 2026 |
+| Texas resiliency plans | $2.7B CenterPoint, $3B Oncor, $137M Entergy | Customers to utilities' rate base | Approved by Aug. 2025 |
+| PG&E undergrounding plan | $16.6B | Customers, if approved | Oct. 2026 |
+
+### Performance penalties
+
+PJM's Capacity Performance rule is the sharpest reliability money in the US. For each five-minute Performance Assessment Interval (PAI):
+
+$$
+\text{Expected}_{i,t} = \text{UCAP}_i \times \text{BR}_t
+\qquad
+\text{Charge}_{i,t} = \left(\text{Expected}_{i,t} - \text{Actual}_{i,t}\right) \times \text{Rate}
+$$
+
+$$
+\text{Rate} = \frac{\text{Net CONE} \times D}{30 \times 12}
+$$
+
+`UCAP` is the committed capacity in MW. `BR` is the balancing ratio: actual generation and storage output, plus net imports and demand bonus performance, divided by all committed generation UCAP. `Net CONE` is in $/MW-day of installed capacity, `D` is days in the delivery year, 30 is the hours of full non-performance that forfeit a year of Net CONE, and 12 is intervals per hour. Rate comes out in $/MW per interval ([Manual 18 §8.4A, §9.1.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf); [Elliott report, pp.107, 116-117](https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf)).
+
+A PAI needs one of two things. Either a Primary Reserve shortage plus a Maximum Generation Action, Manual Load Dump Warning or voltage warning, or a Deploy All Resources Action, Voltage Reduction Action, Manual Load Dump Action or Load Shed Directive for the whole zone. Exempt MW cover approved outages and units PJM did not schedule.
+
+**Worked example 9: Elliott's settlement.** PJM counted 277 five-minute intervals, or 23.1 hours (66 on Dec. 23, 211 on Dec. 24). The RTO rate was $250.69, which implies Net CONE of about $247.26/MW-day and about $3,008 per MWh of shortfall. Average balancing ratios were 85.48% and 81.04%.
+
+A 1,000 MW UCAP commitment producing nothing throughout owed:
+
+$$
+(66 \times 854.8 + 211 \times 810.4) \times \$250.69 = \$57.0 \text{ million}
+$$
+
+The stop-loss then was 1.5 × Net CONE × days × UCAP, or about $135.4 million here, so that unit used 42% of its annual limit in one weekend. PJM reports that no Capacity Performance resource needed the stop-loss, even counting a June 2022 event earlier in the same delivery year.
+
+The fleet total was $1,799,604,549 across roughly 750 resources. That is 45% of the $3.97 billion paid in RPM auction credits, and 83% of the $2.17 billion those under-performers had received. In the hour beginning 06:00 on Dec. 24, the final shortfall averaged 35,907 MW and charges averaged $7.73 million per interval, which is $215/MW-interval. That sits at the bottom of PJM's range of LDA rates ($215.22 to $258.34), so I treat this tie as approximate. A settlement among PJM and 80 parties trimmed charges 31.7% to $1.2 billion and resolved 15 complaints ([Utility Dive, 2023-10-02](https://www.utilitydive.com/news/pjm-calpine-talen-winter-storm-elliott-penalties-settlement-agreement-ferc/695296/)).
+
+Two rules have changed since. The rate now uses RTO Net CONE, $260.87/MW-interval for 2028/29, and the stop-loss is 1.5 times the BRA clearing price rather than Net CONE ([Manual 18, pp.183, 205](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf); [[Capacity Markets and Resource Adequacy Field Guide]]).
+
+### Uplift
+
+Fern's uplift was $805 million over 10 days: $580.8 million balancing (72%), $123.4 million day-ahead (15%) and the rest lost opportunity cost. Fifty-one ComEd units totaling 6,568 MW ICAP took $247 million, 31% of the total, and ten other units took $272 million ([PJM IMM](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf)). The ComEd figure works out to about $3,761/MW-day over the event, or 11 times PJM's $329.17/MW-day capacity price for 2026/27 (my arithmetic, and the bases differ: ICAP against UCAP) ([PJM BRA report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf)). The event also ran $362/MWh average day-ahead LMP, with northeast gas hubs above $100/MMBtu on Jan. 27.
+
+That is the bill for conservative commitment. Mon Power says PJM's advance gas unit commitment cost it $145 million and may have broken PJM's rules. PJM calls this "a fishing expedition without substance" and blames downed lines on Mon Power's own system, and independent generators want FERC to reject retroactive resettlement ([Utility Dive, 2026-10-27](https://www.utilitydive.com/news/pjm-ferc-mon-power-winter-storm-fern-complaint/872855/)).
+
+### Scarcity and securitization
+
+ERCOT's price sat at $9,000/MWh by PUCT order during Uri ([UT Austin](https://energy.utexas.edu/sites/default/files/UTAustin%20%282021%29%20EventsFebruary2021TexasBlackout%2020210714.pdf)). That is about twice the blended VOLL above, on my arithmetic. Holding it nearly two days past need was alleged to create $16 billion of charges, and the legislature allowed about $5 billion of bonds, though those two figures rest on [Wikipedia](https://en.wikipedia.org/wiki/2021_Texas_power_crisis). Securitization remains the standard way to spread a shock: Virginia regulators approved another Dominion fuel securitization after Fern ([Utility Dive, 2026-10-07](https://www.utilitydive.com/news/virginia-regulators-approve-dominions-fuel-cost-recovery-securitization/832387/)).
+
+### Emergency orders
+
+Campbell is the best ledger. Net cost was $259 million through June 30 and $303 million through Sept. 30, after $344 million of MISO revenue ([Utility Dive, Sept. 2026](https://www.utilitydive.com/news/appeals-court-vacates-doe-emergency-order-michigan-power-plant/830189/); [Utility Dive, Oct. 2026](https://www.utilitydive.com/news/cms-energy-ceo-predicts-data-center-progress-after-midterms/873057/)). At 1,420 MW over 495 days that is about $431/MW-day, above PJM's capped capacity price (my arithmetic). CMS plans to ask FERC for all of it, and requests for the first three order periods are pending. Sierra Club put the first 13 orders at $235 million in March and about $583 million by early October, an advocate's running estimate ([Utility Dive, March](https://www.utilitydive.com/news/doe-202c-cost-235m-coal-sierra-club/815045/); [Utility Dive, October](https://www.utilitydive.com/news/ferc-transalta-202c-cost-recovery-centralia/832001/)).
+
+FERC's approach so far is to allow recovery and police geography. It rejected TransAlta's plan for Centralia because it reached CAISO and SPP, said costs belong to load-serving entities in the Northwest assessment area, and rejected the argument that a unit which has not run cannot recover. Centralia produced nothing this year through July.
+
+### Wildfire
+
+The figures below are at each filing's date.
+
+| Company | Exposure | Who has paid |
+|---|---|---|
+| SCE | $12.9B cumulative losses through Sept. 30, 2026 | Insurance $2.8B, rates $3.6B, self-insurance and the fund $0.9B each, earnings $3.4B after tax ([Edison 10-Q](https://www.sec.gov/Archives/edgar/data/827052/000082705226000073/eix-20260930.htm)) |
+| PG&E | Seeking $1.59B plus $314M for Kincade and Dixie after drawing about $674M from the fund | A Sept. 18, 2026 proposed decision would allow about $1.8B of $2.3B of mitigation costs and disallow about $477M ([PG&E 10-Q](https://www.sec.gov/Archives/edgar/data/1004980/000100498026000055/pcg-20260930.htm)) |
+| PacifiCorp | $2,853M estimated losses, $2,281M paid, through June 30, 2026 | Selling Washington operations for $1.9B, citing liquidity and credit ([BHE 10-Q](https://www.sec.gov/Archives/edgar/data/1081316/000108131626000017/bhe-20260630.htm); [Utility Dive](https://www.utilitydive.com/news/pge-portland-general-pacificorp-washington-utility/812422/)) |
+| Hawaiian Electric | $1.99B of a $4.04B Maui settlement | Four $479M installments, the first paid Apr. 10, 2026 ([HEI 10-Q](https://www.sec.gov/Archives/edgar/data/354707/000035470726000054/he-20260630.htm)) |
+| Xcel | $410M of Smokehouse Creek settlements, Texas AG suing. Marshall Fire $640M | Marshall: insurance over half, none from customers ([Xcel 10-Q](https://www.sec.gov/Archives/edgar/data/72903/000007290326000181/xel-20260930.htm); [Utility Dive](https://www.utilitydive.com/news/shareholder-earnings-shouldnt-be-default-source-for-wildfire-costs-brattl/801979/)) |
+
+The SCE line needs care. The first four sources sum to $8.2 billion, leaving $4.7 billion, which matches $3.4 billion after tax at about 28%. So shareholders carried about 36% pre-tax. The $3.4 billion against the gross $12.9 billion gives a lower 26%, but it mixes bases. Customers feel it elsewhere too: the CPUC raised SCE's 2026 self-insurance revenue requirement from $274 million to $650 million, $5.2 billion of securitized bonds sit on bills, and SB 254 excludes $2.9 billion of mitigation capex from equity rate base after $1.6 billion under AB 1054.
+
+### Resilience capex and the cost of capital
+
+Texas's resiliency plans show how a commission prices this. CenterPoint asked for $5.75 billion, settled at $3.2 billion and got about $2.7 billion, 47% of the ask ([Utility Dive](https://www.utilitydive.com/news/texas-regulators-trim-approve-27b-centerpoint-system-resiliency-plan/758476/)). SCE plans $38-41 billion of capex for 2026-30 ([Utility Dive](https://www.utilitydive.com/news/wildfire-reform-sce-edison-international-earnings/873322/)). A CPUC commissioner put wildfire spending entering the three large California utilities' rate base since 2019 at about $40 billion ([Utility Dive](https://www.utilitydive.com/news/california-public-utilities-commission-return-equity-wildfires/808346/)).
+
+Credit is a real customer cost. Poppe says PG&E's sub-investment-grade debt since 2017 will cost customers an incremental $4 billion in interest, and Edison's CFO says elevated spreads could add $300 million over the life of SCE's 2027 bonds. Liability policy can also cut reliability spending directly: PG&E reduced planned 2027 capex 15% during a load-growth cycle.
+
+## State of Play
+
+Three shifts define 2024 to November 2026. Cold-weather performance measurably improved. Risk spread to all hours and shoulder months as load outran supply. And federal power expanded, then met a court. All figures are dated, and the final subsection lists what I could not confirm.
+
+### NERC's outlook
+
+- The 2025 LTRA, dated January 2026, finds 13 of 23 assessment areas facing adequacy challenges and calls the outlook "worsening" ([2025 LTRA, p.6](https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf)).
+- High risk: MISO from 2028, PJM, ERCOT and WECC-Basin from 2029, and WECC-Northwest in the 2029 ProbA year. Elevated: SPP, Maritimes and New York from 2026, SERC-East from 2027, New England, Manitoba and Québec from 2029, and SaskPower in 2026-27.
+- Ten-year summer peak growth is 224 GW, 69% above last year's 132 GW, and winter growth is 245 GW. Retirements total over 105 GW, about 10 GW less than a year earlier. Fossil capacity fell 21 GW in a year while on-peak battery, wind and solar rose 23 GW. Of nearly 900 transmission projects, at least 390 are delayed, and only 4% are interregional ties.
+- The 2026 Summer Assessment found all areas adequate at normal peak. Elevated risk sits in New England, SaskPower and WECC-Northwest, plus Far West Texas. ERCOT is otherwise normal after a 12% rise in anticipated resources and a 4.5% cut in net demand. The system added slightly more than 58 GW year on year, and some load forecasts came down for slow large-load completions ([NERC 2026 SRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf)).
+- The 2026-27 Winter Assessment was not posted on Nov. 1, and the expected URL returned 404. Last year's came out Nov. 18 and showed peak demand up 20 GW (2.5%) against 9.4 GW of added resources ([NERC 2025-26 WRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf)).
+
+### System record
+
+NERC's five-year table has one headline: 2025 had no operator-initiated load shed ([SOR Technical, Table 1.1](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf)). Its summary is that the system is reliable but "the margin for error continues to decrease while dependence on operational mitigations increases" ([SOR Overview, June 24, 2026](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)).
+
+| Year | EEA 3 unserved energy (GWh) | Load-shed hours | Reported conventional capacity (MW) |
+|---|---:|---:|---:|
+| 2021 | 1,015.5 | 71 | 913,103 |
+| 2022 | 96.2 | 56.5 | 926,302 |
+| 2023 | 0 | 0 | 902,018 |
+| 2024 | 0.1 | 0.4 | 896,430 |
+| 2025 | 0 | 0 | 876,982 |
+
+| Event | Peak generator outages | Firm load shed | Marker |
+|---|---:|---|---|
+| Uri, Feb. 2021, ERCOT | 35,300 MW | 20,000 MW ordered | 246 deaths per Texas DSHS |
+| Elliott, Dec. 2022, Eastern | 90,500 MW | Not confirmed in MW | 13% of Eastern capacity |
+| Fern and Gianna, Jan. 2026, Eastern | 49,700 MW | None | 26 EEAs, two EEA 3 |
+| Fern and Gianna, Jan. 2026, ERCOT | 19,420 MW | None | 45% below Uri (my arithmetic) |
+
+Sources: [Utility Dive, 2026-09-11](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/); [UT Austin](https://energy.utexas.edu/sites/default/files/UTAustin%20%282021%29%20EventsFebruary2021TexasBlackout%2020210714.pdf); [Robb testimony](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf).
+
+### Operations in 2026
+
+- Fern: the FERC-NERC report of Sept. 10 says the bulk system performed well and credits prior recommendations and 202(c) orders. It names further gas buildout, gas-electric coordination and load forecasting as next steps ([T&D World](https://www.tdworld.com/reliability-and-resiliency/news/55407322/ferc-nerc-review-finds-bulk-power-system-improvements-during-winter-2026-arctic-cold-period)). MISO imported up to 9 GW, and Florida flowed in both directions ([Utility Dive, 2026-09-11](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/)).
+- Fern's fuel story: Henry Hub near $8.15 on Jan. 22, a record 360 Bcf storage draw in the week ended Jan. 30, coal at 21% of generation, and petroleum leading New England's mix at almost 8.0 GW ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67046); [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67124); [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67084); [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67104)).
+- Summer: EIA's hourly data show records in PJM (162.6 GW, July 2), ERCOT (91.1 GW, July 22) and SWPP (58.0 GW, July 27), in what it calls the hottest summer on record nationally ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=68305)). ERCOT's peak came at 6 p.m. with gas at 48% and solar at 32% ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67906)).
+- PJM's year: Hot Weather Alert in April, recalled equipment in May, about 3,900 MW of load off the grid in July, two bouts of heat in September, and emergency procedures in October. PJM activated demand response on nine days in 2026, and on 15 days across 2025-26 against eight in 2015-24 ([PJM, 2026-10-15](https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/)).
+- May 19: DOE let PJM curtail data centers with backup generation as a last resort, with more than 40 GW expected on planned outage ([Utility Dive](https://www.utilitydive.com/news/pjm-doe-emergency-order-curtail-data-centers/820571/)). PJM has not used that authority. The October version, Order 202-26-50, ran Oct. 13-16 ([DOE](https://www.energy.gov/documents/doe-order-no-202-26-50)).
+- California: six Restricted Maintenance Operations notices and no Flex Alerts as of Oct. 9, with demand near 46,000 MW on Oct. 5. Shutoffs reached a 35,000-customer area for SDG&E, and PG&E targeted up to 12,200 customers across 17 counties ([Utility Dive, 2026-10-13](https://www.utilitydive.com/news/california-iso-planned-shutoffs-heat-wave-wind/832865/)).
+
+### Section 202(c)
+
+*Michigan v. DOE* (D.C. Cir. No. 25-1159, argued May 15, decided Sept. 11, 2026) holds that Section 202(c) "is best read to apply where the Department identifies a risk of substantial harm from inadequate electricity supply that calls for immediate action by DOE in particular, as opposed to by the states." DOE's long-term adequacy rationale "falls even farther outside the meaning of 'emergency.'" The court vacated only the first Campbell order, noting vacatur "will not be disruptive because the Order under review has already expired" ([opinion](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf)). Challenges to extension orders are in abeyance ([ArentFox Schiff](https://www.afslaw.com/perspectives/energy-cleantech-counsel/dc-circuit-decision-emphasizes-limits-does-emergency-grid)).
+
+The stay-open orders continue. I read these end dates in each order.
+
+| Plant | Order | Runs through |
+|---|---|---|
+| J.H. Campbell | [202-26-39](https://www.energy.gov/documents/doe-order-no-202-26-39) | Nov. 14, 2026 |
+| Eddystone 3 and 4 | [202-26-40](https://www.energy.gov/documents/doe-order-no-202-26-40) | Nov. 20 |
+| Stanton | [202-26-42](https://www.energy.gov/documents/doe-order-no-202-26-42) | Nov. 30 |
+| Centralia | [202-26-44](https://www.energy.gov/documents/doe-order-no-202-26-44) | Dec. 11 |
+| Schahfer | [202-26-46](https://www.energy.gov/documents/doe-order-no-202-26-46) | Dec. 18 |
+| F.B. Culley | [202-26-47](https://www.energy.gov/documents/doe-order-no-202-26-47) | Dec. 18 |
+| Craig 1 | [202-26-49](https://www.energy.gov/documents/doe-order-no-202-26-49) | Dec. 25 |
+
+A text search of orders 202-26-44 through -50 finds no mention of the case name, the docket number or "D.C. Circuit." The Campbell renewal is widely treated as the first test, but those orders are already a partial answer. My read is that DOE is treating the ruling as narrow and will make challengers litigate plant by plant. See the [[Regulation and Institutions Field Guide]] for the legal detail, including the Ninth Circuit Centralia case. DOE issued twenty 202(c) orders during Fern, 15 of them first-ever backup generation authorities at large loads, and none of those was used ([Robb testimony](https://d1dth6e84htgma.cloudfront.net/03_17_2026_ENG_Testimony_Robb_90d31af898.pdf); [Utility Dive](https://www.utilitydive.com/news/unplanned-power-plant-outages-winter-weather-ferc-nerc/830141/)).
+
+Output tells its own story. Five plants under orders generated 1.5 million MWh in Q1 2026, down 65% from 4.3 million a year earlier, and two produced nothing in the quarter ([Utility Dive, June 2026](https://www.utilitydive.com/news/doe-202c-power-plants-centralia-campbell-schahfer/822062/)).
+
+### Large loads and inverters
+
+- FERC ordered NERC on July 16 (RD26-7) to file computational load standards by Dec. 31, with a work plan for later phases due in March 2027 ([POWER](https://www.powermag.com/ferc-orders-mandatory-nerc-reliability-standards-for-data-center-and-other-computational-loads/); [NERC LLAP Q3](https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/llap-quarterly-update-q3-2026.pdf)).
+- NERC raised its thresholds from 20 MW and 60 kV to 50 MW and 100 kV. The package passed final ballot in October, and the board adopted it Oct. 26, weeks ahead of the planned December date ([Utility Dive, updated Oct. 27](https://www.utilitydive.com/news/reliability-standards-ai-data-centers-crypto-miners-pass-final-nerc-ba/833094/)).
+- Nothing binds yet. CLO-001-1 takes effect the first day of the first calendar quarter after approval, with first requirements six months later and a nine-month phase-in, and CLO-002-1 phases in over 12 months ([CLO-001 plan](https://www.nerc.com/globalassets/standards/projects/2026-02/final-ballots/project-2026-02-computational-loads-clo-001-1-implementation-plan-final-clean.pdf); [CLO-002 plan](https://www.nerc.com/globalassets/standards/projects/2026-02/final-ballots/project-2026-02-computational-loads-clo-002-1-implementation-plan-final-clean.pdf)).
+- The package requires modeling data on ride-through but sets no industry-wide minimum ([POWER](https://www.powermag.com/nerc-reliability-standards-for-data-centers-and-crypto-loads-pass-final-ballot-advance-to-board-review/)). A separate project was approved Oct. 21 ([RTO Insider](https://www.rtoinsider.com/149147-nerc-standards-committee-approves-large-load-project/), lead only).
+- Texas moved first. The PUC approved NOGRR282 on July 9, effective Aug. 1. A load that fails a qualifying event goes "on the clock": root cause in 90 days, plan in 90 more, implementation in 180. ERCOT can order a load disconnected for imminent risk ([Utility Dive](https://www.utilitydive.com/news/texas-puc-approves-ride-through-rules-data-centers/825051/); [POWER](https://www.powermag.com/3-gw-off-pjm-again-what-nercs-2024-investigation-already-told-us/)).
+- PJM introduced ride-through standards for new and existing large loads on Sept. 8 and plans to file proposed solutions in November ([PJM](https://insidelines.pjm.com/reliability-standards-to-manage-large-load-disconnection-events-proposed-by-pjm/)).
+- Inverters: 2025 had no widespread common-mode tripping, but 1,132 MW went off on sub-synchronous oscillation protection, a failure not previously seen at that size. ERCOT requires new batteries with interconnection agreements dated on or after Apr. 1, 2026 to show grid-forming capability ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)).
+
+### Security
+
+- EO 14421, published Aug. 31, 2026, declares a national emergency over the bulk power system ([Federal Register](https://www.federalregister.gov/d/2026-17843)). It prepares to block some foreign-made transformers, batteries, inverters and software and gives DOE 120 days for rules, about Dec. 24 counted from the Aug. 26 signing ([Utility Dive](https://www.utilitydive.com/news/trump-declares-emergency-moves-to-block-some-foreign-made-equipment-from-g/828959/)).
+- The Fifth Circuit upheld Texas's Lone Star Infrastructure Protection Act against a Chinese-linked developer in October ([Utility Dive](https://www.utilitydive.com/news/chinese-linked-solar-developer-loses-appeal-to-connect-to-texas-grid/873178/)).
+- After the US and Israel went to war with Iran on Feb. 28, a CISA, NSA and DOE advisory said Iranian-affiliated actors disrupted US programmable logic controllers, without naming sectors ([Utility Dive, Apr. 8](https://www.utilitydive.com/news/nerc-cisa-iran-war-cyber-hacking/816914/)).
+- GridEx VIII flagged drones: utilities can engage them only "after they are safely on the ground" ([Utility Dive, Mar. 5](https://www.utilitydive.com/news/utilities-power-grid-drone-attacks-nerc-iran/813873/)).
+- Distribution transformer backlogs ran a year or more, about twice the historical norm, in April ([Utility Dive](https://www.utilitydive.com/news/what-does-trumps-wartime-powers-flex-mean-for-the-transformer-shortage/818159/)).
+
+### Wildfire
+
+- California's session closed with no change to the liability framework. Newsom's bid to amend SB 492 failed, and a Sept. 1 special session held no vote. Speaker Rivas said the proposal "does not yet deliver the relief, accountability or meaningful reform" ([Utility Dive](https://www.utilitydive.com/news/wildfire-costs-california-legislature-solar/829295/)).
+- Edison's CEO still speaks of getting a bill to the governor by a "constitutional deadline of November 15," and says the effort continues in 2027 if not ([Utility Dive, 2026-10-30](https://www.utilitydive.com/news/wildfire-reform-sce-edison-international-earnings/873322/)).
+- PG&E announced a strategic review on Sept. 2, cut 2027 capex from $13.4 billion to $11.4 billion and withdrew its 2028-2030 forecast ([PG&E 10-Q](https://www.sec.gov/Archives/edgar/data/1004980/000100498026000055/pcg-20260930.htm)).
+- Eaton killed 19 people and destroyed nearly 9,500 structures ([Energy Institute at Haas](https://energyathaas.wordpress.com/2026/08/24/who-should-pay-for-utility-ignited-wildfires/)). About 2,000 lawsuits are pending, and bellwethers are set for January, May and September 2027, with SCE moving to shift January to June ([Edison 10-Q](https://www.sec.gov/Archives/edgar/data/827052/000082705226000073/eix-20260930.htm)).
+- The Earthquake Authority's Apr. 7 report laid out options that include a constitutional amendment ending inverse condemnation for utility-caused fires, damage limits and a state backstop ([CEA report, pp.8-9](https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/sb-254-natcatresiliencyreport4-7-26.pdf)).
+- Oregon's Court of Appeals reversed the *James* Phase I liability verdict against PacifiCorp on Apr. 8, and plaintiffs have appealed ([BHE 10-Q](https://www.sec.gov/Archives/edgar/data/1081316/000108131626000017/bhe-20260630.htm)).
+
+### What I could not confirm
+
+WebSearch ran out during this pass, and ferc.gov and sec.gov refused automated access. So the 10-Q figures rest on the research pass that read them at the source, and I cross-checked the Eaton lines against Utility Dive. FERC-NERC findings come through trade press.
+
+- FERC-NERC final reports on Uri, Elliott and Fern were not read. A figure of 3,000-plus generators and nearly 17,000 outage events appeared only in a search snippet, so I left it out.
+- Firm load shed by TVA and Duke in Elliott is unconfirmed in MW. So is FERC's approval of the $1.2 billion Elliott settlement.
+- PJM's July 2 peak conflicts: EIA shows 162.6 GW, PJM reports a preliminary "approximately 168,000 MW," and PJM's 2006 record is 165,563 MW ([Utility Dive](https://www.utilitydive.com/news/heat-wave-tests-power-grid-pjm-anticipates-new-record/824329/)). PJM's monitor uses 158,005 MW excluding exports. The metering bases likely differ, and I could not resolve it. EIA also dates ERCOT's prior 85.5 GW record to both Aug. 10, 2023 and Aug. 20, 2024.
+- Whether anyone sought rehearing or en banc review in *Michigan v. DOE* is unconfirmed. I found no report of a petition, and the 45-day window ran to about Oct. 26 absent an extension.
+- I read EOP-012-2, not -3, and could not open GADS Appendix F. WEFOR's denominator is therefore from background, supported by the arithmetic above.
+- PRC-030-1's FERC status is not shown in the text I read.
+- NERC's 2026 budget and assessment formula, FERC's 2026 penalty maximum, and whether the Cybersecurity Information Sharing Act was renewed after it lapsed in October 2025 are all unconfirmed.
+- Pizarro's Nov. 15 deadline rests on his remark, and PG&E's filing says the session has ended.
+- FERC's November and December open meeting dates, and the trigger conditions for SB 254's Continuation Account, were not found.
+- Perspectives from Haas, LBNL and RMI on these debates are thinner here than they should be. This is a primary-document and trade-press guide, and no scholarly search was run.
+
+## Live Debates
+
+### 1. Are NERC's warnings overstated?
+
+The case for yes. Grid Strategies, writing for Earthjustice, NRDC, Sierra Club and EDF, calls the LTRA "too pessimistic" because it counts only high-certainty generation, assumes low transfers and takes high demand ([Utility Dive, 2026-03-10](https://www.utilitydive.com/news/nerc-overstates-reliability-risks-in-long-term-assessment-grid-strategies/814292/)). For seven years, it says, NERC's future "certain" capacity has fallen in projection while later assessments show increases. Adding queue resources lifts MISO from just under 130 GW to over 152 GW for summer 2026 ([Grid Strategies, 2026-07-01](https://gridstrategiesllc.com/wp-content/uploads/NERC-2026-SRA-Review_260701.pdf)). NERC itself reclassified MISO in June 2025 after a "data mismatch" ([Utility Dive](https://www.utilitydive.com/news/nerc-reclassifies-miso-reliability-risk-data-error/751015/)).
+
+The case for no. NERC says it applied published criteria, and observed data point its way: WEFOR at 9.2%, conventional capacity down 36 GW since 2021, and two EEA 3s in Fern.
+
+NERC's own text concedes part of the argument, noting that slower large-load projects "can shrink the energy shortfalls." My read: treat the LTRA as a useful no-further-action case rather than a forecast. Grid Strategies is right that "certain" capacity understates additions. NERC is right that nameplate additions do not supply the same services. Realized WEFOR and EEA counts settle more than either headline does.
+
+### 2. Is DOE's adequacy report credible?
+
+DOE projects LOLH rising from 8.1 hours to 817.7 by 2030 with closures, and 269.9 with none. It says 104 GW retires and 209 GW arrives, only 22 GW of it firm, and every region except ISO-NE and NYISO fails ([DOE, pp.1-7](https://www.energy.gov/sites/default/files/2025-07/DOE%20Final%20EO%20Report%20%28FINAL%20JULY%207%29.pdf)).
+
+Critics say it likely exaggerates ([Utility Dive, 2025-07-08](https://www.utilitydive.com/news/load-growth-plant-retirements-blackouts-doe/752408/)). The structural points are in DOE's own text. It counted only Tier 1 additions, chose a deterministic approach "for transparency," and said it "could benefit greatly from the in-depth engineering assessments" done regionally. A scale check: DOE's PJM closure case is 430 LOLH in 2030 and NERC's probabilistic PJM result is 9.97 in 2029. They differ in year, load and method, so this is not like for like, but a 43-fold spread shows how assumption-driven the headline is. I did not read a strong independent technical critique, which is a gap in this guide.
+
+### 3. Is 202(c) a reliability tool or a subsidy?
+
+The case for a tool. NERC's Moura called the orders "a blunt instrument used as a last resort" that "certainly helped," though "some are helpful, some maybe not" ([Utility Dive, 2026-02-20](https://www.utilitydive.com/news/doe-emergency-power-plant-orders-grid-reliability-nerc-ferc/812660/)). FERC and NERC credited them in Fern, and Robb says PJM and other operators reported material contributions. DOE says Campbell ran above 650 MW daily during the storm ([DOE](https://www.energy.gov/articles/energy-secretary-prevents-closure-coal-plant-provided-essential-power-during-winter-storm)).
+
+The case for a subsidy. The court said DOE's reading "invites frequent federal interventions that are unsupported by the statute and threaten the stability of the energy market," and that "the federal government generally lacks statutory authority to address long-term reliability risks." Niskanen and Grid Strategies say ordered coal units "provided minimal support" ([Niskanen, 2026-03-25](https://www.niskanencenter.org/wp-content/uploads/2026/03/Niskanen-Grid-Strategies-Fern-Report.pdf)). Output fell 65% at five plants, and Centralia ran zero through July.
+
+The distinction that matters is between orders during an event, such as Fern dispatch, and multi-year retirement deferrals. The ruling's logic targets the second. My read: the law is close to settled for planning-horizon deferrals and open for genuine event dispatch, and I expect DOE to rewrite its findings to look immediate rather than stop.
+
+### 4. What did Fern prove about resource types?
+
+Thermal: gas, coal and nuclear supplied most generation, and coal reached 21%. NERC adds that batteries are "not a complete solution for events like major winter storms" ([SOR Overview](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf)).
+
+Diversity: across SPP, MISO and PJM, gas ran 51,986 MW below accredited capacity (69% of expected), coal 6,939 MW below (92%), and wind 18,117 MW above (202%) ([Niskanen](https://www.niskanencenter.org/wp-content/uploads/2026/03/Niskanen-Grid-Strategies-Fern-Report.pdf)). That is an advocacy paper, and the same table shows PJM wind at 45% and MISO solar at 44% of expected. Its PJM basis also mixes EIA and accreditation data.
+
+Interregional: MISO's 9 GW of imports argue for transfers, yet FERC's February report to Congress declined to recommend a transfer capability requirement (as reported by Niskanen).
+
+My read: Fern proves less than any camp claims. Every resource class disappointed somewhere, and one storm that came in warmer than forecast is weak evidence about the system's limit. The useful number is the gas gap against accreditation, which dwarfs any reserve margin dispute if it holds up.
+
+### 5. Gas and electric: steel, rules, data or accreditation?
+
+- Steel: FERC and NERC list further gas buildout as an opportunity.
+- Data: NYU, WSU and Penn State researchers argue "more steel" is not the first answer, because modelers lack the data to know ([Utility Dive op-ed, 2026-03-30](https://www.utilitydive.com/news/better-data-pipelines-gas-electric-coordination/812084/)).
+- Market timing: PJM names "gas/electric market misalignment resulting in advance commitment prior to the day ahead" as a Fern challenge ([PJM OC](https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260205/20260205-item-03---cold-weather-update.pdf)).
+- Accreditation: PJM's monitor says a Capacity Performance resource today can have only interruptible gas, or 24 hours of fuel, or a 96-hour minimum run time. It wants units able to start within parameters or online during alerts ([PJM IMM](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf)). It also calls PAI incentives "ineffective, inefficient, risky, and disruptive" ([IMM Q2 2026 §4](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf)).
+
+My read: the monitor credits conservative operations for Fern's 83% fall in PJM fuel outages, so operations and coordination moved first. Its product-definition point looks the most actionable, because it sits inside a tariff FERC can change. Hardware comes next, and that is where 18,000 MW of equipment outages say the work remains.
+
+### 6. Who pays for wildfire?
+
+Utilities and investors want a durable liquidity source and a "true shareholder liability cap ... not connected to the Wildfire Fund" ([Utility Dive](https://www.utilitydive.com/news/wildfire-reform-sce-edison-international-earnings/873322/)). Brattle argues that defaulting to shareholders assumes unlimited mitigation leeway, when regulators limit budgets and risk cannot be eliminated ([Utility Dive, 2025-10-06](https://www.utilitydive.com/news/shareholder-earnings-shouldnt-be-default-source-for-wildfire-costs-brattl/801979/)).
+
+Survivors, insurers and localities defend SB 492 as written, which preserves claims and caps no damages ([Utility Dive](https://www.utilitydive.com/news/wildfire-costs-california-legislature-solar/829295/)). An analyst warned "utilities are tapped out," yet customers' capacity is also waning. Eaton and Palisades insurance claims of $20.4 billion exceed the $18 billion fund addition ([Utility Dive, 2025-10-06](https://www.utilitydive.com/news/shareholder-earnings-shouldnt-be-default-source-for-wildfire-costs-brattl/801979/)).
+
+My read: this is the most consequential debate in the near term. Without reform, costs arrive through credit spreads, which customers pay anyway, so "no action" is not free for ratepayers. PG&E's $2 billion capex cut shows the same pressure reaching grid investment.
+
+### 7. Can operators regulate data centers?
+
+Yes: PJM wants enforceable ride-through for new and existing large loads, and the Texas PUC says excursion risks grow with each new load.
+
+No, or not this way: the Data Center Coalition says the PUC lacks authority over retail customers, "a category of entity that the Legislature deliberately excluded from ERCOT's authority." Texas Industrial Energy Consumers makes similar arguments ([Utility Dive](https://www.utilitydive.com/news/texas-puc-approves-ride-through-rules-data-centers/825051/)). FERC hit the same wall on Oct. 9 when it rejected PJM's interim curtailment service because provisions "appear to dictate which retail customers taking retail service will be curtailed" ([197 FERC ¶ 61,019](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf)).
+
+My read: the engineering case is settled, and the fight is over who can bind a retail customer. NERC's route through registration may be the cleanest, which makes the 50 MW and 100 kV thresholds worth watching.
+
+### 8. How broad should security rules be?
+
+After Moore County, where a substation attack cut power to about 45,000 customers, FERC told NERC to review CIP-014 ([Utility Dive, 2022-12-16](https://www.utilitydive.com/news/substation-attacks-ferc-nerc-physical-security-grid-duke-pge/638948/)). NERC found no evidence that expanding applicability would identify more critical substations ([Utility Dive, 2023-04-17](https://www.utilitydive.com/news/nerc-physical-security-rules-critical-substations-duke-puget-sound-energy-attacks/647779/)).
+
+On cyber, Order 918 rests on the aggregate risk of coordinated attacks on low-impact sites. A Black & Veatch practitioner notes that "low impact" is "a reliability term, not a security risk rating" ([Utility Dive op-ed](https://www.utilitydive.com/news/when-low-impact-doesnt-mean-low-risk-cyber-nerc/819730/)).
+
+On equipment, the White House cites "undue risk of sabotage," manufacturers want clarity on software origin, and China holds 80% or more of production of some equipment ([Utility Dive](https://www.utilitydive.com/news/trump-declares-emergency-moves-to-block-some-foreign-made-equipment-from-g/828959/)). Banning equipment during a transformer shortage trades one reliability risk for another, and I found no published estimate of that trade-off.
+
+## What Practitioners Watch
+
+If I could track only five things: PJM outages against load in shoulder weeks, conventional WEFOR, data center load-loss events, the wording of the Campbell renewal, and California utility ratings and spreads. Winter 2026-27's most informative test would be a cold spell during high outage levels, with uplift watched alongside the reliability result.
+
+### Calendar
+
+| Date | Event | Why it matters |
+|---|---|---|
+| November 2026 | NERC 2026-27 Winter Assessment, expected | Last year's came Nov. 18 |
+| November 2026 | PJM's large-load ride-through filing, planned | First RTO-wide test of binding existing loads |
+| Nov. 14 | Campbell order ends | First Campbell renewal decision since the ruling |
+| Nov. 15 | Pizarro's cited California deadline | Last chance for 2026 reform, if the date binds |
+| Nov. 16 | PJM, NYISO and ISO-NE show-cause responses due | Large-load interconnection and ride-through ([196 FERC ¶ 61,214](https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf)) |
+| Nov. 20, Nov. 30 | Eddystone and Stanton orders end | |
+| Dec. 9-15 | PJM 2029/30 capacity auction | Reserve shortfall measure, results Dec. 22 ([PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf)) |
+| Dec. 11, 18, 25 | Centralia, Schahfer, Culley and Craig orders end | |
+| About Dec. 24 | DOE rules under EO 14421 | My count, 120 days from signing |
+| Dec. 31 | NERC's filing deadline on computational loads | Could file early |
+| Dec. 2026 to Jan. 2027 | NERC 2026 LTRA, expected | Past editions came in those months |
+| Jan., May, Sept. 2027 | Eaton bellwether trials | SCE has moved to shift January to June |
+| Mar. 1, 2027 | PJM backstop window opens, as proposed | Amended filing, not yet approved ([PJM](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)) |
+| March 2027 | NERC work plan on later computational load phases | Likely route to ride-through |
+| About Nov. 2027 | GridEx IX, by my count | Biennial exercise |
+| By Dec. 31, 2028 | Wildfire Fund administrator's determination under SB 254 | Fund capacity ([Edison 10-K](https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm)) |
+
+Pending with no date found: FERC action on the computational load standards and PRC-029-2, the Mon Power complaint, and the *James* appeal.
+
+### Recurring data
+
+| Release | Usual timing | What to pull |
+|---|---|---|
+| [NERC Summer Assessment](https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf) | May | Elevated areas, ARM against reference margin, MW added |
+| [NERC State of Reliability](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_overview.pdf) | June | WEFOR by fuel, EEA 3 table, load-loss events |
+| [NERC Winter Assessment](https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf) | November | Demand against resource growth, gas risks |
+| [NERC LTRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf) | December or January | Risk table, ProbA tables, Tier 1 and 2 changes |
+| [EIA Tables 11.1 and 11.2](https://www.eia.gov/electricity/annual/html/epa_11_01.html) | Annual | SAIDI with and without major events, by state |
+| [EIA Hourly Grid Monitor recaps](https://www.eia.gov/todayinenergy/detail.php?id=68305) | Real time and seasonal | Peaks by RTO |
+| FERC reliability conference ([AD26-8 notice](https://www.govinfo.gov/content/pkg/FR-2026-10-20/html/2026-21435.htm)) | Oct. 21 in 2026 | Prefiled statements |
+| Utility 10-Qs | Quarterly | Wildfire loss tables, fund receivables |
+
+### Leading signals
+
+- Operator ladders. PJM's escalation from Hot or Cold Weather Alert through Capacity Advisory, Maintenance Outage Recall and Maximum Generation Alert to Pre-Emergency Load Management is the clearest public gauge ([PJM](https://insidelines.pjm.com/operations-update-extends-maximum-generation-alert-calls-on-demand-response/)). Note the month as well as the step. CAISO's Grid Emergencies History Report logs Restricted Maintenance Operations, Flex Alerts and EEAs ([Utility Dive](https://www.utilitydive.com/news/california-iso-planned-shutoffs-heat-wave-wind/832865/)).
+- Outage rate against load. PJM's event rates were 10.06% in the first January cold wave and 13.26% in the second ([PJM OC](https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260205/20260205-item-03---cold-weather-update.pdf)).
+- Load forecast error. PJM ran about 8% under on Elliott and over-forecast Fern. FERC and NERC both list better forecasting as a recommendation.
+- Gas. EIA weekly storage, Henry Hub, and basis at Northeast and Midwest delivered points. New England also watches stored fuel.
+- Hydro. Washington's snow water equivalent was 52% of normal on Apr. 1, 2026 ([NERC 2026 SRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_sra_2026.pdf)).
+- 202(c). DOE's findings language at each renewal, and any stay request. POWER keeps a running [log](https://www.powermag.com/doe-has-issued-more-than-40-section-202c-emergency-orders-since-may-2025-heres-an-updated-log).
+- Large loads. Count events above 1,000 MW. NERC must also give FERC aggregated Level 3 responses under Rule 810.
+- Wildfire finance. Rating actions, spreads, fund receivable growth and shutoff customer counts.
+- Supply chain. Distribution transformer lead times and the EO 14421 rules.
+
+## Common Misconceptions
+
+- **"Blackouts come from too few power plants."** Upstream supply was about 2.5% of 2024 outage minutes and 8.3% of 2025's. Fern's roughly one million affected people were on distribution.
+- **"Outage hours are trending worse every year."** 2024's 11 hours was a hurricane spike. SAIDI without major events has stayed at 116-132 minutes since 2015, and 2025 fell to 4.5 hours all-in.
+- **"High Risk means blackouts are expected."** It means a modeled metric crossed a threshold in a base case. Swett's gloss: "not a forecast of failure but a call to action."
+- **"A healthy reserve margin means low risk."** WECC-Basin clears its margin by 7.3 points in 2029 and still shows 310 lost-load hours.
+- **"WEFOR of 9.2% means 9.2% of the fleet is out."** The denominator is exposure hours. The year-over-year rise was 7.8 GW on average, not the 14 GW a simple product suggests.
+- **"An EEA 3 means load was shed."** It covers "imminent." Fern had two with no load shed.
+- **"Alerts climb one level at a time."** The Reliability Coordinator "need not proceed through the alerts sequentially."
+- **"PJM's Pre-Emergency Load Management is an EEA 2."** Manual 13 says it is not a trigger.
+- **"No load shed means success."** Robb called Fern a "classic near-miss" where the system "ran very close to the edge" ([Utility Dive, 2026-03-20](https://www.utilitydive.com/news/januarys-winter-storm-fern-was-classic-near-miss-for-us-grid-says-nerc/815291/)).
+- **"Firm gas means firm."** About 10 GW of Elliott's gas outages came with firm supply curtailed.
+- **"Winterized means rated."** Nearly 80% of Elliott's freezing outages occurred above units' documented minimums.
+- **"Summer is the risk season."** PJM needed emergency tools in April, May, September and mid-October 2026. ERCOT's modeled risk is mostly winter.
+- **"The peak hour is the risk hour."** Risk now sits after sunset.
+- **"Iberia proves renewables cause blackouts."** The panel found multiple interacting factors, including ineffective conventional voltage support, and says solutions are "already technically feasible."
+- **"Iberia proves renewables are fine."** The panel still names the lack of dynamic reactive response from fixed power factor plants as a factor.
+- **"Load shedding will catch it."** Defense plans shed load in Iberia and could not stop an overvoltage collapse.
+- **"Data centers are steady, so they are easy."** Steady is the shoulder-season problem, and they can also vanish in milliseconds.
+- **"DOE's orders put data center diesels to work."** None was used in the 2026 winter storms, and PJM has not used its authority.
+- **"The computational load standards are in force."** They still need FERC approval, phase in over 6 to 12 months, and contain no ride-through minimum.
+- **"A Level 3 alert is a rule."** It "does not create a mandatory obligation."
+- **"Physical attacks mean gunfire."** The rising impact tactic is copper theft and vandalism.
+- **"Cyberattacks have caused US blackouts."** None has been attributed.
+- **"Wildfire is a California problem."** PacifiCorp, Hawaiian Electric and Xcel all carry material losses.
+- **"The Wildfire Fund means utilities are safe."** It depends on remaining capacity and prudence review, and investors treated the failed reform as a 20-23% equity event.
+
+## Go Deeper
+
+- [NERC 2026 State of Reliability Technical Assessment](https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf). The best single annual record of what actually happened.
+- [NERC 2025 LTRA](https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf). Read the area tables, not the map.
+- [PJM Elliott report](https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf). The clearest public account of a cold event, with penalties in full.
+- [PJM IMM Fern analysis](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf). What improved, what it cost, and what a capacity resource is allowed to be.
+- [PJM Manual 13](https://www.pjm.com/-/media/DotCom/documents/manuals/m13.pdf). The emergency ladder as operators use it.
+- [*Michigan v. DOE*](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf). Forty readable pages on who owns adequacy.
+- [ENTSO-E Iberian final report](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf). The modern reference on voltage collapse in the upward direction.
+- [ENTSO-E report on the Turkish blackout](https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf). The home-market case, and it reads like a preview of US shoulder-season risk.
+- [NERC incident review on large load loss](https://www.nerc.com/globalassets/our-work/reports/event-reports/incident_review_large_load_loss.pdf). Seven pages that explain the data center problem.
+- [CEA SB 254 report](https://www.cawildfirefund.com/sites/wildfire/files/documents/2026/sb-254-natcatresiliencyreport4-7-26.pdf). The options California has actually been handed on wildfire liability.
+
+<!-- SOURCES -->

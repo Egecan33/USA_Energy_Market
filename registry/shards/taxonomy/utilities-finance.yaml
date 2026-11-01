@@ -1,0 +1,893 @@
+# Vocabulary of the utilities-finance pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. Names shared with other shards are
+# spelled exactly as those shards spell them, so a merge folds them together. no_autolink
+# keeps an everyday word or a clashing acronym out of prose matching.
+
+concepts:
+  # Ratemaking
+  - name: Cost-of-Service Regulation
+    aliases: [cost of service regulation, rate-of-return regulation, rate of return regulation, cost-based ratemaking]
+    definition: "A form of utility regulation that sets rates to recover prudent operating costs plus a regulator-set return on invested capital."
+  - name: Regulatory Compact
+    aliases: [regulatory bargain, utility compact]
+    definition: "The arrangement under which a utility accepts an obligation to serve and regulated prices in exchange for a monopoly territory and a fair chance to recover its costs."
+  - name: Capital Attraction Standard
+    aliases: [comparable earnings standard, Hope and Bluefield standard, Hope-Bluefield standard, Bluefield-Hope standard]
+    definition: "The constitutional test that an authorized return must be commensurate with returns on investments of corresponding risk and sufficient to maintain credit and attract capital."
+  - name: Revenue Requirement
+    aliases: [utility revenue requirement, required revenue]
+    definition: "The annual revenue a regulator allows a utility to collect, equal to return and income tax on rate base plus depreciation, operating costs and other taxes."
+  - name: Rate Base
+    aliases: [utility rate base, regulated asset base]
+    definition: "The regulated asset value on which a utility earns its authorized return, generally net plant at original cost plus working capital less accumulated deferred taxes."
+  - name: Authorized Return on Equity
+    aliases: [ROE, return on equity, authorized ROE, allowed ROE, awarded ROE, allowed return on equity]
+    definition: "The return on the equity-financed share of rate base that a regulator uses to set rates, which is an opportunity to earn and not a guarantee."
+  - name: Earned Return on Equity
+    aliases: [earned ROE, realized ROE]
+    definition: "The return on equity a utility actually achieves after lag, sales changes and disallowances, measured against its authorized return."
+  - name: Weighted Average Cost of Capital
+    aliases: [WACC, pre-tax WACC, overall rate of return]
+    definition: "The return on total capital, weighted by the shares of debt and equity, which in ratemaking is grossed up for income tax on the equity portion."
+  - name: Regulatory Capital Structure
+    aliases: [capital structure, equity ratio, equity layer, debt share]
+    definition: "The mix of debt, preferred and common equity a regulator uses to compute the weighted return embedded in rates."
+  - name: Embedded Cost of Debt
+    aliases: [embedded debt cost]
+    definition: "The average coupon on a utility's outstanding debt, which is the debt cost used in rates and moves more slowly than market yields."
+  - name: Income Tax Gross-Up
+    aliases: [tax gross-up]
+    definition: "The extra revenue needed so a utility can pay income tax on its equity return, equal to the return divided by one minus the tax rate, less the return."
+  - name: General Rate Case
+    aliases: [rate case, GRC, base rate case, rate review]
+    definition: "A formal proceeding in which a commission resets a utility's revenue requirement and rates."
+  - name: Test Year
+    aliases: [forward test year, future test year, projected test year, historical test year, historic test year, test period]
+    definition: "The historical or forecast twelve-month period used to match a utility's costs, revenues and rate base in a rate case, where a forecast year reduces lag."
+  - name: Used and Useful
+    aliases: [used-and-useful test, used and useful test]
+    definition: "The rule that an investment enters rate base only when it is actually serving customers."
+  - name: Prudence Review
+    aliases: [prudence disallowance, prudent investment test, cost disallowance]
+    definition: "A commission's review of whether a utility's costs were reasonably incurred, which can lead to a disallowance from rates."
+  - name: Regulatory Lag
+    aliases: [rate lag]
+    definition: "The delay between a change in a utility's costs or sales and the commission recognizing it in rates."
+  - name: Rate Rider
+    aliases: [rider, tracker, cost tracker, rate adjustment clause]
+    definition: "A separate charge that recovers a named cost between rate cases without a full review."
+    no_autolink: [rider, tracker]
+  - name: Fuel Adjustment Clause
+    aliases: [fuel clause, fuel factor, fuel rider, FAC]
+    definition: "A tariff mechanism that passes fuel and purchased power costs through to customers without a return."
+    no_autolink: [FAC]
+  - name: Formula Rate Plan
+    aliases: [state formula rate, FRP]
+    definition: "A state ratemaking plan that resets rates each year from a filed template and recent cost data, in place of a full rate case."
+    no_autolink: [FRP]
+  - name: Multi-Year Rate Plan
+    aliases: [multi-year plan, MYRP]
+    definition: "A rate plan that fixes a revenue or price path for several years, often with performance terms."
+  - name: Performance-Based Regulation
+    aliases: [PBR, performance-based ratemaking, performance incentive mechanism]
+    definition: "A regulatory approach that ties some utility revenue or return to measured outcomes rather than to cost alone."
+    no_autolink: [PBR]
+  - name: Revenue Decoupling
+    aliases: [decoupling]
+    definition: "A mechanism that separates a utility's allowed revenue from its sales volume by truing up the difference in later rates."
+    no_autolink: [decoupling]
+  - name: Rate Freeze
+    aliases: [base rate freeze, rate stability plan]
+    definition: "A commitment or order that holds base rates flat for a set period, usually in exchange for another regulatory outcome."
+  - name: Interest During Construction
+    aliases: [AFUDC, allowance for funds used during construction, IDC]
+    definition: "The financing cost of plant under construction, which regulated accounting calls AFUDC and capitalizes with an equity component, joining rate base at in-service and bringing in no cash until then."
+  - name: Construction Work in Progress Recovery
+    aliases: [CWIP, CWIP incentive, construction work in progress]
+    definition: "A rate treatment that lets a utility earn a current return from customers on plant still under construction."
+  - name: Accumulated Deferred Income Tax
+    aliases: [ADIT, deferred income tax]
+    definition: "The balance of income taxes deferred by accelerated tax depreciation, which regulators deduct from rate base."
+  - name: Tax Normalization
+    aliases: [normalization method of accounting, normalization rules]
+    definition: "The federal requirement that a regulated utility spread the benefit of accelerated tax depreciation over the asset's book life to remain eligible for it."
+  - name: Regulatory Asset
+    aliases: [regulatory liability, deferred regulatory asset]
+    definition: "A cost or credit deferred on a utility's balance sheet because a regulator is expected to reflect it in future rates."
+  - name: Averch-Johnson Effect
+    aliases: [Averch-Johnson bias, capital bias]
+    definition: "The incentive for a rate-regulated firm to over-invest in capital when its allowed return exceeds its cost of capital."
+  - name: Cost of Service Study
+    aliases: [class cost of service study]
+    definition: "An analysis that divides a utility's revenue requirement among customer classes before rates are designed."
+  - name: Stranded Cost
+    aliases: [stranded asset, stranded investment]
+    definition: "Investment left unrecovered when an asset leaves service early or loses its market, which a regulator must allocate between customers and shareholders."
+  - name: Capex to Operating Expense Ratio
+    aliases: [capex/O&M, capex to O&M ratio]
+    definition: "Capital spending divided by operating and maintenance expense, a measure of how much of a utility's spending earns a return."
+
+  # Setting the return
+  - name: Discounted Cash Flow Method
+    aliases: [DCF method, DCF model]
+    definition: "A cost-of-equity estimate that adds a proxy group's dividend yield to its expected growth."
+  - name: Capital Asset Pricing Model
+    aliases: [CAPM]
+    definition: "A cost-of-equity estimate equal to a risk-free rate plus beta times the market risk premium."
+  - name: Risk Premium Method
+    aliases: [risk-premium model, bond yield plus risk premium]
+    definition: "A cost-of-equity estimate that adds a premium to a current bond yield, typically derived from past authorized returns."
+  - name: Proxy Group
+    aliases: [comparable group]
+    definition: "The set of comparable listed utilities whose market data feed a cost-of-equity model."
+  - name: Ask-Award Gap
+    aliases: [requested minus awarded ROE]
+    definition: "The difference between the ROE a utility requests and the ROE a commission awards."
+  - name: Formula Return on Equity
+    aliases: [default authorized return, Treasury-plus ROE, ROE formula]
+    definition: "An authorized ROE set by statute or rule as a benchmark yield plus a fixed spread, in place of an evidentiary finding."
+  - name: Competitive Equity Auction
+    aliases: [equity auction, ROE auction]
+    definition: "A proposed mechanism in which investors bid the return they require on a slice of a utility's equity, with the clearing return setting the authorized ROE."
+  - name: Section 206 Refund Limit
+    aliases: [15-month refund limit, 15-month refund period]
+    definition: "The Federal Power Act's cap on refunds in a complaint case at 15 months from the refund effective date, which courts have allowed FERC to go beyond when correcting its own legal error."
+  - name: Transmission Incentive Adder
+    aliases: [ROE adder, RTO adder, RTO-participation adder]
+    definition: "Extra return on equity that FERC grants for steps such as joining an RTO or taking on project risk, with the RTO adder usually 0.5 points."
+  - name: Transmission Formula Rate
+    aliases: [formula rate]
+    definition: "A FERC-filed template that updates a transmission revenue requirement each year without a new rate case."
+
+  # Financing
+  - name: Capital Plan
+    aliases: [capex plan, five-year capital plan]
+    definition: "A utility's multi-year forecast of capital spending, which is a management plan and not an approved budget."
+  - name: Rate Base Growth
+    aliases: [rate base CAGR]
+    definition: "The annual growth of rate base, which sets the ceiling on regulated earnings growth before financing."
+  - name: Operating Earnings Per Share
+    aliases: [operating EPS]
+    definition: "A company-defined non-GAAP measure of earnings per share that excludes items management treats as non-recurring."
+  - name: Share Dilution
+    aliases: [equity dilution]
+    definition: "The fall in earnings per share growth caused by issuing new shares to fund capital spending."
+  - name: Financing Plan
+    aliases: [sources and uses]
+    definition: "The table that reconciles a utility's capital spending and dividends to its operating cash, debt and equity funding."
+  - name: At-the-Market Offering
+    aliases: [ATM program, ATM offering]
+    definition: "A program for selling new shares in small lots directly into the market."
+  - name: Equity Forward Sale
+    aliases: [forward sale agreement, equity forward]
+    definition: "A contract that fixes a share sale price now and delivers the shares and cash at a later date."
+  - name: Junior Subordinated Note
+    aliases: [junior subordinated debenture, hybrid security, corporate hybrid]
+    definition: "Long-dated debt ranking behind senior debt, which rating agencies treat as partly equity."
+  - name: Equity Credit
+    aliases: [hybrid equity credit]
+    definition: "The share of a hybrid security that a rating agency counts as equity when it adjusts debt."
+  - name: Mandatory Convertible Preferred
+    aliases: [mandatory convertible]
+    definition: "Preferred stock that must convert to common stock on a set date, used as deferred equity."
+  - name: Dividend Reinvestment Plan
+    aliases: [DRIP]
+    definition: "A program under which holders take dividends as new shares, which gives a utility a small steady flow of equity."
+  - name: Minority Stake Sale
+    aliases: [minority interest sale]
+    definition: "The sale of part of a utility subsidiary to outside investors, used to raise equity-like capital at a private-market price."
+  - name: Utility Holding Company
+    aliases: [utility holdco, parent holding company]
+    definition: "A parent company that owns one or more utilities and carries its own debt outside any rate base."
+  - name: Double Leverage
+    aliases: [parent leverage]
+    definition: "The practice of funding a subsidiary's equity with debt at the parent, so the parent earns the authorized ROE on money it borrowed."
+  - name: Ring-Fencing
+    aliases: [ring fence]
+    definition: "Restrictions that insulate a regulated utility's credit and cash from its parent and affiliates."
+  - name: Take-Private
+    aliases: [take-private deal, utility take-private]
+    definition: "The acquisition of a listed utility by private capital, subject to state and FERC approval."
+  - name: Merger Condition
+    aliases: [merger commitment, hold-harmless commitment]
+    definition: "A term a regulator requires for approving a utility merger, such as bill credits, a rate freeze or a capital structure limit."
+  - name: Merger Arbitrage Spread
+    aliases: [deal spread]
+    definition: "The gap between a target's share price and the value implied by the deal terms, read as a market estimate of approval risk."
+  - name: Total Shareholder Return
+    aliases: [TSR]
+    definition: "Share price change plus dividends over a period."
+    no_autolink: [TSR]
+
+  # Credit
+  - name: Funds From Operations
+    aliases: [FFO]
+    definition: "Operating cash flow before working capital changes, as adjusted by a rating agency."
+  - name: FFO to Debt
+    aliases: [FFO/debt, FFO-to-debt, funds from operations to debt]
+    definition: "Funds from operations divided by agency-adjusted debt, the main credit metric for a regulated utility."
+  - name: FFO Leverage
+    aliases: [Fitch FFO leverage]
+    definition: "Fitch's ratio of adjusted debt to funds from operations, where a higher number is weaker."
+  - name: Downgrade Threshold
+    aliases: [rating downgrade threshold]
+    definition: "The sustained credit metric level at which an agency has said a rating would be at risk."
+  - name: Investment Grade
+    aliases: [investment-grade, sub-investment grade, non-investment grade]
+    definition: "A credit rating of BBB- or Baa3 or higher, below which a utility's borrowing costs and access to capital worsen sharply."
+  - name: Credit Spread
+    aliases: [bond spread, Baa-Treasury spread]
+    definition: "The extra yield on a bond over a Treasury of similar maturity."
+  - name: Adjusted Debt
+    aliases: [rating agency adjusted debt]
+    definition: "Reported debt after agency changes such as removing part of hybrids and securitization bonds and adding leases and retirement obligations."
+
+  # Securitization and wildfire
+  - name: Ratepayer-Backed Securitization
+    aliases: [utility securitization, ratepayer-backed bond, recovery bond, restructuring bond, rate reduction bond]
+    definition: "Bonds issued by a special-purpose entity and repaid from a dedicated, nonbypassable customer charge authorized by statute and a financing order."
+  - name: Nonbypassable Charge
+    aliases: [non-bypassable charge]
+    definition: "A charge every customer in a territory must pay, including customers who switch supplier."
+  - name: True-Up Mechanism
+    aliases: [true-up, true up]
+    definition: "A periodic adjustment that resets a charge to recover the amount owed, which in securitization keeps bond payments on schedule."
+    no_autolink: [true-up, true up]
+  - name: Financing Order
+    aliases: [securitization financing order]
+    definition: "A commission order that authorizes securitization bonds and creates the property right to the customer charge."
+  - name: Inverse Condemnation
+    aliases: [strict liability for wildfire]
+    definition: "A constitutional doctrine under which California holds utilities liable for property damage caused by their facilities whether or not they were negligent."
+  - name: Wildfire Liability Cap
+    aliases: [AB 1054 cap]
+    definition: "The limit on what a California utility must reimburse the Wildfire Fund for disallowed costs, set at 20% of its transmission and distribution equity rate base."
+  - name: Customer-Funded Self-Insurance
+    aliases: [wildfire self-insurance]
+    definition: "A customer-funded reserve that covers the first layer of a California utility's wildfire claims in place of commercial insurance."
+  - name: Subrogation
+    aliases: [subrogation claim, subrogation rights]
+    definition: "An insurer's right to pursue the party that caused a loss after paying its policyholder."
+  - name: Presumption of Prudence
+    aliases: [AB 1054 prudence standard, serious doubt standard]
+    definition: "California's rule that a utility holding a valid safety certification is deemed reasonable unless a party creates serious doubt about its conduct."
+
+  # Large loads
+  - name: Large Load Tariff
+    aliases: [data center tariff, large-load tariff]
+    definition: "A utility rate schedule for very large customers that adds terms such as long contracts, minimum demand charges, collateral and exit fees."
+  - name: Electric Service Agreement
+    aliases: [ESA]
+    definition: "The contract under which a utility serves a specific large customer, the firm stage that follows a letter of agreement."
+    no_autolink: [ESA]
+  - name: Minimum Billing Demand
+    aliases: [minimum demand charge, minimum take, minimum demand, take-or-pay]
+    definition: "A contract term that sets a floor on billed demand as a share of contract demand, so a customer pays whether or not it uses the capacity."
+  - name: Contribution in Aid of Construction
+    aliases: [CIAC]
+    definition: "A customer's upfront payment for facilities built to serve it, which stays out of rate base."
+  - name: Fixed Cost Offset
+    aliases: [fixed-cost offset, fixed cost spreading]
+    definition: "The projected reduction in other customers' bills when new load pays a share of a utility's existing fixed costs."
+
+  # Ownership and public finance
+  - name: Investor-Owned Utility
+    aliases: [IOU, IOUs, investor owned utility]
+    definition: "A shareholder-owned utility subject to state rate regulation."
+  - name: Public Power Utility
+    aliases: [publicly owned utility, POU, municipal utility, muni]
+    definition: "A utility owned by a city, district or state, governed locally and financed without shareholders."
+    no_autolink: [muni]
+  - name: Electric Cooperative
+    aliases: [co-op, electric co-op, rural electric cooperative]
+    definition: "A member-owned utility that returns margins to its customers."
+    no_autolink: [co-op]
+  - name: Generation and Transmission Cooperative
+    aliases: [G&T, G&T cooperative]
+    definition: "A cooperative owned by distribution co-ops that supplies their power and transmission."
+  - name: Power Marketing Administration
+    aliases: [PMA]
+    definition: "A federal agency that sells power from federal hydropower projects."
+    no_autolink: [PMA]
+  - name: Municipal Revenue Bond
+    aliases: [municipal bond, muni bond, tax-exempt bond]
+    definition: "A bond repaid from a public utility's revenues, often exempt from federal income tax."
+  - name: Fixed Obligation Charge Coverage
+    aliases: [FOCC]
+    definition: "Moody's measure of a public utility's cash available against its fixed charges, including debt service."
+  - name: Debt Service Coverage Ratio
+    aliases: [DSCR, debt service coverage]
+    definition: "Cash available for debt service divided by scheduled principal and interest."
+  - name: Days Cash on Hand
+    aliases: [DCOH, days of cash]
+    definition: "Unrestricted cash divided by daily operating expenses, a liquidity measure for public utilities."
+  - name: Payment in Lieu of Taxes
+    aliases: [PILOT]
+    definition: "A payment by a tax-exempt utility to local or state governments in place of property or income tax."
+    no_autolink: [PILOT]
+  - name: Patronage Capital
+    aliases: [capital credits]
+    definition: "A co-op's margins allocated to members and retired in cash over time, which is the co-op's equivalent of equity."
+  - name: Municipalization
+    aliases: [public takeover, utility municipalization]
+    definition: "The acquisition of an investor-owned utility's local system by a public body."
+
+entities:
+  # Investor-owned utilities and holding companies
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Five-year plan of $100B for 2027-2031, with rate base going from $87B to $162B."
+  - name: Duke Energy
+    kind: company
+    aliases: [Duke]
+    note: "Largest stated plan at $103B, with $10B of common equity for 2027-2030."
+  - name: Southern Company
+    kind: company
+    aliases: [Southern Co, Georgia Power]
+    note: "$81B plan through 2030, $68B of it regulated electric. Georgia Power earned a return on Vogtle during construction through CWIP."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Target in the NextEra merger, facing a Virginia request to raise its debt share to 60% from 48%."
+  - name: NextEra Energy
+    kind: company
+    aliases: [NextEra]
+    note: "Buying Dominion in an all-stock deal at 0.8138 shares, expected to close in H2 2027."
+  - name: Florida Power & Light
+    kind: company
+    aliases: [FPL]
+    note: "NextEra's regulated utility, with an 11.8% retail regulatory ROE in Q3 2026."
+  - name: Exelon
+    kind: company
+    aliases: [Exelon Corp.]
+    note: "Wires-only holding company with $41.7B of capital planned for 2026-2029."
+  - name: PECO Energy
+    kind: company
+    aliases: [PECO]
+    note: "Withdrew a $510M rate request on Apr. 16, 2026, and would fall under Pennsylvania's H.B. 1667."
+  - name: Entergy
+    kind: company
+    aliases: [Entergy Corp.]
+    note: "$57B plan for 2026-2029, including a $15B Meta deal."
+  - name: Xcel Energy
+    kind: company
+    aliases: [Xcel]
+    note: "$70B plan with $8B of equity, and a filed 2027-2028 Minnesota rate freeze."
+  - name: FirstEnergy
+    kind: company
+    aliases: [FE]
+    note: "$36B plan for 2026-2030, rated BBB+ at S&P and Baa3 at Moody's."
+    no_autolink: [FE]
+  - name: Eversource Energy
+    kind: company
+    aliases: [Eversource]
+    note: "Owes about $880M of New England ROE refunds, and 0.1 point of ROE is worth about $7M a year."
+  - name: Avangrid
+    kind: company
+    aliases: [Avangrid Inc.]
+    note: "Owes about $203M of New England ROE refunds, and abandoned its PNM deal in January 2024."
+  - name: National Grid
+    kind: company
+    aliases: [National Grid plc]
+    note: "Owes about $260M of New England ROE refunds, per Jefferies."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "$70.7B plan through 2035, one of the longest windows quoted."
+  - name: Consumers Energy
+    kind: company
+    aliases: [Consumers, CMS Energy, CMS, Consumers Energy Company]
+    note: "Seeks $443M at a 10.25% ROE and 51.75% equity, with an order due by early April 2027. Parent CMS is selling NorthStar to free $500M+."
+    no_autolink: [Consumers, CMS]
+  - name: DTE Energy
+    kind: company
+    aliases: [DTE]
+    note: "Paired a $474M request with a proposed two-year freeze, and could lose Ann Arbor to Proposal E."
+  - name: NiSource
+    kind: company
+    aliases: [NIPSCO parent]
+    note: "Parent of Northern Indiana Public Service Company and a Pennsylvania gas utility."
+  - name: PPL Corporation
+    kind: company
+    aliases: [PPL, PPL Electric]
+    note: "Pennsylvania wires owner exposed to H.B. 1667, whose shares showed no discount after Oct. 19, 2026."
+  - name: Public Service Enterprise Group
+    kind: company
+    aliases: [PSEG]
+    note: "Puts removal of the RTO adder at about $40M a year."
+  - name: Pacific Gas and Electric
+    kind: company
+    aliases: [PG&E, PG&E Corporation, PG&E Corp.]
+    note: "Fitch negative outlook since Sept. 16, 2026, with 2028-2030 guidance withdrawn."
+  - name: Edison International
+    kind: company
+    aliases: [EIX]
+    note: "Parent of SCE, down 23% on Aug. 31, 2026 when California reform failed."
+  - name: Southern California Edison
+    kind: company
+    aliases: [SCE]
+    note: "BBB- at S&P, facing 38,000 Eaton Fire plaintiffs and a first trial in January 2027."
+  - name: San Diego Gas & Electric
+    kind: company
+    aliases: [SDG&E]
+    note: "Authorized ROE of 9.93% after the CPUC's December 2025 cut."
+  - name: Sempra
+    kind: company
+    aliases: [Sempra Energy]
+    note: "Parent of SDG&E, with $10.6B of 2025 capex on SEC tags."
+  - name: Indiana Michigan Power
+    kind: company
+    aliases: [I&M]
+    note: "Earned 12.6% on a 9.85% authorized ROE, in the 12 months to Mar. 31, 2026."
+  - name: Appalachian Power
+    kind: company
+    aliases: [APCo]
+    note: "Settled at 9.8% in Virginia, with an order expected in Q1 2027."
+  - name: Public Service Company of Oklahoma
+    kind: company
+    aliases: [PSO]
+    note: "Settled at 9.375% against a 10.5% ask."
+  - name: Southwestern Electric Power Company
+    kind: company
+    aliases: [SWEPCO]
+    note: "Settled at 9.53% in Texas against a 10.75% ask."
+  - name: Hawaiian Electric Industries
+    kind: company
+    aliases: [HEI, Hawaiian Electric]
+    note: "Paid its first $479M of about $2B in Maui settlements in April 2026."
+  - name: PacifiCorp
+    kind: company
+    aliases: [Pacific Power]
+    note: "Faced about $54B of wildfire complaints at August 2025 and asked FERC to add $1.7B to transmission rates."
+  - name: TXNM Energy
+    kind: company
+    aliases: [TXNM]
+    note: "Being acquired by Blackstone, a test of parent debt in a take-private."
+  - name: Public Service Company of New Mexico
+    kind: company
+    aliases: [PNM]
+    note: "TXNM's regulated utility, at the center of the New Mexico review."
+    no_autolink: [PNM]
+  - name: Allete
+    kind: company
+    aliases: [ALLETE, Minnesota Power parent]
+    note: "Taken private by CPP Investments and GIP at $6.2B, with Minnesota setting a rate freeze and a lower ROE."
+  - name: AES Corporation
+    kind: company
+    aliases: [AES]
+    note: "Going private to GIP and EQT at $15 a share, $10.7B of equity."
+  - name: Black Hills Corporation
+    kind: company
+    aliases: [Black Hills]
+    note: "Merging with NorthWestern into Bright Horizon Energy, with Montana approval the gate."
+  - name: NorthWestern Energy
+    kind: company
+    aliases: [NorthWestern]
+    note: "Merging with Black Hills, targeting a close by end of 2026."
+  - name: NorthStar Clean Energy
+    kind: company
+    aliases: [NorthStar]
+    note: "CMS's non-regulated unit, being sold to fund the utility."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Bought Calpine at $29B per PwC, and won part of DOE's $10.1B of October 2026 loans."
+  - name: Calpine
+    kind: company
+    aliases: [Calpine Corp.]
+    note: "Merchant generator acquired by Constellation."
+  - name: Enerjisa Enerji
+    kind: company
+    aliases: [Enerjisa]
+    note: "Listed Turkish distribution group whose filing gives the 13.49% adjusted real WACC comparison."
+  - name: The Brattle Group
+    kind: company
+    aliases: [Brattle]
+    note: "Co-author of the LBNL retail price work, and author of the Tucson takeover cost study."
+  - name: Charles River Associates
+    kind: organization
+    aliases: [CRA]
+    note: "Counted 99 S&P utility downgrades since 2020 as of October 2024."
+    no_autolink: [CRA]
+
+  # Capital providers
+  - name: Blackstone
+    kind: company
+    aliases: [Blackstone Infrastructure]
+    note: "Buying TXNM, with an outside date of May 31, 2027."
+  - name: Global Infrastructure Partners
+    kind: company
+    aliases: [GIP]
+    note: "BlackRock unit behind the Allete and AES take-privates."
+  - name: CPP Investments
+    kind: company
+    aliases: [Canada Pension Plan Investment Board]
+    note: "Co-owner of Allete."
+  - name: KKR
+    kind: company
+    aliases: [KKR & Co.]
+    note: "Bought into AEP's transmission companies with PSP in 2025."
+  - name: PSP Investments
+    kind: company
+    aliases: [Public Sector Pension Investment Board]
+    note: "Co-buyer of 19.9% of AEP's Ohio and Indiana-Michigan transcos for $2.82B."
+  - name: EQT AB
+    kind: company
+    aliases: [EQT Infrastructure]
+    note: "Swedish investor in the AES consortium, not the US gas producer EQT Corporation."
+  - name: SB Energy
+    kind: company
+    aliases: [SoftBank Energy]
+    note: "SoftBank affiliate paying an 11.35% base ROE on AEP's Piketon transmission project."
+  - name: Meta Platforms
+    kind: company
+    aliases: [Meta]
+    note: "Counterparty in Entergy's $15B deal, a template for direct large-load funding."
+
+  # Rating agencies and data
+  - name: Moody's Ratings
+    kind: company
+    aliases: [Moody's, Moody's Investors Service]
+    note: "Holds AEP at Baa2, and uses 1.7x median coverage as the public power benchmark."
+  - name: S&P Global Ratings
+    kind: company
+    aliases: [S&P Ratings]
+    note: "Holds SCE at BBB-, one notch above non-investment grade."
+  - name: Fitch Ratings
+    kind: company
+    aliases: [Fitch]
+    note: "Moved the North American utility outlook to deteriorating on June 12, 2026."
+  - name: S&P Regulatory Research Associates
+    kind: company
+    aliases: [S&P RRA, Regulatory Research Associates, RRA]
+    note: "Standard source for authorized ROEs, 9.84% for electric in H1 2026."
+    no_autolink: [RRA]
+  - name: Jefferies
+    kind: company
+    aliases: [Jefferies Financial Group]
+    note: "Its analysts estimated National Grid's New England refund and Eversource's metering outcome."
+
+  # Regulators and public bodies
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Sets transmission ROE, cut New England's base to 9.57% on Mar. 19, 2026, and reviews mergers under section 203."
+  - name: Virginia State Corporation Commission
+    kind: agency
+    aliases: [Virginia SCC, SCC]
+    note: "Decides NextEra-Dominion by about Jan. 11, 2027, on the current clock."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Cut IOU ROEs by 0.30 points in December 2025 and judges wildfire prudence."
+  - name: Pennsylvania Public Utility Commission
+    kind: agency
+    aliases: [PA PUC]
+    note: "Would have to reset ROEs within 60 days if H.B. 1667 became law."
+  - name: Indiana Utility Regulatory Commission
+    kind: agency
+    aliases: [IURC]
+    note: "Said in July 2026 that multi-year plans may justify lower ROEs."
+  - name: Michigan Public Service Commission
+    kind: agency
+    aliases: [MPSC]
+    note: "Its chair backs PBR, and Consumers' order is due by early April 2027."
+  - name: New Jersey Board of Public Utilities
+    kind: agency
+    aliases: [NJ BPU]
+    note: "Its July 15, 2026 report is a regulator's survey of ROE reform options."
+  - name: Georgia Public Service Commission
+    kind: agency
+    aliases: [Georgia PSC]
+    note: "Could flip to Democratic control on Nov. 3, 2026."
+  - name: Minnesota Public Utilities Commission
+    kind: agency
+    aliases: [Minnesota PUC]
+    note: "Set Allete's conditions, including an ROE cut to 9.65%."
+  - name: New Mexico Public Regulation Commission
+    kind: agency
+    aliases: [New Mexico PRC]
+    note: "Reviewing Blackstone-TXNM, and approved the New Mexico Gas sale on July 30, 2026."
+  - name: Connecticut Public Utilities Regulatory Authority
+    kind: agency
+    aliases: [PURA]
+    note: "Set an effective 8.63% ROE for United Illuminating in 2023, the low-ROE test case."
+  - name: California Earthquake Authority
+    kind: agency
+    aliases: [California Wildfire Fund administrator]
+    note: "Administers the Wildfire Fund and wrote the Apr. 7, 2026 SB 254 report."
+  - name: Tennessee Valley Authority
+    kind: agency
+    aliases: [TVA]
+    note: "Capped at $30B of bonds, with $21.2B outstanding at June 30, 2026."
+  - name: Bonneville Power Administration
+    kind: agency
+    aliases: [BPA]
+    note: "Self-financing, with $13.7B of Treasury borrowing authority rising to $17.7B in FY2028."
+  - name: Western Area Power Administration
+    kind: agency
+    aliases: [WAPA]
+    note: "Federal hydropower marketer, with finances not covered in the sources I could open."
+  - name: Southeastern Power Administration
+    kind: agency
+    aliases: [SEPA]
+    note: "Markets federal reservoir power and owns no transmission."
+    no_autolink: [SEPA]
+  - name: Southwestern Power Administration
+    kind: agency
+    aliases: [SWPA]
+    note: "Markets hydropower from Army Corps projects."
+  - name: Rural Utilities Service
+    kind: agency
+    aliases: [RUS]
+    note: "USDA lender to electric co-ops, and home of the New ERA program."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [former Loan Programs Office]
+    note: "DOE lender with authority above $300B, including $5.1B to Alliant Energy in October 2026."
+  - name: Energy Market Regulatory Authority of Turkey
+    kind: agency
+    aliases: [EPDK, EMRA]
+    note: "Set a 14.46% pre-tax real return for distribution in 2026-2030, the Turkish analog of an authorized return."
+
+  # Organizations
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    note: "IOU trade group whose capex, rate review and credit series are the sector's standard data."
+  - name: American Public Power Association
+    kind: organization
+    aliases: [APPA]
+    note: "Publishes the ownership split behind the 5% of utilities, 66% of customers figure."
+  - name: National Rural Electric Cooperative Association
+    kind: organization
+    aliases: [NRECA]
+    note: "Its survey projects $88B of G&T capex over ten years."
+  - name: National Rural Utilities Cooperative Finance Corporation
+    kind: organization
+    aliases: [CFC]
+    note: "Co-op-owned lender, with volumes I could not confirm."
+    no_autolink: [CFC]
+  - name: CoBank
+    kind: organization
+    aliases: [CoBank ACB]
+    note: "Farm Credit System lender to co-ops, with volumes I could not confirm."
+  - name: National Association of Regulatory Utility Commissioners
+    kind: organization
+    aliases: [NARUC]
+    note: "Association of state commissioners and a forum for ROE debates."
+  - name: PowerLines
+    kind: organization
+    aliases: [PowerLines Inc.]
+    note: "Advocacy group whose tracker counts $23.1B of 2026 requests through Q3, electric and gas."
+  - name: American Economic Liberties Project
+    kind: organization
+    aliases: [Economic Liberties, AELP]
+    note: "Advocacy group arguing allowed returns should equal the cost of capital."
+  - name: Alliance for Innovation and Infrastructure
+    kind: organization
+    aliases: [Aii]
+    note: "Published the rebuttal to the excess-ROE argument."
+    no_autolink: [Aii]
+  - name: Regulatory Assistance Project
+    kind: organization
+    aliases: [RAP]
+    note: "Publisher of Lazar's guide, the clearest account of rate cases."
+    no_autolink: [RAP]
+  - name: Energy Institute at Haas
+    kind: organization
+    aliases: [Haas Energy Institute]
+    note: "UC Berkeley center publishing on wildfire liability and how wires are paid for."
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Its retail price work finds financing explains only a minority of the IOU-public price gap."
+  - name: North Carolina Clean Energy Technology Center
+    kind: organization
+    aliases: [NCCETC]
+    note: "Tracks state affordability actions, and wrote that Pennsylvania passed ROE rules that are not law."
+
+  # Benchmarks
+  - name: 10-Year Treasury Constant Maturity
+    kind: market
+    aliases: [10-year Treasury, DGS10]
+    note: "Was 4.98% on Oct. 29, 2026, and is the benchmark in Pennsylvania's formula."
+  - name: Moody's Seasoned Baa Corporate Yield
+    kind: market
+    aliases: [Baa yield, Moody's Baa]
+    note: "Averaged 6.47% in September 2026."
+  - name: EEI Index
+    kind: market
+    aliases: [EEI Stock Index]
+    note: "37 IOUs with over $1.1T of market cap at Dec. 31, 2025."
+  - name: Utilities Select Sector SPDR Fund
+    kind: market
+    aliases: [XLU]
+    note: "Returned 3.9% year to date through October 2026 against 11.7% for SPY."
+
+  # Laws and cases
+  - name: Federal Power Act
+    kind: law
+    aliases: [FPA]
+    note: "Requires just and reasonable rates and gives FERC merger review."
+  - name: Federal Power Act Section 203
+    kind: law
+    aliases: [FPA section 203, section 203]
+    note: "Requires FERC approval for mergers and asset sales above $10 million."
+  - name: Federal Power Act Section 205
+    kind: law
+    aliases: [FPA section 205, section 205]
+    note: "How utilities file rates, and the route for New England's 11.39% request."
+  - name: Federal Power Act Section 206
+    kind: law
+    aliases: [FPA section 206, section 206]
+    note: "Two-step complaint process, with refunds limited to 15 months by default."
+  - name: Federal Power Act Section 219
+    kind: law
+    aliases: [FPA section 219, section 219]
+    note: "Directed FERC in 2005 to create transmission incentives."
+  - name: Public Utility Holding Company Act of 2005
+    kind: law
+    aliases: [PUHCA 2005]
+    note: "Gives FERC access to holding company books and records."
+  - name: Bluefield Water Works v. Public Service Commission
+    kind: law
+    aliases: [Bluefield]
+    note: "1923 case setting the comparable-return test."
+  - name: Federal Power Commission v. Hope Natural Gas
+    kind: law
+    aliases: [Hope Natural Gas, Hope decision]
+    note: "1944 case holding that the result of a rate order is what counts."
+  - name: Duquesne Light v. Barasch
+    kind: law
+    aliases: [Duquesne]
+    note: "1989 case holding that no single ratemaking method is constitutionally required."
+    no_autolink: [Duquesne]
+  - name: Emera Maine v. FERC
+    kind: law
+    aliases: [Emera Maine]
+    note: "2017 case requiring FERC to find the existing rate unjust before replacing it."
+  - name: MISO Transmission Owners v. FERC
+    kind: law
+    aliases: [MISO Transmission Owners]
+    note: "2022 ruling vacated FERC's risk-premium reversal, and a June 5, 2026 ruling let 9.98% stand."
+  - name: FERC Opinion 569
+    kind: law
+    aliases: [Opinion 569, Opinion 569-A]
+    note: "Reset MISO transmission ROE methodology, and was vacated in 2022."
+  - name: California Assembly Bill 1054
+    kind: law
+    aliases: [AB 1054]
+    note: "Created the Wildfire Fund and the 20% equity rate base cap in 2019."
+  - name: California Senate Bill 254
+    kind: law
+    aliases: [SB 254]
+    note: "Signed Sept. 19, 2025, adding about $18B and barring equity returns on the first $6B of mitigation capex."
+  - name: California Senate Bill 492
+    kind: law
+    aliases: [SB 492]
+    note: "Vehicle for Newsom's failed liability proposal in 2026."
+  - name: Pennsylvania House Bill 1667
+    kind: law
+    aliases: [H.B. 1667, HB 1667]
+    note: "Would set default ROE at the 10-year Treasury plus 2%. In Senate Rules since Oct. 19, 2026, and not law."
+  - name: Pennsylvania House Bill 2224
+    kind: law
+    aliases: [H.B. 2224, HB 2224]
+    note: "Earlier version of the same design, passed the House 202-0 in June 2026."
+  - name: Michigan Senate Bill 768
+    kind: law
+    aliases: [SB 768]
+    note: "Would extend the minimum gap between rate cases to three years. Still in committee."
+  - name: Tennessee Valley Authority Act
+    kind: law
+    aliases: [TVA Act]
+    note: "Sets TVA's $30B bond cap and its duty to charge rates covering its costs."
+  - name: Internal Revenue Code Section 168
+    kind: law
+    aliases: [IRC section 168]
+    note: "Contains the utility normalization rules and the bonus depreciation exclusion."
+  - name: Turkish Electricity Market Law 6446
+    kind: law
+    aliases: [Law 6446]
+    note: "Reserves transmission to TEİAŞ and frames EPDK's tariff powers."
+
+  # Events
+  - name: Eaton Fire
+    kind: event
+    aliases: [2025 Eaton Fire]
+    note: "January 2025 Los Angeles fire killing 19, with SCE saying its equipment was likely associated with ignition."
+  - name: Palisades Fire
+    kind: event
+    aliases: [2025 Palisades Fire]
+    note: "January 2025 Los Angeles fire, part of the $20.4B of claims by October 2025."
+  - name: Marshall Fire
+    kind: event
+    aliases: [2021 Marshall Fire]
+    note: "Colorado fire that Xcel settled for $640M with no customer funds."
+  - name: Smokehouse Creek Fire
+    kind: event
+    aliases: [2024 Smokehouse Creek Fire]
+    note: "Texas fire with $410M settled and Texas AG litigation into 2027."
+  - name: 2023 Maui Wildfires
+    kind: event
+    aliases: [Lahaina fire, Maui fire]
+    note: "Led to a $4B settlement, about $2B of it Hawaiian Electric's."
+  - name: NextEra-Dominion Merger
+    kind: event
+    aliases: [Dominion-NextEra merger]
+    note: "$66.8B all-stock deal, with a Virginia hearing from Nov. 17, 2026."
+  - name: Blackstone-TXNM Acquisition
+    kind: event
+    aliases: [Blackstone TXNM deal]
+    note: "Announced May 19, 2025, with New Mexico's DOJ questioning its financing."
+  - name: AES Take-Private
+    kind: event
+    aliases: [AES buyout]
+    note: "Holders approved June 26, 2026, with FERC and state reviews pending."
+  - name: Black Hills-NorthWestern Merger
+    kind: event
+    aliases: [Bright Horizon Energy merger]
+    note: "All-stock merger with Montana approval the last gate in the sources found."
+  - name: 2026 PG&E Strategic Review
+    kind: event
+    aliases: [PG&E strategic review]
+    note: "Launched Sept. 2, 2026 with a $2B cut to 2027 capex and a possible gas separation."
+  - name: New England Transmission ROE Order
+    kind: event
+    aliases: [New England ROE order]
+    note: "FERC's Mar. 19, 2026 cut to 9.57% after 15 years, with about $1.5B of refunds."
+  - name: PECO Rate Case Withdrawal
+    kind: event
+    aliases: [PECO withdrawal]
+    note: "April 2026 retreat that Fitch cited as a sign of resistance to rate increases."
+  - name: Vogtle Units 3 and 4 Completion
+    kind: event
+    aliases: [Vogtle 3 and 4]
+    note: "Cost went from $14B to about $37B, the main exhibit in the CWIP debate."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "January 2026 storm that fed Dominion's $922M fuel securitization."
+    no_autolink: [Fern]
+
+  # People
+  - name: Patti Poppe
+    kind: person
+    aliases: [Poppe]
+    note: "PG&E CEO, who says sub-investment-grade debt will cost customers an extra $4B of interest."
+  - name: Pedro Pizarro
+    kind: person
+    aliases: [Pizarro]
+    note: "Edison International CEO, who named Nov. 15, 2026 as the bill deadline."
+  - name: Abigail Spanberger
+    kind: person
+    aliases: [Spanberger]
+    note: "Virginia governor seeking a six-year freeze, $29 a month and 60% debt."
+  - name: Josh Shapiro
+    kind: person
+    aliases: [Gov. Shapiro]
+    note: "Pennsylvania governor who told utilities in April 2026 to justify ROE competitively."
+  - name: Mikie Sherrill
+    kind: person
+    aliases: [Gov. Sherrill]
+    note: "New Jersey governor whose first order launched the BPU business model review."
+  - name: Gavin Newsom
+    kind: person
+    aliases: [Newsom]
+    note: "California governor whose liability proposal failed in September 2026."
+  - name: Dan Scripps
+    kind: person
+    aliases: [Scripps]
+    note: "Michigan PSC chair backing PBR and SB 768."
+    no_autolink: [Scripps]
+  - name: Karl Dunkle Werner
+    kind: person
+    aliases: [Dunkle Werner]
+    note: "Co-author of the leading test of excess utility returns."
+  - name: Stephen Jarvis
+    kind: person
+    aliases: [Jarvis]
+    note: "Co-author of the $7B a year excess cost estimate."
+    no_autolink: [Jarvis]

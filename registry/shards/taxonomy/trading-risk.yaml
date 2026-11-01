@@ -4,8 +4,6 @@
 # spelling, so a merge by name collapses them instead of forking them. Congestion Revenue Right
 # and Transmission Congestion Contract stay separate from Financial Transmission Right here,
 # although some shards list them as its aliases, because who funds each one differs by market.
-# Shape Risk stays separate from Covariance Risk, which lists it as an alias, because shape covers
-# any profile mismatch and covariance only the case where volume and price move against the owner.
 # Capture price lives under Market Value of Renewable Generation and Value Factor elsewhere.
 
 concepts:
@@ -242,9 +240,12 @@ concepts:
     definition: "A financial day-ahead position in an ERCOT ancillary service that closes at the real-time reserve price."
 
   # Basis, shape and volume
-  - name: Electricity Basis Risk
-    aliases: [basis risk, basis exposure, hub-to-node basis, hub to node basis, power basis, nodal basis, node-to-hub basis]
-    definition: "The risk that a node's price moves differently from the hub a hedge settles on, a gap made up of congestion and marginal losses."
+  - name: Basis Risk
+    aliases: [basis exposure]
+    definition: "The risk that the price at a physical location moves differently from the price at the hedge's settlement point."
+  - name: Hub-to-Node Basis
+    aliases: [hub to node basis, power basis, nodal basis, node-to-hub basis]
+    definition: "A node's LMP minus a hub's LMP, made up of congestion and marginal losses."
   - name: Shape Risk
     aliases: [profile risk, shape exposure]
     definition: "The mismatch between a hedge's fixed hourly profile and the real hourly profile of output or load."
