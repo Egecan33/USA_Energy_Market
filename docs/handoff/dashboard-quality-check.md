@@ -1,6 +1,6 @@
 # Dashboard browser checks — 2026-11-02
 
-Built with `uv run kb dashboard build`: the populated build stays below 16,000,000 bytes in
+Built with `uv run kb dashboard build`: the populated build respects the 16,000,000-byte limit in
 `docs/dashboard.md`. This check covers the existing Turkish dashboard; the language switch
 and English lessons remain open tasks.
 
@@ -26,6 +26,12 @@ offline. No external server was used.
 - Opened search with Command-K, searched PJM (25 results), and closed it with Escape.
 - Changed the first generator's offer in the three-bus LMP calculator from 20 to 25; its
   displayed calculation changed through the normal input control.
+- Used ArrowRight on the market map to move focus from Washington to Idaho, then Enter to
+  open the Northwest profile. Source references render as safe external links with human
+  titles; the Alaska source-link check preserved the full URL and `noopener noreferrer`.
+- After refreshing the capacity-adequacy lesson from the newly mined paper, checked it at all
+  three widths in both themes: the source-version qualification is visible, five quiz
+  questions remain, and there are no page-overflow or KaTeX errors.
 - Visually inspected the desktop course map screenshot. Its control-room layout, lesson
   breakers, legend and reading order match the design document.
 
@@ -46,7 +52,7 @@ above was rerun after the CSS fix. All 71 lessons remain drafts (`taslak`), pend
 promised primary-source audits.
 
 Adding the new content reached the page-size cap. The builder explicitly reports the evidence
-subset retained in the offline page (6,388 of 6,509 at this build); the underlying evidence stays
+subset retained in the offline page (6,366 of 6,524 at the post-mining build); the underlying evidence stays
 in the repository and the UI shows the total and displayed counts. This is the cap specified
 in the design, not a deletion from the knowledge base.
 

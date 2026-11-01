@@ -141,9 +141,18 @@ that status promises.
 
 ## Progress
 
-Last updated 2026-11-02 00:45 +03. The owner's weekly usage reached 90%, so agent work stopped
-after the batches below and resumes when the limit resets. ASR is local, costs no usage and
-keeps running.
+Last updated 2026-11-02. Work resumed with the selection scoring/cross-post rework already
+applied. Sponsor-text failures and two real-feed review findings are fixed; 3,633 tests passed here and in a clean
+clone with a fresh environment. Selection was refreshed to 1,005 episodes / 599.9 hours across
+81 shows (715 core, 290 extended). EPTR report recovered and completed; its replayable 205
+arithmetic/solver checks passed independently. Market profiles and data atlas are complete;
+348 populated route/layout/theme checks pass. The first document is mined and its evidence
+has refreshed `muzayedesiz-yeterlilik`, with its historical version and model limits explicit.
+ASR was verified live as PID 72679; it retains its old in-memory queue until it finishes or
+is restarted. Existing report edits and ASR outputs are preserved. Following the recorded
+publishing instruction below, selection fix `ac0e6dc`, report `883c6bf` and alias repairs
+`e37c14c` were pushed to main as Egecan33. Dashboard `6223822` and ingestion `ce74970`
+are also pushed; CI is green at `ce74970`. Lesson refresh `06fc82c` is ready locally.
 
 Live numbers: the board at the top of `README.md`, plus `kb transcripts status`, `kb asr status`,
 `kb papers status` and `kb mined todo`.
@@ -154,24 +163,31 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working, CI green. Corrections on all tiers, `kb asr run --shard`, `kb transcripts recorrect` and `kb registry merge` came after the last independent review | Run "Review a change" |
+| `kb` software | Working; remote CI green at `ce74970`, including 3,633 tests and vault lint. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
-| Transcripts | Selection covers 892 episodes, all from core shows. Ready-made transcripts are fetched, and ASR is working through the rest | Rerun `caffeinate -i uv run kb asr run` if it stopped; it is safe to kill and rerun. Then `kb transcripts recorrect` |
-| Selection | The rework of scoring and cross-post rules stopped halfway, with 3 failing tests in `tests/test_selection.py` on sponsor text. It is not committed: the diff is `docs/handoff/selection-wip.patch` | `git apply` the patch, finish it, then rerun `kb select run` so extended shows get in, then `kb transcripts fetch` and ASR |
+| Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | After the existing ASR run finishes, run `caffeinate -i uv run kb asr run` to cover the new queue. Then `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
+| Selection | Complete and published in `ac0e6dc`: ranking/cross-post rework and sponsor fixes pass 3,633 tests here and in a fresh clone. Independent real-feed review findings fixed and rechecked; refreshed selection includes 290 extended-show episodes. Historical patch: `docs/handoff/selection-wip.patch`; do not reapply | Rerun selection when registries or relevance terms change |
 | Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
-| Document mining | Not started | Same prompt with `--kind doc`. On limited usage mine `seminal` and `core` documents first |
-| EPTR report | `data/reports/EPTR benzeri ABD veri sistemleri.md`, systems part written, calculations part in progress | Confirm the `<!-- HESAPLAMALAR -->` marker is gone. Then add an English version as a field guide |
-| Dashboard | `kb dashboard build` works. 71 Turkish lessons, all `taslak`, and 13 calculators with passing node tests are in `dashboard/content/lessons/` and `dashboard/labs/`. The end-to-end browser check was stopped before it ran, and some front-end copy still says Türkiye piyasası (`dashboard/app/30-map.js`, `34-piyasalar.js`, `40-nasil.js`). Design: `docs/dashboard.md` | Fix that copy, run the Quality Bar in a browser, then "Add the language switch" and "Translate a lesson" |
-| Vault notes | Not started: concepts, markets, actors, insights, playbooks, maps | `kb render run`, `kb stubs run --from-mined`, `kb link run`, then "Write a concept note" |
-| Final checks | Not started | Phase 7 of `docs/plans/2026-11-01-build.md` |
+| Document mining | First seminal source complete and integrated: `joskow2007reliability`, 15 findings and 7 mental models; all 121 extractions validate. Supplied text is May 2004 NBER WP10472, not the final 2007 article. Render/stubs/link/search/stats done; one capacity lesson refreshed without changing its examples or quizzes | Mine more `seminal`/`core` documents with "Mine a source". Use "Refresh a lesson from evidence" for relevant non-redundant findings |
+| EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
+| Dashboard | Turkish foundation published: 71 draft lessons, 13 calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 507 node tests and 348 populated browser combinations pass; refreshed capacity lesson also checked in six layouts. Source links clickable, mobile facts stacked. See `docs/handoff/dashboard-quality-check.md`. Build stays under 16,000,000 bytes with explicit evidence cap | Push lesson refresh and documentation, then "Add the language switch" and "Translate a lesson" |
+| Vault notes | Pipeline refreshed: 6,918 notes indexed (41,411 search rows), 2,921 links added. Five alias collisions fixed. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
+| Final checks | ruff passes; 3,633 tests pass here and in a fresh clone; all 121 mined sources validate; vault lint has 0 errors. Remote CI green at `ce74970`. Report replay: 205/205 checks | Verify the final documentation/lesson push on Actions. English language support, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
 
 Known problems found while mining and writing lessons:
 
-- Columbia Energy Exchange transcripts have false times. The publisher VTT parser stored cue
-  numbers as seconds, so a 55-minute episode spans about 3 minutes and its block times mean
-  nothing. Quotes still match. Fix `src/kb/transcripts/parsers.py`, then re-fetch and re-mine them.
+- CI on old `215b13c` failed because transcript tests passed `keyword_total` while the committed
+  `ScoredEpisode` lacked it. Published fix `ac0e6dc` resolves that; its CI reached vault lint,
+  which found five pre-existing alias collisions. Published `e37c14c` fixes those too. Check the
+  latest Actions run before calling a newer revision green. CI is verified green at `ce74970`;
+  full current tests also pass here and in a clone.
+- Columbia Energy Exchange timing: the parser defect was not reproduced. Three publisher VTT/SRT
+  files themselves encode one second per paragraph; parsed and stored timings match. Of 32 stored
+  transcripts, 27 end before 300 seconds (review candidates), including 11 mined sources. Re-fetching
+  unchanged files cannot fix this. See `docs/handoff/columbia-timestamp-audit.md`; obtain accurate
+  alignment or mark times unusable, then migrate citations/re-mine. Do not invent audio timestamps.
 - Some Volts transcripts are only the free preview and stop mid-episode, for example
   `volts-2026-10-30-the-climate-case-against-ai-data`.
 - Packet metadata can name the wrong host when a show has an interim host. Mining agents corrected
@@ -186,6 +202,23 @@ Known problems found while mining and writing lessons:
 ## Task Prompts
 
 Give one agent one item. Each prompt stands alone with this file.
+
+### Repair selection
+
+> Continue the existing changes in `src/kb/selection.py` and `tests/test_selection.py`; do not
+> reapply `docs/handoff/selection-wip.patch`. Reproduce and fix sponsor detection that removes
+> ordinary prose, crosses sentence boundaries, or mistakes a short opening hook for show notes.
+> Preserve the ranking and cross-post behavior covered by the tests. Run the selection tests,
+> the full required checks, and validate code in a fresh environment. Check live ASR before
+> running `kb select run`, then fetch transcripts and resume ASR as appropriate. Update Progress.
+
+### Recover EPTR report
+
+> Recover or finish the EPTR/eptr2 report Claude was preparing. Inspect the draft at
+> `data/reports/EPTR benzeri ABD veri sistemleri.md`, its git history, and the research notes
+> under `data/research_notes/EPTR benzeri ABD veri sistemleri/`. Preserve existing additions,
+> audit calculation coverage before removing `<!-- HESAPLAMALAR -->`, verify worked arithmetic
+> in code, and retain citations and evidence limits. Report the recovered path and any gaps.
 
 ### Mine a source
 
@@ -221,6 +254,24 @@ Give one agent one item. Each prompt stands alone with this file.
 > Move the current lessons to `dashboard/content/lessons/tr/`. English is the default and Turkish
 > is the option. Then update the sentence about lesson language in `README.md`.
 
+### Write dashboard market profiles
+
+> Populate `dashboard/content/markets.yaml` following `docs/dashboard.md` and
+> `dashboard/app/34-piyasalar.js`: seven ISO/RTO profiles and appropriate non-RTO regions.
+> Use cited primary sources and checked field-guide/research evidence for schematic state
+> lists, mechanisms and dated facts. Distinguish balancing-area membership from WEIM/EDAM
+> participation. Make dates, source URLs and partial-state coverage visible. Use real guide IDs.
+> Validate YAML, build, and check the map and profiles at the required browser widths/themes.
+
+### Write the data atlas
+
+> Populate `dashboard/content/atlas.yaml` following `docs/dashboard.md`, its loader and
+> `dashboard/app/35-veri.js`. Use the recovered EPTR report and checked systems notes for
+> practical data-system cards and an EPTR-to-US field crosswalk. Cite sources in card bodies,
+> date access/auth findings, and distinguish exact, approximate and absent public equivalents.
+> Do not treat private schedules as public KGUP equivalents. Validate referenced system IDs,
+> build, and check the atlas and cards in a browser.
+
 ### Translate a lesson
 
 > Write `dashboard/content/lessons/en/<id>.md` from `dashboard/content/lessons/tr/<id>.md`, in
@@ -228,6 +279,16 @@ Give one agent one item. Each prompt stands alone with this file.
 > are in English, and use the wording of the source for US terms. Formulas, numbers, sources and
 > quiz answers stay identical. Add English titles to `tracks.yaml` as `title`, and keep the
 > Turkish ones as `title_tr`.
+
+### Refresh a lesson from evidence
+
+> After a podcast or document mining batch passes validation, find affected lessons through
+> `tracks.yaml`, canonical concepts, and `kb evidence query`. Read the cited source in context
+> before changing a lesson. Add useful new evidence with citations and dates, keep disagreement
+> visible, and update `updated`/`as_of` when supported. Recompute changed examples in code and
+> keep formulas, units, quizzes and linked calculators consistent. Preserve a lesson's draft
+> status unless its key claims have actually passed primary-source checks. Update both language
+> versions when present, rebuild the dashboard, and run the relevant checks.
 
 ### Write a concept note
 
@@ -253,3 +314,82 @@ Give one agent one item. Each prompt stands alone with this file.
 > Review the named change for correctness bugs. Read the code in full, run things, and report only
 > what you reproduced. Check for a fix that fails on real input, a test that proves nothing, and
 > stored text that no longer matches what the quote gate reads.
+
+
+<claude-mem-context>
+# Memory Context
+
+# [USA_Energy_Market] recent context, 2026-11-02 1:24am GMT+3
+
+Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
+Format: ID TIME TYPE TITLE
+Fetch details: get_observations([IDs]) | Search: mem-search skill
+
+Stats: 50 obs (19,162t read) | 9,978,429t work | 100% savings
+
+### Nov 1, 2026
+S5490 Build a USA energy market knowledge base: research papers, podcast transcripts, summaries, Obsidian network, and agents documentation (Nov 1 at 6:41 PM)
+S5484 USA Energy Market Knowledge Base: Deep research on energy podcasts, academic sources, and Obsidian vault setup for episodic mining and knowledge synthesis (Nov 1 at 6:41 PM)
+32018 11:53p 🟣 Created us_lesson.py: US-only worked examples for ortak-optimizasyon (energy market joint optimization)
+32019 " ✅ Curriculum rewrite: Dropped Turkish-framing from dashboard content, shifted to US-only curriculum
+32034 11:59p ⚖️ Goal set: USA energy market knowledge base in Obsidian
+32038 " 🔵 SPP Uninstructed Resource Deviation charge is closest US analogue to KÜPST
+32039 " 🔵 MISO Failure to Follow Dispatch requires four consecutive bad intervals before penalties apply
+32040 " 🔵 NYISO and PJM/ISO-NE deviation tests are cliffs, not deductibles
+32041 " 🔵 CAISO and Western EIM deviation penalties traced through BPA workshop files
+32042 " ✅ VRR lab supply slider range now scales with reliability requirement
+32043 " 🔵 PJM VRR FRR subtraction may be missing from the 2029/30 RTO reliability requirement
+32044 " 🔵 DOE 202(c) coal-plant orders limited by D.C. Circuit Campbell ruling
+32045 " 🔵 ERCOT large-load queue reported at 474 GW, mostly data centers
+32046 " 🔵 US crude output reached record 14 MMb/d and gas data sources were checked
+32047 " 🔵 Lesson files in dashboard reference research notes via tracks.yaml
+32048 " 🔵 Worked example for LMP-with-uplift lab verified in node and Python
+### Nov 2, 2026
+32051 12:00a 🔴 VRR lab formula labels now match collar state
+32052 " ⚖️ US calculator tests drop Turkish KÜPST and TL comparisons
+32053 " 🔵 Fast-start lab passes 47 tests and 15,554 brute-force dispatch checks
+32054 " 🔵 MISO published ex-post shortage example reproduces exactly under HiGHS
+32055 " 🔵 TGP tariff Article X penalty amounts confirmed from filed tariff
+32056 " 🔵 Verification note 18 corrections for heating oil heat content and FERC interest rate
+32057 " 🟣 New US lessons written: pricing run, SCUC/SCED, reserve demand curves, RPM demand curve
+32058 " 🔵 Dashboard browser test found an undefined FX reference on several pages
+32059 " 🔵 NYISO data hosts moved to prod.nysdi.com
+32060 " 🔵 Battery and PJM interconnection figures from Modo Energy
+32065 12:03a 🟣 ppa-sekil lab: interactive VPPA pricing calculator
+32066 " 🟣 lng-netback.md: new lesson on LNG pricing and shipping economics
+32067 " 🔵 Podcast transcripts on US energy infrastructure: turbine supply, transmission bottlenecks, LNG, and Brazilian elections
+32078 12:09a ⚖️ USA energy market knowledge base goal set via /goal
+32080 " 🔵 PJM 2026/27 FTR round results reconcile at the row level, but not against dual-based revenue
+32081 " 🔵 EIA-930 CAISO Demand appears to include battery charging, distorting CAISO balance and forecast error
+32082 " 🔵 BPA transmission data files have fall-back-day and layout traps
+32083 " 🔵 CAISO OASIS API pacing and silent-failure modes documented
+32084 " 🔵 Western non-market hub liquidity measured from ICE/EIA wholesale file
+32085 " 🟣 Spark-spread lab test suite added with expected values from research notes
+32086 " 🔵 Lab formula lines overflow on 390px mobile width
+32087 " 🔵 Permitting and transmission policy terms mapped across taxonomy
+32088 " ⚖️ Mining guide sets the extraction contract and quote rules for podcast episodes
+32090 12:14a 🟣 Turkish-language settlement timeline lesson with comprehensive ISO comparison
+32091 " 🟣 Episode mining for David Energy plug-in battery retail model and Rob Connors capital cycle analysis
+32092 " 🟣 Comprehensive Python financial modeling module for energy derivatives and clearing mechanics
+32094 12:19a 🟣 Energy settlement lesson with multi-ISO framework implemented
+32095 " 🔵 Energy Capital podcast transcript on Texas transmission competition harvested
+32096 " 🔵 Columbia Energy Exchange episode on structural electricity price drivers mined
+32098 12:21a 🟣 Podcast Transcript Mining and Structured Knowledge Extraction Schema
+32099 " 🔵 Energy Domain Taxonomy with 20 Pillars and Canonical Concept Registry
+32100 " 🔵 Quality Issues Detected in Podcast Mining: Unvalidated Claims and Guest Name Inconsistencies
+32101 " 🔵 Podcast Transcript: Jessica Uhl on Energy System Transitions, Shell LNG, and Policy Uncertainty
+32102 12:23a 🟣 Podcast episode mining infrastructure for energy market knowledge capture
+32103 " 🔵 Mental models and frameworks for energy market analysis emerging from podcast mining
+32105 12:24a 🟣 Podcast episode knowledge mining for USA energy market
+S5492 Continued building comprehensive USA energy market knowledge base: completed LMP file validation lesson and structured podcast episode archive as part of larger knowledge mining project (71 lessons, 13 calculators already complete) (Nov 2 at 12:25 AM)
+**Investigated**: Examined LMP (Locational Marginal Price) validation methodology across 7 US ISOs (MISO, ISO-NE, PJM, SPP, NYISO, ERCOT, CAISO); studied structured knowledge capture from Volts podcast episode on utility-owned distributed battery procurement; documented how electricity settlement procedures map to data validation; explored Xcel Energy's Capacity*Connect case study as test case for rate-regulation models
+
+**Learned**: LMP files carry internal validation signatures: component-sum checks, uniform energy components within settlement periods, time-zone consistency, and settlement-version tracking distinguish operator errors from file-format issues. Podcast knowledge capture requires dual-layer metadata: speaker confidence levels for numeric claims, explicit disagreements between guests to flag unresolved debates, and open research questions linked back to claims that need regulatory-filing verification. Fixed-cost spreading mechanics in electricity markets hinge on coincident-peak siting of storage assets and assumption of load-growth contractual certainty (e.g., data-center power purchase agreements). Mental models (constraint-based siting, funding-determines-ownership, U-curve of market structures) are reusable across different episodes and policy contexts.
+
+**Completed**: lmp-dogrulama.md lesson: 35,271 bytes, 8 validation tests with worked examples on live 2026-10 and 2026-11 ISO-NE and MISO data, 28 sources with section-level references, 5 quiz questions, 79 LaTeX formulas (all KaTeX-validated), cross-references verified to MISO BPM-002, ISO-NE Market Rule 1, PJM Manual 6, FERC Order 825. volts-2026-05-20 episode archive: 30 claims (fact/mechanism/number/opinion mix with confidence levels), 25 metrics with dates and regions, 8 mental models, 4 predictions, 12 disagreements, 35 concepts, 3 new concept definitions, 7 open research questions for verification against regulatory filings. Combined, these artifacts integrate methodological rigor (how to validate data) with policy-debate capture (what experts disagree on and why)
+
+**Next Steps**: Complete one remaining mining branch (podcast transcript processing pipeline not yet finalized); implement EPTR report calculation section (appears to be energy market pricing/settlement calculation module). These are the final components of a 71-lesson, 13-calculator knowledge base on USA energy markets
+
+
+Access 9978k tokens of past work via get_observations([IDs]) or mem-search skill.
+</claude-mem-context>
