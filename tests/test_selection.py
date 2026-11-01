@@ -57,9 +57,17 @@ def make_terms(*pairs):
     return RelevanceTerms(terms=[RelevanceTerm(term=term, weight=weight) for term, weight in pairs])
 
 
-def keyword_score(terms, title="A chat", description=""):
+def scored(terms, title="A chat", description=""):
     episode = make_episode(title=title, description=description)
-    return score_episode(episode, make_show(), terms, TODAY).keyword_score
+    return score_episode(episode, make_show(), terms, TODAY)
+
+
+def keyword_score(terms, title="A chat", description=""):
+    return scored(terms, title, description).keyword_score
+
+
+def keyword_total(terms, title="A chat", description=""):
+    return scored(terms, title, description).keyword_total
 
 
 @pytest.mark.parametrize(("tier", "expected"), [("core", 3.0), ("extended", 1.5), ("watch", 0.5)])
@@ -89,13 +97,46 @@ def test_title_hit_is_worth_three_description_hits():
     assert keyword_score(terms, description="PJM prices") == 1.5
 
 
-def test_keyword_score_sums_terms_across_title_and_description():
-    terms = make_terms(("PJM", 1.0), ("FERC", 0.5), ("ERCOT", 2.0))
-    assert keyword_score(terms, title="PJM prices", description="FERC order") == 3.5
+def test_each_further_hit_counts_for_less_than_the_one_before():
+    terms = make_terms(("PJM", 2.0), ("FERC", 2.0), ("ERCOT", 2.0))
+    assert keyword_score(terms, description="PJM") == 2.0
+    assert keyword_score(terms, description="PJM, FERC") == pytest.approx(2.0 + 1.3)
+    assert keyword_score(terms, description="PJM, FERC, ERCOT") == pytest.approx(2.0 + 1.3 + 0.845)
+
+
+def test_hits_across_title_and_description_rank_together_with_the_strongest_first():
+    terms = make_terms(("FERC", 0.5), ("PJM", 1.0), ("ERCOT", 2.0))
+    assert keyword_score(terms, title="PJM prices", description="FERC order") == pytest.approx(
+        3.0 + 0.5 * 0.65
+    )
+    assert keyword_score(terms, title="FERC order", description="ERCOT, PJM") == pytest.approx(
+        2.0 + 1.5 * 0.65 + 1.0 * 0.65**2
+    )
+
+
+def test_the_order_of_the_registry_does_not_change_a_score():
+    pairs = [("PJM", 2.0), ("FERC", 1.0), ("ERCOT", 0.5)]
+    orders = (make_terms(*order) for order in permutations(pairs))
+    assert len({keyword_score(terms, description="PJM, FERC, ERCOT") for terms in orders}) == 1
 
 
 def test_a_term_in_both_fields_scores_in_each():
-    assert keyword_score(make_terms(("PJM", 1.0)), title="PJM", description="PJM") == 4.0
+    terms = make_terms(("PJM", 1.0))
+    assert keyword_score(terms, title="PJM", description="PJM") == pytest.approx(3.0 + 0.65)
+
+
+def test_more_hits_score_higher_where_a_flat_sum_would_have_met_the_cap():
+    # Five hits at 2.0 reach 10, so a flat sum could not tell any of these apart.
+    words = ["PJM", "ERCOT", "FERC", "MISO", "CAISO", "NYISO", "SPP", "NERC"]
+    terms = make_terms(*((word, 2.0) for word in words))
+    scores = [keyword_score(terms, description=" ".join(words[:count])) for count in range(5, 9)]
+    assert scores == sorted(set(scores))
+    assert scores[-1] < 10
+
+
+def test_the_total_counts_every_hit_in_full():
+    terms = make_terms(("PJM", 1.0), ("FERC", 1.0), ("ERCOT", 1.0))
+    assert keyword_total(terms, title="PJM", description="FERC, ERCOT") == 5.0
 
 
 def test_repeating_a_term_within_a_field_does_not_raise_the_score():
@@ -110,11 +151,11 @@ def test_aliases_of_one_term_count_once():
 
 
 def test_keyword_score_is_capped_at_ten_within_the_total():
-    terms = make_terms(("PJM", 2.0), ("FERC", 2.0))
-    episode = make_episode(title="PJM and FERC")
-    scored = score_episode(episode, make_show(tier="core"), terms, TODAY)
-    assert scored.keyword_score == 10
-    assert scored.score == 13.0
+    terms = make_terms(("PJM", 2.0), ("FERC", 2.0), ("ERCOT", 2.0))
+    episode = make_episode(title="PJM, FERC and ERCOT")
+    result = score_episode(episode, make_show(tier="core"), terms, TODAY)
+    assert result.keyword_score == 10
+    assert result.score == 13.0
 
 
 @pytest.mark.parametrize(
@@ -203,7 +244,7 @@ def test_text_between_inequality_signs_in_stored_show_notes_is_scored():
     episode = stored_by_feeds("<title>A chat</title>", INEQUALITY_NOTES)
     assert "We cover ERCOT" in episode.description
     terms = make_terms(("ERCOT", 1.0), ("FERC", 2.0))
-    assert score_episode(episode, make_show(), terms, TODAY).keyword_score == 3.0
+    assert score_episode(episode, make_show(), terms, TODAY).keyword_total == 3.0
 
 
 def test_a_filtered_show_keeps_show_notes_with_inequality_signs():
@@ -460,6 +501,13 @@ def test_filtered_show_needs_a_keyword_score_of_three(weight, kept):
     assert select([episode], shows, make_terms(("PJM", weight))) == (["ep"] if kept else [])
 
 
+def test_a_filtered_show_counts_every_hit_in_full():
+    # Diminishing returns rank episodes. Whether an episode is on topic at all is a plain sum.
+    episode = make_episode(description="PJM, FERC, ERCOT")
+    terms = make_terms(("PJM", 1.0), ("FERC", 1.0), ("ERCOT", 1.0))
+    assert select([episode], [make_show(relevance_filter=True)], terms) == ["ep"]
+
+
 def test_unfiltered_show_keeps_an_episode_with_no_keywords():
     assert select([make_episode()], [make_show()], make_terms(("PJM", 1.0))) == ["ep"]
 
@@ -480,12 +528,13 @@ def test_an_episode_from_a_show_outside_the_registry_is_skipped():
 CROSS_POST_SHOWS = [make_show("core", "core"), make_show("watch", "watch")]
 
 
-def cross_post_pair(core_title, watch_title, gap_days=3):
+def cross_post_pair(core_title, watch_title, gap_days=3, core_sec=3600, watch_sec=3600):
     """One episode on a core show and a watch show. Tier makes the core copy score higher."""
     published = date(2024, 3, 1)
+    watch_date = published + timedelta(gap_days)
     return [
-        make_episode("watch-copy", "watch", watch_title, on=published + timedelta(gap_days)),
-        make_episode("core-copy", "core", core_title, on=published),
+        make_episode("watch-copy", "watch", watch_title, on=watch_date, duration_sec=watch_sec),
+        make_episode("core-copy", "core", core_title, on=published, duration_sec=core_sec),
     ]
 
 
@@ -578,58 +627,196 @@ def test_the_similarity_line_sits_at_ninety_two(core_title, watch_title, expecte
     assert select(cross_post_pair(core_title, watch_title), CROSS_POST_SHOWS) == expected
 
 
-@pytest.mark.parametrize(
-    ("gap_days", "expected"),
-    [
-        (14, ["core-copy"]),
-        (-14, ["core-copy"]),
-        (15, ["core-copy", "watch-copy"]),
-        (-15, ["core-copy", "watch-copy"]),
-    ],
+SIMILAR_TITLE_PAIR = (  # token_set_ratio 94.9
+    "How Data Centers Are Reshaping the PJM Power Market",
+    "How Data Centers Are Reshaping PJM Power Markets",
 )
-def test_cross_posts_must_fall_within_fourteen_days(gap_days, expected):
-    episodes = cross_post_pair("Grid news", "Grid news", gap_days)
+
+
+@pytest.mark.parametrize(
+    ("core_title", "watch_title"), [("Grid news", "Grid news"), SIMILAR_TITLE_PAIR]
+)
+@pytest.mark.parametrize(
+    ("gap_days", "merged"), [(14, True), (-14, True), (15, False), (-15, False)]
+)
+def test_cross_posts_must_fall_within_fourteen_days(core_title, watch_title, gap_days, merged):
+    episodes = cross_post_pair(core_title, watch_title, gap_days)
+    expected = ["core-copy"] if merged else ["core-copy", "watch-copy"]
     assert select(episodes, CROSS_POST_SHOWS) == expected
 
 
-# The rule as specified merges these distinct episodes, and it cannot be tightened on titles alone:
-# "Jigar Shah" against "Jigar Shah on the Loan Programs Office" has the shape of a real cross-post
-# with a show prefix, like "Grid news" against "Open Circuit: Grid news". Strict, so that whichever
-# rule the owner chooses makes these tests fail until they are updated.
-OWNER_DECISION = "the specified token_set_ratio rule merges these; changing it is the owner's call"
+# Each pair is two real episodes with titles that look alike. Losing a real episode is worse than
+# transcribing a duplicate, so a similar title alone never merges anything.
+DISTINCT_EPISODES_WITH_SIMILAR_TITLES = [
+    (
+        "What the PJM capacity auction means for data centers",
+        "What the MISO capacity auction means for data centers",
+    ),
+    ("Why PJM needs new gas plants now", "Why PJM needs new nuclear plants now"),
+    (
+        "Why offshore wind is failing in New England",
+        "Why offshore wind is failing in New York",
+    ),
+    ("Jigar Shah", "Jigar Shah on the Loan Programs Office"),
+]
+UNKNOWN_SECONDS = [None, 0, 86_400]  # missing, or too broken to believe
 
 
-@pytest.mark.xfail(strict=True, reason=OWNER_DECISION)
+@pytest.mark.parametrize(("core_title", "watch_title"), DISTINCT_EPISODES_WITH_SIMILAR_TITLES)
 @pytest.mark.parametrize(
-    ("core_title", "watch_title"),
+    ("core_sec", "watch_sec"),
     [
-        (
-            "What the PJM capacity auction means for data centers",
-            "What the MISO capacity auction means for data centers",
-        ),
-        ("Why PJM needs new gas plants now", "Why PJM needs new nuclear plants now"),
-        (
-            "Why offshore wind is failing in New England",
-            "Why offshore wind is failing in New York",
-        ),
-        ("Jigar Shah", "Jigar Shah on the Loan Programs Office"),
+        (3600, 3900),
+        *((3600, unknown) for unknown in UNKNOWN_SECONDS),
+        *((unknown, 3600) for unknown in UNKNOWN_SECONDS),
+        (None, None),
     ],
 )
-def test_distinct_episodes_with_similar_titles_are_both_kept(core_title, watch_title):
-    episodes = cross_post_pair(core_title, watch_title)
+def test_similar_titles_stay_apart_unless_both_lengths_are_known_and_agree(
+    core_title, watch_title, core_sec, watch_sec
+):
+    episodes = cross_post_pair(core_title, watch_title, core_sec=core_sec, watch_sec=watch_sec)
     assert select(episodes, CROSS_POST_SHOWS) == ["core-copy", "watch-copy"]
 
 
-@pytest.mark.xfail(strict=True, reason=OWNER_DECISION)
-def test_one_short_title_does_not_remove_each_episode_containing_it():
+@pytest.mark.parametrize(("core_title", "watch_title"), DISTINCT_EPISODES_WITH_SIMILAR_TITLES)
+def test_similar_titles_of_matching_length_merge_even_when_the_episodes_differ(
+    core_title, watch_title
+):
+    # The limit of the rule: nothing here tells these apart from a real cross-post.
+    episodes = cross_post_pair(core_title, watch_title, core_sec=3600, watch_sec=3700)
+    assert select(episodes, CROSS_POST_SHOWS) == ["core-copy"]
+
+
+def three_episodes_around_one_short_title(*lengths):
     published = date(2024, 3, 1)
-    shows = [make_show("core", "core"), make_show("a", "extended"), make_show("b", "extended")]
-    episodes = [
-        make_episode("short", "core", "Transmission", on=published),
-        make_episode("permits", "a", "Transmission permitting after Loper", on=published),
-        make_episode("merchant", "b", "The merchant transmission business", on=published),
+    short, permits, merchant = lengths
+    return [
+        make_episode("short", "core", "Transmission", on=published, duration_sec=short),
+        make_episode(
+            "permits",
+            "a",
+            "Transmission permitting after Loper",
+            on=published,
+            duration_sec=permits,
+        ),
+        make_episode(
+            "merchant",
+            "b",
+            "The merchant transmission business",
+            on=published,
+            duration_sec=merchant,
+        ),
     ]
-    assert len(select(episodes, shows)) == 3
+
+
+SHORT_TITLE_SHOWS = [
+    make_show("core", "core"),
+    make_show("a", "extended"),
+    make_show("b", "extended"),
+]
+
+
+@pytest.mark.parametrize(
+    "lengths", [(1800, 2400, 3000), (None, None, None), (1800, None, 3000), (0, 86_400, 3000)]
+)
+def test_one_short_title_does_not_remove_each_episode_containing_it(lengths):
+    episodes = three_episodes_around_one_short_title(*lengths)
+    assert len(select(episodes, SHORT_TITLE_SHOWS)) == 3
+
+
+def test_a_short_title_removes_the_episodes_that_also_match_its_length():
+    # The limit of the rule again. token_set_ratio scores 100 for a title inside another title.
+    episodes = three_episodes_around_one_short_title(3600, 3600, 3700)
+    assert select(episodes, SHORT_TITLE_SHOWS) == ["short"]
+
+
+@pytest.mark.parametrize(
+    ("core_sec", "watch_sec"),
+    [
+        (None, None),
+        *((3600, unknown) for unknown in UNKNOWN_SECONDS),
+        *((unknown, 3600) for unknown in UNKNOWN_SECONDS),
+    ],
+)
+def test_equal_titles_merge_when_a_length_is_unknown(core_sec, watch_sec):
+    episodes = cross_post_pair("Grid news!", "grid news", core_sec=core_sec, watch_sec=watch_sec)
+    assert select(episodes, CROSS_POST_SHOWS) == ["core-copy"]
+
+
+def test_equal_titles_with_lengths_that_disagree_are_both_kept():
+    episodes = cross_post_pair("Data Centers", "Data Centers", core_sec=1500, watch_sec=2057)
+    assert select(episodes, CROSS_POST_SHOWS) == ["core-copy", "watch-copy"]
+
+
+@pytest.mark.parametrize(
+    ("core_title", "watch_title"), [("Grid news", "Grid news"), SIMILAR_TITLE_PAIR]
+)
+@pytest.mark.parametrize(
+    ("core_sec", "watch_sec", "merged"),
+    [
+        (600, 780, True),  # 180 seconds, which is more than 5 percent of a short episode
+        (600, 781, False),
+        (781, 600, False),
+        (7200, 7578, True),  # 5 percent of the longer length is 378.9 seconds
+        (7200, 7579, False),
+        (7579, 7200, False),
+    ],
+)
+def test_lengths_agree_within_the_larger_of_three_minutes_and_five_percent(
+    core_title, watch_title, core_sec, watch_sec, merged
+):
+    episodes = cross_post_pair(core_title, watch_title, core_sec=core_sec, watch_sec=watch_sec)
+    expected = ["core-copy"] if merged else ["core-copy", "watch-copy"]
+    assert select(episodes, CROSS_POST_SHOWS) == expected
+
+
+SHOWS_WITH_A_THIRD_NAME = [
+    *CROSS_POST_SHOWS,
+    make_show("third-show", "watch").model_copy(update={"name": "Third Show"}),
+]
+
+
+@pytest.mark.parametrize(
+    ("core_title", "watch_title"),
+    [
+        ("Grid news", "Core: Grid news"),  # the other copy's show
+        ("Watch: Grid news", "Grid news"),  # its own show
+        ("Watch - Grid news", "Core | Grid news"),  # both, however they are punctuated
+        ("Third Show: Grid news", "Grid news"),  # a registered show that carries neither copy
+    ],
+)
+def test_equal_titles_ignore_a_leading_show_name(core_title, watch_title):
+    episodes = cross_post_pair(core_title, watch_title, core_sec=None, watch_sec=None)
+    assert select(episodes, SHOWS_WITH_A_THIRD_NAME) == ["core-copy"]
+
+
+@pytest.mark.parametrize(
+    ("core_title", "watch_title"),
+    [
+        ("Watchdogs Grid news", "Grid news"),  # a longer word that opens with the name
+        ("Grid news: Watch", "Grid news"),  # the name, but not leading
+        ("Open Circuit: Grid news", "Grid news"),  # a prefix, but no registered show's name
+    ],
+)
+def test_only_a_leading_registered_show_name_is_ignored(core_title, watch_title):
+    episodes = cross_post_pair(core_title, watch_title, core_sec=None, watch_sec=None)
+    assert select(episodes, SHOWS_WITH_A_THIRD_NAME) == ["core-copy", "watch-copy"]
+
+
+def test_a_title_that_is_only_a_show_name_is_still_a_title():
+    episodes = cross_post_pair("Core", "Core", core_sec=None, watch_sec=None)
+    assert select(episodes, CROSS_POST_SHOWS) == ["core-copy"]
+
+
+def test_a_show_name_is_ignored_for_equality_and_not_for_similarity():
+    # Without its name this title is "weekly", which token_set_ratio finds inside the other.
+    shows = [
+        *CROSS_POST_SHOWS,
+        make_show("oil", "watch").model_copy(update={"name": "Oil Markets"}),
+    ]
+    episodes = cross_post_pair("Oil Markets Weekly", "Weekly energy recap")
+    assert select(episodes, shows) == ["core-copy", "watch-copy"]
 
 
 def test_one_show_repeating_a_title_is_not_a_cross_post():
@@ -711,11 +898,10 @@ def test_a_zero_budget_selects_nothing():
     assert select(by_falling_score(3600), budget_hours=0.0) == []
 
 
-def test_a_duplicate_does_not_stop_the_budget():
+def test_a_duplicate_too_long_for_the_budget_left_does_not_stop_the_budget():
     copies = cross_post_pair("Grid news", "Grid news")
-    copies[0] = copies[0].model_copy(update={"duration_sec": 36000})  # the watch copy, too long
-    filler = make_episode("filler", "watch", on=date(2023, 1, 1))
-    assert select([*copies, filler], CROSS_POST_SHOWS, budget_hours=2.0) == [
+    filler = make_episode("filler", "watch", on=date(2023, 1, 1), duration_sec=1800)
+    assert select([*copies, filler], CROSS_POST_SHOWS, budget_hours=1.5) == [
         "core-copy",
         "filler",
     ]
@@ -819,6 +1005,15 @@ def test_run_writes_each_row_with_its_rank_and_reasons(kb):
         (2, "v-chat"),
         (3, "g-chat"),
     ]
+
+
+def test_run_reads_sponsor_patterns_from_the_registry(kb):
+    terms = {"terms": [{"term": "PJM", "weight": 1.0}], "sponsor_patterns": ["brought to you by"]}
+    (kb.registry / "relevance.yaml").write_text(yaml.safe_dump(terms), "utf-8")
+    copy = "Volts is brought to you by a PJM trader."
+    write_catalog(kb, "volts", make_episode("v-chat", "volts", description=copy))
+    assert run_cli("run").exit_code == 0
+    assert "desc:PJM" not in read_jsonl_dicts(kb.selection)[0]["reasons"]
 
 
 def test_run_reports_how_much_it_selected(kb):
@@ -1110,7 +1305,7 @@ def test_no_spelling_is_registered_twice(registry_terms):
     ],
 )
 def test_the_registry_knows_the_named_examples(registry_terms, text):
-    assert keyword_score(registry_terms, title=f"On {text} today") >= 3
+    assert keyword_total(registry_terms, title=f"On {text} today") >= 3
 
 
 @pytest.mark.parametrize(
@@ -1139,7 +1334,7 @@ def test_the_registry_knows_the_named_examples(registry_terms, text):
     ],
 )
 def test_an_on_topic_title_from_each_pillar_clears_the_show_filter(registry_terms, pillar, title):
-    assert keyword_score(registry_terms, title=title) >= 3
+    assert keyword_total(registry_terms, title=title) >= 3
 
 
 @pytest.mark.parametrize(
@@ -1176,4 +1371,222 @@ def test_an_on_topic_title_from_each_pillar_clears_the_show_filter(registry_term
     ],
 )
 def test_an_off_topic_title_stays_below_the_show_filter(registry_terms, title):
-    assert keyword_score(registry_terms, title=title) < 3
+    assert keyword_total(registry_terms, title=title) < 3
+
+
+# Each of these came from a real feed, and each is about a subject the registry scores.
+SPONSOR_COPY = [
+    "Catalyst is brought to you by EnergyHub. EnergyHub helps utilities build next-generation "
+    "virtual power plants that unlock reliable flexibility at every level of the grid.",
+    "Catalyst is supported by Scale Microgrids, the distributed energy company dedicated to "
+    "transforming the way modern energy infrastructure is designed.",
+    "The Carbon Copy is supported by Scale Microgrids, the distributed energy company.",
+    "This episode of Catalyst is brought to you by Sungrow, for utility-scale solar inverters.",
+    "This podcast\xa0is brought to you by\xa0CPower\xa0Energy Management, a demand response firm.",
+    "﻿This episode is brought to you by Public, for battery storage investors.",
+    "The Uptime Wind Energy Podcast is brought to you by Weather Guard Lightning Tech.",
+    "The Solar Podcast is brought to you by Continental Energy Solutions.",
+    "Today's episode is sponsored by GridBeyond, which manages battery storage for grid operators.",
+    "This week’s episode is sponsored by Nextracker, for solar power plants.",
+    "This Monetary Matters episode is brought to you by a uranium ETF.",
+    "This podcast is powered by Axpo, an international leader in renewable energy.",
+    "This series is made possible thanks to the support of a nuclear energy grant.",
+    "This event was made possible thanks to the support of our strategic sponsors in natural gas.",
+    "Political Climate is presented by ClearPath, working to advance American energy policy.",
+    "Open Circuit is supported by Kraken, the only proven operating system for utilities.",
+    "Cleaning Up is proud to be supported by its Leadership Circle, from solar to offshore wind.",
+    "Sea Change is made possible with major support from the Gulf Research Program on LNG.",
+    '"Arsenal of Clean Energy" is made possible by Third Way, for clean energy jobs.',
+    "Support for Catalyst comes from Climate Positive, a podcast on clean energy investing.",
+    "Support for this podcast and all of Clear Commodity Network comes from a uranium miner.",
+    "Thanks to our sponsor, Mission Solar Energy. Find out more about solar cells and modules.",
+    "A big thanks to our 3 Minerals & Royalties Podcast Sponsors: Permian operators and more.",
+    "Learn more about our sponsor for this episode NTEC, a coal mining company.",
+    "Our Platinum Presenting Sponsor for SunCast is CPS America, for solar power!",
+    "Episode Sponsor: U92 Energy Corp, a uranium explorer.",
+    "Sponsored by Aurora Energy Research, for analysis of global electricity markets.",
+    "This is a partner episode, brought to you by Powin. Powin is pushing energy storage forward.",
+    "This is partner content, brought to you by FlexGen, which integrates battery energy storage.",
+    "This is a partner podcast episode, brought to you by DNV, on utility electrification.",
+    "This episode was produced in partnership with LG Energy Solution, the energy storage firm.",
+    "Register here for Transition-AI in Boston. Use promo code LATITUDEPODS10 on your data center "
+    "ticket.",
+    "Get your ticket to Latitude Media’s Flex Summit in Austin on load flexibility.",
+    "Sign up for Latitude Media’s Frontier Forum, on the market for clean energy tax credits.",
+    "Subscribe to Latitude Media’s newsletter for weekly updates on clean energy.",
+    "Learn more about how GridX delivers time-of-use rates, helping utilities harness flexibility.",
+]
+
+
+@pytest.mark.parametrize("copy", SPONSOR_COPY)
+def test_sponsor_copy_scores_nothing(registry_terms, copy):
+    assert keyword_score(RelevanceTerms(terms=registry_terms.terms), description=copy) > 0
+    assert keyword_score(registry_terms, description=copy) == 0
+
+
+@pytest.mark.parametrize(
+    "prose",
+    [
+        "Sour crude prices are supported by a myriad of factors, from OPEC to refinery runs.",
+        "A renewable energy project supported by local officials and the Biden administration.",
+        "Stock valuations were also supported by the Inflation Reduction Act.",
+        "The Xe-100 is powered by proprietary TRISO-X fuel for a small modular reactor.",
+        "The company runs on PPAs. Powered by wind, this transmission line will carry more energy.",
+        "This is the fifth project funded through a wind power program.",
+        "Why is all life powered by proton gradients? And why is a battery not?",
+        "He leads Cipher. Cipher is supported by Breakthrough Energy, and covers nuclear power.",
+        "On the bill today. Sponsored by the senator, it would impose a carbon tax.",
+        "We spoke with the co-sponsor of the bill on the Inflation Reduction Act.",
+        "Project sponsors want a final investment decision on the LNG terminal.",
+        "The opportunities presented by the energy transition, and the risks presented by PJM.",
+        "Supported by 13 offices across nine countries, it owns a stake in Vistra.",
+        "Global support for medium sour grades has come from OPEC supply cuts.",
+        "Today's show is brought to you live from the University of Oklahoma, on natural gas.",
+        "In this episode, produced in partnership with GridX, we discuss demand flexibility.",
+        "In this episode, Shayle talks to a partner at Energy Impact Partners about nuclear power.",
+        "Built in partnership with Georgia Power, the campus needs a gas turbine.",
+        "Why PPAs matter: sign up here for more. DataOne was fined for running gas turbines.",
+        "How to code a battery dispatch model that bids in ERCOT.",
+        "Learn more about how a cooperative utility pioneered energy storage.",
+        "Learn more about how NREL is celebrating the incredible strides made over the past "
+        "year in renewable energy research and innovation!",
+        "Studies show the rally in natural gas was supported by exports.",
+        "Its Series B in geothermal was funded by a utility.",
+        # One sentence ends and the next begins, so "podcast ... sponsored by" is not one phrase.
+        "They join us in the podcast studio to discuss LNG. Their firm is sponsored by a fund.",
+    ],
+)
+def test_ordinary_prose_about_support_and_sponsors_still_scores(registry_terms, prose):
+    assert keyword_score(registry_terms, description=prose) > 0
+
+
+@pytest.mark.parametrize("ending", [". ", "! ", '? ” ', '." '])
+def test_sponsor_subject_cannot_cross_a_sentence_boundary(registry_terms, ending):
+    description = (
+        f"The podcast covers LNG{ending}Their firm is sponsored by a fund. "
+        "This episode is sponsored by Foo, which sells HVDC cable."
+    )
+    hits = desc_hits(registry_terms, description)
+    assert "LNG" in hits
+    assert "HVDC" not in hits
+
+
+@pytest.mark.parametrize("name", ["Factor This", "Factor This!"])
+def test_punctuation_in_the_registered_show_name_does_not_hide_a_sponsor(registry_terms, name):
+    show = Show(id="factor-this", name=name, tier="extended")
+    terms = make_terms(("PJM", 2.0), ("microgrid", 1.5))
+    terms.sponsor_patterns = registry_terms.sponsor_patterns
+    episode = make_episode(
+        show_id=show.id,
+        description="We cover the PJM capacity auction. " * 6
+        + "\nThis episode of Factor This! is sponsored by Heila Technologies, a Kohler Company."
+        + "\nHeila is changing the way complex microgrids are managed and operated.",
+    )
+    result = score_episode(episode, show, terms, TODAY)
+    assert "desc:PJM" in result.reasons
+    assert "desc:microgrid" not in result.reasons
+
+
+NOTES = "We cover the PJM capacity auction."
+
+
+def desc_hits(terms, description):
+    reasons = scored(terms, description=description).reasons
+    return {reason.removeprefix("desc:") for reason in reasons if reason.startswith("desc:")}
+
+
+def test_sponsor_copy_goes_from_its_sentence_to_the_end_of_its_paragraph(registry_terms):
+    hits = desc_hits(
+        registry_terms,
+        f"{NOTES} This episode is brought to you by Foo. Foo sells HVDC cable.\nThe ERCOT story.",
+    )
+    assert {"PJM", "ERCOT"} <= hits
+    assert "HVDC" not in hits
+
+
+LONG_NOTES = " ".join([NOTES] * 6)
+
+
+@pytest.mark.parametrize(
+    "line", ["This episode of Shift Key is sponsored by …", "This episode is sponsored by Foo."]
+)
+def test_a_short_sponsor_line_after_the_notes_takes_the_ad_beneath_it(registry_terms, line):
+    description = f"{LONG_NOTES}\n\n{line}\n\nFoo sells HVDC cable.\n\nThe ERCOT story."
+    hits = desc_hits(registry_terms, description)
+    assert {"PJM", "ERCOT"} <= hits
+    assert "HVDC" not in hits
+
+
+def test_a_short_sponsor_line_above_the_notes_leaves_them_alone(registry_terms):
+    hits = desc_hits(
+        registry_terms, f"This is a partner episode, brought to you by Bloom Energy.\n\n{NOTES}"
+    )
+    assert "PJM" in hits
+
+
+def test_a_short_sponsor_line_under_a_hook_leaves_the_notes_beneath_it(registry_terms):
+    # The second paragraph is the summary of the episode, not the rest of the ad.
+    description = f"A new episode.\n\nThis episode is sponsored by Foo.\n\n{LONG_NOTES}"
+    assert "PJM" in desc_hits(registry_terms, description)
+
+
+def test_ads_that_open_a_description_do_not_take_the_notes_after_them(registry_terms):
+    first_ad = "This episode is brought to you by Foo, a very fine firm indeed. " * 5
+    description = f"{first_ad}\n\nThis episode is sponsored by Bar.\n\n{NOTES}"
+    assert "PJM" in desc_hits(registry_terms, description)
+
+
+LONG_AD = "This episode is brought to you by Foo, which sells " + "very good HVDC cable " * 10
+
+
+def test_a_long_sponsor_paragraph_leaves_the_paragraph_after_it(registry_terms):
+    hits = desc_hits(registry_terms, f"{LONG_NOTES}\n\n{LONG_AD}\n\nThe ERCOT story.")
+    assert "ERCOT" in hits
+    assert "HVDC" not in hits
+
+
+def test_a_heading_over_a_sponsor_paragraph_takes_no_more_than_that_paragraph(registry_terms):
+    description = f"{LONG_NOTES}\n\nThanks to our sponsors:\n\n{LONG_AD}\n\nThe ERCOT story."
+    hits = desc_hits(registry_terms, description)
+    assert {"PJM", "ERCOT"} <= hits
+    assert "HVDC" not in hits
+
+
+def test_sponsor_words_in_a_title_are_kept(registry_terms):
+    assert keyword_score(registry_terms, title="Brought to you by PJM") > 0
+
+
+def test_no_sponsor_patterns_keep_every_paragraph():
+    assert keyword_score(make_terms(("PJM", 1.0)), description="Brought to you by PJM") == 1.0
+
+
+def test_a_filtered_show_does_not_clear_its_filter_on_sponsor_copy(registry_terms):
+    episode = make_episode(
+        title="The hidden history of California oil wells",
+        description="Catalyst is brought to you by EnergyHub, for virtual power plants, "
+        "demand response and distributed energy.",
+    )
+    shows = [make_show(relevance_filter=True)]
+    assert select([episode], shows, registry_terms) == []
+
+
+@pytest.mark.parametrize(
+    "hostile",
+    [
+        "the episode " * 1_800,
+        "episode " * 2_500,
+        "This Is A Show " * 1_300,
+        "our " * 5_000,
+        "A " * 10_000,
+        "support for " * 1_600,
+        "sentence. " * 2_000 + "brought to you by Foo",
+        "(" * 20_000,
+    ],
+)
+def test_many_hostile_descriptions_do_not_stall_the_sponsor_patterns(registry_terms, hostile):
+    # feeds caps the length of a description, but not how many episodes can carry one.
+    patterns_alone = RelevanceTerms(sponsor_patterns=registry_terms.sponsor_patterns)
+    started = time.perf_counter()
+    for _ in range(50):
+        keyword_score(patterns_alone, description=hostile)
+    assert time.perf_counter() - started < 5

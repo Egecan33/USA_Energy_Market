@@ -55,7 +55,9 @@ sponsor_patterns:
   - '\buse (?:the )?code\b'
   # Calls to action. Only at the start of a paragraph, because one mid-paragraph can be followed by
   # the notes: "Sign up for our newsletter here. DataOne was fined for running gas turbines."
-  - '^\W{0,3}(?:register (?:here|now|today)|sign up (?:here|now|today|for)|subscribe to|get your tickets?|learn more about how)\b'
+  - '^\W{0,3}(?:register (?:here|now|today)|sign up (?:here|now|today|for)|subscribe to|get your tickets?)\b'
+  # A known sales invitation. Generic "learn more" also introduces episode material, e.g. NREL.
+  - '^\W{0,3}learn more about how GridX delivers\b'
 
 terms:
   # grid-fundamentals
