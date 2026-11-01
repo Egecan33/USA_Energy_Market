@@ -220,6 +220,13 @@ test('zero: a zero rate gives zero bills', () => {
   assert.equal(r.bills.four.normal.annual, 0);
   assert.equal(r.bills.twelve.normal.annual, 0);
   assert.equal(r.perInterval.four, 0);
+  assert.equal(r.cutBites, true, 'the load still falls; only the money is zero');
+});
+
+test('cutBites says whether the load moved, whatever the rate', () => {
+  assert.equal(lab.compute(lab.defaults).cutBites, true);
+  assert.equal(lab.compute(state({ curtailTo: 200 })).cutBites, false);
+  assert.equal(lab.compute(state(noCuts)).cutBites, false);
 });
 
 test('zero: curtailing to zero clears the 4CP bill entirely', () => {

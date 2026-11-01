@@ -11,6 +11,7 @@ from kb.http import make_client
 from kb.models import Show
 from kb.registry import load_shows
 from kb.transcripts import pipeline
+from kb.transcripts.recorrect import recorrect_stored
 
 NAME = "transcripts"
 EXIT_INTERRUPTED = 130
@@ -92,6 +93,18 @@ def fetch(
         typer.echo(f"{line} interrupted")
         raise typer.Exit(EXIT_INTERRUPTED)
     typer.echo(line)
+
+
+@app.command()
+def recorrect() -> None:
+    """Reapply the spelling rules to stored transcripts. Those with an extraction are skipped."""
+    summary = recorrect_stored(get_paths(), report=typer.echo)
+    typer.echo(
+        f"changed={summary.changed} unchanged={summary.unchanged} "
+        f"skipped={summary.skipped} unreadable={summary.unreadable}"
+    )
+    if summary.changed:
+        typer.echo("run kb render run and kb search index to carry the new text into the vault")
 
 
 @app.command()

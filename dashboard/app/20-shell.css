@@ -17,7 +17,10 @@
   align-items: center;
   gap: 0.25rem;
   min-height: 3.25rem;
-  padding: 0.25rem 0.5rem 0.25rem var(--gutter);
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(0.5rem, env(safe-area-inset-right));
   background: var(--panel);
   border-bottom: 1px solid var(--rule);
 }
@@ -181,11 +184,15 @@
 /* Reading surface. It runs to the bottom of the window and carries no box around it. */
 .sheet {
   min-height: calc(100dvh - var(--top-offset));
-  padding: 1.5rem var(--gutter) 4rem;
   background: var(--sheet);
 }
 
-.board { padding: 1.5rem var(--gutter) 4rem; }
+.sheet, .board {
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(var(--gutter), env(safe-area-inset-right));
+}
 
 .page-head { display: grid; gap: 0.5rem; margin-bottom: 1.5rem; }
 
@@ -228,9 +235,19 @@
   align-items: center;
   justify-content: space-between;
   min-height: 3.25rem;
-  padding: 0.25rem 0.5rem 0.25rem var(--gutter);
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(0.5rem, env(safe-area-inset-right));
 }
-.menu-sheet__body { display: grid; gap: 1.25rem; padding: 0.25rem var(--gutter) 1.5rem; }
+.menu-sheet__body {
+  display: grid;
+  gap: 1.25rem;
+  padding-top: 0.25rem;
+  padding-bottom: 1.5rem;
+  padding-left: max(var(--gutter), env(safe-area-inset-left));
+  padding-right: max(var(--gutter), env(safe-area-inset-right));
+}
 .menu-sheet .nav-list a { padding-block: 0.625rem; }
 
 @media (min-width: 1000px) {

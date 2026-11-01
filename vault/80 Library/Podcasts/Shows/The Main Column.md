@@ -1,0 +1,37 @@
+---
+type: show
+title: The Main Column
+tier: extended
+hosts: []
+publisher: Hydrocarbon Processing
+pillars:
+- oil-refined-products
+tags:
+- pillar/oil-refined-products
+status: draft
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+## Focus
+
+One of the few shows on refining and gas processing.
+
+## Perspective
+
+Trade magazine; many recent episodes are vendor technology features.
+
+## Links
+
+- [Website](https://podcast.show/themaincolumn/)
+- [RSS](https://feeds.blubrry.com/feeds/themaincolumn.xml)
+- [Spotify](https://open.spotify.com/show/6nwWfGp2ugN5ZISUBAioAJ)
+- [Apple Podcasts](https://podcasts.apple.com/podcast/id1491355879)
+
+## Stats
+
+- Catalogued episodes: 300
+- Episode notes: 0
+- Transcripts: 0
+- Mined episodes: 0

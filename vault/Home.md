@@ -11,6 +11,11 @@ sources: []
 # US Energy Market Knowledge Base
 
 <!-- kb:stats:start -->
+
+6158 notes · 21656 links · 2055 orphans · 540 components
+
+concept 1498 · market 142 · agency 91 · company 411 · organization 159 · person 446 · law 326 · event 156 · guide 20 · paper 698 · report 397 · book 127 · dataset 133 · show 223 · episode 892 · transcript 437 · system 2
+
 <!-- kb:stats:end -->
 
 ## Dashboards

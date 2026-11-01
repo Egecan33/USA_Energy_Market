@@ -1,0 +1,393 @@
+{
+  "episode_id": "rbn-blogcast-2026-10-16-dont-stop-til-you-get-enough",
+  "one_liner": "RBN's model says the 8 Bcf/d of new Katy-to-state-line pipes will run highly utilized, so Enbridge's 2 Bcf/d add would ease congestion and lift Houston Ship Channel basis by the mid-2030s, unless more LNG reaches FID.",
+  "summary": "Housley Carr frames Permian-to-LNG gas logistics as a two-part problem. Takeaway lines such as the 4.5 Bcf/d Solitude project get gas from Waha to inland hubs like Katy and Agua Dulce, but the gas must still reach the demand, which sits in a 40-mile stretch from Port Arthur to Cameron Parish. That stretch has about 59 MTPA (6.7 Bcf/d) of LNG capacity operating and 86 MTPA (9.4 Bcf/d) past FID. The Haynesville will meet a sizable share of this demand, but Carr argues Permian gas is a byproduct of oil drilling and has to find a home. Three new lines totalling 8 Bcf/d are being built or developed east of Katy: Blackfin (3.5 Bcf/d, linking to CP Express), Trident (2 Bcf/d) and Mustang Express (2.5 Bcf/d). Enbridge's Texas Eastern then launched a non-binding open season, running to October 30, for a Katy to Gillis expansion of up to 2 Bcf/d, targeted for early 2031 and built with Mustang Express to give a seamless path to the Gillis hub. Expansion on the Vidor-to-Gillis stretch would likely come from compression and looping. RBN tests this in its Aero model, which groups dozens of Texas and Louisiana pipelines into corridors between 15 hubs. Corridor 5, Katy to the state line, is already among the most congested, and the new pipes should be highly utilized. Adding Enbridge's capacity raises flows by only about 400 MMcf/d on average over 2031-37, peaking near 700 MMcf/d in 2034, yet that is enough to make the corridor much less congested and strengthen Houston Ship Channel prices relative to Henry Hub by the mid-2030s. Congestion could return if more LNG, such as a 6.7 MTPA Sabine Pass expansion, moves forward. The remainder of the episode is music trivia on the song in the title.",
+  "why_it_matters": "The Katy-to-Louisiana corridor sets how much Permian gas can reach Gulf LNG and so drives Houston Ship Channel basis to Henry Hub. RBN's estimate gives anyone holding HSC basis, firm capacity or LNG feedgas positions a dated, testable view: capacity beyond the three projects under way changes prices more than it changes volumes, and each further LNG FID can bring the congestion back.",
+  "signal": 3,
+  "pillars": ["natural-gas", "project-finance-development", "trading-risk"],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "The question: is 8 Bcf/d east of Katy enough?",
+      "summary": "Permian inflows to Katy and LNG demand at the Texas/Louisiana border both rise sharply. RBN will use its Aero model to assess Enbridge's proposed 2 Bcf/d Katy to Gillis addition."
+    },
+    {
+      "at": "00:01:07",
+      "title": "The second half of wells to water",
+      "summary": "Takeaway to Katy, Agua Dulce or Dallas/Fort Worth solves only part of the problem. Gas must still reach a 40-mile LNG cluster with 6.7 Bcf/d operating and 9.4 Bcf/d past FID, and Permian byproduct gas competes with higher-cost Haynesville supply."
+    },
+    {
+      "at": "00:02:47",
+      "title": "Three pipelines under way",
+      "summary": "Blackfin with CP Express, Trident and Mustang Express, with their capacities, routes, sponsors and start dates."
+    },
+    {
+      "at": "00:04:11",
+      "title": "Enbridge's Katy to Gillis open season",
+      "summary": "Texas Eastern's non-binding open season for up to 2 Bcf/d, built with Mustang Express, with an early 2031 target, new eastbound capacity to Vidor and possibly bidirectional capacity from Vidor to Gillis through compression and looping."
+    },
+    {
+      "at": "00:05:15",
+      "title": "How the Aero model is built",
+      "summary": "The model carves Texas and Louisiana into pipeline corridors joining 15 hubs, with six LNG export corridors and Mexico exports, each carrying capacity, flow, projection and constraint attributes, and net flows that can reverse."
+    },
+    {
+      "at": "00:06:27",
+      "title": "Corridor 5 results with and without the expansion",
+      "summary": "Flows are about 400 MMcf/d higher over 2031-37 and about 700 MMcf/d higher in 2034. Congestion eases, HSC strengthens against Henry Hub by the mid-2030s, and further LNG FIDs could restore congestion."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 59 MTPA (roughly 6.7 Bcf/d) of LNG export capacity is operating in the 40-mile stretch of Gulf Coast between Port Arthur, Texas, and Cameron Parish, Louisiana, as of October 2026.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:02:07",
+      "quote": "about 59 million tons per annum, or roughly 6.7 BCF per day, of LNG export capacity is in operation",
+      "concepts": ["Liquefied Natural Gas", "Feedgas"],
+      "confidence": "high"
+    },
+    {
+      "text": "A further 86 MTPA (roughly 9.4 Bcf/d) of LNG export capacity between Port Arthur and Cameron Parish has reached FID and is under construction or soon will be, as of October 2026.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:02:07",
+      "quote": "another 86 million tons per annum, or roughly 9.4 BCF per day, has reached a final investment decision",
+      "concepts": ["Liquefied Natural Gas", "Final Investment Decision"],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving Permian gas to inland hubs such as Katy, Agua Dulce or Dallas/Fort Worth solves only part of the wells-to-water problem; a second set of pipes must carry it from those hubs to the LNG terminals.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:01:07",
+      "quote": "addresses only part of the challenge. The other part is how do you get gas from there to where it's demanded most",
+      "concepts": ["Takeaway Capacity", "Agua Dulce Hub", "Katy Hub", "Feedgas"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN argues Haynesville gas will meet a sizable share of Gulf LNG demand but is relatively high cost, while Permian gas is effectively a no-cost byproduct of oil drilling that must find a market regardless, which favors moving it east.",
+      "kind": "opinion",
+      "speaker": "Housley Carr",
+      "at": "00:02:07",
+      "quote": "Haynesville gas is produced at a relatively high cost, gas from the Permian is produced as a no cost byproduct of crude oil focused drilling and needs to find a home",
+      "concepts": ["Associated Natural Gas", "Haynesville Shale", "Permian Basin"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Solitude project led by WhiteWater Midstream is planned as a record 4.5 Bcf/d line of twin 48-inch pipes from the Waha hub to the Katy area.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:01:07",
+      "quote": "the 4.5 BCF per day solitude pipeline, which will consist of twin 48 inch diameter pipes from the Waha hub",
+      "concepts": ["Takeaway Capacity", "Waha Hub", "Katy Hub"],
+      "confidence": "high"
+    },
+    {
+      "text": "WhiteWater and Venture Global are building the 3.5 Bcf/d Blackfin pipeline from Colorado County to Jasper County, Texas, where it connects with the 2.2 Bcf/d CP Express line feeding CP2 LNG, with startup slated for Q4 2026 or Q1 2027.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "It will connect in Jasper County with CP Express, a 2.2 BCF per day interstate line",
+      "concepts": ["Interstate Natural Gas Pipeline", "Feedgas", "CP2 LNG"],
+      "confidence": "high"
+    },
+    {
+      "text": "Kinder Morgan's 2 Bcf/d Trident pipeline from Katy to the Port Arthur area comes in two phases: 1.5 Bcf/d in Q1 2027 and a 500 MMcf/d expansion in Q4 2028.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "It expects to finish phase 1, 1.5 BCF per day, in Q1 2027",
+      "concepts": ["Katy Hub"],
+      "confidence": "high"
+    },
+    {
+      "text": "ARM Energy and PIMCO are jointly developing the 2.5 Bcf/d Mustang Express pipeline from just west of Katy to the Port Arthur area, due by late 2029 or early 2030.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "are jointly developing the 2.5 BCF per day Mustang Express pipeline",
+      "concepts": ["Katy Hub"],
+      "confidence": "high"
+    },
+    {
+      "text": "Enbridge said on October 13, 2026 that Texas Eastern launched a non-binding open season, running to October 30, for a Katy to Gillis expansion that could add up to 2 Bcf/d, with final capacity, points, design and service structures set by market interest.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:04:11",
+      "quote": "has launched a non-binding open season",
+      "concepts": ["Pipeline Open Season", "Gillis Hub", "Katy Hub"],
+      "confidence": "high"
+    },
+    {
+      "text": "Enbridge would develop Katy to Gillis with ARM Energy's Mustang Express, offering one seamless path by combining transportation services on Mustang Express and Texas Eastern rather than building a wholly new line.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:04:11",
+      "quote": "would create a seamless transportation path between Katy and Gillis",
+      "concepts": ["Firm Transportation", "Gillis Hub"],
+      "confidence": "high"
+    },
+    {
+      "text": "Enbridge's vice president for commercial gas transmission called the project the missing puzzle piece between Katy and Gillis, a hub vital to Sabine Pass area LNG supply; this is a sponsor's description while seeking shippers.",
+      "kind": "opinion",
+      "speaker": "Housley Carr",
+      "at": "00:04:11",
+      "quote": "the missing puzzle piece connecting gas molecules arriving at Cady with key demand markets in Gillis",
+      "concepts": ["Gillis Hub", "Sabine Pass LNG"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Katy to Gillis project could add up to 2 Bcf/d eastbound from Katy to Vidor, Texas, plus possibly bidirectional capacity from Vidor to Gillis on the Texas Eastern corridor, and RBN expects the latter to come mainly from compression and looping of existing pipe.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:05:15",
+      "quote": "most likely through a combination of compression and the looping of existing pipe",
+      "concepts": ["Interstate Natural Gas Pipeline", "Pipeline Looping"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN's Aero model aggregates dozens of pipelines into corridors joining 15 market hubs, adds six LNG export corridors and Mexico export flows, and gives each corridor capacities, historical and projected flows and constraints, with net flows able to reverse when modeled conditions change.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:06:27",
+      "quote": "These pipeline corridors are aggregations of dozens of pipelines connecting 15 market hubs",
+      "concepts": ["Natural Gas Market Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN says the Katy to Texas/Louisiana border corridor is among the more congested in the two states today, and that most if not all of Blackfin/CP Express, Trident and Mustang Express will be highly utilized as LNG capacity comes online.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:06:27",
+      "quote": "will be highly utilized as new LNG export capacity comes online",
+      "concepts": ["Takeaway Capacity", "Feedgas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In RBN's Aero model, adding up to 2 Bcf/d on Corridor 5 from 2031 raises average flows only about 400 MMcf/d over 2031-37, with the largest effect of about 700 MMcf/d in 2034, so most of the capacity would be relief headroom rather than added throughput.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:07:35",
+      "quote": "flows would average about 400 million cubic feet per day higher",
+      "concepts": ["Takeaway Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN expects Enbridge's expansion to turn a relatively congested corridor into a much less congested one, strengthening Houston Ship Channel gas prices relative to Henry Hub by the mid-2030s.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:07:35",
+      "quote": "gas prices would strengthen relative to Henry Hub by the mid-2030s",
+      "concepts": ["Natural Gas Basis", "Houston Ship Channel", "Henry Hub"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even with the Enbridge expansion, Corridor 5 congestion could return if developers add more LNG capacity between Port Arthur and Cameron Parish beyond what has already reached FID.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:07:35",
+      "quote": "congestion along Corridor 5 could return if developers decide to add still more LNG export capacity",
+      "concepts": ["Final Investment Decision", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN's LNG Voyager report rates a 6.7 MTPA (900 MMcf/d) Sabine Pass LNG expansion as very possible, with a few other projects in the area having at least a chance of moving forward.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:08:40",
+      "quote": "A 6.7 million tons per annum, 900 million cubic feet per day, expansion",
+      "concepts": ["Sabine Pass LNG", "Final Investment Decision"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Combined capacity of Blackfin, Trident and Mustang Express", "value": "8", "unit": "Bcf/d", "as_of": "2026-10", "region": "Katy to Texas/Louisiana border", "speaker": "Housley Carr", "at": "00:00:02"},
+    {"metric": "Enbridge Katy to Gillis maximum incremental capacity", "value": "2", "unit": "Bcf/d", "as_of": "2026-10-13", "region": "Katy to Gillis", "speaker": "Housley Carr", "at": "00:04:11"},
+    {"metric": "Solitude pipeline capacity", "value": "4.5", "unit": "Bcf/d", "as_of": "2026-10", "region": "Waha to Katy", "speaker": "Housley Carr", "at": "00:01:07"},
+    {"metric": "Solitude pipeline diameter, twin lines", "value": "48", "unit": "inches", "as_of": "2026-10", "region": "Waha to Katy", "speaker": "Housley Carr", "at": "00:01:07"},
+    {"metric": "Length of the LNG cluster from Port Arthur to Cameron Parish", "value": "40", "unit": "miles", "as_of": "2026-10", "region": "Texas/Louisiana Gulf Coast", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "LNG export capacity operating", "value": "59", "unit": "MTPA", "as_of": "2026-10", "region": "Port Arthur to Cameron Parish", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "LNG export capacity operating, gas terms", "value": "6.7", "unit": "Bcf/d", "as_of": "2026-10", "region": "Port Arthur to Cameron Parish", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "LNG export capacity past FID", "value": "86", "unit": "MTPA", "as_of": "2026-10", "region": "Port Arthur to Cameron Parish", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "LNG export capacity past FID, gas terms", "value": "9.4", "unit": "Bcf/d", "as_of": "2026-10", "region": "Port Arthur to Cameron Parish", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "Blackfin pipeline capacity", "value": "3.5", "unit": "Bcf/d", "as_of": "2026-10", "region": "Colorado County to Jasper County, Texas", "speaker": "Housley Carr", "at": "00:02:07"},
+    {"metric": "CP Express capacity", "value": "2.2", "unit": "Bcf/d", "as_of": "2026-10", "region": "Jasper County, Texas to Cameron Parish", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Trident pipeline capacity", "value": "2", "unit": "Bcf/d", "as_of": "2026-10", "region": "Katy to Port Arthur", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Trident phase 1 capacity, due Q1 2027", "value": "1.5", "unit": "Bcf/d", "as_of": "2026-10", "region": "Katy to Port Arthur", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Trident phase 2 expansion, due Q4 2028", "value": "500", "unit": "MMcf/d", "as_of": "2026-10", "region": "Katy to Port Arthur", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Mustang Express capacity", "value": "2.5", "unit": "Bcf/d", "as_of": "2026-10", "region": "West of Katy to Port Arthur", "speaker": "Housley Carr", "at": "00:03:10"},
+    {"metric": "Market hubs joined by Aero model corridors", "value": "15", "unit": "hubs", "as_of": "2026-10", "region": "Texas and Louisiana", "speaker": "Housley Carr", "at": "00:06:27"},
+    {"metric": "LNG export corridors in the Aero model", "value": "6", "unit": "corridors", "as_of": "2026-10", "region": "Texas and Louisiana", "speaker": "Housley Carr", "at": "00:06:27"},
+    {"metric": "Modeled average Corridor 5 flow uplift from Enbridge expansion, 2031-37", "value": "400", "unit": "MMcf/d", "as_of": "2026-10", "region": "Katy to Texas/Louisiana border", "speaker": "Housley Carr", "at": "00:07:35"},
+    {"metric": "Modeled peak Corridor 5 flow uplift from Enbridge expansion, 2034", "value": "700", "unit": "MMcf/d", "as_of": "2026-10", "region": "Katy to Texas/Louisiana border", "speaker": "Housley Carr", "at": "00:07:35"},
+    {"metric": "Possible Sabine Pass LNG expansion", "value": "6.7", "unit": "MTPA", "as_of": "2026-10", "region": "Cameron Parish, Louisiana", "speaker": "Housley Carr", "at": "00:08:40"},
+    {"metric": "Possible Sabine Pass LNG expansion, gas terms", "value": "900", "unit": "MMcf/d", "as_of": "2026-10", "region": "Cameron Parish, Louisiana", "speaker": "Housley Carr", "at": "00:08:40"}
+  ],
+  "mental_models": [
+    {
+      "name": "Two-leg wells to water",
+      "explanation": "Split Permian-to-LNG logistics into two bottlenecks: takeaway from the basin to an inland hub, then hub to terminal. Solving the first without the second only moves the constraint east, so check capacity on each leg separately.",
+      "speaker": "Housley Carr",
+      "at": "00:01:07"
+    },
+    {
+      "name": "Corridor model of a gas region",
+      "explanation": "Aggregate pipelines with similar supply sources and markets into corridors between hubs, then track capacity, flows and constraints on each. This turns a dense network into a small flow map where a project can be tested with and without, and where net flow direction can flip as market conditions change.",
+      "speaker": "Housley Carr",
+      "at": "00:05:15"
+    },
+    {
+      "name": "Small volume change, large congestion change",
+      "explanation": "On a constrained corridor, compare added capacity with added modeled flow. Here up to 2 Bcf/d of capacity yields only about 400 MMcf/d more average flow, yet it relieves congestion and strengthens the upstream hub against Henry Hub, because the value of capacity shows up in basis as much as in throughput.",
+      "speaker": "Housley Carr",
+      "at": "00:07:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Blackfin pipeline will start up by the end of Q1 2027.",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "Blackfin is slated to start up in Q4 2026 or Q1 2027",
+      "deadline": "2027-03-31"
+    },
+    {
+      "text": "Trident phase 1, 1.5 Bcf/d, will be finished in Q1 2027.",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "It expects to finish phase 1, 1.5 BCF per day, in Q1 2027",
+      "deadline": "2027-03-31"
+    },
+    {
+      "text": "Trident's 500 MMcf/d phase 2 expansion will be finished in Q4 2028.",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "a 500 million cubic feet per day expansion, phase 2, in Q4 2028",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Mustang Express will be moving gas from just west of Katy to the Port Arthur area by early 2030.",
+      "speaker": "Housley Carr",
+      "at": "00:03:10",
+      "quote": "by late 2029 or early 2030 will move gas from just west of Katy",
+      "deadline": "2030-06-30"
+    },
+    {
+      "text": "If it secures commercial support and approvals, Enbridge's Katy to Gillis project will enter service in early 2031.",
+      "speaker": "Housley Carr",
+      "at": "00:05:15",
+      "quote": "the project is targeting an early 2031 in service day",
+      "deadline": "2031-06-30"
+    },
+    {
+      "text": "If Enbridge's expansion is built, Corridor 5 flows would peak about 700 MMcf/d above the no-expansion case in 2034.",
+      "speaker": "Housley Carr",
+      "at": "00:07:35",
+      "quote": "when flows are about 700 million cubic feet per day higher than without the expansion",
+      "deadline": "2034-12-31"
+    },
+    {
+      "text": "If Enbridge's expansion is built, Houston Ship Channel gas prices will strengthen against Henry Hub by the mid-2030s.",
+      "speaker": "Housley Carr",
+      "at": "00:07:35",
+      "quote": "gas prices would strengthen relative to Henry Hub by the mid-2030s",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Takeaway Capacity",
+    "Associated Natural Gas",
+    "Liquefied Natural Gas",
+    "Feedgas",
+    "Final Investment Decision",
+    "Pipeline Open Season",
+    "Firm Transportation",
+    "Interstate Natural Gas Pipeline",
+    "Natural Gas Basis",
+    "Natural Gas Market Center",
+    "Katy Hub",
+    "Agua Dulce Hub",
+    "Waha Hub",
+    "Gillis Hub",
+    "Henry Hub",
+    "Houston Ship Channel",
+    "Permian Basin",
+    "Haynesville Shale",
+    "Hugh Brinson Pipeline",
+    "CP2 LNG",
+    "Port Arthur LNG",
+    "Sabine Pass LNG"
+  ],
+  "new_concepts": [
+    {
+      "name": "Pipeline Looping",
+      "definition": "Adding a parallel length of pipe alongside an existing pipeline segment to raise its capacity, often paired with added compression.",
+      "aliases": ["looping", "pipeline loop"]
+    },
+    {
+      "name": "Blackfin Pipeline",
+      "definition": "A 3.5 Bcf/d pipeline from Colorado County to Jasper County, Texas, built by WhiteWater and Venture Global, connecting with CP Express toward CP2 LNG.",
+      "aliases": ["Blackfin"]
+    },
+    {
+      "name": "CP Express Pipeline",
+      "definition": "A 2.2 Bcf/d interstate pipeline supplying feedgas from Jasper County, Texas, to the CP2 LNG facility in Cameron Parish.",
+      "aliases": ["CP Express"]
+    },
+    {
+      "name": "Trident Pipeline",
+      "definition": "Kinder Morgan's 2 Bcf/d gas pipeline from Katy to the Port Arthur area, due in two phases in 2027 and 2028.",
+      "aliases": ["Trident"]
+    },
+    {
+      "name": "Mustang Express Pipeline",
+      "definition": "An ARM Energy and PIMCO 2.5 Bcf/d gas pipeline from just west of Katy to the Port Arthur area with a second terminus at Vidor, Texas, due by late 2029 or early 2030.",
+      "aliases": ["Mustang Express"]
+    },
+    {
+      "name": "Solitude Pipeline",
+      "definition": "A proposed 4.5 Bcf/d WhiteWater-led pipeline of twin 48-inch pipes from the Waha hub to the Katy area.",
+      "aliases": ["Solitude"]
+    },
+    {
+      "name": "Katy to Gillis Expansion Project",
+      "definition": "Enbridge's prospective Texas Eastern expansion of up to 2 Bcf/d, developed with Mustang Express and targeted for early 2031, linking Katy to the Gillis hub.",
+      "aliases": ["Katy to Gillis"]
+    },
+    {
+      "name": "Texas Eastern Transmission",
+      "definition": "Enbridge's interstate natural gas pipeline system, also known as TETCO, whose corridor runs between Vidor, Texas, and the Gillis hub in Louisiana among other routes.",
+      "aliases": ["TETCO", "Texas Eastern"]
+    }
+  ],
+  "entities": [
+    {"name": "RBN Energy", "kind": "company"},
+    {"name": "Housley Carr", "kind": "person"},
+    {"name": "Enbridge", "kind": "company"},
+    {"name": "WhiteWater", "kind": "company"},
+    {"name": "Venture Global", "kind": "company"},
+    {"name": "Kinder Morgan", "kind": "company"},
+    {"name": "ARM Energy", "kind": "company"},
+    {"name": "PIMCO", "kind": "company"},
+    {"name": "Cheniere Energy", "kind": "company"},
+    {"name": "Energy Transfer", "kind": "company"},
+    {"name": "Katy Hub", "kind": "market"},
+    {"name": "Gillis Hub", "kind": "market"},
+    {"name": "Houston Ship Channel", "kind": "market"},
+    {"name": "Henry Hub", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Aero Model report", "author": "RBN Energy", "at": "00:05:15"},
+    {"kind": "report", "title": "LNG Voyager report", "author": "RBN Energy", "at": "00:07:35"},
+    {"kind": "other", "title": "All Shook Up (RBN blog)", "author": "RBN Energy", "at": "00:05:15"}
+  ],
+  "open_questions": [
+    "Will the Texas Eastern open season, which closed October 30, 2026, draw enough binding commitments for the Katy to Gillis project to proceed?",
+    "How much of the new Gulf LNG demand will the Haynesville supply rather than the Permian, and how does that split change the capacity needed east of Katy?",
+    "How much would each further LNG FID between Port Arthur and Cameron Parish, such as the Sabine Pass expansion, restore congestion on Corridor 5 and weaken Houston Ship Channel basis?",
+    "Would capacity between Vidor and Gillis actually run bidirectionally, and what market conditions would reverse it?"
+  ]
+}

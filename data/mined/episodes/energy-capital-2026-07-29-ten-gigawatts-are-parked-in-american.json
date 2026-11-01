@@ -1,0 +1,512 @@
+{
+  "episode_id": "energy-capital-2026-07-29-ten-gigawatts-are-parked-in-american",
+  "one_liner": "Parked EVs are already a large flexible resource; ChargeScape's CEO argues that fragmented value streams and interconnection rules, not hardware or consumer culture, are what keep it from being used.",
+  "summary": "Joseph Vellone, CEO of ChargeScape, the automaker joint venture connecting EVs to utilities, argues that an EV becomes a grid resource the moment it is plugged in and enrolled. Automakers funded the platform to sell cars by lowering total cost of ownership, and to solve a many-to-many problem: no automaker wants contracts with hundreds of utilities, and no utility wants different APIs for every automaker. Platform data show EVs parked about 95 percent of the time and plugged in 12 to 14 hours per session while needing 2 to 3 hours of charge, so the charge can be moved. He then separates three tiers: V1G managed charging, V2H backup power, and V2G export. His napkin math is about 1 million bidirectional EVs times 10 kW nameplate, or 10 GW. Consumers and utilities move through the tiers in that order. Enrollment is driven by simple, reliable money, such as TXU free charging, Con Edison cash back and a flat $25 per month from Eversource, plus the ability to override. Vellone calls the barrier a policy one rather than a cultural one. Utilities do not add up system, distribution and market value because separate teams realize each stream, and export interconnection is slow and creates a backlog. In ERCOT, Boms notes, the wires company, retailer and generator are separate, so a customer may collect separate incentives from TXU and Oncor, unlike Duke in North Carolina, where one company holds all three roles. Both back Ford's position at the Texas commission that grid-parallel operation without export should need no interconnection agreement, which would also shorten the line for true exporters. Scaling depends on more EVs, enrollment at the dealership, default-feeling optimization and wider bidirectional hardware. Coming lease returns put EVs in the hands of more price-sensitive owners. Vellone closes by rejecting the idea that EVs threaten grid stability.",
+  "why_it_matters": "This is a concrete view of how distributed flexibility is actually sold in the US, including program designs and incentive sizes, and of how ERCOT's unbundled structure divides the value of a flexible load among wires, retail and generation. The outcome of the PUCT grid-parallel question will show whether non-exporting vehicle backup is treated as load or as interconnected generation. All of it comes from a vendor with a commercial stake, and the 10 GW headline is unadjusted nameplate, so it marks the ceiling rather than dispatchable capacity.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Joseph Vellone",
+      "role": "CEO",
+      "org": "ChargeScape"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Vellone's background and ChargeScape's role",
+      "summary": "Vellone moves from fuel cell research through BCG to ev.energy. ChargeScape is a software platform linking utilities and EVs, owned by competing automakers rather than venture capital."
+    },
+    {
+      "at": "p0009",
+      "title": "Why automakers pooled money",
+      "summary": "Lower total cost of ownership sells cars, and a shared platform solves the many-to-many contracting problem between automakers and utilities."
+    },
+    {
+      "at": "p0011",
+      "title": "When an EV becomes a grid resource",
+      "summary": "Dwell-time data show a long window in which to place a short charge, and battery sizes are several times those of home batteries."
+    },
+    {
+      "at": "p0013",
+      "title": "V1G, V2H and V2G defined",
+      "summary": "Managed charging shifts or slows draw, vehicle-to-home provides backup, and vehicle-to-grid exports. Each needs more hardware and interconnection than the one before."
+    },
+    {
+      "at": "p0016",
+      "title": "The 10 GW napkin math",
+      "summary": "About 1 million bidirectional EVs at 10 kW nameplate give 10 GW, framed as equal to 10 nuclear plants."
+    },
+    {
+      "at": "p0018",
+      "title": "The consumer progression and what moves enrollment",
+      "summary": "Drivers and utilities go from managed charging to backup to arbitrage. Successful programs use simple, reliable financial incentives and keep an override in the customer's hands."
+    },
+    {
+      "at": "p0025",
+      "title": "The changing EV driver",
+      "summary": "Early adopters were affluent and in single-family homes. The tax credit and secondhand supply have moved the buyer toward the median household."
+    },
+    {
+      "at": "p0029",
+      "title": "Policy barriers: unstacked value and interconnection",
+      "summary": "System, distribution and market values are not quantified together, and export interconnection is slow and varies by utility and state."
+    },
+    {
+      "at": "p0032",
+      "title": "Split incentives in ERCOT",
+      "summary": "Wires companies, retailers and generators each capture part of the value and only share the customer, so incentives arrive piecemeal compared with vertically integrated Duke."
+    },
+    {
+      "at": "p0036",
+      "title": "Grid-parallel interconnection at the PUCT",
+      "summary": "Ford's push at the commission holds that non-exporting operation needs no interconnection agreement. Vellone says the current requirement lengthens the line for real exporters."
+    },
+    {
+      "at": "p0040",
+      "title": "Scaling from pilots to market",
+      "summary": "Scale requires more EVs, enrollment at sale or lease, charging optimization that feels like a default, and more bidirectional vehicles."
+    },
+    {
+      "at": "p0044",
+      "title": "Secondhand EVs, multifamily and fleets",
+      "summary": "Lease returns bring price-sensitive owners, multifamily covers a third of households, and fleets have shorter dwell but V2G options, as with Silicon Valley Power."
+    },
+    {
+      "at": "p0050",
+      "title": "EVs as threat or asset",
+      "summary": "Vellone argues that record adoption has not destabilized the grid and that EVs are part of the reason it remains stable."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ChargeScape platform data show a typical EV parked about 95 percent of the time, plugged in for 12 to 14 hours per session, while needing only 2 to 3 hours of charge, so the charge can be placed anywhere in a long window.",
+      "kind": "number",
+      "speaker": "Joseph Vellone",
+      "at": "p0011",
+      "quote": "typical EV is, is plugged in somewhere between 12 to 14 hours at a time, but only requires 2 to 3 hours of charge on average",
+      "concepts": ["Electric Vehicle Charging Load", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Vehicle-to-grid potential can be estimated as bidirectional EV count times per-vehicle export nameplate: about 1,000,000 vehicles times 10 kW equals 10 GW, which Vellone equates to 10 nuclear plants. The figure is nameplate and applies no discount for plug-in availability or interconnection.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0016",
+      "quote": "a million EVs with, you know, maybe a nameplate capacity of 10 kW of power export, that’s 10 GW of power",
+      "concepts": ["Distributed Energy Resource", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 6 million EVs are on US roads and about 1 million of them already have bidirectional power capability, according to ChargeScape's CEO.",
+      "kind": "number",
+      "speaker": "Joseph Vellone",
+      "at": "p0016",
+      "quote": "there’s about 6 million EVs on the road in America today. About 1 million of those already have that bidirectional power capability",
+      "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Managed charging (V1G) takes three forms without any export: delaying the start of charging, stretching a session at lower power, or pausing charging temporarily during grid stress.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0013",
+      "quote": "reducing its power draw slightly so it’s a longer charge session at a lower power, or maybe even temporarily pausing charging",
+      "concepts": ["Demand Response", "Electric Vehicle Charging Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Vehicle-to-grid is the earliest-stage tier of vehicle-grid integration and requires special hardware and a grid interconnection, but ChargeScape says it is running today in Silicon Valley.",
+      "kind": "fact",
+      "speaker": "Joseph Vellone",
+      "at": "p0014",
+      "quote": "It does require, you know, some special hardware, some special interconnection with the grid",
+      "concepts": ["Interconnection", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "ChargeScape runs a commercial fleet of Nissan Leafs with Silicon Valley Power that return to depot and export power to the grid when called upon.",
+      "kind": "fact",
+      "speaker": "Joseph Vellone",
+      "at": "p0048",
+      "quote": "a commercial fleet of Nissan Leafs that return to depot and export power back to the grid when called upon",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Automakers formed ChargeScape to sell more EVs by lowering total cost of ownership, and to avoid a many-to-many problem of each automaker contracting with dozens or hundreds of utilities and each utility integrating with 10 to 20-plus automakers.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0009",
+      "quote": "So ChargeScape really kind of serves as this common platform, solving that many-to-many problem",
+      "concepts": ["Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "TXU Energy's free EV miles plan, run with ChargeScape, offers customers unlimited free home charging for sessions between 10 PM and 1 PM the next day, a 15-hour window.",
+      "kind": "fact",
+      "speaker": "Joseph Vellone",
+      "at": "p0018",
+      "quote": "charging your EV during the hours of 10 PM until 1 PM the next day",
+      "concepts": ["Retail Choice", "Time-of-Use Rate", "Retail Electric Provider"],
+      "confidence": "high"
+    },
+    {
+      "text": "Con Edison's program pays cash back per kilowatt-hour of off-peak charging, and some customers earn more than $1,000 a year just for shifting charging.",
+      "kind": "number",
+      "speaker": "Joseph Vellone",
+      "at": "p0019",
+      "quote": "we have customers who are earning over $1,000 a year in cash just for doing that",
+      "concepts": ["Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Eversource programs in Massachusetts and Connecticut pay EV drivers a predictable $25 monthly incentive for letting the automaker optimize home charging, and Vellone says this kind of simple, reliable payment works best.",
+      "kind": "fact",
+      "speaker": "Joseph Vellone",
+      "at": "p0023",
+      "quote": "a very sort of predictable $25 monthly incentive, and that’s paid as cash back to them in their Venmo account",
+      "concepts": ["Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Keeping an override button is, in Vellone's view, psychologically important to mass enrollment in managed charging, as it was in smart thermostat programs, because plans change and drivers need a quick charge.",
+      "kind": "opinion",
+      "speaker": "Joseph Vellone",
+      "at": "p0027",
+      "quote": "maintaining that element of customer control, I think psychologically is so important for broader scale participation",
+      "concepts": ["Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities extract at least three value streams from managed EV charging: system-level peak reduction that avoids peaker dispatch, relief of specific strained distribution equipment, and energy market services in places like ERCOT and CAISO. Vellone says these are not comprehensively quantified together because separate teams realize them.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0030",
+      "quote": "these different value streams are not necessarily kind of coming together and being comprehensively quantified and considered",
+      "concepts": ["Revenue Stacking", "Peak Demand", "Peaking Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "EV adoption is clustered, so managed charging may be needed only in a pocket of a service territory at a given time, for example around a strained feeder or substation rather than across a whole state.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0030",
+      "quote": "Maybe in a certain, at a certain time, you just need it in a specific pocket of your service territory",
+      "concepts": ["Electric Vehicle Charging Load", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vellone reports a backlog of EV drivers who want to export to the grid but are waiting for utility approval, because interconnection pathways vary widely by utility and state and tend to take a long time.",
+      "kind": "fact",
+      "speaker": "Joseph Vellone",
+      "at": "p0030",
+      "quote": "a backlog of EV drivers who want to be exporting to the grid, but who are waiting for their utility to approve it",
+      "concepts": ["Interconnection", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In ERCOT, wires utilities earn no incentive for managed charging or V2G that defers transmission and distribution costs, even around an overloaded substation, according to Boms, who sees the customer benefit as obvious.",
+      "kind": "opinion",
+      "speaker": "Matt Boms",
+      "at": "p0032",
+      "quote": "So they don’t get any incentive for the stuff that we’re talking about today",
+      "concepts": ["Transmission and Distribution Utility", "Retail Choice"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In ERCOT a retailer such as TXU Energy can offer free EV charging while the wires utility, such as Oncor, separately offers cash back, so one customer may receive two uncoordinated incentives. In vertically integrated North Carolina, Duke holds generation, wires and billing, which makes programs simpler.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0034",
+      "quote": "you could be getting free EV charging from your electricity retailer and potentially some additional cash back as well from Oncor",
+      "concepts": ["Vertically Integrated Utility", "Transmission and Distribution Utility", "Retail Electric Provider"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vellone expects Texas wires companies, retailers and generators to keep operating independently for the foreseeable future, leaving EV incentives piecemeal, although he says bundling would be better.",
+      "kind": "forecast",
+      "speaker": "Joseph Vellone",
+      "at": "p0034",
+      "quote": "those different stakeholders are gonna probably continue to operate somewhat independently",
+      "concepts": ["Retail Choice"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A vehicle in grid-parallel mode runs in sync with the grid to cut household consumption without exporting. Vellone, sharing Ford's stance at the Texas commission, says there is no clear safety need to require interconnection for this mode. Both ChargeScape and Ford are interested parties.",
+      "kind": "opinion",
+      "speaker": "Joseph Vellone",
+      "at": "p0037",
+      "quote": "There is no clear safety need for interconnection when a vehicle is operating in what we call grid parallel mode",
+      "concepts": ["Interconnection", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vellone says requiring interconnection for non-exporting vehicles creates artificially long lines and also delays customers who actually intend to export, because both groups wait in the same queue.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0037",
+      "quote": "It’s causing artificially long lines and delays",
+      "concepts": ["Interconnection Queue", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cox Automotive forecasts, as cited by Vellone, about 300,000 US EVs returning from lease in 2026, 600,000 in 2027 and 700,000 in 2028, a result of the $7,500 tax credit being applied to leases of 2 to 3 years.",
+      "kind": "forecast",
+      "speaker": "Joseph Vellone",
+      "at": "p0044",
+      "quote": "That number will jump to 600,000 next year in 2027 and 700,000 in 2028",
+      "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vellone expects second owners paying about $25,000 rather than the first buyer's $60,000 to be more price-sensitive and thus more likely to join smart charging programs, and says secondhand enrollment is already appearing through dealerships.",
+      "kind": "opinion",
+      "speaker": "Joseph Vellone",
+      "at": "p0044",
+      "quote": "You now have the person buying it for $25,000 and much more likely to sign up for a smart charging program",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fleets typically have shorter dwell times at the depot than household EVs, which leaves less room to optimize charging, though vehicle-to-grid remains possible while the vehicles sit idle.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0047",
+      "quote": "They typically have shorter dwell times back at depot",
+      "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vellone says record US EV adoption above 6 million vehicles has left the grid stable, and that EV flexibility is part of the reason. The second half of that claim is unsupported in the episode and self-interested.",
+      "kind": "opinion",
+      "speaker": "Joseph Vellone",
+      "at": "p0050",
+      "quote": "part of the reason why it is still stable and still standing is because of EVs",
+      "concepts": ["Electric Vehicle Charging Load", "Grid Resilience"],
+      "confidence": "low"
+    },
+    {
+      "text": "Vellone describes a consumer path toward arbitrage in which drivers set a battery floor of about 30 or 40 percent, sell power when prices are high and recharge when prices fall, with the automaker automating the trades.",
+      "kind": "mechanism",
+      "speaker": "Joseph Vellone",
+      "at": "p0020",
+      "quote": "I’m actually gonna engage in some energy arbitrage that you don’t need to be sophisticated to do",
+      "concepts": ["Energy Arbitrage"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Share of time a typical EV is parked", "value": "about 95", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0011"},
+    {"metric": "Typical plug-in duration per session", "value": "12 to 14", "unit": "hours", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0011"},
+    {"metric": "Charge time actually required per session", "value": "2 to 3", "unit": "hours", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0011"},
+    {"metric": "EV battery size", "value": "above 50, some above 100", "unit": "kWh", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0011"},
+    {"metric": "EVs on US roads", "value": "about 6 million", "unit": "vehicles", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0016"},
+    {"metric": "EVs with bidirectional capability", "value": "about 1 million", "unit": "vehicles", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0016"},
+    {"metric": "Assumed export nameplate per vehicle", "value": "10", "unit": "kW", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0016"},
+    {"metric": "Aggregate bidirectional export nameplate", "value": "10", "unit": "GW", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0016"},
+    {"metric": "EVs expected on the road in Texas within about 5 years", "value": "1 million", "unit": "vehicles", "as_of": "2031", "region": "Texas", "speaker": "Matt Boms", "at": "p0015"},
+    {"metric": "TXU free EV miles charging window", "value": "10 PM to 1 PM next day", "unit": null, "as_of": "2026", "region": "Texas", "speaker": "Joseph Vellone", "at": "p0018"},
+    {"metric": "Top Con Edison off-peak charging customer earnings", "value": "over 1,000", "unit": "$/year", "as_of": "2026", "region": "New York", "speaker": "Joseph Vellone", "at": "p0019"},
+    {"metric": "Battery floor a driver might keep", "value": "30 or 40", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0020"},
+    {"metric": "Year Texas deregulated its energy market, as stated", "value": "2002", "unit": null, "as_of": "2002", "region": "Texas", "speaker": "Matt Boms", "at": "p0022"},
+    {"metric": "Eversource managed charging incentive", "value": "25", "unit": "$/month", "as_of": "2026", "region": "Massachusetts and Connecticut", "speaker": "Joseph Vellone", "at": "p0023"},
+    {"metric": "Forecast EVs returning from lease", "value": "about 300,000", "unit": "vehicles", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0044"},
+    {"metric": "Forecast EVs returning from lease", "value": "600,000", "unit": "vehicles", "as_of": "2027", "region": "United States", "speaker": "Joseph Vellone", "at": "p0044"},
+    {"metric": "Forecast EVs returning from lease", "value": "700,000", "unit": "vehicles", "as_of": "2028", "region": "United States", "speaker": "Joseph Vellone", "at": "p0044"},
+    {"metric": "EV tax credit applied to leases", "value": "7,500", "unit": "$", "as_of": null, "region": "United States", "speaker": "Joseph Vellone", "at": "p0044"},
+    {"metric": "New EV price versus secondhand price", "value": "60,000 versus 25,000", "unit": "$", "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0044"},
+    {"metric": "Share of US households in multifamily dwellings", "value": "a third", "unit": null, "as_of": "2026", "region": "United States", "speaker": "Joseph Vellone", "at": "p0047"}
+  ],
+  "mental_models": [
+    {
+      "name": "Crawl, walk, run in vehicle-grid integration",
+      "explanation": "Both consumers and utilities progress in order of rising hardware and trust: managed charging first, then backup power, then export and arbitrage. A program that skips to V2G asks for comfort that the earlier steps build.",
+      "speaker": "Joseph Vellone",
+      "at": "p0020"
+    },
+    {
+      "name": "Dwell time versus charge time",
+      "explanation": "The flexibility of an EV equals the gap between how long it is plugged in and how long it must charge. At 12 to 14 hours plugged in and 2 to 3 hours of charging, a household EV has a wide window, while a fleet vehicle with short depot dwell has less. The same gap can be used to compare any flexible load.",
+      "speaker": "Joseph Vellone",
+      "at": "p0011"
+    },
+    {
+      "name": "Many-to-many intermediary",
+      "explanation": "When dozens of counterparties on each side would otherwise need bilateral contracts and APIs, a shared platform owned by competitors lets each integrate once. The case for it rests on the count of pairs rather than on any single technical feature.",
+      "speaker": "Joseph Vellone",
+      "at": "p0009"
+    },
+    {
+      "name": "One customer as the only join between unbundled firms",
+      "explanation": "In an unbundled market the generator, wires utility and retailer have no common owner, and the end customer is their single connection point. Value from one flexible asset therefore reaches that customer as separate payments, instead of one bundled offer as in a vertically integrated utility.",
+      "speaker": "Joseph Vellone",
+      "at": "p0034"
+    },
+    {
+      "name": "Separate the non-exporters from the queue",
+      "explanation": "Sorting interconnection by whether power actually crosses to the grid clears low-risk applicants and shortens the wait for those who truly need review, instead of one line for both.",
+      "speaker": "Joseph Vellone",
+      "at": "p0037"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Vehicle-to-grid will become increasingly commonplace toward the end of the decade.",
+      "speaker": "Joseph Vellone",
+      "at": "p0014",
+      "quote": "we do think it’s gonna be actually increasingly commonplace toward the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "By 2030 managed charging and a car earning money while parked will feel much more normal to the typical American EV driver.",
+      "speaker": "Joseph Vellone",
+      "at": "p0041",
+      "quote": "I don’t know, 4 years to 2030, I do think that something that feels, like, relatively experimental today",
+      "deadline": "2030"
+    },
+    {
+      "text": "Texas will reach 1 million EVs on the road in about the next five years.",
+      "speaker": "Matt Boms",
+      "at": "p0015",
+      "quote": "in the next 5 or so years, I think we’re gonna hit the 1 million mark",
+      "deadline": "2031"
+    },
+    {
+      "text": "About 300,000 US EVs will return from lease in 2026, rising to 600,000 in 2027 and 700,000 in 2028, per Cox Automotive as cited by Vellone.",
+      "speaker": "Joseph Vellone",
+      "at": "p0044",
+      "quote": "Cox Automotive forecasts that about 300,000 EVs will return from lease in America this year in 2026",
+      "deadline": "2028"
+    },
+    {
+      "text": "BMW will sell bidirectional-capable vehicles starting with the 2027 model year.",
+      "speaker": "Joseph Vellone",
+      "at": "p0042",
+      "quote": "bidirectional-capable vehicles starting with the 2027 model year",
+      "deadline": "2027"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether EVs threaten grid stability",
+      "position": "EVs are a flexible resource that helps keep the grid stable, and record adoption has not brought it down.",
+      "against": "The view, held by unnamed critics over a number of years, that EVs are a threat to grid stability.",
+      "speaker": "Joseph Vellone",
+      "at": "p0050"
+    },
+    {
+      "topic": "Interconnection for grid-parallel vehicle operation",
+      "position": "Vehicles operating in parallel without exporting should not need an interconnection agreement.",
+      "against": "Utility and regulatory practice of requiring interconnection for such vehicles, now contested at the Texas commission in a push led by Ford.",
+      "speaker": "Matt Boms",
+      "at": "p0036"
+    },
+    {
+      "topic": "Whether customers will cede control of devices",
+      "position": "Texans accept third-party device control when the money is there, as smart thermostat programs showed.",
+      "against": "The expectation, attributed to unnamed skeptics, that privacy concerns would keep Texans from giving retailers control of thermostats.",
+      "speaker": "Matt Boms",
+      "at": "p0026"
+    }
+  ],
+  "concepts": [
+    "Electric Vehicle Charging Load",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Interconnection",
+    "Interconnection Queue",
+    "Revenue Stacking",
+    "Peak Demand",
+    "Peaking Power Plant",
+    "Energy Arbitrage",
+    "Time-of-Use Rate",
+    "Retail Choice",
+    "Retail Electric Provider",
+    "Transmission and Distribution Utility",
+    "Vertically Integrated Utility",
+    "Public Utility Commission",
+    "Speed to Power",
+    "Load Growth",
+    "Grid Resilience",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Managed EV Charging",
+      "definition": "Optimizing an EV's one-way power draw by delaying, slowing or pausing charging to match grid needs, with no export. Also called V1G.",
+      "aliases": ["V1G", "managed charging", "smart charging"]
+    },
+    {
+      "name": "Vehicle-to-Home",
+      "definition": "Using a bidirectional EV's battery to serve a home's load, for backup during outages or in parallel with the grid, without exporting to the grid.",
+      "aliases": ["V2H"]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Exporting power from an EV battery into the grid, which requires bidirectional hardware and a grid interconnection.",
+      "aliases": ["V2G"]
+    },
+    {
+      "name": "Grid-Parallel Operation",
+      "definition": "Running a battery or vehicle in sync with the grid to reduce a site's net consumption without exporting power, a mode contested in interconnection rules.",
+      "aliases": ["grid parallel mode", "grid-parallel"]
+    }
+  ],
+  "entities": [
+    {"name": "Joseph Vellone", "kind": "person"},
+    {"name": "Matt Boms", "kind": "person"},
+    {"name": "ChargeScape", "kind": "company"},
+    {"name": "ev.energy", "kind": "company"},
+    {"name": "Ford", "kind": "company"},
+    {"name": "BMW", "kind": "company"},
+    {"name": "Nissan", "kind": "company"},
+    {"name": "TXU Energy", "kind": "company"},
+    {"name": "Oncor Electric Delivery", "kind": "company"},
+    {"name": "CenterPoint Energy", "kind": "company"},
+    {"name": "Duke Energy", "kind": "company"},
+    {"name": "Consolidated Edison", "kind": "company"},
+    {"name": "Eversource Energy", "kind": "company"},
+    {"name": "Puget Sound Energy", "kind": "company"},
+    {"name": "Silicon Valley Power", "kind": "organization"},
+    {"name": "Cox Automotive", "kind": "company"},
+    {"name": "Public Utility Commission of Texas", "kind": "agency"},
+    {"name": "Electric Reliability Council of Texas", "kind": "market"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Cox Automotive forecast of US EV lease returns, 2026 to 2028",
+      "author": "Cox Automotive",
+      "at": "p0044"
+    },
+    {
+      "kind": "podcast",
+      "title": "Earlier Energy Capital episode with an NRG guest on the three components of the energy bill",
+      "author": null,
+      "at": "p0032"
+    },
+    {
+      "kind": "other",
+      "title": "Ford-led filing at the Texas commission on grid-parallel interconnection; show notes point to PUCT Project No. 54233",
+      "author": "Ford",
+      "at": "p0036"
+    }
+  ],
+  "open_questions": [
+    "How much of the 10 GW nameplate is actually plugged in, enrolled and dispatchable at the hours when the grid needs it?",
+    "Where will the PUCT draw the line between grid-parallel operation and export, and does that exempt non-exporting vehicles from interconnection?",
+    "Can a Texas retailer and wires utility bundle their EV incentives, or will payments stay separate?",
+    "How should distribution-level deferral value be quantified and paid when a wires utility gets no incentive for it today?",
+    "What does battery cycling from V2G cost the owner, given that the episode never prices degradation?",
+    "Does the reported safety case for interconnection differ from utilities' own view, which was not heard in this episode?"
+  ]
+}

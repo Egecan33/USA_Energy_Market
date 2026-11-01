@@ -1,0 +1,890 @@
+{
+  "episode_id": "cob-tuesday-2026-07-08-let-the-water-flow-digitally-as",
+  "one_liner": "Permian produced water is shifting from a disposal cost to a desalination and offtake build-out, but it needs scale, finished permits, and independently verified water data, and the guests want operators to move first.",
+  "summary": "Scott Tinker frames the problem: the Permian produces about 20 million barrels of water a day, three to five barrels per barrel of oil in the Delaware Basin. Deep injection changes fault pressure and raises earthquake frequency and magnitude; shallow injection has sent water back to the surface through old wellbores. His fix is to desalinate, which halves the brine volume to dispose of, and to send clean water to data centers, power plants and above all non-food crops now drawing down the Ogallala. Derek Tinker sizes that demand: cotton in nine counties near the Permian uses about 3.6 billion barrels a year. Adrianne Lopez explains why treatment is hard. Produced water is three to four times as salty as seawater and varies across the basin, so Texas Pacific found partial treatment unreliable. Its chain runs from about 150,000 TDS through pretreatment and freeze desalination to 20,000-30,000 TDS, then seawater reverse osmosis to about 300 ppm, then polishing and remineralization. Economics are the obstacle: disposal costs roughly $0.25 to $1 a barrel, desalination several times that. Tinker argues disposal costs rise while desalination falls with scale, and that operators, who own the water, must push first to protect their license to operate. Lopez counters that regulation is a real hurdle: Texas produced-water permits are unfinished, so her 10,000 b/d plant has few outlets for its 5,000 b/d of product. She sees commercial scale near 100,000 b/d, helped by co-location, waste heat and brine minerals such as lithium. Derek Tinker closes the argument on trust: as with USDA-sampled cotton bales, a few independently verified data points streamed publicly would let the water flow digitally as well as physically.",
+  "why_it_matters": "Water handling is a rising cost on Permian oil and associated gas supply, and it now ties into the power story: desalination is power-hungry at 4 to 7 kWh per barrel in pilots, can use behind-the-meter gas and waste heat, and could supply cooling water for gas plants and data centers facing rural opposition over aquifer use. Anyone modelling Permian breakevens, West Texas load or data center siting should track the disposal-versus-desalination cost gap and the TCEQ permit queue.",
+  "signal": 4,
+  "pillars": [
+    "oil-refined-products",
+    "demand-load-growth",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Adrianne Lopez",
+      "role": "Research and Development Manager",
+      "org": "Texas Pacific Water Resources"
+    },
+    {
+      "name": "Scott Tinker",
+      "role": "Chairman; Director Emeritus of the Bureau of Economic Geology",
+      "org": "Switch Energy Alliance; University of Texas"
+    },
+    {
+      "name": "Derek Tinker",
+      "role": "Founder",
+      "org": "Agnostic Data Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:30",
+      "title": "Market recap: rotation, Hormuz and gas",
+      "summary": "Mike Bradley covers sector rotation out of chips, oil near $70 after new ship attacks, European gas at $16 with storage 25% below normal, and the IEA forecast of a 0.5% fall in 2026 global gas demand."
+    },
+    {
+      "at": "00:10:21",
+      "title": "Scale of the produced water problem",
+      "summary": "Scott Tinker traces shale water volumes, induced earthquakes, TexNet, shallow injection breakouts and the 20 million b/d now managed, then lays out cleanup, half-volume brine disposal and offtake by data centers, power and agriculture."
+    },
+    {
+      "at": "00:15:31",
+      "title": "What is in the water",
+      "summary": "Adrianne Lopez describes salinity, bacteria, hydrocarbons, frac chemicals, NORM and heavy metals, and why water quality varies across the basin and over time."
+    },
+    {
+      "at": "00:18:46",
+      "title": "Disposal capacity and the cost direction",
+      "summary": "The parking lot analogy: subsurface space fills and nobody leaves, so water moves farther and disposal costs rise, while desalination remains more expensive today but should fall with scale."
+    },
+    {
+      "at": "00:21:57",
+      "title": "Agricultural demand and treatment depth",
+      "summary": "Derek Tinker sizes Ogallala and cotton water use. Lopez explains why greenhouse trials pushed Texas Pacific to full desalination plus remineralization, and walks through the freeze and reverse osmosis treatment train."
+    },
+    {
+      "at": "00:27:11",
+      "title": "Brine and who moves first",
+      "summary": "Brine stays injectable at half the volume. The discussion moves to constraints in the Permian: power, land, one river, co-location and unfinished regulation."
+    },
+    {
+      "at": "00:33:00",
+      "title": "Permits: TPDES and TLAP",
+      "summary": "Lopez explains surface discharge and land application permits, the shift of land application from the Railroad Commission to TCEQ, and the five permits queued near Red Bluff Reservoir."
+    },
+    {
+      "at": "00:35:44",
+      "title": "Dominoes and the 10,000 b/d plant",
+      "summary": "Scott Tinker says operators must drive scale to protect their license to operate. Lopez replies that regulation limits outlets and explains why a 10,000 b/d semi-commercial site was the chosen step."
+    },
+    {
+      "at": "00:43:58",
+      "title": "Cost crossover and who pays",
+      "summary": "Disposal is put at $0.25 to $1 per barrel against multiples of that for desalination, with rising disposal costs, falling desalination costs, and a ranking of who can pay: AI, then power, then agriculture."
+    },
+    {
+      "at": "00:47:41",
+      "title": "Lithium and other brine value",
+      "summary": "Lopez covers lithium, iodine and ammonia, overlap with recycling pretreatment, and co-location with waste heat and data centers."
+    },
+    {
+      "at": "00:50:23",
+      "title": "Monitoring and public trust",
+      "summary": "Discussion of produced-water monitoring requirements, AI on SCADA data, the NPDES Plus analysis, and Derek Tinker's cotton-bale model for streaming verified data to the public."
+    },
+    {
+      "at": "00:58:06",
+      "title": "Power use, renewables and commercial scale",
+      "summary": "Lopez gives 4 to 7 kWh per barrel in piloting and her hybrid site power setup. The group discusses intermittent wind, ramping limits, 100,000 b/d scale and 400,000 b/d proposals."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Delaware Basin wells produce about 3 to 5 barrels of water for each barrel of oil.",
+      "kind": "number",
+      "speaker": "Scott Tinker",
+      "at": "00:10:21",
+      "quote": "Delaware basin, you're looking at 3 to five barrels of water per barrel of oil produced",
+      "concepts": ["Produced Water", "Water-Oil Ratio"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Permian produces on the order of 20 million barrels of water a day that must be managed, and the speaker describes it as old ocean water that can be neither drunk nor used on food crops untreated.",
+      "kind": "number",
+      "speaker": "Scott Tinker",
+      "at": "00:11:55",
+      "quote": "on the order of 20 million barrels of water a day",
+      "concepts": ["Produced Water"],
+      "confidence": "high"
+    },
+    {
+      "text": "Injected water triggers earthquakes by changing pressure conditions near natural faults, which lets them slip; Scott Tinker rejects the idea that it lubricates them.",
+      "kind": "mechanism",
+      "speaker": "Scott Tinker",
+      "at": "00:11:55",
+      "quote": "they change the pressure conditions and so that pressure changes and those faults can slip",
+      "concepts": ["Induced Seismicity", "Saltwater Disposal Well"],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving Permian disposal to shallower horizons reduced the deep-injection problem but sent some water back to the surface through old wellbores.",
+      "kind": "fact",
+      "speaker": "Scott Tinker",
+      "at": "00:11:55",
+      "quote": "we start to see some of that water coming up through old well boards to the surface",
+      "concepts": ["Saltwater Disposal Well", "Produced Water"],
+      "confidence": "high"
+    },
+    {
+      "text": "Desalinating produced water and injecting only the concentrated brine cuts disposal volume in half, which is the main link between beneficial reuse and lower seismic risk.",
+      "kind": "mechanism",
+      "speaker": "Scott Tinker",
+      "at": "00:13:35",
+      "quote": "Cut the volume of brine in half. Dispose that. That helps. That helps with earthquakes.",
+      "concepts": ["Produced Water Desalination", "Induced Seismicity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center 'closed loop' cooling claims cover only the building and its components, not the water used to cool the power generation serving them, according to Scott Tinker.",
+      "kind": "opinion",
+      "speaker": "Scott Tinker",
+      "at": "00:13:35",
+      "quote": "they're only talking about the system itself, the the shell and the components in it, not the power generation",
+      "concepts": ["Data Center", "Data Center Water Consumption"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Non-food crop farmland lies only about 30 to 60 miles from the Permian and pumps from the Ogallala, a fossil aquifer that is not recharged in real time, so produced water could let the aquifer rest for decades.",
+      "kind": "mechanism",
+      "speaker": "Scott Tinker",
+      "at": "00:13:35",
+      "quote": "that aquifer is a fossil aquifer",
+      "concepts": ["Ogallala Aquifer", "Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Produced water is about three to four times as salty as seawater and also carries toxic bacteria, oil and gas, and fracturing and separation chemicals, so seawater desalination alone cannot treat it.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:15:31",
+      "quote": "produced water is about three to four times as salty as seawater",
+      "concepts": ["Produced Water", "Total Dissolved Solids"],
+      "confidence": "high"
+    },
+    {
+      "text": "Produced water quality differs from the Midland to the Delaware Basin in salt, oil, H2S and bacteria and changes over time, so treatment trains must be robust to variable feed water.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:16:43",
+      "quote": "there's different qualities of produced water in the Midland basin all the way to the Delaware basin",
+      "concepts": ["Produced Water", "Produced Water Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "Cotton in the nine counties closest to the Permian uses about 3.6 billion barrels of water a year, against about 8 billion for cotton across the Ogallala region and 36 billion for all Great Plains agriculture; Derek Tinker compares this with 2 to 2.3 billion barrels a year if half the Texas Permian's produced water were cleaned.",
+      "kind": "number",
+      "speaker": "Derek Tinker",
+      "at": "00:21:57",
+      "quote": "the nine surrounding counties closest to the Perian um use close to 3.6 6 billion barrels of water a year in cotton alone",
+      "concepts": ["Ogallala Aquifer", "Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Pacific's greenhouse trials with alfalfa and native plants showed that stopping treatment partway does not work: water must be cleaned fully and then have minerals added back, because produced water varies too much.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:23:42",
+      "quote": "we really do have to go all the way clean and then add these minerals back",
+      "concepts": ["Beneficial Reuse of Produced Water", "Produced Water Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "Using raw desalination brine to remineralize irrigation water failed in Texas Pacific's trials because the brine fertilizer stream was unpredictable and could carry metals.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09",
+      "quote": "that fertilizer stream of brine was was unpredictable and can have metals in it",
+      "concepts": ["Beneficial Reuse of Produced Water", "Produced Water Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas Pacific's treatment train takes feed at about 150,000 TDS through pretreatment for oil, solids and bacteria, then freeze desalination to 20,000-30,000 TDS (about ocean salinity), so that conventional membranes can handle the next step.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09",
+      "quote": "we go from that very high salinity, three to four times the ocean, about 150,000 down to about 30,000 20 to 30,000 TDS",
+      "concepts": ["Freeze Desalination", "Total Dissolved Solids"],
+      "confidence": "high"
+    },
+    {
+      "text": "After freeze desalination, seawater reverse osmosis takes the water to about 300 ppm, mostly salts, calcium and magnesium; polishing then removes traces such as ammonia and VOCs. The result is so clean that minerals must be added back before river or crop use.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09",
+      "quote": "So at this point now we're around 300 parts per million.",
+      "concepts": ["Reverse Osmosis", "Produced Water Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "Desalination recovers about half of intake as clean water: a 10,000 b/d plant yields about 5,000 b/d, and Scott Tinker's brine figure of about 300,000 TDS is what a 150,000 TDS feed reaches at that recovery.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36",
+      "quote": "say 10,000 barrels a day, where we're at right now, we'll only be producing 5,000 barrels a day",
+      "concepts": ["Produced Water Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas regulates produced-water discharge to rivers through a TPDES permit under TCEQ, while land application moved in the last legislative session from the Railroad Commission to TCEQ as a TLAP permit that is still in development.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:33:00",
+      "quote": "It changed in the last session to be under TCQ's jurisdiction.",
+      "concepts": ["Beneficial Reuse of Produced Water"],
+      "confidence": "high"
+    },
+    {
+      "text": "Five permits totalling a little over one million gallons a day were queued to discharge into the watershed around Red Bluff Reservoir in the Permian, as Lopez recalled it.",
+      "kind": "number",
+      "speaker": "Adrianne Lopez",
+      "at": "00:34:24",
+      "quote": "there are five permits in Q to discharge into this local watershed",
+      "concepts": ["Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Disposal is cheaper per barrel than desalinating and piping water today, but Scott Tinker argues the gap will close because disposal costs are rising while desalination and transport costs will fall with scale.",
+      "kind": "forecast",
+      "speaker": "Scott Tinker",
+      "at": "00:18:46",
+      "quote": "the disposal cost is going up and the del and movement cost is going to come down with economies of scale",
+      "concepts": ["Produced Water Desalination", "Saltwater Disposal Well"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scott Tinker puts Permian disposal at about $0.25-0.50 to $1 a barrel and desalination at about two to four times that; the transcript reads 'three months, maybe two, maybe four', which is probably a mishearing of 'three bucks', so the desalination figure is uncertain.",
+      "kind": "number",
+      "speaker": "Scott Tinker",
+      "at": "00:43:58",
+      "quote": "25 50 cents to a buck a barrel for disosal",
+      "concepts": ["Saltwater Disposal Well", "Produced Water Desalination"],
+      "confidence": "low"
+    },
+    {
+      "text": "Permian disposal costs are rising because water must move farther, injection rates and volumes are lower, and receiving formations are poorer.",
+      "kind": "mechanism",
+      "speaker": "Scott Tinker",
+      "at": "00:45:04",
+      "quote": "the bucka barrel side is going up because further distances, lower rates and volumes",
+      "concepts": ["Saltwater Disposal Well"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scott Tinker ranks willingness to pay for treated water with AI highest, then power generation, with agriculture lowest because it can pay only about ten cents a barrel without incentives; he argues Texas will likely need to incentivize that group.",
+      "kind": "opinion",
+      "speaker": "Scott Tinker",
+      "at": "00:37:20",
+      "quote": "They can't afford more than about a dime.",
+      "concepts": ["Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil and gas operators own the water and, Scott Tinker argues, must lead by accepting higher near-term cost than disposal to keep their license to operate, since the technology already exists. He advises Crystal Clearwater Resources, a desalination company.",
+      "kind": "opinion",
+      "speaker": "Scott Tinker",
+      "at": "00:35:44",
+      "quote": "the industry itself which is the owner and and the powerful component of this needs to drive this",
+      "concepts": ["Produced Water", "Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ownership of what is in produced water has been heavily debated, and Scott Tinker believes it is settling on the subsurface mineral owner, as with oil.",
+      "kind": "opinion",
+      "speaker": "Scott Tinker",
+      "at": "00:37:20",
+      "quote": "the mineral the mineral owner owns that",
+      "concepts": ["Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Pacific built 10,000 b/d in Orla because it is semi-commercial yet small enough not to be held back by regulation, but until permits are finished it has few outlets for the 5,000 b/d of product and will likely stick to rehabilitation work. The company is an interested party.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:39:20",
+      "quote": "I still have very little options of what I can do with that water",
+      "concepts": ["Produced Water Desalination", "Beneficial Reuse of Produced Water"],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas Pacific sees commercial economics starting at about 100,000 b/d of intake, and some proposed sites reach 400,000 b/d.",
+      "kind": "number",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36",
+      "quote": "scale for us is somewhere around 100,000 barrels a day",
+      "concepts": ["Produced Water Desalination"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Pacific's desalination pilot used about 4 to 7 kWh per barrel, varying with salinity because the system must run hotter or colder, so the cost per barrel depends on the delivered price of a kilowatt-hour. Lopez expects improvement and smaller swings at scale.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:58:06",
+      "quote": "how much did that kilowatt hour cost",
+      "concepts": ["Produced Water Desalination", "Freeze Desalination"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 10,000 b/d Orla site uses about 1.4 MW of line power plus about 5 MW of on-site gas generation, chosen because line power is hard to obtain in the Permian and because waste heat can compound brine, add freeze capacity or improve RO efficiency.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:59:41",
+      "quote": "we have an additional five megs being generated uh with natural gas",
+      "concepts": ["Behind-the-Meter Gas Generation", "Waste Heat Recovery"],
+      "confidence": "high"
+    },
+    {
+      "text": "Lithium extraction needs nearly the same pretreatment as oilfield water recycling and is relatively passive, so the 5 to 6 million b/d already recycled in the Permian could pass through extraction before returning to industry or going to desalination.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:47:41",
+      "quote": "a lot of the pre-treatment that is required for lithium extraction is almost exactly the same pre-treatment",
+      "concepts": ["Produced Water", "Brine Mining"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Waste heat from large power projects would help concentrate brine, and desalinated product could supply lithium refining without fresh water, which is the co-location case Texas Pacific wants to prove.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "00:49:04",
+      "quote": "Heat is really important in the brine concentration piece as well.",
+      "concepts": ["Co-Location", "Waste Heat Recovery", "Brine Mining"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The produced-water permit framework adds in-stream monitoring beyond normal industrial discharge permits, and Texas Pacific collects some readings every 30 seconds, sharing inferences and regulatory reports rather than the raw stream.",
+      "kind": "fact",
+      "speaker": "Adrianne Lopez",
+      "at": "00:53:34",
+      "quote": "some of them every 30 seconds some of them every minute",
+      "concepts": ["Beneficial Reuse of Produced Water"],
+      "confidence": "high"
+    },
+    {
+      "text": "Derek Tinker proposes a cotton-style trust system for water: agreed indicators, sampled independently and published in real time, in the way USDA samples bales so each traces to a quality record.",
+      "kind": "opinion",
+      "speaker": "Derek Tinker",
+      "at": "00:55:16",
+      "quote": "that will allow the water to flow digitally as well as physically",
+      "concepts": ["Beneficial Reuse of Produced Water"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treated produced water would be the first credible input of water to the region in its history, which Scott Tinker sees as a major public-standing opportunity for oil and gas and data centers.",
+      "kind": "opinion",
+      "speaker": "Scott Tinker",
+      "at": "00:56:50",
+      "quote": "the first credible input of water in in history in the region",
+      "concepts": ["Beneficial Reuse of Produced Water", "Data Center Water Consumption"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas protests against AI data centers come from rural people worried about the Ogallala rather than from fracking or climate activists, so verified water tracking could change how the buildout is perceived.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "01:01:15",
+      "quote": "they don't want the Ogalala being used on these big data centers",
+      "concepts": ["Data Center", "Data Center Water Consumption", "Ogallala Aquifer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excess wind could run desalination, but larger plants are harder to cycle and frequent changes bring very high power demand, so intermittent supply does not transfer easily to commercial sites.",
+      "kind": "mechanism",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36",
+      "quote": "it's a lot more difficult to just turn things on and off",
+      "concepts": ["Produced Water Desalination"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The IEA's report projected 2026 global gas demand down about 0.5%, with Asia down about 0.5% on coal-gas switching and the Middle East down about 4%, its first decline since 1993, per Mike Bradley.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50",
+      "quote": "global gas demand being down about a half a percent for 2026",
+      "concepts": ["Coal-Gas Switching"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Permian produced water volume",
+      "value": "about 20 million",
+      "unit": "barrels per day",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Scott Tinker",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Delaware Basin water-oil ratio",
+      "value": "3 to 5",
+      "unit": "barrels of water per barrel of oil",
+      "as_of": "2026-07",
+      "region": "Delaware Basin",
+      "speaker": "Scott Tinker",
+      "at": "00:10:21"
+    },
+    {
+      "metric": "Permian produced water already recycled",
+      "value": "5 to 6 million",
+      "unit": "barrels per day",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:49:04"
+    },
+    {
+      "metric": "Produced water feed salinity",
+      "value": "about 150,000",
+      "unit": "mg/L TDS",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09"
+    },
+    {
+      "metric": "Salinity after freeze desalination",
+      "value": "20,000 to 30,000",
+      "unit": "mg/L TDS",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09"
+    },
+    {
+      "metric": "Salinity after seawater reverse osmosis",
+      "value": "about 300",
+      "unit": "ppm",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09"
+    },
+    {
+      "metric": "Brine salinity after desalination",
+      "value": "about 300,000",
+      "unit": "mg/L TDS",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Scott Tinker",
+      "at": "00:27:11"
+    },
+    {
+      "metric": "Clean water recovery at Texas Pacific demonstration plant",
+      "value": "5,000 from 10,000",
+      "unit": "barrels per day output from intake",
+      "as_of": "2026-07",
+      "region": "Orla, Texas",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36"
+    },
+    {
+      "metric": "Desalination energy use in pilot",
+      "value": "4 to 7",
+      "unit": "kWh per barrel (said as kilowatts per barrel)",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:58:06"
+    },
+    {
+      "metric": "Orla site line power",
+      "value": "1.4",
+      "unit": "MW",
+      "as_of": "2026-07",
+      "region": "Orla, Texas",
+      "speaker": "Adrianne Lopez",
+      "at": "00:59:41"
+    },
+    {
+      "metric": "Orla site on-site gas generation",
+      "value": "5",
+      "unit": "MW",
+      "as_of": "2026-07",
+      "region": "Orla, Texas",
+      "speaker": "Adrianne Lopez",
+      "at": "00:59:41"
+    },
+    {
+      "metric": "Produced water disposal cost",
+      "value": "$0.25-0.50 to $1",
+      "unit": "dollars per barrel",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Scott Tinker",
+      "at": "00:43:58"
+    },
+    {
+      "metric": "Desalination cost relative to disposal",
+      "value": "2x to 4x (absolute figure garbled in transcript)",
+      "unit": "multiple of disposal cost",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Scott Tinker",
+      "at": "00:43:58"
+    },
+    {
+      "metric": "What agriculture can pay for water",
+      "value": "about 0.10",
+      "unit": "dollars per barrel",
+      "as_of": "2026-07",
+      "region": "Texas",
+      "speaker": "Scott Tinker",
+      "at": "00:37:20"
+    },
+    {
+      "metric": "Commercial scale for Texas Pacific",
+      "value": "about 100,000",
+      "unit": "barrels per day intake",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36"
+    },
+    {
+      "metric": "Largest proposed desalination sites",
+      "value": "400,000",
+      "unit": "barrels per day",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "01:04:53"
+    },
+    {
+      "metric": "Plants at 500,000 b/d needed for all Permian water",
+      "value": "40",
+      "unit": "plants",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Unclear speaker",
+      "at": "01:04:53"
+    },
+    {
+      "metric": "Discharge volume in the TCEQ permit queue near Red Bluff Reservoir",
+      "value": "over 1 million",
+      "unit": "gallons per day across five permits",
+      "as_of": "2026-07",
+      "region": "Permian Basin",
+      "speaker": "Adrianne Lopez",
+      "at": "00:34:24"
+    },
+    {
+      "metric": "Great Plains agricultural water use",
+      "value": "about 36 billion",
+      "unit": "barrels per year",
+      "as_of": "2026-07",
+      "region": "Great Plains",
+      "speaker": "Derek Tinker",
+      "at": "00:21:57"
+    },
+    {
+      "metric": "Cotton water use in Ogallala region",
+      "value": "about 8 billion",
+      "unit": "barrels per year",
+      "as_of": "2026-07",
+      "region": "Ogallala region",
+      "speaker": "Derek Tinker",
+      "at": "00:21:57"
+    },
+    {
+      "metric": "Cotton water use in nine counties near the Permian",
+      "value": "about 3.6 billion",
+      "unit": "barrels per year",
+      "as_of": "2026-07",
+      "region": "West Texas",
+      "speaker": "Derek Tinker",
+      "at": "00:21:57"
+    },
+    {
+      "metric": "Cleaned water if half of Texas Permian volume were treated",
+      "value": "2 to 2.3 billion",
+      "unit": "barrels per year",
+      "as_of": "2026-07",
+      "region": "Texas Permian",
+      "speaker": "Derek Tinker",
+      "at": "00:21:57"
+    },
+    {
+      "metric": "WTI crude price",
+      "value": "about 70",
+      "unit": "dollars per barrel",
+      "as_of": "2026-07-08",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "US natural gas price",
+      "value": "about 3.20 to 3.30",
+      "unit": "dollars per MMBtu",
+      "as_of": "2026-07-08",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "European gas price",
+      "value": "about 14 rising to 16",
+      "unit": "dollars per MMBtu",
+      "as_of": "2026-07-08",
+      "region": "Europe",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "European gas inventories versus normal",
+      "value": "about 25% below",
+      "unit": "percent",
+      "as_of": "2026-07-08",
+      "region": "Europe",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "IEA 2026 global gas demand change",
+      "value": "about -0.5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "IEA 2026 Middle East gas demand change",
+      "value": "about -4",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Middle East",
+      "speaker": "Michael Bradley",
+      "at": "00:05:50"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Parking lot nobody leaves",
+      "explanation": "Maynard Holt pictures disposal capacity as a parking lot with fewer spaces each day; Scott Tinker adds that cars never leave, so every injected barrel permanently uses pore space, and new volume must travel farther to new horizons, which raises cost per barrel.",
+      "speaker": "Scott Tinker",
+      "at": "00:18:46"
+    },
+    {
+      "name": "Desalination mass balance",
+      "explanation": "Clean water out equals about half of intake, so salt stays in the other half: 10,000 b/d in gives 5,000 b/d product, and 150,000 TDS feed gives roughly 300,000 TDS brine. Gross volume cannot be counted as usable supply, and the brine still needs injection at half the volume.",
+      "speaker": "Scott Tinker",
+      "at": "00:27:11"
+    },
+    {
+      "name": "Stage salinity to the technology",
+      "explanation": "Freeze desalination exists to bring water from 150,000 TDS to about seawater salinity, the range where mature seawater reverse osmosis works, so each step does the part the next step cannot.",
+      "speaker": "Adrianne Lopez",
+      "at": "00:25:09"
+    },
+    {
+      "name": "Desalination cost is an energy price question",
+      "explanation": "Cost per barrel starts from kWh per barrel times the delivered price per kWh. At 4 to 7 kWh per barrel the answer depends on the salinity of the feed and on site power, so a single cost figure means little without both.",
+      "speaker": "Adrianne Lopez",
+      "at": "00:58:06"
+    },
+    {
+      "name": "Cost crossover",
+      "explanation": "Compare a rising disposal curve, driven by distance, poorer rates and license to operate, with a falling desalination and transport curve, driven by module scale and sunk pipelines. The decision is when they cross, not what each costs today, and brine mineral revenue shifts the crossing earlier.",
+      "speaker": "Scott Tinker",
+      "at": "00:45:04"
+    },
+    {
+      "name": "Dominoes of produced water",
+      "explanation": "Operators own the water, midstream moves and treats it, regulators permit it once offtakers exist, and end users take it. Each waits on the next, so the owner with the most to lose has to knock over the first domino.",
+      "speaker": "Scott Tinker",
+      "at": "00:35:44"
+    },
+    {
+      "name": "Water flowing digitally as well as physically",
+      "explanation": "Attach a verified record to each physical unit, as USDA does for cotton bales, and treat the system like a grain elevator: if entry is known and defensible, exit is too. Stakeholders then rely on a shared data record instead of the seller's word.",
+      "speaker": "Derek Tinker",
+      "at": "00:55:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Desalination costs will come down as 10,000 b/d modules and different technologies come online.",
+      "speaker": "Scott Tinker",
+      "at": "00:45:04",
+      "quote": "we're for sure going to see that come at that",
+      "deadline": null
+    },
+    {
+      "text": "If the industry falls behind on produced water, regulators will step in and prescribe what it must do.",
+      "speaker": "Scott Tinker",
+      "at": "00:37:20",
+      "quote": "the regulators drop in and say hey we're going to tell you what to do",
+      "deadline": null
+    },
+    {
+      "text": "E&P companies reporting Q2 2026 results will say they will keep second-half spending at the maintenance-type level of the first half.",
+      "speaker": "Michael Bradley",
+      "at": "00:04:27",
+      "quote": "My guess is they're going to say they're going to continue what they've done",
+      "deadline": "2026-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Pace-setter for scale",
+      "position": "Regulation is a big hurdle to scale: without finished permits a 10,000 b/d plant has few places to send treated water, so capital is at risk ahead of the framework.",
+      "against": "Scott Tinker's view that the technology is ready and the industry just needs to drive to scale now.",
+      "speaker": "Adrianne Lopez",
+      "at": "00:39:20"
+    },
+    {
+      "topic": "Pecos River discharge",
+      "position": "Discharging treated water to the Pecos is being discussed, but better uses exist.",
+      "against": "The proposal, as discussed in the industry, to dump cleaned water into the Pecos River.",
+      "speaker": "Scott Tinker",
+      "at": "00:13:35"
+    },
+    {
+      "topic": "Stepwise fit-for-purpose treatment",
+      "position": "Partial treatment does not work for land or water application because of variability; water must go all the way clean, then be remineralized.",
+      "against": "The view put by Maynard Holt that water can be used at various stages of cleanup.",
+      "speaker": "Adrianne Lopez",
+      "at": "00:23:42"
+    },
+    {
+      "topic": "Data center closed-loop water claims",
+      "position": "Closed-loop claims omit the cooling water of the associated power generation.",
+      "against": "Data center operators who say they run closed-loop systems.",
+      "speaker": "Scott Tinker",
+      "at": "00:13:35"
+    },
+    {
+      "topic": "Running desalination on intermittent wind",
+      "position": "As systems grow it becomes much harder to cycle them, and frequent changes create very high power demand.",
+      "against": "Scott Tinker's suggestion that plants can be turned on and off to use excess wind.",
+      "speaker": "Adrianne Lopez",
+      "at": "01:03:36"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Gas Generation",
+    "Co-Location",
+    "Data Center",
+    "Coal-Gas Switching"
+  ],
+  "new_concepts": [
+    {
+      "name": "Produced Water",
+      "definition": "Water brought to the surface with oil and gas, largely ancient saline formation water plus hydrocarbons, chemicals and metals.",
+      "aliases": ["oilfield produced water", "oilfield wastewater"]
+    },
+    {
+      "name": "Water-Oil Ratio",
+      "definition": "Barrels of water produced per barrel of oil, the main driver of water handling cost in a basin.",
+      "aliases": ["WOR", "water to oil ratio"]
+    },
+    {
+      "name": "Saltwater Disposal Well",
+      "definition": "A well that injects produced water underground for permanent disposal, into deep or shallow formations.",
+      "aliases": ["SWD", "SWD well", "saltwater disposal", "salt water disposal"]
+    },
+    {
+      "name": "Induced Seismicity",
+      "definition": "Earthquakes caused by human activity such as fluid injection, which changes pressure near faults and lets them slip.",
+      "aliases": ["injection-induced seismicity", "induced earthquakes"]
+    },
+    {
+      "name": "Produced Water Desalination",
+      "definition": "Removing salts and contaminants from produced water to make usable clean water, leaving a concentrated brine stream for disposal or mineral recovery.",
+      "aliases": ["produced water desal", "produced water treatment"]
+    },
+    {
+      "name": "Beneficial Reuse of Produced Water",
+      "definition": "Using treated produced water outside the oilfield, as for agriculture, cooling, river discharge or land rehabilitation, instead of injecting it.",
+      "aliases": ["beneficial reuse", "produced water reuse"]
+    },
+    {
+      "name": "Freeze Desalination",
+      "definition": "Separating fresh water from salt by forming ice from high-salinity water, used here to lower produced water to a salinity reverse osmosis can handle.",
+      "aliases": ["freeze desal"]
+    },
+    {
+      "name": "Reverse Osmosis",
+      "definition": "A membrane process that pushes water through under pressure, leaving salts behind, standard for seawater desalination.",
+      "aliases": ["RO", "SWRO", "seawater reverse osmosis"]
+    },
+    {
+      "name": "Total Dissolved Solids",
+      "definition": "The concentration of dissolved salts and minerals in water, the standard measure of salinity, reported in mg/L or ppm.",
+      "aliases": ["TDS"]
+    },
+    {
+      "name": "Ogallala Aquifer",
+      "definition": "A large Great Plains fossil groundwater reservoir with little recharge, heavily drawn down by irrigation.",
+      "aliases": ["High Plains Aquifer"]
+    },
+    {
+      "name": "Brine Mining",
+      "definition": "Recovering dissolved minerals such as lithium and iodine from produced water or desalination brine.",
+      "aliases": ["produced water lithium", "brine mineral recovery"]
+    },
+    {
+      "name": "Waste Heat Recovery",
+      "definition": "Capturing unused heat from generators or industrial plants to do useful work, such as concentrating brine.",
+      "aliases": ["waste heat"]
+    },
+    {
+      "name": "Data Center Water Consumption",
+      "definition": "Water used by data centers for cooling, directly on site and indirectly through the electricity they consume.",
+      "aliases": ["data center water use", "data center water usage"]
+    }
+  ],
+  "entities": [
+    {"name": "Permian Basin", "kind": "market"},
+    {"name": "Delaware Basin", "kind": "market"},
+    {"name": "Texas Pacific Water Resources", "kind": "company"},
+    {"name": "Crystal Clearwater Resources", "kind": "company"},
+    {"name": "Agnostic Data Group", "kind": "company"},
+    {"name": "Switch Energy Alliance", "kind": "organization"},
+    {"name": "Railroad Commission of Texas", "kind": "agency"},
+    {"name": "Texas Commission on Environmental Quality", "kind": "agency"},
+    {"name": "National Petroleum Council", "kind": "organization"},
+    {"name": "TexNet", "kind": "organization"},
+    {"name": "International Energy Agency", "kind": "agency"},
+    {"name": "Adrianne Lopez", "kind": "person"},
+    {"name": "Scott Tinker", "kind": "person"},
+    {"name": "Derek Tinker", "kind": "person"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "National Petroleum Council produced water study",
+      "author": "National Petroleum Council",
+      "at": "00:37:20"
+    },
+    {
+      "kind": "dataset",
+      "title": "NPDES Plus analysis of produced water contaminants",
+      "author": "Consortium with treatment providers and universities",
+      "at": "00:53:34"
+    },
+    {
+      "kind": "dataset",
+      "title": "TexNet seismic monitoring network",
+      "author": null,
+      "at": "00:10:21"
+    },
+    {
+      "kind": "report",
+      "title": "IEA 3Q26 Gas Market Report",
+      "author": "International Energy Agency",
+      "at": "00:05:50"
+    }
+  ],
+  "open_questions": [
+    "What final standards will TCEQ set for treated produced water under TPDES and TLAP, and when?",
+    "At what disposal price does desalination cross over once brine minerals and co-location are included?",
+    "Who pays the gap for agriculture, given farmers can afford only about ten cents a barrel?",
+    "Can pipelines and lined ponds move water to cotton counties at a cost that survives the economics?",
+    "Which data points would regulators and the public accept as proof of quality, and who should verify them independently?",
+    "How much of the 20 million b/d can actually reach desalination when plants at 100,000 to 500,000 b/d need so many sites, and enough power and land?",
+    "Does desalinating at scale change oil and associated gas supply costs materially in the Delaware Basin?"
+  ]
+}

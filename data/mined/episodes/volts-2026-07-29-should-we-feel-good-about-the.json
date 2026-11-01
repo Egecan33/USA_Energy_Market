@@ -1,0 +1,439 @@
+{
+  "episode_id": "volts-2026-07-29-should-we-feel-good-about-the",
+  "one_liner": "Bermel's ratio analysis finds about three-quarters of IRA-era clean capacity survives OB3, so she ranks permitting reform and clean firm above restoring wind and solar credits; Roberts contests the framing.",
+  "summary": "Lily Bermel took Energy Innovation's two power-sector scenarios, Biden policy (IRA plus power plant rules) and current policy (OB3 with no rules), and divided one by the other. Over the coming decade 74% of clean capacity, 71% of clean generation and 67% of emissions reductions survive. Solar and batteries keep about 80%, distributed solar about 95%, and onshore wind only 47%. Fossil capacity barely moves, up 4%, but it runs harder, with generation up 19% and a mix shifted toward retained coal. Her lag analysis shows solar reaching its 2031 Biden-policy level about 2.5 years late. Roberts pushes back: lags compound to 44 deployment years by 2035, and the 2.8 gigatons of extra CO2 cannot be recovered. They then walk through what the model omits. Interior's permitting campaign, the demand surge and behind-the-meter gas make the glass emptier. Nuclear restarts, contracted geothermal and cost declines make it fuller. Bermel still nets to glass half full. Both scenarios sit under a ceiling set by permitting and interconnection, which the model represents as a literal cap on additions. Bermel therefore ranks bipartisan permitting reform, which she calls free money, above restoring wind and solar credits, and wants patient capital for clean firm. Roberts objects that letting Republicans polarize an issue out of bounds cedes the space of the possible, and that transmission could be next. He also questions why storage cannot eventually become firm, and why grid utilization gets called marginal. Bermel answers with scale: 200 GW is only 15% of a 1,300 GW doubling. She closes by arguing that 2021's conditions have inverted and that ambition should be measured by durable results.",
+  "why_it_matters": "It gives a compact, reusable way to measure policy damage (scenario ratios and deployment lags) and shows a live split inside the climate policy community over whether the next Democratic priority should be credits or permitting and clean firm. Anyone forecasting US build-out should note the wind versus solar divergence, and that the ratios deliberately set aside absolute gigawatts, the demand surge, behind-the-meter gas and executive-branch permitting actions.",
+  "signal": 3,
+  "pillars": ["federal-policy-tax", "generation", "transmission-interconnection", "demand-load-growth", "storage-flexibility"],
+  "guests": [
+    { "name": "Lily Bermel", "role": "Author of the research commentary; former member of John Kerry's international climate team", "org": "Center on Global Energy Policy (CGEP)" }
+  ],
+  "sections": [
+    { "at": "p0003", "title": "Why run the analysis", "summary": "Bermel wanted to know how much of the clean energy future promised by Biden policy still arrives under OB3 over the coming decade, the window later policy can still change." },
+    { "at": "p0008", "title": "Headline ratios: 74, 71, 67", "summary": "Scope is power sector only, laws plus regulations. Clean capacity 74%, clean generation 71%, emissions reductions 67%; fossil capacity up 4% but generation up 19%." },
+    { "at": "p0030", "title": "Decomposing clean energy", "summary": "Solar and batteries hold near 80%, distributed solar 95%, offshore wind 100% of a tiny pipeline, onshore wind 47%. The gap measures credit dependence; the remainder measures market momentum." },
+    { "at": "p0038", "title": "Lag analysis and the half-empty rejoinder", "summary": "Bermel explains the deployment lag method and the 2.5-year solar result. Roberts counters with cumulative deployment years and the 2.8 gigatons of unrecoverable CO2." },
+    { "at": "p0060", "title": "The missing third scenario", "summary": "A pre-2021 counterfactual used different demand assumptions so cannot be compared directly, but Trump II policy reads better on paper than Trump I, and demand is higher." },
+    { "at": "p0079", "title": "What the model leaves out", "summary": "Non-power sectors, Interior's permitting campaign, higher demand, behind-the-meter gas, nuclear restarts and extensions, contracted geothermal, cost declines and boom-bust dynamics, with Bermel still netting positive." },
+    { "at": "p0171", "title": "Demand growth as a pull for clean energy", "summary": "Bermel argues AI demand pulls in clean additions and funds grid growth ahead of a later electrification wave that may be as large or larger." },
+    { "at": "p0201", "title": "The ceiling on deployment", "summary": "Permitting and interconnection cap additions of all types. The model has a literal cap, and later IRA assessments grew dimmer as modelers took the constraint seriously." },
+    { "at": "p0211", "title": "Tax credits versus permitting reform", "summary": "Bermel weighs cost, durability and political triggering. Roberts argues that treating polarized policy as unworkable lets opponents define what is possible, and that transmission could be polarized too." },
+    { "at": "p0244", "title": "Can storage be firm", "summary": "Roberts asks what firmness storage cannot reach. Bermel separates shifting from dispatchability and shallow from deep decarbonization, citing land, transmission and the need to start on the last 20% early." },
+    { "at": "p0261", "title": "Utilization versus building", "summary": "Roberts defends grid utilization as a short-term alternative to gas. Bermel calls it free money but marginal in scale against a doubling of the grid." },
+    { "at": "p0275", "title": "New circumstances and a trifecta agenda", "summary": "The 2021 conditions have inverted. Bermel's agenda is permitting reform this Congress, patient capital for clean firm, grid building, gas-side regulation and trade and diffusion policy." },
+    { "at": "p0306", "title": "International standing", "summary": "Bermel argues US influence runs through innovation and diffusion abroad, and that distrust of America runs deeper than climate policy." }
+  ],
+  "claims": [
+    {
+      "text": "Comparing Energy Innovation's Biden-policy and OB3 scenarios for the US power sector, about 74% of clean capacity and 67% of power-sector emissions reductions still occur on average over the coming decade.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0007",
+      "quote": "for clean capacity, 74% will still show up on the grid, and emissions reductions in the power sector, 67% of those will still occur",
+      "concepts": ["One Big Beautiful Bill Act", "Inflation Reduction Act"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel's preservation metric is a plain ratio: the value in the current policy scenario divided by the value in the prior policy scenario, as a percent, computed from one model family with identical assumptions in both runs.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0017",
+      "quote": "It literally takes the current policy environment divided by the prior policy environment and looks at it as a percent.",
+      "concepts": ["Capacity Expansion Model"], "confidence": "high"
+    },
+    {
+      "text": "The regulations in the Biden-policy scenario are power plant rules only: the Mercury and Air Toxics Standards, the Section 111 power plant rules and the effluent limitations guidelines, all absent from the OB3 scenario.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0009",
+      "quote": "the Section 111 power plant rules, and the effluent limitations guidelines",
+      "concepts": ["Mercury and Air Toxics Standards", "Carbon Pollution Standards"], "confidence": "high"
+    },
+    {
+      "text": "In the OB3 scenario US fossil capacity is only 4% above the prior trajectory, but the mix shifts toward coal and away from gas, making each unit more emissions intensive.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0025",
+      "quote": "the capacity in the OB3 scenario is 4% higher than the prior trajectory, but the composition changes",
+      "concepts": ["Planned Coal Retirement"], "confidence": "medium"
+    },
+    {
+      "text": "Fossil generation rises 19% in the OB3 scenario on nearly flat capacity because dispatchable plants run more hours to fill the gap left by less clean energy, so the policy effect appears in utilization rather than build.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0029",
+      "quote": "it will run for more hours of the day to fill in for the less clean energy",
+      "concepts": ["Capacity Factor"], "confidence": "medium"
+    },
+    {
+      "text": "Distributed solar keeps about 95% of its capacity in the OB3 scenario, which Bermel attributes to net metering and other state policy, plus rising utility-scale prices that favor building on the distributed side.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0033",
+      "quote": "About 95% of its capacity is preserved.",
+      "concepts": ["Behind-the-Meter Solar", "Net Energy Metering"], "confidence": "medium"
+    },
+    {
+      "text": "Onshore wind is the largest casualty of OB3, keeping only 47% of its capacity, because it was already transmission constrained, regionally limited, capital heavy and not seeing solar and battery cost declines.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0035",
+      "quote": "we only see 47% of its capacity preserved",
+      "concepts": ["Onshore Wind Power", "Production Tax Credit"], "confidence": "medium"
+    },
+    {
+      "text": "The gap between the two scenarios measures what a technology owed to the tax credits, and the share that survives measures its underlying market momentum.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0037",
+      "quote": "the difference shows the impact of the credits, and then what remains shows the market momentum behind it",
+      "concepts": ["Technology-Neutral Credit Phase-Out"], "confidence": "medium"
+    },
+    {
+      "text": "Lag analysis picks a year, reads the deployed gigawatts in the prior-policy scenario, and finds how much later the OB3 scenario reaches that level. For solar, the 2031 level of about 333 GW arrives about 2.5 years late.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0039",
+      "quote": "about 333 gigawatts of solar will be deployed",
+      "concepts": ["Capacity Expansion Model"], "confidence": "high"
+    },
+    {
+      "text": "Annual lags compound: by 2035 the report counts a cumulative 44 deployment years lost on clean capacity and 56 on generation, with wind's per-year average lag at 11.5 years.",
+      "kind": "number", "speaker": "David Roberts", "at": "p0042",
+      "quote": "even the per year average on wind is 11.5 years deployment",
+      "concepts": ["Onshore Wind Power"], "confidence": "medium"
+    },
+    {
+      "text": "The 10-year cumulative gap between scenarios is 2.8 gigatons of CO2, which Bermel says is about two years of 2024-sized US power sector emissions, and it remains avoidable because it has not yet been emitted.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0051",
+      "quote": "That’s equal to about two, like, 2024 sized worth of power sector emissions.",
+      "concepts": ["One Big Beautiful Bill Act"], "confidence": "medium"
+    },
+    {
+      "text": "A pre-2021 policy baseline could not be used as a third scenario because Energy Innovation built it with different demand assumptions, so it does not compare directly with the two later runs.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0063",
+      "quote": "it was built with different demand assumptions, so I can’t apples to apples compare it",
+      "concepts": ["Capacity Expansion Model"], "confidence": "high"
+    },
+    {
+      "text": "Interior's July 2025 memo required the secretary's sign-off and a 69-item checklist for wind and solar projects on public land; Bermel says a judge has since vacated it, though it had an effect while in force.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0102",
+      "quote": "with a 69 line item list of things that they had to check off",
+      "concepts": ["Federal Permitting Nexus"], "confidence": "medium"
+    },
+    {
+      "text": "Courts blocked the Trump administration's stop-work orders against offshore wind projects in all five instances, according to Bermel.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0106",
+      "quote": "all five instances a judge came in and said",
+      "concepts": ["Offshore Wind Power"], "confidence": "medium"
+    },
+    {
+      "text": "Safe harboring keeps tax credits available to qualifying projects through 2030, so near-term deployment stays robust, a result Bermel says Rhodium Group and REPEAT work also support.",
+      "kind": "forecast", "speaker": "Lily Bermel", "at": "p0108",
+      "quote": "deployment through 2030 is very strong and robust because of that safe harboring",
+      "concepts": ["Safe-Harbored Pipeline", "Beginning of Construction"], "confidence": "medium"
+    },
+    {
+      "text": "Grid additions lag decisions like light from a distant star: today's deployments reflect permitting and construction decisions made years ago, so the near term looks strong while Trump's actions weigh on later years.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0110",
+      "quote": "what gets deployed this year, was because of construction and permitting decisions made years ago",
+      "concepts": ["Federal Permitting Nexus"], "confidence": "medium"
+    },
+    {
+      "text": "Federal land exposure is limited because 99% of US wind and 80 to 90% of solar is built on private land, though every wind project still needs FAA approval.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0118",
+      "quote": "99% of wind is built on private land, and 80 to 90% of solar is built on private land as well",
+      "concepts": ["FAA Obstruction Review", "Federal Permitting Nexus"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel restricted her results to ratios and percents because both scenarios use superseded demand assumptions; a higher demand case would change absolute gigawatts, and she treats the ratios as the robust output.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0124",
+      "quote": "I purposely kept my analysis to ratios and percents",
+      "concepts": ["Load Growth", "Capacity Expansion Model"], "confidence": "medium"
+    },
+    {
+      "text": "Cost-optimizing models miss that hyperscalers will pay a premium for speed to power, which changes the economics of behind-the-meter supply and clean firm projects.",
+      "kind": "opinion", "speaker": "Lily Bermel", "at": "p0130",
+      "quote": "speed to power has a price that companies are willing to pay",
+      "concepts": ["Speed to Power", "Hyperscale Data Center", "Capacity Expansion Model"], "confidence": "medium"
+    },
+    {
+      "text": "Citing Cleanview's project database, Bermel says about 90 GW of behind-the-meter gas is announced, only two-thirds has turbine commitments from manufacturers, and only 2 GW has been built so far.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0136",
+      "quote": "only 2 gigawatts have actually been built so far",
+      "concepts": ["Behind-the-Meter Gas Generation", "Slot Reservation Agreement"], "confidence": "medium"
+    },
+    {
+      "text": "Energy Innovation's outputs omit behind-the-meter supply and show little clean firm because of the model's inputs and stringent cost and performance assumptions, not because the model cannot represent them.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0140",
+      "quote": "because their inputs don’t yet capture it",
+      "concepts": ["Capacity Expansion Model", "Clean Firm Power"], "confidence": "medium"
+    },
+    {
+      "text": "Three nuclear restarts, Palisades, Crane and Duane Arnold, are expected to add gigawatts of clean capacity within two or three years and are not in the model results.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0142",
+      "quote": "The Palisades Project, Crane, Duane Arnold.",
+      "concepts": ["Nuclear Plant Restart"], "confidence": "medium"
+    },
+    {
+      "text": "Reactors planned for 60 years are being extended to 80 years, and Google's framework with Fervo Energy targets roughly 3 GW of geothermal through 2033, both clean firm additions beyond the model.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0150",
+      "quote": "I think 3 gigawatts of capacity through 2033",
+      "concepts": ["Subsequent License Renewal", "Enhanced Geothermal System"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel cites Lawrence Berkeley National Laboratory's 2026 Queued Up report as showing 90% of what was added to the grid last year was clean. She later describes the same share as wind and solar.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0176",
+      "quote": "90% of what gets added to the grid last year was clean",
+      "concepts": ["Interconnection Queue"], "confidence": "medium"
+    },
+    {
+      "text": "The Energy Innovation model has an explicit cap on how much energy can be added, representing the siting, permitting and interconnection gauntlet, so lifting real-world constraints would raise results in both scenarios.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0204",
+      "quote": "It has a literal cap on how much energy can get added.",
+      "concepts": ["Capacity Expansion Model", "Interconnection Queue"], "confidence": "high"
+    },
+    {
+      "text": "Jesse Jenkins found that 80% of the IRA's 2030 emissions reductions would be lost if transmission could not be built faster, and Bermel says US transmission has been built more slowly since that work.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0204",
+      "quote": "80% of the 2030 emissions reductions from the IRA would be totally lost",
+      "concepts": ["Inflation Reduction Act", "Regional Transmission Planning"], "confidence": "medium"
+    },
+    {
+      "text": "John Bistline's multi-model comparison in Nature showed later IRA assessments growing dimmer as modelers took transmission constraints and the deployment ceiling more seriously.",
+      "kind": "fact", "speaker": "Lily Bermel", "at": "p0206",
+      "quote": "later assessments of the impact of the IRA had dimmer and dimmer outlooks",
+      "concepts": ["Model Intercomparison", "Inflation Reduction Act"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel frames permitting reform as free money: it costs no fiscal space and lowers project cost by reducing delay and cancellation, while wind and solar credits carry a sizable bill and political backlash.",
+      "kind": "opinion", "speaker": "Lily Bermel", "at": "p0215",
+      "quote": "it can only get achieved through bipartisan compromise, and it costs $0",
+      "concepts": ["Production Tax Credit", "Investment Tax Credit"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel argues the OB3 changes were a scalpel in the power sector: every tax credit kept its duration and amount except wind and solar, with FEOC restrictions added and grants cut. Roberts disputes this for EVs, grants and loans.",
+      "kind": "opinion", "speaker": "Lily Bermel", "at": "p0239",
+      "quote": "Every single tax credit was preserved in duration and in amount except for wind and solar.",
+      "concepts": ["One Big Beautiful Bill Act", "Prohibited Foreign Entity"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel distinguishes batteries from firm resources because storage shifts generation in time and must be charged first, so it does not supply always-available power the way dispatchable plants do.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0246",
+      "quote": "shifts the time of generation rather than making it dispatchable",
+      "concepts": ["Clean Firm Power", "Storage Duration"], "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues that with enough overbuilt solar, surplus now curtailed could fill enough storage to be available on call, so the claimed firm versus storage boundary is one of quantity, not kind.",
+      "kind": "opinion", "speaker": "David Roberts", "at": "p0249",
+      "quote": "why wouldn’t it be there whenever you call on it if there’s enough excess",
+      "concepts": ["Clean Firm Power", "Renewable Curtailment", "Long-Duration Energy Storage"], "confidence": "low"
+    },
+    {
+      "text": "Variable renewable penetration averages around 40% across grids, Bermel says, and can spike to 70 to 90% but does not hold there, so sustained penetration is a separate problem from peak records.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0256",
+      "quote": "the average it sits around 40% across all these grids",
+      "concepts": ["Renewable Curtailment"], "confidence": "low"
+    },
+    {
+      "text": "Bermel's scale test for utilization: doubling the US grid means 1,300 GW, so 200 GW of unused capacity is about 15% and about 40 GW of demand flexibility is a couple of percentage points, helpful but no replacement for building.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0268",
+      "quote": "A, a doubling of the grid would be 1,300 gigawatts.",
+      "concepts": ["Load Flexibility", "Grid-Enhancing Technology"], "confidence": "medium"
+    },
+    {
+      "text": "Bermel says the methane fee survived the usual repeal route because it has revenue beyond the 10-year window, forcing Republicans to find another legal route, and offers this as a durable design example.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0281",
+      "quote": "it has revenue sources beyond 10 years",
+      "concepts": ["Waste Emissions Charge"], "confidence": "low"
+    },
+    {
+      "text": "A friend's analysis of federal energy support, as cited by Bermel, found solar received 50 times as much as geothermal.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0291",
+      "quote": "solar has received 50 times as much as geothermal",
+      "concepts": ["Clean Firm Power", "Enhanced Geothermal System"], "confidence": "low"
+    },
+    {
+      "text": "Tax credits suit technologies mature enough to respond to a price signal; pre-commercial clean firm needs patient capital and long-term debt, which is why Bermel wants the Office of Energy Dominance Financing expanded.",
+      "kind": "mechanism", "speaker": "Lily Bermel", "at": "p0297",
+      "quote": "a tax credit works best when the market is mature enough to respond to a price signal",
+      "concepts": ["Clean Firm Power", "Energy Dominance Financing Program", "Federal Loan Guarantee"], "confidence": "medium"
+    },
+    {
+      "text": "Rhodium Group's analysis found the IRA's emissions benefits abroad would be 2 to 4 times those at home, because the US invents, commercializes and diffuses technology that cuts costs elsewhere.",
+      "kind": "number", "speaker": "Lily Bermel", "at": "p0315",
+      "quote": "would be larger in the rest of the world by 2 to 4x",
+      "concepts": ["Inflation Reduction Act", "Learning Rate"], "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Clean capacity preserved, OB3 versus Biden-policy scenario", "value": "74", "unit": "%, decade average", "as_of": "2035", "region": "US power sector", "speaker": "Lily Bermel", "at": "p0007" },
+    { "metric": "Clean generation preserved", "value": "71", "unit": "%, decade average", "as_of": "2035", "region": "US power sector", "speaker": "David Roberts", "at": "p0014" },
+    { "metric": "Power-sector emissions reductions preserved", "value": "67", "unit": "%, decade average", "as_of": "2035", "region": "US power sector", "speaker": "Lily Bermel", "at": "p0017" },
+    { "metric": "Fossil capacity in OB3 scenario above prior trajectory", "value": "4", "unit": "%", "as_of": "2035", "region": "US power sector", "speaker": "Lily Bermel", "at": "p0025" },
+    { "metric": "Fossil generation in OB3 scenario above prior trajectory", "value": "19", "unit": "%", "as_of": "2035", "region": "US power sector", "speaker": "David Roberts", "at": "p0026" },
+    { "metric": "Solar and battery capacity and generation preserved", "value": "about 80", "unit": "%", "as_of": "2035", "region": "US", "speaker": "David Roberts", "at": "p0030" },
+    { "metric": "Distributed solar capacity preserved", "value": "about 95", "unit": "%", "as_of": "2035", "region": "US", "speaker": "Lily Bermel", "at": "p0033" },
+    { "metric": "Offshore wind capacity preserved in the model", "value": "100", "unit": "%", "as_of": "2035", "region": "US", "speaker": "Lily Bermel", "at": "p0035" },
+    { "metric": "Onshore wind capacity preserved", "value": "47", "unit": "%", "as_of": "2035", "region": "US", "speaker": "Lily Bermel", "at": "p0035" },
+    { "metric": "Solar deployed in Energy Innovation prior-policy scenario", "value": "about 333", "unit": "GW", "as_of": "2031", "region": "US", "speaker": "Lily Bermel", "at": "p0039" },
+    { "metric": "Solar deployment lag behind prior-policy scenario", "value": "2.5", "unit": "years", "as_of": "2031", "region": "US", "speaker": "Lily Bermel", "at": "p0039" },
+    { "metric": "Cumulative clean capacity deployment years lost", "value": "44", "unit": "deployment years", "as_of": "2035", "region": "US", "speaker": "David Roberts", "at": "p0040" },
+    { "metric": "Cumulative clean generation deployment years lost", "value": "56", "unit": "deployment years", "as_of": "2035", "region": "US", "speaker": "David Roberts", "at": "p0042" },
+    { "metric": "Wind per-year average deployment lag", "value": "11.5", "unit": "years", "as_of": "2035", "region": "US", "speaker": "David Roberts", "at": "p0042" },
+    { "metric": "Cumulative CO2 gap between scenarios", "value": "2.8", "unit": "gigatons CO2 over 10 years", "as_of": "2035", "region": "US power sector", "speaker": "David Roberts", "at": "p0048" },
+    { "metric": "Interior memo checklist for public-land wind and solar", "value": "69", "unit": "line items", "as_of": "2025-07", "region": "US federal land", "speaker": "Lily Bermel", "at": "p0102" },
+    { "metric": "Offshore wind stop-work orders blocked by judges", "value": "5", "unit": "of 5 instances", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0106" },
+    { "metric": "Share of wind built on private land", "value": "99", "unit": "%", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0118" },
+    { "metric": "Share of solar built on private land", "value": "80 to 90", "unit": "%", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0118" },
+    { "metric": "Behind-the-meter gas announced", "value": "about 90", "unit": "GW", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0136" },
+    { "metric": "Share of behind-the-meter gas with turbine commitments", "value": "two-thirds", "unit": null, "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0136" },
+    { "metric": "Behind-the-meter gas actually built", "value": "2", "unit": "GW", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0136" },
+    { "metric": "Google and Fervo Energy geothermal framework", "value": "about 3", "unit": "GW through 2033", "as_of": "2033", "region": "US", "speaker": "Lily Bermel", "at": "p0150" },
+    { "metric": "Nuclear operating life extension", "value": "60 to 80", "unit": "years", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0150" },
+    { "metric": "Clean share of grid additions, per LBNL Queued Up 2026", "value": "90", "unit": "%", "as_of": "2025", "region": "US", "speaker": "Lily Bermel", "at": "p0176" },
+    { "metric": "IRA 2030 emissions reductions lost without faster transmission, per Jenkins", "value": "80", "unit": "%", "as_of": "2030", "region": "US", "speaker": "Lily Bermel", "at": "p0204" },
+    { "metric": "Average variable renewable penetration across grids", "value": "around 40", "unit": "%", "as_of": "2026-07", "region": null, "speaker": "Lily Bermel", "at": "p0256" },
+    { "metric": "Short-lived variable renewable penetration spikes", "value": "70 to 90", "unit": "%", "as_of": "2026-07", "region": null, "speaker": "Lily Bermel", "at": "p0256" },
+    { "metric": "Unused capacity on the US grid, per Brattle as cited by Roberts", "value": "200", "unit": "GW", "as_of": "2026-07", "region": "US", "speaker": "David Roberts", "at": "p0263" },
+    { "metric": "Demand flexibility capacity available today", "value": "up to 40", "unit": "GW", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0268" },
+    { "metric": "Capacity implied by doubling the grid", "value": "1,300", "unit": "GW", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0268" },
+    { "metric": "Federal support for solar relative to geothermal", "value": "50", "unit": "times", "as_of": "2026-07", "region": "US", "speaker": "Lily Bermel", "at": "p0291" },
+    { "metric": "IRA emissions benefits abroad relative to at home, per Rhodium Group", "value": "2 to 4", "unit": "times", "as_of": null, "region": "Global", "speaker": "Lily Bermel", "at": "p0315" }
+  ],
+  "mental_models": [
+    { "name": "Scenario preservation ratio", "explanation": "Measure policy damage by dividing a metric in the current policy scenario by the same metric in the prior policy scenario, using identical assumptions. Ratios stay comparable when absolute demand assumptions are stale, and decomposing by technology reveals what the aggregate hides.", "speaker": "Lily Bermel", "at": "p0017" },
+    { "name": "Deployment lag analysis", "explanation": "Pick a year, read the deployed level in the stronger policy scenario, and count how many years later the weaker scenario reaches that level. Annual lags are small, but they compound, so the sum across years tells a darker story than any single year.", "speaker": "Lily Bermel", "at": "p0039" },
+    { "name": "Credit gap versus market momentum", "explanation": "Treat the loss between scenarios as what the subsidy was buying, and the surviving share as what the market would do anyway. A high surviving share signals maturity, while a low one signals subsidy dependence or other constraints.", "speaker": "Lily Bermel", "at": "p0037" },
+    { "name": "Grid light years", "explanation": "Attributed to Alfred Johnson of Crux. Like starlight, what reaches the grid today reflects decisions made years earlier, so policy shocks appear late and an administration's permitting choices show up in later years' deployment.", "speaker": "Lily Bermel", "at": "p0110" },
+    { "name": "A model is a camera", "explanation": "A model captures one moment of assumptions and is not a live forecast. Its outputs lag the inputs, so events such as behind-the-meter gas or nuclear restarts appear only after data sources catch up.", "speaker": "Lily Bermel", "at": "p0096" },
+    { "name": "Deployment ceiling", "explanation": "Siting, permits, interconnection and construction set a cap on additions of all types at any time. Policy that improves economics adds little while the ceiling binds, so lifting the cap can outrank adding subsidy.", "speaker": "Lily Bermel", "at": "p0204" },
+    { "name": "Shallow versus deep decarbonization", "explanation": "Reducing fossil generation is different from replacing fossil capacity. Wind, solar and short storage do the first; clean firm is argued to be needed for the second, and work on the last 20% has to begin before reaching 80%.", "speaker": "Lily Bermel", "at": "p0250" },
+    { "name": "Scale test against the required build", "explanation": "Judge an efficiency measure by dividing its gigawatts by the capacity the system must add. It can be worth doing at once and still be marginal against the total, as with 200 GW set against a 1,300 GW doubling.", "speaker": "Lily Bermel", "at": "p0268" },
+    { "name": "Policy instrument follows technology maturity", "explanation": "Price signals such as tax credits work once a market can respond to them. Before that, a technology needs patient capital and long-term debt across the capital stack.", "speaker": "Lily Bermel", "at": "p0297" },
+    { "name": "Ambition measured by durable results", "explanation": "Rate climate policy by emissions cut over the time it lasts, not its headline size. A law cut back after two years delivers less than a smaller one that holds, so resistance to repeal is part of policy design.", "speaker": "Lily Bermel", "at": "p0281" }
+  ],
+  "predictions": [
+    {
+      "text": "Clean energy deployment through 2030 stays strong and robust because safe-harbored projects can still claim the tax credits.",
+      "speaker": "Lily Bermel", "at": "p0108",
+      "quote": "deployment through 2030 is very strong and robust because of that safe harboring",
+      "deadline": "2030"
+    },
+    {
+      "text": "Palisades, Crane and Duane Arnold restarts add gigawatts of nuclear capacity within two or three years.",
+      "speaker": "Lily Bermel", "at": "p0144",
+      "quote": "even within, like two or three years",
+      "deadline": "2029"
+    },
+    {
+      "text": "Behind-the-meter supply will appear in Energy Innovation's model outputs within a couple of model iterations.",
+      "speaker": "Lily Bermel", "at": "p0140",
+      "quote": "in a couple iterations of their model, all the behind-the-meter stuff will be there",
+      "deadline": null
+    },
+    {
+      "text": "Far less behind-the-meter gas will be built than is now projected, because building and operating a private grid is harder than it looks on paper.",
+      "speaker": "David Roberts", "at": "p0137",
+      "quote": "a lot less of that is gonna get built than is projected",
+      "deadline": null
+    },
+    {
+      "text": "Electrification demand from EVs, heat pumps and buildings ends up as large as or larger than the current data center demand pull.",
+      "speaker": "Lily Bermel", "at": "p0180",
+      "quote": "just as big, if not bigger, than the demand pull from data centers",
+      "deadline": null
+    },
+    {
+      "text": "Once unmodeled factors are netted, the clean energy outcome still comes out glass half full, near the modeled three-quarters mark.",
+      "speaker": "Lily Bermel", "at": "p0152",
+      "quote": "it is near that three-quarters mark",
+      "deadline": "2035"
+    },
+    {
+      "text": "Committee leadership in the next Congress will be less favorable to a bipartisan permitting deal than the current one.",
+      "speaker": "Lily Bermel", "at": "p0289",
+      "quote": "they will be less favorable to a bipartisan deal",
+      "deadline": "2027"
+    },
+    {
+      "text": "If permitting reform fails this Congress, the next administration will arrive with few usable tools.",
+      "speaker": "Lily Bermel", "at": "p0285",
+      "quote": "show up with an embarrassingly empty pantry of tools",
+      "deadline": "2029"
+    },
+    {
+      "text": "The United States will see a run of one-term administrations in succession.",
+      "speaker": "Lily Bermel", "at": "p0222",
+      "quote": "a series of one-term administrations back to back to back",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    { "topic": "How to read the OB3 damage", "position": "Bermel's numbers show big hits: 44 lost deployment years, a third of emissions reductions gone and 2.8 gigatons that cannot be recovered, so the positive framing is overdone.", "against": "Bermel's glass-half-full reading of the report", "speaker": "David Roberts", "at": "p0044" },
+    { "topic": "Whether the framing is spin", "position": "The report is a specific framing whose result is positive, not spin, and it states the losses on page one.", "against": "Roberts's suggestion that the report was spun as positively as possible", "speaker": "Lily Bermel", "at": "p0039" },
+    { "topic": "Whether clean energy was kneecapped", "position": "Most of the clean energy future survives, against the concern that the majority was lost.", "against": "High-level former Biden DOE officials who see clean energy as kneecapped", "speaker": "Lily Bermel", "at": "p0063" },
+    { "topic": "Priority of restoring wind and solar credits", "position": "Permitting reform is free and bipartisan, while mature wind and solar can do without credits, so other priorities may deserve the money next time.", "against": "Advocates of restoring wind and solar tax credits as a first priority", "speaker": "Lily Bermel", "at": "p0218" },
+    { "topic": "Durability as a test for policy", "position": "Refusing a policy because Republicans will undo it allows opponents to define the space of the possible; the same logic would abandon abortion or voting rights.", "against": "The DC argument that polarized policies are not worth pursuing", "speaker": "David Roberts", "at": "p0221" },
+    { "topic": "Whether transmission is safe from polarization", "position": "If Republicans learn transmission helps clean energy, they will turn against it, and a right-wing think tank figure like Travis Fisher does not represent how the coalition governs.", "against": "Bermel's view that a bipartisan deal space exists, citing Fisher's testimony", "speaker": "David Roberts", "at": "p0233" },
+    { "topic": "Scalpel or sledgehammer", "position": "Republicans took a scalpel to the IRA in the power sector, and it suits them to appear to have crushed it.", "against": "Roberts's description of right-wing governance as a sledgehammer", "speaker": "Lily Bermel", "at": "p0239" },
+    { "topic": "Whether storage can be firm", "position": "No one has explained why enough storage cannot reach gas-level firmness; a 90/10 end state needs no new gas because existing plants suffice.", "against": "The DC consensus, including Searchlight and Breakthrough, that renewables and storage cannot be firm", "speaker": "David Roberts", "at": "p0244" },
+    { "topic": "Is better grid utilization marginal", "position": "Utilization should be pursued hard because it could do what short-term gas is doing while long-term constraints are lifted, so it should not be dismissed.", "against": "The report's description of better utilization as marginal relative to need", "speaker": "David Roberts", "at": "p0263" },
+    { "topic": "Ambition versus constraints", "position": "Democrats should break the constraints Republicans left rather than trimming policy to fit them.", "against": "Bermel's call to design for the changed conditions", "speaker": "David Roberts", "at": "p0280" }
+  ],
+  "concepts": [
+    "One Big Beautiful Bill Act", "Inflation Reduction Act", "Capacity Expansion Model", "Model Intercomparison",
+    "Mercury and Air Toxics Standards", "Carbon Pollution Standards", "Endangerment Finding",
+    "Production Tax Credit", "Investment Tax Credit", "Technology-Neutral Credit Phase-Out", "Safe-Harbored Pipeline",
+    "Beginning of Construction", "Prohibited Foreign Entity", "Behind-the-Meter Solar", "Net Energy Metering",
+    "Onshore Wind Power", "Offshore Wind Power", "Federal Permitting Nexus", "FAA Obstruction Review",
+    "Speed to Power", "Hyperscale Data Center", "Load Growth", "Electrification", "Behind-the-Meter Gas Generation",
+    "Slot Reservation Agreement", "Clean Firm Power", "Nuclear Plant Restart", "Subsequent License Renewal",
+    "Enhanced Geothermal System", "Interconnection Queue", "Regional Transmission Planning", "Storage Duration",
+    "Long-Duration Energy Storage", "Sodium-Ion Battery", "Renewable Curtailment", "Grid-Enhancing Technology",
+    "Load Flexibility", "Waste Emissions Charge", "Greenhouse Gas Reporting Program", "Energy Dominance Financing Program",
+    "Federal Loan Guarantee", "Carbon Price", "Stranded Cost", "Learning Rate"
+  ],
+  "new_concepts": [
+    { "name": "Federal Permitting Reform", "definition": "Comprehensive legislation to shorten federal environmental review and speed approval of energy and transmission projects, requiring bipartisan compromise.", "aliases": ["permitting reform", "comprehensive permitting reform"] },
+    { "name": "Deployment Lag Analysis", "definition": "Method that measures how many years later a weaker policy scenario reaches the deployment level a stronger scenario reaches in a given year.", "aliases": ["lag analysis", "deployment years lost"] },
+    { "name": "Deployment Ceiling", "definition": "The practical cap on how much capacity of all types can be added in a period, set by siting, permitting, interconnection and construction limits.", "aliases": ["build rate cap", "energy addition ceiling"] },
+    { "name": "Shallow Versus Deep Decarbonization", "definition": "The distinction between reducing fossil generation with variable renewables and storage and fully replacing fossil capacity, which is argued to need clean firm power.", "aliases": ["shallow decarbonization", "deep decarbonization"] }
+  ],
+  "entities": [
+    { "name": "Lily Bermel", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" },
+    { "name": "Jesse Jenkins", "kind": "person" },
+    { "name": "John Bistline", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Travis Fisher", "kind": "person" },
+    { "name": "Noah Kaufman", "kind": "person" },
+    { "name": "Alfred Johnson", "kind": "person" },
+    { "name": "Michael Thomas", "kind": "person" },
+    { "name": "Michael Cembalest", "kind": "person" },
+    { "name": "Energy Innovation", "kind": "organization" },
+    { "name": "Rhodium Group", "kind": "organization" },
+    { "name": "REPEAT Lab", "kind": "organization" },
+    { "name": "Center on Global Energy Policy", "kind": "organization" },
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "Brattle", "kind": "company" },
+    { "name": "JPMorgan", "kind": "company" },
+    { "name": "Cleanview", "kind": "company" },
+    { "name": "Crux", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Fervo Energy", "kind": "company" },
+    { "name": "Searchlight", "kind": "organization" },
+    { "name": "Breakthrough", "kind": "organization" },
+    { "name": "US Department of the Interior", "kind": "agency" },
+    { "name": "Federal Aviation Administration", "kind": "agency" },
+    { "name": "Office of Energy Dominance Financing", "kind": "agency" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Energy Act of 2020", "kind": "law" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Bermel research commentary on the post-OBBBA clean energy trajectory", "author": "Lily Bermel", "at": "p0007" },
+    { "kind": "dataset", "title": "Energy Innovation power-sector modeling of Biden-policy and OB3 scenarios", "author": "Energy Innovation", "at": "p0063" },
+    { "kind": "report", "title": "Rhodium Group analysis of US deployment through 2030 under safe harboring", "author": "Rhodium Group", "at": "p0108" },
+    { "kind": "report", "title": "REPEAT analysis of IRA emissions reductions and transmission constraints", "author": "Jesse Jenkins", "at": "p0204" },
+    { "kind": "paper", "title": "Multi-model comparison of IRA impacts published in Nature", "author": "John Bistline", "at": "p0206" },
+    { "kind": "report", "title": "Queued Up 2026", "author": "Lawrence Berkeley National Laboratory", "at": "p0176" },
+    { "kind": "other", "title": "Department of the Interior July 2025 memo on wind and solar permitting", "author": "US Department of the Interior", "at": "p0102" },
+    { "kind": "dataset", "title": "Cleanview behind-the-meter gas project database and Distilled newsletter", "author": "Michael Thomas", "at": "p0134" },
+    { "kind": "report", "title": "Brattle study of unused grid capacity", "author": "Brattle", "at": "p0263" },
+    { "kind": "report", "title": "JPMorgan energy report", "author": "Michael Cembalest", "at": "p0266" },
+    { "kind": "report", "title": "Rhodium Group analysis of the IRA's emissions benefits abroad", "author": "Rhodium Group", "at": "p0315" },
+    { "kind": "podcast", "title": "Volts conversation with Jigar Shah", "author": "David Roberts", "at": "p0069" }
+  ],
+  "open_questions": [
+    "How much worse is the OB3 scenario once Interior's permitting actions and the chilled investment climate are counted, given how hard they are to measure?",
+    "Does the hyperscaler demand pull raise the clean share of additions, or does behind-the-meter gas offset it?",
+    "How much of the announced 90 GW of behind-the-meter gas will get built?",
+    "Is there a physical or economic limit that keeps storage from eroding fossil capacity, and what happens to firmness with 8-hour, sodium-ion or long-duration storage?",
+    "Would Republicans polarize against transmission if it is seen to help clean energy regardless of tax credits?",
+    "Can a bipartisan permitting deal close before the next Congress changes committee leadership?",
+    "How much short-term gas could better grid utilization displace, given the mismatch between spare capacity and data center locations?",
+    "How would the preservation ratios change in Energy Innovation's updated higher demand runs?"
+  ]
+}

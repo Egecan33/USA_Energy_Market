@@ -1,0 +1,388 @@
+{
+  "episode_id": "rbn-blogcast-2026-10-07-cracking-the-code-what-2026s-record",
+  "one_liner": "2026's record cracks, led by diesel near $100/bbl over WTI, show buyers paying up for scarce finished fuels, but a crack is a benchmark gross-margin signal, not refinery profit, and RVO costs of about $15/bbl sit outside it.",
+  "summary": "RBN's Liz Dickin argues that crude prices alone miss the main 2026 story: finished fuels have repriced relative to crude. She defines a crack spread as refined product value minus crude cost, and stresses it is a gross margin indicator that leaves out energy, labor, maintenance, transport and compliance costs, as well as real crude and product slates. The blog then builds RBN's Chart Toppers version using September 25 data. Gulf Coast conventional gasoline at 365 cents per gallon becomes $153.30/bbl; less WTI at $92.41 gives a $60.89/bbl crack. Gulf Coast ULSD at 457 cents becomes $191.94/bbl, a $99.53/bbl crack. Two gasoline barrels plus one diesel barrel, less three crude barrels, divided by three, gives a 3-2-1 of $73.77/bbl, which also equals a two-thirds and one-third weighted average of the individual cracks. All three series set records in 2026: gasoline $68.74, diesel $113.48 and 3-2-1 $80.63/bbl, topping peaks set by Katrina and Rita, Russia's invasion of Ukraine and the negative WTI day. A history from 2010 ties earlier moves to refinery surplus, stranded Cushing crude, Harvey, COVID and 2022 sanctions. Diesel's strength this year comes from Middle East refinery damage, disrupted Hormuz shipping, Ukrainian strikes on Russian refineries and Russian export limits, which pull buyers to the US Gulf Coast while utilization runs at 98% and inventories are low. RIN costs matter too: RVO costs of about $15/bbl cut a $100 diesel crack to about $85/bbl, which is still huge. Spreads should fall only if overseas output and shipping recover, demand softens or inventories rebuild. Lower RVO costs would help net margins but would not fix physical shortages.",
+  "why_it_matters": "This gives a checkable recipe for the crack spread and a dated record table for 2026, so anyone citing a crack can see which benchmarks and costs sit behind it. It also separates three things that headlines merge: the price signal, the margin after RIN compliance, and actual refinery profit. Because the premium is concentrated in diesel and driven by physical disruption, retail fuel prices can stay high even when crude falls, and RFS policy changes alone would not bring them down.",
+  "signal": 3,
+  "pillars": ["oil-refined-products", "environmental-markets", "data-analytics"],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Why cracks say what crude cannot",
+      "summary": "Gasoline and diesel cracks have broken records in 2026, showing what buyers will pay for finished fuels relative to the oil used to make them."
+    },
+    {
+      "at": "00:01:03",
+      "title": "What a crack spread is and is not",
+      "summary": "Defines the crack and the 3-2-1 convention, then stresses that it is a gross margin indicator and that benchmark choices change the result."
+    },
+    {
+      "at": "00:02:10",
+      "title": "Worked example: the gasoline crack",
+      "summary": "Converts Gulf Coast conventional gasoline from cents per gallon to dollars per barrel and subtracts prompt WTI to reach $60.89/bbl on September 25."
+    },
+    {
+      "at": "00:03:13",
+      "title": "Worked example: the diesel crack",
+      "summary": "Repeats the method with Gulf Coast ULSD to reach $99.53/bbl and shows that diesel carries a premium of about $39/bbl over gasoline."
+    },
+    {
+      "at": "00:05:17",
+      "title": "Combining them: 3-2-1 and 2-1-1",
+      "summary": "Computes a $73.77/bbl 3-2-1 two ways and notes that 2-1-1 suits refiners shifting toward diesel but reveals much the same trend."
+    },
+    {
+      "at": "00:06:17",
+      "title": "2026 records against past peaks",
+      "summary": "Compares record cracks in 2026 with the earlier gasoline, diesel and 3-2-1 peaks of 2005, 2022 and 2020."
+    },
+    {
+      "at": "00:07:20",
+      "title": "History of the 3-2-1 since 2010",
+      "summary": "Traces the spread through refinery surplus, stranded Cushing crude, the 2015 summer of refinery love, Harvey, COVID, negative WTI and 2022 sanctions."
+    },
+    {
+      "at": "00:09:33",
+      "title": "Why diesel is so tight",
+      "summary": "Middle East refinery damage, Hormuz disruption and Russian supply losses pull buyers toward the US Gulf Coast, while utilization is at 98% and inventories are low."
+    },
+    {
+      "at": "00:10:36",
+      "title": "Compliance costs and RINs",
+      "summary": "Compliance is a major gap between headline cracks and refinery economics; RVO costs of about $15/bbl cut a $100 diesel crack to about $85/bbl."
+    },
+    {
+      "at": "00:11:43",
+      "title": "What could bring spreads down",
+      "summary": "Recovered overseas output, reliable shipping, softer demand and rebuilt inventories would narrow spreads; lower RIN costs help net economics only."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A crack spread is the value of refined products minus the cost of crude oil, and it is a gross margin indicator rather than a measure of a refinery's take-home profit.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:01:03",
+      "quote": "The result is a gross margin indicator, not a measure of a refinery's take-home profit.",
+      "concepts": ["Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 3-2-1 crack spread assumes three barrels of crude yield two barrels of gasoline and one barrel of diesel, a hypothetical slate used as a rule of thumb for relative refining economics.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:01:03",
+      "quote": "assuming three barrels of crude yield, two barrels of gasoline and one barrel of diesel",
+      "concepts": ["3-2-1 Crack Spread", "Refinery Yield"],
+      "confidence": "high"
+    },
+    {
+      "text": "No single crack spread exists, because the result varies with gasoline formulation, pricing location and crude grade; RBN's Chart Toppers uses Gulf Coast conventional gasoline, Gulf Coast ULSD and prompt WTI.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:02:10",
+      "quote": "Different gasoline formulations, pricing locations, and crude grades produce significantly different spreads.",
+      "concepts": ["Crack Spread", "Crude Oil Benchmark", "Ultra-Low-Sulfur Diesel"],
+      "confidence": "high"
+    },
+    {
+      "text": "To convert a product price to crude's units, multiply cents per gallon by 42 gallons per barrel and divide by 100: Gulf Coast gasoline at 365 cents per gallon equals $153.30/bbl. The transcript says 'cents per barrel' at the result, an evident error for dollars.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:02:10",
+      "quote": "365 cents per gallon times 42 gallons per barrel divided by 100 equals 153.30 cents per barrel",
+      "concepts": ["Gasoline Crack Spread", "Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "On September 25, 2026 the Gulf Coast gasoline crack was $153.30/bbl minus WTI at $92.41/bbl, or $60.89/bbl, which is about $1.45 per gallon before refining and other costs.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:03:13",
+      "quote": "the gasoline crack is 153.30 cents per barrel minus 92.41 cents per barrel equals $60.89 per barrel",
+      "concepts": ["Gasoline Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gasoline has its own global supply and demand balance, so its crack can widen even as crude rises, and a wider spread strengthens the incentive to produce gasoline without showing how much of the premium becomes refinery profit.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:03:13",
+      "quote": "the crack can widen despite an increase in the feedstock price",
+      "concepts": ["Gasoline Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "On September 25, 2026 Gulf Coast ULSD at 457 cents per gallon equaled $191.94/bbl, giving a diesel crack of $99.53/bbl over WTI, about $39/bbl above the gasoline crack.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:04:14",
+      "quote": "$191.94 per barrel minus $92.41 per barrel equals $99.53 per barrel",
+      "concepts": ["Diesel Crack Spread", "Ultra-Low-Sulfur Diesel"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 3-2-1 formula is (2 x gasoline $/bbl + 1 x diesel $/bbl - 3 x crude $/bbl) / 3, which gave $73.77/bbl on September 25, 2026 per barrel of crude processed.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:05:17",
+      "quote": "adds the value of two gasoline barrels and one diesel barrel, subtracts the cost of three crude barrels and divides the result by three",
+      "concepts": ["3-2-1 Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 3-2-1 equals a weighted average of the individual cracks, two-thirds gasoline and one-third diesel, so diesel's near-$100/bbl crack lifted the combined spread well above the gasoline crack despite its smaller weight.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:05:17",
+      "quote": "a weighted average of the individual cracks, two-thirds gasoline and one-third diesel",
+      "concepts": ["3-2-1 Crack Spread", "Diesel Crack Spread", "Gasoline Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Sustained high diesel cracks have prompted some refiners to shift slates toward diesel, so some analysts track a 2-1-1 spread, though RBN says the trend learned is largely the same as from the 3-2-1.",
+      "kind": "opinion",
+      "speaker": "Liz Dickin",
+      "at": "00:06:17",
+      "quote": "two barrels of crude to produce one barrel of gasoline and one barrel of diesel",
+      "concepts": ["Crack Spread", "Refinery Yield"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before 2026 the record gasoline crack in RBN's series was $64.94/bbl on September 28, 2005, after Hurricanes Katrina and Rita knocked out Gulf Coast refining capacity.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:06:17",
+      "quote": "The highest gasoline crack on record prior to 2026 was $64.94 per barrel set on September 28, 2005",
+      "concepts": ["Gasoline Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Before 2026 the record diesel crack in RBN's series was $108.53/bbl on April 28, 2022, after Russia invaded Ukraine.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:06:17",
+      "quote": "The highest diesel crack was $108.53 per barrel set on April 28, 2022",
+      "concepts": ["Diesel Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Before 2026 the record 3-2-1 in RBN's series was $64.58/bbl on April 20, 2020, the day WTI went negative, so that peak came from a crude price collapse rather than strong products.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:06:17",
+      "quote": "$64.58 per barrel set on April 20, 2020",
+      "concepts": ["3-2-1 Crack Spread", "April 2020 Negative WTI Price"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN's 2026 records are a gasoline crack of $68.74/bbl and a 3-2-1 of $80.63/bbl, both on September 23, and a diesel crack of $113.48/bbl, dated September 15 in one passage and September 16 in another.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:07:20",
+      "quote": "the 321 crack spread topped out at $80.63 per barrel on September 23",
+      "concepts": ["3-2-1 Crack Spread", "Diesel Crack Spread", "Gasoline Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 3-2-1 averaged about $10/bbl in 2010 amid surplus US refining capacity, then $30/bbl in 2011 with a peak of $46/bbl in 2012, as growing Bakken and Canadian supply stranded crude at Cushing and depressed WTI while product prices held.",
+      "kind": "fact",
+      "speaker": "Liz Dickin",
+      "at": "00:07:20",
+      "quote": "the crack spread averaged $30 per barrel in 2011 before peaking at $46 per barrel in 2012",
+      "concepts": ["3-2-1 Crack Spread", "Cushing Hub", "Bakken Formation"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 3-2-1 fell below $0.50/bbl on March 23, 2020 as COVID cut transportation fuel demand, weeks before reaching about $65/bbl on the April 20 negative-WTI day.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:08:25",
+      "quote": "dragging the crack spread down to less than 50 cents per barrel on March 23",
+      "concepts": ["3-2-1 Crack Spread", "April 2020 Negative WTI Price"],
+      "confidence": "high"
+    },
+    {
+      "text": "The monthly average 3-2-1 rose from just under $21/bbl in January 2026 to just under $71/bbl in September 2026 before dipping in early October.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:09:33",
+      "quote": "from an average of just under $21 per barrel in January to just under $71 per barrel in September",
+      "concepts": ["3-2-1 Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN attributes 2026 diesel strength to a squeeze on production and trade: damaged Middle Eastern refineries, disrupted Strait of Hormuz shipping, Ukrainian attacks on Russian refineries and export infrastructure, and Russian diesel export restrictions.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:09:33",
+      "quote": "damage to Middle Eastern refineries and disrupted shipping through the Strait of Hormuz",
+      "concepts": ["Diesel Crack Spread", "Strait of Hormuz Closure", "Diesel Export Restriction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lost overseas supply has drawn replacement buyers to the US Gulf Coast, and US refiners have had limited room to respond, with utilization at 98% in late August 2026 while strong exports drew on unusually low inventories.",
+      "kind": "fact",
+      "speaker": "Liz Dickin",
+      "at": "00:10:36",
+      "quote": "utilization reached 98% in late August",
+      "concepts": ["Refinery Utilization", "Diesel Crack Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Because cracks vary by region and simplify away each refinery's feedstock and product mix, RBN says they are best used to index market fluctuations rather than be equated with a refining margin.",
+      "kind": "opinion",
+      "speaker": "Liz Dickin",
+      "at": "00:10:36",
+      "quote": "it's best used to index market fluctuations",
+      "concepts": ["Crack Spread", "Crude Slate"],
+      "confidence": "high"
+    },
+    {
+      "text": "RVO compliance costs were estimated at about $15/bbl in early September 2026, an expense outside the simple product-minus-crude calculation that would cut a $100/bbl diesel crack to about $85/bbl before operating and other costs.",
+      "kind": "number",
+      "speaker": "Liz Dickin",
+      "at": "00:11:43",
+      "quote": "estimate renewable volume obligation, or RVO, costs at approximately $15 per barrel in early September",
+      "concepts": ["Renewable Volume Obligation", "Renewable Identification Number", "Renewable Fuel Standard", "Diesel Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower RVO requirements and RIN costs could improve refiners' net economics relative to the headline spread, but they would not resolve physical fuel shortages on their own.",
+      "kind": "mechanism",
+      "speaker": "Liz Dickin",
+      "at": "00:12:49",
+      "quote": "Lower RVO requirements and rin costs could also improve refiners' net economics",
+      "concepts": ["Renewable Volume Obligation", "Renewable Identification Number", "Crack Spread"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Gulf Coast conventional gasoline price", "value": "365", "unit": "cents/gal", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:02:10"},
+    {"metric": "Gallons per barrel conversion", "value": "42", "unit": "gal/bbl", "as_of": null, "region": null, "speaker": "Liz Dickin", "at": "00:02:10"},
+    {"metric": "Gulf Coast conventional gasoline price, barrel basis", "value": "153.30", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:02:10"},
+    {"metric": "Prompt WTI settlement", "value": "92.41", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US", "speaker": "Liz Dickin", "at": "00:03:13"},
+    {"metric": "Gasoline crack spread", "value": "60.89", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:03:13"},
+    {"metric": "Gasoline crack spread, gallon basis", "value": "about 1.45", "unit": "$/gal", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:03:13"},
+    {"metric": "Gulf Coast ULSD price", "value": "457", "unit": "cents/gal", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:04:14"},
+    {"metric": "Gulf Coast ULSD price, barrel basis", "value": "191.94", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:04:14"},
+    {"metric": "Diesel crack spread", "value": "99.53", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:04:14"},
+    {"metric": "Diesel crack premium over gasoline crack", "value": "roughly 39", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:04:14"},
+    {"metric": "3-2-1 crack spread", "value": "73.77", "unit": "$/bbl", "as_of": "2026-09-25", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:05:17"},
+    {"metric": "Pre-2026 record gasoline crack", "value": "64.94", "unit": "$/bbl", "as_of": "2005-09-28", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:06:17"},
+    {"metric": "Pre-2026 record diesel crack", "value": "108.53", "unit": "$/bbl", "as_of": "2022-04-28", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:06:17"},
+    {"metric": "Pre-2026 record 3-2-1 crack spread", "value": "64.58", "unit": "$/bbl", "as_of": "2020-04-20", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:06:17"},
+    {"metric": "2026 record gasoline crack", "value": "68.74", "unit": "$/bbl", "as_of": "2026-09-23", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "2026 record diesel crack (dated Sept. 15 and Sept. 16 in different passages)", "value": "113.48", "unit": "$/bbl", "as_of": "2026-09", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "2026 record 3-2-1 crack spread", "value": "80.63", "unit": "$/bbl", "as_of": "2026-09-23", "region": "US Gulf Coast", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "3-2-1 crack spread, average", "value": "around 10", "unit": "$/bbl", "as_of": "2010", "region": "US", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "3-2-1 crack spread, average", "value": "30", "unit": "$/bbl", "as_of": "2011", "region": "US", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "3-2-1 crack spread, peak", "value": "46", "unit": "$/bbl", "as_of": "2012", "region": "US", "speaker": "Liz Dickin", "at": "00:07:20"},
+    {"metric": "3-2-1 crack spread, low", "value": "17", "unit": "$/bbl", "as_of": "2014", "region": "US", "speaker": "Liz Dickin", "at": "00:08:25"},
+    {"metric": "3-2-1 crack spread after Hurricane Harvey", "value": "37", "unit": "$/bbl", "as_of": "2017-08", "region": "US", "speaker": "Liz Dickin", "at": "00:08:25"},
+    {"metric": "3-2-1 crack spread, COVID low", "value": "less than 0.50", "unit": "$/bbl", "as_of": "2020-03-23", "region": "US", "speaker": "Liz Dickin", "at": "00:08:25"},
+    {"metric": "3-2-1 crack spread, 2022 range", "value": "60 to 65", "unit": "$/bbl", "as_of": "2022", "region": "US", "speaker": "Liz Dickin", "at": "00:08:25"},
+    {"metric": "3-2-1 crack spread, monthly average", "value": "just under 21", "unit": "$/bbl", "as_of": "2026-01", "region": "US", "speaker": "Liz Dickin", "at": "00:09:33"},
+    {"metric": "3-2-1 crack spread, monthly average", "value": "just under 71", "unit": "$/bbl", "as_of": "2026-09", "region": "US", "speaker": "Liz Dickin", "at": "00:09:33"},
+    {"metric": "3-2-1 record above pre-2026 high", "value": "roughly 25", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Liz Dickin", "at": "00:09:33"},
+    {"metric": "US refinery utilization", "value": "98", "unit": "%", "as_of": "2026-08", "region": "US", "speaker": "Liz Dickin", "at": "00:10:36"},
+    {"metric": "Estimated RVO compliance cost", "value": "approximately 15", "unit": "$/bbl", "as_of": "2026-09", "region": "US", "speaker": "Liz Dickin", "at": "00:11:43"},
+    {"metric": "Illustrative diesel crack after RVO allowance", "value": "roughly 85", "unit": "$/bbl", "as_of": "2026-09", "region": "US", "speaker": "Liz Dickin", "at": "00:11:43"}
+  ],
+  "mental_models": [
+    {
+      "name": "Crack spread recipe",
+      "explanation": "Put everything in dollars per barrel: product $/bbl = cents per gallon x 42 / 100. Then single crack = product $/bbl - crude $/bbl, and 3-2-1 = (2 x gasoline + diesel - 3 x crude) / 3. Sept. 25, 2026: (2 x 153.30 + 191.94 - 3 x 92.41) / 3 = $73.77/bbl.",
+      "speaker": "Liz Dickin",
+      "at": "00:02:10"
+    },
+    {
+      "name": "Combined crack as a weighted average",
+      "explanation": "The 3-2-1 equals two-thirds of the gasoline crack plus one-third of the diesel crack. The combined number shows the trend, while the individual cracks show which product holds the value and where the incentive to shift yields lies.",
+      "speaker": "Liz Dickin",
+      "at": "00:05:17"
+    },
+    {
+      "name": "Headline price signal versus margin after compliance",
+      "explanation": "Read a crack in layers: headline product minus crude, then less compliance such as RVO cost per barrel, then less operating costs and refinery-specific yield and crude effects. Each layer answers a different question, and only the last approaches profit.",
+      "speaker": "Liz Dickin",
+      "at": "00:11:43"
+    },
+    {
+      "name": "Crack as a market index, not a refinery P&L",
+      "explanation": "Use a benchmark crack to follow changes over time on one consistent basis. Do not equate it with any refiner's margin, since regions, crude grades and product slates differ across plants.",
+      "speaker": "Liz Dickin",
+      "at": "00:10:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Exceptionally strong diesel cracks could limit the decline in US refinery runs during fall 2026 maintenance, subject to scheduled work, equipment constraints and reliability.",
+      "speaker": "Liz Dickin",
+      "at": "00:12:49",
+      "quote": "That could limit the decline in runs during fall maintenance",
+      "deadline": "2026-12"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Crack Spread",
+    "3-2-1 Crack Spread",
+    "Gasoline Crack Spread",
+    "Diesel Crack Spread",
+    "Ultra-Low-Sulfur Diesel",
+    "Crude Oil Benchmark",
+    "Crude Slate",
+    "Refinery Yield",
+    "Refinery Utilization",
+    "Refinery Turnaround",
+    "Renewable Fuel Standard",
+    "Renewable Identification Number",
+    "Renewable Volume Obligation",
+    "Obligated Party",
+    "Strait of Hormuz Closure",
+    "Diesel Export Restriction",
+    "Cushing Hub",
+    "Bakken Formation",
+    "April 2020 Negative WTI Price"
+  ],
+  "new_concepts": [
+    {
+      "name": "2-1-1 Crack Spread",
+      "definition": "A crack spread convention assuming two barrels of crude yield one barrel of gasoline and one barrel of diesel, giving diesel more weight than the 3-2-1.",
+      "aliases": ["2-1-1 crack", "211 crack spread"]
+    },
+    {
+      "name": "RVO-Adjusted Crack Spread",
+      "definition": "A headline crack spread less an estimated per-barrel renewable volume obligation cost, separating the price signal from the margin left after RFS compliance.",
+      "aliases": ["crack spread net of RINs", "crack net of RVO"]
+    }
+  ],
+  "entities": [
+    {"name": "RBN Energy", "kind": "company"},
+    {"name": "Liz Dickin", "kind": "person"},
+    {"name": "Renewable Fuel Standard", "kind": "law"},
+    {"name": "Strait of Hormuz disruption", "kind": "event"},
+    {"name": "Russian invasion of Ukraine", "kind": "event"},
+    {"name": "Hurricane Katrina", "kind": "event"},
+    {"name": "Hurricane Rita", "kind": "event"},
+    {"name": "Hurricane Harvey", "kind": "event"},
+    {"name": "Cushing", "kind": "market"},
+    {"name": "US Gulf Coast", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Money for Nothing", "author": "RBN Energy", "at": "00:01:03"},
+    {"kind": "dataset", "title": "Chart Toppers", "author": "RBN Energy", "at": "00:02:10"},
+    {"kind": "other", "title": "For the Love of Money", "author": "RBN Energy", "at": "00:03:13"},
+    {"kind": "other", "title": "Basket Case", "author": "RBN Energy", "at": "00:04:14"},
+    {"kind": "other", "title": "Runaway", "author": "RBN Energy", "at": "00:11:43"},
+    {"kind": "other", "title": "Turnaround", "author": "RBN Energy", "at": "00:12:49"}
+  ],
+  "open_questions": [
+    "How much of the record 2026 headline cracks did refiners actually keep after RVO, crude differential and operating costs?",
+    "Which RVO calculation is the right per-barrel deduction for a given crack, given that the appropriate adjustment depends on the obligation examined?",
+    "How quickly can overseas refinery output and Hormuz shipping recover enough to rebuild product inventories and narrow diesel cracks?",
+    "Was the 2026 diesel crack record set on September 15 or September 16, since the source gives both dates?"
+  ]
+}

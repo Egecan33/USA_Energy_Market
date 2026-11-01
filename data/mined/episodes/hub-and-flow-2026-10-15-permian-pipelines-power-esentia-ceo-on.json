@@ -1,89 +1,594 @@
 {
   "episode_id": "hub-and-flow-2026-10-15-permian-pipelines-power-esentia-ceo-on",
   "one_liner": "Esentia's CEO argues US-Mexico gas trade is mutually indispensable: Mexico needs cheap Waha gas, and Permian oil output needs Mexican pipelines to move associated gas.",
-  "summary": "Daniel Bustos, CEO of Esentia, whose 1,200-mile system carries Waha gas into central and western Mexico, argues the value of West Texas gas to Mexico does not depend on negative prices. New takeaway from Waha toward Agua Dulce and the Houston Ship Channel should make Waha track Agua Dulce more closely, though the system's complexity means spreads can still blow out. He says flows keep setting records, up about 6.2% year on year in August, and roughly 80% of imported US gas ends up in power, where consumption grows four times faster than GDP. Renewables may slow average gas growth, but access to gas stays critical, and CFE alone plans 4.5 GW of gas-fired capacity for 2026 to 2030. He then walks through other demand: data centers served behind the meter, mines replacing diesel at $35 per MMBtu or more, and Pacific LNG, including Manzanillo, where Esentia is buying a pipeline. Panama Canal draft limits and the Iran war both strengthen the case for Pacific exports. On Mexican supply, he wants a healthy Pemex focused on oil, which earns dollars, and notes no progress on fracking. His core framework is the risk-adjusted cost of energy: the Iran war erased the zero-risk premium on Qatari supply, and that perception will outlast the recovery of production, favoring the US and encouraging a higher oil plateau. Because Permian oil output depends on moving associated gas, Mexico becomes an outlet for US producers, so cutting off exports would force well shut-ins within hours. He says a 2 Bcf/d Permian-to-Pacific pipeline would support about $90 billion of Permian oil investment. All of this comes from an executive who profits from the cross-border trade, and nearly a minute of the fracking answer is missing from the transcript.",
+  "summary": "Daniel Bustos, CEO of Esentia, whose 1,200-mile system carries Waha gas into central and western Mexico, argues the value of West Texas gas to Mexico does not depend on negative prices. New takeaway from Waha toward Agua Dulce and the Houston Ship Channel should make Waha track Agua Dulce more closely, though the system's complexity means spreads can still blow out. He says flows keep setting records, up about 6.2% year on year in August, and roughly 80% of imported US gas ends up in power, where consumption grows four times faster than GDP. Renewables may slow average gas growth, but access to gas stays critical, and CFE alone plans 4.5 GW of gas-fired capacity for 2026 to 2030. He then walks through other demand: data centers served behind the meter, mines replacing diesel at $35 per MMBtu or more, and Pacific LNG, including Manzanillo, where Esentia is buying a pipeline. Panama Canal draft limits and the Iran war both strengthen the case for Pacific exports. On Mexican supply, he wants a healthy Pemex focused on oil, which earns dollars, and notes no progress on fracking. His core framework is the risk-adjusted cost of energy: the Iran war erased the zero-risk premium on Qatari supply, and that perception will outlast the recovery of production, favoring the US and encouraging a higher oil plateau. Because Permian oil output depends on moving associated gas, Mexico becomes an outlet for US producers, so cutting off exports would force well shut-ins within hours. He says a 2 Bcf/d Permian-to-Pacific pipeline would support about $90 billion of Permian oil investment. All of this comes from an executive who profits from the cross-border trade, and the start of his fracking answer is missing from the transcript.",
   "why_it_matters": "It frames Mexican pipeline exports as a Permian oil-production dependency, not only a gas demand line. Anyone tracking Waha basis, Permian takeaway, Pacific LNG or USMCA risk gets a concrete demand map and a testable claim about how quickly oil output would suffer if the outlet closed. The numbers come from an interested pipeline owner and need independent checking.",
   "signal": 3,
-  "pillars": ["natural-gas", "demand-load-growth", "trading-risk", "oil-refined-products"],
+  "pillars": [
+    "natural-gas",
+    "demand-load-growth",
+    "trading-risk",
+    "oil-refined-products"
+  ],
   "guests": [
-    {"name": "Daniel Bustos", "role": "CEO", "org": "Esentia Energy Systems"}
+    {
+      "name": "Daniel Bustos",
+      "role": "CEO",
+      "org": "Esentia Energy Systems"
+    }
   ],
   "sections": [
-    {"at": "00:01:08", "title": "Esentia's system and why Waha matters", "summary": "Bustos describes a 1,200-mile integrated system from the Waha header to central-western Mexico and says Waha's value to Mexico outlasts negative prices."},
-    {"at": "00:04:30", "title": "Waha pricing outlook", "summary": "New capacity toward Agua Dulce and the Houston Ship Channel should tighten Waha's link to those hubs, but disruptions can still widen the spread, which recently ranged from 25-30 cents to almost a dollar."},
-    {"at": "00:05:30", "title": "Mexican gas demand", "summary": "Record cross-border flows are driven by power. Renewables could taper average growth, while CFE plans 4.5 GW of new gas-fired capacity for 2026 to 2030."},
-    {"at": "00:08:56", "title": "Data centers, mining and LNG demand", "summary": "Bustos sets out a data center deficit served by behind-the-meter power, diesel displacement at mines, and Pacific LNG as separate growth segments."},
-    {"at": "00:12:15", "title": "Manzanillo and the Pacific LNG case", "summary": "The acquired pipeline serves a 3.6 GW CFE power cluster, and the port offers shipping growth, LNG bunkering and possible terminals. Panama Canal draft limits make Pacific export more attractive."},
-    {"at": "00:16:28", "title": "Sheinbaum, fracking and Pemex", "summary": "Bustos wants a healthy Pemex and more local production, says Pemex must prioritize oil, and reports progress on mixed projects but none on fracking. Part of this section is missing from the transcript."},
-    {"at": "00:20:49", "title": "Risk-adjusted energy after the Iran war", "summary": "The war removed the zero-risk view of Middle East supply. Bustos says the US risk premium is the lowest in the world, encouraging investment in the Delaware Basin."},
-    {"at": "00:24:20", "title": "Mutual dependence of the Permian and Mexico", "summary": "Because oil production depends on gas takeaway, Mexican pipelines are an outlet for US producers. Bustos argues a US cutoff would rapidly shut in Permian wells, and puts rough numbers on a Pacific pipeline."}
+    {
+      "at": "00:01:08",
+      "title": "Esentia's system and why Waha matters",
+      "summary": "Bustos describes a 1,200-mile integrated system from the Waha header to central-western Mexico and says Waha's value to Mexico outlasts negative prices."
+    },
+    {
+      "at": "00:04:30",
+      "title": "Waha pricing outlook",
+      "summary": "New capacity toward Agua Dulce and the Houston Ship Channel should tighten Waha's link to those hubs, but disruptions can still widen the spread, which recently ranged from 25-30 cents to almost a dollar."
+    },
+    {
+      "at": "00:05:30",
+      "title": "Mexican gas demand",
+      "summary": "Record cross-border flows are driven by power. Renewables could taper average growth, while CFE plans 4.5 GW of new gas-fired capacity for 2026 to 2030."
+    },
+    {
+      "at": "00:08:56",
+      "title": "Data centers, mining and LNG demand",
+      "summary": "Bustos sets out a data center deficit served by behind-the-meter power, diesel displacement at mines, and Pacific LNG as separate growth segments."
+    },
+    {
+      "at": "00:12:15",
+      "title": "Manzanillo and the Pacific LNG case",
+      "summary": "The acquired pipeline serves a 3.6 GW CFE power cluster, and the port offers shipping growth, LNG bunkering and possible terminals. Panama Canal draft limits make Pacific export more attractive."
+    },
+    {
+      "at": "00:16:28",
+      "title": "Sheinbaum, fracking and Pemex",
+      "summary": "Bustos wants a healthy Pemex and more local production, says Pemex must prioritize oil, and reports progress on mixed projects but none on fracking. Part of this section is missing from the transcript."
+    },
+    {
+      "at": "00:20:49",
+      "title": "Risk-adjusted energy after the Iran war",
+      "summary": "The war removed the zero-risk view of Middle East supply. Bustos says the US risk premium is the lowest in the world, encouraging investment in the Delaware Basin."
+    },
+    {
+      "at": "00:24:20",
+      "title": "Mutual dependence of the Permian and Mexico",
+      "summary": "Because oil production depends on gas takeaway, Mexican pipelines are an outlet for US producers. Bustos argues a US cutoff would rapidly shut in Permian wells, and puts rough numbers on a Pacific pipeline."
+    }
   ],
   "claims": [
-    {"text": "Esentia operates an integrated pipeline system of about 1,200 miles running from the Waha header in the Permian Basin to central-western Mexico, according to its CEO.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:01:08", "quote": "1200 miles length of pipeline to the heart of the Mexican economy", "concepts": ["Waha Hub", "Permian Basin"], "confidence": "high"},
-    {"text": "Bustos claims Esentia is the only company able to sell long-term natural gas in Mexico, because of its integrated pipeline. This is a self-description by the company's CEO.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:01:08", "quote": "we are also the only company able to sell long-term natural gas", "concepts": ["Natural Gas"], "confidence": "low"},
-    {"text": "Waha traded in negative territory for roughly the first five or six months of 2026 and, by October, was positive while still at a significant discount to Henry Hub, according to NGI's host.", "kind": "fact", "speaker": "Chris Lenton", "at": "00:02:22", "quote": "for the first five or six months it was trading in negative territory", "concepts": ["Waha Hub", "Henry Hub", "Negative Gas Price", "Natural Gas Basis"], "confidence": "high"},
-    {"text": "Bustos argues Waha's importance to Mexico does not depend on negative prices, because a modest rise in Waha prices would leave West Texas gas critical to the country.", "kind": "opinion", "speaker": "Daniel Bustos", "at": "00:03:30", "quote": "I'm not concerned about Waha increasing a little bit", "concepts": ["Waha Hub"], "confidence": "medium"},
-    {"text": "Substantial new capacity from the Waha header toward Agua Dulce and the Houston Ship Channel should make Waha prices track Agua Dulce more closely, though Bustos warns the complex system can still separate during disruptions.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:04:30", "quote": "what we should see is Waha tracking a little better agua dulce", "concepts": ["Waha Hub", "Agua Dulce Hub", "Takeaway Capacity", "Natural Gas Basis"], "confidence": "medium"},
-    {"text": "In the months before October 2026 the Waha spread narrowed to 25-30 cents and then widened to almost a dollar, per Bustos. He does not state whether it is measured against Agua Dulce or Henry Hub.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:04:30", "quote": "the spread drop to as little as 25-30 cents. Today it's almost at a dollar again", "concepts": ["Waha Hub", "Natural Gas Basis"], "confidence": "medium"},
-    {"text": "Mexico's natural gas demand is mostly a power story: as a rule of thumb, about 80% of imported US gas is used to generate electricity, says Bustos.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:06:38", "quote": "about 80% of the rule of thumb of the imported natural gas", "concepts": ["Natural Gas"], "confidence": "medium"},
-    {"text": "Mexican power consumption is growing about four times faster than GDP, led by industrial use, according to Bustos.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:06:38", "quote": "the power consumption in Mexico is going four times higher than the GDP", "concepts": [], "confidence": "medium"},
-    {"text": "Bustos expects Mexican renewables growth to taper annual average gas demand growth, with slow transmission development delaying that effect, while the need for gas access and infrastructure keeps growing.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:06:38", "quote": "the growth might taper off a little bit because you're gonna see more contribution from renewables", "concepts": ["Natural Gas"], "confidence": "medium"},
-    {"text": "CFE plans to add about 4.5 GW of gas-fired power between 2026 and 2030, as cited by Bustos. The transcript mishears gigawatts as gigabytes.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:07:54", "quote": "just CFE between 2026 and 2030 is gonna be adding four and a half uh gigabytes of gas power", "concepts": [], "confidence": "medium"},
-    {"text": "Mexico's data center investment per capita is about half that of Chile, Argentina and Brazil, and well below the US, leaving a deficit Bustos says the country is pushing to close, with reliable power access as the main constraint.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:08:56", "quote": "Mexico is at about half the level of Chile, Argentina, Brazil, let alone the US", "concepts": ["Data Center"], "confidence": "medium"},
-    {"text": "Esentia pursues behind-the-meter power for data centers so that those projects do not collide with general market needs, which makes data center gas demand a distinct supply niche.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:10:01", "quote": "the data center projects don't collab, don't collide with the needs of the general market", "concepts": ["Data Center", "Behind-the-Meter Gas Generation"], "confidence": "medium"},
-    {"text": "A typical Mexican mine was paying $35 per MMBtu for diesel before the recent price spike, and that cost has since almost doubled, creating a large market for gas displacement, per Bustos.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:11:06", "quote": "typical mine in Mexico was paying $35 per million BTU for diesel", "concepts": [], "confidence": "medium"},
-    {"text": "Bustos says shipping LNG from Mexico's Pacific coast rather than the US Gulf offers material and growing cost savings and risk mitigation for Asian deliveries, a view that favors Esentia's potential customers.", "kind": "opinion", "speaker": "Daniel Bustos", "at": "00:12:15", "quote": "the cost savings and the risk mitigation of shipping the LNG from the Pacific versus the Gulf are very material", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
-    {"text": "Esentia signed to acquire a pipeline feeding the Manzanillo power cluster, which Bustos calls Mexico's largest at 3.6 GW under CFE.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:13:15", "quote": "the largest power cluster in the country, 3.6 gigabytes under CFE", "concepts": [], "confidence": "medium"},
-    {"text": "Manzanillo port plans to expand commercial shipping capacity fourfold, which Bustos says would add industrial use, power demand and LNG bunkering demand in a Pacific market short of bunkering supply.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:13:15", "quote": "increase the capacity for commercial shipping fourfold versus the current one", "concepts": ["LNG Bunkering"], "confidence": "medium"},
-    {"text": "Bustos says Manzanillo has space for full-size LNG terminals of up to 15 million tons per year, and that LNG could also replace fuel oil and diesel burned for power in southern Mexico.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:14:19", "quote": "space to install a full-size LNG terminals up to 15 million tons per year", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
-    {"text": "LNG carriers are the first ships barred from the Panama Canal in a drought, because their stricter underkeel clearance requirement bites first when water levels fall, Bustos explains.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:15:27", "quote": "They're the first ships that are prevented from transiting the Panama Canal when there's a drought", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
-    {"text": "Bustos argues Pemex should focus on producing dollars through more oil, not gas, because cheap natural gas is available to Mexico while oil revenue would stabilize the company.", "kind": "opinion", "speaker": "Daniel Bustos", "at": "00:19:46", "quote": "what Pemex needs to produce is dollars, not necessarily oil or gas", "concepts": [], "confidence": "medium"},
-    {"text": "As of October 2026, Mexico had progress on mixed-participation offshore projects but none on fracking, as the government still sought a workable structure and sustainable community relations, especially on water use, per Bustos.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:19:46", "quote": "Where there's still no progress is on the fracking part", "concepts": ["Hydraulic Fracturing"], "confidence": "medium"},
-    {"text": "Energy should be compared on risk-adjusted cost, not on dollars per MMBtu or per barrel alone, because supply risk forces buyers to hold alternatives such as extra ships or pipelines.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:21:00", "quote": "you need to count with alternatives, you need to count with more ships or more pipelines", "concepts": ["Risk-Adjusted Cost of Energy"], "confidence": "medium"},
-    {"text": "Bustos, a former LNG executive who worked with Qatar Energy, says the Iran war's largest effect is removing the zero-risk premium once assigned to Qatari LNG, more than the rise in oil or LNG prices.", "kind": "opinion", "speaker": "Daniel Bustos", "at": "00:22:00", "quote": "there's no risk premium on the price. That has disappeared", "concepts": ["Risk-Adjusted Cost of Energy", "2026 Iran War", "Liquefied Natural Gas", "QatarEnergy"], "confidence": "medium"},
-    {"text": "Bustos claims the market's perceived risk of producing energy in the US is now the lowest in the world despite political noise, which he explicitly labels as his opinion.", "kind": "opinion", "speaker": "Daniel Bustos", "at": "00:23:01", "quote": "the risk perception the market has about producing energy in the US is the lowest in the world", "concepts": ["Risk-Adjusted Cost of Energy"], "confidence": "low"},
-    {"text": "Producers are preparing for a higher oil plateau, and majors are investing in gathering, processing and pipelines in the Delaware Basin, which Bustos says has the cheapest reserves in America.", "kind": "fact", "speaker": "Daniel Bustos", "at": "00:23:01", "quote": "the producers are now preparing for a higher oil plateau for longer time", "concepts": ["Delaware Basin", "Permian Basin"], "confidence": "medium"},
-    {"text": "Reliable natural gas takeaway is a binding constraint on Permian oil output: without capacity to move associated gas, oil production is affected, which makes Mexico an alternative to US Gulf sales.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:24:20", "quote": "if the Permian doesn't have a reliable capacity to dispatch natural gas, the oil production gets affected", "concepts": ["Associated Natural Gas", "Takeaway Capacity", "Permian Basin"], "confidence": "medium"},
-    {"text": "Bustos argues that a US cutoff of gas sales to Mexico would make Permian oil production collapse within hours as thousands of wells shut in, since no short-term alternative outlet exists. He has a clear commercial stake in this view.", "kind": "mechanism", "speaker": "Daniel Bustos", "at": "00:25:44", "quote": "in a matter of hours, not days, the oil production will collapse", "concepts": ["Associated Natural Gas", "Takeaway Capacity", "Permian Basin"], "confidence": "low"},
-    {"text": "Rough calculations by Esentia suggest a new 2 Bcf/d pipeline from the Permian to a Pacific LNG project would support about $90 billion of Permian oil investment. Bustos gives no inputs or method and calls the figures rough.", "kind": "number", "speaker": "Daniel Bustos", "at": "00:26:52", "quote": "support about 90 billion dollars of investments on oil", "concepts": ["Associated Natural Gas", "Liquefied Natural Gas", "Permian Basin"], "confidence": "low"}
+    {
+      "text": "Esentia operates an integrated pipeline system of about 1,200 miles running from the Waha header in the Permian Basin to central-western Mexico, according to its CEO.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:01:08",
+      "quote": "1200 miles length of pipeline to the heart of the Mexican economy",
+      "concepts": [
+        "Waha Hub",
+        "Permian Basin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bustos claims Esentia is the only company able to sell long-term natural gas in Mexico, because of its integrated pipeline. This is a self-description by the company's CEO.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:01:08",
+      "quote": "we are also the only company able to sell long-term natural gas",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Waha traded in negative territory for roughly the first five or six months of 2026 and, by October, was positive while still at a significant discount to Henry Hub, according to NGI's host.",
+      "kind": "fact",
+      "speaker": "Chris Lenton",
+      "at": "00:02:22",
+      "quote": "for the first five or six months it was trading in negative territory",
+      "concepts": [
+        "Waha Hub",
+        "Henry Hub",
+        "Negative Gas Price",
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bustos argues Waha's importance to Mexico does not depend on negative prices, because a modest rise in Waha prices would leave West Texas gas critical to the country.",
+      "kind": "opinion",
+      "speaker": "Daniel Bustos",
+      "at": "00:03:30",
+      "quote": "I'm not concerned about Waha increasing a little bit",
+      "concepts": [
+        "Waha Hub"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Substantial new capacity from the Waha header toward Agua Dulce and the Houston Ship Channel should make Waha prices track Agua Dulce more closely, though Bustos warns the complex system can still separate during disruptions.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:04:30",
+      "quote": "what we should see is Waha tracking a little better agua dulce",
+      "concepts": [
+        "Waha Hub",
+        "Agua Dulce Hub",
+        "Takeaway Capacity",
+        "Natural Gas Basis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the months before October 2026 the Waha spread narrowed to 25-30 cents and then widened to almost a dollar, per Bustos. He does not state whether it is measured against Agua Dulce or Henry Hub.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:04:30",
+      "quote": "the spread drop to as little as 25-30 cents. Today it's almost at a dollar again",
+      "concepts": [
+        "Waha Hub",
+        "Natural Gas Basis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mexico's natural gas demand is mostly a power story: as a rule of thumb, about 80% of imported US gas is used to generate electricity, says Bustos.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38",
+      "quote": "about 80% of the rule of thumb of the imported natural gas",
+      "concepts": [
+        "US-Mexico Pipeline Gas Exports"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mexican power consumption is growing about four times faster than GDP, led by industrial use, according to Bustos.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38",
+      "quote": "the power consumption in Mexico is going four times higher than the GDP",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos expects Mexican renewables growth to taper annual average gas demand growth, with slow transmission development delaying that effect, while the need for gas access and infrastructure keeps growing.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38",
+      "quote": "the growth might taper off a little bit because you're gonna see more contribution from renewables",
+      "concepts": [
+        "US-Mexico Pipeline Gas Exports"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CFE plans to add about 4.5 GW of gas-fired power between 2026 and 2030, as cited by Bustos. The transcript mishears gigawatts as gigabytes.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:07:54",
+      "quote": "just CFE between 2026 and 2030 is gonna be adding four and a half uh gigabytes of gas power",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mexico's data center investment per capita is about half that of Chile, Argentina and Brazil, and well below the US, leaving a deficit Bustos says the country is pushing to close, with reliable power access as the main constraint.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:08:56",
+      "quote": "Mexico is at about half the level of Chile, Argentina, Brazil, let alone the US",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Esentia pursues behind-the-meter power for data centers so that those projects do not collide with general market needs, which makes data center gas demand a distinct supply niche.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:10:01",
+      "quote": "the data center projects don't collab, don't collide with the needs of the general market",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A typical Mexican mine was paying $35 per MMBtu for diesel before the recent price spike, and that cost has since almost doubled, creating a large market for gas displacement, per Bustos.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:11:06",
+      "quote": "typical mine in Mexico was paying $35 per million BTU for diesel",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos says shipping LNG from Mexico's Pacific coast rather than the US Gulf offers material and growing cost savings and risk mitigation for Asian deliveries, a view that favors Esentia's potential customers.",
+      "kind": "opinion",
+      "speaker": "Daniel Bustos",
+      "at": "00:12:15",
+      "quote": "the cost savings and the risk mitigation of shipping the LNG from the Pacific versus the Gulf are very material",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Esentia signed to acquire a pipeline feeding the Manzanillo power cluster, which Bustos calls Mexico's largest at 3.6 GW under CFE.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:13:15",
+      "quote": "the largest power cluster in the country, 3.6 gigabytes under CFE",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Manzanillo port plans to expand commercial shipping capacity fourfold, which Bustos says would add industrial use, power demand and LNG bunkering demand in a Pacific market short of bunkering supply.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:13:15",
+      "quote": "increase the capacity for commercial shipping fourfold versus the current one",
+      "concepts": [
+        "LNG Bunkering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos says Manzanillo has space for full-size LNG terminals of up to 15 million tons per year, and that LNG could also replace fuel oil and diesel burned for power in southern Mexico.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:14:19",
+      "quote": "space to install a full-size LNG terminals up to 15 million tons per year",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG carriers are the first ships barred from the Panama Canal in a drought, because their stricter underkeel clearance requirement bites first when water levels fall, Bustos explains.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:15:27",
+      "quote": "They're the first ships that are prevented from transiting the Panama Canal when there's a drought",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos argues Pemex should focus on producing dollars through more oil, not gas, because cheap natural gas is available to Mexico while oil revenue would stabilize the company.",
+      "kind": "opinion",
+      "speaker": "Daniel Bustos",
+      "at": "00:19:46",
+      "quote": "what Pemex needs to produce is dollars, not necessarily oil or gas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of October 2026, Mexico had progress on mixed-participation offshore projects but none on fracking, as the government still sought a workable structure and sustainable community relations, especially on water use, per Bustos.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:19:46",
+      "quote": "Where there's still no progress is on the fracking part",
+      "concepts": [
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy should be compared on risk-adjusted cost, not on dollars per MMBtu or per barrel alone, because supply risk forces buyers to hold alternatives such as extra ships or pipelines.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:21:00",
+      "quote": "you need to count with alternatives, you need to count with more ships or more pipelines",
+      "concepts": [
+        "Risk-Adjusted Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos, a former LNG executive who worked with Qatar Energy, says the Iran war's largest effect is removing the zero-risk premium once assigned to Qatari LNG, more than the rise in oil or LNG prices.",
+      "kind": "opinion",
+      "speaker": "Daniel Bustos",
+      "at": "00:22:00",
+      "quote": "there's no risk premium on the price. That has disappeared",
+      "concepts": [
+        "Risk-Adjusted Cost of Energy",
+        "2026 Iran War",
+        "Liquefied Natural Gas",
+        "QatarEnergy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos claims the market's perceived risk of producing energy in the US is now the lowest in the world despite political noise, which he explicitly labels as his opinion.",
+      "kind": "opinion",
+      "speaker": "Daniel Bustos",
+      "at": "00:23:01",
+      "quote": "the risk perception the market has about producing energy in the US is the lowest in the world",
+      "concepts": [
+        "Risk-Adjusted Cost of Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Producers are preparing for a higher oil plateau, and majors are investing in gathering, processing and pipelines in the Delaware Basin, which Bustos says has the cheapest reserves in America.",
+      "kind": "fact",
+      "speaker": "Daniel Bustos",
+      "at": "00:23:01",
+      "quote": "the producers are now preparing for a higher oil plateau for longer time",
+      "concepts": [
+        "Delaware Basin",
+        "Permian Basin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reliable natural gas takeaway is a binding constraint on Permian oil output: without capacity to move associated gas, oil production is affected, which makes Mexico an alternative to US Gulf sales.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:24:20",
+      "quote": "if the Permian doesn't have a reliable capacity to dispatch natural gas, the oil production gets affected",
+      "concepts": [
+        "Associated Natural Gas",
+        "Takeaway Capacity",
+        "Permian Basin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bustos argues that a US cutoff of gas sales to Mexico would make Permian oil production collapse within hours as thousands of wells shut in, since no short-term alternative outlet exists. He has a clear commercial stake in this view.",
+      "kind": "mechanism",
+      "speaker": "Daniel Bustos",
+      "at": "00:25:44",
+      "quote": "in a matter of hours, not days, the oil production will collapse",
+      "concepts": [
+        "Associated Natural Gas",
+        "Takeaway Capacity",
+        "Permian Basin"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Rough calculations by Esentia suggest a new 2 Bcf/d pipeline from the Permian to a Pacific LNG project would support about $90 billion of Permian oil investment. Bustos gives no inputs or method and calls the figures rough.",
+      "kind": "number",
+      "speaker": "Daniel Bustos",
+      "at": "00:26:52",
+      "quote": "support about 90 billion dollars of investments on oil",
+      "concepts": [
+        "Associated Natural Gas",
+        "Liquefied Natural Gas",
+        "Permian Basin"
+      ],
+      "confidence": "low"
+    }
   ],
   "numbers": [
-    {"metric": "Esentia pipeline system length", "value": "1,200", "unit": "miles", "as_of": "2026-10", "region": "US-Mexico", "speaker": "Daniel Bustos", "at": "00:01:08"},
-    {"metric": "Waha spread, recent narrow", "value": "0.25-0.30", "unit": "$/MMBtu, reference hub not stated", "as_of": "2026", "region": "West Texas", "speaker": "Daniel Bustos", "at": "00:04:30"},
-    {"metric": "Waha spread at recording", "value": "almost 1.00", "unit": "$/MMBtu, reference hub not stated", "as_of": "2026-10", "region": "West Texas", "speaker": "Daniel Bustos", "at": "00:04:30"},
-    {"metric": "Year-on-year increase in August cross-border gas flows", "value": "6.2", "unit": "percent", "as_of": "2026-08", "region": "US-Mexico", "speaker": "Daniel Bustos", "at": "00:06:00"},
-    {"metric": "Share of imported US gas used for power", "value": "80", "unit": "percent, rule of thumb", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:06:38"},
-    {"metric": "Mexican power consumption growth relative to GDP", "value": "4", "unit": "times GDP growth", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:06:38"},
-    {"metric": "Expected 10-year growth in gas demand", "value": "2-2.5", "unit": "Bcf/d", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:07:54"},
-    {"metric": "CFE planned gas-fired additions, 2026-2030", "value": "4.5", "unit": "GW", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:07:54"},
-    {"metric": "Mexico data center investment per capita versus Chile, Argentina, Brazil", "value": "about half", "unit": "ratio", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:08:56"},
-    {"metric": "Typical Mexican mine diesel cost before the spike", "value": "35", "unit": "$/MMBtu", "as_of": "2026", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:11:06"},
-    {"metric": "Manzanillo power cluster capacity", "value": "3.6", "unit": "GW", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:13:15"},
-    {"metric": "Planned Manzanillo commercial shipping capacity increase", "value": "4", "unit": "times current capacity", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:13:15"},
-    {"metric": "Manzanillo LNG terminal space", "value": "up to 15", "unit": "million tons per year", "as_of": "2026-10", "region": "Mexico", "speaker": "Daniel Bustos", "at": "00:14:19"},
-    {"metric": "Hypothetical new Permian-to-Pacific pipeline size", "value": "2", "unit": "Bcf/d", "as_of": "2026-10", "region": "US-Mexico", "speaker": "Daniel Bustos", "at": "00:26:52"},
-    {"metric": "Permian oil investment supported by that pipeline, rough estimate", "value": "90", "unit": "$ billion", "as_of": "2026-10", "region": "Permian Basin", "speaker": "Daniel Bustos", "at": "00:26:52"}
+    {
+      "metric": "Esentia pipeline system length",
+      "value": "1,200",
+      "unit": "miles",
+      "as_of": "2026-10",
+      "region": "US-Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Waha spread, recent narrow",
+      "value": "0.25-0.30",
+      "unit": "$/MMBtu, reference hub not stated",
+      "as_of": "2026",
+      "region": "West Texas",
+      "speaker": "Daniel Bustos",
+      "at": "00:04:30"
+    },
+    {
+      "metric": "Waha spread at recording",
+      "value": "almost 1.00",
+      "unit": "$/MMBtu, reference hub not stated",
+      "as_of": "2026-10",
+      "region": "West Texas",
+      "speaker": "Daniel Bustos",
+      "at": "00:04:30"
+    },
+    {
+      "metric": "Year-on-year increase in August cross-border gas flows",
+      "value": "6.2",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "US-Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:00"
+    },
+    {
+      "metric": "Share of imported US gas used for power",
+      "value": "80",
+      "unit": "percent, rule of thumb",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38"
+    },
+    {
+      "metric": "Mexican power consumption growth relative to GDP",
+      "value": "4",
+      "unit": "times GDP growth",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38"
+    },
+    {
+      "metric": "Expected 10-year growth in gas demand",
+      "value": "2-2.5",
+      "unit": "Bcf/d",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:07:54"
+    },
+    {
+      "metric": "CFE planned gas-fired additions, 2026-2030",
+      "value": "4.5",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:07:54"
+    },
+    {
+      "metric": "Mexico data center investment per capita versus Chile, Argentina, Brazil",
+      "value": "about half",
+      "unit": "ratio",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:08:56"
+    },
+    {
+      "metric": "Typical Mexican mine diesel cost before the spike",
+      "value": "35",
+      "unit": "$/MMBtu",
+      "as_of": "2026",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:11:06"
+    },
+    {
+      "metric": "Manzanillo power cluster capacity",
+      "value": "3.6",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Planned Manzanillo commercial shipping capacity increase",
+      "value": "4",
+      "unit": "times current capacity",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:13:15"
+    },
+    {
+      "metric": "Manzanillo LNG terminal space",
+      "value": "up to 15",
+      "unit": "million tons per year",
+      "as_of": "2026-10",
+      "region": "Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:14:19"
+    },
+    {
+      "metric": "Hypothetical new Permian-to-Pacific pipeline size",
+      "value": "2",
+      "unit": "Bcf/d",
+      "as_of": "2026-10",
+      "region": "US-Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:26:52"
+    },
+    {
+      "metric": "Permian oil investment supported by that pipeline, rough estimate",
+      "value": "90",
+      "unit": "$ billion",
+      "as_of": "2026-10",
+      "region": "Permian Basin",
+      "speaker": "Daniel Bustos",
+      "at": "00:26:52"
+    }
   ],
   "mental_models": [
-    {"name": "Risk-adjusted cost of energy", "explanation": "Compare energy sources on delivered price plus the cost of what can go wrong at the source. Higher risk means paying for alternatives such as extra ships or pipelines, so a nominally cheap supply can be the expensive one. Bustos gives no numeric formula.", "speaker": "Daniel Bustos", "at": "00:21:00"},
-    {"name": "Associated gas as an oil constraint", "explanation": "In an oil-directed basin, gas is a by-product that must leave the field. Gas takeaway therefore caps oil output, so a gas pipeline to a foreign market has value as oil-production insurance as well as for the gas margin.", "speaker": "Daniel Bustos", "at": "00:24:20"},
-    {"name": "Mutual dependence protects the corridor", "explanation": "When seller and buyer each lose heavily from a cutoff, the trade relationship becomes politically self-protecting. Bustos applies this to Permian producers and Mexican demand, predicting that producer lobbying would stop any US restriction.", "speaker": "Daniel Bustos", "at": "00:25:44"},
-    {"name": "Average gas burn versus need for gas access", "explanation": "Renewables can lower annual average gas growth while the need for pipeline access stays or rises, so infrastructure value should not be read directly from average volume forecasts.", "speaker": "Daniel Bustos", "at": "00:06:38"}
+    {
+      "name": "Risk-adjusted cost of energy",
+      "explanation": "Compare energy sources on delivered price plus the cost of what can go wrong at the source. Higher risk means paying for alternatives such as extra ships or pipelines, so a nominally cheap supply can be the expensive one. Bustos gives no numeric formula.",
+      "speaker": "Daniel Bustos",
+      "at": "00:21:00"
+    },
+    {
+      "name": "Associated gas as an oil constraint",
+      "explanation": "In an oil-directed basin, gas is a by-product that must leave the field. Gas takeaway therefore caps oil output, so a gas pipeline to a foreign market has value as oil-production insurance as well as for the gas margin.",
+      "speaker": "Daniel Bustos",
+      "at": "00:24:20"
+    },
+    {
+      "name": "Mutual dependence protects the corridor",
+      "explanation": "When seller and buyer each lose heavily from a cutoff, the trade relationship becomes politically self-protecting. Bustos applies this to Permian producers and Mexican demand, predicting that producer lobbying would stop any US restriction.",
+      "speaker": "Daniel Bustos",
+      "at": "00:25:44"
+    },
+    {
+      "name": "Average gas burn versus need for gas access",
+      "explanation": "Renewables can lower annual average gas growth while the need for pipeline access stays or rises, so infrastructure value should not be read directly from average volume forecasts.",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38"
+    }
   ],
   "predictions": [
-    {"text": "Over the 12 months after October 2026, Waha should track Agua Dulce better on average while the spread behaves as recently and may widen substantially at times.", "speaker": "Daniel Bustos", "at": "00:04:30", "quote": "next 12 months, I expect a similar uh behavior", "deadline": "2027-10"},
-    {"text": "Mexico's natural gas demand will grow by 2 to 2.5 Bcf/d over the next ten years; Bustos attributes the outlook to an unnamed 'they', and the speaker cautions it is hard to predict.", "speaker": "Daniel Bustos", "at": "00:07:54", "quote": "the growth between two and two and a half BCF per day", "deadline": "2036"},
-    {"text": "CFE will add about 4.5 GW of gas-fired generation between 2026 and 2030.", "speaker": "Daniel Bustos", "at": "00:07:54", "quote": "just CFE between 2026 and 2030 is gonna be adding four and a half", "deadline": "2030"},
-    {"text": "Qatar will restore production after the Iran war, yet the market's higher risk perception of Middle East supply will persist.", "speaker": "Daniel Bustos", "at": "00:23:01", "quote": "Qatar will bring the production", "deadline": null},
-    {"text": "The US will not cut natural gas sales to Mexico, because the Permian oil industry would object.", "speaker": "Daniel Bustos", "at": "00:25:44", "quote": "That's why we don't see that as a possibility", "deadline": null}
+    {
+      "text": "Over the 12 months after October 2026, Waha should track Agua Dulce better on average while the spread behaves as recently and may widen substantially at times.",
+      "speaker": "Daniel Bustos",
+      "at": "00:04:30",
+      "quote": "next 12 months, I expect a similar uh behavior",
+      "deadline": "2027-10"
+    },
+    {
+      "text": "Mexico's natural gas demand will grow by 2 to 2.5 Bcf/d over the next ten years; Bustos attributes the outlook to an unnamed 'they', and the speaker cautions it is hard to predict.",
+      "speaker": "Daniel Bustos",
+      "at": "00:07:54",
+      "quote": "the growth between two and two and a half BCF per day",
+      "deadline": "2036"
+    },
+    {
+      "text": "CFE will add about 4.5 GW of gas-fired generation between 2026 and 2030.",
+      "speaker": "Daniel Bustos",
+      "at": "00:07:54",
+      "quote": "just CFE between 2026 and 2030 is gonna be adding four and a half",
+      "deadline": "2030"
+    },
+    {
+      "text": "Qatar will restore production after the Iran war, yet the market's higher risk perception of Middle East supply will persist.",
+      "speaker": "Daniel Bustos",
+      "at": "00:23:01",
+      "quote": "Qatar will bring the production",
+      "deadline": null
+    },
+    {
+      "text": "The US will not cut natural gas sales to Mexico, because the Permian oil industry would object.",
+      "speaker": "Daniel Bustos",
+      "at": "00:25:44",
+      "quote": "That's why we don't see that as a possibility",
+      "deadline": null
+    }
   ],
   "disagreements": [
-    {"topic": "Whether Mexican gas demand will fade", "position": "Bustos says demand keeps growing, supported by records in cross-border flows and power-sector growth.", "against": "Unnamed naysayers who say natural gas is going to wane", "speaker": "Daniel Bustos", "at": "00:06:38"},
-    {"topic": "Risk of a US gas export cutoff", "position": "Bustos dismisses it because a cutoff would quickly shut in Permian wells and bring pressure from producers on the administration.", "against": "A question he says is often raised, that the US may cut gas sales to Mexico", "speaker": "Daniel Bustos", "at": "00:25:44"},
-    {"topic": "Pemex production priorities", "position": "Bustos says Pemex should prioritize oil, which earns dollars, over gas, given Mexico's access to cheap imported gas.", "against": "The framing that Pemex should focus on raising domestic gas or oil volumes for their own sake, an implicit view without a named holder", "speaker": "Daniel Bustos", "at": "00:19:46"}
+    {
+      "topic": "Whether Mexican gas demand will fade",
+      "position": "Bustos says demand keeps growing, supported by records in cross-border flows and power-sector growth.",
+      "against": "Unnamed naysayers who say natural gas is going to wane",
+      "speaker": "Daniel Bustos",
+      "at": "00:06:38"
+    },
+    {
+      "topic": "Risk of a US gas export cutoff",
+      "position": "Bustos dismisses it because a cutoff would quickly shut in Permian wells and bring pressure from producers on the administration.",
+      "against": "A question he says is often raised, that the US may cut gas sales to Mexico",
+      "speaker": "Daniel Bustos",
+      "at": "00:25:44"
+    },
+    {
+      "topic": "Pemex production priorities",
+      "position": "Bustos says Pemex should prioritize oil, which earns dollars, over gas, given Mexico's access to cheap imported gas.",
+      "against": "The framing that Pemex should focus on raising domestic gas or oil volumes for their own sake, an implicit view without a named holder",
+      "speaker": "Daniel Bustos",
+      "at": "00:19:46"
+    }
   ],
   "concepts": [
-    "Natural Gas",
     "Liquefied Natural Gas",
     "Waha Hub",
     "Agua Dulce Hub",
@@ -101,27 +606,94 @@
     "Energia Costa Azul"
   ],
   "new_concepts": [
-    {"name": "Risk-Adjusted Cost of Energy", "definition": "The delivered cost of an energy source after accounting for the supply risk at its origin and the cost of the alternatives a buyer must hold against that risk.", "aliases": ["risk-adjusted energy cost"]},
-    {"name": "LNG Bunkering", "definition": "Supplying liquefied natural gas to ships as marine fuel, typically at ports with dedicated storage or bunker vessels.", "aliases": ["LNG bunker fuel"]},
-    {"name": "US-Mexico Pipeline Gas Exports", "definition": "Natural gas moved by pipeline across the US-Mexico border, largely from Texas supply to serve Mexican power, industry and potential LNG projects.", "aliases": ["cross-border gas trade", "Mexican pipeline exports"]}
+    {
+      "name": "Risk-Adjusted Cost of Energy",
+      "definition": "The delivered cost of an energy source after accounting for the supply risk at its origin and the cost of the alternatives a buyer must hold against that risk.",
+      "aliases": [
+        "risk-adjusted energy cost"
+      ]
+    },
+    {
+      "name": "LNG Bunkering",
+      "definition": "Supplying liquefied natural gas to ships as marine fuel, typically at ports with dedicated storage or bunker vessels.",
+      "aliases": [
+        "LNG bunker fuel"
+      ]
+    },
+    {
+      "name": "US-Mexico Pipeline Gas Exports",
+      "definition": "Natural gas moved by pipeline across the US-Mexico border, largely from Texas supply to serve Mexican power, industry and potential LNG projects.",
+      "aliases": [
+        "cross-border gas trade",
+        "Mexican pipeline exports"
+      ]
+    }
   ],
   "entities": [
-    {"name": "Daniel Bustos", "kind": "person"},
-    {"name": "Chris Lenton", "kind": "person"},
-    {"name": "Esentia Energy Systems", "kind": "company"},
-    {"name": "Comision Federal de Electricidad", "kind": "company"},
-    {"name": "Pemex", "kind": "company"},
-    {"name": "QatarEnergy", "kind": "company"},
-    {"name": "Claudia Sheinbaum", "kind": "person"},
-    {"name": "Waha Hub", "kind": "market"},
-    {"name": "Agua Dulce Hub", "kind": "market"},
-    {"name": "Henry Hub", "kind": "market"},
-    {"name": "Permian Basin", "kind": "market"},
-    {"name": "Delaware Basin", "kind": "market"},
-    {"name": "Energia Costa Azul", "kind": "company"},
-    {"name": "LNG Canada", "kind": "company"},
-    {"name": "USMCA", "kind": "law"},
-    {"name": "2026 Iran War", "kind": "event"}
+    {
+      "name": "Daniel Bustos",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Lenton",
+      "kind": "person"
+    },
+    {
+      "name": "Esentia Energy Systems",
+      "kind": "company"
+    },
+    {
+      "name": "Comision Federal de Electricidad",
+      "kind": "company"
+    },
+    {
+      "name": "Pemex",
+      "kind": "company"
+    },
+    {
+      "name": "QatarEnergy",
+      "kind": "company"
+    },
+    {
+      "name": "Claudia Sheinbaum",
+      "kind": "person"
+    },
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Agua Dulce Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Delaware Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Energia Costa Azul",
+      "kind": "company"
+    },
+    {
+      "name": "LNG Canada",
+      "kind": "company"
+    },
+    {
+      "name": "USMCA",
+      "kind": "law"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    }
   ],
   "references": [],
   "open_questions": [

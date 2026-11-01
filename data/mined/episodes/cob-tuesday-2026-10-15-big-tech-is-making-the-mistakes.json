@@ -1,0 +1,438 @@
+{
+  "episode_id": "cob-tuesday-2026-10-15-big-tech-is-making-the-mistakes",
+  "one_liner": "Rob Connors argues pay plans predict capital cycles: returns-based pay keeps refining short, gas producers still chase growth, and growth-paid Big Tech is repeating Big Oil's 2000s overspend.",
+  "summary": "Rob Connors, an independent oil and gas analyst, opens by rejecting the idea that refining has peaked. Refiners earn their money in secondary units such as cokers, hydrocrackers and FCC units, not in distillation, so tracking distillation utilization misses the cycle. About 3.6 million b/d of secondary capacity left in 2020-21, and he estimates the Iran war has removed about 2.5 million b/d more. Light product demand was already set to outrun new supply by two to three times, so even a peace that drops cracks to a cost-of-production $5 to $6/bbl would be a blip before another wave. Distillate stocks also never rebuilt after 2022. He then moves to his main tool: proxy statements. Refiners weight return on capital most heavily in executive pay, which explains why they have not added capacity. Rate of change in pay plans leads capital allocation, as at BP, where pay tilted to climate goals from 2018 and is now swinging back under activist pressure. Investment has no resting average, only long over- and under-investment phases of 12 to 15 years. Megatech pay plans use revenue or operating income with no ROIC or free cash flow test, which he compares to Big Oil cutting buybacks around 2007. Gas producers are paid mostly on relative TSR against gas peers and face less S&P 500 benchmarking, and the gas productivity cycle has not turned, so he expects a range-bound commodity. Oil differs: well productivity growth has slowed since 2017, real development costs are rising, and those costs explain oil prices with an R-squared near 0.9. He is not yet ready to own oilfield services, since they historically outperform late in the cycle. He likes Canada and European oils, and flags rising US LNG capital costs and 8% oil and gas wage growth.",
+  "why_it_matters": "For anyone following power and gas, this offers a checkable leading indicator for capital spending: public proxy pay metrics. It suggests refined product tightness may outlast the war, that gas supply may keep meeting data center and LNG demand without a structural price rise, and that hyperscaler capex has no return test in executive pay. All of it comes from a single independent analyst selling research, relying on charts listeners cannot see.",
+  "signal": 4,
+  "pillars": ["oil-refined-products", "natural-gas", "demand-load-growth"],
+  "guests": [
+    {"name": "Rob Connors", "role": "Founder", "org": "The Crude Chronicles"}
+  ],
+  "sections": [
+    {"at": "00:00:12", "title": "Introductions and market recap", "summary": "Hosts introduce Connors. Bradley recaps hot CPI, a 5.25% 10-year yield, WTI near $95, a missile strike on Aramco's headquarters and National Fuel Gas's planned split."},
+    {"at": "00:04:49", "title": "Is refining at its peak", "summary": "Connors says no: no incremental secondary capacity is coming, and pre-war light product demand was already set to outpace supply two to three times."},
+    {"at": "00:07:44", "title": "Secondary units drive refining margins", "summary": "Crack spread by unit shows distillation near breakeven and profits in secondary units. Compares 3.6 million b/d lost in 2020-21 with 2.5 million b/d lost in the war."},
+    {"at": "00:12:25", "title": "If the conflict ended tomorrow", "summary": "Cracks would fall to about $5 to $6/bbl, then a further wave follows because almost no major refinery projects are due this decade."},
+    {"at": "00:14:35", "title": "Refiner capital allocation and government response", "summary": "Return-based pay has not changed in ten years, so debottlenecking is unlikely in the US. Governments may fund capacity; European polling and BP's pay plans show a shift away from climate priorities."},
+    {"at": "00:20:26", "title": "Refined product inventories", "summary": "Distillate stocks normally build after a manufacturing cycle turns down, but did not after 2022, and a new cycle has begun with stocks near five-year lows."},
+    {"at": "00:21:56", "title": "Following the incentives", "summary": "Rate of change in pay plans leads capital allocation and then financial metrics. Shows how shale pay moved from production growth to efficiency and value metrics, and how to read proxies."},
+    {"at": "00:31:58", "title": "Big Tech incentives and the capital cycle", "summary": "Megatech long-term pay rests on revenue or operating income with no capital efficiency metric, and spending far exceeds global oil and gas capex. Parallels Big Oil's move around 2007."},
+    {"at": "00:36:31", "title": "The Crude Chronicles business", "summary": "Connors describes starting the newsletter during COVID, working from historical company reports, and a subscriber base of retail, C-suite and institutional readers."},
+    {"at": "00:40:56", "title": "Natural gas and gas producer pay", "summary": "Gas productivity has not turned, so supply keeps meeting demand in a range. Gas producers pay on relative TSR against peers rather than returns, and ownership concentration limits activists."},
+    {"at": "00:47:48", "title": "What better incentives would do", "summary": "An ideal producer funds projects above its cost of capital and returns the rest. Oxy's near-50% long-term weighting on ROCE-type metrics is the example."},
+    {"at": "00:50:52", "title": "Exploration and the well productivity cycle", "summary": "Geology against technology sets long-run oil prices. Output per producing well since 1934 tracks real development cost, which regresses to oil price at an R-squared near 0.9."},
+    {"at": "00:55:20", "title": "Oilfield services timing", "summary": "Services outperform late in the cycle, as in 1978 and about 2005, and Connors says the sector is not there yet, with pockets of strength in offshore and subsea."},
+    {"at": "00:57:32", "title": "Canada, LNG costs and labor", "summary": "Canada lacks the productivity slowdown, US LNG capital costs have begun to rise, and oil and gas wages grow about 8% against 3% economy-wide."}
+  ],
+  "claims": [
+    {
+      "text": "Connors says refiners earn nearly all their profit in secondary units; the calculated gross crack spread on distillation alone hovers around break-even.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:08:53",
+      "quote": "they make all of their money on these secondary units",
+      "concepts": ["Crack Spread", "Atmospheric Distillation", "Refinery Complexity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Refining mechanics as Connors describes them: crude enters the distillation column first, and residual streams such as fuel oil or low-sulfur oil then run through delayed cokers, hydrocrackers and FCC units, which raise light and middle distillate yields.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:07:44",
+      "quote": "that's like step number one",
+      "concepts": ["Atmospheric Distillation", "Delayed Coking", "Hydrocracking", "Fluid Catalytic Cracking", "Refinery Yield"],
+      "confidence": "high"
+    },
+    {
+      "text": "Connors argues the refining cycle is read better by tracking secondary unit capacity than the widely followed distillation utilization rate, though secondary unit data is much harder to assemble.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:08:53",
+      "quote": "track what's going on with these secondary units",
+      "concepts": ["Refinery Utilization", "Refinery Complexity", "Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors estimates about 3.6 million b/d of global secondary refining capacity left the market in 2020-21 because of COVID and climate regulation, and about 2.5 million b/d more has been lost to the 2026 Iran war.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "00:09:59",
+      "quote": "about 2.5 million barrels a day of secondary units off the market",
+      "concepts": ["Refinery Complexity", "2026 Iran War", "Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before the Hormuz crisis, Connors's assumptions had global light product demand outpacing new supply by two to three times through 2030, using a global oil demand growth assumption of 1 to 1.2 million b/d led by light products.",
+      "kind": "forecast",
+      "speaker": "Rob Connors",
+      "at": "00:06:00",
+      "quote": "demand would outpace supply by about two to two and a half to three X",
+      "concepts": ["Refinery Yield", "Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors calls the current setup a golden age of refining deficits: where the 2000s version was driven by growth, this one is driven more by deglobalization.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:12:25",
+      "quote": "golden age of refining deficits",
+      "concepts": ["Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors puts the cost-of-production floor for refining crack spreads at about $5 to $6/bbl, the level he expects cracks to approach if the conflict fully resolved.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "00:13:28",
+      "quote": "somewhere around $5 to $6 a barrel",
+      "concepts": ["Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US refiners give the largest weighting of any energy subsector to return on capital employed in executive pay, which Connors credits for their lack of new capacity, and he sees no change in this over the last 10 years.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:15:43",
+      "quote": "they have the largest um waiting for exact comps",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors says that, oil prices aside, return on capital is the critical metric for energy stocks: get its direction and duration right and you get the stocks right.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:15:43",
+      "quote": "if you get the return on capital number in the direction and the duration right, you're going to get the stocks right",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors says China moving out of refining expansion and into EVs was a major catalyst and is essentially why product supply is short.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:17:09",
+      "quote": "China getting out of the refining game",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distillate stocks usually build when a manufacturing cycle turns down, because refiners have raised runs and demand disappoints; this did not happen after 2022, so stocks stayed near five-year lows into the new upturn.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:21:56",
+      "quote": "the inventories were never rebuilt",
+      "concepts": ["Middle Distillate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "BP's executive pay shifted toward ESG and climate goals from 2018, before its public strategy change in 2020, and with activists now involved, it is moving back toward free cash flow and return on capital, according to Connors.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:19:11",
+      "quote": "the exact comps packages are shifting towards free cash flow and back to returns on capital",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors's sequence for using pay plans: the biggest rate of change in incentive structures leads the biggest rate of change in capital allocation, which then feeds returns on capital and free cash flow, the metrics that drive oil and gas stocks.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:23:13",
+      "quote": "the biggest rate of change in their capital allocation decisions",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On average, oily and shale E&Ps once put about 30% of annual bonus weighting on resource and production growth, reaching about 70% at early pioneers such as Continental by Connors's recollection, before value destruction brought investor pressure.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "00:27:38",
+      "quote": "had a 30% weighting towards just increasing production",
+      "concepts": ["Capital Discipline", "Shale Treadmill"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After that bust, E&P bonuses replaced production growth with capital efficiency targets, such as a budget, F&D cost or capex per BOE number, plus value metrics like return on capital or ROIC.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:28:38",
+      "quote": "a certain CapEx per BOE number",
+      "concepts": ["Capital Discipline", "Finding and Development Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors describes the oil capital cycle as 12 to 15 years up and 12 to 15 years down, and places markets at the start of the second of three stages.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:28:38",
+      "quote": "12 to 15 years up, 12 to 15 down",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US public companies must disclose a summary compensation table, and their annual proxies give fairly detailed formulas on metric weights. Connors attributes this to Sarbanes-Oxley and the financial crisis, a chronology that looks muddled since Sarbanes-Oxley predates that crisis.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:30:51",
+      "quote": "has to disclose their summary compensation table",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Long-term incentive plans at Microsoft, Amazon, Meta, Apple, Google, Oracle and Nvidia are all driven by revenue or operating income, with no ROIC, capital efficiency or free cash flow metric, according to Connors's review of their proxies.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:31:58",
+      "quote": "There is no ROIC metric",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors says megatech pay lacks capital return metrics because the group has not been capital intensive since 2009, and that this will not change until the stocks vastly underperform, as happened with oil companies.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:33:11",
+      "quote": "they have not been capital intensive",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors's comparison chart puts trackable global oil and gas capex at about $400 billion against megatech capex well over $1 trillion; the transcript frames the period loosely as through the balance of the decade, so the time basis is unclear.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "00:33:11",
+      "quote": "has only about 400 billion in CapEx",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Big Oil cut buybacks and stopped growing dividends around 2007 to fund growth, and Connors says Big Tech is doing the same at a much larger scale.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:34:13",
+      "quote": "big tech is making the mistakes that big oil did 20 years ago",
+      "concepts": ["Capital Discipline", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas-weighted E&Ps have not adopted return-based long-term incentives, unlike refiners, integrateds and oily E&Ps; they mostly pay on relative TSR, and Connors says their weighting toward return metrics has if anything fallen.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:44:31",
+      "quote": "What you have not seen is the gasy E&Ps",
+      "concepts": ["Total Shareholder Return", "Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "How relative TSR works: an executive's payout depends on the company's stock return against a basket of stocks, so what the benchmark contains matters. Gas E&Ps mostly compare with gas peers, while oily E&Ps give more weight to a broad benchmark like the S&P 500.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:44:31",
+      "quote": "you're measured against a basket of stocks",
+      "concepts": ["Total Shareholder Return"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors argues that weighting the S&P 500 in the TSR benchmark forces better capital allocation at oily E&Ps because the bar is high. He says the index compounded at over 60% over three years, which is likely a cumulative figure misdescribed as a rate.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:45:41",
+      "quote": "their capital allocation decisions are going to be better",
+      "concepts": ["Total Shareholder Return", "Capital Discipline"],
+      "confidence": "low"
+    },
+    {
+      "text": "Connors says gas supply will keep rising to meet forecast demand because the gas productivity cycle has not turned, so he would sell the top and buy the bottom of a range rather than expect the structural rising channel he sees in oil.",
+      "kind": "opinion",
+      "speaker": "Rob Connors",
+      "at": "00:43:23",
+      "quote": "I don't think the range is sort of moving up like it is in oil",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors's long-run commodity mechanism: when the productivity cycle turns down, marginal cost rises, which sets up a structural cycle of higher lows and higher highs.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:43:23",
+      "quote": "when the productivity cycle turns down then you tend to see the marginal cost rise",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oxy weights something close to 50% of long-term incentives to ROCE-type metrics, and Connors says this is paying off through underperforming asset sales and debt reduction, with buybacks and dividend growth likely next.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:48:49",
+      "quote": "they weight something close to like 50% of long-term incentives",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connors builds a well productivity proxy back to 1934 from output per producing well, using disclosed producing well counts, and plots its 3-year moving average growth against real development cost.",
+      "kind": "mechanism",
+      "speaker": "Rob Connors",
+      "at": "00:53:11",
+      "quote": "simply measured by output per producing well",
+      "concepts": ["Finding and Development Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regressing oil prices on real development costs gives an R-squared of about 0.9 over a long history, Connors says; when productivity growth decelerates, industry moves to higher-cost basins, as in the 1940s, 1970 and 1998.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "00:54:13",
+      "quote": "if you actually regress development cost",
+      "concepts": ["Finding and Development Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Well productivity growth at the major oil companies has slowed since 2017, and 2025 was about the slowest rate, which Connors attributes to geological limits that technology can no longer outpace.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:54:13",
+      "quote": "2025 was like the slowest growth rate",
+      "concepts": ["Finding and Development Cost", "Legacy Production Decline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oilfield services have historically outperformed the wider energy sector only late in the cycle: from 1978 in a cycle that ran from 1968 to 1980, and from about 2005 in one that peaked in 2008, Connors says.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:55:20",
+      "quote": "oil field services did not start to outperform the rest of the sector till '78",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capital costs for US LNG were about a third of Australia's when shale arrived, which pulled capacity to the US; Connors says those US costs have recently begun to rise, partly on labor input costs.",
+      "kind": "fact",
+      "speaker": "Rob Connors",
+      "at": "00:58:56",
+      "quote": "the capital costs were a third of what they were in Australia",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil and gas industry wages are growing about 8% against about 3% economy-wide in published BLS data, Connors says, a sign of a tight labor market.",
+      "kind": "number",
+      "speaker": "Rob Connors",
+      "at": "01:00:01",
+      "quote": "on the BLS published data",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Secondary refining capacity removed by COVID and climate regulation", "value": "about 3.6", "unit": "million b/d", "as_of": "2020-2021", "region": "Global", "speaker": "Rob Connors", "at": "00:09:59"},
+    {"metric": "Secondary refining capacity offline because of the war, estimate", "value": "about 2.5", "unit": "million b/d", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:09:59"},
+    {"metric": "Light product demand growth relative to new supply, pre-war projection through 2030", "value": "2 to 3", "unit": "times", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:06:00"},
+    {"metric": "Global oil demand growth assumption", "value": "1 to 1.2", "unit": "million b/d per year", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:11:17"},
+    {"metric": "Crack spread cost of production level", "value": "5 to 6", "unit": "$/bbl", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:13:28"},
+    {"metric": "Long-run European poll share more worried about climate than growth", "value": "about 95", "unit": "%", "as_of": "before 2025", "region": "Europe", "speaker": "Rob Connors", "at": "00:18:10"},
+    {"metric": "European poll share more worried about climate than growth", "value": "about 80", "unit": "%", "as_of": "2025", "region": "Europe", "speaker": "Rob Connors", "at": "00:19:11"},
+    {"metric": "Average annual bonus weighting to resource and production growth, oily E&Ps at peak", "value": "30", "unit": "%", "as_of": "shale boom", "region": "US", "speaker": "Rob Connors", "at": "00:27:38"},
+    {"metric": "Peak bonus weighting to resource and production growth, Continental, recalled", "value": "about 70", "unit": "%", "as_of": "shale boom", "region": "US", "speaker": "Rob Connors", "at": "00:27:38"},
+    {"metric": "Length of each capital cycle phase", "value": "12 to 15", "unit": "years", "as_of": null, "region": "Global", "speaker": "Rob Connors", "at": "00:28:38"},
+    {"metric": "Trackable global oil and gas capex, time basis unclear", "value": "about 400", "unit": "$ billion", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:33:11"},
+    {"metric": "Megatech capex, time basis unclear", "value": "over 1", "unit": "$ trillion", "as_of": "2026-10", "region": "Global", "speaker": "Rob Connors", "at": "00:33:11"},
+    {"metric": "Long-term incentive weighting to ROCE-type metrics at Oxy", "value": "close to 50", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Rob Connors", "at": "00:48:49"},
+    {"metric": "Forecast incremental US natural gas demand to 2035", "value": "10 to 40-50", "unit": "Bcf/d", "as_of": "2026-10", "region": "US", "speaker": "Michael Bradley", "at": "00:40:56"},
+    {"metric": "R-squared of oil price regressed on real development cost", "value": "about 0.9", "unit": null, "as_of": "1934 onward", "region": "Global", "speaker": "Rob Connors", "at": "00:54:13"},
+    {"metric": "US LNG capital cost relative to Australia when shale arrived", "value": "one third", "unit": "ratio", "as_of": "shale era", "region": "US", "speaker": "Rob Connors", "at": "00:58:56"},
+    {"metric": "Wage growth, oil and gas industry", "value": "8", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Rob Connors", "at": "01:00:01"},
+    {"metric": "Wage growth, economy-wide", "value": "about 3", "unit": "%", "as_of": "2026-10", "region": "US", "speaker": "Rob Connors", "at": "01:00:01"},
+    {"metric": "WTI crude price", "value": "about 95", "unit": "$/bbl", "as_of": "2026-10-15", "region": "US", "speaker": "Michael Bradley", "at": "00:02:28"},
+    {"metric": "CPI inflation, year over year, against 3.6% expected", "value": "3.7", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Michael Bradley", "at": "00:01:26"}
+  ],
+  "mental_models": [
+    {"name": "Secondary units, not distillation", "explanation": "Measure refining tightness by coker, hydrocracker and FCC capacity, since distillation alone earns about break-even. Net capacity additions in these units against light product demand give a better cycle signal than headline utilization.", "speaker": "Rob Connors", "at": "00:08:53"},
+    {"name": "Follow the rate of change in pay", "explanation": "Read annual proxy statements for changes in metric weights. Sequence: pay plan change, then capital allocation change, then returns on capital and free cash flow, then stock performance. Levels matter less than the largest changes.", "speaker": "Rob Connors", "at": "00:23:13"},
+    {"name": "The average is insignificant", "explanation": "Industries do not settle at normal investment. They pass through the average while moving between long over-investment and under-investment phases, each of about 12 to 15 years.", "speaker": "Rob Connors", "at": "00:26:33"},
+    {"name": "Benchmark choice shapes capital allocation", "explanation": "With relative TSR, the comparison basket sets the difficulty of the pay test. Beating gas peers is an easier standard than beating a tech-heavy S&P 500, so the basket affects spending behavior.", "speaker": "Rob Connors", "at": "00:45:41"},
+    {"name": "Well productivity cycle", "explanation": "Oil prices over the long run reflect a contest of technology and geology. Inputs are growth in output per producing well, as a 3-year moving average, and real development cost. If technology wins, oil is deflationary. If limits bind, productivity growth slows, industry moves to costlier basins, development costs rise and price follows, with lows and highs both rising.", "speaker": "Rob Connors", "at": "00:52:01"},
+    {"name": "Oilfield services as a late-cycle trade", "explanation": "Services lag the producers: outperformance begins roughly a decade into an upcycle, once capital efficiency gives way to growth. Wait for company-level evidence that discipline is ending.", "speaker": "Rob Connors", "at": "00:55:20"}
+  ],
+  "predictions": [
+    {"text": "Average crack spreads over the next five years will be well above pre-COVID levels.", "speaker": "Rob Connors", "at": "00:09:59", "quote": "crack spreads going to be look a lot different than pre-COVID crack spreads", "deadline": "2031-10"},
+    {"text": "Almost no major new refinery projects will come online through 2030.", "speaker": "Rob Connors", "at": "00:14:35", "quote": "I can't really recall any big major refinery projects online through the balance of the decade", "deadline": "2030-12"},
+    {"text": "US refiners will not shift capital allocation toward expansion through 2030 on current pay plans.", "speaker": "Rob Connors", "at": "00:17:09", "quote": "I'm just not seeing it right now through the balance of the decade", "deadline": "2030-12"},
+    {"text": "Oil prices will end well above the mid-$90s level before the upcycle finishes in or after the early 2030s, because marginal cost of supply is rising.", "speaker": "Rob Connors", "at": "00:35:28", "quote": "we probably even could see oil well, well north of where we are today", "deadline": null},
+    {"text": "If oily E&Ps continue to outperform gas producers, activists will go after gas E&Ps next, then possibly oilfield services.", "speaker": "Rob Connors", "at": "00:46:41", "quote": "they're going to go there next", "deadline": null},
+    {"text": "Natural gas prices will stay in a range rather than establish a structural rising channel, while the gas productivity cycle has not turned.", "speaker": "Rob Connors", "at": "00:43:23", "quote": "there's just going to be more supply coming", "deadline": null},
+    {"text": "A new boom and bust in oil capital spending will follow, with capex returning and oilfield services leading once again.", "speaker": "Rob Connors", "at": "00:29:42", "quote": "oil field services will be a rock star once again", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "How to read refining tightness", "position": "Secondary unit capacity is what matters, and tracking distillation misses the point.", "against": "Refining industry consensus and popular media, which track distillation utilization", "speaker": "Rob Connors", "at": "00:07:44"},
+    {"topic": "Peak refining", "position": "Refining margins have not peaked, because capacity is not coming back.", "against": "The topical view that refining is at its peak", "speaker": "Rob Connors", "at": "00:04:49"},
+    {"topic": "Natural gas equities", "position": "Not favorable on gas stocks despite strong demand forecasts, since supply will keep arriving and pay is not tied to returns.", "against": "Equity investor sentiment that favored gas over oil before the Iran conflict", "speaker": "Rob Connors", "at": "00:42:22"},
+    {"topic": "Oilfield services timing", "position": "Too early to call a golden age of services, since capital efficiency remains in place at the company level.", "against": "Mike Bradley's suggestion that services could have a golden age in the next three to five years", "speaker": "Rob Connors", "at": "00:55:20"}
+  ],
+  "concepts": [
+    "Crack Spread",
+    "Atmospheric Distillation",
+    "Refinery Complexity",
+    "Refinery Utilization",
+    "Refinery Yield",
+    "Delayed Coking",
+    "Hydrocracking",
+    "Fluid Catalytic Cracking",
+    "Middle Distillate",
+    "Jet Fuel",
+    "Demand Destruction",
+    "Capital Discipline",
+    "Total Shareholder Return",
+    "Finding and Development Cost",
+    "Reserve Replacement Ratio",
+    "Legacy Production Decline",
+    "Shale Treadmill",
+    "Hormuz Bypass",
+    "Liquefied Natural Gas",
+    "Hyperscale Data Center",
+    "2026 Iran War"
+  ],
+  "new_concepts": [
+    {"name": "Well Productivity Cycle", "definition": "The long-run swing in oil output per producing well, driven by the contest of technology and geology, which rises and falls with development costs and oil prices.", "aliases": ["productivity cycle", "well productivity"]},
+    {"name": "Return on Capital Employed", "definition": "Operating profit relative to the capital invested in a business, used as a performance metric in energy executive pay.", "aliases": ["ROCE", "returns on capital employed"]},
+    {"name": "Executive Incentive Structure", "definition": "The weights and metrics in a company's annual bonus and long-term incentive plans, disclosed in its proxy statement, that shape how management allocates capital.", "aliases": ["executive compensation structure", "management incentives", "exec comp"]},
+    {"name": "Secondary Refining Capacity", "definition": "Refinery capacity in units downstream of distillation, such as cokers, hydrocrackers and FCC units, which upgrade heavier streams into light products.", "aliases": ["secondary units", "secondary unit capacity"]}
+  ],
+  "entities": [
+    {"name": "Rob Connors", "kind": "person"},
+    {"name": "The Crude Chronicles", "kind": "organization"},
+    {"name": "Veriten", "kind": "company"},
+    {"name": "Doug Terreson", "kind": "person"},
+    {"name": "BP", "kind": "company"},
+    {"name": "Occidental Petroleum", "kind": "company"},
+    {"name": "ExxonMobil", "kind": "company"},
+    {"name": "Chevron", "kind": "company"},
+    {"name": "Continental Resources", "kind": "company"},
+    {"name": "Diamondback Energy", "kind": "company"},
+    {"name": "Microsoft", "kind": "company"},
+    {"name": "Amazon", "kind": "company"},
+    {"name": "Meta", "kind": "company"},
+    {"name": "Apple", "kind": "company"},
+    {"name": "Google", "kind": "company"},
+    {"name": "Oracle", "kind": "company"},
+    {"name": "NVIDIA", "kind": "company"},
+    {"name": "National Fuel Gas", "kind": "company"},
+    {"name": "Bureau of Labor Statistics", "kind": "agency"},
+    {"name": "2026 Iran War", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "other", "title": "AI incentives are driving the business cycle (Crude Chronicles post)", "author": "Rob Connors", "at": "00:31:58"},
+    {"kind": "book", "title": "Daniel Yergin's oil history books", "author": "Daniel Yergin", "at": "00:37:31"},
+    {"kind": "book", "title": "The Seven Sisters", "author": "Anthony Sampson", "at": "00:37:31"},
+    {"kind": "dataset", "title": "Long-running European poll on climate versus economic growth", "author": null, "at": "00:18:10"},
+    {"kind": "dataset", "title": "BLS wage data for the oil and gas industry", "author": "Bureau of Labor Statistics", "at": "01:00:01"},
+    {"kind": "other", "title": "Annual proxy statements and summary compensation tables", "author": null, "at": "00:30:51"}
+  ],
+  "open_questions": [
+    "What would convince executives that higher-for-longer is real enough to move pay back toward growth, and which companies would move first?",
+    "When will Big Tech incentive plans add a return or free cash flow test, and does it take stock underperformance as it did in oil?",
+    "How will new exploration happen under current capital discipline, and does it require a new crop of companies applying technology to old resources?",
+    "Will governments fund or restart refining capacity on energy security grounds, and when does that panic mark the peak?",
+    "When will the gas well productivity cycle turn down, and how much of the forecast demand growth can supply meet before it does?",
+    "How far will rising labor and capital costs erode the US LNG cost advantage?"
+  ]
+}

@@ -1,0 +1,44 @@
+---
+type: show
+title: Along Those Lines
+tier: extended
+hosts: []
+publisher: NRECA
+pillars:
+- utilities-finance
+- retail-affordability
+- reliability-resilience
+- federal-policy-tax
+tags:
+- pillar/utilities-finance
+- pillar/retail-affordability
+- pillar/reliability-resilience
+- pillar/federal-policy-tax
+status: draft
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+## Focus
+
+Electric cooperatives and rural power, including federal grid policy.
+
+## Perspective
+
+Trade group for co-ops, so it argues the co-op case.
+
+## Links
+
+- [Website](https://www.electric.coop/podcast)
+- [RSS](https://rss.libsyn.com/shows/131401/destinations/800500.xml)
+- [Spotify](https://open.spotify.com/show/3W0inRR6llFNLxd1LOC5KV)
+- [YouTube](https://www.youtube.com/electriccoops)
+- [Apple Podcasts](https://podcasts.apple.com/podcast/id1436857701)
+
+## Stats
+
+- Catalogued episodes: 99
+- Episode notes: 0
+- Transcripts: 0
+- Mined episodes: 0

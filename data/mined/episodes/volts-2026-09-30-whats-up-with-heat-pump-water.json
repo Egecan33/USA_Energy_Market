@@ -1,0 +1,599 @@
+{
+  "episode_id": "volts-2026-09-30-whats-up-with-heat-pump-water",
+  "one_liner": "Heat pump water heaters stall at 2 percent of replacements because of install friction, slow recovery and missing connectivity, and Reservoir's CEO argues software plus in-house plumbing fixes all three without a new heat pump.",
+  "summary": "Luke Winston-Almanzar, CEO of Reservoir, calls water heating the biggest overlooked home energy load, about a fifth of home energy, and argues it is the fastest entry point to electrification because a unit swaps in a morning. Heat pump units are far more efficient than gas or resistance tanks yet hold only 2 percent of about 10 million annual replacements, despite dating to the 1940s. The obstacles are not the heat pump itself. A heat pump takes five to six hours to reheat 50 gallons, so reactive controls fall back on resistance elements, and buyers oversize to 80 gallons. Reservoir spends a month learning household draw patterns, preheats ahead of use, and offers a party mode that superheats the tank and blends it down through a mixing valve to yield 150 gallons, made safe for the tank by an electric anode rod. An inline booster covers shortfalls. Install cost, he says, is the bulk of the price, so the company runs its own plumbers, stocks units for 24-hour response and coordinates electricians. The net price of about $3,950 and up is presented as mainstream for Boston, with $800 to $1,000 annual savings against resistance but only a couple hundred against a gas tank. Roberts presses on small-room efficiency, cold basements, stolen space heat and compressor durability; Winston-Almanzar concedes the efficiency penalties but says the alternative is worse. Demand response comes last: connectivity has been the historic failure, because the chain from manufacturer to homeowner has no one who cares about it. A fully connected fleet could do time-of-use arbitrage now and virtual power plant dispatch later, picking households unlikely to notice. He rejects CO2 split systems as too costly and says the business must survive loss of the IRA credit and possible repeal of the 2029 DOE standard.",
+  "why_it_matters": "Water heaters are a large, shiftable residential load that has repeatedly failed to become a grid resource. This episode locates the failure in connectivity and the installer channel rather than in the physics, and gives concrete figures for tank recovery time, efficiency, install cost and tariff spreads. Anyone sizing residential demand response or VPP potential should treat this as a vendor's case: Reservoir has about 100 units installed and no VPP enrollment yet, and federal support is weakening while New England state incentives have risen.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "retail-affordability",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Luke Winston-Almanzar",
+      "role": "CEO",
+      "org": "Reservoir"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0003",
+      "title": "Why water heaters",
+      "summary": "Water heating is about a fifth of home energy, uses dumb devices and can be replaced in a morning. Heat pumps are only 2 percent of about 10 million annual replacements even though the technology is not new."
+    },
+    {
+      "at": "p0008",
+      "title": "How gas, resistance and heat pump water heaters work",
+      "summary": "Gas burns under the tank, resistance puts rods directly in the water, and a heat pump moves heat from room air into the tank. Coefficient of performance versus the lab UEF rating of 3.51 is flagged as a field-versus-label gap."
+    },
+    {
+      "at": "p0020",
+      "title": "Size, slow recovery, predictive heating and party mode",
+      "summary": "A heat pump needs five to six hours to reheat a 50-gallon tank. A month of learning lets Reservoir preheat ahead of use, avoid 80-gallon oversizing, and superheat for 150 gallons of delivered water, protected by an electric anode rod."
+    },
+    {
+      "at": "p0033",
+      "title": "Installation and vertical integration",
+      "summary": "Virtual assessment from photos, an in-house plumbing company, coordinated electricians, stocked units and 24-hour response. About a third of about 100 installs were emergencies. Manufacturing is contracted and components are sourced."
+    },
+    {
+      "at": "p0048",
+      "title": "Cutting resistance backup and competing with tankless gas",
+      "summary": "Predictive control improves heat pump use by a claimed 30-plus percent. Virtual capacity and an inline booster heater that heats only the marginal water are aimed at the tankless gas buyer's fear of running out."
+    },
+    {
+      "at": "p0061",
+      "title": "Recirculation, freeze protection, leak detection and Legionella",
+      "summary": "An integrated pump, pressure sensor and ultrasonic flow meter give on-demand warm pipes, freeze prevention, whole-plumbing leak detection and automatic high-temperature cycles to kill Legionella."
+    },
+    {
+      "at": "p0075",
+      "title": "What it costs and what it saves",
+      "summary": "Installed price of $5,000 to $6,000 before a $1,050 Massachusetts incentive, compared with Boston install quotes for resistance and tankless gas, plus annual savings against each alternative."
+    },
+    {
+      "at": "p0091",
+      "title": "Placement, small rooms and cold climates",
+      "summary": "Small rooms lose COP without makeup air, unfinished basements and garages are best, the compressor stops at 42 F, and pulling heat from conditioned space is defended as a form of cascading heat pumps."
+    },
+    {
+      "at": "p0102",
+      "title": "Noise and durability",
+      "summary": "Noise comes from loose parts and poor compressor isolation. Tanks usually fail from corrosion once the magnesium anode is consumed. Remote telemetry catches compressor faults and a 10-year parts warranty backs the unit."
+    },
+    {
+      "at": "p0117",
+      "title": "Demand response and virtual power plants",
+      "summary": "Water heaters are a demand-side holy grail that keeps stalling because they are not connected. Time-of-use arbitrage comes first, then VPP programs, with flow data used to exclude households likely to run short."
+    },
+    {
+      "at": "p0129",
+      "title": "CO2 split systems and competitive moat",
+      "summary": "A. O. Smith's CO2 split unit removes noise and resistance elements, but Winston-Almanzar argues high-pressure CO2 hardware and outdoor line sets keep such systems well above $10,000 installed."
+    },
+    {
+      "at": "p0135",
+      "title": "Policy headwinds and what comes next",
+      "summary": "The federal tax credit ended and the 2029 DOE standard is under threat, but replacement demand is non-discretionary and some state incentives have risen. The roadmap runs to whole-home thermal management and 20 to 30 metros."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Water heating consumes roughly a fifth of home energy, more than it takes to drive an electric car, by Reservoir's CEO's account.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0004",
+      "quote": "You use more energy to heat your water than it takes to drive an electric car.",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 10 million US water heaters are replaced each year and about 98 percent of those replacements are not heat pump units, leaving heat pumps at 2 percent of the market.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0007",
+      "quote": "there’s 10 million replacements in a year, and the large, large, large, large 98 percent of them are not heat pump water heaters",
+      "concepts": ["Electrification", "Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A heat pump water heater moves heat rather than creating it: air cycles through a heat exchanger, heat is pulled from the air and dumped into the water, with air conditioning and dehumidification as summer byproducts.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0013",
+      "quote": "you cycle a bunch of air through a heat exchanger, you pull the heat out of the air, and then you dump it in the water",
+      "concepts": ["Heat Pump Water Heater", "Coefficient of Performance"],
+      "confidence": "high"
+    },
+    {
+      "text": "Coefficient of performance is heat delivered per unit of energy input: gas or resistance water heaters sit under 100 percent, while a heat pump can deliver four or five units of heat per unit of input because it gathers heat instead of generating it.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0016",
+      "quote": "you put a unit of energy in, and you can get four or five units of heat out",
+      "concepts": ["Coefficient of Performance", "Heat Pump Water Heater"],
+      "confidence": "high"
+    },
+    {
+      "text": "Reservoir's government-reported Uniform Energy Factor is 3.51, but like vehicle lab mileage the rating differs from field performance, which depends on room heat, humidity and control logic.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0019",
+      "quote": "there’s, like, UEF, which is the government reported, like, efficiencies. We have a 3.51.",
+      "concepts": ["Uniform Energy Factor", "Heat Pump Water Heater"],
+      "confidence": "high"
+    },
+    {
+      "text": "In most conventional heat pump water heaters the electric resistance backup does about 30 percent of the work, according to host David Roberts, so buyers get roughly a third of a resistance heater anyway.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0020",
+      "quote": "that backup is doing, like, 30 percent of the work",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A typical heat pump needs five to six hours to reheat a 50-gallon tank, so a reactive control algorithm responds to a large draw by switching to fast resistance elements, which is what erodes field efficiency.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0021",
+      "quote": "that heat pump will take five to six hours to heat up that tank",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Predictive control spends about a month learning household draw patterns and then starts the slow heat pump hours ahead of use, for example at 6 a.m. for a noon shower, instead of reacting to each draw with resistance heat.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0023",
+      "quote": "it starts heating the water at, call it 6:00 in the morning, since you shower at 12 noon",
+      "concepts": ["Heat Pump Water Heater", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Families of four often oversize generic heat pump water heaters from 50 to 80 gallons to use the heat pump more or to cover peak days such as Thanksgiving, which adds standby losses for the rest of the year.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0023",
+      "quote": "instead of getting a 50-gallon heat pump water heater, they’d get an 80-gallon heat pump water heater",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Party mode stores more heat by raising tank temperature and blending hot water down through a mixing valve with cold water, yielding a claimed 150 delivered gallons from a 50-gallon tank at a stated efficiency penalty.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0024",
+      "quote": "we can get 150 gallons out of a 50-gallon tank for Thanksgiving",
+      "concepts": ["Heat Pump Water Heater", "Thermal Energy Storage in Water Heaters"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Raising tank temperature accelerates corrosion, with 150-degree water much more corrosive than 120-degree water, so heat storage in a water heater is limited by tank life unless an electric anode rod prevents corrosion.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0028",
+      "quote": "150-degree water is much more corrosive than 120-degree water",
+      "concepts": ["Thermal Energy Storage in Water Heaters"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reservoir recommends 240 volts for a typical family and uses 120 volts mainly as a stopgap until an electrician can come, because a 120-volt connection limits the capacity the system can draw on when demand is high.",
+      "kind": "opinion",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0037",
+      "quote": "for the best experience, you should have 240 volts",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most plumbers do not stock heat pump water heaters, so a homeowner with a failed unit who needs a replacement in 24 to 48 hours defaults away from heat pumps; stocking units for 24-hour response is Reservoir's main reason for vertical integration.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0045",
+      "quote": "most plumbers don’t stock heat pump water heaters",
+      "concepts": ["Heat Pump Water Heater", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reservoir does not manufacture its own tanks: it uses a contract manufacturer and sourced mass-market components, and places its innovation in integrating the computer, ultrasonic flow meter, recirculation pump, tank and heat pump.",
+      "kind": "fact",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0047",
+      "quote": "we do have a contract manufacturer",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "high"
+    },
+    {
+      "text": "Reservoir claims predictive control improves use of the heat pump by 30-plus percent depending on the homeowner, with studies still under way and results unpublished, a figure from an interested party.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0049",
+      "quote": "we’ve seen improvements on the scale of 30-plus percent depending on the homeowner",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "low"
+    },
+    {
+      "text": "An inline booster heater warms only the marginal water being drawn rather than reheating the tank, trading a brief efficiency loss for avoiding a cold shower.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0058",
+      "quote": "we have an inline booster heater, so we can actually heat the marginal amount of hot water",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Always-on hot water recirculation wastes energy keeping pipes warm, whereas scheduled or app-triggered recirculation saves the water wasted waiting for hot water, put at about 4,000 gallons per family per year.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0064",
+      "quote": "the average family wastes like 4,000 gallons of water each year",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Legionella breeds in water at about 90 to 100 degrees Fahrenheit and is killed by raising water to 140 to 150 degrees, which a connected heater can schedule automatically after water has sat in the risky band.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0074",
+      "quote": "You just heat up the water to a higher temperature, 140, 150 degrees Fahrenheit.",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of the cost of a new water heater is installation, not hardware. Reservoir quotes $5,000 to $6,000 installed before incentives and $3,950 to start after a $1,050 Massachusetts incentive, though its stated top of about $5,500 after incentives does not equal $6,000 less $1,050.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0076",
+      "quote": "our system is between $5,000 and $6,000 before incentives",
+      "concepts": ["Heat Pump Water Heater", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the Boston metro, Reservoir's CEO has seen installed costs of $2,500 to more than $6,000 for an electric resistance tank and $5,000 to $10,000 for a tankless gas system.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0078",
+      "quote": "For a tankless gas system, I’ve seen it cost $5,000 to $10,000.",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Against an electric resistance tank in Boston, Reservoir claims annual savings of $800 to $1,000, and more in California; against a gas tank in Boston only a couple hundred dollars a year, because gas is cheap even at far lower efficiency.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0080",
+      "quote": "we can save you 800 bucks to 1,000 bucks every year versus an electric resistance tank",
+      "concepts": ["Heat Pump Water Heater", "Residential Electric Bill"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tank gas water heaters run at efficiencies as low as about 0.6 and tankless gas at about 0.9 to 0.95, which frames the efficiency gap that heat pumps must convert into bill savings against cheap gas.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0082",
+      "quote": "you can have efficiencies like 0.9 to 0.95",
+      "concepts": ["Uniform Energy Factor", "Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Half the country lacks access to natural gas and about 90 percent of Florida water heaters use electric resistance, so the economics there are a heat pump against resistance rather than against gas.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0086",
+      "quote": "if you go to Florida, 90 percent of water heaters use electric resistance",
+      "concepts": ["Electrification", "Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reservoir's claimed $100 per year saving over a typical heat pump water heater comes entirely from control software, since the heat pump itself is a standard unit.",
+      "kind": "fact",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0088",
+      "quote": "We didn’t invent some crazy new type of heat pump. We’re just using it smarter.",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heat pump water heater output scales with airflow across the heat exchanger, so in a small room the air is recycled more often and efficiency falls unless makeup air is supplied through vents or a louvered door.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0093",
+      "quote": "The more air you have, the more heat you can pull out.",
+      "concepts": ["Heat Pump Water Heater", "Coefficient of Performance"],
+      "confidence": "high"
+    },
+    {
+      "text": "Reservoir's heat pump runs down to about 42 degrees Fahrenheit room temperature, below which it must use electric resistance, which is why stable-temperature basements are favored.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0095",
+      "quote": "We can go down to, like, 42 degrees Fahrenheit, and then we have to use the electric resistance backups.",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "high"
+    },
+    {
+      "text": "A water heater drawing on room air heated by a whole-home heat pump acts as a cascade, one heat pump lifting from outdoors and the other lifting to water temperature, and the CEO puts the resulting system COP above two.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0099",
+      "quote": "use one heat pump to do part of the lift of temperature and a second heat pump to do the next lift of temperature",
+      "concepts": ["Cascading Heat Pumps", "Coefficient of Performance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Water heaters usually fail when the magnesium sacrificial anode is consumed and water corrodes the tank; replacing the anode on a heat pump unit is so awkward that almost no one does it, which an electric anode rod avoids.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0109",
+      "quote": "You literally have this stick of magnesium that the water eats before it eats the tank.",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Water heater demand response keeps stalling because the devices are not connected: makers are weak at software, and among the OEM, distributor, installer and homeowner someone does not care about connectivity, while retrofitting transponders destroys program economics.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0120",
+      "quote": "If your devices aren’t connected, you don’t have a virtual power plant",
+      "concepts": ["Demand Response", "Virtual Power Plant", "Distributed Energy Resource", "Direct Load Control"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Major Massachusetts utilities do not yet offer time-of-use rates, but some municipal light plants do; Groton's off-peak rate of 5 cents against 50 cents on-peak is a 10X spread a water heater can arbitrage as a thermal battery.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0122",
+      "quote": "their off-peak is five cents, their on-peak is 50 cents, and so you have this 10X spread",
+      "concepts": ["Time-of-Use Rate", "Public Power Utility", "Thermal Energy Storage in Water Heaters"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flow-meter data can identify households likely to run out of hot water during a demand response event and exclude them, targeting dispatch to reduce opt-outs compared with thermostat programs that change comfort directly.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0126",
+      "quote": "We can actually spot homeowners who will be more likely to run out of hot water if you do a demand response event.",
+      "concepts": ["Demand Response", "Virtual Power Plant", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CO2 refrigerant heat pump water heaters cost more because higher system pressures need more metal, and split versions add an outdoor pad and refrigerant or water lines through the wall; SANCO2-type systems run in excess of $10,000, a competitor's view of them.",
+      "kind": "mechanism",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0130",
+      "quote": "with CO2 you have higher pressures in the system, and so you need more metal",
+      "concepts": ["Heat Pump Water Heater"],
+      "confidence": "low"
+    },
+    {
+      "text": "The IRA tax credit for efficient water heaters ended at the close of 2025, and the Trump administration is trying to rescind a DOE water heater efficiency standard due in 2029 that the heat pump water heater trade group expected to lift heat pumps to about 50 percent of new units.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "p0135",
+      "quote": "that’s expected to boost heat pump water heaters up to like 50 percent of new units",
+      "concepts": ["Heat Pump Water Heater", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "State heat pump water heater incentives have risen in Massachusetts, Maine and elsewhere in New England since the IRA credit ended, partly offsetting the federal loss.",
+      "kind": "fact",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0138",
+      "quote": "the incentives in Massachusetts were lower when the IRA existed",
+      "concepts": ["Heat Pump Water Heater", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reservoir's CEO says something like 90 percent of US homes are single family, a recollection that should be checked, since it is the basis for his focus on individual homes over central multifamily systems.",
+      "kind": "number",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0148",
+      "quote": "I think something like 90 percent of homes are single family",
+      "concepts": ["Electrification"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {"metric": "Water heating share of home energy", "value": "about 20", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0004"},
+    {"metric": "Annual water heater replacements", "value": "10 million", "unit": "units per year", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0007"},
+    {"metric": "Heat pump share of water heater market", "value": "2", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0007"},
+    {"metric": "Typical heat pump COP", "value": "4 to 5", "unit": "units of heat per unit of energy", "as_of": "2026", "region": null, "speaker": "David Roberts", "at": "p0016"},
+    {"metric": "Reservoir Uniform Energy Factor", "value": "3.51", "unit": "UEF", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0019"},
+    {"metric": "Resistance backup share of heat in conventional heat pump water heaters", "value": "about 30", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "David Roberts", "at": "p0020"},
+    {"metric": "Heat pump reheat time for a 50-gallon tank", "value": "5 to 6", "unit": "hours", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0021"},
+    {"metric": "Party mode delivered volume from a 50-gallon tank", "value": "150", "unit": "gallons", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0024"},
+    {"metric": "Reservoir unit height", "value": "about 5.5", "unit": "feet", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0032"},
+    {"metric": "Reservoir units installed", "value": "about 100", "unit": "units", "as_of": "2026-09", "region": "Northeast US", "speaker": "David Roberts", "at": "p0040"},
+    {"metric": "Share of Reservoir installs that were emergencies", "value": "about one third", "unit": "share of installs", "as_of": "2026-09", "region": "Northeast US", "speaker": "Luke Winston-Almanzar", "at": "p0041"},
+    {"metric": "Reservoir emergency response time", "value": "24", "unit": "hours", "as_of": "2026-09", "region": "Northeast US", "speaker": "Luke Winston-Almanzar", "at": "p0043"},
+    {"metric": "Claimed improvement in heat pump use from predictive control", "value": "30-plus", "unit": "percent", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0049"},
+    {"metric": "Water wasted waiting for hot showers", "value": "about 4,000", "unit": "gallons per family per year", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0064"},
+    {"metric": "Legionella breeding temperature band", "value": "90 to 100", "unit": "degrees Fahrenheit", "as_of": null, "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0074"},
+    {"metric": "Legionella kill temperature", "value": "140 to 150", "unit": "degrees Fahrenheit", "as_of": null, "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0074"},
+    {"metric": "Reservoir installed price before incentives", "value": "5,000 to 6,000", "unit": "USD", "as_of": "2026-09", "region": "Massachusetts", "speaker": "Luke Winston-Almanzar", "at": "p0076"},
+    {"metric": "Massachusetts heat pump water heater incentive", "value": "1,050", "unit": "USD", "as_of": "2026-09", "region": "Massachusetts", "speaker": "Luke Winston-Almanzar", "at": "p0076"},
+    {"metric": "Reservoir entry price after incentive", "value": "3,950", "unit": "USD", "as_of": "2026-09", "region": "Massachusetts", "speaker": "Luke Winston-Almanzar", "at": "p0076"},
+    {"metric": "Installed cost of electric resistance tank", "value": "2,500 to more than 6,000", "unit": "USD", "as_of": "2026", "region": "Boston metro", "speaker": "Luke Winston-Almanzar", "at": "p0078"},
+    {"metric": "Installed cost of tankless gas system", "value": "5,000 to 10,000", "unit": "USD", "as_of": "2026", "region": "Boston metro", "speaker": "Luke Winston-Almanzar", "at": "p0078"},
+    {"metric": "Annual savings against electric resistance tank", "value": "800 to 1,000", "unit": "USD per year", "as_of": "2026", "region": "Boston metro", "speaker": "Luke Winston-Almanzar", "at": "p0080"},
+    {"metric": "Gas tank water heater efficiency", "value": "as low as 0.6", "unit": "efficiency factor", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0082"},
+    {"metric": "Tankless gas water heater efficiency", "value": "0.9 to 0.95", "unit": "efficiency factor", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0082"},
+    {"metric": "Annual savings against gas tank", "value": "a couple hundred", "unit": "USD per year", "as_of": "2026", "region": "Boston metro", "speaker": "Luke Winston-Almanzar", "at": "p0082"},
+    {"metric": "Florida water heaters using electric resistance", "value": "90", "unit": "percent", "as_of": "2026", "region": "Florida", "speaker": "Luke Winston-Almanzar", "at": "p0086"},
+    {"metric": "Annual savings against typical heat pump water heater", "value": "100", "unit": "USD per year", "as_of": "2026", "region": "Boston metro", "speaker": "David Roberts", "at": "p0087"},
+    {"metric": "Reservoir heat pump minimum operating temperature", "value": "42", "unit": "degrees Fahrenheit", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0095"},
+    {"metric": "Annual dehumidification savings", "value": "a couple hundred", "unit": "USD per year", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0097"},
+    {"metric": "Whole-home heat pump low-temperature limit", "value": "-14", "unit": "degrees Fahrenheit", "as_of": "2026", "region": "Massachusetts", "speaker": "Luke Winston-Almanzar", "at": "p0099"},
+    {"metric": "Reservoir noise level", "value": "40 to 50", "unit": "decibels", "as_of": "2026", "region": null, "speaker": "David Roberts", "at": "p0102"},
+    {"metric": "Reservoir warranty", "value": "10 years parts, 2 years labor", "unit": "years", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0116"},
+    {"metric": "Groton municipal time-of-use rates", "value": "5 off-peak, 50 on-peak", "unit": "cents per kWh", "as_of": "2026", "region": "Groton, Massachusetts", "speaker": "Luke Winston-Almanzar", "at": "p0122"},
+    {"metric": "A. O. Smith CO2 split system minimum operating temperature", "value": "-25", "unit": "degrees", "as_of": "2026-08", "region": null, "speaker": "David Roberts", "at": "p0129"},
+    {"metric": "SANCO2-type system cost", "value": "in excess of 10,000", "unit": "USD", "as_of": "2026", "region": null, "speaker": "Luke Winston-Almanzar", "at": "p0132"},
+    {"metric": "Heat pump share of new units expected under the 2029 DOE standard", "value": "about 50", "unit": "percent", "as_of": "2029", "region": "US", "speaker": "David Roberts", "at": "p0135"},
+    {"metric": "US homes", "value": "120 million", "unit": "homes", "as_of": "2026", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0146"},
+    {"metric": "Reservoir's planned nationwide footprint", "value": "20 to 30", "unit": "metros", "as_of": "2029", "region": "US", "speaker": "Luke Winston-Almanzar", "at": "p0152"}
+  ],
+  "mental_models": [
+    {
+      "name": "Leave on time rather than run",
+      "explanation": "A slow but efficient machine can meet the same deadline as a fast inefficient one if it starts earlier. Forecasting demand substitutes for peak heating power, so software lets a low-power heat pump replace fast resistance elements. The idea applies to any flexible load with storage.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0021"
+    },
+    {
+      "name": "Virtual capacity",
+      "explanation": "Stored heat rather than tank volume sets usable hot water. Raising storage temperature and blending down at a mixing valve turns a 50-gallon tank into a claimed 150 delivered gallons, so a small tank can serve rare peaks without standby losses from a large tank all year.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0057"
+    },
+    {
+      "name": "Grid as a highway at rush hour",
+      "explanation": "You can build more lanes for the peak or move some rush hour traffic to another time of day. Shifting when many households heat water plays the second role and reduces the grid infrastructure needed.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0122"
+    },
+    {
+      "name": "Connectivity chain failure",
+      "explanation": "A device reaches a customer through an OEM, a distributor, an installer and the homeowner. If any link does not care about connectivity the device never joins a program, and connecting it afterwards costs enough to ruin the economics. A VPP resource has to be connected at installation.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0120"
+    },
+    {
+      "name": "Hardware plus service as the product",
+      "explanation": "When most of the customer's cost and pain sits in installation, owning installation is the way to change adoption. Stock on hand and 24-hour response capture the emergency replacement moment that decides what goes in a house for the next decade.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0045"
+    },
+    {
+      "name": "Cascading heat pumps",
+      "explanation": "One heat pump provides part of the temperature lift and a second provides the rest. A whole-home heat pump can operate in deep cold but not reach water temperature, so a water heater taking heat from the indoor air is the second stage, not a parasite, even though each stage loses some efficiency.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0099"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Reservoir will be effectively nationwide, meaning present in 20 to 30 metros, within two to three years of September 2026.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0152",
+      "quote": "And by nationwide, I mean we’ll be in, call it 20 to 30 metros.",
+      "deadline": "2029"
+    },
+    {
+      "text": "Reservoir will soon offer demand response programs to its customers.",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0128",
+      "quote": "we will soon have demand response kind of offerings",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why heat pump water heaters have low adoption",
+      "position": "The technology dates to the 1940s; the barrier is cost, unreliability and installer reluctance, not novelty.",
+      "against": "The common view that heat pump water heaters are a new technology",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0114"
+    },
+    {
+      "topic": "Electric resistance backup",
+      "position": "Resistance has a purpose and should be used sparingly so homeowners never lose hot water; efficiency is not their first priority.",
+      "against": "Efficiency purists who would never touch a resistance element",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0049"
+    },
+    {
+      "topic": "Taking heat from conditioned space in winter",
+      "position": "Lower winter efficiency is real but beside the point, since the system still beats the alternative and acts as a cascade.",
+      "against": "Critics who treat the parasitic load on a home heating system as fatal to heat pump water heaters",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0101"
+    },
+    {
+      "topic": "CO2 split system water heaters",
+      "position": "Split CO2 units with outdoor compressors cost too much in hardware and install work to compete, and they do a lot of the work of space heating without delivering it.",
+      "against": "A. O. Smith's CO2 split heat pump water heater, raised by David Roberts as a competitive threat",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0132"
+    },
+    {
+      "topic": "Whether incentives and standards are necessary",
+      "position": "A business built on incentives is not worth building; a better product wins because replacement demand is required regardless of policy.",
+      "against": "David Roberts's suggestion that losing the tax credit and 2029 standard condemns heat pump water heaters to a niche",
+      "speaker": "Luke Winston-Almanzar",
+      "at": "p0138"
+    }
+  ],
+  "concepts": [
+    "Demand Response",
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Direct Load Control",
+    "Load Flexibility",
+    "Time-of-Use Rate",
+    "Electrification",
+    "Public Power Utility",
+    "Residential Electric Bill"
+  ],
+  "new_concepts": [
+    {
+      "name": "Heat Pump Water Heater",
+      "definition": "A water heater that moves heat from surrounding air into a tank with a compressor cycle, usually with resistance backup, instead of generating heat directly.",
+      "aliases": ["HPWH", "heat pump hot water heater", "heat pump water heaters"]
+    },
+    {
+      "name": "Coefficient of Performance",
+      "definition": "The ratio of useful heat delivered to energy input for a heat pump, which can exceed one because heat is moved rather than generated.",
+      "aliases": ["heat pump COP"]
+    },
+    {
+      "name": "Uniform Energy Factor",
+      "definition": "The US government rating of water heater efficiency measured under a standard lab test, which can differ from field performance.",
+      "aliases": ["UEF"]
+    },
+    {
+      "name": "Cascading Heat Pumps",
+      "definition": "An arrangement where one heat pump provides part of a temperature lift and a second provides the rest.",
+      "aliases": ["cascade heat pump", "cascading heat pump"]
+    },
+    {
+      "name": "Thermal Energy Storage in Water Heaters",
+      "definition": "Using a tank of hot water as a thermal battery by heating ahead of need, which lets electric load shift in time without affecting hot water service.",
+      "aliases": ["water heater thermal battery", "water heater load shifting"]
+    }
+  ],
+  "entities": [
+    {"name": "Reservoir", "kind": "company"},
+    {"name": "A. O. Smith", "kind": "company"},
+    {"name": "Panasonic", "kind": "company"},
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "Inflation Reduction Act", "kind": "law"},
+    {"name": "Luke Winston-Almanzar", "kind": "person"},
+    {"name": "Donald Trump", "kind": "person"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Amazing Shrinking Room study",
+      "author": null,
+      "at": "p0091"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with Harvest",
+      "author": "David Roberts",
+      "at": "p0145"
+    }
+  ],
+  "open_questions": [
+    "What is the measured field efficiency of a predictive heat pump water heater compared with its 3.51 UEF label, and how much of the claimed 30-plus percent improvement holds up in independent study?",
+    "Will the Trump administration succeed in rescinding the DOE water heater standard due in 2029, and what does that do to the expected 50 percent heat pump share of new units?",
+    "Can a connected-at-install fleet reach enough scale in Northeast territories to matter to utilities, given that major Massachusetts utilities have no time-of-use rate yet?",
+    "How much would a VPP actually pay a water heater owner, given that current cost comparisons exclude demand response income?",
+    "Why does the stated top price of about $5,500 after incentives not match $6,000 less the $1,050 Massachusetts incentive?",
+    "Can high-storage-temperature operation with an electric anode rod deliver a long tank life in the field, given that the product is new and the claim is untested over a full service life?"
+  ]
+}

@@ -141,8 +141,9 @@ that status promises.
 
 ## Progress
 
-Last updated 2026-11-02 00:20 +03. The owner's weekly usage reached 85%, so agent work stopped
-after the batches below. Local jobs (ASR, paper downloads) cost no usage and keep running.
+Last updated 2026-11-02 00:45 +03. The owner's weekly usage reached 90%, so agent work stopped
+after the batches below and resumes when the limit resets. ASR is local, costs no usage and
+keeps running.
 
 Live numbers: the board at the top of `README.md`, plus `kb transcripts status`, `kb asr status`,
 `kb papers status` and `kb mined todo`.
@@ -153,18 +154,34 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working, CI green. The corrections, selection and registry merge changes came after the last independent review | Run "Review a change" |
+| `kb` software | Working, CI green. Corrections on all tiers, `kb asr run --shard`, `kb transcripts recorrect` and `kb registry merge` came after the last independent review | Run "Review a change" |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
 | Transcripts | Selection covers 892 episodes, all from core shows. Ready-made transcripts are fetched, and ASR is working through the rest | Rerun `caffeinate -i uv run kb asr run` if it stopped; it is safe to kill and rerun. Then `kb transcripts recorrect` |
-| Selection | Scoring was reworked after the current selection was made | Rerun `kb select run` so extended shows get in, then `kb transcripts fetch` and ASR |
-| Papers | `kb papers resolve`, `fetch` and `extract` are running: 1,068 docs resolved, 638 open access | Rerun the three commands; they resume. OpenAlex search resets at 00:00 UTC |
-| Episode mining | First batch: the best 120 episodes | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first |
+| Selection | The rework of scoring and cross-post rules stopped halfway, with 3 failing tests in `tests/test_selection.py` on sponsor text. It is not committed: the diff is `docs/handoff/selection-wip.patch` | `git apply` the patch, finish it, then rerun `kb select run` so extended shows get in, then `kb transcripts fetch` and ASR |
+| Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
+| Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
 | Document mining | Not started | Same prompt with `--kind doc`. On limited usage mine `seminal` and `core` documents first |
 | EPTR report | `data/reports/EPTR benzeri ABD veri sistemleri.md`, systems part written, calculations part in progress | Confirm the `<!-- HESAPLAMALAR -->` marker is gone. Then add an English version as a field guide |
-| Dashboard | Generator, front end and curriculum built; final browser check pending. Turkish lessons and 13 calculators in `dashboard/content/lessons/` and `dashboard/labs/`. Design: `docs/dashboard.md` | Finish the browser check, then "Add the language switch" and "Translate a lesson" |
+| Dashboard | `kb dashboard build` works. 71 Turkish lessons, all `taslak`, and 13 calculators with passing node tests are in `dashboard/content/lessons/` and `dashboard/labs/`. The end-to-end browser check was stopped before it ran, and some front-end copy still says Türkiye piyasası (`dashboard/app/30-map.js`, `34-piyasalar.js`, `40-nasil.js`). Design: `docs/dashboard.md` | Fix that copy, run the Quality Bar in a browser, then "Add the language switch" and "Translate a lesson" |
 | Vault notes | Not started: concepts, markets, actors, insights, playbooks, maps | `kb render run`, `kb stubs run --from-mined`, `kb link run`, then "Write a concept note" |
 | Final checks | Not started | Phase 7 of `docs/plans/2026-11-01-build.md` |
+
+Known problems found while mining and writing lessons:
+
+- Columbia Energy Exchange transcripts have false times. The publisher VTT parser stored cue
+  numbers as seconds, so a 55-minute episode spans about 3 minutes and its block times mean
+  nothing. Quotes still match. Fix `src/kb/transcripts/parsers.py`, then re-fetch and re-mine them.
+- Some Volts transcripts are only the free preview and stop mid-episode, for example
+  `volts-2026-10-30-the-climate-case-against-ai-data`.
+- Packet metadata can name the wrong host when a show has an interim host. Mining agents corrected
+  this in their extractions, so `registry/podcasts.yaml` still needs fixing.
+- Note 14: PJM's 2026/27 FTR auction is given as up 98.2% from $1,875.3M to $3,755.8M, but those
+  figures make 100.3%. Note 11: 2025 PJM balancing generator credits are $518.1M, not $397.7M,
+  which is the change column. Lessons avoid both errors.
+- ERCOT Protocols, CAISO tariffs and BPMs, and CME rulebooks could not be read (403s and DNS
+  failures). Lessons mark what rests on secondary sources, so read those first when upgrading a
+  lesson from `taslak` to `dogrulandi`.
 
 ## Task Prompts
 

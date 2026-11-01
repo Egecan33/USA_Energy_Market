@@ -52,6 +52,8 @@ TOP_LEVEL = {
     "datasets",
     "evidence",
 }
+# The contract names dashboard/content/howto.md but gives it no key, so one is added after the rest.
+SECTIONS = TOP_LEVEL | {"howto"}
 STATS = {
     "shows",
     "shows_with_feed",
@@ -73,7 +75,8 @@ STATS = {
     "labs",
 }
 TRACK = {"id", "title", "summary", "hue", "lessons"}
-TRACK_LESSON = {"id", "title", "minutes", "status", "labs"}
+# The contract leaves out `bridge`, which tracks.yaml holds and a planned lesson's page shows.
+TRACK_LESSON = {"id", "title", "minutes", "status", "labs", "bridge"}
 LESSON = {
     "id",
     "track",
@@ -88,7 +91,8 @@ LESSON = {
     "quiz",
 }
 HEADING = {"id", "text", "level"}
-SOURCE = {"title", "url", "section"}
+# The contract leaves out `date`, but the lesson shape wants each source dated.
+SOURCE = {"title", "url", "section", "date"}
 QUIZ = {"q", "choices", "answer", "why"}
 LAB = {"id", "title", "summary", "track", "lesson"}
 MARKET = {"id", "name", "states", "summary", "facts", "guide"}
@@ -97,7 +101,8 @@ SYSTEM = {"id", "name", "owner", "kind", "url", "access", "auth", "summary", "ht
 CROSSWALK = {"topic", "eptr", "us"}
 CROSSWALK_US = {"system", "name", "note"}
 GUIDE = {"id", "title", "pillars", "status", "as_of", "html", "headings"}
-TERM = {"id", "name", "aliases", "definition", "tr", "pillars"}
+# The contract leaves out no_autolink, which the page needs to keep everyday words unlinked.
+TERM = {"id", "name", "aliases", "definition", "tr", "pillars", "no_autolink"}
 SHOW = {
     "id",
     "name",
@@ -215,7 +220,8 @@ def by_id(entries: list[dict]) -> dict[str, dict]:
 
 def test_every_section_matches_the_contract_key_for_key(paths):
     _, data = build(paths)
-    assert set(data) == TOP_LEVEL
+    assert set(data) == SECTIONS
+    assert set(data["howto"]) == {"html", "headings"}
     assert set(data["stats"]) == STATS
     assert all(set(pillar) == {"id", "name"} for pillar in data["pillars"])
 
@@ -290,7 +296,8 @@ def test_missing_registries_give_empty_sections(tmp_path):
     paths = Paths(tmp_path / "bare")
     report = build_dashboard(paths)
     data = page_data(report.output.read_text(encoding="utf-8"))
-    assert set(data) == TOP_LEVEL
+    assert set(data) == SECTIONS
+    assert data["howto"] == {"html": "", "headings": []}
     assert data["as_of"] == ""
     assert set(data["stats"]) == STATS
     assert not any(data["stats"].values())
@@ -331,6 +338,18 @@ def test_taxonomy_falls_back_to_shards_with_duplicates_removed(paths):
     assert market["pillars"] == ["capacity-adequacy", "wholesale-design"]
     assert terms["effective-load-carrying-capability"]["tr"] == "Etkin yük taşıma kabiliyeti"
     assert market["tr"] == ""
+
+
+def test_terms_say_which_names_must_stay_unlinked(paths):
+    edit_yaml(
+        paths.registry / "shards" / "taxonomy" / "capacity-adequacy.yaml",
+        lambda raw: raw["concepts"][0].update(no_autolink=["capacity auction"]),
+    )
+    _, data = build(paths)
+    terms = by_id(data["terms"])
+    assert terms["capacity-market"]["no_autolink"] == ["capacity auction"]
+    assert terms["capacity-market"]["aliases"] == ["capacity auction"]
+    assert terms["locational-marginal-price"]["no_autolink"] == []
 
 
 def test_entities_are_terms_and_their_note_is_the_definition(paths):
@@ -438,6 +457,7 @@ def test_a_lesson_without_a_file_is_planned(paths):
         "minutes": 25,
         "status": "plan",
         "labs": ["ftr-odeme"],
+        "bridge": "Türkiye'de iletim hakkı piyasası yok.",
     }
     assert "ftr-temelleri" not in data["lessons"]
 
@@ -450,6 +470,7 @@ def test_a_written_lesson_overrides_its_plan(paths):
         "minutes": 20,
         "status": "taslak",
         "labs": ["lmp-3bara"],
+        "bridge": "Türkiye'de tek PTF var.",
     }
 
 
@@ -482,8 +503,9 @@ def test_lesson_sources_keep_their_section_and_lose_bad_links(paths):
             "title": "PJM Manual 28: Operating Agreement Accounting",
             "url": "https://example.com/m28.pdf",
             "section": "5.1",
+            "date": "2026-03-01",
         },
-        {"title": "Kötü bağlantı", "url": "", "section": "1"},
+        {"title": "Kötü bağlantı", "url": "", "section": "1", "date": ""},
     ]
 
 
@@ -561,6 +583,22 @@ def test_labs_markets_and_atlas_come_from_content(paths):
             ],
         }
     ]
+
+
+def test_the_howto_text_is_rendered(paths):
+    (paths.dashboard_content / "howto.md").write_text(
+        "## Sayfa\n\n[[LMP|Fiyat]] için `kb` komutu.\n", encoding="utf-8"
+    )
+    _, data = build(paths)
+    assert data["howto"]["headings"] == [{"id": "h-sayfa", "text": "Sayfa", "level": 2}]
+    assert '<a href="#terim-locational-marginal-price">Fiyat</a>' in data["howto"]["html"]
+
+
+def test_without_a_howto_file_its_section_is_empty(paths):
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["howto"] == {"html": "", "headings": []}
+    assert not any("howto" in warning for warning in report.warnings)
 
 
 def test_content_may_be_a_bare_list(paths):
@@ -738,9 +776,10 @@ def test_a_hostile_title_cannot_escape_the_json_block(paths):
 
 
 def test_embedded_json_escapes_what_could_end_a_script():
-    text = embed_json({"a": "<>&  "})
+    dangerous = "<>&" + chr(0x2028) + chr(0x2029)
+    text = embed_json({"a": dangerous})
     assert text == '{"a":"\\u003c\\u003e\\u0026\\u2028\\u2029"}'
-    assert json.loads(text) == {"a": "<>&  "}
+    assert json.loads(text) == {"a": dangerous}
 
 
 def test_embedded_json_keeps_turkish_letters_and_survives_a_lone_surrogate():
@@ -859,10 +898,10 @@ def test_github_tables_render():
     assert "<td>2</td>" in rendered
 
 
-def test_a_table_scrolls_inside_its_own_wrapper():
-    rendered = html("| A |\n|---|\n| 1 |\n\nSonra")
-    assert rendered.startswith('<div class="table-wrap"><table class="data-table">')
-    assert "</table>\n</div>\n<p>Sonra</p>" in rendered
+def test_a_table_takes_the_page_table_style_and_leaves_its_wrapper_to_the_page():
+    rendered = html("| A |\n|---|\n| 1 |\n")
+    assert rendered.startswith('<table class="data-table">')
+    assert "table-wrap" not in rendered
 
 
 def test_raw_html_is_off():

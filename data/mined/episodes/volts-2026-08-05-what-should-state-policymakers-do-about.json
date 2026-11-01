@@ -1,0 +1,554 @@
+{
+  "episode_id": "volts-2026-08-05-what-should-state-policymakers-do-about",
+  "one_liner": "Data center risk lands on ratepayers under every market design, so states should condition deals on proven demand, full cost pay and post-deal accountability.",
+  "summary": "Saleem Chapman of Climate Cabinet argues that the data center fight is mainly a governance problem: institutions built for slow, predictable load growth now face customers that move faster than they can. Three dynamics set hyperscalers apart: a timing mismatch (campuses in one to three years against five to 15 years for generation and transmission), concentrated scale, and uncertainty compounded by mobility. He then names three warning signals: unverified developer forecasts, 30-year gas assets built against much shorter contracts, and subsidies with no clawbacks. Siting near overburdened communities, shown by xAI in Memphis, is a further risk, and he splits authority so land use stays local while ratepayer effects sit with the state. Case studies of Georgia, PJM and ERCOT show the same pattern: each process worked as designed, yet ratepayers held the risk, whether as stranded gas, regional capacity costs or hidden volatility charges. Asked why not simply ban data centers, Chapman says states must weigh their own trade-offs, and Roberts adds that the investment and tax revenue are real. The framework has three tests with nine elements. Before approval: verified forecasts, committed capital, and cause-and-pay interconnection. While operating: real cost pricing, on-call load flexibility, and scenario-based planning that checks utilities' build incentive. After the deal: new and hourly matched clean energy, siting standards with cumulative impact analysis, and performance-tied incentives. Existing facilities can only be reached at renewal windows. Against the threat to build elsewhere, Chapman cites Virginia's durable attraction and converging politics, with a New York moratorium and a Texas self-funding demand. He closes by advising lawmakers to locate their issue in the project life cycle, audit existing law, and sequence reforms across sessions.",
+  "why_it_matters": "The episode gives a compact checklist for reading state data center bills and shows why the who-bears-risk question recurs in regulated, capacity-market and energy-only regions alike. It is advocacy from a climate policy group, and its case figures are unsourced on air, so treat it as a map of the emerging state policy agenda as of August 2026, not as evidence of cost outcomes. Its examples of New York, Texas and Virginia action are time-sensitive.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability",
+    "transmission-interconnection",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Saleem Chapman",
+      "role": "Leads electricity affordability policy work",
+      "org": "Climate Cabinet"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Why governance is the core problem",
+      "summary": "Chapman draws on state and local government experience to argue that the neglected part of the data center debate is whether institutions have the information and tools to decide."
+    },
+    {
+      "at": "p0005",
+      "title": "What makes hyperscalers different",
+      "summary": "Timing mismatch, concentrated scale and geography, and uncertainty compounded by mobility separate hyperscalers from earlier industrial customers such as aluminum plants."
+    },
+    {
+      "at": "p0010",
+      "title": "Warning signals",
+      "summary": "Of the paper's eight risks, Chapman singles out forecast opacity, gas dependency and unconditional subsidies, then links them to institutions designed for slow growth."
+    },
+    {
+      "at": "p0026",
+      "title": "Siting, Memphis and local control",
+      "summary": "The xAI Colossus project illustrates permitting subversion and cumulative burden. State preemption of local authority is sorted by issue: land use is local, ratepayer impacts are for the state."
+    },
+    {
+      "at": "p0030",
+      "title": "Same failure across market designs",
+      "summary": "Georgia's regulated utility, PJM's capacity market and ERCOT's competitive market each worked as designed and still left ratepayers holding the risk, while others captured the value."
+    },
+    {
+      "at": "p0044",
+      "title": "Why not ban data centers",
+      "summary": "Chapman declines a one-size answer because jurisdictions face revenue needs as well as burdens, and frames both DERs and hyperscalers as stress tests of legacy governance."
+    },
+    {
+      "at": "p0053",
+      "title": "Before approval: prove the demand",
+      "summary": "The first test covers verified forecasts from an independent body, committed capital through bonds or letters of credit, and cause-and-pay interconnection with minimum use commitments."
+    },
+    {
+      "at": "p0067",
+      "title": "While operating: pay real costs and flex",
+      "summary": "The second test covers time and location-sensitive pricing, on-call curtailment during grid stress, and scenario-based planning to offset the utility incentive to build rate base."
+    },
+    {
+      "at": "p0083",
+      "title": "After the deal: clean energy, siting, incentives",
+      "summary": "The third test covers new and hourly matched clean energy, siting standards with cumulative impact review, and incentives that are clawed back when promised benefits fail to appear."
+    },
+    {
+      "at": "p0104",
+      "title": "Existing facilities and capital flight",
+      "summary": "Existing sites can be reached only at renewal windows. The threat to go elsewhere is answered with Virginia's continued attraction and converging red and blue state politics."
+    },
+    {
+      "at": "p0114",
+      "title": "State leaders and first steps",
+      "summary": "Chapman separates legislative volume from outcomes, finds gaps in Virginia's tax and Illinois's POWER Act, and tells lawmakers to pick a life cycle stage, audit current law and sequence reforms."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hyperscalers can plan and build massive campuses in one to three years, while the generation and transmission needed to serve them often takes five to 15 years or longer.",
+      "kind": "number",
+      "speaker": "Saleem Chapman",
+      "at": "p0006",
+      "quote": "They can plan and build massive campuses in one to three years",
+      "concepts": ["Hyperscale Data Center", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center electricity demand is geographically concentrated: only 15 US states accounted for 80 percent of it in 2023, so national averages hide regional constraints.",
+      "kind": "number",
+      "speaker": "Saleem Chapman",
+      "at": "p0006",
+      "quote": "only 15 states accounted for 80 percent of data center electricity demand",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Headline data center demand numbers often come from the developers themselves and are unverified, which limits what anyone knows about the load that will actually reach the grid.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0015",
+      "quote": "Often comes from the developer themselves and are unverified",
+      "concepts": ["Speculative Load", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large tech companies such as Google and Meta have different motivations from speculative developers who build first and hope for tenants, so regulators need to treat them differently.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0017",
+      "quote": "the speculative developers who are sort of oriented toward",
+      "concepts": ["Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center deals are locking in new gas capacity for 30 years on the strength of contracts with much shorter terms; Roberts puts a typical hyperscaler contract at five to 10 years.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0019",
+      "quote": "locking in new fossil capacity, uh for 30 years",
+      "concepts": ["Stranded Cost", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "State and local governments are granting data centers significant incentives with no clawbacks or conditions if a project under-delivers, which reduces the value the public receives.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0021",
+      "quote": "with really no clawbacks and no conditions if the project ultimately under-delivers",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A single data center customer can represent 15 to 20 percent of a utility's demand, a concentration that conventional regulatory processes never contemplated.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0030",
+      "quote": "15 to 20% of a utility’s demand",
+      "concepts": ["Large Load", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia's regulator approved a major gas expansion justified by developer forecasts; the process worked as intended, yet ratepayers carry the stranded cost exposure if the load falls short.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0033",
+      "quote": "built on justification that was derived from developer supply forecasts",
+      "concepts": ["Stranded Cost", "Vertically Integrated Utility", "Georgia Public Service Commission", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the PJM cases Climate Cabinet studied, a single hyperscale campus reached 30 percent of local peak demand and triggered a capacity market event that produced record capacity prices.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0037",
+      "quote": "it was 30% of local peak, demand within that particular region",
+      "concepts": ["Capacity Market", "Reliability Pricing Model", "Large Load"],
+      "confidence": "low"
+    },
+    {
+      "text": "PJM's capacity market spreads the cost of a large local load across its 13-state footprint, so states that had no say in approving a facility still pay for it.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0037",
+      "quote": "states all across the 13-state footprint",
+      "concepts": ["Capacity Market", "Cost Shifting", "Reliability Pricing Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In ERCOT, hyperscale growth colliding with extreme weather led to emergency programs and gas dispatch that added billions in charges, which surfaced as price volatility and not as a bill line tied to data centers.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0039",
+      "quote": "added billions in surplus charges that really surfaced as price volatility",
+      "concepts": ["Cost Shifting", "Emergency Response Service"],
+      "confidence": "low"
+    },
+    {
+      "text": "Across regulated, capacity market and competitive regions, the common failure is that ratepayers absorb the risk of developer forecasts while others capture the value.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0043",
+      "quote": "who’s taking on the risk and who’s capturing the value",
+      "concepts": ["Cost Shifting", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Land use effects of data centers belong with local government, while energy and ratepayer effects belong with the state, which is how Chapman sorts the preemption question.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0029",
+      "quote": "that’s sort of more within the state purview",
+      "concepts": ["Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers can be made to carry the risk of unrealized projects through bonding requirements or letters of credit, a practice Chapman says already exists in other sectors.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0062",
+      "quote": "bonding requirements or a letter of credit",
+      "concepts": ["Letter of Credit", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cause-and-pay interconnection means a data center that causes a grid upgrade commits before approval to a minimum use of that infrastructure or pays penalties, so ratepayers do not carry the upgrade.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0063",
+      "quote": "We will use a minimum amount of that upgraded infrastructure",
+      "concepts": ["Large Load Interconnection", "Minimum Billing Demand", "Cost Causation", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "Real cost pricing replaces flat volumetric rates with pricing that reflects the time and location of a data center's grid stress, which also steers mobile campuses toward places with grid headroom.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0070",
+      "quote": "move to where there’s headroom on the grid",
+      "concepts": ["Dynamic Pricing", "Rate Design", "Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-call load flexibility works like demand response: during high-stress grid events a data center reduces its grid draw, and Roberts and Chapman agree it should ramp down before residential customers are asked to.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0072",
+      "quote": "reduce the amount of energy they’re drawing off of the grid",
+      "concepts": ["Load Flexibility", "Demand Response", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scenario-based planning requires utilities to account for downside risk in capital decisions, because their earnings incentive favors the most optimistic load projections.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0076",
+      "quote": "accounting for the potential downside risk",
+      "concepts": ["Integrated Resource Plan", "Rate Base", "Averch-Johnson Effect"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US utilities earn as much as an 11 percent return on capital, described on air as guaranteed, which gives them reason to accept rosy demand forecasts.",
+      "kind": "number",
+      "speaker": "Saleem Chapman",
+      "at": "p0078",
+      "quote": "some utilities have as much of a 11% guaranteed rate of return",
+      "concepts": ["Authorized Return on Equity", "Rate Base"],
+      "confidence": "low"
+    },
+    {
+      "text": "Many data center projects buy renewable energy credits that are out of region and not matched hourly, so Climate Cabinet asks for additive clean energy matched hour by hour.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0084",
+      "quote": "matched hour by hour with their energy usage patterns",
+      "concepts": ["Hourly Matching", "Additionality", "Renewable Energy Certificate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chapman argues that with Inflation Reduction Act support no longer available as a mechanism, data center demand is the remaining lever for states to pull private capital into clean energy.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0090",
+      "quote": "that as a policy mechanism is no longer available to us",
+      "concepts": ["Inflation Reduction Act", "Hourly Matching"],
+      "confidence": "medium"
+    },
+    {
+      "text": "States are unsure when a data center becomes system-significant: recently proposed or adopted policies set size thresholds at 50 MW in some cases and 75 MW in others.",
+      "kind": "number",
+      "speaker": "Saleem Chapman",
+      "at": "p0092",
+      "quote": "size thresholds at 50 megawatts in some cases at 75 in other",
+      "concepts": ["Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chapman says the xAI Memphis facility avoided local rules by operating for only 364 days, using a provision that exempted portable facilities from certain requirements.",
+      "kind": "fact",
+      "speaker": "Saleem Chapman",
+      "at": "p0095",
+      "quote": "only operating for 364 days",
+      "concepts": ["Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Performance-tied incentives require a government to recover part of a data center subsidy when the economic impact study shows benefits did not materialize as projected.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0101",
+      "quote": "requiring back some of that investment that you made",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tax incentives are not the biggest factor in data center location decisions; speed to power is.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0099",
+      "quote": "Ultimately speed to power is the biggest factor",
+      "concepts": ["Speed to Power", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New rules can reach existing data centers only when they come up for a renewal period, so states risk a two-tier system in which new developers face requirements that incumbents do not.",
+      "kind": "mechanism",
+      "speaker": "Saleem Chapman",
+      "at": "p0105",
+      "quote": "wait, for those projects to come up for some sort of renewal period",
+      "concepts": ["Data Center", "Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers cluster in specific places, which Chapman reads as evidence that more than local economics drives siting and that state requirements will not by themselves drive them away.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0109",
+      "quote": "we would see a much more dispersed network of development",
+      "concepts": ["Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "By August 2026 Virginia had passed a first-of-its-kind tax on data center electricity consumption, which Chapman judges mainly a revenue tool that does not settle cost allocation, flexibility or cumulative impacts.",
+      "kind": "fact",
+      "speaker": "Saleem Chapman",
+      "at": "p0117",
+      "quote": "primarily a revenue mechanism",
+      "concepts": ["Data Center Consumption Fee", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center politics are converging: within about 60 days before August 2026, New York's Democratic governor passed the first statewide moratorium, per Chapman, and Texas's Republican governor said data centers must self-fund infrastructure.",
+      "kind": "fact",
+      "speaker": "Saleem Chapman",
+      "at": "p0111",
+      "quote": "pass the first statewide moratorium on data center development",
+      "concepts": ["Data Center Moratorium", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chapman finds that the Illinois POWER Act, under consideration in August 2026, is very comprehensive yet still leaves significant gaps against Climate Cabinet's framework.",
+      "kind": "opinion",
+      "speaker": "Saleem Chapman",
+      "at": "p0119",
+      "quote": "has some significant gaps",
+      "concepts": ["Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "State legislatures are producing a large volume of data center bills, with Roberts recalling about 300 in a session or two and Pennsylvania weighing as many as 30 in late June 2026.",
+      "kind": "number",
+      "speaker": "Saleem Chapman",
+      "at": "p0127",
+      "quote": "as many as 30 different data center related bills",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Hyperscale campus planning and build time", "value": "1 to 3", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Saleem Chapman", "at": "p0006" },
+    { "metric": "Generation and transmission build time for large load", "value": "5 to 15, sometimes longer", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Saleem Chapman", "at": "p0006" },
+    { "metric": "Share of data center electricity demand in the top 15 states", "value": "80", "unit": "percent", "as_of": "2023", "region": "US", "speaker": "Saleem Chapman", "at": "p0006" },
+    { "metric": "Asset life locked in by new gas capacity in data center deals", "value": "30", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Saleem Chapman", "at": "p0019" },
+    { "metric": "Illustrative hyperscaler contract term", "value": "5 to 10", "unit": "years", "as_of": "2026", "region": "US", "speaker": "David Roberts", "at": "p0020" },
+    { "metric": "Single data center share of a utility's demand", "value": "15 to 20", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "David Roberts", "at": "p0030" },
+    { "metric": "Single hyperscale campus share of local peak in studied cases", "value": "30", "unit": "percent", "as_of": "2026", "region": "PJM", "speaker": "Saleem Chapman", "at": "p0037" },
+    { "metric": "States in the PJM footprint", "value": "13", "unit": "states", "as_of": "2026", "region": "PJM", "speaker": "Saleem Chapman", "at": "p0037" },
+    { "metric": "Emergency program and gas dispatch charges tied to hyperscale growth and extreme weather", "value": "billions", "unit": "USD", "as_of": null, "region": "ERCOT", "speaker": "Saleem Chapman", "at": "p0039" },
+    { "metric": "Top-end utility return on capital", "value": "11", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "Saleem Chapman", "at": "p0078" },
+    { "metric": "State large load policy size threshold, low case", "value": "50", "unit": "MW", "as_of": "2026", "region": "US states", "speaker": "Saleem Chapman", "at": "p0092" },
+    { "metric": "State large load policy size threshold, high case", "value": "75", "unit": "MW", "as_of": "2026", "region": "US states", "speaker": "Saleem Chapman", "at": "p0092" },
+    { "metric": "Annual operating days used to avoid rules for portable sources", "value": "364", "unit": "days", "as_of": null, "region": "Memphis, Tennessee", "speaker": "Saleem Chapman", "at": "p0095" },
+    { "metric": "Virginia data center bills proposed", "value": "more than 30", "unit": "bills", "as_of": "2025", "region": "Virginia", "speaker": "Saleem Chapman", "at": "p0109" },
+    { "metric": "State data center bills introduced in the past session or two, recalled from memory", "value": "about 300", "unit": "bills", "as_of": "2026", "region": "US states", "speaker": "David Roberts", "at": "p0114" },
+    { "metric": "Pennsylvania data center bills under consideration", "value": "as many as 30", "unit": "bills", "as_of": "2026-06", "region": "Pennsylvania", "speaker": "Saleem Chapman", "at": "p0127" }
+  ],
+  "mental_models": [
+    {
+      "name": "Three dynamics of hyperscale load",
+      "explanation": "Separate what makes hyperscalers novel into timing mismatch (fast build against slow infrastructure), scale and geography (one request the size of a small city, clustered regionally) and uncertainty (unknown realization, efficiency gains and high mobility). Any large load can be screened on these three.",
+      "speaker": "Saleem Chapman",
+      "at": "p0006"
+    },
+    {
+      "name": "Who takes the risk, who captures the value",
+      "explanation": "Across market designs, trace each forecast into the costs it triggers and ask who pays if it fails and who earns if it succeeds. In Georgia the exposure is stranded rate base, in PJM socialized capacity cost, in ERCOT volatility in energy prices. The form differs and the incidence does not.",
+      "speaker": "Saleem Chapman",
+      "at": "p0043"
+    },
+    {
+      "name": "Three tests across the project life cycle",
+      "explanation": "Nine policy elements in three tests by stage. Before approval, is demand real and backed by capital (verified forecasts, committed capital, cause-and-pay interconnection). While operating, does it pay full cost (real cost pricing, on-call flexibility, scenario-based planning). After the deal, does the public get value (new and matched clean energy, siting standards, performance-tied incentives).",
+      "speaker": "Saleem Chapman",
+      "at": "p0053"
+    },
+    {
+      "name": "Supply disaggregates while demand concentrates",
+      "explanation": "Distributed resources break the model of central plants and one-way flows from the supply side, and hyperscalers break it from the demand side with unprecedented concentration. Both test whether legacy governance can adapt to speed of change, so the issue is bigger than any single technology.",
+      "speaker": "David Roberts",
+      "at": "p0047"
+    },
+    {
+      "name": "Match the tool to the actor",
+      "explanation": "Established hyperscalers and speculative developers respond to different incentives, so policy should layer tools. Committed capital and cause-and-pay interconnection discipline speculators, and the before-approval tools are meant to be mutually reinforcing.",
+      "speaker": "Saleem Chapman",
+      "at": "p0064"
+    },
+    {
+      "name": "Volume is not outcomes",
+      "explanation": "Judge a state by what its policies cover and not by how many bills it files. Score each enacted law against the framework's gaps, as with Virginia's revenue-focused tax, and sequence the remainder over multiple legislative sessions.",
+      "speaker": "Saleem Chapman",
+      "at": "p0115"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Rising attention and durable policy, including Virginia's electricity consumption tax, will not stop Virginia from being a highly successful market for attracting data centers.",
+      "speaker": "Saleem Chapman",
+      "at": "p0109",
+      "quote": "is gonna stop Virginia from being a highly successful market",
+      "deadline": null
+    },
+    {
+      "text": "Data center developers will adapt to a stricter state policy environment and not abandon it, and leading companies will be able to meet high standards including hourly clean matching.",
+      "speaker": "Saleem Chapman",
+      "at": "p0113",
+      "quote": "they’re gonna have to adapt to this new environment",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Banning data centers",
+      "position": "No one-size-fits-all ban: each jurisdiction should weigh ratepayer burdens against revenue needs, with accountability structures around the value promised.",
+      "against": "Groups advocating outright bans on data centers",
+      "speaker": "Saleem Chapman",
+      "at": "p0045"
+    },
+    {
+      "topic": "Independence of state utility commissions",
+      "position": "Roberts doubts that some PUCs are independent of hyperscalers and so doubts they can verify forecasts; Chapman concedes the point and treats it as an institutional capacity question.",
+      "against": "Climate Cabinet's proposal that a PUC or similar state entity do independent forecast analysis",
+      "speaker": "David Roberts",
+      "at": "p0059"
+    },
+    {
+      "topic": "Strictness of hourly clean energy matching",
+      "position": "Roberts presses that requiring all new demand to be met hourly by clean energy would be a big change given current gas build-out, and asks if states should really bar gas; Chapman answers with an ambition argument and does not state how strict the rule would be.",
+      "against": "Climate Cabinet's new and matched clean energy recommendation",
+      "speaker": "David Roberts",
+      "at": "p0087"
+    },
+    {
+      "topic": "Enforcement in Memphis",
+      "position": "Applying existing law is not straightforward, because the facility used a portable source exemption, so capacity to close such gaps matters as well as willpower.",
+      "against": "David Roberts's view that Tennessee could simply hold the facility accountable under laws it is breaking",
+      "speaker": "Saleem Chapman",
+      "at": "p0095"
+    },
+    {
+      "topic": "Threat of data centers relocating",
+      "position": "Strict rules will not drive data centers away from attractive states, since siting clusters for wider reasons and both red and blue states are tightening.",
+      "against": "Hyperscalers and developers who say they will build elsewhere if a state imposes requirements",
+      "speaker": "Saleem Chapman",
+      "at": "p0109"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Speculative Load",
+    "Long-Term Load Forecast",
+    "Cost Causation",
+    "Cost Shifting",
+    "Stranded Cost",
+    "Minimum Billing Demand",
+    "Letter of Credit",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Demand Response",
+    "Dynamic Pricing",
+    "Rate Design",
+    "Rate Base",
+    "Authorized Return on Equity",
+    "Averch-Johnson Effect",
+    "Integrated Resource Plan",
+    "Hourly Matching",
+    "Additionality",
+    "Renewable Energy Certificate",
+    "Capacity Market",
+    "Reliability Pricing Model",
+    "Vertically Integrated Utility",
+    "Public Utility Commission",
+    "Behind-the-Meter Gas Generation",
+    "Data Center Moratorium",
+    "Data Center Consumption Fee",
+    "Speed to Power",
+    "Distributed Energy Resource",
+    "Inflation Reduction Act",
+    "Georgia Public Service Commission"
+  ],
+  "new_concepts": [
+    {
+      "name": "Cause-and-Pay Interconnection",
+      "definition": "A large load interconnection condition in which a customer that causes a grid upgrade commits before approval to a minimum use of that infrastructure or pays penalties, so other ratepayers do not carry the cost.",
+      "aliases": ["cause and pay interconnection", "cause-and-pay"]
+    },
+    {
+      "name": "Performance-Tied Incentive",
+      "definition": "An economic development subsidy conditioned on delivered results, with clawback of part of the incentive when an impact evaluation shows promised benefits did not materialize.",
+      "aliases": ["performance-tied incentives", "incentive clawback"]
+    },
+    {
+      "name": "Cumulative Impact Analysis",
+      "definition": "Assessment of a new facility's added burden together with pollution and other burdens a community already carries, as distinct from reviewing the facility alone.",
+      "aliases": ["cumulative impacts", "cumulative impact assessment"]
+    },
+    {
+      "name": "Social License to Operate",
+      "definition": "Ongoing acceptance of a project by affected communities and the public, earned through engagement and delivered value, beyond the formal permits it holds.",
+      "aliases": ["social license"]
+    }
+  ],
+  "entities": [
+    { "name": "Climate Cabinet", "kind": "organization" },
+    { "name": "Saleem Chapman", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Georgia Public Service Commission", "kind": "agency" },
+    { "name": "xAI", "kind": "company" },
+    { "name": "NAACP", "kind": "organization" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "POWER Act (Illinois)", "kind": "law" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Taming Data Center Turmoil", "author": "Climate Cabinet", "at": "p0025" },
+    { "kind": "report", "title": "Climate Cabinet policy paper on existing data center facilities", "author": "Climate Cabinet", "at": "p0105" },
+    { "kind": "other", "title": "POWER Act (Illinois proposed legislation)", "author": null, "at": "p0119" },
+    { "kind": "report", "title": "Pennsylvania legislative portfolio review of data center bills", "author": "Climate Cabinet", "at": "p0127" },
+    { "kind": "report", "title": "Forthcoming Climate Cabinet paper on policy sequencing", "author": "Climate Cabinet", "at": "p0133" }
+  ],
+  "open_questions": [
+    "Which institution can credibly verify data center load forecasts if state utility commissions lack independence or capacity?",
+    "How strict can a state make new and hourly matched clean energy requirements while gas remains the main near-term supply for new load?",
+    "How much ERCOT and PJM cost is actually attributable to hyperscale growth, given that charges appear as market volatility and regional capacity prices?",
+    "What can states require of existing data centers before their contracts reach a renewal window?",
+    "At what size threshold does a data center warrant state-level review, given policies at 50 and 75 MW?",
+    "Will stricter state rules shift data center investment to other states, or does speed to power outweigh them?"
+  ]
+}

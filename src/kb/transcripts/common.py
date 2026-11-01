@@ -8,6 +8,7 @@ from urllib.parse import urlparse
 import httpx
 
 from kb.config import Paths
+from kb.corrections import Correction
 from kb.models import Episode, Segment
 
 MAX_REASON_CHARS = 300
@@ -23,6 +24,8 @@ class TierContext:
     # The shows whose listing this run has tried to refresh, each with why that failed, if it did.
     listed_channels: dict[str, str | None] = field(default_factory=dict)
     catalogs: dict[str, list[Episode]] = field(default_factory=dict)
+    # One rule set for the whole run, so its transcripts all record the same fingerprint.
+    corrections: list[Correction] = field(default_factory=list)
 
 
 @dataclass

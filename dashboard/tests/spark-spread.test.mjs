@@ -369,6 +369,31 @@ test('awkward states render with no bad value', () => {
   for (const state of states) assertClean(render(outputs, { ...lab.defaults, ...state }), JSON.stringify(state));
 });
 
+test('chart lines reach a round axis end, so the end labels sit on them', () => {
+  const { outputs, presets } = mountOutputs();
+  const charts = (v) => outputs.map((fn) => fn(v, lab.compute(v), (x) => String(x))).filter((out) => out && out.series);
+  const states = [lab.defaults, ...presets.map((preset) => preset.values), { ...lab.defaults, G: 0.05, Bg: 0, A: 0 }, { ...lab.defaults, A: 300 }];
+  for (const state of states) {
+    const [heat, carbon] = charts(state);
+    const end = (chart) => chart.series[0].points.at(-1)[0];
+    assert.equal(heat.series[0].points[0][0], 0);
+    assert.ok([20, 30, 40].includes(end(heat)), `heat rate axis ends at ${end(heat)}`);
+    assert.ok([60, 100, 200, 300].includes(end(carbon)), `carbon axis ends at ${end(carbon)}`);
+    assert.equal(heat.series[0].points[0][1], state.P, 'at zero heat rate the gross line starts at P');
+  }
+});
+
+test('the plain-language lines fit the numbers they describe', () => {
+  const { outputs, presets } = mountOutputs();
+  const named = (text) => presets.find((preset) => preset.label.includes(text)).values;
+  const said = (v) => render(outputs, v);
+  assert.match(said(lab.defaults), /görünmüyor/, 'break-even above a gas turbine is flagged');
+  assert.doesNotMatch(said(named('ISO-NE')), /görünmüyor/, 'gas is marginal in ISO-NE, note 16 Calc 6.2');
+  assert.doesNotMatch(said(named('Fern')), /Sıra 1004|görünmüyor/, 'no carbon price beyond the input limit');
+  assert.match(said(named('Fern')), /sınırının dışında/, 'a switch past the limit is named as such');
+  assert.match(said(named('sırayı')), /Sıra 7\.20/, 'a reachable switch is priced');
+});
+
 test('preset values match the notes they quote', () => {
   const { presets } = mountOutputs();
   const named = (text) => presets.find((preset) => preset.label.includes(text)).values;

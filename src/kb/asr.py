@@ -2,7 +2,8 @@
 
 The calling thread does all transcription, while background threads download ahead of it so
 the GPU rarely waits on the network. A run can be killed at any point: finished work is
-skipped next time, and only a complete transcript ever reaches data/transcripts.
+skipped next time, and only a complete transcript ever reaches data/transcripts. Several runs
+can share the queue as shards, each with its own lock, in-flight marker and part files.
 """
 
 from __future__ import annotations
@@ -28,10 +29,9 @@ from typing import Protocol
 from urllib.parse import urlparse
 
 import httpx
-import yaml
-from pydantic import BaseModel, ConfigDict, Field
 
 from kb.config import Paths
+from kb.corrections import Correction, correct_segments, fingerprint, load_corrections
 from kb.http import make_client, stream
 from kb.io import append_jsonl, atomic_write_text, read_jsonl_dicts, write_new_model
 from kb.models import Episode, Segment, Transcript
@@ -40,10 +40,7 @@ from kb.selection import MAX_PLAUSIBLE_DURATION_SEC, estimated_seconds, load_cat
 from kb.transcripts.gate import passes_gate
 from kb.transcripts.store import has_transcript, transcript_path
 
-CORRECTIONS_FILE = "asr_corrections.yaml"
 MANIFEST_FILE = "asr.jsonl"
-LOCK_FILE = "asr.lock"
-IN_FLIGHT_FILE = "asr.inflight"
 ALLOWED_AUDIO_SCHEMES = ("http", "https")
 MAX_AUDIO_BYTES = 1_000_000_000
 # The client's timeout only limits the gap between reads, which a dripping server never reaches.
@@ -119,6 +116,46 @@ class AsrStatus:
     @property
     def eta_hours(self) -> float | None:
         return None if self.speed is None else self.remaining_hours / self.speed
+
+
+@dataclass(frozen=True)
+class Shard:
+    """One of `count` runs sharing the queue. The default is one run with the whole of it."""
+
+    index: int = 0
+    count: int = 1
+
+    @classmethod
+    def parse(cls, value: str) -> Shard:
+        """Read the `I/N` that `--shard` takes."""
+        match = re.fullmatch(r"(\d+)/(\d+)", value)
+        if not match or int(match[1]) >= int(match[2]):
+            raise ValueError(f"expected I/N with I below N, not {value!r}")
+        return cls(int(match[1]), int(match[2]))
+
+    def owns(self, position: int) -> bool:
+        return position % self.count == self.index
+
+    def clashes_with(self, other: Shard) -> bool:
+        """Whether two runs could reach for one episode. Only shards of one count cannot."""
+        return self == other or self.count != other.count
+
+    @property
+    def tag(self) -> str:
+        """What sets this shard's files apart. The whole queue keeps the plain names."""
+        return "" if self.count == 1 else f".{self.index}of{self.count}"
+
+    def lock_file(self, paths: Paths) -> Path:
+        return paths.cache / f"asr{self.tag}.lock"
+
+    def in_flight_file(self, paths: Paths) -> Path:
+        return paths.cache / f"asr{self.tag}.inflight"
+
+    def part_file(self, paths: Paths, episode: Episode) -> Path:
+        return paths.cache_audio / f"{episode.id}{self.tag}.part"
+
+
+WHOLE_QUEUE = Shard()
 
 
 class Engine(Protocol):
@@ -219,34 +256,6 @@ class WhisperEngine:
 ENGINES = {"parakeet": ParakeetEngine, "whisper": WhisperEngine}
 
 
-class Correction(BaseModel):
-    """One rule from registry/asr_corrections.yaml."""
-
-    model_config = ConfigDict(populate_by_name=True)
-
-    from_: str = Field(alias="from", min_length=1)
-    to: str
-    ignore_case: bool = False
-
-
-def load_corrections(paths: Paths) -> list[Correction]:
-    path = paths.registry / CORRECTIONS_FILE
-    if not path.exists():
-        return []
-    rules = yaml.safe_load(path.read_text(encoding="utf-8")) or []
-    return [Correction.model_validate(rule) for rule in rules]
-
-
-def apply_corrections(text: str, corrections: list[Correction]) -> str:
-    """Apply each rule in order, on word boundaries only."""
-    for correction in corrections:
-        # Lookarounds, because \b fails next to a source that ends in punctuation.
-        pattern = rf"(?<!\w){re.escape(correction.from_)}(?!\w)"
-        flags = re.IGNORECASE if correction.ignore_case else 0
-        text = re.sub(pattern, lambda _, to=correction.to: to, text, flags=flags)
-    return text
-
-
 def audio_file(paths: Paths, episode: Episode) -> Path:
     return paths.cache_audio / f"{episode.id}.audio"
 
@@ -262,15 +271,23 @@ def _checked_audio_url(url: str | None) -> str:
 
 
 def download_audio(
-    client: httpx.Client, episode: Episode, paths: Paths, stop: threading.Event
+    client: httpx.Client,
+    episode: Episode,
+    paths: Paths,
+    stop: threading.Event,
+    shard: Shard = WHOLE_QUEUE,
 ) -> Path:
-    """Stream an enclosure into the cache and return the file. A finished file is reused."""
+    """Stream an enclosure into the cache and return the file. A finished file is reused.
+
+    Each shard writes its own part file, so two that a new selection set on one episode cannot
+    write over each other. The finished file has one name, so `--keep-audio` outlives a change of N.
+    """
     url = _checked_audio_url(episode.audio_url)
     target = audio_file(paths, episode)
     if target.exists():
         return target
     target.parent.mkdir(parents=True, exist_ok=True)
-    part = target.with_name(f"{episode.id}.part")
+    part = shard.part_file(paths, episode)
     deadline = time.monotonic() + MAX_DOWNLOAD_SEC
     size = 0
     try:
@@ -315,22 +332,62 @@ def _process_alive(pid: int) -> bool:
     return True
 
 
-@contextmanager
-def run_lock(paths: Paths) -> Iterator[None]:
-    """Hold data/cache/asr.lock for one run, reclaiming it from a dead process.
+def _live_runs(paths: Paths) -> dict[Shard, int]:
+    """Return the runs under way, each with its process, as their lock files tell it."""
+    live = {}
+    for lock in paths.cache.glob("asr*.lock"):
+        name = re.fullmatch(r"asr(?:\.(\d+)of(\d+))?\.lock", lock.name)
+        owner = _lock_owner(lock)
+        if name and owner is not None and _process_alive(owner):
+            live[Shard(int(name[1] or 0), int(name[2] or 1))] = owner
+    return live
 
-    Raises AsrLocked when a live process holds it.
+
+def _clear_dead_runs(
+    paths: Paths, claimed: Shard, live: Collection[Shard], report: Callable[[str], object]
+) -> None:
+    """Clear the locks and part files of dead runs, and blame what they left in flight.
+
+    This goes by what is alive, not by this run's own files, so a change of N loses no crash.
+    Stale locks go too, because one kept long enough could outlive its PID and pass for a run.
     """
-    lock = paths.cache / LOCK_FILE
+    held = {shard.lock_file(paths) for shard in (claimed, *live)}
+    for lock in paths.cache.glob("asr*.lock"):
+        if lock not in held:
+            lock.unlink(missing_ok=True)
+    owned = tuple(f"{shard.tag}.part" for shard in live)
+    for abandoned in paths.cache_audio.glob("*.part"):
+        if not abandoned.name.endswith(owned):
+            abandoned.unlink(missing_ok=True)
+    in_use = {shard.in_flight_file(paths) for shard in live}
+    for marker in paths.cache.glob("asr*.inflight"):
+        if marker not in in_use:
+            _blame_crash(marker, paths, report)
+
+
+@contextmanager
+def run_lock(
+    paths: Paths,
+    shard: Shard = WHOLE_QUEUE,
+    report: Callable[[str], object] = lambda _: None,
+) -> Iterator[None]:
+    """Hold a shard's lock for one run, reclaiming it from a dead process.
+
+    Raises AsrLocked when a live process holds it, or holds a shard that overlaps this one.
+    """
+    lock = shard.lock_file(paths)
     lock.parent.mkdir(parents=True, exist_ok=True)
     # flock makes the check and the claim one step, so two runs cannot both reclaim a stale lock.
+    # The clearing up shares that step, or it could mistake a shard starting now for a dead one.
     directory = os.open(lock.parent, os.O_RDONLY)
     try:
         fcntl.flock(directory, fcntl.LOCK_EX)
-        owner = _lock_owner(lock)
-        if owner is not None and _process_alive(owner):
-            raise AsrLocked(f"pid {owner} holds {lock}")
+        live = _live_runs(paths)
+        for other, owner in live.items():
+            if shard.clashes_with(other):
+                raise AsrLocked(f"pid {owner} holds {other.lock_file(paths)}")
         atomic_write_text(lock, f"{os.getpid()}\n")
+        _clear_dead_runs(paths, shard, live, report)
     finally:
         os.close(directory)
     try:
@@ -364,13 +421,12 @@ def _log(paths: Paths, episode_id: str, record: dict) -> None:
 
 
 @contextmanager
-def _in_flight(paths: Paths, episode: Episode) -> Iterator[None]:
+def _in_flight(marker: Path, episode: Episode) -> Iterator[None]:
     """Name the episode on disk while the engine has it.
 
     Python clears this on anything it survives, Ctrl-C included. Only a death it never sees,
     such as an OOM kill or a Metal abort, leaves the name for the next run to find.
     """
-    marker = paths.cache / IN_FLIGHT_FILE
     atomic_write_text(marker, episode.id)
     try:
         yield
@@ -378,14 +434,12 @@ def _in_flight(paths: Paths, episode: Episode) -> Iterator[None]:
         marker.unlink(missing_ok=True)
 
 
-def _blame_crash(paths: Paths, report: Callable[[str], object]) -> None:
+def _blame_crash(marker: Path, paths: Paths, report: Callable[[str], object]) -> None:
     """Log the episode a dead run left in flight, which sends it behind the rest of the queue."""
-    marker = paths.cache / IN_FLIGHT_FILE
-    if marker.exists():
-        episode_id = marker.read_text(encoding="utf-8")
-        marker.unlink()  # First, because a crash counted twice costs more than one not counted.
-        _log(paths, episode_id, {"status": "failed", "reason": CRASH_REASON})
-        report(f"failed {episode_id} {CRASH_REASON}")
+    episode_id = marker.read_text(encoding="utf-8")
+    marker.unlink()  # First, because a crash counted twice costs more than one not counted.
+    _log(paths, episode_id, {"status": "failed", "reason": CRASH_REASON})
+    report(f"failed {episode_id} {CRASH_REASON}")
 
 
 def _repeat_killers(records: list[dict]) -> set[str]:
@@ -400,14 +454,10 @@ def _describe(error: Exception) -> str:
     return " ".join(f"{type(error).__name__}: {error}".split())[-MAX_ERROR_CHARS:]
 
 
-def _corrected(segments: list[Segment], corrections: list[Correction]) -> list[Segment]:
-    """Apply corrections, trim the text and drop segments left blank."""
-    cleaned = []
-    for segment in segments:
-        text = apply_corrections(segment.text, corrections).strip()
-        if text:
-            cleaned.append(segment.model_copy(update={"text": text}))
-    return cleaned
+def _tidied(segments: list[Segment]) -> list[Segment]:
+    """Trim the text and drop segments left blank."""
+    trimmed = (segment.model_copy(update={"text": segment.text.strip()}) for segment in segments)
+    return [segment for segment in trimmed if segment.text]
 
 
 def _speech_end(segments: list[Segment]) -> float | None:
@@ -444,7 +494,7 @@ def _transcribe(
     heard = engine.transcribe(audio)
     compute_sec = time.perf_counter() - started
 
-    segments = _corrected(heard, corrections)
+    segments = _tidied(correct_segments(heard, corrections))
     if not segments:
         return {"status": "failed", "reason": "empty: the engine returned no text"}
     rejection = _rejection(segments, episode)
@@ -458,6 +508,7 @@ def _transcribe(
         engine=model,
         source_url=episode.audio_url,
         fetched_at=datetime.now(UTC),
+        corrections=fingerprint(corrections),
         segments=segments,
     )
     if not write_new_model(transcript_path(paths, episode), transcript):
@@ -493,6 +544,7 @@ def _attempt(
     download: Future[Path],
     corrections: list[Correction],
     paths: Paths,
+    shard: Shard,
 ) -> dict:
     """Process one episode and return its manifest record. Only a broken engine raises."""
     stage = "download"
@@ -503,7 +555,7 @@ def _attempt(
         stage = "decode"
         if hasattr(engine, "load"):
             engine.load()  # A one-off cost, and no fault of this episode's if it fails.
-        with _in_flight(paths, episode):
+        with _in_flight(shard.in_flight_file(paths), episode):
             return _transcribe(engine, episode, audio, corrections, paths)
     except EngineUnavailable:
         raise
@@ -579,36 +631,33 @@ def run_queue(
     keep_audio: bool = False,
     limit: int | None = None,
     report: Callable[[str], object] = lambda _: None,
+    shard: Shard = WHOLE_QUEUE,
 ) -> AsrSummary:
     """Transcribe `episodes` in order, and return what happened.
 
     Finished episodes are skipped and `limit` counts only the rest. Past failures are retried
     last, so that a limit cannot stick on them. An episode that has killed the run twice is
     skipped until its crash lines leave the manifest. Ctrl-C ends the run with `interrupted`
-    set, and any download that finished stays cached for the next run.
+    set, and any download that finished stays cached for the next run. `shard` names the lock,
+    in-flight marker and part files this run uses, and `episodes` should be its share.
 
-    Raises AsrLocked if another run is active, and EngineUnavailable if the engine cannot run.
+    Raises AsrLocked if a run with a claim on these episodes is active, and EngineUnavailable if
+    the engine cannot run.
     """
     corrections = load_corrections(paths)
     summary = AsrSummary()
     stop = threading.Event()
     started: list[Future[Path]] = []
 
-    with run_lock(paths), make_client() as client:
-        fetch = partial(download_audio, client, paths=paths, stop=stop)
+    with run_lock(paths, shard, report), make_client() as client:
+        fetch = partial(download_audio, client, paths=paths, stop=stop, shard=shard)
         try:
-            # Holding the lock proves these belong to a run that died.
-            for abandoned in paths.cache_audio.glob("*.part"):
-                abandoned.unlink(missing_ok=True)
-
-            _blame_crash(paths, report)
-
             records = read_manifest(paths)
             outcomes = _latest_outcomes(records)
             ordered = sorted(episodes, key=lambda episode: outcomes.get(episode.id) == "failed")
             todo = islice(_unfinished(ordered, paths, summary, _repeat_killers(records)), limit)
             for episode, download in _with_downloads(todo, fetch, prefetch, started):
-                record = _attempt(engine, episode, download, corrections, paths)
+                record = _attempt(engine, episode, download, corrections, paths, shard)
                 _log(paths, episode.id, record)
                 summary.add(record)
                 # Failed audio goes either way, or a retry would reuse the same bad file.
@@ -627,13 +676,23 @@ def run_queue(
     return summary
 
 
-def load_queue(paths: Paths, shows: Collection[str] | None = None) -> list[Episode]:
-    """Return the selected episodes in selection order, with details from the catalog."""
+def load_queue(
+    paths: Paths, shows: Collection[str] | None = None, shard: Shard = WHOLE_QUEUE
+) -> list[Episode]:
+    """Return the selected episodes in selection order, with details from the catalog.
+
+    A shard's share goes by position in the selection itself, before anything drops out, so an
+    episode stays in one shard as others finish, as runs restart and whatever `shows` says.
+    """
     catalogued, _ = load_catalog(load_shows(paths), paths)
     catalog = {episode.id: episode for episode in catalogued}
     selected = dict.fromkeys(record["episode_id"] for record in read_jsonl_dicts(paths.selection))
-    queue = [catalog[episode_id] for episode_id in selected if episode_id in catalog]
-    return [episode for episode in queue if not shows or episode.show_id in shows]
+    share = [
+        catalog[episode_id]
+        for position, episode_id in enumerate(selected)
+        if shard.owns(position) and episode_id in catalog
+    ]
+    return [episode for episode in share if not shows or episode.show_id in shows]
 
 
 def queue_status(paths: Paths) -> AsrStatus:

@@ -1,0 +1,37 @@
+---
+type: show
+title: Coal Nation
+tier: extended
+hosts: []
+publisher: American Coal Council
+pillars:
+- coal-nuclear-fuel
+tags:
+- pillar/coal-nuclear-fuel
+status: draft
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+## Focus
+
+The US coal industry, useful because coal coverage is thin.
+
+## Perspective
+
+Coal trade group, so expect an advocate's view.
+
+## Links
+
+- [Website](https://sites.libsyn.com/567185)
+- [RSS](https://rss.libsyn.com/shows/567185/destinations/4905260.xml)
+- [Spotify](https://open.spotify.com/show/5eJq9vOmmFdmVRFCWF1P3G)
+- [Apple Podcasts](https://podcasts.apple.com/podcast/id1795800478)
+
+## Stats
+
+- Catalogued episodes: 25
+- Episode notes: 0
+- Transcripts: 0
+- Mined episodes: 0

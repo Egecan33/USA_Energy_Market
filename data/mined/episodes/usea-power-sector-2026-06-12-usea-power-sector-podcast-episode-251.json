@@ -1,0 +1,493 @@
+{
+  "episode_id": "usea-power-sector-2026-06-12-usea-power-sector-podcast-episode-251",
+  "one_liner": "Vote Solar's Sachu Constantine argues that treating DERs and VPPs as a planned demand stack raises system utilization, cuts peak-driven costs and hedges uncertain data center load.",
+  "summary": "In an Uplight-sponsored interview, Herman Trabish asks Vote Solar's Sachu Constantine about Uplight's demand stack, a framing that presents behavioral, rate-based and device-driven programs as a counterpart to the utility supply stack. Constantine says the idea repeats arguments his group has long made about virtual power plants, but puts them in terms utilities and regulators understand. His core point is that the grid must always balance, yet planners have treated demand as a given and worked one side of the equation. Metering, analytics and controls now let thermostats, heat pumps, solar and batteries act as a coordinated portfolio, so they should be counted from the start in integrated resource plans. He then defines utilization as how well ratepayer-funded equipment is used. Paying for assets that serve only a few hours a year is a hidden cost driver; solving the 100 most expensive hours lets the rest of the fleet run more and spreads fixed cost. Trabish illustrates this as lifting average use from 50 to 65 percent while pulling a 110 percent peak to 90 percent. As proof they cite a California event last summer in which almost 500 MW of distributed resources kept the system above its reserve margin, and Constantine describes his own home, where an aggregator shifts appliances without noticeable effect. On flexibility, he separates operational flexibility from planning flexibility. Because data center load will probably be a fraction of the potential peak, he calls DERs a no-regrets investment that stays useful whether or not the load arrives. They close by reversing the rooftop solar cost-shift argument: that framing, Constantine says, let utilities off the hook, while using these assets could lower costs for everyone, provided low-income access is built in. The evidence is anecdotal and the framing comes from an advocate on a sponsor's show.",
+  "why_it_matters": "The episode shows how the DER case is being rewritten in utility language: from customer choice to system utilization, IRP inputs and a hedge against speculative data center load. That framing is becoming the affordability argument in state proceedings. The test for anyone following it is whether counted demand resources actually displace planned capacity, since this source offers anecdotes and illustrative percentages from an advocate, not measured results.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Sachu Constantine",
+      "role": "Executive Director",
+      "org": "Vote Solar"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "Vote Solar and the case for local resources",
+      "summary": "Constantine traces Vote Solar's 25 years of state-level advocacy and says load growth and affordability pressure favor local solar, storage and VPPs."
+    },
+    {
+      "at": "00:04:31",
+      "title": "What the demand stack is",
+      "summary": "Trabish explains Uplight's idea of pulling separate efficiency, demand response and rate programs into a stack that mirrors the supply stack. Constantine says the value is in utility-legible framing and in balancing both sides of the grid equation."
+    },
+    {
+      "at": "00:09:32",
+      "title": "Inverters, dispatch alternatives and planning",
+      "summary": "Discussion of inverter-based services, using demand resources before starting a gas plant, and the need to count these resources from the start of integrated resource planning."
+    },
+    {
+      "at": "00:13:58",
+      "title": "System utilization",
+      "summary": "Constantine defines utilization as how fully ratepayer-funded assets are used and explains how solving the costliest hours spreads fixed cost. Trabish adds illustrative percentages for valley filling and peak reduction."
+    },
+    {
+      "at": "00:17:01",
+      "title": "California event and a home as a VPP",
+      "summary": "They cite a California stress event last summer, then Constantine walks through how his aggregator-controlled heat pump water heater, refrigerator and EV shift around an event."
+    },
+    {
+      "at": "00:20:45",
+      "title": "Flexibility under load uncertainty",
+      "summary": "Constantine separates operational flexibility from planning flexibility and argues DERs are no-regrets investments whatever data center load does."
+    },
+    {
+      "at": "00:23:44",
+      "title": "Reversing the cost-shift argument",
+      "summary": "Trabish contrasts trillion-dollar data center headlines with local opposition, then Constantine argues the rooftop cost-shift frame excused utilities and that low-income access has to be built in."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Uplight's demand stack groups a utility's behavioral, rate-based and device-driven demand-side management programs into one resource set meant to mirror the supply stack utilities use in planning and operations.",
+      "kind": "fact",
+      "speaker": "Herman K. Trabish",
+      "at": "00:04:31",
+      "quote": "which would include behavioral rates-based device- driven demand side management programs",
+      "concepts": ["Distributed Energy Resource", "Virtual Power Plant", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Constantine says Uplight's demand stack resembles the virtual power plant arguments Vote Solar has made for years, and that its contribution is framing them in terms utilities and regulators understand.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:04:31",
+      "quote": "they've tried to put it in terms I think that a utility and regulators can understand",
+      "concepts": ["Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vote Solar works mainly at the state level because, in its view, most decisions about US energy deployment are made there.",
+      "kind": "fact",
+      "speaker": "Sachu Constantine",
+      "at": "00:01:10",
+      "quote": "focused at the state level where most of the decisions about energy deployment are made",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Thermostats, heat pumps, solar and batteries should be run as one automatically coordinated portfolio responding to utility signals, not as separately managed program silos.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:05:55",
+      "quote": "things like a smart thermostat and a heat pump and a solar or battery storage can complement each other",
+      "concepts": ["Distributed Energy Resource", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Traditional grid thinking balanced supply against a demand treated as fixed, so operators worked only one side of the balancing equation; meters and analytics now make it possible to coordinate both sides.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:05:55",
+      "quote": "we often treated that demand as just a a given",
+      "concepts": ["Merit Order", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constantine claims inverter-based technologies can deliver more grid services at the grid edge than the bulk power system has traditionally provided, including frequency and power quality support from solar paired with storage.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:07:57",
+      "quote": "we're bringing even more services to the grid edge than we've traditionally been able to bring in a bulk power system",
+      "concepts": ["Inverter-Based Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources must be counted at the integrated resource planning stage, including planned quantities of smart thermostats and solar-paired batteries, because that is when utilities commit to the plants and lines they will build.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:10:56",
+      "quote": "This has to be incorporated at the planning stage when we're looking at the integrated resource plans.",
+      "concepts": ["Integrated Resource Plan", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "System utilization is how well ratepayer-funded infrastructure and equipment are used; some assets are used far more than others, and low use is a hidden driver of cost.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58",
+      "quote": "how well we use all of the infrastructure and equipment that we buy as rateayers",
+      "concepts": ["Grid Utilization Metric", "Load Factor", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Peak-driven procurement forces ratepayers to buy equipment for a few hours of demand a year, such as a whole peaker plant that Constantine says might run only 30 hours.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58",
+      "quote": "We might buy a whole peaker plant that only runs for 30 hours.",
+      "concepts": ["Peaking Power Plant", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solving the 100 most expensive hours of the year by using other equipment more fully spreads fixed investment over more use, which puts downward pressure on rates and lowers total system cost.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58",
+      "quote": "If we solve the 100 most expensive hours of the year by using all of the rest of our equipment more effectively",
+      "concepts": ["Peak Demand", "Grid Utilization Metric", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Trabish says a utility system runs at around half its potential over much of the day, with estimates he has heard from 40 to 60 percent, while customers still pay for the unused capacity.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:15:58",
+      "quote": "it's around half of the potential",
+      "concepts": ["Load Factor", "Grid Utilization Metric"],
+      "confidence": "low"
+    },
+    {
+      "text": "Controllable batteries and EV charging raise utilization from both ends by moving use away from peaks, which Trabish illustrates as raising average use from 50 to 65 percent while pulling a potential 110 percent peak down to 90 percent.",
+      "kind": "mechanism",
+      "speaker": "Herman K. Trabish",
+      "at": "00:17:01",
+      "quote": "So we're bringing that 50% up to 65%",
+      "concepts": ["Load Flexibility", "Peak Demand", "Electric Vehicle Charging Load"],
+      "confidence": "low"
+    },
+    {
+      "text": "Constantine says that last summer California exceeded its system capacity until batteries, solar and other VPP-type resources brought demand back under the reserve margin, averting possible rolling blackouts. The episode gives no event date or data.",
+      "kind": "fact",
+      "speaker": "Sachu Constantine",
+      "at": "00:18:11",
+      "quote": "brought the demand on the system infrastructure down below the margin of reserve",
+      "concepts": ["Virtual Power Plant", "Operating Reserve"],
+      "confidence": "low"
+    },
+    {
+      "text": "Trabish says almost 500 MW showed up in the California event by dialing appliances down one degree, a description that sits uneasily with Constantine's account of batteries and solar as the responding resources.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:19:34",
+      "quote": "500 megawatts, almost 500 megawatts, showed up",
+      "concepts": ["Virtual Power Plant", "Demand Response"],
+      "confidence": "low"
+    },
+    {
+      "text": "In the dispatch sequence Constantine describes, a stressed grid operator asks an aggregator such as OhmConnect whether it can reduce load before starting a gas plant, avoiding startup cost for an interval of about 15 to 20 minutes.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:18:11",
+      "quote": "they first ask ohm connect or some other organization like that can you turn anything down right now?",
+      "concepts": ["Demand Response", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connected appliances get advance notice of an event, so a refrigerator or heat pump can run early, sit idle for about half an hour and run again afterward, which moves load instead of removing the service.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:19:34",
+      "quote": "I'm going to turn on now instead of 15 minutes when I know there's going to be a problem",
+      "concepts": ["Load Flexibility", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constantine reports from his own home, with solar, a battery, a heat pump water heater, smart plugs and an EV under an aggregator's control, that events caused no noticeable change in comfort or service. This is a single anecdote from an advocate.",
+      "kind": "fact",
+      "speaker": "Sachu Constantine",
+      "at": "00:20:45",
+      "quote": "I noticed no difference at all in performance.",
+      "concepts": ["Behind-the-Meter Storage", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load curves have moved from simple morning and afternoon peaks to multiple daily cycles, partly because of EV charging, which raises the need for operational flexibility.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51",
+      "quote": "we've got multiple cycles of of peaks and demands",
+      "concepts": ["Load Flexibility", "Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexibility has two separate jobs: operational flexibility keeps a more dynamic load curve balanced, and planning flexibility avoids overbuilding for load that may not arrive.",
+      "kind": "mechanism",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51",
+      "quote": "operations and planning flexibility both can be helped",
+      "concepts": ["Load Flexibility", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constantine expects the data centers actually built to be some fraction of the potential peak, so building ahead for the full figure risks overbuilding at ratepayer expense.",
+      "kind": "forecast",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51",
+      "quote": "it's probably likely that from the potential peak, it's going to be some fraction of that",
+      "concepts": ["Speculative Load", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constantine calls VPPs and community power networks no-regrets investments: a gigawatt of solar plus batteries and a further gigawatt of demand response would stay used and useful whether or not a data center load arrives. Vote Solar advocates for these resources.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51",
+      "quote": "it won't matter if the data center load comes or not",
+      "concepts": ["Virtual Power Plant", "Used and Useful", "Speculative Load"],
+      "confidence": "low"
+    },
+    {
+      "text": "Trabish points to conflicting headlines, with hyperscalers planning a trillion dollars of data center investment against growing local opposition, as the source of load uncertainty.",
+      "kind": "opinion",
+      "speaker": "Herman K. Trabish",
+      "at": "00:23:44",
+      "quote": "the hyperscalers are going to invest a trillion dollars in building data centers",
+      "concepts": ["Load Growth", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Constantine argues the rooftop solar cost-shift argument let utilities avoid responsibility, because failing to plan for and deploy customer-owned assets is itself what can drive up costs.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:25:45",
+      "quote": "one of the problems with that cost shift argument was that it let the utilities off the hook",
+      "concepts": ["Cost Shifting", "Net Energy Metering"],
+      "confidence": "low"
+    },
+    {
+      "text": "Constantine says utilities could co-invest alongside solar and battery owners to lower costs for all customers, but that this depends on making participation accessible to low-income and underinvested communities.",
+      "kind": "opinion",
+      "speaker": "Sachu Constantine",
+      "at": "00:25:45",
+      "quote": "Here is a chance for them to co-invest along with those solar homeowners",
+      "concepts": ["Cost Shifting", "Distributed Energy Resource", "Energy Affordability"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Vote Solar years of operation",
+      "value": "25th year",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sachu Constantine",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Annual run hours of a peaker plant (illustrative)",
+      "value": "30",
+      "unit": "hours per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58"
+    },
+    {
+      "metric": "Most expensive hours a demand stack could address (illustrative)",
+      "value": "100",
+      "unit": "hours per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58"
+    },
+    {
+      "metric": "Days a peaking asset sits idle (illustrative)",
+      "value": "300 to 330",
+      "unit": "days per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58"
+    },
+    {
+      "metric": "Typical share of system potential in use across the day (recalled estimates)",
+      "value": "40 to 60, around 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:15:58"
+    },
+    {
+      "metric": "Illustrative utilization rise from shifting load off peak",
+      "value": "50 to 65",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Illustrative peak reduction from shifting load",
+      "value": "110 to 90",
+      "unit": "percent of system capacity",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:17:01"
+    },
+    {
+      "metric": "Distributed resources that responded in a California grid stress event",
+      "value": "almost 500",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Thermostat setback attributed to the California event",
+      "value": "1",
+      "unit": "degree",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Length of a load reduction interval (illustrative)",
+      "value": "15 to 20",
+      "unit": "minutes",
+      "as_of": "2026",
+      "region": "California",
+      "speaker": "Sachu Constantine",
+      "at": "00:19:34"
+    },
+    {
+      "metric": "Hyperscaler data center investment reported in headlines",
+      "value": "1",
+      "unit": "trillion dollars",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:23:44"
+    },
+    {
+      "metric": "Flexible load Uplight says it helps utilities harness (sponsor message)",
+      "value": "over 8",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:12:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Demand stack as mirror of the supply stack",
+      "explanation": "List efficiency, rates, demand response and VPP programs as an ordered resource set beside generation, so a planner or operator has more dials than starting a gas plant and can compare both sides of the balance.",
+      "speaker": "Sachu Constantine",
+      "at": "00:10:56"
+    },
+    {
+      "name": "Utilization as fixed-cost spreading",
+      "explanation": "Most system cost is fixed investment, so cost per unit falls when the same assets serve more hours. Cut the peak that sizes the system and fill the valleys, and the same or smaller asset base carries more energy.",
+      "speaker": "Sachu Constantine",
+      "at": "00:13:58"
+    },
+    {
+      "name": "Two kinds of flexibility",
+      "explanation": "Separate operational flexibility, which balances a volatile load curve in real time, from planning flexibility, which keeps investment commitments robust when load forecasts are uncertain. A resource can be judged on each.",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51"
+    },
+    {
+      "name": "No-regrets investment under load uncertainty",
+      "explanation": "Prefer investments whose value does not depend on a specific large load arriving, so that the bet on any one data center does not decide whether the asset remains useful.",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center load that actually materializes will be only a fraction of the potential peak now discussed.",
+      "speaker": "Sachu Constantine",
+      "at": "00:21:51",
+      "quote": "it's probably likely that from the potential peak, it's going to be some fraction of that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Rooftop solar cost shift",
+      "position": "The cost-shift concern misplaces blame, since utility failure to use and plan for customer assets is what raises costs, and those assets can lower costs for everyone.",
+      "against": "The long-running California argument that rooftop solar shifts costs from wealthier adopters to lower-income non-adopters.",
+      "speaker": "Sachu Constantine",
+      "at": "00:25:45"
+    },
+    {
+      "topic": "Supply-only grid planning",
+      "position": "Demand should be managed as a resource from the planning stage, not treated as a given to be met by central stations.",
+      "against": "Conventional utility planning built around the supply stack.",
+      "speaker": "Sachu Constantine",
+      "at": "00:05:55"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Load Flexibility",
+    "Integrated Resource Plan",
+    "Grid Utilization Metric",
+    "Load Factor",
+    "Peaking Power Plant",
+    "Peak Demand",
+    "Energy Affordability",
+    "Inverter-Based Resource",
+    "Speculative Load",
+    "Load Growth",
+    "Cost Shifting",
+    "Net Energy Metering",
+    "Used and Useful",
+    "Electric Vehicle Charging Load",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Operating Reserve",
+    "Merit Order"
+  ],
+  "new_concepts": [
+    {
+      "name": "Demand Stack",
+      "definition": "Uplight's framing of a utility's efficiency, rate, demand response and VPP programs as one coordinated resource set that mirrors the supply stack in planning and operations.",
+      "aliases": ["integrated demand stack", "residential demand stack", "demand-side stack"]
+    },
+    {
+      "name": "System Utilization",
+      "definition": "How fully the assets paid for through rates are used across the year, across generation and wires, framed as a lever for lowering cost per unit without reducing reliability.",
+      "aliases": ["power system utilization", "asset utilization"]
+    }
+  ],
+  "entities": [
+    { "name": "Vote Solar", "kind": "organization" },
+    { "name": "Uplight", "kind": "company" },
+    { "name": "OhmConnect", "kind": "company" },
+    { "name": "United States Energy Association", "kind": "organization" },
+    { "name": "Sachu Constantine", "kind": "person" },
+    { "name": "Herman K. Trabish", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Uplight demand stack white paper",
+      "author": "Uplight",
+      "at": "00:05:55"
+    }
+  ],
+  "open_questions": [
+    "How much planned capacity do counted demand resources actually displace in an approved integrated resource plan?",
+    "What was the measured contribution in the California event, and how much came from batteries versus thermostat-style load reduction?",
+    "Who pays for and how are customers compensated when utilities use customer-owned devices as system resources?",
+    "How can low-income customers join if the assets that earn value require upfront purchase?",
+    "How would a utility's regulatory incentives change if it earned less from capital investment because demand resources avoided it?"
+  ]
+}

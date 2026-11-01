@@ -252,6 +252,15 @@
     return points.sort((a, b) => a.D - b.D);
   }
 
+  // The chart stretches its axis to the next tick, so a line ending there reaches its end label.
+  function roundAxis(value) {
+    const raw = value / 5;
+    const magnitude = 10 ** Math.floor(Math.log10(raw));
+    const scaled = raw / magnitude;
+    const step = (scaled <= 1 ? 1 : scaled <= 2 ? 2 : scaled <= 5 ? 5 : 10) * magnitude;
+    return Math.ceil(value / step) * step;
+  }
+
   const DEFAULTS = {
     D: 150,
     cA: 20, capA: 100, limA: 30, rhoA: 0,
@@ -314,9 +323,13 @@
 
       api.formula((v, r, tex) => {
         const t = (value) => tex(value, Number.isInteger(value) ? 0 : 2);
+        const offers = v.cA * r.gA + v.cB * r.gB + v.rhoA * r.sA + v.rhoB * r.sB;
+        const worth = v.v1 * r.x1 + v.v2 * r.x2;
         const lines = [
           String.raw`\min\ c_A g_A + c_B g_B + \rho_A s_A + \rho_B s_B - V_1 x_1 - V_2 x_2`,
-          String.raw`= ${t(v.cA)} \times ${t(r.gA)} + ${t(v.cB)} \times ${t(r.gB)} + ${t(v.rhoA)} \times ${t(r.sA)} + ${t(v.rhoB)} \times ${t(r.sB)} - ${t(v.v1)} \times ${t(r.x1)} - ${t(v.v2)} \times ${t(r.x2)} = ${t(r.objective)}`,
+          String.raw`\text{Maliyet} = ${t(v.cA)} \times ${t(r.gA)} + ${t(v.cB)} \times ${t(r.gB)} + ${t(v.rhoA)} \times ${t(r.sA)} + ${t(v.rhoB)} \times ${t(r.sB)} = ${t(offers)}`,
+          String.raw`\text{Değer} = ${t(v.v1)} \times ${t(r.x1)} + ${t(v.v2)} \times ${t(r.x2)} = ${t(worth)}`,
+          String.raw`\text{Maliyet} - \text{Değer} = ${t(offers)} - ${t(worth)} = ${t(r.objective)}`,
           String.raw`g_A + g_B = ${t(r.gA)} + ${t(r.gB)} = ${t(v.D)} = D`,
           String.raw`s_A + s_B = ${t(r.sA)} + ${t(r.sB)} = ${t(r.reserve)} = ${t(r.x1)} + ${t(r.x2)} = x_1 + x_2`,
         ];
@@ -395,7 +408,7 @@
 
       api.chart((v, r) => {
         const wide = v.w1 + v.w2;
-        const top = Math.max(wide * 1.25, r.reserve * 1.25, 1);
+        const top = roundAxis(Math.max(wide * 1.25, r.reserve * 1.25, 1));
         const step = 1e-6;
         const demand = (q) => {
           if (q <= v.w1) return v.v1;
@@ -415,8 +428,8 @@
         };
       });
 
-      api.text((v) => `PJM tavanı, iki ürün üst üste bindiğinde: ${num(OFFER_CAP, 0)} + 2 × ${money(v.v1)} = ${money(OFFER_CAP + 2 * v.v1)} $/MWh. `
-        + `Burada tek ürün var, LMP en çok c + V1 = ${money(OFFER_CAP + v.v1)} olabilir, tavan bağlamaz.`);
+      api.text((v) => `PJM enerji bileşeni tavanı, iki rezerv eğrisi birden kısa kalırsa: ${num(OFFER_CAP, 0)} + 2 × ${money(v.v1)} = ${money(OFFER_CAP + 2 * v.v1)} $/MWh. `
+        + `Burada tek eğri var: teklif ${num(OFFER_CAP, 0)} olsa bile LMP en çok ${num(OFFER_CAP, 0)} + ${money(v.v1)} = ${money(OFFER_CAP + v.v1)} olur, tavan bağlamaz.`);
 
       api.note('Tek bölge, tek aralık, tek rezerv ürünü. Ağ, rampa zamanı ve iç içe rezerv ürünleri yok. Kıtlık, fiyatlama çalışmasının gördüğü kıtlıktır.');
     },

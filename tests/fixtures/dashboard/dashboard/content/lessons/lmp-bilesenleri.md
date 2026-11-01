@@ -10,6 +10,7 @@ sources:
   - title: "PJM Manual 28: Operating Agreement Accounting"
     url: "https://example.com/m28.pdf"
     section: 5.1
+    date: 2026-03-01
   - title: "Kötü bağlantı"
     url: "javascript:alert(1)"
     section: "1"

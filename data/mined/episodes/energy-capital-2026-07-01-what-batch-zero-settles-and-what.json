@@ -1,0 +1,732 @@
+{
+  "episode_id": "energy-capital-2026-07-01-what-batch-zero-settles-and-what",
+  "one_liner": "ERCOT's Batch Zero fixes the restudy loop, but a 75 MW cutoff and an annual batch could filter out the most real projects rather than the speculative ones.",
+  "summary": "Caitlin Smith, chair of ERCOT's Technical Advisory Committee and a Jupiter Power executive, explains that ERCOT had no uniform load interconnection process. Each transmission service provider studied loads its own way, and new arrivals triggered restudies in an endless loop. Batch Zero replaces that serial process with a group study and shifts responsibility to ERCOT. Jason Ryan of CenterPoint adds that Houston never had that problem at the same scale, because it has connected large industrial load for decades and vets what it submits. The rule takes effect July 11, 2026, with filings due July 10 and July 24, and sorts load into base, studied and excluded buckets, with the study targeted for early April 2027. Smith says nobody can say how much survives, since eligibility now requires development criteria and financial security and there is no history for load attrition. Ryan offers a bottom-up figure of 40 to 50 GW, against a list above 400 GW, and calls the headline numbers partly a creature of utilities lacking any tool to screen projects. The group then covers WL-PUN and PCLR, which Ryan treats as familiar to Houston and analogous to curtailable gas service, though he says curtailment needs testing before it can be trusted. Ryan's main argument comes last. A 100 MW manufacturing expansion that could be served today should not wait on a once-a-year batch, because it can go to Mexico instead. Once the batch rather than capacity is the long pole in the tent, the most real projects leave first, and others shrink to stay under the line. Smith says 74.9 MW requests are the obvious risk and Ryan says CenterPoint already sees them. Both find exceptions hard to write, so raising the threshold or running batches more often are the open options for Batch One.",
+  "why_it_matters": "Batch Zero sets how the largest US load queue is rationed and is being watched by other grids. This episode gives the utility-side view: a bottom-up 40 to 50 GW estimate against a list above 400 GW, evidence that loads are already sizing below the 75 MW cutoff, and the argument that batch cadence, not grid capacity, may become the binding constraint on industrial growth. Anyone sizing ERCOT demand or transmission should treat the queue figure and the realistic figure as different things. Ryan's interests are worth noting, since CenterPoint benefits from a design that favours Houston's mid-sized industrial load.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regional-markets",
+    "regulation-institutions",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Caitlin Smith",
+      "role": "Senior Vice President for Federal and Regulatory Affairs; chair of ERCOT's Technical Advisory Committee",
+      "org": "Jupiter Power"
+    },
+    {
+      "name": "Jason Ryan",
+      "role": "Executive Vice President of Regulatory Services and Government Affairs",
+      "org": "CenterPoint Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0008",
+      "title": "From serial restudies to a batch",
+      "summary": "Smith explains that ERCOT lacked a uniform load process, each TSP studied loads differently, and new arrivals forced restudies. Batch Zero moves to a group study with more of the work at ERCOT."
+    },
+    {
+      "at": "p0011",
+      "title": "Why Houston experienced the problem differently",
+      "summary": "Ryan says the problem became clear statewide 18 to 24 months earlier but that CenterPoint's studies stayed efficient. Smith and Ryan distinguish location-bound Ship Channel industry from data centers and Bitcoin mines that could site elsewhere."
+    },
+    {
+      "at": "p0015",
+      "title": "Timeline and immediate winners and losers",
+      "summary": "The rule is effective July 11, loads file with TSPs by July 10, and TSPs affirm to ERCOT by July 24. Load falls into base, studied or neither, and the batch study is targeted for early April."
+    },
+    {
+      "at": "p0023",
+      "title": "Inside TAC: new players and fairness",
+      "summary": "Smith says the process was less contentious on policy than on commercial outcomes, with load developers new to ERCOT and not yet voting members, and fairness hard to separate from policy."
+    },
+    {
+      "at": "p0026",
+      "title": "Does the queue mean a transmission build-out?",
+      "summary": "Ryan says Batch Zero loads wanting power in 2028 or 2029 will rely on the existing grid with some upgrades. New long-distance lines with early-2030s dates replenish capacity for later batches."
+    },
+    {
+      "at": "p0028",
+      "title": "What survives: the 40 to 50 GW estimate",
+      "summary": "Smith declines to give a number because load attrition has no history. Ryan builds a 40 to 50 GW estimate from CenterPoint's vetted projects and its 25 percent share of ERCOT load."
+    },
+    {
+      "at": "p0043",
+      "title": "WL-PUN, PCLR and the shift to non-firm service",
+      "summary": "Rhodes and Ryan explain the private use network and controllable load concepts. Smith says the real novelty since SB 6 is non-firm service, and Ryan compares it with curtailable gas service."
+    },
+    {
+      "at": "p0049",
+      "title": "Trusting curtailment and planning for load trips",
+      "summary": "Ryan says CenterPoint needs scenario testing, as with load management customers, before relying on curtailment. Large load trips are planned for like the loss of large generation."
+    },
+    {
+      "at": "p0053",
+      "title": "Measuring success, permanent versus triage",
+      "summary": "Smith says the gain is transparency and certainty, that it cannot really be called a failure, and that asks on WL-PUN and PCLR will grow as the legislature returns and load developers learn the process."
+    },
+    {
+      "at": "p0067",
+      "title": "The 75 MW cutoff and batch cadence",
+      "summary": "Ryan questions whether 100 MW manufacturing loads belong in a batch and how often batches run. He suggests a separate track where capacity clearly exists, and Smith and Ryan discuss bunching at 74.9 MW and the difficulty of exceptions."
+    },
+    {
+      "at": "p0077",
+      "title": "A long timeline may weed out the wrong projects",
+      "summary": "Rhodes lays out a five-step process ending with a plan for the regional planning group around the end of 2027. Ryan argues length penalizes real customers with contracts, and that Batch One's timing must be settled soon."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before Batch Zero, ERCOT had no uniform large load interconnection process, and utilities differed in how they processed studies.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "p0008",
+      "quote": "there was not a uniform process for load interconnect",
+      "concepts": ["Large Load Interconnection", "Electric Reliability Council of Texas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the old ERCOT approach, a load studied individually could be sent back for restudy when another load appeared, trapping projects in a loop; the batch instead studies a whole group against the system at once.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0009",
+      "quote": "So we are changing from that serialized process to a cluster or a batch",
+      "concepts": ["Batch Study", "Batch Zero"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero moves large load study work from individual transmission service providers toward ERCOT, which runs the batch study on top of the TSP studies.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0009",
+      "quote": "really shift more responsibility to ERCOT",
+      "concepts": ["Batch Zero", "Electric Reliability Council of Texas"],
+      "confidence": "high"
+    },
+    {
+      "text": "CenterPoint says its ERCOT studies have stayed efficient through the batch transition because Houston has long hosted large transmission and distribution connected customers.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0011",
+      "quote": "we’ve been connecting large loads to the grid since before it was cool",
+      "concepts": ["Large Load Interconnection", "CenterPoint Energy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batch Zero policy is being solved largely for data centers, which can often site in many places, while Houston's Ship Channel industry must be where it is, so one rule treats unlike loads alike.",
+      "kind": "opinion",
+      "speaker": "Caitlin Smith",
+      "at": "p0013",
+      "quote": "we tend to right now be solving for the data centers",
+      "concepts": ["Data Center", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "For Batch Zero's first filing round, loads must deliver their requirements to the TSP by July 10, 2026, and the TSP must affirm them to ERCOT by July 24, 2026, with the amounts known around August.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0018",
+      "quote": "The loads have to get it to the TSP by the tenth and then the TSP has to kind of affirm that to ERCOT by the twenty fourth.",
+      "concepts": ["Batch Zero"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero sorts load into three outcomes: firm load with valid studies and its full request, load studied in the batch that then learns its allocation, and load left out until Batch One.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0018",
+      "quote": "people who are out of the batch who will have to wait till batch one",
+      "concepts": ["Batch Zero", "Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's large load list stood at about 445 GW in late June 2026, of which roughly 90 percent was data centers.",
+      "kind": "number",
+      "speaker": "Joshua Rhodes",
+      "at": "p0026",
+      "quote": "ninety percent of that being data centers",
+      "concepts": ["Load Interconnection Queue", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero loads seeking power in 2028 or 2029 will depend on the existing grid plus some upgrades, not on new long-distance lines, while early-2030s transmission projects are what replenish capacity for later batches.",
+      "kind": "forecast",
+      "speaker": "Jason Ryan",
+      "at": "p0027",
+      "quote": "you’re gonna have the existing grid that you’re counting on",
+      "concepts": ["Batch Zero", "Regional Transmission Planning", "Network Upgrade"],
+      "confidence": "medium"
+    },
+    {
+      "text": "To enter Batch Zero as base or studied load, a project must meet eligibility requirements including development criteria and a significant financial security posting, and it is unknown how many will do so.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0029",
+      "quote": "Certain development criteria, a significant financial security posting.",
+      "concepts": ["Batch Zero", "Speculative Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Large load attrition cannot yet be estimated because, unlike generator queues, there is no historical record of how many loads post security or how much of a forecast proves real.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "p0029",
+      "quote": "we don’t have any historical precedent",
+      "concepts": ["Speculative Load", "Load Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "CenterPoint accounted for a little more than 4 GW of the 400-plus GW ERCOT reported earlier in 2026, because it screens its list daily and submits only projects it believes are real, though its full internal list is far larger.",
+      "kind": "number",
+      "speaker": "Jason Ryan",
+      "at": "p0032",
+      "quote": "we were a little more than four gigawatts of that",
+      "concepts": ["Load Interconnection Queue", "Speculative Load", "CenterPoint Energy"],
+      "confidence": "high"
+    },
+    {
+      "text": "Ryan attributes the inflated large load totals partly to utilities themselves, which forwarded projects because they had no tool beyond judgment to separate real from speculative requests.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0032",
+      "quote": "this is a creature of the utilities making",
+      "concepts": ["Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ryan's estimate of 40 to 50 GW of base load from Batch Zero scales up CenterPoint's vetted projects by its roughly 25 percent share of ERCOT load, assuming similar growth and available capacity statewide, and it depends on when the projects need power.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0033",
+      "quote": "we’re about twenty five percent of ERCOT’s load down in Houston today",
+      "concepts": ["Batch Zero", "Bottom-Up Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ryan believes ERCOT could absorb 40 to 50 GW of base load growth in a relatively modest period.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0037",
+      "quote": "I think the grid could actually digest that in a relatively modest period of time",
+      "concepts": ["Batch Zero"],
+      "confidence": "low"
+    },
+    {
+      "text": "A Provisional Controllable Load Resource holds some firm service and may draw above it when the grid can support that, but can be curtailed back down to its firm level.",
+      "kind": "mechanism",
+      "speaker": "Joshua Rhodes",
+      "at": "p0043",
+      "quote": "may be curtailed down to their firm",
+      "concepts": ["Controllable Load Resource", "Non-Firm Load Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many of CenterPoint's long-standing large customers already pair load with their own generation, sometimes using it in-house and sometimes selling back to the grid, which is why Ryan says WL-PUN causes little concern in Houston.",
+      "kind": "fact",
+      "speaker": "Jason Ryan",
+      "at": "p0044",
+      "quote": "many of them have their own generation",
+      "concepts": ["Behind-the-Meter Generation", "Co-Location"],
+      "confidence": "high"
+    },
+    {
+      "text": "A Controllable Load Resource is in essence a software solution, a SCADA-dispatchable load able to respond to the grid as fast as or faster than a generator; the concept existed before data centers but saw little use until about four or five years ago.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0046",
+      "quote": "You’re a SCADA-dispatchable load.",
+      "concepts": ["Controllable Load Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "The genuinely new idea since Texas SB 6 is non-firm service, in which a load that is a CLR or has its own generation gives up firm service in exchange for faster connection.",
+      "kind": "mechanism",
+      "speaker": "Caitlin Smith",
+      "at": "p0046",
+      "quote": "I’d actually prefer not to have firm service if it increases my speed to market",
+      "concepts": ["Non-Firm Load Service", "Texas Senate Bill 6", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Non-firm electric service mirrors how gas utilities serve large users: capacity is available most of the year and users are curtailed on the few peak winter days.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0047",
+      "quote": "they know that they’re curtailable in the tails of the probability curve",
+      "concepts": ["Non-Firm Load Service", "Interruptible Transportation"],
+      "confidence": "high"
+    },
+    {
+      "text": "CenterPoint does not yet have all the answers on PCLR curtailment and expects to rely on scenario testing, at larger scale, like the periodic drop tests it runs on load management customers.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0050",
+      "quote": "We test it periodically to ensure that they’re able to drop their load",
+      "concepts": ["Controllable Load Resource", "Non-Firm Load Service"],
+      "confidence": "high"
+    },
+    {
+      "text": "A sudden large load trip, such as an LNG terminal, a refinery or a multi-gigawatt data center, is designed for in the same way as the loss of a large generator, though multi-gigawatt sizes require new engineering work.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0052",
+      "quote": "not super different in concept to designing a system to take that into account in terms of loss of large generation",
+      "concepts": ["Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's prior large load process lacked transparency: no standard load interconnection agreement existed and no dashboard showed a project's status or whether a restudy was coming.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "p0054",
+      "quote": "There wasn’t a standard interconnection agreement for load.",
+      "concepts": ["Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "A 100 MW customer is a normal addition for CenterPoint, especially in manufacturing, and the time needed to win such a project does not line up with the batch process, because the customer can expand elsewhere, including Mexico.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0067",
+      "quote": "they are going to make that stuff wherever they can get the power quickest",
+      "concepts": ["Large Load", "Speed to Power", "Batch Study"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A batch process could match manufacturing timelines if run twice a year but probably not if run once a year, so cadence is a design variable as important as the size threshold.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0068",
+      "quote": "You probably could if it was twice a year.",
+      "concepts": ["Batch Study", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If capacity is available, the batch itself becomes the longest lead item instead of the grid, and Ryan argues this causes economic development losses that are unintended by the rule.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0068",
+      "quote": "When you have the batch process be the long pole in the tent",
+      "concepts": ["Batch Study", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ryan's options for loads that need not wait on a batch are to raise the 75 MW threshold, run batches more often, or create a separate track for places where capacity is clearly available, though he dislikes exceptions to a brand new process.",
+      "kind": "opinion",
+      "speaker": "Jason Ryan",
+      "at": "p0070",
+      "quote": "perhaps there’s a separate track where there’s clearly available capacity",
+      "concepts": ["Batch Study", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CenterPoint already sees distribution interconnection requests sized to stay just under ERCOT's 75 MW batch threshold, the same pattern as 9.9 MW generation.",
+      "kind": "fact",
+      "speaker": "Jason Ryan",
+      "at": "p0072",
+      "quote": "Hundred percent. We are seeing it today.",
+      "concepts": ["Batch Study", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rhodes reports that most people he has heard want the batch threshold lowered, and he recalls an original figure of about 25 MW, which makes Ryan's question about raising it a minority view.",
+      "kind": "opinion",
+      "speaker": "Joshua Rhodes",
+      "at": "p0073",
+      "quote": "the original was 25 megawatts or something",
+      "concepts": ["Large Load", "Batch Study"],
+      "confidence": "low"
+    },
+    {
+      "text": "Rhodes suggests the threshold debate will sharpen if inference, which does not need gigawatt-scale sites, moves AI demand toward smaller data centers.",
+      "kind": "forecast",
+      "speaker": "Joshua Rhodes",
+      "at": "p0073",
+      "quote": "you don’t necessarily need gigawatt scale data centers",
+      "concepts": ["Data Center", "Hyperscale Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT, FERC and NERC each use different numbers to define a large load, which Smith calls confusing but not necessarily a real problem.",
+      "kind": "fact",
+      "speaker": "Caitlin Smith",
+      "at": "p0076",
+      "quote": "ERCOT, FERC, and NERC all have different numbers for what is the large load.",
+      "concepts": ["Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Writing exceptions into a batch process is hard, including for projects critical to a city or announced by the governor, so a higher threshold may do the job of an exception.",
+      "kind": "opinion",
+      "speaker": "Caitlin Smith",
+      "at": "p0076",
+      "quote": "it’s just really hard, I think, to provide for exceptions",
+      "concepts": ["Batch Study", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A process meant to weed out speculation can instead drive away the most genuine customers, because those with delivery contracts are the ones who cannot absorb a longer wait for power.",
+      "kind": "mechanism",
+      "speaker": "Jason Ryan",
+      "at": "p0078",
+      "quote": "the more you are weeding out the most real projects",
+      "concepts": ["Speculative Load", "Batch Study", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of mid-2026 utilities could not tell customers when Batch One capacity would be available, which Ryan says risks lost development.",
+      "kind": "fact",
+      "speaker": "Jason Ryan",
+      "at": "p0079",
+      "quote": "It’s very uncertain right now.",
+      "concepts": ["Batch Study"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Large loads in ERCOT's process",
+      "value": "445",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0026"
+    },
+    {
+      "metric": "Data center share of ERCOT large load list",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0026"
+    },
+    {
+      "metric": "CenterPoint share of ERCOT's reported large load total",
+      "value": "a little more than 4",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT Houston",
+      "speaker": "Jason Ryan",
+      "at": "p0032"
+    },
+    {
+      "metric": "Houston share of ERCOT load",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "ERCOT Houston",
+      "speaker": "Jason Ryan",
+      "at": "p0033"
+    },
+    {
+      "metric": "Estimated base load emerging from Batch Zero",
+      "value": "40 to 50",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Jason Ryan",
+      "at": "p0033"
+    },
+    {
+      "metric": "Size threshold for entering an ERCOT batch",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Jason Ryan",
+      "at": "p0067"
+    },
+    {
+      "metric": "Earlier recalled large load threshold",
+      "value": "about 25",
+      "unit": "MW",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0073"
+    },
+    {
+      "metric": "Typical manufacturing load addition on CenterPoint",
+      "value": "75 to 100",
+      "unit": "MW",
+      "as_of": "2026-06",
+      "region": "ERCOT Houston",
+      "speaker": "Jason Ryan",
+      "at": "p0074"
+    },
+    {
+      "metric": "Batch Zero rule effective date",
+      "value": "2026-07-11",
+      "unit": null,
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0015"
+    },
+    {
+      "metric": "Deadline for loads to file requirements with TSP",
+      "value": "2026-07-10",
+      "unit": null,
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Caitlin Smith",
+      "at": "p0018"
+    },
+    {
+      "metric": "Deadline for TSPs to affirm loads to ERCOT",
+      "value": "2026-07-24",
+      "unit": null,
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Caitlin Smith",
+      "at": "p0018"
+    },
+    {
+      "metric": "Target for completing the Batch Zero study",
+      "value": "early April 2027",
+      "unit": null,
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Jason Ryan",
+      "at": "p0021"
+    },
+    {
+      "metric": "Target for transmission plan handed to the regional planning group",
+      "value": "fall to end of 2027",
+      "unit": null,
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0077"
+    },
+    {
+      "metric": "Steps in the Batch Zero process",
+      "value": "roughly 5",
+      "unit": "steps",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Joshua Rhodes",
+      "at": "p0077"
+    },
+    {
+      "metric": "Data center load trip cited in PJM",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Joshua Rhodes",
+      "at": "p0051"
+    },
+    {
+      "metric": "Days per year gas capacity is free for large users in Ryan's analogy",
+      "value": "about 360",
+      "unit": "days",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Jason Ryan",
+      "at": "p0047"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Queue number versus vetted number",
+      "explanation": "Separate the total a utility could list from what it believes is real. Ryan's method: take the vetted share one utility submits, note that utility's share of system load, assume similar growth and spare capacity elsewhere, and scale up. He reaches 40 to 50 GW from a 25 percent share. Scaled back, that implies about 10 to 12.5 GW for Houston, which is the miner's arithmetic and was not stated on air. The result depends on when the projects need power.",
+      "speaker": "Jason Ryan",
+      "at": "p0033"
+    },
+    {
+      "name": "Long pole in the tent",
+      "explanation": "Ask which step actually sets the delivery date. If capacity exists and studies are quick, the utility's connection work should set the date. A periodic batch can become the longest step even when the grid is not the constraint, and at that point a process built for scarcity imposes delay where none is physically needed.",
+      "speaker": "Jason Ryan",
+      "at": "p0068"
+    },
+    {
+      "name": "Filters that select against the real",
+      "explanation": "Time works differently from a financial screen. A deposit deters speculators, but a long wait deters whoever has a contract and a delivery date. Past some duration, added process removes the most committed projects first while speculative projects, which have no deadline, can keep waiting.",
+      "speaker": "Jason Ryan",
+      "at": "p0078"
+    },
+    {
+      "name": "Threshold bunching",
+      "explanation": "Any size cutoff that imposes delay invites projects to size just below it, as with 9.9 MW generation. Expect 74.9 MW requests under a 75 MW batch rule. The threshold therefore shapes the distribution of project sizes rather than simply dividing them.",
+      "speaker": "Caitlin Smith",
+      "at": "p0071"
+    },
+    {
+      "name": "Non-firm power as curtailable gas",
+      "explanation": "A network with capacity scarce for only a few peak days can serve large users on the condition that they are curtailed in the tail of the probability curve. The other days of the year the capacity sits available. Ryan applies this long-standing gas utility practice to large electric loads, in contrast to electricity's usual firm obligation to serve.",
+      "speaker": "Jason Ryan",
+      "at": "p0047"
+    },
+    {
+      "name": "Large load trip as reverse generator loss",
+      "explanation": "Treat the loss of a very large load as a contingency of the same class as the loss of a large generator, and design the system to withstand it. This holds until sizes reach multiple gigawatts, where the engineering must be revisited with the customer.",
+      "speaker": "Jason Ryan",
+      "at": "p0052"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Batch Zero will yield about 40 to 50 GW of base load, far below the 400-plus GW on ERCOT's list.",
+      "speaker": "Jason Ryan",
+      "at": "p0033",
+      "quote": "realistic number coming out of that zero base load is forty, fifty, something like that",
+      "deadline": "2027-04"
+    },
+    {
+      "text": "The hundreds of gigawatts on ERCOT's large load list will not materialize this decade.",
+      "speaker": "Jason Ryan",
+      "at": "p0033",
+      "quote": "we know that that’s not going to happen in this decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "The ERCOT Batch Zero study will be complete by about early April 2027.",
+      "speaker": "Jason Ryan",
+      "at": "p0021",
+      "quote": "Early April is the target for the batch to be complete.",
+      "deadline": "2027-04"
+    },
+    {
+      "text": "Many large load projects will size themselves below the 75 MW cutoff to avoid the batch process.",
+      "speaker": "Jason Ryan",
+      "at": "p0072",
+      "quote": "you’re gonna see a lot of projects that stay below that cap",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "CenterPoint's large load connections will move more slowly under the batch process than they otherwise would have, at least until that works itself out.",
+      "speaker": "Jason Ryan",
+      "at": "p0027",
+      "quote": "we won’t be able to move as quickly as we otherwise would",
+      "deadline": "2027-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether large load demand is effectively infinite",
+      "position": "Demand for load is finite, and correcting that view was one reason Smith came on the show.",
+      "against": "Eric Goff's framing, on an earlier Energy Capital episode, that demand for load is infinite",
+      "speaker": "Caitlin Smith",
+      "at": "p0008"
+    },
+    {
+      "topic": "Reliance on headline queue figures",
+      "position": "Totals in the hundreds of gigawatts will not happen this decade, and the industry should be more realistic in the numbers it publishes.",
+      "against": "The practice, including by other utilities, of forwarding entire lists and quoting the 400-plus GW total",
+      "speaker": "Jason Ryan",
+      "at": "p0033"
+    },
+    {
+      "topic": "Scope of the 75 MW batch threshold",
+      "position": "Loads of 75 to 100 MW are not what created the need for batching, so the cutoff should be debated and may need stratification or raising.",
+      "against": "The Batch Zero design that scoops up everything over 75 MW, and the more common view, reported by Rhodes, that the cutoff should fall",
+      "speaker": "Jason Ryan",
+      "at": "p0074"
+    },
+    {
+      "topic": "Annual batch cadence",
+      "position": "A once-a-year batch will not fit non-data center business plans, particularly expansions at existing sites.",
+      "against": "A batch process run no more often than yearly",
+      "speaker": "Jason Ryan",
+      "at": "p0074"
+    }
+  ],
+  "concepts": [
+    "Batch Zero",
+    "Batch Study",
+    "Large Load",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Controllable Load Resource",
+    "Non-Firm Load Service",
+    "Texas Senate Bill 6",
+    "Speed to Power",
+    "Large Load Loss Event",
+    "Regional Transmission Planning",
+    "Interruptible Transportation",
+    "Bottom-Up Load Forecast",
+    "Behind-the-Meter Generation",
+    "Co-Location",
+    "Data Center",
+    "Network Upgrade"
+  ],
+  "new_concepts": [
+    {
+      "name": "Private Use Network",
+      "definition": "An arrangement in ERCOT where load and generation sit together behind a grid connection, using on-site generation for the process and sometimes selling surplus to the grid.",
+      "aliases": ["PUN"]
+    },
+    {
+      "name": "Withdrawal-Limited Private Use Network",
+      "definition": "An ERCOT program repurposing the private use network so that a large load with co-sited generation limits its grid withdrawals, fitting more load onto the current grid.",
+      "aliases": ["WL-PUN"]
+    },
+    {
+      "name": "Provisional Controllable Load Resource",
+      "definition": "An ERCOT construct in which a large load holds some firm service, may draw above it when the grid allows, and can be curtailed back down to its firm level.",
+      "aliases": ["PCLR"]
+    },
+    {
+      "name": "Batch Threshold Bunching",
+      "definition": "Projects sizing just under a size cutoff to avoid a slower process, as with 74.9 MW loads under ERCOT's 75 MW batch rule or 9.9 MW generators.",
+      "aliases": ["74.9 MW load"]
+    }
+  ],
+  "entities": [
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "CenterPoint Energy", "kind": "company" },
+    { "name": "Jupiter Power", "kind": "company" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Batch Zero", "kind": "event" },
+    { "name": "Caitlin Smith", "kind": "person" },
+    { "name": "Jason Ryan", "kind": "person" },
+    { "name": "Joshua Rhodes", "kind": "person" },
+    { "name": "Eric Goff", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast episode with Eric Goff on Batch Zero",
+      "author": "Energy Capital Podcast",
+      "at": "p0007"
+    },
+    {
+      "kind": "podcast",
+      "title": "Batch Zero, Explained with Tiffany Wu",
+      "author": "Energy Capital Podcast",
+      "at": "p0007"
+    },
+    {
+      "kind": "podcast",
+      "title": "Energy Capital Podcast interview with Pablo Vegas",
+      "author": "Energy Capital Podcast",
+      "at": "p0023"
+    },
+    {
+      "kind": "other",
+      "title": "PGRR145, Batch Zero Process for Large Load Interconnections",
+      "author": "ERCOT",
+      "at": "p0015"
+    }
+  ],
+  "open_questions": [
+    "How much of the roughly 445 GW will meet the development and financial security criteria, and how many projects will drop out if allocated less than they requested?",
+    "Is 75 MW the right cutoff for entering a batch, and should there be a stratified process for mid-sized manufacturing load?",
+    "How often can ERCOT run a batch after Batch Zero, and can it move to twice a year?",
+    "What will the timeline for Batch One be, and when can a customer in it expect power?",
+    "What testing is enough for a utility to rely on a PCLR dropping to its firm level in every scenario?",
+    "Which parts of Batch Zero are permanent and which are triage once the Texas Legislature returns in 2027?",
+    "How should the system be designed for sudden trips as single loads reach multiple gigawatts?",
+    "Can a process exist that lets critical projects skip the batch without undermining it?"
+  ]
+}

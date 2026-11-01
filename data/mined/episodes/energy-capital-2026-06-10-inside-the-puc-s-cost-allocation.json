@@ -1,0 +1,758 @@
+{
+  "episode_id": "energy-capital-2026-06-10-inside-the-puc-s-cost-allocation",
+  "one_liner": "Texas's fight has moved to who pays for large loads, and the PUC chair's answer is costly entry gates, committed capacity through Batch Zero, and a 4CP replacement that limits cost shifting without killing peak response.",
+  "summary": "PUC of Texas Chairman Thomas Gleeson argues that the post-Uri reforms are essentially done and the question has become who pays for large loads. What is new is speed: hyperscalers want power in about 18 months, against three to five years for past large loads, and the transmission system has no spare capacity left. Over recent months, one load's interconnection study was being invalidated when another load arrived at nearly the same grid point. Projections are far above what will be built, and getting the number right matters twice: overbuilt transmission falls on residential and small commercial customers, while real load should lift forward prices enough to draw gas generation. SB6 and Batch Zero respond with gates of credit and site control, a $50,000/MW financial threshold, firm capacity for a base bucket on the requested ramp, and a studied bucket tied to a maximum six-year transmission plan. Gleeson then turns to reliability. Ride-through rules aim to stop one facility's trip from cascading, though ERCOT's jurisdiction is contested. The new standard measures outage duration, frequency and magnitude, and any remedy must pass a cost-benefit test. He prefers using batch megawatts rather than historical look-back in the load forecast behind it, since the 2029 answer differs greatly between 410 GW and 150 GW. He insists demand counts as much as supply, calling ADER proven and worth scaling, praising the NRG thermostat VPP as proof of concept, and committing to a rulemaking on standardized DER interconnection. The hardest item is the December rule on 4CP. Moving to 12CP with a minimum demand ratchet would stop customers avoiding most transmission cost by curtailing at a few peaks, but a floor set too high would remove the peak response the grid still values. Options include weighting months, sliding scales by size, and separating electronic loads from traditional industry. He closes worried about how all these changes interact.",
+  "why_it_matters": "This is the regulator writing the rules describing his own priors before the December 2026 transmission cost allocation decision: a preference for batch-based load forecasts, openness to weighted peaks and size-graduated minimum demand, and an emerging view that electronic loads may be regulated separately from traditional industry. Anyone modelling ERCOT large-load economics, 4CP avoidance value, forward prices or DER aggregation should read these as signals of direction, not as final rules, and should check the adopted outcomes against them.",
+  "signal": 4,
+  "pillars": [
+    "regulation-institutions",
+    "transmission-interconnection",
+    "demand-load-growth",
+    "reliability-resilience",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Thomas Gleeson",
+      "role": "Chairman",
+      "org": "Public Utility Commission of Texas"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0003",
+      "title": "From Uri reform to implementation",
+      "summary": "Gleeson says the post-Uri reforms are largely implemented and the debate has moved to large loads and who pays. Speed is what is different, with hyperscalers asking for power in 18 months. His priorities are cost allocation and the right resource mix, including more 24/7 gas."
+    },
+    {
+      "at": "p0010",
+      "title": "The core problem: no spare capacity and speculative load",
+      "summary": "Excess transmission capacity has run out, so a later load could invalidate an earlier load's study. Projections far exceed what will come. Knowing what is real avoids overbuilding and lets forward prices signal generation. Gates of credit and site control are meant to separate real projects."
+    },
+    {
+      "at": "p0021",
+      "title": "SB6 and ERCOT's Batch Zero",
+      "summary": "SB6 sets guardrails for bringing large loads on in a managed way. Batch Zero commits capacity for the first time, at $50,000/MW, split into a base bucket served on the requested ramp and a studied bucket tied to a transmission build-out of at most six years."
+    },
+    {
+      "at": "p0035",
+      "title": "Ride-through, performance standards and real flexibility",
+      "summary": "ERCOT's board approved a large-load ride-through action, now going to the PUC, with jurisdiction possibly litigated. Gleeson favors a policy goal with stakeholder-built compliance that allows for differences between sites, and says flexibility must be incented because scarcity arises in only about 1% of the time."
+    },
+    {
+      "at": "p0045",
+      "title": "The reliability standard and load assumptions",
+      "summary": "The new standard has three prongs: duration, frequency and magnitude. Any shortfall is addressed through incentives subject to a cost-benefit test. The answer depends on the 2029 load assumption, and Gleeson prefers a forecast based on batch megawatts. He says reliability is not only a supply-side problem."
+    },
+    {
+      "at": "p0054",
+      "title": "ADER, virtual power plants and DER interconnection",
+      "summary": "Gleeson says the ADER pilot showed the juice is worth the squeeze and he needs nothing further to move past the pilot. NRG's thermostat VPP is proof of concept. Localized resources also avoid transmission. He commits to a future PUC rulemaking to standardize DER interconnection."
+    },
+    {
+      "at": "p0065",
+      "title": "Backup power package and resilience versus reliability",
+      "summary": "The $1.8 billion Texas Energy Fund program gives critical facilities backup power, and proved harder to implement than expected. Gleeson separates system reliability from local resilience, and treats grid export from these assets as out of scope for the first iteration."
+    },
+    {
+      "at": "p0072",
+      "title": "From 4CP to 12CP and minimum demand",
+      "summary": "4CP allocates transmission cost by a customer's use at the June to September peaks. SB6 requires new rules by year end. The proposal is 12CP plus a minimum demand ratchet. The debate is how to preserve peak response while stopping cost shifts, including weights, size scales and load-type differentiation."
+    },
+    {
+      "at": "p0088",
+      "title": "Taking a breath before 2027",
+      "summary": "Gleeson says what keeps him up is not knowing how all the policy changes interact, and hopes to pause and assess them going into the 2027 legislative session. He expects Texas's work to be copied elsewhere."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PUC Chairman Gleeson says the Winter Storm Uri reforms are mostly implemented and Texas's central grid question has shifted to how large loads connect and who pays for them.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0004",
+      "quote": "the conversation has definitely now shifted to large loads, data centers, hyperscalers",
+      "concepts": ["Large Load", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Hyperscalers sometimes want full power within 18 months, while large loads historically took three to five years to need their power, which compresses Texas regulators' decision time.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0006",
+      "quote": "these companies want power sometimes within eighteen months to be fully operational",
+      "concepts": ["Hyperscale Data Center", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson calls solar and batteries helpful for prices and for ERCOT's two winter peaks and summer afternoon peak, but reports a growing concern that Texas needs more 24/7 baseload generation, mainly gas.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0008",
+      "quote": "there’s a growing concern that we need more what we would consider baseload twenty four by seven generation",
+      "concepts": ["Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's transmission system has run out of spare capacity for large loads, so in the six to eight months before this interview a load's interconnection study could be invalidated when another load arrived at about the same grid point.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0011",
+      "quote": "another load would come in behind them at relatively the same point on the grid, thereby invalidating their approval",
+      "concepts": ["Large Load Interconnection", "Load Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "Overstated large-load forecasts carry a ratepayer risk: if transmission is built and the loads do not arrive, the cost most likely falls on residential and small commercial customers.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0015",
+      "quote": "most likely those costs will be borne by residential and small commercial businesses",
+      "concepts": ["Speculative Load", "Stranded Cost", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson's generation-signal logic is that real load should raise ERCOT forward wholesale prices, and those forward prices should in turn be the incentive for new gas and other generation to locate in the market.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0015",
+      "quote": "you will see an increase in what we would call wholesale electric prices, the forward markets for those prices",
+      "concepts": ["Forward Curve", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "To proceed in ERCOT, a large load must show two things: financial wherewithal, through credit it can put up, and site control.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0020",
+      "quote": "The second major key element of that is site control",
+      "concepts": ["Large Load Interconnection", "Speculative Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero is the first time ERCOT commits capacity to large-load projects, and its entry gate of $50,000 per megawatt is meant to screen out speculative projects.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0024",
+      "quote": "the financial gates in order to get into this process are really high, $50,000 per megawatt",
+      "concepts": ["Batch Study", "Speculative Load", "Texas Senate Bill 6"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero has two parts: base projects receive energy on their requested ramp schedule, while studied projects join the first process with a transmission plan of at most six years to reach full energization.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0032",
+      "quote": "there are two parts of batch zero, one that we’re calling kind of base",
+      "concepts": ["Batch Study", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batch Zero's results will be paired with ERCOT transmission planning, so a company that misses its desired ramp still knows transmission will be built for full deliverability within a maximum of six years.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0026",
+      "quote": "we will marry this up with our transmission planning process",
+      "concepts": ["Batch Study", "Regional Transmission Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson's test for Batch Zero is whether the megawatts it produces are actionable: the base bucket today, and the studied bucket with transmission upgrades over the following six years.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0032",
+      "quote": "we need to make sure that the number that gets out of batch zero is something that is actionable",
+      "concepts": ["Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's board approved a large-load ride-through action that now goes to the PUC, with ERCOT's jurisdiction to impose it contested and possibly headed to litigation.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0036",
+      "quote": "there have been some issues brought up around the jurisdiction",
+      "concepts": ["Load Ride-Through", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "The ride-through policy goal is that a single large facility tripping offline must not lead to a cascading blackout, because one such load's failure now causes a far larger problem than loads did before.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0036",
+      "quote": "one of these facilities tripping offline does not lead to a cascading blackout on the system",
+      "concepts": ["Load Ride-Through", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson names three components of the large-load solution: building transmission, loads bringing their own generation, and load flexibility. He notes that what flexibility means varies from facility to facility.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0044",
+      "quote": "what flexibility means is maybe not always the exact same facility to facility",
+      "concepts": ["Load Flexibility", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gleeson says about 99% of the time ERCOT has plenty of capacity online, so flexibility is valuable for the rare hours of stress. The figure is his conversational estimate, not a published statistic.",
+      "kind": "number",
+      "speaker": "Thomas Gleeson",
+      "at": "p0044",
+      "quote": "99% of the time, the grid has plenty of capacity online",
+      "concepts": ["Load Flexibility", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas's reliability standard replaces an informal reserve target with a three-part measure of an outage: how long it lasts, how often it happens in a year, and its magnitude in megawatts taken offline.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0046",
+      "quote": "We’ve adopted a three-prong approach",
+      "concepts": ["Resource Adequacy", "Reliability Standard Assessment"],
+      "confidence": "high"
+    },
+    {
+      "text": "If ERCOT falls short of the reliability standard, the commission can use incentives for generation or for flexibility of existing and future loads, but Gleeson says any change must have benefits that outweigh its costs.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0047",
+      "quote": "We have to ensure that the benefits outweigh the costs",
+      "concepts": ["Reliability Standard Assessment", "Resource Adequacy"],
+      "confidence": "high"
+    },
+    {
+      "text": "The reliability standard's result depends heavily on the 2029 load assumption, since solving for a system of 410 GW is different from solving for 150 GW.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0049",
+      "quote": "it’s very important to understand what the real load number is going to be in 2029",
+      "concepts": ["Long-Term Load Forecast", "Load Adjustment", "Reliability Standard Assessment"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT has two load forecast adjustments out for comment, one using a historical look-back at how much load came on in a year and one using the megawatts admitted to the batch. Gleeson currently prefers the batch method because those projects have transmission plans.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0049",
+      "quote": "The other, which I would give preference to right now",
+      "concepts": ["Load Adjustment", "Long-Term Load Forecast", "Batch Study"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson argues reliability must be approached from both sides because a megawatt not consumed is worth as much as a megawatt generated.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0051",
+      "quote": "the megawatt we don’t use is just as important as the megawatt that we generate",
+      "concepts": ["Demand Response", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gleeson says the ADER pilot has proven successful, he needs nothing more before it moves beyond pilot status, and the open question is how to scale it.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0064",
+      "quote": "There’s nothing that I’m looking for",
+      "concepts": ["Aggregate Distributed Energy Resource", "DER Aggregation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson cites a limit on supply-side solutions: new dispatchable generation cannot be the only answer because it is uncertain that prices can reach the level needed to incent it.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0055",
+      "quote": "we don’t know if we can get prices to a point",
+      "concepts": ["Aggregate Distributed Energy Resource", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Localized generation and demand response deliver two benefits at once: they add megawatts to the grid and they reduce costs by reducing the need for new transmission.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0060",
+      "quote": "it alleviates the need for transmission to be built",
+      "concepts": ["Distributed Energy Resource", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gleeson has committed that, once other issues are in motion, the PUC will address inconsistent DER interconnection between and within Texas utilities, and says PUC rulemaking is the right venue.",
+      "kind": "forecast",
+      "speaker": "Thomas Gleeson",
+      "at": "p0062",
+      "quote": "the right venue to do that is through PUC rulemaking",
+      "concepts": ["Distributed Energy Resource", "Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas allocated $1.8 billion in the Texas Energy Fund for backup power at critical facilities. Gleeson expected it to be the easiest program to implement and says it proved not to be.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0066",
+      "quote": "the state allocated $1.8 billion in the Texas Energy Fund",
+      "concepts": ["Texas Energy Fund", "Grid Resilience"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson defines reliability as the system working at the highest level and resilience as critical facilities, such as wastewater plants, keeping power through local outages caused by events like Uri or Hurricane Beryl.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0069",
+      "quote": "a facility like that continues to have power even if there are localized outages",
+      "concepts": ["Grid Resilience"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under 4CP, a large Texas customer's transmission cost is allocated by what that facility is using when the grid hits its highest usage in each of the summer months June, July, August and September.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0073",
+      "quote": "when the grid during the summer months, June, July, August, and September is at its highest usage",
+      "concepts": ["Four Coincident Peak", "Coincident Peak", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson says 4CP made sense in 2001 when reliability concern centered on gross peaks, but solar and batteries have made reliability at those summer gross peaks solid.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0073",
+      "quote": "Now, because of the proliferation really in batteries and solar",
+      "concepts": ["Four Coincident Peak", "Coincident Peak"],
+      "confidence": "medium"
+    },
+    {
+      "text": "When a large customer curtails at the peaks and avoids transmission cost, the cost moves to industrial facilities that cannot reduce at those times or to residential and small business customers, which Gleeson says conflicts with cost causation.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0073",
+      "quote": "other industrial facilities that cannot reduce their usage at those times",
+      "concepts": ["Four Coincident Peak", "Cost Causation", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "SB6 requires the PUC to pass rules by the end of 2026 on moving away from 4CP. The published proposal moves to a 12CP model and includes a minimum demand ratchet so customers cannot avoid all or most of their transmission costs.",
+      "kind": "fact",
+      "speaker": "Thomas Gleeson",
+      "at": "p0074",
+      "quote": "moving from a 4 CP to a 12 CP model and other things, such as a minimum demand ratchet",
+      "concepts": ["Texas Senate Bill 6", "Four Coincident Peak", "Minimum Billing Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "The 12CP design is not settled: the current proposal uses a peak in each month, but Gleeson says the 12 peaks could float across summer and winter months, and could be weighted rather than each being one twelfth of the total.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0078",
+      "quote": "They don’t have to all be say one twelfth of the total",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "A minimum demand charge can cancel the peak response: in the host's example, a data center contracting 80 MW with a 100% minimum has no incentive to drop to 60 MW when the grid needs it. Gleeson agrees that the design must balance this against cost shifting.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "p0081",
+      "quote": "you contract 80 megawatts and there’s a minimum demand charge of a hundred percent",
+      "concepts": ["Minimum Billing Demand", "Four Coincident Peak", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson floats a graduated scale based on customer size, and other ways of allocating costs across the year, as options to limit disincentives to peak response.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0082",
+      "quote": "you could have a graduating scale based on size",
+      "concepts": ["Minimum Billing Demand", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gleeson says it is time to discuss separate policies for electronic large loads and traditional industry, since a Bitcoin miner, a hyperscaler and a steel mill or chemical plant behave differently, while rules historically used only load size.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0085",
+      "quote": "a Bitcoin miner is different from a hyperscaler, is different from a steel mill or a chemical plant",
+      "concepts": ["Large Load", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Usage graphs show load falling on days companies expect to be 4CP days. The forecasting risk sits with the private companies chasing the interval, while the grid gets the reduction.",
+      "kind": "mechanism",
+      "speaker": "Thomas Gleeson",
+      "at": "p0087",
+      "quote": "the risk again is on the private company, not on the citizens",
+      "concepts": ["Four Coincident Peak", "Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gleeson says what most worries him is not knowing how the many policy changes of the past five years interact, including whether one decision counteracts the positive effect of another.",
+      "kind": "opinion",
+      "speaker": "Thomas Gleeson",
+      "at": "p0089",
+      "quote": "I just don’t know what the interplay between all the changes is",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time hyperscalers want to be fully operational",
+      "value": "18",
+      "unit": "months",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0006"
+    },
+    {
+      "metric": "Historical time for large loads to need their power",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0006"
+    },
+    {
+      "metric": "Period during which large-load studies were being invalidated by later loads",
+      "value": "6 to 8",
+      "unit": "months before the interview",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0011"
+    },
+    {
+      "metric": "Batch Zero financial gate",
+      "value": "50,000",
+      "unit": "$/MW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0024"
+    },
+    {
+      "metric": "Maximum transmission build-out period for full deliverability in the batch process",
+      "value": "6",
+      "unit": "years",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0030"
+    },
+    {
+      "metric": "Share of time the grid has plenty of capacity online (conversational estimate)",
+      "value": "99",
+      "unit": "%",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0044"
+    },
+    {
+      "metric": "High 2029 load figure discussed for the reliability standard",
+      "value": "410",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0049"
+    },
+    {
+      "metric": "Illustrative lower 2029 load figure for the reliability standard",
+      "value": "150",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0049"
+    },
+    {
+      "metric": "NRG and Renew Home thermostat VPP target, as the companies say per the host",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "p0057"
+    },
+    {
+      "metric": "Texas Energy Fund allocation for backup power",
+      "value": "1.8",
+      "unit": "$ billion",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Thomas Gleeson",
+      "at": "p0066"
+    },
+    {
+      "metric": "Coincident peaks in the current transmission allocation",
+      "value": "4",
+      "unit": "summer monthly peaks (June to September)",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0073"
+    },
+    {
+      "metric": "Year 4CP was described as making sense",
+      "value": "2001",
+      "unit": null,
+      "as_of": "2001",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0073"
+    },
+    {
+      "metric": "Coincident peaks in the proposed allocation",
+      "value": "12",
+      "unit": "peaks, one per month in the current proposal",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0078"
+    },
+    {
+      "metric": "Default weight of each peak if the 12 are equal",
+      "value": "1/12",
+      "unit": "share of the total",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Thomas Gleeson",
+      "at": "p0078"
+    },
+    {
+      "metric": "Hypothetical data center contract in the minimum demand example",
+      "value": "80",
+      "unit": "MW contracted, with a drop to 60 MW and a 100% minimum",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "p0081"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Coincident-peak allocation tension",
+      "explanation": "The same rule does two jobs that pull apart. Inputs are a customer's usage in MW at the system's peak intervals; 4CP uses June to September, the proposal uses 12 peaks, equally weighted at 1/12 or otherwise. Curtailing at peaks helps the grid, but done too often and too easily it moves the customer's transmission cost to others. So the design question is how much avoidance to permit, not whether to permit it.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0076"
+    },
+    {
+      "name": "Minimum demand as a floor on peak response",
+      "explanation": "As the interview's example implies, billed demand behaves like the larger of measured peak demand and a floor of contracted MW times a minimum percentage. At 80 MW contracted and a 100% minimum, dropping to 60 MW saves nothing because billed demand stays at 80 MW. Lowering the floor or scaling it by size restores the incentive but lets more cost shift to other customers.",
+      "speaker": "Matt Boms",
+      "at": "p0081"
+    },
+    {
+      "name": "Two-sided value of knowing what load is real",
+      "explanation": "A credible load number does two jobs. It sizes transmission without overbuilding, protecting small customers from stranded cost, and it validates the forward price signal that should attract generation. The same error therefore damages both cost allocation and resource adequacy.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0015"
+    },
+    {
+      "name": "Skin in the game as a load filter",
+      "explanation": "Instead of judging intent, require money and site control before committing capacity. A real project can post credit at $50,000/MW and a speculative one should leave. The regulator then commits capacity only to survivors, and iterates if the filter fails.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0024"
+    },
+    {
+      "name": "Three dimensions of outage tolerance",
+      "explanation": "Replace a single reserve margin target with an explicit statement of the outages society accepts: frequency per year, duration, and magnitude in MW shed. If modelled outcomes miss the standard, choose supply or demand incentives, subject to a cost-benefit test.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0046"
+    },
+    {
+      "name": "Set the goal, let stakeholders fit the compliance",
+      "explanation": "For heterogeneous facilities, regulators fix a policy outcome such as riding through events, then build a compliance framework with stakeholders that allows for differences between sites rather than prescribing one technical design.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0042"
+    },
+    {
+      "name": "Reliability versus resilience",
+      "explanation": "Reliability is a system-wide property: the switch works. Resilience is local: critical facilities such as wastewater plants stay up through outages the distribution utility must fix. They need different tools, so a backup power program can be justified even if the bulk grid is judged sound.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0069"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The PUC of Texas will adopt rules on moving away from 4CP by December 2026.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0078",
+      "quote": "between now and December when these rules finally get adopted",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "Not all of the large load in Texas projections will actually arrive, and much of it is speculative, so ERCOT's actual load will fall short of the projections.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0015",
+      "quote": "all of that load will not actually come here",
+      "deadline": "2029"
+    },
+    {
+      "text": "FERC will address large-load ride-through at a national level.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0036",
+      "quote": "FERC is going to tackle this as well at a national level",
+      "deadline": null
+    },
+    {
+      "text": "The transmission upgrades for Batch Zero studied projects will be completed within six years, possibly sooner.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0030",
+      "quote": "it’s a maximum of six years for full deliverability",
+      "deadline": null
+    },
+    {
+      "text": "The dispute over ERCOT's jurisdiction to require large-load ride-through may reach litigation.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0036",
+      "quote": "That’ll work its way through some type of litigation potentially",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Transmission cost avoidance under 4CP",
+      "position": "Large customers should not be able to avoid all or most of their transmission cost by curtailing at a few peaks, because cost causation requires them to pay for the transmission they need.",
+      "against": "The status quo in which large customers, and the industry predicting peaks for them, avoid transmission costs through 4CP.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0074"
+    },
+    {
+      "topic": "Value of 4CP despite its critics",
+      "position": "4CP may still be ERCOT's most effective tool for limiting peak load on a very hot summer day, and Gleeson agrees that it provides grid benefit with the risk on private companies.",
+      "against": "Criticism of 4CP as simply a cost-avoidance mechanism.",
+      "speaker": "Matt Boms",
+      "at": "p0086"
+    },
+    {
+      "topic": "Load forecast adjustment method",
+      "position": "Use the megawatts admitted to the batch rather than a historical look-back, because batch projects are real and carry a transmission plan, and this keeps ERCOT's planning processes consistent.",
+      "against": "ERCOT's alternative option of adjusting the load forecast by historical arrival of load.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0049"
+    },
+    {
+      "topic": "Reliability as a supply-side problem",
+      "position": "Demand-side solutions must be part of achieving reliability, not only new supply.",
+      "against": "The common tendency to think of reliability only as a supply-side problem.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0051"
+    },
+    {
+      "topic": "Backup assets providing grid value",
+      "position": "Export to the grid from backup assets is out of scope for now; the first iteration should focus on serving local need, with the question revisited long term.",
+      "against": "The host's suggestion that critical-facility backup assets could provide grid value.",
+      "speaker": "Thomas Gleeson",
+      "at": "p0071"
+    }
+  ],
+  "concepts": [
+    "Four Coincident Peak",
+    "Coincident Peak",
+    "Transmission Cost Allocation",
+    "Cost Causation",
+    "Cost Shifting",
+    "Minimum Billing Demand",
+    "Large Load",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Stranded Cost",
+    "Batch Study",
+    "Texas Senate Bill 6",
+    "Load Ride-Through",
+    "Large Load Loss Event",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Hyperscale Data Center",
+    "Long-Term Load Forecast",
+    "Load Adjustment",
+    "Reliability Standard Assessment",
+    "Resource Adequacy",
+    "Regional Transmission Planning",
+    "Forward Curve",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Aggregate Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Interconnection",
+    "Texas Energy Fund",
+    "Grid Resilience",
+    "Long-Duration Energy Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Batch Zero",
+      "definition": "ERCOT's first large-load batch study round, which commits firm capacity to projects that clear financial and site gates, split into a base bucket served on the requested ramp and a studied bucket tied to a transmission plan of up to six years.",
+      "aliases": ["ERCOT Batch Zero", "Batch 0"]
+    },
+    {
+      "name": "ERCOT Reliability Standard",
+      "definition": "The Texas reliability standard that defines acceptable outages by three measures, frequency, duration and magnitude, in place of an informal reserve target, with any shortfall addressed through measures passing a cost-benefit test.",
+      "aliases": ["Texas reliability standard", "PUCT reliability standard"]
+    },
+    {
+      "name": "Electronic Large Load",
+      "definition": "A large load served through power electronics, such as a hyperscale data center or Bitcoin miner, whose behavior differs from traditional industrial facilities and may warrant separate policy.",
+      "aliases": ["electronic large loads", "large electronic load"]
+    }
+  ],
+  "entities": [
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Texas Advanced Energy Business Alliance", "kind": "organization" },
+    { "name": "NRG", "kind": "company" },
+    { "name": "Renew Home", "kind": "company" },
+    { "name": "Thomas Gleeson", "kind": "person" },
+    { "name": "Matt Boms", "kind": "person" },
+    { "name": "Bill Flores", "kind": "person" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Winter Storm Uri", "kind": "event" },
+    { "name": "Hurricane Beryl", "kind": "event" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Earlier Energy Capital Podcast interview with Thomas Gleeson",
+      "author": null,
+      "at": "p0014"
+    },
+    {
+      "kind": "other",
+      "title": "PUC of Texas proposal for publication on replacing 4CP with 12CP and a minimum demand ratchet",
+      "author": "Public Utility Commission of Texas",
+      "at": "p0074"
+    },
+    {
+      "kind": "other",
+      "title": "ERCOT load forecast adjustment options out for comment",
+      "author": "ERCOT",
+      "at": "p0049"
+    },
+    {
+      "kind": "other",
+      "title": "ERCOT large-load ride-through action approved by the board",
+      "author": "ERCOT",
+      "at": "p0036"
+    },
+    {
+      "kind": "other",
+      "title": "ADER pilot project",
+      "author": null,
+      "at": "p0054"
+    }
+  ],
+  "open_questions": [
+    "How should 12 coincident peaks be selected and weighted so peak response survives while cost shifting to other customer classes falls?",
+    "What minimum demand percentage, and what size-based scale, balances keeping large customers on the hook against keeping an incentive to curtail?",
+    "Gleeson says reliability at summer gross peaks is solid, yet also says 4CP response gives the grid a lot of benefit. How much is that response actually worth now?",
+    "Will $50,000/MW and site control really separate real from speculative load, and what will ERCOT change if they do not?",
+    "Should electronic large loads get different rules from traditional industry, and in which policy areas?",
+    "Does ERCOT have jurisdiction to impose ride-through requirements on large loads?",
+    "How will ADER be scaled after the pilot, and which incentives will drive aggregation?",
+    "Will the many reform decisions made since Uri counteract one another?",
+    "Could critical-facility backup assets funded by the Texas Energy Fund later provide power back to the grid?"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "episode_id": "cob-tuesday-2026-08-12-we-are-morally-obligated-to-lean",
+  "one_liner": "A cybersecurity CEO argues enterprises must adopt AI inside a governed platform now, while the only real energy content is a short Q2 earnings recap.",
+  "summary": "The episode opens with Mike Bradley's market recap. The 10-year Treasury sat near 4.7% ahead of CPI and PPI, oil rose about $5 in a week to around $83 per barrel on doubts about an Iran deal, and the energy sector gained about 5%. His second-quarter themes were recovering US oil services pricing, unchanged E&P spending restraint, blowout refiner earnings at what he thinks are near-peak margins, and utility calls dominated by PJM volatility, the ERCOT batch process and Governor Abbott's stance on data centers. The rest belongs to Mike Fey of Island, who sells an enterprise browser and is therefore an interested party. He says security should be designed in rather than bolted on, so that knowledge workers and AI agents can move quickly inside a framework. He calls first-year AI ROI an unrealistic expectation and adds a rollout problem: accountants were not hired to be technologists, so companies need a controlled way to publish what employees build. He argues the valuable asset is the context fed to a model rather than the work product, and that data lineage matters once agents call other agents. Sovereign requirements, he predicts, will multiply because they bring data centers and investment to the countries imposing them. He describes self-funding adoption, where stack removals pay for each next step, and crawl-walk-run staging with 90% of companies still crawling. He rejects mass-unemployment fears, since his engineers rose even with over 90% of code written by AI, and rejects waiting, since a leader's head start compounds. He closes by saying leaders owe employees AI skills so that they remain employable.",
+  "why_it_matters": "For someone following energy markets the durable content is thin: a dated read of Q2 2026 earnings themes, including Bradley's view that refiners should hold cash at peak margins and that PJM and ERCOT large-load processes dominated utility calls. Fey's point that sovereign AI rules pull data centers into each jurisdiction bears on where load growth lands outside the US, but it is a vendor's unquantified argument.",
+  "signal": 1,
+  "pillars": ["oil-refined-products", "demand-load-growth", "data-analytics"],
+  "guests": [
+    { "name": "Mike Fey", "role": "Co-Founder and CEO", "org": "Island" }
+  ],
+  "sections": [
+    { "at": "00:00:11", "title": "Market recap and Q2 energy earnings themes", "summary": "Mike Bradley covers rates, Intel's $20 billion equity raise, oil near $83 on Iran deal skepticism, and earnings themes across oil services, E&Ps, majors, refiners, midstream and utilities." },
+    { "at": "00:05:56", "title": "Fey's background and Island's founding premise", "summary": "Fey traces his path through McAfee, Intel, Blue Coat and Symantec, and frames Island as security by design for the knowledge worker rather than security as the department of no." },
+    { "at": "00:12:01", "title": "From contractor browser to network and stack replacement", "summary": "Island began with third-party access, then moved into endpoint-driven networking and displacing Citrix and VDI, and claims about half the security stack can be removed." },
+    { "at": "00:15:14", "title": "Why enterprise AI ROI is not showing up", "summary": "Deborah Byers raises stalled pilots. Fey blames unrealistic first-year expectations and missing rollout paths, and argues for a governed landing pad and matching models to tasks." },
+    { "at": "00:20:16", "title": "Sovereign AI and the value of context", "summary": "Fey says hybrid sovereign and cloud AI is inevitable, that national rules will spread for GDP reasons, and that the context feeding a model is the real intellectual property." },
+    { "at": "00:28:17", "title": "Data lineage and agents calling agents", "summary": "Fey explains why the link between an ask and a requester breaks down across chains of agents, and why write permissions must be set for the end user." },
+    { "at": "00:32:40", "title": "Self-funding adoption and the M&A use case", "summary": "Fey's tactically strategic approach funds each step from stack savings, and treats an acquired company like a contractor to share IT on day one." },
+    { "at": "00:36:30", "title": "What boards should ask", "summary": "Fey says boards should ask how much code AI writes, demand one area of excellence that can be replicated, and that directors should personally build an agent." },
+    { "at": "00:42:22", "title": "Jobs and the scale-up path", "summary": "Fey says competition keeps engineering demand up despite AI-written code, and sets out crawl, walk and run, placing 90% of companies in the crawl stage." },
+    { "at": "00:51:24", "title": "Why waiting loses, and laggards that transformed", "summary": "Fey argues that a shakeout leader cannot be caught from behind, and cites a mid-tier BPO that cannibalized its own business and M&A-heavy firms now integrating faster." },
+    { "at": "00:58:30", "title": "The moral obligation to adopt AI", "summary": "Fey tells leaders that failing to bring employees into AI builds an antiquated workforce, and makes adoption a duty of care rather than a competitive slogan." }
+  ],
+  "claims": [
+    {
+      "text": "Oil rose about $5 in the week of August 10, 2026 to around $83 per barrel, which Mike Bradley attributed largely to skepticism about an Iran deal.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:02:20",
+      "quote": "we're up to around $83 per barrel",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "After Q2 2026 earnings, Bradley saw oil services with tailwinds in offshore, international and North America going into 2027, a combination he said had not appeared for some time, with the Middle East the exception.",
+      "kind": "opinion",
+      "speaker": "Mike Bradley",
+      "at": "00:03:20",
+      "quote": "tailwinds on the offshore international and North America going into 2027",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "On Q2 2026 calls, E&Ps repeated the prior quarter's message of holding second-half spending under control and returning as much cash as possible.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:03:40",
+      "quote": "We're going to keep our second half spending under control",
+      "concepts": ["Capital Discipline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Surfactant chemicals used to improve oil productivity came up repeatedly on Q2 2026 E&P calls, and Bradley expected more discussion in future quarters.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:03:55",
+      "quote": "this uh chemicals surfactants",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Refiners were the standout of Q2 2026 oil-sector earnings, with Bradley calling results blowouts while the market debated how long elevated margins would last.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:04:15",
+      "quote": "our refining margins are going to stay elevated",
+      "concepts": ["Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bradley judged refiners to be near peak margins in August 2026, likely good for another couple of quarters, and argued that holding cash on the balance sheet was a reasonable countercyclical choice over buybacks at elevated share prices.",
+      "kind": "opinion",
+      "speaker": "Mike Bradley",
+      "at": "00:04:40",
+      "quote": "we're probably at peak type margins",
+      "concepts": ["Crack Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bradley said that President Trump publicly criticized Chevron and Exxon in early August 2026 for making excessive profits.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:04:10",
+      "quote": "Trump obviously last week went after Chevron and Exxon for making excessive profits",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Midstream Q2 2026 calls were steady, and much of the project discussion concerned natural gas and power.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:05:10",
+      "quote": "related to natural gas and power",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bradley said the two recurring topics on Q2 2026 electric utility calls were PJM volatility and Texas large-load issues, namely the ERCOT batch process and what he described as a pause by Governor Abbott on new data center development.",
+      "kind": "fact",
+      "speaker": "Mike Bradley",
+      "at": "00:05:30",
+      "quote": "basically a pause on new data center development",
+      "concepts": ["Batch Study", "Abbott Data Center Audit"],
+      "confidence": "low"
+    },
+    {
+      "text": "Fey predicts that national AI data-residency laws will proliferate because they are good for domestic economies: restricting a model's location brings data centers, developers and investment into that country, whereas allowing EU-wide or US hosting does not.",
+      "kind": "mechanism",
+      "speaker": "Mike Fey",
+      "at": "00:22:30",
+      "quote": "There's data centers coming to Italy",
+      "concepts": ["Sovereign AI"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fey said on-premises or self-controlled AI was absent from enterprise thinking six months earlier, and that cost structures and open-weight models have since persuaded customers that one approach will not fit all.",
+      "kind": "opinion",
+      "speaker": "Mike Fey",
+      "at": "00:21:23",
+      "quote": "one size will never fit all",
+      "concepts": ["Sovereign AI"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fey argues that expecting first-year enterprise ROI from a new technology is unrealistic, because no technology executive would promise it for any other major revolution.",
+      "kind": "opinion",
+      "speaker": "Mike Fey",
+      "at": "00:17:16",
+      "quote": "There is not a tech executive in the world that would say first year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "In AI the input context matters more than the output, Fey argues, because anyone given the same context and supporting data can replicate the work product, so that context is the intellectual property to protect.",
+      "kind": "opinion",
+      "speaker": "Mike Fey",
+      "at": "00:26:30",
+      "quote": "the supporting cast is way more important",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fey's reproducibility test for an AI model is to delete it, reapply the same context and ask the same question; a different answer reveals influence you did not know about, such as internet access, other users or accumulated state.",
+      "kind": "mechanism",
+      "speaker": "Mike Fey",
+      "at": "00:27:20",
+      "quote": "you blow it up, you reapply the context, and you ask it the question again",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "When agents call other agents, the chain explaining why sensitive data was accessed can run six or seven agents deep, so the direct link between a request and a requester disappears unless it is instrumented.",
+      "kind": "mechanism",
+      "speaker": "Mike Fey",
+      "at": "00:29:20",
+      "quote": "could be six or seven agents in a row deep",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fey's Island says more than 90% of its code is developed by AI while it employs more engineers than before AI, because competitors speed up equally and his need to push rises.",
+      "kind": "number",
+      "speaker": "Mike Fey",
+      "at": "00:42:30",
+      "quote": "I have more engineers today than before we knew about AI",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fey estimates that 90% of companies are in the crawl stage of AI adoption, meaning they are still gaining visibility into their environment; this is his unsourced judgment as a vendor.",
+      "kind": "number",
+      "speaker": "Mike Fey",
+      "at": "00:47:10",
+      "quote": "90% of the companies are in the crawl stage",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Fey says Island's largest retail customer, with about a million users, expects to scale its network to about 500 million users because it plans for a couple hundred agents per person, although 500 million implies closer to 500 per person.",
+      "kind": "number",
+      "speaker": "Mike Fey",
+      "at": "00:50:13",
+      "quote": "we got to scale this network to probably 500 million users",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Fey claims Island can remove about half of a customer's security stack and has delivered 100% annual growth since founding; both are self-reported vendor figures.",
+      "kind": "number",
+      "speaker": "Mike Fey",
+      "at": "00:14:30",
+      "quote": "probably 50% of the security stack can go away",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Fey singles out energy as the industry most needing to understand data at scale, arguing that handling its interconnected information better will be a fundamental differentiator; he is pitching to that industry.",
+      "kind": "opinion",
+      "speaker": "Mike Fey",
+      "at": "00:40:30",
+      "quote": "If there is any industry that needs to understand data at scale, it's the energy industry",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "10-year US Treasury yield", "value": "about 4.7", "unit": "%", "as_of": "2026-08-12", "region": "US", "speaker": "Mike Bradley", "at": "00:01:10" },
+    { "metric": "Crude oil price", "value": "about 83", "unit": "$/bbl", "as_of": "2026-08-12", "region": "US", "speaker": "Mike Bradley", "at": "00:02:20" },
+    { "metric": "Weekly rise in crude oil price", "value": "about 5", "unit": "$/bbl", "as_of": "2026-08-12", "region": "US", "speaker": "Mike Bradley", "at": "00:02:20" },
+    { "metric": "Weekly gain in the energy equity sector", "value": "about 5", "unit": "%", "as_of": "2026-08-12", "region": "US", "speaker": "Mike Bradley", "at": "00:02:55" },
+    { "metric": "Intel equity offering for capital expenditures", "value": "20", "unit": "$ billion", "as_of": "2026-08", "region": "US", "speaker": "Mike Bradley", "at": "00:02:00" },
+    { "metric": "Orders received for the Intel equity offering", "value": "100", "unit": "$ billion", "as_of": "2026-08", "region": "US", "speaker": "Mike Bradley", "at": "00:02:00" },
+    { "metric": "Share of Island's code developed by AI", "value": "90+", "unit": "%", "as_of": "2026-08", "region": null, "speaker": "Mike Fey", "at": "00:42:30" },
+    { "metric": "Companies in the crawl stage of AI adoption (Fey's estimate)", "value": "90", "unit": "%", "as_of": "2026-08", "region": null, "speaker": "Mike Fey", "at": "00:47:10" },
+    { "metric": "Network users planned by Island's largest retail customer", "value": "500 million, up from 1 million", "unit": "users", "as_of": "2026-08", "region": null, "speaker": "Mike Fey", "at": "00:50:13" }
+  ],
+  "mental_models": [
+    {
+      "name": "Tactically strategic, self-funding adoption",
+      "explanation": "Capital is already committed, so sequence five or six tactical removals from the existing stack, each saving money that pays for the next step, until the platform is in place for a strategic rollout.",
+      "speaker": "Mike Fey",
+      "at": "00:33:00"
+    },
+    {
+      "name": "Crawl, walk, run",
+      "explanation": "Staged AI adoption: crawl is visibility into how work is done, walk is deployment beside the user with security controls, and run follows on its own. Companies fixate on run while failing at the first two.",
+      "speaker": "Mike Fey",
+      "at": "00:46:30"
+    },
+    {
+      "name": "Democratization inside a framework",
+      "explanation": "Freedom to build needs a governed platform that decides what agents can see, write and modify, so non-technical users can focus on the task and leave the permissions to the environment.",
+      "speaker": "Mike Fey",
+      "at": "00:11:00"
+    },
+    {
+      "name": "Catching a sprinter from behind",
+      "explanation": "A leader in AI compounds its lead because it can deploy more agents faster, so a follower with equal ability cannot close a head start. This is the argument against waiting for the technology to shake out.",
+      "speaker": "Mike Fey",
+      "at": "00:53:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Fey expects national laws restricting where AI data and models may reside to multiply, forcing multinationals to meet many separate sovereign requirements.",
+      "speaker": "Mike Fey",
+      "at": "00:22:45",
+      "quote": "we should expect these laws to explode",
+      "deadline": null
+    },
+    {
+      "text": "Bradley expects refining margins to stay at near-peak levels for perhaps another couple of quarters from August 2026, with refiner share prices falling when margins do.",
+      "speaker": "Mike Bradley",
+      "at": "00:04:45",
+      "quote": "They probably can go another couple quarters",
+      "deadline": "2027-02"
+    },
+    {
+      "text": "Bradley expects PJM volatility, the ERCOT batch process and the Texas data center issue to recur on Q3 2026 utility earnings calls.",
+      "speaker": "Mike Bradley",
+      "at": "00:05:40",
+      "quote": "We're probably going to hear that on the third quarter calls",
+      "deadline": "2026-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Refiner capital allocation",
+      "position": "Holding free cash on the balance sheet beats buying back stock at elevated prices, because margins and share prices should fall together.",
+      "against": "The case for refiners repurchasing shares at peak-margin valuations",
+      "speaker": "Mike Bradley",
+      "at": "00:04:40"
+    },
+    {
+      "topic": "AI and mass unemployment",
+      "position": "Near-term job-loss claims are a little fear-mongering, because AI speeds competitors equally and strengthens workers, although some functions will eventually disappear.",
+      "against": "The view that mass AI adoption means mass unemployment",
+      "speaker": "Mike Fey",
+      "at": "00:43:10"
+    },
+    {
+      "topic": "Waiting for AI to settle",
+      "position": "Companies should build capability now, because a shakeout winner in their industry will be nearly impossible to catch.",
+      "against": "The view, raised by the COB Tuesday hosts as one they hear, that firms should let the market play out before writing checks",
+      "speaker": "Mike Fey",
+      "at": "00:52:50"
+    }
+  ],
+  "concepts": ["Capital Discipline", "Crack Spread", "Batch Study", "Abbott Data Center Audit"],
+  "new_concepts": [
+    {
+      "name": "Sovereign AI",
+      "definition": "AI models and compute run under an organization's or country's own control, often because data-residency rules require it, which can steer data center siting toward the jurisdiction imposing the rule.",
+      "aliases": ["sovereign compute", "sovereign AI requirement"]
+    }
+  ],
+  "entities": [
+    { "name": "Island", "kind": "company" },
+    { "name": "Mike Fey", "kind": "person" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Greg Abbott", "kind": "person" },
+    { "name": "Chevron", "kind": "company" },
+    { "name": "ExxonMobil", "kind": "company" },
+    { "name": "Intel", "kind": "company" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How long can the refining margins of mid-2026 persist, and will refiners keep the cash or buy back shares?",
+    "Will sovereign AI rules materially shift data center load toward individual countries, and at what scale?",
+    "Are surfactant programs a durable lever on oil productivity, given how often E&Ps raised them on Q2 2026 calls?"
+  ]
+}

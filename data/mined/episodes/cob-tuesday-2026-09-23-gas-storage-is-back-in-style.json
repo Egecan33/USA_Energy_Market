@@ -1,0 +1,727 @@
+{
+  "episode_id": "cob-tuesday-2026-09-23-gas-storage-is-back-in-style",
+  "one_liner": "Gas storage has moved from a seasonal spread trade to an operational insurance product for LNG terminals and gas plants, and the 2007-era overbuild that kept rates low is now used up.",
+  "summary": "Dave Marchese, CEO of the storage developer Caliche, explains why US gas storage went fifteen years with almost no new capacity and why that is ending. He starts with the physics: salt caverns are solution-mined over about 18 months, roughly 2,000 feet down, and salt at that depth behaves like glass, so a cavern can cycle within a state-set pressure range. He then explains the cost. Land, minerals, permits and water can take years, and lenders want long contracts with investment-grade customers before capital goes in, which means selling a fixed-price deal that starts three years out. History explains the gap. Cheap credit around 2007 financed lightly contracted projects at about 22 to 25 cents per Mcf per month. Then shale removed the need for storage, banks left trading and the forward curve flattened, so rates fell to the single digits. Caliche bought its two assets from Southern Company in 2022 on the view that LNG would change the value basis. A terminal's main worry is having nowhere to put 600,000 Mcf a day during a train outage, so storage is priced against the cost of a distressed sale, not against the seasonal spread. Terminals also use storage to manage daily swings in liquefaction. Gas plants balancing renewables need the reverse service, no-notice withdrawal, which pairs naturally with LNG injection, and that deliverability also serves winter heating. Term rates are now in the mid to high 20s, while greenfield projects need 35 to 40 cents, so expanding existing sites wins. Marchese expects data center gas demand to fall well short of the headlines and to reach storage through trading intermediaries. He also covers West Texas and Northeast geology, the Texas-Louisiana pipeline constraint, Clean Water Act 401 blocks and a tightening labor market.",
+  "why_it_matters": "It gives a developer's working account of how storage is now priced, from the rate units and the turn count to intrinsic, extrinsic and outage-avoidance value, along with real timelines and capex. For anyone tracking gas basis, LNG feedgas or gas-electric reliability, it explains why a terminal outage may no longer move Henry Hub as it once did, why contracted storage has become scarce, and why expansions at existing sites beat greenfield builds. The speaker sells this service, so demand claims should be read as a vendor's view, and his skepticism on data center gas demand runs against the interest of a storage owner, which makes it more interesting.",
+  "signal": 4,
+  "pillars": [
+    "natural-gas",
+    "storage-flexibility",
+    "project-finance-development",
+    "regulation-institutions",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Dave Marchese",
+      "role": "CEO",
+      "org": "Caliche"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:18",
+      "title": "Market recap",
+      "summary": "Mike Bradley reviews a calmer week: the 10-year Treasury back below 5%, WTI down from 103 to around 95 on the Saudi East-West pipeline restart, and AI fears fading ahead of the Trump-Xi meeting."
+    },
+    {
+      "at": "00:05:53",
+      "title": "The Caliche platform",
+      "summary": "Sixth Street backs Caliche, formed ten years ago around an ethylene cavern for ExxonMobil. It bought Golden Triangle Storage and Central Valley Gas Storage from Southern Company and later built helium caverns."
+    },
+    {
+      "at": "00:08:12",
+      "title": "How a salt cavern works",
+      "summary": "Solution mining through a 20-inch pipe, the 18-month leach, lithostatic pressure of about 1 psi per foot, the regulator's operating range, and why salt at depth is effectively impermeable."
+    },
+    {
+      "at": "00:13:08",
+      "title": "Why storage is expensive",
+      "summary": "Time, permitting risk, the cost of capital and project-finance demands for term contracts with investment-grade customers make it hard to sell a fixed-price deal that starts three years out."
+    },
+    {
+      "at": "00:17:11",
+      "title": "The last overbuild",
+      "summary": "Cheap project finance around 2007 built lightly contracted storage just before shale arrived. Rates and the seasonal curve collapsed, and banks left energy trading, which removed liquidity."
+    },
+    {
+      "at": "00:21:15",
+      "title": "LNG changes what storage is worth",
+      "summary": "Terminals buy storage to absorb train outages and avoid a distressed sale, which is why rates are now set by outage cost, not by the seasonal spread. Golden Pass holds a no-notice contract at Golden Triangle."
+    },
+    {
+      "at": "00:27:12",
+      "title": "Current rates and the winter benefit",
+      "summary": "Term salt rates are in the mid to high 20s, Caliche is not waiting for the clearing price, and the deliverability built for LNG also serves winter heating load."
+    },
+    {
+      "at": "00:31:27",
+      "title": "Permits, land and minerals",
+      "summary": "The three permit legs are wells, air and water, and the utility regulator. Surface and mineral rights are separate, salt is a mineral, and the Natural Gas Act's open-access rule gives gas storage interconnection leverage that liquids lack."
+    },
+    {
+      "at": "00:38:40",
+      "title": "Development timelines",
+      "summary": "Time from site agreement to FID, then FID to in-service, for salt versus reservoir storage, with and without existing infrastructure."
+    },
+    {
+      "at": "00:42:39",
+      "title": "West Texas and the Northeast",
+      "summary": "West Texas has few salt domes and few of them near pipes, so depleted reservoirs fit better. The Northeast faces Section 401 blocks and bedded salt too thin for big caverns, so gas is better stored on the Gulf Coast."
+    },
+    {
+      "at": "00:46:38",
+      "title": "Multi-customer storage, daily swings and power",
+      "summary": "Spreading fixed cost across customers, LNG diurnal swings, and no-notice service for gas plants balancing solar and wind, which pairs LNG injection with power-sector withdrawal."
+    },
+    {
+      "at": "00:52:11",
+      "title": "AI load and intermediaries",
+      "summary": "Marchese puts data center firming demand closer to 1 Bcf than 10, says developers think about gas last, and expects trading shops to package firm transport and storage for them."
+    },
+    {
+      "at": "00:55:58",
+      "title": "Texas-Louisiana constraint and expansions",
+      "summary": "Few pipes cross the border on the southern side. Caliche is expanding Central Valley from 10 to 20 Bcf and Golden Triangle from 14 to 60 Bcf, and Marchese credits regulatory staff while blaming politics."
+    },
+    {
+      "at": "01:01:47",
+      "title": "Workforce",
+      "summary": "Competition for skilled workers is rising, with six-figure stay bonuses, and Marchese argues the industry must hire younger, train them and accept that some will leave."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A salt cavern is built by solution mining: a well is drilled into a salt mass, water is pushed down to dissolve the salt, and the void grows over about 18 months to roughly the size of the Empire State Building, about 2,000 feet underground through a 20-inch pipe.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:08:12",
+      "quote": "You push water down there. You dissolve the salt and it starts making void space.",
+      "concepts": ["Salt Cavern Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Salt cavern operating pressure is set against lithostatic pressure of about 1 psi per foot, or about 2,000 psi at 2,000 feet. The Texas Railroad Commission allows operation from about 90% of that down to 20 to 25%, which works out to roughly 1,800 psi down to 400 to 500 psi.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13",
+      "quote": "the railroad commission allows us to operate in a range about 90% of that down to 20 to 25% of that",
+      "concepts": ["Salt Cavern Storage", "Working Gas", "Base Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "At about 140 degrees Fahrenheit and a couple of thousand psi, salt is self-healing and behaves like glass, which makes it impermeable enough to store helium and hydrogen as well as natural gas.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13",
+      "quote": "that salt at that temperature and pressure is like glass",
+      "concepts": ["Salt Cavern Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage rates are quoted in cents per Mcf of capacity per month for a stated turn count. A six-turn service lets the holder cycle the space six times a year, and a 20-cent monthly rate equals $2.40 per Mcf per year, which Marchese compared with a commodity then priced at about $8.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13",
+      "quote": "these are cents per month per MCF of storage space and roughly for a sixturn service",
+      "concepts": ["Salt Cavern Storage", "Reservation Charge"],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage value splits into intrinsic and extrinsic parts. Intrinsic is the spread between winter and shoulder prices on the forward curve, about 10 to 12 cents before the crash, nearly flat afterwards, and back to 10 or 11 cents in 2026. Extrinsic is the money made from price fluctuation and from supporting power plants, LNG terminals and upstream.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13",
+      "quote": "that spread is called the intrinsic value",
+      "concepts": ["Storage Intrinsic Value", "Extrinsic Value", "Seasonal Spread", "Forward Curve"],
+      "confidence": "high"
+    },
+    {
+      "text": "Effectively no new US gas storage was built from about 2011 until the current projects, because the industry overbuilt around 2007 on easy credit: projects only 20 to 30% contracted got construction debt at LIBOR plus 225 to 250 basis points with no locked-in EPC contract.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:17:11",
+      "quote": "So you were getting these project finance underwritten on 20% contracted, 30% contracted.",
+      "concepts": ["Project Finance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The shale boom cut storage rates from the low 20s to single-digit cents per Mcf per month, because producers could choke back supply instead of storing and the commodity price fell. Marchese said four or five cents 'a year', but his other remarks indicate that he meant per month.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13",
+      "quote": "People could just you know choke back supply if they wanted.",
+      "concepts": ["Hydraulic Fracturing", "Salt Cavern Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After 2008 banks shut their energy trading desks, which removed liquidity and contributed to the flattening of the forward curve that had supported storage's intrinsic value.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13",
+      "quote": "they shut down their desks that was providing a lot of liquidity",
+      "concepts": ["Forward Curve", "Storage Intrinsic Value"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG terminals schedule firm gas from the wellhead or plant tailgate around the clock, and typically cannot refuse it, so an outage of one 600,000 Mcf/d train leaves that gas needing a home at once. Marchese says this is why Henry Hub takes a big dive when Freeport, with little attached storage, goes down.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:22:25",
+      "quote": "when Freeport goes down, you see Henry Hub take a big dive because Freeport only has a little bit of storage tied to it",
+      "concepts": ["Liquefied Natural Gas", "Henry Hub", "Firm Transportation"],
+      "confidence": "high"
+    },
+    {
+      "text": "For an LNG terminal, storage value is calculated from what it saves by not dumping gas into the market during an outage, for example three or four days at 600,000 Mcf/d, which is 1.8 to 2.4 Bcf. It is not calculated from the seasonal spread or extrinsic value.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:22:25",
+      "quote": "The value of the storage is calculated on how much does a terminal save by not dumping all that gas",
+      "concepts": ["No-Notice Service", "Liquefied Natural Gas", "Seasonal Spread"],
+      "confidence": "high"
+    },
+    {
+      "text": "Trading firms once profited from LNG outages by buying distressed gas cheaply and injecting it into storage they had contracted at low rates. Most terminals have since contracted their own storage to hedge this, so they no longer carry the exposure.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:24:26",
+      "quote": "the LG terminals got smart and now they've all contracted to hedge against this type of situation",
+      "concepts": ["Liquefied Natural Gas", "No-Notice Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Golden Pass LNG holds a no-notice storage contract at Golden Triangle: it can call and have 600,000 Mcf/d taken directly off its pipeline, so the gas never reaches the market.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:22:25",
+      "quote": "they have a no notice service",
+      "concepts": ["No-Notice Service", "Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "New storage must be sold before it exists: lenders require term contracts with investment-grade customers, so developers ask buyers for 10-year fixed-price deals starting three years out, while investors commit $350 to $400 million for a couple of caverns with compression and interconnects, before any long pipeline header.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:15:38",
+      "quote": "would you sign this 10-year contract that starts three years from now?",
+      "concepts": ["Project Finance", "Investment Grade", "Final Investment Decision"],
+      "confidence": "high"
+    },
+    {
+      "text": "Marchese put term rates for four-to-six-turn salt cavern storage on the right pipelines in the mid to high 20s of cents per Mcf per month, while some newly announced greenfield projects need 35 to 40 cents to get built.",
+      "kind": "number",
+      "speaker": "Dave Marchese",
+      "at": "00:27:12",
+      "quote": "we are seeing rates in the mid to high 20 cents",
+      "concepts": ["Salt Cavern Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Expanding an existing Gulf Coast site is much cheaper than a greenfield build because pipelines, interconnects, compressor buildings, leach plants and pumps are already there and can be added to incrementally.",
+      "kind": "opinion",
+      "speaker": "Dave Marchese",
+      "at": "00:25:27",
+      "quote": "the cost of incrementally adding is much less expensive than the cost of building everything",
+      "concepts": ["Salt Cavern Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interstate pipelines charging market-based rates must allow interconnections under open access, a protection Marchese traces to residential heating need. Liquids pipelines have public convenience standing but no such residential link, so a party seeking to tie in has less leverage.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:36:46",
+      "quote": "interstate pipelines that charge market-based rates require um the owner of those assets to allow interconnections",
+      "concepts": ["Open-Access Transportation", "Natural Gas Act", "Interstate Natural Gas Pipeline", "Market-Based Rate Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An interstate storage facility is certificated by FERC under Section 7(c) and may charge market-based rates, and so works like a regulated utility with market pricing. Caliche's California site is intrastate and regulated by the CPUC instead.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:31:27",
+      "quote": "We just h have the ability to charge market-based rates.",
+      "concepts": ["Natural Gas Act", "Certificate of Public Convenience and Necessity", "Market-Based Rate Authority"],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage development needs both surface and mineral owners: salt is a mineral, so the mineral owner must be contracted, and depleted oil reservoirs yield some liquids when cycled, which must be paid for. The void space itself goes with the surface.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:34:28",
+      "quote": "when you cycle the gas, you'll pull some liquids out",
+      "concepts": ["Nonsalt Storage", "Salt Cavern Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage development runs up to two years for the three permit legs and up to four years from landowner agreement to FID, or about one year where the owner has done prior work. From FID, salt takes about two years at an existing site and one to 1.5 years more for full infrastructure, while reservoir takes two to 2.5 years.",
+      "kind": "number",
+      "speaker": "Dave Marchese",
+      "at": "00:39:58",
+      "quote": "add a year to 18 months to that",
+      "concepts": ["Final Investment Decision", "Salt Cavern Storage", "Nonsalt Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Reservoir storage timing depends on existing seismic and production data: characterization can take six to nine months, and because six to eight injector wells are drilled in sequence, drilling takes about a year. Reused production wells and an existing header can shorten the job to about 1.5 years.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:41:09",
+      "quote": "if we're doing six to eight injector wells, you're not going to get six to eight rigs",
+      "concepts": ["Nonsalt Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "West Texas has only four known, mapped salt domes and none is very close to the pipelines, so depleted oil and gas reservoirs fit better in West and South Texas. Storage has to sit as close to the pipes as possible to be useful.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:42:39",
+      "quote": "there are only four known and mapped salt domes",
+      "concepts": ["Permian Basin", "Salt Cavern Storage", "Nonsalt Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New Northeast storage is limited by state use of Clean Water Act 401 water permits as a last-stage block in Pennsylvania and New York, and by bedded salt that is too thin for large caverns, so Marchese argues it is better to move gas on the big pipes and store it in Louisiana and Texas.",
+      "kind": "opinion",
+      "speaker": "Dave Marchese",
+      "at": "00:45:02",
+      "quote": "the 401 water permitting that that is holding up projects in those two states",
+      "concepts": ["Clean Water Act", "Salt Cavern Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG terminals run more efficiently in cool night air, so summer daytime output can swing 10 to 15%, or 300,000 Mcf/d at 10% of a 3 Bcf/d terminal. Gas shipped at nameplate must be diverted during the day and brought back at night, which is a second reason terminals buy storage.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:47:43",
+      "quote": "during the day and summer you can have 10 to 15% swings",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas is scheduled daily with four nomination windows on pipelines, which cannot match the instantaneous changes of plants following solar and wind under ISO dispatch. Marchese says storage therefore becomes more critical as renewables grow, because gas plants need to call on it with no notice.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:50:10",
+      "quote": "even those four scheduling windows don't match that instantaneous load change of those gas fired power plants",
+      "concepts": ["Nomination Cycle", "Gas Nomination", "No-Notice Service", "Gas-Electric Coordination", "Net Load Ramp"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG and power customers offset each other in a storage facility: terminals mainly call to put gas in during outages, while summer gas plants mainly call to draw gas out, so the injection and withdrawal demands balance.",
+      "kind": "mechanism",
+      "speaker": "Dave Marchese",
+      "at": "00:50:10",
+      "quote": "they need to call you and draw gas out unlike the LG customers who need to call you and put gas in",
+      "concepts": ["No-Notice Service", "Gas-Electric Coordination", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Marchese expects data center gas firming demand to be closer to 1 Bcf than 10, arguing that 'bragawatts' will shrink into real megawatts and that gas demand is being overstated. He spoke as a storage owner who would benefit from a larger number.",
+      "kind": "opinion",
+      "speaker": "Dave Marchese",
+      "at": "00:53:57",
+      "quote": "I think it's closer to one than 10",
+      "concepts": ["Data Center", "Speculative Load", "Firm Transportation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers think about gas last and call in a panic for storage next month, when delivery is years away. Marchese says this reflects how far gas sits down their priority list.",
+      "kind": "opinion",
+      "speaker": "Dave Marchese",
+      "at": "00:53:57",
+      "quote": "gas is the last thing they think about",
+      "concepts": ["Data Center", "Firm Transportation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Texas-Louisiana border is a constrained crossing, especially on the southern side, because each state developed its own gas supply and demand. Moving gas from the Beaumont area to a Louisiana terminal is the difficult case, and several projects, some announced and some not, would add crossings.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:57:07",
+      "quote": "it is a constrained piece of infrastructure, especially on the southside",
+      "concepts": ["Interstate Natural Gas Pipeline", "Natural Gas Basis"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Marchese says the deliverability built for LNG also supports winter heating and gas-fired generation. Golden Triangle did not go down during Winter Storm Uri, and last winter's cold snap caused an outage of less than 24 hours.",
+      "kind": "fact",
+      "speaker": "Dave Marchese",
+      "at": "00:30:17",
+      "quote": "We were down less than 24 hours",
+      "concepts": ["Winter Storm Uri", "Gas-Electric Coordination"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Golden Triangle Storage certificated capacity",
+      "value": "a little more than 14",
+      "unit": "Bcf",
+      "as_of": "2026-09",
+      "region": "Beaumont, Texas",
+      "speaker": "Dave Marchese",
+      "at": "00:08:12"
+    },
+    {
+      "metric": "Central Valley Gas Storage working gas",
+      "value": "10",
+      "unit": "Bcf",
+      "as_of": "2026-09",
+      "region": "Princeton, California",
+      "speaker": "Dave Marchese",
+      "at": "00:07:05"
+    },
+    {
+      "metric": "Planned Central Valley Gas Storage capacity after expansion",
+      "value": "20",
+      "unit": "Bcf",
+      "as_of": "2026-09",
+      "region": "California",
+      "speaker": "Unclear speaker",
+      "at": "00:57:07"
+    },
+    {
+      "metric": "Planned Golden Triangle Storage capacity after expansion",
+      "value": "60",
+      "unit": "Bcf",
+      "as_of": "2026-09",
+      "region": "Beaumont, Texas",
+      "speaker": "Unclear speaker",
+      "at": "00:57:07"
+    },
+    {
+      "metric": "Salt cavern leaching time",
+      "value": "about 18",
+      "unit": "months",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13"
+    },
+    {
+      "metric": "Depth of Golden Triangle caverns",
+      "value": "about 2,000",
+      "unit": "feet",
+      "as_of": "2026-09",
+      "region": "Beaumont, Texas",
+      "speaker": "Dave Marchese",
+      "at": "00:08:12"
+    },
+    {
+      "metric": "Lithostatic pressure gradient",
+      "value": "about 1",
+      "unit": "psi per foot",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13"
+    },
+    {
+      "metric": "Allowed cavern operating range",
+      "value": "20-25% to 90%",
+      "unit": "percent of lithostatic pressure",
+      "as_of": "2026-09",
+      "region": "Texas",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13"
+    },
+    {
+      "metric": "Salt temperature at cavern depth",
+      "value": "140",
+      "unit": "degrees Fahrenheit",
+      "as_of": "2026-09",
+      "region": "Beaumont, Texas",
+      "speaker": "Dave Marchese",
+      "at": "00:09:13"
+    },
+    {
+      "metric": "Storage rate underwritten before the crash",
+      "value": "22-25",
+      "unit": "cents per Mcf per month",
+      "as_of": "2007",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13"
+    },
+    {
+      "metric": "Storage rate low after shale",
+      "value": "4-5",
+      "unit": "cents per Mcf; stated 'a year', evidently per month",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13"
+    },
+    {
+      "metric": "Term salt storage rate, four to six turn",
+      "value": "mid to high 20s",
+      "unit": "cents per Mcf per month",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:27:12"
+    },
+    {
+      "metric": "Rate needed by new greenfield storage projects",
+      "value": "35-40",
+      "unit": "cents per Mcf per month",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "Dave Marchese",
+      "at": "00:25:27"
+    },
+    {
+      "metric": "Intrinsic value in the forward curve",
+      "value": "10-11",
+      "unit": "cents",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "Dave Marchese",
+      "at": "00:19:13"
+    },
+    {
+      "metric": "Cost of a couple of caverns with compression and interconnects, without a long header",
+      "value": "350-400",
+      "unit": "million USD",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:15:38"
+    },
+    {
+      "metric": "LNG train feedgas",
+      "value": "600,000",
+      "unit": "Mcf/d",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:22:25"
+    },
+    {
+      "metric": "LNG terminal summer daytime swing",
+      "value": "10-15",
+      "unit": "percent",
+      "as_of": "2026-09",
+      "region": "US Gulf Coast",
+      "speaker": "Dave Marchese",
+      "at": "00:47:43"
+    },
+    {
+      "metric": "Range of 10-year AI gas demand estimates heard by the hosts",
+      "value": "10 to 40-50",
+      "unit": "Bcf",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:52:11"
+    },
+    {
+      "metric": "Caliche staff across two assets and Houston office",
+      "value": "65",
+      "unit": "people",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "Dave Marchese",
+      "at": "00:10:46"
+    },
+    {
+      "metric": "Pipeline gas service scheduling windows",
+      "value": "4",
+      "unit": "windows per day",
+      "as_of": "2026-09",
+      "region": "United States",
+      "speaker": "Dave Marchese",
+      "at": "00:50:10"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage value stack",
+      "explanation": "Price storage in layers: intrinsic (the seasonal spread locked on the forward curve), extrinsic (the option on price moves and on serving power, LNG and upstream), and operational (the cost a customer avoids by having somewhere to put or find gas at once). LNG demand moved the marginal buyer from the first two layers to the third.",
+      "speaker": "Dave Marchese",
+      "at": "00:22:25"
+    },
+    {
+      "name": "Avoided distressed sale",
+      "explanation": "Value insurance-like capacity by what the holder would lose without it. A terminal with a tripped train must otherwise sell volumes of 600,000 Mcf/d to traders who know the plant is down, so the storage price is bounded by that discount times the outage volume, not by a spread.",
+      "speaker": "Dave Marchese",
+      "at": "00:24:26"
+    },
+    {
+      "name": "Horizontal pipe stores nothing",
+      "explanation": "Pipeline buildout does not substitute for storage, and the site matters as much as the geology. Storage is only useful close to the pipes, so the best sites combine suitable geology with a large line nearby, as with Trident passing Golden Triangle.",
+      "speaker": "Dave Marchese",
+      "at": "00:42:39"
+    },
+    {
+      "name": "Opposite-direction customers",
+      "explanation": "Combine customers whose calls run in opposite directions: LNG mainly injects during outages, and summer power plants mainly withdraw. A multi-customer site spreads fixed cost across them and nets the operating load, which is why one customer class should not be analyzed alone.",
+      "speaker": "Dave Marchese",
+      "at": "00:50:10"
+    },
+    {
+      "name": "Overbuild cycle in long-lead infrastructure",
+      "explanation": "When credit is cheap and lead times are years, commitments made at peak rates all arrive together, so a demand shock like shale leaves overcapacity for a decade. Lack of new build then signals exhausted excess rather than permanent low value, and the question becomes where the next clearing price sits.",
+      "speaker": "Dave Marchese",
+      "at": "00:17:11"
+    },
+    {
+      "name": "Intermediated firming",
+      "explanation": "Small, scattered loads do not contract directly with infrastructure. Trade shops with physical desks aggregate firm transport and storage and resell a delivered service, so a storage owner's customer is the intermediary, not the end user.",
+      "speaker": "Dave Marchese",
+      "at": "00:53:57"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center gas firming demand will land closer to 1 Bcf than 10 Bcf over the next decade, well below headline estimates.",
+      "speaker": "Dave Marchese",
+      "at": "00:53:57",
+      "quote": "I think it's closer to one than 10",
+      "deadline": "2036"
+    },
+    {
+      "text": "Trading firms with physical desks will increasingly buy firm transport and storage and resell delivered gas to data center power plants, and will move further into developing assets themselves.",
+      "speaker": "Dave Marchese",
+      "at": "00:55:58",
+      "quote": "I I think you'll see a growth of a lot of that",
+      "deadline": null
+    },
+    {
+      "text": "Once expanded to 60 Bcf, Golden Triangle will be the largest storage facility on the Gulf Coast.",
+      "speaker": "Unclear speaker",
+      "at": "00:58:14",
+      "quote": "this this one will be the largest storage facility on the Gulf Coast",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "AI gas demand",
+      "position": "Data center gas demand is overstated and bragawatts will shrink to real megawatts, so the firming need is closer to 1 Bcf than 10.",
+      "against": "Industry estimates of 10 to 50 Bcf relayed by the hosts from partner companies",
+      "speaker": "Dave Marchese",
+      "at": "00:53:57"
+    },
+    {
+      "topic": "Why storage is under-built",
+      "position": "Storage is forgotten, not mysterious: the gap came from a 2007-era overbuild followed by shale, and high cost is mostly about time and risk.",
+      "against": "The hosts' framing of storage as a mysterious and simply expensive business",
+      "speaker": "Dave Marchese",
+      "at": "00:13:08"
+    },
+    {
+      "topic": "Selling capacity now or later",
+      "position": "Caliche prefers to sell space to long-term customers now, not to wait for the top, even if that means selling too soon.",
+      "against": "Storage owners who are waiting to see where the clearing price lands",
+      "speaker": "Dave Marchese",
+      "at": "00:29:12"
+    },
+    {
+      "topic": "Where permitting fails",
+      "position": "Regulatory staff do good work and need resources; the delay comes from politicization and undefined hurdles such as 401 water permits.",
+      "against": "The view that agency staff or a particular administration is the root of the permitting problem",
+      "speaker": "Dave Marchese",
+      "at": "00:59:26"
+    }
+  ],
+  "concepts": [
+    "Salt Cavern Storage",
+    "Nonsalt Storage",
+    "Working Gas",
+    "Base Gas",
+    "Storage Intrinsic Value",
+    "Extrinsic Value",
+    "Seasonal Spread",
+    "Forward Curve",
+    "No-Notice Service",
+    "Firm Transportation",
+    "Liquefied Natural Gas",
+    "Henry Hub",
+    "Reservation Charge",
+    "Gas Nomination",
+    "Nomination Cycle",
+    "Gas-Electric Coordination",
+    "Net Load Ramp",
+    "Open-Access Transportation",
+    "Market-Based Rate Authority",
+    "Certificate of Public Convenience and Necessity",
+    "Natural Gas Act",
+    "Clean Water Act",
+    "Interstate Natural Gas Pipeline",
+    "Intrastate Natural Gas Pipeline",
+    "Natural Gas Basis",
+    "Project Finance",
+    "Final Investment Decision",
+    "Investment Grade",
+    "Hydraulic Fracturing",
+    "Permian Basin",
+    "Winter Storm Uri",
+    "Data Center",
+    "Speculative Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "Storage Turns",
+      "definition": "The number of times a gas storage contract lets the holder fill and empty its capacity in a year, set by injection and withdrawal rights and quoted alongside the rate.",
+      "aliases": ["storage turn", "six-turn service", "cycling rate"]
+    },
+    {
+      "name": "Operational Storage Value",
+      "definition": "The value of gas storage measured by the cost a customer avoids during an outage or imbalance, such as an LNG terminal avoiding a distressed sale, separate from intrinsic and extrinsic value.",
+      "aliases": ["outage hedge storage", "LNG outage storage"]
+    },
+    {
+      "name": "LNG Diurnal Swing",
+      "definition": "The daily change in LNG liquefaction output and feedgas use caused by warmer daytime air, which can reach 10 to 15% in summer and is managed by diverting gas.",
+      "aliases": ["LNG ambient temperature swing", "diurnal LNG swing"]
+    }
+  ],
+  "entities": [
+    {"name": "Dave Marchese", "kind": "person"},
+    {"name": "Caliche", "kind": "company"},
+    {"name": "Sixth Street", "kind": "company"},
+    {"name": "Southern Company", "kind": "company"},
+    {"name": "Golden Pass LNG", "kind": "company"},
+    {"name": "Freeport LNG", "kind": "company"},
+    {"name": "Kinder Morgan", "kind": "company"},
+    {"name": "Energy Transfer", "kind": "company"},
+    {"name": "Air Products", "kind": "company"},
+    {"name": "Linde", "kind": "company"},
+    {"name": "FERC", "kind": "agency"},
+    {"name": "California Public Utilities Commission", "kind": "agency"},
+    {"name": "Railroad Commission of Texas", "kind": "agency"},
+    {"name": "Natural Gas Act", "kind": "law"},
+    {"name": "Clean Water Act", "kind": "law"},
+    {"name": "Winter Storm Uri", "kind": "event"}
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "C.O.B. Tuesday: Permitting Can Really Strangle Our Country If We Don’t Fix It (Senator Alan Armstrong, 2026-07-16)",
+      "author": null,
+      "at": "00:14:16"
+    },
+    {
+      "kind": "podcast",
+      "title": "C.O.B. Tuesday: California Means to America What America Means to the World (Steve Hilton, 2026-06-17)",
+      "author": null,
+      "at": "00:30:17"
+    },
+    {
+      "kind": "podcast",
+      "title": "C.O.B. Tuesday: 20% Of The World’s LNG Is Now Interruptible (Martin Houston, 2026-09-16)",
+      "author": null,
+      "at": "00:01:14"
+    }
+  ],
+  "open_questions": [
+    "How much more storage demand will LNG terminals, gas plants and data centers actually create, and at what rate does the market clear?",
+    "Will term rates rise toward the 35 to 40 cents that greenfield projects need, or will brownfield expansions cap them below that?",
+    "Now that most terminals have contracted storage, how much smaller is the Henry Hub price response to an LNG outage?",
+    "Which Texas-Louisiana pipeline projects get built, and how much do they relieve the southern border constraint?",
+    "Can federal permitting reform define the Section 401 hurdle clearly enough to open Northeast storage and pipeline projects?",
+    "Who bears the cost of storage needed for firming intermittent generation as no-notice calls from gas plants grow?"
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "episode_id": "columbia-energy-exchange-2026-07-07-alice-yake-on-planning-for-a",
+  "one_liner": "Bills will rise even without data centers because a roughly 55-year-old, nearly depreciated US grid must be replaced, so the costly risk is building the wrong 30-to-50-year assets, which open planning models aim to avoid.",
+  "summary": "Alice Yake, who runs the philanthropic GRIDS team at Breakthrough Energy after 14 years at Xcel Energy, argues that grid planning is the real constraint on the energy transition. She explains that generation, transmission and distribution were planned by separate teams for about 60 years, and that electricity is planned at all because wires are a natural monopoly under a regulator. Planning disputes then consume years because intervenors cannot replicate utility models. The models themselves have become harder: planners once sized the system for a single peak hour, but variable wind and solar force probabilistic analysis of every hour, and solvers still cannot optimise asset choices over all 8,760 hours. Solar is the cheapest resource per kilowatt-hour taken alone, but the questions of delivery and affordability follow; she estimates about 55% of the planet could affordably get 80% or more of its energy from wind, solar and batteries, with the rest needing a mix. On prices, she rejects the view that the moment is about data centers. Assets average about 55 years old against roughly 60-year lives, so they are almost fully depreciated and cheap in rates, and replacing them resets rate base to its highest point. Load growth can help by widening the denominator, but the system is now largely full, so new large loads require new infrastructure. High load factor data centers change how plants run and wear. She judges the grid less reliable than five and ten years ago, draws lessons from PJM about unintended consequences, frames cost allocation as who pays, who benefits and who bears the pylons, and sees AI as operator assistance. Behind-the-meter generation helps only if the grid can reach it in an emergency.",
+  "why_it_matters": "It separates two drivers usually merged in the affordability debate: the replacement cycle of an old, depreciated rate base and data center load growth. Anyone forecasting retail rates or judging large load tariffs needs both, and the straight-line rate base arithmetic shows why bills step up when old assets are replaced. The source is a former utility planning chief now promoting open planning tools, so her defence of utility capex and her case for planning carry that stake.",
+  "signal": 4,
+  "pillars": [
+    "utilities-finance",
+    "retail-affordability",
+    "reliability-resilience",
+    "demand-load-growth",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Alice Yake",
+      "role": "Vice President of GRIDS; former Chief Planning Officer at Xcel Energy",
+      "org": "Breakthrough Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:12",
+      "title": "Career path from Enron and Oxy to Xcel and Breakthrough",
+      "summary": "Yake describes GRIDS as philanthropic support for open source capacity expansion, power flow and production cost tools, then traces her path from Enron trading software through Occidental's electricity procurement to rate cases and chief planning officer at Xcel."
+    },
+    {
+      "at": "00:00:32",
+      "title": "How a grid gets planned, and why in silos",
+      "summary": "Using a road trip and a milkshake-and-straw analogy, she explains that resource, transmission and distribution planning ran as separate teams with separate models, each triggered by capacity shortfalls, retirements or policy, and calling one another by phone."
+    },
+    {
+      "at": "00:00:46",
+      "title": "Natural monopoly and why electricity is planned",
+      "summary": "Bordoff contrasts market-built oil supply with planned electricity. Yake explains capital intensity, single wires and geographic franchises, partial generation competition in California, Texas and the Northeast, and regulators who oversee price setting."
+    },
+    {
+      "at": "00:01:04",
+      "title": "Does rate of return bias utilities toward capex?",
+      "summary": "Yake disputes the view that utilities hunt for capital spending, saying internal debate centres on reliability needs and an ageing system with new technology demands."
+    },
+    {
+      "at": "00:01:10",
+      "title": "Black box models and the end of peak-hour planning",
+      "summary": "Rate proceedings drag because stakeholders cannot replicate utility models. Peak-hour planning has given way to probabilistic planning for every hour, and solvers still cannot choose assets across all 8,760 hours."
+    },
+    {
+      "at": "00:01:20",
+      "title": "How far wind, solar and batteries can go",
+      "summary": "Solar is cheapest per kilowatt-hour taken alone, but delivery, inertia, VAR support and affordability change the answer. She offers a 55% of the planet, 80% plus estimate on a cost basis, with the 40th parallel as a rough boundary."
+    },
+    {
+      "at": "00:01:48",
+      "title": "Why prices rise even without data centers",
+      "summary": "With assets near the end of their depreciation lives, replacement resets rate base high. She works a $100 million, 50-year example and warns that prematurely replaced assets must still be paid off."
+    },
+    {
+      "at": "00:02:04",
+      "title": "Data centers, load factor and reliability",
+      "summary": "Location decides incremental cost. High load factor loads change how operators run plants and raise maintenance costs. She judges the grid less reliable than five and ten years ago."
+    },
+    {
+      "at": "00:02:18",
+      "title": "PJM lessons, cost allocation and local consent",
+      "summary": "She cites market imperfection, time mismatch and unintended consequences from interventions, recommends Abundance and California Burning, then treats transmission as a question of who pays, who benefits and who bears the pylons, with Uruguay as an alignment case."
+    },
+    {
+      "at": "00:02:40",
+      "title": "National studies, cross-border lines and energy security",
+      "summary": "Nationwide models are only directionally accurate while delivery is local. She discusses RTO cost sharing, EU corridors and the ten-year network development plan, and the power-sector side of energy security and long-term flexibility."
+    },
+    {
+      "at": "00:03:00",
+      "title": "AI in the control room and data center capital",
+      "summary": "Operator data has outgrown human comprehension, so AI assistance is needed. She draws on Oxy and Southwestern Public Service large load agreements, notes the system is now largely full, and sets conditions for behind-the-meter generation and bring your own power."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electric infrastructure averages about 55 years old against an average asset life of about 60 years, so a significant part of the system needs replacing regardless of new load.",
+      "kind": "number",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "the average age of that infrastructure across the US is around 55 years",
+      "concepts": ["Rate Base", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under straight-line depreciation a $100 million asset with a 50-year life depreciates $2 million a year, and with annual rate cases it sits in rates at $100 million in year one, $98 million in year two, then $96 million and $94 million, so its capital cost to customers is highest when new.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "if you have $100 million assets you're investing in and it has a 50 year asset life, you're depreciating at $2 million a year",
+      "concepts": ["Rate Base", "General Rate Case"],
+      "confidence": "high"
+    },
+    {
+      "text": "Yake argues that a near-depreciated system is a low-cost system, so replacing 55-year-old assets raises bills even with no data centers and no load growth, because new assets enter rates undepreciated while old ones cost little capital.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "We have a low cost old system. So I would argue even without data centers, even without load growth",
+      "concepts": ["Rate Base", "Energy Affordability", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth outside data centers can restrain rates because the same cost is divided across more kilowatt-hours and more customers.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "you want the denominator to grow so that you can spread the cost over more kilowatt hours and more customers",
+      "concepts": ["Load Growth", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid assets are 30-to-50-year investments, so an asset ripped out after 10 years must still be paid off in full on top of paying for its replacement, which Yake calls the reason planning accuracy matters.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "if we build the wrong thing and then 10 years from now we have to rip it out and put something else in, it's not like that mortgage goes away",
+      "concepts": ["Stranded Cost", "Rate Base"],
+      "confidence": "high"
+    },
+    {
+      "text": "Planners historically sized the system for one peak hour a year because dispatchable plants could be counted on, so enough available capacity at that hour was treated as sufficient for every other hour, apart from managing outages.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:14",
+      "quote": "you would really plan for one hour a year and that was the peak hour",
+      "concepts": ["Planning Reserve Margin", "Integrated Resource Plan"],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind, solar and storage force planners to examine every hour of the year with probabilistic rather than dispatch-certain methods, which greatly raises model complexity.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:01:14",
+      "quote": "You have to plan for every single hour of the year now as these resources have become more proliferated on our systems",
+      "concepts": ["Probabilistic Assessment", "Capacity Expansion Model"],
+      "confidence": "high"
+    },
+    {
+      "text": "As of mid-2026 Yake says planning models still do not solve all 8,760 hours when choosing between assets, because no solver can reach an answer with that many choices.",
+      "kind": "fact",
+      "speaker": "Alice Yake",
+      "at": "00:01:14",
+      "quote": "we're still not solving all 8,760 hours in a year in choosing between assets",
+      "concepts": ["Capacity Expansion Model"],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulated planning proceedings are prolonged because most stakeholders cannot replicate a utility's model, whose black box middle leaves them arguing over data, method and assumptions. Yake reports over 250 hours of her own cross-examination, and this is the problem her open source work targets.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:01:14",
+      "quote": "most people cannot replicate the model that the utility is operating",
+      "concepts": ["General Rate Case", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Generation, transmission and distribution planning ran for about 60 years as separate teams with separate models, with transmission called in once generation had chosen a site or distribution was full.",
+      "kind": "fact",
+      "speaker": "Alice Yake",
+      "at": "00:00:36",
+      "quote": "that's how we've been doing this for probably about 60 years",
+      "concepts": ["Integrated Resource Plan"],
+      "confidence": "high"
+    },
+    {
+      "text": "Yake estimates about 55% of the planet could get 80% or more of its energy around the clock from wind, solar and batteries affordably, the rest needing a mix. She confirmed this is a cost-effectiveness figure, not a technical limit, and gave no published source.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:01:24",
+      "quote": "about 55% of the planet can probably be provided or 80% plus of their energy around the clock for wind, solar and battery storage",
+      "concepts": ["Energy Affordability"],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar is the lowest-cost resource per kilowatt-hour when other factors are excluded, but that ignores delivery, time of day, latitude, and services such as inertia and VAR support that add cost.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:01:24",
+      "quote": "per kilowatt hour, everything else excluded, it is the lowest cost resource",
+      "concepts": ["Levelized Cost of Energy", "Inertia", "Reactive Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers raise overall system load factor because of their size, which means operators call on generating assets more often, and running a generator more typically raises maintenance and shortens its life.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:02:06",
+      "quote": "Load factor for data centers is much higher than a typical customer",
+      "concepts": ["Load Factor", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yake sees operating benefits to a slightly higher load factor but a tipping point beyond it: it can stabilise operations and lower operating cost, yet many data centers would use the added infrastructure most of the time.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:03:06",
+      "quote": "there are benefits to a slightly higher load factor system",
+      "concepts": ["Load Factor", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center's incremental grid cost depends on location: a site with high generation and low load may need little added infrastructure.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:02:06",
+      "quote": "If you can locate a data center where there is high generation and low load",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Yake's opinion is that the US grid is less reliable than five years ago, and five years ago was less reliable than ten years ago, because of system age, heavier loading and replacement supply chains.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:02:14",
+      "quote": "the grid is less reliable today than it was five years ago",
+      "concepts": ["Grid Resilience", "N-1 Criterion", "Black Start Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In past large load agreements a customer paid the utility upfront for its share of needed transmission plus taxes, then ongoing bills recovered the rest, a calculation meant to avoid harming other customers. Yake signed such deals at Oxy.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:03:06",
+      "quote": "You have to pay us upfront this cost plus taxes and then you're going to pay your ongoing utility bill",
+      "concepts": ["Contribution in Aid of Construction", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "The difference from the last 20 to 30 years is that the US system is largely full, so new large loads no longer simply pay into existing capacity and lower costs for everyone; a lot of new infrastructure must be added.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:03:06",
+      "quote": "our system is largely full across the US",
+      "concepts": ["Load Growth", "Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Behind-the-meter generation at data centers can be a grid asset only if it can be reached in an emergency, which requires the data center to agree to turn down load or start that generation.",
+      "kind": "mechanism",
+      "speaker": "Alice Yake",
+      "at": "00:03:06",
+      "quote": "building behind the meter generation at these data centers can be a great asset to the grid if there's a way to access it in times of need",
+      "concepts": ["Behind-the-Meter Generation", "Load Flexibility", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yake disputes that bring your own power makes sense everywhere: it depends on location, system state, asset size, load factor, alternatives and willingness to supply the grid.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:03:18",
+      "quote": "I think it makes sense in certain places. I don't think it's an across the board",
+      "concepts": ["Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nationwide grid models must relax many assumptions, so Yake treats them as directionally accurate while delivery depends on local specifics, which a utility witness must argue against published reports.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:02:40",
+      "quote": "those are directionally accurate is what I would say",
+      "concepts": ["Capacity Expansion Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yake frames transmission cost allocation as three questions, who pays, who benefits and who bears the pylons, and says local consent differs by place, so top-down approaches do not necessarily work.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:02:30",
+      "quote": "who pays, who benefits and who bears the pylons",
+      "concepts": ["Transmission Cost Allocation", "Right-of-Way"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yake says utility markets are imperfect and face a time dimension, citing PJM, where capacity payments were debated to keep uneconomic coal and nuclear plants open only a few years before today's load growth squeeze.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:02:20",
+      "quote": "the markets are not always flawless in the way that they operate",
+      "concepts": ["Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Yake says monopoly survives mainly in wires: competition has separated generation in California, Texas and the Northeast, while transmission providers are still assigned corridors individually and regulators oversee price setting.",
+      "kind": "fact",
+      "speaker": "Alice Yake",
+      "at": "00:00:58",
+      "quote": "the natural monopoly still exists for distribution and transmission around the world",
+      "concepts": ["Natural Monopoly", "Electricity Restructuring"],
+      "confidence": "high"
+    },
+    {
+      "text": "Yake disputes that rate-of-return regulation makes utilities press for capex, saying that in her 14-plus years inside a utility, capital-chasing conversations were rare compared with debate about reliability and needed investment. As a former utility executive she has a stake in this view.",
+      "kind": "opinion",
+      "speaker": "Alice Yake",
+      "at": "00:01:06",
+      "quote": "I would really debate with a lot of people around this premise",
+      "concepts": ["Averch-Johnson Effect"],
+      "confidence": "low"
+    },
+    {
+      "text": "Electricity is the top feedstock cost of enhanced oil recovery and the second largest for chlorine production at a company such as Occidental, according to Yake's procurement experience there.",
+      "kind": "fact",
+      "speaker": "Alice Yake",
+      "at": "00:00:20",
+      "quote": "a number one feedstock cost of enhanced oil recovery and the number two feedstock cost of chlorine production",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Average age of US grid infrastructure", "value": "about 55", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Average grid asset life", "value": "about 60", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Illustrative capital investment", "value": "100", "unit": "$ million", "as_of": null, "region": null, "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Illustrative asset life", "value": "50", "unit": "years", "as_of": null, "region": null, "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Illustrative annual straight-line depreciation", "value": "2", "unit": "$ million per year", "as_of": null, "region": null, "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Illustrative value in rates, years 1 to 4", "value": "100, 98, 96, 94", "unit": "$ million", "as_of": null, "region": null, "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Hours in a year not yet solved when choosing assets", "value": "8,760", "unit": "hours", "as_of": "2026", "region": null, "speaker": "Alice Yake", "at": "00:01:14" },
+    { "metric": "Share of the planet that could be served affordably by wind, solar and batteries at the threshold below", "value": "about 55", "unit": "percent", "as_of": "2026", "region": "Global", "speaker": "Alice Yake", "at": "00:01:24" },
+    { "metric": "Round-the-clock energy share from wind, solar and batteries in that estimate", "value": "80 plus", "unit": "percent", "as_of": "2026", "region": "Global", "speaker": "Alice Yake", "at": "00:01:24" },
+    { "metric": "Latitude beyond which this becomes very difficult", "value": "40", "unit": "degrees north or south", "as_of": "2026", "region": "Global", "speaker": "Alice Yake", "at": "00:01:42" },
+    { "metric": "Span of siloed utility planning practice", "value": "about 60", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Alice Yake", "at": "00:00:36" },
+    { "metric": "Planning horizon of grid infrastructure", "value": "30 to 50", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Alice Yake", "at": "00:01:50" },
+    { "metric": "Yake's cumulative time cross-examined", "value": "more than 250", "unit": "hours", "as_of": "2026", "region": "US", "speaker": "Alice Yake", "at": "00:01:10" },
+    { "metric": "Transmission build time cited by the host", "value": "10 to 15", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Jason Bordoff", "at": "00:02:28" },
+    { "metric": "Illustrative gas plant size in the load factor example", "value": "100", "unit": "MW", "as_of": null, "region": null, "speaker": "Alice Yake", "at": "00:02:06" }
+  ],
+  "mental_models": [
+    {
+      "name": "Rate base sawtooth",
+      "explanation": "Annual depreciation equals asset cost divided by life, and the undepreciated balance is what enters rates. $100 million over 50 years gives $2 million a year, and the balance runs 100, 98, 96, 94. A fleet near end of life is therefore cheap, and replacing it steps bills back up. The capital cost of the grid depends on where its assets sit in the cycle, not only on load.",
+      "speaker": "Alice Yake",
+      "at": "00:01:50"
+    },
+    {
+      "name": "Sequential planning questions",
+      "explanation": "Test any high-renewables claim in order: can you produce enough kilowatt-hours, can you deliver them, and is the result affordable? A yes on the first says nothing about the next two.",
+      "speaker": "Alice Yake",
+      "at": "00:01:24"
+    },
+    {
+      "name": "Who pays, who benefits, who bears the pylons",
+      "explanation": "Transmission fights have three separate parties, not two. Those who see the line matter alongside those who pay and those who benefit, so a sound beneficiary-pays allocation can still fail locally without something the community values, such as shared rights of way, undergrounding or local benefits.",
+      "speaker": "Alice Yake",
+      "at": "00:02:30"
+    },
+    {
+      "name": "Denominator effect of load growth",
+      "explanation": "Rates are costs divided by volume. Added load helps if it fills existing capacity, because the denominator grows. Once the system is full, load also adds to the numerator, so the sign of the effect depends on spare capacity and location.",
+      "speaker": "Alice Yake",
+      "at": "00:03:06"
+    },
+    {
+      "name": "From one hour to every hour",
+      "explanation": "With dispatchable fleets, being adequate at the peak hour implied adequacy all year. With weather-driven supply that inference fails, so planning moves to chronological, probabilistic analysis, and the bottleneck moves to what solvers can compute.",
+      "speaker": "Alice Yake",
+      "at": "00:01:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity costs will rise rather than fall in the coming years, even apart from data center growth.",
+      "speaker": "Alice Yake",
+      "at": "00:01:50",
+      "quote": "you should not be expecting your energy costs to go down",
+      "deadline": null
+    },
+    {
+      "text": "Keeping the US grid reliable will get harder before it gets easier.",
+      "speaker": "Alice Yake",
+      "at": "00:02:16",
+      "quote": "I don't think it's going to get easier before it gets harder",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cause of the electricity price problem",
+      "position": "It is not at all about data centers. Replacement of an aged, depreciated grid would raise prices without them, and non-data-center load growth helps by spreading costs.",
+      "against": "The common view, raised by Jason Bordoff, that the moment is all about AI and data centers.",
+      "speaker": "Alice Yake",
+      "at": "00:01:50"
+    },
+    {
+      "topic": "Utility capex bias",
+      "position": "Capital-chasing conversations were rare inside a utility, and investment needs are driven by reliability and age.",
+      "against": "The critique of rate-of-return regulation that it pushes utilities to spend capex rather than pursue demand flexibility, put by Jason Bordoff.",
+      "speaker": "Alice Yake",
+      "at": "00:01:06"
+    },
+    {
+      "topic": "Grid overbuild",
+      "position": "Low system utilisation percentages have reasons behind them, such as contingency and reliability planning, though those reasons can be debated.",
+      "against": "People who say the grid is gold plated or too conservative.",
+      "speaker": "Alice Yake",
+      "at": "00:02:16"
+    },
+    {
+      "topic": "Very high renewable studies",
+      "position": "Producing enough kilowatt-hours is possible but does not settle deliverability or affordability, so the answer is a regional mix.",
+      "against": "Academic and institutional studies of 80 to 100% renewables as cheapest, as raised by Jason Bordoff.",
+      "speaker": "Alice Yake",
+      "at": "00:01:24"
+    }
+  ],
+  "concepts": [
+    "Rate Base",
+    "General Rate Case",
+    "Energy Affordability",
+    "Stranded Cost",
+    "Load Growth",
+    "Load Factor",
+    "Load Flexibility",
+    "Data Center",
+    "Capacity Expansion Model",
+    "Production Cost Model",
+    "Power Flow Model",
+    "Integrated Resource Plan",
+    "Probabilistic Assessment",
+    "Planning Reserve Margin",
+    "N-1 Criterion",
+    "Black Start Service",
+    "Inertia",
+    "Reactive Power",
+    "Grid Resilience",
+    "Transmission Cost Allocation",
+    "Right-of-Way",
+    "Natural Monopoly",
+    "Electricity Restructuring",
+    "Averch-Johnson Effect",
+    "Contribution in Aid of Construction",
+    "Large Load Tariff",
+    "Behind-the-Meter Generation",
+    "Bring Your Own New Capacity",
+    "Capacity Market",
+    "Levelized Cost of Energy",
+    "Enhanced Geothermal System",
+    "Iberian Blackout",
+    "Northeast Blackout of 2003"
+  ],
+  "new_concepts": [
+    {
+      "name": "Straight-Line Depreciation",
+      "definition": "Book depreciation that recovers an asset's cost in equal annual amounts over its life, which lowers its rate base balance by that amount each year.",
+      "aliases": ["straight line depreciation"]
+    },
+    {
+      "name": "Green Premium",
+      "definition": "The incremental cost of a low-carbon technology over the conventional option it would replace.",
+      "aliases": ["green premiums"]
+    },
+    {
+      "name": "Open-Source Grid Planning",
+      "definition": "Planning with publicly inspectable capacity expansion, production cost and power flow tools, so stakeholders can replicate results instead of contesting a proprietary black box.",
+      "aliases": ["open source grid planning", "open-source grid planning tools"]
+    }
+  ],
+  "entities": [
+    { "name": "Alice Yake", "kind": "person" },
+    { "name": "Jason Bordoff", "kind": "person" },
+    { "name": "Breakthrough Energy", "kind": "organization" },
+    { "name": "Xcel Energy", "kind": "company" },
+    { "name": "Southwestern Public Service Company", "kind": "company" },
+    { "name": "Occidental Petroleum", "kind": "company" },
+    { "name": "Enron", "kind": "company" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Center on Global Energy Policy", "kind": "organization" }
+  ],
+  "references": [
+    { "kind": "book", "title": "Abundance", "author": null, "at": "00:02:22" },
+    { "kind": "book", "title": "California Burning", "author": null, "at": "00:02:24" },
+    { "kind": "book", "title": "How to Avoid a Climate Disaster", "author": null, "at": "00:00:28" },
+    { "kind": "paper", "title": "Paper on using data center capital to modernize the grid", "author": "Jane Flagel", "at": "00:03:04" },
+    { "kind": "report", "title": "EU ten-year network development plan", "author": null, "at": "00:02:44" }
+  ],
+  "open_questions": [
+    "How much of the coming rate increase comes from replacing old assets versus serving new load, once both are measured in the same rate base?",
+    "What share of global electricity demand lies inside the band where 80% or more wind, solar and batteries is affordable? Yake had not calculated it.",
+    "At what load factor does the operational benefit of data centers tip into a net system cost?",
+    "How can communities be included in transmission decisions without significant delay?",
+    "Can solvers ever optimise asset choices over all 8,760 hours, and what is lost by the simplifications used today?",
+    "Will grid operators hand decisions to computers, or will AI stay an assistant in the control room?"
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "episode_id": "cob-tuesday-2026-08-26-were-at-the-beginning-of-a",
+  "one_liner": "a16z's Erin Price-Wright argues load growth, aging equipment and physical AI have reopened energy to venture capital, but deployment and permitting certainty, not model quality, will decide who wins.",
+  "summary": "Erin Price-Wright, a general partner running a16z's American Dynamism practice, explains that about half its portfolio sells to government and half supports the Western industrial base. The firm funds from $1 million seed checks to billion-dollar growth rounds, with investors such as Carlyle, Apollo and JPMorgan now arriving earlier than they once did. She sees two models: selling into incumbents, as with Ulysses' autonomous submarines replacing contractor boats and divers for offshore inspection, and replacing them, as with Mariana Minerals running its own AI-first mines. Venture stayed away from energy because decades of load growth were offset by efficiency. She says that low-hanging fruit is gone, while AI, reindustrialization and electrification add load just as equipment reaches a replacement cycle. Applying the shift from $4 million to $250,000 missiles, she casts transformers as Cold War hardware that solid-state designs could replace. She calls deployment the bottleneck for physical AI: a good model is 1% of the journey, and the rest is edge cases, safety, labor and regulation, so founders should automate one activity where the economics work. China leads on deployment and process knowledge, she says, including critical mineral refining, while the US leads on experimentation. She ranks permitting very high on her policy list, wanting certainty and a decision on a known timeline rather than fewer rules, and reports that LLMs already speed applications. On data centers she calls the question an IQ test: regions that learn to build them will capture decades of growth. She closes on procurement, codifying executive-order gains, and finding young technical staff inside large companies.",
+  "why_it_matters": "This is a clear statement of how a leading venture investor underwrites energy and industrial technology, and of what it expects from permitting and data center siting. It should be read as an interested party's thesis: she holds positions in these categories, and her claims on transformers, efficiency and data center benefits are mostly unsupported in the episode. Its use is in showing where capital is heading, including solid-state transformers, robotic offshore inspection, AI-first mining and LLM permitting, and it dates the market's August 2026 mood: TTF near $23/MMBtu, and IPPs down on higher rates and state-level data center opposition.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Erin Price-Wright",
+      "role": "General Partner, American Dynamism; former head of product for Palantir's data analytics and machine learning program",
+      "org": "Andreessen Horowitz"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "Market recap",
+      "summary": "Michael Bradley covers Treasury yields, WTI near $82/bbl, TTF near $23/MMBtu with low EU storage, and the sell-off in IPPs and distributed generation on rates and state data center opposition."
+    },
+    {
+      "at": "00:07:15",
+      "title": "What American Dynamism is",
+      "summary": "Half the portfolio sells to government and half supports the Western industrial base, in response to decades of offshoring and brittle supply chains. The firm says it was often alone funding hardware in 2021 and 2022."
+    },
+    {
+      "at": "00:10:54",
+      "title": "Capital stack and business models",
+      "summary": "Checks run from $1 million to $1 billion, and traditional capital arrives earlier than before. Companies either sell into incumbents, like Ulysses in offshore inspection, or replace them, like Mariana Minerals in mining."
+    },
+    {
+      "at": "00:18:09",
+      "title": "Why now, and why venture is returning to energy",
+      "summary": "Talent, technology, capital, need and bipartisan policy overlap. Load growth has returned after decades of being offset by efficiency, and equipment is aging out at the same time."
+    },
+    {
+      "at": "00:23:36",
+      "title": "Talent and allies",
+      "summary": "The engineering fellows program places young engineers in the category. Allied partners supply know-how such as turbine manufacturing, and Ukraine shows how to build cheap and at scale, a lesson she extends to transformers."
+    },
+    {
+      "at": "00:30:52",
+      "title": "Deployment as the physical AI bottleneck",
+      "summary": "Unlike LLMs, physical AI has to survive edge cases, safety, labor and regulation. She prefers founders automating one economic activity over those pitching a fully automated factory."
+    },
+    {
+      "at": "00:36:13",
+      "title": "China and permitting",
+      "summary": "China has the edge in unilateral speed and process knowledge, the US in experimentation. Permitting needs a decision on a bankable timeline, and LLMs are already speeding applications."
+    },
+    {
+      "at": "00:43:38",
+      "title": "Data centers as an IQ test",
+      "summary": "She blames tech leaders for a poor public story and argues private capital can fund grid modernization. Regions that learn to build data centers will lead in later factory waves."
+    },
+    {
+      "at": "00:49:45",
+      "title": "Ten-year view and government as customer",
+      "summary": "Energy, critical minerals and manufacturing are named as the sectors most exposed to disruption. Procurement is changing, and government can pay for first units that are not yet commercially viable."
+    },
+    {
+      "at": "00:56:04",
+      "title": "Durability and advice to CEOs",
+      "summary": "Executive-order gains must be codified to outlast political cycles. CEOs should give top cover to startups and find the young technical people buried in their organizations."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About half of a16z's American Dynamism portfolio companies sell directly to government, and the other half support the broader Western industrial base.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:07:15",
+      "quote": "about half of our portfolio companies sell into the government",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "a16z says venture investors were not interested in funding hardware businesses in 2021 and 2022, leaving it to underwrite multiple rounds of some companies because they were chasing SaaS.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:09:03",
+      "quote": "Venture investors are were not interested in funding hardware businesses in 2021 and 2022.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "a16z's checks in this category run from about $1 million at the earliest stage to $100 million to $1 billion growth rounds, and at later stages traditional capital such as Carlyle, Apollo and JPMorgan now underwrites companies two or three stages earlier than it historically would have.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:12:55",
+      "quote": "underwrite some of these businesses as they start to scale, but maybe two or three clicks before",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore oil and gas inspection, maintenance and survey work is a major cost line done by contractor boats, crews and divers whose capacity is booked up years ahead, which Price-Wright says makes it a good fit for small autonomous submarines such as those built by a16z portfolio company Ulysses.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:14:56",
+      "quote": "the capacity of these contracting firms is booked up years in advance",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mariana Minerals, an AI-first vertically integrated mining and refining company backed by a16z, bids for projects and buys mine sites itself because selling technology to slow-moving miners does not make sense, and it plans to sell the same commodity at a lower production cost.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:14:56",
+      "quote": "We're just going to do the mining ourselves.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Blue-chip venture capital avoided energy partly because US load growth over three-plus decades was essentially offset by efficiency gains, and Price-Wright argues the low-hanging efficiency gains are now exhausted just as large load growth appears.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:19:48",
+      "quote": "essentially offset by efficiency gains",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright says new load growth is coinciding with industrial and grid equipment aging out into a large replacement cycle, a combination the US has not seen in several decades.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:19:48",
+      "quote": "we're getting to a big replacement cycle",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright identifies three sources of new US load: AI data centers, reindustrialization such as factories, refining and domestic chips, and broader electrification in which a replacement machine may be a larger electric load than the one it displaces.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:21:46",
+      "quote": "the new machine might be more you know more of an electric load than the old machine",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright says allies hold manufacturing know-how the US need not reinvent, naming Japan, Korea and Germany as the countries that know how to make turbines.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:26:56",
+      "quote": "who knows how to manufacture turbines? It's the Japanese, the Koreans, and the Germans.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright compares transformers to Cold War missiles: exquisite heavy equipment from a 1960s or 1970s design, hard to procure and repair, with the US depending on a single domestic supplier of cold-rolled electrical steel.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:28:56",
+      "quote": "There's only one supplier that makes cold roll electric steel in the United States.",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright claims solid-state transformers built with silicon carbide and software can combine eight pieces of equipment into one, at a fraction of the price and much higher efficiency, with modular manufacture and easier repair. She gives no cost or efficiency data, and her firm invests in the theme.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:28:56",
+      "quote": "combine eight pieces of equipment into one piece of equipment for a fraction of the price",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Physical AI is harder to improve than large language models because a cloud model gets instant feedback, while a robot model reaching a good baseline is only about 1% of the journey before battery charging, falls, actuator wear and other field edge cases.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:30:52",
+      "quote": "you can get to a baseline pretty good model and that's like 1% of the journey",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright ranks deployment as the biggest bottleneck to physical AI, because it bundles safety, regulatory, labor and training concerns, and a16z looks for teams with an edge from having worked in the target industry.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:32:46",
+      "quote": "the actual deployment of physical AI systems is is really really hard process",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright's test for an automation pitch is unit economics: start with one factory-line activity that has enough scale and standardization to justify automation, fill the gaps with people, and expand piece by piece.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:34:11",
+      "quote": "one activity on a factory line where you have enough scale and standardization",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright argues China's top-down model excels at copying one nuclear design a hundred times, while the US is more likely to produce the next great design by trying many, though China's 30 years of process knowledge will be hard to win back.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:37:23",
+      "quote": "the process knowledge I think that China has gained over the last 30 years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright says 90 percent or more of the critical minerals used every day are refined in China rather than mined there, and rebuilding that skill in the US needs concentrated private and public effort. This is a broad figure with no named mineral or source.",
+      "kind": "number",
+      "speaker": "Erin Price-Wright",
+      "at": "00:38:24",
+      "quote": "90 plus percent of the critical minerals we use every day are not mined in China but they're refined in China",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Price-Wright defines the permitting fix as regulatory certainty rather than fewer rules: a developer that follows the process needs a timeline it can underwrite with investors and a decision, even a denial, from accountable regulators.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:39:35",
+      "quote": "there is a timeline that I can tell my investors",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright says a16z's nuclear and mining portfolio companies use LLMs to move through permitting much faster, and that state regulators in Utah asked one company for access to its software to do their own reviews faster.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:41:36",
+      "quote": "our companies are using LLMs to move through a permitting process much faster",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright frames data center demand as private capital available to subsidize complete modernization and redevelopment of the grid, and says the tech industry has done a very bad job of telling that story. She offers no figures, and whether ratepayers gain depends on tariff design.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:44:38",
+      "quote": "a ton of private capital right now available to essentially subsidize the complete modernization",
+      "concepts": [
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Price-Wright says data center construction builds a high-skilled EPC base in electrical, plumbing, structural and HVAC work, with racks such as Nvidia's Vera Rubin heavy enough to require structural work, even if the jobs at one site may last only 12 months.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:46:40",
+      "quote": "the specific jobs for one specific data center might only last 12 months",
+      "concepts": [
+        "Data Center",
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Government can act as first buyer of new battery or nuclear technology, with what Price-Wright calls a 100x willingness to pay relative to the private sector when the first 10 units are too expensive to be commercially viable.",
+      "kind": "mechanism",
+      "speaker": "Erin Price-Wright",
+      "at": "00:54:52",
+      "quote": "they have a 100x willingness to pay relative to the private sector",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Palantir took about 15 years and a suit against its customer to win its first $100 million program of record, while Price-Wright says a16z companies have won contracts of several hundred million dollars within two to three years of operating.",
+      "kind": "fact",
+      "speaker": "Erin Price-Wright",
+      "at": "00:52:25",
+      "quote": "It took Palunteer about 15 years and suing the government",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price-Wright says the last 18 months of fast company progress leaned on executive orders, and those gains must now be converted into codified regulatory wins and longer-term contracts so entrepreneurs can plan.",
+      "kind": "opinion",
+      "speaker": "Erin Price-Wright",
+      "at": "00:56:04",
+      "quote": "translate a lot of that into regulatory wins",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In August 2026 Michael Bradley attributed declines of 8% to 15% over a month in IPPs, large generators and distributed generation companies to rising interest rates and state-level opposition to data centers, citing Pennsylvania and Texas.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59",
+      "quote": "state level opposition to data centers",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "10-year US Treasury yield",
+      "value": "about 4.65",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "Core PCE consensus, year over year",
+      "value": "about 3.3",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "WTI crude price",
+      "value": "about 82",
+      "unit": "$/bbl",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:02:30"
+    },
+    {
+      "metric": "TTF gas price in US dollar equivalent",
+      "value": "about 23",
+      "unit": "$/MMBtu",
+      "as_of": "2026-08",
+      "region": "Europe",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "Projected EU gas storage at end of injection season at current injection pace",
+      "value": "about 75",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "Europe",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "Energy sector monthly gain",
+      "value": "5 to 6",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "Refiner monthly gain",
+      "value": "12 to 13",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "Electric utility decline over the last month",
+      "value": "about 5",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "IPP, large generator and distributed generation decline over the last month",
+      "value": "8 to 15",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59"
+    },
+    {
+      "metric": "a16z check size range across company life",
+      "value": "1 million to 1 billion",
+      "unit": "$",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Erin Price-Wright",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Cost of an exquisite missile versus a simpler near-equivalent",
+      "value": "4 million versus 250,000",
+      "unit": "$",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Erin Price-Wright",
+      "at": "00:26:56"
+    },
+    {
+      "metric": "Share of commonly used critical minerals refined in China",
+      "value": "90+",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": "China",
+      "speaker": "Erin Price-Wright",
+      "at": "00:38:24"
+    },
+    {
+      "metric": "Equipment consolidated into one solid-state transformer unit",
+      "value": "8",
+      "unit": "pieces of equipment",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Erin Price-Wright",
+      "at": "00:28:56"
+    },
+    {
+      "metric": "Government willingness to pay relative to the private sector for first units",
+      "value": "100",
+      "unit": "multiple",
+      "as_of": "2026-08",
+      "region": "US",
+      "speaker": "Erin Price-Wright",
+      "at": "00:54:52"
+    },
+    {
+      "metric": "Companies expected at the Houston energy technology conference",
+      "value": "100 to 125",
+      "unit": "companies",
+      "as_of": "2026-09-10",
+      "region": "US",
+      "speaker": "John Summers",
+      "at": "00:49:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Exquisite to producible",
+      "explanation": "Take equipment designed decades ago around performance, and redesign it for simpler supply chains and manufacture at near-equal specs, as with a $250,000 missile against a $4 million one. Price-Wright applies the test to transformers and solid-state designs.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:28:56"
+    },
+    {
+      "name": "Sell to incumbents or replace them",
+      "explanation": "Where a big industry feels a bottleneck and pays reliably, sell into it and let it fund R&D. Where it has resisted technology for decades, enter directly and compete on the same commodity at lower cost, as an AI-first miner does.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:14:56"
+    },
+    {
+      "name": "Walk before you run in automation",
+      "explanation": "Automate one activity with enough scale and standardization to pay for itself, keep flexible people around it, then extend. Full automation may be an end goal, but it is not an economic plan.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:34:11"
+    },
+    {
+      "name": "Permitting as bankable timeline",
+      "explanation": "Judge a permitting system by whether a rule-following developer gets a decision on a schedule it can underwrite, not by how many rules exist. A clear denial is better than a decision passed around between agencies.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:39:35"
+    },
+    {
+      "name": "Data centers as a regional IQ test",
+      "explanation": "Treat data center siting as practice for later industrial waves. Regions that learn to add capacity, modernize grids and build a skilled EPC community are positioned to win later robotics, defense and chip factories.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:46:40"
+    },
+    {
+      "name": "Government as first-unit subsidizer",
+      "explanation": "A high-paying government buyer can absorb the cost of the first units of a new technology, carrying it to the scale at which it can enter commercial markets.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:54:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Energy, critical minerals and manufacturing will be massively disrupted by technology, especially AI, over the next decade.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:51:23",
+      "quote": "these three categories will be pretty massively disrupted",
+      "deadline": "2036"
+    },
+    {
+      "text": "Regions that work out how to build data centers will take the lion's share of economic growth for the next two or three decades.",
+      "speaker": "Erin Price-Wright",
+      "at": "00:46:40",
+      "quote": "the regions that figure out how to do this for data centers",
+      "deadline": "2046"
+    },
+    {
+      "text": "EU gas prices, then around $23/MMBtu, will go higher because storage injections are too slow.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59",
+      "quote": "they're going to go higher",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "If injections stay at the current pace, EU gas storage will end the injection season at around the 75% minimum level.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:59",
+      "quote": "we're going to basically hit minimum storage levels and that's around 75%",
+      "deadline": "2026-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Full factory automation",
+      "position": "Price-Wright rejects full automation pitched without economics, and backs founders who automate one justified activity at a time.",
+      "against": "Founders and investors who pitch fully automating a factory from the start",
+      "speaker": "Erin Price-Wright",
+      "at": "00:34:11"
+    },
+    {
+      "topic": "Top-down industrial policy for nuclear",
+      "position": "Trying many reactor designs is more likely to yield the next great design than copying one design a hundred times.",
+      "against": "China's top-down approach of standardizing one design and repeating it",
+      "speaker": "Erin Price-Wright",
+      "at": "00:37:23"
+    },
+    {
+      "topic": "Scope of permitting reform",
+      "position": "Environmental rules make the country better, so reform should bring certainty and timely decisions rather than remove all permitting.",
+      "against": "The view that permitting should simply be removed",
+      "speaker": "Erin Price-Wright",
+      "at": "00:39:35"
+    },
+    {
+      "topic": "Local resistance to data centers",
+      "position": "Saying no to data centers means opting out of the coming industrial growth, so the outcome will split regions into winners and losers.",
+      "against": "Communities and states opposing data center construction",
+      "speaker": "Erin Price-Wright",
+      "at": "00:46:40"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Electrification",
+    "Project Certainty",
+    "Energy Affordability",
+    "Flexible Data Center",
+    "Engineering Procurement and Construction Contract",
+    "First-of-a-Kind Plant",
+    "Title Transfer Facility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Physical AI",
+      "definition": "AI that controls robots and other machines doing work in the physical world, where progress depends on field deployment as well as model quality.",
+      "aliases": [
+        "physical artificial intelligence"
+      ]
+    },
+    {
+      "name": "Solid-State Transformer",
+      "definition": "A power-electronics transformer, for example using silicon carbide devices, that replaces a conventional iron-core and copper unit and integrates functions controlled in software.",
+      "aliases": [
+        "solid state transformer",
+        "SST"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Andreessen Horowitz",
+      "kind": "company"
+    },
+    {
+      "name": "Erin Price-Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Ulysses",
+      "kind": "company"
+    },
+    {
+      "name": "Mariana Minerals",
+      "kind": "company"
+    },
+    {
+      "name": "Palantir",
+      "kind": "company"
+    },
+    {
+      "name": "SpaceX",
+      "kind": "company"
+    },
+    {
+      "name": "Nvidia",
+      "kind": "company"
+    },
+    {
+      "name": "Veriten",
+      "kind": "company"
+    },
+    {
+      "name": "Energy & Industrial Technology Showcase",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "American Dynamism manifesto",
+      "author": "Katherine and David, a16z partners",
+      "at": "00:09:03"
+    },
+    {
+      "kind": "podcast",
+      "title": "C.O.B. Tuesday episode with Alan Armstrong on permitting",
+      "author": null,
+      "at": "00:38:24"
+    }
+  ],
+  "open_questions": [
+    "How much cheaper and more efficient are solid-state transformers in real deployments, and when could they displace conventional units at grid scale?",
+    "Has the efficiency offset to US load growth really been exhausted, or would new load at higher prices bring more efficiency?",
+    "Does private data center capital actually modernize the grid for other customers, or do costs shift to ratepayers?",
+    "Can permitting and procurement gains made by executive order survive political, business and commodity cycles?",
+    "Can the US rebuild critical mineral refining process knowledge quickly enough to matter?"
+  ]
+}

@@ -5,6 +5,8 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-padding-top: calc(var(--top-offset) + 1.5rem);
+  /* A scrollbar appearing after the first draw must not narrow the map and restart it. */
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -185,6 +187,7 @@ code { overflow-wrap: anywhere; }
   max-width: 34rem;
   padding: 2rem 0;
 }
+.empty h1 { font-size: var(--text-xl); }
 .empty svg { width: 7.5rem; height: 1.5rem; margin-bottom: 0.25rem; color: var(--ink-2); }
 .empty__how { color: var(--ink-2); font-size: var(--text-sm); }
 

@@ -1,0 +1,426 @@
+{
+  "episode_id": "rbn-blogcast-2026-10-08-hazy-shade-of-winter-eu-to",
+  "one_liner": "Europe's 2026 gas storage shortfall is mainly a German problem: 59% full against 80% elsewhere, because lost Russian pipeline gas, Asian bids for LNG and a flat forward curve removed both supply and the incentive to inject.",
+  "summary": "RBN argues that the headline EU storage figure, just over 70% full as the gas year began on October 1, hides where the problem sits. Germany holds 22% of EU storage capacity but is only 59% full, while the other 26 nations are 80% full, which is not alarming. The EU had already relaxed its November 1 target from 90% to 80% in April because of high costs and market constraints. The blog then explains how Germany got here. It stopped Russian pipeline deliveries after 2022 and installed four FSRUs, but LNG has replaced only a small share of the lost volume. Uniper, once the largest importer of Russian gas, was nationalized and has had less capital flexibility. The Persian Gulf conflict removed Qatari LNG, Asian buyers outbid Europe for US cargoes, and even German buyers SEFE and RWE resold Atlantic LNG east of Suez, until Germany ordered SEFE to procure and store 8 TWh by December 15. The final blow is that TTF forwards, about level with JKM and well above Henry Hub, offer no economic reason to inject and withdraw later. Traders may be pricing an end to hostilities, but RBN says that alone cannot fix German storage. For the winter it expects utilities to limit early withdrawals, relying on fuel switching and interruptible contracts in Q4 2026 to protect January and February. Weak industrial demand acts as a buffer, and a strong El Nino may help, though Dunkelflauten can raise gas-fired power burn at short notice. The shortfall is structural and will recur until more LNG import capacity arrives, with Brunsbuettel due in 2027 and Stade in 2029. The long-term question is whether Russian pipeline gas returns.",
+  "why_it_matters": "For anyone following US gas and LNG, this explains how a marginal US cargo is pulled between Asia and Europe and why low European storage does not automatically mean high forward prices or stronger US LNG pull. It also shows that a mandate, not the market, is filling German storage this winter, which leaves Europe as a weather-dependent source of LNG demand and price risk through Q1 2027.",
+  "signal": 3,
+  "pillars": ["natural-gas", "trading-risk", "reliability-resilience"],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "EU storage picture at the start of the gas year",
+      "summary": "EU storage is just over 70% full on the October 1 start of the gas year and filling slowly, after a colder than expected winter and the loss of Persian Gulf LNG."
+    },
+    {
+      "at": "00:01:08",
+      "title": "The shortfall sits in Germany",
+      "summary": "Germany has 22% of EU capacity and is 59% full; the rest of the EU is 80% full. The 2022-era 90% November 1 target was relaxed to 80% in April 2026."
+    },
+    {
+      "at": "00:02:08",
+      "title": "Supply history: Russian pipeline loss, FSRUs and Uniper",
+      "summary": "Germany cut Russian pipeline gas and added four FSRUs, but LNG replaced only a small part of the volume. Uniper's nationalization tightened its capital, and Germany began selling down its 99% stake in May."
+    },
+    {
+      "at": "00:02:08",
+      "title": "Persian Gulf conflict and cargo diversion",
+      "summary": "US cargoes replaced Qatari LNG in Asia because Asian buyers outbid Europe. SEFE and RWE resold Atlantic LNG east of Suez, Germany then ordered SEFE to store 8 TWh, and QatarEnergy bought cargoes to keep customers whole."
+    },
+    {
+      "at": "00:04:18",
+      "title": "No economic incentive to store",
+      "summary": "TTF forwards near JKM and well above Henry Hub do not justify injection, possibly because traders price an end to hostilities and a return of Qatari and Abu Dhabi LNG. RBN says those events cannot fix German storage alone."
+    },
+    {
+      "at": "00:04:18",
+      "title": "How Germany will manage the winter",
+      "summary": "Utilities are expected to hold back early withdrawals, using fuel switching and interruptible contracts in Q4 2026. Depressed industrial demand acts as a buffer rather than a deliberate conservation policy."
+    },
+    {
+      "at": "00:05:23",
+      "title": "Weather, Dunkelflauten and heat pumps",
+      "summary": "A strong El Nino points to a warmer, wetter winter, but low-wind, low-sun periods raise gas-fired power needs. Batteries and nearly 1.1 million heat pumps added in 2023-2025 help in the longer term."
+    },
+    {
+      "at": "00:06:24",
+      "title": "Structural fix: LNG terminals and the Russian question",
+      "summary": "Shortage concerns will recur until land-based LNG capacity at Brunsbuettel (2027) and Stade (2029) arrives. The bigger question is whether Russian pipeline gas, including repaired Nord Stream lines, returns."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EU underground gas storage was just over 70% full as the European gas year began on October 1, 2026, and was filling too slowly to meet storage targets.",
+      "kind": "number",
+      "speaker": "Richard Pratt",
+      "at": "00:00:02",
+      "quote": "are just over 70% full and growing slowly",
+      "concepts": ["Working Gas", "Injection Season"],
+      "confidence": "high"
+    },
+    {
+      "text": "Germany holds 22% of EU gas storage capacity but was only 59% full in early October 2026, which makes it the main location of the European shortfall.",
+      "kind": "number",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08",
+      "quote": "which boasts 22% of the EU's total gas storage capacity, but where gas stocks are only 59% full",
+      "concepts": ["Working Gas", "Working Storage Capacity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Excluding Germany, storage across the other 26 EU nations was 80% full in early October 2026, a level RBN calls not immediately concerning. The source's own figures imply an EU average near 75%, not just over 70%, so the 80% or the headline may be on a different date or basis.",
+      "kind": "number",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08",
+      "quote": "storage levels across the remaining 26 nations are 80% full",
+      "concepts": ["Working Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The EU's goal of 90% full storage by November 1, set in 2022 after the Russian gas crisis and very low 2021 inventories, was relaxed to 80% in April 2026 because of high costs and market constraints.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08",
+      "quote": "the EU decided in April to relax its November 1st target to 80%",
+      "concepts": ["Working Gas", "Injection Season"],
+      "confidence": "high"
+    },
+    {
+      "text": "German storage has run well below both the prior year and the pre-invasion normal range since April 2026.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08",
+      "quote": "storage levels since April well below the previous year",
+      "concepts": ["Working Gas", "Injection Season"],
+      "confidence": "high"
+    },
+    {
+      "text": "Despite four FSRUs on the German coast and rising LNG imports since March 2023, LNG has replaced only a small percentage of the Russian pipeline gas Germany lost after 2022.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:02:08",
+      "quote": "LNG can only replace a small percentage of the lost Russian pipeline gas volumes",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Uniper, formerly Germany's largest importer of Russian gas, was nationalized in 2022 and then had limited capital flexibility while it rebuilt its finances. Germany began selling down its 99% stake in May 2026.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:02:08",
+      "quote": "Germany initiated a plan to sell down its 99% stake",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "With Qatari LNG lost in the Persian Gulf conflict, US cargoes replaced Qatari deliveries into Asia, because Asian buyers would outbid European buyers, which pulled US-sourced volumes away from Europe.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "Asian LNG buyers have been prepared to outbid European buyers for cargoes",
+      "concepts": ["Liquefied Natural Gas", "Export Arbitrage", "Destination Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Asian premiums led German LNG buyers SEFE and RWE to sell cargoes from Atlantic sources to buyers east of Suez, even though German storage needed the gas.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "to sell LNG cargoes from their Atlantic sources to buyers east of Suez, ignoring German storage needs",
+      "concepts": ["Liquefied Natural Gas", "Destination Flexibility", "LNG Netback"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany has ordered SEFE to procure and store 8 TWh of natural gas by December 15, 2026, a state mandate substituting for the commercial injection that did not happen.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "to procure and store 8 TWh of natural gas by December 15",
+      "concepts": ["Working Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities such as RWE are increasingly acting as traders in their own right, which means portfolio optimisation can run against national supply needs.",
+      "kind": "opinion",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "utilities like RWE are increasingly becoming traders in their own right",
+      "concepts": ["Asset-Backed Trading"],
+      "confidence": "medium"
+    },
+    {
+      "text": "QatarEnergy has been buying LNG cargoes, using part of its idled carrier fleet, to keep customers whole, especially where force majeure does not excuse a cargo cancellation.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "has been busy buying cargoes using some of its now idled fleet of LNG carriers",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LNG now behaves as a commodity: the marginal cargo seeks the highest price, and that price is set by perceptions of supply and demand.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16",
+      "quote": "the marginal cargo is free to search out the highest price",
+      "concepts": ["Liquefied Natural Gas", "Destination Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "As of October 2026, German storage replenishment lacks any economic incentive: TTF forwards, about level with JKM and well above Henry Hub, do not justify buying gas to inject and withdrawing it later.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18",
+      "quote": "do not justify purchasing gas for injection into storage and later withdrawal",
+      "concepts": ["Title Transfer Facility", "Japan Korea Marker", "Henry Hub", "Seasonal Spread", "Storage Intrinsic Value", "Forward Curve"],
+      "confidence": "high"
+    },
+    {
+      "text": "TTF forwards may be soft despite low storage and rising winter demand because traders are pricing in an end to Persian Gulf hostilities, the Strait of Hormuz reopening and Qatari and Abu Dhabi LNG output resuming quickly.",
+      "kind": "opinion",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18",
+      "quote": "traders and gas buyers are pricing in a cessation of Persian Gulf hostilities",
+      "concepts": ["Forward Curve", "Title Transfer Facility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because space-heating gas demand peaks in January and February, German gas utilities are likely to minimise withdrawals early in the winter, using fuel switching and interruptible contracts in Q4 2026.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18",
+      "quote": "gas utilities will try to reduce gas withdrawals as much as possible early in winter",
+      "concepts": ["Withdrawal Season", "Coal-Gas Switching", "Interruptible Transportation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "German industrial gas demand in 2026 is about even with 2025, has trailed 2024 for several months, and has been far below the 2018-2021 average every month this year.",
+      "kind": "fact",
+      "speaker": "Richard Pratt",
+      "at": "00:05:23",
+      "quote": "has been far below the 2018-2021 average every month this year",
+      "concepts": ["Demand Destruction"],
+      "confidence": "high"
+    },
+    {
+      "text": "Depressed German industrial demand is not deliberate stock preservation. Chemicals, metals and glass still run well below pre-crisis levels on high energy costs and weak manufacturing, which acts as a demand-side buffer that lowers withdrawals and the call on pipeline gas and LNG.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:05:23",
+      "quote": "That industrial weakness is effectively providing a demand side buffer",
+      "concepts": ["Demand Destruction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dunkelflauten, periods of low sun and reduced wind, increasingly shape the German power market, reinforcing the need for firm capacity. RBN says they occur more often than every three days and last over 12 hours on average, raising price volatility and unplanned gas-fired generation.",
+      "kind": "mechanism",
+      "speaker": "Richard Pratt",
+      "at": "00:06:24",
+      "quote": "occur on average more frequently than every three days, last on average for over 12 hours",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany added nearly 1.1 million domestic heat pumps between 2023 and 2025, which, with battery storage, should reduce the extreme effects of weather on gas demand over the longer term.",
+      "kind": "number",
+      "speaker": "Richard Pratt",
+      "at": "00:06:24",
+      "quote": "nearly 1.1 million added between 2023 to 2025",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN sees Germany's gas shortfall as structural, so shortage concerns will recur until further LNG import infrastructure is added.",
+      "kind": "opinion",
+      "speaker": "Richard Pratt",
+      "at": "00:06:24",
+      "quote": "concerns over gas shortages will be a recurring phenomenon",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If Russian pipeline gas returns to Europe, Germany would be the main target market, and recommissioning the damaged Nord Stream pipelines could supply significant volumes.",
+      "kind": "opinion",
+      "speaker": "Richard Pratt",
+      "at": "00:07:27",
+      "quote": "Germany will be the major target market",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "EU underground gas storage fullness", "value": "just over 70", "unit": "% full", "as_of": "2026-10", "region": "European Union", "speaker": "Richard Pratt", "at": "00:00:02" },
+    { "metric": "Germany share of EU gas storage capacity", "value": "22", "unit": "%", "as_of": "2026-10", "region": "Germany", "speaker": "Richard Pratt", "at": "00:01:08" },
+    { "metric": "German gas storage fullness", "value": "59", "unit": "% full", "as_of": "2026-10", "region": "Germany", "speaker": "Richard Pratt", "at": "00:01:08" },
+    { "metric": "Gas storage fullness across the other 26 EU nations", "value": "80", "unit": "% full", "as_of": "2026-10", "region": "EU excluding Germany", "speaker": "Richard Pratt", "at": "00:01:08" },
+    { "metric": "Original EU November 1 storage target", "value": "90", "unit": "% full", "as_of": "2022", "region": "European Union", "speaker": "Richard Pratt", "at": "00:01:08" },
+    { "metric": "Relaxed EU November 1 storage target", "value": "80", "unit": "% full", "as_of": "2026-04", "region": "European Union", "speaker": "Richard Pratt", "at": "00:01:08" },
+    { "metric": "FSRUs on the German coast", "value": "4", "unit": "units", "as_of": "2026-10", "region": "Germany", "speaker": "Richard Pratt", "at": "00:02:08" },
+    { "metric": "German state stake in Uniper", "value": "99", "unit": "%", "as_of": "2026-05", "region": "Germany", "speaker": "Richard Pratt", "at": "00:02:08" },
+    { "metric": "Gas SEFE is ordered to procure and store by December 15", "value": "8", "unit": "TWh", "as_of": "2026-12-15", "region": "Germany", "speaker": "Richard Pratt", "at": "00:03:16" },
+    { "metric": "Average Dunkelflaute duration", "value": "over 12", "unit": "hours", "as_of": "2026", "region": "Germany", "speaker": "Richard Pratt", "at": "00:06:24" },
+    { "metric": "Average interval between Dunkelflaute events", "value": "under 3", "unit": "days", "as_of": "2026", "region": "Germany", "speaker": "Richard Pratt", "at": "00:06:24" },
+    { "metric": "Domestic heat pumps added 2023 to 2025", "value": "nearly 1.1 million", "unit": "units", "as_of": "2025", "region": "Germany", "speaker": "Richard Pratt", "at": "00:06:24" },
+    { "metric": "Planned Stade land-based LNG import capacity, due 2029", "value": "1.29", "unit": "Bcf/d", "as_of": "2026-10", "region": "Germany", "speaker": "Richard Pratt", "at": "00:06:24" },
+    { "metric": "Planned Brunsbuettel LNG import capacity, due 2027", "value": "up to 0.9", "unit": "Bcf/d", "as_of": "2026-10", "region": "Germany", "speaker": "Richard Pratt", "at": "00:06:24" }
+  ],
+  "mental_models": [
+    {
+      "name": "Decompose the aggregate storage number",
+      "explanation": "Before reading a regional storage percentage as a crisis, split it by capacity share. Germany's 22% of capacity at 59% full drags down an EU total whose remainder is 80% full, so the problem is national and the remedies should be too.",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08"
+    },
+    {
+      "name": "Storage fills on the spread, not on the fill level",
+      "explanation": "Commercial injection needs a forward price structure that pays for buying now and withdrawing later. Low inventories do not fill themselves: if the forward curve is soft, as when traders expect supply to return, nobody injects even while stocks look dangerously low, and a government mandate has to step in.",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18"
+    },
+    {
+      "name": "The marginal LNG cargo has no nationality",
+      "explanation": "Once LNG is free to go to the highest bid, a country's own buyers will resell Atlantic cargoes east of Suez if Asia pays more. Holding LNG contracts is not the same as securing supply for national storage.",
+      "speaker": "Richard Pratt",
+      "at": "00:03:16"
+    },
+    {
+      "name": "Spend flexibility early to protect the peak",
+      "explanation": "With short stocks and demand peaking in January and February, operators use fuel switching and interruptible contracts in Q4 to keep gas in the ground for the months when no substitute is enough.",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18"
+    },
+    {
+      "name": "Demand destruction as an involuntary buffer",
+      "explanation": "Lost industrial output can do the work of storage by reducing withdrawals and import needs, but that buffer reflects economic weakness rather than policy and would shrink if industry recovered.",
+      "speaker": "Richard Pratt",
+      "at": "00:05:23"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "EU gas storage will miss its relaxed November 1, 2026 target of 80% full.",
+      "speaker": "Richard Pratt",
+      "at": "00:00:02",
+      "quote": "to the extent that Europe cannot meet its storage targets",
+      "deadline": "2026-11-01"
+    },
+    {
+      "text": "Germany may enter winter 2026-27 with less gas in storage than it held entering winter 2025-26.",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18",
+      "quote": "Germany may enter this winter with less gas in storage than it did in 2025",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Germany will see fuel switching and use of interruptible gas contracts to moderate demand during Q4 2026.",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18",
+      "quote": "fuel switching and the use of interruptible gas contracts to moderate demand during Q4 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "The strong El Nino will bring Germany a warmer and wetter winter than in recent years.",
+      "speaker": "Richard Pratt",
+      "at": "00:05:23",
+      "quote": "expected to bring a warmer and wetter winter than in recent years",
+      "deadline": "2027-03"
+    },
+    {
+      "text": "The Brunsbuettel LNG facility, supplying up to 0.9 Bcf/d, will start up in 2027.",
+      "speaker": "Richard Pratt",
+      "at": "00:06:24",
+      "quote": "due for startup in 2027",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Hanseatic Energy Hub's land-based Stade LNG terminal, importing 1.29 Bcf/d, will come online in 2029.",
+      "speaker": "Richard Pratt",
+      "at": "00:06:24",
+      "quote": "That facility is due online in 2029",
+      "deadline": "2029-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a Gulf peace resolves the German storage risk",
+      "position": "An end to hostilities, the reopening of Hormuz and a rapid return of Qatari and Abu Dhabi LNG cannot rectify Germany's storage problem on their own.",
+      "against": "The view implied by soft TTF forward prices, held by traders and gas buyers, that a return of Gulf supply removes the need to pay for storage.",
+      "speaker": "Richard Pratt",
+      "at": "00:04:18"
+    },
+    {
+      "topic": "Reading the EU storage headline",
+      "position": "The EU-wide figures are striking but misleading, because the shortage is mainly German and the other 26 nations are at 80%.",
+      "against": "Trade press skepticism that treats the shortfall as a Europe-wide replenishment problem.",
+      "speaker": "Richard Pratt",
+      "at": "00:01:08"
+    }
+  ],
+  "concepts": [
+    "Liquefied Natural Gas",
+    "Working Gas",
+    "Working Storage Capacity",
+    "Injection Season",
+    "Withdrawal Season",
+    "Seasonal Spread",
+    "Storage Intrinsic Value",
+    "Forward Curve",
+    "Title Transfer Facility",
+    "Japan Korea Marker",
+    "Henry Hub",
+    "Destination Flexibility",
+    "LNG Netback",
+    "Export Arbitrage",
+    "Asset-Backed Trading",
+    "Coal-Gas Switching",
+    "Interruptible Transportation",
+    "Demand Destruction",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [
+    {
+      "name": "EU Gas Storage Target",
+      "definition": "The European Union's goal for how full underground gas storage must be by November 1, set at 90% in 2022 and relaxed to 80% in April 2026.",
+      "aliases": ["EU storage target", "November 1 storage target"]
+    },
+    {
+      "name": "Floating Storage and Regasification Unit",
+      "definition": "A ship moored at a port that stores LNG and turns it back into gas for the grid, a faster way to add import capacity than a land terminal.",
+      "aliases": ["FSRU", "FSRUs"]
+    },
+    {
+      "name": "Dunkelflaute",
+      "definition": "A period of low sunshine and reduced wind that cuts renewable output and raises the need for firm power, often gas-fired.",
+      "aliases": ["Dunkelflauten", "dark doldrums"]
+    }
+  ],
+  "entities": [
+    { "name": "European Union", "kind": "organization" },
+    { "name": "Germany", "kind": "market" },
+    { "name": "Title Transfer Facility", "kind": "market" },
+    { "name": "Japan Korea Marker", "kind": "market" },
+    { "name": "Henry Hub", "kind": "market" },
+    { "name": "Uniper", "kind": "company" },
+    { "name": "Securing Energy for Europe", "kind": "company" },
+    { "name": "RWE", "kind": "company" },
+    { "name": "QatarEnergy", "kind": "company" },
+    { "name": "Hanseatic Energy Hub", "kind": "company" },
+    { "name": "RBN Energy", "kind": "company" },
+    { "name": "Richard Pratt", "kind": "person" },
+    { "name": "Russian invasion of Ukraine", "kind": "event" },
+    { "name": "Persian Gulf conflict", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "other", "title": "Out of Gas", "author": "RBN Energy", "at": "00:01:08" },
+    { "kind": "other", "title": "Sisters Are Doing It For Themselves", "author": "RBN Energy", "at": "00:03:16" },
+    { "kind": "report", "title": "LNG Voyager", "author": "RBN Energy", "at": "00:03:16" }
+  ],
+  "open_questions": [
+    "Why do the source's figures not reconcile: 22% of capacity at 59% and 78% at 80% implies about 75% for the EU, not just over 70%?",
+    "What forward spread would be needed to restore commercial injection in Germany, given that the source gives no TTF summer-winter figures?",
+    "Will the 8 TWh SEFE mandate be enough to change Germany's position, and will it be repeated next year?",
+    "Would German industrial demand recover if gas prices fell, removing the demand-side buffer?",
+    "To what extent will Russian pipeline gas, including repaired Nord Stream lines, return to Europe?",
+    "Can Dunkelflaute-driven gas burn offset the demand relief from a mild El Nino winter?"
+  ]
+}

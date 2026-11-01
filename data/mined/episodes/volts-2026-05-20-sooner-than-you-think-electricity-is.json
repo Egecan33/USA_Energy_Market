@@ -1,0 +1,887 @@
+{
+  "episode_id": "volts-2026-05-20-sooner-than-you-think-electricity-is",
+  "one_liner": "Sparkfund's Pier LaFarge argues Minnesota's 5-0 approval of Xcel-owned distributed batteries shows storage plus data center load can spread fixed wires costs and make power cheaper, and boring, by about 2030.",
+  "summary": "David Roberts interviews Pier LaFarge, founder and CEO of Sparkfund, whose company helped design and will run Capacity*Connect, Xcel Energy's 200 MW distributed battery procurement that the Minnesota commission approved 5-0. Xcel will own and operate one- to three-megawatt containerized batteries on rented land, treating them as ordinary distribution infrastructure. LaFarge then makes the general case. The grid was built for its peak 50 to 100 hours, so much of it sits idle, and batteries move energy from slack hours to constrained ones. Because wires dominate delivered cost, rates are roughly a fixed wires cost divided by units sold, so added load lowers rates if it can be served without proportionate new build. He estimates 200 to 400 GW of utilization headroom, enough for near-term data centers but not long-term electrification, so new transmission and generation are still needed in parallel. Batteries belong closest to the local constraint: Southern Company went from about 50 MW to about 6.8 GW of utility-scale storage because its constraint is transmission, while Xcel's case is distribution. The conversation then tests the Minnesota model against VPPs, energy democracy, ratepayer risk and spending discipline. LaFarge answers that the commission held ratepayers own the grid, that all value above the fixed return is socialized, and that 80 percent of procurement value is bid competitively. He concedes that consumer finance models such as Sunrun's, which spent the most opposing the plan, are at risk. He argues vertically integrated utilities can move faster than restructured markets stuck at the bottom of a U curve, and that data centers need only pay their fair share. He predicts that by 2030 nominal rates will fall in states with substantial data center growth. His stake is direct: Sparkfund sells this procurement model.",
+  "why_it_matters": "The episode gives a compact statement of the fixed-cost spreading argument behind large-load rate relief and a first large precedent for utility-owned distributed storage in rate base. Anyone tracking rate cases, IRPs or DER policy can use it to test claims from PG&E, Southern and I&M, and it frames a live fight between regulated batteries and third-party finance models. The argument comes from a vendor to that model, and its key figures were given from memory, so they need checking against filings.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Pier LaFarge",
+      "role": "Founder and CEO",
+      "org": "Sparkfund"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0007",
+      "title": "What Capacity*Connect is",
+      "summary": "Xcel filed a 200 MW distributed capacity procurement in its IRP, approved 5-0 over distributed solar opposition. The utility owns and operates batteries of one to three megawatts per site and pays hosts rent for a few thousand square feet."
+    },
+    {
+      "at": "p0026",
+      "title": "Built to peak and the social compact",
+      "summary": "The grid is sized for the tightest 50 to 100 hours because electricity is treated as an inelastic good with an obligation to serve. Roberts contrasts this with highways. The result is roughly 50 percent utilization, and batteries can shift energy from slack hours into peaks."
+    },
+    {
+      "at": "p0041",
+      "title": "Why more load can lower rates",
+      "summary": "Rates are framed as wires cost divided by units sold. Added load lowers unit cost only if it does not require proportionate new infrastructure. Headroom is put at 200 to 400 GW on a 1,200 GW grid, so utilization and new build are presented as complements."
+    },
+    {
+      "at": "p0066",
+      "title": "Why distribute batteries at all",
+      "summary": "Batteries of about 1 MW or more can carry telemetry that lets utilities dispatch and accredit them. Value rises with proximity to the constraint. LaFarge wants the seven or eight value streams listed so vendors stop claiming ones their equipment cannot deliver."
+    },
+    {
+      "at": "p0081",
+      "title": "Southern Company and utility-scale storage",
+      "summary": "Southern moved from about 50 MW of planned batteries to about 6.8 GW because load growth made them the least-cost answer and its constraint is transmission. PG&E and Indiana Michigan Power are cited as further cases of data centers lowering rates."
+    },
+    {
+      "at": "p0101",
+      "title": "Grid assets versus VPPs and energy democracy",
+      "summary": "Capacity*Connect is compared with Xcel's Colorado VPP. Grid assets socialize all value, while customer-paid assets split it. LaFarge cites the commission's finding that ratepayers own the grid and argues third-party programs remain available."
+    },
+    {
+      "at": "p0114",
+      "title": "Risk, discipline and competition",
+      "summary": "Roberts raises ratepayer risk and weak spending discipline under guaranteed returns. LaFarge replies with regulator prudence review and a requirement that 80 percent of procurement value be bid competitively. Roberts notes that commissions vary in quality."
+    },
+    {
+      "at": "p0125",
+      "title": "Who gets squeezed out",
+      "summary": "LaFarge concedes consumer finance models are at risk and says Sunrun spent the most opposing the filing. He sees demand response and VPPs as more durable, though centralized assets may moot part of their role, and he raises equity concerns about real-time pricing."
+    },
+    {
+      "at": "p0142",
+      "title": "Local ownership and the regulatory compact",
+      "summary": "Drawing on Lorenzo Kristov's DSO vision, the discussion separates where planning happens from who owns assets. LaFarge describes the compact as private capital building public infrastructure, and asks whether smaller entities can match its financing."
+    },
+    {
+      "at": "p0164",
+      "title": "The U curve of market structure",
+      "summary": "LaFarge says outcomes are best at the ends of a U curve: near-pure markets like ERCOT and integrated utilities. PJM-style restructured markets sit at the bottom. He supports vertical integration in a modern form that procures generation competitively."
+    },
+    {
+      "at": "p0182",
+      "title": "Data center fair share and the 2030 call",
+      "summary": "LaFarge rejects the gauntlet view, argues data centers should pay cost but no more, warns against villain politics, and predicts nominal rates will fall by 2030 in states with substantial data center growth."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Xcel Energy's Capacity*Connect, a 200 MW distributed capacity procurement filed in its Minnesota Integrated Resource Plan, was approved by the state commission on a 5-0 vote in spring 2026.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0008",
+      "quote": "Minnesota Capacity*Connect was a 200 megawatt regulatory filing that was approved in a historic 5-0 vote several weeks ago at a commission hearing.",
+      "concepts": ["Integrated Resource Plan", "Battery Energy Storage System", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under Capacity*Connect the utility owns, operates and maintains the batteries, while the site host only receives rent, for example for a few thousand square feet of a parking lot or field, with no exposure to energy prices or debt.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0015",
+      "quote": "The batteries are owned, operated, and maintained by the utility.",
+      "concepts": ["Distributed Energy Resource", "Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility-scale batteries connected to transmission are typically 150 to 300 MW and built from the same 1 to 2 MW containers, while Capacity*Connect sites are filed at 1 to 3 MW each, keeping much of the standardized cost efficiency.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0022",
+      "quote": "these distributed batteries, they are one to three megawatts per location as filed",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "The US installed about 191 MW of commercial and industrial scale battery storage in 2025, so one 200 MW Minnesota program would exceed a full year of national deployment in this segment.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0022",
+      "quote": "call it 191 megawatts in the entire country",
+      "concepts": ["Battery Energy Storage System", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid was deliberately sized for its tightest 50 to 100 hours of demand a year, which LaFarge argues was a rational result of available technology and not an overbuild, and which leaves much capacity unused in most hours.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0026",
+      "quote": "we built the grid to be big enough to handle the tightest, highest demand, 50 to 100 hours of the year",
+      "concepts": ["Peak Demand", "Load Factor", "Grid Utilization Metric"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts puts US grid utilization at about 50 percent and attributes the idle half to the social compact of serving any demand at any time.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0037",
+      "quote": "We’re utilizing our grid at a rate of about 50%.",
+      "concepts": ["Grid Utilization Metric", "Regulatory Compact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge's rate formula: average price is about total wires spending divided by units sold over those wires. He says wires are 60 to 80-plus percent of power cost in most places, so a technology that raises sales over the same wires lowers unit cost if a buyer exists.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0042",
+      "quote": "In most cases, that’s 60, 70, or even 80-plus percent of all the cost of power.",
+      "concepts": ["Cost-of-Service Regulation", "Large Load Rate Impact", "Fixed Cost Offset"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Added load lowers average rates only if serving it does not require proportionate new wires and generation, because the same fixed cost is then spread over more sales; if a lot of new infrastructure is needed, the effect disappears.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0043",
+      "quote": "additional load can bring down average prices, as long as adding the additional load does not require you to add a ton of new infrastructure",
+      "concepts": ["Large Load Rate Impact", "Load Growth", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "LaFarge estimates that better utilization of a roughly 1,200 GW nameplate US grid could yield 200 to 400 GW and a couple of hundred billion dollars of downward rate pressure, citing Sparkfund and Utilize Coalition studies; he says this exceeds near-term data center demand but not long-term electrification.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0052",
+      "quote": "it’s 200 to 400 gigawatts that you could get from increased utilization",
+      "concepts": ["Grid Utilization Metric", "Load Growth", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "LaFarge says utilization does not replace new build: transmission can take five to ten years or longer, so utilization serves near-term growth while as much transmission and generation as possible must be built in parallel.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0054",
+      "quote": "It takes five, seven, sometimes 10 years or longer for transmission.",
+      "concepts": ["Grid Utilization Metric", "Grid-Enhancing Technology", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries of about 1 MW and larger can afford the telemetry that lets a utility see them in its control room, which is what allows it to dispatch them and accredit them for capacity on the distribution and transmission systems.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0071",
+      "quote": "it can dispatch it and it can accredit it",
+      "concepts": ["Capacity Accreditation", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery's value in relieving load rises the closer it sits to the load and the constrained equipment; LaFarge describes placing Capacity*Connect units on commercial and industrial feeders with coincident load to relieve stress at that node.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0076",
+      "quote": "You put them in a commercial industrial feeder or a part of the grid that has a bunch of coincident load",
+      "concepts": ["Coincident Peak", "Battery Energy Storage System", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says batteries and grid flexibility offer seven or eight distinct value streams and that vendors offering only some of them while marketing all of them has confused and annoyed utilities and regulators.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0078",
+      "quote": "depending on how you splice it, seven or eight of them",
+      "concepts": ["Revenue Stacking", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southern Company's planned battery capacity rose from about 50 to 60 MW in an earlier IRP to about 6.8 GW, roughly 100 times, a figure LaFarge gave from memory and which he links to data center contracts.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0088",
+      "quote": "It’s 6,500. It’s 6,800 — thousands. 6.8 gigawatts of batteries or so. I forget the exact number.",
+      "concepts": ["Integrated Resource Plan", "Battery Energy Storage System", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southern's batteries are utility-scale because LaFarge says the Southeast grid is mostly constrained by transmission and not distribution, showing the siting rule that batteries go next to the binding constraint; they charge equally well from gas, coal, wind or solar.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0086",
+      "quote": "the grid in the Southeast is most constrained by transmission",
+      "concepts": ["Vertically Integrated Utility", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge reports that PG&E says each new gigawatt of data center load cuts prices 1 to 2 percent and that deals signed so far make power 11 percent cheaper than it would have been, though wildfire costs may mask this in actual bills.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0092",
+      "quote": "PG&E said every time we get a new gigawatt of data center load, we’re going to drop power prices by 1 to 2%.",
+      "concepts": ["Large Load Rate Impact", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says US power prices have risen mainly because of distribution costs, driven by replacing equipment installed in the 1960s and 1970s and by investments to absorb intermittent renewables, and that states without load growth will divide rising wires costs over too few sales.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0094",
+      "quote": "Power prices have been going up mostly because of distribution costs for the last bunch of years.",
+      "concepts": ["Rate Base Growth", "Load Growth", "Distribution Reliability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge claims battery costs have fallen 99.5 percent since 1999 and another 85 percent in the last five years, attributing this to standardized, factory-built products as with solar panels; the figures were stated without a source.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0098",
+      "quote": "the cost of a battery since 1999 has gone down by 99.5%. In the last five years, they have come down another 85%.",
+      "concepts": ["Learning Rate", "Battery Energy Storage System"],
+      "confidence": "low"
+    },
+    {
+      "text": "Capacity*Connect assets are operated entirely for system benefit with all value socialized, while VPP assets are customer-paid, serve the customer first, and are paid by the grid for what they also provide; Xcel is testing both, in Minnesota and Colorado.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0103",
+      "quote": "there are true grid assets that are 100% operated for system benefit",
+      "concepts": ["Virtual Power Plant", "Behind-the-Meter Storage", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "LaFarge says the Minnesota commission specifically held that the grid is legally owned by ratepayers, so an asset used only for grid benefit should be utility-owned; this is his reading of the order and would need checking against it.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0109",
+      "quote": "the grid is owned by the ratepayers",
+      "concepts": ["Regulatory Compact", "Public Utility Commission"],
+      "confidence": "low"
+    },
+    {
+      "text": "Minnesota retains third-party routes alongside Capacity*Connect, including Xcel's Battery Connect program and almost a gigawatt of third-party owned community solar.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0113",
+      "quote": "almost a gigawatt of third-party owned community solar",
+      "concepts": ["Third-Party-Owned Solar", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sparkfund's role is to build and manage a local vendor ecosystem for Xcel, and 80 percent of the procurement's value is to be bid competitively to Minnesota businesses, which LaFarge offers as the answer to weak spending discipline under a regulated return.",
+      "kind": "fact",
+      "speaker": "Pier LaFarge",
+      "at": "p0122",
+      "quote": "Eighty percent of the value of this procurement will be bid competitively to local businesses in Minnesota.",
+      "concepts": ["Prudence Review", "Averch-Johnson Effect", "Cost-of-Service Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says Sunrun spent more than anyone opposing Capacity*Connect, and he and Roberts frame the fight as a competition between private financing and public infrastructure models; widespread adoption would shrink the consumer battery finance business.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0128",
+      "quote": "They spent more money than anyone fighting this in Minnesota.",
+      "concepts": ["Third-Party-Owned Solar", "Behind-the-Meter Storage"],
+      "confidence": "low"
+    },
+    {
+      "text": "LaFarge argues that real-time price-responsive retail devices would favor richer customers with time and money to engage, and that this cuts against the egalitarian purpose of planned, lowest-cost public infrastructure.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0138",
+      "quote": "They are going to be richer, they are going to have more time after work to think about that.",
+      "concepts": ["Dynamic Pricing", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge describes the regulatory compact as private investors funding public infrastructure for about a 3.5 percent net dividend, or three to four dollars per 100 invested, with a civic regulator controlling the operator, which spares public budgets from choosing between substations and hospitals or teachers.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0145",
+      "quote": "give them a 3.5% net dividend every year, every 100 bucks they put in, they get three or four bucks",
+      "concepts": ["Regulatory Compact", "Investor-Owned Utility", "Authorized Return on Equity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says outcomes follow a U curve: near-pure markets like ERCOT and integrated utilities work, while PJM-style restructured markets with esoteric rules and heavy state regulation are worst, and that weak local permitting can make ISO rules nearly irrelevant.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0171",
+      "quote": "it almost doesn’t matter what your ISO rules are",
+      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility", "Connect and Manage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge says batteries have only just become the cheapest option for this role and that the crossing is permanent, which he offers as the reason utilities are moving only now.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0173",
+      "quote": "they’re just barely becoming the cheapest now",
+      "concepts": ["Battery Energy Storage System", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge recalls Southern Company's public filing showing about $100 a year per ratepayer in savings tied to large-load growth, possibly closer to $80, and says Indiana Michigan Power has also made power cheaper.",
+      "kind": "number",
+      "speaker": "Pier LaFarge",
+      "at": "p0187",
+      "quote": "I believe about $100 a year per ratepayer was their public filing number, or maybe it was 80 or something.",
+      "concepts": ["Large Load Rate Impact", "Large Load Tariff"],
+      "confidence": "low"
+    },
+    {
+      "text": "LaFarge argues load is the indispensable half of the battery thesis: without data centers and electrification, better utilization has no buyer, so investing in batteries alone does not lower rates.",
+      "kind": "mechanism",
+      "speaker": "Pier LaFarge",
+      "at": "p0187",
+      "quote": "If you don’t have electrification and load growth and data centers, you’re just spending money",
+      "concepts": ["Load Growth", "Large Load Rate Impact", "Grid Utilization Metric"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LaFarge argues data centers should pay their fair share of cost under cost-causation principles but no premium above it, because their purchases over shared infrastructure are already the contribution to other ratepayers.",
+      "kind": "opinion",
+      "speaker": "Pier LaFarge",
+      "at": "p0193",
+      "quote": "Fair share means cover the costs.",
+      "concepts": ["Cost Causation", "Large Load Tariff", "Data Center"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capacity*Connect approved program size",
+      "value": "200",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0008"
+    },
+    {
+      "metric": "Commission vote on Capacity*Connect",
+      "value": "5-0",
+      "unit": null,
+      "as_of": "2026",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0008"
+    },
+    {
+      "metric": "Typical utility-scale battery size",
+      "value": "150 to 300",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0020"
+    },
+    {
+      "metric": "Container building block of utility-scale batteries",
+      "value": "1 to 2",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0020"
+    },
+    {
+      "metric": "Capacity*Connect size per location as filed",
+      "value": "1 to 3",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0022"
+    },
+    {
+      "metric": "Commercial and industrial battery installations",
+      "value": "191",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0022"
+    },
+    {
+      "metric": "Host rent contract term, church example",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026-05",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0016"
+    },
+    {
+      "metric": "Peak hours the grid is sized for",
+      "value": "50 to 100",
+      "unit": "hours per year",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0026"
+    },
+    {
+      "metric": "Grid utilization",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "David Roberts",
+      "at": "p0037"
+    },
+    {
+      "metric": "Wires share of the cost of power",
+      "value": "60 to 80-plus",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "US, most places",
+      "speaker": "Pier LaFarge",
+      "at": "p0042"
+    },
+    {
+      "metric": "US grid nameplate capacity",
+      "value": "about 1,200",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0052"
+    },
+    {
+      "metric": "Capacity available from increased utilization",
+      "value": "200 to 400",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0052"
+    },
+    {
+      "metric": "Downward rate pressure from utilization",
+      "value": "a couple hundred billion",
+      "unit": "USD",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0052"
+    },
+    {
+      "metric": "Time to build transmission",
+      "value": "5 to 10 or longer",
+      "unit": "years",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0054"
+    },
+    {
+      "metric": "Distinct battery and flexibility value streams",
+      "value": "7 or 8",
+      "unit": "count",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0078"
+    },
+    {
+      "metric": "Southern Company earlier planned batteries",
+      "value": "50 to 60",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Southeast US",
+      "speaker": "Pier LaFarge",
+      "at": "p0082"
+    },
+    {
+      "metric": "Southern Company latest battery plan, from memory",
+      "value": "about 6.8",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "Southeast US",
+      "speaker": "Pier LaFarge",
+      "at": "p0088"
+    },
+    {
+      "metric": "PG&E price change per GW of data center load",
+      "value": "1 to 2 percent lower",
+      "unit": "percent per GW",
+      "as_of": "2026-05",
+      "region": "California",
+      "speaker": "Pier LaFarge",
+      "at": "p0092"
+    },
+    {
+      "metric": "PG&E rates relative to counterfactual from signed data centers",
+      "value": "11 percent cheaper",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "California",
+      "speaker": "Pier LaFarge",
+      "at": "p0092"
+    },
+    {
+      "metric": "Battery cost decline since 1999",
+      "value": "99.5",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Global",
+      "speaker": "Pier LaFarge",
+      "at": "p0098"
+    },
+    {
+      "metric": "Battery cost decline over the last five years",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Global",
+      "speaker": "Pier LaFarge",
+      "at": "p0098"
+    },
+    {
+      "metric": "Third-party owned community solar",
+      "value": "almost 1",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0113"
+    },
+    {
+      "metric": "Share of procurement value bid competitively",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "Minnesota",
+      "speaker": "Pier LaFarge",
+      "at": "p0122"
+    },
+    {
+      "metric": "Investor net dividend under the utility compact",
+      "value": "about 3.5",
+      "unit": "percent per year",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0145"
+    },
+    {
+      "metric": "Best-case annual grid outage time",
+      "value": "80 to 100",
+      "unit": "minutes per year",
+      "as_of": "2026-05",
+      "region": "US",
+      "speaker": "Pier LaFarge",
+      "at": "p0147"
+    },
+    {
+      "metric": "Share of state economy paying for electric infrastructure",
+      "value": "3 or 4",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "US, a lot of states",
+      "speaker": "Pier LaFarge",
+      "at": "p0147"
+    },
+    {
+      "metric": "Southern Company savings per ratepayer, from memory",
+      "value": "about 80 to 100",
+      "unit": "USD per year",
+      "as_of": "2026-05",
+      "region": "Southeast US",
+      "speaker": "Pier LaFarge",
+      "at": "p0187"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fixed wires cost divided by sales",
+      "explanation": "Treat the average rate as total wires spending divided by units sold. Anything that raises sales over the same wires lowers the rate, provided a buyer exists and the added load does not force proportionate new infrastructure. Batteries raise what can be sold, and load supplies the buyer, so both must happen together.",
+      "speaker": "Pier LaFarge",
+      "at": "p0042"
+    },
+    {
+      "name": "Batteries as electron time machines",
+      "explanation": "A battery has one function: charge when the grid is underused and discharge when it is constrained. Placed correctly, it physically relieves the constraint, so more energy can be sold over the same wires regardless of the charging source.",
+      "speaker": "Pier LaFarge",
+      "at": "p0040"
+    },
+    {
+      "name": "Unlimited-service social compact",
+      "explanation": "Electricity is unusual because society promises as much as anyone wants whenever they want it, unlike highways, which accept congestion. That inelastic promise sets system size at the peak and creates slack in other hours. It gets more consequential as more of the economy electrifies.",
+      "speaker": "David Roberts",
+      "at": "p0029"
+    },
+    {
+      "name": "Put the battery next to the binding constraint",
+      "explanation": "Siting follows the constraint and not a preference for scale. Where transmission binds, as LaFarge says of the Southeast, batteries clump near it. Where feeders or substations bind, they go on the distribution system. Value rises with proximity to the load and the stressed equipment.",
+      "speaker": "Pier LaFarge",
+      "at": "p0086"
+    },
+    {
+      "name": "Who pays decides whose asset it is",
+      "explanation": "Assets funded through the grid run 100 percent for the system and socialize all value. Customer-funded assets serve the customer first and sell surplus value to the grid. Falling battery costs and load growth move more batteries from the second category into the first.",
+      "speaker": "Pier LaFarge",
+      "at": "p0103"
+    },
+    {
+      "name": "Planning versus ownership",
+      "explanation": "Where infrastructure is planned and who owns it are separate questions. Ownership is really about who receives rents versus who bears risk. The compact socializes both, so a smaller local entity is viable only if it can match the debt and capital efficiency of that aggregation.",
+      "speaker": "Pier LaFarge",
+      "at": "p0143"
+    },
+    {
+      "name": "U curve of market structure",
+      "explanation": "Performance is high at the ends of the spectrum, with near-pure markets plus permissive permitting at one and integrated planning at the other. The bottom is a hybrid with esoteric market rules, thin participation and heavy state intervention, called the thicket of PJM's discontent.",
+      "speaker": "Pier LaFarge",
+      "at": "p0171"
+    },
+    {
+      "name": "Value-stream audit for flexibility products",
+      "explanation": "List every distinct value stream a flexible resource could offer, then state which ones a given product actually delivers today. This separates a usable grid asset from a pitch that depends on future software and rule changes.",
+      "speaker": "Pier LaFarge",
+      "at": "p0078"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "By 2030 nominal power prices will fall in US states with substantial data center growth and other electrification, with an exception for places hit by wildfires or severe storms.",
+      "speaker": "Pier LaFarge",
+      "at": "p0201",
+      "quote": "power will become cheaper on a nominal basis",
+      "deadline": "2030"
+    },
+    {
+      "text": "By 2030 it will be clear that cheap, abundant, boring US electricity is a permanent structural trend led by data center load inside existing systems and incentives.",
+      "speaker": "Pier LaFarge",
+      "at": "p0197",
+      "quote": "I think the narrative will be clear enough by 2030.",
+      "deadline": "2030"
+    },
+    {
+      "text": "States that do not get data center growth will see power get more expensive, as replacing an aging grid is divided over too little new load.",
+      "speaker": "Pier LaFarge",
+      "at": "p0094",
+      "quote": "They’re going to be divided over too little new growth and power will get more expensive.",
+      "deadline": null
+    },
+    {
+      "text": "As utility-owned distributed storage scales, consumer finance-based battery models will come under the most pressure, while demand response style VPPs prove more durable.",
+      "speaker": "Pier LaFarge",
+      "at": "p0126",
+      "quote": "consumer finance-based models that initially were about helping customers buy these machines versus the public grid are probably more at risk",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Xcel in Minnesota is restructured",
+      "position": "Xcel is vertically integrated, is part of MISO and buys power through competitive RFPs.",
+      "against": "David Roberts's statement in the conversation that Xcel is a restructured, distribution-only utility.",
+      "speaker": "Pier LaFarge",
+      "at": "p0012"
+    },
+    {
+      "topic": "Utilization versus building more",
+      "position": "The split between utilization and permitting advocates is a false fight, because the US needs both.",
+      "against": "People in the green community who insist on only one of squeezing slack or building more.",
+      "speaker": "David Roberts",
+      "at": "p0053"
+    },
+    {
+      "topic": "Over-optimizing grid standards",
+      "position": "Engineering and safety margins exist to protect people, so the sector should not optimize them away.",
+      "against": "Energy analysts who treat utility standards as waste to be optimized out.",
+      "speaker": "Pier LaFarge",
+      "at": "p0054"
+    },
+    {
+      "topic": "Affordability politics",
+      "position": "Rolling back efficiency programs concedes Republican attacks, while scarcity framing is wrong on the merits.",
+      "against": "Democrats pursuing affordability through degrowth-coded measures, in Roberts's account.",
+      "speaker": "David Roberts",
+      "at": "p0062"
+    },
+    {
+      "topic": "Third-party ownership of distributed batteries",
+      "position": "The grid is public infrastructure and third-party ownership is welcome but not its purpose, so one utility-owned program does not wrong private owners.",
+      "against": "Distributed solar and battery finance advocates, including Sunrun, who opposed Capacity*Connect.",
+      "speaker": "Pier LaFarge",
+      "at": "p0113"
+    },
+    {
+      "topic": "Regulated returns and spending discipline",
+      "position": "Regulators supply discipline through prudency review and can require competitive bidding.",
+      "against": "The critique, voiced by Roberts, that a guaranteed return removes spending discipline and leaves ratepayers with the risk.",
+      "speaker": "Pier LaFarge",
+      "at": "p0118"
+    },
+    {
+      "topic": "Price-responsive devices replacing aggregators",
+      "position": "Five-minute prices only change what an aggregator is paid, and demand response remains valuable, though wealthier customers would capture more of it.",
+      "against": "An argument raised by Roberts from another guest that broadcast real-time prices can eliminate VPP middlemen.",
+      "speaker": "Pier LaFarge",
+      "at": "p0134"
+    },
+    {
+      "topic": "Local ownership of energy assets",
+      "position": "Subsidiarity is attractive, but local entities must match the utility compact's cost of capital and debt aggregation.",
+      "against": "Lorenzo Kristov's case for DSOs and local ownership, as raised by Roberts.",
+      "speaker": "Pier LaFarge",
+      "at": "p0145"
+    },
+    {
+      "topic": "Trust in Xcel's execution",
+      "position": "Saying the value must simply be delivered is not an adequate answer for communities burned by Xcel, which was fined over DERs.",
+      "against": "LaFarge's reply that the only remedy for distrust is delivering value.",
+      "speaker": "David Roberts",
+      "at": "p0162"
+    },
+    {
+      "topic": "Timing of cheap power",
+      "position": "Batteries will resolve these problems within years, with evidence already appearing in rate cases.",
+      "against": "The conventional view, summarized by Roberts, of decades of rising prices before big infrastructure arrives.",
+      "speaker": "Pier LaFarge",
+      "at": "p0183"
+    },
+    {
+      "topic": "Choosing data centers versus other electrification",
+      "position": "Energy policy should not decide which loads deserve power, and that choice lies outside the scope of grid policy.",
+      "against": "Those who say data centers crowd out faster electrification of transport.",
+      "speaker": "Pier LaFarge",
+      "at": "p0189"
+    },
+    {
+      "topic": "Charging data centers above cost",
+      "position": "Data centers should cover their costs and no more, since charging a premium is no fairer than undercharging.",
+      "against": "People who want to extract more than a fair share from wealthy data center developers.",
+      "speaker": "Pier LaFarge",
+      "at": "p0193"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Grid Utilization Metric",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Load Factor",
+    "Peak Demand",
+    "Coincident Peak",
+    "Data Center",
+    "Large Load",
+    "Large Load Tariff",
+    "Integrated Resource Plan",
+    "Cost-of-Service Regulation",
+    "Regulatory Compact",
+    "Vertically Integrated Utility",
+    "Investor-Owned Utility",
+    "Electricity Restructuring",
+    "Connect and Manage",
+    "Cost Causation",
+    "Cost Shifting",
+    "Capacity Accreditation",
+    "Revenue Stacking",
+    "Demand Response",
+    "Load Flexibility",
+    "Grid-Enhancing Technology",
+    "Dynamic Pricing",
+    "Third-Party-Owned Solar",
+    "Community Choice Aggregation",
+    "Prudence Review",
+    "Averch-Johnson Effect",
+    "Rate Base Growth",
+    "Natural Monopoly",
+    "Learning Rate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility procurement of many batteries of about 1 to 3 MW on the distribution system, owned and operated by the utility as grid infrastructure and placed on rented sites.",
+      "aliases": ["DCP", "utility-owned distributed batteries"]
+    },
+    {
+      "name": "Bonbright Principles",
+      "definition": "The ratemaking criteria associated with James Bonbright, under which all participants in a utility system should pay their fair share of its costs.",
+      "aliases": ["Bonbright"]
+    },
+    {
+      "name": "Distribution System Operator",
+      "definition": "An entity that runs a distribution network for a local area in the way a transmission system operator runs the bulk grid, used in the UK and proposed for US communities.",
+      "aliases": ["DSO"]
+    }
+  ],
+  "entities": [
+    { "name": "Xcel Energy", "kind": "company" },
+    { "name": "Sparkfund", "kind": "company" },
+    { "name": "Minnesota Public Utilities Commission", "kind": "agency" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Pacific Gas and Electric", "kind": "company" },
+    { "name": "Indiana Michigan Power", "kind": "company" },
+    { "name": "American Electric Power", "kind": "company" },
+    { "name": "Sunrun", "kind": "company" },
+    { "name": "Base Power", "kind": "company" },
+    { "name": "Utilize Coalition", "kind": "organization" },
+    { "name": "Fresh Energy", "kind": "organization" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Pier LaFarge", "kind": "person" },
+    { "name": "Lorenzo Kristov", "kind": "person" },
+    { "name": "Brian Janous", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Earlier Volts conversation with Pier LaFarge on utility-led distributed energy",
+      "author": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "kind": "report",
+      "title": "Utilize Coalition studies on grid utilization",
+      "author": "Utilize Coalition",
+      "at": "p0052"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode on a rating system for VPPs",
+      "author": "David Roberts",
+      "at": "p0081"
+    },
+    {
+      "kind": "other",
+      "title": "Minnesota commission hearing transcript and Capacity*Connect order",
+      "author": "Minnesota Public Utilities Commission",
+      "at": "p0109"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode arguing for price-responsive appliances",
+      "author": "David Roberts",
+      "at": "p0133"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode with Lorenzo Kristov on local energy",
+      "author": "David Roberts",
+      "at": "p0142"
+    },
+    {
+      "kind": "other",
+      "title": "LinkedIn post on data centers paying their way",
+      "author": "Brian Janous",
+      "at": "p0191"
+    }
+  ],
+  "open_questions": [
+    "How much of the claimed 200 to 400 GW of utilization headroom is available at the specific nodes where data centers actually want to connect?",
+    "Do the PG&E, Indiana Michigan and Southern rate reductions come from batteries specifically, or from load contracts that would have delivered them anyway?",
+    "How long does slack capacity last once electrification follows data centers, and when do new-build costs overtake the fixed-cost spreading effect?",
+    "Will Capacity*Connect batteries be sited and operated for local resilience, or mainly for macro-grid value given Xcel's record on DERs?",
+    "Is distribution-level placement close enough to make household flexibility and VPPs unnecessary, and how much of their role would it replace?",
+    "Who carries the stranded-cost risk if forecast load fails to appear after utility-owned batteries enter rate base?",
+    "Which of the seven or eight storage value streams does each battery class actually deliver, and how should regulators verify that?"
+  ]
+}

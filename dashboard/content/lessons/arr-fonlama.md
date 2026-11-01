@@ -58,6 +58,12 @@ sources:
   - title: "D.C. Circuit, Case 17-1101 memorandum, 2018-06-12"
     url: "https://media.cadc.uscourts.gov/judgments/docs/2018/06/17-1101-1735492.pdf"
     section: "Balancing congestion'ın FTR fonlamasından çıkarılması"
+  - title: "London Economics International, ARR/FTR Market Evaluation for MISO, 2023-01-12"
+    url: "https://cdn.misoenergy.org/20230112_LEI%20ARR-FTR%20Market%20Evaluation%20Report627572.pdf"
+    section: "İkincil okuma: SPP ARR'larının OASIS rezervasyonlarıyla güncellenmesi"
+  - title: "ERCOT Settlement CRR eğitimi, 2026"
+    url: "https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf"
+    section: "İkincil okuma: arama özeti, Target Payment formülü"
   - title: "CAISO, Congestion Revenue Rights Auction Efficiency Track 1B sunumu"
     url: "https://www.caiso.com/Documents/Presentation-CongestionRevenueRightsAuctionEfficiencyTrack1B.pdf"
     section: "İkincil okuma: yalnız arama özeti, güncelliği doğrulanmadı"
@@ -88,7 +94,7 @@ ARR (Auction Revenue Right), iletim hizmeti alan yükün FTR müzayedesi gelirin
 
 ## Nasıl çalışır
 
-Bu ders [FTR'ın ödemesini](#/ders/ftr-temelleri) ve müzayedeyi biliyor kabul eder. Zincir beş adımdır. PJM üzerinden anlatıyoruz, çünkü en ayrıntılı kuralı o yayınlıyor.
+Bu ders FTR'ın ödemesini (`ftr-temelleri`) ve müzayedeyi (`sft-muzayede`) biliyor kabul eder. Zincir beş adımdır. PJM üzerinden anlatıyoruz, çünkü en ayrıntılı kuralı o yayınlıyor.
 
 **1. Yük congestion öder.** Hat dolunca yük tarafındaki LMP üretici tarafındakinden yüksek olur. Yükün ödediği, üreticinin aldığından fazladır. Aradaki para congestion rent'tir, yani ISO'nun elinde kalan kiradır.
 
@@ -161,13 +167,13 @@ $r^2/MW$ biçimi MISO'nun örnek değerlerinden okunmuştur, açık bir denklem 
 
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
-| $N$ | Network service peak load | MW | M06 §4.2-4.3 |
-| $ARR^{1A}$, $ARR^{1B}$ | Stage 1 ödülleri | MW | M06 §4.2 |
-| $ARR^{2,\text{tur}}$ | Stage 2'nin bir turundaki talep sınırı | MW | M06 §4.3 |
-| $a_i$ | Oranlanmış ödül. PJM'de 0.1 MW'a yuvarlanır | MW | M06 §4.5, s.30 |
-| $F$ | Hattın kapasitesi | MW | M06 §4.5 |
-| $R_i$ | Talep | MW | M06 §4.5 |
-| $e_i$ | Talebin hat üzerindeki MW başına etkisi | boyutsuz | M06 §4.5 |
+| $N$ | Network service peak load | MW | M06 §4.2-4.5 |
+| $ARR^{1A}$, $ARR^{1B}$ | Stage 1 ödülleri | MW | M06 §4.2-4.5 |
+| $ARR^{2,\text{tur}}$ | Stage 2'nin bir turundaki talep sınırı | MW | M06 §4.2-4.5 |
+| $a_i$ | Oranlanmış ödül. PJM'de 0.1 MW'a yuvarlanır | MW | M06 §4.2-4.5, s.30 |
+| $F$ | Hattın kapasitesi | MW | M06 s.30 |
+| $R_i$ | Talep | MW | M06 s.30 |
+| $e_i$ | Talebin hat üzerindeki MW başına etkisi | boyutsuz | M06 s.30 |
 | $r_i$ | MISO'da talepten yapılan kesinti | MW | BPM-004 Appendix B §8.1.3 |
 
 ### 3. ARR settlement
@@ -179,7 +185,7 @@ $$TA^{ARR}=\sum_{r=1}^{R}\frac{q}{R}\,\bigl(P_{d,r}-P_{s,r}\bigr)$$
 
 $$\text{Credit}_i=\begin{cases}TA_i&TA_i<0\\ \kappa\,TA_i&TA_i>0\end{cases}\qquad\kappa=\min\Bigl(1,\ \frac{A-\sum_{j:TA_j<0}TA_j}{\sum_{j:TA_j>0}TA_j}\Bigr)$$
 
-$$A_d=\frac{R^{ay}}{D^{ay}}+\frac{R^{yıl}}{D^{dönem}}+\frac{R^{uzun}}{D^{dönem}}$$
+$$A_d=\frac{R^{m}}{D^{m}}+\frac{R^{a}}{D^{p}}+\frac{R^{lt}}{D^{p}}$$
 :::
 
 MISO'da ARR fiyatı, FTR'a çevrilen MW'ın round fiyatı ile çevrilmeyen MW'ın üç roundluk eşit ağırlıklı ortalamasının karışımıdır.
@@ -195,8 +201,8 @@ $$P=\frac{\sum_iP_iX_i+\bigl(X-\sum_iX_i\bigr)\sum_jP_j/3}{X}$$
 | $P_{d,r}$, $P_{s,r}$ | Sink ve source'un $r$ roundundaki Annual FTR obligation nodal fiyatı | \$/MW | M06 §2.2 |
 | $\kappa$ | ARR ödeme oranı | boyutsuz | M28 §17.1 |
 | $A$, $A_d$ | Dönemin ve günün net müzayede geliri | \$ | M28 §16.4 |
-| $R^{ay}$, $R^{yıl}$, $R^{uzun}$ | Aylık, yıllık ve Long Term müzayede net geliri | \$ | M28 §16.4 |
-| $D^{ay}$, $D^{dönem}$ | Aydaki ve planlama dönemindeki gün sayısı | gün | M28 §16.4 |
+| $R^{m}$, $R^{a}$, $R^{lt}$ | Aylık, yıllık ve Long Term müzayede net geliri | \$ | M28 §16.4 |
+| $D^{m}$, $D^{p}$ | Aydaki ve planlama dönemindeki gün sayısı | gün | M28 §16.4 |
 | $P$ | MISO'da MW başına ARR fiyatı | \$/MW | BPM-004 §6.2 |
 | $P_i$, $X_i$ | $i$ roundunun fiyatı ve o roundda çevrilen MW | \$/MW, MW | BPM-004 §6.2 |
 | $X$ | Toplam ARR MW | MW | BPM-004 §6.2 |
@@ -249,8 +255,8 @@ Yıl sonunda hâlâ ödenmeyen tutar transmission rights uplift olur. Net poziti
 | MISO | Var. Registered entitlement, Stage 1A long-term, Stage 1B, Stage 2. Fizibil olmayan Stage 1A tutulur, uplift ile ödenir | DA congestion, obligation charge, JOA. Saat, ay, takvim yılı | FTR sahipleri, dönem hedefi oranında | Sonraya taşınır, yıl sonunda ödenmemiş sahiplere | 2025 tam fonlu. Ocak ve aralık açıklarını fazlalar kapattı |
 | SPP | Var, OASIS rezervasyonlarından güncellenir (ikincil kaynak) | TCR adıyla. "TCR instruments will be fully funded in each hour" | TCR sahipleri, günlük pro-rata uplift | Ay sonuna taşınır, ARR yolu izler | 2025: TCR funding %85, hedef %90-100, açık \$358 milyon, ARR funding %128 |
 | NYISO | Yok. Müzayede geliri Net Auction Revenue ile iletim sahiplerine gider | Congestion Rents, saatlik, aylık netleşir | İletim sahipleri. TCC tam ödenir | İletim sahipleri | 2025: \$62 milyon fazla, \$31 milyon açık, TCC müzayede gelirine göre dağıtıldı |
-| ISO-NE | Bu derste okunmadı | DA ve RT congestion geliri ile negatif hedefler. Ay, sonra takvim yılı | FTR sahipleri, oransal. Ödenmeyen faiziyle yıl sonunu bekler | "the entities who paid Congestion Costs" | Okunmadı |
-| ERCOT | Yok. CRR geliri CARD ile yüke gider. NOIE'lere PCRR verilir | DAM congestion rent, balancing account. Aylık | Önce etkilenen tesiste üretici konumunda biten CRR'lar, sonra pozitif CRR'lara oransal charge | Eski kısa ödemeler, \$10 milyon tavanlı fon, kalan LSE'ler | 2025: yaklaşık \$293 milyon fazla, son kısa ödeme Kasım 2020, deration'lar fonlamayı yaklaşık %99'a indirdi |
+| ISO-NE | Notlarda yok | DA ve RT congestion geliri ile negatif hedefler. Ay, sonra takvim yılı | FTR sahipleri, oransal. Ödenmeyen faiziyle yıl sonunu bekler | "the entities who paid Congestion Costs" | Okunmadı |
+| ERCOT | Yok. CRR geliri CARD ile yüke gider. NOIE'lere PCRR verilir | DAM congestion rent, balancing account. Aylık | Önce etkilenen tesiste üretici konumunda biten CRR'lar, sonra pozitif CRR'lara oransal charge | Eski kısa ödemeler, \$10 milyon tavanlı fon, kalan LSE'ler | 2025: yaklaşık \$293 milyon fazla, son kısa ödeme Kasım 2020, deration'lar \$33 milyon kesti, fonlama yaklaşık %99 |
 | CAISO | Doğrulanmadı | Track 1B önerisi: kısıt bazında, günlük. Bugün yürürlükte mi, doğrulanmadı | Kısıtta akışı olan CRR'lar | Measured demand | Tarife okunamadı |
 
 ERCOT'ta CARD, CRR müzayede gelirini paylaştırır. Bölgeler arası kısmı system load ratio share ile, bölge içi kısmı aylık coincident peak'teki zonal pay ile dağıtılır. PCRR, perakende rekabetinden önceki üretim mülkiyeti ya da sözleşmesine dayanarak Non-Opt-In Entity'lere (NOIE) verilen CRR'dır. ERCOT Protocols §7 okunamadığı için bu satır piyasa izleyicisi raporuna dayanır.
@@ -344,7 +350,7 @@ Seçimin değeri yıl sonunda ortaya çıkar. Aşağıdaki gerçekleşen farklar
 
 MISO'nun örneği: toplam 150 MW, roundlarda fiyat \$1,000, \$2,000, \$3,000, her roundda 20 MW çevriliyor, 90 MW çevrilmiyor. $P=(20,000+40,000+60,000+90\times2,000)/150=$ \$2,000/MW. Çevrim dengesizse sonuç değişir. 60 MW yalnız Round 1'de çevrilirse $(60\times1,000+90\times2,000)/150=$ \$1,600/MW olur.
 
-Gerçek ölçek, PJM 2026/27. Annual FTR Auction net geliri \$3,755.8 milyon, günlüğü 3,755.8 / 365 = \$10.290 milyon. Bölge dosyasındaki ARR kredileri toplamı \$3,818.8 milyon, günlüğü \$10.462 milyon. Bu dosya toplamını hedef sayarsak günde yaklaşık \$0.173 milyonu aylık ve Long Term gelir kapatmalıdır. Bu benim okumamdır, kaynak böyle bir uzlaştırma yapmıyor. Temmuz 2025'te bu kenar açığa döndü: residual ARR hedefleri aylık müzayede gelirini aştı ve ARR funding, ARR'ların başlangıcından beri ilk kez eksik kaldı. Eksik dönem içinde kapandı.
+Gerçek ölçek, PJM 2026/27. Annual FTR Auction net geliri \$3,755.8 milyon, günlüğü 3,755.8 / 365 = \$10.290 milyon. Bölge dosyasındaki ARR kredileri toplamı \$3,818.8 milyon, günlüğü \$10.462 milyon. Bu dosya toplamını hedef sayarsak günde yaklaşık \$0.173 milyonu aylık ve Long Term gelir kapatmalıdır. Bu benim okumamdır, kaynak böyle bir uzlaştırma yapmıyor. Benzer bir kenar Temmuz 2025'te açığa döndü: residual ARR hedefleri aylık müzayede gelirini aştı ve ARR funding, ARR'ların başlangıcından beri ilk kez eksik kaldı. Eksik dönem içinde kapandı.
 :::
 
 ::: ornek
@@ -415,14 +421,14 @@ Yıl ortalaması ayları gizler. Aylık ilk ödeme oranı Mart 2025'te %73.2, Ma
 :::
 
 ::: dikkat
-**Payout oranı holder'ın portföyüne bağlı.** PJM oranı katılımcının net saatlik hedefine uygular. Örnek 5'teki saatte brüt +\$10,000 tutan kesinti olarak \$1,764.71 yer. Aynı FTR'ı −\$8,000'lik bir pozisyonla netleşmiş tutan sahip +\$2,000 üzerinden \$352.94 yer. Aynı yol, farklı kesinti.
+**Kesinti portföye bağlıdır.** PJM oranı katılımcının net saatlik hedefine uygular. Örnek 5'in $\rho$ değeriyle, net +\$10,000 tutan sahip \$1,764.71 kesinti yer. Aynı yolu −\$8,000'lik bir pozisyonla netleşmiş tutan sahip +\$2,000 üzerinden \$352.94 yer. Rakamlar temsilidir.
 :::
 
 ::: dikkat
 **Monitör tablosunu ham okuma.** 2024/25 sütununda basılı "Positive" ve "FTR Target Allocations" satırları yer değiştirmiş görünüyor. 3,304.4 − 573.4 = 2,731.0 ve Table 13-48 toplamı 2,731.0. Basılı %75.5 congestion payout'u 2,494.9 / 3,304.4'tür, net tabanda %91.35 olur. 2025/26'da 6,530.4 − 1,400.2 = 5,130.2, basılı 5,130.3 ise yuvarlamadır. Bu bizim aritmetik okumamızdır, monitörden teyit alınmadı.
 :::
 
-Bir tartışma açık kalıyor. Monitör çerçeveye karşı çıkar: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy" ve "Target allocations are not congestion". Ona göre hedef bir vaattir, congestion ise yükün ödediği paradır. Monitör 2025/26 için yükün \$2.2 milyar eksik karşılandığını söyler. 90.0'lık congestion payı yük bölgesi dışındaki kısıtlardan gelirken ARR MW'ının yalnız %21.4'ü bölge dışından başlıyor. Karşı görüşte aynı monitör piyasa yapısını rekabetçi sayar ve kârlar dalgalıdır: finansal şirketler 2023/24'te \$227 milyon, 2025/26'da \$1.58 milyar kazandı. Bu sayılar tek bir kurumun raporundan gelir.
+Bir tartışma açık kalıyor. Monitör çerçeveye karşı çıkar: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy" ve "Target allocations are not congestion". Ona göre hedef bir vaattir, congestion ise yükün ödediği paradır. Monitör 2025/26 için yükün \$2.2 milyar eksik karşılandığını söyler. Congestion'ın %90.0'ı yük bölgesi dışındaki kısıtlardan geldi, ARR MW'ının yalnız %21.4'ü bölge dışından başlıyor. Karşı görüşte aynı monitör piyasa yapısını rekabetçi sayar ve kârlar dalgalıdır: finansal şirketler 2023/24'te \$227 milyon, 2025/26'da \$1.58 milyar kazandı. Bu sayılar tek bir kurumun raporundan gelir.
 
 ### 2025 ve 2026'da neler değişti
 
@@ -430,7 +436,7 @@ Bir tartışma açık kalıyor. Monitör çerçeveye karşı çıkar: "Based on 
 |---|---|---|
 | Temmuz 2025 | PJM'de ARR funding ilk kez eksik kaldı | Planlama döneminde kapandı |
 | Kasım 2025 | ERCOT NPRR 1288 çok aylık blok alımları bitirdi | Yürürlükte |
-| Haziran 2026 | PJM'de eski off-peak FTR'lar sona erdi. Yerine daily off-peak ve weekend on-peak geldi | M06 §6.1 |
+| Haziran 2026 | M06'ya göre PJM'in eski off-peak FTR'ları bu tarihe kadar bitiyor. Yerine daily off-peak ve weekend on-peak geliyor | M06 §6.1 |
 | 2026/27 | Annual FTR Auction net geliri \$3,755.8 milyon, önceki yıl \$1,875.3 milyon | Yaklaşık iki katı |
 | 2026-07-31 | MISO BPM-004 r29, §4.10.8.2 base-loading açıklaması güncellendi | Yürürlükte |
 | 2026-09-24 | PJM M06 Rev. 35, yalnız ER22-2110 dosyasına uyum değişiklikleri | Yürürlükte |
@@ -450,13 +456,13 @@ Bir tartışma açık kalıyor. Monitör çerçeveye karşı çıkar: "Based on 
 | PJM FTR sayfası | `2026-2027-1a-mw-and-nspl.xlsx`, `2026-2027-annual-arr-bids.xlsx`, `2026-2027-stage-1-resources-by-zone.xlsx`, `2026-2027-stage-1a-over-allocation.xlsx`, `2026-2027-facilities-loaded-95-percent-after-stage-1.xlsx` | Tahsis girdileri |
 | PJM FTR sayfası | `2026-2027-annual-auction-round-{1..4}-results.xlsx` | `Obligation Nodal Prices RD n`, sütun 24H. ARR hedefi buradan kurulur |
 | PJM FTR sayfası | `2026-2027-nspl-arr-credits-zonal.xlsx` | `Zone Name`, `NSPL MW`, `ARR Credit $ (Physical)`, `ARR Credit $ (Residual)`, `Total ARR Credit $`. 2026/27 toplam \$3,818.8 milyon. DOM \$1,482.7 milyon, 24,678.1 MW üzerinde, peak MW başına yaklaşık \$60,080 |
-| PJM fatura | M28 ve M29 fatura satırları | Transmission Congestion Credits, FTR Auction charge ve credit, ARR credit, Transmission Congestion (Day-ahead) charges, (Balancing) charges |
+| PJM fatura | M28 fatura satırları | Transmission Congestion Credits, FTR Auction charge ve credit, ARR credit, Transmission Congestion (Day-ahead) charges, (Balancing) charges |
 | PJM monitörü | State of the Market §13 | Table 13-47 ve 13-48: hedef, gelir, ödeme, kalan fazla ve eksik |
-| PJM operasyon raporu | Markets and Reliability Committee sunumu, slayt 48 | Aylık ve yıl içi FTR funding |
+| PJM operasyon raporu | Market Operations Report, 2026-10-28, slayt 48 | Aylık ve yıl içi FTR funding |
 | MISO | Settlement statement | `FTR_HR_ALC`, `FTR_FFG`, `FTR_GUL`. Monitör raporu Figure 28 |
 | SPP | Settlement charge type'ları | `TcrFundHrlyAmt`, `TcrUpliftDlyAmt`. MMU funding tabloları |
-| ISO-NE | `cong-rev-summary` | Aylık congestion geliri ve FTR ödemesi |
+| ISO-NE | `cong-rev-summary` | Congestion geliri özeti |
 | ERCOT | Monitör raporu | Figure 43 |
 
-"Residual" bu dosyada residual metered load'un sink bölgesi olması demektir, residual ARR demek değildir. Eksiklik uplift'i ve kalan fazla kamuya açık tek bir feed'de yoktur, kaynak monitör tablolarıdır.
+"Residual" bu dosyada residual metered load'un sink bölgesi olması demektir, residual ARR demek değildir.
 :::

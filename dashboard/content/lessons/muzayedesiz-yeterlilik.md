@@ -309,7 +309,7 @@ $$\mathrm{Deficient} = \max\left(\mathrm{RAR} - \mathrm{TotalCapacity},\ 0\right
 | DR | Demand response | MW | Workbook v11 |
 | PRM | %16 yaz, %36 kış. 2029 için %17 ve %38 | oran | NERC LTRA, özet |
 | RAR | Resource adequacy requirement | MW | Workbook v11 |
-| TotalCapacity | LRE'nin saydığı kapasite. PBA, FA ve ELCC ayarları burada ve ACAP PRM'de işler | MW | Workbook v11 |
+| TotalCapacity | LRE'nin saydığı kapasite. PBA ve FA ayarlarının etkisi ACAP PRM'de görünür, formülleri okunmadı | MW | Workbook v11 |
 
 ### Piyasalar nasıl ayrılır
 

@@ -1,6 +1,6 @@
 """The teaching dashboard: collect the repo, render Markdown and assemble one HTML file.
 
-docs/dashboard.md is the contract, and `collect` follows its Data Contract key for key. Nothing
+docs/dashboard.md is the contract, and `_collect` follows its Data Contract key for key. Nothing
 here trusts what it reads. The page gets strings it shows as text, links that were checked, and
 HTML from markdown-it with raw HTML off. No clock is read and every list has a stated order, so
 the same repo gives the same bytes.
@@ -57,14 +57,12 @@ _READ_ERRORS = (OSError, ValueError, yaml.YAMLError)
 _ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 _WEB_URL = re.compile(r'https?://[^\s<>"\x00-\x1f\x7f]+', re.IGNORECASE)
-_SCRIPT_ESCAPES = str.maketrans(
-    {
-        "<": "\\u003c",
-        ">": "\\u003e",
-        "&": "\\u0026",
-        " ": "\\u2028",
-        " ": "\\u2029",
-    }
+_SCRIPT_ESCAPES = (
+    ("<", "\\u003c"),
+    (">", "\\u003e"),
+    ("&", "\\u0026"),
+    (chr(0x2028), "\\u2028"),
+    (chr(0x2029), "\\u2029"),
 )
 
 _LAB_LINE = re.compile(r"\{\{lab:([A-Za-z0-9][A-Za-z0-9-]*)\}\}[ \t]*$")
@@ -78,8 +76,7 @@ _EVIDENCE_FIELDS = {
     DOCUMENT: (("finding", "findings"),),
 }
 # The contract has no findings: a document's finding is the claim it makes.
-_CONTRACT_KIND = {"claim": "claim", "number": "number", "prediction": "prediction"}
-_CONTRACT_KIND["finding"] = "claim"
+_CONTRACT_KIND = {"finding": "claim"}
 _EVIDENCE_COUNTS = {"claim": "claims", "number": "numbers", "prediction": "predictions"}
 
 _FONT_FAMILIES = {
@@ -121,7 +118,11 @@ def embed_json(value: object) -> str:
     """Serialize for a script block, where `</script>` would end the block in any string."""
     text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
     # A lone surrogate from a mined file could not be written as UTF-8.
-    return text.encode("utf-8", "replace").decode("utf-8").translate(_SCRIPT_ESCAPES)
+    text = text.encode("utf-8", "replace").decode("utf-8")
+    # str.translate would visit every character, and it took half the time of a capped build.
+    for character, escape in _SCRIPT_ESCAPES:
+        text = text.replace(character, escape)
+    return text
 
 
 def _text(value: object) -> str:
@@ -298,20 +299,15 @@ def _render_lab(self, tokens: Sequence[Token], index: int, options, env) -> str:
 
 
 def _render_table_open(self, tokens: Sequence[Token], index: int, options, env) -> str:
-    """Open a table in the page's table style, in a box that scrolls so the page never does."""
+    """Give a table the page's style. The page wraps it, in a box a keyboard can scroll."""
     tokens[index].attrSet("class", "data-table")
-    return f'<div class="table-wrap">{self.renderToken(tokens, index, options, env)}'
-
-
-def _render_table_close(self, tokens: Sequence[Token], index: int, options, env) -> str:
-    return f"{self.renderToken(tokens, index, options, env)}</div>\n"
+    return self.renderToken(tokens, index, options, env)
 
 
 def _parser() -> MarkdownIt:
     md = MarkdownIt("commonmark", {"html": False, "xhtmlOut": False})
     md.enable(["table", "strikethrough"])
     md.add_render_rule("table_open", _render_table_open)
-    md.add_render_rule("table_close", _render_table_close)
     dollarmath_plugin(md, allow_labels=False, allow_space=False, allow_blank_lines=False)
     md.inline.ruler.at("math_inline", _pandoc_math)
     md.add_render_rule("math_inline", _render_math_inline)
@@ -469,8 +465,10 @@ def _taxonomy_entries(raw: object) -> Iterable[tuple[dict, str]]:
 
 
 def _terms(run: _Run) -> list[dict]:
-    """Merge concepts and entities by ID. The first entry wins, but a name filed under a second
-    pillar's shard does belong to that pillar too."""
+    """Merge concepts and entities by ID, with the first entry winning.
+
+    A name repeated in a second pillar's shard does belong to that pillar too, so it keeps both.
+    """
     terms: dict[str, dict] = {}
     for path in _registry_files(run, "taxonomy.yaml", _TAXONOMY_SHARDS):
         shard_pillar = [path.stem] if path.parent != run.paths.registry else []
@@ -490,6 +488,8 @@ def _terms(run: _Run) -> list[dict]:
                 "definition": _text(entry.get(definition)),
                 "tr": _text(entry.get("tr")),
                 "pillars": list(pillars),
+                # Not in the contract, but the page must not gloss an everyday word.
+                "no_autolink": _texts(entry.get("no_autolink")),
             }
     return sorted(terms.values(), key=lambda term: (term["name"].casefold(), term["id"]))
 
@@ -726,6 +726,8 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
                 "title": _text(source.get("title")),
                 "url": safe_url(source.get("url")),
                 "section": _text(source.get("section")),
+                # Not in the contract, but the lesson shape wants every source dated.
+                "date": _text(source.get("date")),
             }
             for source in _items(meta, "sources")
         ],
@@ -745,12 +747,15 @@ def _lessons(run: _Run, targets: Mapping[str, str]) -> dict[str, dict]:
 def _track_lesson(plan: dict, written: dict | None) -> dict:
     """Describe a lesson on the course map. A written lesson speaks for itself."""
     lesson_id = _text(plan.get("id"))
+    written = written or {}
     return {
         "id": lesson_id,
-        "title": (written or {}).get("title") or _text(plan.get("title")) or lesson_id,
-        "minutes": (written or {}).get("minutes") or _number(plan.get("minutes")),
-        "status": written["status"] if written else _PLANNED,
-        "labs": (written or {}).get("labs") or _texts(plan.get("labs")),
+        "title": written.get("title") or _text(plan.get("title")) or lesson_id,
+        "minutes": written.get("minutes") or _number(plan.get("minutes")),
+        "status": written.get("status", _PLANNED),
+        "labs": written.get("labs") or _texts(plan.get("labs")),
+        # Not in the contract, but it is all a planned lesson's page has to say.
+        "bridge": _text(plan.get("bridge")),
     }
 
 
@@ -815,6 +820,14 @@ def _atlas(run: _Run, targets: Mapping[str, str]) -> dict:
         for entry in _listed(raw, "crosswalk")
     ]
     return {"systems": systems, "crosswalk": crosswalk}
+
+
+def _howto(run: _Run, targets: Mapping[str, str]) -> dict:
+    """Render the how-to text. The contract names this file but gives it no key, so it gets one."""
+    path = run.paths.dashboard_content / "howto.md"
+    note = run.read_note(path) if path.exists() else None
+    rendered = render_markdown(note.body if note else "", targets)
+    return {"html": rendered.html, "headings": rendered.headings}
 
 
 def _guides(run: _Run) -> list[tuple[dict, Note]]:
@@ -913,7 +926,7 @@ def _evidence_items(extraction: Extraction, source: _Source) -> Iterable[dict]:
             text = _item_text(kind, item).strip()
             if text:
                 yield {
-                    "kind": _CONTRACT_KIND[kind],
+                    "kind": _CONTRACT_KIND.get(kind, kind),
                     "text": text,
                     "pillars": pillars,
                     "source": extraction.id,
@@ -964,7 +977,7 @@ def _as_of(*dates: Iterable[str]) -> str:
     return max((day for group in dates for day in group if _ISO_DATE.fullmatch(day)), default="")
 
 
-def collect(run: _Run) -> dict:
+def _collect(run: _Run) -> dict:
     """Gather the whole Data Contract, keeping its key order."""
     paths = run.paths
     library = Library(paths)
@@ -1032,6 +1045,7 @@ def collect(run: _Run) -> dict:
         "documents": documents,
         "datasets": datasets,
         "evidence": _evidence(extractions, catalog, shows, library_entries),
+        "howto": _howto(run, targets),
     }
 
 
@@ -1143,13 +1157,15 @@ def build_dashboard(
 ) -> BuildReport:
     """Write the page. Past `max_bytes` the evidence is cut, weakest first, and that is recorded."""
     run = _Run(paths or get_paths())
-    data = collect(run)
+    data = _collect(run)
     before, after = _page_shell(run)
 
-    excess = _byte_size(before + embed_json(data) + after) - max_bytes
+    embedded = embed_json(data)
+    excess = _byte_size(before + embedded + after) - max_bytes
     if excess > 0:
         data["evidence"] = _trim_evidence(run, data["evidence"], excess)
-    page = before + embed_json(data) + after
+        embedded = embed_json(data)
+    page = before + embedded + after
     total = _byte_size(page)
     if total > max_bytes:
         run.warn(f"the page is {total} bytes, over the budget of {max_bytes}, with evidence cut")

@@ -1,0 +1,1004 @@
+{
+  "episode_id": "volts-2026-09-11-building-a-big-abundant-clean-grid",
+  "one_liner": "Jane Flegal argues that under-building the grid is a bigger risk than over-building, so policy should shift who pays and fix federal permitting rather than chase affordability by spending less.",
+  "summary": "Flegal opens with two commitments: the first climate task is a clean electricity system large enough for demand growth, and uncertainty calls for risk management across plural paths rather than one optimized model. She rejects carbon pricing as the main tool because carbon, unlike HFCs, is embedded throughout the economy, and she defends industrial policy through the green spiral, in which falling costs build industries that become political constituencies. She rates the IRA as unusually durable but faults its slow implementation, its coalition co-optimization and a search for near-term tons that sidelined industrial innovation. After critiques of philanthropy, green groups and Democratic factions, the talk turns to data centers. Large load tariffs are necessary but insufficient, she says, because regional cost allocation cannot be measured, so she proposes an American Grid Infrastructure Fund financed by hyperscalers. Behind-the-meter gas is the biggest emissions risk: it replaces the blended grid rate with an all-gas rate at poor heat rates, and it may lock in. Near-term fixes are non-firm interconnection and open seasons at nodes with spare capacity, but the root cause is lost planning capacity. Roberts presses transmission plus storage against clean firm; Flegal answers with diversification. On utilities she separates governance, overbuild incentives and cost of capital, calling ROE cuts a blunt tool, performance-based regulation unproven, and more debt financing an underrated fix. She wants grid hardening off bills because bills are regressive. She ranks federal permitting as the top constraint, ahead of state and local siting and then interconnection, citing land footprint, federal land avoidance and developer surveys, and argues that weak utilities make this a rare window for federal transmission reform. She closes by calling for open policy argument before 2029.",
+  "why_it_matters": "This is a compact statement of the build-first position in the Democratic energy debate. It gives a usable data set on why federal permitting bears on transmission and clean energy, a structured critique of ROE cuts and performance-based regulation as answers to utility incentives, and the emissions case for keeping data centers on the grid. Followers of the market should treat the figures as an advocate's selection, since Flegal holds strong views and is promoting her own fund proposal.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "utilities-finance",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Jane Flegal",
+      "role": "Senior fellow",
+      "org": "Searchlight Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "Thesis: a clean grid big enough for growth",
+      "summary": "Flegal sets out her two organizing ideas, rapid construction of a clean electricity system and a risk management frame built on epistemic humility, and rejects degrowth on global equity grounds."
+    },
+    {
+      "at": "p0013",
+      "title": "Industrial policy and the green spiral",
+      "summary": "Why climate is not a bounded pollution problem like HFCs, how the green spiral is meant to work, why the clean industry underuses its political muscle, and how industrial policy came back into favor."
+    },
+    {
+      "at": "p0039",
+      "title": "IRA retrospective",
+      "summary": "Flegal defends the IRA as durable, dismisses the glass-half-full modeling fight, and names what she would change: implementation speed, coalition co-optimization, the find-the-tons bias and demand-side buy clean tools."
+    },
+    {
+      "at": "p0060",
+      "title": "Philanthropy, NGOs and political factions",
+      "summary": "Government versus private philanthropy, the institutional limits of big environmental groups, abundance versus the state capacity left, establishment Democrats, issue polling and how to approach Republicans."
+    },
+    {
+      "at": "p0110",
+      "title": "Data centers and the American Grid Infrastructure Fund",
+      "summary": "Large load tariffs handle direct costs but not regional transmission allocation, so Flegal proposes a fund. They discuss state versions, the scarcity mindset, who pays, and the widening backlash against data centers."
+    },
+    {
+      "at": "p0131",
+      "title": "Behind-the-meter gas and how to get load on the grid",
+      "summary": "The emissions case against off-grid gas, the lock-in risk, and the near-term tools: non-firm interconnection, nodal open seasons and queue reform, with lost planning capacity as the deeper cause."
+    },
+    {
+      "at": "p0149",
+      "title": "Clean firm, capacity markets and planning",
+      "summary": "Roberts argues for transmission plus storage, Flegal for a diversified portfolio. They compare PJM and ERCOT, note that politicians intervene when price signals bite, and discuss a federal strategic reliability reserve and public ownership."
+    },
+    {
+      "at": "p0163",
+      "title": "Utility incentives and affordability",
+      "summary": "Flegal separates utility political influence, overbuild, building the wrong things and cost of capital, then critiques ROE cuts and performance-based regulation, favors more debt financing, and argues for moving public-benefit costs off bills."
+    },
+    {
+      "at": "p0183",
+      "title": "Permitting reform",
+      "summary": "The shape of the federal deal, data on land footprint and federal land avoidance, the ranking of constraints, NEPA litigation remedies, and why Flegal thinks a bill should pass now despite the administration's targeting of clean energy."
+    },
+    {
+      "at": "p0200",
+      "title": "Where fresh policy thinking comes from",
+      "summary": "Why consensus coalitions hide trade-offs, the role of an opaque donor class, the need to prioritize in 2029, and the case for open argument over ideas now."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The green spiral is a positive feedback loop: investment, often public, makes clean technologies cheap enough to deploy at scale, deployment creates industries and jobs, and those industries become a political constituency that demands more climate action.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0019",
+      "quote": "a positive feedback loop where investment, often government investment, though not only, makes clean technologies cheap enough to deploy at scale",
+      "concepts": ["Green Spiral", "Industrial Policy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says solar and batteries have seen cost declines of about 90% and wind about 70%, which she treats as the part of the green spiral that clearly worked.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0019",
+      "quote": "we have 90% cost declines for solar and batteries, and incredible... Same for batteries, 70% for wind",
+      "concepts": ["Learning Rate", "Green Spiral"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal argues price signals alone will not decarbonize the economy because carbon, unlike the HFCs handled by the Montreal Protocol, is embedded throughout the economy rather than confined to a few producers with cheap substitutes.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0017",
+      "quote": "the expectation that price signals alone are gonna move it is, I think, just, like, basically incorrect",
+      "concepts": ["Carbon Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal, who worked on the law's industrial side in the Biden White House, judges the IRA far more durable than a party-line reconciliation law should have been, and says the vast majority of it remains intact after the OBBBA.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0040",
+      "quote": "with much more durability than it should have had, having been passed by Democrats only in a reconciliation",
+      "concepts": ["Inflation Reduction Act", "One Big Beautiful Bill Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Counting tons against the US Paris target biased IRA design toward near-term abatement such as incremental commercial solar subsidies, because the effects of investing in clean steel, chemicals and cement did not appear in the models.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0048",
+      "quote": "these find the tons exercises bias you toward near term large tons",
+      "concepts": ["Inflation Reduction Act", "Find the Tons"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal argues demand-side buy clean subsidies do not pull novel industrial technologies into the market when no cleaner goods exist to buy, and that they drift into a form of buy American, so more of the effort belonged on the supply side.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0053",
+      "quote": "They just basically turn into a version of buy American",
+      "concepts": ["Buy Clean", "Industrial Policy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load tariffs can assign direct costs such as a substation or distribution line to a 1 GW data center, but Flegal says they break down further upstream, where regional and interregional transmission cost allocation cannot be attributed cleanly.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0111",
+      "quote": "the further you go upstream to, like, regional and interregional transmission cost allocation, it’s just kind of a nightmare",
+      "concepts": ["Large Load Tariff", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interstate transmission cost fights have flipped direction: Virginia objected to paying for upgrades it attributed to Maryland's clean energy laws, and Maryland now objects to costs it attributes to Virginia's data center policy.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0113",
+      "quote": "Virginia was really pissed at them because they claimed they were paying for transmission upgrades caused by Maryland’s clean energy laws",
+      "concepts": ["Transmission Cost Allocation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even hyperscalers that publicly pledge to pay their fair share contest specific transmission upgrade costs in rate cases, according to Flegal.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0115",
+      "quote": "if you look at the rate cases, they’ll often be like, “We don’t wanna pay for that transmission upgrade.”",
+      "concepts": ["Large Load Tariff", "Ratepayer Protection Pledge"],
+      "confidence": "medium"
+    },
+    {
+      "text": "State versions of a data center fund were emerging in 2026: New York raised one alongside Hochul's pause, and Virginia passed a charge on data center electricity use that goes to the general fund, an approach Flegal says has problems.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0117",
+      "quote": "Virginia has passed a charge on electricity consumption by data centers that’s just going into, like, the general fund",
+      "concepts": ["Data Center Consumption Fee", "American Grid Infrastructure Fund"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal frames the affordability debate as having three options rather than two: spend less, spend more, or change who pays, including moving grid hardening and wildfire costs off bills.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0124",
+      "quote": "A third option is, like, change who’s paying for stuff.",
+      "concepts": ["Grid Hardening", "American Grid Infrastructure Fund"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal cites SemiAnalysis as saying behind-the-meter supply could account for more than half of new US data center capacity by 2028, driven by exhausted grid headroom and slow interconnection, while saying she does not know the true figure.",
+      "kind": "forecast",
+      "speaker": "Jane Flegal",
+      "at": "p0135",
+      "quote": "behind the meter could account for more than half of new US data center capacity by 2028",
+      "concepts": ["Behind-the-Meter Gas Generation", "Off-Grid Data Center", "SemiAnalysis"],
+      "confidence": "low"
+    },
+    {
+      "text": "A grid-connected data center has a blended effective emissions rate because it draws on a shared pool that includes zero marginal cost renewables, nuclear, hydro and efficient combined cycles, while an off-grid gas facility's rate is 100% gas.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0139",
+      "quote": "the effective emissions rate of that facility is the blended rate",
+      "concepts": ["Behind-the-Meter Gas Generation", "Off-Grid Data Center", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid gas projects are chosen for speed over thermal efficiency, so simple-cycle and aeroderivative units that Flegal calls arguably worse than coal may run near 100% capacity factor.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0139",
+      "quote": "a lot of these off grid projects are optimized for speed, not thermal efficiency",
+      "concepts": ["Aeroderivative Gas Turbine", "Combustion Turbine", "Heat Rate", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modeling Flegal has seen, which she does not name, finds grid-connected data center load yields much lower cumulative emissions by 2040 than behind-the-meter gas, even without assuming new generation is added.",
+      "kind": "forecast",
+      "speaker": "Jane Flegal",
+      "at": "p0141",
+      "quote": "produces like a much lower cumulative emissions by 2040 than behind the meter gas",
+      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Flegal doubts off-grid gas is a bridge: an owner of a 400 MW plant that gets interconnected seven years later could simply double the campus instead of retiring the plant.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0141",
+      "quote": "why wouldn’t you just like double the size of your data center?",
+      "concepts": ["Off-Grid Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Non-firm interconnection, advocated by Tyler Norris, offers a data center faster connection in exchange for accepting partial load reduction at given times, and Flegal says FERC and some RTOs are pursuing it.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0143",
+      "quote": "accept that they’re gonna partially reduce their load at given times",
+      "concepts": ["Non-Firm Load Service", "Flexible Data Center", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Travis Kavulla's open season idea has an RTO or utility publish spare capacity at a specific node so load can claim it, pre-screening locations and cutting connection timelines; Flegal thinks SPP may be doing something similar.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0145",
+      "quote": "At this specific node, here’s the spare capacity, come get it",
+      "concepts": ["Large Load Interconnection", "Interconnection Open Season"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says data center growth has put downward pressure on rates mostly in states with a lot of spare capacity, meaning capacity built ahead of demand, which she uses against an invest-less framing of affordability.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0147",
+      "quote": "it has mostly been in states that had like a lot of spare capacity",
+      "concepts": ["Large Load Rate Impact", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal argues the risks of under-building exceed those of overbuilding, provided the overbuild risk does not fall wholly on ratepayers and is shared through tools such as taxpayer funding.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0147",
+      "quote": "the risks of under-building are way bigger than the risks of overbuilding, as long as you’re careful about who’s bearing those risks",
+      "concepts": ["Integrated Resource Plan", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal offers Texas CREZ as proof that building transmission ahead of demand works: the lines connected low-cost clean energy quickly and also let demand grow, including oil and gas load.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0148",
+      "quote": "Texas did this with their transmission when they did CREZ",
+      "concepts": ["Competitive Renewable Energy Zones", "ERCOT"],
+      "confidence": "high"
+    },
+    {
+      "text": "Flegal calls clean firm a modeling convention that ELCC and capacity accreditation try to translate, and argues for keeping a diverse portfolio because resources have different failure modes.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0156",
+      "quote": "Different resources just do different things in different ways",
+      "concepts": ["Clean Firm Power", "Effective Load Carrying Capability", "Capacity Accreditation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts contends that an energy-only design such as ERCOT would attract investment only if prices could rise as far as needed, and that politicians intervene before they do; Flegal adds that the same happens in PJM with calls to cap the capacity price.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0159",
+      "quote": "the minute it gets that expensive, politicians intervene",
+      "concepts": ["Energy-Only Market", "Scarcity Pricing", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal's self-described under-baked strategic reliability reserve would have the federal government procure and pay for dispatchable capacity on behalf of RTOs and states, so that each market need not design its own backstop.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0160",
+      "quote": "procures on behalf of RTOs and states enough kind of dispatchable capacity",
+      "concepts": ["Strategic Reliability Reserve", "Resource Adequacy"],
+      "confidence": "low"
+    },
+    {
+      "text": "Flegal says no entity in most of the US is structurally in charge of grid planning: FERC Order 1920 asks for 20-year regional transmission planning but is barely taking effect, and nothing equivalent exists for generation.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0162",
+      "quote": "nobody is structurally in most of this country in charge of planning anything on the grid",
+      "concepts": ["FERC Order 1920", "Long-Term Regional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal splits the utility incentive debate into four separate problems: political influence, the incentive to overbuild, the incentive to build the wrong things, and the cost of capital, and argues a single fix cannot address all of them.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0167",
+      "quote": "There’s the problem of utility political influence. There’s the problem of the incentive to overbuild.",
+      "concepts": ["Rate Base", "Averch-Johnson Effect", "Investor-Owned Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal accepts that utilities drift toward spending that is easiest to put in rate base, which means local transmission and distribution, but says spending opacity makes it hard to measure how much gold plating occurs.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0171",
+      "quote": "utilities are gonna gravitate toward the stuff that’s easiest to get into the rate base",
+      "concepts": ["Rate Base", "Supplemental Transmission Project", "Averch-Johnson Effect"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal argues that cutting allowed ROE is a blunt instrument that discourages all capex, including capex the system needs, rather than only the spending critics object to.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0173",
+      "quote": "this slam down ROE just feels to me like a pretty blunt instrument that discourages CapEx more generally",
+      "concepts": ["Authorized Return on Equity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal reports from conversations with people in Massachusetts, Hawaii and the UK that performance-based regulation and TOTEX approaches have a mixed record, possibly because the outcomes that matter are hard to define.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0173",
+      "quote": "it has a real mixed empirical track record",
+      "concepts": ["Performance-Based Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal argues the affordability lever is capital structure rather than ROE: pushing utilities to finance more capex with debt, through securitization or LPO funding, lowers what ratepayers pay. She names no ratio or figures.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0173",
+      "quote": "the issue is the cost of capital, which is about capital structure, not return on equity",
+      "concepts": ["Regulatory Capital Structure", "Weighted Average Cost of Capital", "Ratepayer-Backed Securitization", "Office of Energy Dominance Financing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says standard energy burden research finds low-income households spend 8 to 17% of income on energy against 2 to 3% for higher-income households, which is why she wants grid hardening and public programs off bills.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0180",
+      "quote": "low-income households spend 8 to 17% of their income on energy, where it’s like 2 to 3% for higher income households",
+      "concepts": ["Energy Burden", "Grid Hardening"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Per unit of energy delivered, Flegal says solar needs roughly 20 times and wind roughly 200 times the permitted land area of gas including drilling, and transmission rights of way run two to three times wider than a comparable gas pipeline, so permitting reform favors clean energy.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0184",
+      "quote": "solar and wind require roughly 20 and 200 times, respectively, the permitted land area of gas per unit of energy delivered",
+      "concepts": ["Federal Permitting Nexus"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal lands are 21% of the lower 48 but host only 3% of US onshore wind, solar and geothermal capacity, despite the Southwest's strong resources, which Flegal reads as evidence of federal land avoidance caused by permitting.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0185",
+      "quote": "federal lands are 21% of the lower 48, but they host only 3% of US onshore wind, solar, and geothermal capacity",
+      "concepts": ["Federal Permitting Nexus", "National Environmental Policy Act", "Federal Land Avoidance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In developer surveys Flegal cites, over 85% of transmission developers and over 65% of solar developers rate federal permitting as more onerous than state or local, and 82% said they had intentionally sited a project to avoid federal permitting.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0185",
+      "quote": "82% of developers surveyed this year said they’d intentionally sited a project to avoid triggering federal permitting",
+      "concepts": ["Federal Permitting Nexus", "Federal Land Avoidance"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal ranks clean build-out constraints as federal permitting first, state and local second and interconnection third, reasoning that interconnection delays largely reflect a shortage of transmission capacity. The survey evidence comes from developers, an interested group.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0187",
+      "quote": "I think federal permitting is like really the top, followed by state and local, followed by interconnection",
+      "concepts": ["Federal Permitting Nexus", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Historic NEPA exposure understates future transmission risk, Flegal says: only 3.5% of new lines needed a full EIS in the last decade, yet 26% of new line miles did in 2024, and about half of 26,000-plus planned miles may trigger NEPA as building shifts west onto federal land.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0187",
+      "quote": "only 3.5% of new transmission lines required a full environmental impact statement in the last decade",
+      "concepts": ["National Environmental Policy Act", "Federal Permitting Nexus"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says 17% of the continental US county land mass now heavily restricts wind, solar or both, double the share of only a few years ago.",
+      "kind": "number",
+      "speaker": "Jane Flegal",
+      "at": "p0189",
+      "quote": "17% of the continental US county land mass now heavily restricts wind and/or solar",
+      "concepts": ["Onshore Wind Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says added agency staff is necessary but not sufficient for NEPA reform, because today's default judicial remedy lets courts hold up a project indefinitely, so she wants remedy reform and time-limited review.",
+      "kind": "mechanism",
+      "speaker": "Jane Flegal",
+      "at": "p0191",
+      "quote": "courts can just, like, hold up a project indefinitely",
+      "concepts": ["National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says federal interregional transmission siting has historically been blocked by states and utilities, and that data center and affordability politics have weakened utilities with both parties enough to open a rare window.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "p0197",
+      "quote": "you might be able to roll them on federal transmission planning and permitting",
+      "concepts": ["Interregional Transmission Planning", "Backstop Siting Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flegal says many hyperscalers are in fact pushing for federal permitting reform in a quiet negotiation, and that Republicans would not be at the table without that pressure.",
+      "kind": "fact",
+      "speaker": "Jane Flegal",
+      "at": "p0199",
+      "quote": "It’s just been a very quiet negotiation, is the honest answer.",
+      "concepts": ["Federal Permitting Nexus", "Hyperscale Data Center"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Solar cost decline",
+      "value": "90",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "p0019"
+    },
+    {
+      "metric": "Battery cost decline",
+      "value": "90",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "p0019"
+    },
+    {
+      "metric": "Wind cost decline",
+      "value": "70",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Jane Flegal",
+      "at": "p0019"
+    },
+    {
+      "metric": "Behind-the-meter share of new data center capacity, SemiAnalysis projection",
+      "value": "more than 50",
+      "unit": "percent by 2028",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0135"
+    },
+    {
+      "metric": "Illustrative behind-the-meter gas plant size",
+      "value": "400",
+      "unit": "MW",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0141"
+    },
+    {
+      "metric": "Spanish clean energy requirement for data centers as recalled by Roberts",
+      "value": "80",
+      "unit": "percent clean energy",
+      "as_of": null,
+      "region": "Spain",
+      "speaker": "David Roberts",
+      "at": "p0142"
+    },
+    {
+      "metric": "Energy burden, low-income households",
+      "value": "8 to 17",
+      "unit": "percent of income",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0180"
+    },
+    {
+      "metric": "Energy burden, higher-income households",
+      "value": "2 to 3",
+      "unit": "percent of income",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0180"
+    },
+    {
+      "metric": "Solar permitted land area relative to gas, per unit of energy, including drilling",
+      "value": "20",
+      "unit": "times",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0184"
+    },
+    {
+      "metric": "Wind permitted land area relative to gas, per unit of energy, including drilling",
+      "value": "200",
+      "unit": "times",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0184"
+    },
+    {
+      "metric": "Transmission right-of-way width relative to a comparable gas pipeline",
+      "value": "2 to 3",
+      "unit": "times",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0184"
+    },
+    {
+      "metric": "Federal lands share of the lower 48",
+      "value": "21",
+      "unit": "percent",
+      "as_of": null,
+      "region": "US lower 48",
+      "speaker": "Jane Flegal",
+      "at": "p0185"
+    },
+    {
+      "metric": "Federal lands share of US onshore wind, solar and geothermal capacity",
+      "value": "3",
+      "unit": "percent",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0185"
+    },
+    {
+      "metric": "Transmission developers rating federal permitting more onerous than state or local",
+      "value": "over 85",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0185"
+    },
+    {
+      "metric": "Solar developers rating federal permitting more onerous than state or local",
+      "value": "over 65",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0185"
+    },
+    {
+      "metric": "Developers who intentionally sited a project to avoid federal permitting",
+      "value": "82",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0185"
+    },
+    {
+      "metric": "New transmission lines requiring a full environmental impact statement over the last decade",
+      "value": "3.5",
+      "unit": "percent",
+      "as_of": null,
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0187"
+    },
+    {
+      "metric": "New transmission line miles requiring a full environmental impact statement",
+      "value": "26",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0187"
+    },
+    {
+      "metric": "Planned transmission",
+      "value": "more than 26,000",
+      "unit": "miles",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0187"
+    },
+    {
+      "metric": "Estimated share of planned transmission miles likely to trigger NEPA",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jane Flegal",
+      "at": "p0187"
+    },
+    {
+      "metric": "Continental US county land mass heavily restricting wind and/or solar",
+      "value": "17",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Continental US",
+      "speaker": "Jane Flegal",
+      "at": "p0189"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Risk management over the optimized path",
+      "explanation": "With high uncertainty and high stakes, avoid betting on one model-optimized route. Advance several paths so that the failure of any one, such as transmission, geothermal or advanced nuclear, does not sink the goal.",
+      "speaker": "Jane Flegal",
+      "at": "p0009"
+    },
+    {
+      "name": "Shape of the problem sets the tool",
+      "explanation": "Conventional pollution control suits a bounded problem with few producers, few places and cheap substitutes, as with HFCs. A pollutant embedded across the economy needs a different toolkit, and applying the old one is what Steve Rayner's phrase 'wrong trousers' describes.",
+      "speaker": "Jane Flegal",
+      "at": "p0017"
+    },
+    {
+      "name": "Find-the-tons bias",
+      "explanation": "When a bill is judged by modeled near-term national emission cuts, large deployable tons win over innovation whose payoff is later and global. The metric shapes what gets funded, not only how it is reported.",
+      "speaker": "Jane Flegal",
+      "at": "p0048"
+    },
+    {
+      "name": "Crowding in versus crowding out",
+      "explanation": "Test a philanthropic grant by asking whether it pulls the public sector into a function an effective government should hold, or lets government abandon it, as in funding a methane satellite directly rather than campaigning for a public one.",
+      "speaker": "Jane Flegal",
+      "at": "p0067"
+    },
+    {
+      "name": "Three affordability levers",
+      "explanation": "Debates usually pose spending more against spending less. A third lever changes who pays, moving costs from ratepayers to taxpayers or large customers, which can preserve investment and lower bills at once.",
+      "speaker": "Jane Flegal",
+      "at": "p0124"
+    },
+    {
+      "name": "Blended rate versus all-gas rate",
+      "explanation": "To compare data center emissions, ask which pool the load draws from. On the grid its effective rate is the system blend, which falls as zero marginal cost resources are added. Off-grid its rate is that of one gas fleet, often inefficient and running nearly flat out, and it does not fall.",
+      "speaker": "Jane Flegal",
+      "at": "p0139"
+    },
+    {
+      "name": "Asymmetric build risk",
+      "explanation": "Under uncertain demand, compare the cost of building too little with the cost of building too much, then treat who bears overbuild risk as a separate design choice. Separating the two allows building ahead of demand without leaving all the risk on ratepayers.",
+      "speaker": "Jane Flegal",
+      "at": "p0147"
+    },
+    {
+      "name": "Price signals need political tolerance",
+      "explanation": "Carbon prices, scarcity pricing and capacity prices share one weakness: they work only at levels that anger people, so politicians cap them just when the signal starts to do its job. A design should be judged on what survives that intervention.",
+      "speaker": "Jane Flegal",
+      "at": "p0158"
+    },
+    {
+      "name": "Unbundling the utility problem",
+      "explanation": "Split the complaint into political influence, overbuild, wrong-asset choice and cost of capital, then match each to its tool: governance bans such as excluding lobbying and trade dues from rate base, transparency on local spending, and capital structure changes. Avoid using ROE for all of them.",
+      "speaker": "Jane Flegal",
+      "at": "p0167"
+    },
+    {
+      "name": "Build versus efficiency in the abstract",
+      "explanation": "If affordability were no constraint, building alone could solve the climate problem, but efficiency alone could not. Flegal uses this to rank building as the necessary element and efficiency, demand response and GETs as how to afford it.",
+      "speaker": "Jane Flegal",
+      "at": "p0165"
+    },
+    {
+      "name": "Historic exposure is not future exposure",
+      "explanation": "Past NEPA rates for transmission reflect short, eastern, non-federal lines. Future lines are longer, interstate and western, so backward-looking averages understate the permitting exposure of the projects that matter.",
+      "speaker": "Jane Flegal",
+      "at": "p0189"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Behind-the-meter supply could account for more than half of new US data center capacity by 2028 (SemiAnalysis, as relayed by Flegal).",
+      "speaker": "Jane Flegal",
+      "at": "p0135",
+      "quote": "behind the meter could account for more than half of new US data center capacity by 2028",
+      "deadline": "2028"
+    },
+    {
+      "text": "About half of the more than 26,000 miles of planned US transmission will trigger NEPA.",
+      "speaker": "Jane Flegal",
+      "at": "p0187",
+      "quote": "an estimated half of it are likely to trigger NEPA",
+      "deadline": null
+    },
+    {
+      "text": "Passing a federal permitting bill will not get easier after the next election than it is in the current political moment.",
+      "speaker": "Jane Flegal",
+      "at": "p0194",
+      "quote": "I’m highly suspicious that after the election it will be easier to pass this bill",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Carbon pricing as the central climate tool",
+      "position": "Pricing the externality assumes it can be done effectively in reality, and price signals alone cannot move an economy-wide pollutant.",
+      "against": "Academic and theoretical literature that treats climate as an externality to be priced.",
+      "speaker": "Jane Flegal",
+      "at": "p0016"
+    },
+    {
+      "topic": "Value of the IRA survival estimates",
+      "position": "The modeling fight is unhelpful because the models ask different questions and miss innovation investments; the vast majority of the law remains intact.",
+      "against": "NRDC analysts and Heatmap coverage disputing Lily Bermel's glass-half-full reading, a fight Flegal attributes to Bermel's conclusion against reinstating the solar and wind credits.",
+      "speaker": "Jane Flegal",
+      "at": "p0044"
+    },
+    {
+      "topic": "Scarcity mindset on data centers",
+      "position": "Focusing on peak shaving, VPPs and DERs alone risks penny pinching when interregional transmission and much more utility-scale clean power are required.",
+      "against": "Green groups and others who treat data center demand mainly as a cost to be minimized.",
+      "speaker": "Jane Flegal",
+      "at": "p0121"
+    },
+    {
+      "topic": "Grid utilization versus new investment",
+      "position": "This is a false choice since informed people want both, and utilization is how to get short-term affordability while keeping long-term investment.",
+      "against": "The framing that sets grid utilization against new generation and transmission.",
+      "speaker": "David Roberts",
+      "at": "p0123"
+    },
+    {
+      "topic": "Limits of behind-the-meter gas",
+      "position": "Off-grid gas is really being built and is a macro phenomenon, whether or not it is as hard to sustain as skeptics say.",
+      "against": "Jigar Shah's view that behind-the-meter gas is harder than it looks and will fall short of announcements.",
+      "speaker": "Jane Flegal",
+      "at": "p0135"
+    },
+    {
+      "topic": "Need for clean firm power",
+      "position": "New transmission plus batteries and long-duration storage may do most of what clean firm is meant to do, and nuclear's history makes heavy reliance risky.",
+      "against": "The conventional wisdom that an immense amount of clean firm is required, and Flegal's diversification case.",
+      "speaker": "David Roberts",
+      "at": "p0149"
+    },
+    {
+      "topic": "Clean firm evidence",
+      "position": "The few economies that have actually decarbonized have relied substantially on nuclear, so that record cannot be dismissed even though solar and batteries have since become cheap.",
+      "against": "Roberts's view that the record predates cheap solar and batteries.",
+      "speaker": "Jane Flegal",
+      "at": "p0154"
+    },
+    {
+      "topic": "Treating overbuild as the central utility problem",
+      "position": "The capital bias is real in theory, but the evidence that it does the claimed damage is thin, and under-building is the bigger risk today.",
+      "against": "Advocates who make utility overbuild and ROE cuts the main reform.",
+      "speaker": "Jane Flegal",
+      "at": "p0169"
+    },
+    {
+      "topic": "Third-party VPP developers versus utilities",
+      "position": "Every corporation has incentive problems and needs governing, so casting utilities as evil and VPP developers as aligned with the public interest is wrong.",
+      "against": "Jigar Shah's framing of utilities against third-party VPP developers.",
+      "speaker": "Jane Flegal",
+      "at": "p0174"
+    },
+    {
+      "topic": "Private ownership of the grid",
+      "position": "The planning and incentive fixes are kludges over a basic decision to hand infrastructure to private companies, and public power would moot much of the problem.",
+      "against": "Reform inside the investor-owned model, including Flegal's preference for layered fixes.",
+      "speaker": "David Roberts",
+      "at": "p0175"
+    },
+    {
+      "topic": "Waiting on permitting reform until Trump leaves",
+      "position": "Pass it now: permitting certainty provisions constrain targeting of clean projects, both parties are motivated, utilities are weak, and reforms take years to work through.",
+      "against": "Those who argue the playing field cannot be fair under this administration, a view Roberts voices.",
+      "speaker": "Jane Flegal",
+      "at": "p0194"
+    },
+    {
+      "topic": "NEPA reform by staffing alone",
+      "position": "More agency capacity is necessary but insufficient without legal change, as her experience with EPA CO2 injection permitting shows.",
+      "against": "Critics who want better-funded agencies rather than time limits on review.",
+      "speaker": "Jane Flegal",
+      "at": "p0191"
+    },
+    {
+      "topic": "Public investment without NEPA reform",
+      "position": "It makes no sense to propose very large public infrastructure programs while claiming NEPA need not change.",
+      "against": "State capacity left proposals, such as those from the Roosevelt Institute orbit, that resist permitting reform.",
+      "speaker": "Jane Flegal",
+      "at": "p0084"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Non-Firm Load Service",
+    "Connect and Manage",
+    "Interconnection Queue",
+    "Transmission Cost Allocation",
+    "Interregional Transmission Planning",
+    "Long-Term Regional Transmission Planning",
+    "FERC Order 1920",
+    "Backstop Siting Authority",
+    "Clean Firm Power",
+    "Long-Duration Energy Storage",
+    "Enhanced Geothermal System",
+    "Capacity Accreditation",
+    "Effective Load Carrying Capability",
+    "Capacity Market",
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Resource Adequacy",
+    "Integrated Resource Plan",
+    "Authorized Return on Equity",
+    "Performance-Based Regulation",
+    "Regulatory Capital Structure",
+    "Weighted Average Cost of Capital",
+    "Rate Base",
+    "Averch-Johnson Effect",
+    "Ratepayer-Backed Securitization",
+    "Investor-Owned Utility",
+    "Public Power Utility",
+    "Supplemental Transmission Project",
+    "Grid-Enhancing Technology",
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Demand Response",
+    "Energy Burden",
+    "Rate Freeze",
+    "Data Center Consumption Fee",
+    "Data Center Moratorium",
+    "Ratepayer Protection Pledge",
+    "Federal Permitting Nexus",
+    "National Environmental Policy Act",
+    "Clean Water Act",
+    "National Historic Preservation Act",
+    "Project Certainty",
+    "Inflation Reduction Act",
+    "One Big Beautiful Bill Act",
+    "Carbon Price",
+    "Clean Energy Standard",
+    "Learning Rate",
+    "Aeroderivative Gas Turbine",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Heat Rate",
+    "Onshore Wind Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Industrial Policy",
+      "definition": "Deliberate government support for chosen industries or technologies through subsidies, procurement and demonstrations, as opposed to relying on market correction alone.",
+      "aliases": ["green industrial policy"]
+    },
+    {
+      "name": "Green Spiral",
+      "definition": "Nina Kelsey's positive feedback loop in which investment cuts clean technology costs, deployment builds industries, and those industries demand more climate action.",
+      "aliases": []
+    },
+    {
+      "name": "Find the Tons",
+      "definition": "The legislative practice of scoring climate bills by the modeled near-term domestic emission cuts needed to reach a national target, which favors deployment over innovation.",
+      "aliases": ["finding the tons"]
+    },
+    {
+      "name": "Buy Clean",
+      "definition": "Procurement or purchase incentives that favor lower-carbon industrial goods in order to buy down their green premium.",
+      "aliases": ["buy clean policy"]
+    },
+    {
+      "name": "American Grid Infrastructure Fund",
+      "definition": "Jane Flegal's proposed fund, federal in its first form, that collects money from hyperscalers to finance shared grid investment beyond what large load tariffs capture.",
+      "aliases": ["GRID Fund", "grid infrastructure fund"]
+    },
+    {
+      "name": "Interconnection Open Season",
+      "definition": "A window in which an RTO or utility publishes spare capacity at a specific node so that large loads can claim it, pre-screening locations and shortening connection timelines.",
+      "aliases": ["open season for spare capacity"]
+    },
+    {
+      "name": "Strategic Reliability Reserve",
+      "definition": "A proposed federal program that would procure and pay for dispatchable capacity on behalf of RTOs and states as a backstop for resource adequacy.",
+      "aliases": ["federal strategic reliability reserve"]
+    },
+    {
+      "name": "Competitive Renewable Energy Zones",
+      "definition": "Texas's program that built transmission ahead of generation to connect West Texas and Panhandle wind to load centers.",
+      "aliases": ["CREZ"]
+    },
+    {
+      "name": "Grid Hardening",
+      "definition": "Utility spending to make wires and equipment withstand wildfire, storms and other hazards, usually recovered in electricity rates.",
+      "aliases": ["wildfire mitigation costs"]
+    },
+    {
+      "name": "Federal Land Avoidance",
+      "definition": "Developers' choice to site projects away from federal land or any federal nexus in order to avoid federal permitting, even where the resource is better.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    { "name": "Jane Flegal", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Tyler Norris", "kind": "person" },
+    { "name": "Travis Kavulla", "kind": "person" },
+    { "name": "Lily Bermel", "kind": "person" },
+    { "name": "Nina Kelsey", "kind": "person" },
+    { "name": "Searchlight Institute", "kind": "organization" },
+    { "name": "Hewlett Foundation", "kind": "organization" },
+    { "name": "Roosevelt Institute", "kind": "organization" },
+    { "name": "Sunrise Movement", "kind": "organization" },
+    { "name": "Clean Air Task Force", "kind": "organization" },
+    { "name": "SemiAnalysis", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Office of Energy Dominance Financing", "kind": "agency" },
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "National Environmental Policy Act", "kind": "law" }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Essay on climate policy and industrial policy for the Roosevelt Institute (2023)",
+      "author": "Jane Flegal",
+      "at": "p0013"
+    },
+    {
+      "kind": "paper",
+      "title": "Green spiral framework",
+      "author": "Nina Kelsey",
+      "at": "p0019"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper on what survived of the IRA after the OBBBA",
+      "author": "Lily Bermel",
+      "at": "p0043"
+    },
+    {
+      "kind": "paper",
+      "title": "American Grid Infrastructure Fund proposal",
+      "author": "Jane Flegal",
+      "at": "p0110"
+    },
+    {
+      "kind": "other",
+      "title": "State-level version of a data center grid fund",
+      "author": "Sam Ricketts",
+      "at": "p0117"
+    },
+    {
+      "kind": "report",
+      "title": "LBNL report on the drivers of electricity affordability",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "p0126"
+    },
+    {
+      "kind": "report",
+      "title": "SemiAnalysis estimate of behind-the-meter share of data center capacity",
+      "author": "SemiAnalysis",
+      "at": "p0135"
+    }
+  ],
+  "open_questions": [
+    "Would a federal strategic reliability reserve work alongside RTO markets, or is the idea unworkable?",
+    "Had planning, transmission and clean firm capacity been better, how much of today's data center demand would have gone to behind-the-meter gas? Flegal asks for someone to run that analysis.",
+    "Why has performance-based regulation not delivered clear results where it has been tried?",
+    "How much utility gold plating actually occurs, given how opaque local transmission and distribution spending is?",
+    "How much clean firm power does the grid need if transmission and long-duration storage scale up, and what if they do not?",
+    "Will off-grid data centers ever connect to the grid, or will they expand their own gas plants instead?",
+    "What would a clear, specific definition of good grid citizenship for data centers contain beyond the ratepayer pledge?",
+    "What share of data center backlash is about specific harms, and what share is generalized anxiety that technical fixes cannot reach?"
+  ]
+}

@@ -2,6 +2,7 @@
 
 import _thread
 import contextlib
+import fcntl
 import gzip
 import os
 import shutil
@@ -24,6 +25,7 @@ from typer.testing import CliRunner
 from kb import asr, http
 from kb.commands import asr as asr_commands
 from kb.config import get_paths
+from kb.corrections import fingerprint, load_corrections
 from kb.feeds import MAX_ID_CHARS
 from kb.http import make_client
 from kb.io import (
@@ -37,7 +39,6 @@ from kb.io import (
 from kb.models import Episode, Segment, Transcript
 from kb.selection import SelectionRow
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
 CDN = "https://cdn.example.com"
 
 
@@ -88,10 +89,6 @@ def download(episode: Episode, paths, stop: threading.Event | None = None) -> Pa
 
 def cached_files(paths) -> list[str]:
     return sorted(path.name for path in paths.cache_audio.glob("*"))
-
-
-def rule(source: str, to: str, ignore_case: bool = False) -> asr.Correction:
-    return asr.Correction.model_validate({"from": source, "to": to, "ignore_case": ignore_case})
 
 
 class FakeEngine:
@@ -170,121 +167,6 @@ def wait_until(condition, timeout: float = 5.0) -> bool:
             return True
         time.sleep(0.002)
     return condition()
-
-
-# Corrections
-
-
-@pytest.mark.parametrize(
-    ("text", "expected"),
-    [
-        ("Erkot runs Texas.", "ERCOT runs Texas."),
-        ("the Erkot's market", "the ERCOT's market"),
-        ("non-Erkot load", "non-ERCOT load"),
-        ("Erkotville and MyErkot", "Erkotville and MyErkot"),
-        ("Erkot2 and Erkot_x", "Erkot2 and Erkot_x"),
-    ],
-)
-def test_corrections_apply_on_word_boundaries_only(text, expected):
-    assert asr.apply_corrections(text, [rule("Erkot", "ERCOT")]) == expected
-
-
-def test_corrections_respect_case_unless_told_to_ignore_it():
-    assert asr.apply_corrections("erkot", [rule("Erkot", "ERCOT")]) == "erkot"
-    assert asr.apply_corrections("erkot", [rule("Erkot", "ERCOT", ignore_case=True)]) == "ERCOT"
-
-
-def test_correction_source_is_matched_literally():
-    corrections = [rule("P.J.M.", "PJM")]
-    assert asr.apply_corrections("PxJxMx and P.J.M. here", corrections) == "PxJxMx and PJM here"
-
-
-def test_correction_target_is_inserted_literally():
-    assert asr.apply_corrections("old", [rule("old", r"new\1")]) == r"new\1"
-
-
-def test_corrections_run_in_file_order_so_rules_can_build_on_each_other():
-    corrections = [rule("mega watt", "megawatt"), rule("megawatt hour", "megawatt-hour")]
-    assert asr.apply_corrections("a mega watt hour", corrections) == "a megawatt-hour"
-
-
-def test_correction_rejects_an_empty_source():
-    with pytest.raises(ValueError):
-        rule("", "anything")
-
-
-def test_load_corrections_reads_the_registry_file(paths):
-    paths.registry.mkdir()
-    (paths.registry / "asr_corrections.yaml").write_text(
-        '- {from: "Ferk", to: "FERC", ignore_case: true}\n- {from: "Erkot", to: "ERCOT"}\n'
-    )
-    loaded = asr.load_corrections(paths)
-    assert asr.apply_corrections("ferk and Erkot", loaded) == "FERC and ERCOT"
-
-
-def test_load_corrections_without_a_file_is_empty(paths):
-    assert asr.load_corrections(paths) == []
-
-
-@pytest.fixture(scope="module")
-def seed_rules():
-    return asr.load_corrections(type(get_paths())(REPO_ROOT))
-
-
-@pytest.mark.parametrize(
-    ("heard", "fixed"),
-    [
-        ("Ferk approved it", "FERC approved it"),
-        ("Nerk warned of shortfalls", "NERC warned of shortfalls"),
-        ("prices in Urkot", "prices in ERCOT"),
-        ("In Texas, ERCET saw prices", "In Texas, ERCOT saw prices"),
-        ("PJM and MESO must file", "PJM and MISO must file"),
-        ("Kaiso's duck curve", "CAISO's duck curve"),
-        ("the Nyiso queue", "the NYISO queue"),
-        ("ISO NE winter", "ISO-NE winter"),
-        ("P J M capacity", "PJM capacity"),
-        ("the Miso footprint", "the MISO footprint"),
-        ("S.P.P. expansion", "SPP expansion"),
-        ("nodal LMPS", "nodal LMPs"),
-        ("Reggie states", "RGGI states"),
-        ("Pennsylvania joined Reggie", "Pennsylvania joined RGGI"),
-        ("W.T.I. crude", "WTI crude"),
-        ("L.N.G. exports", "LNG exports"),
-        ("henry hub futures", "Henry Hub futures"),
-        ("forty dollars a megawatt our", "forty dollars a megawatt-hour"),
-        ("a mega watt hour", "a megawatt-hour"),
-        ("one giga watt", "one gigawatt"),
-        ("a standalone Bess", "a standalone BESS"),
-        ("Bess projects", "BESS projects"),
-    ],
-)
-def test_seed_corrections_repair_likely_mishearings(seed_rules, heard, fixed):
-    assert asr.apply_corrections(heard, seed_rules) == fixed
-
-
-@pytest.mark.parametrize(
-    "ordinary",
-    [
-        "I had miso soup before the spot market opened.",
-        "Spot prices cleared at forty dollars.",
-        "My so-called plan failed.",
-        "Bill Nye so loves science.",
-        "Reggie Jackson hit three home runs.",
-        "Bess Truman was the first lady.",
-        "She slept on an army cot.",
-        "The fork in the road by the hub.",
-        "We sell our power by the hour.",
-        "A meso-scale weather model, and Meso-American history.",
-        "LG exports batteries.",
-    ],
-)
-def test_seed_corrections_leave_ordinary_speech_alone(seed_rules, ordinary):
-    assert asr.apply_corrections(ordinary, seed_rules) == ordinary
-
-
-def test_seed_corrections_are_stable_once_applied(seed_rules):
-    for correction in seed_rules:
-        assert asr.apply_corrections(correction.to, seed_rules) == correction.to
 
 
 # Downloads
@@ -836,6 +718,26 @@ def test_queue_applies_corrections_to_every_segment(paths, router):
 
     texts = [segment.text for segment in transcript_of(paths, episode).segments]
     assert texts == ["ERCOT rose.", "ERCOT fell."]
+
+
+def test_the_transcript_records_the_rules_it_went_through(paths, router):
+    paths.registry.mkdir()
+    (paths.registry / "asr_corrections.yaml").write_text('- {from: "Erkot", to: "ERCOT"}\n')
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode)
+
+    assert transcript_of(paths, episode).corrections == fingerprint(load_corrections(paths))
+
+
+def test_with_no_rules_the_transcript_records_none(paths, router):
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode)
+
+    assert transcript_of(paths, episode).corrections is None
 
 
 def test_queue_trims_segment_text_and_drops_blank_segments(paths, router):
@@ -1602,7 +1504,8 @@ class Engine:
 
 
 episodes = [Episode.model_validate_json(line) for line in sys.argv[1:]]
-summary = asr.run_queue(Engine(), episodes, get_paths(), 1, False)
+shard = asr.Shard.parse(os.environ.get("SHARD", "0/1"))
+summary = asr.run_queue(Engine(), episodes, get_paths(), 1, False, shard=shard)
 print(summary.done, summary.failed, summary.skipped)
 """
 
@@ -1907,6 +1810,410 @@ def test_a_second_ctrl_c_does_not_undo_a_clean_finish(paths):
     assert not lock_file(paths).exists()
 
 
+# Shards
+
+
+def shard_file(paths, shard: asr.Shard, suffix: str) -> Path:
+    return paths.cache / f"asr.{shard.index}of{shard.count}.{suffix}"
+
+
+def hold_shard(paths, shard: asr.Shard, pid: int) -> Path:
+    lock = shard_file(paths, shard, "lock")
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    lock.write_text(str(pid))
+    return lock
+
+
+def leave_in_flight(paths, name: str, episode_id: str) -> Path:
+    marker = paths.cache / name
+    marker.parent.mkdir(parents=True, exist_ok=True)
+    marker.write_text(episode_id)
+    return marker
+
+
+def leave_part(paths, name: str) -> Path:
+    part = paths.cache_audio / name
+    part.parent.mkdir(parents=True, exist_ok=True)
+    part.write_bytes(b"still downloading")
+    return part
+
+
+@pytest.fixture
+def live_pid():
+    holder = subprocess.Popen([sys.executable, "-c", "import time; time.sleep(60)"])
+    yield holder.pid
+    holder.kill()
+    holder.wait()
+
+
+@pytest.mark.parametrize(
+    ("text", "shard"),
+    [("0/1", asr.Shard()), ("0/2", asr.Shard(0, 2)), ("2/3", asr.Shard(2, 3))],
+)
+def test_a_shard_reads_from_i_over_n(text, shard):
+    assert asr.Shard.parse(text) == shard
+
+
+@pytest.mark.parametrize(
+    "text", ["", "1", "3/3", "4/3", "0/0", "-1/3", "1/-3", "a/b", "1/3/5", " 1/3", "1 / 3"]
+)
+def test_a_shard_must_be_a_position_under_a_count(text):
+    with pytest.raises(ValueError):
+        asr.Shard.parse(text)
+
+
+def test_a_shard_takes_the_episodes_at_its_positions_in_the_selection(paths):
+    a, b, c, d, e = (make_episode(slug) for slug in "abcde")
+    seed_selection(paths, a, b, c, d, e)
+
+    assert asr.load_queue(paths, shard=asr.Shard(0, 2)) == [a, c, e]
+    assert asr.load_queue(paths, shard=asr.Shard(1, 2)) == [b, d]
+
+
+def test_the_shards_of_a_queue_cover_it_exactly_once(paths):
+    episodes = [make_episode(f"e{index}") for index in range(10)]
+    seed_selection(paths, *episodes)
+
+    shares = [asr.load_queue(paths, shard=asr.Shard(index, 3)) for index in range(3)]
+
+    assert sorted(item.id for share in shares for item in share) == sorted(e.id for e in episodes)
+
+
+def test_a_share_stays_the_same_as_episodes_finish(paths):
+    """Numbering only what is pending would hand a restarted shard its neighbours' episodes."""
+    episodes = [make_episode(f"e{index}") for index in range(6)]
+    seed_selection(paths, *episodes)
+    before = asr.load_queue(paths, shard=asr.Shard(1, 2))
+
+    write_new_model(transcript_path(paths, episodes[0]), publisher_transcript(episodes[0]))
+
+    assert asr.load_queue(paths, shard=asr.Shard(1, 2)) == before
+
+
+def test_an_episode_gone_from_the_catalog_keeps_its_place_in_the_count(paths):
+    a, gone, b, c = (make_episode(slug) for slug in "agbc")
+    seed_selection(paths, a, b, c, selection=[a, gone, b, c])
+
+    assert asr.load_queue(paths, shard=asr.Shard(0, 2)) == [a, b]
+    assert asr.load_queue(paths, shard=asr.Shard(1, 2)) == [c]
+
+
+def test_a_show_filter_leaves_episodes_in_their_shards(paths):
+    a, other, b, c = (
+        make_episode("a"),
+        make_episode("b", show="other"),
+        make_episode("c"),
+        make_episode("d"),
+    )
+    seed_selection(paths, a, other, b, c)
+
+    assert asr.load_queue(paths, ["volts"], asr.Shard(0, 2)) == [a, b]
+    assert asr.load_queue(paths, ["volts"], asr.Shard(1, 2)) == [c]
+
+
+def test_a_shard_runs_beside_a_live_shard_of_the_same_queue(paths, router, live_pid):
+    theirs = hold_shard(paths, asr.Shard(0, 2), live_pid)
+    episode = make_episode("a")
+    serve(router, episode)
+
+    summary = run(paths, FakeEngine(), episode, shard=asr.Shard(1, 2))
+
+    assert summary.done == 1
+    assert theirs.read_text() == str(live_pid)
+
+
+def test_a_shard_holds_a_lock_of_its_own_and_gives_it_back(paths, router):
+    episode = make_episode("a")
+    serve(router, episode)
+    shard = asr.Shard(1, 2)
+    held = []
+
+    class Inspecting(FakeEngine):
+        def transcribe(self, audio):
+            held.append(shard_file(paths, shard, "lock").read_text().strip())
+            held.append(lock_file(paths).exists())
+            return super().transcribe(audio)
+
+    run(paths, Inspecting(), episode, shard=shard)
+
+    assert held == [str(os.getpid()), False]
+    assert not shard_file(paths, shard, "lock").exists()
+
+
+def test_the_same_shard_cannot_run_twice(paths, router, live_pid):
+    hold_shard(paths, asr.Shard(1, 2), live_pid)
+    engine = FakeEngine()
+
+    with pytest.raises(asr.AsrLocked, match=str(live_pid)):
+        run(paths, engine, make_episode("a"), shard=asr.Shard(1, 2))
+
+    assert engine.seen == []
+
+
+@pytest.mark.parametrize(
+    ("held", "wanted"),
+    [
+        (asr.Shard(0, 2), asr.Shard()),
+        (asr.Shard(), asr.Shard(0, 2)),
+        (asr.Shard(0, 2), asr.Shard(1, 3)),
+    ],
+)
+def test_runs_that_could_reach_for_one_episode_refuse_each_other(paths, live_pid, held, wanted):
+    if held == asr.Shard():
+        hold_lock(paths, live_pid)
+    else:
+        hold_shard(paths, held, live_pid)
+    engine = FakeEngine()
+
+    with pytest.raises(asr.AsrLocked, match=str(live_pid)):
+        run(paths, engine, make_episode("a"), shard=wanted)
+
+    assert engine.seen == []
+
+
+@pytest.mark.parametrize("wanted", [asr.Shard(), asr.Shard(1, 2), asr.Shard(0, 3)])
+def test_a_dead_shard_blocks_nobody(paths, router, wanted):
+    hold_shard(paths, asr.Shard(0, 2), dead_pid())
+    episode = make_episode("a")
+    serve(router, episode)
+
+    assert run(paths, FakeEngine(), episode, shard=wanted).done == 1
+
+
+def test_a_run_removes_the_locks_of_dead_shards(paths, router):
+    """Left behind after a change of N, one could outlive its PID and block every later run."""
+    stale = hold_shard(paths, asr.Shard(2, 3), dead_pid())
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode, shard=asr.Shard(0, 2))
+
+    assert not stale.exists()
+
+
+def test_a_refused_shard_leaves_everything_as_it_found_it(paths, live_pid):
+    hold_shard(paths, asr.Shard(0, 2), live_pid)
+    marker = leave_in_flight(paths, "asr.0of2.inflight", "volts-busy")
+    part = leave_part(paths, "volts-busy.0of2.part")
+
+    with pytest.raises(asr.AsrLocked):
+        run(paths, FakeEngine(), make_episode("a"), shard=asr.Shard(0, 2))
+
+    assert marker.exists() and part.exists()
+    assert manifest(paths) == []
+
+
+def test_a_starting_shard_leaves_a_live_shards_download_alone(paths, router, live_pid):
+    hold_shard(paths, asr.Shard(0, 2), live_pid)
+    theirs = leave_part(paths, "volts-busy.0of2.part")
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode, shard=asr.Shard(1, 2))
+
+    assert theirs.exists()
+
+
+@pytest.mark.parametrize("wanted", [asr.Shard(), asr.Shard(1, 2), asr.Shard(1, 3)])
+def test_a_run_clears_every_download_no_live_run_owns(paths, router, wanted):
+    leftovers = [
+        leave_part(paths, name)
+        for name in ("gone.part", "gone.0of2.part", "gone.1of2.part", "gone.2of3.part")
+    ]
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode, shard=wanted)
+
+    assert not [part for part in leftovers if part.exists()]
+
+
+def test_shards_download_to_part_files_of_their_own(paths, router):
+    episode = make_episode("a")
+    seen_mid_stream = []
+
+    def body():
+        yield b"first"
+        seen_mid_stream.append(cached_files(paths))
+        yield b"second"
+
+    router.get(episode.audio_url).mock(return_value=httpx.Response(200, content=body()))
+    with make_client() as client:
+        audio = asr.download_audio(client, episode, paths, threading.Event(), asr.Shard(1, 2))
+
+    assert seen_mid_stream == [[f"{episode.id}.1of2.part"]]
+    assert audio == asr.audio_file(paths, episode)
+    assert audio.read_bytes() == b"firstsecond"
+
+
+def test_a_crashed_shard_leaves_its_own_marker_and_its_next_run_names_the_episode(paths):
+    poison, after = make_episode("poison"), make_episode("after")
+    cached_audio(paths, poison)
+    cached_audio(paths, after)
+
+    assert child_run(poison, after, SHARD="1/2").returncode == -signal.SIGKILL
+    assert shard_file(paths, asr.Shard(1, 2), "inflight").read_text() == poison.id
+    assert not (paths.cache / "asr.inflight").exists()
+
+    assert child_run(poison, after, SHARD="1/2").returncode == -signal.SIGKILL
+    assert transcript_files(paths) == [f"{after.id}.json"]
+    assert crash_reports(paths) == [poison.id]
+
+
+def test_an_episode_that_killed_a_shard_twice_stops_being_tried(paths):
+    poison, after = make_episode("poison"), make_episode("after")
+    cached_audio(paths, poison)
+    cached_audio(paths, after)
+    child_run(poison, after, SHARD="1/2")
+    child_run(poison, after, SHARD="1/2")
+
+    third = child_run(poison, after, SHARD="1/2")
+
+    assert third.returncode == 0
+    assert third.stdout.split() == ["0", "0", "2"]
+    assert crash_reports(paths) == [poison.id, poison.id]
+
+
+def test_a_shard_does_not_blame_a_live_shard_for_the_episode_it_has(paths, router, live_pid):
+    hold_shard(paths, asr.Shard(0, 2), live_pid)
+    marker = leave_in_flight(paths, "asr.0of2.inflight", "volts-busy")
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode, shard=asr.Shard(1, 2))
+
+    assert marker.read_text() == "volts-busy"
+    assert crash_reports(paths) == []
+
+
+@pytest.mark.parametrize("wanted", [asr.Shard(), asr.Shard(0, 2), asr.Shard(1, 3)])
+def test_any_run_names_the_episode_a_dead_shard_left_in_flight(paths, router, wanted):
+    """Otherwise a change of N would lose the crash, and the episode would get a third try."""
+    marker = leave_in_flight(paths, "asr.1of3.inflight", "volts-poison")
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode, shard=wanted)
+
+    assert crash_reports(paths) == ["volts-poison"]
+    assert not marker.exists()
+
+
+def test_a_whole_queue_run_still_finds_the_plain_marker(paths, router):
+    leave_in_flight(paths, "asr.inflight", "volts-poison")
+    episode = make_episode("a")
+    serve(router, episode)
+
+    run(paths, FakeEngine(), episode)
+
+    assert crash_reports(paths) == ["volts-poison"]
+
+
+def test_two_shards_starting_at_once_count_a_crash_once(paths):
+    leave_in_flight(paths, "asr.1of3.inflight", "volts-poison")
+    entered = threading.Barrier(2, timeout=5)
+
+    def start(shard: asr.Shard) -> None:
+        entered.wait()
+        with asr.run_lock(paths, shard):
+            pass
+
+    workers = [threading.Thread(target=start, args=(asr.Shard(index, 2),)) for index in range(2)]
+    for worker in workers:
+        worker.start()
+    for worker in workers:
+        worker.join(5)
+
+    assert crash_reports(paths) == ["volts-poison"]
+
+
+SHARD_RUN = """
+import sys
+
+from kb import asr
+from kb.config import get_paths
+from kb.models import Segment
+
+
+class Engine:
+    name = "parakeet"
+
+    def transcribe(self, audio):
+        return [Segment(start=0.0, end=600.0, text=" ".join(["power"] * 600))]
+
+
+paths = get_paths()
+shard = asr.Shard.parse(sys.argv[1])
+summary = asr.run_queue(Engine(), asr.load_queue(paths, shard=shard), paths, 1, True, shard=shard)
+print(summary.done, summary.failed, summary.skipped)
+"""
+
+
+def test_real_shards_finish_a_queue_between_them_without_repeating_work(paths):
+    episodes = [make_episode(f"e{index}") for index in range(9)]
+    seed_selection(paths, *episodes)
+    for episode in episodes:
+        cached_audio(paths, episode)
+
+    runs = [
+        subprocess.Popen(
+            [sys.executable, "-c", SHARD_RUN, f"{index}/3"],
+            stdout=subprocess.PIPE,
+            text=True,
+        )
+        for index in range(3)
+    ]
+    outputs = [run.communicate(timeout=60)[0].split() for run in runs]
+
+    assert outputs == [["3", "0", "0"]] * 3
+    assert sorted(record["episode_id"] for record in manifest(paths)) == sorted(
+        episode.id for episode in episodes
+    )
+    assert transcript_files(paths) == sorted(f"{episode.id}.json" for episode in episodes)
+    assert not list(paths.cache.glob("asr*.lock"))
+
+
+def test_a_log_line_waits_for_another_writer_to_finish(tmp_path):
+    log = tmp_path / "run.jsonl"
+    log.touch()
+
+    with log.open("a") as writer:
+        fcntl.flock(writer, fcntl.LOCK_EX)
+        waiting = threading.Thread(target=append_jsonl, args=(log, {"a": 1}))
+        waiting.start()
+        time.sleep(0.1)
+        assert log.read_text() == ""
+
+    waiting.join(5)
+    assert log.read_text() == '{"a": 1}\n'
+
+
+APPENDING_RUN = """
+import sys
+from pathlib import Path
+
+from kb.io import append_jsonl
+
+log, tag = Path(sys.argv[1]), sys.argv[2]
+for index in range(100):
+    append_jsonl(log, {"tag": tag, "index": index, "pad": tag * 100_000})
+"""
+
+
+def test_processes_sharing_a_log_keep_every_line_whole(tmp_path):
+    log = tmp_path / "run.jsonl"
+    tags = "abcd"
+
+    writers = [subprocess.Popen([sys.executable, "-c", APPENDING_RUN, str(log), t]) for t in tags]
+    assert [writer.wait(timeout=60) for writer in writers] == [0] * len(tags)
+
+    records = read_jsonl_dicts(log)
+    assert sorted((record["tag"], record["index"]) for record in records) == [
+        (tag, index) for tag in tags for index in range(100)
+    ]
+    assert all(set(record["pad"]) == {record["tag"]} for record in records)
+
+
 def test_a_killed_run_leaves_a_stale_lock_and_the_next_run_resumes(paths, router):
     episode = make_episode("a")
     cached_audio(paths, episode)
@@ -2203,9 +2510,47 @@ def test_run_prefetch_reaches_the_queue(paths, router, monkeypatch):
     assert started[0] == 2
 
 
+def test_run_shard_works_through_its_share_of_the_queue(paths, router, fake_engines):
+    episodes = [make_episode(slug) for slug in "abcde"]
+    seed_selection(paths, *episodes)
+    serve(router, *episodes)
+
+    result = cli.invoke(asr_commands.app, ["run", "--shard", "1/2"])
+
+    assert result.exit_code == 0, result.output
+    assert fake_engines[0].seen == [episodes[1].id, episodes[3].id]
+
+
+def test_run_without_a_shard_works_through_the_whole_queue(paths, router, fake_engines):
+    episodes = [make_episode(slug) for slug in "abc"]
+    seed_selection(paths, *episodes)
+    serve(router, *episodes)
+
+    cli.invoke(asr_commands.app, ["run"])
+
+    assert fake_engines[0].seen == [episode.id for episode in episodes]
+
+
+def test_run_shard_limit_counts_only_that_shards_episodes(paths, router, fake_engines):
+    episodes = [make_episode(slug) for slug in "abcde"]
+    seed_selection(paths, *episodes)
+    serve(router, *episodes)
+
+    cli.invoke(asr_commands.app, ["run", "--shard", "0/2", "--limit", "2"])
+
+    assert fake_engines[0].seen == [episodes[0].id, episodes[2].id]
+
+
 @pytest.mark.parametrize(
     "arguments",
-    [["--prefetch", "0"], ["--limit", "0"], ["--engine", "vosk"]],
+    [
+        ["--prefetch", "0"],
+        ["--limit", "0"],
+        ["--engine", "vosk"],
+        ["--shard", "2/2"],
+        ["--shard", "one"],
+        ["--shard", "1"],
+    ],
 )
 def test_run_rejects_bad_options_before_doing_anything(paths, fake_engines, arguments):
     result = cli.invoke(asr_commands.app, ["run", *arguments])

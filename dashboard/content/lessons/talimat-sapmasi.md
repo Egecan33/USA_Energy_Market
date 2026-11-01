@@ -68,9 +68,9 @@ quiz:
     answer: 1
     why: "Bant min(30, max(6, min(15, 18))) = 15 MW, DFE_T = 135 MW. Her aralıkta DFE 5 MW. Dört ardışık aralık bayrağı açar. Bedel 4 × 12 × 5 / 12 = $20. $80, bandı düşmeyen 20 MW'lık hesaptır. LMP_CC −$12 olsaydı eksik üretim için bedel sıfır olurdu, çünkü DFE tarafı yalnız pozitif LMP_CC'de işler."
   - q: "NYISO'da Normal Upper Operating Limit 400 MW, base point 300 MW, gerçek üretim 285 MW. Regülasyon fiyatları day-ahead $10, real-time $14. Aralık 5 dakika. Dinamik toleransı yok sayarsan bedel kaç dolardır?"
-    choices: ["$3.50", "$12.50", "$17.50", "$105.00"]
+    choices: ["$3.50", "$12.50", "$17.50", "$210.00"]
     answer: 2
-    why: "Tolerans %3 × 400 = 12 MW. Eksik 15 MW toleransı geçer. Metin toleransı düşmekten söz etmez, bu yüzden 15 MW'nin tamamı sayılır. Fiyat büyük olandır: max(10, 14) = 14. Bedel 15 × 14 × 300 / 3600 = $17.50. $3.50 toleransı düşer, $12.50 day-ahead fiyatını alır."
+    why: "Tolerans %3 × 400 = 12 MW. Eksik 15 MW toleransı geçer. Metin toleransı düşmekten söz etmez, bu yüzden 15 MW'nin tamamı sayılır. Fiyat büyük olandır: max(10, 14) = 14. Bedel 15 × 14 × 300 / 3600 = $17.50. $3.50 toleransı düşer, $12.50 day-ahead fiyatını alır, $210.00 ise S/3600 çarpanını unutur."
   - q: "PJM'de dispatch edilemeyen bir birimin day-ahead programı 200 MW. Birim beş aralıkta 12 MW eksik, yedi aralıkta tam program üretiyor. Kaç MWh deviation yazılır?"
     choices: ["0 MWh, çünkü sapma küçük", "5.000 MWh", "12.000 MWh", "60.000 MWh"]
     answer: 1

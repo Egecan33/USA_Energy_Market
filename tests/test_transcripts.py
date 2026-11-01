@@ -27,6 +27,7 @@ from typer.testing import CliRunner
 import kb.http
 from kb.commands.transcripts import app as transcripts_cli
 from kb.config import get_paths
+from kb.corrections import Correction, fingerprint, load_corrections
 from kb.http import get_text, is_transient, make_client
 from kb.io import (
     append_jsonl,
@@ -2303,6 +2304,111 @@ def test_the_saved_transcript_carries_its_provenance(paths, tiers):
     assert before <= transcript.fetched_at <= datetime.now(UTC)
 
 
+TIER_SOURCES = [
+    ("rss", "publisher-rss"),
+    ("web", "publisher-web"),
+    ("youtube", "youtube-captions"),
+]
+
+
+def write_spelling_rules(paths) -> list[Correction]:
+    paths.registry.mkdir(exist_ok=True)
+    (paths.registry / "asr_corrections.yaml").write_text(
+        '- {from: "Kaiso", to: "CAISO", ignore_case: true}\n- {from: "Er cot", to: "ERCOT"}\n',
+        encoding="utf-8",
+    )
+    return load_corrections(paths)
+
+
+def tier_finds(monkeypatch, tier: str, *segments: Segment) -> None:
+    found = Found(list(segments), f"https://{tier}.example/t")
+    monkeypatch.setattr(pipeline.TIERS[tier], "fetch", lambda *_: found)
+
+
+@pytest.mark.parametrize(("tier", "source"), TIER_SOURCES)
+def test_every_tier_stores_the_corrected_text_and_records_the_rules(
+    paths, monkeypatch, tier, source
+):
+    rules = write_spelling_rules(paths)
+    tier_finds(monkeypatch, tier, Segment(text="We saw Kaiso clear high."))
+    episode = full_episode()
+
+    run_batch(paths, [episode], tier_names=(tier,))
+
+    transcript = stored(paths, episode)
+    assert transcript.source == source
+    assert transcript.segments[0].text == "We saw CAISO clear high."
+    assert transcript.corrections == fingerprint(rules)
+
+
+@pytest.mark.parametrize(("tier", "source"), TIER_SOURCES)
+def test_no_tier_lets_a_rule_fire_inside_another_word(paths, monkeypatch, tier, source):
+    write_spelling_rules(paths)
+    tier_finds(monkeypatch, tier, Segment(text="Kaisoville, MyKaiso and Kaiso2, then Kaiso."))
+    episode = full_episode()
+
+    run_batch(paths, [episode], tier_names=(tier,))
+
+    assert stored(paths, episode).segments[0].text == "Kaisoville, MyKaiso and Kaiso2, then CAISO."
+
+
+@pytest.mark.parametrize(("tier", "source"), TIER_SOURCES)
+def test_no_tier_lets_a_rule_touch_speakers_timing_or_blocks(paths, monkeypatch, tier, source):
+    write_spelling_rules(paths)
+    found = [
+        Segment(start=0.0, end=30.0, speaker="Kaiso", text="Er cot and Kaiso cleared."),
+        Segment(start=30.0, end=90.0, speaker="Er cot", text="Kaiso again."),
+        Segment(start=90.0, end=170.0, speaker="Er cot", text="Plain words."),
+    ]
+    tier_finds(monkeypatch, tier, *found)
+    episode = full_episode()
+
+    run_batch(paths, [episode], tier_names=(tier,))
+
+    transcript = stored(paths, episode)
+    assert [(s.start, s.end, s.speaker) for s in transcript.segments] == [
+        (s.start, s.end, s.speaker) for s in found
+    ]
+    assert [(p.block, p.start, p.speaker) for p in to_paragraphs(transcript)] == [
+        (p.block, p.start, p.speaker) for p in to_paragraphs(as_transcript(found))
+    ]
+
+
+def test_the_log_and_the_result_count_the_words_that_were_stored(paths, monkeypatch):
+    write_spelling_rules(paths)
+    tier_finds(monkeypatch, "rss", Segment(text="Er cot"))
+    episode = full_episode()
+
+    _, results = run_batch(paths, [episode], tier_names=("rss",))
+
+    assert results[0].words == 1
+    assert attempts(paths)[0][3] == "1 words"
+
+
+def test_with_no_rules_a_tier_stores_the_text_it_found(paths, monkeypatch):
+    tier_finds(monkeypatch, "rss", Segment(text="We saw Kaiso clear high."))
+    episode = full_episode()
+
+    run_batch(paths, [episode], tier_names=("rss",))
+
+    transcript = stored(paths, episode)
+    assert transcript.segments[0].text == "We saw Kaiso clear high."
+    assert transcript.corrections is None
+
+
+def test_a_real_feed_transcript_is_corrected_and_keeps_its_speaker_label(paths, router):
+    write_spelling_rules(paths)
+    cue = "00:00.000 --> 00:00.900\n<v Kaiso>Kaiso cleared high\n\n"
+    body = LONG_VTT.replace("WEBVTT\n\n", f"WEBVTT\n\n{cue}", 1)
+    router.get(f"{CDN}/a.vtt").mock(httpx.Response(200, text=body))
+    episode = full_episode()
+
+    run_batch(paths, [episode], tier_names=("rss",))
+
+    first = stored(paths, episode).segments[0]
+    assert (first.speaker, first.text) == ("Kaiso", "CAISO cleared high")
+
+
 def test_an_episode_with_a_transcript_is_skipped(paths, tiers):
     episode = full_episode()
     run_batch(paths, [episode])
@@ -2699,7 +2805,10 @@ def write_catalog(paths, *episodes: Episode) -> None:
 
 
 def write_selection(paths, *episodes: Episode) -> None:
-    scored = [ScoredEpisode(episode, 1.0, 0.0, []) for episode in episodes]
+    scored = [
+        ScoredEpisode(episode, score=1.0, keyword_score=0.0, keyword_total=0.0, reasons=[])
+        for episode in episodes
+    ]
     write_jsonl(paths.selection, selection_rows(scored))
 
 

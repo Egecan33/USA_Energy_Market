@@ -1,0 +1,426 @@
+{
+  "episode_id": "volts-2026-09-23-do-small-residential-batteries-make-sense",
+  "one_liner": "Pila's CEO argues small plug-in batteries win by removing installation friction rather than by cheaper kWh, with residential value resting on backup and utility peak payments, not time-of-use savings.",
+  "summary": "Cole Ashman, who worked on Powerwall at Tesla and then at Span, starts from a deployment failure: after a decade, fewer than 1% of US homes have a whole-home battery, and over half of the installed cost is not hardware. Pila's answer is a 1.6 kWh LFP battery with compute and cellular that plugs into a 120-volt outlet, sits in front of one appliance, and meshes with other units. Roberts presses on safety, and Ashman contrasts LFP with the NMC and NCA packs in e-bikes, says the cells pass the same core UL tests as Powerwall, and concedes New York classification is a gray area. Roberts then does the maths: at $1,500 the unit costs about $940/kWh, about the same as an installed Powerwall 3, so the saving is not in energy cost. Ashman accepts this and says the point is speed of deployment to build a coordinated fleet. On value, both agree time-of-use arbitrage is small, about $50 to $60 a year on Roberts's numbers, and that backup is what sells. The stronger case is utility payment. The units cannot export, so they act as load shaping, but Ashman says a roughly 2 kW reliable reduction during a few one-hour peaks is what utilities in New Jersey want, and that batteries beat thermostats, which rebound, and EV chargers, which deliver about 400 W on average. Pilots with Holy Cross Energy and Brooklyn SolarWorks test utility-paid deployment and retrofits to solar-only homes. Ashman expects storage to disappear into appliances within ten years and treats the standalone box as a transitional stage, like Roku before smart TVs, with coordination software as the lasting asset. He predicts controlled outlet backfeed in the US in three to five years through UL and NEC work. All company figures come from an interested CEO and are not independently supported in the episode.",
+  "why_it_matters": "The episode separates the two economics of residential storage: customer bill savings are thin at this size, so small batteries depend on utilities or other third parties paying for short-duration peak reduction. It gives a concrete test for whether soft-cost removal, not cell cost, opens renters and multifamily to VPPs, and it shows how utilities may weigh a reliable 2 kW against larger but less predictable controllable loads.",
+  "signal": 3,
+  "pillars": ["storage-flexibility", "retail-affordability", "reliability-resilience"],
+  "guests": [
+    { "name": "Cole Ashman", "role": "CEO", "org": "Pila" }
+  ],
+  "sections": [
+    { "at": "p0003", "title": "Why whole-home batteries have not scaled", "summary": "Ashman draws on Powerwall and Span to argue that the industry has a deployment problem: under 1% of homes after a decade, with a $15,000 to $50,000 electrician-installed model inherited from rooftop solar." },
+    { "at": "p0017", "title": "What Pila is", "summary": "A 1.6 kWh battery and compute node that plugs into a 120-volt outlet, carries one appliance through an outage, and meshes with other units. A fridge runs for about a day. Units ship nationally by direct delivery." },
+    { "at": "p0043", "title": "Fire risk and classification", "summary": "Ashman contrasts LFP with e-bike NMC and NCA packs, describes UL testing and thermal runaway trials, and argues distributed storage lowers propagation risk. New York treats the product as a gray area, not a listed energy storage system." },
+    { "at": "p0079", "title": "Price and cost per kWh", "summary": "Price rose from $1,000 to $1,500 on supply chain pressure. Roberts calculates about $930 to $940/kWh, near an installed Powerwall 3, and Ashman reframes the case as soft-cost removal and fleet building." },
+    { "at": "p0101", "title": "Customers and financing", "summary": "Buyers are 60% homeowners and 40% renters, half in California, Texas and the Northeast, and more than half order multiples. Ashman says the product can be financed as infrastructure, with utilities, real estate or insurers lowering the upfront price." },
+    { "at": "p0127", "title": "Do the bill savings add up", "summary": "Roberts estimates $50 to $60 a year from time-of-use arbitrage. Ashman concedes savings are not the pitch, says there is no national payback number, and points to demand charges, load management and grid programs." },
+    { "at": "p0151", "title": "Why a utility would want small batteries", "summary": "Without export, units are load shaping. Ashman argues New Jersey utilities want a reliable 2 kW over a few one-hour peaks, which batteries deliver with less rebound than thermostats and more reliably than EV chargers." },
+    { "at": "p0173", "title": "Pilots", "summary": "Holy Cross Energy pays for and deploys units for resilience and load reduction in a first phase. Brooklyn SolarWorks offers them to solar-only customers in New York, where whole-home batteries are hard to install." },
+    { "at": "p0187", "title": "Solar pairing and the mesh", "summary": "Pila is AC-coupled and tracks solar production by communicating with the system. The mesh has two jobs: staying connected without home Wi-Fi and coordinating units as one system, up to hundreds of nodes in commercial buildings." },
+    { "at": "p0212", "title": "Competition from camping and built-in batteries", "summary": "Ashman defends the premium over portable power stations and agrees storage will be built into appliances in ten years, positioning Pila as a coordination layer and the standalone box as a Roku-stage product." },
+    { "at": "p0246", "title": "Grid-edge visibility and the next five years", "summary": "Utilities lack last-mile visibility, and PG&E is testing local-first control. Ashman expects outlet backfeed through UL and NEC work in three to five years and sees the end state as invisible infrastructure, not a consumer product." }
+  ],
+  "claims": [
+    {
+      "text": "After about a decade of sales, fewer than 1% of US homes have a large whole-home battery from any maker, which Ashman reads as a deployment failure rather than a product failure.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0006",
+      "quote": "fewer than 1% of US homes that have any large whole home battery",
+      "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "The electrician-installed, permitted whole-home battery model, carried over from rooftop solar accessories, typically costs around $15,000 to $50,000, according to Ashman.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0014",
+      "quote": "maybe around $15,000 to $50,000 big upgrade",
+      "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says more than half the cost of a whole-home battery system is not hardware, because installer economics, permits and truck rolls have proven hard to compress, while a drop-shipped product's cost falls predictably with manufacturing scale.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0086",
+      "quote": "over 50% of the cost of a whole home battery system is not the hardware",
+      "concepts": ["Behind-the-Meter Storage", "Installation Soft Costs"], "confidence": "medium"
+    },
+    {
+      "text": "Pila's product is a battery and compute node that plugs into a standard 120-volt outlet, with the appliance plugged into it, and needs no electrician: it isolates and carries the appliance in an outage and shifts charging to cheap power or excess solar otherwise.",
+      "kind": "fact", "speaker": "Cole Ashman", "at": "p0018",
+      "quote": "It plugs into a normal wall outlet, 120 volts.",
+      "concepts": ["Plug-In Battery", "Behind-the-Meter Storage"], "confidence": "high"
+    },
+    {
+      "text": "A fully charged 1.6 kWh Pila typically runs a refrigerator for over 24 hours, though the figure varies by fridge and falls if other loads run from the same unit.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0026",
+      "quote": "Fully charged, typically over 24 hours.",
+      "concepts": ["Plug-In Battery"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman attributes lithium-ion fires in cities to low-cost, power-dense NMC and NCA e-bike packs that are value-engineered and abused, and contrasts them with LFP, which is heavier but generally considered significantly safer.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0048",
+      "quote": "low-cost, high-power density NMC, NCA chemistries",
+      "concepts": ["Lithium Iron Phosphate Battery", "Thermal Runaway"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says spreading storage through a building lowers risk compared with one large system in a basement, which may also sit below grade and face flooding, because thermal events are mainly a propagation concern.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0054",
+      "quote": "by distributing storage, you actually reduce the risk profile",
+      "concepts": ["Thermal Runaway", "Plug-In Battery"], "confidence": "low"
+    },
+    {
+      "text": "Pila says its battery safety testing follows the same core UL standards as Powerwall, although the end-product standard differs because the unit plugs in.",
+      "kind": "fact", "speaker": "Cole Ashman", "at": "p0060",
+      "quote": "we test to the same core set of UL standards that something like a Powerwall would",
+      "concepts": ["Thermal Runaway"], "confidence": "medium"
+    },
+    {
+      "text": "Plug-in batteries sit in a regulatory gray area in New York City: Pila does not list as an energy storage system because the current product standard is not written for it, and it is in talks with FDNY and the building department.",
+      "kind": "fact", "speaker": "Cole Ashman", "at": "p0068",
+      "quote": "we do not list today as an energy storage system",
+      "concepts": ["Plug-In Battery"], "confidence": "high"
+    },
+    {
+      "text": "Pila's price rose from $1,000 at pre-order in March 2025 to $1,500 at the time of the episode in September 2026.",
+      "kind": "number", "speaker": "David Roberts", "at": "p0079",
+      "quote": "Your pre-orders back in March 2025 were $1,000. Today it’s $1,500.",
+      "concepts": ["Plug-In Battery"], "confidence": "high"
+    },
+    {
+      "text": "Ashman blames Pila's price rise on supply chains strained by data center demand for chips, pointing to Apple's base MacBook moving from $1,299 to $1,499 as a parallel.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0082",
+      "quote": "Chips have gotten expensive. Supply chain is COVID level crazy right now.",
+      "concepts": [], "confidence": "medium"
+    },
+    {
+      "text": "Cost per kWh of capacity is price divided by usable energy: $1,500 / 1.6 kWh gives about $930 to $940/kWh for Pila, which Roberts says is in the same zone as an installed Powerwall 3, so a small unit does not lower cost per unit of energy.",
+      "kind": "mechanism", "speaker": "David Roberts", "at": "p0091",
+      "quote": "somewhere around $930, $940 a kilowatt hour",
+      "concepts": ["Plug-In Battery", "Behind-the-Meter Storage"], "confidence": "high"
+    },
+    {
+      "text": "Ashman's strategic thesis is that if the grid is balanced at its edges, where control is most actionable and data fidelity highest, the winner is whoever removes deployment friction and so builds the largest coordinated fleet.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0094",
+      "quote": "the edge is kind of defined and won by whoever kills deployment friction",
+      "concepts": ["Virtual Power Plant", "Distributed Energy Resource"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says about one in five Pila customers already own a whole-home battery and add Pila for extra capacity and appliance-level monitoring, which suggests the products overlap more than they compete.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0094",
+      "quote": "something like one in five of our customers today already own a whole home battery",
+      "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "Pila's customers split 60% homeowner and 40% renter, and Ashman says about half of US homes are renters or condo owners who could not install a whole-home battery today.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0102",
+      "quote": "It’s 60% homeowner, 40% renter",
+      "concepts": ["Plug-In Battery"], "confidence": "medium"
+    },
+    {
+      "text": "About half of Pila's customers are in California, Texas and the Northeast, regions Ashman describes as having rising power prices and worsening outages.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0104",
+      "quote": "about 50% of our customers are in California, Texas, and the Northeast",
+      "concepts": ["Plug-In Battery"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says 80% of US households with rooftop solar have no battery, which he treats as an addressable retrofit market for a no-contractor add-on.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0108",
+      "quote": "80% of households with solar on their roof don’t have a battery today",
+      "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman argues backup power, not bill savings, gets most consumers to buy, because outages are felt directly while most people do not track their monthly bill.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0112",
+      "quote": "a higher bill is frustrating, but a blackout’s visceral",
+      "concepts": ["Grid Resilience"], "confidence": "medium"
+    },
+    {
+      "text": "Time-of-use savings on a battery this small come from the peak to off-peak spread times the energy shifted, less standby consumption: Roberts assumes a 20 cent spread and about 10 W of idle draw and gets roughly $50 to $60 a year.",
+      "kind": "mechanism", "speaker": "David Roberts", "at": "p0137",
+      "quote": "you’re talking like 50, 60 bucks a year you’re saving on time of use rates",
+      "concepts": ["Time-of-Use Rate", "Energy Arbitrage"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman concedes that residential payback varies by location and that no single national payback figure exists, while claiming results equal to or better than a standard whole-home system.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0142",
+      "quote": "there’s no nationwide payback number",
+      "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "Demand charge management saves money differently from time-of-use shifting: it clips a 15-minute or one-hour peak rather than moving energy between multi-hour buckets, and it applies mostly to businesses, with Arizona residential demand charges a rare exception.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0128",
+      "quote": "solving that 15-minute or one-hour peak can have really significant potential",
+      "concepts": ["Retail Demand Charge", "Time-of-Use Rate"], "confidence": "high"
+    },
+    {
+      "text": "A Pila mapping exercise found about one in three US counties had both higher power prices and worse outages over the last five years; the analysis is the company's own.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0146",
+      "quote": "one in three counties in the US have had both higher prices and worse outages in the last five years",
+      "concepts": ["Grid Resilience"], "confidence": "medium"
+    },
+    {
+      "text": "A battery on a standard 120-volt outlet cannot export to the grid today, so its VPP participation amounts to controllable demand or load shaping rather than generation.",
+      "kind": "mechanism", "speaker": "David Roberts", "at": "p0151",
+      "quote": "cannot export power to the grid",
+      "concepts": ["Virtual Power Plant", "Demand Response", "Load Flexibility"], "confidence": "high"
+    },
+    {
+      "text": "Ashman says that in New Jersey, within PJM, transmission cost is increasingly what drives cost to serve and is set by five coincident peaks of about one hour each, and that utilities want about 2 kW of reduction per residential customer. The KB's taxonomy defines PJM's 5CP as a capacity allocator, so the attribution to transmission should be checked.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0160",
+      "quote": "set by five coincident peaks throughout the year that are about one hour long",
+      "concepts": ["Five Coincident Peak", "Coincident Peak", "Transmission Cost Allocation"], "confidence": "low"
+    },
+    {
+      "text": "Thermostat demand response is hard to time because load rises on both sides of the event, from pre-cooling before and recovery after, whereas a battery delivers predictable reduction with no comfort cost to the occupant.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0160",
+      "quote": "on either side of that target window, you actually increase the load",
+      "concepts": ["Demand Response", "Virtual Power Plant"], "confidence": "medium"
+    },
+    {
+      "text": "EV chargers offer 7 to 8 kW in theory, but Ashman cites unnamed studies putting average load reduction near 400 W once availability, plug-in status and charge timing are discounted.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0164",
+      "quote": "the actual kind of average load reduction from an EV charger is something like 400 watts",
+      "concepts": ["Demand Response", "Load Flexibility"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman frames small batteries as designed for a one- to two-hour power problem, big engine and small tank, whereas Powerwall was built as medium engine and big tank to shift solar about 12 hours to the night.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0168",
+      "quote": "we’ve intentionally designed our system to be, you know, big engine, small tank",
+      "concepts": ["Plug-In Battery", "Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "In the first phase of the Holy Cross Energy pilot in Colorado, the co-op pays for and deploys the batteries, aiming at resilience during fires and public safety shutoffs and at enrolling the units in load reduction programs.",
+      "kind": "fact", "speaker": "Cole Ashman", "at": "p0178",
+      "quote": "In this first phase, the utility’s paying for them and deploying them.",
+      "concepts": ["Electric Cooperative", "Public Safety Power Shutoff", "Virtual Power Plant"], "confidence": "high"
+    },
+    {
+      "text": "Pila works as an AC-coupled battery: it has its own inverter separate from the solar inverter, and tracks solar output in real time by communicating with the solar system, as a Powerwall-style AC-coupled battery does, instead of sharing a DC bus.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0194",
+      "quote": "We are essentially an AC-coupled battery",
+      "concepts": ["AC-Coupled Battery", "Behind-the-Meter Solar"], "confidence": "high"
+    },
+    {
+      "text": "At Tesla, about 20 to 40% of Powerwall systems dropped off home Wi-Fi within six months because customers changed passwords or routers, which raised support cost and is why Pila uses a local mesh with cellular backup.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0203",
+      "quote": "within six months, something like 20 to 40% of the Powerwall systems would disconnect from home Wi-Fi",
+      "concepts": ["Virtual Power Plant"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says Tesla Powerwall and Enphase hold about 85% market share at twice the cost of cheaper options, which he uses to argue buyers of reliability-critical products do not choose the cheapest box.",
+      "kind": "number", "speaker": "Cole Ashman", "at": "p0217",
+      "quote": "Tesla Powerwall and Enphase batteries have something like 85% market share",
+      "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman sizes the current backup market at about 10% of homes with generators and argues that reaching the mass market needs third parties to lower the upfront cost in exchange for a few hours a year of opt-out grid events.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0182",
+      "quote": "the 10% of homes that are buying pull-start generators",
+      "concepts": ["Virtual Power Plant"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman claims lifetime value is high enough that the batteries are worth multiples of their build cost, which could let partners give them away, but he offers no figures.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0120",
+      "quote": "these batteries are actually worth multiples of the cost it takes to build them",
+      "concepts": ["Plug-In Battery", "Virtual Power Plant"], "confidence": "low"
+    },
+    {
+      "text": "A battery that sits next to a load and senses its temperature can modulate power to stretch limited energy, because a refrigerator is itself thermal storage; Ashman describes this as a control still being developed.",
+      "kind": "mechanism", "speaker": "Cole Ashman", "at": "p0245",
+      "quote": "what is a fridge if not a thermal battery",
+      "concepts": ["Load Flexibility"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman argues utilities have poor visibility of the last mile of the grid, which opt-in appliance-level telemetry from distributed devices could help map, and PG&E is testing Pila batteries at its San Ramon facility.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0249",
+      "quote": "utilities don’t have very good visibility on the last mile of the grid",
+      "concepts": ["Distributed Energy Resource", "Advanced Metering Infrastructure"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman says plug-in solar has about 50 bills in 35 states, but that outlet-level export actually advances through UL and NEC code-making panels rather than sweeping legislation.",
+      "kind": "fact", "speaker": "Cole Ashman", "at": "p0259",
+      "quote": "50 bills in 35 states for the balcony solar plug-in thing",
+      "concepts": ["Plug-In Solar"], "confidence": "medium"
+    },
+    {
+      "text": "Ashman contrasts smart home products, which stall at 10 to 20% adoption among early adopters, with utility smart meters at 80% penetration, and argues that real scale requires going through an infrastructure channel.",
+      "kind": "opinion", "speaker": "Cole Ashman", "at": "p0283",
+      "quote": "You kind of tap out at 10 to 20% of early adopters pretty quickly.",
+      "concepts": ["Advanced Metering Infrastructure"], "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "US homes with a whole-home battery", "value": "<1", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0006" },
+    { "metric": "Typical whole-home battery project cost", "value": "15,000 to 50,000", "unit": "USD", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0014" },
+    { "metric": "Non-hardware share of whole-home battery system cost", "value": ">50", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0086" },
+    { "metric": "Pila battery capacity", "value": "1.6", "unit": "kWh", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0091" },
+    { "metric": "Pila outlet voltage", "value": "120", "unit": "V", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0018" },
+    { "metric": "Refrigerator backup on one full Pila", "value": ">24", "unit": "hours", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0026" },
+    { "metric": "Pila pre-order price", "value": "1,000", "unit": "USD per unit", "as_of": "2025-03", "region": "US", "speaker": "David Roberts", "at": "p0079" },
+    { "metric": "Pila retail price", "value": "1,500", "unit": "USD per unit", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0079" },
+    { "metric": "Pila cost per unit of energy capacity", "value": "930 to 940", "unit": "USD/kWh", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0091" },
+    { "metric": "Base MacBook price, before and after", "value": "1,299 to 1,499", "unit": "USD", "as_of": "2026-09", "region": null, "speaker": "Cole Ashman", "at": "p0082" },
+    { "metric": "Pila customers who already own a whole-home battery", "value": "about 20", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0094" },
+    { "metric": "Pila customers who are homeowners / renters", "value": "60 / 40", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0102" },
+    { "metric": "Pila customers in California, Texas and the Northeast", "value": "about 50", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0104" },
+    { "metric": "Pila customers ordering more than one unit", "value": ">50", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0106" },
+    { "metric": "Rooftop solar households without a battery", "value": "80", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0108" },
+    { "metric": "Assumed peak to off-peak spread in Roberts's calculation", "value": "20", "unit": "cents/kWh", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0137" },
+    { "metric": "Assumed standby draw of a small battery", "value": "about 10", "unit": "W", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0137" },
+    { "metric": "Estimated annual time-of-use saving for one unit", "value": "50 to 60", "unit": "USD/year", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0137" },
+    { "metric": "US counties with both higher prices and worse outages over five years", "value": "about 1 in 3", "unit": "share of counties", "as_of": "2026", "region": "US", "speaker": "Cole Ashman", "at": "p0146" },
+    { "metric": "Target residential load reduction per customer at coincident peaks", "value": "about 2", "unit": "kW", "as_of": "2026-09", "region": "New Jersey, PJM", "speaker": "Cole Ashman", "at": "p0160" },
+    { "metric": "Coincident peaks said to set transmission cost", "value": "5 peaks of about 1 hour", "unit": null, "as_of": "2026-09", "region": "New Jersey, PJM", "speaker": "Cole Ashman", "at": "p0160" },
+    { "metric": "Average realized EV charger load reduction", "value": "about 400", "unit": "W", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0164" },
+    { "metric": "Theoretical EV charger load available for control", "value": "7 to 8", "unit": "kW", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0164" },
+    { "metric": "US homes with generators", "value": "about 10", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0182" },
+    { "metric": "Maximum Pila units meshed, as stated by Roberts", "value": "64", "unit": "units", "as_of": "2026-09", "region": "US", "speaker": "David Roberts", "at": "p0195" },
+    { "metric": "Powerwall systems off home Wi-Fi within six months", "value": "20 to 40", "unit": "%", "as_of": null, "region": null, "speaker": "Cole Ashman", "at": "p0203" },
+    { "metric": "Combined Tesla Powerwall and Enphase home battery market share", "value": "about 85", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0217" },
+    { "metric": "Premium paid over cheaper portable batteries", "value": "200 to 300", "unit": "USD", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0219" },
+    { "metric": "Balcony solar bills", "value": "about 50 bills in 35 states", "unit": null, "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0259" },
+    { "metric": "Utility smart meter penetration", "value": "80", "unit": "%", "as_of": "2026-09", "region": "US", "speaker": "Cole Ashman", "at": "p0283" }
+  ],
+  "mental_models": [
+    {
+      "name": "Big engine, small tank",
+      "explanation": "Size residential storage to the grid job. A 12-hour solar shift calls for a medium engine and a big tank; a problem that lasts one or two peak hours calls for high power and little energy. Ashman says utility need is moving toward the second shape.",
+      "speaker": "Cole Ashman", "at": "p0168"
+    },
+    {
+      "name": "Cost per kWh versus landed cost of deployment",
+      "explanation": "Price / capacity is not the competitive metric when soft costs dominate. Pila at $1,500 / 1.6 kWh is near an installed Powerwall per kWh, but removing permits, electricians and truck rolls changes who can buy and how fast a coordinated fleet grows.",
+      "speaker": "David Roberts", "at": "p0091"
+    },
+    {
+      "name": "Realized versus nameplate flexible load",
+      "explanation": "Judge a VPP resource by expected reduction at the event hour, not rated power. Expected reduction is nameplate discounted by whether the device is online, connected and actually drawing at that time: an EV charger of 7 to 8 kW nets about 400 W on Ashman's figures, while thermostat events carry rebound on both sides.",
+      "speaker": "Cole Ashman", "at": "p0164"
+    },
+    {
+      "name": "Mesh Wi-Fi for power",
+      "explanation": "Replace one central battery and meter-level controller with many simple nodes beside the loads, which share information locally and act as one system. The mesh has two jobs: staying connected without depending on home Wi-Fi, and coordinating so that several units do not act as selfish boxes.",
+      "speaker": "Cole Ashman", "at": "p0200"
+    },
+    {
+      "name": "Roku stage of a category",
+      "explanation": "A standalone add-on can be the fast route into a market that will later be absorbed into the host product, as streaming sticks preceded smart TVs. On this view storage moves into appliances and the durable asset is the coordination layer.",
+      "speaker": "Cole Ashman", "at": "p0231"
+    },
+    {
+      "name": "Clean energy moves from consumer product to infrastructure",
+      "explanation": "Consumer-sold smart devices stall at early adopters, while utility-deployed devices such as smart meters reach most homes. Reaching scale therefore means third parties finance and own the deployment and customers stop having to think about it.",
+      "speaker": "David Roberts", "at": "p0280"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Within three to five years the US will allow controlled, safe feed-back of power through a household outlet.",
+      "speaker": "Cole Ashman", "at": "p0263",
+      "quote": "in three to five years, we will absolutely see, here in this country, in the US, ability to feed back into an outlet",
+      "deadline": "2031"
+    },
+    {
+      "text": "Within ten years, storage will be built into appliances, HVAC, cars and electrical equipment, and the battery will become much less visible as a product category.",
+      "speaker": "Cole Ashman", "at": "p0225",
+      "quote": "That will be the future in 10 years.",
+      "deadline": "2036"
+    },
+    {
+      "text": "Utility and third-party financing will bring the customer's cost for Pila-type batteries well below the cheapest portable camping battery.",
+      "speaker": "Cole Ashman", "at": "p0180",
+      "quote": "we can bring down the cost even well below the cheapest kind of portable camping",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether plug-in batteries are cheaper than whole-home systems",
+      "position": "Roberts calculates Pila's cost per kWh is about equal to an installed Powerwall 3, so eliminating installation does not lower the cost per unit of energy.",
+      "against": "Pila's framing that half of a large battery's price is installation, which implies a saving.",
+      "speaker": "David Roberts", "at": "p0091"
+    },
+    {
+      "topic": "Whether utilities should bother with small batteries",
+      "position": "Ashman rejects the either-or, saying water heater control needs installers, thermostats rebound, and a drop-shipped battery gives reliable peak reduction of about 2 kW.",
+      "against": "Roberts's view that a utility building a VPP would prioritize cheap control of large HVAC and water heater loads.",
+      "speaker": "Cole Ashman", "at": "p0158"
+    },
+    {
+      "topic": "Size of residential bill savings",
+      "position": "Roberts says time-of-use savings of about $50 to $60 a year are not a substantial amount of money. Ashman partly agrees but says some regions have much larger spreads.",
+      "against": "Marketing of home batteries as money printers, and the idea that bill savings justify a small unit.",
+      "speaker": "David Roberts", "at": "p0137"
+    },
+    {
+      "topic": "Whether customer bill savings require time-of-use rates",
+      "position": "Ashman calls that a good first approximation but adds demand charge management, solar arbitrage and grid service payments.",
+      "against": "Roberts's statement that the bill savings portion only works with time-of-use rates.",
+      "speaker": "Cole Ashman", "at": "p0128"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "Load Flexibility",
+    "Time-of-Use Rate",
+    "Energy Arbitrage",
+    "Retail Demand Charge",
+    "Five Coincident Peak",
+    "Coincident Peak",
+    "Transmission Cost Allocation",
+    "Lithium Iron Phosphate Battery",
+    "Sodium-Ion Battery",
+    "Thermal Runaway",
+    "Plug-In Solar",
+    "Behind-the-Meter Solar",
+    "Public Safety Power Shutoff",
+    "Grid Resilience",
+    "Electric Cooperative",
+    "Advanced Metering Infrastructure"
+  ],
+  "new_concepts": [
+    {
+      "name": "Plug-In Battery",
+      "definition": "A small home battery that connects through an ordinary wall outlet, needs no electrician or permit, and backs up the appliance plugged into it.",
+      "aliases": ["plug-in home battery", "outlet battery"]
+    },
+    {
+      "name": "Installation Soft Costs",
+      "definition": "The non-hardware costs of a distributed energy project, including installer labor, permits, truck rolls and customer acquisition.",
+      "aliases": ["soft costs", "soft cost"]
+    },
+    {
+      "name": "AC-Coupled Battery",
+      "definition": "A battery with its own inverter that connects to the AC side of a site, separate from the solar inverter, in contrast to a DC-coupled system that shares a DC bus and inverter.",
+      "aliases": ["AC coupling", "AC-coupled storage"]
+    }
+  ],
+  "entities": [
+    { "name": "Pila", "kind": "company" },
+    { "name": "Cole Ashman", "kind": "person" },
+    { "name": "Tesla", "kind": "company" },
+    { "name": "Span", "kind": "company" },
+    { "name": "Enphase", "kind": "company" },
+    { "name": "David Energy", "kind": "company" },
+    { "name": "Holy Cross Energy", "kind": "company" },
+    { "name": "Brooklyn SolarWorks", "kind": "company" },
+    { "name": "PG&E", "kind": "company" },
+    { "name": "Consolidated Edison", "kind": "company" },
+    { "name": "FDNY", "kind": "agency" },
+    { "name": "UL", "kind": "organization" },
+    { "name": "PJM", "kind": "market" }
+  ],
+  "references": [
+    { "kind": "dataset", "title": "Pila county mapping of power price and outage trends", "author": "Pila", "at": "p0146" },
+    { "kind": "podcast", "title": "Volts episode on Span smart electrical panels", "author": "David Roberts", "at": "p0003" },
+    { "kind": "podcast", "title": "Volts episode with David Energy on battery financing for businesses", "author": "David Roberts", "at": "p0115" },
+    { "kind": "other", "title": "Unnamed studies of realized EV charger load reduction", "author": null, "at": "p0164" }
+  ],
+  "open_questions": [
+    "Does a Pila's value to a utility clear its $1,500 price? Roberts's $50 to $60 a year implies a simple customer payback of about 25 to 30 years, so third-party payments must fill the gap, and no payment figure is given.",
+    "What is the unit's power rating? A 2 kW reduction per customer may need more than one 1.6 kWh unit, and the episode does not state the output limit of a 120-volt device.",
+    "Is the New Jersey peak Ashman describes a transmission charge or PJM's capacity allocation? He attributes five coincident peaks to transmission cost, while the KB defines 5CP as a capacity allocator.",
+    "Can utilities count on repeated, drop-shipped load reduction without PUC approval, as Ashman suggests, or will regulators treat utility-owned batteries in homes as rate-based assets?",
+    "Will New York City treat plug-in batteries as consumer appliances or energy storage systems once FDNY and building department talks end?",
+    "Does the standalone battery keep any value once appliance makers build storage in, and will they use a shared coordination layer or their own?"
+  ]
+}

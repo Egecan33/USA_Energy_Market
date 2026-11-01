@@ -47,7 +47,7 @@ Point it at a podcast feed and you get a transcript, an extraction of every clai
 
 ```mermaid
 pie showData title Where the transcripts came from
-    "Local speech-to-text" : 33
+    "Local speech-to-text" : 51
     "Publisher feeds" : 40
     "Publisher sites" : 104
     "YouTube captions" : 243

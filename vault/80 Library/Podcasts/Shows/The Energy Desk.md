@@ -1,0 +1,41 @@
+---
+type: show
+title: The Energy Desk
+tier: extended
+hosts: []
+publisher: Mobius Risk Group
+pillars:
+- trading-risk
+- natural-gas
+- oil-refined-products
+tags:
+- pillar/trading-risk
+- pillar/natural-gas
+- pillar/oil-refined-products
+status: draft
+generated: true
+created: '2026-11-02'
+updated: '2026-11-02'
+---
+
+## Focus
+
+Market briefing on fundamentals, pricing and risk; latest 2026-08, so it may be paused.
+
+## Perspective
+
+Risk consultancy marketing to energy buyers.
+
+## Links
+
+- [Website](https://www.mobiusriskgroup.com/podcast)
+- [RSS](https://api.riverside.fm/hosting/jfugdkPS.rss)
+- [Spotify](https://open.spotify.com/show/16ltovqTYNctSGimlQm3Ju)
+- [Apple Podcasts](https://podcasts.apple.com/podcast/id1764128493)
+
+## Stats
+
+- Catalogued episodes: 51
+- Episode notes: 0
+- Transcripts: 0
+- Mined episodes: 0

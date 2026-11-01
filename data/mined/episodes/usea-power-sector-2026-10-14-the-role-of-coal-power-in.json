@@ -1,0 +1,734 @@
+{
+  "episode_id": "usea-power-sector-2026-10-14-the-role-of-coal-power-in",
+  "one_liner": "Peak-hour dispatch data, NERC's risk map and a gas-constrained PJM model all point to an aging coal fleet staying on as a winter stopgap, because gas deliverability and new build cannot yet replace it.",
+  "summary": "EPRI's Mike Caravaggio opens by showing that US generation sat near 4,000 TWh for 20 years and that an added 800 TWh by 2030 would be a step change for supply chains built for no growth. Annual totals hide the problem, he argues: reliability is decided on peak days and hours, and the top days of 2025 and 2026 were served mostly by coal, gas and nuclear, while solar reached about 4% of nameplate on the 2025 winter peak hour. NERC's Camilo Serna then sets out why more than half of North America is rated high or elevated risk: 224 GW of summer and 245 GW of winter peak growth over ten years, a resource mix that lost dispatchable attributes, and approved additions that lag demand. He stresses the map turned colorful before data centers did. Energy Exemplar's Rob Homer shows the mechanism: when PLEXOS co-optimizes PJM's power and gas systems, pipelines serve residential and commercial gas demand first, gas generation falls in winter, coal fills the gap, and coal survives longer in 20-year expansion plans than in power-only models that assume fuel is always deliverable at a price. Michelle Michot Foss widens the frame to global coal, domestic production capacity and materials intensity, and asks that intermittent sources carry their full system integration cost rather than be judged by LCOE. NETL's Peter Balash separates the daily duck-curve problem, which storage can address, from multi-day seasonal events it cannot, and compares PJM in 2018 and January 2026, when coal and gas output had swapped places and LMPs stayed above $400 for longer. He calls the coal fleet a stopgap until new capacity can be built. The closing debate finds the panel split on CCS, skeptical of behind-the-meter data center power at scale, and agreed that workforce and siting backlash remain unresolved.",
+  "why_it_matters": "The webinar came a day after a DOE emergency order touching PJM, and it gives the reasoning behind federal coal retention in one place: peak-hour reliance, fuel on site, slow new build and gas deliverability. The most usable idea is that power-only planning models overstate winter gas generation and may retire coal too early, which bears on PJM load forecasts, retirement deferrals and capacity accreditation. Read it as advocacy as well as analysis: USEA hosts under a DOE fossil energy cooperative agreement, Energy Exemplar sells the modeling, and no renewable or storage advocate sat on the panel.",
+  "signal": 3,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "reliability-resilience",
+    "capacity-adequacy",
+    "demand-load-growth",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Mike Caravaggio",
+      "role": "Vice President, Energy Supply and Reliability",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Camilo Serna",
+      "role": "Senior Vice President, Strategy and External Engagement",
+      "org": "North American Electric Reliability Corporation"
+    },
+    {
+      "name": "Rob Homer",
+      "role": "Head of Solutions, Government Affairs and Public Policy",
+      "org": "Energy Exemplar"
+    },
+    {
+      "name": "Michelle Michot Foss",
+      "role": "Advisor",
+      "org": "Lakati Network"
+    },
+    {
+      "name": "Peter Balash",
+      "role": "Director, Center for Systems Analysis",
+      "org": "National Energy Technology Laboratory"
+    },
+    {
+      "name": "Alex Krauka",
+      "role": "Deputy Program Director and moderator",
+      "org": "United States Energy Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:15",
+      "title": "Framing and panel",
+      "summary": "USEA, hosting under a DOE cooperative agreement, frames coal as one way to meet reliability concerns from demand growth, a day after Secretary Wright's emergency order."
+    },
+    {
+      "at": "00:05:36",
+      "title": "EPRI: the new demand era and peak-day supply",
+      "summary": "Caravaggio moves from 20 flat years to projected growth, then to top days and peak hours, showing dependence on old dispatchable plants and weak winter output from solar and wind, including ERCOT last winter."
+    },
+    {
+      "at": "00:17:28",
+      "title": "Refurbish or build new",
+      "summary": "Caravaggio argues refurbishment suits a future of lower capacity factors, but says it may not pencil out without a robust capacity market."
+    },
+    {
+      "at": "00:19:33",
+      "title": "NERC: long-term reliability assessment",
+      "summary": "Serna explains the risk map, three drivers (peak growth, resource mix, lagging additions), six recommendations and how compounding extreme weather removes import assumptions in PJM."
+    },
+    {
+      "at": "00:33:10",
+      "title": "Energy Exemplar: co-optimizing PJM power and gas",
+      "summary": "Homer describes a 20-year zonal PLEXOS study that adds pipeline capacity and end-use gas demand, which cuts winter gas burn, raises coal dispatch and delays coal retirements relative to power-only planning."
+    },
+    {
+      "at": "00:44:39",
+      "title": "AI in operations, workforce and behind-the-meter power",
+      "summary": "NERC has too little data to credit AI, EPRI expects it at best to hold the line given workforce losses, planners see real gains, and EPRI warns behind-the-meter supply is far harder at scale than projected."
+    },
+    {
+      "at": "00:52:58",
+      "title": "Foss: global coal, materials and fair metrics",
+      "summary": "Foss argues coal demand has moved to Asia, asks what happens if the US must produce or import coal, and calls for replacing LCOE with full system integration and materials accounting; she expects refurbishment by default."
+    },
+    {
+      "at": "01:06:59",
+      "title": "NETL: macro break, daily versus seasonal reliability, federal policy",
+      "summary": "Balash covers the end of flat growth, the distinction between duck-curve and multi-day problems, PJM's 2018 versus 2026 fuel swap, the stabilize-optimize-grow strategy and the stopgap role of the fleet."
+    },
+    {
+      "at": "01:15:51",
+      "title": "CCS debate",
+      "summary": "Caravaggio says decarbonization requires CCS because of Asian coal, Foss and Homer challenge its cost and thermodynamics with an Alberta example, and the panel lands on no free lunch."
+    },
+    {
+      "at": "01:26:05",
+      "title": "Data center backlash and efficiency",
+      "summary": "Balash doubts extrapolated demand lines and bring-your-own-power slogans, Caravaggio expects the AI race to keep demand coming, and Foss notes design efficiency is real but hidden by a land rush."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electricity generation plateaued at about 4,000 TWh per year for roughly 20 years after 2000, long enough for supply chains to stabilize around no growth.",
+      "kind": "fact",
+      "speaker": "Mike Caravaggio",
+      "at": "00:06:37",
+      "quote": "We leveled off at about 4,000 terawatt-hours, and we did that for 20 years.",
+      "concepts": ["Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's illustration of projected demand growth, led by data centers, adds about 800 TWh per year by 2030, which would take US generation near 5,000 TWh, though many large-load interconnection requests may never materialize.",
+      "kind": "forecast",
+      "speaker": "Mike Caravaggio",
+      "at": "00:07:39",
+      "quote": "800 terawatt-hours per year, if that were really to materialize, that's puts us near 5,000 terawatt-hours a year.",
+      "concepts": ["Load Growth", "Large Load", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 1 GW data center is comparable to a city's load, but one whose demand can change at the speed of compute, faster than gas or steam turbines can follow.",
+      "kind": "mechanism",
+      "speaker": "Mike Caravaggio",
+      "at": "00:09:51",
+      "quote": "a gigawatt data center, um that's that's like a city.",
+      "concepts": ["Large Load", "Data Center", "Ramp Rate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ranking days by continental US demand is EPRI's test of whether load is really growing: six of the top 10 days at the end of 2025 fell in 2025, and by 2026 the list held only 2025 and 2026 days, six of them from 2026.",
+      "kind": "fact",
+      "speaker": "Mike Caravaggio",
+      "at": "00:12:05",
+      "quote": "Uh so now six of the top 10 days are actually in 2026.",
+      "concepts": ["Peak Demand", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "On the 2025 US winter peak hour, at 9 a.m. Eastern, solar produced only about 4% of nameplate, which is why EPRI argues a gigawatt of solar plus four-hour storage helps summer evening peaks but not the winter need.",
+      "kind": "number",
+      "speaker": "Mike Caravaggio",
+      "at": "00:13:08",
+      "quote": "the solar output is about four percent of the name plate on that peak morning hour",
+      "concepts": ["Winter Peaking", "Peak Demand", "Capacity Factor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Coal and nuclear hold fuel on site, while gas plants can be physically available yet lack delivered fuel, as occurred in Winter Storms Uri and Elliott.",
+      "kind": "mechanism",
+      "speaker": "Mike Caravaggio",
+      "at": "00:14:15",
+      "quote": "The gas supply is not quite as reliable",
+      "concepts": ["Coal Stockpile", "Firm Fuel", "Gas-Electric Coordination"],
+      "confidence": "high"
+    },
+    {
+      "text": "The US coal fleet averages nearly 50 years old and nuclear the mid-40s, while most new generation is variable, so the fleet relied on at peak is aging as demand starts to grow.",
+      "kind": "fact",
+      "speaker": "Mike Caravaggio",
+      "at": "00:15:24",
+      "quote": "So the coal fleet's old, it's nearly 50 years old.",
+      "concepts": ["Planned Coal Retirement", "Retirement Deferral"],
+      "confidence": "high"
+    },
+    {
+      "text": "During ERCOT's highest sustained demand last winter, wind ran about 10 GW on 40 GW installed, solar peaked around 15 GW and fell to zero each night, and batteries were held for the final morning when prices were highest.",
+      "kind": "number",
+      "speaker": "Mike Caravaggio",
+      "at": "00:16:24",
+      "quote": "Uh we had basically about 10 gigawatts on 40 gigawatts installed.",
+      "concepts": ["Winter Peaking", "Peak Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's Caravaggio favors refurbishing old coal plants over new build because future dispatchable plants will run at lower capacity factors for marginal days, but says the case may only pencil out with a robust capacity market.",
+      "kind": "opinion",
+      "speaker": "Mike Caravaggio",
+      "at": "00:18:30",
+      "quote": "Does it pencil out? Perhaps not, um, unless there's a robust uh capacity market.",
+      "concepts": ["Retirement Deferral", "Capacity Factor", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC's assessment rates more than half of North America high or elevated risk. High means a region may miss resource and energy adequacy targets on normal weather days; elevated means that may happen in extreme weather.",
+      "kind": "fact",
+      "speaker": "Camilo Serna",
+      "at": "00:21:43",
+      "quote": "we see more than half of North America at what we'll call high or elevated risk",
+      "concepts": ["Resource Adequacy", "North American Electric Reliability Corporation"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC classifies regional risk using the one-in-ten planning target and unserved energy thresholds, run through a set of weather scenarios, on bottom-up data from entities across North America.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:29:09",
+      "quote": "We look at the one in ten target that we tend to have for planning purposes. We also look at unserved energy",
+      "concepts": ["Loss of Load Expectation", "Expected Unserved Energy", "One-Day-in-Ten-Years Criterion"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's collected data show 224 GW of incremental summer peak demand over the next 10 years, and data centers are about half of the growth.",
+      "kind": "number",
+      "speaker": "Camilo Serna",
+      "at": "00:22:44",
+      "quote": "224 gigawatts of incremental peak demand during the summer",
+      "concepts": ["Peak Demand", "Load Growth", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's 10-year incremental winter peak projection is 245 GW, larger than the summer figure, and risk is shifting toward winter.",
+      "kind": "number",
+      "speaker": "Camilo Serna",
+      "at": "00:23:46",
+      "quote": "if you look at the winter data, that's even more extreme. That's 245 gigawatts.",
+      "concepts": ["Peak Demand", "Winter Peaking"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC tiers planned projects by development status such as interconnection and utility agreements, and approved Tier 1 additions do not match projected demand growth in summer or winter; actual additions usually fall short of expectations.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:24:48",
+      "quote": "the resource growth is not keeping up with the demand growth",
+      "concepts": ["Resource Adequacy", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC says its risk map worsened before the data center boom, in the late 2010s and early 2020s, because added solar, wind and batteries lacked the attributes of retiring dispatchable plants.",
+      "kind": "opinion",
+      "speaker": "Camilo Serna",
+      "at": "00:24:48",
+      "quote": "that's what we started seeing back in the early 2020s, late 2010s, before the demand growth from data centers",
+      "concepts": ["Resource Adequacy", "Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC describes large loads as sensitive loads that can drop off the system and plans to register them so that they must follow reliability and security standards.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:27:01",
+      "quote": "they sometimes drop off and they create significant reliability challenges",
+      "concepts": ["Large Load", "Large Load Loss Event", "Mandatory Reliability Standard"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's sixth recommendation is that the grid must be planned for frequency, voltage, inertia, ramping and black start, not only energy and demand.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:28:05",
+      "quote": "it is about frequency, voltage, inertia, ramping services, and black start services",
+      "concepts": ["Ancillary Service", "Inertia", "Black Start Service", "Voltage Stability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Serna says broader, longer, colder weather events mean PJM can no longer count on imports at peak because neighboring regions are tight at the same time.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:31:07",
+      "quote": "before a region like PGM would be able to rely on other regions to import energy during these peak periods",
+      "concepts": ["Resource Adequacy", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Standard production cost and expansion models treat fuel as always available at a location at some price, so winter scarcity only raises the gas price; a co-optimized model can instead fail to deliver the gas.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:42:01",
+      "quote": "natural gases and all fuels in that matter are basically available but at a cost",
+      "concepts": ["Production Cost Model", "Capacity Expansion Model", "Gas-Electric Coordination", "Power-Gas Co-Optimized Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy Exemplar's PJM study is a 20-year PLEXOS model with a zonal power side, no transmission constraints and aggregated border imports and exports, joined to a North American gas network with detailed PJM interstate pipelines, storage fields and end-use demands served simultaneously.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:39:52",
+      "quote": "We we used a zonal model, so we're not considering transmission constraints in the system",
+      "concepts": ["PLEXOS", "Co-Optimization", "Power-Gas Co-Optimized Planning", "Interstate Natural Gas Pipeline"],
+      "confidence": "high"
+    },
+    {
+      "text": "Adding upstream gas constraints makes gas generation's fuel requirement considerably lower than PJM's expected gas burn, with the shortfall concentrated in winter because pipelines must serve residential and commercial customers, and coal fills the gap.",
+      "kind": "mechanism",
+      "speaker": "Rob Homer",
+      "at": "00:40:59",
+      "quote": "the natural gas requirements for uh for the gener the generation capacity is considerably lower in the co-optimized model",
+      "concepts": ["Gas-Electric Coordination", "Power-Gas Co-Optimized Planning", "Coal-Gas Switching"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over 20 years, Energy Exemplar's expansion runs keep coal online much longer once gas constraints are modeled, and longer than ISOs or states would say. This comes from a cursory feasibility study by the vendor of the software.",
+      "kind": "forecast",
+      "speaker": "Rob Homer",
+      "at": "00:43:20",
+      "quote": "I see coal stay online a lot longer than we do when we just model power",
+      "concepts": ["Capacity Expansion Model", "Planned Coal Retirement", "Power-Gas Co-Optimized Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC reflects observed fleet performance and new standards such as its cold weather standard in future assessments, has picked up deterioration in coal fleet performance, and does not yet have enough data to credit AI.",
+      "kind": "mechanism",
+      "speaker": "Camilo Serna",
+      "at": "00:45:40",
+      "quote": "We've we've seen deterioration as Mike indicated on some of the performance of the coal fleet",
+      "concepts": ["Mandatory Reliability Standard", "Cold Weather Operating Limit"],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's Caravaggio expects AI at best to preserve coal plant reliability as long-tenured staff leave, because reduced investment and few graduates leave a workforce gap that predates load growth.",
+      "kind": "opinion",
+      "speaker": "Mike Caravaggio",
+      "at": "00:46:48",
+      "quote": "artificial intelligence helps us hold the line on reliability as opposed to move the needle",
+      "concepts": ["Retirement Deferral"],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI considers very large behind-the-meter supply for data centers far costlier and more complex than grid service, because generation must match compute-speed load changes, and expects projections to exceed actual build.",
+      "kind": "opinion",
+      "speaker": "Mike Caravaggio",
+      "at": "00:51:51",
+      "quote": "the projections for that are probably way higher than what the actuals will be",
+      "concepts": ["Behind-the-Meter Generation", "Behind-the-Meter Gas Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Foss says US coal use and production have each dropped by about half, that the US remains a small net exporter at around 100,000 metric tons a year, and that nobody has weighed the case of having to import coal. The tonnage looks low and may be misspoken or misheard.",
+      "kind": "number",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:56:14",
+      "quote": "it's a hundred thousand or so metric tons a year on a net basis",
+      "concepts": ["Thermal Coal", "Coal Productive Capacity"],
+      "confidence": "low"
+    },
+    {
+      "text": "Foss argues all-electric residential conversion does not remove the winter burden seen in Uri; it moves it to thermal generation that must respond under stress.",
+      "kind": "mechanism",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:57:16",
+      "quote": "If you convert residential to uh all electric, you're just shifting the balance sheet over to thermal generation",
+      "concepts": ["Electrification", "Gas-Electric Coordination", "Winter Peaking"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Foss argues LCOE should be dropped in favor of a system integration penalty attached to all intermittent sources, covering materials commitments, total cost and reliability support, because cost accounting stops at the bus bar.",
+      "kind": "opinion",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:59:34",
+      "quote": "Toss out the old levelized cost of energy.",
+      "concepts": ["Levelized Cost of Energy", "System Levelized Cost of Energy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Foss expects refurbishment to be the US default for coal because a new coal thermal plant would be among the hardest things to stand up, even though refurbishing defers more efficient new units.",
+      "kind": "opinion",
+      "speaker": "Michelle Michot Foss",
+      "at": "01:02:48",
+      "quote": "what we're gonna end up doing by default is refurbishing",
+      "concepts": ["Retirement Deferral"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Balash says US electricity growth was about one-for-one with GDP from the 1960s through the end of the century, then only 7% in total between 2000 and 2019, under 0.5% a year.",
+      "kind": "number",
+      "speaker": "Peter Balash",
+      "at": "01:08:04",
+      "quote": "electricity growth was only seven percent between 2000 and 2019",
+      "concepts": ["Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Citing EIA, Balash says consumption has grown over 2% a year since 2023 and maybe 3%, about five times the pace of the first two decades of the century, from data centers and rebounding energy-intensive industry.",
+      "kind": "number",
+      "speaker": "Peter Balash",
+      "at": "01:08:04",
+      "quote": "EIA shows that electricity consumption has grown over 2% per year, and maybe as much as 3%",
+      "concepts": ["Load Growth", "Reshoring"],
+      "confidence": "high"
+    },
+    {
+      "text": "Balash separates the daily reliability problem, the duck curve that storage can help with, from seasonal multi-day events where solar and wind run under 5% of installed capacity and four-hour batteries contribute nothing once spent.",
+      "kind": "mechanism",
+      "speaker": "Peter Balash",
+      "at": "01:09:11",
+      "quote": "less than 5% of their installed capacity for several days",
+      "concepts": ["Duck Curve", "Resource Adequacy", "Winter Peaking"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In PJM's 2018 bomb cyclone, coal rose from under 30 GW to over 50 GW with gas around 30 GW; in January 2026 the proportions reversed, with gas at 50 to 60 GW and coal barely 30 GW after retirements.",
+      "kind": "number",
+      "speaker": "Peter Balash",
+      "at": "01:10:40",
+      "quote": "coal generation started out at less than 30 gigawatts and ramped up to over 50 gigawatts during that storm",
+      "concepts": ["Planned Coal Retirement", "Coal-Gas Switching"],
+      "confidence": "high"
+    },
+    {
+      "text": "Balash says PJM kept reliability in January 2026, but time with LMP above $400 was far greater than before because less inexpensive dispatchable generation remained and gas was constrained by home heating demand.",
+      "kind": "fact",
+      "speaker": "Peter Balash",
+      "at": "01:10:40",
+      "quote": "the amount of time that the locational marginal price exceeded $400 is far greater now",
+      "concepts": ["Locational Marginal Pricing", "Gas-Electric Coordination"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US coal fleet fell from 310 GW about 15 years ago to around 176 to 180 GW, and the administration's stabilize, optimize and grow strategy starts from ordering plants to stay open.",
+      "kind": "fact",
+      "speaker": "Peter Balash",
+      "at": "01:12:20",
+      "quote": "declined from uh 310 gigawatts 15 years ago to about 176, 180 gigawatts now",
+      "concepts": ["Planned Coal Retirement", "Retirement Deferral", "Section 202(c) Emergency"],
+      "confidence": "high"
+    },
+    {
+      "text": "Balash argues retiring another 100 GW of coal cannot square with demand when a nuclear plant takes about 15 years and a combined cycle plant at least seven, so he frames the coal fleet as a stopgap until new capacity arrives. NETL is part of DOE, which is pursuing this policy.",
+      "kind": "opinion",
+      "speaker": "Peter Balash",
+      "at": "01:13:26",
+      "quote": "it takes seven years at least these days to build a combined cycle plant",
+      "concepts": ["Retirement Deferral", "Planned Coal Retirement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The White House argument links steam coal to national security: a healthy steel industry needs metallurgical coal, and metallurgical coal shares trains and nearby mines with the thermal coal industry.",
+      "kind": "mechanism",
+      "speaker": "Peter Balash",
+      "at": "01:13:26",
+      "quote": "to keep a healthy metallurgical coal industry, you need a healthy coal industry",
+      "concepts": ["Metallurgical Coal", "Thermal Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under current administration priorities, per Balash, CCS tied to oil production is acceptable if the Btus spent capturing, separating and moving CO2 are less than the Btus released as incremental oil.",
+      "kind": "mechanism",
+      "speaker": "Peter Balash",
+      "at": "01:16:56",
+      "quote": "the BTUs that you expend uh capturing separating it and moving it to the oil field is less than the BTUs that you liberate from the ground in incremental oil",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Homer says an Alberta CCUS project on ideal geology expected 80 to 90% capture efficiency but achieved closer to 65 to 68%, raising costs and likely ending it, which is second-hand from a speaker recalling the figures.",
+      "kind": "fact",
+      "speaker": "Rob Homer",
+      "at": "01:21:23",
+      "quote": "closer to 65 to 68% efficiencies",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "low"
+    },
+    {
+      "text": "Homer argues cost and reliability metrics can be kept to about 85 to 90% carbon reduction, and the final 10 to 15% is the expensive marginal step.",
+      "kind": "opinion",
+      "speaker": "Rob Homer",
+      "at": "01:22:23",
+      "quote": "that last 10 to 15% is just so hard",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Balash warns bring-your-own-power could harm reliability if large islanded generators suddenly affect the system, and calls the slogan more complicated than its backers realize.",
+      "kind": "opinion",
+      "speaker": "Peter Balash",
+      "at": "01:28:07",
+      "quote": "it could have uh negative impacts on grid reliability with having large generating assets islanded",
+      "concepts": ["Behind-the-Meter Generation", "Bring Your Own New Capacity", "Data Center"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "US annual electricity generation plateau", "value": "about 4,000", "unit": "TWh/yr", "as_of": "2020", "region": "US", "speaker": "Mike Caravaggio", "at": "00:06:37"},
+    {"metric": "Projected data center-led demand growth by 2030", "value": "800", "unit": "TWh/yr", "as_of": "2030", "region": "US", "speaker": "Mike Caravaggio", "at": "00:07:39"},
+    {"metric": "US generation if that growth materializes", "value": "near 5,000", "unit": "TWh/yr", "as_of": "2030", "region": "US", "speaker": "Mike Caravaggio", "at": "00:07:39"},
+    {"metric": "Top 10 US demand days falling in 2026", "value": "6", "unit": "days", "as_of": "2026", "region": "Continental US", "speaker": "Mike Caravaggio", "at": "00:12:05"},
+    {"metric": "Solar output on winter peak hour (9 a.m. Eastern)", "value": "about 4", "unit": "% of nameplate", "as_of": "2025", "region": "US", "speaker": "Mike Caravaggio", "at": "00:13:08"},
+    {"metric": "Average age of coal fleet", "value": "nearly 50", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Mike Caravaggio", "at": "00:15:24"},
+    {"metric": "Wind output during sustained winter peak", "value": "about 10 on 40 installed", "unit": "GW", "as_of": "2026", "region": "ERCOT", "speaker": "Mike Caravaggio", "at": "00:16:24"},
+    {"metric": "Peak solar output during sustained winter peak", "value": "around 15", "unit": "GW", "as_of": "2026", "region": "ERCOT", "speaker": "Mike Caravaggio", "at": "00:16:24"},
+    {"metric": "10-year incremental summer peak demand", "value": "224", "unit": "GW", "as_of": "2026", "region": "North America", "speaker": "Camilo Serna", "at": "00:22:44"},
+    {"metric": "10-year incremental winter peak demand", "value": "245", "unit": "GW", "as_of": "2026", "region": "North America", "speaker": "Camilo Serna", "at": "00:23:46"},
+    {"metric": "Data center share of peak demand growth", "value": "about half", "unit": null, "as_of": "2026", "region": "North America", "speaker": "Camilo Serna", "at": "00:23:46"},
+    {"metric": "Number of NERC recommendations in long-term assessment", "value": "6", "unit": "recommendations", "as_of": "2026", "region": "North America", "speaker": "Camilo Serna", "at": "00:25:55"},
+    {"metric": "US coal net exports", "value": "about 100,000 (likely misspoken or misheard)", "unit": "metric tons/yr", "as_of": "2026", "region": "US", "speaker": "Michelle Michot Foss", "at": "00:56:14"},
+    {"metric": "Total US electricity growth 2000 to 2019", "value": "7", "unit": "%", "as_of": "2019", "region": "US", "speaker": "Peter Balash", "at": "01:08:04"},
+    {"metric": "US electricity consumption growth since 2023", "value": "over 2, maybe 3", "unit": "%/yr", "as_of": "2026", "region": "US", "speaker": "Peter Balash", "at": "01:08:04"},
+    {"metric": "Solar and wind load factor in multi-day severe weather", "value": "less than 5", "unit": "% of installed capacity", "as_of": "2026", "region": "US", "speaker": "Peter Balash", "at": "01:09:11"},
+    {"metric": "PJM coal generation in bomb cyclone", "value": "under 30 rising to over 50", "unit": "GW", "as_of": "2018", "region": "PJM", "speaker": "Peter Balash", "at": "01:10:40"},
+    {"metric": "PJM natural gas generation in bomb cyclone", "value": "around 30", "unit": "GW", "as_of": "2018", "region": "PJM", "speaker": "Peter Balash", "at": "01:10:40"},
+    {"metric": "PJM natural gas generation in cold event", "value": "50,000 to 60,000", "unit": "MW", "as_of": "2026-01", "region": "PJM", "speaker": "Peter Balash", "at": "01:10:40"},
+    {"metric": "PJM coal generation in cold event", "value": "barely 30,000", "unit": "MW", "as_of": "2026-01", "region": "PJM", "speaker": "Peter Balash", "at": "01:10:40"},
+    {"metric": "LMP threshold used for high-price hours comparison", "value": "400", "unit": "$/MWh", "as_of": "2026-01", "region": "PJM", "speaker": "Peter Balash", "at": "01:10:40"},
+    {"metric": "US coal fleet about 15 years ago", "value": "310", "unit": "GW", "as_of": "2011", "region": "US", "speaker": "Peter Balash", "at": "01:12:20"},
+    {"metric": "US coal fleet now", "value": "about 176 to 180", "unit": "GW", "as_of": "2026", "region": "US", "speaker": "Peter Balash", "at": "01:12:20"},
+    {"metric": "Time to build a nuclear plant", "value": "15", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Peter Balash", "at": "01:13:26"},
+    {"metric": "Time to build a combined cycle plant", "value": "at least 7", "unit": "years", "as_of": "2026", "region": "US", "speaker": "Peter Balash", "at": "01:13:26"},
+    {"metric": "Alberta CCUS expected versus achieved efficiency", "value": "80 to 90 expected, 65 to 68 achieved", "unit": "%", "as_of": "2026", "region": "Alberta", "speaker": "Rob Homer", "at": "01:21:23"}
+  ],
+  "mental_models": [
+    {
+      "name": "Annual energy hides the reliability test",
+      "explanation": "Judge supply by top days, peak hours and seconds, not annual TWh. Rank historical peak days, then look at what actually served them and at each source's peak-hour output against installed capacity. A gigawatt of one resource is not a gigawatt of another.",
+      "speaker": "Mike Caravaggio",
+      "at": "00:09:51"
+    },
+    {
+      "name": "Infinite fuel assumption in power-only planning",
+      "explanation": "A power-only model gives every plant fuel at a price, so scarcity appears only as cost. Adding pipeline capacity and competing end-use demand turns scarcity into non-delivery, which shifts dispatch to other units and changes which plants the expansion plan keeps. Test whether capacity, not just supply, exists upstream.",
+      "speaker": "Rob Homer",
+      "at": "00:43:20"
+    },
+    {
+      "name": "Daily versus seasonal reliability",
+      "explanation": "Split the reliability problem by duration. Daily swings like the duck curve can be addressed with enough storage. Multi-day weather events with very low wind and solar output outlast four-hour batteries, so they need resources with stored fuel or firm delivery.",
+      "speaker": "Peter Balash",
+      "at": "01:09:11"
+    },
+    {
+      "name": "Compounding drivers, not one cause",
+      "explanation": "Reliability risk is the product of load growth, a resource mix with different attributes, lagging supply and broader weather that removes import help. Isolating data centers as the cause misreads a map that worsened before they arrived.",
+      "speaker": "Camilo Serna",
+      "at": "00:31:07"
+    },
+    {
+      "name": "Energy density versus materials commitment",
+      "explanation": "Engineers trade spatial energy density against material inputs. Low capacity factor, non-dispatchable sources need more material and more system support per unit of delivered reliable energy, so evaluate technologies through the system, not at the bus bar.",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:58:21"
+    },
+    {
+      "name": "Refurbish for the marginal-day use case",
+      "explanation": "Redefine an old plant's design purpose. If future dispatchable plants run few hours on low-renewable days, capital for full new units may be wasted, and modernizing existing fuel-holding plants fits the job better, subject to a payment for capacity.",
+      "speaker": "Mike Caravaggio",
+      "at": "00:18:30"
+    },
+    {
+      "name": "Pick two: cost, reliability, decarbonization",
+      "explanation": "Treated like the software triangle of time, scope and quality, deep decarbonization forces a trade among three levers. Marginal cost rises steeply through the last 10 to 15%, so state which lever is being given up.",
+      "speaker": "Rob Homer",
+      "at": "01:24:49"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Behind-the-meter data center generation projections will prove well above actual build as developers meet engineering and energy management limits.",
+      "speaker": "Mike Caravaggio",
+      "at": "00:51:51",
+      "quote": "the projections for that are probably way higher than what the actuals will be",
+      "deadline": null
+    },
+    {
+      "text": "Future dispatchable generation will operate at lower capacity factors than today.",
+      "speaker": "Mike Caravaggio",
+      "at": "00:18:30",
+      "quote": "The future is lower capacity factors on a lot of this dispatchable generation.",
+      "deadline": null
+    },
+    {
+      "text": "NERC will release an enhanced long-term reliability assessment in January.",
+      "speaker": "Camilo Serna",
+      "at": "00:27:01",
+      "quote": "our upcoming uh LTRA to be released in January",
+      "deadline": "2027-01"
+    },
+    {
+      "text": "The US will mostly refurbish existing coal plants rather than build new coal thermal units.",
+      "speaker": "Michelle Michot Foss",
+      "at": "01:02:48",
+      "quote": "what we're gonna end up doing by default is refurbishing",
+      "deadline": null
+    },
+    {
+      "text": "Competitive pressure in the AI race means much of the forecast data center demand will actually appear despite local opposition.",
+      "speaker": "Mike Caravaggio",
+      "at": "01:29:09",
+      "quote": "that driving pressure means a lot of that demand is going to show up",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "All of the above",
+      "position": "Foss rejects both all-of-the-above and technology neutrality as phrases that avoid weighing density, materials and total cost.",
+      "against": "The all-of-the-above framing used by moderator Alex Krauka and USEA",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:58:21"
+    },
+    {
+      "topic": "Levelized cost as a metric",
+      "position": "LCOE should be discarded because it ignores the system integration penalty of intermittent sources.",
+      "against": "Common practice of comparing technologies by LCOE",
+      "speaker": "Michelle Michot Foss",
+      "at": "00:59:34"
+    },
+    {
+      "topic": "Coal retirement timelines",
+      "position": "Gas-constrained expansion models keep coal online longer than ISOs or states expect.",
+      "against": "ISO and state views that coal comes offline sooner",
+      "speaker": "Rob Homer",
+      "at": "00:43:20"
+    },
+    {
+      "topic": "Whether CCS is needed",
+      "position": "Any credible decarbonization path must include CCS because most of the world's electricity comes from coal, much of it in Asia.",
+      "against": "Foss and Homer's view that CCS economics and thermodynamics fail",
+      "speaker": "Mike Caravaggio",
+      "at": "01:16:56"
+    },
+    {
+      "topic": "Value of spending on CCS",
+      "position": "Dollars are better spent on options such as nuclear than on CCS once evaluated by energy benefit per material input.",
+      "against": "Caravaggio's view that CCS is essential for decarbonization, and EOR-based CCS as a route",
+      "speaker": "Michelle Michot Foss",
+      "at": "01:20:19"
+    },
+    {
+      "topic": "Bring your own power",
+      "position": "The slogan understates complexity and could harm reliability through large islanded generators.",
+      "against": "Data center and market advocates of bring-your-own-power",
+      "speaker": "Peter Balash",
+      "at": "01:28:07"
+    },
+    {
+      "topic": "Extrapolated demand forecasts",
+      "position": "Straight-line demand projections ignore how the system reacts, for example through more efficient data centers.",
+      "against": "Extrapolated AI load forecasts",
+      "speaker": "Peter Balash",
+      "at": "01:27:05"
+    }
+  ],
+  "concepts": [
+    "Resource Adequacy",
+    "Load Growth",
+    "Large Load",
+    "Data Center",
+    "Peak Demand",
+    "Winter Peaking",
+    "Capacity Factor",
+    "Gas-Electric Coordination",
+    "Firm Fuel",
+    "Coal Stockpile",
+    "Planned Coal Retirement",
+    "Retirement Deferral",
+    "Coal-Gas Switching",
+    "Section 202(c) Emergency",
+    "Capacity Market",
+    "Capacity Expansion Model",
+    "Production Cost Model",
+    "Co-Optimization",
+    "PLEXOS",
+    "Loss of Load Expectation",
+    "Expected Unserved Energy",
+    "One-Day-in-Ten-Years Criterion",
+    "Levelized Cost of Energy",
+    "System Levelized Cost of Energy",
+    "Duck Curve",
+    "Locational Marginal Pricing",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Bring Your Own New Capacity",
+    "Carbon Capture and Storage",
+    "Metallurgical Coal",
+    "Thermal Coal",
+    "Electrification",
+    "Reshoring",
+    "Demand Response",
+    "Ancillary Service",
+    "Inertia",
+    "Black Start Service"
+  ],
+  "new_concepts": [
+    {
+      "name": "Power-Gas Co-Optimized Planning",
+      "definition": "Planning that solves electric dispatch and expansion jointly with the gas network, including pipeline capacity, storage and end-use gas demand, so fuel can fail to arrive rather than only cost more.",
+      "aliases": ["gas-power co-optimization", "integrated gas and power modeling"]
+    },
+    {
+      "name": "Dispatchable Generation",
+      "definition": "Generation an operator can call on and hold at a chosen output when needed, as opposed to output set by weather.",
+      "aliases": ["dispatchable resources", "dispatchable capacity"]
+    },
+    {
+      "name": "Long-Term Reliability Assessment",
+      "definition": "NERC's annual 10-year, bottom-up assessment of demand, resources and transmission that rates regions by adequacy risk.",
+      "aliases": ["LTRA"]
+    },
+    {
+      "name": "Essential Reliability Services",
+      "definition": "Grid attributes beyond energy and capacity, such as frequency support, voltage support, inertia, ramping and black start.",
+      "aliases": ["reliability attributes", "reliability services"]
+    },
+    {
+      "name": "New Source Review",
+      "definition": "The Clean Air Act permitting program that applies to new major sources and major modifications of existing plants, which can affect coal upgrades.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {"name": "PJM", "kind": "market"},
+    {"name": "ERCOT", "kind": "market"},
+    {"name": "MISO", "kind": "market"},
+    {"name": "North American Electric Reliability Corporation", "kind": "organization"},
+    {"name": "Electric Power Research Institute", "kind": "organization"},
+    {"name": "National Energy Technology Laboratory", "kind": "agency"},
+    {"name": "Department of Energy", "kind": "agency"},
+    {"name": "United States Energy Association", "kind": "organization"},
+    {"name": "Energy Exemplar", "kind": "company"},
+    {"name": "Southern Company", "kind": "company"},
+    {"name": "Chris Wright", "kind": "person"},
+    {"name": "Mike Caravaggio", "kind": "person"},
+    {"name": "Camilo Serna", "kind": "person"},
+    {"name": "Michelle Michot Foss", "kind": "person"},
+    {"name": "Peter Balash", "kind": "person"},
+    {"name": "Winter Storm Uri", "kind": "event"},
+    {"name": "Winter Storm Elliott", "kind": "event"},
+    {"name": "October 2026 PJM Emergency", "kind": "event"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Powering Intelligence", "author": "Electric Power Research Institute", "at": "00:07:39"},
+    {"kind": "report", "title": "Long-Term Reliability Assessment", "author": "North American Electric Reliability Corporation", "at": "00:21:43"},
+    {"kind": "report", "title": "Winter Reliability Assessment", "author": "North American Electric Reliability Corporation", "at": "00:21:43"},
+    {"kind": "report", "title": "State of Reliability", "author": "North American Electric Reliability Corporation", "at": "00:44:39"},
+    {"kind": "other", "title": "PJM power and gas co-optimization study in PLEXOS", "author": "Energy Exemplar", "at": "00:37:33"},
+    {"kind": "other", "title": "Life cycle analysis of power generation options with batteries", "author": "Bureau of Economic Geology", "at": "01:04:51"}
+  ],
+  "open_questions": [
+    "How much of the forecast large-load interconnection demand will actually materialize?",
+    "How would Energy Exemplar's cursory PJM result change with transmission constraints and full interregional modeling?",
+    "Who pays to refurbish aging coal plants if the economics do not pencil out without a robust capacity market?",
+    "Can the coal workforce be sustained long enough for the fleet to serve as a stopgap?",
+    "What happens if the US must keep coal plants online and needs to produce or import coal after production fell by half?",
+    "How much would new source review and other siloed rules have to change for coal upgrades to proceed?",
+    "Will data center efficiency improvements and local opposition bend the demand curve below current projections?",
+    "How large could growing demand response become in NERC's adequacy assessments?"
+  ]
+}

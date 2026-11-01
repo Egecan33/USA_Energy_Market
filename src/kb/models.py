@@ -79,6 +79,8 @@ class Transcript(BaseModel):
     language: str = "en"
     source_url: str | None = None
     fetched_at: datetime
+    # The fingerprint of the spelling rules this text went through. None means no record of any.
+    corrections: str | None = None
     segments: list[Segment]
 
     @property

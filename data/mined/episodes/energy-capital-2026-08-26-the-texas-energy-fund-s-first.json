@@ -1,0 +1,568 @@
+{
+  "episode_id": "energy-capital-2026-08-26-the-texas-energy-fund-s-first",
+  "one_liner": "Rayburn's vertically integrated co-op structure lets it collect transmission savings on top of energy value, which is why cheap Texas Energy Fund debt and home batteries pay for it in ways they may not for an IPP.",
+  "summary": "Christian Nagel, who runs power supply at Rayburn Electric Cooperative, argues that Rayburn's structure explains its strategy. As a G&T owned by four distribution co-ops, it is a vertically integrated utility inside a mostly deregulated market. It benchmarks itself on headroom: the gap between a competitive retail rate such as Oncor's 12-month average and Rayburn's all-in wholesale rate. Through the 2010s Rayburn was a paper G&T buying multi-year requirements contracts. Shrinking headroom in the late 2010s pushed it to self-manage supply, and Winter Storm Uri pushed it to own steel, buying the 750 MW Panda Sherman combined cycle, a plant that had performed well during Uri, in the first half of 2023. Organic growth of almost 60 percent from 2017 to 2025 then forced the next step. Rayburn chose quick-start Siemens SGT-800 simple-cycle turbines at the same site, financed by a 20-year Texas Energy Fund note at 3 percent on up to 60 percent of cost. Because co-ops finance entirely with debt, Rayburn had to get the legislature to let the loan rank pari passu with its other debt. Data centers could double or triple Rayburn's peak; it screens them with a questionnaire and makes them prefund studies and post security. Boms and Nagel debate how transmission allocation reform can preserve the 4CP demand response signal while backup generation requirements do not chill private investment in an energy-only market, and Nagel calls load flexibility key. On DERs, home generators have high marginal fuel cost, but dispatching them and Base Power batteries at coincident peaks cuts transmission costs, which Nagel calls the most valuable piece. Nagel concedes the fund fits vertically integrated utilities better than IPPs, and that Rayburn already had investment-grade access to capital.",
+  "why_it_matters": "This is a first-hand account of how a Texas G&T evaluates assets. It shows that the same DER or gas plant has different value depending on whether the owner also bears transmission costs, so the coming change from 4CP toward 12CP directly moves the economics of behind-the-meter dispatch. It also suggests the Texas Energy Fund's low rate works best for debt-financed, rate-stabilizing utilities, which bears on whether Rayburn is a template or a special case. The episode description adds that the plant is 570 MW with a $411 million loan, the fund's seventh generation loan and first to a cooperative; those figures are not spoken in the transcript. Nagel speaks as the borrower and as a partner of Base Power, so his views on both are interested.",
+  "signal": 3,
+  "pillars": ["utilities-finance", "regional-markets", "storage-flexibility", "demand-load-growth", "generation"],
+  "guests": [
+    {
+      "name": "Christian Nagel",
+      "role": "Senior Director of Power Supply and Production",
+      "org": "Rayburn Electric Cooperative"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0003",
+      "title": "What a G&T cooperative is",
+      "summary": "Nagel describes Rayburn and its four distribution co-ops as together forming a vertically integrated, nonprofit utility inside a mostly deregulated market, with Rayburn handling wholesale supply, ERCOT exposure and transmission."
+    },
+    {
+      "at": "p0010",
+      "title": "From prop trading to a utility power supply desk",
+      "summary": "Nagel traces his path from Chicago trading through ACES to Rayburn, hired after Winter Storm Uri to start a power supply group, and says trading taught him front-line risk mitigation."
+    },
+    {
+      "at": "p0015",
+      "title": "From paper G&T to steel on the ground",
+      "summary": "Rayburn moved from multi-year requirements contracts and a minority Freestone stake to self-managed supply as retail headroom shrank in the late 2010s, then to owned generation after Uri."
+    },
+    {
+      "at": "p0018",
+      "title": "Member governance and speed",
+      "summary": "A subscription tariff lets each member customize its supply plan, and long-term investments need only be fully backed by the participating members. Nagel credits this and the single-roof model for winning Panda Sherman against private equity and for moving quickly with data centers."
+    },
+    {
+      "at": "p0023",
+      "title": "Affordability against reliability",
+      "summary": "Record ERCOT loads have not produced high prices since summer 2023 because wind, solar and batteries suppress volatility, so owned dispatchable plant must be managed alongside leaning on the spot market."
+    },
+    {
+      "at": "p0025",
+      "title": "Load forecasts and vetting data centers",
+      "summary": "Rayburn expects its peak to at least double from data centers and vets them with a questionnaire on engineering design, secured equipment and willingness to prefund studies, requiring financial security for long-lead items."
+    },
+    {
+      "at": "p0029",
+      "title": "Who pays: rates, 4CP and load flexibility",
+      "summary": "Rayburn's tariff design should protect members, but statewide transmission cost allocation is out of its hands. Boms and Nagel weigh keeping the 4CP response against requiring backup supply, and conclude load flexibility is needed because supply cannot keep pace."
+    },
+    {
+      "at": "p0038",
+      "title": "DERs valued on transmission cost",
+      "summary": "Rayburn's DER program moved from home standby generators to Base Power batteries with Farmers Electric. High marginal fuel cost is offset by coincident peak transmission savings that a vertically integrated utility captures."
+    },
+    {
+      "at": "p0047",
+      "title": "Texas Energy Fund loan and the SGT-800 project",
+      "summary": "After buying Rayburn Energy Station, Rayburn chose quick-start simple-cycle turbines at the same site with a 3 percent, 20-year TEF note, after changing the law so the loan could rank pari passu and going through a two-year diligence."
+    },
+    {
+      "at": "p0053",
+      "title": "What comes next",
+      "summary": "Nagel says Rayburn is technology agnostic and is discussing joint ventures with data centers, is watching SMRs without committing, and measures success by low, stable, reliable rates for members."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rayburn Electric Cooperative and its distribution co-op members together function as a vertically integrated utility inside mostly deregulated ERCOT: Rayburn handles wholesale power supply, ERCOT exposure and transmission, and the members handle retail and distribution.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0004",
+      "quote": "we are a vertically integrated utility within a mostly deregulated market",
+      "concepts": ["Generation and Transmission Cooperative", "Vertically Integrated Utility", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn measures competitiveness as headroom: it sums transmission costs, power supply and overhead into a wholesale rate, then subtracts that from a competitive retail benchmark such as the 12-month average Oncor rate. The difference is what members have to work with on retail.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0016",
+      "quote": "we’re looking at all transmission costs and power supply plus our overhead combined",
+      "concepts": ["Rate Design", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn's move away from the paper G&T model in the late 2010s was caused by a shrinking gap between wholesale cost and retail price, which led it to leave long-term requirements contracts and manage its own supply.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0017",
+      "quote": "we started to see that headroom shrink",
+      "concepts": ["Generation and Transmission Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Winter Storm Uri was the trigger for Rayburn's shift to owned generation, based on its conclusion that physical assets it controls give more control than leaning on the market.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0017",
+      "quote": "have steel on the ground that you can control",
+      "concepts": ["Winter Storm Uri"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn's tariff uses a subscription model for power supply: each member can build a customized supply plan with Rayburn, and long-term investments can go ahead if fully backed by the members that take part, even if that is fewer than all four.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0019",
+      "quote": "a subscription-based model on power supply for our members",
+      "concepts": ["Electric Cooperative", "Rate Design"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT has been setting load records since summer 2023 without matching price outcomes, and Nagel attributes the suppressed volatility to wind, solar and batteries working together.",
+      "kind": "opinion",
+      "speaker": "Christian Nagel",
+      "at": "p0024",
+      "quote": "have really suppressed the price volatility in the markets",
+      "concepts": ["Scarcity Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn's load is about 90 percent residential, so its load factor is relatively low and weather sensitive. Data center additions would change that profile substantially.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0026",
+      "quote": "the load factor of our actual load is low",
+      "concepts": ["Load Factor", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn vets data center requests by asking whether they have an engineering design, have secured equipment and which equipment, and whether they will pay for interconnection studies up front.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0028",
+      "quote": "have they actually gotten an engineering design done",
+      "concepts": ["Large Load Interconnection", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn keeps large load interconnection risk off its balance sheet by having customers prepay studies and post financial security covering long-lead items, so it is never left holding the cost at any point in the process.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0028",
+      "quote": "we’re not gonna float that risk on our balance sheet",
+      "concepts": ["Large Load Interconnection", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "Matt Boms argues that despite its faults, 4CP is still the most effective form of demand response in Texas, so changes to it risk removing the incentive for data centers to move to backup power at stressed times.",
+      "kind": "opinion",
+      "speaker": "Matt Boms",
+      "at": "p0031",
+      "quote": "it’s still the most effective form of demand response we have",
+      "concepts": ["Four Coincident Peak", "Demand Response", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Requiring large loads to backfill their demand with new generation could undermine private investment returns in ERCOT, because an energy-only market has no capacity payment stream to fall back on.",
+      "kind": "opinion",
+      "speaker": "Christian Nagel",
+      "at": "p0032",
+      "quote": "there’s not a capacity payment stream for private investment",
+      "concepts": ["Energy-Only Market", "Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nagel considers load flexibility essential because supply cannot match a fast load surge: in a hypothetical 100 GW addition over five or six years, turbine lead times from the major OEMs would rule out matching supply in the same window.",
+      "kind": "opinion",
+      "speaker": "Christian Nagel",
+      "at": "p0032",
+      "quote": "I think load flexibility is key though",
+      "concepts": ["Load Flexibility", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home standby generators are very dispatchable but carry high marginal fuel cost because they burn residential distribution-level fuel rather than grid-scale fuel.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0040",
+      "quote": "they also have a very high marginal fuel cost",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "For an entity that bears both supply and transmission, dispatching DERs in coincident peak hours captures transmission cost savings on top of energy value, and Nagel views transmission as currently the most valuable part of DER value. He spoke without giving a dollar figure.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0040",
+      "quote": "the most valuable aspect of DER right now",
+      "concepts": ["Coincident Peak", "Four Coincident Peak", "Distributed Energy Resource", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In its non-competitive service area Rayburn structured the Base Power program differently from Base Power's normal model: Rayburn and its members control the program while Base Power keeps installation and maintenance. Nagel finds batteries more deployable than home standby units.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0041",
+      "quote": "we had to structure it slightly differently",
+      "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "DERs have not yet produced direct transmission or distribution investment savings at Rayburn, because rapid organic growth has kept it adding substations and system resiliency.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0043",
+      "quote": "it hasn’t quite yet translated into any sort of direct investment savings",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Nagel argues that home batteries can scale at a rate comparable to utility-scale batteries, because grid projects must wait through interconnection studies and multi-year lead times for transformers.",
+      "kind": "opinion",
+      "speaker": "Christian Nagel",
+      "at": "p0046",
+      "quote": "the interconnection study process, you order the equipment",
+      "concepts": ["Behind-the-Meter Storage", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rayburn chose Siemens SGT-800 quick-start simple-cycle turbines to diversify from its combined cycles while reusing Rayburn Energy Station's site, infrastructure and control systems, so operators need not learn new controls.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0049",
+      "quote": "quick start, simple cycle gas turbines",
+      "concepts": ["Combustion Turbine", "Texas Energy Fund"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas Energy Fund offered Rayburn a 3 percent rate on up to 60 percent of project cost, which Nagel says made the project work on financing and rate stabilization.",
+      "kind": "number",
+      "speaker": "Christian Nagel",
+      "at": "p0049",
+      "quote": "3 percent rate on up to 60 percent of the cost of the project",
+      "concepts": ["Texas Energy Fund"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas Energy Fund note originally had to rank senior to any supplemental debt, which did not fit co-ops that finance 100 percent with debt. Rayburn worked with the legislature so the loan could be secured across its whole system, pari passu with its other debt.",
+      "kind": "mechanism",
+      "speaker": "Christian Nagel",
+      "at": "p0050",
+      "quote": "the seniority of the Texas Energy Fund note had to be higher",
+      "concepts": ["Texas Energy Fund", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rayburn's Texas Energy Fund loan took a two-year diligence process with the PUCT and its consultants and closed in June 2026. It is a 20-year note at 3 percent.",
+      "kind": "fact",
+      "speaker": "Christian Nagel",
+      "at": "p0050",
+      "quote": "it was a two-year diligence project on this",
+      "concepts": ["Texas Energy Fund"],
+      "confidence": "high"
+    },
+    {
+      "text": "Critics in the 2023 legislative session argued that capital access was not the barrier to dispatchable generation in ERCOT, supply chains were. Boms says that criticism still holds for competitive developers, though cheap capital mattered for a co-op.",
+      "kind": "opinion",
+      "speaker": "Matt Boms",
+      "at": "p0051",
+      "quote": "not necessarily a lack of access to capital in ERCOT",
+      "concepts": ["Texas Energy Fund", "Independent Power Producer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Texas Energy Fund is better suited to a vertically integrated utility model than to IPPs, Nagel says, because IPPs evaluate return on capital differently, while Rayburn sought dispatchable plant that would stabilize or lower its rate projections, even with investment-grade access to capital.",
+      "kind": "opinion",
+      "speaker": "Christian Nagel",
+      "at": "p0052",
+      "quote": "more geared towards a util— a vertically integrated utility type model",
+      "concepts": ["Texas Energy Fund", "Vertically Integrated Utility", "Independent Power Producer"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Rayburn distribution co-op members",
+      "value": "4",
+      "unit": "cooperatives",
+      "as_of": "2026-08",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0019"
+    },
+    {
+      "metric": "Year Rayburn was formed",
+      "value": "1979",
+      "unit": null,
+      "as_of": "1979",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0014"
+    },
+    {
+      "metric": "Year of Rayburn's first owned generation, a minority stake in Freestone Energy Center with Calpine",
+      "value": "2010",
+      "unit": null,
+      "as_of": "2010",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0016"
+    },
+    {
+      "metric": "Residential share of Rayburn's membership load",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": "2026-08",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0026"
+    },
+    {
+      "metric": "Expected growth in Rayburn peak load from data centers",
+      "value": "at least 2x, possibly 3x",
+      "unit": "multiple of peak load",
+      "as_of": "2026-08",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0026"
+    },
+    {
+      "metric": "Rayburn aggregate organic load growth, 2017 through 2025",
+      "value": "almost 60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0043"
+    },
+    {
+      "metric": "Rayburn organic load growth CAGR, 2017 through 2025",
+      "value": "5.5 to 6",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0043"
+    },
+    {
+      "metric": "Peak size of each Rayburn distribution co-op",
+      "value": "500 to 600",
+      "unit": "MW",
+      "as_of": "2026-08",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0043"
+    },
+    {
+      "metric": "Time Rayburn has pursued DERs",
+      "value": "about 3.5",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0039"
+    },
+    {
+      "metric": "Rayburn Energy Station (former Panda Sherman) combined-cycle capacity",
+      "value": "750",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Christian Nagel",
+      "at": "p0048"
+    },
+    {
+      "metric": "Texas Energy Fund loan interest rate",
+      "value": "3",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Christian Nagel",
+      "at": "p0049"
+    },
+    {
+      "metric": "Maximum Texas Energy Fund share of project cost",
+      "value": "up to 60",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Christian Nagel",
+      "at": "p0049"
+    },
+    {
+      "metric": "Rayburn Texas Energy Fund note term",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Christian Nagel",
+      "at": "p0050"
+    },
+    {
+      "metric": "Rayburn Texas Energy Fund diligence duration",
+      "value": "2",
+      "unit": "years",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Christian Nagel",
+      "at": "p0050"
+    },
+    {
+      "metric": "Share of Rayburn project cost not covered by the Texas Energy Fund note",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "Texas",
+      "speaker": "Christian Nagel",
+      "at": "p0052"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Retail headroom test",
+      "explanation": "Inputs: all transmission costs, power supply and overhead, combined into a wholesale rate; and a competitive retail benchmark such as the 12-month average Oncor rate. Formula: headroom = retail benchmark minus wholesale rate. It shows what a distribution co-op has left to stay competitive. No worked dollar figures were given.",
+      "speaker": "Christian Nagel",
+      "at": "p0016"
+    },
+    {
+      "name": "Value stacking across the vertical",
+      "explanation": "An asset's value depends on which cost lines the owner bears. An entity with both generation and transmission counts energy value plus avoided coincident peak transmission cost, so a high-marginal-cost DER can still pay. An independent power producer without transmission exposure sees only the energy side.",
+      "speaker": "Christian Nagel",
+      "at": "p0040"
+    },
+    {
+      "name": "Layered duration portfolio",
+      "explanation": "Use short-duration batteries for peak shaving alongside longer-duration, dispatchable utility-scale plant, and lean on the spot market when renewable output is high rather than running owned generation around the clock.",
+      "speaker": "Christian Nagel",
+      "at": "p0044"
+    },
+    {
+      "name": "Ring-fence interconnection risk",
+      "explanation": "A utility can stay open to speculative load without carrying it by staging the customer's obligations: first a questionnaire on design and equipment, then prepaid studies, then posted financial security sized to long-lead procurement.",
+      "speaker": "Christian Nagel",
+      "at": "p0028"
+    },
+    {
+      "name": "Whack-a-mole policy tradeoff",
+      "explanation": "Large load policy has linked levers: requiring backfill generation reduces grid stress but can damage the private investment case in an energy-only market, while weaker demand signals remove flexibility. Solving one problem creates another, so each rule must be judged on its downstream effects.",
+      "speaker": "Christian Nagel",
+      "at": "p0032"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Rayburn's peak load will at least double and may triple because of data centers.",
+      "speaker": "Christian Nagel",
+      "at": "p0026",
+      "quote": "at least a doubling, if not a tripling of our actual peak load",
+      "deadline": null
+    },
+    {
+      "text": "Texas transmission cost allocation is moving from four coincident peaks toward a 12CP approach.",
+      "speaker": "Christian Nagel",
+      "at": "p0040",
+      "quote": "evidently on its way toward the 12CP",
+      "deadline": null
+    },
+    {
+      "text": "DERs are positioned to increase their adoption rate as grid-scale technology costs rise and load grows.",
+      "speaker": "Christian Nagel",
+      "at": "p0039",
+      "quote": "in a good position right now to actually increase their adoption rate",
+      "deadline": null
+    },
+    {
+      "text": "Within 5 to 10 years it will be easy to see every home or business in Texas with a battery attached.",
+      "speaker": "Matt Boms",
+      "at": "p0047",
+      "quote": "in 5 to 10 years every home or business having battery attached to it",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Purpose of the Texas Energy Fund",
+      "position": "Nagel and Boms hold that low-cost state debt mattered for a co-op seeking stable rates, so the fund worked for Rayburn even if not for competitive developers.",
+      "against": "The criticism from the 2023 legislative session that capital access was not the barrier to dispatchable generation in ERCOT, and supply chains were.",
+      "speaker": "Matt Boms",
+      "at": "p0051"
+    },
+    {
+      "topic": "Changing 4CP through transmission allocation reform",
+      "position": "Removing or diluting 4CP risks losing Texas's most effective demand response tool and data center willingness to shift to backup power.",
+      "against": "Pending PUCT and legislative changes to transmission cost allocation, including possible minimum demand charges.",
+      "speaker": "Matt Boms",
+      "at": "p0031"
+    },
+    {
+      "topic": "Requiring generation to accompany large load",
+      "position": "Backfilling new load with required generation could hurt private investment in an energy-only market, so load flexibility is the better bridge.",
+      "against": "The view that new large loads should fully bring their own supply.",
+      "speaker": "Christian Nagel",
+      "at": "p0032"
+    }
+  ],
+  "concepts": [
+    "Generation and Transmission Cooperative",
+    "Electric Cooperative",
+    "Vertically Integrated Utility",
+    "Texas Energy Fund",
+    "Four Coincident Peak",
+    "Coincident Peak",
+    "Transmission Cost Allocation",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Large Load",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Batch Zero",
+    "Bring Your Own New Capacity",
+    "Energy-Only Market",
+    "Independent Power Producer",
+    "Winter Storm Uri",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Small Modular Reactor",
+    "Load Factor",
+    "Demand Response",
+    "Rate Design",
+    "Long-Term Load Forecast"
+  ],
+  "new_concepts": [
+    {
+      "name": "Paper G&T",
+      "definition": "A generation and transmission cooperative that meets its members' wholesale power needs mainly through purchased contracts rather than owned generation.",
+      "aliases": ["paper generation and transmission cooperative"]
+    },
+    {
+      "name": "Retail Headroom",
+      "definition": "The gap between a competitive retail rate benchmark and a cooperative's all-in wholesale rate, which measures what its distribution members have left to remain competitive.",
+      "aliases": ["wholesale-retail headroom"]
+    }
+  ],
+  "entities": [
+    { "name": "Rayburn Electric Cooperative", "kind": "company" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Public Utility Commission of Texas", "kind": "agency" },
+    { "name": "Texas Energy Fund", "kind": "law" },
+    { "name": "Winter Storm Uri", "kind": "event" },
+    { "name": "Base Power", "kind": "company" },
+    { "name": "Farmers Electric Cooperative", "kind": "company" },
+    { "name": "Rayburn Energy Station", "kind": "company" },
+    { "name": "Freestone Energy Center", "kind": "company" },
+    { "name": "Calpine", "kind": "company" },
+    { "name": "Oncor", "kind": "company" },
+    { "name": "Siemens", "kind": "company" },
+    { "name": "ACES", "kind": "company" },
+    { "name": "Emerald AI", "kind": "company" },
+    { "name": "El Paso Electric", "kind": "company" },
+    { "name": "Christian Nagel", "kind": "person" },
+    { "name": "Matt Boms", "kind": "person" },
+    { "name": "Greg Abbott", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How will the PUCT's final transmission cost allocation rule treat large loads, and will it preserve a coincident peak signal strong enough to keep data centers flexible?",
+    "Is Rayburn's use of the Texas Energy Fund a replicable model or a special case of a vertically integrated co-op?",
+    "How much are coincident peak transmission savings worth per home battery, and how does that change if allocation moves to 12CP?",
+    "Can DERs actually defer substation or transmission investment when organic growth is this fast?",
+    "How much supply should large loads be required to bring without damaging private investment in an energy-only market?",
+    "What will ERCOT's Batch Zero process show about how much of the data center queue is real?"
+  ]
+}

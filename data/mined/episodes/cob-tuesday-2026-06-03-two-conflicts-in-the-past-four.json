@@ -1,0 +1,541 @@
+{
+  "episode_id": "cob-tuesday-2026-06-03-two-conflicts-in-the-past-four",
+  "one_liner": "Excelerate's CEO argues supply shocks are turning LNG import from floating-terminal rental into bundled, index-matched delivery of molecule plus infrastructure on 5 to 10 year terms.",
+  "summary": "Steven Kobos frames Excelerate's history around shale, which removed the US import market it was founded to serve and pushed the company to open new ones. The first was Kuwait, where importing LNG to burn and exporting fuel oil earned about $20 million a cargo, a logic he still calls a spark-spread play. He then explains why floating terminals work: regasification is a large tea kettle, a bigger ship can replace a smaller one, and yard-built quality avoids onshore EPC risk in places without skilled labor. Brazil keeps terminals nearly idle as drought insurance, while Iraq has gas turbines starved for fuel and takes a five-year integrated deal. Kobos predicts downstream regas will copy the liquefaction market's journey toward one bundled offer, and targets 10 million tons a year integrated by 2030. He says Russia's invasion would spark enough FIDs that Excelerate need not own liquefaction, and that about 80% of new FID offtake now sits with portfolio players. Those players will sell 5 to 10 years even when lenders demand 20 years from them, which leaves Excelerate the middle. Buyers learned in 2022 that spot optimization fails when Europe outbids them, so they moved to long-term pricing, and the Hormuz conflict adds a choice between geographic diversification and cheaper Brent-linked supply with destination limits. Excelerate buys and sells on one index, so it earns a predictable infrastructure uplift. Finland's estimated 2.5 billion euro loss avoided in one cold event shows how buyers price security. Kobos expects Hormuz to reopen because all parties' economics align, with no lasting shock to LNG. All of this comes from a CEO with a direct commercial stake.",
+  "why_it_matters": "It shows the demand side of the US LNG buildout: who actually takes the volumes, on what tenor and index, and why short-tenor buyers can coexist with 20-year liquefaction financing. For US gas followers, it says the destination market for new US supply depends on import infrastructure, on bundled offers and on buyers' post-2022 preference for long-term pricing, with the Hormuz disruption of 2026 raising interest in US cargoes. The claims come from one interested party as of June 2026, and several figures are unaudited or transcribed unreliably.",
+  "signal": 3,
+  "pillars": ["natural-gas", "reliability-resilience", "project-finance-development"],
+  "guests": [
+    { "name": "Steven Kobos", "role": "President and CEO", "org": "Excelerate Energy" }
+  ],
+  "sections": [
+    { "at": "00:01:16", "title": "Market open: Hormuz, inventories and IPOs", "summary": "Bradley ties crude's roughly $6 move to fading hopes of an Iran deal, warns about low global inventories with 9 million barrels a day offline, and flags the INNIO IPO as a read on distributed generation sentiment." },
+    { "at": "00:06:10", "title": "Fleet scale and company origins", "summary": "Kobos describes the 1.2 Bcf/d Acadia, the fleet's 55 million tons of throughput against 428 million tons of global LNG, and how shale ended the US import thesis and pushed Excelerate to Kuwait." },
+    { "at": "00:10:45", "title": "Why floating beats onshore", "summary": "Floating terminals scale by swapping ships, avoid building in remote sites, and connect simply. Kobos calls one a 900-foot tea kettle, and argues the moat is a 99.9% uptime record, because sovereign power depends on it." },
+    { "at": "00:16:16", "title": "Brazil as drought insurance", "summary": "A hydro-heavy system holds rarely used terminals against droughts every five years or so, which is why a reliquefaction unit that cuts boil-off makes that insurance cheaper." },
+    { "at": "00:17:50", "title": "Gulf imports: Kuwait and Iraq", "summary": "Kuwait still imports 6 million tons a year on a fuel-oil arbitrage, other Gulf buyers want redundancy, and Iraq has starved gas turbines. Iraq signed a five-year deal after building a pipeline before any contract existed." },
+    { "at": "00:21:34", "title": "Integrating molecule and infrastructure", "summary": "Kobos argues regas will move to a bundled model as liquefaction did, already done in Bangladesh and Jamaica and planned for Iraq, and targets 10 million tons a year integrated by 2030." },
+    { "at": "00:23:57", "title": "LNG market history and who holds offtake", "summary": "Shale, Fukushima and Russia-Ukraine each set off supply waves. Offtake moved from end users to portfolio players, and Excelerate chose not to own liquefaction equity because it expected plentiful LNG." },
+    { "at": "00:28:39", "title": "Argentina and Vaca Muerta", "summary": "The Parana River terminal serves winter demand and supplies pressure in summer, and Kobos expects Argentine LNG to load into it eventually as Vaca Muerta exports develop." },
+    { "at": "00:31:22", "title": "Market entry: decline curves and anchor tenants", "summary": "Declining gas economies already have pipelines and plants, while new gas markets need an anchor customer. Excelerate goes downstream only as far as needed to create demand in a market it believes in." },
+    { "at": "00:34:56", "title": "Pricing, security and buyer behavior", "summary": "Post-2022 buyers moved to long-term pricing, and US cabinet officials now actively promote US LNG. Provenance matters less than access, and Excelerate buys and sells on the same index to earn only an infrastructure uplift." },
+    { "at": "00:43:18", "title": "Competition, contract tenor and energy security", "summary": "Kobos welcomes more upstream spending because affordable LNG opens markets, reports recontracting at higher rates, places Excelerate between long liquefaction and shorter buyer terms, and cites Finland's Balticconnector episode." },
+    { "at": "00:50:39", "title": "Hormuz outlook", "summary": "After visiting staff and customers in the Gulf, Kobos says the strait will reopen because economic incentives align, and he expects no long-term LNG shock given North Field and US additions." }
+  ],
+  "claims": [
+    {
+      "text": "Excelerate's newest FSRU, the Acadia launched in March 2026 at Hyundai in Korea, has a peak regasification throughput of 1.2 Bcf/d, which Kobos describes as the largest such unit in the world.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:06:10",
+      "quote": "its throughput capacity is 1.2 BCF a day",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Excelerate says its floating terminals carry about 55 million tons of annual throughput capacity, set against 428 million tons of LNG traded globally in 2025. That is capacity beside volume traded, not a market share.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:06:10",
+      "quote": "have about 55 million tons of, uh, of annual throughput through them",
+      "concepts": ["Liquefied Natural Gas", "Million Tonnes per Annum"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate was founded in 2003 to help supply a US natural gas deficit, like the original Sabine Pass-era import terminals, and shale removed that market, forcing the company to open new import markets abroad.",
+      "kind": "fact",
+      "speaker": "Steven Kobos",
+      "at": "00:08:31",
+      "quote": "shale eliminated US uh demand and made US supply inevitable",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Kuwait's original LNG import case was an arbitrage: import affordable LNG to burn for power and export the displaced fuel oil. Kobos puts the gain at about $20 million per cargo, as the Kuwaitis calculated it around 2007 to 2008.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:08:31",
+      "quote": "they'd make about 20 million bucks a cargo",
+      "concepts": ["Liquefied Natural Gas", "Spark Spread"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kuwait still imports about 6 million tons of LNG a year nearly 20 years after starting, with cargoes arriving even during the 2026 conflict, and the decision still turns on the relative value of fuel oil and LNG.",
+      "kind": "fact",
+      "speaker": "Steven Kobos",
+      "at": "00:17:50",
+      "quote": "it continues to be a spark spread type play there",
+      "concepts": ["Spark Spread", "Liquefied Natural Gas", "2026 Iran War"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A floating import terminal scales by replacing the vessel with a larger one, whereas an onshore terminal that proves too small, such as Poland's, needs new tanks to be built.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:10:45",
+      "quote": "If it were a floating asset, you would just float in a bigger one.",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos argues that floating regas moves construction into shipyards with strong quality control and avoids EPC risk at remote sites. The terminal sits a few kilometers offshore and feeds shore through a subsea pipeline, or sits in a place like 40 km up the Parana River where onshore build at scale would be impractical.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:12:00",
+      "quote": "you're not going to mobilize talent to some mangrove swamp",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Physically, an FSRU applies heat to liquid LNG to vaporize it, and the ship's manifold connects to the customer's main pipeline, so Kobos concedes the technology barrier is low and places the barrier in track record and operations.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:13:00",
+      "quote": "basically a 900-ft long plus tea kettle",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "Excelerate claims 99.9% uptime on its FSRUs and treats that record as its moat, because sovereign customers will not risk capital-city power on an unproven operator.",
+      "kind": "opinion",
+      "speaker": "Steven Kobos",
+      "at": "00:14:01",
+      "quote": "We have 99.9% uptime on them",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Brazil, about 80% hydro and 10% solar and wind by Kobos's figures, faces a drought roughly every five years, so its floating terminals sit largely unused by design as drought insurance. A reliquefaction unit added for Petrobras cuts boil-off, which lowers the cost of holding that insurance.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:16:16",
+      "quote": "trying to ensure that that insurance against drought is as affordable as possible",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos sees Iraq as the type of market Excelerate wants most: installed gas turbines without fuel and a severe electricity deficit, which he describes as no reliable power in Baghdad for 22 years.",
+      "kind": "opinion",
+      "speaker": "Steven Kobos",
+      "at": "00:19:09",
+      "quote": "a heck of a lot of them installed that are starved for gas",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate's Iraq deal runs 5 years, but Kobos expects it to last far longer, as Kuwait's did, moving from shortage relief to displacing liquid fuels in the power mix.",
+      "kind": "forecast",
+      "speaker": "Steven Kobos",
+      "at": "00:20:33",
+      "quote": "My own guess is it will be far more like Kuwait",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos predicts that downstream regas will shift from capacity-only service, where customers bring their own molecule, toward a bundled delivered offer of LNG plus infrastructure, on the analogy of US liquefaction. He says Excelerate does this in Bangladesh and Jamaica and plans it for Iraq. His description of which liquefaction model won is unclear in the transcript.",
+      "kind": "forecast",
+      "speaker": "Steven Kobos",
+      "at": "00:21:34",
+      "quote": "downstream LNG and regas inevitably is going to make the same journey that liquefaction did",
+      "concepts": ["Liquefied Natural Gas", "Sale and Purchase Agreement", "Tolling Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Iraq's decision to build a roughly 40 km pipe from the terminal site to its main line before any contract existed moved the project to the top of Excelerate's list, because customer-funded enabling works prove seriousness. Kobos says both 40 km and 40 miles on air.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:22:46",
+      "quote": "before we even have a deal, then I know they're serious",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate rejected investor calls in 2022 to buy equity liquefaction because it expected Russia's invasion to set off enough FIDs to make LNG plentiful and affordable, so it would not need to carry EPC risk on liquefaction.",
+      "kind": "opinion",
+      "speaker": "Steven Kobos",
+      "at": "00:24:59",
+      "quote": "I assure you there's going to be plenty of LNG",
+      "concepts": ["Final Investment Decision", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos estimates that about 80% of offtake behind recent LNG FIDs goes to portfolio players and about 20% to end users, reversing the end-user dominance of the 1980s and 1990s and of the roughly 160 million ton market of 2006.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:26:00",
+      "quote": "I'd say 80% are portfolio players of one stripe or another",
+      "concepts": ["Final Investment Decision", "Sale and Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate says that in a normal year its terminals in Pakistan and Bangladesh regasify more than 10% of Ras Laffan's output, showing how much demand two newly opened markets can absorb.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:26:00",
+      "quote": "we regasify over 10% of Ras Laffan in any normal year",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Argentina's FSRU is used in winter to inject gas near Buenos Aires, and on a few summer days as what Kobos calls synthetic compression, because regasifying LNG off the vessel delivers gas at high pressure into the system.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:29:57",
+      "quote": "using it for kind of synthetic compression on their system",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate says it supplies 1.1 Bcf/d of Bangladesh's 3.1 Bcf/d gas capacity, while domestic production fell by a little over 1 Bcf/d in the same period, so imports only kept the country level. The transcript says since 2008 and also 8 years, so the start date is likely misheard or misspoken.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:31:22",
+      "quote": "their domestic production has fallen a little over a BCF a day",
+      "concepts": ["Production Decline Rate", "Liquefied Natural Gas"],
+      "confidence": "low"
+    },
+    {
+      "text": "Excelerate's entry logic differs by market type: declining gas economies already have pipelines and power plants, while new gas markets need an anchor tenant, so Excelerate goes further downstream to build that pull-through demand, and does so only where it believes in the fundamentals.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:32:38",
+      "quote": "You need an anchor tenant who's going to create that pull-through demand",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos reads Israel's decade of FSRU imports as a way to build gas offtake ahead of Tamar and Leviathan, since large domestic supply cannot start without existing demand for it.",
+      "kind": "opinion",
+      "speaker": "Steven Kobos",
+      "at": "00:32:38",
+      "quote": "you can't just turn that valve suddenly",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Before Russia-Ukraine, import-market energy ministers tried to optimize spot purchases. After Europe outbid them in 2022 and they fell back on furnace oil, they moved a far higher share to long-term priced LNG, which Kobos says is affordable while supply shocks are not.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:34:56",
+      "quote": "moving far higher percentage of long-term priced LNG",
+      "concepts": ["Sale and Purchase Agreement", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos frames the post-Hormuz choice for buyers as geographic diversification versus security from a favorable Brent-linked price that comes with destination restrictions, and he reports more interest in US LNG than before the conflict.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:36:17",
+      "quote": "which came with destination restrictions",
+      "concepts": ["Destination Flexibility", "Brent Crude Oil", "Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Excelerate buys and sells LNG on the same index for each customer, leaving it with a predictable infrastructure margin: Henry Hub into Jamaica, TTF on one contract, JKM into Iraq and Brent on another.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:41:10",
+      "quote": "Iraq will be buy JKM, sell JKM",
+      "concepts": ["Henry Hub", "Title Transfer Facility", "Japan Korea Marker", "Brent Crude Oil"],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-term US offtakers often optimize their contracts rather than lift for home delivery, delivering into Europe and buying in JKM markets. Kobos says the value is the certainty that the physical volumes are available if needed.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:41:10",
+      "quote": "if you need those physical volumes that you have contracted, you know you've got them",
+      "concepts": ["Destination Flexibility", "Sale and Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos argues that more upstream spending would not hurt LNG imports because the US is the only market that has destroyed LNG demand through its own production, and he does not expect that to repeat elsewhere.",
+      "kind": "opinion",
+      "speaker": "Steven Kobos",
+      "at": "00:44:22",
+      "quote": "There's only one market that has destroyed demand for LNG",
+      "concepts": ["Liquefied Natural Gas", "Demand Destruction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Since its 2022 IPO, Excelerate says it has recontracted four existing charters and is close to a fifth, all at significant uplift, which it attributes to a tight FSRU supply and demand balance. The Argentine vessel is locked on a 2-year evergreen at a rate Kobos considers too low.",
+      "kind": "fact",
+      "speaker": "Steven Kobos",
+      "at": "00:44:22",
+      "quote": "coming up on five of our existing contracts at significant uplift",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos says portfolio players will sell 5 to 10 year supply downstream even when liquefaction lenders required them to sign 20-year offtake, which creates a middle tenor where Excelerate can sit between upstream financing terms and downstream buyers.",
+      "kind": "mechanism",
+      "speaker": "Steven Kobos",
+      "at": "00:45:50",
+      "quote": "these portfolio guys are going to be willing to supply you with 5 or 10 years",
+      "concepts": ["Sale and Purchase Agreement", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the Balticconnector pipeline from Estonia was cut, Excelerate was Finland's only gas supply from October 2023 to May 2024. Kobos relays a Finnish government study estimating a 2.5 billion euro economic loss avoided in one polar-vortex event, as a way to value energy security.",
+      "kind": "number",
+      "speaker": "Steven Kobos",
+      "at": "00:46:58",
+      "quote": "they calculated the economy would have suffered a 2.5 billion euro loss",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kobos expects Hormuz to reopen because a naval blockade and no oil flow align all parties' economic incentives, and he sees it as a matter of timing rather than outcome, with the formality of any arrangement still undecided as of June 2026.",
+      "kind": "forecast",
+      "speaker": "Steven Kobos",
+      "at": "00:51:43",
+      "quote": "it will reopen because everyone has aligned economic interests",
+      "concepts": ["Strait of Hormuz Closure", "2026 Iran War"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early June 2026, Michael Bradley said about 9 million barrels a day remained off the market and that Exxon and Chevron executives were warning of dangerously low global inventories heading into summer.",
+      "kind": "fact",
+      "speaker": "Michael Bradley",
+      "at": "00:02:36",
+      "quote": "you still have 9 million barrels a day off the markets",
+      "concepts": ["Oil Supply Shock", "Strait of Hormuz Closure"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "WTI crude price after a roughly $6 rise", "value": "94", "unit": "$/bbl", "as_of": "2026-06-02", "region": "US", "speaker": "Michael Bradley", "at": "00:01:16" },
+    { "metric": "US 10-year bond yield", "value": "about 4.5", "unit": "%", "as_of": "2026-06-02", "region": "US", "speaker": "Michael Bradley", "at": "00:01:16" },
+    { "metric": "Oil supply off the market", "value": "9", "unit": "million b/d", "as_of": "2026-06-02", "region": "Global", "speaker": "Michael Bradley", "at": "00:02:36" },
+    { "metric": "INNIO Holdings planned IPO raise on a $20 billion valuation", "value": "2", "unit": "$ billion", "as_of": "2026-06", "region": null, "speaker": "Michael Bradley", "at": "00:03:59" },
+    { "metric": "Excelerate FSRU fleet size", "value": "12", "unit": "vessels", "as_of": "2026-06", "region": "Global", "speaker": "Maynard Holt", "at": "00:00:12" },
+    { "metric": "Acadia FSRU peak throughput capacity", "value": "1.2", "unit": "Bcf/d", "as_of": "2026-06", "region": "Global", "speaker": "Steven Kobos", "at": "00:06:10" },
+    { "metric": "Excelerate downstream floating terminal throughput", "value": "about 55", "unit": "million tons per year", "as_of": "2026-06", "region": "Global", "speaker": "Steven Kobos", "at": "00:06:10" },
+    { "metric": "Global LNG volume last year", "value": "428", "unit": "million tons", "as_of": "2025", "region": "Global", "speaker": "Steven Kobos", "at": "00:06:10" },
+    { "metric": "Kuwait fuel-oil-for-LNG gain per cargo", "value": "about 20", "unit": "$ million per cargo", "as_of": "2008", "region": "Kuwait", "speaker": "Steven Kobos", "at": "00:08:31" },
+    { "metric": "Excelerate stated FSRU uptime", "value": "99.9", "unit": "%", "as_of": "2026-06", "region": "Global", "speaker": "Steven Kobos", "at": "00:14:01" },
+    { "metric": "Brazil power mix, hydroelectric share", "value": "80", "unit": "%", "as_of": "2026-06", "region": "Brazil", "speaker": "Steven Kobos", "at": "00:16:16" },
+    { "metric": "Brazil power mix, solar and wind share", "value": "10", "unit": "%", "as_of": "2026-06", "region": "Brazil", "speaker": "Steven Kobos", "at": "00:16:16" },
+    { "metric": "Kuwait LNG imports", "value": "6", "unit": "million tons per year", "as_of": "2026-06", "region": "Kuwait", "speaker": "Steven Kobos", "at": "00:17:50" },
+    { "metric": "Kuwait supply from Shell, mostly assumed from Ras Laffan", "value": "about 3", "unit": "million tons per year", "as_of": "2026-06", "region": "Kuwait", "speaker": "Steven Kobos", "at": "00:19:09" },
+    { "metric": "Excelerate Iraq contract length", "value": "5", "unit": "years", "as_of": "2026-06", "region": "Iraq", "speaker": "Steven Kobos", "at": "00:20:33" },
+    { "metric": "Iraq pipe linking terminal location to main line", "value": "40", "unit": "km (also said as 40 miles)", "as_of": "2025", "region": "Iraq", "speaker": "Steven Kobos", "at": "00:22:46" },
+    { "metric": "Global LNG market size", "value": "about 160", "unit": "million tons", "as_of": "2006", "region": "Global", "speaker": "Steven Kobos", "at": "00:26:00" },
+    { "metric": "Portfolio player share of recent FID offtake", "value": "about 80", "unit": "%", "as_of": "2026-06", "region": "Global", "speaker": "Steven Kobos", "at": "00:26:00" },
+    { "metric": "Ras Laffan output regasified by Excelerate in Pakistan and Bangladesh", "value": "over 10", "unit": "%", "as_of": "2026-06", "region": "Pakistan, Bangladesh", "speaker": "Steven Kobos", "at": "00:26:00" },
+    { "metric": "Excelerate integrated LNG volume target", "value": "10", "unit": "million tons per year", "as_of": "2030", "region": "Global", "speaker": "Steven Kobos", "at": "00:27:35" },
+    { "metric": "Excelerate supply to Bangladesh", "value": "1.1", "unit": "Bcf/d", "as_of": "2026-06", "region": "Bangladesh", "speaker": "Steven Kobos", "at": "00:31:22" },
+    { "metric": "Bangladesh gas capacity", "value": "3.1", "unit": "Bcf/d", "as_of": "2026-06", "region": "Bangladesh", "speaker": "Steven Kobos", "at": "00:31:22" },
+    { "metric": "Excelerate contracts recontracted since IPO, with a fifth pending", "value": "4", "unit": "contracts", "as_of": "2026-06", "region": "Global", "speaker": "Steven Kobos", "at": "00:44:22" },
+    { "metric": "Estimated Finnish economic loss avoided in one cold event", "value": "2.5", "unit": "billion euros", "as_of": "2024", "region": "Finland", "speaker": "Steven Kobos", "at": "00:46:58" }
+  ],
+  "mental_models": [
+    {
+      "name": "FSRU as a tea kettle",
+      "explanation": "Regasification adds heat to a liquid, so the physical barrier is low. The advantage lies in reliability record, siting and contracting, not the technology.",
+      "speaker": "Steven Kobos",
+      "at": "00:13:00"
+    },
+    {
+      "name": "Import terminal as drought insurance",
+      "explanation": "In a hydro system, a rarely used LNG terminal is an insurance policy against dry years, so idle time is designed in and the job is to lower its holding cost, such as by cutting boil-off.",
+      "speaker": "Steven Kobos",
+      "at": "00:16:16"
+    },
+    {
+      "name": "Fuel swap arbitrage",
+      "explanation": "An oil producer that burns fuel oil for power can import LNG for the power plant and sell the fuel oil abroad. Margin depends on the spread between LNG and fuel oil, so the coals-to-Newcastle trade works even in gas-rich regions.",
+      "speaker": "Steven Kobos",
+      "at": "00:17:50"
+    },
+    {
+      "name": "Anchor tenant for a new gas market",
+      "explanation": "Like a strip mall, a new gas market needs one large customer to create pull-through demand before gas infrastructure pays, so the importer may need to build that demand itself.",
+      "speaker": "Steven Kobos",
+      "at": "00:32:38"
+    },
+    {
+      "name": "Running in place on a decline curve",
+      "explanation": "When imports only replace falling domestic production, a country's gas use stays flat even as import dependence rises. The existing pipelines and plants make such markets easy entry points.",
+      "speaker": "Steven Kobos",
+      "at": "00:31:22"
+    },
+    {
+      "name": "Same-index pass-through",
+      "explanation": "Buying and selling on one index removes price basis from the supply leg, leaving the margin as an infrastructure uplift. The intermediary carries delivery rather than market risk.",
+      "speaker": "Steven Kobos",
+      "at": "00:40:08"
+    },
+    {
+      "name": "Value of avoided outage as the price of security",
+      "explanation": "For a security-driven buyer, the benchmark is not the LNG price plus a fee but the economic loss avoided in a disruption, as with Finland's estimate of a 2.5 billion euro hit.",
+      "speaker": "Steven Kobos",
+      "at": "00:46:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Excelerate will reach about 5 million tons a year of integrated LNG volume in 2027.",
+      "speaker": "Steven Kobos",
+      "at": "00:27:35",
+      "quote": "we're going to hit that kind of already uh next year",
+      "deadline": "2027"
+    },
+    {
+      "text": "Excelerate could integrate 10 million tons a year of LNG with its infrastructure by 2030.",
+      "speaker": "Steven Kobos",
+      "at": "00:27:35",
+      "quote": "integrating 10 million tons a year by 2030",
+      "deadline": "2030"
+    },
+    {
+      "text": "Excelerate's Argentine FSRU could stay in place for another 10 years, supported by Buenos Aires's position and Bolivia's unreliability.",
+      "speaker": "Steven Kobos",
+      "at": "00:29:57",
+      "quote": "we could easily be there 10 years",
+      "deadline": "2036"
+    },
+    {
+      "text": "Argentine LNG from Vaca Muerta will eventually be loaded into Excelerate's Parana River import terminal.",
+      "speaker": "Steven Kobos",
+      "at": "00:29:57",
+      "quote": "we will start loading some Argentinian LNG into it",
+      "deadline": null
+    },
+    {
+      "text": "Excelerate will have an Africa project within 10 years.",
+      "speaker": "Steven Kobos",
+      "at": "00:47:59",
+      "quote": "I'm sure we'll be in Africa in the next 10 years",
+      "deadline": "2036"
+    },
+    {
+      "text": "Anyone holding Ras Laffan volumes will compete hard to supply Excelerate's Iraq project as an intra-basin delivery.",
+      "speaker": "Steven Kobos",
+      "at": "00:19:09",
+      "quote": "there will be intense competition to help us with the supply for Iraq",
+      "deadline": null
+    },
+    {
+      "text": "Oil prices will rise if no deal to reopen Hormuz arrives within about three to five weeks of early June 2026.",
+      "speaker": "Michael Bradley",
+      "at": "00:02:36",
+      "quote": "If we don't have a deal here in the next three four five weeks",
+      "deadline": "2026-07"
+    },
+    {
+      "text": "Hormuz reopens and normal flows return, with North Field expansion further along than expected and US volumes arriving, so LNG sees no long-term shock.",
+      "speaker": "Steven Kobos",
+      "at": "00:53:10",
+      "quote": "I don't look for any type of long-term shock to the system",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Owning liquefaction equity",
+      "position": "An integrated LNG importer need not own liquefaction, because post-invasion FIDs would make LNG plentiful and affordable.",
+      "against": "Investors in 2022 who said Excelerate needed equity liquefaction to integrate.",
+      "speaker": "Steven Kobos",
+      "at": "00:24:59"
+    },
+    {
+      "topic": "LNG provenance and low-impact cargo demand",
+      "position": "Access to energy comes first, and tracking provenance is hard when cargoes change owners many times at sea.",
+      "against": "The buyer trend of asking for the source and emissions of each cargo, raised by Maynard Holt and associated by Kobos with European buyers from 2027.",
+      "speaker": "Steven Kobos",
+      "at": "00:40:08"
+    },
+    {
+      "topic": "Whether more LNG capacity is good for the industry",
+      "position": "Taking every possible FID helps because affordable LNG opens markets and beats coal over the long term.",
+      "against": "Houston industry colleagues who, by Kobos's account, are annoyed by his preference for cheap LNG.",
+      "speaker": "Steven Kobos",
+      "at": "00:43:18"
+    },
+    {
+      "topic": "Upstream discoveries as a threat to LNG imports",
+      "position": "New exploration will not displace imports, because the US is a one-off and more supply makes LNG more affordable.",
+      "against": "Michael Bradley's question whether discoveries in places like Vietnam could reduce the need for Excelerate's service.",
+      "speaker": "Steven Kobos",
+      "at": "00:44:22"
+    }
+  ],
+  "concepts": [
+    "Liquefied Natural Gas",
+    "Final Investment Decision",
+    "Sale and Purchase Agreement",
+    "Destination Flexibility",
+    "Tolling Agreement",
+    "Million Tonnes per Annum",
+    "Spark Spread",
+    "Henry Hub",
+    "Title Transfer Facility",
+    "Japan Korea Marker",
+    "Brent Crude Oil",
+    "Production Decline Rate",
+    "Demand Destruction",
+    "Strait of Hormuz Closure",
+    "2026 Iran War",
+    "Oil Supply Shock"
+  ],
+  "new_concepts": [
+    {
+      "name": "Floating Storage and Regasification Unit",
+      "definition": "A ship that stores LNG and vaporizes it into a pipeline, serving as a floating import terminal that can be moved or swapped for a larger vessel.",
+      "aliases": ["FSRU", "floating LNG import terminal", "floating regas terminal"]
+    },
+    {
+      "name": "Integrated LNG Delivery",
+      "definition": "A bundled import offer that combines the LNG supply with regasification infrastructure under one contract, in place of a capacity-only terminal service.",
+      "aliases": ["bundled LNG and regas", "integrated molecule plus infrastructure"]
+    },
+    {
+      "name": "LNG Portfolio Player",
+      "definition": "A company that holds LNG offtake from several sources and resells it to end users on varied terms, rather than consuming the gas itself.",
+      "aliases": ["portfolio LNG seller", "LNG aggregator"]
+    },
+    {
+      "name": "LNG Boil-Off",
+      "definition": "LNG that vaporizes in a tank because of heat ingress, a holding cost that reliquefaction units reduce.",
+      "aliases": ["boil-off gas", "BOG"]
+    },
+    {
+      "name": "LNG-for-Fuel-Oil Swap",
+      "definition": "An oil producer's trade of importing LNG for power generation so that the displaced fuel oil can be exported at a profit.",
+      "aliases": ["fuel oil displacement by LNG"]
+    }
+  ],
+  "entities": [
+    { "name": "Excelerate Energy", "kind": "company" },
+    { "name": "Steven Kobos", "kind": "person" },
+    { "name": "George Kaiser", "kind": "person" },
+    { "name": "Deborah Byers", "kind": "person" },
+    { "name": "Hyundai", "kind": "company" },
+    { "name": "Kuwait Petroleum Corporation", "kind": "company" },
+    { "name": "Kuwait National Petroleum Company", "kind": "company" },
+    { "name": "Petrobras", "kind": "company" },
+    { "name": "YPF", "kind": "company" },
+    { "name": "Shell", "kind": "company" },
+    { "name": "Ras Laffan", "kind": "market" },
+    { "name": "Doug Burgum", "kind": "person" },
+    { "name": "Chris Wright", "kind": "person" },
+    { "name": "Ben Black", "kind": "person" },
+    { "name": "US International Development Finance Corporation", "kind": "agency" },
+    { "name": "INNIO Holdings", "kind": "company" },
+    { "name": "Balticconnector Pipeline Cut", "kind": "event" },
+    { "name": "Russia's Invasion of Ukraine", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Finnish government study of the cost of a cold-weather event without LNG", "author": "Government of Finland", "at": "00:46:58" },
+    { "kind": "other", "title": "India Energy Week remarks on air conditioning power demand", "author": "Dr. Sultan of UAE", "at": "00:43:18" },
+    { "kind": "other", "title": "The lucky billion framing", "author": "Arjun Murti", "at": "00:47:59" }
+  ],
+  "open_questions": [
+    "Will post-Hormuz buyers choose geographic diversification through US LNG or cheaper Brent-linked Gulf supply with destination restrictions?",
+    "Will regas really consolidate on a bundled delivered model, or will buyers keep separating infrastructure from supply?",
+    "What is the all-in regas uplift over the LNG price? Holt asked for the quick math, and Kobos did not give a figure.",
+    "Can a 5 to 10 year intermediary stay viable if portfolio players can sell directly to the same buyers?",
+    "When a buyer's alternative is an onshore terminal, how does floating compare on cost? Kobos gave no numbers."
+  ]
+}

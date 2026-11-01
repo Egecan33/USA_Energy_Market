@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import fcntl
 import json
 import os
 import tempfile
@@ -81,11 +82,16 @@ def read_jsonl_dicts(path: Path) -> list[dict]:
 
 
 def append_jsonl(path: Path, record: BaseModel | dict) -> None:
-    """Append one record. Suits run logs, where a lost final line is harmless."""
+    """Append one record. Suits run logs, where a lost final line is harmless.
+
+    The lock lasts until the file closes, which flushes the line first, so threads and processes
+    sharing a log cannot interleave however long a line runs.
+    """
     path.parent.mkdir(parents=True, exist_ok=True)
     if isinstance(record, BaseModel):
         line = record.model_dump_json()
     else:
         line = json.dumps(record, ensure_ascii=False, default=str)
     with path.open("a", encoding="utf-8") as stream:
+        fcntl.flock(stream, fcntl.LOCK_EX)
         stream.write(line + "\n")

@@ -117,6 +117,7 @@
       normal,
       curtailed,
       hits: hitMonths.length,
+      cutBites: curtailed.some((mw, i) => mw < normal[i]),
       cp,
       rates,
       bills,
@@ -328,7 +329,8 @@
 
       api.text((v, r) => {
         if (r.hits === 0) return 'Hiçbir zirvede kesinti yok, üç fatura da normal halinde.';
-        if (r.bills.four.saving === 0) return 'Kesinti seviyesi seçilen aylardaki yükün üstünde. Yük değişmiyor, tasarruf yok.';
+        if (!r.cutBites) return 'Kesinti seviyesi seçilen aylardaki yükün üstünde. Yük değişmiyor, tasarruf yok.';
+        if (v.rate === 0) return 'Tarife sıfır, yük düşse de üç fatura sıfır kalıyor.';
         return `Kesinti 4CP faturasını yılda ${dollars(r.bills.four.saving)} düşürüyor, 12CP faturasını ${dollars(r.bills.twelve.saving)}. `
           + `Sayılan bir aralıkta 1 MW, 4CP'de ${dollars(r.perInterval.four)}, 12CP'de ${dollars(r.perInterval.twelve)} eder.`;
       });

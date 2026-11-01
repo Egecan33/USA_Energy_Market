@@ -42,18 +42,28 @@ def run(
     prefetch: Annotated[
         int, typer.Option(min=1, help="Downloads to keep ahead of the engine.")
     ] = 3,
+    shard: Annotated[
+        asr.Shard | None,
+        typer.Option(
+            parser=asr.Shard.parse,
+            metavar="I/N",
+            help="Take the selection positions where position % N == I. Run one process per I.",
+        ),
+    ] = None,
 ) -> None:
     """Transcribe selected episodes that have no transcript. Safe to kill and rerun."""
     paths = get_paths()
+    share = shard or asr.WHOLE_QUEUE
     try:
         summary = asr.run_queue(
             asr.ENGINES[engine.value](),
-            asr.load_queue(paths, show),
+            asr.load_queue(paths, show, share),
             paths,
             prefetch,
             keep_audio,
             limit=limit,
             report=typer.echo,
+            shard=share,
         )
     except (asr.AsrLocked, asr.EngineUnavailable) as error:
         typer.echo(f"asr: {error}", err=True)

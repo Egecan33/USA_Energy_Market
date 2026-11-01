@@ -10,7 +10,6 @@ is tried again, after everything new, until it has lasted long enough to count a
 from __future__ import annotations
 
 import json
-import threading
 from collections import Counter
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -21,6 +20,7 @@ from types import ModuleType
 import httpx
 
 from kb.config import Paths
+from kb.corrections import correct_transcript, load_corrections
 from kb.http import is_transient
 from kb.io import append_jsonl, read_jsonl_dicts, read_model
 from kb.models import Episode, Show, Transcript
@@ -37,8 +37,6 @@ UNREADABLE = "unreadable"
 GIVE_UP_AFTER_ERROR_DAYS = 3
 
 Attempt = tuple[str, str]
-
-_log_lock = threading.Lock()
 
 
 @dataclass
@@ -166,12 +164,11 @@ def _log(paths: Paths, episode: Episode, tier: str, outcome: str, reason: str) -
         "reason": reason,
         "at": datetime.now(UTC).isoformat(timespec="seconds"),
     }
-    with _log_lock:
-        append_jsonl(paths.manifests / MANIFEST_FILE, record)
+    append_jsonl(paths.manifests / MANIFEST_FILE, record)
 
 
-def _save(paths: Paths, episode: Episode, tier: str, found: Found) -> Result:
-    transcript = Transcript(
+def _save(context: TierContext, episode: Episode, tier: str, found: Found) -> Result:
+    found_transcript = Transcript(
         episode_id=episode.id,
         source=TIERS[tier].SOURCE,
         engine=found.engine,
@@ -179,8 +176,9 @@ def _save(paths: Paths, episode: Episode, tier: str, found: Found) -> Result:
         fetched_at=datetime.now(UTC),
         segments=found.segments,
     )
-    save_transcript(paths, episode, transcript)
-    _log(paths, episode, tier, "ok", f"{transcript.word_count} words")
+    transcript = correct_transcript(found_transcript, context.corrections)
+    save_transcript(context.paths, episode, transcript)
+    _log(context.paths, episode, tier, "ok", f"{transcript.word_count} words")
     return Result(episode, source=transcript.source, words=transcript.word_count)
 
 
@@ -198,7 +196,7 @@ def _run_job(context: TierContext, job: Job) -> Result:
     for tier in job.tiers:
         try:
             found = TIERS[tier].fetch(context, job.episode, job.show)
-            return _save(context.paths, job.episode, tier, found)
+            return _save(context, job.episode, tier, found)
         except TierFailed as failure:
             outcome, reason = ("error" if failure.transient else "failed"), failure.reason
         except Exception as error:
@@ -221,7 +219,8 @@ def run_jobs(
     Workers call `report` themselves, so a job that finishes during an interrupted run's
     shutdown is still counted.
     """
-    context = TierContext(client=client, paths=paths, refresh=retry)
+    corrections = load_corrections(paths)
+    context = TierContext(client=client, paths=paths, refresh=retry, corrections=corrections)
 
     def work(job: Job) -> None:
         report(_run_job(context, job))

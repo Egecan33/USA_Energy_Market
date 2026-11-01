@@ -1,0 +1,486 @@
+{
+  "episode_id": "energy-markets-podcast-2026-09-15-s5e8-microgrid-maven-elisa-wood-discusses",
+  "one_liner": "Elisa Wood argues distributed energy will reshape monopoly utilities from the bottom up, through customers defecting to microgrids, VPPs and community solar, because regulatory reform cannot beat utility lobbying.",
+  "summary": "Bryan Lee asks where the microgrids have gone. Elisa Wood says the market has split. Data centers that cannot get grid connections are building very large on-site systems, while commercial, industrial and community projects seem to have slowed, though she stresses that this is anecdotal because 2025 figures are not out. She gives three reasons: no major hurricane has hit population centers this year, high interest rates make projects hard to pencil, and virtual power plants and community solar compete for the same attention. Lee then asks whether the utility model blocks microgrids, and Wood agrees: utilities earn a return on large assets, not on microgrids, and distributed energy takes their business. Exceptions such as California's microgrid law are largely wildfire driven. Competitive retail states are easier ground, but utilities mostly retreated from competitive ventures. The pair then look for scale outside the investor-owned model. Wood describes Keith Taylor's proposed federation of cooperatives, and Lee pitches a parallel municipal utility that would skip buying the wires, use tax-free bonds to fund rooftop solar and batteries, and bid aggregated demand response into PJM. After a history of Wellinghoff at FERC, the Federal Power Act divide, Enron and the Inflation Reduction Act backlash, Lee laments that customer-empowering competition has no champion. Wood answers that technology is the champion: rising bills and multiplying distributed resources are eroding the utilities' hold even with tax credits gone. Because utilities out-lobby everyone at the commissions, she expects change to come from customers leaving, with Montgomery County and Ann Arbor as the templates, and municipalities becoming central if vehicles and the grid merge.",
+  "why_it_matters": "The episode separates two microgrid markets that headline capacity figures would blend: data center on-site power and resilience-driven commercial and community projects. It also gives a practitioner's list of what stalls the second market (storm timing, interest rates, supply chain, utility incentives) and a testable thesis that customer defection, not rate-case reform, will force utility change. Both speakers are advocates of distributed energy and competition, Lee is a former FERC and Exelon staffer, and the evidence is largely anecdotal, so the thesis needs checking against data.",
+  "signal": 3,
+  "pillars": ["storage-flexibility", "retail-affordability", "regulation-institutions", "utilities-finance", "reliability-resilience"],
+  "guests": [
+    { "name": "Elisa Wood", "role": "Founder and editor", "org": "Energy Changemakers" }
+  ],
+  "sections": [
+    { "at": "p0006", "title": "The microgrid market splits in two", "summary": "Wood recalls growth from about 400-500 MW in 2019 to roughly double by 2023-24, then separates a booming data center segment from a slower commercial, industrial and community segment, and lists storms, interest rates and competing options as the reasons." },
+    { "at": "p0011", "title": "Utility incentives and retail structure", "summary": "Lee's 172 kW condominium solar project leads to the question of whether rate-of-return regulation blocks microgrids. Wood says yes, notes California's wildfire-driven exception, and says competitive retail states are easier. They recount how utilities retreated from competitive ventures such as Exelon's and Southern's." },
+    { "at": "p0022", "title": "Cooperative federations and parallel municipal utilities", "summary": "Wood describes Keith Taylor's model of federated energy cooperatives selling DERs across territories. Lee proposes a parallel municipal utility financed with tax-free bonds that aggregates demand response for PJM, and Wood points to Ann Arbor's sustainable energy utility." },
+    { "at": "p0031", "title": "Federal politics from Wellinghoff to the IRA backlash", "summary": "Lee credits Jon Wellinghoff with breaking down the wholesale-retail barrier set by the Federal Power Act. Wood relays John Berger's view that the Inflation Reduction Act made distributed energy a political lightning rod." },
+    { "at": "p0039", "title": "Power returns to public attention", "summary": "They contrast the quiet period of flat demand and flat prices after 2003 with today's public attention, driven by data centers and rising bills, and Wood calls this a chance for the industry to educate customers." },
+    { "at": "p0050", "title": "Technology as the champion of competition", "summary": "Lee says competition lost its champion when Enron collapsed. Wood counters that distributed technology delivered the competition retail suppliers did not, and that developers fear interest rates and supply chain more than the loss of tax credits." },
+    { "at": "p0058", "title": "Bottom-up change through communities", "summary": "Wood argues for multiplying Montgomery Counties and Ann Arbors because regulators cannot be out-lobbied. Lee adds the Insull history of municipal utilities fighting investor-owned ones, and Wood sees municipalities central to any merger of vehicles and the grid." }
+  ],
+  "claims": [
+    {
+      "text": "Wood recalls US microgrid development running at about 400-500 MW in 2019 and doubling by about 2023-24, figures she gave from memory and without a named source.",
+      "kind": "number",
+      "speaker": "Elisa Wood",
+      "at": "p0007",
+      "quote": "I want to say like 400-500 megawatts",
+      "concepts": ["Microgrid"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of 2026 the US microgrid market has split: data center on-site systems are booming while commercial, industrial and community microgrids appear to have slowed, a view Wood calls anecdotal because 2025 numbers are not yet published.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0007",
+      "quote": "this is anecdotal because we don't have the numbers yet",
+      "concepts": ["Microgrid", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center microgrids can reach hundreds of megawatts, and some in the industry prefer the term on-site generation because the projects are too large to call micro.",
+      "kind": "fact",
+      "speaker": "Elisa Wood",
+      "at": "p0007",
+      "quote": "Some people are using the term on-site generation because they feel embarrassed to say micro",
+      "concepts": ["Microgrid", "Behind-the-Meter Generation", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are turning to self-built microgrids because they have trouble getting grid connections.",
+      "kind": "mechanism",
+      "speaker": "Elisa Wood",
+      "at": "p0008",
+      "quote": "Data centers are having trouble getting grid connections, so they're turning to, to microgrids instead",
+      "concepts": ["Microgrid", "Data Center", "Behind-the-Meter Generation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand for resilience microgrids follows disasters: buyers fund them after a long outage hits, so a year with no major hurricane in population centers depresses interest. Wood dates the modern microgrid phase to Superstorm Sandy in 2012, with projects emerging around 2014.",
+      "kind": "mechanism",
+      "speaker": "Elisa Wood",
+      "at": "p0008",
+      "quote": "that's when you start to see microgrid interest kick into gear",
+      "concepts": ["Microgrid", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High interest rates are a major brake on commercial and community microgrids because they make the project economics harder to pencil.",
+      "kind": "mechanism",
+      "speaker": "Elisa Wood",
+      "at": "p0009",
+      "quote": "it gets tougher to pencil projects when interest rates are high",
+      "concepts": ["Microgrid"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microgrids compete with virtual power plants and community solar for innovation budgets. Those options do not offer the same resilience, but many buyers want sustainability or local energy, which they can get by other means.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0009",
+      "quote": "You don't get the same resilience you'll get from a microgrid",
+      "concepts": ["Microgrid", "Virtual Power Plant", "Community Solar", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-connected rooftop solar does not keep a building powered during a grid outage, which Wood says many customers still do not understand, and which is the resilience gap microgrids fill.",
+      "kind": "fact",
+      "speaker": "Elisa Wood",
+      "at": "p0009",
+      "quote": "if you put solar panels on a roof, and it's grid connected, you will lose the power",
+      "concepts": ["Behind-the-Meter Solar", "Microgrid", "Grid Resilience"],
+      "confidence": "high"
+    },
+    {
+      "text": "A 172 kW rooftop solar array on a Silver Spring, Maryland condominium was funded with Montgomery County Green Bank help, but adding batteries did not pencil out, according to the condominium board president, Bryan Lee.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0011",
+      "quote": "We put a 172-kilowatt solar array on the roof",
+      "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rate-of-return utilities earn on large capital projects and typically not on microgrids, so the regulatory incentive, not utility character, is what steers them away from small distributed assets.",
+      "kind": "mechanism",
+      "speaker": "Elisa Wood",
+      "at": "p0012",
+      "quote": "They get a return on big things. They do not typically get a return on building a microgrid.",
+      "concepts": ["Cost-of-Service Regulation", "Rate Base", "Microgrid", "Investor-Owned Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "California's microgrid law is a controversial exception that lets utilities build microgrids, and the projects are largely wildfire driven and sited where more transmission is unwanted.",
+      "kind": "fact",
+      "speaker": "Elisa Wood",
+      "at": "p0014",
+      "quote": "they're building them in places where you don't want to put more transmission",
+      "concepts": ["Microgrid", "Pacific Gas and Electric"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microgrids, solar and other distributed energy take sales from utilities, so Wood expects distributed energy to remain a fight until utility regulation is modified, though not an impossible one.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0016",
+      "quote": "microgrids are stealing business from them",
+      "concepts": ["Distributed Energy Resource", "Microgrid", "Investor-Owned Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed energy is easier to develop in states with competitive retail markets, and Wood places most activity in the Northeast, Texas and California.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0018",
+      "quote": "it's definitely easier if there's a competitive retail market",
+      "concepts": ["Retail Choice", "Distributed Energy Resource", "Microgrid"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Exelon's nuclear fleet earned large margins while expensive gas set the wholesale price, and cheap fracked gas cut that market away. Lee, a former Exelon employee, says the company then separated Constellation and went back to regulated rate-of-return business.",
+      "kind": "mechanism",
+      "speaker": "Bryan Lee",
+      "at": "p0019",
+      "quote": "they were making money hand over fist when gas was setting the price in the marketplace",
+      "concepts": ["Cost-of-Service Regulation", "Exelon", "Constellation Energy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "UC Davis professor Keith Taylor proposes that energy cooperatives federate to sell DERs and microgrids across service territories where regulation allows, which Wood says could approach investor-owned utility scale, while admitting the coordination is unresolved.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0022",
+      "quote": "that creates a scale that can almost rival the investor-owned utilities",
+      "concepts": ["Electric Cooperative", "Distributed Energy Resource", "Microgrid"],
+      "confidence": "low"
+    },
+    {
+      "text": "Lee proposes a parallel municipal utility that leaves the incumbent's wires alone, finances customer rooftop solar and batteries with tax-free municipal bonds, aggregates them into demand response for PJM, and repays the bonds from market revenue. He gives no worked economics.",
+      "kind": "mechanism",
+      "speaker": "Bryan Lee",
+      "at": "p0024",
+      "quote": "finance the development of rooftop solar and battery storage through tax-free municipal bonds",
+      "concepts": ["Parallel Municipal Utility", "Municipalization", "Demand Response", "Virtual Power Plant", "PJM Interconnection"],
+      "confidence": "low"
+    },
+    {
+      "text": "Lee states that PJM demand response participation has a one megawatt entry point. He offers no source, so the threshold should be checked against PJM rules.",
+      "kind": "number",
+      "speaker": "Bryan Lee",
+      "at": "p0024",
+      "quote": "which is a one megawatt entry point",
+      "concepts": ["Demand Response", "PJM Interconnection"],
+      "confidence": "low"
+    },
+    {
+      "text": "Lee credits FERC Commissioner Jon Wellinghoff, appointed as the Obama administration began, with breaking down the barrier between retail and wholesale markets, despite insiders saying distributed resources were not FERC jurisdictional.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0031",
+      "quote": "breaking down the barrier between the retail market and the wholesale market",
+      "concepts": ["Federal-State Jurisdictional Divide", "Demand Response", "Federal Energy Regulatory Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lee argues the 1930s Federal Power Act drew a wholesale-retail line that made sense then but makes no sense today.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0031",
+      "quote": "it created an artificial barrier between the wholesale market",
+      "concepts": ["Federal Power Act", "Federal-State Jurisdictional Divide"],
+      "confidence": "medium"
+    },
+    {
+      "text": "John Berger, a solar company CEO (the transcript spells the company Sonova), told Wood he wishes the Inflation Reduction Act money had never come, because tying renewables and distributed energy to Biden made them a target under Trump. This is a second-hand report of an interested party's view.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0039",
+      "quote": "it made us like a lightning rod",
+      "concepts": ["Inflation Reduction Act", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After 2003, cheap fracked gas brought US electricity a long stretch of flat demand and flat prices, and with Pat Wood's regional restructuring push ended by Joe Kelliher, federal power policy went quiet.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0042",
+      "quote": "flat demand and flat prices",
+      "concepts": ["Federal Energy Regulatory Commission", "Joseph Kelliher"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Public attention to electric power in 2026 is the highest Wood has seen, driven by data center power use and especially rising bills, which she sees as a brief opening for the industry to educate customers.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0047",
+      "quote": "their electric bills are going up, and so they're really paying attention",
+      "concepts": ["Energy Affordability", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enron's collapse and its role in the California crisis cast a pall over competitive markets, and Lee says the Exelon-formed Compete Coalition only protected wholesale profits, leaving customer-empowering competition without a champion.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0048",
+      "quote": "it put a whole pall over competitive markets",
+      "concepts": ["California Electricity Crisis", "Retail Choice"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The competition originally expected from retail suppliers arrived instead through customer technology: rooftop solar, home batteries, commercial microgrids, virtual power plants and community solar.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0051",
+      "quote": "So the competition came. I think it just came through new technology",
+      "concepts": ["Distributed Energy Resource", "Retail Choice", "Virtual Power Plant", "Community Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood reports that distributed energy companies say they can build business models without the tax credits Trump removed, and that their bigger worries are interest rates and getting equipment through the supply chain.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0052",
+      "quote": "We we can figure out business models without the tax credits",
+      "concepts": ["Distributed Energy Resource", "Behind-the-Meter Solar"],
+      "confidence": "low"
+    },
+    {
+      "text": "Lee describes the value of aggregated home batteries as daily arbitrage: charge at night when power is cheap and sell back to the grid at a premium, alongside bidding demand response.",
+      "kind": "mechanism",
+      "speaker": "Bryan Lee",
+      "at": "p0053",
+      "quote": "charging the batteries at night when electricity is really cheap",
+      "concepts": ["Energy Arbitrage", "Behind-the-Meter Storage", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montgomery County, Maryland built microgrids without waiting for its utility, including at its correctional facility, bus depots and an animal shelter, which Wood treats as the template for bottom-up change.",
+      "kind": "fact",
+      "speaker": "Elisa Wood",
+      "at": "p0058",
+      "quote": "they didn't wait around for the utility",
+      "concepts": ["Microgrid", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood argues regulatory reform is a losing route because utilities have the lobbyists and the money to influence regulators and no other party can match them, so change must come from customers choosing alternatives and shrinking the utility's customer base.",
+      "kind": "opinion",
+      "speaker": "Elisa Wood",
+      "at": "p0058",
+      "quote": "That's really hard because they have the lobbyists",
+      "concepts": ["Public Utility Commission", "Investor-Owned Utility", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "According to Lee, Montgomery County paid consultants to evaluate buying its utility's system and backed off once it saw the cost of the wires, which is why he prefers a parallel municipal utility to municipalization.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0064",
+      "quote": "then they saw how much it costs to buy the wires",
+      "concepts": ["Municipalization", "Parallel Municipal Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lee, citing a Samuel Insull biography, says the first electric utilities were largely municipal and built to run electric transportation, and that Insull created the precursor to the Edison Electric Institute to unite investor-owned utilities against them.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0066",
+      "quote": "the first electric utilities were largely municipal utilities",
+      "concepts": ["Public Power Utility", "Investor-Owned Utility", "Edison Electric Institute"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If autonomous vehicles become municipal fleets that plug in when the grid needs power, planning for the merged transport and power systems would fall largely on municipalities.",
+      "kind": "forecast",
+      "speaker": "Elisa Wood",
+      "at": "p0067",
+      "quote": "that puts a lot of onus on municipalities",
+      "concepts": ["Vehicle-to-Grid", "Electric Vehicle Charging Load"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "US microgrid capacity developed, as recalled by Wood", "value": "400-500", "unit": "MW", "as_of": "2019", "region": "US", "speaker": "Elisa Wood", "at": "p0007" },
+    { "metric": "Growth in microgrid development by about 2023-24 relative to 2019, as recalled by Wood", "value": "about 2x", "unit": "multiple", "as_of": "2024", "region": "US", "speaker": "Elisa Wood", "at": "p0007" },
+    { "metric": "Condominium rooftop solar array, funded with Montgomery County Green Bank help", "value": "172", "unit": "kW", "as_of": null, "region": "Silver Spring, Maryland", "speaker": "Bryan Lee", "at": "p0011" },
+    { "metric": "PJM demand response entry point, as stated by Lee and unverified", "value": "1", "unit": "MW", "as_of": "2026", "region": "PJM", "speaker": "Bryan Lee", "at": "p0024" },
+    { "metric": "Exelon share price when Lee joined", "value": "90", "unit": "USD/share", "as_of": "2007", "region": "US", "speaker": "Bryan Lee", "at": "p0019" },
+    { "metric": "Chevy Volt battery range, per Lee", "value": "about 50", "unit": "miles", "as_of": "2026", "region": "US", "speaker": "Bryan Lee", "at": "p0068" },
+    { "metric": "Share of Lee's driving done on electricity", "value": "95", "unit": "percent", "as_of": "2026", "region": "US", "speaker": "Bryan Lee", "at": "p0068" },
+    { "metric": "Gasoline price, per Lee", "value": "more than 4", "unit": "USD/gallon", "as_of": "2026", "region": "US", "speaker": "Bryan Lee", "at": "p0068" },
+    { "metric": "Diesel price, per Lee", "value": "upwards of 6", "unit": "USD/gallon", "as_of": "2026", "region": "US", "speaker": "Bryan Lee", "at": "p0068" }
+  ],
+  "mental_models": [
+    {
+      "name": "Follow the carnage",
+      "explanation": "Resilience spending is reactive, so microgrid demand tracks disasters more than steady economics. Read a slow year after a quiet storm season as a timing effect, and expect interest to rise after a long outage in a population center.",
+      "speaker": "Elisa Wood",
+      "at": "p0008"
+    },
+    {
+      "name": "Two microgrid markets",
+      "explanation": "Treat data center on-site power and commercial or community resilience microgrids as separate markets. The first is driven by grid connection delays at hundreds of megawatts, the second by outages, interest rates and sustainability goals, so one headline number hides opposite trends.",
+      "speaker": "Elisa Wood",
+      "at": "p0007"
+    },
+    {
+      "name": "Bottom-up utility change",
+      "explanation": "When an incumbent cannot be out-lobbied at the regulator, pressure comes from below: multiply local projects and customer alternatives until the lost customer base forces the utility or its regulator to change.",
+      "speaker": "Elisa Wood",
+      "at": "p0058"
+    },
+    {
+      "name": "Parallel municipal utility",
+      "explanation": "Instead of buying the wires, a city builds a parallel utility of customer-sited solar and batteries financed by tax-free bonds, then earns market revenue from aggregated demand response and battery arbitrage. It separates public ownership of flexibility from the capital cost of acquiring the distribution system.",
+      "speaker": "Bryan Lee",
+      "at": "p0053"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Commercial and industrial microgrid installations will recover from their current slowdown.",
+      "speaker": "Elisa Wood",
+      "at": "p0051",
+      "quote": "even though it's not a real hot year for them. It's going to come back",
+      "deadline": null
+    },
+    {
+      "text": "Competition to utilities from distributed technologies such as VPPs, community solar and microgrids will keep growing.",
+      "speaker": "Elisa Wood",
+      "at": "p0051",
+      "quote": "I think that's only going to grow",
+      "deadline": null
+    },
+    {
+      "text": "Change in utility regulation will come mainly from customers choosing alternatives and shrinking the utility customer base, not from reform efforts at the agencies.",
+      "speaker": "Elisa Wood",
+      "at": "p0059",
+      "quote": "forcing the utility to change",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who champions customer-empowering competition",
+      "position": "Technology is the champion, since distributed resources now compete with utilities directly.",
+      "against": "Bryan Lee's view that since Enron's fall no champion exists for customer-empowering competition.",
+      "speaker": "Elisa Wood",
+      "at": "p0051"
+    },
+    {
+      "topic": "Route to utility reform",
+      "position": "Multiply local projects and customer defection, because regulators cannot be out-lobbied.",
+      "against": "The strategy of advocates who go to the regulators to change the rules directly.",
+      "speaker": "Elisa Wood",
+      "at": "p0058"
+    },
+    {
+      "topic": "Municipalization versus a parallel utility",
+      "position": "Build a municipal utility alongside the wires and do not buy them, since acquisition cost stops cities.",
+      "against": "The conventional municipalization route of buying the incumbent's system, as Montgomery County studied.",
+      "speaker": "Bryan Lee",
+      "at": "p0024"
+    },
+    {
+      "topic": "Value of the Inflation Reduction Act to distributed energy",
+      "position": "John Berger, relayed by Wood, wishes the IRA money had never come, since it made the sector a political target.",
+      "against": "The mainstream clean energy view that the IRA's incentives were a net gain for the sector.",
+      "speaker": "Elisa Wood",
+      "at": "p0039"
+    },
+    {
+      "topic": "Whether demand response and solar belonged at FERC",
+      "position": "Wellinghoff was right to push them and changed the paradigm.",
+      "against": "FERC insiders of the Obama era who whispered that he was nuts and that this was not FERC jurisdictional.",
+      "speaker": "Bryan Lee",
+      "at": "p0031"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Grid Resilience",
+    "Cost-of-Service Regulation",
+    "Rate Base",
+    "Investor-Owned Utility",
+    "Public Power Utility",
+    "Electric Cooperative",
+    "Municipalization",
+    "Retail Choice",
+    "Federal-State Jurisdictional Divide",
+    "Energy Arbitrage",
+    "Energy Affordability",
+    "Electric Vehicle Charging Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local set of generation, storage and load that can run connected to the grid or islanded from it, ranging from a single facility to data center systems of hundreds of megawatts.",
+      "aliases": ["microgrids"]
+    },
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project whose output is subscribed by multiple customers who receive bill credits, without panels on their own premises and without outage resilience.",
+      "aliases": ["shared solar"]
+    },
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Using plugged-in electric vehicle batteries to supply power or services to the grid, as well as to drive.",
+      "aliases": ["V2G"]
+    },
+    {
+      "name": "Parallel Municipal Utility",
+      "definition": "A proposed city-run utility that does not buy the incumbent's wires but finances customer solar and batteries with municipal bonds and earns from aggregated demand response and arbitrage.",
+      "aliases": ["parallel municipal"]
+    },
+    {
+      "name": "Sustainable Energy Utility",
+      "definition": "A city-run program offering solar and related energy services alongside the incumbent utility, as Ann Arbor has done.",
+      "aliases": ["SEU"]
+    }
+  ],
+  "entities": [
+    { "name": "Elisa Wood", "kind": "person" },
+    { "name": "Bryan Lee", "kind": "person" },
+    { "name": "Energy Changemakers", "kind": "organization" },
+    { "name": "Microgrid Knowledge", "kind": "organization" },
+    { "name": "Montgomery County Green Bank", "kind": "organization" },
+    { "name": "Keith Taylor", "kind": "person" },
+    { "name": "Jon Wellinghoff", "kind": "person" },
+    { "name": "Joseph Kelliher", "kind": "person" },
+    { "name": "Pat Wood", "kind": "person" },
+    { "name": "Samuel Insull", "kind": "person" },
+    { "name": "John Berger", "kind": "person" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Exelon", "kind": "company" },
+    { "name": "Constellation Energy", "kind": "company" },
+    { "name": "Enron", "kind": "company" },
+    { "name": "Mirant", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Pacific Gas and Electric", "kind": "company" },
+    { "name": "Edison Electric Institute", "kind": "organization" },
+    { "name": "Compete Coalition", "kind": "organization" },
+    { "name": "Federal Power Act", "kind": "law" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "Superstorm Sandy", "kind": "event" },
+    { "name": "California Electricity Crisis", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "book", "title": "Biography of Samuel Insull (title not given on air)", "author": null, "at": "p0066" },
+    { "kind": "other", "title": "Leonard Hyman column on municipal utilities (title not given on air)", "author": "Leonard Hyman", "at": "p0024" },
+    { "kind": "other", "title": "Keith Taylor's work on federated energy cooperatives", "author": "Keith Taylor", "at": "p0022" },
+    { "kind": "podcast", "title": "Energy Changemakers interview with John Berger", "author": "Elisa Wood", "at": "p0037" },
+    { "kind": "podcast", "title": "The Energy Markets Podcast interview with Jon Wellinghoff", "author": "Bryan Lee", "at": "p0032" }
+  ],
+  "open_questions": [
+    "How much of reported microgrid growth is data center on-site power, and what do 2025 figures show for the commercial and community segment?",
+    "Can a parallel municipal utility earn enough from demand response and arbitrage to repay its bonds, given that no worked economics are offered?",
+    "How would a national federation of cooperatives be coordinated, and where would regulation let it sell into other service territories?",
+    "Can distributed energy pencil without tax credits at current interest rates, or is that optimism from interested parties?",
+    "Will customer defection at the margin actually force regulatory change, or will costs shift onto remaining ratepayers first?"
+  ]
+}

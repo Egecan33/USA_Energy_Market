@@ -1,0 +1,689 @@
+{
+  "episode_id": "columbia-energy-exchange-2026-06-30-doug-arent-and-robin-millican-on",
+  "one_liner": "US electricity price rises are regional and driven mainly by fuel, wires and equipment costs rather than load growth; data centers raise bills only where supply is constrained and cost allocation is left unfixed.",
+  "summary": "Doug Arent and Robin Millican, presenting Center on Global Energy Policy reports built heavily on Lawrence Berkeley National Lab and Brattle work, argue that the affordability problem is not one national story. Prices tracked inflation for two decades, but between 2019 and 2025 prices fell in real terms in 23 states and rose in 27, with wildfire costs driving California, fuel volatility the Northeast and capacity market dynamics PJM. Load growth does not stand out as a national driver. Fuel comes first, because gas turbines set wholesale prices, followed by distribution and transmission spending on aging assets, storm recovery and sharply higher equipment costs. Load growth can even cut prices where it spreads a fixed capital base over more sales, as in Nebraska, North Dakota and New Mexico, but it is inflationary where new supply costs more than today's average, as anticipated in PJM. What is new is speed and concentration: data centers want power in one to two years, against five years in queues and ten for transmission, and single sites can reach gigawatts and swing violently. Both guests doubt the forecasts, since financial commitments have cut expected demand by a third. Cross-subsidization is a legitimate concern, and large load tariffs with take-or-pay terms can address it, while the voluntary Ratepayer Protection Pledge is non-binding. FERC's show-cause orders are praised as a tailored path that avoids a one-size-fits-all rulemaking. Texas is the process model: paid entry to the queue, batch studies and priority for controllable load. The remedies come in three groups: squeeze the existing grid, reform utility incentives, cost allocation and queues, and manage long-term risk such as wildfire. Average grid utilization near 40% shows the room available.",
+  "why_it_matters": "It gives a usable diagnostic for any state's rate increase: separate fuel pass-through, wires capex, storm and wildfire costs, and capacity prices before blaming load. It also sets the test for whether a large load lowers or raises bills, which is whether incremental supply cost sits above or below the current average and whether the tariff assigns the incremental grid cost. The figures trace to LBNL and Brattle, but the guests are presenting their own reports, and several numbers are spoken on air without a stated source.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions",
+    "transmission-interconnection",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Doug Arent",
+      "role": "Global fellow, Center on Global Energy Policy; emeritus executive director, Foundation for the National Laboratory of the Rockies",
+      "org": "Center on Global Energy Policy, Columbia University"
+    },
+    {
+      "name": "Robin Millican",
+      "role": "Directs research programs and strategic partnerships; formerly head of strategic initiatives and integration at Breakthrough Energy",
+      "org": "Center on Global Energy Policy, Columbia University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:15",
+      "title": "A regional problem, not a national one",
+      "summary": "Prices tracked inflation for 20 years, but 43 states saw increases from 2024 to 2025. Real prices split 23 down and 27 up over 2019 to 2025, with different drivers by region. Data center forecasts run from about 100 GW to 400 GW and deserve skepticism."
+    },
+    {
+      "at": "00:00:33",
+      "title": "When load growth lowers or raises prices",
+      "summary": "Load spread over a fixed capital base lowers average cost where there is spare generation and transmission. Where load requires new generation with marginal cost above average cost, as anticipated in PJM, it is inflationary."
+    },
+    {
+      "at": "00:00:39",
+      "title": "What is different now: speed and concentration",
+      "summary": "Data centers want power in one to two years while queues take five and transmission ten. Single campuses rival small states in scale, and AI training loads swing hundreds of megawatts within seconds."
+    },
+    {
+      "at": "00:00:45",
+      "title": "What is actually driving bills",
+      "summary": "Fuel price passed through gas-set wholesale prices is first, then distribution and transmission costs from aging assets, storm and wildfire recovery, and equipment inflation. Rate-of-return regulation rewards building, so regulators must test prudence."
+    },
+    {
+      "at": "00:00:59",
+      "title": "Utility planning for very large loads",
+      "summary": "More than 1,200 proposed data centers, some above 5 GW, form a regulatory sandbox at state level. A single large load is also a reliability contingency, much like a generator trip. Flexibility cuts peak stress, not average consumption."
+    },
+    {
+      "at": "00:01:09",
+      "title": "Cross-subsidization, the pledge and large load tariffs",
+      "summary": "Socialized grid costs suited diffuse growth but not concentrated billion-dollar loads. PJM's data center transmission spending shows the dispute. The hyperscaler pledge is non-binding, and large load tariffs are the way to make it real."
+    },
+    {
+      "at": "00:01:33",
+      "title": "Politics and household burden",
+      "summary": "Politics has run ahead of the evidence because of broader anxieties. Electricity burden is flat on average but above 5% for about a third of households, and residential prices have risen faster than other classes."
+    },
+    {
+      "at": "00:01:39",
+      "title": "FERC's show-cause orders",
+      "summary": "FERC asked the RTOs and ISOs to justify their tariffs or propose changes instead of issuing a rulemaking, avoiding state jurisdiction fights. Interregional transmission is expected to be the hardest cost causation case."
+    },
+    {
+      "at": "00:01:49",
+      "title": "State models and the Texas process",
+      "summary": "No state stands out on performance-based ratemaking. Texas stands out on process: a per-megawatt payment to enter the queue, proof of readiness, batch studies and faster connection for controllable loads."
+    },
+    {
+      "at": "00:02:01",
+      "title": "Federal transmission tools",
+      "summary": "FERC lacks plenary siting authority for transmission. Backstop siting exists but has never worked in practice because of its multi-step process, and long lines lack off-ramps for host communities."
+    },
+    {
+      "at": "00:02:15",
+      "title": "Three buckets of solutions and utilization",
+      "summary": "Near term, optimize the existing grid. Medium term, reform incentives, cost allocation, queues and siting. Long term, manage risk such as wildfire. Low utilization of the grid, gas fleet and peakers shows the remaining headroom."
+    },
+    {
+      "at": "00:02:31",
+      "title": "Misconceptions to drop",
+      "summary": "Millican rejects the monolithic view and the idea that demand is itself the problem, noting hyperscaler balance sheets can underwrite long-term investment. Arent argues electricity is an underappreciated enabler of quality of life."
+    }
+  ],
+  "claims": [
+    {
+      "text": "From 2019 to 2025, electricity prices fell in real terms in 23 US states and rose in 27, according to the LBNL and Brattle analysis, so national averages hide where the pain is concentrated.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:21",
+      "quote": "you had 23 states that saw price declines in real terms, meaning adjusting for inflation, while 27 states saw increases",
+      "concepts": ["Real Electricity Price", "Energy Affordability", "Average Retail Price"],
+      "confidence": "high"
+    },
+    {
+      "text": "The regional drivers of US price increases differ: wildfire costs in California, fuel volatility from natural gas in the Northeast, and capacity market dynamics in PJM.",
+      "kind": "fact",
+      "speaker": "Robin Millican",
+      "at": "00:00:21",
+      "quote": "wildfire costs in California really is a key driver. Fuel volatility in the Northeast, particularly natural gas prices and capacity market dynamics in the PJM interconnection",
+      "concepts": ["Energy Affordability", "Capacity Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Consumers in 43 US states saw electricity price increases from 2024 to 2025, after 20 years in which demand was flat and prices broadly tracked inflation.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:00:17",
+      "quote": "in 43 states, consumers saw electricity prices increase just last year, so from 2024 to 2025",
+      "concepts": ["Average Retail Price", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Early trials that attach financial commitments to proposed grid connections, in Texas, Illinois and a few other states, cut expected demand by a third from prospective demand, and data center forecasts should be treated skeptically.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:00:31",
+      "quote": "the \"expected demand\" is down by a third from the prospective demand",
+      "concepts": ["Speculative Load", "Load Interconnection Queue", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only about 75% of the generators in interconnection queues get built on average, according to Doug Arent; no source is given on air, so the figure should be checked before use.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:00:31",
+      "quote": "only on average about 75% of them get built",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "low"
+    },
+    {
+      "text": "Load growth lowers prices when it lands on a fixed capital base with spare generation and transmission, because the same costs spread over larger sales; Nebraska, North Dakota and New Mexico saw load growth with price decreases.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:00:35",
+      "quote": "adding more load growth to a fixed capital base spreads those costs over larger sales",
+      "concepts": ["Load Growth", "Fixed Cost Offset", "Regional Transmission Organization"],
+      "confidence": "high"
+    },
+    {
+      "text": "The sign of load growth's effect on rates depends on incremental versus average cost: in PJM and Virginia, anticipated load needs new generation whose marginal cost exceeds today's average cost, so it is expected to be inflationary.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:00:35",
+      "quote": "the anticipation has marginal costs greater than the average cost today and therefore it will be inflationary in that region",
+      "concepts": ["Load Growth", "Short-Run Marginal Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers want to build in one to two years, while interconnection queues can take five years and transmission lines take 10 years from proposal to energization, so the physical system cannot match speed to power.",
+      "kind": "fact",
+      "speaker": "Robin Millican",
+      "at": "00:00:41",
+      "quote": "transmission lines take 10 years to energize from the time that they're first proposed",
+      "concepts": ["Speed to Power", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta's proposed Hyperion cluster in Louisiana is 5 GW, comparable to the entire installed capacity of New Hampshire.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:41",
+      "quote": "Meta's proposed Hyperion cluster in Louisiana, that's five gigawatts, which is comparable to the scale of the state of New Hampshire",
+      "concepts": ["Hyperscale Data Center", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training loads can swing from 450 MW to 7 MW in 36 seconds, per the authors' literature review, creating an operational volatility the grid was not built to accommodate.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:41",
+      "quote": "AI training loads that can swing from 450 megawatts to seven megawatts in 36 seconds",
+      "concepts": ["Data Center", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth does not stand out as a national driver of retail price increases in the LBNL and Brattle work; the dominant driver is fuel, then distribution and transmission costs, then equipment inflation.",
+      "kind": "fact",
+      "speaker": "Doug Arent",
+      "at": "00:00:47",
+      "quote": "load growth does not stand out as a national driver of price increases",
+      "concepts": ["Load Growth", "Average Retail Price"],
+      "confidence": "high"
+    },
+    {
+      "text": "Fuel reaches retail bills because natural gas turbines set the wholesale price in most US electricity markets, so gas price moves reprice all electricity sold and pass through to customers.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:00:47",
+      "quote": "when natural gas prices fluctuate, they set the price for all electricity, which is sold and those price increases pass through to customers",
+      "concepts": ["Merit Order", "Fuel Adjustment Clause"],
+      "confidence": "high"
+    },
+    {
+      "text": "Wires costs are rising from upgrades to aged infrastructure, storm recovery and undergrounding, with wood pole costs up 50% and wire and cable costs up 150% since 2019.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:00:47",
+      "quote": "wood poles, those classic wood poles you see on your street, 50% increase since 2019 wires and cables 150% increase since 2019",
+      "concepts": ["Undergrounding", "Storm Cost Recovery"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flat demand made regulators reluctant to approve new infrastructure, so spending focused on maintaining assets rather than expanding them, and that was not necessarily underinvestment; much of the grid is now reaching the end of its life.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:00:53",
+      "quote": "the result wasn't necessarily under investment during that period of time",
+      "concepts": ["Investor-Owned Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 70% of US power transformers and about 70% of transmission lines are more than 25 years old, and 60% of circuit breakers are over 30 years old.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:53",
+      "quote": "roughly 70% of power transformers that are more than 25 years old. You have 60% of circuit breakers that are over 30 years old and about 70% of transmission lines are more than 25 years old",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Annual distribution capex rose about 160% from 2003 to 2023, to nearly $51 billion, or about 43% of investor-owned utility capital expenditure, mostly for replacing and hardening assets rather than adding capacity.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:00:53",
+      "quote": "annual distribution CapEx increased about 160% during that period of time",
+      "concepts": ["Investor-Owned Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Because investor-owned utilities earn a return on capital investment, the incentive is to build rather than to pursue efficiency, so regulators must scrutinize prudence and whether costs fall on the customers who benefit.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:00:53",
+      "quote": "the incentive in that situation to be specific is to build because that's how you make money rather than to do things like efficiency",
+      "concepts": ["Averch-Johnson Effect", "Rate Base", "Investor-Owned Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 1,200 data centers are proposed, totalling somewhere between 100 and 300 GW, against about 1,400 GW of total US generating capacity, which means potential new demand of about a third of the system.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:01:01",
+      "quote": "More than 1,200 of them are proposed at, as I said, somewhere between 100 and maybe 300 gigawatts of new demand",
+      "concepts": ["Data Center", "Speculative Load", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A single very large load is a reliability contingency as well as a service obligation, since losing it affects the grid in the same way as a single large generator tripping off.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:01:01",
+      "quote": "having a single load like that is effectively the same as having a single generator that might trip off",
+      "concepts": ["Large Load Loss Event", "Load Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center flexibility and controllable load programs reduce peak stress on the grid but do not necessarily reduce average electricity consumption.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:01:07",
+      "quote": "This will help reduce peak stress, not necessarily average electricity consumption",
+      "concepts": ["Flexible Data Center", "Load Flexibility", "Controllable Load Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "An estimated $4.3 billion of PJM transmission projects approved in 2024 were associated with data center load, with another $2.5 billion under consideration; who should pay is under active regulatory debate.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:01:11",
+      "quote": "an estimated $4.3 billion in transmission projects were approved in 2024 that were associated with data center load and then another 2.5 billion under consideration",
+      "concepts": ["Transmission Cost Allocation", "Cross-Subsidization", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Socializing grid costs made sense when load growth was diffuse, but where supply is constrained, exceptionally large loads should bear a greater share; where supply is available, traditional cost sharing is fine.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:01:11",
+      "quote": "places where supply is constrained and exceptionally large loads, in my opinion, probably should bear a greater share of that responsibility",
+      "concepts": ["Cost Causation", "Cross-Subsidization", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load tariffs address the risk that a utility invests and the demand never materializes, through take-or-pay contracts and upfront contributions; properly designed, they protect households and can reduce their bills.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:25",
+      "quote": "they do things like take or pay contracts, upfront contributions, et cetera",
+      "concepts": ["Large Load Tariff", "Stranded Cost", "Cross-Subsidization"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Ratepayer Protection Pledge by Amazon, Google, Meta, Microsoft, OpenAI and others is non-binding, and Arent treats it as a signal driven by the need for power and social license that must be backed by action.",
+      "kind": "opinion",
+      "speaker": "Doug Arent",
+      "at": "00:01:17",
+      "quote": "it's non-binding, but it is backed by a significant amount of goodwill",
+      "concepts": ["Ratepayer Protection Pledge", "Social License to Operate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers are a distinct load class: earlier industrial customers received lower-cost power to attract jobs, while hyperscale load has a greater ability and willingness to pay, so not all large loads should be treated alike.",
+      "kind": "opinion",
+      "speaker": "Doug Arent",
+      "at": "00:01:17",
+      "quote": "not all large loads are created equal",
+      "concepts": ["Hyperscale Data Center", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity burden is generally flat or falling on average, but it exceeds 5% of income for low-income households, which are about a third of US households, and residential prices have risen faster than commercial and industrial prices.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:01:33",
+      "quote": "electricity burdens are greater than 5% for low-income households and that's about a third of households around the country",
+      "concepts": ["Electricity Burden", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC chose show-cause orders asking each RTO and ISO to justify its tariff as just and reasonable or propose changes, instead of a rulemaking that could have forced a one-size-fits-all approach into state jurisdiction over retail tariffs.",
+      "kind": "fact",
+      "speaker": "Robin Millican",
+      "at": "00:01:43",
+      "quote": "FERC issued a series of show cause orders to the regional grid operators",
+      "concepts": ["Large Load Show-Cause Orders", "Section 206 Show-Cause Proceeding", "Just and Reasonable Standard"],
+      "confidence": "high"
+    },
+    {
+      "text": "Interregional transmission is the hardest cost causation case, because upgrades built for a data center benefit other customers over time; unlike a substation for one project, direct assignment needs something like the rebate structures RTOs have proposed.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:01:43",
+      "quote": "the RTO has proposed some kind of rebate structure to compensate those entities over time if costs are directly assigned",
+      "concepts": ["Cost Causation", "Transmission Cost Allocation", "Interregional Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "No US state stands out on performance-based ratemaking, which pays utilities for meeting goals rather than a return on capital and remains at an early, state-varied stage.",
+      "kind": "opinion",
+      "speaker": "Doug Arent",
+      "at": "00:01:51",
+      "quote": "I would call it no state really stands out",
+      "concepts": ["Performance-Based Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas filters its large load queue, reportedly three times the size of its whole system, by charging about $55,000 per MW to enter and requiring proof of financing and permitting; Arent flags that he is recalling the dollar figure from memory.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:01:51",
+      "quote": "you can pay money to get into the queue for interconnection, $55,000 a megawatt, if I remember the number correctly",
+      "concepts": ["Load Interconnection Queue", "Speculative Load"],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT is moving large load requests into a batch for joint reliability, generation and transmission analysis instead of slow sequential study, and customers must agree to be controllable to get higher in the queue.",
+      "kind": "mechanism",
+      "speaker": "Doug Arent",
+      "at": "00:01:51",
+      "quote": "to get speed to power faster, those customers have to agree that they can become controllable loads",
+      "concepts": ["Batch Study", "Controllable Load Resource", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Participants at a Texas round table told Arent the 300 GW or so of requests is not real, and that what is paid into the queue is incrementally tens of gigawatts per year; they do not fear price increases because they can build low-cost supply.",
+      "kind": "opinion",
+      "speaker": "Doug Arent",
+      "at": "00:01:51",
+      "quote": "that's incrementally tens of gigawatts going forward per year, which they think they can manage",
+      "concepts": ["Speculative Load", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Unlike for natural gas pipelines, FERC has no plenary siting authority for transmission under the Federal Power Act, so siting and permitting rest largely at state and local level.",
+      "kind": "fact",
+      "speaker": "Robin Millican",
+      "at": "00:02:03",
+      "quote": "the FERC, unlike with natural gas pipelines, does not have what's called plenary sighting authority for transmission lines",
+      "concepts": ["Backstop Siting Authority"],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-distance high-voltage lines differ from highways because off-ramps to local communities are expensive, so host communities bear the line without getting its cheap power, and lines get blocked and litigated.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:03",
+      "quote": "for long distance, high voltage transmission lines, it's actually quite expensive to build off ramps to local communities",
+      "concepts": ["Backstop Siting Authority"],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC backstop siting requires a DOE national transmission needs assessment, then corridor designation, then a developer proposal in a corridor that a state denies or fails to act on, and in practice it has never been used; removing the DOE steps would need legislation.",
+      "kind": "mechanism",
+      "speaker": "Robin Millican",
+      "at": "00:02:03",
+      "quote": "if a developer proposes a line in a corridor and a state either fails to act or denies that line, then FERC can step in",
+      "concepts": ["Backstop Siting Authority", "National Transmission Needs Study", "National Interest Electric Transmission Corridor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Industry estimates suggest about 260 GW of incremental load could be met on the existing grid with grid enhancing technologies such as dynamic line rating, plus reconductoring and demand flexibility.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:02:17",
+      "quote": "industry estimates are something on the order of 260 gigawatts of incremental load",
+      "concepts": ["Grid-Enhancing Technology", "Dynamic Line Rating", "Reconductoring", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PPL's dynamic line rating deployment reportedly reduced congestion by 65% and delivered $50 million in customer savings; the figures are the utility's own.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:02:17",
+      "quote": "they were able to reduce congestion by 65%, deliver $50 million in savings to customers",
+      "concepts": ["Dynamic Line Rating", "PPL Corporation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wildfire resilience investments add a 4 cents per kWh surcharge to California bills, against a national average electricity price of about 18 to 19 cents per kWh.",
+      "kind": "number",
+      "speaker": "Robin Millican",
+      "at": "00:02:17",
+      "quote": "Wildfire resilience investments added four cents per kilowatt hour surcharge to California ratepayers bills",
+      "concepts": ["Undergrounding", "Average Retail Price"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Average US grid utilization is around 40%, partly because of reliability rules that do not fully account for modern ability to reroute power, so more use of existing assets lowers rates by spreading capital already spent.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:02:27",
+      "quote": "the average grid utilization in the United States is around 40%",
+      "concepts": ["Grid Utilization Metric", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-connected natural gas turbines average about 50% utilization, up from 35 to 40% years ago, and peaker plants run only 1 or 2% of the year.",
+      "kind": "number",
+      "speaker": "Doug Arent",
+      "at": "00:02:27",
+      "quote": "the average utilization of most natural gas turbines that are connected to the grid is around 50%",
+      "concepts": ["Capacity Factor", "Peaking Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand is not a problem in itself if supply can rise to meet it, and hyperscaler balance sheets could underwrite long-term investment in transmission, geothermal and advanced nuclear; when supply is constrained, however, new demand can raise costs.",
+      "kind": "opinion",
+      "speaker": "Robin Millican",
+      "at": "00:02:33",
+      "quote": "these hyperscalers have massive balance sheets and they can underwrite really important long-term investments",
+      "concepts": ["Hyperscale Data Center", "Load Growth"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "States with higher electricity prices year on year", "value": "43", "unit": "states", "as_of": "2025", "region": "US", "speaker": "Doug Arent", "at": "00:00:17" },
+    { "metric": "States with real electricity price declines, 2019 to 2025", "value": "23", "unit": "states", "as_of": "2025", "region": "US", "speaker": "Robin Millican", "at": "00:00:21" },
+    { "metric": "States with real electricity price increases, 2019 to 2025", "value": "27", "unit": "states", "as_of": "2025", "region": "US", "speaker": "Robin Millican", "at": "00:00:21" },
+    { "metric": "Range of data center growth estimates", "value": "about 100 to 300-400", "unit": "GW", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:00:25" },
+    { "metric": "Data center share of overall load growth, as quoted by others", "value": "about 50", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:00:25" },
+    { "metric": "Reduction in expected demand after financial commitment requirements", "value": "about one third", "unit": null, "as_of": "2026-06", "region": "Texas, Illinois and a few other states", "speaker": "Doug Arent", "at": "00:00:31" },
+    { "metric": "Share of queued generators that get built", "value": "about 75", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:00:31" },
+    { "metric": "Data center developer build timeline", "value": "1 to 2", "unit": "years", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:41" },
+    { "metric": "Time for projects to clear the interconnection queue", "value": "up to 5", "unit": "years", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:41" },
+    { "metric": "Transmission line time from proposal to energization", "value": "10", "unit": "years", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:41" },
+    { "metric": "Meta Hyperion proposed cluster size", "value": "5", "unit": "GW", "as_of": "2026-06", "region": "Louisiana", "speaker": "Robin Millican", "at": "00:00:41" },
+    { "metric": "AI training load swing", "value": "450 to 7 in 36 seconds", "unit": "MW", "as_of": "2026-06", "region": null, "speaker": "Robin Millican", "at": "00:00:41" },
+    { "metric": "Wood pole cost increase since 2019", "value": "50", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:00:47" },
+    { "metric": "Wire and cable cost increase since 2019", "value": "150", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:00:47" },
+    { "metric": "Power transformers more than 25 years old", "value": "about 70", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Circuit breakers over 30 years old", "value": "60", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Transmission lines more than 25 years old", "value": "about 70", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Increase in annual distribution capex, 2003 to 2023", "value": "about 160", "unit": "%", "as_of": "2023", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Annual distribution capex", "value": "nearly 51", "unit": "$ billion", "as_of": "2023", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Distribution share of investor-owned utility capex", "value": "about 43", "unit": "%", "as_of": "2023", "region": "US", "speaker": "Robin Millican", "at": "00:00:53" },
+    { "metric": "Proposed data centers", "value": "more than 1,200", "unit": "facilities", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:01:01" },
+    { "metric": "Total US electricity generation capacity", "value": "1,400", "unit": "GW", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:01:01" },
+    { "metric": "Proposed data centers larger than 5 GW", "value": "more than 10", "unit": "facilities", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:01:01" },
+    { "metric": "PJM transmission projects approved associated with data center load", "value": "4.3", "unit": "$ billion", "as_of": "2024", "region": "PJM", "speaker": "Robin Millican", "at": "00:01:11" },
+    { "metric": "PJM data center transmission projects under consideration", "value": "2.5", "unit": "$ billion", "as_of": "2024", "region": "PJM", "speaker": "Robin Millican", "at": "00:01:11" },
+    { "metric": "Electricity burden threshold for low-income households", "value": "greater than 5", "unit": "% of income", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:01:33" },
+    { "metric": "Share of households in the high-burden low-income group", "value": "about one third", "unit": null, "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:01:33" },
+    { "metric": "Housing share of household income", "value": "35 to 40", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:01:37" },
+    { "metric": "Illustrative monthly bill increase", "value": "15", "unit": "$/month", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:01:37" },
+    { "metric": "ERCOT large load request queue relative to the total system", "value": "3 times", "unit": null, "as_of": "2026-06", "region": "ERCOT", "speaker": "Doug Arent", "at": "00:01:51" },
+    { "metric": "Payment to enter the Texas large load queue, recalled from memory", "value": "55,000", "unit": "$/MW", "as_of": "2026-06", "region": "ERCOT", "speaker": "Doug Arent", "at": "00:01:51" },
+    { "metric": "Texas requests the speaker's sources regard as not real", "value": "about 300", "unit": "GW", "as_of": "2026-06", "region": "ERCOT", "speaker": "Doug Arent", "at": "00:01:51" },
+    { "metric": "Incremental load the grid could serve with grid-enhancing and related measures", "value": "about 260", "unit": "GW", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:02:17" },
+    { "metric": "PPL dynamic line rating congestion reduction", "value": "65", "unit": "%", "as_of": null, "region": "PPL Electric territory", "speaker": "Robin Millican", "at": "00:02:17" },
+    { "metric": "PPL dynamic line rating customer savings", "value": "50", "unit": "$ million", "as_of": null, "region": "PPL Electric territory", "speaker": "Robin Millican", "at": "00:02:17" },
+    { "metric": "Wildfire resilience surcharge on bills", "value": "4", "unit": "cents/kWh", "as_of": "2026-06", "region": "California", "speaker": "Robin Millican", "at": "00:02:17" },
+    { "metric": "National average electricity price", "value": "18 to 19", "unit": "cents/kWh", "as_of": "2026-06", "region": "US", "speaker": "Robin Millican", "at": "00:02:17" },
+    { "metric": "Average grid utilization", "value": "around 40", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:02:27" },
+    { "metric": "Average natural gas turbine utilization", "value": "around 50, up from 35 to 40", "unit": "%", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:02:27" },
+    { "metric": "Peaker plant running time", "value": "1 to 2", "unit": "% of the year", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:02:27" },
+    { "metric": "Typical household electricity spending", "value": "$3 to $6 a day, about $100 to a couple hundred dollars a month", "unit": "$", "as_of": "2026-06", "region": "US", "speaker": "Doug Arent", "at": "00:02:39" }
+  ],
+  "mental_models": [
+    {
+      "name": "Incremental versus average cost test for load growth",
+      "explanation": "Load growth lowers rates when it spreads fixed costs over more sales with spare capacity in place, and raises them when serving it needs new supply or wires costing more than the current average. Ask which side of that line a region sits on before calling a load good or bad. Nebraska, North Dakota and New Mexico sit on one side, anticipated PJM growth on the other.",
+      "speaker": "Doug Arent",
+      "at": "00:00:35"
+    },
+    {
+      "name": "Rate decomposition before attribution",
+      "explanation": "Split an observed price rise into fuel passed through gas-set wholesale prices, distribution and transmission capex, storm and wildfire costs, equipment inflation, capacity costs and load effects, and do it state by state. National averages hide offsetting regional drivers.",
+      "speaker": "Doug Arent",
+      "at": "00:00:47"
+    },
+    {
+      "name": "Commitment filter on queues",
+      "explanation": "Treat a request as demand or supply only once someone pays to be in the queue and shows financing and permits. Doing so reveals how much of the headline number is real: expected load falls by about a third in early trials, and only about 75% of queued generators are said to get built.",
+      "speaker": "Doug Arent",
+      "at": "00:00:31"
+    },
+    {
+      "name": "Large load as a contingency",
+      "explanation": "Plan a gigawatt-scale load like a gigawatt-scale generator. Its sudden loss is a system event, so reliability studies must cover losing the load as well as serving it.",
+      "speaker": "Doug Arent",
+      "at": "00:01:01"
+    },
+    {
+      "name": "Three buckets ordered by nearness to deployment",
+      "explanation": "Sort remedies by how quickly they can be deployed, while pursuing all of them at once: optimize the existing grid, then structural reform of incentives, cost allocation and queues, then long-term risk management for wildfire, redundancy, cybersecurity and insurance.",
+      "speaker": "Robin Millican",
+      "at": "00:02:17"
+    },
+    {
+      "name": "Highways versus transmission lines",
+      "explanation": "A highway has on-ramps and off-ramps that serve everyone along it, while a long high-voltage line has costly off-ramps. Host communities get the visual burden without the benefit, which explains why such lines are opposed and why the national highway analogy fails.",
+      "speaker": "Robin Millican",
+      "at": "00:02:03"
+    },
+    {
+      "name": "Utilization as hidden headroom",
+      "explanation": "Compare asset utilization across the system: about 40% for the grid, about 50% for gas turbines and 1 to 2% for peakers, against more than 90% for airplanes. The gap suggests how much more can be drawn from capital already spent, though part of it exists by design for reliability.",
+      "speaker": "Doug Arent",
+      "at": "00:02:27"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Anticipated load growth in PJM and Virginia will need new generation and will be inflationary in that region.",
+      "speaker": "Doug Arent",
+      "at": "00:00:35",
+      "quote": "the anticipation has marginal costs greater than the average cost today",
+      "deadline": null
+    },
+    {
+      "text": "Texas can manage load additions that are incrementally tens of gigawatts per year without price increases, because participants expect to build low-cost supply, and the roughly 300 GW of requests will not materialize.",
+      "speaker": "Doug Arent",
+      "at": "00:01:51",
+      "quote": "They're very confident that they can build low cost resources to meet the load growth",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Data centers as the cause of high electricity prices",
+      "position": "Load growth does not stand out as a national driver; fuel, wires costs and equipment inflation dominate, and data centers are a problem only where supply is constrained.",
+      "against": "The prevailing headline narrative that AI and data centers explain rising prices",
+      "speaker": "Doug Arent",
+      "at": "00:00:47"
+    },
+    {
+      "topic": "Whether past grid investment was deficient",
+      "position": "Flat demand made a focus on maintenance reasonable, so the period was not simply underinvestment, although assets are now aging out.",
+      "against": "The view, raised by Bill Loveless, that customers are paying for deferred investment",
+      "speaker": "Robin Millican",
+      "at": "00:00:53"
+    },
+    {
+      "topic": "Data center reliability needs",
+      "position": "The five-nines requirement is a perception, and data centers can operate as flexible, grid-friendly loads.",
+      "against": "The common view, repeated by Bill Loveless, that data centers need 99.99% reliability",
+      "speaker": "Doug Arent",
+      "at": "00:01:07"
+    },
+    {
+      "topic": "FERC approach to large loads",
+      "position": "Show-cause orders tailored to each region are smarter than a national rulemaking, which would have pushed a one-size-fits-all approach into state jurisdiction.",
+      "against": "The expected route of a FERC rulemaking, which Millican herself had anticipated",
+      "speaker": "Robin Millican",
+      "at": "00:01:43"
+    },
+    {
+      "topic": "Federal versus state solutions",
+      "position": "The answer is a combination: FERC holds interstate transmission, while large load tariffs, local permitting and intrastate planning sit with state commissions.",
+      "against": "Bill Loveless's suggestion that the solution lies in the states rather than Washington",
+      "speaker": "Doug Arent",
+      "at": "00:02:13"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Real Electricity Price",
+    "Average Retail Price",
+    "Load Growth",
+    "Fixed Cost Offset",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Speculative Load",
+    "Speed to Power",
+    "Interconnection Queue",
+    "Load Interconnection Queue",
+    "Batch Study",
+    "Cross-Subsidization",
+    "Cost Causation",
+    "Transmission Cost Allocation",
+    "Large Load Tariff",
+    "Ratepayer Protection Pledge",
+    "Large Load Show-Cause Orders",
+    "Section 206 Show-Cause Proceeding",
+    "Just and Reasonable Standard",
+    "Performance-Based Regulation",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Investor-Owned Utility",
+    "Backstop Siting Authority",
+    "National Transmission Needs Study",
+    "National Interest Electric Transmission Corridor",
+    "Interregional Transmission Planning",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Reconductoring",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Controllable Load Resource",
+    "Large Load Loss Event",
+    "Electricity Burden",
+    "Grid Utilization Metric",
+    "Capacity Factor",
+    "Peaking Power Plant",
+    "Undergrounding",
+    "Storm Cost Recovery",
+    "Merit Order",
+    "Capacity Market",
+    "Stranded Cost"
+  ],
+  "new_concepts": [
+    {
+      "name": "Social License to Operate",
+      "definition": "The local and public acceptance a large project needs beyond formal permits, covering community concerns such as water, air pollution, noise and bills.",
+      "aliases": ["social license", "social license to build"]
+    }
+  ],
+  "entities": [
+    { "name": "Center on Global Energy Policy", "kind": "organization" },
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "The Brattle Group", "kind": "company" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "National Association of Regulatory Utility Commissioners", "kind": "organization" },
+    { "name": "Ryan Wiser", "kind": "person" },
+    { "name": "Neil Chatterjee", "kind": "person" },
+    { "name": "Doug Arent", "kind": "person" },
+    { "name": "Robin Millican", "kind": "person" },
+    { "name": "Meta", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "OpenAI", "kind": "company" },
+    { "name": "PPL Electric", "kind": "company" },
+    { "name": "PG&E", "kind": "company" },
+    { "name": "Federal Power Act", "kind": "law" }
+  ],
+  "references": [
+    { "kind": "report", "title": "Center on Global Energy Policy electricity price research reports", "author": "Doug Arent and Robin Millican", "at": "00:00:05" },
+    { "kind": "report", "title": "State-level retail electricity price analysis (two reports)", "author": "Ryan Wiser and team, Lawrence Berkeley National Laboratory with The Brattle Group", "at": "00:00:47" }
+  ],
+  "open_questions": [
+    "How much of the proposed 100 to 300 GW of data center load is real once financial commitments apply?",
+    "Should interregional upgrades first built for data centers be directly assigned, and how should rebates compensate those loads as other customers benefit?",
+    "Will the Ratepayer Protection Pledge become binding through legislation or stay voluntary?",
+    "Can large load tariffs protect households where capacity market prices, rather than local wires, transmit the cost of new demand?",
+    "Will RTO responses to FERC's show-cause orders produce predictable large load processes, and how will they differ by region?",
+    "Can Congress streamline FERC backstop siting given the conflict between federal and state authority?",
+    "How much of low grid utilization can be recovered without weakening reliability margins?",
+    "How should the wildfire financial exposure that has pushed PG&E toward bankruptcy be handled through insurance or other policy?"
+  ]
+}

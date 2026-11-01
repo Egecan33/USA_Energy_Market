@@ -180,7 +180,7 @@ CIG sütunu, aylık indeksin bu spota eşit olduğunu varsayar. Oysa CIG aylık 
 
 **Ucuz alert, pahalı depo.** Action Alert 0,2198 USD/Dth görünür. Ama aynı alert altında FS depo müşterisi, asgari bakiyenin altına izinsiz çekişte 25 USD/Dth öder (Rate Schedule FS §3.4(b)).
 
-**Ceza dengesizliği silmeyebilir.** SNG cezayı "in addition to the charges applicable under the respective rate schedules" diye yazar. TGP de LMS kapsamında kimseyi Critical Day cezasından muaf saymaz. Aynı Dth'nin ayrıca aylık cash-out görüp görmediğini okunan maddeler açıkça çözmüyor. Tahmin yerine boru hattının faturasına bak.
+**Ceza dengesizliği silmeyebilir.** SNG cezayı "in addition to the charges applicable under the respective rate schedules" diye yazar. TGP'nin LMS-MA §7(b) maddesi de balancing party'yi Critical Day cezasından muaf saymaz. Aynı Dth'nin ayrıca aylık cash-out görüp görmediğini okunan maddeler açıkça çözmüyor. Tahmin yerine boru hattının faturasına bak.
 :::
 
 ## Örnek

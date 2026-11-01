@@ -1,0 +1,425 @@
+{
+  "episode_id": "cob-tuesday-2026-06-10-well-try-to-become-the-first",
+  "one_liner": "Aker BP's CEO argues that a decade of operational discipline, vendor alliances and separated, modelled data lets agents compress engineering time, and that this will split oil and gas into winners and losers.",
+  "summary": "The show opens in week 15 of the Hormuz closure. Michael Bradley says oil has ranged from $85 to $105 and the debate has moved to how shut-in wells return; he takes the over. Arjun Murti breaks down roughly 15 million barrels a day of lost flow: about five rerouted, about ten debatable, and seven to eight of that ten is inventory draw from SPRs, US exports and missing Chinese imports. That cushion has a shelf life, and forcing the rest out of demand means recession. He argues for planning across a wide price range instead of a point estimate. Karl Hersvik then lays out Aker BP's three-part strategy since 2016. First, treat offshore as an efficiency business, using plan-do-study-act, which took ten years to reach 97% production efficiency and about $7 per barrel operating cost. Second, replace tendering with long-term alliances that share data and pay vendors bonuses, because oil companies spend about 90% of capex outside the firm. Third, separate data from the transforms acting on it, using a knowledge graph built with Cognite. That groundwork now lets agents run: root cause analyses fall from six to eight weeks by 97-99%, and he targets a 300% productivity gain. The sources are stable vendor ecosystems that make competence codifiable, semantic data models and standards as guardrails. Agents move from accelerating sequential work to autonomous parallel work with humans overseeing. Exploration has the highest potential, with agents testing hypotheses against segmented data to expose human bias. Physical limits proved partly self-imposed, as wired pipe showed. Hersvik sees Europe moving from transition to security of supply, now covering oil as well as gas, and expects AI to create fast-diverging winners, favouring resilience and specialist companies collaborating over vertical integration.",
+  "why_it_matters": "This is a rare, specific operator account of what must exist before agents work on industrial assets: stable vendors, semantic data models and standards as guardrails. The same logic applies to US utilities and grid operators. It also gives a dated, itemised view of how the 2026 Hormuz shortfall was being absorbed, and when that cushion was expected to run out, which bears on oil, LNG and US gas export exposure. Most figures are the CEO's own and unaudited, so treat them as what Aker BP claims.",
+  "signal": 4,
+  "pillars": ["oil-refined-products", "data-analytics", "trading-risk", "natural-gas"],
+  "guests": [
+    { "name": "Karl Hersvik", "role": "CEO", "org": "Aker BP" }
+  ],
+  "sections": [
+    { "at": "00:01:07", "title": "Market open: Hormuz week 15 and the shut-in debate", "summary": "Bradley frames oil at $85 to $105, the shift in debate to post-war well recovery, the end of a nine-week equity streak, and the SpaceX IPO's claim on portfolio space." },
+    { "at": "00:03:47", "title": "Murti's Hormuz balance and Geopolitical Super Vol", "summary": "Murti itemises how the lost barrels are covered, why inventory cover has a shelf life, why demand destruction is the bad outcome, and why companies should plan for scenarios and not a price deck." },
+    { "at": "00:11:16", "title": "Origins of Aker BP and operational excellence", "summary": "Hersvik explains the 2014 and 2016 deals and the first strategic leg: moving from risk management to margin management through systematic improvement, with resulting efficiency and cost metrics." },
+    { "at": "00:14:36", "title": "The alliance model", "summary": "One organisation, one method, the same vendors for ten years, cost-based pricing with shared upside, and why trust from the top and experiments designed to fail matter more than structure." },
+    { "at": "00:23:00", "title": "Data as a second bloodline and the AI-native target", "summary": "Separating data from transforms, the Cognite knowledge graph, three data platforms, vibe engineering, root cause analysis results and the 300% productivity target." },
+    { "at": "00:27:41", "title": "Sources of the gain and the agent ladder", "summary": "Codified competence, semantic data models and standards as guardrails, with the global operational data model as an example, then the three-step ladder from acceleration to augmentation to automation." },
+    { "at": "00:34:14", "title": "Production profile, tax and exploration agents", "summary": "Why Aker BP lets production dip during a $20 billion greenfield programme, how the Norwegian tax incentive drives it, and how agents run digital wells and expose human bias in exploration." },
+    { "at": "00:43:37", "title": "Geologic limits and time to market", "summary": "Concentration as strategy, wired pipe results showing self-imposed physical limits, and the argument that compressing engineering alone can cut time to market threefold." },
+    { "at": "00:49:02", "title": "Norway, Europe and security of supply", "summary": "Norwegian political support, Europe's move from transition to security of supply, why renewables suit oil companies poorly, and energy addition instead of transition." },
+    { "at": "00:57:29", "title": "Winners, resilience and industry structure", "summary": "Hersvik expects AI to break the industry's diffusion of technology, favours resilience over risk management, and sketches specialists collaborating in a synthetic business model." }
+  ],
+  "claims": [
+    {
+      "text": "By about week 15 of the Strait of Hormuz closure in June 2026, oil had traded between about $85 and $105 per barrel, moving to the top on escalation and the bottom on hopes of resolution, with WTI near $89.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:01:07",
+      "quote": "oil's been between 85 to 105 105 when you know we have basically bombs flying 85 when you know looks like we're going to come to a resolution",
+      "concepts": ["Strait of Hormuz Closure", "West Texas Intermediate", "2026 Iran War"],
+      "confidence": "high"
+    },
+    {
+      "text": "Views on how Gulf shut-in wells recover diverged widely in June 2026: some expected months of delay and some expected 700,000 to 800,000 barrels per day never to return, while Bradley argued shut-in recoveries are usually underestimated.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:02:17",
+      "quote": "every time we talk about these shutting wells coming back in, everyone underestimates what these wells are going to do",
+      "concepts": ["Oil Production Shut-In"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Murti's Hormuz balance: of roughly 15 million barrels per day of affected crude (the transcript reads 50, apparently a mishearing, since his parts sum to 15), about 5 million was rerouted through Saudi East-West and UAE pipelines, leaving about 10 million that he calls debatable.",
+      "kind": "mechanism",
+      "speaker": "Arjun Murti",
+      "at": "00:05:00",
+      "quote": "Five has been redirected to Saudi east to west",
+      "concepts": ["Hormuz Bypass", "Strait of Hormuz Closure"],
+      "confidence": "low"
+    },
+    {
+      "text": "Murti said that of the 10 million barrels per day of unexplained Hormuz loss, at least 7 to 8 million was inventory draw with a limited shelf life: about 2.5 million from US SPR draws and higher US exports, about 0.5 million from other SPRs, and 4.5 to 5 million of absent Chinese imports.",
+      "kind": "mechanism",
+      "speaker": "Arjun Murti",
+      "at": "00:05:11",
+      "quote": "at least 7 to eight of it we're going to say is inventory draw that has a shelf life to it",
+      "concepts": ["Strategic Petroleum Reserve", "Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Murti argued that a prolonged Hormuz closure lifts oil prices in the short term but ends in global recession, because 8 to 10 million barrels per day of demand would have to be forced out once inventories run down.",
+      "kind": "opinion",
+      "speaker": "Arjun Murti",
+      "at": "00:05:11",
+      "quote": "That is your global recession outcome",
+      "concepts": ["Demand Destruction", "Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Murti advises oil executives to plan against scenarios and not a point price: earn the cost of capital in a normal $50 to $60 trough, never lose money in a deep trough, and use periods of $100 to $150 oil to bolster the balance sheet, even if the average comes out near $75.",
+      "kind": "opinion",
+      "speaker": "Arjun Murti",
+      "at": "00:06:50",
+      "quote": "that mindset of embracing super volatility",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Murti argued that violent oil price swings will prevent supercycle-style capex, which should leave the sector with a better though volatile return on capital, while making it harder to be a public company than a private one.",
+      "kind": "opinion",
+      "speaker": "Arjun Murti",
+      "at": "00:08:53",
+      "quote": "you're not going to get the super cycle capex",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik said Aker BP took about ten years of plan-do-study-act improvement to reach 97% production efficiency, meaning use of 97% of the installed base. An earlier adoption of lean was a failure in his account.",
+      "kind": "number",
+      "speaker": "Karl Hersvik",
+      "at": "00:12:34",
+      "quote": "now we're at 97% production efficiency meaning we're utilizing 97% of the install base",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik reported Aker BP's offshore operating cost at about $7 per barrel and emissions intensity at about 2.4 to 2.5 kg of CO2 per barrel of oil equivalent, and planning efficiency up from about 80% to 96-99%.",
+      "kind": "number",
+      "speaker": "Karl Hersvik",
+      "at": "00:12:34",
+      "quote": "We're operating offshore at a cost of roughly $7 a barrel",
+      "concepts": ["Carbon Intensity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik's case for alliances is a capital allocation one: an oil company spends about 90% of its capex outside the firm, so repeated tendering with those vendors blocks learning and standardisation on most of the cash it deploys.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:14:36",
+      "quote": "spends about 90% of it of its copex outside the company",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aker BP's alliance model has one organisation, one way of solving each repeated task, and one vendor per discipline for about ten years, such as Halliburton for wells, Noble for jackups and Aker Solutions for field development. That avoids tendering and allows benchmarking.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:15:57",
+      "quote": "So now you get a learning cycle, you avoiding in tendering and you can actually start to benchmark",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Aker BP's alliance contracts use cost-based pricing plus bonuses: for each dollar saved, the vendor side may receive about 70 cents, which Hersvik accepts because compressing schedule is so valuable to the oil company.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:17:13",
+      "quote": "if we can save a buck as an oil company, we're more than happy to give the vendor side of the alliance 70 cents of that buck",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik says Aker BP designs experiments to fail at a survivable scale, because the failure point reveals the key choke point in the value chain, whereas experiments designed to succeed leave that unknown.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:18:54",
+      "quote": "Most organizations are designing experiments to succeed",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik observed that a customer forms part of a vendor's quality control through program reviews, so a vendor given full responsibility inside an alliance has to change how it runs quality control compared with its other customers.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:20:26",
+      "quote": "it's surprising how much the customer is a part of the vendor's quality control system",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Aker BP's core data idea since 2016, built with Cognite, is to separate data from the transforms and interfaces that use it, because monolithic systems trap control-system data. It uses Fabric for office data, Cognite's graph for operations and OSDU for subsurface.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:24:40",
+      "quote": "this idea of separating data from the transforms that are working on the data",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Hersvik reports that Aker BP's root cause analysis agents cut the usual six to eight week exercise by an average 97% to 99% in time, while accuracy increased. This is a company claim from a live trial, with no published evidence given.",
+      "kind": "number",
+      "speaker": "Karl Hersvik",
+      "at": "00:26:28",
+      "quote": "it's 97 to 99% improvement in in time and accuracy is increasing",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik has set Aker BP a 300% productivity improvement target, defined across all input factors, including the time to take a barrel from discovery well to market.",
+      "kind": "forecast",
+      "speaker": "Karl Hersvik",
+      "at": "00:26:28",
+      "quote": "Not 30% but 300%",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Hersvik argues competence is easier to codify into agents in an alliance, since stable vendors, products and standards mean tasks are repeated and clear, than in one-off project work.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:27:41",
+      "quote": "The codification of competence is easier in these kind of structures than if you do a one-off",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik says agents need standards as guardrails because an open-ended agent loop did not converge in Aker BP's experience. Its global operational data model links each platform tag to documents and P&IDs, so an agent can find any pump on any installation by one definition.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:30:16",
+      "quote": "Standards are actually that guardrail",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik's reasoning for data modelling is that language models work by token prediction, which is semantic, so semantic data models act as the language of the industry and reduce false matches, like the soccer and football ambiguity.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:31:29",
+      "quote": "token prediction is a semantic process data models are the semantics",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik describes the Norwegian tax regime behind Aker BP's greenfield push: under a 2022 incentive the state bears 87.16% of capex while taking 78% of income, which he calls almost 2 to 1. Our arithmetic: keeping 22 cents of income against 12.84 cents of capex is a ratio of about 1.7.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:36:12",
+      "quote": "87.16% government take of all the copex and then 78% of all the income",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik says Aker BP accepts a production dip during its $20 billion greenfield programme because resources earn a better return on capital employed in those projects than in holding output flat.",
+      "kind": "opinion",
+      "speaker": "Karl Hersvik",
+      "at": "00:36:12",
+      "quote": "We're here to maximize return on capital employed",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik says exploration agents work through about 750 documents handed in each year when Norwegian licences are returned, and can run a hypothesis test including a digital well in about four hours. Holding out segmented data allows testing whether they actually predict.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:39:37",
+      "quote": "by segmenting data you can also test these agents against real data",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik cites a 2024 diagnostics study in which doctors alone were right about 74% of the time, doctors with AI added about one point, and AI alone did about 10% better, which he reads as people using tools to confirm their own biases. The study is not named and he recalls it from memory.",
+      "kind": "number",
+      "speaker": "Karl Hersvik",
+      "at": "00:41:37",
+      "quote": "doctors alone right approximately 74% of the time",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Hersvik says wired pipe, by replacing old empirical models, let Aker BP drill an exploration well with 43,000 m of reservoir coverage in seven branches over three months at about 150 m per hour, and carry 17% solids against a conventional limit of 5-7%.",
+      "kind": "number",
+      "speaker": "Karl Hersvik",
+      "at": "00:46:38",
+      "quote": "43,000 m of reservoir coverage 43 kilometers of reservoir coverage in 3 months seven branches",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik argues that time in a field development is lost in engineering, not in welding and drilling, so compressing engineering by two or three times could cut time to market threefold with little physical improvement. Agent-assisted concept selection now takes about a week.",
+      "kind": "mechanism",
+      "speaker": "Karl Hersvik",
+      "at": "00:47:51",
+      "quote": "if I can actually get that compressed by a factor of two or three",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik says oil and gas is 30% to 40% of Norwegian GDP, which is why public and political support has stayed firm, and that European policy has moved from transition to security of supply, now extending from gas to oil and products.",
+      "kind": "opinion",
+      "speaker": "Karl Hersvik",
+      "at": "00:51:03",
+      "quote": "the European market has fundamentally changed",
+      "concepts": ["Strait of Hormuz Closure"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik gives three reasons renewables suit oil companies poorly: capabilities do not transfer automatically, returns are lower because they sell to consumers with limited willingness to pay, and the world has seen energy addition, with hydrocarbons still growing 1.5% to 2%.",
+      "kind": "opinion",
+      "speaker": "Karl Hersvik",
+      "at": "00:54:00",
+      "quote": "we have had an energy addition not an energy transition globally",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hersvik argues upstream technology has historically spread through big service companies, but AI may end that diffusion, because firms that deploy it well will pull far ahead and the required business model and culture are hard to copy. He has a stake in that view.",
+      "kind": "opinion",
+      "speaker": "Karl Hersvik",
+      "at": "00:59:48",
+      "quote": "I think it's actually be very difficult to copy",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Hersvik says firms should build structures resilient to frequent low-probability, high-impact events and not rely on prediction, and he foresees specialists collaborating as a more efficient alternative to large vertically integrated companies.",
+      "kind": "opinion",
+      "speaker": "Karl Hersvik",
+      "at": "01:01:24",
+      "quote": "we need to think about resilience not risk management strategies",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Oil price range during Hormuz closure", "value": "85-105", "unit": "$/bbl", "as_of": "2026-06", "region": "Global", "speaker": "Michael Bradley", "at": "00:01:07" },
+    { "metric": "WTI price", "value": "89", "unit": "$/bbl", "as_of": "2026-06-09", "region": "United States", "speaker": "Michael Bradley", "at": "00:01:07" },
+    { "metric": "Duration of Hormuz closure", "value": "15", "unit": "weeks", "as_of": "2026-06", "region": "Strait of Hormuz", "speaker": "Michael Bradley", "at": "00:01:07" },
+    { "metric": "Shut-in volume some fear will not return", "value": "700,000-800,000", "unit": "bbl/d", "as_of": "2026-06", "region": "Persian Gulf", "speaker": "Michael Bradley", "at": "00:02:17" },
+    { "metric": "SpaceX IPO market cap", "value": "1.75-2", "unit": "$ trillion", "as_of": "2026-06", "region": "United States", "speaker": "Michael Bradley", "at": "00:02:17" },
+    { "metric": "Affected Hormuz crude flow (transcript reads 50; parts sum to 15)", "value": "15", "unit": "million bbl/d", "as_of": "2026-06", "region": "Strait of Hormuz", "speaker": "Arjun Murti", "at": "00:03:47" },
+    { "metric": "Hormuz crude redirected through Saudi and UAE pipelines", "value": "5", "unit": "million bbl/d", "as_of": "2026-06", "region": "Persian Gulf", "speaker": "Arjun Murti", "at": "00:03:47" },
+    { "metric": "Hormuz crude loss not sustainably rerouted", "value": "10", "unit": "million bbl/d", "as_of": "2026-06", "region": "Global", "speaker": "Arjun Murti", "at": "00:05:11" },
+    { "metric": "US SPR draws plus higher US exports", "value": "2.5", "unit": "million bbl/d", "as_of": "2026-06", "region": "United States", "speaker": "Arjun Murti", "at": "00:05:11" },
+    { "metric": "Other SPR draws", "value": "0.5", "unit": "million bbl/d", "as_of": "2026-06", "region": "Global", "speaker": "Arjun Murti", "at": "00:05:11" },
+    { "metric": "Reduced Chinese crude imports", "value": "4.5-5", "unit": "million bbl/d", "as_of": "2026-06", "region": "China", "speaker": "Arjun Murti", "at": "00:05:11" },
+    { "metric": "Normal trough oil price in planning scenario", "value": "50-60", "unit": "$/bbl", "as_of": "2026-06", "region": "Global", "speaker": "Arjun Murti", "at": "00:06:50" },
+    { "metric": "Marathon Norway asset acquisition", "value": "2.7", "unit": "$ billion", "as_of": "2014", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:11:16" },
+    { "metric": "Aker BP production efficiency", "value": "97", "unit": "%", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:12:34" },
+    { "metric": "Aker BP emissions intensity", "value": "2.4-2.5", "unit": "kg CO2/boe", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:12:34" },
+    { "metric": "Aker BP offshore operating cost", "value": "7", "unit": "$/bbl", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:12:34" },
+    { "metric": "Aker BP planning efficiency", "value": "96-99", "unit": "%", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:14:36" },
+    { "metric": "Share of oil company capex spent outside the company", "value": "90", "unit": "%", "as_of": "2026-06", "region": "Global", "speaker": "Karl Hersvik", "at": "00:14:36" },
+    { "metric": "Vendor share of each dollar saved in alliance", "value": "70", "unit": "cents per dollar", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:17:13" },
+    { "metric": "Root cause analysis time reduction by agents", "value": "97-99", "unit": "%", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:26:28" },
+    { "metric": "Conventional root cause analysis duration", "value": "6-8", "unit": "weeks", "as_of": "2026-06", "region": "Global", "speaker": "Karl Hersvik", "at": "00:26:28" },
+    { "metric": "Aker BP productivity target", "value": "300", "unit": "%", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:26:28" },
+    { "metric": "Aker BP production guidance low point", "value": "370,000-400,000", "unit": "bbl/d", "as_of": "2026-06", "region": "Norway", "speaker": "Michael Bradley", "at": "00:34:14" },
+    { "metric": "Aker BP production target", "value": "525,000", "unit": "bbl/d", "as_of": "2028", "region": "Norway", "speaker": "Michael Bradley", "at": "00:34:14" },
+    { "metric": "Aker BP enterprise value", "value": "25-30", "unit": "$ billion", "as_of": "2026-06", "region": "Norway", "speaker": "Michael Bradley", "at": "00:34:14" },
+    { "metric": "Aker BP greenfield programme", "value": "20", "unit": "$ billion", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:36:12" },
+    { "metric": "Norwegian government share of greenfield capex", "value": "87.16", "unit": "%", "as_of": "2022", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:36:12" },
+    { "metric": "Norwegian government take of income", "value": "78", "unit": "%", "as_of": "2022", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:36:12" },
+    { "metric": "Documents handed in on licence return per year", "value": "750", "unit": "documents", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:37:38" },
+    { "metric": "Length of each licence return document as transcribed; looks too large and may be misheard", "value": "1,500,000", "unit": "pages", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:37:38" },
+    { "metric": "Wired pipe well reservoir coverage", "value": "43,000", "unit": "m", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:46:38" },
+    { "metric": "Wired pipe drilling rate", "value": "150", "unit": "m/hour", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:46:38" },
+    { "metric": "Demonstrated cuttings loading", "value": "17", "unit": "% solids", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:47:51" },
+    { "metric": "Conventional cuttings loading limit", "value": "5-7", "unit": "% solids", "as_of": "2026-06", "region": "Global", "speaker": "Karl Hersvik", "at": "00:47:51" },
+    { "metric": "Oil and gas share of Norwegian GDP", "value": "30-40", "unit": "%", "as_of": "2026-06", "region": "Norway", "speaker": "Karl Hersvik", "at": "00:51:03" },
+    { "metric": "Annual growth in hydrocarbon supply and demand", "value": "1.5-2", "unit": "%", "as_of": "2026-06", "region": "Global", "speaker": "Karl Hersvik", "at": "00:55:13" }
+  ],
+  "mental_models": [
+    { "name": "Geopolitical Super Vol", "explanation": "Stop forecasting a single oil price. Test the company against a normal trough, a deep trough and a $100 to $150 spike, aim to never lose money in the worst case, and use spikes to strengthen the balance sheet and buy when peers will not.", "speaker": "Arjun Murti", "at": "00:06:50" },
+    { "name": "Capital and data as two bloodlines", "explanation": "Treat a business process as a system with two flows, capital and data. Capital is well studied; data is usually trapped in monoliths. Separate data from the transforms acting on it so that any new tool, including agents, can reach it.", "speaker": "Karl Hersvik", "at": "00:23:00" },
+    { "name": "Agent deployment ladder", "explanation": "Step one accelerates sequential human work. Step two augments it by widening the data set, for example through an equipment maker's agent, without changing the business model. Step three automates: agents work in parallel while humans train the models and inspect results.", "speaker": "Karl Hersvik", "at": "00:32:00" },
+    { "name": "Experiments designed to fail", "explanation": "Run experiments small enough to survive and designed to find the failure point, since that shows the choke point in the value chain. Fix it and repeat, then commit at scale once it works, in place of one big cannonball shot.", "speaker": "Karl Hersvik", "at": "00:18:54" },
+    { "name": "Standards as agent guardrails", "explanation": "Standards were once justified by efficiency, but they also bound the space agents search. A tightly defined semantic model and engineering standards turn an open-ended loop into one that converges on usable results.", "speaker": "Karl Hersvik", "at": "00:30:16" },
+    { "name": "Self-imposed physical limits", "explanation": "Benchmarks that look like physics may be artefacts of old empirical models. Better measurement, such as wired pipe, can show the true boundary is further out, so test assumed limits before designing around them.", "speaker": "Karl Hersvik", "at": "00:46:38" },
+    { "name": "Soccer and handball", "explanation": "Two businesses can look alike from a distance, with two goals, one ball and two teams, and still demand different excellence. No team has won both world cups, so do not assume capabilities transfer between oil and renewables.", "speaker": "Karl Hersvik", "at": "00:54:00" },
+    { "name": "Synthetic integration", "explanation": "Specialist companies stay separate but are tied by alliances, shared data and agents, gaining the coordination of vertical integration with the efficiency of focus. Part winner-takes-all technology, part physical business.", "speaker": "Karl Hersvik", "at": "01:02:30" }
+  ],
+  "predictions": [
+    {
+      "text": "Shut-in Saudi and UAE production will return faster and better than the market expects once Hormuz reopens.",
+      "speaker": "Arjun Murti",
+      "at": "00:06:50",
+      "quote": "I think UAE and the kingdom is going to come back quickly",
+      "deadline": null
+    },
+    {
+      "text": "The inventory and SPR cushion covering lost Hormuz supply starts running out around the end of July or end of August 2026 if the strait stays closed.",
+      "speaker": "Arjun Murti",
+      "at": "00:05:11",
+      "quote": "Is it end of July, end of August, somewhere in that time frame where that starts running out",
+      "deadline": "2026-08-31"
+    },
+    {
+      "text": "Aker BP production will reach about 525,000 barrels per day by 2028 and hold near 500,000 into the 2030s, according to company guidance as relayed by Bradley.",
+      "speaker": "Michael Bradley",
+      "at": "00:34:14",
+      "quote": "by 2028 you're going to be at 525",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "AI will create winners and losers in oil and gas faster than the industry has seen, with some companies clearly outperforming peers instead of technology spreading evenly.",
+      "speaker": "Karl Hersvik",
+      "at": "00:58:35",
+      "quote": "going to create winners and losers at the pace we haven't seen before",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    { "topic": "Recovery of shut-in Gulf wells", "position": "Bradley takes the over, saying shut-in wells usually return as good or better than expected.", "against": "Market voices who think recovery takes many months or that 700,000 to 800,000 bbl/d is lost for good.", "speaker": "Michael Bradley", "at": "00:02:17" },
+    { "topic": "How to think about oil price", "position": "There is no target price; plan for a wide range of outcomes and treat volatility as permanent.", "against": "Investors and analysts who want a single figure, such as $60 plus a $10 geopolitical premium.", "speaker": "Arjun Murti", "at": "00:06:50" },
+    { "topic": "Holding production flat", "position": "Letting output fall during project execution is right if it maximises return on capital employed.", "against": "The industry expectation that companies should keep production flat.", "speaker": "Karl Hersvik", "at": "00:36:12" },
+    { "topic": "Lone explorationist", "position": "Statistically, discovery does not depend on individual genius; tools should expose bias across a data set.", "against": "The idea of the lonely explorationist with a brilliant idea.", "speaker": "Karl Hersvik", "at": "00:39:37" },
+    { "topic": "Transfer of oil capabilities to renewables", "position": "Oil and renewables are different business models, and capabilities do not automatically transfer.", "against": "Consultants, such as a McKinsey consultant in his analogy, who claim that excelling at one means excelling at the other.", "speaker": "Karl Hersvik", "at": "00:54:00" },
+    { "topic": "Whether AI benefits spread evenly", "position": "Hersvik says that assuming everyone will adopt this is wrong, since business model and culture are hard to copy.", "against": "Maynard Holt's suggestion that oil will become easier to find for everyone, in a world of plenty.", "speaker": "Karl Hersvik", "at": "00:59:48" }
+  ],
+  "concepts": [
+    "Strait of Hormuz Closure",
+    "2026 Iran War",
+    "Hormuz Bypass",
+    "Strategic Petroleum Reserve",
+    "Oil Production Shut-In",
+    "Demand Destruction",
+    "West Texas Intermediate",
+    "Carbon Intensity",
+    "Free on Board",
+    "Data Center"
+  ],
+  "new_concepts": [
+    { "name": "Geopolitical Super Vol", "definition": "Arjun Murti's thesis that oil prices will swing widely for geopolitical reasons, so companies should plan across scenarios instead of around a single price.", "aliases": ["super vol", "geopolitical supervol", "super volatility"] },
+    { "name": "Energy Addition", "definition": "The pattern in which new energy sources add to total supply and do not displace existing hydrocarbon use.", "aliases": ["energy addition not transition"] },
+    { "name": "Upstream Alliance Model", "definition": "A long-term oil and gas contract structure with one integrated team, repeated vendors, shared data, cost-based pricing and shared savings in place of repeated tenders.", "aliases": ["alliance model", "Aker BP alliance model"] },
+    { "name": "Vibe Engineering", "definition": "Codifying engineers' competence into AI agents that carry out engineering tasks in parallel while humans train and oversee them.", "aliases": ["agentic engineering"] },
+    { "name": "Semantic Data Model", "definition": "A precise definition of industrial objects and their links, such as tags, documents and equipment, that lets software agents find and act on data reliably.", "aliases": ["semantic model", "global operational data model"] },
+    { "name": "Production Efficiency", "definition": "The share of an upstream installation's capacity actually used for output, a standard measure of offshore operating performance.", "aliases": ["upstream production efficiency"] }
+  ],
+  "entities": [
+    { "name": "Aker BP", "kind": "company" },
+    { "name": "Karl Hersvik", "kind": "person" },
+    { "name": "Arjun Murti", "kind": "person" },
+    { "name": "Cognite", "kind": "company" },
+    { "name": "Halliburton", "kind": "company" },
+    { "name": "Noble", "kind": "company" },
+    { "name": "Aker Solutions", "kind": "company" },
+    { "name": "Subsea7", "kind": "company" },
+    { "name": "Equinor", "kind": "company" },
+    { "name": "SpaceX", "kind": "company" },
+    { "name": "Strait of Hormuz Closure", "kind": "event" },
+    { "name": "2026 Iran War", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "paper", "title": "2024 study comparing diagnostic accuracy of doctors, doctors with AI, and AI alone (not named on air)", "author": null, "at": "00:39:37" }
+  ],
+  "open_questions": [
+    "How much Gulf shut-in production comes back, how fast, and does Iraq lag Saudi Arabia and the UAE?",
+    "How much of the 10 million bbl/d Hormuz gap was really inventory draw, and how much was hidden tanker flow or Asian demand erosion?",
+    "Can Aker BP's agent results, such as the 97-99% root cause analysis gain and the 300% productivity target, be independently verified?",
+    "Do the alliance and data foundations transfer outside Norway's unique data and institutions, or to US operators and utilities?",
+    "How should investors value a higher-return but highly volatile oil sector, and can public companies thrive in it?"
+  ]
+}

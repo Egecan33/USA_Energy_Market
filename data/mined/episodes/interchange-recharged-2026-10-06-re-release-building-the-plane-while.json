@@ -1,0 +1,635 @@
+{
+  "episode_id": "interchange-recharged-2026-10-06-re-release-building-the-plane-while",
+  "one_liner": "Large-load growth is exposing a structural gap: vertically integrated utilities can ring-fence data center costs and plan the whole system, while deregulated markets cannot do either without new intervention.",
+  "summary": "Chris Seiple of Wood Mackenzie argues that the data center boom hit an industry with roughly zero load growth for 15 years and with planning cycles of five to ten years, so neither utilities nor regulators had a culture for it. He compares it to 1939, when war manufacturing created a surprise surge in demand, and suggests that a buyer willing to pay heavily plus national strategic priority sets up innovation. Two mismatches define the problem. A data center can be permitted and built in two years while new generation takes five and transmission longer, and chips depreciate over five years while power plants are 30-year assets. Vertically integrated utilities have responded with large load interconnection processes and large load tariffs, which depart from a century of averaging costs across customers. Data centers sign 10 to 15 year contracts to pay for power, in many cases whether or not they need it, so that new plants whose costs have nearly doubled do not raise everyone's rates. Seiple notes this is unique treatment, since LNG exporters are not charged extra for the gas demand they create. In deregulated markets, prices must in theory rise for all customers to incent new investment, which is a political problem with no mechanism for segregating the cost. Integrated utilities can also trade interruptibility against connection, looking across generation, transmission and distribution. Seiple, who entered the industry because of deregulation, concedes that this favors the old model, though behind-the-meter campuses may show deregulation's benefits another way. He expects new regulation in deregulated markets, which matters to asset buyers. Data center demand rescues the renewables outlook after the loss of subsidies, because renewables now compete to meet growth rather than replace existing plants, and cost pressure is finally pushing utilities toward grid-enhancing technologies.",
+  "why_it_matters": "It frames the regulated-versus-restructured split as the main dividing line for large-load risk. Anyone valuing merchant generation in PJM or ERCOT should treat market-rule intervention as a real risk, and anyone tracking large load tariffs should see them as a break from average-cost ratemaking, not a routine rate filing. Figures are one consultant's framing, are not sourced on air, and date from the original recording rather than the 2026 re-release.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance",
+    "regulation-institutions",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Chris Seiple",
+      "role": "Vice Chairman, Power and Renewables",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:08",
+      "title": "Why the demand surge was a surprise",
+      "summary": "After 15 years of flat demand, the scale of proposed projects outran anything foreseen two years earlier, and planning cycles of five to ten years left utilities and regulators unprepared."
+    },
+    {
+      "at": "00:05:21",
+      "title": "The World War II parallel",
+      "summary": "Seiple compares the moment to 1939, when an unanticipated manufacturing load met a strategic imperative, and argues scarcity plus a high-paying buyer breeds innovation."
+    },
+    {
+      "at": "00:07:37",
+      "title": "What counts as a large load",
+      "summary": "Old large loads such as refineries and steel plants often built on-site generation. Today's loads reach 1,000 MW or more, and chip plants and data centers pose similar challenges but may be treated differently politically because of jobs."
+    },
+    {
+      "at": "00:11:03",
+      "title": "Timeline and asset-life mismatches",
+      "summary": "Data centers take two years, generation five, and transmission longer. Hyperscalers do not know their compute needs in five years, so both underbuilding and overbuilding are live risks, and five-year chips sit against 30-year plants."
+    },
+    {
+      "at": "00:15:22",
+      "title": "How large load tariffs break from average-cost ratemaking",
+      "summary": "Vertically integrated utilities now assign new infrastructure costs directly to data centers through 10 to 15 year contracts, replacing the averaging model that goes back to Samuel Insull. One Midwest utility used excess revenue to cut other customers' rates."
+    },
+    {
+      "at": "00:20:07",
+      "title": "Other bill drivers and the politics of the scapegoat",
+      "summary": "Storm hardening and transformer inflation also raise bills, yet data centers take the blame. Tariffs are negotiated among customer groups, regulators, utilities and data center companies, and economists can question them, as the LNG comparison shows."
+    },
+    {
+      "at": "00:23:19",
+      "title": "Two differences between regulated and deregulated markets",
+      "summary": "Regulated utilities can make the new load pay its incremental cost and can optimize across generation, transmission and distribution. Deregulated markets must raise prices for everyone and have nobody equipped to hold the same system-level conversation with a data center."
+    },
+    {
+      "at": "00:27:44",
+      "title": "A deregulation believer's concession",
+      "summary": "Seiple credits deregulation with efficiency and with moving bad-investment risk to investors, but says the integrated model has advantages here. Large campuses building mini non-regulated systems behind the meter may be how market benefits reappear."
+    },
+    {
+      "at": "00:31:06",
+      "title": "What gives in deregulated markets",
+      "summary": "He expects rule changes that add regulation to segregate large-load costs, a risk for buyers of existing assets. PJM and Texas attract proposed capacity partly because local gas resources reduce transmission and pipeline bottlenecks."
+    },
+    {
+      "at": "00:33:20",
+      "title": "Renewables and grid-enhancing technologies",
+      "summary": "Data center demand improves the renewables outlook despite the loss of subsidies, because renewables now serve growth. Utilities that once resisted grid-enhancing technologies are adopting them under cost and timing pressure, Dominion among them."
+    },
+    {
+      "at": "00:37:49",
+      "title": "Advice to developers and the century of electricity",
+      "summary": "Developers should lobby at the state level so procurement rules do not exclude them and should design resource bundles around the utility's objectives. Seiple closes by calling AI the start of a longer electricity demand era."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electricity demand growth was about zero percent per year over the 15 years before the current surge, and almost nobody forecast the change.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:03:14",
+      "quote": "the rate of demand growth in the US power sector was about zero percent per year",
+      "concepts": ["Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power sector planning cycles run in five to ten year increments, so utilities and their regulators, used to a no-growth world, had no culture of readiness for sudden load growth.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:04:15",
+      "quote": "Planning cycles are measured in like five to 10 year increments",
+      "concepts": ["Load Growth", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A strategy head at an electric utility described coping with data center load growth as building an airplane while flying it.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:04:15",
+      "quote": "we are basically building an airplane while it's flying",
+      "concepts": ["Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Seiple's closest historical parallel is 1939, when war manufacturing created a surprise surge in electricity demand; he says the scarcity also produced innovation, citing research on passive solar houses that began as a way to free up electricity for manufacturing.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:06:30",
+      "quote": "the research on passive solar houses started during World War II",
+      "concepts": ["Load Growth", "Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New large loads are bigger than historical refineries and steel plants, reaching about 1,000 MW, and older facilities were often built with on-site generation.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:08:50",
+      "quote": "much bigger than any refinery or steel plants have ever been",
+      "concepts": ["Large Load", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A chip manufacturing facility in Arizona Public Service territory could grow to as much as 1,200 MW, which Seiple compares to the entire load of Colorado Springs.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:08:50",
+      "quote": "could grow to as much as 1,200 megawatts of demand",
+      "concepts": ["Large Load", "Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chip plants and data centers pose similar power-serving challenges, but regulators may treat them differently partly because manufacturing loads are perceived as creating more jobs.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:09:51",
+      "quote": "the manufacturing um large loads will create a lot more jobs than data centers",
+      "concepts": ["Large Load", "Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center can be permitted and built within two years, while generation to supply it takes about five years and transmission can take longer.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:11:03",
+      "quote": "You can permit and build a data center within two years",
+      "concepts": ["Data Center", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewable projects are the easiest supply to bring online in the near term because of a large pipeline already in development with equipment ordered, but a project started now is still expected to take about five years.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:12:07",
+      "quote": "it will take them five years to get that type of project up and running",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chips are typically depreciated over five years and power plants are typically 30-year assets, which Seiple calls the biggest mismatch between the two industries and the core risk to manage.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:14:20",
+      "quote": "When an investor invests in a power plant, it's typically a 30-year life",
+      "concepts": ["Data Center", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The traditional ratemaking model, which Seiple traces to Samuel Insull, takes the utility's total cost and averages it across all customers served.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:15:22",
+      "quote": "you basically average those costs across all of the customers that you're serving",
+      "concepts": ["Cost-of-Service Regulation", "Rate Design"],
+      "confidence": "high"
+    },
+    {
+      "text": "Large load tariffs depart from averaging by allocating the infrastructure built for a new data center directly to that data center, typically through a contract requiring payment for power for 10 to 15 years, in many cases whether or not the power is needed.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:16:45",
+      "quote": "pay for this power for 10 to 15 years in the future",
+      "concepts": ["Large Load Tariff", "Cost Causation", "Contract Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under average-cost ratemaking, a new plant priced above the average rate raises everyone's rates, because its higher cost is blended across all customers rather than assigned to the load that caused it.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:19:00",
+      "quote": "It would have just been averaged across all customers",
+      "concepts": ["Cost-of-Service Regulation", "Large Load Rate Impact", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "The cost of building a gas-fired power plant has almost doubled over the past couple of years, according to Seiple.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:19:00",
+      "quote": "gas-fired power plant in particular has almost doubled over the past couple of years",
+      "concepts": ["Overnight Capital Cost", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An unnamed Midwest utility won commission approval for a tariff letting it charge a data center as much as it could get; revenues exceeded the cost of service and some of the excess cut existing customers' rates.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:19:00",
+      "quote": "used it to reduce the rates of um of existing customers",
+      "concepts": ["Large Load Tariff", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bills are also rising from storm hardening and equipment inflation, with a neighborhood distribution transformer costing twice what it did five years ago, so data centers can become a scapegoat even where tariffs isolate their costs.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:20:07",
+      "quote": "that little piece of equipment is twice as expensive as what it was five years ago",
+      "concepts": ["Energy Affordability", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load tariffs are not a unilateral utility action; they result from negotiation among groups representing existing customers, regulators, utilities and data center companies.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:21:10",
+      "quote": "a negotiation between groups representing existing customers, the regulators, the utilities, and the data center companies",
+      "concepts": ["Large Load Tariff", "General Rate Case"],
+      "confidence": "high"
+    },
+    {
+      "text": "Charging data centers more than other customers is unusual treatment: LNG exporters are expected to raise gas prices but are not asked to pay more than other gas customers, so Seiple presents such tariffs as a political accommodation that economists could contest.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:22:19",
+      "quote": "you actually need to pay a higher price than every other customer",
+      "concepts": ["Large Load Tariff", "Liquefied Natural Gas", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a deregulated market, the theory is that prices must rise high enough to incent new investment, and because all consumers pay the single competitive price, the increase falls on all existing customers rather than only on the new load.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:24:20",
+      "quote": "prices have to rise in theory for all of the existing customers",
+      "concepts": ["Organized Wholesale Market", "Electricity Restructuring", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Deregulated markets lack a good mechanism for segregating the cost increases from new load, and Seiple says the resulting political problem is likely to force market changes.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:25:24",
+      "quote": "don't really have a good mechanism for segregating the cost increases",
+      "concepts": ["Electricity Restructuring", "Large Load Rate Impact", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A vertically integrated utility looks across generation, transmission and distribution investment for least-cost service, which lets it hold a system-level conversation with a data center that nobody in a deregulated market is equipped to have.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:25:24",
+      "quote": "they look at generation investment, they look at transmission investment, they look at distribution investment",
+      "concepts": ["Vertically Integrated Utility", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An unnamed southwest utility identified its most constrained hours as 11 p.m. to 7 a.m. in winter and offered connection talks to data centers able to curtail in those hours; the transcript cuts off before stating the terms.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:26:34",
+      "quote": "between the hours of 11 o'clock at night and seven o'clock in the morning in the winter time",
+      "concepts": ["Flexible Data Center", "Load Flexibility", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Seiple credits deregulation with efficiency and innovation and with shifting bad investment decisions onto investors, where customers often bore them under utilities, while conceding the integrated model currently has advantages in serving these customers.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:28:50",
+      "quote": "there are certain benefits to the vertically integrated regulated electric market model",
+      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because deregulated markets are not working well for these loads, 1,000 MW to 5,000 MW campuses are being proposed that seek to build what amounts to a mini non-regulated utility system behind them.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:29:55",
+      "quote": "like a mini non-regulated utility system behind it",
+      "concepts": ["Behind-the-Meter Generation", "Co-Location", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power markets have not behaved like typical commodity markets and are unlikely to, because of their propensity for intervention, so buyers of existing assets must price in the risk of rule changes.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:32:15",
+      "quote": "this propensity for you know intervention in the markets",
+      "concepts": ["Merchant Generation", "Organized Wholesale Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much of the data center capacity proposed in deregulated markets is in PJM and Texas, which have gas resources that help avoid transmission and gas grid investment, two of the biggest bottlenecks.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:33:20",
+      "quote": "two regions that have you know a lot of gas resources available",
+      "concepts": ["Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under a decarbonization policy, renewables had to beat existing plants that need not be built, which requires very low costs; serving demand growth means competing against expensive new gas instead, so Seiple sees renewables as competitive without subsidies.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:34:20",
+      "quote": "You have to have very, very low costs to replace something that doesn't have to be built",
+      "concepts": ["Levelized Cost of Energy", "One Big Beautiful Bill Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have resisted grid-enhancing technologies such as dynamic line rating and real-time topology changes because they earn more from building new lines, but cost pressure and the need to connect load faster are now changing that.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:36:45",
+      "quote": "they don't make more money when they embrace those technologies",
+      "concepts": ["Grid-Enhancing Technology", "Dynamic Line Rating", "Topology Optimization", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Seiple advises renewable and independent power developers to activate state lobbying so procurement rules do not preclude them, and to design resource configurations around what the utility needs to serve new customers.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:37:49",
+      "quote": "how these rules of procurement are written so that they're not precluded",
+      "concepts": ["Independent Power Producer", "Large Load Tariff"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US power demand growth rate over the prior 15 years",
+      "value": "about 0",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:03:14"
+    },
+    {
+      "metric": "Power sector planning cycle length",
+      "value": "5 to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Size of large data center or manufacturing load",
+      "value": "1,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Potential demand of chip manufacturing facility in Arizona Public Service territory",
+      "value": "up to 1,200",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Arizona",
+      "speaker": "Chris Seiple",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Time to permit and build a data center",
+      "value": "2",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:11:03"
+    },
+    {
+      "metric": "Time to permit and build associated generation",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:11:03"
+    },
+    {
+      "metric": "Typical chip depreciation life",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:14:20"
+    },
+    {
+      "metric": "Typical power plant investment life",
+      "value": "30",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:14:20"
+    },
+    {
+      "metric": "Wood Mackenzie interviews with electric utilities and data center developers",
+      "value": "20 to 30",
+      "unit": "interviews",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:14:20"
+    },
+    {
+      "metric": "Data center contract payment term under large load tariffs",
+      "value": "10 to 15",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:16:45"
+    },
+    {
+      "metric": "Change in gas-fired plant build cost over the past couple of years",
+      "value": "almost doubled",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:19:00"
+    },
+    {
+      "metric": "Distribution transformer cost relative to five years earlier",
+      "value": "twice",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:20:07"
+    },
+    {
+      "metric": "Experience with deregulated electricity markets in Europe and the US",
+      "value": "about 20",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States and Europe",
+      "speaker": "Chris Seiple",
+      "at": "00:23:19"
+    },
+    {
+      "metric": "Most constrained system hours at an unnamed southwest utility",
+      "value": "11 p.m. to 7 a.m., winter",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "Southwest United States",
+      "speaker": "Chris Seiple",
+      "at": "00:26:34"
+    },
+    {
+      "metric": "Size of proposed large-scale data center campuses",
+      "value": "1,000 to 5,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:29:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Five-year chips against thirty-year plants",
+      "explanation": "The buyer depreciates its core asset over five years while the supplier must recover a 30-year investment. The central design problem is who holds the gap in risk. Large load tariffs bridge it by making the short-horizon buyer commit to 10 to 15 years of payments, in many cases whether or not the power is used.",
+      "speaker": "Chris Seiple",
+      "at": "00:14:20"
+    },
+    {
+      "name": "Average cost versus assigned cost",
+      "explanation": "When a new plant costs more than the embedded average, blending it into average rates raises every customer's bill. Assigning the cost directly to the load that caused it isolates others. The test is whether incremental cost exceeds current average rates, which is why higher gas plant costs turned a rate design question into a political one.",
+      "speaker": "Chris Seiple",
+      "at": "00:17:46"
+    },
+    {
+      "name": "Who sees the whole system",
+      "explanation": "An integrated utility can trade generation, transmission and distribution spending against a customer's flexibility, for example by asking for curtailment only in its constrained hours. In a deregulated market those decisions are split across parties, so no single counterparty can offer that bargain to a large load.",
+      "speaker": "Chris Seiple",
+      "at": "00:25:24"
+    },
+    {
+      "name": "Replacing versus adding",
+      "explanation": "A new resource that replaces an existing plant competes against an asset that needs no further build, so it must be very cheap. A new resource that meets demand growth competes against other new build. When new gas costs rise, renewables can win on growth even without subsidies.",
+      "speaker": "Chris Seiple",
+      "at": "00:34:20"
+    },
+    {
+      "name": "Price signal as political problem",
+      "explanation": "A single clearing price cannot separate old from new customers, so the rise needed to attract investment is paid by everyone. If that is politically unacceptable, the market will be changed. Asset value therefore depends on expected intervention as well as supply and demand.",
+      "speaker": "Chris Seiple",
+      "at": "00:24:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Deregulated markets will add new regulation aimed at segregating what new large loads pay for the investment they require.",
+      "speaker": "Chris Seiple",
+      "at": "00:31:06",
+      "quote": "introduce new regulation and have less of a deregulated market",
+      "deadline": null
+    },
+    {
+      "text": "US natural gas demand will increase substantially over the next decade as LNG exports grow, likely leaving gas prices higher than they would otherwise be.",
+      "speaker": "Chris Seiple",
+      "at": "00:22:19",
+      "quote": "Natural gas demand is going to increase substantially over the next decade",
+      "deadline": "2036"
+    },
+    {
+      "text": "Data center demand will be a very important driver of a positive outlook for renewable energy investment despite the loss of subsidies.",
+      "speaker": "Chris Seiple",
+      "at": "00:35:35",
+      "quote": "a very, very important driver of what's a positive outlook for renewable energy investment",
+      "deadline": null
+    },
+    {
+      "text": "Demand growth from robotics and electric vehicles will extend the load boom beyond AI, making this the century of electricity.",
+      "speaker": "Chris Seiple",
+      "at": "00:42:26",
+      "quote": "this is just the beginning of the demand growth",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether charging data centers more is sound policy",
+      "position": "Singling out one customer class for demand-driven costs is unusual, since LNG exporters that raise gas prices pay no such premium, and economists could argue it is not the best policy.",
+      "against": "The framing, voiced by host Bridget Van Dorsten, that large load tariffs simply make things fairer for ratepayers",
+      "speaker": "Chris Seiple",
+      "at": "00:22:19"
+    },
+    {
+      "topic": "Blame for rising electricity bills",
+      "position": "Storm hardening and equipment inflation are also driving bills, and data centers are an easy scapegoat even where tariffs isolate their costs.",
+      "against": "The politicized view across states that data centers explain the cost increases",
+      "speaker": "Chris Seiple",
+      "at": "00:20:07"
+    },
+    {
+      "topic": "Grid-enhancing technologies versus new lines",
+      "position": "Getting more capacity from the existing system speeds connection and eases congestion, even though it earns utilities less than new build.",
+      "against": "The utility preference for building new transmission lines because that makes them more money",
+      "speaker": "Chris Seiple",
+      "at": "00:36:45"
+    }
+  ],
+  "concepts": [
+    "Large Load",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Cost-of-Service Regulation",
+    "Cost Causation",
+    "Rate Design",
+    "Contract Demand",
+    "Vertically Integrated Utility",
+    "Electricity Restructuring",
+    "Organized Wholesale Market",
+    "Merchant Generation",
+    "Behind-the-Meter Generation",
+    "Co-Location",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Topology Optimization",
+    "Energy Affordability",
+    "Reshoring",
+    "Stranded Cost",
+    "Independent Power Producer",
+    "One Big Beautiful Bill Act",
+    "Energy Policy Act of 1992"
+  ],
+  "new_concepts": [
+    {
+      "name": "Asset Life Mismatch",
+      "definition": "The gap between the short depreciation life of data center equipment, about five years for chips, and the roughly 30-year life of the power assets built to serve it, which determines who carries stranded asset risk.",
+      "aliases": ["Chip and Power Plant Life Mismatch"]
+    }
+  ],
+  "entities": [
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Chris Seiple", "kind": "person" },
+    { "name": "Bridget Van Dorsten", "kind": "person" },
+    { "name": "Arizona Public Service", "kind": "company" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Samuel Insull", "kind": "person" },
+    { "name": "Energy Policy Act of 1992", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Meta", "kind": "company" },
+    { "name": "Amazon", "kind": "company" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Wood Mackenzie demand growth dilemma reporting (October 2024)",
+      "author": "Chris Seiple",
+      "at": "00:02:08"
+    },
+    {
+      "kind": "podcast",
+      "title": "Interchange Recharged episode with Bloom Energy on fuel cells for data centers",
+      "author": null,
+      "at": "00:01:02"
+    }
+  ],
+  "open_questions": [
+    "How much compute will hyperscalers actually need in five years, and who bears the cost if the power built for it is overbuilt?",
+    "What market mechanism could segregate large-load costs in PJM or ERCOT while keeping the market intact?",
+    "How will rule changes in deregulated markets affect the value of existing generation assets?",
+    "Are large load tariffs with 10 to 15 year commitments long enough to protect ratepayers from 30-year assets?",
+    "Will campuses building mini non-regulated systems behind the meter deliver power more reliably and efficiently than the grid?"
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "episode_id": "energy-markets-podcast-2026-07-24-s5e4-data-center-coalition-s-aaron",
+  "one_liner": "The data center trade group concedes roughly half of PJM capacity price increases but argues large load tariffs, not moratoria, are the fix, and that off-grid power is only a bridge.",
+  "summary": "Bryan Lee opens by recalling the discredited 1999 claim that the internet runs on coal and asks whether AI will revive coal. Aaron Tinjum of the Data Center Coalition, the industry's trade group, reframes the load boom as demand for digital services from homes and businesses, not a technology fad. Lee presses on cost shifting. Tinjum says members commit to paying full cost of service and that the industry was caught off guard by the charge. He cites a coalition-commissioned E3 study blaming inflation, grid modernization, gas volatility and wildfire mitigation for most rate rises. PJM capacity is the exception: E3 attributes roughly half of any capacity price increase to data centers, while the market monitor puts $6.3 billion of added cost on data center expectations. Tinjum replies that price caps, forecasting, retirements and interconnection delays cannot be separated from demand. He presents the White House ratepayer protection pledge and state large load tariffs, with minimum demand charges and exit fees, as the enforcement route, and lists utilities reporting savings. Bring-your-own generation, he says, began as a bumper sticker; members will do it if rules are clear and it speeds interconnection, but all prefer the grid, and anything else is a bridge. Water use is defended as smaller than agriculture, power and semiconductors. On the New York moratorium and the opposition tracked by Data Center Watch, Tinjum admits weak community engagement but calls moratoria draconian, arguing that New York has high rates with little data center growth. Lee relays an Atlantic critique that AI does not scale and Governor Hochul's challenge; Tinjum counters with LBNL figures showing compute up 550 percent on 6 percent more electricity, and with the industry's share of renewable procurement. On diesel backup run during a PJM heat wave, he says the answer is to build the grid, with biofuels and batteries as interim options.",
+  "why_it_matters": "This is the industry's negotiating position stated plainly. It accepts cost causation, accepts about half of the PJM capacity price increase, and accepts large load tariffs as the enforcement tool. It resists moratoria and mandatory islanding. Anyone tracking PJM capacity attribution, large load tariff design or bring-your-own-generation rules can use it as the baseline, while discounting the rate and efficiency evidence, which comes from an interested party and its commissioned consultant.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "capacity-adequacy",
+    "retail-affordability",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Aaron Tinjum",
+      "role": "Executive Vice President for Policy, Regulatory, and Strategy",
+      "org": "Data Center Coalition"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "Does AI begin with coal?",
+      "summary": "Lee recalls the 1999 'internet begins with coal' study, debunked by LBNL, and asks whether AI demand is now being used to promote coal."
+    },
+    {
+      "at": "p0006",
+      "title": "Who the industry is and why it is building",
+      "summary": "Tinjum describes the coalition's roughly 50 owner-operators, self-performers versus multi-tenant firms, and frames the boom as demand for digital services even before AI."
+    },
+    {
+      "at": "p0010",
+      "title": "Who pays: E3 and PJM capacity prices",
+      "summary": "Members commit to full cost of service. The E3 study blames other drivers for most rate rises, but PJM capacity prices are conceded in part, against the market monitor's $6.3 billion estimate."
+    },
+    {
+      "at": "p0015",
+      "title": "Ratepayer protection pledge and large load tariffs",
+      "summary": "The White House pledge is enforced in practice through state large load tariffs with contract terms, minimum demand charges and exit fees. Tinjum names utilities reporting customer savings."
+    },
+    {
+      "at": "p0018",
+      "title": "Bring your own power and islanding",
+      "summary": "BYO generation lacks a cohesive program. Faster interconnection is the carrot, the grid remains every member's first preference, and smaller operators cannot self-fund."
+    },
+    {
+      "at": "p0021",
+      "title": "Water use",
+      "summary": "Cooling methods vary by site. Tinjum argues data center water use is a fraction of agriculture and power and less than food and beverage, semiconductors and utility leakage."
+    },
+    {
+      "at": "p0024",
+      "title": "Moratoria and local opposition",
+      "summary": "New York's statewide moratorium and Data Center Watch's opposition figures prompt an admission of poor community engagement and an argument that moratoria do not address rates."
+    },
+    {
+      "at": "p0031",
+      "title": "Efficiency and the Hochul challenge",
+      "summary": "An Atlantic critique and Governor Hochul's challenge are answered with the LBNL 2010-2018 compute figures, energy as top opex, and the industry's clean procurement."
+    },
+    {
+      "at": "p0036",
+      "title": "Diesel backup during PJM's heat wave",
+      "summary": "Virginia data centers moved to diesel backup during a PJM conservation call. Tinjum says permits bound run hours and that building the grid is the real fix, with HVO and batteries in the interim."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Data center owner-operators split into self-performers (hyperscalers building for their own functions) and multi-tenant companies leasing to one or hundreds of tenants, and the latter are the large majority of Data Center Coalition members.",
+      "kind": "fact",
+      "speaker": "Aaron Tinjum",
+      "at": "p0006",
+      "quote": "the vast majority of our members are what we would call multi-tenant companies",
+      "concepts": ["Data Center", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Data Center Coalition argues the load boom is caused by demand for data and digital services from homes, businesses and utilities, independent of AI, which recasts the debate from electricity consumption to customer demand.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0007",
+      "quote": "That's even setting aside any sort of conversation around artificial intelligence",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "low"
+    },
+    {
+      "text": "Tinjum says a collective underforecast of demand behind a transmission constraint, handled in his first coalition meeting with a governor's office, the RTO and a utility, was an early warning of grid-wide problems in generation, transmission, supply chains, forecasting and interconnection.",
+      "kind": "fact",
+      "speaker": "Aaron Tinjum",
+      "at": "p0007",
+      "quote": "That turned out to be a canary in the coal mine",
+      "concepts": ["Load Growth", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum states that all Data Center Coalition members commit to paying their full cost of service for energy, and that the industry never wanted costs shifted to other customer classes.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0010",
+      "quote": "All of them are committed to paying their full cost of service for energy",
+      "concepts": ["Cost Causation", "Cost Shifting"],
+      "confidence": "low"
+    },
+    {
+      "text": "Data centers are not always the sole cost causer of new grid investment: Tinjum says attribution gets harder when they sit beside newly onshored manufacturing or hydrogen fuel production.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0010",
+      "quote": "it can be more complicated if we're adjacent to onshoring of new manufacturing facilities",
+      "concepts": ["Cost Causation", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "An E3 study commissioned by the Data Center Coalition found that in almost all instances data center growth to date has not driven customer rates up; it points to inflation, deferred grid modernization, natural gas volatility and western wildfire mitigation instead.",
+      "kind": "fact",
+      "speaker": "Aaron Tinjum",
+      "at": "p0011",
+      "quote": "in almost all instances, it's not data center growth to date that has driven rates up for customers",
+      "concepts": ["Large Load Rate Impact", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM capacity prices are the place where the coalition concedes a data center effect, but it argues the increase also reflects market design, price caps, accelerated retirements and interconnection backlogs that kept new supply from offsetting the load.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0012",
+      "quote": "yes, data centers have had an impact on capacity prices",
+      "concepts": ["Capacity Market", "PJM Capacity Price Collar", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's independent market monitor, Monitoring Analytics, estimated that $6.3 billion of additional capacity auction costs reflects data center development expectations, according to host Bryan Lee.",
+      "kind": "number",
+      "speaker": "Bryan Lee",
+      "at": "p0013",
+      "quote": "estimated that $6.3 billion of the additional costs reflects data center development expectations",
+      "concepts": ["Independent Market Monitor", "Capacity Market", "Base Residual Auction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum says the coalition's E3 report would attribute roughly half of any PJM capacity price increase to the data center industry, while rejecting any attribution of the whole increase to one subset of demand.",
+      "kind": "number",
+      "speaker": "Aaron Tinjum",
+      "at": "p0014",
+      "quote": "half of any capacity price increase could be attributed to the data center industry, roughly",
+      "concepts": ["Capacity Market", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Data Center Coalition argues that a capacity price is a joint supply-demand outcome, so its increase cannot be neatly separated and assigned to a single subset of demand when forecasting, interconnection delays and retirements also feed the auction.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0014",
+      "quote": "you can't neatly separate what is fundamentally a supply-demand challenge",
+      "concepts": ["Capacity Market", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked how the White House ratepayer protection pledge is enforced, Tinjum points to state action: large load tariffs whose contract requirements, minimum demand charges and exit fees assign stranded asset risk to the cost causer.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0016",
+      "quote": "large load tariffs, for example, that have contractual requirements, that have minimum demand charges, have exit fees",
+      "concepts": ["Ratepayer Protection Pledge", "Large Load Tariff", "Minimum Billing Demand", "Exit Fee", "Stranded Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "Tinjum says Entergy, DTE Energy, NiSource, Georgia Power, Alabama Power, PG&E, We Energies and Alliant Energy have indicated that large load tariffs have unlocked, or are poised to unlock, savings for other customers.",
+      "kind": "fact",
+      "speaker": "Aaron Tinjum",
+      "at": "p0017",
+      "quote": "We've heard from Entergy, we've heard from DTE Energy in Michigan",
+      "concepts": ["Large Load Tariff", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of July 2026, the coalition says bring-your-own-generation and bring-your-own-new-clean-energy ideas had not been structured as a cohesive program, sounding at first more like a bumper sticker than something members could join.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0019",
+      "quote": "it sounded more like a bumper sticker slogan",
+      "concepts": ["Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main incentive for a data center to bring its own generation, through a PPA or on-site build, is faster interconnection, in exchange for fronting the investment and helping with approvals on a new resource.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0019",
+      "quote": "the carrot for that, among others, among getting power, is getting interconnected more quickly",
+      "concepts": ["Bring Your Own New Capacity", "Large Load Interconnection", "Power Purchase Agreement"],
+      "confidence": "high"
+    },
+    {
+      "text": "Tinjum says essentially every coalition member prefers a grid connection and treats off-grid or islanded supply as a bridge, driven by shifting powering timelines and not by a wish to leave the grid.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0019",
+      "quote": "anything short of that should be viewed effectively as a bridge solution",
+      "concepts": ["Behind-the-Meter Generation", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum cautions that some small Data Center Coalition operators may lack the balance sheet to self-fund a resource quickly, unlike the largest technology companies, so bring-your-own-generation designs must fit different company sizes.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0020",
+      "quote": "may not have the balance sheets or ability to self-fund a resource",
+      "concepts": ["Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum argues that in 2025 data center water use was a fraction of agriculture and of the power sector, and less than food and beverage, semiconductor manufacturing and utility water leakage.",
+      "kind": "number",
+      "speaker": "Aaron Tinjum",
+      "at": "p0022",
+      "quote": "a fraction of agriculture, a fraction of power, less than food and beverage, and less than semiconductor manufacturing",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Host Bryan Lee describes the New York State data center moratorium as the first statewide moratorium, part of a growing wave of state and municipal restrictions on development.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0024",
+      "quote": "the first statewide moratorium",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum argues New York's moratorium misreads rates: the state has had little data center development yet higher electricity rates, while some heavy data center markets have not seen the same increases, and large loads can share existing grid costs.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0026",
+      "quote": "New York is one of those markets that has not had a tremendous amount of data center development",
+      "concepts": ["Data Center Moratorium", "Large Load Rate Impact"],
+      "confidence": "low"
+    },
+    {
+      "text": "Where a grid has spare infrastructure, a large load adds billing units that spread existing fixed costs; where it needs new infrastructure, a large load tariff protects existing customers. Those are the two cases in the coalition's rate argument.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0026",
+      "quote": "If that requires new infrastructure, you put large load tariffs in place to protect those customers",
+      "concepts": ["Large Load Tariff", "Stranded Cost", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data Center Watch, as cited by Bryan Lee, reports opponents blocked or slowed more than 75 US data center projects worth an estimated $130 billion between January and March, with 141 moratoria proposed across levels of government.",
+      "kind": "number",
+      "speaker": "Bryan Lee",
+      "at": "p0028",
+      "quote": "blocked or slowed more than 75 projects nationwide",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tinjum concedes the industry has historically done a poor job explaining itself, and says it did not need to when it was smaller and was filling in stranded assets.",
+      "kind": "opinion",
+      "speaker": "Aaron Tinjum",
+      "at": "p0029",
+      "quote": "the industry didn't have to when we were smaller",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "high"
+    },
+    {
+      "text": "Tinjum cites Lawrence Berkeley National Lab as finding that from 2010 to 2018, as compute moved off-premise, electricity consumption from compute rose 6 percent while computing output rose 550 percent.",
+      "kind": "number",
+      "speaker": "Aaron Tinjum",
+      "at": "p0034",
+      "quote": "There was a 6 percent increase in electricity consumption from compute during that time",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy is the largest operating expense of a data center, so operators have a commercial incentive to be efficient whatever their sustainability commitments, according to the Data Center Coalition.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0034",
+      "quote": "Energy is the single highest operating expenditure for a data center",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing S&P Global, Tinjum says the data center industry drove at least half of all US corporate renewable energy procurement in 2025, more than any other industry.",
+      "kind": "number",
+      "speaker": "Aaron Tinjum",
+      "at": "p0035",
+      "quote": "the data center industry drove at least half of all corporate renewable energy procurement nationally",
+      "concepts": ["Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Host Bryan Lee reports that during a heat wave and PJM conservation call, Virginia data centers switched to backup generation and left the grid, helping reliability but producing a visible cloud of diesel smoke.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0036",
+      "quote": "able to switch on their backup generation and come off the grid",
+      "concepts": ["Backup Generation Order", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center diesel backup typically runs only in bounded hours set by its air permits, so using it as a grid resource is limited by permitted hours and emissions.",
+      "kind": "mechanism",
+      "speaker": "Aaron Tinjum",
+      "at": "p0037",
+      "quote": "it's often in bounded hours according to the permits that they're granted",
+      "concepts": ["Backup Generation Order"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The industry is testing hydrogenated vegetable oil and larger on-site batteries as alternatives to diesel backup, but Tinjum says battery siting in places like Virginia hits the same permitting and siting barriers as other resources.",
+      "kind": "fact",
+      "speaker": "Aaron Tinjum",
+      "at": "p0038",
+      "quote": "alternative biofuels, for example, hydrogenated vegetable oil",
+      "concepts": ["Renewable Diesel"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Coal share of US generation at the 1999 report versus today",
+      "value": "about 40% to less than 20%",
+      "unit": "percent of generation",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0002"
+    },
+    {
+      "metric": "Debunked 1999 claim of coal burned per data moved",
+      "value": "1 pound per 2 megabytes",
+      "unit": "lb coal per 2 MB",
+      "as_of": "1999",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0002"
+    },
+    {
+      "metric": "Data center owner-operators in the Data Center Coalition",
+      "value": "about 50",
+      "unit": "companies",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Aaron Tinjum",
+      "at": "p0006"
+    },
+    {
+      "metric": "Internet-connected devices per US household, average",
+      "value": "at least 22",
+      "unit": "devices",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Aaron Tinjum",
+      "at": "p0006"
+    },
+    {
+      "metric": "Additional PJM capacity auction costs reflecting data center development expectations, per Monitoring Analytics",
+      "value": "6.3",
+      "unit": "billion USD",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Bryan Lee",
+      "at": "p0013"
+    },
+    {
+      "metric": "Share of any PJM capacity price increase attributable to data centers, per E3 as described by the Data Center Coalition",
+      "value": "roughly half",
+      "unit": "share",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Aaron Tinjum",
+      "at": "p0014"
+    },
+    {
+      "metric": "Estimated shortfall in data center capacity relative to demand (source of estimate not named)",
+      "value": "around 11.5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Aaron Tinjum",
+      "at": "p0019"
+    },
+    {
+      "metric": "Data centers counted by Data Center Watch, as read on air",
+      "value": "833",
+      "unit": "data centers across 49 states",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0028"
+    },
+    {
+      "metric": "Projects blocked or slowed by opponents, January to March (year inferred from episode date)",
+      "value": "more than 75",
+      "unit": "projects",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0028"
+    },
+    {
+      "metric": "Value of projects blocked or slowed, January to March (year inferred from episode date)",
+      "value": "130",
+      "unit": "billion USD",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0028"
+    },
+    {
+      "metric": "Data center moratoria proposed at local, county, state and national levels",
+      "value": "141",
+      "unit": "moratoria",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Bryan Lee",
+      "at": "p0028"
+    },
+    {
+      "metric": "High-end computer memory supply that tech companies may be buying, per The Atlantic article",
+      "value": "70",
+      "unit": "percent of world supply",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Bryan Lee",
+      "at": "p0031"
+    },
+    {
+      "metric": "Generative AI model size, 2020 versus today, per The Atlantic article",
+      "value": "170 billion to more than 1 trillion",
+      "unit": "parameters",
+      "as_of": "2026",
+      "region": "Global",
+      "speaker": "Bryan Lee",
+      "at": "p0031"
+    },
+    {
+      "metric": "Increase in electricity consumption from compute, 2010 to 2018, per LBNL as cited",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2018",
+      "region": "US",
+      "speaker": "Aaron Tinjum",
+      "at": "p0034"
+    },
+    {
+      "metric": "Increase in computing output, 2010 to 2018, per LBNL as cited",
+      "value": "550",
+      "unit": "percent",
+      "as_of": "2018",
+      "region": "US",
+      "speaker": "Aaron Tinjum",
+      "at": "p0034"
+    },
+    {
+      "metric": "Data center share of corporate renewable energy procurement, per S&P Global as cited",
+      "value": "at least half",
+      "unit": "share",
+      "as_of": "2025",
+      "region": "US",
+      "speaker": "Aaron Tinjum",
+      "at": "p0035"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fill the headroom or tariff the build",
+      "explanation": "A new large load affects other customers in one of two ways. Where the grid has spare capacity, the load spreads existing fixed costs over more sales. Where it needs new infrastructure, a tariff with contract terms, minimum charges and exit fees keeps stranded asset risk on the new customer. Whether a moratorium makes sense turns on which case applies.",
+      "speaker": "Aaron Tinjum",
+      "at": "p0026"
+    },
+    {
+      "name": "Capacity prices cannot be assigned to one load class",
+      "explanation": "A capacity auction price comes from supply and demand together. Tinjum argues that with retirements, queue delays, price caps and forecast questions all moving the curve, any attribution to data centers is partial, which is why his side accepts about half and not all.",
+      "speaker": "Aaron Tinjum",
+      "at": "p0014"
+    },
+    {
+      "name": "Off-grid as a bridge",
+      "explanation": "Behind-the-meter and bring-your-own arrangements are read here as a response to slipping powering timelines, not a preference for leaving the grid. If interconnection speeds up or the rules get clearer, the appeal of the workaround changes.",
+      "speaker": "Aaron Tinjum",
+      "at": "p0019"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Attribution of PJM capacity cost increases",
+      "position": "Data centers explain roughly half of capacity price increases, and the rest reflects market design, price caps, forecasting, retirements and interconnection delays.",
+      "against": "The view, tied to Monitoring Analytics' $6.3 billion estimate, that data center expectations caused these costs",
+      "speaker": "Aaron Tinjum",
+      "at": "p0014"
+    },
+    {
+      "topic": "Moratoria and electricity rates",
+      "position": "Moratoria are draconian and do not address rates, since New York has high rates with little data center development.",
+      "against": "New York's stated rationale for its moratorium, that data centers harm ratepayers",
+      "speaker": "Aaron Tinjum",
+      "at": "p0026"
+    },
+    {
+      "topic": "Whether AI compute is inefficient",
+      "position": "High total electricity consumption does not mean inefficiency, and data centers arose to raise computing efficiency.",
+      "against": "Alex Reisman's Atlantic argument, relayed by Bryan Lee, that generative AI is shockingly inefficient and does not scale",
+      "speaker": "Aaron Tinjum",
+      "at": "p0033"
+    },
+    {
+      "topic": "Scale of data center water use",
+      "position": "Data center water use is a fraction of agriculture and power and below several other sectors.",
+      "against": "Headlines suggesting data centers use more water than any other industry",
+      "speaker": "Aaron Tinjum",
+      "at": "p0022"
+    },
+    {
+      "topic": "Coal and AI",
+      "position": "Most of the data center industry would prefer gas, renewables and nuclear to coal, so AI demand is an excuse for the coal push.",
+      "against": "The Trump administration's use of AI growth to promote coal",
+      "speaker": "Bryan Lee",
+      "at": "p0003"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Large Load Tariff",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Load Flexibility",
+    "Cost Causation",
+    "Cost Shifting",
+    "Stranded Cost",
+    "Exit Fee",
+    "Minimum Billing Demand",
+    "Ratepayer Protection Pledge",
+    "Bring Your Own New Capacity",
+    "Behind-the-Meter Generation",
+    "Power Purchase Agreement",
+    "Capacity Market",
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Interconnection Queue",
+    "Independent Market Monitor",
+    "Energy Affordability",
+    "Data Center Moratorium",
+    "Backup Generation Order",
+    "Renewable Diesel",
+    "Small Modular Reactor",
+    "Long-Duration Energy Storage",
+    "Enhanced Geothermal System",
+    "Grid-Enhancing Technology"
+  ],
+  "new_concepts": [
+    {
+      "name": "Multi-Tenant Data Center",
+      "definition": "A data center whose operator leases space and power to one or many tenants, as opposed to a self-performing hyperscaler building for its own use.",
+      "aliases": ["multi-tenant data center", "self-performer"]
+    },
+    {
+      "name": "Data Center Water Use",
+      "definition": "Water consumed by a data center, mainly for cooling, which varies with the cooling method (air cooled, closed loop, dry cooling) and with the site.",
+      "aliases": ["data center water consumption"]
+    }
+  ],
+  "entities": [
+    { "name": "Data Center Coalition", "kind": "organization" },
+    { "name": "Aaron Tinjum", "kind": "person" },
+    { "name": "Bryan Lee", "kind": "person" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Monitoring Analytics", "kind": "organization" },
+    { "name": "Energy and Environmental Economics", "kind": "company" },
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "Data Center Watch", "kind": "organization" },
+    { "name": "Edison Electric Institute", "kind": "organization" },
+    { "name": "S&P Global", "kind": "company" },
+    { "name": "Kathy Hochul", "kind": "person" },
+    { "name": "Alex Reisman", "kind": "person" },
+    { "name": "Ratepayer Protection Pledge", "kind": "event" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Internet Begins with Coal",
+      "author": null,
+      "at": "p0002"
+    },
+    {
+      "kind": "report",
+      "title": "E3 study on what is driving electricity rates, commissioned by the Data Center Coalition",
+      "author": "Energy and Environmental Economics",
+      "at": "p0011"
+    },
+    {
+      "kind": "report",
+      "title": "Monitoring Analytics estimate of data center impact on PJM capacity costs",
+      "author": "Monitoring Analytics",
+      "at": "p0013"
+    },
+    {
+      "kind": "report",
+      "title": "Data Center Watch report on project opposition and moratoria",
+      "author": "Data Center Watch",
+      "at": "p0028"
+    },
+    {
+      "kind": "other",
+      "title": "The Atlantic article calling generative AI an engineering disaster",
+      "author": "Alex Reisman",
+      "at": "p0031"
+    },
+    {
+      "kind": "report",
+      "title": "Lawrence Berkeley National Lab analysis of data center electricity use, 2010 to 2018",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "p0034"
+    },
+    {
+      "kind": "dataset",
+      "title": "S&P Global corporate renewable energy procurement data for 2025",
+      "author": "S&P Global",
+      "at": "p0035"
+    }
+  ],
+  "open_questions": [
+    "How should a PJM capacity price increase be divided between data center load and supply-side causes such as retirements, caps and queue delays, given E3's roughly half and the market monitor's $6.3 billion?",
+    "Who enforces the ratepayer protection pledge where a state has no large load tariff in place?",
+    "What rules would turn bring-your-own-generation into a real program, including who funds it and how traditional interconnection pathways are preserved?",
+    "Would bring-your-own-generation requirements favor the largest firms over smaller operators without the balance sheet to self-fund?",
+    "Can utility claims of savings from large load tariffs be verified over the life of the contracts, and do they hold if the load leaves?",
+    "How much can data center backup generators serve the grid given permitted hours, emissions limits and the slow arrival of cleaner alternatives?",
+    "Do the 2010-2018 efficiency gains cited from LBNL carry over to AI workloads, as the Atlantic scaling critique questions?"
+  ]
+}

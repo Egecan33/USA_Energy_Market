@@ -1,0 +1,551 @@
+{
+  "episode_id": "volts-2026-07-20-making-sense-of-the-data-center",
+  "one_liner": "Data center opposition is a low-trust revolt that better modeling cannot fix; hyperscalers could buy local consent cheaply, but investor-owned utilities' spend-to-earn incentive blocks the distributed fixes that would deliver it.",
+  "summary": "In this Volts and Energy Empire crossover, Jigar Shah and Arnab Pal of Deploy Action press David Roberts on why data center opposition grew so fast. Pal cites about 120 moratoriums across 38 states, and polling in which 70% oppose a nearby data center although only 8% of opponents live near one. Roberts blames hyperscalers' botched rollout, then goes further: the backlash is animal spirits fed by low social trust and a degraded information environment, so technocratic fixes miss it. Shah expects construction to continue anyway, as with fracking, moved to whichever neighborhood does not block it. Roberts says the local route is to fund schools, bioswales, batteries and rooftop solar, a rounding error against the capital at stake, while warning against bespoke tariffs that burden industrial electrification. Shah would confine special rules to loads above 100 MW. The discussion then turns to utilities. Investor-owned utilities earn by spending, distribution spending escapes the scrutiny given to generation and transmission, and efficiency and distributed resources substitute for that spending, so they resist. Shah adds a cultural barrier: gas is framed as firm and renewables as soft, while Texas decision-makers grasp batteries and PJM's do not. After NERC's May 4 Level 3 alert on gigawatt-scale load drops, Roberts says more batteries would have prevented the problem. Against proposals for a hyperscaler-funded grid fund, Roberts insists on both distributed capacity and heavy build-out; Shah doubts utilities would spend such money competently and prefers home batteries; Pal says regulators and utilities follow the rules, so the rules must change. Roberts wants speed paired with state capacity, and Pal notes regulator pay is a fraction of utility executives'. On the midterms, Roberts suggests populist measures with merit, such as ROE cuts and data center fund payments, and even a short moratorium. Pal argues hope beats fear only if costs visibly fall.",
+  "why_it_matters": "For anyone sizing large-load risk, siting and permission are now political variables: moratoriums, governors' races and tariffs can shift where load lands even if aggregate build continues. The episode also lays out a developer-and-advocate agenda (100 MW tariff thresholds, data center funds, ROE cuts, distribution spending scrutiny, VPP capacity) likely to surface in state policy. All three speakers advocate for distributed resources, and Shah and Pal work in that field, so its case here is argued rather than tested.",
+  "signal": 3,
+  "pillars": ["demand-load-growth", "retail-affordability", "regulation-institutions", "utilities-finance", "storage-flexibility"],
+  "guests": [
+    { "name": "Jigar Shah", "role": "Co-host of Energy Empire, crossover interviewer", "org": "Energy Empire" },
+    { "name": "Arnab Pal", "role": "Head of Deploy Action", "org": "Deploy Action" }
+  ],
+  "sections": [
+    { "at": "p0009", "title": "Has the AI case been made?", "summary": "Roberts says the public has been pushed rather than persuaded on AI, and that cheap, abundant energy is the revolution he trusts. Pal connects unease over AI to moratoriums and national legislation." },
+    { "at": "p0012", "title": "Botched rollout and animal spirits", "summary": "Roberts faults hyperscalers for framing AI against climate goals. Shah cites Memphis turbines and Loudoun County diesel permits. Roberts and Pal read blocking projects as the one lever people feel they control, rooted in low social trust; polling shows opposition does not track proximity." },
+    { "at": "p0021", "title": "Governors, fracking and the third way", "summary": "Shah says governors remain economic developers who want data centers, and expects build to continue, relocated, as with fracking. He asks whether the moment can unstick distributed energy, smart meter access and state and local permitting." },
+    { "at": "p0027", "title": "Local playbook and bespoke rates", "summary": "Roberts argues community benefits cost a rounding error, but warns a precedent of punitive bespoke tariffs could hurt industrial electrification, citing Seattle developer fees. Pal offers the housing developer analogy. Shah limits the concern to loads over 100 MW." },
+    { "at": "p0039", "title": "Utilities as gatekeepers", "summary": "Shah mocks utility claims about data center payments and rate increases. Roberts says utilities need a PR win and cooperation is unavoidable. Pal argues load growth can lower bills if utilities are held accountable, and draws a parallel with the shift in housing politics." },
+    { "at": "p0050", "title": "How utilities earn and the distribution black box", "summary": "Roberts explains that distribution spending avoids the modeling and scrutiny applied to generation and transmission. Pal argues efficiency lowered bills in states that adopted it. Roberts names the spend-to-earn incentive as the root obstacle, with performance-based regulation only a partial answer." },
+    { "at": "p0058", "title": "Gendering the grid", "summary": "Shah and Roberts describe a cultural frame in which gas is firm and renewables soft. Shah contrasts Texas decision-makers, who credit solar and batteries, with PJM governors, citing battery shares of peak. Roberts says politicians are risk-averse and surrounded by gas lobbyists." },
+    { "at": "p0090", "title": "NERC Level 3 alert", "summary": "Shah recounts the May 4 alert after data center load losses over a gigawatt. Roberts calls it foreseeable and cheaply solvable with more batteries." },
+    { "at": "p0092", "title": "Both/and and the grid fund debate", "summary": "Pal raises the proposed American grid infrastructure fund. Roberts says capacity is capacity and both distributed and heavy build are needed. Shah distrusts utilities with a common pool and gives the rooftop economics under NEM 3.0. Pal says the rules, not competence, drive rent-seeking." },
+    { "at": "p0101", "title": "Abundance's missing half", "summary": "Roberts argues permitting reform debates drop staffing and funding of agencies. Pal contrasts regulator and utility executive pay. Roberts says NEPA deadlines without staff simply mean skipping reviews." },
+    { "at": "p0111", "title": "Midterms and the politics of hope", "summary": "With 36 governors' races, Roberts suggests ROE cuts, data center funds and possibly a short moratorium as populist moves that do limited harm. Pal frames politics as hope against fear and uses Mamdani's cost focus as the template." }
+  ],
+  "claims": [
+    {
+      "text": "Arnab Pal counts about 120 data center moratoriums across 38 states, with 75 projects worth $130 billion cited alongside them, plus a federal moratorium bill from Bernie Sanders and Alexandria Ocasio-Cortez, as of mid-2026.",
+      "kind": "number",
+      "speaker": "Arnab Pal",
+      "at": "p0011",
+      "quote": "there’s 120 of them across 38 states. There’s 75 projects that’s worth $130 billion.",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center opposition does not track proximity: Pal says only 8% of opponents live near one, while Gallup shows 70% of Americans oppose one near them and the Searchlight Institute found 54% would oppose one within five miles.",
+      "kind": "number",
+      "speaker": "Arnab Pal",
+      "at": "p0019",
+      "quote": "only 8% of data center opponents actually live near one, and 70% of Americans oppose to a data center near them",
+      "concepts": ["Data Center", "Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "David Roberts argues the backlash is mainly animal spirits about unaccountable elites rather than an empirical calculation of data center effects, so blocking a local project is a way to regain control.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0015",
+      "quote": "this is something they can grab onto and sh- and control",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts says data center opposition cannot be resolved by technocratic means because it stems from low social trust and a degraded information environment, which would take many years and fundamental reforms to repair.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0020",
+      "quote": "This is not a technocratic problem that you can just solve with a few switches",
+      "concepts": ["Data Center Moratorium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jigar Shah says most diesel generators are permitted for 100 hours a year, while Loudoun County data center diesels are permitted for 800 hours and run through August, harming residents with asthma.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "p0014",
+      "quote": "The diesel generators for Loudoun County are permitted for 800 hours a year of runtime",
+      "concepts": ["Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah argues governors see themselves as their state's economic developer, so as with fracking, about 15 GW of new data centers a year will still get built, only in neighborhoods that did not block them.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0025",
+      "quote": "we’re still gonna get whatever it is, 15 gigawatts of new data centers that get built every year",
+      "concepts": ["Data Center", "Data Center Moratorium", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says data shows that low-trust communities will accept free, tangible goods, supporting a project in exchange for a battery they hold title to and that survives the developer's bankruptcy.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0025",
+      "quote": "We’ll support your project if we get a battery in our basement",
+      "concepts": ["Behind-the-Meter Storage", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues data centers could fund schools, bioswales, home batteries, rooftop solar and lower bills for a rounding error on project spending, and that losses from blocked projects dwarf that cost. He gives no figures.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0027",
+      "quote": "it amounts to a rounding error on the amount of money involved in these things",
+      "concepts": ["Data Center", "Behind-the-Meter Storage", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts warns that a precedent of bespoke, very high tariffs for large customers could impose crippling bills on future industrial loads and slow industrial electrification, as he says Seattle's affordable housing fees on developers slow housing construction.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0028",
+      "quote": "large industrial customers, everyone has a bespoke rate",
+      "concepts": ["Large Load Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues the bespoke tariff risk can be contained with a size threshold: rules for loads above 100 MW target 1,000 MW data centers, while 30 to 40 MW data centers, industrial manufacturing and lithium processing sit below it.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0033",
+      "quote": "creating a set of rules for things that are above 100 megawatts, I’m fine with",
+      "concepts": ["Large Load Tariff", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says investor-owned utilities invested about $20 billion a year in 2003 and $200 billion this year, and disputes that this tenfold rise can be explained by repairing old equipment.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "p0049",
+      "quote": "you were investing 20 billion a year in 2003. You’re now investing 200 billion this year",
+      "concepts": ["Investor-Owned Utility", "Rate Base Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah claims municipal utilities and rural co-ops accept the distributed bargain more readily than investor-owned utilities because they answer to city councils and local civic groups.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0049",
+      "quote": "We report to the city council. We report to the Kiwanis Club.",
+      "concepts": ["Investor-Owned Utility", "Electric Cooperative"],
+      "confidence": "low"
+    },
+    {
+      "text": "Roberts says distribution spending is the largest line item of rising utility costs and, unlike generation or transmission spending at a vertically integrated utility, escapes modeling and optimization scrutiny because utilities label it mandatory.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0054",
+      "quote": "distribution spending’s just a black box. They just call it all mandatory.",
+      "concepts": ["Rate Base", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts says utilities often do not track the age of distribution equipment and replace it on a schedule, which he identifies as where gold-plated spending happens without regulatory scrutiny.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0054",
+      "quote": "they’re not even tracking the age of their stuff. They’re just replacing it on a schedule.",
+      "concepts": ["Rate Base", "Averch-Johnson Effect"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under investor-owned utility regulation, profit rises with capital spending, so efficiency, batteries, solar and microgrids that substitute for infrastructure reduce earnings. Roberts says utilities therefore do only the efficiency required by law.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "p0056",
+      "quote": "the more they spend, the more they make. The way they make money is by spending money",
+      "concepts": ["Averch-Johnson Effect", "Rate Base", "Investor-Owned Utility", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Roberts treats performance-based regulation, mandates and similar kludges as nibbling at the edges, and says the spend-to-earn incentive remains unresolved and becomes a macroeconomic issue if the whole economy electrifies.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0057",
+      "quote": "You can do performance-based regulation. You know, you can nibble around the edges of it.",
+      "concepts": ["Performance-Based Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pal claims that states that adopted energy efficiency measures over the last 40 years have higher kWh rates in some cases but lower overall bills, and that a similar gain is available from fuller use of the distribution system.",
+      "kind": "fact",
+      "speaker": "Arnab Pal",
+      "at": "p0055",
+      "quote": "even if their kWh rates are higher, their overall bills are lower",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pal claims that demand-side measures could cut a customer's utility costs by 20 to 30%, and that this could persuade people that new load is acceptable if utilities are held accountable.",
+      "kind": "number",
+      "speaker": "Arnab Pal",
+      "at": "p0047",
+      "quote": "bring down someone’s utility costs by 20 or 30%",
+      "concepts": ["Energy Affordability", "Load Growth"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says EIA data show about triple the gas capacity it forecast 18 months ago being installed, while Duke Energy still calls CCGTs essential even though he says they cost three times what they did two years ago.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "p0068",
+      "quote": "building CCGTs that happen to be three times more expensive today than they were two years ago",
+      "concepts": ["Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says decision-makers in Texas understand solar and batteries saved their grid while PJM's do so only in talking points, citing batteries at roughly 19% of peak in Texas against 0.2% of peak in PJM.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "p0083",
+      "quote": "We’re at roughly 19% of the peak in Texas being battery storage. It’s 0.2% of the peak in PJM being battery storage.",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On May 4, 2026, per Shah, NERC issued a Level 3 essential actions alert, its highest severity, after incidents in which over a gigawatt of data center load dropped in seconds, threatening frequency stability across interconnections.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "p0090",
+      "quote": "more than a gigawatt of data center load dropped off the grid in seconds",
+      "concepts": ["NERC Level 3 Alert", "Large Load Loss Event", "Load Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "Roberts calls large data center load drops foreseeable and solvable for a trivial sum by adding batteries as a buffer. He offers this as a summary of an earlier Volts episode, without costs.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0091",
+      "quote": "a problem that is 100% foreseeable and 100% solvable with a trivial amount of money",
+      "concepts": ["Large Load Loss Event", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts argues that a megawatt from existing grid headroom, a VPP or a new plant is equivalent, and that distributed and heavy build-out are both needed because he expects electrification to require a grid two to three times larger.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0093",
+      "quote": "of course we’re gonna have to two X or three X our grid",
+      "concepts": ["Virtual Power Plant", "Distributed Energy Resource", "System Headroom"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home self-supply under NEM 3.0, per Shah: with no export pay, keep the battery empty by 10:00 AM, charge it from rooftop solar and run the house from it. He says this covers 92% of use at 12 to 13 cents/kWh against a 19-cent utility rate.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "p0097",
+      "quote": "That whole construct is like 12, 13 cents a kilowatt hour.",
+      "concepts": ["Net Billing", "Behind-the-Meter Solar", "Behind-the-Meter Storage"],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah objects to a hyperscaler-funded grid fund because it assumes utilities and regulators would spend a common pool competently, and he would rather that money buy home batteries.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0097",
+      "quote": "this money will go into a common pool and be competently spent by the people we’ve just been bashing",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pal argues utilities rent-seek because the law allows it, not from incompetence, citing California generation rates he says stayed flat for about a decade because that part is decoupled and utilities cannot profit from it.",
+      "kind": "mechanism",
+      "speaker": "Arnab Pal",
+      "at": "p0099",
+      "quote": "That’s because it’s decoupled and they can’t make money off of it",
+      "concepts": ["Revenue Decoupling", "Investor-Owned Utility"],
+      "confidence": "low"
+    },
+    {
+      "text": "Roberts argues NEPA deadlines without funded, staffed agencies amount to skipping reviews, and that the Abundance agenda's state capacity half keeps falling out of permitting reform debates in favor of cuts.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0110",
+      "quote": "all you’re doing is saying, “We’re not gonna do those reviews,”",
+      "concepts": ["National Environmental Policy Act"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pal says director-to-VP utility executives earn $500,000 to $1 million and CEOs over $10 million, while a public utilities commission regulator earns about $150,000, so regulators cannot be retained long term.",
+      "kind": "number",
+      "speaker": "Arnab Pal",
+      "at": "p0109",
+      "quote": "director to VP level executive starts out at between half a million and a million dollars a year",
+      "concepts": ["Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts names utility ROE cuts and required data center payments into a fund for community benefit, grid build-out or distributed capacity as populist policies with merit, and tolerates a short moratorium through the election.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "p0115",
+      "quote": "cutting back on utility ROE is a perfectly legitimate populist policy that also has merit",
+      "concepts": ["Authorized Return on Equity", "Data Center Moratorium"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Data center moratoriums counted", "value": "120", "unit": "moratoriums", "as_of": "2026", "region": "US, across 38 states", "speaker": "Arnab Pal", "at": "p0011" },
+    { "metric": "Projects tied to the moratorium count", "value": "75 projects worth $130 billion", "unit": "projects; USD", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0011" },
+    { "metric": "Data center opponents who live near one", "value": "8", "unit": "% of opponents", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0019" },
+    { "metric": "Americans opposing a data center near them (Gallup)", "value": "70", "unit": "% of Americans", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0019" },
+    { "metric": "Respondents opposing a data center within five miles (Searchlight Institute)", "value": "54", "unit": "%", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0019" },
+    { "metric": "Typical permitted runtime for diesel generators", "value": "100", "unit": "hours per year", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0014" },
+    { "metric": "Permitted runtime for Loudoun County data center diesel generators", "value": "800", "unit": "hours per year", "as_of": "2026", "region": "Loudoun County, Virginia", "speaker": "Jigar Shah", "at": "p0014" },
+    { "metric": "Annual new data center build", "value": "15", "unit": "GW per year", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0025" },
+    { "metric": "Solar cost decline", "value": "97", "unit": "%", "as_of": null, "region": null, "speaker": "Jigar Shah", "at": "p0026" },
+    { "metric": "Proposed size threshold for special large-load rules", "value": "100", "unit": "MW", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0033" },
+    { "metric": "Illustrative transmission bill reduction claimed by utilities", "value": "0.1", "unit": "cents/kWh", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0039" },
+    { "metric": "Illustrative utility rate increase", "value": "10", "unit": "%", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0039" },
+    { "metric": "Potential bill reduction from demand-side work", "value": "20 to 30", "unit": "%", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0047" },
+    { "metric": "Utility annual investment", "value": "20", "unit": "USD billion per year", "as_of": "2003", "region": "US", "speaker": "Jigar Shah", "at": "p0049" },
+    { "metric": "Utility annual investment", "value": "200", "unit": "USD billion per year", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0049" },
+    { "metric": "CCGT cost multiple versus two years earlier", "value": "3", "unit": "times", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0068" },
+    { "metric": "Gas capacity additions versus EIA forecast of 18 months earlier", "value": "3", "unit": "times", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0068" },
+    { "metric": "Battery storage share of peak in Texas", "value": "19", "unit": "% of peak", "as_of": "2026", "region": "ERCOT", "speaker": "Jigar Shah", "at": "p0083" },
+    { "metric": "Battery storage share of peak in PJM", "value": "0.2", "unit": "% of peak", "as_of": "2026", "region": "PJM", "speaker": "Jigar Shah", "at": "p0083" },
+    { "metric": "Data center load lost in incidents behind the NERC alert", "value": ">1", "unit": "GW", "as_of": "2026-05-04", "region": "North America", "speaker": "Jigar Shah", "at": "p0090" },
+    { "metric": "Expected grid size multiple with electrification", "value": "2 to 3", "unit": "times", "as_of": "2026", "region": "US", "speaker": "David Roberts", "at": "p0093" },
+    { "metric": "Household electricity need met by solar plus battery under NEM 3.0", "value": "92", "unit": "%", "as_of": "2026", "region": "California", "speaker": "Jigar Shah", "at": "p0097" },
+    { "metric": "Cost of home solar plus battery self-supply", "value": "12 to 13", "unit": "cents/kWh", "as_of": "2026", "region": "California", "speaker": "Jigar Shah", "at": "p0097" },
+    { "metric": "Utility retail rate used in the comparison", "value": "19", "unit": "cents/kWh", "as_of": "2026", "region": null, "speaker": "Jigar Shah", "at": "p0098" },
+    { "metric": "Utility director-to-VP pay", "value": "500,000 to 1,000,000", "unit": "USD per year", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0109" },
+    { "metric": "Public utility commission regulator pay", "value": "150,000", "unit": "USD per year", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0103" },
+    { "metric": "Utility CEO pay", "value": ">10,000,000", "unit": "USD per year", "as_of": "2026", "region": "US", "speaker": "Arnab Pal", "at": "p0107" },
+    { "metric": "Governors' races this fall", "value": "36", "unit": "races", "as_of": "2026", "region": "US", "speaker": "Jigar Shah", "at": "p0111" }
+  ],
+  "mental_models": [
+    {
+      "name": "Local blocking as a substitute vote",
+      "explanation": "When people feel their vote and institutions no longer constrain elites, blocking a concrete local project becomes their available lever. Opposition therefore tracks distrust rather than proximity or measured harm, and better impact data will not dissolve it.",
+      "speaker": "Arnab Pal",
+      "at": "p0017"
+    },
+    {
+      "name": "Win-win-win milking",
+      "explanation": "A utility extracts data center money for customer solar, batteries and transmission. The utility claims a customer benefit, the data center claims community gain, and politicians claim they forced it, so each party has a story. Shah's objection is that utilities do not believe in it.",
+      "speaker": "David Roberts",
+      "at": "p0036"
+    },
+    {
+      "name": "Spend-to-earn test for substitutes",
+      "explanation": "Ask whether a proposed resource replaces utility capital. If it does, such as efficiency, batteries or microgrids, expect an investor-owned utility to do only the legal minimum, whatever its merit. Municipal utilities, which have a stronger reason to cut customer costs, may behave differently.",
+      "speaker": "David Roberts",
+      "at": "p0056"
+    },
+    {
+      "name": "Distribution as an unscrutinized spending channel",
+      "explanation": "Compare the review each spending category gets. Generation and transmission face modeling, projections and optimization review, while distribution is presented as mandatory. Capital tends to go where scrutiny is weakest, so regulators should look there first.",
+      "speaker": "David Roberts",
+      "at": "p0054"
+    },
+    {
+      "name": "Capacity is capacity",
+      "explanation": "Judge a resource by whether the power is there when needed, not by whether it comes from a plant, a VPP or distributed assets. Under a time crunch, exploit existing spare capacity first while still building heavy infrastructure for later electrification.",
+      "speaker": "David Roberts",
+      "at": "p0093"
+    },
+    {
+      "name": "Speed needs state capacity",
+      "explanation": "Permitting speed has two levers: cutting requirements and funding the staff who do the work. A deadline with no staff does not speed a review; it removes it. Pay gaps between regulators and those they regulate weaken the same capacity.",
+      "speaker": "David Roberts",
+      "at": "p0110"
+    },
+    {
+      "name": "Populist signal, technocratic delivery",
+      "explanation": "Pair a few high-profile policies that show a leader hears the anger with competent governing behind them, choosing gestures that do not cause lasting damage. Roberts offers ROE cuts and a short moratorium as examples of the former.",
+      "speaker": "David Roberts",
+      "at": "p0125"
+    },
+    {
+      "name": "Hope beats fear only when offered",
+      "explanation": "Pal reduces politics to hope and fear: without a credible hopeful offer, fear wins. On data centers that means offering the public a stake in the gains and visible cost reductions rather than a different villain.",
+      "speaker": "Arnab Pal",
+      "at": "p0120"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Governors in the 2026 races will be pushed to run against data centers and utilities in order to win.",
+      "speaker": "Jigar Shah",
+      "at": "p0033",
+      "quote": "They’re all basically forced to be anti-data center and anti-utility",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "About 15 GW of new data centers will still be built each year despite local opposition, shifted to neighborhoods that did not block them.",
+      "speaker": "Jigar Shah",
+      "at": "p0025",
+      "quote": "we’re still gonna get whatever it is, 15 gigawatts of new data centers",
+      "deadline": null
+    },
+    {
+      "text": "Two or three politicians of the Chip Roy and Ralph Norman kind will lose their jobs in the 2026 cycle. The transcript does not state the specific issue behind this.",
+      "speaker": "Jigar Shah",
+      "at": "p0083",
+      "quote": "I think we’ll get two or three of those this cycle alone",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Xavier Becerra, named only as Becerra on air, will become the next governor of California.",
+      "speaker": "Arnab Pal",
+      "at": "p0120",
+      "quote": "if I’m incoming Governor Becerra, and yeah, I’m calling that one right now",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Dominion will try to thwart Virginia Governor Abigail Spanberger's implementation of her energy bills at every step.",
+      "speaker": "Jigar Shah",
+      "at": "p0111",
+      "quote": "which Dominion is gonna try to thwart her at every move",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Scope of bespoke large-load tariffs",
+      "position": "Rules can apply above 100 MW without touching industrial customers, which sit below that size.",
+      "against": "Roberts's worry that bespoke high rates set a precedent harming industrial electrification.",
+      "speaker": "Jigar Shah",
+      "at": "p0033"
+    },
+    {
+      "topic": "Whether community benefits can win consent",
+      "position": "This is a trust problem, so promises of schools, clean power and lower bills will be met with disbelief.",
+      "against": "The view, including Roberts's emphasis on botched communications, that the industry's failure is mainly PR and communications.",
+      "speaker": "Arnab Pal",
+      "at": "p0017"
+    },
+    {
+      "topic": "Utility cooperation on community deals",
+      "position": "Utilities prefer to say data centers paid for transmission upgrades and still oppose customer solar and batteries, so they do not believe in the bargain.",
+      "against": "Roberts's win-win-win case that utilities can use data center money for customer solar and batteries.",
+      "speaker": "Jigar Shah",
+      "at": "p0039"
+    },
+    {
+      "topic": "Housing politics as a guide",
+      "position": "The California housing fight is not over and should not be called won.",
+      "against": "Pal's claim that NIMBY environmentalists have lost to a pro-building movement.",
+      "speaker": "David Roberts",
+      "at": "p0042"
+    },
+    {
+      "topic": "Distributed capacity versus heavy build",
+      "position": "Both are needed, and forecasts of heavy infrastructure are overblown; framing distributed resources as marginal reflects a habit of lecturing the left.",
+      "against": "The Searchlight Institute and Breakthrough Institute consensus, as Pal frames it, treating distributed capacity as a marginal efficiency play.",
+      "speaker": "David Roberts",
+      "at": "p0094"
+    },
+    {
+      "topic": "Hyperscaler-funded grid fund",
+      "position": "A common pool assumes competent utilities and regulators; the money should go to customer-owned batteries instead.",
+      "against": "The American grid infrastructure fund proposal, with money flowing through utilities for transmission and generation.",
+      "speaker": "Jigar Shah",
+      "at": "p0097"
+    },
+    {
+      "topic": "Utility competence",
+      "position": "Utilities and regulators are competent and do what the law allows, so the rules are what must change.",
+      "against": "Shah's framing that the utility and regulator structure is incompetent.",
+      "speaker": "Arnab Pal",
+      "at": "p0099"
+    },
+    {
+      "topic": "Short data center moratoriums",
+      "position": "Shah objects when Roberts floats a six-month or one-year moratorium.",
+      "against": "Roberts's suggestion that a moratorium through the election is an acceptable populist gesture.",
+      "speaker": "Jigar Shah",
+      "at": "p0117"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Data Center Moratorium",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Large Load Tariff",
+    "Large Load Loss Event",
+    "Load Ride-Through",
+    "NERC Level 3 Alert",
+    "Load Growth",
+    "Investor-Owned Utility",
+    "Electric Cooperative",
+    "Public Utility Commission",
+    "Rate Base",
+    "Rate Base Growth",
+    "Averch-Johnson Effect",
+    "Authorized Return on Equity",
+    "Performance-Based Regulation",
+    "Revenue Decoupling",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "System Headroom",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Battery Energy Storage System",
+    "Net Energy Metering",
+    "Net Billing",
+    "Combined-Cycle Gas Turbine",
+    "Energy Affordability",
+    "Rate Freeze",
+    "National Environmental Policy Act"
+  ],
+  "new_concepts": [
+    {
+      "name": "State Capacity for Permitting",
+      "definition": "The staffing, funding and expertise of agencies that perform reviews and oversight, treated as a lever for faster energy build alongside regulatory cuts.",
+      "aliases": ["state capacity", "government capacity"]
+    },
+    {
+      "name": "American Grid Infrastructure Fund",
+      "definition": "A proposed fund into which hyperscalers pay in exchange for faster connections, with the money flowing through utilities to large-scale transmission and generation.",
+      "aliases": ["grid infrastructure fund"]
+    },
+    {
+      "name": "Distribution Spending Scrutiny Gap",
+      "definition": "The lighter regulatory review of utility distribution capital, often presented as mandatory, compared with generation and transmission spending subject to modeling and optimization.",
+      "aliases": ["distribution black box"]
+    }
+  ],
+  "entities": [
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Arnab Pal", "kind": "person" },
+    { "name": "David Roberts", "kind": "person" },
+    { "name": "Deploy Action", "kind": "organization" },
+    { "name": "Searchlight Institute", "kind": "organization" },
+    { "name": "Breakthrough Institute", "kind": "organization" },
+    { "name": "Gallup", "kind": "organization" },
+    { "name": "North American Electric Reliability Corporation", "kind": "agency" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "Dominion", "kind": "company" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Abigail Spanberger", "kind": "person" },
+    { "name": "Mikie Sherrill", "kind": "person" },
+    { "name": "National Environmental Policy Act", "kind": "law" },
+    { "name": "NERC Level 3 Alert of May 4, 2026", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "podcast", "title": "Doing data centers the dumb way", "author": "Jigar Shah and David Roberts", "at": "p0003" },
+    { "kind": "dataset", "title": "Gallup poll on data center opposition", "author": "Gallup", "at": "p0019" },
+    { "kind": "dataset", "title": "Searchlight Institute poll on data centers within five miles", "author": "Searchlight Institute", "at": "p0019" },
+    { "kind": "podcast", "title": "Volts episode on how distribution spending is done and determined", "author": "David Roberts", "at": "p0052" },
+    { "kind": "other", "title": "Writing on the framing of clean energy as feminine", "author": "Jigar Shah and Raj Panju", "at": "p0058" },
+    { "kind": "podcast", "title": "Volts episode with Steve McBee on the clean electrification industry's voice", "author": "David Roberts", "at": "p0071" },
+    { "kind": "podcast", "title": "Politico energy podcast episode with Abigail Spanberger", "author": null, "at": "p0070" },
+    { "kind": "paper", "title": "March paper proposing an American grid infrastructure fund", "author": null, "at": "p0092" },
+    { "kind": "report", "title": "RMI report on unplugging from the grid", "author": "RMI", "at": "p0097" },
+    { "kind": "book", "title": "Abundance", "author": null, "at": "p0101" }
+  ],
+  "open_questions": [
+    "How can low social trust and the degraded information environment be addressed, and who would do it?",
+    "How can public benefits be extracted from large data centers without setting a tariff precedent that burdens later industrial electrification?",
+    "What regulatory design can remove the spend-to-earn incentive once most of the economy runs on the grid?",
+    "If data center funds are created, should the money go through utilities, or directly to customer-owned batteries and solar?",
+    "How much heavy infrastructure will be needed if distributed capacity is fully exploited?",
+    "Would visible bill reductions of 20 to 30% actually shift opinion if opposition stems from distrust and not cost?"
+  ]
+}

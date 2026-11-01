@@ -1,0 +1,609 @@
+{
+  "episode_id": "usea-power-sector-2026-09-29-usea-power-sector-podcast-episode-282",
+  "one_liner": "Gas CCS is an unproven-at-scale power application whose real barriers are a roughly $30/MWh cost gap after 45Q and missing CO2 pipelines and storage, not the capture chemistry, according to its main US lobby.",
+  "summary": "Herman Trabish asks Jessie Stolark of the Carbon Capture Coalition where carbon capture stands as data centers drive new gas generation. Stolark says gas supplies about 40% of US utility-scale power, yet no US gas plant operates with carbon capture. Load growth has flipped the case for CCS on gas, and projects such as Broadwing in Illinois, with Google buying the output, are now in development. EIA points to more than 30 GW of new combined-cycle capacity by 2030, against the 50 to 100 GW Trabish got from an AI chatbot. Stolark calls the technology ready, and Trabish presses her on how it can be proven with no gas plant running. She answers that amine solvent capture is deployed in other sectors at 13 or more US facilities, and that gas is harder because its flue gas is more dilute, which raises separation cost. Capturing 85 to 90% beats leaving emissions unabated, and cost climbs sharply above roughly 95%. The bottleneck she stresses is infrastructure: a little over 5,000 miles of CO2 pipeline and too few storage sites. Geologic storage needs a deep formation under an impermeable cap rock, with CO2 trapped in pores and eventually mineralized; Sleipner in Norway has stored about 30 million tons since 1996. Utilization is mainly enhanced oil recovery, about 18 million tons a year, while chemicals and materials remain costly. On economics she claims firm gas with CCS competes with nuclear and utility-scale batteries but not wind and solar. Costs run up to about $120/MWh, and even with a clean power purchase agreement plus the $85 per ton 45Q credit a gap near $30/MWh remains. She proposes closing it with tradable energy attribute certificates and state portfolio standards that admit clean firm resources, citing emerging work in Texas.",
+  "why_it_matters": "The episode gives a usable cost stack for gas with CCS: about $120/MWh at the upper end and a remaining gap near $30/MWh after 45Q and a clean PPA. That frames gas CCS as dependent on a new certificate or portfolio-standard revenue stream, not on the tax credit alone. Anyone tracking clean firm supply for data centers should watch certificate design, state portfolio eligibility, and CO2 pipeline buildout rather than capture technology. All of this comes from the head of the sector's advocacy coalition, so the cost-competitiveness claims need independent checking.",
+  "signal": 3,
+  "pillars": ["natural-gas", "environmental-markets", "federal-policy-tax", "generation", "demand-load-growth"],
+  "guests": [
+    {
+      "name": "Jessie Stolark",
+      "role": "Executive Director",
+      "org": "Carbon Capture Coalition"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "Where gas and CCS stand today",
+      "summary": "Gas is about 40% of utility-scale power, no US gas plant runs with CCS, and rapid load growth has reopened the question. Broadwing in Illinois and Glacier in Alberta are early projects, and 350 US carbon capture projects across sectors are in development."
+    },
+    {
+      "at": "00:04:05",
+      "title": "How much new gas is coming and what drives it",
+      "summary": "Trabish's 50 to 100 GW chatbot figure meets EIA's more than 30 GW of combined-cycle capacity by 2030. Near-term demand comes from AI data centers, with electrification of transport, buildings and industry behind it."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Readiness and the infrastructure bottleneck",
+      "summary": "Stolark calls capture technology ready but names policy, cost, and especially CO2 transport and storage as the constraints, with a little over 5,000 miles of pipeline today."
+    },
+    {
+      "at": "00:07:50",
+      "title": "Reconciling proven with undeployed on gas",
+      "summary": "Pressed by Trabish, Stolark separates the technology, amine solvents used across sectors at 13 or more US facilities, from its application to gas, where dilute CO2 in flue gas raises cost."
+    },
+    {
+      "at": "00:09:50",
+      "title": "Capture rates and the last few percent",
+      "summary": "Capturing 85 to 90% is far better than unabated emissions. Cost rises steeply above roughly 95 to 98%, and DOE research targets better economics at higher rates."
+    },
+    {
+      "at": "00:12:48",
+      "title": "Geologic storage mechanics and regulation",
+      "summary": "CO2 is compressed and injected about a mile down under an impermeable cap rock, then trapped in pores and mineralized over time. Well materials are regulated, DOE's storage atlas maps potential, and Sleipner shows about 30 years of practice."
+    },
+    {
+      "at": "00:15:23",
+      "title": "Reuse and utilization",
+      "summary": "Net-zero contributions must mostly go to dedicated storage. Enhanced oil recovery already uses about 18 million metric tons of CO2, while chemicals and materials are limited by cost, with cement curing the promising near-term use."
+    },
+    {
+      "at": "00:17:43",
+      "title": "Economics, 45Q and the remaining gap",
+      "summary": "Stolark claims gas with CCS competes with nuclear and utility-scale storage as firm supply. Cost estimates reach about $120/MWh, and a gap of about $30/MWh remains after a clean PPA and the $85 per ton credit."
+    },
+    {
+      "at": "00:19:32",
+      "title": "Market mechanisms to close the gap",
+      "summary": "Energy attribute certificates modeled on renewable energy credits, state clean firm portfolio standards, and certificate work in Texas are offered as ways to pay for low-carbon gas."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Natural gas is the largest source of US utility-scale power, supplying about 40% of generation, per EIA statistics as cited by Jessie Stolark.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:01:45",
+      "quote": "natural gas generation is the largest source of utility scale scale power today providing about 40% of the country's energy",
+      "concepts": ["Energy Information Administration"],
+      "confidence": "high"
+    },
+    {
+      "text": "As of September 2026, no natural gas power plant with carbon capture and storage is operating in the United States, and only a few are under development.",
+      "kind": "fact",
+      "speaker": "Jessie Stolark",
+      "at": "00:02:20",
+      "quote": "there is currently no natural gas power generation generation facility with carbon capture storage operating in the country",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "The move from flat US power demand to rapid demand growth has reversed the case for CCS in the power sector, and developers are taking a second look at applying it to gas plants.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:02:10",
+      "quote": "people are taking a second look at the application of CCS in the power sector",
+      "concepts": ["Carbon Capture and Storage", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Broadwing Energy Center in Illinois is planned as a gas plant with CCS, with Google buying its power output.",
+      "kind": "fact",
+      "speaker": "Jessie Stolark",
+      "at": "00:02:50",
+      "quote": "The project Broadwing Energy Center which Google is going to be buying the the power generation from that",
+      "concepts": ["Carbon Capture and Storage", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Glacier project in Alberta integrates carbon capture and storage with a 15 MW gas-fired cogeneration turbine, a small-scale example of CCS on gas power.",
+      "kind": "fact",
+      "speaker": "Jessie Stolark",
+      "at": "00:03:15",
+      "quote": "integrating carbon capture and storage with a 15 megawatt natural gas fired cogeneration turbine",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 350 carbon capture projects across sectors are in various stages of development in the US, but commercial CCS on gas combined-cycle plants remains limited worldwide.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:03:30",
+      "quote": "there are currently 350 carbon capture projects across sectors in various stages of development",
+      "concepts": ["Carbon Capture and Storage", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "EIA data indicate more than 30 GW of new gas combined-cycle capacity coming online in the US by 2030, according to Jessie Stolark.",
+      "kind": "forecast",
+      "speaker": "Jessie Stolark",
+      "at": "00:05:00",
+      "quote": "over 30 gigawatts of new natural gas combined cycle power, um, coming online by 2030",
+      "concepts": ["Combined-Cycle Gas Turbine", "Energy Information Administration"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Herman Trabish reports an AI chatbot estimate that 50 to 100 GW of new US gas generation could come online in five to eight years, a figure with no primary source given on air.",
+      "kind": "forecast",
+      "speaker": "Herman K. Trabish",
+      "at": "00:04:20",
+      "quote": "anywhere from 50 gigawatts to 100 gigawatts of new natural gas generation is likely to come online",
+      "concepts": ["Load Growth"],
+      "confidence": "low"
+    },
+    {
+      "text": "Stolark attributes near-term US power demand growth to AI data centers, with continued electrification of transport, buildings and some industry also adding load.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:05:50",
+      "quote": "power demand certainly in the short term is coming from those AI-driven data centers",
+      "concepts": ["Data Center", "Load Growth", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "CO2 transport and storage infrastructure has become the real bottleneck for getting carbon capture projects online, according to the Carbon Capture Coalition, which has an interest in supporting this buildout.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:07:05",
+      "quote": "transport and storage infrastructure that has emerged as a real bottleneck",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States has a little over 5,000 miles of CO2 pipelines, which Stolark says must grow for CCS to scale on gas plants and across sectors.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:07:20",
+      "quote": "We have a little over 5,000 mi of CO2 pipelines in the United States",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Amine capture works in three steps: a chemical solvent separates CO2 from the emission stream, the CO2 is compressed, and it is then transported and stored. Amines are the most established of the capture pathways.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:08:15",
+      "quote": "a chemical solvent in most cases that is used to separate the CO2 from the emission stream, and then um you compress that CO2 um and then transport and store it",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Stolark says the US has at least 13 operating carbon capture facilities, adding that the true count may be higher, and uses this to argue the technology is proven even though it is undeployed on gas power.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:09:05",
+      "quote": "We have 13 um operational carbon capture facilities in the US.",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capturing CO2 from gas plant flue gas costs more than from other sources because the CO2 concentration in the stream is lower, which is one reason CCS has not deployed at scale on gas.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:09:30",
+      "quote": "it is going to be more expensive to separate CO2 from a natural gas um uh flue gas you know from stream because the relative concentration of CO2 is lower",
+      "concepts": ["Carbon Capture and Storage", "Combined-Cycle Gas Turbine"],
+      "confidence": "high"
+    },
+    {
+      "text": "Stolark argues the real problem is unabated emissions, so a gas plant capturing only 85 to 90% of its CO2 is far better than one capturing none.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:10:50",
+      "quote": "even if you are only capturing 85 or 90%, that is much much better than capturing none",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capture cost is nonlinear in capture rate: there is a tipping point above roughly 95 to 98% where capturing the last CO2 becomes far more expensive and the cost-benefit may fail.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:11:35",
+      "quote": "there's kind of a a tipping point where it gets extremely more expensive to capture and we're talking above 95% capture and maybe even 98% capture",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geologic CO2 storage needs a well-characterized deep rock formation, often about a mile underground, with an impermeable cap rock above it acting as a natural barrier to the injected CO2.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:13:45",
+      "quote": "an impermeable rock above the storage formation and it acts as a natural barrier to that CO2",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Injected CO2 is held over time by physical trapping in the rock's microscopic pores and eventually by remineralization into rock.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:14:00",
+      "quote": "it becomes trapped in the rock um between the pores of the rock at a microscopic level and eventually, you know, remineralizes",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Norway's Sleipner, the longest-operating CO2 storage facility, has injected about 30 million metric tons since 1996, which Stolark cites as evidence of a well-understood commercial practice.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:15:10",
+      "quote": "injected about 30 million metric tons of CO2 since they began operating in 1996",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of CCS's contribution to net-zero goals must go to dedicated geologic storage rather than reuse, according to Stolark.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:16:00",
+      "quote": "are going to have to be directed towards dedicated geologic storage",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US already uses about 18 million metric tons of CO2 for enhanced oil recovery, stimulating secondary and tertiary production in existing wells. Stolark did not state the period, which is presumably annual.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:16:15",
+      "quote": "we're already using about 18 million metric tons of CO2 in the United States",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Converting CO2 into chemicals and materials remains a nascent market because CO2 is a very stable molecule and conversion is expensive, though cement curing and additives are active uses.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:16:40",
+      "quote": "it's just much more expensive to convert CO2, which is a very stable molecule, into chemicals or other things",
+      "concepts": ["Carbon Capture and Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Stolark claims gas with CCS is very cost-competitive with nuclear and utility-scale battery storage as firm 24/7 supply, but higher cost than wind and solar. She gave no comparison figures, and she leads the sector's advocacy coalition.",
+      "kind": "opinion",
+      "speaker": "Jessie Stolark",
+      "at": "00:18:40",
+      "quote": "it is very cost-competitive with nuclear, um, as well as utility-scale battery storage",
+      "concepts": ["Carbon Capture and Storage", "Clean Firm Power"],
+      "confidence": "low"
+    },
+    {
+      "text": "The 45Q tax credit pays $85 per metric ton for CO2 that is captured and then stored or utilized.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:20",
+      "quote": "the 45Q tax credit which is $85 a ton per metric ton for CO2 captured and then stored or utilized",
+      "concepts": ["Carbon Oxide Sequestration Credit", "Carbon Capture Credit Parity"],
+      "confidence": "high"
+    },
+    {
+      "text": "Upper estimates of the cost of applying CCS to the gas power fleet are around $120/MWh. The transcript garbles the unit as megawatts per hour, and whether this is the added cost or an all-in cost is unclear on air.",
+      "kind": "number",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:32",
+      "quote": "kind of range upper estimates around 120 megawatts per hour megawatt hour",
+      "concepts": ["Carbon Capture and Storage", "Levelized Cost of Energy"],
+      "confidence": "low"
+    },
+    {
+      "text": "The economics of gas with CCS are a cost stack: start from the CCS cost in $/MWh, convert the $/ton 45Q credit into $/MWh, add revenue from a clean power purchase agreement, and what remains is a gap of about $30/MWh that some estimates cite.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:45",
+      "quote": "put that around um $30 a megawatt hour um kind of gap that needs to be filled",
+      "concepts": ["Carbon Capture and Storage", "Carbon Oxide Sequestration Credit", "Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy attribute certificates for gas with CCS, modeled on tradable renewable energy credits, are one proposed way to pay for its low-carbon value and close the cost gap.",
+      "kind": "mechanism",
+      "speaker": "Jessie Stolark",
+      "at": "00:20:10",
+      "quote": "energy creating energy attribute certificates as one example",
+      "concepts": ["Energy Attribute Certificate", "Renewable Energy Certificate", "Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "States are starting to add clean firm resources to their portfolio standards, and making gas with CCS eligible is one policy option under consideration.",
+      "kind": "fact",
+      "speaker": "Jessie Stolark",
+      "at": "00:21:40",
+      "quote": "including those in their portfolio standards these resources",
+      "concepts": ["Renewable Portfolio Standard", "Clean Energy Standard", "Clean Firm Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas and ERCOT are looking at certificates to value CCS in their market, according to Stolark, who gave no details.",
+      "kind": "fact",
+      "speaker": "Jessie Stolark",
+      "at": "00:22:05",
+      "quote": "in Texas in ERCOT you know they're also looking at you know creating certificates",
+      "concepts": ["Energy Attribute Certificate", "Carbon Capture and Storage"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Natural gas share of US utility-scale power",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:01:45"
+    },
+    {
+      "metric": "Operating gas power plants with CCS",
+      "value": "0",
+      "unit": "plants",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:02:20"
+    },
+    {
+      "metric": "Glacier project gas-fired cogeneration turbine with CCS",
+      "value": "15",
+      "unit": "MW",
+      "as_of": "2026-09",
+      "region": "Alberta, Canada",
+      "speaker": "Jessie Stolark",
+      "at": "00:03:15"
+    },
+    {
+      "metric": "Carbon capture projects across sectors in development",
+      "value": "350",
+      "unit": "projects",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:03:30"
+    },
+    {
+      "metric": "New gas generation over five to eight years, AI chatbot estimate",
+      "value": "50 to 100",
+      "unit": "GW",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Herman K. Trabish",
+      "at": "00:04:20"
+    },
+    {
+      "metric": "New gas combined-cycle capacity online by 2030, per EIA",
+      "value": "over 30",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:05:00"
+    },
+    {
+      "metric": "CO2 pipeline length",
+      "value": "a little over 5,000",
+      "unit": "miles",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:07:20"
+    },
+    {
+      "metric": "Operational carbon capture facilities, a floor per the speaker",
+      "value": "13",
+      "unit": "facilities",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:09:05"
+    },
+    {
+      "metric": "Capture rate of concern to skeptics",
+      "value": "85 to 90",
+      "unit": "percent of CO2",
+      "as_of": "2026-09",
+      "region": null,
+      "speaker": "Herman K. Trabish",
+      "at": "00:10:10"
+    },
+    {
+      "metric": "Capture rate above which cost rises steeply",
+      "value": "95 to 98",
+      "unit": "percent of CO2",
+      "as_of": "2026-09",
+      "region": null,
+      "speaker": "Jessie Stolark",
+      "at": "00:11:35"
+    },
+    {
+      "metric": "Typical CO2 injection depth",
+      "value": "about 1",
+      "unit": "mile",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:13:30"
+    },
+    {
+      "metric": "Cumulative CO2 injected at Sleipner since 1996",
+      "value": "about 30",
+      "unit": "million metric tons",
+      "as_of": "2026-09",
+      "region": "Norway",
+      "speaker": "Jessie Stolark",
+      "at": "00:15:10"
+    },
+    {
+      "metric": "CO2 used for enhanced oil recovery, period not stated",
+      "value": "about 18",
+      "unit": "million metric tons",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:16:15"
+    },
+    {
+      "metric": "45Q credit for captured CO2 stored or utilized",
+      "value": "85",
+      "unit": "$/metric ton",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:20"
+    },
+    {
+      "metric": "Upper estimate of CCS cost on the gas fleet, unit corrected from the transcript's megawatts per hour",
+      "value": "about 120",
+      "unit": "$/MWh",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:32"
+    },
+    {
+      "metric": "Remaining cost gap after a clean PPA and 45Q",
+      "value": "about 30",
+      "unit": "$/MWh",
+      "as_of": "2026-09",
+      "region": "US",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Technology proven versus application proven",
+      "explanation": "Separate whether a technology works at all from whether it works on a given source. Amine capture is deployed across sectors, but on gas power it is undeployed because dilute flue gas and a recent demand shift changed the economics. A claim of proven should say proven where.",
+      "speaker": "Jessie Stolark",
+      "at": "00:08:15"
+    },
+    {
+      "name": "Concentration sets separation cost",
+      "explanation": "The lower the CO2 concentration in a stream, the more it costs to separate. Rank capture sources by concentration, and expect gas flue gas to sit above more concentrated sources on the cost curve.",
+      "speaker": "Jessie Stolark",
+      "at": "00:09:30"
+    },
+    {
+      "name": "Abatement cost tipping point",
+      "explanation": "Abatement is cheap until the last few percent, then steeply expensive. For CCS the turn comes above roughly 95 to 98% capture. Trabish adds that renewables researchers say the same of the last 10% of emissions, so the practical target is to get to about 90% first and deal with the rest later.",
+      "speaker": "Herman K. Trabish",
+      "at": "00:12:30"
+    },
+    {
+      "name": "Tons to MWh cost stack",
+      "explanation": "To judge gas with CCS, put everything in $/MWh: start with the CCS cost, convert the $/ton credit into $/MWh, subtract clean PPA and credit revenue, and name the residual as the amount a new market mechanism must supply. Stolark's figures are about $120/MWh at the upper end and about $30/MWh of residual.",
+      "speaker": "Jessie Stolark",
+      "at": "00:19:45"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More than 30 GW of new US gas combined-cycle capacity will come online by 2030, citing EIA.",
+      "speaker": "Jessie Stolark",
+      "at": "00:05:00",
+      "quote": "over 30 gigawatts of new natural gas combined cycle power, um, coming online by 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether carbon capture is proven for gas power",
+      "position": "Trabish challenges the claim that capture is proven when no gas plant runs it. Stolark replies that the technology is proven across sectors and that gas differs in demand history and cost, not in basic chemistry.",
+      "against": "Stolark's statement that the technology is proven, challenged by host Herman Trabish",
+      "speaker": "Herman K. Trabish",
+      "at": "00:07:50"
+    },
+    {
+      "topic": "Size of the new gas buildout",
+      "position": "Stolark cites EIA's more than 30 GW by 2030 rather than the 50 to 100 GW chatbot estimate. Trabish leaves open which is closer and declines to debate it.",
+      "against": "The 50 to 100 GW estimate Trabish obtained from an AI chatbot",
+      "speaker": "Jessie Stolark",
+      "at": "00:05:00"
+    },
+    {
+      "topic": "Value of capture below 100 percent",
+      "position": "Capturing 85 to 90% is worthwhile because the alternative being built is unabated gas.",
+      "against": "Unnamed skeptics recalled by Trabish who discounted CCS for capturing only 85% to 90% of CO2",
+      "speaker": "Jessie Stolark",
+      "at": "00:10:50"
+    }
+  ],
+  "concepts": [
+    "Carbon Capture and Storage",
+    "Carbon Oxide Sequestration Credit",
+    "Carbon Capture Credit Parity",
+    "Clean Firm Power",
+    "Combined-Cycle Gas Turbine",
+    "Energy Attribute Certificate",
+    "Renewable Energy Certificate",
+    "Renewable Portfolio Standard",
+    "Clean Energy Standard",
+    "Power Purchase Agreement",
+    "Levelized Cost of Energy",
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Electrification",
+    "Energy Information Administration"
+  ],
+  "new_concepts": [
+    {
+      "name": "Amine Solvent Capture",
+      "definition": "Post-combustion carbon capture that uses amine chemical solvents to separate CO2 from an emission stream before compression and transport. It is the most established capture pathway.",
+      "aliases": ["amine capture", "amine scrubbing"]
+    },
+    {
+      "name": "Geologic CO2 Storage",
+      "definition": "Permanent injection of compressed CO2 into a deep, well-characterized rock formation under an impermeable cap rock, where it is trapped in pores and mineralizes over time.",
+      "aliases": ["geologic storage", "dedicated geologic storage", "cap rock storage"]
+    },
+    {
+      "name": "CO2 Enhanced Oil Recovery",
+      "definition": "Injecting CO2 into existing oil wells to stimulate secondary and tertiary production, the largest current US market for captured CO2.",
+      "aliases": ["CO2 EOR", "CO2-EOR"]
+    },
+    {
+      "name": "CO2 Pipeline",
+      "definition": "Pipeline that moves compressed CO2 from capture sites to storage or utilization sites. The US network of a little over 5,000 miles is cited as a CCS bottleneck.",
+      "aliases": ["CO2 pipelines", "carbon dioxide pipeline"]
+    },
+    {
+      "name": "Carbon Capture Rate",
+      "definition": "The share of a source's CO2 that a capture system removes, usually 85 to 90% or higher, with cost rising sharply as it approaches 100%.",
+      "aliases": ["capture rate", "capture efficiency"]
+    }
+  ],
+  "entities": [
+    { "name": "Carbon Capture Coalition", "kind": "organization" },
+    { "name": "Jessie Stolark", "kind": "person" },
+    { "name": "Herman K. Trabish", "kind": "person" },
+    { "name": "United States Energy Association", "kind": "organization" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Department of Energy", "kind": "agency" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Broadwing Energy Center", "kind": "company" },
+    { "name": "Sleipner", "kind": "organization" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "Carbon Oxide Sequestration Credit", "kind": "law" }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Energy Information Administration electricity generation statistics",
+      "author": "Energy Information Administration",
+      "at": "00:01:45"
+    },
+    {
+      "kind": "report",
+      "title": "Carbon Storage Atlas",
+      "author": "US Department of Energy",
+      "at": "00:14:45"
+    }
+  ],
+  "open_questions": [
+    "How does the $85 per ton 45Q credit convert to $/MWh for a gas combined-cycle plant at a given heat rate and capture rate, given that the conversion was mentioned but not worked on air?",
+    "Is the $120/MWh figure an added cost of CCS or an all-in cost, and what assumptions sit behind the $30/MWh gap?",
+    "Can gas with CCS really match nuclear and utility-scale storage on firm cost once independent figures replace the coalition's claim?",
+    "Who will buy energy attribute certificates for low-carbon gas, and at what price, and will states admit CCS into portfolio standards?",
+    "How fast can CO2 pipelines and storage sites scale beyond about 5,000 miles of pipe to serve new gas plants?",
+    "Will the new gas plants be built capture-ready, or will they lock in unabated emissions before the cost gap closes?"
+  ]
+}

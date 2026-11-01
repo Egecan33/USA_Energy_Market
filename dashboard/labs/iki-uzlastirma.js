@@ -35,6 +35,9 @@
     rtLoss: { label: 'Real-time loss bileşeni', ...PRICE_LIMIT },
   };
 
+  // How far off the schedule a steady hour can run before the charge starts.
+  const bandEdge = (daMw) => Math.max(daMw * SHARE_TEST, MWH_TEST);
+
   const minuteOf = (i) => (i + 1) * MINUTES;
   const SLOTS = Array.from({ length: INTERVALS }, (_, i) => i + 1);
   for (const slot of SLOTS) {
@@ -77,10 +80,13 @@
     if (rtMw.every((mw) => mw === daMw)) reason = 'none';
     else if (devs.every((dev) => dev === 0)) reason = 'share';
     else if (!assessed) reason = 'mwh';
+    const offSchedule = mean(rtMw.map((mw) => Math.abs(mw - daMw)));
     return {
       assessed, reason, hourly, mwh, rate,
       amount: mwh * rate,
       counted: devs.filter((dev) => dev > 0).length,
+      // Not a PJM rule. The chart sets it beside the cliff to show what the cliff adds.
+      excessOnly: Math.max(offSchedule - bandEdge(daMw), 0) * rate,
     };
   }
 
@@ -179,7 +185,7 @@
   // draws as a jump and not as a slope between two grid points.
   function sweep(v) {
     const top = axisTop(v);
-    const edge = Math.max(v.daMw * SHARE_TEST, MWH_TEST);
+    const edge = bandEdge(v.daMw);
     const step = top / 2000;
     const points = [v.rtMw, v.daMw];
     for (let i = 0; i <= 48; i += 1) points.push((top * i) / 48);
@@ -254,6 +260,7 @@
       const grid = (title, prefix, unit, step, limits) => {
         const node = group(title, 'intervals');
         node.style.gridTemplateColumns = 'repeat(3, minmax(0, 1fr))';
+        node.style.alignItems = 'end';
         for (const slot of SLOTS) {
           const key = `${prefix}${slot}`;
           const { min, max } = limits[key];
@@ -359,26 +366,38 @@
         return `${lead} ${r.shape < 0 ? 'Üretim, fiyatın yüksek olduğu aralıklarda düştü.' : 'Üretim, fiyatın yüksek olduğu aralıklarda arttı.'}`;
       });
 
+      const mwAxis = { label: 'Real-time üretim, MW', format: (q) => num(q, Number.isInteger(q) ? 0 : 1) };
+
+      // Both hour charts carry two series: the shape reads against its counterfactual, and the
+      // chart runtime prints the word null in place of the legend on a single series.
       const netChart = (v) => {
         if (v.mode !== 'hour') return null;
+        const at = sweep(v).map((q) => [q, compute({ ...v, rtMw: q })]);
         return {
           type: 'line',
-          title: 'Üretime göre net gelir, $',
-          x: { label: 'Real-time üretim, MW', format: (q) => num(q, 1) },
+          title: 'Üretime göre gelir, $',
+          x: mwAxis,
           y: { format: usd },
-          series: [{ name: 'Net gelir', points: sweep(v).map((q) => [q, compute({ ...v, rtMw: q }).net]) }],
+          series: [
+            { name: 'Net gelir', points: at.map(([q, r]) => [q, r.net]) },
+            { name: 'Day-ahead satış yokken', points: at.map(([q, r]) => [q, r.physical]) },
+          ],
           marker: v.rtMw,
         };
       };
 
       const chargeChart = (v) => {
         if (v.mode !== 'hour') return null;
+        const at = sweep(v).map((q) => [q, compute({ ...v, rtMw: q }).uplift]);
         return {
           type: 'line',
           title: 'Üretime göre sapma payı, $',
-          x: { label: 'Real-time üretim, MW', format: (q) => num(q, 1) },
+          x: mwAxis,
           y: { format: usd },
-          series: [{ name: 'Sapma payı', points: sweep(v).map((q) => [q, compute({ ...v, rtMw: q }).uplift.amount]) }],
+          series: [
+            { name: 'PJM kuralı: tamamı', points: at.map(([q, u]) => [q, u.amount]) },
+            { name: 'Aşan kısım olsaydı', points: at.map(([q, u]) => [q, u.excessOnly]) },
+          ],
           marker: v.rtMw,
         };
       };
@@ -392,7 +411,7 @@
           x: { label: 'Dakika', format: (minute) => num(minute, 0) },
           y: { format: usd },
           series: [
-            { name: 'Beş dakikalık uzlaştırma', points: start.concat(r.intervals.map((row) => [row.minute, row.cumulative])) },
+            { name: 'Beş dakikalık', points: start.concat(r.intervals.map((row) => [row.minute, row.cumulative])) },
             {
               name: 'Saat ortalaması',
               points: start.concat(r.intervals.map((row, i) => [row.minute, (r.hourlyBalancing * (i + 1)) / INTERVALS])),

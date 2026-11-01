@@ -1,0 +1,505 @@
+{
+  "episode_id": "energy-capital-2026-09-30-how-far-can-batteries-stretch-texas",
+  "one_liner": "Batteries sited next to the transmission constraints a data center creates can relieve them more per MW than curtailing the data center itself, until load size and rare severing failures make the fleet explode.",
+  "summary": "Joshua Rhodes interviews Chase Dowling of Base Power about the company and its September 2026 paper with Piq Energy, Flexibility Without Curtailment. Dowling first lays out the model: Base designs, builds, installs and operates 20 kW, 40 kWh home batteries, keeps ownership, charges a subscription, and uses the fleet to lower its cost to serve as a Texas retailer. For regulated utilities it acts like an instrumented EPC, delivering co-branded fleets and handing over control in about six months. The generator port stretches backup through a multi-day outage because the inverter covers AC start-up while a small generator covers average load. The paper then attacks the assumption that large-load flexibility means turning down. Data center opportunity costs can reach $40,000/MWh or six digits, so curtailment is expensive. Instead, Dowling argues, resources should be added near the constraint. A constraint is a line paired with a contingency, and a load's effect on it depends on its shift factor. A battery beside the line gives about 1 MW of relief per MW, while a distant data center may give half. So 80 MW of sited batteries clears all constraints from 100 MW at Burleson. The result does not scale evenly: 200 MW takes about 300 MW for 25 of 30 constraints and about 1,200 MW for all, because extreme failures sever parts of the system. West Texas also lacks the homes. Dowling concedes those cases still need transmission, generation or SB 6 style emergency curtailment, and says batteries handle the 80 to 85 percent of constraints that recur. The proposed commercial form is that data centers accepting curtailment in ERCOT's batch process pay for the fleets, which homes host for backup. The barrier is that no market pays for transmission relief, and ERCOT's ADER Phase 4 must model fleets at transmission substations. All of this comes from an interested party describing its own study.",
+  "why_it_matters": "It gives a concrete, shift-factor-based way to think about whether storage can substitute for large-load curtailment, with figures showing where that stops working. Anyone following ERCOT's batch process, PCLR elections or ADER Phase 4 can use it to test distributed storage claims: siting and modelling at the transmission substation decide the value, the fleet required grows faster than the load, and today no product pays a battery for transmission relief. The numbers come from a study co-written by a company that would sell the fleets, so they need independent checking.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "storage-flexibility",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Chase Dowling",
+      "role": "Head of market operations",
+      "org": "Base Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What Base Power has built since 2023",
+      "summary": "Base now has over 600 MWh installed across Texas, regulated utility partnerships, and a first market outside Texas in Chicago, aimed at PJM's capacity shortage."
+    },
+    {
+      "at": "p0007",
+      "title": "Manufacturing home batteries as a grid resource",
+      "summary": "Base builds batteries to be grid resources first, with heat rejection for Texas summers, and keeps software and factory side by side so problems such as inverter derating get fixed quickly."
+    },
+    {
+      "at": "p0010",
+      "title": "The homeowner value proposition",
+      "summary": "Base owns the battery, the customer pays a subscription and gets a discounted time-of-use rate plus backup, and Base uses the coordinated fleet to manage its own cost to serve."
+    },
+    {
+      "at": "p0015",
+      "title": "Generator port and extended backup",
+      "summary": "A 20 kW inverter handles short AC compressor demand while a 4 kW portable generator matches average home load, so a roughly $500 generator can replace a $12,000 to $15,000 pad-mounted unit in a long outage."
+    },
+    {
+      "at": "p0018",
+      "title": "Deployment speed and what limits it",
+      "summary": "Base energizes about 2 MW a day, equal to a 200 MW plant every 100 days, and the binding limit moves between installers and supply chain from day to day."
+    },
+    {
+      "at": "p0024",
+      "title": "Regulated utilities and who controls the batteries",
+      "summary": "Utilities run the fleet themselves through EMS or ADMS integration while Base acts like an EPC, with El Paso Electric addressing a substation constraint and CoServ adding to its peaking portfolio."
+    },
+    {
+      "at": "p0027",
+      "title": "Lessons from Texas for PJM",
+      "summary": "The transferable skill is operational: warehousing, truck rolls, permitting and market integration that can be repeated in each new geography."
+    },
+    {
+      "at": "p0029",
+      "title": "Flexibility Without Curtailment: the premise",
+      "summary": "Flexibility is usually read as turning load down, but data center opportunity costs are so high that adding resources to widen the operating envelope may be far cheaper."
+    },
+    {
+      "at": "p0033",
+      "title": "Why location matters at Burleson",
+      "summary": "New load creates constraints across many lines at different shift factors, so batteries near a constraint have more effect per MW than a distant data center curtailing."
+    },
+    {
+      "at": "p0038",
+      "title": "How 80 MW hosts 100 MW",
+      "summary": "Constraints occur at many buses while few buses can host large loads, so scattered 10 to 20 MW battery pockets can act more directly on each constraint than the load can."
+    },
+    {
+      "at": "p0040",
+      "title": "Bigger loads and the long tail",
+      "summary": "The result weakens as load grows and depends on homes being nearby, and extreme contingencies that sever the system need far larger fleets, new wires or emergency curtailment."
+    },
+    {
+      "at": "p0045",
+      "title": "Batch process, curtailment risk and who pays",
+      "summary": "Data centers accepting curtailment to connect sooner have a reason to fund fleets near their constraints, provided ERCOT models the fleets at transmission substations."
+    },
+    {
+      "at": "p0049",
+      "title": "How big this can get",
+      "summary": "Dowling puts the Texas opportunity on the order of gigawatts, while noting that nobody builds batteries as transmission resources today because no market exists for it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Dowling says Base Power, founded at the end of 2023, had a little over 600 MWh of home batteries installed by about September 2026.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0019",
+      "quote": "We’re a little over 600 MWh in the ground today.",
+      "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Base Power's Base Core home battery is rated 20 kW and 40 kWh, against about 7 kW and 14 kWh for typical consumer home batteries, while a single-family home's peak summer load is about 4 to 5 kW after levelling out AC cycling.",
+      "kind": "fact",
+      "speaker": "Chase Dowling",
+      "at": "p0011",
+      "quote": "is a 20 kW, 40 kWh battery",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "In Texas retail competition areas Base Power pays for and keeps the battery, the customer pays a monthly subscription, about $12 in some deregulated territories, and receives a discounted time-of-use rate and backup, while Base uses the battery to offset its cost to serve.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0011",
+      "quote": "Base retains the operations of the battery to offset the customer’s cost to serve",
+      "concepts": ["Retail Electric Provider", "Time-of-Use Rate", "Behind-the-Meter Storage"],
+      "confidence": "high"
+    },
+    {
+      "text": "A home battery with a generator port avoids sizing a generator for AC start-up: the 20 kW inverter covers the compressor's few minutes of demand, and if the generator charges at or above the hourly average consumption of about 4 kW, the battery never runs out of energy.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0016",
+      "quote": "then you never actually run out of energy in the battery",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dowling compares a portable 4 kW generator at about $500 with the $12,000 to $15,000 pad-mounted generator needed to meet a 10 to 14 kW AC demand directly.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0016",
+      "quote": "a pad-mounted generator that’s $12,000, $15,000",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar panels alone cannot back up a home because they are not grid-forming, so a home inverter that can form a grid is what makes them usable in an outage.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0017",
+      "quote": "solar panels alone aren’t a grid-forming tool",
+      "concepts": ["Grid-Forming Inverter", "Behind-the-Meter Solar"],
+      "confidence": "high"
+    },
+    {
+      "text": "Base says it energizes about 2 MW of batteries a day, which by Dowling's comparison with a 200 MW site taking at best 3 years to interconnect places it among the fastest storage developers in Texas.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0019",
+      "quote": "Base is one of the fastest storage developers in Texas right now",
+      "concepts": ["Speed to Power", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "For regulated utilities Base acts like an instrumented EPC: it splits a utility-scale battery into home-sized units, runs a co-branded customer program, and hands control to the utility through its EMS or ADMS.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0026",
+      "quote": "we just simply hand the keys over to that utility",
+      "concepts": ["Virtual Power Plant", "Peaking Power Plant", "Vertically Integrated Utility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Dowling claims Base can deliver a utility 100 MW of distributed peaking capacity in 6 months rather than the 3 years of a conventional project.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0025",
+      "quote": "we can get you that 100 MW you need in 6 months, not 3 years",
+      "concepts": ["Speed to Power", "Peaking Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Multi-gigawatt data centers can cause balancing and dispatch problems for a balancing authority simply by tripping off the grid, which is why they are coming to be treated as responsible counterparties rather than passive load.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0030",
+      "quote": "They become a responsible counterparty to it",
+      "concepts": ["Large Load", "Load Flexibility", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Dowling cites a paper by Farhad Billimoria and a colleague putting data center opportunity cost of turning down at upwards of $40,000/MWh, and in some cases hundreds of thousands of dollars per MWh.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0031",
+      "quote": "these numbers were upwards of $40,000 a megawatt hour, in some cases six digits",
+      "concepts": ["Value of Lost Load", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dowling argues that a data center's curtailment opportunity cost would reach ratepayers one way or another, though the episode does not show the mechanism by which it would.",
+      "kind": "opinion",
+      "speaker": "Chase Dowling",
+      "at": "p0031",
+      "quote": "would be felt by ratepayers one way or another",
+      "concepts": ["Large Load Rate Impact", "Load Flexibility"],
+      "confidence": "low"
+    },
+    {
+      "text": "Dowling defines a transmission constraint as a line paired with a contingency, the failure mode under which that line is monitored; TDUs such as Oncor test new connections for room on lines across operating conditions, times of year and failure modes.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0034",
+      "quote": "Constraint is like a transmission line and a contingency.",
+      "concepts": ["N-1 Criterion", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Dowling says many transmission constraint violations today last less than a couple of hours, which is the time scale that makes batteries a plausible remedy.",
+      "kind": "fact",
+      "speaker": "Chase Dowling",
+      "at": "p0036",
+      "quote": "many are less than a couple of hours",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Added load does not put its full MW on every constraint: flow change on a constraint equals the load's shift factor at that bus times the MW added, and Dowling gives factors as low as a half or a third, so 1 MW of load may add only 0.33 to 0.5 MW to a given constraint.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0036",
+      "quote": "in the industry it’s called a, a shift factor",
+      "concepts": ["Power Transfer Distribution Factor", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Because relief scales with shift factor, a battery next to a constrained line gives about 1 MW of relief per MW injected, while a farther data center curtailing 1 MW gives about 0.5 MW, implying about 2 MW of curtailment to match 1 MW of well-sited battery output.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0037",
+      "quote": "One megawatt of injection from those batteries can realize 1 MW of relief on that constraint",
+      "concepts": ["Power Transfer Distribution Factor", "Load Flexibility", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the Base Power and Piq Energy study, about 80 MW of strategically sited batteries, in pockets of 10 to 20 MW, cleared every constraint created by a 100 MW data center at Burleson on the Oncor system.",
+      "kind": "number",
+      "speaker": "Chase Dowling",
+      "at": "p0037",
+      "quote": "ameliorated by 80 MW of strategically sited batteries",
+      "concepts": ["Aggregate Distributed Energy Resource", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Less than 1 MW of batteries can host 1 MW of load because tens of thousands of Texas buses can take small hardware but few can take 100 MW of load, so batteries can sit at the constraint while the data center sits wherever land and high-voltage transformers allow.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0039",
+      "quote": "there’s not tens of thousands of buses that can host 100 MW of load",
+      "concepts": ["Power Transfer Distribution Factor", "Point of Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As summarized by Rhodes, the study's 200 MW case needed about 300 MW of batteries to clear 25 of 30 constraints and about 1,200 MW to clear all of them, a ratio of 6 MW of battery per MW of load against 0.8 in the 100 MW case.",
+      "kind": "number",
+      "speaker": "Joshua Rhodes",
+      "at": "p0040",
+      "quote": "You need about 300 MW to alleviate 25 of the 30 constraints",
+      "concepts": ["Aggregate Distributed Energy Resource", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home battery aggregation fits data centers of about 100 to 300 MW in the exurbs of major metros, and Dowling concedes it probably does not work in West Texas, such as west of Abilene, where there are too few homes to aggregate a multi-hundred-MW fleet.",
+      "kind": "opinion",
+      "speaker": "Chase Dowling",
+      "at": "p0041",
+      "quote": "there simply aren’t enough homes in West Texas",
+      "concepts": ["Virtual Power Plant", "Large Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "The long tail of required fleet size comes from extreme contingencies that sever whole parts of the system, since lost generation must then be made up on both sides of the break, which needs a large amount of generation rather than local relief.",
+      "kind": "mechanism",
+      "speaker": "Chase Dowling",
+      "at": "p0042",
+      "quote": "it oftentimes severs whole parts of the system",
+      "concepts": ["N-1 Criterion", "Texas Senate Bill 6"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dowling claims a reasonably sized battery fleet can handle 80 to 85 percent of monitored constraints at much lower cost than a data center curtailing for several hours; this comes from a vendor's study, and no cost figure was given.",
+      "kind": "opinion",
+      "speaker": "Chase Dowling",
+      "at": "p0043",
+      "quote": "You can deal with 80 percent, 85 percent of all of the constraints that are monitored",
+      "concepts": ["Aggregate Distributed Energy Resource", "Load Flexibility"],
+      "confidence": "low"
+    },
+    {
+      "text": "Dowling presents SB 6 as aimed at extreme failures, where very large loads must help keep the grid from collapsing, and separates that from the common events that batteries can handle.",
+      "kind": "opinion",
+      "speaker": "Chase Dowling",
+      "at": "p0042",
+      "quote": "this is kind of what SB 6 was getting after",
+      "concepts": ["Texas Senate Bill 6", "Firm Load Shed"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dowling's proposed deal is that a data center electing curtailable status in ERCOT's batch process to connect faster pays for a battery fleet at target substations, avoiding most curtailment, while host homes receive outage protection.",
+      "kind": "opinion",
+      "speaker": "Chase Dowling",
+      "at": "p0047",
+      "quote": "the data center can pay for an aggregate fleet of batteries at these target substations",
+      "concepts": ["Batch Study", "Non-Firm Load Service", "Aggregate Distributed Energy Resource"],
+      "confidence": "low"
+    },
+    {
+      "text": "Dowling says ERCOT is proposing, as the fourth phase of the ADER pilot, to model and dispatch battery aggregations at the transmission substation level, so they can be recognized in both planning and operations.",
+      "kind": "fact",
+      "speaker": "Chase Dowling",
+      "at": "p0048",
+      "quote": "what the ERCOT is proposing as the fourth phase to the ADER pilot",
+      "concepts": ["Aggregate Distributed Energy Resource", "Aggregate Distributed Energy Storage Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Dowling says nobody is building batteries as a transmission resource today because no market for it really exists, and Rhodes adds that transmission companies cannot own generation.",
+      "kind": "fact",
+      "speaker": "Chase Dowling",
+      "at": "p0050",
+      "quote": "no one is building batteries in a fashion as a transmission resource today",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes says, while warning he may have the details wrong, that a training data center moving weights from RAM to disk may need about 4 hours to stop and 4 to restart, so a 15-minute curtailment becomes about an 8-hour interruption.",
+      "kind": "mechanism",
+      "speaker": "Joshua Rhodes",
+      "at": "p0033",
+      "quote": "for a 15-minute interval, it’s like an 8-hour interruption",
+      "concepts": ["AI Training Workload", "Flexible Data Center"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "Base Power installed battery energy", "value": "a little over 600", "unit": "MWh", "as_of": "2026-09", "region": "US, mainly Texas", "speaker": "Chase Dowling", "at": "p0019" },
+    { "metric": "Base Power energization rate", "value": "about 2", "unit": "MW/day", "as_of": "2026-09", "region": "US, mainly Texas", "speaker": "Chase Dowling", "at": "p0019" },
+    { "metric": "Base Core battery power rating", "value": "20", "unit": "kW", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0011" },
+    { "metric": "Base Core battery energy rating", "value": "40", "unit": "kWh", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0011" },
+    { "metric": "Typical consumer home battery rating", "value": "7 kW, 14 kWh", "unit": null, "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0011" },
+    { "metric": "Base subscription fee in some deregulated territories", "value": "about 12", "unit": "USD/month", "as_of": "2026-09", "region": "Texas", "speaker": "Chase Dowling", "at": "p0011" },
+    { "metric": "Single-family home peak summer load, cycling levelled out", "value": "4 to 5", "unit": "kW", "as_of": "2026-09", "region": "Texas", "speaker": "Chase Dowling", "at": "p0012" },
+    { "metric": "Home hourly average consumption used for generator sizing", "value": "about 4", "unit": "kW", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0016" },
+    { "metric": "Pad-mounted home generator cost", "value": "12,000 to 15,000", "unit": "USD", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0016" },
+    { "metric": "Portable 4 kW generator cost", "value": "about 500", "unit": "USD", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0017" },
+    { "metric": "Winter Storm Uri outage duration in Texas, as recalled", "value": "4", "unit": "days", "as_of": "2021-02", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0016" },
+    { "metric": "Interconnection time for a 200 MW utility-scale battery site", "value": "3 at best", "unit": "years", "as_of": "2026-09", "region": "Texas", "speaker": "Chase Dowling", "at": "p0019" },
+    { "metric": "Base delivery time for a 100 MW utility fleet", "value": "6", "unit": "months", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0025" },
+    { "metric": "Data center opportunity cost of turning down, low end", "value": "upwards of 40,000", "unit": "USD/MWh", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0031" },
+    { "metric": "Energy price Dowling uses as the ratepayer comparison", "value": "4", "unit": "cents/kWh", "as_of": "2026-09", "region": null, "speaker": "Chase Dowling", "at": "p0031" },
+    { "metric": "Shift factor of a data center on a nearby constraint, example", "value": "0.33 to 0.5", "unit": "MW flow per MW load", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0036" },
+    { "metric": "Relief per MW from a battery beside the constraint", "value": "1", "unit": "MW per MW", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0037" },
+    { "metric": "Relief per MW from curtailing a farther data center, example", "value": "0.5", "unit": "MW per MW", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0037" },
+    { "metric": "Batteries to clear all constraints from a 100 MW load at Burleson", "value": "80", "unit": "MW", "as_of": "2026-09", "region": "ERCOT, Oncor", "speaker": "Chase Dowling", "at": "p0037" },
+    { "metric": "Battery pocket size in the Burleson case", "value": "10 to 20", "unit": "MW", "as_of": "2026-09", "region": "ERCOT, Oncor", "speaker": "Chase Dowling", "at": "p0037" },
+    { "metric": "Batteries to clear 25 of 30 constraints in the 200 MW case", "value": "about 300", "unit": "MW", "as_of": "2026-09", "region": "ERCOT", "speaker": "Joshua Rhodes", "at": "p0040" },
+    { "metric": "Batteries to clear all constraints in the 200 MW case", "value": "about 1,200", "unit": "MW", "as_of": "2026-09", "region": "ERCOT", "speaker": "Joshua Rhodes", "at": "p0040" },
+    { "metric": "Share of monitored constraints a reasonable fleet can handle", "value": "80 to 85", "unit": "percent", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0043" },
+    { "metric": "Data center size range suited to home battery aggregation", "value": "100 to 300", "unit": "MW", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0041" },
+    { "metric": "Time to build 765 kV lines in Texas", "value": "10 at best", "unit": "years", "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0052" },
+    { "metric": "Texas opportunity for storage as a transmission resource", "value": "on the order of gigawatts", "unit": null, "as_of": "2026-09", "region": "ERCOT", "speaker": "Chase Dowling", "at": "p0052" }
+  ],
+  "mental_models": [
+    {
+      "name": "Constraint equals line plus contingency",
+      "explanation": "A transmission constraint is not just a line but a line under a named failure mode. Connection studies check room on each pair across operating conditions, so one new load can raise a whole list of constraints, including on lines it does not touch.",
+      "speaker": "Chase Dowling",
+      "at": "p0034"
+    },
+    {
+      "name": "Mechanical advantage from shift factor",
+      "explanation": "Relief on a constraint equals MW moved times the mover's shift factor on that constraint. A resource at factor 1 beats one at 0.5 two to one, so compare remedies by relief per MW and not by nameplate. Dowling's analogy is a person beside the light switch against a data center reaching for it with a long stick across the room.",
+      "speaker": "Chase Dowling",
+      "at": "p0039"
+    },
+    {
+      "name": "Good enough grid: serve the common contingencies",
+      "explanation": "Split failures into common events (breakers opening, plants tripping) and rare severing events. Serve the first group with cheap distributed resources and leave the second to emergency curtailment and bulk investment, rather than sizing the remedy for the worst case. Fleet required rises steeply near full coverage, 300 MW for 25 of 30 constraints against 1,200 MW for all of them.",
+      "speaker": "Chase Dowling",
+      "at": "p0043"
+    },
+    {
+      "name": "Inverter for peak, generator for average",
+      "explanation": "Separate power from energy in backup: an oversized inverter with a battery buffer covers short peaks such as a compressor cycle, while the energy source needs only to match average load. The same logic suggests that sizing the fuel source to the peak overbuilds it. Rhodes likens it to an extended-range EV.",
+      "speaker": "Chase Dowling",
+      "at": "p0016"
+    },
+    {
+      "name": "Cut a utility-scale battery into residential pieces",
+      "explanation": "Treat a distributed fleet as a utility-scale project split across existing home interconnections. It avoids substations, gen-ties and studies and allows delivery in months, with install crews, permitting and supply chain becoming the limits instead of the queue.",
+      "speaker": "Chase Dowling",
+      "at": "p0025"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Base Power will reach about 1 GWh of installed storage by the end of 2026, though the target is tight.",
+      "speaker": "Chase Dowling",
+      "at": "p0019",
+      "quote": "We’re shooting for a gigawatt hour on the storage capacity.",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Base Power will not reach 1 GW of installed battery power until 2027.",
+      "speaker": "Chase Dowling",
+      "at": "p0019",
+      "quote": "We won’t hit on a power basis a gigawatt till next year.",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Texas's 765 kV lines will take at least 10 years to build.",
+      "speaker": "Chase Dowling",
+      "at": "p0052",
+      "quote": "it’s gonna take us 10 years at best to get these 765 kV lines built",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What large-load flexibility should mean",
+      "position": "Flexibility should come from adding resources that widen the grid's operating envelope, because curtailment at data center opportunity costs is far too expensive.",
+      "against": "The common view that load flexibility means the load turns down, as Texas steel mills have done.",
+      "speaker": "Chase Dowling",
+      "at": "p0032"
+    },
+    {
+      "topic": "Designing for every contingency",
+      "position": "Most constraints can be handled cheaply with sited batteries, so accepting that a few extreme ones go unsolved is reasonable.",
+      "against": "The habit among grid planners of not thinking of the grid in this good enough way.",
+      "speaker": "Chase Dowling",
+      "at": "p0043"
+    },
+    {
+      "topic": "MW of resource needed per MW of load",
+      "position": "Well-sited batteries can host more load than their own MW, as 80 MW did for 100 MW at Burleson.",
+      "against": "The intuitive view, voiced by Rhodes as what people might think, that 100 MW of load needs at least 100 MW of resources.",
+      "speaker": "Chase Dowling",
+      "at": "p0039"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Aggregate Distributed Energy Resource",
+    "Aggregate Distributed Energy Storage Resource",
+    "Distributed Energy Resource",
+    "Power Transfer Distribution Factor",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Large Load",
+    "Large Load Interconnection",
+    "Batch Study",
+    "Controllable Load Resource",
+    "Non-Firm Load Service",
+    "Value of Lost Load",
+    "Speed to Power",
+    "Time-of-Use Rate",
+    "Retail Electric Provider",
+    "Peaking Power Plant",
+    "Grid-Forming Inverter",
+    "765-Kilovolt Transmission",
+    "N-1 Criterion",
+    "Locational Marginal Pricing",
+    "AI Training Workload"
+  ],
+  "new_concepts": [
+    {
+      "name": "Provisional Controllable Load Resource",
+      "definition": "An ERCOT large-load connection path in which a load connects sooner as a controllable load resource and ERCOT can curtail power above an agreed firm level.",
+      "aliases": ["PCLR", "provisional CLR", "provisional curtailable resource"]
+    },
+    {
+      "name": "Storage as a Transmission Resource",
+      "definition": "Using batteries sited near a transmission constraint to relieve it by injecting power, in place of or ahead of new wires, a role that had no market in Texas as of 2026.",
+      "aliases": ["storage as transmission", "battery as transmission asset", "transmission resource battery"]
+    }
+  ],
+  "entities": [
+    { "name": "Base Power", "kind": "company" },
+    { "name": "Piq Energy", "kind": "company" },
+    { "name": "ERCOT", "kind": "market" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "Oncor", "kind": "company" },
+    { "name": "El Paso Electric", "kind": "company" },
+    { "name": "CoServ", "kind": "company" },
+    { "name": "Austin Energy", "kind": "company" },
+    { "name": "NERC", "kind": "organization" },
+    { "name": "Chase Dowling", "kind": "person" },
+    { "name": "Joshua Rhodes", "kind": "person" },
+    { "name": "Tom Nudell", "kind": "person" },
+    { "name": "Farhad Billimoria", "kind": "person" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Batch Zero", "kind": "event" },
+    { "name": "Winter Storm Uri", "kind": "event" }
+  ],
+  "references": [
+    { "kind": "paper", "title": "Flexibility Without Curtailment", "author": "Piq Energy and Base Power", "at": "p0029" },
+    { "kind": "paper", "title": "The value of compute load: what cloud markets reveal about the potential for flexible data centers", "author": "Farhad Billimoria and Conleigh Byers", "at": "p0031" }
+  ],
+  "open_questions": [
+    "What does a fleet that clears 80 to 85 percent of constraints cost, and how does that compare with the curtailment it avoids? The episode gives no fleet cost.",
+    "Will ERCOT adopt ADER Phase 4 so that fleets are modelled at the transmission substation in planning and operations?",
+    "What product or market would pay a battery for transmission relief, given that transmission owners cannot own generation?",
+    "Can home batteries stay available during a constraint if the same fleet is also used for retail cost management, ancillary services and customer backup?",
+    "How much of the Burleson result carries to other buses, given that it depends on local topology and nearby homes?",
+    "What is the combined path for loads that want both curtailment rights and generation, and could it appear in Batch 1?"
+  ]
+}

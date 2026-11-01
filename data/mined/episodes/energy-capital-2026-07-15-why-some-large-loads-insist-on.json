@@ -1,0 +1,559 @@
+{
+  "episode_id": "energy-capital-2026-07-15-why-some-large-loads-insist-on",
+  "one_liner": "Texas's largest buyers argue large loads should pay transmission on approved capacity, with early work pointing to a minimum charge near 85% of contract demand as the rate-neutral level for other customers.",
+  "summary": "Bryn Baker, who leads the Texas Energy Buyers Alliance, a buyer trade group, opens by sizing corporate procurement: 143 GW of announced US clean capacity since 2014, a third of it in Texas. She says Texas beats PJM on cheap power, direct contracting and land, and argues that large loads can spread fixed grid costs over a wider base rather than raise bills. On ERCOT's batch process, she cites ERCOT's June 2 estimates of about 35 GW of firm loads and about 65 GW of studied and allocated loads, against a peak near 86 GW. Her complaint is a qualification deadlock: projects need study results to finance, yet must show tenants, contractors and security before getting those results, so the total will likely shrink and some real projects will fall out. She wants loads already studied under the Regional Planning Group included, energized only when their wires are ready. On cost allocation, 4CP rewards peak avoidance but shifts cost to residential customers, while 12CP moves toward energy-based allocation. About $37 billion of transmission is already baked in, raising costs about 3.5% a year before new loads arrive. TEBA proposed billing large loads on approved capacity, and an unfinished study suggests about 85% of contract demand holds others harmless; higher cuts their rates, but 100% would remove the demand response incentive. The second half covers ERCOT's newly approved energy attribute certificate program, a technology-neutral, potentially hourly registry built on ERCOT data that could let buyers claim nuclear or storage and could track purchased flexibility. Baker closes by warning that prolonged connection barriers will teach loads to run behind the meter, locking in a parallel system, and by calling for economic transmission planning with longer benefit horizons.",
+  "why_it_matters": "This is the buyer-side position in the Texas fight over who pays for transmission. A minimum demand charge near 85% of contract demand would change the economics of 4CP avoidance for loads over 75 MW and is a concrete number to test against the PUCT outcome. The episode also marks ERCOT's approval of an all-generation certificate registry, which could shape how nuclear, storage and flexibility are monetized. The 85% figure and the benefit studies come from an interested party and an unfinished study, so they need independent checking.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "demand-load-growth",
+    "regional-markets",
+    "environmental-markets",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Bryn Baker",
+      "role": "Senior Director of Policy for Organized Markets; leader of the Texas Energy Buyers Alliance",
+      "org": "Corporate Energy Buyers Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0003",
+      "title": "Who TEBA represents and the corporate buyer market",
+      "summary": "TEBA is the Texas chapter of the Corporate Energy Buyers Association. Baker sizes its membership and corporate clean procurement nationally and in Texas, with demand moving toward clean firm power."
+    },
+    {
+      "at": "p0007",
+      "title": "Why Texas beats PJM for large loads",
+      "summary": "Baker credits low-cost power, direct contracting, speed, land and a pro-business climate, and notes large loads include oil and gas and advanced manufacturing as well as data centers."
+    },
+    {
+      "at": "p0010",
+      "title": "What data centers offer the average ratepayer",
+      "summary": "Baker argues that capital, tax revenue and load growth spread fixed system costs over a broader base, and that TEBA began as a defense of cheap generation options against legislative restriction."
+    },
+    {
+      "at": "p0014",
+      "title": "Batch Zero and the qualification problem",
+      "summary": "ERCOT's move from serial to batch study, its firm and studied-and-allocated estimates, and the chicken-and-egg problem between study results, security and project viability."
+    },
+    {
+      "at": "p0020",
+      "title": "Transmission planning and the 765 kV case",
+      "summary": "Baker argues loads studied under the Regional Planning Group should be included in Batch Zero and that aging lines, hardening and load growth all support moving to 765 kV in an integrated plan."
+    },
+    {
+      "at": "p0024",
+      "title": "4CP versus 12CP and minimum demand charges",
+      "summary": "The hosts define the cost shift under 4CP. Baker explains the staff 12CP proposal, tiering for loads over 75 MW and TEBA's capacity-based charge, with preliminary results near 85% of contract demand."
+    },
+    {
+      "at": "p0028",
+      "title": "Energy attribute certificates",
+      "summary": "ERCOT's board approved a technology-neutral certificate program on June 2. Baker explains how certificates work, why they can pull new technologies to market and how they could track purchased flexibility."
+    },
+    {
+      "at": "p0035",
+      "title": "EAC process, timeline and what is novel",
+      "summary": "The program goes to the commission, then to an RFP for a third-party administrator, with vendor approval no earlier than December and ERCOT-sourced data as the differentiator."
+    },
+    {
+      "at": "p0039",
+      "title": "Market mood and the behind-the-meter risk",
+      "summary": "Baker sees a mixed but workable mood, and warns that if islanding becomes the only path, loads will get good at it and lock in infrastructure outside the shared grid."
+    },
+    {
+      "at": "p0047",
+      "title": "Renewables, batteries and economic transmission planning",
+      "summary": "Baker cites cost studies on keeping renewables and storage in the market, then argues for an economic planning framework with longer benefit horizons and proper evaluation of advanced transmission technologies."
+    }
+  ],
+  "claims": [
+    {
+      "text": "TEBA says it was the first organization, when the Texas proceeding opened in September 2025, to propose that large loads pay transmission charges on approved capacity, in effect minimum contract demand charges.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0027",
+      "quote": "large loads should pay transmission charges according to their approved capacity",
+      "concepts": ["Minimum Billing Demand", "Contract Demand", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Preliminary results from a TEBA-backed study, still only about midway, suggest a minimum demand charge near 85% of contracted demand keeps rates neutral for other customers, and a higher level could reduce their rates.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0027",
+      "quote": "a minimum demand charge sort of in the 85% of contracted demand is where you hold other customers harmless",
+      "concepts": ["Minimum Billing Demand", "Contract Demand", "Large Load Rate Impact"],
+      "confidence": "low"
+    },
+    {
+      "text": "Baker argues a minimum transmission charge should stay below 100% of contract demand so a coincident-peak component still rewards large loads for demand response.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0027",
+      "quote": "not at 100%, because you still want to incentivize some of that demand response benefit",
+      "concepts": ["Minimum Billing Demand", "Four Coincident Peak", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under ERCOT's 4CP method, as the host describes it, a customer's share of the transmission bill depends on its usage in the four highest demand moments of the summer, one in each month, so a load that powers down then cuts its bill.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "p0024",
+      "quote": "your share of the transmission bill is based on how much power you were using in those exact moments",
+      "concepts": ["Four Coincident Peak", "Coincident Peak", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission costs that large loads avoid through 4CP curtailment are picked up by other customers, including residential customers who cannot time their demand the same way.",
+      "kind": "mechanism",
+      "speaker": "Matt Boms",
+      "at": "p0024",
+      "quote": "Get picked up by everybody else, including residential customers",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Adding coincident peaks to the allocator moves cost allocation toward average energy consumption, so moving from 4CP to 12CP helps residential customers and weakens the reward for peak management.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0026",
+      "quote": "The more CPs you add, the more you’re just moving toward an energy consumption based allocation",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation", "Large Load Rate Impact"],
+      "confidence": "high"
+    },
+    {
+      "text": "PUCT staff's 12CP proposal creates tiers under which large loads over 75 MW also carry a minimum charge in their bill, a feature TEBA generally supports.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0026",
+      "quote": "Large loads over 75 megawatts also now have an element of their bill that is made up by minimum charges",
+      "concepts": ["Four Coincident Peak", "Minimum Billing Demand", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "About $37 billion of transmission cost is already baked into the Texas system, which Baker says raises costs about 3.5% a year on average for all consumers before counting new large loads.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0026",
+      "quote": "about 37 billion in transmission cost just baked into the system",
+      "concepts": ["Transmission Cost Allocation", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker's affordability case for large loads is arithmetic: spreading fixed system costs across a broader base can neutralize or even reduce increases for other customers, including residential customers.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0012",
+      "quote": "the basic math of spreading fixed costs in the system across a broader base",
+      "concepts": ["Large Load Rate Impact", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT said at its June 2, 2026 board meeting that about 35 GW of new large loads are likely to qualify as firm loads in the Batch Zero base case, with about 65 GW more as studied and allocated loads.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0015",
+      "quote": "about 35 gigawatts of new large loads are likely to qualify for the base case",
+      "concepts": ["Batch Zero", "Batch Study", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Baker puts the top end of new Texas large loads at 110 GW over the next five years, roughly double a system peak of about 86 GW, though her two Batch Zero categories sum to about 100 GW.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0016",
+      "quote": "a top end of 110 gigawatts of new loads over the next five years",
+      "concepts": ["Batch Zero", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batch Zero criteria beyond studies and security, such as a general contractor, tenant contracts and zoning approval, create a circular problem because viability depends on study results while planning depends on viable projects.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0018",
+      "quote": "Large loads can’t determine project viability without the interconnection study results",
+      "concepts": ["Batch Zero", "Batch Study", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers may have to post significant and increasingly non-refundable security to enter ERCOT studies, yet they cannot secure financing without the cost and timing certainty those studies provide.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0019",
+      "quote": "increasingly non-refundable security to enter studies",
+      "concepts": ["Batch Zero", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker says Batch Zero screening removes speculative projects as intended but also cuts real viable ones, some with long-standing interconnection requests, and she questions how objective the approved standards are.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0019",
+      "quote": "it is cutting out real viable projects",
+      "concepts": ["Batch Zero", "Large Load Interconnection"],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT had about 40 GW of loads studied in recently approved Regional Planning Group transmission projects, and it overlaps with loads expected to qualify through interconnection studies, so some of that capacity will likely be reallocated.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0021",
+      "quote": "about 40 gigawatts in a bucket of loads studied in recently approved RPG transmission projects",
+      "concepts": ["Batch Zero", "Transmission Cost Allocation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "TEBA argues RPG-studied loads should stay in Batch Zero but remain unenergized until their planned transmission capacity is available, which it says addresses the underlying reliability concern.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0022",
+      "quote": "you would not energize those loads studied under RPG unless or until that transmission capacity becomes available",
+      "concepts": ["Batch Zero", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of mid-2026, ERCOT says it plans to overhaul transmission planning and place it inside the batch process, which would link load, generation and transmission planning.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0022",
+      "quote": "they plan to overhaul how transmission is planned and put it all within the batch process",
+      "concepts": ["Batch Study"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large corporate buyers have publicly announced 143 GW of new US utility-scale clean capacity since 2014, with about 48 GW, one third, in Texas and about half of the announced total operating.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0006",
+      "quote": "publicly announced contracts for 143 gigawatts of new utility scale clean energy capacity since 2014",
+      "concepts": ["Power Purchase Agreement", "Clean Firm Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's board approved an energy attribute certificate program on June 2, 2026, about a year and a half after TEBA proposed a broader tracking system for the state's generation.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0029",
+      "quote": "we proposed to ERCOT to create this broader energy tracking system",
+      "concepts": ["Energy Attribute Certificate"],
+      "confidence": "high"
+    },
+    {
+      "text": "An energy attribute certificate records when, where and how electricity was generated, optionally hourly, and works like a banking ledger: electrons cannot be traced, but ownership of the generation claim can.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0031",
+      "quote": "a tracking instrument that tells you when, where, how electricity was generated",
+      "concepts": ["Energy Attribute Certificate", "Granular Certificate", "Hourly Matching"],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas renewable energy certificates can be issued only to renewable generators, so buyers cannot claim nuclear generation today, and a technology-neutral certificate would give that output a tradable revenue stream.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0031",
+      "quote": "RECs can only be issued to renewable generators",
+      "concepts": ["Renewable Energy Certificate", "Energy Attribute Certificate", "Clean Firm Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Baker proposes that data centers could buy flexibility from others, such as neighborhood battery and solar systems: the capacity credit would arrive through the retail electricity provider while the EAC tracks the transaction and its attributes.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0034",
+      "quote": "a capacity credit, which would come through the retail electricity provider",
+      "concepts": ["Energy Attribute Certificate", "Load Flexibility", "Virtual Power Plant", "Retail Electric Provider"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker says data centers are generally not inherently flexible because they can switch to diesel backup only so often, so they may need to source flexibility from elsewhere.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0034",
+      "quote": "data centers are generally not inherently flexible",
+      "concepts": ["Flexible Data Center", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After board approval, the ERCOT EAC program goes to the commission, then to an RFP for a third-party administrator that the board would approve no earlier than December 2026, with certificates following in 2027.",
+      "kind": "fact",
+      "speaker": "Bryn Baker",
+      "at": "p0036",
+      "quote": "a third party administrator will build and run this new system",
+      "concepts": ["Energy Attribute Certificate"],
+      "confidence": "high"
+    },
+    {
+      "text": "The ERCOT certificate program differs from independent voluntary registries because its underlying data comes from ERCOT, down to the watt hour, and it is meant as a step toward all-generation tracking.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0038",
+      "quote": "the data down to the watt hour is coming from ERCOT",
+      "concepts": ["Energy Attribute Certificate", "Renewable Energy Certificate Tracking System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker says ERCOT planning compresses the benefits of multi-decade transmission projects into a one-to-three-year horizon, which she calls too short for assets that last decades.",
+      "kind": "mechanism",
+      "speaker": "Bryn Baker",
+      "at": "p0051",
+      "quote": "collapse it down into one to three year horizon of benefits",
+      "concepts": ["Transmission Benefit-Cost Ratio", "Long Range Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The host says ERCOT builds transmission mainly as reliability lines and has built only one or two economic planning lines ever.",
+      "kind": "fact",
+      "speaker": "Matt Boms",
+      "at": "p0050",
+      "quote": "we have built only one or two economic planning lines ever",
+      "concepts": ["Long Range Transmission Planning"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker says transmission entities lack an incentive to weigh customer economics, which she gives as a reason advanced transmission technologies are not fully evaluated despite being among the cheapest and fastest capacity options.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0051",
+      "quote": "one of the reasons why we’re not fully evaluating advanced transmission technologies",
+      "concepts": ["Grid-Enhancing Technology", "Advanced Conductor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker cites an Aurora report finding that restricting renewables could raise Texas power bills 10% and that renewables and storage cut wholesale costs about $1 billion a month.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0048",
+      "quote": "restricting renewables could raise power bills 10%",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "TEBA's own study found that cutting off some generation resources would raise Texas wholesale power costs by $15 billion over the next 15 years, a result from an interested buyer group.",
+      "kind": "number",
+      "speaker": "Bryn Baker",
+      "at": "p0048",
+      "quote": "wholesale power costs rise by $15 billion over the next 15 years",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Baker warns that behind-the-meter supply is costly for large loads, but that if it becomes their only path they will become good at it and lock in long-lived infrastructure outside the shared grid.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0046",
+      "quote": "the longer that that becomes their only path, the more they’re gonna get pretty good at it",
+      "concepts": ["Behind-the-Meter Generation", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Baker says Texas needs to replace the electrical equivalent of two- and four-lane highways with eight-lane highways through 765 kV lines, justified by aging assets and hardening before counting large loads.",
+      "kind": "opinion",
+      "speaker": "Bryn Baker",
+      "at": "p0023",
+      "quote": "convert the electrical equivalent of two and four lane highways to eight lane highways",
+      "concepts": ["765-Kilovolt Transmission"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Share of the Fortune 500 working with TEBA", "value": "about one fifth", "unit": null, "as_of": "2026-07", "region": "United States", "speaker": "Bryn Baker", "at": "p0004"},
+    {"metric": "Combined market capitalization of TEBA membership", "value": "about 36 trillion", "unit": "USD", "as_of": "2026-07", "region": "United States", "speaker": "Bryn Baker", "at": "p0004"},
+    {"metric": "Corporate-announced new utility-scale clean capacity since 2014", "value": "143", "unit": "GW", "as_of": "2026", "region": "United States", "speaker": "Bryn Baker", "at": "p0006"},
+    {"metric": "Texas share of corporate-announced clean capacity", "value": "about 48 (one third)", "unit": "GW", "as_of": "2026", "region": "Texas", "speaker": "Bryn Baker", "at": "p0006"},
+    {"metric": "Share of corporate-announced clean capacity now operating", "value": "about half", "unit": null, "as_of": "2026", "region": "United States", "speaker": "Bryn Baker", "at": "p0006"},
+    {"metric": "Batch Zero firm loads likely to qualify for the base case", "value": "about 35", "unit": "GW", "as_of": "2026-06-02", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0015"},
+    {"metric": "Batch Zero studied and allocated loads", "value": "about 65", "unit": "GW", "as_of": "2026-06-02", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0015"},
+    {"metric": "Top end of new large loads over five years, as stated; the two categories above sum to 100", "value": "110", "unit": "GW", "as_of": "2026-06", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0016"},
+    {"metric": "Current ERCOT system peak", "value": "about 86", "unit": "GW", "as_of": "2026-06", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0016"},
+    {"metric": "Loads studied in recently approved RPG transmission projects", "value": "about 40", "unit": "GW", "as_of": "2026-06", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0021"},
+    {"metric": "Transmission spending at stake in the 4CP and 12CP allocation fight", "value": "30 plus", "unit": "USD billion", "as_of": "2026-07", "region": "ERCOT", "speaker": "Matt Boms", "at": "p0024"},
+    {"metric": "Number of coincident peaks in the current allocator", "value": "4", "unit": "peaks per year", "as_of": "2026-07", "region": "ERCOT", "speaker": "Matt Boms", "at": "p0024"},
+    {"metric": "Number of coincident peaks in the staff proposal", "value": "12", "unit": "peaks per year", "as_of": "2026-07", "region": "ERCOT", "speaker": "Matt Boms", "at": "p0024"},
+    {"metric": "Large-load tier threshold for minimum charges in the staff proposal", "value": "75", "unit": "MW", "as_of": "2026-07", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0026"},
+    {"metric": "Transmission cost already baked into the system", "value": "about 37", "unit": "USD billion", "as_of": "2026-07", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0026"},
+    {"metric": "Annual cost growth for all consumers without new large loads", "value": "about 3.5", "unit": "percent per year", "as_of": "2026-07", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0026"},
+    {"metric": "Preliminary rate-neutral minimum demand charge", "value": "about 85", "unit": "percent of contracted demand", "as_of": "2026-07", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0027"},
+    {"metric": "Market stakeholders in the EAC program process", "value": "60 plus", "unit": "stakeholders", "as_of": "2026-06", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0036"},
+    {"metric": "Power bill increase from restricting renewables, per Aurora", "value": "10", "unit": "percent", "as_of": "2025", "region": "Texas", "speaker": "Bryn Baker", "at": "p0048"},
+    {"metric": "Wholesale cost reduction from renewables and storage, per Aurora", "value": "about 1", "unit": "USD billion per month", "as_of": "2025", "region": "Texas", "speaker": "Bryn Baker", "at": "p0048"},
+    {"metric": "Wholesale cost increase from cutting off some resources, per TEBA's study", "value": "15", "unit": "USD billion over 15 years", "as_of": "2026", "region": "Texas", "speaker": "Bryn Baker", "at": "p0048"},
+    {"metric": "Benefit horizon used in current transmission planning", "value": "1 to 3", "unit": "years", "as_of": "2026-07", "region": "ERCOT", "speaker": "Bryn Baker", "at": "p0051"},
+    {"metric": "Economic planning lines ever built", "value": "1 or 2", "unit": "lines", "as_of": "2026-07", "region": "ERCOT", "speaker": "Matt Boms", "at": "p0050"}
+  ],
+  "mental_models": [
+    {
+      "name": "Rate-neutral minimum demand level",
+      "explanation": "Set a large load's minimum transmission charge as a share of contract demand. Too low and other customers absorb the cost, at about 85% they are held harmless, above that their rates can fall, and at 100% the load has no reason to respond at peaks. The right level balances rate protection against the value of retained flexibility.",
+      "speaker": "Bryn Baker",
+      "at": "p0027"
+    },
+    {
+      "name": "More coincident peaks approach energy allocation",
+      "explanation": "The number of peaks in a coincident-peak allocator acts as a dial. Few peaks reward load that can avoid specific hours, while many peaks approach allocation by average energy use, shifting benefit toward customers who cannot control timing.",
+      "speaker": "Bryn Baker",
+      "at": "p0026"
+    },
+    {
+      "name": "Interconnection chicken and egg",
+      "explanation": "Loads need study results to judge viability and raise finance, while planners need viable projects before they can plan, and security must be posted before either is known. A filter meant to remove speculative projects can therefore also remove real ones when its requirements depend on the output of the study.",
+      "speaker": "Bryn Baker",
+      "at": "p0018"
+    },
+    {
+      "name": "Certificates as a banking ledger",
+      "explanation": "Treat electricity attributes like money in a bank. You cannot trace a physical dollar or electron, but a ledger shows who owns the claim, so a certificate can make generation attributes tradable and auditable without physical delivery.",
+      "speaker": "Bryn Baker",
+      "at": "p0031"
+    },
+    {
+      "name": "Grid fixed-cost spreading",
+      "explanation": "When a system's costs are largely fixed, new load that pays enough toward them lowers the share carried by everyone else. The net bill effect then depends on whether its contribution exceeds the new investment it causes, which is why the allocation rule matters as much as the load growth.",
+      "speaker": "Bryn Baker",
+      "at": "p0012"
+    },
+    {
+      "name": "The behind-the-meter learning curve",
+      "explanation": "Going behind the meter costs large loads more than a grid connection, but each year it remains the only path makes them better at it. The cost to everyone else is the lost fixed-cost contribution and long-lived duplicate infrastructure.",
+      "speaker": "Bryn Baker",
+      "at": "p0046"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The headline Batch Zero total of qualifying load will fall, perhaps significantly, once developers face the summer 2026 deadlines.",
+      "speaker": "Bryn Baker",
+      "at": "p0019",
+      "quote": "we’re likely to see that top line number sort of shave off, perhaps significantly",
+      "deadline": "2026-08-07"
+    },
+    {
+      "text": "ERCOT's board will approve a third-party EAC vendor no earlier than December 2026, with the system built and certificates issued during 2027.",
+      "speaker": "Bryn Baker",
+      "at": "p0036",
+      "quote": "approve whoever that vendor is no earlier than December of this year",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "Certificate registries will consolidate over time and the ERCOT program will become the national gold standard for all-generation tracking, which Baker states as a hope.",
+      "speaker": "Bryn Baker",
+      "at": "p0038",
+      "quote": "the hope is that the registries will consolidate",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Inclusion of RPG-studied loads in Batch Zero",
+      "position": "Loads studied in approved Regional Planning Group projects should be included, because transmission capacity is being planned for them and they would not be energized until it exists.",
+      "against": "ERCOT's Batch Zero approach, under which some of that capacity is likely to be reallocated to other loads.",
+      "speaker": "Bryn Baker",
+      "at": "p0022"
+    },
+    {
+      "topic": "Batch Zero screening as a filter for speculation",
+      "position": "The screening removes speculative projects but also real viable ones, and the objectivity of the standards remains an open question.",
+      "against": "The view, attributed to unnamed others, that attrition is simply the intended weeding out of speculative projects.",
+      "speaker": "Bryn Baker",
+      "at": "p0019"
+    },
+    {
+      "topic": "Treating 12CP as a sufficient fix",
+      "position": "Coincident-peak allocation keeps value by rewarding response under stress, so the useful reform is a minimum charge on approved capacity below 100%, rather than only adding peaks.",
+      "against": "PUCT staff's 12CP proposal, which Baker describes as a middle-ground compromise.",
+      "speaker": "Bryn Baker",
+      "at": "p0026"
+    },
+    {
+      "topic": "Reliability-only transmission planning",
+      "position": "Reliability criteria are the bedrock but miss cost-efficient projects, so planning should weigh multi-value benefits over longer horizons.",
+      "against": "ERCOT's current practice of planning around reliability violations with a one-to-three-year benefit view.",
+      "speaker": "Bryn Baker",
+      "at": "p0051"
+    },
+    {
+      "topic": "Restricting renewables and storage in Texas",
+      "position": "The state cannot afford to close off the fastest, cheapest generation options when it needs every available megawatt.",
+      "against": "Legislative action, unnamed in the episode, that would have closed those options and prompted TEBA's founding.",
+      "speaker": "Bryn Baker",
+      "at": "p0012"
+    }
+  ],
+  "concepts": [
+    "Four Coincident Peak",
+    "Coincident Peak",
+    "Transmission Cost Allocation",
+    "Minimum Billing Demand",
+    "Contract Demand",
+    "Large Load",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Large Load Tariff",
+    "Batch Zero",
+    "Batch Study",
+    "765-Kilovolt Transmission",
+    "Energy Attribute Certificate",
+    "Renewable Energy Certificate",
+    "Granular Certificate",
+    "Hourly Matching",
+    "Clean Firm Power",
+    "Load Flexibility",
+    "Behind-the-Meter Generation",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Long Range Transmission Planning",
+    "Transmission Benefit-Cost Ratio",
+    "Speed to Power",
+    "Cost Causation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Regional Planning Group",
+      "definition": "ERCOT's existing stakeholder process for reviewing and approving transmission projects, under which some large loads have been studied outside the batch interconnection process.",
+      "aliases": ["RPG", "ERCOT Regional Planning Group"]
+    },
+    {
+      "name": "Economic Transmission Planning",
+      "definition": "Justifying transmission on customer cost savings and multi-value benefits over long horizons, rather than only on reliability criteria violations.",
+      "aliases": ["economic planning framework", "economic planning lines"]
+    },
+    {
+      "name": "ERCOT Energy Attribute Certificate Program",
+      "definition": "A technology-neutral, potentially hourly generation tracking registry approved by ERCOT's board on June 2, 2026, using ERCOT data and run by a third-party administrator.",
+      "aliases": ["ERCOT EAC program", "ERCOT EAC system"]
+    }
+  ],
+  "entities": [
+    {"name": "Texas Energy Buyers Alliance", "kind": "organization"},
+    {"name": "Corporate Energy Buyers Association", "kind": "organization"},
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "Public Utility Commission of Texas", "kind": "agency"},
+    {"name": "Federal Reserve Bank of Dallas", "kind": "agency"},
+    {"name": "Aurora Energy Research", "kind": "company"},
+    {"name": "Bryn Baker", "kind": "person"},
+    {"name": "Pablo Vegas", "kind": "person"},
+    {"name": "Greg Abbott", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Corporate buyer state of the market report", "author": "Corporate Energy Buyers Association", "at": "p0006"},
+    {"kind": "podcast", "title": "Energy Capital episode on the ERCOT batch process with Pablo Vegas and Tiffany Wu", "author": "Energy Capital Podcast", "at": "p0015"},
+    {"kind": "report", "title": "Study on setting minimum demand charges for large loads, in progress", "author": "Texas Energy Buyers Alliance", "at": "p0027"},
+    {"kind": "report", "title": "Report on the effect of restricting renewables on Texas power bills", "author": "Aurora Energy Research", "at": "p0048"},
+    {"kind": "report", "title": "Study of wholesale cost effects of cutting off generation resources in Texas", "author": "Texas Energy Buyers Alliance", "at": "p0048"},
+    {"kind": "other", "title": "Dallas Fed presentation to the ERCOT board on Texas power prices and data center markets", "author": "Federal Reserve Bank of Dallas", "at": "p0048"}
+  ],
+  "open_questions": [
+    "What level and duration of minimum demand charge would actually hold other Texas customers harmless, and does an independent study support about 85% of contract demand?",
+    "How much of the roughly 100 to 110 GW Batch Zero headline will survive qualification, and how many viable projects will drop out with the speculative ones?",
+    "Will the PUCT adopt 12CP, keep 4CP or combine a peak allocator with capacity-based minimum charges for loads over 75 MW?",
+    "Will RPG-studied loads keep the transmission capacity planned for them, or will it be reallocated within Batch Zero?",
+    "Can a certificate paired with a capacity credit through a retail provider make purchased flexibility from distributed resources financeable for data centers?",
+    "How long can large loads wait for grid connection before behind-the-meter supply becomes their permanent default?",
+    "Can ERCOT rebuild transmission planning around the batch process and adopt an economic framework without weakening its competitive market?"
+  ]
+}

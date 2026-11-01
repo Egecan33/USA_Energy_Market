@@ -142,6 +142,11 @@
     },
   ];
 
+  // Chart ranges from zero that end on a tick at both the wide and the narrow tick count.
+  const HR_AXIS_TOPS = [20, 30, 40];
+  const CARBON_AXIS_TOPS = [60, 100, 200, 300];
+  const roundTop = (tops, wanted) => tops.find((top) => top >= wanted) || tops[tops.length - 1];
+
   // Evenly spaced x values, plus the few that must sit exactly on a point of the line.
   function sweep(low, high, steps, exact) {
     const points = [];
@@ -179,6 +184,7 @@
         decimals,
         help: fieldHelp(key, text),
       });
+      const axisNumber = (x) => num(x, Number.isInteger(x) ? 0 : 2);
       const orNone = (value, decimals) => (value === null ? 'tanımsız' : num(value, decimals));
       const tonName = (v) => CARBON_UNITS[v.carbonUnit].label;
 
@@ -261,7 +267,8 @@
           String.raw`IHR^{net} = \frac{P - V}{G + B_g} = \frac{${exact(v.P - v.V)}}{${exact(r.delivered)}} = ${heatRate(r.ihrNet)}`,
           String.raw`\eta = \frac{3412}{HR \times 1000} = \frac{3412}{${exact(v.hr * 1000)}} = \%${tex(r.efficiency * 100, 1)}`,
           String.raw`DS = P - HR_c\,\frac{p_c}{h_c} - V_c - HR_c\,e_c\,A`,
-          String.raw`= ${inner(v.P)} - ${exact(v.hrc)} \times \frac{${exact(v.pc)}}{${exact(v.hc)}} - ${exact(v.Vc)} - ${exact(v.hrc)} \times ${tex(r.ec, 6)} \times ${exact(v.A)} = ${tex(r.cleanDark, 2)}\ \text{\$/MWh}`,
+          String.raw`= ${inner(v.P)} - ${exact(v.hrc)} \times \frac{${exact(v.pc)}}{${exact(v.hc)}} - ${exact(v.Vc)} - ${exact(v.hrc)} \times ${tex(r.ec, 6)} \times ${exact(v.A)}`,
+          String.raw`= ${signed(v.P, 2)} - ${tex(r.coalFuel, 2)} - ${tex(v.Vc, 2)} - ${tex(r.coalCarbon, 2)} = ${tex(r.cleanDark, 2)}\ \text{\$/MWh}`,
         ];
       });
 
@@ -316,27 +323,30 @@
       });
 
       api.text((v, r) => {
-        if (r.ihr === null || r.ihr <= GAS_TURBINE_HR) return '';
-        return `IHR ${num(r.ihr, 2)}, bir gaz türbininin ${num(GAS_TURBINE_HR, 3)} değerinin bile üstünde. `
-          + 'Bu fiyatı, bu hub’ın gazını yakan tipik bir birim belirlemiş olamaz. Santral başka boru hattında olabilir ya da marjda başka yakıt veya kıtlık vardır.';
+        if (r.ihrCarbon === null || r.ihrCarbon <= GAS_TURBINE_HR) return '';
+        return `Teslim gaz, VOM ve karbon dahil başabaş ısı oranı ${num(r.ihrCarbon, 2)}, bir gaz türbininin ${num(GAS_TURBINE_HR, 3)} değerinin bile üstünde. `
+          + 'Fiyatı bu maliyetle çalışan tipik bir gaz birimi belirlemiş görünmüyor. Santral başka boru hattında olabilir ya da marjda başka yakıt veya kıtlık vardır.';
       });
 
       api.text((v, r) => {
         const lead = { gas: 'Gaz birimi önde', coal: 'Kömür birimi önde', tie: 'İki birim eşit' }[r.leader];
         const gap = `${lead}: gaz ${num(r.clean, 2)}, kömür ${num(r.cleanDark, 2)} $/MWh.`;
         if (r.switchCarbon === null) return `${gap} Kömür birimi gazdan fazla CO₂ salmıyor, karbon fiyatı bu farkı kapatmaz.`;
-        if (r.switchCarbon <= 0) return `${gap} Gaz birimi karbonsuz da önde, karbon farkı yalnızca açar.`;
+        if (r.switchCarbon < 0) return `${gap} Gaz birimi karbonsuz da önde, karbon farkı yalnızca açar.`;
+        if (r.switchCarbon > LIMITS.A.max) return `${gap} Sırayı çevirecek karbon fiyatı bu hesabın ${shown(LIMITS.A.max)} $/${tonName(v)} sınırının dışında.`;
         return `${gap} Sıra ${num(r.switchCarbon, 2)} $/${tonName(v)} karbon fiyatında değişir.`;
       });
 
+      // The axis runs to a round tick and the end labels sit there, so a line must reach it.
       api.chart((v, r) => {
-        const top = Math.min(30, Math.max(16, v.hr + 2, r.ihrCarbon === null ? 0 : Math.ceil(r.ihrCarbon * 1.15)));
-        const points = sweep(5, top, 40, [v.hr, r.ihrCarbon]);
+        const breakEven = r.ihrCarbon === null ? 0 : r.ihrCarbon;
+        const top = roundTop(HR_AXIS_TOPS, breakEven * 1.1);
+        const points = sweep(0, top, 40, [v.hr, r.ihrCarbon]);
         const allIn = r.delivered + r.carbonPerMmbtu;
         return {
           type: 'line',
           title: 'Isı oranına göre marj, $/MWh. Çizginin sıfırı kestiği yer başabaş ısı oranıdır',
-          x: { label: 'Isı oranı, MMBtu/MWh', format: (x) => num(x, 2) },
+          x: { label: 'Isı oranı, MMBtu/MWh', format: axisNumber },
           y: { format: (value) => num(value, 2) },
           series: [
             { name: 'EIA tarzı brüt', points: points.map((x) => [x, v.P - x * v.G]) },
@@ -348,12 +358,12 @@
 
       api.chart((v, r) => {
         const crossing = r.switchCarbon !== null && r.switchCarbon > 0 ? r.switchCarbon : 0;
-        const top = Math.min(LIMITS.A.max, Math.max(60, v.A * 1.25, crossing * 1.25));
+        const top = roundTop(CARBON_AXIS_TOPS, Math.max(v.A, crossing * 1.1));
         const points = sweep(0, top, 40, [v.A, r.switchCarbon]);
         return {
           type: 'line',
           title: 'Karbon fiyatına göre marj, $/MWh. Kömür çizgisi daha dik düşer',
-          x: { label: `Karbon fiyatı, $/${tonName(v)}`, format: (x) => num(x, 2) },
+          x: { label: `Karbon fiyatı, $/${tonName(v)}`, format: axisNumber },
           y: { format: (value) => num(value, 2) },
           series: [
             { name: 'Gaz birimi', points: points.map((x) => [x, r.spreadAfterVom - r.emissions * x]) },

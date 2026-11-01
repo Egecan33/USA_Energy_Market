@@ -1,0 +1,438 @@
+{
+  "episode_id": "usea-power-sector-2026-06-16-usea-power-sector-podcast-episode-252",
+  "one_liner": "Audrey Zibelman argues demand can supply the same adequacy and stability services as generators, cutting peak-driven build, if markets and regulation pay for it and utilities can count on it.",
+  "summary": "Zibelman starts from what any power system must do: keep enough supply to meet instantaneous demand, and keep the grid stable through frequency control, reactive power, ramping and inertia. She rejects the US label 'ancillary' because these services are essential. Demand response has traditionally meant peak shaving, paid because it is cheaper than building generation for a few minutes of the year, but demand can also provide ramping, reactive, voltage and stability services and shift load over hours. The demand stack, a concept proposed by sponsor Uplight, treats all of this as a set of tools to be priced, much as New York's value of distributed energy resources work tried to do. Synchronous generators used to supply many of these services automatically; a more granular, inverter-heavy system lets operators buy exactly what they need at a specific place, including services only the distribution utility needs. Whether customers respond to price signals or bill credits matters less than utilities being confident the response will arrive, because they cannot guess and hope. On utilization, she explains that systems are built for a coincident hottest-day peak and sit underused otherwise; her hotel and elevator analogies describe avoiding that build and scheduling assets more precisely, which avoids cost and rate increases. From Australia she draws the lesson that afternoon demand shortfalls and evening solar ramps pushed operators toward storage, and proposes that US distribution utilities take a larger balancing role inside a concentric arrangement with transmission operators. She closes that the barrier is alignment of markets, pricing and regulation, not technology.",
+  "why_it_matters": "A former New York regulator and former AEMO chief frames demand flexibility as a substitute for generation, wires and stability services, and names what blocks it in the US: firmness, utility incentives and the undefined split of balancing duties between transmission and distribution. The source is sponsored by Uplight and offers no measured results, so treat it as a framework for the affordability argument, not as evidence of its size.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "regulation-institutions",
+    "grid-fundamentals",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Audrey Zibelman",
+      "role": "Former New York Public Service Commission chair and former AEMO CEO; board chair of Landis+Gyr",
+      "org": "Landis+Gyr"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "What the supply stack actually provides",
+      "summary": "Zibelman separates adequacy from stability: frequency, reactive power, ramping and inertia are essential services that markets pay generators to provide."
+    },
+    {
+      "at": "00:03:27",
+      "title": "From peak shaving to a demand stack",
+      "summary": "Demand response began as avoided peak generation, but demand can also supply stability, voltage and flexibility services and should be paid for them."
+    },
+    {
+      "at": "00:07:06",
+      "title": "Value stacking and a more granular system",
+      "summary": "New York's value of distributed energy resources work priced capabilities. As synchronous machines give way, operators can specify what they need and where, including at distribution level."
+    },
+    {
+      "at": "00:09:08",
+      "title": "Motivating customers and giving utilities confidence",
+      "summary": "Uplight's behavioral, rate-based and device-driven programs raise the question of price signals versus bill credits. Either way, utilities must be able to rely on the response."
+    },
+    {
+      "at": "00:13:45",
+      "title": "System utilization and affordability",
+      "summary": "Systems are sized for a coincident peak of a few hours. Paying for flexibility avoids build and manages local limits, explained through hotel and elevator analogies."
+    },
+    {
+      "at": "00:19:55",
+      "title": "Australia and the transmission-distribution relationship",
+      "summary": "Solar-driven afternoon and evening problems pushed Australia toward storage. Zibelman proposes an operating envelope and a concentric split of balancing roles for the US."
+    },
+    {
+      "at": "00:23:00",
+      "title": "Decentralization and software",
+      "summary": "She describes the meter as a computer at the system's edge and compares a distributed network with the internet, disclosing her Landis+Gyr role."
+    },
+    {
+      "at": "00:25:15",
+      "title": "New York's regulatory reform and systems thinking",
+      "summary": "New York aimed to reward utilities for using distributed energy at least as much as for building. Technology works; markets, pricing and regulation must line up."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Keeping a power system running needs two separate things: enough supply to meet instantaneous demand, which reliability and capacity payments address, and grid stability, which adequacy alone does not deliver.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:02:18",
+      "quote": "The first thing you have to do is make sure that there's enough supply to meet instantaneous demand.",
+      "concepts": ["Resource Adequacy", "Capacity Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid stability requires frequency held within a bandwidth, sufficient reactive power and fast response called ramping services, and markets pay generators to supply these.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:02:18",
+      "quote": "making sure that frequency stays within a certain bandwidth",
+      "concepts": ["Frequency Regulation", "Reactive Power", "Ramp Capability Product", "Ancillary Service"],
+      "confidence": "high"
+    },
+    {
+      "text": "Zibelman argues the US term ancillary services misleads, because inertia and similar services are essential to grid stability, not extras; high-renewables operation taught operators they need enough inertia.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:27",
+      "quote": "they're really not ancillary in the sense of extra",
+      "concepts": ["Ancillary Service", "Inertia"],
+      "confidence": "high"
+    },
+    {
+      "text": "Traditional demand response pays customers who can drop load during scarcity because that is cheaper than building generation needed for only a few minutes of the year.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:27",
+      "quote": "it's cheaper than building just enough generation",
+      "concepts": ["Demand Response", "Peak Demand"],
+      "confidence": "high"
+    },
+    {
+      "text": "Beyond peak shaving, demand resources can provide ramping, reactive, system stability and voltage management services, so a demand stack would pay them for these capabilities as well.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:27",
+      "quote": "They can provide ramping services.",
+      "concepts": ["Demand Response", "Ancillary Service", "Reactive Power", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's value of distributed energy resources work tried to articulate the economic value of different capabilities, an approach Zibelman calls value stacking and says drives a more efficient system.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:06",
+      "quote": "We called it the value of distributed energy resources",
+      "concepts": ["Distributed Energy Resource", "Revenue Stacking"],
+      "confidence": "high"
+    },
+    {
+      "text": "The last century's grid was built around synchronized generation that provided services such as inertia automatically; inverter-based renewables make the system more granular and let operators specify what is needed at each location.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:06",
+      "quote": "offered some of these services automatically such as inertia",
+      "concepts": ["Inertia", "Inverter-Based Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand-side resources at the local level can provide services the distribution utility needs even when the transmission system does not need them.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:06",
+      "quote": "you can provide the services that the distribution utility might need",
+      "concepts": ["Distributed Energy Resource", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uplight's demand stack groups behavioral, rate-based and device-driven programs, including energy efficiency, demand response, time-varying rates, distributed energy resources and virtual power plants.",
+      "kind": "fact",
+      "speaker": "Herman K. Trabish",
+      "at": "00:09:08",
+      "quote": "behavioral, rates based, and device driven demand side programs",
+      "concepts": ["Demand Response", "Dynamic Pricing", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-edge value is still nascent, and the open issue is the economic transaction: some favor price signals while others think bill reductions suffice. Zibelman says the two amount to the same thing.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:10:18",
+      "quote": "it amounts to the same thing whether you're sending prices to devices",
+      "concepts": ["Dynamic Pricing", "Rate Design", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Slowing an electric vehicle's charging can help stability and avoid a new transformer with no effect on a customer who only needs the car charged by morning; heat pumps can be modulated similarly.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:11:37",
+      "quote": "avoids having to put in a new transformer",
+      "concepts": ["Electric Vehicle Charging Load", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities will rely on demand resources only with confidence that a dispatched signal produces the response, because they are accountable for running the system.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:12:38",
+      "quote": "What utilities can't do is guess and hope.",
+      "concepts": ["Demand Response", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Generation, transmission and distribution models are sized as if everyone uses power at once on the hottest day, a peak of a few hours, which leaves capacity underused for the rest of the year.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:14:58",
+      "quote": "it presumes that everybody is using electricity all at once on the hottest day of the year",
+      "concepts": ["Peak Demand", "Load Factor", "Grid Utilization Metric"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a grid operator can rely on distributed generation, backup generation or customers curtailing during peak periods, that is as good as building a generator and is usually cheaper.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:16:01",
+      "quote": "that's as good as building a generator",
+      "concepts": ["Demand Response", "Behind-the-Meter Generation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Local constraints can bind while system supply is plentiful: a distribution utility may be unable to serve every car on one street charging at once, which calls for flexibility at street level.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:16:01",
+      "quote": "on this particular street, I can't have everyone charging their car up at the same time",
+      "concepts": ["Electric Vehicle Charging Load", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "The affordability logic of system utilization runs from avoided build to lower cost to less need for rate increases, while using existing assets more efficiently.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:18:48",
+      "quote": "If you don't build things you don't need, then you don't have as much cost.",
+      "concepts": ["Grid Utilization Metric", "Load Factor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As solar grew in Australia, AEMO faced too little demand in the afternoon and stability problems at sunset when solar left the system quickly, which led it to think about using storage to modulate the afternoon sun.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:20:40",
+      "quote": "we'd have problems in the afternoon in that we wouldn't have enough demand",
+      "concepts": ["Duck Curve", "Net Load Ramp", "Behind-the-Meter Solar"],
+      "confidence": "high"
+    },
+    {
+      "text": "Trabish says Australia's integrated planning showed regulators the underused flexibility in its demand side, and that an enormous increase in solar plus storage and other distributed resources followed.",
+      "kind": "fact",
+      "speaker": "Herman K. Trabish",
+      "at": "00:19:55",
+      "quote": "there's an enormous increase in distributed resources",
+      "concepts": ["Distributed Energy Resource", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zibelman proposes US balancing as concentric circles: the distribution utility makes demand predictable and controllable with distributed resources, and the transmission operator complements that with generation.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:21:38",
+      "quote": "sort of a more of a concentric circle",
+      "concepts": ["Balancing Authority", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Australia the discussion used a system operating envelope within which the distribution utility had to keep the system in balance; applying that in the US needs a new relationship and better communication between grid operators and distribution utilities.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:21:38",
+      "quote": "a system operating envelope that the distribution utility had to keep the system in balance",
+      "concepts": ["Balancing Authority"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's post-Sandy reform aimed to give utilities economic rewards at least equal to building themselves when they met customer demand with cheaper distributed energy.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:25:15",
+      "quote": "their economic rewards would be even either the same as if they build it themselves",
+      "concepts": ["Performance-Based Regulation", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Zibelman says demand-side deployment is not limited by technology or economics but by markets, pricing and regulation that are not yet aligned. Her view fits the interest of the sponsor she names.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:25:15",
+      "quote": "it's not a technological issue",
+      "concepts": ["Rate Design", "Performance-Based Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zibelman, who chairs meter maker Landis+Gyr and discloses it, argues advanced metering 2.0 treats the meter as a computer at the system's edge and that decentralization lowers cost, as in the internet.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:23:00",
+      "quote": "thinking about the meter as the uh computer at the edge of the system",
+      "concepts": ["Advanced Metering Infrastructure"],
+      "confidence": "low"
+    },
+    {
+      "text": "A sponsor message says Uplight helps utilities harness more than 8 GW of flexible load; this is the sponsor's own unverified figure.",
+      "kind": "number",
+      "speaker": "Unclear speaker",
+      "at": "00:12:38",
+      "quote": "harness over 8 gigawatts of flexible load",
+      "concepts": ["Load Flexibility", "Virtual Power Plant"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Flexible load Uplight says it helps utilities harness (sponsor message)",
+      "value": "over 8",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": null,
+      "speaker": "Unclear speaker",
+      "at": "00:12:38"
+    },
+    {
+      "metric": "Illustrative payment to a neighbor for demand response versus a generator; a hypothetical, not market data",
+      "value": "$2 versus $5",
+      "unit": "USD",
+      "as_of": null,
+      "region": null,
+      "speaker": "Audrey Zibelman",
+      "at": "00:16:01"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Demand as a screwdriver, not a hammer",
+      "explanation": "Demand, like a generator, is a multi-purpose tool. Instead of using it only to shave peaks, send economic signals for each service it can provide, so that the system can optimize its use.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:04:56"
+    },
+    {
+      "name": "Pay the neighbor $2 before the generator $5",
+      "explanation": "If a reliable demand reduction keeps the lights on at lower cost than generation, it should be paid for as a resource. The firmness test is whether the operator can rely on it like a generator.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:16:01"
+    },
+    {
+      "name": "July 4 hotels in Washington",
+      "explanation": "Building enough hotels in the district for the peak weekend leaves rooms idle all year, so neighboring hotels and Airbnb absorb the surge. Likewise, peak-sized power assets idle unless flexible alternatives carry the peak.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:17:06"
+    },
+    {
+      "name": "Destination-dispatch elevators",
+      "explanation": "Elevators that take the floor number in advance and group passengers beat stopping at every floor. Likewise, more precise, continuously optimized use of resources can buy a discrete service instead of a new generator.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:17:06"
+    },
+    {
+      "name": "Concentric balancing circles",
+      "explanation": "Rather than a single balancing area run by the transmission operator, the distribution utility keeps its demand predictable and controllable with distributed resources while the transmission operator balances the remainder with generation.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:21:38"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "The name ancillary services",
+      "position": "These services are essential to grid stability and should not be thought of as extra.",
+      "against": "US vernacular that calls them ancillary services",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:27"
+    },
+    {
+      "topic": "Price signals versus bill credits",
+      "position": "The debate matters less than it seems because device price signals, time-varying rates and credits amount to the same thing; utility confidence in the response matters more.",
+      "against": "Unnamed camps who hold that either price signals or simple bill reductions are the right way to motivate consumers",
+      "speaker": "Audrey Zibelman",
+      "at": "00:10:18"
+    }
+  ],
+  "concepts": [
+    "Demand Response",
+    "Load Flexibility",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Ancillary Service",
+    "Inertia",
+    "Reactive Power",
+    "Frequency Regulation",
+    "Resource Adequacy",
+    "Peak Demand",
+    "Load Factor",
+    "Grid Utilization Metric",
+    "Dynamic Pricing",
+    "Rate Design",
+    "Revenue Stacking",
+    "Inverter-Based Resource",
+    "Duck Curve",
+    "Net Load Ramp",
+    "Balancing Authority",
+    "Load Growth",
+    "Electric Vehicle Charging Load",
+    "Performance-Based Regulation",
+    "Advanced Metering Infrastructure"
+  ],
+  "new_concepts": [
+    {
+      "name": "Demand Stack",
+      "definition": "A utility's behavioral, rate-based and device-driven demand-side programs treated as one portfolio of capabilities, planned and operated in the way a supply stack is.",
+      "aliases": ["integrated demand stack"]
+    },
+    {
+      "name": "System Utilization",
+      "definition": "How fully generation and network capacity built for peak demand is used across the year, the basis of the argument that flexibility can avoid new build and limit rate increases.",
+      "aliases": ["system underutilization"]
+    },
+    {
+      "name": "Value of Distributed Energy Resources",
+      "definition": "New York's approach to articulating the economic value of the different capabilities that distributed energy resources provide.",
+      "aliases": ["VDER", "value of DER"]
+    },
+    {
+      "name": "Distribution System Operator",
+      "definition": "A distribution utility that takes an active role in managing distributed resources so that local demand is predictable and controllable, coordinating with the transmission operator.",
+      "aliases": ["DSO", "distributed system operator"]
+    },
+    {
+      "name": "Operating Envelope",
+      "definition": "Limits within which a distribution network must be kept or within which distributed resources may operate, used in Australia to coordinate distribution utilities with the system operator.",
+      "aliases": ["system operating envelope", "dynamic operating envelope"]
+    },
+    {
+      "name": "Energy Efficiency Program",
+      "definition": "A utility demand-side program that reduces the energy customers use, counted in the demand stack alongside demand response and rates.",
+      "aliases": ["energy efficiency"]
+    }
+  ],
+  "entities": [
+    { "name": "Audrey Zibelman", "kind": "person" },
+    { "name": "Herman K. Trabish", "kind": "person" },
+    { "name": "Uplight", "kind": "company" },
+    { "name": "Landis+Gyr", "kind": "company" },
+    { "name": "New York Public Service Commission", "kind": "agency" },
+    { "name": "Australian Energy Market Operator", "kind": "organization" },
+    { "name": "United States Energy Association", "kind": "organization" },
+    { "name": "Superstorm Sandy", "kind": "event" }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Demand stack concept",
+      "author": "Uplight",
+      "at": "00:09:08"
+    },
+    {
+      "kind": "other",
+      "title": "Work with Pew on markets and regulation for distributed resources (not further identified on air)",
+      "author": "Audrey Zibelman",
+      "at": "00:25:15"
+    }
+  ],
+  "open_questions": [
+    "How much peak-driven investment can a demand stack actually avoid, measured, given that the episode gives no figures?",
+    "How should the economic transaction be structured so that customers participate and utilities can rely on the response: price signals, time-varying rates or bill credits?",
+    "How would balancing duties and communication be divided between US transmission operators and distribution utilities under a concentric model?",
+    "Can demand resources provide reactive, voltage and stability services at scale with the certainty operators require?",
+    "Which regulatory reforms would make a US utility earn as much or more from distributed energy as from building assets itself?"
+  ]
+}

@@ -314,3 +314,12 @@ test('an interval field is named in its message, and only checked in its mode', 
 test('an unknown mode is refused', () => {
   assert.throws(() => lab.compute({ ...lab.defaults, mode: 'quarter' }), /Çözünürlük/);
 });
+
+test('the excess-only line starts at the band edge, and the cliff sits above it', () => {
+  const at = (daMw, rtMw) => hour({ daMw, daLmp: 60, rtMw, rtLmp: 60 }).uplift;
+  close(at(100, 70).excessOnly, 25 * 3.121, 1e-9, '30 off, 5 of band');
+  close(at(100, 70).amount - at(100, 70).excessOnly, 5 * 3.121, 1e-9, 'the cliff adds the band');
+  assert.equal(at(100, 95).excessOnly, 0, 'inside the band');
+  close(at(40, 30).excessOnly, 5 * 3.121, 1e-9, 'the 5 MWh gate sets the edge on a small plan');
+  close(at(1000, 900).excessOnly, 50 * 3.121, 1e-9, 'the 5% test sets it on a large plan');
+});

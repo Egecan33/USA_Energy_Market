@@ -53,7 +53,7 @@
       }
       if (value < range.min || value > range.max) {
         const unit = name === 'c' ? '$/MWh' : 'MW';
-        return `Bara ${bus} ${NAMES[name].toLowerCase()}, ${text(range.min)} ile ${text(range.max)} ${unit} arasında olmalı.`;
+        return `Bara ${bus} için ${NAMES[name].toLowerCase()}, ${text(range.min)} ile ${text(range.max)} ${unit} arasında olmalı.`;
       }
     }
     const { limit } = inputs;
@@ -390,13 +390,17 @@
         }
         lines.push(
           String.raw`LMP_i=\lambda${sign}S_i\mu`,
-          String.raw`LMP=\big(${tex(r.lambda, 2)}${sign}\tfrac{2}{3}\times${tex(r.mu, 2)},\ ${tex(r.lambda, 2)}${sign}\tfrac{1}{3}\times${tex(r.mu, 2)},\ ${tex(r.lambda, 2)}\big)=\big(${tex(lmp[0], 2)},\ ${tex(lmp[1], 2)},\ ${tex(lmp[2], 2)}\big)`,
-          String.raw`\text{Rent}=\sum_i LMP_i(d_i-g_i)=${tex(r.loadPays, 2)}-${tp(r.genReceive, tex)}=${tex(r.rent, 2)}=\mu\,\lvert F_{13}\rvert=${tex(r.mu, 2)}\times${tex(Math.abs(flows.f13), 2)}`,
+          ...[0, 1, 2].map((i) => String.raw`LMP_${i + 1}=${tex(r.lambda, 2)}${sign}${SHIFT_TEX[i]}\times${tex(r.mu, 2)}=${tex(lmp[i], 2)}`),
+          String.raw`\text{Rent}=\sum_i LMP_i(d_i-g_i)=${tex(r.loadPays, 2)}-${tp(r.genReceive, tex)}=${tex(r.rent, 2)}`,
+          String.raw`\text{Rent}=\mu\,\lvert F_{13}\rvert=${tex(r.mu, 2)}\times${tex(Math.abs(flows.f13), 2)}=${tex(r.mu * Math.abs(flows.f13), 2)}`,
         );
         const { load } = r.references;
         if (!load.fallback) {
           const weighted = load.weights.map((w, i) => String.raw`${tex(w, 3)}\times${tp(lmp[i], tex)}`).join('+');
-          lines.push(String.raw`\lambda^{(w)}=\sum_j w_j LMP_j=${weighted}=${tex(load.lambda, 2)}`);
+          lines.push(
+            String.raw`\lambda^{(w)}=\sum_j w_j LMP_j`,
+            String.raw`=${weighted}=${tex(load.lambda, 2)}`,
+          );
         }
         return lines;
       });
@@ -423,12 +427,15 @@
       });
 
       api.text((v, r) => {
-        if (!r.ok || !r.nextMw) return '';
+        if (!r.ok || !r.nextMw || r.exhausted) return '';
         const costly = r.lmp.indexOf(Math.max(...r.lmp));
         const moves = r.nextMw[costly].moves.filter(({ mw: size }) => Math.abs(size) > EPS);
         const offers = [v.c1, v.c2, v.c3];
         const steps = moves.map(({ bus, mw: size }) => `${unitName(bus)} ${size > 0 ? '+' : '−'}${mw(Math.abs(size))} MW`);
-        const sumText = moves.map(({ bus, mw: size }) => `${mw(size)} × ${price(offers[bus])}`).join(' + ');
+        const sumText = moves.map(({ bus, mw: size }, i) => {
+          const joiner = size < 0 ? ' − ' : ' + ';
+          return `${i ? joiner : ''}${mw(i ? Math.abs(size) : size)} × ${price(offers[bus])}`;
+        }).join('');
         return `Hattı yerinde tutarak bara ${costly + 1} yüküne 1 MW eklemek için: ${steps.join(', ')}. `
           + `Maliyet ${sumText} = ${price(r.lmp[costly])} $/MWh.`;
       });
