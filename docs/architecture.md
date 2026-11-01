@@ -109,11 +109,12 @@ registry/podcasts.yaml
   → kb render            vault notes
 ```
 
-Spotify has no public transcript API and Spotify-hosted audio is DRM-protected. The
-pipeline never touches it. Nearly every show on Spotify also publishes the same audio
+Spotify has no public transcript API and Spotify-hosted audio is DRM-protected, so the
+pipeline never downloads it. Nearly every show on Spotify also publishes the same audio
 through an open RSS feed, which `kb` resolves through the Apple Podcasts directory.
 `spotify_url` is stored as a convenience link for humans. A show with no open audio is
-marked `access: spotify-exclusive` and gets metadata only.
+marked `access: spotify-exclusive`; `docs/decisions/0002-spotify-only-shows.md` covers
+the options for those shows.
 
 Transcript tiers, tried in order, keeping the first that passes the quality gate:
 

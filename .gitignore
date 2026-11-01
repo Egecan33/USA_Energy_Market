@@ -9,6 +9,10 @@ dist/
 # Regenerable local cache: audio, PDFs, fetched HTML, search index
 data/cache/
 
+# Local secrets
+.env
+cookies.txt
+
 # OS
 .DS_Store
 
