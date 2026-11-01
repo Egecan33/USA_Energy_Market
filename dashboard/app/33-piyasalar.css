@@ -43,7 +43,15 @@
   border-bottom: 1px solid var(--rule);
 }
 .fact-table dt { color: var(--ink-2); font-size: var(--text-sm); }
-.fact-table dd { font-variant-numeric: tabular-nums lining-nums; }
+.fact-table dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+@media (max-width: 599px) {
+  .fact-table > div { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+}
 
 @media (min-width: 900px) {
   .market-grid { grid-template-columns: minmax(0, 1fr) 24rem; gap: 2.5rem; }

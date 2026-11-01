@@ -162,6 +162,14 @@
   const SCHEMATIC = 'Şematik harita. RTO sınırları eyalet sınırlarını izlemez. Bir karo eyaletin tamamını gösterir; '
     + 'iki renkli karo, eyaletin birden çok piyasaya bölündüğünü söyler.';
 
+  function factContent(fact) {
+    const text = String(fact.value || '');
+    const source = text.match(/^(.*?)\s+(https?:\/\/\S+)$/);
+    return source && KB.safeUrl(source[2])
+      ? KB.extLink(source[2], source[1].replace(/:\s*$/, ''))
+      : text;
+  }
+
   KB.route('piyasalar', {
     nav: 'piyasalar',
     title: 'Piyasalar',
@@ -212,7 +220,7 @@
         h('div', { class: 'market-grid' },
           h('div', { class: 'market-facts' },
             facts.length ? h('dl', { class: 'fact-table' }, facts.map((fact) => h('div', null,
-              h('dt', null, fact.label), h('dd', null, fact.value)))) : h('p', { class: 'muted' }, 'Bu piyasa için sayısal özet henüz yok.'),
+              h('dt', null, fact.label), h('dd', null, factContent(fact))))) : h('p', { class: 'muted' }, 'Bu piyasa için sayısal özet henüz yok.'),
             guide ? h('p', null, 'Rehber: ', h('a', { href: `#rehber-${guide.id}` }, guide.title)) : null,
             h('p', null, h('a', { href: '#piyasalar' }, 'Bütün piyasalar'))),
           h('figure', { class: 'tile-figure tile-figure--small' },

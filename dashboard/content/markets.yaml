@@ -1,0 +1,348 @@
+# State tiles are schematic: a listed state can contain several market footprints.
+# The generator keeps only id/name/states/summary/facts/guide. Dates and source URLs
+# therefore also appear in facts so that provenance survives into the visible profile.
+as_of: '2026-11-02'
+markets:
+  - id: pjm
+    name: PJM
+    kind: rto
+    as_of: '2026-11-02'
+    states: [DE, IL, IN, KY, MD, MI, NJ, NC, OH, PA, TN, VA, WV, DC]
+    summary: >-
+      Orta Atlantik ve Orta Batı'nın bir bölümünde gün öncesi ve gerçek zamanlı enerji,
+      yan hizmetler ve gelecekte hazır bulunma yükümlülüğü için kapasite piyasaları işletir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; kurumsal işleyiş özeti, canlı fiyat verisi değil.'
+      - label: Harita sınırı
+        value: >-
+          13 eyaletin tamamı veya bir bölümü ve Washington DC. Eyalet listesi hizmet
+          alanlarının şemasıdır; aynı eyalette MISO, SPP veya RTO dışı alanlar bulunabilir.
+      - label: Enerji
+        value: >-
+          Gün öncesinde miktar ve fiyat bağlanır; bu pozisyondan sapma gerçek zamanlı
+          piyasada uzlaşır. LMP, teslim yeri ve zamanına aittir.
+      - label: Kaynak yeterliliği
+        value: >-
+          RPM kapasite taahhüdünü enerji satışından ayrı fiyatlar. FRR alternatifiyle
+          yükümlülük kendi kaynak planıyla da karşılanabilir; kapasite MW'ı enerji MWh'ı değildir.
+      - label: Kaynak — kapsam
+        value: 'FERC, Electric Power Markets / PJM: https://www.ferc.gov/electric-power-markets'
+      - label: Kaynak — enerji
+        value: 'PJM, Understanding the Differences Among PJM’s Markets: https://learn.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/understanding-the-difference-among-pjms-markets.pdf'
+      - label: Kaynak — kapasite
+        value: 'PJM Manual 18, bölüm 1: https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf'
+    guide: us-regional-markets-field-guide
+
+  - id: miso
+    name: MISO
+    kind: rto
+    as_of: '2026-11-02'
+    states: [AR, IL, IN, IA, KY, LA, MI, MN, MS, MO, MT, ND, SD, TX, WI]
+    summary: >-
+      Orta Batı'dan Körfez kıyısına uzanan hizmet alanlarında enerji sevkini koordine eder.
+      Kaynak yeterliliğini mevsimlere göre ele alır; PRA, kapasite alıp satma yollarından biridir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; fiyat veya kurulu güç karşılaştırması içermez.'
+      - label: Harita sınırı
+        value: >-
+          ABD'de 15 eyaletin tamamı veya bölümleri. Bir eyaletin bütün tüketicileri MISO'da
+          değildir. Manitoba ile bölgesel ilişkisi vardır; bu ABD haritasında Kanada gösterilmez.
+      - label: Enerji
+        value: >-
+          Gün öncesi ve gerçek zamanlı enerji işlemleri ile şebeke işletimi birlikte
+          yürür. Güvenilirlik koordinasyonu hizmetinin sınırı, enerji piyasası sınırından geniş olabilir.
+      - label: Kaynak yeterliliği
+        value: >-
+          Planning Resource Auction mevsimsel ihtiyaçları ve bölgesel iletim sınırlarını
+          dikkate alır. Yük hizmeti veren kuruluşlar kapasiteyi kendi kaynakları veya ikili
+          anlaşmalarla da önceden sağlayabilir.
+      - label: Kaynak — kapsam
+        value: 'FERC, MISO Processes: https://www.ferc.gov/participation-midcontinent-independent-system-operator-miso-processes'
+      - label: Kaynak — işletim
+        value: 'FERC, MISO: https://www.ferc.gov/industries-data/electric/electric-power-markets/miso'
+      - label: Kaynak — yeterlilik
+        value: 'MISO, Resource Adequacy: https://www.misoenergy.org/planning/resource-adequacy2/resource-adequacy/'
+      - label: Kaynak — ikili tedarik
+        value: 'MISO, 2025 PRA açıklaması, yapısal tedarik ayrımı: https://www.misoenergy.org/meet-miso/media-center/2025---news-releases/misos-planning-resource-auction-indicates-sufficient-resources/'
+    guide: us-regional-markets-field-guide
+
+  - id: spp
+    name: SPP
+    kind: rto
+    as_of: '2026-11-02'
+    states: [AZ, AR, CO, IA, KS, LA, MN, MO, MT, NE, NM, ND, OK, SD, TX, UT, WY]
+    summary: >-
+      Integrated Marketplace gün öncesi enerji, gerçek zamanlı dengeleme ve rezerv
+      tedarikini bir araya getirir. 1 Nisan 2026 genişlemesiyle RTO hizmet alanı Batı
+      Enterkonneksiyonu'na da ulaştı.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; kapsam için SPP’nin Ekim 2026 Fast Facts sayfası esas alındı.'
+      - label: Harita sınırı
+        value: >-
+          17 eyaletin tamamı veya bir bölümü. Özellikle AZ, CO, MT, NE, NM, UT ve WY'deki
+          batı genişlemesi yalnız katılan kuruluşların kaynak ve müşterilerini kapsar;
+          bu eyaletlerin tamamını SPP'ye taşımaz.
+      - label: Enerji ve iletim
+        value: >-
+          Gün öncesi piyasa, güvenilirlik için ünite taahhüdü, gerçek zamanlı dengeleme
+          ve iletim sıkışıklığı hakları ayrı işlevlerdir. Doğu ve Batı dengeleme alanları
+          iki enterkonneksiyon arasında tek bir senkron şebeke oluşturmaz.
+      - label: Batıdaki hizmet ayrımı
+        value: >-
+          Batı RTO genişlemesi 2026-04-01'de başladı. Markets+ ise SPP'nin RTO üyesi
+          olmayan batı kuruluşları için geliştirdiği ayrı piyasa hizmetidir; aynı katılım listesi değildir.
+      - label: Kaynak — kapsam ve ürünler
+        value: 'SPP Fast Facts, Ekim 2026: https://www.spp.org/about-us/fast-facts/'
+      - label: Kaynak — batı genişlemesi
+        value: 'SPP, 2026-04-02 işletime geçiş duyurusu: https://spp.org/news-list/spp-and-member-utilities-successfully-complete-historic-western-expansion/'
+      - label: Kaynak — eyalet listesi
+        value: 'SPP katılımcısı OPPD, genişleyen hizmet alanı: https://oppdthewire.com/southwest-power-pool-oppd/'
+    guide: us-regional-markets-field-guide
+
+  - id: ercot
+    name: ERCOT
+    kind: iso
+    as_of: '2026-11-02'
+    states: [TX]
+    summary: >-
+      Texas'ın büyük bölümünde enerji ve yan hizmet piyasalarını işletir. Energy-only
+      tasarımda ayrı bir merkezi kapasite piyasası bulunmaz; gelir sinyali enerji ve
+      güvenilirlik ürünlerinden gelir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; mekanizma özeti, kıtlık fiyatı veya yatırım getirisi tahmini değil.'
+      - label: Harita sınırı
+        value: >-
+          TX karosu bütün Texas'ın ERCOT'ta olduğunu söylemez. Eyaletin başka bölümleri
+          SPP, MISO veya batıdaki elektrik sistemleriyle ilişkilidir.
+      - label: Gün öncesi
+        value: >-
+          DAM gönüllü ve finansal olarak bağlayıcı bir ileri piyasadır. Gün öncesi
+          enerji pozisyonu, gerçek zamanlı fiziksel teslim ve uzlaştırmayla aynı işlem değildir.
+      - label: Kapasite sözcüğü
+        value: >-
+          Yan hizmetlerdeki Market Clearing Price for Capacity ifadesi, PJM benzeri
+          yıllık kaynak yeterliliği kapasite piyasası olduğu anlamına gelmez.
+      - label: Gözetim
+        value: 'ERCOT, Public Utility Commission of Texas ve Texas yasama organının gözetimi altındadır.'
+      - label: Kaynak — kapsam ve kurum
+        value: 'ERCOT Company Profile: https://www.ercot.com/about/profile'
+      - label: Kaynak — piyasa tasarımı
+        value: 'ERCOT Grid Insights, Ekim 2025, yapısal açıklama: https://www.ercot.com/files/docs/2025/10/16/ERCOT-Grid-Insights-Energy-Only-Wholesale-Market.pdf'
+      - label: Kaynak — DAM
+        value: 'ERCOT Day-Ahead Market: https://www.ercot.com/mktinfo/dam'
+    guide: us-regional-markets-field-guide
+
+  - id: caiso
+    name: CAISO
+    kind: iso
+    as_of: '2026-11-02'
+    states: [CA, NV]
+    summary: >-
+      California'nın büyük bölümünde ve Nevada'nın bir kısmında şebeke ile enerji
+      piyasasını işletir. Daha geniş batıdaki WEIM ve EDAM katılımı, CAISO dengeleme
+      alanına katılmakla aynı değildir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; CAISO alanı ile bölgesel piyasa hizmetleri ayrı tutuldu.'
+      - label: Harita sınırı
+        value: >-
+          CA ve NV karoları kısmi kapsama işaret eder. Belediye ve diğer dengeleme
+          kuruluşlarının alanları vardır. WEIM veya EDAM kullanan diğer eyaletler bu
+          nedenle CAISO rengine boyanmaz.
+      - label: Enerji
+        value: 'Gün öncesi ve gerçek zamanlı piyasalar enerji tedarikini ve şebeke kısıtları altında sevki koordine eder.'
+      - label: Kaynak yeterliliği
+        value: >-
+          Yük hizmeti veren kuruluşların kaynak sunma ve teslim edilebilirlik
+          yükümlülükleri, eyaletin yeterlilik programlarıyla birlikte işler.
+      - label: EDAM başlangıcı
+        value: >-
+          EDAM, CAISO ve PacifiCorp ile 2026-05-01'de başladı. Gönüllü katılım,
+          katılımcı dengeleme kuruluşlarının özerkliğini korur.
+      - label: Kaynak — kapsam ve EDAM
+        value: 'CAISO, 2026-05-01 işletime geçiş duyurusu: https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1'
+      - label: Kaynak — işletim
+        value: 'CAISO Our Business: https://www.caiso.com/about/our-business'
+      - label: Kaynak — yeterlilik
+        value: 'CAISO Resource Adequacy: https://www.caiso.com/generation-transmission/resource-adequacy'
+    guide: us-regional-markets-field-guide
+
+  - id: nyiso
+    name: NYISO
+    kind: iso
+    as_of: '2026-11-02'
+    states: [NY]
+    summary: >-
+      New York'ta gün öncesi ve gerçek zamanlı enerji, yan hizmetler ve kapasite
+      piyasalarını işletir. Eyalet içindeki iletim sınırları nedeniyle konum hem enerji
+      fiyatında hem yeterlilik ihtiyacında önemlidir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; cari kapasite oranı veya ihale fiyatı verilmez.'
+      - label: Harita sınırı
+        value: 'NY karosu New York kontrol alanını temsil eder; eyalet tek bir enerji veya kapasite fiyat bölgesi değildir.'
+      - label: Enerji
+        value: 'Gün öncesi plan ve gerçek zamanlı işletim ayrı uzlaşır; enerji, rezerv ve regülasyon farklı ürünlerdir.'
+      - label: Kaynak yeterliliği
+        value: >-
+          Installed Capacity piyasası, yerel kapasite gerekliliklerini de dikkate alır.
+          NYC ve Long Island gibi iletimi sınırlı alanlar yalnız eyalet toplamıyla açıklanamaz.
+      - label: Kaynak — işleyiş ve yerel ihtiyaç
+        value: 'FERC, NYISO Processes: https://www.ferc.gov/introductory-guide-participation-new-york-iso-processes'
+      - label: Kaynak — coğrafya
+        value: 'FERC, NYISO: https://ferc.gov/industries-data/electric/electric-power-markets/nyiso'
+    guide: us-regional-markets-field-guide
+
+  - id: iso-ne
+    name: ISO New England
+    kind: rto
+    as_of: '2026-11-02'
+    states: [CT, ME, MA, NH, RI, VT]
+    summary: >-
+      New England'da şebeke işletimi, toptan piyasa yönetimi ve uzun dönem planlamayı
+      birlikte yürütür. Enerji, yan hizmet ve kapasite taahhütleri farklı ihtiyaçları karşılar.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; kapasite reformlarının ileri tarihli takvimi bu özetin dışında.'
+      - label: Harita sınırı
+        value: >-
+          CT, MA, NH, RI ve VT ile Maine'in büyük bölümü. ME karosu eyaletin her
+          noktasının aynı kontrol alanında olduğunu göstermez.
+      - label: Üç görev
+        value: 'Yüksek gerilim şebekesini işletir, rekabetçi toptan piyasaları yönetir ve gelecekteki sistem ihtiyaçlarını planlar.'
+      - label: Piyasa ürünleri
+        value: >-
+          Enerji üretim ve tüketimi karşılar; rezerv ve diğer yan hizmetler işletim
+          güvenilirliğini destekler. Kapasite ödemesi, ihtiyaç döneminde hazır bulunma taahhüdüne ilişkindir.
+      - label: Perakende sınırı
+        value: 'ISO-NE yerel dağıtım şirketi değildir; evin elektrik hizmetini ve perakende faturasını doğrudan yönetmez.'
+      - label: Kaynak — kapsam ve görev
+        value: 'ISO-NE What We Do: https://www.iso-ne.com/about/what-we-do'
+      - label: Kaynak — piyasa ürünleri
+        value: 'ISO-NE Administer the Markets: https://www.iso-ne.com/about/what-we-do/administer-the-markets'
+    guide: us-regional-markets-field-guide
+
+  - id: northwest
+    name: Kuzeybatı — RTO dışı alanlar
+    kind: non-rto-region
+    as_of: '2026-11-02'
+    states: [WA, OR, ID, MT, WY, NV, UT, CA]
+    summary: >-
+      RTO dışında kalan hizmet alanlarında ikili elektrik ticareti ve ayrı dengeleme
+      kuruluşları önemlidir. Şematik liste, FERC'in Kuzeybatı coğrafyasının ABD bölümünü esas alır.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; bölge sınıflaması bir üyelik sicili veya sınır poligonu değildir.'
+      - label: Harita sınırı
+        value: >-
+          Eyaletler kısmen gösterilir. SPP'nin 2026 batı genişlemesine giren alanlar SPP
+          profilindedir; aynı eyaletin kalan kesimleri farklı kuruluşlarca işletilebilir.
+      - label: Piyasa katmanı
+        value: >-
+          WEIM gerçek zamanlı, EDAM gün öncesi enerji koordinasyonu sağlar. Bu hizmetleri
+          kullanan bir dengeleme kuruluşu, bu nedenle CAISO'nun kendi kontrol alanına geçmez.
+      - label: Kaynak — bölge çerçevesi
+        value: 'FERC Electric Power Markets, Northwest; coğrafi çerçeve, 2026 üyelik listesi değil: https://www.ferc.gov/electric-power-markets'
+      - label: Kaynak — bölgesel hizmet ayrımı
+        value: 'CAISO EDAM işletime geçişi ve dengeleme özerkliği: https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1'
+      - label: Kaynak — SPP sınır değişimi
+        value: 'SPP RTO Expansion: https://spp.org/western-services/rto-expansion/'
+    guide: us-regional-markets-field-guide
+
+  - id: southwest
+    name: Güneybatı — RTO dışı alanlar
+    kind: non-rto-region
+    as_of: '2026-11-02'
+    states: [AZ, NM, NV]
+    summary: >-
+      Arizona, New Mexico ve güney Nevada'nın RTO dışında kalan hizmet alanları.
+      İkili sözleşmeler ile bölgesel enerji piyasası hizmetleri birlikte kullanılabilir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; AZ/NM/güney NV şeması bütün Batı veya Rocky Mountain bölgesini kapsamaz.'
+      - label: Harita sınırı
+        value: >-
+          Eyaletlerin tamamı RTO dışı değildir. AZ ve NM'deki katılan kuruluşların
+          SPP alanları ile NV'deki CAISO kesimi ilgili profillerde ayrıca gösterilir.
+      - label: İşleyiş
+        value: >-
+          İkili alım-satım, iletim erişimi ve dengeleme sorumluluğu ayrı sözleşme ve
+          kuruluşlara dayanır. WEIM veya EDAM katılımı, tek başına tam RTO üyeliği değildir.
+      - label: Kaynak — coğrafi çerçeve
+        value: 'FERC Energy Primer 2024, Southwest Electric Region; tarihli yapısal kaynak: https://www.ferc.gov/sites/default/files/2024-01/24_Energy-Markets-Primer_0117_DIGITAL_0.pdf'
+      - label: Kaynak — 2026 SPP genişlemesi
+        value: 'SPP RTO Expansion: https://spp.org/western-services/rto-expansion/'
+      - label: Kaynak — dengeleme özerkliği
+        value: 'CAISO EDAM açıklaması: https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1'
+    guide: us-regional-markets-field-guide
+
+  - id: southeast
+    name: Güneydoğu — RTO dışı alanlar
+    kind: non-rto-region
+    as_of: '2026-11-02'
+    states: [AL, FL, GA, MS, MO, NC, SC, TN]
+    summary: >-
+      FERC'in Güneydoğu gruplamasındaki RTO dışı alanlar, ağırlıkla ikili toptan ticaret
+      ve utility işletimine dayanır. Tek bir bölgesel enerji veya kapasite ihalesi yoktur.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; SEEM katılımcı listesi veya işlem hacmi iddiası içermez.'
+      - label: Harita sınırı
+        value: >-
+          Eyaletler kısmen gösterilir; MO ve MS gibi eyaletlerde RTO alanları da vardır.
+          Bu gruplama tek bir işletmeci, perakende tarife veya ortak dengeleme alanı değildir.
+      - label: İşleyiş
+        value: >-
+          Dikey bütünleşik utilities üretim, iletim ve dağıtımı birlikte yürütebilir.
+          İkili toptan ticaretin varlığı, PJM benzeri merkezi sevk piyasası olduğu anlamına gelmez.
+      - label: Kaynak
+        value: 'FERC Electric Power Markets, National Overview ve Southeast: https://www.ferc.gov/electric-power-markets'
+    guide: us-regional-markets-field-guide
+
+  - id: alaska
+    name: Alaska — ayrı elektrik sistemleri
+    kind: non-rto-region
+    as_of: '2026-11-02'
+    states: [AK]
+    summary: >-
+      Railbelt birbiriyle bağlantılı utilities'den oluşur; eyaletin uzak yerleşimlerinde
+      ayrı mikroşebekeler bulunur. AK karosu tek bir ortak elektrik piyasasını temsil etmez.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; fiziksel yapı için 2024 araştırması ve kurumsal açıklamalar kullanıldı.'
+      - label: Fiziksel sınır
+        value: 'Railbelt, kıtanın büyük elektrik şebekelerine bağlı olmayan ayrı bir sistemdir.'
+      - label: Yerel fark
+        value: >-
+          Railbelt'in ortak iletim ağı ile uzak toplulukların izole sistemlerinde
+          tedarik ve güvenilirlik sorunları farklıdır; tek eyalet fiyatı varsayılmamalıdır.
+      - label: Kaynak — bağlantı
+        value: 'Alaska Energy Authority, 2024 Railbelt Wind Integration Study: https://www.akenergyauthority.org/Portals/0/What%20We%20Do/Renewable%20Energy%20and%20Energy%20Efficiency/Wind/2024.09.01%20GVEA-E3%20Alaska%20Wind%20Integration%20Study%20Report.pdf'
+      - label: Kaynak — sistemler
+        value: 'University of Alaska Fairbanks ACEP, Power Systems Integration: https://www.uaf.edu/acep/research/power-systems-integration.php'
+    guide: us-regional-markets-field-guide
+
+  - id: hawaii
+    name: Hawaii — ada şebekeleri
+    kind: non-rto-region
+    as_of: '2026-11-02'
+    states: [HI]
+    summary: >-
+      Adaların elektrik şebekeleri birbirine bağlı değildir. Üretim ve yedek ihtiyacı
+      yerel sistemlerde karşılanır; HI karosu adalar arası ortak bir RTO piyasası değildir.
+    facts:
+      - label: Güncellik
+        value: '2026-11-02; tarife, yakıt payı veya elektrik fiyatı sayısı kullanılmadı.'
+      - label: Fiziksel sınır
+        value: 'Adalar arasında elektrik iletim kablosu bulunmadığı için her ada kendi elektrik arzını sağlamalıdır.'
+      - label: Nasıl okunmalı?
+        value: >-
+          Ada sınırı, utility hizmet alanı ve perakende tarife birlikte incelenmelidir.
+          Bir RTO'nun düğümsel fiyatını Hawaii'nin tamamına uygulayan karşılaştırma kurulmaz.
+      - label: Kaynak
+        value: 'EIA Hawaii State Energy Profile, Electricity: https://www.eia.gov/states/HI/analysis'
+    guide: us-regional-markets-field-guide

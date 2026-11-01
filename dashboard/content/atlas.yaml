@@ -1,0 +1,633 @@
+# Source: recovered EPTR systems report and research notes 00–07, with audits 17–18.
+# Access observations below are the 2026-11-01 tests from Turkey, not a new availability test.
+as_of: '2026-11-01'
+systems:
+  - id: pjm
+    name: PJM Data Miner ve piyasa dosyaları
+    owner: PJM Interconnection
+    kind: ISO/RTO kamu verisi
+    url: https://www.pjm.com/markets-and-operations/etools/data-miner-2
+    access: Ücretsiz; yeniden yayım şartları ayrı
+    auth: Data Miner için hesap ve subscription key
+    summary: Nod bazında DA/RT fiyat, yük, tahmin, rezerv ve gecikmeli offer; RPM/FTR sonuçları ayrı dosyalarda.
+    body: |
+      **Durum tarihi: 2026-11-01.** DA için `da_hrl_lmps`, yakın zamanlı RT için `rt_unverified_fivemin_lmps`, doğrulanmış seri için `rt_fivemin_hrl_lmps` ile başla. DA saatlik, RT beş dakikalıktır. `pnode_id`, `datetime_beginning_utc`, fiyat bileşenleri, `version_nbr` ve `row_is_current` birlikte saklanmalı; pnode bir santral sicil numarası değildir.
+
+      DA sonuç hedefi D-1 13:30 EPT öncesidir. API rehberi 50.000 satır/çağrı, üye olmayana 6 bağlantı/dakika verir. Uzun geçmiş arşivinde filtre ve UTC yıl sınırları değişir. `gen_specific_uplift_credit` kaynak adı taşır; RPM ve FTR auction workbook'ları API'nin yerine geçen ayrı yayınlardır.
+
+      **Sınır:** kamuya açık teslimat öncesi ünite KGÜP'ü, ünite çıktısı ve katılımcı faturası yoktur. Araştırma sırasında anahtarlı API'den canlı satır okunmadı. Üye olmayanın yeniden yayımı lisans metninde yasaklanır; ücretsiz erişim yeniden dağıtım izni değildir.
+
+      [API rehberi](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf) · [Veri kapsamı ve gizli alanlar](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-availability) · [Veri lisansı](https://www.pjm.com/-/media/DotCom/etools/edatafeed/data-license-agreement-edata-feed-data-miner-2.pdf)
+
+  - id: miso
+    name: MISO Market Reports ve açık JSON
+    owner: Midcontinent ISO
+    kind: ISO/RTO dosya ve API
+    url: https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/
+    access: Statik dosya ve public-api açık; Data Exchange ayrı
+    auth: Açık kanalda yok; Data Exchange subscription key ve coğrafi koşul
+    summary: Anahtarsız fiyat dosyaları ve yakın zamanlı yük/üretim JSON'u; CPNode ve fiyat sürümü birlikte seçilir.
+    body: |
+      **Durum tarihi: 2026-11-01.** `docs.misoenergy.org/marketreports/` altında `YYYYMMDD_da_expost_lmp.csv` gibi adlarla dosya seçilir. DA saatliktir; RT ex-ante, prelim ex-post ve final ex-post ayrı yayınlardır. Fiyat tablosunda `Node`, `Type` ve `HE` kolonlarını oku. Dosya tarihinin teslimat günü mü yayın günü mü olduğunu rapor bazında kontrol et.
+
+      [Açık JSON](https://public-api.misoenergy.org/) içinde `FuelMix`, `RealTimeTotalLoad`, `GetRealTimeFiveMinExPost` ve `BindingConstraints/RealTime` bulunur. Eski data broker 200 yanıtla “no data” dönebilir. MISO fiyat dosyaları yıl boyunca **EST** kullanır; yerel yaz saatiyle birleştirme. Araştırmada açık JSON ve dosyalar Türkiye'den okundu; 2026-11-01 fiyat dosyasında 24 saat vardı.
+
+      **Sınır:** Data Exchange aynı kanal değildir; rehber ABD dışı erişimi IP whitelist koşuluna bağlar. Kaynak bazlı uplift ve D+90 maskeli offer, canlı ünite planı sağlamaz. Prelim dosyayı final settlement verisi sayma.
+
+      [JSON geçiş bildirimi](https://www.misoenergy.org/markets-and-operations/rtdataapis/) · [Data Exchange erişim rehberi](https://help.misoenergy.org/knowledgebase/article/KA-01489/en-us) · [Örnek DA dosyası](https://docs.misoenergy.org/marketreports/20261101_da_expost_lmp.csv)
+
+  - id: ercot
+    name: ERCOT EMIL ve Public API
+    owner: ERCOT
+    kind: ISO kamu rapor kataloğu ve API
+    url: https://developer.ercot.com/applications/pubapi/user-guide/using-api/
+    access: Kamu ürünleri; ABD dışı erişim kısıtlı
+    auth: Subscription key ve Bearer token
+    summary: DAM, SCED ve gecikmeli kaynak kayıtları; beş dakikalık LMP ile on beş dakikalık settlement fiyatı ayrı ürünlerdir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Katalogda EMIL ürün kimliğiyle ara. `NP6-788-CD` SCED LMP, `NP6-905-CD` on beş dakikalık Settlement Point Price için başlangıçtır; DAM saatliktir. `Settlement Point`, `Electrical Bus` ve `Resource Name` farklı kimliklerdir. `RepeatedHourFlag` ve saat offset'ini koru.
+
+      `NP3-965-ER`/`NP3-966-ER` D+60 kaynak verisi ve award'lar için, `NP1-346-ER` kesinti/derate için araştırılmalıdır. Açık API spec'inde `60_sced_smne_gen_res` ve `resourceCode` vardır; SMNE dosyasının kendisi ve birimi araştırmada okunamadı. `60_cop_all_updates` içindeki status/HSL/LSL alanları MW üretim planı değildir; eldeki spec RTC+B öncesidir.
+
+      **Sınır:** 2026-11-01 Türkiye testinde veri host'ları 403 verdi; canlı satır doğrulaması yoktur. Resmî rehber ABD dışını kısıtlar ve 30 istek/dakika sınırı verir. RTC+B'nin 2025-12-05 geçişi eski şemayla birleştirmede kırılma noktasıdır. D+60 disclosure, teslimat öncesi KGÜP'ün karşılığı değildir.
+
+      [Erişim sınırları](https://developer.ercot.com/applications/pubapi/known-limits/) · [Resmî API spec deposu](https://github.com/ercot/api-specs/blob/main/pubapi/pubapi-apim-api.json) · [Yayın takvimi, 16 TAC §25.506](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-506)
+
+  - id: spp
+    name: SPP Portal ve kamu dosya ağacı
+    owner: Southwest Power Pool
+    kind: ISO/RTO dosya yayını
+    url: https://portal.spp.org/
+    access: Kamu dosyaları; ticari kullanım izni ayrı
+    auth: Kamu dosyalarında anonim; veri host'u testte zaman aşımına düştü
+    summary: DA/RTBM LMP, MCP, yük, üretim ve transfer verisi; resmî programatik yol dosya aktarımıdır.
+    body: |
+      **Durum tarihi: 2026-11-01.** Veri rehberinde `da-lmp`, `rtbm-lmp`, `da-mcp`, `rtbm-mcp`, `operating-reserves` ve generation mix dosyalarını bul. DA saatlik, RTBM beş dakikalıktır. `GMTInterval`/`Interval`, `Settlement Location`, `PNode` ve `BAA` ayrımını koru; 2026-04-01 sonrası `SPP` ile RTO West `SWPW` aynı alan değildir.
+
+      DA sonuçları 13:00 CPT sonrasında yayımlanır. Rehber Portal ve FTP yolunu rapor bazında verir; istemcilerde görülen `file-browser-api` belgelenmiş genel REST sözleşmesi değildir. Dosyalarda başlık boşluğu, farklı tarih biçimleri ve başlıksız boru-ayraçlı tablolar olabilir. Bazı dosyalar üzerine yazılır; kimlik eşleme geçmişini kendin saklamalısın.
+
+      **Sınır:** rehberler okundu, veri host'ları Türkiye testinde zaman aşımına düştü. Maskeli offer D+90 verisidir; dispatch talimatı veya kamu ünite planı olarak okunamaz. SPP ticari kullanım için yazılı izin ister.
+
+      [Public Data Access](https://www.spp.org/Documents/28853/SPP%20Public%20Data%20Access%2020230707.pdf) · [Data Guide v36](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip) · [Kullanım şartları](https://www.spp.org/terms-conditions/)
+
+  - id: caiso
+    name: CAISO OASIS ve Today's Outlook
+    owner: California ISO
+    kind: ISO piyasa sorgusu ve operasyon panosu
+    url: https://oasis.caiso.com/
+    access: Açık olduğu istemci kodundan biliniyor; canlı erişim doğrulanmadı
+    auth: Anahtar gereksinimi birincil metinden doğrulanmadı
+    summary: DA, FMM ve RTD fiyatları ile tahmin/yan hizmet sorguları; bu karttaki uç nokta ayrıntıları ikincil kanıttır.
+    body: |
+      **Durum tarihi: 2026-11-01.** Türkiye araştırmasında CAISO host'ları DNS'te çözülemedi; aşağıdaki sorgu ayrıntıları operatör dosyasıyla teyit edilmedi. `gridstatus` kodu `SingleZip` üzerinden `queryname`, `version`, UTC başlangıç/bitiş ve run seçer; ZIP içinde CSV veya XML bekler.
+
+      Kodda DA `PRC_LMP`, FMM `PRC_RTPD_LMP`, RTD `PRC_INTVL_LMP`; çözünürlükler saatlik, on beş ve beş dakikadır. `INTERVALSTARTTIME_GMT`, `NODE` ve rapora göre `MW`/`PRC`/`VALUE` alanlarını ayır. Fiyat kolonunun adı `MW` olsa da fiyat serisindeki birimi güç sanma. `PRC_CORR_GRP` düzeltme raporudur. WEIM/EDAM sorguları da aynı veri ailesindedir.
+
+      **Sınır:** anahtarsız erişim ve pacing önerisi yalnız istemci koduna dayanır; garanti değildir. HTTP 200 içinde “veri yok” XML'i gerçek CSV sanma. Resource ID ile PNode eşit değildir; `ENE_SLRS` agrega programı özel ünite KGÜP'ü değildir.
+
+      [Operatör OASIS girişi](https://oasis.caiso.com/mrioasis/logon.do) · [İkincil kanıt: incelenen istemci kodu](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/caiso/caiso.py)
+
+  - id: nyiso
+    name: NYISO MIS ve OASIS postings
+    owner: New York ISO
+    kind: ISO dosya arşivi
+    url: https://www.nyiso.com/energy-market-operational-data
+    access: Kamu dosyaları; host geçişi araştırmada bütünüyle doğrulanmadı
+    auth: İstemci kodunda anonim dosya erişimi; canlı veri okunamadı
+    summary: LBMP, yük, tahmin ve reserve dosyaları; eski MIS yollarıyla yeni postings yollarını karıştırma.
+    body: |
+      **Durum tarihi: 2026-11-01.** DA LBMP saatlik, RT LBMP beş dakikalıktır. `Time Stamp`, `Time Zone`, `PTID`, `Name`, LBMP, congestion ve loss alanları veri kimliğinin parçalarıdır. Ham congestion işareti, başka ISO'lardaki artı-bileşen convention'ıyla aynı kabul edilmemelidir.
+
+      Tarife DA sonuçlarını D-1 11:00'e kadar ister. Eski MIS'te gün bazlı CSV ve aylık ZIP, yeni `oasis-postings.prod.nysdi.com` tarafında başka dosya yolu vardır. Ekim 2026'daki bazı seri taşımaları istemci değişikliklerinden bilinir; tüm verinin taşındığına ilişkin resmî bildirim okunmadı. MST §4.2.5 eyalet toplamı DA programını yayımlatır, ünite programlarını özel sayar; §6.3 bid'leri üç ay gecikmeyle açar.
+
+      **Host ayrımı:** 2026-11-01 denetiminde eski `mis.nyiso.com` DNS'te çözülemedi. Doğru CA deposuyla `oasis-postings.prod.nysdi.com` dosya host'u CloudFront 403 verdi; `oasis.prod.nysdi.com` ise yalnız arayüz kabuğunu 200 ile verdi. Aynı ailedeki `api.prod.nysdi.com` ve `icap.prod.nysdi.com` bağlantıyı reddetti. Bir arayüzün açılması CSV dosyasının okunabildiğini kanıtlamaz; tek bir “yeni NYISO host'u” varsayımı yapma.
+
+      **Sınır:** dosya alanları istemci kodundan, yayın yükümlülükleri tarifeden gelir; gerçek satırlar doğrulanmadı. 2026-11-02 bağlantı kontrolünde NYISO'nun kamu veri sayfası JavaScript doğrulaması istedi; veri dosyası testi yapılmadı. Agrega DA programı bir KGÜP eşdeğeri değildir.
+
+      [Market Services Tariff, §4.2.5 ve §6.3](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) · [Yeni arayüz girişi](https://oasis.prod.nysdi.com/) · [İkincil kanıt: istemci ve yollar](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/nyiso.py)
+
+  - id: isone
+    name: ISO-NE ISO Express ve Web Services
+    owner: ISO New England
+    kind: ISO CSV kataloğu ve ayrı API
+    url: https://www.iso-ne.com/isoexpress/
+    access: Kamu CSV açık; Web Services onaylı hesapla
+    auth: CSV oturum çerezi veya açık statik dosya; API HTTP Basic
+    summary: LMP bileşenleri, yük, fuel mix, tahmin, rezerv ve kaynak bazlı NCPC; CSV ile API'nin erişimi farklıdır.
+    body: |
+      **Durum tarihi: 2026-11-01.** `/transform/csv/` raporları için önce kamu ISO Express sayfasıyla normal oturum kur. Araştırmada soğuk isteğin 403'ü bu çerezle çözüldü; login gerekmedi. `/static-transform/csv/histRpts/` arşivi çerezsiz okundu. Web Services ise başvuruyla açılan ayrı bir hesaptır.
+
+      `Location ID`, `Date`, `Hour` ve LMP/energy/congestion/loss alanlarını tut. DA saatliktir; RT beş dakikalık ve saatlik yayınlar taşır. CSV'de `C/H/D/T` satır etiketleri vardır; prelim ve final şeması farklıdır. DA sonuç son saati 13:30'dur. 2026-11-01 yaz saati dönüşünde `02X` tekrar eden saati gösterir; 25 saati duplicate diye silme.
+
+      `monthlyassetncpc` kaynak adıyla aylık uplift verir. Maskeli offer disclosure'ı dördüncü takvim ayının ilk günüdür; sabit 90 gün değildir. Kamu verisi özel kaynak schedule'ını veya gerçek katılımcı faturasını açmaz.
+
+      [CSV oturumu için kamu sayfası](https://www.iso-ne.com/isoexpress/web/reports/pricing) · [Web Services erişimi](https://www.iso-ne.com/participate/support/web-services-data) · [Disclosure, Attachment D](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/attach_d/attachment_d.pdf) · [25 saatlik DA örneği](https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261101.csv)
+
+  - id: eia-930
+    name: EIA-930 ve EIA Open Data
+    owner: U.S. Energy Information Administration
+    kind: Federal saatlik işletme anketi
+    url: https://www.eia.gov/electricity/gridmonitor/
+    access: Ücretsiz API ve toplu dosya
+    auth: API ücretsiz key; altı aylık CSV ve bulk dosya anahtarsız
+    summary: Organize piyasa dışındaki BA'lar dahil saatlik talep, tahmin, net üretim, yakıt ve interchange.
+    body: |
+      **Durum tarihi: 2026-11-01.** `Demand`, `Demand Forecast`, `Net Generation`, yakıt kodları ve komşu BA interchange'ini kullan. API'de zaman, respondent ve veri türü; bulk dosyada seri kimliği birlikte anahtardır. BA toplamı nod veya sayaç noktası değildir. Asıl saat anlamını dosya talimatından doğrula.
+
+      EIA-930 talimatı talebi saat bitiminden 60 dakika içinde; önceki günün üretim/tahminini 07:00 ET'ye kadar dosyalatır. Bunlar operatörün dosyalama süreleridir, her satır için ölçülmüş API gecikmesi değildir. `EBA` bulk paketi yedi günden eski veriyi taşır; güncel gün için onu seçme.
+
+      **Sınır:** final bayrağı yoktur; sonradan revizyon olabilir. CAISO BA talebi ile batarya şarjının kapsamı araştırmada açık kalmıştır. Talep = üretim eksi interchange kontrolü her BA'da kapanmadı. Bu veri nodal LMP, settlement sayacı veya ünite planı yerine geçmez.
+
+      [Form talimatı](https://www.eia.gov/survey/form/eia_930/instructions.pdf) · [BA referans tablosu](https://www.eia.gov/electricity/930-content/EIA930_Reference_Tables.xlsx) · [Bulk manifest](https://www.eia.gov/opendata/bulk/manifest.txt)
+
+  - id: eia-plant
+    name: EIA-860, 860M, 923 ve 861
+    owner: U.S. Energy Information Administration
+    kind: Federal santral ve utility kayıtları
+    url: https://www.eia.gov/electricity/data/eia923/
+    access: Açık XLSX ve toplu yayınlar
+    auth: Dosyada yok
+    summary: Santral/jeneratör kimliği, kapasite, yakıt, aylık üretim ve utility bazlı satış/tüketim kayıtları.
+    body: |
+      **Durum tarihi: 2026-11-01.** EIA-860/860M kapasite ve jeneratör durumunu; EIA-923 aylık net generation, yakıt tüketimi ve yakıt maliyetini; EIA-861 utility/perakende kapsamını verir. Birleştirmede `plant_id_eia` ile `generator_id` düzeyini ayır; üretim tablosunun her satırı jeneratör düzeyinde değildir.
+
+      Araştırma tarihinde 2026 Ağustos EIA-923 aylık yayını 23 Ekim'de çıkmıştı. Aylık örneklem bütün yıllık santral evreni değildir; yıllık finalle fark her zaman bir revizyon değildir. Eksik plant-month ve tahmin işaretlerini kontrol et. EIA-860M, yıllık sicilin yerine geçen aynı kapsamlı bir final dosyası sayılmaz.
+
+      **Sınır:** UEVM'ye yakın bir aylık üretim karşılığıdır; saatlik settlement sayacı, D-1 EAK ve teslimat öncesi KGÜP vermez. EIA kodu, ISO fiyat noktası veya EPA ünitesiyle otomatik bire bir eşleşmez.
+
+      [EIA-923](https://www.eia.gov/electricity/data/eia923/) · [EIA-860M](https://www.eia.gov/electricity/data/eia860m/) · [Örneklem ve yöntem](https://www.eia.gov/electricity/monthly/pdf/technotes.pdf)
+
+  - id: ferc-eqr
+    name: FERC Electric Quarterly Reports
+    owner: Federal Energy Regulatory Commission
+    kind: İkili sözleşme ve işlem bildirimi
+    url: https://www.ferc.gov/eqr
+    access: Kamu bildirimi; PUDL kopyası açık
+    auth: Kamu indirmesi için katılımcı hesabı gerekmez; filing ayrı süreç
+    summary: Satıcı, müşteri, ürün, teslim noktası, miktar ve fiyat; ulusal bir saatlik sayaç tablosu değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Contract ve transaction tablolarını ayır. ENERGY işleminde satıcı/müşteri, başlangıç-bitiş, teslim noktası, quantity, price ve total charge birlikte anlam taşır. Birçok ISO işlemi saat altı kayıt taşır; aynı santralin birden çok sözleşmesi olabilir. EQR'ı doğrudan üretim ölçümü sayma.
+
+      Mevcut dosyalama takvimi çeyrek sonundan yaklaşık bir ay sonradır. Order 917'nin yeni takvimi, XBRL-CSV sistemi çalışana kadar uygulanmaz; güncel CFR'de yazan yeni tarihleri tek başına kullanma. PUDL aynasının yayın damgası FERC filing son tarihi değildir.
+
+      **Sınır:** ERCOT işlemleri kapsam dışıdır. Türkiye testinde FERC host'ları sorunlu, PUDL Parquet kopyası okunabilirdi. Kimlik tablosundaki kişi iletişim bilgilerini analitik veriyle karıştırma. EPTR ikili hacimlerine yakın ama kapsamı, zamanı ve ölçüm tanımı farklıdır.
+
+      [18 CFR §35.10b](https://www.law.cornell.edu/cfr/text/18/35.10b) · [Order 917 ve uygulama ertelemesi](https://www.govinfo.gov/content/pkg/FR-2026-03-24/html/2026-05709.htm) · [PUDL erişimi](https://docs.catalyst.coop/pudl/en/nightly/data_access.html)
+
+  - id: ferc-714
+    name: FERC Form 714
+    owner: Federal Energy Regulatory Commission
+    kind: Yıllık talep ve planlama alanı bildirimi
+    url: https://www.ferc.gov/industries-data/electric/general-information/electric-industry-forms/form-no-714-annual-electric
+    access: Kamu formu; PUDL saatlik tabloları açık
+    auth: Kamu kopyasında yok
+    summary: Planlama alanı ve BA düzeyinde geçmiş saatlik talep; tüketici sayaç serisi değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Form 714 yıllık bildirimdir; saatlik gözlemler gerçek zamanlı yayın anlamına gelmez. PUDL'da `core_ferc714__hourly_planning_area_demand` ve `core_ferc714__respondent_id` ile başla. `respondent_id`, rapor yılı, saat ve ölçüm birimi birlikte tutulmalıdır.
+
+      Kuralın filing günü 1 Haziran'dır. Tek EIA kodunun birden fazla respondent'a bağlanabildiği araştırmada görüldü; EIA respondent kimliğini ISO node'u gibi kullanma. Netleştirme ve planlama alanı kapsamı, EIA-930 BA kapsamıyla ayrıca eşleştirilmelidir.
+
+      **Sınır:** geçmiş yük/uzun dönem planlama için kullanışlıdır; EPTR UEÇM'nin sayaç veya müşteri düzeyindeki karşılığı değildir. FERC host'undan doğrudan indirme doğrulanamadı; PUDL kopyası test edildi.
+
+      [18 CFR §141.51](https://www.law.cornell.edu/cfr/text/18/141.51) · [PUDL veri erişimi](https://docs.catalyst.coop/pudl/en/nightly/data_access.html)
+
+  - id: oasis-transmission
+    name: İletim sağlayıcılarının OASIS siteleri
+    owner: Her transmission provider veya yetkili işletmeci
+    kind: İletim kapasitesi ve rezervasyon ilanı
+    url: https://www.law.cornell.edu/cfr/text/18/37.6
+    access: Sağlayıcı bazlı kamu ilanı; tek ulusal portal yok
+    auth: Okuma ve işlem hesabı sağlayıcıya göre değişir
+    summary: ATC/TTC, iletim ürünü, reservation request ve schedule; CAISO piyasa OASIS'iyle aynı sistem değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Önce iletim sağlayıcısını, sonra onun OASIS'ini seç. ATC/TTC kaydı için source, sink, path, ürün, başlangıç/bitiş, MW ve posting time gerekir. İstenen MW, tahsis edilmiş kapasite ve gerçekleşmiş interchange farklı kayıtlardır.
+
+      18 CFR Part 37 ortak yayın görevini tanımlar; tek endpoint veya ortak login tanımlamaz. §37.7'de ATC/TTC çevrimiçi saklama süresi 20 gündür; araştırma tarihindeki ekran geçmiş arşivin tamamı sayılmaz. BPA'nın OATI webSmartOASIS'i bu aileye örnektir.
+
+      **Sınır:** denenen veri host'ları Türkiye testinde zaman aşımına düştü; sağlayıcı şeması ve auth ayrıca kontrol edilmelidir. EPTR sınır kapasitesiyle rol benzerliği vardır; OASIS reservation bir FTR değildir. CAISO OASIS ise fiyat/tahmin sorgu deposudur, bu karttaki rezervasyon ağıyla karıştırma.
+
+      [Sorumlu taraf, §37.5](https://www.law.cornell.edu/cfr/text/18/37.5) · [İlan kapsamı, §37.6](https://www.law.cornell.edu/cfr/text/18/37.6) · [Saklama, §37.7](https://www.law.cornell.edu/cfr/text/18/37.7)
+
+  - id: epa-campd
+    name: EPA CAMPD / CEMS
+    owner: U.S. Environmental Protection Agency
+    kind: Saatlik ünite emisyon ve işletme bildirimi
+    url: https://campd.epa.gov/
+    access: Açık web ve bulk; API key gerekir
+    auth: API ücretsiz key; PUDL aynası anahtarsız
+    summary: Kapsamdaki yakıt yakan üniteler için saatlik gross load, işletme ve emisyon; net generation değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Facility/plant kodu, unit ID, işletme tarihi-saati, gross load ve emisyon birimini birlikte al. Gross yük, EIA-923 net üretimiyle aynı değildir; yardımcı tüketim ve kapsam farkları vardır. EPA ve EIA kimliklerini crosswalk olmadan birleştirme.
+
+      40 CFR §75.64 dosyalamayı çeyrek bitiminden sonraki 30 gün içinde ister. “Saatlik veri” bu yüzden “bir saat gecikmeli kamu yayını” demek değildir. Araştırmada PUDL CEMS saatleri ile EIA-930 etiketleri arasında saat başlangıcı/sonu ayrımı önemliydi; UTC dönüşümünden önce kontrol edilmelidir.
+
+      **Sınır:** bütün üretim filosunu kapsamaz; rüzgâr/güneş sayacı veya bütün üniteler için EAK vermez. UEVM'ye ancak gecikmeli, gross ve sınırlı kapsamdaki bir yaklaşım olarak eşlenebilir.
+
+      [CAMPD](https://campd.epa.gov/) · [40 CFR §75.64](https://www.law.cornell.edu/cfr/text/40/75.64) · [PUDL erişimi](https://docs.catalyst.coop/pudl/en/nightly/data_access.html)
+
+  - id: nuclear-status
+    name: EIA NUC_STATUS ve NRC reactor status
+    owner: EIA ve U.S. Nuclear Regulatory Commission
+    kind: Günlük isimli nükleer ünite durumu
+    url: https://www.eia.gov/nuclear/outages/
+    access: Açık EIA bulk; NRC erişimi test sırasında değişti
+    auth: EIA bulk için yok
+    summary: Reaktör bazlı günlük kapasite ve outage MW; tüm ABD filosunun EAK'ı değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** EIA `NUC_STATUS` içindeki kapasite, outage MW ve yüzde serilerini plant/reactor kimliğiyle eşleştir. Günlük available kapasiteyi aynı tarihli `CAP − OUT` olarak hesapla; gerçek enerji üretimi diye adlandırma.
+
+      Araştırmada 2026-10-30 sabah damgalı bulk aynı günü içeriyordu; hafta içi aynı sabah yayıma bir örnektir, saat garantisi değildir. NRC Power Reactor Status raporu yüzde güç verir. EIA MW serisinin NRC yüzdesinden tam nasıl türetildiği kapsamlı olarak doğrulanmadı.
+
+      **Sınır:** isimli ünite durumu ABD'de hiç yok demek yanlıştır; bu açık bir nükleer istisnadır. Fakat D-1 bütün filo EAK'ı, outage nedeni veya teslimat öncesi üretim planı değildir. NRC host'u testte önce 200, sonra 403 verdi.
+
+      [Anahtarsız NUC_STATUS dosyası](https://www.eia.gov/opendata/bulk/NUC_STATUS.zip) · [EIA açıklaması](https://www.eia.gov/nuclear/outages/) · [NRC günlük raporu](https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/power-reactor-status-reports/PowerReactorStatusForLast365Days.txt)
+
+  - id: eia-gas
+    name: EIA doğal gaz fiyatları ve WNGSR
+    owner: U.S. Energy Information Administration
+    kind: Günlük fiyat ve haftalık stok yayını
+    url: https://www.eia.gov/naturalgas/
+    access: Açık sayfa ve dosya; API key ayrı
+    auth: Web/bulk için yok; API için ücretsiz key
+    summary: Henry Hub spot ve bölgesel haftalık yeraltı stoku; ulusal gaz dengeleme fiyatı veya linepack değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Henry Hub spot serisi günlük fiyat gözlemleri taşır; EIA'nın yayım sıklığı ile işlemin gününü ayır. Kaynak LSEG'dir. EIA NYMEX futures tablosu 2024-04-05 sonrasını sağlamadığını söylüyordu; bunu canlı forward curve kaynağı sanma.
+
+      WNGSR bölgesel working gas ve haftalık değişimi Bcf olarak verir. Normal takvim, önceki Cuma stok görüntüsünün Perşembe 10:30 ET yayımıdır; tatil değişiklikleri kontrol edilir. Seri tahmindir, tek bir storage facility envanteri değildir. `/ngs/` adresi yayın anına bağlı imzalı adrese yönlenebildiğinden geçici URL'yi kalıcı anahtar yapma.
+
+      **Sınır:** Henry Hub, EPİAŞ GRF gibi ulusal piyasa işletmecisi referansı değildir. WNGSR BOTAŞ linepack'i veya bütün gaz dengeleme yönünü göstermez. Fiyatın veri lisansı, kamu web erişiminden ayrıca değerlendirilir.
+
+      [Henry Hub spot](https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm) · [WNGSR](https://ir.eia.gov/ngs/ngs.html) · [Stok metodolojisi](https://ir.eia.gov/ngs/methodology.html)
+
+  - id: pipeline-ebb
+    name: Interstate pipeline EBB'leri
+    owner: Her interstate doğal gaz boru hattı
+    kind: Kapasite, nomination ve operasyon ilanları
+    url: https://www.law.cornell.edu/cfr/text/18/284.13
+    access: Hat ve ilan bazlı kamu erişimi
+    auth: Kamu okuması ile shipper işlemi ayrı; hatta göre değişir
+    summary: Nokta hacmi, kapasite, scheduled quantity, storage ve kritik gün/OFO ilanları; ulusal tek API yoktur.
+    body: |
+      **Durum tarihi: 2026-11-01.** Önce pipeline, tariff ve receipt/delivery point seç. `Gas Day`, nomination cycle, effective time, scheduled quantity ve hacim/enerji birimi birlikte tutulur. Scheduled quantity gerçekleşmiş fiziksel akış değildir; Dth/MMBtu ile Sm³ doğrudan toplanmaz.
+
+      18 CFR §284.13 elektronik ilan görevini tanımlar. No-notice ve diğer posting'lerin kapsamı farklıdır; her hat aynı tabloyu ve aynı tazeliği vermez. Tek bir BOTAŞ akış deposunun yerine çok sayıda hat EBB'si gerekir.
+
+      **Sınır:** ulusal ortak dengeleme fiyatı/yönü bulunmadı. Imbalance, cash-out, OFO ve capacity release tarifeye ve hizmete göre değişir; bir hattın cezası başka hatta taşınamaz. Kamu ilanından shipper'ın özel faturası çıkarılamaz.
+
+      [Yayın yükümlülüğü, 18 CFR §284.13](https://www.law.cornell.edu/cfr/text/18/284.13)
+
+  - id: cftc-cot
+    name: CFTC Commitments of Traders
+    owner: Commodity Futures Trading Commission
+    kind: Haftalık vadeli pozisyon açıklaması
+    url: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+    access: Açık indirme ve Public Reporting API
+    auth: Araştırmadaki API sorgusu token istemedi
+    summary: Elektrik ve gaz kontratlarında trader sınıfı long/short/open interest; futures fiyatı değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** Kontrat adı/kodu, `report_date_as_yyyy_mm_dd`, piyasa ve rapor türü birlikte seçilir. Long, short ve spreading kategorilerini raporun tanımına göre ayır; futures-only ile futures-and-options tabloları aynı seri değildir.
+
+      Normal COT takvimi Salı pozisyonlarının Cuma 15:30 ET açıklanmasıdır. Araştırmada açık API'de 2026-10-27 rapor tarihi görüldü. Açık pozisyon kontrat sayısıdır; MWh'a çevirmek için borsanın o ürünün lot ve saat bloğu tanımı gerekir.
+
+      **Sınır:** EPTR/VGP açık pozisyonuna rol olarak yakın olsa da kapsamı yalnız raporlanan ABD kontratlarıdır. Günlük trade tape, forward fiyat, cleared trade veya katılımcı kimliği vermez.
+
+      [COT raporları](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) · [Araştırmada kullanılan kamu API'si](https://publicreporting.cftc.gov/resource/72hh-3qpy.json)
+
+  - id: bpa
+    name: BPA yük ve üretim dosyaları
+    owner: Bonneville Power Administration
+    kind: Batı balancing area operasyon verisi
+    url: https://transmission.bpa.gov/Business/Operations/
+    access: Açık düz dosya
+    auth: Yok
+    summary: Beş dakikalık yük, rüzgâr, termik ve hidro gözlemleri; Mid-C piyasa fiyatı sağlamaz.
+    body: |
+      **Durum tarihi: 2026-11-01.** `baltwg.txt` yedi günlük kayan işletme dosyasıdır; beş dakikalık tarih/saat ile load, wind, thermal ve hydro alanlarını kendi başlıklarından oku. Yıllık arşiv farklı yerleşim taşıyabilir; kayan dosyanın parser'ını bütün yıllara körlemesine uygulama.
+
+      Araştırmada dosya anahtarsız okundu ve o istekte yaklaşık dokuz dakika gerideydi; bu ölçüm bir hizmet garantisi değildir. BPA sayfası beş dakikalık geçmişi 2007'ye kadar listeliyordu. Yerel saat ve sonbahar tekrar eden saat işaretleri ayrıca çözülmelidir.
+
+      **Sınır:** BA operasyon serisi, generator settlement sayacı veya node fiyatı değildir. Mid-C ve Palo Verde için kamu saatlik spot fiyatı bu araştırmada bulunmadı; günlük blok fiyatlarıyla aynı ürün gibi gösterilmemeli.
+
+      [Kayan dosya](https://transmission.bpa.gov/Business/Operations/Wind/baltwg.txt) · [BPA geçmiş arşivi](https://transmission.bpa.gov/Business/Operations/Wind/default.aspx)
+
+  - id: seem
+    name: Southeast Energy Exchange Market
+    owner: SEEM katılımcıları
+    kind: Güneydoğu non-firm enerji platformu
+    url: https://southeastenergymarket.com/faq/
+    access: Public Data ücretsiz hesap arkasında
+    auth: Kamu raporları için hesap; araştırmada login yapılmadı
+    summary: On beş dakikalık non-firm enerji değişimi; sürekli gün içi emir defteri değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** SEEM güneydoğuda sınırlı bir enerji değişim katmanıdır; yedi ISO/RTO'nun nodal DA/RT piyasasıyla aynı kapsama sahip değildir. Market Rules saatlik hacim raporu, D+1 saatlik ağırlıklı fiyat ve gecikmeli maskeli emir yayımını tanımlar.
+
+      Araştırmada Public Data girişi hesap arkasındaydı; rapor satırları okunmadı. 2026 uzlaşma belgesi önceki saatin ortalama fiyatını kamuya açmayı ele alır; yayının fiilen başladığı bilgisi yalnız ikincil kaynaktan geldi. Bu yüzden kart canlı fiyat feed'i vaat etmez.
+
+      **Sınır:** GİP'e ancak gün içi enerji değişimi rolüyle yaklaşır; sürekli order book, aynı ürün tanımı ve aynı likidite yoktur. Güneydoğu'nun bütün ikili işlemlerini kapsamaz. Fiziksel BA toplamları için EIA-930, gecikmeli işlem fiyatı için EQR ayrıca gerekir.
+
+      [Market Rules](https://southeastenergymarket.com/wp-content/uploads/SEEM-Market-Rules-1.pdf) · [Public Data girişi](https://southeastenergymarket.com/my-account/) · [2026 uzlaşma belgesi](https://southeastenergymarket.com/wp-content/uploads/FERC-Accepts-Southeast-Energy-Exchange-Market-Settlement.pdf)
+
+  - id: gridstatus
+    name: gridstatus açık Python istemcisi
+    owner: Grid Status, Inc. ve katkıcılar
+    kind: Açık kaynak veri sarmalayıcısı
+    url: https://github.com/gridstatus/gridstatus
+    access: BSD-3-Clause kod; kaynakların erişim ve lisansı sürer
+    auth: Kaynağa göre yok, key veya login
+    summary: Birden fazla operatörün dosya ve API'sini Python'da çağırır; tek şema veya yerel veri arşivi değildir.
+    body: |
+      **Durum tarihi: 2026-11-01; incelenen sürüm 0.37.0.** `PJM`, `MISO`, `Ercot`, `SPP`, `CAISO`, `NYISO`, `ISONE` sınıfları ve anahtarlı API sınıfları veri seti bazlı metotlar sunar. eptr2'nin en yakın açık kod akrabasıdır, fakat `call(key, ...)` biçimindeki tek ulusal API değildir.
+
+      Bir isteğin zamanı, geçmişi, kimlikleri ve izinleri kaynak sistemden gelir. Yayın zamanı ile işletme zamanını ayrı tut; dönen kolonları veri seti bazında kontrol et. İncelenen sürümde bazı tarih-aralığı çağrılarının `error='ignore'` davranışı başarısız günleri atlayabilir; beklenen gün/saat sayısını ayrıca doğrula.
+
+      **Sınır:** hosted Grid Status API ile farklı üründür. 0.37.0'daki MISO keyed gateway sertifika sorunu araştırmada saptandı; daha yeni main düzeltmesi paket sürümüyle aynı sayılmaz. Kodun açık lisansı operatör verisinin yeniden yayım izni değildir. Ünite KGÜP'ü veya özel settlement faturasını yaratmaz.
+
+      [İncelenen README](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/README.md) · [Sürüm değişiklikleri](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
+
+  - id: gridstatus-api
+    name: Grid Status hosted API / gridstatusio
+    owner: Grid Status, Inc.
+    kind: Barındırılan ticari veri API'si
+    url: https://docs.gridstatus.io/
+    access: Plan ve veri lisansı kapsamında
+    auth: API key
+    summary: Dataset kimliği, metadata ve publish-time sorguları; açık gridstatus kütüphanesinden ayrı hizmet.
+    body: |
+      **Durum tarihi: 2026-11-01.** `gridstatusio` içinde `get_dataset(id, start, end)` ve veri seti keşfi, eptr2 çağrı kalıbına açık kütüphaneden daha yakındır. Metadata üzerinden lokasyon, interval, publish time ve izin verilen filtreleri seç. Kaynağın işletme zamanı ile platformun yayın zamanını aynı kolon sanma.
+
+      Publish-time grameri `latest`, `latest_report` ve `latest_before` ile geçmişte bilinen vintajı seçmeye yarar. Araştırmada OpenAPI ve dokümantasyon okundu; ücretli veri satırı alınmadı. Plan limitleri değişebilir; bu atlas güncel fiyat veya kota taahhüdü vermez.
+
+      **Sınır:** 2026-04-02 şartları competing service/product kullanımını sınırlar ve yeniden kullanım koşulları koyar. İç analiz hakkını yeniden satılacak bir veri ürününün lisansı gibi yorumlama. Şartlar açık `gridstatus` kodunun lisansıyla aynı değildir.
+
+      [Python istemcisi](https://github.com/gridstatus/gridstatusio) · [Publish-time kavramı](https://docs.gridstatus.io/developers/concepts/publish-time.md) · [Kullanım şartları](https://www.gridstatus.io/legal/terms_of_use.pdf)
+
+  - id: pudl
+    name: PUDL
+    owner: Catalyst Cooperative
+    kind: Açık federal veri arşivi ve normalleştirme
+    url: https://docs.catalyst.coop/pudl/en/nightly/data_access.html
+    access: Açık S3/Parquet; sürüm bazlı arşiv
+    auth: Kamu dosyalarında yok
+    summary: EIA, FERC ve EPA kayıtlarını ortak anahtarlarla erişilebilir kılar; canlı ISO LMP API'si değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** EIA-860/923/930, FERC Form 714, EPA CEMS ve EQR tablolarını data dictionary'den seç. Parquet'i DuckDB veya başka kolon seçebilen araçla sorgula; özellikle EQR dosyasını gereksiz bütün kolonlarla belleğe alma. Tablo düzeyi, birim, tarih ve primary key açıklamasını oku.
+
+      `stable` güncellenen bir hedef, tarihli sürüm ise tekrarlanabilir bir snapshot'tır. Kaynak filing tarihi, PUDL ETL damgası ve indirme anı ayrı tutulmalıdır. Araştırmada federal dosyalar ve revizyon karşılaştırmaları buradan okunabildi; aynanın kaynaktan daha geç geldiği örnekler vardı.
+
+      **Sınır:** API hesabını ortadan kaldırması fiziksel verinin gecikmesini kaldırmaz. Santral/ünite eşlemeleri her veri setinde bire bir değildir. Kod MIT, araştırmada incelenen veri paketleri CC-BY-4.0 idi; paket atıf ve lisansını ayrıca kontrol et.
+
+      [Erişim rehberi ve tablo keşfi](https://docs.catalyst.coop/pudl/en/nightly/data_access.html)
+
+  - id: hydro-water
+    name: USACE CWMS, Reclamation RISE ve USGS
+    owner: USACE, Bureau of Reclamation ve USGS
+    kind: Su, rezervuar ve akış gözlemleri
+    url: https://cwms-data.usace.army.mil/cwms-data/offices?format=json
+    access: Test edilen kamu uçları açıktı
+    auth: Test edilen uçlarda yok
+    summary: Su seviyesi, debi ve rezervuar serileri; EPTR baraj verisine kısmi fiziksel karşılık.
+    body: |
+      **Durum tarihi: 2026-11-01.** CWMS office/station, RISE catalog ve USGS site/parameter kimliğiyle başla. Debi, seviye, depolama ve birim aynı şey değildir; metadata'daki feet, cfs veya hacim birimini koru. Bir su gözlemini santral MW'ına çevirmek için ayrıca hidrolik düşü, verim ve tesis eşlemesi gerekir.
+
+      Araştırmada örnek API erişimleri anahtarsız çalıştı; ayrıntılı katalog, bütün bölgelerin kapsamı ve her serinin yayın gecikmesi denetlenmedi. Bu kart doğrulanmış tek bir ulusal baraj enerji API'si sunmaz; kaynak seçimi için giriş noktalarını verir.
+
+      **Sınır:** hidro üretim tahmini için girdidir, gerçekleşen elektrik üretimi veya rezervuar işletme planının tam karşılığı değildir.
+
+      [CWMS](https://cwms-data.usace.army.mil/cwms-data/offices?format=json) · [RISE API](https://data.usbr.gov/rise/api/) · [USGS örnek debi sorgusu](https://waterservices.usgs.gov/nwis/iv/?format=json&sites=14105700&parameterCd=00060&period=PT2H)
+
+  - id: weather
+    name: NWS API ve NOAA HRRR arşivi
+    owner: NOAA / National Weather Service
+    kind: Hava gözlemi ve tahmin girdisi
+    url: https://api.weather.gov/
+    access: Test edilen kamu girişleri açık
+    auth: Test edilen girişlerde key gerekmedi
+    summary: Yük ve yenilenebilir analizi için hava girdisi; operatörün load-plan veya wind-forecast serisi değildir.
+    body: |
+      **Durum tarihi: 2026-11-01.** NWS kamu API'si ve NOAA HRRR açık arşivi araştırmada erişilebilir bulundu. Tahminde model run zamanı, valid time, lead time, grid/station ve değişken birimi ayrı tutulmalıdır. Sonradan yenilenmiş tahmini geçmişte bilinen tahmin diye kullanma.
+
+      Bu girişlerin erişimi test edildi; bütün ürün şeması, bölge kapsamı, kota ve yayın gecikmesi bu araştırmada ayrıntılı doğrulanmadı. Somut model dosyasını seçerken kendi dokümantasyonuyla yeniden kontrol gerekir.
+
+      **Sınır:** ham hava verisi doğrudan elektrik yükü, santral üretimi veya operatörün resmî tahmini değildir. EPTR rüzgâr tahminiyle yalnız girdi katmanında ilişkilidir.
+
+      [NWS API](https://api.weather.gov/) · [NOAA HRRR açık arşivi](https://noaa-hrrr-bdp-pds.s3.amazonaws.com/index.html)
+
+crosswalk:
+  - topic: Gün öncesi enerji fiyatı
+    eptr: mcp (PTF)
+    us:
+      - {system: pjm, name: da_hrl_lmps, note: 'Yakın karşılık: saatlik DA LMP; tek PTF yerine her pnode için energy/congestion/loss bileşenleri vardır.'}
+      - {system: miso, name: DA ex-post LMP, note: 'Yakın karşılık: CPNode, teslimat günü ve EST hour-ending birlikte seçilir.'}
+      - {system: isone, name: Day-Ahead LMP CSV, note: 'Yakın karşılık: Location ID ve saat bazında. Diğer ISO kartlarında DAM/DA LBMP adlarını bul.'}
+
+  - topic: Gerçek zamanlı enerji fiyatı
+    eptr: smp (SMF)
+    us:
+      - {system: pjm, name: RT LMP, note: 'Kısmi karşılık: beş dakikalık dispatch/settlement fiyatı; Türkiye SMF oluşum formülüyle aynı değildir.'}
+      - {system: ercot, name: NP6-788-CD / NP6-905-CD, note: 'SCED LMP yaklaşık beş dakika, Settlement Point Price on beş dakikadır; ikisini eşitleme.'}
+      - {system: caiso, name: FMM / RTD, note: 'On beş ve beş dakikalık ayrı run; endpoint ayrıntıları ikincil kanıtla sınırlı.'}
+
+  - topic: Ayrı dengesizlik fiyatı ve sapma cezası
+    eptr: mcp-smp-imb / KÜPST
+    us:
+      - {system: '', name: Doğrudan kamu eşdeğeri bulunmadı, note: 'ABD iki-settlement enerji farkı RT fiyatıyla kapanır; her ISO ayrıca farklı deviation/uplift/performance kuralları kullanır. Bunları tek KÜPST veya pozitif/negatif dengesizlik fiyatı diye birleştirme.'}
+
+  - topic: Sürekli gün içi işlem
+    eptr: wap / idm-*
+    us:
+      - {system: '', name: Aynı piyasa yapısı bulunmadı, note: 'İncelenen ISO/RTO yayınlarında EPİAŞ GİP gibi sürekli order book bulunmadı; RT dispatch onun fiyat serisi değildir.'}
+      - {system: seem, name: Non-firm energy exchange, note: 'Yalnız rol benzerliği: on beş dakikalık enerji değişimi; kapsamı, ürünleri ve rapor erişimi farklı.'}
+
+  - topic: Teslimat öncesi ünite üretim planı
+    eptr: kgup / kgup-v1
+    us:
+      - {system: nyiso, name: Özel kaynak schedules, note: 'Kamu eşdeğeri bulunmadı: MST §4.2.5 ünite schedule verisini proprietary sayar; eyalet toplamı ayrı yayımdır.'}
+      - {system: ercot, name: 60_cop_all_updates / DAM awards, note: 'Gecikmeli ve kısmi: COP status ve limit taşır, eldeki spec MW üretim planı taşımaz; D+60 award teslimat öncesi plan değildir.'}
+      - {system: pjm, name: Kamu kapsamı dışındaki unit schedules, note: 'Agrega veri, ünite output veya commitment listesiyle teslimat öncesi KGÜP oluşturulamaz.'}
+
+  - topic: Agrega gün öncesi program
+    eptr: Toplam KGÜP
+    us:
+      - {system: nyiso, name: Statewide DA energy schedule, note: 'Kısmi karşılık: yalnız eyalet toplamı; ünite programına ayrılamaz.'}
+      - {system: caiso, name: ENE_SLRS, note: 'Kısmi karşılık: agrega schedule raporu; sorgu alanları yalnız istemci kodundan biliniyor.'}
+
+  - topic: Güncel talimat veya sonradan dispatch kaydı
+    eptr: kudup
+    us:
+      - {system: ercot, name: Base Point, note: 'Gecikmeli/kısmi: D+60 SCED kaydı talimattır; KGÜP veya üretim sayacı değildir.'}
+      - {system: '', name: Bütün filoyu kapsayan açık KUDÜP bulunmadı, note: 'Kamu RT fiyatı, özel unit dispatch talimatının yerine geçmez.'}
+
+  - topic: Ünite kullanılabilir kapasitesi
+    eptr: eak
+    us:
+      - {system: ercot, name: NP1-346-ER / HSL, note: 'Kısmi/gecikmeli: kaynak isimli outage/derate ve D+60 limitler; D-1 bütün filo EAK eşdeğeri değildir.'}
+      - {system: nuclear-status, name: NUC_STATUS CAP / OUT, note: 'Kısmi: günlük isimli nükleer available MW hesaplanabilir; yalnız reaktör kapsamı.'}
+      - {system: caiso, name: Curtailed and Non-Operational Generators, note: 'Kısmi aday: isimli outage raporu; bu araştırmada birincil dosya okunamadı.'}
+
+  - topic: Arıza ve planlı bakım
+    eptr: mms
+    us:
+      - {system: ercot, name: Resource forced outage / derate, note: 'Gecikmeli kaynak düzeyi; pratik yayın zamanı ile yasal bitiş-sonrası süreyi ayır.'}
+      - {system: pjm, name: Aggregate outage/capacity feeds, note: 'Kısmi: kamu ünite outage listesi kapalı; agregadan unit arızası türetme.'}
+      - {system: nuclear-status, name: Daily nuclear status, note: 'Kısmi: yalnız nükleer; outage nedeni ve ileri bakım planı tam kapsanmaz.'}
+
+  - topic: Yakıt bazında gerçekleşen üretim
+    eptr: rt-gen kaynak toplamları
+    us:
+      - {system: miso, name: FuelMix, note: 'Yakın operasyon karşılığı: sistem/yakıt toplamı, ünite sayacı değil.'}
+      - {system: isone, name: genfuelmix, note: 'Yakın operasyon karşılığı: yakıt kategorileri ve gözlem zamanı korunur.'}
+      - {system: eia-930, name: Net Generation by Fuel, note: 'Daha geniş BA kapsamı ve saatlik çözünürlük; dosyalama/revizyon gecikmesi ayrı.'}
+      - {system: bpa, name: baltwg.txt, note: 'Piyasa dışı Batı için kısmi: load/wind/thermal/hydro BA toplamları.'}
+
+  - topic: İsimli ünite gerçekleşen üretimi
+    eptr: rt-gen / rt-gen-bulk santral ayrıntısı
+    us:
+      - {system: ercot, name: Telemetered Net Output, note: 'Gecikmeli kaynak düzeyi: D+60; gerçek zamanlı kamu planı değildir.'}
+      - {system: epa-campd, name: Gross Load, note: 'Kısmi: saatlik ama çeyrek sonrasında; gross, yakıt yakan ünitelerle sınırlı.'}
+      - {system: nuclear-status, name: Reactor status, note: 'Kısmi: günlük nükleer durum/kapasite; gerçekleşen MWh sayacı değildir.'}
+
+  - topic: Uzlaştırmaya esas üretim
+    eptr: uevm
+    us:
+      - {system: ercot, name: Settlement Metered Net Energy, note: 'En yakın gecikmeli aday: kaynak bazında on beş dakika, D+60; dosyanın birimi canlı satırdan doğrulanmadı.'}
+      - {system: eia-plant, name: EIA-923 net generation, note: 'Kısmi: aylık net üretim anketi; settlement sayacı veya aynı kapsam değildir.'}
+      - {system: ferc-eqr, name: ENERGY transactions, note: 'Kısmi: satılan enerji kaydı, üretim sayacı değil; ERCOT kapsam dışı.'}
+
+  - topic: Gerçekleşen toplam tüketim
+    eptr: rt-cons
+    us:
+      - {system: eia-930, name: Demand, note: 'Yakın operasyon karşılığı: saatlik BA toplamı; nod/müşteri sayacı değil.'}
+      - {system: pjm, name: inst_load, note: 'Yakın operasyon karşılığı: bölgesel/anlık yük; veri zamanı ile publish time ayrılır.'}
+      - {system: isone, name: fiveminutesystemload, note: 'Yakın operasyon karşılığı: beş dakikalık sistem yükü; aylık metered seriden ayrı.'}
+
+  - topic: Yük tahmini
+    eptr: load-plan
+    us:
+      - {system: pjm, name: load_frcstd_7_day, note: 'Yakın karşılık: çok ufuklu tahmin; yayın vintajını sakla.'}
+      - {system: ercot, name: NP3-565-CD, note: 'Yakın karşılık adayı: bölgesel yük tahmini; canlı erişim doğrulanmadı.'}
+      - {system: isone, name: reliabilityregionloadforecast, note: 'Yakın karşılık: reliability-region tahmini; işletme zamanı ve forecast issue ayrı.'}
+      - {system: weather, name: NWS / HRRR, note: 'Yalnız model girdisi; hava tahmini operatör load forecast serisinin yerine geçmez.'}
+
+  - topic: Tüketim sayacı ve uzun dönem talep
+    eptr: uecm / uzun dönem talep
+    us:
+      - {system: ferc-714, name: Hourly planning-area demand, note: 'Kısmi: yıllık yayımlanan saatlik alan verisi; tüketici sayaç noktası yok.'}
+      - {system: pjm, name: hrl_load_metered / Load Report, note: 'Kısmi: zone-level metered yük ile uzun dönem tahmin ayrı ürünlerdir.'}
+      - {system: eia-plant, name: EIA-861, note: 'Kısmi: utility/perakende kapsamı; serbest tüketici veya müşteri UEÇM listesi değildir.'}
+
+  - topic: İkili anlaşma hacmi ve fiyatı
+    eptr: bi-long / bi-short / bi-euas
+    us:
+      - {system: ferc-eqr, name: Contract / transaction disclosures, note: 'Yakın ama gecikmeli: miktarla birlikte satıcı, müşteri ve fiyat da bulunabilir. Çeyreklik; ERCOT hariç. EÜAŞ rolünün bire bir karşılığı yok.'}
+
+  - topic: Rüzgâr ve güneş tahmini
+    eptr: wind-forecast / RİTM
+    us:
+      - {system: miso, name: getwindforecast, note: 'Yakın karşılık: sistem/zone tahmini; her EPTR olasılık bandının karşılığı doğrulanmadı.'}
+      - {system: pjm, name: hourly_wind_power_forecast, note: 'Yakın karşılık: saatlik wind forecast; vintaj ve coğrafyayı eşleştir.'}
+      - {system: ercot, name: NP4-732-CD, note: 'Yakın karşılık adayı; canlı dosya ve güncel şema test edilemedi.'}
+
+  - topic: Yenilenebilir destek maliyeti ve lisanssız üretim
+    eptr: ren-* / ren-ul-* / YEKDEM
+    us:
+      - {system: '', name: Tek merkezî destek havuzu eşdeğeri bulunmadı, note: 'YEKDEM birim maliyeti ABD genelinde tek seri değildir; vergi kredisi, REC ve eyalet desteği ayrı mekanizmalardır.'}
+      - {system: isone, name: Zonal BTM solar estimates, note: 'Yalnız kısmi hacim/tahmin karşılığı; lisanssız destek geliri veya gerçek sayaç toplamı değildir.'}
+
+  - topic: Primer frekans hizmeti
+    eptr: anc-pfk / anc-pf-qty
+    us:
+      - {system: '', name: Aynı fiyatlı PFK ürünü bulunmadı, note: 'Primary frequency response ile spinning reserve aynı hizmet değildir; spinning reserve fiyatını PFK fiyatı diye sunma.'}
+      - {system: pjm, name: Synchronized Reserve, note: 'Yalnız reserve kapasitesi yönünden yaklaşık; teknik yükümlülük ve settlement farklı.'}
+
+  - topic: Sekonder frekans ve regulation
+    eptr: anc-sfk / anc-sf-qty
+    us:
+      - {system: pjm, name: Regulation prices / credits, note: 'Yakın hizmet ailesi: capacity, mileage ve performance ayrı; Türk SKB ile tek sayı olarak eşitlenemez.'}
+      - {system: miso, name: Ancillary Services MCP / REGMILEAGEMCP, note: 'DA/RT kapasite ve RT mileage ayrı kayıtlardır.'}
+      - {system: isone, name: fiveminrcp, note: 'Yakın fiyat serisi; özel assignment ve faturanın tamamı kamuya açık değildir.'}
+
+  - topic: Kapasite ödemesi ve yeterlilik
+    eptr: Kapasite Mekanizması, EPTR dışı TEİAŞ yayını
+    us:
+      - {system: pjm, name: RPM planning parameters / BRA results, note: 'Rol benzerliği: güvenilir UCAP MW ve auction fiyatı; Türk bütçe/top-up formülü değildir. FRR ve posted eğri kapsamı kontrol edilir.'}
+      - {system: miso, name: PRA / resource adequacy reports, note: 'Mevsimsel ZRC/MW ve ACP; yıllık kurulu MW fiyatıyla karıştırma.'}
+      - {system: nyiso, name: ICAP / UCAP monthly spot, note: 'Aylık ürün ve locational demand curves; Türk kapasite bütçesinin aynı hesabı değil.'}
+      - {system: ercot, name: Energy-only yapı, note: 'Aynı kapasite auction serisi yok; enerji/AS scarcity geliri kapasite clearing fiyatı değildir.'}
+
+  - topic: Hat kapasitesi ve iletim rezervasyonu
+    eptr: line-capacities / tcat-* / capacity-demand
+    us:
+      - {system: oasis-transmission, name: ATC / TTC / reservations, note: 'Yakın fiziksel karşılık: sağlayıcı ve path bazlı. Talep, kabul ve gerçekleşme farklı kayıtlardır.'}
+      - {system: isone, name: totaltransfercapability, note: 'Kısmi bölgesel kapasite görünümü; FTR veya enerji satış miktarı değildir.'}
+
+  - topic: Programlanan ve gerçekleşen sınır akışı
+    eptr: nominal-capacity / interchange
+    us:
+      - {system: miso, name: GetNsi, note: 'Kısmi: scheduled interchange, gerçekleşen akışla eşitlenmez.'}
+      - {system: pjm, name: rt_scheduled_interchange / transfer_limits_and_flows, note: 'Program, limit ve akış alanları ayrı seçilir.'}
+      - {system: eia-930, name: Interchange by adjacent BA, note: 'Kısmi: saatlik komşu BA fiziksel kayıt; nomination veya finansal hak değildir.'}
+
+  - topic: Santral ve katılımcı kimliği
+    eptr: lic-pp-list / UEVÇB / eic-*
+    us:
+      - {system: eia-plant, name: Plant code / Generator ID, note: 'Kısmi sicil karşılığı: birim ve santral ayrıdır; UEVÇB veya EIC ile ortak ulusal şema yok.'}
+      - {system: pjm, name: pnode, note: 'Fiyat lokasyonu kimliği; plant/generator kimliğiyle bire bir eşleştiğini varsayma.'}
+      - {system: ercot, name: Settlement Point / Resource Name, note: 'Fiyat noktası ve kaynak ayrı kimlikler; model eşleme dosyasının tarihi gerekir.'}
+
+  - topic: Congestion hedge ve auction hakkı
+    eptr: Doğrudan karşılık yok
+    us:
+      - {system: pjm, name: FTR / ARR annual auction workbooks, note: 'ABD ek verisi: source/sink, MW, obligation/option, MCP ve participant. Yalnız DA congestion; funding nedeniyle target ile ödeme ayrılır.'}
+      - {system: nyiso, name: TCC auction / congestion credit, note: 'ABD ek verisi: finansal congestion hakkı; fiziksel hat kapasitesi ihalesi değildir.'}
+
+  - topic: Teklif ve offer eğrileri
+    eptr: dam-bid / dam-offer
+    us:
+      - {system: miso, name: DA offers disclosure, note: 'Gecikmeli/maskeli: araştırmada D+90 kontrolü yapıldı; kimlikleri açık ünite verisi değildir.'}
+      - {system: spp, name: Offer / bid disclosure, note: 'D+90 maskeli RCode; offer ile bid önekleri farklı.'}
+      - {system: isone, name: Attachment D disclosure, note: 'Dördüncü takvim ayının ilk günü; 90–123 gün, sabit D+90 değildir.'}
+      - {system: ercot, name: 60-day disclosures, note: 'D+60 şirket/kaynak düzeyi; FERC piyasalarının maskeli disclosure kapsamıyla aynı değil.'}
+
+  - topic: Fark Tutarı benzeri uplift
+    eptr: Fark Tutarı ve ek uzlaştırma kalemleri
+    us:
+      - {system: pjm, name: gen_specific_uplift_credit, note: 'Rol benzerliği: kaynak bazlı aylık uplift; hesap türü ve payer tahsisi farklı.'}
+      - {system: miso, name: Total_Uplift_by_Resource, note: 'Kaynak bazlı gecikmeli kamu toplamı; RSG özel statement ayrıntısı değildir.'}
+      - {system: isone, name: monthlyassetncpc, note: 'İsimli varlık NCPC; Türk Fark Tutarı formülüne eşitlenemez.'}
+
+  - topic: Nihai fatura ve yeniden uzlaştırma
+    eptr: GDDK / katılımcı uzlaştırma
+    us:
+      - {system: '', name: Kamu fatura eşdeğeri yok, note: 'Fiyat ve toplulaştırılmış uplift açıktır; sayaç, award, bilateral ve statement verisi katılımcıya özeldir.'}
+      - {system: miso, name: S7 / S14 / S55 / S105, note: 'Yalnız süreç benzerliği: günü yeniden hesaplayan settlement takvimi. Kamu LMP final dosyası özel faturanın kendisi değildir.'}
+      - {system: spp, name: S7 / S53 / S120, note: 'Yalnız süreç benzerliği: farklı resettlement takvimi ve sürüm; GDDK ile aynı dönem değildir.'}
+
+  - topic: Gaz referans ve spot fiyatı
+    eptr: ng-drp / ng-spot-prices
+    us:
+      - {system: eia-gas, name: Henry Hub spot, note: 'Yaklaşık fiyat göstergesi: LSEG kaynaklı hub fiyatı; ulusal işletmeci GRF eşdeğeri değil.'}
+      - {system: pipeline-ebb, name: Tariff cash-out reference, note: 'Hat/hizmet bazlı farklı endeks ve formül; tek ulusal gaz dengeleme fiyatı yok.'}
+
+  - topic: Gaz stok ve akış
+    eptr: ng-tr-stock-amount / ng-tr-actual-*
+    us:
+      - {system: eia-gas, name: WNGSR, note: 'Kısmi stok karşılığı: haftalık bölgesel underground working gas; linepack değil.'}
+      - {system: pipeline-ebb, name: Point quantities / schedules, note: 'Kısmi akış karşılığı: pipeline ve nokta bazlı; scheduled quantity actual flow değildir.'}
+
+  - topic: Vadeli açık pozisyon
+    eptr: vep-open-positions / ng-vgp-open-positions
+    us:
+      - {system: cftc-cot, name: COT power / gas contracts, note: 'Yaklaşık karşılık: haftalık kontrat ve trader sınıfı toplamı; günlük VEP/VGP pozisyonu veya settlement fiyatı değil.'}
+
+  - topic: Baraj seviye ve su akışı
+    eptr: dams-*
+    us:
+      - {system: hydro-water, name: CWMS / RISE / USGS, note: 'Kısmi fiziksel karşılık: su serileri; baraj elektrik MW veya MWh verisi olarak gösterilemez.'}
+      - {system: bpa, name: Hydro BA generation, note: 'Yalnız toplulaştırılmış elektrik üretimi; tek rezervuar seviyesiyle aynı kapsam değil.'}
+
+  - topic: eptr2 benzeri açık istemci ve tarihli arşiv
+    eptr: call / list / describe / bileşik fonksiyonlar
+    us:
+      - {system: gridstatus, name: Kaynağa özel Python metotları, note: 'En yakın açık kod: tek ulusal API, aynı auth veya eptr2 maliyet hesaplayıcıları yok.'}
+      - {system: gridstatus-api, name: get_dataset / metadata / publish-time, note: 'Çağrı kalıbı ve vintaj yönünden yakın; ticari hizmet, key ve kullanım şartları var.'}
+      - {system: pudl, name: Parquet / sürümlü federal tablolar, note: 'Arşiv ve federal kimlik normalleştirme katmanı; gerçek zamanlı nodal LMP API eşdeğeri değil.'}
