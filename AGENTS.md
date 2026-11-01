@@ -145,14 +145,16 @@ that status promises.
 
 ## Progress
 
-Language-switch foundation is verified and ready for publication from `feat/dashboard-languages`.
+Language-switch foundation is verified and pushed as `2d05742` on `feat/dashboard-languages`.
+Remote CI run `41362248941` is in progress; main integration follows its result.
 All four task reviews and final integration review passed. Fresh CPython 3.12.11 clone: Ruff,
 3,667 Python tests, 571 Node tests, 121 mined gates and vault lint 0 errors; nine actual Chrome
 integration cases also passed. The earlier matrix covered 696 route/layout/language/theme
 combinations and 142 lesson opens. HTML is 5,713,806 bytes, retaining all 6,524 evidence records.
 All 13 calculators/UI/catalogues are bilingual; 71 Turkish lessons retain their original bytes,
 with 0 English prose versions integrated so far. The first English institutions draft has passed
-independent fidelity/writing review under `/private/tmp/usa-english-drafts/`; it is next.
+independent fidelity/writing review under `/private/tmp/usa-english-drafts/`; market-map, money-flow
+and two-bus drafts are prepared or finishing there. No English prose has been integrated yet.
 GitHub tracking is active with 23 issues in `docs/github-tracking.md`; #1 and #13–#23 are ready to
 close once the tested feature reaches main. Remote CI is not yet claimed green for this new batch.
 Receipts are in `docs/handoff/dashboard-language-check.md` and its linked review/clean reports.

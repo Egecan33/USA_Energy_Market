@@ -21,4 +21,3 @@ export function loadLabRuntime() {
   for (const file of readdirSync(new URL('../labs/', import.meta.url))) run(`labs/${file}`);
   return { KB, context };
 }
-

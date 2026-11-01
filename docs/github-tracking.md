@@ -7,7 +7,7 @@ Each issue records the concrete problem or deliverable, source paths and testabl
 Use commit references for progress; close an issue only after its criteria and main verification are met.
 Track discoveries as separate issues when they require an independent fix or audit.
 
-## Current queue — 2026-11-02
+## Issue index — 2026-11-02
 
 | Issue | Work |
 |---|---|
@@ -35,8 +35,9 @@ Track discoveries as separate issues when they require an independent fix or aud
 | [#22](https://github.com/Tideseed/USA_Energy_Market/issues/22) | Hide stale calculator outputs and expose reset for invalid drafts |
 | [#23](https://github.com/Tideseed/USA_Energy_Market/issues/23) | Retain expanded course-map sections when switching language |
 
-The language foundation is in progress on `feat/dashboard-languages`. Its review defects remain
-open until integrated and verified on main. The English lesson translations are a separate issue.
+The verified language candidate is pushed on `feat/dashboard-languages`; remote CI/main integration
+remain. Its review defects close when the checked code reaches main. Current issue states are on
+GitHub. English lesson prose is a separate issue; four temporary drafts are under preparation/review.
 
 Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.
 Use the repository rules and acceptance criteria above; external GSD contribution approval labels
