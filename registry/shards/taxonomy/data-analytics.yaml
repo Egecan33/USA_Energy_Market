@@ -57,7 +57,7 @@ concepts:
     aliases: [GHGRP]
     definition: "EPA's annual facility-level emissions reporting program, which EPA proposed in September 2025 to narrow sharply."
   - name: Commitments of Traders Report
-    aliases: [COT, Commitments of Traders, COT report]
+    aliases: [COT, COT report]
     definition: "The CFTC's weekly breakdown of open interest by trader category in futures and options markets."
   - name: Electronic Tag
     aliases: [e-Tag, eTag, NERC tag]
@@ -483,7 +483,7 @@ entities:
     note: "Publishes Platts price assessments, bought by FERC and the CFTC."
   - name: Yes Energy
     kind: company
-    aliases: [PowerSignals, DataSignals]
+    aliases: [PowerSignals]
     note: "Vertically integrated power data vendor, Accel-KKR backed, with six acquisitions from October 2023 to April 2026."
   - name: Enverus
     kind: company
@@ -555,7 +555,7 @@ entities:
     note: "Publishes a PPA price index built from developer offers, not closed deals."
   - name: GridTracker
     kind: company
-    aliases: [Interconnection.fyi]
+    aliases: []
     note: "Interconnection queue data vendor behind the free Interconnection.fyi tracker."
   - name: RTO Insider
     kind: company

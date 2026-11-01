@@ -3,7 +3,6 @@ type: company
 title: Yes Energy
 aliases:
 - PowerSignals
-- DataSignals
 pillars:
 - data-analytics
 - storage-flexibility
@@ -21,3 +20,5 @@ sources: []
 ---
 
 > [[Vertically Integrated Utility|Vertically integrated]] power data vendor, [[Accel-KKR]] backed, with six acquisitions from October 2023 to April 2026.
+
+Data product: [[DataSignals]].

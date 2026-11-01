@@ -3,7 +3,6 @@ type: organization
 title: Berkeley Carbon Trading Project
 aliases:
 - Berkeley VROD
-- Voluntary Registry Offsets Database
 pillars:
 - environmental-markets
 tags:
@@ -14,4 +13,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> Maintains the database of six voluntary registries, updated about every two months.
+> Maintains the [[Voluntary Registry Offsets Database|database of six voluntary registries]], updated about every two months.

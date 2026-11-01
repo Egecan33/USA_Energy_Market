@@ -1747,7 +1747,6 @@ concepts:
 - name: Commitments of Traders Report
   aliases:
   - COT
-  - Commitments of Traders
   - COT report
   - CFTC COT
   pillars:
@@ -10450,7 +10449,6 @@ concepts:
 - name: Topology Optimization
   aliases:
   - transmission switching
-  - optimal transmission switching
   pillars:
   - transmission-interconnection
   definition: Reconfiguring the network by switching lines to route flow around constraints.
@@ -12159,7 +12157,6 @@ entities:
   kind: organization
   aliases:
   - Berkeley VROD
-  - Voluntary Registry Offsets Database
   pillars:
   - environmental-markets
   note: Maintains the database of six voluntary registries, updated about every two months.
@@ -15873,8 +15870,6 @@ entities:
   note: Battery owner in the debate on whether hyperscaler contract terms are financeable.
 - name: GridTracker
   kind: company
-  aliases:
-  - Interconnection.fyi
   pillars:
   - data-analytics
   note: Interconnection queue data vendor behind the free Interconnection.fyi tracker.
@@ -22377,7 +22372,6 @@ entities:
   kind: company
   aliases:
   - PowerSignals
-  - DataSignals
   pillars:
   - data-analytics
   - storage-flexibility

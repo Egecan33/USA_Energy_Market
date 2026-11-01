@@ -1,8 +1,7 @@
 ---
 type: company
 title: GridTracker
-aliases:
-- Interconnection.fyi
+aliases: []
 pillars:
 - data-analytics
 tags:
@@ -13,4 +12,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> [[Interconnection Queue|Interconnection queue]] data vendor behind the free Interconnection.fyi tracker.
+> [[Interconnection Queue|Interconnection queue]] data vendor behind the free [[Interconnection.fyi]] tracker.

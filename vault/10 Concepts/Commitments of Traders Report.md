@@ -3,7 +3,6 @@ type: concept
 title: Commitments of Traders Report
 aliases:
 - COT
-- Commitments of Traders
 - COT report
 - CFTC COT
 pillars:
