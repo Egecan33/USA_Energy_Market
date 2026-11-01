@@ -141,6 +141,16 @@ that status promises.
 
 ## Progress
 
+Language-switch phase started 2026-11-02. Planning the bilingual lesson payload, centralized
+UI/catalogue copy, calculator state preservation and build-size handling. Existing Turkish
+lessons and their calculations remain the source of truth; implementation uses an isolated
+workspace so the live ASR queue is unaffected. Follow "Add the language switch" below. The owner requested an immediate intermediate push;
+unverified language work is checkpointed on `feat/dashboard-languages`, while main retains the
+verified Turkish dashboard. Weekly model-usage reserve: leave at least 16% for the owner;
+stop this autonomous run at 82% used to allow measurement headroom. Latest observed weekly
+usage was 59% at 2026-11-01 22:40 UTC. Recheck the live session rate-limit record before
+each substantial new batch and record the latest value here when stopping.
+
 Last updated 2026-11-02. Work resumed with the selection scoring/cross-post rework already
 applied. Sponsor-text failures and two real-feed review findings are fixed; 3,633 tests passed here and in a clean
 clone with a fresh environment. Selection was refreshed to 1,005 episodes / 599.9 hours across
@@ -320,7 +330,7 @@ Give one agent one item. Each prompt stands alone with this file.
 <claude-mem-context>
 # Memory Context
 
-# [USA_Energy_Market] recent context, 2026-11-02 1:29am GMT+3
+# [USA_Energy_Market] recent context, 2026-11-02 1:40am GMT+3
 
 Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
 Format: ID TIME TYPE TITLE
