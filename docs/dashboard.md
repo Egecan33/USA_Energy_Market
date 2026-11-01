@@ -26,12 +26,30 @@ translation of the lessons.
 
 | Topic | Decision |
 |---|---|
-| Language | Turkish UI and lessons. US terms stay in English and are explained in Turkish. Sources stay in their own language, marked as such |
+| Language | English by default, with a Turkish option. Sources stay in their own language, marked as such. See Languages |
 | Form | One self-contained HTML file. Opens by double-click, works offline, no CDN at runtime |
 | Location | Sources in `dashboard/`, output in `dashboard/dist/index.html` (git-ignored) |
 | Build | `kb dashboard build`, `make dashboard` |
 | Stack | Vanilla JS and CSS, no framework, no bundler. KaTeX and fonts are vendored |
 | Publishing | Local only. The owner decides whether it goes anywhere else |
+
+## Languages
+
+The owner asked for English lessons as the default, with a Turkish option. This is built as a
+separate step after the foundation and the Turkish lessons land. Until that step runs, the page
+is Turkish only, and the foundation should stay as it is.
+
+- A switch in the top bar changes language in place. The choice is stored under `kb-lang`, in
+  try/catch, and defaults to `en`. Routes are the same in both languages. `<html lang>` follows.
+- Lessons live in `dashboard/content/lessons/en/<id>.md` and `dashboard/content/lessons/tr/<id>.md`.
+- `tracks.yaml` and `labs.yaml` hold English in `title`, `summary` and hold Turkish in `title_tr`,
+  `summary_tr`.
+- In the page data, `lessons[id]` carries `en` and `tr` objects, each with `title`, `html`,
+  `headings` and `quiz`. A lesson missing a language shows the other one with a visible note.
+- UI copy comes from one table with `en` and `tr` entries. Views hold no hard-coded copy.
+- Each calculator registers its own `strings` with `en` and `tr` entries.
+- Field guides, the library and evidence stay in English in both modes.
+- The two versions of a lesson carry the same formulas, numbers and sources.
 
 ## Views
 
