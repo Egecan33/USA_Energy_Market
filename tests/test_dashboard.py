@@ -855,9 +855,14 @@ def test_a_lab_id_with_markup_stays_text():
 
 def test_github_tables_render():
     rendered = html("| A | B |\n|---|---|\n| 1 | 2 |\n")
-    assert "<table>" in rendered
     assert "<th>A</th>" in rendered
     assert "<td>2</td>" in rendered
+
+
+def test_a_table_scrolls_inside_its_own_wrapper():
+    rendered = html("| A |\n|---|\n| 1 |\n\nSonra")
+    assert rendered.startswith('<div class="table-wrap"><table class="data-table">')
+    assert "</table>\n</div>\n<p>Sonra</p>" in rendered
 
 
 def test_raw_html_is_off():

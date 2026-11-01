@@ -60,6 +60,13 @@ class Paths:
         self.lib_transcripts = self.library / "Podcasts" / "Transcripts"
         self.system = self.vault / "90 System"
 
+        self.dashboard = self.root / "dashboard"
+        self.dashboard_app = self.dashboard / "app"
+        self.dashboard_labs = self.dashboard / "labs"
+        self.dashboard_content = self.dashboard / "content"
+        self.dashboard_vendor = self.dashboard / "vendor"
+        self.dashboard_output = self.dashboard / "dist" / "index.html"
+
 
 def get_paths() -> Paths:
     return Paths()

@@ -1,0 +1,175 @@
+/* Design tokens. The first eight are the table in docs/dashboard.md.
+   Theme pattern: :root, the prefers-color-scheme block, then [data-theme]. */
+:root {
+  color-scheme: light;
+
+  --panel: #DFE5E3;
+  --sheet: #F7F9F8;
+  --ink: #17272C;
+  --ink-2: #4B5E64;
+  --rule: #B7C3C1;
+  --accent: #0E5C8A;
+  --closed: #C2281D;
+  --open: #1C7A4D;
+
+  --on-accent: #F7F9F8;
+  --wash: rgba(23, 39, 44, 0.06);
+  --shade: rgba(23, 39, 44, 0.45);
+
+  /* Track hues. Identity only, never good or bad. Checked with the dataviz validator on
+     --panel and --sheet in adjacent order: worst CVD 17.9, worst normal 22.3. Two slots sit
+     under 3:1 on --panel, so every feeder carries a direct label. */
+  --hue-1: #018dca;
+  --hue-2: #976702;
+  --hue-3: #a15cb6;
+  --hue-4: #778708;
+  --hue-5: #852b74;
+  --hue-6: #6979dc;
+  --hue-7: #883c04;
+  --hue-8: #4f43a4;
+  --hue-9: #029791;
+
+  /* RTO fills. Any two regions can touch, so these pass all pairs: CVD 9.5, normal 19.7.
+     Each state tile prints its code and the table repeats the map. */
+  --rto-1: #1f5dc2;
+  --rto-2: #852381;
+  --rto-3: #c89f0d;
+  --rto-4: #fb718c;
+  --rto-5: #14bbc2;
+  --rto-6: #a491fe;
+  --rto-7: #09672e;
+  --rto-ink-1: #ffffff;
+  --rto-ink-2: #ffffff;
+  --rto-ink-3: #17272C;
+  --rto-ink-4: #17272C;
+  --rto-ink-5: #17272C;
+  --rto-ink-6: #17272C;
+  --rto-ink-7: #ffffff;
+  --rto-none: #C9D3D1;
+  --rto-none-ink: #17272C;
+
+  /* Chart series. All pairs: CVD 26.6, normal 31.9. Charts carry direct labels and a table. */
+  --series-1: #6b89f9;
+  --series-2: #991451;
+  --series-3: #d49915;
+
+  --font-ui: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "Barlow Semi Condensed", "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-read: 1.125rem;
+  --text-lg: 1.3125rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+
+  --rail-width: 15rem;
+  --read-width: 40rem;
+  --gutter: 1rem;
+  --top-offset: 0px;
+}
+
+@media (min-width: 700px) {
+  :root { --gutter: 2rem; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --panel: #1E282C;
+    --sheet: #263237;
+    --ink: #E7EDEB;
+    --ink-2: #A9B8B7;
+    --rule: #3C4B50;
+    --accent: #6CB4E0;
+    --closed: #F0705F;
+    --open: #5CC795;
+
+    --on-accent: #1E282C;
+    --wash: rgba(231, 237, 235, 0.07);
+    --shade: rgba(6, 12, 14, 0.6);
+
+    --hue-1: #158cb7;
+    --hue-2: #b98a02;
+    --hue-3: #c06ec3;
+    --hue-4: #7e8f0c;
+    --hue-5: #c1558a;
+    --hue-6: #5492ec;
+    --hue-7: #bf6506;
+    --hue-8: #8f68cb;
+    --hue-9: #18a7a1;
+
+    --rto-1: #1f5dc2;
+    --rto-2: #953490;
+    --rto-3: #ab8704;
+    --rto-4: #e75f7b;
+    --rto-5: #19a9b0;
+    --rto-6: #947df3;
+    --rto-7: #087736;
+    --rto-ink-1: #ffffff;
+    --rto-ink-2: #ffffff;
+    --rto-ink-3: #ffffff;
+    --rto-ink-4: #ffffff;
+    --rto-ink-5: #ffffff;
+    --rto-ink-6: #ffffff;
+    --rto-ink-7: #ffffff;
+    --rto-none: #3C4B50;
+    --rto-none-ink: #E7EDEB;
+
+    --series-1: #5a76e4;
+    --series-2: #bb3a6d;
+    --series-3: #c08a11;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --panel: #1E282C;
+  --sheet: #263237;
+  --ink: #E7EDEB;
+  --ink-2: #A9B8B7;
+  --rule: #3C4B50;
+  --accent: #6CB4E0;
+  --closed: #F0705F;
+  --open: #5CC795;
+
+  --on-accent: #1E282C;
+  --wash: rgba(231, 237, 235, 0.07);
+  --shade: rgba(6, 12, 14, 0.6);
+
+  --hue-1: #158cb7;
+  --hue-2: #b98a02;
+  --hue-3: #c06ec3;
+  --hue-4: #7e8f0c;
+  --hue-5: #c1558a;
+  --hue-6: #5492ec;
+  --hue-7: #bf6506;
+  --hue-8: #8f68cb;
+  --hue-9: #18a7a1;
+
+  --rto-1: #1f5dc2;
+  --rto-2: #953490;
+  --rto-3: #ab8704;
+  --rto-4: #e75f7b;
+  --rto-5: #19a9b0;
+  --rto-6: #947df3;
+  --rto-7: #087736;
+  --rto-ink-1: #ffffff;
+  --rto-ink-2: #ffffff;
+  --rto-ink-3: #ffffff;
+  --rto-ink-4: #ffffff;
+  --rto-ink-5: #ffffff;
+  --rto-ink-6: #ffffff;
+  --rto-ink-7: #ffffff;
+  --rto-none: #3C4B50;
+  --rto-none-ink: #E7EDEB;
+
+  --series-1: #5a76e4;
+  --series-2: #bb3a6d;
+  --series-3: #c08a11;
+}

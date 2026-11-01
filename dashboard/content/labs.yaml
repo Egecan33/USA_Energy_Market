@@ -1,0 +1,235 @@
+# Laboratuvarlar. Tasarım docs/dashboard.md içinde, "Calculators" bölümünde.
+#
+# formula alanı hesabı düz metinle verir ve açılış örneğini ekler. Örnek sonuçlar
+# notlardaki Python çıktılarıyla aynıdır ve dashboard/tests/ içindeki beklenen
+# değerler buradan alınır. Sayılar ondalık noktalı, binlik ayraçsız yazılmıştır.
+#
+# notes alanı işlenmiş örneğin bulunduğu not bölümüdür: "dosya > başlık". Birden çok
+# bölüm " ; " ile ayrılır. Dosyalar data/research_notes/EPTR benzeri ABD veri sistemleri/
+# altındadır.
+
+labs:
+  - id: lmp-3bara
+    title: "3 baralı LMP"
+    summary: "Hat limitini ve teklifleri değiştir, baralar ayrılırken LMP'nin ve tıkanıklık rantının nasıl oluştuğunu gör."
+    track: fiyat
+    lesson: lmp-bilesenleri
+    formula: |-
+      Eşit reaktanslı üçgen şebeke, limit 1-3 hattında. Referans bara 3 iken kaydırma faktörleri S = (2/3, 1/3, 0).
+      Akış: F13 = S1 × (g1 − d1) + S2 × (g2 − d2).
+      Problem: en küçük Σ ci gi, koşullar Σ gi = Σ di (dual λ), |F13| ≤ limit (dual μ ≥ 0), 0 ≤ gi ≤ Gmaxi.
+      Fiyat: LMPi = λ − Si × μ. Hat bağlıyken iki marjinal ünite vardır, ci = λ − Si × μ denklemleri λ ve μ'yü verir.
+      Rant: Σ LMPi × (di − gi) = μ × limit.
+      Referans değişimi: Si' = Si − Σ wj Sj, λ' = Σ wj LMPj. LMP değişmez, yalnız enerji ve tıkanıklık bileşenleri kayar.
+      Örnek 1 girdi: bara 1 $20 500 MW, bara 2 $40 300 MW, bara 3 üretim yok. Yük bara 2'de 100, bara 3'te 300 MW. Limit 200 MW.
+      Örnek 1 sonuç: g 300, 100, 0. μ 60. LMP 20, 40, 60. Yük öder 22000, üretici alır 10000, rant 12000.
+      Örnek 1 referans bara 3: λ 60, MCC −40, −20, 0. Referans bara 1: λ 20, MCC 0, 20, 40. Yük ağırlıklı (0, 0.25, 0.75): λ 55, MCC −35, −15, 5.
+      Örnek 2 girdi (bütün teklifler pozitif, LMP negatif): bara 1 $5 100 MW, bara 2 $15 500 MW, bara 3 $40 500 MW. Yük bara 3'te 400 MW. Limit 100 MW.
+      Örnek 2 sonuç: g 0, 300, 100. μ 75. LMP −10, 15, 40.
+    notes: "10-calc-clearing-lmp.md > Calculation 3. LMP from dual variables, with congestion ; 10-calc-clearing-lmp.md > Calculation 18. Negative LMP"
+
+  - id: fast-start
+    title: "Fast-start: fiyat mı uplift mi"
+    summary: "Yükü ve başlatma maliyetini değiştir, pricing run fiyatı yükseltirken uplift'in nasıl düştüğünü gör."
+    track: fiyat
+    lesson: pricing-run
+    formula: |-
+      Dispatch run: pF = max(EcoMin, D − PmaxA), pA = D − pF. pF EcoMin'deyse LMP = cA, değilse LMP = cF.
+      Bileşik teklif: cKomp = cF + SU / (EcoMax × MRT) + NL / EcoMax.
+      Pricing run: EcoMin 0 sayılır, F'nin teklifi cKomp olur. pA = min(D, PmaxA), pF = D − pA, F marjinalse LMP = cKomp. Dağıtım değişmez, yalnız fiyat değişir.
+      Make-whole: max(SU + NL + cF × pF − pF × LMP, 0), pF dağıtımdaki MW.
+      A'nın kaybı (LOC): (LMP'de istenen MW − dağıtılan MW) × (LMP − cA).
+      Toplam uplift = make-whole + LOC. Yük öder = D × LMP.
+      Örnek girdi: D 220. A $30, 0-200 MW. F $50, EcoMin 50, EcoMax 100, NL 500, SU 1000, MRT 1 saat.
+      Örnek sonuç, dispatch fiyatı: LMP 30, yük 6600, make-whole 2500, LOC 0, uplift 2500.
+      Örnek sonuç, pricing fiyatı: cKomp 65, LMP 65, yük 14300, make-whole 750, LOC 1050, uplift 1800.
+    notes: "10-calc-clearing-lmp.md > Calculation 10. Fast-start pricing: integer relaxation and composite offers"
+
+  - id: iki-uzlasma
+    title: "İki aşamalı uzlaştırma"
+    summary: "Beş dakikalık üretimi ve fiyatları değiştir, day-ahead satışın real-time'da nasıl kapandığını gör."
+    track: uzlasma
+    lesson: iki-asamali-uzlasma
+    formula: |-
+      Üretici: Net = qDA × LMPDA + Σ(i=1..12) (qRT_i − qDA) × LMPRT_i / 12.
+      LMP bileşenleri aynı formülle ayrı ayrı hesaplanır, toplamları aynı sonucu verir.
+      Yük: Maliyet = DDA × LMPDA + Σ(i=1..12) (DRT − DDA) × LMPRT_i / 12, DRT = (1 − φ) × InSchedule.
+      Örnek üretici girdi: qDA 100, LMPDA 50. qRT = 100, 100, 100, 90, 90, 85, 85, 90, 95, 100, 100, 100.
+      LMPRT = 48, 47, 50, 62, 70, 75, 72, 66, 58, 52, 50, 49.
+      Örnek üretici sonuç: day-ahead 5000, dengeleme −372.92 (enerji −307.50, tıkanıklık −60.00, kayıp −5.42), net 4627.08, sayaç 94.583 MWh.
+      Tıkanıklık serisi 2, 2, 2, 8, 12, 14, 13, 9, 5, 3, 2, 2, kayıp serisi 12 kez 1. Day-ahead bileşenleri enerji 46, tıkanıklık 3, kayıp 1.
+      Örnek yük girdi: DDA 1000, LMPDA 52, InSchedule 1060, φ 0.02, bölge fiyatı LMPRT + 2.
+      Örnek yük sonuç: DRT 1038.80, day-ahead 52000, dengeleme 2337.70, toplam 54337.70, ortalama 52.3081 $/MWh.
+    notes: "11-calc-settlement-uplift.md > Calculation 1.1: generator ; 11-calc-settlement-uplift.md > Calculation 1.2: load-serving entity (LSE) ; 11-calc-settlement-uplift.md > Code and output for Question 1"
+
+  - id: tr-abd-sapma
+    title: "Aynı santral, aynı sapma: Türkiye ve PJM"
+    summary: "PTF, SMF ve sapmayı gir, aynı santralin Türkiye ve PJM kurallarıyla ne kazandığını karşılaştır."
+    track: uzlasma
+    lesson: k-katsayisi
+    formula: |-
+      Türkiye, 2026-11-01 parametreleri: V 100, B 100, AFL 4500. Açıkta k 0.06, l 0.03. Fazlada k 0.03, l 0.06. m 0.05, n 0.05.
+      Negatif fiyat: max(PTF, SMF) ≥ AFL ise AFL × 1.05 × (1 + k), değilse max(V, PTF, SMF) × (1 + k).
+      Pozitif fiyat: min(PTF, SMF) < V ise −B × (1 + l), değilse min(PTF, SMF) × (1 − l).
+      KÜPST = max(|gerçekleşen − plan| − m × plan, 0) × max(750, PTF, SMF) × n.
+      Net TR = plan × PTF + sapma × (sapma > 0 ise pozitif fiyat, değilse negatif fiyat) − KÜPST.
+      PJM: LMPDA = PTF / kur, LMPRT = SMF / kur, kur 3633.99 / 73.01 = 49.7739 TL/USD. ρ = 1.288 + 0.958 + 0.875 = 3.121 $/MWh.
+      Net PJM = plan × LMPDA + sapma × LMPRT − (|sapma| / plan > 0.05 ve |sapma| ≥ 5 ise |sapma| × ρ, değilse 0).
+      Örnek sonuç (plan 100, PTF 3000), Türkiye ve PJM TL net:
+      gerçekleşen 70, SMF 3400, açık: 187630 ve 193340.
+      gerçekleşen 70, SMF 2500, fazla: 203550 ve 220340.
+      gerçekleşen 130, SMF 3400, açık: 383050 ve 397340.
+      gerçekleşen 130, SMF 2500, fazla: 366750 ve 370340.
+      gerçekleşen 97, SMF 3400, açık: 289188 ve 289800.
+    notes: "11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation ; 11-calc-settlement-uplift.md > Code and output for Question 7"
+
+  - id: uplift-makewhole
+    title: "Make-whole ve uplift dağıtımı"
+    summary: "Ünitenin maliyetini ve LMP'yi değiştir, make-whole kredisinin sapma yapanlara nasıl paylaştırıldığını gör."
+    track: uzlasma
+    lesson: uplift-mantigi
+    formula: |-
+      Kredi = max(başlatma + yüksüz + q × teklif − q × LMP, 0).
+      Sapma oranı = kredi / Σ sapma MWh. Katılımcı payı = oran × kendi sapması.
+      Güvenilirlik sınıfı: oran = kredi / (yük + ihracat MWh).
+      Netleştirme penceresi: dönem dönem Σ max(maliyet − gelir, 0), gün bazında max(Σ maliyet − Σ gelir, 0).
+      Örnek girdi: C ünitesi 20 MW, teklif $50, yüksüz $200/saat, başlatma $1000, LMP $35. Sapmalar LSE-1 14, LSE-2 6, sanal INC 6, üretici 4 MWh. Yük 358 MWh.
+      Örnek sonuç: maliyet 2200, gelir 700, kredi 1500, oran 50.00 $/MWh, paylar 700, 300, 300, 200. Güvenilirlik sınıfında 4.19 $/MWh.
+      Netleştirme örneği: sabah maliyet 2200 gelir 700, akşam maliyet 1800 gelir 2800. Dönem bazında 1500, gün bazında 500.
+    notes: "11-calc-settlement-uplift.md > Calculation 4.1: PJM operating reserve credit and charge ; 11-calc-settlement-uplift.md > Why the netting window matters ; 11-calc-settlement-uplift.md > Code and output for Question 4"
+
+  - id: rezerv-kitlik
+    title: "Rezerv kıtlığı ve LMP"
+    summary: "Yükü artır, rezerv eğrisinin basamakları aşıldıkça LMP'nin ucuz üniteye rağmen nasıl sıçradığını gör."
+    track: rezerv
+    lesson: ortak-optimizasyon
+    formula: |-
+      Problem: en küçük cA gA + cB gB − V1 x1 − V2 x2.
+      Koşullar: gA + gB = D (dual LMP), sA + sB = x1 + x2 (dual MCP), gA + sA ≤ PmaxA, gB + sB ≤ PmaxB, 0 ≤ sA ≤ limA, 0 ≤ sB ≤ limB, 0 ≤ x1 ≤ W1, 0 ≤ x2 ≤ W2.
+      Özdeşlik: üretip rezerv de tutan ünite için MCP = ρ + (LMP − c). Rezerv teklifi ρ örnekte 0.
+      Kıtlıkta MCP eğri basamağına oturur ve LMP = c + V − ρ olur.
+      Örnek girdi: A $20 100 MW rezerv en çok 30. B $50 100 MW rezerv en çok 20. Eğri 25 MW $850, sonraki 10 MW $300.
+      Örnek sonuç: D 150: LMP 50, MCP 30, rezerv 35. D 170: LMP 320, MCP 300, rezerv 30. D 178: LMP 870, MCP 850, rezerv 22.
+      PJM enerji tavanı notu: 2000 + 2 × 850 = 3700.
+    notes: "10-calc-clearing-lmp.md > Calculation 13. Co-optimized reserves and shortage pricing ; 12-calc-reserves-scarcity-as.md > Calculation 3.1: the opportunity cost identity"
+
+  - id: vrr-egrisi
+    title: "PJM VRR eğrisi"
+    summary: "CONE, E&AS ve ELCC değerini değiştir, tavan ve tabanlı VRR eğrisinin yeni şeklini ve takas fiyatını gör."
+    track: kapasite
+    lesson: rpm-talep-egrisi
+    formula: |-
+      CONE ve EAS $/MW-day ICAP, Rref referans kaynağın ELCC sınıf puanı, RR güvenilirlik gereksinimi UCAP MW.
+      P1 = max(1.15 × CONE − 0.75 × EAS, 0.2 × CONE) / Rref, Q1 = 0.99 × RR.
+      P2 = 0.5 × P1, Q2 = 1.015 × RR. P3 = 0, Q3 = 1.06 × RR.
+      Tavan = min(256.75 / Rref, P1). Taban = 138.25 / Rref. Tavan ve taban 2028/29 ile 2029/30 içindir.
+      Q1 ile Q2 arası: P = P1 − (P1 − P2) / (Q2 − Q1) × (Q − Q1). Q2 ile Q3 arası: P = P2 × (Q3 − Q) / (Q3 − Q2). Sonra tavan ve taban uygulanır.
+      Qa = Q1 + (P1 − tavan) / (P1 − P2) × (Q2 − Q1). Qc = Q2 + (P2 − taban) / P2 × (Q3 − Q2).
+      Örnek girdi, gerçek 2029/30 RTO: CONE 233111 / 365, EAS 137559 / 365, Rref 0.76, RR 158712.4.
+      Örnek sonuç: P1 594.48, P2 297.24, tavan 337.83, taban 181.91, Q1 157125, Q2 161093, Q3 168235, Qa 160551, Qc 163864.
+      RR noktasında fiyat: tavansız 475.58, tavanlı 337.83.
+    notes: "13-calc-capacity-adequacy.md > Calculation 1.3: The VRR curve and the collar"
+
+  - id: pai-ceza
+    title: "PAI cezası"
+    summary: "Dengeleme oranını ve ünitenin üretimini değiştir, tek bir kıtlık aralığının yıllık gelire karşı ne ettiğini gör."
+    track: kapasite
+    lesson: performans-cezalari
+    formula: |-
+      Oran $/MWh = NetCONE ICAP × D / 30. Aralık başına = oran / 12.
+      BR = min((üretim ve depolama + max(net ithalat, 0) + DR bonusu) / Σ UCAP, 1).
+      Beklenen = UCAP × BR. Açık = max(beklenen − gerçekleşen, 0). Ceza = açık × aralık oranı.
+      Yıllık üst sınır = 1.5 × RCP × UCAP × D. Yıllık kapasite geliri = RCP × UCAP × D.
+      Örnek girdi: NetCONE 257.297 $/MW-day ICAP, D 365. Üretim ve depolama 118500, ithalat 3000, DR bonusu 500, Σ UCAP 137000. Ünite UCAP 500, gerçekleşen 120, RCP $325.
+      Örnek sonuç: oran 3130.45 $/MWh, aralık 260.87, BR 0.8905, beklenen 445.26, açık 325.26, bir aralık 84850, 288 aralık 24.44 milyon, üst sınır 88.97 milyon, gelir 59.31 milyon.
+      Dikkat: tarife metni LDA Net CONE, Manual 18 RTO Net CONE diyor. Not RTO ile hesaplıyor ve bunu açık bıraktı.
+    notes: "13-calc-capacity-adequacy.md > Calculation 5.1: PJM Performance Assessment Intervals"
+
+  - id: ftr-getirisi
+    title: "FTR getirisi ve ödeme oranı"
+    summary: "Müzayede fiyatını, gerçekleşen farkı ve ödeme oranını değiştir, obligation ve option getirisini karşılaştır."
+    track: ftr
+    lesson: ftr-temelleri
+    formula: |-
+      Saatlik hedef: obligation TA = q × (Csink − Csource). Option TA = q × max(Csink − Csource, 0).
+      Kâr = Σ ρ × TA − q × H × P, P müzayede bedeli $/MWh karşılığı, H saat sayısı.
+      Ödeme oranı: A = CR + JOA − Σ(TA < 0), ρ = min(1, max(A, 0) / Σ(TA > 0)). Negatif hedefler her zaman tam ödenir.
+      Örnek girdi: 50 MW, 352 on-peak saat, P 4.20, ortalama fark 6.35.
+      Örnek sonuç: maliyet 73920, hedef 111760, kâr 37840. Ödeme oranı 0.95 iken kâr 32252.
+      Fonlama örneği: CR 24000, hedefler +24000, +10000, −4000. A 28000, ρ 0.8235, krediler 19764.71, 8235.29, −4000, açık 6000.
+    notes: "14-calc-ftr-virtuals-hedging.md > 2. FTR payoff and position value (obligation and option) ; 14-calc-ftr-virtuals-hedging.md > 8. Underfunding and the funding waterfall"
+
+  - id: sanal-teklif
+    title: "INC ve DEC kârı"
+    summary: "Day-ahead ve real-time fiyatlarını değiştir, uplift oranının INC ve DEC kârını nasıl erittiğini gör."
+    track: ftr
+    lesson: sanal-islemler
+    formula: |-
+      RT kapanış = 12 beş dakikalık LMP'nin ortalaması.
+      INC kârı = q × (LMPDA − RT kapanış) − q × u. DEC kârı = q × (RT kapanış − LMPDA) − q × u.
+      u, PJM Doğu 2026 H1 ortalaması: RTO sapma 1.288 + Doğu sapma 0.958 + LOC 0.875 + iptal 0 = 3.121 $/MWh. Batı için Doğu yerine 0.034, toplam 2.197.
+      Kimsenin kazanmadığı bant 2 × u.
+      Örnek girdi: q 50, LMPDA 62.40, RT 58.2, 57.9, 55.0, 54.6, 53.1, 52.8, 54.9, 55.2, 55.6, 55.0, 54.5, 54.3.
+      Örnek sonuç: RT kapanış 55.0917, brüt 365.42, uplift 156.05, INC net 209.37, DEC net −521.47, bant 6.24.
+    notes: "14-calc-ftr-virtuals-hedging.md > 10. INC and DEC profit and loss ; 14-calc-ftr-virtuals-hedging.md > 12. Uplift exposure"
+
+  - id: ppa-sekil
+    title: "Aynı PPA, üç sonuç"
+    summary: "Saatlik üretimi, hub ve düğüm fiyatlarını değiştir, aynı $28 sözleşmenin üç yapıda ne getirdiğini gör."
+    track: ftr
+    lesson: ppa
+    formula: |-
+      Düğümde uzlaşan: Rdev = Σ q × K.
+      Hub'da uzlaşan, üretime bağlı: CFD = Σ q × (Phub − K), Rdev = Σ q × Pnode − CFD.
+      Düz blok: q̂ = Σ q / T, CFD = Σ q̂ × (Phub − K), Rdev = Σ q × Pnode − CFD.
+      Yakalama fiyatı = Σ q × Phub / Σ q. Yakalama oranı = yakalama fiyatı / ortalama Phub. Şekil = yakalama fiyatı − ortalama Phub.
+      Örnek girdi: K 28, q 20, 70, 90, 70, 20, 0. Phub 32, 22, 14, 20, 48, 70. Pnode 30, 14, −6, 8, 44, 70.
+      Örnek sonuç: düğümde 7560 (28.00 $/MWh), hub'da 4240 (15.70), düz blok 770 (2.85).
+      Yakalama 21.48, oran %62.6, şekil −12.85, baz −12.30 $/MWh.
+    notes: "14-calc-ftr-virtuals-hedging.md > 24. Virtual PPA (contract for differences) ; 14-calc-ftr-virtuals-hedging.md > 25. Shape and volume risk ; 14-calc-ftr-virtuals-hedging.md > Code for question 5"
+
+  - id: gelir-hesabi
+    title: "Gelir gereksinimi"
+    summary: "Rate base, ROE ve sermaye yapısını değiştir, gelir gereksiniminin ve kWh fiyatının nasıl oynadığını gör."
+    track: tarife
+    lesson: gelir-gereksinimi
+    formula: |-
+      RB = brüt tesis − birikmiş amortisman − ADIT + O&M / 8 + malzeme + ön ödeme.
+      R = wd × kd + we × ke. T = 1 − (1 − SIT) × (1 − FIT). CIT = T / (1 − T) × (1 − wd × kd / R).
+      Getiri = RB × R. Gelir vergisi = getiri × CIT.
+      RR = O&M + yakıt + amortisman + diğer vergiler + getiri + gelir vergisi − gelir kredileri.
+      Ortalama fiyat = RR / satış. ROE duyarlılığı: 50 baz puan = RB × we × 0.005 / (1 − T).
+      Örnek girdi, milyon $: brüt 13000, birikmiş 4500, ADIT 1250, O&M 620, yakıt 900, amortisman 416, diğer vergi 130, kredi 40, malzeme 200, ön ödeme 30. wd 0.47, kd 0.05, we 0.53, ke 0.098, FIT 0.21, SIT 0.065, satış 24000 GWh.
+      Örnek sonuç: RB 7557.5, R %7.544, T %26.135, CIT %24.360, getiri 570.1, vergi 138.9, RR 2735.0, 11.396 cent/kWh, 50 baz puan 27.1 milyon, 0.113 cent/kWh.
+    notes: "15-calc-utility-retail-policy.md > Calculation 1: the revenue requirement (rate base, WACC, depreciation, taxes)"
+
+  - id: zirve-yuku
+    title: "4CP, 12CP ve zirve kesintisi"
+    summary: "Aylık zirve yüklerini ve kesinti kararını değiştir, 1CP, 4CP ve 12CP faturalarını karşılaştır."
+    track: tarife
+    lesson: zirve-bedelleri
+    formula: |-
+      4CP = haziran-eylül dört zirve aralığındaki yükün ortalaması. 12CP = on iki ayın ortalaması. 1CP = yılın en yükseği.
+      Aylık bedel = belirleyici kW × tarife $/kW-ay. Yıllık bedel = aylık bedel × 12.
+      Tasarruf = (normal belirleyici − kesintili belirleyici) × tarife × 12.
+      Tarife: AEP Texas iletim hizmeti TCRF 5.956038 $/kW-ay, yürürlük 2026-09-29.
+      Örnek 1: 4CP 45000 kW, aylık 268022, yıllık 3.216 milyon. Kesintiyle 5000 kW, aylık 29780, yıllık 0.357 milyon. Tasarruf 2.859 milyon.
+      Örnek 2 aylık yük MW, ocaktan: 70, 68, 66, 72, 80, 92, 95, 96, 90, 78, 70, 72.
+      Örnek 2 sonuç: 1CP 96.00, 4CP 93.25, 12CP 79.08. Haziran-eylül 10 MW'a kesilirse 1CP 80.00, 4CP 10.00, 12CP 51.33. Aynı tarifeyle 4CP 0.71 milyon, 12CP 3.67 milyon.
+      Dikkat: 12CP bir öneridir, nihai karar notta doğrulanamadı.
+    notes: "15-calc-utility-retail-policy.md > Calculation 6: ERCOT 4CP and the proposed 12CP"
+
+  - id: spark-spread
+    title: "Spark spread ve ısı oranı"
+    summary: "Elektrik, gaz, baz, ısı oranı ve karbon fiyatını değiştir, marjı ve örtük ısı oranını gör."
+    track: gaz
+    lesson: spark-isi-orani
+    formula: |-
+      SS = P − HR × (G + Bg) − V − HR × eg × A.
+      DS = P − HRc × (pc / hc) − Vc − HRc × ec × A.
+      IHR = P / G. Net IHR = (P − V) / (G + Bg). Verim = 3412 / (HR × 1000).
+      Örnek girdi: P 64.89, G 3.10, Bg 0.45, HR 7.0, V 3, eg 0.053, A 22.
+      Örnek sonuç: EIA tarzı brüt 43.19, teslim gazla 40.04, V sonrası 37.04, karbonla 28.88. IHR 20.93, net IHR 17.43, verim %48.7.
+      Kömür örneği: pc 52, hc 22, HRc 10.5, Vc 4.50, ec 0.0956. DS 35.57, karbonla 13.49.
+      Türkiye örneği: PTF 3200, ısı oranı 2.05, gaz 1250 TL/MWh-termal, VOM 150. Marj 487.5 TL/MWh.
+    notes: "14-calc-ftr-virtuals-hedging.md > 16. Spark spread, dark spread and implied heat rate"

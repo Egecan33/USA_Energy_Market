@@ -165,7 +165,7 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 17. Conduct and impact tests"
           - "16-calc-gas-fuel.md > Calculation 6.3: from gas index to a PJM cost-based offer"
           - "wholesale-design.md > Market power mitigation"
-        bridge: "DGP tekliflerindeki %50 bant ön koşula en yakın kural. Türkiye'de yapısal teklif testi yok."
+        bridge: "DGP tekliflerindeki %50 bant conduct testine en yakın kural. Türkiye'de yapısal teklif testi yok."
       - id: ptf-lmp-kiyas
         title: "Aynı şebeke, iki piyasa: PTF ve LMP"
         minutes: 25
@@ -247,7 +247,7 @@ tracks:
           - "00-baseline-eptr2.md > 10. Other derived values"
         bridge: "GÖP Fark Tutarı (dam-diff): aynı fikir, ama yalnız day-ahead'de ve hacme göre."
       - id: uplift-isolar
-        title: "Uplift ISO ISO: RSG, NCPC, BPCG, DAMAP, RUC"
+        title: "Her ISO'da uplift: RSG, NCPC, BPCG, DAMAP, RUC"
         minutes: 30
         labs: [uplift-makewhole]
         notes:
@@ -406,7 +406,7 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 2.2: ELCC class rating"
           - "13-calc-capacity-adequacy.md > Calculation 1.4: ICAP to Accredited UCAP"
           - "13-calc-capacity-adequacy.md > Code and output: ELCC"
-        bridge: "KKO: kaynak türüne göre sabit oran. Güvenilirlik değeri değildir, rüzgâr ve güneş kapsam dışıdır."
+        bridge: "KKO: kaynak türüne göre sabit oran. Güvenilirlik değeri değildir. Rüzgâr, hidro ve güneş kapsam dışıdır."
       - id: rpm-talep-egrisi
         title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
         minutes: 30
@@ -464,7 +464,7 @@ tracks:
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
           - "04-nyiso-isone-southeast.md > 10. Capacity, ISO-NE"
           - "04-nyiso-isone-southeast.md > 11. Capacity, NYISO"
-        bridge: "Aylık kapasite ödemesi ve bütçenin sabit yüzde elli ikiye bölünmesi."
+        bridge: "Aylık kapasite ödemesi ve bütçenin sabit yarı yarıya bölünmesi."
       - id: muzayedesiz-yeterlilik
         title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
         minutes: 25
@@ -786,7 +786,7 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 5.4: reading storage data"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Code for this question"
-        bridge: "VGP eğrisi 12 aylık kontrat sunar, BOTAŞ tarifesi ise yaz-kış farkını sınırlar."
+        bridge: "BOTAŞ'ın Silivri ve Tuz Gölü depoları ile VGP'nin aylık eğrisi. BOTAŞ tarifesi bu eğrideki farkı sınırlar."
       - id: lng-netback
         title: "LNG: FOB fiyatı ve netback"
         minutes: 20
@@ -875,7 +875,7 @@ tracks:
           - "03-caiso-west.md > What are the OASIS API limits and the common failures practitioners hit?"
           - "03-caiso-west.md > For each EPTR data type, what is the closest Western dataset?"
           - "03-caiso-west.md > What is available for the non-market West: BPA, WECC, and bilateral hubs such as Mid-C and Palo Verde?"
-        bridge: "EPTR'ye Türkiye'den TGT ile girersin. CAISO'ya bu ağdan DNS bile ulaşmadı."
+        bridge: "EPTR'ye Türkiye'den TGT ile girersin. caiso.com ise bu ağdan DNS aşamasında açılmadı."
       - id: nyiso-isone-veri
         title: "NYISO, ISO-NE ve Güneydoğu'dan veri çekmek"
         minutes: 25
