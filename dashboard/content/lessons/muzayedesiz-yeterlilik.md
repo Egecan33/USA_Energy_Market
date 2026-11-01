@@ -5,6 +5,7 @@ title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
 sources:
   - title: "16 Texas Administrative Code §25.509, LII kopyası (son değişiklik 2023-12-20)"
@@ -67,6 +68,10 @@ sources:
   - title: "NERC, 2025 Long-Term Reliability Assessment"
     url: "https://www.nerc.com/globalassets/our-work/assessments/nerc_ltra_2025.pdf"
     section: "SPP PRM %16 yaz, %36 kış; 2029 için %17 ve %38. Arama özeti üzerinden"
+  - title: "Joskow ve Tirole, Reliability and Competitive Electricity Markets, NBER Working Paper 10472 (Mayıs 2004)"
+    url: "https://www.nber.org/system/files/working_papers/w10472/w10472.pdf"
+    section: "§3.1, s. 21–26, özellikle Önerme 3. Okunan çalışma metni; 2007 nihai dergi sürümüyle karşılaştırılmadı"
+    date: "2004-05"
 quiz:
   - q: "Gaz endeksi $4.00/MMBtu. 15 dakikalık dört aralıkta RTEP $3,040, $1,040, $140 ve $30. Bu dört aralık PNM'e kaç $/MW ekler?"
     choices: ["1,022.50", "1,025.00", "4,090", "4,100"]
@@ -120,6 +125,12 @@ Enerji fiyatının yanında bir dizi piyasa dışı araç da çalışır. Fiyat 
 Standart üç parçalıdır. Sıklık: on yılda bir olay ya da daha az, "0.1 loss of load expectation". Dikkat, birim gün değil olaydır. Süre: "less than 12 hours", yüzde 1.00 aşım toleransıyla. Büyüklük: güvenle döndürülebilecek yük atma miktarının altında. LOLE ayrıntısı [LOLE ve ELCC dersinde](#ders-lole-elcc).
 
 Standardın fiyatla nasıl buluşacağı açık tartışmadır. Monitör "the VOLL underlying the ASDCs is substantially less than the VOLL implied by a 1-in-10 reliability standard" der ve sığ kıtlık segmentleri için \$35,000 ile \$40,000/MWh önerir. VOLL (Value of Lost Load), karşılanmayan yükün değeridir. Monitör Komisyona standardın "a binding requirement" mi yoksa "an aspirational benchmark" mı olduğunu da sorar. Aynı rapor düşük gelirli yılların "not a threat to resource adequacy" olduğunu söyler. Yani monitör iki tarafa da yazar. Bu bir öneridir, kural değildir. NERC'in 2025 değerlendirmesi ise ERCOT'u 2029'dan itibaren High risk sayar.
+
+::: dikkat
+**Yatırım sinyalini gelir açığıyla birlikte oku.** Joskow ve Tirole'nin iki talep durumlu modelinde, enerji fiyatı tavanı rekabetçi kıtlık fiyatının altında kalırsa peaker'ın sabit maliyetini karşılayacak gelir eksilir. Ayrı bir kapasite ödemesi bu açığı kapatabilir. Ancak rekabetçi baz üretim varsayan **Önerme 3**, bu sonuca en fazla üç talep durumu ve en fazla iki piyasa gücü durumu için ulaşır. Tepe dışında çalışan santrallerin de kapasite yükümlülüğünü karşılamaya ve ödeme almaya uygun olması; fiyata duyarlı tüketiciler dahil bütün yükün yükümlülüğe girmesi ve kapasite maliyetini ödemesi gerekir. Üç durumlu örnekte tavan, piyasa gücü görülen daha düşük talep durumunun rekabetçi fiyatına ayarlanır. Daha çok durumda piyasa gücü fiyatı bozuyorsa, tek bir tavan ile tek bir kapasite ödemesi genellikle bütün yatırım ve tüketim teşviklerini düzeltemez. [§3.1, s. 21–26](https://www.nber.org/system/files/working_papers/w10472/w10472.pdf#page=21).
+
+Örnek 2'de CONE'u tavandaki marja bölen saat hesabı da bu sınırla okunmalı: maliyetin karşılanması için gereken kıtlık gelirini gösterir; o saatlerin gerçekleşeceğini göstermez. Model, ERCOT'un kapasite müzayedesine ihtiyaç duyup duymadığına veya Kaliforniya ve SPP yükümlülüklerinin yeterli olup olmadığına tek başına karar vermez. Burada kullanılan kaynak **Mayıs 2004 tarihli NBER Working Paper 10472**'dir; 2007 nihai dergi makalesiyle karşılaştırılmamıştır. Güncel ABD tarifeleri için kanıt, yukarıdaki tarihli kural ve raporlardır.
+:::
 
 ### ERCOT: Performance Credit Mechanism (yürürlükte değil)
 
