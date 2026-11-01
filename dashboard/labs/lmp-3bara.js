@@ -314,6 +314,164 @@
   const parens = (value, tex) => (value < 0 ? `(${tex})` : tex);
 
   KB.registerLab({
+    errorNumberLocale: 'tr',
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Load",
+        "c1": "Item",
+        "c2": "Total",
+        "c3": "Amount",
+        "c4": "Capacity",
+        "c5": "Bus",
+        "c6": "Buses",
+        "c7": "Line",
+        "c8": "Reference",
+        "c9": "Offer",
+        "c10": "Bus {p0}: {p1} must be a number.",
+        "c11": "Bus {p0}: {p1} must be between {p2} and {p3} {p4}.",
+        "c12": "The line limit must be a number.",
+        "c13": "The line limit must be between {p0} and {p1} MW.",
+        "c14": "No bus has any capacity. Enter capacity for at least one unit to calculate a price.",
+        "c15": "Total load is {p0} MW; total capacity is {p1} MW. Reduce load or add capacity.",
+        "c16": "At least {p0} MW must flow through line 1–3 with this load and capacity. ",
+        "c17": "Raise the limit or change generation on either side of the line. ",
+        "c18": "An actual ISO still produces a solution: it exceeds the limit and μ reaches the penalty factor. ",
+        "c19": "This model does not calculate the penalty factor.",
+        "c20": "Binding line",
+        "c21": "Non-binding line",
+        "c22": "Cheap unit at capacity",
+        "c23": "Negative LMP",
+        "c24": "Reverse flow",
+        "c25": "Three-bus LMP",
+        "c26": "Unit at bus {p0}",
+        "c27": "Example: a triangle network with equal reactance and a limit on line 1–3. The numbers are illustrative.",
+        "c28": "Between {p0} and {p1} $/MWh. A unit with zero capacity is excluded.",
+        "c29": "Between 0 and {p0} MW.",
+        "c30": "Bus {p0}",
+        "c31": "Line 1–3 limit",
+        "c32": "Between 0 and {p0} MW. The limit applies in both directions; the other two lines are unconstrained.",
+        "c33": "Cannot calculate. {p0}",
+        "c34": " in reverse",
+        "c35": "Line 1–3{p0} is binding: flow {p1} MW, shadow price μ {p2} $/MWh. ",
+        "c36": "The highest and lowest bus prices differ by {p0} $/MWh.",
+        "c37": "The line is not binding: flow {p0} MW, limit {p1} MW. μ is zero; every bus has an LMP of {p2} $/MWh.",
+        "c38": "Generation, MW",
+        "c39": "Load, MW",
+        "c40": "Load pays, $",
+        "c41": "Generators receive, $",
+        "c42": "Bus {p0}, no unit",
+        "c43": "Adding 1 MW of load at bus {p0} while holding the line flow constant requires: {p1}. ",
+        "c44": "Cost {p0} = {p1} $/MWh.",
+        "c45": "The price at bus {p0} is {p1} $/MWh, above every offer.",
+        "c46": "The price at bus {p0} is negative even though all offers are nonnegative. Load there relieves the line, so it is paid to consume.",
+        "c47": "Reference choice shifts energy and congestion components; LMP is unchanged ($/MWh)",
+        "c48": "Energy (λ)",
+        "c49": "Bus 3",
+        "c50": "Bus 1",
+        "c51": "Load weighted (no load; bus 3)",
+        "c52": "Load weighted",
+        "c53": "Payments and costs, $",
+        "c54": "Load payment",
+        "c55": "Generator receipts",
+        "c56": "Congestion rent, to FTR and ARR holders",
+        "c57": "Production cost with the line limit",
+        "c58": "Production cost without the line limit",
+        "c59": "Production cost of the constraint",
+        "c60": "The line limit raises production cost from {p0} $ to {p1} $, ",
+        "c61": "a real additional cost of {p0} $. Congestion rent is {p1} $: it does not leave the system, ",
+        "c62": "but transfers from load to FTR and ARR holders.",
+        "c63": "Adding 1 MW of load at one bus makes the problem infeasible: capacity or the line is exhausted. The upward price is not unique here; the table shows one price supporting the solution. An actual ISO uses scarcity pricing or a penalty factor.",
+        "c64": "The price is not unique at this point: several prices support the same solution. The table chooses the smallest μ, then the largest λ.",
+        "c65": "Equal offers allow other dispatches at the same cost. The table shows one.",
+        "c66": "LMP by line limit, $/MWh",
+        "c67": "Line 1–3 limit, MW",
+        "c68": "Congestion rent by line limit, $",
+        "c69": "This is a lossless, one-hour DC model. Units have single-block offers, no minimum output and no start-up cost.",
+        "c70": "Congestion rent is the difference between load payments and generator receipts: a cash transfer. The production cost of the constraint is the real cost of switching to more expensive generation; it remains even when rent is redistributed.",
+        "c71": "offer",
+        "c72": "capacity",
+        "c73": "load"
+      },
+      "tr": {
+        "c0": "Yük",
+        "c1": "Kalem",
+        "c2": "Toplam",
+        "c3": "Tutar",
+        "c4": "Kapasite",
+        "c5": "Bara",
+        "c6": "Baralar",
+        "c7": "Hat",
+        "c8": "Referans",
+        "c9": "Teklif",
+        "c10": "Bara {p0} için {p1} değeri sayı olmalı.",
+        "c11": "Bara {p0} için {p1}, {p2} ile {p3} {p4} arasında olmalı.",
+        "c12": "Hat limiti sayı olmalı.",
+        "c13": "Hat limiti {p0} ile {p1} MW arasında olmalı.",
+        "c14": "Hiçbir barada kapasite yok. Fiyat için en az bir üniteye kapasite gir.",
+        "c15": "Toplam yük {p0} MW, toplam kapasite {p1} MW. Yükü azalt ya da kapasite ekle.",
+        "c16": "Bu yük ve kapasiteyle 1-3 hattından en az {p0} MW geçmek zorunda. ",
+        "c17": "Limiti yükselt ya da hattın iki yanındaki üretimi değiştir. ",
+        "c18": "Gerçek bir ISO çözümü yine üretir: limit aşılır ve μ ceza faktörüne gider. ",
+        "c19": "Bu model ceza faktörünü hesaplamıyor.",
+        "c20": "Hat bağlı",
+        "c21": "Hat gevşek",
+        "c22": "Ucuz ünite kapasitede",
+        "c23": "Negatif LMP",
+        "c24": "Ters yönde akış",
+        "c25": "3 baralı LMP",
+        "c26": "Bara {p0} ünitesi",
+        "c27": "Örnek: eşit reaktanslı üçgen şebeke, limit 1-3 hattında. Sayılar temsilîdir.",
+        "c28": "{p0} ile {p1} $/MWh arası. Kapasite 0 ise hesaba girmez.",
+        "c29": "0 ile {p0} MW arası.",
+        "c30": "Bara {p0}",
+        "c31": "1-3 hat limiti",
+        "c32": "0 ile {p0} MW arası. Limit iki yönde de geçerli, diğer iki hat sınırsız.",
+        "c33": "Hesap yapılamadı. {p0}",
+        "c34": " ters yönde",
+        "c35": "1-3 hattı{p0} limitte: akış {p1} MW, shadow price μ {p2} $/MWh. ",
+        "c36": "En ucuz ve en pahalı bara arasında {p0} $/MWh fark var.",
+        "c37": "Hat bağlı değil: akış {p0} MW, limit {p1} MW. μ sıfır, her barada LMP {p2} $/MWh.",
+        "c38": "Üretim, MW",
+        "c39": "Yük, MW",
+        "c40": "Yük öder, $",
+        "c41": "Üretici alır, $",
+        "c42": "Bara {p0}, ünite yok",
+        "c43": "Hattı yerinde tutarak bara {p0} yüküne 1 MW eklemek için: {p1}. ",
+        "c44": "Maliyet {p0} = {p1} $/MWh.",
+        "c45": "Bara {p0} fiyatı {p1} $/MWh, hiçbir teklif bu kadar yüksek değil.",
+        "c46": "Bara {p0} fiyatı negatif, oysa bütün teklifler sıfır veya pozitif. Orada yük hattı rahatlatır, bu yüzden yüke para ödenir.",
+        "c47": "Referans seçimi: enerji ve tıkanıklık bileşeni kayar, LMP değişmez ($/MWh)",
+        "c48": "Enerji (λ)",
+        "c49": "Bara 3",
+        "c50": "Bara 1",
+        "c51": "Yük ağırlıklı (yük yok, bara 3)",
+        "c52": "Yük ağırlıklı",
+        "c53": "Para ve maliyet, $",
+        "c54": "Yükün ödediği",
+        "c55": "Üreticilerin aldığı",
+        "c56": "Congestion rent, FTR ve ARR sahiplerine",
+        "c57": "Üretim maliyeti, hat limitiyle",
+        "c58": "Üretim maliyeti, hat limiti olmasa",
+        "c59": "Kısıtın üretim maliyeti",
+        "c60": "Hat limiti üretim maliyetini {p0} $ değerinden {p1} $ değerine çıkarıyor, ",
+        "c61": "gerçek ek maliyet {p0} $. Congestion rent ise {p1} $: bu tutar sistemden çıkmaz, ",
+        "c62": "yükten alınıp FTR ve ARR sahiplerine gider.",
+        "c63": "Bir baraya 1 MW daha yük eklenirse çözüm kalmıyor, kapasite ya da hat tükendi. Bu noktada fiyat yukarı doğru tek değil, tablo çözümü destekleyen fiyatlardan birini gösterir. Gerçek bir ISO burada kıtlık fiyatı ya da ceza faktörü kullanır.",
+        "c64": "Bu noktada fiyat tek değil, birden çok fiyat aynı çözümü destekliyor. Tablo en küçük μ değerini, sonra en yüksek λ değerini gösterir.",
+        "c65": "Eşit teklifler yüzünden aynı maliyette başka dağıtımlar da var. Tablo birini gösterir.",
+        "c66": "Hat limitine göre LMP, $/MWh",
+        "c67": "1-3 hat limiti, MW",
+        "c68": "Hat limitine göre tıkanıklık parası, $",
+        "c69": "Model kayıpsız DC ve tek saatlik. Ünitelerin tek kademeli teklifi, minimum üretimi ve başlatma maliyeti yok.",
+        "c70": "Congestion rent yükün ödediği ile üreticinin aldığı arasındaki farktır, el değiştiren paradır. Kısıtın üretim maliyeti ise pahalı üniteye geçmenin gerçek ek maliyetidir, rent geri dağıtılsa da kalır.",
+        "c71": "teklif",
+        "c72": "kapasite",
+        "c73": "yük"
+      }
+    },
+    // END LANGUAGE COPY
     id: 'lmp-3bara',
     title: '3 baralı LMP',
     defaults: { ...FIRST },
@@ -324,49 +482,49 @@
       const price = (value) => num(value, 2);
       const mw = (value) => num(value, Number.isInteger(value) ? 0 : 2);
       const tp = (value, tex) => parens(value, tex(value, 2));
-      const unitName = (bus) => `Bara ${bus + 1} ünitesi`;
+      const unitName = (bus) => api.t('c26', { p0: bus + 1 });
 
-      api.example('Örnek: eşit reaktanslı üçgen şebeke, limit 1-3 hattında. Sayılar temsilîdir.');
+      api.example(api.t('c27'));
       api.presets(PRESETS);
 
-      const offerHelp = `${num(OFFER.min, 0)} ile ${num(OFFER.max, 0)} $/MWh arası. Kapasite 0 ise hesaba girmez.`;
-      const sizeHelp = `0 ile ${num(MW.max, 0)} MW arası.`;
+      const offerHelp = api.t('c28', { p0: num(OFFER.min, 0), p1: num(OFFER.max, 0) });
+      const sizeHelp = api.t('c29', { p0: num(MW.max, 0) });
 
       for (const bus of [1, 2, 3]) {
-        api.group(`Bara ${bus}`);
+        api.group(api.t('c30', { p0: bus }));
         api.number(`c${bus}`, {
-          label: 'Teklif', unit: '$/MWh', min: OFFER.min, max: OFFER.max, step: 1, decimals: 2, help: offerHelp,
+          label: api.t('c9'), unit: '$/MWh', min: OFFER.min, max: OFFER.max, step: 1, decimals: 2, help: offerHelp,
         });
         api.number(`cap${bus}`, {
-          label: 'Kapasite', unit: 'MW', min: MW.min, max: MW.max, step: 10, decimals: 2, help: sizeHelp,
+          label: api.t('c4'), unit: 'MW', min: MW.min, max: MW.max, step: 10, decimals: 2, help: sizeHelp,
         });
         api.number(`d${bus}`, {
-          label: 'Yük', unit: 'MW', min: MW.min, max: MW.max, step: 10, decimals: 2, help: sizeHelp,
+          label: api.t('c0'), unit: 'MW', min: MW.min, max: MW.max, step: 10, decimals: 2, help: sizeHelp,
         });
       }
 
-      api.group('Hat');
+      api.group(api.t('c7'));
       api.slider('limit', {
-        label: '1-3 hat limiti',
+        label: api.t('c31'),
         unit: 'MW',
         min: 0,
         max: limitTop,
         step: 1,
         decimals: 2,
-        help: `0 ile ${num(MW.max, 0)} MW arası. Limit iki yönde de geçerli, diğer iki hat sınırsız.`,
+        help: api.t('c32', { p0: num(MW.max, 0) }),
       });
 
-      api.text((v, r) => (r.ok ? '' : `Hesap yapılamadı. ${r.problem}`));
+      api.text((v, r) => (r.ok ? '' : api.t('c33', { p0: r.problem })));
 
       api.text((v, r) => {
         if (!r.ok) return '';
         const f = Math.abs(r.flows.f13);
         if (r.binding) {
-          const reverse = r.direction < 0 ? ' ters yönde' : '';
-          return `1-3 hattı${reverse} limitte: akış ${mw(f)} MW, shadow price μ ${price(r.mu)} $/MWh. `
-            + `En ucuz ve en pahalı bara arasında ${price(Math.max(...r.lmp) - Math.min(...r.lmp))} $/MWh fark var.`;
+          const reverse = r.direction < 0 ? api.t('c34') : '';
+          return api.t('c35', { p0: reverse, p1: mw(f), p2: price(r.mu) })
+            + api.t('c36', { p0: price(Math.max(...r.lmp) - Math.min(...r.lmp)) });
         }
-        return `Hat bağlı değil: akış ${mw(f)} MW, limit ${mw(r.limit)} MW. μ sıfır, her barada LMP ${price(r.lmp[0])} $/MWh.`;
+        return api.t('c37', { p0: mw(f), p1: mw(r.limit), p2: price(r.lmp[0]) });
       });
 
       api.formula((v, r, tex) => {
@@ -410,18 +568,18 @@
         const cap = [v.cap1, v.cap2, v.cap3];
         const d = [v.d1, v.d2, v.d3];
         return {
-          caption: 'Baralar',
-          columns: ['Bara', 'Üretim, MW', 'Yük, MW', 'LMP, $/MWh', 'Yük öder, $', 'Üretici alır, $'],
+          caption: api.t('c6'),
+          columns: [api.t('c5'), api.t('c38'), api.t('c39'), 'LMP, $/MWh', api.t('c40'), api.t('c41')],
           rows: [
             ...[0, 1, 2].map((i) => [
-              cap[i] > 0 ? `Bara ${i + 1}` : `Bara ${i + 1}, ünite yok`,
+              cap[i] > 0 ? api.t('c30', { p0: i + 1 }) : api.t('c42', { p0: i + 1 }),
               mw(r.g[i]),
               mw(d[i]),
               price(r.lmp[i]),
               money(r.lmp[i] * d[i]),
               money(r.genRevenue[i]),
             ]),
-            { total: true, cells: ['Toplam', mw(sum(r.g)), mw(sum(d)), '', money(r.loadPays), money(r.genReceive)] },
+            { total: true, cells: [api.t('c2'), mw(sum(r.g)), mw(sum(d)), '', money(r.loadPays), money(r.genReceive)] },
           ],
         };
       });
@@ -436,8 +594,8 @@
           const joiner = size < 0 ? ' − ' : ' + ';
           return `${i ? joiner : ''}${mw(i ? Math.abs(size) : size)} × ${price(offers[bus])}`;
         }).join('');
-        return `Hattı yerinde tutarak bara ${costly + 1} yüküne 1 MW eklemek için: ${steps.join(', ')}. `
-          + `Maliyet ${sumText} = ${price(r.lmp[costly])} $/MWh.`;
+        return api.t('c43', { p0: costly + 1, p1: steps.join(', ') })
+          + api.t('c44', { p0: sumText, p1: price(r.lmp[costly]) });
       });
 
       api.text((v, r) => {
@@ -446,10 +604,10 @@
         const bottom = Math.min(...r.lmp);
         const parts = [];
         if (r.offers.length && peak > Math.max(...r.offers) + 1e-6) {
-          parts.push(`Bara ${r.lmp.indexOf(peak) + 1} fiyatı ${price(peak)} $/MWh, hiçbir teklif bu kadar yüksek değil.`);
+          parts.push(api.t('c45', { p0: r.lmp.indexOf(peak) + 1, p1: price(peak) }));
         }
         if (bottom < 0 && r.offers.every((offer) => offer >= 0)) {
-          parts.push(`Bara ${r.lmp.indexOf(bottom) + 1} fiyatı negatif, oysa bütün teklifler sıfır veya pozitif. Orada yük hattı rahatlatır, bu yüzden yüke para ödenir.`);
+          parts.push(api.t('c46', { p0: r.lmp.indexOf(bottom) + 1 }));
         }
         return parts.join(' ');
       });
@@ -459,12 +617,12 @@
         const { bus3, bus1, load } = r.references;
         const line = (label, view) => [label, price(view.lambda), price(view.mcc[0]), price(view.mcc[1]), price(view.mcc[2])];
         return {
-          caption: 'Referans seçimi: enerji ve tıkanıklık bileşeni kayar, LMP değişmez ($/MWh)',
-          columns: ['Referans', 'Enerji (λ)', 'MCC 1', 'MCC 2', 'MCC 3'],
+          caption: api.t('c47'),
+          columns: [api.t('c8'), api.t('c48'), 'MCC 1', 'MCC 2', 'MCC 3'],
           rows: [
-            line('Bara 3', bus3),
-            line('Bara 1', bus1),
-            line(load.fallback ? 'Yük ağırlıklı (yük yok, bara 3)' : 'Yük ağırlıklı', load),
+            line(api.t('c49'), bus3),
+            line(api.t('c50'), bus1),
+            line(load.fallback ? api.t('c51') : api.t('c52'), load),
           ],
         };
       });
@@ -472,35 +630,35 @@
       api.table((v, r) => {
         if (!r.ok) return { columns: [], rows: [] };
         return {
-          caption: 'Para ve maliyet, $',
-          columns: ['Kalem', 'Tutar'],
+          caption: api.t('c53'),
+          columns: [api.t('c1'), api.t('c3')],
           rows: [
-            ['Yükün ödediği', money(r.loadPays)],
-            ['Üreticilerin aldığı', money(r.genReceive)],
-            ['Congestion rent, FTR ve ARR sahiplerine', money(r.rent)],
-            ['Üretim maliyeti, hat limitiyle', money(r.cost)],
-            ['Üretim maliyeti, hat limiti olmasa', money(r.freeCost)],
-            { total: true, cells: ['Kısıtın üretim maliyeti', money(r.congestionCost)] },
+            [api.t('c54'), money(r.loadPays)],
+            [api.t('c55'), money(r.genReceive)],
+            [api.t('c56'), money(r.rent)],
+            [api.t('c57'), money(r.cost)],
+            [api.t('c58'), money(r.freeCost)],
+            { total: true, cells: [api.t('c59'), money(r.congestionCost)] },
           ],
         };
       });
 
       api.text((v, r) => {
         if (!r.ok || !r.binding) return '';
-        return `Hat limiti üretim maliyetini ${money(r.freeCost)} $ değerinden ${money(r.cost)} $ değerine çıkarıyor, `
-          + `gerçek ek maliyet ${money(r.congestionCost)} $. Congestion rent ise ${money(r.rent)} $: bu tutar sistemden çıkmaz, `
-          + 'yükten alınıp FTR ve ARR sahiplerine gider.';
+        return api.t('c60', { p0: money(r.freeCost), p1: money(r.cost) })
+          + api.t('c61', { p0: money(r.congestionCost), p1: money(r.rent) })
+          + api.t('c62');
       });
 
       api.text((v, r) => {
         if (!r.ok) return '';
         const parts = [];
         if (r.exhausted) {
-          parts.push('Bir baraya 1 MW daha yük eklenirse çözüm kalmıyor, kapasite ya da hat tükendi. Bu noktada fiyat yukarı doğru tek değil, tablo çözümü destekleyen fiyatlardan birini gösterir. Gerçek bir ISO burada kıtlık fiyatı ya da ceza faktörü kullanır.');
+          parts.push(api.t('c63'));
         } else if (r.degenerate) {
-          parts.push('Bu noktada fiyat tek değil, birden çok fiyat aynı çözümü destekliyor. Tablo en küçük μ değerini, sonra en yüksek λ değerini gösterir.');
+          parts.push(api.t('c64'));
         }
-        if (r.tied) parts.push('Eşit teklifler yüzünden aynı maliyette başka dağıtımlar da var. Tablo birini gösterir.');
+        if (r.tied) parts.push(api.t('c65'));
         return parts.join(' ');
       });
 
@@ -510,11 +668,11 @@
         if (points.length < 2) return null;
         return {
           type: 'line',
-          title: 'Hat limitine göre LMP, $/MWh',
-          x: { label: '1-3 hat limiti, MW', format: (q) => num(q, 0) },
+          title: api.t('c66'),
+          x: { label: api.t('c67'), format: (q) => num(q, 0) },
           y: { format: (value) => price(value) },
           series: [0, 1, 2].map((i) => ({
-            name: `Bara ${i + 1}`,
+            name: api.t('c30', { p0: i + 1 }),
             points: points.map((point) => [point.limit, point.r.lmp[i]]),
           })),
           marker: v.limit,
@@ -527,19 +685,19 @@
         if (points.length < 2) return null;
         return {
           type: 'line',
-          title: 'Hat limitine göre tıkanıklık parası, $',
-          x: { label: '1-3 hat limiti, MW', format: (q) => num(q, 0) },
+          title: api.t('c68'),
+          x: { label: api.t('c67'), format: (q) => num(q, 0) },
           y: { format: (value) => money(value) },
           series: [
             { name: 'Congestion rent', points: points.map((point) => [point.limit, point.r.rent]) },
-            { name: 'Kısıtın üretim maliyeti', points: points.map((point) => [point.limit, point.r.congestionCost]) },
+            { name: api.t('c59'), points: points.map((point) => [point.limit, point.r.congestionCost]) },
           ],
           marker: v.limit,
         };
       });
 
-      api.note('Model kayıpsız DC ve tek saatlik. Ünitelerin tek kademeli teklifi, minimum üretimi ve başlatma maliyeti yok.');
-      api.note('Congestion rent yükün ödediği ile üreticinin aldığı arasındaki farktır, el değiştiren paradır. Kısıtın üretim maliyeti ise pahalı üniteye geçmenin gerçek ek maliyetidir, rent geri dağıtılsa da kalır.');
+      api.note(api.t('c69'));
+      api.note(api.t('c70'));
     },
   });
 })();

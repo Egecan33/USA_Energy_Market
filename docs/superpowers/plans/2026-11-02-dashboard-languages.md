@@ -48,54 +48,54 @@
 
 Files: data-worker ownership above; update Languages/Data Contract transport documentation by coordination with root.
 
-- [ ] Add failing Python tests for both variants, missing/invalid one with usable alternative, planned lessons, unique counts, translated YAML fields, mismatched quiz answer/choice counts, deterministic output, and preservation of per-variant verification metadata.
-- [ ] Add failing codec tests for raw and packed objects, unsupported native decompression, corruption, and malicious source strings remaining data.
-- [ ] Run focused tests and record expected failures before implementation.
-- [ ] Move current lessons to tr/; preserve every file's bytes. Load en/tr without duplicating fallback content. Explicit legacy flat input support may remain lower priority for fixtures; it must not override tr/.
-- [ ] Preserve title_tr/summary_tr and language-specific planned lesson labels. Generate `<html lang="en">` and an English initial title.
-- [ ] Implement deterministic zlib/base64 packing and an offline decoder, using a pinned, licensed vendored inflater if needed. Budget the actual assembled bytes; trim only low-ranked evidence if still oversized and retain totals/shown. Reject oversized mandatory content.
-- [ ] Update tests to decode the transport rather than rely on source JSON layout. Preserve sanitization, deterministic builds and cap tests. Run full pytest when complete.
+- [x] Add failing Python tests for both variants, missing/invalid one with usable alternative, planned lessons, unique counts, translated YAML fields, mismatched quiz answer/choice counts, deterministic output, and preservation of per-variant verification metadata.
+- [x] Add failing codec tests for raw and packed objects, unsupported native decompression, corruption, and malicious source strings remaining data.
+- [x] Run focused tests and record expected failures before implementation.
+- [x] Move current lessons to tr/; preserve every file's bytes. Load en/tr without duplicating fallback content. Explicit legacy flat input support may remain lower priority for fixtures; it must not override tr/.
+- [x] Preserve title_tr/summary_tr and language-specific planned lesson labels. Generate `<html lang="en">` and an English initial title.
+- [x] Implement deterministic zlib/base64 packing and an offline decoder, using a pinned, licensed vendored inflater if needed. Budget the actual assembled bytes; trim only low-ranked evidence if still oversized and retain totals/shown. Reject oversized mandatory content.
+- [x] Update tests to decode the transport rather than rely on source JSON layout. Preserve sanitization, deterministic builds and cap tests. Run full pytest when complete.
 
 ### Task 2: Language runtime, projection and persistent shell
 
 Files: root/core ownership above.
 
-- [ ] Write failing Node tests for default/persisted/invalid/blocked language state, safe named interpolation, variant selection/fallback, locale-aware number/date formatting, and unchanged canonical data/IDs.
-- [ ] Run the tests to verify the missing runtime/projection fails.
-- [ ] Implement core message registration and language selection, then async data decode in boot. Build fresh projected indexes without mutating canonical records.
-- [ ] Translate core navigation, theme, router errors, search controls and accessibility labels. Store keys at module scope; use dynamic formatter/collator functions.
-- [ ] Add an accessible top-bar selector and corresponding desktop control. Refresh existing shell nodes rather than remounting listeners. Keep search query, route, theme, scroll and reader state through switches.
-- [ ] Supply English title/summary fields in tracks.yaml, retaining Turkish counterparts. Lesson prose remains in its actual source language until translated.
-- [ ] Run language/text tests and full dashboard Node tests. Integrate with Tasks 1/3/4 and verify all Review Focus cases in a real offline browser.
+- [x] Write failing Node tests for default/persisted/invalid/blocked language state, safe named interpolation, variant selection/fallback, locale-aware number/date formatting, and unchanged canonical data/IDs.
+- [x] Run the tests to verify the missing runtime/projection fails.
+- [x] Implement core message registration and language selection, then async data decode in boot. Build fresh projected indexes without mutating canonical records.
+- [x] Translate core navigation, theme, router errors, search controls and accessibility labels. Store keys at module scope; use dynamic formatter/collator functions.
+- [x] Add an accessible top-bar selector and corresponding desktop control. Refresh existing shell nodes rather than remounting listeners. Keep search query, route, theme, scroll and reader state through switches.
+- [x] Supply English title/summary fields in tracks.yaml, retaining Turkish counterparts. Lesson prose remains in its actual source language until translated.
+- [x] Run language/text tests and full dashboard Node tests. Integrate with Tasks 1/3/4 and verify all Review Focus cases in a real offline browser.
 
 ### Task 3: Localized views and explicit source-language fallback
 
 Files: view-worker ownership above.
 
-- [ ] Add message-catalogue tests for matching en/tr keys and named placeholders; exercise view labels dynamically rather than asserting literal source lines.
-- [ ] Move all hardcoded UI copy to `01-view-copy.js` via `KB.addMessages`. Use `KB.t` at render time, including route titles, dynamic counts, filters, chart/accessibility labels and empty states.
-- [ ] Lesson view uses projected contentLanguage/isFallback, an accurate translated fallback notice, and the article lang attribute. Preserve question/choice order, progress and embedded-lab instance keys.
-- [ ] Reset glossary/term-link caches on language changes; retain module-level filter values and current pagination where still valid.
-- [ ] Mark Turkish market/atlas editorial bodies and facts explicitly in English mode. Library/evidence/guide content stays unchanged.
-- [ ] Run syntax/catalogue tests and relevant existing tests; root performs shared-browser integration checks.
+- [x] Add message-catalogue tests for matching en/tr keys and named placeholders; exercise view labels dynamically rather than asserting literal source lines.
+- [x] Move all hardcoded UI copy to `01-view-copy.js` via `KB.addMessages`. Use `KB.t` at render time, including route titles, dynamic counts, filters, chart/accessibility labels and empty states.
+- [x] Lesson view uses projected contentLanguage/isFallback, an accurate translated fallback notice, and the article lang attribute. Preserve question/choice order, progress and embedded-lab instance keys.
+- [x] Reset glossary/term-link caches on language changes; retain module-level filter values and current pagination where still valid.
+- [x] Mark Turkish market/atlas editorial bodies and facts explicitly in English mode. Library/evidence/guide content stays unchanged.
+- [x] Run syntax/catalogue tests and relevant existing tests; root performs shared-browser integration checks.
 
 ### Task 4: Calculator catalogues and interaction-state preservation
 
 Files: lab-worker ownership above.
 
-- [ ] Preserve a baseline inventory of compute results for all defaults, 70 presets and invalid cases; retain original machine values including var/yok.
-- [ ] Add failing tests for lab-scoped translations, English errors/conditional outputs, preserved inputs across remounts, independent standalone/embedded instances, and chart table/cursor state where supported.
-- [ ] Register en/tr strings in each lab and route all presentation strings through `api.t` or a well-defined presentation adapter. Do not translate computed objects before numeric callbacks or alter compute semantics.
-- [ ] Localize shared runtime errors/buttons/formula/table/chart text and number formatting through stable locale-aware functions. Preserve instance-specific values on cleanup/remount.
-- [ ] Update labs.yaml English title/summary and retain title_tr/summary_tr. Adapt test stubs to select language explicitly; keep numeric expectations unchanged.
-- [ ] Run all calculator tests and the complete bilingual inventory; root checks live switching and browser widths/themes.
+- [x] Preserve a baseline inventory of compute results for all defaults, 70 presets and invalid cases; retain original machine values including var/yok.
+- [x] Add failing tests for lab-scoped translations, English errors/conditional outputs, preserved inputs across remounts, independent standalone/embedded instances, and chart table/cursor state where supported.
+- [x] Register en/tr strings in each lab and route all presentation strings through `api.t` or a well-defined presentation adapter. Do not translate computed objects before numeric callbacks or alter compute semantics.
+- [x] Localize shared runtime errors/buttons/formula/table/chart text and number formatting through stable locale-aware functions. Preserve instance-specific values on cleanup/remount.
+- [x] Update labs.yaml English title/summary and retain title_tr/summary_tr. Adapt test stubs to select language explicitly; keep numeric expectations unchanged.
+- [x] Run all calculator tests and the complete bilingual inventory; root checks live switching and browser widths/themes.
 
 ### Task 5: Integrate, review, publish and continue translations
 
-- [ ] Root checks all source files/metadata are owned and integrated, no hardcoded UI copy remains, and no Turkish lesson was lost or edited by the move.
-- [ ] Run `uv run ruff check .`, `uv run pytest`, `node --test dashboard/tests/*.test.mjs`, `uv run kb mined validate --all`, `uv run kb lint run` and the real dashboard build.
-- [ ] Browser: file:// offline, 360/768/1440 light/dark, en/tr, fallback lessons, direct routes, blocked storage, repeated switching, answered quizzes, filters/search, modified calculators, safe citations and 16MB cap.
-- [ ] Fresh independent review of the integrated feature; reproduce and fix material findings, then validate in a clean environment.
+- [x] Root checks all source files/metadata are owned and integrated, no hardcoded UI copy remains, and no Turkish lesson was lost or edited by the move.
+- [x] Run `uv run ruff check .`, `uv run pytest`, `node --test dashboard/tests/*.test.mjs`, `uv run kb mined validate --all`, `uv run kb lint run` and the real dashboard build.
+- [x] Browser: file:// offline, 360/768/1440 light/dark, en/tr, fallback lessons, direct routes, blocked storage, repeated switching, answered quizzes, filters/search, modified calculators, safe citations and 16MB cap.
+- [x] Fresh independent review of the integrated feature; reproduce and fix material findings, then validate in a clean environment.
 - [ ] Root commits finished tasks and integrates with main while retaining live ASR outputs and owner edits. Refresh README/AGENTS, push and verify Actions.
 - [ ] Continue the separately tracked Translate a lesson task. A missing language must remain visibly a fallback, never be labelled a completed translation. Verify paired formulas/numbers/sources/quiz answers before adding each English lesson.
 

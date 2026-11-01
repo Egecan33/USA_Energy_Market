@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   data/research_notes, 13-calc-capacity-adequacy.md
 //     Calculation 5.1, worked example and the Winter Storm Elliott check
@@ -17,7 +18,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

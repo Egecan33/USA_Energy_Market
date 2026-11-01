@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in research note
 // 10-calc-clearing-lmp.md: Calculation 3 (E02) and Calculation 18 (E11, route 2).
 // 17-verification-calc-a.md re-ran both and confirmed them.
@@ -16,7 +17,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

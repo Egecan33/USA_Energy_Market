@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   note 15-calc-utility-retail-policy.md, Calculation 6 (ERCOT 4CP and the proposed 12CP)
 //   note 18-verification-calc-b.md, C5 (12CP has its own rate) and C7 (1CP is the load at the
@@ -6,6 +7,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
+import { loadLabRuntime } from './lab-runtime.mjs';
+import { Element } from './lab-dom.mjs';
 
 function loadLab() {
   const source = readFileSync(new URL('../labs/zirve-yuku.js', import.meta.url), 'utf8');
@@ -17,7 +20,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {
@@ -299,4 +302,20 @@ test('every preset computes, and the first preset is the opening state', () => {
     assertFinite(lab.compute(preset.values), preset.label);
   }
   assert.deepEqual({ ...lab.presets[0].values }, { ...lab.defaults });
+});
+
+ test('English billing-demand choices distinguish applying the floor from leaving it off', () => {
+  const { KB } = loadLabRuntime();
+  const host = new Element();
+  const stop = KB.mountLab(host, 'zirve-yuku', { instanceKey: 'test:billing-demand' });
+  const select = host.querySelectorAll('select').find((control) => control.children.some((option) => option.getAttribute('value') === 'off'));
+  assert.ok(select, 'the large-load billing-floor control is rendered');
+  assert.deepEqual(select.children.map((option) => [option.getAttribute('value'), option.textContent]), [
+    ['off', 'Do not apply'], ['on', 'Apply'],
+  ]);
+  const definition = KB.getLab('zirve-yuku');
+  assert.equal(definition.defaults.largeLoad, 'off');
+  assert.equal(definition.compute(definition.defaults).floor, null);
+  assert.ok(definition.compute({ ...definition.defaults, largeLoad: 'on' }).floor);
+  stop();
 });

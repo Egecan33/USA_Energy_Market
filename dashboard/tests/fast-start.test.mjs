@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes folder:
 //   10-calc-clearing-lmp.md, Calculation 10 (example E07)
 //   11-calc-settlement-uplift.md, Calculation 4.2, hour 3 with unit C as fast-start
@@ -17,7 +18,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

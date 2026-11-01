@@ -324,3 +324,9 @@
   .app { display: block; }
   .sheet { background: none; }
 }
+
+.language-switch { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: var(--text-sm); }
+.language-select { max-width: 100%; min-height: 2.75rem; padding: 0.375rem 0.25rem; color: var(--ink); background: var(--sheet); border: 1px solid var(--ink-2); border-radius: 2px; font: inherit; }
+.language-switch--compact { flex: 0 0 auto; }
+.topbar__brand { min-width: 0; font-size: clamp(0.9375rem, 3vw, 1.1875rem); }
+.topbar .icon-btn { flex: 0 0 2.75rem; }

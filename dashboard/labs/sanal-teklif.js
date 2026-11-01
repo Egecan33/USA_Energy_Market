@@ -114,6 +114,108 @@
   }
 
   KB.registerLab({
+    errorNumberLocale: 'tr',
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Item",
+        "c1": "Position",
+        "c2": "Band",
+        "c3": "Quantity",
+        "c4": "Day-ahead LMP",
+        "c5": "RTO deviation rate",
+        "c6": "Regional deviation rate",
+        "c7": "Lost opportunity cost rate",
+        "c8": "Canceled resources rate",
+        "c9": "Day-ahead operating reserve rate",
+        "c10": "Real-time LMP, interval {p0}",
+        "c11": "{p0} must be between {p1} and {p2} {p3}.",
+        "c12": "PJM East, first half of 2026",
+        "c13": "PJM West, first half of 2026",
+        "c14": "PJM East, first half of 2025",
+        "c15": "Spread within the band",
+        "c16": "INC and DEC profit",
+        "c17": "Example: a 50 MW INC at a PJM East node. Prices are illustrative; uplift rates are first-half 2026 averages.",
+        "c18": "Cleared quantity",
+        "c19": "Moving this changes the spread and which side wins.",
+        "c20": "Real-time LMP, 12 five-minute intervals",
+        "c21": "Interval {p0}, minutes {p1}–{p2}",
+        "c22": "Uplift rates",
+        "c23": "Regional deviation",
+        "c24": "East 0.958; West 0.034. The presets fill this field.",
+        "c25": "Paid only by DEC. The first-half 2026 average is 0.000.",
+        "c26": "Both directions at the same prices, $",
+        "c27": "Gross profit",
+        "c28": "Uplift rate, $/MWh",
+        "c29": "Net profit",
+        "c30": "Break-even RT settlement price, $/MWh",
+        "c31": "The DA minus RT settlement spread is {p0} $/MWh; the band is {p1} $/MWh.",
+        "c32": "Quantity is zero. Profit and uplift are zero at any price.",
+        "c33": " Uplift takes {p0}% of gross profit.",
+        "c34": "{p0} INC is profitable.{p1}",
+        "c35": "{p0} DEC is profitable.{p1}",
+        "c36": "{p0} The DEC column shows a profit, but this position cannot clear.",
+        "c37": "{p0} Neither side wins because the spread is inside the band.",
+        "c38": "Day-ahead LMP exceeds PJM's virtual offer price cap of {p0} $/MWh. A DEC bid cannot exceed that price, so it does not clear in this hour. The DEC column shows arithmetic only.",
+        "c39": "Net profit by RT settlement price, $. Both lines intersect below zero; the gap is the band",
+        "c40": "Net profit by RT settlement price, $",
+        "c41": "RT settlement price, $/MWh",
+        "c42": "INC, sell DA",
+        "c43": "DEC, buy DA",
+        "c44": "Uplift averages are simple averages of daily rates. LOC peaked at 31.756 $/MWh in the first half of 2026; a typical day may be much lower. The rate is calculated after the trade and is unknown when bidding.",
+        "c45": "Deviations at the same location net out, so the actual charge can be lower. PJM administrative fees are excluded. Dispatch Differential LOC, averaging 0.002 $/MWh, is also excluded because IMM Table 4-14 does not identify who pays it."
+      },
+      "tr": {
+        "c0": "Kalem",
+        "c1": "Pozisyon",
+        "c2": "Bant",
+        "c3": "Miktar",
+        "c4": "Gün öncesi LMP",
+        "c5": "RTO deviation oranı",
+        "c6": "Bölgesel deviation oranı",
+        "c7": "Lost opportunity cost oranı",
+        "c8": "Canceled resources oranı",
+        "c9": "Day-ahead operating reserve oranı",
+        "c10": "Gerçek zamanlı LMP, {p0}. aralık",
+        "c11": "{p0} {p1} ile {p2} {p3} arasında olmalı.",
+        "c12": "PJM Doğu, 2026 ilk yarı",
+        "c13": "PJM Batı, 2026 ilk yarı",
+        "c14": "PJM Doğu, 2025 ilk yarı",
+        "c15": "Fark bandın içinde",
+        "c16": "INC ve DEC kârı",
+        "c17": "Örnek: PJM Doğu bölgesinde bir düğümde 50 MW INC. Fiyatlar temsilî, uplift oranları 2026 ilk yarı ortalaması.",
+        "c18": "Temizlenen miktar",
+        "c19": "Kaydırınca fark ve kazanan taraf değişir.",
+        "c20": "Gerçek zamanlı LMP, 12 beş dakikalık aralık",
+        "c21": "{p0}. aralık, {p1}-{p2}. dakika",
+        "c22": "Uplift oranları",
+        "c23": "Bölgesel deviation",
+        "c24": "Doğu 0,958, Batı 0,034. Hazır düğmeler bu alanı doldurur.",
+        "c25": "Yalnız DEC öder. 2026 ilk yarı ortalaması 0,000.",
+        "c26": "Aynı fiyatlarda iki yön, $",
+        "c27": "Brüt kâr",
+        "c28": "Uplift oranı, $/MWh",
+        "c29": "Net kâr",
+        "c30": "Başabaş RT kapanış, $/MWh",
+        "c31": "DA ile RT kapanış farkı {p0} $/MWh, bant {p1} $/MWh.",
+        "c32": "Miktar sıfır. Fiyat ne olursa olsun kâr da uplift da sıfır.",
+        "c33": " Uplift brüt kârın yüzde {p0} kadarını aldı.",
+        "c34": "{p0} INC kazanıyor.{p1}",
+        "c35": "{p0} DEC kazanıyor.{p1}",
+        "c36": "{p0} DEC sütunu kâr gösteriyor, ama bu pozisyon açılamaz.",
+        "c37": "{p0} Fark bandın içinde kaldığı için iki taraf da kazanmıyor.",
+        "c38": "Gün öncesi LMP, PJM'in sanal teklif fiyat sınırı olan {p0} $/MWh üstünde. DEC en fazla bu fiyattan verilebildiği için bu saatte temizlenmez. DEC sütunu yalnız aritmetiği gösterir.",
+        "c39": "RT kapanışına göre net kâr, $. İki çizgi sıfırın altında kesişir, aradaki boşluk banttır",
+        "c40": "RT kapanışına göre net kâr, $",
+        "c41": "RT kapanış, $/MWh",
+        "c42": "INC, DA’da sat",
+        "c43": "DEC, DA’da al",
+        "c44": "Uplift ortalaması günlük oranların basit ortalamasıdır. LOC oranı 2026 ilk yarıda 31,756 $/MWh ile zirve yaptı, tipik gün muhtemelen çok daha düşüktür. Oran işlemden sonra hesaplanır, teklif anında bilinmez.",
+        "c45": "Aynı lokasyondaki sapmalar netleşir, gerçek ödeme bu hesaptan düşük olabilir. PJM idari ücretleri dahil değildir. Ortalaması 0,002 $/MWh olan Dispatch Differential LOC oranı da dahil değildir, çünkü IMM Table 4-14 bu oranı kimin ödediğini listelemiyor."
+      }
+    },
+    // END LANGUAGE COPY
     id: 'sanal-teklif',
     title: 'INC ve DEC kârı',
     defaults: DEFAULTS,
@@ -126,31 +228,31 @@
         api.number(key, { label, unit: '$/MWh', min, max, step: 0.001, decimals: 3, help });
       };
 
-      api.example('Örnek: PJM Doğu bölgesinde bir düğümde 50 MW INC. Fiyatlar temsilî, uplift oranları 2026 ilk yarı ortalaması.');
+      api.example(api.t('c17'));
       api.presets(PRESETS);
 
-      api.group('Pozisyon');
+      api.group(api.t('c1'));
       api.number('q', {
-        label: 'Temizlenen miktar',
+        label: api.t('c18'),
         unit: 'MW',
         min: LIMITS.q.min,
         max: LIMITS.q.max,
         step: 1,
       });
       api.slider('lmpDa', {
-        label: 'Gün öncesi LMP',
+        label: api.t('c4'),
         unit: '$/MWh',
         min: (v) => Math.min(0, v.lmpDa),
         max: (v) => Math.max(150, v.lmpDa),
         step: 0.01,
         decimals: 2,
-        help: 'Kaydırınca fark ve kazanan taraf değişir.',
+        help: api.t('c19'),
       });
 
-      api.group('Gerçek zamanlı LMP, 12 beş dakikalık aralık');
+      api.group(api.t('c20'));
       RT_KEYS.forEach((key, i) => {
         api.number(key, {
-          label: `${i + 1}. aralık, ${i * 5}-${(i + 1) * 5}. dakika`,
+          label: api.t('c21', { p0: i + 1, p1: i * 5, p2: (i + 1) * 5 }),
           unit: '$/MWh',
           min: PRICE_LIMIT.min,
           max: PRICE_LIMIT.max,
@@ -159,12 +261,12 @@
         });
       });
 
-      api.group('Uplift oranları');
+      api.group(api.t('c22'));
       rate('rtoDev', 'RTO deviation');
-      rate('regional', 'Bölgesel deviation', 'Doğu 0,958, Batı 0,034. Hazır düğmeler bu alanı doldurur.');
+      rate('regional', api.t('c23'), api.t('c24'));
       rate('loc', 'Lost opportunity cost');
       rate('canceled', 'Canceled resources');
-      rate('daRate', 'Day-ahead operating reserve', 'Yalnız DEC öder. 2026 ilk yarı ortalaması 0,000.');
+      rate('daRate', 'Day-ahead operating reserve', api.t('c25'));
 
       api.formula((v, r, tex) => {
         const signed = (value, decimals) => (value < 0 ? `(${tex(value, decimals)})` : tex(value, decimals));
@@ -184,35 +286,35 @@
       });
 
       api.table((v, r) => ({
-        caption: 'Aynı fiyatlarda iki yön, $',
-        columns: ['Kalem', 'INC', 'DEC'],
+        caption: api.t('c26'),
+        columns: [api.t('c0'), 'INC', 'DEC'],
         rows: [
-          ['Brüt kâr', num(r.incGross, 2), num(r.decGross, 2)],
-          ['Uplift oranı, $/MWh', num(r.uInc, 3), num(r.uDec, 3)],
+          [api.t('c27'), num(r.incGross, 2), num(r.decGross, 2)],
+          [api.t('c28'), num(r.uInc, 3), num(r.uDec, 3)],
           ['Uplift', num(-r.incUplift, 2), num(-r.decUplift, 2)],
-          { total: true, cells: ['Net kâr', num(r.incNet, 2), num(r.decNet, 2)] },
-          ['Başabaş RT kapanış, $/MWh', num(r.incBreakeven, 2), num(r.decBreakeven, 2)],
+          { total: true, cells: [api.t('c29'), num(r.incNet, 2), num(r.decNet, 2)] },
+          [api.t('c30'), num(r.incBreakeven, 2), num(r.decBreakeven, 2)],
         ],
       }));
 
       api.text((v, r) => {
         const size = num(Math.abs(r.spread), 2);
-        const gap = `DA ile RT kapanış farkı ${size} $/MWh, bant ${num(r.band, 2)} $/MWh.`;
-        if (r.q === 0) return 'Miktar sıfır. Fiyat ne olursa olsun kâr da uplift da sıfır.';
+        const gap = api.t('c31', { p0: size, p1: num(r.band, 2) });
+        if (r.q === 0) return api.t('c32');
         if (r.winner === 'inc') {
-          const taken = r.incShare > 0 ? ` Uplift brüt kârın yüzde ${num(r.incShare * 100, 1)} kadarını aldı.` : '';
-          return `${gap} INC kazanıyor.${taken}`;
+          const taken = r.incShare > 0 ? api.t('c33', { p0: num(r.incShare * 100, 1) }) : '';
+          return api.t('c34', { p0: gap, p1: taken });
         }
         if (r.winner === 'dec') {
-          const taken = r.decShare > 0 ? ` Uplift brüt kârın yüzde ${num(r.decShare * 100, 1)} kadarını aldı.` : '';
-          return `${gap} DEC kazanıyor.${taken}`;
+          const taken = r.decShare > 0 ? api.t('c33', { p0: num(r.decShare * 100, 1) }) : '';
+          return api.t('c35', { p0: gap, p1: taken });
         }
-        if (r.decBlocked) return `${gap} DEC sütunu kâr gösteriyor, ama bu pozisyon açılamaz.`;
-        return `${gap} Fark bandın içinde kaldığı için iki taraf da kazanmıyor.`;
+        if (r.decBlocked) return api.t('c36', { p0: gap });
+        return api.t('c37', { p0: gap });
       });
 
       api.text((v, r) => (r.decCapped
-        ? `Gün öncesi LMP, PJM'in sanal teklif fiyat sınırı olan ${num(VIRTUAL_PRICE_LIMIT, 0)} $/MWh üstünde. DEC en fazla bu fiyattan verilebildiği için bu saatte temizlenmez. DEC sütunu yalnız aritmetiği gösterir.`
+        ? api.t('c38', { p0: num(VIRTUAL_PRICE_LIMIT, 0) })
         : ''));
 
       api.chart((v, r) => {
@@ -224,20 +326,20 @@
         return {
           type: 'line',
           title: hasBand
-            ? 'RT kapanışına göre net kâr, $. İki çizgi sıfırın altında kesişir, aradaki boşluk banttır'
-            : 'RT kapanışına göre net kâr, $',
-          x: { label: 'RT kapanış, $/MWh', format: (x) => num(x, 2) },
+            ? api.t('c39')
+            : api.t('c40'),
+          x: { label: api.t('c41'), format: (x) => num(x, 2) },
           y: { format: (value) => num(value, 2) },
           series: [
-            { name: 'INC, DA’da sat', points: points.map((x) => [x, payoff.inc(v.q, v.lmpDa, x, r.uInc)]) },
-            { name: 'DEC, DA’da al', points: points.map((x) => [x, payoff.dec(v.q, v.lmpDa, x, r.uDec)]) },
+            { name: api.t('c42'), points: points.map((x) => [x, payoff.inc(v.q, v.lmpDa, x, r.uInc)]) },
+            { name: api.t('c43'), points: points.map((x) => [x, payoff.dec(v.q, v.lmpDa, x, r.uDec)]) },
           ],
           marker: r.rtClose,
         };
       });
 
-      api.note('Uplift ortalaması günlük oranların basit ortalamasıdır. LOC oranı 2026 ilk yarıda 31,756 $/MWh ile zirve yaptı, tipik gün muhtemelen çok daha düşüktür. Oran işlemden sonra hesaplanır, teklif anında bilinmez.');
-      api.note('Aynı lokasyondaki sapmalar netleşir, gerçek ödeme bu hesaptan düşük olabilir. PJM idari ücretleri dahil değildir. Ortalaması 0,002 $/MWh olan Dispatch Differential LOC oranı da dahil değildir, çünkü IMM Table 4-14 bu oranı kimin ödediğini listelemiyor.');
+      api.note(api.t('c44'));
+      api.note(api.t('c45'));
     },
   });
 })();

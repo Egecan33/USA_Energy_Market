@@ -64,6 +64,7 @@
       width,
       height: bottom + AXIS_BAND,
       tabindex: '0',
+      'data-focus-key': state.focusKey ? `${state.focusKey}:svg` : null,
       role: 'img',
       'aria-label': KB.t('chart.keyboard', { title: spec.title }),
     });
@@ -200,7 +201,7 @@
     const stride = Math.max(1, Math.ceil(xs.length / 12));
     const rows = xs.map((value, i) => ({ value, i })).filter((row) => row.i % stride === 0);
     const details = h('details', { class: 'chart__table' },
-      h('summary', null, KB.t('chart.table')),
+      h('summary', { 'data-focus-key': state.focusKey ? `${state.focusKey}:table` : null }, KB.t('chart.table')),
       h('div', { class: 'table-wrap' },
         h('table', { class: 'data-table' },
           h('thead', null, h('tr', null,
@@ -239,14 +240,27 @@
     );
   }
 
+  function save(host, state) {
+    const details = host.querySelector('.chart__table');
+    if (details) state.tableOpen = details.open;
+  }
+
   KB.chart = {
+    save,
     draw(host, spec, state = {}) {
+      // A resize can redraw immediately after the router restores language focus.
+      // Reuse its semantic resolver so replacing the chart cannot strand that focus.
+      const active = document.activeElement;
+      const restoreFocus = active && host.contains(active) && KB.captureFocus
+        ? KB.captureFocus(active) : null;
+      save(host, state);
       if (!spec) {
         host.replaceChildren();
         return;
       }
       if (spec.type === 'bar') barChart(host, spec);
       else lineChart(host, spec, state);
+      if (restoreFocus) restoreFocus();
     },
   };
 })();

@@ -14,12 +14,15 @@
 
 tracks:
   - id: gecis
-    title: "ABD piyasasına giriş"
-    summary: "Kurumları, yedi piyasayı, para akışını ve bir piyasa gününü baştan kurar."
+    title_tr: "ABD piyasasına giriş"
+    title: "Entering US power markets"
+    summary_tr: "Kurumları, yedi piyasayı, para akışını ve bir piyasa gününü baştan kurar."
+    summary: "Start with the institutions, seven organized markets, money flows and a market day."
     hue: 1
     lessons:
       - id: kurumlar
-        title: "Kim ne yapar: FERC, NERC, RTO ve eyaletler"
+        title_tr: "Kim ne yapar: FERC, NERC, RTO ve eyaletler"
+        title: "Who does what: FERC, NERC, RTOs and states"
         minutes: 20
         labs: []
         notes:
@@ -30,7 +33,8 @@ tracks:
           - "wholesale-design.md > Independent market monitors"
           - "02-ercot-spp.md > ERCOT sits largely outside FERC: what does that mean for its data rules?"
       - id: piyasa-haritasi
-        title: "Yedi piyasa ve RTO dışındaki bölgeler"
+        title_tr: "Yedi piyasa ve RTO dışındaki bölgeler"
+        title: "Seven organized markets and the regions outside them"
         minutes: 20
         labs: []
         notes:
@@ -42,7 +46,8 @@ tracks:
           - "03-caiso-west.md > What is available for the non-market West: BPA, WECC, and bilateral hubs such as Mid-C and Palo Verde?"
           - "04-nyiso-isone-southeast.md > What exists in the Southeast and other non-RTO regions"
       - id: para-akisi
-        title: "Kim kime öder: enerji, kapasite, iletim, uplift"
+        title_tr: "Kim kime öder: enerji, kapasite, iletim, uplift"
+        title: "Who pays whom: energy, capacity, transmission and uplift"
         minutes: 15
         labs: []
         notes:
@@ -53,7 +58,8 @@ tracks:
           - "regional-markets.md > Who pays whom: the money flow"
           - "grid-fundamentals.md > Who pays whom: PJM as the worked ledger (H1 2026 against H1 2025)"
       - id: piyasa-takvimi
-        title: "Bir piyasa günü: day-ahead'den beş dakikalık dağıtıma"
+        title_tr: "Bir piyasa günü: day-ahead'den beş dakikalık dağıtıma"
+        title: "A market day: from day-ahead to five-minute dispatch"
         minutes: 20
         labs: []
         notes:
@@ -63,7 +69,8 @@ tracks:
           - "01-pjm-miso.md > MISO daily cycle"
           - "Wholesale Power Market Design Field Guide.md > The daily sequence in PJM"
       - id: nodal-tek-fiyat
-        title: "Neden düğümsel fiyat: iki baralı ilk örnek"
+        title_tr: "Neden düğümsel fiyat: iki baralı ilk örnek"
+        title: "Why nodal pricing: a first two-bus example"
         minutes: 15
         labs: []
         notes:
@@ -73,12 +80,15 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 19. The same case under single-zone clearing with redispatch"
 
   - id: fiyat
-    title: "Fiyat nasıl oluşur"
-    summary: "SCUC, SCED ve LMP'yi adım adım kurar, hub, teklif tavanı ve piyasa gücü kurallarını işler."
+    title_tr: "Fiyat nasıl oluşur"
+    title: "How prices form"
+    summary_tr: "SCUC, SCED ve LMP'yi adım adım kurar, hub, teklif tavanı ve piyasa gücü kurallarını işler."
+    summary: "Build SCUC, SCED and LMP step by step, then examine hubs, offer caps and market-power rules."
     hue: 2
     lessons:
       - id: scuc-sced
-        title: "SCUC ve SCED: ünite kararı ve dağıtım"
+        title_tr: "SCUC ve SCED: ünite kararı ve dağıtım"
+        title: "SCUC and SCED: commitment and dispatch"
         minutes: 30
         labs: []
         notes:
@@ -87,7 +97,8 @@ tracks:
           - "10-calc-clearing-lmp.md > What changed in 2025 and 2026?"
           - "grid-fundamentals.md > Unit commitment, dispatch and price formation"
       - id: lmp-bilesenleri
-        title: "LMP'nin üç bileşeni"
+        title_tr: "LMP'nin üç bileşeni"
+        title: "The three components of LMP"
         minutes: 25
         labs: [lmp-3bara]
         notes:
@@ -99,14 +110,16 @@ tracks:
           - "04-nyiso-isone-southeast.md > 1. LBMP, NYISO"
           - "04-nyiso-isone-southeast.md > 2. LMP, ISO-NE"
       - id: marjinal-kayip
-        title: "Marjinal kayıp ve kayıp bileşeni"
+        title_tr: "Marjinal kayıp ve kayıp bileşeni"
+        title: "Marginal losses and the loss component"
         minutes: 20
         labs: []
         notes:
           - "10-calc-clearing-lmp.md > Calculation 4. Marginal losses and the loss surplus"
           - "11-calc-settlement-uplift.md > Calculation 5.3: marginal loss surplus"
       - id: hub-bolge-fiyati
-        title: "Hub, bölge ve saatlik fiyat"
+        title_tr: "Hub, bölge ve saatlik fiyat"
+        title: "Hub, zonal and hourly prices"
         minutes: 25
         labs: []
         notes:
@@ -122,7 +135,8 @@ tracks:
           - "04-nyiso-isone-southeast.md > 4. Real-time hourly from 5-minute prices"
           - "04-nyiso-isone-southeast.md > 5. Zonal price, ISO-NE"
       - id: pricing-run
-        title: "Dispatch run, pricing run ve fast-start"
+        title_tr: "Dispatch run, pricing run ve fast-start"
+        title: "Dispatch runs, pricing runs and fast-start pricing"
         minutes: 30
         labs: [fast-start]
         notes:
@@ -131,7 +145,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Calculation 4.2: PJM lost opportunity cost and fast-start pricing"
           - "wholesale-design.md > 5. Fast-start and extended pricing"
       - id: teklif-siniri-negatif
-        title: "Teklif tavanı, teklif tabanı ve negatif LMP"
+        title_tr: "Teklif tavanı, teklif tabanı ve negatif LMP"
+        title: "Offer caps, floors and negative LMP"
         minutes: 25
         labs: [lmp-3bara]
         notes:
@@ -139,7 +154,8 @@ tracks:
           - "10-calc-clearing-lmp.md > Calculation 18. Negative LMP"
           - "wholesale-design.md > Offer caps"
       - id: piyasa-gucu
-        title: "Maliyet bazlı teklif ve piyasa gücü testleri"
+        title_tr: "Maliyet bazlı teklif ve piyasa gücü testleri"
+        title: "Cost-based offers and market-power tests"
         minutes: 30
         labs: []
         notes:
@@ -150,12 +166,15 @@ tracks:
           - "wholesale-design.md > Market power mitigation"
 
   - id: uzlasma
-    title: "Uzlaştırma ve uplift"
-    summary: "Day-ahead ve real-time hesabını, sapma bedellerini, uplift'i ve artan paranın gittiği yeri hesaplatır."
+    title_tr: "Uzlaştırma ve uplift"
+    title: "Settlement and uplift"
+    summary_tr: "Day-ahead ve real-time hesabını, sapma bedellerini, uplift'i ve artan paranın gittiği yeri hesaplatır."
+    summary: "Calculate day-ahead and real-time settlement, deviations, uplift and the remaining balances."
     hue: 3
     lessons:
       - id: iki-asamali-uzlasma
-        title: "İki aşamalı uzlaştırma: üretici ve yük"
+        title_tr: "İki aşamalı uzlaştırma: üretici ve yük"
+        title: "Two-settlement accounting for generators and load"
         minutes: 25
         labs: [iki-uzlastirma]
         notes:
@@ -167,7 +186,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation"
           - "11-calc-settlement-uplift.md > Code and output for Question 7"
       - id: uzlasma-araligi
-        title: "Beş dakika, on beş dakika ve WEIM katmanları"
+        title_tr: "Beş dakika, on beş dakika ve WEIM katmanları"
+        title: "Five minutes, fifteen minutes and WEIM settlement layers"
         minutes: 20
         labs: []
         notes:
@@ -179,7 +199,8 @@ tracks:
           - "03-caiso-west.md > 3. WEIM generator: FMM, RTD and uninstructed imbalance"
           - "03-caiso-west.md > 4. WEIM load"
       - id: talimat-sapmasi
-        title: "Talimata uymamanın bedeli"
+        title_tr: "Talimata uymamanın bedeli"
+        title: "The cost of failing to follow dispatch"
         minutes: 30
         labs: []
         notes:
@@ -193,7 +214,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 3"
           - "02-ercot-spp.md > 6. SPP deviation and uplift"
       - id: uplift-mantigi
-        title: "Uplift neden var: make-whole ve PJM operating reserve"
+        title_tr: "Uplift neden var: make-whole ve PJM operating reserve"
+        title: "Why uplift exists: make-whole and PJM operating reserves"
         minutes: 30
         labs: [uplift-makewhole]
         notes:
@@ -203,7 +225,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
           - "wholesale-design.md > Uplift"
       - id: uplift-isolar
-        title: "Her ISO'da uplift: RSG, NCPC, BPCG, DAMAP, RUC"
+        title_tr: "Her ISO'da uplift: RSG, NCPC, BPCG, DAMAP, RUC"
+        title: "Uplift across ISOs: RSG, NCPC, BPCG, DAMAP and RUC"
         minutes: 30
         labs: [uplift-makewhole]
         notes:
@@ -216,7 +239,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
           - "04-nyiso-isone-southeast.md > 9. NCPC and BPCG"
       - id: kayip-firsat
-        title: "Kayıp fırsat maliyeti kredisi"
+        title_tr: "Kayıp fırsat maliyeti kredisi"
+        title: "Lost opportunity cost credits"
         minutes: 15
         labs: [fast-start]
         notes:
@@ -224,7 +248,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Calculation 4.2: PJM lost opportunity cost and fast-start pricing"
           - "11-calc-settlement-uplift.md > Code and output for Question 4"
       - id: artik-paralar
-        title: "Artan para nereye gider: rant, kayıp fazlası, nötrlük"
+        title_tr: "Artan para nereye gider: rant, kayıp fazlası, nötrlük"
+        title: "Where the surplus goes: congestion, losses and neutrality"
         minutes: 30
         labs: []
         notes:
@@ -235,7 +260,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Code and output for Question 5"
           - "10-calc-clearing-lmp.md > Calculation 5. Congestion surplus and two-settlement dollars"
       - id: uzlasma-takvimi
-        title: "Uzlaştırma takvimi: ilk fatura, düzeltme, yeniden hesap"
+        title_tr: "Uzlaştırma takvimi: ilk fatura, düzeltme, yeniden hesap"
+        title: "Settlement calendars: initial bills, corrections and resettlement"
         minutes: 15
         labs: []
         notes:
@@ -246,12 +272,15 @@ tracks:
           - "06-aggregators.md > Price corrections, resettlement and versions"
 
   - id: rezerv
-    title: "Rezerv ve kıtlık fiyatlaması"
-    summary: "Rezervin LMP'ye nasıl girdiğini, kıtlıkta fiyatın neden sıçradığını ve regülasyonun nasıl ödendiğini gösterir."
+    title_tr: "Rezerv ve kıtlık fiyatlaması"
+    title: "Reserves and scarcity pricing"
+    summary_tr: "Rezervin LMP'ye nasıl girdiğini, kıtlıkta fiyatın neden sıçradığını ve regülasyonun nasıl ödendiğini gösterir."
+    summary: "See how reserves affect LMP, why prices rise in scarcity and how regulation is paid."
     hue: 4
     lessons:
       - id: ortak-optimizasyon
-        title: "Ortak optimizasyon: rezerv fiyatı LMP'ye nasıl girer"
+        title_tr: "Ortak optimizasyon: rezerv fiyatı LMP'ye nasıl girer"
+        title: "Co-optimization: how reserves enter LMP"
         minutes: 30
         labs: [rezerv-kitlik]
         notes:
@@ -261,7 +290,8 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Code"
           - "wholesale-design.md > Ancillary services and co-optimization"
       - id: ercot-kitlik
-        title: "ERCOT: ORDC'den ASDC'ye"
+        title_tr: "ERCOT: ORDC'den ASDC'ye"
+        title: "ERCOT: from ORDC to ASDC"
         minutes: 30
         labs: []
         notes:
@@ -272,7 +302,8 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Code"
           - "wholesale-design.md > Current status: ERCOT after RTC+B"
       - id: ceza-faktorleri
-        title: "PJM ve ISO-NE: ceza faktörleri ve kıtlık LMP'si"
+        title_tr: "PJM ve ISO-NE: ceza faktörleri ve kıtlık LMP'si"
+        title: "PJM and ISO-NE: penalty factors and scarcity LMP"
         minutes: 25
         labs: [rezerv-kitlik]
         notes:
@@ -284,7 +315,8 @@ tracks:
           - "04-nyiso-isone-southeast.md > 7. Reserve pricing"
           - "04-nyiso-isone-southeast.md > 8. Day-ahead ancillary options, ISO-NE"
       - id: rezerv-egrileri
-        title: "MISO, NYISO, SPP: rezerv talep eğrileri"
+        title_tr: "MISO, NYISO, SPP: rezerv talep eğrileri"
+        title: "MISO, NYISO and SPP reserve demand curves"
         minutes: 25
         labs: []
         notes:
@@ -296,7 +328,8 @@ tracks:
           - "02-ercot-spp.md > 3. SPP operating reserve prices"
           - "02-ercot-spp.md > 4. SPP scarcity pricing"
       - id: regulasyon-pjm
-        title: "Regülasyon ödemesi: Order 755 ve PJM"
+        title_tr: "Regülasyon ödemesi: Order 755 ve PJM"
+        title: "Regulation payments: Order 755 and PJM"
         minutes: 30
         labs: []
         notes:
@@ -305,7 +338,8 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 4.3: the PJM redesign"
           - "12-calc-reserves-scarcity-as.md > Code"
       - id: regulasyon-diger
-        title: "NYISO, MISO ve SPP'de regülasyon"
+        title_tr: "NYISO, MISO ve SPP'de regülasyon"
+        title: "Regulation in NYISO, MISO and SPP"
         minutes: 20
         labs: []
         notes:
@@ -313,7 +347,8 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 4.5: MISO regulation and mileage"
           - "12-calc-reserves-scarcity-as.md > Calculation 4.6: SPP mileage"
       - id: talep-tarafi
-        title: "Talep tarafı: Order 745 ve net fayda testi"
+        title_tr: "Talep tarafı: Order 745 ve net fayda testi"
+        title: "Demand response: Order 745 and the net benefits test"
         minutes: 20
         labs: []
         notes:
@@ -322,12 +357,15 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 5.3: paying and allocating demand response"
 
   - id: kapasite
-    title: "Kapasite ve kaynak yeterliliği"
-    summary: "1-in-10 hedefinden kapasite fiyatına ve karşılığında gelen performans yükümlülüğüne kadar her sayıyı hesaplatır."
+    title_tr: "Kapasite ve kaynak yeterliliği"
+    title: "Capacity and resource adequacy"
+    summary_tr: "1-in-10 hedefinden kapasite fiyatına ve karşılığında gelen performans yükümlülüğüne kadar her sayıyı hesaplatır."
+    summary: "Work from the one-in-ten reliability target to capacity prices and performance obligations."
     hue: 5
     lessons:
       - id: lole-elcc
-        title: "LOLE, EUE ve ELCC: bir MW kaç MW sayılır"
+        title_tr: "LOLE, EUE ve ELCC: bir MW kaç MW sayılır"
+        title: "LOLE, EUE and ELCC: how much capacity does a megawatt count for?"
         minutes: 30
         labs: []
         notes:
@@ -336,7 +374,8 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 1.4: ICAP to Accredited UCAP"
           - "13-calc-capacity-adequacy.md > Code and output: ELCC"
       - id: rpm-talep-egrisi
-        title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
+        title_tr: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
+        title: "The RPM demand curve: requirements, Net CONE and VRR"
         minutes: 30
         labs: [vrr-egrisi]
         notes:
@@ -345,7 +384,8 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 1.3: The VRR curve and the collar"
           - "13-calc-capacity-adequacy.md > Code and output: PJM"
       - id: rpm-muzayede
-        title: "RPM müzayedesi: teklif tavanı, takas, yükün faturası"
+        title_tr: "RPM müzayedesi: teklif tavanı, takas, yükün faturası"
+        title: "RPM auctions: offer caps, clearing and the load bill"
         minutes: 30
         labs: []
         notes:
@@ -358,7 +398,8 @@ tracks:
           - "regional-markets.md > Worked numeric example 1: What $325/MW-day means on a bill"
           - "regional-markets.md > Worked numeric example 3: PJM's backstop as a contract for differences"
       - id: performans-cezalari
-        title: "Kıtlık anının hesabı: PAI ve Pay-for-Performance"
+        title_tr: "Kıtlık anının hesabı: PAI ve Pay-for-Performance"
+        title: "Scarcity performance: PAI and Pay-for-Performance"
         minutes: 25
         labs: [pai-ceza]
         notes:
@@ -367,7 +408,8 @@ tracks:
           - "12-calc-reserves-scarcity-as.md > Calculation 2.4: ISO-NE reserve constraint penalty factors, capacity performance and DASI"
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
       - id: miso-pra
-        title: "MISO: mevsimsel müzayede ve RBDC"
+        title_tr: "MISO: mevsimsel müzayede ve RBDC"
+        title: "MISO seasonal capacity auctions and RBDC"
         minutes: 25
         labs: []
         notes:
@@ -377,7 +419,8 @@ tracks:
           - "13-calc-capacity-adequacy.md > Calculation 3.3: Capacity Deficiency Charge and RBDC Opt-Out"
           - "13-calc-capacity-adequacy.md > Code and output: other markets"
       - id: nyiso-isone-kapasite
-        title: "NYISO ICAP eğrisi ve ISO-NE'nin yeni müzayedesi"
+        title_tr: "NYISO ICAP eğrisi ve ISO-NE'nin yeni müzayedesi"
+        title: "NYISO ICAP curves and the new ISO-NE auction"
         minutes: 25
         labs: []
         notes:
@@ -389,7 +432,8 @@ tracks:
           - "04-nyiso-isone-southeast.md > 10. Capacity, ISO-NE"
           - "04-nyiso-isone-southeast.md > 11. Capacity, NYISO"
       - id: muzayedesiz-yeterlilik
-        title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
+        title_tr: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
+        title: "Adequacy without auctions: ERCOT, California and SPP"
         minutes: 25
         labs: []
         notes:
@@ -404,12 +448,15 @@ tracks:
           - "02-ercot-spp.md > 7. ERCOT offer caps and peaker net margin"
 
   - id: ftr
-    title: "FTR, sanal işlemler ve riskten korunma"
-    summary: "Konum riskini, day-ahead ile real-time arasındaki pozisyonu ve vadeli araçları fiyatlar."
+    title_tr: "FTR, sanal işlemler ve riskten korunma"
+    title: "FTRs, virtual trading and hedging"
+    summary_tr: "Konum riskini, day-ahead ile real-time arasındaki pozisyonu ve vadeli araçları fiyatlar."
+    summary: "Price location risk, day-ahead versus real-time positions and forward contracts."
     hue: 6
     lessons:
       - id: ftr-temelleri
-        title: "FTR: tıkanıklık farkı üzerine sözleşme"
+        title_tr: "FTR: tıkanıklık farkı üzerine sözleşme"
+        title: "FTRs: contracts on congestion price differences"
         minutes: 25
         labs: [ftr-getirisi]
         notes:
@@ -419,7 +466,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
           - "wholesale-design.md > Congestion rights"
       - id: sft-muzayede
-        title: "Fizibilite testi, FTR müzayedesi, gelir yeterliliği"
+        title_tr: "Fizibilite testi, FTR müzayedesi, gelir yeterliliği"
+        title: "Simultaneous feasibility, FTR auctions and revenue adequacy"
         minutes: 30
         labs: []
         notes:
@@ -428,7 +476,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > 7. Revenue adequacy"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
       - id: arr-fonlama
-        title: "ARR ve eksik fonlama: açığı kim taşır"
+        title_tr: "ARR ve eksik fonlama: açığı kim taşır"
+        title: "ARRs and underfunding: who bears the shortfall?"
         minutes: 30
         labs: [ftr-getirisi]
         notes:
@@ -439,7 +488,8 @@ tracks:
           - "11-calc-settlement-uplift.md > Calculation 5.1: congestion rent and FTR funding"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
       - id: sanal-islemler
-        title: "Sanal teklifler: INC, DEC, UTC"
+        title_tr: "Sanal teklifler: INC, DEC, UTC"
+        title: "Virtual bids: INC, DEC and UTC"
         minutes: 30
         labs: [sanal-teklif]
         notes:
@@ -451,7 +501,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 2"
           - "11-calc-settlement-uplift.md > Code and output for Question 1"
       - id: teminat-kurallari
-        title: "Teminat ve müsadere kuralları"
+        title_tr: "Teminat ve müsadere kuralları"
+        title: "Collateral and forfeiture rules"
         minutes: 25
         labs: []
         notes:
@@ -461,14 +512,16 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 1"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 2"
       - id: baz-riski
-        title: "Hub'dan düğüme baz riski"
+        title_tr: "Hub'dan düğüme baz riski"
+        title: "Hub-to-node basis risk"
         minutes: 15
         labs: []
         notes:
           - "14-calc-ftr-virtuals-hedging.md > 15. Hub-to-node basis"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
       - id: vadeli-urunler
-        title: "Vadeli ürünler: 5x16, aylık future, opsiyon"
+        title_tr: "Vadeli ürünler: 5x16, aylık future, opsiyon"
+        title: "Forward products: 5x16, monthly futures and options"
         minutes: 30
         labs: []
         notes:
@@ -478,7 +531,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > What changed in 2025 and 2026 for forwards"
           - "14-calc-ftr-virtuals-hedging.md > Code for question 4"
       - id: ppa
-        title: "PPA ve sanal PPA: baz, şekil, hacim"
+        title_tr: "PPA ve sanal PPA: baz, şekil, hacim"
+        title: "PPAs and virtual PPAs: basis, shape and volume"
         minutes: 30
         labs: [ppa-sekil]
         notes:
@@ -489,12 +543,15 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 5"
 
   - id: tarife
-    title: "Tarife, perakende ve politika"
-    summary: "Düzenlenen gelirden faturaya, vergi kredisinden karbon fiyatına kadar piyasa dışı kalemleri hesaplatır."
+    title_tr: "Tarife, perakende ve politika"
+    title: "Rates, retail and policy"
+    summary_tr: "Düzenlenen gelirden faturaya, vergi kredisinden karbon fiyatına kadar piyasa dışı kalemleri hesaplatır."
+    summary: "Calculate regulated revenue, retail bills, tax credits and carbon costs."
     hue: 7
     lessons:
       - id: gelir-gereksinimi
-        title: "Gelir gereksinimi: rate base'den kWh fiyatına"
+        title_tr: "Gelir gereksinimi: rate base'den kWh fiyatına"
+        title: "Revenue requirements: from rate base to the price per kWh"
         minutes: 30
         labs: [gelir-hesabi]
         notes:
@@ -505,7 +562,8 @@ tracks:
           - "regulation-institutions.md > State cost-of-service ratemaking, step by step"
           - "regulation-institutions.md > Worked example B: a revenue requirement"
       - id: iletim-bedeli
-        title: "Formül tarifesi ve iletim bedeli"
+        title_tr: "Formül tarifesi ve iletim bedeli"
+        title: "Formula rates and transmission charges"
         minutes: 30
         labs: []
         notes:
@@ -515,7 +573,8 @@ tracks:
           - "15-calc-utility-retail-policy.md > How is a utility revenue requirement built, and how does it become a rate per kWh? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > How are transmission charges computed? > Code and output for this question **[L]**"
       - id: zirve-bedelleri
-        title: "Zirve saatleri: 4CP, 12CP ve kapasite bileti"
+        title_tr: "Zirve saatleri: 4CP, 12CP ve kapasite bileti"
+        title: "Coincident peaks: 4CP, 12CP and capacity tags"
         minutes: 25
         labs: [zirve-yuku]
         notes:
@@ -523,7 +582,8 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 7: PJM peak load contribution and the capacity charge"
           - "15-calc-utility-retail-policy.md > How are transmission charges computed? > Code and output for this question **[L]**"
       - id: perakende-fatura
-        title: "ABD faturası satır satır"
+        title_tr: "ABD faturası satır satır"
+        title: "A US retail bill, line by line"
         minutes: 25
         labs: []
         notes:
@@ -531,14 +591,16 @@ tracks:
           - "15-calc-utility-retail-policy.md > Calculation 10: vertically integrated bill"
           - "15-calc-utility-retail-policy.md > What is inside a retail bill, and how do net metering and net billing work? > Code and output for this question **[L]**"
       - id: net-metering
-        title: "Net metering ve net billing"
+        title_tr: "Net metering ve net billing"
+        title: "Net metering and net billing"
         minutes: 20
         labs: []
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 11: net metering and net billing"
           - "15-calc-utility-retail-policy.md > What is inside a retail bill, and how do net metering and net billing work? > Code and output for this question **[L]**"
       - id: vergi-kredileri
-        title: "Vergi kredileri: 45Y, 48E, 45X ve yabancı varlık testi"
+        title_tr: "Vergi kredileri: 45Y, 48E, 45X ve yabancı varlık testi"
+        title: "Tax credits: 45Y, 48E, 45X and the foreign-entity test"
         minutes: 30
         labs: []
         notes:
@@ -549,14 +611,16 @@ tracks:
           - "15-calc-utility-retail-policy.md > How do the federal tax credits work after the 2025 budget law, and how is LCOE computed with and without them? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > What changed in 2025 and 2026"
       - id: lcoe
-        title: "LCOE: kredili ve kredisiz"
+        title_tr: "LCOE: kredili ve kredisiz"
+        title: "LCOE with and without tax credits"
         minutes: 25
         labs: []
         notes:
           - "15-calc-utility-retail-policy.md > Calculation 16: LCOE with and without credits"
           - "15-calc-utility-retail-policy.md > How do the federal tax credits work after the 2025 budget law, and how is LCOE computed with and without them? > Code and output for this question **[L]**"
       - id: karbon-fiyati
-        title: "Karbon fiyatı teklife nasıl girer: RGGI ve Kaliforniya"
+        title_tr: "Karbon fiyatı teklife nasıl girer: RGGI ve Kaliforniya"
+        title: "How carbon costs enter offers: RGGI and California"
         minutes: 20
         labs: []
         notes:
@@ -565,7 +629,8 @@ tracks:
           - "15-calc-utility-retail-policy.md > How do RECs, RPS, RGGI, California cap-and-invest, LCFS and RINs enter power and fuel prices? > Code and output for this question **[L]**"
           - "15-calc-utility-retail-policy.md > Live fetch log, 2026-11-01 **[L]**"
       - id: rec-rps-yakit
-        title: "REC, RPS, LCFS ve RIN"
+        title_tr: "REC, RPS, LCFS ve RIN"
+        title: "RECs, RPS, LCFS and RINs"
         minutes: 25
         labs: []
         notes:
@@ -574,12 +639,15 @@ tracks:
           - "15-calc-utility-retail-policy.md > How do RECs, RPS, RGGI, California cap-and-invest, LCFS and RINs enter power and fuel prices? > Code and output for this question **[L]**"
 
   - id: gaz
-    title: "Gaz ve yakıt"
-    summary: "Gaz günü, Henry Hub, boru hattı, depolama ve spark spread üzerinden yakıtın LMP'ye giden yolunu izler."
+    title_tr: "Gaz ve yakıt"
+    title: "Natural gas and fuel"
+    summary_tr: "Gaz günü, Henry Hub, boru hattı, depolama ve spark spread üzerinden yakıtın LMP'ye giden yolunu izler."
+    summary: "Follow the gas day, Henry Hub, pipelines, storage and spark spreads through to power prices."
     hue: 8
     lessons:
       - id: gaz-gunu
-        title: "Gaz günü ve nominasyon: elektrik günüyle çakışma"
+        title_tr: "Gaz günü ve nominasyon: elektrik günüyle çakışma"
+        title: "The gas day and nominations: overlap with the power day"
         minutes: 25
         labs: []
         notes:
@@ -588,7 +656,8 @@ tracks:
           - "16-calc-gas-fuel.md > How does the gas day and nomination cycle work, and how does it collide with the power market day? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How does the gas day and nomination cycle work, and how does it collide with the power market day? > Code for this question"
       - id: henry-hub
-        title: "Henry Hub, Inside FERC ve Gas Daily"
+        title_tr: "Henry Hub, Inside FERC ve Gas Daily"
+        title: "Henry Hub, Inside FERC and Gas Daily"
         minutes: 30
         labs: []
         notes:
@@ -597,7 +666,8 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 2.3: Gas Daily and NGI daily indices"
           - "16-calc-gas-fuel.md > How are Henry Hub futures settled, how does basis work, and how are indices such as Inside FERC and Gas Daily formed? > Code for this question"
       - id: gaz-bazi
-        title: "Gaz bazı, swing ve gerçek 2026 farkları"
+        title_tr: "Gaz bazı, swing ve gerçek 2026 farkları"
+        title: "Gas basis, swing supply and actual 2026 spreads"
         minutes: 25
         labs: []
         notes:
@@ -606,7 +676,8 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 2.6: real next-day basis, 2026 data"
           - "16-calc-gas-fuel.md > How are Henry Hub futures settled, how does basis work, and how are indices such as Inside FERC and Gas Daily formed? > Code for this question"
       - id: boru-hatti
-        title: "Boru hattı faturası: rezervasyon, yakıt, kapasite devri"
+        title_tr: "Boru hattı faturası: rezervasyon, yakıt, kapasite devri"
+        title: "Pipeline bills: reservation, fuel and capacity release"
         minutes: 30
         labs: []
         notes:
@@ -617,7 +688,8 @@ tracks:
           - "16-calc-gas-fuel.md > How are pipeline charges computed: reservation and usage charges, fuel retention and capacity release? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How are pipeline charges computed: reservation and usage charges, fuel retention and capacity release? > Code for this question"
       - id: cash-out
-        title: "Gaz dengesizliği: kademeli cash-out"
+        title_tr: "Gaz dengesizliği: kademeli cash-out"
+        title: "Gas imbalances and tiered cash-out"
         minutes: 30
         labs: []
         notes:
@@ -628,7 +700,8 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 4.6: EPNG's carried thresholds"
           - "16-calc-gas-fuel.md > How do imbalance cash-outs and operational flow order penalties work? > Code for this question"
       - id: ofo-cezalari
-        title: "OFO, kritik gün ve cezanın gittiği yer"
+        title_tr: "OFO, kritik gün ve cezanın gittiği yer"
+        title: "OFOs, critical days and penalty allocation"
         minutes: 20
         labs: []
         notes:
@@ -639,7 +712,8 @@ tracks:
           - "16-calc-gas-fuel.md > Changes in 2025 and 2026, all topics"
           - "16-calc-gas-fuel.md > Live test log [L]"
       - id: gaz-depolama
-        title: "Depolama değeri: intrinsic ve extrinsic"
+        title_tr: "Depolama değeri: intrinsic ve extrinsic"
+        title: "Storage value: intrinsic and extrinsic"
         minutes: 30
         labs: []
         notes:
@@ -650,7 +724,8 @@ tracks:
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Code for this question"
       - id: lng-netback
-        title: "LNG: FOB fiyatı ve netback"
+        title_tr: "LNG: FOB fiyatı ve netback"
+        title: "LNG: FOB prices and netbacks"
         minutes: 20
         labs: []
         notes:
@@ -659,7 +734,8 @@ tracks:
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Changes in 2025 and 2026 affecting this question"
           - "16-calc-gas-fuel.md > How is gas storage valued, intrinsic and extrinsic, and how does an LNG netback work? > Code for this question"
       - id: spark-isi-orani
-        title: "Spark spread ve ısı oranı"
+        title_tr: "Spark spread ve ısı oranı"
+        title: "Spark spreads and heat rates"
         minutes: 25
         labs: [spark-spread]
         notes:
@@ -669,7 +745,8 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
           - "16-calc-gas-fuel.md > How does the marginal heat rate link gas to power prices? Work a real example with numbers. > Code for this question"
       - id: gazdan-lmp-ye
-        title: "Gaz fiyatı LMP'ye nasıl geçer"
+        title_tr: "Gaz fiyatı LMP'ye nasıl geçer"
+        title: "How gas prices flow through to LMP"
         minutes: 25
         labs: []
         notes:
@@ -678,7 +755,8 @@ tracks:
           - "16-calc-gas-fuel.md > Calculation 6.5: when gas stops being marginal: fuel switching and Winter Storm Fern"
           - "16-calc-gas-fuel.md > How does the marginal heat rate link gas to power prices? Work a real example with numbers. > Code for this question"
       - id: tolling
-        title: "Santrali değerlemek: tolling ve spread opsiyonu"
+        title_tr: "Santrali değerlemek: tolling ve spread opsiyonu"
+        title: "Valuing a plant: tolling and spread options"
         minutes: 30
         labs: [spark-spread]
         notes:
@@ -688,12 +766,15 @@ tracks:
           - "14-calc-ftr-virtuals-hedging.md > Code for question 3"
 
   - id: veriye-dokunma
-    title: "Veriye dokunma"
-    summary: "Her operatörden ve federal sistemden veri çeker, sürüm tuzaklarını gösterir, sayıları doğrular."
+    title_tr: "Veriye dokunma"
+    title: "Working with the data"
+    summary_tr: "Her operatörden ve federal sistemden veri çeker, sürüm tuzaklarını gösterir, sayıları doğrular."
+    summary: "Find operator and federal data, handle versions and timestamps, and validate the numbers."
     hue: 9
     lessons:
       - id: veri-haritasi
-        title: "ABD veri haritası: neden tek platform yok"
+        title_tr: "ABD veri haritası: neden tek platform yok"
+        title: "The US data map: why there is no single platform"
         minutes: 20
         labs: []
         notes:
@@ -701,7 +782,8 @@ tracks:
           - "05-federal.md > Access test results, 2026-11-01"
           - "06-aggregators.md > How gridstatus reaches each operator"
       - id: pjm-miso-veri
-        title: "PJM ve MISO'dan veri çekmek"
+        title_tr: "PJM ve MISO'dan veri çekmek"
+        title: "Getting data from PJM and MISO"
         minutes: 25
         labs: []
         notes:
@@ -709,7 +791,8 @@ tracks:
           - "01-pjm-miso.md > Which systems need an account or membership, and what stays closed to the public?"
           - "01-pjm-miso.md > When are offers, bids and unit-level data released, at what lag and masking?"
       - id: ercot-spp-veri
-        title: "ERCOT ve SPP'den veri çekmek"
+        title_tr: "ERCOT ve SPP'den veri çekmek"
+        title: "Getting data from ERCOT and SPP"
         minutes: 25
         labs: []
         notes:
@@ -717,7 +800,8 @@ tracks:
           - "02-ercot-spp.md > ERCOT publishes unit-level data after a lag"
           - "02-ercot-spp.md > ERCOT sits largely outside FERC: what does that mean for its data rules?"
       - id: caiso-bati-veri
-        title: "CAISO, WEIM ve Batı'dan veri çekmek"
+        title_tr: "CAISO, WEIM ve Batı'dan veri çekmek"
+        title: "Getting data from CAISO, WEIM and the West"
         minutes: 20
         labs: []
         notes:
@@ -726,7 +810,8 @@ tracks:
           - "03-caiso-west.md > What are the OASIS API limits and the common failures practitioners hit?"
           - "03-caiso-west.md > What is available for the non-market West: BPA, WECC, and bilateral hubs such as Mid-C and Palo Verde?"
       - id: nyiso-isone-veri
-        title: "NYISO, ISO-NE ve Güneydoğu'dan veri çekmek"
+        title_tr: "NYISO, ISO-NE ve Güneydoğu'dan veri çekmek"
+        title: "Getting data from NYISO, ISO-NE and the Southeast"
         minutes: 25
         labs: []
         notes:
@@ -735,7 +820,8 @@ tracks:
           - "04-nyiso-isone-southeast.md > What exists in the Southeast and other non-RTO regions"
           - "04-nyiso-isone-southeast.md > When are offers and bids released in NYISO and ISO-NE, at what lag and masking?"
       - id: federal-veri
-        title: "EIA, FERC, EPA: federal veri katmanı"
+        title_tr: "EIA, FERC, EPA: federal veri katmanı"
+        title: "EIA, FERC and EPA: the federal data layer"
         minutes: 25
         labs: []
         notes:
@@ -748,7 +834,8 @@ tracks:
           - "05-federal.md > Free against paid"
           - "05-federal.md > What is the status of these sources after the 2025 budget and staffing changes?"
       - id: gridstatus
-        title: "gridstatus: operatörleri tek istemciyle okumak"
+        title_tr: "gridstatus: operatörleri tek istemciyle okumak"
+        title: "gridstatus: one client for multiple operators"
         minutes: 20
         labs: []
         notes:
@@ -761,7 +848,8 @@ tracks:
           - "06-aggregators.md > What other open projects matter, and which are maintained as of 2026?"
           - "06-aggregators.md > What do professionals pay for, what does each vendor add, and at what price level?"
       - id: surum-saat-tuzaklari
-        title: "Run, sürüm ve saat tuzakları"
+        title_tr: "Run, sürüm ve saat tuzakları"
+        title: "Runs, versions and timestamp traps"
         minutes: 20
         labs: []
         notes:
@@ -771,7 +859,8 @@ tracks:
           - "01-pjm-miso.md > How are the datasets produced, and how do they change after first posting?"
           - "03-caiso-west.md > How do the markets create the data: runs, timing, IDs, preliminary and final values, corrections, resettlement and versions?"
       - id: lmp-dogrulama
-        title: "Bir LMP dosyasını kendin doğrula"
+        title_tr: "Bir LMP dosyasını kendin doğrula"
+        title: "Validate an LMP file yourself"
         minutes: 25
         labs: []
         notes:

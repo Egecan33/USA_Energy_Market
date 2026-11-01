@@ -3,6 +3,7 @@
   'use strict';
   window.KB.addMessages({
     en: {
+      'lab.invalidInput': 'Enter a valid number in every input to see the results, or return to the example.',
       'lab.failed': 'Cannot calculate with these inputs: {message}',
       'lab.reset': 'Back to example',
       'lab.changed': 'You changed the inputs; these are no longer the example results.',
@@ -14,6 +15,7 @@
       'chart.table': 'View as table',
     },
     tr: {
+      'lab.invalidInput': 'Sonuçları görmek için her alana geçerli bir sayı girin veya örneğe dönün.',
       'lab.failed': 'Bu girdilerle hesap yapılamadı: {message}',
       'lab.reset': 'Örneğe dön',
       'lab.changed': 'Değerleri değiştirdin, sonuçlar artık örnek değil.',

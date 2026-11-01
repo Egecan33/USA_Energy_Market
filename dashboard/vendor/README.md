@@ -5,6 +5,7 @@ network. Each folder keeps the licence of its package. Nothing else is vendored.
 
 | Package | Version | Licence | Taken from | Files kept |
 |---|---|---|---|---|
+| `fflate` | 0.8.2 | MIT | <https://registry.npmjs.org/fflate/-/fflate-0.8.2.tgz> | `umd/index.js` as `fflate-0.8.2.min.js`, `LICENSE` |
 | `katex` | 0.19.0 | MIT | <https://registry.npmjs.org/katex/-/katex-0.19.0.tgz> | `dist/katex.min.js`, `dist/katex.min.css`, the 20 `dist/fonts/*.woff2` |
 | `@fontsource/barlow` | 5.3.0 | OFL-1.1 | <https://registry.npmjs.org/@fontsource/barlow/-/barlow-5.3.0.tgz> | `files/`, latin and latin-ext, 400, 500 and 600 normal |
 | `@fontsource/barlow-semi-condensed` | 5.3.0 | OFL-1.1 | <https://registry.npmjs.org/@fontsource/barlow-semi-condensed/-/barlow-semi-condensed-5.3.0.tgz> | `files/`, latin and latin-ext, 400, 500 and 600 normal |

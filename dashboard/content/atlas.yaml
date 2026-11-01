@@ -416,218 +416,218 @@ crosswalk:
   - topic: Gün öncesi enerji fiyatı
     eptr: mcp (PTF)
     us:
-      - {system: pjm, name: da_hrl_lmps, note: 'Yakın karşılık: saatlik DA LMP; tek PTF yerine her pnode için energy/congestion/loss bileşenleri vardır.'}
-      - {system: miso, name: DA ex-post LMP, note: 'Yakın karşılık: CPNode, teslimat günü ve EST hour-ending birlikte seçilir.'}
-      - {system: isone, name: Day-Ahead LMP CSV, note: 'Yakın karşılık: Location ID ve saat bazında. Diğer ISO kartlarında DAM/DA LBMP adlarını bul.'}
+      - {system: pjm, name: da_hrl_lmps, name_lang: en, note: 'Yakın karşılık: saatlik DA LMP; tek PTF yerine her pnode için energy/congestion/loss bileşenleri vardır.'}
+      - {system: miso, name: DA ex-post LMP, name_lang: en, note: 'Yakın karşılık: CPNode, teslimat günü ve EST hour-ending birlikte seçilir.'}
+      - {system: isone, name: Day-Ahead LMP CSV, name_lang: en, note: 'Yakın karşılık: Location ID ve saat bazında. Diğer ISO kartlarında DAM/DA LBMP adlarını bul.'}
 
   - topic: Gerçek zamanlı enerji fiyatı
     eptr: smp (SMF)
     us:
-      - {system: pjm, name: RT LMP, note: 'Kısmi karşılık: beş dakikalık dispatch/settlement fiyatı; Türkiye SMF oluşum formülüyle aynı değildir.'}
-      - {system: ercot, name: NP6-788-CD / NP6-905-CD, note: 'SCED LMP yaklaşık beş dakika, Settlement Point Price on beş dakikadır; ikisini eşitleme.'}
-      - {system: caiso, name: FMM / RTD, note: 'On beş ve beş dakikalık ayrı run; endpoint ayrıntıları ikincil kanıtla sınırlı.'}
+      - {system: pjm, name: RT LMP, name_lang: en, note: 'Kısmi karşılık: beş dakikalık dispatch/settlement fiyatı; Türkiye SMF oluşum formülüyle aynı değildir.'}
+      - {system: ercot, name: NP6-788-CD / NP6-905-CD, name_lang: en, note: 'SCED LMP yaklaşık beş dakika, Settlement Point Price on beş dakikadır; ikisini eşitleme.'}
+      - {system: caiso, name: FMM / RTD, name_lang: en, note: 'On beş ve beş dakikalık ayrı run; endpoint ayrıntıları ikincil kanıtla sınırlı.'}
 
   - topic: Ayrı dengesizlik fiyatı ve sapma cezası
     eptr: mcp-smp-imb / KÜPST
     us:
-      - {system: '', name: Doğrudan kamu eşdeğeri bulunmadı, note: 'ABD iki-settlement enerji farkı RT fiyatıyla kapanır; her ISO ayrıca farklı deviation/uplift/performance kuralları kullanır. Bunları tek KÜPST veya pozitif/negatif dengesizlik fiyatı diye birleştirme.'}
+      - {system: '', name: Doğrudan kamu eşdeğeri bulunmadı, name_lang: tr, note: 'ABD iki-settlement enerji farkı RT fiyatıyla kapanır; her ISO ayrıca farklı deviation/uplift/performance kuralları kullanır. Bunları tek KÜPST veya pozitif/negatif dengesizlik fiyatı diye birleştirme.'}
 
   - topic: Sürekli gün içi işlem
     eptr: wap / idm-*
     us:
-      - {system: '', name: Aynı piyasa yapısı bulunmadı, note: 'İncelenen ISO/RTO yayınlarında EPİAŞ GİP gibi sürekli order book bulunmadı; RT dispatch onun fiyat serisi değildir.'}
-      - {system: seem, name: Non-firm energy exchange, note: 'Yalnız rol benzerliği: on beş dakikalık enerji değişimi; kapsamı, ürünleri ve rapor erişimi farklı.'}
+      - {system: '', name: Aynı piyasa yapısı bulunmadı, name_lang: tr, note: 'İncelenen ISO/RTO yayınlarında EPİAŞ GİP gibi sürekli order book bulunmadı; RT dispatch onun fiyat serisi değildir.'}
+      - {system: seem, name: Non-firm energy exchange, name_lang: en, note: 'Yalnız rol benzerliği: on beş dakikalık enerji değişimi; kapsamı, ürünleri ve rapor erişimi farklı.'}
 
   - topic: Teslimat öncesi ünite üretim planı
     eptr: kgup / kgup-v1
     us:
-      - {system: nyiso, name: Özel kaynak schedules, note: 'Kamu eşdeğeri bulunmadı: MST §4.2.5 ünite schedule verisini proprietary sayar; eyalet toplamı ayrı yayımdır.'}
-      - {system: ercot, name: 60_cop_all_updates / DAM awards, note: 'Gecikmeli ve kısmi: COP status ve limit taşır, eldeki spec MW üretim planı taşımaz; D+60 award teslimat öncesi plan değildir.'}
-      - {system: pjm, name: Kamu kapsamı dışındaki unit schedules, note: 'Agrega veri, ünite output veya commitment listesiyle teslimat öncesi KGÜP oluşturulamaz.'}
+      - {system: nyiso, name: Özel kaynak schedules, name_lang: tr, note: 'Kamu eşdeğeri bulunmadı: MST §4.2.5 ünite schedule verisini proprietary sayar; eyalet toplamı ayrı yayımdır.'}
+      - {system: ercot, name: 60_cop_all_updates / DAM awards, name_lang: en, note: 'Gecikmeli ve kısmi: COP status ve limit taşır, eldeki spec MW üretim planı taşımaz; D+60 award teslimat öncesi plan değildir.'}
+      - {system: pjm, name: Kamu kapsamı dışındaki unit schedules, name_lang: tr, note: 'Agrega veri, ünite output veya commitment listesiyle teslimat öncesi KGÜP oluşturulamaz.'}
 
   - topic: Agrega gün öncesi program
     eptr: Toplam KGÜP
     us:
-      - {system: nyiso, name: Statewide DA energy schedule, note: 'Kısmi karşılık: yalnız eyalet toplamı; ünite programına ayrılamaz.'}
-      - {system: caiso, name: ENE_SLRS, note: 'Kısmi karşılık: agrega schedule raporu; sorgu alanları yalnız istemci kodundan biliniyor.'}
+      - {system: nyiso, name: Statewide DA energy schedule, name_lang: en, note: 'Kısmi karşılık: yalnız eyalet toplamı; ünite programına ayrılamaz.'}
+      - {system: caiso, name: ENE_SLRS, name_lang: en, note: 'Kısmi karşılık: agrega schedule raporu; sorgu alanları yalnız istemci kodundan biliniyor.'}
 
   - topic: Güncel talimat veya sonradan dispatch kaydı
     eptr: kudup
     us:
-      - {system: ercot, name: Base Point, note: 'Gecikmeli/kısmi: D+60 SCED kaydı talimattır; KGÜP veya üretim sayacı değildir.'}
-      - {system: '', name: Bütün filoyu kapsayan açık KUDÜP bulunmadı, note: 'Kamu RT fiyatı, özel unit dispatch talimatının yerine geçmez.'}
+      - {system: ercot, name: Base Point, name_lang: en, note: 'Gecikmeli/kısmi: D+60 SCED kaydı talimattır; KGÜP veya üretim sayacı değildir.'}
+      - {system: '', name: Bütün filoyu kapsayan açık KUDÜP bulunmadı, name_lang: tr, note: 'Kamu RT fiyatı, özel unit dispatch talimatının yerine geçmez.'}
 
   - topic: Ünite kullanılabilir kapasitesi
     eptr: eak
     us:
-      - {system: ercot, name: NP1-346-ER / HSL, note: 'Kısmi/gecikmeli: kaynak isimli outage/derate ve D+60 limitler; D-1 bütün filo EAK eşdeğeri değildir.'}
-      - {system: nuclear-status, name: NUC_STATUS CAP / OUT, note: 'Kısmi: günlük isimli nükleer available MW hesaplanabilir; yalnız reaktör kapsamı.'}
-      - {system: caiso, name: Curtailed and Non-Operational Generators, note: 'Kısmi aday: isimli outage raporu; bu araştırmada birincil dosya okunamadı.'}
+      - {system: ercot, name: NP1-346-ER / HSL, name_lang: en, note: 'Kısmi/gecikmeli: kaynak isimli outage/derate ve D+60 limitler; D-1 bütün filo EAK eşdeğeri değildir.'}
+      - {system: nuclear-status, name: NUC_STATUS CAP / OUT, name_lang: en, note: 'Kısmi: günlük isimli nükleer available MW hesaplanabilir; yalnız reaktör kapsamı.'}
+      - {system: caiso, name: Curtailed and Non-Operational Generators, name_lang: en, note: 'Kısmi aday: isimli outage raporu; bu araştırmada birincil dosya okunamadı.'}
 
   - topic: Arıza ve planlı bakım
     eptr: mms
     us:
-      - {system: ercot, name: Resource forced outage / derate, note: 'Gecikmeli kaynak düzeyi; pratik yayın zamanı ile yasal bitiş-sonrası süreyi ayır.'}
-      - {system: pjm, name: Aggregate outage/capacity feeds, note: 'Kısmi: kamu ünite outage listesi kapalı; agregadan unit arızası türetme.'}
-      - {system: nuclear-status, name: Daily nuclear status, note: 'Kısmi: yalnız nükleer; outage nedeni ve ileri bakım planı tam kapsanmaz.'}
+      - {system: ercot, name: Resource forced outage / derate, name_lang: en, note: 'Gecikmeli kaynak düzeyi; pratik yayın zamanı ile yasal bitiş-sonrası süreyi ayır.'}
+      - {system: pjm, name: Aggregate outage/capacity feeds, name_lang: en, note: 'Kısmi: kamu ünite outage listesi kapalı; agregadan unit arızası türetme.'}
+      - {system: nuclear-status, name: Daily nuclear status, name_lang: en, note: 'Kısmi: yalnız nükleer; outage nedeni ve ileri bakım planı tam kapsanmaz.'}
 
   - topic: Yakıt bazında gerçekleşen üretim
     eptr: rt-gen kaynak toplamları
     us:
-      - {system: miso, name: FuelMix, note: 'Yakın operasyon karşılığı: sistem/yakıt toplamı, ünite sayacı değil.'}
-      - {system: isone, name: genfuelmix, note: 'Yakın operasyon karşılığı: yakıt kategorileri ve gözlem zamanı korunur.'}
-      - {system: eia-930, name: Net Generation by Fuel, note: 'Daha geniş BA kapsamı ve saatlik çözünürlük; dosyalama/revizyon gecikmesi ayrı.'}
-      - {system: bpa, name: baltwg.txt, note: 'Piyasa dışı Batı için kısmi: load/wind/thermal/hydro BA toplamları.'}
+      - {system: miso, name: FuelMix, name_lang: en, note: 'Yakın operasyon karşılığı: sistem/yakıt toplamı, ünite sayacı değil.'}
+      - {system: isone, name: genfuelmix, name_lang: en, note: 'Yakın operasyon karşılığı: yakıt kategorileri ve gözlem zamanı korunur.'}
+      - {system: eia-930, name: Net Generation by Fuel, name_lang: en, note: 'Daha geniş BA kapsamı ve saatlik çözünürlük; dosyalama/revizyon gecikmesi ayrı.'}
+      - {system: bpa, name: baltwg.txt, name_lang: en, note: 'Piyasa dışı Batı için kısmi: load/wind/thermal/hydro BA toplamları.'}
 
   - topic: İsimli ünite gerçekleşen üretimi
     eptr: rt-gen / rt-gen-bulk santral ayrıntısı
     us:
-      - {system: ercot, name: Telemetered Net Output, note: 'Gecikmeli kaynak düzeyi: D+60; gerçek zamanlı kamu planı değildir.'}
-      - {system: epa-campd, name: Gross Load, note: 'Kısmi: saatlik ama çeyrek sonrasında; gross, yakıt yakan ünitelerle sınırlı.'}
-      - {system: nuclear-status, name: Reactor status, note: 'Kısmi: günlük nükleer durum/kapasite; gerçekleşen MWh sayacı değildir.'}
+      - {system: ercot, name: Telemetered Net Output, name_lang: en, note: 'Gecikmeli kaynak düzeyi: D+60; gerçek zamanlı kamu planı değildir.'}
+      - {system: epa-campd, name: Gross Load, name_lang: en, note: 'Kısmi: saatlik ama çeyrek sonrasında; gross, yakıt yakan ünitelerle sınırlı.'}
+      - {system: nuclear-status, name: Reactor status, name_lang: en, note: 'Kısmi: günlük nükleer durum/kapasite; gerçekleşen MWh sayacı değildir.'}
 
   - topic: Uzlaştırmaya esas üretim
     eptr: uevm
     us:
-      - {system: ercot, name: Settlement Metered Net Energy, note: 'En yakın gecikmeli aday: kaynak bazında on beş dakika, D+60; dosyanın birimi canlı satırdan doğrulanmadı.'}
-      - {system: eia-plant, name: EIA-923 net generation, note: 'Kısmi: aylık net üretim anketi; settlement sayacı veya aynı kapsam değildir.'}
-      - {system: ferc-eqr, name: ENERGY transactions, note: 'Kısmi: satılan enerji kaydı, üretim sayacı değil; ERCOT kapsam dışı.'}
+      - {system: ercot, name: Settlement Metered Net Energy, name_lang: en, note: 'En yakın gecikmeli aday: kaynak bazında on beş dakika, D+60; dosyanın birimi canlı satırdan doğrulanmadı.'}
+      - {system: eia-plant, name: EIA-923 net generation, name_lang: en, note: 'Kısmi: aylık net üretim anketi; settlement sayacı veya aynı kapsam değildir.'}
+      - {system: ferc-eqr, name: ENERGY transactions, name_lang: en, note: 'Kısmi: satılan enerji kaydı, üretim sayacı değil; ERCOT kapsam dışı.'}
 
   - topic: Gerçekleşen toplam tüketim
     eptr: rt-cons
     us:
-      - {system: eia-930, name: Demand, note: 'Yakın operasyon karşılığı: saatlik BA toplamı; nod/müşteri sayacı değil.'}
-      - {system: pjm, name: inst_load, note: 'Yakın operasyon karşılığı: bölgesel/anlık yük; veri zamanı ile publish time ayrılır.'}
-      - {system: isone, name: fiveminutesystemload, note: 'Yakın operasyon karşılığı: beş dakikalık sistem yükü; aylık metered seriden ayrı.'}
+      - {system: eia-930, name: Demand, name_lang: en, note: 'Yakın operasyon karşılığı: saatlik BA toplamı; nod/müşteri sayacı değil.'}
+      - {system: pjm, name: inst_load, name_lang: en, note: 'Yakın operasyon karşılığı: bölgesel/anlık yük; veri zamanı ile publish time ayrılır.'}
+      - {system: isone, name: fiveminutesystemload, name_lang: en, note: 'Yakın operasyon karşılığı: beş dakikalık sistem yükü; aylık metered seriden ayrı.'}
 
   - topic: Yük tahmini
     eptr: load-plan
     us:
-      - {system: pjm, name: load_frcstd_7_day, note: 'Yakın karşılık: çok ufuklu tahmin; yayın vintajını sakla.'}
-      - {system: ercot, name: NP3-565-CD, note: 'Yakın karşılık adayı: bölgesel yük tahmini; canlı erişim doğrulanmadı.'}
-      - {system: isone, name: reliabilityregionloadforecast, note: 'Yakın karşılık: reliability-region tahmini; işletme zamanı ve forecast issue ayrı.'}
-      - {system: weather, name: NWS / HRRR, note: 'Yalnız model girdisi; hava tahmini operatör load forecast serisinin yerine geçmez.'}
+      - {system: pjm, name: load_frcstd_7_day, name_lang: en, note: 'Yakın karşılık: çok ufuklu tahmin; yayın vintajını sakla.'}
+      - {system: ercot, name: NP3-565-CD, name_lang: en, note: 'Yakın karşılık adayı: bölgesel yük tahmini; canlı erişim doğrulanmadı.'}
+      - {system: isone, name: reliabilityregionloadforecast, name_lang: en, note: 'Yakın karşılık: reliability-region tahmini; işletme zamanı ve forecast issue ayrı.'}
+      - {system: weather, name: NWS / HRRR, name_lang: en, note: 'Yalnız model girdisi; hava tahmini operatör load forecast serisinin yerine geçmez.'}
 
   - topic: Tüketim sayacı ve uzun dönem talep
     eptr: uecm / uzun dönem talep
     us:
-      - {system: ferc-714, name: Hourly planning-area demand, note: 'Kısmi: yıllık yayımlanan saatlik alan verisi; tüketici sayaç noktası yok.'}
-      - {system: pjm, name: hrl_load_metered / Load Report, note: 'Kısmi: zone-level metered yük ile uzun dönem tahmin ayrı ürünlerdir.'}
-      - {system: eia-plant, name: EIA-861, note: 'Kısmi: utility/perakende kapsamı; serbest tüketici veya müşteri UEÇM listesi değildir.'}
+      - {system: ferc-714, name: Hourly planning-area demand, name_lang: en, note: 'Kısmi: yıllık yayımlanan saatlik alan verisi; tüketici sayaç noktası yok.'}
+      - {system: pjm, name: hrl_load_metered / Load Report, name_lang: en, note: 'Kısmi: zone-level metered yük ile uzun dönem tahmin ayrı ürünlerdir.'}
+      - {system: eia-plant, name: EIA-861, name_lang: en, note: 'Kısmi: utility/perakende kapsamı; serbest tüketici veya müşteri UEÇM listesi değildir.'}
 
   - topic: İkili anlaşma hacmi ve fiyatı
     eptr: bi-long / bi-short / bi-euas
     us:
-      - {system: ferc-eqr, name: Contract / transaction disclosures, note: 'Yakın ama gecikmeli: miktarla birlikte satıcı, müşteri ve fiyat da bulunabilir. Çeyreklik; ERCOT hariç. EÜAŞ rolünün bire bir karşılığı yok.'}
+      - {system: ferc-eqr, name: Contract / transaction disclosures, name_lang: en, note: 'Yakın ama gecikmeli: miktarla birlikte satıcı, müşteri ve fiyat da bulunabilir. Çeyreklik; ERCOT hariç. EÜAŞ rolünün bire bir karşılığı yok.'}
 
   - topic: Rüzgâr ve güneş tahmini
     eptr: wind-forecast / RİTM
     us:
-      - {system: miso, name: getwindforecast, note: 'Yakın karşılık: sistem/zone tahmini; her EPTR olasılık bandının karşılığı doğrulanmadı.'}
-      - {system: pjm, name: hourly_wind_power_forecast, note: 'Yakın karşılık: saatlik wind forecast; vintaj ve coğrafyayı eşleştir.'}
-      - {system: ercot, name: NP4-732-CD, note: 'Yakın karşılık adayı; canlı dosya ve güncel şema test edilemedi.'}
+      - {system: miso, name: getwindforecast, name_lang: en, note: 'Yakın karşılık: sistem/zone tahmini; her EPTR olasılık bandının karşılığı doğrulanmadı.'}
+      - {system: pjm, name: hourly_wind_power_forecast, name_lang: en, note: 'Yakın karşılık: saatlik wind forecast; vintaj ve coğrafyayı eşleştir.'}
+      - {system: ercot, name: NP4-732-CD, name_lang: en, note: 'Yakın karşılık adayı; canlı dosya ve güncel şema test edilemedi.'}
 
   - topic: Yenilenebilir destek maliyeti ve lisanssız üretim
     eptr: ren-* / ren-ul-* / YEKDEM
     us:
-      - {system: '', name: Tek merkezî destek havuzu eşdeğeri bulunmadı, note: 'YEKDEM birim maliyeti ABD genelinde tek seri değildir; vergi kredisi, REC ve eyalet desteği ayrı mekanizmalardır.'}
-      - {system: isone, name: Zonal BTM solar estimates, note: 'Yalnız kısmi hacim/tahmin karşılığı; lisanssız destek geliri veya gerçek sayaç toplamı değildir.'}
+      - {system: '', name: Tek merkezî destek havuzu eşdeğeri bulunmadı, name_lang: tr, note: 'YEKDEM birim maliyeti ABD genelinde tek seri değildir; vergi kredisi, REC ve eyalet desteği ayrı mekanizmalardır.'}
+      - {system: isone, name: Zonal BTM solar estimates, name_lang: en, note: 'Yalnız kısmi hacim/tahmin karşılığı; lisanssız destek geliri veya gerçek sayaç toplamı değildir.'}
 
   - topic: Primer frekans hizmeti
     eptr: anc-pfk / anc-pf-qty
     us:
-      - {system: '', name: Aynı fiyatlı PFK ürünü bulunmadı, note: 'Primary frequency response ile spinning reserve aynı hizmet değildir; spinning reserve fiyatını PFK fiyatı diye sunma.'}
-      - {system: pjm, name: Synchronized Reserve, note: 'Yalnız reserve kapasitesi yönünden yaklaşık; teknik yükümlülük ve settlement farklı.'}
+      - {system: '', name: Aynı fiyatlı PFK ürünü bulunmadı, name_lang: tr, note: 'Primary frequency response ile spinning reserve aynı hizmet değildir; spinning reserve fiyatını PFK fiyatı diye sunma.'}
+      - {system: pjm, name: Synchronized Reserve, name_lang: en, note: 'Yalnız reserve kapasitesi yönünden yaklaşık; teknik yükümlülük ve settlement farklı.'}
 
   - topic: Sekonder frekans ve regulation
     eptr: anc-sfk / anc-sf-qty
     us:
-      - {system: pjm, name: Regulation prices / credits, note: 'Yakın hizmet ailesi: capacity, mileage ve performance ayrı; Türk SKB ile tek sayı olarak eşitlenemez.'}
-      - {system: miso, name: Ancillary Services MCP / REGMILEAGEMCP, note: 'DA/RT kapasite ve RT mileage ayrı kayıtlardır.'}
-      - {system: isone, name: fiveminrcp, note: 'Yakın fiyat serisi; özel assignment ve faturanın tamamı kamuya açık değildir.'}
+      - {system: pjm, name: Regulation prices / credits, name_lang: en, note: 'Yakın hizmet ailesi: capacity, mileage ve performance ayrı; Türk SKB ile tek sayı olarak eşitlenemez.'}
+      - {system: miso, name: Ancillary Services MCP / REGMILEAGEMCP, name_lang: en, note: 'DA/RT kapasite ve RT mileage ayrı kayıtlardır.'}
+      - {system: isone, name: fiveminrcp, name_lang: en, note: 'Yakın fiyat serisi; özel assignment ve faturanın tamamı kamuya açık değildir.'}
 
   - topic: Kapasite ödemesi ve yeterlilik
     eptr: Kapasite Mekanizması, EPTR dışı TEİAŞ yayını
     us:
-      - {system: pjm, name: RPM planning parameters / BRA results, note: 'Rol benzerliği: güvenilir UCAP MW ve auction fiyatı; Türk bütçe/top-up formülü değildir. FRR ve posted eğri kapsamı kontrol edilir.'}
-      - {system: miso, name: PRA / resource adequacy reports, note: 'Mevsimsel ZRC/MW ve ACP; yıllık kurulu MW fiyatıyla karıştırma.'}
-      - {system: nyiso, name: ICAP / UCAP monthly spot, note: 'Aylık ürün ve locational demand curves; Türk kapasite bütçesinin aynı hesabı değil.'}
-      - {system: ercot, name: Energy-only yapı, note: 'Aynı kapasite auction serisi yok; enerji/AS scarcity geliri kapasite clearing fiyatı değildir.'}
+      - {system: pjm, name: RPM planning parameters / BRA results, name_lang: en, note: 'Rol benzerliği: güvenilir UCAP MW ve auction fiyatı; Türk bütçe/top-up formülü değildir. FRR ve posted eğri kapsamı kontrol edilir.'}
+      - {system: miso, name: PRA / resource adequacy reports, name_lang: en, note: 'Mevsimsel ZRC/MW ve ACP; yıllık kurulu MW fiyatıyla karıştırma.'}
+      - {system: nyiso, name: ICAP / UCAP monthly spot, name_lang: en, note: 'Aylık ürün ve locational demand curves; Türk kapasite bütçesinin aynı hesabı değil.'}
+      - {system: ercot, name: Energy-only yapı, name_lang: tr, note: 'Aynı kapasite auction serisi yok; enerji/AS scarcity geliri kapasite clearing fiyatı değildir.'}
 
   - topic: Hat kapasitesi ve iletim rezervasyonu
     eptr: line-capacities / tcat-* / capacity-demand
     us:
-      - {system: oasis-transmission, name: ATC / TTC / reservations, note: 'Yakın fiziksel karşılık: sağlayıcı ve path bazlı. Talep, kabul ve gerçekleşme farklı kayıtlardır.'}
-      - {system: isone, name: totaltransfercapability, note: 'Kısmi bölgesel kapasite görünümü; FTR veya enerji satış miktarı değildir.'}
+      - {system: oasis-transmission, name: ATC / TTC / reservations, name_lang: en, note: 'Yakın fiziksel karşılık: sağlayıcı ve path bazlı. Talep, kabul ve gerçekleşme farklı kayıtlardır.'}
+      - {system: isone, name: totaltransfercapability, name_lang: en, note: 'Kısmi bölgesel kapasite görünümü; FTR veya enerji satış miktarı değildir.'}
 
   - topic: Programlanan ve gerçekleşen sınır akışı
     eptr: nominal-capacity / interchange
     us:
-      - {system: miso, name: GetNsi, note: 'Kısmi: scheduled interchange, gerçekleşen akışla eşitlenmez.'}
-      - {system: pjm, name: rt_scheduled_interchange / transfer_limits_and_flows, note: 'Program, limit ve akış alanları ayrı seçilir.'}
-      - {system: eia-930, name: Interchange by adjacent BA, note: 'Kısmi: saatlik komşu BA fiziksel kayıt; nomination veya finansal hak değildir.'}
+      - {system: miso, name: GetNsi, name_lang: en, note: 'Kısmi: scheduled interchange, gerçekleşen akışla eşitlenmez.'}
+      - {system: pjm, name: rt_scheduled_interchange / transfer_limits_and_flows, name_lang: en, note: 'Program, limit ve akış alanları ayrı seçilir.'}
+      - {system: eia-930, name: Interchange by adjacent BA, name_lang: en, note: 'Kısmi: saatlik komşu BA fiziksel kayıt; nomination veya finansal hak değildir.'}
 
   - topic: Santral ve katılımcı kimliği
     eptr: lic-pp-list / UEVÇB / eic-*
     us:
-      - {system: eia-plant, name: Plant code / Generator ID, note: 'Kısmi sicil karşılığı: birim ve santral ayrıdır; UEVÇB veya EIC ile ortak ulusal şema yok.'}
-      - {system: pjm, name: pnode, note: 'Fiyat lokasyonu kimliği; plant/generator kimliğiyle bire bir eşleştiğini varsayma.'}
-      - {system: ercot, name: Settlement Point / Resource Name, note: 'Fiyat noktası ve kaynak ayrı kimlikler; model eşleme dosyasının tarihi gerekir.'}
+      - {system: eia-plant, name: Plant code / Generator ID, name_lang: en, note: 'Kısmi sicil karşılığı: birim ve santral ayrıdır; UEVÇB veya EIC ile ortak ulusal şema yok.'}
+      - {system: pjm, name: pnode, name_lang: en, note: 'Fiyat lokasyonu kimliği; plant/generator kimliğiyle bire bir eşleştiğini varsayma.'}
+      - {system: ercot, name: Settlement Point / Resource Name, name_lang: en, note: 'Fiyat noktası ve kaynak ayrı kimlikler; model eşleme dosyasının tarihi gerekir.'}
 
   - topic: Congestion hedge ve auction hakkı
     eptr: Doğrudan karşılık yok
     us:
-      - {system: pjm, name: FTR / ARR annual auction workbooks, note: 'ABD ek verisi: source/sink, MW, obligation/option, MCP ve participant. Yalnız DA congestion; funding nedeniyle target ile ödeme ayrılır.'}
-      - {system: nyiso, name: TCC auction / congestion credit, note: 'ABD ek verisi: finansal congestion hakkı; fiziksel hat kapasitesi ihalesi değildir.'}
+      - {system: pjm, name: FTR / ARR annual auction workbooks, name_lang: en, note: 'ABD ek verisi: source/sink, MW, obligation/option, MCP ve participant. Yalnız DA congestion; funding nedeniyle target ile ödeme ayrılır.'}
+      - {system: nyiso, name: TCC auction / congestion credit, name_lang: en, note: 'ABD ek verisi: finansal congestion hakkı; fiziksel hat kapasitesi ihalesi değildir.'}
 
   - topic: Teklif ve offer eğrileri
     eptr: dam-bid / dam-offer
     us:
-      - {system: miso, name: DA offers disclosure, note: 'Gecikmeli/maskeli: araştırmada D+90 kontrolü yapıldı; kimlikleri açık ünite verisi değildir.'}
-      - {system: spp, name: Offer / bid disclosure, note: 'D+90 maskeli RCode; offer ile bid önekleri farklı.'}
-      - {system: isone, name: Attachment D disclosure, note: 'Dördüncü takvim ayının ilk günü; 90–123 gün, sabit D+90 değildir.'}
-      - {system: ercot, name: 60-day disclosures, note: 'D+60 şirket/kaynak düzeyi; FERC piyasalarının maskeli disclosure kapsamıyla aynı değil.'}
+      - {system: miso, name: DA offers disclosure, name_lang: en, note: 'Gecikmeli/maskeli: araştırmada D+90 kontrolü yapıldı; kimlikleri açık ünite verisi değildir.'}
+      - {system: spp, name: Offer / bid disclosure, name_lang: en, note: 'D+90 maskeli RCode; offer ile bid önekleri farklı.'}
+      - {system: isone, name: Attachment D disclosure, name_lang: en, note: 'Dördüncü takvim ayının ilk günü; 90–123 gün, sabit D+90 değildir.'}
+      - {system: ercot, name: 60-day disclosures, name_lang: en, note: 'D+60 şirket/kaynak düzeyi; FERC piyasalarının maskeli disclosure kapsamıyla aynı değil.'}
 
   - topic: Fark Tutarı benzeri uplift
     eptr: Fark Tutarı ve ek uzlaştırma kalemleri
     us:
-      - {system: pjm, name: gen_specific_uplift_credit, note: 'Rol benzerliği: kaynak bazlı aylık uplift; hesap türü ve payer tahsisi farklı.'}
-      - {system: miso, name: Total_Uplift_by_Resource, note: 'Kaynak bazlı gecikmeli kamu toplamı; RSG özel statement ayrıntısı değildir.'}
-      - {system: isone, name: monthlyassetncpc, note: 'İsimli varlık NCPC; Türk Fark Tutarı formülüne eşitlenemez.'}
+      - {system: pjm, name: gen_specific_uplift_credit, name_lang: en, note: 'Rol benzerliği: kaynak bazlı aylık uplift; hesap türü ve payer tahsisi farklı.'}
+      - {system: miso, name: Total_Uplift_by_Resource, name_lang: en, note: 'Kaynak bazlı gecikmeli kamu toplamı; RSG özel statement ayrıntısı değildir.'}
+      - {system: isone, name: monthlyassetncpc, name_lang: en, note: 'İsimli varlık NCPC; Türk Fark Tutarı formülüne eşitlenemez.'}
 
   - topic: Nihai fatura ve yeniden uzlaştırma
     eptr: GDDK / katılımcı uzlaştırma
     us:
-      - {system: '', name: Kamu fatura eşdeğeri yok, note: 'Fiyat ve toplulaştırılmış uplift açıktır; sayaç, award, bilateral ve statement verisi katılımcıya özeldir.'}
-      - {system: miso, name: S7 / S14 / S55 / S105, note: 'Yalnız süreç benzerliği: günü yeniden hesaplayan settlement takvimi. Kamu LMP final dosyası özel faturanın kendisi değildir.'}
-      - {system: spp, name: S7 / S53 / S120, note: 'Yalnız süreç benzerliği: farklı resettlement takvimi ve sürüm; GDDK ile aynı dönem değildir.'}
+      - {system: '', name: Kamu fatura eşdeğeri yok, name_lang: tr, note: 'Fiyat ve toplulaştırılmış uplift açıktır; sayaç, award, bilateral ve statement verisi katılımcıya özeldir.'}
+      - {system: miso, name: S7 / S14 / S55 / S105, name_lang: en, note: 'Yalnız süreç benzerliği: günü yeniden hesaplayan settlement takvimi. Kamu LMP final dosyası özel faturanın kendisi değildir.'}
+      - {system: spp, name: S7 / S53 / S120, name_lang: en, note: 'Yalnız süreç benzerliği: farklı resettlement takvimi ve sürüm; GDDK ile aynı dönem değildir.'}
 
   - topic: Gaz referans ve spot fiyatı
     eptr: ng-drp / ng-spot-prices
     us:
-      - {system: eia-gas, name: Henry Hub spot, note: 'Yaklaşık fiyat göstergesi: LSEG kaynaklı hub fiyatı; ulusal işletmeci GRF eşdeğeri değil.'}
-      - {system: pipeline-ebb, name: Tariff cash-out reference, note: 'Hat/hizmet bazlı farklı endeks ve formül; tek ulusal gaz dengeleme fiyatı yok.'}
+      - {system: eia-gas, name: Henry Hub spot, name_lang: en, note: 'Yaklaşık fiyat göstergesi: LSEG kaynaklı hub fiyatı; ulusal işletmeci GRF eşdeğeri değil.'}
+      - {system: pipeline-ebb, name: Tariff cash-out reference, name_lang: en, note: 'Hat/hizmet bazlı farklı endeks ve formül; tek ulusal gaz dengeleme fiyatı yok.'}
 
   - topic: Gaz stok ve akış
     eptr: ng-tr-stock-amount / ng-tr-actual-*
     us:
-      - {system: eia-gas, name: WNGSR, note: 'Kısmi stok karşılığı: haftalık bölgesel underground working gas; linepack değil.'}
-      - {system: pipeline-ebb, name: Point quantities / schedules, note: 'Kısmi akış karşılığı: pipeline ve nokta bazlı; scheduled quantity actual flow değildir.'}
+      - {system: eia-gas, name: WNGSR, name_lang: en, note: 'Kısmi stok karşılığı: haftalık bölgesel underground working gas; linepack değil.'}
+      - {system: pipeline-ebb, name: Point quantities / schedules, name_lang: en, note: 'Kısmi akış karşılığı: pipeline ve nokta bazlı; scheduled quantity actual flow değildir.'}
 
   - topic: Vadeli açık pozisyon
     eptr: vep-open-positions / ng-vgp-open-positions
     us:
-      - {system: cftc-cot, name: COT power / gas contracts, note: 'Yaklaşık karşılık: haftalık kontrat ve trader sınıfı toplamı; günlük VEP/VGP pozisyonu veya settlement fiyatı değil.'}
+      - {system: cftc-cot, name: COT power / gas contracts, name_lang: en, note: 'Yaklaşık karşılık: haftalık kontrat ve trader sınıfı toplamı; günlük VEP/VGP pozisyonu veya settlement fiyatı değil.'}
 
   - topic: Baraj seviye ve su akışı
     eptr: dams-*
     us:
-      - {system: hydro-water, name: CWMS / RISE / USGS, note: 'Kısmi fiziksel karşılık: su serileri; baraj elektrik MW veya MWh verisi olarak gösterilemez.'}
-      - {system: bpa, name: Hydro BA generation, note: 'Yalnız toplulaştırılmış elektrik üretimi; tek rezervuar seviyesiyle aynı kapsam değil.'}
+      - {system: hydro-water, name: CWMS / RISE / USGS, name_lang: en, note: 'Kısmi fiziksel karşılık: su serileri; baraj elektrik MW veya MWh verisi olarak gösterilemez.'}
+      - {system: bpa, name: Hydro BA generation, name_lang: en, note: 'Yalnız toplulaştırılmış elektrik üretimi; tek rezervuar seviyesiyle aynı kapsam değil.'}
 
   - topic: eptr2 benzeri açık istemci ve tarihli arşiv
     eptr: call / list / describe / bileşik fonksiyonlar
     us:
-      - {system: gridstatus, name: Kaynağa özel Python metotları, note: 'En yakın açık kod: tek ulusal API, aynı auth veya eptr2 maliyet hesaplayıcıları yok.'}
-      - {system: gridstatus-api, name: get_dataset / metadata / publish-time, note: 'Çağrı kalıbı ve vintaj yönünden yakın; ticari hizmet, key ve kullanım şartları var.'}
-      - {system: pudl, name: Parquet / sürümlü federal tablolar, note: 'Arşiv ve federal kimlik normalleştirme katmanı; gerçek zamanlı nodal LMP API eşdeğeri değil.'}
+      - {system: gridstatus, name: Kaynağa özel Python metotları, name_lang: tr, note: 'En yakın açık kod: tek ulusal API, aynı auth veya eptr2 maliyet hesaplayıcıları yok.'}
+      - {system: gridstatus-api, name: get_dataset / metadata / publish-time, name_lang: en, note: 'Çağrı kalıbı ve vintaj yönünden yakın; ticari hizmet, key ve kullanım şartları var.'}
+      - {system: pudl, name: Parquet / sürümlü federal tablolar, name_lang: tr, note: 'Arşiv ve federal kimlik normalleştirme katmanı; gerçek zamanlı nodal LMP API eşdeğeri değil.'}

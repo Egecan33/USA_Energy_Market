@@ -97,6 +97,17 @@ def test_only_planned_lessons_and_labs_count(paths):
     assert (numbers.labs_built, numbers.labs_planned) == (1, 2)
 
 
+def test_language_variants_count_unique_planned_lessons(paths):
+    lessons = paths.dashboard_content / "lessons"
+    for language in ("en", "tr"):
+        (lessons / language).mkdir()
+        (lessons / language / "lmp.md").write_text("body", encoding="utf-8")
+    (lessons / "en" / "ftr.md").write_text("body", encoding="utf-8")
+    (lessons / "tr" / "stray.md").write_text("body", encoding="utf-8")
+    numbers = collect(paths, TODAY)
+    assert (numbers.lessons_written, numbers.lessons_planned) == (2, 2)
+
+
 def test_pillar_rows_count_each_kind(paths):
     first, second = collect(paths, TODAY).pillars
     assert (first.shows, first.documents, first.concepts) == (1, 1, 1)

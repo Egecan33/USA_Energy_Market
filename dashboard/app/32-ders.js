@@ -12,7 +12,7 @@
 
   function trackLine(meta) {
     if (!meta) return null;
-    return h('p', { class: 'lesson-where' },
+    return h('p', { class: 'lesson-where', lang: KB.language },
       h('a', { href: '#pano' }, meta.track.title),
       KB.t('view.lesson.position', { position: fmt.int(meta.position + 1), total: fmt.int(meta.track.lessons.length) }));
   }
@@ -20,7 +20,7 @@
   function pager(id) {
     const { previous, next } = KB.courseNeighbours(id);
     if (!previous && !next) return null;
-    return h('nav', { class: 'lesson-pager', 'aria-label': KB.t('view.previous.and.next.lessons') },
+    return h('nav', { class: 'lesson-pager', lang: KB.language, 'aria-label': KB.t('view.previous.and.next.lessons') },
       previous ? h('a', { href: `#ders-${previous.id}` }, h('span', null, KB.t('view.previous.lesson')), previous.title) : h('span'),
       next ? h('a', { href: `#ders-${next.id}` }, h('span', null, KB.t('view.next.lesson.3')), next.title) : h('span'));
   }
@@ -61,6 +61,7 @@
           h('button', {
             class: `quiz__choice${right ? ' is-right' : ''}${wrong ? ' is-wrong' : ''}`,
             type: 'button',
+            'data-focus-key': `lesson:${lesson.id}:quiz:${index}:choice:${c}`,
             disabled: answered,
             'aria-pressed': String(c === saved),
             onclick: () => onAnswer(index, c),
@@ -68,7 +69,7 @@
           right || wrong ? h('span', { class: 'quiz__mark', lang: KB.language }, right ? KB.t('view.correct.answer') : KB.t('view.your.answer')) : null,
           h('span', null, KB.richText(choice))));
       })),
-      answered ? h('p', { class: 'quiz__why', role: 'status' },
+      answered ? h('p', { class: 'quiz__why', role: 'status', 'data-focus-key': `lesson:${lesson.id}:quiz:${index}:why` },
         h('strong', { lang: KB.language }, saved === correct ? KB.t('view.correct') : KB.t('view.incorrect')),
         KB.richText(item.why)) : null);
   }
@@ -98,6 +99,7 @@
           h('button', {
             class: 'linkish',
             type: 'button',
+            'data-focus-key': `lesson:${lesson.id}:quiz:reset`,
             onclick: () => {
               KB.progress.clearAnswers(lesson.id);
               draw();
@@ -113,9 +115,9 @@
   function sources(lesson) {
     const items = Array.isArray(lesson.sources) ? lesson.sources : [];
     if (!items.length) return null;
-    return h('section', { class: 'sources' },
+    return h('section', { class: 'sources', lang: KB.language },
       h('h2', null, KB.t('view.sources')),
-      h('ol', null, items.map((source) => h('li', { lang: 'en' },
+      h('ol', null, items.map((source) => h('li', { lang: source.contentLanguage || source.lang || lesson.contentLanguage || KB.language },
         KB.extLink(source.url, source.title || source.url || ''),
         source.section ? h('span', { class: 'sources__section' }, source.section) : null,
         source.date ? h('span', { class: 'sources__section', lang: KB.language }, fmt.date(source.date)) : null))));
@@ -134,6 +136,7 @@
         h('button', {
           class: done ? 'btn' : 'btn btn--primary',
           type: 'button',
+          'data-focus-key': `lesson:${id}:done`,
           'aria-pressed': String(done),
           onclick: () => KB.progress.setDone(id, !done),
         }, done ? KB.t('view.mark.incomplete') : KB.t('view.mark.complete')),

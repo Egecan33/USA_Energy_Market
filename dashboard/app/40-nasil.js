@@ -42,8 +42,9 @@
       const column = h('article', { class: 'read-column' }, KB.ui.pageHead(KB.t('view.how.to.use.this.page'), ''));
       main.append(h('div', { class: 'sheet' }, column));
       if (html) {
-        const body = h('div', { class: 'prose' });
-        column.append(body);
+        const contentLanguage = (KB.data.howto && KB.data.howto.contentLanguage) === 'en' ? 'en' : 'tr';
+        const body = h('div', { class: 'prose', lang: contentLanguage });
+        column.append(KB.ui.sourceNotice(contentLanguage), body);
         return KB.prose.fill(body, html);
       }
       column.append(fallback());

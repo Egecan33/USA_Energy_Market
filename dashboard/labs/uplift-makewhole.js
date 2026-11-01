@@ -184,55 +184,220 @@
   ];
 
   KB.registerLab({
+    errorNumberLocale: 'tr',
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Load",
+        "c1": "hours",
+        "c2": "Total",
+        "c3": "Difference",
+        "c4": "Ratio",
+        "c5": "Revenue",
+        "c6": "Cost",
+        "c7": "Credit",
+        "c8": "Deviation",
+        "c9": "deviation",
+        "c10": "Window",
+        "c11": "Output (q)",
+        "c12": "Run time (h)",
+        "c13": "Energy offer (c)",
+        "c14": "No-load cost (N)",
+        "c15": "$/hour",
+        "c16": "Start-up cost (S)",
+        "c17": "LSE-1 deviation",
+        "c18": "LSE-2 deviation",
+        "c19": "Virtual INC deviation",
+        "c20": "Generator deviation",
+        "c21": "Load + exports",
+        "c22": "Evening cost",
+        "c23": "Evening revenue",
+        "c24": "Virtual INC",
+        "c25": "Generator (off dispatch)",
+        "c26": "{p0} must be a number.",
+        "c27": "{p0} must be between {p1} and {p2} {p3}. The calculation used {p4} {p5}.",
+        "c28": "Research-note example",
+        "c29": "LMP above break-even",
+        "c30": "Running at Pmax",
+        "c31": "Evening loss too",
+        "c32": "No deviations",
+        "c33": "Make-whole and uplift allocation",
+        "c34": "Range: {p0} to {p1} {p2}.",
+        "c35": "Example: unit C starts for one hour and generates 20 MW at Pmin. Unit B sets LMP at $35. The numbers are illustrative.",
+        "c36": "Morning period: unit C",
+        "c37": "Must be between Pmin and Pmax.",
+        "c38": "The upper bound is FERC Order 831's verified-cost cap. Costs above it are excluded here.",
+        "c39": "The floor is the MISO and SPP offer floor; the cap is the PJM energy-component scarcity cap.",
+        "c40": "Evening period: same unit, same day",
+        "c41": "Who pays for the credit?",
+        "c42": "PJM M28: once both the 5% and 5 MWh/hour thresholds are crossed, the full deviation counts.",
+        "c43": "The allocation base for the reliability category.",
+        "c44": "Input outside the range. {p0}",
+        "c45": "no break-even LMP",
+        "c46": "Period by period",
+        "c47": "Daily netting",
+        "c48": "Daily credit",
+        "c49": "rate undefined",
+        "c50": "Reliability rate",
+        "c51": "reliability rate undefined",
+        "c52": "The unit generates 0 MW; no LMP can cover its cost.",
+        "c53": "Break-even LMP is {p0} $/MWh.",
+        "c54": "Unit C receives a {p0} $ credit. {p1}",
+        "c55": "Revenue covers cost: no credit, and the unit keeps a {p0} $ surplus. {p1}",
+        "c56": " The unit is at Pmin and another unit is marginal. LMP stays below its offer because C cannot set the price.",
+        "c57": " LMP is below the offer while the unit is above Pmin. SCED would not choose this output: each additional MWh raises the credit by {p0} $.",
+        "c58": " The unit is at Pmax with LMP above its offer. Its {p0} $ energy margin covers part of start-up and no-load cost.",
+        "c59": " The evening period adds {p0} $, bringing the daily credit to {p1} $.",
+        "c60": "Daily credit of {p0} $, allocated by deviation",
+        "c61": "Participant",
+        "c62": "Deviation, MWh",
+        "c63": "Rate, $/MWh",
+        "c64": "Share, $",
+        "c65": "undefined",
+        "c66": "Unallocated",
+        "c67": "There are no deviations, so {p0} $ cannot be allocated to this base. Look at the load-based rate instead.",
+        "c68": "Same credit, two allocation bases. PJM's BORCA analysis determines which applies",
+        "c69": "Category",
+        "c70": "Base, MWh",
+        "c71": "Reliability (load + exports)",
+        "c72": "Netting window: one day, two runs",
+        "c73": "Rules that use it",
+        "c74": "Payment, $",
+        "c75": "Morning period: cost, revenue and credit by LMP, $",
+        "c76": "The rate comes from a toy market, which explains the large 50 $/MWh value. In PJM's first half of 2026, RTO deviation averaged 1.288 $/MWh, or 3.121 $/MWh including East deviation and LOC. This simplified calculation omits day-ahead credits, reserve revenue, MRNO and LOC."
+      },
+      "tr": {
+        "c0": "Yük",
+        "c1": "saat",
+        "c2": "Toplam",
+        "c3": "Fark",
+        "c4": "Oran",
+        "c5": "Gelir",
+        "c6": "Maliyet",
+        "c7": "Kredi",
+        "c8": "Sapma",
+        "c9": "sapma",
+        "c10": "Pencere",
+        "c11": "Üretim (q)",
+        "c12": "Çalışma süresi (h)",
+        "c13": "Enerji teklifi (c)",
+        "c14": "Yüksüz maliyet, no-load (N)",
+        "c15": "$/saat",
+        "c16": "Başlatma maliyeti, start-up (S)",
+        "c17": "LSE-1 sapması",
+        "c18": "LSE-2 sapması",
+        "c19": "Sanal INC sapması",
+        "c20": "Üretici sapması",
+        "c21": "Yük + ihracat",
+        "c22": "Akşam maliyeti",
+        "c23": "Akşam geliri",
+        "c24": "Sanal INC",
+        "c25": "Üretici (dispatch dışı)",
+        "c26": "{p0} bir sayı olmalı.",
+        "c27": "{p0} {p1} ile {p2} {p3} arasında olmalı. Hesap {p4} {p5} ile yapıldı.",
+        "c28": "Not örneği",
+        "c29": "LMP başabaşın üstünde",
+        "c30": "Pmax'ta çalışıyor",
+        "c31": "Akşam da zararda",
+        "c32": "Hiç sapma yok",
+        "c33": "Make-whole ve uplift dağıtımı",
+        "c34": "Aralık: {p0} ile {p1} {p2}.",
+        "c35": "Örnek: C ünitesi tek saat için devreye giriyor ve Pmin'de, 20 MW üretiyor. LMP'yi B ünitesi 35 $ yapıyor. Sayılar temsilîdir.",
+        "c36": "Sabah dönemi: C ünitesi",
+        "c37": "Pmin ile Pmax arasında olmalı.",
+        "c38": "Üst sınır FERC Order 831'in doğrulanmış maliyet tavanı. Üstündeki maliyet bu hesapta yok.",
+        "c39": "Taban MISO ve SPP teklif tabanı, tavan PJM enerji bileşeni kıtlık tavanı.",
+        "c40": "Akşam dönemi: aynı ünite, aynı gün",
+        "c41": "Krediyi kim öder",
+        "c42": "PJM M28: %5 ve saatte 5 MWh eşiğini geçince sapmanın tamamı sayılır.",
+        "c43": "Güvenilirlik sınıfının tabanı.",
+        "c44": "Aralık dışı girdi. {p0}",
+        "c45": "başabaş LMP yok",
+        "c46": "Dönem dönem",
+        "c47": "Gün bazında",
+        "c48": "Günün kredisi",
+        "c49": "oran tanımsız",
+        "c50": "Güvenilirlik oranı",
+        "c51": "güvenilirlik oranı tanımsız",
+        "c52": "Ünite 0 MW üretiyor, hiçbir LMP maliyetini karşılamaz.",
+        "c53": "Başabaş LMP {p0} $/MWh.",
+        "c54": "C ünitesine {p0} $ kredi ödenir. {p1}",
+        "c55": "Gelir maliyeti karşılıyor, kredi yok ve {p0} $ fazlası ünitede kalır. {p1}",
+        "c56": " Ünite Pmin'de, marjinal olan başka ünite. LMP teklifin altında kalıyor, çünkü C fiyat koyamıyor.",
+        "c57": " LMP teklifin altında ama ünite Pmin'in üstünde. SCED bu MW'ı seçmezdi: her ek MWh krediyi {p0} $ büyütür.",
+        "c58": " Ünite Pmax'ta ve LMP teklifinin üstünde. {p0} $ enerji marjı başlatma ve yüksüz maliyetin bir kısmını karşılar.",
+        "c59": " Akşam dönemi için {p0} $ daha ödenir, günün kredisi {p1} $ olur.",
+        "c60": "Günün kredisi {p0} $, sapma payına göre",
+        "c61": "Katılımcı",
+        "c62": "Sapma, MWh",
+        "c63": "Oran, $/MWh",
+        "c64": "Pay, $",
+        "c65": "tanımsız",
+        "c66": "Dağıtılamayan",
+        "c67": "Sapma yok, bu yüzden {p0} $ bu tabana dağıtılamıyor. Oran yerine yük tabanına bak.",
+        "c68": "Aynı kredi, iki taban. Hangisinin geçerli olduğuna PJM'in BORCA analizi karar verir",
+        "c69": "Sınıf",
+        "c70": "Taban, MWh",
+        "c71": "Güvenilirlik (yük + ihracat)",
+        "c72": "Netleştirme penceresi, bir gün iki çalışma",
+        "c73": "Geçerli olduğu kural",
+        "c74": "Ödeme, $",
+        "c75": "Sabah dönemi: LMP'ye göre maliyet, gelir ve kredi, $",
+        "c76": "Oran bir oyuncak pazardan geliyor, bu yüzden 50 $/MWh büyük. PJM'de 2026 ilk yarısında RTO deviation oranının ortalaması 1,288 $/MWh, East deviation ve LOC ile birlikte 3,121 $/MWh idi. Hesap sadeleştirilmiştir: gün öncesi kredisi, rezerv geliri, MRNO ve LOC burada yoktur."
+      }
+    },
+    // END LANGUAGE COPY
     id: 'uplift-makewhole',
     title: 'Make-whole ve uplift dağıtımı',
     defaults: DEFAULTS,
     compute,
 
     mount(el, api) {
+      const localNumber = (value) => api.format.num(value, Number.isInteger(value) ? 0 : 2);
       const { num, money } = api.format;
 
       // Every box says its range, since the browser shows min and max only on submit.
       const field = (key, extra) => {
         const limit = LIMITS[key];
-        const range = `Aralık: ${plain(limit.min)} ile ${plain(limit.max)} ${limit.unit}.`;
+        const range = api.t('c34', { p0: localNumber(limit.min), p1: localNumber(limit.max), p2: limit.unit });
         return { ...limit, help: extra ? `${extra} ${range}` : range };
       };
 
-      api.example('Örnek: C ünitesi tek saat için devreye giriyor ve Pmin\'de, 20 MW üretiyor. LMP\'yi B ünitesi 35 $ yapıyor. Sayılar temsilîdir.');
+      api.example(api.t('c35'));
       api.presets(PRESETS);
 
-      api.group('Sabah dönemi: C ünitesi');
+      api.group(api.t('c36'));
       api.slider('mw', {
         ...LIMITS.mw,
         min: (v) => v.pmin,
         max: (v) => Math.max(v.pmax, v.pmin),
-        help: 'Pmin ile Pmax arasında olmalı.',
+        help: api.t('c37'),
       });
       api.number('pmin', field('pmin'));
       api.number('pmax', field('pmax'));
       api.number('hours', field('hours'));
-      api.number('offer', field('offer', 'Üst sınır FERC Order 831\'in doğrulanmış maliyet tavanı. Üstündeki maliyet bu hesapta yok.'));
+      api.number('offer', field('offer', api.t('c38')));
       api.number('noLoad', field('noLoad'));
       api.number('start', field('start'));
       api.slider('lmp', {
-        ...field('lmp', 'Taban MISO ve SPP teklif tabanı, tavan PJM enerji bileşeni kıtlık tavanı.'),
+        ...field('lmp', api.t('c39')),
         min: (v) => Math.min(-50, v.lmp),
         max: (v) => Math.max(200, v.lmp),
       });
 
-      api.group('Akşam dönemi: aynı ünite, aynı gün');
+      api.group(api.t('c40'));
       api.number('secondCost', field('secondCost'));
       api.number('secondRevenue', field('secondRevenue'));
 
-      api.group('Krediyi kim öder');
+      api.group(api.t('c41'));
       api.number('devLse1', field('devLse1'));
       api.number('devLse2', field('devLse2'));
       api.number('devInc', field('devInc'));
-      api.number('devGen', field('devGen', 'PJM M28: %5 ve saatte 5 MWh eşiğini geçince sapmanın tamamı sayılır.'));
-      api.number('load', field('load', 'Güvenilirlik sınıfının tabanı.'));
+      api.number('devGen', field('devGen', api.t('c42')));
+      api.number('load', field('load', api.t('c43')));
 
-      api.text((v, r) => (r.warnings.length ? `Aralık dışı girdi. ${r.warnings.join(' ')}` : ''));
+      api.text((v, r) => (r.warnings.length ? api.t('c44', { p0: r.warnings.join(' ') }) : ''));
 
       api.formula((v, r, tex) => {
         const i = r.inputs;
@@ -273,55 +438,55 @@
       api.text((v, r) => {
         const i = r.inputs;
         const even = r.breakeven === null
-          ? 'Ünite 0 MW üretiyor, hiçbir LMP maliyetini karşılamaz.'
-          : `Başabaş LMP ${num(r.breakeven, 2)} $/MWh.`;
+          ? api.t('c52')
+          : api.t('c53', { p0: num(r.breakeven, 2) });
         const start = r.credit > 0
-          ? `C ünitesine ${money(r.credit)} $ kredi ödenir. ${even}`
-          : `Gelir maliyeti karşılıyor, kredi yok ve ${money(-r.gap)} $ fazlası ünitede kalır. ${even}`;
+          ? api.t('c54', { p0: money(r.credit), p1: even })
+          : api.t('c55', { p0: money(-r.gap), p1: even });
         let position = '';
         if (i.lmp < i.offer) {
           position = r.atPmin
-            ? ' Ünite Pmin\'de, marjinal olan başka ünite. LMP teklifin altında kalıyor, çünkü C fiyat koyamıyor.'
-            : ` LMP teklifin altında ama ünite Pmin'in üstünde. SCED bu MW'ı seçmezdi: her ek MWh krediyi ${num(i.offer - i.lmp, 2)} $ büyütür.`;
+            ? api.t('c56')
+            : api.t('c57', { p0: num(i.offer - i.lmp, 2) });
         } else if (r.atPmax && i.lmp > i.offer) {
-          position = ` Ünite Pmax'ta ve LMP teklifinin üstünde. ${money(r.energyMargin)} $ enerji marjı başlatma ve yüksüz maliyetin bir kısmını karşılar.`;
+          position = api.t('c58', { p0: money(r.energyMargin) });
         }
         const evening = r.second.credit > 0
-          ? ` Akşam dönemi için ${money(r.second.credit)} $ daha ödenir, günün kredisi ${money(r.allocated)} $ olur.`
+          ? api.t('c59', { p0: money(r.second.credit), p1: money(r.allocated) })
           : '';
         return start + position + evening;
       });
 
       api.table((v, r) => ({
-        caption: `Günün kredisi ${money(r.allocated)} $, sapma payına göre`,
-        columns: ['Katılımcı', 'Sapma, MWh', 'Oran, $/MWh', 'Pay, $'],
+        caption: api.t('c60', { p0: money(r.allocated) }),
+        columns: [api.t('c61'), api.t('c62'), api.t('c63'), api.t('c64')],
         rows: [
-          ...r.deviations.map((row) => [row.label, num(row.mwh, 1), r.deviationTotal > 0 ? num(r.rate, 2) : 'tanımsız', money(row.share)]),
-          ...(r.unallocated > 0 ? [['Dağıtılamayan', num(0, 1), '', money(r.unallocated)]] : []),
-          { total: true, cells: ['Toplam', num(r.deviationTotal, 1), r.deviationTotal > 0 ? num(r.rate, 2) : 'tanımsız', money(r.allocated)] },
+          ...r.deviations.map((row) => [row.label, num(row.mwh, 1), r.deviationTotal > 0 ? num(r.rate, 2) : api.t('c65'), money(row.share)]),
+          ...(r.unallocated > 0 ? [[api.t('c66'), num(0, 1), '', money(r.unallocated)]] : []),
+          { total: true, cells: [api.t('c2'), num(r.deviationTotal, 1), r.deviationTotal > 0 ? num(r.rate, 2) : api.t('c65'), money(r.allocated)] },
         ],
       }));
 
       api.text((v, r) => (r.unallocated > 0
-        ? `Sapma yok, bu yüzden ${money(r.unallocated)} $ bu tabana dağıtılamıyor. Oran yerine yük tabanına bak.`
+        ? api.t('c67', { p0: money(r.unallocated) })
         : ''));
 
       api.table((v, r) => ({
-        caption: 'Aynı kredi, iki taban. Hangisinin geçerli olduğuna PJM\'in BORCA analizi karar verir',
-        columns: ['Sınıf', 'Taban, MWh', 'Oran, $/MWh'],
+        caption: api.t('c68'),
+        columns: [api.t('c69'), api.t('c70'), api.t('c63')],
         rows: [
-          ['Sapma', num(r.deviationTotal, 1), r.deviationTotal > 0 ? num(r.rate, 2) : 'tanımsız'],
-          ['Güvenilirlik (yük + ihracat)', num(r.inputs.load, 1), r.inputs.load > 0 ? num(r.reliabilityRate, 2) : 'tanımsız'],
+          [api.t('c8'), num(r.deviationTotal, 1), r.deviationTotal > 0 ? num(r.rate, 2) : api.t('c65')],
+          [api.t('c71'), num(r.inputs.load, 1), r.inputs.load > 0 ? num(r.reliabilityRate, 2) : api.t('c65')],
         ],
       }));
 
       api.table((v, r) => ({
-        caption: 'Netleştirme penceresi, bir gün iki çalışma',
-        columns: ['Pencere', 'Geçerli olduğu kural', 'Ödeme, $'],
+        caption: api.t('c72'),
+        columns: [api.t('c10'), api.t('c73'), api.t('c74')],
         rows: [
-          ['Dönem dönem', 'PJM balancing, MISO real-time, ISO-NE (Minimum Run Time), SPP RUC', money(r.byPeriod)],
-          ['Gün bazında', 'NYISO day-ahead, MISO day-ahead', money(r.byDay)],
-          { total: true, cells: ['Fark', '', money(r.byPeriod - r.byDay)] },
+          [api.t('c46'), 'PJM balancing, MISO real-time, ISO-NE (Minimum Run Time), SPP RUC', money(r.byPeriod)],
+          [api.t('c47'), 'NYISO day-ahead, MISO day-ahead', money(r.byDay)],
+          { total: true, cells: [api.t('c3'), '', money(r.byPeriod - r.byDay)] },
         ],
       }));
 
@@ -330,19 +495,19 @@
         const at = (price) => unitAt(r.inputs, price);
         return {
           type: 'line',
-          title: 'Sabah dönemi: LMP\'ye göre maliyet, gelir ve kredi, $',
+          title: api.t('c75'),
           x: { label: 'LMP, $/MWh', format: (price) => num(price, 0) },
           y: { format: (value) => money(value) },
           series: [
-            { name: 'Maliyet', points: prices.map((price) => [price, at(price).cost]) },
-            { name: 'Gelir', points: prices.map((price) => [price, at(price).revenue]) },
-            { name: 'Kredi', points: prices.map((price) => [price, at(price).credit]) },
+            { name: api.t('c6'), points: prices.map((price) => [price, at(price).cost]) },
+            { name: api.t('c5'), points: prices.map((price) => [price, at(price).revenue]) },
+            { name: api.t('c7'), points: prices.map((price) => [price, at(price).credit]) },
           ],
           marker: r.inputs.lmp,
         };
       });
 
-      api.note('Oran bir oyuncak pazardan geliyor, bu yüzden 50 $/MWh büyük. PJM\'de 2026 ilk yarısında RTO deviation oranının ortalaması 1,288 $/MWh, East deviation ve LOC ile birlikte 3,121 $/MWh idi. Hesap sadeleştirilmiştir: gün öncesi kredisi, rezerv geliri, MRNO ve LOC burada yoktur.');
+      api.note(api.t('c76'));
     },
   });
 })();

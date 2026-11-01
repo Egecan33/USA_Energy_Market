@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in research note
 //   15-calc-utility-retail-policy.md, Calculation 1, worked example A (Transource West
 //   Virginia, H-26, rate year 2027) and worked example B (illustrative utility).
@@ -17,7 +18,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

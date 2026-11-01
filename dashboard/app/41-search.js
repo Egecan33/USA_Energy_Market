@@ -6,16 +6,7 @@
   const KB = window.KB;
   const { h } = KB;
 
-  const GROUPS = [
-    ['lesson', 'Dersler'],
-    ['lab', 'Laboratuvar'],
-    ['term', 'Terimler'],
-    ['guide', 'Rehberler'],
-    ['market', 'Piyasalar'],
-    ['system', 'Veri sistemleri'],
-    ['source', 'Kaynaklar'],
-    ['evidence', 'Kanıt'],
-  ];
+  const GROUPS = ['lesson', 'lab', 'term', 'guide', 'market', 'system', 'source', 'evidence'];
   const PER_GROUP = 6;
   const MAX_HITS = 400;
   const BODY_LIMIT = 8000;
@@ -28,6 +19,7 @@
   let flat = [];
   let selected = -1;
   let returnFocus = null;
+  let keysHint = null;
 
   const plain = (html) => (typeof html === 'string' ? html.replace(/<[^>]*>/g, ' ').slice(0, BODY_LIMIT) : '');
 
@@ -48,11 +40,11 @@
         [...(Array.isArray(term.aliases) ? term.aliases : []), term.tr, term.definition].join(' '));
     }
     for (const guide of data.guides) {
-      add('guide', guide.title, 'Rehber, İngilizce', `#rehber-${guide.id}`, plain(guide.html));
+      add('guide', guide.title, KB.t('search.guideEnglish'), `#rehber-${guide.id}`, plain(guide.html));
     }
     for (const market of data.markets) add('market', market.name, market.summary, `#piyasa-${market.id}`, '');
     for (const system of data.atlas.systems) add('system', system.name, system.owner, `#veri-${system.id}`, system.summary);
-    for (const show of data.shows) add('source', show.name, 'Program', `#kaynak-${show.id}`, show.focus);
+    for (const show of data.shows) add('source', show.name, KB.t('search.show'), `#kaynak-${show.id}`, show.focus);
     for (const episode of data.episodes) {
       add('source', episode.title, KB.library.showName(episode.show), `#kaynak-${episode.id}`, episode.one_liner);
     }
@@ -96,17 +88,19 @@
     const text = query.trim();
     flat = [];
     selected = -1;
+    input.removeAttribute('aria-activedescendant');
     if (!text) {
-      results.replaceChildren(h('p', { class: 'search__hint' }, 'Ders, terim, rehber, kaynak veya kanıt ara. Türkçe harf zorunlu değil.'));
+      results.replaceChildren(h('p', { class: 'search__hint' }, KB.t('search.hint')));
       return;
     }
     prepare();
     const hits = index.search(text, MAX_HITS).map((id) => docs[id]);
     if (!hits.length) {
-      results.replaceChildren(h('p', { class: 'search__hint' }, 'Eşleşme yok. Daha kısa bir sözcük dene.'));
+      results.replaceChildren(h('p', { class: 'search__hint' }, KB.t('search.empty')));
       return;
     }
-    const sections = GROUPS.map(([type, label]) => {
+    const sections = GROUPS.map((type) => {
+      const label = KB.t(`search.${type}`);
       const rows = hits.filter((doc) => doc.type === type).slice(0, PER_GROUP);
       if (!rows.length) return null;
       return h('section', { class: 'search__group', role: 'group', 'aria-label': label },
@@ -139,7 +133,7 @@
 
   function ensureDialog() {
     if (dialog) return;
-    results = h('div', { class: 'search__results', id: 'search-results', role: 'listbox', 'aria-label': 'Arama sonuçları' });
+    results = h('div', { class: 'search__results', id: 'search-results', role: 'listbox', 'aria-label': KB.t('search.results') });
     input = h('input', {
       class: 'search__input',
       type: 'text',
@@ -148,8 +142,8 @@
       role: 'combobox',
       'aria-expanded': 'true',
       'aria-controls': 'search-results',
-      'aria-label': 'Ara',
-      placeholder: 'Ara',
+      'aria-label': KB.t('search.label'),
+      placeholder: KB.t('search.label'),
       oninput: () => draw(input.value),
       onkeydown: (event) => {
         if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
@@ -166,15 +160,16 @@
         }
       },
     });
-    dialog = h('dialog', { class: 'overlay search', 'aria-label': 'Arama' },
+    keysHint = h('p', { class: 'search__keys' }, KB.t('search.keys'));
+    dialog = h('dialog', { class: 'overlay search', 'aria-label': KB.t('search.label') },
       input,
       results,
-      h('p', { class: 'search__keys' }, 'Oklar seçer, Enter açar, Esc kapatır.'));
+      keysHint);
     dialog.addEventListener('click', (event) => {
       if (event.target === dialog) close();
     });
     dialog.addEventListener('close', () => {
-      if (returnFocus && returnFocus.isConnected) returnFocus.focus();
+      if (returnFocus) returnFocus();
       returnFocus = null;
     });
     document.body.append(dialog);
@@ -186,7 +181,7 @@
       input.select();
       return;
     }
-    returnFocus = document.activeElement;
+    returnFocus = KB.captureFocus(document.activeElement);
     dialog.showModal();
     input.value = '';
     draw('');
@@ -206,6 +201,26 @@
     open,
     close,
     shortcutLabel: () => (isMac() ? '⌘K' : 'Ctrl+K'),
+
+    invalidate({ keepQuery = false } = {}) {
+      const selectedRoute = flat[selected] ? flat[selected].getAttribute('href') : null;
+      docs = null;
+      index = null;
+      if (!dialog) return;
+      dialog.setAttribute('aria-label', KB.t('search.label'));
+      input.setAttribute('aria-label', KB.t('search.label'));
+      input.placeholder = KB.t('search.label');
+      results.setAttribute('aria-label', KB.t('search.results'));
+      keysHint.textContent = KB.t('search.keys');
+      if (!keepQuery) input.value = '';
+      if (dialog.open) {
+        const top = results.scrollTop;
+        draw(input.value);
+        const position = selectedRoute ? flat.findIndex((row) => row.getAttribute('href') === selectedRoute) : -1;
+        if (position >= 0) setSelected(position);
+        results.scrollTop = top;
+      }
+    },
 
     install() {
       KB.on('route', close);

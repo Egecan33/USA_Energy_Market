@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   note 13-calc-capacity-adequacy.md
 //     Calculation 1.1 (priced requirement), 1.2 (Net CONE), 1.3 (the curve and the collar),
@@ -19,7 +20,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

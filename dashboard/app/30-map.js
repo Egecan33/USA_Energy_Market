@@ -20,6 +20,8 @@
   const BUS_SPEED = 0.6;
 
   let measureContext = null;
+  // Only serializable presentation choices survive a view remount; no DOM or listeners.
+  let savedPresentation = null;
 
   function textWidth(text, font) {
     if (!measureContext) measureContext = document.createElement('canvas').getContext('2d');
@@ -463,15 +465,20 @@
     const draw = h('div', { class: 'cmap__draw' });
     const root = h('section', { class: 'cmap', 'aria-label': KB.t('view.course.map') }, draw, legend());
     let list = textList();
+    list.open = Boolean(savedPresentation && savedPresentation.listOpen);
     root.append(list);
     host.append(root);
 
     const tracks = KB.data.tracks;
-    const expanded = new Set();
+    const availableIds = new Set(tracks.map((track) => track.id));
+    const expanded = new Set(savedPresentation
+      ? savedPresentation.expanded.filter((id) => availableIds.has(id)) : []);
     const position = KB.progress.next();
-    if (position) expanded.add(position.track.id);
-    else if (tracks[0]) expanded.add(tracks[0].id);
-    if (tracks.length <= 3) tracks.forEach((track) => expanded.add(track.id));
+    if (!savedPresentation) {
+      if (position) expanded.add(position.track.id);
+      else if (tracks[0]) expanded.add(tracks[0].id);
+      if (tracks.length <= 3) tracks.forEach((track) => expanded.add(track.id));
+    }
 
     let width = 0;
     let focusKey = position ? position.id : tracks[0] ? tracks[0].id : null;
@@ -562,7 +569,11 @@
       first();
     }
 
+    let stopped = false;
     return () => {
+      if (stopped) return;
+      stopped = true;
+      savedPresentation = { expanded: [...expanded], listOpen: list.open };
       stopProgress();
       if (observer) observer.disconnect();
       window.removeEventListener('resize', onResize);

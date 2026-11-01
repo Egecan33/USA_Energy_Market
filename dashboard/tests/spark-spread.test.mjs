@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   14-calc-ftr-virtuals-hedging.md, Calculation 16: spark, dark and implied heat rate
 //   16-calc-gas-fuel.md, Calculations 6.1 and 6.2: EIA spot table and ISO-NE 2021 to 2025
@@ -18,7 +19,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

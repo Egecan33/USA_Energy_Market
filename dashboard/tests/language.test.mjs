@@ -129,3 +129,26 @@ test('captured formatter functions follow the active locale', () => {
   assert.equal(date('2026-11-02'),'2 Kasım 2026');
   assert.equal(compact(350000),'350 bin');
 });
+
+test('asynchronous decoding completes before selected data/indexes are installed', async () => {
+  const { KB, document }=runtime();
+  document.getElementById=()=>({textContent:'{"encoding":"test"}'});
+  let release;
+  KB.decodeData=()=>new Promise((resolve)=>{release=resolve;});
+  const loaded=KB.loadData();
+  assert.equal(KB.idx,undefined);
+  release(raw);
+  await loaded;
+  assert.equal(KB.idx.course[0].id,'one');
+  assert.equal(KB.data.lessons.one.html,'<p>English</p>');
+});
+test('corrupt transport shows a localized data error and remains switchable', async () => {
+  const {KB,document}=runtime();
+  document.getElementById=()=>({textContent:'{"encoding":"corrupt"}'});
+  KB.decodeData=async()=>{throw Error('corrupt');};
+  await KB.loadData();
+  assert.equal(KB.dataProblem,'The data block could not be read.');
+  assert.deepEqual(plain(KB.data.lessons),{});
+  KB.setLanguage('tr');
+  assert.equal(KB.dataProblem,'Veri bloğu okunamadı.');
+});

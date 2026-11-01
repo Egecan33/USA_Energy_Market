@@ -19,8 +19,7 @@ Three things define success:
    worked example, where it appears in published data.
 3. Nothing is frozen. New transcripts, papers and mined evidence appear on the next build.
 
-Non-goals: accounts, a server, live market data, editing content from the page, an English
-translation of the lessons.
+Non-goals: accounts, a server, live market data and editing content from the page.
 
 ## Decisions
 
@@ -35,9 +34,10 @@ translation of the lessons.
 
 ## Languages
 
-The owner asked for English lessons as the default, with a Turkish option. This is built as a
-separate step after the foundation and the Turkish lessons land. Until that step runs, the page
-is Turkish only, and the foundation should stay as it is.
+The interface defaults to English, with a persistent Turkish option. Existing lessons are
+Turkish; until their English versions are written, English mode shows the available Turkish
+lesson with a visible language notice. A translated interface is not a completed lesson
+translation. Market and data-atlas editorial content likewise retains its actual language.
 
 - A switch in the top bar changes language in place. The choice is stored under `kb-lang`, in
   try/catch, and defaults to `en`. Routes are the same in both languages. `<html lang>` follows.
@@ -99,8 +99,9 @@ dashboard/
     atlas.yaml    data systems and the EPTR crosswalk
     markets.yaml  RTO profiles
     howto.md      the "Nasıl kullanılır" text
-    lessons/      <id>.md
-  vendor/         KaTeX and fonts at pinned versions, with their licences
+    lessons/en/   English <id>.md variants, when written
+    lessons/tr/   Turkish <id>.md variants
+  vendor/         KaTeX, fonts and the offline inflater, pinned and licensed
   tests/          node --test files for pure calculator code
   dist/           build output, git-ignored
 src/kb/dashboard.py          collect, render and assemble
@@ -165,9 +166,16 @@ already filled in with a realistic example, marked as an example.
 
 ## Data Contract
 
-`kb dashboard build` embeds one JSON object in the page as
-`<script type="application/json" id="kb-data">`. Sections with no data yet are empty, never
-missing, and the page shows a designed empty state.
+`kb dashboard build` embeds one transport object in the page as
+`<script type="application/json" id="kb-data">`. The transport is
+`{"encoding":"deflate-base64","data":"..."}`: deterministic zlib-compressed UTF-8 JSON,
+base64 encoded. `KB.decodeData` restores the object below before booting the interface;
+legacy uncompressed objects are also accepted. The browser uses native decompression when
+available, with the pinned, licensed offline inflater as a fallback. Nothing is fetched at
+runtime. The 16,000,000-byte limit applies to the assembled HTML including transport/assets;
+mandatory lessons and guides are never silently removed. Any evidence limit keeps explicit
+total and displayed counts. Sections with no data yet are empty, never missing, and the page
+shows a designed empty state.
 
 ```jsonc
 {
@@ -181,20 +189,24 @@ missing, and the page shows a designed empty state.
   },
   "pillars": [{ "id": "", "name": "" }],
   "tracks": [{
-    "id": "", "title": "", "summary": "", "hue": 1,
-    "lessons": [{ "id": "", "title": "", "minutes": 0, "status": "plan|taslak|dogrulandi", "labs": [""] }]
+    "id": "", "title": "", "title_tr": "", "summary": "", "summary_tr": "", "hue": 1,
+    "lessons": [{ "id": "", "title": "", "title_tr": "", "minutes": 0, "status": "plan|taslak|dogrulandi", "labs": [""] }]
   }],
   "lessons": { "<id>": {
-    "id": "", "track": "", "title": "", "minutes": 0, "status": "", "as_of": "",
-    "html": "", "headings": [{ "id": "", "text": "", "level": 2 }],
-    "labs": [""], "sources": [{ "title": "", "url": "", "section": "" }],
-    "quiz": [{ "q": "", "choices": [""], "answer": 0, "why": "" }]
+    "id": "",
+    "en": null,
+    "tr": {
+      "id": "", "track": "", "title": "", "minutes": 0, "status": "", "as_of": "", "updated": "",
+      "html": "", "headings": [{ "id": "", "text": "", "level": 2 }],
+      "labs": [""], "sources": [{ "title": "", "url": "", "section": "" }],
+      "quiz": [{ "q": "", "choices": [""], "answer": 0, "why": "" }]
+    }
   }},
-  "labs": [{ "id": "", "title": "", "summary": "", "track": "", "lesson": "" }],
+  "labs": [{ "id": "", "title": "", "title_tr": "", "summary": "", "summary_tr": "", "track": "", "lesson": "" }],
   "markets": [{ "id": "", "name": "", "states": [""], "summary": "", "facts": [{ "label": "", "value": "" }], "guide": "" }],
   "atlas": {
     "systems": [{ "id": "", "name": "", "owner": "", "kind": "", "url": "", "access": "", "auth": "", "summary": "", "html": "" }],
-    "crosswalk": [{ "topic": "", "eptr": "", "us": [{ "system": "", "name": "", "note": "" }] }]
+    "crosswalk": [{ "topic": "", "eptr": "", "us": [{ "system": "", "name": "", "name_lang": "en|tr", "note": "" }] }]
   },
   "guides": [{ "id": "", "title": "", "pillars": [""], "status": "", "as_of": "", "html": "", "headings": [] }],
   "terms": [{ "id": "", "name": "", "aliases": [""], "definition": "", "tr": "", "pillars": [""] }],

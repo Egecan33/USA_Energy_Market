@@ -1,0 +1,44 @@
+# GitHub work tracking
+
+GitHub issues are the work queue. AGENTS.md keeps the current handoff and standalone task prompts.
+
+Before starting work, check the existing issue and update it rather than creating a duplicate.
+Each issue records the concrete problem or deliverable, source paths and testable acceptance criteria.
+Use commit references for progress; close an issue only after its criteria and main verification are met.
+Track discoveries as separate issues when they require an independent fix or audit.
+
+## Current queue — 2026-11-02
+
+| Issue | Work |
+|---|---|
+| [#1](https://github.com/Tideseed/USA_Energy_Market/issues/1) | Dashboard: finish the English/Turkish language foundation |
+| [#2](https://github.com/Tideseed/USA_Energy_Market/issues/2) | Translate the71 lessons into source-checked English |
+| [#3](https://github.com/Tideseed/USA_Energy_Market/issues/3) | Complete primary-source audits and mechanics passes for guides and lessons |
+| [#4](https://github.com/Tideseed/USA_Energy_Market/issues/4) | Adversarially review remaining transcript and registry subsystems |
+| [#5](https://github.com/Tideseed/USA_Energy_Market/issues/5) | Repair or explicitly invalidate publisher-compressed Columbia timestamps |
+| [#6](https://github.com/Tideseed/USA_Energy_Market/issues/6) | Track incomplete transcript previews separately from complete episodes |
+| [#7](https://github.com/Tideseed/USA_Energy_Market/issues/7) | Continue validated mining and refresh lessons from new evidence |
+| [#8](https://github.com/Tideseed/USA_Energy_Market/issues/8) | Synthesize seed concepts and reduce vault orphan warnings |
+| [#9](https://github.com/Tideseed/USA_Energy_Market/issues/9) | Create an English field guide from the recovered EPTR systems report |
+| [#10](https://github.com/Tideseed/USA_Energy_Market/issues/10) | Finish live ASR, then acquire the refreshed selection safely |
+| [#11](https://github.com/Tideseed/USA_Energy_Market/issues/11) | Resolve the four document OCR gaps and resume lawful full-text ingestion |
+| [#12](https://github.com/Tideseed/USA_Energy_Market/issues/12) | Reconcile interim podcast hosts with registry metadata |
+| [#13](https://github.com/Tideseed/USA_Energy_Market/issues/13) | Reject bilingual quizzes whose normalized question indices diverge |
+| [#14](https://github.com/Tideseed/USA_Energy_Market/issues/14) | Treat malformed translation frontmatter as absent and keep usable fallback |
+| [#15](https://github.com/Tideseed/USA_Energy_Market/issues/15) | Localize registered calculator metadata when YAML entry is absent |
+| [#16](https://github.com/Tideseed/USA_Energy_Market/issues/16) | Keep citation and atlas language tags faithful to actual source text |
+| [#17](https://github.com/Tideseed/USA_Energy_Market/issues/17) | Clear search active descendant when results disappear |
+| [#18](https://github.com/Tideseed/USA_Energy_Market/issues/18) | Preserve lesson focus and search-origin focus across language changes |
+| [#19](https://github.com/Tideseed/USA_Energy_Market/issues/19) | Correct the disabled coincident-peak option to Do not apply |
+| [#20](https://github.com/Tideseed/USA_Energy_Market/issues/20) | Set embedded calculator language independently of lesson prose |
+| [#21](https://github.com/Tideseed/USA_Energy_Market/issues/21) | Preserve focused chart and table controls across language remounts |
+| [#22](https://github.com/Tideseed/USA_Energy_Market/issues/22) | Hide stale calculator outputs and expose reset for invalid drafts |
+| [#23](https://github.com/Tideseed/USA_Energy_Market/issues/23) | Retain expanded course-map sections when switching language |
+
+The language foundation is in progress on `feat/dashboard-languages`. Its review defects remain
+open until integrated and verified on main. The English lesson translations are a separate issue.
+
+Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.
+Use the repository rules and acceptance criteria above; external GSD contribution approval labels
+are not repository requirements. Existing labels `bug`, `enhancement` and `documentation` classify
+the queue. There are no auto-close actions for incomplete reports.

@@ -235,6 +235,156 @@
   }
 
   KB.registerLab({
+    errorNumberLocale: 'tr',
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Item",
+        "c1": "Return",
+        "c2": "Depreciation",
+        "c3": "Tax",
+        "c4": "Problem",
+        "c5": "million $",
+        "c6": "Gross plant",
+        "c7": "Accumulated depreciation",
+        "c8": "Cannot exceed gross plant.",
+        "c9": "Deferred tax: treated as cost-free funds advanced by customers and deducted from rate base.",
+        "c10": "Materials and spare parts",
+        "c11": "Prepayments",
+        "c12": "O&M, excluding fuel",
+        "c13": "One eighth also enters rate base as working capital.",
+        "c14": "Fuel",
+        "c15": "Depreciation expense",
+        "c16": "Other taxes",
+        "c17": "Property, payroll and other taxes apart from income tax.",
+        "c18": "Revenue credits",
+        "c19": "Other income, such as rent, deducted from the revenue requirement.",
+        "c20": "Debt share",
+        "c21": "Equity is the remainder: 100 minus the debt share.",
+        "c22": "Cost of debt",
+        "c23": "The average authorized US electric ROE was 9.84% in the first half of 2026 (S&P, a secondary source). The H-26 template uses 10.50%.",
+        "c24": "Federal income tax (FIT)",
+        "c25": "State income tax (SIT)",
+        "c26": "Annual sales",
+        "c27": "must be between {p0} and {p1} {p2}",
+        "c28": "{p0}: no number entered. {p1}.",
+        "c29": "{p0}: {p1}; entered {p2}.",
+        "c30": "Debt interest",
+        "c31": "Equity return",
+        "c32": "Income tax",
+        "c33": "Revenue credits",
+        "c34": "Accumulated depreciation cannot exceed gross plant.",
+        "c35": "Rate base is negative. Accumulated depreciation plus ADIT is too large relative to gross plant.",
+        "c36": "Revenue credits exceed all expenses and return. The revenue requirement cannot be negative.",
+        "c37": "Example",
+        "c38": "ROE +50 basis points",
+        "c39": "10.50% ROE, H-26 template",
+        "c40": "60% debt share",
+        "c41": "Plant +$1 billion",
+        "c42": "Revenue requirement",
+        "c43": "Example: a vertically integrated utility. The numbers are illustrative; the rules are real.",
+        "c44": "Capital structure and return",
+        "c45": "Annual expenses",
+        "c46": "Taxes and sales",
+        "c47": "Calculation stopped. Correct the inputs below to restore the results.",
+        "c48": "million \\$",
+        "c49": "other",
+        "c50": "Sales",
+        "c51": "Inputs to correct",
+        "c52": "Revenue requirement, item by item",
+        "c53": " Return plus income tax accounts for {p0}% of the requirement.",
+        "c54": "The requirement is {p0} million $, giving an average rate of {p1} cent/kWh, or {p2} $/MWh.{p3}",
+        "c55": "The equity share is zero. Neither ROE nor income tax changes the result.",
+        "c56": "A 50-basis-point ROE change means {p0} million $, or {p1} cent/kWh. ",
+        "c57": "Customers pay {p0} $ for each 1 $ of equity return. The cost of debt does not change this tax amount. ",
+        "c58": "Each additional $1 billion of rate base adds {p0} million $ in annual return and tax, before depreciation.",
+        "c59": "Average rate by ROE, cent/kWh",
+        "c60": "Including income tax",
+        "c61": "Without the tax gross-up",
+        "c62": "Revenue requirement components, million $",
+        "c63": "Who regulates: states regulate distribution and, in vertically integrated states, generation; FERC regulates transmission. ",
+        "c64": "The sum is the same; ROE and the test year differ. ROE is contested in an open proceeding.",
+        "c65": "Published data: the components can be traced to FERC Form 1. The H-26 template draws transmission O&M from 321.112.b, ",
+        "c66": "depreciation from 336.7.b&d and property tax from 263.10.i. ",
+        "c67": "PJM publishes each transmission owner's completed formula-rate worksheets.",
+        "c68": "Simplifications: preferred stock, construction work in progress (CWIP), and the H-26 p and TEP terms are omitted. ",
+        "c69": "Balances are single values rather than the filing's 13-month averages. The rate here averages across all customer classes; class allocation is a separate calculation."
+      },
+      "tr": {
+        "c0": "Kalem",
+        "c1": "Getiri",
+        "c2": "Amortisman",
+        "c3": "Vergi",
+        "c4": "Sorun",
+        "c5": "milyon $",
+        "c6": "Brüt tesis (gross plant)",
+        "c7": "Birikmiş amortisman",
+        "c8": "Brüt tesisi aşamaz.",
+        "c9": "Ertelenmiş vergi. Müşterinin önden ödediği, maliyetsiz bir fon sayılır ve rate base'den düşülür.",
+        "c10": "Malzeme ve yedek parça",
+        "c11": "Ön ödemeler (prepayments)",
+        "c12": "O&M, yakıt hariç",
+        "c13": "Sekizde biri işletme sermayesi olarak rate base'e de girer.",
+        "c14": "Yakıt",
+        "c15": "Amortisman gideri",
+        "c16": "Diğer vergiler",
+        "c17": "Emlak, bordro ve benzeri, gelir vergisi dışındaki vergiler.",
+        "c18": "Gelir kredileri (revenue credits)",
+        "c19": "Kira gibi diğer gelirler. Gelir gereksiniminden düşülür.",
+        "c20": "Borç payı",
+        "c21": "Özkaynak payı kalan kısımdır: 100 eksi borç payı.",
+        "c22": "Borç maliyeti",
+        "c23": "ABD'de izin verilen ortalama elektrik ROE'si 2026 ilk yarıda %9,84 (S&P, ikincil kaynak). H-26 şablonunda %10,50.",
+        "c24": "Federal gelir vergisi (FIT)",
+        "c25": "Eyalet gelir vergisi (SIT)",
+        "c26": "Yıllık satış",
+        "c27": "{p0} ile {p1} {p2} arasında olmalı",
+        "c28": "{p0}: sayı girilmedi. {p1}.",
+        "c29": "{p0}: {p1}, girilen {p2}.",
+        "c30": "Borç faizi",
+        "c31": "Özkaynak getirisi",
+        "c32": "Gelir vergisi",
+        "c33": "Gelir kredileri",
+        "c34": "Birikmiş amortisman brüt tesisi aşamaz.",
+        "c35": "Rate base sıfırın altına düştü. Birikmiş amortisman ve ADIT birlikte brüt tesise göre çok yüksek.",
+        "c36": "Gelir kredileri tüm giderleri ve getiriyi aşıyor. Gelir gereksinimi sıfırın altına inemez.",
+        "c37": "Örnek",
+        "c38": "ROE +50 baz puan",
+        "c39": "ROE %10,50, H-26 şablonu",
+        "c40": "Borç payı %60",
+        "c41": "Tesis +1 milyar $",
+        "c42": "Gelir gereksinimi",
+        "c43": "Örnek: dikey entegre bir şirket. Sayılar temsilîdir, kurallar gerçek.",
+        "c44": "Sermaye yapısı ve getiri",
+        "c45": "Yıllık giderler",
+        "c46": "Vergi ve satış",
+        "c47": "Hesap durdu. Aşağıdaki girdileri düzeltince sonuçlar geri gelir.",
+        "c48": "milyon \\$",
+        "c49": "diğer",
+        "c50": "Satış",
+        "c51": "Düzeltilecek girdiler",
+        "c52": "Gelir gereksinimi, kalem kalem",
+        "c53": " Getiri artı gelir vergisinin gereksinimdeki payı: %{p0}.",
+        "c54": "Gereksinim {p0} milyon $, ortalama fiyat {p1} cent/kWh, yani {p2} $/MWh.{p3}",
+        "c55": "Özkaynak payı sıfır. ROE de gelir vergisi de sonucu etkilemiyor.",
+        "c56": "ROE'de 50 baz puan {p0} milyon $ veya {p1} cent/kWh ediyor. ",
+        "c57": "Müşteri 1 $ özkaynak getirisi için {p0} $ öder. Borç maliyeti bu vergi kalemini değiştirmez. ",
+        "c58": "Rate base'e eklenen her 1 milyar $ ise yılda {p0} milyon $ getiri ve vergi ekler, amortisman hariç.",
+        "c59": "ROE'ye göre ortalama fiyat, cent/kWh",
+        "c60": "Gelir vergisi dahil",
+        "c61": "Vergi eklenmeseydi",
+        "c62": "Gelir gereksinimi kalemleri, milyon $",
+        "c63": "Kim düzenler: dağıtımı ve dikey entegre eyaletlerde üretimi eyaletler, iletimi FERC düzenler. ",
+        "c64": "Toplama aynıdır, ROE ve test yılı değişir. ROE açık davada tartışılır.",
+        "c65": "Yayımlanmış veride: kalemler FERC Form 1'e kadar izlenir. H-26 şablonu iletim O&M'ini 321.112.b, ",
+        "c66": "amortismanı 336.7.b&d, emlak vergisini 263.10.i satırlarından alır. ",
+        "c67": "PJM her iletim sahibinin doldurulmuş formül tarifesi çalışma sayfalarını yayımlar.",
+        "c68": "Basitleştirmeler: preferred stock, yapım halindeki tesis (CWIP) ve H-26'daki p ile TEP terimleri yok. ",
+        "c69": "Bakiyeler dosyadaki 13 aylık ortalama yerine tek sayı. Burada fiyat tüm sınıfların ortalamasıdır, sınıflara dağıtım ayrı bir hesap."
+      }
+    },
+    // END LANGUAGE COPY
     id: 'gelir-hesabi',
     title: 'Gelir gereksinimi',
     defaults: DEFAULTS,
@@ -244,10 +394,10 @@
       const { num } = api.format;
       const number = (key) => api.number(key, LIMITS[key]);
 
-      api.example('Örnek: dikey entegre bir şirket. Sayılar temsilîdir, kurallar gerçek.');
+      api.example(api.t('c43'));
       api.presets(PRESETS);
 
-      api.group('Sermaye yapısı ve getiri');
+      api.group(api.t('c44'));
       api.slider('ke', LIMITS.ke);
       api.slider('wd', LIMITS.wd);
       number('kd');
@@ -259,19 +409,19 @@
       number('materials');
       number('prepay');
 
-      api.group('Yıllık giderler');
+      api.group(api.t('c45'));
       number('om');
       number('fuel');
       number('dep');
       number('otherTax');
       number('credits');
 
-      api.group('Vergi ve satış');
+      api.group(api.t('c46'));
       number('fit');
       number('sit');
       number('sales');
 
-      api.text((v, r) => (r.ok ? '' : 'Hesap durdu. Aşağıdaki girdileri düzeltince sonuçlar geri gelir.'));
+      api.text((v, r) => (r.ok ? '' : api.t('c47')));
 
       api.formula((v, r, tex) => {
         if (!r.ok) return [];
@@ -304,34 +454,34 @@
       api.table((v, r) => {
         if (!r.ok) {
           return {
-            caption: 'Düzeltilecek girdiler',
-            columns: ['Sorun'],
+            caption: api.t('c51'),
+            columns: [api.t('c4')],
             rows: r.problems.map((problem) => [problem]),
           };
         }
         const cents = (value) => num((value / v.sales) * 100, 3);
         return {
-          caption: 'Gelir gereksinimi, kalem kalem',
-          columns: ['Kalem', MONEY, 'cent/kWh'],
+          caption: api.t('c52'),
+          columns: [api.t('c0'), MONEY, 'cent/kWh'],
           rows: [
             ...r.items.map((item) => [item.label, num(item.value, 1), cents(item.value)]),
-            { total: true, cells: ['Gelir gereksinimi', num(r.rr, 1), num(r.price, 3)] },
+            { total: true, cells: [api.t('c42'), num(r.rr, 1), num(r.price, 3)] },
           ],
         };
       });
 
       api.text((v, r) => {
         if (!r.ok) return '';
-        const share = r.rr > 0 ? ` Getiri artı gelir vergisinin gereksinimdeki payı: %${num(((r.ret + r.tax) / r.rr) * 100, 1)}.` : '';
-        return `Gereksinim ${num(r.rr, 1)} milyon $, ortalama fiyat ${num(r.price, 3)} cent/kWh, yani ${num(r.priceMwh, 2)} $/MWh.${share}`;
+        const share = r.rr > 0 ? api.t('c53', { p0: num(((r.ret + r.tax) / r.rr) * 100, 1) }) : '';
+        return api.t('c54', { p0: num(r.rr, 1), p1: num(r.price, 3), p2: num(r.priceMwh, 2), p3: share });
       });
 
       api.text((v, r) => {
         if (!r.ok) return '';
-        if (r.we === 0) return 'Özkaynak payı sıfır. ROE de gelir vergisi de sonucu etkilemiyor.';
-        return `ROE'de 50 baz puan ${num(r.roe50, 1)} milyon $ veya ${num(r.roe50Cent, 3)} cent/kWh ediyor. `
-          + `Müşteri 1 $ özkaynak getirisi için ${num(r.grossUp, 2)} $ öder. Borç maliyeti bu vergi kalemini değiştirmez. `
-          + `Rate base'e eklenen her 1 milyar $ ise yılda ${num(r.preTaxWacc * 1000, 1)} milyon $ getiri ve vergi ekler, amortisman hariç.`;
+        if (r.we === 0) return api.t('c55');
+        return api.t('c56', { p0: num(r.roe50, 1), p1: num(r.roe50Cent, 3) })
+          + api.t('c57', { p0: num(r.grossUp, 2) })
+          + api.t('c58', { p0: num(r.preTaxWacc * 1000, 1) });
       });
 
       api.chart((v, r) => {
@@ -339,12 +489,12 @@
         const points = sweep(v).map((roe) => [roe, calculate({ ...v, ke: roe })]);
         return {
           type: 'line',
-          title: 'ROE\'ye göre ortalama fiyat, cent/kWh',
+          title: api.t('c59'),
           x: { label: 'ROE, %', format: (roe) => num(roe, roe % 1 === 0 ? 0 : 2) },
           y: { format: (value) => `${num(value, 3)} cent/kWh`, tick: (value) => num(value, 2) },
           series: [
-            { name: 'Gelir vergisi dahil', points: points.map(([roe, one]) => [roe, one.price]) },
-            { name: 'Vergi eklenmeseydi', points: points.map(([roe, one]) => [roe, one.price - one.taxCents]) },
+            { name: api.t('c60'), points: points.map(([roe, one]) => [roe, one.price]) },
+            { name: api.t('c61'), points: points.map(([roe, one]) => [roe, one.price - one.taxCents]) },
           ],
           marker: v.ke,
         };
@@ -353,21 +503,21 @@
       api.chart((v, r) => (r.ok
         ? {
           type: 'bar',
-          title: 'Gelir gereksinimi kalemleri, milyon $',
+          title: api.t('c62'),
           items: r.items,
           format: (value) => num(value, 1),
         }
         : null));
 
-      api.note('Kim düzenler: dağıtımı ve dikey entegre eyaletlerde üretimi eyaletler, iletimi FERC düzenler. '
-        + 'Toplama aynıdır, ROE ve test yılı değişir. ROE açık davada tartışılır.');
+      api.note(api.t('c63')
+        + api.t('c64'));
 
-      api.note('Yayımlanmış veride: kalemler FERC Form 1\'e kadar izlenir. H-26 şablonu iletim O&M\'ini 321.112.b, '
-        + 'amortismanı 336.7.b&d, emlak vergisini 263.10.i satırlarından alır. '
-        + 'PJM her iletim sahibinin doldurulmuş formül tarifesi çalışma sayfalarını yayımlar.');
+      api.note(api.t('c65')
+        + api.t('c66')
+        + api.t('c67'));
 
-      api.note('Basitleştirmeler: preferred stock, yapım halindeki tesis (CWIP) ve H-26\'daki p ile TEP terimleri yok. '
-        + 'Bakiyeler dosyadaki 13 aylık ortalama yerine tek sayı. Burada fiyat tüm sınıfların ortalamasıdır, sınıflara dağıtım ayrı bir hesap.');
+      api.note(api.t('c68')
+        + api.t('c69'));
     },
   });
 })();

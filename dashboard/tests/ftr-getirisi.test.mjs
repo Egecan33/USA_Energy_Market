@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   14-calc-ftr-virtuals-hedging.md
 //     Calculation 2 (the 50 MW December 2026 position) and Calculation 8 (the funding hour)
@@ -18,7 +19,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

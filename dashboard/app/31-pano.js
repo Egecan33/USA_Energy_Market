@@ -5,12 +5,15 @@
   const KB = window.KB;
   const { h, fmt } = KB;
 
+  const quantity = (kind, count) => KB.t(`view.quantity.${kind}.${Number(count) === 1 ? 'one' : 'other'}`, { count: fmt.int(count) });
+  const counted = (key, count, params) => KB.t(`${key}${Number(count) === 1 ? '.one' : ''}`, params);
+
   function score() {
     const { total, written, done, minutesLeft } = KB.progress.summary();
     if (!total) return null;
-    const parts = [KB.t('view.progress.done', { done: fmt.int(done), total: fmt.int(total) })];
+    const parts = [counted('view.progress.done', total, { done: fmt.int(done), total: fmt.int(total) })];
     if (written < total) parts.push(KB.t('view.progress.written', { count: fmt.int(written) }));
-    if (minutesLeft) parts.push(KB.t('view.progress.remaining', { count: fmt.int(minutesLeft) }));
+    if (minutesLeft) parts.push(counted('view.progress.remaining', minutesLeft, { count: fmt.int(minutesLeft) }));
     return parts.join(', ');
   }
 
@@ -27,7 +30,7 @@
       h('p', { class: 'next-lesson__name' }, h('a', { href: `#ders-${next.id}` }, next.title)),
       KB.ui.facts([
         [KB.t('view.track'), next.track.title],
-        [KB.t('view.duration'), next.minutes ? KB.t('view.minutes', { count: fmt.int(next.minutes) }) : ''],
+        [KB.t('view.duration'), next.minutes ? counted('view.minutes', next.minutes, { count: fmt.int(next.minutes) }) : ''],
         [KB.t('view.status'), KB.ui.statusName(next.status)],
       ]),
       h('p', null, written
@@ -41,20 +44,20 @@
     const { stats, as_of: asOf } = KB.data;
     const notes = stats.notes === undefined ? stats.terms + stats.guides : stats.notes;
     const stations = [
-      { count: stats.shows_with_feed, label: KB.t('view.feed'), note: KB.t('view.pipeline.shows', { count: fmt.int(stats.shows) }) },
+      { count: stats.shows_with_feed, label: KB.t('view.feed'), note: KB.t('view.pipeline.shows', { shows: quantity('show', stats.shows) }) },
       {
         count: stats.selected,
         label: KB.t('view.selected.episodes'),
-        note: KB.t('view.pipeline.episodes', { count: fmt.int(stats.episodes), hours: fmt.int(stats.selected_hours) }),
+        note: KB.t('view.pipeline.episodes', { episodes: quantity('episode', stats.episodes), hours: quantity('hour', stats.selected_hours) }),
       },
       { count: stats.transcripts, label: KB.t('view.transcript'), note: KB.t('view.for.selected.episodes') },
       {
         count: stats.mined_episodes + stats.mined_documents,
         label: KB.t('view.mined.sources'),
-        note: KB.t('view.pipeline.mined', { episodes: fmt.int(stats.mined_episodes), documents: fmt.int(stats.mined_documents) }),
+        note: KB.t('view.pipeline.mined', { episodes: quantity('episode', stats.mined_episodes), documents: quantity('document', stats.mined_documents) }),
       },
-      { count: notes, label: KB.t('view.notes'), note: KB.t('view.pipeline.notes', { terms: fmt.int(stats.terms), guides: fmt.int(stats.guides) }) },
-      { count: stats.lessons_written, label: KB.t('view.written.lessons'), note: KB.t('view.pipeline.planned', { count: fmt.int(stats.lessons_planned) }) },
+      { count: notes, label: KB.t('view.notes'), note: KB.t('view.pipeline.notes', { terms: quantity('term', stats.terms), guides: quantity('guide', stats.guides) }) },
+      { count: stats.lessons_written, label: KB.t('view.written.lessons'), note: KB.t('view.pipeline.planned', { lessons: quantity('lesson', stats.lessons_planned) }) },
     ];
     return h('section', { class: 'pipeline' },
       h('h2', { class: 'section-title' }, KB.t('view.knowledge.base')),

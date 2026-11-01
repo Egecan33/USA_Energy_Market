@@ -282,6 +282,10 @@
     },
   });
 
+  function sourceHead(title) {
+    return h('div', { lang: 'en' }, KB.ui.pageHead(title, ''));
+  }
+
   function detailLine(label, value) {
     return value ? [label, value] : null;
   }
@@ -289,7 +293,7 @@
   function showPage(show) {
     const episodes = KB.data.episodes.filter((episode) => episode && episode.show === show.id).sort(bySignalThenDate).slice(0, 20);
     return [
-      KB.ui.pageHead(show.name, ''),
+      sourceHead(show.name),
       show.focus ? h('p', { class: 'read-text', lang: 'en' }, show.focus) : null,
       show.perspective ? h('p', { class: 'read-text', lang: 'en' }, show.perspective) : null,
       KB.ui.facts([
@@ -309,7 +313,7 @@
 
   function episodePage(episode) {
     return [
-      KB.ui.pageHead(episode.title || episode.id, ''),
+      sourceHead(episode.title || episode.id),
       episode.one_liner ? h('p', { class: 'read-text', lang: 'en' }, episode.one_liner) : null,
       episode.summary ? h('p', { class: 'read-text', lang: 'en' }, episode.summary) : null,
       KB.ui.facts([
@@ -325,7 +329,7 @@
 
   function documentPage(doc) {
     return [
-      KB.ui.pageHead(doc.title || doc.id, ''),
+      sourceHead(doc.title || doc.id),
       h('p', { class: 'row__meta', lang: 'en' }, metaOfDocument(doc)),
       doc.why ? h('p', { class: 'read-text', lang: 'en' }, doc.why) : null,
       doc.summary ? h('p', { class: 'read-text', lang: 'en' }, doc.summary) : null,
@@ -341,7 +345,7 @@
 
   function datasetPage(set) {
     return [
-      KB.ui.pageHead(set.name || set.id, ''),
+      sourceHead(set.name || set.id),
       set.what ? h('p', { class: 'read-text', lang: 'en' }, set.what) : null,
       KB.ui.facts([
         detailLine(KB.t('view.publisher'), set.publisher),

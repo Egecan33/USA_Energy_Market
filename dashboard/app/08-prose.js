@@ -79,7 +79,7 @@
       if (!id) continue;
       const meta = KB.idx.lab.get(id);
       const lab = KB.getLab(id);
-      const title = (meta && meta.title) || (lab && lab.title) || id;
+      const title = (meta && meta.title) || (lab && KB.labText(lab, lab.title)) || id;
       const occurrence = occurrences.get(id) || 0;
       occurrences.set(id, occurrence + 1);
       const instanceKey = options && options.lessonId ? `lesson:${options.lessonId}:${id}:${occurrence}` : undefined;

@@ -10,8 +10,10 @@
 
 labs:
   - id: lmp-3bara
-    title: "3 baralı LMP"
-    summary: "Hat limitini ve teklifleri değiştir, baralar ayrılırken LMP'nin ve tıkanıklık rantının nasıl oluştuğunu gör."
+    title: "Three-bus LMP"
+    title_tr: "3 baralı LMP"
+    summary: "Change line limits and generator offers to see how nodal prices separate and congestion rent arises."
+    summary_tr: "Hat limitini ve teklifleri değiştir, baralar ayrılırken LMP'nin ve tıkanıklık rantının nasıl oluştuğunu gör."
     track: fiyat
     lesson: lmp-bilesenleri
     formula: |-
@@ -29,8 +31,10 @@ labs:
     notes: "10-calc-clearing-lmp.md > Calculation 3. LMP from dual variables, with congestion ; 10-calc-clearing-lmp.md > Calculation 18. Negative LMP"
 
   - id: fast-start
-    title: "Fast-start: fiyat mı uplift mi"
-    summary: "Yükü ve başlatma maliyetini değiştir, pricing run fiyatı yükseltirken uplift'in nasıl düştüğünü gör."
+    title: "Fast-start: price or uplift?"
+    title_tr: "Fast-start: fiyat mı uplift mi"
+    summary: "Change load and start-up costs to see how a pricing run raises LMP while reducing uplift."
+    summary_tr: "Yükü ve başlatma maliyetini değiştir, pricing run fiyatı yükseltirken uplift'in nasıl düştüğünü gör."
     track: fiyat
     lesson: pricing-run
     formula: |-
@@ -46,8 +50,10 @@ labs:
     notes: "10-calc-clearing-lmp.md > Calculation 10. Fast-start pricing: integer relaxation and composite offers"
 
   - id: iki-uzlastirma
-    title: "İki uzlaştırma"
-    summary: "Üretimi ve fiyatları değiştir, day-ahead satışın real-time'da nasıl kapandığını ve sapma payının neti ne kadar düşürdüğünü gör."
+    title: "Two-settlement system"
+    title_tr: "İki uzlaştırma"
+    summary: "Change output and prices to see how a day-ahead sale settles in real time and how deviation charges affect net revenue."
+    summary_tr: "Üretimi ve fiyatları değiştir, day-ahead satışın real-time'da nasıl kapandığını ve sapma payının neti ne kadar düşürdüğünü gör."
     track: uzlasma
     lesson: iki-asamali-uzlasma
     formula: |-
@@ -64,8 +70,10 @@ labs:
     notes: "11-calc-settlement-uplift.md > Calculation 1.1: generator ; 11-calc-settlement-uplift.md > Calculation 7.1: the same plant, the same deviation ; 11-calc-settlement-uplift.md > Code and output for Question 1 ; 11-calc-settlement-uplift.md > Code and output for Question 7"
 
   - id: uplift-makewhole
-    title: "Make-whole ve uplift dağıtımı"
-    summary: "Ünitenin maliyetini ve LMP'yi değiştir, make-whole kredisinin sapma yapanlara nasıl paylaştırıldığını gör."
+    title: "Make-whole and uplift allocation"
+    title_tr: "Make-whole ve uplift dağıtımı"
+    summary: "Change unit costs and LMP to see how make-whole credits are allocated to deviating participants."
+    summary_tr: "Ünitenin maliyetini ve LMP'yi değiştir, make-whole kredisinin sapma yapanlara nasıl paylaştırıldığını gör."
     track: uzlasma
     lesson: uplift-mantigi
     formula: |-
@@ -79,8 +87,10 @@ labs:
     notes: "11-calc-settlement-uplift.md > Calculation 4.1: PJM operating reserve credit and charge ; 11-calc-settlement-uplift.md > Why the netting window matters ; 11-calc-settlement-uplift.md > Code and output for Question 4"
 
   - id: rezerv-kitlik
-    title: "Rezerv kıtlığı ve LMP"
-    summary: "Yükü artır, rezerv eğrisinin basamakları aşıldıkça LMP'nin ucuz üniteye rağmen nasıl sıçradığını gör."
+    title: "Reserve scarcity and LMP"
+    title_tr: "Rezerv kıtlığı ve LMP"
+    summary: "Raise load to see LMP jump as reserve demand steps are crossed, even with low-cost generation available."
+    summary_tr: "Yükü artır, rezerv eğrisinin basamakları aşıldıkça LMP'nin ucuz üniteye rağmen nasıl sıçradığını gör."
     track: rezerv
     lesson: ortak-optimizasyon
     formula: |-
@@ -94,8 +104,10 @@ labs:
     notes: "10-calc-clearing-lmp.md > Calculation 13. Co-optimized reserves and shortage pricing ; 12-calc-reserves-scarcity-as.md > Calculation 3.1: the opportunity cost identity"
 
   - id: vrr-egrisi
-    title: "PJM VRR eğrisi"
-    summary: "CONE, E&AS ve ELCC değerini değiştir, tavan ve tabanlı VRR eğrisinin yeni şeklini ve takas fiyatını gör."
+    title: "PJM VRR curve"
+    title_tr: "PJM VRR eğrisi"
+    summary: "Change CONE, E&AS and ELCC to see how the cap, floor and VRR curve shape the clearing price."
+    summary_tr: "CONE, E&AS ve ELCC değerini değiştir, tavan ve tabanlı VRR eğrisinin yeni şeklini ve takas fiyatını gör."
     track: kapasite
     lesson: rpm-talep-egrisi
     formula: |-
@@ -111,8 +123,10 @@ labs:
     notes: "13-calc-capacity-adequacy.md > Calculation 1.3: The VRR curve and the collar"
 
   - id: pai-ceza
-    title: "PAI cezası"
-    summary: "Dengeleme oranını ve ünitenin üretimini değiştir, tek bir kıtlık aralığının yıllık gelire karşı ne ettiğini gör."
+    title: "PAI penalty"
+    title_tr: "PAI cezası"
+    summary: "Change the balancing ratio and unit output to compare one scarcity interval with annual capacity revenue."
+    summary_tr: "Dengeleme oranını ve ünitenin üretimini değiştir, tek bir kıtlık aralığının yıllık gelire karşı ne ettiğini gör."
     track: kapasite
     lesson: performans-cezalari
     formula: |-
@@ -126,8 +140,10 @@ labs:
     notes: "13-calc-capacity-adequacy.md > Calculation 5.1: PJM Performance Assessment Intervals"
 
   - id: ftr-getirisi
-    title: "FTR getirisi ve ödeme oranı"
-    summary: "Müzayede fiyatını, gerçekleşen farkı ve ödeme oranını değiştir, obligation ve option getirisini karşılaştır."
+    title: "FTR returns and payout ratio"
+    title_tr: "FTR getirisi ve ödeme oranı"
+    summary: "Change auction prices, realized spreads and funding to compare obligation and option returns."
+    summary_tr: "Müzayede fiyatını, gerçekleşen farkı ve ödeme oranını değiştir, obligation ve option getirisini karşılaştır."
     track: ftr
     lesson: ftr-temelleri
     formula: |-
@@ -140,8 +156,10 @@ labs:
     notes: "14-calc-ftr-virtuals-hedging.md > 2. FTR payoff and position value (obligation and option) ; 14-calc-ftr-virtuals-hedging.md > 8. Underfunding and the funding waterfall"
 
   - id: sanal-teklif
-    title: "INC ve DEC kârı"
-    summary: "Day-ahead ve real-time fiyatlarını değiştir, uplift oranının INC ve DEC kârını nasıl erittiğini gör."
+    title: "INC and DEC profit"
+    title_tr: "INC ve DEC kârı"
+    summary: "Change day-ahead and real-time prices to see how uplift erodes virtual trading profits."
+    summary_tr: "Day-ahead ve real-time fiyatlarını değiştir, uplift oranının INC ve DEC kârını nasıl erittiğini gör."
     track: ftr
     lesson: sanal-islemler
     formula: |-
@@ -154,8 +172,10 @@ labs:
     notes: "14-calc-ftr-virtuals-hedging.md > 10. INC and DEC profit and loss ; 14-calc-ftr-virtuals-hedging.md > 12. Uplift exposure"
 
   - id: ppa-sekil
-    title: "Aynı PPA, üç sonuç"
-    summary: "Saatlik üretimi, hub ve düğüm fiyatlarını değiştir, aynı $28 sözleşmenin üç yapıda ne getirdiğini gör."
+    title: "One PPA, three outcomes"
+    title_tr: "Aynı PPA, üç sonuç"
+    summary: "Change hourly generation, hub and node prices to compare three structures for the same $28 contract."
+    summary_tr: "Saatlik üretimi, hub ve düğüm fiyatlarını değiştir, aynı $28 sözleşmenin üç yapıda ne getirdiğini gör."
     track: ftr
     lesson: ppa
     formula: |-
@@ -169,8 +189,10 @@ labs:
     notes: "14-calc-ftr-virtuals-hedging.md > 24. Virtual PPA (contract for differences) ; 14-calc-ftr-virtuals-hedging.md > 25. Shape and volume risk ; 14-calc-ftr-virtuals-hedging.md > Code for question 5"
 
   - id: gelir-hesabi
-    title: "Gelir gereksinimi"
-    summary: "Rate base, ROE ve sermaye yapısını değiştir, gelir gereksiniminin ve kWh fiyatının nasıl oynadığını gör."
+    title: "Revenue requirement"
+    title_tr: "Gelir gereksinimi"
+    summary: "Change rate base, ROE and capital structure to see how the revenue requirement and average electricity rate move."
+    summary_tr: "Rate base, ROE ve sermaye yapısını değiştir, gelir gereksiniminin ve kWh fiyatının nasıl oynadığını gör."
     track: tarife
     lesson: gelir-gereksinimi
     formula: |-
@@ -184,8 +206,10 @@ labs:
     notes: "15-calc-utility-retail-policy.md > Calculation 1: the revenue requirement (rate base, WACC, depreciation, taxes)"
 
   - id: zirve-yuku
-    title: "4CP, 12CP ve zirve kesintisi"
-    summary: "Aylık zirve yüklerini ve kesinti kararını değiştir, 1CP, 4CP ve 12CP faturalarını karşılaştır."
+    title: "4CP, 12CP and peak curtailment"
+    title_tr: "4CP, 12CP ve zirve kesintisi"
+    summary: "Change monthly peak loads and curtailment choices to compare 1CP, 4CP and 12CP bills."
+    summary_tr: "Aylık zirve yüklerini ve kesinti kararını değiştir, 1CP, 4CP ve 12CP faturalarını karşılaştır."
     track: tarife
     lesson: zirve-bedelleri
     formula: |-
@@ -200,8 +224,10 @@ labs:
     notes: "15-calc-utility-retail-policy.md > Calculation 6: ERCOT 4CP and the proposed 12CP"
 
   - id: spark-spread
-    title: "Spark spread ve ısı oranı"
-    summary: "Elektrik, gaz, baz, ısı oranı ve karbon fiyatını değiştir, marjı ve örtük ısı oranını gör."
+    title: "Spark spread and heat rate"
+    title_tr: "Spark spread ve ısı oranı"
+    summary: "Change power, gas, basis, heat rate and carbon prices to explore margins and implied heat rates."
+    summary_tr: "Elektrik, gaz, baz, ısı oranı ve karbon fiyatını değiştir, marjı ve örtük ısı oranını gör."
     track: gaz
     lesson: spark-isi-orani
     formula: |-

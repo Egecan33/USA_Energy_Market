@@ -1078,7 +1078,7 @@ def test_the_sides_meta_needs_both_gutters(paths, rules, expected):
 
 def test_vendored_fonts_become_base64_font_faces(paths):
     page, _ = build(paths)
-    latin = (paths.dashboard_vendor / "fonts" / "barlow" / "barlow-latin-400-normal.woff2")
+    latin = paths.dashboard_vendor / "fonts" / "barlow" / "barlow-latin-400-normal.woff2"
     encoded = base64.b64encode(latin.read_bytes()).decode("ascii")
     assert f"data:font/woff2;base64,{encoded}" in page
     assert 'font-family:"Barlow";font-style:normal;font-weight:400' in page
@@ -1160,9 +1160,7 @@ def test_the_command_prints_the_output_and_each_section(paths):
 
 def test_the_open_flag_opens_the_page(paths, monkeypatch):
     calls = []
-    monkeypatch.setattr(
-        dashboard_command.subprocess, "run", lambda args, **_: calls.append(args)
-    )
+    monkeypatch.setattr(dashboard_command.subprocess, "run", lambda args, **_: calls.append(args))
     result = CliRunner().invoke(app, ["dashboard", "build", "--open"])
     assert result.exit_code == 0, result.output
     assert calls == [["open", str(paths.dashboard_output)]]
@@ -1170,9 +1168,7 @@ def test_the_open_flag_opens_the_page(paths, monkeypatch):
 
 def test_without_the_flag_nothing_opens(paths, monkeypatch):
     calls = []
-    monkeypatch.setattr(
-        dashboard_command.subprocess, "run", lambda args, **_: calls.append(args)
-    )
+    monkeypatch.setattr(dashboard_command.subprocess, "run", lambda args, **_: calls.append(args))
     CliRunner().invoke(app, ["dashboard", "build"])
     assert calls == []
 
@@ -1188,7 +1184,13 @@ def test_the_command_fails_when_the_page_is_over_the_limit(paths, monkeypatch):
 
 def test_vendor_keeps_licences_and_a_readme():
     assert (VENDOR / "README.md").is_file()
-    for family in ("fflate", "katex", "fonts/barlow", "fonts/barlow-semi-condensed", "fonts/source-serif-4"):
+    for family in (
+        "fflate",
+        "katex",
+        "fonts/barlow",
+        "fonts/barlow-semi-condensed",
+        "fonts/source-serif-4",
+    ):
         assert (VENDOR / family / "LICENSE").is_file(), family
 
 
@@ -1237,8 +1239,12 @@ def language_lesson(paths, language, text=None):
 
 def test_bilingual_lessons_keep_full_actual_variants_and_unique_counts(paths):
     tr = language_lesson(paths, "tr")
-    english = tr.read_text(encoding="utf-8").replace("LMP'nin üç bileşeni", "The three LMP components")
-    english = english.replace("status: taslak", "status: dogrulandi").replace("as_of: 2026-10-30", "as_of: 2026-10-31")
+    english = tr.read_text(encoding="utf-8").replace(
+        "LMP'nin üç bileşeni", "The three LMP components"
+    )
+    english = english.replace("status: taslak", "status: dogrulandi").replace(
+        "as_of: 2026-10-30", "as_of: 2026-10-31"
+    )
     english = english.replace("minutes: 20", "minutes: 20\nupdated: 2026-11-01")
     language_lesson(paths, "en", english)
     _, data = build(paths)
@@ -1254,7 +1260,9 @@ def test_bilingual_lessons_keep_full_actual_variants_and_unique_counts(paths):
     assert data["as_of"] == "2026-10-31"
 
 
-@pytest.mark.parametrize("invalid", ["", "---\ntitle: [broken\n---\nBody", "---\ntitle: Empty\n---\n   "])
+@pytest.mark.parametrize(
+    "invalid", ["", "---\ntitle: [broken\n---\nBody", "---\ntitle: Empty\n---\n   "]
+)
 def test_unusable_translation_is_absent_while_turkish_remains(paths, invalid):
     language_lesson(paths, "tr")
     language_lesson(paths, "en", invalid)
@@ -1273,9 +1281,24 @@ def test_language_folder_has_priority_over_legacy_flat_file(paths):
 
 
 def test_catalogues_preserve_both_language_labels(paths):
-    edit_yaml(paths.dashboard_content / "tracks.yaml", lambda raw: raw["tracks"][0].update(title="Pricing", title_tr="Fiyat", summary="Prices", summary_tr="Fiyatlar"))
-    edit_yaml(paths.dashboard_content / "tracks.yaml", lambda raw: raw["tracks"][0]["lessons"][1].update(title="FTR basics", title_tr="FTR temelleri", bridge_tr="Türkçe açıklama"))
-    edit_yaml(paths.dashboard_content / "labs.yaml", lambda raw: raw["labs"][0].update(title="LMP lab", title_tr="LMP deneyi", summary_tr="Türkçe özet"))
+    edit_yaml(
+        paths.dashboard_content / "tracks.yaml",
+        lambda raw: raw["tracks"][0].update(
+            title="Pricing", title_tr="Fiyat", summary="Prices", summary_tr="Fiyatlar"
+        ),
+    )
+    edit_yaml(
+        paths.dashboard_content / "tracks.yaml",
+        lambda raw: raw["tracks"][0]["lessons"][1].update(
+            title="FTR basics", title_tr="FTR temelleri", bridge_tr="Türkçe açıklama"
+        ),
+    )
+    edit_yaml(
+        paths.dashboard_content / "labs.yaml",
+        lambda raw: raw["labs"][0].update(
+            title="LMP lab", title_tr="LMP deneyi", summary_tr="Türkçe özet"
+        ),
+    )
     _, data = build(paths)
     assert data["tracks"][0]["title_tr"] == "Fiyat"
     assert data["tracks"][0]["summary_tr"] == "Fiyatlar"
@@ -1286,7 +1309,13 @@ def test_catalogues_preserve_both_language_labels(paths):
     assert data["labs"][0]["summary_tr"] == "Türkçe özet"
 
 
-@pytest.mark.parametrize("old,new", [("answer: 2", "answer: 1"), ('choices: ["Bir", "İki", "Üç"]', 'choices: ["Bir", "İki", "Üç", "Dört"]')])
+@pytest.mark.parametrize(
+    "old,new",
+    [
+        ("answer: 2", "answer: 1"),
+        ('choices: ["Bir", "İki", "Üç"]', 'choices: ["Bir", "İki", "Üç", "Dört"]'),
+    ],
+)
 def test_bilingual_quiz_shape_or_answer_disagreement_rejects_build(paths, old, new):
     tr = language_lesson(paths, "tr")
     language_lesson(paths, "en", tr.read_text(encoding="utf-8").replace(old, new))
@@ -1304,7 +1333,7 @@ def test_build_uses_deterministic_deflate_transport(paths):
     assert packed["encoding"] == "deflate-base64"
     assert isinstance(packed["data"], str)
     assert '<html lang="en">' in first
-    assert '<title>US Energy Knowledge Base</title>' in first
+    assert "<title>US Energy Knowledge Base</title>" in first
 
 
 def test_mandatory_content_over_budget_rejects_without_replacing_output(paths):
@@ -1313,3 +1342,122 @@ def test_mandatory_content_over_budget_rejects_without_replacing_output(paths):
     with pytest.raises(ValueError, match="budget"):
         build_dashboard(paths, max_bytes=100)
     assert report.output.read_bytes() == before
+
+
+def test_distributed_page_includes_offline_decoder_and_its_license(paths):
+    shutil.copytree(VENDOR / "fflate", paths.dashboard_vendor / "fflate")
+    page, _ = build(paths)
+    assert "unzlibSync" in page
+    assert "Copyright (c) 2023 Arjun Barrett" in page
+    assert "THE SOFTWARE IS PROVIDED" in page
+
+
+def write_quiz_variant(root, language, *, answer="1", quiz=None, header=None):
+    path = root / "dashboard" / "content" / "lessons" / language / "example.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if quiz is None:
+        quiz = (
+            "  - q: First\n    choices: [A, B]\n    answer: " + answer + "\n"
+            "  - q: Second\n    choices: [A, B]\n    answer: 0\n"
+        )
+    if header is None:
+        header = "title: Example\nquiz:\n" + quiz
+    path.write_text("---\n" + header + "\n---\nBody", encoding="utf-8")
+    return path
+
+
+@pytest.mark.parametrize("answer", ["true", "1.0"])
+def test_bilingual_quiz_rejects_answer_types_equal_only_under_python_coercion(tmp_path, answer):
+    from kb.dashboard import _lessons, _Run
+
+    write_quiz_variant(tmp_path, "tr")
+    write_quiz_variant(tmp_path, "en", answer=answer)
+    with pytest.raises(ValueError, match="example.*quiz"):
+        _lessons(_Run(Paths(tmp_path)), {})
+
+
+@pytest.mark.parametrize("part", ["questions", "choices"])
+def test_bilingual_quiz_rejects_different_normalized_source_positions(tmp_path, part):
+    from kb.dashboard import _lessons, _Run
+
+    if part == "questions":
+        first = "  - q: First\n    choices: [A, B]\n    answer: 0\n"
+        turkish, english = "  - null\n" + first, first + "  - null\n"
+    else:
+        turkish = "  - q: First\n    choices: [A, B, null]\n    answer: 0\n"
+        english = "  - q: First\n    choices: [A, null, B]\n    answer: 0\n"
+    write_quiz_variant(tmp_path, "tr", quiz=turkish)
+    write_quiz_variant(tmp_path, "en", quiz=english)
+    with pytest.raises(ValueError, match="example.*quiz"):
+        _lessons(_Run(Paths(tmp_path)), {})
+
+
+@pytest.mark.parametrize(
+    "header", ["- invalid\n- metadata", "invalid metadata", "42", "true", "null"]
+)
+@pytest.mark.parametrize("with_quiz", [True, False])
+def test_nonmapping_translation_frontmatter_remains_absent(tmp_path, header, with_quiz):
+    from kb.dashboard import _lessons, _Run
+
+    write_quiz_variant(tmp_path, "tr", header=None if with_quiz else "title: Example\nquiz: []")
+    write_quiz_variant(tmp_path, "en", header=header)
+    run = _Run(Paths(tmp_path))
+    lessons = _lessons(run, {})
+    assert lessons["example"]["en"] is None
+    assert lessons["example"]["tr"]["title"] == "Example"
+    assert lessons["example"]["tr"]["html"] == "<p>Body</p>\n"
+    assert any("en/example.md" in message and "mapping" in message for message in run.warnings)
+
+
+def test_one_language_keeps_existing_invalid_quiz_filter_and_headerless_support(tmp_path):
+    from kb.dashboard import _lessons, _Run
+
+    path = write_quiz_variant(tmp_path, "en", answer="true")
+    run = _Run(Paths(tmp_path))
+    lessons = _lessons(run, {})
+    assert lessons["example"]["tr"] is None
+    assert [question["q"] for question in lessons["example"]["en"]["quiz"]] == ["Second"]
+    assert any("question 1" in message for message in run.warnings)
+    path.write_text("Headerless legacy lesson", encoding="utf-8")
+    lessons = _lessons(_Run(Paths(tmp_path)), {})
+    assert lessons["example"]["en"]["html"] == "<p>Headerless legacy lesson</p>\n"
+
+
+@pytest.mark.parametrize("language", ["en", "tr", "de", "<script>", None, True])
+def test_crosswalk_serializer_preserves_only_supported_name_language(paths, language):
+    from kb.dashboard import _atlas, _Run
+
+    edit_yaml(
+        paths.dashboard_content / "atlas.yaml",
+        lambda raw: raw["crosswalk"][0]["us"][0].update(name_lang=language),
+    )
+    entry = _atlas(_Run(paths), {})["crosswalk"][0]["us"][0]
+    if language in ("en", "tr"):
+        assert entry["name_lang"] == language
+    else:
+        assert "name_lang" not in entry
+    assert entry["name"] == "da_hrl_lmps"
+
+
+def test_real_atlas_crosswalk_name_languages_survive_loading():
+    from kb.dashboard import _atlas, _Run
+
+    turkish = {
+        "Doğrudan kamu eşdeğeri bulunmadı",
+        "Aynı piyasa yapısı bulunmadı",
+        "Özel kaynak schedules",
+        "Kamu kapsamı dışındaki unit schedules",
+        "Bütün filoyu kapsayan açık KUDÜP bulunmadı",
+        "Tek merkezî destek havuzu eşdeğeri bulunmadı",
+        "Aynı fiyatlı PFK ürünü bulunmadı",
+        "Energy-only yapı",
+        "Kamu fatura eşdeğeri yok",
+        "Kaynağa özel Python metotları",
+        "Parquet / sürümlü federal tablolar",
+    }
+    rows = [row for topic in _atlas(_Run(Paths(REPO)), {})["crosswalk"] for row in topic["us"]]
+    names = {row["name"] for row in rows}
+    assert turkish <= names
+    assert {"Day-Ahead LMP CSV", "Statewide DA energy schedule", "da_hrl_lmps"} <= names
+    for row in rows:
+        assert row["name_lang"] == ("tr" if row["name"] in turkish else "en"), row["name"]

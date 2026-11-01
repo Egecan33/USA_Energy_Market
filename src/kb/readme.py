@@ -170,7 +170,11 @@ def _lessons(paths: Paths) -> tuple[int, int]:
         for track in _entries(content / "tracks.yaml", "tracks")
         for lesson in track.get("lessons") or []
     }
-    written = {file.stem for file in (content / "lessons").glob("*.md")}
+    written = {
+        file.stem
+        for language in ("", "en", "tr")
+        for file in (content / "lessons" / language).glob("*.md")
+    }
     return len(written & planned), len(planned)
 
 

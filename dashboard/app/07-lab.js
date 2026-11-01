@@ -1,6 +1,7 @@
 // Calculator runtime. A lab file calls KB.registerLab({ id, title, defaults, compute, mount })
 // and mount(el, api) only declares inputs and outputs. The api keeps them in step:
 //
+//   api.onCleanup(fn)    disconnects a lab observer or listener when the instance unmounts
 //   api.values            live inputs, starting as a copy of defaults
 //   api.format            { num(value, decimals), money(value), int(value) }
 //   api.example(text)     says the opening state is an example, with a way back to it
@@ -63,25 +64,43 @@
     const templates = pairs.filter(([, text]) => /\{p\d+\}/.test(text)).map(([key, text]) => {
       const names = [...text.matchAll(/\{(p\d+)\}/g)].map((match) => match[1]);
       const chunks = text.split(/\{p\d+\}/);
-      const pattern = chunks.map(escapePattern).join('([\\s\\S]*?)');
+      // Validation templates distinguish numeric ranges from multiword labels.
+      // Without these constraints "Minimum run time" can split into two parameters.
+      const numeric = new Set();
+      for (const match of text.matchAll(/\{(p\d+)\} ile \{(p\d+)\}/g)) { numeric.add(match[1]); numeric.add(match[2]); }
+      for (const match of text.matchAll(/(?:Girilen: |girilen |Hesap )\{(p\d+)\}/g)) numeric.add(match[1]);
+      const bus = /^Bara \{(p\d+)\}/.exec(text);
+      if (bus) numeric.add(bus[1]);
+      const percent = /^%\{(p\d+)\}$/.exec(text);
+      if (percent) numeric.add(percent[1]);
+      const numberPattern = '([-−]?(?:[0-9][0-9.,]*(?:e[+-]?[0-9]+)?|NaN|Infinity))';
+      const pattern = escapePattern(chunks[0]) + names.map((name, i) =>
+        (numeric.has(name) ? numberPattern : '([\\s\\S]*)') + escapePattern(chunks[i + 1])).join('');
       return { pattern, names, translated: target[key], weight: chunks.join('').length };
     }).sort((a, b) => b.weight - a.weight);
     const words = [...exact.keys()].filter((text) => !/\{p\d+\}/.test(text)).sort((a, b) => b.length - a.length);
     const staticPattern = words.length ? new RegExp(words.map(escapePattern).join('|'), 'g') : null;
     function present(value, depth = 0) {
       if (typeof value !== 'string' || KB.language === 'tr') return value;
-      if (exact.has(value) && !/\{p\d+\}/.test(value)) return exact.get(value);
-      let text = value;
-      if (depth < 8) for (const rule of templates) {
-        const whole = new RegExp(`^${rule.pattern}$`);
-        const partial = new RegExp(rule.pattern + (rule.pattern.endsWith('([\\s\\S]*?)') ? '$' : ''), 'g');
-        const apply = (...args) => {
-          const params = Object.fromEntries(rule.names.map((name, i) => [name, present(args[i + 1], depth + 1)]));
-          return rule.translated.replace(/\{(p\d+)\}/g, (_, name) => params[name]);
-        };
-        text = text.replace(whole.test(text) ? whole : partial, apply);
+      if (depth && lab.errorNumberLocale === 'tr' && /^[-−]?\d+(?:\.\d{3})*(?:,\d+)?$/.test(value)) {
+        const decimals = (value.split(',')[1] || '').length;
+        return fmt.num(Number(value.replace('−', '-').replace(/\./g, '').replace(',', '.')), decimals);
       }
-      return staticPattern ? text.replace(staticPattern, (match) => exact.get(match)) : text;
+      if (exact.has(value) && !/\{p\d+\}/.test(value)) return exact.get(value);
+      if (depth < 16) {
+        // Translate one source match at a time. Never feed newly translated English
+        // back into source matching (for example the letters "ve" inside "give").
+        for (const whole of [true, false]) for (const rule of templates) {
+          const pattern = whole ? `^${rule.pattern}$` : rule.pattern + (rule.pattern.endsWith('([\\s\\S]*)') ? '$' : '');
+          const match = new RegExp(pattern).exec(value);
+          if (!match || !match[0]) continue;
+          const params = Object.fromEntries(rule.names.map((name, i) => [name, present(match[i + 1], depth + 1)]));
+          const translated = rule.translated.replace(/\{(p\d+)\}/g, (_, name) => params[name]);
+          return present(value.slice(0, match.index), depth + 1) + translated
+            + present(value.slice(match.index + match[0].length), depth + 1);
+        }
+      }
+      return staticPattern ? value.replace(staticPattern, (match) => exact.get(match)) : value;
     }
     translators.set(lab, present);
     return present;
@@ -102,6 +121,14 @@
       if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, display(item)]));
       return value;
     };
+    const presentTex = (tex) => {
+      if (KB.language === 'tr') return tex;
+      // Translate TeX prose only. Generic sentence templates can consume operators,
+      // braces or escaped percent signs, so the mathematical source stays opaque.
+      return tex.replace(/(\\(?:text|mathrm)\{)([^{}]*)(\})/g,
+        (_, start, text, end) => start + present(text).replace(/(^|[^\\])\$/g, '$1\\$') + end)
+        .replace(/\\%([-−]?[\d.,{}]+)/g, '$1\\%');
+    };
     let chartIndex = 0;
     const inputs = [];
     const outputs = [];
@@ -112,15 +139,19 @@
     function refresh() {
       let result = null;
       let failure = null;
-      try {
-        result = lab.compute(values);
-      } catch (error) {
-        failure = error;
+      const invalidDraft = Object.keys(drafts).length > 0;
+      if (!invalidDraft) {
+        try {
+          result = lab.compute(values);
+        } catch (error) {
+          failure = error;
+        }
       }
-      parts.problem.hidden = !failure;
-      parts.problem.textContent = failure ? KB.t('lab.failed', { message: present(failure.message) }) : '';
+      parts.problem.hidden = !invalidDraft && !failure;
+      parts.problem.textContent = invalidDraft ? KB.t('lab.invalidInput')
+        : failure ? KB.t('lab.failed', { message: present(failure.message) }) : '';
       // A refused input must not sit beside numbers from the input before it.
-      parts.outputs.hidden = Boolean(failure);
+      parts.outputs.hidden = invalidDraft || Boolean(failure);
       if (result) outputs.forEach((update) => update(values, result));
       for (const { button, preset } of presetButtons) {
         const on = Object.entries(preset).every(([key, value]) => values[key] === value);
@@ -152,6 +183,7 @@
         class: 'input lab-number num',
         id,
         type: 'number',
+        'data-focus-key': `${parts.focusKey}:number:${key}`,
         step: options.step === undefined ? 'any' : options.step,
         min: typeof options.min === 'number' ? options.min : null,
         max: typeof options.max === 'number' ? options.max : null,
@@ -160,7 +192,10 @@
           const valid = Number.isFinite(next);
           input.setAttribute('aria-invalid', String(!valid));
           if (valid) setValue(key, next);
-          else drafts[key] = input.value;
+          else {
+            drafts[key] = input.value;
+            refresh();
+          }
         },
       });
       inputs.push((changed) => {
@@ -178,14 +213,16 @@
       t(key, params = {}) {
         const strings = lab.strings || {};
         const text = (strings[KB.language] || strings.en || {})[key] ?? (strings.tr || {})[key] ?? key;
-        return text.replace(/\{(\w+)\}/g, (_, name) => params[name] === undefined ? `{${name}}` : String(params[name]));
+        return text.replace(/\{(\w+)\}/g, (_, name) => params[name] === undefined ? `{${name}}` : present(String(params[name])));
       },
       format: { num: fmt.num, money: fmt.money, int: fmt.int },
+      onCleanup(stop) { parts.teardown.push(stop); },
 
       example(text) {
         const reset = h('button', {
           class: 'linkish',
           type: 'button',
+          'data-focus-key': `${parts.focusKey}:reset`,
           onclick: () => {
             Object.assign(values, copy(lab.defaults));
             Object.keys(drafts).forEach((key) => delete drafts[key]);
@@ -197,17 +234,18 @@
         const bar = h('p', { class: 'lab__example' }, note, ' ', reset);
         parts.head.append(bar);
         exampleBar = () => {
-          const untouched = JSON.stringify(values) === JSON.stringify(lab.defaults);
+          const untouched = !Object.keys(drafts).length && JSON.stringify(values) === JSON.stringify(lab.defaults);
           reset.hidden = untouched;
           note.textContent = untouched ? present(text) : KB.t('lab.changed');
         };
       },
 
       presets(list) {
-        const buttons = list.map((preset) => {
+        const buttons = list.map((preset, index) => {
           const button = h('button', {
             class: 'btn btn--small',
             type: 'button',
+            'data-focus-key': `${parts.focusKey}:preset:${index}`,
             'aria-pressed': 'false',
             onclick: () => {
               Object.assign(values, copy(preset.values));
@@ -243,6 +281,7 @@
         const range = h('input', {
           class: 'lab-range',
           type: 'range',
+          'data-focus-key': `${parts.focusKey}:range:${key}`,
           step: options.step === undefined ? 1 : options.step,
           'aria-label': present(options.label),
           oninput: () => setValue(key, range.valueAsNumber),
@@ -262,6 +301,7 @@
         const control = h('select', {
           class: 'select',
           id,
+          'data-focus-key': `${parts.focusKey}:choice:${key}`,
           onchange: () => setValue(key, control.value),
         }, options.options.map((option) => h('option', { value: option.value }, present(option.label))));
         inputs.push((changed) => {
@@ -276,7 +316,7 @@
         outputs.push((v, result) => {
           box.replaceChildren(...[].concat(fn(v, result, texNumber)).filter(Boolean).map((tex) => {
             const line = h('div', { class: 'lab__formula-line' });
-            renderTex(line, present(tex));
+            renderTex(line, presentTex(tex));
             return line;
           }));
         });
@@ -305,8 +345,11 @@
       chart(fn) {
         const box = h('div', { class: 'chart' });
         let latest = null;
-        const chartState = state.charts[chartIndex++] || (state.charts[chartIndex - 1] = {});
+        const index = chartIndex++;
+        const chartState = state.charts[index] || (state.charts[index] = {});
+        chartState.focusKey = `${parts.focusKey}:chart:${index}`;
         parts.outputs.append(box);
+        parts.teardown.push(() => KB.chart.save(box, chartState));
         outputs.push((v, result) => {
           latest = display(fn(v, result));
           KB.chart.draw(box, latest, chartState);
@@ -357,18 +400,19 @@
     snapshots.set(key, state);
     if (!lab) {
       const meta = KB.idx ? KB.idx.lab.get(id) : null;
-      host.replaceChildren(h('p', { class: 'lab-missing' },
+      host.replaceChildren(h('p', { class: 'lab-missing', lang: KB.language },
         KB.t('lab.missing', { title: meta && meta.title ? meta.title : id, id })));
       return () => {};
     }
     const parts = {
+      focusKey: `lab:${settings.instanceKey || id}`,
       head: h('div', { class: 'lab__head' }),
       inputs: h('div', { class: 'lab__inputs' }),
       outputs: h('div', { class: 'lab__outputs' }),
       problem: h('p', { class: 'lab__problem', role: 'alert', hidden: true }),
       teardown: [],
     };
-    const root = h('section', { class: 'lab', 'aria-label': KB.t('lab.label', { title: translator(lab)(lab.title) }) });
+    const root = h('section', { class: 'lab', lang: KB.language, 'aria-label': KB.t('lab.label', { title: translator(lab)(lab.title) }) });
     if (settings.title) {
       root.append(h('h3', { class: 'lab__title' }, h('a', { href: `#lab-${id}` }, settings.title)));
     }
@@ -380,7 +424,7 @@
       api.start();
     } catch (error) {
       console.error(error);
-      host.replaceChildren(h('p', { class: 'lab-missing' }, KB.t('lab.openFailed', { title: translator(lab)(lab.title) })));
+      host.replaceChildren(h('p', { class: 'lab-missing', lang: KB.language }, KB.t('lab.openFailed', { title: translator(lab)(lab.title) })));
     }
     let stopped = false;
     const stop = () => {

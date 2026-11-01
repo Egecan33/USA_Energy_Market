@@ -186,6 +186,143 @@
   }
 
   KB.registerLab({
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Load",
+        "c1": "hours",
+        "c2": "Item",
+        "c3": "Rule",
+        "c4": "A offer",
+        "c5": "A capacity",
+        "c6": "F offer",
+        "c7": "No-load cost",
+        "c8": "Start-up cost",
+        "c9": "Minimum run time",
+        "c10": "{p0} must be between {p1} and {p2} {p3}.",
+        "c11": "F EcoMin cannot exceed F EcoMax.",
+        "c12": "Load cannot exceed the two units' combined capacity of {p0} MW.",
+        "c13": "A cannot serve this load alone, and F cannot run below EcoMin. No feasible dispatch exists.",
+        "c14": "Unknown rule selected.",
+        "c15": "Example, 220 MW",
+        "c16": "Both units at full output",
+        "c17": "F is not needed",
+        "c18": "ISO-NE, 15 minutes",
+        "c19": "SPP, half an hour",
+        "c20": "ISO-NE price cap",
+        "c21": "Fast-start: price or uplift?",
+        "c22": "Example: 220 MW of load, a low-cost unit A and a block-loaded fast-start unit F. The figures are illustrative.",
+        "c23": "Cannot exceed the two units' combined capacity.",
+        "c24": "Unit A, online",
+        "c25": "Unit F, fast-start",
+        "c26": "When running, it cannot fall below this output in the dispatch run.",
+        "c27": "All dollar amounts cover this period. PJM rounds the run time up to five minutes; SPP rounds it to one interval (five minutes here); ISO-NE uses at least 15 minutes.",
+        "c28": "Composite offer rule",
+        "c29": "ISO-NE, $2,000/MWh cap",
+        "c30": "All three rules agree for a one-hour run time. SPP also divides no-load cost by the run time.",
+        "c31": "Make-whole, dispatch price",
+        "c32": "Make-whole, pricing price",
+        "c33": "Load payment",
+        "c34": "Same dispatch, two pricing methods. {p0}-hour window, $",
+        "c35": "Dispatch price",
+        "c36": "Pricing price",
+        "c37": "Price, $/MWh",
+        "c38": "Load energy payment",
+        "c39": "A lost opportunity cost, LOC",
+        "c40": "Total uplift",
+        "c41": "Energy plus uplift",
+        "c42": "A profit",
+        "c43": "F profit",
+        "c44": "F does not start at this load because A serves {p0} MW at lower cost. ",
+        "c45": "Both runs yield the same price and no uplift.",
+        "c46": "The pricing run leaves LMP unchanged at {p0} $/MWh.",
+        "c47": "uplift falls by {p0} $",
+        "c48": "uplift rises by {p0} $",
+        "c49": "A profit",
+        "c50": "F profit",
+        "c51": "Energy plus uplift rises by {p0} $. The increase becomes profit: {p1}.",
+        "c52": "Energy plus uplift is unchanged: the additional load payment equals the reduction in uplift.",
+        "c53": "The pricing run moves LMP from {p0} $/MWh to {p1} $/MWh. ",
+        "c54": "Dispatch is unchanged, {p0}, and the load energy payment rises by {p1} $. {p2}",
+        "c55": "The composite offer is {p0} $/MWh, capped at $2,000/MWh under the ISO-NE rule. The remaining cost is covered by make-whole payments.",
+        "c56": "Eligibility changes across markets when minimum run time exceeds one hour: MISO and NYISO exclude this unit from fast-start pricing; PJM includes it only if its minimum down time is at most one hour.",
+        "c57": "LMP by load, $/MWh",
+        "c58": "Load, MW",
+        "c59": "Total uplift by load, $",
+        "c60": "The model follows PJM logic: a unit that does not start in the dispatch run also stays out of the pricing run. MISO and NYISO sometimes include offline units in price formation.",
+        "c61": "PJM calls the payment to A Dispatch Differential LOC. The total row assigns all uplift to load. PJM actually allocates it to real-time load and exports; allocation differs by market.",
+        "c62": "Sources: PJM Manual 11 Rev. 137 §§2.1 and 2.7.1 (effective 2026-07-28), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (effective 2026-11-01), SPP Marketplace Protocols §3.1.1.",
+        "c63": "c^{comp}"
+      },
+      "tr": {
+        "c0": "Yük",
+        "c1": "saat",
+        "c2": "Kalem",
+        "c3": "Kural",
+        "c4": "A teklifi",
+        "c5": "A kapasitesi",
+        "c6": "F teklifi",
+        "c7": "No-load maliyeti",
+        "c8": "Start-up maliyeti",
+        "c9": "Minimum çalışma süresi",
+        "c10": "{p0} {p1} ile {p2} {p3} arasında olmalı.",
+        "c11": "F EcoMin, F EcoMax değerini geçemez.",
+        "c12": "Yük, iki ünitenin toplam kapasitesi olan {p0} MW değerini geçemez.",
+        "c13": "Bu yük için A yetmiyor, F ise EcoMin altına inemiyor. Karşılanabilir bir dağıtım yok.",
+        "c14": "Bilinmeyen kural seçildi.",
+        "c15": "Örnek, 220 MW",
+        "c16": "İki ünite tam yükte",
+        "c17": "F gerekmiyor",
+        "c18": "ISO-NE, 15 dakika",
+        "c19": "SPP, yarım saat",
+        "c20": "ISO-NE tavanı",
+        "c21": "Fast-start: fiyat mı uplift mi",
+        "c22": "Örnek: 220 MW yük, ucuz A ünitesi ve blok yüklenen fast-start F ünitesi. Sayılar temsilîdir.",
+        "c23": "İki ünitenin toplam kapasitesini geçemez.",
+        "c24": "A ünitesi, çevrimiçi",
+        "c25": "F ünitesi, fast-start",
+        "c26": "Çalışırsa dispatch run'da bu MW altına inemez.",
+        "c27": "Bütün dolar kalemleri bu süre için hesaplanır. PJM süreyi 5 dakikaya yukarı yuvarlar, SPP bir aralığa yuvarlar (burada 5 dakika), ISO-NE en az 15 dakika alır.",
+        "c28": "Bileşik teklif kuralı",
+        "c29": "ISO-NE, tavan 2.000 $/MWh",
+        "c30": "Süre 1 saat iken üçü aynı sonucu verir. SPP no-load'u da süreye böler.",
+        "c31": "Make-whole, dispatch fiyatı",
+        "c32": "Make-whole, pricing fiyatı",
+        "c33": "Yük öder",
+        "c34": "Aynı dağıtım, iki fiyatlama. {p0} saatlik pencere, $",
+        "c35": "Dispatch fiyatı",
+        "c36": "Pricing fiyatı",
+        "c37": "Fiyat, $/MWh",
+        "c38": "Yükün enerji ödemesi",
+        "c39": "A kayıp fırsat, LOC",
+        "c40": "Toplam uplift",
+        "c41": "Enerji ve uplift toplamı",
+        "c42": "A kârı",
+        "c43": "F kârı",
+        "c44": "F bu yükte başlatılmıyor, çünkü A {p0} MW yükü daha ucuza karşılıyor. ",
+        "c45": "İki run aynı fiyatı verir ve uplift doğmaz.",
+        "c46": "Pricing run fiyatı değiştirmiyor, LMP {p0} $/MWh kalıyor.",
+        "c47": "uplift {p0} $ düşüyor",
+        "c48": "uplift {p0} $ artıyor",
+        "c49": "A'nın kârı",
+        "c50": "F'nin kârı",
+        "c51": "Enerji ve uplift toplamı {p0} $ artıyor. Artış kâra gidiyor: {p1}.",
+        "c52": "Enerji ve uplift toplamı değişmiyor, yükün fazladan ödediği para uplift'teki düşüşe eşit.",
+        "c53": "Pricing run LMP'yi {p0} $/MWh değerinden {p1} $/MWh değerine taşıyor. ",
+        "c54": "Dağıtım aynı kalıyor, {p0}, yükün enerji ödemesi {p1} $ artıyor. {p2}",
+        "c55": "Bileşik teklif {p0} $/MWh çıkıyor, ISO-NE kuralı bunu 2.000 $/MWh ile sınırlıyor. Kalan maliyet make-whole'a kalır.",
+        "c56": "Minimum çalışma 1 saati geçince uygunluk markete göre değişir: MISO ve NYISO bu üniteyi fast-start saymaz, PJM ancak minimum duruş süresi en çok 1 saatse sayar.",
+        "c57": "Yüke göre LMP, $/MWh",
+        "c58": "Yük, MW",
+        "c59": "Yüke göre toplam uplift, $",
+        "c60": "Model PJM mantığını izler: dispatch run'da başlatılmayan ünite pricing run'a da girmez. MISO ve NYISO bazı durumlarda çevrimdışı üniteleri de fiyata katar.",
+        "c61": "A'ya ödenen kalem PJM'de Dispatch Differential LOC adını taşır. Toplam satırı uplift'in tamamını yüke yazar. Gerçekte PJM bunu real-time yüke ve ihracata yansıtır, dağıtım markete göre değişir.",
+        "c62": "Kaynak: PJM Manual 11 Rev. 137 §2.1 ve §2.7.1 (yürürlük 2026-07-28), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (yürürlük 2026-11-01), SPP Marketplace Protocols §3.1.1.",
+        "c63": "c^{komp}"
+      }
+    },
+    // END LANGUAGE COPY
     id: 'fast-start',
     title: 'Fast-start: fiyat mı uplift mi',
     defaults: DEFAULTS,
@@ -197,26 +334,26 @@
       const price = (value) => num(value, 2);
       const field = (key, extra) => ({ ...LIMITS[key], ...extra });
 
-      api.example('Örnek: 220 MW yük, ucuz A ünitesi ve blok yüklenen fast-start F ünitesi. Sayılar temsilîdir.');
+      api.example(api.t('c22'));
       api.presets(PRESETS);
 
-      api.group('Yük');
+      api.group(api.t('c0'));
       api.slider('D', field('D', {
-        label: 'Yük',
+        label: api.t('c0'),
         step: 1,
         max: (v) => Math.min(LIMITS.D.max, Math.max(1, v.pmaxA + v.ecoMax)),
-        help: 'İki ünitenin toplam kapasitesini geçemez.',
+        help: api.t('c23'),
       }));
 
-      api.group('A ünitesi, çevrimiçi');
+      api.group(api.t('c24'));
       api.number('cA', field('cA', { step: 1, decimals: 2 }));
       api.number('pmaxA', field('pmaxA', { step: 1 }));
 
-      api.group('F ünitesi, fast-start');
+      api.group(api.t('c25'));
       api.number('cF', field('cF', { step: 1, decimals: 2 }));
       api.number('ecoMin', field('ecoMin', {
         step: 1,
-        help: 'Çalışırsa dispatch run\'da bu MW altına inemez.',
+        help: api.t('c26'),
       }));
       api.number('ecoMax', field('ecoMax', { step: 1 }));
       api.number('nl', field('nl', { step: 10 }));
@@ -224,18 +361,18 @@
       api.number('mrt', field('mrt', {
         step: 0.25,
         decimals: 4,
-        help: 'Bütün dolar kalemleri bu süre için hesaplanır. PJM süreyi 5 dakikaya yukarı yuvarlar, SPP bir aralığa yuvarlar (burada 5 dakika), ISO-NE en az 15 dakika alır.',
+        help: api.t('c27'),
       }));
 
-      api.group('Bileşik teklif kuralı');
+      api.group(api.t('c28'));
       api.choice('rule', {
-        label: 'Kural',
+        label: api.t('c3'),
         options: [
           { value: 'pjm', label: 'PJM' },
-          { value: 'isone', label: 'ISO-NE, tavan 2.000 $/MWh' },
+          { value: 'isone', label: api.t('c29') },
           { value: 'spp', label: 'SPP' },
         ],
-        help: 'Süre 1 saat iken üçü aynı sonucu verir. SPP no-load\'u da süreye böler.',
+        help: api.t('c30'),
       });
 
       api.formula((v, r, tex) => {
@@ -268,49 +405,49 @@
         const d = r.atDispatch;
         const p = r.atPricing;
         return {
-          caption: `Aynı dağıtım, iki fiyatlama. ${num(r.hours, r.hours === 1 ? 0 : 2)} saatlik pencere, $`,
-          columns: ['Kalem', 'Dispatch fiyatı', 'Pricing fiyatı'],
+          caption: api.t('c34', { p0: num(r.hours, r.hours === 1 ? 0 : 2) }),
+          columns: [api.t('c2'), api.t('c35'), api.t('c36')],
           rows: [
-            ['Fiyat, $/MWh', price(d.lmp), price(p.lmp)],
-            ['Yükün enerji ödemesi', usd(d.loadPays), usd(p.loadPays)],
+            [api.t('c37'), price(d.lmp), price(p.lmp)],
+            [api.t('c38'), usd(d.loadPays), usd(p.loadPays)],
             ['F make-whole', usd(d.makeWhole), usd(p.makeWhole)],
-            ['A kayıp fırsat, LOC', usd(d.loc), usd(p.loc)],
-            { total: true, cells: ['Toplam uplift', usd(d.uplift), usd(p.uplift)] },
-            ['Enerji ve uplift toplamı', usd(d.total), usd(p.total)],
-            ['A kârı', usd(d.aProfit), usd(p.aProfit)],
-            ['F kârı', usd(d.fProfit), usd(p.fProfit)],
+            [api.t('c39'), usd(d.loc), usd(p.loc)],
+            { total: true, cells: [api.t('c40'), usd(d.uplift), usd(p.uplift)] },
+            [api.t('c41'), usd(d.total), usd(p.total)],
+            [api.t('c42'), usd(d.aProfit), usd(p.aProfit)],
+            [api.t('c43'), usd(d.fProfit), usd(p.fProfit)],
           ],
         };
       });
 
       api.text((v, r) => {
         if (!r.committed) {
-          return `F bu yükte başlatılmıyor, çünkü A ${num(v.D, 0)} MW yükü daha ucuza karşılıyor. `
-            + 'İki run aynı fiyatı verir ve uplift doğmaz.';
+          return api.t('c44', { p0: num(v.D, 0) })
+            + api.t('c45');
         }
         const d = r.atDispatch;
         const p = r.atPricing;
-        if (d.lmp === p.lmp) return `Pricing run fiyatı değiştirmiyor, LMP ${price(p.lmp)} $/MWh kalıyor.`;
+        if (d.lmp === p.lmp) return api.t('c46', { p0: price(p.lmp) });
         const upliftMove = r.upliftChange <= 0
-          ? `uplift ${usd(-r.upliftChange)} $ düşüyor`
-          : `uplift ${usd(r.upliftChange)} $ artıyor`;
+          ? api.t('c47', { p0: usd(-r.upliftChange) })
+          : api.t('c48', { p0: usd(r.upliftChange) });
         const gains = [
-          [`A'nın kârı`, r.aProfitChange],
-          [`F'nin kârı`, r.fProfitChange],
+          [api.t('c49', {  }), r.aProfitChange],
+          [api.t('c50', {  }), r.fProfitChange],
         ].filter(([, change]) => change >= 0.005).map(([name, change]) => `${name} ${usd(change)} $`);
         const split = gains.length
-          ? `Enerji ve uplift toplamı ${usd(r.totalChange)} $ artıyor. Artış kâra gidiyor: ${gains.join(', ')}.`
-          : 'Enerji ve uplift toplamı değişmiyor, yükün fazladan ödediği para uplift\'teki düşüşe eşit.';
-        return `Pricing run LMP'yi ${price(d.lmp)} $/MWh değerinden ${price(p.lmp)} $/MWh değerine taşıyor. `
-          + `Dağıtım aynı kalıyor, ${upliftMove}, yükün enerji ödemesi ${usd(r.billChange)} $ artıyor. ${split}`;
+          ? api.t('c51', { p0: usd(r.totalChange), p1: gains.join(', ') })
+          : api.t('c52');
+        return api.t('c53', { p0: price(d.lmp), p1: price(p.lmp) })
+          + api.t('c54', { p0: upliftMove, p1: usd(r.billChange), p2: split });
       });
 
       api.text((v, r) => (r.capped
-        ? `Bileşik teklif ${price(r.uncapped)} $/MWh çıkıyor, ISO-NE kuralı bunu 2.000 $/MWh ile sınırlıyor. Kalan maliyet make-whole'a kalır.`
+        ? api.t('c55', { p0: price(r.uncapped) })
         : ''));
 
       api.text((v) => (v.mrt > 1
-        ? 'Minimum çalışma 1 saati geçince uygunluk markete göre değişir: MISO ve NYISO bu üniteyi fast-start saymaz, PJM ancak minimum duruş süresi en çok 1 saatse sayar.'
+        ? api.t('c56')
         : ''));
 
       api.chart((v) => {
@@ -318,12 +455,12 @@
         const runs = points.map((q) => compute({ ...v, D: q }));
         return {
           type: 'line',
-          title: 'Yüke göre LMP, $/MWh',
-          x: { label: 'Yük, MW', format: (q) => num(q, 0) },
+          title: api.t('c57'),
+          x: { label: api.t('c58'), format: (q) => num(q, 0) },
           y: { format: price },
           series: [
-            { name: 'Dispatch fiyatı', points: points.map((q, i) => [q, runs[i].dispatch.lmp]) },
-            { name: 'Pricing fiyatı', points: points.map((q, i) => [q, runs[i].pricing.lmp]) },
+            { name: api.t('c35'), points: points.map((q, i) => [q, runs[i].dispatch.lmp]) },
+            { name: api.t('c36'), points: points.map((q, i) => [q, runs[i].pricing.lmp]) },
           ],
           marker: v.D,
         };
@@ -334,20 +471,20 @@
         const runs = points.map((q) => compute({ ...v, D: q }));
         return {
           type: 'line',
-          title: 'Yüke göre toplam uplift, $',
-          x: { label: 'Yük, MW', format: (q) => num(q, 0) },
+          title: api.t('c59'),
+          x: { label: api.t('c58'), format: (q) => num(q, 0) },
           y: { format: usd },
           series: [
-            { name: 'Dispatch fiyatı', points: points.map((q, i) => [q, runs[i].atDispatch.uplift]) },
-            { name: 'Pricing fiyatı', points: points.map((q, i) => [q, runs[i].atPricing.uplift]) },
+            { name: api.t('c35'), points: points.map((q, i) => [q, runs[i].atDispatch.uplift]) },
+            { name: api.t('c36'), points: points.map((q, i) => [q, runs[i].atPricing.uplift]) },
           ],
           marker: v.D,
         };
       });
 
-      api.note('Model PJM mantığını izler: dispatch run\'da başlatılmayan ünite pricing run\'a da girmez. MISO ve NYISO bazı durumlarda çevrimdışı üniteleri de fiyata katar.');
-      api.note('A\'ya ödenen kalem PJM\'de Dispatch Differential LOC adını taşır. Toplam satırı uplift\'in tamamını yüke yazar. Gerçekte PJM bunu real-time yüke ve ihracata yansıtır, dağıtım markete göre değişir.');
-      api.note('Kaynak: PJM Manual 11 Rev. 137 §2.1 ve §2.7.1 (yürürlük 2026-07-28), PJM Manual 28 §5.2.9, ISO-NE Market Rule 1 III.2.4 (yürürlük 2026-11-01), SPP Marketplace Protocols §3.1.1.');
+      api.note(api.t('c60'));
+      api.note(api.t('c61'));
+      api.note(api.t('c62'));
     },
   });
 })();

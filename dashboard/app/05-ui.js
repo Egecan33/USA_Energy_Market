@@ -40,7 +40,7 @@
   function facts(pairs) {
     const rows = pairs.filter(([, value]) => value !== '' && value !== null && value !== undefined);
     if (!rows.length) return null;
-    return h('dl', { class: 'facts' },
+    return h('dl', { class: 'facts', lang: KB.language },
       rows.map(([label, value]) => h('div', null, h('dt', null, label), h('dd', null, value))));
   }
 
@@ -146,6 +146,7 @@
     const list = h('ul', null, rows.map((row) => {
       const button = h('button', {
         type: 'button',
+        lang: body.lang || null,
         onclick: () => {
           row.element.setAttribute('tabindex', '-1');
           row.element.scrollIntoView();
@@ -174,7 +175,7 @@
     }
 
     return {
-      element: h('nav', { class: 'toc', 'aria-label': KB.t('view.headings.on.this.page') },
+      element: h('nav', { class: 'toc', lang: KB.language, 'aria-label': KB.t('view.headings.on.this.page') },
         h('p', { class: 'toc__title' }, KB.t('view.on.this.page')), list),
       destroy() {
         if (observer) observer.disconnect();

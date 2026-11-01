@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   14-calc-ftr-virtuals-hedging.md: Calculations 23, 24, 25 and the q5 code output
 //   18-verification-calc-b.md: no correction to these
@@ -16,7 +17,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

@@ -10,7 +10,7 @@
     // Code with no entry in labs.yaml still shows up.
     const listed = new Set(entries.map((entry) => entry.id));
     for (const [id, lab] of KB.labs) {
-      if (!listed.has(id)) entries.push({ id, title: lab.title, summary: lab.summary || '', track: '', lesson: '', ready: true });
+      if (!listed.has(id)) entries.push({ id, title: KB.labText(lab, lab.title), summary: KB.labText(lab, lab.summary || ''), track: '', lesson: '', ready: true });
     }
     return entries;
   }
@@ -73,13 +73,13 @@
         })));
         return null;
       }
-      const title = (meta && meta.title) || lab.title;
+      const title = (meta && meta.title) || (lab && KB.labText(lab, lab.title)) || id;
       KB.setTitle(title);
       const lesson = meta && meta.lesson ? KB.idx.lessonMeta.get(meta.lesson) : null;
       if (lesson) KB.shell.setTrack(lesson.track, lesson.id);
       const host = h('div', { class: 'lab-page' });
       main.append(h('div', { class: 'sheet' },
-        KB.ui.pageHead(title, (meta && meta.summary) || lab.summary || '',
+        KB.ui.pageHead(title, (meta && meta.summary) || (lab && KB.labText(lab, lab.summary)) || '',
           lesson ? h('p', null, KB.t('view.lesson.2'), h('a', { href: `#ders-${lesson.id}` }, lesson.title)) : null),
         host));
       return KB.mountLab(host, id, { title, instanceKey: `page:${id}` });

@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   data/research_notes/, 11-calc-settlement-uplift.md
 //     Calculation 1.1 (A1), 2.1 (B1), 3.4 (the deviation cliff), 7.1 (F, PJM column)
@@ -16,7 +17,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

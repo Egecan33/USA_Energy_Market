@@ -22,6 +22,10 @@ design is in `docs/architecture.md`.
    Update both whenever a task starts, stops or finishes, so another agent can continue from
    this file alone.
 
+10. Track active work and reproduced defects in GitHub issues. Check for duplicates first; add
+    acceptance criteria and source paths, update progress with commit/check evidence, and close
+    only when the promised result is integrated and verified. See `docs/github-tracking.md`.
+
 ## Answering a Question
 
 Work from the most digested layer down, and stop when you have enough.
@@ -141,15 +145,24 @@ that status promises.
 
 ## Progress
 
-Language-switch phase started 2026-11-02. Planning the bilingual lesson payload, centralized
-UI/catalogue copy, calculator state preservation and build-size handling. Existing Turkish
-lessons and their calculations remain the source of truth; implementation uses an isolated
-workspace so the live ASR queue is unaffected. Follow "Add the language switch" below. The owner requested an immediate intermediate push;
-unverified language work is checkpointed on `feat/dashboard-languages`, while main retains the
-verified Turkish dashboard. Weekly model-usage reserve: leave at least 16% for the owner;
-stop this autonomous run at 82% used to allow measurement headroom. Latest observed weekly
-usage was 59% at 2026-11-01 22:40 UTC. Recheck the live session rate-limit record before
-each substantial new batch and record the latest value here when stopping.
+Language-switch foundation is verified and ready for publication from `feat/dashboard-languages`.
+All four task reviews and final integration review passed. Fresh CPython 3.12.11 clone: Ruff,
+3,667 Python tests, 571 Node tests, 121 mined gates and vault lint 0 errors; nine actual Chrome
+integration cases also passed. The earlier matrix covered 696 route/layout/language/theme
+combinations and 142 lesson opens. HTML is 5,713,806 bytes, retaining all 6,524 evidence records.
+All 13 calculators/UI/catalogues are bilingual; 71 Turkish lessons retain their original bytes,
+with 0 English prose versions integrated so far. The first English institutions draft has passed
+independent fidelity/writing review under `/private/tmp/usa-english-drafts/`; it is next.
+GitHub tracking is active with 23 issues in `docs/github-tracking.md`; #1 and #13–#23 are ready to
+close once the tested feature reaches main. Remote CI is not yet claimed green for this new batch.
+Receipts are in `docs/handoff/dashboard-language-check.md` and its linked review/clean reports.
+The owner-requested backup 21a0047 and main ASR checkpoint b40a21f remain in history. Live ASR was
+rechecked as PID 72679: done 367, pending 638, failed 0; its old queue is preserved.
+
+Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
+used to allow measurement headroom. Latest observed weekly usage was 68% at 2026-11-01 23:20 UTC.
+Recheck the live session rate-limit record before each substantial new batch and record the latest
+value here when stopping. Local ASR does not depend on continued model work.
 
 Last updated 2026-11-02. Work resumed with the selection scoring/cross-post rework already
 applied. Sponsor-text failures and two real-feed review findings are fixed; 3,633 tests passed here and in a clean
@@ -162,8 +175,8 @@ ASR was verified live as PID 72679; it retains its old in-memory queue until it 
 is restarted. Existing report edits and ASR outputs are preserved. Following the recorded
 publishing instruction below, selection fix `ac0e6dc`, report `883c6bf` and alias repairs
 `e37c14c` were pushed to main as Egecan33. Dashboard `6223822` and ingestion `ce74970`
-and lesson refresh `06fc82c` are also pushed. CI is verified green for the final functional
-batch at `10a7307`; subsequent status-only documentation does not change that tested code.
+and lesson refresh `06fc82c` are also pushed. The prior functional
+batch was verified green at `10a7307`; subsequent status-only documentation does not change that tested code.
 
 Live numbers: the board at the top of `README.md`, plus `kb transcripts status`, `kb asr status`,
 `kb papers status` and `kb mined todo`.
@@ -183,7 +196,7 @@ hide a missing dependency. Then run `make readme` and commit that too.
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
 | Document mining | First seminal source complete and integrated: `joskow2007reliability`, 15 findings and 7 mental models; all 121 extractions validate. Supplied text is May 2004 NBER WP10472, not the final 2007 article. Render/stubs/link/search/stats done; one capacity lesson refreshed without changing its examples or quizzes | Mine more `seminal`/`core` documents with "Mine a source". Use "Refresh a lesson from evidence" for relevant non-redundant findings |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
-| Dashboard | Turkish foundation published: 71 draft lessons, 13 calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 507 node tests and 348 populated browser combinations pass; refreshed capacity lesson also checked in six layouts. Source links clickable, mobile facts stacked. See `docs/handoff/dashboard-quality-check.md`. Build stays under 16,000,000 bytes with explicit evidence cap | "Add the language switch" and "Translate a lesson"; continue refreshing lessons after validated mining batches |
+| Dashboard | Turkish foundation published: 71 draft lessons, 13 calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 507 node tests and 348 populated browser combinations pass; refreshed capacity lesson also checked in six layouts. Source links clickable, mobile facts stacked. See `docs/handoff/dashboard-quality-check.md`. Build stays under 16,000,000 bytes with explicit evidence cap | Publish the verified language foundation (#1), then "Translate a lesson" (#2); continue refreshing lessons after validated mining batches |
 | Vault notes | Pipeline refreshed: 6,918 notes indexed (41,411 search rows), 2,921 links added. Five alias collisions fixed. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
 | Final checks | Functional batch verified: ruff passes; 3,633 tests pass here, in a fresh clone and remote CI (`10a7307`); all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English language support, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
 
@@ -211,6 +224,9 @@ Known problems found while mining and writing lessons:
   lesson from `taslak` to `dogrulandi`.
 
 ## Task Prompts
+
+GitHub issue links and the current work queue are in `docs/github-tracking.md`. Update the
+relevant issue as well as this handoff when starting or finishing work.
 
 Give one agent one item. Each prompt stands alone with this file.
 
@@ -242,7 +258,7 @@ Give one agent one item. Each prompt stands alone with this file.
 
 ### Write a lesson
 
-> Write lesson `<id>` as `dashboard/content/lessons/<id>.md`, following Lesson Shape and Lesson
+> Write lesson `<id>` as `dashboard/content/lessons/tr/<id>.md`, following Lesson Shape and Lesson
 > files in `docs/dashboard.md`. The subject is the USA energy market only: no Turkey, EPİAŞ, EPTR,
 > PTF, SMF or KÜPST, and no comparisons. Find the lesson in `dashboard/content/tracks.yaml`, grep
 > `dashboard/content/coverage.md` for its calculations, and read the sections its `notes` name in

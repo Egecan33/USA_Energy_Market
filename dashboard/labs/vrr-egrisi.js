@@ -171,6 +171,151 @@
   }
 
   KB.registerLab({
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Item",
+        "c1": "Point",
+        "c2": "ratio",
+        "c3": "Cost",
+        "c4": "Unit",
+        "c5": "CONE must be between 0 and 2,000,000 $/MW-yr.",
+        "c6": "E&AS must be between 0 and 2,000,000 $/MW-yr.",
+        "c7": "The ELCC class rating must be between 0.05 and 1.",
+        "c8": "The reliability requirement must be between 1 and 500,000 MW.",
+        "c9": "Supply must be between 0 and 600,000 MW.",
+        "c10": "2029/30 RTO, as published",
+        "c11": "2029/30, FRR deducted",
+        "c12": "2028/29 actual result",
+        "c13": "Abundant supply, at the floor",
+        "c14": "No collar, 2030/31 shape",
+        "c15": "PJM VRR curve",
+        "c16": "${p0} billion",
+        "c17": "Example: PJM 2029/30 RTO parameters. Supply is illustrative, set equal to the requirement. The 2029/30 BRA window is 2026-12-09 to 2026-12-15, so this price is not an auction result.",
+        "c18": "Reference resource: a CT with one GE 7HA turbine. The 2029/30 RTO value averages the five CONE areas.",
+        "c19": "Energy and ancillary-service revenue of the reference plant. The RTO value is the 67th percentile of 21 zones.",
+        "c20": "Curve position",
+        "c21": "Reference resource ELCC class rating",
+        "c22": "Converts an ICAP price to UCAP. A lower rating raises both cap and floor.",
+        "c23": "The curve is positioned around this quantity. For an LDA, enter its own requirement, CONE and E&AS values.",
+        "c24": "Supply and rule",
+        "c25": "Offered supply",
+        "c26": "All offers are assumed to lie below the curve, so the price is read from it. The slider spans 90–112% of the requirement; the number field accepts 0–600,000 MW.",
+        "c27": "On: 2028/29 and 2029/30",
+        "c28": "Off: 2030/31 onward",
+        "c29": "The collar is the cap and floor. The tariff removes it from the 2030/31 delivery year onward.",
+        "c30": "Annual value",
+        "c31": "billion \\$",
+        "c32": "Clearing price: {p0}/MW-day.",
+        "c33": "{p0} The curve is flat at one price with these inputs.",
+        "c34": "{p0} Supply is at or left of Q₁; the price stays at P₁.",
+        "c35": "{p0} Supply is in the capped region. The uncollared curve gives {p1}; the cap limits it to {p2}.",
+        "c36": "{p0} Supply reaches the end of the curve and the price falls to zero.",
+        "c37": "{p0} Supply is in the floor region. The uncollared curve gives {p1}; the floor holds the price here.",
+        "c38": "{p0} Supply is on the sloping segment.",
+        "c39": "{p0} Supply is on the sloping segment; neither cap nor floor binds.",
+        "c40": "Cleared quantity equals the requirement.",
+        "c41": "below",
+        "c42": "above",
+        "c43": "Cleared quantity is {p0} MW {p1} the requirement.",
+        "c44": "The cap binds at the target itself: the curve gives {p0} at the requirement; the capped price is {p1}.",
+        "c45": "The cap is below Net CONE: {p0} versus {p1}, both on a UCAP basis.",
+        "c46": "Supply exceeds Q₃ ({p0} MW). PJM's published curve ends here, so the excess is not counted as cleared.",
+        "c47": "The cap ({p0}) is below the floor ({p1}). The tariff does not define this case. This model applies the floor, leaving a flat curve at the floor price.",
+        "c48": "Clearing result",
+        "c49": "Value",
+        "c50": "Clearing price",
+        "c51": "Uncollared curve price",
+        "c52": "Cleared quantity",
+        "c53": "Requirement minus cleared quantity",
+        "c54": "cleared quantity × price × 365",
+        "c55": "Curve points",
+        "c56": "Price, $/MW-day",
+        "c57": "Quantity, MW UCAP",
+        "c58": "Point 1, RR × 0.99",
+        "c59": "Point 2, RR × 1.015",
+        "c60": "Point 3, RR × 1.06",
+        "c61": "VRR with cap and floor",
+        "c62": "Uncollared curve",
+        "c63": "VRR curve, $/MW-day UCAP. The vertical line shows supply.",
+        "c64": "Attachment DD §5.10 point (2) can be read as dividing Point 2's price by the ELCC rating twice: {p0}. PJM's published curves divide once; this model uses {p1}.",
+        "c65": "FRR caution, as of 2026-11-01: the 158,712.4 MW in the 2029/30 RTO row appears to include FRR obligations. Deducting them gives a 147,779.5 MW requirement and shifts the curve roughly 11,060 MW left without changing prices. PJM may republish it. Do not compare RPM-only supply with the published 2029/30 points. An updated curve is expected 30 days before the BRA and depends on the IRAS decision (ER26-3515).",
+        "c66": "Supply is a vertical line here: offer prices, LDA constraints and additional supply after collar removal are not modeled. Manual 18 also extends supply vertically when it misses the curve and reads the price from the VRR curve.",
+        "c67": "Design: VRR pays a declining price even for quantity beyond the target. It is an administratively drawn piecewise linear curve rather than a vertical target. NYISO uses one line through Net CONE and the zero point; MISO and ISO-NE scale a convex marginal reliability curve."
+      },
+      "tr": {
+        "c0": "Kalem",
+        "c1": "Nokta",
+        "c2": "oran",
+        "c3": "Maliyet",
+        "c4": "Birim",
+        "c5": "CONE 0 ile 2.000.000 $/MW-yr arasında olmalı.",
+        "c6": "E&AS 0 ile 2.000.000 $/MW-yr arasında olmalı.",
+        "c7": "ELCC sınıf puanı 0,05 ile 1 arasında olmalı.",
+        "c8": "Güvenilirlik gereksinimi 1 ile 500.000 MW arasında olmalı.",
+        "c9": "Arz 0 ile 600.000 MW arasında olmalı.",
+        "c10": "2029/30 RTO, ilan edilen",
+        "c11": "2029/30, FRR düşülmüş",
+        "c12": "2028/29 gerçek sonuç",
+        "c13": "Bol arz, tabanda",
+        "c14": "Collar yok, 2030/31 şekli",
+        "c15": "PJM VRR eğrisi",
+        "c16": "${p0} milyar",
+        "c17": "Örnek: PJM 2029/30 RTO parametreleri. Arz temsilîdir, gereksinime eşit alındı. 2029/30 BRA penceresi 2026-12-09 ile 2026-12-15 arası, yani bu fiyat gerçek sonuç değil.",
+        "c18": "Referans santral: tek GE 7HA türbinli CT. 2029/30 RTO değeri beş CONE bölgesinin ortalaması.",
+        "c19": "Referans santralin enerji ve yan hizmet geliri. RTO değeri 21 bölgenin 67. yüzdeliği.",
+        "c20": "Eğrinin yeri",
+        "c21": "Referans kaynağın ELCC sınıf puanı",
+        "c22": "ICAP fiyatını UCAP fiyatına çevirir. Puan düşerse tavan ve taban yükselir.",
+        "c23": "Eğri bu miktara göre yerleşir. Bir LDA için kendi gereksinimini, CONE ve E&AS değerini gir.",
+        "c24": "Arz ve kural",
+        "c25": "Teklif edilen arz",
+        "c26": "Bütün teklifler eğrinin altında varsayılır, fiyat eğriden okunur. Kaydırıcı gereksinimin yüzde 90 ile 112 aralığını tarar, kutuya 0 ile 600.000 MW arası yazılabilir.",
+        "c27": "Var: 2028/29, 2029/30",
+        "c28": "Yok: 2030/31 ve sonrası",
+        "c29": "Collar tavan ve taban demek. Tarife onu 2030/31 teslimat yılından itibaren kaldırıyor.",
+        "c30": "Yıllık değer",
+        "c31": "milyar \\$",
+        "c32": "Takas fiyatı {p0}/MW-day.",
+        "c33": "{p0} Eğri bu girdilerde tek fiyatta düz.",
+        "c34": "{p0} Arz Q₁ noktasında ya da solunda, fiyat P₁ üzerinde duruyor.",
+        "c35": "{p0} Arz tavan bölgesinde. Collar'sız çizgi {p1} derdi, tavan {p2} kesiyor.",
+        "c36": "{p0} Arz eğrinin sonunda, fiyat sıfıra indi.",
+        "c37": "{p0} Arz taban bölgesinde. Collar'sız çizgi {p1} derdi, taban fiyatı burada tutuyor.",
+        "c38": "{p0} Arz eğik bölümde.",
+        "c39": "{p0} Arz eğik bölümde, tavan ve taban bu noktada bağlayıcı değil.",
+        "c40": "Temizlenen miktar gereksinime eşit.",
+        "c41": "altında",
+        "c42": "üstünde",
+        "c43": "Temizlenen miktar gereksinimin {p0} MW {p1}.",
+        "c44": "Tavan hedefin kendisinde bağlıyor: gereksinim noktasında çizgi {p0}, tavanlı fiyat {p1}.",
+        "c45": "Tavan, Net CONE değerinin altında: {p0} ve {p1}, ikisi de UCAP.",
+        "c46": "Arz Q₃ noktasını ({p0} MW) geçti. PJM'in ilan ettiği eğri burada bitiyor, bu yüzden fazlası temizlenmiş sayılmadı.",
+        "c47": "Tavan ({p0}) tabanın ({p1}) altına düştü. Tarife bu durumu tanımlamıyor. Burada taban geçerli sayıldı, yani eğri taban fiyatında düz.",
+        "c48": "Takas sonucu",
+        "c49": "Değer",
+        "c50": "Takas fiyatı",
+        "c51": "Collar'sız çizginin fiyatı",
+        "c52": "Temizlenen miktar",
+        "c53": "Gereksinim eksi temizlenen",
+        "c54": "temizlenen × fiyat × 365",
+        "c55": "Eğrinin noktaları",
+        "c56": "Fiyat, $/MW-day",
+        "c57": "Miktar, MW UCAP",
+        "c58": "Point 1, RR × 0,99",
+        "c59": "Point 2, RR × 1,015",
+        "c60": "Point 3, RR × 1,06",
+        "c61": "VRR, tavan ve tabanlı",
+        "c62": "Collar'sız çizgi",
+        "c63": "VRR eğrisi, $/MW-day UCAP. Dikey çizgi arzı gösterir.",
+        "c64": "Attachment DD §5.10 nokta (2) metni Point 2 fiyatını ikinci kez ELCC puanına böler gibi okunuyor: {p0}. PJM'in ilan ettiği eğriler tek böler, burada da {p1} kullanıldı.",
+        "c65": "FRR uyarısı, 2026-11-01 itibarıyla: 2029/30 RTO satırındaki 158.712,4 MW, FRR yükümlülüğü düşülmemiş görünüyor. Düşülürse gereksinim 147.779,5 MW olur ve eğri yaklaşık 11.060 MW sola kayar, fiyatlar değişmez. PJM yeniden ilan edebilir. RPM'e özgü bir arzı ilan edilen 2029/30 noktalarıyla kıyaslama. Güncel eğri BRA'dan 30 gün önce bekleniyor ve IRAS kararına (ER26-3515) bağlı.",
+        "c66": "Arz dikey bir çizgi olarak alındı: teklif fiyatları, LDA kısıtları ve collar kalkınca devreye girecek ek arz modelde yok. Manual 18 de arz eğriyi ıskaladığında arzı dikey uzatır ve fiyatı VRR eğrisinden okur.",
+        "c67": "Tasarım: VRR hedefin ötesindeki miktara da düşen bir fiyat öder, bu yüzden dikey bir hedef çizgisi değil, yönetimsel olarak çizilmiş parça parça doğrusal bir eğridir. NYISO Net CONE ile sıfır noktasından geçen tek doğru kullanır, MISO ve ISO-NE dış bükey bir marjinal güvenilirlik eğrisini ölçekler."
+      }
+    },
+    // END LANGUAGE COPY
     id: 'vrr-egrisi',
     title: 'PJM VRR eğrisi',
     defaults: DEFAULTS,
@@ -180,19 +325,19 @@
       const { num } = api.format;
       const dollars = (value) => `$${num(value, 2)}`;
       const mw = (value) => num(value, 1);
-      const billions = (value) => `$${num(value / 1e9, 2)} milyar`;
+      const billions = (value) => api.t('c16', { p0: num(value / 1e9, 2) });
 
-      api.example('Örnek: PJM 2029/30 RTO parametreleri. Arz temsilîdir, gereksinime eşit alındı. 2029/30 BRA penceresi 2026-12-09 ile 2026-12-15 arası, yani bu fiyat gerçek sonuç değil.');
+      api.example(api.t('c17'));
       api.presets(PRESETS);
 
-      api.group('Maliyet');
+      api.group(api.t('c3'));
       api.number('coneYear', {
         label: 'Gross CONE',
         unit: '$/MW-yr ICAP',
         ...LIMITS.cost,
         step: 1,
         decimals: 0,
-        help: 'Referans santral: tek GE 7HA türbinli CT. 2029/30 RTO değeri beş CONE bölgesinin ortalaması.',
+        help: api.t('c18'),
       });
       api.number('easYear', {
         label: 'Net E&AS Revenue Offset',
@@ -200,17 +345,17 @@
         ...LIMITS.cost,
         step: 1,
         decimals: 0,
-        help: 'Referans santralin enerji ve yan hizmet geliri. RTO değeri 21 bölgenin 67. yüzdeliği.',
+        help: api.t('c19'),
       });
 
-      api.group('Eğrinin yeri');
+      api.group(api.t('c20'));
       api.slider('rref', {
-        label: 'Referans kaynağın ELCC sınıf puanı',
-        unit: 'oran',
+        label: api.t('c21'),
+        unit: api.t('c2'),
         ...LIMITS.rref,
         step: 0.01,
         decimals: 2,
-        help: 'ICAP fiyatını UCAP fiyatına çevirir. Puan düşerse tavan ve taban yükselir.',
+        help: api.t('c22'),
       });
       api.number('rr', {
         label: 'Reliability Requirement',
@@ -218,26 +363,26 @@
         ...LIMITS.rr,
         step: 0.1,
         decimals: 1,
-        help: 'Eğri bu miktara göre yerleşir. Bir LDA için kendi gereksinimini, CONE ve E&AS değerini gir.',
+        help: api.t('c23'),
       });
 
-      api.group('Arz ve kural');
+      api.group(api.t('c24'));
       api.slider('supply', {
-        label: 'Teklif edilen arz',
+        label: api.t('c25'),
         unit: 'MW UCAP',
         min: (v) => Math.floor(SLIDER.low * v.rr),
         max: (v) => Math.ceil(SLIDER.high * v.rr),
         step: 0.1,
         decimals: 1,
-        help: 'Bütün teklifler eğrinin altında varsayılır, fiyat eğriden okunur. Kaydırıcı gereksinimin yüzde 90 ile 112 aralığını tarar, kutuya 0 ile 600.000 MW arası yazılabilir.',
+        help: api.t('c26'),
       });
       api.choice('collar', {
         label: 'Collar',
         options: [
-          { value: 'var', label: 'Var: 2028/29, 2029/30' },
-          { value: 'yok', label: 'Yok: 2030/31 ve sonrası' },
+          { value: 'var', label: api.t('c27') },
+          { value: 'yok', label: api.t('c28') },
         ],
-        help: 'Collar tavan ve taban demek. Tarife onu 2030/31 teslimat yılından itibaren kaldırıyor.',
+        help: api.t('c29'),
       });
 
       api.formula((v, r, tex) => {
@@ -301,64 +446,64 @@
       });
 
       api.text((v, r) => {
-        const lead = `Takas fiyatı ${dollars(r.price)}/MW-day.`;
-        if (r.segment === 'flat') return `${lead} Eğri bu girdilerde tek fiyatta düz.`;
+        const lead = api.t('c32', { p0: dollars(r.price) });
+        if (r.segment === 'flat') return api.t('c33', { p0: lead });
         if (r.segment === 'cap') {
-          if (!r.collared || r.capIsPoint1) return `${lead} Arz Q₁ noktasında ya da solunda, fiyat P₁ üzerinde duruyor.`;
-          return `${lead} Arz tavan bölgesinde. Collar'sız çizgi ${dollars(r.uncappedPrice)} derdi, tavan ${dollars(r.uncappedPrice - r.price)} kesiyor.`;
+          if (!r.collared || r.capIsPoint1) return api.t('c34', { p0: lead });
+          return api.t('c35', { p0: lead, p1: dollars(r.uncappedPrice), p2: dollars(r.uncappedPrice - r.price) });
         }
         if (r.segment === 'floor') {
-          if (!r.collared) return `${lead} Arz eğrinin sonunda, fiyat sıfıra indi.`;
-          return `${lead} Arz taban bölgesinde. Collar'sız çizgi ${dollars(r.uncappedPrice)} derdi, taban fiyatı burada tutuyor.`;
+          if (!r.collared) return api.t('c36', { p0: lead });
+          return api.t('c37', { p0: lead, p1: dollars(r.uncappedPrice) });
         }
-        if (!r.collared) return `${lead} Arz eğik bölümde.`;
-        return `${lead} Arz eğik bölümde, tavan ve taban bu noktada bağlayıcı değil.`;
+        if (!r.collared) return api.t('c38', { p0: lead });
+        return api.t('c39', { p0: lead });
       });
 
       api.text((v, r) => {
         const gap = Math.abs(r.shortfall);
-        if (gap < 0.05) return 'Temizlenen miktar gereksinime eşit.';
-        const side = r.shortfall > 0 ? 'altında' : 'üstünde';
-        return `Temizlenen miktar gereksinimin ${mw(gap)} MW ${side}.`;
+        if (gap < 0.05) return api.t('c40');
+        const side = r.shortfall > 0 ? api.t('c41') : api.t('c42');
+        return api.t('c43', { p0: mw(gap), p1: side });
       });
 
       api.text((v, r) => (r.capBindsAtTarget
-        ? `Tavan hedefin kendisinde bağlıyor: gereksinim noktasında çizgi ${dollars(r.uncappedAtTarget)}, tavanlı fiyat ${dollars(r.priceAtTarget)}.`
+        ? api.t('c44', { p0: dollars(r.uncappedAtTarget), p1: dollars(r.priceAtTarget) })
         : ''));
 
       api.text((v, r) => (r.collared && !r.flat && r.cap < r.netConeUcap
-        ? `Tavan, Net CONE değerinin altında: ${dollars(r.cap)} ve ${dollars(r.netConeUcap)}, ikisi de UCAP.`
+        ? api.t('c45', { p0: dollars(r.cap), p1: dollars(r.netConeUcap) })
         : ''));
 
       api.text((v, r) => (r.beyondCurve
-        ? `Arz Q₃ noktasını (${mw(r.q3)} MW) geçti. PJM'in ilan ettiği eğri burada bitiyor, bu yüzden fazlası temizlenmiş sayılmadı.`
+        ? api.t('c46', { p0: mw(r.q3) })
         : ''));
 
       api.text((v, r) => (r.inverted
-        ? `Tavan (${dollars(r.cap)}) tabanın (${dollars(r.floor)}) altına düştü. Tarife bu durumu tanımlamıyor. Burada taban geçerli sayıldı, yani eğri taban fiyatında düz.`
+        ? api.t('c47', { p0: dollars(r.cap), p1: dollars(r.floor) })
         : ''));
 
       api.table((v, r) => ({
-        caption: 'Takas sonucu',
-        columns: ['Kalem', 'Değer', 'Birim'],
+        caption: api.t('c48'),
+        columns: [api.t('c0'), api.t('c49'), api.t('c4')],
         rows: [
-          ['Takas fiyatı', num(r.price, 2), '$/MW-day UCAP'],
-          ...(r.collared ? [["Collar'sız çizginin fiyatı", num(r.uncappedPrice, 2), '$/MW-day UCAP']] : []),
-          ['Temizlenen miktar', mw(r.cleared), 'MW UCAP'],
-          ['Gereksinim eksi temizlenen', mw(r.shortfall), 'MW UCAP'],
+          [api.t('c50'), num(r.price, 2), '$/MW-day UCAP'],
+          ...(r.collared ? [[api.t('c51'), num(r.uncappedPrice, 2), '$/MW-day UCAP']] : []),
+          [api.t('c52'), mw(r.cleared), 'MW UCAP'],
+          [api.t('c53'), mw(r.shortfall), 'MW UCAP'],
           ['Net CONE', num(r.netConeUcap, 2), '$/MW-day UCAP'],
           ['Gross CONE', num(r.grossConeUcap, 2), '$/MW-day UCAP'],
-          { total: true, cells: ['Yıllık değer', billions(r.annual), 'temizlenen × fiyat × 365'] },
+          { total: true, cells: [api.t('c30'), billions(r.annual), api.t('c54')] },
         ],
       }));
 
       api.table((v, r) => ({
-        caption: 'Eğrinin noktaları',
-        columns: ['Nokta', 'Fiyat, $/MW-day', 'Miktar, MW UCAP'],
+        caption: api.t('c55'),
+        columns: [api.t('c1'), api.t('c56'), api.t('c57')],
         rows: [
-          ['Point 1, RR × 0,99', num(r.p1, 2), mw(r.q1)],
-          ['Point 2, RR × 1,015', num(r.p2, 2), mw(r.q2)],
-          ['Point 3, RR × 1,06', num(0, 2), mw(r.q3)],
+          [api.t('c58'), num(r.p1, 2), mw(r.q1)],
+          [api.t('c59'), num(r.p2, 2), mw(r.q2)],
+          [api.t('c60'), num(0, 2), mw(r.q3)],
           ...r.points.map((point) => [`PJM Point (${point.id})`, num(point.price, 2), mw(point.mw)]),
         ],
       }));
@@ -366,12 +511,12 @@
       api.chart((v, r) => {
         const points = sweep(r);
         const at = (q) => compute({ ...v, supply: q });
-        const collarLine = { name: 'VRR, tavan ve tabanlı', points: points.map((q) => [q, at(q).price]) };
-        const bareLine = { name: r.collared ? "Collar'sız çizgi" : 'VRR', points: points.map((q) => [q, at(q).uncappedPrice]) };
+        const collarLine = { name: api.t('c61'), points: points.map((q) => [q, at(q).price]) };
+        const bareLine = { name: r.collared ? api.t('c62') : 'VRR', points: points.map((q) => [q, at(q).uncappedPrice]) };
         const lastQ = points[points.length - 1];
         return {
           type: 'line',
-          title: 'VRR eğrisi, $/MW-day UCAP. Dikey çizgi arzı gösterir.',
+          title: api.t('c63'),
           // The axis rounds up past the data, and that last tick sits under the end label.
           x: { label: 'UCAP, MW', format: (q) => (q > lastQ ? '' : num(q, 0)) },
           y: { format: (value) => num(value, 2) },
@@ -382,11 +527,11 @@
         };
       });
 
-      api.text((v, r) => `Attachment DD §5.10 nokta (2) metni Point 2 fiyatını ikinci kez ELCC puanına böler gibi okunuyor: ${dollars(r.literalP2)}. PJM'in ilan ettiği eğriler tek böler, burada da ${dollars(r.p2)} kullanıldı.`);
+      api.text((v, r) => api.t('c64', { p0: dollars(r.literalP2), p1: dollars(r.p2) }));
 
-      api.note("FRR uyarısı, 2026-11-01 itibarıyla: 2029/30 RTO satırındaki 158.712,4 MW, FRR yükümlülüğü düşülmemiş görünüyor. Düşülürse gereksinim 147.779,5 MW olur ve eğri yaklaşık 11.060 MW sola kayar, fiyatlar değişmez. PJM yeniden ilan edebilir. RPM'e özgü bir arzı ilan edilen 2029/30 noktalarıyla kıyaslama. Güncel eğri BRA'dan 30 gün önce bekleniyor ve IRAS kararına (ER26-3515) bağlı.");
-      api.note('Arz dikey bir çizgi olarak alındı: teklif fiyatları, LDA kısıtları ve collar kalkınca devreye girecek ek arz modelde yok. Manual 18 de arz eğriyi ıskaladığında arzı dikey uzatır ve fiyatı VRR eğrisinden okur.');
-      api.note('Tasarım: VRR hedefin ötesindeki miktara da düşen bir fiyat öder, bu yüzden dikey bir hedef çizgisi değil, yönetimsel olarak çizilmiş parça parça doğrusal bir eğridir. NYISO Net CONE ile sıfır noktasından geçen tek doğru kullanır, MISO ve ISO-NE dış bükey bir marjinal güvenilirlik eğrisini ölçekler.');
+      api.note(api.t('c65'));
+      api.note(api.t('c66'));
+      api.note(api.t('c67'));
     },
   });
 })();

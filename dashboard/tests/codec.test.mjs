@@ -8,10 +8,10 @@ function codec(native = false) {
   const context = { window: {}, Uint8Array, TextDecoder, atob, Blob, Response };
   if (native) context.DecompressionStream = DecompressionStream;
   vm.createContext(context);
-  for (const file of ['../vendor/fflate/fflate-0.8.2.min.js', '../app/01-codec.js']) {
+  for (const file of [...(native ? [] : ['../vendor/fflate/fflate-0.8.2.min.js']), '../app/01-codec.js']) {
     vm.runInContext(readFileSync(new URL(file, import.meta.url), 'utf8'), context);
   }
-  return context.window.KB;
+  return { KB: context.window.KB, context };
 }
 function pack(data) {
   return { encoding: 'deflate-base64', data: deflateSync(JSON.stringify(data)).toString('base64') };
@@ -19,13 +19,13 @@ function pack(data) {
 const hostile = { title: '</script><script>globalThis.executed=true</script>', unicode: 'şğıİ 🌐', rows: Array.from({length:1000}, (_,i)=>({id:i,value:i*1.5})) };
 for (const native of [false, true]) {
   test(`decodes legacy objects and lossless packed data (${native ? 'native' : 'offline fallback'})`, async () => {
-    const KB = codec(native);
+    const { KB, context } = codec(native);
     assert.equal(await KB.decodeData(hostile), hostile);
     assert.deepEqual(JSON.parse(JSON.stringify(await KB.decodeData(pack(hostile)))), hostile);
-    assert.equal(globalThis.executed, undefined);
+    assert.equal(context.executed, undefined);
   });
   test(`rejects corrupt and unsupported transport (${native ? 'native' : 'offline fallback'})`, async () => {
-    const KB = codec(native);
+    const { KB } = codec(native);
     for (const data of [null, [], {encoding:'other',data:'eA=='}, {encoding:'deflate-base64',data:'!'}, {encoding:'deflate-base64',data:'eA=='}, pack([]), pack(null)]) {
       await assert.rejects(KB.decodeData(data), /dashboard data/i);
     }

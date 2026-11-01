@@ -7,9 +7,11 @@
 
   function usEntry(entry) {
     const system = KB.idx.system.get(entry.system);
+    // Legacy entries name US data fields; editorial exceptions carry explicit metadata.
+    const nameLanguage = entry.name_lang === 'tr' ? 'tr' : 'en';
     return h('li', null,
       system ? h('a', { href: `#veri-${system.id}` }, system.name) : entry.system ? `${entry.system}` : null,
-      entry.name ? h('span', { class: 'cross__field', lang: 'en' }, ` ${entry.name}`) : null,
+      entry.name ? h('span', { class: 'cross__field', lang: nameLanguage }, ` ${entry.name}`) : null,
       entry.note ? h('p', { class: 'muted', lang: 'tr' }, entry.note) : null);
   }
 

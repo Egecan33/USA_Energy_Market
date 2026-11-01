@@ -162,6 +162,179 @@
   }
 
   KB.registerLab({
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Hour",
+        "c1": "Volume",
+        "c2": "Ratio",
+        "c3": "Basis",
+        "c4": "On",
+        "c5": "Off",
+        "c6": "expected",
+        "c7": "Floor",
+        "c8": "Capture",
+        "c9": "Contract price K",
+        "c10": "Actual generation",
+        "c11": "{p0} must be a number.",
+        "c12": "{p0} must be between {p1} and {p2} {p3}.",
+        "c13": "Hour {p0} generation",
+        "c14": "Hour {p0} hub price",
+        "c15": "Hour {p0} node price",
+        "c16": "Solar day, research-note example",
+        "c17": "Generation 40% lower",
+        "c18": "Hub −10, no floor",
+        "c19": "Hub −10, zero floor",
+        "c20": "No basis, hub = node",
+        "c21": "One PPA, three outcomes",
+        "c22": "undefined",
+        "c23": "{p0}%",
+        "c24": "costs",
+        "c25": "Example: a solar plant, six sample hours and a 28 $/MWh contract. The numbers are illustrative.",
+        "c26": "Contract",
+        "c27": "Floor on hub price",
+        "c28": "The floor applies only to the hub swap: the CFD uses max(Phub, floor) instead of Phub.",
+        "c29": "A typical solar floor is zero. Ignored when the floor is off.",
+        "c30": "Percentage of expected output, applied equally to every hour. The flat block and fixed profile remain based on expected generation.",
+        "c31": "Hour {p0}",
+        "c32": "Expected generation",
+        "c33": "Hub price",
+        "c34": "Node price",
+        "c35": "No generation: $/MWh is undefined. The flat-block swap still settles, leaving the developer with {p0} $.",
+        "c36": "The same {p0} $/MWh contract leaves the developer {p1} at the node, ",
+        "c37": "{p0} at the hub and {p1} $/MWh with a flat block.",
+        "c38": "Moving from node to hub {p0}. ",
+        "c39": "Moving from hub to a flat block {p0}.",
+        "c40": "Same day, three structures, {p0} MWh",
+        "c41": "Structure",
+        "c42": "Node sales, $",
+        "c43": "Developer, $",
+        "c44": "Buyer, $",
+        "c45": "Node-settled",
+        "c46": "Hub-settled, as generated",
+        "c47": "Flat block",
+        "c48": "node",
+        "c49": "Shape",
+        "c50": "Hourly inputs",
+        "c51": "Generation, MWh",
+        "c52": "Node, $/MWh",
+        "c53": "Basis, $/MWh",
+        "c54": "Total; average for prices",
+        "c55": "Hourly prices and contract, $/MWh",
+        "c56": "Node",
+        "c57": "K, contract",
+        "c58": "Generation-weighted basis is {p0}; the simple average is {p1} $/MWh.",
+        "c59": "{p0} Basis widens in the hours with the most output, so a simple average understates the risk.",
+        "c60": "Developer result by actual generation, $",
+        "c61": "Actual generation, %",
+        "c62": "With a swap fixed to the expected generation profile, the CFD would remain {p0} $, ",
+        "c63": "leaving the developer {p0} $ ({p1} $/MWh). ",
+        "c64": "This assumes prices do not move with generation. ",
+        "c65": "If underproduction coincides with high prices, the seller pays the swap on MWh it did not generate.",
+        "c66": "The floor does not bind in any hour at these prices.",
+        "c67": "The floor binds in {p0} hours. It costs the developer {p1} $ under the as-generated structure.",
+        "c68": "Shape and basis",
+        "c69": "Metric",
+        "c70": "Value",
+        "c71": "Average hub price (ATC), $/MWh",
+        "c72": "Capture price, $/MWh",
+        "c73": "Capture rate",
+        "c74": "Shape, $/MWh",
+        "c75": "Generation-weighted basis, $/MWh",
+        "c76": "Who bears the risk?",
+        "c77": "Buyer",
+        "c78": "Developer",
+        "c79": "A positive CFD means the developer pays the buyer. The buyer column is the CFD; it excludes REC value and the buyer's retail bill.",
+        "c80": "The flat block and fixed profile are shortened to six hours here. An actual VPPA settles monthly. ISOs do not define VPPAs; these structures come from legal and practitioner sources.",
+        "c81": "adds"
+      },
+      "tr": {
+        "c0": "Saat",
+        "c1": "Hacim",
+        "c2": "Oran",
+        "c3": "Baz",
+        "c4": "Var",
+        "c5": "Yok",
+        "c6": "beklenen",
+        "c7": "Taban",
+        "c8": "Yakalama",
+        "c9": "Sözleşme fiyatı K",
+        "c10": "Gerçekleşen üretim",
+        "c11": "{p0} sayı olmalı.",
+        "c12": "{p0} {p1} ile {p2} {p3} arasında olmalı.",
+        "c13": "Saat {p0} üretimi",
+        "c14": "Saat {p0} hub fiyatı",
+        "c15": "Saat {p0} düğüm fiyatı",
+        "c16": "Güneş günü, not örneği",
+        "c17": "Üretim %40 düşük",
+        "c18": "Hub −10, taban yok",
+        "c19": "Hub −10, taban 0",
+        "c20": "Baz yok, hub = düğüm",
+        "c21": "Aynı PPA, üç sonuç",
+        "c22": "tanımsız",
+        "c23": "%{p0}",
+        "c24": "götürüyor",
+        "c25": "Örnek: güneş santrali, altı örnek saat, 28 $/MWh sözleşme. Sayılar temsilîdir.",
+        "c26": "Sözleşme",
+        "c27": "Hub fiyatına floor",
+        "c28": "Floor yalnızca hub swap'ına uygulanır: CFD içinde Phub yerine max(Phub, taban) girer.",
+        "c29": "Güneşte tipik değer 0. Floor kapalıyken dikkate alınmaz.",
+        "c30": "Beklenen üretimin yüzdesi, her saat aynı oranda. Düz blok ve sabit profil beklenen üretime göre kalır.",
+        "c31": "Saat {p0}",
+        "c32": "Beklenen üretim",
+        "c33": "Hub fiyatı",
+        "c34": "Düğüm fiyatı",
+        "c35": "Üretim yok, $/MWh sonucu tanımsız. Düz blokta swap yine uzlaşır: geliştiricinin sonucu {p0} $.",
+        "c36": "Aynı {p0} $/MWh sözleşme geliştiriciye düğümde {p1}, ",
+        "c37": "hub'da {p0}, düz blokta {p1} $/MWh bırakıyor.",
+        "c38": "Düğümden hub'a geçiş {p0}. ",
+        "c39": "Hub'dan düz bloğa geçiş {p0}.",
+        "c40": "Aynı gün, üç yapı, {p0} MWh",
+        "c41": "Yapı",
+        "c42": "Düğümde satış, $",
+        "c43": "Geliştirici, $",
+        "c44": "Alıcı, $",
+        "c45": "Düğümde uzlaşan",
+        "c46": "Hub'da, üretime bağlı",
+        "c47": "Düz blok",
+        "c48": "düğüm",
+        "c49": "Şekil",
+        "c50": "Saat saat girdiler",
+        "c51": "Üretim, MWh",
+        "c52": "Düğüm, $/MWh",
+        "c53": "Baz, $/MWh",
+        "c54": "Toplam, fiyatta ortalama",
+        "c55": "Saatlik fiyat ve sözleşme, $/MWh",
+        "c56": "Düğüm",
+        "c57": "K, sözleşme",
+        "c58": "Üretim ağırlıklı baz {p0}, basit ortalama baz {p1} $/MWh.",
+        "c59": "{p0} Baz üretimin yoğun olduğu saatlerde açılıyor, bu yüzden düz ortalama riski küçük gösterir.",
+        "c60": "Gerçekleşen üretime göre geliştirici sonucu, $",
+        "c61": "Gerçekleşen üretim, %",
+        "c62": "Beklenen profilde sabit swap (fixed shape) olsaydı CFD {p0} $ kalır, ",
+        "c63": "geliştirici {p0} $ alırdı ({p1} $/MWh). ",
+        "c64": "Bu sonuç fiyatların üretimle birlikte oynamadığını varsayar. ",
+        "c65": "Eksik üretim yüksek fiyatla gelirse satıcı üretmediği MWh için swap öder.",
+        "c66": "Taban bu fiyatlarda hiçbir saatte bağlamıyor.",
+        "c67": "Taban {p0} saatte bağlıyor. Üretime bağlı yapıda geliştiriciye maliyeti {p1} $.",
+        "c68": "Şekil ve baz",
+        "c69": "Ölçü",
+        "c70": "Değer",
+        "c71": "Ortalama hub fiyatı (ATC), $/MWh",
+        "c72": "Yakalama fiyatı, $/MWh",
+        "c73": "Yakalama oranı",
+        "c74": "Şekil, $/MWh",
+        "c75": "Baz, üretim ağırlıklı, $/MWh",
+        "c76": "Riski kim taşıyor",
+        "c77": "Alıcı",
+        "c78": "Geliştirici",
+        "c79": "CFD pozitifse geliştirici alıcıya öder. Alıcı sütunu CFD'dir; REC değeri ve alıcının kendi perakende faturası buna dahil değil.",
+        "c80": "Düz blok ve sabit profil burada altı saate kısaltıldı. Gerçek VPPA aylık uzlaşır. Hiçbir ISO VPPA tanımlamaz, yapılar hukuk bürosu ve uygulamacı kaynaklarından alındı.",
+        "c81": "getiriyor"
+      }
+    },
+    // END LANGUAGE COPY
     id: 'ppa-sekil',
     title: 'Aynı PPA, üç sonuç',
     defaults: NOTE_EXAMPLE,
@@ -169,16 +342,16 @@
 
     mount(el, api) {
       const { num, money } = api.format;
-      const perMwh = (value) => (value === null ? 'tanımsız' : num(value, 2));
-      const percent = (value) => (value === null ? 'tanımsız' : `%${num(value * 100, 1)}`);
-      const move = (value) => `${money(Math.abs(value))} $ ${value < 0 ? 'götürüyor' : 'getiriyor'}`;
+      const perMwh = (value) => (value === null ? api.t('c22') : num(value, 2));
+      const percent = (value) => (value === null ? api.t('c22') : api.t('c23', { p0: num(value * 100, 1) }));
+      const move = (value) => `${money(Math.abs(value))} $ ${value < 0 ? api.t('c24') : api.t('c81')}`;
 
-      api.example('Örnek: güneş santrali, altı örnek saat, 28 $/MWh sözleşme. Sayılar temsilîdir.');
+      api.example(api.t('c25'));
       api.presets(PRESETS);
 
-      api.group('Sözleşme');
+      api.group(api.t('c26'));
       api.number('K', {
-        label: 'Sözleşme fiyatı K',
+        label: api.t('c9'),
         unit: LIMITS.K.unit,
         min: LIMITS.K.min,
         max: LIMITS.K.max,
@@ -186,44 +359,44 @@
         decimals: 2,
       });
       api.choice('floorOn', {
-        label: 'Hub fiyatına floor',
+        label: api.t('c27'),
         options: [
-          { value: 'yok', label: 'Yok' },
-          { value: 'var', label: 'Var' },
+          { value: 'yok', label: api.t('c5') },
+          { value: 'var', label: api.t('c4') },
         ],
-        help: 'Floor yalnızca hub swap\'ına uygulanır: CFD içinde Phub yerine max(Phub, taban) girer.',
+        help: api.t('c28'),
       });
       api.number('floor', {
-        label: 'Taban',
+        label: api.t('c7'),
         unit: LIMITS.floor.unit,
         min: LIMITS.floor.min,
         max: LIMITS.floor.max,
         step: 0.01,
         decimals: 2,
-        help: 'Güneşte tipik değer 0. Floor kapalıyken dikkate alınmaz.',
+        help: api.t('c29'),
       });
 
-      api.group('Hacim');
+      api.group(api.t('c1'));
       api.slider('factor', {
-        label: 'Gerçekleşen üretim',
+        label: api.t('c10'),
         unit: LIMITS.factor.unit,
         min: LIMITS.factor.min,
         max: LIMITS.factor.max,
         step: 5,
-        help: 'Beklenen üretimin yüzdesi, her saat aynı oranda. Düz blok ve sabit profil beklenen üretime göre kalır.',
+        help: api.t('c30'),
       });
 
       for (const hour of HOURS) {
-        api.group(`Saat ${hour}`);
+        api.group(api.t('c31', { p0: hour }));
         api.number(`q${hour}`, {
-          label: 'Beklenen üretim',
+          label: api.t('c32'),
           unit: LIMITS.q.unit,
           min: LIMITS.q.min,
           max: LIMITS.q.max,
           step: 1,
         });
         api.number(`hub${hour}`, {
-          label: 'Hub fiyatı',
+          label: api.t('c33'),
           unit: PRICE.unit,
           min: PRICE.min,
           max: PRICE.max,
@@ -231,7 +404,7 @@
           decimals: 2,
         });
         api.number(`node${hour}`, {
-          label: 'Düğüm fiyatı',
+          label: api.t('c34'),
           unit: PRICE.unit,
           min: PRICE.min,
           max: PRICE.max,
@@ -242,22 +415,22 @@
 
       api.text((v, r) => {
         if (r.actualMwh === 0) {
-          return `Üretim yok, $/MWh sonucu tanımsız. Düz blokta swap yine uzlaşır: geliştiricinin sonucu ${money(r.flat.developer)} $.`;
+          return api.t('c35', { p0: money(r.flat.developer) });
         }
-        return `Aynı ${num(r.K, 2)} $/MWh sözleşme geliştiriciye düğümde ${num(r.nodeSettled.perMwh, 2)}, `
-          + `hub'da ${num(r.hubSettled.perMwh, 2)}, düz blokta ${num(r.flat.perMwh, 2)} $/MWh bırakıyor.`;
+        return api.t('c36', { p0: num(r.K, 2), p1: num(r.nodeSettled.perMwh, 2) })
+          + api.t('c37', { p0: num(r.hubSettled.perMwh, 2), p1: num(r.flat.perMwh, 2) });
       });
 
-      api.text((v, r) => `Düğümden hub'a geçiş ${move(r.basisStep)}. `
-        + `Hub'dan düz bloğa geçiş ${move(r.shapeStep)}.`);
+      api.text((v, r) => api.t('c38', { p0: move(r.basisStep) })
+        + api.t('c39', { p0: move(r.shapeStep) }));
 
       api.table((v, r) => ({
-        caption: `Aynı gün, üç yapı, ${num(r.actualMwh, 0)} MWh`,
-        columns: ['Yapı', 'Düğümde satış, $', 'CFD, $', 'Geliştirici, $', '$/MWh', 'Alıcı, $'],
+        caption: api.t('c40', { p0: num(r.actualMwh, 0) }),
+        columns: [api.t('c41'), api.t('c42'), 'CFD, $', api.t('c43'), '$/MWh', api.t('c44')],
         rows: [
-          ['Düğümde uzlaşan', r.nodeSettled],
-          ['Hub\'da, üretime bağlı', r.hubSettled],
-          ['Düz blok', r.flat],
+          [api.t('c45'), r.nodeSettled],
+          [api.t('c46'), r.hubSettled],
+          [api.t('c47'), r.flat],
         ].map(([name, one]) => [
           name,
           money(r.nodeRevenue),
@@ -304,11 +477,11 @@
       });
 
       api.table((v, r) => ({
-        caption: 'Saat saat girdiler',
-        columns: ['Saat', 'Üretim, MWh', 'Hub, $/MWh', 'Düğüm, $/MWh', 'Baz, $/MWh'],
+        caption: api.t('c50'),
+        columns: [api.t('c0'), api.t('c51'), 'Hub, $/MWh', api.t('c52'), api.t('c53')],
         rows: [
           ...r.hours.map((one) => [
-            `Saat ${one.hour}`,
+            api.t('c31', { p0: one.hour }),
             num(one.actual, 1),
             num(one.hub, 2),
             num(one.node, 2),
@@ -316,28 +489,28 @@
           ]),
           {
             total: true,
-            cells: ['Toplam, fiyatta ortalama', num(r.actualMwh, 1), num(r.hubAverage, 2), num(r.nodeAverage, 2), num(r.simpleBasis, 2)],
+            cells: [api.t('c54'), num(r.actualMwh, 1), num(r.hubAverage, 2), num(r.nodeAverage, 2), num(r.simpleBasis, 2)],
           },
         ],
       }));
 
       api.chart((v, r) => ({
         type: 'line',
-        title: 'Saatlik fiyat ve sözleşme, $/MWh',
-        x: { label: 'Saat', format: (hour) => num(hour, 0) },
+        title: api.t('c55'),
+        x: { label: api.t('c0'), format: (hour) => num(hour, 0) },
         y: { format: (value) => num(value, 2) },
         series: [
-          { name: 'Düğüm', points: r.hours.map((one) => [one.hour, one.node]) },
+          { name: api.t('c56'), points: r.hours.map((one) => [one.hour, one.node]) },
           { name: 'Hub', points: r.hours.map((one) => [one.hour, one.hub]) },
-          { name: 'K, sözleşme', points: r.hours.map((one) => [one.hour, r.K]) },
+          { name: api.t('c57'), points: r.hours.map((one) => [one.hour, r.K]) },
         ],
       }));
 
       api.text((v, r) => {
         if (r.basis === null) return '';
-        const lead = `Üretim ağırlıklı baz ${num(r.basis, 2)}, basit ortalama baz ${num(r.simpleBasis, 2)} $/MWh.`;
+        const lead = api.t('c58', { p0: num(r.basis, 2), p1: num(r.simpleBasis, 2) });
         return r.basis < r.simpleBasis
-          ? `${lead} Baz üretimin yoğun olduğu saatlerde açılıyor, bu yüzden düz ortalama riski küçük gösterir.`
+          ? api.t('c59', { p0: lead })
           : lead;
       });
 
@@ -346,13 +519,13 @@
         const at = points.map((factor) => [factor, compute({ ...v, factor })]);
         return {
           type: 'line',
-          title: 'Gerçekleşen üretime göre geliştirici sonucu, $',
-          x: { label: 'Gerçekleşen üretim, %', format: (factor) => num(factor, 0) },
+          title: api.t('c60'),
+          x: { label: api.t('c61'), format: (factor) => num(factor, 0) },
           y: { format: (value) => money(value) },
           series: [
-            { name: 'Düğümde uzlaşan', points: at.map(([x, r]) => [x, r.nodeSettled.developer]) },
-            { name: 'Hub\'da, üretime bağlı', points: at.map(([x, r]) => [x, r.hubSettled.developer]) },
-            { name: 'Düz blok', points: at.map(([x, r]) => [x, r.flat.developer]) },
+            { name: api.t('c45'), points: at.map(([x, r]) => [x, r.nodeSettled.developer]) },
+            { name: api.t('c46'), points: at.map(([x, r]) => [x, r.hubSettled.developer]) },
+            { name: api.t('c47'), points: at.map(([x, r]) => [x, r.flat.developer]) },
           ],
           marker: v.factor,
         };
@@ -360,41 +533,41 @@
 
       api.text((v, r) => (r.factorPercent === 100
         ? ''
-        : `Beklenen profilde sabit swap (fixed shape) olsaydı CFD ${money(r.fixed.cfd)} $ kalır, `
-          + `geliştirici ${money(r.fixed.developer)} $ alırdı (${perMwh(r.fixed.perMwh)} $/MWh). `
-          + 'Bu sonuç fiyatların üretimle birlikte oynamadığını varsayar. '
-          + 'Eksik üretim yüksek fiyatla gelirse satıcı üretmediği MWh için swap öder.'));
+        : api.t('c62', { p0: money(r.fixed.cfd) })
+          + api.t('c63', { p0: money(r.fixed.developer), p1: perMwh(r.fixed.perMwh) })
+          + api.t('c64')
+          + api.t('c65')));
 
       api.text((v, r) => {
         if (!r.floorActive) return '';
-        if (!r.floorBinds) return 'Taban bu fiyatlarda hiçbir saatte bağlamıyor.';
-        return `Taban ${r.floorHours} saatte bağlıyor. Üretime bağlı yapıda geliştiriciye maliyeti ${money(r.floorCost)} $.`;
+        if (!r.floorBinds) return api.t('c66');
+        return api.t('c67', { p0: r.floorHours, p1: money(r.floorCost) });
       });
 
       api.table((v, r) => ({
-        caption: 'Şekil ve baz',
-        columns: ['Ölçü', 'Değer'],
+        caption: api.t('c68'),
+        columns: [api.t('c69'), api.t('c70')],
         rows: [
-          ['Ortalama hub fiyatı (ATC), $/MWh', num(r.hubAverage, 2)],
-          ['Yakalama fiyatı, $/MWh', perMwh(r.capture)],
-          ['Yakalama oranı', percent(r.captureRate)],
-          ['Şekil, $/MWh', perMwh(r.shape)],
-          ['Baz, üretim ağırlıklı, $/MWh', perMwh(r.basis)],
+          [api.t('c71'), num(r.hubAverage, 2)],
+          [api.t('c72'), perMwh(r.capture)],
+          [api.t('c73'), percent(r.captureRate)],
+          [api.t('c74'), perMwh(r.shape)],
+          [api.t('c75'), perMwh(r.basis)],
         ],
       }));
 
       api.table(() => ({
-        caption: 'Riski kim taşıyor',
-        columns: ['Yapı', 'Baz', 'Şekil', 'Hacim'],
+        caption: api.t('c76'),
+        columns: [api.t('c41'), api.t('c3'), api.t('c49'), api.t('c1')],
         rows: [
-          ['Düğümde uzlaşan', 'Alıcı', 'Alıcı', 'Alıcı'],
-          ['Hub\'da, üretime bağlı', 'Geliştirici', 'Alıcı', 'Alıcı'],
-          ['Düz blok', 'Geliştirici', 'Geliştirici', 'Geliştirici'],
+          [api.t('c45'), api.t('c77'), api.t('c77'), api.t('c77')],
+          [api.t('c46'), api.t('c78'), api.t('c77'), api.t('c77')],
+          [api.t('c47'), api.t('c78'), api.t('c78'), api.t('c78')],
         ],
       }));
 
-      api.note('CFD pozitifse geliştirici alıcıya öder. Alıcı sütunu CFD\'dir; REC değeri ve alıcının kendi perakende faturası buna dahil değil.');
-      api.note('Düz blok ve sabit profil burada altı saate kısaltıldı. Gerçek VPPA aylık uzlaşır. Hiçbir ISO VPPA tanımlamaz, yapılar hukuk bürosu ve uygulamacı kaynaklarından alındı.');
+      api.note(api.t('c79'));
+      api.note(api.t('c80'));
     },
   });
 })();

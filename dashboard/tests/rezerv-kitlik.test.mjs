@@ -1,3 +1,4 @@
+import { selectLabLanguage } from './lab-test-language.mjs';
 // Expected values come from the Python-checked examples in the research notes:
 //   10-calc-clearing-lmp.md, Calculation 13, example E08 (HiGHS, re-run in 17-verification-calc-a.md)
 //   12-calc-reserves-scarcity-as.md, Calculation 3.1, the identity and MISO example E2
@@ -17,7 +18,7 @@ function loadLab() {
       },
     },
   });
-  return lab;
+  return selectLabLanguage(lab, 'tr');
 }
 
 function close(actual, expected, tolerance, label) {

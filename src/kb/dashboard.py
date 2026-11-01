@@ -20,6 +20,7 @@ from datetime import date
 from pathlib import Path
 
 import yaml
+from frontmatter.default_handlers import YAMLHandler
 from markdown_it import MarkdownIt
 from markdown_it.common.utils import escapeHtml
 from markdown_it.rules_block import StateBlock
@@ -190,7 +191,7 @@ def _pandoc_math(state: StateInline, silent: bool) -> bool:
     if not _inline_dollars(state, True):
         return False
     end, state.pos = state.pos, start
-    return not state.src[end:end + 1].isdigit() and _inline_dollars(state, silent)
+    return not state.src[end : end + 1].isdigit() and _inline_dollars(state, silent)
 
 
 def _wikilink(state: StateInline, silent: bool) -> bool:
@@ -707,6 +708,25 @@ def _quiz(run: _Run, lesson_id: str, meta: dict) -> list[dict]:
     return questions
 
 
+def _quiz_shape(meta: dict) -> list:
+    """Track source positions and strict answer types before normalization drops entries."""
+    raw = meta.get("quiz")
+    if not isinstance(raw, list):
+        return []
+    shape = []
+    for item in raw:
+        if not isinstance(item, dict):
+            shape.append(None)
+            continue
+        choices = item.get("choices")
+        choice_mask = (
+            tuple(bool(_text(choice)) for choice in choices) if isinstance(choices, list) else ()
+        )
+        answer = item.get("answer")
+        shape.append((bool(_text(item.get("q"))), choice_mask, type(answer).__name__, answer))
+    return shape
+
+
 def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str]) -> dict:
     meta = note.meta
     status = _text(meta.get("status"))
@@ -737,6 +757,24 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
     }
 
 
+def _read_lesson(run: _Run, path: Path) -> Note | None:
+    """Reject malformed YAML document types before python-frontmatter discards them."""
+    try:
+        text = path.read_text(encoding="utf-8").strip()
+        handler = YAMLHandler()
+        if not handler.detect(text):
+            # Retain existing headerless/legacy format behavior.
+            return run.read_note(path)
+        header, body = handler.split(text)
+        meta = yaml.load(header, Loader=_YAML_LOADER)
+        if not isinstance(meta, dict):
+            raise ValueError("lesson frontmatter must be a mapping")
+        return Note(path=path, meta=meta, body=body.strip())
+    except _READ_ERRORS as error:
+        run.warn(f"{run.relative(path)}: {error}")
+        return None
+
+
 def _lessons(run: _Run, targets: Mapping[str, str]) -> dict[str, dict]:
     """Keep only actual usable variants; projection chooses a fallback at read time."""
     root = run.paths.dashboard_content / "lessons"
@@ -754,7 +792,7 @@ def _lessons(run: _Run, targets: Mapping[str, str]) -> dict[str, dict]:
             path = files[language].get(lesson_id)
             if path is None:
                 continue
-            note = run.read_note(path)
+            note = _read_lesson(run, path)
             if note is None:
                 continue
             if not note.body.strip():
@@ -765,13 +803,16 @@ def _lessons(run: _Run, targets: Mapping[str, str]) -> dict[str, dict]:
                 run.warn(f"{run.relative(path)}: empty rendered lesson, so this language is absent")
                 continue
             variants[language] = row
-            quizzes[language] = [
-                (len(_texts(item.get("choices"))), item.get("answer"))
-                for item in _items(note.meta, "quiz")
-            ]
-        if variants["en"] is not None and variants["tr"] is not None:
-            if quizzes["en"] != quizzes["tr"]:
-                raise ValueError(f"lesson {lesson_id}: quiz question/choice counts or answers differ")
+            quizzes[language] = (
+                _quiz_shape(note.meta),
+                [(len(item["choices"]), item["answer"]) for item in row["quiz"]],
+            )
+        if (
+            variants["en"] is not None
+            and variants["tr"] is not None
+            and quizzes["en"] != quizzes["tr"]
+        ):
+            raise ValueError(f"lesson {lesson_id}: quiz question/choice counts or answers differ")
         if variants["en"] is not None or variants["tr"] is not None:
             lessons[lesson_id] = variants
     return lessons
@@ -838,6 +879,14 @@ def _markets(run: _Run, guides: list[dict]) -> list[dict]:
     return rows
 
 
+def _crosswalk_entry(entry: dict) -> dict:
+    row = _fields(entry, ("system", "name", "note"))
+    language = _text(entry.get("name_lang"))
+    if language in ("en", "tr"):
+        row["name_lang"] = language
+    return row
+
+
 def _atlas(run: _Run, targets: Mapping[str, str]) -> dict:
     raw = run.content("atlas.yaml")
     keys = ("id", "name", "owner", "kind", "access", "auth", "summary")
@@ -852,7 +901,7 @@ def _atlas(run: _Run, targets: Mapping[str, str]) -> dict:
     crosswalk = [
         {
             **_fields(entry, ("topic", "eptr")),
-            "us": [_fields(row, ("system", "name", "note")) for row in _items(entry, "us")],
+            "us": [_crosswalk_entry(row) for row in _items(entry, "us")],
         }
         for entry in _listed(raw, "crosswalk")
     ]
@@ -936,9 +985,7 @@ def _document_source(entry: dict | None, doc_id: str) -> _Source:
     )
 
 
-def _episode_source(
-    episode: Episode | None, episode_id: str, shows: Mapping[str, Show]
-) -> _Source:
+def _episode_source(episode: Episode | None, episode_id: str, shows: Mapping[str, Show]) -> _Source:
     if episode is None:
         return _Source(title=episode_id, date="", is_episode=True)
     show = shows.get(episode.show_id)
@@ -1034,10 +1081,7 @@ def _collect(run: _Run) -> dict:
     datasets = _datasets(run)
     kinds = Counter(document["kind"] for document in documents)
     planned = [
-        lesson
-        for track in tracks
-        for lesson in track["lessons"]
-        if lesson["status"] == _PLANNED
+        lesson for track in tracks for lesson in track["lessons"] if lesson["status"] == _PLANNED
     ]
 
     return {
@@ -1160,7 +1204,10 @@ def _page_shell(run: _Run) -> tuple[str, str]:
     katex_css, katex_js = _katex(run)
     inflater_path = paths.dashboard_vendor / "fflate" / "fflate-0.8.2.min.js"
     inflater_js = inflater_path.read_text(encoding="utf-8") if inflater_path.is_file() else ""
-    if not inflater_js:
+    if inflater_js:
+        license_text = (inflater_path.parent / "LICENSE").read_text(encoding="utf-8")
+        inflater_js = "/* fflate 0.8.2\n" + license_text.replace("*/", "* /") + "*/\n" + inflater_js
+    else:
         run.warn("vendored fflate decoder is absent; packed data requires DecompressionStream")
     if not app_js:
         run.warn("dashboard/app has no scripts, so the page stays blank")
@@ -1177,7 +1224,9 @@ def _page_shell(run: _Run) -> tuple[str, str]:
     head.append(f"<title>{PAGE_TITLE}</title>")
     head += [_inline_style(css) for css in (_font_faces(run), katex_css, *app_css) if css]
     head += ["</head>", "<body>", '<div id="app"></div>']
-    head += [_inline_script(script) for script in (katex_js, inflater_js, *app_js, *labs_js) if script]
+    head += [
+        _inline_script(script) for script in (katex_js, inflater_js, *app_js, *labs_js) if script
+    ]
     head.append('<script type="application/json" id="kb-data">')
     return "\n".join(head), "</script>\n</body>\n</html>\n"
 
@@ -1195,9 +1244,7 @@ def _byte_size(text: str) -> int:
     return len(text.encode("utf-8"))
 
 
-def build_dashboard(
-    paths: Paths | None = None, *, max_bytes: int = MAX_PAGE_BYTES
-) -> BuildReport:
+def build_dashboard(paths: Paths | None = None, *, max_bytes: int = MAX_PAGE_BYTES) -> BuildReport:
     """Write the page. Past `max_bytes` the evidence is cut, weakest first, and that is recorded."""
     run = _Run(paths or get_paths())
     data = _collect(run)
@@ -1233,9 +1280,7 @@ def build_dashboard(
             else:
                 upper = count
         data["evidence"] = _trim_evidence(evidence, lower)
-        run.warn(
-            f"evidence capped to fit the page: {lower} of {len(evidence['items'])} shown"
-        )
+        run.warn(f"evidence capped to fit the page: {lower} of {len(evidence['items'])} shown")
     total = _byte_size(page)
     atomic_write_text(run.paths.dashboard_output, page)
     sections = {key: _byte_size(embed_json(value)) for key, value in data.items()}

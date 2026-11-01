@@ -164,16 +164,211 @@
   }
 
   KB.registerLab({
+    errorNumberLocale: 'tr',
+    // BEGIN LANGUAGE COPY
+    // Presentation catalogue; compute inputs and results keep their original values.
+    strings: {
+      "en": {
+        "c0": "Amount",
+        "c1": "Carbon",
+        "c2": "Power price",
+        "c3": "Gas hub price",
+        "c4": "Basis and transport",
+        "c5": "Gas unit heat rate",
+        "c6": "Gas unit VOM",
+        "c7": "Gas CO₂ factor",
+        "c8": "Carbon price",
+        "c9": "Coal price",
+        "c10": "Coal heat content",
+        "c11": "Coal unit heat rate",
+        "c12": "Coal unit VOM",
+        "c13": "Coal CO₂ factor",
+        "c14": "{p0} must be a number.",
+        "c15": "{p0} must be between {p1} and {p2} {p3}. Entered: {p4}.",
+        "c16": "The carbon-price unit must be a short ton or metric ton.",
+        "c17": "No carbon price",
+        "c18": "RGGI Auction 73, $37.65",
+        "c19": "$4 gas: carbon changes the order",
+        "c20": "ISO-NE 2025 average",
+        "c21": "PJM Western Hub, cheap gas day",
+        "c22": "Winter Storm Fern, $100 gas",
+        "c23": "Spark spread and heat rate",
+        "c24": "{p0}Range: {p1} to {p2}.",
+        "c25": "undefined",
+        "c26": "Example: PJM Western Hub real-time peak price of 64.89 $/MWh (ICE, delivery 2026-10-28), with the EIA benchmark heat rate of 7.0. Gas, basis, VOM and carbon prices are illustrative.",
+        "c27": "Power and gas",
+        "c28": "Power price, P",
+        "c29": "Hub or node price.",
+        "c30": "Gas hub price, G",
+        "c31": "Implied heat rate is undefined when the hub price is zero or negative.",
+        "c32": "Basis and transport, Bg",
+        "c33": "The spread between the hub and plant delivery point, plus pipeline costs.",
+        "c34": "Gas unit",
+        "c35": "Heat rate, HR",
+        "c36": "EIA benchmark: 7.0. Tested 2025 values: combined cycle 7.535, gas turbine 10.975.",
+        "c37": "CO₂ factor, gas",
+        "c38": "EIA: 116.65 lb/MMBtu.",
+        "c39": "Carbon price, A",
+        "c40": "Enter zero where no carbon program applies. RGGI Auction 73, 2026-09-09: 37.65 $/short ton.",
+        "c41": "Ton basis of price",
+        "c42": "The emissions factor is converted to this ton basis. One short ton is 2,000 lb; one metric ton is 2,204.62 lb.",
+        "c43": "Coal unit for comparison",
+        "c44": "Coal price, pc",
+        "c45": "Heat content, hc",
+        "c46": "Heat rate, HRc",
+        "c47": "CO₂ factor, coal",
+        "c48": "EIA bituminous coal: 205.57 lb/MMBtu.",
+        "c49": "Gas unit: from power price to clean spark spread, $/MWh",
+        "c50": "Step",
+        "c51": "Remaining margin",
+        "c52": "Fuel at the hub price",
+        "c53": "Clean spark spread",
+        "c54": "Coal unit: from power price to clean dark spread, $/MWh",
+        "c55": "Fuel at {p0} $/MMBtu",
+        "c56": "Clean dark spread",
+        "c57": "Implied heat rate and unit efficiency",
+        "c58": "Metric",
+        "c59": "Value",
+        "c60": "Break-even heat rate with carbon, MMBtu/MWh",
+        "c61": "Gas unit efficiency, HHV",
+        "c62": "{p0}%",
+        "c63": "Coal unit efficiency, HHV",
+        "c64": "Gas unit emissions, {p0}/MWh",
+        "c65": "Coal unit emissions, {p0}/MWh",
+        "c66": "Clean spark spread is {p0} $/MWh.",
+        "c67": "{p0} Delivered fuel plus carbon cost is zero or negative, so break-even heat rate is undefined.",
+        "c68": "Break-even heat rate is {p0}; the unit heat rate is {p1} MMBtu/MWh.",
+        "c69": "{p0} {p1} The unit runs and earns this margin.",
+        "c70": "{p0} {p1} The unit is exactly at break-even.",
+        "c71": "{p0} {p1} The unit does not run in this hour; its margin is zero.",
+        "c72": "The break-even heat rate including delivered gas, VOM and carbon is {p0}, above even a gas turbine's {p1}. ",
+        "c73": "A typical gas unit with these costs does not appear to set the price. The plant may use another pipeline, or another fuel or scarcity may be on the margin.",
+        "c74": "Gas unit leads",
+        "c75": "Coal unit leads",
+        "c76": "Both units are tied",
+        "c77": "{p0}: gas {p1}, coal {p2} $/MWh.",
+        "c78": "{p0} The coal unit does not emit more CO₂ than the gas unit, so a carbon price cannot close the gap.",
+        "c79": "{p0} Gas already leads without carbon; carbon only widens the gap.",
+        "c80": "{p0} The carbon price needed to reverse the order lies outside this calculator's {p1} $/{p2} limit.",
+        "c81": "{p0} The order changes at a carbon price of {p1} $/{p2}.",
+        "c82": "Margin by heat rate, $/MWh. The zero crossing is the break-even heat rate",
+        "c83": "Heat rate, MMBtu/MWh",
+        "c84": "EIA-style gross",
+        "c85": "After all costs",
+        "c86": "Margin by carbon price, $/MWh. The coal line falls more steeply",
+        "c87": "Carbon price, $/{p0}",
+        "c88": "Coal unit",
+        "c89": "Spark spread is an operating margin, not the plant's value. The EIA-style gross measure excludes pipeline costs, VOM and financing. Start-up cost, minimum run time and part-load efficiency are also omitted here.",
+        "c90": "The gas leg must match the plant's delivery point. A Western Hub spark spread uses a regional gas index rather than Henry Hub. Carbon applies only where programs exist, such as the RGGI states and California.",
+        "c91": "The ISO-NE 2025 preset is an annual day-ahead on-peak average (Annual Markets Report, Table 4-2). The published spark spread at a 7.8 heat rate is 21.57; this result differs by a few cents because of the EIA emissions factor. The Fern preset pairs Western Hub trades for 2026-01-27 delivery with gas above 100 $/MMBtu at Northeast hubs. These are different locations, so the comparison is approximate."
+      },
+      "tr": {
+        "c0": "Tutar",
+        "c1": "Karbon",
+        "c2": "Elektrik fiyatı",
+        "c3": "Gaz hub fiyatı",
+        "c4": "Baz ve taşıma",
+        "c5": "Gaz birimi ısı oranı",
+        "c6": "Gaz birimi VOM",
+        "c7": "Gaz CO₂ katsayısı",
+        "c8": "Karbon fiyatı",
+        "c9": "Kömür fiyatı",
+        "c10": "Kömür ısıl değeri",
+        "c11": "Kömür birimi ısı oranı",
+        "c12": "Kömür birimi VOM",
+        "c13": "Kömür CO₂ katsayısı",
+        "c14": "{p0} bir sayı olmalı.",
+        "c15": "{p0} {p1} ile {p2} {p3} arasında olmalı. Girilen: {p4}.",
+        "c16": "Karbon fiyatının tonu short ton veya metric ton olmalı.",
+        "c17": "Karbon yok",
+        "c18": "RGGI Auction 73, 37,65 $",
+        "c19": "Gaz 4 $: karbon sırayı çevirir",
+        "c20": "ISO-NE 2025 ortalaması",
+        "c21": "PJM Western Hub, ucuz gaz günü",
+        "c22": "Winter Storm Fern, gaz 100 $",
+        "c23": "Spark spread ve ısı oranı",
+        "c24": "{p0}Aralık: {p1} ile {p2}.",
+        "c25": "tanımsız",
+        "c26": "Örnek: PJM Western Hub gerçek zamanlı peak fiyatı 64,89 $/MWh (ICE, 2026-10-28 teslimat), EIA kıyas ısı oranı 7,0. Gaz, baz, VOM ve karbon fiyatı temsilî.",
+        "c27": "Elektrik ve gaz",
+        "c28": "Elektrik fiyatı, P",
+        "c29": "Hub veya düğüm fiyatı.",
+        "c30": "Gaz hub fiyatı, G",
+        "c31": "Hub fiyatı sıfır veya negatifse örtük ısı oranı tanımsız kalır.",
+        "c32": "Baz ve taşıma, Bg",
+        "c33": "Hub ile santral teslim noktası arasındaki fark ve boru hattı maliyeti.",
+        "c34": "Gaz birimi",
+        "c35": "Isı oranı, HR",
+        "c36": "EIA kıyası 7,0. 2025 test değerleri: combined cycle 7,535, gaz türbini 10,975.",
+        "c37": "CO₂ katsayısı, gaz",
+        "c38": "EIA: 116,65 lb/MMBtu.",
+        "c39": "Karbon fiyatı, A",
+        "c40": "Karbon programı olmayan yerde 0 gir. RGGI Auction 73, 2026-09-09: 37,65 $/short ton.",
+        "c41": "Fiyatın tonu",
+        "c42": "Katsayı bu tona çevrilir. Short ton 2.000 lb, metric ton 2.204,62 lb.",
+        "c43": "Karşılaştırma için kömür birimi",
+        "c44": "Kömür fiyatı, pc",
+        "c45": "Isıl değer, hc",
+        "c46": "Isı oranı, HRc",
+        "c47": "CO₂ katsayısı, kömür",
+        "c48": "EIA, bitümlü kömür: 205,57 lb/MMBtu.",
+        "c49": "Gaz birimi: fiyattan temiz spark spread’e, $/MWh",
+        "c50": "Adım",
+        "c51": "Kalan marj",
+        "c52": "Yakıt, hub fiyatıyla",
+        "c53": "Temiz spark spread",
+        "c54": "Kömür birimi: fiyattan temiz dark spread’e, $/MWh",
+        "c55": "Yakıt, {p0} $/MMBtu",
+        "c56": "Temiz dark spread",
+        "c57": "Örtük ısı oranı ve birim verimi",
+        "c58": "Ölçü",
+        "c59": "Değer",
+        "c60": "Karbonlu başabaş ısı oranı, MMBtu/MWh",
+        "c61": "Gaz birimi verimi, HHV",
+        "c62": "%{p0}",
+        "c63": "Kömür birimi verimi, HHV",
+        "c64": "Gaz birimi emisyonu, {p0}/MWh",
+        "c65": "Kömür birimi emisyonu, {p0}/MWh",
+        "c66": "Temiz spark spread {p0} $/MWh.",
+        "c67": "{p0} Teslim yakıt ve karbon toplamı sıfır veya negatif, bu yüzden başabaş ısı oranı tanımsız.",
+        "c68": "Başabaş ısı oranı {p0}, birimin ısı oranı {p1} MMBtu/MWh.",
+        "c69": "{p0} {p1} Birim çalışır ve bu marjı kazanır.",
+        "c70": "{p0} {p1} Birim tam başabaşta.",
+        "c71": "{p0} {p1} Birim bu saatte çalışmaz, marjı sıfır olur.",
+        "c72": "Teslim gaz, VOM ve karbon dahil başabaş ısı oranı {p0}, bir gaz türbininin {p1} değerinin bile üstünde. ",
+        "c73": "Fiyatı bu maliyetle çalışan tipik bir gaz birimi belirlemiş görünmüyor. Santral başka boru hattında olabilir ya da marjda başka yakıt veya kıtlık vardır.",
+        "c74": "Gaz birimi önde",
+        "c75": "Kömür birimi önde",
+        "c76": "İki birim eşit",
+        "c77": "{p0}: gaz {p1}, kömür {p2} $/MWh.",
+        "c78": "{p0} Kömür birimi gazdan fazla CO₂ salmıyor, karbon fiyatı bu farkı kapatmaz.",
+        "c79": "{p0} Gaz birimi karbonsuz da önde, karbon farkı yalnızca açar.",
+        "c80": "{p0} Sırayı çevirecek karbon fiyatı bu hesabın {p1} $/{p2} sınırının dışında.",
+        "c81": "{p0} Sıra {p1} $/{p2} karbon fiyatında değişir.",
+        "c82": "Isı oranına göre marj, $/MWh. Çizginin sıfırı kestiği yer başabaş ısı oranıdır",
+        "c83": "Isı oranı, MMBtu/MWh",
+        "c84": "EIA tarzı brüt",
+        "c85": "Tüm maliyetler sonrası",
+        "c86": "Karbon fiyatına göre marj, $/MWh. Kömür çizgisi daha dik düşer",
+        "c87": "Karbon fiyatı, $/{p0}",
+        "c88": "Kömür birimi",
+        "c89": "Spark spread işletme marjıdır, santralin değeri değildir. EIA tarzı brüt rakamda boru hattı maliyeti, VOM ve finansman yoktur. Burada start-up maliyeti, minimum çalışma ve kısmi yük verimi de yoktur.",
+        "c90": "Gaz bacağı santralin teslim noktasıyla eşleşmeli. Western Hub spark’ı için Henry Hub değil, bölgesel gaz endeksi kullanılır. Karbon yalnızca RGGI eyaletleri ve California gibi program olan yerlerde işler.",
+        "c91": "ISO-NE 2025 hazır ayarı yıllık day-ahead on-peak ortalamasıdır (Annual Markets Report, Tablo 4-2). 7,8 ısı oranında yayımlanan spark 21,57; buradaki sonuç EIA emisyon katsayısı yüzünden birkaç cent farklıdır. Fern ayarı 2026-01-27 teslimatlı Western Hub işlemini, kuzeydoğu hub’larında 100 $/MMBtu’yu aşan gazla eşler; ikisi farklı noktalardır, yaklaşık okunmalıdır."
+      }
+    },
+    // END LANGUAGE COPY
     id: 'spark-spread',
     title: 'Spark spread ve ısı oranı',
     defaults: DEFAULTS,
     compute,
 
     mount(el, api) {
+      const localNumber = (value) => api.format.num(value, Number.isInteger(value) ? 0 : 3);
       const { num } = api.format;
       const fieldHelp = (key, text) => {
         const { min, max } = LIMITS[key];
-        return `${text ? `${text} ` : ''}Aralık: ${shown(min)} ile ${shown(max)}.`;
+        return api.t('c24', { p0: text ? `${text} ` : '', p1: localNumber(min), p2: localNumber(max) });
       };
       const field = (key, label, decimals, step, text) => api.number(key, {
         label,
@@ -185,71 +380,71 @@
         help: fieldHelp(key, text),
       });
       const axisNumber = (x) => num(x, Number.isInteger(x) ? 0 : 2);
-      const orNone = (value, decimals) => (value === null ? 'tanımsız' : num(value, decimals));
+      const orNone = (value, decimals) => (value === null ? api.t('c25') : num(value, decimals));
       const tonName = (v) => CARBON_UNITS[v.carbonUnit].label;
 
-      api.example('Örnek: PJM Western Hub gerçek zamanlı peak fiyatı 64,89 $/MWh (ICE, 2026-10-28 teslimat), EIA kıyas ısı oranı 7,0. Gaz, baz, VOM ve karbon fiyatı temsilî.');
+      api.example(api.t('c26'));
       api.presets(PRESETS);
 
-      api.group('Elektrik ve gaz');
+      api.group(api.t('c27'));
       api.slider('P', {
-        label: 'Elektrik fiyatı, P',
+        label: api.t('c28'),
         unit: LIMITS.P.unit,
         min: (v) => Math.min(0, v.P),
         max: (v) => Math.max(200, v.P),
         step: 0.01,
         decimals: 2,
-        help: fieldHelp('P', 'Hub veya düğüm fiyatı.'),
+        help: fieldHelp('P', api.t('c29')),
       });
       api.slider('G', {
-        label: 'Gaz hub fiyatı, G',
+        label: api.t('c30'),
         unit: LIMITS.G.unit,
         min: (v) => Math.min(0, v.G),
         max: (v) => Math.max(15, v.G),
         step: 0.01,
         decimals: 2,
-        help: fieldHelp('G', 'Hub fiyatı sıfır veya negatifse örtük ısı oranı tanımsız kalır.'),
+        help: fieldHelp('G', api.t('c31')),
       });
-      field('Bg', 'Baz ve taşıma, Bg', 2, 0.01, 'Hub ile santral teslim noktası arasındaki fark ve boru hattı maliyeti.');
+      field('Bg', api.t('c32'), 2, 0.01, api.t('c33'));
 
-      api.group('Gaz birimi');
+      api.group(api.t('c34'));
       api.slider('hr', {
-        label: 'Isı oranı, HR',
+        label: api.t('c35'),
         unit: LIMITS.hr.unit,
         min: LIMITS.hr.min,
         max: LIMITS.hr.max,
         step: 0.005,
         decimals: 3,
-        help: fieldHelp('hr', 'EIA kıyası 7,0. 2025 test değerleri: combined cycle 7,535, gaz türbini 10,975.'),
+        help: fieldHelp('hr', api.t('c36')),
       });
       field('V', 'Variable O&M, V', 2, 0.01);
-      field('egLb', 'CO₂ katsayısı, gaz', 2, 0.01, 'EIA: 116,65 lb/MMBtu.');
+      field('egLb', api.t('c37'), 2, 0.01, api.t('c38'));
 
-      api.group('Karbon');
+      api.group(api.t('c1'));
       api.slider('A', {
-        label: 'Karbon fiyatı, A',
+        label: api.t('c39'),
         unit: '$/ton',
         min: 0,
         max: LIMITS.A.max,
         step: 0.01,
         decimals: 2,
-        help: fieldHelp('A', 'Karbon programı olmayan yerde 0 gir. RGGI Auction 73, 2026-09-09: 37,65 $/short ton.'),
+        help: fieldHelp('A', api.t('c40')),
       });
       api.choice('carbonUnit', {
-        label: 'Fiyatın tonu',
+        label: api.t('c41'),
         options: [
           { value: 'short', label: 'short ton (RGGI)' },
           { value: 'metric', label: 'metric ton (California)' },
         ],
-        help: 'Katsayı bu tona çevrilir. Short ton 2.000 lb, metric ton 2.204,62 lb.',
+        help: api.t('c42'),
       });
 
-      api.group('Karşılaştırma için kömür birimi');
-      field('pc', 'Kömür fiyatı, pc', 2, 0.01);
-      field('hc', 'Isıl değer, hc', 2, 0.1);
-      field('hrc', 'Isı oranı, HRc', 3, 0.1);
+      api.group(api.t('c43'));
+      field('pc', api.t('c44'), 2, 0.01);
+      field('hc', api.t('c45'), 2, 0.1);
+      field('hrc', api.t('c46'), 3, 0.1);
       field('Vc', 'Variable O&M, Vc', 2, 0.01);
-      field('ecLb', 'CO₂ katsayısı, kömür', 2, 0.01, 'EIA, bitümlü kömür: 205,57 lb/MMBtu.');
+      field('ecLb', api.t('c47'), 2, 0.01, api.t('c48'));
 
       api.formula((v, r, tex) => {
         const exact = (value, most) => tex(value, places(value, most === undefined ? 4 : most));
@@ -273,68 +468,68 @@
       });
 
       api.table((v, r) => ({
-        caption: 'Gaz birimi: fiyattan temiz spark spread’e, $/MWh',
-        columns: ['Adım', 'Tutar', 'Kalan marj'],
+        caption: api.t('c49'),
+        columns: [api.t('c50'), api.t('c0'), api.t('c51')],
         rows: [
-          ['Elektrik fiyatı', num(v.P, 2), num(v.P, 2)],
-          ['Yakıt, hub fiyatıyla', num(-r.fuelHub, 2), num(r.spreadHub, 2)],
-          ['Baz ve taşıma', num(-r.fuelBasis, 2), num(r.spreadDelivered, 2)],
+          [api.t('c2'), num(v.P, 2), num(v.P, 2)],
+          [api.t('c52'), num(-r.fuelHub, 2), num(r.spreadHub, 2)],
+          [api.t('c4'), num(-r.fuelBasis, 2), num(r.spreadDelivered, 2)],
           ['Variable O&M', num(-v.V, 2), num(r.spreadAfterVom, 2)],
-          ['Karbon', num(-r.carbon, 2), num(r.clean, 2)],
-          { total: true, cells: ['Temiz spark spread', '', num(r.clean, 2)] },
+          [api.t('c1'), num(-r.carbon, 2), num(r.clean, 2)],
+          { total: true, cells: [api.t('c53'), '', num(r.clean, 2)] },
         ],
       }));
 
       api.table((v, r) => ({
-        caption: 'Kömür birimi: fiyattan temiz dark spread’e, $/MWh',
-        columns: ['Adım', 'Tutar', 'Kalan marj'],
+        caption: api.t('c54'),
+        columns: [api.t('c50'), api.t('c0'), api.t('c51')],
         rows: [
-          ['Elektrik fiyatı', num(v.P, 2), num(v.P, 2)],
-          [`Yakıt, ${num(r.coalPrice, 3)} $/MMBtu`, num(-r.coalFuel, 2), num(v.P - r.coalFuel, 2)],
+          [api.t('c2'), num(v.P, 2), num(v.P, 2)],
+          [api.t('c55', { p0: num(r.coalPrice, 3) }), num(-r.coalFuel, 2), num(v.P - r.coalFuel, 2)],
           ['Variable O&M', num(-v.Vc, 2), num(r.dark, 2)],
-          ['Karbon', num(-r.coalCarbon, 2), num(r.cleanDark, 2)],
-          { total: true, cells: ['Temiz dark spread', '', num(r.cleanDark, 2)] },
+          [api.t('c1'), num(-r.coalCarbon, 2), num(r.cleanDark, 2)],
+          { total: true, cells: [api.t('c56'), '', num(r.cleanDark, 2)] },
         ],
       }));
 
       api.table((v, r) => ({
-        caption: 'Örtük ısı oranı ve birim verimi',
-        columns: ['Ölçü', 'Değer'],
+        caption: api.t('c57'),
+        columns: [api.t('c58'), api.t('c59')],
         rows: [
           ['IHR = P / G, MMBtu/MWh', orNone(r.ihr, 2)],
           ['Net IHR = (P − V) / (G + Bg), MMBtu/MWh', orNone(r.ihrNet, 2)],
-          ['Karbonlu başabaş ısı oranı, MMBtu/MWh', orNone(r.ihrCarbon, 2)],
-          ['Gaz birimi verimi, HHV', `%${num(r.efficiency * 100, 1)}`],
-          ['Kömür birimi verimi, HHV', `%${num(r.coalEfficiency * 100, 1)}`],
-          [`Gaz birimi emisyonu, ${tonName(v)}/MWh`, num(r.emissions, 3)],
-          [`Kömür birimi emisyonu, ${tonName(v)}/MWh`, num(r.coalEmissions, 3)],
+          [api.t('c60'), orNone(r.ihrCarbon, 2)],
+          [api.t('c61'), api.t('c62', { p0: num(r.efficiency * 100, 1) })],
+          [api.t('c63'), api.t('c62', { p0: num(r.coalEfficiency * 100, 1) })],
+          [api.t('c64', { p0: tonName(v) }), num(r.emissions, 3)],
+          [api.t('c65', { p0: tonName(v) }), num(r.coalEmissions, 3)],
         ],
       }));
 
       api.text((v, r) => {
-        const margin = `Temiz spark spread ${num(r.clean, 2)} $/MWh.`;
+        const margin = api.t('c66', { p0: num(r.clean, 2) });
         if (r.ihrCarbon === null) {
-          return `${margin} Teslim yakıt ve karbon toplamı sıfır veya negatif, bu yüzden başabaş ısı oranı tanımsız.`;
+          return api.t('c67', { p0: margin });
         }
-        const rate = `Başabaş ısı oranı ${num(r.ihrCarbon, 2)}, birimin ısı oranı ${num(v.hr, 3)} MMBtu/MWh.`;
-        if (r.runs) return `${margin} ${rate} Birim çalışır ve bu marjı kazanır.`;
-        if (r.clean === 0) return `${margin} ${rate} Birim tam başabaşta.`;
-        return `${margin} ${rate} Birim bu saatte çalışmaz, marjı sıfır olur.`;
+        const rate = api.t('c68', { p0: num(r.ihrCarbon, 2), p1: num(v.hr, 3) });
+        if (r.runs) return api.t('c69', { p0: margin, p1: rate });
+        if (r.clean === 0) return api.t('c70', { p0: margin, p1: rate });
+        return api.t('c71', { p0: margin, p1: rate });
       });
 
       api.text((v, r) => {
         if (r.ihrCarbon === null || r.ihrCarbon <= GAS_TURBINE_HR) return '';
-        return `Teslim gaz, VOM ve karbon dahil başabaş ısı oranı ${num(r.ihrCarbon, 2)}, bir gaz türbininin ${num(GAS_TURBINE_HR, 3)} değerinin bile üstünde. `
-          + 'Fiyatı bu maliyetle çalışan tipik bir gaz birimi belirlemiş görünmüyor. Santral başka boru hattında olabilir ya da marjda başka yakıt veya kıtlık vardır.';
+        return api.t('c72', { p0: num(r.ihrCarbon, 2), p1: num(GAS_TURBINE_HR, 3) })
+          + api.t('c73');
       });
 
       api.text((v, r) => {
-        const lead = { gas: 'Gaz birimi önde', coal: 'Kömür birimi önde', tie: 'İki birim eşit' }[r.leader];
-        const gap = `${lead}: gaz ${num(r.clean, 2)}, kömür ${num(r.cleanDark, 2)} $/MWh.`;
-        if (r.switchCarbon === null) return `${gap} Kömür birimi gazdan fazla CO₂ salmıyor, karbon fiyatı bu farkı kapatmaz.`;
-        if (r.switchCarbon < 0) return `${gap} Gaz birimi karbonsuz da önde, karbon farkı yalnızca açar.`;
-        if (r.switchCarbon > LIMITS.A.max) return `${gap} Sırayı çevirecek karbon fiyatı bu hesabın ${shown(LIMITS.A.max)} $/${tonName(v)} sınırının dışında.`;
-        return `${gap} Sıra ${num(r.switchCarbon, 2)} $/${tonName(v)} karbon fiyatında değişir.`;
+        const lead = { gas: api.t('c74'), coal: api.t('c75'), tie: api.t('c76') }[r.leader];
+        const gap = api.t('c77', { p0: lead, p1: num(r.clean, 2), p2: num(r.cleanDark, 2) });
+        if (r.switchCarbon === null) return api.t('c78', { p0: gap });
+        if (r.switchCarbon < 0) return api.t('c79', { p0: gap });
+        if (r.switchCarbon > LIMITS.A.max) return api.t('c80', { p0: gap, p1: localNumber(LIMITS.A.max), p2: tonName(v) });
+        return api.t('c81', { p0: gap, p1: num(r.switchCarbon, 2), p2: tonName(v) });
       });
 
       // The axis runs to a round tick and the end labels sit there, so a line must reach it.
@@ -345,12 +540,12 @@
         const allIn = r.delivered + r.carbonPerMmbtu;
         return {
           type: 'line',
-          title: 'Isı oranına göre marj, $/MWh. Çizginin sıfırı kestiği yer başabaş ısı oranıdır',
-          x: { label: 'Isı oranı, MMBtu/MWh', format: axisNumber },
+          title: api.t('c82'),
+          x: { label: api.t('c83'), format: axisNumber },
           y: { format: (value) => num(value, 2) },
           series: [
-            { name: 'EIA tarzı brüt', points: points.map((x) => [x, v.P - x * v.G]) },
-            { name: 'Tüm maliyetler sonrası', points: points.map((x) => [x, v.P - v.V - x * allIn]) },
+            { name: api.t('c84'), points: points.map((x) => [x, v.P - x * v.G]) },
+            { name: api.t('c85'), points: points.map((x) => [x, v.P - v.V - x * allIn]) },
           ],
           marker: v.hr,
         };
@@ -362,20 +557,20 @@
         const points = sweep(0, top, 40, [v.A, r.switchCarbon]);
         return {
           type: 'line',
-          title: 'Karbon fiyatına göre marj, $/MWh. Kömür çizgisi daha dik düşer',
-          x: { label: `Karbon fiyatı, $/${tonName(v)}`, format: axisNumber },
+          title: api.t('c86'),
+          x: { label: api.t('c87', { p0: tonName(v) }), format: axisNumber },
           y: { format: (value) => num(value, 2) },
           series: [
-            { name: 'Gaz birimi', points: points.map((x) => [x, r.spreadAfterVom - r.emissions * x]) },
-            { name: 'Kömür birimi', points: points.map((x) => [x, r.dark - r.coalEmissions * x]) },
+            { name: api.t('c34'), points: points.map((x) => [x, r.spreadAfterVom - r.emissions * x]) },
+            { name: api.t('c88'), points: points.map((x) => [x, r.dark - r.coalEmissions * x]) },
           ],
           marker: v.A,
         };
       });
 
-      api.note('Spark spread işletme marjıdır, santralin değeri değildir. EIA tarzı brüt rakamda boru hattı maliyeti, VOM ve finansman yoktur. Burada start-up maliyeti, minimum çalışma ve kısmi yük verimi de yoktur.');
-      api.note('Gaz bacağı santralin teslim noktasıyla eşleşmeli. Western Hub spark’ı için Henry Hub değil, bölgesel gaz endeksi kullanılır. Karbon yalnızca RGGI eyaletleri ve California gibi program olan yerlerde işler.');
-      api.note('ISO-NE 2025 hazır ayarı yıllık day-ahead on-peak ortalamasıdır (Annual Markets Report, Tablo 4-2). 7,8 ısı oranında yayımlanan spark 21,57; buradaki sonuç EIA emisyon katsayısı yüzünden birkaç cent farklıdır. Fern ayarı 2026-01-27 teslimatlı Western Hub işlemini, kuzeydoğu hub’larında 100 $/MMBtu’yu aşan gazla eşler; ikisi farklı noktalardır, yaklaşık okunmalıdır.');
+      api.note(api.t('c89'));
+      api.note(api.t('c90'));
+      api.note(api.t('c91'));
     },
   });
 })();
