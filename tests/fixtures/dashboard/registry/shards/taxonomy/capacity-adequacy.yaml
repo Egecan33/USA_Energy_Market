@@ -1,0 +1,13 @@
+concepts:
+  - name: Capacity Market
+    aliases: [capacity auction]
+    definition: "First definition, which wins."
+  - name: Effective Load Carrying Capability
+    aliases: [ELCC]
+    definition: "The firm capacity a resource is worth."
+    tr: Etkin yük taşıma kabiliyeti
+entities:
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The largest US grid operator."

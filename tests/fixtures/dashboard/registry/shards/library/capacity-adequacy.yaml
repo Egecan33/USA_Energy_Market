@@ -1,0 +1,39 @@
+papers:
+  - id: joskow2007reliability
+    title: "Reliability and Competitive Electricity Markets"
+    authors: [Paul Joskow, Jean Tirole]
+    year: 2007
+    venue: "RAND Journal of Economics"
+    doi: "10.1111/j.1756-2171.2007.tb00044.x"
+    url: "https://doi.org/10.1111/j.1756-2171.2007.tb00044.x"
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "The first entry, which wins."
+reports:
+  - id: pjm-2026-bra
+    title: "2027/2028 Base Residual Auction Report"
+    publisher: PJM
+    year: 2026
+    url: "https://example.com/bra.pdf"
+    pdf_url: "https://example.com/bra.pdf"
+    cadence: annual
+    importance: core
+    pillars: [capacity-adequacy]
+    why: "The auction results."
+books:
+  - id: stoft2002power
+    title: "Power System Economics"
+    authors: [Steven Stoft]
+    year: 2002
+    publisher: Wiley
+    importance: seminal
+    pillars: [capacity-adequacy]
+    why: "The standard text."
+datasets:
+  - id: pjm-dataminer
+    name: PJM Data Miner 2
+    publisher: PJM
+    url: "https://dataminer2.pjm.com"
+    access: open
+    pillars: [capacity-adequacy]
+    what: "Hourly market data."

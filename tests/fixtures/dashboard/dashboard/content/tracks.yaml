@@ -1,0 +1,17 @@
+tracks:
+  - id: fiyat
+    title: Fiyat oluşumu
+    summary: PTF'den LMP'ye.
+    hue: 2
+    lessons:
+      - id: lmp-bilesenleri
+        title: Planlanan başlık
+        minutes: 15
+      - id: ftr-temelleri
+        title: FTR temelleri
+        minutes: 25
+        labs: [ftr-odeme]
+  - id: kapasite
+    title: Kapasite
+    summary: Kapasite mekanizmasından RPM'e.
+    lessons: []

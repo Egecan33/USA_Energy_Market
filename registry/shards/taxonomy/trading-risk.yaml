@@ -1,0 +1,912 @@
+# Vocabulary of the trading-risk pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a bare acronym or an
+# everyday word out of prose matching. Terms shared with other shards keep their canonical
+# spelling, so a merge by name collapses them instead of forking them. Congestion Revenue Right
+# and Transmission Congestion Contract stay separate from Financial Transmission Right here,
+# although some shards list them as its aliases, because who funds each one differs by market.
+# Shape Risk stays separate from Covariance Risk, which lists it as an alias, because shape covers
+# any profile mismatch and covariance only the case where volume and price move against the owner.
+# Capture price lives under Market Value of Renewable Generation and Value Factor elsewhere.
+
+concepts:
+  # Contracts and settlement
+  - name: Two-Settlement System
+    aliases: [two-settlement, two settlement market]
+    definition: "A market design in which day-ahead schedules settle at day-ahead prices and deviations from them settle at real-time prices."
+  - name: Forward Contract
+    aliases: [forward, forwards, forward sale]
+    no_autolink: [forward, forwards]
+    definition: "A bilateral agreement to buy or sell a commodity at a fixed price for a future delivery or settlement period."
+  - name: Futures Contract
+    aliases: [futures, future, power future, gas future]
+    no_autolink: [future, futures]
+    definition: "A standardized exchange-traded forward that is cleared and marked to market daily."
+  - name: Fixed-for-Floating Swap
+    aliases: [swap, commodity swap, fixed-floating swap]
+    no_autolink: [swap]
+    definition: "A contract in which one side pays a fixed price and receives a floating index on an agreed volume, with no physical delivery."
+  - name: Contract for Difference
+    aliases: [CfD, contract for differences]
+    definition: "A financial settlement that pays the gap between a strike price and a market index on an agreed quantity."
+  - name: Look-Alike Contract
+    aliases: [look-alike, look-alike future, cash look-alike]
+    definition: "A cash-settled contract that settles on the final price of a physically delivered benchmark, as ICE Henry LD1 does on NYMEX."
+  - name: Final Settlement Price
+    aliases: [FSP, final settlement]
+    no_autolink: [FSP]
+    definition: "The price at which an expiring contract closes, which for a monthly power future is the average of published hourly LMPs in its block."
+  - name: On-Peak Block
+    aliases: [5x16, peak block, on-peak, on-peak hours]
+    no_autolink: [on-peak]
+    definition: "The sixteen weekday hours a power contract covers, hour ending 0800 to 2300 at PJM hubs and 0700 to 2200 at ERCOT hubs, excluding NERC holidays."
+  - name: Off-Peak Block
+    aliases: [7x8, 2x16, off-peak block, off-peak hours]
+    no_autolink: [off-peak hours]
+    definition: "The overnight, weekend and holiday hours left outside the on-peak block of a power contract."
+  - name: Around-the-Clock Strip
+    aliases: [ATC strip, 7x24, flat strip, around the clock]
+    definition: "A power position covering every hour of a period, priced as the hour-weighted average of its peak and off-peak blocks."
+  - name: Calendar Strip
+    aliases: [Cal strip, calendar-year strip, Cal-28, Cal-27, Cal-30]
+    definition: "A set of twelve monthly contracts traded at one price for a calendar year."
+  - name: NERC Holiday
+    aliases: [NERC holidays]
+    definition: "One of six US holidays that power contracts treat as off-peak all day, moved to Monday if it falls on a Sunday."
+  - name: Front-Month Contract
+    aliases: [front month, prompt month, prompt contract]
+    definition: "The nearest listed delivery month of a futures contract."
+  - name: Open Interest
+    aliases: [OI]
+    no_autolink: [OI]
+    definition: "The number of contracts outstanding at the close of a trading day."
+  - name: Average Daily Volume
+    aliases: [ADV]
+    no_autolink: [ADV]
+    definition: "Contracts traded per trading day over a stated period, the volume measure exchanges report monthly."
+  - name: Daily Power Future
+    aliases: [power daily, daily power futures, power dailies]
+    definition: "A futures contract that settles on one delivery day's block of hours."
+  - name: Hourly Power Future
+    aliases: [power hourly, hourly power futures, power hourlies]
+    definition: "A futures contract that settles on a single named hour, used to hedge position changes inside the day."
+  - name: Next-Day Bilateral Market
+    aliases: [next-day screen, next-day power, next-day market]
+    definition: "Over-the-counter trading of a block for the following delivery day, published by EIA from ICE data for seven hubs."
+  - name: Forward Curve
+    aliases: [forward price curve, power curve, gas curve]
+    no_autolink: [power curve]
+    definition: "The set of forward prices for successive delivery periods at one location."
+  - name: Energy Plus Congestion Future
+    aliases: [energy and congestion contract, E+C contract]
+    definition: "A listed power contract that settles on hub energy plus a zone's congestion component, which makes it a listed cousin of an FTR."
+  - name: Compute Futures
+    aliases: [GPU futures, compute derivatives, compute contracts]
+    definition: "Proposed futures that settle on an index of hourly GPU rental prices."
+  - name: Perpetual Futures
+    aliases: [perpetuals, perps, perpetual contract]
+    no_autolink: [perps]
+    definition: "A contract with no expiry that stays aligned to spot through periodic funding payments."
+
+  # Options and valuation
+  - name: Option on Futures
+    aliases: [futures option, American-style power option, monthly power option]
+    definition: "The right to take a position in a named future at a set strike, as with ICE's monthly PJM option."
+  - name: Black-76 Model
+    aliases: [Black model, Black's model, Black-76]
+    definition: "The standard closed-form model for valuing a European option on a forward or future."
+  - name: Average Price Option
+    aliases: [APO, Asian option, average-price option]
+    no_autolink: [APO]
+    definition: "An option whose payoff depends on the realized average price over a period, so it carries delivery-month volatility."
+  - name: Calendar Spread Option
+    aliases: [calendar spread options]
+    definition: "An option on the price difference between two delivery months of the same commodity."
+  - name: Spread Option
+    aliases: [spark spread option, exchange option, Margrabe option]
+    definition: "An option on the difference between two prices, the standard way to value a plant's right to convert fuel into power."
+  - name: Kirk Approximation
+    aliases: [Kirk's approximation, Kirk formula]
+    definition: "A closed-form approximation for a spread option with a nonzero strike, reducing to Margrabe's formula when the strike is zero."
+  - name: Implied Volatility
+    aliases: [IV, implied vol]
+    no_autolink: [IV]
+    definition: "The volatility that makes an option model match an option's market price."
+  - name: Intrinsic Value
+    aliases: [block intrinsic]
+    definition: "What a position or asset is worth if locked against today's forward curve with no later decisions."
+  - name: Extrinsic Value
+    aliases: [time value, option value, extrinsic]
+    no_autolink: [option value, extrinsic]
+    definition: "The part of an option or asset's value above its intrinsic value, coming from volatility and the right to choose later."
+  - name: Delta Hedging
+    aliases: [delta hedge, delta position]
+    definition: "Offsetting an option or asset's sensitivity to the underlying price with an opposite position in that underlying."
+
+  # Spreads and assets
+  - name: Spark Spread
+    aliases: [spark spreads]
+    definition: "The power price minus the cost of gas burned at a stated heat rate, the gross margin of a gas plant."
+  - name: Dark Spread
+    aliases: [dark spreads]
+    definition: "The power price minus the cost of coal burned at a stated heat rate."
+  - name: Implied Heat Rate
+    aliases: [IHR, implied heat rates, market heat rate]
+    no_autolink: [IHR]
+    definition: "The power price divided by the gas price, which shows the heat rate at which a plant would break even on fuel."
+  - name: Tolling Agreement
+    aliases: [toll, tolling, tolling contract]
+    no_autolink: [toll]
+    definition: "A contract in which an offtaker pays a capacity fee for the right to dispatch a plant or battery and keeps the resulting margin."
+  - name: Virtual Toll
+    aliases: [financial toll, swap toll]
+    definition: "A toll in which the owner keeps operating the asset while the offtaker takes its market exposure through a swap."
+  - name: Asset-Backed Trading
+    aliases: [asset-backed optimization, asset optimization]
+    definition: "Trading around an owned or tolled physical asset to capture its optionality."
+
+  # Transmission rights
+  - name: Financial Transmission Right
+    aliases: [FTR, FTRs, financial transmission rights]
+    no_autolink: [FTR]
+    definition: "A financial contract that pays its holder the day-ahead congestion price difference between a source and a sink times its MW."
+  - name: Auction Revenue Right
+    aliases: [ARR, ARRs, auction revenue rights]
+    no_autolink: [ARR]
+    definition: "A right allocated to firm transmission customers that entitles the holder to FTR auction revenue on a path."
+  - name: Congestion Revenue Right
+    aliases: [CRR, CRRs, congestion revenue rights]
+    no_autolink: [CRR]
+    definition: "The ERCOT and CAISO counterpart of an FTR, which in ERCOT pays on the full settlement point price difference."
+  - name: Transmission Congestion Contract
+    aliases: [TCC, TCCs]
+    no_autolink: [TCC]
+    definition: "New York's transmission right, paying the congestion price difference between two points, with no ARR layer."
+  - name: Transmission Congestion Right
+    aliases: [TCR, TCRs]
+    no_autolink: [TCR]
+    definition: "SPP's transmission right, funded from day-ahead congestion."
+  - name: FTR Obligation
+    aliases: [obligation FTR, CRR obligation]
+    definition: "A transmission right that pays when the spread is positive and charges the holder when it is negative."
+  - name: FTR Option
+    aliases: [option FTR, CRR option]
+    definition: "A transmission right that pays only when the spread is positive and uses no counterflow in the feasibility test."
+  - name: Target Allocation
+    aliases: [FTR target allocation, target payment]
+    definition: "The hourly amount a transmission right is owed before any proration."
+  - name: FTR Payout Ratio
+    aliases: [payout ratio, FTR funding ratio]
+    definition: "The share of positive target allocations actually paid from available congestion revenue."
+  - name: Revenue Adequacy
+    aliases: [FTR funding, FTR revenue adequacy, FTR underfunding]
+    definition: "The property that day-ahead congestion revenue covers transmission rights when rights pass the feasibility test on the same network."
+  - name: Simultaneous Feasibility Test
+    aliases: [SFT]
+    no_autolink: [SFT]
+    definition: "A DC power flow check that a set of transmission rights could all flow at once within network limits."
+  - name: FTR Auction
+    aliases: [Annual FTR Auction, Long Term FTR auction, balance of planning period auction, monthly FTR auction, CRR auction]
+    definition: "A linear program that sells transmission rights subject to feasibility and prices each path from the duals on network limits."
+  - name: Self-Scheduled FTR
+    aliases: [self-scheduled FTRs, ARR self-scheduling]
+    definition: "An ARR converted directly into the matching FTR in PJM's annual auction."
+  - name: CRR Auction Revenue Distribution
+    aliases: [CARD, CRR auction revenue]
+    no_autolink: [CARD]
+    definition: "ERCOT's process for paying CRR auction revenue to load-serving entities."
+  - name: FTR Forfeiture Rule
+    aliases: [FTR forfeiture, forfeiture rule]
+    definition: "A PJM rule that removes FTR credit attributable to the holder's own virtuals on a binding constraint."
+  - name: Balancing Congestion
+    aliases: [real-time balancing congestion]
+    definition: "Congestion arising from real-time deviations from day-ahead schedules, which FTRs do not hedge."
+  - name: Point-to-Point Obligation
+    aliases: [PTP obligation, PTP obligations, PTP]
+    no_autolink: [PTP]
+    definition: "An ERCOT day-ahead product bought at the day-ahead spread between two settlement points and paid the real-time spread."
+
+  # Virtual trading
+  - name: Virtual Bidding
+    aliases: [virtuals, virtual trading, convergence bidding, virtual bid, virtual transaction]
+    definition: "Financial day-ahead buying or selling with no physical position behind it, closed automatically at the real-time price."
+  - name: Increment Offer
+    aliases: [INC, INCs, increment offers]
+    no_autolink: [INC]
+    definition: "A virtual sale in the day-ahead market bought back in real time."
+  - name: Decrement Bid
+    aliases: [DEC, DECs, decrement bids]
+    no_autolink: [DEC]
+    definition: "A virtual purchase in the day-ahead market sold back in real time."
+  - name: Up-to Congestion Transaction
+    aliases: [UTC, UTCs, up-to congestion, up-to-congestion transaction]
+    no_autolink: [UTC]
+    definition: "A PJM paired virtual that sells at a source and buys at a sink, up to a stated spread."
+  - name: Matched Virtual Transaction
+    aliases: [matched transactions, matched virtuals]
+    definition: "Offsetting virtual supply and demand in MISO that together form a spread trade with no energy price risk."
+  - name: Uplift Deviation Rate
+    aliases: [deviation rate, deviation charge, balancing operating reserve rate]
+    definition: "A per-MWh charge set after the fact that virtuals and other deviations pay to fund make-whole payments."
+  - name: False Arbitrage
+    aliases: [false arbitrage trades]
+    definition: "A virtual profit earned from a modelling difference between markets with no convergence of prices."
+  - name: Cross-Product Manipulation
+    aliases: [cross-market manipulation, cross-product manipulation scheme]
+    definition: "Trading one product at a loss to move a price that benefits a related position, such as an FTR or a swap."
+  - name: Nodal Reference Price
+    aliases: [NRP]
+    no_autolink: [NRP]
+    definition: "PJM's credit input for virtuals, the 97th percentile of the day-ahead minus real-time differential at a node."
+  - name: Virtual Ancillary Position
+    aliases: [virtual ancillary, ancillary only offer]
+    definition: "A financial day-ahead position in an ERCOT ancillary service that closes at the real-time reserve price."
+
+  # Basis, shape and volume
+  - name: Electricity Basis Risk
+    aliases: [basis risk, basis exposure, hub-to-node basis, hub to node basis, power basis, nodal basis, node-to-hub basis]
+    definition: "The risk that a node's price moves differently from the hub a hedge settles on, a gap made up of congestion and marginal losses."
+  - name: Shape Risk
+    aliases: [profile risk, shape exposure]
+    definition: "The mismatch between a hedge's fixed hourly profile and the real hourly profile of output or load."
+  - name: Volume Risk
+    aliases: [quantity risk]
+    definition: "The risk that actual output or load differs from the hedged quantity."
+  - name: Fixed-Shape Hedge
+    aliases: [bank hedge, fixed-volume hedge, fixed shape swap]
+    definition: "A swap that obliges a project to settle a set hourly volume whether or not it generates."
+  - name: P99 Generation Profile
+    aliases: [P99, P99 profile, P99 volume]
+    no_autolink: [P99]
+    definition: "An hourly output estimate exceeded in 99% of cases, used to size fixed-volume hedges conservatively."
+  - name: Proxy Revenue Swap
+    aliases: [proxy revenue]
+    definition: "A swap that settles on the generation expected for the wind speed or irradiance actually observed."
+  - name: Virtual Power Purchase Agreement
+    aliases: [VPPA, virtual PPA, synthetic PPA, financial PPA]
+    no_autolink: [VPPA]
+    definition: "A financial contract for differences on a project's output, usually with RECs, with no physical power delivered to the buyer."
+  - name: Full-Requirements Supply
+    aliases: [load-following supply, full requirements contract]
+    definition: "A contract to serve a load's actual hourly quantity, which leaves shape and volume risk with the supplier."
+  - name: Cross-Hedge
+    aliases: [cross hedge, cross-commodity hedge, proxy hedge]
+    definition: "A hedge in a related but different instrument, such as Henry Hub against PJM power."
+  - name: Hedge Ratio
+    aliases: [hedged percentage, hedge percentage]
+    definition: "The share of an exposure covered by hedges, or the size of hedge per unit of exposure."
+
+  # Risk, margin and credit
+  - name: Variation Margin
+    aliases: [VM, mark-to-market margin, margin call]
+    no_autolink: [VM]
+    definition: "The daily cash a clearing house moves from the losing side to the winning side of a futures position."
+  - name: Initial Margin
+    aliases: [IM, performance bond, original margin]
+    no_autolink: [IM]
+    definition: "Collateral posted when a position opens, sized to cover likely losses during a default close-out."
+  - name: Value at Risk
+    aliases: [VaR]
+    no_autolink: [VaR]
+    definition: "The loss a position should not exceed over a set horizon at a given confidence level, under normal market conditions."
+  - name: Historical Simulation Initial Margin
+    aliases: [HSIM, historical simulation margin]
+    no_autolink: [HSIM]
+    definition: "PJM's FTR initial margin, a value-at-risk measure at 99% confidence from historical paths."
+  - name: Central Counterparty
+    aliases: [clearing house, clearinghouse]
+    definition: "An entity that becomes buyer to every seller and seller to every buyer of cleared contracts."
+  - name: Mark-to-Market
+    aliases: [MTM, mark to market]
+    no_autolink: [MTM]
+    definition: "Valuing a position at current market prices, whether or not it has settled."
+  - name: Liquidity Risk
+    aliases: [funding risk, funding liquidity risk]
+    definition: "The risk that a position cannot be funded or exited at its marks when cash is needed."
+  - name: Counterparty Credit Risk
+    aliases: [credit risk, counterparty risk]
+    no_autolink: [credit risk]
+    definition: "The risk that the other side of a trade defaults while the position has value."
+  - name: Letter of Credit
+    aliases: [LC, letters of credit, LOC]
+    no_autolink: [LC, LOC]
+    definition: "A bank's undertaking to pay on a party's behalf, widely posted in place of cash collateral."
+  - name: Unsecured Credit Limit
+    aliases: [unsecured credit, unsecured credit allowance]
+    definition: "Credit extended to a market participant with no collateral, capped at $50 million per participant by FERC Order 741."
+  - name: Total Potential Exposure
+    aliases: [TPE, TPEA, TPES]
+    no_autolink: [TPE]
+    definition: "ERCOT's measure of a participant's credit exposure, split between wholesale price risk and CRR positional risk."
+  - name: Default Socialization
+    aliases: [socialized default, socialized losses, default allocation]
+    definition: "Spreading a defaulted participant's losses across other market members."
+  - name: Master Agreement
+    aliases: [EEI master, ISDA master, NAESB base contract, master contract]
+    definition: "A standing bilateral contract whose terms, including credit terms, govern all later trades between two parties."
+
+  # Oversight and reporting
+  - name: Bona Fide Hedge
+    aliases: [bona fide hedging position, enumerated hedge]
+    definition: "A position exempt from speculative limits because it offsets a physical-market exposure under the CFTC's tests."
+  - name: Speculative Position Limit
+    aliases: [position limit, position limits, federal position limits, speculative limits]
+    definition: "A cap on the number of contracts a trader may hold, set by the CFTC or an exchange."
+  - name: Spot-Month Limit
+    aliases: [spot month limit, spot-month position limit]
+    definition: "A speculative limit that applies in the contract nearest delivery, 2,000 contracts for NYMEX natural gas."
+  - name: Conditional Spot-Month Exemption
+    aliases: [conditional exemption, conditional spot-month limit]
+    definition: "A federal allowance of up to 10,000 cash-settled natural gas contracts per exchange for traders with no physically settled position."
+  - name: End-User Exception
+    aliases: [end user exception, clearing exception, commercial end-user exception]
+    definition: "A rule that lets a non-financial party hedging commercial risk elect out of mandatory swap clearing."
+  - name: Swap Dealer De Minimis Threshold
+    aliases: [de minimis threshold, swap dealer de minimis, de minimis exception]
+    definition: "The dealing volume below which a firm need not register as a swap dealer, $8 billion gross notional or $25 million with special entities."
+  - name: Large Trader Reporting
+    aliases: [Part 20 reporting, large trader reports, Part 20]
+    definition: "Reports to the CFTC of big positions, whose routine swap version for physical commodities ended on July 17, 2026."
+  - name: Managed Money Position
+    aliases: [managed money, managed money positions, money managers]
+    definition: "The COT category for registered commodity trading advisors, commodity pool operators and unregistered funds."
+  - name: Swap Data Repository
+    aliases: [SDR, swap data repositories]
+    no_autolink: [SDR]
+    definition: "A registered store of swap trade data, now the main daily window on physical commodity swaps."
+
+entities:
+  # RTOs and ISOs
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Mid-Atlantic and Midwest power market; 2026 load-weighted LMP was $75.03/MWh year to date on Oct. 28, and FTR holders earned $2.2 billion in 2025/26."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Texas market with a voluntary financial day-ahead market that cleared 62% of real-time load in 2025."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO]
+    note: "Central US market where virtuals reached 15.5% of load in 2025, the highest of the RTOs compared."
+  - name: ISO New England
+    kind: market
+    aliases: [ISO-NE]
+    note: "New England market whose forwards price gas spike risk; winter premium over Tetco M3 averaged $70/MWh in 2022-2026."
+  - name: New York Independent System Operator
+    kind: market
+    aliases: [NYISO]
+    no_autolink: [NYISO]
+    note: "New York market using TCCs; transmission owners absorb funding shortfalls."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO]
+    note: "California market; NP15 Cal-27 traded about 52% above the 2026 year-to-date index in early October."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Central US market with TCRs; TCR funding was 85% in 2025, a $358 million shortfall."
+
+  # Power hubs
+  - name: PJM Western Hub
+    kind: market
+    aliases: [Western Hub, PJM West, WH, PJM WH]
+    no_autolink: [WH]
+    note: "Benchmark US power hub; real-time passed $4,332/MWh on Sept. 16, 2026 and Cal-28 traded above $75/MWh in October."
+  - name: AEP-Dayton Hub
+    kind: market
+    aliases: [AD Hub, AEP Dayton Hub]
+    no_autolink: [AD Hub]
+    note: "PJM western hub with listed energy-plus-congestion contracts and Nodal hourly futures."
+  - name: Northern Illinois Hub
+    kind: market
+    aliases: [NI Hub, N Illinois Hub]
+    no_autolink: [NI Hub]
+    note: "PJM ComEd-area hub with Nodal hourly futures since Aug. 31, 2026."
+  - name: Dominion Hub
+    kind: market
+    aliases: [DOM Hub]
+    note: "PJM hub in the Data Center Alley region; the Dominion Hub to DOM_RESID_AGG path made $25.6 million in H1 2026."
+  - name: ERCOT North Hub
+    kind: market
+    aliases: [North Hub, HB_NORTH, ERCOT North]
+    note: "ERCOT's benchmark forward hub; summer on-peak Cal-27 and Cal-28 fell about $25/MWh in six weeks in 2026."
+  - name: ERCOT Houston Hub
+    kind: market
+    aliases: [HB_HOUSTON, Houston Hub]
+    note: "ERCOT hub with listed TB4 battery-shaped contracts and Nodal hourly futures."
+  - name: ERCOT South Hub
+    kind: market
+    aliases: [HB_SOUTH]
+    note: "ERCOT hub with Nodal hourly futures since Aug. 31, 2026."
+  - name: ERCOT West Hub
+    kind: market
+    aliases: [HB_WEST]
+    note: "ERCOT hub with Nodal hourly futures since Aug. 31, 2026."
+  - name: Indiana Hub
+    kind: market
+    aliases: [INDIANA.HUB]
+    note: "MISO's main trading hub and one of EIA's seven published ICE next-day hubs."
+  - name: ISO-NE Internal Hub
+    kind: market
+    aliases: [Mass Hub, Nepool MH, .H.INTERNAL_HUB]
+    note: "New England's trading hub; next-day traded at $626.71/MWh for Jan. 28, 2026."
+  - name: North Path 15 Trading Hub
+    kind: market
+    aliases: [NP15, North Path 15]
+    note: "Northern California trading hub and a CAISO forward benchmark."
+  - name: South Path 15 Trading Hub
+    kind: market
+    aliases: [SP15, South Path 15]
+    note: "Southern California trading hub and a CAISO forward benchmark."
+  - name: Mid-Columbia
+    kind: market
+    aliases: [Mid-C, Mid C]
+    note: "Northwest bilateral hub on EIA's ICE next-day list."
+  - name: Palo Verde
+    kind: market
+    aliases: [PV Hub]
+    no_autolink: [PV Hub]
+    note: "Desert Southwest bilateral hub on EIA's ICE next-day list."
+
+  # Gas hubs and benchmarks
+  - name: Henry Hub
+    kind: market
+    aliases: [HH]
+    no_autolink: [HH]
+    note: "Louisiana hub behind NYMEX futures; spot set a series record of $30.72/MMBtu on Jan. 23, 2026 and was $2.76 on Oct. 27."
+  - name: Waha Hub
+    kind: market
+    aliases: [Waha]
+    note: "West Texas gas hub with 741,417 ICE basis lots of open interest on Oct. 27, 2026."
+  - name: Houston Ship Channel
+    kind: market
+    aliases: [HSC]
+    no_autolink: [HSC]
+    note: "Gulf Coast gas hub with 896,663 ICE basis lots of open interest on Oct. 27, 2026."
+  - name: Eastern Gas South
+    kind: market
+    aliases: [Dominion South, Dominion South Point]
+    note: "Appalachian gas hub with 736,824 ICE basis lots of open interest on Oct. 27, 2026."
+  - name: AECO Hub
+    kind: market
+    aliases: [AECO, AECO-C]
+    note: "Alberta gas hub with the largest ICE basis open interest on Oct. 27, 2026, at 926,082 lots."
+  - name: Tetco M3
+    kind: market
+    aliases: [Texas Eastern M3, TETCO-M3]
+    note: "Gas index PJM's monitor pairs with Western Hub in its spark spread."
+  - name: Algonquin Citygate
+    kind: market
+    aliases: [Algonquin]
+    note: "New England gas index that gaps in cold snaps."
+  - name: Inside FERC
+    kind: market
+    aliases: [Inside FERC index, IFERC]
+    no_autolink: [IFERC]
+    note: "S&P monthly gas index formed from bidweek deals, on which ICE basis futures settle."
+  - name: Gas Daily
+    kind: market
+    aliases: []
+    note: "S&P daily gas survey on which ICE swing and index futures settle."
+
+  # Exchanges and contracts
+  - name: Nodal Exchange
+    kind: market
+    aliases: [Nodal]
+    no_autolink: [Nodal]
+    note: "Power futures exchange, part of EEX Group, reporting 1.431 billion MWh of open interest and a 55% share on Sept. 30, 2026."
+  - name: Nodal Clear
+    kind: market
+    aliases: []
+    note: "Nodal Exchange's clearing house."
+  - name: Intercontinental Exchange
+    kind: market
+    aliases: [ICE]
+    no_autolink: [ICE]
+    note: "Owner of ICE Futures U.S. and ICE Endex; North American gas ADV rose 9% in Q3 2026."
+  - name: ICE Futures U.S.
+    kind: market
+    aliases: [ICE Futures Energy Division, IFED]
+    no_autolink: [IFED]
+    note: "ICE venue for hub power lots, gas look-alikes and basis; 1.07 million ERCOT lots of open interest on Oct. 27, 2026."
+  - name: ICE Clear Europe
+    kind: market
+    aliases: [ICEU]
+    no_autolink: [ICEU]
+    note: "Clearing venue shown on ICE's Henry LD1 and PJM power product pages."
+  - name: New York Mercantile Exchange
+    kind: market
+    aliases: [NYMEX]
+    note: "CME Group exchange that lists physically delivered Henry Hub futures."
+  - name: CME Group
+    kind: market
+    aliases: [CME]
+    no_autolink: [CME]
+    note: "Owner of NYMEX; September 2026 energy ADV was 3.1 million contracts, up 37%."
+  - name: NYMEX Henry Hub Natural Gas Futures
+    kind: market
+    aliases: [NYMEX NG, Henry Hub futures, NG futures]
+    note: "Physically delivered 10,000 MMBtu benchmark; open interest set a record of 1,807,497 on Sept. 1, 2026."
+  - name: ICE Henry LD1 Futures
+    kind: market
+    aliases: [ICE LD1, LD1, Henry LD1]
+    no_autolink: [LD1]
+    note: "Cash-settled 2,500 MMBtu look-alike; 7,878,184 lots, or 19.7 billion MMBtu, of open interest on Oct. 27, 2026."
+  - name: Electron Exchange
+    kind: market
+    aliases: [Electron Exchange DCM]
+    note: "New entrant planning cash-settled electricity binary options under CFTC staff letter 25-35."
+  - name: Borsa İstanbul
+    kind: market
+    aliases: [Borsa Istanbul, BIST]
+    no_autolink: [BIST]
+    note: "Turkish exchange that lists VİOP base-load electricity futures."
+  - name: VİOP Electricity Futures
+    kind: market
+    aliases: [VİOP, VIOP]
+    note: "Cash-settled Turkish base-load future on KPTF, hours times 0.1 MWh per contract in the 2018 specification."
+  - name: Vadeli Elektrik Piyasası
+    kind: market
+    aliases: [VEP, Turkish power futures market]
+    no_autolink: [VEP]
+    note: "EPİAŞ's physically delivered base-load power forward market, whose positions enter imbalance settlement."
+
+  # Agencies
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Derivatives regulator; Chairman Selig is the only commissioner listed on a five-seat body in October 2026."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Regulates wholesale power and RTO tariffs and enforces the anti-manipulation rule; directed PJM's 99% FTR margin standard in 2023."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Publishes storage, STEO and ICE next-day data; its October outlook has PJM West at $84.95/MWh for 2026."
+  - name: Securities and Exchange Commission
+    kind: agency
+    aliases: [SEC]
+    no_autolink: [SEC]
+    note: "Its XBRL data carries generators' margin and collateral balances."
+
+  # Organizations
+  - name: Edison Electric Institute
+    kind: organization
+    aliases: [EEI]
+    no_autolink: [EEI]
+    note: "Publishes the Master Contract for bilateral power trades, with real-time credit provisions."
+  - name: International Swaps and Derivatives Association
+    kind: organization
+    aliases: [ISDA]
+    note: "Publishes the master agreement used for swaps."
+  - name: North American Energy Standards Board
+    kind: organization
+    aliases: [NAESB]
+    note: "Sets gas business standards and publishes a base contract for physical gas."
+  - name: North American Electric Reliability Corporation
+    kind: organization
+    aliases: [NERC]
+    note: "Its winter assessment, due about mid-November, feeds the winter risk premium."
+  - name: Financial Marketers Coalition
+    kind: organization
+    aliases: []
+    note: "Group representing financial traders in FERC proceedings; its positions were not retrieved for this pillar."
+  - name: Reserve Certainty Senior Task Force
+    kind: organization
+    aliases: [RCSTF]
+    no_autolink: [RCSTF]
+    note: "PJM stakeholder group weighing higher reserve demand curve prices."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM IMM, PJM market monitor, PJM Independent Market Monitor]
+    note: "PJM's market monitor; its Q2 2026 report is the main public source on FTR and virtual profits."
+  - name: Potomac Economics
+    kind: company
+    aliases: [Potomac]
+    no_autolink: [Potomac]
+    note: "Market monitor for ERCOT, MISO and NYISO and external monitor for ISO-NE."
+
+  # Generators
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp.]
+    note: "IPP about 100%, 94% and 72% hedged for 2026 to 2028 as of Aug. 3, 2026; margin deposits were $1.44 billion on June 30."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Bought Calpine on Jan. 7, 2026; had $2.46 billion of cash collateral and $4.16 billion of letters of credit on June 30, 2026."
+  - name: Calpine
+    kind: company
+    aliases: [Calpine Corp.]
+    note: "Gas fleet bought by Constellation on Jan. 7, 2026 for $26.6 billion, or $985/kW."
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    no_autolink: [NRG]
+    note: "IPP and retailer; closed LS Power assets on Jan. 30, 2026 for $12 billion."
+  - name: Talen Energy
+    kind: company
+    aliases: [Talen]
+    note: "PJM-focused IPP; closed Energy Capital assets on June 15, 2026 at $1,327/kW."
+  - name: LS Power
+    kind: company
+    aliases: []
+    note: "Agreed on Mar. 18, 2026 to buy 4,400 MW from Constellation for $5 billion."
+  - name: Luminant
+    kind: company
+    aliases: []
+    note: "Vistra's ERCOT generation arm and the last holder of a Voluntary Mitigation Plan there after Calpine dropped its plan."
+
+  # Traders, banks and data center buyers
+  - name: Citadel Energy Marketing
+    kind: company
+    aliases: [Citadel Energy Marketing LLC]
+    note: "On an Iroquois negotiated rate effective Nov. 1, 2026, a sign of physical gas positions."
+  - name: Trafigura Trading
+    kind: company
+    aliases: [Trafigura Trading LLC]
+    note: "Trading house on an Iroquois negotiated rate effective Nov. 1, 2026."
+  - name: Hartree Partners
+    kind: company
+    aliases: [Hartree Partners LP]
+    note: "Trading firm that filed a change in status with Newark Energy Center entities on July 31, 2026."
+  - name: Merrill Lynch Commodities
+    kind: company
+    aliases: []
+    note: "Bank trading arm that files FERC triennial market power analyses."
+  - name: DC Energy
+    kind: company
+    aliases: []
+    note: "Financial power trader that commented on an SPP tariff filing in 2025."
+  - name: Atem Energy
+    kind: company
+    aliases: [Atem Energy LLC]
+    note: "Applied for market-based rate authority on Sept. 16, 2025 in docket ER25-3440."
+  - name: Google
+    kind: company
+    aliases: [Google Energy, Google Energy LLC]
+    note: "Google Energy LLC holds wholesale authority and filed a Northeast triennial on Aug. 17, 2026."
+  - name: Amazon Energy
+    kind: company
+    aliases: [Amazon Energy LLC]
+    note: "Its Northeast triennial was filed on June 30, 2026 under AZ721 LLC."
+  - name: Microsoft Energy
+    kind: company
+    aliases: [Microsoft Energy LLC]
+    note: "Revised its market-based rate tariff effective July 31, 2025."
+  - name: EEX Group
+    kind: company
+    aliases: [European Energy Exchange, EEX]
+    no_autolink: [EEX]
+    note: "Parent group of Nodal Exchange."
+  - name: Silicon Data
+    kind: company
+    aliases: []
+    note: "Index provider for CME's planned H100 and B200 GPU rental futures."
+  - name: Compute Desk
+    kind: company
+    aliases: []
+    note: "Partner in Nodal Exchange's planned compute futures."
+
+  # Enforcement and failures
+  - name: Barclays Bank
+    kind: company
+    aliases: [Barclays]
+    note: "FERC assessed $435 million against it in 2013 for Western power trading from 2006 to 2008."
+  - name: GreenHat Energy
+    kind: company
+    aliases: [GreenHat]
+    note: "FTR trader that defaulted in PJM on June 21, 2018; accrued default reached $179.3 million by end-2020."
+  - name: Amaranth Advisors
+    kind: company
+    aliases: [Amaranth]
+    note: "Hedge fund that lost about $4.35 billion on natural gas in three weeks in September 2006."
+  - name: Powhatan Energy Fund
+    kind: company
+    aliases: [Powhatan]
+    note: "Defendant in FERC's UTC enforcement case, with over $29 million in penalties sought."
+  - name: Voltus
+    kind: company
+    aliases: []
+    note: "Paid a $10.9 million penalty plus $7.1 million in profits in a FERC MISO demand response case."
+  - name: Big River Steel
+    kind: company
+    aliases: []
+    note: "Paid nearly $22 million in a FERC MISO demand response case."
+  - name: Northern Indiana Public Service Company
+    kind: company
+    aliases: [NIPSCO]
+    note: "With Linde, paid $66.7 million in a FERC MISO demand response case."
+  - name: Linde
+    kind: company
+    aliases: []
+    note: "With NIPSCO, paid $66.7 million in a FERC MISO demand response case."
+  - name: Ketchup Caddy
+    kind: company
+    aliases: []
+    note: "FERC ordered it and its owner to pay about $27 million in a MISO demand response case."
+
+  # Information providers
+  - name: CBRE
+    kind: company
+    aliases: []
+    note: "Broker and buyer adviser whose 2026 market reviews report forward prices; read its advice as advice."
+  - name: Yes Energy
+    kind: company
+    aliases: []
+    note: "Power market data vendor; reported Oct. 13 effective load at 167 GW."
+  - name: Modo Energy
+    kind: company
+    aliases: [Modo]
+    no_autolink: [Modo]
+    note: "Publishes the main public explainers on battery tolling."
+  - name: Natural Gas Intelligence
+    kind: company
+    aliases: [NGI]
+    no_autolink: [NGI]
+    note: "Gas price and news publisher whose daily indices feed some pipeline cash-out rules."
+
+  # People
+  - name: Michael Selig
+    kind: person
+    aliases: [Selig]
+    note: "CFTC chairman, sworn in on Dec. 22, 2025."
+  - name: Caroline Pham
+    kind: person
+    aliases: [Pham]
+    no_autolink: [Pham]
+    note: "Former Acting CFTC Chairman who launched the energy end-user swap pilot in December 2025."
+  - name: Joseph Bowring
+    kind: person
+    aliases: [Bowring]
+    note: "Head of Monitoring Analytics, PJM's market monitor, and the leading critic of FTR design."
+  - name: Brian Hunter
+    kind: person
+    aliases: []
+    note: "Amaranth's gas trader; his D.C. Circuit win confirmed CFTC jurisdiction over gas futures manipulation."
+  - name: Houlian Chen
+    kind: person
+    aliases: []
+    note: "Trader at the center of FERC's Powhatan UTC case."
+  - name: William Hogan
+    kind: person
+    aliases: [Hogan]
+    no_autolink: [Hogan]
+    note: "Author of the contract network theory behind financial transmission rights."
+  - name: Paul Cusenza
+    kind: person
+    aliases: []
+    note: "Nodal Exchange CEO, retiring on Mar. 15, 2027."
+  - name: Demetri Karousos
+    kind: person
+    aliases: []
+    note: "Named to succeed Paul Cusenza as Nodal Exchange CEO."
+
+  # Laws, rules and cases
+  - name: Commodity Exchange Act
+    kind: law
+    aliases: [CEA]
+    no_autolink: [CEA]
+    note: "Statute giving the CFTC jurisdiction over futures and swaps, with a carve-out for FERC-approved tariff transactions."
+  - name: Dodd-Frank Act
+    kind: law
+    aliases: [Dodd-Frank, Dodd-Frank Wall Street Reform and Consumer Protection Act]
+    note: "2010 law that brought swaps under CFTC rules; its dealer costs are the target of the 2025 energy swap pilot."
+  - name: Federal Power Act Section 222
+    kind: law
+    aliases: [FPA section 222, 16 USC 824v]
+    note: "Added by the Energy Policy Act of 2005, it bars manipulation in connection with jurisdictional power and transmission."
+  - name: FERC Anti-Manipulation Rule
+    kind: law
+    aliases: [18 CFR 1c.2]
+    note: "The rule FERC applied in Barclays and Powhatan."
+  - name: FERC Order 741
+    kind: law
+    aliases: [Order 741, Order No. 741]
+    note: "2010 rule that shortened settlement, capped unsecured credit at $50 million and ended it in FTR markets."
+  - name: FERC Order 917
+    kind: law
+    aliases: [Order 917, Order No. 917]
+    note: "March 2026 order on Electric Quarterly Report filing and data collection."
+  - name: CFTC RTO Exemption Order
+    kind: law
+    aliases: [78 FR 19880, 2013 RTO exemption]
+    note: "2013 order exempting FTRs and three other RTO product groups while keeping anti-fraud and anti-manipulation authority."
+  - name: CFTC 2020 Position Limits Rule
+    kind: law
+    aliases: [2020 position limits rule, Part 150 position limits]
+    note: "Sets federal limits on 25 core contracts, with energy limited only in the spot month and no electricity."
+  - name: CFTC Staff Letter 25-51
+    kind: law
+    aliases: [Letter 25-51]
+    note: "December 2025 pilot excluding certain Energy Commodity End User Swaps from the swap dealer de minimis calculation."
+  - name: CFTC Staff Letter 25-35
+    kind: law
+    aliases: [Letter 25-35]
+    note: "September 2025 no-action relief for Electron Exchange's planned binary options."
+  - name: CFTC Part 20 Order
+    kind: law
+    aliases: [Part 20 order]
+    note: "July 17, 2026 order ending routine large trader reports for physical commodity swaps, keeping recordkeeping and special calls."
+  - name: PJM Attachment Q
+    kind: law
+    aliases: [Attachment Q, OATT Attachment Q]
+    note: "PJM's credit policy, including the FTR credit formula and 99% historical simulation margin."
+  - name: Hunter v. FERC
+    kind: law
+    aliases: [Hunter]
+    no_autolink: [Hunter]
+    note: "2013 D.C. Circuit decision placing manipulation of natural gas futures in the CFTC's exclusive jurisdiction."
+  - name: FERC v. Barclays Bank
+    kind: law
+    aliases: [FERC v. Barclays]
+    note: "2015 Eastern District of California decision denying dismissal of the Western power manipulation penalties."
+  - name: FERC v. Powhatan Energy Fund
+    kind: law
+    aliases: [FERC v. Powhatan]
+    note: "2020 Fourth Circuit decision that the five-year clock starts 60 days after an assessed penalty goes unpaid."
+  - name: XO Energy v. FERC
+    kind: law
+    aliases: []
+    note: "2023 D.C. Circuit decision affirming PJM's constraint-based FTR forfeiture rule."
+
+  # Events
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    no_autolink: [Fern]
+    note: "January 2026 storm: Henry Hub $30.72/MMBtu, next-day PJM West $1,014.40/MWh and $1.36 billion of PJM FTR revenue in the month."
+  - name: Winter Storm Uri
+    kind: event
+    aliases: [Uri]
+    no_autolink: [Uri]
+    note: "February 2021 storm that broke fixed-shape wind hedges and Texas retailers, with ERCOT held at $9,000/MWh."
+  - name: California Electricity Crisis
+    kind: event
+    aliases: [California energy crisis, California crisis]
+    note: "2000-01 crisis in which utilities short wholesale with frozen retail rates failed; PG&E filed Chapter 11 on Apr. 6, 2001."
+  - name: Amaranth Collapse
+    kind: event
+    aliases: [Amaranth blow-up]
+    note: "September 2006 loss of about $4.35 billion, the standard case of concentration in positions too large to exit."
+  - name: GreenHat Default
+    kind: event
+    aliases: [GreenHat blow-up]
+    note: "June 21, 2018 default on a $1.2 million invoice and $2.8 million of collateral calls that led to new PJM FTR credit rules."
+  - name: 2022 Collateral Squeeze
+    kind: event
+    aliases: [2022 margin squeeze]
+    note: "Rising forwards forced large margin postings with no default; Vistra's deposits reached $3.1 billion at end-2022."
+  - name: Constellation-Calpine Merger
+    kind: event
+    aliases: [Constellation Calpine deal]
+    note: "Closed Jan. 7, 2026 at $26.6 billion, moving 27,000 MW of hedges under one book."
+  - name: Data Center Alley Outage
+    kind: event
+    aliases: [May 26 outage, Greenway-Roundtable outage]
+    note: "May 26, 2026 emergency line outages that gave PJM UTCs $24.5 million in a day."
+  - name: July 2 PJM Price Spike
+    kind: event
+    aliases: [July 2 heat event]
+    note: "July 2, 2026: 162.7 GW load, Western Hub $2,459/MWh, BGE and PEPCO above $3,000."
+  - name: September 16 PJM Price Spike
+    kind: event
+    aliases: [Sept. 16 event]
+    note: "Sept. 16, 2026: more than 20 GW on maintenance, Western Hub $4,332/MWh, BGE past $5,000."
+  - name: October 13 PJM Price Spike
+    kind: event
+    aliases: [Oct. 13 event]
+    note: "Oct. 13, 2026: Western Hub above $1,500/MWh on 108 GW of load, with 60 GW of total outages."
+  - name: Texas Data Center Study Pause
+    kind: event
+    aliases: [Abbott data center pause, Aug. 3 letter]
+    note: "Aug. 3, 2026 governor's letter that knocked ERCOT forwards; the pause is expected to lapse by year-end."
+  - name: 2026/27 PJM Annual FTR Auction
+    kind: event
+    aliases: [2026/27 Annual FTR Auction]
+    note: "Net revenue of $3,755.8 million, up 98.2%, while bid MW fell 34.1%."
+  - name: CFTC 24/7 Trading Roundtable
+    kind: event
+    aliases: [24/7 trading roundtable]
+    note: "Set for Dec. 15, 2026, after CME suspended its 24/7 10-barrel crude plan on Oct. 2."

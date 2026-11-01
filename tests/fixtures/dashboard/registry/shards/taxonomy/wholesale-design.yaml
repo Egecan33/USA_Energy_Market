@@ -1,0 +1,12 @@
+concepts:
+  - name: Capacity Market
+    aliases: [capacity auction]
+    definition: "Second definition, which loses."
+  - name: Locational Marginal Price
+    aliases: [LMP, nodal price]
+    definition: "The cost of serving one more MWh at a node."
+entities:
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "A repeated entity."

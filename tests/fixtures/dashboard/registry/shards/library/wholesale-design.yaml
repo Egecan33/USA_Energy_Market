@@ -1,0 +1,31 @@
+papers:
+  - id: joskow2007reliability
+    title: "A repeated paper"
+    authors: [Someone Else]
+    year: 1999
+    venue: "Nowhere"
+    doi: null
+    url: "https://example.com/repeat"
+    importance: supporting
+    pillars: [wholesale-design]
+    why: "The second entry, which loses."
+  - id: hogan1992contract
+    title: "Contract Networks for Electric Power Transmission"
+    authors: [William Hogan]
+    year: 1992
+    venue: "Journal of Regulatory Economics"
+    doi: "10.1007/BF00133621"
+    url: "ftp://example.com/hogan.pdf"
+    importance: core
+    pillars: [wholesale-design]
+    why: "Where financial transmission rights begin."
+reports: []
+books: []
+datasets:
+  - id: pjm-dataminer
+    name: A repeated dataset
+    publisher: Nobody
+    url: "https://example.com/repeat"
+    access: closed
+    pillars: [wholesale-design]
+    what: "The second entry, which loses."

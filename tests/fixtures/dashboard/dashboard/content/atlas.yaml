@@ -1,0 +1,21 @@
+systems:
+  - id: pjm-dataminer
+    name: PJM Data Miner 2
+    owner: PJM
+    kind: API
+    url: https://dataminer2.pjm.com
+    access: Açık
+    auth: API anahtarı
+    summary: PJM'in saatlik piyasa verisi.
+    body: |
+      EPTR'deki **PTF** verisinin karşılığı burada.
+  - id: kirik-baglanti
+    name: Kırık bağlantı
+    url: "javascript:alert(1)"
+crosswalk:
+  - topic: Gün öncesi fiyat
+    eptr: PTF
+    us:
+      - system: pjm-dataminer
+        name: da_hrl_lmps
+        note: Bara bazında saatlik LMP.

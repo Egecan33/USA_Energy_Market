@@ -180,7 +180,7 @@ Two published figures check this. OPIS reports 1.9 million renewable diesel cred
 
 Compare the same renewable diesel gallon under the RFS. At 1.6 RINs per gallon and a $2.36 D4, the RIN value is $3.78/gal, about 11 times the LCFS credit. That is why RIN policy moves feedstock markets more than California's rules do. I exclude 45Z because the final rule is pending.
 
-**The bank and the Automatic Acceleration Mechanism.** The amended rules took effect 2025-07-01 ([JD Supra](https://www.jdsupra.com/legalnews/california-low-carbon-fuel-standard-7733002/)) and cut the 2025 diesel benchmark to 81.70 from 87.89 in 2024, which is why deficits jump in the table below. They also added a self-tightening trigger in section 95484(b). Starting 2027-05-15 and every quarter after, the Executive Officer announces whether both tests below held over the preceding four quarters ([CARB Final Regulation Order, pp.69-70](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf)):
+**The bank and the Automatic Acceleration Mechanism.** The amended rules took effect 2025-07-01 ([JD Supra](https://www.jdsupra.com/legalnews/california-low-carbon-fuel-standard-7733002/)) and cut the 2025 diesel benchmark to 81.70 from 87.89 in 2024 while raising ULSD's lookup CI, which is why deficits jump in the table below. They also added a self-tightening trigger in section 95484(b). Starting 2027-05-15 and every quarter after, the Executive Officer announces whether both tests below held over the preceding four quarters ([CARB Final Regulation Order, pp.69-70](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf)):
 
 $$
 \frac{\text{Credit Bank}}{\tfrac{1}{4} \times \text{Deficits}} > 3

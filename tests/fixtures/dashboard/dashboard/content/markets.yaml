@@ -1,0 +1,15 @@
+markets:
+  - id: pjm
+    name: PJM
+    states: [PA, NJ, OH]
+    summary: Doğu'nun en büyük piyasası.
+    facts:
+      - label: Zirve yük
+        value: 165 GW
+    guide: Wholesale Power Market Design Field Guide
+  - id: ercot
+    name: ERCOT
+    states: [TX]
+    summary: Kapasite piyasası olmayan Teksas.
+    facts: []
+    guide: Olmayan Rehber

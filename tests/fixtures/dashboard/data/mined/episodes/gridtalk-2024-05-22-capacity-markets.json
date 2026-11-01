@@ -1,0 +1,46 @@
+{
+  "episode_id": "gridtalk-2024-05-22-capacity-markets",
+  "one_liner": "Why capacity prices jumped in the last PJM auction.",
+  "summary": "A long summary of the argument about capacity prices.",
+  "signal": 5,
+  "pillars": ["capacity-adequacy"],
+  "claims": [
+    {
+      "text": "Capacity prices rose tenfold in one auction.",
+      "kind": "fact",
+      "speaker": "Ada Example",
+      "at": "00:12:34",
+      "quote": "Prices rose tenfold in one auction.",
+      "concepts": ["Capacity Market"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity price",
+      "value": "269.92",
+      "unit": "$/MW-day",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Ada Example",
+      "at": "01:02:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Not part of the contract",
+      "explanation": "Models stay out of the evidence section.",
+      "speaker": "Ada Example",
+      "at": "00:20:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Prices will stay high through 2027.",
+      "speaker": "Ada Example",
+      "at": "00:30:00",
+      "quote": "Prices stay high through 2027.",
+      "deadline": "2027"
+    }
+  ]
+}

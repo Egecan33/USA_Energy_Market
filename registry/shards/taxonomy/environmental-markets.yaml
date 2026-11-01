@@ -1,0 +1,1023 @@
+concepts:
+  # Cap-and-invest design
+  - name: Cap-and-Invest
+    aliases: [cap-and-trade, emissions trading system, emissions trading, cap and invest]
+    definition: "A program that sets a declining limit on covered emissions, issues allowances up to that limit, and sells some of them at auction."
+  - name: Carbon Price
+    aliases: [carbon pricing, price of carbon, carbon tax]
+    definition: "An explicit dollar cost per ton of CO2 or CO2e, set by a tax or by an allowance market."
+  - name: Emission Allowance
+    aliases: [carbon allowance, CO2 allowance, emissions allowance, GHG allowance]
+    definition: "A tradable permit to emit one ton of covered gas, which is a short ton in RGGI and a metric ton in the Western programs."
+  - name: Allowance Auction
+    aliases: [carbon allowance auction, uniform-price allowance auction]
+    definition: "A periodic sealed-bid sale of allowances at one clearing or settlement price paid by all winning bidders."
+  - name: Advance Auction
+    aliases: [advance allowances]
+    definition: "The part of a California-Quebec or Washington auction that sells a vintage dated three years ahead."
+  - name: Auction Reserve Price
+    aliases: [auction floor price, minimum reserve price, carbon price floor]
+    definition: "The administrative minimum below which allowances are not sold at auction."
+  - name: Cost Containment Reserve
+    aliases: [RGGI CCR, RGGI cost containment reserve]
+    definition: "RGGI's reserve of allowances above the cap, released in an auction when bids above a trigger price exceed the initial offering."
+  - name: Emissions Containment Reserve
+    aliases: [RGGI ECR, Washington ECR]
+    definition: "A low-price mechanism that withholds allowances from supply in RGGI, while Washington uses the same name for a reserve it sells at restricted auction."
+  - name: Allowance Price Containment Reserve
+    aliases: [APCR, Reserve sale]
+    definition: "The California and Washington reserve of allowances offered at fixed tier prices to relieve high prices."
+  - name: Reserve Tier Price
+    aliases: [Tier 1 price, Tier 2 price]
+    definition: "A fixed price at which reserve allowances are offered, rising each year by 5% plus inflation in the Western programs."
+  - name: Price Ceiling Unit
+    aliases: [price ceiling sale, carbon price ceiling]
+    definition: "An instrument sold at a fixed price in limited circumstances to entities that lack compliance instruments, which does not cap bids."
+  - name: Allowance Banking
+    aliases: [banked allowances, allowance bank, allowance surplus]
+    definition: "Holding allowances beyond current obligations for later use, which makes today's price depend on expected future scarcity."
+  - name: Holding Limit
+    aliases: [allowance holding limit]
+    definition: "A cap on how many allowances one entity may hold, which limits banking and speculation."
+  - name: Control Period
+    aliases: [RGGI control period, carbon compliance period]
+    definition: "The multi-year window over which a covered source must surrender instruments equal to its emissions."
+  - name: Allowance Vintage
+    aliases: [vintage spread, allowance vintage year]
+    definition: "The budget year of an allowance, which decides which compliance deadlines it can meet."
+  - name: Consigned Allowance
+    aliases: [utility consignment, consigned allowances]
+    definition: "A freely allocated allowance that a utility must offer at auction, with the proceeds used for its customers."
+  - name: Free Allocation
+    aliases: [free allowances, allowance allocation]
+    definition: "Giving allowances at no charge to utilities or industry to protect customers or limit leakage."
+  - name: Carbon Leakage
+    aliases: [emissions leakage, leakage to uncovered regions]
+    definition: "The shift of production and emissions from a priced jurisdiction to an unpriced one."
+  - name: Market Linkage
+    aliases: [carbon market linkage, linked carbon market]
+    definition: "A legal arrangement that lets allowances from separate programs be traded and surrendered interchangeably."
+  - name: Carbon Adder
+    aliases: [CO2 adder, carbon cost adder]
+    definition: "The allowance cost per MWh a generator includes in its offer, equal to allowance price times heat rate times emission factor."
+  - name: Compliance Offset Credit
+    aliases: [compliance offset, ARB offset, RGGI offset]
+    definition: "A credit from an approved project outside the cap that can cover a capped share of a compliance obligation."
+  - name: Auction Revenue Recycling
+    aliases: [revenue recycling, climate bill credit, carbon dividend]
+    definition: "Returning allowance revenue through bill credits, efficiency programs or other public spending."
+  - name: Community Climate Investment
+    aliases: [CCI credit, Community Climate Investment credit]
+    definition: "An Oregon compliance credit bought by contributing funds to approved entities that finance local emission reductions."
+  - name: Manufacturing Decarbonization Incentive
+    aliases: [MDI]
+    definition: "A California allocation of no more than 118.3 million new allowances for 2028-2035 to support industrial investment."
+  - name: Bid Coverage Ratio
+    aliases: [bid coverage, auction coverage ratio]
+    definition: "Total qualified bids divided by the allowances offered, a measure of demand depth at an auction."
+  - name: Compliance Cost Pass-Through
+    aliases: [RIN pass-through, carbon cost pass-through]
+    definition: "The share of an environmental compliance cost that reaches wholesale or retail prices."
+
+  # Renewable Fuel Standard
+  - name: Renewable Identification Number
+    aliases: [RIN, RINs, D4 RIN, D6 RIN, renewable identification numbers]
+    definition: "A tradable compliance credit under the RFS representing one ethanol-equivalent gallon of renewable fuel."
+  - name: D-Code
+    aliases: [RIN D-code, D3 RIN, D5 RIN]
+    definition: "The label on a RIN that identifies its fuel category and so which nested RFS requirement it can satisfy."
+  - name: Renewable Volume Obligation
+    aliases: [RVO, RVOs]
+    definition: "The number of RINs an obligated party must retire, equal to the percentage standards times its gasoline and diesel volume."
+  - name: RFS Percentage Standard
+    aliases: [percentage standard, RFS percentage standards]
+    definition: "The share of non-renewable gasoline and diesel volume that EPA converts each national volume into for obligated parties."
+  - name: Obligated Party
+    aliases: [RFS obligated party, obligated parties]
+    definition: "A producer or importer of gasoline or diesel that must retire RINs under the RFS."
+  - name: RIN Separation
+    aliases: [separated RIN, separated RINs]
+    definition: "The step at which a RIN detaches from its fuel, after an obligated party buys the fuel or it is blended, and can trade alone."
+  - name: Carryover RIN
+    aliases: [carryover RINs, RIN bank]
+    definition: "A RIN from the prior compliance year, usable for up to 20% of an obligated party's RVO."
+  - name: RIN Deficit
+    aliases: [RFS deficit, RVO deficit]
+    definition: "A shortfall in retired RINs that an obligated party can carry into the following compliance year."
+  - name: Small Refinery Exemption
+    aliases: [SRE, SREs, small refinery exemptions]
+    definition: "EPA relief that removes a small refinery's obligation to retire RINs for a compliance year."
+  - name: Small Refinery Exemption Reallocation
+    aliases: [SRE reallocation, reallocation volume]
+    definition: "Adding exempted RIN volumes back onto other obligated parties through a higher percentage standard."
+  - name: Conventional Gap
+    aliases: [D6 pull, implied conventional mandate]
+    definition: "The amount by which the implied conventional requirement exceeds ethanol supply, which other D-codes must fill."
+  - name: Cellulosic Waiver Credit
+    aliases: [CWC, cellulosic waiver credits]
+    definition: "A credit EPA must offer at a statutory price when it waives cellulosic volume, which was $1.91 for 2025."
+  - name: Half-RIN for Imports
+    aliases: [half-RIN, half RIN]
+    definition: "EPA's planned reduced RIN value for import-based fuels, deferred to 2028 onward."
+  - name: Electric RIN
+    aliases: [eRIN, eRINs]
+    definition: "A proposed RIN for electricity used as transport fuel, removed from the RFS by the Set 2 rule."
+  - name: Biomass-Based Diesel
+    aliases: [BBD, biomass based diesel]
+    definition: "The RFS category of diesel substitutes such as biodiesel and renewable diesel, generally earning about 1.6 RINs per gallon."
+  - name: Renewable Diesel
+    aliases: [hydrotreated vegetable oil, HVO]
+    definition: "A drop-in diesel substitute made by hydrotreating fats and oils."
+  - name: Biodiesel
+    aliases: [FAME, fatty acid methyl ester, FAME biodiesel]
+    definition: "A fatty acid methyl ester fuel blended into petroleum diesel."
+  - name: Cellulosic Biofuel
+    aliases: [cellulosic fuel]
+    definition: "The RFS category of fuel from cellulosic feedstock, with its own nested volume requirement."
+  - name: Fuel Ethanol
+    aliases: [ethanol, corn ethanol, conventional ethanol]
+    definition: "Ethanol blended into gasoline, the main source of conventional RINs."
+  - name: E15 Gasoline
+    aliases: [E15, year-round E15, summer E15]
+    definition: "Gasoline with 15% ethanol, sold in summer under EPA emergency waivers while Congress debates a permanent fix."
+  - name: Sustainable Aviation Fuel
+    aliases: [SAF, alternative jet fuel]
+    definition: "Lower-carbon jet fuel that earns credit under the LCFS and federal clean fuel programs."
+
+  # Low Carbon Fuel Standard
+  - name: Carbon Intensity
+    aliases: [CI, CI score]
+    definition: "Lifecycle emissions of a fuel per unit of energy, in gCO2e/MJ."
+  - name: Carbon Intensity Benchmark
+    aliases: [CI benchmark, LCFS benchmark]
+    definition: "The annual declining CARB target for fuel carbon intensity, set at 80.17 for diesel and 75.16 for gasoline in 2026."
+  - name: Low Carbon Fuel Standard Credit
+    aliases: [LCFS credit, LCFS credits]
+    definition: "A tradable instrument equal to one metric ton of CO2e, earned by fuel below the benchmark."
+  - name: Low Carbon Fuel Standard Deficit
+    aliases: [LCFS deficit, LCFS deficits]
+    definition: "An obligation in metric tons of CO2e incurred by fuel above the benchmark and retired with credits."
+  - name: Low Carbon Fuel Standard Credit Bank
+    aliases: [LCFS bank, LCFS credit bank]
+    definition: "The cumulative surplus of LCFS credits over deficits, which CARB reported at 34.80 million through Q2 2026."
+  - name: Automatic Acceleration Mechanism
+    aliases: [AAM, auto-acceleration mechanism]
+    definition: "An LCFS rule that advances the benchmark schedule by one year when the bank exceeds three quarters of deficits and credits exceed deficits."
+  - name: Credit Clearance Market
+    aliases: [CCM, LCFS credit clearance market]
+    definition: "An annual LCFS backstop where short parties buy pledged credits at no more than the maximum price."
+  - name: Maximum Credit Price
+    aliases: [LCFS maximum price, LCFS price cap]
+    definition: "The CARB ceiling on all LCFS credit transfers, $275.39 from June 1, 2026."
+  - name: Energy Economy Ratio
+    aliases: [EER]
+    definition: "A dimensionless LCFS factor that credits a drivetrain's efficiency relative to the fuel it displaces."
+  - name: Fuel Pathway
+    aliases: [CA-GREET pathway, LCFS pathway, certified pathway]
+    definition: "A CARB-certified lifecycle carbon intensity for a specific fuel, feedstock and producer."
+  - name: Indirect Land Use Change
+    aliases: [ILUC, land use change]
+    definition: "Emissions attributed to farmland expansion caused by biofuel feedstock demand."
+  - name: Clean Fuel Standard
+    aliases: [clean fuels program, state clean fuel standard]
+    definition: "A state program on the LCFS model, operating in California, Oregon, Washington and New Mexico."
+
+  # RECs and portfolio standards
+  - name: Renewable Energy Certificate
+    aliases: [REC, renewable energy credit, RECs]
+    definition: "A tradable instrument conveying the non-power attributes of one MWh of renewable generation."
+  - name: Solar Renewable Energy Certificate
+    aliases: [SREC, solar REC, SRECs]
+    definition: "A REC from solar generation that meets a state's solar requirement, usually capped by a solar alternative compliance payment."
+  - name: Offshore Wind Renewable Energy Certificate
+    aliases: [OREC, offshore wind REC]
+    definition: "A REC-style instrument that pays for offshore wind generation under state programs."
+  - name: Energy Attribute Certificate
+    aliases: [EAC, energy attribute]
+    definition: "The generic term for a certificate that records the attributes of one unit of electricity."
+  - name: Unbundled Renewable Energy Certificate
+    aliases: [unbundled REC, unbundled RECs]
+    definition: "A REC sold apart from the electricity it was generated with."
+  - name: Granular Certificate
+    aliases: [hourly certificate, time-stamped certificate]
+    definition: "An energy attribute certificate stamped with the hour of generation, used for hourly matching."
+  - name: Renewable Portfolio Standard
+    aliases: [RPS, renewable portfolio standards]
+    definition: "A state law requiring load-serving entities to supply a set share of retail sales from eligible resources."
+  - name: Clean Energy Standard
+    aliases: [clean electricity standard, 100% clean energy standard]
+    definition: "A state requirement or goal for zero-carbon electricity that can include resources beyond renewables."
+  - name: Renewable Portfolio Standard Tier
+    aliases: [Tier I REC, Tier II REC, Class I REC, Class II REC]
+    definition: "A class of eligible resources within an RPS, with its own share and price."
+  - name: Solar Carve-Out
+    aliases: [solar set-aside, solar requirement]
+    definition: "A share of an RPS that must be met with solar RECs."
+  # The bare acronym ACP is left out: it collides with the American Clean Power Association.
+  - name: Alternative Compliance Payment
+    aliases: [alternative compliance payments, solar ACP, RPS ACP]
+    definition: "A per-MWh payment that an RPS supplier may make instead of retiring a REC, which generally caps the REC price."
+  - name: Renewable Energy Certificate Tracking System
+    aliases: [REC tracking system]
+    definition: "A registry that follows each REC from creation to retirement so it is used only once."
+  - name: Implied Carbon Price
+    aliases: [REC-implied carbon price]
+    definition: "A REC price divided by the emissions of the generation it displaces, as the PJM monitor computes it at 0.489 t/MWh."
+  - name: Voluntary Green Power Procurement
+    aliases: [voluntary power procurement, green power purchasing]
+    definition: "Renewable electricity bought for voluntary claims, counted separately from RPS compliance."
+  - name: Renewable Energy Resource Guarantee Certificate
+    aliases: [YEK-G, YEK-G Belgesi, YEK-G certificate]
+    definition: "Türkiye's voluntary one-MWh electronic certificate of renewable origin, run by EPİAŞ since June 1, 2021."
+
+  # Corporate claims
+  - name: Scope 2 Emissions
+    aliases: [Scope 2, Scope 2 accounting]
+    definition: "A company's indirect emissions from purchased electricity, heat, steam and cooling."
+  - name: Location-Based Method
+    aliases: [location-based Scope 2]
+    definition: "Scope 2 reporting that uses the average emission intensity of the grid where electricity is consumed."
+  - name: Market-Based Method
+    aliases: [market-based Scope 2]
+    definition: "Scope 2 reporting that reflects a company's specific purchases, such as certificates and contracts."
+  - name: Dual Reporting
+    aliases: [Scope 2 dual reporting]
+    definition: "The 2015 GHG Protocol requirement to report both location-based and market-based Scope 2 figures."
+  - name: Hourly Matching
+    aliases: [24/7 carbon-free energy, 24/7 CFE, temporal matching, time-matched, hourly accounting]
+    definition: "Matching electricity use with clean generation in the same hour instead of over a year."
+  - name: Certificate Deliverability
+    aliases: [deliverable grid region, activity pool]
+    definition: "A requirement that certificates come from generation in the grid region serving the buyer's load."
+  - name: Incrementality
+    aliases: [incremental clean power, new clean supply requirement]
+    definition: "A test that a clean energy purchase comes from recently built supply."
+  - name: Additionality
+    aliases: [additional reductions]
+    definition: "The property that a reduction or clean project would not have happened without the credit or purchase."
+  - name: Legacy Clause
+    aliases: [grandfathering clause, legacy treatment]
+    definition: "A rule that lets existing contracts keep their accounting treatment after a standard changes."
+
+  # Voluntary carbon credits
+  - name: Voluntary Carbon Market
+    aliases: [VCM, voluntary carbon markets]
+    definition: "The market in which companies buy carbon credits for claims and not under a legal obligation."
+  - name: Carbon Credit
+    aliases: [carbon offset, voluntary carbon credit, carbon offsets]
+    definition: "A registry-issued instrument representing one ton of CO2e reduced or removed."
+  - name: Credit Retirement
+    aliases: [retired credits, carbon credit retirement]
+    definition: "Permanently removing a credit from circulation so that a buyer can claim it."
+  - name: Over-Crediting
+    aliases: [overcrediting, over-issuance of credits]
+    definition: "Issuing more credits than the emission reductions a project actually achieved."
+  - name: Core Carbon Principles
+    aliases: [CCP, CCP label, CCP-Approved methodology, CCP-Eligible program]
+    definition: "ICVCM's two-tick quality test, which requires an approved methodology under an eligible program."
+  - name: Avoided Deforestation Credit
+    aliases: [REDD+, REDD]
+    definition: "A carbon credit for keeping forest standing against a counterfactual baseline."
+  - name: Improved Forest Management
+    aliases: [IFM]
+    definition: "A credit category for changing forest practices to store more carbon, and the largest US-project retirement type in 2025 and 2026."
+  - name: Carbon Removal
+    aliases: [carbon dioxide removal, CDR, eligible removals]
+    definition: "Taking CO2 out of the atmosphere and storing it, as distinct from avoiding emissions."
+  - name: Ongoing Emissions Responsibility
+    aliases: [OER]
+    definition: "An SBTi V2.0 provision that becomes a requirement in 2035 to support eligible removals for remaining emissions."
+
+  # Federal air rules and carbon management
+  - name: Best System of Emission Reduction
+    aliases: [BSER]
+    definition: "The Clean Air Act section 111 test that sets the basis for performance standards."
+  - name: Generation Shifting
+    aliases: [generation-shifting]
+    definition: "Moving output from higher-emitting to lower-emitting generators as a compliance measure, a basis the Supreme Court rejected in West Virginia v. EPA."
+  - name: Social Cost of Carbon
+    aliases: [social cost of greenhouse gases]
+    definition: "An estimate of the monetized damage from one additional ton of emissions."
+  - name: Waste Emissions Charge
+    aliases: [methane fee, methane charge]
+    definition: "The Clean Air Act section 136 fee on excess oil and gas methane, whose start Congress moved to calendar year 2034."
+  - name: Super Emitter Program
+    aliases: [super emitter]
+    definition: "The OOOOb/c provision for third-party detection of large methane events, which EPA proposed to rescind in October 2026."
+  - name: Carbon Capture and Storage
+    aliases: [CCS, CCUS, carbon capture, carbon sequestration]
+    definition: "Capturing CO2 from a source and storing it underground or using it."
+  - name: Direct Air Capture
+    aliases: [DAC]
+    definition: "Removing CO2 from ambient air with an engineered process, which earns a higher 45Q amount."
+  - name: Ozone Season NOx Allowance
+    aliases: [CSAPR allowance, NOx allowance]
+    definition: "A tradable permit for summertime nitrogen oxide emissions under federal interstate transport rules."
+
+entities:
+  # Carbon markets and benchmarks
+  - name: Regional Greenhouse Gas Initiative
+    kind: market
+    aliases: [RGGI]
+    note: "The Northeast power-sector carbon market of 11 states, now the highest-priced US auction market on a common ton."
+  - name: California-Quebec Carbon Market
+    kind: market
+    aliases: [California-Quebec market, joint WCI market]
+    note: "The linked program covering about 80% of California emissions, operating jointly since January 1, 2014."
+  - name: Washington Cap-and-Invest Program
+    kind: market
+    aliases: [Washington cap-and-invest]
+    note: "The economy-wide Washington market that repriced 39% lower on linkage in September 2026."
+  - name: Oregon Climate Protection Program
+    kind: market
+    aliases: [Oregon CPP, Climate Protection Program]
+    note: "A cap with free instruments and Community Climate Investment credits, and no public auction."
+  - name: New York Cap-and-Invest Program
+    kind: market
+    aliases: [New York cap-and-invest, NYCI]
+    note: "A planned program with a finalized reporting rule and no operating market stated on its site."
+  - name: Turkish Emissions Trading System
+    kind: market
+    aliases: [TR ETS, Turkish ETS]
+    note: "The carbon market set up under Türkiye's 2025 Climate Law, with a pilot expected in 2026 and run by EPİAŞ."
+  - name: European Union Emissions Trading System
+    kind: market
+    aliases: [EU ETS]
+    note: "The European carbon market, whose border mechanism shapes Türkiye's ETS design."
+  - name: RGGI Allowance
+    kind: market
+    aliases: [RGA]
+    note: "The RGGI benchmark, which cleared at $37.65 per short ton on September 9, 2026."
+  - name: California Carbon Allowance
+    kind: market
+    aliases: [California allowance]
+    note: "The California-Quebec benchmark, which settled at $32.48 in August 2026."
+  - name: Washington Carbon Allowance
+    kind: market
+    aliases: [WCA]
+    note: "The Washington benchmark, whose spread to California prices linkage."
+  - name: Intercontinental Exchange
+    kind: market
+    aliases: [ICE]
+    note: "Lists RGGI allowance futures, one of the two venues for secondary trading."
+  # The bare word Nodal is left out: it would autolink nodal pricing.
+  - name: Nodal Exchange
+    kind: market
+    aliases: []
+    note: "Lists RGGI futures and listed cash-settled California allowance futures and options on March 30, 2026."
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "The RTO where RGGI costs reach LMP and where the monitor publishes the best free REC price data."
+  - name: Energy Exchange Istanbul
+    kind: market
+    aliases: [EPİAŞ, EPIAS, EXIST]
+    note: "Named by Türkiye's Climate Law as operator of the ETS market, and operator of the YEK-G system."
+
+  # Regulators
+  - name: US Environmental Protection Agency
+    kind: agency
+    aliases: [EPA]
+    note: "Sets RFS volumes and is repealing federal GHG standards for vehicles and power plants."
+  - name: California Air Resources Board
+    kind: agency
+    aliases: [CARB]
+    note: "Runs California's cap-and-invest program and the LCFS."
+  - name: Washington Department of Ecology
+    kind: agency
+    aliases: [Washington Ecology]
+    note: "Runs Washington's cap-and-invest program and clean fuel standard."
+  - name: Oregon Department of Environmental Quality
+    kind: agency
+    aliases: [Oregon DEQ]
+    note: "Runs Oregon's Climate Protection Program and Clean Fuels Program."
+  - name: New York State Department of Environmental Conservation
+    kind: agency
+    aliases: [NYSDEC, New York DEC]
+    note: "Finalized New York's GHG reporting regulation."
+  - name: Pennsylvania Department of Environmental Protection
+    kind: agency
+    aliases: [PADEP, Pennsylvania DEP]
+    note: "Issued the RGGI rule that courts enjoined and the 2025 budget law removed."
+  - name: California Office of Administrative Law
+    kind: agency
+    aliases: [OAL]
+    note: "Approved CARB's cap-and-invest package on August 31, 2026."
+  - name: Greenhouse Gas Reduction Fund
+    kind: organization
+    aliases: [GGRF]
+    note: "California's fund for state auction proceeds, $37.07 billion cumulative through August 2026."
+  - name: US Department of the Treasury
+    kind: agency
+    aliases: [Treasury, Treasury Department]
+    note: "Writes 45Z, 45V and 45Q rules, with a final 45Z rule targeted for November 2026."
+  - name: Internal Revenue Service
+    kind: agency
+    aliases: [IRS]
+    note: "Administers the clean fuel and carbon capture credits."
+  - name: Commodity Futures Trading Commission
+    kind: agency
+    aliases: [CFTC]
+    note: "Withdrew its voluntary carbon credit derivatives guidance on September 10, 2025."
+  - name: Office of the US Trade Representative
+    kind: agency
+    aliases: [USTR]
+    note: "Imposed a 25% tariff on Brazilian goods including ethanol, effective July 22, 2026."
+  - name: Energy Information Administration
+    kind: agency
+    aliases: [EIA]
+    note: "Supplies the fuel projections EPA uses in RFS percentage standards."
+  - name: National Laboratory of the Rockies
+    kind: organization
+    aliases: [NLR, NREL, National Renewable Energy Laboratory]
+    note: "Publishes US voluntary power procurement data, 315 million MWh in 2024."
+  - name: Energy Market Regulatory Authority of Turkey
+    kind: agency
+    aliases: [EPDK, EMRA]
+    note: "Türkiye's energy regulator, which sets ETS market oversight rules."
+  - name: Directorate of Climate Change
+    kind: agency
+    aliases: [İklim Değişikliği Başkanlığı, DoCC]
+    note: "Türkiye's competent authority for ETS administration and MRV."
+  - name: Carbon Market Board
+    kind: agency
+    aliases: [Karbon Piyasası Kurulu]
+    note: "Approves Türkiye's national allocation plan and offset limits, and defines the pilot period."
+
+  # Market bodies, standards and registries
+  - name: RGGI, Inc.
+    kind: organization
+    aliases: [RGGI Inc]
+    note: "The nonprofit that provides technical and administrative services to RGGI states."
+  - name: Western Climate Initiative, Inc.
+    kind: organization
+    aliases: [WCI Inc., WCI]
+    note: "Provides the auction platform for California, Quebec and Washington."
+  - name: Greenhouse Gas Protocol
+    kind: organization
+    aliases: [GHG Protocol, GHGP]
+    note: "Writes the corporate accounting rules that set demand for RECs."
+  - name: Independent Standards Board
+    kind: organization
+    aliases: [ISB]
+    note: "The GHG Protocol body that backed two market-based methods in July 2026."
+  - name: Science Based Targets initiative
+    kind: organization
+    aliases: [SBTi]
+    note: "Corporate Net-Zero Standard V2.0 pushes procurement into deliverability regions."
+  - name: Integrity Council for the Voluntary Carbon Market
+    kind: organization
+    aliases: [ICVCM]
+    note: "Runs the Core Carbon Principles, with 45 approved methodologies at August 2026."
+  - name: World Resources Institute
+    kind: organization
+    aliases: [WRI]
+    note: "Co-convenes the GHG Protocol."
+  - name: World Business Council for Sustainable Development
+    kind: organization
+    aliases: [WBCSD]
+    note: "Co-convenes the GHG Protocol."
+  - name: International Organization for Standardization
+    kind: organization
+    aliases: []
+    note: "Partner on the joint GHG Protocol corporate standard slated for Q4 2028."
+  # The demand-load-growth and regulation-institutions shards spell this Corporate Energy Buyers
+  # Association. The organization's name is Clean Energy Buyers Association, so the old spelling
+  # is kept here as an alias for the merge.
+  - name: Clean Energy Buyers Association
+    kind: organization
+    aliases: [CEBA, Corporate Energy Buyers Association]
+    note: "Corporate buyer group that reports about 128 GW contracted and opposes the hourly proposal."
+  - name: EnergyTag
+    kind: organization
+    aliases: []
+    note: "Advocate for granular certificates and hourly matching."
+  - name: WattTime
+    kind: organization
+    aliases: []
+    note: "Emissions data nonprofit on the Scope 2 working group, and linked to an additionality complaint."
+  - name: Center for Resource Solutions
+    kind: organization
+    aliases: []
+    note: "Scope 2 working group member."
+  - name: Environmental Defense Fund
+    kind: organization
+    aliases: [EDF]
+    note: "Advocate that publishes prompt analysis of every RGGI, California and Washington auction."
+  - name: Resources for the Future
+    kind: organization
+    aliases: [RFF]
+    note: "Think tank that modeled linkage and the power plant repeal."
+  - name: Natural Resources Defense Council
+    kind: organization
+    aliases: [NRDC]
+    note: "Scope 2 working group member."
+  - name: Clean Air Task Force
+    kind: organization
+    aliases: [CATF]
+    note: "Scope 2 working group member."
+  - name: RMI
+    kind: organization
+    aliases: [Rocky Mountain Institute]
+    note: "Scope 2 working group member."
+  - name: Berkeley Carbon Trading Project
+    kind: organization
+    aliases: [Berkeley VROD, Voluntary Registry Offsets Database]
+    note: "Maintains the database of six voluntary registries, updated about every two months."
+  - name: Growth Energy
+    kind: organization
+    aliases: []
+    note: "Ethanol trade group that sued over the August 2026 exemptions."
+  - name: Renewable Fuels Association
+    kind: organization
+    aliases: [RFA]
+    note: "Ethanol trade group that sued over the August 2026 exemptions."
+  - name: American Fuel & Petrochemical Manufacturers
+    kind: organization
+    aliases: [AFPM]
+    note: "Refiners' trade group, which opposes full exemption reallocation."
+  - name: Clean Energy States Alliance
+    kind: organization
+    aliases: [CESA]
+    note: "Keeps the table of 100% clean energy states."
+  - name: Center for Climate and Energy Solutions
+    kind: organization
+    aliases: [C2ES]
+    note: "Counts RPS adoption at 29 states and DC on an undated page."
+  - name: Energy Institute at Haas
+    kind: organization
+    aliases: [Haas Energy Institute]
+    note: "Berkeley center whose blog covers California fuels and carbon policy."
+  # The bare acronym ICAP is left out: it collides with Installed Capacity.
+  - name: International Carbon Action Partnership
+    kind: organization
+    aliases: []
+    note: "Publishes the factsheet tracking Türkiye's ETS status."
+  - name: farmdoc daily
+    kind: organization
+    aliases: [farmdoc]
+    note: "University of Illinois outlet whose RFS analysis by Irwin and Hubbs is widely quoted."
+  - name: Verra
+    kind: organization
+    aliases: []
+    note: "Voluntary carbon registry tracked in the Berkeley database."
+  # The bare acronyms ACR and CAR are left out: they collide with Avoidable Cost Rate and with
+  # ISO-NE's Capacity Auction Reforms.
+  - name: American Carbon Registry
+    kind: organization
+    aliases: []
+    note: "US-based offset registry tracked in the Berkeley database."
+  - name: Climate Action Reserve
+    kind: organization
+    aliases: []
+    note: "US-based offset registry tracked in the Berkeley database."
+  - name: Gold Standard Foundation
+    kind: organization
+    aliases: []
+    note: "Voluntary carbon registry tracked in the Berkeley database."
+  - name: Architecture for REDD+ Transactions
+    kind: organization
+    aliases: [ART]
+    note: "Registry whose retirements jumped to 13.2 million through August 2026."
+  - name: Isometric
+    kind: organization
+    aliases: []
+    note: "Registry tracked in the Berkeley database."
+  - name: PJM Generation Attribute Tracking System
+    kind: organization
+    aliases: [PJM GATS, PJM-GATS, GATS]
+    note: "The REC tracking system for most PJM states."
+  - name: Midwest Renewable Energy Tracking System
+    kind: organization
+    aliases: [M-RETS]
+    note: "REC tracking system used alongside GATS in Illinois, Indiana and Ohio."
+  - name: NEPOOL Generation Information System
+    kind: organization
+    aliases: [NEPOOL GIS]
+    note: "The REC tracking system for New England."
+  - name: Western Renewable Energy Generation Information System
+    kind: organization
+    aliases: [WREGIS]
+    note: "The REC tracking system for the Western Interconnection."
+  - name: MIRECS
+    kind: organization
+    aliases: []
+    note: "Michigan's own REC tracking system."
+  - name: NC-RETS
+    kind: organization
+    aliases: []
+    note: "North Carolina's own REC tracking system."
+  - name: International Tracking Standard Foundation
+    kind: organization
+    aliases: [I-TRACK Foundation, I-REC Standard]
+    note: "Runs the I-REC standard, and holds its 2027 conference in Istanbul."
+
+  # Monitors, administrators and price reporters
+  - name: Potomac Economics
+    kind: company
+    aliases: []
+    note: "RGGI's independent market monitor, the source for who holds allowances."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's market monitor, whose Section 8 is the best free source on REC prices and RPS cost."
+  - name: Enel X
+    kind: company
+    aliases: []
+    note: "Administers RGGI auctions."
+  - name: OPIS
+    kind: company
+    aliases: [Oil Price Information Service]
+    note: "Price reporter for RINs, LCFS credits and fuels."
+  - name: Argus Media
+    kind: company
+    aliases: [Argus]
+    note: "Price reporter for RINs and environmental products."
+  - name: Fastmarkets
+    kind: company
+    aliases: []
+    note: "Reports RIN and feedstock prices."
+  - name: Quantum Commodity Intelligence
+    kind: company
+    aliases: [Quantum, qcintel]
+    note: "Paywalled reporter on carbon, REC and biofuel markets."
+  - name: Carbon Pulse
+    kind: company
+    aliases: []
+    note: "Paywalled reporter on carbon markets."
+  - name: Xpansiv
+    kind: company
+    aliases: [SRECTrade]
+    note: "Operates environmental commodity platforms, including the former SRECTrade."
+  - name: Sylvera
+    kind: company
+    aliases: []
+    note: "Carbon data firm with a plain explainer of LCFS pricing."
+  - name: LevelTen Energy
+    kind: company
+    aliases: [LevelTen]
+    note: "Marketplace for PPAs and PJM granular certificates, and an interested source on SBTi timing."
+  - name: Crux
+    kind: company
+    aliases: [Crux Climate]
+    note: "Tax credit marketplace that explains 45Q and 45Z for buyers."
+
+  # Refiners, generators, buyers and traders
+  - name: Valero Energy
+    kind: company
+    aliases: [Valero]
+    note: "Refiner and renewable diesel producer that warned of RIN bank depletion."
+  - name: Chevron Corporation
+    kind: company
+    aliases: [Chevron]
+    note: "California allowance bidder and refiner."
+  - name: BP
+    kind: company
+    aliases: []
+    note: "California allowance bidder."
+  - name: Shell plc
+    kind: company
+    aliases: []
+    note: "2025 qualified bidder in Washington."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Virginia's main utility, whose rider will decide how RGGI costs reach bills."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Generator on the Scope 2 working group and California allowance bidder."
+  - name: Calpine
+    kind: company
+    aliases: []
+    note: "Gas generator and California allowance bidder."
+  - name: Microsoft
+    kind: company
+    aliases: []
+    note: "Scope 2 working group member that reportedly ended non-additional unbundled RECs."
+  - name: Google
+    kind: company
+    aliases: []
+    note: "Scope 2 working group member."
+  - name: Apple
+    kind: company
+    aliases: []
+    note: "Its energy director warned hourly rules could slow decarbonization."
+  - name: Amazon
+    kind: company
+    aliases: []
+    note: "Large corporate clean power buyer whose 2026 Scope 2 position I could not confirm."
+  - name: Meta Platforms
+    kind: company
+    aliases: [Meta]
+    note: "Large corporate clean power buyer whose 2026 Scope 2 position I could not confirm."
+  - name: Citadel
+    kind: company
+    aliases: []
+    note: "Financial bidder in California-Quebec auctions."
+  - name: DRW
+    kind: company
+    aliases: []
+    note: "Trading firm in California-Quebec auctions."
+  - name: Citigroup
+    kind: company
+    aliases: []
+    note: "Bank bidder in California-Quebec auctions."
+  - name: Bank of Montreal
+    kind: company
+    aliases: []
+    note: "Bank bidder in California-Quebec auctions."
+  - name: Morgan Stanley
+    kind: company
+    aliases: []
+    note: "2025 qualified bidder in Washington."
+  - name: Macquarie
+    kind: company
+    aliases: []
+    note: "2025 qualified bidder in Washington."
+  - name: Vitol
+    kind: company
+    aliases: []
+    note: "2025 qualified bidder in Washington."
+  - name: Trafigura
+    kind: company
+    aliases: []
+    note: "2025 qualified bidder in Washington."
+
+  # People
+  - name: Lee Zeldin
+    kind: person
+    aliases: [Zeldin]
+    note: "EPA Administrator who signed the partial repeal of power plant standards."
+  - name: Gavin Newsom
+    kind: person
+    aliases: [Governor Newsom]
+    note: "California governor who made the SB 1018 linkage findings in September 2026."
+  - name: Abigail Spanberger
+    kind: person
+    aliases: [Gov. Spanberger]
+    note: "Virginia governor who signed legislation to rejoin RGGI on June 30, 2026."
+  - name: Josh Shapiro
+    kind: person
+    aliases: [Governor Shapiro]
+    note: "Pennsylvania governor whose November 2025 budget deal ended the state's RGGI effort."
+  - name: Lauren Sanchez
+    kind: person
+    aliases: []
+    note: "Chair of the California Air Resources Board."
+  - name: Richard Corey
+    kind: person
+    aliases: []
+    note: "Former CARB executive officer who expects no ILUC update in 2026."
+  - name: Dallas Burtraw
+    kind: person
+    aliases: []
+    note: "RFF senior fellow who likened linkage to joining rafts in a storm."
+  - name: Joe Fitzgibbon
+    kind: person
+    aliases: [Rep. Fitzgibbon]
+    note: "Washington legislator who expects linkage to force transportation budget cuts."
+  - name: Jeff Holmstead
+    kind: person
+    aliases: []
+    note: "Bracewell lawyer who said a friendly D.C. Circuit panel could backfire for EPA."
+  - name: Severin Borenstein
+    kind: person
+    aliases: []
+    note: "Lead author of the 2019 AER paper on why cap-and-trade prices end at administrative bounds."
+  - name: James Bushnell
+    kind: person
+    aliases: []
+    note: "Energy Institute at Haas economist who writes on California's fuel market."
+  - name: Christopher Knittel
+    kind: person
+    aliases: []
+    note: "Co-author of the core work on RIN pass-through and LCFS efficiency."
+  - name: James Stock
+    kind: person
+    aliases: []
+    note: "Co-author of the core work on RIN pass-through."
+  - name: Scott Irwin
+    kind: person
+    aliases: []
+    note: "farmdoc analyst behind the D4 generation and feedstock requirements."
+  - name: Todd Hubbs
+    kind: person
+    aliases: []
+    note: "farmdoc analyst behind the D4 generation and feedstock requirements."
+
+  # Statutes, rules and agreements
+  - name: Clean Air Act
+    kind: law
+    aliases: [CAA]
+    note: "The statute behind EPA's vehicle, power plant, methane and RFS authority."
+  - name: Endangerment Finding
+    kind: law
+    aliases: [greenhouse gas endangerment finding, GHG endangerment finding]
+    note: "EPA's 2009 determination under section 202(a) that greenhouse gases endanger public health and welfare, rescinded in 2026."
+  - name: Renewable Fuel Standard
+    kind: law
+    aliases: [RFS, RFS program]
+    note: "The federal biofuel mandate, the largest environmental market by value at 26.81 billion RINs for 2026."
+  - name: Low Carbon Fuel Standard
+    kind: law
+    aliases: [LCFS, California LCFS]
+    note: "California's fuel carbon intensity rule, amended effective July 1, 2025."
+  - name: Climate Commitment Act
+    kind: law
+    aliases: [Washington Climate Commitment Act]
+    note: "The Washington statute behind cap-and-invest."
+  - name: RGGI Model Rule
+    kind: law
+    aliases: []
+    note: "The shared template from which each state builds its CO2 Budget Trading Program."
+  - name: RGGI Third Program Review
+    kind: law
+    aliases: [Third Program Review]
+    note: "Sets the post-2027 cap path, two CCR tiers and a $9.00 minimum reserve, and ends offsets."
+  - name: California Assembly Bill 1207
+    kind: law
+    aliases: [AB 1207]
+    note: "Extended California's program through 2045 in September 2025."
+  - name: California Senate Bill 1018
+    kind: law
+    aliases: [SB 1018]
+    note: "Requires the governor's findings before California links with another program."
+  - name: Washington House Bill 1975
+    kind: law
+    aliases: [HB 1975]
+    note: "Set the price ceiling unit at $80 for 2026 and 2027 and raised the December 2026 auction supply."
+  - name: Washington House Bill 1409
+    kind: law
+    aliases: [HB 1409]
+    note: "Tightened Washington's clean fuel target to 45% below 2017 by 2038."
+  - name: Hawaii Senate Bill 2999
+    kind: law
+    aliases: [SB 2999]
+    note: "Clean fuel standard passed by the legislature in May 2026, signature not confirmed."
+  - name: Pennsylvania Act 45 of 2025
+    kind: law
+    aliases: [Act 45]
+    note: "Removed the RGGI regulation from the Pennsylvania Code."
+  - name: Virginia Clean Economy Act
+    kind: law
+    aliases: [VCEA]
+    note: "Virginia's 2020 law adopting a 100% clean energy standard by 2045."
+  - name: Illinois Climate and Equitable Jobs Act
+    kind: law
+    aliases: [CEJA]
+    note: "Raised Illinois's RPS to 40% by 2030 and capped fossil plant emissions."
+  - name: Consumer and Fuel Retailer Choice Act
+    kind: law
+    aliases: [E15 bill]
+    note: "The summer E15 bill the House passed 218-203 on May 13, 2026."
+  - name: Inflation Reduction Act
+    kind: law
+    aliases: [IRA]
+    note: "Created 45Z and 45V, raised 45Q and added the methane charge."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21]
+    note: "Moved the methane charge to 2034 and set 45Q parity across uses."
+  - name: Carbon Oxide Sequestration Credit
+    kind: law
+    aliases: [Section 45Q, 45Q]
+    note: "Per-ton capture credit worth $85 with wage rules and $180 for direct air capture."
+  - name: Clean Fuel Production Credit
+    kind: law
+    aliases: [Section 45Z, 45Z]
+    note: "The clean fuel credit that replaced the $1 blender's credit in 2025, with a final rule targeted for November 2026."
+  - name: Clean Hydrogen Production Credit
+    kind: law
+    aliases: [Section 45V, 45V]
+    note: "The hydrogen credit whose final rule requires hourly matching from 2030."
+  - name: 2026 and 2027 RFS Rule
+    kind: law
+    aliases: [Set 2 Rule, RFS Set 2]
+    note: "Set 2026 and 2027 volumes, reallocated 70% of past exemptions, and removed eRINs."
+  - name: Endangerment Finding Rescission
+    kind: law
+    aliases: [endangerment rescission]
+    note: "Published at 91 FR 7686 on February 18, 2026, repealing the 2009 findings and all vehicle GHG standards."
+  - name: Carbon Pollution Standards
+    kind: law
+    aliases: [power plant carbon rule]
+    note: "EPA's 2024 section 111 power plant rule, built on CCS and now partly repealed."
+  - name: Partial Repeal of the Carbon Pollution Standards
+    kind: law
+    aliases: [carbon standards partial repeal]
+    note: "Published September 17, 2026 and effective November 16, 2026."
+  - name: Oil and Gas Methane Standards
+    kind: law
+    aliases: [OOOOb, OOOOc, OOOOb/c]
+    note: "EPA's 2024 methane rules, subject to a wide reconsideration proposed October 27, 2026."
+  - name: Mercury and Air Toxics Standards
+    kind: law
+    aliases: [MATS]
+    note: "EPA repealed the 2024 tightening in February 2026, restoring the 2012 filterable PM limit."
+  - name: Good Neighbor Plan
+    kind: law
+    aliases: []
+    note: "The ozone transport rule stayed by the Supreme Court on June 27, 2024."
+  - name: Cross-State Air Pollution Rule
+    kind: law
+    aliases: [CSAPR]
+    note: "The federal trading program for power plant SO2 and NOx."
+  - name: Greenhouse Gas Reporting Program
+    kind: law
+    aliases: [GHGRP]
+    note: "EPA's emissions reporting rule, under reconsideration, with the 2025 reporting deadline moved to March 10, 2027."
+  - name: California-Quebec-Washington Linkage Agreement
+    kind: law
+    aliases: [linkage agreement]
+    note: "Signed June 25, 2026 and not yet in effect."
+  - name: Protecting American Energy From State Overreach
+    kind: law
+    aliases: [state overreach executive order]
+    note: "April 2025 executive order that singles out California's carbon caps."
+  - name: GHG Protocol Scope 2 Guidance
+    kind: law
+    aliases: [Scope 2 Guidance]
+    note: "The 2015 rules that created dual reporting and are now under revision."
+  - name: SBTi Corporate Net-Zero Standard
+    kind: law
+    aliases: [Corporate Net-Zero Standard, CNZS]
+    note: "V2.0 validation starts in Q1 2027 and applies to new submissions from February 1, 2028."
+  - name: Carbon Offsetting and Reduction Scheme for International Aviation
+    kind: law
+    aliases: [CORSIA]
+    note: "The international aviation scheme that appears to drive new demand for high-quality credits."
+  - name: Turkish Climate Law
+    kind: law
+    aliases: [İklim Kanunu, Law No. 7552]
+    note: "The July 2025 law that created Türkiye's ETS and named EPİAŞ as market operator."
+  - name: Massachusetts v. EPA
+    kind: law
+    aliases: []
+    note: "The 2007 Supreme Court case that held greenhouse gases are covered by the Clean Air Act."
+  - name: West Virginia v. EPA
+    kind: law
+    aliases: []
+    note: "The Supreme Court case EPA cites against generation shifting and gas co-firing."
+  - name: Loper Bright Enterprises v. Raimondo
+    kind: law
+    aliases: [Loper Bright]
+    note: "Ended default deference to agencies, and is cited in EPA's endangerment rescission."
+  - name: American Public Health Association v. EPA
+    kind: law
+    aliases: [APHA v. EPA]
+    note: "The consolidated D.C. Circuit challenge to the endangerment rescission, No. 26-1037."
+  - name: Ohio v. EPA
+    kind: law
+    aliases: []
+    note: "The 2024 Supreme Court order that stayed the Good Neighbor Plan."
+  - name: Bowfin KeyCon Holdings v. Pennsylvania Department of Environmental Protection
+    kind: law
+    aliases: [Bowfin KeyCon]
+    note: "The 2023 Commonwealth Court ruling that held Pennsylvania's RGGI rule an unconstitutional tax."
+  - name: Sinclair Wyoming Refining v. EPA
+    kind: law
+    aliases: []
+    note: "The D.C. Circuit case upholding EPA's accounting for future exempted volumes in the RFS formula."
+
+  # Dated events
+  - name: RGGI Auction 73
+    kind: event
+    aliases: []
+    note: "September 9, 2026 sale at a record $37.65, the first RGGI auction over $1 billion."
+  - name: 2026 RGGI Reserve Exhaustion
+    kind: event
+    aliases: []
+    note: "The March 2026 auction used up the 2026 CCR, and the price rose 40% in June."
+  - name: May 2025 California Undersubscribed Auction
+    kind: event
+    aliases: []
+    note: "Sold 43.9 million of 51.1 million current allowances at the $25.87 floor."
+  - name: September 2026 Washington Repricing
+    kind: event
+    aliases: []
+    note: "Auction #15 settled at $39.50, down 39% from June on linkage."
+  - name: August 2026 Small Refinery Exemption Decisions
+    kind: event
+    aliases: []
+    note: "EPA exempted a record 1.76 billion RINs on August 31, 2026, 78% above its projection."
+  - name: Ontario Exit from the Western Climate Initiative
+    kind: event
+    aliases: []
+    note: "The 2018 withdrawal cited as the partner risk in linkage."
+  - name: Pennsylvania RGGI Exit
+    kind: event
+    aliases: []
+    note: "The November 2025 budget deal ended Pennsylvania's RGGI participation effort."
+  - name: Virginia RGGI Return
+    kind: event
+    aliases: []
+    note: "Virginia resumed participation on July 1, 2026 after leaving at the end of 2023."
+  - name: GHG Protocol Scope 2 Public Consultation
+    kind: event
+    aliases: []
+    note: "October 20, 2025 to January 31, 2026, with 70% low or no support for hourly matching."
+  - name: 2026 Midterm Elections
+    kind: event
+    aliases: [2026 midterms]
+    note: "November 3, 2026 vote framed as a referendum on energy affordability."

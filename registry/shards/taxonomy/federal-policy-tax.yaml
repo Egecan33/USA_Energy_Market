@@ -1,0 +1,894 @@
+concepts:
+  # Credit architecture
+  - name: Production Tax Credit
+    aliases: [PTC, PTCs, renewable electricity production credit]
+    definition: "A federal income tax credit paid per kWh of qualifying electricity sold during the first 10 years of a facility's service."
+  - name: Investment Tax Credit
+    aliases: [ITC, ITCs, energy credit]
+    definition: "A one-time federal income tax credit equal to a percentage of a facility's qualified cost when it is placed in service."
+  - name: Technology-Neutral Clean Electricity Credit
+    aliases: [tech-neutral credit, tech-neutral tax credit]
+    definition: "A production or investment credit open to any facility with a greenhouse gas emissions rate of zero or below, rather than to a listed technology."
+  - name: Prevailing Wage and Apprenticeship Requirement
+    aliases: [PWA, prevailing wage and apprenticeship, PWA requirements]
+    definition: "The labor standard a project must meet to earn the full rate of most clean energy credits."
+  - name: Five-Times Credit Multiplier
+    aliases: [5x multiplier, alternative amount]
+    definition: "The statutory step from a base credit to five times that amount when wage and apprenticeship rules are met or an exception applies."
+  - name: Energy Community Bonus
+    aliases: [energy community adder, energy community]
+    definition: "A credit increase for projects in brownfield sites, certain fossil fuel employment areas or communities with closed coal mines or plants."
+  - name: Domestic Content Bonus
+    aliases: [domestic content adder, domestic content]
+    definition: "A credit increase for projects that use US steel and iron and a rising share of US manufactured products."
+  - name: Domestic Content Adjusted Percentage
+    aliases: [adjusted percentage, manufactured products percentage]
+    definition: "The share of manufactured product cost that must be US-made for the domestic content bonus, set by construction start date."
+  - name: Low-Income Communities Bonus Credit
+    aliases: [low-income bonus, low-income adder]
+    definition: "A capacity-limited increase of 10 or 20 points on an investment credit for projects allocated environmental justice capacity."
+  - name: Inflation Adjustment Factor
+    aliases: [IAF, inflation factor]
+    definition: "The ratio of the prior year's GDP implicit price deflator to a statutory base year, used to index credit amounts each year."
+  - name: Reference Price
+    aliases: [wind reference price]
+    definition: "An annual IRS estimate of the market value of electricity, used to test whether the legacy Section 45 credit phases out."
+  - name: Qualified Investment
+    aliases: [eligible basis, ITC basis]
+    definition: "The cost of qualified property placed in service, to which an investment credit percentage applies."
+  - name: Placed-in-Service Date
+    aliases: [placed in service]
+    definition: "The date a facility is ready and available for its intended use, which starts credit periods and tests statutory cut-offs."
+  - name: Depreciable Basis Reduction
+    aliases: [ITC basis reduction, 50 percent basis reduction]
+    definition: "The rule that lowers a property's depreciable basis by half of the investment credit claimed on it."
+  - name: Modified Accelerated Cost Recovery System
+    aliases: [MACRS, 5-year MACRS]
+    definition: "The federal tax depreciation system that assigns assets to recovery classes, including a 5-year class for 45Y and 48E property."
+  - name: Bonus Depreciation
+    aliases: [full expensing, 100% bonus depreciation]
+    definition: "A first-year deduction of the eligible cost of qualifying property, made permanent at 100% by OBBBA."
+  - name: Investment Credit Recapture
+    aliases: [ITC recapture, credit recapture]
+    definition: "The repayment of an investment credit when property is disposed of or stops qualifying during a set period after service."
+  - name: Foreign Entity Payment Recapture
+    aliases: [10-year recapture, 48E recapture]
+    definition: "The 100% recapture of a 48E credit if the taxpayer makes an effective-control payment to a specified foreign entity within 10 years of service."
+  - name: Tax Basis Risk
+    aliases: [ITC basis risk, basis step-up risk]
+    definition: "The risk that the IRS reduces the eligible basis behind an investment credit and claws back the excess from the credit's owner."
+  - name: Nuclear Credit Reduction Amount
+    aliases: [45U reduction amount, gross receipts reduction]
+    definition: "The cut to the 45U credit equal to 16% of a reactor's gross receipts above an indexed 2.5 cents per kWh."
+  - name: Clean Fuel Emissions Factor
+    aliases: [45Z emissions factor]
+    definition: "The fraction, equal to 50 minus a fuel's emissions rate divided by 50, that scales the 45Z credit."
+  - name: Lifecycle Emissions Rate
+    aliases: [lifecycle greenhouse gas emissions rate, carbon intensity score]
+    definition: "A fuel's total greenhouse gas emissions per unit of energy or output from feedstock to use, which sets its 45Z or 45V value."
+  - name: 45ZCF-GREET Model
+    aliases: [45ZCF-GREET, GREET model]
+    definition: "The Department of Energy lifecycle model that taxpayers use to determine emissions rates for the 45Z credit."
+  - name: Carbon Capture Credit Parity
+    aliases: [45Q parity]
+    definition: "The OBBBA rule giving utilization and enhanced oil recovery the same 45Q amount as geologic storage for equipment placed in service after enactment."
+  - name: Integrated Component Rule
+    aliases: [65 percent rule]
+    definition: "The OBBBA rule that lets a component integrated into another count for 45X only if at least 65% of its primary components are of US origin."
+  - name: Applicable Critical Mineral
+    aliases: [45X critical mineral]
+    definition: "A mineral listed in Section 45X whose production earns a credit of 10% of production cost, phasing down from 2031."
+
+  # Construction and timing
+  - name: Beginning of Construction
+    aliases: [begin construction, start of construction, construction start]
+    definition: "The tax test for when a facility's construction starts, which sets its credit eligibility and foreign-entity thresholds."
+  - name: Physical Work Test
+    aliases: [physical work of a significant nature, physical work]
+    definition: "The test that construction has begun when work of a significant nature is performed, judged by its nature and not by amount or cost."
+  - name: Five Percent Safe Harbor
+    aliases: [5% safe harbor, five percent test]
+    definition: "A method of starting construction by paying or incurring 5% of total facility cost, now limited to low output solar for the wind and solar termination."
+  - name: Continuity Safe Harbor
+    aliases: [continuity requirement, four-year safe harbor]
+    definition: "The rule treating construction as continuous if a facility is in service within four calendar years after the year construction began."
+  - name: Low Output Solar Facility
+    aliases: [low output solar]
+    definition: "A solar facility of 1.5 MW AC or less, which keeps the five percent safe harbor under Notice 2025-42."
+  - name: Binding Written Contract
+    aliases: [binding contract]
+    definition: "A contract enforceable under local law that lets off-site manufacturing count toward physical work when it is signed before manufacture begins."
+  - name: Wind and Solar Credit Termination
+    aliases: [wind and solar termination, July 4 deadline]
+    definition: "The OBBBA rule ending 45Y and 48E for wind and solar placed in service after 2027 unless construction began by July 4, 2026."
+  - name: Technology-Neutral Credit Phase-Out
+    aliases: [applicable year, 45Y phase-out]
+    definition: "The schedule paying 100% for construction starts through 2033, 75% in 2034, 50% in 2035 and nothing after for 45Y and 48E."
+  - name: Safe-Harbored Pipeline
+    aliases: [safe-harbored capacity, safe harbored projects]
+    definition: "Wind and solar capacity that met the July 4, 2026 construction test and can still earn credits if finished on time."
+
+  # Foreign-entity overlay
+  - name: Prohibited Foreign Entity
+    aliases: [PFE, foreign entity of concern, foreign entities of concern, FEOC]
+    definition: "A specified foreign entity or foreign-influenced entity, the category barred from most clean energy credits after OBBBA."
+  - name: Specified Foreign Entity
+    aliases: [SFE]
+    definition: "An entity on listed national security rosters or a foreign-controlled entity tied to a covered nation."
+  - name: Foreign-Influenced Entity
+    aliases: [FIE]
+    definition: "An entity with specified foreign entity officer authority, 25% single or 40% aggregate ownership, 15% of debt, or an effective-control payment."
+  - name: Foreign-Controlled Entity
+    aliases: [foreign controlled entity]
+    definition: "A covered nation's government, its citizens or entities organized or based there, or an entity they control."
+  - name: Covered Nation
+    aliases: [covered nations]
+    definition: "A country named in 10 USC 4872(f)(2), the list that anchors the foreign-controlled entity test."
+  - name: Effective Control
+    aliases: [effective control test]
+    definition: "A contractual right of a specified foreign entity over production, output, data, access, operation or licensed technology that makes the payer a foreign-influenced entity."
+  - name: Publicly Traded Entity Exception
+    aliases: [public company carve-out]
+    definition: "The rule switching off foreign-controlled and foreign-influenced ownership, officer and debt tests for regularly traded entities and their 80%-owned subsidiaries."
+  - name: Material Assistance Cost Ratio
+    aliases: [MACR]
+    definition: "The share of a facility's total direct costs of manufactured products that does not come from prohibited foreign entities."
+  - name: Material Assistance Threshold Percentage
+    aliases: [MACR threshold]
+    definition: "The minimum material assistance cost ratio for a credit, set by construction year for facilities and sale year for components."
+  - name: Total Direct Costs
+    aliases: [PFE Total Direct Costs]
+    definition: "The taxpayer's direct costs of all manufactured products in a finished facility, the denominator of the material assistance cost ratio."
+  - name: Material Assistance Safe Harbor
+    aliases: [identification safe harbor, cost percentage safe harbor, certification safe harbor]
+    definition: "An interim Notice 2026-15 method that lets a taxpayer compute the ratio from domestic content tables, assigned percentages or supplier statements."
+  - name: Supplier Certification
+    aliases: [FEOC certification, PFE certification]
+    definition: "A supplier's statement under penalties of perjury on prohibited foreign entity content, kept by the taxpayer for at least six years."
+  - name: Non-PFE Premium
+    aliases: [PFE discount, PFE premium]
+    definition: "The higher price buyers pay for credits with no prohibited foreign entity exposure."
+
+  # Monetization
+  - name: Tax Credit Monetization
+    aliases: [credit monetization]
+    definition: "Turning a tax credit into cash through a transfer, tax equity, preferred equity or elective pay."
+  - name: Tax Credit Transfer
+    aliases: [transferability, credit transfer, transferable tax credit, transferable credit, Section 6418 transfer]
+    definition: "A one-time cash sale of an eligible credit to an unrelated taxpayer under Section 6418."
+  - name: Tax Credit Transfer Price
+    aliases: [transfer price, cents on the dollar]
+    definition: "The cash a buyer pays per dollar of credit, usually 91 to 93 cents for new credits in 2026."
+  - name: Elective Pay
+    aliases: [direct pay, Section 6417]
+    definition: "A payment from the IRS in place of a credit for tax-exempt entities, governments, tribes and co-ops, and for some for-profit taxpayers on three credits."
+  - name: Pre-Filing Registration
+    aliases: [IRS pre-filing registration]
+    definition: "The facility-level IRS registration a taxpayer must complete before electing transfer or elective pay."
+  - name: Tax Equity
+    aliases: [tax equity investment]
+    definition: "Investment in a project partnership by a taxpayer that takes most of the tax benefits in exchange for capital."
+  - name: Hybrid Tax Equity Transfer
+    aliases: [T-flip, hybrid transfer]
+    definition: "A tax equity partnership that sells some of its credits to a third party under Section 6418."
+  - name: Preferred Equity
+    aliases: [pref equity]
+    definition: "Equity with a priority cash return that carries less ownership exposure to foreign-entity rules than tax equity."
+  - name: Tax Credit Bridge Loan
+    aliases: [bridge lending, credit bridge loan]
+    definition: "A short-term loan repaid from the expected proceeds of a credit sale or tax equity funding."
+  - name: Tax Credit Insurance
+    aliases: [tax insurance]
+    definition: "A policy covering loss of a credit from defined tax risks, which generally excludes prohibited foreign entity risk."
+  - name: No-Fault Indemnity
+    aliases: [transfer indemnity]
+    definition: "A seller's promise to repay a credit buyer for specified losses regardless of who caused them."
+  - name: Change-in-Law Clause
+    aliases: [change in law provision]
+    definition: "A transfer contract term that allocates the risk of a later change in tax law between buyer and seller."
+  - name: Production Tax Credit Offer Floor
+    aliases: [PTC offer floor, PTC bid floor]
+    definition: "The negative price at which a PTC plant is indifferent to running, equal to variable cost less the credit grossed up for tax."
+
+  # Trade
+  - name: Antidumping and Countervailing Duty
+    aliases: [AD/CVD, antidumping duty, countervailing duty, antidumping, countervailing duties]
+    definition: "A company- or country-specific duty that offsets dumping margins or foreign subsidies, set by Commerce after a USITC injury finding."
+  - name: Cash Deposit
+    aliases: [AD/CVD cash deposit, duty deposit]
+    definition: "The estimated duty an importer pays at entry while final antidumping or countervailing liability is determined."
+  - name: Adverse Facts Available
+    aliases: [AFA, adverse facts]
+    definition: "A Commerce rule that sets a high rate from unfavorable data when a respondent does not cooperate."
+  - name: Critical Circumstances
+    aliases: [critical circumstances finding]
+    definition: "A trade finding that imports surged, which can apply duties to entries up to 90 days before preliminary measures."
+  - name: Circumvention Inquiry
+    aliases: [anti-circumvention inquiry]
+    definition: "A Commerce review of whether goods finished in a third country evade an existing duty order."
+  - name: Section 232 Tariff
+    aliases: [national security tariff, 232 tariff]
+    definition: "A presidential import measure adopted after Commerce finds that imports threaten national security."
+  - name: Section 301 Tariff
+    aliases: [301 tariff]
+    definition: "A USTR duty on an economy's goods in response to acts, policies or practices found actionable."
+  - name: Section 201 Safeguard
+    aliases: [solar safeguard, Section 201 tariff]
+    definition: "A temporary global import restriction after the USITC finds serious injury, which for solar ended in February 2026."
+  - name: Section 122 Surcharge
+    aliases: [Section 122 tariff]
+    definition: "A temporary import surcharge of up to 150 days, used at 10% from Feb. 24 to July 24, 2026."
+  - name: Minimum Import Price
+    aliases: [MIP, minimum import prices, Section 232 price floor]
+    definition: "A price floor that charges an importer the gap between entered value and a set minimum, or the full minimum without documentation."
+  - name: Entered Value
+    aliases: [customs entered value]
+    definition: "The value declared to Customs on the entry summary, which is the base for ad valorem duties."
+  - name: Importer of Record
+    aliases: [IOR]
+    definition: "The party named at entry that is legally liable to Customs for duties, which a contract can make the developer, contractor or supplier."
+  - name: Onshoring Plan
+    aliases: [Section 232 onshoring plan]
+    definition: "A Commerce-approved commitment to build US production that earns duty-free imports during construction."
+  - name: Tariff Stacking
+    aliases: [duty stacking]
+    definition: "The application of several trade measures to one import, limited where one measure exempts goods covered by another."
+  - name: Covered List
+    aliases: [FCC covered list]
+    definition: "The FCC list of equipment barred from new authorization, extended to foreign-produced inverters in July 2026."
+
+  # Emergency orders
+  - name: Stay-Open Order
+    aliases: [retirement deferral order, retirement-deferral order, 202(c) stay-open order, 202(c) retirement order, DOE emergency order]
+    definition: "A DOE order under Section 202(c) that keeps a unit approved for retirement available to run for up to 90 days at a time."
+  - name: Emergency Order Cost Recovery
+    aliases: [202(c) cost recovery]
+    definition: "The FERC process that sets who reimburses an owner for the net cost of running under a Section 202(c) order."
+  - name: Backup Generation Order
+    aliases: [large load backup generation order]
+    definition: "A short Section 202(c) order letting a grid operator direct data center backup generators to run as a last resort."
+
+  # Permits
+  - name: Federal Permitting Nexus
+    aliases: [federal nexus, federal touch point]
+    definition: "A federal permit, consultation, funding link or crossing that brings a private-land project under federal review."
+  - name: Capacity Density
+    aliases: [capacity density metric]
+    definition: "Interior's metric of nameplate capacity times capacity factor divided by project acres, which disfavors wind and solar."
+  - name: FAA Obstruction Review
+    aliases: [obstruction evaluation, FAA determination]
+    definition: "The FAA review of tall structures, with a Pentagon check, that now gates onshore wind projects."
+  - name: Project Certainty
+    aliases: [permit certainty, permitting certainty]
+    definition: "The BAAJA title that bars agencies from revoking or altering permits and adds remedies for developers."
+  - name: Disparate Treatment Claim
+    aliases: [disparate treatment suit]
+    definition: "A BAAJA cause of action for a pattern of agency bias against a project type, with damages of 50-100% of expected construction costs."
+  - name: Offshore Lease Buyout
+    aliases: [lease buyout, lease refund, offshore lease refund]
+    definition: "A federal payment to refund an offshore wind lease bid, with reinvestment in other energy projects."
+
+  # Federal lending
+  - name: Federal Loan Guarantee
+    aliases: [DOE loan guarantee, DOE loan]
+    definition: "A DOE guarantee of a project loan, up to 100% for Federal Financing Bank direct loans or up to 90% for partial guarantees."
+  - name: Conditional Commitment
+    aliases: [DOE conditional commitment]
+    definition: "A DOE offer of a loan subject to technical, legal, environmental and financial conditions before financial close."
+  - name: Credit Subsidy
+    aliases: [credit subsidy cost]
+    definition: "The budgeted present value of expected federal loan losses, which limits how much lending an appropriation can support."
+  - name: Energy Dominance Financing Program
+    aliases: [Section 1706, Energy Infrastructure Reinvestment]
+    definition: "The DOE Title XVII authority, with no innovation or emissions test, that can support up to $250B of loans through Sept. 30, 2028."
+
+# The bare acronym EDF is left out of both the DOE lending entries and Environmental Defense Fund here,
+# because this pillar's sources use it for both. The natural-gas shard already maps EDF to the fund.
+# ITC is left out of the US International Trade Commission for the same reason: it means Investment Tax Credit.
+# ESA is left out of the Endangered Species Act: the demand-load shard uses it for Electric Service Agreement.
+entities:
+  # Agencies
+  - name: US Department of the Treasury
+    kind: agency
+    aliases: [Treasury, Treasury Department]
+    note: "Writes tax credit and foreign-entity guidance with the IRS."
+  - name: Internal Revenue Service
+    kind: agency
+    aliases: [IRS]
+    note: "Administers credits, registers transfers and audits foreign-entity compliance."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy, Energy Department]
+    note: "Issues Section 202(c) orders and runs federal energy lending."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [Loan Programs Office, LPO, DOE lending office]
+    note: "DOE's renamed lender, with more than $289B of authority as of Jan. 2026."
+  - name: Federal Financing Bank
+    kind: agency
+    aliases: [FFB]
+    note: "Funds DOE direct loans to utilities and other borrowers."
+  - name: US Department of the Interior
+    kind: agency
+    aliases: [Interior Department, Department of the Interior]
+    note: "Controls federal lands and offshore leasing, and led the 2025 review restrictions on wind and solar."
+  - name: Bureau of Ocean Energy Management
+    kind: agency
+    aliases: [BOEM]
+    note: "Issues offshore wind leases and project approvals."
+  - name: US Army Corps of Engineers
+    kind: agency
+    aliases: [Army Corps, Corps of Engineers]
+    note: "Issues Clean Water Act 404 permits, a federal touch point for private-land projects."
+  - name: US Department of Commerce
+    kind: agency
+    aliases: [Commerce Department, Department of Commerce]
+    note: "Sets AD/CVD rates and runs Section 232 investigations."
+  - name: Bureau of Industry and Security
+    kind: agency
+    aliases: [BIS]
+    note: "Runs Section 232 inquiries and the polysilicon anti-stockpiling rule."
+  - name: US International Trade Commission
+    kind: agency
+    aliases: [USITC]
+    note: "Decides injury in AD/CVD cases, as it did for Solar IV in Oct. 2026."
+  - name: Office of the US Trade Representative
+    kind: agency
+    aliases: [USTR]
+    note: "Runs Section 301 actions, including the July 2026 forced-labor duties."
+  - name: US Customs and Border Protection
+    kind: agency
+    aliases: [CBP]
+    note: "Collects duties, enforces minimum import prices and detains goods on forced-labor grounds."
+  - name: Federal Communications Commission
+    kind: agency
+    aliases: [FCC]
+    note: "Added foreign-produced inverters to its covered list in July 2026."
+  - name: US Department of Defense
+    kind: agency
+    aliases: [Pentagon, Department of War]
+    note: "Clears tall structures with the FAA, which gates onshore wind."
+  - name: Federal Aviation Administration
+    kind: agency
+    aliases: [FAA]
+    note: "Runs obstruction reviews for wind turbines."
+  - name: US Environmental Protection Agency
+    kind: agency
+    aliases: [EPA]
+    note: "Ended Solar for All and is repealing power plant carbon rules."
+  - name: Council on Environmental Quality
+    kind: agency
+    aliases: [CEQ]
+    note: "Removed its NEPA regulations effective Jan. 8, 2026."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Decides who pays for Section 202(c) orders."
+  - name: Joint Committee on Taxation
+    kind: agency
+    aliases: [JCT]
+    note: "Congress's scorer of tax legislation, including OBBBA's energy provisions."
+  - name: Congressional Budget Office
+    kind: agency
+    aliases: [CBO]
+    note: "Scores the budget effects of legislation."
+  - name: Congressional Research Service
+    kind: agency
+    aliases: [CRS]
+    note: "Publishes the neutral summaries that report JCT's energy credit scores by provision."
+
+  # Laws, orders and cases
+  - name: Inflation Reduction Act
+    kind: law
+    aliases: [IRA]
+    note: "The 2022 law that created 45Y, 48E, 45X and transferability."
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21, Big Beautiful Bill]
+    note: "The July 4, 2025 budget law that ended credits for later wind and solar and added foreign-entity tests."
+  - name: Clean Electricity Production Credit
+    kind: law
+    aliases: [Section 45Y, "45Y"]
+    note: "The technology-neutral PTC, 3.1 cents per kWh for 2026 with wage rules."
+  - name: Clean Electricity Investment Credit
+    kind: law
+    aliases: [Section 48E, "48E"]
+    note: "The technology-neutral ITC, and the main credit for storage."
+  - name: Advanced Manufacturing Production Credit
+    kind: law
+    aliases: [Section 45X, "45X"]
+    note: "Pays factories per unit made and sold, phasing down from 2030."
+  - name: Zero-Emission Nuclear Power Production Credit
+    kind: law
+    aliases: [Section 45U, "45U", nuclear production tax credit]
+    note: "A revenue-tested credit for existing reactors through 2032."
+  - name: Carbon Oxide Sequestration Credit
+    kind: law
+    aliases: [Section 45Q, "45Q"]
+    note: "Pays per ton of captured carbon, and OBBBA gave it parity across uses."
+  - name: Clean Hydrogen Production Credit
+    kind: law
+    aliases: [Section 45V, "45V"]
+    note: "Available only for construction starting before 2028 after OBBBA."
+  - name: Clean Fuel Production Credit
+    kind: law
+    aliases: [Section 45Z, "45Z"]
+    note: "Pays by carbon intensity through 2029."
+  - name: Internal Revenue Code Section 25D
+    kind: law
+    aliases: [Section 25D, "25D", Residential Clean Energy Credit]
+    note: "Ended for spending after 2025, cutting residential solar demand."
+  - name: Qualifying Advanced Energy Project Credit
+    kind: law
+    aliases: [Section 48C, "48C"]
+    note: "A $10B allocated manufacturing credit, fully awarded by Jan. 2025."
+  - name: Federal Power Act Section 202(c)
+    kind: law
+    aliases: [FPA 202(c), section 202(c), "202(c)"]
+    note: "The emergency authority DOE uses to keep retiring plants available."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "The Senate permitting bill with a cloture vote set for Nov. 9, 2026."
+  - name: SPEED Act
+    kind: law
+    aliases: [H.R. 4776]
+    note: "The NEPA reform bill the House passed 221-196 in Dec. 2025."
+  - name: National Environmental Policy Act
+    kind: law
+    aliases: [NEPA]
+    note: "The federal environmental review statute behind most permit timelines."
+  - name: Endangered Species Act
+    kind: law
+    aliases: [ESA consultation]
+    note: "A consultation trigger for wind and solar on private land."
+  - name: Clean Water Act
+    kind: law
+    aliases: [CWA]
+    note: "Section 404 permits are a federal touch point for energy projects."
+  - name: National Historic Preservation Act
+    kind: law
+    aliases: [NHPA]
+    note: "Section 106 review is a federal touch point, and BAAJA would change it."
+  - name: Outer Continental Shelf Lands Act
+    kind: law
+    aliases: [OCSLA]
+    note: "Governs offshore leasing, and states say buyouts skipped its consultation."
+  - name: Section 232 of the Trade Expansion Act
+    kind: law
+    aliases: [Section 232]
+    note: "The national security statute behind the polysilicon floors and metals duties."
+  - name: Section 301 of the Trade Act
+    kind: law
+    aliases: [Section 301]
+    note: "The authority behind legacy China duties and the July 2026 forced-labor duties."
+  - name: International Emergency Economic Powers Act
+    kind: law
+    aliases: [IEEPA]
+    note: "No longer a tariff authority after Learning Resources, but the basis for EO 14421."
+  - name: Uyghur Forced Labor Prevention Act
+    kind: law
+    aliases: [UFLPA]
+    note: "Bars goods made with forced labor and feeds the specified foreign entity lists."
+  - name: Michigan v. Department of Energy
+    kind: law
+    aliases: [Michigan v. DOE]
+    note: "The D.C. Circuit ruling of Sept. 11, 2026 that vacated the first Campbell order."
+  - name: Learning Resources v. Trump
+    kind: law
+    aliases: [Learning Resources]
+    note: "The Feb. 20, 2026 Supreme Court ruling that IEEPA does not authorize tariffs."
+  - name: Loper Bright Enterprises v. Raimondo
+    kind: law
+    aliases: [Loper Bright]
+    note: "Ended Chevron deference, so courts read agency authority independently."
+  - name: Seven County Infrastructure Coalition v. Eagle County
+    kind: law
+    aliases: [Seven County]
+    note: "The May 29, 2025 ruling that gave agencies substantial NEPA deference."
+  - name: RENEW Northeast v. Department of the Interior
+    kind: law
+    aliases: [RENEW Northeast]
+    note: "The Apr. 21, 2026 injunction against five agency actions, now on appeal."
+  - name: New York v. Trump
+    kind: law
+    aliases: [Wind Memo case]
+    note: "Judge Saris's Dec. 2025 ruling on the Wind Memo, on appeal to the First Circuit."
+  - name: IRS Notice 2025-42
+    kind: law
+    aliases: [Notice 2025-42]
+    note: "Defines beginning of construction for wind and solar after OBBBA."
+  - name: IRS Notice 2026-15
+    kind: law
+    aliases: [Notice 2026-15]
+    note: "The 95-page interim guidance on material assistance."
+  - name: IRS Notice 2026-50
+    kind: law
+    aliases: [Notice 2026-50]
+    note: "Extended the 45Q certification safe harbor to EOR and recapture."
+  - name: IRS Notice 2026-53
+    kind: law
+    aliases: [Notice 2026-53]
+    note: "Sets 45Z manure rates and the 2026 emissions rate table."
+  - name: 2026-2027 Priority Guidance Plan
+    kind: law
+    aliases: [Priority Guidance Plan, PGP]
+    note: "Treasury's Sept. 29, 2026 list, with foreign-entity guidance as item 40 and no date."
+  - name: Executive Order 14154
+    kind: law
+    aliases: [EO 14154, Unleashing American Energy]
+    note: "The Jan. 2025 order that set the administration's energy agenda."
+  - name: Executive Order 14156
+    kind: law
+    aliases: [EO 14156, national energy emergency]
+    note: "Declared a national energy emergency in Jan. 2025."
+  - name: Executive Order 14262
+    kind: law
+    aliases: [EO 14262]
+    note: "Directed the DOE grid methodology that supports its emergency orders."
+  - name: Executive Order 14315
+    kind: law
+    aliases: [EO 14315]
+    note: "Pressed Treasury for tighter wind and solar construction rules in July 2025."
+  - name: Executive Order 14421
+    kind: law
+    aliases: [EO 14421]
+    note: "Targets foreign bulk-power equipment, with DOE rules due about Dec. 24, 2026."
+  - name: Proclamation 11052
+    kind: law
+    aliases: [polysilicon proclamation]
+    note: "Sets Section 232 minimum import prices and a 15% duty from Dec. 4, 2026."
+  - name: Proclamation 11074
+    kind: law
+    aliases: [wind proclamation]
+    note: "Found wind imports a security threat and ordered negotiations, with no new duty."
+  - name: Wind Memorandum
+    kind: law
+    aliases: [Wind Memo]
+    note: "The Jan. 20, 2025 presidential memo that suspended new wind approvals."
+  - name: Secretarial Order 3438
+    kind: law
+    aliases: [SO 3438]
+    note: "An Interior order among the 2025 wind and solar restrictions."
+
+  # Companies
+  - name: First Solar
+    kind: company
+    aliases: []
+    note: "The largest US module maker and a lead Solar IV petitioner."
+  - name: Hanwha Qcells
+    kind: company
+    aliases: [Qcells]
+    note: "A lead Solar IV petitioner."
+  - name: Mission Solar Energy
+    kind: company
+    aliases: [Mission Solar]
+    note: "A lead Solar IV petitioner."
+  - name: SEG Solar
+    kind: company
+    aliases: [SEG]
+    note: "A US module maker that says it is profitable with or without 45X."
+  - name: Fluence Energy
+    kind: company
+    aliases: [Fluence]
+    note: "A storage integrator building FEOC-compliant battery supply."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Owns Eddystone and holds a conditional DOE loan of up to $5B for uprates."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "Holds a conditional DOE loan of up to $4.2B for nuclear uprates."
+  - name: Southern Company
+    kind: company
+    aliases: [Southern Co]
+    note: "Its subsidiaries took a $26.5B DOE loan package in Feb. 2026."
+  - name: Alliant Energy
+    kind: company
+    aliases: [Alliant]
+    note: "Closed a $5.1B DOE loan on Oct. 28, 2026."
+  - name: American Electric Power
+    kind: company
+    aliases: [AEP]
+    note: "Took DOE transmission loans of $1.6B and, for AEP Texas, up to $3.26B."
+  - name: Consumers Energy
+    kind: company
+    aliases: [Consumers, CMS Energy]
+    note: "Runs J.H. Campbell under DOE orders, and parent CMS discloses its $303M net cost."
+  - name: Northern Indiana Public Service Company
+    kind: company
+    aliases: [NIPSCO]
+    note: "Owns Schahfer 17 and 18, kept open by DOE order."
+  - name: CenterPoint Energy
+    kind: company
+    aliases: [CenterPoint]
+    note: "Owns Culley 2 and asked DOE not to renew its order."
+  - name: TransAlta
+    kind: company
+    aliases: [TransAlta Corp]
+    note: "Owns Centralia, and FERC rejected its first cost-recovery plan on Oct. 1, 2026."
+  - name: Tri-State Generation and Transmission Association
+    kind: company
+    aliases: [Tri-State]
+    note: "Lead operator of Craig 1 under DOE order."
+  - name: Pattern Energy
+    kind: company
+    aliases: [Pattern]
+    note: "A large wind and solar developer whose CEO argues the credits matter less than assumed."
+  - name: Cypress Creek Renewables
+    kind: company
+    aliases: [Cypress Creek]
+    note: "A solar developer whose CEO estimates large PPA increases without credits."
+  - name: Rabobank
+    kind: company
+    aliases: []
+    note: "A project finance lender whose estimate is that PPAs must rise 30% to 50%."
+  - name: Crux
+    kind: company
+    aliases: [Crux Climate]
+    note: "The transfer marketplace that publishes most tax credit pricing data."
+  - name: Invenergy
+    kind: company
+    aliases: [Invenergy LLC]
+    note: "Took offshore lease refunds of $653M and $111M."
+  - name: Bluepoint Wind
+    kind: company
+    aliases: [Bluepoint]
+    note: "Its $765M bid from the 2022 record auction is being refunded."
+  - name: Ørsted
+    kind: company
+    aliases: [Orsted]
+    note: "Developer of Revolution Wind, whose approval the government asked a court to remand."
+  - name: Westinghouse Electric Company
+    kind: company
+    aliases: [Westinghouse]
+    note: "Holds a conditional $17.5B DOE guarantee for AP1000 components."
+  - name: Lazard
+    kind: company
+    aliases: []
+    note: "Publishes the annual LCOE+ comparison used on both sides of the credit debate."
+  - name: LevelTen Energy
+    kind: company
+    aliases: [LevelTen]
+    note: "Publishes the quarterly PPA offer price index."
+  - name: Wood Mackenzie
+    kind: company
+    aliases: [WoodMac]
+    note: "Co-publishes US solar forecasts with SEIA and tracks turbine orders."
+  - name: Rhodium Group
+    kind: company
+    aliases: [Rhodium]
+    note: "Publishes the Clean Investment Monitor."
+  - name: Norton Rose Fulbright
+    kind: company
+    aliases: [NRF]
+    note: "A law firm whose Project Finance NewsWire is a leading practitioner source."
+
+  # Organizations
+  - name: Solar Energy Industries Association
+    kind: organization
+    aliases: [SEIA]
+    note: "The solar trade group, which co-publishes the Solar Market Insight report."
+  - name: American Clean Power Association
+    kind: organization
+    aliases: [ACP, American Clean Power]
+    note: "The wind and solar trade group, which disputes White House claims on wind clearances."
+  - name: Advanced Energy United
+    kind: organization
+    aliases: [AEU]
+    note: "A clean energy trade group that urged passage of BAAJA."
+  - name: American Council on Renewable Energy
+    kind: organization
+    aliases: [ACORE]
+    note: "A renewable trade group that supports BAAJA."
+  - name: Alliance for American Solar Manufacturing and Trade
+    kind: organization
+    aliases: []
+    note: "The petitioner coalition behind the Solar IV case."
+  - name: Sierra Club
+    kind: organization
+    aliases: []
+    note: "Runs the running cost tally of Section 202(c) orders."
+  - name: Earthjustice
+    kind: organization
+    aliases: []
+    note: "Litigates against Section 202(c) orders."
+  - name: Environmental Defense Fund
+    kind: organization
+    aliases: []
+    note: "Estimates the customer and health costs of coal orders."
+  - name: Southern Environmental Law Center
+    kind: organization
+    aliases: [SELC]
+    note: "Warns that BAAJA's full-capacity language could block pollution rules."
+  - name: Bipartisan Policy Center
+    kind: organization
+    aliases: [BPC]
+    note: "Reported the Nov. 9 BAAJA cloture date."
+  - name: America's Power
+    kind: organization
+    aliases: []
+    note: "The coal fleet trade group that defends Section 202(c) orders."
+  - name: Center for Public Enterprise
+    kind: organization
+    aliases: []
+    note: "Says BAAJA lacks a forcing function on interregional transmission."
+  - name: Center for Climate and Energy Solutions
+    kind: organization
+    aliases: [C2ES]
+    note: "Commissioned modeling of BAAJA's cost savings."
+  - name: Energy Institute at Haas
+    kind: organization
+    aliases: [Haas]
+    note: "Publishes research finding soybean biodiesel worse for the climate after land use effects."
+
+  # People
+  - name: Donald Trump
+    kind: person
+    aliases: [President Trump]
+    note: "Signs the proclamations and executive orders that drive this pillar."
+  - name: Chris Wright
+    kind: person
+    aliases: [Secretary Wright]
+    note: "Energy Secretary who signs Section 202(c) orders."
+  - name: Scott Bessent
+    kind: person
+    aliases: [Secretary Bessent]
+    note: "Treasury Secretary as of mid-2026."
+  - name: Howard Lutnick
+    kind: person
+    aliases: [Secretary Lutnick]
+    note: "Commerce Secretary as of mid-2026, who makes Section 232 findings."
+  - name: Jamieson Greer
+    kind: person
+    aliases: []
+    note: "US Trade Representative as of Mar. 2026."
+  - name: Doug Burgum
+    kind: person
+    aliases: [Secretary Burgum]
+    note: "Interior Secretary as of Mar. 2026."
+  - name: Lee Zeldin
+    kind: person
+    aliases: [Zeldin]
+    note: "EPA Administrator who signed the partial carbon standards repeal."
+  - name: Frank Bisignano
+    kind: person
+    aliases: []
+    note: "IRS chief executive who co-signed the Sept. 2026 guidance plan."
+  - name: Kevin Salinger
+    kind: person
+    aliases: [Kevin M. Salinger]
+    note: "Acting tax policy chief and acting IRS chief counsel as of Sept. 2026."
+  - name: John Podesta
+    kind: person
+    aliases: []
+    note: "Former White House climate adviser who calls BAAJA's certainty title a loaded Howitzer."
+  - name: Sheldon Whitehouse
+    kind: person
+    aliases: [Sen. Whitehouse]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Shelley Moore Capito
+    kind: person
+    aliases: [Sen. Capito]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Mike Lee
+    kind: person
+    aliases: [Sen. Lee]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Martin Heinrich
+    kind: person
+    aliases: [Sen. Heinrich]
+    note: "Senate co-sponsor of BAAJA."
+  - name: Dana Nessel
+    kind: person
+    aliases: []
+    note: "Michigan attorney general who challenges each Campbell order."
+  - name: Hunter Armistead
+    kind: person
+    aliases: []
+    note: "Pattern Energy CEO who argues financing complexity inflates WACC."
+  - name: Greg Hutton
+    kind: person
+    aliases: []
+    note: "Rabobank's head of Americas project finance."
+  - name: Kevin Smith
+    kind: person
+    aliases: []
+    note: "Cypress Creek Renewables CEO."
+  - name: Declan Flanagan
+    kind: person
+    aliases: []
+    note: "Bluestar Energy Capital CEO, who calls the manufacturing build-out transient."
+  - name: Cassidy DeLine
+    kind: person
+    aliases: []
+    note: "Linea Energy CEO, who calls FEOC uncertain but navigable."
+  - name: Mark Widmar
+    kind: person
+    aliases: []
+    note: "First Solar CEO."
+  - name: Royce Lamberth
+    kind: person
+    aliases: [Judge Lamberth]
+    note: "The judge handling Revolution Wind's stop-work and remand fights."
+  - name: Patti Saris
+    kind: person
+    aliases: [Judge Saris]
+    note: "The judge who ruled on the Wind Memo in New York v. Trump."
+
+  # Markets and benchmarks
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Home of the Eddystone order and a regionwide framework for allocating 202(c) costs."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "Home of Campbell, Schahfer and Culley."
+  - name: Southwest Power Pool
+    kind: market
+    aliases: [SPP]
+    note: "Directed to dispatch Craig 1 under DOE's order."
+  - name: LevelTen PPA Price Index
+    kind: market
+    aliases: [LevelTen index, LevelTen P25]
+    note: "The quarterly P25 PPA offer benchmark, $64.23/MWh for solar in Q3 2026."
+
+  # Events
+  - name: July 4, 2026 Construction Deadline
+    kind: event
+    aliases: [July 4 construction deadline]
+    note: "The last day for wind and solar to begin construction and escape the end-2027 cut-off."
+  - name: December 2025 Offshore Wind Pause
+    kind: event
+    aliases: [Dec. 22 offshore pause, offshore wind lease pause]
+    note: "Interior paused five offshore leases citing radar, and courts enjoined all five."
+  - name: Revolution Wind Permit Remand
+    kind: event
+    aliases: [Revolution Wind]
+    note: "The government asked a court on Oct. 9, 2026 to send back the approval of an operating offshore wind farm."
+  - name: Solar IV Trade Case
+    kind: event
+    aliases: [Solar IV, Solar 4]
+    note: "The AD/CVD case on India, Indonesia and Laos, with USITC injury found in Oct. 2026."
+  - name: Solar for All Termination
+    kind: event
+    aliases: [Solar for All]
+    note: "EPA ended the $7B program in Aug. 2025, and a court ruled that unlawful in Sept. 2026."
+  - name: J.H. Campbell Emergency Orders
+    kind: event
+    aliases: [Campbell order, Campbell plant]
+    note: "Six DOE orders since May 2025, with the latest running through Nov. 14, 2026."
+  - name: Eddystone Emergency Orders
+    kind: event
+    aliases: [Eddystone order]
+    note: "DOE orders on a Pennsylvania gas and oil plant, with the latest running through Nov. 20, 2026."
+  - name: Stanton Emergency Orders
+    kind: event
+    aliases: [Stanton order]
+    note: "DOE orders on Stanton 1 in Florida, with the latest running through Nov. 30, 2026."
+  - name: Centralia Emergency Orders
+    kind: event
+    aliases: [Centralia order]
+    note: "DOE orders on a Washington coal unit that produced nothing through July 2026."
+  - name: Schahfer Emergency Orders
+    kind: event
+    aliases: [Schahfer order]
+    note: "DOE orders on Indiana units offline for repairs since Feb. 2026."
+  - name: Culley Emergency Orders
+    kind: event
+    aliases: [Culley order]
+    note: "DOE orders on Culley 2, whose owner asked not to be renewed."
+  - name: Craig Emergency Orders
+    kind: event
+    aliases: [Craig order]
+    note: "DOE orders on Craig 1 in Colorado, opposed by two co-owners."
+  - name: Winter Storm Fern
+    kind: event
+    aliases: [Fern]
+    note: "The January 2026 cold event that DOE and supporters cite for Section 202(c)."
+  - name: Vogtle Units 3 and 4 Completion
+    kind: event
+    aliases: [Vogtle 3 and 4]
+    note: "Finished in April 2024 with $12B of DOE financing."

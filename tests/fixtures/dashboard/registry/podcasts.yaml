@@ -1,0 +1,21 @@
+shows:
+  - id: gridtalk
+    name: Grid Talk
+    hosts: [Ada Example]
+    rss: https://example.com/gridtalk.xml
+    website: https://example.com/gridtalk
+    tier: core
+    access: open
+    pillars: [wholesale-design]
+    focus: Market design interviews.
+    perspective: Independent host.
+  - id: quiet-show
+    name: Quiet Show
+    hosts: []
+    rss: null
+    website: "javascript:alert(1)"
+    tier: watch
+    access: spotify-exclusive
+    pillars: [generation]
+    focus: A show with no open feed.
+    perspective: Unknown.

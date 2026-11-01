@@ -1,0 +1,920 @@
+# Taxonomy shard for the project-finance-development pillar: Project Finance and Development.
+# Canonical naming authority for this pillar, for merging into registry/taxonomy.yaml.
+# Facts in `note` fields were current on 2026-11-01. no_autolink keeps a short alias out of prose
+# matching where it has another common meaning in this vault. Shared terms reuse the names and
+# aliases of the shards that defined them first (generation, federal-policy-tax, trading-risk and
+# others), so they merge without conflict. Ambiguous short forms are left out on purpose: "EV"
+# collides with electric vehicles and "ESA" with the Endangered Species Act. "Merchant exposure"
+# stays with Merchant Storage, "EQT" stays with EQT Corporation, and "Contingency Reserve" stays
+# with the grid operating reserve, so this shard uses Construction Contingency instead.
+
+concepts:
+  # Structure and vehicles
+  - name: Project Finance
+    aliases: [non-recourse project finance, limited-recourse finance]
+    definition: "Lending against one asset's contracted cash flows through a separate company, with little or no recourse to the sponsor."
+  - name: Special Purpose Vehicle
+    aliases: [SPV, project company]
+    definition: "A company formed to own a single project, so that its debt, contracts and risks stay separate from the sponsor."
+  - name: Non-Recourse Debt
+    aliases: [non-recourse loan, non-recourse financing]
+    definition: "A loan repaid only from the financed project's cash flows and collateral, with no claim on the sponsor's other assets."
+  - name: Capital Stack
+    aliases: [financing stack]
+    definition: "The ordered mix of debt, tax capital and equity that funds a project, ranked by who is paid first."
+  - name: Sponsor Equity
+    aliases: [cash equity, sponsor cash equity]
+    definition: "The cash the project owner invests after debt and tax capital are sized, which takes the residual risk."
+  - name: Holding Company Debt
+    aliases: [holdco debt, holdco loan, back-leverage]
+    definition: "A loan to a parent of the project companies, repaid from distributions and structurally junior to project-level debt."
+  - name: Mini-Perm Loan
+    aliases: [mini-perm]
+    definition: "A loan covering construction plus a few operating years, which must be refinanced before a large balloon comes due."
+  - name: Construction Loan
+    aliases: [construction debt, construction financing]
+    definition: "A floating-rate loan drawn as a project is built and repaid or converted to term debt at commercial operation."
+  - name: Term Loan
+    aliases: [term debt, permanent debt]
+    definition: "Long-dated project debt, sized on coverage of cash flow and priced off a long swap rate plus a spread."
+  - name: Pre-NTP Loan
+    aliases: [pre-NTP facility, pre-notice-to-proceed loan, development loan]
+    definition: "A loan that funds late-stage development, equipment deposits or safe-harbor spending before a project reaches notice to proceed."
+  - name: Borrowing-Base Facility
+    aliases: [borrowing-base loan]
+    definition: "A revolving loan against a pool of development and operating assets, with advances set as a share of assessed value."
+  - name: Notice to Proceed
+    aliases: [NTP]
+    definition: "The instruction that releases a contractor to start full construction and usually marks the point where construction debt can fund."
+  - name: Financial Close
+    aliases: [financial closing]
+    definition: "The point at which financing documents are signed and the conditions to first funding are met."
+  - name: Commercial Operation Date
+    aliases: [COD, commercial operation]
+    definition: "The date a project is accepted as complete and its offtake and term financing begin."
+  - name: Ready-to-Build Project
+    aliases: [RTB project, ready-to-build]
+    definition: "A project with site, permits, interconnection and offtake far enough advanced to start construction once funded."
+  - name: Development Pipeline
+    aliases: [project pipeline]
+    definition: "A developer's portfolio of unbuilt projects at various stages, whose value depends heavily on its probability of reaching construction."
+  - name: Development Capital
+    aliases: [risk capital, early-stage development capital]
+    definition: "Equity spent on site, queue and permitting work before a project can support any debt."
+  - name: Developer Fee
+    aliases: [development fee, developer profit]
+    definition: "The return paid to the party that creates a project, which affects eligible basis and was central to Alta Wind."
+  - name: Asset Recycling
+    aliases: [capital recycling]
+    definition: "Selling operating assets at low yields and reinvesting the proceeds in new development at higher returns."
+  - name: Continuation Vehicle
+    aliases: [continuation fund]
+    definition: "A new fund that buys assets from an older fund run by the same manager, giving investors liquidity without a third-party sale."
+  - name: Take-Private
+    aliases: [take-private deal, utility take-private]
+    definition: "The purchase of all of a listed company's shares by infrastructure or private capital, which removes it from public markets."
+  - name: Powered Land
+    aliases: [powered-land site, powered site]
+    definition: "A site marketed to data centers with a credible power supply plan, valued for time to power rather than for the land."
+  - name: Yieldco
+    aliases: [yield company]
+    definition: "A listed company that holds contracted operating assets and pays out most of their cash flow to shareholders."
+
+  # Debt sizing and pricing
+  - name: Cash Flow Available for Debt Service
+    aliases: [CFADS]
+    definition: "Project revenue less operating costs and reserve movements, in USD per period, which is the cash available to pay lenders."
+  - name: Debt Service Coverage Ratio
+    aliases: [DSCR, coverage ratio]
+    definition: "Cash flow available for debt service divided by scheduled principal and interest in the same period."
+  - name: Loan Life Coverage Ratio
+    aliases: [LLCR]
+    definition: "The present value of cash flow available for debt service over the loan's life divided by the debt outstanding."
+  - name: Debt Sculpting
+    aliases: [sculpted amortization, sculpted debt]
+    definition: "Setting each period's debt service equal to that period's cash flow divided by a fixed coverage ratio."
+  - name: Cash Sweep
+    aliases: [100% cash sweep]
+    definition: "A loan term that directs a set share of excess cash to prepay debt rather than to equity distributions."
+  - name: P50 Output
+    aliases: [P50]
+    definition: "The annual generation estimate with a 50% probability of being exceeded, used as the central case for sizing debt."
+  - name: P90 Output
+    aliases: [P90]
+    definition: "The annual generation estimate with a 90% probability of being exceeded, used as a downside test by lenders."
+  - name: Advance Rate
+    aliases: [loan advance rate]
+    definition: "The share of a cost, a value or an expected payment that a lender will lend against."
+  - name: Debt Service Reserve Account
+    aliases: [DSRA]
+    definition: "Cash or a letter of credit held to cover a set number of months of debt service if project cash flow falls short."
+  - name: Interest Rate Swap
+    aliases: [swap rate, 20-year swap]
+    definition: "A contract exchanging floating for fixed interest, which sets the base rate on long-dated project debt."
+  - name: Deal-Contingent Hedge
+    aliases: [deal-contingent swap]
+    definition: "An interest rate hedge that takes effect only if the related transaction closes, which protects a price between signing and close."
+  - name: Swaption
+    aliases: [interest rate swaption]
+    definition: "An option to enter an interest rate swap at a set rate, used to cap rate risk before financial close."
+  - name: Hung Underwriting
+    aliases: [hung loan, hung deal]
+    definition: "A loan an arranger committed to but cannot sell to the market at the intended price, leaving it on the arranger's balance sheet."
+  - name: Final Hold
+    aliases: [hold size, final hold size]
+    definition: "The amount of a loan a lender keeps after syndication, which sets the minimum deal size it will work on."
+  - name: Merchant Exposure Cap
+    aliases: [merchant cap, merchant revenue cap]
+    definition: "The largest share of project cash flow a lender will finance without a contract, about 25-40% in 2026."
+  - name: Private Credit
+    aliases: [non-bank lending, direct lending]
+    definition: "Loans made by funds and insurers rather than banks, usually at a higher price and with faster execution."
+  - name: Levered Internal Rate of Return
+    aliases: [levered IRR, equity IRR]
+    definition: "The discount rate that sets the present value of equity cash flows after debt service to zero."
+  - name: Unlevered Internal Rate of Return
+    aliases: [unlevered IRR, project IRR]
+    definition: "The discount rate that sets the present value of a project's cash flows before financing to zero."
+  - name: Weighted Average Cost of Capital
+    aliases: [WACC]
+    definition: "The blended after-tax return required by a project's debt and equity providers, weighted by their shares of financing."
+  - name: Levelized Cost of Energy
+    aliases: [LCOE, levelized cost of electricity]
+    definition: "The constant $/MWh price that recovers a plant's capital, fixed and variable costs over its life at a stated capacity factor and discount rate."
+  - name: Enterprise Value
+    aliases: [total enterprise value]
+    definition: "The value of a company's equity plus its net debt, which overstates the cash a buyer actually invests."
+
+  # Tax credit monetization
+  - name: Investment Tax Credit
+    aliases: [ITC, ITCs, energy credit]
+    definition: "A federal income tax credit equal to a percentage of a project's eligible basis, claimed when it is placed in service."
+  - name: Production Tax Credit
+    aliases: [PTC, PTCs, renewable electricity production credit]
+    definition: "A federal income tax credit paid per kWh generated and sold for ten years, set at 3.1 cents for 2026 with wage compliance."
+  - name: Tax Credit Transfer
+    aliases: [transferability, credit transfer, transferable tax credit, transferable credit, Section 6418 transfer]
+    definition: "A one-time cash sale of a federal energy tax credit to an unrelated taxpayer under Section 6418."
+  - name: Tax Equity
+    aliases: [tax equity investment]
+    definition: "Capital from an investor that takes a project's tax benefits as a large part of its return."
+  - name: Partnership Flip
+    aliases: [flip partnership, tax equity flip, yield-based flip]
+    definition: "A partnership that gives a tax investor most credits and losses until a target return is reached, then flips most of the economics to the sponsor."
+  - name: Hybrid Tax Equity Transfer
+    aliases: [T-flip, hybrid transfer]
+    definition: "A tax equity partnership that also sells most of its credits to third parties under Section 6418, so the investor provides less tax capacity."
+  - name: Preferred Equity
+    aliases: [pref equity]
+    definition: "Equity with a priority cash return, often in a partnership that sells all its credits to third parties."
+  - name: Sale-Leaseback
+    aliases: [sale leaseback]
+    definition: "A sale of a project to an investor that leases it back to the developer, with the investor claiming the tax benefits as owner."
+  - name: Tax Credit Bridge Loan
+    aliases: [bridge lending, credit bridge loan]
+    definition: "A short-term loan repaid from the expected proceeds of a credit sale or tax equity funding, usually over 12 to 24 months."
+  - name: Tax Equity Bridge Loan
+    aliases: [TEBL]
+    definition: "A short loan secured by a tax equity investor's commitment and repaid when that investor funds."
+  - name: Transferable Tax Credit Bridge Loan
+    aliases: [TRABL, transfer bridge loan]
+    definition: "A short loan repaid from the proceeds of a future tax credit sale."
+  - name: Preferred Equity Bridge Loan
+    aliases: [PEBL]
+    definition: "A short loan secured by a preferred equity commitment, often used alongside a credit transfer."
+  - name: Covered Bridge Loan
+    aliases: [committed bridge loan, contracted bridge loan]
+    definition: "A credit bridge backed by a signed buyer, typically advanced at 98% of the agreed price."
+  - name: Uncovered Bridge Loan
+    aliases: [naked bridge loan, uncontracted bridge loan]
+    definition: "A credit bridge with no signed buyer, typically advanced at 75% of proceeds assuming 90 cents, or 67.5% of face."
+  - name: Basis Step-Up
+    aliases: [step-up, stepped-up basis]
+    definition: "Raising a project's tax basis by selling it into a partnership at fair market value, which increases an investment tax credit."
+  - name: Qualified Investment
+    aliases: [eligible basis, ITC basis]
+    definition: "The part of a project's cost on which an investment tax credit percentage is calculated."
+  - name: Investment Credit Recapture
+    aliases: [ITC recapture, credit recapture]
+    definition: "The clawback of 100%, 80%, 60%, 40% or 20% of an investment credit if property is disposed of in years one through five."
+  - name: Excessive Credit Transfer
+    aliases: [excess credit transfer]
+    definition: "The amount by which a transferred credit exceeds what is allowed, which the buyer repays with a 20% addition absent reasonable cause."
+  - name: Tax Credit Insurance
+    aliases: [tax insurance]
+    definition: "A policy covering loss of a tax credit from qualification, basis or recapture failures, usually bought by the seller."
+  - name: No-Fault Indemnity
+    aliases: [transfer indemnity]
+    definition: "A seller's promise to repay a credit buyer for specified losses regardless of who caused them, present in 94% of 2026 deals."
+  - name: Tax Capacity
+    aliases: [tax appetite]
+    definition: "A taxpayer's current ability to use credits and deductions, without which depreciation only carries forward."
+  - name: Modified Accelerated Cost Recovery System
+    aliases: [5-year MACRS, MACRS]
+    definition: "The US tax depreciation system, under which 45Y facilities, 48E property and storage are listed as 5-year property."
+  - name: Bonus Depreciation
+    aliases: [100% bonus depreciation, full expensing]
+    definition: "An immediate deduction of an asset's full cost in its first year, permanent for property acquired after January 19 of 2025."
+  - name: Prevailing Wage and Apprenticeship Requirement
+    aliases: [PWA, prevailing wage and apprenticeship, PWA requirements]
+    definition: "Labor conditions that multiply the base federal energy tax credit by five."
+  - name: Energy Community Bonus
+    aliases: [energy community adder, energy community]
+    definition: "A credit increase of 10 points on an ITC or 10% on a PTC for siting in a qualifying energy community."
+  - name: Domestic Content Bonus
+    aliases: [domestic content, domestic content adder]
+    definition: "A credit increase of 10 points on an ITC or 10% on a PTC for meeting US steel, iron and manufactured product thresholds."
+  - name: Beginning of Construction
+    aliases: [begin construction, start of construction, construction start]
+    definition: "The tax test that fixes which credit rules apply to a project, met by physical work or, for now, a 5% cost test."
+  - name: Five Percent Safe Harbor
+    aliases: [5% safe harbor, five percent test]
+    definition: "A construction-start test met by paying or incurring at least 5% of total project cost, restored for wind and solar by the vacatur of Notice 2025-42."
+  - name: Physical Work Test
+    aliases: [physical work, physical work of a significant nature]
+    definition: "A construction-start test met by substantial on-site or qualifying off-site work under a binding contract."
+  - name: Continuity Safe Harbor
+    aliases: [continuity requirement, four-year safe harbor]
+    definition: "The rule that a project placed in service within four calendar years after the year construction began is treated as continuously built."
+  - name: Prohibited Foreign Entity
+    aliases: [PFE, foreign entity of concern, foreign entities of concern, FEOC]
+    definition: "A specified or foreign-influenced entity whose ownership, control or supply of a project can reduce or eliminate federal energy credits."
+  - name: Material Assistance Cost Ratio
+    aliases: [MACR]
+    definition: "The share of a project's manufactured product cost that does not come from prohibited foreign entities."
+  - name: Legacy Tax Credit
+    aliases: [legacy credit, non-PFE credit]
+    definition: "A Section 45 or 48 credit from a project that began construction before 2025, which sits outside the foreign-entity rules."
+  - name: Placed-in-Service Date
+    aliases: [placed in service]
+    definition: "The date a facility is ready for its intended use, which starts credits, depreciation and the recapture clock."
+
+  # Offtake and revenue
+  - name: Power Purchase Agreement
+    aliases: [PPA, offtake agreement]
+    definition: "A long-term contract to sell a plant's output, or a defined share of it, at an agreed price."
+  - name: Virtual Power Purchase Agreement
+    aliases: [VPPA, financial PPA]
+    definition: "A financial contract that swaps floating market revenue for a fixed strike, usually with RECs passing to the buyer and no power delivered."
+  - name: Strike Price
+    aliases: [PPA strike]
+    definition: "The fixed $/MWh price in a contract for differences, against which a market price is settled."
+  - name: Basis Risk
+    aliases: [basis exposure]
+    definition: "The risk that a project's node price diverges from the hub price at which its hedge or contract settles."
+  - name: Hub-to-Node Basis
+    aliases: [hub to node basis, power basis, nodal basis, node-to-hub basis]
+    definition: "A node's LMP minus a hub's LMP, which a hub-settled contract leaves with the project."
+  - name: Fixed-Shape Hedge
+    aliases: [bank hedge, fixed-volume hedge, fixed shape swap]
+    definition: "A hedge on fixed hourly volumes rather than actual output, which can leave a wind or solar project short during price spikes."
+  - name: Covariance Risk
+    aliases: [weather-price covariance]
+    definition: "The cost that arises when output falls just as prices rise, because volume and price move against the owner together."
+  - name: Balance-of-Hedge Insurance
+    aliases: [balance of hedge]
+    definition: "An insurance product that transfers the weather-price covariance left over after a fixed-shape hedge."
+  - name: Projected Settlement Value
+    aliases: [PSV]
+    definition: "A buyer's forecast of the net payment on a virtual PPA, the metric LevelTen says matters most to buyers."
+  - name: Merchant Tail
+    aliases: [merchant period, residual value tail]
+    definition: "The years of a plant's life after its contract ends, valued on a forecast of market prices."
+  - name: Recontracting
+    aliases: [re-contracting]
+    definition: "Signing a new offtake when a contract expires, which sets the realized value of a project's merchant tail."
+  - name: Battery Toll
+    aliases: [battery tolling agreement, BESS toll, storage toll]
+    definition: "A contract in which an offtaker pays a fixed capacity fee and controls a battery's dispatch."
+  - name: Energy Services Agreement
+    aliases: [capacity-backed energy services agreement]
+    definition: "A long-term supply contract for a large load, paid mostly for capacity and availability, with reliability duties beyond a PPA."
+  - name: Availability Payment
+    aliases: [capacity payment under contract]
+    definition: "A fixed contract payment for having megawatts built and available, regardless of how much energy is consumed."
+  - name: Parent Guarantee
+    aliases: [parent company guarantee]
+    definition: "A promise by a corporate parent to meet a subsidiary's contract obligations, which supports debt sizing on a hyperscaler contract."
+  - name: Letter of Credit
+    aliases: [LC, letters of credit, LOC]
+    no_autolink: [LC, LOC]
+    definition: "A bank's undertaking to pay a beneficiary on demand, used as security for contracts, deposits and reserves."
+  - name: Renewable Energy Certificate
+    aliases: [REC, renewable energy credit, RECs]
+    definition: "A tradable certificate representing the environmental attributes of one MWh of renewable generation."
+
+  # Construction
+  - name: Engineering Procurement and Construction Contract
+    aliases: [EPC, EPC contract]
+    definition: "A contract under which one party designs, buys and builds a plant, usually for a fixed price and date."
+  - name: Change Order
+    aliases: [contract change order]
+    definition: "A formal amendment to a construction contract that changes its scope, price or schedule."
+  - name: Liquidated Damages
+    aliases: [delay damages]
+    definition: "Pre-agreed amounts a contractor pays for late delivery or performance shortfalls."
+  - name: Construction Contingency
+    aliases: [construction contingency budget]
+    definition: "Budget set aside for cost overruns, which lenders treat as the first cushion for tariff and change-order risk."
+
+entities:
+  # Markets and benchmarks
+  - name: PJM Interconnection
+    kind: market
+    aliases: [PJM]
+    note: "Its capacity price is the public yardstick for firm power, capped at about $325/MW-day for 2028/29."
+  - name: Electric Reliability Council of Texas
+    kind: market
+    aliases: [ERCOT]
+    note: "Energy-only Texas market where banks have been burned on merchant storage and the benchmark battery earned about $24/kW-yr in 2026."
+  - name: Midcontinent Independent System Operator
+    kind: market
+    aliases: [MISO, Midcontinent ISO]
+    note: "Cypress Creek's example market for a no-credit solar PPA moving from $60 to $85-90."
+  - name: California Independent System Operator
+    kind: market
+    aliases: [CAISO, California ISO]
+    note: "Lowest PPA prices in LBNL's data, at $25-35/MWh alongside the non-ISO West."
+  - name: Secured Overnight Financing Rate
+    kind: market
+    aliases: [SOFR]
+    note: "Base rate for construction, bridge and pre-NTP debt, 3.94% on Oct. 29, 2026."
+  - name: 20-Year US Treasury Yield
+    kind: market
+    aliases: [20-year Treasury]
+    note: "Best public proxy for the swap rate behind term debt, 5.34% on Oct. 30, 2026."
+  - name: LevelTen PPA Price Index
+    kind: market
+    aliases: [LevelTen P25, LevelTen index]
+    note: "Most quoted PPA benchmark, built from offers rather than signed deals, with a new metric from Q3 2026."
+  - name: Transferable Tax Credit Market
+    kind: market
+    aliases: [transfer market, TTC market]
+    note: "Tracking $47.5-49.0B in 2026, with ITCs at $0.913 and PTCs at $0.930."
+  - name: Lazard LCOE+
+    kind: market
+    aliases: [LCOE+, Lazard levelized cost report]
+    note: "Annual cost benchmark, version 19.0 in July 2026, with a reference 7.7% WACC."
+
+  # Agencies and courts
+  - name: Internal Revenue Service
+    kind: agency
+    aliases: [IRS]
+    note: "Writes construction-start and foreign-entity guidance and audits credit claims."
+  - name: US Department of the Treasury
+    kind: agency
+    aliases: [Treasury, Treasury Department]
+    note: "Owes foreign-entity safe-harbor tables by Dec. 31, 2026, the market's main pending rule."
+  - name: US Department of Energy
+    kind: agency
+    aliases: [DOE, Department of Energy]
+    note: "Must write rules under EO 14421 by about Dec. 24, 2026, and runs federal energy lending."
+  - name: Office of Energy Dominance Financing
+    kind: agency
+    aliases: [Loan Programs Office, LPO, DOE lending office]
+    note: "Lender behind conditional nuclear loans to Constellation and Vistra and $17.5B for AP1000 long-lead items."
+  - name: Federal Energy Regulatory Commission
+    kind: agency
+    aliases: [FERC]
+    note: "Sets interconnection rules that shape queue deposits and rejected PJM's interim large-load rules on Oct. 9, 2026."
+  - name: Federal Reserve
+    kind: agency
+    aliases: [the Fed, Federal Open Market Committee, FOMC]
+    note: "Raised rates on Sept. 17, 2026 to 3.75-4.00% and held on Oct. 28 by 10-2."
+  - name: US Department of Commerce
+    kind: agency
+    aliases: [Commerce Department, Department of Commerce]
+    note: "Runs Section 232 tariffs and moved on Sept. 22, 2026 to head off polysilicon import surges."
+  - name: Federal Communications Commission
+    kind: agency
+    aliases: [FCC]
+    note: "Barred some foreign inverters on July 28, 2026 and updated the action on Aug. 20."
+  - name: Federal Aviation Administration
+    kind: agency
+    aliases: [FAA]
+    note: "Its no-hazard determinations have become a bottleneck for onshore wind."
+  - name: US Department of Defense
+    kind: agency
+    aliases: [Pentagon, Department of War]
+    note: "Wind mitigation agreements are held up alongside FAA determinations."
+  - name: US Department of Agriculture
+    kind: agency
+    aliases: [USDA]
+    note: "Proposed in June 2026 to extend foreign land reporting to solar, wind and pipeline land."
+  - name: New Mexico Public Regulation Commission
+    kind: agency
+    aliases: [NM PRC, New Mexico PRC]
+    note: "Voided a $400M TXNM share sale to Blackstone on July 2, 2026 for lacking prior approval."
+  - name: California Public Utilities Commission
+    kind: agency
+    aliases: [CPUC]
+    note: "Interim Rule 30 lets large loads prepay PG&E with no guarantee of refund."
+  - name: US Court of Federal Claims
+    kind: organization
+    aliases: [Court of Federal Claims]
+    note: "Decided Alta Wind on July 8, 2026, setting out how eligible basis is measured."
+
+  # IPPs, utilities and developers
+  - name: NextEra Energy
+    kind: company
+    aliases: [NextEra]
+    note: "About 36.7 GW backlog and more than $48B of rate hedges at about 4% as of Oct. 21, 2026."
+  - name: Vistra
+    kind: company
+    aliases: [Vistra Corp]
+    note: "44 GW fleet with a 1.2-GW Amazon PPA at Comanche Peak from 2027."
+  - name: NRG Energy
+    kind: company
+    aliases: [NRG]
+    note: "Its pending 1.2-GW Texas deal is the template for capacity-backed hyperscaler contracts."
+  - name: Constellation Energy
+    kind: company
+    aliases: [Constellation]
+    note: "Closed Calpine on Jan. 7, 2026 and holds a conditional DOE loan of up to $5B for uprates."
+  - name: Talen Energy
+    kind: company
+    aliases: [Talen]
+    note: "Bought Caithness and ECP gas plants at $1,190 and $1,327/kW."
+  - name: Calpine
+    kind: company
+    aliases: []
+    note: "Acquired by Constellation for $26.6B, about $985/kW."
+  - name: AES Corporation
+    kind: company
+    aliases: [AES]
+    note: "Being taken private at $33.4B enterprise value, and it markets powered land solutions."
+  - name: TXNM Energy
+    kind: company
+    aliases: [TXNM]
+    note: "PNM's parent, whose Blackstone sale slipped to a May 2027 outside date."
+  - name: Dominion Energy
+    kind: company
+    aliases: [Dominion]
+    note: "Merger with NextEra was approved by shareholders and awaited regulators at Oct. 21, 2026."
+  - name: PPL Corporation
+    kind: company
+    aliases: [PPL]
+    note: "Partner with Blackstone in the Invitium gas venture in Pennsylvania."
+  - name: Pattern Energy
+    kind: company
+    aliases: [Pattern]
+    note: "Its CEO argues no-credit PPAs need not rise much because WACC is overstated."
+  - name: Cypress Creek Renewables
+    kind: company
+    aliases: [Cypress Creek]
+    note: "Solar developer whose CEO frames the no-credit repricing and the tariff risk in returns."
+  - name: Apex Clean Energy
+    kind: company
+    aliases: [Apex]
+    note: "Says signing a PPA first is not the best move while costs rise."
+  - name: rPlus Energies
+    kind: company
+    aliases: [rPlus]
+    note: "Self-procures modules, transformers and batteries, with a 400-MW project at over $1B."
+  - name: Scout Clean Energy
+    kind: company
+    aliases: [Scout]
+    note: "Has 2,500 MW of wind on hold over federal determinations."
+  - name: Deriva Energy
+    kind: company
+    aliases: [Deriva]
+    note: "Will not sign a PPA before EPC and interconnection costs are fixed."
+  - name: Signal Energy
+    kind: company
+    aliases: [Signal]
+    note: "EPC contractor that screens work on 15 criteria and refuses blind low-bid processes."
+  - name: Linea Energy
+    kind: company
+    aliases: [Linea]
+    note: "Its CEO calls the foreign-entity rules uncertain but navigable."
+  - name: Bluestar Energy Capital
+    kind: company
+    aliases: [Bluestar]
+    note: "Its CEO warns that capex inflation could reset power above $100/MWh."
+  - name: Origis Energy
+    kind: company
+    aliases: [Origis]
+    note: "Its CEO describes the hyperscalers' no-regrets approach to procurement."
+  - name: Geronimo Power
+    kind: company
+    aliases: [Geronimo]
+    note: "Developer panelist on data center effects on utility planning."
+  - name: Intersect Power
+    kind: company
+    aliases: [Intersect]
+    note: "Bought by Google for $4.75B in late December 2025."
+  - name: Aypa Power
+    kind: company
+    aliases: [Aypa]
+    note: "North America's largest standalone battery platform, agreed sold to Brookfield at about $7B enterprise value."
+  - name: Key Capture Energy
+    kind: company
+    aliases: [KCE]
+    note: "Battery owner that moved from arbitrage to long-term contracts."
+  - name: Goshe Energy Storage
+    kind: company
+    aliases: [Goshe]
+    note: "Reports hyperscaler backing long enough to return capital on short contracts."
+  - name: GridStor
+    kind: company
+    aliases: []
+    note: "Battery owner in the debate on whether hyperscaler contract terms are financeable."
+  - name: Spearmint Energy
+    kind: company
+    aliases: [Spearmint]
+    note: "Says cell makers claim foreign-entity compliance that their supply chains do not support."
+  - name: Fluence Energy
+    kind: company
+    aliases: [Fluence]
+    note: "Storage integrator building a US supply chain down to mineral mining."
+  - name: Invitium
+    kind: company
+    aliases: []
+    note: "PPL and Blackstone venture with Pennsylvania sites for up to 14 GW and up to $15B through 2032."
+  - name: Northview Energy
+    kind: company
+    aliases: [Northview]
+    note: "Brookfield platform that bought about 2,100 MW in its asset recycling program."
+  - name: LS Power
+    kind: company
+    aliases: []
+    note: "Sold 13 GW to NRG and bought a Constellation divestiture at $1,142/kW."
+  - name: GE Vernova
+    kind: company
+    aliases: [GEV]
+    note: "Gas turbine backlog plus slots reached 122 GW at Q3 2026, the supply gauge for new gas."
+  - name: First Solar
+    kind: company
+    aliases: []
+    note: "US module maker whose bookings show how tariffs reach solar costs."
+
+  # Capital providers
+  - name: Brookfield Asset Management
+    kind: company
+    aliases: [BAM]
+    note: "Over $1T of assets and $672B of fee-bearing capital at Q2 2026."
+  - name: Brookfield Renewable
+    kind: company
+    aliases: [BEP, Brookfield Renewable Partners]
+    note: "Listed vehicle with about $420M of the Aypa deal and programmatic asset recycling."
+  - name: Blackstone
+    kind: company
+    aliases: [Blackstone Infrastructure]
+    note: "Buyer of TXNM and Hill Top, partner in Invitium and seller of Aypa."
+  - name: KKR
+    kind: company
+    aliases: [KKR & Co.]
+    note: "$119B of infrastructure assets and an October 2026 letter sizing the AI capital question."
+  - name: Global Infrastructure Partners
+    kind: company
+    aliases: [GIP]
+    note: "BlackRock's infrastructure arm, leading the AES take-private with EQT."
+  - name: BlackRock
+    kind: company
+    aliases: []
+    note: "Owner of GIP and a party to the NVIDIA compute financing memorandums."
+  - name: EQT AB
+    kind: company
+    aliases: [EQT Infrastructure, EQT Partners]
+    note: "Swedish investor co-leading the AES take-private, distinct from EQT Corporation, the US gas producer."
+  - name: Apollo Global Management
+    kind: company
+    aliases: [Apollo]
+    note: "Parent of Apterra, whose co-CEO puts the practical merchant limit at 25-30%."
+  - name: Apterra Infrastructure Capital
+    kind: company
+    aliases: [Apterra]
+    note: "Apollo's private credit arm, a regular voice on pre-NTP and data center terms."
+  - name: Energy Capital Partners
+    kind: company
+    aliases: [ECP]
+    note: "Sold plants to Talen at $1,327/kW and is reported as a KKR partner, with terms unconfirmed."
+  - name: EnCap Energy Transition
+    kind: company
+    aliases: [EnCap]
+    note: "Prefers powered-land developers to data centers."
+  - name: Lotus Infrastructure Partners
+    kind: company
+    aliases: [Lotus Infrastructure]
+    note: "Took 15 months to negotiate its first hyperscaler gas contract against a 99.9% availability demand."
+  - name: Goldman Sachs
+    kind: company
+    aliases: []
+    note: "A party to the NVIDIA compute financing memorandums."
+  - name: JPMorgan Chase
+    kind: company
+    aliases: [JPMorgan, J.P. Morgan]
+    note: "Tax equity leader with a $200-300M minimum ticket; says nearly 80% of projects choose the ITC."
+  - name: Bank of America
+    kind: company
+    aliases: [BofA]
+    note: "Runs tax equity, infrastructure finance and a tax credit transfer desk."
+  - name: U.S. Bank
+    kind: company
+    aliases: [US Bank]
+    note: "Stands in front of credit buyers in hybrids, leaving the sponsor no price risk in most deals."
+  - name: MUFG
+    kind: company
+    aliases: [Mitsubishi UFJ]
+    note: "Benchmark lender for advance rates, spreads and DSCRs in NRF's annual panel."
+  - name: Rabobank
+    kind: company
+    aliases: []
+    note: "Project finance lender with a $75M minimum hold and the 'flight to scale' framing."
+  - name: Wells Fargo
+    kind: company
+    aliases: []
+    note: "Provided the 30-month term loan TXNM used to unwind the Blackstone share sale."
+  - name: Nomura
+    kind: company
+    aliases: [Nomura Greentech]
+    note: "Its banker gave the 11-12% and 7-8% return benchmarks for new-build and contracted assets."
+  - name: Marathon Capital
+    kind: company
+    aliases: []
+    note: "Investment bank on NRF's M&A market panel."
+  - name: Canaccord Genuity
+    kind: company
+    aliases: []
+    note: "Investment bank on NRF's M&A market panel."
+  - name: California Public Employees' Retirement System
+    kind: organization
+    aliases: [CalPERS]
+    note: "Co-investor in the AES take-private."
+  - name: Qatar Investment Authority
+    kind: organization
+    aliases: [QIA]
+    note: "Co-investor in the AES take-private."
+  - name: Zimmer Partners
+    kind: company
+    aliases: [Zimmer]
+    note: "Bought about $200M of TXNM shares in 2025; PRC examiners declined to probe the sale."
+
+  # Buyers and data center credits
+  - name: Amazon
+    kind: company
+    aliases: [Amazon Web Services]
+    note: "With Meta, took 20.4 GW of corporate clean deals in 2025."
+  - name: Google
+    kind: company
+    aliases: [Google Energy]
+    note: "Bought Intersect Power, moving a hyperscaler directly into development."
+  - name: Meta Platforms
+    kind: company
+    aliases: [Meta]
+    note: "Signed nuclear deals with Vistra and Constellation and took a large share of 2025 clean procurement."
+  - name: Microsoft
+    kind: company
+    aliases: []
+    note: "One of four buyers making up 49% of 2025 corporate activity in BNEF's count."
+  - name: Oracle
+    kind: company
+    aliases: []
+    note: "Oracle-linked data center loans widened toward SOFR+350 bp with some hung underwritings."
+  - name: CoreWeave
+    kind: company
+    aliases: []
+    note: "Tenant risk sold at SOFR+325-425 bp, a live gauge of AI credit appetite."
+  - name: NVIDIA
+    kind: company
+    aliases: []
+    note: "Signed memorandums on Aug. 10, 2026 to mobilize over $500B for compute financing, which finance chips rather than power."
+
+  # Data, advice and law firms
+  - name: Crux
+    kind: company
+    aliases: [Crux Climate]
+    note: "Tax credit marketplace whose reports are the main public data on prices and terms. It sells into the market it measures."
+  - name: Reunion Infrastructure
+    kind: company
+    aliases: [Reunion]
+    no_autolink: [Reunion]
+    note: "Tax credit broker whose Market Monitor tracks more than 350 verified transfers."
+  - name: LevelTen Energy
+    kind: company
+    aliases: [LevelTen]
+    note: "PPA marketplace behind the most quoted offer index. It sells the transactions it reports on."
+  - name: Lazard
+    kind: company
+    aliases: []
+    note: "Publishes the annual LCOE+ cost benchmark."
+  - name: Norton Rose Fulbright
+    kind: company
+    aliases: [NRF]
+    note: "Its conference transcripts are the main public record of lender terms."
+  - name: BloombergNEF
+    kind: company
+    aliases: [BNEF]
+    note: "Publishes the annual count of corporate clean energy deals each February."
+  - name: Monitoring Analytics
+    kind: company
+    aliases: [PJM market monitor]
+    note: "PJM's independent monitor, a rare public source of asset sale prices and new-entry economics."
+
+  # Organizations
+  - name: Lawrence Berkeley National Laboratory
+    kind: organization
+    aliases: [LBNL, Berkeley Lab]
+    note: "Publishes Queued Up and Utility-Scale Solar, the reference data on queues and PPA prices."
+  - name: Clean Energy Buyers Association
+    kind: organization
+    aliases: [CEBA, Corporate Energy Buyers Association]
+    note: "Tracks corporate deals, 27.3 GW in 2025 on its count."
+  - name: Science Based Targets initiative
+    kind: organization
+    aliases: [SBTi]
+    note: "Its V2.0 standard requires deliverability regions and sets a Feb. 1, 2027 cutoff for legacy treatment."
+  - name: Greenhouse Gas Protocol
+    kind: organization
+    aliases: [GHG Protocol, GHGP]
+    note: "Its pending Scope 2 revisions could reshape how corporates value PPAs."
+  - name: American Clean Power Association
+    kind: organization
+    aliases: [ACP, American Clean Power]
+    note: "Trade group whose market reports track wind, solar and storage deployment."
+  - name: Solar Energy Industries Association
+    kind: organization
+    aliases: [SEIA]
+    note: "Trade group whose Solar Market Insight reports track solar deployment."
+  - name: Clean Air Task Force
+    kind: organization
+    aliases: [CATF]
+    note: "Its advocates argue that annual matching lets claims outrun physical reality."
+  - name: Private Equity Stakeholder Project
+    kind: organization
+    aliases: [PESP]
+    note: "Advocacy group opposing private equity utility deals including AES and TXNM."
+
+  # People
+  - name: Ralph Cho
+    kind: person
+    aliases: []
+    note: "Co-CEO of Apterra, source of the 'life support' view of merchant ERCOT batteries."
+  - name: Beth Waters
+    kind: person
+    aliases: []
+    note: "MUFG's head of project finance for the Americas and the market's most quoted source on DSCRs."
+  - name: Greg Hutton
+    kind: person
+    aliases: []
+    note: "Rabobank's head of project finance for the Americas."
+  - name: Rubiao Song
+    kind: person
+    aliases: []
+    note: "Head of energy investments at JPMorgan."
+  - name: Jack Cargas
+    kind: person
+    aliases: []
+    note: "Head of originations on Bank of America's tax equity desk."
+  - name: Jon Peeples
+    kind: person
+    aliases: []
+    note: "US Bank tax equity voice on who holds transfer price risk."
+  - name: Hunter Armistead
+    kind: person
+    aliases: []
+    note: "Pattern Energy's CEO and the leading skeptic of large no-credit PPA increases."
+  - name: Kevin Smith
+    kind: person
+    aliases: []
+    note: "Cypress Creek's CEO."
+  - name: Declan Flanagan
+    kind: person
+    aliases: []
+    note: "Bluestar's CEO, who calls tariff-driven manufacturing a transient build-out."
+  - name: Himanshu Saxena
+    kind: person
+    aliases: []
+    note: "CEO of Lotus Infrastructure Partners, on old metal versus new metal and hyperscaler contract terms."
+  - name: Komu Kumar
+    kind: person
+    aliases: []
+    note: "Nomura Greentech's head of North American low carbon power, source of the return benchmarks."
+  - name: Sarah Wolf
+    kind: person
+    aliases: []
+    note: "Of LevelTen Energy. Put the Section 232 tariff effect on solar PPAs at $3-7/MWh."
+
+  # Laws, rules and cases
+  - name: One Big Beautiful Bill Act
+    kind: law
+    aliases: [OBBBA, Public Law 119-21, P.L. 119-21]
+    note: "Signed July 4, 2025. Set the wind and solar end dates, foreign-entity rules and permanent full expensing."
+  - name: Inflation Reduction Act
+    kind: law
+    aliases: [IRA]
+    note: "Created tech-neutral credits and credit transfers in 2022."
+  - name: Clean Electricity Investment Credit
+    kind: law
+    aliases: [Section 48E, 48E]
+    note: "The tech-neutral ITC, on which foreign-entity limits now apply."
+  - name: Clean Electricity Production Credit
+    kind: law
+    aliases: [Section 45Y, 45Y]
+    note: "The tech-neutral PTC, 3.1 cents per kWh for 2026 with wage compliance."
+  - name: Internal Revenue Code Section 6418
+    kind: law
+    aliases: [Section 6418, 26 USC 6418]
+    note: "Lets owners sell credits once, for cash, to unrelated buyers. The basis of the transfer market."
+  - name: Internal Revenue Code Section 168
+    kind: law
+    aliases: [Section 168, 26 USC 168]
+    note: "Clause (e)(3)(B)(viii) still lists 45Y and 48E property as 5-year property."
+  - name: Internal Revenue Code Section 50
+    kind: law
+    aliases: [Section 50, 26 USC 50]
+    note: "Sets the five-year ITC recapture schedule."
+  - name: Revenue Procedure 2007-65
+    kind: law
+    aliases: [Rev. Proc. 2007-65]
+    note: "IRS safe harbor that set the 1%, 5%, 20% and 75% tests for wind partnership flips."
+  - name: IRS Notice 2025-42
+    kind: law
+    aliases: [Notice 2025-42]
+    note: "Removed the 5% test for wind and solar, and was vacated in full on June 6, 2026."
+  - name: IRS Notice 2026-15
+    kind: law
+    aliases: [Notice 2026-15]
+    note: "Feb. 12, 2026 interim guidance on material assistance. It does not resolve ownership or effective control."
+  - name: FERC Order 2023
+    kind: law
+    aliases: [Order 2023, Order No. 2023]
+    note: "Set site control, deposit and withdrawal penalty rules that price a queue position."
+  - name: Executive Order 14421
+    kind: law
+    aliases: [EO 14421]
+    note: "Aug. 26, 2026 emergency order on foreign bulk-power equipment that can reach installed gear. Rules are due by about Dec. 24."
+  - name: Section 232 of the Trade Expansion Act
+    kind: law
+    aliases: [Section 232]
+    note: "Basis for the Aug. 6, 2026 polysilicon proclamation, a 15% tariff plus minimum import prices from Dec. 4."
+  - name: Oregon Environmental Council v. IRS
+    kind: law
+    aliases: [Oregon Environmental Council]
+    note: "D.D.C. decision of June 6, 2026 vacating Notice 2025-42. No notice of appeal had been filed as of Sept. 4."
+  - name: Alta Wind I Owner Lessor C v. United States
+    kind: law
+    aliases: [Alta Wind]
+    note: "July 8, 2026 ruling on eligible basis, allowing 15-20% developer profit and rejecting circular valuation."
+  - name: Learning Resources v. Trump
+    kind: law
+    aliases: [Learning Resources]
+    note: "Supreme Court decision of Feb. 20, 2026 striking IEEPA tariffs, with refunds still moving through the system."
+  - name: Agricultural Foreign Investment Disclosure Act
+    kind: law
+    aliases: [AFIDA]
+    note: "USDA proposes to extend it to land under solar, wind and pipelines, with far higher penalties."
+  - name: Bipartisan American Affordability and Jobs Act
+    kind: law
+    aliases: [BAAJA]
+    note: "Senate permitting package released Sept. 30, 2026, with a vote expected after the midterms."
+  - name: Texas Senate Bill 6
+    kind: law
+    aliases: [SB 6]
+    note: "Texas large-load law behind ERCOT's batch process and the data center pause."
+  - name: CPUC Interim Rule 30
+    kind: law
+    aliases: [Interim Rule 30]
+    note: "Lets large loads prepay PG&E with no guarantee of refund."
+
+  # Dated events
+  - name: Wind and Solar Construction-Start Deadline
+    kind: event
+    aliases: [July 4, 2026 deadline]
+    note: "Passed July 4, 2026, with Crux estimating more than 170 GW safe-harbored."
+  - name: Constellation-Calpine Merger
+    kind: event
+    aliases: [Calpine acquisition]
+    note: "$26.6B, 27 GW, closed Jan. 7, 2026."
+  - name: NextEra-Dominion Merger
+    kind: event
+    aliases: [Dominion-NextEra merger]
+    note: "Approved by shareholders, with regulatory approvals pending at Oct. 21, 2026."
+  - name: AES Take-Private
+    kind: event
+    aliases: [GIP-EQT acquisition of AES]
+    note: "$15.00 a share, $33.4B enterprise value. Holders approved June 26, 2026, with close expected by early 2027."
+  - name: Blackstone-TXNM Merger
+    kind: event
+    aliases: [TXNM-Blackstone deal]
+    note: "$11.5B. Outside date extended to May 2027, and examiners let the companies refile in October 2026."
+  - name: Brookfield-Aypa Acquisition
+    kind: event
+    aliases: [Aypa sale]
+    note: "Agreed July 22, 2026 at about $7B enterprise value and $3B equity value."
+  - name: NRG-LS Power Acquisition
+    kind: event
+    aliases: [LS Power acquisition]
+    note: "13 GW at $923/kW, closed Jan. 30, 2026."
+  - name: Google-Intersect Acquisition
+    kind: event
+    aliases: [Intersect acquisition]
+    note: "$4.75B in late December 2025, the clearest case of a hyperscaler buying a developer."
+  - name: Abbott Data Center Audit
+    kind: event
+    aliases: [Texas data center audit]
+    note: "Ordered Aug. 3, 2026, it clouds the timing of Texas large-load deals including NRG's."
+  - name: NVIDIA Compute Financing Memorandums
+    kind: event
+    aliases: [NVIDIA MOUs]
+    note: "Aug. 10, 2026 memorandums with six capital providers to mobilize over $500B for chips, not power."

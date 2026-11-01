@@ -1,0 +1,1168 @@
+"""Tests for the dashboard generator: the data contract, safety, determinism and the page."""
+
+import base64
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from kb.cli import app
+from kb.commands import dashboard as dashboard_command
+from kb.config import Paths, get_paths
+from kb.dashboard import (
+    MAX_PAGE_BYTES,
+    build_dashboard,
+    embed_json,
+    link_targets,
+    render_markdown,
+    safe_url,
+)
+
+REPO = Path(__file__).parents[1]
+FIXTURES = Path(__file__).parent / "fixtures" / "dashboard"
+VENDOR = REPO / "dashboard" / "vendor"
+
+CAPACITY = "gridtalk-2024-05-22-capacity-markets"
+SELECTED_ONLY = "gridtalk-2024-03-10-selected-only"
+MINED_ONLY = "gridtalk-2023-01-05-mined-only"
+HOSTILE = "</script><script>alert(1)</script>"
+
+TOP_LEVEL = {
+    "as_of",
+    "stats",
+    "pillars",
+    "tracks",
+    "lessons",
+    "labs",
+    "markets",
+    "atlas",
+    "guides",
+    "terms",
+    "shows",
+    "episodes",
+    "documents",
+    "datasets",
+    "evidence",
+}
+STATS = {
+    "shows",
+    "shows_with_feed",
+    "episodes",
+    "selected",
+    "selected_hours",
+    "transcripts",
+    "mined_episodes",
+    "papers",
+    "reports",
+    "books",
+    "datasets",
+    "documents_with_text",
+    "mined_documents",
+    "terms",
+    "guides",
+    "lessons_written",
+    "lessons_planned",
+    "labs",
+}
+TRACK = {"id", "title", "summary", "hue", "lessons"}
+TRACK_LESSON = {"id", "title", "minutes", "status", "labs"}
+LESSON = {
+    "id",
+    "track",
+    "title",
+    "minutes",
+    "status",
+    "as_of",
+    "html",
+    "headings",
+    "labs",
+    "sources",
+    "quiz",
+}
+HEADING = {"id", "text", "level"}
+SOURCE = {"title", "url", "section"}
+QUIZ = {"q", "choices", "answer", "why"}
+LAB = {"id", "title", "summary", "track", "lesson"}
+MARKET = {"id", "name", "states", "summary", "facts", "guide"}
+FACT = {"label", "value"}
+SYSTEM = {"id", "name", "owner", "kind", "url", "access", "auth", "summary", "html"}
+CROSSWALK = {"topic", "eptr", "us"}
+CROSSWALK_US = {"system", "name", "note"}
+GUIDE = {"id", "title", "pillars", "status", "as_of", "html", "headings"}
+TERM = {"id", "name", "aliases", "definition", "tr", "pillars"}
+SHOW = {
+    "id",
+    "name",
+    "hosts",
+    "tier",
+    "access",
+    "pillars",
+    "focus",
+    "perspective",
+    "episodes",
+    "last_episode",
+    "url",
+}
+EPISODE = {
+    "id",
+    "show",
+    "title",
+    "date",
+    "minutes",
+    "transcript",
+    "mined",
+    "signal",
+    "one_liner",
+    "summary",
+    "url",
+}
+DOCUMENT = {
+    "id",
+    "kind",
+    "title",
+    "authors",
+    "year",
+    "venue",
+    "url",
+    "pillars",
+    "why",
+    "importance",
+    "has_text",
+    "mined",
+    "signal",
+    "summary",
+}
+DATASET = {"id", "name", "publisher", "what", "access", "url", "pillars"}
+EVIDENCE_ITEM = {
+    "kind",
+    "text",
+    "pillars",
+    "source",
+    "source_title",
+    "citation",
+    "as_of",
+    "confidence",
+}
+
+
+@pytest.fixture
+def paths(tmp_path, monkeypatch) -> Paths:
+    root = tmp_path / "kb"
+    shutil.copytree(FIXTURES, root)
+    shutil.copytree(REPO / "schemas", root / "schemas")
+    monkeypatch.setenv("KB_ROOT", str(root))
+    return get_paths()
+
+
+class _ScriptTags(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=False)
+        self.tags: list[dict] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "script":
+            self.tags.append(dict(attrs))
+
+
+def script_tags(page: str) -> list[dict]:
+    parser = _ScriptTags()
+    parser.feed(page)
+    return parser.tags
+
+
+def page_data(page: str) -> dict:
+    match = re.search(r'<script type="application/json" id="kb-data">(.*?)</script>', page, re.S)
+    assert match, "the page has no kb-data block"
+    return json.loads(match[1])
+
+
+def build(paths: Paths, **options) -> tuple[str, dict]:
+    report = build_dashboard(paths, **options)
+    page = report.output.read_text(encoding="utf-8")
+    return page, page_data(page)
+
+
+def html(text: str, targets: dict | None = None) -> str:
+    return render_markdown(text, targets or {}).html
+
+
+def edit_yaml(path: Path, change) -> None:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    change(raw)
+    path.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def replace_in(path: Path, old: str, new: str) -> None:
+    text = path.read_text(encoding="utf-8")
+    assert old in text
+    path.write_text(text.replace(old, new), encoding="utf-8")
+
+
+def by_id(entries: list[dict]) -> dict[str, dict]:
+    return {entry["id"]: entry for entry in entries}
+
+
+# The data contract
+
+
+def test_every_section_matches_the_contract_key_for_key(paths):
+    _, data = build(paths)
+    assert set(data) == TOP_LEVEL
+    assert set(data["stats"]) == STATS
+    assert all(set(pillar) == {"id", "name"} for pillar in data["pillars"])
+
+    assert data["tracks"]
+    for track in data["tracks"]:
+        assert set(track) == TRACK
+        assert all(set(lesson) == TRACK_LESSON for lesson in track["lessons"])
+
+    assert data["lessons"]
+    for lesson_id, lesson in data["lessons"].items():
+        assert lesson["id"] == lesson_id
+        assert set(lesson) == LESSON
+        assert all(set(heading) == HEADING for heading in lesson["headings"])
+        assert all(set(source) == SOURCE for source in lesson["sources"])
+        assert all(set(question) == QUIZ for question in lesson["quiz"])
+
+    assert data["markets"]
+    for market in data["markets"]:
+        assert set(market) == MARKET
+        assert all(set(fact) == FACT for fact in market["facts"])
+
+    assert set(data["atlas"]) == {"systems", "crosswalk"}
+    assert all(set(system) == SYSTEM for system in data["atlas"]["systems"])
+    for row in data["atlas"]["crosswalk"]:
+        assert set(row) == CROSSWALK
+        assert all(set(entry) == CROSSWALK_US for entry in row["us"])
+
+    for section, keys in (
+        ("labs", LAB),
+        ("guides", GUIDE),
+        ("terms", TERM),
+        ("shows", SHOW),
+        ("episodes", EPISODE),
+        ("documents", DOCUMENT),
+        ("datasets", DATASET),
+    ):
+        assert data[section], section
+        assert all(set(entry) == keys for entry in data[section]), section
+
+    evidence = data["evidence"]
+    assert set(evidence) == {"totals", "shown", "items"}
+    assert set(evidence["totals"]) == set(evidence["shown"]) == {"claims", "numbers", "predictions"}
+    assert evidence["items"]
+    assert all(set(item) == EVIDENCE_ITEM for item in evidence["items"])
+
+
+def test_stats_count_the_repository(paths):
+    _, data = build(paths)
+    assert data["stats"] == {
+        "shows": 2,
+        "shows_with_feed": 1,
+        "episodes": 4,
+        "selected": 2,
+        "selected_hours": 1.5,
+        "transcripts": 1,
+        "mined_episodes": 2,
+        "papers": 2,
+        "reports": 1,
+        "books": 1,
+        "datasets": 1,
+        "documents_with_text": 1,
+        "mined_documents": 1,
+        "terms": 4,
+        "guides": 2,
+        "lessons_written": 1,
+        "lessons_planned": 1,
+        "labs": 1,
+    }
+
+
+def test_missing_registries_give_empty_sections(tmp_path):
+    paths = Paths(tmp_path / "bare")
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert set(data) == TOP_LEVEL
+    assert data["as_of"] == ""
+    assert set(data["stats"]) == STATS
+    assert not any(data["stats"].values())
+    for section in ("pillars", "tracks", "labs", "markets", "guides", "terms", "shows"):
+        assert data[section] == [], section
+    for section in ("episodes", "documents", "datasets"):
+        assert data[section] == [], section
+    assert data["lessons"] == {}
+    assert data["atlas"] == {"systems": [], "crosswalk": []}
+    zero = {"claims": 0, "numbers": 0, "predictions": 0}
+    assert data["evidence"] == {"totals": zero, "shown": zero, "items": []}
+
+
+def test_as_of_comes_from_the_inputs_and_not_the_clock(paths):
+    _, data = build(paths)
+    assert data["as_of"] == "2026-10-30"
+
+
+def test_a_section_that_cannot_be_read_costs_only_that_section(paths):
+    (paths.dashboard_content / "labs.yaml").write_text("labs: [unclosed", encoding="utf-8")
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["labs"] == []
+    assert data["tracks"]
+    assert any("labs.yaml" in warning for warning in report.warnings)
+
+
+# Registries and their shards
+
+
+def test_taxonomy_falls_back_to_shards_with_duplicates_removed(paths):
+    assert not (paths.registry / "taxonomy.yaml").exists()
+    _, data = build(paths)
+    terms = by_id(data["terms"])
+    assert len(terms) == len(data["terms"]) == 4
+    market = terms["capacity-market"]
+    assert market["definition"] == "First definition, which wins."
+    assert market["pillars"] == ["capacity-adequacy", "wholesale-design"]
+    assert terms["effective-load-carrying-capability"]["tr"] == "Etkin yük taşıma kabiliyeti"
+    assert market["tr"] == ""
+
+
+def test_entities_are_terms_and_their_note_is_the_definition(paths):
+    _, data = build(paths)
+    entity = by_id(data["terms"])["pjm-interconnection"]
+    assert entity["definition"] == "The largest US grid operator."
+    assert entity["aliases"] == ["PJM"]
+
+
+def test_library_falls_back_to_shards_with_duplicates_removed(paths):
+    _, data = build(paths)
+    documents = by_id(data["documents"])
+    assert len(documents) == len(data["documents"]) == 4
+    assert documents["joskow2007reliability"]["why"] == "The first entry, which wins."
+    assert data["datasets"] == [
+        {
+            "id": "pjm-dataminer",
+            "name": "PJM Data Miner 2",
+            "publisher": "PJM",
+            "what": "Hourly market data.",
+            "access": "open",
+            "url": "https://dataminer2.pjm.com",
+            "pillars": ["capacity-adequacy"],
+        }
+    ]
+
+
+def test_a_merged_registry_replaces_its_shards(paths):
+    (paths.registry / "taxonomy.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "pillars": [{"id": "generation", "name": "Generation", "scope": "Plants."}],
+                "concepts": [
+                    {
+                        "name": "Heat Rate",
+                        "pillars": ["generation"],
+                        "definition": "Fuel per MWh.",
+                        "tr": "Isı oranı",
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (paths.registry / "papers.yaml").write_text(
+        yaml.safe_dump({"papers": [{"id": "only", "title": "The Only Paper"}]}),
+        encoding="utf-8",
+    )
+    (paths.registry / "data_sources.yaml").write_text(
+        yaml.safe_dump({"data_sources": [{"id": "eia", "name": "EIA"}]}),
+        encoding="utf-8",
+    )
+    _, data = build(paths)
+    assert data["pillars"] == [{"id": "generation", "name": "Generation"}]
+    assert [term["name"] for term in data["terms"]] == ["Heat Rate"]
+    assert data["terms"][0]["tr"] == "Isı oranı"
+    assert data["terms"][0]["pillars"] == ["generation"]
+    assert [doc["id"] for doc in data["documents"] if doc["kind"] == "paper"] == ["only"]
+    assert [dataset["id"] for dataset in data["datasets"]] == ["eia"]
+
+
+def test_pillars_fall_back_to_the_mining_schema(paths):
+    _, data = build(paths)
+    assert len(data["pillars"]) == 20
+    assert data["pillars"][0] == {"id": "grid-fundamentals", "name": "Grid Fundamentals"}
+
+
+def test_documents_of_each_kind(paths):
+    _, data = build(paths)
+    documents = by_id(data["documents"])
+    assert documents["joskow2007reliability"] == {
+        "id": "joskow2007reliability",
+        "kind": "paper",
+        "title": "Reliability and Competitive Electricity Markets",
+        "authors": ["Paul Joskow", "Jean Tirole"],
+        "year": 2007,
+        "venue": "RAND Journal of Economics",
+        "url": "https://doi.org/10.1111/j.1756-2171.2007.tb00044.x",
+        "pillars": ["capacity-adequacy"],
+        "why": "The first entry, which wins.",
+        "importance": 4,
+        "has_text": True,
+        "mined": True,
+        "signal": 4,
+        "summary": "A summary of the paper on reliability and competitive markets.",
+    }
+    report = documents["pjm-2026-bra"]
+    assert (report["kind"], report["venue"], report["importance"]) == ("report", "PJM", 3)
+    assert report["authors"] == []
+    book = documents["stoft2002power"]
+    assert (book["kind"], book["venue"], book["url"]) == ("book", "Wiley", "")
+    assert book["authors"] == ["Steven Stoft"]
+    assert not (book["has_text"] or book["mined"])
+    assert documents["hogan1992contract"]["url"] == ""
+
+
+# Lessons, tracks and content
+
+
+def test_a_lesson_without_a_file_is_planned(paths):
+    _, data = build(paths)
+    assert data["tracks"][0]["lessons"][1] == {
+        "id": "ftr-temelleri",
+        "title": "FTR temelleri",
+        "minutes": 25,
+        "status": "plan",
+        "labs": ["ftr-odeme"],
+    }
+    assert "ftr-temelleri" not in data["lessons"]
+
+
+def test_a_written_lesson_overrides_its_plan(paths):
+    _, data = build(paths)
+    assert data["tracks"][0]["lessons"][0] == {
+        "id": "lmp-bilesenleri",
+        "title": "LMP'nin üç bileşeni",
+        "minutes": 20,
+        "status": "taslak",
+        "labs": ["lmp-3bara"],
+    }
+
+
+def test_tracks_carry_their_order_and_hue(paths):
+    _, data = build(paths)
+    assert [track["id"] for track in data["tracks"]] == ["fiyat", "kapasite"]
+    assert [track["hue"] for track in data["tracks"]] == [2, 2]
+    assert data["tracks"][1]["summary"] == "Kapasite mekanizmasından RPM'e."
+
+
+def test_a_lesson_is_rendered_with_its_metadata(paths):
+    _, data = build(paths)
+    lesson = data["lessons"]["lmp-bilesenleri"]
+    assert lesson["track"] == "fiyat"
+    assert lesson["as_of"] == "2026-10-30"
+    assert lesson["labs"] == ["lmp-3bara"]
+    body = lesson["html"]
+    assert '<div class="kopru">' in body
+    assert '<div class="formul">' in body
+    assert '<div class="math block">' in body
+    assert r"LMP_i = \lambda + MCC_i + MLC_i" in body
+    assert '<div class="lab-embed" data-lab="lmp-3bara"></div>' in body
+    assert r'<span class="math">\lambda</span>' in body
+
+
+def test_lesson_sources_keep_their_section_and_lose_bad_links(paths):
+    _, data = build(paths)
+    assert data["lessons"]["lmp-bilesenleri"]["sources"] == [
+        {
+            "title": "PJM Manual 28: Operating Agreement Accounting",
+            "url": "https://example.com/m28.pdf",
+            "section": "5.1",
+        },
+        {"title": "Kötü bağlantı", "url": "", "section": "1"},
+    ]
+
+
+def test_a_quiz_question_with_a_bad_answer_is_dropped_and_reported(paths):
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["lessons"]["lmp-bilesenleri"]["quiz"] == [
+        {
+            "q": "LMP kaç bileşenden oluşur?",
+            "choices": ["Bir", "İki", "Üç"],
+            "answer": 2,
+            "why": "Enerji, tıkanıklık ve kayıp.",
+        }
+    ]
+    assert any("lmp-bilesenleri" in warning for warning in report.warnings)
+
+
+def test_a_lesson_status_other_than_the_two_allowed_reads_as_taslak(paths):
+    lesson = paths.dashboard_content / "lessons" / "lmp-bilesenleri.md"
+    replace_in(lesson, "status: taslak", "status: verified")
+    _, data = build(paths)
+    assert data["lessons"]["lmp-bilesenleri"]["status"] == "taslak"
+    assert data["tracks"][0]["lessons"][0]["status"] == "taslak"
+
+
+def test_a_lesson_outside_the_curriculum_is_kept_and_reported(paths):
+    stray = paths.dashboard_content / "lessons" / "kayip-ders.md"
+    stray.write_text("---\ntitle: Kayıp ders\ntrack: fiyat\n---\n\nMetin.\n", encoding="utf-8")
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["lessons"]["kayip-ders"]["title"] == "Kayıp ders"
+    assert any("kayip-ders" in warning for warning in report.warnings)
+
+
+def test_a_lesson_that_cannot_be_read_stays_planned(paths):
+    lesson = paths.dashboard_content / "lessons" / "lmp-bilesenleri.md"
+    lesson.write_text("---\ntitle: [unclosed\n---\n\nMetin.\n", encoding="utf-8")
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["lessons"] == {}
+    assert data["tracks"][0]["lessons"][0]["status"] == "plan"
+    assert any("lmp-bilesenleri" in warning for warning in report.warnings)
+
+
+def test_labs_markets_and_atlas_come_from_content(paths):
+    _, data = build(paths)
+    assert data["labs"] == [
+        {
+            "id": "lmp-3bara",
+            "title": "3 baralı LMP",
+            "summary": "Üç baralı bir ağda LMP hesabı.",
+            "track": "fiyat",
+            "lesson": "lmp-bilesenleri",
+        }
+    ]
+    markets = by_id(data["markets"])
+    assert markets["pjm"]["guide"] == "wholesale-power-market-design-field-guide"
+    assert markets["pjm"]["states"] == ["PA", "NJ", "OH"]
+    assert markets["pjm"]["facts"] == [{"label": "Zirve yük", "value": "165 GW"}]
+    assert markets["ercot"]["guide"] == ""
+
+    systems = by_id(data["atlas"]["systems"])
+    assert "<strong>PTF</strong>" in systems["pjm-dataminer"]["html"]
+    assert systems["kirik-baglanti"]["url"] == ""
+    assert data["atlas"]["crosswalk"] == [
+        {
+            "topic": "Gün öncesi fiyat",
+            "eptr": "PTF",
+            "us": [
+                {
+                    "system": "pjm-dataminer",
+                    "name": "da_hrl_lmps",
+                    "note": "Bara bazında saatlik LMP.",
+                }
+            ],
+        }
+    ]
+
+
+def test_content_may_be_a_bare_list(paths):
+    (paths.dashboard_content / "labs.yaml").write_text(
+        "- id: tek-lab\n  title: Tek lab\n", encoding="utf-8"
+    )
+    _, data = build(paths)
+    assert [lab["id"] for lab in data["labs"]] == ["tek-lab"]
+
+
+# Podcasts
+
+
+def test_episodes_hold_selected_or_mined_only(paths):
+    _, data = build(paths)
+    assert [episode["id"] for episode in data["episodes"]] == [
+        CAPACITY,
+        SELECTED_ONLY,
+        MINED_ONLY,
+    ]
+    assert data["stats"]["episodes"] == 4
+
+
+def test_an_episode_joins_catalog_transcript_and_extraction(paths):
+    _, data = build(paths)
+    episodes = by_id(data["episodes"])
+    assert episodes[CAPACITY] == {
+        "id": CAPACITY,
+        "show": "gridtalk",
+        "title": "Capacity Markets Explained",
+        "date": "2024-05-22",
+        "minutes": 60,
+        "transcript": "asr-parakeet",
+        "mined": True,
+        "signal": 5,
+        "one_liner": "Why capacity prices jumped in the last PJM auction.",
+        "summary": "A long summary of the argument about capacity prices.",
+        "url": "https://example.com/ep1",
+    }
+    selected = episodes[SELECTED_ONLY]
+    assert (selected["minutes"], selected["transcript"], selected["url"]) == (30, "", "")
+    assert (selected["mined"], selected["signal"], selected["one_liner"]) == (False, 0, "")
+    assert episodes[MINED_ONLY]["minutes"] == 0
+
+
+def test_a_selection_row_outside_the_catalog_is_skipped_and_reported(paths):
+    with paths.selection.open("a", encoding="utf-8") as stream:
+        stream.write('{"rank":3,"episode_id":"gone","duration_sec":600}\n')
+    report = build_dashboard(paths)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert "gone" not in {episode["id"] for episode in data["episodes"]}
+    assert data["stats"]["selected"] == 3
+    assert any("catalog" in warning for warning in report.warnings)
+
+
+def test_shows_count_the_whole_catalog(paths):
+    _, data = build(paths)
+    shows = by_id(data["shows"])
+    grid = shows["gridtalk"]
+    assert (grid["episodes"], grid["last_episode"]) == (4, "2024-05-22")
+    assert grid["url"] == "https://example.com/gridtalk"
+    assert grid["hosts"] == ["Ada Example"]
+    quiet = shows["quiet-show"]
+    assert (quiet["episodes"], quiet["last_episode"], quiet["url"]) == (0, "", "")
+
+
+# Evidence
+
+
+def test_evidence_covers_claims_numbers_predictions_and_findings(paths):
+    _, data = build(paths)
+    evidence = data["evidence"]
+    assert evidence["totals"] == {"claims": 3, "numbers": 1, "predictions": 1}
+    assert evidence["shown"] == evidence["totals"]
+    assert [item["kind"] for item in evidence["items"]] == [
+        "claim",
+        "number",
+        "prediction",
+        "claim",
+        "claim",
+    ]
+    assert [item["source"] for item in evidence["items"]] == [
+        CAPACITY,
+        CAPACITY,
+        CAPACITY,
+        "joskow2007reliability",
+        MINED_ONLY,
+    ]
+
+
+def test_evidence_items_carry_their_source_and_citation(paths):
+    _, data = build(paths)
+    claim, number, prediction, finding, untimed = data["evidence"]["items"]
+    assert claim == {
+        "kind": "claim",
+        "text": "Capacity prices rose tenfold in one auction.",
+        "pillars": ["capacity-adequacy"],
+        "source": CAPACITY,
+        "source_title": "Capacity Markets Explained",
+        "citation": "Grid Talk 12:34",
+        "as_of": "2024-05-22",
+        "confidence": "high",
+    }
+    assert number["text"] == "PJM capacity price: 269.92 $/MW-day (PJM, as of 2025)"
+    assert (number["as_of"], number["citation"]) == ("2025", "Grid Talk 1:02:03")
+    assert number["confidence"] == ""
+    assert prediction["text"] == "Prices will stay high through 2027."
+    assert finding["text"] == "Price caps create a missing money problem."
+    assert finding["source_title"] == "Reliability and Competitive Electricity Markets"
+    assert finding["citation"] == "Joskow 2007 p. 12"
+    assert finding["as_of"] == "2007"
+    assert untimed["citation"] == "Grid Talk ¶12"
+
+
+def test_a_broken_extraction_is_skipped(paths):
+    (paths.mined_episodes / "broken.json").write_text("{not json", encoding="utf-8")
+    (paths.mined_episodes / "listed.json").write_text("[1, 2]", encoding="utf-8")
+    bad_shapes = {"claims": "none", "signal": "high", "numbers": [3], "predictions": None}
+    (paths.mined_episodes / "odd.json").write_text(json.dumps(bad_shapes), encoding="utf-8")
+    _, data = build(paths)
+    assert data["evidence"]["totals"] == {"claims": 3, "numbers": 1, "predictions": 1}
+
+
+# The size cap
+
+
+def test_the_size_cap_keeps_the_strongest_evidence_and_records_real_totals(paths):
+    full = build_dashboard(paths)
+    cap = full.total - 150
+    report = build_dashboard(paths, max_bytes=cap)
+    page = report.output.read_bytes()
+    assert len(page) == report.total <= cap
+    evidence = page_data(page.decode("utf-8"))["evidence"]
+    assert evidence["totals"] == {"claims": 3, "numbers": 1, "predictions": 1}
+    assert 0 < sum(evidence["shown"].values()) < 5
+    assert sum(evidence["shown"].values()) == len(evidence["items"])
+    assert MINED_ONLY not in {item["source"] for item in evidence["items"]}
+    assert CAPACITY in {item["source"] for item in evidence["items"]}
+
+
+def test_a_page_too_large_without_evidence_is_reported(paths):
+    report = build_dashboard(paths, max_bytes=1000)
+    data = page_data(report.output.read_text(encoding="utf-8"))
+    assert data["evidence"]["shown"] == {"claims": 0, "numbers": 0, "predictions": 0}
+    assert data["evidence"]["totals"]["claims"] == 3
+    assert report.over_budget
+    assert any("1000" in warning or "budget" in warning for warning in report.warnings)
+
+
+def test_the_limit_is_the_page_contract_limit():
+    assert MAX_PAGE_BYTES == 16_000_000
+
+
+# Untrusted data
+
+
+def test_a_hostile_title_cannot_escape_the_json_block(paths):
+    clean = len(script_tags(build_dashboard(paths).output.read_text(encoding="utf-8")))
+    replace_in(
+        paths.catalog_episodes / "gridtalk.jsonl",
+        "Capacity Markets Explained",
+        HOSTILE,
+    )
+    replace_in(
+        paths.registry / "shards" / "library" / "capacity-adequacy.yaml",
+        "Reliability and Competitive Electricity Markets",
+        HOSTILE,
+    )
+    page, data = build(paths)
+    assert len(script_tags(page)) == clean
+    assert "<script>alert(1)" not in page
+    assert by_id(data["episodes"])[CAPACITY]["title"] == HOSTILE
+    assert by_id(data["documents"])["joskow2007reliability"]["title"] == HOSTILE
+    assert data["evidence"]["items"][0]["source_title"] == HOSTILE
+
+
+def test_embedded_json_escapes_what_could_end_a_script():
+    text = embed_json({"a": "<>&  "})
+    assert text == '{"a":"\\u003c\\u003e\\u0026\\u2028\\u2029"}'
+    assert json.loads(text) == {"a": "<>&  "}
+
+
+def test_embedded_json_keeps_turkish_letters_and_survives_a_lone_surrogate():
+    assert embed_json("şğıİ") == '"şğıİ"'
+    embed_json("\ud83d").encode("utf-8")
+
+
+@pytest.mark.parametrize(
+    "url",
+    ["https://example.com/a?b=c#d", "http://example.com", "HTTPS://EXAMPLE.COM/x"],
+)
+def test_web_urls_pass(url):
+    assert safe_url(url) == url
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "javascript:alert(1)",
+        " JaVaScRiPt:alert(1)",
+        "java\nscript:alert(1)",
+        "data:text/html,<script>alert(1)</script>",
+        "vbscript:msgbox(1)",
+        "ftp://example.com/file",
+        "file:///etc/passwd",
+        "//example.com",
+        "/relative/path",
+        "https://",
+        "http://exa mple.com",
+        'https://example.com/"onmouseover="alert(1)',
+        "",
+        None,
+        5,
+    ],
+)
+def test_everything_else_is_dropped(url):
+    assert safe_url(url) == ""
+
+
+def test_a_javascript_url_is_dropped_everywhere(paths):
+    edit_yaml(
+        paths.registry / "shards" / "library" / "capacity-adequacy.yaml",
+        lambda raw: raw["datasets"][0].update(url="javascript:alert(1)"),
+    )
+    page, data = build(paths)
+    assert by_id(data["shows"])["quiet-show"]["url"] == ""
+    assert by_id(data["episodes"])[SELECTED_ONLY]["url"] == ""
+    assert data["datasets"][0]["url"] == ""
+    assert "javascript:alert" not in page
+
+
+# Markdown
+
+
+def test_dollar_amounts_stay_text():
+    rendered = html("Paid $269.92/MW-day and $300 in total.")
+    assert "math" not in rendered
+    assert "$269.92/MW-day and $300" in rendered
+
+
+def test_a_price_after_a_digit_is_not_math():
+    assert "math" not in html("Spot 20$/MWh ve vadeli 30$/MWh oldu.")
+
+
+def test_a_closing_dollar_needs_text_on_its_left():
+    assert "math" not in html("a $x $ b")
+
+
+def test_inline_math_keeps_its_tex_as_text():
+    assert html(r"Fiyat $\lambda_i$ olur.") == (
+        '<p>Fiyat <span class="math">\\lambda_i</span> olur.</p>\n'
+    )
+
+
+def test_math_can_open_a_line_that_ends_in_a_digit():
+    assert '<span class="math">x</span>' in html("$x$ değeri 5")
+
+
+def test_math_text_is_escaped():
+    assert '<span class="math">a&lt;b</span>' in html("$a<b$ olsun.")
+
+
+def test_display_math_is_a_block():
+    rendered = html("$$\n\\sum_i x_i < 1\n$$\n")
+    assert rendered == '<div class="math block">\\sum_i x_i &lt; 1</div>\n'
+
+
+@pytest.mark.parametrize("name", ["kopru", "formul", "ornek", "veri", "dikkat"])
+def test_containers_become_classed_blocks(name):
+    assert html(f"::: {name}\nMetin\n:::\n") == f'<div class="{name}">\n<p>Metin</p>\n</div>\n'
+
+
+def test_an_unknown_container_stays_text():
+    assert "<div" not in html("::: uyari\nMetin\n:::\n")
+
+
+def test_a_lab_embed_is_a_block():
+    assert html("{{lab:lmp-3bara}}") == '<div class="lab-embed" data-lab="lmp-3bara"></div>\n'
+
+
+def test_a_lab_embed_ends_a_paragraph():
+    assert html("Metin\n{{lab:lmp-3bara}}\n") == (
+        '<p>Metin</p>\n<div class="lab-embed" data-lab="lmp-3bara"></div>\n'
+    )
+
+
+def test_a_lab_id_with_markup_stays_text():
+    rendered = html('{{lab:"><img src=x onerror=alert(1)>}}')
+    assert "lab-embed" not in rendered
+    assert "<img" not in rendered
+
+
+def test_github_tables_render():
+    rendered = html("| A | B |\n|---|---|\n| 1 | 2 |\n")
+    assert "<table>" in rendered
+    assert "<th>A</th>" in rendered
+    assert "<td>2</td>" in rendered
+
+
+def test_raw_html_is_off():
+    rendered = html('<script>alert(1)</script>\n\n<b onclick="x()">kalın</b>')
+    assert "<script" not in rendered
+    assert "<b " not in rendered
+    assert "&lt;b onclick" in rendered
+
+
+@pytest.mark.parametrize(
+    ("source", "kept"),
+    [
+        ("[metin](javascript:alert(1))", "metin"),
+        ("[metin](data:text/html;base64,AAAA)", "metin"),
+        ("[metin](/relative)", "metin"),
+        ("[metin][ref]\n\n[ref]: vbscript:x", "metin"),
+    ],
+)
+def test_links_keep_only_web_urls(source, kept):
+    rendered = html(source)
+    assert "<a " not in rendered
+    assert kept in rendered
+    assert "javascript:" not in rendered
+
+
+def test_web_links_open_in_a_new_tab():
+    assert html("[PJM](https://pjm.com/a)") == (
+        '<p><a href="https://pjm.com/a" target="_blank" rel="noopener noreferrer">PJM</a></p>\n'
+    )
+
+
+def test_images_become_their_alt_text():
+    rendered = html("![Harita](https://example.com/tracker.png)")
+    assert "<img" not in rendered
+    assert "tracker.png" not in rendered
+    assert "Harita" in rendered
+
+
+def test_a_comment_line_is_dropped():
+    assert html("Önce\n\n<!--PART2-->\n\nSonra") == "<p>Önce</p>\n<p>Sonra</p>\n"
+
+
+def test_block_anchors_are_dropped():
+    assert html("Bir iddia. ^t001234") == "<p>Bir iddia.</p>\n"
+    assert html("Bir iddia. ^p0012\nDevamı") == "<p>Bir iddia.\nDevamı</p>\n"
+
+
+def test_a_caret_in_text_stays():
+    assert "x ^2" in html("Birim x ^2")
+
+
+TARGETS = link_targets(
+    guides=[{"id": "grid-guide", "title": "Grid Fundamentals Field Guide"}],
+    terms=[{"id": "lmp", "name": "Locational Marginal Price", "aliases": ["LMP"]}],
+)
+
+
+def test_wikilinks_to_guides_and_terms_become_app_links():
+    rendered = html("[[Grid Fundamentals Field Guide]] ve [[LMP|fiyat]]", TARGETS)
+    assert '<a href="#rehber-grid-guide">Grid Fundamentals Field Guide</a>' in rendered
+    assert '<a href="#terim-lmp">fiyat</a>' in rendered
+
+
+def test_a_wikilink_to_an_unknown_note_is_plain_text():
+    assert html("[[Unknown Note]] ve [[Other|metin]]", TARGETS) == "<p>Unknown Note ve metin</p>\n"
+
+
+def test_block_references_are_dropped_from_wikilinks():
+    rendered = html("[[Volts 2024 Title (Transcript)#^t001234|Volts 12:34]]", TARGETS)
+    assert rendered == "<p>Volts 12:34</p>\n"
+    known = html("[[Locational Marginal Price#^t001234|fiyat]]", TARGETS)
+    assert known == '<p><a href="#terim-lmp">fiyat</a></p>\n'
+
+
+def test_a_wikilink_label_is_text():
+    rendered = html("[[Unknown|<img src=x onerror=alert(1)>]]", TARGETS)
+    assert "<img" not in rendered
+
+
+def test_a_wikilink_in_a_table_keeps_its_label():
+    rendered = html("| A |\n|---|\n| [[Locational Marginal Price\\|LMP]] |\n", TARGETS)
+    assert '<td><a href="#terim-lmp">LMP</a></td>' in rendered
+
+
+def test_a_wikilink_in_code_stays_literal():
+    assert "<code>[[LMP]]</code>" in html("`[[LMP]]`", TARGETS)
+
+
+def test_heading_ids_are_ascii_and_unique():
+    rendered = render_markdown("## Nasıl çalışır\n\n### İlk şart\n\n## Nasıl çalışır\n", {})
+    assert rendered.headings == [
+        {"id": "h-nasil-calisir", "text": "Nasıl çalışır", "level": 2},
+        {"id": "h-ilk-sart", "text": "İlk şart", "level": 3},
+        {"id": "h-nasil-calisir-2", "text": "Nasıl çalışır", "level": 2},
+    ]
+    assert '<h2 id="h-nasil-calisir">' in rendered.html
+
+
+def test_a_heading_with_inline_markup_lists_its_plain_text():
+    rendered = render_markdown("## **Kalın** $x$ ve [[LMP|fiyat]]\n", TARGETS)
+    assert rendered.headings[0]["text"] == "Kalın x ve fiyat"
+
+
+def test_guides_link_to_guides_and_terms_they_know(paths):
+    _, data = build(paths)
+    guides = by_id(data["guides"])
+    guide = guides["capacity-markets-and-resource-adequacy-field-guide"]
+    assert guide["title"] == "Capacity Markets and Resource Adequacy Field Guide"
+    assert (guide["status"], guide["as_of"]) == ("draft", "2026-10-20")
+    assert guide["pillars"] == ["capacity-adequacy"]
+    assert [heading["text"] for heading in guide["headings"]] == [
+        "The Short Version",
+        "The Price",
+    ]
+    body = guide["html"]
+    assert (
+        '<a href="#rehber-wholesale-power-market-design-field-guide">'
+        "Wholesale Power Market Design Field Guide</a>"
+    ) in body
+    assert '<a href="#terim-locational-marginal-price">LMP</a>' in body
+    assert '<a href="#terim-pjm-interconnection">PJM</a>' in body
+    assert "a missing note" in body
+    assert "No Such Note" not in body
+    assert "[[" not in body
+    assert "$269.92/MW-day and $300" in body
+    assert '<div class="math block">' in body
+
+
+# The page
+
+
+def test_the_page_follows_the_page_contract(paths):
+    page, _ = build(paths)
+    assert page.startswith("<!doctype html>")
+    assert '<html lang="tr">' in page
+    assert "<title>ABD Enerji Bilgi Bankası</title>" in page[:8192]
+    assert 'name="viewport"' in page[:8192]
+    assert "viewport-fit=cover" in page[:8192]
+    assert '<meta charset="utf-8">' in page[:1024]
+
+
+GUTTERS = (
+    "padding-left: max(16px, env(safe-area-inset-left, 0px));",
+    "padding-right: max(16px, env(safe-area-inset-right, 0px));",
+)
+SIDES_META = '<meta name="claude:viewport-fit-sides" content="cover">'
+
+
+@pytest.mark.parametrize(
+    ("rules", "expected"),
+    [
+        ((), False),
+        (GUTTERS[:1], False),
+        (GUTTERS[1:], False),
+        (GUTTERS, True),
+    ],
+)
+def test_the_sides_meta_needs_both_gutters(paths, rules, expected):
+    with (paths.dashboard_app / "30-layout.css").open("w", encoding="utf-8") as stream:
+        stream.write("body {" + " ".join(rules) + "}\n")
+    page, _ = build(paths)
+    assert (SIDES_META in page) is expected
+
+
+def test_vendored_fonts_become_base64_font_faces(paths):
+    page, _ = build(paths)
+    latin = (paths.dashboard_vendor / "fonts" / "barlow" / "barlow-latin-400-normal.woff2")
+    encoded = base64.b64encode(latin.read_bytes()).decode("ascii")
+    assert f"data:font/woff2;base64,{encoded}" in page
+    assert 'font-family:"Barlow";font-style:normal;font-weight:400' in page
+    assert 'font-family:"Source Serif 4";font-style:italic;font-weight:400' in page
+    assert "U+0000-00FF,U+0131" in page
+    assert "U+0100-02BA" in page
+
+
+def test_katex_css_is_inlined_with_woff2_only(paths):
+    page, _ = build(paths)
+    font = paths.dashboard_vendor / "katex" / "fonts" / "KaTeX_Main-Regular.woff2"
+    encoded = base64.b64encode(font.read_bytes()).decode("ascii")
+    assert f'src:url(data:font/woff2;base64,{encoded}) format("woff2")' in page
+    assert "url(fonts/" not in page
+    assert "truetype" not in page
+
+
+def test_assets_come_in_the_specified_order(paths):
+    page, _ = build(paths)
+    positions = [
+        page.index("@font-face"),
+        page.index(".katex{"),
+        page.index(".core {"),
+        page.index(".extra {"),
+        page.index("window.katex"),
+        page.index("window.KB ="),
+        page.index("addEventListener"),
+        page.index("KB.registerLab"),
+        page.index('id="kb-data"'),
+    ]
+    assert positions == sorted(positions)
+
+
+def test_inlined_script_text_cannot_close_its_tag(paths):
+    page, _ = build(paths)
+    assert len(script_tags(page)) == 5
+    assert "<\\/script> stays inside this string" in page
+
+
+def test_a_missing_vendor_folder_is_reported(tmp_path):
+    report = build_dashboard(Paths(tmp_path / "bare"))
+    assert any("KaTeX" in warning for warning in report.warnings)
+
+
+# Determinism
+
+
+def test_two_builds_are_byte_identical(paths):
+    first = build_dashboard(paths).output.read_bytes()
+    second = build_dashboard(paths).output.read_bytes()
+    assert first == second
+
+
+def test_builds_do_not_depend_on_the_hash_seed(paths):
+    pages = []
+    for seed in ("1", "2"):
+        env = {**os.environ, "KB_ROOT": str(paths.root), "PYTHONHASHSEED": seed}
+        subprocess.run(
+            [sys.executable, "-m", "kb.cli", "dashboard", "build"],
+            env=env,
+            check=True,
+            capture_output=True,
+        )
+        pages.append(paths.dashboard_output.read_bytes())
+    assert pages[0] == pages[1]
+
+
+# The command
+
+
+def test_the_command_prints_the_output_and_each_section(paths):
+    result = CliRunner().invoke(app, ["dashboard", "build"])
+    assert result.exit_code == 0, result.output
+    assert str(paths.dashboard_output) in result.output
+    for section in TOP_LEVEL:
+        assert section in result.output
+    assert paths.dashboard_output.exists()
+
+
+def test_the_open_flag_opens_the_page(paths, monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        dashboard_command.subprocess, "run", lambda args, **_: calls.append(args)
+    )
+    result = CliRunner().invoke(app, ["dashboard", "build", "--open"])
+    assert result.exit_code == 0, result.output
+    assert calls == [["open", str(paths.dashboard_output)]]
+
+
+def test_without_the_flag_nothing_opens(paths, monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        dashboard_command.subprocess, "run", lambda args, **_: calls.append(args)
+    )
+    CliRunner().invoke(app, ["dashboard", "build"])
+    assert calls == []
+
+
+def test_the_command_fails_when_the_page_is_over_the_limit(paths, monkeypatch):
+    monkeypatch.setattr(dashboard_command, "MAX_PAGE_BYTES", 1000)
+    result = CliRunner().invoke(app, ["dashboard", "build"])
+    assert result.exit_code == 1
+
+
+# The vendored assets in the repo
+
+
+def test_vendor_keeps_licences_and_a_readme():
+    assert (VENDOR / "README.md").is_file()
+    for family in ("katex", "fonts/barlow", "fonts/barlow-semi-condensed", "fonts/source-serif-4"):
+        assert (VENDOR / family / "LICENSE").is_file(), family
+
+
+def test_vendor_holds_woff2_fonts_only():
+    assert len(list((VENDOR / "katex" / "fonts").glob("*"))) == 20
+    assert not [path for path in VENDOR.rglob("*") if path.suffix in (".ttf", ".woff")]
+
+
+@pytest.mark.parametrize(
+    ("family", "faces"),
+    [
+        ("barlow", ("400-normal", "500-normal", "600-normal")),
+        ("barlow-semi-condensed", ("400-normal", "500-normal", "600-normal")),
+        ("source-serif-4", ("400-normal", "400-italic", "600-normal")),
+    ],
+)
+def test_vendor_has_both_subsets_of_every_face(family, faces):
+    expected = {
+        f"{family}-{subset}-{face}.woff2" for subset in ("latin", "latin-ext") for face in faces
+    }
+    found = {path.name for path in (VENDOR / "fonts" / family).glob("*.woff2")}
+    assert found == expected
+
+
+def test_the_real_vendor_folder_inlines_completely(paths):
+    shutil.rmtree(paths.dashboard_vendor)
+    shutil.copytree(VENDOR, paths.dashboard_vendor)
+    page, _ = build(paths)
+    assert page.count("data:font/woff2;base64,") == 38
+    assert "url(fonts/" not in page
+    assert ".ttf" not in page
