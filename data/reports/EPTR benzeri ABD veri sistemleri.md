@@ -4,6 +4,8 @@ ABD'de EPTR'nin tek bir karşılığı yok. EPİAŞ'ın tek hesapla sunduğu ver
 
 Durum tarihi 2026-11-01'dir. Etiketler: **[C]** araştırma ekibinin o gün yaptığı salt okunur canlı test, **[B]** okunan birincil kaynak (kanun, tarife, manuel, operatör dosyası), **[İ]** ikincil kaynak (bir operatör hakkında istemci kodu, satıcı metni, basın; istemcinin kendi davranışı için kodu birincil sayılır). Doğrulama notu yalnız [C] ve [B]'yi teyit sayar; yalnız [İ]'ye dayanan iddia, birincil metin okunana kadar kanıtlanmamış kabul edilmelidir. D teslimat günü, D-1 önceki gün, M+1 sonraki aydır (EPDK listelerindeki G ve A kodlarının karşılığı). Saatler aksi yazılmadıkça operatörün yerel saatidir.
 
+Hesap bölümü de bu dosyadadır: clearing ve settlement'ın ardından rezerv, kapasite, iletim hakları, virtual ve hedge, tarifeler, teşvikler ve gazın formülleri gelir. Hesapların araştırma tarihi 2026-11-01, kurtarma ve yeniden hesap kontrolü 2026-11-02'dir. Açılmayan birincil metinler ve çözülemeyen uyuşmazlıklar ilgili hesapta belirtilir.
+
 ## Tek hesabın yerinde dört katman var, çünkü ABD yasası özel yayıncılara yaslanıyor
 
 Türkiye'de görev tek kurumda toplanır. [2026 tarihli yönetmeliğin](https://www.resmigazete.gov.tr/eskiler/2026/02/20260214-5.htm) 6(1) maddesi Şeffaflık Platformu'nu EPİAŞ'a verir, [Karar 14968](https://www.resmigazete.gov.tr/eskiler/2026/10/20261020-12.pdf) ise 2027-01-01'den itibaren 151 satırda her verinin kaynağını, çözünürlüğünü ve yayın zamanını yazar **[B]**. ABD yasası ters uçtan başlar. [FPA 220(a)(4)](https://www.law.cornell.edu/uscode/text/16/824t) FERC'e mevcut fiyat yayıncılarına "to the maximum extent possible" dayanmasını söyler ve federal elektronik sisteme ancak onlar yetersiz kalırsa izin verir; aynı maddenin (f) fıkrası ERCOT içindeki işlemleri kapsam dışı bırakır **[B]**. Sonuç olarak ortak liste, ortak login veya tek yayıncı yoktur: her form ve her tarife kendi verisini tanımlar.
@@ -1437,7 +1439,2143 @@ Yüzen k eşdeğeri, 3.400 TL RT fiyatı üzerinde: sessiz gün yüzde 0,00, yal
 
 **Türkiye karşılığı.** Bu hesabın kendisi karşılaştırmadır.
 
-<!-- HESAPLAMALAR -->
+#### S8. SPP Uninstructed Resource Deviation
+
+**Ne üretir, kim öder.** Operating Tolerance dışına çıkan kaynağa 5 dakikalık ücret üretir. Kaynak öder, tahsilat Asset Owner'lara RT load ratio share ile dağıtılır. Aynı URD MWh'leri RUC make-whole dağıtımına da girer.
+
+**Formül.**
+
+$$
+\text{RtURD5minAmt}=\begin{cases}\dfrac{(|URD|-Tol)\,|\text{RtLmp5minPrc}|}{12}&|URD|>Tol\ \text{ve XmptDev5minFlg}=0\\0&\text{diğer}\end{cases}
+$$
+
+$$
+Tol=\begin{cases}\min(20,\ \max(5,\ 0{,}05\,P^{\max}))&P^{\max}>50\text{ MW}\\0{,}10\,P^{\max}&P^{\max}\le50\text{ MW}\end{cases},\qquad\text{RtURDDistHrlyAmt}=\text{RtURDBaaHrlyAmt}\times\text{RtLoadRatioShareHrlyFct}\times(-1)
+$$
+
+$URD$ gerçek ortalama MW eksi ramp'lı Setpoint ortalaması (MW), $P^{\max}$ RTBM Maximum Emergency limiti (MW), LMP mutlak değerle alınır. Blok DR Economic limiti, depolama şarj ve deşarj limitinin büyüğünü kullanır.
+
+**Kaynak.** [SPP Protocols v120](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) §4.4.4.1, PDF s. 207-209, 2026-10-16 **[B]**. Guide 3.1 §2.7.40-41, PDF s. 374-375, 396 **[B]**. Cümle v108'de (2024-07-16) yok, v110'da (2025-01-21) var; v109 kontrol edilmedi.
+
+**Piyasalar arası fark.** S12 tablosu.
+
+**Örnek (temsilî).** 200 MW kaynak, Setpoint 150 MW, çıkış saat ortasında 125 MW'a düşer. Tolerans yüzde 5 × 200 = 10 MW. 4. aralık: çıkış 130, URD 20, aşım 10 MW, LMP \$52: $10\times52/12=\$43,33$. 5 ile 8. aralıklar \$75,00, \$77,50, \$58,00, \$20,83, kalanlar sıfır. Saatlik **\$274,67**. 8,917 MWh URD RUC dağıtımına girer. Yüzde 12 load ratio share'li Asset Owner \$32,96 alır.
+
+**Yayımlanan veri.** `RtURD5minAmt`, `RtURDHrlyAmt`, `RtURDDistHrlyAmt`, özel ekstre **[B]**. Kamu serisi bulunamadı.
+
+**Türkiye karşılığı.** KÜPST. Yapı aynıdır, eşit toleransta SPP $1/0,05=20$ kat fiyatlar.
+
+| Terim | KÜPST | SPP URD |
+|---|---|---|
+| Referans | BUDÜP, talimat sonrası plan | Ramp'lı Setpoint, talimatın kendisi |
+| Sapma | $\lvert(UEVM-UEÇM)-BUDÜP\rvert$ | $\lvert URD\rvert$ |
+| Tolerans | $m\times BUDÜP$; termik %5, rüzgâr %15, güneş %8 | $P^{\max}$'ın %5'i, 5 ile 20 MW arası; 50 MW altı %10 |
+| Yalnız aşım | Evet | Evet |
+| Fiyat tabanı | $\max(750,NPTF,SMF)$ | $\lvert LMP\rvert$ |
+| Katsayı | 0,05; arızada 0,08; depolamada 0,10 | 1 |
+| Dönem | Saat | 5 dakika |
+| Paranın gittiği yer | SBDT | Yük, load ratio share |
+| Enerji settlement'ının üstüne biner mi? | Evet | Evet |
+
+#### S9. MISO Excessive ve Deficient Energy
+
+**Ne üretir, kim öder.** Bir saatte en az 4 ardışık kötü aralıkta MISO Failure to Follow Dispatch bayrağı koyar. Üst eşik üstü enerji az ödenir, dispatch dışı enerjiye congestion yazılır, regülasyon ve kısa vadeli rezerv ödemesi geri alınır, hacim RT RSG dağıtımına girer. Kaynak öder.
+
+**Formül.** Generation Resource, aralık başına:
+
+$$
+Band_i=\min\Big(30,\ \max\big(6,\ \min(5\,RT\_RR_i,\ \%12\times AVG\_SP)\big)\Big)
+$$
+
+$$
+EXE\_T_i=AVG\_SP_i+Band_i-\min(RAMP\_ADJ,0),\qquad DFE\_T_i=AVG\_SP_i-Band_i-\max(RAMP\_ADJ,0)
+$$
+
+$$
+EXE\_INT=\max(-RES\_LP\_VOL-EXE\_T_i,0),\qquad DFE\_INT=\max\big(DFE\_T_i-\max(-RES\_LP\_VOL,0),0\big)
+$$
+
+$$
+FFDF\_HRLY=1\iff\text{EXE\_INT veya DFE\_INT saat içinde en az 4 ardışık aralıkta sıfırdan farklı}
+$$
+
+Yalnız bayrak varken:
+
+$$
+NXE_i=\min(-RES\_LP\_VOL,\ EXE\_T_i),\qquad EXP_i=\min\big(RT\_LMP\_EN\_INT,\ \max(Offer@AVG\_BP,0)\big)
+$$
+
+$$
+RT\_ASM\_EXE\_CPN=\sum_i\big(EXE_i\times EXP_i\times(-1)+EEW_i\times EWP_i\big)/12
+$$
+
+$$
+FFDF\_CH_i=\begin{cases}-LMP\_CC\times EXE_i/12&EXE_i\ne0,\ LMP\_CC<0\\LMP\_CC\times DFE_i/12&DFE_i\ne0,\ LMP\_CC>0\end{cases}
+$$
+
+`AVG_SP` ortalama setpoint (MW), `RT_RR` ramp (MW/dk), `RAMP_ADJ` paylaşılan ramp düzeltmesi, `RES_LP_VOL` profilli hacim (enjeksiyonda negatif), `LMP_CC` congestion bileşeni, `EEW`, `EWP` depolama aşırı çekiş hacmi ve fiyatı. Dispatchable Intermittent Resource yüzde 4 ve tek aralık kullanır.
+
+**Kaynak.** MS-OP-031 r48 §D.3, §E.1, yürürlük 2026-06-01, PDF s. 25, 33-38 **[B]**. MS-OP-029 r59 D.24-D.26, yürürlük 2026-07-01 **[B]**.
+
+**Piyasalar arası fark.** Önce kalıcılığı test eden ve enerji ödemesini yöne göre kesen tek ISO'dur. Kısa kalmanın balancing dışındaki doğrudan maliyeti yalnız congestion terimidir ve yalnız pozitifken doğar.
+
+**Örnek (temsilî).** Setpoint 200 MW, ramp 4 MW/dk. Band $\min(30,\max(6,\min(20,24)))=20$, DFE_T 180, EXE_T 220. 4 ile 8. aralıkta çıkış 176, 172, 170, 171, 178: DFE_INT 4, 8, 10, 9, 2, beş ardışık, FFDF = 1. Saatlik DFE $33/12=2,750$ MWh. LMP_CC 9, 10, 10, 10, 9 ile FFDF_CH $(36+80+100+90+18)/12=324/12=$ **\$27,00**. Aşırı üretim varyantı: 5 aralıkta 240 MW, EXE_T 220, LMP \$55, offer \$38: 20 MW \$55 yerine \$38 alır, ödeme \$12.077,08'den \$11.935,42'ye iner, kesinti **\$141,67**. Bölünmüş varyant: altı kötü aralık 3 + 3 ise 4'e ulaşmaz, FFDF 0.
+
+**Yayımlanan veri.** `FFDF_HRLY`, `RT_ASM_EXE`, `RT_ASM_NXE`, `RT_FFDF_CHG_HR` **[B]**. Kamu serisi bulunamadı.
+
+**Türkiye karşılığı.** Fazla enerji kesintisi pozitif dengesizliğe benzer. Kalıcılık bayrağının en yakını Art. 102/A, 105/A'daki SMF ile YGSMF farkının yüklenmesi ve [Karar 14908](https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-9.pdf)'in yüzde 85, 80, 70 teslim oranlarıdır.
+
+#### S10. NYISO persistent undergeneration ve Compensable Overgeneration
+
+**Ne üretir, kim öder.** Base point altında kalan Supplier'a aralık başına ücret, üstünde kalana ödenmeyen enerji üretir.
+
+**Formül.**
+
+$$
+Charge=EnergyDiff\times\max(MPRC^{DAM},MPRC^{RT})\times\frac{S}{3600},\qquad EnergyDiff=\begin{cases}BP-Actual&\text{tolerans üstü}\\0&\text{negatif veya tolerans içi}\end{cases}
+$$
+
+$BP$ RTD Base Point (MW), $Actual$ sağlanan enerji (MW), $MPRC$ regülasyon kapasite fiyatı (\$/MW-saat), $S$ saniye. Tolerans sabit kısım UOL'nin yüzde 3'ü artı dinamik kısımdır (zaman sabiti başlangıçta 15 dakika). Fiyat enerji değil **regülasyon** fiyatıdır. Fazla tarafta ödeme $RTS_{iu}$ ile sınırlıdır: RT program artı UOL'nin yüzde 3'ü.
+
+**Kaynak.** NYISO MST Rate Schedule 3-A §15.3A.1, §15.3A.1.1, PDF s. 455, §2.3, §4.5.2.1.1 **[B]**. 70% UOL'ye ulaşmış Fixed Block Unit ve regülasyon sağlayan Supplier kapsam dışıdır. Rüzgâr ve güneş muaftır.
+
+**Piyasalar arası fark.** Rezerv ürününden fiyatlanan tek ücrettir. Metin toleransın düşüleceğini söylemez, bu yüzden uçurum olarak okuyoruz.
+
+**Örnek (temsilî, dinamik tolerans yok).** UOL 300, BP 250, gerçek 230, regülasyon \$12 DA, \$18 RT, 5 dk. Tolerans 9 MW, fark 20 MW, ücret $20\times18\times300/3600=$ **\$30,00**. 8 MW açıkta sıfır. Fazla: program 250, gerçek 270, DA 200, LBMP \$45: $RTS=259$, ödeme $(259-200)\times45/12=$ **\$221,25**, üst 11 MW \$41,25 ödenmez.
+
+**Yayımlanan veri.** Özel ekstre.
+
+**Türkiye karşılığı.** KÜPST biçim olarak, ama KÜPST toleransı düşer. Fazla tarafta Türkiye $\min(NPTF,SMF)(1-l)$ öder, NYISO yüzde 3 üstünde hiç ödemez.
+
+#### S11. PJM ve ISO-NE: ceza yok, MWh uplift dağıtımına girer
+
+**Ne üretir, kim öder.** Balancing Operating Reserve oranını taşıyan sapma MWh'i üretir. Ayrı ceza satırı yoktur.
+
+**Formül.** PJM, 5 dakikalık aralık:
+
+$$
+Dev_i=\begin{cases}|MW^{RT}_i-MW^{ref}_i|&\text{dispatch dışı ve }|MW^{RT}_i-MW^{ref}_i|/MW^{ref}_i>\%5\\0&\text{diğer}\end{cases}
+$$
+
+$$
+Dev^{gen}_h=\frac{1}{12}\sum_{i=1}^{12}Dev_i,\qquad\text{assessed}=\begin{cases}Dev^{gen}_h&Dev^{gen}_h\ge5\text{ MWh}\\0&\text{diğer}\end{cases}
+$$
+
+$MW^{ref}$ yüzde 10'dan fazla dispatch dışıysa ramp limitli desired MW, yüzde 20'den fazlaysa dispatch LMP desired MW, ünite düştüyse, çalışmadıysa veya dispatch edilemiyorsa DA program MW'ıdır. ISO-NE, saatlik: $Dev=|\text{sayaç}-\text{Desired Dispatch Point}|$, DDP'nin yüzde 5'i veya 5 MWh altında 0.
+
+**Kaynak.** M28 §5.3.2.3, PDF s. 64-65 **[B]**. [ISO-NE Appendix F](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf) §III.F.3.2, yürürlük 2026-11-01 **[B]**.
+
+**Piyasalar arası fark.** İki test de uçurumdur: bant içinde sapma sıfır, dışında tamamı sayılır. SPP ve KÜPST yalnız aşımı sayar. "5 MWh'ten az" ifadesi tam 5,000'in değerlendirildiği anlamına gelir.
+
+**Örnek (temsilî, PJM, 100 MW DA programlı dispatch edilemez ünite).** Sabit 5 MW sapma yüzde 5,0, üstünde değil: 0. Sabit 6 MW: 6,000 MWh. 5 aralıkta 10 MW: saatlik 4,167, 5'in altında: 0. 6 aralıkta 10 MW: 5,000 MWh. Tüm saat 30 MW: $30\times3,121=$ **\$93,63**.
+
+**Yayımlanan veri.** "Operating Reserve (Balancing) charges" **[B]**, oranlar monitor tablosunda.
+
+**Türkiye karşılığı.** Kamanın maliyet paylaştıran kısmı. PJM oranı k'nin aynasıdır: k sabit ve havuz değişken, PJM'de havuz belli ve oran değişkendir.
+
+#### S12. Aynı ıska her kuralda
+
+**Ne üretir, kim öder.** S8 ile S11 ve T5'i tek ıskada karşılaştırır. ERCOT ve CAISO formülü okunamadığından tabloda yoktur: ERCOT'ta Base Point Deviation Charge vardır, tahsilat load ratio share ile yüke gider, 2026 içindekiler sayfası bölümü "Set Point Deviation Charge" olarak yeniden adlandırılmış gösterir ([NPRR 285](https://www.ercot.com/files/docs/2010/10/13/285nprr_01_generation_resource_base_point_deviation_charge_c.doc), [Protocols](https://www.ercot.com/files/docs/2026/05/29/June-1-2026-Nodal-Protocols.pdf)) **[İ]**. CAISO'da dispatch sapması RTD LMP'den CC 64750 ile hesaplaşır, CC 6045 Balancing Test'te başarısızlık ücretidir, CC 6046 günlük ortalama mutlak UIE yüzde 5'ten veya 2 MW'tan (hangisi büyükse) azsa alınan kredidir **[İ]**. Yani Batı'da KÜPST toleransının en yakını ücret değil kredidir.
+
+**Örnek (temsilî).** 100 MW santral talimatını tam saat 30 MW ıskalar. RT LMP \$68,31, pozitif congestion \$8,00, regülasyon \$18,00.
+
+| Kural | Tolerans | Ücretlenen MWh | Oran | Doğrudan maliyet | \$/MWh |
+|---|---|---:|---:|---:|---:|
+| SPP URD | 5 MW, aşım | 25 | 68,31 | **\$1.707,75** | 56,92 |
+| NYISO | 3 MW, uçurum | 30 | 18,00 | **\$540,00** | 18,00 |
+| MISO FFDF_CH | 12 MW, aşım | 18 | 8,00 | **\$144,00** | 4,80 |
+| PJM sapma | Uçurum, %5 ve 5 MWh | 30 | 3,121 | **\$93,63** | 3,12 |
+| KÜPST, aynı fiyat \$ | 5 MW, aşım | 25 | 3,4155 | **\$85,39** | 2,85 |
+
+Hepsi normal balancing satırının üstüne biner. KÜPST'ün SPP'nin 20'de biri olması yanıltıcıdır: Türkiye aynı 30 MWh'e k kamasını da uygular (\$4,10/MWh) ve SPP 5 dakikalık bir kaçışı da ücretlendirir. Kama için RTO içinde eş yoktur, en yakını S27'deki Order 890 kademeleridir.
+
+#### Uplift ölçeği
+
+Bir fiyat, start ve no-load maliyeti olan üniteyi ödeyemediği için uplift doğar. Her ISO aynı niceliği hesaplar: $\max(0,\text{teklif edilen maliyet}-\text{piyasa geliri})$. Farklar netleşme penceresi, kimin ödediği ve hangi sapmanın sayıldığıdır.
+
+| ISO | Kalem | Tutar | Kaynak |
+|---|---|---:|---|
+| PJM | Enerji uplift kredisi 2025 | \$764,8 milyon, +%183,4 | [Monitor 2025 §4](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf) **[İ]** |
+| MISO | DA RSG 2025 | \$47,8 milyon, +%55 | [Potomac 2025](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf) **[İ]** |
+| NYISO | Garanti ödemesi 2025 | \$81 milyon, +%102 | [Potomac 2025](https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf) **[İ]** |
+| SPP | Make-whole 2025 | \$257 milyon, %54 RUC | [SPP MMU 2025](https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf) **[İ]** |
+| SPP | Revenue neutrality 2025 | \$290 milyon | Aynı **[İ]** |
+| ERCOT | RUC make-whole 2025 | \$21 milyondan çok; clawback \$4,5 milyon | Potomac 2025 ERCOT, PDF s. 99 **[İ]** |
+
+#### S13. PJM operating reserve kredisi ve ücreti
+
+**Ne üretir, kim öder.** PJM'i izlerken para kaybeden kaynağa make-whole kredisi üretir. DA kredisi temizlenen DA talep, DEC, UTC sink ve ihracata yazılır. Balancing kredisi birimin neden çalıştığına göre sapmalara veya RT yük artı ihracata gider, kararı PJM'in BORCA analizi verir.
+
+**Formül.**
+
+$$
+DA\ OR\ Credit_{u,d}=\max\Big(\sum_hOffer^{DA}_{u,h}-\sum_hq^{DA}_{u,h}\lambda^{DA}_{u,h},\ 0\Big)
+$$
+
+$$
+BOR\ Credit_{u,seg}=\max\Big(\sum_{i\in seg}Offer^{RT}_{u,i}-V^{DA}-V^{Bal}-C^{DA\,OR}-R^{SR}-R^{NSR}-R^{Sec}+MRNO-C^{React},\ 0\Big)
+$$
+
+$$
+DA\ OR\ Offset=\max(DA\ OR\ Target-BOR\ Target,\ 0)
+$$
+
+$$
+Rate^{dev}_{r,d}=\frac{Credits^{dev}_{r,d}}{\sum_pDev_{p,r,d}},\qquad Charge^{dev}_{p,r,d}=Rate^{dev}_{r,d}\times Dev_{p,r,d}
+$$
+
+$$
+Dev^W_{p,loc,h}=\frac{1}{12}\sum_i\Big|D^{DA}+DEC^{DA}+UTC^{DA}+X^{DA}-D^{RT}-X^{RT}-LR^{DA}\Big|_i
+$$
+
+$Offer$ start, no-load ve enerji offer'ı (\$). $V^{DA}$, $V^{Bal}$ DA ve balancing piyasa değeri, $C^{DA\,OR}$ ödenmiş DA kredisi, $R$ ürün bazında maliyet üstü rezerv geliri, $MRNO$ Market Revenue Neutrality Offset, $C^{React}$ reaktif make-whole (\$). $D$ talep, $DEC$ decrement, $UTC$ sink'teki UTC, $X$ ihracat, $LR$ DA load response (MW). $seg$ işletme segmenti, $r$ RTO, East, West. Withdrawal sapması "her zone, hub ve arayüz için ayrı" hesaplanır, aynı zone'daki uzun ve kısa pozisyon netleşir. H1 2026 oranları (\$/MWh, ortalama ve maksimum): RTO reliability 1,471 ve 55,837; East reliability 0,036 ve 0,667; RTO deviation 1,288; East deviation 0,958 ve 5,804; West deviation 0,034 ve 0,446; LOC 0,875 ve 31,756; DD LOC 0,002 ve 0,064.
+
+**Kaynak.** M28 §5.2.1, §5.3.1-5.3.2.5, PDF s. 44-49, 61-66 **[B]**. Monitor Q2 2026 Tablo 4-13, 4-14 **[İ]**.
+
+**Piyasalar arası fark.** S15 ile S20. PJM on ayrı oran hesaplar.
+
+**Örnek (temsilî, HiGHS).** A 0-60 MW \$20. B 0-40 MW \$35. C 20-50 MW \$50, no-load \$200/h, start \$1.000. DA talep 70, 90, 98, 80: C kapalı, maliyet \$8.230, LMP her saat \$35. RT talep 72, 92, 112, 82: C yalnız 3. saatte 20 MW asgarisinde açılır, A 60, B 32, C 20, maliyet \$10.430. C sabitken B marjinal, LMP **\$35**. C $20\times35=\$700$ kazanır, maliyeti $1.000+200+20\times50=\$2.200$, kredi **\$1.500**. Günlük sapma LSE-1 14, LSE-2 6, INC 6, dispatch dışı üretici 4, toplam 30 MWh: oran **\$50,00/MWh**, sırasıyla \$700, \$300, \$300, \$200. BORCA reliability derse aynı \$1.500, 358 MWh yük ve ihracata **\$4,19/MWh** olur. Sınıflandırma gerçek para taşır.
+
+**Yayımlanan veri.** "Operating Reserve (Day-ahead)", "(Balancing)" satırları **[B]**. PJM `gen_specific_uplift_credit` **[C]** yukarıda geçti. 18 CFR 35.28 raporları zone 20 gün, kaynak 90 gün.
+
+**Türkiye karşılığı.** Fark Tutarı (T6). Aynı fikirdir ama iki sınırla: yalnız GÖP içindir ve hacme göre yazılır, sapmaya göre asla. Türkiye'de RT taahhüt make-whole'u yoktur, talimatlı ünite enerjide T2 ödemesini alır, start maliyeti settlement kalemi değildir.
+
+#### S14. PJM LOC, fast-start uplift'i ve DA offset
+
+**Ne üretir, kim öder.** Kârlı çıkışının altında tutulan üniteye kredi üretir. LOC balancing sapmalarına, Dispatch Differential LOC RT yük ve ihracata yazılır.
+
+**Formül.**
+
+$$
+LOC\ Credit_{u,i}=\max\Big(\frac{LOC\ Dev_{u,i}\times\lambda^{RT}_{u,i}-Total\ LOC\ Offer_{u,i}}{12},\ 0\Big)
+$$
+
+Dispatch Differential biçimi F12'dedir. $LOC\ Dev$ son offer'daki desired MW eksi gerçek MW'tır.
+
+**Kaynak.** M28 §5.2.6, §5.2.9, PDF s. 53-61 **[B]**. M11 §2.1, §2.7 **[B]**.
+
+**Örnek (temsilî).** S13'ün 3. saati, C fast-start: composite $50+1.000/(50\times1)+200/50=\$74$. Pricing A 60, B 40, C 12, LMP \$74. C $20\times74=\$1.480$ alır, make-whole \$720'ye iner. B 32 MW'ta tutulur, \$74'te 40 ister: pricing RAC $40\times39=\$1.560$, dispatch RAC $32\times39=\$1.248$, DDLOC **\$312**. Piyasa dışı toplam \$1.032, ama saatin her MWh'i \$35 yerine \$74 öder. LOC: 40 MW kesinti, LMP \$62, offer \$45: aralık başına \$56,67, saatte **\$680,00**. Offset: DA hedefi \$1.000, BOR hedefi \$400, offset \$600, DA kredisi **\$400**.
+
+**Yayımlanan veri.** Monitor kategorileri, "Lost Opportunity Cost" ve "Dispatch Differential".
+
+**Türkiye karşılığı.** F12'ye bakınız.
+
+#### S15. MISO Revenue Sufficiency Guarantee
+
+**Ne üretir, kim öder.** MISO'nun taahhüt ettiği ünite için Total Production Cost'un geri kazanımını üretir. DA RSG DA çekişine, RT RSG üç kovaya gider.
+
+**Formül.**
+
+$$
+DA\_ASOF\_MWP=\max(\text{Total Production Cost}-DA\_RSG\_EN\_VAL\_TOTAL,\ 0)
+$$
+
+$$
+RT\_ASOF\_MWP=\max(\text{Total Production Cost}-RT\_RSG\_EN\_VAL\_CP,\ 0)\times(\text{tam ödeme kriterleri})
+$$
+
+$$
+RT\_RSG\_DIST1\_HR=CMC\_DIST+DDC\_DIST+VLR\_DIST
+$$
+
+$$
+MISO\_DDC\_RATE=\frac{DDC\_CREDIT}{\max(MISO\_DDC\_DEV\_VOL+HEADROOM,\ ECON\_COM\_CAP\_VOL)},\qquad DDC\_DIST=DDC\_DEV\_VOL\times MISO\_DDC\_RATE
+$$
+
+CMC Constraint Management Charge, DDC Day-Ahead Deviation and Headroom Charge, VLR Voltage and Local Reliability. `DDC_DEV_VOL` Asset Owner net pozitif sapması (MWh), `HEADROOM` RAC taahhütlü ünitelerin azami dispatch'i eksi çıkış ve rezervi (MWh), `ECON_COM_CAP_VOL` ekonomik taahhütlü kapasite (MWh).
+
+**Kaynak.** MS-OP-029 r59 B.11-B.12, D.14-D.15, PDF s. 304-305 **[B]**. MS-OP-031 r48 §D.7 **[B]**.
+
+**Piyasalar arası fark.** DA'da netleşme günlük, RT'de Commitment Period bazındadır. İlk geçişte toplanamayan RT RSG ikinci geçişe, sonra load ratio share ile RNU'ya gider.
+
+**Örnek (temsilî).** DDC kredisi \$1.500, sapma 300 MWh, headroom 50, ekonomik kapasite 200: oran $1.500/\max(350,200)=$ **\$4,2857/MWh**. 30 MWh'lik Asset Owner **\$128,57** öder.
+
+**Yayımlanan veri.** `DA_RSG_MWP`, `RT_RSG_MWP`, `DA_RSG_DIST`, `RT_RSG_DIST1`, `MISO_DDC_RATE` **[B]**. Tahmin edilen kamu dosya adı 404 döndü **[C]**.
+
+**Türkiye karşılığı.** DA kısmı için Fark Tutarı, RT kısmı için yok.
+
+#### S16. MISO Price Volatility Make-Whole
+
+**Ne üretir, kim öder.** 5 dakikalık sinyali izleyen kaynağı korur.
+
+**Formül.**
+
+$$
+RT\_PV\_MWP\_HR=\sum_{Asset}\big[DA\_MAP\cdot PERF\_FCT\cdot RR\_FCT+RTORSGP\cdot PERF\_FCT\cdot RR\_FCT\big]
+$$
+
+`DA_MAP` enerji, regülasyon, spinning, supplemental, DRC, URC ve STR katkılarının toplamıdır, MISO işaretinde ödeme negatif olduğu için MIN ile sıfırda kesilir. `RTORSGP` gelir katkıları eksi maliyet, aynı kesme. `PERF_FCT` kaynağın dispatch'i ne kadar izlediğine göre uygun saatlik pay. `RR_FCT` tanımı bulunamadı.
+
+**Kaynak.** MS-OP-029 r59 D.16.3, PDF s. 322, yürürlük 2026-07-01 **[B]**.
+
+**Örnek (temsilî).** DA_MAP −\$400, RTORSGP 0, iki faktör 1: MISO işaretiyle \$400. PERF_FCT 0,75: \$300.
+
+**Yayımlanan veri.** `RT_PV_MWP` özel. Uplift `MISO_PV_MWP_UPLIFT` ile RNU içinde.
+
+**Türkiye karşılığı.** Yoktur.
+
+#### S17. ISO-NE NCPC
+
+**Ne üretir, kim öder.** DA ve RT make-whole üretir, dağıtım kredi kategorisine bağlıdır.
+
+**Formül.**
+
+$$
+DA\ NCPC_u=\max\Big(0,\ \sum_hCost^{\text{Enerji ve DA AS}}_{u,h}-\sum_h(\lambda^{DA}_h+FER\ Price_h)q_{u,h}-DA\ AS\ Revenue\Big)
+$$
+
+$$
+RT\ Commitment\ NCPC=\max(0,\ Cost_{MinRun}-Rev_{MinRun})+\big[\max(0,\text{azami net gelir})-\text{gerçek net gelir}\big]_{\text{MinRun sonrası}}
+$$
+
+$FER\ Price$ Forecast Energy Requirement Price (\$/MWh), Day-Ahead Price'ın parçasıdır.
+
+**Kaynak.** ISO-NE Appendix F §III.F.2.1.5-6, §III.F.2.2.2.5, §III.F.3.1.2, §III.F.3.2, yürürlük 2026-11-01 **[B]**.
+
+**Piyasalar arası fark.** Kalan DA NCPC, DEC dahil Day-Ahead Load Obligation payına gider. RT kredisi Minimum Run Time'da ayrılır, sonrasında ünite en iyi durma noktasına göre ödenir. Birkaç RT kategorisi RT Load Obligation'a, yerel ikinci contingency §III.F.3.3'e, kalanı mutlak sapma payına gider.
+
+**Örnek (temsilî).** Maliyet \$2.200, gelir \$700: NCPC **\$1.500**.
+
+**Yayımlanan veri.** Zonal NCPC Report 20 gün, Resource-Specific NCPC Report 90 gün, Operator-Initiated Commitment Report (§III.F.4) **[B]**. Canlı `monthlyassetncpc` yukarıda **[C]**.
+
+**Türkiye karşılığı.** Fark Tutarı. Kaynak bazlı raporun EPTR eşi yoktur.
+
+#### S18. NYISO BPCG ve DAMAP
+
+**Ne üretir, kim öder.** Teklif üretim maliyeti için günlük garanti ve ISO üniteyi aşağı çektiğinde DA marjını koruyan ödeme üretir.
+
+**Formül.** DA BPCG:
+
+$$
+BPCG^{DA}_g=\max\Big(\sum_{h=1}^{N}\Big[\int_{MGH_{gh}}^{EH_{gh}}C_{gh}\,dE+MGC_{gh}MGH_{gh}+SUC_{gh}NSUH_{gh}-LBMP_{gh}EH_{gh}-NASR_{gh}\Big],\ 0\Big)
+$$
+
+DAMAP, enjeksiyon programlı ünite:
+
+$$
+DMAP_h=\max\Big(0,\ \sum_{i\in h}CDMAP_i\Big),\qquad CDMAP_i=CDMAP^{en}_i+\sum_pCDMAP^{res}_{ip}+CDMAP^{reg}_i
+$$
+
+$$
+CDMAP^{en}_i=\Big[(DAS-LL_i)RTP_i-\int_{LL_i}^{DAS}DAB\,dq\Big]\frac{S_i}{3600}\quad\text{eğer }RTS_i<DAS
+$$
+
+$$
+CDMAP^{en}_i=\min\Big\{\Big[(DAS-UL_i)RTP_i+\int_{DAS}^{UL_i}RTB\,dq\Big]\frac{S_i}{3600},\ 0\Big\}\quad\text{eğer }RTS_i\ge DAS
+$$
+
+$EH$ DA enerji, $MGH$ asgari üretim segmenti (MWh), $C$ artımsal bid, $MGC$ Minimum Generation Bid (\$/MWh), $SUC$ Start-Up Bid, $NSUH$ start sayısı, $NASR$ net yan hizmet geliri (\$). $DAS$ DA program, $RTS$ RT program, $RTP$ RT fiyat, $DAB$, $RTB$ DA ve RT bid'i. $UL_i=\min(RTS_i,\max(AE_i,EOP_i))$; $RTS_i<EOP_i$ ise $LL_i=\max(\min(\max(RTS_i,\min(AE_i,EOP_i)),DAS),0)$, değilse $LL_i=\max(\min(RTS_i,\max(AE_i,EOP_i),DAS),0)$. Integral yazımları PDF metin katmanı karıştığı için bizim çözümümüzdür; BPCG'de üstte $EH$, altta $MGH$ olduğu metin katmanından teyitlidir.
+
+**Kaynak.** NYISO MST Attachment C §18.2.2, PDF s. 607; Attachment J §25.1-25.3, yürürlük 2025-10-31, ER26-1265-000 **[B]**. §25.4 ve §25.5 ödemeyi sınırlar, okunmadı.
+
+**Piyasalar arası fark.** DA garantisi tüm günü netler. RT BPCG bid moduna göre uygunluk kuralları taşır. DAMAP PJM'in DA LOC'unun ve MISO DA_MAP'in eşidir.
+
+**Örnek (temsilî).** BPCG: asgari üretim \$1.000, no-load \$200, start \$1.000, gelir \$700, net AS \$100: $\max(2.200-700-100,0)=$ **\$1.400**. DAMAP, düz bid'ler: DA 100 MW \$40. Dokuz aralık 70 MW'a, RTP \$60: $(30\times60-30\times40)/12=+\$50,00$. Üç aralık 130 MW, RTP \$50, RT bid \$45: $\min(-30\times50+30\times45,0)/12=-\$12,50$. Saat $450-37,50=$ **\$412,50**.
+
+**Yayımlanan veri.** Monitor DAM, RT, DAMAP kategorileri **[İ]**.
+
+**Türkiye karşılığı.** Fark Tutarı. DAMAP'ın eşi yoktur: aşağı talimatlı santral $\min(\text{offer},SMF)$ veya offer'ını öder.
+
+#### S19. SPP make-whole ve dağıtım
+
+**Ne üretir, kim öder.** DA load obligation ile fonlanan DA Make Whole Payment ve RTBM sapmalarıyla fonlanan RUC Make Whole Payment üretir.
+
+**Formül.**
+
+$$
+\#\text{RtMwpDistHrlyAmt}=\text{RtMwpBaaDistRate}\times(\text{RtDevHrlyQty}+\text{RtDcTieMwpDistAdjHrlyQty})
+$$
+
+$$
+\text{RtDevHrlyQty}=\text{RtNetSlDev}+\text{RtMinLimitDev}+\text{RtMaxLimitDev}+\text{RtOutageDev}+\text{RtStatusDev}+\text{RtRucScDev}+\text{RtRucCommitDev}+\text{RtURDDev}
+$$
+
+$$
+\text{RtMwpBaaDistRate}=\frac{\sum\text{make-whole}-\text{yerel güvenilirlik ödemeleri}}{\sum\text{tüm Asset Owner RTBM MW sapmaları}}
+$$
+
+Sekiz terim tiplerine göre sapma MWh'idir, işletme limiti değişikliği de sapma sayılır.
+
+**Kaynak.** SPP Guide 3.1 §2.6.12-13, §2.7.8, §2.7.10, 2026-09-18 **[B]**.
+
+**Piyasalar arası fark.** RTO West'ten beri oranlar BA alanı bazındadır (East, West) ve DC tie düzeltmesi taşır.
+
+**Örnek (kısmen gerçek).** 2025 RUC make-whole \$257 milyonun yüzde 54'ü, günlük ortalama \$380.219 **[İ]**. **Varsayılan** günlük 400.000 MWh sapmada oran \$0,9505/MWh, 1.500 MWh'lik Asset Owner **\$1.425,82** öder.
+
+**Yayımlanan veri.** `RtMwpDistHrlyAmt`, `DaMwpMpAmt` özel, agrega MMU raporunda.
+
+**Türkiye karşılığı.** T6.
+
+#### S20. ERCOT RUC, CAISO BCR ve netleşme penceresi
+
+**Ne üretir, kim öder.** ERCOT RUC garantisi ve fazla gelirin clawback'ini üretir. ERCOT maliyeti önce kapasite açığı olan QSE'lere, kalanı load ratio share ile tüm QSE'lere yazar **[İ]**.
+
+**Formül (yalnız yapı, Protocols okunamadı).**
+
+$$
+\text{Make-whole}=\max(\text{Garanti}-\text{Gelir},\ 0),\qquad\text{Clawback}=\max(\text{Gelir}-\text{Garanti},\ 0)
+$$
+
+**Kaynak.** Potomac 2025 ERCOT SOM, PDF s. 99-102 **[İ]**. [Bildirim M-C110525-01](https://www.ercot.com/services/comm/mkt_notices/M-C110525-01) `RUCCBFR` ve `RUCCBFC` faktörlerinin kaldırıldığını, clawback'in yüzde 100 olduğunu söyler **[İ]**. İki metin kapsamda çelişir: biri opt-out kaynakları, öteki ücretin tamamını söyler, çözülemedi.
+
+**Piyasalar arası fark.** PJM, MISO, SPP, NYISO ve ISO-NE metinlerinde clawback bulunmadı. CAISO BCR formülü bulunamadı, BPA yalnız WEIM uplift'lerinin ölçülen talebe göre yayıldığını ve kodları (6478, 64770, 67740, 69850) verir **[İ]**.
+
+**Örnek (temsilî).** Garanti \$2.000. Gelir \$1.400: make-whole **\$600**. Gelir \$2.600: clawback **\$600**. Netleşme penceresi parayı değiştirir: bir ünite sabah maliyet \$2.200, gelir \$700; akşam maliyet \$1.800, gelir \$2.800. Commitment veya segment bazında (MISO RT, PJM balancing, ISO-NE MinRun, SPP RUC) ödeme \$1.500. Günlük netleşmede (NYISO DA, MISO DA) **\$500**.
+
+**Yayımlanan veri.** ERCOT için doğrulanmadı.
+
+**Türkiye karşılığı.** Yok. Simetri olarak en yakını negatif olabilen YEKBED'dir (D10).
+
+#### T6. Fark Tutarı
+
+**Ne üretir, kim öder.** Yuvarlama, blok ve esnek tekliflerden doğan GÖP farkını üretir. Satış teklifi uplift'i (SFT) GÖP alıcılarına alış payıyla, alış teklifi uplift'i (AFT) satıcılara satış payıyla, yuvarlama kalanı (YFT) iki tarafa hacimle yazılır.
+
+**Formül.** Metin birim tutarı tanımlar, prosedür denklemleri görüntü olduğundan aşağıdaki yazım tanımlı terimlerden yeniden kurulmuştur:
+
+$$
+AOPTF=\frac{\sum PTF\times q}{\sum q},\qquad ÜFB_b=\max(P_b-AOPTF,\ 0),\qquad FT_i=SFT\times\frac{\text{Alış}_i}{\sum\text{Alış}}
+$$
+
+$AOPTF$ kabul edilen saatlerin ağırlıklı PTF'si, $ÜFB$ üretici fazlasını negatif olmayan tutan birim tutar, $q$ MWh, $FT_i$ alıcı $i$'nin payı (TL).
+
+**Kaynak.** DUY Art. 53/A **[B]**. [Usul ve Esaslar Art. 12](https://www.epias.com.tr/wp-content/uploads/2022/09/Gun-Oncesi-Piyasasi-Tekliflerinin-Yapisi-ve-Tekliflerin-Degerlendirilmes....docx) (2022 kopyası) **[B]**. [Fark Tutarı Prosedürü](https://www.epias.com.tr/wp-content/uploads/2019/08/Fark-Tutar%C4%B1-Prosed%C3%BCr%C3%BC_v2_09.08.2019.docx) **[B]**.
+
+**Örnek (temsilî).** T1 bloğu: $3.150-3.050=100$ TL/MWh, 2.000 MWh, 200.000 TL. GÖP alışlarının yüzde 10'una sahip alıcı 20.000 TL öder.
+
+**Yayımlanan veri.** `dam-diff`.
+
+**ABD karşılığı.** S13 ile S20. Fark Tutarı yalnız GÖP'tedir ve sapma bazlı dağıtımı yoktur.
+
+#### S21. Congestion rent ve FTR fonlaması
+
+**Ne üretir, kim öder.** Kısıt yüzünden yükün üreticiye ödenenin üstünde verdiği parayı üretir. Hedef tahsis oranında FTR sahiplerine gider.
+
+**Formül.**
+
+$$
+CR_h=\sum_n(W_{n,h}-I_{n,h})\,\pi^C_{n,h}=\sum_k\mu_{k,h}F^{\max}_k,\qquad TA_{f,h}=Q_f\,(\pi^C_{sink,h}-\pi^C_{source,h})
+$$
+
+$$
+Credit_{f,h}=\begin{cases}TA_{f,h}&\sum TA^{+}\le CR_h\\TA_{f,h}\times CR_h/\sum TA^{+}&\sum TA^{+}>CR_h\end{cases},\qquad Excess_h=\max\Big(CR_h-\sum TA^{+},\ 0\Big)
+$$
+
+$W$, $I$ çekiş ve enjeksiyon (MWh), $\pi^C$ congestion bileşeni, $\mu_k$ shadow price (\$/MWh), $F^{\max}_k$ limit (MW), $Q_f$ FTR miktarı (MW), $TA$ hedef tahsis (\$). İkinci eşitlik limitlere uyan kayıpsız dispatch için geçerlidir.
+
+**Kaynak.** M28 §8.1, §8.4, §8.4.2-8.4.4, PDF s. 93-96 **[B]**.
+
+**Piyasalar arası fark.**
+
+| ISO | Rant kime | Açık | Fazla |
+|---|---|---|---|
+| PJM | FTR sahipleri, saatlik, orantılı | Saat içinde orantılı, Congestion Credit Deficiency taşınır, yıl sonu kalan FTR sahiplerine uplift | Beş aşama: ay, önceki aylar, ileri taşıma, ARR açığı, ARR sahipleri **[B]** |
+| MISO | `FTR_HR_ALC`, sonra aylık ve yıllık tahsis | `FTR_GUL` uplift, `FTR_FFG` tam fonlama garantisi | Fazla congestion fonu **[B]** |
+| SPP | TCR sahipleri, saatte tam fonlu | TCR sahiplerine günlük orantılı uplift | Ay sonuna taşınır, sonra ARR yolu **[B]** |
+| NYISO | TCC sahipleri; Net Congestion Rents = Rents − TCC Payments − O/R-t-S ve U/D (Formula N-1) | Aynı formül | Net rant aylık Transmission Owner'lara ([OATT Att. N](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf)) **[B]** |
+| ISO-NE | FTR sahipleri, **aylık**, DA artı RT Congestion Revenue | Ay içinde orantılı | Yıl sonuna taşınır (MR1 III.5.2.5-6) **[B]** |
+| ERCOT, CAISO | Doğrulanmadı | | |
+
+**Örnek (temsilî, HiGHS).** Eşit reaktanslı üç bara. G1 bara 1 \$20, 400 MW. G2 bara 2 \$45, 300 MW. Yük bara 3'te 300 MW, hat 1-3 limiti 120 MW, shift factor 2/3 ve 1/3. Dispatch G1 60, G2 240, $\mu=\$75$. LMP 20, 45, 70. Yük \$21.000 öder, üretici $60\times20+240\times45=\$12.000$ alır, rant **\$9.000** $=75\times120$. Uygulanabilir FTR defteri: 100 MW 1→3 (\$5.000) ve 80 MW 2→3 (\$2.000), hat akışı 93,3 MW, toplam \$7.000, tam fonlu, **fazla \$2.000**. Fazla satılmış defter: 150 MW 1→3 ve 120 MW 2→3, akış 140 MW, hedef \$10.500, oran 0,8571, kredi **\$6.428,57** ve **\$2.571,43**. Ağın taşıyabildiğinden fazla FTR satmak underfunding'in kaynağıdır.
+
+**Yayımlanan veri.** PJM "Transmission Congestion" satırları, MISO `FTR_HR_ALC`, `FTR_FFG`, `FTR_GUL`, SPP `TcrFundHrlyAmt`, `TcrUpliftDlyAmt` **[B]**. Bağlayıcı kısıtlar kamuya açıktır.
+
+**Türkiye karşılığı.** Rant ve FTR yoktur. `congestion-cost` S22'dedir.
+
+#### S22. Balancing congestion ve Türk alternatifi
+
+**Ne üretir, kim öder.** DA ile RT arasındaki rant değişimini üretir. PJM'de RT yük artı ihracata yazılır.
+
+**Formül.**
+
+$$
+BC_i=\sum_n\Big[\frac{(W^{RT}_{n,i}-W^{DA}_n)-(I^{RT}_{n,i}-I^{DA}_n)}{12}\Big]\pi^{C,RT}_{n,i}+\text{explicit}+\text{inadvertent}+JOA+\text{pseudo-tie iadesi}
+$$
+
+**Kaynak.** M28 §8.2.1, §8.4.5-6, PDF s. 89-97 **[B]**.
+
+**Piyasalar arası fark.** ISO-NE RT Congestion Revenue'yu aynı aylık FTR havuzuna ekler, RT açığı FTR ödemesini düşürür. PJM FTR sahibini RT açığından korur. MISO'da `MISO_RT_HR_CG_FND` FTR fonlamasını besler. Bu fark bir FTR değerleme modelinin ISO'lar arasında taşınamayacağı anlamına gelir.
+
+**Örnek (temsilî).** S21 ağı, hat RT'de 110 MW'a düşer. G1 30, G2 270, LMP değişmez. Üreticiye balancing $-30\times20+30\times45=+\$750$, RT rant \$8.250, DA'dan \$750 düşük. PJM bunu 300 MWh'e **\$2,50/MWh** yazar. Türkiye aynı ağda: 300 MW bara 1'de \$20 PTF. TEİAŞ 240 MW'ı baraya 2'ye taşır, yukarı \$45, aşağı \$20: 1 kodlu maliyet $240\times25=$ **\$6.000**. Tüketici $6.000+6.000=\$12.000$ öder. Nodal tarafta \$21.000 brüt eksi ARR ve FTR ile dönen \$9.000 = **\$12.000**. Fiziksel maliyet aynıdır, $75/MWh shadow price'ı kimin gördüğü ve rantın kime ait olduğu değişir.
+
+**Yayımlanan veri.** "Transmission Congestion (Balancing)" **[B]**.
+
+**Türkiye karşılığı.** 1 kodlu talimat maliyeti, `congestion-cost`, SBDT'ye akar (T7).
+
+#### S23. Marjinal kayıp fazlası iadesi
+
+**Ne üretir, kim öder.** Kaybı marjinalden fiyatlamanın fazlasını üretir. PJM'de yük ve ihracata, MISO ve SPP'de kayıp havuzlarına, ISO-NE'de Marginal Loss Revenue Load Obligation'a döner.
+
+**Formül.** İki bara, karesel, kısıt yok ve PJM ile MISO iadesi:
+
+$$
+\lambda_A=\lambda_B(1-2rf),\qquad Surplus=L_B\lambda_B-\sum_gq_g\lambda_g=rf^2\lambda_B
+$$
+
+$$
+Credit_{p,h}=TotalLossCharges_h\times\frac{Load_{p,h}+Exports_{p,h}}{\text{Total Load}_h+Exports_h}
+$$
+
+$$
+RT\_LOSS\_DIST\_HR=\sum_{assets}(MISO\_LOSS\_SURPLUS\times LP\_FCT\times LP\_LRS\_FCT)
+$$
+
+$$
+LP\_FCT=\frac{LP\_LOSS\_MLC}{MISO\_LOSS\_MLC},\quad LP\_LRS\_FCT=\frac{WDR\_MTR}{LP\_WDR\_MTR},\quad LP\_LOSS\_MLC=\min\Big(\sum_{LP}MLC\_ASSET+IMPORT\_LOSS\_FCT,\ 0\Big)
+$$
+
+$r$ hat direnç terimi (1/MW), $f$ akış (MW), `RT_OCL` fazla toplanan kayıp (\$), `WDR_MTR` çekiş sayacı (MWh), $MLC\_ASSET=(SCLD\_GEN-WDR\_MTR)\times RT\_LMP\_LS$.
+
+**Kaynak.** M28 §9.4, s. 106 **[B]**. MS-OP-029 D.2, s. 194-202 **[B]**. SPP Guide §2.7.20 **[B]**. MR1 III.3.2.1(j)-(m) **[B]**.
+
+**Piyasalar arası fark.** PJM tek havuzdur. MISO'da havuz faktörü sonra load ratio. SPP'de Settlement Area havuzları artı hub ve dış arayüz için BA havuzu. NYISO "Residual Loss Payment". ISO-NE'de katılımcı ikili işlemini bu yükümlülüğe seçebilir.
+
+**Örnek (temsilî, tam KKT).** G_A $20a+0,01a^2$, G_B $30b+0,01b^2$, yük 1.000 MW B'de, kayıp $5\times10^{-5}a^2$. G_A 698,43, G_B 325,96 MW, kayıp 24,39 MWh, ortalama yüzde 3,49, marjinal yüzde 6,98. LMP_B \$36,5192, LMP_A \$33,9686. Yük \$36.519,21 öder, üretici \$35.628,50 alır, fazla **\$890,71**, $24,39\times36,5192$'ye eşit. PJM iadesi \$0,8907/MWh: 600 MWh LSE \$534,43, 300 MWh LSE \$267,21, 100 MWh ihracat \$89,07. MISO, havuz 0,75 ve 0,25: \$400,82, \$267,21, \$222,68.
+
+**Yayımlanan veri.** "Transmission Losses credits", `RT_LOSS_DIST`, `LP_FCT` **[B]**.
+
+**Türkiye karşılığı.** İSKK miktar katsayısıdır, marjinal fiyatlamaz, fazla üretmez.
+
+#### S24. Revenue neutrality ve artıklar
+
+**Ne üretir, kim öder.** Her şeyden sonra kalanı üretir, ISO her dönemi sıfırda kapatır.
+
+**Formül.**
+
+$$
+Residual_{c,h}=(CustomerPayments_h-ISOPayments_h)\times\frac{WithdrawalUnits_{c,h}}{TotalWithdrawalUnits_h}
+$$
+
+$$
+\#\text{RtRnuSppDistRate}_d=\frac{\text{RtRnuSppDlyAmt}_d}{\text{RtSppDlyQty}_d},\qquad\#\text{RtRnuHrlyAmt}_{a,s,h}=\Big(Rate_d\times\sum_b\text{RtSlHrlyQty}_{a,s,b,h}\Big)(-1)
+$$
+
+$$
+MISO\_DA\_RI=MISO\_DA\_EC+DA\_FIN\_LS\_HR-DA\_OCL-MISO\_DA\_CC
+$$
+
+$$
+MISO\_RT\_RI=MISO\_RT\_EC+RT\_FIN\_LS\_HR-RT\_OCL-DA\_OCL-MISO\_RT\_CC+MISO\_NI\_HR
+$$
+
+İlki NYISO (saatlik, pozitif müşteriye ödeme), ikincisi SPP (günlük), üçüncü ve dördüncüsü MISO. EC toplam enerji ücreti, CC congestion, OCL fazla toplanan kayıp, FIN_LS finansal program kaybı, NI net inadvertent (\$). SPP `RtSlHrlyQty` üretim, yük, interchange ve virtual MWh'lerini pozitif sayar.
+
+**Kaynak.** NYISO OATT §6.1.8 Rate Schedule 1 **[B]**. SPP Guide §2.10, s. 784 **[B]**. MS-OP-029 D.13, s. 253-261 **[B]**.
+
+**Piyasalar arası fark.** SPP tabanı tüm piyasa faaliyetidir, MISO RNU load ratio share, NYISO Withdrawal Billing Units. PJM'de genel artık satırı bulunamadı. ERCOT RENA formülü doğrulanmadı.
+
+**Örnek (temsilî).** NYISO saati: müşteriler \$4.250.000 ödedi, Supplier'lar \$4.180.000 aldı, artık \$70.000; 600.000 MWh'in 120.000'ine sahip müşteri **\$14.000** alır. SPP günü: −\$800.000, faaliyet 40.000.000 MWh, oran −\$0,02; 250.000 MWh'lik Asset Owner **\$5.000** öder.
+
+**Yayımlanan veri.** MISO `RT_RNU`, SPP `RtRnuHrlyAmt`, NYISO Rate Schedule 1 **[B]**.
+
+**Türkiye karşılığı.** T7.
+
+#### T7. Sıfır bakiye düzeltme tutarı
+
+**Ne üretir, kim öder.** Piyasa işletmecisinin ne kâr ne zarar etmesini sağlayan aylık tutarı üretir. Açık TEİAŞ'ın borcu, fazla alacağıdır (Art. 113).
+
+**Formül.** DUY denklem (21):
+
+$$
+SBDT=\sum(KEYATT-KEYALT)-\sum EDT+\sum KÜPST
+$$
+
+$KEYATT$, $KEYALT$ kabul edilen aşağı ve yukarı talimat tutarı (TL), yalnız 0 ve 1 kodlu. $EDT$ burada dengeden sorumlu tarafların net alacağı olarak okunur (işaret okuması bizimdir).
+
+**Kaynak.** [RG 31027](https://www.resmigazete.gov.tr/eskiler/2020/02/20200202-1.htm), DUY Art. 113 **[B]**.
+
+**Örnek (temsilî).** KEYATT 1,0 milyon, KEYALT 1,5 milyon, ΣEDT −0,8 milyon, ΣKÜPST 0,1 milyon: $(1,0-1,5)+0,8+0,1=+0,4$ milyon TL, TEİAŞ tahsil eder.
+
+**Yayımlanan veri.** `zero-balance`.
+
+**ABD karşılığı.** S24. SBDT, ABD'nin kalıntı katmanlarının tamamını tek aylık sayıda toplar. Kısıt, kama ve KÜPST burada netleşir, bu kategorilere ayrılamaz.
+
+#### S25. Takvim ve yeniden hesap
+
+**Ne üretir, kim öder.** Bir işletme gününün yeniden hesaplanan tutarını üretir, yalnız fark faturalanır.
+
+**Formül.**
+
+$$
+Incremental_v=Amount_v-Amount_{v-1},\qquad\text{Meter Correction Charge}=\text{Tie MWh}\times\bar\lambda^{\text{yük ağırlıklı}}+\text{Gen MWh}\times\bar\lambda^{\text{üretim ağırlıklı}}
+$$
+
+$\bar\lambda$ aylık ağırlıklı RT LMP'dir. Yük ağırlıklısı RTO geneli, üretim ağırlıklısı pnode'a özeldir.
+
+**Kaynak ve piyasalar arası fark.**
+
+| ISO | Sayaç | İlk nakit | Ekstre | Son sınır |
+|---|---|---|---|---|
+| PJM | InSchedule ve Power Meter günlük | Salı haftalık fatura, üç gün vade | Aylık fatura 5. iş günü; yük mutabakatı iki ay gecikmeli | Sayaç hatası ölçümden sonra iki yıl **[B]** |
+| MISO | S105 öncesi final | S7'de faturalı | S7, S14, S55, S105 | Dispute 120 gün, resettlement bir yıl **[B]** |
+| SPP | S7 için 4. gün öğlen, S53 için 48, S120 için 110 | Haftalık | S7, S53, S120; R-ekstreler | Resettlement 330 gün, tarife 365 gün **[B]** |
+| NYISO | Üretici, tie 55 gün artı 5; LSE 70. gün | Haftalık ve aylık | Tavsiye 90. gün, düzeltilmiş fatura yaklaşık 120. gün | Beş ay inceleme penceresi **[B]** |
+| ISO-NE | Correction Limit ay sonundan 101 gün | Okunmadı | Data Reconciliation, Requested Billing Adjustment | III.3.7(f) **[B]** |
+| ERCOT | Doğrulanmadı | | | |
+| CAISO | T+7B ilk gönderim (2022) | Haftalık fatura | T+3B ile T+36M arası 3 ile 7 sürüm (2018); EDAM 24 ay **[İ]** | |
+
+Kaynaklar: M29 §1.1, M28 §3.9, §12.1; [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) §2, §2.20.5, yürürlük 2026-07-12; SPP v120 §4.5.11-12; MST §7.2, §7.4.1; MR1 III.3.6-3.7. BPA kaynakları yedi yıla yayılır ve birbiriyle tam örtüşmez.
+
+**Örnek (temsilî).** 100 MW saat, \$40,00, MISO: S7 96,0 MWh \$3.840,00; S14 aynı, artış \$0; S55 99,0 MWh, artış +\$120,00; S105 98,5 MWh, artış **−\$20,00**. PJM sayaç düzeltmesi: tie +12 MWh \$41,20, üretim −4 MWh \$38,75: $494,40-155,00=$ **\$339,40**.
+
+**Yayımlanan veri.** Ekstre sürümleri özeldir. Fiyat da değişebilir: `rt_lmp_prelim`, `rt_lmp_final`, `rt_unverified_fivemin_lmps`.
+
+**Türkiye karşılığı.** Ön bildirim ayın 11'i, nihai 15'i (Art. 132/A), itiraz 60 gün (Art. 133(1)), geriye 12 fatura dönemi (Art. 133(5),(7)), GDDK ayı yeniden hesaplar (Art. 134). Türkiye tek hesapla ayda bir öder, ABD tahminle haftalık öder ve düzeltir, bu yüzden veri hattı ekstreye göre sürümlenmelidir.
+
+#### S26. PJM load reconciliation
+
+**Ne üretir, kim öder.** LSE'nin tahmini saatlik yükünün iki ay sonra sayaca çekilmesini üretir.
+
+**Formül.**
+
+$$
+R^{E}_h=\frac{\Delta kWh_h}{1.000}(1-\phi_h)\,\pi^{E,RT}_h,\quad R^{C}_h=\frac{\Delta kWh_h}{1.000}(1-\phi_h)\,\pi^{C,RT}_h,\quad R^{L}_h=\frac{\Delta kWh_h}{1.000}(1-\phi_h)\,\pi^{L,RT}_h
+$$
+
+$\Delta kWh$ program ve sayaç farkı, $\phi$ EDC kayıp faktörü, $\pi^{E,RT}$ saatlik RT sistem enerji fiyatı.
+
+**Kaynak.** M28 §3.4, §3.9, PDF s. 24, 29 **[B]** enerji için. Congestion ve kayıp terimleri §8.3, §9.3'ün aynı gecikmesinden ve §3.9 kalıbından bizim çıkarımımızdır.
+
+**Piyasalar arası fark.** MISO ve SPP bunu S55, S105 veya S120 içinde yapar. PJM ayrı satır kullanır ve MWh farkını sistem enerji fiyatından fiyatlar.
+
+**Örnek (temsilî).** Δ 2.000 kWh, $\phi=0,02$, enerji \$48,00, congestion \$6,00, kayıp \$1,50: 1,96 MWh; **\$94,08**, \$11,76, \$2,94, toplam \$108,78.
+
+**Yayımlanan veri.** Fiyatlar açık, mutabakat özel. Satır: Load Reconciliation.
+
+**Türkiye karşılığı.** GDDK. Türkiye ayı yeniden hesaplar, PJM yalnız MWh farkını fiyatlar.
+
+#### S27. ABD neden k kullanmıyor
+
+RTO içinde RT LMP zaten sapmanın marjinal maliyetidir. [Order 890](https://www.govinfo.gov/content/pkg/FR-2007-03-15/pdf/E7-3636.pdf) ¶670 bunu yazar: "LMP-based markets can provide an efficient and nondiscriminatory means of settling imbalances" **[B]**. Katsayı ABD'de ölü değildir, RTO dışı bölgelerde yaşar. Pro forma OATT Schedule 4 ve 9:
+
+| Bant | Program payı | Hesaplaşma |
+|---|---|---|
+| 1 | %1,5'e kadar, veya 2 MW büyükse | Artımsal veya azalımsal maliyetin %100'ü, aylık netlenir |
+| 2 | %1,5 ile %7,5 arası veya 2 ile 10 MW | Eksik programda artımsal maliyetin %110'u, fazla programda azalımsalın %90'ı |
+| 3 | %7,5 üstü veya 10 MW üstü | %125 ve %75 |
+
+$$
+P^{-}=c^{inc}\times\{1{,}00;\ 1{,}10;\ 1{,}25\},\qquad P^{+}=c^{dec}\times\{1{,}00;\ 0{,}90;\ 0{,}75\}
+$$
+
+Türk gösterimiyle $1+k$ 1,10 veya 1,25, $1-l$ 0,90 veya 0,75'tir. İki kural da bir maliyet referansını sabit katsayıyla ölçekler. Türk k'si yönle, Order 890 katsayısı büyüklükle değişir. Kesintili kaynaklar 3. banttan muaftır (¶636, ¶663-667). NYISO OATT Schedule 4'te hizmet adıyla yaşar, katsayısızdır (§6.4.1) **[B]**. k'nin Türkiye'deki işlevlerinin ABD karşılıkları (bizim eşleştirmemiz): kendi kendini dengelemeyi ucuz tutmak için DA-RT makası, sistem maliyetini karşılamak için sapma uplift oranları, plan hatasını caydırmak için S8 ile S11, operatör nötrlüğü için S24. Virtual'a k uygulansa tam olarak fiyat yakınsamasını sağlayan pozisyonu vururdu.
+
+### Rezerv ve kıtlık: aynı MW iki ürüne satılamaz
+
+Bu bölümün dayanağı [rezerv araştırması](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/12-calc-reserves-scarcity-as.md) ve onu düzelten [hesap denetimi A](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/17-verification-calc-a.md)'dır. Parametrelerin durum tarihi 2026-11-01; aşağıdaki temsilî hesaplar kurtarma sırasında yeniden çalıştırıldı. **[B]**, önceki araştırmada okunan birincil metni gösterir; bu turda bütün tarifelerin yeniden indirildiği anlamına gelmez. Optimizasyon denklemleri, aksi belirtilmedikçe tarifeyi açıklayan küçültülmüş modellerdir.
+
+#### R1. Eski ERCOT ORDC: olasılık fiyatın dışına ekleniyordu
+
+ORDC, enerjinin yanında çevrimiçi ve çevrimdışı rezervin değerini hesaplıyordu. Enerji satan üretici çevrimiçi adder'ı LMP içinde, rezervde uzun QSE ise AS dengesizlik hesabında alıyordu. Bu tarihsel formül 2013 ERCOT/Hogan çalışmasına aittir; 2025 sonuna kadarki üretim parametrelerinin eksiksiz kopyası değildir.
+
+$$
+\pi_j(R)=\begin{cases}1-\Phi((R-X-\mu_j)/\sigma_j)&R\ge X\\1&R<X\end{cases},\quad
+\mu_S=0{,}5\mu,\quad\sigma_S=\sigma/\sqrt2,\quad\mu_{NS}=\mu,\quad\sigma_{NS}=\sigma
+$$
+
+$$
+v=VOLL-\lambda,\qquad P_{NS}=0{,}5v\pi_{NS}(R_{SNS}),\qquad
+P_S=0{,}5v\pi_S(R_S)+P_{NS}
+$$
+
+$R_S$ çevrimiçi, $R_{SNS}$ çevrimiçi artı 30 dakikada gelebilen çevrimdışı rezerv, $X$ asgari contingency düzeyi, $\mu,\sigma$ rezerv tahmin hatasının ortalaması ve standart sapmasıdır; hepsi MW. $\Phi$ standart normal dağılım fonksiyonu, $VOLL,\lambda,P_S,P_{NS}$ \$/MWh. İki yarım saat için 0,5 ağırlığı kullanılır. $v$'nin lambda'yı çıkarması, iki olasılık da 1 olduğunda enerji fiyatını VOLL'de tutar.
+
+**Kaynak.** [ERCOT/Hogan, 2013-03-21, s. 8, 17 ve 27](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf) **[B]**. Daha sonraki $X$ ve olasılık kaydırmalarının tamamı doğrulanmadı.
+
+**Örnek.** Tarihsel $\mu=-270{,}54$, $\sigma=1.284{,}96$; temsilî $X=2.000$, $VOLL=5.000$, $\lambda=60$, $R_S=4.000$, $R_{SNS}=4.800$. $v=4.940$, $\pi_{NS}=0{,}00843$, $\pi_S=0{,}00939$; $P_{NS}=20{,}83$, $P_S=44{,}01$, enerji fiyatı **104,01 \$/MWh**. 20 MW uzun rezervin 15 dakikalık değeri yaklaşık **220,06 dolar**. Yuvarlama yalnız sonuçta yapılır.
+
+**Veri ve Türkiye.** Tarihsel CDR alanları `SystemLambda`, `RTORPA`, `RTOFFPA`, `RTOLCAP`, `RTOFFCAP`, `RTORDPA`; rapor 13221. Güncel API şemasıyla aynı sanılmamalı. Türkiye'de PTF/SMF içine olasılığa bağlı rezerv fiyatı ekleyen bir karşılık yoktur.
+
+#### R2. RTC+B: ASDC fiyatı optimizasyonun içinde
+
+[ERCOT IMM 2025 raporu, Appendix A](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), RTC'nin 2025-12-05'te ORDC adder'ını kaldırdığını, ASDC'lerin onun yerini aldığını anlatır **[İ]**. Okunan protokol yerine geçen bir doğrulama değildir. Her ürünün talep eğrisi $D_p(q)$, bu üründen alınan rezerv $Q_p$ ise ekonomik model:
+
+$$
+\min\left[\sum_i c_i g_i+\sum_{i,p}o_{ip}r_{ip}-\sum_p\int_0^{Q_p}D_p(q)dq\right],\quad
+\sum_i g_i=L,\quad\sum_i r_{ip}=Q_p,\quad g_i+\sum_p r_{ip}\le\bar P_i
+$$
+
+$g,r,Q,L,\bar P$ MW, $c$ \$/MWh, $o,D$ \$/MW-saat. Bir saatlik amaç fonksiyonu dolar; beş dakikada her maliyet 1/12 ile ölçeklenir. Yük enerji ve AS maliyetini, sağlayıcı ödülü alır. Yukarı rezerv eğrilerinin toplam şekli AORDC'ye uymalıdır; bu, her ürünün aynı MW eksenindeki fiyatlarını gelişigüzel toplayarak üretim tablosu elde etme kuralı değildir. IMM, AORDC'nin 10.000 MW'a kadar tanımlandığını ve AS eksikliği için 15 \$/MW-saat tabanını bildirir; gerçek breakpoint tablosu okunamadı.
+
+**Örnek.** Temsilî enerji blokları 50.000 MW × \$25, 8.000 × \$60, 1.500 × \$300, 500 × \$1.000. Temsilî rezerv eğrisi 1.000'er MW için 5.000, 3.000, 1.000, 300, 100, 40; son 4.000 MW için 15 dolar. 53.800 MW yükte ortak çözüm 50.000 ve 3.800 MW enerji, 6.200 MW rezerv verir. Rezerv fiyatı 15, LMP **75 dolar**. Aynı model 57.500 MW yükte 2.500 MW rezerv, 1.000 dolar AS ve **1.060 dolar LMP** verir. Bunlar ERCOT fiyat tahmini değildir; eğri temsilîdir.
+
+**Veri.** Araştırmada istemci kodundan bulunan raporlar 24893 (`ASType`, `DemandCurvePoint`, `Quantity`, `Price`, `RepeatedHourFlag`), RT MCPC için 24891 ve 24898 **[İ]**. Dosyalar okunamadı. Türkiye'nin ayrı PFK/SFK ihalesinin PTF'ye böyle bir ortak kapasite kısıtıyla fiyat aktarması yoktur.
+
+#### R3. AS'nin iki settlement'ı ve RDPA
+
+Bir saatlik AS geliri için kullanılan ekonomik okuma:
+
+$$
+C=Q^{DA}P^{DA}+(Q^{RT}-Q^{DA})P^{RT},\qquad
+RDPA^{AS}_p=P^{no\ action}_p-P^{actual}_p
+$$
+
+$Q$ MW, $P$ \$/MW-saat, $C$ dolar. RDPA, güvenilirlik müdahalesi fiyatı bastırmasaydı oluşacak fiyatla gerçekleşen fiyat arasındaki farktır. **RDPA farkının işareti ve charge type ayrıntısı bu araştırmada protokolden doğrulanmadı.** Kaynak [IMM Appendix A, s. A-4 ve A-10](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[İ]**.
+
+Örnek: 50 MW DA, 40 MW RT; IMM'nin 2025-12-05–2026-02 dönemi Reg-Up ortalamaları 3,57 ve 1,20 dolar. 178,50 − 12,00 = **166,50 dolar/saat**, ortalama fiyatlarla temsilî pozisyon hesabı. Ürünün gerçek bir saatinin hesabı değildir. Türkiye'de rezerv için böyle bir RT geri alım ayağı yoktur.
+
+#### R4. PJM'nin iç içe rezervleri ve tavanları
+
+Synchronized rezerv, primary ve 30-minute gereğini de karşılar. Bu yüzden kaliteli ürünün fiyatında birden fazla kısıtın duali vardır:
+
+$$
+SR^{rel}=k_tLSC,\quad PR^{rel}=1{,}5SR^{rel},\quad M30^{rel}=\max(PR^{rel},3.000,G^{largest})
+$$
+
+$$
+D_s(q)=\begin{cases}850&q\le s^{rel}\\300&s^{rel}<q\le s^{rel}+190+a\\0&\text{diğer}\end{cases}
+$$
+
+$$
+SecRMCP=\pi_{30},\quad NSRMCP=\min(\pi_{30}+\pi_{PR},1.275),\quad
+SRMCP=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1.700)
+$$
+
+$LSC$ en büyük tek contingency, $G^{largest}$ en büyük gaz contingency'si, $a$ ek ağır yük rezervi; MW. $s$ üç gereğin her biri, $\pi$ ilgili kısıtın \$/MW-saat duali. [M11 Rev.137, 2026-07-28, §2.8–2.9, §4.3–4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) **[B]**. $k_t=1{,}20$ için tarih 2026-01-09; bu işletme ayarı [IMM Q2 2026 §10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)'dan gelir **[İ]**, manuelin tablosu tek LSC yazar. M11'de lokasyon fiyatlarının üst üste binmesine ilişkin “greater of” cümlesi de vardır; burada basit RTO cap'i gösteriliyor.
+
+**Örnek.** LSC 1.210 MW ve 1,20 çarpanıyla SR 1.452, PR 2.178, M30 3.000 MW. $\pi_{SR}=850$, $\pi_{PR}=850$, $\pi_{30}=300$ ise ham sync 2.000, capped sync **1.700**, non-sync **1.150**, secondary **300**. Marjinal teklif \$35 ve sıfır AS teklifiyle enerji bileşeni ham 2.035 yerine **1.735 \$/MWh** olur. 100 MW sync'in beş dakikalık ödemesi 100 × 1.700 / 12 = **14.166,67 dolar**. 2.000 enerji offer cap'i artı 1.700, sistem enerji bileşeninde 3.700 dolar verir; nodun congestion/loss'u ayrıca eklenir.
+
+**Settlement.** [M28 Rev.104, §6.2–6.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**:
+
+$$
+C^{DA}=Q^{DA}SRMCP^{DA},\quad C^{Bal}_i=(Q^{cap}_i-Q^{DA})SRMCP_i^{RT}/12
+$$
+
+$$
+Q_i^{cap}=\min\{Q_i^{RT},\max[\min(EcoMax,SRMax)-MW_i^{RT},0]\}
+$$
+
+Olay olmayan aralıkta ödeme, gerçek headroom ile sınırlıdır. DA 40 MW × \$6 = 240; RT assigned 50 ama headroom 45 MW ve fiyat \$8: balancing 40, toplam **280 dolar**. Yükün maliyet payı:
+
+$$
+Charge_p=(\sum C^{DA}+\sum C^{Bal}-Shortfall)\frac{LRS_pQ^{tot}-Q_p^{buy}+Q_p^{sell}}{Q^{tot}}
+$$
+
+$LRS$ yük oranı, $Q^{tot}$ toplam assignment (RT sıfırsa DA); bilateral reserve alışı payı azaltır. 10.000 dolar maliyet, %10 yük, 1.000 MW toplam, 20 MW satın alma: %8 × 10.000 = **800 dolar**. Retroactive Penalty ve LOC ayrıca hesaplanır; bu örnek bunları içermez. Fiyat verisi `reserve_market_results`, assignment ve faturalar özel. Türk PKB/SKB'nin en yakın karşılığıdır, ancak burada DA-RT netleşmesi vardır.
+
+#### R5. MISO: aynı VOLL iki farklı iş yapar
+
+[BPM-002 r26, 2025-09-30, §5.2.2–5.2.5](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) **[B]**:
+
+$$
+ORDC(R)=\begin{cases}0&R\ge Req\\\min\{6.000,\max[f(R),35.000\,LOLP(R)]\}&R<Req\end{cases},\quad
+f(R)=\begin{cases}600&R\ge MSSC\\1.100&R<MSSC\end{cases}
+$$
+
+$R,Req,MSSC$ MW; eğri \$/MW-saat. System VOLL **35.000** eğriyi ölçekler; Pricing VOLL **10.000 \$/MWh** fiyatı sınırlar ve EEA3 idari fiyatıdır. Bunlar birbirinin yerine konamaz. Uzun kıtlıkta 5.000 ve ardından 2.000'e inen circuit breaker vardır. Ek D'deki eski 3.500 değeri güncel ana bölümle çelişir; ana bölüm kullanıldı. Tam LOLP tablosunun bulunduğu Schedule 28 okunmadı.
+
+$$
+MCP_{REG}=OR+RS+RR+GOR+GRS,\quad MCP_{SPIN,G}=OR+RS+GOR+GRS,\quad MCP_{SUPP,G}=OR+GOR
+$$
+
+$OR$ tüm operating reserve, $RS$ regulation+spin, $RR$ regulation, $GOR,GRS$ generation minimumlarının duali. Demand spin/supp için generation minimumları çıkar. Regulating Reserve eğrisi $\max(100,MonthlyPeakerProxy)$; Reg+Spin fiyatı %90–100 karşılanmada 65, %90 altında 98; up-ramp 5 (zone minimum 20), STR 100 dolar. Gereğin karşılandığı bölüm sıfırdır.
+
+**Yayımlanmış örnek.** 1.475 MW yük; iki 800 MW ünite, 50 MW regulation, 100 MW reg+spin, 150 MW total reserve. Hi GHS ile BPM §5.2.5.2 yeniden çözüldü: G1 675, G2 800 MW; G1 reserve 50 reg + 50 spin + 25 supp, eksik 25 MW. $OR=1.100$, $RS=0$, $RR=1$; regulation **1.101**, spin/supp **1.100**, LMP **1.117 dolar**. Bir MW daha yük, 20 dolar enerji ekler, 3 dolar supp tasarruf eder, 1.100 dolar eksik rezerv ekler: 20 − 3 + 1.100 = 1.117.
+
+Veri `*_asm_expost_damcp.csv`, `*_asm_rtmcp_prelim.csv`, `*_asm_rtmcp_final.csv`; `GENREGMCP`, `GENSPINMCP`, `GENSUPPMCP`, demand varyantları ve RT `REGMILEAGEMCP`. 2026-10-30 prelim dosyası “Not settlement quality data” idi **[C, önceki test]**. Türkiye'nin idari fiyat sınırı böyle bir risk eğrisi değildir.
+
+#### R6. NYISO: kalite ve coğrafya beraber kademelenir
+
+[MST §15.3.7 ve §15.4.4–15.4.7, 2026-09-16 sayfaları](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[B]**. NYCA/West için $P_{30}=SP_1$, $P_{10}=SP_1+SP_2$, $P_{Spin}=SP_1+SP_2+SP_3$. East ek üç duali, SENY ek üç duali, NYC ek üç duali taşır; LI ilk dokuzun üzerine kendi 13–15 dualini ekler. MW kalitesi yükseldikçe fiyat düşmez.
+
+$d=T-q$ eksiklik ve $U$ uncertainty gereği, MW. NYCA 30-minute eğrisi:
+
+| $d$ aralığı, MW | Fiyat, \$/MW-saat |
+|---|---:|
+| $d\le0$ | 0 |
+| $(0,U)$ | 20 |
+| $[U,U+200)$ | 40 |
+| $[U+200,U+325)$ | 100 |
+| $[U+325,U+380)$ | 175 |
+| $[U+380,U+435)$ | 225 |
+| $[U+435,U+490)$ | 300 |
+| $[U+490,U+545)$ | 375 |
+| $[U+545,U+600)$ | 500 |
+| $[U+600,U+655)$ | 625 |
+| $[U+655,\infty)$ | 750 |
+
+Total spin 775; total 10-minute uncertainty bandında 40, daha derin eksikte 750. East 10-minute için 40/775; East ve SENY spin 40; NYC/LI spin 25. East 30-minute 20/40; SENY 30-minute uncertainty bandı 20, ara bandı 40, ek SENY target altı 500. NYC/LI 10 ve 30-minute 20/25. Regulation eksikliği 0–25 MW'da 25, 25–80'de 525, 80 ve üstünde 775 dolar. Uncertainty gereği, tahmin hatalarının net etkisini %95 olasılıkla karşılamayı hedefler; gerçekleşmiş reserve miktarı değildir.
+
+**Örnek.** $T=2.620$, $U=150$, $q=2.100$: $d=520$, $U+325\le d<U+380$, dolayısıyla 175. 10-minute 60 MW eksikliği 100 MW uncertainty içinde: 40. West 30 **175**, West 10/spin **215**, ek East 30 duali 20 ise East spin **235** dolar. Marjinal West spinner'ın enerji teklifi 70, reserve teklifi sıfır: LMP **285 dolar**. Fiyatlar `damasp`, `rtasp`; Türkiye'de PFK/SFK arasında kalite ve zone duali kademesi yoktur.
+
+#### R7. ISO-NE: reserve cezası, DASI strike'ı ve kapasite ayrı hesaplar
+
+[Market Rule 1 III.2.7A ve III.3.2.1(q), 2026-11-01 sayfaları](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) **[B]**. Reserve Constraint Penalty Factor: minimum total 1.000, ten-minute 1.500, zone 250, replacement içeren total 250, spin 50 \$/MW-saat. İç içe fiyatlar:
+
+$$
+P_{TMOR}=\pi_{MinTot},\quad P_{TMNSR}=\pi_{10}+P_{TMOR},\quad P_{TMSR}=\pi_{Spin}+P_{TMNSR}
+$$
+
+Minimum total ve total aynı kısa örnekte alternatif olarak ele alındı; iki ayrı 250/1.000 terimi otomatik toplanmadı. Üç gerek de kısaysa 1.000, 2.500, **2.550**; ayrıca zone duali 250 ise **2.800**. Kıtlık yokken fiyat redispatch'in en yüksek unit-specific fırsat maliyetidir. Kapasite scarcity tetikleyicisi minimum total, ten-minute veya zonal penalty'dir; tek başına spin veya replacement total penalty'si değildir. Ramp sınırlaması enerji dispatch'ini bağlamıyorsa istisna vardır.
+
+DASI için $Q$ saatlik yükümlülük MWh, $\hat P_h$ tahminî RT hub, $F_d$ verimli distillate CT'nin emisyon dahil günlük maliyet tabanı, hepsi \$/MWh:
+
+$$
+K_h=\max(\hat P_h+10,0,F_d),\quad Credit=QP^{DA},\quad Closeout=Q\max(P_h^{hub,RT}-K_h,0)
+$$
+
+100 MWh × \$18 = 1.800; tahmin 62, floor 110, RT 260: strike 110, close-out 15.000; net **−13.200 dolar**. Ünite \$100/MWh maliyetle çalışırsa enerji marjı 16.000, toplam **+2.800 dolar**. Yük DA kredilerini ve ters yöndeki close-out'u RT load obligation payıyla taşır. Kamu raporu fiyatları verir; özel obligation olmadan bu faturayı çoğaltmak mümkün değildir. Türkiye'de rezerv award'ına bağlı hub strike'lı opsiyon hesabı yoktur. Kapasite performance hesabı K9'da ayrıca verilir.
+
+#### R8. SPP ve CAISO'nun kanıt sınırı
+
+[SPP Protocols v120, 2026-10-16, §4.1.5 ve §8.2.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) **[B]**:
+
+$$
+P^{CR}=F^{CR}(1.000+100),\quad
+P^{Reg}=\min\{600,\max[MC\,I_{cap},F^{Reg}B]\},\quad
+B=\operatorname{avg}\frac{SU+MRT(NL+E_{min})}{P_{min}}
+$$
+
+$SU$ dolar/start, $MRT$ saat, $NL,E_{min}$ \$/saat; $B$ maliyet temelli referansın dönem toplamı, \$/MW. Bölümdeki saatlik demand-price uygulaması ilgili piyasa dönemiyle birlikte okunmalıdır. $I_{cap}$ yalnız capacity scarcity'de 1; ramp scarcity'de 0. CR çarpanı BAACRM üstündeki reserve-sharing gereğinin yarısına kadar 0,25, yarısıyla tamamı arasında 0,5, üstünde 1. Regulation eksikliği %0–30, 30–50, 50–70, 70–80, 80–90 için 1,2,3,4,5; %90 üstünde 600 dolar. BA ve zone eğrileri eklenebilir.
+
+Ramp referansı aynı maliyet payının $P_{max}$'a bölümüdür; eksiklik %5,10,15,25,40 ve üstündeyken 1/6,1/3,1/2,2/3,5/6,1 seviyeleri, up minimum 10, down minimum 0. Uncertainty için %5,10,15,20 ve üstündeki katsayılar 0,05; 0,35; 0,55; 0,70; 0,95 ve minimum 10. **Örnek:** 900 MW gereğin 300/600/1.000 MW eksikliği CR fiyatını **275/550/1.100** yapar. $B=64$ ve %40 reg eksikliği **128**, %85 **320**, %95 **600** dolar. Ramp referansı $(9.000+800+2.000)/100=118$: basamaklar 19,67; 39,33; 59; 78,67; 98,33; 118. Uncertainty 10; 22,40; 35,20; 44,80; 60,80 dolar. Veri `rtbm-mcp`, `da-mcp`, `operating-reserves`; gerçek dosyalar önceki ağdan okunamadı.
+
+**CAISO:** güncel penalty değerleri doğrulanmadı. Yalnız [Harvey'nin 2020 açıklaması](https://lmpmarketdesign.com/papers/ScarcityPricingBackgroundDiscussionHarvey-Presentation-Dec11_2020.pdf) **[İ]** için genel $P=c_m+penalty$ örneği 125+500=**625** dolar gösterilebilir. Bu, CAISO'nun güncel parametresi değildir. `PRC_AS`, `AS_REQ`, `AS_RESULTS` isimleri istemci kodundan gelir **[İ]**. Türk karşılığı için SPP'deki maliyet referansı SMB/DMB'ye benzer bir kurgu olsa da ödenen ürün ve fiyat tetikleyicisi farklıdır.
+
+#### R9. Ortak optimizasyonun fiyat özdeşliği
+
+F13'teki ortak enerji/rezerv modeline reserve ramp limiti eklenince:
+
+$$
+\lambda=c_i+\nu_i,\qquad\mu=o_i+\nu_i+\kappa_i,\qquad
+\boxed{\mu=o_i+(\lambda-c_i)+\kappa_i}
+$$
+
+$\nu_i$ MW kapasite kısıtının, $\kappa_i$ reserve sunma limitinin dualidir; fiyat birimleri \$/MW-saat. $0<g_i$, $0<r_i<\bar r_i$ ve ilgili enerji sınırları bağlamıyorsa $\kappa_i=0$; reserve fiyatı teklif artı vazgeçilen enerji marjıdır. Kısmen kullanılan eksiklik basamağında $\mu=p_k$ ve $\lambda=c_i+p_k-o_i$. İkisini de üretmeyen veya limite çakılmış bir üniteye sade özdeşlik uygulanmaz. [MISO BPM-002 §5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) ortak MCP'nin fırsat maliyetini içerdiğini söyler **[B]**; denklem bu metnin LP dualitesinden türetilmesidir.
+
+**Hi GHS örneği.** A/B/C: 600/400/200 MW, enerji teklifi 20/35/80; reserve teklifi 1/2/3; reserve limitleri 100/100/60 MW. Gerek 150; ilk 50 MW eksikliği 300, sonrası 1.000 dolar:
+
+| Yük MW | Enerji A/B/C | Reserve A/B/C | Eksik MW | LMP | Reserve fiyatı |
+|---:|---|---|---:|---:|---:|
+| 700 | 600/100/0 | 0/100/50 | 0 | 35 | 3 |
+| 950 | 600/310/40 | 0/90/60 | 0 | 80 | 47 |
+| 1.060 | 600/320/140 | 0/80/60 | 10 | 333 | 300 |
+| 1.120 | 600/380/140 | 0/20/60 | 70 | 1.033 | 1.000 |
+| 1.170 | 600/400/170 | 0/0/30 | 120 | 1.077 | 1.000 |
+
+950'de hiçbir reserve teklifi 3'ü aşmazken fiyat 47: B'yi bir MW geri çekip C'yi çalıştırmak 45 enerji marjı kaybettirir, 2 reserve teklifi eklenir. Fiyatların her biri yük ve reserve gereği 0,001 MW artırılıp yeniden çözülerek kontrol edildi. Türkiye'de sağlayıcı, ayrı ihale nedeniyle bu marjı teklifinde tahmin eder; PTF sonradan yükselirse otomatik telafi yoktur.
+
+#### R10. PJM regulation: effective MW, mileage ve performans
+
+[M11 Rev.137 §3.5–3.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf), [M12 Rev.57, 2026-04-22, §4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf), [M28 §4.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**. [Order 755](https://www.govinfo.gov/content/pkg/FR-2011-10-31/pdf/2011-27622.pdf) capacity ödemesinin marjinal fırsat maliyetini, performance ödemesinin doğru izlenen hizmeti içermesini ister. Bu her ISO'da aynı denklem demek değildir.
+
+$$
+M=\sum_i|Reg_i-Reg_{i-1}|,\quad
+Rank_r=\frac{CapOffer_r+LOC_r+MileOffer_r\,HistMileage}{PS_r^{hist}},\quad EffMW_r=MW_rPS_r^{hist}
+$$
+
+$$
+RMCP=\max_{cleared}Rank_r,\quad RMMCP=\max_{cleared}\frac{MileOffer_rHistMileage}{PS_r^{hist}},\quad RMCCP=RMCP-RMMCP
+$$
+
+Bu sade merit sırası fiyat örneğidir; ortak ASO/LPC'nin bütün şebeke kısıtları değildir. $PS^{hist}$ son 200 işletme aralığının tarihsel skoru; $HistMileage$ 30 günlük hareket oranı, $\Delta MW/MW$. Capability ve LOC \$/MW-saat, mileage offer \$/hareket-MW. Gerçek skor, 10 saniyelik örneklerle:
+
+$$
+\bar S=\frac1n\sum|S_i|,\quad PS=1-\frac1n\sum_i\frac{|R_i-S_i|}{0{,}5\bar S+0{,}5AReg}
+$$
+
+Sinyal $S$, yanıt $R$, assignment $AReg$ MW. Skor %25 altındaysa kredi ve LOC sıfır. Beş dakikalık kredi:
+
+$$
+C^{cap}=MW\,PS\,RMCCP/12,\quad C^{mile}=MW\,PS\,(M_t/M^{hist})RMMCP/12
+$$
+
+$$
+LOC_{r,t}=PS_{r,t}\int_{SP}^{D^{lmp}}(LMP-c_r(q))dq,\quad
+RR^{reduced}=\max(0,RR^{econ}-AREG/5\text{ min})
+$$
+
+$$
+C^{LOC}=\max\{(Offer+OC^{intra}+OC^{shoulder})/12-C^{cap}-C^{mile},0\}
+$$
+
+$SP$ reg setpoint, $D^{lmp}$ önceki desired MW'den tracking ramp ile erişilen desired MW; $OC$ ilgili kayıp enerji marjlarıdır. Böylece tek bir basit “LMP eksi maliyet” tüm shoulder ve ramp hesabının yerine geçmez. Yük ödemeyi LSE RT load ratio share ile taşır.
+
+**Örnek.** Historic mileage 12. R1: 200 MW, skor 0,95, cap offer 18, mileage 0,10, LOC 0 → rank 20,2105. R4: 100, 0,90, 30, 0,05, 8 → 42,8889. R2:150,0,85,25,0,05,20 →53,6471. R5:60,0,92,60,0,02,0 →65,4783. R3:200,0,80,15,0,02,45 →75,30. 550 effective MW gereğinde ilk dördü 462,7, R3 kalan 87,3 effective MW'ı karşılar. RMCP **75,30**, RMMCP **1,26316**, RMCCP **74,03684**. R1 gerçek skor 0,93 ve mileage ratio 1,15 ile 1.147,57+22,51=**1.170,09 dolar/beş dakika** alır. Sinyal örnekleri 10; 10; 8; 6; 7; 9, yanıtlar 9; 9,5; 8; 5; 6,5; 8,5 olduğunda, $AReg=10$ için skor **0,93636**.
+
+**Tasarım tarihi.** 2025-10-01'den itibaren tek sinyal, yarım saatlik clearing, precision-only skor. Eski Reg D'nin $EffMW=MW\,PS\,MBF$ kuralı artık güncel değildir. 1 MW, skor 1, MBF 0,5 ve 2 dolar teklif eski sistemde 0,5 effective MW ve 4 dolar/effective MW demekti. Reg Up/Reg Dn Phase 2 için 2026-12-01 planı, Temmuz tarihli IMM bilgisidir; bu rapor sonrası go-live doğrulaması yapılmadı. IMM hem LOC hem skor tanımını eleştirir; operatör kuralıyla monitorün önerisi ayrı tutuldu. Veri `ancillary_services_fivemin_hrl`, `reg_zone_prelim_bill`; Türkiye'de SKB ve ikili KS vardır, mileage yoktur.
+
+#### R11. NYISO, MISO ve SPP regulation'ı aynı ödeme değildir
+
+**NYISO.** [MST §15.3.4–15.3.5, 2026-09-16](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[B]**:
+
+$$
+P^{cap}=SP^{Reg}-Bid_m^{Move}MM,\quad K_{PI}=(PI-PSF)/(1-PSF)
+$$
+
+$$
+Pay^{DA}=Q^{DA}P^{cap,DA},\quad Bal_i=(Q_i^{RT}-Q^{DA})P_i^{cap,RT}\Delta t_i,\quad
+Pay_i^{Move}=P_i^{Move}Move_iK_{PI,i}
+$$
+
+$$
+Charge_i=-1{,}1(1-K_{PI,i})[RTRinc_iP_i^{RT}+(RTRcap_i-RTRinc_i)\max(P^{DA},P_i^{RT})]\Delta t_i
+$$
+
+$MM$ tarihsel movement multiplier, $Move$ altı saniyelik talimatların mutlak hareketi ($\Delta MW$), $PI$ performans indeksi, $PSF$ ödeme ölçekleme faktörü; $RTRinc$ RT assignment'ın DA üstündeki kısmı, $RTRcap$ toplam RT MW. $\Delta t$ saat. 30 MW DA=RT, DA fiyatı 14, RT 12, $Move=40$, hareket fiyatı 0,30, $PI=0,90$, $PSF=0$: beş dakikalık capacity 35, movement 10,80, performance charge −3,85; toplam **41,95 dolar**. PJM'deki az ödeme yerine burada 1,1 katsayılı geri alış vardır.
+
+**MISO.** [BPM-002 §5.2.3](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029 r59, 2026-07-01, D.18](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) **[B]**:
+
+$$
+Offer^{Reg}=Offer^{cap}+fOffer^{mile},\quad MCP^{mile}=\max_{eligible\ cleared}Offer_r^{mile}
+$$
+
+$$
+RT\_REG\_AMT=\sum_i(Q_i^{RT}-Q^{DA})P_i^{RT}/12,\quad
+ADD\_MIL\_AMT=\sum_i ADD\_MIL\_VOL_iP_i^{mile}
+$$
+
+$$
+RT\_ASM\_REG=-RT\_REG\_AMT-ADD\_MIL\_AMT+MIL\_UNDP\_AMT-RT\_MIL\_TOT\_MWP
+$$
+
+Son satır MISO'nun charge-positive işaretidir; undeployed mileage charge ve mileage make-whole da vardır. $f$ aylık deployment factor. 2026-10-30 HE1 EST'nin DA 18,98, RT prelim 15,47, mileage 0,99 fiyatlarıyla temsilî 50 MW DA, 40 MW RT, 10 ek mileage hacmi: 949 −154,70 +9,90 = **804,20 dolar**, undeployment ve make-whole hariç. `REGMILEAGEMCP` yalnız RT'dedir.
+
+**SPP.** [v120 §4.5.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) **[B]**: dört saniyelik telemetry'den enerji ve contingency rampı çıkarılır. $t$ örnek sayısı, $O$ MW:
+
+$$
+O_t^{Reg}=O_t^{tele}-O_0-t\Delta E/75-t\Delta CR/150
+$$
+
+Yönlü up/down talimatlarına karşı hareketler negatif sayılarak ilgili mileage'da toplanır; aralık sonucu sıfırın altına indirilmez. Sinyal değişim yönlerini atıp yalnız ilk ve son output'u çıkarmak mileage hesabı değildir. Başlangıç 100 MW, enerji +50, CR +10; ilk telemetry 100,9: 0,9−50/75−10/150=**0,16667 MW** reg hareketi. Her biri 0,2 MW olan dört doğru yönlü örnek, net output başlangıca dönse de **0,8 MW** mileage verir. Settlement Guide §2.7.4–2.7.5 ve Attachment AE'nin tam ödeme formülü okunmadı; para sonucu uydurulmadı. ISO-NE ve CAISO regulation formülleri de açık doğrulama işi olarak kalır.
+
+#### R12. Demand response: önce baseline, sonra net fayda
+
+[PJM OA Schedule 1 §3.3A.2–3.3A.3, 2026-02-02](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf) **[B]**. Weekday CBL, son 45 günde uygun beş weekday'in event-hour tüketimine göre en yüksek dördünün ortalamasıdır. Tatil, event günü ve çok düşük tüketimli günler elenir; weekend/holiday için en yüksek 2/3 kullanılır. Simetrik same-day adjustment:
+
+$$
+CBL_h=\frac14\sum_{d\in D^4}L_{d,h},\quad
+SAA=\frac13\sum_{h\in W}(L_h^{event}-CBL_h),\quad Red_h=CBL_h+SAA-L_h^{meter}
+$$
+
+$W$, event'ten bir saat önce biten üç saattir. kWh kullanıldıysa ödeme öncesi 1.000'e bölünür. Event HE15–16; $W$ için CBL 882,5/930/960, aynı gün 920/960/1.000: SAA **35,833 kWh**. Event CBL 1.001,25/992,5 ve meter 700/720 → **337,083/308,333 kWh** azaltım. 85/92 dolar fiyatla **57,02 dolar**. Baseline özel meter verisi olmadan kamu fiyatından çıkarılamaz. Türk temel tüketim kararının ayrıntısı okunmadığı için bire bir eşitlenmedi.
+
+[Order 745, 76 FR 16658](https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf) ve [18 CFR 35.28(g)(1)(v)](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28) **[B]**, ekonomik DR'nin LMP alması için net benefits test ister. $L$ başlangıç yükü MWh, $d$ DR, $P_0,P_1$ öncesi/sonrası \$/MWh:
+
+$$
+Cost_{remaining}/MWh=LP_1/(L-d),\quad Benefit\iff(P_0-P_1)(L-d)>P_1d
+$$
+
+90 MWh, 40→38 dolar ve 5 MWh DR: kalan yüke 40,235 dolar/MWh, net maliyet. 100 MWh, 50→45 ve 5 DR: **47,368 dolar/MWh**, net fayda. Aylık threshold için arz eğrisinde $P(x)=xP'(x)$; yani fiyat azalmasının yüzdesi billing unit azalmasının yüzdesini geçmelidir. SPP'nin fit'i:
+
+$$
+P(x)=A+Bx+Cx^2+Dx^3+e^{Fx+G},\quad FAF=Futures_{study}/Spot_{reference},\quad FAO=0{,}1O+0{,}9FAF\,O
+$$
+
+[SPP NBT yöntemi](https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf) **[B]**; $x$ miktar, katsayıların birimleri kullanılan miktar ölçeğine bağlıdır. PJM önceki yılın aynı ay tekliflerinin %85'ini forward/spot oranıyla, SPP %90'ını ölçekler; PJM coal karması %20 Powder River, %50 Northern Appalachia, %30 Central Appalachia. ISO-NE $DRTP=P_{th}FPI_c/FPI_h$ kullanır; PDF'deki kesir çizgisi eksi işareti değildir. SPP'nin **Kasım 2026 threshold'u 29,18 dolar/MWh**, [aylık sonuç dosyasında](https://www.spp.org/documents/78008/Net%20Benefit%20Test%20Results%20Summary_All_hours_Nov2026.docx) yer alır **[B]**.
+
+PJM [M28 §11](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf): $Credit=Q^{DA}LMP^{DA}$, ancak fiyat threshold altındaysa sıfır; RT farkı RT LMP ile. 10 MWh × 62 = **620 dolar**; threshold 30 iken 25 dolar fiyat ödeme vermez. Charge, fayda gören zone'larda load+export oranıyla dağılır: 1.200/30.000 pay **24,80 dolar**. MISO'da threshold altındaki maliyet DR'nin arkasındaki LSE'ye kayar; ISO-NE düşük teklifi threshold'a yükseltir. Aynı test her piyasada aynı dispatch sonucunu vermez.
+
+#### T8. PFK/SFK capacity, SFK iadesi ve yerine getirmeme
+
+[Yan Hizmetler Yönetmeliği m.18–19, 26–31](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24112.pdf), denklemler [2017-11-26 RG görüntüleri](https://www.resmigazete.gov.tr/eskiler/2017/11/20171126-8.htm) ve [2025-12-29 m.28 değişikliği](https://www.resmigazete.gov.tr/eskiler/2025/12/20251229-3.htm) **[B]**:
+
+$$
+PFKT_{p,f}=\sum_{y,s}PRM_{p,f,y,s}PKB_{f,s}KS_{p,f,y,s},\quad
+SFKT_{p,f}=\sum_{y,s}SRM_{p,f,y,s}SKB_{f,s}KS_{p,f,y,s}
+$$
+
+$PRM,SRM$ verilen MW, $PKB,SKB$ TL/MW-saat, $KS$ katılım doğrulanırsa 1, değilse 0. Normal ihalede fiyat en yüksek kabul edilen teklif, sonradan ek reserve kendi teklifidir. 200/250/300 TL tekliflerden 300 clearing; 50 MW'ın 24 saatin 23'ünde katılması **345.000 TL**. `anc-pfk`, `anc-pf-qty`, `anc-sfk`, `anc-sf-qty` kamu fiyat/hacim alanları; unit faturası özel.
+
+SFK'nin AGC yüzünden oluşturduğu enerji sapması için:
+
+$$
+DM=\frac1{900}\sum_{i=1}^{900}\left(Pgen_i-\frac{MAXC_i+MINC_i}{2}\right)Ksfk_i\times1\,h,\quad
+GÖDM=\operatorname{clip}(DM,-Rsfk\times1h,Rsfk\times1h)
+$$
+
+$$
+DGÖ=\sum_{y,u}GÖDM_{y,u}\{(NPTF_u-NEDF_u)NDK_u+(NPTF_u-PEDF_u)PDK_u\}
+$$
+
+$Pgen,MAXC,MINC,Rsfk$ MW; $Ksfk$ tolerans içi yanıt göstergesi; 900 dört saniyelik örnek/saat. Saat çarpanı, yönetmeliğin saatlik MW ortalamasını MWh olarak kullanmasını görünür kılar. $NDK,PDK$ ünite SFK sapması ve katılımcı sapması aynı yöndeyse 1. $NEDF,PEDF$ **T4'ün bütün 2026 dallarıyla** hesaplanır; floor, ceiling ve 1,05 terimi atılmaz. $GÖDM=-12$ MWh, PTF 3.000, SMF 3.400, $k=0,06$: NEDF 3.604, iade **7.248 TL**. +8 MWh, SMF 2.500, $l=0,06$: PEDF 2.350, iade **5.200 TL**. −62 MWh ham sapma, 40 MW reserve'de −40 MWh'a kırpılır. PFK'de bu SFK iadesi yoktur.
+
+Yerine getirmeme capacity ödemesinin kaybına eklenir:
+
+$$
+YGB=\max\left(PKB\,YGPRM/4,\ TEM\,YGPRM/TYGRM\right)
+$$
+
+SFK için $SKB,YGSRM$ kullanılır. $YGPRM$ katılmayan yükümlülük MW, $TEM$ yerine reserve temin maliyeti TL, $TYGRM$ toplam katılmayan MW. 50 MW, 300 TL; floor 3.750 TL. TEM 90.000, TYGRM 120: **37.500 TL**. “Ceza her zaman %25” demek replacement maliyeti dalını düşürür. 2027-01-01 için günlük ihalenin D-1 10:30'da bitmesi ve saatlik/blok teklifler [2025-01-21 değişikliğinde](https://www.resmigazete.gov.tr/eskiler/2025/01/20250121-5.htm) yazılıdır; bugünkü süreç gibi sunulmadı.
+
+#### T9. Talep tarafı katılımı: kapasite ve aktivasyon iki ayrı fiyat
+
+[2024-12-17 m.31/B–31/G](https://www.resmigazete.gov.tr/eskiler/2024/12/20241217-24.htm) ve [2026-10-19 m.31/E(3)](https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-4.htm) **[B]**:
+
+$$
+KBÖT=TTKKM\,TTKKB\,h/KAS+n\,TTKKM\,TTKKB\,ATS
+$$
+
+$$
+ABÖT=\sum_s(TTKAYM_sTTKAB_s+TTKTM_sAFL_sk_s),\qquad
+TTKÖT=KBÖT(1-c/p)+ABÖT
+$$
+
+$$
+TTKYGB=\sum_{h,s}TTKARM_{h,s}TTKAB_{h,s}\,p_{h,s}\,k^{breach}
+$$
+
+$TTKKM$ alınan MW, $TTKKB$ own-bid TL/MW-saat, $h$ minimum kritik günlere ait azami aktivasyon saati, $KAS$ kritik ay sayısı, $n$ minimumun üstündeki günler, $ATS$ gün başına saat. $TTKAYM$ azaltılan MWh, $TTKAB$ en yüksek kabul edilen activation teklifinden TL/MWh; $TTKTM$ test MWh, $k_s$ test göstergesi. $c/p$ katılmadı saatlerinin talimat saatlerine oranı. Ceza denklemindeki $p$ başka bir değişkendir: katılmadı göstergesi; $k^{breach}$ tekrar katsayısı 1,1,2,3'tür, dördüncü ihlalde çıkarma da vardır.
+
+20 MW × 3.000, $h=30,KAS=3,n=0$: capacity **600.000 TL**. 160 MWh × 5.000: activation **800.000 TL**. Sekiz talimat saatinin biri katılmadı: **1.325.000 TL**. İlk ihlalde 20 MW'lık iki saat yerine gelmediyse ceza **200.000 TL**, dördüncüde **600.000 TL** ve çıkarma. ABD ekonomik DR'sindeki aylık NBT yerine, burada kritik gün capacity ürünü ve TEİAŞ aktivasyonu vardır. Kamu yayını ve temel tüketim yöntem kararının ayrıntısı araştırmada doğrulanmadı.
+
+
+### Kapasite: kurulu MW ile güvenilir MW aynı değil
+
+Dayanak [kapasite araştırması](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/13-calc-capacity-adequacy.md) ve [denetim B](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/18-verification-calc-b.md). Para birimleri burada birbirine çevrilmedi: \$/MW-day ile \$/kW-month arasında 1.000 ve gün sayısı açıkça taşınmalı. Bir kapasite fiyatı, teslimat yılının ve accreditation'ın dışında anlamlı değildir.
+
+#### K1. PJM'nin güvenilirlik gereği ve FRR uyuşmazlığı
+
+[M18 Rev.63, 2026-09-24, §2.4](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) ve [M20A Rev.3, 2026-06-24, §2.9–2.11](https://www.pjm.com/-/media/DotCom/documents/manuals/m20a.pdf) **[B]**:
+
+$$
+IRM=ICAP_{fleet}/L^{solved}-1-CBOT,\quad F_{pool}=\sum_r AUCAP_r/\sum_r ICAP_r,\quad FPR=(1+IRM)F_{pool}
+$$
+
+$$
+RR_{RTO}=L^{forecast}FPR-\sum FRRObligation+Adj_{EE}-Adj_{PRD},\quad
+RR_{LDA}=UCAP^{internal}+CETO-MinInt_{FRR}+Adj_{EE}-Adj_{PRD}
+$$
+
+$ICAP$ kurulu kapasite MW, $AUCAP$ accredited unforced kapasite MW, $L^{solved}$ filonun 0,1 gün/yıl LOLE'de taşıyabildiği 50/50 peak, $CBOT$ ties katkısı 0,015; $FPR$ boyutsuz. FRR, kendi kapasite gereğini dışarıda karşılayan kuruluşun yükümlülüğü; $EE,PRD$ enerji verimliliği ve price-responsive demand düzeltmeleri. $CETO$ LDA'nın güvenilirlik için ihtiyaç duyduğu ithalat MW; $CETL$ taşıyabildiği sınırdır, aynı sayı değildir.
+
+**2029/30 örneği.** $(203.004/166.521-1)-0,015=0,2041$; yayımlanan IRM %20,4. $1,204×0,7668=0,92323$, yayımlanan FPR 0,9232. $171.915,5×0,9232=158.712,39$ UCAP MW. Ancak [planning workbook](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx)'un “adjusted for FRR” satırı, **10.932,904 MW FRR obligation'ı çıkarmadan aynı 158.712,4'ü gösteriyor**. 2028/29 dosyasında çıkarma yapılmıştı. Denetimdeki alternatif $158.712,4-10.932,904=147.779,496$ MW'dır; **PJM'nin yayımladığı yeni eğri değildir**. RPM-only arzı, FRR dahil posted talep eğrisine karşı temizlemek yaklaşık 10,9 GW hata yapar. Repost veya açıklama bekleyen uyuşmazlık korunmalı.
+
+Veri `Planning Parameters`: `IRM`, `Pool-Wide Accredited UCAP Factor`, `FPR`, `Preliminary Forecast Peak Load`, `Reliability Requirement adjusted for FRR`, `CETO`, `CETL`. Türkiye'de bütçeyi MW güvenilirlik hedefinden türeten yayımlanmış bir karşılık bulunmadı.
+
+#### K2. Gross CONE, E&AS ve Net CONE
+
+[M18 §3.3 ve OATT Attachment DD §5.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) **[B]**. Referans yeni CT'nin yıllık maliyeti CONE, beklenen net enerji ve AS marjı EAS; ikisi \$/ICAP-MW-yıl. Yıllık güncelleme:
+
+$$
+\Delta I=0{,}15\Delta QCEW_{2371}+0{,}10\Delta PPI_{materials}+0{,}46\Delta PPI_{turbines}+0{,}29\Delta GDPdeflator
+$$
+
+$$
+CONE_{a,y}=CONE_{a,y-1}(1+\Delta I_{a,y}),\quad
+CONE_{5,y}=CONE_{5,y-1}(1+\Delta I_{5,y})ALF_y
+$$
+
+$$
+CONE_{RTO}=\tfrac15\sum_a CONE_a,\quad EAS_{RTO}=P_{67}\{EAS_z\},\quad
+NetCONE^{ICAP}=(CONE-EAS)/365,\quad NetCONE^{UCAP}=NetCONE^{ICAP}/R_{ref}
+$$
+
+Endeksler işçilik, malzeme, türbin ve genel fiyat değişimleri; $ALF$ Area 5 asset-life düzeltmesi (2029/30 için 1,025), $P_{67}$ zonal EAS'lerin 67. yüzdeliği; $R_{ref}$ referans CT'nin accreditation'ı. EAS her zone'da forward fiyatlara oturtulmuş üç tarihsel yıl simülasyonunun ortalamasıdır. Endeks ağırlıkları bütün bir finansman modelinin yerine geçen gerçek proje WACC'si değildir.
+
+2029/30: CONE **233.111**, EAS **137.559**, fark 95.552 \$/MW-yıl. /365 = **261,7863 \$/ICAP-MW-day**; /0,76 = **344,4557 \$/UCAP-MW-day**. Kapasite ödemesi bu Net CONE'yi doğrudan almaz; eğriyi ve performance rate'i besler. Türkiye'nin SMB/DMB'si temsilî maliyet kullanır, fakat beklenen piyasa gelirini burada olduğu gibi ex ante tek yıllık fiyat anchor'ına indirmez.
+
+#### K3. VRR, collar ve yayımlanan noktanın anlamı
+
+[Attachment DD §5.10(a)(i), effective 2026-04-29](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf) **[B]**. 2028/29–2029/30 için, CONE ve EAS günlük ICAP birimindeyken:
+
+$$
+P_1=\max(1{,}15CONE-0{,}75EAS,0{,}2CONE)/R_{ref},\quad Q_1=0{,}99RR
+$$
+
+$$
+P_2=P_1/2,\ Q_2=1{,}015RR,\ P_3=0,\ Q_3=1{,}06RR,\quad
+P^{cap}=\min(256{,}75/R_{ref},P_1),\quad P^{floor}=138{,}25/R_{ref}
+$$
+
+$$
+P^0(Q)=\begin{cases}P_1&Q\le Q_1\\P_1-(P_1-P_2)(Q-Q_1)/(Q_2-Q_1)&Q_1<Q\le Q_2\\P_2(Q_3-Q)/(Q_3-Q_2)&Q_2<Q\le Q_3\\0&Q>Q_3\end{cases}
+$$
+
+Collar uygulanabilir bölümde $P(Q)=\max(P^{floor},\min(P^{cap},P^0(Q)))$. Bu uzatılmış tabanın bütün sınırsız MW'ı satın alma zorunluluğu olduğu anlamı çıkarılamaz; clearing miktar sınırları tarifenin parçasıdır.
+
+**Örnek.** K2 girdileriyle $P_1=594,4787$, $P_2=297,2394$, cap **337,8289**, floor **181,9079** \$/UCAP-MW-day. Posted RR=158.712,4 kullanılırsa $Q_1=157.125,276$, $Q_2=161.093,086$, $Q_3=168.235,144$. Cap'in eğriyle kesişimi **160.551,26**, floor'unki **163.864,27 MW**. Gereğin tam üzerinde uncapped 475,5830, capped 337,8289. **FRR çıkarılmış senaryoda** RR 147.779,496; kesişimler **149.491,69** ve **152.576,48**, kink **149.996,19**, son nokta **156.646,27 MW**. Fiyatlar değişmez; miktar ekseni değişir.
+
+Tarifenin point 2 cümlesi literal okunursa ikinci bir accreditation bölmesi çıkar; posted workbook bir kez böler. Burada posted değerler izlendi, yorum uyuşmazlığı gizlenmedi. “Point (b)” her LDA'da kink değildir: cap kink'in altındaysa o nokta kaybolur; etiketler PRD tablosunda da tekrar eder. Parser yalnız satır adına güvenemez. Türkiye'de PTF tavanı vardır, fakat miktar arttıkça azalan kapasite talep eğrisi yoktur.
+
+#### K4. Accredited UCAP ve offer cap
+
+[2026 ELCC/RRS, 2026-10-30, Table 23 ve ilgili bölümler](https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf) **[B]**:
+
+$$
+AUCAP_r=\min(CIR_r,C_rR_cPA_r),\qquad PA_r=\frac{\sum_{h,b}\rho_{h,b}A_{r,h,b}}{\sum_{h,b}\rho_{h,b}A_{c,h,b}}
+$$
+
+$CIR$ interconnection kapasite hakkı MW, $C$ ICAP veya etkin nameplate; $R_c$ class rating, $PA$ resource performance adjustment, $\rho$ saat ve sıcaklık bin'inin risk ağırlığı, $A$ availability. DR'de nominated ICAP ve ilgili istisnalar geçerlidir; M21B'nin bütün ayrıntısı okunmadı. 600 MW CC × %75 ×1,02=**459 MW UCAP**; CIR daha düşük değilse 337,83 dolar ve 365 günle **56,60 milyon dolar/yıl**. Aynı UCAP fiyatında 4-hour storage %57 →192,56; tracking solar %7 →23,65 \$/kurulu-MW-day. Class oranı capacity factor değildir.
+
+Existing resource offer tavanı için [Attachment DD §6.4, §6.8 ve M18 §5.4](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf) **[B]**:
+
+$$
+ACR=AF(AOML+AAE+AFAE+AME+AVE+ATFI+ACC+ACLE)+ARPIR+APIR+CPQR
+$$
+
+$$
+MSOC=\max(ACR-PPMR,CPQR),\quad NetACR^{UCAP}=(GrossACR-NetEAS)/(R_cPA_r)
+$$
+
+Birimler önce aynı yıllık kurulu-MW tabanına getirilir, günlük fiyat için 365'e ve sonra accreditation'a bölünür. $AF$ 1,10 ve 10 yıllık Handy-Whitman enflasyon düzeltmesi; AOML işçilik, AAE idare, AFAE yakıt erişimi, AME bakım, AVE değişken gider, ATFI vergi/harç/sigorta, ACC carrying charge, ACLE şirket gideri; ARPIR yatırım geri ödeme düzeltmesi, APIR yatırım × capital recovery factor, CPQR performance riski, PPMR öngörülen piyasa geliridir. Formüldeki risk maliyetini iki kere eklememek gerekir.
+
+**Örnek.** İlk sekiz gider 33.500 \$/MW-yıl, AF 1,15, APIR 3.000, CPQR 4.000, ARPIR 0: ACR **45.525**. Piyasa geliri 35.000: net 10.525; risk floor 4.000'den büyük. /365/0,765 = **37,69 \$/UCAP-MW-day**. Default CC gross ACR 128,427 günlük ICAP ve varsayılan EAS 110 ise **24,09**. Tavanlar unit bazında özel; default workbook açık. Türkiye'de capacity offer ihalesi ve bu tavan yoktur; KKO/EAK aynı risk bazlı accreditation değildir.
+
+#### K5. Auction, lokasyon fiyatı ve yükün günlük faturası
+
+[M18 §5, §7, §9.2.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) ve [Attachment DD §5.12](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf) **[B]**. Azaltılmış modelin amacı $\max\sum_jP_jd_j-\sum_io_ix_i$: $x_i$ cleared UCAP MW, $o_i$ offer \$/MW-day, $d_j$ VRR talep MW. Sistem balance duali $\lambda$, nested LDA kısıtlarının duali $\mu_L$ ise:
+
+$$
+RCP_L=\lambda+\sum_{L'\supseteq L}\mu_{L'}
+$$
+
+Her modeled LDA'nın kendi VRR eğrisi vardır. Yalnız $\sum_{i\in L}x_i\ge RR_L-CETL_L$ hard-floor'u kullanmak yerel miktarı fazla temizleyebilir. Araştırmanın basit hard-floor LP'si **150 dolar sistem +30 dolar LDA**, yerelde 450 MW veriyordu; denetimde son 50 MW'ı 25 dolar değerleyen yerel talep eğrisiyle **400 MW** ve aynı fiyatlar bulundu. Bu bir model kapsamı düzeltmesidir, gerçek auction sonucunu yeniden üretme iddiası değildir.
+
+**Gerçek 2028/29 BRA.** [2026-07-14 sonuç raporu](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf) **[B]**: 138.317,8 MW RPM, 10.863,8 FRR, toplam 149.181,6; yayımlanan shortfall 6.831,3 UCAP MW. Bütün LDA'lar **325 \$/MW-day**, yıllık RPM değeri $138.317,8×325×365=$ **16,41 milyar dolar**. 2026/27 IRM için sonraki raporda %18,6, kendi dönem raporunda **%19,1/FPR 0,917** vardır; denetim ilgili auction için ikinciyi kullanır, fark açıklanamadı. 2026-10-29 Reliability Backstop dosyası bir **öneridir**, 15 yıllık teklif şartlarını kesinleşmiş auction gibi kullanmak doğru değildir.
+
+Yük ödemesi BRA headline fiyatından doğrudan çıkmaz:
+
+$$
+LAOPL_z=ZLA_z\frac{ZWNSP_z}{ZPLDY_z-ZLA_z},\quad AdjZWNSP_z=ZWNSP_z+LAOPL_z
+$$
+
+$$
+FinalSF_z=FinalZonalUCAPObligation_z/(AdjZWNSP_zFPR),\quad
+DailyUCAP_p=OPL_pFinalSF_zFPR,\quad LRC_{p,d}=DailyUCAP_pFZCP_z
+$$
+
+$ZLA$ zonal load adjustment, $ZWNSP$ weather-normalized peak, $ZPLDY$ delivery-year forecast, $OPL$ müşteri obligation peak load; MW. $FinalSF$ boyutsuz, $FZCP$ final zonal \$/MW-day; incremental auction'lar ve make-whole sonrası çıkar. Zonal obligation, RTO final peak içindeki payla net cleared buy−sell miktarından gelir. CTR iadesi $FinalEconomicValueOfCTRs/FinalZonalUCAPObligation$ ile ayrıca düşer.
+
+2028/29 BRA dosyasında DOM: ZWNSP 22.700, ZPLDY 28.023, ZLA 6.956 → adjusted **30.195,19**. SF 0,8844 ve FPR 0,9401, BRA 325 varsayımıyla bir PLC-MW için **270,21 dolar/gün**, 2,5 kW ticket için **246,57 dolar/yıl**. COMED SF 0,9224 →281,82 dolar/gün; aynı ticket **257,16 dolar/yıl**. Bunlar final fiyat değil, BRA üzerinden gösterimdir; workbook'ta final fiyat alanları TBD idi. Türkiye'de kapasite maliyeti iletim tarifesine girer, müşteri 1CP ticket'ı üzerinden bu formülle ödenmez.
+
+#### K6. LOLE, LOLH, EUE ve ELCC
+
+[M20A §1.2–2.7](https://www.pjm.com/-/media/DotCom/documents/manuals/m20a.pdf) **[B]**. Senaryo $s$ olasılığı $p_s$, saatlik supply−load marjı $M_{s,h}$ MW, gün $d$, saat uzunluğu $\Delta t_h$:
+
+$$
+LOLE=\sum_sp_s\sum_d1[\exists h\in d:M_{s,h}<0]\quad(gün/yıl)
+$$
+
+$$
+LOLH=\sum_sp_s\sum_h1[M_{s,h}<0]\Delta t_h\quad(saat/yıl),\quad
+EUE=\sum_sp_s\sum_h(-M_{s,h})^+\Delta t_h\quad(MWh/yıl)
+$$
+
+0,1 gün/yıl kriteri bir blackout takvimi değildir. [PJM 2029/30 lost-hours dosyası](https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/29-30-info-for-loss-of-load-hours.xlsx)'nın önceki araştırmadaki yeniden hesabı **[C]**: 41.600 eşit ağırlıklı senaryo, 15.684 lost hour, 4.153 event day → **0,37702 saat/yıl**, **0,099832 gün/yıl**. Solved EUE 2.120 MWh; forecast/solved peak oranıyla $2.120×171.530/166.521=$ **2.183,77 MWh/yıl** (kaynakta yuvarlanmamış girdilerle 2.183,7). Gün başına ortalama 3,78 lost hour; LOLE aynı kalırken EUE büyüyebilir.
+
+Marginal class accreditation:
+
+$$
+R_c=\frac{EUE^{base}-EUE^{+100MW,c}}{EUE^{base}-EUE^{+100MW,perfect}}
+$$
+
+Perfect, kesintisiz unlimited MW'dır; class eklemesi saatlik availability'yle yapılır. Table 25: base 2.183,70, perfect 2.138,41, onshore wind 2.166,83 →16,87/45,29=**%37,249** (posted %37). 4-hour storage 25,62/45,29=**%56,569**, tracking solar 3,37/45,29=**%7,441**. 100 MW her kaynağa 100 güvenilir MW vermez.
+
+**Küçük bağımsız örnek.** İki bir saatlik yük kesiti 80 ve 100 MW. Birbirinden bağımsız iki 60 MW termik ünitenin availability'si %90; toplam available MW 0/60/120, olasılıklar 0,01/0,18/0,81. EUE $0,01(80+100)+0,18(20+40)=12,6$ MWh. 10 MW perfect eklenince 8,8; %50 olasılıkla 10 MW veren bağımsız class eklenince 10,7. EUE katkı oranı **%50**. Yeni yükü taşıma tanımındaki ELCC için yük, aynı LOLE/EUE kriterine geri gelecek şekilde ayrıca çözülür; bu sınıf oranı o yük artışının otomatik aynısı değildir. Türkiye'de yayımlanmış kapasite mekanizması bu olasılık ölçütünü kullanmaz.
+
+#### K7. MISO: mevsimsel güvenilirlik eğrisi ve ZRC
+
+[BPM-011 r35, 2026-10-01, Appendix G/M ve §5.3, §5.8](https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip) **[B]**:
+
+$$
+SF=NetCONE^{annual}/MRI_{0.1},\quad P_s(q)=SF\,MRI_s(q)/days_s
+$$
+
+$MRI$ bir perfect MW'ın önlediği EUE, MWh/MW-yıl; küçük ilavede LOLH ile ilişkili, bütün miktarlar için sabit değildir. $SF$ \$/MWh; $P_s$ \$/MW-day. Temsilî Net CONE 90.000, yayımlanan seasonal LOLH 0,235/0,014/0,030/0,011 →toplam 0,290; SF **310.344,83**. 92/91/90/92 günle seasonal fiyat **792,73 /47,75 /103,45 /37,11**; günlerle çarpıp toplamak 90.000 dolar/yıl verir. Gerçek literal RBDC tablosu okunamadı; bu örnek fiyatın modelden nasıl geldiğini gösterir.
+
+Clearing'in ex-ante/ex-post formu:
+
+$$
+ACP_k^{EA}=\min(SeasonalCONE_k,SP_{sys}+SP_{SRIC}+SP_{SREC}+SP_{LCR}+SP_{CIL}+SP_{CEL})
+$$
+
+$$
+ACP_k^{EP}=\min(ACP_k^{EA},SP_{sys}+SP_{SRIC}+SP_{SREC}+CONE_k/N_k^S),\quad SeasonalCONE_k=CONE_k/days_s
+$$
+
+Dual'ler sistem balance, subregion import/export, local clearing, capacity import/export limitleridir. $N_k^S$ shortage günleri. North marjinal 120, South import duali 80 ise **120/200 dolar** zonal fiyat çıkar. $CONE=120.000$ yıllık dolar/MW ve yaz 92 günse seasonal cap **1.304,35** günlük; bir mevsimde yıllık gross CONE kadar ödeme yapabilir, dört mevsimde 4×. Yıllık CONE'yi önce dörde bölmek bu cap'i yanlış küçültür.
+
+Schedule 53 için $ISAC=0,2ISAC_{T1}+0,8ISAC_{T2}$; $SAC=ISAC×Ratio_{UCAP/ISAC}$. T1 normal availability, T2 tight RA saatleri. 68/72 MW ve 0,99 ratio →71,2 ISAC, **70,488 SAC MW**; 424,30 dolar ×92 günle **2.751.541 dolar**. Bütün kaynakların bu Schedule 53 formülünü kullandığı varsayılmaz; wind/solar sınıf kuralları ayrıdır.
+
+LSE deficiency ve opt-out:
+
+$$
+CDC=MW_{def}\,2{,}748(CONE^{annual}/365)days_s
+$$
+
+$$
+FinalPRMR=\sum_{LBA}(CPD-FRP+FRS)(1+TL)(1+PRM+Adder_{optout})
+$$
+
+$CPD$ coincident peak, $FRP/FRS$ full-responsibility alış/satış, $TL$ kayıp oranı. 50 MW, 120.000 CONE, 92 gün →**4.155.879 dolar**. $(1.000-50)×1,025×1,1=$ **1.071,125 MW** opt-out örneği. Kamu verisi PRA Results, SAC/ratio ve opt-out postings; unit availability özel. Türkiye'de LSE'nin böyle bir seasonal MW obligation'ı yoktur.
+
+#### K8. NYISO, ISO-NE, California ve SPP aynı kapasite ürünü değil
+
+**NYISO.** [MST §5.11.5, §5.14.1.2, 2026-08-25](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[B]**:
+
+$$
+REQ=(1+IRM)L^{peak},\ s=ICAP/REQ,\quad
+P^{ICAP}(s)=\min\{P_{max},\max[0,P_{100}(Z-s)/(Z-1)]\},\quad
+P^{UCAP}=P^{ICAP}/(1-d_{peaker})
+$$
+
+$P_{100}$ requirement'taki \$/kW-month, $Z$ zero-crossing oranı, $P_{max}=1,5C_{peaker,month}$, $d_{peaker}$ referans derating. Winter 2026/27 NYCA $P_{100}=4,13$, $Z=1,12$, cap 14,16. Arz requirement'ın %105,8'i ise **2,13383 \$/ICAP-kW-month**; temsilî derating %35 →**3,28282 UCAP**, 100 MW'a **328.282 dolar/ay**. Nested locality fiyatı parent'ın altına düşmez. Kaynağın CAF'ı ve peaker'ın fiyat dönüşüm derating'i karıştırılmaz. Kamu veri ICAP monthly spot reports/curves; Summer 2026 curve ve manual erişimi açık kaldı. Türkiye'de aylık bütçe olması aylık capacity clearing olduğu anlamına gelmez.
+
+**ISO-NE.** [CAR-PD'yi kabul eden 2026-03-30 order](https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf) **[B]**: first ACA Mayıs 2028, delivery 2028/29; FCA 18 son forward auction. CAR-SA'nın seasonal MRI ayrıntıları ise 2026-11-01'de **öneri**. [2026-05-08 seasonal rate memo](https://www.iso-ne.com/static-assets/documents/100035/a07g_2026_05_12-14_mc-rc_carsa_seasonal_payment_rate_calculation_memo.pdf) **[B, öneri]**:
+
+$$
+P(q)=NetCONE\frac{MRI(q)}{MRI(NICR)},\quad MRIC=rMRI\,MCap
+$$
+
+$$
+12NetCONE\,QC=6SPR_sMRIC_s+6SPR_wMRIC_w,\quad SPR_s/MRI_s=SPR_w/MRI_w
+$$
+
+$$
+SPR_j=\frac{2NetCONE\,QC\,MRI_j}{MRIC_sMRI_s+MRIC_wMRI_w}
+$$
+
+$QC,MCap,MRIC$ aynı kapasite biriminde, $SPR$ \$/MRIC-kW-month. Net CONE 9,078, QC300 MW, seasonal MRIC270/200, MRI0,00024/0,00036 →**9,55579/14,33368**; iki mevsim **32.680,8 bin dolar**, yıllık $9,078×12×300.000$ ile aynı. Bu bir CAR-SA forecast fiyatı değildir.
+
+Load tarafında [MR1 III.13.7.5](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf) **[B]**:
+
+$$
+Charge_{p,z}=CLO_{p,z}\,ZoneCosts_z/ZCO_z,\quad
+ZoneCosts_z=TotalCosts\frac{ZCO_zCCP_z}{\sum_kZCO_kCCP_k}
+$$
+
+$ZCO=(\sum CSO+HQICC)×$ zonal coincident-peak payı; $CLO$ LSE'nin obligation'ı kW. FCA 18 için 31.556.000 kW×3,58=112.970.480 dolar/ay; HQICC1.041 MW eklenince toplam ZCO32.597 MW. Tek zone ve 1.000 MW CLO örneği **3.465.671 dolar/ay**. Reconfiguration ve diğer düzeltmeler hariç. Türkiye'nin iletim tarifesi üzerinden maliyet kurtarımıyla aynı dağıtım anahtarı değildir.
+
+**California.** CPUC/CAISO belgeleri ağdan okunamadı. [Track 3 fact sheet](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/resource-adequacy-homepage/oga-fact-sheet-on-track-3-decision-final.pdf)'in arama özetinden gelen %18 PRM ve slice-of-day **[İ]**. Öğretici model:
+
+$$
+\forall h:\quad\sum_rCountedMW_{r,h}+Dis_h-Ch_h\ge L_h(1+PRM),\quad
+SOC_{h+1}=SOC_h+\eta_cCh_h\Delta t-Dis_h\Delta t/\eta_d
+$$
+
+Counted MW resmi NQC'nin tam uygulanışı değildir; şarjın hangi gösterimde karşılandığı doğrulanmadı. Temsilî peak 973 MW ×1,18=**1.148,14 MW**, 620 firm MW ile solar sıfırken gap 528,14; 120 MW battery tek saatte gap'i en fazla 120 azaltabilir, ertesi saatin enerjisi SOC'a bağlıdır. Araştırmanın tam 24 saat LP'si kendi varsayımlarıyla 434,32 MW flat alım bulmuştu; bu bir compliance doğrulaması veya kamu RA fiyatı değildir. RA sözleşmeleri bilateral, penalty/RAAIM güncel denklemi açık iş olarak kalır.
+
+**SPP.** [Resource Adequacy Workbook v11, 2025-12-05](https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx) **[B]**:
+
+$$
+NPD=Peak-FirmPurchases+FirmSales-DR,\quad RAR=NPD(1+PRM),\quad Deficiency=\max(RAR-TotalCapacity,0)
+$$
+
+2.000−100+40−60=1.880 MW; **varsayılan** %16 PRM →2.180,8; capacity 2.110 →**70,8 MW** eksik. Güncel dollar deficiency formülü Attachment AA'dan okunamadı. 2018 CONE 85,61 \$/kW-yıl ile çarpılan 6,06 milyon dolar ancak bir boyut örneğidir, **tarife cezası olarak kullanılmamalı**. PBA/ELCC/Fuel Assurance dahil accreditation ile seasonal gereği aynı MW tabanına getirmek gerekir. Türkiye'de perakendeciye böyle bir compliance testi yoktur.
+
+#### K9. PJM ve ISO-NE performance: aynı kısa aralık, farklı rate ve limit
+
+**PJM.** [Attachment DD §10A–10B, 2026-06-27](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf), [M18 §8.4A, §9.1.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) **[B]**. Hesap Emergency Action'ın kapsadığı alan içindir:
+
+$$
+BR_i=\min\left(\frac{Gen_i+Stor_i+\max(NetImports_i,0)+Bonus_i^{DR}+Bonus_i^{PRD}}{\sum UCAP^{gen+stor}},1\right)
+$$
+
+$$
+Expected_{r,i}=UCAP_rBR_i,\quad Short_{r,i}=\max(Expected_{r,i}-Actual_{r,i},0),\quad
+Rate=NetCONE^{ICAP}D/(30×12)
+$$
+
+$$
+Charge=Short×Rate,\quad AnnualLimit=1{,}5RCP_{BRA}UCAP^{max}D
+$$
+
+DR expected kendi committed MW'ıdır. Actual, uygun enerji artı reserve/regulation assignment; excusal kuralları ayrıca uygulanır, aralıklar birbirine netlenmez. $D$ delivery-year gün sayısı, rate \$/MW-beş-dakika. 2028/29 RTO Net CONE 257,297 ile rate **260,87057**; $BR=122.000/137.000=0,890511$. 500 UCAP MW ve actual 120: short **325,25547**; charge **84.849,58 dolar/aralık**, 288 aralık **24,44 milyon**. Limit $1,5×325×500×365=$ **88.968.750 dolar**.
+
+**Kaynak uyuşmazlığı:** §10A rate için LDA Net CONE derken M18 2025/26 sonrasında RTO der. RTO örneği bu varsayımla hesaplandı; Com Ed/DOM'da aynı rate kesinleşmiş gibi kullanılamaz. Bonus ayrıca scheduling cap'i taşır:
+
+$$
+Bonus_{r,i}=\max[\min(Actual_{r,i},Scheduled_{r,i})-Expected_{r,i},0],\quad
+Credit=Pool\,Bonus_r/\sum Bonus
+$$
+
+150 MW fiziksel overperformance fakat yalnız 50 MW schedule üst payı, 2.000 MW bonus toplamı ve 240 milyon havuz →**6 milyon dolar**, 18 milyon değil. Self-scheduled kaynakta LMP Desired MW sınırı da vardır. 2028/29'dan itibaren PAI dışı DR/PRD Non-Curtailment charge yarım rate'dir. 100 MW kısa, 40 MW fazla, rate 260,87: pool 13.043,50; overperformers 5.217,40, LSE'ler 7.826,10 dolar. `ToOver=Pool×min(ΣBonus/ΣShort,1)`. Kısa kalanlar finanse eder; bu satırda kalan tutar yük tarafına döner.
+
+**ISO-NE.** [MR1 III.13.7.2–13.7.4, effective 2026-10-01](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf) **[B]**:
+
+$$
+BR_t=\min[(Load_t+ReserveReq_t)/\sum CSO,1],\quad
+Score_{r,t}=(Actual_r-BR_t\max(CSO_r,0))\Delta t,\quad CPP=Score×PPR
+$$
+
+$Actual$ enerji artı Reserve Quantity for Settlement MW, $CSO$ Capacity Supply Obligation MW, $\Delta t=5/60$ saat. Tarife output'u interval miktarı olarak kullanır; MW girdilerde saat dönüşümü görünür tutuldu. **PPR 2026-09-01'den sonra 3.500 \$/MWh**; FCM web sayfasının 9.337'si eskiydi. 23.000 yük, 2.300 reserve, 28.000 CSO →BR0,903571. 400 MW CSO tripped →**−105.416,67 dolar**, 300 MW CSO/actual 300 →**+8.437,50**, CSO0/actual 50 →**+14.583,33** bir aralıkta. 400 MW ünitenin iki saati −2,53 milyon; base 400.000 kW×3,58=1,432 milyon, net ay **−1,098 milyon**, bu örnekte monthly stop-loss'a gelmez.
+
+Stop-loss hesabı, herhangi bir aralıkta Actual Capacity Provided miktarının kaynağın kendi CSO'sunu aşan kısmıyla ilişkili CPP'leri dışarıda bırakır (III.13.7.3.1 ve III.13.7.3.2(c)). Monthly charge sınırı $FCA_{starting}\,CSO$. Cumulative annual performance payment alt limiti, $MaxCSO$ kW iken:
+
+$$
+StopLoss=MaxCSO[3(FCA_{clearing}-FCA_{starting})-12FCA_{clearing}]
+$$
+
+400.000 kW, 3,58 ve 14,525 →**−30,318 milyon dolar gross performance**, 12 aylık base sonrası **−13,134 milyon net**. İkincisini gross charge limiti diye kullanmak hatalıdır. Deficiency pozitif skorlu kaynaklara ay bazında paylaştırılır; stop-loss kaynaklı gap limitte olmayan kaynaklara CSO payıyla yansır. Tam redistribution aşaması atlanarak 3.500 dolar tüm bonusların kesin nakit geliri sayılamaz.
+
+System-Backed Export için $NetSBE^{gen}=\min(Output+RQS-Export,0)$; diğer satışlarda $\min(Purchases-Sales,0)$; $Charge=NetSBE×\Delta t×PPR$. 150 export, 100 output,20 reserve →**−8.750 dolar/aralık**. System-Backed Export Charge, açıkça aksi belirtilmedikçe CPP sayılmaz; resource stop-loss havuzuna otomatik eklenmez (III.13.7.2.A.2). Kamu veri scarcity summaries ve event reports; unit charge özel. Türk KÜPST'nin her saat plan sapmasıyla, kapasite mekanizmasının aylık %20 talimat testi bu acil durum performans transferinden ayrı ürünlerdir.
+
+#### K10. Capacity deficiency ve ERCOT'un energy-only hesabı
+
+PJM [M18 §9.1.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) **[B]**: AUCAP düşüşünden gelen günlük shortage için rate WARCP; diğer shortage için $WARCP+\max(0,2WARCP,20)$ \$/MW-day. WARCP325, shortage 50 MW'ın 30'u accreditation düşüşü: $30×325+20×390=$ **17.550 dolar/gün**. Bu PAI cezası değildir; ayrı obligation açığıdır.
+
+ERCOT'ta capacity auction yerine enerji/AS scarcity geliri vardır. 140 \$/kW-yıl varsayılan CT fixed-cost gereği, cap 5.000 ve değişken maliyet 40 ile $140.000/(5.000-40)=$ **28,23 saat/yıl** cap geliri gerektirir; bu bütün yılın fiyat simülasyonunun yerine geçmez.
+
+[16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) **[B, mevzuat kopyası]** için circuit breaker:
+
+$$
+POC_d=10GasIndex_d,\quad PNM_y=\sum_t\max(RTEP_t-POC_d,0)minutes_t/60
+$$
+
+Gas Index \$/MMBtu, 10 MMBtu/MWh heat-rate proxy; PNM **\$/MW**, threshold 315 \$/kW-yıl =**315.000 \$/MW**. Gaz 3,20 ve dört 15 dakikalık fiyat 5.000/2.500/60/25 →**1.866 dolar/MW**. Eşik aşılırsa SWCAP5.000'den 2.000'e yılın kalanı için iner; 15 dakikalık veriyi saat çarpanı olmadan toplamak dört kat hata yapar. Daily PNM kamuya yayımlanmalıdır, fakat dosyası okunamadı.
+
+[16 TAC §25.508](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-508) reliability standardı **0,1 olay/yıl**, duration 12 saatin altında ve %1 exceedance tolerance; PJM'nin 0,1 **gün/yıl** birimiyle karıştırılmamalı. PCM ise [HB1500 §39.1594](https://capitol.texas.gov/tlodocs/88R/billtext/html/HB01500F.htm)'ün koşulladığı bir programdır **[B]**; uygulanmış clearing formülü yoktur. Merkezî, tek bölgesel fiyat; dispatchable availability, forward bid üst sınırı, nonperformance penalty, RTC önkoşulu ve yıllık net 1 milyar dolar sınırı şartları vardır. Basit ölçek örneği:80.000 MW×30 eligible saat için 1 milyar/(80.000×30)=**416,67 dolar/MWh-credit**, 500 MW×28 saat=**5,833 milyon**. Bu yasal tanımın tam settlement modeli değildir; gross/net maliyet farkı yüzünden 1 milyarı doğrudan tüm ödemelere tavan yapmak da kesinleşmiş kural sayılmaz. Programın rafta olduğu bilgisi tek trade-press kaynağından gelir **[İ]**, tarih birincil tutanakla doğrulanmadı. Türkiye'nin capacity top-up'ı düşük PTF'de büyür; PCM'nin sıkışık saat availability'sine ters yönde tetiklenir.
+
+#### T10. Türk kapasite mekanizması: önce bütçe, sonra iki dağıtım
+
+[Kapasite Mekanizması Yönetmeliği m.5,7–11, 2026-01-01 değişikliği dahil](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39153.pdf) **[B]**. İlk %50'nin source ve plant dağıtımı:
+
+$$
+KAO_{i,f}=\frac{SMB_{i,f}KG_{i,f}KKO_i}{\sum_jSMB_{j,f}KG_{j,f}KKO_j},\qquad
+KÖ_{i,p,f}=KAO_{i,f}B_f^{(1)}KG_{i,p,f}/KG_{i,f}
+$$
+
+İkinci %50'nin saatlik hesabı:
+
+$$
+KÖ_p^{raw}=KKO_i\sum_hKG_{p,h}\min[SMB_i,\max(TMB_i-PTF_h,0)]\Delta t_h,\quad TMB=SMB+DMB
+$$
+
+$SMB,DMB,PTF$ TL/MWh, $KG$ MW, $KKO$ boyutsuz, $B^{(1)},B^{(2)}$ aylık bütçenin yarıları TL. PTF≤DMB'de SMB'nin tamamı, DMB<PTF<TMB'de aradaki fark, PTF≥TMB'de sıfır. $KG$ EAK düşükse EAK'a iner, outage'da sıfır; kısmi aylarda uygun günlerin ortalaması alınır.
+
+İkinci yol toplamı bütçeyi aşarsa önce yerli yakıt: yerli talep $Y\le B^{(2)}$ ise diğer ödemeler $KÖ_d^{raw}(B^{(2)}-Y)/\sum_dKÖ_d^{raw}$; $Y>B^{(2)}$ ise yalnız yerliler $KÖ_y^{raw}B^{(2)}/Y$, diğerleri 0. Bütçe 505 milyon, yerli 300/diğer 400 →diğer scale**0,5125**; yerli 600 →scale**0,841667**, diğer 0.
+
+**Örnekler.** Haziran 2026 TEİAŞ parametreleri SMB420,396, DMB 3.283,50 →TMB**3.703,896**. Temsilî500 MW, KKO0,40; 13 saat DMB altında ve ara 8 saatin $(TMB-PTF)$ toplamı 1.995,938 TL/MWh ise $0,4×500×(13×420,396+1.995,938)=$ **1.492.217,20 TL**. Üç saat TMB üstünde sıfır. Girdilerin tam saatlik PTF dizisi baseline'dadır. İlk yol: gaz 12.000 MW, SMB420,396, KKO0,40; coal 3.000,500,0,55 →gaz payı**%70,9803**; 505 milyon yarım bütçe ve 800 MW gaz ünitesi **23.896.716 TL** alır.
+
+[TEİAŞ Haziran2026 listesi](https://webim.teias.gov.tr/file/218f9d17-2d6b-40ba-b8b5-48b165c3b000?download) önceki araştırmada 17 gaz santrali, **1.009.999.999,97 TL** toplam verdi **[C]**. On santral 70,7 milyon, bütçenin tam%7'siydi; bu gözlemden bir **%7 yasal cap** çıkarılamaz, ilgili karar bulunamadı. [Parameter file](https://webim.teias.gov.tr/file/fef61557-c33a-4928-a6e1-ed9976e15df0?download) girdi değerlerini verir; endeks ağırlıkları ve bütün source KKO kararları okunmadı. Fiyat güncelleme formülü uydurulmadı. Sonuçlar EPTR yerine aylık TEİAŞ listelerinde, `Organizasyon`, `Santral`, `Yakıt Tip`, `Ödenecek Tutar(TL)` alanlarıyla; MW sütunu yoktur. 70,7 milyonun kurulu MW başına gelirini gerçek santral MW'ı olmadan hesaplamak mümkün değildir.
+
+
+### FTR, virtual ve hedge: fiyatı bilmek ödeme oranını bilmek değildir
+
+Bu bölüm [haklar ve hedge araştırmasını](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/14-calc-ftr-virtuals-hedging.md), [denetim B'nin düzeltmeleriyle](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/18-verification-calc-b.md) tamamlar. S21–S24 congestion fonunun muhasebesini açıklamıştı; burada hak nasıl doğar, alınıp satılır ve hangi riski açık bırakır soruları var.
+
+#### H1. FTR obligation ve option
+
+[PJM M06 Rev.35, 2026-09-24, §1.2, §6.1, §8.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf) **[B]**:
+
+$$
+TA_h^{obl}=q(C_{sink,h}^{DA}-C_{source,h}^{DA})\Delta t_h,\quad
+TA_h^{opt}=q\max(C_{sink,h}^{DA}-C_{source,h}^{DA},0)\Delta t_h
+$$
+
+$$
+Profit=\sum_hActualCredit_h-qP_{auction}
+$$
+
+$q$ MW, $C$ yalnız DA congestion \$/MWh, $P_{auction}$ dönem için \$/MW; actual credit funding'e bağlıdır. Option negatif path spread'inde ödemez; obligation öder. Hak fiziksel teslimat gerektirmez ve kaybı hedge etmez. MISO yalnız obligation; NYISO adı TCC; ISO-NE'nin option hizmeti gerekli yazılım koşuluna bağlıdır. ERCOT CRR'nin total DASPP farkını kullandığı bilgisi protocol okunamadığından **[İ]**, CAISO CRR settlement'ı da doğrulanmadı.
+
+50 MW, Aralık 2026 352 peak saat, maliyet 4,20 dolar/MWh, gerçekleşen ortalama congestion spread 6,35: maliyet **73.920**, target **111.760**, full-funding kârı **37.840 dolar**. Bütün pozitif target'ların %95 ödendiği sade senaryoda kâr **32.252**. Negatif target'lar varsa tek bir ortalama funding katsayısı her saate uygulanamaz. Kamu PJM annual auction workbook'u `Cleared MW`, `Obligation MCP`, `Option MCP`, source/sink PNODEID alanlarını verir; gerçek holding'le eşleştirilmelidir. Türkiye'de tek PTF içinde nodal congestion spread yoktur; sınır aşan fiziksel kapasite hakkı aynı ürün değildir.
+
+#### H2. SFT ve contingency: hakların arzı şebekenin kendisi
+
+[M06 §9.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf), [MISO BPM-004 r29, 2026-07-31, Appendix A](https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip) **[B]**:
+
+$$
+D_{l,k}=H_{l,source_k}-H_{l,sink_k},\quad
+\sum_{obl}q_kD_{l,k}+\sum_{opt}q_k\max(D_{l,k},0)\le F_l-U_l
+$$
+
+Her yön ve contingency için ayrıca sınanır. $H,D$ dimensionless PTDF, $F$ normal rating, $U$ uncompensated parallel flow MW. Option counterflow'u kapasite yaratmış sayılmaz. Hat $c$ outage'ında:
+
+$$
+D_{l,k}^{(c)}=D_{l,k}+LODF_{l,c}D_{c,k},\quad LODF_{l,c}=D_{l,c}/(1-D_{c,c})
+$$
+
+Bu standart DC algebra'sıdır; islanding yaratan $D_{c,c}=1$ durumunda bu kesir kullanılmaz. Post-contingency rating $F_l^E$ ayrıca girer.
+
+Eş reactance'lı A/B/C üçgeninde C slack; AC faktörleri A için 2/3, B için 1/3. A→C600 ve B→C300 MW hak, AC'de**500 MW** kullanır. A→B150 eklemek**550** yapar; C→A75 obligation eklemek**500**'e döndürür. Aynı counterflow option olsaydı rahatlatma sayılmazdı. BC outage'ında AC faktörleri 1/1 olur; ilk portföy**900 MW**, emergency rating 800 ise fail. Kamu `contingencies-modeled`, `transmission-outages`, `uncompensated-flow`, `Binding Constraints` dosyaları modelin girdisidir. Türkiye'nin NTC/zonlar arası kapasite kontrolü aynı fizik ailesindedir, bir finansal hak portföyü testi değildir.
+
+#### H3. FTR auction duali ve dejenerasyon
+
+[BPM-004 §10.1.3, §4.10.7](https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip) **[B]**:
+
+$$
+\max_x\sum_bp_bx_b-\sum_op_ox_o\quad\text{SFT ve }0\le x\le Q
+$$
+
+$$
+P_k^{obl}=\sum_l(\mu_l^+-\mu_l^-)D_{l,k},\quad
+P_k^{opt}=\sum_l\{\mu_l^+[D_{l,k}]^++\mu_l^-[-D_{l,k}]^+\}
+$$
+
+Bid/offer ve fiyatlar dönem başına \$/MW; dual $\mu$ hat kapasitesinin değeridir. Mevcut haklar sabit flow olarak kalır. Önceki araştırmanın beş teklifli örneğinde tek bağlayıcı AC limiti 500, dual**57**; AC fiyatı 38, BC19, AB19, CB−19, AC option 38. Gelir **28.500 dolar**, objective 29.300. Ancak awards tek değildir: AC obligation 650/BC0 ile AC400/BC500 aynı sonucu verir. Fiyat ve objective eşleşmesi tek bir cleared-MW portföyünün doğru olduğunu kanıtlamaz. İkinci kısıtta $D=-1/3$, dual 30 eklenirse obligation 38−10=**28**, option**38** kalır.
+
+Önceki canlı kontrolde PJM round 4'ün 134.067 obligation satırı nodal sink−source fiyat farkına,5.296 option satırı option≥obligation koşuluna uydu **[C]**. Fakat round 4 dual×limit toplamı ile auction geliri, mevcut pozisyonlar ve round payları dikkate alınarak tam uzlaştırılamadı; teorik küçük örnek bu açığı kapatmaz. 2026/27 gelir 3.755,8 ile eski 1.875,3 milyonun artışı **%100,2773**, not 14'ün aktardığı %98,2 değil. Türkiye'de PTF clearing ile ortak nokta optimizasyon; burada ürün MWh değil path hakkıdır.
+
+#### H4. ARR allocation, self-schedule ve funding
+
+[M06 §2.2, §4.2–4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf), [M28 §17.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**. Network peak $N$ MW için Stage 1A≤0,6N; 1B≤N−1A; Stage 2'nin iki round'unda kalan peak'in yarısı. Stage 1A'nın korunmasına ilişkin istisnalar vardır; aşağıdaki proration her aşamaya körlemesine uygulanmaz:
+
+$$
+a_i=F\frac{R_i}{\sum_jR_j}\frac1{e_i},\quad
+TA_i^{ARR}=\sum_{round=1}^R(q_i/R)(P_{sink,round}-P_{source,round})
+$$
+
+$R_i$ requested MW, $e_i$ binding hat üzerindeki etki.50 MW hat; iki 200 MW request,0,50/0,25 etkiler →PJM awards**50/100 MW**. MISO'nun weighted least-squares reduction'ı $\min(r_1^2+r_2^2)/200$, $0,5r_1+0,25r_2\ge100$ →reductions 160/80, awards**40/120**. Aynı physical feasible set, farklı allocation adaleti.
+
+PJM100 MW ARR'nin Western Hub→DOM dört annual round spread'i 101.123,40/101.616,00/98.782,99/101.775,77 dolar/MW; her birine 25 MW →**10.082.454 dolar** target. Self-scheduled FTR her round'da%25 satın alınarak aynı maliyete gelir; ARR target ile FTR cost eşitliği, funding açığını ortadan kaldırmaz. MISO conversion fiyatı:
+
+$$
+P=\frac{\sum_jP_jX_j+(X-\sum_jX_j)(\sum_jP_j/3)}X
+$$
+
+$X$ toplam ARR, $X_j$ round'da dönüştürülen MW. Exhibit toplamı 300.000 dolar/150 MW=**2.000 dolar/MW**.
+
+Pozitif ARR target funding'i $\kappa=\min[1,(A-\sum_{TA<0}TA)/\sum_{TA>0}TA]$; negatifler tam tahsil edilir. +100, +80, −30 target ve 120 revenue →$\kappa=5/6$, krediler**83,333/66,667/−30**. FTR için S21'in $A_h=CR_h^{DA}+JOA_h^{DA}-\sum TA_h^-$ havuzu kullanılır; **yalnız DA JOA**, RT JOA balancing congestion'a gider.24.000 revenue, pozitif 24.000+10.000, negatif−4.000 →oran 28.000/34.000; krediler**19.764,71/8.235,29/−4.000**, açık 6.000. Ay içinde 4.500 ek fon →1.500 sonraki aşamaya kalır. MISO guarantee/uplift, ISO-NE monthly/year-end ve NYISO transmission-owner residual'ı aynı PJM waterfall'ı değildir. S21 bunları ayırır. Kamu ARR credits workbook'u hedefleri ve zonal toplamı verir; Türkiye'de buna karşılık gelen ARR yoktur.
+
+#### H5. FTR ve virtual collateral: bedel ile teminat ayrı
+
+[PJM Attachment Q §VI, effective2026-03-10](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf) **[B]**:
+
+$$
+CR^{FTR}=\max\{\max(IM-ARR-MTA,0{,}10MWh)-RG,0\}
+$$
+
+$IM$99% historical-simulation risk initial margin, $ARR$ ilgili credits, $MTA$ mark-to-auction, $RG$ ödenmemiş realized gain/loss; dolar.0,10 dolar/MWh volume floor. Balance-of-year obligation portföyünde%20 straight sum+%80 weighted root-sum-square, long-term'de straight sum; basit scalar IM bir Va R modelini yeniden üretmez. Option için $IM^{opt}=\sum(cost-HV)$; $HV=(0,5V_1+0,3V_2+0,2V_3)(1\pm0,10)$, counterflow yukarı, prevailing aşağı düzeltme.
+
+IM1,3 m, ARR0,2 m, MTA−0,15 m, volume 2 m MWh, RG50.000 →**1.200.000 dolar collateral**. Option cost 20.000, yıllık 18/22/26 bin →HV20.800×0,9=18.720, contribution**1.280**. Bu teminatın tamamı gider değildir, finansman maliyeti giderdir.
+
+Virtual için:
+
+$$
+VCE=\sum\max(Q^{bid},Q^{offer})NRP+\sum|Q^{bid,clr}-Q^{offer,clr}|NRP+E^{UTC}
+$$
+
+$$
+E^{UTC}=\sum Q^{bid}(b-RP)+\sum\max[0,Q^{clr}(c-RP)]
+$$
+
+$NRP$ aynı iki aylık prior-year DA−RT farkının 97. yüzdeliği, $RP$ UTC historical spread reference; miktarlar MWh. UTC'nin negatif hourly contribution proviso'sunun ilk terime de uzanıp uzanmadığı metinde açık kalmıştı; örnek bütün terimler pozitif seçilmiştir.50 MW INC/30DEC×24 saat ve NRP38 →45.600 bid+18.240 prior-clear.100 MW UTC×24, bid 20/RP−3 →55.200; clear 13,5/RP1,5 →28.800; toplam**147.840 dolar**. NYISO load group credit support $CS=(1/3)P97_{1yr}+(2/3)P97_{5yr}$; 36/45→42,200 MW×16×42=**134.400 dolar** ([MST§26.4.2.6](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf),2026-10-21 **[B]**). Katılımcı exposure kamuya açık değildir. Türk GÖP/VEP teminatı benzer kredi riskini taşır, fakat bu spread yüzdelikleriyle aynı hesap değildir.
+
+#### H6. INC, DEC ve UTC: gross spread'ten sonra uplift
+
+[PJM OA Schedule1 §1.10.1A](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), [M28 §3.8,§5.3,§8.2,§9.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**:
+
+$$
+\Pi^{INC}=q(P^{DA}-\bar P^{RT})-qu^{INC},\quad
+\Pi^{DEC}=q(\bar P^{RT}-P^{DA})-qu^{DEC}
+$$
+
+$$
+\Pi^{UTC}=q[(P_{sink}^{RT}-P_{source}^{RT})-(P_{sink}^{DA}-P_{source}^{DA})]-qu^{UTC}
+$$
+
+$q$ saatlik MWh; PJM RT close twelve 5-minute LMP ortalaması. UTC clearance'ı total LMP spread'ine karşı −50/+50 dolar bid bandıyla yapılır; **congestion artı loss** farkı taşır. Enerji bileşeni eşit miktarlı iki uçta iptal olur. MISO virtual'ı CPNode'da hourly RT ex-post ile kapatır; spread ürünü aynı değildir. ERCOT PTP ekonomik olarak benzer ama protokol ayrıntısı okunmadı.
+
+East INC50 MWh, DA62,40, RT ortalaması 55,091667 →gross**365,4167**. H1 2026 günlük oranların basit ortalamaları: RTO deviation 1,288+East 0,958+LOC0,875+canceled 0=3,121 →**209,3667 dolar**. DEC aynı yerde**−521,4667**. Bunlar her işlem gününün kesin fee'si değildir; günlük LOC maksimum 31,756'ya kadar çıktı, ayrıca average 0,002 dispatch-differential LOC'nin payer kapsamı netleşmedi. Rate ve idari fee belirsizliği risk modelinde kalmalı.
+
+UTC100 MWh; DA source 31,20/sink 44,70, RT30,10/50,90 →spread 13,50'den 20,80'e, gross 730. UTC rate 0+1,288+0,958=2,246 →**505,40 dolar**. İki ayrı INC+DEC gibi aynı uplift'ten ücretlenmez. Pool dağıtımı $Charge_p=C_{pool}Volume_p/\sum Volume$; volume aynı lokasyondaki netleme ve withdrawal/injection kurallarıyla bulunur. Kamu LMP feed'leri açık fiyatı verir; cleared trade ve daily statement olmadan net kâr yeniden üretilemez. Türkiye'de GÖP–GİP spread'i iki forward piyasa arasındadır; virtual'ın dispatch fiyatıyla otomatik kapanışı yoktur.
+
+#### H7. FTR forfeiture: kendi virtual'ınla büyüttüğün kredi
+
+[OA Schedule1 §5.2.1(b)–(c)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), [M06 §8.6](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf) **[B]**. Portföyün binding constraint üzerindeki virtual etkisi $\max(0{,}1\,MW,\;0{,}10F_l)$ eşiğini aşıyor ve DA path spread RT'den yüksekse, attributable congestion kredisinin, hourly FTR maliyeti üstündeki kârla sınırlı kısmı geri alınır:
+
+$$
+Forfeit=q\max\left[0,\min\left(\sum_{l\in trigger}|\mu_lD_{l,FTR}|,TA/q-P/H\right)\right]
+$$
+
+$P$ dönem \$/MW, $H$ saat, $TA/q$ bir saat için \$/MW. Bu metnin küçük örneğe indirgenmiş okumasıdır; portfolio trigger ve bütün istisnalar önemlidir. Hat 100 MW→eşik 10; virtual etkisi 14; DA22, RT6; dual 80 vedfax 0,25→20; maliyet 5, kâr 17.50 MW×min(20,17)=**850 dolar**. Forfeiture bir özel billing satırıdır, kamu monitor toplamı unit sonucu vermez. Türkiye'de otomatik FTR kredisi bulunmadığından doğrudan formül karşılığı yoktur.
+
+#### H8. Basis, spark, dark ve heat rate
+
+$$
+Basis_{n,H}=P_n-P_H=(C_n-C_H)+(L_n-L_H),\quad P_H=\sum_iw_iP_i,\ \sum_iw_i=1
+$$
+
+Hub'dan forward alıp node'da DA tüketen ve tam MW hub→node FTR tutan yükün maliyeti $F+Basis-(C_n-C_H)+P_{FTR}/H=F+(L_n-L_H)+P_{FTR}/H$. RT sapması ve underfunding ayrıca kalır. [M06§6.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf) ve [BPM-004§4.3](https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip) **[B]**.2026-10-30 HE18 ISO-NE hub 40,35/node 38,45; congestion ikisinde 0,01; losses 0,37/−1,53 →basis**−1,90**, FTR**0**. MISO aynı saat hub 77,34/node 109,48: basis**32,14**=35,93 congestion−3,79 loss. Forward 60 ile unhedged 92,14, full FTR sonrası**56,21**, FTR maliyeti hariç. Bunlar önceki araştırmada okunan fiyat satırlarıdır **[C]**.
+
+[EIA spark tanımı](https://www.eia.gov/todayinenergy/detail.php?id=9911) **[B]**, genişletilmiş model:
+
+$$
+SS=P-HR(G+B_g)-V-HR\,e_gA,\quad
+DS=P-HR_c(p_c/h_c)-V_c-HR_c e_cA
+$$
+
+$$
+IHR=P/G,\quad IHR^{net}=(P-V)/(G+B_g),\quad\eta=3{,}412/HR
+$$
+
+$HR$ MMBtu/MWh; gaz/basis\$/MMBtu, VOM\$/MWh; coal$p_c$\$/short-ton, heat content$h_c$MMBtu/short-ton. Emisyon$e$ ile allowance$A$ **aynı ton türünde** olmalıdır. P64,89, G3,10, B0,45, HR 7, V3 →gross 43,19, delivered 40,04, net**37,04**. Temsilî RGGI22\$/short-ton ve doğal gaz 0,0583 short-ton/MMBtu ile carbon 8,9782, net**28,0618**.0,053 metric-ton'u RGGI short-ton fiyatıyla çarpmak hatalıydı. Coal 52/22, HR 10,5, V4,5 →**35,5718** carbon öncesi. IHR20,9323, net 17,4338, verim**%48,743**. Türkiye'de aynı yakıt marjı hesabı PTF ve uygun gaz fiyatıyla yapılır; nodal basis eklenmez. Kamu power ICE/EIA wholesale dosyası, yakıt EIA serileri; plant heat rate için EIA 923/860, temsili bir benchmark gerçek ünitenin marjı değildir.
+
+#### H9. Tolling intrinsic ve commitment
+
+Özel tolling sözleşmesinin ekonomik modeli; **tarife formülü değildir**. $K$MW, block saatleri$H_b$, forward$F_b$\$/MWh, delivered gas$F_g$\$/MMBtu, fee$f$\$/kW-month:
+
+$$
+V^I=K\sum_bH_b\max(F_b-HR F_g-V,0),\quad Profit=V^I-1.000Kf
+$$
+
+500 MW,352 peak/392 off,68/42 power, gas 3,55, HR 7, V3 →spreads 40,15/14,15 →**9.839.800 dolar**. Fee 9 →4,5 m ödeme, **5.339.800** kalan. Availability, AS ve capacity haklarının kimde olduğu sözleşmeye bağlıdır.
+
+Gerçek dispatch için F1'in unit-commitment kısıtlarıyla:
+
+$$
+\max\sum_t[(P_t-HR G-V)p_t\Delta t-NL\,u_t\Delta t-SU\,v_t],\quad P^{min}u_t\le p_t\le P^{max}u_t
+$$
+
+Start bağlantısı ve minimum up-time ayrıca gerekir. Araştırmada MISO INDIANA. HUB2026-10-30 fiyatlarıyla 500 MW, Pmin 200, gas 5,10, HR 7, V3, NL450/saat, SU18.000, min-up 4 saat MILP'si: HE7–21 açık, midday 200 MW; margin 13.890−9.052+45.215−6.750−18.000=**25.303 dolar**. Friction'sız 59.105 veya yalnız evening 24.515 aynı model değildir. Ramp/fuel/outage dışarıda kaldı. Bu örneğin orijinal solver'ı denetimde dynamic programming ile kontrol edilmişti; kurtarma kontrolü ayrıca aynı fiyat dizisini yeniden çözer. Kamu fiyatlar var, gerçek plant parametreleri özel. Türkiye'de KGÜP planlamasının aynı ekonomik problemi vardır; imbalance/KÜPST ek recourse maliyetidir.
+
+#### H10. Spread option ve elektrik opsiyonu
+
+Kirk yaklaşımı, $F_1$power,$F_2=HRF_g$ fuel cost,$K$VOM, hepsi\$/MWh:
+
+$$
+a=F_2/(F_2+K),\quad\sigma^2=\sigma_1^2-2\rho\sigma_1\sigma_2a+(\sigma_2a)^2
+$$
+
+$$
+d_1=\frac{\ln[F_1/(F_2+K)]+\sigma^2T/2}{\sigma\sqrt T},\quad d_2=d_1-\sigma\sqrt T,\quad
+C=e^{-rT}[F_1N(d_1)-(F_2+K)N(d_2)]
+$$
+
+$T$yıl,$r$ yıllık continuous rate,$\sigma$ annual vol,$\rho$correlation.34 power, gas 3,90, HR 7, K3, vol 0,60/0,50, rho 0,60, T0,5, r 0,04 →**6,3696 dolar/MWh**. İskontolu intrinsic$e^{-0,02}×3,70=3,6267$; extrinsic **2,7429 PV**, undiscounted**2,7983**.6,37'den 3,70 çıkarıp sonucu “undiscounted” demek tutarsızdır. Kirk/Margrabe orijinal makaleleri araştırmada açılmadı **[İ]**; model simülasyonla denetlendi, market quote değildir.
+
+Black 76 European future option için aynı$d_1,d_2$ bu kez$\ln(F/K)$ ile; $c=e^{-rT}[FN(d_1)-KN(d_2)]$, $p=c-e^{-rT}(F-K)$. F68, K75, vol 45%, T0,5, r 4% →call**5,8414**, put**12,7028 dolar/MWh**.352 MWh lot call**2.056,17 dolar**. [ICE PMI option](https://www.ice.com/products/6590526) **[B]** American ve futures'a exercise olur; bu European yaklaşım tam American valuation değildir. [ICE average-price option](https://www.ice.com/products/65898926) **[B]** delivery-month average'a European cash payoff verir. İkisi aynı risk değildir.
+
+Average-price modelinde $A=n^{-1}\sum S_{t_i}$, $E[A^2]=F^2n^{-2}\sum_{i,j}e^{\sigma_d^2\min(t_i,t_j)}$, $\sigma_A^2=\ln(E[A^2]/F^2)/t_n$. Bu lognormal moment-matching yaklaşımıdır.22 fixing, flat F68, K75, günlük fixing'lerin yıllıklandırılmış volatility'si %60,0,5 yıldan başlayan 30 günlük averaging ile yaklaşık**8,92 dolar/MWh**; gerçek implied vol değildir. Negatif elektrik fiyatlarını lognormal varsayım doğrudan modelleyemez. Türkiye'de güncel listed elektrik option durumu araştırmada doğrulanmadı; 2018 VİOP belgesinin options saymaması 2026'da yokluğunu tek başına kanıtlamaz.
+
+#### H11. Saat bloğu ve futures settlement
+
+[ICE PMI](https://www.ice.com/products/6590369), [OPJ](https://www.ice.com/products/6590424) **[B,2026-11-01 okuması]**. PJM peak, NERC tatili olmayan weekdays HE08–23 EPT; ERCOT North HE07–22 CPT; MISO FTR HE07–22 **sabit EST**. NERC holiday takvimi ve saat dilimi ürünün parçasıdır:
+
+$$
+H^{peak}=16N^{eligibleWeekdays},\quad H^{total}=24D+\Delta DST,\quad H^{off}=H^{total}-H^{peak}
+$$
+
+Kasım 2026 **320/401/721**; Aralık 2026 **352/392/744**; Mart 2027 **368/375/743** peak/off/total saat. Aralık 68/42 forward ile hour-weighted ATC$(352×68+392×42)/744=$ **54,3011 dolar/MWh**. Günlük off-peak fiyatların eşit günlük ortalaması, saatlerin eşit ortalamasıyla aynı değildir. OPJ specification'ının eşit-gün okuması araştırmacı yorumudur; gerçek ICE settlement örneğiyle doğrulanmadı.22 weekday 30 dolar ve 9 holiday/weekend 36 →day-average**31,7419**, hour-average**33,3061**,392 MWh lot'ta fark**613,16 dolar**. Bu açık yorum kesin settle kuralı gibi kullanılmamalı.
+
+$$
+Profit=N_{lots}c_{MW}H_{block}(FSP-F_{trade})
+$$
+
+ICE PMI1 MW lot, Aralık 352 MWh; 10 lot 66,25'ten 71,40'a →**18.128 dolar**. Bu cash future fiziksel enerji yaratmaz. CME L1'nin 5 MW/80 MWh-per-peak-day ayrıntısı yalnız arama özetinden **[İ]**; kontrat rulebook'u 403 verdi. Ürün size'ını 1 MW ile ezberlemek yerine exact contract specification gerekir. Kamu ISO fixing fiyatını sağlar; forward settlement strip, open interest ve implied vol çoğunlukla ticari erişimdir.
+
+#### H12. PPA: aynı strike, üç farklı gelir
+
+Özel sözleşme modelleri [ENGIE/UH açıklaması](https://uh.edu/energy/_docs/andrepont-jordan-renewables-presentation-r1.pdf) ve [Norton Rose Fulbright VPPA analizi](https://www.projectfinance.law/publications/2020/june/corporate-vppas-risks-and-sensitivities) **[İ]**; evrensel tarife değildir. $q_t$ gerçekleşen MWh,$K$\$/MWh,$P^n,P^H$node/hub:
+
+$$
+R^{busbar}_{dev}=\sum q_tK,\quad CFD_{dev\to buyer}=\sum q_t(P_t^H-K),\quad
+R^{hub}_{dev}=\sum q_tP_t^n-CFD=\sum q_tK+\sum q_t(P_t^n-P_t^H)
+$$
+
+CFD pozitifse developer öder. Strike aynı olsa bile basis developer'da kalır; RECs, curtailment, floors ve settlement index sözleşmede ayrıca tanımlanır. Floating floor varsa$P^H$yerine$\max(P^H,floor)$ girer.
+
+Altı saat q 20/70/90/70/20/0; hub 32/22/14/20/48/70; node 30/14/−6/8/44/70; K28.270 MWh, hub revenue 5.800, node 2.480. Busbar developer**7.560**, node-valued buyer−5.080. Hub VPPA CFD**−1.760**, developer**4.240**, yani**15,7037 dolar/MWh**. Hub üçüncü saatte−10'a inerse CFD−3.920; zero floor−3.020, developer 900 dolar daha az alır.
+
+$$
+Capture=\sum q_tP_t/\sum q_t,\quad CaptureRate=Capture/\bar P^{ATC},\quad
+CFD^{fixedShape}=\sum\hat q_t(P_t^H-K)
+$$
+
+Hub capture 21,4815, ATC34,3333 →**%62,5675**, shape−12,8519. Aynı 270 MWh'ı altı saate 45 MW flat hedge etmek CFD**+1.710**, developer**770 dolar** bırakır. Expected-shape hedge sabitken output%40 azalırsa node revenue 1.488, CFD−1.760 →**3.248 dolar/162 MWh**; fiyatlar da değişirse bu iyi sonuç tersine dönebilir. Bilateral/PPA fiyatları özel, capture için kamu node/hub LMP yeterlidir ama gerçek generation ve contract shape ayrıca gerekir. Türkiye'de shape ve volume riski vardır; tek PTF node-hub basis terimini kaldırır.
+
+#### T11. VİOP, VEP, bilateral ve gömülü opsiyonlar
+
+[Borsa İstanbul Mayıs2018 sözleşme belgesi](https://www.borsaistanbul.com/files/VIOP_Enerji_Emtia_Sozlesmeleri.pdf) **[B, eski]** için monthly cash future:
+
+$$
+FSP=H^{-1}\sum_hKPTF_h,\quad Size=0{,}1H\ MWh,\quad Profit=N0{,}1H(FSP-F_0)
+$$
+
+Haziran 720 saat:bir kontrat 157→160 =**216 TL**. Aralık 744 saat 100 kontrat 3.000→3.200 =**1.488.000 TL**. Güncel size ve ürün durumu 2018 belgesine dayanılarak operasyonel kabul edilmemelidir.
+
+[EPİAŞ VEP contract summary](https://www.epias.com.tr/wp-content/uploads/2022/05/Aylik-Baz-Yuk-Elektrik-Kontrat-Ozet-Bilgiler.docx) **[B,2022 yüklemesi]**:1 lot 0,1 MW, fiziksel teslimat; $Payment=qH P^{match}$ ve$VEPM$enerji imbalance miktarına girer.100 lot=10 MW, Aralık 3.000 →**22.320.000 TL**. Bir saatte 8 MWh tüketim,10 MWh VEP alış ve başka kalem yoksa 2 MWh long imbalance; T4'ün deficit örneğindeki 2.910 fiyatıyla 5.820 TL alır, PTF'ye göre**180 TL** düşük. ABD cash future'ı bu fiziksel imbalance yaratmaz.
+
+Bilateral 100 MWh×3.150, gerçek 88, short 12×3.604 →**271.752 TL**, KÜPST hariç. GÖP'te açıp imbalance'a bırakılan pozisyonun sonucu $q(PEDF-PTF)$ veya$q(PTF-NEDF)$; **PEDF/NEDF bütün T4 dallarıyla**. Deficit 3.000/3.400 →long−90, short−604 TL/MWh; surplus 3.000/2.500 →long−650, short−90. Ceiling dalında $4.500×1,05×1,06=$**5.008,50**; sadece$\max(PTF,SMF)(1+k)$ yazmak bu dalı kaybeder. GÖP'te 20 MWh 3.000 alıp GİP3.120 satmak ise**2.400 TL**; bu virtual değil fiziksel yükümlülüğü kapatan forward trade'dir.
+
+Kapasite ikinci-yol top-up'ı T10'dan, bütçe kırpmasından önce:
+
+$$
+KÖ_h=KKO\,KG[(TMB-PTF_h)^+-(DMB-PTF_h)^+]\Delta t
+$$
+
+Yani iki put farkı. SMB900, DMB 2.800, TMB 3.700, KKO=1 ve 1 MW:PTF1.000/2.800/3.200/3.700/4.200 için ödeme**900/900/500/0/0 TL/saat**. Gerçek output'un market margin'i bununla ancak aynı miktar ve maliyet varsayımında toplanabilir; bütçe ve KKO etkisi atlanamaz.
+
+YEKDEM'de $YEKBED_i=\sum_tq_{i,t}y_{i,t}(YEKF_{i,t}-j_{i,t}PTF_t)$. $y=j=1$ özel halinde market revenue ile toplam$\sum qYEKF$; node-settled as-generated Cf D şeklidir, bütün katılımcılar için sabit-price garanti değildir.400.000 MWh wind, YEKF2.600, PTF2.500 →**+40 m TL**; 200.000 solar, YEKF2.300 →**−40 m TL**. Public$ren-* $kalemleri ile aylık unit cost hesabı T12'de ayrılır. ABD corporate VPPA'sında CFD developer ödeme yönüyle tanımlanmıştı; YEKBED plant alacağı yönünde, işaretleri aynen kopyalanamaz.
+
+
+### Tarife, vergi kredisi ve çevresel maliyet: LMP faturanın yalnız bir girdisi
+
+Bu bölüm [tarife ve teşvik araştırmasına](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/15-calc-utility-retail-policy.md) ve [denetim B'ye](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/18-verification-calc-b.md) dayanır. Utility bazlı bir tarife, bütün ABD için fiyat değildir. Örneklerdeki tariff vintage, customer class, eski hizmet bölgesi ve billing determinant sonuçla birlikte tutuldu.
+
+#### U1. Rate base, WACC ve revenue requirement
+
+Cost-of-service utility'nin yıllık tahsil edebileceği gelir:
+
+$$
+RR=OM+Dep+T_{other}+T_{income}+R\,RB-RevenueCredits
+$$
+
+$$
+RB=GrossPlant-AccumDep-ADIT+CWC+Materials+Prepayments+AllowedCWIP
+$$
+
+$$
+R=w_dk_d+w_pk_p+w_ek_e,\quad
+T=1-\frac{(1-SIT)(1-FIT)}{1-SIT\,FIT\,p}(1-TEP)
+$$
+
+$$
+CIT=\frac{T}{1-T}(1-w_dk_d/R),\quad T_{income}=CIT\,R\,RB
+$$
+
+$RB$ dolar rate base, $RR,OM,Dep,T_{other},T_{income}$ dolar/yıl; $T$ boyutsuz efektif vergi oranı; capital weights $w$ boyutsuz, rates $k$ yıllık. ADIT deferred income-tax balance, faizsiz finansman olduğu için çıkar; CWC working capital. $FIT,SIT$ federal/state vergi oranı, $p$ federal verginin state açısından indirilebilen payı, $TEP$ tax-exempt ownership. Tercihli hisse ve diğer özel tax uygulamaları olmayan örnekte son terim $RBw_ek_eT/(1-T)$'ye iner; bu sadeleştirme her sermaye yapısına genellenmez.
+
+[Transource West Virginia, PJM H-26 2027 formula template, lines1–35](https://www.pjm.com/-/media/DotCom/markets-ops/trans-service/jan-to-dec/2027/twv/attachment-b-2027-ptrr-template-pdf.pdf) **[B]**, örneğin şirketine özgü formüldür.13-month average balance gibi zaman kuralları gerekir. Gerçek filing: gross requirement 9.131.632, true-up−828.011 →**8.303.621 dolar**. Yuvarlatılmış debt rate 2,95% ile return'ı yeniden hesaplamak filing'den 159 dolar ayrılır; kaynak sakladığı hassasiyetle bire bir eşit sanılmadı.
+
+**Temsilî utility, milyon dolar.** Gross plant 13.000, accumulated depreciation 4.500, ADIT 1.250, CWC 77,5, materials 200, prepay 30 →RB**7.557,5**. Debt%47×%5, equity%53×%9,8 →R**%7,544**. FIT 21%, SIT 6,5%, p=TEP=0 →T**%26,135**; return 570,1378, income-tax allowance 138,8877. Non-fuel O&M 620 ve fuel 900, yani formüldeki toplam OM 1.520; Dep 416, other tax 130, credits 40 →RR**2.735,0255 milyon**. 24.000 GWh satışta **11,3960¢/kWh**. Form 1 ve populated tariff workbook girdileri yayımlar; onaylanmış ROE tek başına faturayı vermez. Türkiye'nin revenue cap'iyle benzer maliyet kurtarımı amacı vardır; aynı tax gross-up ve company capital structure formülü doğrulanmadı.
+
+#### U2. Formula rate, true-up ve AFUDC
+
+H-26'nın kendi şablonunda:
+
+$$
+ATRR_{net}=GrossRR-RevenueCredits+PriorPeriodAdj+TrueUp,\quad
+ATRR_{zonal}=ATRR_{net}-RR_{Schedule12}+Incentives
+$$
+
+$$
+r^{year}_{PTP}=ATRR_{zonal}/NSPL,\quad
+r^{month}=r^{year}/12,\quad r^{week}=r^{year}/52,\quad
+r^{day,peak}=r^{year}/260,\quad r^{hour,peak}=r^{year}/4.160
+$$
+
+Off-peak day/hour bölenleri 365/8.760. Bu şablondaki NSPL ile başka utility'nin 12CP divisor'u karıştırılamaz. Gerçek H-26'da 8.303.621 doların tamamı Schedule 12'ye ayrılmıştı; zonal ATRR ve bu PTP satırı **0**. Bu, şirketin hiç revenue almadığı anlamına gelmez.
+
+True-up'ın faizini “iki yıllık sabit%8” diye varsaymak yerine [18CFR35.19a(a)(2)(iii)](https://www.law.cornell.edu/cfr/text/18/35.19a) **[B]**:
+
+$$
+r_q=\tfrac13(Prime_{m-4}+Prime_{m-3}+Prime_{m-2}),\quad B_{q+1}=B_q(1+r_q/4)
+$$
+
+Quarter'ın ilk ayına göre önceki 4.,3.,2. aylardaki prime ortalaması; quarterly compounding. Denetimin FRED girdileriyle Q42026 **%6,75**.4 milyon under-recovery iki yıl boyunca aynı oran varsayılırsa $4(1+0,0675/4)^8=$ **4,57299 milyon**. Gerçekte her quarter kendi oranı; H-26 Attachment 3'ün bütün timing'i okunmadığından bu tam filed true-up replikası değildir.
+
+İnşaat sırasında AFUDC [18CFRPart101 Electric Plant Instruction3(17)](https://www.law.cornell.edu/cfr/text/18/part-101) **[B]**:
+
+$$
+A_i=sS/W+d\frac D{D+P+C}(1-S/W),\quad
+A_e=(1-S/W)\left[p\frac P{D+P+C}+c\frac C{D+P+C}\right]
+$$
+
+$S,D,P,C$ short-term debt, long-term debt, preferred, common equity dollar balances;$s,d,p,c$ rates;$W$average CWIP. S200, W1.000, D3.552, C4.006, P0 milyon; s=d 5%, c 9,8% →borrowed**%2,87986**, equity**%4,15547**, toplam**%7,03527**; capitalized **70,3527 milyon/yıl**. CWIP rate base'de current return alıyorsa aynı maliyeti AFUDC ile iki kere tahsil etmemek gerekir. Form 1 construction schedules ve tariff template yayımlanır. Türk GDDK estimate/correction mantığına benzer; current-return/AFUDC ayrıntısının yerel karşılığı araştırmada açılmadı.
+
+#### U3. Gelir ihtiyacından class ve kWh fiyatına
+
+[RAP Electricity Regulation in the US, chapter8](https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf) **[B,2016 yöntem kaynağı]**. Allocation standart bir fizik yasası değil, rate-case kararıdır:
+
+$$
+RR_c=\sum_fRR_fa_{f,c},\quad CC_c=RR_{customer}a_{customer,c}/(12N_c),\quad
+p_c=(RR_c-12N_cCC_c)/E_c
+$$
+
+$f$energy/demand/customer fonksiyonları,$a$class payı,$N$müşteri sayısı,$E$kWh/yıl,$CC$\$/ay,$p$\$/kWh. Temsilî energy 960, demand 1.565, customer 210 milyon; residential payları%38/%48/%75 →**1.273,50 m**.1.050.000 müşteri ve 9.120 GWh ile fixed**12,50 dolar/ay**, volumetric**12,23684¢/kWh**; 1.000 kWh fatura**134,8684 dolar**. Bu U1'in yuvarlanmış toplamının dağıtımıdır; varsayımsal paylar gerçek tarifeye dönüşmez. Kamu cost-of-service filing ve EIA 861 revenue/sales değerlerini verir. Türkiye ulusal abone gruplarıyla benzer rate-design sorunu taşır, fakat burada aynı allocation tabanı doğrulanmadı.
+
+#### U4. NITS, 1CP ve transmission cost allocation
+
+[PJM M27 Rev.103,2025-07-23,§5.2–5.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m27.pdf), [M19Rev.39,2026-06-30](https://www.pjm.com/-/media/DotCom/documents/manuals/m19.pdf) **[B]**:
+
+$$
+r_z=ATRR_z/NSPL_z,\quad DailyCharge_i=PLC_i^N r_z/days_y,\quad
+Scaling_d=NSPL^{allocated}/\sum_iUpload_{i,d}
+$$
+
+NSPL/PLC MW, annual rate\$/MW-yıl. Network PLC önceki 12 ayın October 31'e kadarki zonal **1CP** katkısından gelir; capacity'nin 5CP ticket'ı değildir. Gerçek AEP2026 r 60.050,97 ile 500 MW →**30.025.485 dolar/yıl**,365 günde 82.261,60/gün. FE South filing'de 150.009.602/8.937,6=**16.784,10NITS**; aynı revenue/7.677=**19.540,13PTP**. Divisor değişir; bütün PTP'yi otomatik 12CP veya NITS ile aynı kabul etmek hatalıdır. ISO-NE [OATTII.21](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_2/oatt/sect_ii.pdf) monthly coincident network peak kullanır **[B]**; bütün ISO'lar için tek denominator yoktur.
+
+Yeni upgrade'ın regional cost share'i için [M14BRev.59,2026-04-22,AttachmentA](https://www.pjm.com/-/media/DotCom/documents/manuals/m14b.pdf) **[B]**:
+
+$$
+U_z=DFAX_zPeak_z,\quad |DFAX_z|<0{,}01\Rightarrow DFAX_z=0,\quad
+S_z^{DFAX}=w_{sign(U_z)}|U_z|/\sum_{same\ sign}|U|
+$$
+
+İlgili ≥5 milyon dolarlık regional/necessary-lower-voltage projede $S_z=0,5LRS_z+0,5S_z^{DFAX}$; diğer lower-voltage≥5 m DFAX, altında host%100. $w$8.760 saatlik üretim-maliyet run'ından direction weight; bu case classification atlanamaz.130 m/yıl maliyet, A/B/C/D peak 20/15/10/5 GW, DFAX0,12/0,05/−0,08/0,004; direction%70/%30 →DFAX%53,333/%16,667/%30/0, load payı%40/%30/%20/%10. Final**%46,667/%23,333/%25/%5** →**60,6667/30,3333/32,5/6,5 m dolar/yıl**. Türkiye'de tek iletim tarife hattının bu beneficiary-DFAX formülüyle dağıldığı doğrulanmadı. MISO Schedule 26, SPP Highway/Byway, NYISO TSC/NTAC ve CAISO TAC exact formülleri kaynak açığıdır.
+
+#### U5. ERCOT4CP, TCRF ve önerilen 12CP
+
+[16TAC25.192](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192), [25.193](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-193) **[B]**:
+
+$$
+4CP=\tfrac14\sum_{m=Jun}^{Sep}D_m,\quad r_{TSP}=TCOS_{TSP}/4CP_{ERCOT},\quad C_{DSP,m}=\sum_{TSP}(r_{TSP}/12)4CP_{DSP,priorYear}
+$$
+
+$D_m$kW, bütün sistemin ilgili summer peak aralığındaki yük; wholesale storage load istisnası vardır. Annual TCOS\$/yıl→r\$/kW-yıl. Retail TCRF'de class'a aktarım:
+
+$$
+TCRF_c=\frac{0{,}5[\sum_iNWTR_iNL_i-\sum_iBWTR_iNL_i]ALLOC_c+ADJ}{BD_c}
+$$
+
+$$
+ADJ=\sum_{p=1}^{6}[EXP_p-(REV_p-ADJP1_p-ADJP2_p)]
+$$
+
+$NWTR/BWTR$new/base annual wholesale rates,$NL$4CPkW,$ALLOC$class payı,$BD$6 aylık kWh/kW determinant; 0,5 annual'dan 6 aya geçiş.$ADJP1/2$önceki düzeltmelerin dönem payları. Temsilî1.160 m−300 m, ALLOC0,47309, ADJ2 m, BD12 bnkWh →**0,0171191 dolar/kWh**. Filed 0,017194'e yakın seçilmiş girdiler, gerçek rider replikası değildir.
+
+[AEP Texas2026-09-29 tariff](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Sept_29_2026_RAR_ITR.pdf) transmission-service rate 5,956038\$/kW-month **[B]**.45.000 kW→**3.216.260,52 dolar/yıl**; dört summer interval'da 5.000'e inen müşteri→**357.362,28**, tasarruf**2.858.898,24**. Bu schedule-specific determinant gerçek fatura kurallarının yerine geçmez.
+
+[2026-07-24 Texas Register Project58000](https://www.sos.texas.gov/texreg/archive/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html) **[B, öneri]**,12 aylık 30-minute CP ve new-large-load minimumu$\max(contractPeak,NCP,12CP)$ önerir. **Adoption doğrulanmadı.**Aynı total cost için rate de değişir:
+
+$$
+r^{12CP}=r^{4CP}\frac{4CP_{system}}{12CP_{system}}
+$$
+
+Varsayılan 75 GW/62 GW ile monthly rate**7,204885**.51,3333 MW customer determinant→**4,438209 m/yıl**,100 MW minimum→**8,645862 m**. Eski 4CP rate'ini 12CP'ye aynen taşımak maliyeti eksik gösterir.1CP karşılaştırmasında customer'ın kendi aylık maksimumu kullanılmaz: zonal peak hâlâ summer'daysa curtailed customer's contribution 10 MW; 80 MW ancak zonal peak Mayıs'a taşınırsa. Türkiye'de peak reduction'ın bu billing formülüyle ödüllendirildiği doğrulanmadı; consumption KÜPST plan sapması ürünüdür.
+
+#### U6. Residential ve commercial faturayı tariff'ten kurmak
+
+**AEP Texas former Central residential.**Aynı 2026-09-29 tariff **[B]**; customer 1,27+meter 1,97=3,24 dolar. Distribution 3,2966, TCRF 1,7194, EECRF0,1101, DCRF0,3660, SRC0,1217, ADFIT−0,0070, Mobile TEEE0,0830; hepsi**¢/kWh**. Toplam 5,6898.1.000 kWh için **60,138 dolar delivery**; 9,5¢assumed supply eklenirse **155,138**, tax hariç. TC-3 refund−0,1801¢ yürürlükteyse delivery**58,337**. Refund bitiş tarihi okunamadı; NDC0,0186¢yalnız June olduğu için November'a eklenmedi. Önceki draft'ın 58,16 toplamındaki eksik rider'lar böyle kapatıldı.
+
+**AEP demand-metered commercial.**$PF<0,95$ise$kW^{PF}=0,95kW/PF$;$kW^R=\max(kW_{NCP}^{PF},0,8\max_{prior11mo}kW_{NCP})$. Bu ratchet yalnız ilgili riders'a uygulanır, bütün satırlara değil:
+
+$$
+Bill=22+7{,}148kW_{NCP}^{PF}+6{,}232736kW_{4CP}^{PF}+(0{,}735577+0{,}17253)kW_{NCP}^{PF}+0{,}000743E+(0{,}347697-0{,}016619)kW^R
+$$
+
+Secondary>10 kW, former Central, non-June örneği:NCP 1.000 kW,4CP700, E365.000 kWh, PF 0,90, priorhigh 1.400 →NCP 1.055,556,4CP738,889, ratchet 1.120. Satırlar customer 22; distribution 7.545,11; TCRF 4.605,30; DCRF776,44; Mobile 182,11; EECRF271,20; SRC389,42; ADFIT−18,61 →**13.772,97 dolar** supply/tax öncesi. TC-3 refund varsa**13.129,06**; PF 0,95'e düzeltme**689,95 dolar/ay** tasarruf.NCP≥700 kW premise kuralı ve 15-minute NCP ölçümü bu örneğin kapsamıdır.
+
+**FPL bundled RS-1.**[TariffSheet8.201/8.030,effective2026-01-01](https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf) **[B]**. Fixed 10,52; ilk 1.000 kWhbase 7,865+fuel 2,893, üstü 8,865+3,893; conservation 0,148, capacity 0,052, environment 0,345, storm 0,995¢/kWh.1.000 kWh→**133,50**,1.200→**162,096 dolar** tax/fees öncesi. Former Gulf transition rider'ı ayrıca; bu örnek ona uygulanmaz. Kamu tariff book, gerçek customer bill ve meter determinant'ı birlikte gerekir. Türkiye'nin aktif enerji+dağıtım+vergi ayrımı benzer toplam kurar, fakat ABD'nin her rider'ı aynı ulusal kalem değildir.
+
+#### U7. Net metering, net billing ve storage
+
+Bir simplified tariff hesabında:
+
+$$
+Bill_{NEM}=p\max(\sum imp-\sum exp,0)+F,\quad
+Bill_{NBT}=\sum_tp_timp_t-\sum_te_texp_t+F
+$$
+
+$imp,exp$kWh,$p,e$\$/kWh,$F$fixeddolar. Gerçek NEM true-up, non-bypassable charges, export bank ve TOU kuralları ayrıca gerekir. California uygulamasının “miktar netleme yerine değer netleme” niteliği [2026-03-09 court opinion copy](https://biologicaldiversity.org/programs/energy-justice/pdfs/Court-of-Appeal-Decision-on-Remand-Net-Energy-Metering.pdf)'den **[B, tarafın barındırdığı mahkeme metni]**; actual utility Schedule NBT okunmadı.
+
+Temsilî p 0,3925, e 0,039; import 700, export 550, solar 1.000, load 1.150 kWh. Solarsız**451,375**, NEM**58,875**, NBT**253,30 dolar**. Bu varsayılan fiyatlar bütün California'nın tariff'i değildir.
+
+Battery için minimize$\sum(pimp-eexp)$;$imp-exp-ch+dis=L-PV$,$SOC_t=SOC_{t-1}+\eta_cch_t\Delta t-dis_t\Delta t/\eta_d$; SOC, powerlimits ve terminal SOC gerekir. Temsilî iki saat,1 kWhbatarya,100% efficiency, her saatte 1 kWhload, ilkinde 3 kWh PV, import 0,30/export 0,05:bataryasız 0,30−0,10=**0,20 dolar**; 1 kWhşarj edip sonra kullanınca 1 kWhexport−0,05 →**−0,05 dolar**, tasarruf 0,25. Bu küçük LP yeniden çözüldü; degradation ve capex hariç. Türk lisanssız surplus'ünün PTF'ye bağlı support kalemi, actual netting period ve tüketici bill'inin tamamının yerine geçmez.
+
+#### U8. 45Y, 48E ve 45X: üç farklı matrah
+
+Durum tarihi 2026-11-01. [P.L.119-21 §70512–70514](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm), [45Y](https://www.law.cornell.edu/uscode/text/26/45Y), [48E](https://www.law.cornell.edu/uscode/text/26/48E) ve [IRS Notice2026-15](https://www.irs.gov/pub/irs-drop/n-26-15.pdf) kurtarma turunda da açıldı. Aşağıdaki tutarlar, ilgili eligibility, wage/apprenticeship, ownership ve sourcing koşullarının sağlandığı örneklerdir. Tek bir hesap bütün uygunluk incelemesinin yerine geçmez.
+
+**45Y üretim kredisi.** $Credit=kWh×A_{cents}/100×(1+0,10EC+0,10DC)×\phi$. $EC,DC$ uygunluk göstergeleri, $\phi$ phase-out oranıdır. [2026 notice, 91FR56942](https://www.govinfo.gov/content/pkg/FR-2026-09-04/pdf/2026-18105.pdf), önceki araştırmada base/alternative tutarlarını 0,6/3,1¢/kWh verdi **[B]**. 300 MW wind, %40 capacity factor ve 8.760 saat → 1.051.200 MWh; 31 \$/MWh ile **32.587.200 dolar/yıl**, iki %10 bonusla **39.104.640 dolar**. Bonuslar birbirine eklenir; 1,1×1,1 olarak çarpılmaz. On yıllık pencere placed-in-service'den başlar; her yılın inflation rate'i ayrıca güncellenir. Wind/solar için construction'ın 2026-07-04 sonrası **ve** service'in 2027-12-31 sonrası olması termination koşuludur. [Notice2025-42](https://www.irs.gov/pub/irs-drop/n-25-42.pdf)'nin physical-work ve continuity şartları ayrıca gerekir. Diğer uygun teknolojilerde construction 2033 için %100, 2034 için %75, 2035 için %50, sonrasında sıfırdır.
+
+**48E yatırım kredisi.** $ITC=B(r+b)$, $DepBasis=B[1-(r+b)/2]$. $B$ qualified investment dolar, $r$ base %6 veya alternative %30, $b$ uygun bonus puanlarıdır. 130 milyon dolar basis ve %30 oran → **39 milyon kredi**, **110,5 milyon depreciation basis**. Kredi 92¢ ile devredilirse cash **35,88 milyon**, basis yine **110,5 milyon** kalır. Satış iskontosunu kredi oranını %27,6 yaparak basis'e uygulamak hatalıydı. %40 kredi: 52 milyon ve 104 milyon basis; %50: 65 milyon ve 97,5 milyon. Storage'a wind/solar termination'ı aynen uygulanmaz. [26USC168](https://www.law.cornell.edu/uscode/text/26/168) property class, acquisition ve service koşullarını ayrıca tanımlar. LCOE'deki beş yıllık MACRS varsayımı bütün projeler için tek bir depreciation kararı değildir.
+
+**45X imalat kredisi.** [26USC45X(b)](https://www.law.cornell.edu/uscode/text/26/45X) **[B]**; $Credit=Quantity×UnitRate×Phaseout$. PV cell 0,04 \$/W, module 0,07; polysilicon 3 \$/kg, wafer 12 \$/m²; battery cell 35 \$/kWh, module 10, uygun cell-free durumda 45. Inverter'larda central 0,0025 \$/Wac, utility 0,015, commercial 0,02, residential 0,065, micro 0,11; torque tube 0,87 \$/kg, fastener 2,28 \$/kg, backsheet 0,40 \$/m². Critical minerals için uygun maliyetin %10'u, metallurgical coal için %2,5'i. Genel phase-out 2030'da %75, 2031'de %50, 2032'de %25; wind component, critical mineral ve coal için ayrı takvimler vardır. 1 GW module üretimi **70 milyon dolar**, cell **40 milyon**. 10 GWh cell+module üretimi 45 \$/kWh üzerinden **450 milyon**; genel 2030 oranıyla 337,5 milyon, 2032'de 112,5 milyon. Ödeme manufacturer'a gider; generator'ın power revenue'su değildir.
+
+Unit bazında tax credit tutarları kamuya açık değildir; IRS statute ve notice parametreleri verir. Türk YEKDEM'i generator'a fiyat farkı öder, 45Y sabit üretim adder'ı sağlar. Yerli aksam desteği de 45X'in doğrudan factory'ye ödediği krediyle aynı alıcıya gitmez.
+
+#### U9. Foreign-entity ratio ve transfer
+
+[Notice2026-15 §3.01–4](https://www.irs.gov/pub/irs-drop/n-26-15.pdf) **[B, interim guidance]**:
+
+$$
+MACR=(TotalDirectCost-PFEDirectCost)/TotalDirectCost\ge\tau_y,\qquad Cash=Credit\pi
+$$
+
+Facility ve storage için ayrı, tanımlanmış direct-cost ve component kapsamıyla hesaplanır. Qualified facility construction'ı 2026/27/28/29 ve sonrası için threshold %40/45/50/55/60; storage için %55/60/65/70/75. 100 milyon maliyetin 55 milyonu PFE ise MACR **%45**: 2026 generation %40 testini geçer, storage %55 testini geçmez. Bu sonuç, diğer ownership/control koşullarının da sağlandığını göstermez.
+
+[26USC6418](https://www.law.cornell.edu/uscode/text/26/6418) cash transfer şartlarını verir **[B]**. 39 milyon credit ×0,92 = **35,88 milyon cash**; alıcı 3,12 milyon discount karşılığında tax riskini taşır. 0,92 bir varsayımdır, bu günün kesin piyasa fiyatı değildir. Kamu transaction tape yoktur. YEKDEM alacağının aynı vergi aracı biçiminde devri bu araştırmada bulunmadı.
+
+#### U10. LCOE: vergi ile nakit akışını aynı matrahta tutmak
+
+[ATB2024 equations](https://atb.nlr.gov/electricity/2024/equations_&_variables) **[B]**. CAPEX \$/kW, FOM \$/kW-yıl iken MWh dönüşümü açıkça:
+
+$$
+LCOE=\frac{1.000(FCR\,CAPEX+FOM)}{CF\,8.760}+VOM+Fuel-PTC^{levelized}
+$$
+
+$$
+CRF=\frac{r}{1-(1+r)^{-n}},\quad PVD=\sum_y\frac{FD_y}{[(1+r)(1+i)]^y},\quad
+ProFin=\frac{1-TR\,PVD(1-ITC/2)-ITC}{1-TR},\quad FCR=CRF\,ProFin
+$$
+
+$$
+PTC^{levelized}=\frac{PTC_{full}}{1-TR}\frac{CRF_n}{CRF_{10}}
+$$
+
+$r$ real WACC, $i$ inflation, $TR$ tax rate, $FD_y$ depreciation fraction, $ITC$ qualified-basis credit oranıdır. Nominal %7,7 ve inflation %2,5 → real $1,077/1,025-1=$ **%5,07317**. CAPEX 1.300 ×1,03 construction finance =1.339; CF %25, FOM 20, TR%25,7, 30 yıl, beş yıllık MACRS. LCOE, credit yokken **51,77**, ITC%30 ile **37,28**, ITC%40 ile **32,45**, PTC31 ile **30,71 dolar/MWh**. %30 ITC 92¢'ye satılırsa cash oranı %27,6, basis reduction yine %15: sonuç **38,58**, önceki notun 38,44'ü değil.
+
+Cash-flow modelinde [Lazard v19, p.25](https://www.lazard.com/media/kcfconhf/lazards-lcoeplus_vf.pdf) **[B]**, aşağıdaki equity NPV denklemi fiyat $P$ için çözülür:
+
+$$
+\sum_y\frac{EBITDA_y(P)-DebtService_y-TR(EBITDA_y(P)-Dep_y-Interest_y)+Credits_y}{(1+k_e)^{y-0,5}}=InitialEquity
+$$
+
+Burada $EBITDA_y(P)=Generation×P-FOM_y$, $FOM_y=FOM_1(1+0,0225)^{y-1}$. Debt service yıllık eşit taksittir: $DS=D_0k_d/[1-(1+k_d)^{-30}]$; interest yıl başındaki kalan borç × $k_d$, principal $DS-Interest$ ve sonraki yıl bakiyesi bu principal kadar azalır. MACRS payları ilk altı yılda 0,20; 0,32; 0,192; 0,1152; 0,1152; 0,0576; sonra sıfırdır. ITC cash ilk yıl, PTC ilgili on yıllık üretim döneminde modele girer; ITC depreciation basis tam kredi üzerinden azaltılır. Vergi zararlarının aynı yılda kullanılabildiği varsayılır; tax appetite veya tax-equity kısıtı ayrıca modellenmedi.
+
+300 MW wind, CF%55, CAPEX 1.900 \$/kW, FOM 24,5 \$/kW-yıl ve %2,25 escalation; %60 debt/%8 debt cost, %40 equity/%12 return; 30 yıl, TR%40, beş yıllık MACRS. Equity 228 milyon, generation 1.445.400 MWh/yıl. Root solve **36,69 dolar/MWh**, kaynakta 36,7. Aynı modelde 31 dolar PTC'nin 10 yıl, %2 escalation ile katkısı fiyatı **−2,28**'e; tax %25,7 kullanılırsa **9,50**'ye getirir. Negatif sübsidiyeli LCOE, negatif fiziksel maliyet değildir. %30 ITC'nin cash-transfer haircut'ı düzeltilince TR%40 örneği **20,20**, 19,91 değil. Bunlar tax-equity waterfall'ını içermeyen model sonuçlarıdır; Lazard'ın bütün subsidized case'lerini yeniden üretmez.
+
+Türkiye'de YEKF target price ve SMB/DMB maliyet referansı farklı ödemelerdir. LCOE'yi PTF ile karşılaştırmak capture, shape, funding ve balance riskini kaldırmaz. LCOE kamu benchmark'ı olabilir; gerçek projenin merchant cash flow'u değildir.
+
+#### U11. Karbon ve REC maliyeti
+
+**RGGI.** [Auction73, 2026-09-09](https://www.rggi.org/auctions/auction-results/prices-volumes) 37,65 \$/short-ton ve [EIA emission factors](https://www.eia.gov/environment/emissions/co2_vol_mass.php) natural gas 116,65 lb/MMBtu **[B]**:
+
+$$
+E^{shortton}=HR\,EF_{lb}/2.000,\quad CarbonAdder=E\,AllowancePrice
+$$
+
+CC7 MMBtu/MWh →0,408275 short-ton/MWh → **15,37155 dolar/MWh**. Gas 3,50 ve VOM 3: offer 24,50+3+15,37155 = **42,87155**. Coal HR 10 ve EF205,57 → **38,69855 dolar/MWh adder**. State program scope ve allowance vintage ayrıca kontrol edilir. Bu maliyetin tamamen LMP'ye yansıdığı kanıtlanmış değildir.
+
+**California.** [17CCR95111](https://www.law.cornell.edu/regulations/california/17-CCR-95111), [95852](https://www.law.cornell.edu/regulations/california/17-CCR-95852), [August2026 Auction48](https://ww2.arb.ca.gov/sites/default/files/2026-08/nc-aug_2026_summary_results_report.pdf) **[B]**:
+
+$$
+Covered=Unspecified+(Specified-NotCovered)-RPSAdj-Linked,\quad
+Unspecified=MWh×0{,}428×1{,}02
+$$
+
+0,428 metric-ton/MWh ve 1,02 transmission-loss çarpanı; allowance 32,48 \$/metric-ton → unspecified import **14,17947 dolar/MWh**. Gas HR 7 ×52,91 kg/MMBtu /1.000 ×32,48 → **12,02962**. RGGI short-ton ve California metric-ton aynı birim değildir. CFR kopyasının amendment gecikmesi ve CAISO GHG bid formation ayrıntıları açık kaynak işleridir.
+
+**REC/RPS.** $ComplianceCost=Sales\sum_ks_kP_k$; sales MWh, obligation $s_k$ oran, $P_k$ \$/credit. Carve-out'lar eklenirken aynı solar volume iki defa sayılmaz. [PA2025 AEPS report](https://pennaeps.com/wp-content/uploads/2026/04/aeps-2025-report_2-5-25_final_-1.pdf) **[B, 2024-06–2025-05]**: solar 682.693×33,20; Tier I10.638.582×29,29; Tier II13.654.235×26,92. Yuvarlatılmış fiyatların çarpımları 701.841.480,58; filed toplam 701.874.446. Tier II'nin %10 obligation'ından türetilen sales 136.542.350 MWh → **5,140343 dolar/MWh**. Bu eyaletin yıllık maliyeti ulusal monthly adder değildir. Türk YEK-G voluntary certificate, YEKDEM ise consumer-funded support'tur; ikisi aynı ürün değildir.
+
+#### U12. LCFS ve RIN: enerji değil yükümlülük miktarıyla çarp
+
+[CARB LCFS final-order redline](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf), [September2026 credit report](https://ww2.arb.ca.gov/sites/default/files/2026-10/September%202026%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf) **[B]**:
+
+$$
+LCFS_{credits}=(CI_{standard}-CI_i/EER)(Energy_iEER)10^{-6},\quad
+Cost_{gal}=(CI_i-CI_{standard})ED10^{-6}P_{LCFS}
+$$
+
+CI g CO2 e/MJ, energy MJ, ED MJ/gal, credit price \$/metric-ton. Redline'dan okunan 2026 CARBOB100,60/benchmark 75,16/ED119,53; diesel 105,76/80,17/134,47; price 81. Sonuç **0,246308/0,278728 dolar/gal**. EV1.000 kWh,3.600 MJ, EER3,4, grid CI81 → **0,6283584 credit**, **50,89703 dolar**; zero-CI power →0,9199584 credit ve **74,51663 dolar**. CARBOB/ULSD redline'ında üst üste binen dijitler clean copy'yle yeniden teyit edilmedi. Örnek bu girdilere bağlıdır; güncel compliance kararı değildir.
+
+[40CFR80.1405–80.1407](https://www.law.cornell.edu/cfr/text/40/80.1407), [2026-04-01 RFS rule](https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf) **[B]**:
+
+$$
+RVO_{k,i}=Std_{k,i}(GasolineGallons_i+DieselGallons_i)+Deficit_{k,i-1}
+$$
+
+$$
+Std_{RF}=\frac{RFV_{RF}+SREReallocation_{RF}}{(G-RG)-GE+(D-RD)-DE}
+$$
+
+$Std$ oran olarak yazıldı; yüzde için 100 çarpanı gerekir. $G,D$ projected gasoline/diesel, $RG,RD$ renewable content, $GE,DE$ exempt volume. 2026 cellulosic%0,79, advanced%6,42, total%15,50. D4'ü diğer advanced fuel'lar için proxy fiyat alan sade model:
+
+$$
+Cost_{gal}=s_{cell}P_{D3}+(s_{advanced}-s_{cell})P_{D4}+(s_{total}-s_{advanced})P_{D6}
+$$
+
+Temsilî/ikincil D4=2,36, D6=2,25 →0,0563×2,36+0,0908×2,25 = **0,337168 dolar/obligated gallon**, D3 hariç. 1 milyar gallon için 155 milyon RIN total ve **337,168 milyon dolar +D3 satırı**. Biodiesel'in %5,24 altgereğini yeniden üstüne eklemek double count olur; bu price proxy bütün RIN eligibility'sini modellemez. Kamu çıktıları EPA EMTS dashboards ve CARB credit reports'tur. Türkiye yakıt standartlarının birebir hesapları bu araştırmada yoktur.
+
+#### T12. YEKDEM unit cost ve Türk fatura toplamı
+
+Baseline'ın türettiği sade muhasebe:
+
+$$
+u_{YEKDEM}=(YEKTOB-YG)/\sum UEÇM
+$$
+
+Maliyet ve gelir TL, settlement consumption MWh; sonuç TL/MWh. 2.390 milyon−2.255 milyon ve 20 milyon MWh → **6,75 TL/MWh**. Bu temsilî ay actual observation değildir. July–December 2026 forecast 423,99/450,45/581,14/526,39/488,86/393,75'in ortalaması **477,43 TL/MWh**. Baseline bunları Decision 14718'in **kamu yeniden yayımından** aldı **[İ]**. Actual version, `ren-unit-cost`, `ren-total-cost`, `ren-income` ve as-of kayıtlarıyla eşleştirilmelidir. PA'nin RPS annual cost'u başka takvim ve matrahın sonucudur.
+
+Türk faturanın biçimi $Bill=E(AE+DB)+ETV+KDV$; $E$ kWh, $AE,DB$ TL/kWh. [EPDK SKTT FAQ](https://www.epdk.gov.tr/Detay/Icerik/16-38/son-kaynak-tedarik-tarifesi-sktt-sikca-sorulan-) kalemleri ayırır **[B]**. Aşağıdaki oranlar **varsayımdır**:250 kWh, AE2,60, DB1,00, ETV aktif enerjinin %5'i, KDV toplamın %20'si →650+250+32,50+186,50 = **1.119 TL**. Gerçek tüketici sınıfı için bugünkü vergi veya tarife iddiası değildir. ABD'de fixed, demand, energy, rider ve credit satırları da ayrıdır. PTF/LMP'yi kWh ile çarpmak her iki piyasada ham enerji satırını verir; tam faturayı vermez.
+
+
+### Gaz: fiyat kadar saat, taşıma hakkı ve talimat yönü de para eder
+
+Dayanak [gaz ve yakıt araştırması](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/16-calc-gas-fuel.md), [denetim B'nin C13–C15 ve G5 düzeltmeleriyle](../research_notes/EPTR%20benzeri%20ABD%20veri%20sistemleri/18-verification-calc-b.md). TGP, Tennessee Gas Pipeline; SNG, Southern Natural Gas; EPNG, El Paso Natural Gas. Birinin tariff'ini diğerine taşımak, Türkiye'nin tek ŞİD kuralını bütün ABD'ye uygulamak kadar yanlış olur. Dth enerji birimidir: bu hesaplarda 1 Dth=1 MMBtu; Sm³ hacimdir ve ısıl değer verilmeden çevrilemez.
+
+#### G1. Gas day ve nomination cycle
+
+[FERC Order809, 80FR23198, Tables7–8](https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf), [TGP GT&C ArticleIV§2(d)](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**. Interstate gas day 09:00 Central Clock Time'da başlar; saat prevailing clock'tur, sabit CST değildir. Aynı an Eastern'da 10:00, Pacific'te 07:00. Nomination saatini ve flow'un başladığı saati ayrı saklamak gerekir.
+
+| Cycle | Shipper gönderir, CCT | Received / quick response / confirmation | Schedule | Flow başlangıcı |
+|---|---|---|---|---|
+| Timely D−1 | 13:00 | 13:15 /13:30 /16:30 | 17:00 | D09:00 |
+| Evening D−1 | 18:00 | 18:15 /18:30 /20:30 | 21:00 | D09:00 |
+| Intraday 1 D | 10:00 | 10:15 /10:30 /12:30 | 13:00 | 14:00 |
+| Intraday 2 D | 14:30 | 14:45 /15:00 /17:00 | 17:30 | 18:00 |
+| Intraday 3 D | 19:00 | 19:15 /19:30 /21:30 | 22:00 | 22:00 |
+
+Son cycle interruptible service'i bump edemez; earlier-cycle secondary firm korumaları da vardır. Evening'in boş bırakılmış ara saatleri denetimde TGP metninden tamamlandı. Standart cycle, her pipeline'ın ek hourly scheduling hizmeti olmadığı anlamına gelmez. Intrastate Texas pipeline'larına bu tablo otomatik uygulanamaz.
+
+Ratable kalan akış için basit model $q_{extra}=\Delta Q/(24-h_e)$; $h_e$ gas-day başlangıcından geçen saat, $\Delta Q$ Dth, çıktı Dth/saat. Intraday 2'de 9 saat geçmiş,15 kalmış; 10.720 Dth ek ihtiyaç →**714,667 Dth/saat**. Intraday 3'te 13 geçmiş,11 kalmış →**974,545**. Tariff'in bütün non-ratable servis hükümleri bu sade bölme değildir.
+
+PJM DA sonucu 13:30EPT olduğunda Timely 13:00CCT'ye **30 dakika** vardır; sonuç gecikirse bu da garanti değildir. [Order587-AB¶20–22](https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10600.pdf) **[B]**, 2027-01-01 compliance için “Gas Electric Coordination” postings getirir: cycle, gas day, effective time, plant location ve scheduled quantity gibi alanlar. Bu yeni görünürlük nomination saatini değiştirmez; henüz bütün pipeline'larda tek kamu feed'i oluştuğu iddia edilmedi. Türkiye'de ŞİD gas day 08:00, TMB/TMDB ve STP trade'lerinin nomination'a yazılması benzer işi farklı takvimle yapar.
+
+#### G2. Bir power day iki gas day'e bölünür
+
+$$
+Burn_h=MW_hHR_h\Delta t_h,\quad Q_g=\sum_{h\in gasday}Burn_h,\quad \bar q=Q_g/24,\quad
+Gap_k=\sum_{h=1}^k(\bar q\Delta t_h-Burn_h)
+$$
+
+$HR$MMBtu/MWh, $Q,Gap$MMBtu, $\bar q$MMBtu/saat. Negatif gap, pipe'tan ratable payın üstünde çekiştir. [Order809¶5](https://www.govinfo.gov/content/pkg/FR-2015-04-24/pdf/2015-09275.pdf) normal pipeline hizmetinin uniform hourly flow varsaydığını açıklar **[B]**.
+
+700 MW CCGT, HE7–22'de 700 MW ve HR 7; diğer 8 saat 300 MW ve HR 7,4. Günlük high burn 4.900, low 2.220 MMBtu/saat.16×4.900+8×2.220=**96.160 MMBtu**, ratable**4.006,667**. Gas day'in ilk 12 full-load saatinden sonra gap **−10.720 MMBtu**. Power day'in Eastern ilk 10 saati önceki gas day'e aittir; bu örnekte 32.920/96.160=**%34,2346** yakıt. D+1'in HE7–10'u low beklenip high dispatch olursa 4×(4.900−2.220)=**10.720 MMBtu** unnominated olur.
+
+Türkiye'nin 08:00 gas day'i aynı power profile'ın önceki güne düşen payını **%24,0433** yapar; aynı moment değil aynı yerel dispatch profili karşılaştırmasıdır. Gerçek burn/gas nomination özel bilgi; ISO fuel mix ve EIA 930 aggregate MW'ı unit'in gas contract obligation'ını vermez. Yeni 2027 postings de gerçekleşen burn ile aynı değildir.
+
+#### G3. Henry Hub future ve basis hedge
+
+NG future'ın 10.000 MMBtu size'ı ile $n$ kontrat, daily settlement$S_t$\$/MMBtu:
+
+$$
+VM_t=n10.000(S_t-S_{t-1}),\quad Invoice=n10.000S_{final},\quad q_{day}=n10.000/D
+$$
+
+10 contract 2,90'dan 3,40 final'e →**50.000 dolar variation margin**. Physical delivery invoice 340.000; 31 güne ratable**3.225,806 MMBtu/gün**; invoice−VM=290.000, giriş fiyatı 2,90'a döner. [ICE Henry LD1spec](https://www.ice.com/api/productguide/spec/6590258/pdf) **[B]** NYMEX final referansını ve üç iş günü expiry'yi doğrular; [CME Rule220](https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/2/220.pdf) önceki araştırmada 403 verdi. **NYMEX final fixing'in son 30 dakika VWAP olduğu iddiası doğrulanmadı.** Eski 2.500 MMBtu MNG filing'i güncel 10.000 MMBtu NG'nin bütün delivery şartlarının yerine geçmez. Örnek için exact holiday expiry tarihi kesinleştirilmedi.
+
+[ICE Waha Basis Future spec](https://www.ice.com/api/productguide/spec/6590171/pdf) **[B]**,2.500 MMBtu lot ve monthly Inside FERC−NYMEX settlement:
+
+$$
+B_{final}=I^{IF}_m-S^{NYMEX}_{final},\quad PnL_{long}=(B_{final}-B_{trade})Lots×2.500
+$$
+
+Waha 1,20, NYMEX 3,10→basis−1,90; 40 lot−1,75 alış →**−15.000 dolar**. Physical index buyer, NYMEXF ve basis B long olursa:
+
+$$
+NetPrice=I-(S-F)-[(I-S)-B]=F+B
+$$
+
+100.000 MMBtu, NYMEX 2,90, basis−0,50→**2,40 fixed**. Final S3,40, index 3,10:physical 310.000−futures 50.000−basis 20.000=**240.000 dolar**. Pipeline transport, shape ve index mismatch halen açıktır. Türkiye'nin tek UDN reference'ında aynı domestic hub-to-hub basis market'i bulunmadı; VGP fiziksel teslimatı BOTAŞ'a gas-day net pozisyon olarak gider.
+
+#### G4. Inside FERC, Gas Daily, index ve swing
+
+[FERC2022PolicyStatement87FR25237¶11,¶92](https://www.govinfo.gov/link/fr/87/25237?link-type=pdf) **[B]** private index yayıncısının volume, transaction count, range ve weighted price açıklamasını ister; kendisi index üretmez. Genel arithmetic:
+
+$$
+I=\frac{\sum_i p_iv_i+\sum_j(S_{NYMEX}+b_j)v_j}{\sum_iv_i+\sum_jv_j}
+$$
+
+İkinci terim physical basis trade conversion'ıdır. **S&P'nin exact basis reference, outlier ve minimum-data metodolojisi okunamadı; bu varsayılan VWAP örneğidir.** Fixed 3,05×40.000; 3,02×25.000; 2,98×15.000; basis−0,10×30.000 ve−0,12×20.000, NYMEX 3,10 →130.000 MMBtu/gün volume, index**3,013846\$/MMBtu**. Gas Daily “Midpoint” ile NGI “AVG” aynı yayın değildir; midpoint'in volume-weighted hesaplandığı birincil metinden doğrulanmadı.
+
+[ICE Waha Index](https://www.ice.com/api/productguide/spec/6590216/pdf),[Algonquin Swing](https://www.ice.com/api/productguide/spec/6590217/pdf) **[B]**:
+
+$$
+X^{index}=D^{-1}\sum_{calendarDays}I_d^{GasDaily}-I_m^{InsideFERC},\quad X_d^{swing}=I_d^{GasDaily}
+$$
+
+31 gün:10×1,10+5×0,40+10×1,05+6×2,60=39,10; average**1,261290**. Inside FERC 1,20 ise index final 0,061290; 2.500 MMBtu lot **153,2258 dolar**, trade price sıfır varsayımıyla. Weekday sayısıyla bölmek calendar-day contract'ını değiştirir. Kamu EIA spot snapshot bazı licensed index'leri yeniden yayımlar; index üretimini ve futures final'ini ücretsiz tam çoğaltmaz. 2026-11-01 fetch'inde HH 2,68/TETCO-M31,34 →next-day basis**−1,34**; bu monthly basis future fixing'i değildir. Türkiye'de GRF exchange trades'inden çıkar, private reported-trade survey'den değil.
+
+#### G5. Reservation, commodity ve in-kind fuel
+
+[TGP FT-A sheets14–16,effective2026-01-01;sheet32,effective2026-04-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**. Zone 1→6 maximum monthly reservation 16,0837\$/Dth-of-MDQ, commodity 0,2075\$/delivered Dth, fuel 3,95% of receipts, EPCR 0,0422. Kontrat MDQ 50.000 Dth/gün→reservation**804.185 dolar/ay**, hiç akış yokken de borçtur.
+
+$$
+Receipts=Delivered/(1-f),\quad Fuel=Delivered\,f/(1-f)
+$$
+
+$$
+V=P_r f/(1-f)+c+e+a,\quad AllIn=P_r+V+ReservationBill/Delivered
+$$
+
+$P_r$receipt gas price\$/Dth,$c$commodity,$e$electric power cost,$a$ACA. $V$variable transport cost, reservation sunkken flow test$P_d-P_r>V$.30 gün, %80 load factor→D1.200.000; receipts**1.249.349,30**, fuel**49.349,30 Dth**. P2,68, ACA**varsayılan**0,0015:V**0,3614134**, flow break-even**3,0414134**, all-in**3,7115676\$/Dth**. Gaz 10'da yalnız fuel 0,411244; 30,72'de**1,263332**. Reservation'ı variable flow decision'a tekrar eklemek, rezervasyon zaten alınmışken yanlış dispatch teşviki verir.
+
+Fuel tracker [TGPArticleXXXVII§5](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**:
+
+$$
+f=(BaseFuelAndLoss+DeferredBalance)/(BaseFuelAndLoss+DeferredBalance+EstimatedThroughput)
+$$
+
+9,5  milyon fuel−0,3  milyon over-recovery,620  milyon throughput→**%1,46217**. Bu actual %3,95 path rate'ini yeniden üretme örneği değil; zonal allocation ve Dth-mile girdileri ayrıca gerekir. Filed rate, fuel tracker ve Index of Customers kamuya açık; gerçek bill özel. Türk entry/exit capacity ve hizmet bedeli aynı fixed/variable ayrımını taşır, fakat in-kind fuel uygulaması bu ŞİD okumasında doğrulanmadı.
+
+#### G6. Capacity release'in kazananı seçilen ölçüte bağlı
+
+[18CFR284.8](https://www.law.cornell.edu/cfr/text/18/284.8),[TGPArticleVI§1.6](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**. Replacement shipper öder; original firm contract ayakta kalır, net resale proceeds reservation'a credit olur. Bir yıl veya daha kısa release'lerde belirtilen koşullarla rate cap yoktur; posting ve bidding exemption kuralları ayrıca uygulanır.
+
+$$
+NR=rQ T,\quad PV=rQ\frac{1-(1+i)^{-n}}i,\quad n=\min(T,1.825),\quad i=r_{FERC}/365
+$$
+
+$r$\$/Dth-gün,$Q$Dth/gün,$T,n$gün. Güncel denetim rate 6,75% ile üç temsilî teklif:
+
+| Bid | r | Q | T | Net revenue | PV, dolar |
+|---|---:|---:|---:|---:|---:|
+| A | 0,30 | 50.000 | 151 | 2.265.000 | 2.233.464 |
+| B | 0,55 | 50.000 | 75 | 2.062.500 | 2.048.075 |
+| C | 0,42 | 30.000 | 151 | 1.902.600 | 1.876.110 |
+
+Highest-rate B'yi, NR/PV A'yı seçer. B'nin 0,55'i günlük filed maximum üstünde olsa da short-term release kapsamında olabilir; rate yöntemini tariff ve offer koşulları belirler.75 gün reservation proration$16,0837×50.000×75×12/365=$**1.982.921,92**; proceeds farkı**79.578,08**. Credit'in bill üstündeki kısmının doğrudan nakit iadesi ayrıntısı okunmadı. Türk Atıl Kapasite tahsisiyle benzer amaç olsa da doğrudan shipper-to-shipper resale piyasası doğrulanmadı.
+
+#### G7. TGP aylık cash-out: her dilim kendi çarpanıyla
+
+[LMS-PA§7(c)(iii),LMS-MA§7(c)](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**. Her region'da ilgili ay ve sonraki ayın ilk yedi gününün daily prices'ı alınır: Index aritmetik ortalama, Buy en düşük yedinin, Sell en yüksek yedinin ortalaması. System deliverability weights$w_k$ile$AP=\sum wIndex$,$LP=\sum wBuy$,$HP=\sum wSell$. Basit iki region örneği: A için 2,6638/2,5771/2,7600; B için 2,95/2,71/3,30; ağırlıklar %60/%40→**AP 2,77828, LP 2,63026, HP 2,976**. Price input'lar temsilî; paid NGI data olmadan actual posting yeniden üretilemez.
+
+Mutlak imbalance$J=|I|$Dth, monthly scheduled$Sch$Dth,$\tau=(0;0,05;0,10;0,15;0,20;\infty)$:
+
+$$
+CashOut=\sum_j[\min(J,\tau_jSch)-\tau_{j-1}Sch]^+m_jP
+$$
+
+Short shipper HP öder×(1; 1,15; 1,30; 1,40; 1,50), long shipper LP alır×(1; 0,85; 0,70; 0,60; 0,50). J≤2.000 Dth küçük tutar durumu AP'den hesaplanır; monthly/operational data için lesser-of kuralı ve imbalance trading seçenekleri ayrıca. **Bütün J'yi son girilen dilimin oranıyla çarpmak yanlış.**
+
+Sch 1,5 m, J180.000=%12:75.000 ilk,75.000 ikinci,30.000 üçüncü. HP 2,976  ile payable**595.944**; LP 2,63026  ile alacak**420.184,035 dolar**. Not 16'daki 420.188,14 dolar, burada açıkça verilen LP ile çoğaltılamıyor; bu rapor kendi yazılı girdileriyle hesaplanan sonucu kullanır.1.900×AP 2,77828=**5.278,732**. Short miktara eklenen transport component$J(c+e+APf/(1-f))$:c 0,2075, e 0,0422, f 0,0395→**65.511,92 dolar**. Invoice özel; monthly cash-out indices pipeline postings'dedir, underlying NGI series ise ücretlidir. Türkiye daily imbalance'ı ay içinde netleyip aynı şekilde carry etmez.
+
+#### G8. Daily imbalance ve OFO aynı charge değildir
+
+[TGPLMS-MA§7(a)](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**. Region ending net position %5 üstündeyse ve shipper aynı yöndeyse, absolute daily imbalance$d$, schedule$s$ için:
+
+$$
+q_1=[\min(d,0{,}2s)-\max(0{,}1s,1.000)]^+,\quad
+q_2=[d-\max(0{,}2s,1.000)]^+,\quad Charge=2PAL\,q_1+4PAL\,q_2
+$$
+
+PAL 0,3361\$/Dth, s 100.000, d 26.000→q 1=10.000, q 2=6.000→**14.788,40 dolar**. Bumping, opposite-direction OFO ve pipeline'ın teslim edememesi istisnaları vardır; aylık cash-out ile aynı eligibility testi değildir.
+
+[TGPArticleX§3.4,§4.6,§5.4](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**: Action Alert 0,2198\$/Dth basamağı da vardır; yalnız Critical Day 1'den başlamak eksikti. Critical Day 1/2/Balancing Alert tolerans dışındaki$Dev$Dth'e$(5+S)/(10+S)/(15+S)$ uygular; $S$en yüksek regional NGI daily spot. Critical Day toleransı schedule'ın en az$\max(0{,}02Sch,500)$ Dth bandıdır.100.000 schedule, 110.000 actual, tolerance 2.000, spot 9→8.000×14=**112.000 dolar**.
+
+SNG levels 1/2/3 için 10; 15+S; 25+2S **[B,GT&C§41](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf)**. Spot 9→10/24/43. CIG critical unauthorized overrun tarifinde 5×monthly spot index ve ayrı volume exemption vardır; daily spot'u monthly index yerine koymak ancak boyut örneğidir. EPNG uygulanabilir penalty'lerin en yükseğini uygular, bazı küçük invoice eşikleri vardır; penalties otomatik üst üste toplanmaz. [18CFR284.12(b)(2)(v)](https://www.govinfo.gov/content/pkg/CFR-2025-title18-vol1/pdf/CFR-2025-title18-vol1-sec284-12.pdf) net penalty revenue'yi shippers'a credit etmeyi ister **[B]**. Kamu critical notices scope, time, direction ve tolerance verir; invoice özeldir. Türkiye'nin Zor Gün/Operasyonel Akış Tedbirleri en yakın ürün; ŞİD'de uymama cezası ilgili DGAF'ın%50'siyle ayrıca hesaplanır.
+
+#### G9. SNG majority ve EPNG carry
+
+[SNG§14.1](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf) **[B]**. Short shipper sistemde short çoğunluğundaysa high-price katmanları %100/115/125/140/150; TGP'nin üçüncü 130'unun aynısı değil. Minority ise index price uygulanır. Schedule 1 milyon, short 60.000, HP 3, index 2,80:majority 50.000×3+10.000×3,45=**184.500 dolar**, minority**168.000**.5.000 Dth small-balance kuralı ve price window ayrıca uygulanır. Elektrik dengesizlik yön katsayısına ekonomik benzerlik var; zaman tabanı aylık.
+
+[EPNG§10.3](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf) **[B]**:
+
+$$
+Q_{cash}=[|I|-\theta Sch]^+,\quad \theta=0{,}05/0{,}03/0\text{ carry yaşına göre}
+$$
+
+%2 üstü imbalance'da pipeline alacağı$\max(p_1,p_2)$, shipper alacağı$\min(p_1,p_2)$; diğer uygun durumda ortalama kullanılır. Schedule 1 milyon, borç 80.000, threshold %5→30.000 cash,50.000 carry; p 1=2,50, p 2=2,90→**87.000 dolar**. Küçük tutarların ve January cash-out'un kuralları bu örneğin dışındadır. Tek bir ABD gaz katsayısı tablosu bu üç pipeline'ı temsil edemez.
+
+#### G10. Storage intrinsic: forward spread kadar ratchet de bağlar
+
+Ekonomik LP,$i,w,s$injection, withdrawal, inventory Dth; forward$F$\$/Dth, fees$c_i,c_w$, discount$DF$:
+
+$$
+\max\sum_tDF_t[(F_t-c_w)w_t-(F_t+c_i)i_t]
+$$
+
+$$
+s_t=s_{t-1}+(1-\phi)i_t-w_t,\quad0\le s_t\le S^{max},\quad s_0=s_T=0
+$$
+
+$$
+i_t\le I_0-\alpha s_{t-1},\quad w_t\le W_0+\beta s_{t-1}
+$$
+
+Akış sınırları ayrıca $i_t,w_t≥0$ içerir. Bu örnekte $DF_t=e^{-0{,}05t/12}$; $t=1,\ldots,12$, her ayın sonuna continuous discount uygulanır.
+
+Rate inputs[TGPFSMarketAreasheet61,effective2026-04-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[B]**:injection/withdrawal 0,0087\$/Dth, fuel 1,04%, space 0,0159 monthly, deliverability 1,1643 monthly. **Ratchet eğrisi ve forward curve temsilîdir**, tariff'e ait sayılmaz.
+
+Nisan 2027–Mart 2028 forward fiyatları 2,60/2,62/2,75/2,90/2,92/2,90/2,95/3,30/3,90/4,20/4,05/3,45. Capacity 1 m Dth, I0250.000, alpha 0,125, W0100.000, beta 0,35, rate 5%. Hi GHS:ilk 6 ay injections 250.000/219.075/191.975,422/168.228,063/38.585,599/142.645,213; sonra Oct–Nov hold 1 m, Dec–Mar withdraw 450.000/292.500/190.125/67.375. Toplam injection**1.010.509,30**, fuel 10.509,30. PV**1.076.868 dolar**; fixed space 190.800+deliverability 209.574=400.374→net**676.494**. Aylık rate, injection limit ve inventory ayrı birimlerdir; 15.000 Dth/gün deliverability fixed fee'si ile LP'nin monthly ratchet'ı aynı parametre sayılmaz.
+
+October/November capacity dual'leri dejeneredir; tek bir directional step'e göre 0,2805/0,5128'i kesin aylık shadow value olarak raporlamak yanlıştır. Bütün aylarda 1 Dth capacity artışının toplam directional value'sı yaklaşık**0,7933 dolar** daha sağlamdır. Kamu stocks kaynağı EIA WNGSR'dir; forward curve çoğunlukla ücretlidir, lease value yayımlanmaz. Türkiye'de`ng-tr-stock-amount`pipeline **linepack**'idir; underground storage WNGSR ile birleştirilmez.
+
+#### G11. Rolling intrinsic ve spread option
+
+Her ay remaining curve ve inventory ile G10 LP'si tekrar çözülür, ilk ay kararı uygulanır:
+
+$$
+V_{RI}=E\sum_tDF_t[(F_t^{(t)}-c_w)w_t-(F_t^{(t)}+c_i)i_t],\quad V_{ext}=V_{RI}-V_I
+$$
+
+Temsilî pricing measure altında iki faktörlü lognormal forward model:
+
+$$
+F_T^{t+\Delta}=F_T^t\exp\{\sigma_se^{-\kappa\tau}\sqrt\Delta Z_1+\sigma_l\sqrt\Delta Z_2-\tfrac12(\sigma_s^2e^{-2\kappa\tau}+\sigma_l^2)\Delta\}
+$$
+
+$\Delta=1/12$yıl,$\tau=T-t$yıl,$Z$bağımsız normal değişkenler,$\sigma$yıllık volatility. Model negatif fiyatları içermeyen bir heuristic'tir, optimal stochastic control garantisi yoktur. Önceki araştırmada sigma_s 0,90; kappa 1,5; sigma_l 0,20; seed 20261101; 3.000 antithetic pair:RI**1.159.038±8.106 standarderror**, extrinsic yaklaşık**82.170 dolar**. Denetimin bağımsız seed 777 ve 1.500 pair ile çalıştırması 1.154.933±11.345 ile istatistiksel olarak uyumluydu. Bu tur Monte Carlo simülasyonu tekrarlanmadı; sonuç önceki araştırma ve denetimin kanıtı olarak tutuldu, yeni ölçüm sayılmadı. [Lai/Margot/Secomandi](https://doi.org/10.1287/opre.1090.0768) ve[Boogert/deJong](https://doi.org/10.3905/jod.2008.702507)bibliographicrecords görülmüştü; paper text okunmadığından yöntem dayanağı **[İ]**.
+
+Kirk H10 formülünde buy-side$F_1=2,90$, sell-side$F_2=4,20$, cost$K=c_i+c_w+\phi F_1=0,04756$; sigma 0,45/0,60, rho 0,70, T0,75, r 5%→**1,3198\$/Dth**; K0Margrabe**1,3561**. Discountedintrinsic**1,2063**, timevalue**0,1134**. Bir spread option ratchet ve volume limitini atladığı için tam storage lease'inin value'sı değildir. VGP forward strip aynı intrinsic problemine girdi olabilir; gerçek market depth gösterilmedi.
+
+#### G12. WNGSR ve LNG netback
+
+[EIAWNGSR,2026-10-29yayını](https://ir.eia.gov/ngs/ngs.html) önceki canlı testinde week ending 2026-10-23 stocks 3.724 Bcf, önceki hafta 3.644, five-year 3.686 **[C]**. Netchange**+80**,5-yearsurplus**38 Bcf**. Implied flow reclassification düzeltmeleri içerebilir; her hafta$stock_t-stock_{t-1}$ile aynı olması zorunlu değildir. Bu bir survey estimate'tir, tariff inventory statement'ı değildir.
+
+LNG FOB contract'ının sade formu$P_{FOB}=\alpha HH+\beta$. [CheniereSPAannouncement](https://lngir.cheniere.com/news-events/press-releases/detail/348/cheniere-signs-long-term-sale-and-purchase-agreements-to)index ve fixed fee'yi doğrular **[B]**, **%115 alpha'yı doğrulamaz**. EIA/DOE August 2026 average FOB 7,63, HH 2,78 ve varsayılan alpha 1,15→impliedbeta**4,433\$/MMBtu**. Bu ortalama, imzalanmış SPA'nın fixed fee'sini belirlemez; spot ve commissioning satışlarını içerir.
+
+Netbackmodeli:
+
+$$
+d_L=km/(v_L×44{,}448),\quad T_{round}=d_L+d_B+d_{port},\quad y=1-bd_L-heel
+$$
+
+$$
+Freight=(Charter×T_{round}+Canal)/V_{loaded},\quad
+Netback=(P_{DES}-Regas)y-Freight
+$$
+
+$v$knots,44,448 km/gün/knot;$b$günlük boil-off oranı,$heel$fraction; charter\$/gün, VMMBtu. Doğrusal kayıp yaklaşımı temsilîdir; gerçek voyage boil-off, fuel consumption ve heel kuralları sözleşmeye bağlıdır. [NETL2019Exhibits5-9/5-10](https://www.energy.gov/sites/prod/files/2019/09/f66/2019%20NETL%20LCA-GHG%20Report.pdf)route/speed anchors **[B, eski]**; 174.000 m³×%98×23 MMBtu/m³=**3.921.960 MMBtu**loadedvarsayımı. Laden 19,5/ballast 20,9 knots, heel 2,5%, boiloff%0,1/gün, port 4 gün, charter 60.000/gün, regas 0,40; Rotterdam 8.990 km, canal 0, Asia 18.544 km, canal 1 m. Destination 14,74/15,56 **2026H1 average**, same-dayquote'değil.
+
+| Route | Laden gün | Round-trip gün | Yield | Freight \$/MMBtu | Netback |
+|---|---:|---:|---:|---:|---:|
+| Gulf–Rotterdam | 10,3722 | 24,0497 | 0,964628 | 0,367925 | **13,46484** |
+| Gulf–Shanghai, Panama | 21,3952 | 45,3573 | 0,953605 | 0,948871 | **13,50778** |
+
+HH 2,78 ve varsayılan alpha 1,15 ile Europe break-even$P^*=(1,15HH+Freight)/y+Regas=$**4,09565**. Fixed beta zaten sunk ise lift decision Netback>alpha HH; contract fee'nin iptalde ödenmesi bu örneğin varsayımıdır. Asia'nın 0,82 destination premium'unun net farkı yalnız**0,04294**. Cargo choice, fixed fee ve full-project profit aynı hesap değildir. Kamu DOE terminal FOB averages ve EIA price articles girdileri sağlar; JKM/TTF/GCM fixing ve forward lisansları ayrıdır. Türkiye'ye Rotterdam rotası yakıştırılarak kesin LNG netback hesaplanmadı.
+
+#### G13. Gaz fiyatı power offer'ına nasıl girer
+
+H8'deki spark/IHR'e bir gerçek gözlem:2026-11-01 fetch'inde EIA Algonquin 1,50 ve Mass Hub 38,13→gross spark HR 7'de**27,63 dolar/MWh**, IHR**25,42 MMBtu/MWh**. Bu oran gerçek CT verimi değildir; fiyatların tek bir plant fuel point'ini temsil etmediğini, carbon, VOM ve diğer marginal fuel etkilerini de içerdiğini hatırlatır. Snapshot'ın kendi tarih satırı yoktu; yan tablolardan muhtemel 2026-10-30 delivery tarihi çıkarıldı, kesin tarih sunulmadı.
+
+[ISO-NE2025AMRTable4-2](https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf) **[B]**:2025DAon-peak LMP80,69(FERPdahil), gas 6,27, spread fit'indenfuel+carbon 7,58. Carbon-adjusted IHR80,69/7,58=**10,64485**; HR 7,8 spark**21,566 dolar/MWh**. Emissions allowance 22,38\$/short-ton×EIA 116,65 lb/MMBtu/2.000=**1,3053135\$/MMBtu**; fit'ten 1,31 çıkması yuvarlatılmış girdilerden gelir.2024'ün 46,62LMP'sineartış**34,07**, not 16'daki 34,05 değil. Gazartışı 3,21'leorantı**10,6137 dolar/MWhper\$/MMBtu**; FERP değişikliği ve ortalamaların kullanılması yüzünden bu oran nedensel katsayı olarak gösterilemez.
+
+[PJM M15Rev.48,effective2026-07-15,§1.7.4,§2.3.2,§2.9](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) **[B]**:
+
+$$
+HR_{inc}=(HeatInput_i-HeatInput_{i-1})/(MW_i-MW_{i-1}),\quad
+Offer=HR_{inc}PF\,FuelCost+MaintenanceAdder+OperatingAdder+OpportunityAdder
+$$
+
+$$
+Adder_{10\%}=\begin{cases}\min(0{,}10Offer,100,2.000-Offer)&Offer<2.000\\0&Offer\ge2.000\end{cases}
+$$
+
+Heat input MMBtu/saat, MW'a bölünür→MMBtu/MWh; PF actual/theoretical fuel-burn oranıdır. H2'nin 2.220@300MWve 4.900@700MWnoktaları→incremental**6,70**, full-load average 7,0 değildir. PF 1,02, fuel 1,34+delivery 0,30, adders 2+0,5→offer**13,70776**, %10 sonrası**15,078536 dolar/MWh**. M15 §2.2.3'ün fuel cost tanımında bazı adder'ları yeniden saymasıyla §2.3.2 arasında metinsel uyuşmazlık not edildi; burada adder'lar bir kere sayıldı. Gerçek Fuel Cost Policy, metered heat curve ve offer eligibility gerekir.
+
+Tek bus dispatch LP'si$\min\sum c_ip_i$, $\sum p_i=L$, $0\le p_i\le\bar p_i$; balance duali LMP'dir. Örnekte iki unit: 600 MW@20,400 MW@50, yük 800→dispatch 600/200, LMP**50**. İki ayrı bus'ın gazı 1,34/6,27 ve HR 7, VOM 2 ise, kısıt varlığında local cost**11,38/45,89**olabilir. LMP/gaz oranından network rent'i çıkarmadan“marjinalheat-rate”çıkarılamaz.
+
+Fuel switch, carbon/VOMhariç$P_g^*=(HR_{oil}/HR_{gas})P_{oil}$. [EIAfactors](https://www.eia.gov/environment/emissions/co2_vol_mass.php)'dendenetim 22,45/163,45=**0,137351 MMBtu/gal**türetti **[B]**; 0,1387 hafıza girdisi düzeltildi.4,66\$/gal→**33,92771\$/MMBtu**. Oilsteam HR 10,319/gas 7→switch**50,01429**; oil CT13,145→**63,71139**. October 2026 oil quote'unu January Fern yakıtı gibi kullanmak yanlıştır; burada yalnız temsilî fuel-switch hesabıdır.
+
+#### T13. GRF, GGF ve VGP opening price
+
+[PUE,2023-12yayımı](https://www.epias.com.tr/wp-content/uploads/2023/12/Organize-Toptan-Dogal-Gaz-Satis-Piyasasi-Isletim-Usul-ve-Esaslari-PUE.docx),[VGPUE§10.3–10.4](https://www.epias.com.tr/wp-content/uploads/2023/12/Vadeli-Dogal-Gaz-Piyasasi-Isletim-Usul-ve-Esaslari-VGPUE.docx) **[B]**:
+
+$$
+GRF_G=\frac{\sum_{i\in[G-1\,08:00,G+1\,08:00)}p_iq_i}{\sum_iq_i},\quad
+BF=RF(0{,}7BrentRatio+0{,}2TTFRatio+0{,}1HHRatio)FXRatio
+$$
+
+GRF'nin late GEF session trade'lerini dışarıda bırakan penceresi önemlidir; işlem yoksa önceki yedi GRF ortalaması fallback'tir. Price TL/1.000 Sm³, volume aynı birimde.21.000×120; 21.100×80; 21.200×50; 20.900×40→**21.048,27586GRF**. GEF19.500×30 eklenincefull AOF**20.903,125**. RF21.800, ratios 1,03/1,08/0,96, FX1,02→**22.969,788 TL/1.000 Sm³**. BF bir opening reference'tır, gerçek trade price veya forward prediction değildir.
+
+GGF yeterli match volume olduğunda quantity-weighted trades kullanır. Thin market'te resting orders için 300/600 saniye eligibility ve previous GGF fallback adımları, ardından overlapping contracts için QP consistency ayarları vardır. Tam ağırlık/matris tablosu kaynak notunda çalıştırılmadığından “exact QP”diye yeniformülverilmedi. `ng-drp`,`ng-spot-prices`,`ng-wrp`,`ng-vgp-ggf`çıktı kanalları. ABD private index'iyle aynı veri üretim süreçleri değildirler.
+
+#### T14. Türk gas transmission, imbalance ve BAST
+
+[EPDKDecision14197,effective2026-01-01](https://www.botas.gov.tr/uploads/dosyaYoneticisi/142369-2026-iletim-tarifeleri.pdf),[ŞİD§2.8,§3.3,§14](https://www.botas.gov.tr/uploads/sayfaResim/191307-d_21122023_12275_kk.doc) **[B,2023 consolidated ŞİD; sonraki bütün amendment'lar taranmadı]**:
+
+$$
+Bill=(EntryRate+ExitRate)ReservedCapacity×Days+ServiceRate×Flow×Days
+$$
+
+Entry 0,009382, exit 0,259986 TL/Sm³-gün, service 0,332063 TL/Sm³.1 m Sm³/günreservation,850.000 flow,30 gün→capacity**8.081.040**, service**8.467.606,50**, toplam**16.548.646,50 TL**, VAT hariç. Kışın actual 1,2 milyon ve reserved 1 milyon için$D×\min(T/R,4)×ExitRate×(T-R)$,$D=1,5$→**93.594,96TLoverrun**. Exit rate'inin uygulanması main-exit varsayımıdır; entry/export özel rate'leri ayrıca uygulanır.
+
+Daily DI = entry−exit, Sm³; short DGAF öder, long DGSF alır. BOTAŞ additional-balancer trade yapmadıysa veya yalnız locational trade varsa$DGAF=1,05GRF$,$DGSF=0,95GRF$; ilgili additional trade varsa:
+
+$$
+DGAF=\max(1{,}05GRF,IDAF),\quad DGSF=\min(0{,}95GRF,IDSF)
+$$
+
+2026-10-31GRF21.050 TL/1.000Sm³önceki canlı testinden **[C]**. Base DGAF**22.102,50**, DGSF**19.997,50**.200.000Sm³short→**4.420.500 TL**; long→**3.999.500**. **1.000'e bölme**field unit'i yüzünden gerekir. İki tarafın aynı miktardaki net makası**421.000 TL**. IDAF23.000/IDSF19.000 örneğindeprices 23.000/19.000'egenіşler.50.000Sm³noncompliance üzerine%50DGAF→**552.562,50 TL**, normal imbalance'a ek. Instructioncredit$\min(|DI|,Instruction)×(DGAF-DGSF)$uygun durumda 200.000Sm³için**421.000 TL**.
+
+BAST, operatörün balancing'den kâr/zarar etmemesi için imbalance receipts−payments−net balancing cost'un tariff'te tanımlanan katılımcılara dağıtımıdır; bu ifade tam charge-type denklemi yerine muhasebe özetidir. Yukarıdaki 421.000 TL, balancing costs öncesi residual'dır, tamamının aynı anda ödeneceği garanti edilmez. [EPİAŞgas settlement açıklaması](https://www.epias.com.tr/spot-dogal-gaz-piyasasi/piyasa-surecleri/surecler/uzlastirma/) **[B]**, işlem yapılan gün ve market share bazını verir. Kamu`ng-balancing-price`,`imbalance-amount`,`bast`; TGT gerektiren kalemler önceki turda canlı çağrılmadı. Türk elektrik SBDT'siyle aynı neutrality amacını taşır; TGP annual Net Cashout Balance ile aynı takvim veya allocation değildir.
+
+#### T15. PTF ile gazı aynı enerji birimine getirmek
+
+$1.000Sm³=10,64MWh_{thermal}$ referansıyla:
+
+$$
+G_{TL/MWhth}=Price_{TL/1000Sm^3}/10{,}64,\quad IHR_{thermal}=PTF/G,\quad
+Spark=PTF-G/\eta
+$$
+
+Bu referans GCVısıl değeridir; gerçek contract veya calorific value farklıysa aynı conversion kullanılmaz.2026-10-31GRF21.050→**1.978,38346 TL/MWhth**; 2026-04-04BOTAŞpower 18.000→**1.691,72932**.2026-11-01PTFortalaması 2.856,96 ilegross IHR**1,44409/1,68878MWhth/MWhe**; verim%50 varsayımında fuel cost**3.956,7669/3.383,4586 TL/MWh**, VOM, start ve transport hariç. İki fiyat ayrı günlere ve erişim koşullarına aittir; bu, plant'in gerçek profit'i değildir. June 2026 capacity DMB 3.283,50/BOTAŞ1.691,72932→thermal input**1,940914**, implied efficiency**%51,5221**; DMB tamamen fuel değilse bu çıkarım yaklaşıktır. Kamu PTF, GRF, BOTAŞ tariff ve TEİAŞ parameter files girdileri sağlar; eptr 2'dentekbir“gerçeksantralspark”serisiçıkmaz.
+
+
+### Hesap kapsamı ve doğrulama sınırı
+
+Bu raporun iki yazım aşaması vardı: sistemler ve hesaplar. Hesap yazımı settlement sonunda durmuştu. 2026-11-02'de kalan beş konu, korunmuş araştırma ve denetim notlarından tamamlandı. İlk sistem araştırmasının 2026-11-01 erişim sonuçları aşağıdaki bölümde aynen durur; bu kurtarma turu, 523 URL'nin tamamını yeniden sınamadı.
+
+| Araştırma | Rapordaki hesaplar | Kanıtın sınırı |
+|---|---|---|
+| 00 ve 10: clearing, LMP, Türkiye tabanı | F1–F21, T1–T3 | Eski bölümler korundu; 17 numaralı denetimin düzeltmeleri esas |
+| 11: settlement ve uplift | S1–S27, T4–T7 | Kamu fiyatları özel unit hesabını tek başına çoğaltmaz |
+| 12: rezerv, regulation, DR | R1–R12, T8–T9 | ERCOT protokolleri ve CAISO/ISO-NE regulation ayrıntıları açık |
+| 13: kapasite ve güvenilirlik | K1–K10, T10 | FRR posting ve PJM penalty-rate kaynağı çelişkileri saklandı; California/SPP eksikleri işaretli |
+| 14: haklar, virtual, hedge, PPA | H1–H12, T11 | Funding, schedule cap, degenerate awards ve off-peak yorum sınırı ayrı |
+| 15: tarifeler ve teşvikler | U1–U12, T12 | Tariff vintage ve class'a bağlı; bütün eyalet ve vergi eligibility durumlarını kapsamaz |
+| 16: gaz ve yakıt | G1–G13, T13–T15 | Pipeline'a özgü; özel index metodolojisi ve güncel Henry Hub fixing'i tam doğrulanmadı |
+
+Yeni hesaplarda yazılı girdilerin aritmetiği için **205 kontrol** geçti. Bunlara beş reserve rejiminde dual/finite-difference kontrolü, MISO'nun yayımlanmış kıtlık örneği, iki ASDC çözümü, ratchet'lı storage ve küçük net-billing battery LP'si dahildir. Yeni beş bölümde **617 LaTeX ifadesi** KaTeX ile render edildi. Ayrı bir turda önceki bağımsız denetimin aritmetik ve LP/DP script'leri de yeniden çalıştırıldı; not 13'teki bilinen, bu rapor örneğinde kullanılmayan Area2 yuvarlama farkı ayrıca kayıtlıdır. Yeniden çalıştırılmayan rolling-intrinsic Monte Carlo sonucu G11'de tarihsel araştırma sonucu olarak etiketlendi. Bu kontroller formülün piyasanın güncel hukukî kuralı olduğunu veya özel bir faturayı eksiksiz kopyaladığını kanıtlamaz.
+
+Tekrarlanabilir kontrol kodu ve kapsam kaydı [kurtarma notundadır](../../docs/handoff/eptr-recovery.md). Birincil metin açılamadığında o boşluk formülle doldurulmadı: ERCOT/CAISO'nun okunamayan charge type'ları, SPP deficiency dolar formülü, GGF'nin tam QP ağırlıkları, utility'ler arası bütün rider'lar ve private index kuralları ayrıca tamamlanmalıdır. Bunlar tamamlanmış yazının açık doğrulama sınırlarıdır.
+
+
 
 ## Testler 523 URL'yi kapsadı, ama hiçbiri ABD içinden yapılmadı
 
