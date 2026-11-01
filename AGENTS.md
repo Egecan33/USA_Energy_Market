@@ -6,7 +6,7 @@ design is in `docs/architecture.md`.
 
 ## Rules
 
-1. Never commit, push or publish. The owner does that.
+1. Never commit, push or publish unless the owner asks you to directly. Subagents never do.
 2. No AI attribution anywhere: no co-author trailers, no generated-by lines.
 3. Never edit `data/transcripts/`, `data/text/` or `data/catalog/` by hand. `kb` writes them.
 4. Never hand-edit a note marked `generated: true`. Change its source data or the renderer.
