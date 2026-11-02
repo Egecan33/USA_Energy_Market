@@ -194,8 +194,8 @@ live transcript or manifest files.
 | Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,473 notes / 58,987 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
-| US data system (usgrid) | Branch fixer/festive-johnson-nfcbwf: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Offline tests only: this cloud container's proxy blocks every ISO/EIA host | Phase 1 live day from a US network after the owner decides and terms are read; then rule tables |
-| Tracking | Open #2–#12 and #32; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
+| US data system (usgrid) | Branch fixer/festive-johnson-nfcbwf: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Offline tests only: this cloud container's proxy blocks every ISO/EIA host | Tracked in #33. Phase 1 live day from a US network after the owner decides and terms are read; then rule tables |
+| Tracking | Open #2–#12, #32 and #33; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 
