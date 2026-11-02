@@ -38,7 +38,8 @@ datasets:
     learn: [lmp-bilesenleri, pjm-miso-veri, piyasa-takvimi]
     source_feed: da_hrl_lmps
     pitfalls:
-      - "Non-members get 6 connections per minute and 50,000 rows per call; a full nodal 5-minute day takes about 13.5 minutes."
+      - "PJM does not issue API keys to non-members (owner, 2026-11-02). Keyless alternatives: EIA-930 and FERC EQR via PUDL; see docs/usgrid.md."
+      - "Members get limits of 600 connections per minute; the report lists 6 for non-members and 50,000 rows per call."
       - "Use datetime_beginning_utc as the time key; _ept fields follow daylight saving."
       - "PJM terms prohibit non-members from republishing data. Keep fetched data internal."
 

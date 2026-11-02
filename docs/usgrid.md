@@ -33,7 +33,7 @@ pairs one idea with one dataset, a dashboard lesson and the eptr2 concept it rep
 
 The steps start with ISO-NE and MISO because they were the two nodal price sources that
 worked from Turkey in the report's tests. ERCOT, CAISO and NYISO failed from Turkey, and
-the PJM API needs a free key (`PJM_API_KEY`). EIA needs `EIA_API_KEY`. Put keys in `.env`,
+the PJM API needs a key (`PJM_API_KEY`) that, per the owner on 2026-11-02, PJM does not issue to non-members. EIA needs `EIA_API_KEY`. Put keys in `.env`,
 which is git-ignored, and export them before calling.
 
 Everyday commands:
@@ -222,6 +222,26 @@ function, `lmp_rt_prelim_20261015.csv` holds 23 hour-ending labels (14 absent) a
 `lmp_rt_final_20261015.csv` holds all 24. gridstatus 0.37 reads the preliminary file for
 every date, so its hourly real-time series can silently miss hours. The catalog entry now
 says so; the 5-minute key reads final files.
+
+### PJM without a key
+
+PJM's API keys are not available to non-members (owner, 2026-11-02), so the `pjm-*` keys
+cannot run for Tideseed today. gridstatus' `pjm.py` also embeds a key for PJM's own web
+viewer; it must not be used. Two keyless routes cover most learning needs:
+
+- **EIA-930 via PUDL** (CC-BY-4.0, nightly on anonymous S3): PJM hourly demand, day-ahead
+  forecast, interchange and generation by fuel. Read 2026-11-02; data ran to 2026-09-05.
+- **FERC EQR via PUDL**: sellers' filed transactions. In 2026 Q2 (151,747,687 rows), 40.4M are
+  5-minute energy sales to PJM at 1,381 delivery points. At the 1,269 points named as buses
+  (a kV level in the name), every one of 817,612 node-intervals with two or more sellers
+  agreed to within $0.01, so bus lines are usable as PJM real-time 5-minute LMPs as settled.
+  Zones, hubs and retail aggregates agree only 33.8% of the time (median spread $0.14) and
+  should not be read as LMPs. Coverage is only the buses where some filer sold, and the data
+  arrive about a quarter late. Streaming the PJM rows took 57 seconds; aggregate them in
+  DuckDB, since pandas ran out of memory at 15 GB on 40M rows.
+
+PJM's public pages (RPM auction reports, planning parameters, Monitoring Analytics reports)
+answered without a key.
 
 ## Roadmap
 
