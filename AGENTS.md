@@ -145,7 +145,28 @@ that status promises.
 
 ## Progress
 
-Document bibliography repair #31 is verified and ready for publication. Opt-in
+Quota handoff: model work stops after this final checked checkpoint to preserve the owner's
+weekly reserve. Latest observed weekly usage is 80% (2026-11-02 00:40 UTC); leave at least 16%
+and use 82% as the lead ceiling. Start no further model batch without the owner's resume and a
+fresh quota check. Local ASR and its one-shot continuation use no model quota and remain active.
+
+A coherent ASR snapshot was frozen at 2026-11-02 00:38:43 UTC in this isolated worktree:
+32 completed kb-written transcript files copied byte-for-byte and a complete manifest prefix;
+outputs produced after the cutoff stay in the original checkout. The snapshot has 424 of 1,005
+selected episodes with transcript files, 580 pending and one download ReadTimeout failure
+(`politico-energy-2026-02-11-trump-to-tech-companies-your-data`). File presence is not a content
+completeness/accuracy check. Pending audio estimate is 316.14 hours; it is not processed audio.
+
+Pipeline and required checks pass on that frozen snapshot: 74 rendered, 147 links added,
+7,070 notes / 46,318 search rows, Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates,
+vault lint 0 errors / 2,887 warnings. HTML is 5,806,497 bytes. Code was already checked in a
+fresh CPython 3.12.11 environment; this checkpoint adds data/status only. Preservation record:
+`docs/handoff/asr-night-checkpoint.json`; publishing notes beside it. The original ASR PID
+72679 and watcher PID 30073 were confirmed alive; watcher state was `waiting_for_original`.
+Check actual state/process identities before any manual ASR invocation. Do not remove locks,
+start a second queue, recorrect while mining, or clean the original untracked ASR outputs.
+
+Document bibliography repair #31 is published on main at `d94f9ad`, CI `41368139309` green. Opt-in
 `prefer_registry_metadata` preserves curated nonempty identity fields; exact `kb papers resolve
 --id <id>` filters before updates and applies existing-row curation without another lookup.
 Default catalogue precedence and acquisition/OCR behavior remain covered by regressions.
@@ -160,9 +181,9 @@ HTML remains 5,806,477 bytes with all 6,539 evidence records and four English / 
 variants. Three lesson-browser cases plus eight source-card combinations pass. Candidate
 source/clone file hashes stay frozen. Receipts: `docs/handoff/document-metadata-*.md` and
 `document-metadata-preservation.json`; architecture documents the new supported workflow.
-New revision remote CI follows publication; prior main `6e2adf7` CI `41367002564` is green.
-This is the final quota-bounded repair: finish publication and an ASR/status checkpoint, then
-stop model work to preserve the owner's weekly reserve. Do not start another batch now.
+Latest functional code `d94f9ad` is green remotely; the new data/status checkpoint gets its own CI.
+This was the final quota-bounded repair. Model work stops after the checked ASR/status checkpoint;
+remaining work is tracked in open issues #2–#12. Do not start another batch now.
 
 The merchant-transmission batch (#29) and registry short-alias repair (#30) are published
 on main as `6e2adf7`; main CI `41367002564` is green.
@@ -219,7 +240,7 @@ A run may leave failed/skipped sources; inspect status afterwards. Local process
 model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
 
 Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 79% at 2026-11-02 00:34 UTC.
+used to allow measurement headroom. Latest observed weekly usage was 80% at 2026-11-02 00:40 UTC.
 At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
 records before substantial batches and record the latest value when stopping.
 
@@ -256,8 +277,8 @@ hide a missing dependency. Then run `make readme` and commit that too.
 | Document mining | Two seminal sources mined: `joskow2007reliability` (supplied May 2004 NBER WP10472) and `joskow2005merchant` (supplied February 2003 NBER WP9534). All 122 extractions validate; both source/lesson integrations preserve historical version and model limits | Continue one source at a time within the weekly reserve; use "Refresh a lesson from evidence" for useful nonredundant findings. Continue broader primary-source/version audits; #31 workflow is now available |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
 | Dashboard | English-default UI, 71 Turkish draft lessons and four English versions, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. Fresh clone: 575 Node tests and actual offline Chrome checks pass. Full-evidence HTML 5,798,305 bytes. See `docs/handoff/english-lessons/README.md` | Continue the remaining 67 English lessons (#2), broader source audits (#3) and evidence refresh after validated mining batches (#7) |
-| Vault notes | Pipeline refreshed: 7,038 notes indexed (45,160 rows), latest 522 links added. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | Latest batch: Ruff, 3,695 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Metadata provenance #31, remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
+| Vault notes | Pipeline refreshed: 7,070 notes indexed (46,318 rows), latest 147 links added. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
+| Final checks | Latest batch: Ruff, 3,695 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
 
 Known problems found while mining and writing lessons:
 
@@ -293,6 +314,19 @@ GitHub issue links and the current work queue are in `docs/github-tracking.md`. 
 relevant issue as well as this handoff when starting or finishing work.
 
 Give one agent one item. Each prompt stands alone with this file.
+
+### Resume after the quota handoff
+
+> Check live weekly usage first and preserve the owner's minimum 16% reserve. Inspect
+> `data/cache/asr-continuation/state.json`, actual PID/start identities, ASR lock and status
+> in the original checkout before any manual run. Keep every completed output. The watcher
+> launches the refreshed queue once after the original process ends; inspect failures/skips
+> afterwards. One known snapshot failure is the Politico 2026-02-11 download ReadTimeout.
+> Stop mining before any recorrect. After new acquisition, render/stubs/link/stats/search and
+> rebuild the dashboard/README; validate and publish coherent snapshots. Then choose one
+> bounded task from #2–#12: remaining English lessons, primary audits, mining/evidence refresh
+> or synthesis. Update Progress, the relevant task prompt and GitHub issue. No new batch starts
+> while the quota handoff remains in force; no subagent commits or pushes.
 
 ### Repair selection
 
@@ -449,7 +483,7 @@ Give one agent one item. Each prompt stands alone with this file.
 <claude-mem-context>
 # Memory Context
 
-# [USA_Energy_Market] recent context, 2026-11-02 2:59am GMT+3
+# [USA_Energy_Market] recent context, 2026-11-02 3:35am GMT+3
 
 Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
 Format: ID TIME TYPE TITLE

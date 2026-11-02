@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-02-27'
 duration_min: 66
 episode_url: https://traffic.megaphone.fm/PSMI3109673637.mp3?updated=1772191819
+transcript: '[[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-02-27 · [Listen](https://traffic.megaphone.fm/PSMI3109673637.mp3?updated=1772191819)
+[[Open Circuit]] · 2026-02-27 · [Listen](https://traffic.megaphone.fm/PSMI3109673637.mp3?updated=1772191819) · [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)|Transcript]]
 
 When [[Donald Trump|President Trump]] kicked off an aggressive trade war, a lot of people predicted economic doom. But it didn’t happen.
 

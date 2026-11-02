@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-02-06'
 duration_min: 71
 episode_url: https://traffic.megaphone.fm/PSMI9511334613.mp3?updated=1770329858
+transcript: '[[Open Circuit 2026-02-06 Is this geothermal’s breakout moment (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-02-06 · [Listen](https://traffic.megaphone.fm/PSMI9511334613.mp3?updated=1770329858)
+[[Open Circuit]] · 2026-02-06 · [Listen](https://traffic.megaphone.fm/PSMI9511334613.mp3?updated=1770329858) · [[Open Circuit 2026-02-06 Is this geothermal’s breakout moment (Transcript)|Transcript]]
 
 2026 could be the year of the mega-IPO, with OpenAI, [[SpaceX]], and [[Anthropic]] all rumored to be eyeing public markets. But for energy nerds and hot-rock lovers, there’s another IPO to watch: [[Fervo Energy]].
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-02-26'
 duration_min: 49
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/629a37ea-2fce-48fd-8239-e6c7f135e99e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-02-26 How are energy supply chains changing as electricity demand surges A special (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-02-26 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/629a37ea-2fce-48fd-8239-e6c7f135e99e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-02-26 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/629a37ea-2fce-48fd-8239-e6c7f135e99e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-02-26 How are energy supply chains changing as electricity demand surges A special (Transcript)|Transcript]]
 
 [[American Council on Renewable Energy|ACORE]], the power and renewables industry group, is this week hosting its annual Policy Forum in Washinton DC. It’s an event where industry leaders and experts discuss how the changing landscape of US energy policy is shaping infrastructure investment, the growth of electricity supply, and the affordability of power.
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-02-13'
 duration_min: 47
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-02-13 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-02-13 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)|Transcript]]
 
 On this week’s episode of Shift Key, Rob and Jesse announce some news about the show — and also debrief on how the Northeastern U.S. power grid performed during the past few weeks of unusually intense winter weather. They discuss why wintertime electricity demand is especially important to manage, whether it’s bad that New England got a whopping 40% of its electricity from oil, and how the region’s new transmission line to Quebec performed during the freeze. They also chat about how zero-carbon electricity could help manage grid stress.
 

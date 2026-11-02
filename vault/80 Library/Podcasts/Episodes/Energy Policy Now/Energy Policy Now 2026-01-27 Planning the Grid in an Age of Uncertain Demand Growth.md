@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-01-27'
 duration_min: 41
 episode_url: https://omny.fm/shows/energy-policy-now/planning-the-grid-in-an-age-of-uncertain-demand-growth
+transcript: '[[Energy Policy Now 2026-01-27 Planning the Grid in an Age of Uncertain Demand Growth (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-01-27 · [Listen](https://omny.fm/shows/energy-policy-now/planning-the-grid-in-an-age-of-uncertain-demand-growth)
+[[Energy Policy Now]] · 2026-01-27 · [Listen](https://omny.fm/shows/energy-policy-now/planning-the-grid-in-an-age-of-uncertain-demand-growth) · [[Energy Policy Now 2026-01-27 Planning the Grid in an Age of Uncertain Demand Growth (Transcript)|Transcript]]
 
 AI data centers are driving rapid [[Load Growth|demand growth]], exposing the limits of traditional electricity forecasting and planning.
 

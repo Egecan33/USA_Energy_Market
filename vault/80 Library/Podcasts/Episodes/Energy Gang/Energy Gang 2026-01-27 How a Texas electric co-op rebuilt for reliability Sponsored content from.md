@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-01-27'
 duration_min: 45
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/67626d39-0605-4cab-a12f-ebc5ac875211.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-01-27 How a Texas electric co-op rebuilt for reliability Sponsored content from (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-01-27 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/67626d39-0605-4cab-a12f-ebc5ac875211.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-01-27 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/67626d39-0605-4cab-a12f-ebc5ac875211.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-01-27 How a Texas electric co-op rebuilt for reliability Sponsored content from (Transcript)|Transcript]]
 
 As Texas battles another bout of bitterly cold weather, Energy Gang looks at the lessons that one generation and transmission electric co-operative learned from [[Winter Storm Uri]] in 2021. The freeze and subsequent shock to energy prices showed providers how dangerous it can be to rely on the market alone.
 

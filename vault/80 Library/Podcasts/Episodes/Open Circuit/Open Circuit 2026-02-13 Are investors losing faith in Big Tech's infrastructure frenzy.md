@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-02-13'
 duration_min: 66
 episode_url: https://traffic.megaphone.fm/PSMI2487086360.mp3?updated=1770939021
+transcript: '[[Open Circuit 2026-02-13 Are investors losing faith in Big Tech''s infrastructure frenzy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-02-13 · [Listen](https://traffic.megaphone.fm/PSMI2487086360.mp3?updated=1770939021)
+[[Open Circuit]] · 2026-02-13 · [Listen](https://traffic.megaphone.fm/PSMI2487086360.mp3?updated=1770939021) · [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)|Transcript]]
 
 This year alone, the biggest tech companies plan to spend more than $600 billion on physical infrastructure — eclipsing the railroad boom, the interstate highway system, and the [[Apollo Global Management|Apollo]] space program.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-02-10'
 duration_min: 61
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d67f92de-0b64-4b08-a022-35915c79eeee.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-02-10 Energy storage steps up the growing role of batteries on the grid, and the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-02-10 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d67f92de-0b64-4b08-a022-35915c79eeee.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-02-10 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d67f92de-0b64-4b08-a022-35915c79eeee.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-02-10 Energy storage steps up the growing role of batteries on the grid, and the (Transcript)|Transcript]]
 
 It’s the hottest sector in the global energy industry right now, driven by rising power demand, the need to back up variable renewable generation, and escalating threats to [[Grid Resilience|grid resilience]]. It is of course, [[Battery Energy Storage System|battery storage]]. Host Ed Crooks and regular guest Amy Myers Jaffe speak with Julian Nebreda, CEO of energy storage systems company [[Fluence Energy|Fluence]], about why batteries are becoming essential grid infrastructure.
 

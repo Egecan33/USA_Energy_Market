@@ -37,7 +37,7 @@ Trade press selling market data to gas professionals, so it reflects the industr
 
 - Catalogued episodes: 100
 - Episode notes: 47
-- Transcripts: 16
+- Transcripts: 17
 - Mined episodes: 4
 
 ## Episodes

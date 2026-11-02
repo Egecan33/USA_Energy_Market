@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-02-25'
 duration_min: 57
 episode_url: https://shows.acast.com/shift-key/episodes/why-energy-still-isnt-holding-back-new-data-centers
+transcript: '[[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-02-25 · [Listen](https://shows.acast.com/shift-key/episodes/why-energy-still-isnt-holding-back-new-data-centers)
+[[Shift Key with Robinson Meyer]] · 2026-02-25 · [Listen](https://shows.acast.com/shift-key/episodes/why-energy-still-isnt-holding-back-new-data-centers) · [[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)|Transcript]]
 
 Just a handful of tech companies plan to spend nearly $700 billion combined this year investing in artificial intelligence — and much of that money will go to data centers and the energy used to keep them on. How is this boom transforming the American energy system, and what does it mean for clean energy?
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-02-27'
 duration_min: 36
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-02-27 The Peril of Talking About Electricity Affordability (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-02-27 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-02-27 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-02-27 The Peril of Talking About Electricity Affordability (Transcript)|Transcript]]
 
 As electricity affordability has risen in the public consciousness, so too has it gone up the priority list for climate groups — although many of their proposals are merely repackaged talking points from past political cycles. But are there risks of talking about affordability so much, and could it distract us from the real issues with the power system?
 

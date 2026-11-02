@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-02-20'
 duration_min: 42
 episode_url: https://traffic.megaphone.fm/PSMI5302824522.mp3?updated=1771529159
+transcript: '[[Open Circuit 2026-02-20 The Green Blueprint Sage Geosystems'' bet on underground energy storage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-02-20 · [Listen](https://traffic.megaphone.fm/PSMI5302824522.mp3?updated=1771529159)
+[[Open Circuit]] · 2026-02-20 · [Listen](https://traffic.megaphone.fm/PSMI5302824522.mp3?updated=1771529159) · [[Open Circuit 2026-02-20 The Green Blueprint Sage Geosystems' bet on underground energy storage (Transcript)|Transcript]]
 
 This week, we’re featuring an episode of The Green Blueprint.
 

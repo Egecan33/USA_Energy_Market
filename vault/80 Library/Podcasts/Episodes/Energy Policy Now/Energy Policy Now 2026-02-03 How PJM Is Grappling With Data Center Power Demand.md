@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-02-03'
 duration_min: 64
 episode_url: https://omny.fm/shows/energy-policy-now/inside-pjm-s-effort-to-deal-with-rapid-data-center-growth
+transcript: '[[Energy Policy Now 2026-02-03 How PJM Is Grappling With Data Center Power Demand (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-02-03 · [Listen](https://omny.fm/shows/energy-policy-now/inside-pjm-s-effort-to-deal-with-rapid-data-center-growth)
+[[Energy Policy Now]] · 2026-02-03 · [Listen](https://omny.fm/shows/energy-policy-now/inside-pjm-s-effort-to-deal-with-rapid-data-center-growth) · [[Energy Policy Now 2026-02-03 How PJM Is Grappling With Data Center Power Demand (Transcript)|Transcript]]
 
 The nation’s largest electric grid operator outlines its plan to manage rapid growth in [[Data Center|data center]] electricity demand.
 

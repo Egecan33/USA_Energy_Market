@@ -35,7 +35,7 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 
 - Catalogued episodes: 300
 - Episode notes: 133
-- Transcripts: 66
+- Transcripts: 74
 - Mined episodes: 5
 
 ## Episodes

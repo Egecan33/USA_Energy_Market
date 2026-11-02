@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2026-02-24'
 duration_min: 47
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/78aeb312-2b6d-4e22-b2d5-1665760ec225.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2026-02-24 Is hyperscaler demand finally giving CCS its moment (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2026-02-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/78aeb312-2b6d-4e22-b2d5-1665760ec225.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2026-02-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/78aeb312-2b6d-4e22-b2d5-1665760ec225.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-02-24 Is hyperscaler demand finally giving CCS its moment (Transcript)|Transcript]]
 
 [[Carbon Capture and Storage|Carbon capture and storage]] has long been framed as a clean technology that’s forever five years away. Bridget van Dorsten speaks with Tim Vail, CEO of ION Clean Energy, to explore why a surge in AI data-centre demand is reshaping the market for decarbonised gas – and how viable a solution it really is.
 

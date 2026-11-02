@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-02-09'
 duration_min: 37
 episode_url: https://traffic.megaphone.fm/POLL1110987889.mp3?updated=1770478637
+transcript: '[[POLITICO Energy 2026-02-09 Inside Energy Secretary Wright’s playbook for energy dominance (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-02-09 · [Listen](https://traffic.megaphone.fm/POLL1110987889.mp3?updated=1770478637)
+[[POLITICO Energy]] · 2026-02-09 · [Listen](https://traffic.megaphone.fm/POLL1110987889.mp3?updated=1770478637) · [[POLITICO Energy 2026-02-09 Inside Energy Secretary Wright’s playbook for energy dominance (Transcript)|Transcript]]
 
 Today, POLITICO Energy host James Bikales sits down for an extended interview with U.S. Energy Secretary [[Chris Wright]]. They discuss a wide range of topics, including his upcoming visit to Venezuela, [[Energy Affordability|energy affordability]], data centers, gas prices, nuclear power, the recent winter storms, Russia and more.
 

@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-01-29'
 duration_min: 77
 episode_url: https://traffic.megaphone.fm/PSMI6846879885.mp3?updated=1770329432
+transcript: '[[Open Circuit 2026-01-29 The politics of making electricity cheaper, from PJM reform to VPPs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-01-29 · [Listen](https://traffic.megaphone.fm/PSMI6846879885.mp3?updated=1770329432)
+[[Open Circuit]] · 2026-01-29 · [Listen](https://traffic.megaphone.fm/PSMI6846879885.mp3?updated=1770329432) · [[Open Circuit 2026-01-29 The politics of making electricity cheaper, from PJM reform to VPPs (Transcript)|Transcript]]
 
 Electricity affordability has become the defining energy issue of 2026. As policymakers scramble for solutions, two very different playbooks are taking shape.
 

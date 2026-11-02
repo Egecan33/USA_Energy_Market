@@ -47,7 +47,7 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 
 - Catalogued episodes: 357
 - Episode notes: 51
-- Transcripts: 13
+- Transcripts: 15
 - Mined episodes: 2
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-02-09'
 duration_min: 33
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-02-09 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-02-09 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)|Transcript]]
 
 Rob talks to Senator [[Martin Heinrich]] about whether Republicans and Democrats will reach a permitting reform deal this year. They chat about what Democrats would need to see in such a deal, how it could help transmission projects, and why such a deal will ultimately need to constrain [[Donald Trump|President Trump]] in some way.
 
