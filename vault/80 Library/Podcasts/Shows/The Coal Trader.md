@@ -41,7 +41,7 @@ Commodity media network whose hosts come from the trade.
 
 - Catalogued episodes: 26
 - Episode notes: 7
-- Transcripts: 0
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes

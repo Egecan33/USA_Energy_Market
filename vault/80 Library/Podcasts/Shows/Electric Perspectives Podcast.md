@@ -37,7 +37,7 @@ Trade group for investor-owned utilities, so it carries their view.
 
 - Catalogued episodes: 100
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

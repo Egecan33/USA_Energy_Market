@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-05-20'
 duration_min: 52
 episode_url: https://omny.fm/shows/energy-policy-now/consumers-on-the-sidelines-the-fight-over-the-grid-s-future
+transcript: '[[Energy Policy Now 2025-05-20 Consumers on the Sidelines The Fight Over the Grid’s Future (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-05-20 · [Listen](https://omny.fm/shows/energy-policy-now/consumers-on-the-sidelines-the-fight-over-the-grid-s-future)
+[[Energy Policy Now]] · 2025-05-20 · [Listen](https://omny.fm/shows/energy-policy-now/consumers-on-the-sidelines-the-fight-over-the-grid-s-future) · [[Energy Policy Now 2025-05-20 Consumers on the Sidelines The Fight Over the Grid’s Future (Transcript)|Transcript]]
 
 As electrical grid operators move to fast-track gas projects, consumer and environmental advocates raise red flags.
 

@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2026-08-18'
 duration_min: 54
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-23---Met-Coal-Rebound--High-Vol-Tightness--and-Global-Thermal-Tailwinds-e3nj0n3
+transcript: '[[The Coal Trader 2026-08-18 Episode 23 - Met Coal Rebound, High-Vol Tightness, and Global Thermal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The Coal Trader]] · 2026-08-18 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-23---Met-Coal-Rebound--High-Vol-Tightness--and-Global-Thermal-Tailwinds-e3nj0n3)
+[[The Coal Trader]] · 2026-08-18 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-23---Met-Coal-Rebound--High-Vol-Tightness--and-Global-Thermal-Tailwinds-e3nj0n3) · [[The Coal Trader 2026-08-18 Episode 23 - Met Coal Rebound, High-Vol Tightness, and Global Thermal (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

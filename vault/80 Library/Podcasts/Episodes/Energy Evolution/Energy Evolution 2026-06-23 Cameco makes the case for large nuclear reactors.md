@@ -5,13 +5,14 @@ show: Energy Evolution
 date: '2026-06-23'
 duration_min: 24
 episode_url: https://batterymetals.libsyn.com/cameco-makes-the-case-for-large-nuclear-reactors
+transcript: '[[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Evolution]] · 2026-06-23 · [Listen](https://batterymetals.libsyn.com/cameco-makes-the-case-for-large-nuclear-reactors)
+[[Energy Evolution]] · 2026-06-23 · [Listen](https://batterymetals.libsyn.com/cameco-makes-the-case-for-large-nuclear-reactors) · [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)|Transcript]]
 
 Much of the current discussion about nuclear power focuses on advanced technologies, from the potential for nuclear fusion to the development of various designs for small, modular reactors.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2024-08-20'
 duration_min: 61
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1733c979-9462-4636-8c29-155b87c50765.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2024-08-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1733c979-9462-4636-8c29-155b87c50765.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2024-08-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1733c979-9462-4636-8c29-155b87c50765.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)|Transcript]]
 
 The (shrewdly named) [[Inflation Reduction Act]] has been called the most significant climate legislation ever passed in the US. When it did pass, in 2022, the critical vote was cast by senator Joe Manchin from West Virginia. Now in office as an independent, he and Republican senator John Barrasso from Wyoming came together to put forward a bill which advanced out of the Senate committee stage earlier this month. It’s meant to clear away some of the regulatory and legal obstacles that delay and deter infrastructure projects, including renewable energy and power transmission lines. It’s faced criticism from environmental groups but support from the [[American Clean Power Association]] and the oil and gas industry.
 

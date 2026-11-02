@@ -5,13 +5,14 @@ show: Energy Capital Podcast
 date: '2024-01-25'
 duration_min: 13
 episode_url: https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent
+transcript: '[[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Capital Podcast]] · 2024-01-25 · [Listen](https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent)
+[[Energy Capital Podcast]] · 2024-01-25 · [Listen](https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent) · [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)|Transcript]]
 
 This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
 

@@ -5,13 +5,14 @@ show: Energy Evolution
 date: '2026-08-04'
 duration_min: 33
 episode_url: https://batterymetals.libsyn.com/grid-operator-pjm-juggles-reforms-as-power-auction-results-hit-price-cap-again
+transcript: '[[Energy Evolution 2026-08-04 Grid operator PJM juggles reforms as power auction results hit price cap (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Evolution]] · 2026-08-04 · [Listen](https://batterymetals.libsyn.com/grid-operator-pjm-juggles-reforms-as-power-auction-results-hit-price-cap-again)
+[[Energy Evolution]] · 2026-08-04 · [Listen](https://batterymetals.libsyn.com/grid-operator-pjm-juggles-reforms-as-power-auction-results-hit-price-cap-again) · [[Energy Evolution 2026-08-04 Grid operator PJM juggles reforms as power auction results hit price cap (Transcript)|Transcript]]
 
 On July 14, grid operator [[PJM Interconnection|PJM]] released the results of its latest [[Capacity Market|capacity market]] auction for the 2028-2029 [[Delivery Year|delivery year]]. Prices hit the federally approved cap of $325/megawatt-day, but the amount of procured capacity came up short of PJM's [[Reliability Requirement|reliability requirement]] by 6.8 gigawatts.
 

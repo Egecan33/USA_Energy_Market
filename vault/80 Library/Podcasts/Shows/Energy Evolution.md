@@ -44,7 +44,7 @@ Price reporter's editorial voice with policymaker and industry guests.
 
 - Catalogued episodes: 375
 - Episode notes: 15
-- Transcripts: 0
+- Transcripts: 9
 - Mined episodes: 0
 
 ## Episodes

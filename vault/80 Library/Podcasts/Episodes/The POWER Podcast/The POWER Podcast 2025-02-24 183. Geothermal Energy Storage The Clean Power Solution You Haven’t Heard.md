@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2025-02-24'
 duration_min: 23
 episode_url: https://soundcloud.com/user-755104578/183-geothermal-energy-storage-the-clean-power-solution-you-havent-heard-of
+transcript: '[[The POWER Podcast 2025-02-24 183. Geothermal Energy Storage The Clean Power Solution You Haven’t Heard (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2025-02-24 · [Listen](https://soundcloud.com/user-755104578/183-geothermal-energy-storage-the-clean-power-solution-you-havent-heard-of)
+[[The POWER Podcast]] · 2025-02-24 · [Listen](https://soundcloud.com/user-755104578/183-geothermal-energy-storage-the-clean-power-solution-you-havent-heard-of) · [[The POWER Podcast 2025-02-24 183. Geothermal Energy Storage The Clean Power Solution You Haven’t Heard (Transcript)|Transcript]]
 
 Geothermal energy has been utilized by humans for millennia. While the first-ever use may be a mystery, we do know the Romans tapped into it in the first century for hot baths at Aquae Sulis (modern-day Bath, England). Since then, many other people and cultures have found ways to use the Earth’s underground heat to their benefit.
 Geothermal resources were used for district heating in France as far back as 1332. In 1904, Larderello, Italy, was home to the world’s first experiment in geothermal electricity generation, when five lightbulbs were lit. By 1913, the first commercial geothermal power plant was built there, which expanded to power the local railway system and nearby villages.

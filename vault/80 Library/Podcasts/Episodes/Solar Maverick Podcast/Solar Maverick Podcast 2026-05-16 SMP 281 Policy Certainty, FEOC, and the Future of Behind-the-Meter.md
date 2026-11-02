@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-05-16'
 duration_min: 9
 episode_url: https://solarmaverick.podbean.com/e/smp-281-policy-certainty-feoc-and-the-future-of-behind-the-meter-solar/
+transcript: '[[Solar Maverick Podcast 2026-05-16 SMP 281 Policy Certainty, FEOC, and the Future of Behind-the-Meter (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Solar Maverick Podcast]] · 2026-05-16 · [Listen](https://solarmaverick.podbean.com/e/smp-281-policy-certainty-feoc-and-the-future-of-behind-the-meter-solar/)
+[[Solar Maverick Podcast]] · 2026-05-16 · [Listen](https://solarmaverick.podbean.com/e/smp-281-policy-certainty-feoc-and-the-future-of-behind-the-meter-solar/) · [[Solar Maverick Podcast 2026-05-16 SMP 281 Policy Certainty, FEOC, and the Future of Behind-the-Meter (Transcript)|Transcript]]
 
 The League Episode #49 – Show Notes
 

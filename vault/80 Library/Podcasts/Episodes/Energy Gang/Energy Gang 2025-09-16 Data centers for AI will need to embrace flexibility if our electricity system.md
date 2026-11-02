@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-09-16'
 duration_min: 51
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/205d24e1-1ef0-4704-ad7b-e4787c5ca848.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-09-16 Data centers for AI will need to embrace flexibility if our electricity system (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-09-16 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/205d24e1-1ef0-4704-ad7b-e4787c5ca848.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-09-16 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/205d24e1-1ef0-4704-ad7b-e4787c5ca848.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-09-16 Data centers for AI will need to embrace flexibility if our electricity system (Transcript)|Transcript]]
 
 AI is adding to US electricity consumption at a pace not seen in decades. That [[Load Growth|demand growth]] is creating new strains on the grid in many parts of the country. But what if AI could instead help keep the system running?
 

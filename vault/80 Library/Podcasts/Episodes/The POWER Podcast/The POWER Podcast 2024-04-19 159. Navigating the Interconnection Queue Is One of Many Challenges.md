@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-04-19'
 duration_min: 27
 episode_url: https://soundcloud.com/user-755104578/159-navigating-the-interconnection-queue-is-one-of-many-challenges-clean-energy-projects-face
+transcript: '[[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2024-04-19 · [Listen](https://soundcloud.com/user-755104578/159-navigating-the-interconnection-queue-is-one-of-many-challenges-clean-energy-projects-face)
+[[The POWER Podcast]] · 2024-04-19 · [Listen](https://soundcloud.com/user-755104578/159-navigating-the-interconnection-queue-is-one-of-many-challenges-clean-energy-projects-face) · [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)|Transcript]]
 
 There are several obstacles to overcome when building a clean-energy project, but perhaps the biggest is getting through the [[Generator Interconnection|generator interconnection]] queue (GIQ). Every [[Regional Transmission Organization|regional transmission organization]] (RTO) and [[Independent System Operator|independent system operator]] (ISO) in the U.S. has a significant backlog in its GIQ and processing [[Interconnection|interconnection]] requests can take years to complete. This has created a significant barrier to deploying renewable energy, as companies often face long wait times, and high costs for new transmission lines and other upgrades when the local grid is near or at capacity.
 Part of the problem is the complexity of the interconnection process, which involves multiple studies. The [[Midcontinent Independent System Operator]] (MISO) reports that historically about 70% of projects submitted to its queue ultimately withdraw, resulting in extensive rework and delays, as studies must be redone when projects withdraw.

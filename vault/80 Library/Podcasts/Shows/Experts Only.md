@@ -38,7 +38,7 @@ Run by a clean energy investor.
 
 - Catalogued episodes: 144
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

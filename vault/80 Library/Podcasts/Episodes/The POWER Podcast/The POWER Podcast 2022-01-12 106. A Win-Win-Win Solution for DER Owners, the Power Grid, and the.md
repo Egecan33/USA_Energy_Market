@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-01-12'
 duration_min: 22
 episode_url: https://soundcloud.com/user-755104578/106-a-win-win-win-solution-for-der-owners-the-power-grid-and-the-environment
+transcript: '[[The POWER Podcast 2022-01-12 106. A Win-Win-Win Solution for DER Owners, the Power Grid, and the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2022-01-12 · [Listen](https://soundcloud.com/user-755104578/106-a-win-win-win-solution-for-der-owners-the-power-grid-and-the-environment)
+[[The POWER Podcast]] · 2022-01-12 · [Listen](https://soundcloud.com/user-755104578/106-a-win-win-win-solution-for-der-owners-the-power-grid-and-the-environment) · [[The POWER Podcast 2022-01-12 106. A Win-Win-Win Solution for DER Owners, the Power Grid, and the (Transcript)|Transcript]]
 
 New distributed energy resources (DERs) are being added to the power grid every day. However, DERs don’t automatically provide owners with the greatest value possible. In many cases, that requires the help of an aggregator, that is, a company that specializes in managing DERs owned by a pool of clients and optimizing performance of the overall system based on real-time signals coming from the wholesale power markets.
 “Wholesale electricity markets need grid services from distributed energy resources. We connect those underutilized distributed energy resources—typically behind customer meters—to those wholesale power markets to orchestrate and monetize those resources to deliver reliable, cost-effective, and clean energy,” Gregg Dixon, co-founder and CEO of [[Voltus]], said as a guest on The POWER Podcast.

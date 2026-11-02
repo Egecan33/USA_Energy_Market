@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-11-19'
 duration_min: 79
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-11-19 How Clean Energy Could Prepare for an AI Bubble (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-11-19 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-11-19 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-11-19 How Clean Energy Could Prepare for an AI Bubble (Transcript)|Transcript]]
 
 The boom in artificial intelligence has become entangled with the clean energy industry over the past 18 months. Tech companies are willing to pay a lot for electricity — especially reliable zero-carbon electricity — and utilities and energy companies have been scrambling to keep up.
 

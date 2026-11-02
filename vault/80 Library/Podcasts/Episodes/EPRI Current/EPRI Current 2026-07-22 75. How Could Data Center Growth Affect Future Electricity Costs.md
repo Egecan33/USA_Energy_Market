@@ -5,13 +5,14 @@ show: EPRI Current
 date: '2026-07-22'
 duration_min: 30
 episode_url: https://epricurrent.podbean.com/e/75-how-could-data-center-growth-affect-future-electricity-costs/
+transcript: '[[EPRI Current 2026-07-22 75. How Could Data Center Growth Affect Future Electricity Costs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[EPRI Current]] · 2026-07-22 · [Listen](https://epricurrent.podbean.com/e/75-how-could-data-center-growth-affect-future-electricity-costs/)
+[[EPRI Current]] · 2026-07-22 · [Listen](https://epricurrent.podbean.com/e/75-how-could-data-center-growth-affect-future-electricity-costs/) · [[EPRI Current 2026-07-22 75. How Could Data Center Growth Affect Future Electricity Costs (Transcript)|Transcript]]
 
 This week on the [[Electric Power Research Institute|EPRI]] Current, we explore one of the energy sector’s most recently debated questions: Are data centers driving up electricity rates?
 

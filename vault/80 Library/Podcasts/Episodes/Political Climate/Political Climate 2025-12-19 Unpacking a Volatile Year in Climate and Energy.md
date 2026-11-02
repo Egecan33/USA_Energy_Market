@@ -5,13 +5,14 @@ show: Political Climate
 date: '2025-12-19'
 duration_min: 57
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI4757306538.mp3?updated=1766178563
+transcript: '[[Political Climate 2025-12-19 Unpacking a Volatile Year in Climate and Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2025-12-19 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI4757306538.mp3?updated=1766178563)
+[[Political Climate]] · 2025-12-19 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI4757306538.mp3?updated=1766178563) · [[Political Climate 2025-12-19 Unpacking a Volatile Year in Climate and Energy (Transcript)|Transcript]]
 
 2025 has been one of the most turbulent years on record for U.S. climate and energy policy.
 

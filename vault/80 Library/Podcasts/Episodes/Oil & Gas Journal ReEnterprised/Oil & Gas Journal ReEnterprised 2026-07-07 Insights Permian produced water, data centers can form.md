@@ -5,13 +5,14 @@ show: Oil & Gas Journal ReEnterprised
 date: '2026-07-07'
 duration_min: 27
 episode_url: https://oilandgasjournal.podbean.com/e/insights-permian-produced-water-datacenters-can-form-symbiotic-relationship/
+transcript: '[[Oil & Gas Journal ReEnterprised 2026-07-07 Insights Permian produced water, data centers can form (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil & Gas Journal ReEnterprised]] · 2026-07-07 · [Listen](https://oilandgasjournal.podbean.com/e/insights-permian-produced-water-datacenters-can-form-symbiotic-relationship/)
+[[Oil & Gas Journal ReEnterprised]] · 2026-07-07 · [Listen](https://oilandgasjournal.podbean.com/e/insights-permian-produced-water-datacenters-can-form-symbiotic-relationship/) · [[Oil & Gas Journal ReEnterprised 2026-07-07 Insights Permian produced water, data centers can form (Transcript)|Transcript]]
 
 The rapid expansion of AI data centers in West Texas is creating a major water demand challenge, prompting industry interest in treating and reusing the [[Permian Basin|Permian basin]]’s vast volumes of produced water as a potential cooling-water source.
 

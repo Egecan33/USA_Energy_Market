@@ -43,7 +43,7 @@ Pro-solar industry media.
 
 - Catalogued episodes: 989
 - Episode notes: 11
-- Transcripts: 0
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-11-11'
 duration_min: 46
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=7qhdppel4d
+transcript: '[[Transmission 2025-11-11 What’s driving America’s uneven battery energy storage boom (Modo Energy) 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2025-11-11 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=7qhdppel4d)
+[[Transmission]] · 2025-11-11 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=7qhdppel4d) · [[Transmission 2025-11-11 What’s driving America’s uneven battery energy storage boom (Modo Energy) 2 (Transcript)|Transcript]]
 
 Want the latest news, analysis, and price indices from power markets around the globe - delivered to your inbox, every week?
 

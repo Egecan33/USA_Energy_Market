@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-06-24'
 duration_min: 27
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5121c840-417e-4be3-993c-4de2f72e3dfd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-06-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5121c840-417e-4be3-993c-4de2f72e3dfd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-06-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5121c840-417e-4be3-993c-4de2f72e3dfd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)|Transcript]]
 
 Sponsored content from Shoals Technologies Group.
 

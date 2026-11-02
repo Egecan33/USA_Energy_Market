@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-08-20'
 duration_min: 67
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-08-20 This Is What It’s Like to Run a Power Grid (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-08-20 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-08-20 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-08-20 This Is What It’s Like to Run a Power Grid (Transcript)|Transcript]]
 
 So far on Shift Key Summer School we’ve covered how electricity gets made and how it gets sold. But none of that matters without the grid, which is how that electricity gets to you, the consumer. Who actually keeps the grid running? And what decisions did they make an hour ago, a day ago, a week ago, five years ago to make sure that it would still be running right this second?
 

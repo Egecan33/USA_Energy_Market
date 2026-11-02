@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2024-11-07'
 duration_min: 10
 episode_url: https://traffic.megaphone.fm/ASD3354881461.mp3?updated=1730943894
+transcript: '[[POLITICO Energy 2024-11-07 The fate of the Inflation Reduction Act now looks uncertain (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2024-11-07 · [Listen](https://traffic.megaphone.fm/ASD3354881461.mp3?updated=1730943894)
+[[POLITICO Energy]] · 2024-11-07 · [Listen](https://traffic.megaphone.fm/ASD3354881461.mp3?updated=1730943894) · [[POLITICO Energy 2024-11-07 The fate of the Inflation Reduction Act now looks uncertain (Transcript)|Transcript]]
 
 [[Donald Trump]] is returning to the White House with a Republican Senate, creating an opportunity for the president-elect and his GOP allies on the Hill to gut parts of the [[Inflation Reduction Act]], Democrats’ signature climate law. POLITICO’s Kelsey Tamborrino and Josh Siegel discuss what a second Trump presidency means for the hundreds of billions of dollars in clean energy funding. Plus, [[Federal Energy Regulatory Commission|FERC]] on Tuesday signed off on the [[PJM Interconnection]]’s proposal to end [[Capacity Market|capacity market]] payments for energy efficiency.
 

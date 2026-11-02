@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-09-28'
 duration_min: 29
 episode_url: https://soundcloud.com/user-755104578/121-four-important-ways-aero-derivative-gas-turbines-are-being-utilized-in-power-systems
+transcript: '[[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2022-09-28 · [Listen](https://soundcloud.com/user-755104578/121-four-important-ways-aero-derivative-gas-turbines-are-being-utilized-in-power-systems)
+[[The POWER Podcast]] · 2022-09-28 · [Listen](https://soundcloud.com/user-755104578/121-four-important-ways-aero-derivative-gas-turbines-are-being-utilized-in-power-systems) · [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)|Transcript]]
 
 Aero-derivative gas turbines are widely used in the power industry. As the name implies, aero-derivative gas turbines evolved from innovations to proven technologies used in airplane jet engines. These gas turbines provide anywhere from 30 MW to 140 MW of efficient, reliable power, and deliver operational savings to energy providers worldwide.
 According to Harsh Shah, vice president of sales and business development with [[Mitsubishi Heavy Industries|Mitsubishi Power]] Aero, there are four key areas where aero-derivative gas turbines are used. “The first is what we would call a traditional peaking application,” he said as a guest on The POWER Podcast. This is important when demand exceeds supply during certain periods of the day. “You basically want an asset that can cover the extra demand,” he said.

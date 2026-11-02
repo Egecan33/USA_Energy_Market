@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2021-12-02'
 duration_min: 28
 episode_url: https://soundcloud.com/user-755104578/103-rooftop-solar-and-energy-storage-are-not-republican-or-democrat-theyre-american
+transcript: '[[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2021-12-02 · [Listen](https://soundcloud.com/user-755104578/103-rooftop-solar-and-energy-storage-are-not-republican-or-democrat-theyre-american)
+[[The POWER Podcast]] · 2021-12-02 · [Listen](https://soundcloud.com/user-755104578/103-rooftop-solar-and-energy-storage-are-not-republican-or-democrat-theyre-american) · [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)|Transcript]]
 
 There is a common misperception that “green energy” appeals mostly to liberals. However, at least some of the facts don’t support that view. A case in point can be found in the [[Behind-the-Meter Solar|rooftop solar]] sector.
 “It’s not Republican or Democratic. It’s really American. It’s free enterprise,” Jayson Waller, founder and CEO of POWERHOME SOLAR, said as a guest on The POWER Podcast.

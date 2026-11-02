@@ -5,13 +5,14 @@ show: Energy Unplugged by Aurora
 date: '2026-03-17'
 duration_min: 43
 episode_url: https://aercommercial.podbean.com/e/julia-julia-jack-edit-v1/
+transcript: '[[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Unplugged by Aurora]] · 2026-03-17 · [Listen](https://aercommercial.podbean.com/e/julia-julia-jack-edit-v1/)
+[[Energy Unplugged by Aurora]] · 2026-03-17 · [Listen](https://aercommercial.podbean.com/e/julia-julia-jack-edit-v1/) · [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)|Transcript]]
 
 This week on Energy Unplugged, [[Julia Hoos]], Aurora’s Head of USA East, is joined by Lizzie Bonahoom, Senior Associate - North America Tech & Policy, and Jack Graham, Senior Associate - [[PJM Interconnection|PJM]] Research at Aurora. Together, they explore the challenges of supplying data centers with power in the U.S., and how surging AI demand, [[Interconnection|interconnection]] constraints, and market dynamics are reshaping the electricity system.
 

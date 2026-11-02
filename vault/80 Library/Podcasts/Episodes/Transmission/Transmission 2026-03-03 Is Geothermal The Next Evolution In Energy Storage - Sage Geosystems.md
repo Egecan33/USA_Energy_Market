@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-03-03'
 duration_min: 43
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=9rnemj60l9
+transcript: '[[Transmission 2026-03-03 Is Geothermal The Next Evolution In Energy Storage - Sage Geosystems (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2026-03-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=9rnemj60l9)
+[[Transmission]] · 2026-03-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=9rnemj60l9) · [[Transmission 2026-03-03 Is Geothermal The Next Evolution In Energy Storage - Sage Geosystems (Transcript)|Transcript]]
 
 The energy grid needs reliable, carbon-free power [[Around-the-Clock Strip|around the clock]] and geothermal might be the most underestimated solution on the table. A century of oil and gas expertise is now being repurposed to unlock heat sitting beneath our feet almost anywhere on Earth, and in doing so, it's also unlocking a new form of [[Long-Duration Energy Storage|long-duration energy storage]] that requires no mountain, no reservoir, and no battery chemistry.
 

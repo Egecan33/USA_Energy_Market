@@ -5,13 +5,14 @@ show: Volts
 date: '2021-08-04'
 duration_min: 12
 episode_url: https://www.volts.wtf/p/theres-real-long-duration-energy
+transcript: '[[Volts 2021-08-04 There''s real long-duration energy storage now. Can it find a market (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Volts]] · 2021-08-04 · [Listen](https://www.volts.wtf/p/theres-real-long-duration-energy)
+[[Volts]] · 2021-08-04 · [Listen](https://www.volts.wtf/p/theres-real-long-duration-energy) · [[Volts 2021-08-04 There's real long-duration energy storage now. Can it find a market (Transcript)|Transcript]]
 
 (If you prefer listening to reading, just click Play above.)
 

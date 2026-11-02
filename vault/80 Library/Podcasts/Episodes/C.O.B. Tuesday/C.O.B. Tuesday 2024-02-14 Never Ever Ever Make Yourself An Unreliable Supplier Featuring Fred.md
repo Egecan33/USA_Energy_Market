@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-02-14'
 duration_min: 65
 episode_url: https://www.buzzsprout.com/1120160/episodes/14499713-never-ever-ever-make-yourself-an-unreliable-supplier-featuring-fred-hutchison-lng-allies.mp3
+transcript: '[[C.O.B. Tuesday 2024-02-14 Never Ever Ever Make Yourself An Unreliable Supplier Featuring Fred (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-02-14 · [Listen](https://www.buzzsprout.com/1120160/episodes/14499713-never-ever-ever-make-yourself-an-unreliable-supplier-featuring-fred-hutchison-lng-allies.mp3)
+[[C.O.B. Tuesday]] · 2024-02-14 · [Listen](https://www.buzzsprout.com/1120160/episodes/14499713-never-ever-ever-make-yourself-an-unreliable-supplier-featuring-fred-hutchison-lng-allies.mp3) · [[C.O.B. Tuesday 2024-02-14 Never Ever Ever Make Yourself An Unreliable Supplier Featuring Fred (Transcript)|Transcript]]
 
 Today we had the pleasure of hosting Fred Hutchison, President and CEO of [[Liquefied Natural Gas|LNG]] Allies, for a comprehensive discussion on an important and timely topic, LNG. Fred founded LNG Allies in 2014 and is a leading spokesman for the US LNG export industry with over four decades of experience in government and public relations. LNG Allies is an independent, non-profit association focused on advancing the interests of the US LNG industry and promoting the benefits of LNG exports. We were thrilled to visit with Fred.
 

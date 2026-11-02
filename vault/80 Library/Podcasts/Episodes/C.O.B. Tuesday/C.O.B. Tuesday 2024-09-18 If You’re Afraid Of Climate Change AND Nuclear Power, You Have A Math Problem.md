@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-09-18'
 duration_min: 68
 episode_url: https://www.buzzsprout.com/1120160/episodes/15770164-if-you-re-afraid-of-climate-change-and-nuclear-power-you-have-a-math-problem-with-roger-pielke-jr-the-honest-broker.mp3
+transcript: '[[C.O.B. Tuesday 2024-09-18 If You’re Afraid Of Climate Change AND Nuclear Power, You Have A Math Problem (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-09-18 · [Listen](https://www.buzzsprout.com/1120160/episodes/15770164-if-you-re-afraid-of-climate-change-and-nuclear-power-you-have-a-math-problem-with-roger-pielke-jr-the-honest-broker.mp3)
+[[C.O.B. Tuesday]] · 2024-09-18 · [Listen](https://www.buzzsprout.com/1120160/episodes/15770164-if-you-re-afraid-of-climate-change-and-nuclear-power-you-have-a-math-problem-with-roger-pielke-jr-the-honest-broker.mp3) · [[C.O.B. Tuesday 2024-09-18 If You’re Afraid Of Climate Change AND Nuclear Power, You Have A Math Problem (Transcript)|Transcript]]
 
 Today we were delighted to welcome back our good friend Roger Pielke Jr. for an engaging discussion on the evolving climate policy and energy landscape. Roger is the author of “The Honest Broker” on Substack which reaches 30,000+ subscribers across 153 countries. He is a Nonresident Senior Fellow at the American Enterprise Institute where he focuses on science and technology policy, the politicization of science, government science advice, and energy and climate. Since 2001, Roger has served as a professor in the Environmental Studies department at the University of Colorado Boulder and will retire from academia at the end of 2024. We last hosted Roger on COBT on September 29, 2023 (episode linked here) and were excited to get him back to hear his latest insights on how the world has changed in the past year, especially in the climate community.
 

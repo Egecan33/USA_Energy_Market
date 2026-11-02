@@ -35,7 +35,7 @@ Deal-news publisher whose guests are market participants.
 
 - Catalogued episodes: 218
 - Episode notes: 5
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

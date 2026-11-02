@@ -39,7 +39,7 @@ Short investor updates on energy infrastructure, oil and power demand.
 
 - Catalogued episodes: 516
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

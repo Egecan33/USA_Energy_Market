@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-12-12'
 duration_min: 32
 episode_url: https://soundcloud.com/user-755104578/177-how-nuclear-power-could-help-decarbonize-industrial-steam-needs
+transcript: '[[The POWER Podcast 2024-12-12 177. How Nuclear Power Could Help Decarbonize Industrial Steam Needs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2024-12-12 · [Listen](https://soundcloud.com/user-755104578/177-how-nuclear-power-could-help-decarbonize-industrial-steam-needs)
+[[The POWER Podcast]] · 2024-12-12 · [Listen](https://soundcloud.com/user-755104578/177-how-nuclear-power-could-help-decarbonize-industrial-steam-needs) · [[The POWER Podcast 2024-12-12 177. How Nuclear Power Could Help Decarbonize Industrial Steam Needs (Transcript)|Transcript]]
 
 Steam is used for a wide variety of critical processes across many industrial sectors. For example, pulp and paper facilities use steam to power paper machines, dry paper and wood products, and provide heat for chemical recovery processes. Steam is used by metal and mining companies, as well as in the food and beverage industry, petroleum refining, pharmaceutical manufacturing, textile production, and many other industrial processes.
 “About 20% of global carbon emissions come from the industrial heat sector, and virtually all of that industrial heat today is produced by burning hydrocarbons—coal and natural gas—and emitting carbon into the atmosphere,” Clay Sell, CEO of [[X-energy]], said as a guest on The POWER Podcast. “With our technology, we have the opportunity to replace hydrocarbons and use nuclear-generated carbon-free steam to dramatically decarbonize these so-called hard-to-decarbonize sectors.”

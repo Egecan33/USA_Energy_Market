@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2022-12-14'
 duration_min: 58
 episode_url: https://www.buzzsprout.com/1120160/episodes/11867968-the-bacon-of-the-grid-making-everything-else-a-little-bit-better-with-malcolm-woolf-national-hydropower-association.mp3
+transcript: '[[C.O.B. Tuesday 2022-12-14 The Bacon of The Grid... Making Everything Else A Little Bit Better With (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2022-12-14 · [Listen](https://www.buzzsprout.com/1120160/episodes/11867968-the-bacon-of-the-grid-making-everything-else-a-little-bit-better-with-malcolm-woolf-national-hydropower-association.mp3)
+[[C.O.B. Tuesday]] · 2022-12-14 · [Listen](https://www.buzzsprout.com/1120160/episodes/11867968-the-bacon-of-the-grid-making-everything-else-a-little-bit-better-with-malcolm-woolf-national-hydropower-association.mp3) · [[C.O.B. Tuesday 2022-12-14 The Bacon of The Grid... Making Everything Else A Little Bit Better With (Transcript)|Transcript]]
 
 We are so excited to share today's episode featuring Malcolm Woolf, President and CEO of the [[National Hydropower Association]] (NHA). The NHA represents over 300 member-companies including public and investor-owned utilities, independent power producers, developers, equipment and service providers, and other groups interested in advancing America's [[Conventional Hydropower|hydropower]] industry. Together, NHA members own and operate approximately 85% of the waterpower generating capacity in the US. We were thrilled to visit with Malcolm and hear more about the work he and his team are doing to advocate for hydropower.
 

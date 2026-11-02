@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-08-11'
 duration_min: 33
 episode_url: https://soundcloud.com/user-755104578/119-chris-cowland-worley
+transcript: '[[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2022-08-11 · [Listen](https://soundcloud.com/user-755104578/119-chris-cowland-worley)
+[[The POWER Podcast]] · 2022-08-11 · [Listen](https://soundcloud.com/user-755104578/119-chris-cowland-worley) · [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)|Transcript]]
 
 Lofty goals have been established in the U.S. for the [[Offshore Wind Power|offshore wind]] industry. The U.S. [[US Department of Energy|Department of Energy]], [[US Department of the Interior|Department of the Interior]], and [[US Department of Commerce|Department of Commerce]] announced a national goal in March 2021 to deploy 30 GW of offshore wind capacity by 2030. That would mark a significant increase from the 42 MW of offshore wind energy currently operating in the states.
 Meanwhile, the [[California Energy Commission]] (CEC) adopted a report yesterday establishing offshore wind goals. It seeks to develop 2 GW to 5 GW of offshore wind by 2030, and 25 GW by 2045. California has no offshore wind installed today. Other states also have individual goals.

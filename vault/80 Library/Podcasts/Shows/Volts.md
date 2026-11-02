@@ -48,7 +48,7 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 
 - Catalogued episodes: 463
 - Episode notes: 71
-- Transcripts: 65
+- Transcripts: 69
 - Mined episodes: 18
 
 ## Episodes

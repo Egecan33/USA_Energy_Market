@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-12-18'
 duration_min: 61
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b3d2eb14-c569-44b3-86c3-267c9ad89cb7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-12-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b3d2eb14-c569-44b3-86c3-267c9ad89cb7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-12-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b3d2eb14-c569-44b3-86c3-267c9ad89cb7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)|Transcript]]
 
 It’s the final Energy Gang of the year, and host Ed Crooks is joined by regulars Amy Myers Jaffe, Director of NYU’s Energy, Climate Justice and Sustainability Lab, Shanu Mathew, a portfolio investor and manager, and Melissa Lott, a systems engineer and energy analyst, to take stock of an exciting year for energy.
 

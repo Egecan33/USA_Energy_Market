@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2025-02-04'
 duration_min: 31
 episode_url: https://traffic.megaphone.fm/PSMI7790133429.mp3?updated=1738599858
+transcript: '[[Catalyst with Shayle Kann 2025-02-04 Are utilities ready to fully harness demand flexibility partner (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2025-02-04 · [Listen](https://traffic.megaphone.fm/PSMI7790133429.mp3?updated=1738599858)
+[[Catalyst with Shayle Kann]] · 2025-02-04 · [Listen](https://traffic.megaphone.fm/PSMI7790133429.mp3?updated=1738599858) · [[Catalyst with Shayle Kann 2025-02-04 Are utilities ready to fully harness demand flexibility partner (Transcript)|Transcript]]
 
 When it comes to decarbonization planning, utilities tend to focus heavily on the supply side. But they may be overlooking one of their most powerful tools for managing a cleaner grid — [[Load Flexibility|demand flexibility]].
 

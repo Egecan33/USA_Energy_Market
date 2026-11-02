@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-01-09'
 duration_min: 66
 episode_url: https://traffic.megaphone.fm/PSMI1122014056.mp3?updated=1768238161
+transcript: '[[Open Circuit 2026-01-09 Who controls power in the AI era (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-01-09 · [Listen](https://traffic.megaphone.fm/PSMI1122014056.mp3?updated=1768238161)
+[[Open Circuit]] · 2026-01-09 · [Listen](https://traffic.megaphone.fm/PSMI1122014056.mp3?updated=1768238161) · [[Open Circuit 2026-01-09 Who controls power in the AI era (Transcript)|Transcript]]
 
 This is an episode with a lot of firsts: the first show of the year, the first full show on video, and the first with our new co-host, Caroline Golin.
 

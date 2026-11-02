@@ -40,7 +40,7 @@ Tied to an executive search firm, so guests may be prospects or clients.
 
 - Catalogued episodes: 127
 - Episode notes: 7
-- Transcripts: 6
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes

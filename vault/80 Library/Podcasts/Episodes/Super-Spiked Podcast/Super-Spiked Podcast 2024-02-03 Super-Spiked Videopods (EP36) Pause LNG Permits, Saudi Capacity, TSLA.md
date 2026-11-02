@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2024-02-03'
 duration_min: 24
 episode_url: https://arjunmurti.substack.com/p/super-spiked-videopods-ep36-pause
+transcript: '[[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Super-Spiked Podcast]] · 2024-02-03 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep36-pause)
+[[Super-Spiked Podcast]] · 2024-02-03 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep36-pause) · [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)|Transcript]]
 
 WATCH the video on YouTube by clicking the RED button above.
 

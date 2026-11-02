@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-07-28'
 duration_min: 13
 episode_url: https://hubflow.podbean.com/e/lng-canada-is-exporting-%e2%80%93-so-why-are-canada-s-natural-gas-prices-weakening/
+transcript: '[[NGI''s Hub & Flow 2025-07-28 LNG Canada Is Exporting – So Why Are Canada’s Natural Gas Prices Weakening (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-07-28 · [Listen](https://hubflow.podbean.com/e/lng-canada-is-exporting-%e2%80%93-so-why-are-canada-s-natural-gas-prices-weakening/)
+[[NGI's Hub & Flow]] · 2025-07-28 · [Listen](https://hubflow.podbean.com/e/lng-canada-is-exporting-%e2%80%93-so-why-are-canada-s-natural-gas-prices-weakening/) · [[NGI's Hub & Flow 2025-07-28 LNG Canada Is Exporting – So Why Are Canada’s Natural Gas Prices Weakening (Transcript)|Transcript]]
 
 NGI’s [[Liquefied Natural Gas|LNG]] editors Jamison Cocklin and Jacob Dick examine the market implications of Canada’s entry into large-scale LNG exports, following [[Shell plc]]’s LNG Canada facility shipping its first cargo in June.
 

@@ -5,13 +5,14 @@ show: Occam Edge
 date: '2026-08-10'
 duration_min: 24
 episode_url: https://www.buzzsprout.com/2633191/episodes/19627042-ferc-fomo-the-fast-lane-won-t-instantly-power-your-data-center.mp3
+transcript: '[[Occam Edge 2026-08-10 FERC FOMO The Fast Lane Won''t Instantly Power Your Data Center (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Occam Edge]] · 2026-08-10 · [Listen](https://www.buzzsprout.com/2633191/episodes/19627042-ferc-fomo-the-fast-lane-won-t-instantly-power-your-data-center.mp3)
+[[Occam Edge]] · 2026-08-10 · [Listen](https://www.buzzsprout.com/2633191/episodes/19627042-ferc-fomo-the-fast-lane-won-t-instantly-power-your-data-center.mp3) · [[Occam Edge 2026-08-10 FERC FOMO The Fast Lane Won't Instantly Power Your Data Center (Transcript)|Transcript]]
 
 Episode Description: [[Federal Energy Regulatory Commission|FERC]] FOMO: The Fast Lane Won't Instantly Power Your [[Data Center]]
 

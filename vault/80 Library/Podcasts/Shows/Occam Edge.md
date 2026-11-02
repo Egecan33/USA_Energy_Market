@@ -36,7 +36,7 @@ Advisory-style brand with only nine episodes, so its slant is unproven.
 
 - Catalogued episodes: 9
 - Episode notes: 3
-- Transcripts: 1
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

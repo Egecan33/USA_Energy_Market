@@ -5,13 +5,14 @@ show: SunCast
 date: '2026-09-22'
 duration_min: 18
 episode_url: https://resourcelabs.co/suncast-episodes/969-could-data-centers-pay-for-your-rooftop-solar-barry-cinnamon
+transcript: '[[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[SunCast]] · 2026-09-22 · [Listen](https://resourcelabs.co/suncast-episodes/969-could-data-centers-pay-for-your-rooftop-solar-barry-cinnamon)
+[[SunCast]] · 2026-09-22 · [Listen](https://resourcelabs.co/suncast-episodes/969-could-data-centers-pay-for-your-rooftop-solar-barry-cinnamon) · [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)|Transcript]]
 
 Data centers need enormous amounts of power, and apparently they need it fast. What if some of the outrageous sums of money they’re willing to spend to get that power went directly toward putting solar and batteries on homes and businesses?
 

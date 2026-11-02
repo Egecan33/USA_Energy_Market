@@ -45,7 +45,7 @@ Trade media with an industry-friendly, sponsor-supported view.
 
 - Catalogued episodes: 273
 - Episode notes: 8
-- Transcripts: 3
+- Transcripts: 5
 - Mined episodes: 0
 
 ## Episodes

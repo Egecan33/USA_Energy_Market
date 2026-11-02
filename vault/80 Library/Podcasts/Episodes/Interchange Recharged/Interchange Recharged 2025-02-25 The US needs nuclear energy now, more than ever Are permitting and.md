@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-02-25'
 duration_min: 40
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/95ab7295-6b0e-4ec5-bef3-8fb01d09cefc.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-02-25 The US needs nuclear energy now, more than ever Are permitting and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-02-25 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/95ab7295-6b0e-4ec5-bef3-8fb01d09cefc.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-02-25 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/95ab7295-6b0e-4ec5-bef3-8fb01d09cefc.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-02-25 The US needs nuclear energy now, more than ever Are permitting and (Transcript)|Transcript]]
 
 Former President Biden's final days in office involved signing an US$840 million energy contract with [[Constellation Energy|Constellation]] - a statement of intent for the US’s largest nuclear supplier. Since then, what’s changed with nuclear policy?
 

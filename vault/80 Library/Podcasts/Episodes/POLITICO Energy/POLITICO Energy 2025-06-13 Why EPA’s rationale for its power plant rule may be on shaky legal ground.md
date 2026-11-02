@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2025-06-13'
 duration_min: 13
 episode_url: https://traffic.megaphone.fm/POLL9558532368.mp3?updated=1749761951
+transcript: '[[POLITICO Energy 2025-06-13 Why EPA’s rationale for its power plant rule may be on shaky legal ground (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2025-06-13 · [Listen](https://traffic.megaphone.fm/POLL9558532368.mp3?updated=1749761951)
+[[POLITICO Energy]] · 2025-06-13 · [Listen](https://traffic.megaphone.fm/POLL9558532368.mp3?updated=1749761951) · [[POLITICO Energy 2025-06-13 Why EPA’s rationale for its power plant rule may be on shaky legal ground (Transcript)|Transcript]]
 
 The Trump administration’s proposed rule effectively frees power plants from climate [[Frequency Regulation|regulation]] of any kind and will almost certainly invite legal challenges. POLITICO’s Alex Guillén breaks down how [[Environmental Protection Agency|EPA]] is justifying this rule, the pushback from critics, and how an eventual legal fight could help determine whether the federal government can regulate climate pollution from any sector. Plus, President [[Donald Trump]] on Thursday moved to eliminate California’s nation-leading vehicle emissions standards.
 

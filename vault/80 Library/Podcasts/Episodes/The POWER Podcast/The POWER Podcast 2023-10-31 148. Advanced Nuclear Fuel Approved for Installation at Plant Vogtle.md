@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-10-31'
 duration_min: 16
 episode_url: https://soundcloud.com/user-755104578/148-advanced-nuclear-fuel-approved-for-installation-at-plant-vogtle
+transcript: '[[The POWER Podcast 2023-10-31 148. Advanced Nuclear Fuel Approved for Installation at Plant Vogtle (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2023-10-31 · [Listen](https://soundcloud.com/user-755104578/148-advanced-nuclear-fuel-approved-for-installation-at-plant-vogtle)
+[[The POWER Podcast]] · 2023-10-31 · [Listen](https://soundcloud.com/user-755104578/148-advanced-nuclear-fuel-approved-for-installation-at-plant-vogtle) · [[The POWER Podcast 2023-10-31 148. Advanced Nuclear Fuel Approved for Installation at Plant Vogtle (Transcript)|Transcript]]
 
 Southern Nuclear, [[Southern Company]]’s nuclear power plant operations business, announced in late September that it had received “first-of-a-kind approval” from the [[Nuclear Regulatory Commission]] (NRC) to use advanced fuel—accident tolerant fuel (ATF)—exceeding 5% [[Uranium Enrichment|enrichment]] of uranium-235 (U-235) in Plant Vogtle Unit 2. The fuel is expected to be loaded in 2025 and will have enrichments up to 6 weight % U-235. The company said this milestone “underscores the industry’s effort to optimize fuel, enabling increased fuel efficiency and long-term affordability for nuclear power plants.”
 “5 weight % was deeply ingrained in all of our regulatory basis, licensing basis for shipment containers, licensing basis for the operation of the plants—it was somewhat of a line drawn in the sand,” Johnathan Chavers, Southern Nuclear’s director of Nuclear Fuels and Analysis, explained as a guest on The POWER Podcast. “Testing of the increased enrichment component has been a licensing and regulatory exercise to see how we would move forward with existing licensing infrastructure to install weight percents above that legacy 5 weight %,” Chavers told POWER.

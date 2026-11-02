@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-01-06'
 duration_min: 54
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f5709910-265f-4fd7-8861-2072c41fac11.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-01-06 Electric vehicles create problems for the grid. Could they also help solve them (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-01-06 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f5709910-265f-4fd7-8861-2072c41fac11.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-01-06 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f5709910-265f-4fd7-8861-2072c41fac11.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-01-06 Electric vehicles create problems for the grid. Could they also help solve them (Transcript)|Transcript]]
 
 As we head into 2026, electricity grids aren’t just under strain; they are facing transformational change because of the shifts in the ways that we work, entertain ourselves, and get around. EVs are one of the fastest-growing new loads on the grid in many parts of the world, but are also one of the least well-understood. They can exhibit flexibility that’s mostly going unused today. Millions of EVs are already connected to the grid, and they’re being treated as a problem instead of a solution. So how could they be used to ease that strain on electricity grids? What would it look like if we could turn EVs into really useful distributed energy resources (DERs)?
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-12-23'
 duration_min: 45
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-12-23 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-12-23 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)|Transcript]]
 
 2025 has been a rough year for climate and energy news. But enough about that. Let’s start looking at 2026!
 

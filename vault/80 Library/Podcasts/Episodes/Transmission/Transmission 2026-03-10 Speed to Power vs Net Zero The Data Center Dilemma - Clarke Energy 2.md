@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-03-10'
 duration_min: 29
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=wjujntr1un
+transcript: '[[Transmission 2026-03-10 Speed to Power vs Net Zero The Data Center Dilemma - Clarke Energy 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2026-03-10 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=wjujntr1un)
+[[Transmission]] · 2026-03-10 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=wjujntr1un) · [[Transmission 2026-03-10 Speed to Power vs Net Zero The Data Center Dilemma - Clarke Energy 2 (Transcript)|Transcript]]
 
 The AI boom has created an energy problem no one quite planned for. Every new [[Data Center|data center]] needs power now - not in three years when the grid connection finally arrives. Developers are skipping the queue, installing [[Behind-the-Meter Generation|on-site generation]] at a scale that would have seemed extraordinary five years ago.
 

@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-11-04'
 duration_min: 47
 episode_url: https://omny.fm/shows/energy-policy-now/u-s-offshore-wind-at-an-impasse
+transcript: '[[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-11-04 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-offshore-wind-at-an-impasse)
+[[Energy Policy Now]] · 2025-11-04 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-offshore-wind-at-an-impasse) · [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)|Transcript]]
 
 What the U.S. [[Offshore Wind Power|offshore wind power]] crisis says about energy megaprojects, risk, and political resilience.
 

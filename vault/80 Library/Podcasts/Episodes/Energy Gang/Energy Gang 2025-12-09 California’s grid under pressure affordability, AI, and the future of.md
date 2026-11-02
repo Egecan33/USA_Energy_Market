@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-12-09'
 duration_min: 44
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5c85d709-f6b2-4ea6-96b0-765045334666.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-12-09 California’s grid under pressure affordability, AI, and the future of (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-12-09 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5c85d709-f6b2-4ea6-96b0-765045334666.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-12-09 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5c85d709-f6b2-4ea6-96b0-765045334666.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-12-09 California’s grid under pressure affordability, AI, and the future of (Transcript)|Transcript]]
 
 California is often described as the state where you can see the future of the US, and of the world. That has certainly been true in terms of some of the problems faced by the electricity grid. California has been grappling with the impact of wildfires and a big shift to renewable generation, and now faces the prospect of rising power demand from [[Electrification|electrification]] and data centers.
 

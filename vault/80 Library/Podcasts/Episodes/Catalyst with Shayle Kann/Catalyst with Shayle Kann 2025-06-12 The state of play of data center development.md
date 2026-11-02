@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2025-06-12'
 duration_min: 36
 episode_url: https://traffic.megaphone.fm/PSMI5249436938.mp3?updated=1750887847
+transcript: '[[Catalyst with Shayle Kann 2025-06-12 The state of play of data center development (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2025-06-12 · [Listen](https://traffic.megaphone.fm/PSMI5249436938.mp3?updated=1750887847)
+[[Catalyst with Shayle Kann]] · 2025-06-12 · [Listen](https://traffic.megaphone.fm/PSMI5249436938.mp3?updated=1750887847) · [[Catalyst with Shayle Kann 2025-06-12 The state of play of data center development (Transcript)|Transcript]]
 
 The future of the grid increasingly hinges on where and how data centers get built. To forecast the kind of power infrastructure we need to meet AI’s growing appetite, we first need to understand a laundry list of variables: [[Data Center|data center]] size, workload type, latency, reliability — even the variety of a data center’s coolant system.
 

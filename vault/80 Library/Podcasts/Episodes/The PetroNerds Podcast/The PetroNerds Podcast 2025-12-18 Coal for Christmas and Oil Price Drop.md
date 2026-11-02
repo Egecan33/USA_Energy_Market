@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2025-12-18'
 duration_min: 58
 episode_url: https://petronerds.com/coal-for-christmas-and-oil-price-drop/
+transcript: '[[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The PetroNerds Podcast]] · 2025-12-18 · [Listen](https://petronerds.com/coal-for-christmas-and-oil-price-drop/)
+[[The PetroNerds Podcast]] · 2025-12-18 · [Listen](https://petronerds.com/coal-for-christmas-and-oil-price-drop/) · [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)|Transcript]]
 
 Recorded December 16th, 2025
 

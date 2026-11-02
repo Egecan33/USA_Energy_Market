@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2025-12-12'
 duration_min: 28
 episode_url: https://globaloil.libsyn.com/sanctions-tariffs-and-shifting-trade-flows-a-look-at-global-oil-markets-in-2026
+transcript: '[[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Markets]] · 2025-12-12 · [Listen](https://globaloil.libsyn.com/sanctions-tariffs-and-shifting-trade-flows-a-look-at-global-oil-markets-in-2026)
+[[Oil Markets]] · 2025-12-12 · [Listen](https://globaloil.libsyn.com/sanctions-tariffs-and-shifting-trade-flows-a-look-at-global-oil-markets-in-2026) · [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)|Transcript]]
 
 Sweeping changes to crude and product flows following sanctions and tariffs, shipping disruptions and questions surrounding China's demand outlook—oil markets have seen it all in 2025. The year was also a mixed bag for oil investments across the globe amid accelerated push towards clean energy and rising EV usage, while some regions also unveiled concrete plans on refinery expansions.
 

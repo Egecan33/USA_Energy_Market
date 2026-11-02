@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2021-07-01'
 duration_min: 17
 episode_url: https://soundcloud.com/user-755104578/92-solar-power-helps-stabilize-electricity-prices-in-brazil
+transcript: '[[The POWER Podcast 2021-07-01 92. Solar Power Helps Stabilize Electricity Prices in Brazil (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2021-07-01 · [Listen](https://soundcloud.com/user-755104578/92-solar-power-helps-stabilize-electricity-prices-in-brazil)
+[[The POWER Podcast]] · 2021-07-01 · [Listen](https://soundcloud.com/user-755104578/92-solar-power-helps-stabilize-electricity-prices-in-brazil) · [[The POWER Podcast 2021-07-01 92. Solar Power Helps Stabilize Electricity Prices in Brazil (Transcript)|Transcript]]
 
 Brazil is blessed with a wealth of natural resources. It gets almost two-thirds of its electricity from [[Conventional Hydropower|hydropower]] facilities, and it also has enormous potential for wind, solar, and natural gas-fired power. Yet, the country is saddled with higher than average electricity prices compared to most developed nations. A study conducted by McKinsey & Company analysts found that Brazil’s electric power rates for captive industrial consumers were 65% higher than rates in the U.S. in 2019, and 35% greater than Canada’s, which has a similar reliance on hydropower.
 “The price of energy in Brazil only goes one way, and that’s up,” Lisarb Energy Chairman Jamie MacDonald-Murray said as a guest on The POWER Podcast. “It's driven by inflation, but largely, it’s also driven by the fact that the grid operators are having to reinvest in the infrastructure. They’re having to renew the grids. They’re having to add capacity and modernize the grid, and that cost they’re passing on to the consumer.”

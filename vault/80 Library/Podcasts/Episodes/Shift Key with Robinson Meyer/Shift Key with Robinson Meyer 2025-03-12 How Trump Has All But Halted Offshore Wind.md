@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-03-12'
 duration_min: 46
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-03-12 How Trump Has All But Halted Offshore Wind (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-03-12 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-03-12 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-03-12 How Trump Has All But Halted Offshore Wind (Transcript)|Transcript]]
 
 [[Donald Trump]]’s second term has now entered its second month. His administration is doing much to slow down renewables, and everything it can to slow down [[Offshore Wind Power|offshore wind]]. Jael Holzman is a senior reporter at [[Heatmap]] and the author of our newsletter, “The Fight,” about local battles over renewable permitting around the country.
 

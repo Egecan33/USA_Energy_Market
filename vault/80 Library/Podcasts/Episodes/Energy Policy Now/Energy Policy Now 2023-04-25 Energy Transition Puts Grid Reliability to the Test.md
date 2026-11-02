@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2023-04-25'
 duration_min: 69
 episode_url: https://omny.fm/shows/energy-policy-now/energy-transition-puts-grid-reliability-to-the-tes
+transcript: '[[Energy Policy Now 2023-04-25 Energy Transition Puts Grid Reliability to the Test (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2023-04-25 · [Listen](https://omny.fm/shows/energy-policy-now/energy-transition-puts-grid-reliability-to-the-tes)
+[[Energy Policy Now]] · 2023-04-25 · [Listen](https://omny.fm/shows/energy-policy-now/energy-transition-puts-grid-reliability-to-the-tes) · [[Energy Policy Now 2023-04-25 Energy Transition Puts Grid Reliability to the Test (Transcript)|Transcript]]
 
 PJM Interconnection is in a race to shore up electric grid reliability as the transition from fossil fuels to clean energy accelerates.
 ---

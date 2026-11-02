@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-09-10'
 duration_min: 67
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-09-10 Utility Regulation Really Sucks (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-09-10 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-09-10 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-09-10 Utility Regulation Really Sucks (Transcript)|Transcript]]
 
 Electricity is getting more expensive — and the culprit, in much of the country, is the poles and wires. Since the pandemic, utility spending on the “last mile” part of the power grid has surged, and it seems likely to get worse before it gets better.
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-11-05'
 duration_min: 81
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-11-05 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-11-05 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)|Transcript]]
 
 Data centers aren’t the only driver of rising power use. The inexorable shift to electric vehicles — which has been slowed, but not stopped, by [[Donald Trump]]’s policies — is also pushing up electricity use across the country. That puts a strain on the grid — but EVs could also be a strength.
 

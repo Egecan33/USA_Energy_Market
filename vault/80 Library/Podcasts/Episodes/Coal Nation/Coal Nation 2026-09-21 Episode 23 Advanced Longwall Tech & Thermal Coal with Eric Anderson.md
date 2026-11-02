@@ -5,13 +5,14 @@ show: Coal Nation
 date: '2026-09-21'
 duration_min: 24
 episode_url: https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-23-advanced-longwall-tech-thermal-coal-with-eric-anderson
+transcript: '[[Coal Nation 2026-09-21 Episode 23 Advanced Longwall Tech & Thermal Coal with Eric Anderson (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Coal Nation]] · 2026-09-21 · [Listen](https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-23-advanced-longwall-tech-thermal-coal-with-eric-anderson)
+[[Coal Nation]] · 2026-09-21 · [Listen](https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-23-advanced-longwall-tech-thermal-coal-with-eric-anderson) · [[Coal Nation 2026-09-21 Episode 23 Advanced Longwall Tech & Thermal Coal with Eric Anderson (Transcript)|Transcript]]
 
 Episode Overview:
 

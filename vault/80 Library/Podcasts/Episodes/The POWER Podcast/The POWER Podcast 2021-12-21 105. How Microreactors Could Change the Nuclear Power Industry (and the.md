@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2021-12-21'
 duration_min: 22
 episode_url: https://soundcloud.com/user-755104578/105-how-microreactors-could-change-the-nuclear-power-industry-and-the-world
+transcript: '[[The POWER Podcast 2021-12-21 105. How Microreactors Could Change the Nuclear Power Industry (and the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2021-12-21 · [Listen](https://soundcloud.com/user-755104578/105-how-microreactors-could-change-the-nuclear-power-industry-and-the-world)
+[[The POWER Podcast]] · 2021-12-21 · [Listen](https://soundcloud.com/user-755104578/105-how-microreactors-could-change-the-nuclear-power-industry-and-the-world) · [[The POWER Podcast 2021-12-21 105. How Microreactors Could Change the Nuclear Power Industry (and the (Transcript)|Transcript]]
 
 What is a [[Microreactor|microreactor]] and why would you want one? The definition could be debated, but nuclear reactors in the 1 MW to 20 MW range generally fit the bill, and there are countless possible applications for the technology.
 “This could be used for disaster relief. This could be used for mines, remote communities—on a 24/7 basis. It can be used for data centers, industrial plants—anyone that wants to be off the grid, even though maybe they’re on the grid now, but they want to be off the grid—so, military bases. The opportunities here are just endless,” David Durham, president of Energy Systems with [[Westinghouse Electric Company|Westinghouse]] Electric Co., said as a guest on The POWER Podcast.

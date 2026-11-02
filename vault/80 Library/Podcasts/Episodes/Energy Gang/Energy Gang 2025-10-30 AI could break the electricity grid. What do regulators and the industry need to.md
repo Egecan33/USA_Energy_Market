@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-10-30'
 duration_min: 60
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b5df5d9e-965a-4caa-8857-305ef8a56193.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-10-30 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b5df5d9e-965a-4caa-8857-305ef8a56193.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-10-30 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b5df5d9e-965a-4caa-8857-305ef8a56193.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)|Transcript]]
 
 What happens when the surge in electricity demand comes faster than we can build the infrastructure to support it? Live in front of an audience at the Council on Foreign Relations in New York, host Ed Crooks leads a conversation on the future of the US energy grid, skyrocketing load from data centers and [[Electrification|electrification]], and why politics keeps getting in the way of practical solutions.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-03-04'
 duration_min: 57
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a6b353e7-930e-4eb3-81a9-56a531d6000a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-03-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a6b353e7-930e-4eb3-81a9-56a531d6000a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-03-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a6b353e7-930e-4eb3-81a9-56a531d6000a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)|Transcript]]
 
 Charge when it’s cheap, when energy is abundant, and discharge when the energy is needed.
 

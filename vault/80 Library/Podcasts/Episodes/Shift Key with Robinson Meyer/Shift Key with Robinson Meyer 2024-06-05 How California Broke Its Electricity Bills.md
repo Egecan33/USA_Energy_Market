@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-06-05'
 duration_min: 78
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-06-05 How California Broke Its Electricity Bills (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-06-05 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-06-05 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-06-05 How California Broke Its Electricity Bills (Transcript)|Transcript]]
 
 [[Behind-the-Meter Solar|Rooftop solar]] is four times more expensive in America than it is in other countries. It’s also good for the climate. Should we even care about its high cost?
 

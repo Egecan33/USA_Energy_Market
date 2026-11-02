@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2023-11-21'
 duration_min: 37
 episode_url: https://omny.fm/shows/energy-policy-now/aligning-clean-energy-policy-with-grid-reliability
+transcript: '[[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2023-11-21 · [Listen](https://omny.fm/shows/energy-policy-now/aligning-clean-energy-policy-with-grid-reliability)
+[[Energy Policy Now]] · 2023-11-21 · [Listen](https://omny.fm/shows/energy-policy-now/aligning-clean-energy-policy-with-grid-reliability) · [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)|Transcript]]
 
 Recent electric grid emergencies highlight the need for better communication, and coordination, between energy policymakers and grid operators.
 ---

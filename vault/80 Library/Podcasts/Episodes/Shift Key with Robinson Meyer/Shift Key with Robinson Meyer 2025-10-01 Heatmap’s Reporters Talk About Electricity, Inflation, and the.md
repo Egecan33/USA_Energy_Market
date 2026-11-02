@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-10-01'
 duration_min: 61
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-10-01 Heatmap’s Reporters Talk About Electricity, Inflation, and the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-10-01 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-10-01 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-10-01 Heatmap’s Reporters Talk About Electricity, Inflation, and the (Transcript)|Transcript]]
 
 It’s been a busy few weeks for climate and energy. New York Climate Week brought hundreds of events — and thousands of people — to the city to discuss decarbonization and energy policy. The New Jersey governor’s race has raised the salience of electricity rates. And suddenly everyone is talking about [[Energy Affordability|energy affordability]].
 

@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-03-03'
 duration_min: 22
 episode_url: https://hubflow.podbean.com/e/mind-the-gap-widening-natural-gas-storage-deficits-create-urgent-summer-challenge/
+transcript: '[[NGI''s Hub & Flow 2025-03-03 Mind the Gap Widening Natural Gas Storage Deficits Create Urgent Summer (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-03-03 · [Listen](https://hubflow.podbean.com/e/mind-the-gap-widening-natural-gas-storage-deficits-create-urgent-summer-challenge/)
+[[NGI's Hub & Flow]] · 2025-03-03 · [Listen](https://hubflow.podbean.com/e/mind-the-gap-widening-natural-gas-storage-deficits-create-urgent-summer-challenge/) · [[NGI's Hub & Flow 2025-03-03 Mind the Gap Widening Natural Gas Storage Deficits Create Urgent Summer (Transcript)|Transcript]]
 
 After back-to-back warm winters, this year’s brutally cold showing has rapidly depleted Lower 48 natural gas inventories, flipping them from surplus to deficit and creating a challenging outlook for the upcoming [[Injection Season|injection season]].
 

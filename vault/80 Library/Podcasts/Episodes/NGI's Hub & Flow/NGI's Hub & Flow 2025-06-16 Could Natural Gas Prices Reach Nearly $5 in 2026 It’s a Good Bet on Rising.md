@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-06-16'
 duration_min: 21
 episode_url: https://hubflow.podbean.com/e/could-natural-gas-prices-reach-nearly-5-in-2026-it-s-a-good-bet-on-rising-lng-exports-domestic-consumption/
+transcript: '[[NGI''s Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-06-16 · [Listen](https://hubflow.podbean.com/e/could-natural-gas-prices-reach-nearly-5-in-2026-it-s-a-good-bet-on-rising-lng-exports-domestic-consumption/)
+[[NGI's Hub & Flow]] · 2025-06-16 · [Listen](https://hubflow.podbean.com/e/could-natural-gas-prices-reach-nearly-5-in-2026-it-s-a-good-bet-on-rising-lng-exports-domestic-consumption/) · [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)|Transcript]]
 
 NGI’s Patrick Rau, senior vice president of research and analysis, checks all the boxes in sharing his expertise about the outlook for U.S. natural gas in a sitdown with NGI’s Carolyn Davis, managing editor of news.
 

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-04-04'
 duration_min: 41
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/65dfa306-13fa-4f63-8379-e5de5ed84611.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-04-04 How can the power industry meet the challenge of rising demand In a special live (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-04-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/65dfa306-13fa-4f63-8379-e5de5ed84611.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-04-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/65dfa306-13fa-4f63-8379-e5de5ed84611.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-04-04 How can the power industry meet the challenge of rising demand In a special live (Transcript)|Transcript]]
 
 If [[Donald Trump|President Trump]]’s tariff strategy succeeds in sparking a revival in US manufacturing, one consequence will be surging demand for power. We are already seeing electricity demand starting to pick up after 15 years of stagnation, driven by new data centers for AI and a wave of factory-building for semiconductors and batteries that is already under way. How can the electricity industry increase capacity to meet that growing demand and provide the power that the country needs?
 

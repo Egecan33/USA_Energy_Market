@@ -5,13 +5,14 @@ show: Volts
 date: '2021-11-24'
 duration_min: 18
 episode_url: https://www.volts.wtf/p/the-long-term-promise-of-247-carbon
+transcript: '[[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Volts]] · 2021-11-24 · [Listen](https://www.volts.wtf/p/the-long-term-promise-of-247-carbon)
+[[Volts]] · 2021-11-24 · [Listen](https://www.volts.wtf/p/the-long-term-promise-of-247-carbon) · [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)|Transcript]]
 
 Over the course of the last few days … [checks calendar] … er, month, I’ve been digging into the new trend in voluntary climate action: procuring 24/7 carbon-free electricity (CFE), matching consumption with production every hour of every day.
 

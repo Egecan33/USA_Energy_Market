@@ -5,13 +5,14 @@ show: Oil & Gas Journal ReEnterprised
 date: '2025-11-11'
 duration_min: 25
 episode_url: https://oilandgasjournal.podbean.com/e/insights-what-s-next-for-permian-basin-electrification/
+transcript: '[[Oil & Gas Journal ReEnterprised 2025-11-11 Insights What’s next for Permian basin electrification (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil & Gas Journal ReEnterprised]] · 2025-11-11 · [Listen](https://oilandgasjournal.podbean.com/e/insights-what-s-next-for-permian-basin-electrification/)
+[[Oil & Gas Journal ReEnterprised]] · 2025-11-11 · [Listen](https://oilandgasjournal.podbean.com/e/insights-what-s-next-for-permian-basin-electrification/) · [[Oil & Gas Journal ReEnterprised 2025-11-11 Insights What’s next for Permian basin electrification (Transcript)|Transcript]]
 
 This Insights episode of the Oil & Gas Journal ReEnterprised podcast examines the rapidly growing power demands in the [[Permian Basin|Permian basin]] region and the implications for operators, utilities, and adjacent industries.
 

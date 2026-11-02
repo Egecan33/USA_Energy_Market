@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-07-21'
 duration_min: 21
 episode_url: https://soundcloud.com/user-755104578/118-community-choice-aggregation-provides-renewable-energy-at-reduced-costs
+transcript: '[[The POWER Podcast 2022-07-21 118. Community Choice Aggregation Provides Renewable Energy at Reduced (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2022-07-21 · [Listen](https://soundcloud.com/user-755104578/118-community-choice-aggregation-provides-renewable-energy-at-reduced-costs)
+[[The POWER Podcast]] · 2022-07-21 · [Listen](https://soundcloud.com/user-755104578/118-community-choice-aggregation-provides-renewable-energy-at-reduced-costs) · [[The POWER Podcast 2022-07-21 118. Community Choice Aggregation Provides Renewable Energy at Reduced (Transcript)|Transcript]]
 
 [[Community Choice Aggregation]] (CCA) programs have become quite prominent in communities across California, and have begun to spring up in other states including Illinois, Massachusetts, and Ohio. Through CCA, communities can purchase electricity on behalf of residents and businesses, in place of investor-owned utilities such as Pacific Gas & Electric ([[Pacific Gas and Electric|PG&E]]), [[San Diego Gas & Electric]], and [[Southern California Edison]].
 The [[California Community Choice Association]] claims local governments in more than 200 towns, cities, and counties across California have chosen to participate in CCA to “meet climate action goals, provide residents and businesses with more energy options, ensure local transparency and accountability, and drive economic development.” The association says there are currently 24 operational CCA programs in California serving more than 11 million customers, and it expects those numbers to continue growing.

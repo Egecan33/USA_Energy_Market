@@ -37,7 +37,7 @@ Branded show from GridX, a utility billing vendor.
 
 - Catalogued episodes: 87
 - Episode notes: 3
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

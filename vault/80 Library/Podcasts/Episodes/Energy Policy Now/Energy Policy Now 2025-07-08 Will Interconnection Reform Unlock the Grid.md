@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-07-08'
 duration_min: 50
 episode_url: https://omny.fm/shows/energy-policy-now/will-interconnection-reform-unlock-the-grid
+transcript: '[[Energy Policy Now 2025-07-08 Will Interconnection Reform Unlock the Grid (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-07-08 · [Listen](https://omny.fm/shows/energy-policy-now/will-interconnection-reform-unlock-the-grid)
+[[Energy Policy Now]] · 2025-07-08 · [Listen](https://omny.fm/shows/energy-policy-now/will-interconnection-reform-unlock-the-grid) · [[Energy Policy Now 2025-07-08 Will Interconnection Reform Unlock the Grid (Transcript)|Transcript]]
 
 Thousands of clean energy projects are waiting to connect to the grid. How many will make it through, and will it be soon enough to keep the grid reliable?
 

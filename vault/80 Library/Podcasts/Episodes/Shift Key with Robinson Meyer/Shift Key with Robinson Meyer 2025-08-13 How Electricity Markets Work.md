@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-08-13'
 duration_min: 67
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-08-13 How Electricity Markets Work (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-08-13 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-08-13 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-08-13 How Electricity Markets Work (Transcript)|Transcript]]
 
 Most electricity used in America today is sold on a wholesale power market. These markets are one of the most important institutions structuring the modern U.S. energy economy, but they’re also not very well understood, even in climate nerd circles. And after all: How would you even run a market for something that’s used at the second it’s created — and moves at the speed of light?
 

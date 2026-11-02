@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2021-10-01'
 duration_min: 9
 episode_url: https://politico-energy.simplecast.com/episodes/fercs-inaction-and-pjms-backtrack-UU0sJS_y
+transcript: '[[POLITICO Energy 2021-10-01 FERC’s inaction allows PJM to take action (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2021-10-01 · [Listen](https://politico-energy.simplecast.com/episodes/fercs-inaction-and-pjms-backtrack-UU0sJS_y)
+[[POLITICO Energy]] · 2021-10-01 · [Listen](https://politico-energy.simplecast.com/episodes/fercs-inaction-and-pjms-backtrack-UU0sJS_y) · [[POLITICO Energy 2021-10-01 FERC’s inaction allows PJM to take action (Transcript)|Transcript]]
 
 During the Trump administration, [[Federal Energy Regulatory Commission|FERC]] approved a widely unpopular rule that was seen as undermining state plans to promote renewable energy. But after several states in the [[PJM Interconnection]] threatened to abandon the market, the grid operator proposed a replacement plan adopted Wednesday by FERC due to a 2-2 tie at the commission. POLITICO’s Catherine Morehouse has more on why FERC deadlocked and the legal complications it created.
 

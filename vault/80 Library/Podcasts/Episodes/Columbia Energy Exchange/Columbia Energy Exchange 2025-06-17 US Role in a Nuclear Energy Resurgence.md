@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2025-06-17'
 duration_min: 58
 episode_url: https://columbiaenergyexchange.libsyn.com/the-us-nuclear-energy-resurgence
+transcript: '[[Columbia Energy Exchange 2025-06-17 US Role in a Nuclear Energy Resurgence (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2025-06-17 · [Listen](https://columbiaenergyexchange.libsyn.com/the-us-nuclear-energy-resurgence)
+[[Columbia Energy Exchange]] · 2025-06-17 · [Listen](https://columbiaenergyexchange.libsyn.com/the-us-nuclear-energy-resurgence) · [[Columbia Energy Exchange 2025-06-17 US Role in a Nuclear Energy Resurgence (Transcript)|Transcript]]
 
 Climate imperatives, national security, and the need for reliable, carbon-free, dispatchable power to meet rising electricity demand are all contributing to a resurgence in nuclear energy. The United States is taking a leading role in this industry's growth. Tech companies are signing major deals for nuclear energy to meet their growing energy needs. And [[Donald Trump|President Trump]] recently signed four executive orders aimed at dramatically increasing nuclear power generation — an issue with rare bipartisan support.
 

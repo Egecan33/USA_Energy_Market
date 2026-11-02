@@ -40,7 +40,7 @@ Trade group for co-ops, so it argues the co-op case.
 
 - Catalogued episodes: 99
 - Episode notes: 3
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-09-22'
 duration_min: 43
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/13638ea2-3274-4ced-9e68-83832bcc49cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-09-22 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/13638ea2-3274-4ced-9e68-83832bcc49cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-09-22 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/13638ea2-3274-4ced-9e68-83832bcc49cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)|Transcript]]
 
 As fossil fuel use and greenhouse gas emissions continue to rise, there is renewed interest in what can be done to capture carbon dioxide. Until now, most of the investment in [[Carbon Capture and Storage|carbon capture]] has gone into projects to take those emissions and store them underground forever. But what if we could make use of that captured carbon?
 

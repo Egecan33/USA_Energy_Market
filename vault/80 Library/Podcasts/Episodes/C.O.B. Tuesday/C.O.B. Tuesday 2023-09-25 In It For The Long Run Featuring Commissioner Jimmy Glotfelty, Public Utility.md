@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2023-09-25'
 duration_min: 47
 episode_url: https://www.buzzsprout.com/1120160/episodes/13641163-in-it-for-the-long-run-featuring-commissioner-jimmy-glotfelty-public-utility-commission-of-texas.mp3
+transcript: '[[C.O.B. Tuesday 2023-09-25 In It For The Long Run Featuring Commissioner Jimmy Glotfelty, Public Utility (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2023-09-25 · [Listen](https://www.buzzsprout.com/1120160/episodes/13641163-in-it-for-the-long-run-featuring-commissioner-jimmy-glotfelty-public-utility-commission-of-texas.mp3)
+[[C.O.B. Tuesday]] · 2023-09-25 · [Listen](https://www.buzzsprout.com/1120160/episodes/13641163-in-it-for-the-long-run-featuring-commissioner-jimmy-glotfelty-public-utility-commission-of-texas.mp3) · [[C.O.B. Tuesday 2023-09-25 In It For The Long Run Featuring Commissioner Jimmy Glotfelty, Public Utility (Transcript)|Transcript]]
 
 We are excited to share this Special Edition with you. We had the opportunity late last week to visit with Jimmy Glotfelty, Commissioner on the [[Public Utility Commission of Texas]] ([[Public Utility Commission|PUC]]). Jimmy was appointed as Commissioner by [[Greg Abbott|Governor Abbott]] in 2021 following an extensive career in the energy and power public and private sectors, including Founder of Clean Line Energy, Senior Policy Advisor to US Secretary of Energy Spencer Abraham, Energy Policy Director to then Texas Governor George W. Bush, Legislative Director for Congressman Sam Johnson, and Executive and Managerial roles at [[Calpine]] Corporation, ICF Consulting and Quanta Services. Jimmy was recently and additionally directed by the Governor (letter linked here) to lead a new Working Group focused on the future of nuclear energy in Texas. It was our honor not just to visit with Jimmy but to help him publicize the Working Group’s efforts in order to allow for anyone who has ideas or thoughts to aid in evaluating advanced nuclear energy to be able to share them with the Commissioner.
 

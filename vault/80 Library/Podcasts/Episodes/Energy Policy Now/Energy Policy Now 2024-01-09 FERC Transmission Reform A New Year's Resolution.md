@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2024-01-09'
 duration_min: 32
 episode_url: https://omny.fm/shows/energy-policy-now/u-s-electricity-regulator-readies-transmission-dev
+transcript: '[[Energy Policy Now 2024-01-09 FERC Transmission Reform A New Year''s Resolution (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2024-01-09 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-electricity-regulator-readies-transmission-dev)
+[[Energy Policy Now]] · 2024-01-09 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-electricity-regulator-readies-transmission-dev) · [[Energy Policy Now 2024-01-09 FERC Transmission Reform A New Year's Resolution (Transcript)|Transcript]]
 
 [[Ari Peskoe]], director of Harvard Law School’s Electricity Law Initiative, discusses [[Federal Energy Regulatory Commission|FERC]]’s pending reforms to the electric transmission development process in the U.S., and legal challenges they'll likely face.
 

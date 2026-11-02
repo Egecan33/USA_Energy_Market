@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-02-25'
 duration_min: 44
 episode_url: https://omny.fm/shows/energy-policy-now/the-midwests-big-bet-on-clean-electricity-transmis
+transcript: '[[Energy Policy Now 2025-02-25 The Midwest''s Big Bet on Clean Electricity Transmission (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-02-25 · [Listen](https://omny.fm/shows/energy-policy-now/the-midwests-big-bet-on-clean-electricity-transmis)
+[[Energy Policy Now]] · 2025-02-25 · [Listen](https://omny.fm/shows/energy-policy-now/the-midwests-big-bet-on-clean-electricity-transmis) · [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)|Transcript]]
 
 Aubrey Johnson, head of transmission planning for Midwest electrical grid operator [[Midcontinent Independent System Operator|MISO]], explains the $22 billion effort to expand and modernize the grid for clean energy and reliability.
 

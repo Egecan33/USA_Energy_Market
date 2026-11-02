@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2026-01-22'
 duration_min: 21
 episode_url: https://hubflow.podbean.com/e/insider-secrets-and-infrastructure-squeezes-jay-bhatty-on-striking-it-rich-in-natgas/
+transcript: '[[NGI''s Hub & Flow 2026-01-22 Insider Secrets and Infrastructure Squeezes Jay Bhatty on Striking it Rich (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2026-01-22 · [Listen](https://hubflow.podbean.com/e/insider-secrets-and-infrastructure-squeezes-jay-bhatty-on-striking-it-rich-in-natgas/)
+[[NGI's Hub & Flow]] · 2026-01-22 · [Listen](https://hubflow.podbean.com/e/insider-secrets-and-infrastructure-squeezes-jay-bhatty-on-striking-it-rich-in-natgas/) · [[NGI's Hub & Flow 2026-01-22 Insider Secrets and Infrastructure Squeezes Jay Bhatty on Striking it Rich (Transcript)|Transcript]]
 
 The natural gas market is evolving faster than the pipes can keep up, creating a high-stakes environment where infrastructure is king. Jay Bhatty, founder of NatGasHub.com and author of Nat Gas Million$: Insider Secrets To Striking It Rich, joins NGI’s Chris Lenton and senior editor Andrew Baker to pull back the curtain on the world of energy trading and the "unsung heroes" of gas scheduling. Bhatty breaks down how the disconnect between surging demand, driven by [[Liquefied Natural Gas|LNG]] exports and the [[Data Center|data center]] boom, as well as how limited pipeline capacity is creating massive opportunities for those who control [[Firm Transportation|firm transport]] and storage.
 

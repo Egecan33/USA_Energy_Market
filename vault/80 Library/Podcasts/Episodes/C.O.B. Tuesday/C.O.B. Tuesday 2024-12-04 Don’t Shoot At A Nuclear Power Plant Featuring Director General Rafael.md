@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-12-04'
 duration_min: 48
 episode_url: https://www.buzzsprout.com/1120160/episodes/16216800-don-t-shoot-at-a-nuclear-power-plant-featuring-director-general-rafael-grossi-international-atomic-energy-agency.mp3
+transcript: '[[C.O.B. Tuesday 2024-12-04 Don’t Shoot At A Nuclear Power Plant Featuring Director General Rafael (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-12-04 · [Listen](https://www.buzzsprout.com/1120160/episodes/16216800-don-t-shoot-at-a-nuclear-power-plant-featuring-director-general-rafael-grossi-international-atomic-energy-agency.mp3)
+[[C.O.B. Tuesday]] · 2024-12-04 · [Listen](https://www.buzzsprout.com/1120160/episodes/16216800-don-t-shoot-at-a-nuclear-power-plant-featuring-director-general-rafael-grossi-international-atomic-energy-agency.mp3) · [[C.O.B. Tuesday 2024-12-04 Don’t Shoot At A Nuclear Power Plant Featuring Director General Rafael (Transcript)|Transcript]]
 
 It was an honor today to welcome Dr. Rafael Grossi, Director General of the International Atomic Energy Agency (IAEA). Dr. Grossi is a distinguished diplomat with an esteemed career spanning 40 years in nuclear non-proliferation and disarmament. He has served as the IAEA’s Director General since December 2019 and was re-appointed for a second four-year term beginning in December 2023. Prior to his current role, Dr. Grossi served as Argentina’s Ambassador to Austria. Other career highlights include Argentine Representative to the IAEA, President of the Nuclear Suppliers Group, Assistant Director General for Policy and Chief of the Cabinet at the IAEA, and Chief of Cabinet at the Organization for the Prohibition of Chemical Weapons. He began his career as Argentine Representative to NATO. We were delighted to visit with Dr. Grossi.
 

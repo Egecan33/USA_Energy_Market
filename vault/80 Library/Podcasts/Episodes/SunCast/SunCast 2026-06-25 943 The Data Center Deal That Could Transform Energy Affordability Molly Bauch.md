@@ -5,13 +5,14 @@ show: SunCast
 date: '2026-06-25'
 duration_min: 24
 episode_url: https://resourcelabs.co/suncast-episodes/943-the-data-center-deal-that-could-transform-energy-affordability-molly-bauch
+transcript: '[[SunCast 2026-06-25 943 The Data Center Deal That Could Transform Energy Affordability Molly Bauch (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[SunCast]] · 2026-06-25 · [Listen](https://resourcelabs.co/suncast-episodes/943-the-data-center-deal-that-could-transform-energy-affordability-molly-bauch)
+[[SunCast]] · 2026-06-25 · [Listen](https://resourcelabs.co/suncast-episodes/943-the-data-center-deal-that-could-transform-energy-affordability-molly-bauch) · [[SunCast 2026-06-25 943 The Data Center Deal That Could Transform Energy Affordability Molly Bauch (Transcript)|Transcript]]
 
 Everyone agrees we need more distributed energy. The harder question is: who pays for it?
 

@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-03-06'
 duration_min: 63
 episode_url: https://www.buzzsprout.com/1120160/episodes/14635575-almost-no-one-understands-load-growth-featuring-jigar-shah-us-doe-loan-programs-office.mp3
+transcript: '[[C.O.B. Tuesday 2024-03-06 Almost No One Understands Load Growth Featuring Jigar Shah, US DOE Loan (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-03-06 · [Listen](https://www.buzzsprout.com/1120160/episodes/14635575-almost-no-one-understands-load-growth-featuring-jigar-shah-us-doe-loan-programs-office.mp3)
+[[C.O.B. Tuesday]] · 2024-03-06 · [Listen](https://www.buzzsprout.com/1120160/episodes/14635575-almost-no-one-understands-load-growth-featuring-jigar-shah-us-doe-loan-programs-office.mp3) · [[C.O.B. Tuesday 2024-03-06 Almost No One Understands Load Growth Featuring Jigar Shah, US DOE Loan (Transcript)|Transcript]]
 
 Today we had the pleasure of welcoming back [[Jigar Shah]], Director of the U.S. [[US Department of Energy|Department of Energy]] [[Office of Energy Dominance Financing|Loan Programs Office]] (LPO). Jigar joined the LPO in 2021 and is the former founder of SunEdison and former co-founder of Generate Capital. As you may know, the LPO is equipped with more than $400 billion in loans and loan guarantees to help deploy innovative clean energy, advanced transportation, and Tribal energy projects in the US that support a cleaner and stronger energy economy. With 205 active applications and an average of 2.1 new applications per week, they are busier than ever. We were thrilled to visit with Jigar for an insightful update on the LPO’s progress and preview of the LPO’s planned activities at CERAWeek.
 

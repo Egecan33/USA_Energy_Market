@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-03-28'
 duration_min: 19
 episode_url: https://hubflow.podbean.com/e/the-state-of-natural-gas-supplydemand-and-price-implications/
+transcript: '[[NGI''s Hub & Flow 2025-03-28 The State of Natural Gas Supply Demand and Price Implications (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-03-28 · [Listen](https://hubflow.podbean.com/e/the-state-of-natural-gas-supplydemand-and-price-implications/)
+[[NGI's Hub & Flow]] · 2025-03-28 · [Listen](https://hubflow.podbean.com/e/the-state-of-natural-gas-supplydemand-and-price-implications/) · [[NGI's Hub & Flow 2025-03-28 The State of Natural Gas Supply Demand and Price Implications (Transcript)|Transcript]]
 
 NGI’sKevin Dobbs, senior markets editor, and Patrick Rau, senior vice president of research and analysis, dig into the state of natural gas fundamentals and price implications.
 

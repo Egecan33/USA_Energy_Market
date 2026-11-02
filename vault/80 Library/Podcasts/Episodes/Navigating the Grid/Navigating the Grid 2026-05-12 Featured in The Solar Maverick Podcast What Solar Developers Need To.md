@@ -5,13 +5,14 @@ show: Navigating the Grid
 date: '2026-05-12'
 duration_min: 54
 episode_url: https://podcasters.spotify.com/pod/show/radian-generation/episodes/Featured-in-The-Solar-Maverick-Podcast-What-Solar-Developers-Need-To-Know-About-The-May-15-NERC-Compliance-Deadline-e3j88v7
+transcript: '[[Navigating the Grid 2026-05-12 Featured in The Solar Maverick Podcast What Solar Developers Need To (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Navigating the Grid]] · 2026-05-12 · [Listen](https://podcasters.spotify.com/pod/show/radian-generation/episodes/Featured-in-The-Solar-Maverick-Podcast-What-Solar-Developers-Need-To-Know-About-The-May-15-NERC-Compliance-Deadline-e3j88v7)
+[[Navigating the Grid]] · 2026-05-12 · [Listen](https://podcasters.spotify.com/pod/show/radian-generation/episodes/Featured-in-The-Solar-Maverick-Podcast-What-Solar-Developers-Need-To-Know-About-The-May-15-NERC-Compliance-Deadline-e3j88v7) · [[Navigating the Grid 2026-05-12 Featured in The Solar Maverick Podcast What Solar Developers Need To (Transcript)|Transcript]]
 
 This week, Kellie MacPherson joined the Solar Maverick Podcast with host Benoy Thanjan for a conversation on the growing importance of [[North American Electric Reliability Corporation|NERC]] compliance and cybersecurity across renewable energy assets.
 

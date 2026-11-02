@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-12-17'
 duration_min: 44
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-12-17 Say ‘Guten Tag!’ to This New Kind of Geothermal Tech (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-12-17 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-12-17 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-12-17 Say ‘Guten Tag!’ to This New Kind of Geothermal Tech (Transcript)|Transcript]]
 
 Over the past decade, the oil and gas industry has sharpened its drilling skills, extracting fossil fuels at greater depths — and with more precision — than ever before. What if there was a way to tap those advances to generate zero-carbon energy?
 

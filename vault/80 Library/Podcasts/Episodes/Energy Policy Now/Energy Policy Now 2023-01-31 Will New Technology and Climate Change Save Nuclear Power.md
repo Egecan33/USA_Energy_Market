@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2023-01-31'
 duration_min: 46
 episode_url: https://omny.fm/shows/energy-policy-now/will-new-technology-and-climate-change-save-nuclea
+transcript: '[[Energy Policy Now 2023-01-31 Will New Technology and Climate Change Save Nuclear Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2023-01-31 · [Listen](https://omny.fm/shows/energy-policy-now/will-new-technology-and-climate-change-save-nuclea)
+[[Energy Policy Now]] · 2023-01-31 · [Listen](https://omny.fm/shows/energy-policy-now/will-new-technology-and-climate-change-save-nuclea) · [[Energy Policy Now 2023-01-31 Will New Technology and Climate Change Save Nuclear Power (Transcript)|Transcript]]
 
 Daniel Poneman, former U.S. Deputy Energy Secretary and current CEO of Centrus Energy, explores resurgent interest in nuclear power a decade after Fukushima.
 ---

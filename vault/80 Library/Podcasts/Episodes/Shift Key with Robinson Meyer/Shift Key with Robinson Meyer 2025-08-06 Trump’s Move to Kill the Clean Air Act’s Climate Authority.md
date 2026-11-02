@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-08-06'
 duration_min: 69
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-08-06 Trump’s Move to Kill the Clean Air Act’s Climate Authority (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-08-06 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-08-06 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-08-06 Trump’s Move to Kill the Clean Air Act’s Climate Authority (Transcript)|Transcript]]
 
 The Trump administration has formally declared that carbon dioxide and other greenhouse gases are not dangerous pollutants. If the president gets his way, then the [[Environmental Protection Agency]] may soon surrender any ability to regulate heat-trapping pollution from cars and trucks, power plants, and factories — in ways that a future Democratic president potentially could not reverse.
 

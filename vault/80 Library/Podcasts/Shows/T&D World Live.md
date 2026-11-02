@@ -38,7 +38,7 @@ Trade magazine with some sponsored episodes.
 
 - Catalogued episodes: 51
 - Episode notes: 5
-- Transcripts: 0
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes

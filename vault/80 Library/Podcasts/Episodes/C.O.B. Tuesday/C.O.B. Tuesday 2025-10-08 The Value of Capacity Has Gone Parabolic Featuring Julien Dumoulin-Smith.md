@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2025-10-08'
 duration_min: 65
 episode_url: https://www.buzzsprout.com/1120160/episodes/17974343-the-value-of-capacity-has-gone-parabolic-featuring-julien-dumoulin-smith-jefferies.mp3
+transcript: '[[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2025-10-08 · [Listen](https://www.buzzsprout.com/1120160/episodes/17974343-the-value-of-capacity-has-gone-parabolic-featuring-julien-dumoulin-smith-jefferies.mp3)
+[[C.O.B. Tuesday]] · 2025-10-08 · [Listen](https://www.buzzsprout.com/1120160/episodes/17974343-the-value-of-capacity-has-gone-parabolic-featuring-julien-dumoulin-smith-jefferies.mp3) · [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)|Transcript]]
 
 Today we were thrilled to host Julien Dumoulin-Smith, Managing Director of U.S. Power, Utilities, and Clean Energy Research at [[Jefferies]]. Julien joined the firm in July 2024 after serving as a Senior Research Analyst at [[Bank of America]] Merrill Lynch and as an Executive Director at UBS. He holds an MBA and a B.S. in Applied Mathematics from Columbia University. Institutional Investor magazine has ranked Julien as a #1 double-ranked analyst in both Utilities and Alternative/Clean Energy, and he was inducted into the II Hall of Fame for his cumulative accomplishments. It was our pleasure to welcome Julien to our office and hear his thoughtful perspectives on the ever-evolving energy and power landscape.
 

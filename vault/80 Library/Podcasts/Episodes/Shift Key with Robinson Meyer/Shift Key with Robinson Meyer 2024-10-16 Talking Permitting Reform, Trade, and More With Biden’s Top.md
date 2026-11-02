@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-10-16'
 duration_min: 61
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-10-16 Talking Permitting Reform, Trade, and More With Biden’s Top (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-10-16 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-10-16 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-10-16 Talking Permitting Reform, Trade, and More With Biden’s Top (Transcript)|Transcript]]
 
 What’s next for the Biden administration — and for climate policy in the United States? Should Democrats negotiate with Republicans over permitting reform, even if it means making concessions to fossil fuel interests? And how should the country’s trade policy handle the problem of carbon pollution?
 

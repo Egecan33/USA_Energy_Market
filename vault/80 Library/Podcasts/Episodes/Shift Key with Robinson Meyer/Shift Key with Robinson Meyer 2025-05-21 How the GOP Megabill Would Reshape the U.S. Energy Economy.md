@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-05-21'
 duration_min: 68
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-05-21 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-05-21 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)|Transcript]]
 
 Republicans are preparing to tear up America’s clean energy tax credits as part of their budget reconciliation megabill. Hollowing out those policies will have sweeping implications for the country’s energy system — it could set back solar, nuclear, and geothermal development; bring less electricity supply onto the grid; and devastate the country’s fledgling electric vehicle supply chain.
 

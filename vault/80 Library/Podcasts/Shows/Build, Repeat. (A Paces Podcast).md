@@ -43,7 +43,7 @@ Run by Paces, which sells siting software; some episodes are climate startup pro
 
 - Catalogued episodes: 160
 - Episode notes: 5
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-01-16'
 duration_min: 70
 episode_url: https://traffic.megaphone.fm/PSMI9589857495.mp3?updated=1768859736
+transcript: '[[Open Circuit 2026-01-16 Meta''s nuclear deal explained What''s real vs hype (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-01-16 · [Listen](https://traffic.megaphone.fm/PSMI9589857495.mp3?updated=1768859736)
+[[Open Circuit]] · 2026-01-16 · [Listen](https://traffic.megaphone.fm/PSMI9589857495.mp3?updated=1768859736) · [[Open Circuit 2026-01-16 Meta's nuclear deal explained What's real vs hype (Transcript)|Transcript]]
 
 [[Meta Platforms|Meta]] just unveiled the biggest-ever corporate deal for nuclear power. It’s a sprawling set of contracts for both existing plants and next-generation reactors that totals 6.6 gigawatts.
 

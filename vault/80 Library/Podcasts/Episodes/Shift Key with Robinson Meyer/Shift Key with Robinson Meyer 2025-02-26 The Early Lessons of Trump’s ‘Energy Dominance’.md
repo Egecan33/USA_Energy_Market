@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-02-26'
 duration_min: 43
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-02-26 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-02-26 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)|Transcript]]
 
 Congress is still debating the fate of the [[Inflation Reduction Act]], but the Trump administration has already torn up energy and climate policies across the federal government. It’s time to step back and try to take stock. How much damage has the Trump administration already done to decarbonization? What’s most worrying? What was going to happen anyway? And what might still be saved?
 

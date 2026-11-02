@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2025-01-09'
 duration_min: 38
 episode_url: https://traffic.megaphone.fm/PSMI7205795716.mp3?updated=1736398457
+transcript: '[[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2025-01-09 · [Listen](https://traffic.megaphone.fm/PSMI7205795716.mp3?updated=1736398457)
+[[Catalyst with Shayle Kann]] · 2025-01-09 · [Listen](https://traffic.megaphone.fm/PSMI7205795716.mp3?updated=1736398457) · [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)|Transcript]]
 
 To meet AI-driven [[Load Growth|load growth]] utilities and big tech companies have been building — or reopening — big power plants. [[Southern Company|Georgia Power]], for example, is planning to expand its fleet of natural gas plants. And [[Microsoft]] signed a deal last September to re-open Pennsylvania's Three Mile Island nuclear plant
 

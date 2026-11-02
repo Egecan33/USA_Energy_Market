@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-04-30'
 duration_min: 39
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/780785bf-4ee6-45a5-a116-38ba011c50c2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-04-30 An energy podcast crossover Energy Gang and Interchange Recharged join (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-04-30 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/780785bf-4ee6-45a5-a116-38ba011c50c2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-04-30 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/780785bf-4ee6-45a5-a116-38ba011c50c2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-04-30 An energy podcast crossover Energy Gang and Interchange Recharged join (Transcript)|Transcript]]
 
 They called the film Avengers: Infinity War the most ambitious crossover event in history. We can’t quite make the same claim, but at [[Wood Mackenzie]]’s 2025 Solar and Energy Storage Summit, we did record a crossover episode. Sylvia Leyva Martinez, Wood Mackenz’s principal analyst for solar power and host of Interchange Recharged, is joined by Ed Crooks, host of Energy Gang, to discuss the future of energy, and of the electricity grid in particular.
 

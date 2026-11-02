@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-11-04'
 duration_min: 43
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=g3hv8jqdd3
+transcript: '[[Transmission 2025-11-04 From IRA to OBBBA Navigating US Energy Policy with Keith Martin (Norton Rose (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2025-11-04 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=g3hv8jqdd3)
+[[Transmission]] · 2025-11-04 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=g3hv8jqdd3) · [[Transmission 2025-11-04 From IRA to OBBBA Navigating US Energy Policy with Keith Martin (Norton Rose (Transcript)|Transcript]]
 
 Want the latest news, analysis, and price indices from power markets around the globe - delivered to your inbox, every week?
 

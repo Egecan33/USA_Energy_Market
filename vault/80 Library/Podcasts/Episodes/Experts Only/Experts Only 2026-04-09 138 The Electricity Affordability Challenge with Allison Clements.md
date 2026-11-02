@@ -5,13 +5,14 @@ show: Experts Only
 date: '2026-04-09'
 duration_min: 35
 episode_url: https://soundcloud.com/experts-only/138-the-electricity
+transcript: '[[Experts Only 2026-04-09 138 The Electricity Affordability Challenge with Allison Clements (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Experts Only]] · 2026-04-09 · [Listen](https://soundcloud.com/experts-only/138-the-electricity)
+[[Experts Only]] · 2026-04-09 · [Listen](https://soundcloud.com/experts-only/138-the-electricity) · [[Experts Only 2026-04-09 138 The Electricity Affordability Challenge with Allison Clements (Transcript)|Transcript]]
 
 How do we keep electricity affordable while meeting rising demand?
 

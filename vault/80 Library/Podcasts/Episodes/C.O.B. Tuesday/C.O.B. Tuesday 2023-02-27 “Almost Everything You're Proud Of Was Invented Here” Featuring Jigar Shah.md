@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2023-02-27'
 duration_min: 55
 episode_url: https://www.buzzsprout.com/1120160/episodes/12334529-almost-everything-you-re-proud-of-was-invented-here-featuring-jigar-shah-us-doe-loan-programs-office.mp3
+transcript: '[[C.O.B. Tuesday 2023-02-27 “Almost Everything You''re Proud Of Was Invented Here” Featuring Jigar Shah (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2023-02-27 · [Listen](https://www.buzzsprout.com/1120160/episodes/12334529-almost-everything-you-re-proud-of-was-invented-here-featuring-jigar-shah-us-doe-loan-programs-office.mp3)
+[[C.O.B. Tuesday]] · 2023-02-27 · [Listen](https://www.buzzsprout.com/1120160/episodes/12334529-almost-everything-you-re-proud-of-was-invented-here-featuring-jigar-shah-us-doe-loan-programs-office.mp3) · [[C.O.B. Tuesday 2023-02-27 “Almost Everything You're Proud Of Was Invented Here” Featuring Jigar Shah (Transcript)|Transcript]]
 
 We are excited to share with you this COBT Special Edition featuring our good friend [[Jigar Shah]], Director of the [[US Department of Energy]] [[Office of Energy Dominance Financing|Loan Programs Office]] (LPO). The LPO is the largest private debt fund in the energy space with more than $400 billion available for innovative clean energy projects. As you will hear, Jigar and his team of 250 professionals at the LPO have immensely valuable insights as to what’s really happening with early-stage companies and technologies across the energy spectrum. Jeff Tillery, Brett Rampal and I had the opportunity to visit with Jigar ahead of CERAWeek for a check-in and for a preview of DOE’s plans for the event. It is amazing how much has transpired since our last COBT discussion about six months ago.
 

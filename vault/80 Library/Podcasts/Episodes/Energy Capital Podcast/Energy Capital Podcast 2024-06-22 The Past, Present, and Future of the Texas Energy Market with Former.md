@@ -5,13 +5,14 @@ show: Energy Capital Podcast
 date: '2024-06-22'
 duration_min: 16
 episode_url: https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe
+transcript: '[[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Capital Podcast]] · 2024-06-22 · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe)
+[[Energy Capital Podcast]] · 2024-06-22 · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe) · [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
 
 This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
 

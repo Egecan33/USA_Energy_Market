@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-10-07'
 duration_min: 72
 episode_url: https://omny.fm/shows/energy-policy-now/union-leaders-push-clean-energy-jobs-agenda-in-pennsylvania
+transcript: '[[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-10-07 · [Listen](https://omny.fm/shows/energy-policy-now/union-leaders-push-clean-energy-jobs-agenda-in-pennsylvania)
+[[Energy Policy Now]] · 2025-10-07 · [Listen](https://omny.fm/shows/energy-policy-now/union-leaders-push-clean-energy-jobs-agenda-in-pennsylvania) · [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)|Transcript]]
 
 With federal funding being pulled back, leaders of Pennsylvania’s top labor unions push state policy to deliver clean energy jobs.
 

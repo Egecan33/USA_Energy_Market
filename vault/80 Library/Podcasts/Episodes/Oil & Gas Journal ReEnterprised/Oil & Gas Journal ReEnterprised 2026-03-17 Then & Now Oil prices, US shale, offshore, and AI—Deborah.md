@@ -5,13 +5,14 @@ show: Oil & Gas Journal ReEnterprised
 date: '2026-03-17'
 duration_min: 31
 episode_url: https://oilandgasjournal.podbean.com/e/then-now-oil-prices-us-shale-offshore-and-ai%e2%80%94deborah-byers-on-what-changed-since-2017/
+transcript: '[[Oil & Gas Journal ReEnterprised 2026-03-17 Then & Now Oil prices, US shale, offshore, and AI—Deborah (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil & Gas Journal ReEnterprised]] · 2026-03-17 · [Listen](https://oilandgasjournal.podbean.com/e/then-now-oil-prices-us-shale-offshore-and-ai%e2%80%94deborah-byers-on-what-changed-since-2017/)
+[[Oil & Gas Journal ReEnterprised]] · 2026-03-17 · [Listen](https://oilandgasjournal.podbean.com/e/then-now-oil-prices-us-shale-offshore-and-ai%e2%80%94deborah-byers-on-what-changed-since-2017/) · [[Oil & Gas Journal ReEnterprised 2026-03-17 Then & Now Oil prices, US shale, offshore, and AI—Deborah (Transcript)|Transcript]]
 
 In this Then & Now episode of the Oil & Gas Journal ReEnterprised podcast, Managing Editor and Content Strategist Mikaila Adams reconnects with Deborah Byers, nonresident fellow at Rice University’s Baker Institute Center for Energy Studies and former EY Americas industry leader, to revisit a set of questions first posed in 2017.
 

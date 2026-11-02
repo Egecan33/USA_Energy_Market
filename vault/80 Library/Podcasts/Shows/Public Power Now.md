@@ -37,7 +37,7 @@ updated: '2026-11-02'
 
 - Catalogued episodes: 298
 - Episode notes: 6
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: With Great Power
 date: '2026-05-12'
 duration_min: 25
 episode_url: https://with-great-power.simplecast.com/episodes/taming-explosive-load-growth-with-rate-design-waibO0Qq-ZmrePSr1
+transcript: '[[With Great Power 2026-05-12 Taming explosive load growth with rate design (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[With Great Power]] · 2026-05-12 · [Listen](https://with-great-power.simplecast.com/episodes/taming-explosive-load-growth-with-rate-design-waibO0Qq-ZmrePSr1)
+[[With Great Power]] · 2026-05-12 · [Listen](https://with-great-power.simplecast.com/episodes/taming-explosive-load-growth-with-rate-design-waibO0Qq-ZmrePSr1) · [[With Great Power 2026-05-12 Taming explosive load growth with rate design (Transcript)|Transcript]]
 
 Fifteen years ago, Scott Engstrom thought utilities were boring, bureaucratic organizations where people went for job security. But after co-founding GridX in 2010 during the [[Advanced Metering Infrastructure|smart meter]] era, he discovered an industry full of dedicated people tackling complex challenges.
 

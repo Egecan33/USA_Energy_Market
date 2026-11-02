@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-12-31'
 duration_min: 65
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-12-31 Shift Key Classic California’s Rooftop Solar Question (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-12-31 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-12-31 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-12-31 Shift Key Classic California’s Rooftop Solar Question (Transcript)|Transcript]]
 
 ​​Shift Key is off for the holidays, but we hope you’ll enjoy this classic episode.
 

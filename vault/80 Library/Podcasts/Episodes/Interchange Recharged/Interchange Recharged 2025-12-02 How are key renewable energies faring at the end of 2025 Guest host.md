@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-12-02'
 duration_min: 37
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/871d8f85-63f5-4e30-b767-821db1dd03d3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-12-02 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/871d8f85-63f5-4e30-b767-821db1dd03d3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-12-02 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/871d8f85-63f5-4e30-b767-821db1dd03d3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)|Transcript]]
 
 At the start of the year things were looking uncertain for nascent renewables like hydrogen and geothermal. With policy support from the previous US administration they had boomed with the IRA, then came July 2025 and the Trump administration’s One [[One Big Beautiful Bill Act|Big Beautiful Bill]], which tore up tax credits and removed incentives for those renewable technologies. As we approach the end of the year, has anything changed for the better? How are hydrogen, wind and geothermal looking as we prepare for 2026?
 

@@ -5,13 +5,14 @@ show: Coal Nation
 date: '2026-08-10'
 duration_min: 30
 episode_url: https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-20-grid-reliability-and-the-future-of-coal-with-james-danly
+transcript: '[[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Coal Nation]] · 2026-08-10 · [Listen](https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-20-grid-reliability-and-the-future-of-coal-with-james-danly)
+[[Coal Nation]] · 2026-08-10 · [Listen](https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-20-grid-reliability-and-the-future-of-coal-with-james-danly) · [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)|Transcript]]
 
 Episode Overview:
 

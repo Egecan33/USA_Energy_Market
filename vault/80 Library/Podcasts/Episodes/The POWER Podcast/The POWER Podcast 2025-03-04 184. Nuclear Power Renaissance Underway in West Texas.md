@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2025-03-04'
 duration_min: 35
 episode_url: https://soundcloud.com/user-755104578/184-nuclear-power-renaissance-underway-in-west-texas
+transcript: '[[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2025-03-04 · [Listen](https://soundcloud.com/user-755104578/184-nuclear-power-renaissance-underway-in-west-texas)
+[[The POWER Podcast]] · 2025-03-04 · [Listen](https://soundcloud.com/user-755104578/184-nuclear-power-renaissance-underway-in-west-texas) · [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)|Transcript]]
 
 When you think of innovative advancements in nuclear power technology, places like the Idaho National Laboratory and the Massachusetts Institute of Technology probably come to mind. But today, some very exciting nuclear power development work is being done in West Texas, specifically, at Abilene Christian University (ACU). That’s where Natura Resources is working to construct a molten salt–cooled, liquid-fueled reactor (MSR).
 “We are in the process of building, most likely, the country’s first advanced nuclear reactor,” Doug Robison, founder and CEO of Natura Resources, said as a guest on The POWER Podcast.

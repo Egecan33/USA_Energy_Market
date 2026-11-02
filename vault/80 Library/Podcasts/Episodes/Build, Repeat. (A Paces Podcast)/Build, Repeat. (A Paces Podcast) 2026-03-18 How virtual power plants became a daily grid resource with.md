@@ -5,13 +5,14 @@ show: Build, Repeat. (A Paces Podcast)
 date: '2026-03-18'
 duration_min: 32
 episode_url: https://www.buzzsprout.com/1146566/episodes/18802867-how-virtual-power-plants-became-a-daily-grid-resource-with-matt-plante.mp3
+transcript: '[[Build, Repeat. (A Paces Podcast) 2026-03-18 How virtual power plants became a daily grid resource with (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Build, Repeat. (A Paces Podcast)]] · 2026-03-18 · [Listen](https://www.buzzsprout.com/1146566/episodes/18802867-how-virtual-power-plants-became-a-daily-grid-resource-with-matt-plante.mp3)
+[[Build, Repeat. (A Paces Podcast)]] · 2026-03-18 · [Listen](https://www.buzzsprout.com/1146566/episodes/18802867-how-virtual-power-plants-became-a-daily-grid-resource-with-matt-plante.mp3) · [[Build, Repeat. (A Paces Podcast) 2026-03-18 How virtual power plants became a daily grid resource with (Transcript)|Transcript]]
 
 In this episode, James talks with Matt Plante, President of [[Voltus]], about what it actually takes to build a [[Virtual Power Plant|virtual power plant]] that grid operators call on every single day.
 

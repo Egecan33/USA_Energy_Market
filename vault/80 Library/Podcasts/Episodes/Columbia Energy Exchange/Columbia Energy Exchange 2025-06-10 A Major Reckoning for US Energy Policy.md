@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2025-06-10'
 duration_min: 43
 episode_url: https://columbiaenergyexchange.libsyn.com/a-major-reckoning-for-us-energy-policy
+transcript: '[[Columbia Energy Exchange 2025-06-10 A Major Reckoning for US Energy Policy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2025-06-10 · [Listen](https://columbiaenergyexchange.libsyn.com/a-major-reckoning-for-us-energy-policy)
+[[Columbia Energy Exchange]] · 2025-06-10 · [Listen](https://columbiaenergyexchange.libsyn.com/a-major-reckoning-for-us-energy-policy) · [[Columbia Energy Exchange 2025-06-10 A Major Reckoning for US Energy Policy (Transcript)|Transcript]]
 
 Congress is rushing to enact what could be the most significant energy policy reversal in decades. The US Senate has begun work on an enormous budget reconciliation bill that would extend [[Donald Trump|President Trump]]'s tax cuts while all but eliminating clean energy programs to help pay for them. The House version substantially repeals nearly all tax credits from the [[Inflation Reduction Act]]—affecting everything from solar and wind development to hydrogen and [[Carbon Capture and Storage|carbon capture]] projects.
 

@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-09-11'
 duration_min: 40
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b48a7c36-f6de-43a9-a2ac-d696d6c6ff35.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-09-11 Gas prices are rising and the demand for renewable energy is growing (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-09-11 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b48a7c36-f6de-43a9-a2ac-d696d6c6ff35.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-09-11 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b48a7c36-f6de-43a9-a2ac-d696d6c6ff35.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-09-11 Gas prices are rising and the demand for renewable energy is growing (Transcript)|Transcript]]
 
 Despite the US adding 4.3 gigawatts of solar manufacturing capacity in Q2, there were no additions to the upstream components of polysilicon wafer and cell manufacturing. As gas prices continue to rise and the demand for alternative power supplies grows, get a detailed look at what big names in energy are doing to get over the hurdles.
 

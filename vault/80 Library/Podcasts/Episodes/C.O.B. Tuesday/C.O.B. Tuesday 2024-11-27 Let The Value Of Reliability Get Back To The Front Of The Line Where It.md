@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-11-27'
 duration_min: 59
 episode_url: https://www.buzzsprout.com/1120160/episodes/16179937-let-the-value-of-reliability-get-back-to-the-front-of-the-line-where-it-belongs-featuring-pablo-vegas-ercot.mp3
+transcript: '[[C.O.B. Tuesday 2024-11-27 Let The Value Of Reliability Get Back To The Front Of The Line Where It (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-11-27 · [Listen](https://www.buzzsprout.com/1120160/episodes/16179937-let-the-value-of-reliability-get-back-to-the-front-of-the-line-where-it-belongs-featuring-pablo-vegas-ercot.mp3)
+[[C.O.B. Tuesday]] · 2024-11-27 · [Listen](https://www.buzzsprout.com/1120160/episodes/16179937-let-the-value-of-reliability-get-back-to-the-front-of-the-line-where-it-belongs-featuring-pablo-vegas-ercot.mp3) · [[C.O.B. Tuesday 2024-11-27 Let The Value Of Reliability Get Back To The Front Of The Line Where It (Transcript)|Transcript]]
 
 Today we had the honor of hosting [[Pablo Vegas]], President and CEO of the [[Electric Reliability Council of Texas]] (ERCOT). Pablo was appointed as CEO by [[Greg Abbott|Governor Abbott]] in October 2022, after previously serving as Executive Vice President of [[NiSource]] and Group President of NiSource Utilities. His previous management roles included senior positions with both [[American Electric Power]] and IBM. Pablo also serves on the Global Advisory Board for the Harvard Business School and is a member of the Texas Advanced Nuclear Working Group. ERCOT manages the flow of electricity to over 27 million Texas customers and oversees one of the most unique power grids in the US. We were thrilled to hear Pablo’s unique insights on the latest power developments in Texas and across the US.
 

@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-10-06'
 duration_min: 43
 episode_url: https://omny.fm/shows/energy-policy-now/paying-more-for-less-the-rising-cost-of-home-gas
+transcript: '[[Energy Policy Now 2026-10-06 Paying More for Less The Rising Cost of Home Gas (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-10-06 · [Listen](https://omny.fm/shows/energy-policy-now/paying-more-for-less-the-rising-cost-of-home-gas)
+[[Energy Policy Now]] · 2026-10-06 · [Listen](https://omny.fm/shows/energy-policy-now/paying-more-for-less-the-rising-cost-of-home-gas) · [[Energy Policy Now 2026-10-06 Paying More for Less The Rising Cost of Home Gas (Transcript)|Transcript]]
 
 As home gas use declines, rising infrastructure costs are pushing consumer gas bills higher.
 

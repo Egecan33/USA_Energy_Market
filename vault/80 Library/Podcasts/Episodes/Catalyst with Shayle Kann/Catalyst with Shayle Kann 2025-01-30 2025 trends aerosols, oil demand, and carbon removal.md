@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2025-01-30'
 duration_min: 34
 episode_url: https://traffic.megaphone.fm/PSMI5998663596.mp3?updated=1738213678
+transcript: '[[Catalyst with Shayle Kann 2025-01-30 2025 trends aerosols, oil demand, and carbon removal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2025-01-30 · [Listen](https://traffic.megaphone.fm/PSMI5998663596.mp3?updated=1738213678)
+[[Catalyst with Shayle Kann]] · 2025-01-30 · [Listen](https://traffic.megaphone.fm/PSMI5998663596.mp3?updated=1738213678) · [[Catalyst with Shayle Kann 2025-01-30 2025 trends aerosols, oil demand, and carbon removal (Transcript)|Transcript]]
 
 Out today: Nat Bullard’s 200-page slide deck with data from across the energy transition. Nat is the former chief content officer at [[BloombergNEF]] and current co-founder at data insights company [[Halcyon]].
 

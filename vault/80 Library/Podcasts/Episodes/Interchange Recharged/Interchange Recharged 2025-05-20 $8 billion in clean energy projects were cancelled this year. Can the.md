@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-05-20'
 duration_min: 44
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b06741eb-80e1-4755-8009-661ee527bf66.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-05-20 $8 billion in clean energy projects were cancelled this year. Can the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-05-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b06741eb-80e1-4755-8009-661ee527bf66.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-05-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b06741eb-80e1-4755-8009-661ee527bf66.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-05-20 $8 billion in clean energy projects were cancelled this year. Can the (Transcript)|Transcript]]
 
 The US is risking ceding global market share of clean energy to China, permanently.
 

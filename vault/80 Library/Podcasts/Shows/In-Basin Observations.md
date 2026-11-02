@@ -33,7 +33,7 @@ Research firm marketing to oilfield service investors.
 
 - Catalogued episodes: 68
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

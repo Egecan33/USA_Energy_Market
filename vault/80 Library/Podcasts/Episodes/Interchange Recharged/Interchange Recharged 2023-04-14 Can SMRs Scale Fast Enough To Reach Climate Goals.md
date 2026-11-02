@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2023-04-14'
 duration_min: 49
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57d9bfa1-5e25-458b-9893-3115befa97fe.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2023-04-14 Can SMRs Scale Fast Enough To Reach Climate Goals (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2023-04-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57d9bfa1-5e25-458b-9893-3115befa97fe.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2023-04-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/57d9bfa1-5e25-458b-9893-3115befa97fe.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2023-04-14 Can SMRs Scale Fast Enough To Reach Climate Goals (Transcript)|Transcript]]
 
 The nuclear renaissance is underway, but can technology deliver the efficiencies needed?
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-03-26'
 duration_min: 65
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-03-26 What’s Really Holding Back New Data Centers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-03-26 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-03-26 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-03-26 What’s Really Holding Back New Data Centers (Transcript)|Transcript]]
 
 If you care about decarbonizing the power grid anytime soon, you have to care about data centers. The AI boom and the ongoing growth of the internet have driven a big new cycle of [[Data Center|data center]] construction in the United States, with tech companies trying to buy amounts of electricity comparable to those used by large cities.
 

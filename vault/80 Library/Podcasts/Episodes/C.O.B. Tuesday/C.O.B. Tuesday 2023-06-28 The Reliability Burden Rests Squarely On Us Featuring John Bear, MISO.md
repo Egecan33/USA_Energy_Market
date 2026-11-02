@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2023-06-28'
 duration_min: 59
 episode_url: https://www.buzzsprout.com/1120160/episodes/13120553-the-reliability-burden-rests-squarely-on-us-featuring-john-bear-miso-midcontinent-independent-system-operator.mp3
+transcript: '[[C.O.B. Tuesday 2023-06-28 The Reliability Burden Rests Squarely On Us Featuring John Bear, MISO (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2023-06-28 · [Listen](https://www.buzzsprout.com/1120160/episodes/13120553-the-reliability-burden-rests-squarely-on-us-featuring-john-bear-miso-midcontinent-independent-system-operator.mp3)
+[[C.O.B. Tuesday]] · 2023-06-28 · [Listen](https://www.buzzsprout.com/1120160/episodes/13120553-the-reliability-burden-rests-squarely-on-us-featuring-john-bear-miso-midcontinent-independent-system-operator.mp3) · [[C.O.B. Tuesday 2023-06-28 The Reliability Burden Rests Squarely On Us Featuring John Bear, MISO (Transcript)|Transcript]]
 
 Today we had the pleasure of hosting John Bear, CEO of [[Midcontinent Independent System Operator|MISO]] (Midcontinent Independent System Operator), for a fantastic discussion. John has served as CEO since 2009 and joined the organization in 2004. In his 30+ years of executive leadership in the utility industry, John formerly served as the President of [[Reliant Energy|Reliant]] Resources, on the President’s Nuclear Energy Advisory Council, and is currently the Chair of the Board of Directors for the Energy Systems Network along with other notable board positions including [[Electric Power Research Institute|EPRI]]. MISO is a non-profit organization with a unique member base that serves 45 million Americans and Canadians from the Gulf of Mexico to Manitoba. We were thrilled to visit with John to learn more about MISO’s history and future, along with getting John’s perspective on what it’s like to operate a grid of MISO’s scale today.
 

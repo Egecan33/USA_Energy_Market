@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-04-23'
 duration_min: 55
 episode_url: https://solarmaverick.podbean.com/e/smp-277-energy-storage-explained-from-lithium-ion-to-the-future-of-the-power-grid/
+transcript: '[[Solar Maverick Podcast 2026-04-23 SMP 277 Energy Storage Explained From Lithium-Ion to the Future of (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Solar Maverick Podcast]] · 2026-04-23 · [Listen](https://solarmaverick.podbean.com/e/smp-277-energy-storage-explained-from-lithium-ion-to-the-future-of-the-power-grid/)
+[[Solar Maverick Podcast]] · 2026-04-23 · [Listen](https://solarmaverick.podbean.com/e/smp-277-energy-storage-explained-from-lithium-ion-to-the-future-of-the-power-grid/) · [[Solar Maverick Podcast 2026-04-23 SMP 277 Energy Storage Explained From Lithium-Ion to the Future of (Transcript)|Transcript]]
 
 Episode Summary:
 

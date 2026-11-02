@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-05-07'
 duration_min: 31
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d3b0b671-1fa8-4fcd-937d-f9b3d7e202d7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-05-07 What’s the biggest mistake clean energy developers make when chasing (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-05-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d3b0b671-1fa8-4fcd-937d-f9b3d7e202d7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-05-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/d3b0b671-1fa8-4fcd-937d-f9b3d7e202d7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-05-07 What’s the biggest mistake clean energy developers make when chasing (Transcript)|Transcript]]
 
 [[Tax Equity|Tax equity]] plays a significant role in clean energy finance, but are developers using it effectively, or are they stumbling over complexities and recent changes?
 

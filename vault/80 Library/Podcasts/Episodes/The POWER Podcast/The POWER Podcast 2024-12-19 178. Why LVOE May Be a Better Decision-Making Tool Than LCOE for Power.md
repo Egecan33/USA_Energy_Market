@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-12-19'
 duration_min: 34
 episode_url: https://soundcloud.com/user-755104578/178-why-lvoe-may-be-a-better-decision-making-tool-than-lcoe-for-power-companies
+transcript: '[[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2024-12-19 · [Listen](https://soundcloud.com/user-755104578/178-why-lvoe-may-be-a-better-decision-making-tool-than-lcoe-for-power-companies)
+[[The POWER Podcast]] · 2024-12-19 · [Listen](https://soundcloud.com/user-755104578/178-why-lvoe-may-be-a-better-decision-making-tool-than-lcoe-for-power-companies) · [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)|Transcript]]
 
 Most POWER readers are probably familiar with [[Levelized Cost of Energy|levelized cost of energy]] (LCOE) and levelized value of energy (LVOE) as metrics used to help evaluate potential power plant investment options.
 LCOE measures the average net present cost of electricity generation over a facility’s lifetime. It includes capital costs, fuel costs, operation and maintenance (O&M) costs, financing costs, expected [[Capacity Factor|capacity factor]], and project lifetime. Meanwhile, LVOE goes beyond LCOE by considering the actual value the power provides to the grid, including time of generation (peak vs. off-peak), location value, grid integration costs and benefits, contributions to system reliability, environmental attributes, and capacity value.

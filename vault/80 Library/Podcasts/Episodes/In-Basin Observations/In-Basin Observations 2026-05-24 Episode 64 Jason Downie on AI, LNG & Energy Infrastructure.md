@@ -5,13 +5,14 @@ show: In-Basin Observations
 date: '2026-05-24'
 duration_min: 42
 episode_url: https://podcasters.spotify.com/pod/show/inbasinobservations/episodes/Episode-64-Jason-Downie-on-AI--LNG--Energy-Infrastructure-e3jldb4
+transcript: '[[In-Basin Observations 2026-05-24 Episode 64 Jason Downie on AI, LNG & Energy Infrastructure (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[In-Basin Observations]] · 2026-05-24 · [Listen](https://podcasters.spotify.com/pod/show/inbasinobservations/episodes/Episode-64-Jason-Downie-on-AI--LNG--Energy-Infrastructure-e3jldb4)
+[[In-Basin Observations]] · 2026-05-24 · [Listen](https://podcasters.spotify.com/pod/show/inbasinobservations/episodes/Episode-64-Jason-Downie-on-AI--LNG--Energy-Infrastructure-e3jldb4) · [[In-Basin Observations 2026-05-24 Episode 64 Jason Downie on AI, LNG & Energy Infrastructure (Transcript)|Transcript]]
 
 AI-driven power demand, [[Liquefied Natural Gas|LNG]] growth, and infrastructure bottlenecks are reshaping energy investment faster than ever.
 

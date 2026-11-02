@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-07-09'
 duration_min: 53
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-07-09 How Does a Power Plant Work (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-07-09 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-07-09 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-07-09 How Does a Power Plant Work (Transcript)|Transcript]]
 
 Just two types of machines have produced the overwhelming majority of electricity generated since 1890. This week, we look at the history of those devices, how they work — and how they have contributed to global warming.
 

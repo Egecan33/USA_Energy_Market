@@ -45,7 +45,7 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 
 - Catalogued episodes: 462
 - Episode notes: 60
-- Transcripts: 0
+- Transcripts: 13
 - Mined episodes: 0
 
 ## Episodes

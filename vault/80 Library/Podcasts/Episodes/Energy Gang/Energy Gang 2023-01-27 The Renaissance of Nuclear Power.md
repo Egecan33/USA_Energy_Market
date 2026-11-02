@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2023-01-27'
 duration_min: 54
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ad4539ac-0299-4b6d-bb5d-28e030389a00.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2023-01-27 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ad4539ac-0299-4b6d-bb5d-28e030389a00.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2023-01-27 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ad4539ac-0299-4b6d-bb5d-28e030389a00.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)|Transcript]]
 
 What’s led the world to restart the stalled atomic engine?
 

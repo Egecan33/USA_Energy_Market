@@ -47,7 +47,7 @@ Climate-focused publication, openly pro-transition; some episodes are climate po
 
 - Catalogued episodes: 158
 - Episode notes: 49
-- Transcripts: 17
+- Transcripts: 45
 - Mined episodes: 1
 
 ## Episodes

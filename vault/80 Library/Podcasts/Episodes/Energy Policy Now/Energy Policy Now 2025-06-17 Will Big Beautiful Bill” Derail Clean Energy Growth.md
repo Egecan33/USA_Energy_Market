@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-06-17'
 duration_min: 43
 episode_url: https://omny.fm/shows/energy-policy-now/will-big-beautiful-bill-derail-clean-energy-growth
+transcript: '[[Energy Policy Now 2025-06-17 Will Big Beautiful Bill” Derail Clean Energy Growth (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-06-17 · [Listen](https://omny.fm/shows/energy-policy-now/will-big-beautiful-bill-derail-clean-energy-growth)
+[[Energy Policy Now]] · 2025-06-17 · [Listen](https://omny.fm/shows/energy-policy-now/will-big-beautiful-bill-derail-clean-energy-growth) · [[Energy Policy Now 2025-06-17 Will Big Beautiful Bill” Derail Clean Energy Growth (Transcript)|Transcript]]
 
 [[BloombergNEF]]’s Derrick Flakoll discusses the outlook for U.S. clean energy development under the House version of Trump’s “[[One Big Beautiful Bill Act|Big Beautiful Bill]].”
 

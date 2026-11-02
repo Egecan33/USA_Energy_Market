@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-05-20'
 duration_min: 75
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bae712a4-718b-47ce-9788-2f0ceec09650.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-05-20 It’s looking bleak for clean energy in the US as Congress threatens to shred the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-05-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bae712a4-718b-47ce-9788-2f0ceec09650.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-05-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bae712a4-718b-47ce-9788-2f0ceec09650.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-05-20 It’s looking bleak for clean energy in the US as Congress threatens to shred the (Transcript)|Transcript]]
 
 Legislation with massive implications for clean energy in the US has been making progress in Congress. The Republican party’s “[[One Big Beautiful Bill Act|big beautiful bill]]”, introducing sweeping changes to taxes and government spending, would phase out most of the tax credits for low-carbon energy that were created, expanded or extended in the [[Inflation Reduction Act]] (IRA) of 2022.
 

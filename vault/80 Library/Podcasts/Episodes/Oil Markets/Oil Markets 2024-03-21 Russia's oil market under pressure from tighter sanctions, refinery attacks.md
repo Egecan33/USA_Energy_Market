@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2024-03-21'
 duration_min: 13
 episode_url: https://globaloil.libsyn.com/russias-oil-market-amid-tightening-sanctions-and-major-refinery-attacks
+transcript: '[[Oil Markets 2024-03-21 Russia''s oil market under pressure from tighter sanctions, refinery attacks (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Markets]] · 2024-03-21 · [Listen](https://globaloil.libsyn.com/russias-oil-market-amid-tightening-sanctions-and-major-refinery-attacks)
+[[Oil Markets]] · 2024-03-21 · [Listen](https://globaloil.libsyn.com/russias-oil-market-amid-tightening-sanctions-and-major-refinery-attacks) · [[Oil Markets 2024-03-21 Russia's oil market under pressure from tighter sanctions, refinery attacks (Transcript)|Transcript]]
 
 In the midst of Vladimir Putin's rubber-stamp re-election as Russian President through March 15-17, a tightening of G7 sanctions led by Washington has seen over 10 companies and dozens of vessels put on the sanctions list for price cap circumvention since October.
 

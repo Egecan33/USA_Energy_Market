@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-08-19'
 duration_min: 26
 episode_url: https://omny.fm/shows/energy-policy-now/from-the-energy-policy-now-archive-how-virtual-power-plants-could-strengthen-the-electrical-grid
+transcript: '[[Energy Policy Now 2025-08-19 From the Energy Policy Now Archive How Virtual Power Plants Could (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-08-19 · [Listen](https://omny.fm/shows/energy-policy-now/from-the-energy-policy-now-archive-how-virtual-power-plants-could-strengthen-the-electrical-grid)
+[[Energy Policy Now]] · 2025-08-19 · [Listen](https://omny.fm/shows/energy-policy-now/from-the-energy-policy-now-archive-how-virtual-power-plants-could-strengthen-the-electrical-grid) · [[Energy Policy Now 2025-08-19 From the Energy Policy Now Archive How Virtual Power Plants Could (Transcript)|Transcript]]
 
 For the month of August, we’re highlighting episodes from the 2024-2025 season of Energy Policy Now. We’ll be back with new content, and a new season, on September the 9th.
 

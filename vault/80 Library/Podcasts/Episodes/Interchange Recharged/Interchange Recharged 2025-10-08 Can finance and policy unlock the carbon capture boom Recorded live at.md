@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-10-08'
 duration_min: 53
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/44d2b46f-8fba-436a-a935-942359e1d80e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-10-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/44d2b46f-8fba-436a-a935-942359e1d80e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-10-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/44d2b46f-8fba-436a-a935-942359e1d80e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)|Transcript]]
 
 This special episode of Interchange Recharged brings together finance, law, and technology leaders shaping the path to commercial [[Carbon Capture and Storage|carbon capture]]. Host Sylvia Leyva Martinez explores how capital, [[Frequency Regulation|regulation]], and innovation are converging to turn early-stage CCUS projects into bankable reality.
 

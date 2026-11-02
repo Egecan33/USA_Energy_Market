@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2023-09-21'
 duration_min: 11
 episode_url: https://globaloil.libsyn.com/how-high-can-it-go-crude-market-tightness-sparks-oil-price-surge
+transcript: '[[Oil Markets 2023-09-21 How high can it go Crude market tightness sparks oil price surge (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Markets]] · 2023-09-21 · [Listen](https://globaloil.libsyn.com/how-high-can-it-go-crude-market-tightness-sparks-oil-price-surge)
+[[Oil Markets]] · 2023-09-21 · [Listen](https://globaloil.libsyn.com/how-high-can-it-go-crude-market-tightness-sparks-oil-price-surge) · [[Oil Markets 2023-09-21 How high can it go Crude market tightness sparks oil price surge (Transcript)|Transcript]]
 
 The [[OPEC+]] production cuts continue to impact both crude oil and refined products. [[Dated Brent]] has reached a 10-month high. Prices in the diesel market are also rising amid supply constraints. Meanwhile, the latest report from the [[International Energy Agency|IEA]] has warned investors of strong demand in Q4.
 

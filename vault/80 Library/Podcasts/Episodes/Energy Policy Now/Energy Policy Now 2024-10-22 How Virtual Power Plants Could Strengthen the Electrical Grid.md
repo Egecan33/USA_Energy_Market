@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2024-10-22'
 duration_min: 25
 episode_url: https://omny.fm/shows/energy-policy-now/241008-epn-spence-final
+transcript: '[[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2024-10-22 · [Listen](https://omny.fm/shows/energy-policy-now/241008-epn-spence-final)
+[[Energy Policy Now]] · 2024-10-22 · [Listen](https://omny.fm/shows/energy-policy-now/241008-epn-spence-final) · [[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid (Transcript)|Transcript]]
 
 [[Virtual Power Plant|Virtual power plants]] can help electric grid operators address supply shortages and reliability concerns, but policy support is needed.
 

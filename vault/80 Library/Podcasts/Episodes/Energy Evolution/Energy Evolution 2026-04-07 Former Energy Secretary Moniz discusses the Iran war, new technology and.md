@@ -5,13 +5,14 @@ show: Energy Evolution
 date: '2026-04-07'
 duration_min: 28
 episode_url: https://batterymetals.libsyn.com/former-energy-secretary-moniz-discusses-the-iran-war-new-technology-and-power-demand
+transcript: '[[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Evolution]] · 2026-04-07 · [Listen](https://batterymetals.libsyn.com/former-energy-secretary-moniz-discusses-the-iran-war-new-technology-and-power-demand)
+[[Energy Evolution]] · 2026-04-07 · [Listen](https://batterymetals.libsyn.com/former-energy-secretary-moniz-discusses-the-iran-war-new-technology-and-power-demand) · [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)|Transcript]]
 
 Ernest Moniz was the 13th US secretary of energy, serving from 2013 to January 2017. During his tenure he was part of the team, along with then-Secretary of State John Kerry, that negotiated the 2015 Iran nuclear agreement. Moniz currently serves as founder and CEO of the EFI Foundation, a nonprofit dedicated to supporting the transition to a low-carbon energy future.
 

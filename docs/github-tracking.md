@@ -43,6 +43,7 @@ Track discoveries as separate issues when they require an independent fix or aud
 | [#29](https://github.com/Tideseed/USA_Energy_Market/issues/29) | Mine merchant transmission working paper and integrate bounded lesson evidence |
 | [#30](https://github.com/Tideseed/USA_Energy_Market/issues/30) | Preserve case-sensitive short aliases in no_autolink propagation |
 | [#31](https://github.com/Tideseed/USA_Energy_Market/issues/31) | Keep document bibliography and supplied text version provenance consistent |
+| [#32](https://github.com/Tideseed/USA_Energy_Market/issues/32) | Audit podcast audio/video editions and avoid redundant video ASR |
 
 The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
 #13–#23 closed on integration. English lesson prose (#2) remains separate: the first four

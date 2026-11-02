@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-02-11'
 duration_min: 39
 episode_url: https://omny.fm/shows/energy-policy-now/the-future-of-electricity-demand-in-the-ai-era
+transcript: '[[Energy Policy Now 2025-02-11 The Future of Electricity Demand in the AI Era (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-02-11 · [Listen](https://omny.fm/shows/energy-policy-now/the-future-of-electricity-demand-in-the-ai-era)
+[[Energy Policy Now]] · 2025-02-11 · [Listen](https://omny.fm/shows/energy-policy-now/the-future-of-electricity-demand-in-the-ai-era) · [[Energy Policy Now 2025-02-11 The Future of Electricity Demand in the AI Era (Transcript)|Transcript]]
 
 [[Grid Strategies]]’ [[Rob Gramlich]] discusses the dramatic increase in electricity demand from [[Data Center|data center]] and manufacturing growth, and the challenges it presents for the grid.
 

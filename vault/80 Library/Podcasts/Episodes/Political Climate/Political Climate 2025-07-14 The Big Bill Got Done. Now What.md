@@ -5,13 +5,14 @@ show: Political Climate
 date: '2025-07-14'
 duration_min: 41
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7333605858.mp3?updated=1752461469
+transcript: '[[Political Climate 2025-07-14 The Big Bill Got Done. Now What (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2025-07-14 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7333605858.mp3?updated=1752461469)
+[[Political Climate]] · 2025-07-14 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7333605858.mp3?updated=1752461469) · [[Political Climate 2025-07-14 The Big Bill Got Done. Now What (Transcript)|Transcript]]
 
 Now that Congress has passed and [[Donald Trump|President Trump]] has signed into law the [[One Big Beautiful Bill Act]], we talk about the final language and what it means for the U.S. energy sector on this episode of Political Climate.
 

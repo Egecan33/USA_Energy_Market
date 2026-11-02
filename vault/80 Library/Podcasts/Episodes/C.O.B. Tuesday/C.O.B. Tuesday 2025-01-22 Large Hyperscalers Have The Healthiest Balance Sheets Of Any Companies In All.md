@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2025-01-22'
 duration_min: 61
 episode_url: https://www.buzzsprout.com/1120160/episodes/16480725-large-hyperscalers-have-the-healthiest-balance-sheets-of-any-companies-in-all-of-human-history-chairman-gleeson-puct.mp3
+transcript: '[[C.O.B. Tuesday 2025-01-22 Large Hyperscalers Have The Healthiest Balance Sheets Of Any Companies In All (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2025-01-22 · [Listen](https://www.buzzsprout.com/1120160/episodes/16480725-large-hyperscalers-have-the-healthiest-balance-sheets-of-any-companies-in-all-of-human-history-chairman-gleeson-puct.mp3)
+[[C.O.B. Tuesday]] · 2025-01-22 · [Listen](https://www.buzzsprout.com/1120160/episodes/16480725-large-hyperscalers-have-the-healthiest-balance-sheets-of-any-companies-in-all-of-human-history-chairman-gleeson-puct.mp3) · [[C.O.B. Tuesday 2025-01-22 Large Hyperscalers Have The Healthiest Balance Sheets Of Any Companies In All (Transcript)|Transcript]]
 
 Today we had the honor of hosting Chairman [[Thomas Gleeson]] of the [[Public Utility Commission of Texas]] for an insightful and timely discussion focused on power, the dynamics involved, and the power revolution happening in Texas and globally. Chairman Gleeson was appointed by [[Greg Abbott|Governor Abbott]] to his role in January of 2024. He brings 15-years of experience at the PUCT, where he previously served as Executive Director, Chief Operating Officer, Director of Finance and Administration, and Fiscal Project Manager. Prior to joining the PUCT, Chairman Gleeson worked as a legislative analyst for the Texas Senate and as a budget analyst for the Legislative Budget Board. He earned a Master of Public Administration from Texas A&M University. The PUCT is responsible for economic [[Frequency Regulation|regulation]] of Texas’s electric, telecommunication, water and wastewater utilities. We were thrilled to visit with the Chairman.
 

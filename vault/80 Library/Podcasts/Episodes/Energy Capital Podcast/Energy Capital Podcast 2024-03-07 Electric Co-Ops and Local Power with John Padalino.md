@@ -5,13 +5,14 @@ show: Energy Capital Podcast
 date: '2024-03-07'
 duration_min: 20
 episode_url: https://www.texasenergyandpower.com/p/electric-co-ops-and-local-power-with
+transcript: '[[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Capital Podcast]] · 2024-03-07 · [Listen](https://www.texasenergyandpower.com/p/electric-co-ops-and-local-power-with)
+[[Energy Capital Podcast]] · 2024-03-07 · [Listen](https://www.texasenergyandpower.com/p/electric-co-ops-and-local-power-with) · [[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino (Transcript)|Transcript]]
 
 This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
 

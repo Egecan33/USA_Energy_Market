@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2024-12-02'
 duration_min: 28
 episode_url: https://traffic.megaphone.fm/PSMI6814557524.mp3?updated=1732654205
+transcript: '[[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2024-12-02 · [Listen](https://traffic.megaphone.fm/PSMI6814557524.mp3?updated=1732654205)
+[[Catalyst with Shayle Kann]] · 2024-12-02 · [Listen](https://traffic.megaphone.fm/PSMI6814557524.mp3?updated=1732654205) · [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)|Transcript]]
 
 In the next five years, [[Arizona Public Service]] estimates [[Peak Demand|peak demand]] will grow by 40%. In order to meet that peak, the utility is increasingly turning to demand-side flexibility.
 

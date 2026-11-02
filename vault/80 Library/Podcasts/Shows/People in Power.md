@@ -44,7 +44,7 @@ Trade journalists from a subscription newsletter publisher.
 
 - Catalogued episodes: 126
 - Episode notes: 4
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2023-11-08'
 duration_min: 58
 episode_url: https://www.buzzsprout.com/1120160/episodes/13929792-building-the-grid-we-ll-leave-for-our-grandchildren-featuring-jim-robb-north-american-electric-reliability-corporation.mp3
+transcript: '[[C.O.B. Tuesday 2023-11-08 Building The Grid We’ll Leave For Our Grandchildren Featuring Jim Robb, North (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2023-11-08 · [Listen](https://www.buzzsprout.com/1120160/episodes/13929792-building-the-grid-we-ll-leave-for-our-grandchildren-featuring-jim-robb-north-american-electric-reliability-corporation.mp3)
+[[C.O.B. Tuesday]] · 2023-11-08 · [Listen](https://www.buzzsprout.com/1120160/episodes/13929792-building-the-grid-we-ll-leave-for-our-grandchildren-featuring-jim-robb-north-american-electric-reliability-corporation.mp3) · [[C.O.B. Tuesday 2023-11-08 Building The Grid We’ll Leave For Our Grandchildren Featuring Jim Robb, North (Transcript)|Transcript]]
 
 We have been paying a lot of attention to and thinking a lot about power, power costs, power reliability, power systems, access to power, etc., and have focused a number of episodes on these issues. Earlier this June, we had a great conversation with John Bear, CEO of [[Midcontinent Independent System Operator|MISO]] (episode linked here) and in that discussion, we asked John what the country could be doing to better understand the system and reliability issues as a whole. John informed us that there was indeed such an organization dedicated to those issues and that we needed to connect with [[Jim Robb]], President and CEO of the [[North American Electric Reliability Corporation]] (NERC). At John’s suggestion, we reached out and are thrilled to host Jim for today’s COBT episode.
 

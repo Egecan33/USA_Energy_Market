@@ -5,13 +5,14 @@ show: 'Green Giants: Titans of Clean Energy Podcast'
 date: '2026-04-03'
 duration_min: 41
 episode_url: https://www.buzzsprout.com/2277253/episodes/18907523-jason-few-of-fuelcell-energy-on-ai-data-centers-and-power-demand.mp3
+transcript: '[[Green Giants Titans of Clean Energy Podcast 2026-04-03 Jason Few of FuelCell Energy on AI, Data (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Green Giants Titans of Clean Energy Podcast]] · 2026-04-03 · [Listen](https://www.buzzsprout.com/2277253/episodes/18907523-jason-few-of-fuelcell-energy-on-ai-data-centers-and-power-demand.mp3)
+[[Green Giants Titans of Clean Energy Podcast]] · 2026-04-03 · [Listen](https://www.buzzsprout.com/2277253/episodes/18907523-jason-few-of-fuelcell-energy-on-ai-data-centers-and-power-demand.mp3) · [[Green Giants Titans of Clean Energy Podcast 2026-04-03 Jason Few of FuelCell Energy on AI, Data (Transcript)|Transcript]]
 
 AI may be grabbing the headlines, but power is becoming the real constraint.
 

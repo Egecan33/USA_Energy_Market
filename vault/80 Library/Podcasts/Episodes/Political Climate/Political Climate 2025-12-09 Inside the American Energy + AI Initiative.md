@@ -5,13 +5,14 @@ show: Political Climate
 date: '2025-12-09'
 duration_min: 59
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7107744701.mp3
+transcript: '[[Political Climate 2025-12-09 Inside the American Energy + AI Initiative (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2025-12-09 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7107744701.mp3)
+[[Political Climate]] · 2025-12-09 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI7107744701.mp3) · [[Political Climate 2025-12-09 Inside the American Energy + AI Initiative (Transcript)|Transcript]]
 
 A hyperscaler, an energy developer, and a government official walk into a room. It’s not a joke — it’s the new reality as the U.S. scrambles to lead the global race for AI dominance. As frontier AI companies like OpenAI, [[Google]], and [[Anthropic]] push for fast, clean, and reliable energy at unprecedented scale, policymakers are racing to understand how America’s grid will keep up.
 

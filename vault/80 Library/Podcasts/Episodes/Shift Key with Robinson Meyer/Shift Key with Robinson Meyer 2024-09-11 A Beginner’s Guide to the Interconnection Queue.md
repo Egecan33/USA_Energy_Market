@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-09-11'
 duration_min: 69
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-09-11 A Beginner’s Guide to the Interconnection Queue (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-09-11 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-09-11 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-09-11 A Beginner’s Guide to the Interconnection Queue (Transcript)|Transcript]]
 
 Maybe you’ve never heard of it. Maybe you know it too well. But to a certain type of clean energy wonk, it amounts to perhaps the three most dreaded words in climate policy: the [[Interconnection Queue|interconnection queue]].
 

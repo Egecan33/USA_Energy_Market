@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2022-08-31'
 duration_min: 44
 episode_url: https://www.buzzsprout.com/1120160/episodes/11233979-striking-the-balance-how-and-where-will-oil-gas-producers-deploy-their-cash-featuring-amy-chronis-deloitte.mp3
+transcript: '[[C.O.B. Tuesday 2022-08-31 Striking The Balance How And Where Will Oil & Gas Producers Deploy Their Cash (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2022-08-31 · [Listen](https://www.buzzsprout.com/1120160/episodes/11233979-striking-the-balance-how-and-where-will-oil-gas-producers-deploy-their-cash-featuring-amy-chronis-deloitte.mp3)
+[[C.O.B. Tuesday]] · 2022-08-31 · [Listen](https://www.buzzsprout.com/1120160/episodes/11233979-striking-the-balance-how-and-where-will-oil-gas-producers-deploy-their-cash-featuring-amy-chronis-deloitte.mp3) · [[C.O.B. Tuesday 2022-08-31 Striking The Balance How And Where Will Oil & Gas Producers Deploy Their Cash (Transcript)|Transcript]]
 
 We had an exciting field trip today to tour the new Deloitte Greenhouse facility in Houston. While there, we had the opportunity to visit with Amy Chronis, Vice Chair, US Oil, Gas & Chemicals ("OG&C") Leader, and Houston Managing Partner. Amy has twenty years of experience as a Partner at Deloitte and leads the strategic direction of Deloitte's OG&C practice and Houston office, a group of over 5,000 professionals. The Greenhouse tour was fascinating, and we had a wonderful time with Amy and her team.
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-07-30'
 duration_min: 66
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-07-30 Why We’re Worried About Electricity Prices (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-07-30 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-07-30 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-07-30 Why We’re Worried About Electricity Prices (Transcript)|Transcript]]
 
 In the next few years, the United States is going to see the fastest growth in electricity demand since the 1970s. And that’s only the beginning of the challenges that our power grid will face. When you step back, virtually every trend facing the power system — such as the coming surge in liquified natural gas exports or [[Donald Trump|President Trump]]’s repeal of wind and solar tax credits — threatens to constrain the supply of new electricity.
 

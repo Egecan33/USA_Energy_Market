@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-01-17'
 duration_min: 60
 episode_url: https://www.buzzsprout.com/1120160/episodes/14320288-the-era-of-flat-power-demand-is-over-featuring-rob-gramlich-grid-strategies.mp3
+transcript: '[[C.O.B. Tuesday 2024-01-17 The Era Of Flat Power Demand Is Over Featuring Rob Gramlich, Grid Strategies (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-01-17 · [Listen](https://www.buzzsprout.com/1120160/episodes/14320288-the-era-of-flat-power-demand-is-over-featuring-rob-gramlich-grid-strategies.mp3)
+[[C.O.B. Tuesday]] · 2024-01-17 · [Listen](https://www.buzzsprout.com/1120160/episodes/14320288-the-era-of-flat-power-demand-is-over-featuring-rob-gramlich-grid-strategies.mp3) · [[C.O.B. Tuesday 2024-01-17 The Era Of Flat Power Demand Is Over Featuring Rob Gramlich, Grid Strategies (Transcript)|Transcript]]
 
 Today we had the pleasure of hosting [[Rob Gramlich]], Founder and President of [[Grid Strategies]]. Rob previously oversaw transmission and power market policy for the American Wind Energy Association as SVP and Interim CEO, served as Economic Advisor to [[Federal Energy Regulatory Commission|FERC]] Chairman Pat Wood III, and was Senior Economist at [[PJM Interconnection]]. Grid Strategies is a power consulting firm headquartered in Washington, D.C. that helps their clients advance grid integration solutions. Given the recent winter weather much of the US and Canada is experiencing, this was a particularly timely discussion and we were thrilled to hear Rob’s insight on power [[Load Growth|demand growth]], infrastructure buildout, cost, and reliability.
 

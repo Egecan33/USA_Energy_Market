@@ -37,7 +37,7 @@ Industry group that promotes [[Load Flexibility|load flexibility]].
 
 - Catalogued episodes: 30
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

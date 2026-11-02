@@ -5,13 +5,14 @@ show: Political Climate
 date: '2025-11-07'
 duration_min: 56
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI8217581072.mp3
+transcript: '[[Political Climate 2025-11-07 How FERC and Your Home Could Fast-Track AI Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2025-11-07 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI8217581072.mp3)
+[[Political Climate]] · 2025-11-07 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI8217581072.mp3) · [[Political Climate 2025-11-07 How FERC and Your Home Could Fast-Track AI Power (Transcript)|Transcript]]
 
 AI is reshaping the economy — and now it’s reshaping the electric grid.
 

@@ -46,7 +46,7 @@ Bipartisan by design, with an Obama [[US Department of Energy|DOE]] chief of sta
 
 - Catalogued episodes: 215
 - Episode notes: 12
-- Transcripts: 6
+- Transcripts: 11
 - Mined episodes: 1
 
 ## Episodes

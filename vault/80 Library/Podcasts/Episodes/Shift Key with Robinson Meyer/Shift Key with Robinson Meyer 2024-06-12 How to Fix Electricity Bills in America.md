@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-06-12'
 duration_min: 51
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-06-12 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-06-12 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)|Transcript]]
 
 Have you looked at your power bill — like, really looked at it? If you’re anything like Rob, you pay whatever number appears at the bottom every month and drop it in the recycling. But how everyone’s power bill is calculated — in wonk terms, the “electricity [[Rate Design|rate design]]” — turns out to be surprisingly important and could be a big driver of decarbonization.
 

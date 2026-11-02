@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2026-08-03'
 duration_min: 67
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-22---Met-Coal-Market-Recovery-and-Thermal-Coal-Dynamics-e3muall
+transcript: '[[The Coal Trader 2026-08-03 Episode 22 - Met Coal Market Recovery and Thermal Coal Dynamics (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The Coal Trader]] · 2026-08-03 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-22---Met-Coal-Market-Recovery-and-Thermal-Coal-Dynamics-e3muall)
+[[The Coal Trader]] · 2026-08-03 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-22---Met-Coal-Market-Recovery-and-Thermal-Coal-Dynamics-e3muall) · [[The Coal Trader 2026-08-03 Episode 22 - Met Coal Market Recovery and Thermal Coal Dynamics (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-04-30'
 duration_min: 60
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-04-30 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-04-30 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)|Transcript]]
 
 Texas is one of the country’s biggest producers of zero-emissions energy. Last year, the Lone Star State surpassed California to become the country’s No. 1 market for utility-scale solar. More solar and batteries were added to the Texas grid in 2024 than any other energy source, and the state has long dominated in [[Onshore Wind Power|onshore wind]].
 

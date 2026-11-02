@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2025-06-19'
 duration_min: 36
 episode_url: https://columbiaenergyexchange.libsyn.com/growing-israel-iran-conflict-and-its-impact-on-energy-markets
+transcript: '[[Columbia Energy Exchange 2025-06-19 Growing Israel-Iran Conflict and Its Impact on Energy Markets (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2025-06-19 · [Listen](https://columbiaenergyexchange.libsyn.com/growing-israel-iran-conflict-and-its-impact-on-energy-markets)
+[[Columbia Energy Exchange]] · 2025-06-19 · [Listen](https://columbiaenergyexchange.libsyn.com/growing-israel-iran-conflict-and-its-impact-on-energy-markets) · [[Columbia Energy Exchange 2025-06-19 Growing Israel-Iran Conflict and Its Impact on Energy Markets (Transcript)|Transcript]]
 
 In the growing conflict between Israel and Iran, many questions now loom, including the extent of US involvement, the potential for regime change, and the status of Iran's nuclear program. All this uncertainty and speculation is having some impact on energy markets and potentially much more in the weeks to come.
 

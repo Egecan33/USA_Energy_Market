@@ -33,7 +33,7 @@ Coal trade group, so expect an advocate's view.
 
 - Catalogued episodes: 25
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

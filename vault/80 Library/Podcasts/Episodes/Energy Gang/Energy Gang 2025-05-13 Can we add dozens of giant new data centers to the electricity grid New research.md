@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-05-13'
 duration_min: 63
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/72985fd7-58d7-4a6c-9f74-15d4923438d2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-05-13 Can we add dozens of giant new data centers to the electricity grid New research (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-05-13 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/72985fd7-58d7-4a6c-9f74-15d4923438d2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-05-13 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/72985fd7-58d7-4a6c-9f74-15d4923438d2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-05-13 Can we add dozens of giant new data centers to the electricity grid New research (Transcript)|Transcript]]
 
 It’s the most talked-about academic paper this year in the world of energy. Rethinking [[Load Growth]], co-authored by [[Tyler Norris]] of [[Duke Energy|Duke]] University has caused a stir in energy circles because it offers a new perspective on the hottest issue of the moment: how to provide power for new data centers and other large consumers. With new sources of electricity demand growing rapidly – from data centers for AI to battery factories to EV charging networks – grid planners are scrambling to understand how to integrate large new loads without breaking the system or budgets.
 

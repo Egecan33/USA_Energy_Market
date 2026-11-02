@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-08-27'
 duration_min: 66
 episode_url: https://shows.acast.com/shift-key/episodes/shift-key-classic-how-to-hook-up-more-power-plants
+transcript: '[[Shift Key with Robinson Meyer 2025-08-27 Shift Key Classic How to Hook Up More Power Plants (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-08-27 · [Listen](https://shows.acast.com/shift-key/episodes/shift-key-classic-how-to-hook-up-more-power-plants)
+[[Shift Key with Robinson Meyer]] · 2025-08-27 · [Listen](https://shows.acast.com/shift-key/episodes/shift-key-classic-how-to-hook-up-more-power-plants) · [[Shift Key with Robinson Meyer 2025-08-27 Shift Key Classic How to Hook Up More Power Plants (Transcript)|Transcript]]
 
 Shift Key is off for Labor Day, so we’re re-running this classic episode.
 

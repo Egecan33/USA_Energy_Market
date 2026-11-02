@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2024-03-19'
 duration_min: 61
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ddf6d231-5d3c-4af8-a961-b4e02b563c60.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2024-03-19 How will utilities meet surging power demand (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2024-03-19 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ddf6d231-5d3c-4af8-a961-b4e02b563c60.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2024-03-19 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ddf6d231-5d3c-4af8-a961-b4e02b563c60.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2024-03-19 How will utilities meet surging power demand (Transcript)|Transcript]]
 
 AI isn’t just threatening to take our jobs, it’s also draining our electricity.
 

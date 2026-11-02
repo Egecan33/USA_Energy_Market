@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-09-25'
 duration_min: 48
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e68963f1-2a4a-49f0-b502-932d85ca1dea.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-09-25 Everyone is talking (again!) about a coming revival in nuclear power. What needs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-09-25 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e68963f1-2a4a-49f0-b502-932d85ca1dea.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-09-25 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e68963f1-2a4a-49f0-b502-932d85ca1dea.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-09-25 Everyone is talking (again!) about a coming revival in nuclear power. What needs (Transcript)|Transcript]]
 
 At Climate Week NYC continues, the hottest topic is the question of how to meet growing demand for electricity while cutting emissions. In New York State, electricity use is expected to increase by 25% over the next 15 years. To meet that demand, the state plans to add tens of gigawatts or renewables. But that is not enough. It also wants more “dispatchable, emissions-free” power to keep the grid stable, and that includes new nuclear reactors.
 

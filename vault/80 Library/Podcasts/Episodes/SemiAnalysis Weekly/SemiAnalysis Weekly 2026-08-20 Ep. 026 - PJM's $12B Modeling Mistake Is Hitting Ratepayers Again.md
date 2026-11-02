@@ -5,13 +5,14 @@ show: SemiAnalysis Weekly
 date: '2026-08-20'
 duration_min: 43
 episode_url: https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--026---PJMs-12B-Modeling-Mistake-Is-Hitting-Ratepayers-Again-Datacenter--Energy--Robert-Boswall--Jordan-Nanos-e3nkns1
+transcript: '[[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM''s $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[SemiAnalysis Weekly]] · 2026-08-20 · [Listen](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--026---PJMs-12B-Modeling-Mistake-Is-Hitting-Ratepayers-Again-Datacenter--Energy--Robert-Boswall--Jordan-Nanos-e3nkns1)
+[[SemiAnalysis Weekly]] · 2026-08-20 · [Listen](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--026---PJMs-12B-Modeling-Mistake-Is-Hitting-Ratepayers-Again-Datacenter--Energy--Robert-Boswall--Jordan-Nanos-e3nkns1) · [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)|Transcript]]
 
 [[PJM Interconnection|PJM]] overpaid $12 billion across two capacity auctions, and the same modeling error is set to repeat in an upcoming emergency auction. Robert Boswall (@RobertBoswall) and Jordan Nanos (@JordanNanos) break down how the largest grid in America, 13 states and 66 million people, inflates demand while constraining supply.
 

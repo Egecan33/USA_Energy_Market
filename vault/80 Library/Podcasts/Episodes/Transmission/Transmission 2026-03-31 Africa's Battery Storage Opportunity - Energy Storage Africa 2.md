@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-03-31'
 duration_min: 42
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ysf5g4qwww
+transcript: '[[Transmission 2026-03-31 Africa''s Battery Storage Opportunity - Energy Storage Africa 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2026-03-31 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ysf5g4qwww)
+[[Transmission]] · 2026-03-31 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ysf5g4qwww) · [[Transmission 2026-03-31 Africa's Battery Storage Opportunity - Energy Storage Africa 2 (Transcript)|Transcript]]
 
 [[Battery Energy Storage System|Battery storage]] in Africa is one of the most misunderstood opportunities in global energy. Only 8% of the continent’s hydro power has been tapped. In Malawi, just 14% of the population is connected to the grid. Africa needs to add an estimated 100 GW of capacity in the next decade and the fastest way is with renewables and storage. Michael Cupit develops BESS projects in Malawi and Kenya, and he’s spent years working inside the gap between how these markets look from the outside and how they actually operate on the ground.
 

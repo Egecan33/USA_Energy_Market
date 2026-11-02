@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-09-22'
 duration_min: 12
 episode_url: https://hubflow.podbean.com/e/from-data-centers-to-lng-%e2%80%93-the-coming-surge-in-natural-gas-demand/
+transcript: '[[NGI''s Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-09-22 · [Listen](https://hubflow.podbean.com/e/from-data-centers-to-lng-%e2%80%93-the-coming-surge-in-natural-gas-demand/)
+[[NGI's Hub & Flow]] · 2025-09-22 · [Listen](https://hubflow.podbean.com/e/from-data-centers-to-lng-%e2%80%93-the-coming-surge-in-natural-gas-demand/) · [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)|Transcript]]
 
 NGI’s managing editor of markets Kevin Dobbs joins colleague Leticia Gonzales, managing director of North American natural gas pricing, to size up the state of the U.S. natural gas market facing a demand explosion unlike anything it's seen in years.
 

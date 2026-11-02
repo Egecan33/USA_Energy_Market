@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-10-22'
 duration_min: 34
 episode_url: https://soundcloud.com/user-755104578/172-what-are-microreactors-and-how-soon-could-we-see-one-in-operation
+transcript: '[[The POWER Podcast 2024-10-22 172. What Are Microreactors and How Soon Could We See One in Operation (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2024-10-22 · [Listen](https://soundcloud.com/user-755104578/172-what-are-microreactors-and-how-soon-could-we-see-one-in-operation)
+[[The POWER Podcast]] · 2024-10-22 · [Listen](https://soundcloud.com/user-755104578/172-what-are-microreactors-and-how-soon-could-we-see-one-in-operation) · [[The POWER Podcast 2024-10-22 172. What Are Microreactors and How Soon Could We See One in Operation (Transcript)|Transcript]]
 
 Microreactors are a class of very small modular reactors targeted for non-conventional nuclear markets. The U.S. [[US Department of Energy|Department of Energy]] (DOE) supports a variety of advanced reactor designs, including gas, liquid-metal, molten-salt, and heat-pipe-cooled concepts. In the U.S., [[Microreactor|microreactor]] developers are currently focused on designs that could be deployed as early as the mid-2020s.
 The key features of microreactors that distinguish them from other reactor types mainly revolve around their size. Microreactors typically produce less than 20 MW of thermal output. The size obviously allows a much smaller footprint than traditional nuclear power reactors. It also allows for factory fabrication and easier transportability.

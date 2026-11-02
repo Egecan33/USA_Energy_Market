@@ -5,13 +5,14 @@ show: NGI's Hub & Flow
 date: '2025-08-06'
 duration_min: 19
 episode_url: https://hubflow.podbean.com/e/pemex-us-energy-shifts-%e2%80%93-what-s-next-for-mexicos-natural-gas-future-with-francisco-monaldi/
+transcript: '[[NGI''s Hub & Flow 2025-08-06 Pemex, U.S. Energy Shifts – What’s Next for Mexico''s Natural Gas Future (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[NGI's Hub & Flow]] · 2025-08-06 · [Listen](https://hubflow.podbean.com/e/pemex-us-energy-shifts-%e2%80%93-what-s-next-for-mexicos-natural-gas-future-with-francisco-monaldi/)
+[[NGI's Hub & Flow]] · 2025-08-06 · [Listen](https://hubflow.podbean.com/e/pemex-us-energy-shifts-%e2%80%93-what-s-next-for-mexicos-natural-gas-future-with-francisco-monaldi/) · [[NGI's Hub & Flow 2025-08-06 Pemex, U.S. Energy Shifts – What’s Next for Mexico's Natural Gas Future (Transcript)|Transcript]]
 
 In the latest episode of NGI’s Hub & Flow podcast, NGI’s Christopher Lenton, managing editor of Mexico, sits down with Rice University’s Francisco Monaldi, director of the Latin America Energy Program at the Baker Institute.
 

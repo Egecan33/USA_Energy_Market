@@ -5,13 +5,14 @@ show: Factor This
 date: '2026-08-07'
 duration_min: 18
 episode_url: https://www.buzzsprout.com/1977342/episodes/19615450-this-week-in-cleantech-08-07-2026-with-speed-to-power-in-mind-data-centers-are-eyeing-fuel-cells.mp3
+transcript: '[[Factor This 2026-08-07 This Week in Cleantech (08 07 2026) - With speed to power in mind, data centers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Factor This]] · 2026-08-07 · [Listen](https://www.buzzsprout.com/1977342/episodes/19615450-this-week-in-cleantech-08-07-2026-with-speed-to-power-in-mind-data-centers-are-eyeing-fuel-cells.mp3)
+[[Factor This]] · 2026-08-07 · [Listen](https://www.buzzsprout.com/1977342/episodes/19615450-this-week-in-cleantech-08-07-2026-with-speed-to-power-in-mind-data-centers-are-eyeing-fuel-cells.mp3) · [[Factor This 2026-08-07 This Week in Cleantech (08 07 2026) - With speed to power in mind, data centers (Transcript)|Transcript]]
 
 Tell us what you think of the show!
 

@@ -35,7 +35,7 @@ Trade journal writing for the industry it covers.
 
 - Catalogued episodes: 63
 - Episode notes: 6
-- Transcripts: 0
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes

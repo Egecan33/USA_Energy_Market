@@ -5,13 +5,14 @@ show: Factor This
 date: '2025-10-31'
 duration_min: 23
 episode_url: https://www.buzzsprout.com/1977342/episodes/18111507-this-week-in-cleantech-10-31-2025-are-data-centers-really-to-blame-for-rising-electricity-costs.mp3
+transcript: '[[Factor This 2025-10-31 This Week in Cleantech (10 31 2025) - Are data centers really to blame for (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Factor This]] · 2025-10-31 · [Listen](https://www.buzzsprout.com/1977342/episodes/18111507-this-week-in-cleantech-10-31-2025-are-data-centers-really-to-blame-for-rising-electricity-costs.mp3)
+[[Factor This]] · 2025-10-31 · [Listen](https://www.buzzsprout.com/1977342/episodes/18111507-this-week-in-cleantech-10-31-2025-are-data-centers-really-to-blame-for-rising-electricity-costs.mp3) · [[Factor This 2025-10-31 This Week in Cleantech (10 31 2025) - Are data centers really to blame for (Transcript)|Transcript]]
 
 Tell us what you think of the show!
 

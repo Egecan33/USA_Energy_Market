@@ -5,13 +5,14 @@ show: 'PLMA: Load Management Dialogues'
 date: '2026-10-16'
 duration_min: 19
 episode_url: https://www.buzzsprout.com/278744/episodes/19973412-10-15-2026-plma-load-management-dialogue-control-vs-cost-the-battle-between-virtual-power-plants-and-dynamic-rates-the-battle-continues.mp3
+transcript: '[[PLMA Load Management Dialogues 2026-10-16 10 15 2026 - PLMA Load Management Dialogue Control vs. Cost (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[PLMA Load Management Dialogues]] · 2026-10-16 · [Listen](https://www.buzzsprout.com/278744/episodes/19973412-10-15-2026-plma-load-management-dialogue-control-vs-cost-the-battle-between-virtual-power-plants-and-dynamic-rates-the-battle-continues.mp3)
+[[PLMA Load Management Dialogues]] · 2026-10-16 · [Listen](https://www.buzzsprout.com/278744/episodes/19973412-10-15-2026-plma-load-management-dialogue-control-vs-cost-the-battle-between-virtual-power-plants-and-dynamic-rates-the-battle-continues.mp3) · [[PLMA Load Management Dialogues 2026-10-16 10 15 2026 - PLMA Load Management Dialogue Control vs. Cost (Transcript)|Transcript]]
 
 Control vs. Cost: The Battle Between [[Virtual Power Plant|Virtual Power Plants]] and Dynamic Rates - The Battle Continues
 

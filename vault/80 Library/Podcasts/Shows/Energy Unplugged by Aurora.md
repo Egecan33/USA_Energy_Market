@@ -38,7 +38,7 @@ Consultancy promoting its market models, with international guests.
 
 - Catalogued episodes: 360
 - Episode notes: 3
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

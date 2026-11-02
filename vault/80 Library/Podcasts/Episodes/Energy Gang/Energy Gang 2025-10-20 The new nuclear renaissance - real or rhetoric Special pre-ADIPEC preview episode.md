@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-10-20'
 duration_min: 38
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/4669fdaf-4c4b-4558-aadd-971a9922db58.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-10-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/4669fdaf-4c4b-4558-aadd-971a9922db58.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-10-20 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/4669fdaf-4c4b-4558-aadd-971a9922db58.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)|Transcript]]
 
 Nuclear power is back at the centre of the global energy conversation again. Is a real renaissance in the industry under way? Or are we just in another moment of excitement before familiar challenges emerge and the hype cycle turns down again?
 

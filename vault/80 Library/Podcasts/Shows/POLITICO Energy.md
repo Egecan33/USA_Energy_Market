@@ -45,7 +45,7 @@ Newsroom reporting with ad sponsors; strong on Washington process, thin on marke
 
 - Catalogued episodes: 1600
 - Episode notes: 71
-- Transcripts: 34
+- Transcripts: 61
 - Mined episodes: 2
 
 ## Episodes

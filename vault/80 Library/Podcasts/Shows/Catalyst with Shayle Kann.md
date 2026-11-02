@@ -47,7 +47,7 @@ Host leads early-stage investing at Energy Impact Partners and the show takes sp
 
 - Catalogued episodes: 282
 - Episode notes: 94
-- Transcripts: 78
+- Transcripts: 86
 - Mined episodes: 4
 
 ## Episodes

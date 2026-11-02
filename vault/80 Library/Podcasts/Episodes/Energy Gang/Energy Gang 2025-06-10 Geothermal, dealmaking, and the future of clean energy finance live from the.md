@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-06-10'
 duration_min: 72
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/00bb3134-d22b-4645-b5f3-d99c63f89788.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-06-10 Geothermal, dealmaking, and the future of clean energy finance live from the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-06-10 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/00bb3134-d22b-4645-b5f3-d99c63f89788.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-06-10 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/00bb3134-d22b-4645-b5f3-d99c63f89788.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-06-10 Geothermal, dealmaking, and the future of clean energy finance live from the (Transcript)|Transcript]]
 
 In the third and final special episode recorded live from the [[American Council on Renewable Energy|ACORE]] Finance Forum, host Ed Crooks and regular guest Amy Myers Jaffe talk to industry leaders to explore some key issues in renewable energy technology and finance.
 

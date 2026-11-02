@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-11-06'
 duration_min: 32
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=8g1u0pdjb9
+transcript: '[[Transmission 2025-11-06 Building Britain’s biggest battery energy storage system with Lisa Mackay 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2025-11-06 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=8g1u0pdjb9)
+[[Transmission]] · 2025-11-06 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=8g1u0pdjb9) · [[Transmission 2025-11-06 Building Britain’s biggest battery energy storage system with Lisa Mackay 2 (Transcript)|Transcript]]
 
 As Great Britain connects its largest battery to the grid, the spotlight isn’t just on the technology - it’s also on the execution. Delivering storage at this scale requires coordination across engineering, operations, and markets. From grid connection challenges to day-to-day performance, success depends on much more than megawatts and megawatt-hours — it’s about precision, planning, and people.
 

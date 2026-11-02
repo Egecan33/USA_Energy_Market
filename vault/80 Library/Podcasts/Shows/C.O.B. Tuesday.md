@@ -47,7 +47,7 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 
 - Catalogued episodes: 393
 - Episode notes: 100
-- Transcripts: 81
+- Transcripts: 97
 - Mined episodes: 28
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2024-06-13'
 duration_min: 43
 episode_url: https://traffic.megaphone.fm/PSMI9293198780.mp3?updated=1718287360
+transcript: '[[Catalyst with Shayle Kann 2024-06-13 Under the hood of data center power demand (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2024-06-13 · [Listen](https://traffic.megaphone.fm/PSMI9293198780.mp3?updated=1718287360)
+[[Catalyst with Shayle Kann]] · 2024-06-13 · [Listen](https://traffic.megaphone.fm/PSMI9293198780.mp3?updated=1718287360) · [[Catalyst with Shayle Kann 2024-06-13 Under the hood of data center power demand (Transcript)|Transcript]]
 
 Driven by the AI boom, data centers’ energy demand could account for 9% of U.S. power generation by 2030, according to the [[Electric Power Research Institute]]. That's more than double current usage.
 

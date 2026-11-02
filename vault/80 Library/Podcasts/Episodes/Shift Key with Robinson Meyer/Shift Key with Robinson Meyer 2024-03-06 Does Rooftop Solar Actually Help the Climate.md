@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-03-06'
 duration_min: 48
 episode_url: https://heatmap.news
+transcript: '[[Shift Key with Robinson Meyer 2024-03-06 Does Rooftop Solar Actually Help the Climate (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-03-06 · [Listen](https://heatmap.news)
+[[Shift Key with Robinson Meyer]] · 2024-03-06 · [Listen](https://heatmap.news) · [[Shift Key with Robinson Meyer 2024-03-06 Does Rooftop Solar Actually Help the Climate (Transcript)|Transcript]]
 
 For a few weeks now, [[Heatmap]]’s staff writer, Emily Pontecorvo, has been trying to figure out if installing [[Behind-the-Meter Solar|rooftop solar]] panels on your home actually reduces carbon pollution in a systematic way. In other words: If you own a home, and install solar panels on it, are you doing anything to change how much fossil fuel gets burned in your region or around the world? Or — somewhat counterintuitively — will your panels just increase the cost of electricity near you while shifting demand for those fossil fuels around?
 

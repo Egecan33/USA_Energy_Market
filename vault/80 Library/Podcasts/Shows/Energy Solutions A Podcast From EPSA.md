@@ -39,7 +39,7 @@ Trade group for competitive power suppliers, so it argues for markets that pay t
 
 - Catalogued episodes: 78
 - Episode notes: 7
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

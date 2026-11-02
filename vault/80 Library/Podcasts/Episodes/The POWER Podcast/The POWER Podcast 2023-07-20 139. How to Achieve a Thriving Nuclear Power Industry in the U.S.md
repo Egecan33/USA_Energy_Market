@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-07-20'
 duration_min: 31
 episode_url: https://soundcloud.com/user-755104578/139-how-to-achieve-a-thriving-nuclear-power-industry-in-the-us
+transcript: '[[The POWER Podcast 2023-07-20 139. How to Achieve a Thriving Nuclear Power Industry in the U.S (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2023-07-20 · [Listen](https://soundcloud.com/user-755104578/139-how-to-achieve-a-thriving-nuclear-power-industry-in-the-us)
+[[The POWER Podcast]] · 2023-07-20 · [Listen](https://soundcloud.com/user-755104578/139-how-to-achieve-a-thriving-nuclear-power-industry-in-the-us) · [[The POWER Podcast 2023-07-20 139. How to Achieve a Thriving Nuclear Power Industry in the U.S (Transcript)|Transcript]]
 
 There are many reasons to be excited about the U.S. nuclear power industry and its potential for growth. For activists focused on climate change, its carbon-free attribute makes it a viable long-term power resource. Additionally, its around-the-clock generating capability makes it a vital option in a world increasingly filled with intermittent renewables. Furthermore, new technology that incorporates passive safety features lessen the dangers associated with reactors, making units appealing even to companies outside of the power generating sector, such as chemical producer Dow Inc. and steel manufacturer Nucor Corp.
 Yet, there are numerous challenges facing the industry that could thwart the growth predicted by optimistic observers. John Kotek, senior vice president for Policy and Public Affairs with the [[Nuclear Energy Institute]] (NEI), the trade association for the nuclear energy technologies industry, outlined a handful of major obstacles that must be overcome to ensure future success of the nuclear industry.

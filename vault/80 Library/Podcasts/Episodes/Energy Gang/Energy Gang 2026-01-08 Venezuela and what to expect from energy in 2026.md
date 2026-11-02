@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-01-08'
 duration_min: 52
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/85ac9149-350d-4054-8cb8-1c8601a5d2a3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-01-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/85ac9149-350d-4054-8cb8-1c8601a5d2a3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-01-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/85ac9149-350d-4054-8cb8-1c8601a5d2a3.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)|Transcript]]
 
 The new year has only just begun, and already we have seen an event with massive significance for the world of energy. The US operation to remove Venezuelan President Nicolás Maduro opens a new era for a country that holds – according to some definitions – the world’s largest oil reserves.
 

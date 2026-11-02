@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2025-12-08'
 duration_min: 25
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-7---Met-Coal-Pops--Gas-Surges-Coal-Stocks-Wake-Up-e3c143j
+transcript: '[[The Coal Trader 2025-12-08 Episode 7 - Met Coal Pops, Gas Surges Coal Stocks Wake Up (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The Coal Trader]] · 2025-12-08 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-7---Met-Coal-Pops--Gas-Surges-Coal-Stocks-Wake-Up-e3c143j)
+[[The Coal Trader]] · 2025-12-08 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-7---Met-Coal-Pops--Gas-Surges-Coal-Stocks-Wake-Up-e3c143j) · [[The Coal Trader 2025-12-08 Episode 7 - Met Coal Pops, Gas Surges Coal Stocks Wake Up (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

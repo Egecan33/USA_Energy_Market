@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2022-01-13'
 duration_min: 12
 episode_url: https://globaloil.libsyn.com/us-crude-oil-exports-here-to-stay-as-world-demand-continues-to-recover-in-2022
+transcript: '[[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Oil Markets]] · 2022-01-13 · [Listen](https://globaloil.libsyn.com/us-crude-oil-exports-here-to-stay-as-world-demand-continues-to-recover-in-2022)
+[[Oil Markets]] · 2022-01-13 · [Listen](https://globaloil.libsyn.com/us-crude-oil-exports-here-to-stay-as-world-demand-continues-to-recover-in-2022) · [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)|Transcript]]
 
 Looking ahead into 2022, US crude oil export flows will continue to recover and grow as demand and prices surge, but will we see export volumes return to the record levels we were seeing a couple of years ago?
 

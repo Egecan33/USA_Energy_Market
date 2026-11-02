@@ -51,7 +51,7 @@ Hosts are a UT Austin researcher and a Texas advanced energy trade group leader,
 
 - Catalogued episodes: 119
 - Episode notes: 83
-- Transcripts: 77
+- Transcripts: 83
 - Mined episodes: 13
 
 ## Episodes

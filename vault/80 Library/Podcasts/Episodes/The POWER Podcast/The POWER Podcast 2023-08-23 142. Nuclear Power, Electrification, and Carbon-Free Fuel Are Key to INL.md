@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-08-23'
 duration_min: 46
 episode_url: https://soundcloud.com/user-755104578/142-nuclear-power-electrification-and-carbon-free-fuel-are-key-to-inl-achieving-net-zero-by-2031
+transcript: '[[The POWER Podcast 2023-08-23 142. Nuclear Power, Electrification, and Carbon-Free Fuel Are Key to INL (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2023-08-23 · [Listen](https://soundcloud.com/user-755104578/142-nuclear-power-electrification-and-carbon-free-fuel-are-key-to-inl-achieving-net-zero-by-2031)
+[[The POWER Podcast]] · 2023-08-23 · [Listen](https://soundcloud.com/user-755104578/142-nuclear-power-electrification-and-carbon-free-fuel-are-key-to-inl-achieving-net-zero-by-2031) · [[The POWER Podcast 2023-08-23 142. Nuclear Power, Electrification, and Carbon-Free Fuel Are Key to INL (Transcript)|Transcript]]
 
 In 2021, Idaho National Laboratory (INL) Director John Wagner set a lofty goal for the lab to achieve net-zero carbon emissions within 10 years. An uninformed observer might think that would be an easy task for an organization as focused on energy as INL, but it’s important to recognize that the lab is spread over nearly 900 square miles—about three-quarters the size of the state of Rhode Island.
 To shuttle the lab’s nearly 5,400 employees everywhere they need to go across that vast territory, INL has a fleet of about 85 motor coaches with an operating schedule that runs 24 hours a day, seven days a week. With all the transportation and 357 buildings to heat and cool throughout the year, achieving net-zero is a significant challenge.

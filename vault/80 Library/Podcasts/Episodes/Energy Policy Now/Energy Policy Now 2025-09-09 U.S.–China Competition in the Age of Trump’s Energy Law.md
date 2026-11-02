@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2025-09-09'
 duration_min: 40
 episode_url: https://omny.fm/shows/energy-policy-now/u-s-china-competition-in-the-age-of-trump-s-energy-law
+transcript: '[[Energy Policy Now 2025-09-09 U.S.–China Competition in the Age of Trump’s Energy Law (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2025-09-09 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-china-competition-in-the-age-of-trump-s-energy-law)
+[[Energy Policy Now]] · 2025-09-09 · [Listen](https://omny.fm/shows/energy-policy-now/u-s-china-competition-in-the-age-of-trump-s-energy-law) · [[Energy Policy Now 2025-09-09 U.S.–China Competition in the Age of Trump’s Energy Law (Transcript)|Transcript]]
 
 Trump’s [[One Big Beautiful Bill Act]] reorients U.S. energy policy, redefining its rivalry with China and the global transition.
 

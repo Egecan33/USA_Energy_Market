@@ -39,7 +39,7 @@ Independent research institute with a non-US framing.
 
 - Catalogued episodes: 12
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

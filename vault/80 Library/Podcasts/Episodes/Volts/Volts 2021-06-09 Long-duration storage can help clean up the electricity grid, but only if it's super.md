@@ -5,13 +5,14 @@ show: Volts
 date: '2021-06-09'
 duration_min: 26
 episode_url: https://www.volts.wtf/p/long-duration-storage-can-help-clean
+transcript: '[[Volts 2021-06-09 Long-duration storage can help clean up the electricity grid, but only if it''s super (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Volts]] · 2021-06-09 · [Listen](https://www.volts.wtf/p/long-duration-storage-can-help-clean)
+[[Volts]] · 2021-06-09 · [Listen](https://www.volts.wtf/p/long-duration-storage-can-help-clean) · [[Volts 2021-06-09 Long-duration storage can help clean up the electricity grid, but only if it's super (Transcript)|Transcript]]
 
 Here at Volts, I recently spent a week … OK, a month writing about batteries, which store energy for electronic devices, electric vehicles, and, at least for short periods of time (four to six hours), the power grid.
 

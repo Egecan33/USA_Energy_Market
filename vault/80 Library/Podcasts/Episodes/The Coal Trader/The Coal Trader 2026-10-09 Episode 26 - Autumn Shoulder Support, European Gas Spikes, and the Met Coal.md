@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2026-10-09'
 duration_min: 57
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-26---Autumn-Shoulder-Support--European-Gas-Spikes--and-the-Met-Coal-Floor-e3q8ja6
+transcript: '[[The Coal Trader 2026-10-09 Episode 26 - Autumn Shoulder Support, European Gas Spikes, and the Met Coal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The Coal Trader]] · 2026-10-09 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-26---Autumn-Shoulder-Support--European-Gas-Spikes--and-the-Met-Coal-Floor-e3q8ja6)
+[[The Coal Trader]] · 2026-10-09 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-26---Autumn-Shoulder-Support--European-Gas-Spikes--and-the-Met-Coal-Floor-e3q8ja6) · [[The Coal Trader 2026-10-09 Episode 26 - Autumn Shoulder Support, European Gas Spikes, and the Met Coal (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

@@ -36,7 +36,7 @@ Utility-funded research institute, technically strong and industry-aligned.
 
 - Catalogued episodes: 90
 - Episode notes: 6
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

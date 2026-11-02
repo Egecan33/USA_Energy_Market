@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-01-06'
 duration_min: 51
 episode_url: https://omny.fm/shows/energy-policy-now/why-a-new-gas-power-boom-is-putting-methane-emissions-back-in-the-spotlight
+transcript: '[[Energy Policy Now 2026-01-06 Why a New Gas Power Boom Is Putting Methane Emissions Back in the Spotlight (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-01-06 · [Listen](https://omny.fm/shows/energy-policy-now/why-a-new-gas-power-boom-is-putting-methane-emissions-back-in-the-spotlight)
+[[Energy Policy Now]] · 2026-01-06 · [Listen](https://omny.fm/shows/energy-policy-now/why-a-new-gas-power-boom-is-putting-methane-emissions-back-in-the-spotlight) · [[Energy Policy Now 2026-01-06 Why a New Gas Power Boom Is Putting Methane Emissions Back in the Spotlight (Transcript)|Transcript]]
 
 Gas-fired power is back in favor in the United States, but methane emissions threaten its credibility.
 

@@ -5,13 +5,14 @@ show: SunCast
 date: '2025-12-04'
 duration_min: 19
 episode_url: https://resourcelabs.co/suncast-episodes/879-speed-to-power-is-the-new-race-but-can-the-grid-keep-up-hugo-mena-electric-power-engineers
+transcript: '[[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[SunCast]] · 2025-12-04 · [Listen](https://resourcelabs.co/suncast-episodes/879-speed-to-power-is-the-new-race-but-can-the-grid-keep-up-hugo-mena-electric-power-engineers)
+[[SunCast]] · 2025-12-04 · [Listen](https://resourcelabs.co/suncast-episodes/879-speed-to-power-is-the-new-race-but-can-the-grid-keep-up-hugo-mena-electric-power-engineers) · [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)|Transcript]]
 
 “[[Speed to Power]]” is the new race — but can the grid keep up?
 

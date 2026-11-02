@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-11-04'
 duration_min: 61
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/279dbe39-9ba9-4267-9b89-7aaa7d7f6de7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-11-04 Speed to power how can America accelerate the build-out of the next grid special (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-11-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/279dbe39-9ba9-4267-9b89-7aaa7d7f6de7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-11-04 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/279dbe39-9ba9-4267-9b89-7aaa7d7f6de7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-11-04 Speed to power how can America accelerate the build-out of the next grid special (Transcript)|Transcript]]
 
 Electricity demand in the US is rising faster than it has in decades, driven by AI and a wave of investment in domestic manufacturing. But with transmission lines and other electricity infrastructure taking years to permit and build, how can America secure the power it needs fast enough to remain competitive?
 

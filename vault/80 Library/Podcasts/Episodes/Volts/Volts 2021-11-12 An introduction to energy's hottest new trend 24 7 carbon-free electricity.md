@@ -5,13 +5,14 @@ show: Volts
 date: '2021-11-12'
 duration_min: 26
 episode_url: https://www.volts.wtf/p/an-introduction-to-energys-hottest
+transcript: '[[Volts 2021-11-12 An introduction to energy''s hottest new trend 24 7 carbon-free electricity (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Volts]] · 2021-11-12 · [Listen](https://www.volts.wtf/p/an-introduction-to-energys-hottest)
+[[Volts]] · 2021-11-12 · [Listen](https://www.volts.wtf/p/an-introduction-to-energys-hottest) · [[Volts 2021-11-12 An introduction to energy's hottest new trend 24 7 carbon-free electricity (Transcript)|Transcript]]
 
 When a company or city claims to be “100 percent powered by clean energy,” what it typically means is that it has tallied up its electricity consumption, purchased an equal amount of carbon-free energy (CFE), and called it even.
 

@@ -143,170 +143,73 @@ uv run kb lint run
 Report failures as they are. Do not mark a note `solid` or `verified` without doing the check
 that status promises.
 
+
 ## Progress
 
-Quota handoff: model work stops after this final checked checkpoint to preserve the owner's
-weekly reserve. Latest observed weekly usage is 80% (2026-11-02 00:40 UTC); leave at least 16%
-and use 82% as the lead ceiling. Start no further model batch without the owner's resume and a
-fresh quota check. Local ASR and its one-shot continuation use no model quota and remain active.
+Last updated 2026-11-02. The owner resumed bounded ASR maintenance. Live ASR continues in the
+original checkout; no process or lock was stopped. Weekly model usage was last observed at
+80%; preserve the owner's minimum 16% reserve, use 82% as the lead ceiling, and start no new
+mining/translation batch without a fresh budget check.
 
-A coherent ASR snapshot was frozen at 2026-11-02 00:38:43 UTC in this isolated worktree:
-32 completed kb-written transcript files copied byte-for-byte and a complete manifest prefix;
-outputs produced after the cutoff stay in the original checkout. The snapshot has 424 of 1,005
-selected episodes with transcript files, 580 pending and one download ReadTimeout failure
-(`politico-energy-2026-02-11-trump-to-tech-companies-your-data`). File presence is not a content
-completeness/accuracy check. Pending audio estimate is 316.14 hours; it is not processed audio.
+The refreshed ASR queue started automatically at 03:42 UTC / 06:42 Istanbul after the original
+run finished. Current process: PID 40682; continuation watcher PID 30073 reports
+`running_refreshed_queue`. Verify actual PID/start/lock/state before any manual action.
 
-Pipeline and required checks pass on that frozen snapshot: 74 rendered, 147 links added,
-7,070 notes / 46,318 search rows, Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates,
-vault lint 0 errors / 2,887 warnings. HTML is 5,806,497 bytes. Code was already checked in a
-fresh CPython 3.12.11 environment; this checkpoint adds data/status only. Preservation record:
-`docs/handoff/asr-night-checkpoint.json`; publishing notes beside it. The original ASR PID
-72679 and watcher PID 30073 were confirmed alive; watcher state was `waiting_for_original`.
-Check actual state/process identities before any manual ASR invocation. Do not remove locks,
-start a second queue, recorrect while mining, or clean the original untracked ASR outputs.
+This checkpoint freezes completed outputs at 06:23 UTC: 403 new kb-written transcript files
+copied verbatim into the isolated worktree, with a complete manifest prefix and per-file hashes.
+Snapshot selection-wide status: 736 files present, 265 pending, four failures among 1,005 IDs.
+Estimated pending audio: 153.83 hours; this is not processed audio. File presence does not prove
+completeness. Original outputs after the cutoff remain local for the next checkpoint.
 
-Document bibliography repair #31 is published on main at `d94f9ad`, CI `41368139309` green. Opt-in
-`prefer_registry_metadata` preserves curated nonempty identity fields; exact `kb papers resolve
---id <id>` filters before updates and applies existing-row curation without another lookup.
-Default catalogue precedence and acquisition/OCR behavior remain covered by regressions.
-The authoritative merchant shard now opts in. `kb` corrected only title/authors/year for that
-one row; all 1,094 other raw catalogue rows and source/mining/paper-manifest hashes are unchanged.
-The generated note and source card show the correct 2005 bibliography with the explicit
-February 2003 WP9534 text caveat. No final-article identity or verified-status upgrade is claimed.
+All four failures are downloads: three ReadTimeout events and one MP4 exceeding the 1 GB cap.
+The three Transmission failures have same-title/date MP3 counterparts with transcripts; content
+identity is not independently certified, so never copy/rename a transcript to hide a failed ID.
+Politico's older timeout is scheduled at the current run's tail. Newly failed entries are not
+retried inside that run. Track media-edition handling in #32 and outcomes in #10; preserve size/
+time limits and avoid unbounded automatic retries. See `docs/handoff/asr-failure-triage.md`.
 
-Fresh CPython 3.12.11 clone: Ruff, 3,695 Python tests, 575 Node tests, 122 mined gates, vault
-lint 0 errors / 2,887 warnings, build, payload, installed-English and offline Chrome checks pass.
-HTML remains 5,806,477 bytes with all 6,539 evidence records and four English / 71 Turkish
-variants. Three lesson-browser cases plus eight source-card combinations pass. Candidate
-source/clone file hashes stay frozen. Receipts: `docs/handoff/document-metadata-*.md` and
-`document-metadata-preservation.json`; architecture documents the new supported workflow.
-Latest functional code `d94f9ad` is green remotely; the new data/status checkpoint gets its own CI.
-This was the final quota-bounded repair. Model work stops after the checked ASR/status checkpoint;
-remaining work is tracked in open issues #2–#12. Do not start another batch now.
+Pipeline refreshed: 857 notes rendered, 1,583 links added, 7,473 notes / 58,987 search rows.
+Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates and vault lint pass; lint has zero
+errors and 2,887 existing warnings. Full dashboard: 5,806,809 bytes. Functional code is unchanged
+from d94f9ad, independently checked in a fresh CPython 3.12.11 environment and green main CI.
+Prior data checkpoint 9f2cba1 also has green CI 41368861147. Check the new snapshot's remote CI
+after publishing. Snapshot record: `docs/handoff/asr-morning-checkpoint.json`.
 
-The merchant-transmission batch (#29) and registry short-alias repair (#30) are published
-on main as `6e2adf7`; main CI `41367002564` is green.
-`joskow2005merchant` adds 15 findings and nine mental models after all 65 supplied pages were
-read and independently checked. The actual source is February 2003 NBER WP9534; no final-2005
-identity is claimed. The SFT lesson now distinguishes revenue adequacy from investment efficiency,
-with a dated primary-source citation; its 126 math tokens and complete quiz stay unchanged.
-Registry merging now respects both owner-local case-insensitive blocks and case-sensitive short
-aliases across owners. Independent review caught and resolved an initial local-block regression.
-The real taxonomy refresh changed only Reactive Power's unintended VAR block; VaR stays blocked.
-
-Fresh CPython 3.12.11 clone: Ruff, 3,682 Python tests, 575 Node tests, all 122 mined gates and
-vault lint 0 errors / 2,887 warnings pass. Full HTML is 5,806,477 bytes with all 6,539 evidence
-records, four English and 71 Turkish variants. Three actual offline Chrome cases and the lead's
-12 SFT layout/theme/UI-language checks pass. Build/source bytes stayed frozen during checks.
-Pipeline: 256 rendered, 0 new stubs, 522 links added, 7,038 notes / 45,160 search rows indexed.
-Receipts: `docs/handoff/merchant-transmission-mining.md`, `merchant-transmission-review.md`,
-`registry-merge-review.md`, `registry-merge-fix-review.md`, `merchant-batch-clean-environment.md`.
-The new batch's remote CI must be checked after publication. Next bounded task is #31: repair
-incorrect resolved bibliography through supported registry/resolver inputs; see the prompt below.
-Source extraction/lesson version limits remain explicit while that pre-existing catalogue issue
-is open. Worktree: `/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`.
-
-Language-switch foundation is on main at `83949de` (main CI `41362881890` green); ASR/data
-checkpoint `91c9b81` also has green main CI `41364790060`. The first four English lessons are
-now installed with approved paired Turkish corrections: `kurumlar`, `piyasa-haritasi`,
-`para-akisi`, `nodal-tek-fiyat`. 67 English lessons remain. All retain draft status and original
-as_of 2026-11-01. The original 71-file move was byte-preserving; these later paired edits are
-intentional and separately recorded. Source annotations retain their actual Turkish language.
-
-This English batch passed in a fresh CPython 3.12.11 clone: Ruff, 3,674 Python tests, 575 Node
-tests, 121 mined gates, vault lint 0 errors / 2,887 existing warnings. Actual offline Chrome
-passed three cases covering 48 lesson/layout/theme/language combinations, saved quiz answers
-through language/reload, and remaining Turkish fallback. Mobile/desktop views were inspected.
-HTML is 5,798,305 bytes with all 6,524 evidence records. All eight variant hashes, 680 rendered
-math expressions, arithmetic replays and independent scoped/final reviews are recorded in
-`docs/handoff/english-lessons/README.md` and linked receipts. Main CI `41365359045` is green for `22abe20`.
-
-GitHub is the queue: #1 and #13–#23 are closed for the foundation. #24–#28 are addressed by
-this batch; #2 stays open at 4/71. #3 retains broader primary-source audits: scoped corrections
-do not certify every historical/current rule. Continue with "Translate a lesson", "Mine a
-source" and "Refresh a lesson from evidence" below. Managed worktree:
-`/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`; plan:
-`docs/superpowers/plans/2026-11-02-english-lessons.md`. Temporary drafts have permanent receipts.
-
-ASR snapshot at 2026-11-02 03:00 local: original PID 72679 is alive; selected inventory is
-404 with transcript files, 601 pending, 0 latest failures. `audio_h=327.83` estimates PENDING
-audio, not processed hours. File existence does not establish transcript completeness.
-The one-shot local continuation watcher PID 30073 is confirmed waiting for that exact original
-process identity to end. Inspect `data/cache/asr-continuation/state.json` and `watch.log` before
-manually starting another run. It then invokes `caffeinate -i uv run kb asr run` once under the
-normal ASR lock; output goes to `refreshed-asr.log`. It never removes locks or runs recorrect.
-A run may leave failed/skipped sources; inspect status afterwards. Local processing uses no
-model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
-
-Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 80% at 2026-11-02 00:40 UTC.
-At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
-records before substantial batches and record the latest value when stopping.
-
-Last updated 2026-11-02. Work resumed with the selection scoring/cross-post rework already
-applied. Sponsor-text failures and two real-feed review findings are fixed; 3,633 tests passed here and in a clean
-clone with a fresh environment. Selection was refreshed to 1,005 episodes / 599.9 hours across
-81 shows (715 core, 290 extended). EPTR report recovered and completed; its replayable 205
-arithmetic/solver checks passed independently. Market profiles and data atlas are complete;
-348 populated route/layout/theme checks pass. The first document is mined and its evidence
-has refreshed `muzayedesiz-yeterlilik`, with its historical version and model limits explicit.
-ASR was verified live as PID 72679; it retains its old in-memory queue until it finishes or
-is restarted. Existing report edits and ASR outputs are preserved. Following the recorded
-publishing instruction below, selection fix `ac0e6dc`, report `883c6bf` and alias repairs
-`e37c14c` were pushed to main as Egecan33. Dashboard `6223822` and ingestion `ce74970`
-and lesson refresh `06fc82c` are also pushed. The prior functional
-batch was verified green at `10a7307`; subsequent status-only documentation does not change that tested code.
-
-Live numbers: the board at the top of `README.md`, plus `kb transcripts status`, `kb asr status`,
-`kb papers status` and `kb mined todo`.
-
-The owner asked the lead session to commit and push each finished task to `main` as Egecan33,
-with no attribution. Check code changes in a clean clone first, since a local environment can
-hide a missing dependency. Then run `make readme` and commit that too.
+The lead is authorized to commit/push finished tasks to main as Egecan33, without attribution.
+Keep live ASR outputs intact; validate code changes in a clean environment, refresh README,
+and update GitHub tracking. Use coherent isolated snapshots instead of cleaning/resetting
+live transcript or manifest files.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working; latest batch passes fresh-clone 3,695 Python / 575 Node tests and vault lint; check its new remote CI. Prior main `22abe20` CI green. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
-| Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
-| Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
-| Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | Check the armed one-shot watcher state before manual continuation (#10). After processing, stop mining before `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
-| Selection | Complete and published in `ac0e6dc`: ranking/cross-post rework and sponsor fixes pass 3,633 tests here and in a fresh clone. Independent real-feed review findings fixed and rechecked; refreshed selection includes 290 extended-show episodes. Historical patch: `docs/handoff/selection-wip.patch`; do not reapply | Rerun selection when registries or relevance terms change |
-| Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
-| Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
-| Document mining | Two seminal sources mined: `joskow2007reliability` (supplied May 2004 NBER WP10472) and `joskow2005merchant` (supplied February 2003 NBER WP9534). All 122 extractions validate; both source/lesson integrations preserve historical version and model limits | Continue one source at a time within the weekly reserve; use "Refresh a lesson from evidence" for useful nonredundant findings. Continue broader primary-source/version audits; #31 workflow is now available |
-| EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
-| Dashboard | English-default UI, 71 Turkish draft lessons and four English versions, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. Fresh clone: 575 Node tests and actual offline Chrome checks pass. Full-evidence HTML 5,798,305 bytes. See `docs/handoff/english-lessons/README.md` | Continue the remaining 67 English lessons (#2), broader source audits (#3) and evidence refresh after validated mining batches (#7) |
-| Vault notes | Pipeline refreshed: 7,070 notes indexed (46,318 rows), latest 147 links added. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | Latest batch: Ruff, 3,695 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
+| Software | Main functional revision d94f9ad; 3,695 Python / 575 Node tests pass. Selection and registry merge fixes reviewed; remaining adversarial work is #4 | Review remaining ASR/correction subsystems; investigate confirmed media-edition cases in #32 |
+| Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | Change authoritative shards and use kb registry merge |
+| Selection | 1,005 episodes / 599.9 hours across 81 shows; 715 core and 290 extended | Audit audio/video editions before changing IDs or counts (#32) |
+| Transcripts | Snapshot 736 present / 265 pending / 4 failed; live refreshed queue still runs | Inspect actual process/state/outcomes (#10); stop mining before recorrect; preserve later outputs |
+| Papers | 1,090 resolved, 649 OA, 395 downloaded, 391 extracted; 4 OCR gaps, 559 without open full text | Resume lawful ingestion and OCR work (#11) |
+| Mining | 120 episodes and two documents; all 122 pass the quote/schema gate | One source at a time after the quota check (#7) |
+| Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
+| Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
+| EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
+| Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
+| Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
+| Vault | 7,473 notes / 58,987 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
+| Tracking | Open #2–#12 and #32; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
-Known problems found while mining and writing lessons:
+Known evidence limits and remaining defects:
 
-- Document bibliography provenance (#31): the merchant catalogue identity is repaired through
-  explicit curated metadata and a targeted `kb` write, with raw source/version limits retained.
-  Keep checking downloaded text versions independently of canonical publication years. The
-  opt-in does not audit every other provider record; broader primary-source work remains #3.
-
-- CI on old `215b13c` failed because transcript tests passed `keyword_total` while the committed
-  `ScoredEpisode` lacked it. Published fix `ac0e6dc` resolves that; its CI reached vault lint,
-  which found five pre-existing alias collisions. Published `e37c14c` fixes those too. Check the
-  latest Actions run before calling a newer functional revision green. CI is verified green at `10a7307`;
-  full current tests also pass here and in a clone.
-- Columbia Energy Exchange timing: the parser defect was not reproduced. Three publisher VTT/SRT
-  files themselves encode one second per paragraph; parsed and stored timings match. Of 32 stored
-  transcripts, 27 end before 300 seconds (review candidates), including 11 mined sources. Re-fetching
-  unchanged files cannot fix this. See `docs/handoff/columbia-timestamp-audit.md`; obtain accurate
-  alignment or mark times unusable, then migrate citations/re-mine. Do not invent audio timestamps.
-- Some Volts transcripts are only the free preview and stop mid-episode, for example
-  `volts-2026-10-30-the-climate-case-against-ai-data`.
-- Packet metadata can name the wrong host when a show has an interim host. Mining agents corrected
-  this in their extractions, so `registry/podcasts.yaml` still needs fixing.
-- Note 14: PJM's 2026/27 FTR auction is given as up 98.2% from $1,875.3M to $3,755.8M, but those
-  figures make 100.3%. Note 11: 2025 PJM balancing generator credits are $518.1M, not $397.7M,
-  which is the change column. Lessons avoid both errors.
-- ERCOT Protocols, CAISO tariffs and BPMs, and CME rulebooks could not be read (403s and DNS
-  failures). Lessons mark what rests on secondary sources, so read those first when upgrading a
-  lesson from `taslak` to `dogrulandi`.
+- Columbia publisher timings: 27 of 32 stored sources are review candidates, including 11 mined
+  sources. Parser output matches one-second-per-paragraph source files. Obtain real alignment or
+  mark times unusable; do not invent timestamps (#5, docs/handoff/columbia-timestamp-audit.md).
+- Some Volts sources are free previews ending mid-episode; preserve partial-source limits (#6).
+- Interim podcast hosts still need registry reconciliation (#12).
+- Research note 14's PJM FTR increase is 100.3% from its quoted values, not 98.2%. Note 11's 2025
+  balancing generator credits are $518.1M; $397.7M is the change column. Lessons avoid both errors.
+- Some ERCOT/CAISO/CME primary documents were blocked during research. Lessons keep access and
+  secondary-source limits; draft status is not a completed primary-source audit.
+- Preserve default catalogue precedence. Use explicit prefer_registry_metadata plus targeted
+  papers resolve --id only after verifying curated identity; never edit catalog/text/generated
+  notes manually. A corrected bibliography does not certify the downloaded version.
 
 ## Task Prompts
 
@@ -327,6 +230,15 @@ Give one agent one item. Each prompt stands alone with this file.
 > bounded task from #2–#12: remaining English lessons, primary audits, mining/evidence refresh
 > or synthesis. Update Progress, the relevant task prompt and GitHub issue. No new batch starts
 > while the quota handoff remains in force; no subagent commits or pushes.
+
+### Audit podcast media editions
+
+> Continue #32 from `docs/handoff/asr-failure-triage.md`. The selected Transmission MP4
+> editions failed downloads while same-title/date MP3 editions have transcripts. Confirm actual
+> edition identity from feed/GUID/media metadata before changing selection. Prefer a confirmed
+> usable audio edition, preserve genuinely different content and citation IDs, and keep size/
+> time safeguards. Never copy or rename a transcript to hide a failed video ID. Use reproduced
+> regressions and fresh checks for any code change. Keep the current ASR queue/locks intact.
 
 ### Repair selection
 
@@ -483,7 +395,7 @@ Give one agent one item. Each prompt stands alone with this file.
 <claude-mem-context>
 # Memory Context
 
-# [USA_Energy_Market] recent context, 2026-11-02 3:35am GMT+3
+# [USA_Energy_Market] recent context, 2026-11-02 9:24am GMT+3
 
 Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
 Format: ID TIME TYPE TITLE

@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2025-11-18'
 duration_min: 38
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/71d3d0c8-6d39-4af3-8620-460b7348b6a7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2025-11-18 Energy policy, technology, and utility challenges How industry leaders (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2025-11-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/71d3d0c8-6d39-4af3-8620-460b7348b6a7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2025-11-18 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/71d3d0c8-6d39-4af3-8620-460b7348b6a7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-11-18 Energy policy, technology, and utility challenges How industry leaders (Transcript)|Transcript]]
 
 Utility-scale clean energy projects in development are still facing connection queues and regulatory barriers. RE+ may be done for 2025, but the debate is still going. Host Sylvia Leyva Martinez, Research Director at [[Wood Mackenzie]], sits down with three leaders who are driving progress from different corners of the energy transition, from utility-scale project development to digital grid optimisation and solar system reliability.
 

@@ -38,7 +38,7 @@ Asset services vendor marketing to owners.
 
 - Catalogued episodes: 42
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

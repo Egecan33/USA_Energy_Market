@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2024-05-23'
 duration_min: 42
 episode_url: https://traffic.megaphone.fm/PSMI2855170657.mp3?updated=1716421390
+transcript: '[[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2024-05-23 · [Listen](https://traffic.megaphone.fm/PSMI2855170657.mp3?updated=1716421390)
+[[Catalyst with Shayle Kann]] · 2024-05-23 · [Listen](https://traffic.megaphone.fm/PSMI2855170657.mp3?updated=1716421390) · [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)|Transcript]]
 
 The U.S. [[Behind-the-Meter Solar|rooftop solar]] market has tanked. Residential applications in California, the largest market in the country, plunged 82% from May through November 2023 compared to the same period in 2022. Contractors are going bankrupt. The big culprits are high interest rates and California’s subsidy cuts. But there are some bright spots. Battery attachment rates in California have surged.
 

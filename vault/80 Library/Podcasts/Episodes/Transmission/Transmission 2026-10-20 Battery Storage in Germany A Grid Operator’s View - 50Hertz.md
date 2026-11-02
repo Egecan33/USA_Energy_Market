@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-10-20'
 duration_min: 42
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2dk8hlnaev
+transcript: '[[Transmission 2026-10-20 Battery Storage in Germany A Grid Operator’s View - 50Hertz (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Transmission]] · 2026-10-20 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2dk8hlnaev)
+[[Transmission]] · 2026-10-20 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2dk8hlnaev) · [[Transmission 2026-10-20 Battery Storage in Germany A Grid Operator’s View - 50Hertz (Transcript)|Transcript]]
 
 [[Battery Energy Storage System|Battery storage]] in Germany has a grid connection problem: far more projects want to connect than the grid can take, so Germany has scrapped first come, first served and moved to a maturity-based allocation scheme that rewards projects that are ready to build. But for 50Hertz and Germany's other transmission system operators, connecting BESS is only half the challenge. Merchant batteries could push [[Transmission Congestion|grid congestion]] costs and grid fees up, or bring them down.
 

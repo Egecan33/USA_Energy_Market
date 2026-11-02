@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2025-10-22'
 duration_min: 60
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2025-10-22 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2025-10-22 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)|Transcript]]
 
 Simply operating America’s buildings uses more than a third of the country’s energy. A major chunk of that is temperature control — keeping the indoors cool in the summer and warm in the winter. Heating eats into families’ budgets and burns a tremendous amount of fuel oil and natural gas. But what if we could heat and cool buildings more efficiently, cleanly, and cheaply?
 

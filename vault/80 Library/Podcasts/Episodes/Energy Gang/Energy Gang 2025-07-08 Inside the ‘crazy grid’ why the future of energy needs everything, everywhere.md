@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2025-07-08'
 duration_min: 73
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e1729325-1d13-43f0-9118-95138d6ddbd6.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2025-07-08 Inside the ‘crazy grid’ why the future of energy needs everything, everywhere (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2025-07-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e1729325-1d13-43f0-9118-95138d6ddbd6.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2025-07-08 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e1729325-1d13-43f0-9118-95138d6ddbd6.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-07-08 Inside the ‘crazy grid’ why the future of energy needs everything, everywhere (Transcript)|Transcript]]
 
 Building out the electricity grid was traditionally a predictable and straightforward business. Now it’s like trying to land a jet on a moving aircraft carrier in the dark. That’s a quote from this week’s guest Quinn Nakayama. He’s the senior director of Grid Research and Innovation at Pacific Gas & Electric ([[Pacific Gas and Electric|PG&E]]). He joins host Ed Crooks and regular guest Amy Myers Jaffe to discuss how California is dealing with all the uncertainty created by new demands being placed on the grid: variable renewable generation, electric vehicles, data centers, and more.
 

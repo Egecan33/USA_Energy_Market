@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-05-14'
 duration_min: 29
 episode_url: https://soundcloud.com/user-755104578/161-how-regulatory-burdens-and-misguided-incentives-are-degrading-power-system-reliability
+transcript: '[[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[The POWER Podcast]] · 2024-05-14 · [Listen](https://soundcloud.com/user-755104578/161-how-regulatory-burdens-and-misguided-incentives-are-degrading-power-system-reliability)
+[[The POWER Podcast]] · 2024-05-14 · [Listen](https://soundcloud.com/user-755104578/161-how-regulatory-burdens-and-misguided-incentives-are-degrading-power-system-reliability) · [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)|Transcript]]
 
 It’s no secret that the U.S. electric power system has undergone a remarkable transition that continues today. Coal-fired generation, which was the leading source of power generation during the 20th century, often providing more than half of the country’s electricity supply, fell to about 16.2% of the mix in 2023. Meanwhile, the U.S. solar market installed 32.4 GWdc of electricity-generation capacity last year, a 51% increase from 2022, and the industry’s biggest year by far, exceeding the 30-GWdc threshold for the first time. Solar accounted for 53% of all new electricity-generating capacity added to the U.S. grid in 2023, far greater than natural gas and wind, which were second and third on the list, accounting for 18% and 13% of new additions, respectively.
 But, how is the shift in resources affecting power system reliability? Some experts say it’s not good. “We’ve got a lot of warning lights that appear to be flashing today,” Todd Snitchler, president and CEO of the [[Electric Power Supply Association]] (EPSA), said as a guest on The POWER Podcast. “I say that not just from our perspective, but from [[North American Electric Reliability Corporation|NERC]] [the North American Electric Reliability Corp.]—the [[Reliability Coordinator|reliability coordinator]]—or from [[Federal Energy Regulatory Commission|FERC]] [the Federal Energy Regulatory Commission], who has also expressed concerns, and all of the grid operators around the country have raised concerns about the pace of the energy transition.”

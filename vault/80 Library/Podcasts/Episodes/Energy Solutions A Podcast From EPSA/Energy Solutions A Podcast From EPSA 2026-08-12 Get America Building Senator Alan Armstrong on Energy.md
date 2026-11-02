@@ -5,13 +5,14 @@ show: 'Energy Solutions: A Podcast From EPSA'
 date: '2026-08-12'
 duration_min: 41
 episode_url: https://www.buzzsprout.com/1731509/episodes/19633407-get-america-building-senator-alan-armstrong-on-energy-infrastructure-and-permitting-reform.mp3
+transcript: '[[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Solutions A Podcast From EPSA]] · 2026-08-12 · [Listen](https://www.buzzsprout.com/1731509/episodes/19633407-get-america-building-senator-alan-armstrong-on-energy-infrastructure-and-permitting-reform.mp3)
+[[Energy Solutions A Podcast From EPSA]] · 2026-08-12 · [Listen](https://www.buzzsprout.com/1731509/episodes/19633407-get-america-building-senator-alan-armstrong-on-energy-infrastructure-and-permitting-reform.mp3) · [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)|Transcript]]
 
 What will it take to build the energy infrastructure America needs to stay competitive?
 

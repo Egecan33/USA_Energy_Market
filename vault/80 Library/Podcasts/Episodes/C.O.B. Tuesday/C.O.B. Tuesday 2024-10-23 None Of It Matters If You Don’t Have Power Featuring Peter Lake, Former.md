@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-10-23'
 duration_min: 65
 episode_url: https://www.buzzsprout.com/1120160/episodes/15965145-none-of-it-matters-if-you-don-t-have-power-featuring-peter-lake-former-public-utility-commission-of-texas.mp3
+transcript: '[[C.O.B. Tuesday 2024-10-23 None Of It Matters If You Don’t Have Power Featuring Peter Lake, Former (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[C.O.B. Tuesday]] · 2024-10-23 · [Listen](https://www.buzzsprout.com/1120160/episodes/15965145-none-of-it-matters-if-you-don-t-have-power-featuring-peter-lake-former-public-utility-commission-of-texas.mp3)
+[[C.O.B. Tuesday]] · 2024-10-23 · [Listen](https://www.buzzsprout.com/1120160/episodes/15965145-none-of-it-matters-if-you-don-t-have-power-featuring-peter-lake-former-public-utility-commission-of-texas.mp3) · [[C.O.B. Tuesday 2024-10-23 None Of It Matters If You Don’t Have Power Featuring Peter Lake, Former (Transcript)|Transcript]]
 
 Today we had the privilege of hosting Peter Lake, former Chairman of the [[Public Utility Commission of Texas]] (PUCT). Peter was appointed by Governor [[Greg Abbott]] to stabilize and strengthen the Texas electrical grid following [[Winter Storm Uri]] in 2021. He concurrently served as a Board Member of [[Electric Reliability Council of Texas|ERCOT]] and concluded his term with the PUCT in June 2023. Previously, Peter chaired the Texas Water Development Board. Since leaving public office, Peter has served as an independent strategic advisor and technical consultant through his firm, Cardinal Rose. We were thrilled to welcome Peter to our offices in Houston for a discussion of power systems broadly and his incredible experience tackling the Texas grid problems after the tragic events of February 2021.
 
