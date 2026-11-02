@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-04-30'
 duration_min: 34
 episode_url: https://traffic.megaphone.fm/PSMI4573558285.mp3?updated=1777494664
+transcript: '[[Catalyst with Shayle Kann 2026-04-30 How AI is modernizing EPCs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-04-30 · [Listen](https://traffic.megaphone.fm/PSMI4573558285.mp3?updated=1777494664)
+[[Catalyst with Shayle Kann]] · 2026-04-30 · [Listen](https://traffic.megaphone.fm/PSMI4573558285.mp3?updated=1777494664) · [[Catalyst with Shayle Kann 2026-04-30 How AI is modernizing EPCs (Transcript)|Transcript]]
 
 As the utility-scale solar market collides with an era defined by massive [[Load Growth|load growth]], [[Engineering Procurement and Construction Contract|EPC]] (engineering, procurement, and construction) firms are rethinking their strategy to meet the moment.
 

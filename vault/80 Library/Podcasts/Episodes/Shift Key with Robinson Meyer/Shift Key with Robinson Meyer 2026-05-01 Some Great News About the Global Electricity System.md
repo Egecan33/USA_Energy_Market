@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-05-01'
 duration_min: 41
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-05-01 Some Great News About the Global Electricity System (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-05-01 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-05-01 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-05-01 Some Great News About the Global Electricity System (Transcript)|Transcript]]
 
 Here’s some good news: Clean power met all [[Load Growth|electricity demand growth]] last year for the first time since the COVID-19 pandemic. That’s according to a new report on global electricity trends from Ember, a U.K. think tank that tracks energy data from around the world. The new review suggests that solar and batteries are continuing to remake the global power system — and outcompeting gas and coal in some of the world’s fastest growing economies.
 

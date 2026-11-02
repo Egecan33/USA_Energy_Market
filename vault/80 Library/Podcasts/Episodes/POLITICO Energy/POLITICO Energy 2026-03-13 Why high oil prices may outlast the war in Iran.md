@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-03-13'
 duration_min: 13
 episode_url: https://traffic.megaphone.fm/POLL6259905542.mp3?updated=1773354685
+transcript: '[[POLITICO Energy 2026-03-13 Why high oil prices may outlast the war in Iran (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-03-13 · [Listen](https://traffic.megaphone.fm/POLL6259905542.mp3?updated=1773354685)
+[[POLITICO Energy]] · 2026-03-13 · [Listen](https://traffic.megaphone.fm/POLL6259905542.mp3?updated=1773354685) · [[POLITICO Energy 2026-03-13 Why high oil prices may outlast the war in Iran (Transcript)|Transcript]]
 
 Global oil prices have surged after the U.S. war with Iran, and they may not fall anytime soon even if the conflict ends quickly. POLITICO’s Scott Waldman explains why high oil prices could persist long after the fighting stops, presenting a political problem for President [[Donald Trump]] and the Republican party as voters focus on affordability issues in the run-up to the midterms. Plus, the Justice Department has sued California for effectively imposing an electric vehicle mandate, and the [[US Department of Energy|Energy Department]] announced it is opening up $1.9 billion in funding to help upgrade the U.S. power grid.
 

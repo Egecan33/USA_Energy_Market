@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-04-17'
 duration_min: 14
 episode_url: https://traffic.megaphone.fm/POLL4489990243.mp3?updated=1776380763
+transcript: '[[POLITICO Energy 2026-04-17 How Big Oil is feeling about Trump’s Iran war (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-04-17 · [Listen](https://traffic.megaphone.fm/POLL4489990243.mp3?updated=1776380763)
+[[POLITICO Energy]] · 2026-04-17 · [Listen](https://traffic.megaphone.fm/POLL4489990243.mp3?updated=1776380763) · [[POLITICO Energy 2026-04-17 How Big Oil is feeling about Trump’s Iran war (Transcript)|Transcript]]
 
 Energy Secretary [[Chris Wright]] and Interior Secretary [[Doug Burgum]] urged top U.S. oil and gas executives on a call Thursday to increase their companies' production in an effort to lower oil prices. The conversation comes as tensions with Iran escalate and high energy costs are putting pressure on consumers and President [[Donald Trump]]’s approval ratings ahead of the midterms. POLITICO’s Ben Lefebvre breaks down the White House’s strategy, how oil companies are feeling right now, and the broader economic and political implications of the [[2026 Iran War|Iran war]]. Plus, the largest renewable energy project in U.S. history has begun generating electricity, and the Trump administration has completed its review of Biden-era projects, keeping about 80 percent.
 

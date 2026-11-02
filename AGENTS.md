@@ -145,6 +145,27 @@ that status promises.
 
 ## Progress
 
+The merchant-transmission batch (#29) and registry short-alias repair (#30) are verified.
+`joskow2005merchant` adds 15 findings and nine mental models after all 65 supplied pages were
+read and independently checked. The actual source is February 2003 NBER WP9534; no final-2005
+identity is claimed. The SFT lesson now distinguishes revenue adequacy from investment efficiency,
+with a dated primary-source citation; its 126 math tokens and complete quiz stay unchanged.
+Registry merging now respects both owner-local case-insensitive blocks and case-sensitive short
+aliases across owners. Independent review caught and resolved an initial local-block regression.
+The real taxonomy refresh changed only Reactive Power's unintended VAR block; VaR stays blocked.
+
+Fresh CPython 3.12.11 clone: Ruff, 3,682 Python tests, 575 Node tests, all 122 mined gates and
+vault lint 0 errors / 2,887 warnings pass. Full HTML is 5,806,477 bytes with all 6,539 evidence
+records, four English and 71 Turkish variants. Three actual offline Chrome cases and the lead's
+12 SFT layout/theme/UI-language checks pass. Build/source bytes stayed frozen during checks.
+Pipeline: 256 rendered, 0 new stubs, 522 links added, 7,038 notes / 45,160 search rows indexed.
+Receipts: `docs/handoff/merchant-transmission-mining.md`, `merchant-transmission-review.md`,
+`registry-merge-review.md`, `registry-merge-fix-review.md`, `merchant-batch-clean-environment.md`.
+The new batch's remote CI must be checked after publication. Next bounded task is #31: repair
+incorrect resolved bibliography through supported registry/resolver inputs; see the prompt below.
+Source extraction/lesson version limits remain explicit while that pre-existing catalogue issue
+is open. Worktree: `/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`.
+
 Language-switch foundation is on main at `83949de` (main CI `41362881890` green); ASR/data
 checkpoint `91c9b81` also has green main CI `41364790060`. The first four English lessons are
 now installed with approved paired Turkish corrections: `kurumlar`, `piyasa-haritasi`,
@@ -158,8 +179,7 @@ passed three cases covering 48 lesson/layout/theme/language combinations, saved 
 through language/reload, and remaining Turkish fallback. Mobile/desktop views were inspected.
 HTML is 5,798,305 bytes with all 6,524 evidence records. All eight variant hashes, 680 rendered
 math expressions, arithmetic replays and independent scoped/final reviews are recorded in
-`docs/handoff/english-lessons/README.md` and linked receipts. Latest batch remote CI must be
-checked separately before calling its revision green.
+`docs/handoff/english-lessons/README.md` and linked receipts. Main CI `41365359045` is green for `22abe20`.
 
 GitHub is the queue: #1 and #13–#23 are closed for the foundation. #24–#28 are addressed by
 this batch; #2 stays open at 4/71. #3 retains broader primary-source audits: scoped corrections
@@ -179,7 +199,7 @@ A run may leave failed/skipped sources; inspect status afterwards. Local process
 model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
 
 Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 74% at 2026-11-02 00:02 UTC.
+used to allow measurement headroom. Latest observed weekly usage was 78% at 2026-11-02 00:20 UTC.
 At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
 records before substantial batches and record the latest value when stopping.
 
@@ -206,20 +226,27 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working; English batch passes fresh-clone 3,674 Python / 575 Node tests and vault lint; check latest remote CI. Foundation main CI green at `83949de`. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
+| `kb` software | Working; latest batch passes fresh-clone 3,682 Python / 575 Node tests and vault lint; check its new remote CI. Prior main `22abe20` CI green. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
 | Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | Check the armed one-shot watcher state before manual continuation (#10). After processing, stop mining before `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
 | Selection | Complete and published in `ac0e6dc`: ranking/cross-post rework and sponsor fixes pass 3,633 tests here and in a fresh clone. Independent real-feed review findings fixed and rechecked; refreshed selection includes 290 extended-show episodes. Historical patch: `docs/handoff/selection-wip.patch`; do not reapply | Rerun selection when registries or relevance terms change |
 | Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
-| Document mining | First seminal source complete and integrated: `joskow2007reliability`, 15 findings and 7 mental models; all 121 extractions validate. Supplied text is May 2004 NBER WP10472, not the final 2007 article. Render/stubs/link/search/stats done; one capacity lesson refreshed without changing its examples or quizzes | Mine more `seminal`/`core` documents with "Mine a source". Use "Refresh a lesson from evidence" for relevant non-redundant findings |
+| Document mining | Two seminal sources mined: `joskow2007reliability` (supplied May 2004 NBER WP10472) and `joskow2005merchant` (supplied February 2003 NBER WP9534). All 122 extractions validate; both source/lesson integrations preserve historical version and model limits | Continue one source at a time within the weekly reserve; use "Refresh a lesson from evidence" for useful nonredundant findings. Repair bibliography provenance #31 first |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
 | Dashboard | English-default UI, 71 Turkish draft lessons and four English versions, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. Fresh clone: 575 Node tests and actual offline Chrome checks pass. Full-evidence HTML 5,798,305 bytes. See `docs/handoff/english-lessons/README.md` | Continue the remaining 67 English lessons (#2), broader source audits (#3) and evidence refresh after validated mining batches (#7) |
-| Vault notes | Pipeline refreshed: 6,918 notes indexed (41,411 search rows), 2,921 links added. Five alias collisions fixed. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | First English batch verified: Ruff, 3,674 Python and 575 Node tests pass in a fresh clone; remote CI must be checked for its new revision; all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English lesson prose, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
+| Vault notes | Pipeline refreshed: 7,038 notes indexed (45,160 rows), latest 522 links added. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
+| Final checks | Latest batch: Ruff, 3,682 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Metadata provenance #31, remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
 
 Known problems found while mining and writing lessons:
+
+- Document bibliography provenance (#31): `joskow2005merchant` catalogue metadata mixes the
+  2003 working-paper year/title and malformed author `Jean Tirole Z` with the final journal
+  DOI/venue. The generated source note inherits these fields. Extraction and refreshed SFT
+  lesson explicitly identify the actual February 2003 NBER WP9534 text; no final-version or
+  verified-status claim is made. Repair through source inputs/resolver/renderer, never by
+  editing catalog/text/generated notes. A bounded diagnosis is in progress; see task prompt.
 
 - CI on old `215b13c` failed because transcript tests passed `keyword_total` while the committed
   `ScoredEpisode` lacked it. Published fix `ac0e6dc` resolves that; its CI reached vault lint,
@@ -265,6 +292,17 @@ Give one agent one item. Each prompt stands alone with this file.
 > under `data/research_notes/EPTR benzeri ABD veri sistemleri/`. Preserve existing additions,
 > audit calculation coverage before removing `<!-- HESAPLAMALAR -->`, verify worked arithmetic
 > in code, and retain citations and evidence limits. Report the recovered path and any gaps.
+
+### Mine merchant transmission paper
+
+> Mine `joskow2005merchant` on `feat/merchant-transmission-mining` in the managed worktree.
+> Run `uv run kb mined packet joskow2005merchant`, read `docs/mining-guide.md` and all 65
+> extracted pages. The supplied text is February 2003 NBER Working Paper 9534; the registry ID
+> names the 2005 article. Keep the version explicit, capture assumptions and mechanism formulas
+> with units, canonical concepts and exact page quotes, and validate the extraction. Run the
+> render/stubs/link/search/stats pipeline after review; refresh only relevant nonredundant
+> lessons in both languages with source context, dates and draft limits. Never recorrect while
+> mining. Lead owns review, required checks, README, issues and publishing; no subagent commits.
 
 ### Mine a source
 
@@ -354,6 +392,34 @@ Give one agent one item. Each prompt stands alone with this file.
 
 > Deepen `vault/70 Field Guides/<guide>.md`: wherever it names a calculation, add the formula,
 > units, tariff section and one worked example run in code, using `data/research_notes/`.
+
+### Repair registry short-alias propagation
+
+> Fix #30 in `src/kb/registry_merge.py` and `tests/test_registry_merge.py`: `no_autolink` must
+> distinguish case-sensitive short aliases `VAR` and `VaR` across owners, while preserving
+> owner-local case-insensitive blocks (`Basis` with `no_autolink: [BASIS]`) and long-name
+> normalization. Start with a failing temporary-fixture regression, positive same-alias/long-name
+> cases and existing merge tests. Never merge real registries during tests. Independently review
+> the fix, then let the lead run `kb registry merge`, pipeline and full fresh-environment checks.
+> Source-priority and unrelated merge behavior stay unchanged. No subagent commits or pushes.
+
+### Repair document bibliography provenance
+
+> Diagnose #31 using `joskow2005merchant`: inspect canonical registry metadata, resolved
+> catalogue and `src/kb/render/library.py` overlay. Verify primary bibliographic records and
+> preserve the explicit 2003 full-text versus 2005 publication distinction. Use existing
+> supported correction inputs if possible; otherwise choose a bounded tested repair that
+> respects deliberate metadata precedence. Never hand-edit catalog/text/generated notes.
+> Re-render and review the source note, preserve extraction claims, then run required and
+> fresh-environment checks for any code change. No subagent commits or pushes.
+
+### Review registry merge
+
+> Review only registry-shard merge implementation/tests for reproduced correctness or data-loss
+> bugs (#4). Read the relevant code in full; use temporary fixtures, never mutate actual registry
+> files during the audit. Preserve source precedence/provenance and report only reproduced
+> issues with a minimal replay. Put the scoped receipt in `docs/handoff/registry-merge-review.md`.
+> Do not claim this settles ASR/correction subsystems; no subagent commits or pushes.
 
 ### Review a change
 

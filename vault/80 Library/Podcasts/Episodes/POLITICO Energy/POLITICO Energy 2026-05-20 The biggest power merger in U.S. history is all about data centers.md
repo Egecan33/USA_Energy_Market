@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-05-20'
 duration_min: 14
 episode_url: https://traffic.megaphone.fm/POLL1240731731.mp3
+transcript: '[[POLITICO Energy 2026-05-20 The biggest power merger in U.S. history is all about data centers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-05-20 · [Listen](https://traffic.megaphone.fm/POLL1240731731.mp3)
+[[POLITICO Energy]] · 2026-05-20 · [Listen](https://traffic.megaphone.fm/POLL1240731731.mp3) · [[POLITICO Energy 2026-05-20 The biggest power merger in U.S. history is all about data centers (Transcript)|Transcript]]
 
 The massive $67 billion merger of [[Dominion Energy]] and [[NextEra Energy]], two of the largest utility companies in the nation, will face a regulatory gauntlet at the state and federal level amid concerns about [[Energy Affordability|energy affordability]] and rising power demand. POLITICO’s Adam Aton breaks down the details of the potential merger, the difficult regulatory process ahead, and the stakes for the utility industry. Plus, the Trump administration will extend a waiver allowing the sale of Russian crude already loaded on tankers, and a new report from the [[Government Accountability Office]] said the [[US Department of Energy|Energy Department]] office charged with nuclear waste cleanup is plagued by vacancies.
 

@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-04-20'
 duration_min: 23
 episode_url: https://traffic.megaphone.fm/POLL3542084381.mp3?updated=1776384372
+transcript: '[[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-04-20 · [Listen](https://traffic.megaphone.fm/POLL3542084381.mp3?updated=1776384372)
+[[POLITICO Energy]] · 2026-04-20 · [Listen](https://traffic.megaphone.fm/POLL3542084381.mp3?updated=1776384372) · [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)|Transcript]]
 
 POLITICO Energy host Josh Siegel sits down with newly appointed Sen. Alan Armstrong (R-Okla.), a longtime energy executive entering Congress with a singular goal: passing energy permitting reform. They discuss why Armstrong believes he’s uniquely positioned to get a deal done, whether high energy prices could hurt Republicans ahead of the [[2026 Midterm Elections|2026 midterms]] and the broader energy implications of the [[2026 Iran War|Iran war]].
 

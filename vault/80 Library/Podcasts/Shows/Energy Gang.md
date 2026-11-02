@@ -45,7 +45,7 @@ Long-running panel on the grid, power demand and policy, recently on transmissio
 
 - Catalogued episodes: 594
 - Episode notes: 67
-- Transcripts: 16
+- Transcripts: 28
 - Mined episodes: 4
 
 ## Episodes

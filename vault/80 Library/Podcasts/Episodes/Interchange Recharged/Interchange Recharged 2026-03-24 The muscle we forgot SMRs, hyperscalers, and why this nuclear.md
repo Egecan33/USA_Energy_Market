@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2026-03-24'
 duration_min: 56
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/0f678573-105f-4373-9fc9-09ce2fa6865a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2026-03-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/0f678573-105f-4373-9fc9-09ce2fa6865a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2026-03-24 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/0f678573-105f-4373-9fc9-09ce2fa6865a.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)|Transcript]]
 
 Why nuclear has never been project financed and how that might finally be about to change.
 

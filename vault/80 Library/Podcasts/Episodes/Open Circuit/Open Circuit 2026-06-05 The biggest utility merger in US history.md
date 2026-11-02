@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-06-05'
 duration_min: 61
 episode_url: https://traffic.megaphone.fm/PSMI9277804997.mp3
+transcript: '[[Open Circuit 2026-06-05 The biggest utility merger in US history (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-06-05 · [Listen](https://traffic.megaphone.fm/PSMI9277804997.mp3)
+[[Open Circuit]] · 2026-06-05 · [Listen](https://traffic.megaphone.fm/PSMI9277804997.mp3) · [[Open Circuit 2026-06-05 The biggest utility merger in US history (Transcript)|Transcript]]
 
 First, it was a power bottleneck. Then a compute bottleneck. Now, as AI agents burn through tokens faster than anyone predicted, we're back in a compute shortage. Meanwhile, it's getting harder than ever to site and build the data centers to alleviate it.
 

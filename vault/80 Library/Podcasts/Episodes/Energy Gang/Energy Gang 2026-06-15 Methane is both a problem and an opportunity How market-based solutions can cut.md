@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-06-15'
 duration_min: 51
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5b60698e-9bf0-49a1-9c5e-1cc4059d2a24.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-06-15 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5b60698e-9bf0-49a1-9c5e-1cc4059d2a24.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-06-15 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5b60698e-9bf0-49a1-9c5e-1cc4059d2a24.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)|Transcript]]
 
 Methane is the second-most important greenhouse gas, after carbon dioxide. It has accounted for roughly 30% of human-induced global warming since the 19th century. But it is also a valued commodity, used to heat homes and cook food, provide raw materials for industry and keep the lights on. Every molecule leaked is energy wasted and money lost. The [[International Energy Agency|IEA]] estimates that about 200 billion cubic meters per year could be saved for productive uses by reducing leakage and flaring in the oil and gas industry. That is roughly one fifth of US supply, over a third of the global [[Liquefied Natural Gas|LNG]] trade, and nearly twice the volume exported through the Strait of Hormuz in 2025. Half of all abatement opportunities have a positive or zero net cost. The technology to cut emissions by 75% exists today. So why are methane emissions from oil and gas still so large?
 

@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2026-04-07'
 duration_min: 45
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bf512be6-a45b-496c-a78c-b9ce9d1748f7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus''s acquisition of Uplight finally (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2026-04-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bf512be6-a45b-496c-a78c-b9ce9d1748f7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2026-04-07 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bf512be6-a45b-496c-a78c-b9ce9d1748f7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus's acquisition of Uplight finally (Transcript)|Transcript]]
 
 Millions of enrolled devices, 60 utilities, and the participation rate gap that's been embarrassing the US market for a decade.
 

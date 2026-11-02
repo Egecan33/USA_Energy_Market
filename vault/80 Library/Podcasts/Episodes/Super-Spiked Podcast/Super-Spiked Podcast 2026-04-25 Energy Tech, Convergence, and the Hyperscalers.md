@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2026-04-25'
 duration_min: 24
 episode_url: https://arjunmurti.substack.com/p/energy-tech-convergence-and-the-hyperscalers
+transcript: '[[Super-Spiked Podcast 2026-04-25 Energy Tech, Convergence, and the Hyperscalers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Super-Spiked Podcast]] · 2026-04-25 · [Listen](https://arjunmurti.substack.com/p/energy-tech-convergence-and-the-hyperscalers)
+[[Super-Spiked Podcast]] · 2026-04-25 · [Listen](https://arjunmurti.substack.com/p/energy-tech-convergence-and-the-hyperscalers) · [[Super-Spiked Podcast 2026-04-25 Energy Tech, Convergence, and the Hyperscalers (Transcript)|Transcript]]
 
 We are now recording an audio summary of written posts that we will upload to [[Apple]], Spotify, and YouTube and you can listen to by clicking the button below.
 

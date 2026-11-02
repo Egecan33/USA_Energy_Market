@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-06-12'
 duration_min: 44
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bbe2104b-dc2a-44a7-a7bb-879f1fca3f31.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-06-12 How AI is changing the natural gas industry (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-06-12 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bbe2104b-dc2a-44a7-a7bb-879f1fca3f31.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-06-12 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bbe2104b-dc2a-44a7-a7bb-879f1fca3f31.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-06-12 How AI is changing the natural gas industry (Transcript)|Transcript]]
 
 There are two great forces reshaping the world of energy today. The AI boom and the wave of investment in new data centres have sent power producers scrambling for generation capacity to meet soaring electricity demand. At the same time, the severe disruption to shipping traffic through the Strait of Hormuz has put security of supply at the top of every importer's agenda. In this special episode, recorded at [[Wood Mackenzie]]'s Gas, [[Liquefied Natural Gas|LNG]] and the Future of Energy Conference in London, host Ed Crooks speaks with three guests about what these twin pressures mean for gas. They discuss demand for gas for power, the sources of supply that could provide energy security in volatile times, and plans for tackling the increased greenhouse gas emissions that could result from increased consumption.
 

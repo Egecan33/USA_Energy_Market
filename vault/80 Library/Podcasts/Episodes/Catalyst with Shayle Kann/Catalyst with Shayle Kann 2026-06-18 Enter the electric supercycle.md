@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-06-18'
 duration_min: 36
 episode_url: https://traffic.megaphone.fm/PSMI3503214148.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-06-18 Enter the electric supercycle (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-06-18 · [Listen](https://traffic.megaphone.fm/PSMI3503214148.mp3)
+[[Catalyst with Shayle Kann]] · 2026-06-18 · [Listen](https://traffic.megaphone.fm/PSMI3503214148.mp3) · [[Catalyst with Shayle Kann 2026-06-18 Enter the electric supercycle (Transcript)|Transcript]]
 
 While many energy insiders remain focused on the staggering demand coming from AI and data centers, a much larger and far-reaching shift is happening. We are entering what Energy Impact Partners’ head of research Andy Lubershane calls the "electric supercycle" — a series of interlocking technological flywheels that are accelerating the clean energy transition faster than many may realize.
 

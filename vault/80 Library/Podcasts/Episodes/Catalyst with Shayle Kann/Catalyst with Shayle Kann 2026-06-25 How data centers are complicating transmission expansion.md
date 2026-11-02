@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-06-25'
 duration_min: 31
 episode_url: https://traffic.megaphone.fm/PSMI9788046180.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-06-25 How data centers are complicating transmission expansion (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-06-25 · [Listen](https://traffic.megaphone.fm/PSMI9788046180.mp3)
+[[Catalyst with Shayle Kann]] · 2026-06-25 · [Listen](https://traffic.megaphone.fm/PSMI9788046180.mp3) · [[Catalyst with Shayle Kann 2026-06-25 How data centers are complicating transmission expansion (Transcript)|Transcript]]
 
 Electric transmission development is notoriously difficult, and these days, NIMBYism gets the brunt of the blame. But as [[Data Center|data center]] loads surge and electricity prices climb, there’s a new roadblock –  the messy world of multi-state cost allocation.
 

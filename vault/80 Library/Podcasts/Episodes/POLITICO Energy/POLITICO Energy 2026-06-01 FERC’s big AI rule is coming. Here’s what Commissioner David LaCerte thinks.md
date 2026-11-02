@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-06-01'
 duration_min: 24
 episode_url: https://traffic.megaphone.fm/POLL7989196777.mp3
+transcript: '[[POLITICO Energy 2026-06-01 FERC’s big AI rule is coming. Here’s what Commissioner David LaCerte thinks (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-06-01 · [Listen](https://traffic.megaphone.fm/POLL7989196777.mp3)
+[[POLITICO Energy]] · 2026-06-01 · [Listen](https://traffic.megaphone.fm/POLL7989196777.mp3) · [[POLITICO Energy 2026-06-01 FERC’s big AI rule is coming. Here’s what Commissioner David LaCerte thinks (Transcript)|Transcript]]
 
 Today, POLITICO Energy host Josh Siegel sits down for an extended interview with [[David LaCerte]], a Republican commissioner at the [[Federal Energy Regulatory Commission]]. They discuss FERC’s highly anticipated proposal on connecting AI data centers to the power grid, the turmoil surrounding America’s largest power grid operator [[PJM Interconnection]], rising electricity costs, permitting reform, whether FERC is coordinating with the White House and more.
 

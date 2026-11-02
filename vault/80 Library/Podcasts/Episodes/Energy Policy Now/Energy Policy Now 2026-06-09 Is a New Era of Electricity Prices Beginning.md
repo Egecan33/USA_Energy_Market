@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-06-09'
 duration_min: 41
 episode_url: https://omny.fm/shows/energy-policy-now/is-a-new-era-of-electricity-prices-beginning
+transcript: '[[Energy Policy Now 2026-06-09 Is a New Era of Electricity Prices Beginning (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-06-09 · [Listen](https://omny.fm/shows/energy-policy-now/is-a-new-era-of-electricity-prices-beginning)
+[[Energy Policy Now]] · 2026-06-09 · [Listen](https://omny.fm/shows/energy-policy-now/is-a-new-era-of-electricity-prices-beginning) · [[Energy Policy Now 2026-06-09 Is a New Era of Electricity Prices Beginning (Transcript)|Transcript]]
 
 For years, electricity prices broadly tracked inflation. New pressures may be changing that.
 

@@ -586,13 +586,22 @@ def _merge_taxonomy(paths: Paths, result: MergeResult) -> None:
 
     groups = _grouped_terms(rows)
     assigned, contested = _assigned_aliases(groups, result)
-    blocked = {_key(term) for row in rows for term in row.no_autolink}
+    blocked = set()
+    for row in rows:
+        # Local blocks ignore case, but only their owner's actual short spellings may travel.
+        local_blocks = {term.casefold() for term in row.no_autolink}
+        normalized_blocks = {_claim(term) for term in row.no_autolink}
+        for term in (row.name, *row.aliases):
+            if term.casefold() in local_blocks or (
+                len(term) > SHORT_ALIAS_LENGTH and _claim(term) in normalized_blocks
+            ):
+                blocked.add(_claim(term))
     terms = []
     for group, aliases in zip(groups, assigned, strict=True):
         no_autolink = [
             term
             for term in (group[0].name, *aliases)
-            if _key(term) in blocked
+            if _claim(term) in blocked
             or (term != group[0].name and _is_ambiguous(term))
             or (term in contested and len(term) <= SHORT_ALIAS_LENGTH)
         ]

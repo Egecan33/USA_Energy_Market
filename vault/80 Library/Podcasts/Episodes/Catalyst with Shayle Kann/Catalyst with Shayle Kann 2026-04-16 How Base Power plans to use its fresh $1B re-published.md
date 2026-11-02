@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-04-16'
 duration_min: 40
 episode_url: https://traffic.megaphone.fm/PSMI4664272561.mp3?updated=1776272288
+transcript: '[[Catalyst with Shayle Kann 2026-04-16 How Base Power plans to use its fresh $1B re-published (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-04-16 · [Listen](https://traffic.megaphone.fm/PSMI4664272561.mp3?updated=1776272288)
+[[Catalyst with Shayle Kann]] · 2026-04-16 · [Listen](https://traffic.megaphone.fm/PSMI4664272561.mp3?updated=1776272288) · [[Catalyst with Shayle Kann 2026-04-16 How Base Power plans to use its fresh $1B re-published (Transcript)|Transcript]]
 
 [This episode is a re-run from October 2025. Look out for a new episode of Catalyst on Thursday, April 23.]
 

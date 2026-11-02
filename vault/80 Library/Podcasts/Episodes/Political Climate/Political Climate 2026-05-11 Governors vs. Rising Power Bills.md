@@ -5,13 +5,14 @@ show: Political Climate
 date: '2026-05-11'
 duration_min: 58
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI6370356195.mp3
+transcript: '[[Political Climate 2026-05-11 Governors vs. Rising Power Bills (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2026-05-11 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI6370356195.mp3)
+[[Political Climate]] · 2026-05-11 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI6370356195.mp3) · [[Political Climate 2026-05-11 Governors vs. Rising Power Bills (Transcript)|Transcript]]
 
 Electricity prices are rising across America — and governors are scrambling to respond.
 

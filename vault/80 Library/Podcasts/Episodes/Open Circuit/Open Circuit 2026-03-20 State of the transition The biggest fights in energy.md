@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-03-20'
 duration_min: 80
 episode_url: https://traffic.megaphone.fm/PSMI3431468072.mp3?updated=1773969111
+transcript: '[[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-03-20 · [Listen](https://traffic.megaphone.fm/PSMI3431468072.mp3?updated=1773969111)
+[[Open Circuit]] · 2026-03-20 · [Listen](https://traffic.megaphone.fm/PSMI3431468072.mp3?updated=1773969111) · [[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)|Transcript]]
 
 Everyone has a strong opinion on energy right now. If you’ve followed energy for a while, none of this is new. There have always been strong opinions — renewables versus fossil fuels, subsidies versus markets, activists versus infrastructure. But the intensity feels different right now.
 

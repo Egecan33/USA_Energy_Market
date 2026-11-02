@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-06-12'
 duration_min: 22
 episode_url: https://traffic.megaphone.fm/POLL8908795639.mp3
+transcript: '[[POLITICO Energy 2026-06-12 FERC Chair Laura Swett ''Buckle up'' for a major data center decision (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-06-12 · [Listen](https://traffic.megaphone.fm/POLL8908795639.mp3)
+[[POLITICO Energy]] · 2026-06-12 · [Listen](https://traffic.megaphone.fm/POLL8908795639.mp3) · [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)|Transcript]]
 
 POLITICO’s deputy editor-in-chief Joe Schatz sits down for an exclusive interview with [[Laura Swett]], the chair of the [[Federal Energy Regulatory Commission]]. They discuss how FERC might regulate energy-hungry data centers in the near future, rising power demand across the country, the controversy surrounding the nation’s largest grid operator, and what Swett wants to change about energy permitting in the United States.
 

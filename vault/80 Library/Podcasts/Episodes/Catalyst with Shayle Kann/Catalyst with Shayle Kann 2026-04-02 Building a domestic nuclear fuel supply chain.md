@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-04-02'
 duration_min: 39
 episode_url: https://traffic.megaphone.fm/PSMI8761545405.mp3?updated=1775085726
+transcript: '[[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-04-02 · [Listen](https://traffic.megaphone.fm/PSMI8761545405.mp3?updated=1775085726)
+[[Catalyst with Shayle Kann]] · 2026-04-02 · [Listen](https://traffic.megaphone.fm/PSMI8761545405.mp3?updated=1775085726) · [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)|Transcript]]
 
 Even as momentum grows for U.S. nuclear, the fuel supply chain is often overlooked. This dynamic is shifting as the industry wakes up to critical choke points and a heavy reliance on countries like Russia for [[Uranium Enrichment|enrichment]]. As America aims to reduce geopolitical dependency in energy, fixing these domestic gaps has become a strategic priority.
 

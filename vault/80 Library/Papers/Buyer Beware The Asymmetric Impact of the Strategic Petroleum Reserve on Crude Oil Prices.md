@@ -26,7 +26,7 @@ Reid Stevens, Jeffery Y. Zhang (2020). *Buyer Beware: The Asymmetric Impact of t
 
 ## Why It Matters
 
-Finds with a structural VAR that unanticipated [[Strategic Petroleum Reserve|SPR]] releases have no measurable effect on oil prices, while unanticipated purchases raise them by about 1 percent.
+Finds with a structural [[Reactive Power|VAR]] that unanticipated [[Strategic Petroleum Reserve|SPR]] releases have no measurable effect on oil prices, while unanticipated purchases raise them by about 1 percent.
 
 ## Abstract
 

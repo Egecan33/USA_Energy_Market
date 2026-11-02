@@ -9,7 +9,7 @@ import typer
 import yaml
 from typer.testing import CliRunner
 
-from kb.autolink import build_alias_index
+from kb.autolink import autolink_text, build_alias_index
 from kb.commands import registry as registry_command
 from kb.config import get_paths
 from kb.registry import load_papers, load_reports, load_taxonomy
@@ -536,6 +536,126 @@ def test_short_aliases_differing_by_case_are_different_terms(paths):
     assert rows["Spread Option"]["aliases"] == ["Spark"]
     assert "no_autolink" not in rows["Reactive Power"]
     assert result.notes == []
+
+
+@pytest.mark.parametrize(
+    ("blocked", "expected"),
+    [
+        ("VaR", "[[Reactive Power|VAR]] and VaR."),
+        ("VAR", "VAR and [[Value at Risk|VaR]]."),
+    ],
+)
+def test_blocking_one_short_alias_keeps_another_case_linkable(paths, blocked, expected):
+    taxonomy(
+        paths,
+        "trading-risk",
+        concepts=[
+            {
+                "name": "Reactive Power",
+                "aliases": ["VAR"],
+                "no_autolink": ["VAR"] if blocked == "VAR" else [],
+            },
+            {
+                "name": "Value at Risk",
+                "aliases": ["VaR"],
+                "no_autolink": ["VaR"] if blocked == "VaR" else [],
+            },
+        ],
+    )
+
+    result = merge_registries(paths, "taxonomy")
+
+    assert result.errors == []
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("VAR and VaR.", index, "Other") == (expected, 1)
+
+
+def test_canonical_short_name_keeps_its_owner_local_case_insensitive_block(paths):
+    taxonomy(paths, "trading-risk", concepts=[{"name": "Basis", "no_autolink": ["BASIS"]}])
+
+    merge_registries(paths, "taxonomy")
+
+    assert concepts(paths)["Basis"]["no_autolink"] == ["Basis"]
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("Basis risk", index, "Other") == ("Basis risk", 0)
+
+
+@pytest.mark.parametrize(
+    ("blocked_owner", "block_spelling", "expected"),
+    [
+        ("Reactive Power", "var", "VAR and [[Value at Risk|VaR]]."),
+        ("Value at Risk", "VAR", "[[Reactive Power|VAR]] and VaR."),
+    ],
+)
+def test_alias_local_case_insensitive_block_uses_its_owners_spelling(
+    paths, blocked_owner, block_spelling, expected
+):
+    taxonomy(
+        paths,
+        "trading-risk",
+        concepts=[
+            {
+                "name": name,
+                "aliases": [alias],
+                "no_autolink": [block_spelling] if name == blocked_owner else [],
+            }
+            for name, alias in [("Reactive Power", "VAR"), ("Value at Risk", "VaR")]
+        ],
+    )
+
+    merge_registries(paths, "taxonomy")
+
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("VAR and VaR.", index, "Other") == (expected, 1)
+
+
+def test_owner_local_block_suppresses_both_case_variants_declared_on_the_same_entry(paths):
+    taxonomy(
+        paths,
+        "generation",
+        concepts=[{"name": "Reactive Power", "aliases": ["VAR", "VaR"], "no_autolink": ["var"]}],
+    )
+
+    merge_registries(paths, "taxonomy")
+
+    assert concepts(paths)["Reactive Power"]["no_autolink"] == ["VAR", "VaR"]
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("VAR and VaR.", index, "Other") == ("VAR and VaR.", 0)
+
+def test_same_short_alias_block_survives_merging_duplicate_entries(paths):
+    taxonomy(paths, "generation", concepts=[{"name": "Reactive Power", "aliases": ["VAR"]}])
+    taxonomy(
+        paths,
+        "natural-gas",
+        concepts=[{"name": "Reactive Power", "aliases": ["VAR"], "no_autolink": ["VAR"]}],
+    )
+
+    merge_registries(paths, "taxonomy")
+
+    assert concepts(paths)["Reactive Power"]["no_autolink"] == ["VAR"]
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("VAR", index, "Other") == ("VAR", 0)
+
+
+def test_long_alias_block_propagates_through_normalized_spelling_to_its_owner(paths):
+    taxonomy(
+        paths,
+        "trading-risk",
+        concepts=[
+            {"name": "Option Value", "aliases": ["extrinsic value"]},
+            {
+                "name": "Time Value",
+                "aliases": ["Extrinsic-Value"],
+                "no_autolink": ["EXTRINSIC VALUE"],
+            },
+        ],
+    )
+
+    merge_registries(paths, "taxonomy")
+
+    assert concepts(paths)["Option Value"]["no_autolink"] == ["extrinsic value"]
+    index = build_alias_index(load_taxonomy(paths))
+    assert autolink_text("extrinsic value", index, "Other") == ("extrinsic value", 0)
 
 
 def test_a_plus_sign_makes_a_different_term(paths):

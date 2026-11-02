@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-04-01'
 duration_min: 47
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-04-01 A New Look at Why Electricity Prices Have Gone Up in Your ZIP (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-04-01 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-04-01 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-04-01 A New Look at Why Electricity Prices Have Gone Up in Your ZIP (Transcript)|Transcript]]
 
 Electricity prices rose faster than overall inflation last year. Yet at the local level, it’s been difficult to know why. Is it data centers? Renewables? Aging infrastructure? Or something else more mysterious? Everyone in the political system — including senior Trump officials — wants to blame their favorite energy bugbear. But if we actually want to fix the problem, getting the real answer matters.
 

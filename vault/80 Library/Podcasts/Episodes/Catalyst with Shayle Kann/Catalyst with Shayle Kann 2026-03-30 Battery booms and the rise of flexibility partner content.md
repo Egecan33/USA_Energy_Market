@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-03-30'
 duration_min: 31
 episode_url: https://traffic.megaphone.fm/PSMI8346239794.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-03-30 Battery booms and the rise of flexibility partner content (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-03-30 · [Listen](https://traffic.megaphone.fm/PSMI8346239794.mp3)
+[[Catalyst with Shayle Kann]] · 2026-03-30 · [Listen](https://traffic.megaphone.fm/PSMI8346239794.mp3) · [[Catalyst with Shayle Kann 2026-03-30 Battery booms and the rise of flexibility partner content (Transcript)|Transcript]]
 
 Battery markets have a [[Pattern Energy|pattern]]: They boom, capital floods in, prices collapse, and then the cycle starts again.
 

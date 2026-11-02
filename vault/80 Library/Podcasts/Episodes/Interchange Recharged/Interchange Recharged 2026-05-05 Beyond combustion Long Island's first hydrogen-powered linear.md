@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2026-05-05'
 duration_min: 40
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/06c89e41-0ec6-4e06-ba8b-c52d51cd0ee2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2026-05-05 Beyond combustion Long Island''s first hydrogen-powered linear (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Interchange Recharged]] · 2026-05-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/06c89e41-0ec6-4e06-ba8b-c52d51cd0ee2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2026-05-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/06c89e41-0ec6-4e06-ba8b-c52d51cd0ee2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)|Transcript]]
 
 Utilities are under pressure to deliver generation that is dispatchable, affordable, and clean enough to satisfy increasingly stringent environmental rules, notoriously hard to do in one asset. As renewables grow, the gas turbines and engines that have historically filled the gap come with a NOx problem, a CO2 problem, or both. Hydrogen offers a path through, but the supply isn't there yet. So what do you build today?
 

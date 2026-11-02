@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-06-23'
 duration_min: 48
 episode_url: https://omny.fm/shows/energy-policy-now/the-west-s-new-electricity-markets
+transcript: '[[Energy Policy Now 2026-06-23 The West’s New Electricity Markets (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-06-23 · [Listen](https://omny.fm/shows/energy-policy-now/the-west-s-new-electricity-markets)
+[[Energy Policy Now]] · 2026-06-23 · [Listen](https://omny.fm/shows/energy-policy-now/the-west-s-new-electricity-markets) · [[Energy Policy Now 2026-06-23 The West’s New Electricity Markets (Transcript)|Transcript]]
 
 [[Southwest Power Pool]]’s expansion into the West marks a major step toward greater regional coordination of the electric grid.
 

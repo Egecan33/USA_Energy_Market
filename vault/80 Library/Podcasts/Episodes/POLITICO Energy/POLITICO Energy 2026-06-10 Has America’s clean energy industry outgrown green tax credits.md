@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-06-10'
 duration_min: 11
 episode_url: https://traffic.megaphone.fm/POLL6306041917.mp3
+transcript: '[[POLITICO Energy 2026-06-10 Has America’s clean energy industry outgrown green tax credits (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-06-10 · [Listen](https://traffic.megaphone.fm/POLL6306041917.mp3)
+[[POLITICO Energy]] · 2026-06-10 · [Listen](https://traffic.megaphone.fm/POLL6306041917.mp3) · [[POLITICO Energy 2026-06-10 Has America’s clean energy industry outgrown green tax credits (Transcript)|Transcript]]
 
 While Democratic leaders are pledging to restore wind and solar tax credits if they regain control of Congress and the White House, some clean energy developers are questioning whether continuing to pursue those incentives is necessary or even politically wise. POLITICO's Nico Portuondo breaks down why Democrats and parts of the renewable energy industry are increasingly at odds over those credits and what the debate means for America's clean energy future. Plus, the U.S. [[Energy Information Administration]] said that global oil consumption in 2026 is expected to fall from last year, and [[Constellation Energy]]'s plan to reopen the shuttered Three Mile Island nuclear site is one step closer to [[Nuclear Regulatory Commission]] approval.
 

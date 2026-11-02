@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-06-04'
 duration_min: 44
 episode_url: https://traffic.megaphone.fm/PSMI1573988580.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-06-04 Surprising trends in global electricity generation (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-06-04 · [Listen](https://traffic.megaphone.fm/PSMI1573988580.mp3)
+[[Catalyst with Shayle Kann]] · 2026-06-04 · [Listen](https://traffic.megaphone.fm/PSMI1573988580.mp3) · [[Catalyst with Shayle Kann 2026-06-04 Surprising trends in global electricity generation (Transcript)|Transcript]]
 
 While global electricity demand is unquestionably rising, we may nonetheless be underestimating the scale of necessary future generation.
 

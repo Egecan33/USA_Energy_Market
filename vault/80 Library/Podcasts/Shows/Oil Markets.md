@@ -35,7 +35,7 @@ Price reporter's editorial view that also promotes S&P assessments.
 
 - Catalogued episodes: 543
 - Episode notes: 45
-- Transcripts: 3
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes

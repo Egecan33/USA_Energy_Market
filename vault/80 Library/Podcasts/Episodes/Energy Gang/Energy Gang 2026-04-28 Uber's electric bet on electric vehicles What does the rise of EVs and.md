@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-04-28'
 duration_min: 62
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9a3e8d6f-b9a4-4637-9944-3f03708bbd42.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-04-28 Uber''s electric bet on electric vehicles What does the rise of EVs and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-04-28 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9a3e8d6f-b9a4-4637-9944-3f03708bbd42.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-04-28 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9a3e8d6f-b9a4-4637-9944-3f03708bbd42.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)|Transcript]]
 
 The past year has been challenging for electric vehicles. In the first quarter of 2026, US EV sales were about 27 per cent below their level in the first quarter of last year. But the ride-hailing industry still sees a future that is electric, autonomous, and shared, and is placing a multi-billion dollar bet on it. Ride-hailing services such as Uber could be one of the key sectors supporting the [[Electrification|electrification]] of road transport in the years to come.
 

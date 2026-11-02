@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-05-21'
 duration_min: 41
 episode_url: https://traffic.megaphone.fm/PSMI5660874498.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-05-21 · [Listen](https://traffic.megaphone.fm/PSMI5660874498.mp3)
+[[Catalyst with Shayle Kann]] · 2026-05-21 · [Listen](https://traffic.megaphone.fm/PSMI5660874498.mp3) · [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)|Transcript]]
 
 For years, the prospect of commercial nuclear fusion felt a long way off. But recent breakthroughs—like Lawrence Livermore National Laboratory’s historic 2022 [[Net Energy for Load|net energy]] gain—have marked a new chapter in the quest for fusion. Proving the physics in a lab, however, is a lot different than building a power plant that can compete on the open grid. Massive hurdles remain across physics, financing, and scaling.
 

@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-06-18'
 duration_min: 42
 episode_url: https://traffic.megaphone.fm/PSMI8727310849.mp3
+transcript: '[[Open Circuit 2026-06-18 SpaceX’s IPO is an energy story (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-06-18 · [Listen](https://traffic.megaphone.fm/PSMI8727310849.mp3)
+[[Open Circuit]] · 2026-06-18 · [Listen](https://traffic.megaphone.fm/PSMI8727310849.mp3) · [[Open Circuit 2026-06-18 SpaceX’s IPO is an energy story (Transcript)|Transcript]]
 
 Depending on where you sit, [[SpaceX]] is either the greatest industrial company of our time, or a CapEx bonfire that requires a lot of imagination to justify.
 

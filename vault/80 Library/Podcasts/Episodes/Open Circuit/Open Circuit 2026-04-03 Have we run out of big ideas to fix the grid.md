@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-04-03'
 duration_min: 64
 episode_url: https://traffic.megaphone.fm/PSMI8271816727.mp3?updated=1775212141
+transcript: '[[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-04-03 · [Listen](https://traffic.megaphone.fm/PSMI8271816727.mp3?updated=1775212141)
+[[Open Circuit]] · 2026-04-03 · [Listen](https://traffic.megaphone.fm/PSMI8271816727.mp3?updated=1775212141) · [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)|Transcript]]
 
 America’s grid problems are often framed as physical constraints: equipment shortages, [[Interconnection|interconnection]] backlogs, and a lack of [[Powered Land|powered land]].
 

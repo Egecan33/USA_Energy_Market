@@ -40,10 +40,15 @@ Track discoveries as separate issues when they require an independent fix or aud
 | [#26](https://github.com/Tideseed/USA_Energy_Market/issues/26) | Correct paired market-map interval and dated-model qualifications |
 | [#27](https://github.com/Tideseed/USA_Energy_Market/issues/27) | Clarify institutions' annual decimal refund-rate notation |
 | [#28](https://github.com/Tideseed/USA_Energy_Market/issues/28) | Label global transcript inventory independently of selected coverage |
+| [#29](https://github.com/Tideseed/USA_Energy_Market/issues/29) | Mine merchant transmission working paper and integrate bounded lesson evidence |
+| [#30](https://github.com/Tideseed/USA_Energy_Market/issues/30) | Preserve case-sensitive short aliases in no_autolink propagation |
+| [#31](https://github.com/Tideseed/USA_Energy_Market/issues/31) | Keep document bibliography and supplied text version provenance consistent |
 
 The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
 #13–#23 closed on integration. English lesson prose (#2) remains separate: the first four
-versions and paired fixes (#24–#28) pass clean-environment/integration review; 67 versions remain.
+versions and paired fixes (#24–#28) are published at `22abe20`; 67 versions remain.
+Issue #29 is the current single-source mining batch; its available text is the 2003 working paper,
+not the final 2005 article.
 Current issue states are on GitHub; do not close the 71-lesson parent for a four-lesson batch.
 
 Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.

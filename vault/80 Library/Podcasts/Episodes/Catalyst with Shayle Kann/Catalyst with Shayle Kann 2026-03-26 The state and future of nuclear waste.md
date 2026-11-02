@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-03-26'
 duration_min: 34
 episode_url: https://traffic.megaphone.fm/PSMI5098240288.mp3?updated=1774476152
+transcript: '[[Catalyst with Shayle Kann 2026-03-26 The state and future of nuclear waste (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-03-26 · [Listen](https://traffic.megaphone.fm/PSMI5098240288.mp3?updated=1774476152)
+[[Catalyst with Shayle Kann]] · 2026-03-26 · [Listen](https://traffic.megaphone.fm/PSMI5098240288.mp3?updated=1774476152) · [[Catalyst with Shayle Kann 2026-03-26 The state and future of nuclear waste (Transcript)|Transcript]]
 
 The nuclear power sector is gaining a lot of momentum. But even as SMRs continue to flourish, the [[US Department of Energy|Department of Energy]]’s reactor pilot program moves forward, and decommissioned plants come back online, the question of what to do with nuclear waste has largely stayed out of the spotlight. The U.S. currently houses 90,000 tons of [[Spent Nuclear Fuel|spent nuclear fuel]]; as more plants come online, that number could rise dramatically.
 

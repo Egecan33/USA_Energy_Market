@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-03-06'
 duration_min: 59
 episode_url: https://traffic.megaphone.fm/PSMI2801876450.mp3?updated=1772758012
+transcript: '[[Open Circuit 2026-03-06 The problem with Trump''s AI power pledge (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-03-06 · [Listen](https://traffic.megaphone.fm/PSMI2801876450.mp3?updated=1772758012)
+[[Open Circuit]] · 2026-03-06 · [Listen](https://traffic.megaphone.fm/PSMI2801876450.mp3?updated=1772758012) · [[Open Circuit 2026-03-06 The problem with Trump's AI power pledge (Transcript)|Transcript]]
 
 The politics of AI and electricity came to the White House this week.
 

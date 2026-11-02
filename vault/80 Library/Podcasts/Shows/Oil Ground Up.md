@@ -42,7 +42,7 @@ Independent analyst's show; guests are mainly market participants talking their 
 
 - Catalogued episodes: 72
 - Episode notes: 21
-- Transcripts: 7
+- Transcripts: 8
 - Mined episodes: 2
 
 ## Episodes

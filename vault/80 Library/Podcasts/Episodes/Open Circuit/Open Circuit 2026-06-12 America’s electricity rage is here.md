@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-06-12'
 duration_min: 50
 episode_url: https://traffic.megaphone.fm/PSMI5482709842.mp3
+transcript: '[[Open Circuit 2026-06-12 America’s electricity rage is here (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-06-12 · [Listen](https://traffic.megaphone.fm/PSMI5482709842.mp3)
+[[Open Circuit]] · 2026-06-12 · [Listen](https://traffic.megaphone.fm/PSMI5482709842.mp3) · [[Open Circuit 2026-06-12 America’s electricity rage is here (Transcript)|Transcript]]
 
 The anger and anxiety over electricity in America is palpable. You can see it in packed utility commission hearings, in protests against companies, and in furious reactions on social media.
 

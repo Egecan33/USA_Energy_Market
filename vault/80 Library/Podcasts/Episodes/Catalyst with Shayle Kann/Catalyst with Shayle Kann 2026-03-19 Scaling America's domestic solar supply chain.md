@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-03-19'
 duration_min: 40
 episode_url: https://traffic.megaphone.fm/PSMI6168584193.mp3?updated=1774972155
+transcript: '[[Catalyst with Shayle Kann 2026-03-19 Scaling America''s domestic solar supply chain (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-03-19 · [Listen](https://traffic.megaphone.fm/PSMI6168584193.mp3?updated=1774972155)
+[[Catalyst with Shayle Kann]] · 2026-03-19 · [Listen](https://traffic.megaphone.fm/PSMI6168584193.mp3?updated=1774972155) · [[Catalyst with Shayle Kann 2026-03-19 Scaling America's domestic solar supply chain (Transcript)|Transcript]]
 
 Despite the dark cloud of federal policy hanging over the solar industry, skyrocketing [[Load Growth|load growth]] is driving demand. The question is whether supply can keep up.
 

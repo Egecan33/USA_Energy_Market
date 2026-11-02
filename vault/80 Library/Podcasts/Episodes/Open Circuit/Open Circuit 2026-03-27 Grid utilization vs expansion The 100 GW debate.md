@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-03-27'
 duration_min: 56
 episode_url: https://traffic.megaphone.fm/PSMI4542879337.mp3?updated=1774605153
+transcript: '[[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-03-27 · [Listen](https://traffic.megaphone.fm/PSMI4542879337.mp3?updated=1774605153)
+[[Open Circuit]] · 2026-03-27 · [Listen](https://traffic.megaphone.fm/PSMI4542879337.mp3?updated=1774605153) · [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)|Transcript]]
 
 We’re entering an electricity supercycle that is reshaping how power gets built, where it gets built, and who controls it.
 

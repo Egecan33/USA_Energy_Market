@@ -5,13 +5,14 @@ show: Political Climate
 date: '2026-05-25'
 duration_min: 51
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI3268470836.mp3
+transcript: '[[Political Climate 2026-05-25 The Year of Permitting Reform Sen. Armstrong Makes the Case (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2026-05-25 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI3268470836.mp3)
+[[Political Climate]] · 2026-05-25 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI3268470836.mp3) · [[Political Climate 2026-05-25 The Year of Permitting Reform Sen. Armstrong Makes the Case (Transcript)|Transcript]]
 
 Permitting reform has stalled in Congress for years — but a newly appointed senator with three decades of energy industry experience and nothing to prove politically may be in a position to finally help get it done.
 

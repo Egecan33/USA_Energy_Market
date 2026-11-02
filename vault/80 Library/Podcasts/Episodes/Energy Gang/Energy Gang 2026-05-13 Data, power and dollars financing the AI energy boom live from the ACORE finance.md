@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-05-13'
 duration_min: 77
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/2560f4d3-089d-415f-b2e4-8280da372da9.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-05-13 Data, power and dollars financing the AI energy boom live from the ACORE finance (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-05-13 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/2560f4d3-089d-415f-b2e4-8280da372da9.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-05-13 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/2560f4d3-089d-415f-b2e4-8280da372da9.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-05-13 Data, power and dollars financing the AI energy boom live from the ACORE finance (Transcript)|Transcript]]
 
 The numbers are staggering. The “magnificent seven” Big Tech companies are expected to have combined capital spending of about $800 billion this year. Data centres’ electricity demand is soaring, and hundreds of billions of dollars more are being mobilised to invest in power infrastructure to meet that demand. In this special episode, recorded at the [[American Council on Renewable Energy|ACORE]] Finance Forum in New York, host Ed Crooks speaks with five guests at the heart of the revolution in energy finance: bankers, a deal lawyer, a data centre operator and a head of policy.
 

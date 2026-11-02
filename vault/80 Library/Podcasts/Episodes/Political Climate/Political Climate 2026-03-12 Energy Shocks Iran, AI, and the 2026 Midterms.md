@@ -5,13 +5,14 @@ show: Political Climate
 date: '2026-03-12'
 duration_min: 58
 episode_url: https://www.politicalclimatepodcast.com/podcast-episodes
+transcript: '[[Political Climate 2026-03-12 Energy Shocks Iran, AI, and the 2026 Midterms (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2026-03-12 · [Listen](https://www.politicalclimatepodcast.com/podcast-episodes)
+[[Political Climate]] · 2026-03-12 · [Listen](https://www.politicalclimatepodcast.com/podcast-episodes) · [[Political Climate 2026-03-12 Energy Shocks Iran, AI, and the 2026 Midterms (Transcript)|Transcript]]
 
 Energy is back at the center of politics.
 

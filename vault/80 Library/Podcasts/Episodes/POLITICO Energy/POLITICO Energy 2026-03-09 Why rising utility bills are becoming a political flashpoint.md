@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-03-09'
 duration_min: 29
 episode_url: https://traffic.megaphone.fm/POLL1213040981.mp3?updated=1773084434
+transcript: '[[POLITICO Energy 2026-03-09 Why rising utility bills are becoming a political flashpoint (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-03-09 · [Listen](https://traffic.megaphone.fm/POLL1213040981.mp3?updated=1773084434)
+[[POLITICO Energy]] · 2026-03-09 · [Listen](https://traffic.megaphone.fm/POLL1213040981.mp3?updated=1773084434) · [[POLITICO Energy 2026-03-09 Why rising utility bills are becoming a political flashpoint (Transcript)|Transcript]]
 
 Today, POLITICO Energy host Arianna Skibell sits down for an extended interview with [[Charles Hua]], the executive director of [[PowerLines]], a nonprofit that advocates for modernizing the nation’s utility regulatory system. They discuss why America’s power bills are going up, how regulators could bring them down, the role of data centers on the grid, and rising electricity costs as a new, defining political issue.
 

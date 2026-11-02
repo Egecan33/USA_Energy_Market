@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-05-14'
 duration_min: 93
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a40ec63c-a838-4998-a1d9-a149ea682e74.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-05-14 Stress test the Iran war and a US grid under pressure Live from the ACORE (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-05-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a40ec63c-a838-4998-a1d9-a149ea682e74.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-05-14 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a40ec63c-a838-4998-a1d9-a149ea682e74.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-05-14 Stress test the Iran war and a US grid under pressure Live from the ACORE (Transcript)|Transcript]]
 
 The war with Iran has put a spotlight on the security and resilience of energy and supply chains around the world. In this second special episode from the [[American Council on Renewable Energy|ACORE]] Finance Forum in New York, host Ed Crooks explores what that means for the US power industry, at a moment when rising electricity demand was already putting the grid under strain.
 

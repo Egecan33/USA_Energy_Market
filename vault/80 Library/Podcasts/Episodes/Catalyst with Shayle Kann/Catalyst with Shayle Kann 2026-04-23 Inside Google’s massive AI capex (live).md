@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-04-23'
 duration_min: 36
 episode_url: https://traffic.megaphone.fm/PSMI8020037435.mp3?updated=1776874625
+transcript: '[[Catalyst with Shayle Kann 2026-04-23 Inside Google’s massive AI capex (live) (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-04-23 · [Listen](https://traffic.megaphone.fm/PSMI8020037435.mp3?updated=1776874625)
+[[Catalyst with Shayle Kann]] · 2026-04-23 · [Listen](https://traffic.megaphone.fm/PSMI8020037435.mp3?updated=1776874625) · [[Catalyst with Shayle Kann 2026-04-23 Inside Google’s massive AI capex (live) (Transcript)|Transcript]]
 
 As the race to build out artificial intelligence accelerates, the infrastructure required to support it is undergoing a remarkable transformation. In February, [[Google]] announced a plan to spend $175 billion to $185 billion in CapEx for 2026— a figure roughly equivalent to the GDP of Hungary.
 

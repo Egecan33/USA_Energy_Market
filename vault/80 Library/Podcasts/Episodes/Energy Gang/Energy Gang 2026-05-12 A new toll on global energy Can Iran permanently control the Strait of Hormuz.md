@@ -5,13 +5,14 @@ show: Energy Gang
 date: '2026-05-12'
 duration_min: 65
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f3a778d4-fbba-4e33-90f8-4a22b95e3f93.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Energy Gang 2026-05-12 A new toll on global energy Can Iran permanently control the Strait of Hormuz (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Gang]] · 2026-05-12 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f3a778d4-fbba-4e33-90f8-4a22b95e3f93.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Energy Gang]] · 2026-05-12 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f3a778d4-fbba-4e33-90f8-4a22b95e3f93.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-05-12 A new toll on global energy Can Iran permanently control the Strait of Hormuz (Transcript)|Transcript]]
 
 Ten weeks into the war with Iran, the Strait of Hormuz remains largely closed. The ceasefire is officially holding, but occasional attacks on ships and installations continue. A difficult question is coming into focus: what if the strait never fully reopens?
 

@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-04-10'
 duration_min: 64
 episode_url: https://traffic.megaphone.fm/PSMI7521119643.mp3?updated=1775812428
+transcript: '[[Open Circuit 2026-04-10 The natural gas ‘bridge’ becomes a highway (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-04-10 · [Listen](https://traffic.megaphone.fm/PSMI7521119643.mp3?updated=1775812428)
+[[Open Circuit]] · 2026-04-10 · [Listen](https://traffic.megaphone.fm/PSMI7521119643.mp3?updated=1775812428) · [[Open Circuit 2026-04-10 The natural gas ‘bridge’ becomes a highway (Transcript)|Transcript]]
 
 For a long time, natural gas was considered a bridge fuel. Even the gas industry called it a bridge, working hand in hand with environmental groups to push coal off the grid.
 

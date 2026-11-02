@@ -5,13 +5,14 @@ show: Political Climate
 date: '2026-06-22'
 duration_min: 53
 episode_url: https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI9873955150.mp3
+transcript: '[[Political Climate 2026-06-22 Inside Trump''s Energy Affordability Strategy, with DOE''s Alex Fitzsimmons (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Political Climate]] · 2026-06-22 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI9873955150.mp3)
+[[Political Climate]] · 2026-06-22 · [Listen](https://chrt.fm/track/G78F99/traffic.megaphone.fm/PSMI9873955150.mp3) · [[Political Climate 2026-06-22 Inside Trump's Energy Affordability Strategy, with DOE's Alex Fitzsimmons (Transcript)|Transcript]]
 
 For years, America’s energy debate was largely about transition — what fuels to move away from and what technologies to build next.
 

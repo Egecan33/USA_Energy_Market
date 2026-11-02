@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-05-28'
 duration_min: 48
 episode_url: https://traffic.megaphone.fm/PSMI9554989058.mp3
+transcript: '[[Catalyst with Shayle Kann 2026-05-28 Building inference data centers on the high seas (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-05-28 · [Listen](https://traffic.megaphone.fm/PSMI9554989058.mp3)
+[[Catalyst with Shayle Kann]] · 2026-05-28 · [Listen](https://traffic.megaphone.fm/PSMI9554989058.mp3) · [[Catalyst with Shayle Kann 2026-05-28 Building inference data centers on the high seas (Transcript)|Transcript]]
 
 Amidst the increasing urgency of powering data centers, a new solution has entered the mix: send them out to sea.
 

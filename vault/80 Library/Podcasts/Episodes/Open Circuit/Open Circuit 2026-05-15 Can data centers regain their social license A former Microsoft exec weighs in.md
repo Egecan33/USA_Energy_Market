@@ -5,13 +5,14 @@ show: Open Circuit
 date: '2026-05-15'
 duration_min: 28
 episode_url: https://traffic.megaphone.fm/PSMI7780667958.mp3
+transcript: '[[Open Circuit 2026-05-15 Can data centers regain their social license A former Microsoft exec weighs in (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Open Circuit]] · 2026-05-15 · [Listen](https://traffic.megaphone.fm/PSMI7780667958.mp3)
+[[Open Circuit]] · 2026-05-15 · [Listen](https://traffic.megaphone.fm/PSMI7780667958.mp3) · [[Open Circuit 2026-05-15 Can data centers regain their social license A former Microsoft exec weighs in (Transcript)|Transcript]]
 
 For the past decade, data centers were welcome guests. Communities competed for them with tax breaks, cheap land, favorable permitting because they meant jobs and economic development.
 

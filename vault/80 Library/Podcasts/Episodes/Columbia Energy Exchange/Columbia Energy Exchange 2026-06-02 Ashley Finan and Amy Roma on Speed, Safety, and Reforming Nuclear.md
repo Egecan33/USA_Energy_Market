@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2026-06-02'
 duration_min: 61
 episode_url: https://columbiaenergyexchange.libsyn.com/ashley-finan-and-amy-roma-on-speed-safety-and-reforming-nuclear-energy
+transcript: '[[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2026-06-02 · [Listen](https://columbiaenergyexchange.libsyn.com/ashley-finan-and-amy-roma-on-speed-safety-and-reforming-nuclear-energy)
+[[Columbia Energy Exchange]] · 2026-06-02 · [Listen](https://columbiaenergyexchange.libsyn.com/ashley-finan-and-amy-roma-on-speed-safety-and-reforming-nuclear-energy) · [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)|Transcript]]
 
 For years, the energy transition was discussed as a shift that would happen in steady, predictable increments. But a massive surge in electricity demand in recent years—now colliding with a fracturing geopolitical landscape—has reshaped the global race for clean, reliable power.
 

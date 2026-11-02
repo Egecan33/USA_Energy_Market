@@ -21,10 +21,10 @@ created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-Michał Rubaszek, Karol Szafranek, Gazi Salah Uddin (2021). *The dynamics and elasticities on the U.S. natural gas market. A Bayesian Structural VAR analysis*. Energy Economics.
+Michał Rubaszek, Karol Szafranek, Gazi Salah Uddin (2021). *The dynamics and elasticities on the U.S. natural gas market. A Bayesian Structural [[Reactive Power|VAR]] analysis*. Energy Economics.
 
 [doi:10.1016/j.eneco.2021.105526](https://doi.org/10.1016/j.eneco.2021.105526)
 
 ## Why It Matters
 
-Bayesian structural VAR that finds low short-run supply elasticity and shows market-specific demand shocks explain most gas price variability.
+Bayesian structural [[Reactive Power|VAR]] that finds low short-run supply elasticity and shows market-specific demand shocks explain most gas price variability.

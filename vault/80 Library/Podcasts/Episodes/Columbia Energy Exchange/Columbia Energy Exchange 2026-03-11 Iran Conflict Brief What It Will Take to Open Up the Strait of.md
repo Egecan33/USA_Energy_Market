@@ -5,13 +5,14 @@ show: Columbia Energy Exchange
 date: '2026-03-11'
 duration_min: 26
 episode_url: https://columbiaenergyexchange.libsyn.com/iran-conflict-brief-what-it-will-take-to-open-up-the-strait-of-hormuz
+transcript: '[[Columbia Energy Exchange 2026-03-11 Iran Conflict Brief What It Will Take to Open Up the Strait of (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Columbia Energy Exchange]] · 2026-03-11 · [Listen](https://columbiaenergyexchange.libsyn.com/iran-conflict-brief-what-it-will-take-to-open-up-the-strait-of-hormuz)
+[[Columbia Energy Exchange]] · 2026-03-11 · [Listen](https://columbiaenergyexchange.libsyn.com/iran-conflict-brief-what-it-will-take-to-open-up-the-strait-of-hormuz) · [[Columbia Energy Exchange 2026-03-11 Iran Conflict Brief What It Will Take to Open Up the Strait of (Transcript)|Transcript]]
 
 In energy markets, all eyes are on the Strait of Hormuz. As of March 11, 2026, this vital passage is effectively closed to tanker traffic, stranding almost a fifth of world supplies of crude oil, oil products, and [[Liquefied Natural Gas|liquefied natural gas]].
 

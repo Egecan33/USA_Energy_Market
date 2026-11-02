@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2026-05-11'
 duration_min: 36
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2026-05-11 What Has All This Back-and-Forth Climate Legislating Bought Us (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2026-05-11 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2026-05-11 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-05-11 What Has All This Back-and-Forth Climate Legislating Bought Us (Transcript)|Transcript]]
 
 When Congress passed the [[Inflation Reduction Act]] in 2022, researchers estimated it would cut U.S. carbon pollution by more than 40% by the mid-2030s. Then [[Donald Trump|President Trump]] and a GOP majority partially repealed the law, and many of those emissions declines looked doubtful. What will U.S. carbon emissions look like after the [[One Big Beautiful Bill Act]]?
 

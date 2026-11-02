@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2026-03-26'
 duration_min: 25
 episode_url: https://traffic.megaphone.fm/POLL2313984488.mp3?updated=1774483989
+transcript: '[[POLITICO Energy 2026-03-26 Bonus episode FERC Commissioner Chang on the US power grid, data centers and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[POLITICO Energy]] · 2026-03-26 · [Listen](https://traffic.megaphone.fm/POLL2313984488.mp3?updated=1774483989)
+[[POLITICO Energy]] · 2026-03-26 · [Listen](https://traffic.megaphone.fm/POLL2313984488.mp3?updated=1774483989) · [[POLITICO Energy 2026-03-26 Bonus episode FERC Commissioner Chang on the US power grid, data centers and (Transcript)|Transcript]]
 
 Today, POLITICO reporter Francisco “A.J.” Camacho sits down for an extended interview with [[Judy Chang]], a Democratic commissioner at the [[Federal Energy Regulatory Commission]]. They discuss the growing strain on [[America's Power|America's power]] grid, rising electricity prices, FERC’s independence under the Trump administration, and the key policy issues on the agency’s docket.
 

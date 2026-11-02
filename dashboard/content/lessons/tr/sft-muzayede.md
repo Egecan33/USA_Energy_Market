@@ -5,6 +5,7 @@ title: "Fizibilite testi, FTR müzayedesi, gelir yeterliliği"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
 sources:
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35, yürürlük 2026-09-24"
@@ -49,6 +50,9 @@ sources:
   - title: "Lesieutre ve Hiskens (yalnız arama özeti okundu, ikincil)"
     url: "https://web.eecs.umich.edu/~hiskens/publications/ps_nov05_1.pdf"
     section: "Doğrusal olmayan modelde gelir yeterliliği"
+  - title: "Joskow ve Tirole, Merchant Transmission Investment, NBER Working Paper 9534, Şubat 2003"
+    url: "https://www.nber.org/papers/w9534"
+    section: "Çıkarılmış PDF s. 16–17 (koşullu marjinal yatırım modeli), s. 23 (bölünemeyen genişleme); okunan sürüm 2003 çalışma makalesi, son 2005 dergi makalesi değil"
 quiz:
   - q: "Üçgen ağda A→C hattı tam 500 MW yüklü, limit 500. D değerleri A→C hattı üzerinde: A→B yolu 1/3, C→A yolu −2/3. 300 MW A→B obligation eklemek istiyorsun. SFT'den geçmek için C→A yönünde en az kaç MW obligation gerekir?"
     choices:
@@ -345,6 +349,12 @@ Formül aynı sonucu verir: $60\times(500-400)=\$6{,}000$. NYISO'nun N-5 formül
 
 ::: dikkat
 **SFT'den geçmek ödemeyi garanti etmez.** Eşitsizlik yalnız aynı şebekede geçerlidir. Müzayede bir şebeke varsayar, day-ahead başka bir şebekede çalışır. Adım 9 açığın saat başına kaynağını verir: gölge fiyat çarpı akış farkı. Bu yüzden bir yolun beklenen ödeme oranı kesinti takvimine bağlıdır.
+:::
+
+::: dikkat
+**Gelir yeterliliği, yatırımın verimli olacağını göstermez.** Aynı şebeke modelinde hak ödemelerinin tıkanıklık gelirinden karşılanabilmesi, yeni bir iletim yatırımının toplumsal açıdan verimli ölçekte yapılacağını veya maliyetini geri kazanacağını kanıtlamaz. Joskow ve Tirole'nin Şubat 2003 tarihli NBER WP9534 modelinde, marjinal yatırımın özel getirisi ile toplumsal faydası sıkı koşullara bağlıdır: rekabetçi düğümsel fiyatlar, artan ölçek getirilerinin bulunmaması ve iyi tanımlanmış haklar gibi.
+
+Büyük ve bölünemeyen bir genişlemede yatırımcının genişleme sonrası fiyat farkından kazandığı gelir, toplam tıkanıklık maliyeti tasarrufunun altında kalabilir. Bu modelde yeni haklar genişlemenin ardından daralan fiyat farkıyla değerlenir; tasarruf ise genişleme boyunca sağlanan kazancı kapsar. Bu tarihsel teorik ayrım, güncel bir PJM ödeme kuralı değildir ([Joskow ve Tirole, 2003 çalışma makalesi, çıkarılmış PDF s. 16–17 ve 23](https://www.nber.org/papers/w9534)).
 :::
 
 ::: dikkat

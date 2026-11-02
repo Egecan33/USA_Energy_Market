@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2026-04-09'
 duration_min: 43
 episode_url: https://traffic.megaphone.fm/PSMI2675110238.mp3?updated=1775701639
+transcript: '[[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Catalyst with Shayle Kann]] · 2026-04-09 · [Listen](https://traffic.megaphone.fm/PSMI2675110238.mp3?updated=1775701639)
+[[Catalyst with Shayle Kann]] · 2026-04-09 · [Listen](https://traffic.megaphone.fm/PSMI2675110238.mp3?updated=1775701639) · [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)|Transcript]]
 
 As the buildout of data centers accelerates on a dramatic trajectory,its strain on the electric grid has increased in turn; forecasts suggest they could consume up to 17% of all US power by 2030. To avoid higher rates and slower AI growth, the industry has embraced a promising solution: [[Flexible Data Center|data center flexibility]].
 

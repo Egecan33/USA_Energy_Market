@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2026-03-03'
 duration_min: 57
 episode_url: https://omny.fm/shows/energy-policy-now/the-endangerment-finding-and-the-future-of-epa-s-authority
+transcript: '[[Energy Policy Now 2026-03-03 The Endangerment Finding and the Future of EPA’s Authority (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Energy Policy Now]] · 2026-03-03 · [Listen](https://omny.fm/shows/energy-policy-now/the-endangerment-finding-and-the-future-of-epa-s-authority)
+[[Energy Policy Now]] · 2026-03-03 · [Listen](https://omny.fm/shows/energy-policy-now/the-endangerment-finding-and-the-future-of-epa-s-authority) · [[Energy Policy Now 2026-03-03 The Endangerment Finding and the Future of EPA’s Authority (Transcript)|Transcript]]
 
 Two Penn legal experts discuss the strategy behind [[Environmental Protection Agency|EPA]]’s rescission of the [[Endangerment Finding]] and the court challenges ahead.
 
