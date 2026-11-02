@@ -5,7 +5,9 @@ title: "Kim ne yapar: FERC, NERC, RTO ve eyaletler"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
+source_metadata_lang: tr
 sources:
   - title: "Federal Power Act Section 201, 16 U.S.C. § 824"
     url: "https://www.law.cornell.edu/uscode/text/16/824"
@@ -323,11 +325,15 @@ $$B_T = B_0\left(1 + \frac{r}{4}\right)^{4T}$$
 | Terim | Anlamı | Birim | Tanım |
 |---|---|---:|---|
 | $r_q$ | $q$ çeyreğinin FERC oranı, %0.01'e yuvarlanır | %/yıl | 18 CFR 35.19a(a)(2)(iii)(A) |
+| $r$ | Sabit oranlı faiz örneğinde yıllık ondalık oran, $r_q/100$ | 1/yıl | Bu dersin hesap gösterimi |
 | $\mathrm{Prime}_m$ | Çeyreğin ilk ayından önceki dördüncü, üçüncü ve ikinci ayın prime rate'i | %/yıl | 35.19a; FRED `MPRIME` |
 | $B_0$ | Başlangıç bakiyesi | USD | |
 | $B_T$ | $T$ yıl sonraki bakiye, çeyreklik bileşik | USD | 18 CFR 35.19a(a)(2)(iii)(B) |
+| $T$ | Bu faiz formülünde, ilgili tahsilatın beklediği süre | yıl | Önceki iade hesabındaki ay cinsinden karar süresinden ayrıdır |
 
 Oran çeyrekten çeyreğe değişir. Gerçek hesapta her çeyrek kendi oranıyla bileşiklenir.
+
+Faiz örneğindeki karar süresi önceki hesabın ay cinsinden süresidir. Faiz formülündeki süre ise her tahsilatın çeyrek sonundan ödeme çeyreğinin sonuna kadar ayrı ölçülür; tablodaki kalan çeyrekler yıl cinsine çevrilir.
 
 ### 4. Federal fiyatın yerine geçme testi
 

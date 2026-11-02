@@ -1461,3 +1461,27 @@ def test_real_atlas_crosswalk_name_languages_survive_loading():
     assert {"Day-Ahead LMP CSV", "Statewide DA energy schedule", "da_hrl_lmps"} <= names
     for row in rows:
         assert row["name_lang"] == ("tr" if row["name"] in turkish else "en"), row["name"]
+
+
+@pytest.mark.parametrize("language", ["en", "tr"])
+def test_lesson_preserves_explicit_bibliography_metadata_language(paths, language):
+    text = language_lesson(paths, "tr").read_text(encoding="utf-8")
+    language_lesson(
+        paths, "en", text.replace("---\n", f"---\nsource_metadata_lang: {language}\n", 1)
+    )
+    _, data = build(paths)
+    variants = data["lessons"]["lmp-bilesenleri"]
+    assert variants["en"]["source_metadata_lang"] == language
+    assert variants["en"]["sources"] == variants["tr"]["sources"]
+    assert "source_metadata_lang" not in variants["tr"]
+
+
+@pytest.mark.parametrize("invalid", ["fr", None, ["tr"], {"lang": "tr"}, True])
+def test_invalid_bibliography_language_does_not_change_lesson_contract(paths, invalid):
+    text = language_lesson(paths, "tr").read_text(encoding="utf-8")
+    field = yaml.safe_dump({"source_metadata_lang": invalid})
+    language_lesson(paths, "en", text.replace("---\n", "---\n" + field, 1))
+    _, data = build(paths)
+    variant = data["lessons"]["lmp-bilesenleri"]["en"]
+    assert "source_metadata_lang" not in variant
+    assert variant["html"]

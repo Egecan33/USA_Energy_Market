@@ -5,7 +5,9 @@ title: "Neden düğümsel fiyat: iki baralı ilk örnek"
 minutes: 15
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
+source_metadata_lang: tr
 sources:
   - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"

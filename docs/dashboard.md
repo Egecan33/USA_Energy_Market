@@ -34,9 +34,9 @@ Non-goals: accounts, a server, live market data and editing content from the pag
 
 ## Languages
 
-The interface defaults to English, with a persistent Turkish option. Existing lessons are
-Turkish; until their English versions are written, English mode shows the available Turkish
-lesson with a visible language notice. A translated interface is not a completed lesson
+The interface defaults to English, with a persistent Turkish option. All 71 lessons have Turkish
+versions; four also have English versions. Until the remaining English versions are written,
+English mode shows the available Turkish lesson with a visible language notice. A translated interface is not a completed lesson
 translation. Market and data-atlas editorial content likewise retains its actual language.
 
 - A switch in the top bar changes language in place. The choice is stored under `kb-lang`, in
@@ -50,6 +50,9 @@ translation. Market and data-atlas editorial content likewise retains its actual
 - Each calculator registers its own `strings` with `en` and `tr` entries.
 - Field guides, the library and evidence stay in English in both modes.
 - The two versions of a lesson carry the same formulas, numbers and sources.
+- Optional `source_metadata_lang: en|tr` records the language of preserved bibliography
+  annotations independently of lesson prose. The loader validates it; citation headings and dates
+  follow the UI while the annotated records retain their declared language.
 
 ## Views
 

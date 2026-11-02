@@ -5,7 +5,9 @@ title: "Yedi piyasa ve RTO dışındaki bölgeler"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
+source_metadata_lang: tr
 sources:
   - title: "MISO IMM, 2025 State of the Market Report"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf"
@@ -27,7 +29,7 @@ sources:
     section: "Temizlenen fiyat, FPR 0.9401, 6,831 MW açık, FRR"
   - title: "PJM Manual 18: PJM Capacity Market"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
-    section: "§1.2.1 Locational Reliability Charge, §2.1.4 FPR, §7.5 günlük yükümlülük"
+    section: "Rev. 63, 2026-09-24 yürürlük; §1.2.1 yük ücreti, §2.1.4 FPR, §2.4.1 FRR ve diğer düzeltmeler, §7.3.3 zonal scaling, §7.5 günlük yükümlülük"
   - title: "PJM Manual 11: Energy and Ancillary Services Market Operations"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "Day-ahead takvimi ve real-time dispatch"
@@ -63,7 +65,7 @@ sources:
     section: "§5.14.1.2, §5.14.1.2.1 ICAP demand curve, §17.1.1 LBMP; 2026-08-25 ve 2026-09-16 yürürlük başlıkları"
   - title: "ISO-NE Market Rule 1, Section III.13"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
-    section: "III.13.7.2.3 Capacity Balancing Ratio, III.13.7.2.5 ödeme oranı"
+    section: "III.13.7.2.1–.6 kıtlık aralığı, oran, skor ve ödeme; 2026-10-01 yürürlük damgası, ER26-3379-000; III.13.7.3–.4 stop-loss ve aylık dağıtımlar"
   - title: "FERC, ISO-NE Capacity Auction Reforms emri, 194 FERC ¶ 61,249, 2026-03-30"
     url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
     section: "ER26-925-000, prompt Annual Capacity Auction"
@@ -169,6 +171,18 @@ sources:
   - title: "BPA Transmission Operations, Wind and load data"
     url: "https://transmission.bpa.gov/Business/Operations/Wind/default.aspx"
     section: "baltwg.txt, twndbspt.txt; 2026-11-01'de okundu"
+  - title: "ISO-NE, Settlements Forum 2025 Q2, 2025-06-05"
+    url: "https://www.iso-ne.com/static-assets/documents/100024/2025q2-sf-presentation.pdf"
+    section: "Slayt 22–23 (PDF s. 15–16): beş dakikalık oran PPR / 12; MW skorundan ön ödeme. Eski $9,337 oranı güncel oran için kaynak değildir"
+  - title: "PJM, 2027/2028 Base Residual Auction Report, 2025-12-17"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf"
+    section: "s. 5 (PDF s. 8): 2027/28 müzayedesi yaklaşık 18 ay önce; 2028/29 raporu s. 5'teki 23 ay ifadesinden ayrı dönem"
+  - title: "ERCOT, Market Prices"
+    url: "https://www.ercot.com/mktinfo/prices/index.html"
+    section: "Tarihsiz sayfa, 2026-11-02 okundu; Real-Time Prices Reports: LMP ve 15 dakikalık Settlement Point Prices. Ayrıntılı post-RTC uzlaştırma formülü burada doğrulanmadı"
+  - title: "ERCOT, RTC+B settlement implementation notice M-C110525-01, 2025-11-05"
+    url: "https://www.ercot.com/services/comm/mkt_notices/M-C110525-01"
+    section: "2025-12-05 için NPRR1010 ve NPRR1012 dahil uzlaştırma değişiklikleri; bildirim güncel Load Zone hesabını tek başına doğrulamaz"
 quiz:
   - q: "New York City spot kapasite fiyatı 2025/26 için $10.98/kW-month ortalamıştır. Bu fiyat $/MW-day cinsinden kaç eder?"
     choices: ["$131.76", "$329.40", "$360.99", "$366.00"]
@@ -208,7 +222,7 @@ Resource adequacy, zirvede yetecek kaynağın önceden garanti edilmesidir. UCAP
 
 | Piyasa | Alan, tarihli | Güvenilirlik nasıl ödenir | Son durum |
 |---|---|---|---|
-| PJM | 13 eyalet ve D.C. | İleri kapasite müzayedesi (RPM, Reliability Pricing Model). Normalde 3 yıldan fazla önce, son ikisi yaklaşık 23 ay önce çalıştı. LSE, Fixed Resource Requirement (FRR) ile çıkıp kendi kaynağını gösterebilir | 2028/29 \$325.00/MW-day UCAP, tavanda. Hedefin 6,831 MW altında kaldı. Sonraki pencere 9-15 Aralık 2026, sonuç 22 Aralık |
+| PJM | 13 eyalet ve D.C. | İleri kapasite müzayedesi (RPM, Reliability Pricing Model). Normalde 3 yıldan fazla önce yapılır; 2027/28 için yaklaşık 18 ay, 2028/29 için 23 ay önce yapıldı. LSE, Fixed Resource Requirement (FRR) ile çıkıp kendi kaynağını gösterebilir | 2028/29 \$325.00/MW-day UCAP, tavanda. Hedefin 6,831 MW altında kaldı. Sonraki pencere 9-15 Aralık 2026, sonuç 22 Aralık |
 | MISO | Montana, Michigan ve Louisiana arası, 10 bölge, 2025 ortalama yük yaklaşık 78 GW | LSE, tarifenin Module E şartını ikili sözleşme, öz üretim ya da prompt mevsimsel Planning Resource Auction ile karşılar | 2026/27 yaz \$424.30, yıllık \$126.19/MW-day. Marjinal Direct Loss of Load accreditation 2028/29 için planlı |
 | NYISO | New York, dört kapasite bölgesi | Aylık spot, demand curve ile. Yanında altı aylık strip ve aylık forward müzayedeler | 2025/26 NYC \$10.98, öteki bölgeler \$4.28/kW-month |
 | ISO-NE | Altı eyalet, tüm zamanların zirvesi 28,130 MW | İleri müzayede kalkıyor, prompt Annual Capacity Auction geliyor. Asıl teşvik Pay-for-Performance'tadır | Son ileri müzayede Şubat 2024, 2027/28 için \$3.58/kW-month. İlk prompt müzayede Mayıs 2028 |
@@ -277,13 +291,15 @@ $$S = q_{1}\,p_{1} + \left(q_{2} - q_{1}\right) p_{2}$$
 
 Kaynak: LMP için ISO-NE IMM primer'ı, PJM takvimi için Manual 11, NYISO için MST §17.1.1.
 
+$S$ aynı konumda iki enerji ayağını gösteren bir şablondur. Uplift, yan hizmet ve katılımcıya özgü uzlaştırma kalemlerini kapsamaz. ERCOT Load Zone hesabını bu tek eşitlikle temsil etmiyoruz; 2025-12-05 sonrası ayrıntılı formül ve enerji ağırlıklı fiyatın uygulanışı bu derste doğrulanmadı.
+
 Piyasalar bu formülü farklı yazar ve yayımlar:
 
 | Piyasa | Fark |
 |---|---|
 | NYISO | Adı LBMP'dir. Ham dosyadaki congestion sütununda negatif sayı daha yüksek fiyat demektir |
 | MISO | Dosyada `LMP`, `MCC`, `MLC` satırları vardır. Enerji bileşeni `LMP - MCC - MLC` ile bulunur |
-| ERCOT | Real-time uzlaştırma fiyatı SCED (dispatch motoru) LMP'lerinin 15 dakikalık zaman ağırlıklı ortalamasıdır, adder'lar eklenir |
+| ERCOT | ERCOT Market Prices sayfası SCED (dispatch motoru) LMP'lerinden her 15 dakikada Settlement Point Price üretildiğini belirtir. Adder ve Load Zone ağırlıkları için geçerli kural gerekir; 2025-12-05 sonrası tam formül bu derste doğrulanmadı |
 | CAISO | Dördüncü bileşen vardır: `MGHG`. LMP = `MCE` + `MCC` + `MCL` + `MGHG`. Bu toplam veriyle sınanamadı |
 
 ### Kapasiteyi ortak cetvele koymak
@@ -313,6 +329,8 @@ $$c = \frac{365\,Z\,F}{8760\,h}$$
 | $F$ | Forecast Pool Requirement, zirve MW başına UCAP | MW/MW | PJM Manual 18 §2.1.4 |
 | $h$ | Müşterinin yük faktörü | oran | Varsayım |
 
+$c$ bir maliyet modelidir: PJM için Final Zonal RPM Scaling Factor 1 varsayılır ve $Z$ yerine bölgesel müzayede fiyatı kullanılır. Gerçek LSE yükümlülüğü Obligation Peak Load, nihai zonal scaling factor ve $F$ ile; ücret de Final Zonal Capacity Price ile belirlenir (Manual 18 §1.2.1, §7.3.3, §7.5). Bu hesap gerçek bir müşteri faturası değildir.
+
 $F$ PJM'in parametresidir. Bu derste öteki piyasalar için karşılığı verilmez, $F = 1$ alınır. Yani çapraz tablo 1 zirve MW için değil, 1 MW accredited kapasite için hesaplanır.
 
 ::: dikkat
@@ -338,7 +356,7 @@ $$P^{\text{ICAP}}(x) = \min\left[P_{\max},\ \max\left(0,\ P_{100}\,\frac{X - x}{
 
 **ISO-NE**
 
-$$B = \min\left(1,\ \frac{D + U}{\sum_{r} K_{r}}\right), \qquad V_{r} = \left(A_{r} - K_{r} B\right) W$$
+$$B = \min\left(1,\ \frac{D + U}{\sum_{r} K_{r}}\right), \qquad V_{r} = \left(A_{r} - K_{r} B\right) W\,\Delta t$$
 
 **ERCOT**
 
@@ -355,7 +373,7 @@ $$\text{NPD} = \text{Peak} - \text{Buy} + \text{Sell} - \text{DR}, \qquad \text{
 
 | Piyasa | Terim | Anlam | Birim | Kural |
 |---|---|---|---|---|
-| PJM | $R$ | Reliability requirement | MW UCAP | Manual 18 §2.1.4 |
+| PJM | $R$ | FRR çıkarılmadan ve EE/PRD düzeltmeleri yapılmadan önce bölgesel gereksinim | MW UCAP | Manual 18 §2.1.4, §2.4.1 |
 | PJM | $L$ | Tahmini zirve | MW | Aynı |
 | PJM | $m$, $a$ | Installed Reserve Margin; havuz UCAP katsayısı | oran | Aynı |
 | NYISO | $x$ | ICAP arzının gereksinime oranı. Gereksinim (1 + IRM) × zirvedir | oran | MST §5.14.1.2 |
@@ -366,7 +384,8 @@ $$\text{NPD} = \text{Peak} - \text{Buy} + \text{Sell} - \text{DR}, \qquad \text{
 | ISO-NE | $D$ | Sağlanan fiili kapasite toplamı, reserve atamaları hariç. Sistem yükü değildir | MW | Aynı |
 | ISO-NE | $U$ | İhlal edilen şarta göre reserve gereksinimi | MW | Aynı |
 | ISO-NE | $K_r$, $A_r$ | Capacity Supply Obligation; fiili sağlanan kapasite | MW | Aynı |
-| ISO-NE | $W$, $V_r$ | Performans ödeme oranı; kaynağın ödemesi | \$/MWh; \$ | III.13.7.2.5 |
+| ISO-NE | $W$, $V_r$ | Performans ödeme oranı; aralığın ön performans ödemesi | \$/MWh; \$ | III.13.7.2.5–.6 |
+| ISO-NE | $\Delta t$ | Kıtlık aralığının süresi, beş dakika için 5/60 | saat | III.13.7.2.1; Settlements Forum 2025 Q2, slayt 22–23 |
 | ERCOT | $G_d$ | Günlük gaz endeksi | \$/MMBtu | 16 TAC §25.509 |
 | ERCOT | POC | Peaking operating cost | \$/MWh | Aynı |
 | ERCOT | $p_t$, $\tau_t$ | Sistem real-time fiyatı; aralık süresi | \$/MWh; dakika | Aynı |
@@ -376,6 +395,8 @@ $$\text{NPD} = \text{Peak} - \text{Buy} + \text{Sell} - \text{DR}, \qquad \text{
 | SPP | Peak, Buy, Sell, DR | Zirve; firm alım; firm satış; demand response | MW | Workbook manual v11 |
 | SPP | NPD, RAR | Net zirve; yükümlülük | MW | Aynı |
 | SPP | $m_s$, $C$, $\Delta$ | PRM; toplam kapasite; açık | oran; MW; MW | Aynı |
+
+PJM'de $R = L F$ bölgesel ilk adımdır. RPM eğrisinin gereksinimi için FRR yükümlülükleri çıkarılır, EE ve PRD düzeltmeleri uygulanır (Manual 18 §2.4.1). ISO-NE eşitliği, EE ve System-Backed Export bulunmayan basit sistem geneli örneğidir; zonal oran kuralları, stop-loss ve aylık yeniden dağıtımlar ayrıca uygulanır. $V_r$ nihai aylık ödeme değildir. $\Delta t$, MW ile \$/MWh'i dolara çevirir. ISO-NE'nin 2025-06-05 tarihli Settlements Forum sunumu slayt 22–23, beş dakikalık oranı açıkça PPR / 12 verir. Sunumdaki eski oran yerine ilgili aralığın tarife oranı kullanılır.
 
 Beş sınır bilinmelidir.
 
@@ -464,18 +485,18 @@ Fiyat bir offer'ın belirttiği üst sınırı aşarsa o sınıra iner. Fayda al
 3. Sadece fiyat ortalaması \$125.45 verir. Fark burada küçüktür, ama yöntem gün ağırlıklıdır.
 4. Sağlama: yaz fiyatı \$412.10 olan Zone 9 için aynı hesap \$123.12, \$384.10 olan Zone 8 ve 10 için \$116.06 verir. İkisi de yayımlanan değerdir.
 
-**C. PJM'de zirve MW'a dönüş (gerçek parametreler).** $F$ = 0.9401, 2028/29.
+**C. PJM'de zirve MW'a dönüş (gerçek parametrelerle model).** $F$ = 0.9401, 2028/29; zonal scaling factor 1 ve fiyat bölgesel müzayede fiyatı varsayılır.
 
 1. Yıllık: 325.00 × 365 × 0.9401 = **\$111,519** zirve MW başına.
 2. Yük faktörü yüzde 60: 5,256 MWh, **\$21.22/MWh**. Yüzde 90: 7,884 MWh, **\$14.15/MWh**.
-3. 2024/25 fiyatı \$28.92 ile yüzde 60'lık müşteri \$1.89/MWh ödüyordu.
+3. Yalnız fiyatı 2024/25 değeri \$28.92 ile değiştirip $F = 0.9401$ ve diğer varsayımları sabit tutarsak \$1.89/MWh çıkar. Bu bir fiyat duyarlılığı hesabıdır; 2024/25 yılının $F$ değeri burada verilmediğinden o yılın gerçek müşteri maliyetini göstermez.
 4. Sağlama: PJM izleyicisi kapasite maliyetini H1 2026 için tüm yük üzerinden \$19.61/MWh ölçtü. Dönem \$269.92 ve \$329.17 fiyatlı iki teslimat yılını kapsar. Mertebe tutuyor.
-5. Gereksinim: 165,953.5 × 0.9401 = **156,013 MW UCAP**. Yayımlanan değerle aynıdır.
+5. FRR öncesi bölgesel gereksinim: 165,953.5 × 0.9401 = **156,013 MW UCAP**. Yayımlanan bölgesel değerle aynıdır; RPM eğrisinin FRR sonrası gereksinimi değildir (Manual 18 §2.4.1).
 
 **D. Beş piyasa, beş denklem (örnek girdiler).**
 
 1. **NYISO.** Eğri gerçektir: NYCA Winter 2026/27, yüzde 100'de \$4.13, sıfır noktası yüzde 112, tavan \$14.16. Arz yüzde 105.8 varsayılsın. Fiyat 4.13 × (1.12 - 1.058) / 0.12 = **\$2.134/kW-month ICAP**. Peaker derating 0.35 varsayılırsa UCAP karşılığı 2.134 / 0.65 = **\$3.283**. Tavan yüzde 70.9'un altında bağlar.
-2. **ISO-NE.** $D$ = 20,000, $U$ = 2,300, toplam yükümlülük 28,000 MW. $B$ = 22,300 / 28,000 = **0.7964**. Yükümlülüğü 300 MW olan kaynağın payı 300 × 0.7964 = 238.93 MW. 340 MW sağlarsa beş dakikada (340 - 238.93) × 5/60 × 3,500 = **\$29,479** alır. Arızalıysa **\$69,688** öder. \$9,337 ile bu sayılar \$78,642 ve \$185,906 olurdu, yani 2.67 kat. 5/60 çevrimi bizim okumamızdır, kural metni bunu yazmaz.
+2. **ISO-NE.** $D$ = 20,000, $U$ = 2,300, toplam yükümlülük 28,000 MW. $B$ = 22,300 / 28,000 ≈ **0.7964**. Yükümlülüğü 300 MW olan kaynağın payı 300 × (22,300 / 28,000) ≈ 238.93 MW. Ara adımlarda tam kesri koruyup yalnız son ödemeyi yuvarlarız. 340 MW sağlarsa beş dakikalık ön ödeme (340 - 300 × 22,300 / 28,000) × 5/60 × 3,500 ≈ **\$29,479** olur. Arızalıysa ön ödeme **−\$69,688**, yani bu tutarda borç olur. \$9,337 ile bu sayılar +\$78,642 ve −\$185,906 olurdu, yani 2.67 kat. 5/60 saat, ISO-NE Settlements Forum 2025 Q2 slayt 22–23'teki PPR / 12 dönüşümüdür; güncel \$3,500 oranının kaynağı tarife III.13.7.2.5'tir. Stop-loss ve aylık dağıtımlar bu örnekte hesaplanmaz.
 3. **ERCOT.** Gaz \$3.20/MMBtu olsun. POC = 10 × 3.20 = \$32/MWh. 15 dakikalık dört aralıkta fiyat \$5,000, \$2,500, \$60, \$25 olsun. PNM = (4,968 + 2,468 + 28 + 0) × 0.25 = **\$1,866/MW**. \$25 POC'un altında olduğu için sıfır katkı verir. \$5,000'da \$315,000/MW'a varmak **63.4 saat**, yani 254 aralık alır. Gerçek 2025 değeri yaklaşık \$79/kW'tır, tetiğin yüzde 25.1'i.
 4. **CAISO.** Saatlik yük tahmini 973 MW, PRM yüzde 18. Gereksinim 973 × 1.18 = **1,148 MW**. Yüzde 17'de 1,138 MW olurdu.
 5. **SPP.** Zirve 2,000, firm alım 100, firm satış 40, DR 60 MW. NPD = 2,000 - 100 + 40 - 60 = 1,880 MW. PRM yüzde 16 varsayımıyla RAR = 1,880 × 1.16 = **2,180.8 MW**. Kapasite 2,110 MW ise açık **70.8 MW**.

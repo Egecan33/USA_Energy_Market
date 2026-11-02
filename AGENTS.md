@@ -145,20 +145,28 @@ that status promises.
 
 ## Progress
 
-Language-switch foundation is published on main at `83949de`; main CI `41362881890` is green.
-The functional batch passed Ruff, 3,667 Python tests, 571 Node tests, 121 mined gates and vault
-lint with 0 errors in a fresh CPython 3.12.11 clone. Nine actual offline Chrome integration
-cases also passed. The earlier matrix covered 696 route/layout/language/theme combinations
-and 142 lesson opens. Verified HTML was 5,713,806 bytes with all 6,524 evidence records.
-All 13 calculators/UI/catalogues are bilingual. The original 71-file Turkish lesson move was
-byte-preserving; no English prose is published yet. Four reviewed English drafts and paired
-content corrections are being integrated on `feat/english-lessons` in the managed worktree
-`/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`. Plan:
-`docs/superpowers/plans/2026-11-02-english-lessons.md` there. Temporary drafts/reviews live in
-`/private/tmp/usa-english-drafts/`. Keep draft status and source-access limits.
-GitHub tracking is active: #1 and #13–#23 closed when the foundation reached main; #2–#12 and
-#24–#28 track remaining work. Receipts: `docs/handoff/dashboard-language-check.md` and linked
-review/clean-environment reports. Historical backup `21a0047` is not the tested release.
+Language-switch foundation is on main at `83949de` (main CI `41362881890` green); ASR/data
+checkpoint `91c9b81` also has green main CI `41364790060`. The first four English lessons are
+now installed with approved paired Turkish corrections: `kurumlar`, `piyasa-haritasi`,
+`para-akisi`, `nodal-tek-fiyat`. 67 English lessons remain. All retain draft status and original
+as_of 2026-11-01. The original 71-file move was byte-preserving; these later paired edits are
+intentional and separately recorded. Source annotations retain their actual Turkish language.
+
+This English batch passed in a fresh CPython 3.12.11 clone: Ruff, 3,674 Python tests, 575 Node
+tests, 121 mined gates, vault lint 0 errors / 2,887 existing warnings. Actual offline Chrome
+passed three cases covering 48 lesson/layout/theme/language combinations, saved quiz answers
+through language/reload, and remaining Turkish fallback. Mobile/desktop views were inspected.
+HTML is 5,798,305 bytes with all 6,524 evidence records. All eight variant hashes, 680 rendered
+math expressions, arithmetic replays and independent scoped/final reviews are recorded in
+`docs/handoff/english-lessons/README.md` and linked receipts. Latest batch remote CI must be
+checked separately before calling its revision green.
+
+GitHub is the queue: #1 and #13–#23 are closed for the foundation. #24–#28 are addressed by
+this batch; #2 stays open at 4/71. #3 retains broader primary-source audits: scoped corrections
+do not certify every historical/current rule. Continue with "Translate a lesson", "Mine a
+source" and "Refresh a lesson from evidence" below. Managed worktree:
+`/Users/egecanaktan/.codex/worktrees/4fde/USA_Energy_Market`; plan:
+`docs/superpowers/plans/2026-11-02-english-lessons.md`. Temporary drafts have permanent receipts.
 
 ASR snapshot at 2026-11-02 03:00 local: original PID 72679 is alive; selected inventory is
 404 with transcript files, 601 pending, 0 latest failures. `audio_h=327.83` estimates PENDING
@@ -171,7 +179,7 @@ A run may leave failed/skipped sources; inspect status afterwards. Local process
 model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
 
 Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 73% at 2026-11-01 23:58 UTC.
+used to allow measurement headroom. Latest observed weekly usage was 74% at 2026-11-02 00:02 UTC.
 At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
 records before substantial batches and record the latest value when stopping.
 
@@ -198,7 +206,7 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working; language foundation on main `83949de`, remote CI green including 3,667 tests and vault lint. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
+| `kb` software | Working; English batch passes fresh-clone 3,674 Python / 575 Node tests and vault lint; check latest remote CI. Foundation main CI green at `83949de`. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
 | Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | Check the armed one-shot watcher state before manual continuation (#10). After processing, stop mining before `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
@@ -207,9 +215,9 @@ hide a missing dependency. Then run `make readme` and commit that too.
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
 | Document mining | First seminal source complete and integrated: `joskow2007reliability`, 15 findings and 7 mental models; all 121 extractions validate. Supplied text is May 2004 NBER WP10472, not the final 2007 article. Render/stubs/link/search/stats done; one capacity lesson refreshed without changing its examples or quizzes | Mine more `seminal`/`core` documents with "Mine a source". Use "Refresh a lesson from evidence" for relevant non-redundant findings |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
-| Dashboard | Language foundation published on main `83949de`: English-default UI, 71 Turkish draft lessons with explicit fallback, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. 571 Node tests; fresh clone and actual Chrome checks pass. See `docs/handoff/dashboard-language-check.md`. Full-evidence build is 5,713,806 bytes | Integrate the first four reviewed English lessons (#2, #24–#28), then continue "Translate a lesson"; continue refreshing lessons after validated mining batches |
+| Dashboard | English-default UI, 71 Turkish draft lessons and four English versions, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. Fresh clone: 575 Node tests and actual offline Chrome checks pass. Full-evidence HTML 5,798,305 bytes. See `docs/handoff/english-lessons/README.md` | Continue the remaining 67 English lessons (#2), broader source audits (#3) and evidence refresh after validated mining batches (#7) |
 | Vault notes | Pipeline refreshed: 6,918 notes indexed (41,411 search rows), 2,921 links added. Five alias collisions fixed. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | Language foundation verified: Ruff passes; 3,667 Python and 571 Node tests pass in a fresh clone and remote CI (`83949de`); all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English lesson prose, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
+| Final checks | First English batch verified: Ruff, 3,674 Python and 575 Node tests pass in a fresh clone; remote CI must be checked for its new revision; all 121 mined sources validate; vault lint has 0 errors. Report replay: 205/205 checks | English lesson prose, primary-source lesson/guide audits and the remaining Phase 7 work are still open |
 
 Known problems found while mining and writing lessons:
 

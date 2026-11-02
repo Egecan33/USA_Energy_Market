@@ -50,7 +50,7 @@
         label: KB.t('view.selected.episodes'),
         note: KB.t('view.pipeline.episodes', { episodes: quantity('episode', stats.episodes), hours: quantity('hour', stats.selected_hours) }),
       },
-      { count: stats.transcripts, label: KB.t('view.transcript'), note: KB.t('view.for.selected.episodes') },
+      { count: stats.transcripts, label: KB.t('view.transcript'), note: KB.t('view.pipeline.transcripts.library') },
       {
         count: stats.mined_episodes + stats.mined_documents,
         label: KB.t('view.mined.sources'),

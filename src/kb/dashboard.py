@@ -731,7 +731,7 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
     meta = note.meta
     status = _text(meta.get("status"))
     rendered = render_markdown(note.body, targets)
-    return {
+    row = {
         "id": lesson_id,
         "track": _text(meta.get("track")),
         "title": _text(meta.get("title")) or lesson_id,
@@ -755,6 +755,11 @@ def _lesson_row(run: _Run, lesson_id: str, note: Note, targets: Mapping[str, str
         ],
         "quiz": _quiz(run, lesson_id, meta),
     }
+
+    metadata_language = meta.get("source_metadata_lang")
+    if isinstance(metadata_language, str) and metadata_language in {"en", "tr"}:
+        row["source_metadata_lang"] = metadata_language
+    return row
 
 
 def _read_lesson(run: _Run, path: Path) -> Note | None:

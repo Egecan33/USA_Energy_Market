@@ -290,9 +290,9 @@ test('dashboard pipeline uses English singular and plural quantities with unchan
       const plural = count === 1 ? '' : 's';
       assert.deepEqual(notes, language === 'en' ? [
         `out of ${count} show${plural}`, `out of ${count} episode${plural}, ${count} hour${plural}`,
-        'for selected episodes', `${count} episode${plural}, 1 document`, `${count} term${plural}, ${count} guide${plural}`, `${count} lesson${plural} planned`,
+        'stored across the library', `${count} episode${plural}, 1 document`, `${count} term${plural}, ${count} guide${plural}`, `${count} lesson${plural} planned`,
       ] : [
-        `${count} program içinden`, `${count} bölüm içinden, ${count} saat`, 'seçilen bölümler için', `${count} bölüm, 1 belge`, `${count} terim, ${count} rehber`, `${count} ders planlı`,
+        `${count} program içinden`, `${count} bölüm içinden, ${count} saat`, 'kütüphanede kayıtlı', `${count} bölüm, 1 belge`, `${count} terim, ${count} rehber`, `${count} ders planlı`,
       ]);
       if (language === 'en') {
         assert.match(text(main), /0 of 1 lesson complete/);
@@ -312,5 +312,57 @@ test('dashboard dates describe newest content rather than assembly time', () => 
     const main = h('main'); routes.get('pano').render(main);
     assert.match(text(main), language === 'en' ? /Newest content date: 2026-10-30/ : /En yeni içerik tarihi: 2026-10-30/);
     assert.doesNotMatch(text(main), /Last build:|Son derleme:/);
+  }
+});
+
+test('English lesson can retain Turkish bibliography annotations with explicit metadata language', () => {
+  const { KB, routes, h } = setup(['32-ders.js']);
+  KB.extLink = (_, label) => h('a', null, label);
+  KB.data.lessons.source = { id: 'source', title: 'English lesson', contentLanguage: 'en', source_metadata_lang: 'tr', sources: [{ title: 'Türkçe kaynak açıklaması', section: 'İlgili bölüm', url: 'https://example.com' }] };
+  for (const language of ['en', 'tr']) {
+    KB.language = language;
+    const main = h('main'); routes.get('ders-').render(main, 'source');
+    const citation = find(main, (x) => x.tag === 'a' && text(x) === 'Türkçe kaynak açıklaması');
+    assert.equal(effectiveLanguage(main, citation), 'tr');
+    assert.equal(find(main, (x) => x.tag === 'article').attrs.lang, 'en');
+    assert.equal(effectiveLanguage(main, find(main, (x) => x.tag === 'h2' && /Sources|Kaynaklar/.test(text(x)))), language);
+  }
+});
+
+
+test('invalid bibliography language falls back to actual prose language', () => {
+  const { KB, routes, h } = setup(['32-ders.js']); KB.extLink = (_, label) => h('a', null, label);
+  for (const invalid of ['fr', null, ['tr'], true]) {
+    KB.data.lessons.source = { id: 'source', title: 'Lesson', contentLanguage: 'en', source_metadata_lang: invalid, sources: [{ title: 'Source', section: 'Section' }] };
+    const main = h('main'); routes.get('ders-').render(main, 'source');
+    assert.equal(effectiveLanguage(main, find(main, (x) => x.tag === 'a' && text(x) === 'Source')), 'en');
+  }
+});
+
+
+test('Turkish prose can carry English bibliography annotations independently', () => {
+  const { KB, routes, h } = setup(['32-ders.js']); KB.extLink = (_, label) => h('a', null, label);
+  KB.data.lessons.source = { id: 'source', title: 'Türkçe ders', contentLanguage: 'tr', source_metadata_lang: 'en', sources: [{ title: 'English annotation', section: 'English section' }] };
+  for (const language of ['en', 'tr']) {
+    KB.language = language; const main = h('main'); routes.get('ders-').render(main, 'source');
+    assert.equal(effectiveLanguage(main, find(main, (x) => x.tag === 'a' && text(x) === 'English annotation')), 'en');
+    assert.equal(find(main, (x) => x.tag === 'article').attrs.lang, 'tr');
+  }
+});
+
+
+test('dashboard transcript station describes the global library count when selection differs', () => {
+  const { KB, routes, h } = setup(['31-pano.js']);
+  KB.progress.summary = () => ({ total: 0 });
+  KB.progress.next = () => null; KB.progress.persisted = true;
+  KB.data.stats = { shows_with_feed: 1, shows: 1, selected: 2, episodes: 10, selected_hours: 3, transcripts: 7, mined_episodes: 0, mined_documents: 0, notes: 0, terms: 0, guides: 0, lessons_written: 0, lessons_planned: 0 };
+  KB.data.episodes = [{ id: 'selected-with-text', transcript: true }, { id: 'selected-without-text', transcript: false }];
+  for (const language of ['en', 'tr']) {
+    KB.language = language;
+    const main = h('main'); routes.get('pano').render(main);
+    const station = find(main, (node) => node.tag === 'li' && node.children.some((child) => child?.attrs?.class === 'pipeline__label' && text(child) === (language === 'en' ? 'Transcript' : 'Transkript')));
+    assert.ok(station, 'the transcript station is present');
+    assert.equal(text(find(station, (node) => node.attrs.class === 'pipeline__count')), '7');
+    assert.equal(text(find(station, (node) => node.attrs.class === 'pipeline__note')), language === 'en' ? 'stored across the library' : 'kütüphanede kayıtlı');
   }
 });

@@ -43,7 +43,7 @@ Track discoveries as separate issues when they require an independent fix or aud
 
 The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
 #13–#23 closed on integration. English lesson prose (#2) remains separate: the first four
-reviewed drafts and paired fixes (#24–#28) are being integrated on `feat/english-lessons`.
+versions and paired fixes (#24–#28) pass clean-environment/integration review; 67 versions remain.
 Current issue states are on GitHub; do not close the 71-lesson parent for a four-lesson batch.
 
 Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.

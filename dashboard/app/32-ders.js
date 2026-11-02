@@ -115,9 +115,11 @@
   function sources(lesson) {
     const items = Array.isArray(lesson.sources) ? lesson.sources : [];
     if (!items.length) return null;
+    const metadataLanguage = ['en', 'tr'].includes(lesson.source_metadata_lang)
+      ? lesson.source_metadata_lang : lesson.contentLanguage || KB.language;
     return h('section', { class: 'sources', lang: KB.language },
       h('h2', null, KB.t('view.sources')),
-      h('ol', null, items.map((source) => h('li', { lang: source.contentLanguage || source.lang || lesson.contentLanguage || KB.language },
+      h('ol', null, items.map((source) => h('li', { lang: source.contentLanguage || source.lang || metadataLanguage },
         KB.extLink(source.url, source.title || source.url || ''),
         source.section ? h('span', { class: 'sources__section' }, source.section) : null,
         source.date ? h('span', { class: 'sources__section', lang: KB.language }, fmt.date(source.date)) : null))));

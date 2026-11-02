@@ -5,7 +5,9 @@ title: "Kim kime öder: enerji, kapasite, iletim, uplift"
 minutes: 15
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-02
 labs: []
+source_metadata_lang: tr
 sources:
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
@@ -21,7 +23,7 @@ sources:
     section: "s.961, 2025/26 FTR kârı, sahiplik ve %55.7 denkleşme"
   - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, effective 2026-03-01"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf"
-    section: "§3.4, §3.8, §5.1-5.3, §8.2, §8.4, §9.4, §17.1"
+    section: "§3.4, §3.8, §5.1-5.3 (özellikle §5.2.1, s.48), §8.2, §8.4 (özellikle §8.4.1-8.4.4, s.92-95; beş aşamalı dağıtım), §9.4, §17.1"
   - title: "PJM Manual 27: Open Access Transmission Tariff Accounting, rev. 103, effective 2025-07-23"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m27.pdf"
     section: "§5.2.1-5.3"
@@ -132,10 +134,10 @@ quiz:
     choices: ["Yükün maliyeti $147.51/MWh'dir, tablo eksiktir", "Faturalama ile maliyet aynı şeydir, fark yuvarlamadır", "Tablodan yaklaşık 404.8 TWh çıkar, maliyet yaklaşık $46.35 milyardır, faturalama bunun 1.288 katıdır ve yüke düşen maliyet değildir", "Faturalama yalnız enerjiyi kapsar"]
     answer: 2
     why: "7,938 / 19.61 yaklaşık 404.8 TWh verir. 114.50 × 404.8 TWh yaklaşık $46.35 milyardır. Faturalama settlement'tan geçen tüm tutardır, yüke düşen maliyetle aynı şey değildir. $147.51/MWh, faturalamayı yük MWh'sine bölmenin yanlış sonucudur."
-  - q: "Bir saatte PJM'de congestion kirası $9,000. Pozitif FTR target allocation toplamı $10,500. Senin target'ın $7,500. O saatte ne kadar credit alırsın?"
+  - q: "Bir saatte PJM'de DA congestion kirası $9,000. JOA düzeltmesi ve net negatif target yok; her sahibin tek FTR'si var. Pozitif target allocation toplamı $10,500, senin target'ın $7,500. İlk saatlik dağıtımda ne kadar credit alırsın?"
     choices: ["$6,428.57", "$7,500.00", "$9,000.00", "$2,571.43"]
     answer: 0
-    why: "Target toplamı kirayı aşınca PJM saat içinde oransal keser: 9,000 / 10,500 = 0.8571. 7,500 × 0.8571 = $6,428.57. $2,571.43 öteki sahibin payıdır. Şebekenin taşıyabileceğinden fazla FTR satmak bu eksikliği doğurur. PJM, Eylül 2026 için %88, 2026/27 yıl içi için %100 funding raporladı."
+    why: "Bu varsayımlarla ilk saatlik dağıtım oransaldır: 9,000 / 10,500 ≈ 0.8571. Ara sonucu yuvarlamadan 7,500 × (9,000 / 10,500) ≈ $6,428.57 bulunur. $2,571.43 öteki sahibin payıdır. Bu oran açığın nedenini göstermez; sonraki aylık ve planlama yılı dağıtımları ödemeyi değiştirebilir (Manual 28 §8.4.2-4). PJM, Eylül 2026 için %88, 2026/27 yıl içi için %100 funding raporladı."
 ---
 
 ABD toptan elektrik piyasasında faturanın neredeyse tamamını yük (load) öder. Para perakende müşteriden LSE'ye (load-serving entity, son tüketiciye elektrik sağlayan kuruluş), oradan RTO'ya (regional transmission organization, bölgesel piyasa ve şebeke işletmecisi), oradan üreticilere, kapasite satıcılarına, iletim sahiplerine ve hak sahiplerine akar. Bu dersin konusu dört büyük kalemdir: enerji, kapasite, iletim ve uplift. Önemi rakamda görünür. PJM'in bağımsız market monitor'ü 2026'nın ilk yarısında (H1 2026) toptan maliyeti $114.50/MWh olarak yazdı. Bir yıl önceki aynı dönemde bu sayı $76.16 idi. Artış %50.3'tür. Yalnız LMP'yi (locational marginal price, baraya özgü fiyat) izleyen biri, 2025-26'da hızla büyüyen kapasite ve congestion kalemlerini kaçırır.
@@ -227,7 +229,7 @@ $$Ret_{L,d}=\sum_{f}Credit_{f,d}+Credit^{ARR}_{L,d}+Credit^{Loss}_{L,d}$$
 
 ### 2. RTO'nun dengesi
 
-RTO'da giren para çıkan paraya eşittir. Aşağıdaki hesaplar bu eşitliği kurar.
+RTO'nun defteri ödemeler ve iadelerle dengelenir. Aşağıdaki congestion eşitliği kayıpsız bir DA dispatch modeline aittir; bağlayıcı kısıtlar limitindedir. İlk üç ifade bir saat içindir: MW ile $/MWh çarpımlarında süre bir saattir. FTR credit formülü yalnız pozitif target'ı olan, her biri tek FTR tutan katılımcıların ilk saatlik dağıtımını gösterir. DA congestion kirası negatif değildir; MISO/NYISO Joint Operating Agreement (JOA) düzeltmesi ve net negatif target yoktur. Genel kural negatif target'ları tam borç yazar ve JOA düzeltmesini de havuza katar; aylık ve planlama yılı dağıtımları daha sonra gelir (Manual 28 Rev. 104, yürürlük 2026-03-01, §8.4.1-4).
 
 ::: formul
 $$CR_{h}=\sum_{n}\bigl(W_{n,h}-I_{n,h}\bigr)\pi^{C}_{n,h}=\sum_{k}\mu_{k,h}F^{\max}_{k}$$
@@ -245,21 +247,23 @@ $$Rate^{dev}_{r,d}=\frac{Credits^{dev}_{r,d}}{\sum_{p}Dev_{p,r,d}}$$
 
 | Terim | Anlam | Birim | Kaynak |
 |---|---|---|---|
-| $CR_{h}$ | Congestion kirası | $ | Manual 28 §8.4 |
+| $CR_{h}$ | Basitleştirilmiş modelde DA congestion kirası | $ | Manual 28 §8.4 |
 | $W_{n,h}$, $I_{n,h}$ | Bara $n$'deki çekiş ve veriş | MWh | Manual 28 §8.2 |
-| $\pi^{C}_{n,h}$ | LMP'nin congestion bileşeni | $/MWh | Manual 28 §8.2 |
+| $\pi^{C}_{n,h}$ | DA LMP'nin congestion bileşeni | $/MWh | Manual 28 §8.2 |
 | $\mu_{k,h}$, $F^{\max}_{k}$ | Kısıtın gölge fiyatı ve limiti | $/MWh, MW | LP dualitesi |
 | $TA_{f,h}$ | FTR target allocation | $ | Manual 28 §8.4 |
 | $Q_{f}$ | FTR miktarı | MW | Manual 28 §8.4 |
-| $TA^{+}$ | Pozitif target allocation'lar | $ | Manual 28 §8.4 |
+| $TA^{+}$ | Katılımcıların pozitif net saatlik target allocation'ları | $ | Manual 28 §8.4 |
 | $Credit^{Loss}_{p,h}$ | Katılımcının kayıp iadesi | $ | Manual 28 §9.4 |
-| $Credit^{OR}_{u,d}$ | Operating reserve make-whole credit'i | $/gün | Manual 28 §5.1, §5.2.1 |
+| $Credit^{OR}_{u,d}$ | Basitleştirilmiş operating reserve make-whole credit'i | $/gün | Manual 28 §5.1, §5.2.1 |
 | $Offer_{u,h}$ | Start-up, no-load ve enerji teklifi | $ | Manual 28 §5.2.1 |
 | $q_{u,h}$, $\lambda_{u,h}$ | Ünitenin miktarı ve LMP'si | MWh, $/MWh | Manual 28 §5.2.1 |
 | $Load_{p,h}$, $Exports_{p,h}$ | Kayıp indirimli RT yük ve iletim ödeyen RT ihracat | MWh | Manual 28 §9.4 |
 | $TotalLossCharges_{h}$ | Saatin toplam kayıp bedeli | $ | Manual 28 §9.4 |
 | $Rate^{dev}_{r,d}$ | RTO, East ya da West için deviation uplift oranı | $/MWh | Manual 28 §5.3 |
 | $Credits^{dev}_{r,d}$, $Dev_{p,r,d}$ | Havuza giden credit'ler, katılımcının sapması | $, MWh | Manual 28 §5.3 |
+
+Make-whole ifadesi yalnız teklif maliyeti eksi enerji geliri modelidir. Gerçek PJM Balancing Operating Reserve hesabı işletim segmentlerine göre DA ve balancing değerlerini, önceki DA credit'ini, rezerv gelirlerini, Market Revenue Neutrality Offset (MRNO) ve reactive make-whole düzeltmelerini de içerir (Manual 28 §5.2.1, s.48). Burada miktar × LMP varsayılan enerji geliridir; önceki credit, rezerv geliri, MRNO ve reactive düzeltmeleri sıfırdır.
 
 Balancing credit'in sapmalara mı yoksa yük ve ihracata mı gideceğini PJM'in Balancing Operating Reserve Cost Analysis (BORCA) sınıflaması belirler. Uplift'in iç detayı `uplift-mantigi` ve `uplift-isolar` derslerinde, FTR ve ARR'ın içi `ftr-temelleri` ve `arr-fonlama` derslerindedir. Burada yalnız paranın yönünü izliyoruz.
 
@@ -300,6 +304,7 @@ $$Bill^{VI}=BC+\sum_{b}\Bigl[E_{b}\bigl(p_{b}+\sum_{k}a_{k,b}\bigr)\Bigr]+Taxes$
 | $F_{TDU}$ | Sabit dağıtım bedelleri | $/ay | AEP Texas §6.1.1.1.1 |
 | $E$, $w_{j}$ | Aylık tüketim, her hacimsel dağıtım satırı | kWh, $/kWh | AEP Texas §6.1.1.4 |
 | $p_{supply}$ | Tedarik fiyatı | $/kWh | Notun yapısı, tarife değil |
+| $LMP$ | Bu formülde enerji fiyatı; $/MWh değerini 1,000'e böl | $/kWh | Aynı |
 | $LF_{loss}$, $A$, $S$ | Kayıp çarpanı, ancillary, Schedule 1A türü bedel | oran, $/kWh | Aynı |
 | $Cap$, $RPS$ | Aylık kapasite bedeli, uyum maliyeti | $ | Aynı |
 | $Taxes$ | Vergiler | $/ay | Eyalete göre |
@@ -321,7 +326,7 @@ $Bill$ dağıtımı tedarikten ayrılmış eyaletlerin biçimidir. $Bill^{VI}$ d
 
 | Piyasa | Uplift adı ve 2025 tutarı | Kim karşılar | Kalan para |
 |---|---|---|---|
-| PJM | Operating reserve, $764.8 milyon | DA credit'i DA talep, decrement bid, up-to congestion çıkışı ve ihracat. Balancing credit'i sapmalar ya da RT yük artı ihracat | Genel residual satırı bulunamadı. FTR eksikliği saat içinde oransal, kalan yıl sonu FTR sahiplerine |
+| PJM | Operating reserve, $764.8 milyon | DA credit'i DA talep, decrement bid, up-to congestion çıkışı ve ihracat. Balancing credit'i sapmalar ya da RT yük artı ihracat | Genel residual satırı bulunamadı. Pozitif net FTR target'ları ilk saatlik dağıtımda eksik ödenebilir. Aylık ve planlama yılı aşamaları mevcut fazlayı önce FTR açıklarına, sonra ARR açıklarına ayırır; en son kalan ise net pozitif ARR target'ı olan ARR sahiplerine gider (Manual 28 §8.4.2-4) |
 | MISO | Revenue Sufficiency Guarantee (RSG), DA $47.8 milyon | DA RSG DA çekişleri, RT RSG üç grup | Revenue Neutrality Uplift (RNU), load ratio share |
 | NYISO | Bid Production Cost Guarantee ve Day-Ahead Margin Assurance, $81 milyon | Ayrıntı `uplift-isolar` dersinde | Rate Schedule 1 residual, Withdrawal Billing Units. Net congestion rent TO'lara |
 | ISO-NE | Net Commitment Period Compensation (NCPC), yaklaşık $0.04 milyar | Kredi kategorisine göre | FTR kirası aylık havuz |
@@ -332,7 +337,7 @@ $Bill$ dağıtımı tedarikten ayrılmış eyaletlerin biçimidir. $Bill^{VI}$ d
 ## Örnek
 
 ::: ornek
-**Örnek 1: temsili. Congestion parası nereye gider.** Üç bara, eşit reaktans. G1 bara 1'de $20, en çok 400 MW. G2 bara 2'de $45, en çok 300 MW. Yük 300 MW bara 3'te. Hat 1-3 limiti 120 MW. Bara 3'e kaydırma faktörleri 2/3 ve 1/3. Doğrusal program kodda çözüldü.
+**Örnek 1: temsili. Congestion parası nereye gider.** Bir saatlik kayıpsız DA modeli. Üç bara, eşit reaktans. G1 bara 1'de $20, en çok 400 MW. G2 bara 2'de $45, en çok 300 MW. Yük 300 MW bara 3'te. Hat 1-3 limiti 120 MW. Bara 3'e kaydırma faktörleri 2/3 ve 1/3. Doğrusal program kodda çözüldü.
 
 1. Dağıtım: G1 60 MW, G2 240 MW. Kısıtın gölge fiyatı $\mu$ = $75/MWh.
 2. LMP: bara 1 $20, bara 2 $45, bara 3 $70.
@@ -350,7 +355,7 @@ Yükün net maliyeti FTR'yi kimin tuttuğuna bağlıdır. Yük hiç FTR tutmazsa
 :::
 
 ::: ornek
-**Örnek 2: temsili. Uplift parası.** Üç ünite dört saat çalışır. RT talebi gün öncesinden yüksek gelir. RTO, C ünitesini 3. saatte minimum 20 MW ile çalıştırır. LMP $35'te kalır, çünkü marjinal ünite B'dir.
+**Örnek 2: temsili. Uplift parası.** Üç üniteli dört saatlik bir senaryo varsayalım. RT talebi gün öncesinden yüksek gelir. C ünitesinin 3. saatte minimum 20 MW ile çalıştırıldığını ve B marjinal olduğu için LMP'nin $35 kaldığını girdi olarak alıyoruz. Diğer teklifler ve saatlik yükler verilmediğinden bu çalışma kararını veya fiyatı yeniden çözemeyiz. Hesap, C'nin o bir saatlik 20 MWh üretimini, aşağıdaki toplam teklif maliyetini ve yalnız enerji gelirini kullanır; diğer make-whole düzeltmeleri sıfırdır.
 
 1. C'nin maliyeti: start 1,000 + no-load 200 + 20 × 50 = $2,200.
 2. C'nin piyasa geliri: 20 × 35 = $700.
@@ -402,7 +407,7 @@ Adım 6, geri dönen: FTR, 40 × 16 × 4.00 + 40 × 8 × 0.50 = $2,720.00, %100 
 | Kayıp iadesi | −2,779.75 | −1.28 | −%1.6 | LSE'ye döner |
 | **Net** | **172,125.12** | **79.26** | **%100.0** | |
 
-$79.26/MWh, 7.93¢/kWh eder. Kapasite ve NITS toplamı $52,787.61, yani net defterin %30.7'si. Bu bölüm o günün tüketimiyle değişmez. Bir MW daha küçük capacity ticket yılda 1.02 × 0.917 × 329.17 × 365 = $112,378.34 kazandırır. Uplift satırı H1 2026 ortalamasını kullanır ve bu dönem Fern'i içerir.
+$79.26/MWh, 7.93¢/kWh eder. Kapasite ve NITS toplamı $52,787.61, yani net defterin %30.7'si. Toplamlar yuvarlanmamış tutarlardan hesaplanır; gösterilen iki yuvarlanmış satırın toplamı bir cent farklıdır. Bu bölüm o günün tüketimiyle değişmez. Bir MW daha küçük capacity ticket yılda 1.02 × 0.917 × 329.17 × 365 = $112,378.34 kazandırır. Uplift satırı H1 2026 ortalamasını kullanır ve bu dönem Fern'i içerir.
 :::
 
 ::: ornek
@@ -446,11 +451,11 @@ Tam yıl 2025 için de aynı ayrım vardır: maliyet $82.67/MWh, enerji %59.6, i
 
 Toptandan perakendeye inince oran değişir. 2016-2025 arasında ISO-NE piyasa fiyatları New England konut oranının ortalama %30'u, yatırımcı sahipli şirketlerin default service tedariki %44'üdür. Default service oranları ileri enerji ve kapasite fiyatlarının 2016-2025'te %16, 2023-2025'te %26 üstündedir. Monitör bunun muhtemelen tedarikçi risk primi ve sıkı RFP kurallarından geldiğini yazar.
 
-Kablo tarafında gerçek bir fatura: AEP Texas Central konut müşterisi, 1,000 kWh, yalnız teslimat. 3.24 + 1,000 × 0.056898 = $60.14. TC-3 Refund hâlâ işliyorsa $58.34. Temsili 9.5¢ enerjiyle fatura $155.14 olur, wires payı %38.8'dir. Dikey bütünleşik karşılığı FPL: 1,000 kWh'de vergiler öncesi $133.50, yakıt satırı $28.93 (2026-01-01 tarifesi).
+Kablo tarafında tarife girdileriyle hesaplanan örnek: AEP Texas Central konut müşterisi, 1,000 kWh, yalnız teslimat. 3.24 + 1,000 × 0.056898 = $60.14. TC-3 Refund hâlâ işliyorsa $58.34. Temsili 9.5¢ enerjiyle fatura $155.14 olur, wires payı %38.8'dir. Dikey bütünleşik karşılığı FPL: 1,000 kWh'de vergiler öncesi $133.50, yakıt satırı $28.93 (2026-01-01 tarifesi).
 :::
 
 ::: ornek
-**Örnek 6: temsili. Bir hanenin toptan yığını.** 874 kWh, AEP zone. Enerji ve ancillary temsilidir, kapasite ve NITS oranları gerçektir. Capacity ticket 2.5 kW, network payı 2.0 kW, RPS Pennsylvania'nın $5.14/MWh değeridir. Yöntemi gösterir, gerçek fatura değildir.
+**Örnek 6: temsili. Bir hanenin toptan yığını.** 874 kWh, AEP zone. Enerji ve ancillary temsilidir, kapasite ve NITS oranları gerçektir. Capacity ticket 2.5 kW, network payı 2.0 kW, RPS Pennsylvania'nın $5.14/MWh değeridir. Bu örnek yöntemi göstermek için Pennsylvania RPS maliyetini AEP zone iletim oranıyla birleştirir; bir AEP zone hanesine uygulanacak uyum bedelini veya gerçek bir faturayı göstermez. Tutarlar ve toplamlar tam hassasiyetle hesaplanır, gösterimde en yakın değere ve eşit uzaklıkta çift haneye yuvarlanır (half-even). Bu yüzden tam 4.725¢/kWh olan enerji oranı 4.72 gösterilir.
 
 | Satır | Hesap | $/ay | ¢/kWh |
 |---|---:|---:|---:|
@@ -472,7 +477,7 @@ Dağıtım, vergi, perakende marjı ve hedge maliyeti dışarıdadır. Kapasite 
 - **Faturalama maliyet değildir.** $59.71 milyar RTO'dan geçen toplam tutardır. Yük MWh'sine bölersen $147.51/MWh gibi yanlış bir sayı bulursun.
 - **BRA değeri yükün faturası değildir.** $16.4 milyar temizlenen MW × fiyattır. PJM'in kendi ifadesiyle bu tutar "does not equate to a total cost to load", çünkü self-supply ve bilateral hedge bu fiyata maruz değildir. Aynı sebeple Örnek 3 gibi bir defter, hedge'li bir LSE'nin gerçek ekonomisini vermez.
 - **Brüt congestion net yük maliyeti değildir, ama tamamı da geri dönmez.** PJM H1 2026'da ARR ve FTR credit'leri $2,421 milyon, congestion $3,539.7 milyondur. Bu oran %68.4 eder, ama iki farklı satırın kaba bölümüdür. Monitörün ölçüsü planlama yılı bazında 2025/26 için %55.7'dir ve monitör bunu yetersiz bulur.
-- **Sistem $/MWh ortalaması senin sayın değildir.** Kapasite MW ile işler. $325/MW-gün, %100 yük faktöründe $12.73/MWh, %60'ta $21.22/MWh eder.
+- **Sistem $/MWh ortalaması senin sayın değildir.** Kapasite MW ile işler. 2028/29 FPR 0.9401 ve scaling factor 1 varsayımıyla $325/MW-gün, %100 yük faktöründe $12.73/MWh, %60'ta $21.22/MWh eder.
 - **Küçük uplift satırı sakin demek değildir.** PJM'de Fern on günde $805 milyon uplift yazdı. Bu, H1 2026 toplamının %71.1'idir ve $247 milyonu 51 ComEd ünitesine gitti. Ortalama oran bu sıçramayı gizler.
 :::
 
