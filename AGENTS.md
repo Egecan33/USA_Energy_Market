@@ -194,6 +194,7 @@ live transcript or manifest files.
 | Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,473 notes / 58,987 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
+| US data system (usgrid) | Branch fixer/festive-johnson-nfcbwf: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Offline tests only: this cloud container's proxy blocks every ISO/EIA host | Phase 1 live day from a US network after the owner decides and terms are read; then rule tables |
 | Tracking | Open #2–#12 and #32; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
@@ -230,6 +231,20 @@ Give one agent one item. Each prompt stands alone with this file.
 > bounded task from #2–#12: remaining English lessons, primary audits, mining/evidence refresh
 > or synthesis. Update Progress, the relevant task prompt and GitHub issue. No new batch starts
 > while the quota handoff remains in force; no subagent commits or pushes.
+
+### Continue the US data system
+
+> Read `docs/usgrid.md` and `docs/decisions/0003-us-data-system.md`, then
+> `data/reports/EPTR benzeri ABD veri sistemleri.md` for operator facts. usgrid wraps
+> gridstatus; never add a fetcher gridstatus already has, never republish fetched data, and
+> keep the ledger under git-ignored `data/cache/usgrid/`. Next phases in order: one live call
+> per ISO from a US network (owner decides; read each operator's terms first) with results
+> recorded against the report's evidence tags; a daily snapshot of vintage-losing datasets;
+> dated, cited settlement rule tables starting with PJM two-settlement and uplift, each rule
+> reproducing a published example; a PUDL backend. Every new catalog key needs its lesson
+> references and pitfalls, and `tests/test_usgrid_catalog.py` must pass with
+> `uv run --extra usgrid pytest`. Formulas go in `src/usgrid/settlement.py` with the worked
+> example as a test.
 
 ### Audit podcast media editions
 

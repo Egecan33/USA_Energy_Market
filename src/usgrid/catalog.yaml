@@ -1,0 +1,758 @@
+# usgrid dataset catalog.
+#
+# One entry per call key, in the style of eptr2's path map. The key is what a user passes to
+# `usgrid call <key>`. `backend` names the library method that fetches the data; usgrid never
+# reimplements a fetcher that gridstatus already maintains.
+#
+# Facts about access, delays and pitfalls come from
+# `data/reports/EPTR benzeri ABD veri sistemleri.md` (state date 2026-11-01). The
+# report's evidence tags still apply: much of the CAISO and NYISO detail is secondary, and no
+# ERCOT, SPP, CAISO, NYISO or PJM API data was read live from Turkey.
+#
+# Fields
+#   operator   pjm | miso | ercot | spp | caiso | nyiso | isone | eia
+#   category   price-da | price-rt | load | load-forecast | generation | renewables-forecast |
+#              constraints | ancillary | outages | queue | interchange | gas | reference
+#   backend    library, class, method, fixed kwargs
+#   resolution native interval of the data
+#   published  when the operator publishes it, in its own words where known
+#   access     open | key | us-only (published geographic restriction) | session
+#   env        environment variables the backend reads for credentials
+#   eptr2      closest eptr2 call key; role match, not the same calculation
+#   learn      dashboard lesson ids (dashboard/content/lessons/tr/<id>.md) and report sections
+#   pitfalls   traps a first user will hit
+
+datasets:
+
+  # ---------------------------------------------------------------- PJM
+  pjm-da-lmp:
+    operator: pjm
+    category: price-da
+    title: PJM day-ahead hourly LMP by pricing node
+    backend: {library: gridstatus, cls: PJM, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "D-1, results before 13:30 EPT (Manual 11)"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: mcp
+    learn: [lmp-bilesenleri, pjm-miso-veri, piyasa-takvimi]
+    source_feed: da_hrl_lmps
+    pitfalls:
+      - "Non-members get 6 connections per minute and 50,000 rows per call; a full nodal 5-minute day takes about 13.5 minutes."
+      - "Use datetime_beginning_utc as the time key; _ept fields follow daylight saving."
+      - "PJM terms prohibit non-members from republishing data. Keep fetched data internal."
+
+  pjm-rt-lmp-hourly:
+    operator: pjm
+    category: price-rt
+    title: PJM real-time hourly LMP (verified)
+    backend: {library: gridstatus, cls: PJM, method: get_lmp_real_time_hourly}
+    resolution: hourly
+    published: "after verification; unverified 5-minute prices appear first"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: smp
+    learn: [iki-asamali-uzlasma, surum-saat-tuzaklari]
+    source_feed: rt_hrl_lmps
+    pitfalls:
+      - "The same price passes through unverified, verified and settlements-verified states."
+      - "Revisions live inside the feed; filter row_is_current or you can double count."
+
+  pjm-rt-lmp-5min:
+    operator: pjm
+    category: price-rt
+    title: PJM real-time 5-minute LMP (verified)
+    backend: {library: gridstatus, cls: PJM, method: get_lmp_real_time_5_min}
+    resolution: 5-minute
+    published: "verified after the unverified feed; 5-minute LMPs move to the archive after 186 days"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: smp
+    learn: [scuc-sced, pricing-run]
+    source_feed: rt_fivemin_hrl_lmps
+    pitfalls:
+      - "Archive queries stay inside one UTC calendar year and cannot filter by pnode."
+
+  pjm-it-sced-lmp:
+    operator: pjm
+    category: price-rt
+    title: PJM intermediate-term SCED look-ahead LMP
+    backend: {library: gridstatus, cls: PJM, method: get_it_sced_lmp_5_min}
+    resolution: 5-minute
+    published: "rolling, two-hour look-ahead"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: null
+    learn: [scuc-sced]
+    source_feed: five_min_itsced_lmps
+    pitfalls:
+      - "This is a forward price. EPTR has no published equivalent; do not treat it as settlement."
+
+  pjm-constraints-da:
+    operator: pjm
+    category: constraints
+    title: PJM day-ahead binding constraint shadow prices
+    backend: {library: gridstatus, cls: PJM, method: get_marginal_value_day_ahead_hourly}
+    resolution: hourly
+    published: "with day-ahead results"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: congestion-cost
+    learn: [lmp-bilesenleri, ceza-faktorleri]
+    source_feed: da_marginal_value
+    pitfalls:
+      - "A shadow price can be set by a transmission constraint penalty factor, not only by an offer."
+
+  pjm-load:
+    operator: pjm
+    category: load
+    title: PJM instantaneous load
+    backend: {library: gridstatus, cls: PJM, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: rt-cons
+    learn: [veri-haritasi]
+    source_feed: inst_load
+    pitfalls: []
+
+  pjm-load-metered:
+    operator: pjm
+    category: load
+    title: PJM hourly metered load by zone
+    backend: {library: gridstatus, cls: PJM, method: get_load_metered_hourly}
+    resolution: hourly
+    published: "after metering, roughly M+1"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: uecm
+    learn: [veri-haritasi]
+    source_feed: hrl_load_metered
+    pitfalls: []
+
+  pjm-load-forecast:
+    operator: pjm
+    category: load-forecast
+    title: PJM 7-day load forecast
+    backend: {library: gridstatus, cls: PJM, method: get_load_forecast}
+    resolution: hourly
+    published: "several vintages per day"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: load-plan
+    learn: [veri-haritasi]
+    source_feed: load_frcstd_7_day
+    pitfalls:
+      - "A forecast has a publish time. Store it, or you lose what was known when."
+
+  pjm-fuel-mix:
+    operator: pjm
+    category: generation
+    title: PJM generation by fuel
+    backend: {library: gridstatus, cls: PJM, method: get_fuel_mix}
+    resolution: hourly
+    published: "near real time"
+    access: key
+    env: [PJM_API_KEY]
+    eptr2: rt-gen
+    learn: [veri-haritasi]
+    source_feed: gen_by_fuel
+    pitfalls:
+      - "Manual 33 requires at least three resources per published fuel category; no unit-level output."
+
+  # ---------------------------------------------------------------- MISO
+  miso-da-lmp:
+    operator: miso
+    category: price-da
+    title: MISO day-ahead ex-post hourly LMP
+    backend: {library: gridstatus, cls: MISO, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "ex-ante 13:30 EPT, ex-post by 16:30 EPT, D-1"
+    access: open
+    env: []
+    eptr2: mcp
+    learn: [lmp-bilesenleri, pjm-miso-veri, lmp-dogrulama]
+    source_feed: "<date>_da_expost_lmp.csv"
+    pitfalls:
+      - "MISO publishes ex-ante and ex-post day-ahead prices. Settlement uses ex-post only."
+      - "Hours are EST all year, labeled at interval end; HE1 is 01:00-02:00 local in summer."
+      - "The date in a MISO file name does not always mean the market day (da_bc, rt_pbc differ)."
+
+  miso-rt-lmp-5min:
+    operator: miso
+    category: price-rt
+    title: MISO real-time 5-minute ex-post LMP
+    backend: {library: gridstatus, cls: MISO, method: get_lmp_real_time_5_min}
+    resolution: 5-minute
+    published: "rolling, current day"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [scuc-sced, uzlasma-araligi]
+    source_feed: "public-api GetRealTimeFiveMinExPost"
+    pitfalls:
+      - "The public API holds at most yesterday; history needs the file archive."
+
+  miso-rt-lmp-hourly-final:
+    operator: miso
+    category: price-rt
+    title: MISO real-time hourly LMP, final
+    backend: {library: gridstatus, cls: MISO, method: get_lmp_real_time_hourly_final}
+    resolution: hourly
+    published: "final by the fifth business day, 17:00 EST; observed at D+4"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [surum-saat-tuzaklari, uzlasma-takvimi]
+    source_feed: "<date>_rt_lmp_final.csv"
+    pitfalls:
+      - "MISO deletes the preliminary file when the final appears. Copy prelim daily if you want to measure revisions."
+
+  miso-rt-lmp-hourly-prelim:
+    operator: miso
+    category: price-rt
+    title: MISO real-time hourly LMP, preliminary
+    backend: {library: gridstatus, cls: MISO, method: get_lmp_real_time_hourly_prelim}
+    resolution: hourly
+    published: "by noon D+1"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [surum-saat-tuzaklari]
+    source_feed: "<date>_rt_lmp_prelim.csv"
+    pitfalls:
+      - "Deleted once the final file is published."
+
+  miso-constraints-da:
+    operator: miso
+    category: constraints
+    title: MISO day-ahead binding constraints
+    backend: {library: gridstatus, cls: MISO, method: get_binding_constraints_day_ahead_hourly}
+    resolution: hourly
+    published: "with day-ahead results"
+    access: open
+    env: []
+    eptr2: congestion-cost
+    learn: [lmp-bilesenleri]
+    source_feed: "<date>_da_bc.xls"
+    pitfalls:
+      - "The da_bc file date is the day before the market day."
+
+  miso-load:
+    operator: miso
+    category: load
+    title: MISO real-time total load
+    backend: {library: gridstatus, cls: MISO, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-cons
+    learn: [veri-haritasi]
+    source_feed: "public-api RealTimeTotalLoad"
+    pitfalls: []
+
+  miso-fuel-mix:
+    operator: miso
+    category: generation
+    title: MISO generation by fuel
+    backend: {library: gridstatus, cls: MISO, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [veri-haritasi]
+    source_feed: "public-api FuelMix"
+    pitfalls: []
+
+  miso-wind-forecast:
+    operator: miso
+    category: renewables-forecast
+    title: MISO wind forecast
+    backend: {library: gridstatus, cls: MISO, method: get_wind_forecast}
+    resolution: hourly
+    published: "current forecast only"
+    access: open
+    env: []
+    eptr2: wind-forecast
+    learn: [veri-haritasi]
+    source_feed: getwindforecast
+    pitfalls:
+      - "Only the current vintage is served; a history requires your own daily snapshots."
+
+  # ---------------------------------------------------------------- ERCOT
+  ercot-spp:
+    operator: ercot
+    category: price-rt
+    title: ERCOT settlement point prices (real-time 15-minute or day-ahead hourly)
+    backend: {library: gridstatus, cls: Ercot, method: get_spp}
+    resolution: "15-minute (RT) / hourly (DAM)"
+    published: "per run; DAM D-1"
+    access: us-only
+    env: []
+    eptr2: smp
+    learn: [ercot-spp-veri, ercot-kitlik]
+    source_feed: "NP6-905-CD (RT), NP4-190-CD (DAM)"
+    params:
+      market: "REAL_TIME_15_MIN or DAY_AHEAD_HOURLY (gridstatus Markets enum value)"
+    pitfalls:
+      - "ERCOT's Known Limitations say regions outside the US are restricted; 19 of 19 hosts returned 403 from Turkey."
+      - "Settlement is on 15-minute Settlement Point Prices, not on the 5-minute SCED LMP."
+      - "ERCOT publishes no LMP components; losses are not priced."
+      - "RTC+B went live 2025-12-05: a schema break in every multi-year ERCOT series."
+
+  ercot-lmp-sced:
+    operator: ercot
+    category: price-rt
+    title: ERCOT SCED LMP by settlement point
+    backend: {library: gridstatus, cls: Ercot, method: get_lmp}
+    resolution: 5-minute
+    published: "each SCED run"
+    access: us-only
+    env: []
+    eptr2: smp
+    learn: [ercot-spp-veri, scuc-sced]
+    source_feed: NP6-788-CD
+    pitfalls:
+      - "Kept for about 5 days on the public reports page; history needs the API archive."
+
+  ercot-load:
+    operator: ercot
+    category: load
+    title: ERCOT system load
+    backend: {library: gridstatus, cls: Ercot, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: us-only
+    env: []
+    eptr2: rt-cons
+    learn: [ercot-spp-veri]
+    source_feed: NP6-345-CD
+    pitfalls:
+      - "Since RTC+B, battery charging MW is no longer counted inside demand."
+
+  ercot-fuel-mix:
+    operator: ercot
+    category: generation
+    title: ERCOT generation by fuel
+    backend: {library: gridstatus, cls: Ercot, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: us-only
+    env: []
+    eptr2: rt-gen
+    learn: [ercot-spp-veri]
+    source_feed: "fuel mix dashboard"
+    pitfalls: []
+
+  ercot-as-prices:
+    operator: ercot
+    category: ancillary
+    title: ERCOT day-ahead ancillary service clearing prices
+    backend: {library: gridstatus, cls: Ercot, method: get_as_prices}
+    resolution: hourly
+    published: "with DAM results"
+    access: us-only
+    env: []
+    eptr2: anc-sfk
+    learn: [rezerv-egrileri, ortak-optimizasyon]
+    source_feed: NP4-188-CD
+    pitfalls:
+      - "Product names changed with RTC+B; check the date before joining years."
+
+  ercot-60d-sced:
+    operator: ercot
+    category: outages
+    title: ERCOT 60-day SCED disclosure (named offers, base points, output)
+    backend: {library: gridstatus, cls: Ercot, method: get_60_day_sced_disclosure}
+    resolution: 5-minute
+    published: "D+60 (16 TAC 25.506)"
+    access: us-only
+    env: []
+    eptr2: kudup
+    learn: [ercot-spp-veri, piyasa-gucu]
+    source_feed: NP3-965-ER
+    pitfalls:
+      - "The deepest named data in the US, but it arrives 60 days late. It is history, not a plan."
+
+  # ---------------------------------------------------------------- SPP
+  spp-da-lmp:
+    operator: spp
+    category: price-da
+    title: SPP day-ahead hourly LMP by settlement location
+    backend: {library: gridstatus, cls: SPP, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "after 13:00 CPT, D-1"
+    access: open
+    env: []
+    eptr2: mcp
+    learn: [ercot-spp-veri]
+    source_feed: DA-LMP-SL
+    pitfalls:
+      - "SPP's official programmatic channel is FTP; the file-browser API gridstatus uses is undocumented."
+      - "Since 2026-04-01 SPP has two balancing areas, SPP and SWPW. Keep BAA in every key."
+      - "SPP data hosts timed out from Turkey; reason unknown."
+
+  spp-rt-lmp:
+    operator: spp
+    category: price-rt
+    title: SPP real-time balancing market 5-minute LMP by location
+    backend: {library: gridstatus, cls: SPP, method: get_lmp_real_time_5_min_by_location}
+    resolution: 5-minute
+    published: "about 5 minutes before interval end"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [ercot-spp-veri]
+    source_feed: RTBM-LMP-SL
+    pitfalls:
+      - "Settlement MW comes from the dispatch solution, the price from a separate pricing solution."
+      - "A single RTBM-LMP-DAILY-BUS day is about 249 MB and 2.6 million rows."
+
+  spp-fuel-mix:
+    operator: spp
+    category: generation
+    title: SPP generation by fuel
+    backend: {library: gridstatus, cls: SPP, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [ercot-spp-veri]
+    source_feed: GenMix2Hour_SPP
+    pitfalls: []
+
+  spp-curtailments:
+    operator: spp
+    category: generation
+    title: SPP variable energy resource curtailments
+    backend: {library: gridstatus, cls: SPP, method: get_ver_curtailments}
+    resolution: 5-minute
+    published: "daily files"
+    access: open
+    env: []
+    eptr2: null
+    learn: [ercot-spp-veri]
+    source_feed: VER curtailments
+    pitfalls: []
+
+  # ---------------------------------------------------------------- CAISO
+  caiso-da-lmp:
+    operator: caiso
+    category: price-da
+    title: CAISO day-ahead (IFM) hourly LMP
+    backend: {library: gridstatus, cls: CAISO, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "target 13:00 PT, D-1"
+    access: open
+    env: []
+    eptr2: mcp
+    learn: [caiso-bati-veri]
+    source_feed: "OASIS PRC_LMP v12"
+    pitfalls:
+      - "CAISO LMPs carry a greenhouse gas component; LMP = energy + congestion + loss + GHG."
+      - "An empty OASIS answer comes as HTTP 200 with XML inside the ZIP; treat it as an error."
+      - "caiso.com failed DNS from Turkey; endpoint facts are secondary until tested from the US."
+
+  caiso-rt-lmp-15min:
+    operator: caiso
+    category: price-rt
+    title: CAISO fifteen-minute market LMP
+    backend: {library: gridstatus, cls: CAISO, method: get_lmp_real_time_15_min}
+    resolution: 15-minute
+    published: "each FMM run"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [caiso-bati-veri, uzlasma-araligi]
+    source_feed: "OASIS PRC_RTPD_LMP"
+    pitfalls:
+      - "CAISO runs a 15-minute market between day-ahead and 5-minute dispatch; no other ISO does."
+
+  caiso-rt-lmp-5min:
+    operator: caiso
+    category: price-rt
+    title: CAISO real-time dispatch 5-minute LMP
+    backend: {library: gridstatus, cls: CAISO, method: get_lmp_real_time_5_min}
+    resolution: 5-minute
+    published: "each RTD run"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [caiso-bati-veri]
+    source_feed: "OASIS PRC_INTVL_LMP"
+    pitfalls:
+      - "All-node real-time queries are limited to one hour; one comment cites 1 request per 5 seconds."
+
+  caiso-load:
+    operator: caiso
+    category: load
+    title: CAISO system demand
+    backend: {library: gridstatus, cls: CAISO, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-cons
+    learn: [caiso-bati-veri]
+    source_feed: demand.csv
+    pitfalls:
+      - "EIA-930 CISO demand appears to include battery charging, which distorts forecast error."
+
+  caiso-fuel-mix:
+    operator: caiso
+    category: generation
+    title: CAISO generation by fuel
+    backend: {library: gridstatus, cls: CAISO, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [caiso-bati-veri]
+    source_feed: fuelsource.csv
+    pitfalls: []
+
+  caiso-curtailment:
+    operator: caiso
+    category: generation
+    title: CAISO wind and solar curtailment by reason
+    backend: {library: gridstatus, cls: CAISO, method: get_curtailment}
+    resolution: 5-minute
+    published: "daily renewables report"
+    access: open
+    env: []
+    eptr2: null
+    learn: [caiso-bati-veri]
+    source_feed: daily renewable report
+    pitfalls: []
+
+  # ---------------------------------------------------------------- NYISO
+  nyiso-da-lbmp:
+    operator: nyiso
+    category: price-da
+    title: NYISO day-ahead hourly LBMP by zone and generator
+    backend: {library: gridstatus, cls: NYISO, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "by 11:00, D-1 (MST)"
+    access: open
+    env: []
+    eptr2: mcp
+    learn: [nyiso-isone-veri]
+    source_feed: damlbmp
+    pitfalls:
+      - "NYISO calls it LBMP, and publishes congestion with the opposite sign; gridstatus flips it."
+      - "NYISO data hosts are migrating to prod.nysdi.com; *.nyiso.com failed DNS from Turkey."
+
+  nyiso-rt-lbmp-5min:
+    operator: nyiso
+    category: price-rt
+    title: NYISO real-time 5-minute LBMP
+    backend: {library: gridstatus, cls: NYISO, method: get_lmp_real_time_5_min}
+    resolution: 5-minute
+    published: "each RTD run"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [nyiso-isone-veri]
+    source_feed: realtime
+    pitfalls:
+      - "Only the first of RTD's five time points is binding."
+
+  nyiso-load:
+    operator: nyiso
+    category: load
+    title: NYISO actual load
+    backend: {library: gridstatus, cls: NYISO, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-cons
+    learn: [nyiso-isone-veri]
+    source_feed: pal
+    pitfalls: []
+
+  nyiso-fuel-mix:
+    operator: nyiso
+    category: generation
+    title: NYISO generation by fuel
+    backend: {library: gridstatus, cls: NYISO, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [nyiso-isone-veri]
+    source_feed: rtfuelmix
+    pitfalls: []
+
+  nyiso-capacity-prices:
+    operator: nyiso
+    category: reference
+    title: NYISO ICAP spot auction prices
+    backend: {library: gridstatus, cls: NYISO, method: get_capacity_prices}
+    resolution: monthly
+    published: "per monthly spot auction"
+    access: open
+    env: []
+    eptr2: null
+    learn: [nyiso-isone-kapasite]
+    source_feed: ICAP auction results
+    pitfalls: []
+
+  # ---------------------------------------------------------------- ISO-NE
+  isone-da-lmp:
+    operator: isone
+    category: price-da
+    title: ISO-NE day-ahead hourly LMP
+    backend: {library: gridstatus, cls: ISONE, method: get_lmp_day_ahead_hourly}
+    resolution: hourly
+    published: "about 13:00, at latest 13:30, D-1 (Market Rule 1)"
+    access: session
+    env: []
+    eptr2: mcp
+    learn: [nyiso-isone-veri, lmp-dogrulama]
+    source_feed: WW_DALMP_ISO_YYYYMMDD.csv
+    pitfalls:
+      - "A cold request gets 403; any public page sets the session cookies first."
+      - "On 2026-10-01, LMP = energy + congestion + loss held with zero error on 28,968 rows."
+      - "The repeated hour on the fall-back day is labeled 02X."
+
+  isone-rt-lmp-hourly:
+    operator: isone
+    category: price-rt
+    title: ISO-NE real-time hourly LMP
+    backend: {library: gridstatus, cls: ISONE, method: get_lmp_real_time_hourly}
+    resolution: hourly
+    published: "prelim near real time; final usually next business day"
+    access: session
+    env: []
+    eptr2: smp
+    learn: [nyiso-isone-veri, surum-saat-tuzaklari]
+    source_feed: lmp_rt_final
+    pitfalls:
+      - "Prelim and final files use different schemas. A not-yet-final RT file returns 404."
+
+  isone-rt-lmp-5min:
+    operator: isone
+    category: price-rt
+    title: ISO-NE real-time 5-minute LMP
+    backend: {library: gridstatus, cls: ISONE, method: get_lmp_real_time_5_min}
+    resolution: 5-minute
+    published: "near real time"
+    access: session
+    env: []
+    eptr2: smp
+    learn: [nyiso-isone-veri]
+    source_feed: lmp_5min
+    pitfalls: []
+
+  isone-load:
+    operator: isone
+    category: load
+    title: ISO-NE system load
+    backend: {library: gridstatus, cls: ISONE, method: get_load}
+    resolution: 5-minute
+    published: "near real time"
+    access: session
+    env: []
+    eptr2: rt-cons
+    learn: [nyiso-isone-veri]
+    source_feed: fiveminutesystemload
+    pitfalls: []
+
+  isone-load-forecast:
+    operator: isone
+    category: load-forecast
+    title: ISO-NE load forecast
+    backend: {library: gridstatus, cls: ISONE, method: get_load_forecast}
+    resolution: hourly
+    published: "several vintages per day"
+    access: session
+    env: []
+    eptr2: load-plan
+    learn: [nyiso-isone-veri]
+    source_feed: reliabilityregionloadforecast
+    pitfalls: []
+
+  isone-fuel-mix:
+    operator: isone
+    category: generation
+    title: ISO-NE generation by fuel
+    backend: {library: gridstatus, cls: ISONE, method: get_fuel_mix}
+    resolution: 5-minute
+    published: "near real time"
+    access: session
+    env: []
+    eptr2: rt-gen
+    learn: [nyiso-isone-veri]
+    source_feed: genfuelmix
+    pitfalls: []
+
+  isone-da-offers:
+    operator: isone
+    category: outages
+    title: ISO-NE masked day-ahead energy offers
+    backend: {library: gridstatus, cls: ISONE, method: get_energy_offers_day_ahead}
+    resolution: hourly
+    published: "first day of the fourth calendar month (90 to 123 days late)"
+    access: session
+    env: []
+    eptr2: supply-demand
+    learn: [nyiso-isone-veri, piyasa-gucu]
+    source_feed: hbdayaheadenergyoffer
+    pitfalls:
+      - "Masked asset IDs are stable: 355 of 369 assets kept the same mask over a year."
+      - "A future-dated offer file returns 200 with 'No data exists for this period.'"
+
+  # ---------------------------------------------------------------- EIA
+  eia-930-grid-monitor:
+    operator: eia
+    category: load
+    title: EIA-930 hourly demand, forecast, net generation and interchange by balancing area
+    backend: {library: gridstatus, cls: EIA, method: get_grid_monitor}
+    resolution: hourly
+    published: "demand within 60 minutes of hour end; generation by 07:00 ET next day"
+    access: key
+    env: [EIA_API_KEY]
+    eptr2: rt-cons
+    learn: [federal-veri, veri-haritasi]
+    source_feed: "EIA-930 (electricity/rto)"
+    pitfalls:
+      - "A survey, not a market feed: there is no final status label."
+      - "Demand = net generation - interchange fails the 1% test in most PJM and MISO hours (July 2026)."
+      - "EIA-930 is hour-ending; EPA CAMPD in PUDL behaves as hour-beginning."
+
+  eia-henry-hub:
+    operator: eia
+    category: gas
+    title: Henry Hub natural gas spot price
+    backend: {library: gridstatus, cls: EIA, method: get_henry_hub_natural_gas_spot_prices}
+    resolution: daily
+    published: "weekly; source is LSEG"
+    access: key
+    env: [EIA_API_KEY]
+    eptr2: ng-spot-prices
+    learn: [henry-hub, gaz-bazi]
+    source_feed: "natural-gas/pri/fut"
+    pitfalls:
+      - "Licensed source data; do not assume public domain for redistribution."
+
+  eia-daily-spots-futures:
+    operator: eia
+    category: gas
+    title: EIA daily spot and futures prices (power hubs, gas, oil)
+    backend: {library: gridstatus, cls: EIA, method: get_daily_spots_and_futures}
+    resolution: daily
+    published: "current page only"
+    access: open
+    env: []
+    eptr2: wap
+    learn: [hub-bolge-fiyati]
+    source_feed: "EIA daily prices page"
+    pitfalls:
+      - "Power hub prices come from ICE 'with permission'; ERCOT North is not in the file."
