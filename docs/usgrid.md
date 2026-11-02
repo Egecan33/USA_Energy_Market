@@ -198,6 +198,31 @@ sistemleri/10-` through `16-calc-*.md`, with corrections in `07-`, `17-` and `18
 The 13 dashboard calculators in `dashboard/labs/` carry tested values that a Python port
 must reproduce.
 
+## Live test, 2026-11-02
+
+The first live run went through usgrid from this session's cloud container, after the owner
+opened its network. Each key was fetched once with `--check`; fetched data stayed in local
+scratch storage. PJM's API answered 401 (needs `PJM_API_KEY`) and EIA's API 403 (needs
+`EIA_API_KEY`), so neither was tested.
+
+| Key | Date | Rows | Locations | Checks |
+|---|---|---:|---:|---|
+| `isone-da-lmp` | 2026-11-01 | 30,175 | 1,207 | All pass; 25 hours on the fall-back day |
+| `isone-rt-lmp-5min` | 2026-10-15 | 347,616 | 1,207 | All pass; hub HE18 mean $86.1692 = published $86.17 |
+| `isone-rt-lmp-hourly` | 2026-10-15 | 27,761 | 1,207 | **Interval check fails**: hour ending 14 missing everywhere |
+| `miso-da-lmp` | 2026-11-01 | 63,072 | 2,628 | All pass; 24 hours (EST all year) |
+| `miso-rt-lmp-hourly-final` | 2026-10-28 | — | — | 404: final not yet published; latest final was 2026-10-27 |
+| `caiso-da-lmp` | 2026-11-01 | 241,400 | 9,656 | All pass, including the GHG component |
+| `nyiso-da-lbmp` | 2026-11-01 | 19,150 | 766 | All pass; served from `oasis-postings.prod.nysdi.com` |
+| `spp-da-lmp` | 2026-11-01 | 40,500 | 1,620 | All pass |
+| `ercot-spp` (DAM) | 2026-11-01 | 28,250 | 1,130 | No components published; duplicates and intervals pass |
+
+The ISO-NE failure is real and sits at the source. Fetched through gridstatus' own request
+function, `lmp_rt_prelim_20261015.csv` holds 23 hour-ending labels (14 absent) and
+`lmp_rt_final_20261015.csv` holds all 24. gridstatus 0.37 reads the preliminary file for
+every date, so its hourly real-time series can silently miss hours. The catalog entry now
+says so; the 5-minute key reads final files.
+
 ## Roadmap
 
 | Phase | Deliverable | Done when |

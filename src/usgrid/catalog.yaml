@@ -200,7 +200,7 @@ datasets:
     title: MISO real-time hourly LMP, final
     backend: {library: gridstatus, cls: MISO, method: get_lmp_real_time_hourly_final}
     resolution: hourly
-    published: "final by the fifth business day, 17:00 EST; observed at D+4"
+    published: "final by the fifth business day, 17:00 EST; on 2026-11-02 the latest final was 2026-10-27"
     access: open
     env: []
     eptr2: smp
@@ -208,6 +208,7 @@ datasets:
     source_feed: "<date>_rt_lmp_final.csv"
     pitfalls:
       - "MISO deletes the preliminary file when the final appears. Copy prelim daily if you want to measure revisions."
+      - "A date whose final is not out yet raises HTTPError 404; that means not published, not no data."
 
   miso-rt-lmp-hourly-prelim:
     operator: miso
@@ -625,7 +626,7 @@ datasets:
   isone-rt-lmp-hourly:
     operator: isone
     category: price-rt
-    title: ISO-NE real-time hourly LMP
+    title: ISO-NE real-time hourly LMP, preliminary file
     backend: {library: gridstatus, cls: ISONE, method: get_lmp_real_time_hourly}
     resolution: hourly
     published: "prelim near real time; final usually next business day"
@@ -633,8 +634,10 @@ datasets:
     env: []
     eptr2: smp
     learn: [nyiso-isone-veri, surum-saat-tuzaklari]
-    source_feed: lmp_rt_final
+    source_feed: lmp_rt_prelim
     pitfalls:
+      - "gridstatus 0.37 reads the preliminary file (lmp_rt_prelim_YYYYMMDD.csv) for every date, even after the final is out."
+      - "Live 2026-11-02: the prelim file for 2026-10-15 lacked hour ending 14 at all 1,207 locations; the final file had all 24 hours. Run --check, or use isone-rt-lmp-5min, which reads the final 5-minute files."
       - "Prelim and final files use different schemas. A not-yet-final RT file returns 404."
 
   isone-rt-lmp-5min:

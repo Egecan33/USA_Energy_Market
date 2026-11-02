@@ -57,7 +57,8 @@ PATH: tuple[Step, ...] = (
         ("usgrid call isone-da-lmp --date 2026-10-01 --out da.parquet",
          "usgrid call isone-rt-lmp-hourly --date 2026-10-01 --out rt.parquet",
          "usgrid settle --q-da 100 --p-da 50 --q-rt 125 --p-rt 48"),
-        "The DA-RT spread at the same node and hour; why a virtual bid would trade it.",
+        "The DA-RT spread at the same node and hour; why a virtual bid would trade it. "
+        "Add --check to the RT call: on 2026-10-15 ISO-NE's prelim hourly file lacks hour 14.",
         "There is no separate imbalance price (no SMF stack, no k/l coefficients): "
         "deviations settle at the real-time LMP.",
         ("iki-uzlastirma", "sanal-teklif"),
