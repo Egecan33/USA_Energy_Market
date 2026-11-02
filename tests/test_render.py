@@ -2079,3 +2079,52 @@ def test_cli_is_registered_with_the_main_app():
     assert result.exit_code == 0
     # Typer forces colour under GitHub Actions, which splits the flag across escape codes.
     assert "--only" in re.sub(r"\x1b\[[0-9;]*m", "", result.output)
+
+
+def test_resolver_curated_citation_keeps_stable_note_and_source_version_caveat(paths):
+    import httpx
+
+    from kb import papers
+
+    registry_path = paths.registry / "papers.yaml"
+    raw = yaml.safe_load(registry_path.read_text())
+    entry = next(row for row in raw["papers"] if row["id"] == PAPER)
+    entry.update(
+        prefer_registry_metadata=True,
+        authors=["Correct Author"],
+        year=2005,
+        venue="Correct Journal",
+        doi="10.1/correct",
+    )
+    registry_path.write_text(yaml.safe_dump(raw))
+    edit_papers(
+        paths,
+        lambda rows: rows[0].update(
+            title="WRONG PROVIDER TITLE",
+            authors=["Wrong Author Z"],
+            year=2003,
+            venue="Wrong Venue",
+            doi="10.1/wrong",
+        ),
+    )
+    caveat = "Full text is the February 2003 working paper; the 2005 article was not checked."
+    edit_mined(
+        paths, lambda row: row.update(method=caveat), source_id=PAPER, folder=paths.mined_papers
+    )
+    original_mined = (paths.mined_papers / f"{PAPER}.json").read_bytes()
+    with httpx.Client(
+        transport=httpx.MockTransport(lambda request: pytest.fail(str(request.url)))
+    ) as client:
+        papers.resolve_all(client, source_id=PAPER)
+    result = render(paths)
+    assert not result.errors
+    note = read_note(paper_note(paths))
+    assert note.meta["title"] == PAPER_TITLE
+    assert note.meta["year"] == 2005
+    assert note.body.splitlines()[0] == (
+        "Correct Author (2005). *Scarcity Pricing in Thin Markets: Evidence From Auctions*. "
+        "Correct Journal."
+    )
+    assert "[doi:10.1/correct](https://doi.org/10.1/correct)" in note.body
+    assert caveat in note.body
+    assert (paths.mined_papers / f"{PAPER}.json").read_bytes() == original_mined

@@ -316,8 +316,38 @@ def _unresolved_doc(entry: PaperEntry, doi: str | None = None) -> ResolvedDoc:
     )
 
 
+def _curated_doc(doc: ResolvedDoc, entry: PaperEntry, log: Log | None = None) -> ResolvedDoc:
+    """Apply only explicit bibliographic identity; acquisition fields belong to the provider."""
+    if not entry.prefer_registry_metadata:
+        return doc
+    fields = {
+        "title": entry.title,
+        "authors": entry.authors,
+        "year": entry.year,
+        "venue": entry.venue,
+        "doi": normalize_doi(entry.doi),
+    }
+    changes = {
+        key: value
+        for key, value in fields.items()
+        if value and (not isinstance(value, str) or value.strip()) and value != getattr(doc, key)
+    }
+    if not changes:
+        return doc
+    # Validate curated strings with the same UTF-8 sanitation as provider strings.
+    curated = ResolvedDoc.model_validate(doc.model_dump() | changes)
+    changed = [key for key in changes if getattr(curated, key) != getattr(doc, key)]
+    if log and changed:
+        log(f"curated {entry.id}: {', '.join(changed)}")
+    return curated
+
+
 def resolve_paper(
-    client: httpx.Client, entry: PaperEntry, pauses: HostPauses | None = None
+    client: httpx.Client,
+    entry: PaperEntry,
+    pauses: HostPauses | None = None,
+    *,
+    log: Log | None = None,
 ) -> ResolvedDoc:
     """Enrich one registry paper, by DOI and then by title. The doc is unresolved on no match.
 
@@ -332,7 +362,8 @@ def resolve_paper(
         if found and found != doi:
             doi = found
             work = _openalex_work(client, doi, pauses)
-    return _unresolved_doc(entry, doi) if work is None else _work_doc(entry, work, doi)
+    doc = _unresolved_doc(entry, doi) if work is None else _work_doc(entry, work, doi)
+    return _curated_doc(doc, entry, log)
 
 
 def report_doc(entry: ReportEntry) -> ResolvedDoc:
@@ -379,25 +410,41 @@ def _merge(catalog: dict[str, ResolvedDoc], doc: ResolvedDoc) -> None:
         catalog[doc.id] = doc
 
 
-def resolve_all(client: httpx.Client, force: bool = False, log: Log = _silent) -> ResolveSummary:
+def resolve_all(
+    client: httpx.Client,
+    force: bool = False,
+    log: Log = _silent,
+    *,
+    source_id: str | None = None,
+) -> ResolveSummary:
     """Bring the catalog up to date with the registry, saving after every paper."""
     paths = get_paths()
-    catalog = _read_catalog(paths)
+    entries = load_papers(paths)
     reports = load_reports(paths)
+    if source_id is not None:
+        if source_id not in {entry.id for entry in [*entries, *reports]}:
+            raise ValueError(f"Unknown document ID: {source_id}")
+        entries = [entry for entry in entries if entry.id == source_id]
+        reports = [report for report in reports if report.id == source_id]
+    catalog = _read_catalog(paths)
     for report in reports:
         _merge(catalog, report_doc(report))
     _write_catalog(paths, catalog)
 
     pauses = HostPauses()
     summary = ResolveSummary(reports=len(reports), paused=pauses.hosts)
-    for entry in load_papers(paths):
+    for entry in entries:
         known = catalog.get(entry.id)
         if known and known.resolved and not force:
+            curated = _curated_doc(known, entry, log)
+            if curated != known:
+                catalog[entry.id] = curated
+                _write_catalog(paths, catalog)
             summary.skipped += 1
             continue
         doc = _unresolved_doc(entry)
         try:
-            doc = resolve_paper(client, entry, pauses)
+            doc = resolve_paper(client, entry, pauses, log=log)
         except HostPaused:
             summary.deferred += 1
         except Exception as error:
@@ -410,6 +457,8 @@ def resolve_all(client: httpx.Client, force: bool = False, log: Log = _silent) -
                 summary.unresolved += 1
                 log(f"unresolved {entry.id}")
         _merge(catalog, doc)
+        # A failed lookup can retain an old resolved row; curate that retained identity too.
+        catalog[entry.id] = _curated_doc(catalog[entry.id], entry, log)
         _write_catalog(paths, catalog)
     return summary
 

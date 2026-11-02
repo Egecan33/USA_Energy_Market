@@ -19,10 +19,15 @@ def _paused_note(hosts: dict[str, float]) -> str:
 @app.command()
 def resolve(
     force: bool = typer.Option(False, "--force", help="Look up resolved papers again."),
+    source_id: str | None = typer.Option(None, "--id", help="Resolve only this exact document ID."),
 ) -> None:
     """Enrich registry entries through OpenAlex and write the catalog."""
     with make_client() as client:
-        done = papers.resolve_all(client, force=force, log=typer.echo)
+        try:
+            done = papers.resolve_all(client, force=force, log=typer.echo, source_id=source_id)
+        except ValueError as error:
+            typer.echo(f"resolve: {error}", err=True)
+            raise typer.Exit(1) from error
     typer.echo(
         f"resolve: {done.resolved} resolved, {done.unresolved} unresolved, "
         f"{done.skipped} skipped, {done.failed} failed, {done.deferred} deferred, "

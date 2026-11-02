@@ -668,6 +668,181 @@ def test_report_without_a_pdf_url_is_not_open():
     assert doc.pdf_url is None
 
 
+# Curated identity and targeted resolution
+
+
+def curated_entry(**fields):
+    return PaperEntry.model_validate(
+        {
+            "id": GOLD.id,
+            "title": "Curated title",
+            "authors": ["Correct Author"],
+            "year": 2005,
+            "venue": "Curated Journal",
+            "doi": GOLD_DOI,
+            "prefer_registry_metadata": True,
+            **fields,
+        }
+    )
+
+
+def test_opted_in_identity_overrides_bad_upstream_without_changing_acquisition(api, client):
+    work = load("openalex_gold_pdf") | {
+        "title": "WRONG TITLE*",
+        "publication_year": 2003,
+        "authorships": [{"author": {"display_name": "Correct Author Z"}}],
+        "doi": "https://doi.org/10.1/wrong",
+    }
+    api.get(f"{OPENALEX}/doi:{GOLD_DOI}").respond(json=work)
+    curated = papers.resolve_paper(client, curated_entry())
+    ordinary = papers.resolve_paper(client, curated_entry(prefer_registry_metadata=False))
+
+    assert (curated.title, curated.authors, curated.year, curated.venue, curated.doi) == (
+        "Curated title",
+        ["Correct Author"],
+        2005,
+        "Curated Journal",
+        GOLD_DOI,
+    )
+    assert (ordinary.title, ordinary.authors, ordinary.year, ordinary.doi) == (
+        "WRONG TITLE*",
+        ["Correct Author Z"],
+        2003,
+        "10.1/wrong",
+    )
+    for field in ("is_oa", "pdf_url", "abstract", "openalex_id", "cited_by_count", "resolved"):
+        assert getattr(curated, field) == getattr(ordinary, field)
+    assert curated.pdf_url == GOLD_PDF
+    assert curated.openalex_id == "W3022728212"
+
+
+def test_empty_curated_fields_leave_provider_values(api, client):
+    api.get(f"{OPENALEX}/doi:{GOLD_DOI}").respond(json=load("openalex_gold_pdf"))
+    entry = curated_entry(title=" ", authors=[], year=None, venue=" ", doi=GOLD_DOI)
+    doc = papers.resolve_paper(client, entry)
+    ordinary = papers.resolve_paper(client, GOLD)
+    assert (doc.title, doc.authors, doc.year, doc.venue) == (
+        ordinary.title,
+        ordinary.authors,
+        ordinary.year,
+        ordinary.venue,
+    )
+
+
+def test_targeted_curation_skips_network_and_other_papers_and_reports(client, api):
+    write_registry([curated_entry(), CLOSED], [REPORT])
+    bad = open_doc(
+        GOLD.id,
+        openalex_id="W3022728212",
+        needs_ocr=True,
+        authors=["Wrong Z"],
+        year=2003,
+        abstract="Original abstract",
+        cited_by_count=88,
+    )
+    second = open_doc(CLOSED.id, openalex_id="W2")
+    report = papers.report_doc(REPORT).model_copy(update={"title": "Old report"})
+    write_catalog(bad, second, report)
+    before = catalog()
+    lines = []
+
+    summary = papers.resolve_all(client, source_id=GOLD.id, log=lines.append)
+
+    rows = catalog()
+    assert rows[GOLD.id].title == "Curated title"
+    assert rows[GOLD.id].authors == ["Correct Author"]
+    assert rows[GOLD.id].year == 2005
+    assert rows[GOLD.id].needs_ocr
+    for field in ("is_oa", "pdf_url", "abstract", "openalex_id", "cited_by_count", "resolved"):
+        assert getattr(rows[GOLD.id], field) == getattr(bad, field)
+    assert rows[CLOSED.id] == before[CLOSED.id]
+    assert rows[REPORT.id] == before[REPORT.id]
+    assert (summary.skipped, summary.reports) == (1, 0)
+    assert not api.calls
+    assert len(lines) == 1 and "curated" in lines[0] and GOLD.id in lines[0]
+    frozen = get_paths().catalog_papers.read_bytes()
+    lines.clear()
+    papers.resolve_all(client, source_id=GOLD.id, log=lines.append)
+    assert get_paths().catalog_papers.read_bytes() == frozen
+    assert not lines
+
+
+@pytest.mark.parametrize("status", [200, 404, 503])
+def test_targeted_curated_identity_survives_forced_and_failed_refresh(api, client, status):
+    write_registry([curated_entry(), CLOSED], [REPORT])
+    bad = open_doc(
+        GOLD.id,
+        openalex_id="W3022728212",
+        needs_ocr=True,
+        authors=["Wrong Z"],
+        year=2003,
+        abstract="Keep on failure",
+        cited_by_count=88,
+    )
+    second = open_doc(CLOSED.id, openalex_id="W2")
+    report = papers.report_doc(REPORT).model_copy(update={"title": "Old report"})
+    write_catalog(bad, second, report)
+    other = api.get(f"{OPENALEX}/doi:{CLOSED_DOI}").respond(
+        json=load("openalex_closed_abstract")
+    )
+    route = api.get(f"{OPENALEX}/doi:{GOLD_DOI}")
+    if status == 200:
+        route.respond(json=load("openalex_gold_pdf"))
+    else:
+        route.respond(status)
+    api.get(CROSSREF).respond(json=crossref_items())
+    for _ in range(2):
+        papers.resolve_all(client, force=True, source_id=GOLD.id)
+        rows = catalog()
+        doc = rows[GOLD.id]
+        assert (doc.title, doc.authors, doc.year, doc.venue, doc.doi) == (
+            "Curated title",
+            ["Correct Author"],
+            2005,
+            "Curated Journal",
+            GOLD_DOI,
+        )
+        assert doc.needs_ocr and doc.resolved
+        assert rows[CLOSED.id] == second
+        assert rows[REPORT.id] == report
+        assert other.call_count == 0
+        if status != 200:
+            assert (doc.pdf_url, doc.abstract, doc.openalex_id, doc.cited_by_count) == (
+                PDF_URL,
+                "Keep on failure",
+                "W3022728212",
+                88,
+            )
+        else:
+            assert doc.pdf_url == GOLD_PDF
+            assert doc.openalex_id == "W3022728212"
+            assert doc.abstract != "Keep on failure"
+
+
+@pytest.mark.parametrize("existing", [False, True])
+def test_unknown_resolution_id_fails_before_any_write_or_request(client, api, existing):
+    write_registry([GOLD], [REPORT])
+    if existing:
+        write_catalog(open_doc(GOLD.id, openalex_id="W1"))
+    path = get_paths().catalog_papers
+    before = path.read_bytes() if path.exists() else None
+    with pytest.raises(ValueError, match="Unknown document ID"):
+        papers.resolve_all(client, source_id="missing")
+    assert (path.read_bytes() if path.exists() else None) == before
+    assert not api.calls
+
+
+def test_targeting_a_report_refreshes_only_that_report(client, api):
+    write_registry([GOLD], [REPORT])
+    old_paper = open_doc(GOLD.id, openalex_id="W1")
+    write_catalog(old_paper)
+    done = papers.resolve_all(client, source_id=REPORT.id)
+    assert catalog()[GOLD.id] == old_paper
+    assert catalog()[REPORT.id].title == "Queued Up"
+    assert (done.reports, done.resolved, done.skipped) == (1, 0, 0)
+    assert not api.calls
+
+
 # The resolve batch
 
 
@@ -2226,3 +2401,21 @@ def test_status_command_prints_one_summary_line():
         "status: 1 docs, 1 resolved, 1 open access, 0 downloaded, 0 extracted, "
         "0 needs ocr, 0 no full text"
     ]
+
+
+def test_resolve_id_cli_limits_the_catalog_to_the_selected_source(api):
+    write_registry([GOLD, CLOSED], [REPORT])
+    api.get(f"{OPENALEX}/doi:{GOLD_DOI}").respond(json=load("openalex_gold_pdf"))
+    result = invoke("resolve", "--id", GOLD.id)
+    assert result.exit_code == 0, result.output
+    assert list(catalog()) == [GOLD.id]
+    assert "0 reports" in result.output
+
+
+def test_resolve_unknown_id_cli_reports_the_error_without_catalog_write(api):
+    write_registry([GOLD], [REPORT])
+    result = invoke("resolve", "--id", "missing")
+    assert result.exit_code != 0
+    assert "Unknown document ID" in result.output
+    assert not get_paths().catalog_papers.exists()
+    assert not api.calls

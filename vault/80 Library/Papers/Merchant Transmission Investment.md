@@ -2,9 +2,9 @@
 type: paper
 title: Merchant Transmission Investment
 authors:
-- Paul L. Joskow
-- Jean Tirole Z
-year: 2003
+- Paul Joskow
+- Jean Tirole
+year: 2005
 venue: Journal of Industrial Economics
 doi: 10.1111/j.0022-1821.2005.00253.x
 url: https://doi.org/10.1111/j.0022-1821.2005.00253.x
@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-11-02'
 ---
 
-[[Paul Joskow|Paul L. Joskow]], Jean Tirole Z (2003). *[[Merchant Transmission|MERCHANT TRANSMISSION]] INVESTMENT**. Journal of Industrial Economics.
+[[Paul Joskow]], Jean Tirole (2005). *[[Merchant Transmission]] Investment*. Journal of Industrial Economics.
 
 [doi:10.1111/j.0022-1821.2005.00253.x](https://doi.org/10.1111/j.0022-1821.2005.00253.x)
 

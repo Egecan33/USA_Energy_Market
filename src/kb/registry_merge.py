@@ -431,7 +431,12 @@ def _sort_key(entry: Any) -> tuple:
 
 
 def _plain(entry: BaseModel) -> dict:
-    return {key: value for key, value in entry.model_dump().items() if value not in (None, "", [])}
+    return {
+        key: value
+        for key, value in entry.model_dump().items()
+        if value not in (None, "", [])
+        and not (key == "prefer_registry_metadata" and value is False)
+    }
 
 
 def _yaml_text(part: str, body: dict) -> str:

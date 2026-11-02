@@ -47,8 +47,9 @@ Track discoveries as separate issues when they require an independent fix or aud
 The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
 #13–#23 closed on integration. English lesson prose (#2) remains separate: the first four
 versions and paired fixes (#24–#28) are published at `22abe20`; 67 versions remain.
-Issue #29 is the current single-source mining batch; its available text is the 2003 working paper,
-not the final 2005 article.
+Issues #29 and #30 are published at `6e2adf7`, main CI green. Its available text is the 2003
+working paper, not the final 2005 article. Bibliography repair #31 has passed full clean-environment
+checks and is being published separately.
 Current issue states are on GitHub; do not close the 71-lesson parent for a four-lesson batch.
 
 Initial inbox check: no prior issues and no issue templates or CONTRIBUTING.md were present.

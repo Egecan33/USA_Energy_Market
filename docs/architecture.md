@@ -156,6 +156,23 @@ registry/papers.yaml, reports.yaml
 Sources without open full text get a note flagged `fulltext: false`, built from the
 abstract and secondary coverage.
 
+
+To correct verified bibliographic identity, set `prefer_registry_metadata: true` on the paper
+in its authoritative library shard, then run `kb registry merge --only library`. Nonempty
+registry title, authors, year, venue and DOI then take precedence during resolution. Acquisition
+metadata (OA location, abstract, OpenAlex ID, citations and OCR state) follows the existing
+provider/refresh rules. Other papers keep their existing catalogue precedence.
+
+`kb papers resolve --id <exact-id>` selects one registered paper or report before updates.
+An already resolved paper applies explicit curation without another lookup; `--force` also
+refreshes that selected paper. Unknown IDs fail before catalogue writes or requests. The
+`curated <id>: ...` log identifies changed fields. Omitting `--id` retains batch behavior.
+
+The bibliography identifies a publication; the supplied PDF can be an earlier version. Record
+that version in mining and citations after reading the actual source. For example,
+`joskow2005merchant` names the 2005 journal article but the text read for mining is February
+2003 NBER Working Paper 9534. Curation preserves that explicit source-version boundary.
+
 ### Synthesis
 
 Agents write Field Guides, Concepts, Actors, Insights and Playbooks directly as vault

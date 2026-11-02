@@ -622,6 +622,7 @@ def test_owner_local_block_suppresses_both_case_variants_declared_on_the_same_en
     index = build_alias_index(load_taxonomy(paths))
     assert autolink_text("VAR and VaR.", index, "Other") == ("VAR and VaR.", 0)
 
+
 def test_same_short_alias_block_survives_merging_duplicate_entries(paths):
     taxonomy(paths, "generation", concepts=[{"name": "Reactive Power", "aliases": ["VAR"]}])
     taxonomy(
@@ -889,3 +890,24 @@ def test_every_reader_of_the_registries_accepts_the_output(paths):
     assert {"pjm", "heat", "hhv"} <= build_alias_index(load_taxonomy(paths)).keys()
     stubs = create_stubs(paths)
     assert (stubs.created, stubs.errors) == (2, [])
+
+
+def test_curated_identity_flag_survives_shards_without_default_field_churn(paths):
+    library(
+        paths,
+        "generation",
+        papers=[
+            paper("curated", year=2005, prefer_registry_metadata=True),
+            paper("ordinary", title="Another paper", prefer_registry_metadata=False),
+            paper("default", title="Third paper"),
+        ],
+    )
+    merge_registries(paths, only="library")
+    rows = {row["id"]: row for row in merged(paths)}
+    assert rows["curated"]["prefer_registry_metadata"] is True
+    assert "prefer_registry_metadata" not in rows["ordinary"]
+    assert "prefer_registry_metadata" not in rows["default"]
+    assert next(row for row in load_papers(paths) if row.id == "curated").prefer_registry_metadata
+    before = (paths.registry / "papers.yaml").read_bytes()
+    merge_registries(paths, only="library")
+    assert (paths.registry / "papers.yaml").read_bytes() == before

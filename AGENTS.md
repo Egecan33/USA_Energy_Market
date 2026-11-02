@@ -145,7 +145,27 @@ that status promises.
 
 ## Progress
 
-The merchant-transmission batch (#29) and registry short-alias repair (#30) are verified.
+Document bibliography repair #31 is verified and ready for publication. Opt-in
+`prefer_registry_metadata` preserves curated nonempty identity fields; exact `kb papers resolve
+--id <id>` filters before updates and applies existing-row curation without another lookup.
+Default catalogue precedence and acquisition/OCR behavior remain covered by regressions.
+The authoritative merchant shard now opts in. `kb` corrected only title/authors/year for that
+one row; all 1,094 other raw catalogue rows and source/mining/paper-manifest hashes are unchanged.
+The generated note and source card show the correct 2005 bibliography with the explicit
+February 2003 WP9534 text caveat. No final-article identity or verified-status upgrade is claimed.
+
+Fresh CPython 3.12.11 clone: Ruff, 3,695 Python tests, 575 Node tests, 122 mined gates, vault
+lint 0 errors / 2,887 warnings, build, payload, installed-English and offline Chrome checks pass.
+HTML remains 5,806,477 bytes with all 6,539 evidence records and four English / 71 Turkish
+variants. Three lesson-browser cases plus eight source-card combinations pass. Candidate
+source/clone file hashes stay frozen. Receipts: `docs/handoff/document-metadata-*.md` and
+`document-metadata-preservation.json`; architecture documents the new supported workflow.
+New revision remote CI follows publication; prior main `6e2adf7` CI `41367002564` is green.
+This is the final quota-bounded repair: finish publication and an ASR/status checkpoint, then
+stop model work to preserve the owner's weekly reserve. Do not start another batch now.
+
+The merchant-transmission batch (#29) and registry short-alias repair (#30) are published
+on main as `6e2adf7`; main CI `41367002564` is green.
 `joskow2005merchant` adds 15 findings and nine mental models after all 65 supplied pages were
 read and independently checked. The actual source is February 2003 NBER WP9534; no final-2005
 identity is claimed. The SFT lesson now distinguishes revenue adequacy from investment efficiency,
@@ -199,7 +219,7 @@ A run may leave failed/skipped sources; inspect status afterwards. Local process
 model quota. Stop mining before any later recorrect, which has no in-progress mining lock.
 
 Weekly model-usage reserve: leave at least 16% for the owner; stop this autonomous run at 82%
-used to allow measurement headroom. Latest observed weekly usage was 78% at 2026-11-02 00:20 UTC.
+used to allow measurement headroom. Latest observed weekly usage was 79% at 2026-11-02 00:34 UTC.
 At 76%, start only bounded finishing work or one source at a time. Recheck live rate-limit
 records before substantial batches and record the latest value when stopping.
 
@@ -226,27 +246,25 @@ hide a missing dependency. Then run `make readme` and commit that too.
 
 | Task | State | To continue |
 |---|---|---|
-| `kb` software | Working; latest batch passes fresh-clone 3,682 Python / 575 Node tests and vault lint; check its new remote CI. Prior main `22abe20` CI green. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
+| `kb` software | Working; latest batch passes fresh-clone 3,695 Python / 575 Node tests and vault lint; check its new remote CI. Prior main `22abe20` CI green. Selection rework independently reviewed; corrections on all tiers, ASR shards, recorrect and registry merge still merit a broader adversarial review | Run "Review a change" on the remaining unreviewed subsystems |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | `kb registry merge` after any shard change |
 | Field guides | 20 of 20 written. Fact-check audits stopped early, see `data/research_notes/audits/` | Run "Audit a field guide" for the missing pillars, then "Mechanics pass" |
 | Transcripts | Selection covers 1,005 episodes across 81 shows. Publisher RSS/web fetch saved 107 more transcripts, with 34 unsuccessful sources (including paywalls). Existing ASR remains on the old queue snapshot | Check the armed one-shot watcher state before manual continuation (#10). After processing, stop mining before `kb transcripts recorrect`. Publisher/caption acquisition resumes safely; do not bypass paywalls |
 | Selection | Complete and published in `ac0e6dc`: ranking/cross-post rework and sponsor fixes pass 3,633 tests here and in a fresh clone. Independent real-feed review findings fixed and rechecked; refreshed selection includes 290 extended-show episodes. Historical patch: `docs/handoff/selection-wip.patch`; do not reapply | Rerun selection when registries or relevance terms change |
 | Papers | Done once: 1,090 resolved, 649 open access, 395 downloaded, 391 extracted, 4 need OCR, 559 have no open full text | Rerun the three `kb papers` commands; they resume. OpenAlex search resets at 00:00 UTC |
 | Episode mining | The best 120 episodes are mined, and all passed the gate | Run "Mine a source" for each ID in `kb mined todo --kind episode --json`, best first. Each takes about 90k tokens in all |
-| Document mining | Two seminal sources mined: `joskow2007reliability` (supplied May 2004 NBER WP10472) and `joskow2005merchant` (supplied February 2003 NBER WP9534). All 122 extractions validate; both source/lesson integrations preserve historical version and model limits | Continue one source at a time within the weekly reserve; use "Refresh a lesson from evidence" for useful nonredundant findings. Repair bibliography provenance #31 first |
+| Document mining | Two seminal sources mined: `joskow2007reliability` (supplied May 2004 NBER WP10472) and `joskow2005merchant` (supplied February 2003 NBER WP9534). All 122 extractions validate; both source/lesson integrations preserve historical version and model limits | Continue one source at a time within the weekly reserve; use "Refresh a lesson from evidence" for useful nonredundant findings. Continue broader primary-source/version audits; #31 workflow is now available |
 | EPTR report | Complete at `data/reports/EPTR benzeri ABD veri sistemleri.md`: original draft retained, five missing chapters added, placeholder removed after coverage/review. Replayable checks and provenance: `docs/handoff/eptr-recovery.md`. 205/205 checks pass; source gaps remain explicit | Add an English version as a field guide; retain verification limits and compare any changes with the recovery record |
 | Dashboard | English-default UI, 71 Turkish draft lessons and four English versions, 13 bilingual calculators, 12 market profiles, 24 system cards and 33 crosswalk topics. Fresh clone: 575 Node tests and actual offline Chrome checks pass. Full-evidence HTML 5,798,305 bytes. See `docs/handoff/english-lessons/README.md` | Continue the remaining 67 English lessons (#2), broader source audits (#3) and evidence refresh after validated mining batches (#7) |
 | Vault notes | Pipeline refreshed: 7,038 notes indexed (45,160 rows), latest 522 links added. Global lint: 0 errors, 2,887 warnings (907 seed-hub, 1,980 orphan) | "Write a concept note" and complete synthesis; warnings are still synthesis work |
-| Final checks | Latest batch: Ruff, 3,682 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Metadata provenance #31, remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
+| Final checks | Latest batch: Ruff, 3,695 Python / 575 Node tests in a fresh clone; all 122 mined sources validate; vault lint 0 errors; real offline Chrome checks pass. Prior main `22abe20` CI green; check the new revision after publishing | Metadata provenance #31, remaining 67 English lessons, broader primary audits and Phase 7 work remain open |
 
 Known problems found while mining and writing lessons:
 
-- Document bibliography provenance (#31): `joskow2005merchant` catalogue metadata mixes the
-  2003 working-paper year/title and malformed author `Jean Tirole Z` with the final journal
-  DOI/venue. The generated source note inherits these fields. Extraction and refreshed SFT
-  lesson explicitly identify the actual February 2003 NBER WP9534 text; no final-version or
-  verified-status claim is made. Repair through source inputs/resolver/renderer, never by
-  editing catalog/text/generated notes. A bounded diagnosis is in progress; see task prompt.
+- Document bibliography provenance (#31): the merchant catalogue identity is repaired through
+  explicit curated metadata and a targeted `kb` write, with raw source/version limits retained.
+  Keep checking downloaded text versions independently of canonical publication years. The
+  opt-in does not audit every other provider record; broader primary-source work remains #3.
 
 - CI on old `215b13c` failed because transcript tests passed `keyword_total` while the committed
   `ScoredEpisode` lacked it. Published fix `ac0e6dc` resolves that; its CI reached vault lint,

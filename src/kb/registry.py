@@ -52,6 +52,8 @@ class PaperEntry(BaseModel):
     year: int | None = None
     venue: str | None = None
     doi: str | None = None
+    # Opt in to authoritative nonempty identity fields; acquisition remains provider-owned.
+    prefer_registry_metadata: bool = False
     url: str | None = None
     importance: Importance = "supporting"
     pillars: list[str] = Field(default_factory=list)
