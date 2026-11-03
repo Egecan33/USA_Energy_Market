@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2023-06-23'
 duration_min: 52
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b13a93b1-fc19-4c8c-b09b-256c69fe8a46.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2023-06-23 The Interchange Live from Wood Mac''s Solar & Energy Storage Summit (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Interchange Recharged]] · 2023-06-23 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b13a93b1-fc19-4c8c-b09b-256c69fe8a46.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2023-06-23 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b13a93b1-fc19-4c8c-b09b-256c69fe8a46.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2023-06-23 The Interchange Live from Wood Mac's Solar & Energy Storage Summit (Transcript)|Transcript]]
 
 We are in San Francisco, bringing you the second of three special episodes recorded live at [[Wood Mackenzie]]’s Solar Energy and Storage Summit.
 

@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-07-24'
 duration_min: 36
 episode_url: https://solarmaverick.podbean.com/e/smp-224-how-rec-solar-is-navigating-market-uncertainty-load-growth-and-the-next-wave-of-solar-innovation/
+transcript: '[[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-07-24 · [Listen](https://solarmaverick.podbean.com/e/smp-224-how-rec-solar-is-navigating-market-uncertainty-load-growth-and-the-next-wave-of-solar-innovation/)
+[[Solar Maverick Podcast]] · 2025-07-24 · [Listen](https://solarmaverick.podbean.com/e/smp-224-how-rec-solar-is-navigating-market-uncertainty-load-growth-and-the-next-wave-of-solar-innovation/) · [[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)|Transcript]]
 
 Episode Overview
 

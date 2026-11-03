@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -46,7 +46,7 @@ Law firm marketing its energy practice to market participants.
 
 - Catalogued episodes: 60
 - Episode notes: 5
-- Transcripts: 0
+- Transcripts: 5
 - Mined episodes: 0
 
 ## Episodes

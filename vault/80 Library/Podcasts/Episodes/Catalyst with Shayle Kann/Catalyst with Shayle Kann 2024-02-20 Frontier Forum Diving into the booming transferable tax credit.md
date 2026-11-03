@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2024-02-20'
 duration_min: 27
 episode_url: https://traffic.megaphone.fm/PSMI2691490707.mp3?updated=1708267059
+transcript: '[[Catalyst with Shayle Kann 2024-02-20 Frontier Forum Diving into the booming transferable tax credit (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2024-02-20 · [Listen](https://traffic.megaphone.fm/PSMI2691490707.mp3?updated=1708267059)
+[[Catalyst with Shayle Kann]] · 2024-02-20 · [Listen](https://traffic.megaphone.fm/PSMI2691490707.mp3?updated=1708267059) · [[Catalyst with Shayle Kann 2024-02-20 Frontier Forum Diving into the booming transferable tax credit (Transcript)|Transcript]]
 
 It's been a year and a half since the [[Inflation Reduction Act]] was passed. In that time, we've seen $110 billion in planned investments for factories that are pumping out electric cars, batteries, solar modules, and wind towers.
 

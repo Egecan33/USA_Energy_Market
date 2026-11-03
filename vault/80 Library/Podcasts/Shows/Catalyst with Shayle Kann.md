@@ -20,7 +20,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Host leads early-stage investing at Energy Impact Partners and the show takes sp
 
 - Catalogued episodes: 282
 - Episode notes: 94
-- Transcripts: 86
+- Transcripts: 93
 - Mined episodes: 4
 
 ## Episodes

@@ -5,13 +5,14 @@ show: SunCast
 date: '2026-01-06'
 duration_min: 29
 episode_url: https://resourcelabs.co/suncast-episodes/889-why-co-ops-and-public-utilities-are-winning-the-load-growth-race
+transcript: '[[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2026-01-06 · [Listen](https://resourcelabs.co/suncast-episodes/889-why-co-ops-and-public-utilities-are-winning-the-load-growth-race)
+[[SunCast]] · 2026-01-06 · [Listen](https://resourcelabs.co/suncast-episodes/889-why-co-ops-and-public-utilities-are-winning-the-load-growth-race) · [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)|Transcript]]
 
 The energy grid is facing a challenge unlike anything we’ve seen before.
 

@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -45,7 +45,7 @@ Trade media with an industry-friendly, sponsor-supported view.
 
 - Catalogued episodes: 273
 - Episode notes: 8
-- Transcripts: 5
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes

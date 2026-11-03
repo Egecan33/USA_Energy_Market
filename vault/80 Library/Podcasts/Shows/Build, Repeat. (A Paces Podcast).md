@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Run by Paces, which sells siting software; some episodes are climate startup pro
 
 - Catalogued episodes: 160
 - Episode notes: 5
-- Transcripts: 2
+- Transcripts: 5
 - Mined episodes: 0
 
 ## Episodes

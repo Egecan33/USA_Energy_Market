@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2021-11-11'
 duration_min: 35
 episode_url: https://soundcloud.com/user-755104578/101-thorium-fueled-reactors-offer-huge-potential-benefits-for-the-nuclear-power-industry
+transcript: '[[The POWER Podcast 2021-11-11 101. Thorium-Fueled Reactors Offer Huge Potential Benefits for the Nuclear (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2021-11-11 · [Listen](https://soundcloud.com/user-755104578/101-thorium-fueled-reactors-offer-huge-potential-benefits-for-the-nuclear-power-industry)
+[[The POWER Podcast]] · 2021-11-11 · [Listen](https://soundcloud.com/user-755104578/101-thorium-fueled-reactors-offer-huge-potential-benefits-for-the-nuclear-power-industry) · [[The POWER Podcast 2021-11-11 101. Thorium-Fueled Reactors Offer Huge Potential Benefits for the Nuclear (Transcript)|Transcript]]
 
 Nuclear power opponents often point to radioactive waste as one of their main concerns. However, most people don’t realize that problems associated with long-lived waste can actually be solved in an economic way with technology that’s already well-proven. Long-lived actinides can be “burned” in a thorium molten salt reactor (MSR), or a breeder reactor. They do not burn fast, but in this way, it is possible to convert the most problematic part of the waste from something that needs to be stored safely for tens of thousands of years to fission products that only need to be stored safely for about 300 years.
 

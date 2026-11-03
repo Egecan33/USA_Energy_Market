@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -36,7 +36,7 @@ Independent oil market commentators with a pro-hydrocarbon tilt.
 
 - Catalogued episodes: 180
 - Episode notes: 7
-- Transcripts: 1
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes

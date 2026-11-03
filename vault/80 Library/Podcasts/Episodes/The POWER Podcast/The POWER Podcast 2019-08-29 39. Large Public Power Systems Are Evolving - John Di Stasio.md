@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2019-08-29'
 duration_min: 13
 episode_url: https://soundcloud.com/user-755104578/large-public-power-systems-are-evolving-john-di-stasio
+transcript: '[[The POWER Podcast 2019-08-29 39. Large Public Power Systems Are Evolving - John Di Stasio (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2019-08-29 · [Listen](https://soundcloud.com/user-755104578/large-public-power-systems-are-evolving-john-di-stasio)
+[[The POWER Podcast]] · 2019-08-29 · [Listen](https://soundcloud.com/user-755104578/large-public-power-systems-are-evolving-john-di-stasio) · [[The POWER Podcast 2019-08-29 39. Large Public Power Systems Are Evolving - John Di Stasio (Transcript)|Transcript]]
 
 Large [[Public Power Utility|Public Power]] Systems Are Evolving.
 The power grid is changing across the U.S. More distributed energy resources are being added every day. That brings challenges for power utilities, but also opportunities.

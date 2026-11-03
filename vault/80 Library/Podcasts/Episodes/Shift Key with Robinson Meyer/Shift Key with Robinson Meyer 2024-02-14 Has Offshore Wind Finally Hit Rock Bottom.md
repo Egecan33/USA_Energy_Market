@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-02-14'
 duration_min: 48
 episode_url: https://heatmap.news
+transcript: '[[Shift Key with Robinson Meyer 2024-02-14 Has Offshore Wind Finally Hit Rock Bottom (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-02-14 · [Listen](https://heatmap.news)
+[[Shift Key with Robinson Meyer]] · 2024-02-14 · [Listen](https://heatmap.news) · [[Shift Key with Robinson Meyer 2024-02-14 Has Offshore Wind Finally Hit Rock Bottom (Transcript)|Transcript]]
 
 It has been a catastrophic 12 months for [[Offshore Wind Power|offshore wind]] in the U.S. Large projects have been canceled, and [[Ørsted|Orsted]], the world’s biggest offshore wind developer, has laid off hundreds of employees. Is the industry dying?
 

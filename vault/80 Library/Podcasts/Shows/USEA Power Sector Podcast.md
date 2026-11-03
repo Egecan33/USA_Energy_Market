@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -42,7 +42,7 @@ Association of energy organizations, so guests are often members and sponsors.
 
 - Catalogued episodes: 327
 - Episode notes: 39
-- Transcripts: 36
+- Transcripts: 38
 - Mined episodes: 6
 
 ## Episodes

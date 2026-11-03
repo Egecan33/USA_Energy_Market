@@ -5,13 +5,14 @@ show: 'Energy Solutions: A Podcast From EPSA'
 date: '2026-06-16'
 duration_min: 55
 episode_url: https://www.buzzsprout.com/1731509/episodes/19351193-can-the-grid-keep-up-a-regional-look-at-electric-reliability-costs-and-demand-growth.mp3
+transcript: '[[Energy Solutions A Podcast From EPSA 2026-06-16 Can the Grid Keep Up A Regional Look at Electric (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Solutions A Podcast From EPSA]] · 2026-06-16 · [Listen](https://www.buzzsprout.com/1731509/episodes/19351193-can-the-grid-keep-up-a-regional-look-at-electric-reliability-costs-and-demand-growth.mp3)
+[[Energy Solutions A Podcast From EPSA]] · 2026-06-16 · [Listen](https://www.buzzsprout.com/1731509/episodes/19351193-can-the-grid-keep-up-a-regional-look-at-electric-reliability-costs-and-demand-growth.mp3) · [[Energy Solutions A Podcast From EPSA 2026-06-16 Can the Grid Keep Up A Regional Look at Electric (Transcript)|Transcript]]
 
 How does an historic rise in electricity demand coincide with summer power needs?
 

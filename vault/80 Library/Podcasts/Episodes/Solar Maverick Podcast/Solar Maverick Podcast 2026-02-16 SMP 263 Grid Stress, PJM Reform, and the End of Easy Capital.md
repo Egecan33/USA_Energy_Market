@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-02-16'
 duration_min: 8
 episode_url: https://solarmaverick.podbean.com/e/smp-263-grid-stress-pjm-reform-and-the-end-of-easy-capital/
+transcript: '[[Solar Maverick Podcast 2026-02-16 SMP 263 Grid Stress, PJM Reform, and the End of Easy Capital (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-02-16 · [Listen](https://solarmaverick.podbean.com/e/smp-263-grid-stress-pjm-reform-and-the-end-of-easy-capital/)
+[[Solar Maverick Podcast]] · 2026-02-16 · [Listen](https://solarmaverick.podbean.com/e/smp-263-grid-stress-pjm-reform-and-the-end-of-easy-capital/) · [[Solar Maverick Podcast 2026-02-16 SMP 263 Grid Stress, PJM Reform, and the End of Easy Capital (Transcript)|Transcript]]
 
 The League Episode #42 – Show Notes
 

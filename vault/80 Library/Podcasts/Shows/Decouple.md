@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Openly pro-nuclear host; some episodes drift into industrial politics.
 
 - Catalogued episodes: 333
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

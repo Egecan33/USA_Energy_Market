@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -35,7 +35,7 @@ Trade press for deal makers, with investor and adviser guests.
 
 - Catalogued episodes: 146
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

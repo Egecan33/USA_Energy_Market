@@ -5,13 +5,14 @@ show: Build, Repeat. (A Paces Podcast)
 date: '2026-10-07'
 duration_min: 25
 episode_url: https://www.buzzsprout.com/1146566/episodes/19865090-live-from-climate-week-how-redwood-materials-is-turning-old-ev-batteries-into-speed-to-power.mp3
+transcript: '[[Build, Repeat. (A Paces Podcast) 2026-10-07 Live from Climate Week How Redwood Materials Is Turning Old (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Build, Repeat. (A Paces Podcast)]] · 2026-10-07 · [Listen](https://www.buzzsprout.com/1146566/episodes/19865090-live-from-climate-week-how-redwood-materials-is-turning-old-ev-batteries-into-speed-to-power.mp3)
+[[Build, Repeat. (A Paces Podcast)]] · 2026-10-07 · [Listen](https://www.buzzsprout.com/1146566/episodes/19865090-live-from-climate-week-how-redwood-materials-is-turning-old-ev-batteries-into-speed-to-power.mp3) · [[Build, Repeat. (A Paces Podcast) 2026-10-07 Live from Climate Week How Redwood Materials Is Turning Old (Transcript)|Transcript]]
 
 Recorded live at the Paces office during Climate Week NYC, this episode features Claire McConnell, VP of Business Development for Energy Storage at [[Redwood Materials]]. James McWalter talks with Claire about how repurposed EV batteries are becoming one of the fastest paths to power for AI data centers.
 

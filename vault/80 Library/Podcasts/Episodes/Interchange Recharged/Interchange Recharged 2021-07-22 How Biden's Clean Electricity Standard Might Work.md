@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2021-07-22'
 duration_min: 44
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ca5d42af-bdb2-4ceb-9257-56153f1cc2cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2021-07-22 How Biden''s Clean Electricity Standard Might Work (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Interchange Recharged]] · 2021-07-22 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ca5d42af-bdb2-4ceb-9257-56153f1cc2cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2021-07-22 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/ca5d42af-bdb2-4ceb-9257-56153f1cc2cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work (Transcript)|Transcript]]
 
 This week, we’ll take a peek at the news. Last week, president Biden unveiled his administration's plan for a $3.5 trillion infrastructure plan which the democrats hope to pass through reconciliation. While the details are still sparse, we do know that one of the linchpins of the Biden administration's climate strategy -- a national [[Clean Energy Standard|clean electricity standard]] (CES) -- is included in the plan.
 

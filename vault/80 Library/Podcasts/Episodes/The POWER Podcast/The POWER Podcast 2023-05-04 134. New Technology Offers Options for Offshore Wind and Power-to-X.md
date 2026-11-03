@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-05-04'
 duration_min: 30
 episode_url: https://soundcloud.com/user-755104578/134-new-technology-offers-options-for-offshore-wind-and-power-to-x-projects
+transcript: '[[The POWER Podcast 2023-05-04 134. New Technology Offers Options for Offshore Wind and Power-to-X (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2023-05-04 · [Listen](https://soundcloud.com/user-755104578/134-new-technology-offers-options-for-offshore-wind-and-power-to-x-projects)
+[[The POWER Podcast]] · 2023-05-04 · [Listen](https://soundcloud.com/user-755104578/134-new-technology-offers-options-for-offshore-wind-and-power-to-x-projects) · [[The POWER Podcast 2023-05-04 134. New Technology Offers Options for Offshore Wind and Power-to-X (Transcript)|Transcript]]
 
 New technology is regularly being developed and enhanced to improve power delivery and incorporate more renewable energy into systems. ABB Energy Industries is among the companies investing large sums of money in research and development (R&D) programs to make future power systems better. Among its current projects are subsea power distribution and conversion concepts, which could benefit the [[Offshore Wind Power|offshore wind]] industry, and a Power-to-Ammonia pilot project.
 “We have a lot of experience—over 20 years—with this subsea equipment,” Asmund Maland, head of subsea and offshore power at ABB Energy Industries, said as a guest on The POWER Podcast. “Our intention is to put on the seabed what we call the ‘services substation and collector systems,’” he explained. Maland said the subsea equipment could replace or act as an alternative to a floating substation, which he expects will be more needed as the offshore wind industry moves to deeper waters.

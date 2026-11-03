@@ -5,13 +5,14 @@ show: Energy Evolution
 date: '2024-11-08'
 duration_min: 24
 episode_url: https://traffic.libsyn.com/batterymetals/CI-ET-3779355_-_Energy_Evolution_X-Energy_-_v1_2.mp3
+transcript: '[[Energy Evolution 2024-11-08 X-energy CEO talks small nuclear reactors, partnership with Amazon (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Evolution]] · 2024-11-08 · [Listen](https://traffic.libsyn.com/batterymetals/CI-ET-3779355_-_Energy_Evolution_X-Energy_-_v1_2.mp3)
+[[Energy Evolution]] · 2024-11-08 · [Listen](https://traffic.libsyn.com/batterymetals/CI-ET-3779355_-_Energy_Evolution_X-Energy_-_v1_2.mp3) · [[Energy Evolution 2024-11-08 X-energy CEO talks small nuclear reactors, partnership with Amazon (Transcript)|Transcript]]
 
 In this episode of the [[S&P Global Commodity Insights]] Energy Evolution podcast, host Taylor Kuykendall interviews J. Clay Sell, the CEO of [[X-energy]], a company focused on advanced small modular nuclear reactors (SMRs).
 

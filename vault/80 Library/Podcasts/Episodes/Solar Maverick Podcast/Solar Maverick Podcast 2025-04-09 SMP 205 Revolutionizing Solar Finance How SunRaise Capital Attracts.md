@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-04-09'
 duration_min: 61
 episode_url: https://solarmaverick.podbean.com/e/smp-205-revolutionizing-solar-finance-how-sunraise-capital-attracts-investors-to-residential-solar-projects/
+transcript: '[[Solar Maverick Podcast 2025-04-09 SMP 205 Revolutionizing Solar Finance How SunRaise Capital Attracts (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-04-09 · [Listen](https://solarmaverick.podbean.com/e/smp-205-revolutionizing-solar-finance-how-sunraise-capital-attracts-investors-to-residential-solar-projects/)
+[[Solar Maverick Podcast]] · 2025-04-09 · [Listen](https://solarmaverick.podbean.com/e/smp-205-revolutionizing-solar-finance-how-sunraise-capital-attracts-investors-to-residential-solar-projects/) · [[Solar Maverick Podcast 2025-04-09 SMP 205 Revolutionizing Solar Finance How SunRaise Capital Attracts (Transcript)|Transcript]]
 
 Episode Summary:
 

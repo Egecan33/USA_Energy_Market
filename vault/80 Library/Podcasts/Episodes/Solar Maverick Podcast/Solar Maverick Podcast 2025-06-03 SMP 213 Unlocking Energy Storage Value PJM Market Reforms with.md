@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-06-03'
 duration_min: 16
 episode_url: https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/
+transcript: '[[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-06-03 · [Listen](https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/)
+[[Solar Maverick Podcast]] · 2025-06-03 · [Listen](https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/) · [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)|Transcript]]
 
 Unlocking Energy Storage Value: [[PJM Interconnection|PJM]] Market Reforms with [[The Brattle Group|Brattle Group]]’s Serena Patel
 

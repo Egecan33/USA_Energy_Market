@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Former [[Goldman Sachs]] oil analyst with a capital-discipline, supply-focused v
 
 - Catalogued episodes: 124
 - Episode notes: 21
-- Transcripts: 19
+- Transcripts: 21
 - Mined episodes: 3
 
 ## Episodes

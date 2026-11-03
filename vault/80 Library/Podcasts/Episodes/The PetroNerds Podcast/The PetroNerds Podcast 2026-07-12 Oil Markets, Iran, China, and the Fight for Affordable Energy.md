@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2026-07-12'
 duration_min: 58
 episode_url: https://petronerds.com/oil-markets-iran-china-and-the-fight-for-affordable-energy/
+transcript: '[[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2026-07-12 · [Listen](https://petronerds.com/oil-markets-iran-china-and-the-fight-for-affordable-energy/)
+[[The PetroNerds Podcast]] · 2026-07-12 · [Listen](https://petronerds.com/oil-markets-iran-china-and-the-fight-for-affordable-energy/) · [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)|Transcript]]
 
 https://www.youtube.com/watch?v=Q2f7C_7ZyG0
 

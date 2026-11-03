@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2023-02-16'
 duration_min: 45
 episode_url: https://traffic.megaphone.fm/PSMI1701698820.mp3?updated=1676643556
+transcript: '[[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2023-02-16 · [Listen](https://traffic.megaphone.fm/PSMI1701698820.mp3?updated=1676643556)
+[[Catalyst with Shayle Kann]] · 2023-02-16 · [Listen](https://traffic.megaphone.fm/PSMI1701698820.mp3?updated=1676643556) · [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)|Transcript]]
 
 Recent announcements in the world of nuclear power might make you think that new nuclear technologies are close to deployment in North America. But look closely and you’ll find that progress is actually painfully slow, weighed down by regulatory challenges.
 

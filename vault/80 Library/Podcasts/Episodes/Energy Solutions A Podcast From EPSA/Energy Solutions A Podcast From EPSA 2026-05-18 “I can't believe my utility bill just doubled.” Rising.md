@@ -5,13 +5,14 @@ show: 'Energy Solutions: A Podcast From EPSA'
 date: '2026-05-18'
 duration_min: 44
 episode_url: https://www.buzzsprout.com/1731509/episodes/19184911-i-can-t-believe-my-utility-bill-just-doubled-rising-demand-rising-electric-bills-and-the-case-for-competition.mp3
+transcript: '[[Energy Solutions A Podcast From EPSA 2026-05-18 “I can''t believe my utility bill just doubled.” Rising (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Solutions A Podcast From EPSA]] · 2026-05-18 · [Listen](https://www.buzzsprout.com/1731509/episodes/19184911-i-can-t-believe-my-utility-bill-just-doubled-rising-demand-rising-electric-bills-and-the-case-for-competition.mp3)
+[[Energy Solutions A Podcast From EPSA]] · 2026-05-18 · [Listen](https://www.buzzsprout.com/1731509/episodes/19184911-i-can-t-believe-my-utility-bill-just-doubled-rising-demand-rising-electric-bills-and-the-case-for-competition.mp3) · [[Energy Solutions A Podcast From EPSA 2026-05-18 “I can't believe my utility bill just doubled.” Rising (Transcript)|Transcript]]
 
 As electricity demand grows and states debate how to pay for new infrastructure, questions around affordability, [[Retail Choice|customer choice]], and financial risk are becoming central to the future of the power sector.
 

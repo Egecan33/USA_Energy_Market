@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -39,7 +39,7 @@ Trade group for competitive power suppliers, so it argues for markets that pay t
 
 - Catalogued episodes: 78
 - Episode notes: 7
-- Transcripts: 1
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes

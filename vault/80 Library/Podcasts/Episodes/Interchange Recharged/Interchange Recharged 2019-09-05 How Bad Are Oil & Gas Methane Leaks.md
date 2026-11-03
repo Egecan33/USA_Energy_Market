@@ -5,13 +5,14 @@ show: Interchange Recharged
 date: '2019-09-05'
 duration_min: 37
 episode_url: https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/af7dfaa7-afc5-401e-81e3-e566c0072a13.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b
+transcript: '[[Interchange Recharged 2019-09-05 How Bad Are Oil & Gas Methane Leaks (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Interchange Recharged]] · 2019-09-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/af7dfaa7-afc5-401e-81e3-e566c0072a13.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b)
+[[Interchange Recharged]] · 2019-09-05 · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/af7dfaa7-afc5-401e-81e3-e566c0072a13.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2019-09-05 How Bad Are Oil & Gas Methane Leaks (Transcript)|Transcript]]
 
 This week: how much methane are U.S. oil & natural gas drillers emitting? The data is accumulating — and it’s not looking good.
 

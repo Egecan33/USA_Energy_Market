@@ -5,13 +5,14 @@ show: Back On The Grid
 date: '2024-10-09'
 duration_min: 17
 episode_url: https://podcasters.spotify.com/pod/show/backonthegrid/episodes/Power-Plant-Retirements-and-Demand-Response-e2pekdn
+transcript: '[[Back On The Grid 2024-10-09 Power Plant Retirements and Demand Response (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Back On The Grid]] · 2024-10-09 · [Listen](https://podcasters.spotify.com/pod/show/backonthegrid/episodes/Power-Plant-Retirements-and-Demand-Response-e2pekdn)
+[[Back On The Grid]] · 2024-10-09 · [Listen](https://podcasters.spotify.com/pod/show/backonthegrid/episodes/Power-Plant-Retirements-and-Demand-Response-e2pekdn) · [[Back On The Grid 2024-10-09 Power Plant Retirements and Demand Response (Transcript)|Transcript]]
 
 Should power plants be allowed to retire whenever they want? And what the heck is [[Demand Response|demand response]]--wholesale, retail, or something else?
 

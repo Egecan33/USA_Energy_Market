@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-04-28'
 duration_min: 31
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=r02yvrja6q
+transcript: '[[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain''s BESS Opportunity - Modo Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2026-04-28 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=r02yvrja6q)
+[[Transmission]] · 2026-04-28 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=r02yvrja6q) · [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy (Transcript)|Transcript]]
 
 Spain has approximately 42GW of utility-scale solar and 50GW when rooftop is included, yet less than 100MW of grid-connected [[Battery Energy Storage System|battery storage]]. In February, solar capture rates hit €1.30 per megawatt hour, a fraction of the €30–35/MWh needed for a solar project to break even. So why hasn't battery storage followed the solar boom and could it be the key to rescuing solar revenues?
 

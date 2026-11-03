@@ -5,13 +5,14 @@ show: Occam Edge
 date: '2026-08-10'
 duration_min: 23
 episode_url: https://www.buzzsprout.com/2633191/episodes/19627495-fervo-after-the-fervor-is-this-geothermal-s-fracking-boom.mp3
+transcript: '[[Occam Edge 2026-08-10 Fervo After the Fervor Is This Geothermal''s Fracking Boom (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Occam Edge]] · 2026-08-10 · [Listen](https://www.buzzsprout.com/2633191/episodes/19627495-fervo-after-the-fervor-is-this-geothermal-s-fracking-boom.mp3)
+[[Occam Edge]] · 2026-08-10 · [Listen](https://www.buzzsprout.com/2633191/episodes/19627495-fervo-after-the-fervor-is-this-geothermal-s-fracking-boom.mp3) · [[Occam Edge 2026-08-10 Fervo After the Fervor Is This Geothermal's Fracking Boom (Transcript)|Transcript]]
 
 Geothermal Energy Borrows the [[Hydraulic Fracturing|Fracking]] Playbook
 

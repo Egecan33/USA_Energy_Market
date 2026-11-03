@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-01-06'
 duration_min: 35
 episode_url: https://solarmaverick.podbean.com/e/smp-257-why-the-next-five-years-belong-to-energy-storage/
+transcript: '[[Solar Maverick Podcast 2026-01-06 SMP 257 Why the Next Five Years Belong to Energy Storage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-01-06 · [Listen](https://solarmaverick.podbean.com/e/smp-257-why-the-next-five-years-belong-to-energy-storage/)
+[[Solar Maverick Podcast]] · 2026-01-06 · [Listen](https://solarmaverick.podbean.com/e/smp-257-why-the-next-five-years-belong-to-energy-storage/) · [[Solar Maverick Podcast 2026-01-06 SMP 257 Why the Next Five Years Belong to Energy Storage (Transcript)|Transcript]]
 
 Episode Notes
 

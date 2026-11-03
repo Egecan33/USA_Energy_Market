@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-03-30'
 duration_min: 18
 episode_url: https://soundcloud.com/user-755104578/131-offshore-wind-and-green-hydrogen-offer-great-opportunities-for-gulf-coast-states
+transcript: '[[The POWER Podcast 2023-03-30 131. Offshore Wind and Green Hydrogen Offer Great Opportunities for Gulf (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2023-03-30 · [Listen](https://soundcloud.com/user-755104578/131-offshore-wind-and-green-hydrogen-offer-great-opportunities-for-gulf-coast-states)
+[[The POWER Podcast]] · 2023-03-30 · [Listen](https://soundcloud.com/user-755104578/131-offshore-wind-and-green-hydrogen-offer-great-opportunities-for-gulf-coast-states) · [[The POWER Podcast 2023-03-30 131. Offshore Wind and Green Hydrogen Offer Great Opportunities for Gulf (Transcript)|Transcript]]
 
 The U.S. [[US Gulf Coast|Gulf Coast]] offers some of the greatest potential for renewable energy development in the country. According to a [[National Laboratory of the Rockies|National Renewable Energy Laboratory]] (NREL) study, Florida, Texas, and Louisiana rank second, third, and fourth, respectively, in net technical energy resource potential for [[Offshore Wind Power|offshore wind]]. The large energy resource in these three southern states is attributed to a large quantity of ocean area that [[EnCompass|encompass]] relatively long coastlines and wide continental shelves.
 Greater New Orleans Inc. (GNO) is the regional economic development nonprofit organization serving the 10-parish region of Southeast Louisiana that includes Jefferson, Orleans, [[Plaquemines LNG|Plaquemines]], St. Bernard, St. Charles, St. James, St. John the Baptist, St. Tammany, Tangipahoa, and Washington parishes. GNO is keenly focused on developing a thriving offshore wind industry in its region. Among the initiatives it oversees is the GNOwind Alliance, which is comprised of more than 180 organizations that GNO says “provide the expertise to grow the region and state as an energy leader.”

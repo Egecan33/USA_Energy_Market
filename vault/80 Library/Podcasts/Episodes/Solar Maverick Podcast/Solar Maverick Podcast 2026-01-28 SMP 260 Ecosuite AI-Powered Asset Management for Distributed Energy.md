@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-01-28'
 duration_min: 51
 episode_url: https://solarmaverick.podbean.com/e/smp-260-ecosuite-ai-powered-asset-management-for-distributed-energy/
+transcript: '[[Solar Maverick Podcast 2026-01-28 SMP 260 Ecosuite AI-Powered Asset Management for Distributed Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-01-28 · [Listen](https://solarmaverick.podbean.com/e/smp-260-ecosuite-ai-powered-asset-management-for-distributed-energy/)
+[[Solar Maverick Podcast]] · 2026-01-28 · [Listen](https://solarmaverick.podbean.com/e/smp-260-ecosuite-ai-powered-asset-management-for-distributed-energy/) · [[Solar Maverick Podcast 2026-01-28 SMP 260 Ecosuite AI-Powered Asset Management for Distributed Energy (Transcript)|Transcript]]
 
 In this episode of the Solar Maverick Podcast, host Benoy Thanjan sits down with Joel Santisteban, Co-Founder & CEO of Ecosuite, to explore how AI, edge computing, and interoperable infrastructure are transforming the way solar and storage assets are managed.
 

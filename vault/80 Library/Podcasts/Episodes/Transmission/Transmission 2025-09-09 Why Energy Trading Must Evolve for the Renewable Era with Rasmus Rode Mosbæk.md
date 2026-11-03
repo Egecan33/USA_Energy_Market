@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-09-09'
 duration_min: 34
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=5hi8skb2mv
+transcript: '[[Transmission 2025-09-09 Why Energy Trading Must Evolve for the Renewable Era with Rasmus Rode Mosbæk (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-09-09 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=5hi8skb2mv)
+[[Transmission]] · 2025-09-09 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=5hi8skb2mv) · [[Transmission 2025-09-09 Why Energy Trading Must Evolve for the Renewable Era with Rasmus Rode Mosbæk (Transcript)|Transcript]]
 
 Want the latest news, analysis, and price indices from power markets around the globe - delivered to your inbox, every week?
 

@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2023-02-18'
 duration_min: 25
 episode_url: https://arjunmurti.substack.com/p/super-spiked-videopods-ep21-respect
+transcript: '[[Super-Spiked Podcast 2023-02-18 Super-Spiked Videopods (EP21) Respect Your Elders Lessons from King (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Super-Spiked Podcast]] · 2023-02-18 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep21-respect)
+[[Super-Spiked Podcast]] · 2023-02-18 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep21-respect) · [[Super-Spiked Podcast 2023-02-18 Super-Spiked Videopods (EP21) Respect Your Elders Lessons from King (Transcript)|Transcript]]
 
 WATCH the video on YouTube by clicking the RED button above.
 

@@ -14,7 +14,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -39,7 +39,7 @@ Former US energy official on a policy podcast network; leans toward climate poli
 
 - Catalogued episodes: 36
 - Episode notes: 3
-- Transcripts: 1
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes

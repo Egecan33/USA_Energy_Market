@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-06-04'
 duration_min: 56
 episode_url: https://solarmaverick.podbean.com/e/how-battery-storage-is-powering-the-future-of-the-grid-with-russell-laplante-cfo-of-convergent-energy-and-power/
+transcript: '[[Solar Maverick Podcast 2026-06-04 SMP 285 How Battery Storage Is Powering the Future of the Grid with (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-06-04 · [Listen](https://solarmaverick.podbean.com/e/how-battery-storage-is-powering-the-future-of-the-grid-with-russell-laplante-cfo-of-convergent-energy-and-power/)
+[[Solar Maverick Podcast]] · 2026-06-04 · [Listen](https://solarmaverick.podbean.com/e/how-battery-storage-is-powering-the-future-of-the-grid-with-russell-laplante-cfo-of-convergent-energy-and-power/) · [[Solar Maverick Podcast 2026-06-04 SMP 285 How Battery Storage Is Powering the Future of the Grid with (Transcript)|Transcript]]
 
 In this episode of the Solar Maverick Podcast, Benoy Thanjan speaks with Russell Laplante, Chief Financial Officer of Convergent Energy and Power, one of the leading [[Battery Energy Storage System|battery storage]] developers and operators in the United States.
 

@@ -5,13 +5,14 @@ show: SemiAnalysis Weekly
 date: '2026-03-05'
 duration_min: 51
 episode_url: https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--004---The-Impact-of-AI-Datacenters-On-Consumer-Power-Costs-Datacenter--Energy--Jeremie-Eliahou-Ontiveros--Jordan-Nanos--Doug-OLaughlin-e3g0cpn
+transcript: '[[SemiAnalysis Weekly 2026-03-05 Ep. 004 - The Impact of AI Datacenters On Consumer Power Costs (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SemiAnalysis Weekly]] · 2026-03-05 · [Listen](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--004---The-Impact-of-AI-Datacenters-On-Consumer-Power-Costs-Datacenter--Energy--Jeremie-Eliahou-Ontiveros--Jordan-Nanos--Doug-OLaughlin-e3g0cpn)
+[[SemiAnalysis Weekly]] · 2026-03-05 · [Listen](https://podcasters.spotify.com/pod/show/jordan-nanos/episodes/Ep--004---The-Impact-of-AI-Datacenters-On-Consumer-Power-Costs-Datacenter--Energy--Jeremie-Eliahou-Ontiveros--Jordan-Nanos--Doug-OLaughlin-e3g0cpn) · [[SemiAnalysis Weekly 2026-03-05 Ep. 004 - The Impact of AI Datacenters On Consumer Power Costs (Transcript)|Transcript]]
 
 Join Jordan Nanos, Doug O’Laughlin, and special guest Jeremie Eliahou Ontiveros for an in-depth analysis of the intersection between AI infrastructure and energy markets. Jeremie, Head of [[Data Center|Datacenter]] & Energy Infrastructure Research, shares expert insights on how AI data centers are reshaping electricity pricing, market dynamics, and the regulatory challenges facing the grid today.
 

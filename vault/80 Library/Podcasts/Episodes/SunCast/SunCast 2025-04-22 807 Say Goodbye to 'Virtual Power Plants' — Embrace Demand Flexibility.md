@@ -5,13 +5,14 @@ show: SunCast
 date: '2025-04-22'
 duration_min: 31
 episode_url: https://resourcelabs.co/suncast-episodes/807-say-goodbye-to-virtual-power-plants-embrace-demand-flexibility
+transcript: '[[SunCast 2025-04-22 807 Say Goodbye to ''Virtual Power Plants'' — Embrace Demand Flexibility (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2025-04-22 · [Listen](https://resourcelabs.co/suncast-episodes/807-say-goodbye-to-virtual-power-plants-embrace-demand-flexibility)
+[[SunCast]] · 2025-04-22 · [Listen](https://resourcelabs.co/suncast-episodes/807-say-goodbye-to-virtual-power-plants-embrace-demand-flexibility) · [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)|Transcript]]
 
 “[[Virtual Power Plant|Virtual power plant]]” might be trending—but [[Eversource Energy|Eversource]]’s Tilak Subrahmanian says it misses the mark.
 

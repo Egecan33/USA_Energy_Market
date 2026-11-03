@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -38,7 +38,7 @@ Run by a clean energy investor.
 
 - Catalogued episodes: 144
 - Episode notes: 2
-- Transcripts: 1
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

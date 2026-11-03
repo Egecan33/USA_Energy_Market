@@ -5,13 +5,14 @@ show: Factor This
 date: '2025-09-08'
 duration_min: 27
 episode_url: https://www.buzzsprout.com/1977342/episodes/17795478-california-utility-reflects-on-learnings-from-the-largest-virtual-power-plant-test-in-us-history.mp3
+transcript: '[[Factor This 2025-09-08 California utility reflects on learnings from the largest virtual power plant (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Factor This]] · 2025-09-08 · [Listen](https://www.buzzsprout.com/1977342/episodes/17795478-california-utility-reflects-on-learnings-from-the-largest-virtual-power-plant-test-in-us-history.mp3)
+[[Factor This]] · 2025-09-08 · [Listen](https://www.buzzsprout.com/1977342/episodes/17795478-california-utility-reflects-on-learnings-from-the-largest-virtual-power-plant-test-in-us-history.mp3) · [[Factor This 2025-09-08 California utility reflects on learnings from the largest virtual power plant (Transcript)|Transcript]]
 
 Tell us what you think of the show!
 

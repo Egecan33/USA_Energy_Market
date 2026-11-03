@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2024-02-12'
 duration_min: 9
 episode_url: https://politico-energy.simplecast.com/episodes/ferc-drama-at-the-top-threatens-bidens-energy-agenda-R5AoCdto
+transcript: '[[POLITICO Energy 2024-02-12 What a shakeup at FERC means for Biden’s clean energy goals (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[POLITICO Energy]] · 2024-02-12 · [Listen](https://politico-energy.simplecast.com/episodes/ferc-drama-at-the-top-threatens-bidens-energy-agenda-R5AoCdto)
+[[POLITICO Energy]] · 2024-02-12 · [Listen](https://politico-energy.simplecast.com/episodes/ferc-drama-at-the-top-threatens-bidens-energy-agenda-R5AoCdto) · [[POLITICO Energy 2024-02-12 What a shakeup at FERC means for Biden’s clean energy goals (Transcript)|Transcript]]
 
 The [[Federal Energy Regulatory Commission]] is poised to lose its biggest climate advocate this year, which could potentially derail President Joe Biden’s clean energy agenda. POLITICO’s Catherine Morehouse breaks down the personnel announcements at FERC and the impact on the White House. Plus, General Electric plans to scrap plans for a massive new [[Offshore Wind Power|offshore wind]] turbine, dealing a setback to a trio of New York projects.
 

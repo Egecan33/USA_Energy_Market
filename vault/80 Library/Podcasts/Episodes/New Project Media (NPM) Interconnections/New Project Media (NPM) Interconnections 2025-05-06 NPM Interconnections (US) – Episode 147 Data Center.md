@@ -5,13 +5,14 @@ show: New Project Media (NPM) Interconnections
 date: '2025-05-06'
 duration_min: 66
 episode_url: https://www.buzzsprout.com/1720229/episodes/17109675-npm-interconnections-us-episode-147-data-center-developers-speed-to-power-panel.mp3
+transcript: '[[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[New Project Media (NPM) Interconnections]] · 2025-05-06 · [Listen](https://www.buzzsprout.com/1720229/episodes/17109675-npm-interconnections-us-episode-147-data-center-developers-speed-to-power-panel.mp3)
+[[New Project Media (NPM) Interconnections]] · 2025-05-06 · [Listen](https://www.buzzsprout.com/1720229/episodes/17109675-npm-interconnections-us-episode-147-data-center-developers-speed-to-power-panel.mp3) · [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)|Transcript]]
 
 This episode of the NPM Podcast is the full panel discussion titled “Data Centers: Powering the Next Generation of Renewable Demand” held at NPM’s recent US Development & Finance Forum 2025 in NYC.
 

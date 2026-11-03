@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2024-11-21'
 duration_min: 37
 episode_url: https://solarmaverick.podbean.com/e/smp-183-viridi-the-world-s-first-failsafe-lithium-ion-battery-energy-storage-system/
+transcript: '[[Solar Maverick Podcast 2024-11-21 SMP 183 Viridi The World’s First Fail-Safe Lithium-Ion Battery Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2024-11-21 · [Listen](https://solarmaverick.podbean.com/e/smp-183-viridi-the-world-s-first-failsafe-lithium-ion-battery-energy-storage-system/)
+[[Solar Maverick Podcast]] · 2024-11-21 · [Listen](https://solarmaverick.podbean.com/e/smp-183-viridi-the-world-s-first-failsafe-lithium-ion-battery-energy-storage-system/) · [[Solar Maverick Podcast 2024-11-21 SMP 183 Viridi The World’s First Fail-Safe Lithium-Ion Battery Energy (Transcript)|Transcript]]
 
 In this episode of the Solar Maverick Podcast, Benoy interviews John Williams, CEO of Virdi.  Virdi designs and builds fail-safe battery energy storage systems with on-demand, affordable power for many different uses.  John speaks about their innovative fail-safe battery technology, the opportunity for energy storage, and his entrepreneurial advice.  Virdi is revolutionizing the way energy is used and stored with commercial-scale lithium-ion-based energy storage systems certified for installation in occupied spaces.
 

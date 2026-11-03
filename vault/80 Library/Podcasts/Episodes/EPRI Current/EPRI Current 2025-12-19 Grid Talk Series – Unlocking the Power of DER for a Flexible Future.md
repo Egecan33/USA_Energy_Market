@@ -5,13 +5,14 @@ show: EPRI Current
 date: '2025-12-19'
 duration_min: 39
 episode_url: https://epricurrent.podbean.com/e/grid-talk-series-%e2%80%93-unlocking-the-power-of-der-for-a-flexible-future/
+transcript: '[[EPRI Current 2025-12-19 Grid Talk Series – Unlocking the Power of DER for a Flexible Future (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[EPRI Current]] · 2025-12-19 · [Listen](https://epricurrent.podbean.com/e/grid-talk-series-%e2%80%93-unlocking-the-power-of-der-for-a-flexible-future/)
+[[EPRI Current]] · 2025-12-19 · [Listen](https://epricurrent.podbean.com/e/grid-talk-series-%e2%80%93-unlocking-the-power-of-der-for-a-flexible-future/) · [[EPRI Current 2025-12-19 Grid Talk Series – Unlocking the Power of DER for a Flexible Future (Transcript)|Transcript]]
 
 In this second episode of the GridTalk Series on the [[Electric Power Research Institute|EPRI]] Current, host Marty Rosenberg speaks with Audrey Zibelman – former Chair of the New York [[Public Utility Commission|Public Service Commission]] and CEO of the Australian Energy Market Operator – about lessons from New York’s Reforming the Energy Vision (REV) initiative and what it may take to scale distributed energy resources ([[Distributed Energy Resource|DER]]).
 

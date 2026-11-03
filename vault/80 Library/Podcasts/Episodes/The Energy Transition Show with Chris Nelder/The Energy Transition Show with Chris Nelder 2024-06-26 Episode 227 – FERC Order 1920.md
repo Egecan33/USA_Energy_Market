@@ -5,13 +5,14 @@ show: The Energy Transition Show with Chris Nelder
 date: '2024-06-26'
 duration_min: 32
 episode_url: https://xenetwork.org/ets/episodes/episode-227-ferc-order-1920/
+transcript: '[[The Energy Transition Show with Chris Nelder 2024-06-26 Episode 227 – FERC Order 1920 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Energy Transition Show with Chris Nelder]] · 2024-06-26 · [Listen](https://xenetwork.org/ets/episodes/episode-227-ferc-order-1920/)
+[[The Energy Transition Show with Chris Nelder]] · 2024-06-26 · [Listen](https://xenetwork.org/ets/episodes/episode-227-ferc-order-1920/) · [[The Energy Transition Show with Chris Nelder 2024-06-26 Episode 227 – FERC Order 1920 (Transcript)|Transcript]]
 
 The United States faces significant challenges in deploying enough transmission capacity and interconnections to support a modernized grid. Approximately 2.5 TW of new clean wind, solar, and storage capacity is currently on hold — twice the country’s current generating capacity of 1.28 TW. These projects are just awaiting transmission interconnections. Building the necessary infrastructure and securing these interconnections would revolutionize the U.S. power grid, likely eliminating all fossil-fuel (and eventually nuclear) generation.
 

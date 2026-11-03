@@ -5,13 +5,14 @@ show: The Data Center Frontier Show
 date: '2026-03-03'
 duration_min: 58
 episode_url: https://thedatacenterfrontiershow.podbean.com/e/powering-ai-when-the-grid-can-t-the-new-behind-the-meter-playbook/
+transcript: '[[The Data Center Frontier Show 2026-03-03 Powering AI When the Grid Can’t The New Behind-the-Meter (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Data Center Frontier Show]] · 2026-03-03 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/powering-ai-when-the-grid-can-t-the-new-behind-the-meter-playbook/)
+[[The Data Center Frontier Show]] · 2026-03-03 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/powering-ai-when-the-grid-can-t-the-new-behind-the-meter-playbook/) · [[The Data Center Frontier Show 2026-03-03 Powering AI When the Grid Can’t The New Behind-the-Meter (Transcript)|Transcript]]
 
 The AI infrastructure boom is rapidly reshaping how the [[Data Center|data center]] industry thinks about power. What was once a relatively straightforward utility procurement exercise is evolving into a complex strategy spanning [[Behind-the-Meter Generation|onsite generation]], fuel logistics, financing, and system architecture.
 

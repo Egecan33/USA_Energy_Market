@@ -5,13 +5,14 @@ show: EPRI Current
 date: '2025-03-19'
 duration_min: 22
 episode_url: https://epricurrent.podbean.com/e/48-battery-energy-storage-safety-from-cells-to-systems/
+transcript: '[[EPRI Current 2025-03-19 48. Battery Energy Storage Safety From Cells to Systems (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[EPRI Current]] · 2025-03-19 · [Listen](https://epricurrent.podbean.com/e/48-battery-energy-storage-safety-from-cells-to-systems/)
+[[EPRI Current]] · 2025-03-19 · [Listen](https://epricurrent.podbean.com/e/48-battery-energy-storage-safety-from-cells-to-systems/) · [[EPRI Current 2025-03-19 48. Battery Energy Storage Safety From Cells to Systems (Transcript)|Transcript]]
 
 Join [[Electric Power Research Institute|EPRI]] experts Stephanie Shaw and Lakshmi Srinivasan of EPRI’s Energy Storage research area, and [[Southern Company]]’s Kieran Claffey to learn how research, risk assessment and analysis continues to improve the safety of [[Battery Energy Storage System|battery storage]] technology and operations. As battery storage energy grows across the globe, with the vast majority of deployments being lithium ion, what have we learned about the safety of battery storage as both a source and as part of a larger electric system?
 

@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -35,7 +35,7 @@ Trade journal writing for the industry it covers.
 
 - Catalogued episodes: 63
 - Episode notes: 6
-- Transcripts: 3
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes

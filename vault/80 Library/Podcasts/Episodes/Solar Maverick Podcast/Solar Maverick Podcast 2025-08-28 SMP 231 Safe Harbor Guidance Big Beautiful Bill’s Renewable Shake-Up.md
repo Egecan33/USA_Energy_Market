@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-08-28'
 duration_min: 48
 episode_url: https://solarmaverick.podbean.com/e/smp-231-safe-harbor-guidance-big-beautiful-bill-s-renewable-shake-up/
+transcript: '[[Solar Maverick Podcast 2025-08-28 SMP 231 Safe Harbor Guidance Big Beautiful Bill’s Renewable Shake-Up (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-08-28 · [Listen](https://solarmaverick.podbean.com/e/smp-231-safe-harbor-guidance-big-beautiful-bill-s-renewable-shake-up/)
+[[Solar Maverick Podcast]] · 2025-08-28 · [Listen](https://solarmaverick.podbean.com/e/smp-231-safe-harbor-guidance-big-beautiful-bill-s-renewable-shake-up/) · [[Solar Maverick Podcast 2025-08-28 SMP 231 Safe Harbor Guidance Big Beautiful Bill’s Renewable Shake-Up (Transcript)|Transcript]]
 
 Episode Summary:
 

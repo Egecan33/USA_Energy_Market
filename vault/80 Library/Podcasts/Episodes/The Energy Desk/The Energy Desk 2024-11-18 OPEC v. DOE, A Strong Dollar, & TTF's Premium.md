@@ -5,13 +5,14 @@ show: The Energy Desk
 date: '2024-11-18'
 duration_min: 47
 episode_url: https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/OPEC-v--DOE--A-Strong-Dollar---TTFs-Premium-e2r43t7
+transcript: '[[The Energy Desk 2024-11-18 OPEC v. DOE, A Strong Dollar, & TTF''s Premium (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Energy Desk]] · 2024-11-18 · [Listen](https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/OPEC-v--DOE--A-Strong-Dollar---TTFs-Premium-e2r43t7)
+[[The Energy Desk]] · 2024-11-18 · [Listen](https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/OPEC-v--DOE--A-Strong-Dollar---TTFs-Premium-e2r43t7) · [[The Energy Desk 2024-11-18 OPEC v. DOE, A Strong Dollar, & TTF's Premium (Transcript)|Transcript]]
 
 Find the research behind the episode in the show notes here.
 

@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2025-11-07'
 duration_min: 97
 episode_url: https://petronerds.com/oil-prices-china-and-the-economy/
+transcript: '[[The PetroNerds Podcast 2025-11-07 Oil Prices, China, and the Economy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2025-11-07 · [Listen](https://petronerds.com/oil-prices-china-and-the-economy/)
+[[The PetroNerds Podcast]] · 2025-11-07 · [Listen](https://petronerds.com/oil-prices-china-and-the-economy/) · [[The PetroNerds Podcast 2025-11-07 Oil Prices, China, and the Economy (Transcript)|Transcript]]
 
 Recorded November 4th, 2025 and September 17th, 2025
 

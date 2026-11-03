@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-08-15'
 duration_min: 56
 episode_url: https://solarmaverick.podbean.com/e/smp-228-after-the-big-beautiful-bill-what-s-next-for-us-residential-solar/
+transcript: '[[Solar Maverick Podcast 2025-08-15 SMP 228 After the Big Beautiful Bill What’s Next for US Residential (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-08-15 · [Listen](https://solarmaverick.podbean.com/e/smp-228-after-the-big-beautiful-bill-what-s-next-for-us-residential-solar/)
+[[Solar Maverick Podcast]] · 2025-08-15 · [Listen](https://solarmaverick.podbean.com/e/smp-228-after-the-big-beautiful-bill-what-s-next-for-us-residential-solar/) · [[Solar Maverick Podcast 2025-08-15 SMP 228 After the Big Beautiful Bill What’s Next for US Residential (Transcript)|Transcript]]
 
 Episode Summary:
 

@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2019-02-28'
 duration_min: 20
 episode_url: https://soundcloud.com/user-755104578/ferc-and-cybersecurity-its-complicated-carol-holahan
+transcript: '[[The POWER Podcast 2019-02-28 25. FERC and Cybersecurity It''s Complicated - Carol Holahan (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2019-02-28 · [Listen](https://soundcloud.com/user-755104578/ferc-and-cybersecurity-its-complicated-carol-holahan)
+[[The POWER Podcast]] · 2019-02-28 · [Listen](https://soundcloud.com/user-755104578/ferc-and-cybersecurity-its-complicated-carol-holahan) · [[The POWER Podcast 2019-02-28 25. FERC and Cybersecurity It's Complicated - Carol Holahan (Transcript)|Transcript]]
 
 Carol Holahan, counsel in Foley Hoag’s Energy & Cleantech practice, was a guest on The POWER Podcast. Holahan advises large regional generators and other participants in the wholesale and retail competitive electricity markets on policy initiatives, changing environmental regulations, decommissioning and sale of plants, and matters pending before the [[Federal Energy Regulatory Commission]] (FERC).
 During her interview, Holahan explained some of the differences between natural gas pipeline and [[Bulk Power System|bulk power system]] cybersecurity requirements. Currently, the Transportation Security Administration ([[Transmission Security Agreement|TSA]]) is responsible for oversight of the gas pipeline system. Holahan said the U.S. system comprises a 2.7 million-mile network. Yet, according to a letter written by two FERC commissioners last year, TSA has only six employees dedicated to pipeline oversight. Furthermore, TSA has no mandatory compliance or reporting requirements, and relies on companies basically self-reporting, especially with respect to cybersecurity events.

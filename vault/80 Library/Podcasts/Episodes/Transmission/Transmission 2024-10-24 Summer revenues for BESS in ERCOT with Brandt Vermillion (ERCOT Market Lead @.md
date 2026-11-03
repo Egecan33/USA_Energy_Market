@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-10-24'
 duration_min: 18
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ppxuoka8qx
+transcript: '[[Transmission 2024-10-24 Summer revenues for BESS in ERCOT with Brandt Vermillion (ERCOT Market Lead @ (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-10-24 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ppxuoka8qx)
+[[Transmission]] · 2024-10-24 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ppxuoka8qx) · [[Transmission 2024-10-24 Summer revenues for BESS in ERCOT with Brandt Vermillion (ERCOT Market Lead @ (Transcript)|Transcript]]
 
 Battery revenues in [[Electric Reliability Council of Texas|ERCOT]] in June 2024 were 85% lower than June 2023, with average earnings of $45/kW (annualized), compared with when batteries earned a massive $309/kW/year in 2023.
 

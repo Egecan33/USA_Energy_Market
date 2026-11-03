@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-07-15'
 duration_min: 32
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=je6l06x38d
+transcript: '[[Transmission 2025-07-15 Why Upgrading Pumped Hydro Is Key to Grid Flexibility with Delphine (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-07-15 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=je6l06x38d)
+[[Transmission]] · 2025-07-15 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=je6l06x38d) · [[Transmission 2025-07-15 Why Upgrading Pumped Hydro Is Key to Grid Flexibility with Delphine (Transcript)|Transcript]]
 
 As the UK accelerates its transition to a net-zero electricity system, the challenge of maintaining grid stability is growing.
 A key part of a balanced system is large-scale, long-duration flexibility: assets that can store energy when it’s abundant and release it when it’s needed most.

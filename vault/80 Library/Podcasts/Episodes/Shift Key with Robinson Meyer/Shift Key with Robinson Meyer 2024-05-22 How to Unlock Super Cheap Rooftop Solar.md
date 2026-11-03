@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-05-22'
 duration_min: 50
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-05-22 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-05-22 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)|Transcript]]
 
 Why isn’t [[Behind-the-Meter Solar|rooftop solar]] cheaper in America? In Australia in 2024, a standard rooftop system can cost as little as $0.90 per watt. In the U.S., a similar system might go for $4 per watt. If America could come even close to Australia’s rooftop solar prices, then we would be able to decarbonize the power system much faster than we are now.
 

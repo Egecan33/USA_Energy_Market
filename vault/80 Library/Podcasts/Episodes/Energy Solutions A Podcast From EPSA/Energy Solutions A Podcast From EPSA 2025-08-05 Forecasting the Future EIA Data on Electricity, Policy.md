@@ -5,13 +5,14 @@ show: 'Energy Solutions: A Podcast From EPSA'
 date: '2025-08-05'
 duration_min: 38
 episode_url: https://www.buzzsprout.com/1731509/episodes/17614072-forecasting-the-future-eia-data-on-electricity-policy-and-demand-growth.mp3
+transcript: '[[Energy Solutions A Podcast From EPSA 2025-08-05 Forecasting the Future EIA Data on Electricity, Policy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Solutions A Podcast From EPSA]] · 2025-08-05 · [Listen](https://www.buzzsprout.com/1731509/episodes/17614072-forecasting-the-future-eia-data-on-electricity-policy-and-demand-growth.mp3)
+[[Energy Solutions A Podcast From EPSA]] · 2025-08-05 · [Listen](https://www.buzzsprout.com/1731509/episodes/17614072-forecasting-the-future-eia-data-on-electricity-policy-and-demand-growth.mp3) · [[Energy Solutions A Podcast From EPSA 2025-08-05 Forecasting the Future EIA Data on Electricity, Policy (Transcript)|Transcript]]
 
 As electricity demand surges across the country due to data centers, [[Electrification|electrification]], and industrial growth, the U.S. power grid is under pressure to keep up. But what do the numbers really show, and where are we headed?
 

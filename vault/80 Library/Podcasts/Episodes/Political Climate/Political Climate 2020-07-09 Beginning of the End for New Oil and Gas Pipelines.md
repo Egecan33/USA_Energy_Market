@@ -5,13 +5,14 @@ show: Political Climate
 date: '2020-07-09'
 duration_min: 36
 episode_url: https://art19.com/shows/political-climate/episodes/1e93ddea-2db4-4147-9b78-51109b946882
+transcript: '[[Political Climate 2020-07-09 Beginning of the End for New Oil and Gas Pipelines (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Political Climate]] · 2020-07-09 · [Listen](https://art19.com/shows/political-climate/episodes/1e93ddea-2db4-4147-9b78-51109b946882)
+[[Political Climate]] · 2020-07-09 · [Listen](https://art19.com/shows/political-climate/episodes/1e93ddea-2db4-4147-9b78-51109b946882) · [[Political Climate 2020-07-09 Beginning of the End for New Oil and Gas Pipelines (Transcript)|Transcript]]
 
 In a series of major wins for the environmental community, three multibillion-dollar pipeline projects — the Dakota Access Pipeline, the Keystone XL Pipeline and the Atlantic Coast Pipeline — were recently delivered devastating setbacks.
 

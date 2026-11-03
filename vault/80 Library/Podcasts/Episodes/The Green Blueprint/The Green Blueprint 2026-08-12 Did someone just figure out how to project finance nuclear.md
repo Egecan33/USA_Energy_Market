@@ -5,13 +5,14 @@ show: The Green Blueprint
 date: '2026-08-12'
 duration_min: 49
 episode_url: https://traffic.megaphone.fm/PSMI3024869806.mp3
+transcript: '[[The Green Blueprint 2026-08-12 Did someone just figure out how to project finance nuclear (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Green Blueprint]] · 2026-08-12 · [Listen](https://traffic.megaphone.fm/PSMI3024869806.mp3)
+[[The Green Blueprint]] · 2026-08-12 · [Listen](https://traffic.megaphone.fm/PSMI3024869806.mp3) · [[The Green Blueprint 2026-08-12 Did someone just figure out how to project finance nuclear (Transcript)|Transcript]]
 
 For decades, the promise of new nuclear power in the West has been stifled not by the technology itself, but by the “construction problem.” Massive, multi-billion dollar mega-projects plagued by schedule creep and labor shortages have made nuclear a financial non-starter for commercial [[Project Finance|project finance]].
 

@@ -5,13 +5,14 @@ show: Going Nuclear with Justin Huhn and Trevor Hall
 date: '2026-10-15'
 duration_min: 36
 episode_url: https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/Russias-Uranium-Problem-Could-Be-Bigger-Than-Investors-Think-e3qi32q
+transcript: '[[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-15 Russia''s Uranium Problem Could Be Bigger Than (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Going Nuclear with Justin Huhn and Trevor Hall]] · 2026-10-15 · [Listen](https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/Russias-Uranium-Problem-Could-Be-Bigger-Than-Investors-Think-e3qi32q)
+[[Going Nuclear with Justin Huhn and Trevor Hall]] · 2026-10-15 · [Listen](https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/Russias-Uranium-Problem-Could-Be-Bigger-Than-Investors-Think-e3qi32q) · [[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-15 Russia's Uranium Problem Could Be Bigger Than (Transcript)|Transcript]]
 
 In this episode of Going Nuclear, hosts Trevor Hall and Justin Huhn of Uranium Insider examine the growing disconnect between uranium equities and the underlying nuclear fuel market.
 

@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-04-14'
 duration_min: 43
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=kxbf3t6lsp
+transcript: '[[Transmission 2026-04-14 What European Banks Need to Finance Battery Storage - ABN AMRO (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2026-04-14 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=kxbf3t6lsp)
+[[Transmission]] · 2026-04-14 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=kxbf3t6lsp) · [[Transmission 2026-04-14 What European Banks Need to Finance Battery Storage - ABN AMRO (Transcript)|Transcript]]
 
 [[Battery Energy Storage System|Battery storage]] looks simple - a steel box that charges when prices are low and discharges when they're high. But financing a BESS project in Europe means underwriting a trading position: convex revenues, volatile returns, and a growing menu of contractual choices that each shift the risk profile in a different direction.
 

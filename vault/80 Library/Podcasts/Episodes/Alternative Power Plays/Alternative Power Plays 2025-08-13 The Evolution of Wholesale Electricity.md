@@ -5,13 +5,14 @@ show: Alternative Power Plays
 date: '2025-08-13'
 duration_min: 37
 episode_url: https://share.transistor.fm/s/dbf36b0c
+transcript: '[[Alternative Power Plays 2025-08-13 The Evolution of Wholesale Electricity (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Alternative Power Plays]] · 2025-08-13 · [Listen](https://share.transistor.fm/s/dbf36b0c)
+[[Alternative Power Plays]] · 2025-08-13 · [Listen](https://share.transistor.fm/s/dbf36b0c) · [[Alternative Power Plays 2025-08-13 The Evolution of Wholesale Electricity (Transcript)|Transcript]]
 
 The wholesale electricity market has changed plenty in recent years, and if future projects are any indication, more change is on the way in the decade-plus ahead.
 

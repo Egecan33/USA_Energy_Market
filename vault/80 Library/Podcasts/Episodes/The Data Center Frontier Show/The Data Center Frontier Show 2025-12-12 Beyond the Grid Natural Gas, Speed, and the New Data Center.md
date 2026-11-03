@@ -5,13 +5,14 @@ show: The Data Center Frontier Show
 date: '2025-12-12'
 duration_min: 57
 episode_url: https://thedatacenterfrontiershow.podbean.com/e/beyond-the-grid-natural-gas-speed-and-the-new-data-center-reality/
+transcript: '[[The Data Center Frontier Show 2025-12-12 Beyond the Grid Natural Gas, Speed, and the New Data Center (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Data Center Frontier Show]] · 2025-12-12 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/beyond-the-grid-natural-gas-speed-and-the-new-data-center-reality/)
+[[The Data Center Frontier Show]] · 2025-12-12 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/beyond-the-grid-natural-gas-speed-and-the-new-data-center-reality/) · [[The Data Center Frontier Show 2025-12-12 Beyond the Grid Natural Gas, Speed, and the New Data Center (Transcript)|Transcript]]
 
 In this [[Data Center]] Frontier Trends Summit 2025 session—moderated by Stu Dyer ([[CBRE]]) with panelists Aad den Elzen (Solar Turbines/Caterpillar), Creede Williams (Exigent Energy Partners), and Adam Michaelis (PointOne Data Centers)—the conversation centered on a hard truth of the AI buildout: power is now the limiting factor, and the grid isn’t keeping pace.
 

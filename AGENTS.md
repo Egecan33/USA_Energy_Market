@@ -146,34 +146,24 @@ that status promises.
 
 ## Progress
 
-Last updated 2026-11-02. The owner resumed bounded ASR maintenance. Live ASR continues in the
-original checkout; no process or lock was stopped. Weekly model usage was last observed at
-80%; preserve the owner's minimum 16% reserve, use 82% as the lead ceiling, and start no new
-mining/translation batch without a fresh budget check.
+Last updated 2026-11-04. The refreshed ASR queue finished on 2026-11-02 at 13:56 UTC with return
+code 0 (watcher state `finished`; no ASR process or lock remains). Recorrect was not run.
+Weekly model usage was last observed at 80% on 2026-11-02; preserve the owner's minimum 16%
+reserve, use 82% as the lead ceiling, and start no new mining/translation batch without a fresh
+budget check.
 
-The refreshed ASR queue started automatically at 03:42 UTC / 06:42 Istanbul after the original
-run finished. Current process: PID 40682; continuation watcher PID 30073 reports
-`running_refreshed_queue`. Verify actual PID/start/lock/state before any manual action.
-
-This checkpoint freezes completed outputs at 06:23 UTC: 403 new kb-written transcript files
-copied verbatim into the isolated worktree, with a complete manifest prefix and per-file hashes.
-Snapshot selection-wide status: 736 files present, 265 pending, four failures among 1,005 IDs.
-Estimated pending audio: 153.83 hours; this is not processed audio. File presence does not prove
-completeness. Original outputs after the cutoff remain local for the next checkpoint.
-
-All four failures are downloads: three ReadTimeout events and one MP4 exceeding the 1 GB cap.
-The three Transmission failures have same-title/date MP3 counterparts with transcripts; content
+Selection-wide status (`kb asr status`): 976 transcripts present, 0 pending, 29 failed among
+1,005 IDs. All 29 failures are downloads: 20 ReadTimeout, 7 dropped connections
+(RemoteProtocolError) and 2 files over the 1 GB cap. File presence does not prove completeness.
+The Transmission MP4 failures have same-title/date MP3 counterparts with transcripts; content
 identity is not independently certified, so never copy/rename a transcript to hide a failed ID.
-Politico's older timeout is scheduled at the current run's tail. Newly failed entries are not
-retried inside that run. Track media-edition handling in #32 and outcomes in #10; preserve size/
-time limits and avoid unbounded automatic retries. See `docs/handoff/asr-failure-triage.md`.
+Next: one bounded retry of the transient failures with size/time limits intact (#10), then
+media-edition handling (#32). See `docs/handoff/asr-failure-triage.md`.
 
-Pipeline refreshed: 857 notes rendered, 1,583 links added, 7,473 notes / 58,987 search rows.
-Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates and vault lint pass; lint has zero
-errors and 2,887 existing warnings. Full dashboard: 5,806,809 bytes. Functional code is unchanged
-from d94f9ad, independently checked in a fresh CPython 3.12.11 environment and green main CI.
-Prior data checkpoint 9f2cba1 also has green CI 41368861147. Check the new snapshot's remote CI
-after publishing. Snapshot record: `docs/handoff/asr-morning-checkpoint.json`.
+Pipeline refreshed 2026-11-04: 540 notes rendered, 1,016 links added, 7,713 notes / 66,748
+search rows. Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates and vault lint pass;
+lint has zero errors and 2,887 existing warnings. Full dashboard: 5,806,745 bytes. Functional
+code is unchanged from d94f9ad. Check remote CI after publishing.
 
 The lead is authorized to commit/push finished tasks to main as Egecan33, without attribution.
 Keep live ASR outputs intact; validate code changes in a clean environment, refresh README,
@@ -185,7 +175,7 @@ live transcript or manifest files.
 | Software | Main functional revision d94f9ad; 3,695 Python / 575 Node tests pass. Selection and registry merge fixes reviewed; remaining adversarial work is #4 | Review remaining ASR/correction subsystems; investigate confirmed media-edition cases in #32 |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | Change authoritative shards and use kb registry merge |
 | Selection | 1,005 episodes / 599.9 hours across 81 shows; 715 core and 290 extended | Audit audio/video editions before changing IDs or counts (#32) |
-| Transcripts | Snapshot 736 present / 265 pending / 4 failed; live refreshed queue still runs | Inspect actual process/state/outcomes (#10); stop mining before recorrect; preserve later outputs |
+| Transcripts | ASR finished: 976 present / 0 pending / 29 download failures | One bounded retry of transient failures (#10); editions in #32; stop mining before recorrect |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 391 extracted; 4 OCR gaps, 559 without open full text | Resume lawful ingestion and OCR work (#11) |
 | Mining | 120 episodes and two documents; all 122 pass the quote/schema gate | One source at a time after the quota check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
@@ -193,8 +183,8 @@ live transcript or manifest files.
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
 | Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
-| Vault | 7,473 notes / 58,987 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
-| Tracking | Open #2–#12 and #32; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
+| Vault | 7,713 notes / 66,748 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
+| Tracking | Open #2–#12, #32 and #33 (usgrid, needs a plan first); completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 
@@ -395,7 +385,7 @@ Give one agent one item. Each prompt stands alone with this file.
 <claude-mem-context>
 # Memory Context
 
-# [USA_Energy_Market] recent context, 2026-11-02 9:24am GMT+3
+# [USA_Energy_Market] recent context, 2026-11-02 9:39am GMT+3
 
 Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision 🚨security_alert 🔐security_note
 Format: ID TIME TYPE TITLE

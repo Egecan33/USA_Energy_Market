@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-01-30'
 duration_min: 41
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=03h90xdqnc
+transcript: '[[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-01-30 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=03h90xdqnc)
+[[Transmission]] · 2025-01-30 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=03h90xdqnc) · [[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ (Transcript)|Transcript]]
 
 The Northeast has long been one of the most complex regions for [[Battery Energy Storage System|battery storage]] development in the U.S. While Texas and California have surged ahead, [[PJM Interconnection|PJM]] and NYISO have struggled with slow [[Interconnection|interconnection]] processes, shifting policy landscapes, and unpredictable market signals. But is that starting to change?
 

@@ -5,13 +5,14 @@ show: The Data Center Frontier Show
 date: '2025-02-20'
 duration_min: 29
 episode_url: https://thedatacenterfrontiershow.podbean.com/e/meeting-energy-demand-for-data-centers-with-distributed-energy-resources-and-small-modular-reactors/
+transcript: '[[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Data Center Frontier Show]] · 2025-02-20 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/meeting-energy-demand-for-data-centers-with-distributed-energy-resources-and-small-modular-reactors/)
+[[The Data Center Frontier Show]] · 2025-02-20 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/meeting-energy-demand-for-data-centers-with-distributed-energy-resources-and-small-modular-reactors/) · [[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy (Transcript)|Transcript]]
 
 The exponential growth of [[Data Center|data center]] energy demand, particularly driven by advancements in Artificial Intelligence (AI), has emerged as one of the most pressing challenges for energy infrastructure globally.
 

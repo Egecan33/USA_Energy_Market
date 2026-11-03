@@ -5,13 +5,14 @@ show: POLITICO Energy
 date: '2024-12-03'
 duration_min: 10
 episode_url: https://traffic.megaphone.fm/ASD8401081477.mp3?updated=1733179524
+transcript: '[[POLITICO Energy 2024-12-03 Why Willie Phillips holds the key to FERC under Trump 2.0 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[POLITICO Energy]] · 2024-12-03 · [Listen](https://traffic.megaphone.fm/ASD8401081477.mp3?updated=1733179524)
+[[POLITICO Energy]] · 2024-12-03 · [Listen](https://traffic.megaphone.fm/ASD8401081477.mp3?updated=1733179524) · [[POLITICO Energy 2024-12-03 Why Willie Phillips holds the key to FERC under Trump 2.0 (Transcript)|Transcript]]
 
 [[Federal Energy Regulatory Commission|FERC]]’s policy priorities under President-elect [[Donald Trump]] will largely depend on whether current Chair Willie Phillips stays or leaves the commission. POLITICO’s Catherine Morehouse previews FERC under Trump 2.0 and how Phillips’ decision could impact the agency’s agenda. Plus, the [[US Department of Energy|Energy Department]]’s [[Office of Energy Dominance Financing|Loan Programs Office]] makes another conditional loan commitment ahead of Inauguration Day.
 

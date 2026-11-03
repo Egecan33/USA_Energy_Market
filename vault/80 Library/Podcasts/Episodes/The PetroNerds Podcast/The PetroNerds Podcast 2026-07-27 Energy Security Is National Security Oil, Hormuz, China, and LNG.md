@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2026-07-27'
 duration_min: 79
 episode_url: https://petronerds.com/energy-security-is-national-security-oil-hormuz-china-and-lng/
+transcript: '[[The PetroNerds Podcast 2026-07-27 Energy Security Is National Security Oil, Hormuz, China, and LNG (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2026-07-27 · [Listen](https://petronerds.com/energy-security-is-national-security-oil-hormuz-china-and-lng/)
+[[The PetroNerds Podcast]] · 2026-07-27 · [Listen](https://petronerds.com/energy-security-is-national-security-oil-hormuz-china-and-lng/) · [[The PetroNerds Podcast 2026-07-27 Energy Security Is National Security Oil, Hormuz, China, and LNG (Transcript)|Transcript]]
 
 https://youtu.be/–TRke8F1qM
 

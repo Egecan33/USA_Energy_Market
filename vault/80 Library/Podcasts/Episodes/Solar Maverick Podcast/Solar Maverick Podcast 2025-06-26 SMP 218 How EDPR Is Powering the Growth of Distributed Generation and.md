@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-06-26'
 duration_min: 25
 episode_url: https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/
+transcript: '[[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-06-26 · [Listen](https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/)
+[[Solar Maverick Podcast]] · 2025-06-26 · [Listen](https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/) · [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)|Transcript]]
 
 In this episode, Benoy Thanjan speaks with João Barreto, CEO of EDPR NA Distributed Generation, at the [[American Council on Renewable Energy|ACORE]] Finance Forum. They explore the rapid evolution of distributed generation (DG) in the U.S., community solar market trends, and how EDPR is deploying capital to meet growing clean energy demand.
 

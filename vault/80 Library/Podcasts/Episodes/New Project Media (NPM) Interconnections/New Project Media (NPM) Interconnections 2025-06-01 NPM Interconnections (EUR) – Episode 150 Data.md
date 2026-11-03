@@ -5,13 +5,14 @@ show: New Project Media (NPM) Interconnections
 date: '2025-06-01'
 duration_min: 55
 episode_url: https://www.buzzsprout.com/1720229/episodes/17264108-npm-interconnections-eur-episode-150-data-centres-power-demand-panel.mp3
+transcript: '[[New Project Media (NPM) Interconnections 2025-06-01 NPM Interconnections (EUR) – Episode 150 Data (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[New Project Media (NPM) Interconnections]] · 2025-06-01 · [Listen](https://www.buzzsprout.com/1720229/episodes/17264108-npm-interconnections-eur-episode-150-data-centres-power-demand-panel.mp3)
+[[New Project Media (NPM) Interconnections]] · 2025-06-01 · [Listen](https://www.buzzsprout.com/1720229/episodes/17264108-npm-interconnections-eur-episode-150-data-centres-power-demand-panel.mp3) · [[New Project Media (NPM) Interconnections 2025-06-01 NPM Interconnections (EUR) – Episode 150 Data (Transcript)|Transcript]]
 
 This week’s podcast is the full recording of a panel discussion titled “Data Centres & Power Demand” at NPM’s recent European Development & Finance Forum (#EURDEVFIN25) held on May 20th at The Fontenay Hotel in Hamburg, Germany.
 

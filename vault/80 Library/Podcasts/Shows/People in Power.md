@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -44,7 +44,7 @@ Trade journalists from a subscription newsletter publisher.
 
 - Catalogued episodes: 126
 - Episode notes: 4
-- Transcripts: 2
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes

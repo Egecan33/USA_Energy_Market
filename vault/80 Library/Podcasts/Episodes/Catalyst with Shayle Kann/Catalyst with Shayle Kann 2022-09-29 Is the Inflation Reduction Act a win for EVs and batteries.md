@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2022-09-29'
 duration_min: 45
 episode_url: https://traffic.megaphone.fm/PSMI7081636264.mp3?updated=1664464369
+transcript: '[[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2022-09-29 · [Listen](https://traffic.megaphone.fm/PSMI7081636264.mp3?updated=1664464369)
+[[Catalyst with Shayle Kann]] · 2022-09-29 · [Listen](https://traffic.megaphone.fm/PSMI7081636264.mp3?updated=1664464369) · [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)|Transcript]]
 
 Don’t miss our live episode of Climavores in New York City on October 20! Sign up here for a night of live audio and networking with top voices in climate journalism.
 

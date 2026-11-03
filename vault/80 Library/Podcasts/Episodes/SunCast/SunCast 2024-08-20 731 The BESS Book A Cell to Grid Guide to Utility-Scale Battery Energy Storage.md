@@ -5,13 +5,14 @@ show: SunCast
 date: '2024-08-20'
 duration_min: 68
 episode_url: https://resourcelabs.co/suncast-episodes/731-the-bess-book-a-cell-to-grid-guide-to-utility-scale-battery-energy-storage-systems-with-authors-drew-lebowitz-swetha-sundaram
+transcript: '[[SunCast 2024-08-20 731 The BESS Book A Cell to Grid Guide to Utility-Scale Battery Energy Storage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2024-08-20 · [Listen](https://resourcelabs.co/suncast-episodes/731-the-bess-book-a-cell-to-grid-guide-to-utility-scale-battery-energy-storage-systems-with-authors-drew-lebowitz-swetha-sundaram)
+[[SunCast]] · 2024-08-20 · [Listen](https://resourcelabs.co/suncast-episodes/731-the-bess-book-a-cell-to-grid-guide-to-utility-scale-battery-energy-storage-systems-with-authors-drew-lebowitz-swetha-sundaram) · [[SunCast 2024-08-20 731 The BESS Book A Cell to Grid Guide to Utility-Scale Battery Energy Storage (Transcript)|Transcript]]
 
 I have been looking [and waiting] for this book for years.
 

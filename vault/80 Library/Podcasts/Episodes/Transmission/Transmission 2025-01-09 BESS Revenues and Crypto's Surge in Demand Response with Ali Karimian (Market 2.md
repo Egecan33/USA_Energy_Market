@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-01-09'
 duration_min: 41
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=o30dqe1ave
+transcript: '[[Transmission 2025-01-09 BESS Revenues and Crypto''s Surge in Demand Response with Ali Karimian (Market 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-01-09 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=o30dqe1ave)
+[[Transmission]] · 2025-01-09 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=o30dqe1ave) · [[Transmission 2025-01-09 BESS Revenues and Crypto's Surge in Demand Response with Ali Karimian (Market 2 (Transcript)|Transcript]]
 
 Energy grids, markets and regulatory landscapes are evolving fast. The strategies used by [[Battery Energy Storage System|BESS]] operators must be dynamic, as operators face a maze of regional markets, shifting policies, and cutting-edge technologies. In this episode Ali Karimian, Market Optimization Director at GridBeyond joins Quentin to explore the challenges and opportunities in markets like [[Electric Reliability Council of Texas|ERCOT]], California, [[PJM Interconnection|PJM]], shedding light on critical developments such as PJM’s recent [[Capacity Market|capacity market]] overhaul and the surge in [[Demand Response|demand response]] programs across the country. Ali also shares insight into the role of cryptocurrency miners in energy markets, and where these unconventional players are proving vital for grid stability and unlocking new revenue streams.
 

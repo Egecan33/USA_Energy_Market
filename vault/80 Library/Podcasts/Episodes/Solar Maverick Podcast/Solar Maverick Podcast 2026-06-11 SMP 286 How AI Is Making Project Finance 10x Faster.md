@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-06-11'
 duration_min: 54
 episode_url: https://solarmaverick.podbean.com/e/smp-286-how-ai-is-making-project-finance-10x-faster/
+transcript: '[[Solar Maverick Podcast 2026-06-11 SMP 286 How AI Is Making Project Finance 10x Faster (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-06-11 · [Listen](https://solarmaverick.podbean.com/e/smp-286-how-ai-is-making-project-finance-10x-faster/)
+[[Solar Maverick Podcast]] · 2026-06-11 · [Listen](https://solarmaverick.podbean.com/e/smp-286-how-ai-is-making-project-finance-10x-faster/) · [[Solar Maverick Podcast 2026-06-11 SMP 286 How AI Is Making Project Finance 10x Faster (Transcript)|Transcript]]
 
 Episode Summary:
 

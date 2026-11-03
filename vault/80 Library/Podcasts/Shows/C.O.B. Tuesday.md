@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 
 - Catalogued episodes: 393
 - Episode notes: 100
-- Transcripts: 97
+- Transcripts: 100
 - Mined episodes: 28
 
 ## Episodes

@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -41,7 +41,7 @@ Advocacy group critical of monopoly utilities, a counterweight to trade group sh
 
 - Catalogued episodes: 288
 - Episode notes: 2
-- Transcripts: 1
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

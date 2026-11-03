@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -44,7 +44,7 @@ Academic policy center at Penn; interviews lean toward climate policy and market
 
 - Catalogued episodes: 237
 - Episode notes: 30
-- Transcripts: 27
+- Transcripts: 30
 - Mined episodes: 0
 
 ## Episodes

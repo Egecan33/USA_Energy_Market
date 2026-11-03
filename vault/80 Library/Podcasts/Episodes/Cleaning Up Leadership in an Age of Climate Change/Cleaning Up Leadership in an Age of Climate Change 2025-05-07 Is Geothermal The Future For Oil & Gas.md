@@ -5,13 +5,14 @@ show: 'Cleaning Up: Leadership in an Age of Climate Change'
 date: '2025-05-07'
 duration_min: 45
 episode_url: https://cleaning-up-leadership-in-the-age-of-climate-change.simplecast.com/episodes/geothermal-the-renewable-the-us-still-likes-ep207-jamie-beard-JAnibKb3
+transcript: '[[Cleaning Up Leadership in an Age of Climate Change 2025-05-07 Is Geothermal The Future For Oil & Gas (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Cleaning Up Leadership in an Age of Climate Change]] · 2025-05-07 · [Listen](https://cleaning-up-leadership-in-the-age-of-climate-change.simplecast.com/episodes/geothermal-the-renewable-the-us-still-likes-ep207-jamie-beard-JAnibKb3)
+[[Cleaning Up Leadership in an Age of Climate Change]] · 2025-05-07 · [Listen](https://cleaning-up-leadership-in-the-age-of-climate-change.simplecast.com/episodes/geothermal-the-renewable-the-us-still-likes-ep207-jamie-beard-JAnibKb3) · [[Cleaning Up Leadership in an Age of Climate Change 2025-05-07 Is Geothermal The Future For Oil & Gas (Transcript)|Transcript]]
 
 Geothermal seems to have found new favour under [[Donald Trump]]'s presidency, but can it ever live up to its potential? Will the oil and gas industry reinvent itself before becoming obsolete? And how might geothermal energy change the global energy landscape?
 

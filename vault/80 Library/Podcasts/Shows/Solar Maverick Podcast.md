@@ -14,7 +14,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -40,7 +40,7 @@ Host works in solar development, so it is pro-solar.
 
 - Catalogued episodes: 304
 - Episode notes: 19
-- Transcripts: 3
+- Transcripts: 18
 - Mined episodes: 0
 
 ## Episodes

@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -45,7 +45,7 @@ Hosted by [[BloombergNEF]]'s founder; pro-[[Electrification|electrification]] an
 
 - Catalogued episodes: 314
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

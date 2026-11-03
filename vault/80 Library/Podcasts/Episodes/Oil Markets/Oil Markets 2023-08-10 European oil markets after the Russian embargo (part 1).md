@@ -5,13 +5,14 @@ show: Oil Markets
 date: '2023-08-10'
 duration_min: 16
 episode_url: https://globaloil.libsyn.com/european-oil-markets-after-the-russian-embargo-part-1
+transcript: '[[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Oil Markets]] · 2023-08-10 · [Listen](https://globaloil.libsyn.com/european-oil-markets-after-the-russian-embargo-part-1)
+[[Oil Markets]] · 2023-08-10 · [Listen](https://globaloil.libsyn.com/european-oil-markets-after-the-russian-embargo-part-1) · [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)|Transcript]]
 
 Trade disruptions. Refinery adjustments. New arbitrage flows. These are some of the consequences Europe faced as the continent had to wean itself off Russian crude following the embargo, which came into effect in December 2022. Russia has since managed to find new customers in Asia, but military attacks on oil infrastructure in the Black Sea could jeopardize such a strategy.
 

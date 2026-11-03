@@ -5,13 +5,14 @@ show: Build, Repeat. (A Paces Podcast)
 date: '2026-03-03'
 duration_min: 34
 episode_url: https://www.buzzsprout.com/1146566/episodes/18740198-learning-from-the-last-grid-build-out-and-why-vpps-are-the-answer-with-mark-dyson.mp3
+transcript: '[[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Build, Repeat. (A Paces Podcast)]] · 2026-03-03 · [Listen](https://www.buzzsprout.com/1146566/episodes/18740198-learning-from-the-last-grid-build-out-and-why-vpps-are-the-answer-with-mark-dyson.mp3)
+[[Build, Repeat. (A Paces Podcast)]] · 2026-03-03 · [Listen](https://www.buzzsprout.com/1146566/episodes/18740198-learning-from-the-last-grid-build-out-and-why-vpps-are-the-answer-with-mark-dyson.mp3) · [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)|Transcript]]
 
 The grid has been here before. Between 1960 and 2000, US utilities grew demand 4–5x while cutting real electricity prices by 20%, and the lessons from that era are more relevant than ever.
 

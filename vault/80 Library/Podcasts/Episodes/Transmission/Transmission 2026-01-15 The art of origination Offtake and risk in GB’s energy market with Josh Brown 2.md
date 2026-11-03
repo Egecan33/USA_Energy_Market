@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-01-15'
 duration_min: 51
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=zagb0q3pg9
+transcript: '[[Transmission 2026-01-15 The art of origination Offtake and risk in GB’s energy market with Josh Brown 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2026-01-15 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=zagb0q3pg9)
+[[Transmission]] · 2026-01-15 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=zagb0q3pg9) · [[Transmission 2026-01-15 The art of origination Offtake and risk in GB’s energy market with Josh Brown 2 (Transcript)|Transcript]]
 
 Want the latest news, analysis, and price indices from power markets around the globe - delivered to your inbox, every week?
 

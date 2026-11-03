@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Economics think tank that leans toward market-based policy.
 
 - Catalogued episodes: 400
 - Episode notes: 3
-- Transcripts: 0
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes

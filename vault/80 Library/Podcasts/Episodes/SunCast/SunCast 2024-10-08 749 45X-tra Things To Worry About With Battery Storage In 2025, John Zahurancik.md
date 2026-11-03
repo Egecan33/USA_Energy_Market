@@ -5,13 +5,14 @@ show: SunCast
 date: '2024-10-08'
 duration_min: 26
 episode_url: https://resourcelabs.co/suncast-episodes/749-45x-tra-things-to-worry-about-with-battery-storage-in-2025
+transcript: '[[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2024-10-08 · [Listen](https://resourcelabs.co/suncast-episodes/749-45x-tra-things-to-worry-about-with-battery-storage-in-2025)
+[[SunCast]] · 2024-10-08 · [Listen](https://resourcelabs.co/suncast-episodes/749-45x-tra-things-to-worry-about-with-battery-storage-in-2025) · [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)|Transcript]]
 
 The [[Battery Energy Storage System|battery storage]] sector is [finally] stabilizing with 90% of the IRA tax credit rules now in place, providing developers more clarity and perhaps more certainty. However, domestic production, financing, and evolving tax credit policies still pose challenges, particularly to product development. As developers, you must contend with government policies, geopolitical tensions, supply chain disruptions, and safety concerns, all of which can delay projects and affect their long-term viability. And battery suppliers/manufacturers are all sorting out the wants versus the needs of developers as the market gets increasingly crowded & pushes the envelope on size & density.
 

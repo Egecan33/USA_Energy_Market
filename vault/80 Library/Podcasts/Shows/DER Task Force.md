@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -37,7 +37,7 @@ Practitioner community that favors distributed energy; 6 of 87 items are paid pr
 
 - Catalogued episodes: 87
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -36,7 +36,7 @@ Utility-funded research institute, technically strong and industry-aligned.
 
 - Catalogued episodes: 90
 - Episode notes: 6
-- Transcripts: 2
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes

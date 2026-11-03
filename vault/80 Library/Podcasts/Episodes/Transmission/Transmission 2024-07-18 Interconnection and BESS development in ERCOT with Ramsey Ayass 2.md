@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-07-18'
 duration_min: 41
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bul0erhzuf
+transcript: '[[Transmission 2024-07-18 Interconnection and BESS development in ERCOT with Ramsey Ayass 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-07-18 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bul0erhzuf)
+[[Transmission]] · 2024-07-18 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bul0erhzuf) · [[Transmission 2024-07-18 Interconnection and BESS development in ERCOT with Ramsey Ayass 2 (Transcript)|Transcript]]
 
 Ever wondered how energy storage projects go from concept to reality? What do developers consider when planning interconnections to the grid? [[Electric Reliability Council of Texas|ERCOT]]'s unique approach to interconnections is a game changer for energy storage projects, allowing faster and more flexible grid connections. But how does this compare to other [[Independent System Operator|ISOs]] across America, and what factors are crucial when considering interconnections?
 

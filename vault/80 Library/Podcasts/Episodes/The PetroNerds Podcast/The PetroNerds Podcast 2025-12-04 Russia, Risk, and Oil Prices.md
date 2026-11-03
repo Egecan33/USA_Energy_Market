@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2025-12-04'
 duration_min: 86
 episode_url: https://petronerds.com/russia-risk-and-oil-prices/
+transcript: '[[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2025-12-04 · [Listen](https://petronerds.com/russia-risk-and-oil-prices/)
+[[The PetroNerds Podcast]] · 2025-12-04 · [Listen](https://petronerds.com/russia-risk-and-oil-prices/) · [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)|Transcript]]
 
 Recorded November 4th, 2025 and September 17th, 2025
 

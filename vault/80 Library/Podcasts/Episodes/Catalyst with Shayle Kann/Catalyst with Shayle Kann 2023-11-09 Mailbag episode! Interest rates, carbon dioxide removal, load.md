@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2023-11-09'
 duration_min: 53
 episode_url: https://traffic.megaphone.fm/PSMI4079205824.mp3?updated=1703212686
+transcript: '[[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2023-11-09 · [Listen](https://traffic.megaphone.fm/PSMI4079205824.mp3?updated=1703212686)
+[[Catalyst with Shayle Kann]] · 2023-11-09 · [Listen](https://traffic.megaphone.fm/PSMI4079205824.mp3?updated=1703212686) · [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)|Transcript]]
 
 It’s about that time again. You sent in great questions for Shayle, and in this episode we’re tackling them with the help of Sarah Golden, vice president of energy at GreenBiz. Together Shayle and Sarah cover topics like:
 

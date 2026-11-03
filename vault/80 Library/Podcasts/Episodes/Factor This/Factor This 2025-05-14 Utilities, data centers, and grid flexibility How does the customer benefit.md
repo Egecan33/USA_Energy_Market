@@ -5,13 +5,14 @@ show: Factor This
 date: '2025-05-14'
 duration_min: 17
 episode_url: https://www.buzzsprout.com/1977342/episodes/17146805-utilities-data-centers-and-grid-flexibility-how-does-the-customer-benefit.mp3
+transcript: '[[Factor This 2025-05-14 Utilities, data centers, and grid flexibility How does the customer benefit (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Factor This]] · 2025-05-14 · [Listen](https://www.buzzsprout.com/1977342/episodes/17146805-utilities-data-centers-and-grid-flexibility-how-does-the-customer-benefit.mp3)
+[[Factor This]] · 2025-05-14 · [Listen](https://www.buzzsprout.com/1977342/episodes/17146805-utilities-data-centers-and-grid-flexibility-how-does-the-customer-benefit.mp3) · [[Factor This 2025-05-14 Utilities, data centers, and grid flexibility How does the customer benefit (Transcript)|Transcript]]
 
 Tell us what you think of the show!
 

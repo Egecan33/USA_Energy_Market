@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-09-05'
 duration_min: 57
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=qhmjhwn83q
+transcript: '[[Transmission 2024-09-05 Regulation changes and BESS in the Capacity Market with Lisa Waters (Director @ 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-09-05 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=qhmjhwn83q)
+[[Transmission]] · 2024-09-05 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=qhmjhwn83q) · [[Transmission 2024-09-05 Regulation changes and BESS in the Capacity Market with Lisa Waters (Director @ 2 (Transcript)|Transcript]]
 
 The energy landscape in Great Britain is undergoing constant transformation, driven by emerging technologies, new markets, and evolving regulations and policies. In this episode, we explore the challenges and opportunities within the sector, from navigating the [[Capacity Market]] to understanding the future role of [[Battery Energy Storage System|battery storage]] and demand-side response in shaping the energy market today.
 

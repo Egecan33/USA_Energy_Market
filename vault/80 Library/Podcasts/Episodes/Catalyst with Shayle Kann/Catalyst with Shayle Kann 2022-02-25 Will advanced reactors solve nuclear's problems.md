@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2022-02-25'
 duration_min: 68
 episode_url: https://traffic.megaphone.fm/PSMI5948099350.mp3?updated=1645802291
+transcript: '[[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear''s problems (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2022-02-25 · [Listen](https://traffic.megaphone.fm/PSMI5948099350.mp3?updated=1645802291)
+[[Catalyst with Shayle Kann]] · 2022-02-25 · [Listen](https://traffic.megaphone.fm/PSMI5948099350.mp3?updated=1645802291) · [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)|Transcript]]
 
 Traditional nuclear power is bogged down by cost overruns and concerns about safety and waste. But does it have to be that way? Could we deploy scaleable reactors that are cheaper, safer, and that produce less waste? Advanced nuclear startups in the U.S. certainly think so.
 

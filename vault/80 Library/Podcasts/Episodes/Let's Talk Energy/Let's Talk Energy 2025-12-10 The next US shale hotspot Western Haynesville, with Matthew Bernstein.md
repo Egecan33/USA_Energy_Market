@@ -5,13 +5,14 @@ show: Let's Talk Energy
 date: '2025-12-10'
 duration_min: 36
 episode_url: https://pod.space/letstalkenergy/the-next-us-shale-hotspot-western-haynesville-with-matthew-bernstein
+transcript: '[[Let''s Talk Energy 2025-12-10 The next US shale hotspot Western Haynesville, with Matthew Bernstein (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Let's Talk Energy]] · 2025-12-10 · [Listen](https://pod.space/letstalkenergy/the-next-us-shale-hotspot-western-haynesville-with-matthew-bernstein)
+[[Let's Talk Energy]] · 2025-12-10 · [Listen](https://pod.space/letstalkenergy/the-next-us-shale-hotspot-western-haynesville-with-matthew-bernstein) · [[Let's Talk Energy 2025-12-10 The next US shale hotspot Western Haynesville, with Matthew Bernstein (Transcript)|Transcript]]
 
 Let’s Talk Energy and dig into a hot new source of US natural gas production that could help meet the country’s rising domestic demand and fuel the growing [[Liquefied Natural Gas|LNG]] export business - the Western [[Haynesville Shale|Haynesville]].
 

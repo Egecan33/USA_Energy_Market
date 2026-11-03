@@ -5,13 +5,14 @@ show: Volts
 date: '2021-05-28'
 duration_min: 27
 episode_url: https://www.volts.wtf/p/rooftop-solar-and-home-batteries
+transcript: '[[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Volts]] · 2021-05-28 · [Listen](https://www.volts.wtf/p/rooftop-solar-and-home-batteries)
+[[Volts]] · 2021-05-28 · [Listen](https://www.volts.wtf/p/rooftop-solar-and-home-batteries) · [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)|Transcript]]
 
 (If you’d rather listen than read, just click Play above.)
 

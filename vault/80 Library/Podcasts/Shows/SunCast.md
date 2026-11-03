@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Pro-solar industry media.
 
 - Catalogued episodes: 989
 - Episode notes: 11
-- Transcripts: 3
+- Transcripts: 11
 - Mined episodes: 0
 
 ## Episodes

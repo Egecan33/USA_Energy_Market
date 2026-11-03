@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2025-10-28'
 duration_min: 8
 episode_url: https://solarmaverick.podbean.com/e/smp-245-community-solar-slowdown-the-grid-power-act-explained/
+transcript: '[[Solar Maverick Podcast 2025-10-28 SMP 245 Community Solar Slowdown & the Grid Power Act Explained (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2025-10-28 · [Listen](https://solarmaverick.podbean.com/e/smp-245-community-solar-slowdown-the-grid-power-act-explained/)
+[[Solar Maverick Podcast]] · 2025-10-28 · [Listen](https://solarmaverick.podbean.com/e/smp-245-community-solar-slowdown-the-grid-power-act-explained/) · [[Solar Maverick Podcast 2025-10-28 SMP 245 Community Solar Slowdown & the Grid Power Act Explained (Transcript)|Transcript]]
 
 This is episode 37 of The League, hosts David Magid and Benoy Thanjan (aka The Solar Maverick) break down the biggest clean energy headlines of the week.
 

@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-02-27'
 duration_min: 38
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bqo0nrm4r7
+transcript: '[[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-02-27 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bqo0nrm4r7)
+[[Transmission]] · 2025-02-27 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bqo0nrm4r7) · [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)|Transcript]]
 
 Raising capital is one of the biggest challenges in the energy storage industry today. While banks and institutional investors are providing more financing than ever, securing debt for battery projects still comes with complexities - especially when dealing with merchant risk.
 

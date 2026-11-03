@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2023-05-10'
 duration_min: 58
 episode_url: https://www.buzzsprout.com/1120160/episodes/12819653-we-want-new-jersey-to-be-the-houston-of-offshore-wind-featuring-tim-sullivan-jen-becker-jonathan-kennedy-njeda.mp3
+transcript: '[[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be ''The Houston'' Of Offshore Wind Featuring Tim (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[C.O.B. Tuesday]] · 2023-05-10 · [Listen](https://www.buzzsprout.com/1120160/episodes/12819653-we-want-new-jersey-to-be-the-houston-of-offshore-wind-featuring-tim-sullivan-jen-becker-jonathan-kennedy-njeda.mp3)
+[[C.O.B. Tuesday]] · 2023-05-10 · [Listen](https://www.buzzsprout.com/1120160/episodes/12819653-we-want-new-jersey-to-be-the-houston-of-offshore-wind-featuring-tim-sullivan-jen-becker-jonathan-kennedy-njeda.mp3) · [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)|Transcript]]
 
 Today it was our pleasure to host the New Jersey Economic Development Authority (NJEDA) for an offshore-wind and infrastructure focused session. With Governor Murphy’s leadership, the NJEDA is working to position New Jersey as a hub for US [[Offshore Wind Power|offshore wind]] and the organization is currently managing the development of a 200-acre wind port off the southern coast of the state. Joining us from the NJEDA are Tim Sullivan, CEO, Jen Becker, Vice President, Offshore Wind, and Jonathan Kennedy, Vice President, Infrastructure/NJ Wind Port. Together, they have a great amount of experience in public policy and planning: Tim is a native New Jerseyan and his background is in investment banking. He was formerly Deputy Commissioner of the Connecticut Department of Economic and Community Development and the Chief of Staff to the New York City Deputy Mayor. Jen is a public policy strategist and urban planner with 25 years of experience and Jonathan has a public infrastructure and finance focused background with US and international experience. We were thrilled to visit with the team and dive into project details.
 

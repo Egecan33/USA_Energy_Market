@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-10-03'
 duration_min: 59
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2r86itkib1
+transcript: '[[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-10-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2r86itkib1)
+[[Transmission]] · 2024-10-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=2r86itkib1) · [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)|Transcript]]
 
 Germany holds a unique position within the European energy system—serving as a central hub for regional interconnections, boasting a vast behind-the-meter residential storage network, 1.4GW of installed utility-scale storage and much more in the pipeline. With ambitious net zero targets, Germany is paving the way for a cleaner future. But how does its energy market function, and what role does grid-scale storage play?
 

@@ -5,13 +5,14 @@ show: EPRI Current
 date: '2025-10-22'
 duration_min: 22
 episode_url: https://epricurrent.podbean.com/e/62-what-s-next-for-advanced-reactors-epri-s-2025-ar-roadmap-update/
+transcript: '[[EPRI Current 2025-10-22 62. What’s Next for Advanced Reactors EPRI’s 2025 AR Roadmap Update (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[EPRI Current]] · 2025-10-22 · [Listen](https://epricurrent.podbean.com/e/62-what-s-next-for-advanced-reactors-epri-s-2025-ar-roadmap-update/)
+[[EPRI Current]] · 2025-10-22 · [Listen](https://epricurrent.podbean.com/e/62-what-s-next-for-advanced-reactors-epri-s-2025-ar-roadmap-update/) · [[EPRI Current 2025-10-22 62. What’s Next for Advanced Reactors EPRI’s 2025 AR Roadmap Update (Transcript)|Transcript]]
 
 The nuclear industry is in an era of rapid innovation and deployment. In this episode of The [[Electric Power Research Institute|EPRI]] Current, host Samantha Gillman is joined by Alison Krager Hahn from [[Nuclear Energy Institute|NEI]] and Chad Boyer from EPRI to revisit the 2023 episode on the Advanced Reactor (AR) Roadmap, assessing the industry's recent progress with advanced technologies and where it's headed next. Developed as a collaborative framework, the roadmap serves as a strategic guide for the successful commercialization and large-scale deployment of advanced reactor designs.
 

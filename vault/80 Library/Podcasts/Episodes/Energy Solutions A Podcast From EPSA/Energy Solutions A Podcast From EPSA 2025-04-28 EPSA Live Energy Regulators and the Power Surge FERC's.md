@@ -5,13 +5,14 @@ show: 'Energy Solutions: A Podcast From EPSA'
 date: '2025-04-28'
 duration_min: 56
 episode_url: https://www.buzzsprout.com/1731509/episodes/17052377-epsa-live-energy-regulators-and-the-power-surge-ferc-s-rosner-georgia-public-service-commissioner-pridemore-on-meeting-ai-s-electricity-needs.mp3
+transcript: '[[Energy Solutions A Podcast From EPSA 2025-04-28 EPSA Live Energy Regulators and the Power Surge FERC''s (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Solutions A Podcast From EPSA]] · 2025-04-28 · [Listen](https://www.buzzsprout.com/1731509/episodes/17052377-epsa-live-energy-regulators-and-the-power-surge-ferc-s-rosner-georgia-public-service-commissioner-pridemore-on-meeting-ai-s-electricity-needs.mp3)
+[[Energy Solutions A Podcast From EPSA]] · 2025-04-28 · [Listen](https://www.buzzsprout.com/1731509/episodes/17052377-epsa-live-energy-regulators-and-the-power-surge-ferc-s-rosner-georgia-public-service-commissioner-pridemore-on-meeting-ai-s-electricity-needs.mp3) · [[Energy Solutions A Podcast From EPSA 2025-04-28 EPSA Live Energy Regulators and the Power Surge FERC's (Transcript)|Transcript]]
 
 Can the grid keep up with AI, data centers, and soaring energy demand? [[Federal Energy Regulatory Commission|FERC]] and state leaders break it down live at EPSA’s Competitive Power Summit.
 

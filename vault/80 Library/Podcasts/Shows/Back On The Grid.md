@@ -20,7 +20,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -44,7 +44,7 @@ Independent solo show, so it is one person's reading of the market.
 
 - Catalogued episodes: 15
 - Episode notes: 2
-- Transcripts: 0
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes

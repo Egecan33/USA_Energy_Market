@@ -11,7 +11,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -33,7 +33,7 @@ Trade magazine; many recent episodes are vendor technology features.
 
 - Catalogued episodes: 300
 - Episode notes: 1
-- Transcripts: 0
+- Transcripts: 1
 - Mined episodes: 0
 
 ## Episodes

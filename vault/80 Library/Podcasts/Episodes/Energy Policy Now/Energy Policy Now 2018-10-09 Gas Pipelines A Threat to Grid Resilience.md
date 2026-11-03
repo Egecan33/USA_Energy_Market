@@ -5,13 +5,14 @@ show: Energy Policy Now
 date: '2018-10-09'
 duration_min: 20
 episode_url: https://omny.fm/shows/energy-policy-now/gas-pipelines-a-threat-to-grid-resilience
+transcript: '[[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Policy Now]] · 2018-10-09 · [Listen](https://omny.fm/shows/energy-policy-now/gas-pipelines-a-threat-to-grid-resilience)
+[[Energy Policy Now]] · 2018-10-09 · [Listen](https://omny.fm/shows/energy-policy-now/gas-pipelines-a-threat-to-grid-resilience) · [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)|Transcript]]
 
 As natural gas has grown in importance as a fuel for electricity generation, have gas pipelines become the electric grid’s Achilles heel? A cybersecurity expert discusses the risk posed by the grid’s growing dependence on gas.
 ---

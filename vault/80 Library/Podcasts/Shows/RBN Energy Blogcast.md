@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -35,7 +35,7 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 
 - Catalogued episodes: 300
 - Episode notes: 133
-- Transcripts: 122
+- Transcripts: 133
 - Mined episodes: 5
 
 ## Episodes

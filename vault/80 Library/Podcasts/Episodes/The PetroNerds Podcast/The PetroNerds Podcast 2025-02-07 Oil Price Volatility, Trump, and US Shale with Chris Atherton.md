@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2025-02-07'
 duration_min: 71
 episode_url: https://petronerds.com/oil-price-volatility-trump-and-us-shale-with-chris-atherton/
+transcript: '[[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2025-02-07 · [Listen](https://petronerds.com/oil-price-volatility-trump-and-us-shale-with-chris-atherton/)
+[[The PetroNerds Podcast]] · 2025-02-07 · [Listen](https://petronerds.com/oil-price-volatility-trump-and-us-shale-with-chris-atherton/) · [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)|Transcript]]
 
 Recorded on January 23, 2025
 

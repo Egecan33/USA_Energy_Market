@@ -5,13 +5,14 @@ show: The Energy Desk
 date: '2024-10-07'
 duration_min: 29
 episode_url: https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/Inside-Power-Markets-Capacity-Auctions--Batteries--and-Shifting-Economics-e2pagaj
+transcript: '[[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Energy Desk]] · 2024-10-07 · [Listen](https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/Inside-Power-Markets-Capacity-Auctions--Batteries--and-Shifting-Economics-e2pagaj)
+[[The Energy Desk]] · 2024-10-07 · [Listen](https://podcasters.spotify.com/pod/show/mobius-risk-group/episodes/Inside-Power-Markets-Capacity-Auctions--Batteries--and-Shifting-Economics-e2pagaj) · [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)|Transcript]]
 
 For detailed show notes and the research behind the episode, visit Mobius Risk Group.
 

@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-10-10'
 duration_min: 46
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=817w9ljfew
+transcript: '[[Transmission 2024-10-10 Virtual Power Plants with Geoff Ferrell (Senior Vice President @ sonnen, Inc) 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-10-10 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=817w9ljfew)
+[[Transmission]] · 2024-10-10 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=817w9ljfew) · [[Transmission 2024-10-10 Virtual Power Plants with Geoff Ferrell (Senior Vice President @ sonnen, Inc) 2 (Transcript)|Transcript]]
 
 As residential energy storage systems become more widespread, an exciting opportunity is emerging for homeowners: participating in energy markets and helping to stabilize the grid. But how can smaller home batteries combine forces to contribute during times of high demand? The answer lies in [[Virtual Power Plant|virtual power plants]] (VPPs). These interconnected networks of residential storage systems work together to provide energy back to the grid when needed. Not only do VPPs support grid stability, but they also create potential revenue streams for participating homeowners by compensating them for their stored energy.
 

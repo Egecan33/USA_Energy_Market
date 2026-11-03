@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2025-07-28'
 duration_min: 41
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-1-U-S--Thermal-vs--Met-Coal-Markets--Pricing-Benchmarks--Equity-Insights-e364ra1
+transcript: '[[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Coal Trader]] · 2025-07-28 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-1-U-S--Thermal-vs--Met-Coal-Markets--Pricing-Benchmarks--Equity-Insights-e364ra1)
+[[The Coal Trader]] · 2025-07-28 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-1-U-S--Thermal-vs--Met-Coal-Markets--Pricing-Benchmarks--Equity-Insights-e364ra1) · [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

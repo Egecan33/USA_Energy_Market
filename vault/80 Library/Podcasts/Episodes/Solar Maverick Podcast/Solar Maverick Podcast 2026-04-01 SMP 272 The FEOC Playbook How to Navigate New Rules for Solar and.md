@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-04-01'
 duration_min: 42
 episode_url: https://solarmaverick.podbean.com/e/smp-272-the-feoc-playbook-how-to-navigate-new-rules-for-solar-and-storage/
+transcript: '[[Solar Maverick Podcast 2026-04-01 SMP 272 The FEOC Playbook How to Navigate New Rules for Solar and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-04-01 · [Listen](https://solarmaverick.podbean.com/e/smp-272-the-feoc-playbook-how-to-navigate-new-rules-for-solar-and-storage/)
+[[Solar Maverick Podcast]] · 2026-04-01 · [Listen](https://solarmaverick.podbean.com/e/smp-272-the-feoc-playbook-how-to-navigate-new-rules-for-solar-and-storage/) · [[Solar Maverick Podcast 2026-04-01 SMP 272 The FEOC Playbook How to Navigate New Rules for Solar and (Transcript)|Transcript]]
 
 Episode Summary:
 

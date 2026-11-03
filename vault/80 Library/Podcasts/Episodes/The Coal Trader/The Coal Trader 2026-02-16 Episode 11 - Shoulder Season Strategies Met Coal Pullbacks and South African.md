@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2026-02-16'
 duration_min: 51
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-11---Shoulder-Season-Strategies-Met-Coal-Pullbacks-and-South-African-Surges-e3f5ahe
+transcript: '[[The Coal Trader 2026-02-16 Episode 11 - Shoulder Season Strategies Met Coal Pullbacks and South African (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Coal Trader]] · 2026-02-16 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-11---Shoulder-Season-Strategies-Met-Coal-Pullbacks-and-South-African-Surges-e3f5ahe)
+[[The Coal Trader]] · 2026-02-16 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-11---Shoulder-Season-Strategies-Met-Coal-Pullbacks-and-South-African-Surges-e3f5ahe) · [[The Coal Trader 2026-02-16 Episode 11 - Shoulder Season Strategies Met Coal Pullbacks and South African (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

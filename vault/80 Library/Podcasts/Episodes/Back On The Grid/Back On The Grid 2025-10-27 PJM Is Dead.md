@@ -5,13 +5,14 @@ show: Back On The Grid
 date: '2025-10-27'
 duration_min: 35
 episode_url: https://podcasters.spotify.com/pod/show/backonthegrid/episodes/PJM-Is-Dead-e3a35ej
+transcript: '[[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Back On The Grid]] · 2025-10-27 · [Listen](https://podcasters.spotify.com/pod/show/backonthegrid/episodes/PJM-Is-Dead-e3a35ej)
+[[Back On The Grid]] · 2025-10-27 · [Listen](https://podcasters.spotify.com/pod/show/backonthegrid/episodes/PJM-Is-Dead-e3a35ej) · [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)|Transcript]]
 
 [[PJM Interconnection|PJM]] is dead. Long live PJM. If you already know about capacity markets, skip to the secret ending at 26:15. Otherwise, hope you enjoy the episode! And to future me listening back - remember [[Variable Resource Requirement Curve|VRR curve]] for demand.
 

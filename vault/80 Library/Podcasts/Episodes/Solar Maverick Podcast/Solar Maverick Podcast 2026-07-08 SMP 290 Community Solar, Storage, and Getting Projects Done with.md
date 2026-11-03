@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-07-08'
 duration_min: 54
 episode_url: https://solarmaverick.podbean.com/e/community-solar-storage-and-getting-projects-done-with-noelle-paige-of-aspen-power/
+transcript: '[[Solar Maverick Podcast 2026-07-08 SMP 290 Community Solar, Storage, and Getting Projects Done with (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-07-08 · [Listen](https://solarmaverick.podbean.com/e/community-solar-storage-and-getting-projects-done-with-noelle-paige-of-aspen-power/)
+[[Solar Maverick Podcast]] · 2026-07-08 · [Listen](https://solarmaverick.podbean.com/e/community-solar-storage-and-getting-projects-done-with-noelle-paige-of-aspen-power/) · [[Solar Maverick Podcast 2026-07-08 SMP 290 Community Solar, Storage, and Getting Projects Done with (Transcript)|Transcript]]
 
 In this episode of the Solar Maverick Podcast, Benoy Thanjan speaks with Noelle Paige, Vice President of Project Development at Aspen Power.
 

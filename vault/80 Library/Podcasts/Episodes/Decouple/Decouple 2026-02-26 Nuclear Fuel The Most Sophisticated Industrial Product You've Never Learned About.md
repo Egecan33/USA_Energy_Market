@@ -5,13 +5,14 @@ show: Decouple
 date: '2026-02-26'
 duration_min: 81
 episode_url: https://podcasters.spotify.com/pod/show/chris15401/episodes/Nuclear-Fuel-The-Most-Sophisticated-Industrial-Product-Youve-Never-Learned-About-e3fl145
+transcript: '[[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You''ve Never Learned About (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Decouple]] · 2026-02-26 · [Listen](https://podcasters.spotify.com/pod/show/chris15401/episodes/Nuclear-Fuel-The-Most-Sophisticated-Industrial-Product-Youve-Never-Learned-About-e3fl145)
+[[Decouple]] · 2026-02-26 · [Listen](https://podcasters.spotify.com/pod/show/chris15401/episodes/Nuclear-Fuel-The-Most-Sophisticated-Industrial-Product-Youve-Never-Learned-About-e3fl145) · [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)|Transcript]]
 
 Nuclear fuel is nothing like the coal or gas it replaces. Where fossil fuels are destroyed in combustion, nuclear fuel must survive years of continuous fission inside a reactor and come out the other end looking almost exactly as it went in. In this episode, fuel engineer Michael Seely breaks down how uranium dioxide pellets are made, why the fuel rod is one of the most sophisticated manufactured objects in the world, and how an industry that once ran more than half its fleet on leaking fuel pins methodically engineered its way to near-zero failure rates by 2010.
 

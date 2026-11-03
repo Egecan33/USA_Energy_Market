@@ -5,13 +5,14 @@ show: SunCast
 date: '2024-08-06'
 duration_min: 25
 episode_url: https://resourcelabs.co/suncast-episodes/726-community-solar-renewable-energy-at-a-discount-everyone-can-afford-aviv-shalgi-of-solar-simplified
+transcript: '[[SunCast 2024-08-06 726 Community Solar Renewable Energy At A Discount Everyone Can Afford; Aviv Shalgi (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2024-08-06 · [Listen](https://resourcelabs.co/suncast-episodes/726-community-solar-renewable-energy-at-a-discount-everyone-can-afford-aviv-shalgi-of-solar-simplified)
+[[SunCast]] · 2024-08-06 · [Listen](https://resourcelabs.co/suncast-episodes/726-community-solar-renewable-energy-at-a-discount-everyone-can-afford-aviv-shalgi-of-solar-simplified) · [[SunCast 2024-08-06 726 Community Solar Renewable Energy At A Discount Everyone Can Afford; Aviv Shalgi (Transcript)|Transcript]]
 
 You might think of community solar as a “Groupon for your energy bill” - you get discounted access to clean energy without needing to install solar panels, and leverage the buying power of a group purchase!
 

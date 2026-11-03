@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-08-14'
 duration_min: 53
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-08-14 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-08-14 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)|Transcript]]
 
 Two years ago this week, President Joe Biden signed the [[Inflation Reduction Act]], the largest investment in clean energy and climate mitigation in American history. It contained roughly two dozen new or expanded tax credits that will — if the forecasts bear out — provide hundreds of billions of dollars in funding over the next decade. The administration is now rushing to finalize those provisions before the November election.
 

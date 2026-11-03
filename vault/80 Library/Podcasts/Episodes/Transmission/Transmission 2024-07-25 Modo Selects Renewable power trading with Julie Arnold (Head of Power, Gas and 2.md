@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-07-25'
 duration_min: 46
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ao7a35xwsa
+transcript: '[[Transmission 2024-07-25 Modo Selects Renewable power trading with Julie Arnold (Head of Power, Gas and 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-07-25 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ao7a35xwsa)
+[[Transmission]] · 2024-07-25 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=ao7a35xwsa) · [[Transmission 2024-07-25 Modo Selects Renewable power trading with Julie Arnold (Head of Power, Gas and 2 (Transcript)|Transcript]]
 
 Curious about the world of power trading? The sector has undergone significant changes over the years and is continuing to evolve as the generation stack transforms. This episode explores the shift from manual trades to data-driven strategies and examines how these changes have impacted the market. We explore the complexities and strategies involved in power trading, focusing on the role of renewable energy in today’s trading landscape.
 

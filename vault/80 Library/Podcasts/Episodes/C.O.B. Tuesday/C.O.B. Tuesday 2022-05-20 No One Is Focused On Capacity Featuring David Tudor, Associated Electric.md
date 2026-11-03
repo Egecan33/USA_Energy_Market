@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2022-05-20'
 duration_min: 51
 episode_url: https://www.buzzsprout.com/1120160/episodes/10649176-no-one-is-focused-on-capacity-featuring-david-tudor-associated-electric-cooperative-inc.mp3
+transcript: '[[C.O.B. Tuesday 2022-05-20 No One Is Focused On Capacity Featuring David Tudor, Associated Electric (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[C.O.B. Tuesday]] · 2022-05-20 · [Listen](https://www.buzzsprout.com/1120160/episodes/10649176-no-one-is-focused-on-capacity-featuring-david-tudor-associated-electric-cooperative-inc.mp3)
+[[C.O.B. Tuesday]] · 2022-05-20 · [Listen](https://www.buzzsprout.com/1120160/episodes/10649176-no-one-is-focused-on-capacity-featuring-david-tudor-associated-electric-cooperative-inc.mp3) · [[C.O.B. Tuesday 2022-05-20 No One Is Focused On Capacity Featuring David Tudor, Associated Electric (Transcript)|Transcript]]
 
 We are powered up for a Special Edition COBT with our good friend, David Tudor. David is the Chief Executive Officer and General Manager of Associated [[Electric Cooperative]] Incorporated (AECI), a member-owned electric co-op serving two million customers in Missouri, Iowa and Oklahoma. David joined AECI in 2016 and has previously held positions at Champion Energy Services (CEO), ACES Power Marketing (CEO), and [[Pacific Gas and Electric|PG&E]] Energy Trading in his extensive energy career. It was a timely discussion given the recent blackout challenges Texas and other states are facing with summer weather heating up.
 

@@ -5,13 +5,14 @@ show: Volts
 date: '2021-11-19'
 duration_min: 25
 episode_url: https://www.volts.wtf/p/is-247-carbon-free-energy-the-right
+transcript: '[[Volts 2021-11-19 Is 24 7 carbon-free energy the right goal (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Volts]] · 2021-11-19 · [Listen](https://www.volts.wtf/p/is-247-carbon-free-energy-the-right)
+[[Volts]] · 2021-11-19 · [Listen](https://www.volts.wtf/p/is-247-carbon-free-energy-the-right) · [[Volts 2021-11-19 Is 24 7 carbon-free energy the right goal (Transcript)|Transcript]]
 
 Last week, I wrote an introduction to the hot new trend in energy: [[Hourly Matching|24/7 carbon-free energy]] (CFE), i.e., matching a company or city’s power consumption with production of clean electricity throughout the day, every hour of every day. If you haven’t read it yet, you’ll want to check it out before reading this post.
 

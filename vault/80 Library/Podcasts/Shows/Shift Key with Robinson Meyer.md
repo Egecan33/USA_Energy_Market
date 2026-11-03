@@ -20,7 +20,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Climate-focused publication, openly pro-transition; some episodes are climate po
 
 - Catalogued episodes: 158
 - Episode notes: 49
-- Transcripts: 45
+- Transcripts: 49
 - Mined episodes: 1
 
 ## Episodes

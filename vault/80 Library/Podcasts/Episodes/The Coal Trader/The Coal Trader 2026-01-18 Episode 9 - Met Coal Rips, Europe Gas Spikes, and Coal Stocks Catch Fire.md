@@ -5,13 +5,14 @@ show: The Coal Trader
 date: '2026-01-18'
 duration_min: 52
 episode_url: https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-9---Met-Coal-Rips--Europe-Gas-Spikes--and-Coal-Stocks-Catch-Fire-e3dq7cr
+transcript: '[[The Coal Trader 2026-01-18 Episode 9 - Met Coal Rips, Europe Gas Spikes, and Coal Stocks Catch Fire (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Coal Trader]] · 2026-01-18 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-9---Met-Coal-Rips--Europe-Gas-Spikes--and-Coal-Stocks-Catch-Fire-e3dq7cr)
+[[The Coal Trader]] · 2026-01-18 · [Listen](https://podcasters.spotify.com/pod/show/thecoaltrader/episodes/Episode-9---Met-Coal-Rips--Europe-Gas-Spikes--and-Coal-Stocks-Catch-Fire-e3dq7cr) · [[The Coal Trader 2026-01-18 Episode 9 - Met Coal Rips, Europe Gas Spikes, and Coal Stocks Catch Fire (Transcript)|Transcript]]
 
 Hosts: Matt Warder & Joe Aldina | Brought to you by the Clear Commodity Network
 

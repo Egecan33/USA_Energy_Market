@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -45,7 +45,7 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 
 - Catalogued episodes: 462
 - Episode notes: 60
-- Transcripts: 13
+- Transcripts: 44
 - Mined episodes: 0
 
 ## Episodes

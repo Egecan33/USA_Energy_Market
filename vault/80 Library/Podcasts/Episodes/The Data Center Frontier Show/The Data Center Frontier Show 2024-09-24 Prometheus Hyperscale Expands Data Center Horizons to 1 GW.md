@@ -5,13 +5,14 @@ show: The Data Center Frontier Show
 date: '2024-09-24'
 duration_min: 28
 episode_url: https://thedatacenterfrontiershow.podbean.com/e/prometheus-hyperscale-expands-data-center-horizons-to-1-gw/
+transcript: '[[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Data Center Frontier Show]] · 2024-09-24 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/prometheus-hyperscale-expands-data-center-horizons-to-1-gw/)
+[[The Data Center Frontier Show]] · 2024-09-24 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/prometheus-hyperscale-expands-data-center-horizons-to-1-gw/) · [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)|Transcript]]
 
 Prometheus Hyperscale is the new corporate entity formed this month which expands upon the footprint and the promise of the Wyoming Hyperscale White Box project, first reported on by DCF in 2022.
 

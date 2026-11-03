@@ -5,13 +5,14 @@ show: SunCast
 date: '2025-10-21'
 duration_min: 25
 episode_url: https://resourcelabs.co/suncast-episodes/866-are-batteries-the-new-substations-wartsilas-bold-vision-for-grid-scale-storage
+transcript: '[[SunCast 2025-10-21 866 Are Batteries the New Substations Wärtsilä’s Bold Vision for Grid-Scale Storage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2025-10-21 · [Listen](https://resourcelabs.co/suncast-episodes/866-are-batteries-the-new-substations-wartsilas-bold-vision-for-grid-scale-storage)
+[[SunCast]] · 2025-10-21 · [Listen](https://resourcelabs.co/suncast-episodes/866-are-batteries-the-new-substations-wartsilas-bold-vision-for-grid-scale-storage) · [[SunCast 2025-10-21 866 Are Batteries the New Substations Wärtsilä’s Bold Vision for Grid-Scale Storage (Transcript)|Transcript]]
 
 Storage Isn’t Backup—It’s Infrastructure
 

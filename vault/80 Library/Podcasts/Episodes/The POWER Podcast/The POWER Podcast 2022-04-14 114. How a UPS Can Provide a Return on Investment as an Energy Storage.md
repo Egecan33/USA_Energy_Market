@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-04-14'
 duration_min: 19
 episode_url: https://soundcloud.com/user-755104578/114-yaron-binder-vp-product-management-with-solaredge-critical-power
+transcript: '[[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2022-04-14 · [Listen](https://soundcloud.com/user-755104578/114-yaron-binder-vp-product-management-with-solaredge-critical-power)
+[[The POWER Podcast]] · 2022-04-14 · [Listen](https://soundcloud.com/user-755104578/114-yaron-binder-vp-product-management-with-solaredge-critical-power) · [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)|Transcript]]
 
 Uninterruptible power supply (UPS) systems are often installed to protect critical equipment and loads from power outages, and other voltage and current problems. Many UPS systems continuously regulate the input power, thereby maintaining a constant and uniform supply of electricity. UPS systems are typically used on computer hardware or other equipment where an unexpected power disruption could cause fatalities, serious business disruption, or data loss, such as at data centers, telecommunication facilities, hospitals, and power plants.
 While UPS systems have batteries and obviously store energy, they are not synonymous with standard battery energy storage systems that are commonly being added to the power grid these days. In fact, UPS systems are often not allowed to export power to the grid. However, that doesn’t mean they can’t serve a useful purpose in lowering energy bills and providing a return on investment to owners.

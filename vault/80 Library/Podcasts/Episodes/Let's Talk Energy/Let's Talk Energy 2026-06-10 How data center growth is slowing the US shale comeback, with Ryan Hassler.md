@@ -5,13 +5,14 @@ show: Let's Talk Energy
 date: '2026-06-10'
 duration_min: 43
 episode_url: https://pod.space/letstalkenergy/how-data-center-growth-is-slowing-the-us-shale-comeback-with-ryan-hassler-and-marauder-capitals-roe-patterson
+transcript: '[[Let''s Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Let's Talk Energy]] · 2026-06-10 · [Listen](https://pod.space/letstalkenergy/how-data-center-growth-is-slowing-the-us-shale-comeback-with-ryan-hassler-and-marauder-capitals-roe-patterson)
+[[Let's Talk Energy]] · 2026-06-10 · [Listen](https://pod.space/letstalkenergy/how-data-center-growth-is-slowing-the-us-shale-comeback-with-ryan-hassler-and-marauder-capitals-roe-patterson) · [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)|Transcript]]
 
 Let’s Talk Energy and dig into the companies that are drilling, [[Hydraulic Fracturing|fracking]] and producing oil and gas in the US shale plays. Oil and gas companies working onshore US are cautiously increasing activity to bring on more production, incentivized by the currently high prices for oil. While the price outlook remains highly fluid, the continued conflict in the Middle East and the need to refill the resulting 1-billion-barrel deficit in global storage levels is giving CEO’s confidence to marginally increase production. But, as many listeners know, oil companies don’t drill wells, hook them into pipelines, or do many of the other things that are needed to get oil and gas flowing out of the ground – they pay oilfield service companies to do that work.
 

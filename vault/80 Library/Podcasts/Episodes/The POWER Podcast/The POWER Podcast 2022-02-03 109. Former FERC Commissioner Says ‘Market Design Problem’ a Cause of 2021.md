@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2022-02-03'
 duration_min: 24
 episode_url: https://soundcloud.com/user-755104578/109-former-ferc-commissioner-says-market-design-problem-a-cause-of-2021-texas-power-crisis
+transcript: '[[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2022-02-03 · [Listen](https://soundcloud.com/user-755104578/109-former-ferc-commissioner-says-market-design-problem-a-cause-of-2021-texas-power-crisis)
+[[The POWER Podcast]] · 2022-02-03 · [Listen](https://soundcloud.com/user-755104578/109-former-ferc-commissioner-says-market-design-problem-a-cause-of-2021-texas-power-crisis) · [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)|Transcript]]
 
 In February 2021, a severe cold weather event, known as [[Winter Storm Uri]], caused numerous power outages, derates, or failures to start at electric generating plants scattered across Texas and the south-central U.S. The [[Electric Reliability Council of Texas]] (ERCOT), which manages the power supply for about 90% of the load in Texas, ordered a total of 20,000 MW of rolling blackouts in an effort to prevent grid collapse. According to the [[Federal Energy Regulatory Commission]] (FERC), this was “the largest manually controlled load shedding event in U.S. history.” More than 4.5 million people in Texas lost power—some for as long as four days. The [[National Oceanic and Atmospheric Administration]]’s National Centers for Environmental Information reported that the event resulted in 226 deaths nationwide and cost an estimated $24 billion.
 There has been a lot of finger pointing surrounding the blackouts that occurred. Several studies have been done into the causes, including one spearheaded by FERC, the North American Electric Reliability Corp. ([[North American Electric Reliability Corporation|NERC]]), and NERC’s regional entities. The key finding from the FERC/NERC report was that a critical need exists “for stronger mandatory electric reliability standards, particularly with respect to generator cold weather-critical components and systems.” The study found that a combination of freezing issues (44.2%) and fuel issues (31.4%) caused 75.6% of the unplanned generating unit outages, derates, and failures to start.

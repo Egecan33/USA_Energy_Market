@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -44,7 +44,7 @@ Price reporter's editorial voice with policymaker and industry guests.
 
 - Catalogued episodes: 375
 - Episode notes: 15
-- Transcripts: 9
+- Transcripts: 13
 - Mined episodes: 0
 
 ## Episodes

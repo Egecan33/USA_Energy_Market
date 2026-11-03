@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -37,7 +37,7 @@ Branded show from GridX, a utility billing vendor.
 
 - Catalogued episodes: 87
 - Episode notes: 3
-- Transcripts: 2
+- Transcripts: 3
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: CleanLaw
 date: '2026-10-01'
 duration_min: 66
 episode_url: https://soundcloud.com/user-995691545/ep-118-powering-ai-and-the
+transcript: '[[CleanLaw 2026-10-01 EP 118 — Powering AI and the Energy Transition Why Permitting Reform Matters (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[CleanLaw]] · 2026-10-01 · [Listen](https://soundcloud.com/user-995691545/ep-118-powering-ai-and-the)
+[[CleanLaw]] · 2026-10-01 · [Listen](https://soundcloud.com/user-995691545/ep-118-powering-ai-and-the) · [[CleanLaw 2026-10-01 EP 118 — Powering AI and the Energy Transition Why Permitting Reform Matters (Transcript)|Transcript]]
 
 Electricity demand is surging, driven by data centers and the broader shift toward [[Electrification|electrification]]. The United States faces a critical question: can the country build the energy infrastructure it needs fast enough to support economic growth while advancing the clean energy transition?
 

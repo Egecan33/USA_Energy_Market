@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2023-04-20'
 duration_min: 54
 episode_url: https://traffic.megaphone.fm/PSMI1258053729.mp3?updated=1681964823
+transcript: '[[Catalyst with Shayle Kann 2023-04-20 How to build more hydropower (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2023-04-20 · [Listen](https://traffic.megaphone.fm/PSMI1258053729.mp3?updated=1681964823)
+[[Catalyst with Shayle Kann]] · 2023-04-20 · [Listen](https://traffic.megaphone.fm/PSMI1258053729.mp3?updated=1681964823) · [[Catalyst with Shayle Kann 2023-04-20 How to build more hydropower (Transcript)|Transcript]]
 
 [[Conventional Hydropower|Hydropower]] is the world’s largest source of renewable electricity today, according to the [[International Energy Agency|IEA]]. Like gas [[Peaking Power Plant|peaker]] plants, it’s highly dispatchable, meaning it can complement intermittent renewables like wind and solar.
 

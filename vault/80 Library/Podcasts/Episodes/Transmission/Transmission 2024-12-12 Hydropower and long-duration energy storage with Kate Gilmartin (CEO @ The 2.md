@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-12-12'
 duration_min: 38
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=tju2197hwn
+transcript: '[[Transmission 2024-12-12 Hydropower and long-duration energy storage with Kate Gilmartin (CEO @ The 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-12-12 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=tju2197hwn)
+[[Transmission]] · 2024-12-12 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=tju2197hwn) · [[Transmission 2024-12-12 Hydropower and long-duration energy storage with Kate Gilmartin (CEO @ The 2 (Transcript)|Transcript]]
 
 [[Conventional Hydropower|Hydropower]] is a renewable, reliable source of energy that consistently meets [[Peak Demand|peak demand]] while also offering long-duration, high-capacity storage and generation solutions for Great Britain. From tidal range systems to [[Pumped Storage Hydropower|pumped hydro]], hydropower encompasses a range of proven technologies with predictable performance and a track record of durability. The question now is: what must change to fully harness the potential of these invaluable energy assets?
 

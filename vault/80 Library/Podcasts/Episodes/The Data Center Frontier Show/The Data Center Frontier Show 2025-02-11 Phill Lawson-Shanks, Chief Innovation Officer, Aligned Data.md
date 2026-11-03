@@ -5,13 +5,14 @@ show: The Data Center Frontier Show
 date: '2025-02-11'
 duration_min: 32
 episode_url: https://thedatacenterfrontiershow.podbean.com/e/phill-lawson-shanks-chief-innovation-officer-aligned-data-centers-talks-ai-hyperscalers-sustainability-smr-nuclear-latam/
+transcript: '[[The Data Center Frontier Show 2025-02-11 Phill Lawson-Shanks, Chief Innovation Officer, Aligned Data (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The Data Center Frontier Show]] · 2025-02-11 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/phill-lawson-shanks-chief-innovation-officer-aligned-data-centers-talks-ai-hyperscalers-sustainability-smr-nuclear-latam/)
+[[The Data Center Frontier Show]] · 2025-02-11 · [Listen](https://thedatacenterfrontiershow.podbean.com/e/phill-lawson-shanks-chief-innovation-officer-aligned-data-centers-talks-ai-hyperscalers-sustainability-smr-nuclear-latam/) · [[The Data Center Frontier Show 2025-02-11 Phill Lawson-Shanks, Chief Innovation Officer, Aligned Data (Transcript)|Transcript]]
 
 In the latest episode of the [[Data Center]] Frontier Show podcast, DCF Editor-in-Chief Matt Vincent sits down with Phill Lawson-Shanks, Chief Innovation Officer at Aligned Data Centers, for a wide-ranging discussion that touches on some of the most pressing trends and challenges shaping the future of the data center industry.
 

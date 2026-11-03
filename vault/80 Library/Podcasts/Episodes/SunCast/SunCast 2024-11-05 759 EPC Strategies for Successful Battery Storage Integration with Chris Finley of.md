@@ -5,13 +5,14 @@ show: SunCast
 date: '2024-11-05'
 duration_min: 24
 episode_url: https://resourcelabs.co/suncast-episodes/759-epc-strategies-for-successful-battery-storage-integration-with-chris-finley-of-trugrid
+transcript: '[[SunCast 2024-11-05 759 EPC Strategies for Successful Battery Storage Integration with Chris Finley of (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2024-11-05 · [Listen](https://resourcelabs.co/suncast-episodes/759-epc-strategies-for-successful-battery-storage-integration-with-chris-finley-of-trugrid)
+[[SunCast]] · 2024-11-05 · [Listen](https://resourcelabs.co/suncast-episodes/759-epc-strategies-for-successful-battery-storage-integration-with-chris-finley-of-trugrid) · [[SunCast 2024-11-05 759 EPC Strategies for Successful Battery Storage Integration with Chris Finley of (Transcript)|Transcript]]
 
 The growing demand for energy storage has transformed the renewable energy sector, but what are the key steps to successfully executing [[Battery Energy Storage System|battery storage]] projects? TruGrid (formerly SunGrid) specializes in the seamless integration of battery systems into solar projects as an [[Engineering Procurement and Construction Contract|EPC]] (Engineering, Procurement, and Construction) provider. Their proactive approach to integration and planning minimizes risks and streamlines commissioning.
 

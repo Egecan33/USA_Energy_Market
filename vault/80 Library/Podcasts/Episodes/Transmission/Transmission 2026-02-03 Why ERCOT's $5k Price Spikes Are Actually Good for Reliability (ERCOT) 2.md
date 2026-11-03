@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-02-03'
 duration_min: 46
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=14c74pxskh
+transcript: '[[Transmission 2026-02-03 Why ERCOT''s $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2026-02-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=14c74pxskh)
+[[Transmission]] · 2026-02-03 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=14c74pxskh) · [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)|Transcript]]
 
 Transmission is getting a glow up and we want to hear from you what we can improve. Help us by filling in this short survey. https://form.typeform.com/to/kCdj85iK?typeform-source=www.linkedin.com
 

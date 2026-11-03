@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -35,7 +35,7 @@ Deal-news publisher whose guests are market participants.
 
 - Catalogued episodes: 218
 - Episode notes: 5
-- Transcripts: 1
+- Transcripts: 5
 - Mined episodes: 0
 
 ## Episodes

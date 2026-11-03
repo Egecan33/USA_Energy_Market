@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2019-01-26'
 duration_min: 20
 episode_url: https://soundcloud.com/user-755104578/community-solar-power-offers-the-best-of-both-worlds-laura-stern
+transcript: '[[The POWER Podcast 2019-01-26 23. Community Solar Power Offers the ‘Best of Both Worlds’ - Laura Stern (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2019-01-26 · [Listen](https://soundcloud.com/user-755104578/community-solar-power-offers-the-best-of-both-worlds-laura-stern)
+[[The POWER Podcast]] · 2019-01-26 · [Listen](https://soundcloud.com/user-755104578/community-solar-power-offers-the-best-of-both-worlds-laura-stern) · [[The POWER Podcast 2019-01-26 23. Community Solar Power Offers the ‘Best of Both Worlds’ - Laura Stern (Transcript)|Transcript]]
 
 Community Solar Power Offers the ‘Best of Both Worlds.’
 Laura Stern, co-founder and president of Nautilus Solar Energy, was a guest on The POWER Podcast. Founded in 2006, Nautilus is a leading acquirer, developer, and operator of community solar projects. During the past five months, the company has acquired community solar projects in Minnesota, Massachusetts, New York, Maryland, and Rhode Island.

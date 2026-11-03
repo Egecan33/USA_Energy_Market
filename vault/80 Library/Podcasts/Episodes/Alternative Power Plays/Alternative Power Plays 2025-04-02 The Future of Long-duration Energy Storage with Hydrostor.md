@@ -5,13 +5,14 @@ show: Alternative Power Plays
 date: '2025-04-02'
 duration_min: 31
 episode_url: https://share.transistor.fm/s/d749e44a
+transcript: '[[Alternative Power Plays 2025-04-02 The Future of Long-duration Energy Storage with Hydrostor (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Alternative Power Plays]] · 2025-04-02 · [Listen](https://share.transistor.fm/s/d749e44a)
+[[Alternative Power Plays]] · 2025-04-02 · [Listen](https://share.transistor.fm/s/d749e44a) · [[Alternative Power Plays 2025-04-02 The Future of Long-duration Energy Storage with Hydrostor (Transcript)|Transcript]]
 
 As the world increasingly moves toward cleaner energy solutions, the demand for [[Long-Duration Energy Storage|long-duration energy storage]] is at an all-time high. [[Hydrostor]], a global leader in [[Compressed Air Energy Storage|compressed air energy storage]], is addressing this challenge by providing scalable, efficient, and sustainable alternatives to traditional battery technology.
 

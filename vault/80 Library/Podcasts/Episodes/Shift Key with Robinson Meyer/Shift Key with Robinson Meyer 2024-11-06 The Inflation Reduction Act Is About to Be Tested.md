@@ -5,13 +5,14 @@ show: Shift Key with Robinson Meyer
 date: '2024-11-06'
 duration_min: 46
 episode_url: https://heatmap.news/
+transcript: '[[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-11-06 · [Listen](https://heatmap.news/)
+[[Shift Key with Robinson Meyer]] · 2024-11-06 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)|Transcript]]
 
 Last night, [[Donald Trump]] secured a second term in the White House. He campaigned on an aggressively pro-fossil -fuel agenda, promising to repeal the [[Inflation Reduction Act]], Biden’s landmark 2022 climate law, and roll back [[Environmental Protection Agency]] rules governing power plant and car and truck pollution.
 

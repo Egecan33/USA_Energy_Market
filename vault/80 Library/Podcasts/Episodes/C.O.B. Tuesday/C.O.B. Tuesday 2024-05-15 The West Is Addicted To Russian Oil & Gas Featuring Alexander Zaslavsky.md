@@ -5,13 +5,14 @@ show: C.O.B. Tuesday
 date: '2024-05-15'
 duration_min: 61
 episode_url: https://www.buzzsprout.com/1120160/episodes/15070199-the-west-is-addicted-to-russian-oil-gas-featuring-alexander-zaslavsky-horizon-engage-gabe-collins-rice-university.mp3
+transcript: '[[C.O.B. Tuesday 2024-05-15 The West Is Addicted To Russian Oil & Gas Featuring Alexander Zaslavsky (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[C.O.B. Tuesday]] · 2024-05-15 · [Listen](https://www.buzzsprout.com/1120160/episodes/15070199-the-west-is-addicted-to-russian-oil-gas-featuring-alexander-zaslavsky-horizon-engage-gabe-collins-rice-university.mp3)
+[[C.O.B. Tuesday]] · 2024-05-15 · [Listen](https://www.buzzsprout.com/1120160/episodes/15070199-the-west-is-addicted-to-russian-oil-gas-featuring-alexander-zaslavsky-horizon-engage-gabe-collins-rice-university.mp3) · [[C.O.B. Tuesday 2024-05-15 The West Is Addicted To Russian Oil & Gas Featuring Alexander Zaslavsky (Transcript)|Transcript]]
 
 Today we had the pleasure of welcoming back Alexander Zaslavsky, Co-Founder and Managing Partner of Horizon Engage. Alex established Horizon Engage in 2003 and specializes in energy politics in Russia and the former Soviet Union. Horizon Engage merges tech and geopolitical expertise to provide country insights, data on how sanctions and counter sanctions impact your business, security analysis and advisory solutions. To help navigate a meaty Russian/Central Asian/Middle Eastern geopolitical discussion, we called on our good friend Gabe Collins to jump in as a cohost. As you may know, Gabe is a Baker Botts Fellow in Energy and Environmental Regulatory Affairs at Rice University’s Baker Institute for Public Policy. We were thrilled to visit with Alex and Gabe.
 

@@ -5,13 +5,14 @@ show: Super-Spiked Podcast
 date: '2023-06-24'
 duration_min: 16
 episode_url: https://arjunmurti.substack.com/p/super-spiked-videopods-ep26-opec
+transcript: '[[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Super-Spiked Podcast]] · 2023-06-24 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep26-opec)
+[[Super-Spiked Podcast]] · 2023-06-24 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep26-opec) · [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)|Transcript]]
 
 This week's video brings together our last two written posts that questioned the market's obsession with [[Organization of the Petroleum Exporting Countries|OPEC]] noise and short-term inventory changes, especially when contemplating the potential for an oil super-cycle. We observe that inventory movements drive the front-end of the curve, but do not offer insight on the long-term cycle. It is the long-end of the forward that gives the [[Signal Energy|signal]] as to whether we are in a trading market or a super cycle. So far, it is the former; hence our use of the "Super Vol" rather than "Super Cycle" phraseology.
 

@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Law firm marketing its [[Project Finance|project finance]] practice, so the view
 
 - Catalogued episodes: 373
 - Episode notes: 34
-- Transcripts: 26
+- Transcripts: 34
 - Mined episodes: 2
 
 ## Episodes

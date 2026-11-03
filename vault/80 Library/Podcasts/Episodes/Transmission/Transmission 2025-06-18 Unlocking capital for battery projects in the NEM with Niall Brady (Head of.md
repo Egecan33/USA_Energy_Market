@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-06-18'
 duration_min: 33
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=q26nqj2fmk
+transcript: '[[Transmission 2025-06-18 Unlocking capital for battery projects in the NEM with Niall Brady (Head of (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-06-18 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=q26nqj2fmk)
+[[Transmission]] · 2025-06-18 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=q26nqj2fmk) · [[Transmission 2025-06-18 Unlocking capital for battery projects in the NEM with Niall Brady (Head of (Transcript)|Transcript]]
 
 Raising capital for grid-scale storage in Australia is a balancing act. Projects need to navigate volatile wholesale prices, tight grid constraints and uncertain policy timelines while still delivering reliable returns.
 

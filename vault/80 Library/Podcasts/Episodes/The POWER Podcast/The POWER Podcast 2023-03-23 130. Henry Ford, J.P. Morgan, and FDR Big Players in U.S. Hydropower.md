@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-03-23'
 duration_min: 26
 episode_url: https://soundcloud.com/user-755104578/130-bob-underwood
+transcript: '[[The POWER Podcast 2023-03-23 130. Henry Ford, J.P. Morgan, and FDR Big Players in U.S. Hydropower (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2023-03-23 · [Listen](https://soundcloud.com/user-755104578/130-bob-underwood)
+[[The POWER Podcast]] · 2023-03-23 · [Listen](https://soundcloud.com/user-755104578/130-bob-underwood) · [[The POWER Podcast 2023-03-23 130. Henry Ford, J.P. Morgan, and FDR Big Players in U.S. Hydropower (Transcript)|Transcript]]
 
 You may not expect to hear names like Henry Ford and [[JPMorgan Chase|J.P. Morgan]] mentioned when studying the history of [[Conventional Hydropower|hydropower]]. You might know that President Franklin Delano Roosevelt signed the [[Tennessee Valley Authority Act]] in 1933, establishing the [[Tennessee Valley Authority]] (TVA), which has 29 power-generating dams in its power system, but you may not realize how much of a role FDR played in other hydropower projects. It’s frankly an understatement to say all three of these men were hugely important in the development of U.S. hydropower.
 “I almost guarantee that most people do not realize that Henry Ford was such a significant player. He was a strong proponent of hydropower. He looked at water as free,” Bob Underwood, author of the book [[Day-Ahead Market|DAM]] IT! Electrifying America and Taming Her Waterways, said as a guest on The POWER Podcast. “He was experimenting with hydropower from the time he was a kid. He went on to develop 30 different hydroelectric facilities—small and large.”

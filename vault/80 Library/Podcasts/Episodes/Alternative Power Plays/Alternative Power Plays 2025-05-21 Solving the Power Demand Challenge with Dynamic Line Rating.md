@@ -5,13 +5,14 @@ show: Alternative Power Plays
 date: '2025-05-21'
 duration_min: 33
 episode_url: https://share.transistor.fm/s/dcca197b
+transcript: '[[Alternative Power Plays 2025-05-21 Solving the Power Demand Challenge with Dynamic Line Rating (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Alternative Power Plays]] · 2025-05-21 · [Listen](https://share.transistor.fm/s/dcca197b)
+[[Alternative Power Plays]] · 2025-05-21 · [Listen](https://share.transistor.fm/s/dcca197b) · [[Alternative Power Plays 2025-05-21 Solving the Power Demand Challenge with Dynamic Line Rating (Transcript)|Transcript]]
 
 How can digital infrastructure unlock electric grid capacity? Dynamic line ratings, or [[Dynamic Line Rating|DLR]], is a technology used by utilities to optimize the electrical carrying capacity of power lines. DLR helps them account for real-time issues like weather and dynamically adjust the maximum capacity for a line.
 

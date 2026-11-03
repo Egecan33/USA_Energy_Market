@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2024-02-15'
 duration_min: 31
 episode_url: https://soundcloud.com/user-755104578/155-improving-nuclear-plant-construction-processes-how-to-build-projects-more-efficiently
+transcript: '[[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2024-02-15 · [Listen](https://soundcloud.com/user-755104578/155-improving-nuclear-plant-construction-processes-how-to-build-projects-more-efficiently)
+[[The POWER Podcast]] · 2024-02-15 · [Listen](https://soundcloud.com/user-755104578/155-improving-nuclear-plant-construction-processes-how-to-build-projects-more-efficiently) · [[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)|Transcript]]
 
 If you have paid any attention to nuclear power plant construction projects over the years, you know that there is a long history of cost overruns and schedule delays on many of them. In fact, many nuclear power plants that were planned in the 1960s and 1970s were never completed, even after millions (or billions) of dollars were spent on development. As POWER previously reported, by 1983, several factors including project management deficiencies prompted the delay or cancellation of more than 100 nuclear units planned in the U.S.—nearly 45% of total commercial capacity previously ordered.
 Yet, at least one construction expert believes nuclear power plants can be built on time and on budget. “To me, nuclear should be far, far more competitive than it is,” Todd Zabelle, a 30-plus-year veteran of the construction industry and author of the book Built to Fail: Why Construction Projects Take So Long, Cost Too Much, and How to Fix It, said as a guest on The POWER Podcast.

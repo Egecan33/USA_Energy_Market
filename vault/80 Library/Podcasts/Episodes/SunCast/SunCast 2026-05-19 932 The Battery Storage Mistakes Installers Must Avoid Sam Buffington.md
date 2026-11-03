@@ -5,13 +5,14 @@ show: SunCast
 date: '2026-05-19'
 duration_min: 21
 episode_url: https://resourcelabs.co/suncast-episodes/932-the-battery-storage-mistakes-installers-must-avoid-sam-buffington
+transcript: '[[SunCast 2026-05-19 932 The Battery Storage Mistakes Installers Must Avoid Sam Buffington (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[SunCast]] · 2026-05-19 · [Listen](https://resourcelabs.co/suncast-episodes/932-the-battery-storage-mistakes-installers-must-avoid-sam-buffington)
+[[SunCast]] · 2026-05-19 · [Listen](https://resourcelabs.co/suncast-episodes/932-the-battery-storage-mistakes-installers-must-avoid-sam-buffington) · [[SunCast 2026-05-19 932 The Battery Storage Mistakes Installers Must Avoid Sam Buffington (Transcript)|Transcript]]
 
 [[Battery Energy Storage System|Battery storage]] is becoming one of the most complicated sales conversations in residential solar.
 

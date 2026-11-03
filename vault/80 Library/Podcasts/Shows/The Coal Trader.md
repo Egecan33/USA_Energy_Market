@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -41,7 +41,7 @@ Commodity media network whose hosts come from the trade.
 
 - Catalogued episodes: 26
 - Episode notes: 7
-- Transcripts: 4
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes

@@ -5,13 +5,14 @@ show: Catalyst with Shayle Kann
 date: '2022-08-05'
 duration_min: 58
 episode_url: https://traffic.megaphone.fm/PSMI5860946400.mp3?updated=1659731596
+transcript: '[[Catalyst with Shayle Kann 2022-08-05 What the Inflation Reduction Act of 2022 would mean for climatetech (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Catalyst with Shayle Kann]] · 2022-08-05 · [Listen](https://traffic.megaphone.fm/PSMI5860946400.mp3?updated=1659731596)
+[[Catalyst with Shayle Kann]] · 2022-08-05 · [Listen](https://traffic.megaphone.fm/PSMI5860946400.mp3?updated=1659731596) · [[Catalyst with Shayle Kann 2022-08-05 What the Inflation Reduction Act of 2022 would mean for climatetech (Transcript)|Transcript]]
 
 The $369 billion climate and tax bill from Sen. Joe Manchin III and Senate Majority Leader Chuck Schumer caught everyone by surprise. Democrats had abandoned their climate legislation last month after Manchin, a must-have vote for Democrats, signaled his opposition to it.
 

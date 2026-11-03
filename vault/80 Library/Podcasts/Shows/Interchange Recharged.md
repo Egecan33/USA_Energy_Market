@@ -20,7 +20,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 
 - Catalogued episodes: 357
 - Episode notes: 51
-- Transcripts: 44
+- Transcripts: 50
 - Mined episodes: 2
 
 ## Episodes
