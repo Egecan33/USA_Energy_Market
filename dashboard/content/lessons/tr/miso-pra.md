@@ -5,6 +5,7 @@ title: "MISO: mevsimsel müzayede ve RBDC"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "MISO BPM-011 Resource Adequacy, r35, yürürlük 2026-10-01"
@@ -297,7 +298,7 @@ Dört mevsim tam Net CONE'u öder. Yine de 1 MW'ın yıllık gelirinin %81'i sum
 | 0 | 792.73 |
 | 1,000 | 531.38 |
 | 2,000 | 356.20 |
-| 4,415 | 135.59 |
+| 4,414.7 | 135.59 |
 
 Şekil, gerçek sonucu tahmin etmez. Gerçekte +%3.2'de summer \$424.30 oldu. Burada görülmesi gereken, fiyatın sıfıra düşmeden yavaşça inmesidir. Dikey eğride aynı noktada fiyat \$1'dir.
 
@@ -347,7 +348,7 @@ Dört mevsim tam Net CONE'u öder. Yine de 1 MW'ın yıllık gelirinin %81'i sum
 
 - ISAC = 68 × 0.20 + 72 × 0.80 = 71.2 MW.
 - SAC = 71.2 × 0.99 = 70.49 MW.
-- Summer geliri: 70.49 × \$424.30 × 92 = \$2,751,541, yani \$2.752 milyon.
+- Summer geliri: 70.488 × \$424.30 × 92 = \$2,751,541, yani \$2.752 milyon.
 - Tier 2 10 MW düşerse ISAC 63.2 MW olur. Tier 1 10 MW düşerse 69.2 MW. Aynı kayıp sıkışık saatte dört kat pahalıdır.
 
 **8. LSE faturası. Gerçek ACP, örnek MW.** Summer'da Final PRMR 1,000 MW, self-schedule edilmiş ZRC 950 MW, hepsi aynı zone'da.

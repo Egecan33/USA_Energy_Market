@@ -5,6 +5,7 @@ title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [vrr-egrisi]
 sources:
   - title: "PJM OATT Attachment DD, sayfa damgası Effective Date 4/29/2026, Docket ER26-1556-000"
@@ -92,7 +93,7 @@ Zincir yedi halkadır. Her halka bir sonrakinin girdisini üretir.
 3. **Gereksinim.** Zirve tahmini × FPR, **Reliability Requirement**'ı verir. Bu sayıyı kimse doğrudan ödemez. Eğrinin yerini belirler. **FRR** (Fixed Resource Requirement) seçen yük sağlayıcılar kapasitesini müzayede dışında karşıladığı için, RPM'de alınacak miktardan düşülürler.
 4. **Yerel gereksinim.** **LDA** (Locational Deliverability Area), iletim kısıtı olabilecek alt bölgedir. **CETO** (Capacity Emergency Transfer Objective) LDA'nın ithal etmesi gereken MW'dır. **CETL** (Capacity Emergency Transfer Limit) ithal edebileceği MW'dır. CETL < 1.15 × CETO ise veya LDA son üç BRA'dan birinde Locational Price Adder aldıysa, LDA kendi eğrisini alır. MAAC, EMAAC ve SWMAAC her zaman kendi eğrisini alır.
 5. **Maliyet çıpası.** **Reference Resource**, tek GE 7HA türbinli, çift yakıtlı bir **CT**'dir (combustion turbine, gaz türbini). **CONE** (Cost of New Entry) bu santralin levelized yıllık gelir ihtiyacıdır. **Net E&AS Revenue Offset** (Energy and Ancillary Services), santralin enerji ve yan hizmetlerden kazanacağı net gelirin simülasyonudur. **Net CONE** ikisinin farkıdır: kapasiteden gelmesi gereken para.
-6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altında yüksektir, gereksinimin üstünde iki eğimli çizgiyle sıfıra iner. Tarife eğriyi "a series of maximum prices" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
+6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altına kadar yüksek kalır. Düşüş gereksinimin hemen altında başlar ve iki eğimli çizgiyle gereksinimin üstünde sıfıra iner. Tarife eğriyi "a series of maximum prices" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
 7. **Collar.** 2026/27'den 2029/30'a kadar tarife eğriyi yatay bir tavan ve tabanla keser. Tavan ve taban ICAP cinsinden sabittir: \$256.75 ve \$138.25/MW-day. UCAP fiyatı, referans kaynağın puanına bölünerek çıkar. Tarife 2030/31'den itibaren collar içermez. O yılın BRA penceresi 2027-05-12'de açılıyor. Uzatma olup olmayacağı 2026-11-01 itibarıyla belli değil.
 
 Arz tarafı, teklif tavanları ve takas bir sonraki dersin, RPM müzayedesinin konusudur. Burada yalnızca eğriyi kuruyoruz.

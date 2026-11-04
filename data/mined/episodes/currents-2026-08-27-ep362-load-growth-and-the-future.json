@@ -1,0 +1,638 @@
+{
+  "episode_id": "currents-2026-08-27-ep362-load-growth-and-the-future",
+  "one_liner": "A single capacity price paid to new and existing plants alike cannot survive fast load growth politically, so new supply will be paid for outside the markets and capacity prices for incumbents will disappoint.",
+  "summary": "Jim Berger of Norton Rose Fulbright interviews Brent Nelson, who leads the long-term market view team at Ascend Analytics, a software and consulting firm that sells price forecasts. Nelson opens by saying the US has no energy shortage, only a capacity crunch in specific hours of some years, so gigawatts added do not help unless they serve those hours. Capacity markets exist to plan ahead and to fill the revenue gap of fixed costs that energy prices do not cover; ERCOT fills the same gap with scarcity pricing. His central argument is that once load growth requires new entry, a competitive market that sets the net cost of new entry as a clearing price paid to the whole fleet produces an affordability crisis and political backlash, visible in PJM as state exit threats, governance fights and price collars. He expects a bifurcation that pays for new generation separately from the existing stack. He reads ERCOT's scarcity revenue and its stabilization proposals as the same whole-stack design, and notes ERCOT and PJM moving toward bring-your-own-generation rules for new load. CAISO, SPP, New York and MISO already procure new capacity outside the market through mandates, owned-or-contracted rules, the Index Storage Credit and rate base. He argues data centers are unfairly blamed, since any load growth would cause the same problem. He expects curtailable interconnections to spread, with curtailment lasting a few hours a year and mostly in rare winter storms, so data centers may pair them with behind-the-meter storage. If new generation is paid outside markets everywhere, capacity prices left for existing plants will be lower than owners hope. He doubts data center load is durable at today's growth rate because AI providers will compete on cost and shift work in time and space. On forecasting, he trusts precision modeling for about three years, layers long-run competitive equilibrium on later years, treats new-build cost as a ceiling on capture prices, and warns that forecasts promising 20% returns ignore competition.",
+  "why_it_matters": "For anyone underwriting capacity revenue or a merchant tail in PJM or ERCOT, the episode argues that the political ceiling on paying new-entry costs to the whole fleet, plus bring-your-own-generation and curtailable interconnection rules, will move new-build compensation out of the market and cap what existing plants earn. It also gives a usable rule for long-dated forecasts: new-build cost bounds capture prices. The source is a forecaster whose business is selling these views, interviewed by a project finance law firm.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "demand-load-growth",
+    "regional-markets",
+    "project-finance-development",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Brent Nelson",
+      "role": "Senior Managing Director, Market Intelligence",
+      "org": "Ascend Analytics"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "Ascend Analytics and the guest's role",
+      "summary": "Nelson describes Ascend as a software and consulting firm supporting power-sector financial decisions from bidding to long-term investment, and his team as the long-term market view group."
+    },
+    {
+      "at": "00:01:05",
+      "title": "Capacity, not energy, is the constraint",
+      "summary": "After 20 years of flat load, rapid growth exposes a capacity crunch in specific hours of some years; resources must serve those hours, so nameplate gigawatts are a poor measure."
+    },
+    {
+      "at": "00:02:13",
+      "title": "What a capacity market does and the revenue gap",
+      "summary": "Capacity markets plan supply years ahead and fill the fixed-cost revenue gap left by energy prices; ERCOT fills the same gap through scarcity pricing."
+    },
+    {
+      "at": "00:04:14",
+      "title": "Why paying net CONE to the whole fleet breaks politically",
+      "summary": "When new entry is needed, a clearing price at net cost of new entry paid to all generation creates an affordability backlash in PJM; Nelson expects new and existing supply to be priced separately and says data centers are unfairly blamed."
+    },
+    {
+      "at": "00:06:24",
+      "title": "How ERCOT, PJM, CAISO, SPP, New York and MISO pay for new capacity",
+      "summary": "ERCOT's scarcity revenue is a just-in-time whole-stack capacity payment; ERCOT and PJM are moving toward bring-your-own-generation rules; other regions procure new capacity outside markets through mandates, owned-or-contracted requirements, subsidies and rate base."
+    },
+    {
+      "at": "00:09:55",
+      "title": "Curtailable interconnection and bring your own generation for large loads",
+      "summary": "Nelson expects curtailable interconnections and bring-your-own-generation programs to spread, notes curtailment would run a few hours a year, and argues that new supply paid outside markets leaves capacity markets pricing only existing plants."
+    },
+    {
+      "at": "00:13:07",
+      "title": "Load growth beyond data centers and its durability",
+      "summary": "Non-AI load growth varies by place; small and organic load still faces the structural problem; AI demand growth may slow as providers compete on cost and shift compute in time and location."
+    },
+    {
+      "at": "00:16:29",
+      "title": "Forecasting under political and long-horizon uncertainty",
+      "summary": "Missing-money models ignore willingness to pay; forecasts must get price-setting at the supply edge and the way new capacity is paid for right, as MISO's oversupplied capacity market shows."
+    },
+    {
+      "at": "00:19:47",
+      "title": "Near-term precision, long-term equilibrium",
+      "summary": "Ascend keeps hourly dispatch modeling to 25 years but leans on durable truths and long-run competitive equilibrium beyond the first years, treats new-build cost as a ceiling on capture prices, and advises seeking unwelcome information."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Brent Nelson argues the current US power crunch is a shortage of capacity in specific hours of some years, not a shortage of energy, so counting gigawatts added is misleading if they do not serve those hours.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:01:05",
+      "quote": "we don't have an energy shortage. We've got plenty of energy most of the time.",
+      "concepts": ["Resource Adequacy", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar generation does not help an overnight capacity shortfall, so added resource gigawatts must be judged by whether they cover the hours new load stresses.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:01:05",
+      "quote": "if you have uh an overnight problem, solar generation doesn't help you, right?",
+      "concepts": ["Resource Adequacy", "Capacity Accreditation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Nelson argues that competitive capacity markets have proved poorly suited to incentivizing new entry, a weakness hidden for about 20 years after restructuring because load did not grow.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:02:13",
+      "quote": "capacity markets in particular are just not well suited to incentivize new entry.",
+      "concepts": ["Capacity Market", "Electricity Restructuring", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A capacity market serves two purposes: planning enough supply to meet peak demand one to three years ahead, and filling the revenue gap between a resource's fixed costs and the variable-cost recovery it gets from energy prices.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:03:13",
+      "quote": "there's a revenue gap that exists in the market, right?",
+      "concepts": ["Capacity Market", "Missing Money"],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT, which has no capacity market, still needs a mechanism to recover the fixed costs of capacity resources and does it through scarcity pricing.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:04:14",
+      "quote": "ERCOT does it differently with scarcity pricing, but but you have to fill this revenue gap somehow.",
+      "concepts": ["Energy-Only Market", "Scarcity Pricing", "Missing Money"],
+      "confidence": "high"
+    },
+    {
+      "text": "When load growth requires new entry, a competitive capacity market must clear at the net cost of new entry, and paying that price to all existing generation as well creates an affordability problem.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:04:14",
+      "quote": "you can't afford to pay the net cost of new entry, which is the technical term.",
+      "concepts": ["Net Cost of New Entry", "Capacity Market", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Nelson says the PJM backlash against high capacity prices is visible in states threatening to leave the market, governance problems and price collars.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:04:14",
+      "quote": "the states you know threatening to leave the market, governance problems, price callers",
+      "concepts": ["PJM Capacity Price Collar", "Capacity Market", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ascend's position is that one clearing price for both new entry and existing generation is politically untenable, so capacity procurement will have to be split between the two.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:05:19",
+      "quote": "There will have to be a bifurcation somehow because the political forces are too strong otherwise.",
+      "concepts": ["Capacity Market", "Net Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson argues PJM's capacity price problem is structural to the market design, and any source of load growth, not only data centers, would have caused it.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:05:19",
+      "quote": "Any load growth from any source would have caused the same problem.",
+      "concepts": ["Data Center", "Load Growth", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's scarcity pricing works as a just-in-time capacity incentive paid to the whole available supply stack, structurally like PJM's capacity market; proposed ERCOT revenue-stabilization designs would also pay the whole stack.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:06:24",
+      "quote": "It's really a just-in-time capacity incentive, but it's still a capacity incentive that gets paid to the entire available supply stack.",
+      "concepts": ["Energy-Only Market", "Scarcity Pricing", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson reports hearing an ERCOT market operations vice president describe a bring-your-own-new-generation requirement for new load, which would fund new generation outside the power market, similar to what PJM is proposing.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:06:24",
+      "quote": "talking about a bring your own new generation requirement for new load",
+      "concepts": ["Bring Your Own New Capacity", "Large Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Outside PJM and ERCOT, new capacity is already paid for outside the market: CAISO through commission procurement mandates on utilities, SPP through a requirement to own or contract enough generation, New York through the Index Storage Credit, and MISO through utilities rate-basing new plants.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:07:37",
+      "quote": "They put procurement mandates onto the utilities, and then they have to contract directly with new resources.",
+      "concepts": ["Resource Adequacy", "Index Storage Credit", "Rate Base", "Integrated Resource Plan"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson says nearly all new entry in New York will be storage, because of clean energy mandates, and is being incentivized through the Index Storage Credit.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:07:37",
+      "quote": "all the new entry in New York is going to be storage because of the clean energy mandates",
+      "concepts": ["Index Storage Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson names PJM, Texas SB6, SPP and MISO as sources of curtailable interconnection proposals, in which a large load is connected but cut off in tight conditions unless it brings its own supply.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:09:55",
+      "quote": "SPP and MISO both put out kind of curtailable interconnection pro uh ideas or proposals.",
+      "concepts": ["Non-Firm Load Service", "Large Load Interconnection", "Texas Senate Bill 6", "Bring Your Own New Capacity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under a curtailable interconnection a large load would be curtailed only a couple of hours a year, and with winter reliability the main risk, only in the years with a severe winter storm.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:09:55",
+      "quote": "it's not like you get curtailed that often, right? We're talking about a couple hours a year.",
+      "concepts": ["Non-Firm Load Service", "Curtailment-Enabled Headroom", "Winter Peaking"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson suggests a data center facing long gas turbine and grid interconnection lead times could take a curtailable interconnection and add behind-the-meter storage to ride through curtailment.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:11:05",
+      "quote": "maybe you start to look at taking a curtailable interconnection, throw in some behind the meter storage",
+      "concepts": ["Flexible Data Center", "Behind-the-Meter Storage", "Non-Firm Load Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bring your own generation can be behind the meter, covering curtailment on site, or front of the meter, where the load contracts supply and shows the market it brings capacity to win a faster interconnection.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:11:05",
+      "quote": "If you contract with it front of the meter, then you can take a grid interconnection",
+      "concepts": ["Bring Your Own New Capacity", "Behind-the-Meter Generation", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson describes PJM's most recent large-load proposal as curtailing new load unless it shows it brought generation along.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:12:06",
+      "quote": "we're going to curtail you unless you show us that you brought generation along for the ride.",
+      "concepts": ["Bring Your Own New Capacity", "Non-Firm Load Service", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If bring-your-own-generation rules spread widely, new generation is compensated outside the markets and capacity markets clear only existing generation, giving much lower prices than incumbent owners hope for.",
+      "kind": "forecast",
+      "speaker": "Brent Nelson",
+      "at": "00:12:06",
+      "quote": "what's left in the markets is no longer a new generation. It's all the existing generation",
+      "concepts": ["Bring Your Own New Capacity", "Capacity Market", "Net Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth outside data centers differs by place: Texas has new LNG, industrial and manufacturing load, some areas still decline, and replacing resistance heating with heat pumps can reduce heating demand.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:13:07",
+      "quote": "moving to heat pumps actually gives you a reduction in heating demand.",
+      "concepts": ["Load Growth", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even with bring-your-own-generation rules for large loads, organic growth from smaller loads still needs a way to pay for new generation.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:13:07",
+      "quote": "you still have a structural market problem for um organic load growth and smaller loads.",
+      "concepts": ["Bring Your Own New Capacity", "Load Growth", "Capacity Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nelson expects AI providers to start competing on cost, which would raise the value of time-shifting and geographic shifting of compute and could make peak demand grow more slowly than consumption.",
+      "kind": "forecast",
+      "speaker": "Brent Nelson",
+      "at": "00:15:19",
+      "quote": "the ability to time shift, I think is gonna be much more important in sort of the next phase",
+      "concepts": ["Temporal Flexibility", "Spatial Flexibility", "Load Flexibility", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "A model can compute the missing money for new generation and the capacity price that would cover it, but that ignores whether consumers and politicians will pay it.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:16:29",
+      "quote": "you can use that missing money to determine what the capacity price should be.",
+      "concepts": ["Missing Money", "Net Cost of New Entry", "Capacity Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Ascend has long argued that MISO's capacity market should be oversupplied and low-priced because regulated utilities rate-base new capacity, so the cost of new capacity is real but paid outside the auction.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:18:40",
+      "quote": "the capacity market in MISO should be oversupplied and the price should be low",
+      "concepts": ["Capacity Market", "Rate Base", "Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As systems tighten, forecasting models must capture price formation at the supply edge, including flexing load and storage setting prices.",
+      "kind": "opinion",
+      "speaker": "Brent Nelson",
+      "at": "00:17:38",
+      "quote": "What happens when you have storage that's setting prices?",
+      "concepts": ["Production Cost Model", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ascend still runs an hourly dispatch model 25 years out but treats its results differently from the next five years, relying beyond the near term on durable truths and long-run competitive equilibrium.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:19:47",
+      "quote": "we still run an hourly dispatch model 25 years out",
+      "concepts": ["Production Cost Model"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the long run the cost of new generation caps capture prices: with solar buildable at about $60/MWh, a $100/MWh solar capture price is unlikely, and with wind at about $50/MWh, wind capture above $50/MWh is unlikely.",
+      "kind": "mechanism",
+      "speaker": "Brent Nelson",
+      "at": "00:23:58",
+      "quote": "if I can build solar for say $60 a megawatt-hour, I think it's pretty unlikely that I can justify power prices like solar capture prices that are $100 a megawatt-hour",
+      "concepts": ["Market Value of Renewable Generation", "Levelized Cost of Energy", "Cost of New Entry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Project financings need forecasts of 20 or more years because project lives run that long, so the merchant tail must be modeled even though accuracy falls with horizon.",
+      "kind": "fact",
+      "speaker": "Brent Nelson",
+      "at": "00:22:57",
+      "quote": "you're gonna need 20 plus years because your project life is gonna be 20 plus years.",
+      "concepts": ["Merchant Tail"],
+      "confidence": "high"
+    },
+    {
+      "text": "Jim Berger says he has seen many financings a few years ago that counted on PJM capacity revenues, which he now considers too uncertain.",
+      "kind": "opinion",
+      "speaker": "Jim Berger",
+      "at": "00:16:29",
+      "quote": "I've seen a lot of financings that contemplated capacity revenues in PJM.",
+      "concepts": ["Capacity Market", "Merchant Tail"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Duration of flat or declining US load before the current growth phase",
+      "value": "about 20",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": "United States",
+      "speaker": "Jim Berger",
+      "at": "00:01:05"
+    },
+    {
+      "metric": "Time since restructuring of competitive power markets, as stated",
+      "value": "20",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": "United States",
+      "speaker": "Brent Nelson",
+      "at": "00:02:13"
+    },
+    {
+      "metric": "Expected curtailment of a large load on a curtailable interconnection",
+      "value": "a couple",
+      "unit": "hours per year",
+      "as_of": "2026-08",
+      "region": "United States",
+      "speaker": "Brent Nelson",
+      "at": "00:09:55"
+    },
+    {
+      "metric": "Horizon of Ascend's hourly dispatch model",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Project returns promised by forecasts Nelson calls implausible",
+      "value": "20",
+      "unit": "%",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:20:54"
+    },
+    {
+      "metric": "Required forecast horizon for project finance",
+      "value": "20+",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:22:57"
+    },
+    {
+      "metric": "Horizon over which near-term price models are reliable, per Nelson",
+      "value": "3",
+      "unit": "years",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:23:58"
+    },
+    {
+      "metric": "Illustrative solar build cost",
+      "value": "60",
+      "unit": "$/MWh",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:23:58"
+    },
+    {
+      "metric": "Illustrative solar capture price Nelson calls unlikely",
+      "value": "100",
+      "unit": "$/MWh",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:23:58"
+    },
+    {
+      "metric": "Illustrative wind price used as a ceiling on wind capture prices",
+      "value": "50",
+      "unit": "$/MWh",
+      "as_of": "2026-08",
+      "region": null,
+      "speaker": "Brent Nelson",
+      "at": "00:23:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Capacity crunch, not energy shortage",
+      "explanation": "Judge new resources by whether they produce in the specific scarce hours that new load creates, such as overnight or winter-storm peaks, not by nameplate gigawatts or annual energy.",
+      "speaker": "Brent Nelson",
+      "at": "00:01:05"
+    },
+    {
+      "name": "Whole-stack clearing price versus new-entry cost",
+      "explanation": "When growth requires new entry, the marginal price must reach net CONE, but a uniform clearing price pays that to every existing plant too. The total bill is roughly net CONE times all cleared capacity, not just the new increment, which is what makes it politically unaffordable and pushes toward paying new and existing supply separately.",
+      "speaker": "Brent Nelson",
+      "at": "00:04:14"
+    },
+    {
+      "name": "Follow where new capacity gets paid for",
+      "explanation": "To forecast a capacity market, first ask how new capacity is financed. If it is rate-based, mandated, subsidized or required of new loads outside the auction, the auction clears on existing and surplus supply and prices stay low even though new-build cost is real, as Ascend argues for MISO.",
+      "speaker": "Brent Nelson",
+      "at": "00:18:40"
+    },
+    {
+      "name": "Near-term precision, long-term equilibrium",
+      "explanation": "Information quality falls with horizon. Use detailed dispatch modeling for roughly the first three years, treat five to ten years as lower fidelity, and beyond 20 years anchor on durable truths and long-run competitive equilibrium rather than today's tariffs and subsidies.",
+      "speaker": "Brent Nelson",
+      "at": "00:19:47"
+    },
+    {
+      "name": "New-build cost as a ceiling on long-run prices",
+      "explanation": "Under free entry, a technology's capture price cannot stay far above its build cost because others will build until the spread closes; persistent 20% returns in a forecast signal a missing competitive response.",
+      "speaker": "Brent Nelson",
+      "at": "00:23:58"
+    },
+    {
+      "name": "Take a stance on policy rather than assume the status quo",
+      "explanation": "Assuming today's policy holds for 20 years is certainly wrong, so a forecaster should choose a plausible policy path that might be right.",
+      "speaker": "Brent Nelson",
+      "at": "00:21:54"
+    },
+    {
+      "name": "Peak demand growth versus consumption growth",
+      "explanation": "Flexible compute can grow energy consumption while adding less to peak demand if work moves away from stressed hours such as winter-storm nights; capacity needs follow the peak, not the energy.",
+      "speaker": "Brent Nelson",
+      "at": "00:15:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Capacity procurement will split so that new entry is paid separately from the existing generation stack, because a single clearing price is politically untenable.",
+      "speaker": "Brent Nelson",
+      "at": "00:05:19",
+      "quote": "it's basically politically untenable to have a single clearing market for both new entry and the existing generation.",
+      "deadline": "2030"
+    },
+    {
+      "text": "New capacity will largely be subsidized storage in Democratic-leaning states and gas elsewhere.",
+      "speaker": "Brent Nelson",
+      "at": "00:09:55",
+      "quote": "expect a lot of storage to be subsidized in in blue states, expect a lot of gas elsewhere.",
+      "deadline": "2030"
+    },
+    {
+      "text": "Curtailable interconnection and bring-your-own-generation programs for large loads will proliferate across US markets.",
+      "speaker": "Brent Nelson",
+      "at": "00:09:55",
+      "quote": "We're expecting a lot of proliferation of curtailable interconnections.",
+      "deadline": "2028"
+    },
+    {
+      "text": "If new generation is paid for outside markets, owners of existing plants will not see the high capacity prices they hope for.",
+      "speaker": "Brent Nelson",
+      "at": "00:12:06",
+      "quote": "it's just not going to materialize if all that new generation gets compensated outside of those markets.",
+      "deadline": "2030"
+    },
+    {
+      "text": "AI-driven electricity demand growth will slow from its current rate as providers move into a cost-competitive era.",
+      "speaker": "Brent Nelson",
+      "at": "00:16:29",
+      "quote": "I don't know that the rate of demand growth is going to be the same",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Blame for PJM capacity cost increases",
+      "position": "The problem is structural to a design that pays new-entry cost to the whole fleet; any load growth, including the electrification that was the focus under the Biden administration, would have caused it.",
+      "against": "The widespread public and political view that data centers are to blame.",
+      "speaker": "Brent Nelson",
+      "at": "00:05:19"
+    },
+    {
+      "topic": "Competitive markets and new entry",
+      "position": "Competitive markets, and capacity markets in particular, are poorly suited to bringing new capacity online.",
+      "against": "The expectation at restructuring about 20 years ago that competitive markets would attract new generation.",
+      "speaker": "Brent Nelson",
+      "at": "00:02:13"
+    },
+    {
+      "topic": "ERCOT revenue-stabilization proposals",
+      "position": "Proposals that pay stable capacity-like revenue to the entire supply stack would recreate PJM's affordability problem.",
+      "against": "ERCOT proposals to stabilize generator revenue across the whole stack; Nelson says ERCOT does not appreciate the affordability challenge.",
+      "speaker": "Brent Nelson",
+      "at": "00:06:24"
+    },
+    {
+      "topic": "Durability of data center load growth",
+      "position": "The pay-any-cost phase of AI will end as providers compete on cost, making flexibility valuable and growth slower.",
+      "against": "The common view that hyperscalers will pay anything for power because compute is so valuable.",
+      "speaker": "Brent Nelson",
+      "at": "00:14:10"
+    },
+    {
+      "topic": "Long-horizon forecasting practice",
+      "position": "High-fidelity hourly simulation of 2050 is of little value without known projects, loads, policy or transmission; long-run equilibrium should dominate.",
+      "against": "Forecasters and modelers who run and rely on high-precision models decades ahead.",
+      "speaker": "Brent Nelson",
+      "at": "00:19:47"
+    },
+    {
+      "topic": "High-return project forecasts",
+      "position": "Forecasts promising 20% project returns ignore that competitors with the same information would enter and compete those returns away.",
+      "against": "Other forecasts given to developers that promise 20% returns.",
+      "speaker": "Brent Nelson",
+      "at": "00:20:54"
+    }
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Load Growth",
+    "Data Center",
+    "Large Load",
+    "Resource Adequacy",
+    "Missing Money",
+    "Cost of New Entry",
+    "Net Cost of New Entry",
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Energy Affordability",
+    "PJM Capacity Price Collar",
+    "Electricity Restructuring",
+    "Bring Your Own New Capacity",
+    "Non-Firm Load Service",
+    "Large Load Interconnection",
+    "Curtailment-Enabled Headroom",
+    "Texas Senate Bill 6",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Generation",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Index Storage Credit",
+    "Rate Base",
+    "Integrated Resource Plan",
+    "Electrification",
+    "Winter Peaking",
+    "Capacity Accreditation",
+    "Production Cost Model",
+    "Merchant Tail",
+    "Market Value of Renewable Generation",
+    "Levelized Cost of Energy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bifurcated Capacity Market",
+      "definition": "A capacity design that procures and prices new entry separately from existing generation, so the net cost of new entry is not paid as a uniform clearing price to the whole fleet.",
+      "aliases": ["capacity market bifurcation", "two-tier capacity market", "separate new-entry procurement"]
+    },
+    {
+      "name": "Differential Reliability",
+      "definition": "A design in which new large loads receive a lower reliability standard than existing customers, and are curtailed at peak unless they bring capacity. It is Path B in PJM's market design white paper.",
+      "aliases": ["differentiated reliability", "PJM Path B"]
+    },
+    {
+      "name": "Long-Run Competitive Equilibrium",
+      "definition": "The forecasting principle that free entry by many developers competes away excess returns, so long-run power and capture prices are bounded by the cost of building new generation.",
+      "aliases": ["long-run equilibrium", "long run economic equilibrium", "free-entry equilibrium"]
+    }
+  ],
+  "entities": [
+    {"name": "Brent Nelson", "kind": "person"},
+    {"name": "Jim Berger", "kind": "person"},
+    {"name": "Ascend Analytics", "kind": "company"},
+    {"name": "Norton Rose Fulbright", "kind": "company"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "ERCOT", "kind": "market"},
+    {"name": "CAISO", "kind": "market"},
+    {"name": "Southwest Power Pool", "kind": "market"},
+    {"name": "MISO", "kind": "market"},
+    {"name": "NYISO", "kind": "market"},
+    {"name": "Texas Senate Bill 6", "kind": "law"},
+    {"name": "CenterPoint Energy", "kind": "company"},
+    {"name": "Microsoft", "kind": "company"}
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "News article on Microsoft using its full AI token budget in the first quarter",
+      "author": null,
+      "at": "00:14:10"
+    },
+    {
+      "kind": "other",
+      "title": "PJM curtailable interconnection and bring-your-own-generation proposal for large loads",
+      "author": "PJM Interconnection",
+      "at": "00:09:55"
+    }
+  ],
+  "open_questions": [
+    "What design would pay new entry separately from existing capacity without discriminating among resources or breaking the clearing-price signal that retains existing plants?",
+    "How many hours per year would curtailable large loads actually be interrupted under PJM, SPP, MISO and Texas SB6 rules, and how does that change in winter-peaking years?",
+    "If bring-your-own-generation rules spread, how far would capacity prices for existing generation fall, and what retains existing plants needed for reliability?",
+    "How should small and organic load growth pay for new generation if large loads must bring their own supply?",
+    "How much AI compute is truly time- or location-flexible once providers compete on cost, and how much would that cut peak demand growth?",
+    "Is MISO's capacity market in fact persistently oversupplied because utilities rate-base new capacity, and how does that interact with recent tighter auction results?"
+  ]
+}

@@ -5,6 +5,7 @@ title: "Kıtlık anının hesabı: PAI ve Pay-for-Performance"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [pai-ceza]
 sources:
   - title: "PJM OATT, Attachment DD (sayfa tarihi 2026-06-27, ER26-2319-000)"
@@ -130,7 +131,7 @@ $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qqua
 | $Sched_{r,i}$ | PJM'in üniteyi çizelgelediği MW. Self-schedule ünitede LMP Desired MW | MW | §10A(g), M18 |
 | $Pool_i$ | O aralıkta toplanan ceza | \$ | §10A(g) |
 
-Bölendeki 30'un anlamı aritmetikle görülür. 30 saat tam açık, bir yılın ICAP Net CONE'una eşittir: $3{,}130.45\times 30 = 93{,}913.41$ ve $257.297\times 365 = 93{,}913.41$ dolar/MW-yıl.
+Bölendeki 30'un anlamı aritmetikle görülür. 30 saat tam açık, bir yılın ICAP Net CONE'una eşittir: $3{,}130.4468\times 30 = 93{,}913.41$ ve $257.297\times 365 = 93{,}913.41$ dolar/MW-yıl.
 
 Kapasite taahhüdü olmayan kaynağın Expected seviyesi sıfırdır. Bu yüzden her MW'ı bonus olur. Aylık limit yoktur, §10A(f) alt bendi boştur.
 

@@ -5,6 +5,7 @@ title: "RPM müzayedesi: teklif tavanı, takas, yükün faturası"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "PJM Open Access Transmission Tariff, Attachment DD (Reliability Pricing Model)"
@@ -233,7 +234,7 @@ $$FinalZonalCTRCreditRate_z=\frac{FinalZonalEconomicValueOfCTRs_{LSEs}}{FinalZon
 | $ZWNSP_z$ | Zonal weather-normalized summer peak | MW | M18 §7.3.1 |
 | $ZLA_z$ | Zonal load adjustment | MW | M18 §7.3 |
 | $ZPLDY_z$ | Teslimat yılı zonal yük tahmini | MW | M18 §7.3 |
-| $LAOPL_z$ | Yük düzeltmesinin teslimat yılına ölçeklenmiş hali | MW | M18 §7.3 |
+| $LAOPL_z$ | Yük düzeltmesinin önceki yaza ölçeklenmiş hali | MW | M18 §7.3 |
 | $AdjZWNSP_z$ | Düzeltilmiş zirve. FRR seçen alanların yükü ayrıca çıkarılır | MW | M18 §7.3, §7.3.2 |
 | $BaseZonalUCAPOblig_z$ | Zona BRA'da düşen UCAP yükümlülüğü | MW UCAP | M18 §7.2.2 |
 | $FPR$ | Forecast Pool Requirement. 2028/29: 0.9401 | oran | M18 §2.4.1 |
