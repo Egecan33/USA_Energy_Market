@@ -5,6 +5,7 @@ title: "CAISO, WEIM ve Batı'dan veri çekmek"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "gridstatus, caiso.py, commit e464ba1 (2026-11-01, CAISO'nun kendi metni değil, istemci kodu)"
@@ -356,7 +357,7 @@ CISO'da `Battery Storage` sütunu boştur. EIA'nın tablosu CISO için "Not yet 
 $$NG=G-C,\quad D=L+C\quad\Rightarrow\quad \text{Fark}=(G-C-TI)-(L+C)=-C$$
 :::
 
-Yani şarj iki kez sayılır: bir üretimden düşer, bir talebe eklenir. Bu okumanın üç bağımsız ölçüsü vardır: $D-F$, $-\text{Fark}$ ve $-O$. Temmuz-Ekim verisinde $O<0$ olan 1.539 saatte $D-F$'nin $O$ üzerine regresyonu eğim −0,969, R² 0,912 verir. $O>1.500$ olan 884 saatte medyan $D-F$ −6 MW'tır. Deşarj saatinde talep ile tahmin örtüşür.
+Yani şarj iki kez sayılır: bir üretimden düşer, bir talebe eklenir. Bu okumanın üç bağımsız ölçüsü vardır: $D-F$, $-\text{Fark}$ ve $-O$. Temmuz-Ekim verisinde $O<0$ olan 1.539 saatte $D-F$'nin $O$ üzerine regresyonu eğim −0,969, R² 0,912 verir. $O>1{,}500$ olan 884 saatte medyan $D-F$ −6 MW'tır. Deşarj saatinde talep ile tahmin örtüşür.
 
 ### 7. BPA örtük net interchange
 

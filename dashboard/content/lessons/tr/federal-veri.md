@@ -5,6 +5,7 @@ title: "EIA, FERC, EPA: federal veri katmanı"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "EIA-930 form talimatları (OMB 1905-0129, onay 07/31/2029'a kadar)"
@@ -386,7 +387,7 @@ $$OI = \sum_{c}(L_c + Sp_c) + L^{NR} = \sum_{c}(S_c + Sp_c) + S^{NR}$$
 
 $$Net_c = L_c - S_c \qquad \sum_{c} Net_c + (L^{NR} - S^{NR}) = 0$$
 
-$$E_c = \frac{Net_c \times 10.000}{10^6} \qquad q^{fut} = n \times \delta$$
+$$E_c = \frac{Net_c \times 10{,}000}{10^6} \qquad q^{fut} = n \times \delta$$
 :::
 
 | Terim | Anlamı | Birim | Tanım |
@@ -496,7 +497,7 @@ EQR üç üretici düğüm, CEMS iki emisyon ünitesi gösterir. Okuma şudur: b
 ::: ornek
 **4. Ek hesaplar (temsili).** Bu sayılar örnektir, notlardaki açıklayıcı değerlerden gelir.
 
-- **Eq. F-11.** %11 CO2 ve 80.000.000 scfh: $5{,}7 \times 10^{-7} \times 11 \times 80.000.000$ = 501,6 ton/saat.
+- **Eq. F-11.** %11 CO2 ve 80.000.000 scfh: $5.7 \times 10^{-7} \times 11 \times 80{,}000{,}000$ = 501,6 ton/saat.
 - **Raporlamayan operatör.** $\bar m$ = 10 Bcf, $R$ = 1,20, $c_j$ = 0,15, $C_k$ = 0,30. O zaman $p$ = 0,5 ve $\hat w$ = 10 × [1 + 0,5 × 0,20] = 11,0 Bcf. Denklem yeniden kurulmuş biçimdir.
 - **İnterpolasyon.** $E_s$ = 3.800, $E_{s+7}$ = 3.870, $t - s$ = 6 gün: 3.800 + (6/7) × 70 = 3.860 Bcf.
 :::
