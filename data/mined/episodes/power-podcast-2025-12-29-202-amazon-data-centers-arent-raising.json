@@ -1,0 +1,355 @@
+{
+  "episode_id": "power-podcast-2025-12-29-202-amazon-data-centers-arent-raising",
+  "one_liner": "AWS cites an E3 study it commissioned to argue its data centers pay more than their cost of service, and points to Entergy Mississippi and the NIPSCO GenCo deal as ways to keep it so.",
+  "summary": "Mandy Ulrich, AWS senior manager for energy and water in the Americas East (the PJM footprint), describes her route from the Census Bureau to AWS and how her team plans power with utilities ahead of data center builds. She frames demand growth through internet traffic, 5G and AI adoption, then lists AWS efficiency claims: designs giving 12% more compute, up to 46% less mechanical energy for cooling, 35% less embodied carbon, Graviton chips using up to 60% less energy, and a 2024 PUE of 1.15 against a public cloud average of 1.25 and on-premises 1.63. She adds procurement claims: largest corporate renewable buyer for five years, more than 600 projects, nuclear investments in Washington and Pennsylvania, and 11 solar-plus-storage projects. The core of the episode is an E3 study Amazon commissioned across PG&E, Dominion, Entergy and Umatilla Electric Cooperative. It projects surplus revenue of $33,500/MW in 2025 and $60,650/MW in 2030, or about $3.4 million and $6.1 million for a 100 MW site, defined as revenue above the utility's regulated return. Ulrich says Entergy Mississippi uses such revenue from Amazon and other large customers to fund a $300 million reliability campaign aimed at halving outages in five years at no cost to residential customers. Asked about the study's warning that this must be maintained, she describes NIPSCO's new subsidiary NIPSCO Generation LLC, which serves Amazon under commercial contract terms rather than ratemaking: 3 GW of capacity, 2.4 GW for data centers and 600 MW for system reliability, about $1 billion in savings from paying for existing transmission, and protection of existing customers from overruns and delays. She also mentions Umatilla's 2023 self-supply agreement. The host does not challenge any figure, and every claim comes from Amazon or a study Amazon paid for.",
+  "why_it_matters": "It is Amazon's own case in the data center affordability debate, with specific per-MW surplus figures and a named utility structure (NIPSCO GenCo) that isolates new-load costs from existing ratepayers. Anyone tracking large load tariffs can test these figures against E3's published study and the NIPSCO filings. The episode offers no independent check, so it shows what hyperscalers argue rather than settling whether cost shifts occur.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Mandy Ulrich",
+      "role": "Senior Manager, Energy and Water, Americas East",
+      "org": "Amazon Web Services"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Guest background",
+      "summary": "Ulrich's path from Census Bureau statistician and federal software programs to AWS infrastructure planning and then the energy team."
+    },
+    {
+      "at": "00:04:58",
+      "title": "Working with utilities in PJM",
+      "summary": "Her East region is the PJM market; AWS shares its load needs early and invests in grid infrastructure with local utilities."
+    },
+    {
+      "at": "00:06:35",
+      "title": "Demand drivers and efficiency",
+      "summary": "Internet traffic, 5G and AI adoption as drivers, then AWS design, cooling, concrete, chip and PUE figures."
+    },
+    {
+      "at": "00:11:05",
+      "title": "Clean energy procurement",
+      "summary": "Renewable purchasing scale, nuclear and SMR investments, solar-plus-storage projects and the 100% renewable matching goal."
+    },
+    {
+      "at": "00:13:44",
+      "title": "The E3 study",
+      "summary": "Commissioned by Amazon, run by E3 across IOUs and a cooperative; finds surplus revenue per MW above the utility's regulated return."
+    },
+    {
+      "at": "00:16:57",
+      "title": "What the surplus funds",
+      "summary": "A 100 MW site's surplus in 2025 and 2030 and Entergy Mississippi's $300 million reliability campaign."
+    },
+    {
+      "at": "00:18:45",
+      "title": "Rate structures for the future",
+      "summary": "Specialized large-customer rates, the NIPSCO GenCo subsidiary under commercial contract terms, overrun protection and the Umatilla self-supply agreement."
+    },
+    {
+      "at": "00:22:55",
+      "title": "NIPSCO deal details and community benefits",
+      "summary": "3 GW of capacity split 2.4 GW data center and 600 MW reliability, about $1 billion in transmission-use savings, jobs and taxes."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Ulrich's AWS energy and water team for the eastern US covers the PJM market.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:04:58",
+      "quote": "what that really looks like to us is the PJM market",
+      "concepts": ["Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "AWS says it achieved a global power usage effectiveness of 1.15 in 2024, against a public cloud industry average of 1.25 and about 1.63 for on-premises corporate data centers.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:10:30",
+      "quote": "So, that's PUE score that we talk about of 1.15",
+      "concepts": ["Power Usage Effectiveness", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS says more efficient cooling systems cut mechanical energy consumption in its data centers by up to 46%, and new designs for AI workloads give 12% more compute power.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:09:00",
+      "quote": "reduce the me mechanical energy consumption by up to 46%",
+      "concepts": ["Data Center", "Power Usage Effectiveness"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AWS says its Graviton-based instances use up to 60% less energy for the same performance and have been adopted by more than 70,000 customers.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:10:00",
+      "quote": "using up to 60% less energy for the same performance",
+      "concepts": ["Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amazon says it has been the largest corporate buyer of renewable energy for five years and has enabled more than 600 renewable projects worldwide.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:11:50",
+      "quote": "We have enabled more than 600 renewable energy projects across the globe",
+      "concepts": ["Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amazon has invested in 11 solar-plus-battery storage projects to deliver stored solar output in peak demand periods, alongside nuclear and small modular reactor investments in Washington and Pennsylvania.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:12:34",
+      "quote": "we've invested in 11 solar plus battery storage projects",
+      "concepts": ["Battery Energy Storage System", "Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Amazon says it met its goal of matching 100% of its electricity consumption with renewable energy seven years ahead of schedule.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:13:00",
+      "quote": "we completed that seven years ahead of schedule",
+      "concepts": ["Renewable Energy Certificate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The E3 study, commissioned by Amazon, concludes that Amazon data centers are not subsidized by other utility customers in the territories it examined.",
+      "kind": "opinion",
+      "speaker": "Mandy Ulrich",
+      "at": "00:14:30",
+      "quote": "Amazon data centers are not being subsidized by other utility customers",
+      "concepts": ["Cross-Subsidization", "Cost Shifting", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "According to the E3 study, the Amazon data centers evaluated are projected to generate surplus revenue of $33,500 per MW in 2025, rising to $60,650 per MW in 2030, an increase of about 81%.",
+      "kind": "forecast",
+      "speaker": "Mandy Ulrich",
+      "at": "00:15:00",
+      "quote": "they're projected to generate surplus revenues of $33,500 per megawatt in 2025",
+      "concepts": ["Large Load Rate Impact", "Revenue Requirement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The E3 study covered large investor-owned utilities (PG&E, Dominion Energy), a mid-size IOU (Entergy) and a cooperative (Umatilla Electric Cooperative) to test different regulatory structures.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:15:44",
+      "quote": "We included large investorowned utilities in this study",
+      "concepts": ["Investor-Owned Utility", "Electric Cooperative"],
+      "confidence": "high"
+    },
+    {
+      "text": "The surplus in the E3 study is revenue a utility earns from its arrangements with Amazon above the utility's regulated rate of return; for a 100 MW site it is about $3.4 million in 2025 and $6.1 million in 2030, which is the per-MW figure times 100 MW ($3.35 million and $6.07 million).",
+      "kind": "mechanism",
+      "speaker": "Mandy Ulrich",
+      "at": "00:17:30",
+      "quote": "above the utilities regulated rate of return",
+      "concepts": ["Revenue Requirement", "Authorized Return on Equity", "Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities decide how to use the surplus margin from large customers within their own regulatory frameworks; it is not automatically returned to other customers.",
+      "kind": "mechanism",
+      "speaker": "Mandy Ulrich",
+      "at": "00:17:50",
+      "quote": "the utilities have obviously the discretion",
+      "concepts": ["Revenue Requirement", "General Rate Case"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Entergy Mississippi is using revenue from Amazon and other large customers to fund a $300 million 'Superpower Mississippi' grid reliability campaign at no cost to residential customers, targeting about a 50% cut in outages within five years.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:18:00",
+      "quote": "fund their $300 million super power Mississippi grid reliability campaign",
+      "concepts": ["Large Load Rate Impact"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ulrich says utilities are increasingly adopting specialized rate structures for large industrial customers so those customers pay their own electricity and infrastructure costs.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:19:46",
+      "quote": "increasingly adopting these specialized rate structures for large industrial customers",
+      "concepts": ["Large Load Tariff", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NIPSCO serves Amazon's Indiana data centers through a new subsidiary, NIPSCO Generation LLC (GenCo), which operates under commercial contract terms rather than traditional utility ratemaking, isolating the economic risk from existing ratepayers.",
+      "kind": "mechanism",
+      "speaker": "Mandy Ulrich",
+      "at": "00:21:25",
+      "quote": "it operates under a commercial contract term rather than that sort of traditional utility ratem",
+      "concepts": ["Ring-Fencing", "Large Load Tariff", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the NIPSCO GenCo agreement, Ulrich says costs from construction overruns or delays are not passed on to NIPSCO's existing customers.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:21:50",
+      "quote": "any costs that are associated with any overruns or construction delays",
+      "concepts": ["Ring-Fencing", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The NIPSCO GenCo deal involves 3 GW of capacity, of which 2.4 GW serves Amazon's data centers and 600 MW is reserved for reliability for all NIPSCO customers.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:23:30",
+      "quote": "the other 600 megawatts there are reserved to specifically to support grid reliability",
+      "concepts": ["Large Load", "Hyperscale Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Amazon pays to use NIPSCO's existing transmission lines, which Ulrich says yields about $1 billion in savings returned to existing customers over the agreement's term.",
+      "kind": "number",
+      "speaker": "Mandy Ulrich",
+      "at": "00:23:55",
+      "quote": "generates approximately a billion dollars in savings",
+      "concepts": ["Transmission Cost Allocation", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2023 Umatilla Electric Cooperative and Amazon announced a self-supply agreement under which Amazon sources and selects the energy supply for its data centers, letting it add renewable resources.",
+      "kind": "fact",
+      "speaker": "Mandy Ulrich",
+      "at": "00:22:00",
+      "quote": "we announced a self-supply agreement with them",
+      "concepts": ["Electric Cooperative", "Self-Supply Agreement"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {"metric": "AWS global power usage effectiveness", "value": "1.15", "unit": "ratio", "as_of": "2024", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:10:30"},
+    {"metric": "Public cloud industry average PUE, as cited by AWS", "value": "1.25", "unit": "ratio", "as_of": "2024", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:10:30"},
+    {"metric": "On-premises data center average PUE, as cited by AWS", "value": "1.63", "unit": "ratio", "as_of": "2024", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:11:05"},
+    {"metric": "Reduction in mechanical energy from AWS cooling designs", "value": "up to 46", "unit": "%", "as_of": "2025-12", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:09:00"},
+    {"metric": "Graviton instance energy reduction at same performance", "value": "up to 60", "unit": "%", "as_of": "2025-12", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:10:00"},
+    {"metric": "Renewable energy projects enabled by Amazon", "value": "more than 600", "unit": "projects", "as_of": "2025-12", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:11:50"},
+    {"metric": "Amazon solar-plus-storage projects", "value": "11", "unit": "projects", "as_of": "2025-12", "region": "Global", "speaker": "Mandy Ulrich", "at": "00:12:34"},
+    {"metric": "E3 projected surplus revenue from Amazon data centers", "value": "33,500", "unit": "$/MW-year", "as_of": "2025", "region": "PG&E, Dominion, Entergy and Umatilla territories", "speaker": "Mandy Ulrich", "at": "00:15:00"},
+    {"metric": "E3 projected surplus revenue from Amazon data centers", "value": "60,650", "unit": "$/MW-year", "as_of": "2030", "region": "PG&E, Dominion, Entergy and Umatilla territories", "speaker": "Mandy Ulrich", "at": "00:15:00"},
+    {"metric": "Surplus revenue for a typical 100 MW Amazon data center", "value": "3.4", "unit": "$ million", "as_of": "2025", "region": "E3 study territories", "speaker": "Mandy Ulrich", "at": "00:17:00"},
+    {"metric": "Surplus revenue for a typical 100 MW Amazon data center", "value": "6.1", "unit": "$ million", "as_of": "2030", "region": "E3 study territories", "speaker": "Mandy Ulrich", "at": "00:17:00"},
+    {"metric": "Entergy Mississippi Superpower Mississippi reliability campaign", "value": "300", "unit": "$ million", "as_of": "2025-12", "region": "Mississippi", "speaker": "Mandy Ulrich", "at": "00:18:00"},
+    {"metric": "Targeted outage reduction under Superpower Mississippi within five years", "value": "50", "unit": "%", "as_of": "2025-12", "region": "Mississippi", "speaker": "Mandy Ulrich", "at": "00:20:30"},
+    {"metric": "NIPSCO GenCo capacity in Amazon agreement", "value": "3", "unit": "GW", "as_of": "2025-11", "region": "Northern Indiana", "speaker": "Mandy Ulrich", "at": "00:23:30"},
+    {"metric": "NIPSCO GenCo capacity for Amazon data centers", "value": "2.4", "unit": "GW", "as_of": "2025-11", "region": "Northern Indiana", "speaker": "Mandy Ulrich", "at": "00:23:30"},
+    {"metric": "NIPSCO GenCo capacity reserved for system reliability", "value": "600", "unit": "MW", "as_of": "2025-11", "region": "Northern Indiana", "speaker": "Mandy Ulrich", "at": "00:23:30"},
+    {"metric": "Savings to NIPSCO customers from Amazon's use of existing transmission over the agreement", "value": "about 1", "unit": "$ billion", "as_of": "2025-11", "region": "Northern Indiana", "speaker": "Mandy Ulrich", "at": "00:23:55"}
+  ],
+  "mental_models": [
+    {
+      "name": "Large load surplus over cost of service",
+      "explanation": "Whether a large customer is subsidized can be framed as the revenue it pays minus the utility's cost to serve it, including the allowed return. A positive surplus per MW means the customer contributes margin the utility can spend on shared investment; the per-site figure is the per-MW surplus times contracted MW (here $33,500/MW x 100 MW = $3.35 million). The result depends on the study's cost allocation choices, which the episode does not describe.",
+      "speaker": "Mandy Ulrich",
+      "at": "00:17:30"
+    },
+    {
+      "name": "Separate generation company to isolate new load risk",
+      "explanation": "Instead of adding a large load's generation to the regulated rate base, a utility can build it in a subsidiary that sells to the customer under a commercial contract. Cost overruns, delays and early exit stay with the contract parties, while existing customers can still receive transmission-use payments and reserved reliability capacity.",
+      "speaker": "Mandy Ulrich",
+      "at": "00:21:25"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "E3 projects Amazon data centers' surplus revenue to the utilities studied will rise to $60,650 per MW by 2030.",
+      "speaker": "Mandy Ulrich",
+      "at": "00:15:00",
+      "quote": "in 2030, we expect that to increase to $60,650 per megawatt",
+      "deadline": "2030"
+    },
+    {
+      "text": "Entergy Mississippi's $300 million reliability campaign will cut power outages by about 50% within five years.",
+      "speaker": "Mandy Ulrich",
+      "at": "00:20:30",
+      "quote": "intended to reduce power outages by 50% within 5 years",
+      "deadline": "2030-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers raise other customers' bills",
+      "position": "Amazon data centers are not subsidized by other utility customers and in fact generate surplus revenue that utilities can spend on shared reliability.",
+      "against": "The widespread concern, named by the host, that residential ratepayers are footing the bill for data center infrastructure.",
+      "speaker": "Mandy Ulrich",
+      "at": "00:14:30"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Large Load Tariff",
+    "Large Load Rate Impact",
+    "Cost Shifting",
+    "Cross-Subsidization",
+    "Revenue Requirement",
+    "Authorized Return on Equity",
+    "Ring-Fencing",
+    "Power Usage Effectiveness",
+    "Power Purchase Agreement",
+    "Small Modular Reactor",
+    "Battery Energy Storage System",
+    "Investor-Owned Utility",
+    "Electric Cooperative",
+    "Transmission Cost Allocation",
+    "Stranded Cost"
+  ],
+  "new_concepts": [
+    {
+      "name": "Self-Supply Agreement",
+      "definition": "An arrangement in which a utility, often a cooperative, lets a large customer choose and procure the energy supply for its own load while the utility continues to deliver it, keeping the supply cost off other members.",
+      "aliases": ["self supply agreement", "self-supply arrangement"]
+    },
+    {
+      "name": "Utility Generation Subsidiary",
+      "definition": "A separate utility affiliate that builds and owns generation for specific large customers under commercial contracts rather than rate base, so construction, performance and exit risks stay with the contract parties instead of existing ratepayers; NIPSCO Generation LLC is an example.",
+      "aliases": ["GenCo subsidiary", "NIPSCO GenCo", "large load GenCo"]
+    }
+  ],
+  "entities": [
+    {"name": "Amazon", "kind": "company"},
+    {"name": "Energy and Environmental Economics", "kind": "company"},
+    {"name": "Northern Indiana Public Service Company", "kind": "company"},
+    {"name": "Entergy", "kind": "company"},
+    {"name": "Pacific Gas and Electric", "kind": "company"},
+    {"name": "Dominion Energy", "kind": "company"},
+    {"name": "Umatilla Electric Cooperative", "kind": "organization"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "Mandy Ulrich", "kind": "person"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "E3 study of Amazon data center impacts on local power systems",
+      "author": "Energy and Environmental Economics",
+      "at": "00:13:44"
+    },
+    {
+      "kind": "report",
+      "title": "Accenture study on AWS infrastructure efficiency versus on-premises",
+      "author": "Accenture",
+      "at": "00:11:05"
+    }
+  ],
+  "open_questions": [
+    "How does E3 allocate embedded and incremental costs when computing the per-MW surplus, and would a different allocation, or inclusion of capacity market price effects in PJM, change the sign?",
+    "Does the surplus actually reach other customers, given that utilities decide how to use it and some of it may flow to shareholders?",
+    "Over what term and on what schedule is the roughly $1 billion NIPSCO transmission-use saving returned, and who bears costs if Amazon exits before the contract ends?"
+  ]
+}
