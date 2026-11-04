@@ -5,6 +5,7 @@ title: "İki aşamalı uzlaştırma: üretici ve yük"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [iki-uzlastirma]
 sources:
   - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104"
@@ -77,9 +78,9 @@ quiz:
     answer: 1
     why: "RT yükü 0.99 × 505 = 499.95 MWh. DA 480 × 45 = $21,600. Dengeleme 19.95 × 55 = $1,097.25. Toplam $22,697.25. $22,975.00 cevabı φ düzeltmesini atlar. LMP kayıp bileşenini zaten taşıdığı için bu, kaybı iki kez saymak olur. $27,497.25 ise DA hedge'i yokmuş gibi bütün yükü RT'den öder."
   - q: "Dispatch edilemeyen bir ünite 200 MW day-ahead programına göre ölçülüyor. Durum A: 8 aralık boyunca 12 MW eksik, kalan 4 aralık tam. Durum B: 12 aralığın hepsinde 10 MW eksik. PJM sapma payına giren MWh kaçtır?"
-    choices: ["A 8.000, B 0", "A 8.000, B 10.000", "A 0, B 10.000"]
+    choices: ["A 8, B 0", "A 8, B 10", "A 0, B 10"]
     answer: 0
-    why: "Yüzde 5 testi aralık bazındadır ve eşik dahil değildir. A'da 12/200 = %6 geçer, saatlik toplam 8 × 12 / 12 = 8.000 MWh, 5 MWh kapısını da geçer. B'de 10/200 tam %5'tir, geçmez, bütün aralıklar sıfırlanır. Toplamda daha az eksik üreten A öder, daha çok eksik üreten B ödemez. Bu bir uçurum kuralıdır."
+    why: "Yüzde 5 testi aralık bazındadır ve eşik dahil değildir. A'da 12/200 = %6 geçer, saatlik toplam 8 × 12 / 12 = 8 MWh, 5 MWh kapısını da geçer. B'de 10/200 tam %5'tir, geçmez, bütün aralıklar sıfırlanır. Toplamda daha az eksik üreten A öder, daha çok eksik üreten B ödemez. Bu bir uçurum kuralıdır."
   - q: "Santral 100 MW sattı. İlk 6 aralıkta 100 MW üretti ve RT LMP 30 $/MWh idi. Son 6 aralıkta 80 MW üretti ve RT LMP 90 $/MWh idi. PJM'de balancing tutarı kaçtır?"
     choices: ["-$600", "-$900", "-$1,200"]
     answer: 1

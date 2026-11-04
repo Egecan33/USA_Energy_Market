@@ -5,6 +5,7 @@ title: "Talimata uymamanın bedeli"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "SPP Integrated Marketplace Protocols v120 (2026-10-16)"
@@ -314,7 +315,7 @@ $C^{inc}$ ve $C^{dec}$, iletim sağlayıcının incremental ve decremental maliy
 
 | Piyasa | Referans | Tolerans | Biçim | Taban | Aralık |
 |---|---|---|---|---|---|
-| SPP | Ramp edilmiş Setpoint | %5 $P^{\max}$, 5-20 MW; 50 MW altı %10 | Düşülür | $\lvert LMP\rvert$ | 5 dk |
+| SPP | Ramp edilmiş Setpoint | %5 $P^{\max}$, 5-20 MW; 50 MW ve altı %10 | Düşülür | $\lvert LMP\rvert$ | 5 dk |
 | MISO | Ortalama setpoint | %12, 6-30 MW, ramp sınırlı; 4 ardışık aralık | Düşülür | Teklif ve $LMP\_CC$ | 5 dk, saatlik bayrak |
 | NYISO | RTD Base Point | %3 $UOL$ artı dinamik parça | Metin okumamıza göre cliff | Regülasyon fiyatı | Aralık |
 | PJM | Desired MW ya da program | %5 ve 5 MWh | Cliff | Deviation oranı | 5 dk test, saatlik toplam |
@@ -436,7 +437,7 @@ Aynı sınır ISO-NE'de ters yazılmıştır. 50 MW'lık noktada tam 5.000 MWh s
 
 | Kural | Tolerans | Sayılan MWh | Oran \$/MWh | Doğrudan bedel | \$/kaçırılan MWh | Net gelir |
 |---|---|---:|---:|---:|---:|---:|
-| SPP URD | 5 MW, düşülür | 25 | 68.31 | **$1,707.75** | 56.92 | $2,269.95 |
+| SPP URD | 5 MW, düşülür | 25 | 68.31 | **$1,707.75** | 56.93 | $2,269.95 |
 | NYISO undergeneration | 3 MW, cliff | 30 | 18.00 | **$540.00** | 18.00 | $3,437.70 |
 | MISO FFDF_CH | 12 MW, düşülür | 18 | 8.00 | **$144.00** | 4.80 | $3,833.70 |
 | PJM deviation | Cliff, %5 ve 5 MWh | 30 | 3.121 | **$93.63** | 3.12 | $3,884.07 |
