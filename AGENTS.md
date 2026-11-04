@@ -176,8 +176,8 @@ keep model-heavy batches (mining, translation) small and serial.
 End of 2026-11-04 session (ab5466c): all 71 lessons have English versions (#2 closed), each
 checked for identical formulas, numbers, sources and quiz answers with worked examples re-derived in
 code; about 30 content errors found during translation were fixed in both languages, and every
-remaining open point is listed per lesson on #3. Mining reached 154 extractions; continue with
-`kb mined todo` (about 1,303 episodes and 393 documents left), two to four sources per round, then
+remaining open point is listed per lesson on #3. Mining reached 158 extractions; continue with
+`kb mined todo` (about 1,299 episodes and 393 documents left), two to four sources per round, then
 render/stubs/link/index/stats/dashboard/readme. Still open: #3 (primary audits; start with the
 items #3 marks "needs a primary-source check"), #7 (mining), #8 (synthesis/orphans), #9 (EPTR English
 field guide), #33 (usgrid phases 1-5; PJM and EIA keys from the owner). Research note 15 Calc 6 has
@@ -204,7 +204,7 @@ live transcript or manifest files.
 | Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Watch for new duplicate-edition patterns |
 | Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
-| Mining | 152 episodes and two documents; all 154 pass the quote/schema gate. Queue: about 1,303 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
+| Mining | 156 episodes and two documents; all 158 pass the quote/schema gate. Queue: about 1,299 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
