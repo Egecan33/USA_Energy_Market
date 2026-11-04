@@ -1,0 +1,520 @@
+{
+  "episode_id": "volts-2026-01-28-how-to-make-rooftop-solar-power",
+  "one_liner": "US rooftop solar and batteries cost several times Australia's mainly because of fragmented permitting, interconnection, code and HOA red tape, which states can standardize away at zero public cost now that federal credits are gone.",
+  "summary": "David Roberts opens by noting that federal tax credits covering up to 30 percent of system costs are gone, net metering is being cut and tariffs are rising, so US rooftop solar and batteries risk losing to grid power. He cites the claim that US systems cost about three times Australia's, mostly from soft costs. Nick Josefowitz of the nonprofit Permit Power names permitting first: roughly 20,000 authorities having jurisdiction each interpret codes differently, with anecdotes of surveys, wet stamps and weeks of delay. Andrew Birch, co-founder of SolarApp+ and OpenSolar, describes SolarApp+ as a nationally agreed code check that issues a permit instantly and removes pre-install review. Several hundred local governments use automated permitting, but adoption one jurisdiction at a time cannot reach 20,000, so Permit Power works through states: California's mandate, New Jersey's new state system, and Texas and Florida's third-party plan review. The second bottleneck is utility interconnection, from Atlantic City Electric upgrade charges near $20,000 to slow processing. Josefowitz wants the flexible interconnection offered to data centers extended to households; California's Limited Generation Profiles are a fixed-window version 1.0, and dynamic control curtails less. Birch says Australia, at about 40 percent penetration, has largely solved this through standardization and is moving to open grid-services markets that VPP batteries can sell into. Customer acquisition costs fall when systems are cheap and fast to install, since cancellations rise with time to install. Both guests dismiss panels and tariffs as minor next to paperwork, with Birch arguing for stockpiling imported panels rather than protecting domestic manufacturing. They add building and electrical codes, HOAs, and the industry's lack of political organization, with installer jobs falling by about half from 2023 to 2026. The pitch is a zero-cost, bipartisan affordability agenda, and Birch closes with his Electric Protocol of equal market access for every device.",
+  "why_it_matters": "It locates the US-Australia residential solar cost gap in specific institutions (AHJs, utility interconnection rules, codes, HOAs) and names state levers for each, which matters more after the loss of the residential credit and net metering cuts. It also extends flexible interconnection from data centers to distribution-level DERs. The figures come mostly from two advocates with stakes in automated permitting and installer software, and several numbers (the threefold gap, Australian prices, cancellation rates) are unsourced on air.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "transmission-interconnection",
+    "retail-affordability",
+    "regulation-institutions",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Nick Josefowitz",
+      "role": "Head of nonprofit working with policymakers on rooftop solar affordability",
+      "org": "Permit Power"
+    },
+    {
+      "name": "Andrew Birch",
+      "role": "25-year solar veteran; co-founder of SolarApp+ and OpenSolar",
+      "org": "OpenSolar"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "Why soft costs now decide rooftop solar",
+      "summary": "Roberts frames the loss of federal credits, net metering rollbacks and tariffs, and the roughly threefold US-Australia price gap blamed on a paperwork tax."
+    },
+    {
+      "at": "p0007",
+      "title": "AHJs and the permitting mess",
+      "summary": "About 20,000 local authorities interpret and adopt codes differently; anecdotes include site surveys, wet stamps and historic reviews."
+    },
+    {
+      "at": "p0020",
+      "title": "SolarApp+ and instant permitting",
+      "summary": "Birch explains a standardized online code check that permits immediately and drops pre-install inspection, with AHJs as its main customer."
+    },
+    {
+      "at": "p0034",
+      "title": "State models for automated permitting",
+      "summary": "Several hundred localities use it; California mandates automation, New Jersey builds a state system, Texas and Florida allow third-party review. Brown's estimate of 3,000 staff-years saved."
+    },
+    {
+      "at": "p0044",
+      "title": "Utility interconnection and flexible export",
+      "summary": "Upgrade charges and delays, flexible interconnection for data centers versus households, California's Limited Generation Profiles, Australian grid-services markets and battery attachment."
+    },
+    {
+      "at": "p0081",
+      "title": "Customer acquisition and price transparency",
+      "summary": "Cancellations rise with time to install, cheaper systems sell faster, software can cut funnel costs, and mature markets show tight pricing and margins. Disagreement over utility distributed capacity procurement."
+    },
+    {
+      "at": "p0094",
+      "title": "Hardware costs and tariffs",
+      "summary": "Panels at 8 to 10 cents a watt abroad are minor next to soft costs; Birch argues against protectionism and for stockpiling panels as security."
+    },
+    {
+      "at": "p0103",
+      "title": "HOAs, codes and political will",
+      "summary": "HOA review delays, building, electrical and plumbing codes, the shrinking installer workforce, and Maryland, New Jersey and Virginia as political openings."
+    },
+    {
+      "at": "p0130",
+      "title": "Advocacy and the Electric Protocol",
+      "summary": "Contacting state officials with stories, and Birch's proposal that every device get equal access to time-of-day energy and grid-service prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "As of January 2026, Republicans had ended the federal tax credits that covered up to 30 percent of residential solar system costs, while net metering was being rolled back in California and elsewhere.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "p0002",
+      "quote": "killed the federal tax credits that covered up to 30 percent of system costs",
+      "concepts": ["Internal Revenue Code Section 25D", "Net Energy Metering", "Behind-the-Meter Solar"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rooftop solar and battery systems cost roughly three times as much in the US as in Australia, a gap Roberts attributes almost entirely to soft costs, citing his earlier podcast with Saul Griffith.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0002",
+      "quote": "effectively three times the price in the US that they are in Australia",
+      "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage", "Soft Costs"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roughly 20,000 US local governments act as authorities having jurisdiction that issue rooftop solar and battery permits, though no official list exists and the true number is unknown.",
+      "kind": "number",
+      "speaker": "Nick Josefowitz",
+      "at": "p0008",
+      "quote": "one of the 20,000 local governments that issue you a permit",
+      "concepts": ["Authority Having Jurisdiction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "SolarApp+ checks a system's entered specifications against a nationally agreed set of codes and standards, so a compliant system gets a permit instantly and can be installed the next day without pre-install plan review or inspection.",
+      "kind": "mechanism",
+      "speaker": "Andrew Birch",
+      "at": "p0023",
+      "quote": "You can install the next day.",
+      "concepts": ["Automated Solar Permitting", "Authority Having Jurisdiction"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of January 2026, several hundred local governments used automated permitting for home solar and batteries, from small towns to Houston and Tucson, far short of the roughly 20,000 AHJs.",
+      "kind": "fact",
+      "speaker": "Nick Josefowitz",
+      "at": "p0035",
+      "quote": "There are several hundred local governments now using this",
+      "concepts": ["Automated Solar Permitting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "California requires all local governments to automate permitting for home solar and storage, leaving them free to use SolarApp+, other software, or to drop the permit step.",
+      "kind": "fact",
+      "speaker": "Nick Josefowitz",
+      "at": "p0037",
+      "quote": "California has passed a law that requires all local governments to automate permitting for home solar and storage",
+      "concepts": ["Automated Solar Permitting"],
+      "confidence": "high"
+    },
+    {
+      "text": "New Jersey Governor Phil Murphy signed legislation on Christmas Eve 2025 requiring the state Department of Consumer Affairs to roll out an automated permitting system for home solar and batteries, which local governments must use unless they build their own.",
+      "kind": "fact",
+      "speaker": "Nick Josefowitz",
+      "at": "p0037",
+      "quote": "outgoing Governor Murphy signed legislation",
+      "concepts": ["Automated Solar Permitting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas and Florida took a third-party route, letting licensed engineers or building inspectors do plan review on behalf of local governments, with automated software allowed for that review.",
+      "kind": "fact",
+      "speaker": "Nick Josefowitz",
+      "at": "p0037",
+      "quote": "allow licensed third-party engineers or building inspectors to do the plan review",
+      "concepts": ["Automated Solar Permitting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brown University's Climate Solutions Lab estimated that automated permitting for home solar and batteries across seven states would save local governments 3,000 years of staff time.",
+      "kind": "number",
+      "speaker": "Nick Josefowitz",
+      "at": "p0041",
+      "quote": "save local governments 3,000 years of staff time",
+      "concepts": ["Automated Solar Permitting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In New Jersey, Atlantic City Electric can charge homeowners almost $20,000 for distribution grid upgrades before a home solar system is allowed to connect.",
+      "kind": "number",
+      "speaker": "Nick Josefowitz",
+      "at": "p0045",
+      "quote": "almost $20,000 for grid upgrades",
+      "concepts": ["Interconnection", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Josefowitz argues utilities already offer data centers fast, flexible interconnection that accepts curtailment during congestion, and that the same option should be offered to households with solar and batteries.",
+      "kind": "opinion",
+      "speaker": "Nick Josefowitz",
+      "at": "p0049",
+      "quote": "offering fast and flexible interconnection options",
+      "concepts": ["Flexible Interconnection", "Large Load Interconnection", "Connect and Manage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under California's Limited Generation Profiles, the utility specifies in advance the hours and months of expected congestion, such as 3 to 5 pm in August, and the customer's smart inverter limits exports in those windows in exchange for connection without paying for an upgrade.",
+      "kind": "mechanism",
+      "speaker": "Nick Josefowitz",
+      "at": "p0059",
+      "quote": "this program called Limited Generation Profiles",
+      "concepts": ["Limited Generation Profile", "Flexible Interconnection", "Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fixed export schedules set years ahead must be conservative about weather and local demand, so letting the utility curtail dynamically within limits produces much less curtailment.",
+      "kind": "mechanism",
+      "speaker": "Nick Josefowitz",
+      "at": "p0063",
+      "quote": "you have much less curtailment than when the utility has to plan this thing years in advance upfront",
+      "concepts": ["Flexible Interconnection", "Limited Generation Profile"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar penetration in Australia is about 40 percent nationally and 50 percent in South Australia, which is pushing it toward open grid-services markets where VPP-controlled batteries can be paid.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0055",
+      "quote": "penetration hitting something like 40% now across the country",
+      "concepts": ["Behind-the-Meter Solar", "Virtual Power Plant", "Ancillary Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Birch puts Australian residential solar at about $1 per watt and under $2 per watt with a large battery, and says standard rules for systems under 10 kW of solar and 15 kWh of storage removed the interconnection bottleneck.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0057",
+      "quote": "a dollar a watt for solar and under $2 with a large battery",
+      "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage", "Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On OpenSolar, which about half of UK users design with, more than 85 percent of new UK residential solar installations are battery attached.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0066",
+      "quote": "over 85% now battery attached",
+      "concepts": ["Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential solar cancellations rise roughly linearly with time to install: about 10 to 15 percent of buyers cancel after a 30-day wait and about twice that after a wait twice as long, so faster permitting and interconnection cut acquisition cost.",
+      "kind": "mechanism",
+      "speaker": "Andrew Birch",
+      "at": "p0082",
+      "quote": "10–15% of people cancel",
+      "concepts": ["Soft Costs"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In high-penetration markets, Birch says installers make 8 to 12 percent margins and quoted prices sit within 2 to 3 percent of one another.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0086",
+      "quote": "All the installers are making 8 to 12% margins.",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar panels cost 8 to 10 cents per watt in India and Australia, compared with about $5 per watt that US consumers pay for solar plus a battery, so panels are about 2 percent of the US installed price.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0095",
+      "quote": "8 to 10 cents a watt for a solar panel",
+      "concepts": ["Behind-the-Meter Solar", "Soft Costs"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Josefowitz says tariffs are not what makes US home solar expensive, because permitting paperwork costs an order of magnitude more than the panels.",
+      "kind": "opinion",
+      "speaker": "Nick Josefowitz",
+      "at": "p0101",
+      "quote": "The paperwork around permitting costs an order of magnitude more than the panels do.",
+      "concepts": ["Soft Costs", "Automated Solar Permitting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Birch argues solar security does not require domestic manufacturing because panels, once bought, keep working, so stockpiling a couple of years of panels would serve as the security reserve.",
+      "kind": "opinion",
+      "speaker": "Andrew Birch",
+      "at": "p0099",
+      "quote": "just stockpile a couple of years",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Almost 100 million Americans live under homeowners associations, whose architectural review committees can add months of delay to rooftop solar; Permit Power wants HOAs to have no approval role.",
+      "kind": "number",
+      "speaker": "Nick Josefowitz",
+      "at": "p0107",
+      "quote": "Almost 100 million Americans live in HOAs.",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building, electrical and plumbing codes, such as vent-pipe rules that limit usable roof area, must themselves be simplified before automated permitting can avoid pre-install site visits; a Tesla report puts the roof-use saving at 6 cents a watt.",
+      "kind": "mechanism",
+      "speaker": "Andrew Birch",
+      "at": "p0117",
+      "quote": "6 cents a watt of saving",
+      "concepts": ["Automated Solar Permitting", "Soft Costs"],
+      "confidence": "low"
+    },
+    {
+      "text": "Standardized flexible interconnection for loads and generation could raise distribution grid utilization from about 50 percent to 60 or 70 percent.",
+      "kind": "mechanism",
+      "speaker": "Nick Josefowitz",
+      "at": "p0078",
+      "quote": "Go from, say, 50% utilization up to 60 and 70% utilization.",
+      "concepts": ["Flexible Interconnection", "Grid Utilization Metric"],
+      "confidence": "low"
+    },
+    {
+      "text": "The US residential solar installation workforce was a couple of hundred thousand people in 2023 and Birch expects it to fall to about half that in 2026, while installations grow 25 to 30 percent a year elsewhere and 70 percent in India.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0117",
+      "quote": "We had a couple hundred thousand people in 2023 installing residential solar.",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Birch rejects utility distributed capacity procurement that steers solar sales to selected customers and argues utilities should publish where the grid needs resources so all installers can compete.",
+      "kind": "opinion",
+      "speaker": "Andrew Birch",
+      "at": "p0090",
+      "quote": "the actual rights to the information of what the grid needs should be absolutely publicly available to all",
+      "concepts": ["Distributed Capacity Procurement", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australian rooftop solar delivers electricity at about 5 cents per kilowatt-hour once permitting and red tape are solved, according to Birch.",
+      "kind": "number",
+      "speaker": "Andrew Birch",
+      "at": "p0128",
+      "quote": "delivering electricity at 5 cents per kilowatt-hour",
+      "concepts": ["Behind-the-Meter Solar", "Energy Affordability"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {"metric": "Share of residential solar system cost covered by the ended federal tax credit", "value": "up to 30", "unit": "percent", "as_of": "2026-01", "region": "US", "speaker": "David Roberts", "at": "p0002"},
+    {"metric": "US to Australia price ratio for rooftop solar and battery systems", "value": "about 3", "unit": "ratio", "as_of": "2026-01", "region": "US; Australia", "speaker": "David Roberts", "at": "p0002"},
+    {"metric": "Reform-model target US rooftop solar installed cost", "value": "1 to 2", "unit": "$/W", "as_of": "2026-01", "region": "US", "speaker": "David Roberts", "at": "p0006"},
+    {"metric": "Local authorities issuing rooftop solar and battery permits", "value": "about 20,000", "unit": "jurisdictions", "as_of": "2026-01", "region": "US", "speaker": "Nick Josefowitz", "at": "p0008"},
+    {"metric": "Site survey cost demanded by an inspector in Daly City", "value": "5,000", "unit": "$", "as_of": null, "region": "Daly City, California", "speaker": "Nick Josefowitz", "at": "p0015"},
+    {"metric": "Local governments using automated solar permitting", "value": "several hundred", "unit": "local governments", "as_of": "2026-01", "region": "US", "speaker": "Nick Josefowitz", "at": "p0035"},
+    {"metric": "Staff time automated permitting would save local governments across seven states", "value": "3,000", "unit": "staff-years", "as_of": "2025", "region": "Seven US states incl. Arizona, Colorado, Illinois", "speaker": "Nick Josefowitz", "at": "p0041"},
+    {"metric": "Grid upgrade charge Atlantic City Electric can levy before home solar connects", "value": "almost 20,000", "unit": "$", "as_of": "2026-01", "region": "New Jersey", "speaker": "Nick Josefowitz", "at": "p0045"},
+    {"metric": "Rooftop solar penetration", "value": "about 40", "unit": "percent", "as_of": "2026-01", "region": "Australia", "speaker": "Andrew Birch", "at": "p0055"},
+    {"metric": "Rooftop solar penetration", "value": "50", "unit": "percent", "as_of": "2026-01", "region": "South Australia", "speaker": "Andrew Birch", "at": "p0055"},
+    {"metric": "Residential solar installed cost", "value": "about 1", "unit": "$/W", "as_of": "2026-01", "region": "Australia", "speaker": "Andrew Birch", "at": "p0057"},
+    {"metric": "Residential solar plus large battery installed cost", "value": "under 2", "unit": "$/W", "as_of": "2026-01", "region": "Australia", "speaker": "Andrew Birch", "at": "p0057"},
+    {"metric": "Typical standardized residential system size limits", "value": "under 10 kW solar; under 15 kWh battery", "unit": null, "as_of": "2026-01", "region": "Australia", "speaker": "Andrew Birch", "at": "p0057"},
+    {"metric": "Battery attachment rate for new residential solar designed on OpenSolar", "value": "over 85", "unit": "percent", "as_of": "2026-01", "region": "UK", "speaker": "Andrew Birch", "at": "p0066"},
+    {"metric": "Buyer cancellation rate after a 30-day wait to install", "value": "10 to 15", "unit": "percent", "as_of": "2026-01", "region": "US", "speaker": "Andrew Birch", "at": "p0082"},
+    {"metric": "Installer margins in high-penetration residential solar markets", "value": "8 to 12", "unit": "percent", "as_of": "2026-01", "region": "Markets outside the US", "speaker": "Andrew Birch", "at": "p0086"},
+    {"metric": "Solar panel price", "value": "8 to 10", "unit": "cents/W", "as_of": "2025", "region": "India; Australia", "speaker": "Andrew Birch", "at": "p0095"},
+    {"metric": "US consumer price for solar plus battery", "value": "about 5", "unit": "$/W", "as_of": "2026-01", "region": "US", "speaker": "Andrew Birch", "at": "p0095"},
+    {"metric": "Price of a solar panel", "value": "50 or less", "unit": "$ per panel", "as_of": "2026-01", "region": null, "speaker": "Nick Josefowitz", "at": "p0101"},
+    {"metric": "Americans living in homeowners associations", "value": "almost 100 million", "unit": "people", "as_of": "2026-01", "region": "US", "speaker": "Nick Josefowitz", "at": "p0107"},
+    {"metric": "Saving from better roof use under simplified codes, per a Tesla report", "value": "6", "unit": "cents/W", "as_of": null, "region": "US", "speaker": "Andrew Birch", "at": "p0117"},
+    {"metric": "US residential solar installation workforce", "value": "a couple hundred thousand", "unit": "workers", "as_of": "2023", "region": "US", "speaker": "Andrew Birch", "at": "p0117"},
+    {"metric": "Distribution grid utilization, current versus achievable with flexible interconnection", "value": "about 50 now; 60 to 70 possible", "unit": "percent", "as_of": "2026-01", "region": "US", "speaker": "Nick Josefowitz", "at": "p0078"},
+    {"metric": "Delivered cost of rooftop solar electricity", "value": "5", "unit": "cents/kWh", "as_of": "2026-01", "region": "Australia", "speaker": "Andrew Birch", "at": "p0128"},
+    {"metric": "Monthly bill reduction from rooftop solar and battery", "value": "20 to 30", "unit": "$/month", "as_of": "2026-01", "region": "US", "speaker": "David Roberts", "at": "p0130"}
+  ],
+  "mental_models": [
+    {
+      "name": "Standardization as the common kernel",
+      "explanation": "Permitting, interconnection, codes and market access are one problem: once a national rule set defines which systems are allowed, the same rules give AHJs instant approval, give utilities predictable behavior, and give installers and investors certainty, which lowers cost without subsidy.",
+      "speaker": "Andrew Birch",
+      "at": "p0076"
+    },
+    {
+      "name": "Time to install drives acquisition cost",
+      "explanation": "Buyer's remorse makes cancellations rise with the wait between sale and install, and expensive systems need long sales processes. Faster, cheaper installs raise sales per salesperson and cut cancellations, so permitting delay shows up as customer acquisition cost.",
+      "speaker": "Andrew Birch",
+      "at": "p0082"
+    },
+    {
+      "name": "Bought rather than sold",
+      "explanation": "Where solar is cheap and fast it is bought like a commodity with transparent, comparable prices; where it is expensive and slow it must be sold, which adds sales cost. Price transparency tools push a market from the second state to the first.",
+      "speaker": "Nick Josefowitz",
+      "at": "p0085"
+    },
+    {
+      "name": "Too cheap to finance",
+      "explanation": "Debates over whether banks, leases or utilities should own home solar are symptoms of high cost; if systems get cheap enough for homeowners to buy outright, ownership and financing structures stop mattering.",
+      "speaker": "Nick Josefowitz",
+      "at": "p0092"
+    },
+    {
+      "name": "Fixed versus dynamic export limits",
+      "explanation": "Interconnection with export limits fixed years ahead (version 1.0) must assume worst-case congestion, while dynamic utility control within agreed limits curtails only when congestion actually occurs, so it wastes less output.",
+      "speaker": "Nick Josefowitz",
+      "at": "p0063"
+    },
+    {
+      "name": "Panels as a stockpile, not a pipeline",
+      "explanation": "Unlike imported fuel, a solar panel keeps producing once installed, so supply security can come from holding inventory rather than from domestic manufacturing.",
+      "speaker": "Andrew Birch",
+      "at": "p0099"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US residential solar installation workforce in 2026 will be about half its 2023 level of a couple hundred thousand people.",
+      "speaker": "Andrew Birch",
+      "at": "p0117",
+      "quote": "The market probably is going to be at half that level in 2026",
+      "deadline": "2026"
+    },
+    {
+      "text": "Maryland will introduce in 2026 what will probably be the most comprehensive solar permitting and red tape streamlining legislation in the country.",
+      "speaker": "Nick Josefowitz",
+      "at": "p0120",
+      "quote": "they are going to be introducing legislation this year",
+      "deadline": "2026"
+    },
+    {
+      "text": "Once New Jersey's instant permitting takes effect, voters in neighboring states such as New York will press their legislators for the same, creating a positive feedback loop of state adoption.",
+      "speaker": "Nick Josefowitz",
+      "at": "p0126",
+      "quote": "going to have a positive feedback loop on this type of stuff",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Utility distributed capacity procurement",
+      "position": "Utilities rounding up customers in congested areas restricts a technology everyone could sell; utilities should instead publish where the grid needs resources.",
+      "against": "Roberts's suggestion, drawn from earlier Volts episodes, that utility distributed capacity procurement could cut installer acquisition costs",
+      "speaker": "Andrew Birch",
+      "at": "p0088"
+    },
+    {
+      "topic": "Tariffs and domestic solar manufacturing",
+      "position": "Where panels are made matters little because they are about 10 cents a watt; the value and jobs are in local sales, installation and cheap electricity, and stockpiles provide security.",
+      "against": "US federal policy of tariffs to protect domestic manufacturing and the security case for domestic panels",
+      "speaker": "Andrew Birch",
+      "at": "p0095"
+    },
+    {
+      "topic": "Whether AI is needed to automate permitting",
+      "position": "Permitting needs no machine learning, only an agreed set of three or four code rules applied digitally, as other countries do.",
+      "against": "Roberts's question whether machine learning will be needed to remove the remaining human review",
+      "speaker": "Andrew Birch",
+      "at": "p0043"
+    },
+    {
+      "topic": "Role of homeowners associations",
+      "position": "HOAs should have no role in approving home solar and battery projects, because their review committees add months of delay for no reason.",
+      "against": "HOA architectural review of rooftop solar",
+      "speaker": "Nick Josefowitz",
+      "at": "p0109"
+    },
+    {
+      "topic": "Pre-install inspection",
+      "position": "Physical inspection and approval before installation is unnecessary for compliant standard systems and global best practice omits it.",
+      "against": "The US practice of plan review and pre-install site visits by AHJs",
+      "speaker": "Andrew Birch",
+      "at": "p0027"
+    }
+  ],
+  "concepts": [
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Distributed Energy Resource",
+    "Interconnection",
+    "Connect and Manage",
+    "Large Load Interconnection",
+    "Virtual Power Plant",
+    "Ancillary Service",
+    "Net Energy Metering",
+    "Internal Revenue Code Section 25D",
+    "Energy Affordability",
+    "Plug-In Solar",
+    "Grid Utilization Metric"
+  ],
+  "new_concepts": [
+    {
+      "name": "Soft Costs",
+      "definition": "The non-hardware costs of deploying an energy project, such as permitting, interconnection, customer acquisition and installation labor, which explain much of the gap between US and Australian rooftop solar prices.",
+      "aliases": ["soft cost", "balance-of-system soft costs", "paperwork tax"]
+    },
+    {
+      "name": "Authority Having Jurisdiction",
+      "definition": "The local government body, of which the US has roughly 20,000, that interprets and enforces building and electrical codes and issues permits for projects such as rooftop solar and home batteries.",
+      "aliases": ["AHJ", "AHJs", "authorities having jurisdiction"]
+    },
+    {
+      "name": "Automated Solar Permitting",
+      "definition": "Online permitting in which a residential solar or battery system's specifications are checked against a standard code rule set and a permit issues instantly, without manual plan review or pre-install inspection; SolarApp+ is the main platform.",
+      "aliases": ["SolarApp+", "SolarAPP+", "instant permitting", "automated permitting"]
+    },
+    {
+      "name": "Flexible Interconnection",
+      "definition": "Connecting a load or distributed generator without full grid upgrades in exchange for accepting export or consumption limits during congestion, either on a fixed schedule or under dynamic utility control.",
+      "aliases": ["flexible connection", "flexible interconnection agreement"]
+    },
+    {
+      "name": "Limited Generation Profile",
+      "definition": "A California distribution interconnection option in which the utility specifies in advance the periods of expected congestion and the customer's smart inverter limits exports in those windows so the system can connect without paying for an upgrade.",
+      "aliases": ["Limited Generation Profiles", "LGP"]
+    },
+    {
+      "name": "Distributed Capacity Procurement",
+      "definition": "A utility procurement of many batteries of about 1 to 3 MW on the distribution system, owned and operated by the utility as grid infrastructure and placed on rented sites.",
+      "aliases": ["DCP", "utility-owned distributed batteries"]
+    }
+  ],
+  "entities": [
+    {"name": "Permit Power", "kind": "organization"},
+    {"name": "SolarApp+", "kind": "organization"},
+    {"name": "OpenSolar", "kind": "company"},
+    {"name": "Nick Josefowitz", "kind": "person"},
+    {"name": "Andrew Birch", "kind": "person"},
+    {"name": "Atlantic City Electric", "kind": "company"},
+    {"name": "PG&E", "kind": "company"},
+    {"name": "California Public Utilities Commission", "kind": "agency"},
+    {"name": "New Jersey Department of Consumer Affairs", "kind": "agency"},
+    {"name": "Brown University Climate Solutions Lab", "kind": "organization"},
+    {"name": "Tesla", "kind": "company"},
+    {"name": "Fraser Hidalgo", "kind": "person"},
+    {"name": "Mikie Sherrill", "kind": "person"},
+    {"name": "Abigail Spanberger", "kind": "person"},
+    {"name": "Phil Murphy", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "podcast", "title": "Volts episode with Saul Griffith on US versus Australian rooftop solar costs", "author": "David Roberts", "at": "p0002"},
+    {"kind": "report", "title": "Tesla Solar report on rooftop solar permitting requirements and code costs", "author": "Tesla", "at": "p0014"},
+    {"kind": "report", "title": "State reports on automated permitting for home solar and batteries (Arizona, Colorado, Illinois and others)", "author": "Brown University Climate Solutions Lab", "at": "p0041"},
+    {"kind": "other", "title": "Electric Protocol", "author": "Andrew Birch", "at": "p0134"}
+  ],
+  "open_questions": [
+    "Does the roughly threefold US-Australia rooftop solar price gap hold up on a like-for-like basis, and how much of it is permitting versus interconnection, acquisition and labor?",
+    "How quickly will California's automation mandate and New Jersey's state system cut permit times and installed costs in practice?",
+    "Will utilities move from fixed Limited Generation Profiles to dynamic export control for residential systems, and under what PUC rules?",
+    "Can states remove HOA and pre-install inspection requirements without measurable safety costs?",
+    "Did the US residential solar workforce actually fall by about half between 2023 and 2026?"
+  ]
+}
