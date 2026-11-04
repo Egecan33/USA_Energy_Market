@@ -5,6 +5,7 @@ title: "Kayıp fırsat maliyeti kredisi"
 minutes: 15
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [fast-start]
 sources:
   - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104, yürürlük 2026-03-01"
@@ -234,7 +235,7 @@ Kaynak MST Att. J §25.1-25.3'tür. Tarifenin metin katmanı integral işaretler
 
 **Pricing run MW'ı ile Desired MW aynı şey değildir.** $Q^{exp}$ final offer ve LMP'den okunur. A ve C örneklerinde iki sayı çakışır, çünkü teklifler düzdür.
 
-**Desired MW'ı EcoMax sanma.** Basamaklı teklifte LMP'nin altında kalan dilim banda girmez. Band LMP'nin teklifi geçtiği yerde biter.
+**Desired MW'ı EcoMax sanma.** Basamaklı teklifte fiyatı LMP'nin üstünde kalan dilim banda girmez. Band, teklifin LMP'yi aştığı yerde biter.
 :::
 
 ## Örnek

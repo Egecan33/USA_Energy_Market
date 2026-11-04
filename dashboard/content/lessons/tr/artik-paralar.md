@@ -5,6 +5,7 @@ title: "Artan para nereye gider: rant, kayıp fazlası, nötrlük"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "PJM Manual 28: Operating Agreement Accounting, Rev. 104 (yürürlük 2026-03-01)"
@@ -121,7 +122,7 @@ Düğümsel fiyatlı bir ABD piyasasında ISO her megavatı kendi düğümünün
 | NYISO, 2025 | \$62 milyon fazla ve \$31 milyon açık, TCC açık artırma gelirine göre dağıtıldı | NYISO IMM |
 | ERCOT, 2025 | Yaklaşık \$293 milyon fazla, fonlama yaklaşık %99. Son eksik ödeme Kasım 2020 | ERCOT IMM s. 67-69 |
 | SPP, 2025 | TCR fonlaması %85, hedef %90-100 aralığı. Açık \$358 milyon. ARR fonlaması %128 | SPP MMU 2025 |
-| SPP, 2025 | Revenue neutrality uplift \$290 milyon, önceki yıl \$163 milyon | SPP MMU s. 15, 19 |
+| SPP, 2025 | Revenue neutrality uplift \$290 milyon, önceki yıl \$163 milyon. Aynı raporun 157. sayfası \$360 milyon, önceki yıl \$257 milyon verir; başka bileşenleri de katıyor olabilir | SPP MMU s. 15, 19, 156, 157 |
 
 **Tartışma açık.** PJM'in izleme birimi "revenue inadequacy" çerçevesini reddeder: "Based on market logic, there is no such thing as surplus FTR auction revenue and there is no such thing as revenue inadequacy". Ayrıca "Target allocations are not congestion" der. Öteki görüş FTR'yi bir hedge sayar. D.C. Circuit 2018-06-12 kararında balancing congestion'ın fondan çıkarılmasını onayladı: "FERC reasonably determined that including balancing congestion 'reduces the efficacy of FTRs as a hedge'". Bu ders iki görüş arasında seçim yapmaz, kuralı anlatır.
 
