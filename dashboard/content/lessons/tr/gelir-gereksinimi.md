@@ -5,6 +5,7 @@ title: "Gelir gereksinimi: rate base'den kWh fiyatına"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [gelir-hesabi]
 sources:
   - title: "Transource West Virginia, PJM OATT Attachment H-26, 2027 formula template"
@@ -102,7 +103,7 @@ quiz:
     why: "Sabit tahsilat 315.0 milyon dolara çıkar, kWh fiyatı (1,273.5 - 315.0) / 9,120 GWh = 10.510 ¢ olur. Fatura 25.00 + 52.55 = 77.55 dolar. Aynı değişiklikte 1,000 kWh kullanan abone 134.87 dolardan 130.10 dolara iner. Sınıf toplamı değişmez. Ayda ortalama 723.8 kWh kullanan abonenin faturası 101.07 dolarda kalır. Bunun altındakiler daha çok, üstündekiler daha az öder. 86.18, kWh fiyatını düşürmeyi unutur."
 ---
 
-Revenue requirement (gelir gereksinimi), düzenlenen bir elektrik şirketinin, yani utility'nin, bir yılda tarifeden toplamasına izin verilen dolardır. ABD'de iletim ve dağıtımın tamamı, dikey bütünleşik eyaletlerde üretim de bu hesapla fiyatlanır. Birim fiyat marjinal bir eşleşmeden doğmaz. Düzenleyici önce yıllık toplamı belirler, kWh ve kW fiyatı bu toplamdan türer. Yani bir konut faturasının kablo tarafı LMP ile değil, rate base (getiri kazanan yatırım tabanı), ROE (özkaynak getirisi) ve vergi çarpanıyla oluşur. Bu mekanizma bugün çok aktif. Utility Dive'ın aktardığı PowerLines verisine göre 2026'nın ilk üç çeyreğinde 28 eyalette 23.1 milyar dolar elektrik ve gaz artışı talep edildi. Talep sonuç değildir: aynı kaynağa göre son iki yılda talep edilen doların %58'i onaylandı.
+Revenue requirement (gelir gereksinimi), düzenlenen bir elektrik şirketinin, yani utility'nin, bir yılda tarifeden toplamasına izin verilen dolardır. ABD'de iletim ve dağıtımın tamamı, dikey bütünleşik eyaletlerde üretim de bu hesapla fiyatlanır. Birim fiyat marjinal bir eşleşmeden doğmaz. Düzenleyici önce yıllık toplamı belirler, kWh ve kW fiyatı bu toplamdan türer. Yani bir konut faturasının kablo tarafı LMP ile değil, rate base (getiri kazanan yatırım tabanı), ROE (özkaynak getirisi) ve vergi çarpanıyla oluşur. Bu mekanizma bugün çok aktif. Utility Dive'ın aktardığı PowerLines verisine göre 2026'nın ilk üç çeyreğinde 28 eyalette 23.1 milyar dolar elektrik ve gaz artışı talep edildi. Talep sonuç değildir: aynı PowerLines verilerine göre son iki yılda talep edilen doların %58'i onaylandı.
 
 ## Nasıl çalışır
 
@@ -268,7 +269,7 @@ Girdiler gerçek ve H-26 şablonundan. Hesap kodla yeniden yapıldı. Borç 26,2
 - CWC = 348,835 / 8 = 43,604 dolar, dosyadakiyle aynı.
 - $FCR$ = 9,131,632 / 65,921,204 = %13.85. Bu, o yıl için sabit gider oranıdır. Her 1,000 milyon dolar rate base yılda yaklaşık 138.5 milyon dolar tahsilat demektir.
 
-Şablonun 11. satırı 8,303,621 doların tamamını Schedule 12'ye atar. Bu yüzden bu şirketin bölgesel ATRR'si (annual transmission revenue requirement) ve point-to-point fiyatı sıfırdır.
+Şablonun 11. satırı 8,303,621 doların tamamını Schedule 12'ye atar. Bu yüzden bu şirketin zonal ATRR'si (annual transmission revenue requirement) ve point-to-point fiyatı sıfırdır.
 :::
 
 ### B. Temsili utility: rate base'den ortalama fiyata
@@ -355,7 +356,7 @@ Sabit bedel küçük tüketicinin birim fiyatını büyütür. Sınıf toplamı 
 | Özkaynak payı +2 puan | 200 × (%9.75 / 0.75 − %5.00) | +16.0 milyon dolar |
 | +1,000 milyon dolar yeni tesis (40 yıl, %1.6 emlak vergisi) | 91.6 getiri ve vergi + 25.0 amortisman + 16.0 emlak vergisi | +132.6 milyon dolar (%5.5), +0.44 ¢/kWh |
 
-Manşet ROE kavgası yatırım planından küçüktür. Şirketin net kârı yeni 1,000 milyon dolarda 1,000 × %5.07 = 50.7 milyon dolar artar. Rate base büyümesi kâr büyümesidir.
+Manşet ROE kavgası yatırım planından küçüktür. Şirketin net kârı yeni 1,000 milyon dolarda 1,000 × %5.07 = 50.7 milyon dolar artar. Rate base büyümesi, izin verilen getiri kazanılırsa kâr büyümesidir.
 :::
 
 ::: dikkat

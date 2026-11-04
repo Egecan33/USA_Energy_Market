@@ -5,6 +5,7 @@ title: "PPA ve sanal PPA: baz, şekil, hacim"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [ppa-sekil]
 sources:
   - title: "Norton Rose Fulbright, Corporate VPPAs: risks and sensitivities (Haziran 2020)"
@@ -233,7 +234,7 @@ $$\frac{R_{dev}}{Q}=K+\underbrace{\bigl(\bar P^{n,cap}-\bar P^{H,cap}\bigr)}_{\t
 
 Üretime bağlı yapıda son terim yoktur, kalan $K$ artı üretim ağırlıklı bazdır.
 
-**Bazın içi.** Enerji bileşeni düğümde ve hub'da aynıdır, bu yüzden baz yalnızca congestion ve kayıptır. Ayrıntısı [baz riski dersinde](#ders-baz-riski).
+**Bazın içi.** Çoğu piyasada enerji bileşeni düğümde ve hub'da aynıdır, bu yüzden baz congestion ve kayıptan oluşur. İstisnalar var: SPP'de MEC balancing area'lar arasında farklılaşabilir, CAISO'da dördüncü bir bileşen (MGHG) bulunur. Ayrıntısı [baz riski dersinde](#ders-baz-riski).
 
 ::: formul
 $$B_t=P^{n}_t-P^{H}_t=\bigl(C^{n}_t-C^{H}_t\bigr)+\bigl(L^{n}_t-L^{H}_t\bigr)$$

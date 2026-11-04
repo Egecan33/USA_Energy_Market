@@ -5,6 +5,7 @@ title: "Vadeli ürünler: 5x16, aylık future, opsiyon"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "ICE PMI, PJM Western Hub Real-Time Peak Mini Fixed Price Future (2026-11-01'de okundu)"
@@ -87,7 +88,7 @@ quiz:
   - q: "Örnekte APO $8.92, aylık opsiyon $5.84. APO'yu da yüzde 45 günlük volatiliteyle hesaplarsan $6.04 çıkar. Bu ne gösterir?"
     choices: ["APO yapısı gereği aylık opsiyondan yaklaşık $3 pahalıdır", "$3.08'lik farkın $2.88'i yüzde 60 varsayımından, yalnızca $0.20'si yapıdan gelir", "Ortalama almak volatiliteyi artırır, bu yüzden APO pahalıdır", "Fark moment matching hatasıdır"]
     answer: 1
-    why: "Ortalama almak aynı volatilitede değeri düşürür: yüzde 45 ile bitiş tarihinde Black-76 $6.48, APO $6.04 verir. APO yine de biraz değerlidir, çünkü vadesi 0.58 yıl, aylık opsiyonun 0.50 yıldır. Asıl fark, teslim ayı volatilitesinin daha yüksek varsayılmasından gelir. Moment matching hatası Monte Carlo'ya göre yalnızca $0.02 civarındadır."
+    why: "Ortalama almak aynı volatilitede değeri düşürür: yüzde 45 ile bitiş tarihinde Black-76 $6.48, APO $6.04 verir. APO yine de biraz değerlidir, çünkü vadesi 0.58 yıl, aylık opsiyonun 0.50 yıldır. Asıl fark, teslim ayı volatilitesinin daha yüksek varsayılmasından gelir. Moment matching sonucu Monte Carlo'nun örnekleme hatası içinde kalır."
 ---
 
 ABD'de vadeli elektrik ürünü, bir hub'daki yayımlanmış saatlik LMP'lerin belirli bir saat bloğu üzerindeki ortalamasına yazılmış, nakit uzlaşmalı bir sözleşmedir. Kimse elektrik teslim etmez. "1 MW" denen kontrat, 1 MW çarpı o ayın block saatidir, yani her ay başka bir MWh eder. Hub, gün öncesi veya gerçek zaman, block ve vade bir kontratı tanımlar. Perakendeci, üretici ve trader fiyat riskini bu kontratlarla kapatır, forward eğrisi de bu işlemlerden çıkar. Likiditenin ölçeği için bir sayı: CFTC verisinde PJM Western Hub RT Peak Mini, 2026-10-27'de 402,808 kontrat açık pozisyonla en büyük elektrik piyasası görünüyor. Bu yüzden önce saat sayısını doğru saymak gerekir: fiyatı dolara çeviren tek şey odur.
@@ -235,7 +236,7 @@ $$c=e^{-rT}\left[F\,N(d_1)-K\,N(d_2)\right],\qquad p=c-e^{-rT}(F-K)$$
 
 $$d_1=\frac{\ln(F/K)+\tfrac12\sigma^2T}{\sigma\sqrt T},\qquad d_2=d_1-\sigma\sqrt T$$
 
-$$\text{Prim}=L\times c\times H^{b}_m\quad(\$)$$
+$$\text{Prim}=L\times \text{MW}_{\text{kontrat}}\times H^{b}_m\times c\quad(\$)$$
 :::
 
 | Terim | Anlamı | Birim | Kaynak |
@@ -366,7 +367,7 @@ Erken exercise ne kadar değerli? 2,000 adımlı binom ağacı American call iç
 4. $N(d_1)=0.49712$, $N(d_2)=0.32898$, $e^{-rt_n}=0.97698$
 5. $APO=0.97698\times(68\times0.49712-75\times0.32898)=8.92$
 
-Değer **\$8.92/MWh**, bir lotta \$3,139.95. 4 milyon yollu Monte Carlo \$8.90 verir, standart hata \$0.01. Moment matching burada yaklaşık \$0.02 yukarıda kalır.
+Değer **\$8.92/MWh**, bir lotta \$3,139.95. Monte Carlo bunu doğrular: 200,000 yolla \$8.85, bağımsız bir çalışmada \$8.965 (standart hata \$0.046). İkisi de \$8.92'nin örnekleme hatası içindedir.
 
 **J. Fark nereden geliyor?** APO \$8.92, aylık opsiyon \$5.84, fark \$3.08. Ama iki sayının volatilitesi farklıdır.
 

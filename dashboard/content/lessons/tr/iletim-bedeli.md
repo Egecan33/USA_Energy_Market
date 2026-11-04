@@ -5,6 +5,7 @@ title: "Formül tarifesi ve iletim bedeli"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "PJM OATT Attachment H-26, Transource West Virginia, 2027 formula template"
@@ -255,7 +256,7 @@ PJM dağıtım faktörlerini CETO (capacity emergency transfer objective) partic
 ERCOT tüm maliyeti postage stamp ile yayar. MISO ve SPP'nin bölge çapı yöntemleri birincil metinden doğrulanmadı, bu yüzden formül vermiyoruz.
 
 ::: dikkat
-**Order 1920 bu formül değildir ve hâlâ açıktır.** Durum 2026-11-01 itibarıyla böyledir. Order 1920 (Mayıs 2024) en az 20 yıllık uzun dönem bölgesel planlama ve maliyet paylaştırma kuralıdır. Eyaletlere altı aylık bir Engagement Period (görüşme süresi) tanır. Order 1920-A (Kasım 2024) bu süreye istek üzerine altı ay daha ekleyebilir. Sağlayıcı başka bir yöntem dosyalarsa eyaletlerin tercihini de dosyaya koyar. Dördüncü Daire davayı 2026-09-15'te dinledi, karar bekleniyor. PJM'de sahipler ve eyaletler anlaşamadı. 2026-09-25 tarihli ortak dilekçe, sahiplerin FPA Section 205 kapsamında kendi yöntemlerini, yanında eyaletlerin önerisiyle dosyalamasını istiyor. İstenen tarih 2026-11-19. FERC'in bu takvimi kabul edip etmediği doğrulanamadı. Yukarıdaki DFAX kuralı Manual 14B'nin 2026-04-22 revizyonudur.
+**Order 1920 bu formül değildir ve hâlâ açıktır.** Durum 2026-11-01 itibarıyla böyledir. Order 1920 (Mayıs 2024) en az 20 yıllık uzun dönem bölgesel planlama ve maliyet paylaştırma kuralıdır. Eyaletlere altı aylık bir Engagement Period (görüşme süresi) tanır. Order 1920-A (Kasım 2024) bu süreye istek üzerine altı ay daha ekleyebilir. Sağlayıcı başka bir yöntem dosyalarsa eyaletlerin üzerinde anlaştığı yaklaşımı da dosyaya koyar. Dördüncü Daire davayı 2026-09-15'te dinledi, karar bekleniyor. PJM'de sahipler ve eyaletler anlaşamadı. 2026-09-25 tarihli ortak dilekçe, sahiplerin FPA Section 205 kapsamında kendi yöntemlerini, yanında eyaletlerin önerisiyle dosyalamasını istiyor. İstenen tarih 2026-11-19. FERC'in bu takvimi kabul edip etmediği doğrulanamadı. Yukarıdaki DFAX kuralı Manual 14B'nin 2026-04-22 revizyonudur.
 :::
 
 ## Örnek
@@ -356,7 +357,7 @@ Toplam 1,000 × 60,050.97 / 365 değerine eşittir. Scaling factor olmasaydı 98
 | C | 10,000 | −0.08 | −800 | %30.00 | %20 | %25.00 | 32.50 | 3,250 |
 | D | 5,000 | +0.004, sıfırlanır | 0 | %0 | %10 | %5.00 | 6.50 | 1,300 |
 
-A satırı: 0.70 × 2,400 / 3,150 = %53.33, sonra 0.5 × %40 + 0.5 × %53.33 = %46.67. D yalnızca load-ratio yarısı yüzünden öder. Proje $5M üstü alt gerilim olsaydı tam DFAX uygulanır, A $69.33M, B $21.67M, C $39.00M öder, D hiç ödemezdi.
+A satırı: 0.70 × 2,400 / 3,150 = %53.33, sonra 0.5 × %40 + 0.5 × %53.33 = %46.67. D yalnızca load-ratio yarısı yüzünden öder. Proje en az $5M'lık alt gerilim olsaydı tam DFAX uygulanır, A $69.33M, B $21.67M, C $39.00M öder, D hiç ödemezdi.
 
 Zone A içinde 500 MW NSPL payı olan LSE için 500 / 20,000 = %2.50 pay, yani $1,516,667/yıl ya da $4,155.25/gün.
 :::
