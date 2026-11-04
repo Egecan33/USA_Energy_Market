@@ -9,6 +9,7 @@ can share the queue as shards, each with its own lock, in-flight marker and part
 from __future__ import annotations
 
 import fcntl
+import hashlib
 import json
 import os
 import re
@@ -313,13 +314,61 @@ def download_audio(
     return target
 
 
-def _lock_owner(lock: Path) -> int | None:
-    """Return the PID in the lock file, or None when the file is missing or garbled."""
+@dataclass(frozen=True)
+class _Owner:
+    """Who holds a lock: the PID, when that process started, and the selection it loaded.
+
+    Locks written before these lines existed hold a PID alone; both extra fields are then empty.
+    """
+
+    pid: int
+    started: str = ""
+    selection: str = ""
+
+
+def _process_started(pid: int) -> str:
+    """Return a process's start time as `ps` prints it, or "" if it cannot be read.
+
+    With the PID, this tells a run apart from a later process that a reboot gave the same PID.
+    """
     try:
-        pid = int(lock.read_text(encoding="utf-8"))
-    except (FileNotFoundError, ValueError):
+        result = subprocess.run(
+            ["ps", "-o", "lstart=", "-p", str(pid)], capture_output=True, text=True, timeout=10
+        )
+    except (OSError, subprocess.SubprocessError):
+        return ""
+    return " ".join(result.stdout.split())
+
+
+def _selection_fingerprint(paths: Paths) -> str:
+    """Hash the selection, so shards loaded from different selections can tell."""
+    try:
+        return hashlib.sha256(paths.selection.read_bytes()).hexdigest()[:16]
+    except FileNotFoundError:
+        return ""
+
+
+def _lock_owner(lock: Path) -> _Owner | None:
+    """Return who the lock file names, or None when the file is missing or garbled."""
+    try:
+        lines = lock.read_text(encoding="utf-8").splitlines()
+        pid = int(lines[0])
+    except (FileNotFoundError, ValueError, IndexError):
         return None
-    return pid if 0 < pid < 2**31 else None
+    if not 0 < pid < 2**31:
+        return None
+    started, selection = (lines[1:] + ["", ""])[:2]
+    return _Owner(pid, " ".join(started.split()), selection.strip())
+
+
+def _owner_alive(owner: _Owner) -> bool:
+    """Whether the lock's own process still runs, not merely some process with its PID."""
+    if not _process_alive(owner.pid):
+        return False
+    if not owner.started:
+        return True  # An older lock cannot be checked further, so it is trusted.
+    current = _process_started(owner.pid)
+    return not current or current == owner.started
 
 
 def _process_alive(pid: int) -> bool:
@@ -332,13 +381,13 @@ def _process_alive(pid: int) -> bool:
     return True
 
 
-def _live_runs(paths: Paths) -> dict[Shard, int]:
-    """Return the runs under way, each with its process, as their lock files tell it."""
+def _live_runs(paths: Paths) -> dict[Shard, _Owner]:
+    """Return the runs under way, each with its owner, as their lock files tell it."""
     live = {}
     for lock in paths.cache.glob("asr*.lock"):
         name = re.fullmatch(r"asr(?:\.(\d+)of(\d+))?\.lock", lock.name)
         owner = _lock_owner(lock)
-        if name and owner is not None and _process_alive(owner):
+        if name and owner is not None and _owner_alive(owner):
             live[Shard(int(name[1] or 0), int(name[2] or 1))] = owner
     return live
 
@@ -383,10 +432,19 @@ def run_lock(
     try:
         fcntl.flock(directory, fcntl.LOCK_EX)
         live = _live_runs(paths)
+        selection = _selection_fingerprint(paths)
         for other, owner in live.items():
             if shard.clashes_with(other):
-                raise AsrLocked(f"pid {owner} holds {other.lock_file(paths)}")
-        atomic_write_text(lock, f"{os.getpid()}\n")
+                raise AsrLocked(f"pid {owner.pid} holds {other.lock_file(paths)}")
+            # Shares go by position in the selection, so shards loaded from two selections
+            # can own the same episodes.
+            if owner.selection and owner.selection != selection:
+                raise AsrLocked(
+                    f"pid {owner.pid} holds {other.lock_file(paths)} on an older selection; "
+                    "let it finish before starting shards on the new one"
+                )
+        started = _process_started(os.getpid())
+        atomic_write_text(lock, f"{os.getpid()}\n{started}\n{selection}\n")
         _clear_dead_runs(paths, shard, live, report)
     finally:
         os.close(directory)

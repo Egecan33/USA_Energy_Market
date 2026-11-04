@@ -1305,7 +1305,7 @@ def test_the_lock_holds_the_pid_during_a_run_and_is_removed_after(paths, router)
 
     class Inspecting(FakeEngine):
         def transcribe(self, audio):
-            held.append(lock_file(paths).read_text().strip())
+            held.append(lock_file(paths).read_text().splitlines()[0])
             return super().transcribe(audio)
 
     run(paths, Inspecting(), episode)
@@ -1930,7 +1930,7 @@ def test_a_shard_holds_a_lock_of_its_own_and_gives_it_back(paths, router):
 
     class Inspecting(FakeEngine):
         def transcribe(self, audio):
-            held.append(shard_file(paths, shard, "lock").read_text().strip())
+            held.append(shard_file(paths, shard, "lock").read_text().splitlines()[0])
             held.append(lock_file(paths).exists())
             return super().transcribe(audio)
 
@@ -2645,3 +2645,59 @@ def test_an_append_to_an_empty_log_adds_no_blank_line(tmp_path):
     log.write_text("", "utf-8")
     append_jsonl(log, {"a": 1})
     assert log.read_text("utf-8") == '{"a": 1}\n'
+
+
+# A lock names its process by PID and start time, and the selection it loaded (#34).
+
+
+def test_a_lock_whose_pid_was_reused_by_a_later_process_is_reclaimed(paths, router):
+    episode = make_episode("a")
+    serve(router, episode)
+    # This process is alive, but it did not start at the time the stale lock recorded.
+    hold_lock(paths, f"{os.getpid()}\nThu Jan  1 00:00:00 1970\n")
+
+    summary = run(paths, FakeEngine(), episode)
+
+    assert summary.done == 1
+
+
+def test_a_lock_held_by_the_same_live_process_still_refuses(paths):
+    hold_lock(paths, f"{os.getpid()}\n{asr._process_started(os.getpid())}\n")
+
+    with pytest.raises(asr.AsrLocked), asr.run_lock(paths):
+        pass
+
+
+def test_a_run_records_its_pid_start_time_and_selection(paths):
+    paths.selection.parent.mkdir(parents=True, exist_ok=True)
+    paths.selection.write_text('{"episode_id": "a"}\n', encoding="utf-8")
+    with asr.run_lock(paths):
+        pid, started, selection = lock_file(paths).read_text().splitlines()
+    assert int(pid) == os.getpid()
+    assert started == asr._process_started(os.getpid())
+    assert selection == asr._selection_fingerprint(paths)
+
+
+def test_a_shard_refuses_to_join_shards_running_on_another_selection(paths):
+    paths.selection.parent.mkdir(parents=True, exist_ok=True)
+    paths.selection.write_text('{"episode_id": "a"}\n', encoding="utf-8")
+    other = asr.Shard(1, 2)
+    started = asr._process_started(os.getpid())
+    shard_file(paths, other, "lock").parent.mkdir(parents=True, exist_ok=True)
+    shard_file(paths, other, "lock").write_text(f"{os.getpid()}\n{started}\nolder-selection\n")
+
+    with pytest.raises(asr.AsrLocked, match="selection"), asr.run_lock(paths, asr.Shard(0, 2)):
+        pass
+
+
+def test_a_shard_joins_shards_running_on_the_same_selection(paths):
+    paths.selection.parent.mkdir(parents=True, exist_ok=True)
+    paths.selection.write_text('{"episode_id": "a"}\n', encoding="utf-8")
+    other = asr.Shard(1, 2)
+    started = asr._process_started(os.getpid())
+    fingerprint = asr._selection_fingerprint(paths)
+    shard_file(paths, other, "lock").parent.mkdir(parents=True, exist_ok=True)
+    shard_file(paths, other, "lock").write_text(f"{os.getpid()}\n{started}\n{fingerprint}\n")
+
+    with asr.run_lock(paths, asr.Shard(0, 2)):
+        pass
