@@ -1,0 +1,377 @@
+{
+  "episode_id": "usea-power-sector-2026-05-05-usea-power-sector-podcast-episode-239",
+  "one_liner": "Pat Wood presents Pew's 2026 DER playbook through Texas: SB 1202 third-party permitting, ERCOT's ADER pilot growing toward 500 MW, and a LUMA battery dispatch.",
+  "summary": "In an EnergyHub-sponsored episode of the USEA series on virtual power plants, Herman K. Trabish interviews Pat Wood III, former chair of the Texas PUC and FERC, executive chair of Hunt Energy Network and a LUMA Energy board director, about the Pew Charitable Trusts report on distributed energy, which the episode calls the 2026 DER playbook. Wood co-chaired its advisory council. He says the playbook aims to remove barriers to entry rather than pick winners, cites 21 state examples, and claims about 80% of existing distributed resources are not enrolled in any utility or market program. On permitting, he describes Texas Senate Bill 1202, passed after Winter Storm Uri, as an attack on soft costs, which he says can be well over half of installed cost: installers may choose a third-party reviewer instead of city hall, the permitting authority must be notified, and liability for negligence sits with the reviewer. Houston is piloting the SolarAPP+ platform. On ERCOT's Aggregate Distributed Energy Resource pilot, Wood says the cap started at 80 MW, doubled to 160 MW in phase 3 in 2025 and is now proposed to rise to 500 MW as participation nears the limit. Aggregations can participate as non-controllable load resources deployed for reserves or as controllable load resources dispatched every five minutes, with a 1 MW aggregation minimum. Providers rose from three to seven by end-2025, while telemetry, metering and settlement remain in transition after ERCOT's focus on real-time co-optimization. He frames affordability as total cost over sales, argues DERs arrive in months rather than years, and cites a LUMA dispatch of 70,000 batteries that delivered 48 MW on a roughly 2,700 MW Puerto Rico grid. The 40% to 60% VPP cost figure comes from the playbook and the sponsor's ad. Wood leads a DER and VPP company, advised the report and sits on LUMA's board, so these are interested accounts.",
+  "why_it_matters": "The episode documents concrete Texas mechanisms that other states copy: a permitting law that adds a competing third-party review path with shifted liability, and an ERCOT pilot that lets aggregated DERs act as load resources in the wholesale market. It also gives dated ADER cap and provider counts. Readers should check those figures against PUCT and ERCOT filings, because the speaker, the report and the sponsor all promote DERs.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "retail-affordability",
+    "reliability-resilience",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Pat Wood III",
+      "role": "Executive Chair; former Chair of the Public Utility Commission of Texas and FERC; LUMA Energy board director",
+      "org": "Hunt Energy Network"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:03",
+      "title": "Introduction and the Pew DER playbook",
+      "summary": "Trabish introduces Wood and the Pew Charitable Trusts report, on whose advisory council Wood served as co-chair."
+    },
+    {
+      "at": "00:01:08",
+      "title": "Integrating DERs into utility planning",
+      "summary": "Wood says the playbook arms regulators, utilities and providers to remove barriers, cites 21 state examples and claims about 80% of existing DERs sit outside any program."
+    },
+    {
+      "at": "00:05:03",
+      "title": "Texas SB 1202 and permitting soft costs",
+      "summary": "Wood explains the post-Uri law letting installers use third-party reviewers instead of city permitting, with notice to the authority and liability on the reviewer; Houston pilots SolarAPP+."
+    },
+    {
+      "at": "00:10:39",
+      "title": "Market entry and sponsor message",
+      "summary": "Wood notes new Texas VPP entrants such as Octopus Energy and Lunar Energy; the EnergyHub ad claims VPPs cost 40% to 60% less than conventional plants."
+    },
+    {
+      "at": "00:12:12",
+      "title": "ERCOT's ADER pilot",
+      "summary": "Wood traces the ADER cap from 80 MW to 160 MW and a proposed 500 MW, two participation modes, a 1 MW minimum and growth from three to seven providers."
+    },
+    {
+      "at": "00:16:24",
+      "title": "DERs as wholesale resources",
+      "summary": "Wood says aggregated DERs can provide energy and ancillary services like large plants; the grid of the future needs storage, flexible load and real-time information."
+    },
+    {
+      "at": "00:19:13",
+      "title": "Load growth and affordability",
+      "summary": "Wood frames affordability as cost over sales and argues DERs deploy in months; he cites a LUMA dispatch of 70,000 batteries delivering 48 MW in Puerto Rico."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Wood says about 80% of distributed resources already on US distribution grids are not enrolled in any formal utility or competitive market program.",
+      "kind": "number",
+      "speaker": "Pat Wood III",
+      "at": "00:02:43",
+      "quote": "about 80% of that is not really being tapped into with any sort of formal utility or competitive market program",
+      "concepts": ["Distributed Energy Resource", "Virtual Power Plant"],
+      "confidence": "low"
+    },
+    {
+      "text": "Wood's regulatory philosophy for DERs is to remove barriers to entry rather than pick winning technologies.",
+      "kind": "opinion",
+      "speaker": "Pat Wood III",
+      "at": "00:02:43",
+      "quote": "you don't pick winners, you just get barriers to entry out of the way so that the right thing wins",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Pew playbook draws on program examples from 21 states, which Wood says represent the themes the report wanted to emphasize rather than every active state.",
+      "kind": "fact",
+      "speaker": "Pat Wood III",
+      "at": "00:03:55",
+      "quote": "We have 21 different states that are kind of referred to in the report",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Wood says DER equipment costs have fallen sharply but soft costs such as permitting, inspection and administration can be well over half of the full installed cost.",
+      "kind": "number",
+      "speaker": "Pat Wood III",
+      "at": "00:06:42",
+      "quote": "the soft cost can represent well over half of that full amount",
+      "concepts": ["Distributed Energy Resource", "Behind-the-Meter Solar"],
+      "confidence": "low"
+    },
+    {
+      "text": "Texas SB 1202 lets an installer of solar or backup generation choose a third-party professional reviewer instead of the city for permitting and inspection, preserving local oversight while adding competition.",
+      "kind": "mechanism",
+      "speaker": "Pat Wood III",
+      "at": "00:07:44",
+      "quote": "it allows third-party uh professional p people to do that inspection work instead of requiring having a big backlog at the city",
+      "concepts": ["Distributed Energy Resource", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under SB 1202 the permitting authority must receive notice of the third-party review, and liability for damages from negligent acts falls on the third-party reviewer rather than the city.",
+      "kind": "mechanism",
+      "speaker": "Pat Wood III",
+      "at": "00:09:25",
+      "quote": "the liability for any damages from negligent acts is not on the city, but is on that third party reviewer",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood says the Texas Association of Business backed SB 1202 by framing it as fortifying Texas homes against future disasters after Winter Storm Uri.",
+      "kind": "fact",
+      "speaker": "Pat Wood III",
+      "at": "00:07:44",
+      "quote": "framed it explicitly about fortifying Texas homes against future disasters",
+      "concepts": ["Winter Storm Uri", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The City of Houston is piloting the SolarAPP+ automated permitting platform, which Wood sees as a path toward instant permitting at scale.",
+      "kind": "fact",
+      "speaker": "Pat Wood III",
+      "at": "00:09:25",
+      "quote": "City of Houston's now piloting that platform as well",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Octopus Energy and Lunar Energy plan to give Texas customers free batteries, pay them to host the units and use them to support the grid.",
+      "kind": "fact",
+      "speaker": "Pat Wood III",
+      "at": "00:10:39",
+      "quote": "they're going to give batteries away free and pay customers to uh have them install them at their homes",
+      "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Pew playbook says VPPs can deliver peak power at 40% to 60% of the cost of conventional resources, which Trabish says limits utility infrastructure investment and rate increases; the sponsor's ad makes the same claim.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:12:12",
+      "quote": "VPPs can deliver peak power at 40% to 60% of the cost of conventional resources",
+      "concepts": ["Virtual Power Plant", "Peak Demand"],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT's ADER pilot cap started at 80 MW, doubled to 160 MW in phase 3 in 2025, and about a month before the episode a proposal was announced to raise it to 500 MW because participation was nearing the limit.",
+      "kind": "number",
+      "speaker": "Pat Wood III",
+      "at": "00:13:27",
+      "quote": "in phase three, which was in 2025, got doubled to 160",
+      "concepts": ["Aggregate Distributed Energy Resource", "Electric Reliability Council of Texas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ADER aggregations can participate either as non-controllable load resources deployed only for reserves or as controllable load resources dispatched every five minutes like a conventional generator, with a 1 MW aggregation minimum.",
+      "kind": "mechanism",
+      "speaker": "Pat Wood III",
+      "at": "00:13:27",
+      "quote": "drop those barriers to entry to everything down to one megawatt um aggregate",
+      "concepts": ["Aggregate Distributed Energy Resource", "Load Resource", "Controllable Load Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood credits Tesla's home-battery software as the original driver of the ADER pilot.",
+      "kind": "opinion",
+      "speaker": "Pat Wood III",
+      "at": "00:13:27",
+      "quote": "Tesla was the the the piston behind this originally",
+      "concepts": ["Aggregate Distributed Energy Resource", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ADER grew from three initial providers to seven commercial providers by the end of 2025.",
+      "kind": "number",
+      "speaker": "Pat Wood III",
+      "at": "00:15:15",
+      "quote": "as of the end of last year we have seven commercial ADER providers",
+      "concepts": ["Aggregate Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood says ADER telemetry, metering and settlement are still in transition because ERCOT prioritized real-time co-optimization, and expects those issues to get attention in 2026.",
+      "kind": "fact",
+      "speaker": "Pat Wood III",
+      "at": "00:15:15",
+      "quote": "the telemetry metering and settlement issues probably are still I would say in in transition to a better state",
+      "concepts": ["Aggregate Distributed Energy Resource", "Real-Time Co-Optimization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood argues aggregated DERs can bid into the wholesale market for energy and ancillary services in the same way a one-gigawatt nuclear plant does.",
+      "kind": "opinion",
+      "speaker": "Pat Wood III",
+      "at": "00:16:24",
+      "quote": "They can provide energy. They can provide ancillary services and this all works",
+      "concepts": ["Distributed Energy Resource", "Ancillary Service", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood says the future grid needs three tools that were missing during 1990s and 2000s restructuring: storage, flexible load and real-time information.",
+      "kind": "opinion",
+      "speaker": "Pat Wood III",
+      "at": "00:16:24",
+      "quote": "one of them storage and another is flexible load and the other one is just the more this real- time information",
+      "concepts": ["Demand Response", "Behind-the-Meter Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood frames affordability as cost divided by sales: load growth enlarges the denominator, so unit costs fall if sales grow faster than costs.",
+      "kind": "mechanism",
+      "speaker": "Pat Wood III",
+      "at": "00:19:13",
+      "quote": "affordability really is the numerator over the denominator",
+      "concepts": ["Load Growth", "Rate Base"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood says DERs can be deployed in months, compared with multi-year supply-chain waits and construction timelines for large resources.",
+      "kind": "opinion",
+      "speaker": "Pat Wood III",
+      "at": "00:19:13",
+      "quote": "we're talking months, not years",
+      "concepts": ["Distributed Energy Resource", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In July 2025 LUMA dispatched 70,000 batteries simultaneously in Puerto Rico and obtained 48 MW on a grid of about 2,700 MW, roughly 1.8% of system size and about 0.69 kW per battery.",
+      "kind": "number",
+      "speaker": "Pat Wood III",
+      "at": "00:21:43",
+      "quote": "we dispatched 70,000 batteries simultaneously and got 48 megawws to a grid",
+      "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Trabish says new natural gas plants face about a five-year wait and new nuclear will not arrive until the early 2030s at best, so DERs are available sooner.",
+      "kind": "opinion",
+      "speaker": "Herman K. Trabish",
+      "at": "00:21:43",
+      "quote": "natural gas plants have a 5-year waiting period",
+      "concepts": ["Load Growth", "Resource Adequacy"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Share of existing DERs not in any utility or market program", "value": "about 80", "unit": "percent", "as_of": "2026-05", "region": "United States", "speaker": "Pat Wood III", "at": "00:02:43"},
+    {"metric": "States cited in the Pew DER playbook", "value": "21", "unit": "states", "as_of": "2026-05", "region": "United States", "speaker": "Pat Wood III", "at": "00:03:55"},
+    {"metric": "Soft costs as share of DER installed cost", "value": "well over 50", "unit": "percent", "as_of": "2026-05", "region": "United States", "speaker": "Pat Wood III", "at": "00:06:42"},
+    {"metric": "Winter Storm Uri deaths", "value": "200 plus", "unit": "people", "as_of": "2021-02", "region": "Texas", "speaker": "Pat Wood III", "at": "00:07:44"},
+    {"metric": "VPP peak power cost relative to conventional resources", "value": "40 to 60", "unit": "percent", "as_of": "2026-05", "region": "United States", "speaker": "Herman K. Trabish", "at": "00:12:12"},
+    {"metric": "ADER pilot initial cap", "value": "80", "unit": "MW", "as_of": "2026-05", "region": "ERCOT", "speaker": "Pat Wood III", "at": "00:13:27"},
+    {"metric": "ADER pilot cap in phase 3", "value": "160", "unit": "MW", "as_of": "2025", "region": "ERCOT", "speaker": "Pat Wood III", "at": "00:13:27"},
+    {"metric": "ADER pilot proposed cap", "value": "500", "unit": "MW", "as_of": "2026-04", "region": "ERCOT", "speaker": "Pat Wood III", "at": "00:13:27"},
+    {"metric": "ADER minimum aggregation size", "value": "1", "unit": "MW", "as_of": "2026-05", "region": "ERCOT", "speaker": "Pat Wood III", "at": "00:13:27"},
+    {"metric": "Commercial ADER providers", "value": "7", "unit": "providers", "as_of": "2025-12", "region": "ERCOT", "speaker": "Pat Wood III", "at": "00:15:15"},
+    {"metric": "Batteries dispatched simultaneously by LUMA", "value": "70,000", "unit": "batteries", "as_of": "2025-07", "region": "Puerto Rico", "speaker": "Pat Wood III", "at": "00:21:43"},
+    {"metric": "Capacity delivered by LUMA battery dispatch", "value": "48", "unit": "MW", "as_of": "2025-07", "region": "Puerto Rico", "speaker": "Pat Wood III", "at": "00:21:43"},
+    {"metric": "Puerto Rico grid size", "value": "about 2,700", "unit": "MW", "as_of": "2025-07", "region": "Puerto Rico", "speaker": "Pat Wood III", "at": "00:21:43"},
+    {"metric": "New natural gas plant waiting period", "value": "about 5", "unit": "years", "as_of": "2026-05", "region": "United States", "speaker": "Herman K. Trabish", "at": "00:21:43"}
+  ],
+  "mental_models": [
+    {
+      "name": "Compete with the gatekeeper instead of removing it",
+      "explanation": "SB 1202 keeps city permitting but lets installers choose a liable third-party reviewer, so the incumbent faces competition on speed and fees while safety accountability shifts to whoever does the review.",
+      "speaker": "Pat Wood III",
+      "at": "00:07:44"
+    },
+    {
+      "name": "Affordability as numerator over denominator",
+      "explanation": "Unit rates equal total cost divided by sales; load growth helps customers only if the cost of serving it grows more slowly than sales, which favors cheap, fast resources such as DERs.",
+      "speaker": "Pat Wood III",
+      "at": "00:19:13"
+    },
+    {
+      "name": "Easy and hard paths into the wholesale market",
+      "explanation": "Offer aggregations both a simple reserve-only load resource path and a full five-minute dispatchable path, with a low size floor, so entry barriers fall without lowering performance standards for those who want full participation.",
+      "speaker": "Pat Wood III",
+      "at": "00:13:27"
+    },
+    {
+      "name": "Pilot cap pressure as a market signal",
+      "explanation": "When participation approaches a pilot's enrollment cap, the cap increase itself is evidence of demand; Wood reads the ADER move toward 500 MW this way, though it does not by itself show measured performance.",
+      "speaker": "Pat Wood III",
+      "at": "00:15:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ADER telemetry, metering and settlement issues will get substantial attention and progress in 2026.",
+      "speaker": "Pat Wood III",
+      "at": "00:15:15",
+      "quote": "we're probably going to see a lot of sunlight here in 2026",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How large a role DERs and VPPs can play in meeting load growth",
+      "position": "DERs are cheaper and faster than large resources and should be tapped before complaining about power shortages, though Wood says they will not be the sole solution.",
+      "against": "Utility views, such as Duke Energy's in this series, that VPPs offset some investment but do not prevent new builds under current load growth.",
+      "speaker": "Pat Wood III",
+      "at": "00:21:43"
+    },
+    {
+      "topic": "Whether third-party permitting weakens local oversight",
+      "position": "SB 1202 does not eliminate local oversight; it adds competition and puts negligence liability on the third-party reviewer, which weeds out poor providers.",
+      "against": "The implied concern that bypassing city hall reduces safety and compliance protection.",
+      "speaker": "Pat Wood III",
+      "at": "00:09:25"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Aggregate Distributed Energy Resource",
+    "Electric Reliability Council of Texas",
+    "Load Resource",
+    "Controllable Load Resource",
+    "Ancillary Service",
+    "Real-Time Co-Optimization",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Demand Response",
+    "Winter Storm Uri",
+    "Grid Resilience",
+    "Peak Demand",
+    "Load Growth",
+    "Resource Adequacy",
+    "Rate Base"
+  ],
+  "new_concepts": [
+    {
+      "name": "DER Soft Costs",
+      "definition": "Non-hardware costs of installing distributed energy, such as permitting, inspection, interconnection paperwork and customer acquisition, often a large share of residential installed cost.",
+      "aliases": ["soft costs", "solar soft costs"]
+    },
+    {
+      "name": "Third-Party Permit Review",
+      "definition": "A permitting path in which a licensed independent reviewer, rather than the local authority, checks and inspects an installation, with notice to the authority and liability on the reviewer, as in Texas SB 1202.",
+      "aliases": ["third-party inspection", "SB 1202 permitting"]
+    }
+  ],
+  "entities": [
+    {"name": "Pat Wood III", "kind": "person"},
+    {"name": "Herman K. Trabish", "kind": "person"},
+    {"name": "Audrey Zibelman", "kind": "person"},
+    {"name": "Hunt Energy Network", "kind": "company"},
+    {"name": "LUMA Energy", "kind": "company"},
+    {"name": "EnergyHub", "kind": "company"},
+    {"name": "Tesla", "kind": "company"},
+    {"name": "Octopus Energy", "kind": "company"},
+    {"name": "Lunar Energy", "kind": "company"},
+    {"name": "Pew Charitable Trusts", "kind": "organization"},
+    {"name": "Texas Association of Business", "kind": "organization"},
+    {"name": "Public Utility Commission of Texas", "kind": "agency"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "Electric Reliability Council of Texas", "kind": "organization"},
+    {"name": "City of Houston", "kind": "organization"},
+    {"name": "United States Energy Association", "kind": "organization"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Distributed Energy Can Unleash the Resilient, Affordable Grid of the Future: A policy playbook for bringing critical technology resources to scale across the U.S.", "author": "Pew Charitable Trusts", "at": "00:00:03"},
+    {"kind": "other", "title": "Texas Senate Bill 1202 (2025)", "author": "Texas Legislature", "at": "00:05:03"},
+    {"kind": "report", "title": "EnergyHub VPP maturity model white paper", "author": "EnergyHub", "at": "00:10:39"}
+  ],
+  "open_questions": [
+    "What is the source and method behind the claim that about 80% of existing DERs are outside any program?",
+    "What did PUCT and ERCOT actually approve for the ADER cap increase to 500 MW, and what measured performance did ADER deliver?",
+    "How have SB 1202 permit times and fees changed in practice since third-party review became available?",
+    "What study supports the 40% to 60% VPP cost figure, and against which conventional resource?",
+    "How did the LUMA 48 MW dispatch compare with the enrolled capability of the 70,000 batteries?"
+  ]
+}
