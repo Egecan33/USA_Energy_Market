@@ -35,7 +35,7 @@ Non-goals: accounts, a server, live market data and editing content from the pag
 ## Languages
 
 The interface defaults to English, with a persistent Turkish option. All 71 lessons have Turkish
-versions; thirty-six also have English versions. Until the remaining English versions are written,
+versions; forty also have English versions. Until the remaining English versions are written,
 English mode shows the available Turkish lesson with a visible language notice. A translated interface is not a completed lesson
 translation. Market and data-atlas editorial content likewise retains its actual language.
 

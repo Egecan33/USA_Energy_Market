@@ -1,0 +1,467 @@
+{
+  "episode_id": "politico-energy-2026-08-17-inside-americas-coming-electricity-crunch-with",
+  "one_liner": "NERC's CEO says data centers threaten reliability through how they behave on the grid, not just their size, and NERC is rushing mandatory large-load rules while infrastructure lags.",
+  "summary": "Interim host Arianna Skibell interviews Jim Robb, president and CEO of NERC. Robb explains that NERC issued a Level 3 essential actions alert on large loads, its third ever in about 30 years, as a bridge to formal mandatory and auditable standards. He splits data center risk into three swim lanes: resource adequacy, which belongs to the data center and host utility; terms and conditions and cost allocation, which belong to utilities and regulators; and operational performance, which is NERC's. The operational problem is that data centers are huge, sometimes over a gigawatt with talk of 5 to 10 GW campuses, run flat around the clock, and are sensitive to power quality. A voltage fluctuation in Virginia a few weeks earlier made several smaller data centers drop to backup at once, losing 3 GW. NERC wants loads to avoid tripping when they need not, and utilities to have the warning and models to reposition the system when they do. Robb says NERC aims to file auditable requirements with FERC by year end, specifying outcomes with room for regional variants in Texas and the West. On forecasts, he says speculative load is a utility problem handled through deposits and 10-year contracts with liquidated damages. NERC's aggregate projects about 200 GW of new capacity needed in five to seven years, roughly half for data centers, which he says sits mid-range of a national lab chip-sales study. The policy need is the same at 50, 100 or 200 GW: build generation, transmission and gas infrastructure. He calls solar the easiest build and batteries time machines, but favours large gas turbines with firm fuel for scale, despite congested turbine supply chains. Pressed on climate, he frames policy as a three-legged stool of affordability, reliability and sustainability, calls himself a net present value person who weights the next five years over the next 50, and ties AI to global leadership. His two worries are data center load doubling from 30 to 60 GW in 24 months against slow infrastructure such as the 17-year SunZia line, and cyberattacks entering through distributed devices.",
+  "why_it_matters": "It gives the reliability regulator's own framing of large-load risk: correlated ride-through failures, not average demand, are what NERC will regulate, with standards aimed at FERC by end of 2026. It also gives NERC's headline 200 GW, about half data center, need estimate and its view that the build-out is needed whichever forecast is right. Robb's preference for firm-fuel gas and his short-horizon view on climate are those of the head of a reliability body, and the host challenges them.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "demand-load-growth",
+    "regulation-institutions",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Jim Robb",
+      "role": "President and CEO",
+      "org": "North American Electric Reliability Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:03",
+      "title": "What a NERC Level 3 alert is",
+      "summary": "Robb explains NERC's three alert levels and why it issued a Level 3 essential actions alert on large loads ahead of formal standards."
+    },
+    {
+      "at": "00:03:12",
+      "title": "Three swim lanes of data center risk",
+      "summary": "Resource adequacy and cost allocation belong to utilities, data centers and regulators; NERC handles operational performance, commissioning, protection schemes and data exchange."
+    },
+    {
+      "at": "00:05:25",
+      "title": "How data centers behave on the grid",
+      "summary": "Flat, undiversified load and sensitivity to power quality lead to correlated trips, as in a recent 3 GW loss in Virginia."
+    },
+    {
+      "at": "00:07:35",
+      "title": "NERC's authority and timeline",
+      "summary": "NERC says its authority is sufficient for operations, plans to bring auditable requirements to FERC by year end, and sets outcome-based rules with regional variants."
+    },
+    {
+      "at": "00:10:37",
+      "title": "Speculative load and the 200 GW projection",
+      "summary": "Utilities guard against inflated load with deposits and contracts; NERC's aggregate is about 200 GW of new capacity in five to seven years, about half data centers."
+    },
+    {
+      "at": "00:14:46",
+      "title": "Solar, batteries, gas and the three-legged stool",
+      "summary": "Robb weighs solar and batteries against large firm-fuel gas turbines and frames policy as balancing affordability, reliability and sustainability."
+    },
+    {
+      "at": "00:17:06",
+      "title": "Climate costs against near-term priorities",
+      "summary": "Skibell presses on deferred climate costs; Robb, speaking personally, prioritizes the next five years, affordability and AI leadership."
+    },
+    {
+      "at": "00:19:32",
+      "title": "What keeps the NERC CEO up at night",
+      "summary": "Data center load doubling within 24 months against slow infrastructure timelines like SunZia, and cyber risk from distributed devices."
+    },
+    {
+      "at": "00:22:51",
+      "title": "Should AI slow down?",
+      "summary": "Robb declines to speak for hyperscalers but argues the AI build-out has no alternative and NERC's operational and security requirements must keep pace."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NERC has three alert levels; Level 3, an essential actions alert telling entities what to do and requiring them to report back, has been issued only three times in NERC's roughly 30 years of operation.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:02:03",
+      "quote": "we've only issued three of these in the 30 or so years that we've been in uh in in operation",
+      "concepts": ["NERC Level 3 Alert"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC issued its Level 3 alert on large loads as an interim step while it develops formal mandatory and auditable standards for integrating large loads, particularly data centers, into the grid; the alert's actions are to be codified in a standard later.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:03:12",
+      "quote": "this is what you need to do, and it will later be codified in a uh in a standard",
+      "concepts": ["NERC Level 3 Alert", "Mandatory Reliability Standard", "NERC Computational Load Standards", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb divides data center risk into three swim lanes: resource adequacy (data center and host utility), terms and conditions or cost allocation (utility, data center and regulator), and operational performance, which is the only lane NERC regulates.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:04:17",
+      "quote": "there's the operational performance of the data center, which is what we're focused on",
+      "concepts": ["Resource Adequacy", "Large Load", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's large-load work focuses on commissioning the load, utility processes for understanding how it will behave, protection schemes that account for how it reacts during a grid event, and rigorous information exchange between load and utility.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:04:17",
+      "quote": "making sure that all of the protection schemes around the load take into account how it could react during a grid event",
+      "concepts": ["Large Load Interconnection", "NERC Computational Load Standards"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center load differs from a city's because it is not diversified across thousands of independent decisions; it runs around the clock and is very sensitive to power quality.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:05:25",
+      "quote": "Um data centers typically turn on and hum, uh, you know, 24 hours a day, seven days a week",
+      "concepts": ["Data Center", "Load Factor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Because data centers are sensitive to power quality, an ordinary grid disturbance can make them shut down and switch to backup generation, so the utility suddenly loses that load.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:05:25",
+      "quote": "will shut down, uh, flip to backup generation, and the utility loses that load",
+      "concepts": ["Large Load Loss Event", "Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "A voltage fluctuation in Virginia roughly two to three weeks before mid-August 2026 caused 3 GW of data center load to drop off the grid, one of three or four such events over the previous two to three years.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:05:25",
+      "quote": "in Virginia, where there was a voltage fluctuation on the line and we lost three gigawatts of data center load",
+      "concepts": ["Large Load Loss Event", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Virginia 3 GW loss came from multiple smaller data centers that saw the same disturbance and tripped together, so reliability risk depends on how many sites on a circuit react the same way, not only on the size of one site.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:06:29",
+      "quote": "it's not just the size of an individual site, it's it's the number of sites that might be on a circuit",
+      "concepts": ["Large Load Loss Event", "Load Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's two operational goals for large loads are that they do not trip offline when they do not need to, and that when they do, the utility has enough warning and modeling to reposition the rest of the system.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:06:29",
+      "quote": "So one, that they don't trip offline uh if they don't need to",
+      "concepts": ["Load Ride-Through", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb says NERC has the authority it needs for large-load operational requirements but no authority over resource development or cost allocation; its constraint is moving fast enough.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:07:35",
+      "quote": "We don't have authority over the development of resources and we don't have authority over cost allocation",
+      "concepts": ["North American Electric Reliability Corporation", "Resource Adequacy Jurisdiction"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's large-load requirements specify the outcome and defer to utilities and loads on how to meet it, with regional variants possible for ERCOT or the Western Interconnection, though industry prefers one national requirement.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:09:36",
+      "quote": "we can accommodate that by creating a regional variant if uh if necessary",
+      "concepts": ["Mandatory Reliability Standard", "NERC Regional Variance"],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb says speculative or inflated load forecasts are mainly a utility problem, handled through sizable deposits before a project counts as real and, where possible, contracts requiring a load to stay at least 10 years or pay liquidated damages for investments made on its behalf.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:10:37",
+      "quote": "That you're going to be around for at least 10 years, um, or you're going to pay the liquidated damages",
+      "concepts": ["Speculative Load", "Commercial Readiness Deposit", "Liquidated Damages", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's aggregation of utility projections shows about 200 GW of new capacity needed over the next five to seven years, roughly half of it for data centers.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:11:42",
+      "quote": "around 200 gigawatts of new uh capacity needed over the next uh five five to seven years",
+      "concepts": ["Load Growth", "Long-Term Load Forecast", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb says load growth beyond data centers comes from reshored industry such as battery and chip plants, population movement, wealthier households buying more appliances, and policy-driven electrification of heating, industry and transport.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:11:42",
+      "quote": "industrial facilities, battery plants, chip plants, all of this industry that left the country",
+      "concepts": ["Load Growth", "Reshoring", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC checked its data center projection against a Lawrence Berkeley and National Laboratory of the Rockies study of energy demand implied by projected chip sales, and found itself in the middle of that study's range nationally, though regional accuracy is less certain.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:12:45",
+      "quote": "in aggregate, we're kind of in the middle of the range that they came up with for that",
+      "concepts": ["Long-Term Load Forecast", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb argues the policy need for national support to build generation, transmission and gas infrastructure is the same whether data-center-driven need is 50, 100 or 200 GW, so forecast precision does not change the response.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:12:45",
+      "quote": "the same, whether it's 100 gigawatts or 50 gigawatts or 200 gigawatts",
+      "concepts": ["Load Growth", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb calls solar the easiest generation to build now, cheap with deep supply chains, but not a 24/7 resource; batteries shift energy in time rather than generate it, and solar plus storage cannot scale as fast as needed.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:15:04",
+      "quote": "batteries aren't power plants, they're time machines",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb favours gas turbines for data centers because single units of 250 to 500 MW add capacity quickly and, with a firm fuel contract, can run about 95% of the time, backed by batteries or the grid during maintenance; turbine supply chains are congested.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:16:05",
+      "quote": "As long as it has a firm fuel contract, it's pretty reliable that you're gonna be able to run that 95% of the time",
+      "concepts": ["Combustion Turbine", "Firm Fuel", "Gas Turbine Lead Time"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb frames energy policy as a three-legged stool of affordability, reliability and access, and sustainability, and says in his 40-year career emphasizing one leg has always hurt the other two.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:17:06",
+      "quote": "when you emphasize one of the legs of that stool, it's always to the detriment of the other two",
+      "concepts": ["Energy Trilemma", "Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Speaking personally, Robb says he weights the next one to five years above the next 50, and that affordability pressure and AI-driven growth should take priority now over climate mitigation.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:18:27",
+      "quote": "I think what happens over the next year and the next three years, in the next five years is more important than what happens in the next 50 years",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb says US data center load on the grid will double from about 30 GW to 60 GW within 24 months, from projects already under construction.",
+      "kind": "forecast",
+      "speaker": "Jim Robb",
+      "at": "00:19:32",
+      "quote": "30 gigawatts to 60 gigawatts in 24 months",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can be conceived, built and commissioned in two to three years, while major interstate transmission takes far longer; Robb cites SunZia in the Southwest taking 17 years.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:20:35",
+      "quote": "took 17 years for a project in the southwest called the Sun Zia Project",
+      "concepts": ["Speed to Power", "SunZia"],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb says every added distributed device, including solar panels, batteries, EV chargers and smart meters, creates a new access point for adversaries, making the cyber environment his standing top worry.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:21:49",
+      "quote": "every one of those creates an access point for an adversary",
+      "concepts": ["Distributed Energy Resource", "Critical Infrastructure Protection Standard"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb argues grid cyber defense must assume intrusion will eventually happen and focus on layered defenses, monitoring, access controls, authentication and fast detection and removal, because utilities face nation states or their proxies.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:22:51",
+      "quote": "we're dealing with private enterprise being attacked by a nation state uh or a nation state proxy",
+      "concepts": ["Critical Infrastructure Protection Standard"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "NERC Level 3 alerts issued in about 30 years of operation", "value": "3", "unit": "alerts", "as_of": "2026-08", "region": "North America", "speaker": "Jim Robb", "at": "00:02:03"},
+    {"metric": "Data center campus size discussed", "value": "over 1, with talk of 5 to 10", "unit": "GW", "as_of": "2026-08", "region": "United States", "speaker": "Jim Robb", "at": "00:04:17"},
+    {"metric": "Data center load lost in a Virginia voltage fluctuation event", "value": "3", "unit": "GW", "as_of": "2026-07", "region": "Virginia", "speaker": "Jim Robb", "at": "00:05:25"},
+    {"metric": "Number of large data center load-loss events over the previous two to three years", "value": "3 to 4", "unit": "events", "as_of": "2026-08", "region": "United States", "speaker": "Jim Robb", "at": "00:05:25"},
+    {"metric": "Minimum contract term some utilities require of large loads", "value": "10", "unit": "years", "as_of": "2026-08", "region": "United States", "speaker": "Jim Robb", "at": "00:10:37"},
+    {"metric": "New capacity needed per NERC aggregation of utility projections", "value": "about 200", "unit": "GW over 5 to 7 years", "as_of": "2026-08", "region": "North America", "speaker": "Jim Robb", "at": "00:11:42"},
+    {"metric": "Share of projected new capacity need driven by data centers", "value": "about half (about 100 GW)", "unit": "share", "as_of": "2026-08", "region": "North America", "speaker": "Jim Robb", "at": "00:11:42"},
+    {"metric": "Gas turbine unit sizes cited", "value": "250, 350, up to 500", "unit": "MW", "as_of": "2026-08", "region": null, "speaker": "Jim Robb", "at": "00:15:04"},
+    {"metric": "Expected run availability of a gas turbine with firm fuel contract", "value": "95", "unit": "% of the time", "as_of": "2026-08", "region": null, "speaker": "Jim Robb", "at": "00:16:05"},
+    {"metric": "Data center load on the grid, current to projected", "value": "30 to 60", "unit": "GW within 24 months", "as_of": "2026-08", "region": "United States", "speaker": "Jim Robb", "at": "00:19:32"},
+    {"metric": "Data center conception-to-commissioning time", "value": "2 to 3", "unit": "years", "as_of": "2026-08", "region": "United States", "speaker": "Jim Robb", "at": "00:20:35"},
+    {"metric": "SunZia transmission development time", "value": "17", "unit": "years", "as_of": "2026-08", "region": "US Southwest", "speaker": "Jim Robb", "at": "00:20:35"},
+    {"metric": "Robb's career length in the energy sector", "value": "40", "unit": "years", "as_of": "2026-08", "region": null, "speaker": "Jim Robb", "at": "00:17:06"}
+  ],
+  "mental_models": [
+    {
+      "name": "Three swim lanes for large-load risk",
+      "explanation": "Separate a data center's grid problem into resource adequacy (who builds supply), terms and cost allocation (who pays), and operational performance (how the load behaves in a disturbance), and assign each to a different authority: the utility and load, the regulator, and NERC.",
+      "speaker": "Jim Robb",
+      "at": "00:03:12"
+    },
+    {
+      "name": "Correlated trip risk, not site size",
+      "explanation": "Reliability risk from data centers scales with how many sites on a circuit see the same disturbance and make the same protective decision at once. Several mid-size sites tripping together can remove gigawatts, so ride-through behavior and utility modeling matter more than any one site's MW.",
+      "speaker": "Jim Robb",
+      "at": "00:06:29"
+    },
+    {
+      "name": "Batteries as time machines",
+      "explanation": "Batteries do not generate energy; they move it from the hour it is produced to the hour it is used. Count storage as a shifter of solar output, not as an independent source of firm supply.",
+      "speaker": "Jim Robb",
+      "at": "00:15:04"
+    },
+    {
+      "name": "Three-legged stool of energy policy",
+      "explanation": "Energy policy must balance affordability, reliability and access, and sustainability. Emphasizing one leg costs the other two, so short-run trade-offs are acceptable only if all three advance over the long run.",
+      "speaker": "Jim Robb",
+      "at": "00:16:05"
+    },
+    {
+      "name": "Forecast-insensitive policy response",
+      "explanation": "When every plausible load scenario (50, 100 or 200 GW) needs the same actions, faster building of generation, transmission and gas infrastructure, forecast uncertainty is not a reason to delay those actions.",
+      "speaker": "Jim Robb",
+      "at": "00:12:45"
+    },
+    {
+      "name": "Speed mismatch between loads and infrastructure",
+      "explanation": "Data centers take two to three years to build while long-lived grid assets take far longer; the binding constraint on growth is the electric infrastructure timeline, so shortening siting, permitting and construction is the main lever.",
+      "speaker": "Jim Robb",
+      "at": "00:20:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NERC will bring auditable and enforceable large-load requirements to FERC by the end of 2026, including which data centers they apply to.",
+      "speaker": "Jim Robb",
+      "at": "00:08:36",
+      "quote": "We are uh committed to getting to uh FERC, which is the federal regulator that we report to by the end of this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "US data center load on the grid will double from about 30 GW to about 60 GW within 24 months of August 2026.",
+      "speaker": "Jim Robb",
+      "at": "00:19:32",
+      "quote": "30 gigawatts to 60 gigawatts in 24 months",
+      "deadline": "2028-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Gas build-out versus climate",
+      "position": "Robb argues gas turbines with firm fuel, plus some solar and batteries, are a good solution for data centers, and that the next five years matter more than the next 50, so affordability and growth should come first.",
+      "against": "Arianna Skibell's challenge, citing a utility commissioner who said today's load growth cannot be met with added gas while still tackling climate change, and her argument that deferring climate action raises later costs from billion-dollar weather events.",
+      "speaker": "Jim Robb",
+      "at": "00:18:27"
+    },
+    {
+      "topic": "Whether AI developers should slow down",
+      "position": "Robb says that because global leadership tracks technology leadership, there is no choice but to build, and NERC's operational and security requirements must keep pace.",
+      "against": "Arianna Skibell's question whether data center and generative AI companies should slow down to avoid cutting corners and creating cyber vulnerabilities.",
+      "speaker": "Jim Robb",
+      "at": "00:23:53"
+    },
+    {
+      "topic": "Single-issue energy policy",
+      "position": "Robb says treating affordability, reliability or climate as the only priority damages the other two goals.",
+      "against": "Policymakers and advocates who treat any one of affordability, reliability or climate as the only thing that matters.",
+      "speaker": "Jim Robb",
+      "at": "00:17:06"
+    }
+  ],
+  "concepts": [
+    "NERC Level 3 Alert",
+    "Mandatory Reliability Standard",
+    "NERC Computational Load Standards",
+    "Large Load",
+    "Large Load Interconnection",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load Loss Event",
+    "Load Ride-Through",
+    "Ride-Through",
+    "Bulk Power System",
+    "Resource Adequacy",
+    "Resource Adequacy Jurisdiction",
+    "Load Factor",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speculative Load",
+    "Commercial Readiness Deposit",
+    "Liquidated Damages",
+    "Large Load Tariff",
+    "Reshoring",
+    "Electrification",
+    "Battery Energy Storage System",
+    "Combustion Turbine",
+    "Firm Fuel",
+    "Gas Turbine Lead Time",
+    "Energy Affordability",
+    "Speed to Power",
+    "Distributed Energy Resource",
+    "Critical Infrastructure Protection Standard"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Trilemma",
+      "definition": "The framing of energy policy as a balance among affordability, reliability and access, and environmental sustainability, where favouring one goal tends to cost the other two.",
+      "aliases": ["three-legged stool of energy policy", "energy policy trilemma"]
+    },
+    {
+      "name": "NERC Regional Variance",
+      "definition": "A region-specific version of a continent-wide NERC reliability requirement, used where a separate interconnection such as ERCOT or the Western Interconnection has a distinct issue.",
+      "aliases": ["regional variant", "regional variance"]
+    },
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The wait from order to delivery for a gas turbine, which lengthened sharply in the mid-2020s as data center generation, utility plants and pipeline compressor stations competed for limited manufacturing capacity.",
+      "aliases": ["turbine lead time", "gas turbine backlog", "turbine shortage"]
+    }
+  ],
+  "entities": [
+    {"name": "Jim Robb", "kind": "person"},
+    {"name": "Arianna Skibell", "kind": "person"},
+    {"name": "North American Electric Reliability Corporation", "kind": "organization"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "Western Interconnection", "kind": "market"},
+    {"name": "Lawrence Berkeley National Laboratory", "kind": "organization"},
+    {"name": "National Laboratory of the Rockies", "kind": "organization"},
+    {"name": "SunZia", "kind": "company"}
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "National lab study of energy demand from projected AI chip sales",
+      "author": "Lawrence Berkeley National Laboratory and National Laboratory of the Rockies",
+      "at": "00:12:45"
+    },
+    {
+      "kind": "other",
+      "title": "NERC Level 3 essential actions alert on large loads",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:02:03"
+    },
+    {
+      "kind": "report",
+      "title": "NERC aggregate projection of about 200 GW new capacity need",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:11:42"
+    }
+  ],
+  "open_questions": [
+    "Is Robb's Virginia 3 GW data center load loss the same event as the July 22, 2026 PJM large-load loss recorded elsewhere at about 3,900 MW, and which figure is right?",
+    "Robb says data center load will double 'over the next year' and then '30 to 60 GW in 24 months'; which horizon and base does NERC's own data support?",
+    "Which NERC publication carries the 200 GW, five-to-seven-year capacity need figure, and how is the roughly 50% data center share derived?",
+    "Which data centers, by size or voltage threshold, will NERC's large-load requirements cover when filed with FERC?",
+    "Can deposits and 10-year contracts with liquidated damages screen out speculative load well enough to protect other ratepayers from stranded investment?",
+    "How quickly can gas turbine supply chains deliver 250 to 500 MW units given the congestion Robb acknowledges?",
+    "Robb cites 'the last two' major interstate lines but names only SunZia; what was the other, and how long did it take?"
+  ]
+}

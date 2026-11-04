@@ -5,6 +5,7 @@ title: "Sanal teklifler: INC, DEC, UTC"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [sanal-teklif]
 sources:
   - title: "Monitoring Analytics, PJM Q2 2026 State of the Market Report, Section 3"
@@ -130,7 +131,7 @@ Teklif ayrıca kredi eleğinden geçer. O hesap teminat ve müsadere dersindedir
 
 Trader RT'nin DA'nın altında kalacağını bekliyorsa INC verir. Ek arz DA fiyatını düşürür. RT'nin DA'nın üstüne çıkacağını bekliyorsa DEC verir. Ek talep DA fiyatını yükseltir. Her iki durumda fark daralır. MISO IMM (Independent Market Monitor) bu yüzden sanal işlemlerin faydasının kârla ölçülünce eksik göründüğünü söyler: fiyatlar yakınlaştıkça kâr düşer.
 
-Fayda iddiasının kanıtı karışıktır. Jha ve Wolak, California'da finansal işlemler başladıktan sonra DA fiyatlarının RT'yi daha iyi yansıttığını buldu. MISO IMM 2025'te işlemlerin yüzde 57'sini verimliliği artıran olarak sınıfladı. Aynı tablo 103.1 milyon dolarlık kârı "rent seeking" sayar, yani modellenmemiş kısıt ya da kayıp faktöründen gelen kâr. Net yakınlaştırıcı kâr ise 22.5 milyon dolardır.
+Fayda iddiasının kanıtı karışıktır. Jha ve Wolak, California'da finansal işlemler başladıktan sonra DA fiyatlarının RT'yi daha iyi yansıttığını buldu. MISO IMM 2025'te işlemlerin yüzde 57'sini verimliliği artıran olarak sınıfladı. Aynı tablo 103.1 milyon dolarlık kârı "rent seeking" sayar, yani modellenmemiş kısıt ya da kayıp faktöründen gelen kâr. Tablonun satırlarını topladığımızda net yakınlaştırıcı kâr 22.5 milyon dolar çıkar; bu toplam monitörün değil, bizim hesabımızdır.
 
 ### UTC: iki noktalı pozisyon
 

@@ -5,6 +5,7 @@ title: "Hub'dan düğüme baz riski"
 minutes: 15
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "PJM Manual 6: Financial Transmission Rights, Rev. 35, yürürlük 2026-09-24"
@@ -202,7 +203,7 @@ Bilateral hub'lar ayrı bir konudur. Mid C ve Palo Verde ICE verisinde görünü
 ::: dikkat
 **"FTR'ım var" demek "basis'im kapalı" demek değildir.** FTR yalnız congestion parçasını öder. ISO-NE örneğinde basis -\$1.90 iken FTR 0 öder. Kayıp farkı için ayrı bir görüş gerekir.
 
-**Obligation iki yönlüdür.** Fark negatifse FTR sahibi öder. Yukarıdaki formüller bunu kendiliğinden içerir. Sadece pozitif getiri hesaplama.
+**Obligation iki yönlüdür.** Fark negatifse FTR sahibi öder. Formüldeki işaret bunu taşır. Ama $\rho_h$ yalnız pozitif hedefe uygulanır: PJM negatif hedefi her zaman tam tahsil eder (M28 §8.4). Formül $\rho_h<1$ iken negatif farkı da kısar; o saatlerde $\rho_h=1$ al. Sadece pozitif getiri hesaplama.
 
 **Saat etiketi.** MISO dosyaları yıl boyu EST'dir. ISO-NE yerel Doğu saatidir. 2026-10-30'da iki dosyanın HE18'i aynı saat değildir. Basis aynı dosya içinde hesaplanır, bu yüzden sorun çıkmaz. İki ISO'yu saat saat karşılaştırırken sorun çıkar.
 :::

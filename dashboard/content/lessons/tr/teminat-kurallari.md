@@ -5,6 +5,7 @@ title: "Teminat ve müsadere kuralları"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "PJM Open Access Transmission Tariff, Attachment Q"
@@ -78,7 +79,7 @@ quiz:
     why: "HV = 0.5 × 10,000 + 0.3 × 20,000 + 0.2 × 15,000 = $14,000. Prevailing flow için %10 indirilir: $12,600. Katkı 15,000 − 12,600 = $2,400. $1,000 indirimi atlar. $1,500 ağırlık yerine düz ortalama alır. −$400 yönü ters çevirip %10 artırır. Yakın yıla yarı ağırlık veren yapı, son yılın zayıf değerini gereksinime taşır."
 ---
 
-ABD'de bir RTO (bölgesel iletim ve piyasa işletmecisi) her işlemin tarafıdır. Pozisyon sahibi batarsa zarar öteki üyelere yayılır. Bu yüzden her FTR (Financial Transmission Right, iki nokta arasındaki day-ahead congestion farkını ödeyen hak) ve her virtual (fiziksel varlık olmadan verilen finansal teklif) için önceden teminat veya kredi ister. FERC Order 741 (yürürlük 2010-11-26) FTR piyasalarında teminatsız krediyi kaldırdı. Teminat bir maliyet değildir, ama onu taşımanın maliyeti vardır ve pozisyonun boyutunu belirler. Bu ders PJM'in iki teminat formülünü ve üçüncü bir kuralı işler. O kural FTR forfeiture'dır: bir katılımcının kendi virtual'ları kendi FTR'ının değerini şişirirse PJM o kazancı geri alır. Neden önemli olduğunu GreenHat gösterir. Firma 2018-06-21'de \$1.2 milyonluk fatura ve \$2.8 milyonluk teminat çağrısında temerrüde düştü. FTR pozisyonu Mayıs 2021'e uzanıyordu. Birikmiş temerrüt tutarı 2020 sonunda \$179.3 milyona ulaştı ve zarar üyelere yayıldı. Olay yeni FTR kredi kurallarını getirdi.
+ABD'de FERC Order 741, RTO'nun (bölgesel iletim ve piyasa işletmecisi) netleştirme yapabilmesi için her işlemin tarafı olduğunu açıklığa kavuşturmasını ister. Pozisyon sahibi batarsa zarar öteki üyelere yayılır. Bu yüzden her FTR (Financial Transmission Right, iki nokta arasındaki day-ahead congestion farkını ödeyen hak) ve her virtual (fiziksel varlık olmadan verilen finansal teklif) için önceden teminat veya kredi ister. FERC Order 741 (yürürlük 2010-11-26) FTR piyasalarında teminatsız krediyi kaldırdı. Teminat bir maliyet değildir, ama onu taşımanın maliyeti vardır ve pozisyonun boyutunu belirler. Bu ders PJM'in iki teminat formülünü ve üçüncü bir kuralı işler. O kural FTR forfeiture'dır: bir katılımcının kendi virtual'ları kendi FTR'ının değerini şişirirse PJM o kazancı geri alır. Neden önemli olduğunu GreenHat gösterir. Firma 2018-06-21'de \$1.2 milyonluk fatura ve \$2.8 milyonluk teminat çağrısında temerrüde düştü. FTR pozisyonu Mayıs 2021'e uzanıyordu. Birikmiş temerrüt tutarı 2020 sonunda \$179.3 milyona ulaştı ve zarar üyelere yayıldı. Olay yeni FTR kredi kurallarını getirdi.
 
 ## Nasıl çalışır
 
