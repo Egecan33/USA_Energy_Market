@@ -5,6 +5,7 @@ title: "Karbon fiyatı teklife nasıl girer: RGGI ve Kaliforniya"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "RGGI, Elements of RGGI"
@@ -288,7 +289,7 @@ Farklı üniteler, \$37.65'te:
 | Specified sıfır emisyon | 30,000 | 0 | 1.02 | 0 |
 | Toplam | 180,000 | | | 62,545 |
 
-Ortalama 0.3475 MT/MWh eder. \$32.48'de maliyet \$2,031,457, yani \$11.29/MWh.
+Ortalama 0.3475 MT/MWh eder. \$32.48'de maliyet \$2,031,462, yani \$11.29/MWh.
 
 **Consignment sağlaması.** Ağustos 2026'da özel utility'ler (IOU) \$621.87 milyon, kamu utility'leri (POU) \$80.12 milyon aldı, toplam \$701.99 milyon. \$32.48'e bölününce 21.61 milyon allowance çıkar. CARB'ın 21.6 milyon rakamıyla uyuşur. Bu, satılan 49.0 milyon allowance'ın yüzde 44.1'idir.
 
