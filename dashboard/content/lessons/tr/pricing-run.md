@@ -5,6 +5,7 @@ title: "Dispatch run, pricing run ve fast-start"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [fast-start]
 sources:
   - title: "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 137, yürürlük 2026-07-28"
@@ -124,7 +125,7 @@ PJM'de üç kural yön verir:
 
 - Pricing run yeni ünite açamaz. Dispatch run'da kapalı olan ünite orada da kapalıdır (M11 §2.1).
 - Start-up terimi yalnız minimum çalışma süresi boyunca girer, süre 1/12 saate yukarı yuvarlanır. Süre dolunca terim düşer. No-load terimi ünite pool-scheduled olduğu sürece, yani PJM onu programladığı sürece kalır (M11 §2.7.1).
-- Fast-start olmak için bildirim artı başlatma süresi en çok 1 saat, minimum çalışma süresi en çok 1 saat olmalıdır. CT, dizel, hidro, batarya, güneş ve rüzgâr varsayılan olarak bu gruptadır. Sahibinin kendi programına koyduğu (self-scheduled) ünite kapsam dışıdır (M11 §2.1.1, §2.1.3).
+- Fast-start olmak için bildirim artı başlatma süresi en çok 1 saat, minimum çalışma süresi ya da minimum kapalı kalma süresi en çok 1 saat olmalıdır (OA Sch. 1 §2.2A). CT, dizel, hidro, batarya, güneş ve rüzgâr varsayılan olarak bu gruptadır. Sahibinin kendi programına koyduğu (self-scheduled) ünite kapsam dışıdır (M11 §2.1.1, §2.1.3).
 
 ### Bedel: fiyat dağıtımdan kopar
 
@@ -195,7 +196,7 @@ Bu formül tek değildir. No-load'u yayma biçimi, süre yuvarlaması ve tavan p
 
 | ISO | Uygunluk | Maliyet biçimi | Süre ve tavan | Offline ünite fiyatta | Kaynak |
 |---|---|---|---|---|---|
-| PJM | Bildirim + başlatma en çok 1 saat, minimum çalışma en çok 1 saat | Yukarıdaki formül. Day-ahead ve real-time | 1,000 dolar üstü composite taranır. 2,000 doları aşarsa amortize start-up, sonra no-load kısılabilir | Hayır | M11 §2.1, §2.3.6.3, §2.7.1, §5.2.7.2 |
+| PJM | Bildirim + başlatma en çok 1 saat, minimum çalışma ya da minimum kapalı kalma en çok 1 saat | Yukarıdaki formül. Day-ahead ve real-time | 1,000 dolar üstü composite taranır. 2,000 doları aşarsa amortize start-up, sonra no-load kısılabilir | Hayır | M11 §2.1, §2.3.6.3, §2.7.1, §5.2.7.2 |
 | MISO | 10 dakikada başlayıp enerji verir, minimum çalışma en çok 1 saat, yakıt kısıtlı değil | $On\times(SU/N+NL)$ amaç fonksiyonunda, day-ahead ve real-time | $SU/N$ yalnız commitment'tan sonraki $N$ saatte | Evet, koşullu | BPM-002 Att. B §7, §7.1.2 |
 | NYISO | 30 dakikada yanıt, minimum çalışma en çok 1 saat, flexible teklif | Adjusted Dispatch Costs: minimum ortalama teklif maliyeti. Üstünde teklif eğrisi. Day-ahead ve real-time | Maliyeti en aza indiren çıkışa kadar düz | Evet, 10 dakikalık Fixed Block üniteler ikinci geçişte esnek sayılır | MST §2.6, §17.1.1.2, §17.1.2.1.2.2 |
 | ISO-NE | Rapid Response Pricing Asset, ISO commit etmiş, dispatchable, self-schedule değil | $c+SU/(P^{\max}MRT)+NL/P^{\max}$, yalnız real-time | Süre tabanı 15 dakika, sonuç en çok \$2,000/MWh | Metin yalnız commit edilmişten söz eder | MR1 III.2.4 |
