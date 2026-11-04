@@ -179,8 +179,8 @@ code; about 30 content errors found during translation were fixed in both langua
 remaining open point is listed per lesson on #3. Mining reached 206 extractions; continue with
 `kb mined todo` (about 1,251 episodes and 393 documents left), two to four sources per round, then
 render/stubs/link/index/stats/dashboard/readme. Still open: #3 (primary audits; start with the
-items #3 marks "needs a primary-source check"), #7 (mining), #8 (synthesis/orphans), #9 (EPTR English
-field guide), #33 (usgrid phases 1-5; PJM and EIA keys from the owner). Research note 15 Calc 6 has
+items #3 marks "needs a primary-source check"), #7 (mining), #8 (synthesis/orphans), and
+#33 (usgrid phases 1-5; PJM and EIA keys from the owner). Research note 15 Calc 6 has
 a known 1CP error (see #3).
 
 Earlier on 2026-11-04: #4 closed (fetch create-only save, torn-line-safe appends; limits in #34),
@@ -207,12 +207,12 @@ live transcript or manifest files.
 | Mining | 204 episodes and two documents; all 206 pass the quote/schema gate. Queue: about 1,251 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
-| EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
+| EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English derivative done 2026-11-04 (#9): vault/70 Field Guides/US Market Data Systems Field Guide.md, draft; retain source gaps |
 | Dashboard | 71 Turkish and 71 English draft lessons, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3), primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,787 notes / 68,322 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
 | US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
-| Tracking | Open #2, #3, #7, #8, #9, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
+| Tracking | Open #2, #3, #7, #8, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 

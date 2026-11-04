@@ -716,6 +716,8 @@ In the next 30 days the highest-value check is operational: confirm no productio
 
 ## Go Deeper
 
+For how each EPTR transparency dataset maps to US operator, federal and paid sources (exact, approximate or absent), see [[US Market Data Systems Field Guide]].
+
 1. [PUDL data dictionary and release notes](https://catalystcoop-pudl.readthedocs.io/en/latest/release_notes.html). The fastest way to learn what is wrong with federal energy data.
 2. [gridstatus CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md). A dated catalogue of how seven markets break a client.
 3. [EIA-930 instructions](https://www.eia.gov/survey/form/eia_930/instructions.pdf). Ten pages that define every column in the [[Hourly Electric Grid Monitor|Grid Monitor]].
