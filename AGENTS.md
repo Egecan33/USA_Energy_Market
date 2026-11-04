@@ -173,6 +173,13 @@ keep model-heavy batches (mining, translation) small and serial.
 - #12: registry `hosts` means usual show hosts. USEA now lists Herman K. Trabish; rotating
   shows stay empty. `docs/mining-guide.md` covers interim hosts and registry spelling.
 
+Later on 2026-11-04 (8cc2271-04e40c7): #9 closed with `vault/70 Field Guides/US Market Data Systems Field
+Guide.md` (draft, ~55k words; could be condensed, `$` escaping is mixed). #3 capacity items for
+rpm-muzayede, rpm-talep-egrisi and miso-pra checked against primary documents (audits/capacity-adequacy.md);
+PJM's 10/27/26 parameters file now deducts FRR (147,779.5 MW) and the VRR calculator says so. #8: Uplift,
+Scarcity Pricing, Locational Marginal Pricing and Capacity Market are full draft notes; next, other
+seed hubs by inbound links (`kb lint run` seed-hub warnings). Remaining #3 open items are listed on #3.
+
 End of 2026-11-04 session (ab5466c): all 71 lessons have English versions (#2 closed), each
 checked for identical formulas, numbers, sources and quiz answers with worked examples re-derived in
 code; about 30 content errors found during translation were fixed in both languages, and every
@@ -209,8 +216,8 @@ live transcript or manifest files.
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English derivative done 2026-11-04 (#9): vault/70 Field Guides/US Market Data Systems Field Guide.md, draft; retain source gaps |
 | Dashboard | 71 Turkish and 71 English draft lessons, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3), primary audits (#3) |
-| Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
-| Vault | 7,787 notes / 68,322 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
+| Field guides | 21 written (US Market Data Systems added 2026-11-04); primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
+| Vault | 7,838 notes; lint zero errors / 2,938 warnings; four seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
 | US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
 | Tracking | Open #2, #3, #7, #8, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
