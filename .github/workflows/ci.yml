@@ -21,6 +21,8 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run pytest
+      # Checks every usgrid catalog key against the installed gridstatus methods.
+      - run: uv run --extra usgrid pytest tests/test_usgrid_catalog.py
       - run: node --test dashboard/tests/*.test.mjs
       - run: uv run kb dashboard build
       - run: uv run kb mined validate --all

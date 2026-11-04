@@ -197,7 +197,8 @@ live transcript or manifest files.
 | Dashboard | 71 Turkish draft lessons, 8 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 63 English lessons (#2), from `hub-bolge-fiyati` on in tracks.yaml order, primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,787 notes / 68,322 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
-| Tracking | Open #2–#12, #32 and #33 (usgrid, needs a plan first); completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
+| US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
+| Tracking | Open #2, #3, #7, #8, #9, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 
@@ -232,6 +233,20 @@ Give one agent one item. Each prompt stands alone with this file.
 > bounded task from #2–#12: remaining English lessons, primary audits, mining/evidence refresh
 > or synthesis. Update Progress, the relevant task prompt and GitHub issue. No new batch starts
 > while the quota handoff remains in force; no subagent commits or pushes.
+
+### Continue the US data system
+
+> Read `docs/usgrid.md` and `docs/decisions/0003-us-data-system.md`, then
+> `data/reports/EPTR benzeri ABD veri sistemleri.md` for operator facts. usgrid wraps
+> gridstatus; never add a fetcher gridstatus already has, never republish fetched data, and
+> keep the ledger under git-ignored `data/cache/usgrid/`. Next phases in order: one live call
+> per ISO from a US network (owner decides; read each operator's terms first) with results
+> recorded against the report's evidence tags; a daily snapshot of vintage-losing datasets;
+> dated, cited settlement rule tables starting with PJM two-settlement and uplift, each rule
+> reproducing a published example; a PUDL backend. Every new catalog key needs its lesson
+> references and pitfalls, and `tests/test_usgrid_catalog.py` must pass with
+> `uv run --extra usgrid pytest`. Formulas go in `src/usgrid/settlement.py` with the worked
+> example as a test.
 
 ### Audit podcast media editions
 

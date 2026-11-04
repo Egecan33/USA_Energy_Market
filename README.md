@@ -33,6 +33,7 @@ Point it at a podcast feed and you get a transcript, an extraction of every clai
 | Wiki | `vault/` | Obsidian notes on concepts, markets, actors, insights and playbooks, plus 20 field guides |
 | Teaching | `dashboard/` | One offline HTML page with lessons and calculators |
 | Software | `src/kb/` | The `kb` command line that keeps everything in sync |
+| US data | `src/usgrid/` | An eptr2-style catalog and client over `gridstatus`, with a learning tour; see `docs/usgrid.md` and `docs/us-electricity-101.md` |
 | Contract | `AGENTS.md`, `schemas/` | The rules and schemas every extraction has to pass |
 
 ## Where the build stands
