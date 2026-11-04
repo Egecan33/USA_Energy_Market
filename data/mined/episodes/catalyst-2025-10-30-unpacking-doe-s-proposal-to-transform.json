@@ -1,0 +1,725 @@
+{
+  "episode_id": "catalyst-2025-10-30-unpacking-doe-s-proposal-to-transform",
+  "one_liner": "DOE's 403 letter would give FERC large-load interconnection, study co-located load and generation together, and fast-track curtailable loads, but bounded curtailment terms and studies are undefined.",
+  "summary": "Shayle Kann asks former FERC commissioner Allison Clements and Duke researcher Tyler Norris what Energy Secretary Chris Wright's October 2025 letter does. Clements explains that Wright used Section 403 of the DOE Organization Act to direct FERC to consider a roughly 14-page advance notice of proposed rulemaking on large-load interconnection. FERC can decline but must justify it, as it unanimously did with the 2017 coal and nuclear proposal. Norris reports broad early support, with jurisdiction the likely fight. Clements says the Federal Power Act gives FERC transmission and wholesale sales, but FERC has never asserted jurisdiction over the transmission part of bundled rates in vertically integrated states. Because new load directly affects transmission rates, she judges the legal case strong; retail sales would stay with states. The proposal has three parts: asserting that jurisdiction, studying loads with new co-located generation together, and giving curtailable loads studies of no more than 60 days. Norris argues today's load studies ignore on-site generation that offsets withdrawals at peak, which triggers avoidable network upgrades, and cites two-hour battery deals by Iron Mountain and by Calibrant and Aligned. He says two to six hours covers most stress events and cites an E3 SPP study finding ELCC above 50% for four-hour resources. Multi-day backup is a separate question, and Kann warns against conflating interconnection flexibility with backup power. Clements expects FERC to set principles rather than detailed rules, and fears the April deadline will rush the work. Norris points to conditional firm transmission service and the UK's curtailable connections as precedents, and calls bounded curtailment, a cap on hours per year and event length, the holy grail. Clements wants front-of-meter and bring-your-own resources protected by non-discrimination. Norris says studies must move from a few steady-state snapshots toward about 1,000 hours. Order 1920 took four years, so April is unrealistic.",
+  "why_it_matters": "If FERC adopts this, the rules for connecting data centers move from state commissions and individual utilities toward a federal standard, and flexible or co-located loads get a defined fast lane. Developers, utilities and storage vendors should watch how curtailment is bounded, whether front-of-meter and bring-your-own resources qualify, and whether studies can model many hours. The episode was recorded in late October 2025, before any FERC action.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "regulation-institutions",
+    "demand-load-growth",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Allison Clements",
+      "role": "Partner; principal; former FERC commissioner (2020-2024)",
+      "org": "ASG; 804 Advisory"
+    },
+    {
+      "name": "Tyler Norris",
+      "role": "Doctoral student",
+      "org": "Duke University Nicholas School of the Environment"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "Why the Wright letter matters",
+      "summary": "Kann frames the letter as asserting FERC authority over large-load interconnection and fast-tracking loads that co-locate with generation or are curtailable, with an order requested by April."
+    },
+    {
+      "at": "00:04:02",
+      "title": "What a 403 letter is",
+      "summary": "Clements explains the Section 403 mechanism, the 14-page ANOPR, FERC's option to decline with justification, and the 2017 coal and nuclear precedent FERC rejected. Norris reports favorable early reaction from Rosner, Mike Lee and stakeholders."
+    },
+    {
+      "at": "00:07:47",
+      "title": "The jurisdictional shift",
+      "summary": "Federal transmission jurisdiction versus state authority over bundled rates in vertically integrated states. Clements finds the legal argument strong; the retail sale stays with states. Norris notes generators have had pro forma procedures and loads have not."
+    },
+    {
+      "at": "00:11:45",
+      "title": "Three elements of the proposal",
+      "summary": "Asserting jurisdiction, studying hybrid facilities of load plus new generation together, and studies of no more than 60 days for curtailable loads."
+    },
+    {
+      "at": "00:16:10",
+      "title": "Hybrid facilities, batteries and duration",
+      "summary": "Norris explains how separate load studies ignore on-site offsets at peak, cites two-hour battery deals, two-to-six-hour durations, the E3 SPP ELCC study and doubts about 48-hour diesel backup."
+    },
+    {
+      "at": "00:23:43",
+      "title": "Interconnection flexibility versus backup power",
+      "summary": "Kann separates the two uses. Clements lists curtailment options and the undefined service terms. Kann offers a flexibility resource curve; Clements expects FERC to set principles and fears the April deadline."
+    },
+    {
+      "at": "00:29:42",
+      "title": "Precedents for bounded curtailment",
+      "summary": "Norris cites conditional firm transmission service, Google's PJM CIFP comments on unbounded demand response, and UK curtailable connections. Clements raises front-of-meter options; SPP's two-substation test."
+    },
+    {
+      "at": "00:34:22",
+      "title": "Technology neutrality and study methods",
+      "summary": "Norris favors parameterized flexibility so options compete; Clements says non-discrimination protects bring-your-own supply and VPPs; Norris calls for studies over about 1,000 hours instead of seasonal snapshots."
+    },
+    {
+      "at": "00:38:46",
+      "title": "Timeline",
+      "summary": "Clements says the April deadline rests on political pressure only and notes Order 1920 took four years."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In October 2025 Energy Secretary Chris Wright used Section 403 of the Department of Energy Organization Act to direct FERC to consider issuing an advance notice of proposed rulemaking on large-load interconnection.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:04:02",
+      "quote": "use a provision in the Department of Energy Organizing Act, provision 403b",
+      "concepts": [
+        "Section 403 Proposal",
+        "Large Load Interconnection Rulemaking",
+        "Department of Energy Organization Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a Section 403 direction FERC may decline to issue the proposed rule, but it must justify that decision.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:05:03",
+      "quote": "they could decide not to issue the rule but they would have to justify that decision",
+      "concepts": [
+        "Section 403 Proposal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The best-remembered precedent is the 2017 DOE proposal under Section 403(a) to support coal and nuclear plants with on-site fuel, which FERC unanimously rejected.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:05:03",
+      "quote": "FK unanimously rejected moving forward with that proposal",
+      "concepts": [
+        "Section 403 Proposal",
+        "Federal Energy Regulatory Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC has never exercised jurisdiction over the transmission component of bundled retail rates in vertically integrated states, where the state commission oversees generation, distribution and transmission charges.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:07:47",
+      "quote": "FK has never exercised authority, exercised its authority um to to take jurisdiction over that piece",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Vertically Integrated Utility",
+        "Federal Power Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clements argues the legal case for FERC jurisdiction over large-load interconnection is strong because new loads connecting to the transmission system directly affect transmission rates.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:08:50",
+      "quote": "I think the legal arguments are very strong in favor of the the Secretary of Energy's position",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the proposal FERC would gain authority over the transmission hookup of a large load, but the retail sale of power to the data center would remain under state jurisdiction.",
+      "kind": "mechanism",
+      "speaker": "Allison Clements",
+      "at": "00:09:51",
+      "quote": "the sale from the generator to the data center as the retail sale and that piece remains with the states",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC has had standardized generator interconnection procedures since Order 2003 but no equivalent for loads, which the Secretary's letter cites as part of open access to transmission.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:09:51",
+      "quote": "we had standardized interconnection procedures uh that were promulgated by FIRK for generators but nothing for loads",
+      "concepts": [
+        "Large Load Interconnection",
+        "FERC Order 2003"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The proposal has three main elements: asserting FERC jurisdiction, studying loads together with new co-located generation, and accelerated interconnection with studies of no more than 60 days for loads willing to be curtailed.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:11:45",
+      "quote": "they should experience accelerated interconnection and that study time should last no longer than 60 days",
+      "concepts": [
+        "Large Load Interconnection Rulemaking",
+        "Co-Location",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load interconnection studies that ignore an on-site generator's ability to offset a load's withdrawal during the most stressed period are more likely to assign major network upgrades that are costly and take years.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:18:10",
+      "quote": "if they don't consider the ability of that on-site generator to offset your withdrawal, you may be much more likely to trigger the need for for major network upgrades",
+      "concepts": [
+        "Network Upgrade",
+        "Co-Location",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Calibrant and Aligned Data Centers announced a two-hour battery for a Pacific Northwest data center, said to speed its interconnection by years, after Iron Mountain sized two-hour storage at 100% of facility load in New Jersey and Virginia.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:18:10",
+      "quote": "helping to accelerate its interconnection by you on the order of of years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Flexible Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery sized at 100% of nameplate for two hours can sustain a 50% load reduction for four hours, so effective duration scales with the depth of curtailment required.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14",
+      "quote": "the goal is to reduce, you know, your draw by 50%, well, that becomes a two-hour battery, sorry, a 4 hour battery",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Norris says the two-to-six-hour range covers the vast majority of system stress events a curtailable large load would face.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14",
+      "quote": "the the two to kind of 6h hour range is sort of the sweet spot",
+      "concepts": [
+        "Load Flexibility",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An E3 study of demand response in SPP found that four-hour on-site flexibility often achieved an effective load carrying capability above 50%.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14",
+      "quote": "even with 4 hours you end up with what we'd called an effective load carrying capability in many cases like above 50%",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Demand Response",
+        "Southwest Power Pool"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris questions sizing data centers for 24-to-48-hour grid outages, since such events would rival the largest US blackouts and diesel deliveries to data centers may not be prioritized while on-site fuel storage is limited.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:21:46",
+      "quote": "the assumption that you are going to be prioritized to get diesel shipped to your data center",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Using an on-site asset to interconnect faster is distinct from backup power: diesel backup generators have runtime limits that may make them unsuitable for repeated curtailment.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:23:43",
+      "quote": "the diesel generator is just a backup asset and it probably doesn't has runtime limits",
+      "concepts": [
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The terms of a large-load curtailment service, whether energy or capacity, how long, and how it is paid, have not been defined anywhere and are central issues for the FERC proceeding.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:24:48",
+      "quote": "those are all really important details that haven't been defined anywhere",
+      "concepts": [
+        "Load Flexibility",
+        "Large Load Interconnection Rulemaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clements expects FERC to set principles rather than technology-specific curtailment rules, as it has deferred to RTO capacity accreditation methods and avoided mandatory standardization since Standard Market Design failed.",
+      "kind": "forecast",
+      "speaker": "Allison Clements",
+      "at": "00:28:20",
+      "quote": "they're not going to get that specific on first take",
+      "concepts": [
+        "Federal Energy Regulatory Commission",
+        "Large Load Interconnection Rulemaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Conditional firm transmission service, created in the late 2000s for generators that could not get fully firm service, is a precedent for quasi-firm large-load service but has rarely been used outside the Pacific Northwest.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:29:42",
+      "quote": "it's actually called conditional firm transmission service",
+      "concepts": [
+        "FERC Order 890",
+        "Non-Firm Transmission Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the conditional firm proceeding transmission providers refused to commit to a number of curtailment hours per year and instead described the system conditions under which curtailment would likely occur.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:29:42",
+      "quote": "we're just going to tell you what the what the system conditions would be when curtailment would be likely to occur",
+      "concepts": [
+        "Non-Firm Transmission Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google said in PJM's Critical Issue Fast Path process that it might join demand response if participation were bounded, because current terms place no limit on curtailment hours.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:29:42",
+      "quote": "right now it's it's unbounded right so there's just like no limit on the number of hours",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The UK's curtailable connections program compensates the customer if it is curtailed beyond its guaranteed level.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:31:42",
+      "quote": "the UK has this whole curtailable connections program",
+      "concepts": [
+        "Flexible Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The letter's hybrid facilities are read as withdrawal and injection behind the same point of interconnection; it is silent on nearby front-of-meter resources rather than excluding them.",
+      "kind": "fact",
+      "speaker": "Allison Clements",
+      "at": "00:33:06",
+      "quote": "withdrawal and injection behind the same point",
+      "concepts": [
+        "Co-Location",
+        "Point of Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Norris recalls that SPP's large-load proposal treats an associated generator as co-located if it is within two substations of the load, subject to checking the final version.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:33:06",
+      "quote": "it needs to be within two substations of you",
+      "concepts": [
+        "Co-Location",
+        "Southwest Power Pool"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Clements argues that a technology-neutral rule is also the legally durable one, because excluding bring-your-own supply or virtual power plants would fail the Federal Power Act's non-discrimination requirements.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:37:13",
+      "quote": "that that doesn't satisfy the non-discrimination requirements under the statute",
+      "concepts": [
+        "Federal Power Act",
+        "Virtual Power Plant",
+        "Bring Your Own New Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Current interconnection studies use a few steady-state snapshots such as summer, winter and shoulder cases; evaluating curtailable loads would require modeling perhaps 1,000 hours of the year, which few transmission providers can do today.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:37:13",
+      "quote": "at least maybe to like a thousand hours in the year",
+      "concepts": [
+        "Large Load Interconnection",
+        "Power Flow Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clements says FERC took four years to go from proposed rule to final rule on regional transmission planning Order 1920, followed by Orders 1920-A and 1920-B, so an April final order is unrealistic.",
+      "kind": "opinion",
+      "speaker": "Allison Clements",
+      "at": "00:38:46",
+      "quote": "it took us four years to issue um from a noper to final rule",
+      "concepts": [
+        "FERC Order 1920",
+        "Large Load Interconnection Rulemaking"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of the DOE Section 403 large-load ANOPR document",
+      "value": "14",
+      "unit": "pages",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:05:03"
+    },
+    {
+      "metric": "Length of FERC's regional transmission planning rule (Order 1920), for comparison",
+      "value": "1,200",
+      "unit": "pages",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Maximum interconnection study period proposed for curtailable large loads",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:11:45"
+    },
+    {
+      "metric": "Iron Mountain battery sizing relative to facility load (two-hour storage, New Jersey and Virginia)",
+      "value": "100",
+      "unit": "%",
+      "as_of": "2025-10",
+      "region": "New Jersey; Virginia",
+      "speaker": "Tyler Norris",
+      "at": "00:18:10"
+    },
+    {
+      "metric": "Duration range said to cover most system stress events",
+      "value": "2-6",
+      "unit": "hours",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14"
+    },
+    {
+      "metric": "ELCC of four-hour large-load flexibility in many E3 SPP cases",
+      "value": ">50",
+      "unit": "%",
+      "as_of": "2025-10",
+      "region": "SPP",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14"
+    },
+    {
+      "metric": "Outage duration some data centers spec backup for",
+      "value": "24-48",
+      "unit": "hours",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:21:46"
+    },
+    {
+      "metric": "Hours per year a curtailable-load interconnection study might model",
+      "value": "1,000",
+      "unit": "hours",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:37:13"
+    },
+    {
+      "metric": "Time FERC took from proposed to final rule on Order 1920",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Allison Clements",
+      "at": "00:38:46"
+    },
+    {
+      "metric": "Allison Clements's term as FERC commissioner",
+      "value": "2020-2024",
+      "unit": null,
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:02:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Flexibility resource curve",
+      "explanation": "Rank the ways a large load can deliver curtailment on a supply curve: x-axis is how much flexibility (MW times hours) each option delivers, y-axis is cost. Compute shifting in time or place is cheapest but narrow, limited by customer SLAs; batteries and on-site generators sit higher up the curve.",
+      "speaker": "Shayle Kann",
+      "at": "00:26:19"
+    },
+    {
+      "name": "Effective duration scales with curtailment depth",
+      "explanation": "Battery hours at full nameplate are not the binding number. Effective duration equals rated duration times the battery's power as a share of load, divided by the required reduction share: a 2-hour battery at 100% of load covering a 50% reduction lasts 2 x 1.0 / 0.5 = 4 hours.",
+      "speaker": "Tyler Norris",
+      "at": "00:20:14"
+    },
+    {
+      "name": "Interconnection flexibility is not backup power",
+      "explanation": "An asset used to cut grid draw during stress so a load can connect sooner serves a different purpose from an asset kept for rare multi-day outages. Diesel backup has runtime limits and the two needs may require distinct assets, so do not size one against the other's requirement.",
+      "speaker": "Shayle Kann",
+      "at": "00:23:43"
+    },
+    {
+      "name": "Bounded curtailment",
+      "explanation": "Flexible service becomes bankable for a load when it caps both the number of curtailment hours per year and the length of each event; unbounded demand response terms deter participation.",
+      "speaker": "Tyler Norris",
+      "at": "00:29:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "FERC's first large-load interconnection rule will set principles rather than detailed technology-specific curtailment rules.",
+      "speaker": "Allison Clements",
+      "at": "00:28:20",
+      "quote": "they're not going to get that specific on first take",
+      "deadline": "2026-06"
+    },
+    {
+      "text": "FERC will not complete an ANOPR, NOPR and final rule on large-load interconnection with full detail by April 2026.",
+      "speaker": "Allison Clements",
+      "at": "00:28:20",
+      "quote": "I think there's no way they can get to that level of specificity",
+      "deadline": "2026-04"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "FERC jurisdiction over large-load interconnection",
+      "position": "Clements judges the legal case for FERC jurisdiction strong because new loads directly affect transmission rates, while acknowledging legitimate concerns.",
+      "against": "Expected objections from state commissioners and investor-owned utilities that interconnection in vertically integrated states is a state matter.",
+      "speaker": "Allison Clements",
+      "at": "00:08:50"
+    },
+    {
+      "topic": "Sizing data center backup for multi-day outages",
+      "position": "Norris doubts the need or feasibility of 48-hour backup, given the rarity of such outages, fuel delivery priority and on-site diesel limits; two to eight hours may suffice.",
+      "against": "The data center practice of speccing gen sets to ride through 24-to-48-hour grid outages.",
+      "speaker": "Tyler Norris",
+      "at": "00:21:46"
+    },
+    {
+      "topic": "Defining curtailment hours for quasi-firm service",
+      "position": "Norris says service needs a defined maximum number of curtailment hours per year and event duration.",
+      "against": "Transmission providers in the conditional firm proceeding, who said committing to hours per year was too hard and offered only likely system conditions.",
+      "speaker": "Tyler Norris",
+      "at": "00:29:42"
+    },
+    {
+      "topic": "The April deadline",
+      "position": "Clements says an ANOPR-to-final-rule process by April would be unrealistic and risks a rushed rule that fails to use flexibility well.",
+      "against": "Secretary Wright's request for final FERC action by April 2026.",
+      "speaker": "Allison Clements",
+      "at": "00:28:20"
+    }
+  ],
+  "concepts": [
+    "Large Load Interconnection",
+    "Large Load Interconnection Rulemaking",
+    "Section 403 Proposal",
+    "Department of Energy Organization Act",
+    "Federal-State Jurisdictional Divide",
+    "Vertically Integrated Utility",
+    "Federal Power Act",
+    "FERC Order 2003",
+    "FERC Order 890",
+    "FERC Order 1920",
+    "Co-Location",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Network Upgrade",
+    "Battery Energy Storage System",
+    "Effective Load Carrying Capability",
+    "Demand Response",
+    "Non-Firm Transmission Service",
+    "Point of Interconnection",
+    "Virtual Power Plant",
+    "Bring Your Own New Capacity",
+    "Speed to Power",
+    "Power Flow Model",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Compute Merit Order",
+      "definition": "A ranking of the flexibility actions available at a data center by their cost to dispatch, analogous to a generation supply curve, with low-priority jobs ahead of batteries.",
+      "aliases": [
+        "demand merit order",
+        "data center merit order",
+        "flexibility resource curve"
+      ]
+    },
+    {
+      "name": "Flexible Interconnection",
+      "definition": "Connecting a load or distributed generator without full grid upgrades in exchange for accepting export or consumption limits during congestion, either on a fixed schedule or under dynamic utility control.",
+      "aliases": [
+        "flexible connection",
+        "flexible interconnection agreement",
+        "curtailable connection"
+      ]
+    },
+    {
+      "name": "Conditional Firm Transmission Service",
+      "definition": "Long-term point-to-point transmission service that is firm except under specified system conditions or a set number of hours, offered when fully firm capacity is unavailable; introduced by FERC Order 890.",
+      "aliases": [
+        "conditional firm service",
+        "conditional firm"
+      ]
+    },
+    {
+      "name": "Bounded Curtailment",
+      "definition": "Flexible-load service terms that cap the number of curtailment hours per year and the duration of each event, so a load can plan around them.",
+      "aliases": [
+        "bounded flexibility",
+        "capped curtailment"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "David Rosner",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Department of Energy Organization Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Iron Mountain",
+      "kind": "company"
+    },
+    {
+      "name": "Calibrant Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Aligned Data Centers",
+      "kind": "company"
+    },
+    {
+      "name": "Energy and Environmental Economics",
+      "kind": "company"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    },
+    {
+      "name": "ASG",
+      "kind": "company"
+    },
+    {
+      "name": "Duke University",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Secretary Wright's Section 403 letter and ANOPR to FERC on large-load interconnection",
+      "author": "Chris Wright",
+      "at": "00:04:02"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper on data center load flexibility",
+      "author": "Tyler Norris",
+      "at": "00:02:58"
+    },
+    {
+      "kind": "report",
+      "title": "Demand Response as a Capacity Resource in SPP's Era of Data Center Growth",
+      "author": "E3",
+      "at": "00:20:14"
+    },
+    {
+      "kind": "other",
+      "title": "Google comments in PJM's Critical Issue Fast Path process on large loads",
+      "author": "Google",
+      "at": "00:29:42"
+    }
+  ],
+  "open_questions": [
+    "Will FERC define a maximum number of curtailment hours per year and event durations for curtailable large loads, or leave that to utilities and RTOs?",
+    "Will front-of-meter or nearby resources, such as SPP's two-substation test or a bring-your-own VPP, count toward a hybrid facility's fast-track eligibility?",
+    "How would curtailable large loads be paid, and would the service be energy, capacity or both?",
+    "Do transmission providers have the tools and staff to run interconnection studies across about 1,000 hours rather than seasonal snapshots?",
+    "Will states and investor-owned utilities challenge FERC jurisdiction over the transmission component of bundled rates, and would it survive court review?"
+  ]
+}

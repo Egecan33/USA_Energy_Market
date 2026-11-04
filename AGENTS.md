@@ -177,14 +177,14 @@ Later on 2026-11-04 (8cc2271-04e40c7): #9 closed with `vault/70 Field Guides/US 
 Guide.md` (draft, ~55k words; could be condensed, `$` escaping is mixed). #3 capacity items for
 rpm-muzayede, rpm-talep-egrisi and miso-pra checked against primary documents (audits/capacity-adequacy.md);
 PJM's 10/27/26 parameters file now deducts FRR (147,779.5 MW) and the VRR calculator says so. #8: Uplift,
-Scarcity Pricing, Locational Marginal Pricing and Capacity Market are full draft notes; next, other
+Scarcity Pricing, Locational Marginal Pricing, Capacity Market, Demand Response and Transmission Congestion are full draft notes; next, other
 seed hubs by inbound links (`kb lint run` seed-hub warnings). Remaining #3 open items are listed on #3.
 
 End of 2026-11-04 session (ab5466c): all 71 lessons have English versions (#2 closed), each
 checked for identical formulas, numbers, sources and quiz answers with worked examples re-derived in
 code; about 30 content errors found during translation were fixed in both languages, and every
-remaining open point is listed per lesson on #3. Mining reached 206 extractions; continue with
-`kb mined todo` (about 1,251 episodes and 393 documents left), two to four sources per round, then
+remaining open point is listed per lesson on #3. Mining reached 210 extractions; continue with
+`kb mined todo` (about 1,247 episodes and 393 documents left), two to four sources per round, then
 render/stubs/link/index/stats/dashboard/readme. Still open: #3 (primary audits; start with the
 items #3 marks "needs a primary-source check"), #7 (mining), #8 (synthesis/orphans), and
 #33 (usgrid phases 1-5; PJM and EIA keys from the owner). Research note 15 Calc 6 has
@@ -211,13 +211,13 @@ live transcript or manifest files.
 | Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Watch for new duplicate-edition patterns |
 | Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
-| Mining | 204 episodes and two documents; all 206 pass the quote/schema gate. Queue: about 1,251 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
+| Mining | 208 episodes and two documents; all 210 pass the quote/schema gate. Queue: about 1,247 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English derivative done 2026-11-04 (#9): vault/70 Field Guides/US Market Data Systems Field Guide.md, draft; retain source gaps |
 | Dashboard | 71 Turkish and 71 English draft lessons, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3), primary audits (#3) |
 | Field guides | 21 written (US Market Data Systems added 2026-11-04); primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
-| Vault | 7,838 notes; lint zero errors / 2,938 warnings; four seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
+| Vault | 7,838 notes; lint zero errors / 2,938 warnings; six seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
 | US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
 | Tracking | Open #2, #3, #7, #8, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
