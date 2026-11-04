@@ -1,0 +1,568 @@
+{
+  "episode_id": "interchange-recharged-2026-09-08-speed-to-power-why-data-center",
+  "one_liner": "A C&I solar consultant argues distributed solar, batteries and microgrids can add capacity faster than ISO queues, but the July 4, 2026 safe-harbor cutoff split the market between capitalized developers and small contractors.",
+  "summary": "Host Sylvia Leyva Martinez, who covers utility-scale solar at Wood Mackenzie, runs a crossover with Tim Montague, host of Clean Power Hour and a C&I solar consultant. Montague defines distributed generation by scale and interconnection: utility scale starts at 50 to 100 MW, DG runs from 100 kW to 5 to 10 MW, and community solar is usually 1 to 10 MW. The ITC phase-down created a boom: projects safe-harbored by July 4, 2026 have, in his telling, until the end of 2029 to reach operation, while the rest must be operating by the end of 2027, which he calls a small miracle for an early project when 18 months is typical. Safe harboring is a tactic of developers doing at least 20 MW a year with fund backing, such as Standard Solar, while small installers buy from supply houses. Contractor quality ranges from century-old firms to two people in a truck, and state rules such as Illinois's CEJA tie incentives to workforce and training requirements. He says OBBBA raised the value of state programs, so volume concentrates in Illinois, New York, New Jersey, Massachusetts, Maryland, Minnesota, Colorado and New Mexico, while resilience drives some growth in places like Nashville. He prefers commercial bank loans to PPAs for C&I hosts because PPA contracting can take six months; Leyva Martinez notes utility-scale PPAs are near universal and growing more complex. Rising electricity prices improve solar and battery economics. Citing Ramez Naam and Bank of America, he says data-center interconnection applications of 230 GW are about 2.5 times the 93 GW of expected five-year plant build, so distributed resources can fill gaps, with Illinois's CRGA funding 5 MW/20 MWh batteries and TVA asking distributors to be able to shed 10% of load. Leyva Martinez describes discounting a 90 to 100 GW yearly pipeline to 30 to 40 GW. Montague criticises xAI's Colossus gas generators and a 15 GW gas fuel cell campus in New Mexico, digresses into ocean iron fertilization, and closes on community microgrids. Most figures are second-hand and the guest has a commercial stake in distributed solar and batteries.",
+  "why_it_matters": "The episode gives a practitioner's view of how the July 4, 2026 begin-construction cutoff is reshaping distributed solar, which developers it favours, and why state programs now carry more weight than federal credits for C&I and community solar. It also states a checkable headline ratio, 230 GW of data-center interconnection applications against about 93 GW of expected five-year build, and a pipeline discount rule from Wood Mackenzie, both useful when judging how much announced large load is real and how much room exists for faster distributed capacity.",
+  "signal": 3,
+  "pillars": ["project-finance-development", "federal-policy-tax", "demand-load-growth", "storage-flexibility", "retail-affordability"],
+  "guests": [
+    { "name": "Tim Montague", "role": "Host of Clean Power Hour; C&I solar and battery consultant", "org": "Clean Power Consulting Group" }
+  ],
+  "sections": [
+    { "at": "00:01:08", "title": "Crossover setup: where utility scale ends and DG begins", "summary": "Leyva Martinez frames the crossover with Montague. He defines utility scale and distributed generation by size and interconnection and describes his start at an Illinois electrical contractor." },
+    { "at": "00:04:18", "title": "ITC phase-down and the July 4 safe-harbor deadline", "summary": "Safe-harbored projects have until the end of 2029 in Montague's telling, others must operate by the end of 2027, and typical C&I projects take 18 months." },
+    { "at": "00:05:18", "title": "EPC capability, contractor spectrum and workforce rules", "summary": "Scrutiny of EPC delivery on the utility-scale side, the mixed quality of C&I contractors, and how Illinois's CEJA ties incentives to hiring and funds training." },
+    { "at": "00:09:28", "title": "State programs after OBBBA", "summary": "State incentives matter more for small projects after OBBBA. Core states are listed, and resilience needs drive some growth in the Tennessee Valley without strong incentives." },
+    { "at": "00:12:46", "title": "Safe-harboring strategy and financing", "summary": "ITC rates and adders, who can afford to safe harbor, the financing spectrum from local bank loans to fund-backed developers, third-party ownership, and why Montague steers C&I hosts away from PPAs." },
+    { "at": "00:18:10", "title": "PPA complexity, affordability and data centers", "summary": "Utility-scale PPAs are adding indexation and risk clauses. Montague links rising bills to load growth and data centers, sees higher prices as improving solar and battery economics, and describes distributed AI compute." },
+    { "at": "00:28:57", "title": "Data-center applications versus build and the distributed answer", "summary": "230 GW of data-center applications against 93 GW of expected build, PJM's long queue, Illinois CRGA batteries and TVA substation batteries with solar." },
+    { "at": "00:33:35", "title": "Pipeline realism, siting backlash and on-site gas", "summary": "Wood Mackenzie's pipeline discount, Texas reviewing its data-center queue, environmental pushback, xAI's Colossus generators in Memphis and the Jupiter fuel cell campus in New Mexico." },
+    { "at": "00:38:02", "title": "Climate restoration digression", "summary": "Montague summarises Peter Fiekowsky's case for ocean iron fertilization and other carbon removal." },
+    { "at": "00:41:03", "title": "Renewables' economic case and scale of build", "summary": "Clean energy reframed around speed and energy independence, the gap from 20% to 80% wind and solar, batteries as a future appliance, rooftop and land-use figures." },
+    { "at": "00:46:29", "title": "Community microgrids", "summary": "California microgrid policy, the Clean Coalition, and Montague's view that a grid of microgrids can avoid transmission, distribution and substation build." }
+  ],
+  "claims": [
+    {
+      "text": "Montague defines the split between utility-scale and distributed solar by scale and interconnection: utility scale starts at about 50 MW (many developers say 100 MW), while distributed generation runs from about 100 kW to 5 to 10 MW.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:02:12",
+      "quote": "DG is more in the 100 KW to five to 10 megawatts",
+      "concepts": ["Distributed Energy Resource", "Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US community solar projects are generally 1 to 10 MW, with a few smaller projects of about 500 kW in niche segments such as Solar for All.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:02:12",
+      "quote": "community solar in the United States is one to 10 megawatt scale projects",
+      "concepts": ["Community Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the ITC phase-out, Montague says solar projects that safe-harbored equipment by July 4, 2026 have until the end of 2029 to reach commercial operation, while projects that did not must be operating by the end of 2027. The end-2029 date is his statement; the four-year continuity safe harbor would run to the end of 2030 for construction begun in 2026.",
+      "kind": "mechanism",
+      "speaker": "Tim Montague",
+      "at": "00:04:18",
+      "quote": "you have until the end of 2029 if you were able to safe harbor by July 4 this year",
+      "concepts": ["Wind and Solar Credit Termination", "Beginning of Construction", "Continuity Safe Harbor", "Investment Tax Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A C&I solar project can go from start to operation in 12 months, but most take about 18 months, so an early-stage project without safe harbor finishing by the end of 2027 would be unusually fast.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:04:18",
+      "quote": "Most projects are going to take 18 months.",
+      "concepts": ["Commercial and Industrial Solar", "Commercial Operation Date"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On the utility-scale side, developers and financiers now scrutinise EPCs not only for prevailing wage and apprenticeship paperwork but for workforce size and on-time, on-budget history, and only a handful have the capital backing and experience to meet placed-in-service deadlines.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:06:23",
+      "quote": "it's only a handful of EPCs that have you know the the capital backing",
+      "concepts": ["Engineering Procurement and Construction Contract", "Prevailing Wage and Apprenticeship Requirement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "C&I solar contractors range from established century-old electrical contractors to very small firms moving up from residential work, so execution capability varies widely.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:06:23",
+      "quote": "literally two guys in a truck",
+      "concepts": ["Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Historically the US has installed more residential solar than commercial solar, despite the large stock of industrial and commercial rooftops.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:07:25",
+      "quote": "We've we have more residential solar happing happening in the US historically than commercial",
+      "concepts": ["Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois's Climate and Equitable Jobs Act makes high-value state renewable energy credits conditional on workforce rules, including hiring from training programs and a share of workers from disadvantaged backgrounds, and it centralises consumer money to fund community-college training for solar, wind, battery and EV technicians.",
+      "kind": "mechanism",
+      "speaker": "Tim Montague",
+      "at": "00:08:27",
+      "quote": "they take consumer dollars, centralize it, and then feed it into things like training programs",
+      "concepts": ["Illinois Climate and Equitable Jobs Act", "Renewable Energy Certificate"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montague argues that OBBBA increased the value of state programs for C&I and community solar, and names New York, New Jersey, Massachusetts, Maryland, Illinois, Minnesota, Colorado and New Mexico as the core markets.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:09:28",
+      "quote": "the OEEB increases the value of state programs",
+      "concepts": ["One Big Beautiful Bill Act", "Community Solar", "Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resilience needs, such as winter ice-storm outages around Nashville, drive some C&I solar and battery growth even without strong incentives, but by volume most C&I and community solar happens in states with strong legislative frameworks.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:11:36",
+      "quote": "the majority of CNI and community solar is happening in those places that have good legislative uh foundations",
+      "concepts": ["Grid Resilience", "Community Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Safe harboring is a tax strategy to capture the 30% ITC, which can reach 50% with 10-point adders for siting in an energy community and using domestic content: 30 + 10 + 10 = 50%.",
+      "kind": "mechanism",
+      "speaker": "Tim Montague",
+      "at": "00:12:46",
+      "quote": "the 30% tax credit, which could be as high as 50%",
+      "concepts": ["Investment Tax Credit", "Energy Community Bonus", "Domestic Content Bonus", "Five Percent Safe Harbor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Safe harboring in C&I and community solar is done by sophisticated contractors and developers installing at least 20 MW a year; small installers buy modules, racking and inverters on demand from supply houses and lack the balance sheet to stockpile equipment.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:12:46",
+      "quote": "these are contractors and developers that are doing at least 20 megawatts a year",
+      "concepts": ["Five Percent Safe Harbor", "Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A one-off C&I project is typically financed by the owner's existing commercial lender: Montague's example is a 400 kW system at a Champaign, Illinois machine shop costing close to $1 million, which implies about $2.50/W installed ($1,000,000 / 400,000 W).",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:13:52",
+      "quote": "The machine shop could install a 400 KWRA, it's close to a million dollars of investment",
+      "concepts": ["Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "At the large end of distributed solar, Standard Solar develops about 50 MW of C&I and community solar a year through self-development and acquisition, with investment funds financing safe-harbor equipment purchases.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:14:54",
+      "quote": "they're developing on the scale of 50 megawatts of projects through self-development and acquisition",
+      "concepts": ["Five Percent Safe Harbor", "Community Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the residential solar tax credit ended at the end of 2025, residential solar shifted toward third-party ownership in 2026, and the same trend is likely in C&I.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:16:04",
+      "quote": "There was a shift towards third-party ownership in the residential space.",
+      "concepts": ["Third-Party-Owned Solar", "Internal Revenue Code Section 25D"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montague advises C&I developers not to lead with PPAs, because the host must hire an attorney to redline the contract and the negotiation can take about six months, whereas a commercial bank loan is the path of least resistance.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:17:07",
+      "quote": "that negotiation, that back and forth is going to take several months, perhaps six months",
+      "concepts": ["Power Purchase Agreement", "Commercial and Industrial Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility-scale solar is financed almost entirely through PPAs, and those contracts have moved from simple fixed prices to include equipment indexation, change-in-law and natural-disaster clauses, and terms for curtailment and negative pricing.",
+      "kind": "fact",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:18:10",
+      "quote": "Now there are more and more elements like indexation related to equipment",
+      "concepts": ["Power Purchase Agreement", "Negative Pricing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montague says that in some US places the price of electricity per kWh doubled over the 24 months before the episode. No location or source is given.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:24:36",
+      "quote": "in some places the doubling of the price of of energy per kilowatt-hour",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Higher grid electricity prices improve the economics of on-site solar and batteries, which lock in a levelized cost against inflation in grid prices.",
+      "kind": "mechanism",
+      "speaker": "Tim Montague",
+      "at": "00:24:36",
+      "quote": "The more expensive electricity gets, the better solar pencils, the better batteries pencil.",
+      "concepts": ["Behind-the-Meter Solar", "Behind-the-Meter Storage", "Levelized Cost of Energy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lectra (as transcribed) is building a distributed AI compute platform that places GPU servers at homes and businesses that already have solar or solar plus batteries, partnering with Sunrun and EG4, in the way a VPP aggregates distributed batteries.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:26:37",
+      "quote": "Lectra, which is a distributed computing platform",
+      "concepts": ["Virtual Data Center", "Virtual Power Plant"],
+      "confidence": "low"
+    },
+    {
+      "text": "Citing Ramez Naam and a Bank of America estimate, Montague says data-center interconnection applications total 230 GW over about five years, against about 93 GW of all power plants expected to be built in that period, a ratio of about 2.5 (230 / 93 = 2.47).",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:28:57",
+      "quote": "there are 230 gigawatts of interconnection for data centers",
+      "concepts": ["Large Load", "Data Center", "Speculative Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because utility-scale projects sit in ISO queues, about five years in PJM for a large renewable plant by Montague's account, distributed solar and batteries can be installed much faster and fill capacity needs underneath the queue.",
+      "kind": "mechanism",
+      "speaker": "Tim Montague",
+      "at": "00:30:08",
+      "quote": "it's a five-year process to get interconnected",
+      "concepts": ["Interconnection Queue", "Speed to Power", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Illinois's Clean and Reliable Grid Affordability Act is incentivising distributed residential and commercial batteries, for example 5 MW, 20 MWh units (four-hour duration) placed mostly near urban centers as grid resources.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:31:18",
+      "quote": "five megawatt, 20 megawatt-hour batteries are going to get sprinkled around",
+      "concepts": ["Clean and Reliable Grid Affordability Act", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "According to Montague, TVA told its local power companies it wants them able to shed up to 10% of their load because of natural disasters, and municipal and co-op utilities are responding by installing substation batteries paired with solar.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:31:18",
+      "quote": "we want you to be able to load shed up to 10% of your load",
+      "concepts": ["Tennessee Valley Authority", "Battery Energy Storage System", "Grid Resilience"],
+      "confidence": "low"
+    },
+    {
+      "text": "Wood Mackenzie's utility-scale solar forecast starts from a project pipeline of 90 to 100 GW a year and discounts it to about 30 to 40 GW, a realization rate of roughly 33% to 40%, by screening developer credibility, equipment, interconnection status and permitting.",
+      "kind": "mechanism",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:33:35",
+      "quote": "we work usually with 90 to 100 gigawatts per year of projects that are in our own pipeline",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montague says Texas Governor Greg Abbott said the state would analyze its AI data-center queue and might not permit all of the proposed data centers.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:34:40",
+      "quote": "we're going to analyze the AI data center queue",
+      "concepts": ["Data Center", "Large Load"],
+      "confidence": "low"
+    },
+    {
+      "text": "xAI powered its Colossus data center in Memphis with natural gas generators in a low-income community as a speed-to-power move; Montague says this broke some laws and that the EPA required some generators to be shut off.",
+      "kind": "fact",
+      "speaker": "Tim Montague",
+      "at": "00:35:55",
+      "quote": "he fired up a bunch of natural gas generators in a low-income community to power Colossus",
+      "concepts": ["Behind-the-Meter Gas Generation", "Speed to Power", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Montague describes Project Jupiter in southern New Mexico as a 15 GW data-center campus powered by methane-burning fuel cells, whose carbon footprint he says will exceed that of Albuquerque.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:36:57",
+      "quote": "it is a 15 gigawatt facility",
+      "concepts": ["Data Center", "Behind-the-Meter Gas Generation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Leyva Martinez argues solar and batteries stay relevant regardless of climate politics because they are the main way to get power soon, compared with about a five-year lead time for a new gas turbine.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:42:03",
+      "quote": "compared to a new gas turbine that it's a five year lead time",
+      "concepts": ["Speed to Power", "Combustion Turbine"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Montague says solar and wind supply about 20% of US power and could reach 80%, which would require at least quadrupling them (80 / 20 = 4), with batteries shifting midday solar and night wind to hold prices down.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:43:10",
+      "quote": "we've only achieved maybe 20% of our power coming from clean resources in the US now solar and wind",
+      "concepts": ["Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing a Google analysis, Montague says 40% of commercial and residential rooftops are suitable for solar, the built environment is 6% of the landscape, and greenfield solar on 1% of the landscape would fully decarbonise the grid.",
+      "kind": "number",
+      "speaker": "Tim Montague",
+      "at": "00:44:19",
+      "quote": "We only need greenfield solar on 1% of the landscape to completely green the grid",
+      "concepts": ["Behind-the-Meter Solar"],
+      "confidence": "low"
+    },
+    {
+      "text": "Montague estimates that only about 2% of installers' projects are microgrids, and argues microgrids should get more focus because they let the system avoid building transmission, distribution and substations.",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:47:29",
+      "quote": "what they help us avoid is the build-out of transmission and distribution and substations",
+      "concepts": ["Microgrid"],
+      "confidence": "low"
+    },
+    {
+      "text": "Montague claims Peter Fiekowsky analysed 50 carbon-removal technologies and found four economical, available and permanent ones, including ocean iron fertilization, which he says the Mount Pinatubo eruption demonstrated; he dates the eruption to 1993 (it erupted in 1991).",
+      "kind": "opinion",
+      "speaker": "Tim Montague",
+      "at": "00:40:03",
+      "quote": "he analyzed 50 different technologies and arrived at four",
+      "concepts": ["Carbon Removal"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "Lower bound of utility-scale solar project size", "value": "50 (some say 100)", "unit": "MW", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:02:12" },
+    { "metric": "Distributed generation project size range", "value": "0.1 to 5-10", "unit": "MW", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:02:12" },
+    { "metric": "Typical community solar project size", "value": "1 to 10", "unit": "MW", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:02:12" },
+    { "metric": "Safe-harbor date for ITC eligibility", "value": "2026-07-04", "unit": "date", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:04:18" },
+    { "metric": "Operation deadline for safe-harbored projects, as stated", "value": "end of 2029", "unit": "date", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:04:18" },
+    { "metric": "Operation deadline for projects not safe-harbored", "value": "end of 2027", "unit": "date", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:04:18" },
+    { "metric": "Typical C&I solar project duration, start to operation", "value": "18 (fast: 12)", "unit": "months", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:04:18" },
+    { "metric": "ITC base rate and maximum with adders", "value": "30 to 50", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:12:46" },
+    { "metric": "Minimum annual volume of developers that safe harbor", "value": "20", "unit": "MW per year", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:12:46" },
+    { "metric": "Example C&I system cost", "value": "close to 1 million for 400 kW (about 2.50 per W)", "unit": "USD", "as_of": "2026-09", "region": "Illinois", "speaker": "Tim Montague", "at": "00:13:52" },
+    { "metric": "Standard Solar annual development volume", "value": "about 50", "unit": "MW per year", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:14:54" },
+    { "metric": "C&I host PPA negotiation time", "value": "several, perhaps 6", "unit": "months", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:17:07" },
+    { "metric": "Electricity price increase in some US places over 24 months", "value": "about 100 (doubling)", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:24:36" },
+    { "metric": "US clean energy industry workforce", "value": "about 250,000", "unit": "workers", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:23:32" },
+    { "metric": "Data-center interconnection applications, next five years", "value": "230", "unit": "GW", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:28:57" },
+    { "metric": "Bank of America estimate of power plant build, next five years, all resources", "value": "about 93", "unit": "GW", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:28:57" },
+    { "metric": "Ratio of data-center applications to expected plant build", "value": "about 2.5 (230/93 = 2.47)", "unit": "ratio", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:30:08" },
+    { "metric": "PJM interconnection time for a large renewable plant", "value": "about 5", "unit": "years", "as_of": "2026-09", "region": "PJM", "speaker": "Tim Montague", "at": "00:30:08" },
+    { "metric": "Example CRGA distributed battery size", "value": "5 MW / 20 MWh (4 hours)", "unit": "MW / MWh", "as_of": "2026-09", "region": "Illinois", "speaker": "Tim Montague", "at": "00:31:18" },
+    { "metric": "TVA load-shed capability requested of local power companies", "value": "up to 10", "unit": "percent of load", "as_of": "2026-09", "region": "TVA", "speaker": "Tim Montague", "at": "00:31:18" },
+    { "metric": "Wood Mackenzie utility-scale solar pipeline", "value": "90 to 100", "unit": "GW per year", "as_of": "2026-09", "region": "US", "speaker": "Sylvia Leyva Martinez", "at": "00:33:35" },
+    { "metric": "Wood Mackenzie discounted utility-scale solar forecast", "value": "30 to 40", "unit": "GW per year", "as_of": "2026-09", "region": "US", "speaker": "Sylvia Leyva Martinez", "at": "00:33:35" },
+    { "metric": "Project Jupiter data-center campus size", "value": "15", "unit": "GW", "as_of": "2026-09", "region": "New Mexico", "speaker": "Tim Montague", "at": "00:36:57" },
+    { "metric": "New gas turbine lead time", "value": "about 5", "unit": "years", "as_of": "2026-09", "region": "US", "speaker": "Sylvia Leyva Martinez", "at": "00:42:03" },
+    { "metric": "Solar and wind share of US power", "value": "about 20", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:43:10" },
+    { "metric": "Rooftops suitable for solar, per a Google analysis", "value": "40", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:44:19" },
+    { "metric": "Greenfield land share needed for solar to decarbonise the grid", "value": "1", "unit": "percent of landscape", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:44:19" },
+    { "metric": "Microgrid share of installer projects", "value": "about 2", "unit": "percent", "as_of": "2026-09", "region": "US", "speaker": "Tim Montague", "at": "00:47:29" },
+    { "metric": "Gasoline price in Norway", "value": "8.50", "unit": "USD per gallon", "as_of": "2026-09", "region": "Norway", "speaker": "Tim Montague", "at": "00:22:30" },
+    { "metric": "Battery EV share of new car sales in Norway", "value": "80", "unit": "percent", "as_of": "2026-09", "region": "Norway", "speaker": "Tim Montague", "at": "00:22:30" }
+  ],
+  "mental_models": [
+    {
+      "name": "Sleeving distributed capacity under the queue",
+      "explanation": "When large plants wait years in ISO queues and load arrives faster, small resources that connect at distribution level or behind the meter can be added in months and fill part of the gap. The comparison is time to energize, not unit cost, so the value of DG rises with queue length and load-growth pressure.",
+      "speaker": "Tim Montague",
+      "at": "00:30:08"
+    },
+    {
+      "name": "Applications are not build",
+      "explanation": "Interconnection applications and project pipelines overstate what gets built. Compare applied load against plausible supply build (230 GW against 93 GW), and discount pipelines by credibility screens such as developer experience, equipment in hand, queue position and permits, as Wood Mackenzie does in cutting 90 to 100 GW a year to 30 to 40 GW.",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:33:35"
+    },
+    {
+      "name": "Safe harbor as a capital-gated option",
+      "explanation": "Buying equipment before a tax-credit cutoff buys years of runway, but only firms with capital and a visible pipeline can afford to stockpile. A credit phase-down therefore splits the market: capitalised developers keep building, while small contractors buying on demand face a hard placed-in-service deadline.",
+      "speaker": "Tim Montague",
+      "at": "00:12:46"
+    },
+    {
+      "name": "Rising retail prices raise the value of self-supply",
+      "explanation": "On-site solar and batteries fix a levelized cost while grid prices inflate, so every increase in the retail rate improves their payback. Load growth that raises bills therefore strengthens the case for distributed resources.",
+      "speaker": "Tim Montague",
+      "at": "00:24:36"
+    },
+    {
+      "name": "Policy sets volume, resilience sets the floor",
+      "explanation": "Distributed solar volume concentrates where state programs pay for it, but outage risk creates demand even in places without incentives. Map C&I and community solar growth by state policy first and by local reliability problems second.",
+      "speaker": "Tim Montague",
+      "at": "00:11:36"
+    },
+    {
+      "name": "Grid of microgrids",
+      "explanation": "A nested set of community microgrids serving critical loads can supply resilience locally and reduce the need for new transmission, distribution and substation capacity. It is a guest view with no costing given on air.",
+      "speaker": "Tim Montague",
+      "at": "00:47:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Within five years most consumers and business owners will own a battery, as common as refrigerators or air conditioners.",
+      "speaker": "Tim Montague",
+      "at": "00:43:10",
+      "quote": "The battery is the appliance that most consumers and business owners don't realize today that they're going to own in five years.",
+      "deadline": "2031-09-08"
+    },
+    {
+      "text": "Much less data-center capacity will be built than is applied for, as with the dot-com boom, before long-run growth resumes.",
+      "speaker": "Tim Montague",
+      "at": "00:32:30",
+      "quote": "Not as much of it is gonna get built as gets applied for",
+      "deadline": null
+    },
+    {
+      "text": "Early-stage C&I solar projects that were not safe-harbored will rarely reach commercial operation by the end of 2027.",
+      "speaker": "Tim Montague",
+      "at": "00:04:18",
+      "quote": "would be a small miracle",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Texas Governor Abbott's review of the data-center queue will end in a business-friendly outcome rather than broad restrictions.",
+      "speaker": "Tim Montague",
+      "at": "00:34:40",
+      "quote": "Ultimately, I think he's gonna he's gonna do something that's very business friendly.",
+      "deadline": null
+    },
+    {
+      "text": "California's microgrid policy will spread to other states within five to ten years.",
+      "speaker": "Tim Montague",
+      "at": "00:46:29",
+      "quote": "It just trickles down five to ten years later.",
+      "deadline": "2036-09-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "PPAs for C&I solar hosts",
+      "position": "C&I developers should not lead with a PPA, because host legal review and negotiation take months; a loan from the host's commercial bank is faster.",
+      "against": "The common view that a no-capex PPA is the attractive default for hosts, and the utility-scale norm, described by Sylvia Leyva Martinez, that nearly all projects use PPAs.",
+      "speaker": "Tim Montague",
+      "at": "00:17:07"
+    },
+    {
+      "topic": "Opposition to data centers",
+      "position": "Data centers are needed and siting rules, such as keeping them away from neighbourhoods, are the right answer.",
+      "against": "What Montague calls the environmental lobby, which opposes data centers over noise, water, electricity use and other harms.",
+      "speaker": "Tim Montague",
+      "at": "00:34:40"
+    },
+    {
+      "topic": "On-site gas for speed to power",
+      "position": "xAI's use of gas generators at Colossus in a low-income Memphis community worked for speed but broke laws and harmed local air.",
+      "against": "xAI and Elon Musk's speed-to-power approach of firing up on-site gas generators.",
+      "speaker": "Tim Montague",
+      "at": "00:35:55"
+    },
+    {
+      "topic": "Federal offshore wind policy",
+      "position": "Paying wind developers not to build wind farms is lunacy.",
+      "against": "The federal government's payments to developers such as Orsted not to build wind farms, as Montague describes them.",
+      "speaker": "Tim Montague",
+      "at": "00:45:19"
+    },
+    {
+      "topic": "Farmland use by solar",
+      "position": "Solar will not pave over farmland: only a fraction of proposed projects get built and greenfield solar on about 1% of land would be enough.",
+      "against": "Farming communities that see clustered project proposals near substations and lines as an industrial takeover of their landscape.",
+      "speaker": "Tim Montague",
+      "at": "00:44:19"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Data Center",
+    "Large Load",
+    "Speculative Load",
+    "Interconnection Queue",
+    "Distributed Energy Resource",
+    "Investment Tax Credit",
+    "Beginning of Construction",
+    "Five Percent Safe Harbor",
+    "Continuity Safe Harbor",
+    "Wind and Solar Credit Termination",
+    "One Big Beautiful Bill Act",
+    "Energy Community Bonus",
+    "Domestic Content Bonus",
+    "Prevailing Wage and Apprenticeship Requirement",
+    "Engineering Procurement and Construction Contract",
+    "Illinois Climate and Equitable Jobs Act",
+    "Clean and Reliable Grid Affordability Act",
+    "Renewable Energy Certificate",
+    "Power Purchase Agreement",
+    "Third-Party-Owned Solar",
+    "Internal Revenue Code Section 25D",
+    "Negative Pricing",
+    "Commercial Operation Date",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Gas Generation",
+    "Battery Energy Storage System",
+    "Virtual Power Plant",
+    "Levelized Cost of Energy",
+    "Grid Resilience",
+    "Tennessee Valley Authority",
+    "Combustion Turbine",
+    "Carbon Removal",
+    "Community Solar",
+    "Microgrid",
+    "Virtual Data Center",
+    "Commercial and Industrial Solar"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project, usually 1 to 10 MW in the US, whose output is subscribed by multiple customers who receive bill credits without panels on their own premises.",
+      "aliases": ["shared solar", "community solar garden"]
+    },
+    {
+      "name": "Microgrid",
+      "definition": "A local set of generation, storage and load that can run connected to the grid or islanded from it, ranging from a single facility to a community serving critical loads.",
+      "aliases": ["microgrids", "community microgrid"]
+    },
+    {
+      "name": "Virtual Data Center",
+      "definition": "Many small compute sites, from servers at homes and businesses to small sites at substations, orchestrated to act as one larger aggregated data center.",
+      "aliases": ["distributed data center", "distributed computing platform"]
+    },
+    {
+      "name": "Commercial and Industrial Solar",
+      "definition": "Solar installed for businesses, factories, warehouses and institutions, typically 100 kW to a few MW on rooftops or nearby land, connected at distribution level or behind the meter and financed by loans, cash, leases or PPAs.",
+      "aliases": ["C&I solar", "commercial solar", "CNI solar"]
+    }
+  ],
+  "entities": [
+    { "name": "Tim Montague", "kind": "person" },
+    { "name": "Sylvia Leyva Martinez", "kind": "person" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Clean Power Consulting Group", "kind": "company" },
+    { "name": "Continental Energy Solutions", "kind": "company" },
+    { "name": "Standard Solar", "kind": "company" },
+    { "name": "Lightwave Solar", "kind": "company" },
+    { "name": "Sunrun", "kind": "company" },
+    { "name": "xAI", "kind": "company" },
+    { "name": "Orsted", "kind": "company" },
+    { "name": "Bank of America", "kind": "company" },
+    { "name": "Tennessee Valley Authority", "kind": "agency" },
+    { "name": "PJM", "kind": "market" },
+    { "name": "US Environmental Protection Agency", "kind": "agency" },
+    { "name": "Clean Coalition", "kind": "organization" },
+    { "name": "Illinois Climate and Equitable Jobs Act", "kind": "law" },
+    { "name": "Clean and Reliable Grid Affordability Act", "kind": "law" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Greg Abbott", "kind": "person" },
+    { "name": "Ramez Naam", "kind": "person" }
+  ],
+  "references": [
+    { "kind": "book", "title": "Wired for Resilience: The Battery and Microgrid Playbook", "author": "Tim Montague", "at": "00:01:08" },
+    { "kind": "podcast", "title": "Clean Power Hour", "author": "Tim Montague", "at": "00:01:08" },
+    { "kind": "podcast", "title": "Moonshots (episode with Ramez Naam)", "author": "Peter Diamandis", "at": "00:28:57" },
+    { "kind": "report", "title": "Bank of America estimate of five-year US power plant build", "author": "Bank of America", "at": "00:28:57" },
+    { "kind": "book", "title": "Climate Restoration", "author": "Peter Fiekowsky", "at": "00:38:02" },
+    { "kind": "paper", "title": "Climate restoration white paper", "author": "Peter Fiekowsky", "at": "00:38:02" },
+    { "kind": "other", "title": "Google analysis of rooftop solar suitability", "author": "Google", "at": "00:44:19" }
+  ],
+  "open_questions": [
+    "What is the primary source for the 230 GW of data-center interconnection applications and Bank of America's 93 GW five-year build estimate, and are the two measured on the same basis?",
+    "Does the continuity safe harbor give solar projects that began construction by July 4, 2026 until the end of 2029 or 2030 to be placed in service?",
+    "How much distributed battery capacity will Illinois's CRGA actually procure, and on what compensation terms?",
+    "What exactly did TVA require of local power companies on load-shed capability, and how many substation batteries have followed?",
+    "How much of the C&I market will shift to third-party ownership after the residential credit ended, and does that lengthen contracting as Montague expects for PPAs?",
+    "Can distributed resources deliver capacity a utility or ISO will count toward large-load needs, or do they only relieve local bills and resilience?"
+  ]
+}

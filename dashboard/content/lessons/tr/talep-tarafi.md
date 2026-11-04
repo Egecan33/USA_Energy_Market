@@ -5,6 +5,7 @@ title: "Talep tarafı: Order 745 ve net fayda testi"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "18 CFR 35.28, demand response compensation in energy markets"
@@ -80,24 +81,24 @@ sources:
     url: "https://lmpmarketdesign.com/demand_response.php"
     section: "Dinamik net fayda testi seçeneği, Harvey"
 quiz:
-  - q: "L = 100 MWh, P0 = 30 $/MWh, P1 = 29 $/MWh, d = 5 MWh. Hepsine yeni fiyat ödeniyor. Kalan yük için bu demand response dispatch'i net fayda mı, net maliyet mi?"
+  - q: "L = 100 MWh, P0 = 30 dolar/MWh, P1 = 29 dolar/MWh, d = 5 MWh. Hepsine yeni fiyat ödeniyor. Kalan yük için bu demand response dispatch'i net fayda mı, net maliyet mi?"
     choices: ["Net fayda, çünkü toplam ödeme 3,000 dolardan 2,900 dolara düştü", "Net maliyet, çünkü kalan yük MWh başına 30.53 dolar öder", "Net sıfır, çünkü fiyat düşüşünü DR ödemesi tam karşılar", "Net fayda, çünkü LMP düştü ve Order 745 ödemesi yalnız LMP'ye bağlıdır"]
     answer: 1
     why: "Doğru karşılaştırma, kalan 95 MWh'in eski ve yeni maliyetidir. Eski fiyatla 2,850 dolar, yeni durumda 2,900 dolar. MWh başına 2,900 / 95 = 30.53, yani 30'un üstünde. Test biçimiyle de aynı sonuç: (30 − 29) × 95 = 95, 29 × 5 = 145 ve 95 < 145. 3,000 dolarlık eski toplam, tüketilmeyen 5 MWh'i de sayar, bu yüzden yanlış kıyastır."
-  - q: "Düzleştirilmiş arz eğrisinde x = 20 GW noktasında P = 40 $/MWh ve P' = 1.5 $/MWh/GW. Bu nokta eşiğin neresinde?"
+  - q: "Düzleştirilmiş arz eğrisinde x = 20 GW noktasında P = 40 dolar/MWh ve P' = 1.5 dolar/MWh/GW. Bu nokta eşiğin neresinde?"
     choices: ["Eşiğin altında, çünkü xP' = 30 ve bu P'den küçük", "Eşiğin üstünde, çünkü P pozitif ve eğri yükseliyor", "Tam eşikte, çünkü esneklik 1.5 ile eğim aynı", "Bu verilerle karar verilemez, gerçek saatlik LMP gerekir"]
     answer: 0
     why: "Eşik P(x) = xP'(x) noktasıdır. Burada xP' = 20 × 1.5 = 30, P = 40. Esneklik 40 / 30 = 1.33, yani 1'in üstünde. Fiyat miktardan daha az oranda düşer, billing unit etkisi fiyat faydasını yener. Net fayda bölgesi esnekliğin 1'in altına indiği yerden başlar."
-  - q: "PJM'de bir ayın NBT değeri 30 $/MWh. Bir saatte zone'un day-ahead LMP'si 31 $/MWh ve CSP 8 MWh clear etti. Aynı zone'un real-time ortalama LMP'si 28 $/MWh. Ne olur?"
+  - q: "PJM'de bir ayın NBT değeri 30 dolar/MWh. Bir saatte zone'un day-ahead LMP'si 31 dolar/MWh ve CSP 8 MWh clear etti. Aynı zone'un real-time ortalama LMP'si 28 dolar/MWh. Ne olur?"
     choices: ["Kredi sıfırdır, çünkü real-time LMP eşiğin altında", "CSP 248 dolar alır ve bu zone'un alıcıları maliyet dağıtımına girmez", "CSP 248 dolar alır ve maliyeti bu zone'un alıcıları öder", "CSP 224 dolar alır, çünkü real-time fiyat day-ahead fiyatın yerine geçer"]
     answer: 1
     why: "İki ayrı test var. Kredi day-ahead LMP'ye bakar: 31 ≥ 30, yani 8 × 31 = 248 dolar. Dağıtım real-time ortalamaya bakar: 28 < 30, yani bu zone Z kümesine girmez ve kredi öteki uygun zone'lara dağılır. Clear olan miktardan sapma varsa o ayrıca real-time LMP ile uzlaşır."
-  - q: "Bir olay saatinde CBL 1,000 kWh. Olaydan önceki pencerede müşterinin ortalaması 960 kWh, aynı saatlerin CBL ortalaması 900 kWh. Sayaç 750 kWh okuyor. LMP 80 $/MWh ve eşiğin üstünde. Ödeme kaç dolar?"
+  - q: "Bir olay saatinde CBL 1,000 kWh. Olaydan önceki pencerede müşterinin ortalaması 960 kWh, aynı saatlerin CBL ortalaması 900 kWh. Sayaç 750 kWh okuyor. LMP 80 dolar/MWh ve eşiğin üstünde. Ödeme kaç dolar?"
     choices: ["20.00 dolar", "24.80 dolar", "15.20 dolar", "60.00 dolar"]
     answer: 1
     why: "SAA = 960 − 900 = +60 kWh. Azaltım = 1,000 + 60 − 750 = 310 kWh = 0.310 MWh. Ödeme 0.310 × 80 = 24.80 dolar. 20.00 dolar SAA'yı atlar. Müşteri o gün normalinden fazla tüketiyorsa, düzeltme baseline'ı yukarı taşır. kWh'i MWh'e çevirmeyi unutmak da sık yapılan hatadır."
-  - q: "SPP yöntemiyle bir teklif 40 $/MWh ve FAF = 0.8, yani çalışma ayında gaz daha ucuz bekleniyor. Düzeltilmiş teklif kaçtır?"
-    choices: ["32.00 $/MWh, çünkü teklifin tamamı FAF ile çarpılır", "32.80 $/MWh, çünkü teklifin yüzde 10'u sabit kalır", "33.20 $/MWh, çünkü teklifin yüzde 85'i ölçeklenir", "40.00 $/MWh, çünkü geçmiş teklifler değişmez"]
+  - q: "SPP yöntemiyle bir teklif 40 dolar/MWh ve FAF = 0.8, yani çalışma ayında gaz daha ucuz bekleniyor. Düzeltilmiş teklif kaçtır?"
+    choices: ["32.00 dolar/MWh, çünkü teklifin tamamı FAF ile çarpılır", "32.80 dolar/MWh, çünkü teklifin yüzde 10'u sabit kalır", "33.20 dolar/MWh, çünkü teklifin yüzde 85'i ölçeklenir", "40.00 dolar/MWh, çünkü geçmiş teklifler değişmez"]
     answer: 1
     why: "FAO = 0.1 × 40 + 0.9 × 0.8 × 40 = 32.80. Yüzde 10'luk kısım yakıta bağlı olmayan pay gibi durur. 33.20, PJM'in yüzde 85'lik kuralıdır ve SPP'ye ait değildir. 32.00 tüm teklifi ölçekler; ISO-NE'de ise tek tek teklif değil eşiğin kendisi endeks oranıyla çarpılır."
 ---
@@ -230,7 +231,7 @@ Hafta sonu ve tatillerde en yüksek 3 günün 2'si kullanılır. M11 10.2.5 bu y
 ::: formul
 $$Credit=\begin{cases}Q^{DA}\cdot LMP^{DA} & LMP^{DA}\ge NBT\\ 0 & \text{otherwise}\end{cases}$$
 
-$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z\ge NBT\}$$
+$$Charge_p=\text{Total Credits}\times\frac{Load_p+Exports_p}{\sum_{z\in Z}Load_z+Exports},\qquad Z=\{z:\ \overline{LMP}^{RT}_z> NBT\}$$
 :::
 
 | Terim | Anlam | Birim | Kaynak |
