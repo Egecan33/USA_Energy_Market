@@ -11,7 +11,7 @@ source_metadata_lang: tr
 sources:
   - title: "MISO BPM-011 Resource Adequacy, r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
-    section: "§2.3, §2.4, §3.2.1, §5.1, §5.3.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
+    section: "§2.3, §2.4, §3.2.1, §4.2.1.6, §5.1, §5.3.1, §5.3.2, §5.3.2.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
   - title: "MISO, 2026 Planning Resource Auction Results, 2026-04-28"
     url: "https://cdn.misoenergy.org/2026%20Planning%20Resource%20Auction%20Results754649.pdf"
     section: "Key Highlights"
@@ -186,7 +186,7 @@ Step 1 solves the two scenarios separately and picks $u_r$. Step 2 clears with t
 
 The ERZ price is built the same way, but the subregion shadow prices are weighted by shift factors (4.11.b). One caveat: the manual calls itself informational, and where it conflicts with the Tariff, the Tariff governs.
 
-If an LRZ falls into shortage or near shortage in more than one season, 4.12 and 4.13 apply. The aim is to keep a local shortfall from charging full CONE several times in one year. There is a concrete past case of this risk: Zone 5 was short in spring and fall in the 2024/25 PRA, and its annual price rose to 102% of CONE. The IMM finds this inefficiently high and says loss-of-load risk stayed very low in the seasons that had a 1-in-100 criterion. There is no curve at the LRZ level. The IMM recommends one, and MISO is evaluating it.
+If an LRZ falls into shortage or near shortage in more than one season, 4.12 and 4.13 apply. The aim is to keep a local shortfall from charging full CONE several times in one year. There is a concrete past case of this risk: Zone 5 was short in spring and fall in the 2024/25 PRA, and its annual price rose to 102% of CONE. The IMM finds this inefficiently high and says loss-of-load risk stayed very low in the seasons that had a 1-in-100 criterion. There is no curve at the LRZ level. The IMM recommends one (2025 State of the Market Report, p.122). By the IMM's status note, MISO agrees with the concern and planned to evaluate sloped zonal curves after the RBDC's first year.
 
 ### Accreditation: the MW itself
 
@@ -206,11 +206,11 @@ $$SAC=ISAC\times Ratio_{UCAP/ISAC}$$
 | $Ratio_{UCAP/ISAC}$ | Conversion ratio by season, system-wide | ratio | App. Y §1.2.7 |
 | $SAC$ | Accredited capacity for the season. It converts to ZRCs | MW | App. Y §1.2.7 |
 
-Availability is capped at GVTC. Generator Verification Test Capacity (GVTC) is the tested capacity. A unit on outage is recorded as zero. In Tier 2, a unit that is offline and has a start-up time longer than 24 hours is also recorded as zero. Exempt outages are left out of the calculation.
+Availability is capped at GVTC. Generator Verification Test Capacity (GVTC) is the tested capacity. A unit on outage is recorded as zero. In Tier 2, a unit that is offline, not on outage, and has a lead time (start-up time plus start-up notification time) longer than 24 hours is also recorded as zero (App. Y §1.2.3). Exempt outages are left out of the calculation.
 
-Other resources take other routes. Wind is accredited through an ELCC study. Existing solar is measured by its past output in hour ending 15, 16 and 17 in the non-winter seasons, and averages 68%. New solar gets the class average, usually 50%.
+Other resources take other routes. Wind is accredited through an ELCC study. Existing solar is measured by its average output over the three most recent planning years in hours ending 15, 16 and 17 EST in the non-winter seasons (§4.2.1.6). The IMM puts the resulting average at 68%. A solar resource with under 30 consecutive days of metered data in a season gets class accreditation: 50% in summer, fall and spring, and 5% in winter.
 
-This rule is changing. FERC approved the Direct Loss of Load (DLOL) method in 2024, and it is expected to start in 2028/29. It is marginal accreditation. According to the IMM, existing solar's rating would roughly halve. In the IMM's simulation, using 4-7 pm instead of 2-5 pm would have cut accreditation by 2.6 GW and raised the summer price by 50%. The IMM recommends this change for the 2027/28 PRA.
+This rule is changing. According to the IMM, FERC approved the Direct Loss of Load (DLOL) method in 2024, and it is expected to start in 2028/29. BPM-011 r35 does not yet describe it. It is marginal accreditation. According to the IMM, existing solar's rating would roughly halve. In the IMM's simulation, using 4-7 pm instead of 2-5 pm would have cut accreditation by 2.6 GW and raised the summer price by 50%. The IMM recommends this change for the 2027/28 PRA.
 
 ### What load pays
 
@@ -220,7 +220,7 @@ $$Bedel_{LSE,s}=ACP_{load}\times FinalPRMR_{LSE}\times days_s-ACP_{ZRC}\times ZR
 $$ZDC=(ACP_{load}-ACP_{ZRC})\times ZRC_{FRAP/OptOut}\times days_s$$
 :::
 
-The first line, $Bedel_{LSE,s}$, is the LSE's net position for the season: a charge for its load and a credit for its cleared ZRCs. $ACP_{load}$ is the price in the load's zone, and $ACP_{ZRC}$ is the price in the ZRC's zone. Settlement is daily, and the items appear on the daily statement (§2.4, §5.5.8). An LSE using FRAP or Opt Out whose ZRCs sit in a different zone from its load pays the difference as a Zonal Deliverability Charge (ZDC) (§5.3.2). It can get a ZDC Hedge for this.
+The first line, $Bedel_{LSE,s}$, is the LSE's net position for the season: a charge for its load and a credit for its cleared ZRCs. $ACP_{load}$ is the price in the load's zone, and $ACP_{ZRC}$ is the price in the ZRC's zone. Settlement is daily, and the items appear on the daily statement (§2.4, §5.5.8). An LSE using FRAP or Opt Out whose ZRCs sit in a different zone from its load pays the difference as a Zonal Deliverability Charge (ZDC) (§5.3.1, §5.3.2.2). It can get a ZDC Hedge for this.
 
 When prices separate, MISO collects more from load than it pays sellers. The surplus first goes to Historical Unit Consideration and ZDC Hedge credits. The rest returns to load as the Zonal Deliverability Benefit (§5.4.1). So the net payment is a little below ACP times MW.
 
@@ -244,7 +244,7 @@ $$FinalPRMR_{LSE}=\sum_{LBA}(CPDf-FRP+FRS)\times(1+TL\%)\times(1+PRM_{RTO}+Adder
 
 The CDC is an exit the LSE chooses before the auction opens. Its revenue is shared pro rata among the LSEs that did not pay the CDC. If the zone missed its own LCR, the revenue goes only to the LSEs in that zone. MISO applies the CDC on the first business day after results.
 
-An LSE that chooses Opt Out leaves the curve. In return, its obligation is fixed at the PRM plus the adder. The adder is set in the first year, and the election covers that year and the next two PRAs. The state retail regulator (RERRA) approves it. The LSE shows ZRCs for each season. Once it takes this route it cannot use any other participation option, but it can offer its surplus ZRCs into the auction. If its ZRCs fall short, the gap goes to the CDC.
+An LSE that chooses Opt Out leaves the curve. In return, its obligation is fixed at the PRM plus the adder. The adder is set in the first year, and the election covers that year and the next two PRAs. The state retail regulator (RERRA) must authorize it; if any one of the LSE's RERRAs says no, MISO denies the election (§5.3.2.2). The LSE shows ZRCs for each season. Once it takes this route it cannot use any other participation option, but it can offer its surplus ZRCs into the auction. If its ZRCs fall short, the gap goes to the CDC.
 
 The MW the auction clears are allocated in this order (§5.6): Opt Out LSEs first, then LSEs whose state set its own PRM, and last everyone else by forecast share. So the third group carries the MW the curve clears above the requirement.
 
@@ -408,7 +408,7 @@ Public documents are on MISO's Resource Adequacy page (`misoenergy.org/planning/
 | Offers | RA page | ZRC price-quantity pairs, anonymized, one month after the auction |
 | Procurement and excess | IMM State of the Market | Tables 14, 15: `Capacity Procured`, `Offered Not Cleared`, `LOLE Target`, `Excess Cleared` |
 
-**2027/28 schedule (Appendix K).** 2026-12-15: adder and initial UCAP/ISAC ratio. 2027-01-15: initial Opt Out plan. 2027-03-10: Opt Out approval. 2027-03-19: last pre-PRA data. 2027-03-26, 08:00 EPT: window opens. 2027-03-31, 18:00 EPT: window closes. 2027-04-28: results. 2027-04-29: CDC applied. 2027-05-28: offer details.
+**2027/28 schedule (Appendix K).** 2026-12-15: adder and initial UCAP/ISAC ratio. 2027-01-15: initial Opt Out plan. 2027-02-17: last day for a RERRA to deny an Opt Out plan. 2027-03-10: the LSE confirms its Opt Out plan. 2027-03-19: last pre-PRA data. 2027-03-26, 08:00 EPT: window opens. 2027-03-31, 18:00 EPT: window closes. 2027-04-28: results. 2027-04-29: CDC applied. 2027-05-28: offer details.
 
 What is not public: LSE-level Final PRMR, Initial PRMR and unit SAC sit in the Module E Capacity Tool (MECT), which requires a login. PRA items appear on the participant's statement. No public source was found for CDC volumes. No PRA report appeared in MISO's market report catalog, and there is no known Python client.
 :::

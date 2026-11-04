@@ -10,16 +10,16 @@ labs: []
 sources:
   - title: "PJM Open Access Transmission Tariff, Attachment DD (Reliability Pricing Model)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "§5.10(a)(i) (yürürlük 2026-04-29, ER26-1556), §5.12(a) (ER26-1099), §6.3, §6.4 (2025-02-21, ER25-785), §6.6, §6.7, §6.8 (2025-03-24, ER25-1022), §16"
+    section: "§5.10(a)(i) (yürürlük 2026-04-29, ER26-1556), §5.12(a) (ER26-1099), §6.3, §6.4 (2025-02-21, ER25-785), §6.5(b), §6.6, §6.7, §6.8 (2025-03-24, ER25-1022), §16"
   - title: "PJM Manual 18: PJM Capacity Market, Rev. 63, yürürlük 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
-    section: "§2.4.1, §2.4.2, §5.4.4, §5.7.2, §5.7.3, §5.8, §5.9.1, §5.9.2, §7.2.2, §7.3, §7.4, §7.5, §9.1.3, §9.2.1, §9.3.1"
+    section: "§2.4.1, §2.4.2, §5.2, §5.4.4, §5.7.2, §5.7.3, §5.8, §5.9.1, §5.9.2, §7.2.2, §7.3, §7.4, §7.5, §9.1.3, §9.2.1, §9.3.1"
   - title: "PJM Inside Lines: FERC Approves Capacity Auction Price Collar to Next Two Capacity Auctions"
     url: "https://insidelines.pjm.com/ferc-approves-capacity-auction-price-collar-to-next-two-capacity-auctions/"
     section: "195 FERC ¶ 61,076, 2026-04-28"
   - title: "PJM 2028/2029 Base Residual Auction Report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
-    section: "Tablo 2, Tablo 3, dipnot 1"
+    section: "s.4 modellenen LDA listesi, Tablo 2, Tablo 3, dipnot 1"
   - title: "PJM 2029/2030 BRA planning parameters (çalışma kitabı, 2026-10-26 revizyonu)"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Planning Parameters, Net CONE sayfaları"
@@ -108,10 +108,10 @@ Müzayedenin birimi UCAP'tir. Unforced Capacity, kurulu gücün (ICAP, Installed
 RPM yıllık, yerel ve üç yıl ileriye dönük tasarlandı. Takvim sonra sıkıştı: 2028/29 BRA'nın penceresi 2026-06-30 ile 07-07 arasındaydı.
 
 1. **Teklifler toplanır.** Mevcut üretim teklif vermek zorundadır (must-offer). FERC 2025-02-20'de bu şartı aralıklı kaynaklara, depolamaya ve hibritlere genişletti, demand response'a genişletmedi.
-2. **Piyasa gücü testi yapılır.** Three-Pivotal Supplier Test, yani Market Structure Test uygulanır (Att. DD §6.3). 2028/29'da RTO'nun tamamı testi geçemedi, yani bütün mevcut üretim mitigation altındaydı: teklif, kendi teklifi ile Market Seller Offer Cap (MSOC) değerinden düşük olanına indi. Sıfırın üstünde teklif vermek isteyen satıcı ya birime özel MSOC onayı alır ya da sınıfın default ACR değerini kullanır. İkisi de yoksa \$0 teklif eder. Veri, teklif döneminden 120 gün önce verilir, market monitor (IMM) tavanı 90 gün önce bildirir. Demand Resource tekliflerine bu tavan uygulanmaz.
+2. **Piyasa gücü testi yapılır.** Three-Pivotal Supplier Test, yani Market Structure Test uygulanır (Att. DD §6.3). 2028/29'da RTO'nun tamamı testi geçemedi, yani bütün mevcut üretim mitigation altındaydı: teklif, kendi teklifi ile Market Seller Offer Cap (MSOC) değerinden düşük olanına indi. Sıfırın üstünde teklif vermek isteyen satıcı ya birime özel MSOC onayı alır ya da sınıfın default ACR değerini kullanır. İkisi de yoksa \$0 teklif eder. Veri, teklif döneminden 120 gün önce verilir, market monitor (IMM) tavanı 90 gün önce bildirir (Att. DD §6.4(b), Manual 18 §5.4.4). Demand Resource ve Energy Efficiency tekliflerine bu tavan uygulanmaz (Att. DD §6.5(b)).
 3. **Optimizer takas eder.** Hedef, tarifenin deyişiyle güvenilirlik gereksinimini karşılamanın maliyetini en aza indirmektir. Bu, miktar hedefin altında da üstünde de geçerlidir (Att. DD §5.12(a)). Takas tek fiyatlıdır: temizlenen her MW, bulunduğu yerin Resource Clearing Price (RCP) değerini alır. Yaz ve kış sezon teklifleri eşleşmek zorundadır.
 4. **Arz eğriye ulaşamazsa fiyat eğriden okunur.** Manual 18 bunu "extending the supply curve vertically" diye anlatır. Arzın bittiği noktadan dikey çizgi çekilir, fiyat bu çizginin VRR eğrisini kestiği yerdir. Eğri tavandaysa fiyat tavandır.
-5. **Yerel kısıtlar fiyatı ayırır.** Locational Deliverability Area (LDA), acil durumda ithalatı sınırlı bir alt bölgedir. 2028/29'da 16 LDA modellendi. İthalat kapasitesi Capacity Emergency Transfer Limit (CETL), LDA'nın ihtiyaç duyduğu ithalat Capacity Emergency Transfer Objective (CETO) ile ölçülür. Bir LDA, CETL/CETO oranı %115'in altındaysa ya da son üç BRA'da adder aldıysa ayrı gereksinim ve eğri alır. MAAC, EMAAC ve SWMAAC her durumda ayrı modellenir. Sınır bağlayıcıysa LDA içi fiyata Locational Price Adder eklenir.
+5. **Yerel kısıtlar fiyatı ayırır.** Locational Deliverability Area (LDA), acil durumda ithalatı sınırlı bir alt bölgedir. 2028/29'da 16 LDA modellendi (BRA raporu, s.4). İthalat kapasitesi Capacity Emergency Transfer Limit (CETL), LDA'nın ihtiyaç duyduğu ithalat Capacity Emergency Transfer Objective (CETO) ile ölçülür. Bir LDA, CETL/CETO oranı %115'in altındaysa ya da son üç BRA'da adder aldıysa ayrı gereksinim ve eğri alır. MAAC, EMAAC ve SWMAAC her durumda ayrı modellenir. Sınır bağlayıcıysa LDA içi fiyata Locational Price Adder eklenir.
 6. **Üç Incremental Auction fiyatı günceller.** Teslimat yılı için BRA ve üç incremental auction yapılır. Sıkışan takvimde bazıları iptal edildi. Yükün ödediği Final Zonal Capacity Price, üçüncü incremental auction'dan sonra kesinleşir.
 7. **Para akar.** Temizlenen kaynak her gün UCAP × RCP alır. Her load-serving entity (LSE) her gün Locational Reliability Charge öder, fatura haftalık kesilir. Taahhüdünü karşılayamayan satıcı Capacity Resource Deficiency Charge öder. Kıtlık anındaki performans cezası ayrı bir derstir.
 
@@ -419,7 +419,7 @@ Net, RPM \$325'ten kapanırsa: \$230/MW-day, **\$573 milyon/yıl**. RPM 2028/29 
 
 **Açığı yanlış hesaplamak.** 156,012.9 − 138,317.8 = 17,695.1 MW yazmak yanlıştır. Gereksinim FRR yükünü içerir, temizlenen miktar içermez. Doğrusu 6,831.3 MW. 2027/28'de de iki rakam dolaşır: PJM 6,517 MW, FERC 6,623 MW. Fark, gereksinimden düşülen 106.5 MW Price Responsive Demand'dir.
 
-**2029/30 eğrisine RPM arzını koymak.** 2026-10-26'lı çalışma kitabında `Reliability Requirement adjusted for FRR` satırı hâlâ 158,712.4 MW okur, yani FRR düşülmemiş görünür. 2028/29'da aynı satır 145,149.085 MW idi. FRR yükümlülüğü 10,932.904 MW düşülürse yaklaşık 147,779.5 MW çıkar. Bu rakam ilan edilmiş değildir. PJM eğriyi yaklaşık 2026-11-09'da güncelleyeceğini söylüyor. Yeniden ilan edene dek RPM'e özel arzı bu noktalarla üst üste koymayın.
+**2029/30 eğrisine RPM arzını koymak.** Çalışma kitabının 2026-10-26 etiketli kopyaları `Reliability Requirement adjusted for FRR` satırını 158,712.4 MW gösteriyordu, FRR düşülmemişti. 2026-11-04'te okunan 2026-10-27 tarihli dosya 147,779.5 MW gösterir. Bu, 158,712.4 eksi 10,932.904 MW FRR yükümlülüğüdür ve eğri noktaları da onunla kaydı ((a) noktası 149,491.7 MW). 2028/29'da aynı satır 145,149.085 MW idi. RPM'e özel arzı eski kopyayla değil, güncel dosyayla üst üste koyun. Dosyanın dipnotu, eğrinin BRA'dan 30 gün önce, yaklaşık 2026-11-09'da güncellenebileceğini hâlâ söylüyor.
 
 **\$325 ile \$337.83'ü fiyat artışı sanmak.** İkisi de aynı \$256.75 ICAP tavanıdır. Değişen, Reference Resource faktörüdür: 0.79'dan 0.76'ya. Fiyatın değil, ölçü biriminin değişimi gibi okuyun.
 :::

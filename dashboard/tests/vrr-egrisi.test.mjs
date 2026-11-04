@@ -335,7 +335,7 @@ test('it opens as a marked example, and every input has a unit and limits', () =
 
 test('it gives the C2 warning with its date, and the other US curve shapes', () => {
   const all = seen.notes.join(' ');
-  assert.match(all, /FRR uyarısı, 2026-11-01/);
+  assert.match(all, /FRR, 2026-11-04'te kontrol edildi.*10\/27\/26.*147\.779,5 MW/);
   assert.match(all, /147\.779,5 MW/);
   assert.match(all, /NYISO/);
   assert.match(all, /MISO ve ISO-NE/);

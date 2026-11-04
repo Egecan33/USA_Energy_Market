@@ -11,16 +11,16 @@ source_metadata_lang: tr
 sources:
   - title: "PJM Open Access Transmission Tariff, Attachment DD (Reliability Pricing Model)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "§5.10(a)(i) (yürürlük 2026-04-29, ER26-1556), §5.12(a) (ER26-1099), §6.3, §6.4 (2025-02-21, ER25-785), §6.6, §6.7, §6.8 (2025-03-24, ER25-1022), §16"
+    section: "§5.10(a)(i) (yürürlük 2026-04-29, ER26-1556), §5.12(a) (ER26-1099), §6.3, §6.4 (2025-02-21, ER25-785), §6.5(b), §6.6, §6.7, §6.8 (2025-03-24, ER25-1022), §16"
   - title: "PJM Manual 18: PJM Capacity Market, Rev. 63, yürürlük 2026-09-24"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
-    section: "§2.4.1, §2.4.2, §5.4.4, §5.7.2, §5.7.3, §5.8, §5.9.1, §5.9.2, §7.2.2, §7.3, §7.4, §7.5, §9.1.3, §9.2.1, §9.3.1"
+    section: "§2.4.1, §2.4.2, §5.2, §5.4.4, §5.7.2, §5.7.3, §5.8, §5.9.1, §5.9.2, §7.2.2, §7.3, §7.4, §7.5, §9.1.3, §9.2.1, §9.3.1"
   - title: "PJM Inside Lines: FERC Approves Capacity Auction Price Collar to Next Two Capacity Auctions"
     url: "https://insidelines.pjm.com/ferc-approves-capacity-auction-price-collar-to-next-two-capacity-auctions/"
     section: "195 FERC ¶ 61,076, 2026-04-28"
   - title: "PJM 2028/2029 Base Residual Auction Report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
-    section: "Tablo 2, Tablo 3, dipnot 1"
+    section: "s.4 modellenen LDA listesi, Tablo 2, Tablo 3, dipnot 1"
   - title: "PJM 2029/2030 BRA planning parameters (çalışma kitabı, 2026-10-26 revizyonu)"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Planning Parameters, Net CONE sayfaları"
@@ -109,10 +109,10 @@ The auction's unit is UCAP. Unforced Capacity is installed capacity (ICAP, Insta
 RPM was designed as an annual, locational market run three years ahead. The schedule later compressed: the 2028/29 BRA window ran from 2026-06-30 to 07-07.
 
 1. **Offers come in.** Existing generation must offer (must-offer). On 2025-02-20 FERC extended this requirement to intermittent resources, storage and hybrids, but not to demand response.
-2. **Market power is tested.** PJM runs the Three-Pivotal Supplier Test, also called the Market Structure Test (Att. DD §6.3). In 2028/29 the RTO as a whole failed it, so all existing generation was mitigated: each offer was cut to the lower of the seller's own offer and its Market Seller Offer Cap (MSOC). A seller that wants to offer above zero either gets a unit-specific MSOC approved or uses its class's default ACR. With neither, it offers \$0. Data are due 120 days before the offer period, and the market monitor (IMM) notifies the cap 90 days before. This cap does not apply to Demand Resource offers.
+2. **Market power is tested.** PJM runs the Three-Pivotal Supplier Test, also called the Market Structure Test (Att. DD §6.3). In 2028/29 the RTO as a whole failed it, so all existing generation was mitigated: each offer was cut to the lower of the seller's own offer and its Market Seller Offer Cap (MSOC). A seller that wants to offer above zero either gets a unit-specific MSOC approved or uses its class's default ACR. With neither, it offers \$0. Data are due 120 days before the offer period, and the market monitor (IMM) notifies the cap 90 days before (Att. DD §6.4(b), Manual 18 §5.4.4). This cap does not apply to Demand Resource or Energy Efficiency offers (Att. DD §6.5(b)).
 3. **The optimizer clears.** The goal, in the tariff's words, is to minimize the cost of meeting the reliability requirement. That holds whether the quantity lands above or below the target (Att. DD §5.12(a)). Clearing is uniform-price: every cleared MW receives the Resource Clearing Price (RCP) of its location. Summer and winter seasonal offers must match.
 4. **If supply cannot reach the curve, the price is read off the curve.** Manual 18 calls this "extending the supply curve vertically". A vertical line is drawn from where supply ends, and the price is where that line meets the VRR curve. If the curve is at the cap there, the price is the cap.
-5. **Local constraints split the price.** A Locational Deliverability Area (LDA) is a sub-region with limited import capability in an emergency. 16 LDAs were modeled in 2028/29. Import capability is measured by the Capacity Emergency Transfer Limit (CETL), and the import the LDA needs by the Capacity Emergency Transfer Objective (CETO). An LDA gets its own requirement and curve if its CETL/CETO ratio is below 115% or if it had an adder in any of the last three BRAs. MAAC, EMAAC and SWMAAC are always modeled separately. When the limit binds, a Locational Price Adder is added to the price inside the LDA.
+5. **Local constraints split the price.** A Locational Deliverability Area (LDA) is a sub-region with limited import capability in an emergency. 16 LDAs were modeled in 2028/29 (BRA report, p.4). Import capability is measured by the Capacity Emergency Transfer Limit (CETL), and the import the LDA needs by the Capacity Emergency Transfer Objective (CETO). An LDA gets its own requirement and curve if its CETL/CETO ratio is below 115% or if it had an adder in any of the last three BRAs. MAAC, EMAAC and SWMAAC are always modeled separately. When the limit binds, a Locational Price Adder is added to the price inside the LDA.
 6. **Three Incremental Auctions update the price.** A delivery year has a BRA and three incremental auctions. Some were cancelled in the compressed schedule. The Final Zonal Capacity Price that load pays is settled after the third incremental auction.
 7. **Money flows.** A cleared resource receives UCAP × RCP every day. Each load-serving entity (LSE) pays a Locational Reliability Charge every day, billed weekly. A seller that cannot meet its commitment pays a Capacity Resource Deficiency Charge. The performance penalty during scarcity is a separate lesson.
 
@@ -420,7 +420,7 @@ Three misreadings are common.
 
 **Getting the shortfall wrong.** Writing 156,012.9 − 138,317.8 = 17,695.1 MW is wrong. The requirement includes FRR load; the cleared quantity does not. The right figure is 6,831.3 MW. Two figures also circulate for 2027/28: PJM's 6,517 MW and FERC's 6,623 MW. The difference is the 106.5 MW of Price Responsive Demand subtracted from the requirement.
 
-**Stacking RPM supply against the 2029/30 curve.** In the workbook dated 2026-10-26, the `Reliability Requirement adjusted for FRR` row still reads 158,712.4 MW, so FRR appears not to be subtracted. In 2028/29 the same row was 145,149.085 MW. Subtracting the 10,932.904 MW FRR obligation gives about 147,779.5 MW. That figure is not posted. PJM says it will update the curve around 2026-11-09. Until it reposts, do not stack RPM-only supply against these points.
+**Stacking RPM supply against the 2029/30 curve.** Copies of the workbook labelled 2026-10-26 showed the `Reliability Requirement adjusted for FRR` row at 158,712.4 MW, with FRR not subtracted. The file dated 2026-10-27, read on 2026-11-04, shows 147,779.5 MW, which is 158,712.4 minus the 10,932.904 MW FRR obligation, and the curve points moved with it (point (a) 149,491.7 MW). In 2028/29 the same row was 145,149.085 MW. Stack RPM-only supply against the current file, not an older copy. Its footnote still says the curve may be updated around 2026-11-09, 30 days before the BRA.
 
 **Reading \$325 against \$337.83 as a price increase.** Both are the same \$256.75 ICAP cap. What changed is the Reference Resource factor, from 0.79 to 0.76. Read it as a change in the unit of measure, not in the price.
 :::

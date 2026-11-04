@@ -10,7 +10,7 @@ labs: []
 sources:
   - title: "MISO BPM-011 Resource Adequacy, r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
-    section: "§2.3, §2.4, §3.2.1, §5.1, §5.3.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
+    section: "§2.3, §2.4, §3.2.1, §4.2.1.6, §5.1, §5.3.1, §5.3.2, §5.3.2.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
   - title: "MISO, 2026 Planning Resource Auction Results, 2026-04-28"
     url: "https://cdn.misoenergy.org/2026%20Planning%20Resource%20Auction%20Results754649.pdf"
     section: "Key Highlights"
@@ -185,7 +185,7 @@ Adım 1 iki senaryoyu ayrı çözer ve $u_r$'yi seçer. Adım 2 seçilen eğrile
 
 ERZ fiyatı aynı mantıkla kurulur, ama subregion gölge fiyatları shift factor ile ağırlanır (4.11.b). Bir not: manual kendisini bilgilendirici sayar, Tariff ile çelişirse Tariff geçerlidir.
 
-Bir LRZ birden çok mevsimde kıtlığa veya yakın kıtlığa düşerse 4.12 ve 4.13 devreye girer. Amaç, yerel açığın yıl içinde birkaç kez tam CONE ödetmesini engellemektir. Geçmişte bu riskin somut örneği var: Zone 5, 2024/25 PRA'da spring ve fall'da açık verdi, yıllık fiyatı CONE'un %102'sine çıktı. IMM bunu verimsiz yüksek buluyor ve 1-in-100 kriterinin olduğu mevsimlerde kesinti riskinin çok düşük kaldığını söylüyor. LRZ düzeyinde eğri yoktur. IMM böyle bir eğri öneriyor, MISO değerlendiriyor.
+Bir LRZ birden çok mevsimde kıtlığa veya yakın kıtlığa düşerse 4.12 ve 4.13 devreye girer. Amaç, yerel açığın yıl içinde birkaç kez tam CONE ödetmesini engellemektir. Geçmişte bu riskin somut örneği var: Zone 5, 2024/25 PRA'da spring ve fall'da açık verdi, yıllık fiyatı CONE'un %102'sine çıktı. IMM bunu verimsiz yüksek buluyor ve 1-in-100 kriterinin olduğu mevsimlerde kesinti riskinin çok düşük kaldığını söylüyor. LRZ düzeyinde eğri yoktur. IMM böyle bir eğri öneriyor (2025 State of the Market Report, s.122). IMM'nin durum notuna göre MISO kaygıya katılıyor ve RBDC'nin ilk yılından sonra eğimli zone eğrilerini değerlendirmeyi planladı.
 
 ### Akreditasyon: MW'ın kendisi
 
@@ -205,11 +205,11 @@ $$SAC=ISAC\times Ratio_{UCAP/ISAC}$$
 | $Ratio_{UCAP/ISAC}$ | Mevsim bazında, sistem genelinde dönüşüm oranı | oran | App. Y §1.2.7 |
 | $SAC$ | Mevsimin akredite kapasitesi. ZRC'ye çevrilir | MW | App. Y §1.2.7 |
 
-Availability, GVTC ile sınırlanır. Generator Verification Test Capacity (GVTC), test edilmiş kapasitedir. Birim kesintideyse sıfır yazılır. Tier 2'de birim çevrimdışı ve başlama süresi 24 saatten uzunsa yine sıfır yazılır. Muaf kesintiler hesaptan çıkar.
+Availability, GVTC ile sınırlanır. Generator Verification Test Capacity (GVTC), test edilmiş kapasitedir. Birim kesintideyse sıfır yazılır. Tier 2'de birim çevrimdışıysa, kesintide değilse ve hazırlık süresi (başlama süresi artı başlama bildirim süresi) 24 saatten uzunsa yine sıfır yazılır (App. Y §1.2.3). Muaf kesintiler hesaptan çıkar.
 
-Diğer kaynaklar başka yol izler. Rüzgar ELCC çalışmasıyla akredite edilir. Mevcut güneş, kış dışı mevsimlerde hour ending 15, 16 ve 17'deki geçmiş üretimle ölçülür, ortalaması %68'dir. Yeni güneş sınıf ortalaması alır, genelde %50.
+Diğer kaynaklar başka yol izler. Rüzgar ELCC çalışmasıyla akredite edilir. Mevcut güneş, kış dışı mevsimlerde son üç planlama yılının hour ending 15, 16 ve 17 EST ortalama üretimiyle ölçülür (§4.2.1.6). IMM'ye göre bunun ortalaması %68'dir. Bir mevsimde 30 ardışık günden az sayaç verisi olan güneş kaynağı sınıf akreditasyonu alır: summer, fall ve spring'de %50, winter'da %5.
 
-Bu kural değişiyor. FERC 2024'te Direct Loss of Load (DLOL) yöntemini onayladı. 2028/29'da başlaması bekleniyor. Yöntem marjinal akreditasyondur. IMM'ye göre mevcut güneşin puanı aşağı yukarı yarıya iner. IMM'nin simülasyonuna göre 2-5 pm yerine 4-7 pm saatleri kullanılsaydı akreditasyon 2.6 GW düşecek, summer fiyatı %50 yükselecekti. IMM bu değişikliği 2027/28 PRA için öneriyor.
+Bu kural değişiyor. IMM'ye göre FERC 2024'te Direct Loss of Load (DLOL) yöntemini onayladı. 2028/29'da başlaması bekleniyor. BPM-011 r35 yöntemi henüz anlatmıyor. Yöntem marjinal akreditasyondur. IMM'ye göre mevcut güneşin puanı aşağı yukarı yarıya iner. IMM'nin simülasyonuna göre 2-5 pm yerine 4-7 pm saatleri kullanılsaydı akreditasyon 2.6 GW düşecek, summer fiyatı %50 yükselecekti. IMM bu değişikliği 2027/28 PRA için öneriyor.
 
 ### Yükün faturası
 
@@ -219,7 +219,7 @@ $$Bedel_{LSE,s}=ACP_{load}\times FinalPRMR_{LSE}\times days_s-ACP_{ZRC}\times ZR
 $$ZDC=(ACP_{load}-ACP_{ZRC})\times ZRC_{FRAP/OptOut}\times days_s$$
 :::
 
-İlk satır LSE'nin net konumudur: yükü için borç, cleared ZRC'si için alacak. $ACP_{load}$ yükün zone'unun, $ACP_{ZRC}$ ZRC'nin zone'unun fiyatıdır. Settlement günlüktür, kalemler günlük ekstrede görünür (§2.4, §5.5.8). FRAP veya Opt Out kullanan LSE, ZRC'si yükünden farklı zone'daysa aradaki farkı Zonal Deliverability Charge (ZDC) olarak öder (§5.3.2). Bunun için ZDC Hedge alabilir.
+İlk satır LSE'nin net konumudur: yükü için borç, cleared ZRC'si için alacak. $ACP_{load}$ yükün zone'unun, $ACP_{ZRC}$ ZRC'nin zone'unun fiyatıdır. Settlement günlüktür, kalemler günlük ekstrede görünür (§2.4, §5.5.8). FRAP veya Opt Out kullanan LSE, ZRC'si yükünden farklı zone'daysa aradaki farkı Zonal Deliverability Charge (ZDC) olarak öder (§5.3.1, §5.3.2.2). Bunun için ZDC Hedge alabilir.
 
 Fiyat ayrışınca MISO yükten, satıcılara ödediğinden fazla toplar. Fazlalık önce Historical Unit Consideration ve ZDC Hedge alacaklarına gider. Kalanı Zonal Deliverability Benefit olarak yüke döner (§5.4.1). Yani net ödeme, ACP çarpı MW'dan biraz düşüktür.
 
@@ -243,7 +243,7 @@ $$FinalPRMR_{LSE}=\sum_{LBA}(CPDf-FRP+FRS)\times(1+TL\%)\times(1+PRM_{RTO}+Adder
 
 CDC, LSE'nin müzayede açılmadan seçtiği bir kaçıştır. Geliri CDC ödemeyen LSE'lere pro rata dağıtılır. Zone kendi LCR'ını kaçırdıysa gelir yalnız o zone'daki LSE'lere gider. MISO CDC'yi sonuçlardan sonraki ilk iş günü uygular.
 
-Opt Out seçen LSE eğriden çıkar. Karşılığında yükümlülüğü PRM artı adder olarak sabitlenir. Adder ilk yıl belirlenir ve seçim o yıl ile sonraki iki PRA'yı kapsar. Eyaletin perakende düzenleyicisi (RERRA) onay verir. LSE her mevsim için ZRC gösterir. Bu yolu seçince başka katılım yolu kullanamaz, fazla ZRC'sini ise müzayedeye koyabilir. ZRC yetmezse açık CDC'ye girer.
+Opt Out seçen LSE eğriden çıkar. Karşılığında yükümlülüğü PRM artı adder olarak sabitlenir. Adder ilk yıl belirlenir ve seçim o yıl ile sonraki iki PRA'yı kapsar. Eyaletin perakende düzenleyicisi (RERRA) izin vermelidir. LSE'nin RERRA'larından biri bile hayır derse MISO seçimi reddeder (§5.3.2.2). LSE her mevsim için ZRC gösterir. Bu yolu seçince başka katılım yolu kullanamaz, fazla ZRC'sini ise müzayedeye koyabilir. ZRC yetmezse açık CDC'ye girer.
 
 Müzayedenin temizlediği MW şu sırayla paylaşılır (§5.6): önce Opt Out LSE'leri, sonra eyaletin kendi PRM'ini koyduğu LSE'ler, en son kalanlar tahmin paylarıyla. Yani eğrinin fazla temizlediği MW'ı üçüncü grup taşır.
 
@@ -407,7 +407,7 @@ Kamuya açık belgeler MISO'nun Resource Adequacy sayfasında (`misoenergy.org/p
 | Teklifler | RA sayfası | ZRC fiyat-miktar çiftleri, isimsiz, müzayededen bir ay sonra |
 | Satın alma ve fazla | IMM State of the Market | Tablo 14, Tablo 15: `Capacity Procured`, `Offered Not Cleared`, `LOLE Target`, `Excess Cleared` |
 
-**2027/28 takvimi (Appendix K).** 2026-12-15 adder ve ilk UCAP/ISAC oranı. 2027-01-15 ilk Opt Out planı. 2027-03-10 Opt Out onayı. 2027-03-19 son ön PRA verisi. 2027-03-26, 08:00 EPT pencere açılır. 2027-03-31, 18:00 EPT kapanır. 2027-04-28 sonuçlar. 2027-04-29 CDC uygulanır. 2027-05-28 teklif ayrıntıları.
+**2027/28 takvimi (Appendix K).** 2026-12-15 adder ve ilk UCAP/ISAC oranı. 2027-01-15 ilk Opt Out planı. 2027-02-17 RERRA'nın Opt Out planını reddetmesi için son gün. 2027-03-10 LSE Opt Out planını teyit eder. 2027-03-19 son ön PRA verisi. 2027-03-26, 08:00 EPT pencere açılır. 2027-03-31, 18:00 EPT kapanır. 2027-04-28 sonuçlar. 2027-04-29 CDC uygulanır. 2027-05-28 teklif ayrıntıları.
 
 Herkese açık olmayanlar: LSE bazında Final PRMR, Initial PRMR ve birim SAC'ı Module E Capacity Tool (MECT) içindedir, giriş ister. PRA kalemleri katılımcının ekstresinde görünür. CDC hacmi için kamuya açık bir kaynak bulunamadı. MISO'nun market report kataloğunda PRA raporu görülmedi, bilinen bir Python istemcisi de yok.
 :::

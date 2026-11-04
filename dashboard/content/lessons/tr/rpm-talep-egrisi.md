@@ -20,7 +20,7 @@ sources:
   - title: "PJM 2026 ELCC/Reserve Requirement Study, 2026-10-30"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
     section: "Denklem 1 ila 3, IRM Subprocess, CBOT"
-  - title: "PJM 2029/30 BRA Planning Parameters çalışma kitabı, revizyon 2026-10-26"
+  - title: "PJM 2029/30 BRA Planning Parameters çalışma kitabı, revizyon 2026-10-27"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Sayfalar Planning Parameters ve Net CONE"
   - title: "PJM 2029/30 RPM BRA Planning Period Parameters raporu, 2026-09-03"
@@ -72,10 +72,10 @@ quiz:
     choices: ["$68.75", "$140.00", "$175.00", "$0, çünkü Net CONE negatif"]
     answer: 2
     why: "İlk kol 1.15 × 700 − 0.75 × 1,000 = 55, ikinci kol 0.2 × 700 = 140. Büyük olan seçilir ve puana bölünür: 140 / 0.80 = 175. E&AS maliyeti aştığında eğrinin sıfıra inmesini bu ikinci kol engeller. $140 puana bölmeyi unutur, $68.75 ikinci kolu atlar."
-  - q: "2029/30 çalışma kitabının RTO satırı 158,712.4 MW gösteriyor, FRR yükümlülüğü 10,932.9 MW. RPM-only arz eğrisini yayımlanan noktalara karşı koyarsan ne hata yaparsın?"
-    choices: ["Hata yok, satırın adı adjusted for FRR", "Eğriyi yaklaşık 11,060 MW sağda okursun ve açığı olduğundan büyük görürsün", "Fiyatları yüzde 7 yüksek okursun", "Eğriyi yaklaşık 11,060 MW solda okursun ve fazla arz görürsün"]
+  - q: "2029/30 çalışma kitabında RTO Reliability Requirement 158,712.4 MW, FRR yükümlülüğü 10,932.9 MW. Yayımlanan RTO eğrisi hangi miktar üzerine kurulur?"
+    choices: ["158,712.4 MW, brüt gereksinim", "147,779.5 MW, FRR düşülmüş gereksinim", "169,645.3 MW, gereksinim artı FRR", "171,915.5 MW, zirve tahmini"]
     answer: 1
-    why: "Manual 18 FRR yükümlülüğünün düşülmesini ister, 2028/29 satırı düşülmüş, 2029/30 RTO satırı düşülmemiş görünüyor. Düşülürse (a) noktası 160,551.3'ten 149,491.7'ye iner, fark 11,059.6 MW. Yalnızca miktarlar kayar, fiyatlar aynı kalır. PJM satırı yeniden yayımlayabilir."
+    why: "Manual 18 FRR yükümlülüğünü düşer: 158,712.4 − 10,932.9 = 147,779.5. Yayımlanan (a) noktası, 149,491.7 MW, bu sayıdan çıkar. Brüt gereksinim üzerine kurulsaydı (a) 160,551.3 MW'ta, yaklaşık 11,060 MW sağda olurdu ve RPM-only arz eğrisi olduğundan daha açıkta görünürdü. Yalnızca miktarlar kayar, fiyatlar aynı kalır."
   - q: "2029/30 EMAAC satırında Point (b) fiyatı $181.91, miktarı 31,923.8 MW. Bu nokta nedir?"
     choices: ["Eğrinin kırılma noktası (P2, 1.015 RR)", "Taban ile ikinci eğimli çizginin kesiştiği nokta", "EMAAC'ın Reliability Requirement'ı", "Tavanın bittiği nokta"]
     answer: 1
@@ -93,7 +93,7 @@ Zincir yedi halkadır. Her halka bir sonrakinin girdisini üretir.
 3. **Gereksinim.** Zirve tahmini × FPR, **Reliability Requirement**'ı verir. Bu sayıyı kimse doğrudan ödemez. Eğrinin yerini belirler. **FRR** (Fixed Resource Requirement) seçen yük sağlayıcılar kapasitesini müzayede dışında karşıladığı için, RPM'de alınacak miktardan düşülürler.
 4. **Yerel gereksinim.** **LDA** (Locational Deliverability Area), iletim kısıtı olabilecek alt bölgedir. **CETO** (Capacity Emergency Transfer Objective) LDA'nın ithal etmesi gereken MW'dır. **CETL** (Capacity Emergency Transfer Limit) ithal edebileceği MW'dır. CETL < 1.15 × CETO ise veya LDA son üç BRA'dan birinde Locational Price Adder aldıysa, LDA kendi eğrisini alır. MAAC, EMAAC ve SWMAAC her zaman kendi eğrisini alır.
 5. **Maliyet çıpası.** **Reference Resource**, tek GE 7HA türbinli, çift yakıtlı bir **CT**'dir (combustion turbine, gaz türbini). **CONE** (Cost of New Entry) bu santralin levelized yıllık gelir ihtiyacıdır. **Net E&AS Revenue Offset** (Energy and Ancillary Services), santralin enerji ve yan hizmetlerden kazanacağı net gelirin simülasyonudur. **Net CONE** ikisinin farkıdır: kapasiteden gelmesi gereken para.
-6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altına kadar yüksek kalır. Düşüş gereksinimin hemen altında başlar ve iki eğimli çizgiyle gereksinimin üstünde sıfıra iner. Tarife eğriyi "a series of maximum prices" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
+6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altına kadar yüksek kalır. Düşüş gereksinimin hemen altında başlar ve iki eğimli çizgiyle gereksinimin üstünde sıfıra iner. OATT'nin tanımlar bölümü (Part I, §1) eğriyi "a series of maximum prices that can be cleared in a Base Residual Auction" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. Attachment DD §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
 7. **Collar.** 2026/27'den 2029/30'a kadar tarife eğriyi yatay bir tavan ve tabanla keser. Tavan ve taban ICAP cinsinden sabittir: \$256.75 ve \$138.25/MW-day. UCAP fiyatı, referans kaynağın puanına bölünerek çıkar. Tarife 2030/31'den itibaren collar içermez. O yılın BRA penceresi 2027-05-12'de açılıyor. Uzatma olup olmayacağı 2026-11-01 itibarıyla belli değil.
 
 Arz tarafı, teklif tavanları ve takas bir sonraki dersin, RPM müzayedesinin konusudur. Burada yalnızca eğriyi kuruyoruz.
@@ -216,13 +216,13 @@ Her piyasa aynı soruyu farklı çözer. PJM'in eğrisi idari bir şekildir, hes
 ## Örnek
 
 ::: ornek
-**Gerçek veri, 2029/30 RTO.** Girdiler PJM'in 2026-10-26 revizyonlu çalışma kitabındandır. Bu müzayede henüz yapılmadı, bu yüzden 7. adımdaki miktarlar temsilîdir. Hesap Python ile çalıştırıldı.
+**Gerçek veri, 2029/30 RTO.** Girdiler PJM'in 2026-10-27 tarihli revizyonlu çalışma kitabındandır (2026-11-04'te okundu). Bu müzayede henüz yapılmadı, bu yüzden 7. adımdaki miktarlar temsilîdir. Hesap Python ile çalıştırıldı.
 
 **Adım 1, IRM.** $ICAP_{portfolio}$ 203,004 MW, $L^{solved}$ 166,521 MW.
 (203,004 / 166,521 − 1) − 0.015 = 0.219089 − 0.015 = 0.204089. Yayımlanan: %20.4.
 
 **Adım 2, FPR ve gereksinim.** 1.204 × 0.7668 = 0.92323, yayımlanan 0.9232. Zirve tahmini 171,915.5 MW.
-171,915.5 × 0.9232 = **158,712.4 MW UCAP**. Yayımlanan değerle aynı. Yuvarlanmamış FPR ile 158,717.1 çıkardı, yani PJM yuvarlanmış FPR kullanır.
+171,915.5 × 0.9232 = **158,712.4 MW UCAP**. Yayımlanan değerle aynı. Yuvarlanmamış FPR ile 158,717.1 çıkardı, yani PJM yuvarlanmış FPR kullanır. 10,932.9 MW FRR yükümlülüğü düşülünce **147,779.5 MW UCAP** kalır, yayımlanan `Reliability Requirement adjusted for FRR` değeri budur. RTO eğrisi bu sayıya oturur.
 
 **Adım 3, CONE.** Her alan bir önceki yılın değeri çarpı endekstir.
 
@@ -244,27 +244,27 @@ Beşinin ortalaması **\$233,110.89/MW-yr ICAP**, yani 638.660/MW-day. Yayımlan
 **Adım 6, eğri noktaları.**
 
 - Kol 1: 1.15 × 638.660 − 0.75 × 376.874 = 734.459 − 282.656 = 451.803. Kol 2: 0.2 × 638.660 = 127.732. Kol 1 seçilir.
-- $P_1$ = 451.803 / 0.76 = **\$594.48**, $Q_1$ = 0.99 × 158,712.4 = **157,125.3 MW**.
-- $P_2$ = 0.5 × 594.478 = **\$297.24**, $Q_2$ = 1.015 × 158,712.4 = **161,093.1 MW**.
-- $P_3$ = 0, $Q_3$ = 1.06 × 158,712.4 = **168,235.1 MW**.
+- $P_1$ = 451.803 / 0.76 = **\$594.48**, $Q_1$ = 0.99 × 147,779.5 = **146,301.7 MW**.
+- $P_2$ = 0.5 × 594.478 = **\$297.24**, $Q_2$ = 1.015 × 147,779.5 = **149,996.2 MW**. Yayımlanan (b) noktası aynı.
+- $P_3$ = 0, $Q_3$ = 1.06 × 147,779.5 = **156,646.3 MW**. Yayımlanan (d) noktası aynı.
 - Tavan: 256.75 / 0.76 = **\$337.83**, taban: 138.25 / 0.76 = **\$181.91**.
-- Eğimler: (594.478 − 297.239) / 3,967.8 = 0.07491 ve 297.239 / 7,142.1 = 0.04162 \$/MW-day/MW.
-- $Q_a$ = 157,125.3 + (594.478 − 337.829) / 0.07491 = 157,125.3 + 3,426.0 = **160,551.3 MW**. Yayımlanan aynı.
-- $Q_c$ = 161,093.1 + (297.239 − 181.908) / 0.04162 = 161,093.1 + 2,771.2 = **163,864.3 MW**. Yayımlanan 163,864.2.
+- Eğimler: (594.478 − 297.239) / 3,694.5 = 0.08045 ve 297.239 / 6,650.1 = 0.04470 \$/MW-day/MW.
+- $Q_a$ = 146,301.7 + (594.478 − 337.829) / 0.08045 = 146,301.7 + 3,190.0 = **149,491.7 MW**. Yayımlanan (a) noktası aynı.
+- $Q_c$ = 149,996.2 + (297.239 − 181.908) / 0.04470 = 149,996.2 + 2,580.3 = **152,576.5 MW**. Yayımlanan (c) noktası aynı.
 
 **Adım 7, fiyat okuma (miktarlar temsilî).**
 
 | Miktar, MW UCAP | Q / RR | Ham eğri, \$ | Collar sonrası, \$ | Parça |
 |---:|---:|---:|---:|---|
-| 155,000 | 0.9766 | 594.48 | 337.83 | Tavan |
-| 158,712.4 | 1.0000 | 475.58 | 337.83 | Tavan, tam gereksinim |
-| 160,800 | 1.0132 | 319.19 | 319.19 | 1. eğim |
-| 162,500 | 1.0239 | 238.69 | 238.69 | 2. eğim |
-| 165,000 | 1.0396 | 134.64 | 181.91 | Taban |
+| 144,000 | 0.9744 | 594.48 | 337.83 | Tavan |
+| 147,779.5 | 1.0000 | 475.58 | 337.83 | Tavan, tam gereksinim |
+| 149,800 | 1.0137 | 313.02 | 313.02 | 1. eğim |
+| 151,000 | 1.0218 | 252.37 | 252.37 | 2. eğim |
+| 153,000 | 1.0353 | 162.98 | 181.91 | Taban |
 
-160,800 satırı: 594.478 − 0.07491 × 3,674.7 = 594.478 − 275.283 = 319.195. 162,500 satırı: 297.239 × 5,735.1 / 7,142.1 = 238.69. Birinci eğimde 100 MW ek miktar fiyatı \$7.49/MW-day düşürür.
+149,800 satırı: 594.478 − 297.239 × 3,498.3 / 3,694.5 = 594.478 − 281.454 = 313.024. 151,000 satırı: 297.239 × 5,646.3 / 6,650.1 = 252.37. Birinci eğimde 100 MW ek miktar fiyatı \$8.05/MW-day düşürür.
 
-**Adım 8, para.** Tüm gereksinim tavanda bir yıl: 158,712.4 × 337.83 × 365 = \$19.57 milyar. Tabanda \$10.54 milyar. Bu sayı FRR yükünü içerir. FRR çıkarılırsa, 147,779.5 MW ile tavanda \$18.22 milyar.
+**Adım 8, para.** FRR düşülmüş gereksinim tavanda bir yıl: 147,779.5 × 337.83 × 365 = \$18.22 milyar. Tabanda \$9.81 milyar. FRR yükünü de içeren brüt gereksinim tavanda \$19.57 milyar ederdi, ama FRR yükü müzayededen almaz.
 
 **Adım 9, referans CT başabaş mı?** ICAP MW başına günlük: tavan 256.75 + E&AS 376.87 = 633.62, CONE 638.66. Açık \$5.04/MW-day, yani \$1,838/MW-yr. Tabanda açık \$123.54/MW-day, \$45,091/MW-yr. Tavan, Net CONE'un çok az altındadır. PJM'in idari hesabına göre, tavanda bile CT yıllık maliyetini tam çıkaramaz.
 
@@ -277,15 +277,15 @@ Aynı kodla 2028/29 ve 2029/30'un yayımlanmış 35 eğrisi yeniden üretildi. E
 :::
 
 ::: dikkat
-**Fiyat, gereksinimde Net CONE değildir.** 2029/30 RTO'da ham eğri gereksinimde \$475.58 verir. Bu, Net CONE'un 1.38 katıdır. Ham eğri Net CONE'a ancak 160,463 MW'ta, yani gereksinimin %101.1'inde iner. Collar'lı eğride fiyat \$344.46'ya hiç ulaşmaz, çünkü tavan \$337.83'tür.
+**Fiyat, gereksinimde Net CONE değildir.** 2029/30 RTO'da ham eğri gereksinimde \$475.58 verir. Bu, Net CONE'un 1.38 katıdır. Ham eğri Net CONE'a ancak 149,409 MW'ta, yani gereksinimin %101.1'inde iner. Collar'lı eğride fiyat \$344.46'ya hiç ulaşmaz, çünkü tavan \$337.83'tür.
 
 **UCAP tavanının yükselmesi daha fazla para demek değildir.** \$325.00'tan \$337.83'e geçiş %3.9'luk bir politika artışı değildir. ICAP tavanı 2026/27'den 2029/30'a dört teslim yılında da \$256.75'tir: 0.78 ile \$329.17, 0.77 ile \$333.44, 0.79 ile \$325.00, 0.76 ile \$337.83. Referans CT'nin 1,000 MW ICAP için geliri iki yılda da \$93.7 milyondur. Puanı düşmeyen kaynak ise farkı kazanır.
 
 **Puan, sade gaz türbininin değildir.** $R_{ref}$ çift yakıtlı CT'nin 0.76 puanıdır. Sade Gas CT 0.59'dur. Çalışma kitabının Net CONE sayfası başlığı UCAP'a Pool-Wide Factor ile geçildiğini yazar, oysa rakamlar 0.76 ile bölünmüştür. 0.7668 ile bölersen \$341.40 bulursun, yayımlanan \$344.46'dır.
 
-**Tarife metni çift bölme yazar.** Hem OATT §5.10(a)(i) hem Manual 18 §3.4, nokta 2 için "0.5 kere nokta 1 fiyatı, referans puanına bölünür" der. Nokta 1 zaten bölünmüştür. Harfiyen okunursa 2029/30 $P_2$ = \$391.10 olurdu. PJM'in yayımladığı değer \$297.24'tür ve bütün eğriler tek bölmeyle üretilir. Aynı ifade 2030/31 metninde de durur. Hesabı yayımlanan eğriye göre yap, metindeki çelişkiyi bil.
+**Tarife metni çift bölme yazar.** OATT Attachment DD §5.10(a)(i) nokta 2'yi "[0.5 times the price calculated for point 1] divided by (the applicable ELCC Class Rating of the Reference Resource)" diye verir. Manual 18 §3.4 "The price is equal to 50% of point 1 divided by (the applicable ELCC Class Rating of the Reference Resource)" der. Nokta 1 zaten bölünmüştür. Harfiyen okunursa 2029/30 $P_2$ = \$391.10 olurdu. PJM'in yayımladığı değer \$297.24'tür ve bütün eğriler tek bölmeyle üretilir. Aynı ifade 2030/31 metninde de durur. Hesabı yayımlanan eğriye göre yap, metindeki çelişkiyi bil.
 
-**2029/30 RTO satırı FRR düşülmemiş görünüyor.** Çalışma kitabı FRR yükümlülüğünü 10,932.904 MW gösterir, ama `Reliability Requirement adjusted for FRR` yine 158,712.4'tür. 2028/29'da aynı satır 145,149.085'ti ve eğri ona otururdu. Düşülürse gereksinim 147,779.5 MW, (a) 149,491.7, (b) 149,996.2, (c) 152,576.5, (d) 156,646.3 olur. Bu rakamlar bizim hesabımızdır, yayımlanmış değildir. Fiyatlar değişmez, miktarlar yaklaşık 11,060 MW kayar. RPM-only arz eğrisini yayımlanan 2029/30 noktalarıyla karşılaştırma. PJM dosyayı yeniden yayımlayabilir.
+**2029/30 dosyasının eski kopyalarında RTO satırı FRR düşülmeden durur.** Bu dersin ilk okuduğu, 2026-10-26 etiketli kopya FRR yükümlülüğünü 10,932.904 MW gösteriyordu, ama `Reliability Requirement adjusted for FRR` yine 158,712.4 ve (a) 160,551.3 idi. 2026-11-04'te okunan 2026-10-27 tarihli dosya 147,779.5 MW, (a) 149,491.7, (b) 149,996.2, (c) 152,576.5, (d) 156,646.3 gösterir. 2028/29'da aynı satır 145,149.085'ti ve eğri ona otururdu. Fiyatlar değişmedi, miktarlar yaklaşık 11,060 MW kaydı. Dosyayı yeniden yayımlanmadan önce kaydettiysen tekrar indir.
 :::
 
 ## Laboratuvar
@@ -299,7 +299,7 @@ Referans puanını 0.76'dan aşağı çek, UCAP tavanı yükselirken eğrinin na
 ::: veri
 **Sistem:** PJM sitesi, teslim yılı klasörü `rpm-auction-info/2029-2030/`. Giriş gerekmez.
 
-**Dosya:** `2029-2030-planning-period-parameters-for-base-residual-auction.xlsx`. Bu ders 2026-10-26 revizyonunu okur. Bu revizyon nihai FRR yükümlülüklerini ekledi, Virginia'nın RGGI karbon programına dönüşü için DOM CONE ve VRR verilerini güncelledi.
+**Dosya:** `2029-2030-planning-period-parameters-for-base-residual-auction.xlsx`. Bu ders 2026-11-04'te indirilen 2026-10-27 tarihli revizyonu okur. Değişiklik notuna göre bu revizyon nihai FRR yükümlülüklerini ekledi, Virginia'nın RGGI karbon programına dönüşü için DOM CONE ve VRR verilerini güncelledi.
 
 | Sonuç | Sayfa | Alan |
 |---|---|---|
@@ -316,5 +316,5 @@ Referans puanını 0.76'dan aşağı çek, UCAP tavanı yükselirken eğrinin na
 
 **Yerel darboğaz.** 2029/30'da CETL/CETO oranı ComEd için 0.718 (500 / 696), DOM için 0.707 (5,717 / 8,087). PJM WEST 1.050 ile ilk kez modellendi. LDA gereksinimi özdeşliği ComEd'de: 22,663 = 21,967 + 696.
 
-**Takip et.** Çalışma kitabının dipnotu, eğri noktalarının ER26-3515'teki IRAS (Interim Resource Adequacy Service) kabulüne bağlı olduğunu ve güncel eğrilerin BRA'dan 30 gün önce yayımlanacağını söyler, yani yaklaşık 2026-11-09. FERC 2026-10-09'da IRAS'ı ve New Large Load'un VRR eğrisinden çıkarılmasını reddetti (197 FERC ¶ 61,019). Dipnot 2026-10-26 revizyonunda yine de duruyor. BRA'dan önce son dosyayı yeniden indir.
+**Takip et.** Çalışma kitabının dipnotu, eğri noktalarının ER26-3515'teki IRAS (Interim Resource Adequacy Service) kabulüne bağlı olduğunu ve güncel eğrilerin BRA'dan 30 gün önce yayımlanacağını söyler, yani yaklaşık 2026-11-09. FERC 2026-10-09'da IRAS'ı ve New Large Load'un VRR eğrisinden çıkarılmasını reddetti (197 FERC ¶ 61,019). Dipnot 2026-11-04'te okunan 2026-10-27 revizyonunda yine de duruyor. BRA'dan önce son dosyayı yeniden indir.
 :::

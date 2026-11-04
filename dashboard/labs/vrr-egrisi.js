@@ -149,8 +149,8 @@
   }
 
   const PRESETS = [
-    { label: '2029/30 RTO, ilan edilen', values: { ...DEFAULTS } },
-    { label: '2029/30, FRR düşülmüş', values: { ...DEFAULTS, rr: 147779.5, supply: 147779.5 } },
+    { label: '2029/30 RTO, düzeltmesiz satır', values: { ...DEFAULTS } },
+    { label: '2029/30, FRR düşülmüş (ilan edilen)', values: { ...DEFAULTS, rr: 147779.5, supply: 147779.5 } },
     {
       // Posted UCAP CONE 776.14 and E&AS 450.448, times 0.79 and 365, rounded to the dollar.
       label: '2028/29 gerçek sonuç',
@@ -185,8 +185,8 @@
         "c7": "The ELCC class rating must be between 0.05 and 1.",
         "c8": "The reliability requirement must be between 1 and 500,000 MW.",
         "c9": "Supply must be between 0 and 600,000 MW.",
-        "c10": "2029/30 RTO, as published",
-        "c11": "2029/30, FRR deducted",
+        "c10": "2029/30 RTO, unadjusted row",
+        "c11": "2029/30, FRR deducted (as posted)",
         "c12": "2028/29 actual result",
         "c13": "Abundant supply, at the floor",
         "c14": "No collar, 2030/31 shape",
@@ -240,7 +240,7 @@
         "c62": "Uncollared curve",
         "c63": "VRR curve, $/MW-day UCAP. The vertical line shows supply.",
         "c64": "Attachment DD §5.10 point (2) can be read as dividing Point 2's price by the ELCC rating twice: {p0}. PJM's published curves divide once; this model uses {p1}.",
-        "c65": "FRR caution, as of 2026-11-01: the 158,712.4 MW in the 2029/30 RTO row appears to include FRR obligations. Deducting them gives a 147,779.5 MW requirement and shifts the curve roughly 11,060 MW left without changing prices. PJM may republish it. Do not compare RPM-only supply with the published 2029/30 points. An updated curve is expected 30 days before the BRA and depends on the IRAS decision (ER26-3515).",
+        "c65": "FRR, checked 2026-11-04: PJM's 2029/30 parameters file (revision of 10/27/26, \"Added final FRR obligations\") keeps 158,712.4 MW as the unadjusted Reliability Requirement and posts 147,779.5 MW (less 10,932.9 MW FRR obligation) as the requirement adjusted for FRR. The default here is the unadjusted row, which reproduces the worked example; the FRR-deducted preset matches the posted curve, about 11,060 MW to the left at the same prices. Compare RPM-only supply only with the FRR-deducted points. An updated curve is expected 30 days before the BRA and depends on the IRAS decision (ER26-3515).",
         "c66": "Supply is a vertical line here: offer prices, LDA constraints and additional supply after collar removal are not modeled. Manual 18 also extends supply vertically when it misses the curve and reads the price from the VRR curve.",
         "c67": "Design: VRR pays a declining price even for quantity beyond the target. It is an administratively drawn piecewise linear curve rather than a vertical target. NYISO uses one line through Net CONE and the zero point; MISO and ISO-NE scale a convex marginal reliability curve."
       },
@@ -255,8 +255,8 @@
         "c7": "ELCC sınıf puanı 0,05 ile 1 arasında olmalı.",
         "c8": "Güvenilirlik gereksinimi 1 ile 500.000 MW arasında olmalı.",
         "c9": "Arz 0 ile 600.000 MW arasında olmalı.",
-        "c10": "2029/30 RTO, ilan edilen",
-        "c11": "2029/30, FRR düşülmüş",
+        "c10": "2029/30 RTO, düzeltmesiz satır",
+        "c11": "2029/30, FRR düşülmüş (ilan edilen)",
         "c12": "2028/29 gerçek sonuç",
         "c13": "Bol arz, tabanda",
         "c14": "Collar yok, 2030/31 şekli",
@@ -310,7 +310,7 @@
         "c62": "Collar'sız çizgi",
         "c63": "VRR eğrisi, $/MW-day UCAP. Dikey çizgi arzı gösterir.",
         "c64": "Attachment DD §5.10 nokta (2) metni Point 2 fiyatını ikinci kez ELCC puanına böler gibi okunuyor: {p0}. PJM'in ilan ettiği eğriler tek böler, burada da {p1} kullanıldı.",
-        "c65": "FRR uyarısı, 2026-11-01 itibarıyla: 2029/30 RTO satırındaki 158.712,4 MW, FRR yükümlülüğü düşülmemiş görünüyor. Düşülürse gereksinim 147.779,5 MW olur ve eğri yaklaşık 11.060 MW sola kayar, fiyatlar değişmez. PJM yeniden ilan edebilir. RPM'e özgü bir arzı ilan edilen 2029/30 noktalarıyla kıyaslama. Güncel eğri BRA'dan 30 gün önce bekleniyor ve IRAS kararına (ER26-3515) bağlı.",
+        "c65": "FRR, 2026-11-04'te kontrol edildi: PJM'in 2029/30 parametre dosyası (10/27/26 revizyonu, \"Added final FRR obligations\") 158.712,4 MW'ı düzeltmesiz güvenilirlik gereksinimi olarak tutuyor ve FRR'ye göre düzeltilmiş gereksinimi 147.779,5 MW (10.932,9 MW FRR yükümlülüğü düşülmüş) olarak ilan ediyor. Buradaki varsayılan düzeltmesiz satırdır ve çalışılmış örneği yeniden üretir; FRR düşülmüş hazır ayar ilan edilen eğriyle eşleşir, aynı fiyatlarda yaklaşık 11.060 MW soldadır. RPM'e özgü arzı yalnızca FRR düşülmüş noktalarla kıyasla. Güncel eğri BRA'dan 30 gün önce bekleniyor ve IRAS kararına (ER26-3515) bağlı.",
         "c66": "Arz dikey bir çizgi olarak alındı: teklif fiyatları, LDA kısıtları ve collar kalkınca devreye girecek ek arz modelde yok. Manual 18 de arz eğriyi ıskaladığında arzı dikey uzatır ve fiyatı VRR eğrisinden okur.",
         "c67": "Tasarım: VRR hedefin ötesindeki miktara da düşen bir fiyat öder, bu yüzden dikey bir hedef çizgisi değil, yönetimsel olarak çizilmiş parça parça doğrusal bir eğridir. NYISO Net CONE ile sıfır noktasından geçen tek doğru kullanır, MISO ve ISO-NE dış bükey bir marjinal güvenilirlik eğrisini ölçekler."
       }

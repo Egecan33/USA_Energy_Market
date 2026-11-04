@@ -21,7 +21,7 @@ sources:
   - title: "PJM 2026 ELCC/Reserve Requirement Study, 2026-10-30"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
     section: "Denklem 1 ila 3, IRM Subprocess, CBOT"
-  - title: "PJM 2029/30 BRA Planning Parameters çalışma kitabı, revizyon 2026-10-26"
+  - title: "PJM 2029/30 BRA Planning Parameters çalışma kitabı, revizyon 2026-10-27"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Sayfalar Planning Parameters ve Net CONE"
   - title: "PJM 2029/30 RPM BRA Planning Period Parameters raporu, 2026-09-03"
@@ -73,10 +73,10 @@ quiz:
     choices: ["68.75 dollars", "140.00 dollars", "175.00 dollars", "0 dollars, because Net CONE is negative"]
     answer: 2
     why: "The first branch is 1.15 × 700 − 0.75 × 1,000 = 55, the second 0.2 × 700 = 140. Take the larger and divide by the rating: 140 / 0.80 = 175. This second branch keeps the curve from falling to zero when E&AS exceeds cost. The 140 dollar answer forgets to divide by the rating, and the 68.75 dollar answer skips the second branch."
-  - q: "The RTO row of the 2029/30 workbook shows 158,712.4 MW, and the FRR obligation is 10,932.9 MW. What mistake do you make if you set an RPM-only supply curve against the published points?"
-    choices: ["None, the row is called adjusted for FRR", "You read the curve about 11,060 MW to the right and see a bigger shortfall than there is", "You read prices 7% too high", "You read the curve about 11,060 MW to the left and see excess supply"]
+  - q: "In the 2029/30 workbook, the RTO Reliability Requirement is 158,712.4 MW and the FRR obligation is 10,932.9 MW. Which quantity is the published RTO curve built on?"
+    choices: ["158,712.4 MW, the gross requirement", "147,779.5 MW, the requirement after subtracting FRR", "169,645.3 MW, the requirement plus FRR", "171,915.5 MW, the peak forecast"]
     answer: 1
-    why: "Manual 18 requires the FRR obligation to be subtracted. The 2028/29 row has it subtracted; the 2029/30 RTO row appears not to. With the subtraction, point (a) moves from 160,551.3 to 149,491.7, a difference of 11,059.6 MW. Only the quantities shift; the prices stay the same. PJM may repost the row."
+    why: "Manual 18 subtracts the FRR obligation: 158,712.4 − 10,932.9 = 147,779.5. The published point (a), 149,491.7 MW, follows from that number. Built on the gross requirement, (a) would sit at 160,551.3 MW, about 11,060 MW to the right, and an RPM-only supply curve would seem further short than it is. Only quantities move; prices stay the same."
   - q: "In the 2029/30 EMAAC row, the Point (b) price is 181.91 dollars and the quantity is 31,923.8 MW. What is this point?"
     choices: ["The kink in the curve (P2, 1.015 RR)", "Where the floor meets the second sloped line", "EMAAC's Reliability Requirement", "Where the cap ends"]
     answer: 1
@@ -94,7 +94,7 @@ The chain has seven links. Each link produces the input to the next.
 3. **Requirement.** Forecast peak × FPR gives the **Reliability Requirement**. Nobody pays this number directly; it sets where the curve sits. Load-serving entities that choose **FRR** (Fixed Resource Requirement) meet their capacity outside the auction, so they are subtracted from what RPM procures.
 4. **Local requirement.** An **LDA** (Locational Deliverability Area) is a sub-region that transmission limits may cut off. **CETO** (Capacity Emergency Transfer Objective) is the MW the LDA needs to import. **CETL** (Capacity Emergency Transfer Limit) is the MW it can import. An LDA gets its own curve if CETL < 1.15 × CETO, or if it received a Locational Price Adder in one of the last three BRAs. MAAC, EMAAC and SWMAAC always get their own curve.
 5. **Cost anchor.** The **Reference Resource** is a dual-fuel **CT** (combustion turbine) with a single GE 7HA turbine. **CONE** (Cost of New Entry) is that plant's levelized annual revenue requirement. The **Net E&AS Revenue Offset** (Energy and Ancillary Services) is a simulation of the net revenue the plant would earn from energy and ancillary services. **Net CONE** is the difference between the two: the money that has to come from capacity.
-6. **The curve.** The tariff defines three points. Price stays high until just below the requirement. The decline starts just short of it and reaches zero above it along two sloped lines. The tariff defines the curve as "a series of maximum prices": the highest price that can be paid for each quantity. §5.10(a) states plainly that the cleared quantity may exceed the requirement.
+6. **The curve.** The tariff defines three points. Price stays high until just below the requirement. The decline starts just short of it and reaches zero above it along two sloped lines. The OATT's definitions section (Part I, §1) defines the curve as "a series of maximum prices that can be cleared in a Base Residual Auction": the highest price that can be paid for each quantity. Attachment DD §5.10(a) states plainly that the cleared quantity may exceed the requirement.
 7. **The collar.** From 2026/27 through 2029/30 the tariff cuts the curve with a flat cap and floor. Both are fixed in ICAP terms: \$256.75 and \$138.25/MW-day. The UCAP price comes from dividing by the reference resource's rating. From 2030/31 on, the tariff has no collar. That year's BRA window opens on 2027-05-12. As of 2026-11-01, it is not known whether the collar will be extended.
 
 Supply, offer caps and clearing are the subject of the next lesson, "RPM auctions: offer caps, clearing and the load bill". Here we only build the curve.
@@ -217,13 +217,13 @@ Each market answers the same question differently. PJM's curve is an administere
 ## Example
 
 ::: ornek
-**Real data, 2029/30 RTO.** The inputs come from PJM's workbook, revision of 2026-10-26. This auction has not run yet, so the quantities in step 7 are illustrative. The calculation was run in Python.
+**Real data, 2029/30 RTO.** The inputs come from PJM's workbook, the revision dated 2026-10-27 (read 2026-11-04). This auction has not run yet, so the quantities in step 7 are illustrative. The calculation was run in Python.
 
 **Step 1, IRM.** $ICAP_{portfolio}$ is 203,004 MW and $L^{solved}$ is 166,521 MW.
 (203,004 / 166,521 − 1) − 0.015 = 0.219089 − 0.015 = 0.204089. Published: 20.4%.
 
 **Step 2, FPR and the requirement.** 1.204 × 0.7668 = 0.92323, published 0.9232. The peak forecast is 171,915.5 MW.
-171,915.5 × 0.9232 = **158,712.4 MW UCAP**. This matches the published value. With the unrounded FPR it would be 158,717.1, so PJM uses the rounded FPR.
+171,915.5 × 0.9232 = **158,712.4 MW UCAP**. This matches the published value. With the unrounded FPR it would be 158,717.1, so PJM uses the rounded FPR. Subtract the FRR obligation of 10,932.9 MW and you get **147,779.5 MW UCAP**, the published `Reliability Requirement adjusted for FRR`. The RTO curve sits on this number.
 
 **Step 3, CONE.** Each area is the previous year's value times the index.
 
@@ -245,27 +245,27 @@ The average of the five is **\$233,110.89/MW-yr ICAP**, or 638.660/MW-day. Publi
 **Step 6, the curve points.**
 
 - Branch 1: 1.15 × 638.660 − 0.75 × 376.874 = 734.459 − 282.656 = 451.803. Branch 2: 0.2 × 638.660 = 127.732. Branch 1 wins.
-- $P_1$ = 451.803 / 0.76 = **\$594.48**, $Q_1$ = 0.99 × 158,712.4 = **157,125.3 MW**.
-- $P_2$ = 0.5 × 594.478 = **\$297.24**, $Q_2$ = 1.015 × 158,712.4 = **161,093.1 MW**.
-- $P_3$ = 0, $Q_3$ = 1.06 × 158,712.4 = **168,235.1 MW**.
+- $P_1$ = 451.803 / 0.76 = **\$594.48**, $Q_1$ = 0.99 × 147,779.5 = **146,301.7 MW**.
+- $P_2$ = 0.5 × 594.478 = **\$297.24**, $Q_2$ = 1.015 × 147,779.5 = **149,996.2 MW**. Published point (b): the same.
+- $P_3$ = 0, $Q_3$ = 1.06 × 147,779.5 = **156,646.3 MW**. Published point (d): the same.
 - Cap: 256.75 / 0.76 = **\$337.83**; floor: 138.25 / 0.76 = **\$181.91**.
-- Slopes: (594.478 − 297.239) / 3,967.8 = 0.07491 and 297.239 / 7,142.1 = 0.04162 \$/MW-day/MW.
-- $Q_a$ = 157,125.3 + (594.478 − 337.829) / 0.07491 = 157,125.3 + 3,426.0 = **160,551.3 MW**. The published value is the same.
-- $Q_c$ = 161,093.1 + (297.239 − 181.908) / 0.04162 = 161,093.1 + 2,771.2 = **163,864.3 MW**. Published: 163,864.2.
+- Slopes: (594.478 − 297.239) / 3,694.5 = 0.08045 and 297.239 / 6,650.1 = 0.04470 \$/MW-day/MW.
+- $Q_a$ = 146,301.7 + (594.478 − 337.829) / 0.08045 = 146,301.7 + 3,190.0 = **149,491.7 MW**. The published point (a) is the same.
+- $Q_c$ = 149,996.2 + (297.239 − 181.908) / 0.04470 = 149,996.2 + 2,580.3 = **152,576.5 MW**. The published point (c) is the same.
 
 **Step 7, reading prices (illustrative quantities).**
 
 | Quantity, MW UCAP | Q / RR | Raw curve, \$ | After the collar, \$ | Segment |
 |---:|---:|---:|---:|---|
-| 155,000 | 0.9766 | 594.48 | 337.83 | Cap |
-| 158,712.4 | 1.0000 | 475.58 | 337.83 | Cap, exactly at the requirement |
-| 160,800 | 1.0132 | 319.19 | 319.19 | Slope 1 |
-| 162,500 | 1.0239 | 238.69 | 238.69 | Slope 2 |
-| 165,000 | 1.0396 | 134.64 | 181.91 | Floor |
+| 144,000 | 0.9744 | 594.48 | 337.83 | Cap |
+| 147,779.5 | 1.0000 | 475.58 | 337.83 | Cap, exactly at the requirement |
+| 149,800 | 1.0137 | 313.02 | 313.02 | Slope 1 |
+| 151,000 | 1.0218 | 252.37 | 252.37 | Slope 2 |
+| 153,000 | 1.0353 | 162.98 | 181.91 | Floor |
 
-The 160,800 row: 594.478 − 0.07491 × 3,674.7 = 594.478 − 275.283 = 319.195. The 162,500 row: 297.239 × 5,735.1 / 7,142.1 = 238.69. On the first slope, each extra 100 MW lowers the price by \$7.49/MW-day.
+The 149,800 row: 594.478 − 297.239 × 3,498.3 / 3,694.5 = 594.478 − 281.454 = 313.024. The 151,000 row: 297.239 × 5,646.3 / 6,650.1 = 252.37. On the first slope, each extra 100 MW lowers the price by \$8.05/MW-day.
 
-**Step 8, money.** The whole requirement at the cap for a year: 158,712.4 × 337.83 × 365 = \$19.57 billion. At the floor, \$10.54 billion. This figure includes FRR load. Take FRR out, and 147,779.5 MW at the cap comes to \$18.22 billion.
+**Step 8, money.** The FRR-adjusted requirement at the cap for a year: 147,779.5 × 337.83 × 365 = \$18.22 billion. At the floor, \$9.81 billion. The gross requirement, which includes FRR load, would come to \$19.57 billion at the cap, but FRR load does not buy in the auction.
 
 **Step 9, does the reference CT break even?** Per ICAP MW per day: cap 256.75 + E&AS 376.87 = 633.62, against CONE of 638.66. The gap is \$5.04/MW-day, or \$1,838/MW-yr. At the floor the gap is \$123.54/MW-day, or \$45,091/MW-yr. The cap sits just below Net CONE. By PJM's administrative numbers, the CT does not fully recover its annual cost even at the cap.
 
@@ -278,15 +278,15 @@ The same code reproduced all 35 published curves for 2028/29 and 2029/30. The la
 :::
 
 ::: dikkat
-**The price at the requirement is not Net CONE.** In the 2029/30 RTO, the raw curve gives \$475.58 at the requirement, 1.38 times Net CONE. The raw curve does not come down to Net CONE until 160,463 MW, or 101.1% of the requirement. On the collared curve the price never reaches \$344.46, because the cap is \$337.83.
+**The price at the requirement is not Net CONE.** In the 2029/30 RTO, the raw curve gives \$475.58 at the requirement, 1.38 times Net CONE. The raw curve does not come down to Net CONE until 149,409 MW, or 101.1% of the requirement. On the collared curve the price never reaches \$344.46, because the cap is \$337.83.
 
 **A higher UCAP cap does not mean more money.** The move from \$325.00 to \$337.83 is not a 3.9% policy increase. The ICAP cap has been \$256.75 in all four delivery years from 2026/27 to 2029/30: \$329.17 at 0.78, \$333.44 at 0.77, \$325.00 at 0.79, \$337.83 at 0.76. A reference CT with 1,000 MW ICAP earns \$93.7 million in both years. A resource whose rating did not fall keeps the difference.
 
 **The rating is not a plain gas turbine's.** $R_{ref}$ is the dual-fuel CT's 0.76 rating. A plain Gas CT is 0.59. The heading of the workbook's Net CONE sheet says the conversion to UCAP uses the Pool-Wide Factor, yet the figures are divided by 0.76. Divide by 0.7668 and you get \$341.40; the published value is \$344.46.
 
-**The tariff text divides twice.** Both OATT §5.10(a)(i) and Manual 18 §3.4 say point 2 is "0.5 times the point 1 price, divided by the reference rating". Point 1 has already been divided. Read literally, the 2029/30 $P_2$ would be \$391.10. PJM's published value is \$297.24, and every curve is produced with a single division. The same wording remains in the 2030/31 text. Calculate against the published curve, and know that the text contradicts it.
+**The tariff text divides twice.** OATT Attachment DD §5.10(a)(i) gives point 2 as "[0.5 times the price calculated for point 1] divided by (the applicable ELCC Class Rating of the Reference Resource)". Manual 18 §3.4 says "The price is equal to 50% of point 1 divided by (the applicable ELCC Class Rating of the Reference Resource)". Point 1 has already been divided. Read literally, the 2029/30 $P_2$ would be \$391.10. PJM's published value is \$297.24, and every curve is produced with a single division. The same wording remains in the 2030/31 text. Calculate against the published curve, and know that the text contradicts it.
 
-**The 2029/30 RTO row appears not to be FRR-adjusted.** The workbook shows an FRR obligation of 10,932.904 MW, yet `Reliability Requirement adjusted for FRR` still reads 158,712.4. In 2028/29 the same row was 145,149.085, and the curve sat on it. With the subtraction, the requirement would be 147,779.5 MW, with (a) at 149,491.7, (b) 149,996.2, (c) 152,576.5 and (d) 156,646.3. These figures are our calculation, not published values. Prices do not change; quantities shift by about 11,060 MW. Do not compare an RPM-only supply curve with the published 2029/30 points. PJM may repost the file.
+**Old copies of the 2029/30 file show the RTO row without the FRR subtraction.** The copy this lesson first read, labelled 2026-10-26, showed an FRR obligation of 10,932.904 MW while `Reliability Requirement adjusted for FRR` still read 158,712.4, with (a) at 160,551.3. The file dated 2026-10-27, read on 2026-11-04, shows 147,779.5 MW, with (a) at 149,491.7, (b) 149,996.2, (c) 152,576.5 and (d) 156,646.3. In 2028/29 the same row was 145,149.085, and the curve sat on it. Prices did not change; quantities moved by about 11,060 MW. If you saved the file before the repost, download it again.
 :::
 
 ## Lab
@@ -300,7 +300,7 @@ Pull the reference rating down from 0.76 and watch how the curve changes as the 
 ::: veri
 **System:** PJM's website, delivery-year folder `rpm-auction-info/2029-2030/`. No login needed.
 
-**File:** `2029-2030-planning-period-parameters-for-base-residual-auction.xlsx`. This lesson reads the 2026-10-26 revision. That revision added the final FRR obligations and updated the DOM CONE and VRR data for Virginia's return to the RGGI carbon program.
+**File:** `2029-2030-planning-period-parameters-for-base-residual-auction.xlsx`. This lesson reads the revision dated 2026-10-27, downloaded 2026-11-04. Its change note says it added the final FRR obligations and updated the DOM CONE and VRR data for Virginia's return to the RGGI carbon program.
 
 | Result | Sheet | Field |
 |---|---|---|
@@ -317,5 +317,5 @@ Pull the reference rating down from 0.76 and watch how the curve changes as the 
 
 **Local bottleneck.** In 2029/30 the CETL/CETO ratio is 0.718 for ComEd (500 / 696) and 0.707 for DOM (5,717 / 8,087). PJM WEST is modeled for the first time, at 1.050. The LDA requirement identity in ComEd: 22,663 = 21,967 + 696.
 
-**Watch this.** A footnote in the workbook says the curve points depend on FERC accepting IRAS (Interim Resource Adequacy Service) in ER26-3515, and that updated curves will be posted 30 days before the BRA, around 2026-11-09. On 2026-10-09 FERC rejected IRAS and the removal of New Large Load from the VRR curve (197 FERC ¶ 61,019). The footnote is still there in the 2026-10-26 revision. Download the final file again before the BRA.
+**Watch this.** A footnote in the workbook says the curve points depend on FERC accepting IRAS (Interim Resource Adequacy Service) in ER26-3515, and that updated curves will be posted 30 days before the BRA, around 2026-11-09. On 2026-10-09 FERC rejected IRAS and the removal of New Large Load from the VRR curve (197 FERC ¶ 61,019). The footnote is still there in the 2026-10-27 revision, read on 2026-11-04. Download the final file again before the BRA.
 :::
