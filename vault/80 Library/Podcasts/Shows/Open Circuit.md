@@ -52,7 +52,7 @@ Pro-deployment panel of clean energy insiders, including former [[Federal Loan G
 - Catalogued episodes: 91
 - Episode notes: 66
 - Transcripts: 66
-- Mined episodes: 4
+- Mined episodes: 5
 
 ## Episodes
 

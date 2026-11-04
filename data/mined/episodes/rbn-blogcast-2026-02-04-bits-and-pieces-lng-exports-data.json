@@ -1,0 +1,73 @@
+{
+  "episode_id": "rbn-blogcast-2026-02-04-bits-and-pieces-lng-exports-data",
+  "one_liner": "RBN's GasCon 2026 advertorial frames record North American gas output as the base for LNG and data-center demand that may need 25% more gas by 2030.",
+  "summary": "This is a narrated RBN blog of February 4, 2026, credited to Jason Lindquist. The blog says openly that it is an advertorial for RBN's own GasCon 2026 conference (February 25, 2026, Houston), so its framing comes from an interested party; the closing segment is song trivia and is not extracted. It opens with supply data from RBN's Nat Gas Billboard: Lower 48 output reached 110.1 Bcf/d on January 9, 2026, near the record 112.6 Bcf/d of November 30, 2025, fell to 86.6 Bcf/d on January 25 because of freeze-offs during Winter Storm Fern, and rebounded to 104 Bcf/d by January 30. RBN compares this with a 2007 average of 52.8 Bcf/d, calling it about double. Western Canada set a record of 20.45 Bcf/d on January 25, just above the 20.42 Bcf/d of December 4, 2025, after falling to about 13 Bcf/d in the early 2010s from about 16 Bcf/d in 2007. The blog then lays out the conference agenda as an argument: LNG exports from new US, Canadian and Mexican terminals are the most transformative demand force of the past decade and will ramp quickly; AI-driven power demand will be served directly or indirectly by incremental gas-fired generation; and both depend on low-cost supply, with RBN saying the market may need as much as 25% more gas by 2030 than today. The Permian (associated gas) and Haynesville are expected to lead, but other basins will be needed. Midstream build-out, centered on the Gulf Coast, faces infrastructure, permitting and power-delivery constraints. A closing fireside chat is billed to cover Trump administration policy changes and the risk of LNG export overbuild. Speaker names in the machine transcript are often misheard; the extraction keeps them in quotes only.",
+  "why_it_matters": "It records dated early-2026 production peaks and the Winter Storm Fern freeze-off drop, and RBN's headline view that North American gas demand could need up to 25% more supply by 2030. Readers can score that view and the overbuild worry against actual LNG start-ups and gas-fired load additions, keeping in mind that the piece is conference marketing.",
+  "signal": 2,
+  "pillars": ["natural-gas", "demand-load-growth"],
+  "guests": [],
+  "sections": [
+    {"at": "00:00:02", "title": "Framing: LNG, data centers and supply", "summary": "LNG export growth and AI-driven power demand will reshape North American gas over four years; all of it depends on affordable supply and midstream capacity. The blog declares itself a GasCon 2026 advertorial."},
+    {"at": "00:01:04", "title": "Lower 48 production and Winter Storm Fern", "summary": "Output of 110.1 Bcf/d on January 9 near the 112.6 Bcf/d record, a drop to 86.6 Bcf/d on January 25 from freeze-offs, a rebound to 104 Bcf/d by January 30, against 52.8 Bcf/d in 2007."},
+    {"at": "00:02:10", "title": "Western Canada record output", "summary": "Record 20.45 Bcf/d on January 25, 2026, after a recovery since September 2025; about 16 Bcf/d in 2007 and as low as 13 Bcf/d in the early 2010s."},
+    {"at": "00:03:15", "title": "Demand drivers: LNG and power", "summary": "LNG exports called the most transformative force of the past decade; AI-driven load to be met largely by incremental gas-fired generation."},
+    {"at": "00:04:23", "title": "Where will the gas come from", "summary": "Market may need up to 25% more gas by 2030; Permian associated gas and Haynesville lead, with other basins needed. Upstream panel from Expand Energy, ConocoPhillips and Novi Labs."},
+    {"at": "00:05:44", "title": "Midstream build-out on the Gulf Coast", "summary": "Infrastructure, permitting and power delivery as the constraints; panel with Kinder Morgan, a Gulf Coast salt cavern developer and a FERC commissioner's adviser."},
+    {"at": "00:06:49", "title": "Policy and overbuild risk", "summary": "Fireside chat on Trump administration policy changes and balancing a friendlier regulatory climate against a possible LNG export overbuild."}
+  ],
+  "claims": [
+    {"text": "Per RBN's Nat Gas Billboard, Lower 48 gas output reached 110.1 Bcf/d on January 9, 2026, close to the record 112.6 Bcf/d set on November 30, 2025.", "kind": "number", "speaker": "Jason Lindquist", "at": "00:01:04", "quote": "Output in the lower 48 reached 110.1 BCF on January 9th, not far from the record 112.6 BCF set on November 30, 2025", "concepts": ["Dry Natural Gas Production"], "confidence": "high"},
+    {"text": "Lower 48 gas production fell to 86.6 Bcf/d on January 25, 2026, because of freeze-offs and weather disruptions from Winter Storm Fern, about 23.5 Bcf/d below the January 9 level.", "kind": "number", "speaker": "Jason Lindquist", "at": "00:01:04", "quote": "production fell to 86.6 BCF on January 25, a result of freeze-offs and weather-related disruptions caused by winterstorm Fern", "concepts": ["Freeze-Off", "Winter Storm Fern"], "confidence": "high"},
+    {"text": "Lower 48 output recovered to 104 Bcf/d by January 30, 2026, five days after the Winter Storm Fern low.", "kind": "number", "speaker": "Jason Lindquist", "at": "00:01:04", "quote": "output rebounded to 104 BCF by January 30", "concepts": ["Freeze-Off", "Winter Storm Fern"], "confidence": "high"},
+    {"text": "Lower 48 gas production averaged 52.8 Bcf/d in 2007, before the shale revolution, so early-2026 output is about double that level (110.1 / 52.8 is about 2.1).", "kind": "number", "speaker": "Jason Lindquist", "at": "00:01:04", "quote": "it averaged 52.8 BCF per day in 2007", "concepts": ["Dry Natural Gas Production"], "confidence": "high"},
+    {"text": "Per RBN's Canadian Nat Gas Billboard, Western Canada produced a record 20.45 Bcf/d of gas on January 25, 2026, just above the prior record of 20.42 Bcf/d on December 4, 2025.", "kind": "number", "speaker": "Jason Lindquist", "at": "00:02:10", "quote": "Western Canada saw record production of 20.45 BCF on January 25, inching ahead of the prior record of 20.42 BCF set on December 4, 2025", "concepts": [], "confidence": "high"},
+    {"text": "Western Canadian gas output was about 16 Bcf/d in 2007 and fell as low as 13 Bcf/d in the early 2010s before rising to current levels.", "kind": "number", "speaker": "Jason Lindquist", "at": "00:02:10", "quote": "production fell to as low as 13 BCF per day in the early 2010s", "concepts": [], "confidence": "medium"},
+    {"text": "RBN calls LNG exports the most transformative force in the North American gas market over the past decade and expects them to ramp up quickly over the next few years.", "kind": "opinion", "speaker": "Jason Lindquist", "at": "00:03:15", "quote": "which have been the most transformative force in the natural gas market over the past decade", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
+    {"text": "RBN expects much of the new AI-driven electricity load to be served, directly or indirectly, by incremental gas-fired generation.", "kind": "forecast", "speaker": "Jason Lindquist", "at": "00:03:15", "quote": "Much of that new load will ultimately be served, directly or indirectly, by incremental gas fire generation", "concepts": ["Data Center", "Load Growth"], "confidence": "medium"},
+    {"text": "RBN says the North American gas market may require as much as 25% more gas by 2030 than is produced today.", "kind": "forecast", "speaker": "Jason Lindquist", "at": "00:04:23", "quote": "By 2030, the market may require as much as 25% more gas than is produced today", "concepts": ["Liquefied Natural Gas", "Load Growth"], "confidence": "medium"},
+    {"text": "RBN expects the Permian to keep leading supply growth through associated gas, with the Haynesville contributing, but says other basins will be needed to close the supply-demand gap.", "kind": "forecast", "speaker": "Jason Lindquist", "at": "00:04:23", "quote": "The Permian will continue to lead the charge with rising volumes of associated gas", "concepts": ["Permian Basin", "Associated Natural Gas", "Haynesville Shale"], "confidence": "medium"},
+    {"text": "RBN identifies infrastructure, permitting and power delivery as the main obstacles to realizing North American gas growth, with the US Gulf Coast as the center of the midstream build-out.", "kind": "opinion", "speaker": "Jason Lindquist", "at": "00:05:44", "quote": "will require overcoming significant challenges in infrastructure, permitting and power delivery", "concepts": ["Takeaway Capacity"], "confidence": "medium"},
+    {"text": "RBN flags a possible overbuild of LNG export capacity as a concern to be weighed against a friendlier regulatory environment under the Trump administration.", "kind": "opinion", "speaker": "Jason Lindquist", "at": "00:06:49", "quote": "concerns about a potential overbuild of LNG export capacity", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Lower 48 gas production, daily", "value": "110.1", "unit": "Bcf/d", "as_of": "2026-01-09", "region": "Lower 48", "speaker": "Jason Lindquist", "at": "00:01:04"},
+    {"metric": "Lower 48 gas production record", "value": "112.6", "unit": "Bcf/d", "as_of": "2025-11-30", "region": "Lower 48", "speaker": "Jason Lindquist", "at": "00:01:04"},
+    {"metric": "Lower 48 gas production during Winter Storm Fern", "value": "86.6", "unit": "Bcf/d", "as_of": "2026-01-25", "region": "Lower 48", "speaker": "Jason Lindquist", "at": "00:01:04"},
+    {"metric": "Lower 48 gas production after rebound", "value": "104", "unit": "Bcf/d", "as_of": "2026-01-30", "region": "Lower 48", "speaker": "Jason Lindquist", "at": "00:01:04"},
+    {"metric": "Lower 48 gas production, annual average", "value": "52.8", "unit": "Bcf/d", "as_of": "2007", "region": "Lower 48", "speaker": "Jason Lindquist", "at": "00:01:04"},
+    {"metric": "Western Canada gas production record", "value": "20.45", "unit": "Bcf/d", "as_of": "2026-01-25", "region": "Western Canada", "speaker": "Jason Lindquist", "at": "00:02:10"},
+    {"metric": "Western Canada gas production prior record", "value": "20.42", "unit": "Bcf/d", "as_of": "2025-12-04", "region": "Western Canada", "speaker": "Jason Lindquist", "at": "00:02:10"},
+    {"metric": "Western Canada gas production", "value": "16", "unit": "Bcf/d (about)", "as_of": "2007", "region": "Western Canada", "speaker": "Jason Lindquist", "at": "00:02:10"},
+    {"metric": "Western Canada gas production low", "value": "13", "unit": "Bcf/d", "as_of": "early 2010s", "region": "Western Canada", "speaker": "Jason Lindquist", "at": "00:02:10"},
+    {"metric": "Possible increase in gas required by 2030 versus today", "value": "up to 25", "unit": "%", "as_of": "2026-02", "region": "North America", "speaker": "Jason Lindquist", "at": "00:04:23"}
+  ],
+  "mental_models": [
+    {"name": "Supply as the binding precondition for demand growth", "speaker": "Jason Lindquist", "at": "00:04:23", "explanation": "RBN chains the market in three links: export and power demand only materialize if upstream supply grows at low cost, and supply only reaches market if midstream capacity and permits follow. Scoring a demand forecast therefore means checking basin growth and pipeline additions alongside it. Scale check: 25% on the 104-110 Bcf/d Lower 48 base is roughly 26-28 Bcf/d."}
+  ],
+  "predictions": [
+    {"text": "The North American gas market may require as much as 25% more gas by 2030 than it produces in early 2026.", "speaker": "Jason Lindquist", "at": "00:04:23", "quote": "By 2030, the market may require as much as 25% more gas than is produced today", "deadline": "2030-12-31"},
+    {"text": "The Permian will continue to lead North American gas supply growth through rising associated gas volumes.", "speaker": "Jason Lindquist", "at": "00:04:23", "quote": "The Permian will continue to lead the charge with rising volumes of associated gas", "deadline": "2030-12-31"}
+  ],
+  "disagreements": [],
+  "concepts": ["Liquefied Natural Gas", "Data Center", "Load Growth", "Dry Natural Gas Production", "Freeze-Off", "Winter Storm Fern", "Permian Basin", "Associated Natural Gas", "Haynesville Shale", "Takeaway Capacity", "Salt Cavern Storage"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "RBN Energy", "kind": "company"},
+    {"name": "Jason Lindquist", "kind": "person"},
+    {"name": "GasCon 2026", "kind": "event"},
+    {"name": "Winter Storm Fern", "kind": "event"},
+    {"name": "Expand Energy", "kind": "company"},
+    {"name": "ConocoPhillips", "kind": "company"},
+    {"name": "Kinder Morgan", "kind": "company"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"}
+  ],
+  "references": [
+    {"kind": "dataset", "title": "NAT Gas Billboard", "author": "RBN Energy", "at": "00:01:04"},
+    {"kind": "dataset", "title": "Canadian Nat Gas Billboard", "author": "RBN Energy", "at": "00:02:10"}
+  ],
+  "open_questions": [
+    "What demand base and LNG/power assumptions sit behind RBN's 'as much as 25% more gas' by 2030, and does it refer to Lower 48 or North American output?",
+    "Which basins beyond the Permian and Haynesville can grow enough, and at what price, to close the gap?",
+    "How large would LNG export overbuild have to be before it depresses global LNG netbacks and US terminal utilization?"
+  ]
+}
