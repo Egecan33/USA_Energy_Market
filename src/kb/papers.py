@@ -13,6 +13,7 @@ import json
 import os
 import re
 import subprocess
+import tempfile
 import time
 from collections import Counter
 from collections.abc import Callable, Iterable, Iterator
@@ -51,7 +52,16 @@ PDF_END = b"%%EOF"
 # near its start, so a marker further back says nothing about the file being complete.
 PDF_TAIL_BYTES = 1024
 PDFTOTEXT_TIMEOUT_SEC = 300
-MIN_WORDS_PER_PAGE = 50
+# Slide decks and fact sheets hold 30 to 45 real words a page once heads and footers go.
+MIN_WORDS_PER_PAGE = 25
+# Real text layers measure 0.84 or more; a Ghostscript-garbled font layer measured 0.15.
+MIN_READABLE_SHARE = 0.6
+OCR_DPI = 300
+OCR_PAGE_TIMEOUT_SEC = 180
+_PAGE_IMAGE_NUMBER = re.compile(r"-(\d+)$")
+_READABLE_TOKEN = re.compile(
+    r"[(\"'“‘\[]*[A-Za-z]+(?:['’.-][A-Za-z]+)*[.,;:!?)\"'”’\]]*|[$(]?\d[\d.,%$)]*"
+)
 # A line is a running head or footer if it recurs in the outer lines of enough pages.
 EDGE_LINES = 3
 MIN_REPEATS = 3
@@ -736,41 +746,94 @@ def clean_pages(pages: list[str]) -> list[str]:
     return cleaned
 
 
-def _extract(doc: ResolvedDoc, paths: Paths) -> bool:
-    """Write the doc's text file. Returns False if the PDF has no usable text layer."""
-    pages = split_pages(_run_pdftotext(_pdf_path(paths, doc)))
+def has_text_layer(cleaned: list[str], page_count: int) -> bool:
+    """Whether cleaned pages hold enough readable words to stand in for the document.
+
+    Count after cleaning, because a stamp repeated on every page of a scan is not a text layer,
+    and count readable words, because a substituted font yields tokens that are not words.
+    """
+    tokens = [token for page in cleaned for token in page.split()]
+    if len(tokens) < MIN_WORDS_PER_PAGE * max(page_count, 1):
+        return False
+    readable = sum(bool(_READABLE_TOKEN.fullmatch(token)) for token in tokens)
+    return readable >= MIN_READABLE_SHARE * len(tokens)
+
+
+def _run_ocr(pdf: Path) -> list[str]:
+    """Render each page with pdftoppm and read it with tesseract, one string per page.
+
+    Paths are plain arguments, so no shell parses them. Images live in a temporary folder.
+    """
+    with tempfile.TemporaryDirectory(prefix="kb-ocr-") as folder:
+        prefix = Path(folder) / "page"
+        render = ["pdftoppm", "-r", str(OCR_DPI), "-gray", "-png", str(pdf), str(prefix)]
+        subprocess.run(render, capture_output=True, check=True, timeout=PDFTOTEXT_TIMEOUT_SEC)
+        images = sorted(
+            Path(folder).glob("page-*.png"),
+            key=lambda image: int(_PAGE_IMAGE_NUMBER.search(image.stem)[1]),
+        )
+        pages = []
+        for image in images:
+            read = ["tesseract", str(image), "-", "-l", "eng"]
+            result = subprocess.run(
+                read, capture_output=True, check=True, timeout=OCR_PAGE_TIMEOUT_SEC
+            )
+            pages.append(result.stdout.decode("utf-8", errors="replace"))
+    return pages
+
+
+def _write_text(doc: ResolvedDoc, paths: Paths, pages: list[str], ocr: bool) -> bool:
+    """Write the doc's text file from raw pages. Returns False if they hold no usable text."""
     cleaned = clean_pages(pages)
-    # Count after cleaning: a stamp repeated on every page of a scan is not a text layer.
-    if sum(len(page.split()) for page in cleaned) < MIN_WORDS_PER_PAGE * max(len(pages), 1):
+    if not has_text_layer(cleaned, len(pages)):
         return False
     numbered = enumerate(cleaned, start=1)
     body = "\n\n".join(f"<!-- page {number} -->\n{page}" for number, page in numbered)
     meta = {"id": doc.id, "title": doc.title, "pages": len(pages)}
+    if ocr:
+        meta["ocr"] = "tesseract"
     write_note(_text_path(paths, doc), meta, body)
     return True
 
 
-def extract_all(limit: int | None = None, log: Log = _silent) -> ExtractSummary:
-    """Convert held PDFs to text. A doc with text or an OCR flag is finished."""
+def _extract(doc: ResolvedDoc, paths: Paths, ocr: bool = False) -> bool:
+    """Write the doc's text file. Returns False if the PDF has no usable text.
+
+    The text layer always goes first, so OCR never replaces text the PDF already holds.
+    """
+    pdf = _pdf_path(paths, doc)
+    if _write_text(doc, paths, split_pages(_run_pdftotext(pdf)), ocr=False):
+        return True
+    return ocr and _write_text(doc, paths, _run_ocr(pdf), ocr=True)
+
+
+def extract_all(limit: int | None = None, log: Log = _silent, ocr: bool = False) -> ExtractSummary:
+    """Convert held PDFs to text. A doc with text is finished.
+
+    A doc flagged for OCR is finished too, unless `ocr` asks to read its rendered pages.
+    """
     paths = get_paths()
     catalog = _read_catalog(paths)
     summary = ExtractSummary()
     pending = []
     for doc in catalog.values():
-        if doc.needs_ocr or _text_path(paths, doc).exists():
+        if _text_path(paths, doc).exists() or (doc.needs_ocr and not ocr):
             summary.skipped += 1
         elif _pdf_path(paths, doc).exists():
             pending.append(doc)
 
     for doc in pending[:limit]:
         try:
-            has_text = _extract(doc, paths)
+            has_text = _extract(doc, paths, ocr=doc.needs_ocr)
         except Exception as error:
             summary.failed += 1
             log(f"failed {doc.id}: {_reason(error)}")
             continue
         if has_text:
             summary.extracted += 1
+            if doc.needs_ocr:
+                doc.needs_ocr = False
+                _write_catalog(paths, catalog)
         else:
             summary.needs_ocr += 1
             log(f"needs-ocr {doc.id}")

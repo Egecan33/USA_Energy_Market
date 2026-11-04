@@ -3,12 +3,14 @@
 from __future__ import annotations
 
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import date
 from functools import cache
 from math import isclose
+from pathlib import PurePosixPath
+from urllib.parse import urlparse
 
 from pydantic import BaseModel, Field, ValidationError
 from rapidfuzz import fuzz
@@ -36,6 +38,8 @@ CROSS_POST_MIN_RATIO = 92
 # Two copies of one episode differ by their ad breaks, so lengths agree within the larger of these.
 CROSS_POST_LENGTH_SEC = 180
 CROSS_POST_LENGTH_SHARE = 0.05
+# Feeds such as Modo's Transmission publish each episode twice, as audio and as video.
+VIDEO_EXTENSIONS = frozenset({".mp4", ".m4v", ".mov", ".webm"})
 # feeds caps no title, and token_set_ratio is quadratic. No real title comes near this.
 MAX_TITLE_CHARS = 500
 
@@ -380,6 +384,41 @@ def _is_cross_post(copy: _Copy, kept: list[_Copy]) -> bool:
     )
 
 
+def _is_video(episode: Episode) -> bool:
+    suffix = PurePosixPath(urlparse(episode.audio_url or "").path).suffix.lower()
+    return suffix in VIDEO_EXTENSIONS
+
+
+def _video_editions_with_audio_twin(episodes: Iterable[Episode]) -> set[str]:
+    """IDs of video files whose audio edition is also a candidate.
+
+    One show publishing the same title on the same day, with both lengths known and in
+    agreement, once as audio and once as video, is one episode in two editions. The audio
+    edition is the one worth downloading, so the video gives way to it. Anything less certain
+    stays, because losing a real episode is worse than transcribing a duplicate.
+    """
+    audio: defaultdict[tuple[str, date, str], list[int]] = defaultdict(list)
+    videos: list[tuple[tuple[str, date, str], int, str]] = []
+    for episode in episodes:
+        seconds = _known_seconds(episode.duration_sec)
+        title = normalize_for_match(_plain_title(episode))
+        if seconds is None or not title:
+            continue
+        key = (episode.show_id, episode.date, title)
+        if _is_video(episode):
+            videos.append((key, seconds, episode.id))
+        else:
+            audio[key].append(seconds)
+    return {
+        episode_id
+        for key, seconds, episode_id in videos
+        if any(
+            isclose(seconds, other, rel_tol=CROSS_POST_LENGTH_SHARE, abs_tol=CROSS_POST_LENGTH_SEC)
+            for other in audio[key]
+        )
+    }
+
+
 def _rank_key(item: ScoredEpisode) -> tuple[float, int, str]:
     """Order by score, then newest first, then ID, so any input order gives one result."""
     return (-item.score, -item.episode.date.toordinal(), item.episode.id)
@@ -408,6 +447,8 @@ def build_selection(
         scored = score_episode(episode, show, terms, today)
         if not show.relevance_filter or scored.keyword_total >= FILTERED_SHOW_MIN_KEYWORD_TOTAL:
             candidates.append(scored)
+    redundant = _video_editions_with_audio_twin(item.episode for item in candidates)
+    candidates = [item for item in candidates if item.episode.id not in redundant]
 
     show_names = _show_name_pattern(shows_by_id.values())
     seconds_left = budget_hours * 3600

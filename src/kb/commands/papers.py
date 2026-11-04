@@ -56,9 +56,12 @@ def fetch(
 @app.command()
 def extract(
     limit: int | None = typer.Option(None, "--limit", min=0, help="Convert at most N PDFs."),
+    ocr: bool = typer.Option(
+        False, "--ocr", help="Also read PDFs flagged for OCR with pdftoppm and tesseract."
+    ),
 ) -> None:
     """Convert downloaded PDFs to text with page markers."""
-    done = papers.extract_all(limit=limit, log=typer.echo)
+    done = papers.extract_all(limit=limit, log=typer.echo, ocr=ocr)
     typer.echo(
         f"extract: {done.extracted} extracted, {done.needs_ocr} needs ocr, "
         f"{done.failed} failed, {done.skipped} skipped"

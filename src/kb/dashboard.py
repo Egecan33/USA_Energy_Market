@@ -14,7 +14,7 @@ import math
 import re
 import zlib
 from collections import Counter
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Collection, Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -31,7 +31,7 @@ from mdit_py_plugins.container import container_plugin
 from mdit_py_plugins.dollarmath import dollarmath_plugin
 from mdit_py_plugins.dollarmath.index import math_inline_dollar
 
-from kb.citations import short_timestamp
+from kb.citations import UNTIMED, short_timestamp
 from kb.config import Paths, get_paths
 from kb.evidence import _item_text, _items
 from kb.io import atomic_write_text, read_jsonl_dicts
@@ -953,14 +953,20 @@ class _Source:
     date: str
     label: str = ""
     is_episode: bool = False
+    untimed: bool = False
 
 
-def _timestamp_label(at: object) -> str:
-    """Render an `at` as a reader reads it: 12:34, 1:02:03 or ¶12."""
+def _timestamp_label(at: object, untimed: bool = False) -> str:
+    """Render an `at` as a reader reads it: 12:34, 1:02:03 or ¶12.
+
+    A time from a placeholder publisher timeline reads `untimed`, as its vault citation does.
+    """
     if not isinstance(at, str):
         return ""
     if _PARAGRAPH_ID.fullmatch(at):
         return short_timestamp(at)
+    if untimed:
+        return UNTIMED
     try:
         return short_timestamp(block_id(parse_ts(at)))
     except ValueError:
@@ -970,7 +976,7 @@ def _timestamp_label(at: object) -> str:
 def _citation(source: _Source, item: dict) -> str:
     """Name where an item sits. Transcript notes are not in the page, so this is a plain label."""
     if source.is_episode:
-        where = _timestamp_label(item.get("at"))
+        where = _timestamp_label(item.get("at"), source.untimed)
     else:
         page = _number(item.get("page"))
         where = f"p. {page}" if page else ""
@@ -990,7 +996,9 @@ def _document_source(entry: dict | None, doc_id: str) -> _Source:
     )
 
 
-def _episode_source(episode: Episode | None, episode_id: str, shows: Mapping[str, Show]) -> _Source:
+def _episode_source(
+    episode: Episode | None, episode_id: str, shows: Mapping[str, Show], untimed: bool = False
+) -> _Source:
     if episode is None:
         return _Source(title=episode_id, date="", is_episode=True)
     show = shows.get(episode.show_id)
@@ -999,6 +1007,7 @@ def _episode_source(episode: Episode | None, episode_id: str, shows: Mapping[str
         date=episode.date.isoformat(),
         label=safe_title(show.name if show else episode.show_id),
         is_episode=True,
+        untimed=untimed,
     )
 
 
@@ -1031,13 +1040,18 @@ def _evidence(
     catalog: Mapping[str, Episode],
     shows: Mapping[str, Show],
     documents: list[tuple[str, str, dict]],
+    untimed: Collection[str] = (),
 ) -> dict:
-    """List the evidence strongest first, then newest, so a cap has only to cut the end."""
+    """List the evidence strongest first, then newest, so a cap has only to cut the end.
+
+    `untimed` names episodes whose transcript times are publisher placeholders.
+    """
     entries = {doc_id: entry for _, doc_id, entry in documents}
     ranked: list[tuple[int, str, dict]] = []
     for extraction in extractions:
         if extraction.kind == EPISODE:
-            source = _episode_source(catalog.get(extraction.id), extraction.id, shows)
+            episode = catalog.get(extraction.id)
+            source = _episode_source(episode, extraction.id, shows, extraction.id in untimed)
         else:
             source = _document_source(entries.get(extraction.id), extraction.id)
         signal = _number(extraction.data.get("signal"))
@@ -1061,6 +1075,17 @@ def _trim_evidence(evidence: dict, count: int) -> dict:
 def _as_of(*dates: Iterable[str]) -> str:
     """Date the build by the newest thing in it. Today's date would change the bytes daily."""
     return max((day for group in dates for day in group if _ISO_DATE.fullmatch(day)), default="")
+
+
+def _untimed_episodes(library: Library, mined_episodes: Mapping[str, dict]) -> set[str]:
+    """Mined episodes whose transcript times are publisher placeholders."""
+    untimed = set()
+    for episode_id in mined_episodes:
+        episode = library.episodes.get(episode_id)
+        view = library.load_view(episode) if episode else None
+        if view is not None and view.placeholder_timing:
+            untimed.add(episode_id)
+    return untimed
 
 
 def _collect(run: _Run) -> dict:
@@ -1132,7 +1157,9 @@ def _collect(run: _Run) -> dict:
         "episodes": _episode_rows(run, catalog, selection, mined_episodes),
         "documents": documents,
         "datasets": datasets,
-        "evidence": _evidence(extractions, catalog, shows, library_entries),
+        "evidence": _evidence(
+            extractions, catalog, shows, library_entries, _untimed_episodes(library, mined_episodes)
+        ),
         "howto": _howto(run, targets),
     }
 

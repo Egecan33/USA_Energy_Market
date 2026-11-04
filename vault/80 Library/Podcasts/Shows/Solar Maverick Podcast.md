@@ -40,7 +40,7 @@ Host works in solar development, so it is pro-solar.
 
 - Catalogued episodes: 304
 - Episode notes: 19
-- Transcripts: 18
+- Transcripts: 19
 - Mined episodes: 0
 
 ## Episodes

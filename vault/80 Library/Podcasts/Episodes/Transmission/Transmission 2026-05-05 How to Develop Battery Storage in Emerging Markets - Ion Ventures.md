@@ -5,13 +5,14 @@ show: Transmission
 date: '2026-05-05'
 duration_min: 34
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6w9xt01n2
+transcript: '[[Transmission 2026-05-05 How to Develop Battery Storage in Emerging Markets - Ion Ventures (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2026-05-05 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6w9xt01n2)
+[[Transmission]] · 2026-05-05 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6w9xt01n2) · [[Transmission 2026-05-05 How to Develop Battery Storage in Emerging Markets - Ion Ventures (Transcript)|Transcript]]
 
 Developing [[Battery Energy Storage System|battery storage]] in emerging markets isn't a technology problem - it's a regulatory, offtake, and capital problem. The frameworks, offtake structures, and capital mandates weren't built for storage and that gap is exactly where the risk sits.
 

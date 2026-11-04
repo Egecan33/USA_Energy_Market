@@ -34,8 +34,8 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 ## Stats
 
 - Catalogued episodes: 300
-- Episode notes: 133
-- Transcripts: 133
+- Episode notes: 136
+- Transcripts: 136
 - Mined episodes: 5
 
 ## Episodes
@@ -131,10 +131,13 @@ Consultancy marketing for [[RBN Energy|RBN]]'s paid research, written for midstr
 - [[RBN Energy Blogcast 2026-01-21 Private Dancers – Mexico’s Planned Gas-Fired Plants, LNG Export Capacity]]
 - [[RBN Energy Blogcast 2026-01-20 What’s Up - AltaGas Upsizes Midstream Infrastructure as Western Canadian]]
 - [[RBN Energy Blogcast 2026-01-15 Into the Great Wide Open — Technology, LNG Pull Gas Producers into]]
+- [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s]]
 - [[RBN Energy Blogcast 2026-01-06 Hold On ... I’m Comin’ – Producers, Midstreamers Preparing for Rising]]
 - [[RBN Energy Blogcast 2025-12-29 Focus – Oil and Gas Producers Using M&A to Double Down on Primary Areas]]
 - [[RBN Energy Blogcast 2025-12-23 Back in the Saddle – Gulf of Mexico Oil Production Nears New High, But]]
 - [[RBN Energy Blogcast 2025-12-22 Happy Together – A Renewed Push for Tighter Gas-Electric Coordination as]]
+- [[RBN Energy Blogcast 2025-12-16 Tequila Sunrise – Basin and Sunrise Pipelines Remain a Key Part of]]
+- [[RBN Energy Blogcast 2025-12-12 Glory Days – Which Bakken Operators Have the Biggest Inventories of]]
 - [[RBN Energy Blogcast 2025-12-08 Suspicious Minds – Separating Hype from Reality on Data Center Power]]
 - [[RBN Energy Blogcast 2025-11-26 Don’t Stop Believin’ – A Drill Down Report on Marcellus Utica Gas]]
 - [[RBN Energy Blogcast 2025-11-24 Stitches – Piece by Piece, Permian Express Has Evolved Into a Midstream]]

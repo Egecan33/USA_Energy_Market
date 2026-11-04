@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -39,14 +39,15 @@ Company show from a wind blade protection vendor.
 ## Stats
 
 - Catalogued episodes: 300
-- Episode notes: 5
-- Transcripts: 5
+- Episode notes: 6
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes
 
 - [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets]]
 - [[The Uptime Wind Energy Podcast 2026-04-28 Record PPA Prices, GE Tries to Exit Vineyard]]
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm]]
 - [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits]]
 - [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide]]
 - [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling]]

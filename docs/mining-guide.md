@@ -38,6 +38,17 @@ Machine transcripts usually carry no speaker labels. Work out who is talking fro
 hosts, the introductions and the flow of questions. Use real names. If a passage truly cannot
 be attributed, use `Unclear speaker`, and never guess a name to fill the field.
 
+The packet's hosts are the show's usual hosts from `registry/podcasts.yaml`, not a record of
+who hosted this episode. An empty list means the show rotates hosts or authors (RBN Energy
+Blogcast, NGI's Hub & Flow). When the episode introduces an interim or guest host, attribute to
+that person, as COB Tuesday did with Arjun Murti and Jeff Tillery. Spell a usual host the way
+the registry does (`Michael Bradley`, `Josh Rhodes`), so one person keeps one name across
+extractions.
+
+A packet line `coverage:` means the publisher only released a free preview of a paid episode.
+Say so in the summary, keep claims to what the preview contains, and never read a missing
+topic as the guest's silence on it. The rendered notes carry `coverage: free-preview`.
+
 ### What to Extract
 
 Aim for what a sharp analyst would keep a year from now. Skip ads, banter and news recap.

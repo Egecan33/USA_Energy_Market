@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-03-19'
 duration_min: 47
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=12voim93hl
+transcript: '[[Transmission 2025-03-19 Unlocking Italy’s battery energy storage market - with Mahael Fedele (Sphera (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-03-19 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=12voim93hl)
+[[Transmission]] · 2025-03-19 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=12voim93hl) · [[Transmission 2025-03-19 Unlocking Italy’s battery energy storage market - with Mahael Fedele (Sphera (Transcript)|Transcript]]
 
 Italy is rapidly emerging as a major market for battery energy storage - but, unlike other regions, its approach has been highly structured. Instead of relying on pure merchant risk, Italy’s system operator is leading capacity auctions to accelerate deployment. So, how does this impact investment, and what does it mean for developers looking to enter the market?
 

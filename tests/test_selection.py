@@ -827,6 +827,41 @@ def test_one_show_repeating_a_title_is_not_a_cross_post():
     assert select(episodes) == ["week-1", "week-2"]
 
 
+def edition(episode_id, extension, title="BESS revenues in ERCOT", duration_sec=2771, **fields):
+    episode = make_episode(episode_id, title=title, duration_sec=duration_sec, **fields)
+    url = f"https://podcast.example.com/deliveries/{episode_id}.{extension}?d=token"
+    return episode.model_copy(update={"audio_url": url})
+
+
+@pytest.mark.parametrize("order", [("video", "audio"), ("audio", "video")])
+def test_a_video_edition_gives_way_to_its_audio_edition(order):
+    editions = {"video": edition("ep-video", "mp4"), "audio": edition("ep-audio", "mp3")}
+    assert select([editions[name] for name in order]) == ["ep-audio"]
+
+
+def test_a_video_edition_with_no_audio_twin_is_kept():
+    assert select([edition("ep-video", "mp4")]) == ["ep-video"]
+
+
+@pytest.mark.parametrize(
+    "audio_fields",
+    [
+        {"duration_sec": 2137},
+        {"duration_sec": None},
+        {"title": "BESS revenues in CAISO"},
+        {"on": date(2018, 1, 2)},
+    ],
+)
+def test_editions_must_share_date_title_and_known_length(audio_fields):
+    episodes = [edition("ep-video", "mp4"), edition("ep-audio", "mp3", **audio_fields)]
+    assert sorted(select(episodes)) == ["ep-audio", "ep-video"]
+
+
+def test_two_audio_files_of_one_title_are_both_kept():
+    episodes = [edition("ep-a", "mp3"), edition("ep-b", "m4a")]
+    assert sorted(select(episodes)) == ["ep-a", "ep-b"]
+
+
 def test_titles_that_normalize_to_nothing_are_not_cross_posts():
     assert select(cross_post_pair("???", "!!!"), CROSS_POST_SHOWS) == ["core-copy", "watch-copy"]
 

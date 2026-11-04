@@ -6,6 +6,7 @@ date: '2026-10-30'
 duration_min: 14
 episode_url: https://www.volts.wtf/p/the-climate-case-against-ai-data
 transcript: '[[Volts 2026-10-30 The (climate) case against (AI) data centers (Transcript)]]'
+coverage: free-preview
 guests:
 - Ketan Joshi
 pillars:
@@ -22,8 +23,11 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
+
+> [!warning] Free preview
+> The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
 > Ketan Joshi argues data centers are a material climate threat because new gas plants and existing fossil-heavy grids serve their load, which slows the power sector's emissions decline; the feed stops at the 13-minute free preview.
 

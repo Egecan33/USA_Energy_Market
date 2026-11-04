@@ -22,6 +22,7 @@ from rapidfuzz import fuzz
 from rapidfuzz.distance import Levenshtein, Opcode
 from referencing import Registry, Resource
 
+from kb.citations import is_placeholder_timeline
 from kb.config import Paths, get_paths
 from kb.io import read_jsonl_dicts, read_model
 from kb.models import Episode, Segment, Show, Transcript
@@ -44,6 +45,10 @@ MAX_SECONDS_AWAY = 120
 MAX_PARAGRAPHS_AWAY = 3
 MAX_PAGES_AWAY = 1
 MIN_QUOTE_WORDS = 3
+PREVIEW_COVERAGE = (
+    "free preview of a paid episode: the public audio and this transcript stop early; "
+    "do not treat absent topics as absent from the episode"
+)
 MIN_SUMMARY_WORDS = 120
 MAX_SUMMARY_WORDS = 420
 QUOTE_PREVIEW_CHARS = 60
@@ -232,7 +237,7 @@ def _segment_end(segment: Segment) -> float:
 class TranscriptView:
     """A transcript as validation and citation read it: paragraphs over searchable segments."""
 
-    def __init__(self, transcript: Transcript) -> None:
+    def __init__(self, transcript: Transcript, duration_sec: int | None = None) -> None:
         self.paragraphs = to_paragraphs(transcript)
         self.timed = bool(self.paragraphs) and self.paragraphs[0].start is not None
         self._blocks = {paragraph.block for paragraph in self.paragraphs}
@@ -251,6 +256,9 @@ class TranscriptView:
                     parts.append(Part(segment.text, number, number))
         self._text = SourceText(parts, MAX_SECONDS_AWAY if self.timed else MAX_PARAGRAPHS_AWAY)
         self.end = max((part.high for part in parts), default=0.0)
+        self.placeholder_timing = self.timed and is_placeholder_timeline(
+            transcript.source, self.end, duration_sec
+        )
 
     def block_for(self, at: str) -> str | None:
         """Resolve `at` to a block, or None if it is unusable.
@@ -414,7 +422,9 @@ class Library:
     def load_view(self, episode: Episode) -> TranscriptView | None:
         """Load an episode's transcript. None means it is missing or corrupt."""
         try:
-            return TranscriptView(read_model(transcript_path(self.paths, episode), Transcript))
+            return TranscriptView(
+                read_model(transcript_path(self.paths, episode), Transcript), episode.duration_sec
+            )
         except (OSError, ValueError):
             return None
 
@@ -595,13 +605,15 @@ def validate_ids(source_ids: Iterable[str], paths: Paths) -> dict[str, list[str]
 def validate_all(paths: Paths) -> dict[str, list[str]]:
     library = Library(paths)
     return {
-        path.stem: _VALIDATE[kind](path, paths, library)
-        for kind, path in extraction_files(paths)
+        path.stem: _VALIDATE[kind](path, paths, library) for kind, path in extraction_files(paths)
     }
 
 
 def pending_sources(paths: Paths, kind: str | None = None) -> list[tuple[str, str]]:
-    """List (kind, ID) of what still needs mining: episodes by rank, then documents by ID."""
+    """List (kind, ID) of what still needs mining.
+
+    Episodes come by rank with free previews last, then documents by ID.
+    """
     library = Library(paths)
     pending: list[tuple[str, str]] = []
     if kind in (None, EPISODE):
@@ -612,7 +624,15 @@ def pending_sources(paths: Paths, kind: str | None = None) -> list[tuple[str, st
             if has_transcript(paths, episode)
             and not library.extraction_path(EPISODE, episode.id).exists()
         ]
-        episodes.sort(key=lambda item: (ranks.get(item.id, inf), -item.date.toordinal(), item.id))
+        # A free preview stops early, so a full episode is always the better use of mining time.
+        episodes.sort(
+            key=lambda item: (
+                item.is_free_preview,
+                ranks.get(item.id, inf),
+                -item.date.toordinal(),
+                item.id,
+            )
+        )
         pending += [(EPISODE, episode.id) for episode in episodes]
     if kind in (None, DOCUMENT):
         pending += [
@@ -664,7 +684,9 @@ def load_episode_view(source_id: str, library: Library) -> TranscriptView:
 def _episode_packet(episode: Episode, library: Library) -> dict[str, object]:
     view = load_episode_view(episode.id, library)
     show = library.shows.get(episode.show_id)
+    coverage = {"coverage": PREVIEW_COVERAGE} if episode.is_free_preview else {}
     return {
+        **coverage,
         "id": episode.id,
         "transcript": transcript_path(library.paths, episode),
         "mined": library.extraction_path(EPISODE, episode.id),

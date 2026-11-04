@@ -42,11 +42,13 @@ Consultancy promoting its data; global scope.
 ## Stats
 
 - Catalogued episodes: 52
-- Episode notes: 2
-- Transcripts: 2
+- Episode notes: 4
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes
 
+- [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh]]
 - [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler]]
+- [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura]]
 - [[Let's Talk Energy 2025-12-10 The next US shale hotspot Western Haynesville, with Matthew Bernstein]]

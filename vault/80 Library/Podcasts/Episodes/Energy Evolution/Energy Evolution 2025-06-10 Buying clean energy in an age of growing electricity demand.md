@@ -5,13 +5,14 @@ show: Energy Evolution
 date: '2025-06-10'
 duration_min: 26
 episode_url: https://batterymetals.libsyn.com/buying-clean-energy-in-an-age-of-growing-electricity-demand
+transcript: '[[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Energy Evolution]] · 2025-06-10 · [Listen](https://batterymetals.libsyn.com/buying-clean-energy-in-an-age-of-growing-electricity-demand)
+[[Energy Evolution]] · 2025-06-10 · [Listen](https://batterymetals.libsyn.com/buying-clean-energy-in-an-age-of-growing-electricity-demand) · [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)|Transcript]]
 
 Clean energy buyers are facing new challenges and opportunities in the face of a shift in US politics and rising demand for electricity to power energy-hungry data centers.
 

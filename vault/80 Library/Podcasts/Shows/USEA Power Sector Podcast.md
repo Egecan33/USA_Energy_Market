@@ -2,7 +2,8 @@
 type: show
 title: USEA Power Sector Podcast
 tier: core
-hosts: []
+hosts:
+- Herman K. Trabish
 publisher: United States Energy Association
 pillars:
 - transmission-interconnection
@@ -30,6 +31,10 @@ updated: '2026-11-04'
 
 Association of energy organizations, so guests are often members and sponsors.
 
+## Hosts
+
+- [[Herman K. Trabish]]
+
 ## Links
 
 - [Website](https://usea.org/podcasts)
@@ -42,7 +47,7 @@ Association of energy organizations, so guests are often members and sponsors.
 
 - Catalogued episodes: 327
 - Episode notes: 39
-- Transcripts: 38
+- Transcripts: 39
 - Mined episodes: 6
 
 ## Episodes

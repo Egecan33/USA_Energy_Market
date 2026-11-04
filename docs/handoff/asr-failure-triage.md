@@ -30,3 +30,11 @@ Let the current queue finish. Confirm watcher exit/state and actual process iden
 One ordinary post-run `caffeinate -i uv run kb asr run --prefetch 1` is lock-protected and makes at most one further queue attempt per remaining eligible episode; it retains the existing 1 GB / 30-minute safeguards and skips completed transcripts. It will also reattempt the known oversized MP4 if that remains selected, so it is not a timeout-only pass. Avoid repeated unbounded automatic restarts. To avoid its redundant download, the lead can choose a narrowly filtered run of remaining transient IDs through the existing queue API; the CLI has show filters but no episode-ID filter. Do not edit the generated catalogue or manifest merely to hide a failure.
 
 Sources inspected: `AGENTS.md`; `data/manifests/asr.jsonl`; `data/catalog/selection.jsonl`; catalog episode rows for Politico/Transmission; `data/cache/asr-continuation/{state.json,watch.log,refreshed-asr.log}`; actual transcript existence via `has_transcript`; narrow retry/download paths in `src/kb/asr.py`, `src/kb/commands/asr.py`, `src/kb/http.py` and `src/kb/transcripts/store.py`. No subsystem-wide audit, content validation or corrective change was performed.
+
+## Outcome, 2026-11-04
+
+A filtered retry of the 27 transient failures was stopped after two episodes once the selection
+fix for #32 was ready. After `kb select run`, one ordinary `kb asr run --prefetch 1` completed
+the selection: 1,012 done, 0 pending, 0 failed. The two size-cap failures were video editions
+with audio twins, and the selection no longer includes them. No limit was raised, and no
+transcript was copied between IDs.

@@ -22,13 +22,13 @@ _WEIGHTS = "100.0, 80.0, 1.0"  # title, aliases, body
 _CREATE_TABLE = """
 CREATE VIRTUAL TABLE docs USING fts5(
     title, aliases, body,
-    type UNINDEXED, pillars UNINDEXED, path UNINDEXED, block UNINDEXED,
+    type UNINDEXED, pillars UNINDEXED, path UNINDEXED, block UNINDEXED, timing UNINDEXED,
     tokenize = 'porter unicode61'
 )
 """
-_INSERT = "INSERT INTO docs VALUES (?, ?, ?, ?, ?, ?, ?)"
+_INSERT = "INSERT INTO docs VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
 _HITS = f"""
-SELECT -bm25(docs, {_WEIGHTS}) AS score, type, path, block,
+SELECT -bm25(docs, {_WEIGHTS}) AS score, type, path, block, timing,
        snippet(docs, 2, '**', '**', '...', 32)
 FROM docs
 """
@@ -59,10 +59,13 @@ class Hit:
     path: str
     block: str | None
     snippet: str
+    timed: bool = True
 
     @property
     def link(self) -> str:
-        return cite(self.title, self.block) if self.block else f"[[{self.title}]]"
+        if not self.block:
+            return f"[[{self.title}]]"
+        return cite(self.title, self.block, timed=self.timed)
 
 
 def _split_paragraphs(body: str) -> tuple[list[tuple[str, str]], str]:
@@ -94,12 +97,14 @@ def _rows(note: Note, path: str, pillars: list[str]) -> Iterator[tuple]:
     aliases = " | ".join(string_list(note.meta.get("aliases")))
     filed_under = " ".join(pillars)
     if note_type != "transcript":
-        yield note.title, aliases, note.body, note_type, filed_under, path, None
+        yield note.title, aliases, note.body, note_type, filed_under, path, None, ""
         return
+    # Placeholder publisher times are not audio positions, so their links say untimed.
+    timing = str(note.meta.get("timing") or "")
     paragraphs, rest = _split_paragraphs(note.body)
-    yield note.title, aliases, rest, note_type, filed_under, path, None
+    yield note.title, aliases, rest, note_type, filed_under, path, None, timing
     for block, text in paragraphs:
-        yield "", "", text, note_type, filed_under, path, block
+        yield "", "", text, note_type, filed_under, path, block, timing
 
 
 def _pillars(note: Note, vault: Vault, notes: dict[Path, Note]) -> list[str]:
@@ -213,8 +218,9 @@ def search(
             path=path,
             block=block,
             snippet=" ".join(snippet.split()),
+            timed=timing != "placeholder",
         )
-        for score, note_type, path, block, snippet in rows
+        for score, note_type, path, block, timing, snippet in rows
     ]
 
 

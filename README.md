@@ -43,14 +43,14 @@ Point it at a podcast feed and you get a transcript, an extraction of every clai
   <img src="docs/assets/board-light.svg" alt="Pipeline status: progress towards each goal" width="100%">
 </picture>
 
-**45,196** episodes catalogued from **217** feeds, with **1,005** picked so far (**599** hours of audio). **1,222** papers, reports and books on the shelf, **133** datasets, **1,498** concepts and **1,422** named entities in the taxonomy.
+**45,196** episodes catalogued from **217** feeds, with **1,012** picked so far (**599** hours of audio). **1,222** papers, reports and books on the shelf, **133** datasets, **1,498** concepts and **1,422** named entities in the taxonomy.
 
 ```mermaid
 pie showData title Where the transcripts came from
-    "Local speech-to-text" : 933
-    "Publisher feeds" : 109
-    "Publisher sites" : 142
-    "YouTube captions" : 243
+    "Local speech-to-text" : 962
+    "Publisher feeds" : 112
+    "Publisher sites" : 144
+    "YouTube captions" : 255
 ```
 
 <details>

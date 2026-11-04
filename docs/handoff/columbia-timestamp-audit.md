@@ -146,3 +146,22 @@ quote gate establishes agreement with that stored representation, not agreement 
 audio clock. `src/kb/transcripts/gate.py` checks whether content resembles a sufficiently long
 transcript, but does not establish that each publisher cue has trustworthy timing. Neither
 existing gate can by itself certify the audio positions in these files.
+
+## Resolution, 2026-11-04: times marked unusable
+
+Option chosen: keep the stored text and block IDs, and stop presenting the placeholder times.
+No transcript, block ID or mined `at` changed, so the eleven extractions still validate and
+existing vault links still land on the right paragraph.
+
+- `kb.citations.is_placeholder_timeline` flags a timed publisher transcript whose last time is
+  under 25% of a catalogued episode length of at least ten minutes. ASR timing and untimed text
+  are never flagged.
+- Across all stored transcripts it flags exactly the 27 Columbia candidates above (timelines
+  2.1–6.8% of the episode). The next-closest publisher timeline covers about 70% of its episode.
+- Citations into a flagged transcript read `Columbia Energy Exchange untimed` in the vault,
+  `kb evidence` and the dashboard. Transcript notes carry `timing: placeholder`, an "Untimed"
+  callout, and no per-paragraph times.
+
+Still open: real alignment for these episodes, for example from ASR of the public audio, would
+restore usable times. That would change block IDs and needs the citation migration in steps
+4–6 above.

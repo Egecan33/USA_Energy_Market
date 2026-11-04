@@ -197,7 +197,8 @@ class _Citations:
         block = view.citable_block(at) if view else None
         if block is None:
             return None
-        return cite(self._transcript_note(episode, show), block, safe_title(show.name))
+        note = self._transcript_note(episode, show)
+        return cite(note, block, safe_title(show.name), timed=not view.placeholder_timing)
 
     def _transcript_note(self, episode: Episode, show: Show) -> str:
         """Prefer render's title, which allows for collisions, over deriving it again."""

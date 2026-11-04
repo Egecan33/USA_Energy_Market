@@ -5,13 +5,14 @@ show: The PetroNerds Podcast
 date: '2025-10-24'
 duration_min: 81
 episode_url: https://petronerds.com/oil-prices-and-geopolitical-risk/
+transcript: '[[The PetroNerds Podcast 2025-10-24 Oil Prices and Geopolitical Risk (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The PetroNerds Podcast]] · 2025-10-24 · [Listen](https://petronerds.com/oil-prices-and-geopolitical-risk/)
+[[The PetroNerds Podcast]] · 2025-10-24 · [Listen](https://petronerds.com/oil-prices-and-geopolitical-risk/) · [[The PetroNerds Podcast 2025-10-24 Oil Prices and Geopolitical Risk (Transcript)|Transcript]]
 
 Recorded on October 22, 2025 and September 17, 2025
 

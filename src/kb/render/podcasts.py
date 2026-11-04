@@ -32,10 +32,10 @@ def _episode_url(episode: Episode) -> str | None:
     return web_url(episode.link) or web_url(episode.audio_url)
 
 
-def _paragraph_line(paragraph: Paragraph) -> str:
+def _paragraph_line(paragraph: Paragraph, timed: bool = True) -> str:
     """Render one paragraph. Lint and Obsidian need the block ID as the line's last token."""
     parts = []
-    if paragraph.start is not None:
+    if timed and paragraph.start is not None:
         parts.append(f"**[{format_ts(paragraph.start)}]**")
     if paragraph.speaker:
         parts.append(f"**{inline(paragraph.speaker)}:**")
@@ -43,9 +43,32 @@ def _paragraph_line(paragraph: Paragraph) -> str:
     return f"{defuse(' '.join(parts))} ^{paragraph.block}"
 
 
+PREVIEW_WARNING = (
+    "> [!warning] Free preview\n"
+    "> The publisher's public audio is only the preview of a paid episode, so this transcript "
+    "stops early. A topic missing here may still be in the full episode."
+)
+
+
+def _coverage(episode: Episode) -> dict[str, str]:
+    return {"coverage": "free-preview"} if episode.is_free_preview else {}
+
+
+def _preview_warning(episode: Episode) -> str:
+    return PREVIEW_WARNING if episode.is_free_preview else ""
+
+
+PLACEHOLDER_WARNING = (
+    "> [!warning] Untimed\n"
+    "> The publisher's timeline is a placeholder that ends minutes into a long episode, so "
+    "this transcript shows no times and citations into it are labelled untimed."
+)
+
+
 def transcript_note(library: Library, episode: Episode) -> GeneratedNote:
     show = library.shows[episode.show_id]
     transcript = library.read_transcript(episode)
+    placeholder = TranscriptView(transcript, episode.duration_sec).placeholder_timing
     title = library.transcript_title(episode)
     episode_link = f"[[{library.titles.get(episode.id)}]]"
     meta = {
@@ -58,11 +81,14 @@ def transcript_note(library: Library, episode: Episode) -> GeneratedNote:
         **optional(engine=transcript.engine),
         "word_count": transcript.word_count,
         **optional(episode_url=_episode_url(episode)),
+        **_coverage(episode),
+        **optional(timing="placeholder" if placeholder else None),
         "status": "draft",
     }
     lines = [
+        *filter(None, [_preview_warning(episode), PLACEHOLDER_WARNING if placeholder else ""]),
         f"Episode: {episode_link} · Show: [[{library.show_title(show.id)}]]",
-        *map(_paragraph_line, to_paragraphs(transcript)),
+        *(_paragraph_line(item, timed=not placeholder) for item in to_paragraphs(transcript)),
     ]
     path = library.paths.lib_transcripts / library.show_title(show.id) / f"{title}.md"
     return GeneratedNote(path, meta, "\n\n".join(lines), autolinked=False)
@@ -84,13 +110,19 @@ class _Citations:
     def _block(self, moment: str) -> str | None:
         return self.view.block_for(moment) if self.view else None
 
+    @property
+    def _timed(self) -> bool:
+        return not (self.view and self.view.placeholder_timing)
+
     def full(self, moment: str) -> str:
         block = self._block(moment)
-        return cite(self.note, block, self.show) if block else f"{self.show} {moment}"
+        if block:
+            return cite(self.note, block, self.show, timed=self._timed)
+        return f"{self.show} {moment}"
 
     def short(self, moment: str) -> str:
         block = self._block(moment)
-        return cite(self.note, block) if block else moment
+        return cite(self.note, block, timed=self._timed) if block else moment
 
 
 def _quoted(item: str, quote: str) -> str:
@@ -182,6 +214,7 @@ def _mined_body(library: Library, episode: Episode, mined: dict, citations: _Cit
     numbers = each(_number_row, "numbers")
     references = (_reference(library, item, citations) for item in mined["references"])
     return blocks(
+        _preview_warning(episode),
         f"> {inline(mined['one_liner'])}",
         _metadata_line(library, episode, citations.note, guests),
         section("Summary", mined["summary"].strip()),
@@ -216,10 +249,13 @@ def episode_note(library: Library, episode: Episode) -> GeneratedNote:
             episode_url=_episode_url(episode),
             transcript=link,
         ),
+        **_coverage(episode),
     }
     if mined is None:
         body = blocks(
-            _metadata_line(library, episode, transcript), defuse(episode.description.strip())
+            _preview_warning(episode),
+            _metadata_line(library, episode, transcript),
+            defuse(episode.description.strip()),
         )
         return GeneratedNote(library.episode_path(episode), meta | {"status": "seed"}, body)
 
@@ -230,7 +266,11 @@ def episode_note(library: Library, episode: Episode) -> GeneratedNote:
         signal=mined["signal"],
         sources=[link] if link else None,
     )
-    view = TranscriptView(library.read_transcript(episode)) if transcript else None
+    view = (
+        TranscriptView(library.read_transcript(episode), episode.duration_sec)
+        if transcript
+        else None
+    )
     citations = _Citations(transcript, view, safe_title(show.name))
     body = _mined_body(library, episode, mined, citations)
     return GeneratedNote(library.episode_path(episode), meta | {"status": "draft"}, body)
@@ -267,9 +307,7 @@ def show_note(library: Library, show: Show) -> GeneratedNote:
         "title": title,
         "tier": show.tier,
         "hosts": show.hosts,
-        **optional(
-            publisher=show.publisher, pillars=show.pillars, tags=pillar_tags(show.pillars)
-        ),
+        **optional(publisher=show.publisher, pillars=show.pillars, tags=pillar_tags(show.pillars)),
         "status": "draft",
     }
     body = blocks(

@@ -5,13 +5,14 @@ show: Transmission
 date: '2024-07-04'
 duration_min: 50
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=er52fitzpa
+transcript: '[[Transmission 2024-07-04 Tolling agreements and the wider market impacts with Ben Guest (Managing (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2024-07-04 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=er52fitzpa)
+[[Transmission]] · 2024-07-04 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=er52fitzpa) · [[Transmission 2024-07-04 Tolling agreements and the wider market impacts with Ben Guest (Managing (Transcript)|Transcript]]
 
 The recent announcement of Gresham House Energy Storage Fund's [[Tolling Agreement|tolling agreement]] with Octopus Energy represents a significant milestone in the [[Battery Energy Storage System|battery storage]] industry. This agreement, which offers a fixed price for battery usage over two years, is poised to reshape the market. Ben Guest, Managing Director of New Energy & Fund Manager at Gresham House Energy Storage Fund, joins Quentin in today's episode to delve into this groundbreaking deal.
 

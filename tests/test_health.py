@@ -1381,6 +1381,22 @@ def test_untimed_paragraph_ids_deep_link_too(paths):
     assert hit.link == "[[Untimed (Transcript)#^p0001|¶1]]"
 
 
+def test_a_placeholder_timeline_hit_links_untimed(paths):
+    meta = {
+        "type": "transcript",
+        "show": "[[Columbia Energy Exchange]]",
+        "date": date(2025, 10, 21),
+        "episode": "[[Columbia 2025-10-21 Energy Weapon]]",
+        "transcript_source": "publisher-rss",
+        "timing": "placeholder",
+    }
+    add_note(paths, "80 Library/Placeholder (Transcript).md", "An energy weapon. ^t000105", **meta)
+    build_index(paths)
+    hit = search("weapon", paths=paths)[0]
+    assert hit.block == "t000105"
+    assert hit.link == "[[Placeholder (Transcript)#^t000105|untimed]]"
+
+
 def test_a_snippet_marks_the_match_and_stays_on_one_line(paths):
     add_note(paths, "10 Concepts/Wrapped.md", "First line.\n\nSecond line about ampacity.\n\nEnd.")
     build_index(paths)

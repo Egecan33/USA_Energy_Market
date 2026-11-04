@@ -36,8 +36,8 @@ updated: '2026-11-04'
 ## Stats
 
 - Catalogued episodes: 298
-- Episode notes: 6
-- Transcripts: 5
+- Episode notes: 7
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes
@@ -48,3 +48,4 @@ updated: '2026-11-04'
 - [[Public Power Now 2025-03-24 FERC Chairman Mark Christie Discusses Priorities, Details Concerns Tied to]]
 - [[Public Power Now 2024-09-02 Battery Energy Storage System Project, Reliability Efforts Detailed by]]
 - [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from]]
+- [[Public Power Now 2024-04-01 Benefits of Iron Flow Battery Storage Technology Detailed by Burbank Water]]

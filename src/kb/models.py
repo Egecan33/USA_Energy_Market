@@ -7,6 +7,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
+FREE_PREVIEW_NOTICE = "this is a free preview of a paid episode"
+
 ShowTier = Literal["core", "extended", "watch"]
 ShowAccess = Literal["open", "partial", "paywalled", "spotify-exclusive"]
 TranscriptSource = Literal[
@@ -59,6 +61,15 @@ class Episode(BaseModel):
     season: int | None = None
     number: int | None = None
     transcript_refs: list[TranscriptRef] = Field(default_factory=list)
+
+    @property
+    def is_free_preview(self) -> bool:
+        """Whether the publisher says the feed carries only the preview of a paid episode.
+
+        Substack writes this notice at the top of the description, and the feed audio then
+        stops a few minutes in, so a transcript of it covers only the start of the episode.
+        """
+        return FREE_PREVIEW_NOTICE in " ".join(self.description.lower().split())
 
 
 class Segment(BaseModel):

@@ -44,8 +44,8 @@ Trade media with an industry-friendly, sponsor-supported view.
 ## Stats
 
 - Catalogued episodes: 273
-- Episode notes: 8
-- Transcripts: 7
+- Episode notes: 9
+- Transcripts: 9
 - Mined episodes: 0
 
 ## Episodes
@@ -54,6 +54,7 @@ Trade media with an industry-friendly, sponsor-supported view.
 - [[Factor This 2026-10-08 PJM's energy emergency Factor This Policycast]]
 - [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast]]
 - [[Factor This 2026-08-07 This Week in Cleantech (08 07 2026) - With speed to power in mind, data centers]]
+- [[Factor This 2026-07-10 This Week in Cleantech (07 10 2026) - As IRA subsidies wind down, clean energy]]
 - [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to]]
 - [[Factor This 2025-10-31 This Week in Cleantech (10 31 2025) - Are data centers really to blame for]]
 - [[Factor This 2025-09-08 California utility reflects on learnings from the largest virtual power plant]]

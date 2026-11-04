@@ -38,8 +38,8 @@ Trade group for competitive power suppliers, so it argues for markets that pay t
 ## Stats
 
 - Catalogued episodes: 78
-- Episode notes: 7
-- Transcripts: 7
+- Episode notes: 8
+- Transcripts: 8
 - Mined episodes: 0
 
 ## Episodes
@@ -51,3 +51,4 @@ Trade group for competitive power suppliers, so it argues for markets that pay t
 - [[Energy Solutions A Podcast From EPSA 2025-08-05 Forecasting the Future EIA Data on Electricity, Policy]]
 - [[Energy Solutions A Podcast From EPSA 2025-04-28 EPSA Live Energy Regulators and the Power Surge FERC's]]
 - [[Energy Solutions A Podcast From EPSA 2024-05-15 Former FERC Chair Shares the Scoop on Power Markets]]
+- [[Energy Solutions A Podcast From EPSA 2024-04-19 NERC’s Jim Robb on Power Grid Reliability and Security]]

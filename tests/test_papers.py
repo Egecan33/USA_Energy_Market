@@ -782,9 +782,7 @@ def test_targeted_curated_identity_survives_forced_and_failed_refresh(api, clien
     second = open_doc(CLOSED.id, openalex_id="W2")
     report = papers.report_doc(REPORT).model_copy(update={"title": "Old report"})
     write_catalog(bad, second, report)
-    other = api.get(f"{OPENALEX}/doi:{CLOSED_DOI}").respond(
-        json=load("openalex_closed_abstract")
-    )
+    other = api.get(f"{OPENALEX}/doi:{CLOSED_DOI}").respond(json=load("openalex_closed_abstract"))
     route = api.get(f"{OPENALEX}/doi:{GOLD_DOI}")
     if status == 200:
         route.respond(json=load("openalex_gold_pdf"))
@@ -2037,11 +2035,14 @@ def test_blank_page_keeps_later_pages_on_their_real_numbers(monkeypatch):
     assert note.body.index("<!-- page 3 -->") < note.body.index("gamma")
 
 
-@pytest.mark.parametrize(("last_page_words", "written"), [(50, True), (49, False)])
-def test_scan_bar_is_an_average_of_fifty_words_per_page(monkeypatch, last_page_words, written):
+@pytest.mark.parametrize(("last_page_words", "written"), [(25, True), (24, False)])
+def test_scan_bar_is_an_average_of_twenty_five_words_per_page(
+    monkeypatch, last_page_words, written
+):
+    # Slide decks and fact sheets carry 30 to 45 real words a page; a scan carries none.
     write_catalog(open_doc())
     hold_pdf()
-    output = f"{prose('alpha', 50)}\f{prose('beta', 50)}\f{prose('gamma', last_page_words)}\f"
+    output = f"{prose('alpha', 25)}\f{prose('beta', 25)}\f{prose('gamma', last_page_words)}\f"
     fake_pdftotext(monkeypatch, output)
 
     summary = papers.extract_all()
@@ -2074,7 +2075,7 @@ def test_cover_page_with_short_stamps_does_not_pass_as_text(monkeypatch):
     assert not text_path().exists()
 
 
-@pytest.mark.parametrize(("body_words", "written"), [(50, True), (49, False)])
+@pytest.mark.parametrize(("body_words", "written"), [(25, True), (24, False)])
 def test_scan_bar_counts_the_words_left_after_cleaning(monkeypatch, body_words, written):
     write_catalog(open_doc())
     hold_pdf()
@@ -2085,6 +2086,136 @@ def test_scan_bar_counts_the_words_left_after_cleaning(monkeypatch, body_words, 
     papers.extract_all()
 
     assert text_path().exists() is written
+
+
+def test_a_garbled_font_layer_counts_as_scanned(monkeypatch):
+    # A Ghostscript-substituted font turns words into runs like this, 37 a page in the real case.
+    runs = ["89R&1!'M!1$@J&%2!", "&9%7!*27&#!,+!27&!", "i*$#27?!89+3!*4!", "2*!12$>3(!!!"]
+    pages = [
+        " ".join(f"{run}{page}{tail}" for tail in "abcdefghijklmno" for run in runs)
+        for page in "xyz"
+    ]
+    write_catalog(open_doc())
+    hold_pdf()
+    fake_pdftotext(monkeypatch, "".join(f"{page}\f" for page in pages))
+
+    summary = papers.extract_all()
+
+    assert (summary.extracted, summary.needs_ocr) == (0, 1)
+    assert not text_path().exists()
+
+
+def test_a_sparse_slide_deck_is_text(monkeypatch):
+    write_catalog(open_doc())
+    hold_pdf()
+    slides = [
+        "Wind capacity additions by region, 2025 (GW). Source: LBNL interconnection data.",
+        "Turbine nameplate, hub height and rotor diameter keep rising across vintages.",
+        "Levelized PPA prices by contract year, in 2025 dollars per megawatt-hour.",
+    ]
+    fake_pdftotext(
+        monkeypatch,
+        "".join(f"{slide} {prose('slide' + 'abc'[n], 18)}\f" for n, slide in enumerate(slides)),
+    )
+
+    assert papers.extract_all().extracted == 1
+
+
+def fake_ocr(monkeypatch, *page_texts: str) -> list:
+    """Replace pdftoppm and tesseract. pdftoppm leaves one image per page, as the real one does."""
+    calls = []
+
+    def run(command, **options):
+        calls.append(command)
+        if command[0] == "pdftoppm":
+            prefix = Path(command[-1])
+            for number in range(1, len(page_texts) + 1):
+                prefix.with_name(f"{prefix.name}-{number:02d}.png").write_bytes(b"png")
+            return subprocess.CompletedProcess(command, 0, stdout=b"", stderr=b"")
+        if command[0] == "pdftotext":  # The scan's text layer is empty.
+            return subprocess.CompletedProcess(command, 0, stdout=b"", stderr=b"")
+        assert command[0] == "tesseract"
+        number = int(Path(command[1]).stem.rsplit("-", 1)[1])
+        stdout = page_texts[number - 1].encode("utf-8")
+        return subprocess.CompletedProcess(command, 0, stdout=stdout, stderr=b"")
+
+    monkeypatch.setattr("subprocess.run", run)
+    return calls
+
+
+def flag_for_ocr(doc_id: str = "a") -> None:
+    write_catalog(open_doc(doc_id).model_copy(update={"needs_ocr": True}))
+    hold_pdf(doc_id)
+
+
+def test_ocr_reads_a_flagged_scan_into_a_marked_file(monkeypatch):
+    flag_for_ocr()
+    calls = fake_ocr(monkeypatch, prose("alpha"), "", prose("gamma"))
+
+    summary = papers.extract_all(ocr=True)
+
+    assert (summary.extracted, summary.needs_ocr) == (1, 0)
+    note = read_note(text_path())
+    assert note.meta == {"id": "a", "title": "Title a", "pages": 3, "ocr": "tesseract"}
+    assert markers(note.body) == ["1", "2", "3"]
+    assert note.body.index("alpha") < note.body.index("<!-- page 3 -->") < note.body.index("gamma")
+    assert not catalog()["a"].needs_ocr
+    assert calls[0][0] == "pdftotext"
+    assert calls[1][:5] == ["pdftoppm", "-r", "300", "-gray", "-png"]
+    assert calls[1][5] == str(pdf_path("a"))
+    assert [call[0] for call in calls[2:]] == ["tesseract"] * 3
+
+
+def test_a_flagged_doc_whose_text_layer_now_passes_is_not_read_by_ocr(monkeypatch):
+    flag_for_ocr()
+    calls = fake_pdftotext(monkeypatch, prose("alpha", 30) + "\f")
+
+    assert papers.extract_all(ocr=True).extracted == 1
+    assert [command[0] for command, _ in calls] == ["pdftotext"]
+    assert "ocr" not in read_note(text_path()).meta
+    assert not catalog()["a"].needs_ocr
+
+
+def test_ocr_orders_pages_by_number_past_nine(monkeypatch):
+    flag_for_ocr()
+    texts = [prose(word) for word in "abcdefghijk"]
+    fake_ocr(monkeypatch, *texts)
+
+    papers.extract_all(ocr=True)
+
+    body = read_note(text_path()).body
+    assert body.index("j j j") < body.index("<!-- page 11 -->") < body.index("k k k")
+
+
+def test_ocr_that_reads_nothing_keeps_the_flag(monkeypatch):
+    flag_for_ocr()
+    fake_ocr(monkeypatch, "", "", "")
+
+    summary = papers.extract_all(ocr=True, log=(lines := []).append)
+
+    assert (summary.extracted, summary.needs_ocr) == (0, 1)
+    assert lines == ["needs-ocr a"]
+    assert not text_path().exists()
+    assert catalog()["a"].needs_ocr
+
+
+def test_without_ocr_a_flagged_scan_is_left_alone(monkeypatch):
+    flag_for_ocr()
+    calls = fake_ocr(monkeypatch, prose("alpha"))
+
+    summary = papers.extract_all()
+
+    assert calls == []
+    assert summary.skipped == 1
+
+
+@needs_poppler
+@pytest.mark.skipif(shutil.which("tesseract") is None, reason="tesseract is not installed")
+def test_ocr_reads_a_real_rendered_page():
+    flag_for_ocr()  # sample.pdf is digital, but OCR of its rendered pages must still read it.
+
+    assert papers.extract_all(ocr=True).extracted == 1
+    assert "argument" in read_note(text_path()).body
 
 
 def test_empty_output_counts_as_scanned(monkeypatch):

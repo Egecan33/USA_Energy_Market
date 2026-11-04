@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2021-08-25'
 duration_min: 21
 episode_url: https://soundcloud.com/user-755104578/96-the-benefits-of-aeroderivative-gas-turbines
+transcript: '[[The POWER Podcast 2021-08-25 96. The Benefits of Mobile Aero-derivative Gas Turbines for Power (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2021-08-25 · [Listen](https://soundcloud.com/user-755104578/96-the-benefits-of-aeroderivative-gas-turbines)
+[[The POWER Podcast]] · 2021-08-25 · [Listen](https://soundcloud.com/user-755104578/96-the-benefits-of-aeroderivative-gas-turbines) · [[The POWER Podcast 2021-08-25 96. The Benefits of Mobile Aero-derivative Gas Turbines for Power (Transcript)|Transcript]]
 
 If you’ve flown on a commercial airplane, you’ve likely sat within a hundred feet of an operating gas turbine engine. Gas turbines have been used to power aircraft since the 1940s. But gas turbines like those on airplanes are also used for generating electricity. These designs are known as aero-derivative gas turbines and occupy a special place in the power market.
 Aero-derivative gas turbines are popular because of their reliability, efficiency, and flexibility. They are significantly lighter, respond faster, and have a smaller footprint than their heavy-duty counterparts, which makes them much easier to utilize for temporary purposes and in applications that require mobility.

@@ -34,13 +34,14 @@ Price reporter's editorial view that also promotes S&P assessments.
 ## Stats
 
 - Catalogued episodes: 543
-- Episode notes: 45
-- Transcripts: 45
+- Episode notes: 46
+- Transcripts: 46
 - Mined episodes: 0
 
 ## Episodes
 
 - [[Oil Markets 2026-10-01 Middle East supply concerns strengthen market for Russian oil]]
+- [[Oil Markets 2026-08-06 When the river runs dry how low Rhine water levels are reshaping Europe's oil]]
 - [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns]]
 - [[Oil Markets 2026-07-02 How have European fuel oil markets responded to the Middle Eastern conflict]]
 - [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American]]

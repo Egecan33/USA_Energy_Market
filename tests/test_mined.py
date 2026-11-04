@@ -8,6 +8,7 @@ from pathlib import Path
 import pytest
 from typer.testing import CliRunner
 
+from kb.citations import cite
 from kb.commands import mined as mined_command
 from kb.config import get_paths
 from kb.io import write_jsonl, write_model
@@ -875,6 +876,47 @@ def test_at_copied_from_a_block_bumped_within_one_second_resolves_to_that_block(
     assert view.block_for("00:00:06") == "t000006"
 
 
+def one_second_cues(source="publisher-rss", count=60):
+    """Columbia's VTT shape: every paragraph squeezed into its own one-second cue."""
+    segments = [Segment(start=i, end=i + 1, text=f"Paragraph {i}.") for i in range(count)]
+    return make_transcript(segments).model_copy(update={"source": source})
+
+
+def test_one_second_publisher_cues_on_a_long_episode_are_placeholder_timing():
+    assert TranscriptView(one_second_cues(), duration_sec=2600).placeholder_timing
+
+
+@pytest.mark.parametrize(
+    ("transcript", "duration_sec"),
+    [
+        (one_second_cues(source="asr-parakeet"), 2600),
+        (one_second_cues(), None),
+        (one_second_cues(), 300),
+        (one_second_cues(count=700), 2600),
+    ],
+    ids=["asr-measures-its-own-audio", "unknown-length", "short-episode", "covers-the-episode"],
+)
+def test_timing_is_trusted_unless_a_publisher_timeline_covers_a_sliver(transcript, duration_sec):
+    assert not TranscriptView(transcript, duration_sec=duration_sec).placeholder_timing
+
+
+def test_untimed_text_is_never_placeholder_timing():
+    untimed = make_transcript([Segment(text="No times here.")])
+    assert not TranscriptView(untimed, duration_sec=2600).placeholder_timing
+
+
+@pytest.mark.parametrize(
+    ("block", "timed", "label"),
+    [
+        ("t000102", True, "Show 1:02"),
+        ("t000102", False, "Show untimed"),
+        ("p0012", False, "Show ¶12"),
+    ],
+)
+def test_cite_labels_placeholder_times_as_untimed(block, timed, label):
+    assert cite("Note", block, "Show", timed=timed) == f"[[Note#^{block}|{label}]]"
+
+
 # Concepts
 
 
@@ -1246,6 +1288,17 @@ def test_todo_lists_episodes_by_rank_then_documents(kb_root):
     ]
 
 
+def test_todo_puts_a_free_preview_after_full_episodes(kb_root):
+    catalog = get_paths().catalog_episodes / "gridtalk.jsonl"
+    rows = [json.loads(line) for line in catalog.read_text(encoding="utf-8").splitlines()]
+    preview = {"description": "This is a free preview of a paid episode."}
+    write_jsonl(catalog, [{**row, **preview} if row["id"] == GAS else row for row in rows])
+    assert output_lines(run("todo", "--kind", "episode"))[:-1] == [
+        f"episode {STORAGE}",
+        f"episode {GAS}",
+    ]
+
+
 def test_todo_kind_filters(kb_root):
     assert output_lines(run("todo", "--kind", "doc"))[:-1] == [f"doc {PENDING_PAPER}"]
     assert output_lines(run("todo", "--kind", "episode"))[:-1] == [
@@ -1366,6 +1419,28 @@ def test_packet_gives_a_description_as_feeds_stored_it(kb_root):
     assert packet_fields(run("packet", TIMED))["description"] == (
         f"Why capacity prices jumped {stored}"
     )
+
+
+SUBSTACK_PREVIEW = (
+    "This is a free preview of a paid episode. To hear more, visit www.volts.wtf\n\n"
+    "Chapters:\n\n00:00 – Introduction\n\n1:09:24 – What if AI is a bubble?"
+)
+
+
+def test_packet_warns_that_a_free_preview_covers_only_part_of_the_episode(kb_root):
+    paths = get_paths()
+    catalog = paths.catalog_episodes / "gridtalk.jsonl"
+    rows = [json.loads(line) for line in catalog.read_text(encoding="utf-8").splitlines()]
+    preview = {"description": SUBSTACK_PREVIEW}
+    write_jsonl(catalog, [{**row, **preview} if row["id"] == TIMED else row for row in rows])
+    assert packet_fields(run("packet", TIMED))["coverage"] == (
+        "free preview of a paid episode: the public audio and this transcript stop early; "
+        "do not treat absent topics as absent from the episode"
+    )
+
+
+def test_packet_of_a_full_episode_has_no_coverage_warning(kb_root):
+    assert "coverage" not in packet_fields(run("packet", TIMED))
 
 
 TERMINAL_CONTROLS = ["\x00", "\x07", "\x1b", "\x7f", "\x9b", "\x9d", "‮", "⁦"]

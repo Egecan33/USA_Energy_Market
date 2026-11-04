@@ -44,8 +44,8 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 ## Stats
 
 - Catalogued episodes: 462
-- Episode notes: 60
-- Transcripts: 44
+- Episode notes: 63
+- Transcripts: 53
 - Mined episodes: 0
 
 ## Episodes
@@ -80,10 +80,13 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 - [[Transmission 2025-09-09 Why Energy Trading Must Evolve for the Renewable Era with Rasmus Rode Mosbæk]]
 - [[Transmission 2025-09-04 Alleviating grid stresses with virtual power plants, with Michael Lynch (Enel X) 2]]
 - [[Transmission 2025-09-04 Alleviating grid stresses with virtual power plants, with Michael Lynch (Enel X)]]
+- [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy]]
 - [[Transmission 2025-07-15 Why Upgrading Pumped Hydro Is Key to Grid Flexibility with Delphine 2]]
 - [[Transmission 2025-07-15 Why Upgrading Pumped Hydro Is Key to Grid Flexibility with Delphine]]
 - [[Transmission 2025-06-18 Unlocking capital for battery projects in the NEM with Niall Brady (Head of 2]]
 - [[Transmission 2025-06-18 Unlocking capital for battery projects in the NEM with Niall Brady (Head of]]
+- [[Transmission 2025-06-03 Smart Devices, Smarter Grids Unlocking Behind-the-Meter Flexibility with Karl]]
+- [[Transmission 2025-04-15 Distributed batteries for grid resilience Zach Dell (CEO & Founder @ Base Power)]]
 - [[Transmission 2025-04-01 Developing BESS - from greenfield to grid with Ravi Sharma (Director of 2]]
 - [[Transmission 2025-04-01 Developing BESS - from greenfield to grid with Ravi Sharma (Director of]]
 - [[Transmission 2025-03-19 Unlocking Italy’s battery energy storage market - with Mahael Fedele (Sphera 2]]

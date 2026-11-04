@@ -47,8 +47,8 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 ## Stats
 
 - Catalogued episodes: 463
-- Episode notes: 71
-- Transcripts: 71
+- Episode notes: 72
+- Transcripts: 72
 - Mined episodes: 18
 
 ## Episodes
@@ -102,6 +102,7 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 - [[Volts 2024-12-18 Should we put utilities in charge of distributed energy]]
 - [[Volts 2024-12-13 Time to stop taking hydropower for granted]]
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP]]
+- [[Volts 2024-09-11 This new organization wants to remake PUCs for the energy transition]]
 - [[Volts 2024-05-24 FERC's new rule and other exciting transmission news]]
 - [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast]]
 - [[Volts 2024-04-03 Now is the time for distributed energy]]

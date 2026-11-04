@@ -5,13 +5,14 @@ show: Going Nuclear with Justin Huhn and Trevor Hall
 date: '2026-10-26'
 duration_min: 33
 episode_url: https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/The-Uranium-Market-Is-Sending-Two-Very-Different-Signals-e3r4s2s
+transcript: '[[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-26 The Uranium Market Is Sending Two Very (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Going Nuclear with Justin Huhn and Trevor Hall]] · 2026-10-26 · [Listen](https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/The-Uranium-Market-Is-Sending-Two-Very-Different-Signals-e3r4s2s)
+[[Going Nuclear with Justin Huhn and Trevor Hall]] · 2026-10-26 · [Listen](https://podcasters.spotify.com/pod/show/goingnuclear1/episodes/The-Uranium-Market-Is-Sending-Two-Very-Different-Signals-e3r4s2s) · [[Going Nuclear with Justin Huhn and Trevor Hall 2026-10-26 The Uranium Market Is Sending Two Very (Transcript)|Transcript]]
 
 On this episode of Going Nuclear, hosts Trevor Hall of the Clear Commodity Network and Justin Huhn of Uranium Insider examine the sharp correction in uranium mining stocks, the forces driving indiscriminate selling across the nuclear energy sector, and why the underlying fundamentals of the uranium market may be stronger than equity prices suggest.
 

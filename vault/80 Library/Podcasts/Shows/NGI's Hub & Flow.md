@@ -36,8 +36,8 @@ Trade press selling market data to gas professionals, so it reflects the industr
 ## Stats
 
 - Catalogued episodes: 100
-- Episode notes: 47
-- Transcripts: 47
+- Episode notes: 48
+- Transcripts: 48
 - Mined episodes: 4
 
 ## Episodes
@@ -84,6 +84,7 @@ Trade press selling market data to gas professionals, so it reflects the industr
 - [[NGI's Hub & Flow 2025-03-03 Mind the Gap Widening Natural Gas Storage Deficits Create Urgent Summer]]
 - [[NGI's Hub & Flow 2025-02-25 How Will the Trump Administration Impact the Global Natural Gas Market A]]
 - [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest]]
+- [[NGI's Hub & Flow 2024-05-20 AI-Intensive Data Centers -- How Much Will Natural Gas Contribute as Energy]]
 - [[NGI's Hub & Flow 2024-04-25 Inside the Political Firestorm Assessing the Impacts of Biden's LNG Pause]]
 - [[NGI's Hub & Flow 2024-02-12 LNG in Focus Will the Red Sea Attacks Affect Global Natural Gas Markets]]
 - [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance]]

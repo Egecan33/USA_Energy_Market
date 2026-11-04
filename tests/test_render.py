@@ -22,6 +22,7 @@ from kb.notes import iter_notes, read_note
 from kb.registry import load_taxonomy
 from kb.render import KINDS, UnknownShow, render_vault
 from kb.render import writer as writer_module
+from kb.render.podcasts import PLACEHOLDER_WARNING, PREVIEW_WARNING
 from kb.stubs import create_stubs
 
 FIXTURES = Path(__file__).parent / "fixtures" / "render"
@@ -737,6 +738,83 @@ def test_an_unmined_episode_is_a_seed_with_metadata_and_description(paths):
     )
 
 
+PREVIEW_NOTICE = "This is a free preview of a paid episode. To hear more, visit example.com"
+
+
+def mark_preview(paths, title_word):
+    def change(rows):
+        for row in rows:
+            if title_word in row["title"]:
+                row["description"] = f"{PREVIEW_NOTICE}\n\n{row.get('description', '')}"
+
+    edit_catalog(paths, change)
+
+
+def test_a_free_preview_episode_says_its_transcript_is_partial(paths):
+    mark_preview(paths, "Gas Basis")
+    render(paths)
+    title = "Grid Talk 2024-08-15 Gas Basis"
+    note = read_note(episode_note(paths, title))
+    assert note.meta["coverage"] == "free-preview"
+    assert note.body.startswith(PREVIEW_WARNING)
+    transcript = read_note(paths.lib_transcripts / "Grid Talk" / f"{title} (Transcript).md")
+    assert transcript.meta["coverage"] == "free-preview"
+    assert PREVIEW_WARNING in transcript.body
+
+
+def test_a_mined_free_preview_keeps_the_warning_above_its_summary(paths):
+    mark_preview(paths, "Capacity")
+    render(paths)
+    note = read_note(episode_note(paths))
+    assert note.meta["coverage"] == "free-preview"
+    assert note.body.startswith(PREVIEW_WARNING)
+
+
+def give_capacity_a_placeholder_timeline(paths):
+    """Columbia's shape: an hour of talk in one-second cues that end two minutes in."""
+    cues = [
+        Segment(start=i, end=i + 1, speaker="Ann Rivera", text=f"Paragraph {i} on capacity.")
+        for i in range(120)
+    ]
+    replace_transcript(paths, cues, episode_id=CAPACITY)
+    edit_catalog(
+        paths,
+        lambda rows: [row.update(duration_sec=3600) for row in rows if row["id"] == CAPACITY],
+    )
+
+
+def test_citations_into_a_placeholder_timeline_say_untimed(paths):
+    give_capacity_a_placeholder_timeline(paths)
+    render(paths)
+    body = read_note(episode_note(paths)).body
+    assert re.search(
+        rf"\[\[{re.escape(CAPACITY_TRANSCRIPT)}#\^t\d{{6}}\|Grid Talk untimed\]\]", body
+    )
+    assert not re.search(r"\|Grid Talk \d+:\d\d\]\]", body)
+
+
+def test_a_placeholder_timeline_transcript_shows_no_times(paths):
+    give_capacity_a_placeholder_timeline(paths)
+    render(paths)
+    note = read_note(transcript_note(paths, CAPACITY_TRANSCRIPT))
+    assert note.meta["timing"] == "placeholder"
+    assert PLACEHOLDER_WARNING in note.body
+    assert "**[" not in note.body
+    assert re.search(r" \^t\d{6}$", note.body, re.MULTILINE)
+
+
+def test_a_real_timeline_keeps_its_times(paths):
+    render(paths)
+    note = read_note(transcript_note(paths, CAPACITY_TRANSCRIPT))
+    assert "timing" not in note.meta
+    assert "|Grid Talk 1:02]]" in read_note(episode_note(paths)).body
+
+
+def test_a_full_episode_carries_no_coverage_field(paths):
+    render(paths)
+    assert "coverage" not in read_note(episode_note(paths)).meta
+
+
 def test_a_stub_with_a_transcript_links_it(paths):
     render(paths)
     title = "Grid Talk 2024-08-15 Gas Basis"
@@ -1416,9 +1494,7 @@ def test_two_episodes_with_one_sanitized_title_do_not_overwrite_each_other(paths
 def test_a_collision_on_the_longest_title_stays_within_the_name_limit(paths):
     title = " ".join(["Word"] * 30)
     entries = [{"id": "one", "title": title}, {"id": "two", "title": title}]
-    (paths.registry / "books.yaml").write_text(
-        yaml.safe_dump({"books": entries}), encoding="utf-8"
-    )
+    (paths.registry / "books.yaml").write_text(yaml.safe_dump({"books": entries}), encoding="utf-8")
     render(paths, kinds=["books"])
     names = sorted(path.stem for path in paths.lib_books.glob("*.md"))
     assert len(names) == 2
@@ -1466,9 +1542,7 @@ def test_a_second_run_writes_nothing(paths):
 
 def test_rendering_is_deterministic_across_fresh_runs(paths, tmp_path, monkeypatch):
     render(paths)
-    first = {
-        path.relative_to(paths.vault): path.read_bytes() for path in iter_notes(paths.vault)
-    }
+    first = {path.relative_to(paths.vault): path.read_bytes() for path in iter_notes(paths.vault)}
     other = tmp_path / "other"
     shutil.copytree(FIXTURES, other)
     monkeypatch.setenv("KB_ROOT", str(other))

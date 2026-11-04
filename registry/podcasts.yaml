@@ -310,7 +310,8 @@ shows:
     relevance_filter: false
   - id: usea-power-sector
     name: USEA Power Sector Podcast
-    hosts: []
+    # Named as interviewer in 289 of 327 catalogued descriptions (2026-11-04).
+    hosts: [Herman K. Trabish]
     publisher: United States Energy Association
     rss: https://anchor.fm/s/f4299cb8/podcast/rss
     apple_id: 1778696682

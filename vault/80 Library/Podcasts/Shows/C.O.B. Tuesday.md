@@ -46,8 +46,8 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 ## Stats
 
 - Catalogued episodes: 393
-- Episode notes: 100
-- Transcripts: 100
+- Episode notes: 101
+- Transcripts: 101
 - Mined episodes: 28
 
 ## Episodes
@@ -152,3 +152,4 @@ Run by Veriten, an energy research and investment platform, so it is investor-mi
 - [[C.O.B. Tuesday 2022-09-28 The Largest Private Debt Fund In The Energy Space Featuring Jigar Shah, U.S]]
 - [[C.O.B. Tuesday 2022-08-31 Striking The Balance How And Where Will Oil & Gas Producers Deploy Their Cash]]
 - [[C.O.B. Tuesday 2022-05-20 No One Is Focused On Capacity Featuring David Tudor, Associated Electric]]
+- [[C.O.B. Tuesday 2022-03-23 Going from C.A.R.E. to R.A.C.E., and Being Prepared for Dunkelflaute!]]

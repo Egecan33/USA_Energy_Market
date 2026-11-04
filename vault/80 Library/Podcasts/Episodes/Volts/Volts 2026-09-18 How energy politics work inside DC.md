@@ -6,11 +6,15 @@ date: '2026-09-18'
 duration_min: 15
 episode_url: https://www.volts.wtf/p/how-energy-politics-work-inside-dc
 transcript: '[[Volts 2026-09-18 How energy politics work inside DC (Transcript)]]'
+coverage: free-preview
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
+
+> [!warning] Free preview
+> The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
 [[Volts]] · 2026-09-18 · [Listen](https://www.volts.wtf/p/how-energy-politics-work-inside-dc) · [[Volts 2026-09-18 How energy politics work inside DC (Transcript)|Transcript]]
 

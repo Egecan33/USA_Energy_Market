@@ -24,7 +24,9 @@
     "sources": { "type": "array", "items": { "type": "string" } },
     "generated": { "type": "boolean", "description": "True for notes owned by `kb render`. Hand edits are overwritten." },
     "confidence": { "enum": ["low", "medium", "high"] },
-    "signal": { "type": "integer", "minimum": 1, "maximum": 5 }
+    "signal": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "timing": { "enum": ["placeholder"], "description": "Set on transcripts whose publisher times are placeholders; citations into them say untimed." },
+    "coverage": { "enum": ["free-preview"], "description": "Set on episodes and transcripts whose public audio is only the preview of a paid episode." }
   },
   "allOf": [
     {

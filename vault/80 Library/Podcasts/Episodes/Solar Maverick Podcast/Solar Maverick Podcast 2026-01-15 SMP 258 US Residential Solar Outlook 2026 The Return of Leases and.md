@@ -5,13 +5,14 @@ show: Solar Maverick Podcast
 date: '2026-01-15'
 duration_min: 45
 episode_url: https://solarmaverick.podbean.com/e/smp-258-us-residential-solar-outlook-2026-the-return-of-leases-and-the-rise-of-storage/
+transcript: '[[Solar Maverick Podcast 2026-01-15 SMP 258 US Residential Solar Outlook 2026 The Return of Leases and (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Solar Maverick Podcast]] · 2026-01-15 · [Listen](https://solarmaverick.podbean.com/e/smp-258-us-residential-solar-outlook-2026-the-return-of-leases-and-the-rise-of-storage/)
+[[Solar Maverick Podcast]] · 2026-01-15 · [Listen](https://solarmaverick.podbean.com/e/smp-258-us-residential-solar-outlook-2026-the-return-of-leases-and-the-rise-of-storage/) · [[Solar Maverick Podcast 2026-01-15 SMP 258 US Residential Solar Outlook 2026 The Return of Leases and (Transcript)|Transcript]]
 
 In this episode of the Solar Maverick Podcast, host Benoy Thanjan is joined by returning guest and co-host Nate Jovanelly, CEO and Founder of Sunraise Capital, for a deep dive into the US Residential Solar Outlook for 2026.
 

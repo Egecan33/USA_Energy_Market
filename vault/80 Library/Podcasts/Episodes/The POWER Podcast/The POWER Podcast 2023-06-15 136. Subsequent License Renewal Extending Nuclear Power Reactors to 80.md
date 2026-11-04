@@ -5,13 +5,14 @@ show: The POWER Podcast
 date: '2023-06-15'
 duration_min: 29
 episode_url: https://soundcloud.com/user-755104578/136-subsequent-license-renewal-extending-nuclear-power-reactors-to-80-years-of-operation-and-maybe-more
+transcript: '[[The POWER Podcast 2023-06-15 136. Subsequent License Renewal Extending Nuclear Power Reactors to 80 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[The POWER Podcast]] · 2023-06-15 · [Listen](https://soundcloud.com/user-755104578/136-subsequent-license-renewal-extending-nuclear-power-reactors-to-80-years-of-operation-and-maybe-more)
+[[The POWER Podcast]] · 2023-06-15 · [Listen](https://soundcloud.com/user-755104578/136-subsequent-license-renewal-extending-nuclear-power-reactors-to-80-years-of-operation-and-maybe-more) · [[The POWER Podcast 2023-06-15 136. Subsequent License Renewal Extending Nuclear Power Reactors to 80 (Transcript)|Transcript]]
 
 The [[Nuclear Regulatory Commission]] (NRC) issues licenses for commercial power reactors to operate for up to 40 years. These licenses can be renewed for an additional 20 years at a time.
 As of June 15, 2023, 87 of the 92 commercially operating nuclear reactors in the U.S. have had their licenses extended to 60 years. Furthermore, owners can apply for [[Subsequent License Renewal|subsequent license renewal]] (SLR), which would authorize units to operate for another 20 years. Among owners interested in this option is the [[Tennessee Valley Authority]] (TVA), which has said it plans to submit SLR applications for its Browns Ferry reactors by December 2023.

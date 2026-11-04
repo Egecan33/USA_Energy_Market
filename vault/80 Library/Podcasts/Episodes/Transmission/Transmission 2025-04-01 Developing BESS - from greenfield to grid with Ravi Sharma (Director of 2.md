@@ -5,13 +5,14 @@ show: Transmission
 date: '2025-04-01'
 duration_min: 33
 episode_url: https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6sc1qyxw5
+transcript: '[[Transmission 2025-04-01 Developing BESS - from greenfield to grid with Ravi Sharma (Director of 2 (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Transmission]] · 2025-04-01 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6sc1qyxw5)
+[[Transmission]] · 2025-04-01 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=u6sc1qyxw5) · [[Transmission 2025-04-01 Developing BESS - from greenfield to grid with Ravi Sharma (Director of 2 (Transcript)|Transcript]]
 
 The strategy for developing [[Battery Energy Storage System|battery storage]] sites is unique to each individual project. From securing suitable land to obtaining a grid connection, every step plays a crucial role in creating the right conditions for a viable site. A developer’s expertise is essential in navigating these complexities, ensuring a project's success long before it becomes operational.
 

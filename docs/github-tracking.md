@@ -44,6 +44,13 @@ Track discoveries as separate issues when they require an independent fix or aud
 | [#30](https://github.com/Tideseed/USA_Energy_Market/issues/30) | Preserve case-sensitive short aliases in no_autolink propagation |
 | [#31](https://github.com/Tideseed/USA_Energy_Market/issues/31) | Keep document bibliography and supplied text version provenance consistent |
 | [#32](https://github.com/Tideseed/USA_Energy_Market/issues/32) | Audit podcast audio/video editions and avoid redundant video ASR |
+| [#33](https://github.com/Tideseed/USA_Energy_Market/issues/33) | Build usgrid: an eptr2-style US market data system over gridstatus |
+
+2026-11-04 batch: ASR finished (`2f182f2`). Selection now drops a video edition when the same
+show publishes the same title, date and length as audio (#32: 28 Transmission duplicates out,
+35 episodes in). Free previews of paid episodes are flagged in packets and notes and mined last
+(#6). Placeholder publisher timelines are cited `untimed` (#5: all 27 Columbia candidates).
+Registry hosts mean usual show hosts; the mining guide covers interim hosts (#12).
 
 The language foundation is on main at `83949de`, main CI `41362881890` green. Issues #1 and
 #13–#23 closed on integration. English lesson prose (#2) remains separate: the first four

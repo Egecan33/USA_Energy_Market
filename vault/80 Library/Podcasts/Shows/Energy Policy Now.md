@@ -43,8 +43,8 @@ Academic policy center at Penn; interviews lean toward climate policy and market
 ## Stats
 
 - Catalogued episodes: 237
-- Episode notes: 30
-- Transcripts: 30
+- Episode notes: 31
+- Transcripts: 31
 - Mined episodes: 0
 
 ## Episodes
@@ -77,5 +77,6 @@ Academic policy center at Penn; interviews lean toward climate policy and market
 - [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid]]
 - [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community]]
 - [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience]]
+- [[Energy Policy Now 2018-04-30 Distributed Energy's Cyber Risk]]
 - [[Energy Policy Now 2017-12-12 Grid Operator PJM Talks Details of Energy Price Formation]]
 - [[Energy Policy Now 2017-03-14 Clearing the Air - Carbon Tax or Cap and Trade]]

@@ -36,7 +36,7 @@ Independent oil market commentators with a pro-hydrocarbon tilt.
 
 - Catalogued episodes: 180
 - Episode notes: 7
-- Transcripts: 6
+- Transcripts: 7
 - Mined episodes: 0
 
 ## Episodes

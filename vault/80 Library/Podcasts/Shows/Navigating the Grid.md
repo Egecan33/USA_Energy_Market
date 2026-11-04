@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -37,10 +37,11 @@ Asset services vendor marketing to owners.
 ## Stats
 
 - Catalogued episodes: 42
-- Episode notes: 1
-- Transcripts: 1
+- Episode notes: 2
+- Transcripts: 2
 - Mined episodes: 0
 
 ## Episodes
 
 - [[Navigating the Grid 2026-05-12 Featured in The Solar Maverick Podcast What Solar Developers Need To]]
+- [[Navigating the Grid 2026-03-05 $1,000,000 PER DAY NERC Compliance Deadline 2026 - featured in Clean]]

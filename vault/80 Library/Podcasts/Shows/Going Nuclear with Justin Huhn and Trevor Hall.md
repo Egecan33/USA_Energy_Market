@@ -41,7 +41,7 @@ Investor hosts, bullish on uranium.
 
 - Catalogued episodes: 39
 - Episode notes: 6
-- Transcripts: 5
+- Transcripts: 6
 - Mined episodes: 0
 
 ## Episodes

@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -43,14 +43,15 @@ European lens, pro-renewables, from hosts who work on energy deals.
 ## Stats
 
 - Catalogued episodes: 211
-- Episode notes: 12
-- Transcripts: 12
+- Episode notes: 13
+- Transcripts: 13
 - Mined episodes: 0
 
 ## Episodes
 
 - [[Redefining Energy 2026-10-19 251. Fission Impossible the SMR Gamble - Oct26]]
 - [[Redefining Energy 2026-09-07 245. BESS Who is making money - Sep26]]
+- [[Redefining Energy 2026-08-24 243. From EVs to BESS Why capital is flowing to batteries - Aug26]]
 - [[Redefining Energy 2026-07-06 236. The Bankability of Energy Storage (Solar Power Summit) - Jul26]]
 - [[Redefining Energy 2026-04-20 225. US Utilities vs Hyperscalers - Apr26]]
 - [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26]]

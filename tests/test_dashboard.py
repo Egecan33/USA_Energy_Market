@@ -726,6 +726,27 @@ def test_evidence_items_carry_their_source_and_citation(paths):
     assert untimed["citation"] == "Grid Talk ¶12"
 
 
+def test_evidence_from_a_placeholder_timeline_is_cited_untimed(paths):
+    transcript = paths.transcripts / "gridtalk" / f"{CAPACITY}.json"
+    data = json.loads(transcript.read_text(encoding="utf-8"))
+    data["source"] = "publisher-rss"
+    data["segments"] = [
+        {"start": i, "end": i + 1, "speaker": None, "text": f"Paragraph {i}."} for i in range(120)
+    ]
+    transcript.write_text(json.dumps(data), encoding="utf-8")
+    catalog = paths.catalog_episodes / "gridtalk.jsonl"
+    rows = [json.loads(line) for line in catalog.read_text(encoding="utf-8").splitlines()]
+    for row in rows:
+        if row["id"] == CAPACITY:
+            row["duration_sec"] = 3600
+    catalog.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
+
+    _, built = build(paths)
+    citations = {item["text"]: item["citation"] for item in built["evidence"]["items"]}
+    assert citations["Capacity prices rose tenfold in one auction."] == "Grid Talk untimed"
+    assert "Grid Talk ¶12" in citations.values()
+
+
 def test_a_broken_extraction_is_skipped(paths):
     (paths.mined_episodes / "broken.json").write_text("{not json", encoding="utf-8")
     (paths.mined_episodes / "listed.json").write_text("[1, 2]", encoding="utf-8")

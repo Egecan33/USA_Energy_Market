@@ -15,9 +15,32 @@ def short_timestamp(block: str) -> str:
     return f"{minutes}:{seconds:02d}"
 
 
-def cite(note_title: str, block: str, label_prefix: str = "") -> str:
-    """Build a wikilink to one block, for example [[Note#^t001234|Volts 12:34]]."""
-    timestamp = short_timestamp(block)
+UNTIMED = "untimed"
+# A publisher timeline this far short of the episode is a placeholder, not audio positions.
+PLACEHOLDER_SHARE = 0.25
+PLACEHOLDER_MIN_EPISODE_SEC = 600
+
+
+def is_placeholder_timeline(source: str, span_sec: float, duration_sec: int | None) -> bool:
+    """Whether a timed publisher transcript's times cannot be audio positions.
+
+    Columbia Energy Exchange files give each paragraph a one-second cue, so an hour of talk
+    ends a minute or two in. ASR measures the audio it hears, and untimed text has no span.
+    """
+    if not source.startswith("publisher") or span_sec <= 0:
+        return False
+    if not duration_sec or duration_sec < PLACEHOLDER_MIN_EPISODE_SEC:
+        return False
+    return span_sec < PLACEHOLDER_SHARE * duration_sec
+
+
+def cite(note_title: str, block: str, label_prefix: str = "", timed: bool = True) -> str:
+    """Build a wikilink to one block, for example [[Note#^t001234|Volts 12:34]].
+
+    With `timed` false the link still reaches the block, but the label says `untimed` instead
+    of a time the audio does not have.
+    """
+    timestamp = short_timestamp(block) if timed or not block.startswith("t") else UNTIMED
     label = f"{label_prefix} {timestamp}".strip()
     return f"[[{note_title}#^{block}|{label}]]"
 

@@ -36,12 +36,13 @@ Branded show from GridX, a utility billing vendor.
 ## Stats
 
 - Catalogued episodes: 87
-- Episode notes: 3
-- Transcripts: 3
+- Episode notes: 4
+- Transcripts: 4
 - Mined episodes: 0
 
 ## Episodes
 
+- [[With Great Power 2026-10-27 Utility bills are on the ballot]]
 - [[With Great Power 2026-09-01 Duke Energy’s demand response playbook]]
 - [[With Great Power 2026-05-12 Taming explosive load growth with rate design]]
 - [[With Great Power 2026-03-31 PJM’s high stakes reform]]

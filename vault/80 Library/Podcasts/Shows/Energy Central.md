@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -46,8 +46,8 @@ Community for utility professionals, with sponsored content.
 ## Stats
 
 - Catalogued episodes: 329
-- Episode notes: 4
-- Transcripts: 4
+- Episode notes: 5
+- Transcripts: 5
 - Mined episodes: 0
 
 ## Episodes
@@ -56,3 +56,4 @@ Community for utility professionals, with sponsored content.
 - [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity]]
 - [[Energy Central 2026-07-28 Can Data Centers Actually Lower Your Electric Bill]]
 - [[Energy Central 2026-06-25 Can DERs save the power grid]]
+- [[Energy Central 2025-10-10 CAISO CEO It takes a village to run the grid]]

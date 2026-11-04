@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -44,14 +44,15 @@ Canadian lens from an energy investor's institute, so it leans pro-producer.
 ## Stats
 
 - Catalogued episodes: 342
-- Episode notes: 8
-- Transcripts: 8
+- Episode notes: 9
+- Transcripts: 9
 - Mined episodes: 0
 
 ## Episodes
 
 - [[ARC Energy Ideas 2026-10-20 Oil Markets, Diesel, Canadian Heavy Discounts and Pipelines]]
 - [[ARC Energy Ideas 2026-05-26 Advancement of the Canada-Alberta MOU Agreement Pipeline, CCS, and Carbon]]
+- [[ARC Energy Ideas 2026-04-28 Shell, LNG Momentum, and Nova Scotia’s Energy Ambitions]]
 - [[ARC Energy Ideas 2026-03-10 Strait of Hormuz Closure and the Oil Price Roller Coaster]]
 - [[ARC Energy Ideas 2025-11-25 New Canadian Electricity Outlook Bullish Load Growth and a Major Renewables]]
 - [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise]]

@@ -5,13 +5,14 @@ show: Factor This
 date: '2026-06-26'
 duration_min: 20
 episode_url: https://www.buzzsprout.com/1977342/episodes/19407921-this-week-in-cleantech-06-26-2026-16-gw-without-new-build-inside-the-plan-to-unlock-huge-vpp-capacity.mp3
+transcript: '[[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)]]'
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
-[[Factor This]] · 2026-06-26 · [Listen](https://www.buzzsprout.com/1977342/episodes/19407921-this-week-in-cleantech-06-26-2026-16-gw-without-new-build-inside-the-plan-to-unlock-huge-vpp-capacity.mp3)
+[[Factor This]] · 2026-06-26 · [Listen](https://www.buzzsprout.com/1977342/episodes/19407921-this-week-in-cleantech-06-26-2026-16-gw-without-new-build-inside-the-plan-to-unlock-huge-vpp-capacity.mp3) · [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)|Transcript]]
 
 Tell us what you think of the show!
 

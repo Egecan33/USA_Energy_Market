@@ -146,24 +146,37 @@ that status promises.
 
 ## Progress
 
-Last updated 2026-11-04. The refreshed ASR queue finished on 2026-11-02 at 13:56 UTC with return
-code 0 (watcher state `finished`; no ASR process or lock remains). Recorrect was not run.
-Weekly model usage was last observed at 80% on 2026-11-02; preserve the owner's minimum 16%
-reserve, use 82% as the lead ceiling, and start no new mining/translation batch without a fresh
-budget check.
+Last updated 2026-11-04. ASR is complete for the current selection: `kb asr status` reports
+1,012 done, 0 pending, 0 failed. A bounded retry plus one ordinary `kb asr run` recovered all
+transient download failures with size/time limits intact; recorrect was not run. No ASR process
+or lock remains. Weekly model usage was last observed at 80% on 2026-11-02 and could not be
+re-read from this session; the owner said "do rest" on 2026-11-04. Preserve the 16% reserve and
+keep model-heavy batches (mining, translation) small and serial.
 
-Selection-wide status (`kb asr status`): 976 transcripts present, 0 pending, 29 failed among
-1,005 IDs. All 29 failures are downloads: 20 ReadTimeout, 7 dropped connections
-(RemoteProtocolError) and 2 files over the 1 GB cap. File presence does not prove completeness.
-The Transmission MP4 failures have same-title/date MP3 counterparts with transcripts; content
-identity is not independently certified, so never copy/rename a transcript to hide a failed ID.
-Next: one bounded retry of the transient failures with size/time limits intact (#10), then
-media-edition handling (#32). See `docs/handoff/asr-failure-triage.md`.
+2026-11-04 software batch, each with tests that fail without the change:
+- #32: selection drops a video file when the same show publishes the same normalized title on
+  the same date with an agreeing known length as audio. 28 Transmission video editions left the
+  selection and 35 episodes entered (1,012 episodes, 599.9 h, 82 shows). About 18 deselected
+  video editions already had transcripts; they stay on disk and in the vault, and sit at the end
+  of `kb mined todo`. Do not mine them; a cleanup decision is open in #32.
+- #6: `Episode.is_free_preview` reads the publisher's "This is a free preview of a paid episode"
+  notice. Packets print a `coverage:` line, notes carry `coverage: free-preview` and a warning,
+  and `kb mined todo` lists previews last. 38 catalogue episodes; one mined (`volts-2026-10-30`).
+- #5: `kb.citations.is_placeholder_timeline` flags publisher timelines under 25% of a known
+  episode length of 10+ minutes: exactly the 27 Columbia candidates. Vault, evidence, search and
+  dashboard citations read `untimed`; transcript notes carry `timing: placeholder` and no times.
+  Block IDs and mined `at` values are unchanged. Real alignment remains future work.
+- #11: text-layer check now needs 25 words/page and a 60% readable-word share; `kb papers extract
+  --ocr` tries the text layer and then pdftoppm+tesseract (meta `ocr: tesseract`). All four gaps
+  are extracted: two were sparse digital text, two OCR (a scanned agreement, a garbled-font
+  layer). Status: 395 downloaded, 395 extracted, 0 needs OCR, 559 without open full text.
+- #12: registry `hosts` means usual show hosts. USEA now lists Herman K. Trabish; rotating
+  shows stay empty. `docs/mining-guide.md` covers interim hosts and registry spelling.
 
-Pipeline refreshed 2026-11-04: 540 notes rendered, 1,016 links added, 7,713 notes / 66,748
-search rows. Ruff, 3,695 Python tests, 575 Node tests, all 122 mined gates and vault lint pass;
-lint has zero errors and 2,887 existing warnings. Full dashboard: 5,806,745 bytes. Functional
-code is unchanged from d94f9ad. Check remote CI after publishing.
+Pipeline refreshed 2026-11-04: 7,787 notes / 68,322 search rows. Ruff, 3,731 Python tests, 575
+Node tests, all 122 mined gates and vault lint pass; lint has zero errors and 2,887 existing
+warnings. Full dashboard: 5,807,301 bytes. An independent review found one defect (search
+labels), fixed with a test. Rebuild the search index after pulling: the index gained a column.
 
 The lead is authorized to commit/push finished tasks to main as Egecan33, without attribution.
 Keep live ASR outputs intact; validate code changes in a clean environment, refresh README,
@@ -172,27 +185,26 @@ live transcript or manifest files.
 
 | Task | State | To continue |
 |---|---|---|
-| Software | Main functional revision d94f9ad; 3,695 Python / 575 Node tests pass. Selection and registry merge fixes reviewed; remaining adversarial work is #4 | Review remaining ASR/correction subsystems; investigate confirmed media-edition cases in #32 |
+| Software | 2026-11-04 batch: editions, previews, placeholder timing, OCR; 3,731 Python / 575 Node tests pass | Remaining adversarial review is #4 |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | Change authoritative shards and use kb registry merge |
-| Selection | 1,005 episodes / 599.9 hours across 81 shows; 715 core and 290 extended | Audit audio/video editions before changing IDs or counts (#32) |
-| Transcripts | ASR finished: 976 present / 0 pending / 29 download failures | One bounded retry of transient failures (#10); editions in #32; stop mining before recorrect |
-| Papers | 1,090 resolved, 649 OA, 395 downloaded, 391 extracted; 4 OCR gaps, 559 without open full text | Resume lawful ingestion and OCR work (#11) |
+| Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Decide cleanup of ~18 already-transcribed video duplicates (#32) |
+| Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
+| Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
 | Mining | 120 episodes and two documents; all 122 pass the quote/schema gate | One source at a time after the quota check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
 | Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
-| Vault | 7,713 notes / 66,748 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
+| Vault | 7,787 notes / 68,322 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
 | Tracking | Open #2–#12, #32 and #33 (usgrid, needs a plan first); completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 
-- Columbia publisher timings: 27 of 32 stored sources are review candidates, including 11 mined
-  sources. Parser output matches one-second-per-paragraph source files. Obtain real alignment or
-  mark times unusable; do not invent timestamps (#5, docs/handoff/columbia-timestamp-audit.md).
-- Some Volts sources are free previews ending mid-episode; preserve partial-source limits (#6).
-- Interim podcast hosts still need registry reconciliation (#12).
+- Columbia publisher timings: the 27 placeholder timelines are cited `untimed`; real alignment
+  would need a citation migration for 11 mined sources (docs/handoff/columbia-timestamp-audit.md).
+- Free previews of paid episodes are flagged `coverage: free-preview`; their transcripts are
+  partial by nature, so absence of a topic is not evidence (#6).
 - Research note 14's PJM FTR increase is 100.3% from its quoted values, not 98.2%. Note 11's 2025
   balancing generator credits are $518.1M; $397.7M is the change column. Lessons avoid both errors.
 - Some ERCOT/CAISO/CME primary documents were blocked during research. Lessons keep access and
@@ -223,12 +235,12 @@ Give one agent one item. Each prompt stands alone with this file.
 
 ### Audit podcast media editions
 
-> Continue #32 from `docs/handoff/asr-failure-triage.md`. The selected Transmission MP4
-> editions failed downloads while same-title/date MP3 editions have transcripts. Confirm actual
-> edition identity from feed/GUID/media metadata before changing selection. Prefer a confirmed
-> usable audio edition, preserve genuinely different content and citation IDs, and keep size/
-> time safeguards. Never copy or rename a transcript to hide a failed video ID. Use reproduced
-> regressions and fresh checks for any code change. Keep the current ASR queue/locks intact.
+> Continue #32. Selection already excludes a video edition whose same-show audio twin shares
+> title, date and length (`src/kb/selection.py`, `_video_editions_with_audio_twin`). Remaining:
+> decide what to do with the ~18 deselected video editions that already have transcripts (they
+> render in the vault and sit last in `kb mined todo`). Options: leave them, or exclude
+> unselected redundant editions from render/todo through code with tests. Never delete or edit
+> `data/transcripts/` by hand, and never copy a transcript between IDs.
 
 ### Repair selection
 
