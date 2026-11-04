@@ -5,6 +5,7 @@ title: "ABD veri haritası: neden tek platform yok"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "Federal Power Act Section 220, 16 U.S.C. § 824t"
@@ -454,7 +455,7 @@ Bu örnekte yayım tarihleri kuraldan hesaplandı. Adım 2 ve adım 4'teki sayı
 | EPA CEMS | EOQ + 2-3 ay | 2026-11-30 ile 2026-12-31 | 138-169 | Hayır |
 | EQR, yeni pencere | EOQ + dört ay | 2027-01-31 | 200 | Yürürlükte değil |
 
-NYISO kuralı teklifin girildiği günden sayar, tablo $d$'yi kullanır. EQR ve uplift tarihleri son tarihtir, gerçek yayım daha erken ya da daha geç olabilir. Bugünkü kurallarla aynı gün için ilk kayıt D+1'de gelir. Son kayıt EPA CEMS'tir: yaklaşık D+138 ile D+169 arası. CEMS'in 2-3 aylık gecikmesi ikincil kaynaktan gelir ve 2026 Q2 sürüm tarihiyle uyuşur. ERCOT satırları yalnız ERCOT içindir, ERCOT içi işlem EQR'da görünmez.
+NYISO kuralı teklifin girildiği günden sayar, tablo $d$'yi kullanır. EQR ve uplift tarihleri son tarihtir, gerçek yayım daha erken ya da daha geç olabilir. Bugünkü kurallarla bu tablodaki ilk dosya D+1'de gelir; EIA-930'un saatlik talebi ise saat içinde yayımlanır. Son kayıt EPA CEMS'tir: yaklaşık D+138 ile D+169 arası. CEMS'in 2-3 aylık gecikmesi ikincil kaynaktan gelir ve 2026 Q2 sürüm tarihiyle uyuşur. ERCOT satırları yalnız ERCOT içindir, ERCOT içi işlem EQR'da görünmez.
 
 **Adım 2. Hızlı katmanı sına.** ERCO, 2026-07-15 21:00 UTC. Bu hour-ending değerdir, Central saatle 16:00 biter.
 

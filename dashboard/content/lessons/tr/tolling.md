@@ -5,6 +5,7 @@ title: "Santrali değerlemek: tolling ve spread opsiyonu"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: [spark-spread]
 sources:
   - title: "EIA, Today in Energy: spark spread tanımı (2013-02-08)"
@@ -72,7 +73,7 @@ quiz:
   - q: "Kirk örneğinde elektrik ve gaz korelasyonu ρ 0.6'dan 0.9'a çıkıyor. Opsiyon değeri ne olur?"
     choices: ["Artar, çünkü piyasalar daha sıkı bağlıdır", "Düşer, spread volatilitesi 48.9%'dan 27.6%'ya iner, C $4.68 olur", "Değişmez, çünkü ρ yalnızca gaz bacağını etkiler", "Sıfır olur"]
     answer: 1
-    why: "Opsiyon iki fiyatın farkına yazılıdır. İki fiyat birlikte hareket ederse fark az oynar. Formüldeki −2ρσ₁σ₂a terimi tam bunu yapar. ρ 0.3'te σ 63.3% ve C $7.57 olur, ρ 0.9'da σ 27.6% ve C $4.68 olur."
+    why: "Opsiyon iki fiyatın farkına yazılıdır. İki fiyat birlikte hareket ederse fark az oynar. Formüldeki −2ρσ₁σ₂a terimi tam bunu yapar. ρ 0.3'te σ 63.3% ve C $7.58 olur, ρ 0.9'da σ 27.6% ve C $4.68 olur."
 ---
 
 Tolling, bir santralin üretim hakkını kiralamaktır. **Toller** (sözleşmeyi alan taraf) santral sahibine her ay sabit bir **capacity fee** (kapasite bedeli, $/kW-month) öder, yakıtı kendisi getirir ve elektriği kendisi alır. Karşılığında gazı elektriğe çevirme hakkını satın alır, çevirme zorunluluğunu değil. Bu hak, spark spread üzerine yazılmış bir opsiyondur. ABD'de bir gaz santralinin fiyatı, bir bataryanın gelir sözleşmesi ve bir yatırımın finansmanı bu hesaba dayanır. ERCOT'ta Eylül 2025'e kadar 1.6 GW'lik 10 batarya toll'u açıklandı ve koşulları büyük ölçüde bilinmiyordu. Ağustos 2026 tarihli bir hukuk bürosu panelinde batarya toll'larının genellikle 15 yıl veya daha uzun sürdüğü, hyperscaler toll'larının ise Haziran 2026'dan önceki altı ayda yaygınlaştığı söylendi. Fiyat yayımlanmadığı için değeri kendin hesaplamak zorundasın.
@@ -336,7 +337,7 @@ Girdi hassasiyeti, $F_1=34$ için:
 | Değişen girdi | $\sigma$ | $C$ |
 |---|---:|---:|
 | Temel durum | 0.4885 | 6.37 |
-| $\rho=0.3$ | 0.6331 | 7.57 |
+| $\rho=0.3$ | 0.6331 | 7.58 |
 | $\rho=0.9$ | 0.2764 | 4.68 |
 | $\sigma_1=80\%$ | 0.6407 | 7.64 |
 | $T=0.25$ | 0.4885 | 5.26 |
