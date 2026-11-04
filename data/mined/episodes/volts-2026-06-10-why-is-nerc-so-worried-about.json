@@ -1,0 +1,541 @@
+{
+  "episode_id": "volts-2026-06-10-why-is-nerc-so-worried-about",
+  "one_liner": "Data centers' UPS protection trips gigawatts of load off the grid in milliseconds; NERC's Level 3 alert pulls loads into reliability planning, and the fix is mostly ride-through and reconnection standards, not gigawatt-scale reserves.",
+  "summary": "David Roberts talks with Colin McCormick and Doug Bryan of Carbon Direct, which advises utilities, tech giants and investors, about NERC's May 2026 Level 3 alert on computational loads. McCormick explains that data centers meet the grid through power electronics: uninterruptible power supplies sense voltage and frequency and, under conservative design standards such as the ITIC curve, move the load to backup within about 20 milliseconds at minor disturbances. Because every facility senses the same grid and runs the same logic, many can trip together. Bryan describes the summer 2024 Virginia event, where a minor transmission fault sent about 60 data centers, roughly 1.5 GW, to on-site generators, forcing PJM and Dominion to cut plant output. Generators must ride through disturbances while loads do not, and that mismatch is the core problem. A NERC survey found about 87% of transmission owners and distribution providers lacked clear large-load design, modeling and performance criteria. The guests walk through the seven essential actions: data collection at interconnection, stability studies, commissioning of as-built facilities (including existing loads and a broader definition of a change), protection gaps, fault recording, and gentle encouragement of ride-through rather than a mandate, because no consolidated standard or qualified equipment yet exists. Bryan expects enforceable standards around 2027 or 2028 through the NERC-to-FERC pipeline. McCormick points to Germany's 50.2 Hz inverter problem, solved by randomizing trip thresholds in software, and stresses reconnection ramps as the mirror-image problem. Both reject building gigawatt-scale ancillary services as unscalable and uneconomic. On gas, Bryan says firm power is hard to procure; McCormick doubts on-site gas escapes regulation and flags possible zombie gas projects. McCormick argues compliance is a light lift next to switchgear, transformer and power shortages, though Carbon Direct expects most queued data centers will not be built. Both close by saying a well-designed data center campus could act almost like a VPP and support grid stability.",
+  "why_it_matters": "Large loads are moving from presumed-benign to regulated reliability actors. Anyone tracking data center interconnection should expect ride-through, reconnection-ramp, commissioning and data requirements first in ERCOT and then through NERC standards bound for FERC, and should model correlated load loss as a planning contingency.",
+  "signal": 4,
+  "pillars": [
+    "reliability-resilience",
+    "demand-load-growth",
+    "grid-fundamentals",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Colin McCormick",
+      "role": "Chief science innovation officer",
+      "org": "Carbon Direct"
+    },
+    {
+      "name": "Doug Bryan",
+      "role": "Senior energy modeling expert",
+      "org": "Carbon Direct"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "Why loads now matter to reliability",
+      "summary": "Roberts frames NERC's Level 3 alert as a structural shift: loads were presumed predictable, but giant data centers ramp, trip and oscillate at a scale that can cascade."
+    },
+    {
+      "at": "p0007",
+      "title": "How computational loads differ",
+      "summary": "McCormick explains UPS power electronics that trip to backup in about 20 ms; Bryan covers ancillary services, training-load ramps and correlated tripping across clusters."
+    },
+    {
+      "at": "p0025",
+      "title": "The 2024 Virginia load loss and the survey",
+      "summary": "About 60 data centers and roughly 1.5 GW dropped after a minor fault; generator ride-through rules versus load tripping; NERC's survey found most transmission owners lack large-load criteria."
+    },
+    {
+      "at": "p0036",
+      "title": "Inverter-based resources and the 50.2 Hz lesson",
+      "summary": "Both inverter-based generators and loads lack inertia; Germany fixed synchronized solar trips by randomizing thresholds in software; early regional ride-through rules are inconsistent."
+    },
+    {
+      "at": "p0044",
+      "title": "NERC's seven essential actions",
+      "summary": "Data collection, stability studies, commissioning, protection, fault recording and soft ride-through coordination; responses due in August and standards expected around 2027 to 2028 via FERC."
+    },
+    {
+      "at": "p0072",
+      "title": "Hyperscaler objections and engineering fixes",
+      "summary": "The Data Center Coalition objected to ERCOT's ride-through proposal on hardware damage; McCormick says ride-through is feasible but equipment qualification is the hurdle; software event counters and battery stress are the levers."
+    },
+    {
+      "at": "p0085",
+      "title": "Behind-the-meter, co-location and fast response",
+      "summary": "Hybrid behind-the-meter arrangements complicate the problem; co-location differs; gigawatt-scale ancillary services are judged unscalable; reconnection ramps are the mirror-image problem."
+    },
+    {
+      "at": "p0120",
+      "title": "States, clustering and gas",
+      "summary": "State bills focus on prices, environment and incentives rather than reliability; clustering conflicts with stability; hyperscalers chase gas for firm power while storage is pitched as an alternative."
+    },
+    {
+      "at": "p0141",
+      "title": "Will requirements slow the buildout",
+      "summary": "Bryan sees harder forecasting; McCormick calls compliance minor next to equipment and power shortages, though Carbon Direct doubts the outer load projections; data centers could become grid assets."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Data center UPS systems sense grid voltage and frequency and, when they detect what planners consider minor fluctuations, disconnect and serve the load from backup within about 20 milliseconds.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0007",
+      "quote": "20 milliseconds or something like that",
+      "concepts": ["Uninterruptible Power Supply Transfer", "Computational Load", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Correlated tripping does not require cloud coordination: facilities on the same grid sense the same disturbance and are programmed to respond the same way.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0023",
+      "quote": "They don’t need to be coordinated in the cloud.",
+      "concepts": ["Large Load Loss Event", "Computational Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC's Level 3 alert responds to gigawatt-plus load drops; ancillary service markets are designed more for generator loss than for sudden load loss.",
+      "kind": "mechanism",
+      "speaker": "Doug Bryan",
+      "at": "p0016",
+      "quote": "gigawatt plus scale drops off the grid",
+      "concepts": ["NERC Level 3 Alert", "Ancillary Service", "Large Load Loss Event"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In summer 2024 in Virginia, a minor transmission equipment failure caused brief voltage dips that sent about 60 data centers, roughly 1.5 GW, to on-site generators, and PJM and Dominion had to scale back power plant output.",
+      "kind": "fact",
+      "speaker": "Doug Bryan",
+      "at": "p0025",
+      "quote": "We’re talking 60 data centers, I think it was around one and a half gigawatts",
+      "concepts": ["July 2024 Data Center Load Loss", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Generators must ride through voltage and frequency disturbances under a separate standard while large data centers trip at the first sign of trouble, creating an instantaneous generation-load imbalance; aligning ride-through conditions is the core fix.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0027",
+      "quote": "The large data centers basically trip off at the first sign of trouble.",
+      "concepts": ["Ride-Through", "Load Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "A NERC survey after its earlier Level 2 recommendation found about 87% of transmission owners and distribution providers lack clear facility design, modeling and performance criteria for large loads in their interconnection requirements.",
+      "kind": "number",
+      "speaker": "Doug Bryan",
+      "at": "p0029",
+      "quote": "I think it was 87% of transmission owners and distribution providers",
+      "concepts": ["Large Load Interconnection", "Computational Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Germany's 50.2 Hz problem arose because rooftop solar inverters were all set to trip at exactly 50.2 Hz; it was solved with a software change that randomized the thresholds so the units no longer tripped in sync.",
+      "kind": "fact",
+      "speaker": "Colin McCormick",
+      "at": "p0041",
+      "quote": "reprogram those inverters to have a little bit of randomization on the exact number",
+      "concepts": ["Inverter-Based Resource", "Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "A few operators, including Southwest Power Pool and German and Finnish grid operators, have large-load voltage ride-through requirements, but they differ in ride-through and reconnection terms and follow no consolidated standard.",
+      "kind": "fact",
+      "speaker": "Colin McCormick",
+      "at": "p0043",
+      "quote": "They’re not following a consolidated standard across the industry.",
+      "concepts": ["Load Ride-Through"],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC's seven essential actions start with planners defining the technical data they need from computational loads and requiring transmission owners to collect it as a condition of interconnection.",
+      "kind": "fact",
+      "speaker": "Doug Bryan",
+      "at": "p0047",
+      "quote": "require transmission owners to collect it as a condition of interconnection",
+      "concepts": ["NERC Level 3 Alert", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Unlike ERCOT's ride-through proposal, which covers only new interconnections, the NERC alert applies to new and existing computational loads and broadens what counts as a change requiring review.",
+      "kind": "fact",
+      "speaker": "Doug Bryan",
+      "at": "p0060",
+      "quote": "this is for both new and existing computational loads",
+      "concepts": ["NERC Level 3 Alert", "Load Ride-Through"],
+      "confidence": "medium"
+    },
+    {
+      "text": "UPS logic can include incident counters that trip only after several disturbances in a short window, behavior that is hard to model without the vendor's specific logic and that can be changed by software update.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0064",
+      "quote": "I saw three, I saw four within two seconds. Now I’m out.",
+      "concepts": ["Uninterruptible Power Supply Transfer"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC stopped short of mandating ride-through, asking only for coordination with computational load customers, because industry feasibility concerns remain and no central standard such as one from IEEE exists yet.",
+      "kind": "fact",
+      "speaker": "Colin McCormick",
+      "at": "p0066",
+      "quote": "That’s not where the language has landed.",
+      "concepts": ["NERC Level 3 Alert", "Load Ride-Through"],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC alerts are voluntary guidance; NERC drafts reliability standards and submits them to FERC, and once FERC approves them they become mandatory with possible financial penalties.",
+      "kind": "mechanism",
+      "speaker": "Doug Bryan",
+      "at": "p0069",
+      "quote": "Once FERC approves a NERC standard, it becomes mandatory",
+      "concepts": ["Mandatory Reliability Standard", "NERC Level 3 Alert"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Data Center Coalition filed formal objections to ERCOT's original large-load ride-through proposal, centered on the risk of hardware damage.",
+      "kind": "fact",
+      "speaker": "Doug Bryan",
+      "at": "p0073",
+      "quote": "it largely centered on the hardware damage argument",
+      "concepts": ["Load Ride-Through", "Data Center Coalition"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building UPS systems with wider tolerance bands is electrically feasible; the barrier is that they were designed to the conservative ITIC curve and hyperscalers lack qualified, available compliant devices.",
+      "kind": "opinion",
+      "speaker": "Colin McCormick",
+      "at": "p0076",
+      "quote": "something called the ITIC curve, which specifies a conservative view about when to trip off",
+      "concepts": ["Load Ride-Through", "Uninterruptible Power Supply Transfer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hybrid behind-the-meter arrangements, with on-site generation plus a grid tie, reduce the grid draw but make the system more complex to balance than a grid-only or fully islanded data center.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0088",
+      "quote": "it makes it a more complex problem",
+      "concepts": ["Behind-the-Meter Generation", "Co-Location"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Standing up gigawatt-scale ancillary services to cover possible data center trips would be unscalable and wildly uneconomic, so the fix belongs in ride-through engineering at the facility.",
+      "kind": "opinion",
+      "speaker": "Colin McCormick",
+      "at": "p0110",
+      "quote": "is probably the wrong direction. Unscalable.",
+      "concepts": ["Ancillary Service", "Load Ride-Through"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Synchronized reconnection after a trip is as dangerous as the trip itself; a maximum UPS ramp rate on return is one candidate fix, but no broadly accepted standard exists.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0114",
+      "quote": "that’s just as big of a problem as tripping off",
+      "concepts": ["Ramp Rate", "Large Load Loss Event"],
+      "confidence": "high"
+    },
+    {
+      "text": "Voltage disturbances are local, while frequency disturbances affect the whole balancing area, so geographic dispersion helps stability but conflicts with states' wish to cluster data centers for the tax base.",
+      "kind": "mechanism",
+      "speaker": "Colin McCormick",
+      "at": "p0123",
+      "quote": "frequency disturbances affect the entire balancing area",
+      "concepts": ["Computational Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "As of June 2026, gas entries into ERCOT's interconnection queue were up 150%, while some renewables were withdrawing.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "p0126",
+      "quote": "the number of gas entries into the interconnection queue is up 150%",
+      "concepts": ["Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Projections of new gas production run around 10 to 11 Bcf/d, but pipeline and distribution infrastructure to deliver it may not exist, which may leave zombie or partially completed gas projects.",
+      "kind": "forecast",
+      "speaker": "Colin McCormick",
+      "at": "p0129",
+      "quote": "10 or 11 BCF a day is what you’re seeing",
+      "concepts": ["Behind-the-Meter Gas Generation"],
+      "confidence": "low"
+    },
+    {
+      "text": "Data center large-load compliance is a minor lift next to shortages of switchgear, transformers and bulk power; it becomes a real headache only if a mandate arrives before a clear standard and compliant equipment.",
+      "kind": "opinion",
+      "speaker": "Colin McCormick",
+      "at": "p0147",
+      "quote": "If the regulators get it wrong and get ahead of where feasible solutions are available",
+      "concepts": ["Load Ride-Through", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carbon Direct's analysis treats the outer data center load projections as far off base; even a 40% completion rate would be an enormous amount of load by historical standards.",
+      "kind": "opinion",
+      "speaker": "Colin McCormick",
+      "at": "p0153",
+      "quote": "If it’s a 40% completion rate, that’s still an enormous amount of load",
+      "concepts": ["Data Center", "Long-Term Load Forecast"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center load can be forecast from hyperscaler capex announcements and SEC filings, GPU and chip shipment data, and the interconnection queue after a significant haircut.",
+      "kind": "mechanism",
+      "speaker": "Doug Bryan",
+      "at": "p0144",
+      "quote": "you can look at the GPU and chip shipment data",
+      "concepts": ["Long-Term Load Forecast", "Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center campus with on-site generation, battery backup, controllable load and fast power electronics is almost a VPP and could support grid stability if its design basis changes.",
+      "kind": "opinion",
+      "speaker": "Doug Bryan",
+      "at": "p0158",
+      "quote": "The stack there is almost a VPP.",
+      "concepts": ["Virtual Power Plant", "Flexible Data Center"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "UPS transfer time from grid to backup",
+      "value": "about 20",
+      "unit": "milliseconds",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Colin McCormick",
+      "at": "p0007"
+    },
+    {
+      "metric": "Data centers that switched to on-site generation in the 2024 Virginia event",
+      "value": "60",
+      "unit": "data centers",
+      "as_of": "2024",
+      "region": "Virginia (PJM/Dominion)",
+      "speaker": "Doug Bryan",
+      "at": "p0025"
+    },
+    {
+      "metric": "Load lost in the 2024 Virginia event",
+      "value": "about 1.5",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "Virginia (PJM/Dominion)",
+      "speaker": "Doug Bryan",
+      "at": "p0025"
+    },
+    {
+      "metric": "Transmission owners and distribution providers lacking clear large-load design, modeling and performance criteria",
+      "value": "87",
+      "unit": "percent",
+      "as_of": "2026-05",
+      "region": "North America (NERC)",
+      "speaker": "Doug Bryan",
+      "at": "p0029"
+    },
+    {
+      "metric": "Number of NERC essential actions on computational loads",
+      "value": "7",
+      "unit": "actions",
+      "as_of": "2026-05",
+      "region": "North America (NERC)",
+      "speaker": "Doug Bryan",
+      "at": "p0047"
+    },
+    {
+      "metric": "German inverter over-frequency trip threshold",
+      "value": "50.2",
+      "unit": "Hz",
+      "as_of": "about 2016",
+      "region": "Germany",
+      "speaker": "Colin McCormick",
+      "at": "p0041"
+    },
+    {
+      "metric": "Growth in gas entries into the ERCOT interconnection queue",
+      "value": "150",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "David Roberts",
+      "at": "p0126"
+    },
+    {
+      "metric": "Projected new US gas production",
+      "value": "10 to 11",
+      "unit": "Bcf/d",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Colin McCormick",
+      "at": "p0129"
+    },
+    {
+      "metric": "Illustrative data center queue completion rate",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Colin McCormick",
+      "at": "p0153"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ride-through tolerance mismatch",
+      "explanation": "Reliability depends on generators and loads sharing compatible disturbance tolerances. When generators must ride through but loads trip at the first dip, any fault creates an instantaneous imbalance, so the fix is aligning load-side ride-through with generator rules rather than adding reserves.",
+      "speaker": "Colin McCormick",
+      "at": "p0027"
+    },
+    {
+      "name": "Identical settings create synchronized failure",
+      "explanation": "Many devices with the same trip threshold act as one giant device on a shared grid. Randomizing or scattering thresholds by software, as Germany did for the 50.2 Hz problem, breaks the synchronization more cheaply than hardware changes.",
+      "speaker": "Colin McCormick",
+      "at": "p0041"
+    },
+    {
+      "name": "Trip and reconnect are mirror images",
+      "explanation": "A load that returns all at once when its internal logic clears is as disruptive as one that leaves all at once, so ride-through rules need paired reconnection ramp limits.",
+      "speaker": "Colin McCormick",
+      "at": "p0114"
+    },
+    {
+      "name": "Bicycle pedal analogy for frequency",
+      "explanation": "On a fixed-gear bike, lifting your feet lets the pedals spin faster, as frequency rises when load drops; putting your feet back without matching the pedals hurts, as unsynchronized reconnection jolts the grid.",
+      "speaker": "Colin McCormick",
+      "at": "p0160"
+    },
+    {
+      "name": "Rank compliance burdens against binding constraints",
+      "explanation": "Judge whether a new requirement slows a buildout by comparing it with the constraints that already bind, such as switchgear, transformers and bulk power; a light requirement only binds if it arrives before compliant equipment.",
+      "speaker": "Colin McCormick",
+      "at": "p0147"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "NERC reliability standards on computational loads that follow the Level 3 alert will realistically be in force around 2027 or 2028.",
+      "speaker": "Doug Bryan",
+      "at": "p0067",
+      "quote": "2027, 2028 is probably a realistic time frame",
+      "deadline": "2028"
+    },
+    {
+      "text": "Carbon Direct expects a majority of the data centers in interconnection queues will not be built.",
+      "speaker": "David Roberts",
+      "at": "p0148",
+      "quote": "a majority of the data centers in the queue are probably not going to get built",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ride-through requirements risk damaging data center hardware",
+      "position": "Ride-through is electrically feasible; the real barrier is qualified, available UPS equipment.",
+      "against": "The Data Center Coalition, which objected to ERCOT's original ride-through proposal on hardware damage grounds",
+      "speaker": "Colin McCormick",
+      "at": "p0076"
+    },
+    {
+      "topic": "Whether more batteries in ancillary service markets can cover gigawatt load trips",
+      "position": "Gigawatt-scale fast ancillary services to guard against load trips would be unscalable and wildly uneconomic; fix ride-through at the facility instead.",
+      "against": "David Roberts's suggestion that booming ancillary service volume makes more batteries the answer",
+      "speaker": "Colin McCormick",
+      "at": "p0110"
+    },
+    {
+      "topic": "Whether on-site gas frees hyperscalers from grid regulation",
+      "position": "Escaping regulation is a mirage because on-site gas still needs pipeline permitting and construction.",
+      "against": "David Roberts's suggestion that own generation frees data centers from grid rules",
+      "speaker": "Colin McCormick",
+      "at": "p0133"
+    },
+    {
+      "topic": "Whether gas offers firmness that storage cannot",
+      "position": "Dispatchable storage is operationally as firm as gas; the preference for gas or nuclear is partly cultural.",
+      "against": "Hyperscalers who treat gas firmness as unique",
+      "speaker": "David Roberts",
+      "at": "p0137"
+    },
+    {
+      "topic": "Whether new reliability requirements will slow the data center rush",
+      "position": "The incremental effort is minuscule next to switchgear, transformer and power shortages, unless a mandate precedes compliant equipment.",
+      "against": "David Roberts and Doug Bryan, who expect added obligations to slow interconnection and complicate forecasts",
+      "speaker": "Colin McCormick",
+      "at": "p0145"
+    }
+  ],
+  "concepts": [
+    "Computational Load",
+    "Large Load Loss Event",
+    "Uninterruptible Power Supply Transfer",
+    "Load Ride-Through",
+    "Ride-Through",
+    "NERC Level 3 Alert",
+    "Mandatory Reliability Standard",
+    "July 2024 Data Center Load Loss",
+    "Inertia",
+    "Inverter-Based Resource",
+    "Grid-Forming Inverter",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Ramp Rate",
+    "Large Load Interconnection",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Co-Location",
+    "Demand Response",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Interconnection Queue",
+    "Long-Term Load Forecast",
+    "Long-Duration Energy Storage",
+    "Virtual Power Plant",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "ITIC Curve",
+      "definition": "The Information Technology Industry Council voltage tolerance envelope that sets how far and how long supply voltage may deviate before IT equipment is expected to fail, used as a conservative design basis for when data center UPS systems trip to backup.",
+      "aliases": ["ITIC curve", "CBEMA curve", "ITIC tolerance curve"]
+    },
+    {
+      "name": "50.2 Hz Problem",
+      "definition": "Germany's risk that rooftop solar inverters, all set to disconnect at exactly 50.2 Hz, would trip together and cascade, solved by retrofitting randomized or staggered trip settings.",
+      "aliases": ["50.2 hertz problem", "German 50.2 Hz problem"]
+    }
+  ],
+  "entities": [
+    {"name": "NERC", "kind": "agency"},
+    {"name": "FERC", "kind": "agency"},
+    {"name": "PJM", "kind": "market"},
+    {"name": "ERCOT", "kind": "market"},
+    {"name": "Southwest Power Pool", "kind": "market"},
+    {"name": "Dominion Energy", "kind": "company"},
+    {"name": "Carbon Direct", "kind": "company"},
+    {"name": "Data Center Coalition", "kind": "organization"},
+    {"name": "NERC Large Loads Working Group", "kind": "organization"},
+    {"name": "EPRI", "kind": "organization"},
+    {"name": "Fingrid", "kind": "company"},
+    {"name": "Form Energy", "kind": "company"},
+    {"name": "July 2024 Data Center Load Loss", "kind": "event"},
+    {"name": "Colin McCormick", "kind": "person"},
+    {"name": "Doug Bryan", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "report", "title": "NERC Level 3 alert on computational loads with seven essential actions", "author": "NERC", "at": "p0002"},
+    {"kind": "report", "title": "NERC Level 3 alert on inverter-based resources", "author": "NERC", "at": "p0036"},
+    {"kind": "report", "title": "Large-load reliability guideline including load forecasting playbook", "author": "NERC Large Loads Working Group", "at": "p0071"},
+    {"kind": "other", "title": "ERCOT large-load ride-through proposal", "author": "ERCOT", "at": "p0073"},
+    {"kind": "other", "title": "EPRI DCFlex initiative", "author": "EPRI", "at": "p0102"},
+    {"kind": "report", "title": "Carbon Direct white paper on data centers in interconnection queues", "author": "Carbon Direct", "at": "p0148"}
+  ],
+  "open_questions": [
+    "How large an incremental change at a phased data center should trigger recommissioning under NERC's broadened definition of a change?",
+    "What consolidated ride-through and reconnection standard, from IEEE or elsewhere, will large loads converge on, and when will qualified compliant UPS equipment be available?",
+    "What maximum reconnection ramp rate keeps a gigawatt of returning load from recreating the trip problem?",
+    "Will hybrid behind-the-meter generation with a grid tie make correlated load trips worse or better in practice?",
+    "Will any state regulator use siting levers to disperse data center clusters for stability, given the pull to cluster for tax base?",
+    "How many queued gas projects for data centers become zombie or partially completed projects?"
+  ]
+}
