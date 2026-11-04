@@ -27,7 +27,7 @@ from kb.models import Episode, Show, Transcript
 from kb.selection import load_catalog
 from kb.transcripts import tier_rss, tier_web, tier_youtube
 from kb.transcripts.common import Found, TierContext, TierFailed, describe
-from kb.transcripts.store import has_transcript, save_transcript
+from kb.transcripts.store import has_transcript, save_new_transcript
 
 TIERS: dict[str, ModuleType] = {"rss": tier_rss, "web": tier_web, "youtube": tier_youtube}
 MANIFEST_FILE = "transcripts.jsonl"
@@ -60,6 +60,7 @@ class Result:
     source: str | None = None
     words: int = 0
     failures: list[str] = field(default_factory=list)
+    kept: bool = False  # A transcript arrived after planning and was left alone.
 
 
 @dataclass
@@ -177,7 +178,9 @@ def _save(context: TierContext, episode: Episode, tier: str, found: Found) -> Re
         segments=found.segments,
     )
     transcript = correct_transcript(found_transcript, context.corrections)
-    save_transcript(context.paths, episode, transcript)
+    if not save_new_transcript(context.paths, episode, transcript):
+        _log(context.paths, episode, tier, "skipped", "a transcript arrived first")
+        return Result(episode, kept=True)
     _log(context.paths, episode, tier, "ok", f"{transcript.word_count} words")
     return Result(episode, source=transcript.source, words=transcript.word_count)
 

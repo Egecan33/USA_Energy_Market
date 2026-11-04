@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from kb.config import Paths
-from kb.io import write_model
+from kb.io import write_model, write_new_model
 from kb.models import Episode, Transcript
 
 
@@ -19,3 +19,8 @@ def has_transcript(paths: Paths, episode: Episode) -> bool:
 
 def save_transcript(paths: Paths, episode: Episode, transcript: Transcript) -> None:
     write_model(transcript_path(paths, episode), transcript)
+
+
+def save_new_transcript(paths: Paths, episode: Episode, transcript: Transcript) -> bool:
+    """Save unless a transcript already exists, as ASR may have written one meanwhile."""
+    return write_new_model(transcript_path(paths, episode), transcript)

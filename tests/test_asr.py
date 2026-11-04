@@ -2628,3 +2628,20 @@ def test_status_says_when_it_cannot_estimate(paths):
 
     assert values["speed"] == "unknown"
     assert values["eta_h"] == "unknown"
+
+
+def test_an_append_after_a_torn_last_line_starts_on_its_own_line(tmp_path):
+    # A kill partway through a write leaves a line with no newline; the next record must survive.
+    log = tmp_path / "asr.jsonl"
+    log.write_text('{"episode_id": "a", "status": "done"}\n{"episode_id": "b", "sta', "utf-8")
+    append_jsonl(log, {"episode_id": "c", "status": "failed"})
+    lines = log.read_text("utf-8").splitlines()
+    assert lines[-1] == '{"episode_id": "c", "status": "failed"}'
+    assert lines[1] == '{"episode_id": "b", "sta'
+
+
+def test_an_append_to_an_empty_log_adds_no_blank_line(tmp_path):
+    log = tmp_path / "asr.jsonl"
+    log.write_text("", "utf-8")
+    append_jsonl(log, {"a": 1})
+    assert log.read_text("utf-8") == '{"a": 1}\n'

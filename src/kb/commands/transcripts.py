@@ -36,6 +36,8 @@ def _parse_tiers(value: str) -> list[str]:
 def _result_line(result: pipeline.Result) -> str:
     if result.source:
         return f"saved {result.episode.id} {result.source} {result.words} words"
+    if result.kept:
+        return f"kept {result.episode.id}: a transcript arrived first"
     # Reasons can quote what a server sent, which must not break the one-line format.
     return " ".join(f"failed {result.episode.id} {'; '.join(result.failures)}".split())
 

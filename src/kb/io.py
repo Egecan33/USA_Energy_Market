@@ -84,6 +84,8 @@ def read_jsonl_dicts(path: Path) -> list[dict]:
 def append_jsonl(path: Path, record: BaseModel | dict) -> None:
     """Append one record. Suits run logs, where a lost final line is harmless.
 
+    A torn final line from an earlier crash stays as it was, and this record starts a new line.
+
     The lock lasts until the file closes, which flushes the line first, so threads and processes
     sharing a log cannot interleave however long a line runs.
     """
@@ -92,6 +94,10 @@ def append_jsonl(path: Path, record: BaseModel | dict) -> None:
         line = record.model_dump_json()
     else:
         line = json.dumps(record, ensure_ascii=False, default=str)
-    with path.open("a", encoding="utf-8") as stream:
+    with path.open("a+b") as stream:
         fcntl.flock(stream, fcntl.LOCK_EX)
-        stream.write(line + "\n")
+        # A killed writer can leave a last line with no newline. Starting a fresh line keeps
+        # this record from being glued to it and lost with it.
+        size = stream.seek(0, os.SEEK_END)
+        torn = size > 0 and stream.seek(size - 1) >= 0 and stream.read(1) != b"\n"
+        stream.write(("\n" if torn else "").encode() + (line + "\n").encode("utf-8"))

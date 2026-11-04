@@ -2304,6 +2304,26 @@ def test_the_saved_transcript_carries_its_provenance(paths, tiers):
     assert before <= transcript.fetched_at <= datetime.now(UTC)
 
 
+def test_a_transcript_written_after_planning_is_kept(paths, tiers):
+    # ASR runs beside fetch, so a transcript can land between the plan and the save.
+    episode = full_episode()
+    plan = pipeline.plan_fetch(paths, [episode], {FULL_SHOW.id: FULL_SHOW}, ["rss"], False, None)
+    asr = Transcript(
+        episode_id=episode.id,
+        source="asr-parakeet",
+        fetched_at=datetime(2026, 11, 1, tzinfo=UTC),
+        segments=[Segment(start=0.0, end=1.0, text="Words the engine heard.")],
+    )
+    save_transcript(paths, episode, asr)
+    results: list[pipeline.Result] = []
+    with make_client() as client:
+        pipeline.run_jobs(client, paths, plan.jobs, 1, results.append)
+
+    assert stored(paths, episode).source == "asr-parakeet"
+    assert (results[0].source, results[0].kept) == (None, True)
+    assert manifest(paths)[-1]["outcome"] == "skipped"
+
+
 TIER_SOURCES = [
     ("rss", "publisher-rss"),
     ("web", "publisher-web"),
@@ -2542,14 +2562,14 @@ def test_an_unexpected_error_costs_only_that_tier(paths, tiers, error, outcome, 
 
 def test_a_failed_save_costs_only_that_tier(paths, tiers, monkeypatch):
     bad, good = full_episode("bad"), full_episode("good")
-    real_save = pipeline.save_transcript
+    real_save = pipeline.save_new_transcript
 
     def save(paths, episode, transcript):
         if episode.id == bad.id and transcript.source == "publisher-rss":
             raise ValueError("cannot serialize")
-        real_save(paths, episode, transcript)
+        return real_save(paths, episode, transcript)
 
-    monkeypatch.setattr(pipeline, "save_transcript", save)
+    monkeypatch.setattr(pipeline, "save_new_transcript", save)
     _, results = run_batch(paths, [bad, good], workers=1)
     assert len(results) == 2
     assert (bad.id, "rss", "failed", "ValueError: cannot serialize") in attempts(paths)
@@ -2563,7 +2583,7 @@ def test_a_full_disk_is_not_remembered_against_the_episode(paths, tiers, monkeyp
     def full_disk(*_args):
         raise OSError(errno.ENOSPC, "No space left on device")
 
-    monkeypatch.setattr(pipeline, "save_transcript", full_disk)
+    monkeypatch.setattr(pipeline, "save_new_transcript", full_disk)
     run_batch(paths, [episode], tier_names=("rss",))
     assert attempts(paths)[0][2] == "error"
     plan, _ = run_batch(paths, [episode], tier_names=("rss",))
