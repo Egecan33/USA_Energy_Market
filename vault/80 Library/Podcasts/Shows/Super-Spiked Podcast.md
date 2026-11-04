@@ -44,7 +44,7 @@ Former [[Goldman Sachs]] oil analyst with a capital-discipline, supply-focused v
 - Catalogued episodes: 124
 - Episode notes: 21
 - Transcripts: 21
-- Mined episodes: 3
+- Mined episodes: 4
 
 ## Episodes
 
