@@ -156,9 +156,9 @@ keep model-heavy batches (mining, translation) small and serial.
 2026-11-04 software batch, each with tests that fail without the change:
 - #32: selection drops a video file when the same show publishes the same normalized title on
   the same date with an agreeing known length as audio. 28 Transmission video editions left the
-  selection and 35 episodes entered (1,012 episodes, 599.9 h, 82 shows). About 18 deselected
-  video editions already had transcripts; they stay on disk and in the vault, and sit at the end
-  of `kb mined todo`. Do not mine them; a cleanup decision is open in #32.
+  selection and 35 episodes entered (1,012 episodes, 599.9 h, 82 shows). The 18 deselected
+  video editions that already had transcripts stay on disk and in the vault, and `kb mined todo`
+  now skips them.
 - #6: `Episode.is_free_preview` reads the publisher's "This is a free preview of a paid episode"
   notice. Packets print a `coverage:` line, notes carry `coverage: free-preview` and a warning,
   and `kb mined todo` lists previews last. 38 catalogue episodes; one mined (`volts-2026-10-30`).
@@ -187,14 +187,14 @@ live transcript or manifest files.
 |---|---|---|
 | Software | 2026-11-04 batch: editions, previews, placeholder timing, OCR; 3,731 Python / 575 Node tests pass | Remaining adversarial review is #4 |
 | Registries | 223 shows, 698 papers, 397 reports, 127 books, 133 datasets | Change authoritative shards and use kb registry merge |
-| Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Decide cleanup of ~18 already-transcribed video duplicates (#32) |
+| Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Watch for new duplicate-edition patterns |
 | Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
 | Mining | 120 episodes and two documents; all 122 pass the quote/schema gate | One source at a time after the quota check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
-| Dashboard | 71 Turkish draft lessons, 4 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 67 English lessons (#2), primary audits (#3) |
+| Dashboard | 71 Turkish draft lessons, 8 English variants, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | Remaining 63 English lessons (#2), from `hub-bolge-fiyati` on in tracks.yaml order, primary audits (#3) |
 | Field guides | All 20 written; primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,787 notes / 68,322 search rows; lint zero errors / 2,887 warnings | Synthesize seed concepts and reduce orphan warnings (#8) |
 | Tracking | Open #2–#12, #32 and #33 (usgrid, needs a plan first); completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
@@ -235,12 +235,10 @@ Give one agent one item. Each prompt stands alone with this file.
 
 ### Audit podcast media editions
 
-> Continue #32. Selection already excludes a video edition whose same-show audio twin shares
-> title, date and length (`src/kb/selection.py`, `_video_editions_with_audio_twin`). Remaining:
-> decide what to do with the ~18 deselected video editions that already have transcripts (they
-> render in the vault and sit last in `kb mined todo`). Options: leave them, or exclude
-> unselected redundant editions from render/todo through code with tests. Never delete or edit
-> `data/transcripts/` by hand, and never copy a transcript between IDs.
+> Done 2026-11-04 (#32). `redundant_video_editions` in `src/kb/selection.py` keeps a video file
+> out of the selection and out of `kb mined todo` when its same-show audio twin shares title,
+> date and length. The 18 earlier video transcripts stay on disk and render in the vault as
+> ordinary episode notes; nothing mines them. Reopen only for a new duplicate pattern.
 
 ### Repair selection
 

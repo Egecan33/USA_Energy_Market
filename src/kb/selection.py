@@ -389,7 +389,7 @@ def _is_video(episode: Episode) -> bool:
     return suffix in VIDEO_EXTENSIONS
 
 
-def _video_editions_with_audio_twin(episodes: Iterable[Episode]) -> set[str]:
+def redundant_video_editions(episodes: Iterable[Episode]) -> set[str]:
     """IDs of video files whose audio edition is also a candidate.
 
     One show publishing the same title on the same day, with both lengths known and in
@@ -447,7 +447,7 @@ def build_selection(
         scored = score_episode(episode, show, terms, today)
         if not show.relevance_filter or scored.keyword_total >= FILTERED_SHOW_MIN_KEYWORD_TOTAL:
             candidates.append(scored)
-    redundant = _video_editions_with_audio_twin(item.episode for item in candidates)
+    redundant = redundant_video_editions(item.episode for item in candidates)
     candidates = [item for item in candidates if item.episode.id not in redundant]
 
     show_names = _show_name_pattern(shows_by_id.values())

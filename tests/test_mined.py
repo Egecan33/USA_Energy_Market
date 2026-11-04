@@ -1299,6 +1299,49 @@ def test_todo_puts_a_free_preview_after_full_episodes(kb_root):
     ]
 
 
+STORAGE_VIDEO = f"{STORAGE}-2"
+
+
+def add_video_edition_of_storage() -> None:
+    """Give Storage Economics a transcribed video twin, as Transmission publishes its episodes."""
+    paths = get_paths()
+    catalog = paths.catalog_episodes / "gridtalk.jsonl"
+    rows = [json.loads(line) for line in catalog.read_text(encoding="utf-8").splitlines()]
+    audio = next(row for row in rows if row["id"] == STORAGE)
+    audio.update(duration_sec=1800, audio_url="https://example.com/storage.mp3")
+    video = {
+        **audio,
+        "id": STORAGE_VIDEO,
+        "guid": "video",
+        "audio_url": "https://example.com/s.mp4",
+    }
+    write_jsonl(catalog, [*rows, video])
+    transcripts = paths.transcripts / "gridtalk"
+    data = json.loads((transcripts / f"{STORAGE}.json").read_text(encoding="utf-8"))
+    data["episode_id"] = STORAGE_VIDEO
+    (transcripts / f"{STORAGE_VIDEO}.json").write_text(json.dumps(data), encoding="utf-8")
+
+
+def test_todo_skips_an_unselected_video_edition_of_an_audio_episode(kb_root):
+    add_video_edition_of_storage()
+    assert output_lines(run("todo", "--kind", "episode"))[:-1] == [
+        f"episode {GAS}",
+        f"episode {STORAGE}",
+    ]
+
+
+def test_todo_keeps_a_video_edition_the_selection_chose(kb_root):
+    add_video_edition_of_storage()
+    selection = get_paths().selection
+    selection.write_text(
+        selection.read_text(encoding="utf-8")
+        + json.dumps({"episode_id": STORAGE_VIDEO, "rank": 4})
+        + "\n",
+        encoding="utf-8",
+    )
+    assert f"episode {STORAGE_VIDEO}" in output_lines(run("todo", "--kind", "episode"))
+
+
 def test_todo_kind_filters(kb_root):
     assert output_lines(run("todo", "--kind", "doc"))[:-1] == [f"doc {PENDING_PAPER}"]
     assert output_lines(run("todo", "--kind", "episode"))[:-1] == [

@@ -36,7 +36,7 @@ from kb.registry import (
     load_shows,
     load_taxonomy,
 )
-from kb.selection import load_catalog
+from kb.selection import load_catalog, redundant_video_editions
 from kb.textutil import block_id, format_ts, normalize_for_match, parse_ts, printable_line
 from kb.transcripts.store import has_transcript, transcript_path
 
@@ -618,10 +618,13 @@ def pending_sources(paths: Paths, kind: str | None = None) -> list[tuple[str, st
     pending: list[tuple[str, str]] = []
     if kind in (None, EPISODE):
         ranks = _selection_ranks(paths)
+        # A video file whose audio edition exists is the same episode; mine the audio one.
+        redundant = redundant_video_editions(library.episodes.values()) - ranks.keys()
         episodes = [
             episode
             for episode in library.episodes.values()
-            if has_transcript(paths, episode)
+            if episode.id not in redundant
+            and has_transcript(paths, episode)
             and not library.extraction_path(EPISODE, episode.id).exists()
         ]
         # A free preview stops early, so a full episode is always the better use of mining time.
