@@ -173,7 +173,17 @@ keep model-heavy batches (mining, translation) small and serial.
 - #12: registry `hosts` means usual show hosts. USEA now lists Herman K. Trabish; rotating
   shows stay empty. `docs/mining-guide.md` covers interim hosts and registry spelling.
 
-Later on 2026-11-04: #4 closed (fetch create-only save, torn-line-safe appends; limits in #34),
+End of 2026-11-04 session (ab5466c): all 71 lessons have English versions (#2 closed), each
+checked for identical formulas, numbers, sources and quiz answers with worked examples re-derived in
+code; about 30 content errors found during translation were fixed in both languages, and every
+remaining open point is listed per lesson on #3. Mining reached 150 extractions; continue with
+`kb mined todo` (about 1,307 episodes and 393 documents left), two to four sources per round, then
+render/stubs/link/index/stats/dashboard/readme. Still open: #3 (primary audits; start with the
+items #3 marks "needs a primary-source check"), #7 (mining), #8 (synthesis/orphans), #9 (EPTR English
+field guide), #33 (usgrid phases 1-5; PJM and EIA keys from the owner). Research note 15 Calc 6 has
+a known 1CP error (see #3).
+
+Earlier on 2026-11-04: #4 closed (fetch create-only save, torn-line-safe appends; limits in #34),
 usgrid merged to main (2196079, CI green), 12 of 71 lessons in English (PJM fast-start test
 corrected in pricing-run), two RBN episodes mined (f8bfd42). Per-lesson audit notes are on #3.
 
