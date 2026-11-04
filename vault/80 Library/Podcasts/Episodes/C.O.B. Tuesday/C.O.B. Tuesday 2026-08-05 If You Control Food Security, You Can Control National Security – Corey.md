@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Fertilizer is a gas-and-sulfur-linked global commodity priced by the marginal subsidized buyer, not local cost, so Hormuz, Chinese and Russian export curbs, and tariffs reach US farmers regardless of nearby plants.
@@ -125,7 +125,7 @@ Fertilizer is a large gas-consuming industry and a second channel through which 
   > we also have written a standard for low carbon ammonia production
 - Jeff Tillery expects about 20 [[Billion Cubic Feet per Day|Bcf/d]] of US gas [[Load Growth|demand growth]] over the next five years, which he says continues the just-under 20 Bcf/d of the last five years and is again mostly export driven, not something new. (Jeff Tillery, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510|C.O.B. Tuesday 5:10]]; forecast, medium confidence)
   > the next 5 years does look a lot like the last 5 years
-- Mike Bradley reports that Q2 2026 oil major results discussed structural refining demand and normalized margins lasting longer than expected, and that refiners and majors traded well on it. (Mike Bradley, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000334|C.O.B. Tuesday 3:34]]; fact, medium confidence)
+- Mike Bradley reports that Q2 2026 oil major results discussed structural refining demand and normalized margins lasting longer than expected, and that refiners and majors traded well on it. (Michael Bradley, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000334|C.O.B. Tuesday 3:34]]; fact, medium confidence)
   > normalized margins being a long around for longer than expected
 
 ## Numbers
@@ -164,9 +164,9 @@ Fertilizer is a large gas-consuming industry and a second channel through which 
 | Uncommitted balance of Japan fund | about 400 | $ billion, as recalled | 2026-08 | US | Corey Rosenbusch | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t010024\|C.O.B. Tuesday 1:00:24]] |
 | US gas [[Load Growth\|demand growth]] expected over next five years | about 20 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-08 | US | Jeff Tillery | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510\|C.O.B. Tuesday 5:10]] |
 | US gas demand growth over past five years | just under 20 | Bcf/d | 2026-08 | US | Jeff Tillery | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510\|C.O.B. Tuesday 5:10]] |
-| [[West Texas Intermediate\|WTI]] crude price | 76 | $/bbl | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000228\|C.O.B. Tuesday 2:28]] |
-| Energy sector move on a roughly $10 oil decline | -1.5 | % | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000228\|C.O.B. Tuesday 2:28]] |
-| Average profit margin for [[Microsoft]], [[NVIDIA\|Nvidia]], [[Google]] and [[Meta Platforms\|Meta]] | 40-45 | % | 2026-06 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510\|C.O.B. Tuesday 5:10]] |
+| [[West Texas Intermediate\|WTI]] crude price | 76 | $/bbl | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000228\|C.O.B. Tuesday 2:28]] |
+| Energy sector move on a roughly $10 oil decline | -1.5 | % | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000228\|C.O.B. Tuesday 2:28]] |
+| Average profit margin for [[Microsoft]], [[NVIDIA\|Nvidia]], [[Google]] and [[Meta Platforms\|Meta]] | 40-45 | % | 2026-06 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510\|C.O.B. Tuesday 5:10]] |
 
 ## Mental Models
 
@@ -191,7 +191,7 @@ Fertilizer is a large gas-consuming industry and a second channel through which 
 - **Biggest fertilizer shock of 2021-22:** China's export restrictions probably moved the market more than the invasion of Ukraine. Against: The media narrative that centered the price spike on Russia. (Corey Rosenbusch, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t002903|C.O.B. Tuesday 29:03]])
 - **Federal ownership of fertilizer plants:** Domestic supply should be bolstered through [[Electricity Restructuring|deregulation]] and faster permitting, and capital should not be tied to government ownership. Against: Commerce's use of the Japan-funded investment vehicle, which requires government ownership of the asset. (Corey Rosenbusch, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t010151|C.O.B. Tuesday 1:01:51]])
 - **Mandatory price reporting:** Mandatory reporting of all prices and sales is a burden that would harm ag retailers because headline prices omit logistics and agronomy services. Against: Senate Farm Bill language requiring industry-wide reporting. (Corey Rosenbusch, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t004203|C.O.B. Tuesday 42:03]])
-- **Oil major profits:** Oil major margins are ordinary next to the 40-50% margins of large technology companies. Against: [[Donald Trump|President Trump]]'s statement that [[Chevron Corporation|Chevron]] and [[ExxonMobil|Exxon]] make too much money and should cut retail prices. (Mike Bradley, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510|C.O.B. Tuesday 5:10]])
+- **Oil major profits:** Oil major margins are ordinary next to the 40-50% margins of large technology companies. Against: [[Donald Trump|President Trump]]'s statement that [[Chevron Corporation|Chevron]] and [[ExxonMobil|Exxon]] make too much money and should cut retail prices. (Michael Bradley, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000510|C.O.B. Tuesday 5:10]])
 - **How new the gas demand story is:** Expected growth of about 20 [[Billion Cubic Feet per Day|Bcf/d]] largely repeats the last five years, so it is a continuation rather than a new phase. Against: Market sentiment that treats robust US gas demand as something new. (Jeff Tillery, [[C.O.B. Tuesday 2026-08-05 If You Control Food Security, You Can Control National Security – Corey (Transcript)#^t000636|C.O.B. Tuesday 6:36]])
 
 ## Concepts

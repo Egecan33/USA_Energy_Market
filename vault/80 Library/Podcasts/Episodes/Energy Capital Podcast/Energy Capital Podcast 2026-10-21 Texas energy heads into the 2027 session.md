@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Texas Rep. Rafael Anchía argues the 2027 session must align utility incentives so [[Grid-Enhancing Technology|grid-enhancing technologies]] compete with new [[765-Kilovolt Transmission|765-kV]] lines, while keeping market rules predictable and shielding ratepayers from [[Data Center|data center]] risk.
@@ -66,7 +66,7 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
   > members filed almost 9,000 bills last session
 - Anchía estimates about 85 percent of what the Texas Legislature handles is nonpartisan, so advocates should build coalitions across party during the interim year, for example between rural Republicans and urban Democrats. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0020|Energy Capital Podcast ¶20]]; opinion, medium confidence)
   > about 85 percent of the things that we deal with in the Legislature are nonpartisan
-- Texas HB 5200 on [[Grid-Enhancing Technology|grid-enhancing technologies]] passed House State Affairs 15-0 and the House 128-0 in 2025 but never received a Senate hearing. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023|Energy Capital Podcast ¶23]]; fact, high confidence)
+- Texas HB 5200 on [[Grid-Enhancing Technology|grid-enhancing technologies]] passed House State Affairs 15-0 and the House 128-0 in 2025 but never received a Senate hearing. (Josh Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023|Energy Capital Podcast ¶23]]; fact, high confidence)
   > passed State Affairs 15-0, passed the House 128-0
 - Anchía speculates that HB 5200 may have died quietly in the Senate because senators defer to the lieutenant governor and industry groups preferred not to oppose him openly, but he says he does not know the reason. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0026|Energy Capital Podcast ¶26]]; opinion, low confidence)
   > senators have de— devolved a lot of their independence to the presiding officer
@@ -82,9 +82,9 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
   > We have what’s called a 1-in-10 standard in Texas
 - According to Anchía, experts he speaks with now worry less about [[Electric Reliability Council of Texas|ERCOT]] summer peaks than winter peaks, because solar and batteries have carried summer records with margin. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0056|Energy Capital Podcast ¶56]]; opinion, medium confidence)
   > Solar and batteries have saved the day.
-- Rhodes, who worked on the official post-Uri review for the [[Public Utility Commission of Texas|Texas PUC]], recalls that about 85 percent of [[Permian Basin|Permian]] natural gas production was lost and about 6,000 MW of gas plants reported they could not get fuel. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057|Energy Capital Podcast ¶57]]; number, medium confidence)
+- Rhodes, who worked on the official post-Uri review for the [[Public Utility Commission of Texas|Texas PUC]], recalls that about 85 percent of [[Permian Basin|Permian]] natural gas production was lost and about 6,000 MW of gas plants reported they could not get fuel. (Josh Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057|Energy Capital Podcast ¶57]]; number, medium confidence)
   > I think we lost like 85 percent of our natural gas production in Permian
-- ERCOT's large-[[Load Interconnection Queue|load queue]] has reached 410 GW or more and is close to 500 GW, roughly 90 percent data centers, which Rhodes says would about quadruple the grid at its peak if all of it were built. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0059|Energy Capital Podcast ¶59]]; number, medium confidence)
+- ERCOT's large-[[Load Interconnection Queue|load queue]] has reached 410 GW or more and is close to 500 GW, roughly 90 percent data centers, which Rhodes says would about quadruple the grid at its peak if all of it were built. (Josh Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0059|Energy Capital Podcast ¶59]]; number, medium confidence)
   > if you take 500,000 MW, I mean, that like quadruples the size of the ERCOT grid
 - ERCOT heavily discounts its large-load queue, by 60 or 80 percent as Anchía recalls from [[Pablo Vegas]], because many requests are speculative or duplicate requests in other markets made to secure speed to market. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0064|Energy Capital Podcast ¶64]]; number, medium confidence)
   > I can’t remember if he said they haircut it by like 60 percent or 80 percent
@@ -112,7 +112,7 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
   > That’s $3 billion, not per biennium, it’s $3 billion a year.
 - Anchía says oil patch operators without predictable grid power run on inefficient diesel generation with high emissions and cost, which is one case for new transmission. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0109|Energy Capital Podcast ¶109]]; mechanism, medium confidence)
   > they’re running on diesel generation, tons of methane emissions
-- Rhodes states that regulated wires companies earn more the more they spend on capital, while operating expenses pass through without a return, which tilts them toward greenfield lines. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0116|Energy Capital Podcast ¶116]]; mechanism, high confidence)
+- Rhodes states that regulated wires companies earn more the more they spend on capital, while operating expenses pass through without a return, which tilts them toward greenfield lines. (Josh Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0116|Energy Capital Podcast ¶116]]; mechanism, high confidence)
   > they make more money the more money they spend
 - Anchía offers four ways to align wires-company incentives with grid-enhancing technologies: stair-stepped conditions on greenfield lines, deeming them reimbursable with a small adder, a formula that mandates them above a cost-benefit test, and sharing in savings from selling less. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0117|Energy Capital Podcast ¶117]]; mechanism, medium confidence)
   > You condition the building of greenfield lines on a stair-stepped implementation of grid-enhancing technologies.
@@ -135,13 +135,13 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
 | Start of 2027 session as stated on air (episode notes say Jan. 12) | January 17, 2027 |  | 2026-10 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0011\|Energy Capital Podcast ¶11]] |
 | Texas House and Senate seats | 150 and 31 | members | 2026-10 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0011\|Energy Capital Podcast ¶11]] |
 | Share of legislative work that is nonpartisan, by Anchía's estimate | 85 | percent | 2026-10 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0020\|Energy Capital Podcast ¶20]] |
-| HB 5200 vote, House State Affairs | 15-0 | votes | 2025 | Texas | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
-| HB 5200 vote, Texas House floor | 128-0 | votes | 2025 | Texas | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
+| HB 5200 vote, House State Affairs | 15-0 | votes | 2025 | Texas | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
+| HB 5200 vote, Texas House floor | 128-0 | votes | 2025 | Texas | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
 | Maximum fine under Railroad Commission gas weatherization rules | 1 million | USD | 2022 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
-| [[Permian Basin\|Permian]] natural gas production lost during [[Winter Storm Uri]] | about 85 | percent | 2021-02 | [[Electric Reliability Council of Texas\|ERCOT]], Permian Basin | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
-| Gas plant capacity reporting no fuel during Winter Storm Uri | about 6,000 | MW | 2021-02 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
-| ERCOT large-[[Load Interconnection Queue\|load queue]] | 410 at the April hearing; close to 500 by the recording | GW | 2026-10 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
-| [[Data Center\|Data center]] share of ERCOT large-load queue | roughly 90 | percent | 2026-10 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0059\|Energy Capital Podcast ¶59]] |
+| [[Permian Basin\|Permian]] natural gas production lost during [[Winter Storm Uri]] | about 85 | percent | 2021-02 | [[Electric Reliability Council of Texas\|ERCOT]], Permian Basin | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| Gas plant capacity reporting no fuel during Winter Storm Uri | about 6,000 | MW | 2021-02 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| ERCOT large-[[Load Interconnection Queue\|load queue]] | 410 at the April hearing; close to 500 by the recording | GW | 2026-10 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| [[Data Center\|Data center]] share of ERCOT large-load queue | roughly 90 | percent | 2026-10 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0059\|Energy Capital Podcast ¶59]] |
 | ERCOT discount applied to large-load requests, as recalled | 60 or 80 | percent | 2026 | ERCOT | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0064\|Energy Capital Podcast ¶64]] |
 | [[Texas Senate Bill 6\|SB 6]] large-load study fee, as stated on air (episode notes: $100,000) | 100,000 to 300,000 | USD | 2026-10 | ERCOT | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0068\|Energy Capital Podcast ¶68]] |
 | SB 6 large-load security | 50,000 | USD per MW | 2026-10 | ERCOT | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0068\|Energy Capital Podcast ¶68]] |
@@ -149,8 +149,8 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
 | Texas population growth since the last [[US Census Bureau\|census]] | 2.5 million | people | 2026-10 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0084\|Energy Capital Podcast ¶84]] |
 | Annual cost of Texas transmission bottlenecks | about 3 billion | USD per year | 2026-10 | ERCOT | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0109\|Energy Capital Podcast ¶109]] |
 | Five-year savings from eliminating bottlenecks ($3 billion times five) | about 15 billion | USD | 2026-10 | ERCOT | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0109\|Energy Capital Podcast ¶109]] |
-| Diesel retail price at recording | 6 to 7 | USD per gallon | 2026-10 |  | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0142\|Energy Capital Podcast ¶142]] |
-| Gasoline retail price at recording | 4 | USD per gallon | 2026-10 |  | Joshua Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0142\|Energy Capital Podcast ¶142]] |
+| Diesel retail price at recording | 6 to 7 | USD per gallon | 2026-10 |  | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0142\|Energy Capital Podcast ¶142]] |
+| Gasoline retail price at recording | 4 | USD per gallon | 2026-10 |  | Josh Rhodes | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0142\|Energy Capital Podcast ¶142]] |
 | Texas House partisan split in 2009 | 76 Republicans, 74 Democrats | seats | 2009 | Texas | Rafael Anchía | [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0152\|Energy Capital Podcast ¶152]] |
 
 ## Mental Models
@@ -158,7 +158,7 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
 - **Legislature as a bill-killing machine:** Treat lawmaking as a series of gates where each presiding officer, chair and calendar can stop a bill silently. There is one way to pass and many ways to fail, so an idea usually needs two or three sessions, and advocates should plan for that. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0010|Energy Capital Podcast ¶10]])
 - **Two-sided large-load build risk:** Underbuilding brings scarcity and high prices. Overbuilding transmission for [[Speculative Load|phantom load]] leaves ordinary customers with [[Stranded Cost|stranded cost]]. Screening with fees, security and signed agreements is how a regulator tries to narrow both errors before spending starts. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0068|Energy Capital Podcast ¶68]])
 - **Certificate versus [[General Rate Case|rate case]] incentive gap:** Judge a wires company's choice by its recovery path. A new line with a certificate brings new revenue with little public review, whereas an efficiency upgrade to the existing system faces a rate case and uncertain recovery. The cheaper option can lose for that reason alone. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0107|Energy Capital Podcast ¶107]])
-- **Predictability over preferred outcomes:** A competitive market works when participants can plan against stable rules. Rhodes adds that business would rather have bad policy than uncertain policy: fixed goalposts can be planned around, moving ones cannot. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0101|Energy Capital Podcast ¶101]])
+- **Predictability over preferred outcomes:** A competitive market works when participants can plan against stable rules. Rhodes adds that business would rather have bad policy than uncertain policy: fixed goalposts can be planned around, moving ones cannot. (Josh Rhodes, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0101|Energy Capital Podcast ¶101]])
 - **Bottleneck cost as a transmission payback test:** Compare annual [[Transmission Congestion|congestion]] or bottleneck cost against line cost. At $3 billion a year, five years of [[Avoided Cost|avoided cost]] is about $15 billion, which can be set against the capital cost of a corridor program as a rough payback. (Rafael Anchía, [[Energy Capital Podcast 2026-10-21 Texas energy heads into the 2027 session (Transcript)#^p0109|Energy Capital Podcast ¶109]])
 
 ## Predictions
@@ -213,7 +213,7 @@ This is a senior Texas energy legislator's plan for the 2027 session, heard just
 ## Entities
 
 - Rafael Anchía (person)
-- Joshua Rhodes (person)
+- Josh Rhodes (person)
 - [[Electric Reliability Council of Texas]] (market)
 - [[Public Utility Commission of Texas]] (agency)
 - [[Railroad Commission of Texas]] (agency)

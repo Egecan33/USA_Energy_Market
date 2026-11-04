@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > James West argues power, not chips, sets the pace of AI, which makes gas and contracted [[Independent Power Producer|IPPs]] the winners, while cheap US gas supply caps prices and [[Frequency Regulation|regulation]] decides who captures the load.
@@ -112,7 +112,7 @@ This is a sell-side map of how investors link AI load, gas, [[Independent Power 
   > I'm not sure it's the right vehicle, quite frankly, to to be a public company
 - West counts about 40 [[Small Modular Reactor|SMR]] companies and expects only a handful to survive, with the choice between SMRs and large-scale nuclear still unsettled. (James West, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004641|C.O.B. Tuesday 46:41]]; number, medium confidence)
   > we got 40 SMR companies out there
-- Mike Bradley puts energy at about 3% of the S&P 500 in July 2026, down from 12% to 13%, with about half of that weight in [[ExxonMobil]] and [[Chevron Corporation|Chevron]]. (Mike Bradley, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337|C.O.B. Tuesday 53:37]]; number, medium confidence)
+- Mike Bradley puts energy at about 3% of the S&P 500 in July 2026, down from 12% to 13%, with about half of that weight in [[ExxonMobil]] and [[Chevron Corporation|Chevron]]. (Michael Bradley, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337|C.O.B. Tuesday 53:37]]; number, medium confidence)
   > now we're at 3% and half of that 3% is Exxon and Chevron
 
 ## Numbers
@@ -126,8 +126,8 @@ This is a sell-side map of how investors link AI load, gas, [[Independent Power 
 | Grid connection timeline for data centers | 5 to 7 | years | 2026-07 | United States | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t001823\|C.O.B. Tuesday 18:23]] |
 | [[Refinery Utilization\|Refinery utilization]], US | 95 | % | 2026-07 | United States | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t001527\|C.O.B. Tuesday 15:27]] |
 | Refinery utilization, global | 80 | % | 2026-07 | Global | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t001527\|C.O.B. Tuesday 15:27]] |
-| [[Brent Crude Oil\|Brent]] crude price after weekly fall of about $13 | 83 | USD/bbl | 2026-07 | Global | Mike Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000235\|C.O.B. Tuesday 2:35]] |
-| [[West Texas Intermediate\|WTI]] crude price after weekly fall of about $11 | 78 | USD/bbl | 2026-07 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000235\|C.O.B. Tuesday 2:35]] |
+| [[Brent Crude Oil\|Brent]] crude price after weekly fall of about $13 | 83 | USD/bbl | 2026-07 | Global | Michael Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000235\|C.O.B. Tuesday 2:35]] |
+| [[West Texas Intermediate\|WTI]] crude price after weekly fall of about $11 | 78 | USD/bbl | 2026-07 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000235\|C.O.B. Tuesday 2:35]] |
 | Global oil inventory drawdown, could reach 2 billion if conflict continues | 1.5 | billion barrels | 2026-07 | Global | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t002836\|C.O.B. Tuesday 28:36]] |
 | Structural oil price range, with Melius view in the $80s | 75 to 95 | USD/bbl | 2026-07 | Global | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t002836\|C.O.B. Tuesday 28:36]] |
 | Current US gas price, described as too low | 2.50 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-07 | United States | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004440\|C.O.B. Tuesday 44:40]] |
@@ -135,8 +135,8 @@ This is a sell-side map of how investors link AI load, gas, [[Independent Power 
 | Argentine shale cost premium to the US | 20 | % | 2026-07 | Argentina | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004016\|C.O.B. Tuesday 40:16]] |
 | [[Small Modular Reactor\|SMR]] companies in the market | 40 | companies | 2026-07 |  | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004641\|C.O.B. Tuesday 46:41]] |
 | US wells whose shale learnings were applied to geothermal | 20,000 to 30,000 | wells | 2026-07 | United States | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004933\|C.O.B. Tuesday 49:33]] |
-| Energy share of the S&P 500 | 3 | % | 2026-07 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337\|C.O.B. Tuesday 53:37]] |
-| Past energy share of the S&P 500 recalled by the speakers | 12 to 15 | % |  | United States | Mike Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337\|C.O.B. Tuesday 53:37]] |
+| Energy share of the S&P 500 | 3 | % | 2026-07 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337\|C.O.B. Tuesday 53:37]] |
+| Past energy share of the S&P 500 recalled by the speakers | 12 to 15 | % |  | United States | Michael Bradley | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t005337\|C.O.B. Tuesday 53:37]] |
 | Firms with a dedicated oil service analyst on the buy side | 5 to 6 | firms | 2026-07 |  | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t002150\|C.O.B. Tuesday 21:50]] |
 | Share of actively managed North American assets Melius engages with weekly | 96 | % | 2026-07 | North America | James West | [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000944\|C.O.B. Tuesday 9:44]] |
 
@@ -168,7 +168,7 @@ This is a sell-side map of how investors link AI load, gas, [[Independent Power 
   > going from 3% to 6% would be a huge move in all these stocks
 - [ ] By the 2030s and 2040s, nuclear rather than natural gas will be the main topic for powering load. **Deadline:** 2040. (James West, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t004641|C.O.B. Tuesday 46:41]])
   > I think we'll be talking more about nuclear
-- [ ] [[Microsoft]], [[Meta Platforms|Meta]] and [[Amazon]] will raise capex in the earnings reported that week. **Deadline:** 2026-07-31. (Mike Bradley, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000114|C.O.B. Tuesday 1:14]])
+- [ ] [[Microsoft]], [[Meta Platforms|Meta]] and [[Amazon]] will raise capex in the earnings reported that week. **Deadline:** 2026-07-31. (Michael Bradley, [[C.O.B. Tuesday 2026-07-29 Natural Gas Is An AI Vertical – James West, Melius Research (Transcript)#^t000114|C.O.B. Tuesday 1:14]])
   > My guess is it's going to go higher.
 
 ## Disagreements

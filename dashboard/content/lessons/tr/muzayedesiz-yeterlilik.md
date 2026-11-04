@@ -136,7 +136,7 @@ Standardın fiyatla nasıl buluşacağı açık tartışmadır. Monitör "the VO
 
 PCM, Texas'ın 2023'te seçtiği ama hiç kurmadığı tasarımdır. Yasa metni olarak kaldığı için hâlâ önemlidir. Bir kaynak, en sıkışık saatlerde gerçek zamanda hazır olduğu için sonradan kredi kazanırdı. Yalnız dispatchable üretim uygundu. LSE'ler krediyi merkezi bir alımla öderdi. Peşin kapasite ödemesi yoktu. Kapasite piyasasının yalnız performans ayağı gibi düşün.
 
-Komisyon PCM'i 2024-12-19'da rafa kaldırdı. Chair Gleeson mekanizmanın "will not provide the reliability benefits needed" olduğunu yazdı. Haberdeki rakam: \$1 milyar tavanla ERCOT ve monitör 780 MW ek üretim tahmin etti, standart için gereken ise 10,000 MW idi. Başka bir haber 5.7 milyar dolara varan yıllık maliyet analizi aktarır. Bu sayı yasadaki \$1 milyarlık net maliyet tavanıyla doğrudan örtüşmez. Brüt ve net farkı bunu açıklayabilir, ama doğrulanmadı. Sayı tek haber kaynağına dayanır.
+Komisyon PCM'i 2024-12-19'da rafa kaldırdı. Chair Gleeson şöyle yazdı: "I don't believe that the PCM, as currently designed, will provide the reliability benefits needed in the ERCOT market". Haberdeki rakam: \$1 milyar tavanla ERCOT ve monitör 780 MW ek üretim tahmin etti, standart için gereken ise 10,000 MW idi. Başka bir haber 5.7 milyar dolara varan yıllık maliyet analizi aktarır. Bu sayı yasadaki \$1 milyarlık net maliyet tavanıyla doğrudan örtüşmez. Brüt ve net farkı bunu açıklayabilir, ama doğrulanmadı. Sayı tek haber kaynağına dayanır.
 
 ### Kaliforniya: ikili sözleşme ve saatlik test
 
@@ -148,7 +148,7 @@ CAISO merkezi müzayede yapmaz. LSE'ler kapasiteyi ikili sözleşmeyle alır ve 
 | Local | CAISO çalışması, 1-in-10 hava ve N-1-1 | AB 2369 analizi |
 | Flexible | En büyük üç saatlik ramp | AB 2369 analizi |
 
-PRM (Planning Reserve Margin) tahminin üstüne eklenen güvenlik payıdır. Ekim ayında LSE ertesi yılın Mayıs ile Eylül ayları için system RA'nın %90'ını, local'in %100'ünü, flexible'ın %90'ını gösterir. Sonra aylık %100 gösterim gelir. Deliverability ön şarttır, "energy-only" kaynaklar RA'ya sayılmaz. AB 2369 bu şartı kaldırmayı öneriyor, son durumu notlarda yok.
+PRM (Planning Reserve Margin) tahminin üstüne eklenen güvenlik payıdır. Ekim ayında LSE ertesi yılın Mayıs ile Eylül ayları için system RA'nın %90'ını, local'in %100'ünü, flexible'ın %90'ını gösterir. Sonra aylık %100 gösterim gelir. Deliverability ön şarttır, "energy-only" kaynaklar RA'ya sayılmaz. AB 2369 bu şartı kaldırmayı önerdi; vali 2026-09-27'de tasarıyı "erken" bularak veto etti.
 
 Slice of Day (SOD) 2025 uyum yılında başladı. Diğer piyasalar mevsim ya da yıl için tek sayı test eder. SOD ise ayın en kötü gününün her saatini test eder. En kötü gün, en yüksek eşzamanlı tepe saatini içeren gündür. Böylece güneş akşam kaybolunca portföyün ayakta kalıp kalmadığı görünür. Batarya da yalnız boşalmaz, önce şarj olmak zorundadır. Örnek 4 bu farkın kaç MW ettiğini gösterir.
 
@@ -298,7 +298,7 @@ $$E_h = E_{h-1} + \sqrt{\eta}\, C_h - \frac{D_h}{\sqrt{\eta}}, \qquad 0 \le E_h 
 | $\eta$ | Çevrim verimi (round-trip) | oran | Örnek değer |
 | $\bar{E}, \bar{P}$ | Batarya enerji ve güç sınırı | MWh, MW | Örnek değer |
 
-PRM kaynakları tam örtüşmez. RA rehberi %18 der, aynı Assembly analizi SOD için "approximately 17%" yazar. CAISO, %18'in Energy Division'ın 2026 için 0.1 LOLE çalışmalarının gerisinde kaldığını söyledi. Track 3 ayrıca Haziran ile Ekim için 1,260 ile 2,300 MW arası bir "effective PRM" alım hedefini uzatır.
+PRM kaynakları çelişmez. Aynı Assembly analizi 2025 için %17, 2026 için %18 verir; RA rehberindeki %18 2026 değeridir. CAISO, %18'in Energy Division'ın 2026 için 0.1 LOLE çalışmalarının gerisinde kaldığını söyledi. Track 3 ayrıca Haziran ile Ekim için 1,260 ile 2,300 MW arası bir "effective PRM" alım hedefini uzatır.
 
 ### 5. SPP gereksinimi ve açığı
 
@@ -386,7 +386,7 @@ Hesap: 140 × 1,000 / (5,000 − 40) = 140,000 / 4,960 = **28.2 saat**.
 - $y_{NS}$ = 3,800 − 2,000 = 1,800. $z$ = (1,800 + 270.54) / 1,284.96 = 1.6114. $\pi_{NS}$ = 0.05355.
 - $y_S$ = 3,000 − 2,000 = 1,000. Ortalama −135.27, sapma 908.60. $z$ = 1.2495. $\pi_S$ = 0.10575.
 - $P_{NS}$ = 0.5 × 4,940 × 0.05355 = 132.27.
-- $P_S$ = 261.20 + 132.27 = 393.46. Buradaki 261.20, 0.5 × 4,940 × 0.10575 çarpımıdır.
+- $P_S$ = 261.20 + 132.27 ≈ 393.46 (yuvarlanmamış terimlerle). Buradaki 261.20, 0.5 × 4,940 × 0.10575 çarpımıdır.
 - Enerji fiyatı 60 + 393.46 = \$453.46/MWh.
 
 | $R_S$, MW | $R_{SNS}$, MW | $\pi_S$ | $\pi_{NS}$ | $P_{NS}$, \$/MWh | $P_S$, \$/MWh |
@@ -397,7 +397,7 @@ Hesap: 140 × 1,000 / (5,000 − 40) = 140,000 / 4,960 = **28.2 saat**.
 | 2,200 | 3,000 | 0.3561 | 0.1614 | 398.62 | 1,278.11 |
 | 1,800 | 2,600 | 1.0000 | 0.2490 | 615.15 | 3,085.15 |
 
-Tablo eğrinin neden kıtlığa kadar sessiz kaldığını gösterir. Gelirin neredeyse tamamı son birkaç bin MW'tadır. Bu eğri 2025 boyunca yalnız 57 saat aktifti ve yıllık ortalamaya \$0.02/MWh'den az ekledi.
+Tablo eğrinin neden kıtlığa kadar sessiz kaldığını gösterir. Gelirin neredeyse tamamı son birkaç bin MW'tadır. Bu eğri 2025 boyunca yalnız 57 saat aktifti ve yıllık ortalamaya \$0.02/MWh ekledi.
 :::
 
 ### Örnek 3: PCM

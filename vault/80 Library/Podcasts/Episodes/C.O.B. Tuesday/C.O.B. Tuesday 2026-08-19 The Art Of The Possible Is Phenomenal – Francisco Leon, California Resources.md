@@ -31,7 +31,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > CRC's CEO argues California is turning pragmatic on oil, and that old fields, pipelines, [[Carbon Capture and Storage|CCS]] and a [[Data Center|data center]] can stack on one local platform that displaces imports.
@@ -64,11 +64,11 @@ This is a detailed operator view of California's supply side at a moment of refi
 
 ## Key Claims
 
-- Mike Bradley said EU gas storage stood at 61 percent full, 22 percent below the five-year average, with Germany at 50 percent, 35 percent below its average, and both lower than in 2021 before the spike to $60 to $70. (Mike Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328|C.O.B. Tuesday 3:28]]; number, medium confidence)
+- Mike Bradley said EU gas storage stood at 61 percent full, 22 percent below the five-year average, with Germany at 50 percent, 35 percent below its average, and both lower than in 2021 before the spike to $60 to $70. (Michael Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328|C.O.B. Tuesday 3:28]]; number, medium confidence)
   > Right now, they're at 61% full, which is 22% below 5-year averages, and Germany is even worse.
-- Mike Bradley reported a live debate over whether AI [[Data Center|data center]] debt is crowding out government debt, which would invert the usual crowding-out story, though he said he did not know if it was true. (Mike Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000115|C.O.B. Tuesday 1:15]]; opinion, low confidence)
+- Mike Bradley reported a live debate over whether AI [[Data Center|data center]] debt is crowding out government debt, which would invert the usual crowding-out story, though he said he did not know if it was true. (Michael Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000115|C.O.B. Tuesday 1:15]]; opinion, low confidence)
   > all this debt that they're floating maybe it's basically crowding out government debt
-- Mike Bradley described Pennsylvania Governor [[Josh Shapiro]]'s executive order as blocking new data center projects unless they meet electricity and water guidelines and gain local approval before state consideration. (Mike Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000503|C.O.B. Tuesday 5:03]]; fact, medium confidence)
+- Mike Bradley described Pennsylvania Governor [[Josh Shapiro]]'s executive order as blocking new data center projects unless they meet electricity and water guidelines and gain local approval before state consideration. (Michael Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000503|C.O.B. Tuesday 5:03]]; fact, medium confidence)
   > it also has to get approval from local authorities
 - Francisco Leon said California's energy policy failures show up in costs passed to consumers, and that it is illogical for the state to be the most expensive energy market given its resources. (Francisco Leon, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000610|C.O.B. Tuesday 6:10]]; opinion, medium confidence)
   > where you see the failings is in the the cost pass through to the consumer
@@ -151,16 +151,16 @@ This is a detailed operator view of California's supply side at a moment of refi
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30-year [[US Department of the Treasury\|US Treasury]] yield | about 5.3 | percent | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000115\|C.O.B. Tuesday 1:15]] |
-| [[West Texas Intermediate\|WTI]] crude price | about 85 | $/bbl | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
-| European natural gas price | about 22 | $/[[Million British Thermal Units\|MMBtu]] | 2026-08 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
-| [[Title Transfer Facility\|TTF]] year-to-date gain | about 140 | percent | 2026-08 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
-| US natural gas year-to-date change | about -25 | percent | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
-| EU gas storage fullness | 61 | percent | 2026-08 | EU | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
-| EU storage versus five-year average | 22 below | percent | 2026-08 | EU | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
-| German gas storage fullness | 50 | percent | 2026-08 | Germany | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
-| German storage versus five-year average | 35 below | percent | 2026-08 | Germany | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
-| EU gas price peak in the earlier crisis | 60 to 70 | $/MMBtu | 2021 | EU | Mike Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| 30-year [[US Department of the Treasury\|US Treasury]] yield | about 5.3 | percent | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000115\|C.O.B. Tuesday 1:15]] |
+| [[West Texas Intermediate\|WTI]] crude price | about 85 | $/bbl | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
+| European natural gas price | about 22 | $/[[Million British Thermal Units\|MMBtu]] | 2026-08 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
+| [[Title Transfer Facility\|TTF]] year-to-date gain | about 140 | percent | 2026-08 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000221\|C.O.B. Tuesday 2:21]] |
+| US natural gas year-to-date change | about -25 | percent | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| EU gas storage fullness | 61 | percent | 2026-08 | EU | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| EU storage versus five-year average | 22 below | percent | 2026-08 | EU | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| German gas storage fullness | 50 | percent | 2026-08 | Germany | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| German storage versus five-year average | 35 below | percent | 2026-08 | Germany | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
+| EU gas price peak in the earlier crisis | 60 to 70 | $/MMBtu | 2021 | EU | Michael Bradley | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328\|C.O.B. Tuesday 3:28]] |
 | Drilling rigs running in California | 7 | rigs | 2026-08 | California | Francisco Leon | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000610\|C.O.B. Tuesday 6:10]] |
 | CRC employees in California | 2,000 | employees | 2026-08 | California | Francisco Leon | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t001014\|C.O.B. Tuesday 10:14]] |
 | Wilmington oil production | 12,000 | bbl/d | 2026-08 | Long Beach, California | Dean Persinger | [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t001951\|C.O.B. Tuesday 19:51]] |
@@ -219,7 +219,7 @@ This is a detailed operator view of California's supply side at a moment of refi
 
 ## Predictions
 
-- [ ] Mike Bradley expects European gas prices to go higher in the second half of 2026, from about $22/[[Million British Thermal Units|MMBtu]], because storage is far below normal. **Deadline:** 2026-12-31. (Mike Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328|C.O.B. Tuesday 3:28]])
+- [ ] Mike Bradley expects European gas prices to go higher in the second half of 2026, from about $22/[[Million British Thermal Units|MMBtu]], because storage is far below normal. **Deadline:** 2026-12-31. (Michael Bradley, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t000328|C.O.B. Tuesday 3:28]])
   > I'm concerned we're going higher.
 - [ ] Francisco Leon expects CRC's Crimson pipeline purchase at four times EBITDA to prove as successful as the Aera and Berry deals. (Francisco Leon, [[C.O.B. Tuesday 2026-08-19 The Art Of The Possible Is Phenomenal – Francisco Leon, California Resources (Transcript)#^t011313|C.O.B. Tuesday 1:13:13]])
   > So I think we're we're going to be three for three for those.

@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > [[Electric Reliability Council of Texas|ERCOT]]'s [[Batch Zero]] fixes the [[Cluster Restudy|restudy]] loop, but a 75 MW cutoff and an annual batch could filter out the most real projects rather than the speculative ones.
@@ -72,7 +72,7 @@ Caitlin Smith, chair of [[Electric Reliability Council of Texas|ERCOT]]'s Techni
   > The loads have to get it to the TSP by the tenth and then the TSP has to kind of affirm that to ERCOT by the twenty fourth.
 - Batch Zero sorts load into three outcomes: [[Firm Load Adjustment|firm load]] with valid studies and its full request, load studied in the batch that then learns its allocation, and load left out until Batch One. (Caitlin Smith, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0018|Energy Capital Podcast ¶18]]; mechanism, high confidence)
   > people who are out of the batch who will have to wait till batch one
-- ERCOT's large load list stood at about 445 GW in late June 2026, of which roughly 90 percent was data centers. (Joshua Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026|Energy Capital Podcast ¶26]]; number, high confidence)
+- ERCOT's large load list stood at about 445 GW in late June 2026, of which roughly 90 percent was data centers. (Josh Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026|Energy Capital Podcast ¶26]]; number, high confidence)
   > ninety percent of that being data centers
 - Batch Zero loads seeking power in 2028 or 2029 will depend on the existing grid plus some upgrades, not on new long-distance lines, while early-2030s transmission projects are what replenish capacity for later batches. (Jason Ryan, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0027|Energy Capital Podcast ¶27]]; forecast, medium confidence)
   > you’re gonna have the existing grid that you’re counting on
@@ -88,7 +88,7 @@ Caitlin Smith, chair of [[Electric Reliability Council of Texas|ERCOT]]'s Techni
   > we’re about twenty five percent of ERCOT’s load down in Houston today
 - Ryan believes ERCOT could absorb 40 to 50 GW of base [[Load Growth|load growth]] in a relatively modest period. (Jason Ryan, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0037|Energy Capital Podcast ¶37]]; opinion, low confidence)
   > I think the grid could actually digest that in a relatively modest period of time
-- A Provisional [[Controllable Load Resource]] holds some [[Firm Transportation|firm service]] and may draw above it when the grid can support that, but can be curtailed back down to its firm level. (Joshua Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, medium confidence)
+- A Provisional [[Controllable Load Resource]] holds some [[Firm Transportation|firm service]] and may draw above it when the grid can support that, but can be curtailed back down to its firm level. (Josh Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, medium confidence)
   > may be curtailed down to their firm
 - Many of CenterPoint's long-standing large customers already pair load with their own generation, sometimes using it in-house and sometimes selling back to the grid, which is why Ryan says WL-PUN causes little concern in Houston. (Jason Ryan, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0044|Energy Capital Podcast ¶44]]; fact, high confidence)
   > many of them have their own generation
@@ -114,9 +114,9 @@ Caitlin Smith, chair of [[Electric Reliability Council of Texas|ERCOT]]'s Techni
   > perhaps there’s a separate track where there’s clearly available capacity
 - CenterPoint already sees distribution interconnection requests sized to stay just under ERCOT's 75 MW batch threshold, the same [[Pattern Energy|pattern]] as 9.9 MW generation. (Jason Ryan, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0072|Energy Capital Podcast ¶72]]; fact, high confidence)
   > Hundred percent. We are seeing it today.
-- Rhodes reports that most people he has heard want the batch threshold lowered, and he recalls an original figure of about 25 MW, which makes Ryan's question about raising it a minority view. (Joshua Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073|Energy Capital Podcast ¶73]]; opinion, low confidence)
+- Rhodes reports that most people he has heard want the batch threshold lowered, and he recalls an original figure of about 25 MW, which makes Ryan's question about raising it a minority view. (Josh Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073|Energy Capital Podcast ¶73]]; opinion, low confidence)
   > the original was 25 megawatts or something
-- Rhodes suggests the threshold debate will sharpen if inference, which does not need gigawatt-scale sites, moves AI demand toward smaller data centers. (Joshua Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073|Energy Capital Podcast ¶73]]; forecast, low confidence)
+- Rhodes suggests the threshold debate will sharpen if inference, which does not need gigawatt-scale sites, moves AI demand toward smaller data centers. (Josh Rhodes, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073|Energy Capital Podcast ¶73]]; forecast, low confidence)
   > you don’t necessarily need gigawatt scale data centers
 - ERCOT, [[Federal Energy Regulatory Commission|FERC]] and [[North American Electric Reliability Corporation|NERC]] each use different numbers to define a large load, which Smith calls confusing but not necessarily a real problem. (Caitlin Smith, [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0076|Energy Capital Podcast ¶76]]; fact, medium confidence)
   > ERCOT, FERC, and NERC all have different numbers for what is the large load.
@@ -131,21 +131,21 @@ Caitlin Smith, chair of [[Electric Reliability Council of Texas|ERCOT]]'s Techni
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Large Load\|Large loads]] in [[Electric Reliability Council of Texas\|ERCOT]]'s process | 445 | GW | 2026-06 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
-| [[Data Center\|Data center]] share of ERCOT large load list | about 90 | percent | 2026-06 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
+| [[Large Load\|Large loads]] in [[Electric Reliability Council of Texas\|ERCOT]]'s process | 445 | GW | 2026-06 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
+| [[Data Center\|Data center]] share of ERCOT large load list | about 90 | percent | 2026-06 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
 | [[CenterPoint Energy\|CenterPoint]] share of ERCOT's reported large load total | a little more than 4 | GW | 2026 | ERCOT Houston | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0032\|Energy Capital Podcast ¶32]] |
 | Houston share of ERCOT load | about 25 | percent | 2026-06 | ERCOT Houston | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0033\|Energy Capital Podcast ¶33]] |
 | Estimated base load emerging from [[Batch Zero]] | 40 to 50 | GW | 2026-06 | ERCOT | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0033\|Energy Capital Podcast ¶33]] |
 | Size threshold for entering an ERCOT batch | 75 | MW | 2026-06 | ERCOT | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0067\|Energy Capital Podcast ¶67]] |
-| Earlier recalled large load threshold | about 25 | MW |  | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073\|Energy Capital Podcast ¶73]] |
+| Earlier recalled large load threshold | about 25 | MW |  | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0073\|Energy Capital Podcast ¶73]] |
 | Typical manufacturing load addition on CenterPoint | 75 to 100 | MW | 2026-06 | ERCOT Houston | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0074\|Energy Capital Podcast ¶74]] |
-| Batch Zero rule effective date | 2026-07-11 |  | 2026-06 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0015\|Energy Capital Podcast ¶15]] |
+| Batch Zero rule effective date | 2026-07-11 |  | 2026-06 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0015\|Energy Capital Podcast ¶15]] |
 | Deadline for loads to file requirements with TSP | 2026-07-10 |  | 2026-06 | ERCOT | Caitlin Smith | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0018\|Energy Capital Podcast ¶18]] |
 | Deadline for TSPs to affirm loads to ERCOT | 2026-07-24 |  | 2026-06 | ERCOT | Caitlin Smith | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0018\|Energy Capital Podcast ¶18]] |
 | Target for completing the Batch Zero study | early April 2027 |  | 2026-06 | ERCOT | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0021\|Energy Capital Podcast ¶21]] |
-| Target for transmission plan handed to the regional planning group | fall to end of 2027 |  | 2026-06 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0077\|Energy Capital Podcast ¶77]] |
-| Steps in the Batch Zero process | roughly 5 | steps | 2026-06 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0077\|Energy Capital Podcast ¶77]] |
-| [[Computational Load\|Data center load]] trip cited in [[PJM Interconnection\|PJM]] | about 1 | GW |  | PJM | Joshua Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0051\|Energy Capital Podcast ¶51]] |
+| Target for transmission plan handed to the regional planning group | fall to end of 2027 |  | 2026-06 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0077\|Energy Capital Podcast ¶77]] |
+| Steps in the Batch Zero process | roughly 5 | steps | 2026-06 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0077\|Energy Capital Podcast ¶77]] |
+| [[Computational Load\|Data center load]] trip cited in [[PJM Interconnection\|PJM]] | about 1 | GW |  | PJM | Josh Rhodes | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0051\|Energy Capital Podcast ¶51]] |
 | Days per year gas capacity is free for large users in Ryan's analogy | about 360 | days |  | Texas | Jason Ryan | [[Energy Capital Podcast 2026-07-01 What batch zero settles and what it leaves open (Transcript)#^p0047\|Energy Capital Podcast ¶47]] |
 
 ## Mental Models
@@ -208,7 +208,7 @@ Caitlin Smith, chair of [[Electric Reliability Council of Texas|ERCOT]]'s Techni
 - [[Batch Zero]] (event)
 - Caitlin Smith (person)
 - Jason Ryan (person)
-- Joshua Rhodes (person)
+- Josh Rhodes (person)
 - Eric Goff (person)
 
 ## Referenced Sources

@@ -5,6 +5,7 @@ title: "NYISO ICAP eğrisi ve ISO-NE'nin yeni müzayedesi"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "NYISO Market Administration and Control Area Services Tariff (MST), sayfa damgası Effective Date 8/25/2026, Docket ER26-2959-000"
@@ -106,7 +107,7 @@ NYISO ve ISO-NE, ABD'nin kuzeydoğusundaki iki merkezî kapasite piyasasıdır. 
 
 ### ISO-NE: ileri müzayededen prompt müzayedeye
 
-**Eski düzen, FCM.** On sekiz yıl boyunca ISO-NE yılda bir, teslimden yaklaşık üç yıl dört ay önce descending-clock müzayede yaptı. Son müzayede FCA 18, Şubat 2024'te 2027/28 için yapıldı. FCA 19 olmayacak. Kazanan kaynak bir **CSO** (Capacity Supply Obligation) alır ve her ay CSO × **CCP** (Capacity Clearing Price) tahsil eder.
+**Eski düzen, FCM.** On sekiz müzayede boyunca ISO-NE yılda bir, teslimden yaklaşık üç yıl dört ay önce descending-clock müzayede yaptı. Son müzayede FCA 18, Şubat 2024'te 2027/28 için yapıldı. FCA 19 olmayacak. Kazanan kaynak bir **CSO** (Capacity Supply Obligation) alır ve her ay CSO × **CCP** (Capacity Clearing Price) tahsil eder.
 
 **Yeni düzen, CAR-PD.** CAR (Capacity Auction Reforms) iki aşamalıdır. Birinci aşama CAR-PD, 194 FERC ¶ 61,249 ile 2026-03-30'da kabul edildi, 2026-03-31'de yürürlüğe girdi.
 
@@ -286,7 +287,7 @@ Aynı arz Kış 2025/26 eğrisinde \$2.237, Yaz 2025/26 eğrisinde \$2.955 verir
 
 **Adım 6, UCAP çevirisi.** Temsilî $d_{peaker}$ = 0.35.
 2.134 / 0.65 = **\$3.283/kW-month UCAP**, yani \$107.93/MW-day. 100 MW UCAP ayda \$328,282 alır.
-Sağlama: bu derating'li 100 MW ICAP peaker 65 MW UCAP satar. 65,000 × 3.283 = \$213,383. Bu, 100,000 × 2.134 ile aynıdır. Çeviri peaker'ın parasını değiştirmez.
+Sağlama: bu derating'li 100 MW ICAP peaker 65 MW UCAP satar. 65,000 × 3.28282 = \$213,383. Bu, 100,000 × 2.13383 ile aynıdır. Çeviri peaker'ın parasını değiştirmez.
 
 **Adım 7, Net CONE'dan referans noktası.** Temsilî Net CONE \$3.90, LOE 0.015.
 3.90 × 0.12 / (0.12 − 0.015) = **\$4.457**. Sağlama: bu eğride $s$ = 1.015'te fiyat tam \$3.90 olur. Referans noktası Net CONE'dan yüksektir.
@@ -296,7 +297,7 @@ Sağlama: bu derating'li 100 MW ICAP peaker 65 MW UCAP satar. 65,000 × 3.283 = 
 **Adım 8, NYC fiyatı.** $s$ = 1.057, Kış 2026/27 noktaları 10.18 ve yüzde 118.
 10.18 × (1.18 − 1.057) / 0.18 = **\$6.956 ICAP**. Aynı temsilî $d$ ile 6.956 / 0.65 = \$10.702 UCAP.
 
-**Adım 9, accreditation parası.** NYC'de 200 MW non-firm gaz, CAF yüzde 59: 200 × 0.59 = 118 MW. Arıza düzeltmesinden önce ayda 118,000 × 10.702 = **\$1,262,842**. CAF 1.0 olsaydı \$2,140,410 olurdu. Aynı fiyatla, 2025/26 CAF'leriyle, 100 MW 2 saatlik depolama 65 MW ile \$695,633, 4 saatlik depolama 79 MW ile \$845,462 alırdı. Monitör, non-firm CAF'lerin NYC'de ödemeleri yüzde 42 keseceğini ve verimsiz çıkışlara yol açabileceğini söylüyor.
+**Adım 9, accreditation parası.** NYC'de 200 MW non-firm gaz, CAF yüzde 59: 200 × 0.59 = 118 MW. Arıza düzeltmesinden önce ayda 118,000 × 10.70205 = **\$1,262,842**. CAF 1.0 olsaydı \$2,140,410 olurdu. Aynı fiyatla, 2025/26 CAF'leriyle, 100 MW 2 saatlik depolama 65 MW ile \$695,633, 4 saatlik depolama 79 MW ile \$845,462 alırdı. Monitör, non-firm CAF'lerin NYC'de ödemeleri yüzde 42 keseceğini ve verimsiz çıkışlara yol açabileceğini söylüyor.
 
 **Adım 10, nesting.** G-J arzı $s$ = 1.164 ise kendi çizgisi sıfırı geçer: fiyat \$0. Ama G-J NYCA'nın içindedir, yani NYCA'nın \$2.134'ünü alır. Gerçek veri de bunu gösterir:
 
@@ -318,7 +319,7 @@ Dönüşüm: 4.28 × 12,000 / 365 = 140.71.
 31,556 / 30,550 = yüzde 103.3, yani NICR'nin 1,006 MW üstü. 3.580 / 9.078 = **yüzde 39.4**. $P(q)$ formülünü ters çevirirsen: 1,006 MW fazla kapasite, son MW'ın MRI'ını NICR'deki değerin yüzde 39.4'üne indirmiş olur. Bu bizim okumamızdır, yayımlanmış bir MRI değeri değildir.
 
 **Adım 13, para.** 31,556,000 kW × 3.58 = **\$112.97 milyon/ay**, yılda **\$1.356 milyar**. 3.58 × 12,000 / 365 = \$117.70/MW-day. 100 MW CSO ayda \$358,000 alır.
-Fiyat tarihi: FCA 8 \$15.000 yeni ve \$7.025 mevcut, FCA 10 \$7.030, FCA 16 \$2.591, FCA 17 \$2.590, FCA 18 \$3.580.
+Fiyat tarihi: FCA 8 \$15.000 yeni ve \$7.025 mevcut, FCA 10 \$7.030, FCA 16 \$2.591 (Rest of Pool), FCA 17 \$2.590, FCA 18 \$3.580.
 
 **Adım 14, yükün bedeli (tek bölge).** $ZCO$ = 31,556 + 1,041 = 32,597 MW.
 112,970,480 / 32,597,000 = **\$3.466/kW-month**. 1,000 MW CLO ayda \$3.466 milyon öder. HQICC maliyete değil paydaya girdiği için bu rakam \$3.58'in altındadır. Reconfiguration ve diğer düzeltmeler hariçtir.

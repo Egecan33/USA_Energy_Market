@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Goldman's Daan Struyven argues the Hormuz shock lifted global EV share to 26% but dents oil demand by only 0.1 to 0.3 mb/d by late 2027, while stockpiling, refining tightness and China's price sensitivity keep oil from a simple glut.
@@ -115,9 +115,9 @@ It separates a real but small near-term EV hit from the larger forces on oil bal
   > refinery supply is pretty vulnerable in in the era era of drones
 - Goldman's model puts an end to the Russia-Ukraine war at about $5/bbl of crude downside over a year or so, because Russian output would stop declining and oil on water would act like an SPR release. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004944|C.O.B. Tuesday 49:44]]; mechanism, medium confidence)
   > it would act a little bit like an SPR release
-- Mike Bradley says the [[Chevron Corporation|Chevron]]-[[Microsoft]] West Texas project could reach 2.5 to 2.6 GW over time, under what he believes is a 20-year [[Power Purchase Agreement|PPA]], with [[Final Investment Decision|FID]] possible later in 2026 and first power perhaps in 2028. (Mike Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427|C.O.B. Tuesday 4:27]]; fact, medium confidence)
+- Mike Bradley says the [[Chevron Corporation|Chevron]]-[[Microsoft]] West Texas project could reach 2.5 to 2.6 GW over time, under what he believes is a 20-year [[Power Purchase Agreement|PPA]], with [[Final Investment Decision|FID]] possible later in 2026 and first power perhaps in 2028. (Michael Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427|C.O.B. Tuesday 4:27]]; fact, medium confidence)
   > I think it's going to ultimately be 2.5 2.6 gigs over time
-- Mike Bradley estimates [[Organization of the Petroleum Exporting Countries|OPEC]] output fell from over 29 mb/d to about 16 mb/d, a 13 mb/d drop, and that with 5 to 7 mb/d rerouted only 7 to 8 mb/d must come back. (Mike Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725|C.O.B. Tuesday 27:25]]; mechanism, low confidence)
+- Mike Bradley estimates [[Organization of the Petroleum Exporting Countries|OPEC]] output fell from over 29 mb/d to about 16 mb/d, a 13 mb/d drop, and that with 5 to 7 mb/d rerouted only 7 to 8 mb/d must come back. (Michael Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725|C.O.B. Tuesday 27:25]]; mechanism, low confidence)
   > you really only have to bring 7 or 8 million barrels back online
 
 ## Numbers
@@ -144,9 +144,9 @@ It separates a real but small near-term EV hit from the larger forces on oil bal
 | Oil demand hit by late 2027, persistent EV acceleration | about 300 | kb/d | 2027 | Global | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002039\|C.O.B. Tuesday 20:39]] |
 | Oil demand hit by late 2027, temporary EV acceleration | about 130 | kb/d | 2027 | Global | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002039\|C.O.B. Tuesday 20:39]] |
 | US power [[Load Growth\|demand growth]] | 3 | % per year, annualized | 2026-06 | United States | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002142\|C.O.B. Tuesday 21:42]] |
-| [[Organization of the Petroleum Exporting Countries\|OPEC]] production before the shock | over 29 | mb/d | 2026 | OPEC | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
-| OPEC production low during the shock | about 16 | mb/d | 2026 | OPEC | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
-| [[International Energy Agency\|IEA]] 2027 oversupply as recalled by Bradley | about 5 | mb/d | 2027 | Global | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
+| [[Organization of the Petroleum Exporting Countries\|OPEC]] production before the shock | over 29 | mb/d | 2026 | OPEC | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
+| OPEC production low during the shock | about 16 | mb/d | 2026 | OPEC | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
+| [[International Energy Agency\|IEA]] 2027 oversupply as recalled by Bradley | about 5 | mb/d | 2027 | Global | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725\|C.O.B. Tuesday 27:25]] |
 | Hormuz flows needed for full Gulf export recovery | about 70 | % of pre-war flows | 2026-06 | Persian Gulf | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002851\|C.O.B. Tuesday 28:51]] |
 | Gulf oil exports | about 60 | % of normal | 2026-06 | Persian Gulf | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002851\|C.O.B. Tuesday 28:51]] |
 | Gulf oil exports when the war started | 30 | % of normal | 2026 | Persian Gulf | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002851\|C.O.B. Tuesday 28:51]] |
@@ -166,10 +166,10 @@ It separates a real but small near-term EV hit from the larger forces on oil bal
 | Russian refined product exports below trend | almost 0.5 | mb/d | 2026-06 | Russia | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004840\|C.O.B. Tuesday 48:40]] |
 | Crude downside if the Russia-Ukraine war ends | about 5 | $/bbl | 2026-06 | Global | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004944\|C.O.B. Tuesday 49:44]] |
 | Goldman 2027 [[West Texas Intermediate\|WTI]] forecast and long-term fair value | 70 | $/bbl | 2027 | United States | Daan Struyven | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004944\|C.O.B. Tuesday 49:44]] |
-| WTI price | 73 | $/bbl | 2026-06-24 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000327\|C.O.B. Tuesday 3:27]] |
-| [[US Department of the Treasury\|Treasury]] 10-year yield | about 4.5 | % | 2026-06-24 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000112\|C.O.B. Tuesday 1:12]] |
-| Trump administration nuclear financing | 17.5 | $ billion | 2026-06-24 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427\|C.O.B. Tuesday 4:27]] |
-| [[Chevron Corporation\|Chevron]]-[[Microsoft]] West Texas power plant size | 2.5 to 2.6 | GW | 2026-06 | West Texas | Mike Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427\|C.O.B. Tuesday 4:27]] |
+| WTI price | 73 | $/bbl | 2026-06-24 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000327\|C.O.B. Tuesday 3:27]] |
+| [[US Department of the Treasury\|Treasury]] 10-year yield | about 4.5 | % | 2026-06-24 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000112\|C.O.B. Tuesday 1:12]] |
+| Trump administration nuclear financing | 17.5 | $ billion | 2026-06-24 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427\|C.O.B. Tuesday 4:27]] |
+| [[Chevron Corporation\|Chevron]]-[[Microsoft]] West Texas power plant size | 2.5 to 2.6 | GW | 2026-06 | West Texas | Michael Bradley | [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427\|C.O.B. Tuesday 4:27]] |
 
 ## Mental Models
 
@@ -200,13 +200,13 @@ It separates a real but small near-term EV hit from the larger forces on oil bal
   > we see oil demand uh continue to grow essentially to 2040
 - [ ] Global oil demand will be about 118 to 119 mb/d in 2040. **Deadline:** 2040. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004334|C.O.B. Tuesday 43:34]])
   > something like 100 and 18, 19 million barrels per day
-- [ ] The [[Chevron Corporation|Chevron]]-[[Microsoft]] West Texas project will reach [[Final Investment Decision|FID]] later in 2026 and deliver power in about 2028. **Deadline:** 2028-12. (Mike Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427|C.O.B. Tuesday 4:27]])
+- [ ] The [[Chevron Corporation|Chevron]]-[[Microsoft]] West Texas project will reach [[Final Investment Decision|FID]] later in 2026 and deliver power in about 2028. **Deadline:** 2028-12. (Michael Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t000427|C.O.B. Tuesday 4:27]])
   > they're looking at FID later this year and and maybe that power comes on in somewhere in 2028
 
 ## Disagreements
 
 - **Pace of Gulf production recovery:** Production should return to pre-war levels somewhat faster than others forecast, because Saudi Arabia and the UAE have [[Effective Spare Capacity|spare capacity]] and low inventories give them reason to use it. Against: Other oil forecasters' slower recovery paths, unnamed on air (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t003053|C.O.B. Tuesday 30:53]])
-- **[[International Energy Agency|IEA]] 2027 surplus:** Bradley dismisses a 5 mb/d 2027 oversupply as a number that cannot happen. Against: The IEA's 2027 oversupply estimate, as Bradley recalled it (Mike Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725|C.O.B. Tuesday 27:25]])
+- **[[International Energy Agency|IEA]] 2027 surplus:** Bradley dismisses a 5 mb/d 2027 oversupply as a number that cannot happen. Against: The IEA's 2027 oversupply estimate, as Bradley recalled it (Michael Bradley, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t002725|C.O.B. Tuesday 27:25]])
 - **Did the market misprice the Hormuz risk?:** Struyven says it is too early to judge, but gives two reasons prices stayed below $150: low odds on a very long outage, and a deficit much smaller than the production loss. Against: The view, voiced by hosts, that the market was mispricing the risk of running short (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t003800|C.O.B. Tuesday 38:00]])
 
 ## Concepts

@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Texas House energy chair Drew Darby says data centers lost their social license, so the state will set terms, but [[Batch Zero]] must proceed and landowners need more time.
@@ -58,7 +58,7 @@ This is the chair of the Texas House energy committee previewing the 2027 sessio
   > the politics have changed, plain and simple
 - Darby argues that when data centers lose public acceptance, which he calls a social license, the Texas state government has to step in with a strong regulatory hand. (Drew Darby, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0012|Energy Capital Podcast ¶12]]; opinion, medium confidence)
   > the state has to step in when this public support, when this, what I would call a social license, goes away
-- Rhodes reports that as of October 2026 [[Electric Reliability Council of Texas|ERCOT]]'s [[Batch Zero]] is paused for an audit, the governor has halted data center permitting at TCEQ, and the lieutenant governor is advocating a moratorium. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0009|Energy Capital Podcast ¶9]]; fact, high confidence)
+- Rhodes reports that as of October 2026 [[Electric Reliability Council of Texas|ERCOT]]'s [[Batch Zero]] is paused for an audit, the governor has halted data center permitting at TCEQ, and the lieutenant governor is advocating a moratorium. (Josh Rhodes, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0009|Energy Capital Podcast ¶9]]; fact, high confidence)
   > the lieutenant governor is a— you know, advocating for a moratorium
 - Darby says the Texas data center equipment tax exemption, sold on the House floor as a small cost, went from perhaps $14 million to an estimated $3.5 billion, and he would make it more effective rather than eliminate it. He calls it a franchise tax exemption; the episode notes describe a sales tax exemption pegged at $14.6 million for 2014-2015 and projected at $3.3 billion for 2028-2029. (Drew Darby, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0014|Energy Capital Podcast ¶14]]; number, medium confidence)
   > that small, perhaps $14 million at the time, has now become, estimated, perhaps $3.5 billion
@@ -74,7 +74,7 @@ This is the chair of the Texas House energy committee previewing the 2027 sessio
   > there was only gonna be one, but now we think there’s 5 GW of power needed
 - Darby describes Batch Zero's function as a screen that moves projects with a tenant and money to the front of the [[Interconnection|interconnection]] line. (Drew Darby, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0034|Energy Capital Podcast ¶34]]; mechanism, medium confidence)
   > Do you have a tenant? Do you have your money?
-- Rhodes puts the ERCOT large-[[Load Interconnection Queue|load queue]] at about 400 GW against a [[Peak Demand|peak demand]] of about 91.5 GW, roughly 4.4 times the peak, with many projects filed in several places. (Joshua Rhodes, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035|Energy Capital Podcast ¶35]]; number, medium confidence)
+- Rhodes puts the ERCOT large-[[Load Interconnection Queue|load queue]] at about 400 GW against a [[Peak Demand|peak demand]] of about 91.5 GW, roughly 4.4 times the peak, with many projects filed in several places. (Josh Rhodes, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035|Energy Capital Podcast ¶35]]; number, medium confidence)
   > ERCOT’s, you know, peak demand’s 91.5 GW or so, and there’s 400 GW of, you know, projects
 - Darby accuses Beacon of not engaging the Dove Creek community timely or truthfully, saying nearly two months passed after his letter on water, power, noise, lights and traffic without real answers. He adds that he is not calling them bad actors; his account is that of an opposing legislator. (Drew Darby, [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0033|Energy Capital Podcast ¶33]]; fact, medium confidence)
   > Almost two months passed, and there was no real answers given
@@ -116,8 +116,8 @@ This is the chair of the Texas House energy committee previewing the 2027 sessio
 | Share of Texas land west of I-35 | two-thirds | share of land mass | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0020\|Energy Capital Podcast ¶20]] |
 | Hypothetical hyperscaler project pitched to five communities | 1 | GW | 2025 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0034\|Energy Capital Podcast ¶34]] |
 | Apparent demand after five-town shopping | 5 | GW | 2025 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0034\|Energy Capital Podcast ¶34]] |
-| [[Electric Reliability Council of Texas\|ERCOT]] [[Peak Demand\|peak demand]] | 91.5 | GW | 2026 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
-| ERCOT large-load projects in the queue | 400 | GW | 2026 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
+| [[Electric Reliability Council of Texas\|ERCOT]] [[Peak Demand\|peak demand]] | 91.5 | GW | 2026 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
+| ERCOT large-load projects in the queue | 400 | GW | 2026 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
 | CREZ transmission investment | about 7 | $ billion | 2005 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0038\|Energy Capital Podcast ¶38]] |
 | CREZ transmission developers | 8 | developers | 2005 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0038\|Energy Capital Podcast ¶38]] |
 | Texas population at CREZ approval | 22 | million people | 2005 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0038\|Energy Capital Podcast ¶38]] |
@@ -128,7 +128,7 @@ This is the chair of the Texas House energy committee previewing the 2027 sessio
 | Route options in a typical 3 by 3 filing | 9 | route groups | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
 | Noticed landowners who end up unaffected by the line | 87 | percent | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
 | Landowners added late to one [[765-Kilovolt Transmission\|765-kV]] case | over 1,400 | landowners | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
-| Participants in a 765-kV docket Rhodes joined | about 5,000 | people | 2026 | Texas | Joshua Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0041\|Energy Capital Podcast ¶41]] |
+| Participants in a 765-kV docket Rhodes joined | about 5,000 | people | 2026 | Texas | Josh Rhodes | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0041\|Energy Capital Podcast ¶41]] |
 | Texas oil production | 6 | million barrels per day | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0051\|Energy Capital Podcast ¶51]] |
 | Produced water per barrel of oil | 4 to 5 | barrels of water per barrel of oil | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0051\|Energy Capital Podcast ¶51]] |
 | Produced water injection cost | 0.50 to 0.75 | $/barrel | 2026 | Texas | Drew Darby | [[Energy Capital Podcast 2026-10-28 Data centers have to earn rural Texas (Transcript)#^p0051\|Energy Capital Podcast ¶51]] |
@@ -191,7 +191,7 @@ This is the chair of the Texas House energy committee previewing the 2027 sessio
 ## Entities
 
 - Drew Darby (person)
-- Joshua Rhodes (person)
+- Josh Rhodes (person)
 - Rafael Anchía (person)
 - [[Greg Abbott]] (person)
 - [[Pablo Vegas]] (person)

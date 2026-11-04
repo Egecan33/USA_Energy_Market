@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Michael Webber argues Texas should meet the [[Data Center|data center]] backlash and the affordability fight by building through scarcity, with [[765-Kilovolt Transmission|765 kV]] lines repeating what CREZ did at 345 kV.
@@ -67,7 +67,7 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
   > data centers might require over 400 GW of new power
 - Webber attributes the data center backlash to the convergence of headline load numbers, AI ethics, distrust of tech companies, local water, noise and light issues, and the November 2026 election campaign. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0009|Energy Capital Podcast ¶9]]; opinion, medium confidence)
   > So there are a lot of factors converging all at once around power
-- Rhodes argues that for many people opposing local data center infrastructure feels like the only lever available against AI itself, including fear of losing white-collar jobs. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0015|Energy Capital Podcast ¶15]]; opinion, medium confidence)
+- Rhodes argues that for many people opposing local data center infrastructure feels like the only lever available against AI itself, including fear of losing white-collar jobs. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0015|Energy Capital Podcast ¶15]]; opinion, medium confidence)
   > Sometimes it feels like that’s what people feel like is the only lever they have to pull
 - Webber suggests stated objections to data center energy, water, noise and light partly stand in for anxiety about AI that people cannot otherwise express, while saying those concerns are also real. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0021|Energy Capital Podcast ¶21]]; opinion, low confidence)
   > this is actually the anxiety that people might be having, but they don’t know how to express that
@@ -77,7 +77,7 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
   > we don’t have the separation of the downside physically the same way
 - Hyperscalers have not made a strong public case for AI: scientific wins get one-off stories while noisy data centers go viral, in Webber's judgment. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0034|Energy Capital Podcast ¶34]]; opinion, medium confidence)
   > So I feel like the case has not been made strongly
-- Rhodes reports that as of mid-September 2026 the [[Public Utility Commission of Texas|PUCT]] had approved two of the three [[765-Kilovolt Transmission|765 kV]] paths into the [[Permian Basin|Permian]] and sent the third back for reanalysis. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0035|Energy Capital Podcast ¶35]]; fact, medium confidence)
+- Rhodes reports that as of mid-September 2026 the [[Public Utility Commission of Texas|PUCT]] had approved two of the three [[765-Kilovolt Transmission|765 kV]] paths into the [[Permian Basin|Permian]] and sent the third back for reanalysis. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0035|Energy Capital Podcast ¶35]]; fact, medium confidence)
   > I think there’s two out of the three paths that are going out to the Permian have been approved
 - The CREZ program, launched in the 2000s and completed around 2014, lowered costs and emissions and improved reliability in Texas, according to Webber, who is arguing for a repeat. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0036|Energy Capital Podcast ¶36]]; fact, medium confidence)
   > It was good for us in terms of lowering the cost, improving reliability
@@ -87,11 +87,11 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
   > reduce emissions and reduce water use while making more gas available for export
 - Data centers are the most visible and richest customers wanting a bigger Texas grid, but oil and gas, factories, cities and population growth want it too, so the transmission and data center stories get coupled. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0038|Energy Capital Podcast ¶38]]; opinion, medium confidence)
   > The data centers are the most visible ones, and they’re the richest
-- Because [[Electric Reliability Council of Texas|ERCOT]] is electrically isolated, Texas cannot export wind and solar output but can export gas, so displacing [[Power Burn|gas burn]] at home turns into sales abroad. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, high confidence)
+- Because [[Electric Reliability Council of Texas|ERCOT]] is electrically isolated, Texas cannot export wind and solar output but can export gas, so displacing [[Power Burn|gas burn]] at home turns into sales abroad. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, high confidence)
   > Texas is an island of electricity
 - Webber frames gas burned in Texas at about $3 against sales to Europe or Japan at $8 to $15, while conceding transport fees reduce that gap, as the economic case for freeing gas with a bigger grid. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0040|Energy Capital Podcast ¶40]]; mechanism, medium confidence)
   > why would we buy and burn gas for $3 in Texas when we can sell it for $8 to $15 to Europe or Japan
-- Rhodes says 765 kV lines justified by Permian oil and gas load also reach parts of the state with no backbone today and some of its best solar, just as CREZ was built for wind and ended up electrifying oil and gas. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0041|Energy Capital Podcast ¶41]]; mechanism, medium confidence)
+- Rhodes says 765 kV lines justified by Permian oil and gas load also reach parts of the state with no backbone today and some of its best solar, just as CREZ was built for wind and ended up electrifying oil and gas. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0041|Energy Capital Podcast ¶41]]; mechanism, medium confidence)
   > We built the CREZ to nominally get the wind, and ended up electrifying oil and gas
 - West Texas solar around El Paso or Pecos County lines up well with Houston's [[Peak Demand|peak demand]] while solar in Florida does not, so going further west gets better alignment and Houston gains more from western than from local solar, in Webber's account. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0042|Energy Capital Podcast ¶42]]; mechanism, medium confidence)
   > You wanna go further west for your solar resources to get better alignment with the peak
@@ -134,7 +134,7 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
 | --- | --- | --- | --- | --- | --- | --- |
 | Headline new [[Data Center\|data center]] power demand | over 400 | GW | 2026-09 | Texas | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0008\|Energy Capital Podcast ¶8]] |
 | Share of headline [[Computational Load\|data center load]] Webber expects to be built | 10 to 20 | percent | 2026-09 | Texas | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0008\|Energy Capital Podcast ¶8]] |
-| [[Permian Basin\|Permian]] [[765-Kilovolt Transmission\|765 kV]] paths approved by the [[Public Utility Commission of Texas\|PUCT]] | 2 of 3 | paths | 2026-09 | [[Electric Reliability Council of Texas\|ERCOT]] | Joshua Rhodes | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
+| [[Permian Basin\|Permian]] [[765-Kilovolt Transmission\|765 kV]] paths approved by the [[Public Utility Commission of Texas\|PUCT]] | 2 of 3 | paths | 2026-09 | [[Electric Reliability Council of Texas\|ERCOT]] | Josh Rhodes | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
 | CREZ completion year | around 2014 |  | 2014 | ERCOT | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0036\|Energy Capital Podcast ¶36]] |
 | Main CREZ transmission voltage | 345 | kV | 2014 | ERCOT | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0036\|Energy Capital Podcast ¶36]] |
 | Legacy voltage upgraded under CREZ | 138 | kV | 2014 | ERCOT | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0036\|Energy Capital Podcast ¶36]] |
@@ -146,17 +146,17 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
 | Illustrative crude price | 100 | $/bbl | 2026-09 | Global | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0046\|Energy Capital Podcast ¶46]] |
 | Diesel selling price | 200 | $/bbl | 2026-09 | United States | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0046\|Energy Capital Podcast ¶46]] |
 | [[Diesel Crack Spread\|Diesel crack spread]] | 100 | $/bbl | 2026-09 | United States | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0046\|Energy Capital Podcast ¶46]] |
-| Average US diesel retail price | about 6 | $/gal | 2026-09 | United States | Joshua Rhodes | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0054\|Energy Capital Podcast ¶54]] |
+| Average US diesel retail price | about 6 | $/gal | 2026-09 | United States | Josh Rhodes | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0054\|Energy Capital Podcast ¶54]] |
 | Period of flat US electricity consumption before the current growth | about 20 | years | 2026-09 | United States | Michael Webber | [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0063\|Energy Capital Podcast ¶63]] |
 
 ## Mental Models
 
 - **Scarcity gaps in time and location:** Treat electricity scarcity as mismatches rather than a total shortfall. Location gaps, such as negative prices in West Texas beside high prices in Houston, are closed by transmission. Time gaps are closed by storage and [[Load Flexibility|flexible load]], and by choosing resources for the season, such as solar for summer cooling and wind or something else for winter heating. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0063|Energy Capital Podcast ¶63]])
 - **Fewer corridors through higher voltage:** Land opposition attaches to the number of corridors, so raise capacity per right of way. A [[765-Kilovolt Transmission|765 kV]] line replaces the need for more lower-voltage corridors, which turns voltage choice into a siting and landowner strategy as well as an engineering one. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0036|Energy Capital Podcast ¶36]])
-- **Stated purpose versus enabled use of transmission:** A backbone justified by one load or resource ends up serving others. CREZ was nominally for wind and electrified oil and gas. The 765 kV lines are nominally for oil and gas and open remote solar. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0041|Energy Capital Podcast ¶41]])
+- **Stated purpose versus enabled use of transmission:** A backbone justified by one load or resource ends up serving others. CREZ was nominally for wind and electrified oil and gas. The 765 kV lines are nominally for oil and gas and open remote solar. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0041|Energy Capital Podcast ¶41]])
 - **Mismatch of impact and benefit in time and place:** Infrastructure opposition depends on when and where costs and benefits land. AI data centers impose costs now on neighbours while benefits come later and to others, the reverse of climate change, where energy benefits are immediate and damages come later. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0033|Energy Capital Podcast ¶33]])
 - **Slow bills versus visible pump prices:** Salience differs by how often a price is seen. Electricity rises in monthly bills as a slow-moving crisis, while gasoline and diesel prices are posted daily in large numbers, so the two affordability stories move voters at different speeds and compound when they coincide. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0056|Energy Capital Podcast ¶56]])
-- **Electrons at home, molecules abroad:** An electrically isolated grid cannot export wind and solar, but its gas molecules can move abroad. Each unit of gas displaced by renewables at home can be sold into a higher-priced market if export facilities exist, so the value of transmission reaches into gas exports. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0039|Energy Capital Podcast ¶39]])
+- **Electrons at home, molecules abroad:** An electrically isolated grid cannot export wind and solar, but its gas molecules can move abroad. Each unit of gas displaced by renewables at home can be sold into a higher-priced market if export facilities exist, so the value of transmission reaches into gas exports. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0039|Energy Capital Podcast ¶39]])
 
 ## Predictions
 
@@ -177,7 +177,7 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
 - **Headline [[Computational Load|data center load]]:** Nowhere near the 400-plus GW in the headlines will be built; perhaps 10 to 20 percent. Against: Headline figures treating the full [[Data Center|data center]] queue as coming load. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0008|Energy Capital Podcast ¶8]])
 - **Whether affordability calls for building less:** Expanding the system lowers costs over time, because abundance lowers prices and scarcity raises them. Against: The anti-development movement on right and left, and the intuition that building is what makes power expensive. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0059|Energy Capital Podcast ¶59]])
 - **Whether AI development can be slowed:** The genie is out of the bottle, so effort should go to regulations and institutions rather than a slowdown. Against: The call for a global slowdown from AI company leaders. (Michael Webber, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0011|Energy Capital Podcast ¶11]])
-- **AI as the next calculator:** Earlier tools were deterministic and sped up information, while AI approximates synthesis, so the calculator analogy fails. Against: The view that AI repeats the move from slide rules to calculators, raised by Webber as a comparison. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0023|Energy Capital Podcast ¶23]])
+- **AI as the next calculator:** Earlier tools were deterministic and sped up information, while AI approximates synthesis, so the calculator analogy fails. Against: The view that AI repeats the move from slide rules to calculators, raised by Webber as a comparison. (Josh Rhodes, [[Energy Capital Podcast 2026-09-16 Everything moving on the Texas grid (Transcript)#^p0023|Energy Capital Podcast ¶23]])
 
 ## Concepts
 
@@ -209,7 +209,7 @@ It sets out the pro-build case for [[Electric Reliability Council of Texas|ERCOT
 ## Entities
 
 - Michael Webber (person)
-- Joshua Rhodes (person)
+- Josh Rhodes (person)
 - [[Electric Reliability Council of Texas]] (market)
 - [[Public Utility Commission of Texas]] (agency)
 - University of Texas at Austin (organization)

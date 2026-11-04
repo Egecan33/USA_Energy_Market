@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > TAE's CEO argues fusion has moved from science risk to execution risk, with a boron-fueled demonstration plant due around 2031 and hyperscalers, defense and industry buying before utilities do.
@@ -116,11 +116,11 @@ This is a clear statement of what the leading non-tritium fusion developer now p
   > it would be cheaper because you wouldn't have turbo machinery
 - TAE arrived at 500 MW as its unit size because that is where physics, engineering, cost and transport from a central factory cross; larger units cannot be moved, and four units replacing a 2 GW site keep three-quarters of output when one is down. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t011008|C.O.B. Tuesday 1:10:08]]; mechanism, medium confidence)
   > if the unit size is too big you now lose the ability to transport
-- Mike Bradley argued in July 2026 that the market faced a global refining shortfall rather than an oil supply shortfall, with refining cracks at or above their [[2026 Iran War|Iran war]] highs even after crude fell from $100 per barrel. (Mike Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; opinion, medium confidence)
+- Mike Bradley argued in July 2026 that the market faced a global refining shortfall rather than an oil supply shortfall, with refining cracks at or above their [[2026 Iran War|Iran war]] highs even after crude fell from $100 per barrel. (Michael Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; opinion, medium confidence)
   > We don't have a global oil supply problem
-- Mike Bradley said Russian refinery capacity in July 2026 was down about 1.5 million barrels from a year earlier because of Ukrainian drone strikes, which raises product prices because Russia is a large diesel exporter to Europe. (Mike Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; number, medium confidence)
+- Mike Bradley said Russian refinery capacity in July 2026 was down about 1.5 million barrels from a year earlier because of Ukrainian drone strikes, which raises product prices because Russia is a large diesel exporter to Europe. (Michael Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; number, medium confidence)
   > Russian oil refinery capacity is down roughly a million and a half barrels
-- Mike Bradley said European gas rose from about $16 to about $19 per [[Million British Thermal Units|MMBtu]] in July 2026 with storage 20 to 25% below average, because Europe must compete for Asian-bound [[Liquefied Natural Gas|LNG]] when Gulf exports are blocked. (Mike Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; number, medium confidence)
+- Mike Bradley said European gas rose from about $16 to about $19 per [[Million British Thermal Units|MMBtu]] in July 2026 with storage 20 to 25% below average, because Europe must compete for Asian-bound [[Liquefied Natural Gas|LNG]] when Gulf exports are blocked. (Michael Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]]; number, medium confidence)
   > gas storage inventories are 20 to 25% below average
 
 ## Numbers
@@ -148,13 +148,13 @@ This is a clear statement of what the leading non-tritium fusion developer now p
 | TAE power plant unit size | 500 | MW | 2026-07 |  | Michl Binderbauer | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t005849\|C.O.B. Tuesday 58:49]] |
 | TAE target for first electrons | 2031 | year | 2026-07 |  | Michl Binderbauer | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t005718\|C.O.B. Tuesday 57:18]] |
 | Target temperature for TAE machine upgrade | 100 million | degrees | 2026-07 | California | Michl Binderbauer | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t011134\|C.O.B. Tuesday 1:11:34]] |
-| [[10-Year Treasury Constant Maturity\|10-year Treasury]] yield before and after CPI print | about 4.65 to about 4.55 | percent | 2026-07-14 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000130\|C.O.B. Tuesday 1:30]] |
-| [[West Texas Intermediate\|WTI]] crude price | about 79 to 80 | USD/bbl | 2026-07-14 | United States | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
-| [[Brent Crude Oil\|Brent]] crude price | about 85 | USD/bbl | 2026-07-14 | World | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
-| Weekly rise in Brent and WTI | about 8 | USD/bbl | 2026-07-14 | World | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
-| Decline in Russian refinery capacity, year on year | about 1.5 million | barrels | 2026-07 | Russia | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
-| European gas price change | about 16 to about 19 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-07 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
-| European gas storage shortfall against average | 20 to 25 | percent | 2026-07 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
+| [[10-Year Treasury Constant Maturity\|10-year Treasury]] yield before and after CPI print | about 4.65 to about 4.55 | percent | 2026-07-14 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000130\|C.O.B. Tuesday 1:30]] |
+| [[West Texas Intermediate\|WTI]] crude price | about 79 to 80 | USD/bbl | 2026-07-14 | United States | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
+| [[Brent Crude Oil\|Brent]] crude price | about 85 | USD/bbl | 2026-07-14 | World | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
+| Weekly rise in Brent and WTI | about 8 | USD/bbl | 2026-07-14 | World | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000253\|C.O.B. Tuesday 2:53]] |
+| Decline in Russian refinery capacity, year on year | about 1.5 million | barrels | 2026-07 | Russia | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
+| European gas price change | about 16 to about 19 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-07 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
+| European gas storage shortfall against average | 20 to 25 | percent | 2026-07 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354\|C.O.B. Tuesday 3:54]] |
 
 ## Mental Models
 
@@ -177,7 +177,7 @@ This is a clear statement of what the leading non-tritium fusion developer now p
   > we're making more electrons than what we're consuming
 - [ ] TAE's Da Vinci machine will begin making electrons in about 2031. **Deadline:** 2031-12-31. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t005718|C.O.B. Tuesday 57:18]])
   > in 2031 or so we should be in a position to start making electrons
-- [ ] More service-company partnerships on [[Data Center|data center]] power like the SLB and Liberty alliance will follow. (Mike Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000506|C.O.B. Tuesday 5:06]])
+- [ ] More service-company partnerships on [[Data Center|data center]] power like the SLB and Liberty alliance will follow. (Michael Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000506|C.O.B. Tuesday 5:06]])
   > we're going to expect more of this
 - [ ] If sustained without a consolidated Western response, Chinese state fusion investment will outrun the West. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t002524|C.O.B. Tuesday 25:24]])
   > uh they'll outrun us because in the end you know resources will drive the final summit assault
@@ -189,7 +189,7 @@ This is a clear statement of what the leading non-tritium fusion developer now p
 - **Whether distributed systems lack scale:** Replicating many small units can deliver scale economies through a different kind of compartmentalization. Against: Maynard Holt's suggestion that the one thing a distributed system lacks is big scale. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t010906|C.O.B. Tuesday 1:09:06]])
 - **Factory versus monolithic nuclear construction:** Fusion units should be factory-produced to a cookie-cutter design so costs can be driven out. Against: The fission industry's model of monolithic, one-off builds. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t011008|C.O.B. Tuesday 1:10:08]])
 - **Whether AI removes the human role:** In TAE's experiments, ideation by human operators improves on fully automated optimization, and machine systems do not yet supply it. Against: The view heard at AI conferences that AI will take out the human as an important component. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t010029|C.O.B. Tuesday 1:00:29]])
-- **Source of oil market tightness:** The main issue is global refining capacity and tight product inventories, shown in strong cracks, rather than crude supply. Against: The market focus on oil supply and on crude prices. (Mike Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]])
+- **Source of oil market tightness:** The main issue is global refining capacity and tight product inventories, shown in strong cracks, rather than crude supply. Against: The market focus on oil supply and on crude prices. (Michael Bradley, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t000354|C.O.B. Tuesday 3:54]])
 
 ## Concepts
 

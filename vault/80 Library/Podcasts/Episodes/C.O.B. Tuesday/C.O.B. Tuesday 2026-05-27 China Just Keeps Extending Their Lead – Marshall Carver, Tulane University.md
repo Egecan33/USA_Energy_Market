@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > China's energy lead comes from scale, learning curves and steady five-year planning rather than breakthroughs, and like US shale its volume boom is outrunning profits.
@@ -119,9 +119,9 @@ It offers a reusable test for energy transition stories: separate physical deplo
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| US 10-year bond yield, recent peak (almost) | 4.7 | % | 2026-05 | US | Mike Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
-| US 10-year bond yield, current | 4.5 | % | 2026-05-26 | US | Mike Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
-| Crude oil drop in the last day or so | 4 to 5 | $/bbl | 2026-05-26 | Global | Mike Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
+| US 10-year bond yield, recent peak (almost) | 4.7 | % | 2026-05 | US | Michael Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
+| US 10-year bond yield, current | 4.5 | % | 2026-05-26 | US | Michael Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
+| Crude oil drop in the last day or so | 4 to 5 | $/bbl | 2026-05-26 | Global | Michael Bradley | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000125\|C.O.B. Tuesday 1:25]] |
 | Global oil demand baseline in Hormuz scenario | 105 | million b/d | 2026-05 | Global | Arjun Murti | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000436\|C.O.B. Tuesday 4:36]] |
 | Global oil demand if the Hormuz crisis continues | 93 to 95 | million b/d | 2026-05 | Global | Arjun Murti | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000436\|C.O.B. Tuesday 4:36]] |
 | Tulane master of management in energy intake | 30 to 40 | students per year | 2026 | US | Marshall Carver | [[C.O.B. Tuesday 2026-05-27 China Just Keeps Extending Their Lead – Marshall Carver, Tulane University (Transcript)#^t000947\|C.O.B. Tuesday 9:47]] |

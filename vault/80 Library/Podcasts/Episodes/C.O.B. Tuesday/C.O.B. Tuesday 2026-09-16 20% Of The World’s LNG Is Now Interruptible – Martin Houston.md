@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > From Gastech, Martin Houston argues the loss of Qatari [[Liquefied Natural Gas|LNG]] has made a fifth of world supply effectively interruptible, shifting the industry's agenda to resilience, supply diversity and physical workarounds around Hormuz.
@@ -107,9 +107,9 @@ US [[Liquefied Natural Gas|LNG]] developers, [[Henry Hub]] forecasters and anyon
   > energy with the same weight as defense
 - Houston says Australia's published gas reservation policy centers on reserving energy for the domestic market and homegrown industry, and that he doubts anyone really understands how it works. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t002450|C.O.B. Tuesday 24:50]]; opinion, medium confidence)
   > reserving energy for the domestic market and for homegrown industry
-- Mike Bradley says a US [[Diesel Export Restriction|diesel export ban]] is being discussed at an early stage with retail diesel around $6.25 a gallon, which he calls at least a 30-year high, and that a ban would be a very bad idea. (Mike Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]]; opinion, medium confidence)
+- Mike Bradley says a US [[Diesel Export Restriction|diesel export ban]] is being discussed at an early stage with retail diesel around $6.25 a gallon, which he calls at least a 30-year high, and that a ban would be a very bad idea. (Michael Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]]; opinion, medium confidence)
   > maybe a diesel export ban out of the US
-- Mike Bradley says Saudi Arabia's east-west pipeline, carrying around 5 million barrels a day, has been essentially shut down by pump-station damage, with repairs looking more like several weeks than a couple. (Mike Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]]; fact, medium confidence)
+- Mike Bradley says Saudi Arabia's east-west pipeline, carrying around 5 million barrels a day, has been essentially shut down by pump-station damage, with repairs looking more like several weeks than a couple. (Michael Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]]; fact, medium confidence)
   > Uh around 5 million barrels a day goes on that pipeline
 
 ## Numbers
@@ -118,13 +118,13 @@ US [[Liquefied Natural Gas|LNG]] developers, [[Henry Hub]] forecasters and anyon
 | --- | --- | --- | --- | --- | --- | --- |
 | Share of world [[Liquefied Natural Gas\|LNG]] described as interruptible | 20 | % | 2026-09 | Global | Martin Houston | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000843\|C.O.B. Tuesday 8:43]] |
 | Qatar share of global LNG supply | 20 | % | 2026-09 | Qatar | Martin Houston | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t004551\|C.O.B. Tuesday 45:51]] |
-| [[West Texas Intermediate\|WTI]] crude price | 103 | USD/bbl | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
-| Saudi east-west pipeline flow | around 5 | million b/d | 2026-09 | Saudi Arabia | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
-| US diesel price | around 6.25 | USD/gal | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
-| European gas price | 28 to 29 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-09 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
-| Probability of a 25 bp Fed hike at the next [[Federal Reserve\|FOMC]] | 85 | % | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
-| Magnificent Seven share of the equity market | 35 to 40 | % | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418\|C.O.B. Tuesday 4:18]] |
-| Dow Jones decline on the day | 5 to 600 | points | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418\|C.O.B. Tuesday 4:18]] |
+| [[West Texas Intermediate\|WTI]] crude price | 103 | USD/bbl | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
+| Saudi east-west pipeline flow | around 5 | million b/d | 2026-09 | Saudi Arabia | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
+| US diesel price | around 6.25 | USD/gal | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
+| European gas price | 28 to 29 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-09 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
+| Probability of a 25 bp Fed hike at the next [[Federal Reserve\|FOMC]] | 85 | % | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216\|C.O.B. Tuesday 2:16]] |
+| Magnificent Seven share of the equity market | 35 to 40 | % | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418\|C.O.B. Tuesday 4:18]] |
+| Dow Jones decline on the day | 5 to 600 | points | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418\|C.O.B. Tuesday 4:18]] |
 | Gastech attendance | about 50,000 | people | 2026-09 | Bangkok | Maynard Holt | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000011\|C.O.B. Tuesday 0:11]] |
 | [[Japan Korea Marker\|JKM]] and [[Title Transfer Facility\|TTF]] price levels | 25 and 27 | USD/MMBtu | 2026-09 | Asia and Europe | Martin Houston | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t005108\|C.O.B. Tuesday 51:08]] |
 | JKM-TTF spread | 2 | USD/MMBtu | 2026-09 | Asia and Europe | Martin Houston | [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t005108\|C.O.B. Tuesday 51:08]] |
@@ -154,9 +154,9 @@ US [[Liquefied Natural Gas|LNG]] developers, [[Henry Hub]] forecasters and anyon
   > that is more likely than less likely under certain circumstances
 - [ ] Natural gas demand and supply will surprise to the upside over the next six to nine months, set against gloomy commentary. **Deadline:** 2027-06. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t005629|C.O.B. Tuesday 56:29]])
   > I think it'll surprise to the upside
-- [ ] [[Federal Reserve|The Fed]] will raise rates by a quarter point at its September 2026 meeting, with the market at 85% probability. **Deadline:** 2026-09. (Mike Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]])
+- [ ] [[Federal Reserve|The Fed]] will raise rates by a quarter point at its September 2026 meeting, with the market at 85% probability. **Deadline:** 2026-09. (Michael Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]])
   > There's 85% probability that the Fed is going to raise rates
-- [ ] Europe will have serious gas problems if winter 2026-27 is cold, given its slow storage injections. **Deadline:** 2027-03. (Mike Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418|C.O.B. Tuesday 4:18]])
+- [ ] Europe will have serious gas problems if winter 2026-27 is cold, given its slow storage injections. **Deadline:** 2027-03. (Michael Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000418|C.O.B. Tuesday 4:18]])
   > they're going to have some serious problems
 
 ## Disagreements
@@ -166,7 +166,7 @@ US [[Liquefied Natural Gas|LNG]] developers, [[Henry Hub]] forecasters and anyon
 - **[[Liquefied Natural Gas|LNG]] forecasting:** Forecasts built on today's world are fundamentally wrong given repeated generational shocks. Against: Static forecasting that assumes the world of today continues for five years. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t001356|C.O.B. Tuesday 13:56]])
 - **Cheaper LNG:** Current high prices reflect the market, not the cost of supply, so the debate is confused. Against: Buyers calling continuously for cheaper LNG. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t001045|C.O.B. Tuesday 10:45]])
 - **Energy policy:** Excessive meddling such as price, volume and reservation intervention is the failure; policy should be bipartisan or leave allocation to markets. Against: Politically or ideologically driven energy policy in many governments, including Australia's. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t002722|C.O.B. Tuesday 27:22]])
-- **Diesel exports:** A US [[Diesel Export Restriction|diesel export ban]] would be a really bad idea. Against: Early talk of restricting US diesel exports. (Mike Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]])
+- **Diesel exports:** A US [[Diesel Export Restriction|diesel export ban]] would be a really bad idea. Against: Early talk of restricting US diesel exports. (Michael Bradley, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t000216|C.O.B. Tuesday 2:16]])
 - **US resource depth:** The US resource is very large and [[Henry Hub]] has fallen more than risen as exports grew. Against: General resource doubters among LNG buyers who assume fields run out of gas. (Martin Houston, [[C.O.B. Tuesday 2026-09-16 20% Of The World’s LNG Is Now Interruptible – Martin Houston (Transcript)#^t003331|C.O.B. Tuesday 33:31]])
 
 ## Concepts
@@ -197,7 +197,7 @@ US [[Liquefied Natural Gas|LNG]] developers, [[Henry Hub]] forecasters and anyon
 
 - Martin Houston (person)
 - Mark Castiglione (person)
-- Mike Bradley (person)
+- Michael Bradley (person)
 - Maynard Holt (person)
 - Tony Blair (person)
 - Margaret Thatcher (person)

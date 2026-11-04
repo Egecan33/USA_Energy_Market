@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Former [[International Energy Agency|IEA]] head Nobuo Tanaka argues the [[Strait of Hormuz Closure|Hormuz closure]] is a gas shock as well as an [[Oil Supply Shock|oil shock]], pushing Asian buyers toward non-Gulf [[Liquefied Natural Gas|LNG]] and making LNG the safe haven that pipeline gas stopped being.
@@ -58,15 +58,15 @@ US [[Liquefied Natural Gas|LNG]] developers and gas traders are the direct benef
   > liquefied natural gas at the beginning was a really costly option
 - Tanaka argues Europe would have been in a very serious situation after the Ukraine war without LNG, and credits US shale gas exported as LNG for the relief. (Nobuo Tanaka, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000044|NGI's Hub & Flow 0:44]]; opinion, medium confidence)
   > Europe would have been in a very serious situation after the Ukraine war
-- As of August 2026 the US still sends most of its LNG to Europe, but US LNG arrivals in Asia are outpacing the prior year because of market forces. (Christopher Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307|NGI's Hub & Flow 3:07]]; fact, high confidence)
+- As of August 2026 the US still sends most of its LNG to Europe, but US LNG arrivals in Asia are outpacing the prior year because of market forces. (Chris Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307|NGI's Hub & Flow 3:07]]; fact, high confidence)
   > US LNG arrivals in Asia are actually outpacing last year's levels
-- The [[Japan Korea Marker]] had almost doubled by August 2026 from its level before the war began in February 2026. (Christopher Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307|NGI's Hub & Flow 3:07]]; number, high confidence)
+- The [[Japan Korea Marker]] had almost doubled by August 2026 from its level before the war began in February 2026. (Chris Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307|NGI's Hub & Flow 3:07]]; number, high confidence)
   > The Japan-Korea marker has almost doubled from where it was before the war started in February
 - Tanaka classes the [[Strait of Hormuz Closure|Hormuz closure]] as a third oil shock that is also a gas supply shock for Asia, because Asian countries depend heavily on LNG exported from the Gulf. (Nobuo Tanaka, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000429|NGI's Hub & Flow 4:29]]; opinion, high confidence)
   > I call it the third oil shock, but it seems to me that it's also the gas supply shock
 - Because Asian countries moved oil out of the power sector after the first and second oil shocks, a new supply shock leaves them relying on gas, coal, nuclear and renewables for electricity security. (Nobuo Tanaka, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000429|NGI's Hub & Flow 4:29]]; mechanism, medium confidence)
   > after the first and second oil shock these countries moved away from oil for the power sector
-- Japan relies on imports for all of its gas needs, and LNG generates thirty to forty percent of its electricity. (Christopher Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000548|NGI's Hub & Flow 5:48]]; number, high confidence)
+- Japan relies on imports for all of its gas needs, and LNG generates thirty to forty percent of its electricity. (Chris Lenton, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000548|NGI's Hub & Flow 5:48]]; number, high confidence)
   > LNG generates thirty to forty percent of Japan's electricity
 - Japan's seventh basic energy plan, adopted in 2025, includes a special scenario in which falling short of expected decarbonization means Japan needs about 20 million tons more natural gas for 2040. (Nobuo Tanaka, [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000618|NGI's Hub & Flow 6:18]]; number, high confidence)
   > we may need much more natural gas for twenty forty. And it amounts to twenty million tons
@@ -103,8 +103,8 @@ US [[Liquefied Natural Gas|LNG]] developers and gas traders are the direct benef
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Japan Korea Marker]] change since before the war | almost doubled |  | 2026-08 | Northeast Asia | Christopher Lenton | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307\|NGI's Hub & Flow 3:07]] |
-| [[Liquefied Natural Gas\|LNG]] share of Japan's electricity generation | 30 to 40 | percent | 2026 | Japan | Christopher Lenton | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000548\|NGI's Hub & Flow 5:48]] |
+| [[Japan Korea Marker]] change since before the war | almost doubled |  | 2026-08 | Northeast Asia | Chris Lenton | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000307\|NGI's Hub & Flow 3:07]] |
+| [[Liquefied Natural Gas\|LNG]] share of Japan's electricity generation | 30 to 40 | percent | 2026 | Japan | Chris Lenton | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000548\|NGI's Hub & Flow 5:48]] |
 | Additional natural gas Japan may need under the seventh basic energy plan's shortfall scenario | 20 | million tons (period not stated on air) | 2040 | Japan | Nobuo Tanaka | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t000618\|NGI's Hub & Flow 6:18]] |
 | Horizon over which hydrogen investment must be underwritten | 40 to 50 | years |  | Japan | Nobuo Tanaka | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t002048\|NGI's Hub & Flow 20:48]] |
 | Conventional wisdom date for peak oil demand | 2035 | year | 2026 | Global | Nobuo Tanaka | [[NGI's Hub & Flow 2026-08-20 The New Golden Age of LNG How Asia’s Natural Gas Shock is Redefining Global (Transcript)#^t001427\|NGI's Hub & Flow 14:27]] |

@@ -23,7 +23,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Tamboran's leaders argue the Beetaloo is a century-scale, [[Appalachian Basin|Marcellus]]-like gas basin whose risk is now timing and long-term decline data, not geology, though the proof rests on 90-day tests.
@@ -135,8 +135,8 @@ If the Beetaloo delivers, a new long-duration supply source appears inside the A
 | Planned [[Lateral Length\|lateral length]] of well being drilled | 3,000 | m | 2026-09 | Beetaloo Basin, Northern Territory | Todd Abbott | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002852\|C.O.B. Tuesday 28:52]] |
 | Shale formation age | 1.3 to 1.4 billion | years | 2026-09 | Beetaloo Basin, Northern Territory | Todd Abbott | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t003013\|C.O.B. Tuesday 30:13]] |
 | Australian gas price relative to US | two to three times, closer to three | multiple of US price | 2026-09 | Australia vs US | Todd Abbott | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t004906\|C.O.B. Tuesday 49:06]] |
-| Tamboran [[Enterprise Value\|enterprise value]] | about 1.5 billion | USD | 2026-09 |  | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002242\|C.O.B. Tuesday 22:42]] |
-| Tamboran share price; analyst targets | 38; 55 to 60 | USD per share | 2026-09 |  | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002242\|C.O.B. Tuesday 22:42]] |
+| Tamboran [[Enterprise Value\|enterprise value]] | about 1.5 billion | USD | 2026-09 |  | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002242\|C.O.B. Tuesday 22:42]] |
+| Tamboran share price; analyst targets | 38; 55 to 60 | USD per share | 2026-09 |  | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002242\|C.O.B. Tuesday 22:42]] |
 | Oversubscription of 2026 equity offering | 3.5 | times | 2026 |  | Todd Abbott | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t005200\|C.O.B. Tuesday 52:00]] |
 | Illustrative company value at full scale (transcribed '1020 billion') | 10 to 20 billion | USD | 2026-09 |  | Todd Abbott | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t005008\|C.O.B. Tuesday 50:08]] |
 | Continuous thermogenic shale thickness | 150 | m | 2026-09 | Beetaloo Basin, Northern Territory | Dick Stoneburner | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t005814\|C.O.B. Tuesday 58:14]] |
@@ -151,10 +151,10 @@ If the Beetaloo delivers, a new long-duration supply source appears inside the A
 | Well spacing at four wells per US section | 1,320 | ft |  | US | Dick Stoneburner | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t011509\|C.O.B. Tuesday 1:15:09]] |
 | Area covered by the Indigenous Land Use Agreement | about 750,000 | acres | 2026-09 | Beetaloo Basin, Northern Territory | Dick Stoneburner | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t011956\|C.O.B. Tuesday 1:19:56]] |
 | Northern Territory population | about 250,000 | people | 2026-09 | Northern Territory | Dick Stoneburner | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t012719\|C.O.B. Tuesday 1:27:19]] |
-| European gas price | about 25 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-09 | Europe | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000725\|C.O.B. Tuesday 7:25]] |
-| [[West Texas Intermediate\|WTI]] crude price | about 90 | USD/bbl | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000528\|C.O.B. Tuesday 5:28]] |
-| ONEOK funding from [[Apollo Global Management\|Apollo]] non-voting minority equity interest | 9 billion | USD | 2026-09 | US | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000845\|C.O.B. Tuesday 8:45]] |
-| Comstock Resources cash transaction with SOCAR | 1.65 billion | USD | 2026-09 | [[Haynesville Shale\|Haynesville]], US | Mike Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000845\|C.O.B. Tuesday 8:45]] |
+| European gas price | about 25 | USD/[[Million British Thermal Units\|MMBtu]] | 2026-09 | Europe | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000725\|C.O.B. Tuesday 7:25]] |
+| [[West Texas Intermediate\|WTI]] crude price | about 90 | USD/bbl | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000528\|C.O.B. Tuesday 5:28]] |
+| ONEOK funding from [[Apollo Global Management\|Apollo]] non-voting minority equity interest | 9 billion | USD | 2026-09 | US | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000845\|C.O.B. Tuesday 8:45]] |
+| Comstock Resources cash transaction with SOCAR | 1.65 billion | USD | 2026-09 | [[Haynesville Shale\|Haynesville]], US | Michael Bradley | [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000845\|C.O.B. Tuesday 8:45]] |
 
 ## Mental Models
 
@@ -180,9 +180,9 @@ If the Beetaloo delivers, a new long-duration supply source appears inside the A
   > I think you're going to see a lot more of it
 - [ ] More companies will enter the Beetaloo Basin following the INPEX farm-in. (Todd Abbott, [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t002242|C.O.B. Tuesday 22:42]])
   > you'll see more people coming into the basin
-- [ ] European gas storage will not reach minimum required levels before November 2026, keeping upward pressure on prices. **Deadline:** 2026-11. (Mike Bradley, [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000725|C.O.B. Tuesday 7:25]])
+- [ ] European gas storage will not reach minimum required levels before November 2026, keeping upward pressure on prices. **Deadline:** 2026-11. (Michael Bradley, [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000725|C.O.B. Tuesday 7:25]])
   > it just doesn't look like they're going to be able to get to minimal
-- [ ] If the US-Venezuela oil deal holds, it will be a net positive for [[US Gulf Coast|Gulf Coast]] refiners over time but will not lower oil or gasoline prices in the interim. (Mike Bradley, [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000528|C.O.B. Tuesday 5:28]])
+- [ ] If the US-Venezuela oil deal holds, it will be a net positive for [[US Gulf Coast|Gulf Coast]] refiners over time but will not lower oil or gasoline prices in the interim. (Michael Bradley, [[C.O.B. Tuesday 2026-09-02 “200 Tcf of Recoverable Gas in the Beetaloo Basin” – Todd Abbott & Dick (Transcript)#^t000528|C.O.B. Tuesday 5:28]])
   > it's not going to lower oil prices
 
 ## Disagreements

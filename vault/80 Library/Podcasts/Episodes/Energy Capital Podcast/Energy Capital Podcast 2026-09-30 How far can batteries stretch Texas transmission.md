@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > Batteries sited next to the transmission constraints a [[Data Center|data center]] creates can relieve them more per MW than curtailing the data center itself, until load size and rare severing failures make the fleet explode.
@@ -93,7 +93,7 @@ It gives a concrete, shift-factor-based way to think about whether storage can s
   > ameliorated by 80 MW of strategically sited batteries
 - Less than 1 MW of batteries can host 1 MW of load because tens of thousands of Texas buses can take small hardware but few can take 100 MW of load, so batteries can sit at the constraint while the data center sits wherever land and high-voltage transformers allow. (Chase Dowling, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, medium confidence)
   > there’s not tens of thousands of buses that can host 100 MW of load
-- As summarized by Rhodes, the study's 200 MW case needed about 300 MW of batteries to clear 25 of 30 constraints and about 1,200 MW to clear all of them, a ratio of 6 MW of battery per MW of load against 0.8 in the 100 MW case. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040|Energy Capital Podcast ¶40]]; number, medium confidence)
+- As summarized by Rhodes, the study's 200 MW case needed about 300 MW of batteries to clear 25 of 30 constraints and about 1,200 MW to clear all of them, a ratio of 6 MW of battery per MW of load against 0.8 in the 100 MW case. (Josh Rhodes, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040|Energy Capital Podcast ¶40]]; number, medium confidence)
   > You need about 300 MW to alleviate 25 of the 30 constraints
 - Home battery aggregation fits data centers of about 100 to 300 MW in the exurbs of major metros, and Dowling concedes it probably does not work in West Texas, such as west of Abilene, where there are too few homes to aggregate a multi-hundred-MW fleet. (Chase Dowling, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0041|Energy Capital Podcast ¶41]]; opinion, high confidence)
   > there simply aren’t enough homes in West Texas
@@ -109,7 +109,7 @@ It gives a concrete, shift-factor-based way to think about whether storage can s
   > what the ERCOT is proposing as the fourth phase to the ADER pilot
 - Dowling says nobody is building batteries as a transmission resource today because no market for it really exists, and Rhodes adds that transmission companies cannot own generation. (Chase Dowling, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0050|Energy Capital Podcast ¶50]]; fact, medium confidence)
   > no one is building batteries in a fashion as a transmission resource today
-- Rhodes says, while warning he may have the details wrong, that a training data center moving weights from RAM to disk may need about 4 hours to stop and 4 to restart, so a 15-minute curtailment becomes about an 8-hour interruption. (Joshua Rhodes, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0033|Energy Capital Podcast ¶33]]; mechanism, low confidence)
+- Rhodes says, while warning he may have the details wrong, that a training data center moving weights from RAM to disk may need about 4 hours to stop and 4 to restart, so a 15-minute curtailment becomes about an 8-hour interruption. (Josh Rhodes, [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0033|Energy Capital Podcast ¶33]]; mechanism, low confidence)
   > for a 15-minute interval, it’s like an 8-hour interruption
 
 ## Numbers
@@ -136,8 +136,8 @@ It gives a concrete, shift-factor-based way to think about whether storage can s
 | Relief per MW from curtailing a farther data center, example | 0.5 | MW per MW | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0037\|Energy Capital Podcast ¶37]] |
 | Batteries to clear all constraints from a 100 MW load at Burleson | 80 | MW | 2026-09 | ERCOT, [[Oncor Electric Delivery\|Oncor]] | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0037\|Energy Capital Podcast ¶37]] |
 | Battery pocket size in the Burleson case | 10 to 20 | MW | 2026-09 | ERCOT, Oncor | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0037\|Energy Capital Podcast ¶37]] |
-| Batteries to clear 25 of 30 constraints in the 200 MW case | about 300 | MW | 2026-09 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040\|Energy Capital Podcast ¶40]] |
-| Batteries to clear all constraints in the 200 MW case | about 1,200 | MW | 2026-09 | ERCOT | Joshua Rhodes | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040\|Energy Capital Podcast ¶40]] |
+| Batteries to clear 25 of 30 constraints in the 200 MW case | about 300 | MW | 2026-09 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040\|Energy Capital Podcast ¶40]] |
+| Batteries to clear all constraints in the 200 MW case | about 1,200 | MW | 2026-09 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0040\|Energy Capital Podcast ¶40]] |
 | Share of monitored constraints a reasonable fleet can handle | 80 to 85 | percent | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0043\|Energy Capital Podcast ¶43]] |
 | Data center size range suited to home battery aggregation | 100 to 300 | MW | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0041\|Energy Capital Podcast ¶41]] |
 | Time to build [[765-Kilovolt Transmission\|765 kV]] lines in Texas | 10 at best | years | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
@@ -204,7 +204,7 @@ It gives a concrete, shift-factor-based way to think about whether storage can s
 - Austin Energy (company)
 - [[North American Electric Reliability Corporation]] (organization)
 - Chase Dowling (person)
-- Joshua Rhodes (person)
+- Josh Rhodes (person)
 - Tom Nudell (person)
 - Farhad Billimoria (person)
 - [[Texas Senate Bill 6]] (law)

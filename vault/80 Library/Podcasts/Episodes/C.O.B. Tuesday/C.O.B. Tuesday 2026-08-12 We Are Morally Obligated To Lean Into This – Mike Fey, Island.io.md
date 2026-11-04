@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > A cybersecurity CEO argues enterprises must adopt AI inside a governed platform now, while the only real energy content is a short Q2 earnings recap.
@@ -53,23 +53,23 @@ For someone following energy markets the durable content is thin: a dated read o
 
 ## Key Claims
 
-- Oil rose about $5 in the week of August 10, 2026 to around $83 per barrel, which Mike Bradley attributed largely to skepticism about an Iran deal. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114|C.O.B. Tuesday 1:14]]; fact, high confidence)
+- Oil rose about $5 in the week of August 10, 2026 to around $83 per barrel, which Mike Bradley attributed largely to skepticism about an Iran deal. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114|C.O.B. Tuesday 1:14]]; fact, high confidence)
   > we're up to around $83 per barrel
-- After Q2 2026 earnings, Bradley saw oil services with tailwinds in offshore, international and North America going into 2027, a combination he said had not appeared for some time, with the Middle East the exception. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; opinion, medium confidence)
+- After Q2 2026 earnings, Bradley saw oil services with tailwinds in offshore, international and North America going into 2027, a combination he said had not appeared for some time, with the Middle East the exception. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; opinion, medium confidence)
   > tailwinds on the offshore international and North America going into 2027
-- On Q2 2026 calls, E&Ps repeated the prior quarter's message of holding second-half spending under control and returning as much cash as possible. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
+- On Q2 2026 calls, E&Ps repeated the prior quarter's message of holding second-half spending under control and returning as much cash as possible. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
   > We're going to keep our second half spending under control
-- Surfactant chemicals used to improve oil productivity came up repeatedly on Q2 2026 E&P calls, and Bradley expected more discussion in future quarters. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
+- Surfactant chemicals used to improve oil productivity came up repeatedly on Q2 2026 E&P calls, and Bradley expected more discussion in future quarters. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
   > this uh chemicals surfactants
-- Refiners were the standout of Q2 2026 oil-sector earnings, with Bradley calling results blowouts while the market debated how long elevated margins would last. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
+- Refiners were the standout of Q2 2026 oil-sector earnings, with Bradley calling results blowouts while the market debated how long elevated margins would last. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
   > our refining margins are going to stay elevated
-- Bradley judged refiners to be near peak margins in August 2026, likely good for another couple of quarters, and argued that holding cash on the balance sheet was a reasonable countercyclical choice over buybacks at elevated share prices. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; opinion, medium confidence)
+- Bradley judged refiners to be near peak margins in August 2026, likely good for another couple of quarters, and argued that holding cash on the balance sheet was a reasonable countercyclical choice over buybacks at elevated share prices. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; opinion, medium confidence)
   > we're probably at peak type margins
-- Bradley said that [[Donald Trump|President Trump]] publicly criticized [[Chevron Corporation|Chevron]] and [[ExxonMobil|Exxon]] in early August 2026 for making excessive profits. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
+- Bradley said that [[Donald Trump|President Trump]] publicly criticized [[Chevron Corporation|Chevron]] and [[ExxonMobil|Exxon]] in early August 2026 for making excessive profits. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250|C.O.B. Tuesday 2:50]]; fact, medium confidence)
   > Trump obviously last week went after Chevron and Exxon for making excessive profits
-- Midstream Q2 2026 calls were steady, and much of the project discussion concerned natural gas and power. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; fact, medium confidence)
+- Midstream Q2 2026 calls were steady, and much of the project discussion concerned natural gas and power. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; fact, medium confidence)
   > related to natural gas and power
-- Bradley said the two recurring topics on Q2 2026 electric utility calls were [[PJM Interconnection|PJM]] volatility and Texas large-load issues, namely the [[Electric Reliability Council of Texas|ERCOT]] [[Batch Study|batch process]] and what he described as a pause by [[Greg Abbott|Governor Abbott]] on new [[Data Center|data center]] development. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; fact, low confidence)
+- Bradley said the two recurring topics on Q2 2026 electric utility calls were [[PJM Interconnection|PJM]] volatility and Texas large-load issues, namely the [[Electric Reliability Council of Texas|ERCOT]] [[Batch Study|batch process]] and what he described as a pause by [[Greg Abbott|Governor Abbott]] on new [[Data Center|data center]] development. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]]; fact, low confidence)
   > basically a pause on new data center development
 - Fey predicts that national AI data-residency laws will proliferate because they are good for domestic economies: restricting a model's location brings data centers, developers and investment into that country, whereas allowing EU-wide or US hosting does not. (Mike Fey, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t002230|C.O.B. Tuesday 22:30]]; mechanism, medium confidence)
   > There's data centers coming to Italy
@@ -98,12 +98,12 @@ For someone following energy markets the durable content is thin: a dated read o
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 10-year [[US Department of the Treasury\|US Treasury]] yield | about 4.7 | % | 2026-08-12 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000011\|C.O.B. Tuesday 0:11]] |
-| Crude oil price | about 83 | $/bbl | 2026-08-12 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
-| Weekly rise in crude oil price | about 5 | $/bbl | 2026-08-12 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
-| Weekly gain in the energy equity sector | about 5 | % | 2026-08-12 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250\|C.O.B. Tuesday 2:50]] |
-| Intel equity offering for capital expenditures | 20 | $ billion | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
-| Orders received for the Intel equity offering | 100 | $ billion | 2026-08 | US | Mike Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
+| 10-year [[US Department of the Treasury\|US Treasury]] yield | about 4.7 | % | 2026-08-12 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000011\|C.O.B. Tuesday 0:11]] |
+| Crude oil price | about 83 | $/bbl | 2026-08-12 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
+| Weekly rise in crude oil price | about 5 | $/bbl | 2026-08-12 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
+| Weekly gain in the energy equity sector | about 5 | % | 2026-08-12 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000250\|C.O.B. Tuesday 2:50]] |
+| Intel equity offering for capital expenditures | 20 | $ billion | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
+| Orders received for the Intel equity offering | 100 | $ billion | 2026-08 | US | Michael Bradley | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000114\|C.O.B. Tuesday 1:14]] |
 | Share of Island's code developed by AI | 90+ | % | 2026-08 |  | Mike Fey | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t004222\|C.O.B. Tuesday 42:22]] |
 | Companies in the crawl stage of AI adoption (Fey's estimate) | 90 | % | 2026-08 |  | Mike Fey | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t004710\|C.O.B. Tuesday 47:10]] |
 | Network users planned by Island's largest retail customer | 500 million, up from 1 million | users | 2026-08 |  | Mike Fey | [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t005013\|C.O.B. Tuesday 50:13]] |
@@ -119,14 +119,14 @@ For someone following energy markets the durable content is thin: a dated read o
 
 - [ ] Fey expects national laws restricting where AI data and models may reside to multiply, forcing multinationals to meet many separate sovereign requirements. (Mike Fey, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t002230|C.O.B. Tuesday 22:30]])
   > we should expect these laws to explode
-- [ ] Bradley expects refining margins to stay at near-peak levels for perhaps another couple of quarters from August 2026, with refiner share prices falling when margins do. **Deadline:** 2027-02. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
+- [ ] Bradley expects refining margins to stay at near-peak levels for perhaps another couple of quarters from August 2026, with refiner share prices falling when margins do. **Deadline:** 2027-02. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
   > They probably can go another couple quarters
-- [ ] Bradley expects [[PJM Interconnection|PJM]] volatility, the [[Electric Reliability Council of Texas|ERCOT]] [[Batch Study|batch process]] and the Texas [[Data Center|data center]] issue to recur on Q3 2026 utility earnings calls. **Deadline:** 2026-11. (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
+- [ ] Bradley expects [[PJM Interconnection|PJM]] volatility, the [[Electric Reliability Council of Texas|ERCOT]] [[Batch Study|batch process]] and the Texas [[Data Center|data center]] issue to recur on Q3 2026 utility earnings calls. **Deadline:** 2026-11. (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
   > We're probably going to hear that on the third quarter calls
 
 ## Disagreements
 
-- **Refiner capital allocation:** Holding free cash on the balance sheet beats buying back stock at elevated prices, because margins and share prices should fall together. Against: The case for refiners repurchasing shares at peak-margin valuations (Mike Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
+- **Refiner capital allocation:** Holding free cash on the balance sheet beats buying back stock at elevated prices, because margins and share prices should fall together. Against: The case for refiners repurchasing shares at peak-margin valuations (Michael Bradley, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t000432|C.O.B. Tuesday 4:32]])
 - **AI and mass unemployment:** Near-term job-loss claims are a little fear-mongering, because AI speeds competitors equally and strengthens workers, although some functions will eventually disappear. Against: The view that mass AI adoption means mass unemployment (Mike Fey, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t004222|C.O.B. Tuesday 42:22]])
 - **Waiting for AI to settle:** Companies should build capability now, because a shakeout winner in their industry will be nearly impossible to catch. Against: The view, raised by the COB Tuesday hosts as one they hear, that firms should let the market play out before writing checks (Mike Fey, [[C.O.B. Tuesday 2026-08-12 We Are Morally Obligated To Lean Into This – Mike Fey, Island.io (Transcript)#^t005250|C.O.B. Tuesday 52:50]])
 

@@ -12,9 +12,9 @@ sources: []
 
 <!-- kb:stats:start -->
 
-7791 notes · 28970 links · 1974 orphans · 498 components
+7793 notes · 29038 links · 1974 orphans · 498 components
 
-concept 1498 · market 142 · agency 91 · company 411 · organization 159 · person 452 · law 326 · event 156 · guide 20 · paper 698 · report 397 · book 127 · dataset 133 · show 223 · episode 1483 · transcript 1473 · system 2
+concept 1498 · market 142 · agency 91 · company 411 · organization 159 · person 454 · law 326 · event 156 · guide 20 · paper 698 · report 397 · book 127 · dataset 133 · show 223 · episode 1483 · transcript 1473 · system 2
 
 <!-- kb:stats:end -->
 

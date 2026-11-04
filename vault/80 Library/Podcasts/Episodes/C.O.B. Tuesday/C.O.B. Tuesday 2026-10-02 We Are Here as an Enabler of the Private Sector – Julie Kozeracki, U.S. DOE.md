@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 > [[US Department of Energy|DOE]]'s nuclear lender argues new AP1000s survive even a Vogtle-cost stress test because [[Investment Tax Credit|ITCs]], 80% bullet loans, hyperscaler PPAs and shared [[Engineering Procurement and Construction Contract|EPC]] risk make the 'double it' analyst reflex obsolete.
@@ -108,7 +108,7 @@ This is the clearest statement of how the federal government is underwriting new
   > we EDF are financing sort of the capex um for those upgrades
 - For regulated utilities, Kozeracki expects a tariff-like structure: in a 2,200 MW two-unit plant, sell 500 to 800 MW to a hyperscaler at a higher price so that ratepayers can pay less on the rest. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433|C.O.B. Tuesday 24:33]]; mechanism, medium confidence)
   > selling you know 5 to 800 megawatts of that to a hyperscaler at a higher price
-- Mike Bradley estimates announced uprates at about 1 GW against the 5 GW goal, and says the NRC talks of perhaps 2 to 2.5 GW of potential interest. (Mike Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433|C.O.B. Tuesday 24:33]]; number, medium confidence)
+- Mike Bradley estimates announced uprates at about 1 GW against the 5 GW goal, and says the NRC talks of perhaps 2 to 2.5 GW of potential interest. (Michael Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433|C.O.B. Tuesday 24:33]]; number, medium confidence)
   > right now you're probably closer to one gig
 - Uprate timing is set by refueling outages: major equipment can largely be replaced only during outages, most of the fleet runs 18-month cycles, and owners may spread work over two or three outages rather than extend one. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002636|C.O.B. Tuesday 26:36]]; mechanism, high confidence)
   > you can largely only do that during refueling outages
@@ -134,7 +134,7 @@ This is the clearest statement of how the federal government is underwriting new
   > active um combined operating licenses
 - Kozeracki ranks execution priorities as first clear analysis and a safe environment for utilities, second supply chain and advanced manufacturing such as robotic welding, and then workforce. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t005353|C.O.B. Tuesday 53:53]]; opinion, medium confidence)
   > things like robotic welding that help reduce um you know construction time
-- Mike Bradley argues that numbers alone will not stop a negative reaction to the first announcement, so analysts and investors must be educated in advance and stand in front of the companies. (Mike Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]]; opinion, medium confidence)
+- Mike Bradley argues that numbers alone will not stop a negative reaction to the first announcement, so analysts and investors must be educated in advance and stand in front of the companies. (Michael Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]]; opinion, medium confidence)
   > It's going to be a negative reaction.
 
 ## Numbers
@@ -161,7 +161,7 @@ This is the clearest statement of how the federal government is underwriting new
 | Maximum EDF loan share of project cost | 80 | percent | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002003\|C.O.B. Tuesday 20:03]] |
 | Maximum EDF loan tenor | 30 | years | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002003\|C.O.B. Tuesday 20:03]] |
 | Example hyperscaler offtake from a 2,200 MW plant | 500 to 800 | MW | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433\|C.O.B. Tuesday 24:33]] |
-| Uprates announced so far, host estimate | about 1 | GW | 2026-10 | US | Mike Bradley | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433\|C.O.B. Tuesday 24:33]] |
+| Uprates announced so far, host estimate | about 1 | GW | 2026-10 | US | Michael Bradley | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002433\|C.O.B. Tuesday 24:33]] |
 | Fleet refueling cycle, typical | 18 | months | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002636\|C.O.B. Tuesday 26:36]] |
 | Operating US reactors | 94 | reactors | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002738\|C.O.B. Tuesday 27:38]] |
 | Distinct designs in the US fleet | over 50 | designs | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002738\|C.O.B. Tuesday 27:38]] |
@@ -174,7 +174,7 @@ This is the clearest statement of how the federal government is underwriting new
 | Diablo Canyon share of California electricity | 10 | percent | 2026-10 | California | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004618\|C.O.B. Tuesday 46:18]] |
 | Nuclear share of US electricity | 20 | percent | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004747\|C.O.B. Tuesday 47:47]] |
 | US reactors shut, 2010 to 2022 | 13 | reactors | 2022 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t005139\|C.O.B. Tuesday 51:39]] |
-| Saudi East-West pipeline flow | 3 to 4 | million barrels per day | 2026-10 | Saudi Arabia | Mike Bradley | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000234\|C.O.B. Tuesday 2:34]] |
+| Saudi East-West pipeline flow | 3 to 4 | million barrels per day | 2026-10 | Saudi Arabia | Michael Bradley | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000234\|C.O.B. Tuesday 2:34]] |
 
 ## Mental Models
 
@@ -196,14 +196,14 @@ This is the clearest statement of how the federal government is underwriting new
   > 10 large reactors with complete designs under construction by 2030
 - [ ] US reactors will ultimately reach 100 years of useful life, as Kozeracki says many in the field are confident they will. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002839|C.O.B. Tuesday 28:39]])
   > ultimately be able to get to 100 years of useful life
-- [ ] The first company to announce a new large reactor will get a negative market reaction regardless of its numbers. (Mike Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]])
+- [ ] The first company to announce a new large reactor will get a negative market reaction regardless of its numbers. (Michael Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]])
   > first company announces that they're doing this everyone's going to react
 
 ## Disagreements
 
 - **Analyst treatment of AP1000 budgets:** New AP1000 risk is bounded by Vogtle data and federal tools, so doubling budgets and selling the utility is emotional rather than analytical. Against: Equity analysts who double any stated nuclear cost and sell utilities that mention new nuclear. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003605|C.O.B. Tuesday 36:05]])
 - **Large reactor tail risk:** Tail risk is a confusing concept for the AP1000 because a completed Vogtle offers evidence of the cost boundary, and bankruptcy is almost impossible to construct. Against: The common investor view that large reactors carry unbounded tail risk. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647|C.O.B. Tuesday 16:47]])
-- **Whether math will move investors:** Better numbers will not prevent a selloff of the first announcer, so education has to come first and analysts should front the case. Against: Kozeracki's emphasis that doing the financial math is what will persuade the market. (Mike Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]])
+- **Whether math will move investors:** Better numbers will not prevent a selloff of the first announcer, so education has to come first and analysts should front the case. Against: Kozeracki's emphasis that doing the financial math is what will persuade the market. (Michael Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]])
 - **What firms solar:** Solar is firmed by gas, imported hydro and nuclear at night, not by batteries. Against: The view that batteries are what firm solar in [[Electric Reliability Council of Texas|ERCOT]] and California. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004618|C.O.B. Tuesday 46:18]])
 
 ## Concepts
