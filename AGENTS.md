@@ -173,6 +173,10 @@ keep model-heavy batches (mining, translation) small and serial.
 - #12: registry `hosts` means usual show hosts. USEA now lists Herman K. Trabish; rotating
   shows stay empty. `docs/mining-guide.md` covers interim hosts and registry spelling.
 
+Later on 2026-11-04: #4 closed (fetch create-only save, torn-line-safe appends; limits in #34),
+usgrid merged to main (2196079, CI green), 12 of 71 lessons in English (PJM fast-start test
+corrected in pricing-run), two RBN episodes mined (f8bfd42). Per-lesson audit notes are on #3.
+
 Pipeline refreshed 2026-11-04: 7,787 notes / 68,322 search rows. Ruff, 3,731 Python tests, 575
 Node tests, all 122 mined gates and vault lint pass; lint has zero errors and 2,887 existing
 warnings. Full dashboard: 5,807,301 bytes. An independent review found one defect (search
@@ -190,7 +194,7 @@ live transcript or manifest files.
 | Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Watch for new duplicate-edition patterns |
 | Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
-| Mining | 120 episodes and two documents; all 122 pass the quote/schema gate | One source at a time after the quota check (#7) |
+| Mining | 122 episodes and two documents; all 124 pass the quote/schema gate. Queue: 1,335 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English field-guide derivative remains #9; retain source gaps |
