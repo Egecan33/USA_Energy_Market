@@ -204,7 +204,7 @@ $$EffMW^{RegA}=MW\cdot PS,\qquad EffMW^{RegD}=MW\cdot PS\cdot MBF$$
 | $Reg_i$ | Value of the control signal at instant $i$ | MW or normalized | M11 Section 3 |
 | $CapOffer_r$ | Resource $r$'s capability offer | \$/MW | M11 3.7 |
 | $MileOffer_r$ | Resource $r$'s mileage offer | \$/ΔMW | M11 3.7 |
-| $HistMileage$ | Rolling 30-day daily average of signal mileage | ΔMW/MW | M11 3.7 |
+| $HistMileage$ | Rolling 30-day daily average of signal mileage | ΔMW/MW | M11 3.5, 3.7.1.2 |
 | $PS^{hist}_r$ | Historic score. Rolling average of the last 200 intervals operated, blended with the qualification score at first | 0 to 1 | M12 PDF pp. 48-49 |
 | $LOC_r$ | Opportunity cost estimate that enters the ranking | \$/MW | M11 3.5 to 3.8 |
 | $Rank_r$ | Ranking value, total cost per effective MW | \$/effective MW | M11 3.7 |
@@ -335,7 +335,7 @@ The LOC credit is zero throughout, because the uniform price already covers cost
 - With the score: $0.90\times 1{,}250 = 1{,}125$ dollars/hour, or 93.75 dollars per interval.
 - Without subtracting the regulation share, the upper bound would be $320 + 5\times 10 = 370$ MW and the area 1,610 dollars/hour. The ramp share shrank the area by 22 percent.
 
-**Step 9. Why mileage is paid separately.** Let a 30 MW resource swing between +30 and −30 every minute for an hour. Net energy is zero. Mileage is 3,600 ΔMW, or 120 per MW. That is ten times the $HistMileage$ value above.
+**Step 9. Why mileage is paid separately.** Let a 30 MW resource swing between +30 and −30 every minute for an hour. Net energy is zero. Mileage is 3,600 ΔMW in the hour, or 120 ΔMW/MW. In one five-minute settlement interval the same swing is 300 ΔMW, or 10 ΔMW/MW. Compare such a number with $HistMileage$ only on the same time basis. M11 3.5 measures mileage over the market interval and calls historic mileage a "rolling 30-day daily average"; M28 4.2.1 divides five-minute requested mileage by the "daily historic requested mileage". Neither manual states which interval length the historic figure is expressed in (checked 2026-11-04), so the example's made-up 12 ΔMW/MW is not set against this swing.
 
 **Step 10. The old RegD flaw, in the IMM's numbers.** 1.0 MW of RegD, offer \$2, MBF 0.5, score 1.0: 0.5 effective MW, or \$4 per effective MW. At an MBF of 0.001, 1 MW of RegD is 0.001 effective MW; paid as 1 MW, it is overpaid 1,000 times. The IMM puts it as "up to 1,000 times the correct price" (2025 report, p. 622). Phase 1 has no MBF.
 

@@ -37,7 +37,7 @@ sources:
     section: "11"
   - title: "PJM Operating Agreement, Schedule 1, sayfa yürürlüğü 2026-02-02, ER26-284-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "3.3A.2, 3.3A.3"
+    section: "3.3A.2, 3.3A.3, 3.3A.4"
   - title: "ISO-NE Market Rule 1, Section III.1, sayfa yürürlüğü 2026-11-01, ER26-105-000"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.1.10.1A, Demand Reduction Offers ve Demand Reduction Threshold Price, PDF s. 79"
@@ -111,7 +111,7 @@ DR teklif veren müşteri elektrik satmaz, tüketmediği elektrik için para al�
 
 **Ödeme yapılacak mı.** 18 CFR 35.28(g)(1)(v) iki şart koyar. DR'ın "capability to balance supply and demand" olması gerekir ve ödeme, FERC'in kabul ettiği bir net benefits test ile "cost-effective" bulunmalıdır. Testin nedeni billing unit etkisidir. DR'a ödenen para kalan alıcılardan toplanır. Yük azaldığı için aynı toplam fatura daha az MWh'e bölünür. LMP'nin düşmesi alıcıya kazandırır, fatura tabanının daralması kaybettirir. İkisinin farkı testin konusudur.
 
-**Eşik aylıktır.** Her RTO, ayın gerçek saatlerine bakmaz. Geçen yılın aynı ayındaki teklifleri alır, yakıt beklentisine göre ayarlar, düzgün bir arz eğrisi çıkarır ve bu eğride tek bir fiyat bulur. O fiyatın altındaki saatlerde fayda maliyeti karşılamaz. Değer bir önceki ayın 15'ine kadar yayımlanır, yani saatlik durumu göremeyen önceden konmuş bir kuraldır.
+**Eşik aylıktır.** Her RTO, ayın gerçek saatlerine bakmaz. Geçen yılın aynı ayındaki teklifleri alır, yakıt beklentisine göre ayarlar, düzgün bir arz eğrisi çıkarır ve bu eğride tek bir fiyat bulur. O fiyatın altındaki saatlerde fayda maliyeti karşılamaz. PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO ve ISO-NE değeri bir önceki ayın 15'ine kadar yayımlamak zorundadır. SPP'nin kendi 2012 belgesi aynı sınırı koyar, ama güncel Attachment AE metni okunmadı. CAISO'nun yayım kuralı da okunmadı, çünkü caiso.com 2026-11-04'te çözümlenmedi. Her durumda eşik, saatlik durumu göremeyen önceden konmuş bir kuraldır.
 
 **Kaç MWh.** Sayaç yalnız tüketimi ölçer, kısıntıyı ölçmez. Kısıntı, müşterinin DR olmasa tüketeceği tahmini miktarla sayacın farkıdır. Bu tahmine customer baseline load (CBL) denir. Bütün ödeme bu karşı varsayıma dayanır.
 
@@ -198,7 +198,7 @@ M11 metninde "reference spot to study forward" ifadesi geçer, ama kılavuzun ke
 | MISO | Net Benefits Price Threshold | Okunmadı | Okunmadı | DRR Type I ve II için Energy Offer Price Floor. Maliyet DRR'ın arkasındaki LSE'ye kalır | BPM-026 r14, BPM-002 r26 |
 | NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Belirtilmemiş | "not cost-effective" | MST 4.5.7.1 |
 
-ISO-NE eşiği bir önceki ayın 15'ine kadar, kullandığı endeks değerleriyle birlikte yayımlar. Endeksler, yürürlük ayından önceki ayın başlangıcından üç iş günü önce hesaplanır. MISO da aynı 15. gün sınırını kullanır.
+ISO-NE eşiği bir önceki ayın 15'ine kadar, kullandığı endeks değerleriyle birlikte yayımlar. Endeksler, yürürlük ayından önceki ayın başlangıcından üç iş günü önce hesaplanır. MISO da aynı 15. gün sınırını kullanır. PJM ("no later than the 15th day of the preceding calendar month", OA Schedule 1 3.3A.4) ve NYISO ("by the 15th of the preceding month", MST 4.5.7.1) da öyle. SPP için bu sınır tarife metninden değil, 2012 tarihli Net Benefits Test belgesinden gelir.
 
 ### PJM CBL: kaç MWh azaltıldı
 

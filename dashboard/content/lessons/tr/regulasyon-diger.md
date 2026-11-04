@@ -125,11 +125,11 @@ Regulation (frekans regülasyonu), kaynağın operatörden gelen AGC sinyalini s
 3. **Factor.** SPP her ay, günün her saati için ayrı bir factor yayımlar. Yani 24 değer vardır. Veri önceki aydan gelir, yayın yeni aydan en az 7 gün öncedir.
 4. **Mileage fiyatı.** Takas olan MW'lar önce deployment önceliğine, sonra mileage teklifine göre sıraya dizilir. Toplam takas MW'ı çarpı factor kadar ilerlenir. Oraya düşen kaynağın teklifi RTBM mileage MCP olur. RTBM, SPP'nin beş dakikalık gerçek zamanlı piyasasıdır.
 5. **Ölçüm.** Her 4 saniyede telemetri okunur. Çıkıştan enerji rampı ve contingency reserve rampı düşülür. Kalan hareket regülasyona yazılır. Talimatın ters yönündeki hareket negatif sayılır. Aralık toplamı sıfırın altına inmez.
-6. **Uzlaştırma.** Expected mileage, takas MW'ı çarpı factor'dır. Settled mileage tolerans içindeyse instructed değerdir, dışındaysa actual değerdir. Fazlalık mileage MCP ile ödenir, eksiklik aynı fiyatla tahsil edilir. Unused mileage için ayrı make-whole kalemleri vardır (Kılavuz 2.7.27, 2.7.28, bu ders hesabını işlemez).
+6. **Uzlaştırma.** Expected mileage, takas MW'ı çarpı factor'dır. Settled mileage tolerans içindeyse instructed değerdir, dışındaysa actual değerdir. Fazlalık mileage MCP ile ödenir, eksiklik aynı fiyatla tahsil edilir. Mileage'ın kendi make-whole kalemleri vardır: `RegUpMileMwp5minAmt` ve Reg-Down karşılığı (Kılavuz 2.7.27, 2.7.28). Regulation marjı, mileage teklifinin üstünde fiyatlanan unused mileage tahsilatını ya da teklifin altında fiyatlanan excess mileage maliyetini karşılamıyorsa kaynağa kredi verir. Bu ders hesabını işlemez.
 
 ### Tarih ve kapsam
 
-Kural metinleri 2026-11-01 itibarıyla okunan sürümlerdir: NYISO sayfaları yürürlük 2026-09-16, MISO MS-OP-029 r59 yürürlük 2026-07-01, MS-OP-031 r48 yürürlük 2026-06-01, BPM-002 r26 yürürlük 2025-09-30, SPP Protocols v120 2026-10-16, SPP Kılavuz 3.1 2026-09-17. ISO-NE ve CAISO regülasyon kuralları okunamadı. ERCOT için birincil metin yok. Bu üçü burada yok.
+Kural metinleri 2026-11-01 itibarıyla okunan sürümlerdir: NYISO sayfaları yürürlük 2026-09-16, MISO MS-OP-029 r59 yürürlük 2026-07-01, MS-OP-031 r48 yürürlük 2026-06-01, BPM-002 r26 yürürlük 2025-09-30, SPP Protocols v120 2026-10-16, SPP Kılavuz 3.1 2026-09-17. ISO-NE ve CAISO regülasyon kuralları okunamadı. ERCOT için birincil metin yok. Bu üçü burada yok. 2026-11-04'te SPP Kılavuz 2.6.4, 2.7.4, 2.7.27 ve 2.7.28, Protocols 4.5.3.2(3), MS-OP-031 r48 D.9.4 ile D.9.17 arası, MS-OP-029 r59 D.24.2 ve MST 15.3.6.1 ile 15.3.7 metinden yeniden okundu; dersteki formüller ve terimler onlarla örtüşür. Regulation Mileage Operating Tolerance'ın değeri SPP tarifesinin Attachment AE ekindedir ve okunmadı, bu yüzden örnekteki yüzde 10 bir varsayımdır.
 
 ## Hesap
 

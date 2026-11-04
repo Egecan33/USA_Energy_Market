@@ -38,7 +38,7 @@ sources:
     section: "11"
   - title: "PJM Operating Agreement, Schedule 1, sayfa yürürlüğü 2026-02-02, ER26-284-000"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf"
-    section: "3.3A.2, 3.3A.3"
+    section: "3.3A.2, 3.3A.3, 3.3A.4"
   - title: "ISO-NE Market Rule 1, Section III.1, sayfa yürürlüğü 2026-11-01, ER26-105-000"
     url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
     section: "III.1.10.1A, Demand Reduction Offers ve Demand Reduction Threshold Price, PDF s. 79"
@@ -112,7 +112,7 @@ A customer that offers DR does not sell electricity. It gets paid for electricit
 
 **Is a payment made.** 18 CFR 35.28(g)(1)(v) sets two conditions. The DR must have the "capability to balance supply and demand", and the payment must be found "cost-effective" by a net benefits test the Commission has accepted. The reason for the test is the billing unit effect. Money paid to DR is collected from the remaining buyers. Because load fell, roughly the same total bill is now spread over fewer MWh. The lower LMP saves buyers money; the shrinking billing base costs them money. The test is about the difference between the two.
 
-**The threshold is monthly.** No RTO looks at the actual hours of the month. It takes offers from the same month last year, adjusts them for expected fuel prices, derives a smooth supply curve, and finds a single price on that curve. In hours below that price, the benefit does not cover the cost. The value is posted by the 15th of the prior month, so it is a rule set in advance that cannot see conditions hour by hour.
+**The threshold is monthly.** No RTO looks at the actual hours of the month. It takes offers from the same month last year, adjusts them for expected fuel prices, derives a smooth supply curve, and finds a single price on that curve. In hours below that price, the benefit does not cover the cost. PJM (OA Schedule 1 3.3A.4), NYISO (MST 4.5.7.1), MISO and ISO-NE must post it by the 15th of the prior month. SPP's own 2012 documentation sets the same deadline, but its current Attachment AE text was not read. CAISO's posting rule was not read either, because caiso.com did not resolve on 2026-11-04. Either way it is a rule set in advance that cannot see conditions hour by hour.
 
 **How many MWh.** A meter measures consumption, not curtailment. The curtailment is the difference between what the customer would have used without DR, an estimate, and what the meter reads. That estimate is called the customer baseline load (CBL). The whole payment rests on this counterfactual.
 
@@ -199,7 +199,7 @@ The text of M11 says "reference spot to study forward", but the manual's own exa
 | MISO | Net Benefits Price Threshold | Not read | Not read | Energy Offer Price Floor for DRR Type I and II. The cost stays with the LSE behind the DRR | BPM-026 r14, BPM-002 r26 |
 | NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Not stated | "not cost-effective" | MST 4.5.7.1 |
 
-ISO-NE posts the threshold by the 15th of the prior month, together with the index values it used. The indexes are computed three business days before the start of the month preceding the effective month. MISO uses the same 15th-of-the-month deadline.
+ISO-NE posts the threshold by the 15th of the prior month, together with the index values it used. The indexes are computed three business days before the start of the month preceding the effective month. MISO uses the same 15th-of-the-month deadline. So do PJM ("no later than the 15th day of the preceding calendar month", OA Schedule 1 3.3A.4) and NYISO ("by the 15th of the preceding month", MST 4.5.7.1). For SPP the deadline comes from its 2012 Net Benefits Test documentation, not from tariff text.
 
 ### PJM CBL: how many MWh were reduced
 

@@ -1,0 +1,383 @@
+{
+  "episode_id": "power-podcast-2025-10-16-198-advocating-for-public-power-companies",
+  "one_liner": "LPPC's president says gigawatt-scale loads expose process mismatches built for flat demand, and his members' top federal ask is updating Treasury private-use rules that limit long contracts under tax-exempt bonds.",
+  "summary": "Aaron Larson interviews Tom Falcone, president of the Large Public Power Council since January 2025 and formerly CFO and CEO of the Long Island Power Authority. Falcone says about 30 of the roughly 2,000 public power utilities own 85 to 90% of the sector's assets, and that what separates them from investor-owned utilities is local accountability: they are not-for-profit and do not seek to grow load or earnings unless it helps the community. Their biggest challenge, he argues, is load arriving faster, lumpier and more concentrated than before, with new customers asking for a gigawatt where they once asked for 5 or 100 MW. About half of members could double in ten years, but permitting, construction and supply chains cannot keep pace. He calls these process mismatches: queues and large-load financing were designed for two decades of flat or falling demand. On AI, members start with low-risk uses such as first drafts of land and permitting paperwork; the bottlenecks are change management and clean data, and regulation is mostly state and local. He lists member projects in carbon capture at SMUD, hydrogen at LADWP, nuclear at NYPA, Santee Cooper and a Vogtle partner, plus batteries and transmission. On resilience he describes hardening plans, pre-staged mutual aid and cyber practices, with lenders, states and insurers checking whether a utility has a plan and follows it. He backs the bipartisan FEMA Act of 2025 to cut duplicate procurement and grant delays. On data centers he wants anchor-tenant discipline: credible forecasts and contractual obligations so existing customers do not carry costs, while noting one hyperscaler gets 60% of its power from public power. His members' top ask is updating Treasury private-use rules on tax-exempt bonds, which limit long-dated customer contracts and will bind within a few years. Every claim comes from the sector's own advocate, and none of the figures is sourced on air.",
+  "why_it_matters": "It names a specific, little-noticed constraint on public power's ability to serve data centers: Treasury private-use limits on tax-exempt bond financing that restrict long customer contracts, which Falcone says will start to bind in the next few years. It also gives a dated public-power view (October 2025) of large-load cost responsibility, LPPC's federal priorities and the nuclear and transmission plans of large municipal and state power authorities. The figures come from an advocate and are unsourced on air.",
+  "signal": 3,
+  "pillars": [
+    "utilities-finance",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "reliability-resilience",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Tom Falcone",
+      "role": "President",
+      "org": "Large Public Power Council"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "LPPC and Falcone's background",
+      "summary": "LPPC represents the largest public power systems, about 30 of which own most of the sector's assets; Falcone came from public power investment banking and the Long Island Power Authority."
+    },
+    {
+      "at": "00:01:13",
+      "title": "What sets public power apart",
+      "summary": "Same business as IOUs and co-ops, but publicly owned, not-for-profit and accountable locally, which Falcone says earns community trust during a large buildout."
+    },
+    {
+      "at": "00:03:37",
+      "title": "Fast, lumpy load and process mismatches",
+      "summary": "Gigawatt requests, members that could double in ten years, and queue, permitting and financing processes designed for flat load; LPPC shares lessons and targets federal bottlenecks."
+    },
+    {
+      "at": "00:06:57",
+      "title": "AI and automation at utilities",
+      "summary": "Low-risk uses such as drafting permitting paperwork, predictive maintenance and digital twins; change management and data quality are the bottlenecks, and policy matters mainly where rules such as drone line-of-sight limits block use."
+    },
+    {
+      "at": "00:11:50",
+      "title": "Member technology projects",
+      "summary": "Carbon capture at SMUD, hydrogen at LADWP, existing and new nuclear including Vogtle, V.C. Summer and NYPA's gigawatt commitment, plus batteries, refurbishments and transmission."
+    },
+    {
+      "at": "00:14:34",
+      "title": "Weather, wildfire and cyber resilience",
+      "summary": "Risk-specific hardening plans, pre-staged mutual aid, cyber best practices, and lenders, states and insurers checking whether a utility has a plan and follows it."
+    },
+    {
+      "at": "00:18:17",
+      "title": "FEMA reform",
+      "summary": "FEMA matters to publicly owned utilities after disasters; Falcone backs the bipartisan FEMA Act of 2025 to cut grant delays and duplicate procurement."
+    },
+    {
+      "at": "00:21:44",
+      "title": "Data centers and cost responsibility",
+      "summary": "Growth is welcome, but new large loads should be like anchor tenants that sign obligations covering much of what they request, so existing customers do not pay."
+    },
+    {
+      "at": "00:24:16",
+      "title": "Next five to ten years",
+      "summary": "Possible cost certainty for clean firm technologies, much more transmission such as LCRA's $5 billion plan, load growth of 50 to 100% at some utilities, and AI in operations."
+    },
+    {
+      "at": "00:26:26",
+      "title": "Top ask: private-use rules on tax-exempt bonds",
+      "summary": "Out-of-date Treasury private-use regulations limit long-dated customer contracts; LPPC is working with Treasury to update them before they bind."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Of roughly 2,000 US public power utilities, about 30 own 85 to 90% of the sector's assets, according to LPPC president Tom Falcone.",
+      "kind": "number",
+      "speaker": "Tom Falcone",
+      "at": "00:00:00",
+      "quote": "there's about 2,000 public power utilities around the country, but approximately 30 of them own 85 to 90% of the assets",
+      "concepts": ["Public Power Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Falcone says public power is in the same business as investor-owned utilities and cooperatives; the difference is that it is publicly owned, not-for-profit and accountable to its home community.",
+      "kind": "opinion",
+      "speaker": "Tom Falcone",
+      "at": "00:01:13",
+      "quote": "the big difference is that we're accountable back home. We're we're publicly owned. We are not forprofit.",
+      "concepts": ["Public Power Utility", "Investor-Owned Utility", "Electric Cooperative"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because they do not earn a return on growth, public power utilities say they do not seek to grow load or earnings unless that helps their community or lowers its costs.",
+      "kind": "opinion",
+      "speaker": "Tom Falcone",
+      "at": "00:02:32",
+      "quote": "we're not necessarily looking to uh grow loads or grow earnings unless that's favorable to our community",
+      "concepts": ["Public Power Utility", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New customers that once asked utilities for 5 MW, or 100 MW if very large, now ask for a gigawatt, which Falcone equates to roughly 600,000 homes (about 1.7 kW per home on average).",
+      "kind": "number",
+      "speaker": "Tom Falcone",
+      "at": "00:03:37",
+      "quote": "they want a gigawatt, which is enough to power probably 600,000 homes depending on what part of the country you're in",
+      "concepts": ["Large Load", "Data Center", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of LPPC's members are seeing growth fast enough that their load could double over the next ten years, which implies roughly 7.2% compound annual growth.",
+      "kind": "forecast",
+      "speaker": "Tom Falcone",
+      "at": "00:03:37",
+      "quote": "about half the members are seeing this you know very very rapid growth uh where they could double over the next 10 years",
+      "concepts": ["Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Falcone argues that utility interconnection queues and large-load financing processes were built for 20 years of flat to declining load and must be re-examined, a problem he says hits utilities in organized markets particularly hard.",
+      "kind": "mechanism",
+      "speaker": "Tom Falcone",
+      "at": "00:05:03",
+      "quote": "our processes were developed for flat to declining loads over the last 20 years",
+      "concepts": ["Interconnection Queue", "Load Interconnection Queue", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "LPPC members are starting with low-risk AI uses such as drafting the first version of land acquisition and permitting paperwork, which people still check.",
+      "kind": "fact",
+      "speaker": "Tom Falcone",
+      "at": "00:07:11",
+      "quote": "members are using AI to draft you know the first draft for land acquisition and permitting paperwork",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Falcone says the two main bottlenecks to utility AI are change management within the utility and the lack of clean, well-structured data.",
+      "kind": "opinion",
+      "speaker": "Tom Falcone",
+      "at": "00:10:23",
+      "quote": "there's a real bottleneck on data",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of LPPC's members currently own nuclear generation, and members are evaluating both small modular reactors and AP1000s.",
+      "kind": "number",
+      "speaker": "Tom Falcone",
+      "at": "00:12:54",
+      "quote": "About half our members own nuclear currently, but we have folks looking at SMRs as well as AP-1000s",
+      "concepts": ["Small Modular Reactor"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Santee Cooper is looking to restart development of the V.C. Summer nuclear units in South Carolina, and NYPA has committed to develop at least a gigawatt of new nuclear for New York, with technology not yet chosen.",
+      "kind": "fact",
+      "speaker": "Tom Falcone",
+      "at": "00:12:54",
+      "quote": "NIPA has committed to develop at least a gigawatt of new nuclear for New York",
+      "concepts": ["Nuclear Plant Restart", "Small Modular Reactor"],
+      "confidence": "high"
+    },
+    {
+      "text": "LADWP is pursuing hydrogen to keep dispatchable in-basin generation in the Los Angeles basin, and SMUD is working on carbon capture at a natural gas plant.",
+      "kind": "fact",
+      "speaker": "Tom Falcone",
+      "at": "00:12:54",
+      "quote": "they're looking at hydrogen so it preserves dispatchability of their generation",
+      "concepts": ["Clean Firm Power", "Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lenders, state regulators in wildfire-prone states such as California, Utah and Wyoming, and insurers take a checklist approach to utility risk: whether a utility has a hardening plan and follows it, which Falcone says is very important to raising capital.",
+      "kind": "mechanism",
+      "speaker": "Tom Falcone",
+      "at": "00:15:35",
+      "quote": "the financial community to some degree takes a checklist approach to this stuff. So, do you have a plan and do you follow it?",
+      "concepts": ["Grid Hardening", "Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over roughly the last decade, utilities have become more aggressive about pre-staging mutual aid crews, outside vendors and contractors before a forecast storm arrives.",
+      "kind": "fact",
+      "speaker": "Tom Falcone",
+      "at": "00:17:04",
+      "quote": "been much more aggressive, especially the last decade or so, about pre-staging mutual aid",
+      "concepts": ["Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Using FEMA disaster money forced a public utility that had already procured through a public process to re-procure everything and keep separate warehouses for FEMA goods, which the FEMA Act of 2025 aims to address.",
+      "kind": "fact",
+      "speaker": "Tom Falcone",
+      "at": "00:20:13",
+      "quote": "when it came time to use uh federal money we would have to reprocure everything",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Falcone says utilities should treat gigawatt-scale new loads like anchor tenants: large customers must take cost responsibility and, if they over-ask, be contractually obliged to pay for a large share of what they requested so costs do not shift to existing customers.",
+      "kind": "mechanism",
+      "speaker": "Tom Falcone",
+      "at": "00:22:54",
+      "quote": "that they're going to have uh you know some contractual obligation to to pay for what they ask for at least for a large percentage of it",
+      "concepts": ["Cost Shifting", "Large Load Tariff", "Speculative Load", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "According to Falcone, one large hyperscaler gets 60% of its power from public power utilities, far above public power's share of the grid, which he attributes to public power being easy to deal with and quick to move.",
+      "kind": "number",
+      "speaker": "Tom Falcone",
+      "at": "00:22:54",
+      "quote": "one one of the large hyperscalers gets 60% of their power from public power utilities",
+      "concepts": ["Hyperscale Data Center", "Public Power Utility"],
+      "confidence": "low"
+    },
+    {
+      "text": "LCRA in Texas has announced it will spend $5 billion on transmission over the next five years, about $1 billion a year.",
+      "kind": "number",
+      "speaker": "Tom Falcone",
+      "at": "00:25:20",
+      "quote": "they'll be spending 5 billion on transmission in Texas over the next 5 years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Treasury private-use regulations on tax-exempt bonds limit public power utilities' ability to sign long-dated contracts with customers; the limit is regulatory rather than statutory, and Falcone calls it his members' number one federal ask.",
+      "kind": "mechanism",
+      "speaker": "Tom Falcone",
+      "at": "00:26:26",
+      "quote": "there is some outofdate Treasury regulation of those taxexempt bonds uh on something called private use. And what it means is it limits our ability to enter into longdated contracts with our customers.",
+      "concepts": ["Private Business Use Rules", "Municipal Revenue Bond", "Public Power Utility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Falcone argues that if public power utilities cannot contract long-term with large customers, they cannot build the infrastructure those customers need.",
+      "kind": "mechanism",
+      "speaker": "Tom Falcone",
+      "at": "00:26:26",
+      "quote": "if you can't contract with your customers then you can't you can't build the infrastructure that they need",
+      "concepts": ["Private Business Use Rules", "Large Load"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Public power utilities in the US", "value": "about 2,000", "unit": "utilities", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:00:00"},
+    {"metric": "Share of public power assets owned by the largest systems (about 30)", "value": "85 to 90", "unit": "%", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:00:00"},
+    {"metric": "Historical size of a large new customer request", "value": "5 to 100", "unit": "MW", "as_of": null, "region": "US", "speaker": "Tom Falcone", "at": "00:03:37"},
+    {"metric": "Size of a typical new large-load request", "value": "1", "unit": "GW", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:03:37"},
+    {"metric": "Homes powered by 1 GW", "value": "about 600,000", "unit": "homes", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:03:37"},
+    {"metric": "Share of LPPC members seeing very rapid load growth", "value": "about half", "unit": "share of members", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:03:37"},
+    {"metric": "Potential load growth for fast-growing LPPC members", "value": "double over 10 years", "unit": null, "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:03:37"},
+    {"metric": "Period of flat to declining load that shaped utility processes", "value": "20", "unit": "years", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:05:03"},
+    {"metric": "Share of LPPC members that own nuclear", "value": "about half", "unit": "share of members", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:12:54"},
+    {"metric": "NYPA new nuclear commitment", "value": "at least 1", "unit": "GW", "as_of": "2025-10", "region": "New York", "speaker": "Tom Falcone", "at": "00:12:54"},
+    {"metric": "Share of one hyperscaler's power supplied by public power utilities", "value": "60", "unit": "%", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:22:54"},
+    {"metric": "LCRA planned transmission spending", "value": "5", "unit": "billion USD over 5 years", "as_of": "2025-10", "region": "Texas", "speaker": "Tom Falcone", "at": "00:25:20"},
+    {"metric": "Potential size growth at some public power utilities", "value": "50 to 100", "unit": "%", "as_of": "2025-10", "region": "US", "speaker": "Tom Falcone", "at": "00:25:20"},
+    {"metric": "LPPC members", "value": "29", "unit": "utilities", "as_of": "2025-10", "region": "US", "speaker": "Aaron Larson", "at": "00:01:13"}
+  ],
+  "mental_models": [
+    {
+      "name": "Process mismatch",
+      "explanation": "Utility queues, permitting, financing and planning were designed for decades of flat or falling load. When load arrives fast, lumpy and concentrated, the binding constraint is often the process rather than the physical resource, so reform means re-engineering those processes rather than only building more.",
+      "speaker": "Tom Falcone",
+      "at": "00:04:03"
+    },
+    {
+      "name": "Anchor tenant test for large loads",
+      "explanation": "Just as nobody builds a Manhattan skyscraper on spec without anchor tenants, a utility should not build plants or transmission for a gigawatt customer without a credible forecast and a contractual commitment to pay for most of what was requested, so stranded cost does not fall on existing customers.",
+      "speaker": "Tom Falcone",
+      "at": "00:21:44"
+    },
+    {
+      "name": "Implementation beats the platform",
+      "explanation": "With earlier utility technologies, everyone bought the same platforms but results differed by how well each utility implemented, trained and embraced them; AI will be the same, with change management and clean data as the real constraints.",
+      "speaker": "Tom Falcone",
+      "at": "00:08:55"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Treasury private-use limits on tax-exempt bonds will become a binding constraint on public power contracts with large customers within the next few years unless the regulations are updated.",
+      "speaker": "Tom Falcone",
+      "at": "00:26:26",
+      "quote": "that that is going to hit in the next few years",
+      "deadline": "2028"
+    },
+    {
+      "text": "About half of LPPC's members could see their load double over the ten years from 2025.",
+      "speaker": "Tom Falcone",
+      "at": "00:03:37",
+      "quote": "they could double over the next 10 years",
+      "deadline": "2035"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who should bear the cost of infrastructure for large new loads",
+      "position": "Large new customers must take cost responsibility and be contractually bound to pay for a large share of what they request, so existing customers are not burdened.",
+      "against": "Building generation and transmission on spec for requested loads, with costs spread across existing ratepayers if forecasts prove inflated.",
+      "speaker": "Tom Falcone",
+      "at": "00:22:54"
+    },
+    {
+      "topic": "FEMA's process",
+      "position": "FEMA is essential but slow and bureaucratic; the FEMA Act of 2025 should make grants more predictable and remove duplicative procurement and paperwork.",
+      "against": "The current FEMA grant process, in which recovery funding can take years to arrive.",
+      "speaker": "Tom Falcone",
+      "at": "00:20:13"
+    }
+  ],
+  "concepts": [
+    "Public Power Utility",
+    "Investor-Owned Utility",
+    "Electric Cooperative",
+    "Load Growth",
+    "Large Load",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Interconnection Queue",
+    "Load Interconnection Queue",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speculative Load",
+    "Cost Shifting",
+    "Municipal Revenue Bond",
+    "Private Business Use Rules",
+    "Small Modular Reactor",
+    "Nuclear Plant Restart",
+    "Vogtle Units 3 and 4 Completion",
+    "Clean Firm Power",
+    "Carbon Capture and Storage",
+    "Grid Resilience",
+    "Grid Hardening",
+    "Battery Energy Storage System",
+    "Long-Duration Energy Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Private Business Use Rules",
+      "definition": "Treasury and IRS rules limiting how much of an asset financed with tax-exempt bonds may benefit private parties, which restrict public power utilities' long-dated contracts with large customers.",
+      "aliases": ["private use rules", "private use rule", "private business use"]
+    },
+    {
+      "name": "Grid Hardening",
+      "definition": "Utility spending to make wires and equipment withstand wildfire, storms and other hazards, such as elevated substations, stronger poles and advanced reclosers, usually recovered in rates.",
+      "aliases": ["wildfire mitigation costs", "storm hardening"]
+    }
+  ],
+  "entities": [
+    {"name": "Large Public Power Council", "kind": "organization"},
+    {"name": "Tom Falcone", "kind": "person"},
+    {"name": "Long Island Power Authority", "kind": "company"},
+    {"name": "New York Power Authority", "kind": "company"},
+    {"name": "Santee Cooper", "kind": "company"},
+    {"name": "Los Angeles Department of Water and Power", "kind": "company"},
+    {"name": "Sacramento Municipal Utility District", "kind": "company"},
+    {"name": "Lower Colorado River Authority", "kind": "company"},
+    {"name": "Southern Company", "kind": "company"},
+    {"name": "Federal Emergency Management Agency", "kind": "agency"},
+    {"name": "US Department of the Treasury", "kind": "agency"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "North American Electric Reliability Corporation", "kind": "organization"},
+    {"name": "FEMA Act of 2025", "kind": "law"},
+    {"name": "House Transportation and Infrastructure Committee", "kind": "organization"}
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Fixing Emergency Management for Americans (FEMA) Act of 2025",
+      "author": "Chairman Graves and Ranking Member Larsen, House Transportation and Infrastructure Committee",
+      "at": "00:18:17"
+    }
+  ],
+  "open_questions": [
+    "Which Treasury private-use provisions bind public power contracts with large loads, at what contract length, and has Treasury proposed an update since October 2025?",
+    "Is the claim that one hyperscaler gets 60% of its power from public power verifiable, and which company and accounting basis does it rest on?",
+    "What contract terms (minimum take, collateral, exit fees) do LPPC members actually require of gigawatt-scale customers, and do they protect existing customers if load fails to arrive?",
+    "Did the FEMA Act of 2025 advance beyond the House, and how would it change grant timing and procurement rules for public power utilities?"
+  ]
+}

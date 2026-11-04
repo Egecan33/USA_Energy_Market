@@ -108,3 +108,27 @@ Page numbers are PDF page indices. Rows group related figures that sit in one so
 - FERC's order on ISO-NE's Balancing Ratio compliance filing.
 - ERCOT's September staff response, once a browser can open it.
 - The Art. 110 equations, read from the gazette page image.
+
+## 2026-11-04: Issue #3 checks for the regulation and demand-response lessons
+
+Checked against `dashboard/content/lessons/{tr,en}/regulasyon-diger.md`, `regulasyon-pjm.md` and `talep-tarafi.md`. All sources accessed 2026-11-04. Documents were downloaded whole and searched as text; section numbers are the documents' own.
+
+| Claim | Verdict | Source | Notes |
+|---|---|---|---|
+| SPP settled mileage: instructed value if actual ≥ (1 − tolerance) × instructed, else actual | confirmed | https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip | Guide 3.1 (2026-09-17) 2.7.4(1)(c), p.319. `RtRegMileOpTolPct` is a percent per interval. |
+| SPP unused = max(0, Q_RT·F − M_set), excess = min(0, Q_RT·F − M_set), each × mileage MCP / 12; `RtRegUp5minAmt` = −(MCP·(Q_RT − Q_DA)/12 − unused − excess) | confirmed | same | 2.7.4(1) and (a) to (b.1), pp.318-319. Lesson formula matches term for term. Quiz answer 0.32 and Step 5 recomputed in Python. |
+| SPP `DaRegUpHrlyAmt` = −MCP_DA·Q_DA | confirmed | same | 2.6.4(1). |
+| SPP mileage MCP from the queue by deployment priority then mileage offer, at total cleared × factor; highest cleared offer if expected deployment exceeds cleared MW | confirmed | https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip | Protocols v120 4.5.3.2(3), p.227. |
+| SPP mileage make-whole charge types | corrected | Guide 3.1 zip above | 2.7.27 `RegUpMileMwp5minAmt`, 2.7.28 Reg-Down. They cover insufficient margin against unused-mileage charges above the mileage offer and the cost of excess mileage, not unused mileage only. Lesson wording fixed in both languages. |
+| SPP Regulation Mileage Operating Tolerance value | not found | Protocols v120 definitions | Protocols defer to Tariff Attachment AE, which was not read. Lesson keeps 10% as an assumption and says so. |
+| MISO MS-OP-031 D.9.4 to D.9.17 terms: DESIRED_MIL, INST_TOT_MIL, ACT_MIL, test 70% or MIL_TOL = min(1.5·RT_BI_RR, max(4 MW, 1%·AVG_BP)), hourly flag on 4+ consecutive fails, REG_MIL_DPL_RATIO from the 15th to the 15th, ADD/UNDP volumes, MIL_CHARGE_AMT | confirmed | https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip | MS-OP-031 r48 CLEAN. FOLLOW_PER is set to 1 on a pass and to 0 when DESIRED_MIL < 0.01 or ACT_MIL ≤ 0; the lesson's clamp applies to the failing case. Hourly flag also needs RT_SET_REG_MW > 0 in the first interval. |
+| MISO `RT_ASM_EXE_DFE_DEP_MIL_HR` = Σ ADD_REG_MIL_AMT·FMPTF_HRLY + Σ MIL_CHARGE_AMT·(1 − FMPTF_HRLY) | confirmed | same | MS-OP-029 r59 D.24.2, p.347. |
+| NYISO 15.3.6.1: Generators paid energy on the lower of actual and AGC Base Point; LESR paid Net MWh × time-weighted hourly LBMP | confirmed | https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf | MST published 2026-10-29, section effective 2026-09-16, p.441. Demand Side Resources get no energy payment. |
+| NYISO regulation curve: \$25 for 0 ≤ d < 25 | confirmed | same | MST 15.3.7, p.444: \$25 applies to quantities "less than or equal to the target ... but that exceed the target minus 25 MW", so d = 0 is priced at \$25. The lesson's 0 ≤ d < 25 is the literal reading; note 12's 0 < d < 25 is the looser one. No lesson change. |
+| PJM Step 9 "ten times HistMileage" | corrected | https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf | M11 Rev.137 3.5: mileage over "the market interval", historic mileage "a rolling 30-day daily average". M28 Rev.104 4.2.1: mileage ratio = five-minute requested mileage / daily historic requested mileage. Neither states the interval basis of the historic value, so the hourly 120 ΔMW/MW cannot be set against it. Step 9 now gives 120 per hour and 10 per five-minute interval and drops the comparison. Arithmetic in Python. HistMileage source cell changed from M11 3.7 to 3.5, 3.7.1.2. |
+| PJM NBT posted by the 15th of the prior month | confirmed | https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf | OA Schedule 1 3.3A.4 (page effective 2026-02-02): "no later than the 15th day of the preceding calendar month". |
+| NYISO NBT posted by the 15th of the prior month | confirmed | NYISO MST PDF above | MST 4.5.7.1 (effective 2025-10-31): "by the 15th of the preceding month". |
+| SPP NBT posted by the 15th of the prior month | partly confirmed | https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf | SPP's May 2012 EIS-market deck, p.5: "By the 15th on each month". Protocols 4.1.9 defer to Attachment AE 3.9, not read. Lesson says so. |
+| CAISO NBT posting deadline | not found | https://www.caiso.com/documents/demand-response-net-benefits-test-results-september-2026.pdf | caiso.com did not resolve. A search snippet describes posting by the 15th; not used as evidence. Lesson states the gap. |
+
+Labs: no file in `dashboard/labs/` states the PJM ten-times comparison or a posting deadline.

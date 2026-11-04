@@ -202,7 +202,7 @@ $$EffMW^{RegA}=MW\cdot PS,\qquad EffMW^{RegD}=MW\cdot PS\cdot MBF$$
 | $Reg_i$ | Kontrol sinyalinin $i$ anındaki değeri | MW ya da normalize | M11 Bölüm 3 |
 | $CapOffer_r$ | Kaynak $r$'nin capability offer'ı | $/MW | M11 3.7 |
 | $MileOffer_r$ | Kaynak $r$'nin mileage offer'ı | $/ΔMW | M11 3.7 |
-| $HistMileage$ | Sinyal mileage'ının 30 günlük kayan günlük ortalaması | ΔMW/MW | M11 3.7 |
+| $HistMileage$ | Sinyal mileage'ının 30 günlük kayan günlük ortalaması | ΔMW/MW | M11 3.5, 3.7.1.2 |
 | $PS^{hist}_r$ | Tarihsel skor. Çalışılan son 200 aralığın kayan ortalaması, başlangıçta qualification skoruyla karışır | 0 ile 1 | M12 PDF s. 48-49 |
 | $LOC_r$ | Sıralamaya giren opportunity cost tahmini | $/MW | M11 3.5 ile 3.8 arası |
 | $Rank_r$ | Sıralama değeri, effective MW başına toplam maliyet | $/effective MW | M11 3.7 |
@@ -333,7 +333,7 @@ LOC credit burada hep sıfırdır, çünkü uniform fiyat maliyeti zaten karşı
 - Skorla: $0.90\times 1{,}250 = 1{,}125$ dolar/saat, yani aralık başına 93.75 dolar.
 - Regülasyon payını düşmeseydik üst sınır $320 + 5\times 10 = 370$ MW, alan 1,610 dolar/saat olurdu. Ramp payı alanı yüzde 22 küçülttü.
 
-**Adım 9. Neden mileage ayrı ödenir.** 30 MW'lık bir kaynak bir saat boyunca her dakika +30 ile −30 arasında gidip gelsin. Net enerji sıfırdır. Mileage 3,600 ΔMW, MW başına 120. Yukarıdaki $HistMileage$ değerinin on katı.
+**Adım 9. Neden mileage ayrı ödenir.** 30 MW'lık bir kaynak bir saat boyunca her dakika +30 ile −30 arasında gidip gelsin. Net enerji sıfırdır. Saatlik mileage 3.600 ΔMW, yani 120 ΔMW/MW. Beş dakikalık bir uzlaştırma aralığında aynı salınım 300 ΔMW, yani 10 ΔMW/MW eder. Böyle bir sayıyı $HistMileage$ ile yalnızca aynı zaman tabanında karşılaştır. M11 3.5 mileage'ı market interval boyunca ölçer ve historic mileage'ı "rolling 30-day daily average" diye tanımlar; M28 4.2.1 beş dakikalık requested mileage'ı "daily historic requested mileage" değerine böler. İki el kitabı da historic değerin hangi aralık uzunluğuyla ifade edildiğini söylemez (2026-11-04'te kontrol edildi). Bu yüzden örnekteki uydurma 12 ΔMW/MW bu salınımla karşılaştırılmaz.
 
 **Adım 10. Eski RegD hatası, IMM'nin sayıları.** 1.0 MW RegD, teklif $2, MBF 0.5, skor 1.0: effective MW 0.5, effective MW başına $4. MBF 0.001 olursa 1 MW RegD 0.001 effective MW eder, 1 MW gibi ödenince 1,000 kat fazla ödenir. IMM bunu "up to 1,000 times the correct price" diye yazar (2025 raporu, s. 622). Phase 1'de MBF yoktur.
 
