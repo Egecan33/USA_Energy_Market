@@ -5,6 +5,7 @@ title: "Gaz dengesizliği: kademeli cash-out"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "Tennessee Gas Pipeline FERC tarifesi, Rate Schedule LMS-MA (sayfalar 248-253, 2025-10-01'den geçerli, RP25-1117)"
@@ -299,7 +300,7 @@ Bu örnekteki fiyat ve hacimler temsilîdir. Kademe tabloları ve TGP oranları 
 | 8,000 | 1,800 | 600 | 200 | 672.20 |
 | 5,000 | 1,800 | 0 | 800 | 1,075.52 |
 
-İkinci satırda birinci bant kaybolur. %10 ve %20 sınırlarının ikisi de 1,000 Dth'in altındadır.
+İkinci satırda birinci bant kaybolur. %10 ve %20 sınırlarının ikisi de 1,000 Dth'e eşit ya da altındadır.
 :::
 
 ### 4. SNG: yön testinin değeri

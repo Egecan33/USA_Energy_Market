@@ -5,6 +5,7 @@ title: "Henry Hub, Inside FERC ve Gas Daily"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "NYMEX Submission 12-044, Chapter 1156 (2.500 MMBtu MNG kontratı), CFTC'ye dosyalama 2012-02-09"
@@ -285,7 +286,7 @@ Kontrol: 100.000 × (3,400 − 2,900) = **+50.000 USD**. İkinci gün pozisyon k
 | Basis | −0,12 | 20.000 | 3,28 | 65.600 |
 | Toplam | | 130.000 | | 430.800 |
 
-$I$ = 430.800 / 130.000 = **3,3138 USD/MMBtu**. Yüksek 3,35, düşük 3,28. Karşılaştırma için basit ortalama 3,3060, yalnız sabit işlemlerin ortalaması 3,3275 olurdu. Hacim 130.000 MMBtu/gün, FERC'in 25.000 eşiğinin üstündedir. Beş işlem ise 10'un altındadır. Koşullardan biri yeter, ama tek ay 180 günlük testi kanıtlamaz.
+$I$ = 430.800 / 130.000 = **3,3138 USD/MMBtu**. Yüksek 3,35, düşük 3,28. Karşılaştırma için basit ortalama 3,3060, yalnız sabit işlemlerin hacim ağırlıklı ortalaması 3,3275 olurdu. Hacim 130.000 MMBtu/gün, FERC'in 25.000 eşiğinin üstündedir. Beş işlem ise 10'un altındadır. Koşullardan biri yeter, ama tek ay 180 günlük testi kanıtlamaz.
 
 **Adım 6: NYMEX referansının etkisi.** Basis payı $w_b$ = 50.000 / 130.000 = 0,3846. Çevrimde kullanılan referans 3,400 yerine 3,350 olsaydı index 3,2946 olurdu. Fark −0,0192'dir ve 0,3846 × (−0,05) ile aynıdır. 10.000 MMBtu/gün alan bir santral için aylık fatura 31 günde 1.027.292,31 USD'dir (yuvarlanmamış index ile). Referans farkı bu faturada 5.961,54 USD eder. Çevrim referansı doğrulanmadığı için bu hesap belirsizliğin büyüklüğünü gösterir.
 
