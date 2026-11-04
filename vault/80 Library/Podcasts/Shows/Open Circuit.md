@@ -22,7 +22,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -52,7 +52,7 @@ Pro-deployment panel of clean energy insiders, including former [[Federal Loan G
 - Catalogued episodes: 91
 - Episode notes: 66
 - Transcripts: 66
-- Mined episodes: 3
+- Mined episodes: 4
 
 ## Episodes
 
