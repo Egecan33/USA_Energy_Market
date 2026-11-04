@@ -22,7 +22,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-11-04'
 ---
 
 ## Focus
@@ -52,7 +52,7 @@ University think tank with corporate partners, led by a former Obama White House
 - Catalogued episodes: 100
 - Episode notes: 38
 - Transcripts: 38
-- Mined episodes: 14
+- Mined episodes: 15
 
 ## Episodes
 

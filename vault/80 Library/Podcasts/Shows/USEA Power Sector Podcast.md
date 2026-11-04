@@ -48,7 +48,7 @@ Association of energy organizations, so guests are often members and sponsors.
 - Catalogued episodes: 327
 - Episode notes: 39
 - Transcripts: 39
-- Mined episodes: 6
+- Mined episodes: 7
 
 ## Episodes
 
