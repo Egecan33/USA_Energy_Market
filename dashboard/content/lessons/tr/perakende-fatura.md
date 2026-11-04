@@ -5,6 +5,7 @@ title: "ABD faturası satır satır"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
+updated: 2026-11-04
 labs: []
 sources:
   - title: "AEP Texas Tariff for Electric Delivery Service, yürürlük 2026-09-29"
@@ -384,7 +385,7 @@ Kapasite adım adım:
 
 1. UCAP: 2.5 kW × 0.92 × 0.917 = 2.10910 kW.
 2. Günlük: 0.00210910 MW × 329.17 = \$0.6943.
-3. Yıllık: 0.6943 × 365 = \$253.40.
+3. Yıllık: 0.694253 × 365 = \$253.40.
 4. Aylık: 253.40 / 12 = \$21.12.
 
 İletim: 0.002 MW × 60,050.97 / 12 = \$10.01.
@@ -400,7 +401,7 @@ Kapasite adım adım:
 | İletim, NITS | yukarıda | 10.01 | 1.15 |
 | **İletimle** | | **78.68** | **9.00** |
 
-Kapasite yığının %26.8'idir ve \$24.16/MWh'e denk gelir. 874 kWh, 730 saatlik ayda 1.197 kW ortalama yük demektir. Bilet ortalamanın iki katından fazladır. Yük faktörü yaklaşık %47.9'dur. Aynı kWh ile bilet 3.0 kW olursa kapasite \$25.34'e çıkar, yani \$4.22 artar.
+Kapasite, iletim dahil yığının %26.8'idir ve \$24.16/MWh'e denk gelir. 874 kWh, 730 saatlik ayda 1.197 kW ortalama yük demektir. Bilet ortalamanın iki katından fazladır. Yük faktörü yaklaşık %47.9'dur. Aynı kWh ile bilet 3.0 kW olursa kapasite \$25.34'e çıkar, yani \$4.22 artar.
 
 Gerçek ölçekle kıyas: 2028/29 BRA dosyasında COMED için 2.5 kW bilet \$257.16/yıl, yani \$21.43/ay tutar. Dominion için \$246.57/yıl tutar. Bunlar nihai fiyat değil, BRA fiyatıdır.
 :::
