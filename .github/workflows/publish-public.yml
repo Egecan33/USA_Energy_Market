@@ -2,8 +2,8 @@ name: Publish public copy
 
 # Every push to main in the private repo republishes the filtered public copy, so one push from
 # GitHub Desktop updates both. scripts/publish-public.sh strips transcripts and paper text from the
-# whole history first. Needs the PUBLIC_PUSH_TOKEN secret: a fine-grained token with Contents
-# read/write on Egecan33/USA_Energy_Market only.
+# whole history first. Needs the PUBLIC_DEPLOY_KEY secret: the private half of an SSH deploy key
+# that has write access to Egecan33/USA_Energy_Market only.
 
 on:
   push:
@@ -29,8 +29,16 @@ jobs:
       - uses: astral-sh/setup-uv@v10.3.3
       - name: Publish
         env:
-          PUBLIC_URL: https://x-access-token:${{ secrets.PUBLIC_PUSH_TOKEN }}@github.com/Egecan33/USA_Energy_Market.git
+          DEPLOY_KEY: ${{ secrets.PUBLIC_DEPLOY_KEY }}
+          PUBLIC_URL: git@github.com:Egecan33/USA_Energy_Market.git
         run: |
-          git config --global user.name "Egecan33"
-          git config --global user.email "88326626+Egecan33@users.noreply.github.com"
+          if [ -z "$DEPLOY_KEY" ]; then
+            echo "PUBLIC_DEPLOY_KEY is not set; see the comment at the top of this workflow" >&2
+            exit 1
+          fi
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/public_deploy
+          chmod 600 ~/.ssh/public_deploy
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/public_deploy -o IdentitiesOnly=yes"
           scripts/publish-public.sh
