@@ -8,6 +8,8 @@
 <p align="center">
   <a href="https://github.com/Egecan33/USA_Energy_Market/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/USA_Energy_Market/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-0E5C8A?style=flat-square">
+  <a href="LICENSE"><img alt="Code: MIT" src="https://img.shields.io/badge/code-MIT-0E5C8A?style=flat-square"></a>
+  <a href="LICENSE-content"><img alt="Content: CC BY 4.0" src="https://img.shields.io/badge/content-CC%20BY%204.0-0E5C8A?style=flat-square"></a>
   <img alt="Managed with uv" src="https://img.shields.io/badge/managed%20with-uv-0E5C8A?style=flat-square">
   <img alt="Obsidian vault" src="https://img.shields.io/badge/wiki-Obsidian-4B5E64?style=flat-square">
   <img alt="Speech to text with Parakeet on MLX" src="https://img.shields.io/badge/speech%20to%20text-Parakeet%20on%20MLX-4B5E64?style=flat-square">
@@ -267,6 +269,10 @@ docs/        architecture, mining guide, decisions
 - `data/transcripts/`, `data/text/` and `data/catalog/` are written by `kb` and never edited by hand.
 
 </details>
+
+## License
+
+The code is under the [MIT License](LICENSE). The original writing (lessons, vault notes, field guides and docs) is under [CC BY 4.0](LICENSE-content). Quotations from podcasts and papers, publisher metadata and vendored libraries stay with their owners. [`NOTICE`](NOTICE) lists which paths fall where.
 
 <p align="right"><sub><a href="#top">Back to top</a></sub></p>
 

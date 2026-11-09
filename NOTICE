@@ -1,0 +1,31 @@
+USA Energy Market
+Copyright (c) 2026 Egecan Aktan
+
+This repository is under two licenses, and part of it is under neither.
+
+1. Software: MIT License (LICENSE)
+   src/, scripts/, tests/, dashboard/app/, dashboard/labs/, dashboard/tests/, schemas/,
+   .github/, Makefile, pyproject.toml and other build and configuration files.
+
+2. Original written content: CC BY 4.0 (LICENSE-content)
+   vault/ (concept, market, actor, insight, playbook and field-guide notes), dashboard/content/
+   (lessons, tracks, market profiles, atlas), docs/, data/research_notes/, data/reports/,
+   registry/ curation (selection, tiers, focus, taxonomy), README.md, AGENTS.md and images in
+   docs/assets/.
+
+3. Third-party material: NOT covered by either license
+   - Quotations from podcasts, papers, reports and other sources, wherever they appear
+     (notably data/mined/ and quoted passages in vault/ and dashboard/content/). They belong to
+     their speakers and publishers and are reproduced as short excerpts with citations for
+     commentary and teaching.
+   - Episode titles, show notes and publisher metadata in data/catalog/ and data/manifests/, and
+     bibliographic records drawn from publishers and DOI registries.
+   - Vendored assets in dashboard/vendor/, which keep their own licences (KaTeX and fflate: MIT;
+     Barlow, Barlow Semi Condensed and Source Serif 4: SIL Open Font License 1.1). See
+     dashboard/vendor/README.md.
+   - Market data fetched at run time through usgrid or gridstatus stays under each data
+     provider's terms and is not redistributed here.
+
+Full podcast transcripts and extracted paper text are not part of the public repository.
+
+Nothing in this repository is investment, trading or legal advice.
