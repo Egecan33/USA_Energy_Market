@@ -1,0 +1,36 @@
+name: Publish public copy
+
+# Every push to main in the private repo republishes the filtered public copy, so one push from
+# GitHub Desktop updates both. scripts/publish-public.sh strips transcripts and paper text from the
+# whole history first. Needs the PUBLIC_PUSH_TOKEN secret: a fine-grained token with Contents
+# read/write on Egecan33/USA_Energy_Market only.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-public
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # The public copy carries this file too; it must never run there.
+    if: github.repository == 'Tideseed/USA_Energy_Market'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v10.3.3
+      - name: Publish
+        env:
+          PUBLIC_URL: https://x-access-token:${{ secrets.PUBLIC_PUSH_TOKEN }}@github.com/Egecan33/USA_Energy_Market.git
+        run: |
+          git config --global user.name "Egecan33"
+          git config --global user.email "88326626+Egecan33@users.noreply.github.com"
+          scripts/publish-public.sh

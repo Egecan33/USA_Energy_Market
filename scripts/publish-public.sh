@@ -45,6 +45,6 @@ if [[ -n "$hits" ]]; then
   exit 1
 fi
 
-echo "push: $PUBLIC_URL $BRANCH"
+echo "push: ${PUBLIC_URL##*@} $BRANCH"
 git push $FORCE "$PUBLIC_URL" "HEAD:refs/heads/$BRANCH"
 echo "public: $(git rev-parse --short HEAD) $(git log -1 --format=%s)"
