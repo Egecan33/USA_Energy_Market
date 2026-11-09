@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 .NOTPARALLEL:
-.PHONY: help setup test check feeds select transcripts asr papers render link index stats dashboard readme all
+.PHONY: help setup test check feeds select transcripts asr papers render link index stats dashboard readme public all
 
 help: ## List the targets
 	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  %-12s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -52,5 +52,8 @@ dashboard: ## Build the teaching dashboard into dashboard/dist/index.html
 
 readme: ## Redraw the status board and refresh the numbers in README.md
 	uv run kb readme build
+
+public: ## Publish committed main to the public copy, without transcripts or paper text
+	scripts/publish-public.sh
 
 all: feeds select transcripts asr papers render link index stats dashboard readme ## Run the whole pipeline in order

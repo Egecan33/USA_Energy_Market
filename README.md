@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Tideseed/USA_Energy_Market/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Tideseed/USA_Energy_Market/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/USA_Energy_Market/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/USA_Energy_Market/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-0E5C8A?style=flat-square">
   <img alt="Managed with uv" src="https://img.shields.io/badge/managed%20with-uv-0E5C8A?style=flat-square">
   <img alt="Obsidian vault" src="https://img.shields.io/badge/wiki-Obsidian-4B5E64?style=flat-square">
@@ -20,6 +20,7 @@
   <a href="#the-dashboard">Dashboard</a> &nbsp;|&nbsp;
   <a href="#seven-markets">Markets</a> &nbsp;|&nbsp;
   <a href="#ask-it-something">Ask it</a> &nbsp;|&nbsp;
+  <a href="#where-its-going">Roadmap</a> &nbsp;|&nbsp;
   <a href="#run-it-yourself">Run it</a>
 </p>
 
@@ -184,12 +185,44 @@ Evidence comes back with a citation ready to paste into a note. A podcast citati
 [[Volts 2024-05-22 Title (Transcript)#^t001234|Volts 12:34]]
 ```
 
+## Where it's going
+
+Five lanes, each feeding the next. Sources become evidence, evidence becomes lessons, live market data comes in through `usgrid`, and the products lane turns that data into decisions. The full plan, with a "done when" test for every item, is in [`docs/roadmap.md`](docs/roadmap.md).
+
+```mermaid
+flowchart LR
+  P["Podcasts, papers<br/>and reports"] --> E["Evidence store<br/>(quote-gated)"]
+  E --> L["Lessons and<br/>calculators"]
+  E --> A["Ask-it agent<br/>and MCP server"]
+  M["usgrid market data<br/>(7 ISOs, EIA, PUDL)"] --> L
+  M --> T["Products: storage,<br/>congestion, capacity"]
+  T --> B["Weekly market brief"]
+  E --> B
+```
+
+```mermaid
+timeline
+  title Plan from November 2026
+  Now (Nov-Dec 2026) : PUDL backend for PJM and EQR : Daily data snapshots : Primary-source lesson audits : Weekly podcast sync
+  Q1 2027 : Settlement rule tables : usgrid on PyPI : Battery arbitrage backtester : Dashboard on GitHub Pages
+  Q2 2027 : FTR and congestion analytics : Capacity auction model : Live market panels : Speaker labels
+  H2 2027 : Queue and data-center tracker : Forecast baselines : Prediction scoreboard : Ask-it agent and MCP server
+```
+
+| Lane | Headline |
+|---|---|
+| **Market data library** | `usgrid` becomes a pip-installable, eptr2-style client for all seven ISOs, EIA and FERC EQR, with settlement formulas that reproduce published examples |
+| **Products and analytics** | Battery arbitrage backtesting, DA-RT spread monitoring, FTR congestion analytics, capacity auction modelling, spark spreads, interconnection-queue intelligence |
+| **Lessons and UI** | A hosted dashboard with live data panels, every key claim moving from `draft` to `verified` against primary documents |
+| **Podcast pipeline** | Weekly automated sync, speaker labels, real timestamps, and a scoreboard that grades every mined prediction |
+| **Knowledge and agents** | Cited answers from an agent and an MCP server over the evidence store and live data |
+
 ## Run it yourself
 
 You need [uv](https://docs.astral.sh/uv/) and Python 3.12. Local speech-to-text needs Apple silicon, and poppler handles PDFs.
 
 ```bash
-git clone https://github.com/Tideseed/USA_Energy_Market.git
+git clone https://github.com/Egecan33/USA_Energy_Market.git
 cd USA_Energy_Market
 uv sync --extra asr
 make help

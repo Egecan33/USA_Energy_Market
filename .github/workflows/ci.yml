@@ -25,5 +25,9 @@ jobs:
       - run: uv run --extra usgrid pytest tests/test_usgrid_catalog.py
       - run: node --test dashboard/tests/*.test.mjs
       - run: uv run kb dashboard build
-      - run: uv run kb mined validate --all
-      - run: uv run kb lint run
+      # The quote gate and vault lint read transcripts and paper text. The public copy ships
+      # without that third-party text (scripts/publish-public.sh), so they run only where it exists.
+      - if: hashFiles('data/transcripts/**') != ''
+        run: uv run kb mined validate --all
+      - if: hashFiles('data/transcripts/**') != ''
+        run: uv run kb lint run
