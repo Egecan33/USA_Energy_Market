@@ -1,0 +1,294 @@
+# PJM settlement rules, dated and cited. Read through `usgrid.rules.rule(id, on=date)`.
+#
+# One entry per rule, one version per period in which the rule text or its parameters differ.
+# docs/settlement-rules.md explains how to add one. usgrid.rules checks this file on load.
+#
+# Version fields
+#   effective_from  first operating day the version applies to
+#   effective_to    last operating day, inclusive; null while the version is in force
+#   from_basis      rule-change: the source states that the rule changed on this date
+#                   earliest-source: the rule is older, but this is the oldest text we opened
+#   source          document, revision, revision_date, section, pages (PDF page numbers), url,
+#                   opened (the day the URL was read)
+#   formula         plain notation
+#   units, sign     units of every quantity, and what a positive result means
+#   params          numbers and lists the functions in usgrid.settlement read
+#   status          verified: a published PJM example is reproduced in tests/test_usgrid_rules.py
+#                   unverified: no published example exercises the formula; status_note says why
+#   examples        the published examples. One dated outside the version's period needs
+#                   carried_over, the reason it still applies
+#   notes           limits a user has to know
+
+market: pjm
+
+rules:
+
+  - id: pjm.energy.two-settlement
+    name: Two-settlement energy, day-ahead position plus real-time deviation at one location
+    versions:
+
+      - effective_from: 2000-06-01
+        effective_to: 2018-03-31
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting (redline showing the hourly text)
+          revision: 76
+          revision_date: 2017-06-01
+          section: "3.8"
+          pages: "25-26"
+          url: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf
+          opened: 2026-12-28
+        formula: "S = q_da * p_da + (q_rt - q_da) * p_rt, one hour at a time"
+        units: "q_da, q_rt in MWh per hour; p_da, p_rt in $/MWh; S in $"
+        sign: >-
+          Positive S is paid to an injection (generation, import, INC) and paid by a withdrawal
+          (load, export, DEC). A cleared INC or DEC has q_rt = 0. PJM bills withdrawals minus
+          injections, so an injection's credit prints as a negative charge.
+        params:
+          intervals_per_hour: 1
+        status: verified
+        examples:
+          - document: "PJM Market Monitor, Convergence Bidding Tutorial & Panel Discussion (CAISO)"
+            date: 2006-06-13
+            pages: "12-13, 15-17, 20-21"
+            url: https://www.monitoringanalytics.com/reports/Presentations/2006/20060613-bowring-presentation.pdf
+            reproduces: "INC, DEC, generator with DEC, and load with DEC: day-ahead, balancing and net"
+        notes:
+          - "Start date: Manual 28's revision history records the two-settlement launch as Revision 13, 2000-06-01 (Rev 105, PDF p. 190)."
+          - "p is the full LMP. Section 3.8 states the energy component; sections 8 and 9 repeat the same quantities for congestion and losses."
+
+      - effective_from: 2018-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "1A.1, 3.8, 8.2.1"
+          pages: "15-18, 27-29, 92-95"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: "S = q_da * p_da + sum over the hour's 12 intervals i of (q_rt[i] - q_da) * p_rt[i] / 12"
+        units: "q_da in MWh for the hour, flat-profiled as MW; q_rt[i] in MW; p_da, p_rt[i] in $/MWh; S in $"
+        sign: >-
+          Positive S is paid to an injection (generation, import, INC) and paid by a withdrawal
+          (load, export, DEC). A cleared INC or DEC has q_rt = 0. PJM bills withdrawals minus
+          injections, so an injection's credit prints as a negative charge.
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: "PJM, PJM Proposal: Reserve Market Enhancements (MRC item 07A)"
+            date: 2018-12-20
+            pages: "28-30, 34-35"
+            url: https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/20181220/20181220-item-07a-pjm-reserve-market-proposal.ashx
+            reproduces: "energy lines only: day-ahead $12,000 and $8,000, balancing $1,250 and $13,500"
+        notes:
+          - "Start date: Revisions 78 and 79, both 2018-04-01, moved Manual 28 to five-minute settlement (Rev 105, PDF p. 180)."
+          - "The published example is stated for a whole hour for simplicity, so it checks quantities, prices and sign. No published example with prices that move inside the hour was found."
+          - "Hourly-metered load uses the same MW in all 12 intervals (section 1A.1)."
+          - "Section 3.8 reads the same in Revisions 85, 104 and 105 apart from Market Suspension, added by Revision 99 (2025-05-21): a day-ahead suspension sets day-ahead prices and quantities to zero. The 2026-12-01 regulation change does not touch this rule."
+
+  - id: pjm.uplift.balancing-operating-reserve-credit
+    name: Balancing operating reserve make-whole credit, pool-scheduled generator, one operating segment
+    versions:
+
+      - effective_from: 2015-07-22
+        effective_to: 2018-03-31
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting (redline showing the hourly text)
+          revision: 76
+          revision_date: 2017-06-01
+          section: "5.2.1"
+          pages: "37-42"
+          url: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, cost - value).
+          cost = start-up + sum over hours of offer(m) + no-load, with m = rt if rt <= 1.10 * desired, else desired.
+          value = sum of da * p_da + sum of (b - da) * p_rt + day-ahead operating reserve credit
+          + reserve revenue above cost + reactive services revenue,
+          with b = max(rt, min(da, max(desired, committed-offer desired))),
+          or b = rt when PJM directed the reduction below da.
+        units: "rt, desired, da in MWh per hour; prices in $/MWh; offer(m) and no-load in $/h; the rest in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 1
+          offer_mw_ratio: 1.10
+          reserve_products: [synchronized, non-synchronized, day-ahead-scheduling]
+          revenue_neutrality_offset: false
+        status: verified
+        examples:
+          - document: "PJM, Operating Reserves Education (GOFSTF item 03)"
+            date: 2015-07-22
+            pages: "7-9"
+            url: https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/gofstf/20150722/20150722-item-03-operating-reserves-education-presentation.ashx
+            reproduces: "three units with two segments each: credits of $7,500, $36,000 and $7,500, and $0 for the other segments"
+        notes:
+          - "The rule is older than this start date. The 2015 deck is the oldest statement of it we opened (formula on PDF p. 5)."
+          - "The examples have no start-up cost, no reserve or reactive revenue and no output away from the desired MW, so those terms are not checked."
+          - "Intraday offers began on 2017-11-01 (Revision 77). From then the offer is the lesser of the Committed and Final Offer. Before then there is one offer, and committed-offer desired MW does not apply."
+
+      - effective_from: 2018-04-01
+        effective_to: 2022-09-30
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 80
+          revision_date: 2018-06-01
+          section: "5.2.1"
+          pages: "35-40"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m28/m28v80-operating-agreement-accounting-06-01-2018.ashx
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, cost - value).
+          cost = start-up + sum over intervals of (offer(m) + no-load) / 12, with m = rt if rt <= 1.10 * desired, else desired.
+          value = sum of da * p_da / 12 + sum of (b - da) * p_rt / 12 + day-ahead operating reserve credit
+          + reserve revenue above cost + reactive services revenue,
+          with b = max(rt, min(da, max(desired, committed-offer desired))),
+          or b = rt when PJM directed the reduction below da.
+        units: "rt, desired, da in MW; prices in $/MWh; offer(m) and no-load in $/h; the rest in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+          offer_mw_ratio: 1.10
+          reserve_products: [synchronized, non-synchronized, day-ahead-scheduling]
+          revenue_neutrality_offset: false
+        status: verified
+        examples:
+          - document: "PJM, Operating Reserve Make Whole Credit Education (MIC item 11A)"
+            date: 2022-04-13
+            pages: "23-35"
+            url: https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2022/20220413/item-11a---operating-reserve-make-whole-credits-education.ashx
+            reproduces: "six cases, at, above and below the desired MW, with and without a day-ahead schedule: cost, value and credit"
+        notes:
+          - "Start-up, no-load, reserve and reactive terms are zero in every published case, so they are not checked."
+          - "Through 2022-10-31 a combustion turbine's desired MW is its actual output (Rev 85, section 5.2.1). Revision 89, 2022-11-01, removed that."
+
+      - effective_from: 2022-10-01
+        effective_to: 2026-11-30
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 90
+          revision_date: 2023-01-25
+          section: "5.2.1"
+          pages: "39-44"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m28/m28v90-operating-agreement-accounting-01-25-2023.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, cost - value).
+          cost = start-up + sum over intervals of (offer(m) + no-load) / 12, with m = rt if rt <= 1.10 * desired, else desired.
+          value = sum of da * p_da / 12 + sum of (b - da) * p_rt / 12 + day-ahead operating reserve credit
+          + reserve revenue above cost - market revenue neutrality offset + reactive make-whole credit,
+          with b = max(rt, min(da, max(desired, committed-offer desired))),
+          or b = rt when PJM directed the reduction below da.
+        units: "rt, desired, da in MW; prices in $/MWh; offer(m) and no-load in $/h; the rest in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+          offer_mw_ratio: 1.10
+          reserve_products: [synchronized, non-synchronized, secondary]
+          revenue_neutrality_offset: true
+        status: verified
+        examples:
+          - document: "PJM, Balancing Operating Reserve (BOR) Eligibility (special MIC item 04)"
+            date: 2023-10-16
+            pages: "10"
+            url: https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2023/20231016-special/item-04---balancing-operating-reserve-eligibility-education.pdf
+            reproduces: "unit extended two hours past its day-ahead schedule: $0 for segment 1, $7,500 for segment 2"
+        notes:
+          - "Reserve Price Formation (ER19-1486) replaced day-ahead scheduling reserve with secondary reserve and added the offset on 2022-10-01 (Revision 88). Revision 90 corrected the offset's sign from plus to minus, which is the form used here."
+          - "In October 2022 a combustion turbine's desired MW was still its actual output; Revision 89 removed that on 2022-11-01."
+          - "Start-up, no-load, reserve, offset and reactive terms are zero in the published case, so they are not checked."
+
+      - effective_from: 2026-12-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.2.1"
+          pages: "47-53"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, cost - value).
+          cost = start-up + sum over intervals of (offer(m) + no-load) / 12, with m = rt if rt <= 1.10 * desired, else desired.
+          value = sum of da * p_da / 12 + sum of (b - da) * p_rt / 12 + day-ahead operating reserve credit
+          + reserve revenue above cost - market revenue neutrality offset + reactive make-whole credit,
+          with b = max(rt, min(da, max(desired, committed-offer desired))),
+          or b = rt when PJM directed the reduction below da.
+        units: "rt, desired, da in MW; prices in $/MWh; offer(m) and no-load in $/h; the rest in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+          offer_mw_ratio: 1.10
+          reserve_products: [synchronized, non-synchronized, secondary]
+          revenue_neutrality_offset: true
+        status: verified
+        examples:
+          - document: "PJM, Balancing Operating Reserve (BOR) Eligibility (special MIC item 04)"
+            date: 2023-10-16
+            pages: "10"
+            url: https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2023/20231016-special/item-04---balancing-operating-reserve-eligibility-education.pdf
+            reproduces: "unit extended two hours past its day-ahead schedule: $0 for segment 1, $7,500 for segment 2"
+            carried_over: "The credit formula in section 5.2.1 is the same in the Revision 105 redline's old and new text. No example dated after 2026-12-01 was found."
+        notes:
+          - "Revision 105 rewrote which flexible resources qualify and where their lost opportunity cost is settled (ER26-3759-000). The formula and parameters did not change."
+          - "Start-up, no-load, reserve, offset and reactive terms are zero in the published case, so they are not checked."
+
+  - id: pjm.uplift.day-ahead-operating-reserve-credit
+    name: Day-ahead operating reserve make-whole credit, pool-scheduled generator, one operating day
+    versions:
+
+      - effective_from: 2015-07-22
+        effective_to: 2021-08-31
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 80
+          revision_date: 2018-06-01
+          section: "5.2.1"
+          pages: "35-40"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m28/m28v80-operating-agreement-accounting-06-01-2018.ashx
+          opened: 2026-12-28
+        formula: "credit = max(0, day-ahead offer cost incl. start-up and no-load - sum of da * p_da), over the day"
+        units: "$ for the operating day; da in MWh; p_da in $/MWh"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          offset: false
+        status: unverified
+        status_note: "Published examples (PJM, 2015-07-22, PDF pp. 7-8) only show units with day-ahead revenue above their offer, so they check the $0 floor and never a positive credit."
+        examples: []
+        notes:
+          - "The rule is older than this start date. The 2015 deck is the oldest statement of it we opened (PDF p. 4): https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/gofstf/20150722/20150722-item-03-operating-reserves-education-presentation.ashx"
+
+      - effective_from: 2021-09-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.2.1"
+          pages: "47-49"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          target_da = day-ahead offer cost incl. start-up and no-load - sum of da * p_da, over the day.
+          offset = max(target_da - target_bal, 0).
+          credit = max(0, max(0, target_da) - offset).
+        units: "$ for the operating day; da in MWh; p_da in $/MWh"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          offset: true
+        status: unverified
+        status_note: "The published example (PJM, 2023-10-16, PDF p. 10) gives a $0 credit. None was found with a positive credit or a non-zero offset."
+        examples: []
+        notes:
+          - "The offset came in with fast-start pricing (Revision 85, 2021-09-01) to stop commitment costs being paid twice."
+          - "The outer floor at zero is our reading. The manual does not state it."
+          - "target_bal is an input. Its real-time revenue term is worded differently in Revisions 85 and 105 (Revision 93, 2023-09-21, corrected it), so compute it from the revision in force."
