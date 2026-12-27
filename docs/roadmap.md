@@ -20,17 +20,17 @@ market data, and the tools in the products lane turn that data into decisions pe
 
 | Lane | Item | Done when |
 |---|---|---|
-| 1 | PUDL backend for EIA-930 and FERC EQR, so PJM data comes without a member key | PJM hourly load and EQR prices load and match a published day |
-| 1 | EIA API key wiring and a daily snapshot of datasets that lose old versions | A snapshot ledger under `data/cache/usgrid/` with dated vintages |
+| 1 | PUDL backend for EIA-930 and FERC EQR, so PJM data comes without a member key (done 2026-12-28) | PJM hourly load and EQR prices load and match a published day |
+| 1 | EIA API key wiring and a daily snapshot of datasets that lose old versions (built 2026-12-28; the schedule is not switched on) | A snapshot ledger under `data/cache/usgrid/` with dated vintages |
 | 3 | Primary-source audits of the lessons marked "needs a primary-source check" (#3) | Lessons move from `draft` to `verified` one by one |
-| 4 | Mine the next batches from `kb mined todo` (about 1,243 episodes and 393 documents) | `kb mined validate --all` passes |
+| 4 | Mine the next batches from `kb mined todo` (about 1,238 episodes and 393 documents) | `kb mined validate --all` passes |
 | 4 | Weekly feed sync and ASR as a scheduled job | New episodes reach the vault without a manual run |
 
 ## Q1 2027: settlement and the first products
 
 | Lane | Item | Done when |
 |---|---|---|
-| 1 | Settlement rule tables in `src/usgrid/settlement.py`: PJM two-settlement, then uplift | Each rule reproduces a published PJM example as a test |
+| 1 | Settlement rule tables in `src/usgrid/rules/`: PJM two-settlement and the balancing uplift credit are in (2026-12-28); uplift charges and other markets are next | Each rule reproduces a published PJM example as a test |
 | 1 | Publish `usgrid` to PyPI with docs and the learning tour | `pip install usgrid` runs `usgrid tour` |
 | 2 | Battery arbitrage backtester: day-ahead and real-time energy plus ancillary services, by node | A dispatch optimizer replays a historical year and matches a hand-checked day |
 | 2 | Day-ahead to real-time spread monitor across ISOs | Spread distributions by node and hour, refreshed daily |

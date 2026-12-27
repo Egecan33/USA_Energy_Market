@@ -146,7 +146,27 @@ that status promises.
 
 ## Progress
 
-Last updated 2026-11-04. ASR is complete for the current selection: `kb asr status` reports
+Last updated 2026-12-28.
+
+2026-12-28 batch, each part tested:
+- #33 phase 4: `usgrid.pudl` reads EIA-930, EIA-860M, EIA-923 and FERC EQR without a key (10 new
+  catalog keys, EIA release pinned). PJM load and Western Hub day-ahead prices match EIA's
+  published files for 2025-02-12 hour by hour. CEMS and FERC 714 are open.
+- #33 phase 3: `usgrid.rules` holds dated, cited PJM rules. Two-settlement energy and the balancing
+  operating reserve credit (energy terms) reproduce published PJM examples; the day-ahead credit is
+  unverified. Uplift charges, lost opportunity cost and other markets are open.
+- #33 phase 2: `usgrid snapshot run/list/compare` stores dated vintages of feeds that lose versions;
+  the first live run stored 13. `EIA_API_KEY` is read from the environment or `.env`. Turning on the
+  schedule (docs/usgrid-snapshots.md) is the owner's step; a week of MISO pairs needs about two weeks.
+- #3: `regulasyon-pjm` and `miso-pra` are verified against primary documents; `performans-cezalari`
+  is audited but stays a draft, because PJM's tariff and Manual 18 disagree on which Net CONE sets
+  the penalty (data/research_notes/audits/lessons-2026-12-28.md).
+- #7: five more episodes mined (219 extractions). #8: Day-Ahead Market and Spark Spread are full
+  draft notes; ERCOT and CAISO gate times are unverified.
+- `kb` runs on Windows: file locks in `kb.locks`, Unix line endings everywhere. Tests that need
+  Unix (symlinks, SIGKILL, geteuid) still fail there; Linux CI is the reference.
+
+Earlier: 2026-11-04. ASR is complete for the current selection: `kb asr status` reports
 1,012 done, 0 pending, 0 failed. A bounded retry plus one ordinary `kb asr run` recovered all
 transient download failures with size/time limits intact; recorrect was not run. No ASR process
 or lock remains. Weekly model usage was last observed at 80% on 2026-11-02 and could not be
@@ -211,16 +231,16 @@ live transcript or manifest files.
 | Selection | 1,012 episodes / 599.9 hours across 82 shows; video editions with audio twins excluded | Watch for new duplicate-edition patterns |
 | Transcripts | Complete: 1,012 done / 0 pending / 0 failed | Stop mining before any recorrect; rerun ASR after the next selection change |
 | Papers | 1,090 resolved, 649 OA, 395 downloaded, 395 extracted (2 by OCR); 559 without open full text | Re-check open access for the 559 periodically (#11) |
-| Mining | 212 episodes and two documents; all 214 pass the quote/schema gate. Queue: about 1,243 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
+| Mining | 217 episodes and two documents; all 219 pass the quote/schema gate. Queue: about 1,238 episodes, 393 documents | Next in `kb mined todo` order, after a budget check (#7) |
 | Document provenance | joskow2007reliability uses May 2004 WP10472; joskow2005merchant uses February 2003 WP9534. Merchant bibliography fixed through curated metadata in #31 | Keep physical-text versions distinct from final publication years; broader audits stay open |
 | Evidence refresh | Capacity and SFT lessons refreshed from validated papers; source/model limits retained | Refresh affected lessons from nonredundant evidence, both languages when present |
 | EPTR report | Complete in data/reports/EPTR benzeri ABD veri sistemleri.md; 205 replayable checks passed | English derivative done 2026-11-04 (#9): vault/70 Field Guides/US Market Data Systems Field Guide.md, draft; retain source gaps |
-| Dashboard | 71 Turkish and 71 English draft lessons, 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3), primary audits (#3) |
+| Dashboard | 71 Turkish and 71 English lessons (2 verified, 69 draft), 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3) |
 | Field guides | 21 written (US Market Data Systems added 2026-11-04); primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,838 notes; lint zero errors / 2,938 warnings; six seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
-| US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 48-key catalog over gridstatus 0.37, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
+| US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 58-key catalog over gridstatus 0.37 and PUDL, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
 | Public copy | 2026-11-10: https://github.com/Egecan33/USA_Energy_Market, public, history filtered to drop `data/transcripts/`, `data/text/` and vault transcript notes; CI skips the quote gate and lint there. Plan in `docs/roadmap.md` | Auto: `.github/workflows/publish-public.yml` republishes on every push to main (needs secret PUBLIC_DEPLOY_KEY, a write deploy key on the public repo); manual: `make public`. Never push this repo there directly |
-| Tracking | Open #2, #3, #7, #8, #33 and #34; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
+| Tracking | Open #3, #7, #8, #33 and #35-#37; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 
 Known evidence limits and remaining defects:
 
