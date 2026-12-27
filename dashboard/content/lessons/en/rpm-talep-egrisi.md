@@ -5,7 +5,7 @@ title: "The RPM demand curve: requirements, Net CONE and VRR"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: [vrr-egrisi]
 source_metadata_lang: tr
 sources:
@@ -33,6 +33,12 @@ sources:
   - title: "PJM 2028/29 BRA Planning Parameters çalışma kitabı"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Sayfa Planning Parameters"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Executive Summary (s. 6), tavan ve taban (s. 8), Tablo 2 (s. 9)"
+  - title: "PJM 2029/2030 BRA results çalışma kitabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results: RTO Reliability Requirement"
   - title: "PJM 2028/29 BRA Report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Table 2, sonuç özeti, collar'sız simülasyon"
@@ -83,7 +89,7 @@ quiz:
     why: "In EMAAC, P2 = 379.92, above the 337.83 cap. The kink sits above the cap and disappears. The curve drops from the cap straight onto the second line and reaches the floor at 31,923.8 MW. That is why PJM's (b) label here marks the floor and its (c) label marks Q3, and (d) is blank. Taking this row for the kink gives you the wrong price."
 ---
 
-**RPM** (Reliability Pricing Model) is PJM's capacity market. Its demand side is written by the tariff, not by buyers. PJM turns a reliability target into MW and the cost of a new plant into a price, then combines the two in a single curve, the **VRR curve** (Variable Resource Requirement Curve). The capacity price is where supply crosses that curve. The last two base auctions cleared at the curve's temporary cap and fell short of the target. The 2028/29 **BRA** (Base Residual Auction) cleared at \$325.00/MW-day UCAP, worth about \$16.4 billion. UCAP here means accredited MW. Total commitments came in 6,831.3 MW UCAP below the target. The 2029/30 BRA window runs from 2026-12-09 to 2026-12-15, with results due on 2026-12-22.
+**RPM** (Reliability Pricing Model) is PJM's capacity market. Its demand side is written by the tariff, not by buyers. PJM turns a reliability target into MW and the cost of a new plant into a price, then combines the two in a single curve, the **VRR curve** (Variable Resource Requirement Curve). The capacity price is where supply crosses that curve. The last three base auctions cleared at the curve's temporary cap and fell short of the target. The latest **BRA** (Base Residual Auction), for 2029/30, cleared at \$337.83/MW-day UCAP, worth about \$16.2 billion; PJM posted it on 2026-12-22. UCAP here means accredited MW. Total commitments came in 16,313.3 MW UCAP below the target. In the 2028/29 BRA the price was \$325.00, the value about \$16.4 billion and the gap 6,831.3 MW.
 
 ## How it works
 
@@ -95,7 +101,7 @@ The chain has seven links. Each link produces the input to the next.
 4. **Local requirement.** An **LDA** (Locational Deliverability Area) is a sub-region that transmission limits may cut off. **CETO** (Capacity Emergency Transfer Objective) is the MW the LDA needs to import. **CETL** (Capacity Emergency Transfer Limit) is the MW it can import. An LDA gets its own curve if CETL < 1.15 × CETO, or if it received a Locational Price Adder in one of the last three BRAs. MAAC, EMAAC and SWMAAC always get their own curve.
 5. **Cost anchor.** The **Reference Resource** is a dual-fuel **CT** (combustion turbine) with a single GE 7HA turbine. **CONE** (Cost of New Entry) is that plant's levelized annual revenue requirement. The **Net E&AS Revenue Offset** (Energy and Ancillary Services) is a simulation of the net revenue the plant would earn from energy and ancillary services. **Net CONE** is the difference between the two: the money that has to come from capacity.
 6. **The curve.** The tariff defines three points. Price stays high until just below the requirement. The decline starts just short of it and reaches zero above it along two sloped lines. The OATT's definitions section (Part I, §1) defines the curve as "a series of maximum prices that can be cleared in a Base Residual Auction": the highest price that can be paid for each quantity. Attachment DD §5.10(a) states plainly that the cleared quantity may exceed the requirement.
-7. **The collar.** From 2026/27 through 2029/30 the tariff cuts the curve with a flat cap and floor. Both are fixed in ICAP terms: \$256.75 and \$138.25/MW-day. The UCAP price comes from dividing by the reference resource's rating. From 2030/31 on, the tariff has no collar. That year's BRA window opens on 2027-05-12. As of 2026-11-01, it is not known whether the collar will be extended.
+7. **The collar.** From 2026/27 through 2029/30 the tariff cuts the curve with a flat cap and floor. Both are fixed in ICAP terms: \$256.75 and \$138.25/MW-day. The UCAP price comes from dividing by the reference resource's rating. From 2030/31 on, the tariff has no collar. That year's BRA window opens on 2027-05-12. PJM's report of 2026-12-22 calls 2029/30 the final year for the cap and floor under the existing rules (p.8).
 
 Supply, offer caps and clearing are the subject of the next lesson, "RPM auctions: offer caps, clearing and the load bill". Here we only build the curve.
 
@@ -217,7 +223,7 @@ Each market answers the same question differently. PJM's curve is an administere
 ## Example
 
 ::: ornek
-**Real data, 2029/30 RTO.** The inputs come from PJM's workbook, the revision dated 2026-10-27 (read 2026-11-04). This auction has not run yet, so the quantities in step 7 are illustrative. The calculation was run in Python.
+**Real data, 2029/30 RTO.** The inputs come from PJM's workbook, the revision dated 2026-10-27 (read 2026-11-04). The quantities in step 7 are illustrative. The auction's real result, posted 2026-12-22, is at the end of step 10. The calculation was run in Python.
 
 **Step 1, IRM.** $ICAP_{portfolio}$ is 203,004 MW and $L^{solved}$ is 166,521 MW.
 (203,004 / 166,521 − 1) − 0.015 = 0.219089 − 0.015 = 0.204089. Published: 20.4%.
@@ -272,6 +278,8 @@ The 149,800 row: 594.478 − 297.239 × 3,498.3 / 3,694.5 = 594.478 − 281.454 
 **Step 10, check against a real result: 2028/29.** This time the result is real. $R_{ref}$ is 0.79, CONE 776.14 and E&AS 450.448 \$/MW-day UCAP, and the FRR-adjusted requirement 145,149.1 MW.
 $P_1$ = 1.15 × 776.14 − 0.75 × 450.448 = **\$554.72**, $Q_1$ = 143,697.6 MW, $Q_a$ = 146,703.1 MW, published 146,703.0. The cleared quantity of 138,317.8 MW is 5,379.8 MW to the left of $Q_1$. Where supply runs out, it is extended vertically up to the curve, and the price hits the cap: **\$325.00**. 138,317.8 × 325 × 365 = \$16.41 billion; the report says \$16.4 billion. PJM's simulation without the collar found \$554.72, which is exactly $P_1$.
 
+**The same check for 2029/30.** The auction cleared 131,466.2 MW against the 147,779.5 MW requirement, 14,835.5 MW to the left of $Q_1$. The raw curve there is at $P_1$ = \$594.48, and the cap holds the price at **\$337.83**. 131,466.2 × 337.83 × 365 = \$16.21 billion; the report says \$16.2 billion. PJM had posted no simulation without the collar by 2026-12-28.
+
 **Step 11, a curve with no kink: 2029/30 EMAAC.** RR is 30,741.7 MW, CONE 809.80 and E&AS 228.564 \$/MW-day UCAP. $P_1$ = \$759.85, $P_2$ = \$379.92. The cap of 337.83 is below $P_2$, so the curve drops from the cap onto the second line. $Q_a$ = 31,356.1 MW, the floor crossing is at 31,923.8 MW, and $Q_3$ = 32,586.2 MW. All three are the published (a), (b) and (c) rows. Six of the 18 curves look like this: EMAAC, PS, PS NORTH, COMED, PL, JCPL.
 
 The same code reproduced all 35 published curves for 2028/29 and 2029/30. The largest error is \$0.0072/MW-day and 0.1 MW.
@@ -311,11 +319,11 @@ Pull the reference rating down from 0.76 and watch how the curve changes as the 
 | Curve | `Planning Parameters` | `Point (a) UCAP Price, $/MW-Day` to `Point (d)`, `Point (a) UCAP Level, MW` to `Point (d)` |
 | CONE and Net CONE | `Net CONE` | `Gross CONE, $/MW-Day, UCAP Price`, `Forward Net E&AS Revenue Offset, $/MW-Year, ICAP`, `Net CONE, $/MW-Day, ICAP Price`, `Net CONE, $/MW-Day, UCAP Price` |
 
-**Results:** each BRA's results report, for example `2028-2029-bra-results-report.pdf`, Table 2. The 2029/30 results are expected on 2026-12-22.
+**Results:** each BRA's results report, for example `2029-2030-bra-results-report.pdf`, Table 2, posted 2026-12-22.
 
 **Parsing trap.** Posted (b) is not always the kink. In 2029/30, in six LDAs, (b) is the floor crossing, (c) is $Q_3$ and (d) is blank. The same labels appear again further down, in the PRD block. A parser that reads by label writes blanks over the values. Build a curve model, not a row reader.
 
 **Local bottleneck.** In 2029/30 the CETL/CETO ratio is 0.718 for ComEd (500 / 696) and 0.707 for DOM (5,717 / 8,087). PJM WEST is modeled for the first time, at 1.050. The LDA requirement identity in ComEd: 22,663 = 21,967 + 696.
 
-**Watch this.** A footnote in the workbook says the curve points depend on FERC accepting IRAS (Interim Resource Adequacy Service) in ER26-3515, and that updated curves will be posted 30 days before the BRA, around 2026-11-09. On 2026-10-09 FERC rejected IRAS and the removal of New Large Load from the VRR curve (197 FERC ¶ 61,019). The footnote is still there in the 2026-10-27 revision, read on 2026-11-04. Download the final file again before the BRA.
+**Watch this.** A footnote in the workbook says the curve points depend on FERC accepting IRAS (Interim Resource Adequacy Service) in ER26-3515, and that updated curves will be posted 30 days before the BRA, around 2026-11-09. On 2026-10-09 FERC rejected IRAS and the removal of New Large Load from the VRR curve (197 FERC ¶ 61,019). The footnote is still there in the 2026-10-27 revision, which was still the posted file on 2026-12-28. No new curve came: the results workbook uses the same 147,779.5 MW requirement.
 :::

@@ -34,6 +34,9 @@ sources:
   - title: "PJM, 2028/2029 Base Residual Auction Results Report (2026-07-14)"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Marjinal ELCC'nin 2025/26'dan beri kullanımı"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Tablo 1 (s. 7), tavan ve taban (s. 8), Tablo 2 (s. 9)"
   - title: "PJM Manual 18: The Capacity Market, Rev. 63"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
     section: "5.7.2"
@@ -433,7 +436,7 @@ Aynı model tam PJM ölçeğinde de çalıştırıldı ve PJM'i tekrarlamadı. �
 
 ### Kurulu MW'tan gelire
 
-Ünite ve performans düzeltmesi örnektir. Sınıf puanı ve fiyat tavanı gerçektir. \$337.83/MW-day UCAP, 2029/30 BRA'nın (Base Residual Auction, ana müzayede) tavanıdır, takas fiyatı değildir. Müzayede penceresi 2026-12-09 ile 2026-12-15, sonuç tarihi 2026-12-22'dir. Tavan ve taban geçicidir: OATT Att. DD §5.10(a)(i) metnine göre (2026-04-29) 2030/31'den itibaren collar yoktur.
+Ünite ve performans düzeltmesi örnektir. Sınıf puanı ve fiyat gerçektir. \$337.83/MW-day UCAP, 2029/30 BRA'nın (Base Residual Auction, ana müzayede) 2026-12-22'de yayımlanan takas fiyatıdır. Aynı zamanda o müzayedenin tavanıdır. Müzayede 1-in-10 hedefine ulaşmadı: toplam yedek marjı %8.0 çıktı, bu çalışmanın istediği %20.4'tür. Tavan ve taban geçicidir: OATT Att. DD §5.10(a)(i) metnine göre (2026-04-29) 2030/31'den itibaren collar yoktur.
 
 ::: ornek
 **Adım 1: performans düzeltmesi.** 600 MW ICAP'lik bir Gas CC'nin riskli saatlerdeki kullanılabilirliği sınıfından biraz iyi olsun.
@@ -465,7 +468,7 @@ $$PA_r=\frac{0.8240}{0.8080}=1.0198\approx1.02$$
 | Onshore wind | %37 | 125.00 | \$4,562,394 |
 | Tracking solar | %7 | 23.65 | \$863,156 |
 
-Tablo performans düzeltmesini 1 alır ve tavan fiyatını kullanır.
+Tablo performans düzeltmesini 1 alır ve 2029/30 takas fiyatını kullanır.
 :::
 
 Puan fiyatı da değiştirir. PJM'in tavanı ICAP cinsinden \$256.75/MW-day'dir. Referans kaynağın AUCAP faktörü %79'dan %76'ya inince UCAP tavanı 256.75 / 0.79 = \$325.00'den 256.75 / 0.76 = \$337.83'e çıktı. ICAP tavanı değişmedi. Portföy tarafında 203,004 MW ICAP, 155,663 MW AUCAP'e iner, havuz faktörü 0.7668'dir. Forecast Pool Requirement (FPR) = 1.204 × 0.7668 = 0.9232. Bu sayıların gereksinime nasıl girdiği RPM talep eğrisi dersindedir.

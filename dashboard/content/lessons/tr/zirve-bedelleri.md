@@ -52,6 +52,12 @@ sources:
   - title: "PJM 2028/2029 Base Residual Auction Results Report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Fiyat, FPR, tavan; Table 2 fiyat geçmişi"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Tablo 1 (s. 7), Tablo 2 (s. 9), CTR (s. 11)"
+  - title: "PJM 2029/2030 BRA results çalışma kitabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results: FPR, Base Zonal RPM Scaling Factor; Pricing Points"
   - title: "PJM 2029/2030 Planning Period Parameters for Base Residual Auction, 2026-09-03"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
     section: "Tavan ve FPR"
@@ -84,7 +90,7 @@ quiz:
     why: "Tek saatte 1 MW, beş saatin ortalamasını 0.2 MW düşürür. Beş saatte 1 MW'ın değeri 1 × 1.03 × 0.97 × 0.9224 × 0.9401 × 325 × 365 = $102,773, tek saatinki bunun beşte biri, $20,555'tir. Ölçü bir ortalamadır, eşik değildir, bu yüzden kısmi kesinti kısmi sonuç verir."
 ---
 
-ABD'de iletim ve kapasite maliyetinin çoğu MWh ile değil, müşterinin sistem zirvesindeki yüküyle paylaşılır. Bir yılda sayılan aralıklar çok azdır: ERCOT'ta dört adet 15 dakika, PJM kapasitesinde beş saat. Bu yüzden ERCOT'ta dört aralıkta çekilmeyen 1 MW, AEP Texas iletim tarifesiyle yılda \$71,472 eder. PJM'de COMED bölgesinde 1 MW'lık kapasite bileti, 2028/29 BRA fiyatıyla yılda \$102,865 eder. Büyük yükün bedeli, enerji fiyatından değil bu birkaç aralıktaki davranışından çıkar. Teksas bu sinyali şimdi yeniden yazıyor: 4CP yerine 12CP önerildi. Nihai karar 2026-11-01 itibarıyla doğrulanamadı.
+ABD'de iletim ve kapasite maliyetinin çoğu MWh ile değil, müşterinin sistem zirvesindeki yüküyle paylaşılır. Bir yılda sayılan aralıklar çok azdır: ERCOT'ta dört adet 15 dakika, PJM kapasitesinde beş saat. Bu yüzden ERCOT'ta dört aralıkta çekilmeyen 1 MW, AEP Texas iletim tarifesiyle yılda \$71,472 eder. PJM'de COMED bölgesinde 1 MW'lık kapasite bileti, 2028/29 BRA fiyatıyla yılda \$102,865, 2029/30 fiyatıyla \$97,377 eder. Büyük yükün bedeli, enerji fiyatından değil bu birkaç aralıktaki davranışından çıkar. Teksas bu sinyali şimdi yeniden yazıyor: 4CP yerine 12CP önerildi. Nihai karar 2026-11-01 itibarıyla doğrulanamadı.
 
 ## Nasıl çalışır
 
@@ -192,7 +198,9 @@ $$\text{Net maliyet}=FZCP_z-\frac{FinalZonalEconomicValueOfCTRs_{LSEs}}{FinalZon
 
 İlk satır tipik bir biçimdir, kural değildir. PJM yalnızca EDC'ye özgü yöntemlerin "typically employ the customer's shares of RTO actual peaks" olduğunu söyler. Her dağıtım şirketi kendi tarifesini uygular.
 
-Fiyatlar **Base Residual Auction** (BRA, ana yıllık kapasite ihalesi) içindir. 2024/25 \$28.92; 2026/27 \$329.17; 2027/28 \$333.44; 2028/29 \$325.00/MW-gün UCAP. Son üçü tavandaydı. 2028/29 ve 2029/30 için tavan, \$256.75/MW-gün ICAP bölü referans kaynağın ELCC sınıf değeridir (Attachment DD §5.10(a)(i), ER26-1556). 2028/29'da 256.75 / 0.79 = \$325.00, 2029/30'da 256.75 / 0.76 = \$337.83 eder. 2029/30 BRA penceresi 2026-12-15'te kapanıyor, sonuç 2026-12-22'de bekleniyor. 2028/29'da hiçbir alt bölge ayrışmadı, bu yüzden **capacity transfer rights** (CTR, lokasyon rantını geri veren hak) değersiz kaldı.
+Fiyatlar **Base Residual Auction** (BRA, ana yıllık kapasite ihalesi) içindir. 2024/25 \$28.92; 2026/27 \$329.17; 2027/28 \$333.44; 2028/29 \$325.00; 2029/30 \$337.83/MW-gün UCAP. Son dördü tavandaydı. 2028/29 ve 2029/30 için tavan, \$256.75/MW-gün ICAP bölü referans kaynağın ELCC sınıf değeridir (Attachment DD §5.10(a)(i), ER26-1556). 2028/29'da 256.75 / 0.79 = \$325.00, 2029/30'da 256.75 / 0.76 = \$337.83 eder. PJM 2029/30 sonucunu 2026-12-22'de yayımladı. İki yılda da hiçbir alt bölge ayrışmadı, bu yüzden **capacity transfer rights** (CTR, lokasyon rantını geri veren hak) değersiz kaldı.
+
+Yükselen BRA fiyatı bileti pahalılaştırmadı. COMED'de 2029/30 ölçek katsayısı 0.8554, FPR 0.9232'dir. 1 MW bilet yılda 0.8554 × 0.9232 × 337.83 × 365 = \$97,377 tutar, 2028/29'dan %5.3 az. Yüke yalnız temizlenen MW fatura edilir ve daha yüksek bir zirveye karşı daha az MW temizlendi.
 
 ### Piyasalar arasındaki fark
 
@@ -201,7 +209,7 @@ Fiyatlar **Base Residual Auction** (BRA, ana yıllık kapasite ihalesi) içindir
 | ERCOT iletim | Dört yaz zirvesinin ortalaması | 15 dk | Aylık, sabit bölge farkı yok | \$71,472 (AEP Texas iletim) | Yürürlükte |
 | ERCOT iletim, öneri | On iki ay ortalaması | 30 dk | Aylık | Aşağıdaki Örnek 3 | Önerildi, karar doğrulanamadı |
 | PJM iletim | Bölgenin tek yıllık zirvesi (1CP) | Saatlik | Günlük, $r_z/365$ | \$60,051 (AEP bölgesi, 2026) | Yürürlükte |
-| PJM kapasite | Beş günlük RTO zirvesi (5CP) | Saatlik | Günlük | \$102,865 (COMED, 2028/29 BRA fiyatı) | Yürürlükte, fiyat kesin değil |
+| PJM kapasite | Beş günlük RTO zirvesi (5CP) | Saatlik | Günlük | \$102,865 (COMED, 2028/29 BRA fiyatı); 2029/30 için \$97,377 | Yürürlükte, fiyat kesin değil |
 | ISO-NE iletim | Her ayın zirvesi | Saatlik | Aylık, RNS tarifesi | Tarife okunmadı | Yürürlükte |
 
 Bir PJM müşterisi iki bileti birlikte taşır. Tablodaki iki PJM rakamı farklı bölgelerden gelir, toplanmaz.
@@ -321,7 +329,7 @@ Konut (bilet ve tüketim örnektir): 2.5 kW bilet COMED'de \$257.16/yıl, \$21.4
 - **Bedel sapmayı değil yükü ölçer.** Tahmini kusursuz olan ve düz 45 MW çeken tesis yine 45 MW'lık bedel öder. Bedel ancak yük zirve aralığında gerçekten düşerse azalır.
 - **4CP'de aylar sabittir, 5CP'de değildir.** ERCOT her aydan bir aralık seçer. PJM yazın en yüksek beş gününü seçer, hepsi aynı hafta olabilir.
 - **Bilet fiyatla doğrudan çarpılmaz.** COMED'de 2028/29'da 1 MW bilet 0.8671 MW UCAP olur. Ölçek katsayısı 1'in üstünde varsayılırsa fatura şişer. İncelediğimiz üç bölgede 0.8844 ile 0.9316 arasındadır.
-- **BRA fiyatı son fiyat değildir.** Yük, **Third Incremental Auction** (üçüncü artımlı ihale) sonrasında açıklanan Final Zonal Capacity Price öder. 2028/29 alanları hâlâ "TBD".
+- **BRA fiyatı son fiyat değildir.** Yük, **Third Incremental Auction** (üçüncü artımlı ihale) sonrasında açıklanan Final Zonal Capacity Price öder. 2028/29 ve 2029/30 alanları hâlâ "TBD".
 - **12CP'yi 4CP tarifesiyle çarpma.** Maliyet sabitse bölen küçülünce tarife büyür. Aynı tarifeyle kesintili fatura \$3,668,919 çıkar, doğrusu varsayımlarımızla \$4,438,209'dur.
 - **1CP, serinin en yükseği değildir.** Müşterinin sistem zirvesi anındaki yüküdür. Örnek 3'te kesinti sonrası serinin en yükseği 80 MW'tır, ama sistem zirvesi ağustosta kalırsa 1CP 10 MW olur. 80 MW ancak sistem zirvesi mayısa kayarsa geçerlidir.
 :::

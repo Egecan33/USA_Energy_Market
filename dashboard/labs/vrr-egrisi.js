@@ -192,7 +192,7 @@
         "c14": "No collar, 2030/31 shape",
         "c15": "PJM VRR curve",
         "c16": "${p0} billion",
-        "c17": "Example: PJM 2029/30 RTO parameters. Supply is illustrative, set equal to the requirement. The 2029/30 BRA window is 2026-12-09 to 2026-12-15, so this price is not an auction result.",
+        "c17": "Example: PJM 2029/30 RTO parameters. Supply is illustrative, set equal to the requirement. The real 2029/30 BRA (posted 2026-12-22) cleared 131,466.2 MW at $337.83. To reproduce it, pick the FRR-deducted preset and type that supply.",
         "c18": "Reference resource: a CT with one GE 7HA turbine. The 2029/30 RTO value averages the five CONE areas.",
         "c19": "Energy and ancillary-service revenue of the reference plant. The RTO value is the 67th percentile of 21 zones.",
         "c20": "Curve position",
@@ -240,7 +240,7 @@
         "c62": "Uncollared curve",
         "c63": "VRR curve, $/MW-day UCAP. The vertical line shows supply.",
         "c64": "Attachment DD §5.10 point (2) can be read as dividing Point 2's price by the ELCC rating twice: {p0}. PJM's published curves divide once; this model uses {p1}.",
-        "c65": "FRR, checked 2026-11-04: PJM's 2029/30 parameters file (revision of 10/27/26, \"Added final FRR obligations\") keeps 158,712.4 MW as the unadjusted Reliability Requirement and posts 147,779.5 MW (less 10,932.9 MW FRR obligation) as the requirement adjusted for FRR. The default here is the unadjusted row, which reproduces the worked example; the FRR-deducted preset matches the posted curve, about 11,060 MW to the left at the same prices. Compare RPM-only supply only with the FRR-deducted points. An updated curve is expected 30 days before the BRA and depends on the IRAS decision (ER26-3515).",
+        "c65": "FRR, checked 2026-11-04: PJM's 2029/30 parameters file (revision of 10/27/26, \"Added final FRR obligations\") keeps 158,712.4 MW as the unadjusted Reliability Requirement and posts 147,779.5 MW (less 10,932.9 MW FRR obligation) as the requirement adjusted for FRR. The default here is the unadjusted row, which reproduces the worked example; the FRR-deducted preset matches the posted curve, about 11,060 MW to the left at the same prices. Compare RPM-only supply only with the FRR-deducted points. The 2029/30 BRA ran on this requirement: PJM's results workbook of 2026-12-22 also shows 147,779.5 MW.",
         "c66": "Supply is a vertical line here: offer prices, LDA constraints and additional supply after collar removal are not modeled. Manual 18 also extends supply vertically when it misses the curve and reads the price from the VRR curve.",
         "c67": "Design: VRR pays a declining price even for quantity beyond the target. It is an administratively drawn piecewise linear curve rather than a vertical target. NYISO uses one line through Net CONE and the zero point; MISO and ISO-NE scale a convex marginal reliability curve."
       },
@@ -262,7 +262,7 @@
         "c14": "Collar yok, 2030/31 şekli",
         "c15": "PJM VRR eğrisi",
         "c16": "${p0} milyar",
-        "c17": "Örnek: PJM 2029/30 RTO parametreleri. Arz temsilîdir, gereksinime eşit alındı. 2029/30 BRA penceresi 2026-12-09 ile 2026-12-15 arası, yani bu fiyat gerçek sonuç değil.",
+        "c17": "Örnek: PJM 2029/30 RTO parametreleri. Arz temsilîdir, gereksinime eşit alındı. Gerçek 2029/30 BRA (2026-12-22'de yayımlandı) 131.466,2 MW'ı 337,83 $ ile temizledi. Yeniden üretmek için FRR düşülmüş hazır ayarı seç ve arza bu miktarı yaz.",
         "c18": "Referans santral: tek GE 7HA türbinli CT. 2029/30 RTO değeri beş CONE bölgesinin ortalaması.",
         "c19": "Referans santralin enerji ve yan hizmet geliri. RTO değeri 21 bölgenin 67. yüzdeliği.",
         "c20": "Eğrinin yeri",
@@ -310,7 +310,7 @@
         "c62": "Collar'sız çizgi",
         "c63": "VRR eğrisi, $/MW-day UCAP. Dikey çizgi arzı gösterir.",
         "c64": "Attachment DD §5.10 nokta (2) metni Point 2 fiyatını ikinci kez ELCC puanına böler gibi okunuyor: {p0}. PJM'in ilan ettiği eğriler tek böler, burada da {p1} kullanıldı.",
-        "c65": "FRR, 2026-11-04'te kontrol edildi: PJM'in 2029/30 parametre dosyası (10/27/26 revizyonu, \"Added final FRR obligations\") 158.712,4 MW'ı düzeltmesiz güvenilirlik gereksinimi olarak tutuyor ve FRR'ye göre düzeltilmiş gereksinimi 147.779,5 MW (10.932,9 MW FRR yükümlülüğü düşülmüş) olarak ilan ediyor. Buradaki varsayılan düzeltmesiz satırdır ve çalışılmış örneği yeniden üretir; FRR düşülmüş hazır ayar ilan edilen eğriyle eşleşir, aynı fiyatlarda yaklaşık 11.060 MW soldadır. RPM'e özgü arzı yalnızca FRR düşülmüş noktalarla kıyasla. Güncel eğri BRA'dan 30 gün önce bekleniyor ve IRAS kararına (ER26-3515) bağlı.",
+        "c65": "FRR, 2026-11-04'te kontrol edildi: PJM'in 2029/30 parametre dosyası (10/27/26 revizyonu, \"Added final FRR obligations\") 158.712,4 MW'ı düzeltmesiz güvenilirlik gereksinimi olarak tutuyor ve FRR'ye göre düzeltilmiş gereksinimi 147.779,5 MW (10.932,9 MW FRR yükümlülüğü düşülmüş) olarak ilan ediyor. Buradaki varsayılan düzeltmesiz satırdır ve çalışılmış örneği yeniden üretir; FRR düşülmüş hazır ayar ilan edilen eğriyle eşleşir, aynı fiyatlarda yaklaşık 11.060 MW soldadır. RPM'e özgü arzı yalnızca FRR düşülmüş noktalarla kıyasla. 2029/30 BRA bu gereksinimle yapıldı: PJM'in 2026-12-22 tarihli sonuç çalışma kitabı da 147.779,5 MW gösterir.",
         "c66": "Arz dikey bir çizgi olarak alındı: teklif fiyatları, LDA kısıtları ve collar kalkınca devreye girecek ek arz modelde yok. Manual 18 de arz eğriyi ıskaladığında arzı dikey uzatır ve fiyatı VRR eğrisinden okur.",
         "c67": "Tasarım: VRR hedefin ötesindeki miktara da düşen bir fiyat öder, bu yüzden dikey bir hedef çizgisi değil, yönetimsel olarak çizilmiş parça parça doğrusal bir eğridir. NYISO Net CONE ile sıfır noktasından geçen tek doğru kullanır, MISO ve ISO-NE dış bükey bir marjinal güvenilirlik eğrisini ölçekler."
       }

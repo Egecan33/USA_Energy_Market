@@ -161,6 +161,9 @@ Last updated 2026-12-28.
 - #3: `regulasyon-pjm` and `miso-pra` are verified against primary documents; `performans-cezalari`
   is audited but stays a draft, because PJM's tariff and Manual 18 disagree on which Net CONE sets
   the penalty (data/research_notes/audits/lessons-2026-12-28.md).
+- PJM's 2029/30 auction (published 2026-12-22, $337.83/MW-day, 16,313.3 MW short) is in five lessons,
+  the VRR lab, `Capacity Market` and its event note. About 20 other vault notes name 2029/30 and were not
+  rechecked.
 - #7: five more episodes mined (219 extractions). #8: Day-Ahead Market and Spark Spread are full
   draft notes; ERCOT and CAISO gate times are unverified.
 - `kb` runs on Windows: file locks in `kb.locks`, Unix line endings everywhere. Tests that need
@@ -238,7 +241,7 @@ live transcript or manifest files.
 | Dashboard | 71 Turkish and 71 English lessons (2 verified, 69 draft), 13 bilingual calculators, 12 market profiles, 24 system cards, 33 crosswalk topics | English complete (#2 closed); primary audits (#3) |
 | Field guides | 21 written (US Market Data Systems added 2026-11-04); primary audits/mechanics incomplete | Continue missing audits and mechanics passes (#3) |
 | Vault | 7,838 notes; lint zero errors / 2,938 warnings; six seed hubs rewritten as full drafts | Synthesize more seed hubs and reduce orphan warnings (#8) |
-| US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 58-key catalog over gridstatus 0.37 and PUDL, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Add a PUDL backend (EIA-930, EQR) and an EIA key; then snapshots and rule tables |
+| US data system (usgrid) | Merged to main 2026-11-04: design (docs/usgrid.md, ADR 0003), 58-key catalog over gridstatus 0.37 and PUDL, client, as-of ledger, checks, settlement seed, `usgrid tour`; 101 in docs/us-electricity-101.md. Live test 2026-11-02 after the owner opened the network: ISO-NE, MISO, CAISO, NYISO, SPP and ERCOT fetched and checked (docs/usgrid.md); EIA needs a key; PJM issues no API keys to non-members, so PJM comes from EIA-930 and FERC EQR via PUDL (EQR bus lines match as 5-minute LMPs); ISO-NE prelim hourly RT file found missing HE14 | Tracked in #33. Next: switch on the daily snapshot, uplift charges, CEMS and FERC 714 |
 | Public copy | 2026-11-10: https://github.com/Egecan33/USA_Energy_Market, public, history filtered to drop `data/transcripts/`, `data/text/` and vault transcript notes; CI skips the quote gate and lint there. Plan in `docs/roadmap.md` | Auto: `.github/workflows/publish-public.yml` republishes on every push to main (needs secret PUBLIC_DEPLOY_KEY, a write deploy key on the public repo); manual: `make public`. Never push this repo there directly |
 | Tracking | Open #3, #7, #8, #33 and #35-#37; completed repairs and receipts linked in docs/github-tracking.md | Update relevant issue and this handoff on each task transition |
 

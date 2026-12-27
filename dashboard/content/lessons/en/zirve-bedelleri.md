@@ -5,7 +5,7 @@ title: "Coincident peaks: 4CP, 12CP and capacity tags"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: [zirve-yuku]
 source_metadata_lang: tr
 sources:
@@ -54,6 +54,12 @@ sources:
   - title: "PJM 2028/2029 Base Residual Auction Results Report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Fiyat, FPR, tavan; Table 2 fiyat geçmişi"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Tablo 1 (s. 7), Tablo 2 (s. 9), CTR (s. 11)"
+  - title: "PJM 2029/2030 BRA results çalışma kitabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results: FPR, Base Zonal RPM Scaling Factor; Pricing Points"
   - title: "PJM 2029/2030 Planning Period Parameters for Base Residual Auction, 2026-09-03"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
     section: "Tavan ve FPR"
@@ -86,7 +92,7 @@ quiz:
     why: "1 MW in one hour lowers the five-hour average by 0.2 MW. 1 MW across all five hours is worth 1 × 1.03 × 0.97 × 0.9224 × 0.9401 × 325 × 365 = 102,773 dollars; one hour is worth a fifth of that, 20,555 dollars. The measure is an average, not a threshold, so a partial curtailment gives a partial result."
 ---
 
-In the US, most transmission and capacity cost is shared out not by MWh but by a customer's load at the system peak. Very few intervals count in a year: four 15-minute intervals in ERCOT, five hours for PJM capacity. That is why 1 MW not drawn in ERCOT's four intervals is worth \$71,472 a year at the AEP Texas transmission rate. In PJM's COMED zone, a 1 MW capacity tag is worth \$102,865 a year at the 2028/29 BRA price. For a large load, the charge comes from its behavior in these few intervals, not from the energy price. Texas is rewriting this signal now: 12CP has been proposed to replace 4CP. As of 2026-11-01, a final decision could not be confirmed.
+In the US, most transmission and capacity cost is shared out not by MWh but by a customer's load at the system peak. Very few intervals count in a year: four 15-minute intervals in ERCOT, five hours for PJM capacity. That is why 1 MW not drawn in ERCOT's four intervals is worth \$71,472 a year at the AEP Texas transmission rate. In PJM's COMED zone, a 1 MW capacity tag is worth \$102,865 a year at the 2028/29 BRA price and \$97,377 at the 2029/30 price. For a large load, the charge comes from its behavior in these few intervals, not from the energy price. Texas is rewriting this signal now: 12CP has been proposed to replace 4CP. As of 2026-11-01, a final decision could not be confirmed.
 
 ## How it works
 
@@ -194,7 +200,9 @@ $$\text{Net cost}=FZCP_z-\frac{FinalZonalEconomicValueOfCTRs_{LSEs}}{FinalZonalU
 
 The first line is a typical form, not a rule. PJM says only that EDC-specific methods "typically employ the customer's shares of RTO actual peaks". Each utility applies its own tariff.
 
-The prices are for the **Base Residual Auction** (BRA, the main annual capacity auction): 2024/25 \$28.92; 2026/27 \$329.17; 2027/28 \$333.44; 2028/29 \$325.00/MW-day UCAP. The last three cleared at the cap. For 2028/29 and 2029/30 the cap is \$256.75/MW-day ICAP divided by the reference resource's ELCC class value (Attachment DD §5.10(a)(i), ER26-1556). That gives 256.75 / 0.79 = \$325.00 in 2028/29 and 256.75 / 0.76 = \$337.83 in 2029/30. The 2029/30 BRA window closes on 2026-12-15, with results expected on 2026-12-22. In 2028/29 no sub-zone separated, so **capacity transfer rights** (CTRs, which hand back the locational rent) were worth nothing.
+The prices are for the **Base Residual Auction** (BRA, the main annual capacity auction): 2024/25 \$28.92; 2026/27 \$329.17; 2027/28 \$333.44; 2028/29 \$325.00; 2029/30 \$337.83/MW-day UCAP. The last four cleared at the cap. For 2028/29 and 2029/30 the cap is \$256.75/MW-day ICAP divided by the reference resource's ELCC class value (Attachment DD §5.10(a)(i), ER26-1556). That gives 256.75 / 0.79 = \$325.00 in 2028/29 and 256.75 / 0.76 = \$337.83 in 2029/30. PJM posted the 2029/30 result on 2026-12-22. In both years no sub-zone separated, so **capacity transfer rights** (CTRs, which hand back the locational rent) were worth nothing.
+
+A higher BRA price did not make the tag dearer. In COMED the 2029/30 scaling factor is 0.8554 and the FPR 0.9232, so 1 MW of tag costs 0.8554 × 0.9232 × 337.83 × 365 = \$97,377 a year, 5.3% less than in 2028/29. Load is billed only for the MW that cleared, and fewer MW cleared against a higher peak.
 
 ### How the markets differ
 
@@ -203,7 +211,7 @@ The prices are for the **Base Residual Auction** (BRA, the main annual capacity 
 | ERCOT transmission | Average of four summer peaks | 15 min | Monthly, flat, no zonal difference | \$71,472 (AEP Texas transmission) | In effect |
 | ERCOT transmission, proposal | Average of twelve months | 30 min | Monthly | Example 3 below | Proposed, decision not confirmed |
 | PJM transmission | The zone's single annual peak (1CP) | Hourly | Daily, $r_z/365$ | \$60,051 (AEP zone, 2026) | In effect |
-| PJM capacity | Five daily RTO peaks (5CP) | Hourly | Daily | \$102,865 (COMED, 2028/29 BRA price) | In effect, price not final |
+| PJM capacity | Five daily RTO peaks (5CP) | Hourly | Daily | \$102,865 (COMED, 2028/29 BRA price); \$97,377 for 2029/30 | In effect, price not final |
 | ISO-NE transmission | Each month's peak | Hourly | Monthly, RNS rate | Rate not read | In effect |
 
 A PJM customer carries both tags at once. The two PJM figures in the table come from different zones and do not add up.
@@ -323,7 +331,7 @@ Residential (tag and usage are illustrative): a 2.5 kW tag is worth \$257.16/yea
 - **The charge measures load, not deviation.** A facility with a perfect forecast that draws a flat 45 MW still pays the charge on 45 MW. The charge falls only if load actually drops in the peak interval.
 - **In 4CP the months are fixed; in 5CP they are not.** ERCOT picks one interval from each month. PJM picks the five highest days of the summer, which can all fall in the same week.
 - **The tag is not multiplied by the price directly.** In COMED in 2028/29, a 1 MW tag becomes 0.8671 MW of UCAP. Assume a scaling factor above 1 and the bill is inflated. In the three zones we examined it runs from 0.8844 to 0.9316.
-- **The BRA price is not the final price.** Load pays the Final Zonal Capacity Price, announced after the **Third Incremental Auction**. The 2028/29 fields still read "TBD".
+- **The BRA price is not the final price.** Load pays the Final Zonal Capacity Price, announced after the **Third Incremental Auction**. The 2028/29 and 2029/30 fields still read "TBD".
 - **Do not multiply 12CP by the 4CP rate.** If cost is fixed, a smaller divisor means a larger rate. At the same rate the curtailed bill comes out at \$3,668,919; under our assumptions the right figure is \$4,438,209.
 - **1CP is not the highest value in the series.** It is the customer's load at the moment of the system peak. In Example 3, the highest value in the series after curtailment is 80 MW, but if the system peak stays in August, 1CP is 10 MW. The 80 MW applies only if the system peak moves to May.
 :::

@@ -5,7 +5,7 @@ title: "Yedi piyasa ve RTO dışındaki bölgeler"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-02
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -33,6 +33,9 @@ sources:
   - title: "PJM Manual 11: Energy and Ancillary Services Market Operations"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "Day-ahead takvimi ve real-time dispatch"
+  - title: "PJM, 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF s. 6-9: fiyat, açık, 30 ay önceden yapılan müzayede"
   - title: "PJM, 2029/2030 parameters report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
     section: "Collar, referans kaynak katsayısı 0.79'dan 0.76'ya"
@@ -41,7 +44,7 @@ sources:
     section: "FPR 0.9232, UCAP katsayısı 0.7668; 2026-10-26 güncellemesi"
   - title: "PJM, RPM auction schedule"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx"
-    section: "2029/30 BRA penceresi, 9-15 Aralık 2026"
+    section: "2029/30 ve 2030/31 BRA pencereleri"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
     section: "Kapasite $19.61/MWh, total wholesale cost $114.50/MWh, s. 5, 29"
@@ -222,7 +225,7 @@ Resource adequacy, zirvede yetecek kaynağın önceden garanti edilmesidir. UCAP
 
 | Piyasa | Alan, tarihli | Güvenilirlik nasıl ödenir | Son durum |
 |---|---|---|---|
-| PJM | 13 eyalet ve D.C. | İleri kapasite müzayedesi (RPM, Reliability Pricing Model). Normalde 3 yıldan fazla önce yapılır; 2027/28 için yaklaşık 18 ay, 2028/29 için 23 ay önce yapıldı. LSE, Fixed Resource Requirement (FRR) ile çıkıp kendi kaynağını gösterebilir | 2028/29 \$325.00/MW-day UCAP, tavanda. Hedefin 6,831 MW altında kaldı. Sonraki pencere 9-15 Aralık 2026, sonuç 22 Aralık |
+| PJM | 13 eyalet ve D.C. | İleri kapasite müzayedesi (RPM, Reliability Pricing Model). Normalde 3 yıldan fazla önce yapılır; 2027/28 için yaklaşık 18 ay, 2028/29 için 23 ay, 2029/30 için 30 ay önce yapıldı. LSE, Fixed Resource Requirement (FRR) ile çıkıp kendi kaynağını gösterebilir | 2029/30 \$337.83/MW-day UCAP, tavanda. Hedefin 16,313 MW altında kaldı. 2028/29 da tavandaydı: \$325.00, açık 6,831 MW. Sonraki pencere 12-18 Mayıs 2027, sonuç 25 Mayıs |
 | MISO | Montana, Michigan ve Louisiana arası, 10 bölge, 2025 ortalama yük yaklaşık 78 GW | LSE, tarifenin Module E şartını ikili sözleşme, öz üretim ya da prompt mevsimsel Planning Resource Auction ile karşılar | 2026/27 yaz \$424.30, yıllık \$126.19/MW-day. Marjinal Direct Loss of Load accreditation 2028/29 için planlı |
 | NYISO | New York, dört kapasite bölgesi | Aylık spot, demand curve ile. Yanında altı aylık strip ve aylık forward müzayedeler | 2025/26 NYC \$10.98, öteki bölgeler \$4.28/kW-month |
 | ISO-NE | Altı eyalet, tüm zamanların zirvesi 28,130 MW | İleri müzayede kalkıyor, prompt Annual Capacity Auction geliyor. Asıl teşvik Pay-for-Performance'tadır | Son ileri müzayede Şubat 2024, 2027/28 için \$3.58/kW-month. İlk prompt müzayede Mayıs 2028 |
@@ -400,7 +403,7 @@ PJM'de $R = L F$ bölgesel ilk adımdır. RPM eğrisinin gereksinimi için FRR y
 
 Beş sınır bilinmelidir.
 
-- **PJM tavanı.** $R$ miktarı verir, fiyat bu hedef etrafındaki demand curve'den çıkar. Fiyat aralığı (collar) kurulu kapasite bazında \$256.75/MW-day'de sabittir. UCAP fiyatı bunu referans kaynağın accredited katsayısına böler: 256.75 / 0.79 = \$325.00, 256.75 / 0.76 = \$337.83. Yani Aralık müzayedesinin tavanı bir zam değil, yeniden ifadedir.
+- **PJM tavanı.** $R$ miktarı verir, fiyat bu hedef etrafındaki demand curve'den çıkar. Fiyat aralığı (collar) kurulu kapasite bazında \$256.75/MW-day'de sabittir. UCAP fiyatı bunu referans kaynağın accredited katsayısına böler: 256.75 / 0.79 = \$325.00, 256.75 / 0.76 = \$337.83. 2029/30 müzayedesi Aralık 2026'da bu tavanda kapandı. Yani yüksek görünen fiyat bir zam değil, aynı ICAP fiyatının yeniden ifadesidir.
 - **ERCOT tetiği.** PNM \$315/kW-yr'yi, yani \$315,000/MW'ı geçerse offer cap yılın kalanında \$5,000'dan \$2,000/MWh'ye düşer. Tetik eski \$105/kW-yr CONE'un (cost of new entry) üç katıdır. Planlama CONE'u Temmuz 2024'ten beri \$140/kW-yr'dir.
 - **ISO-NE oranı.** $W$, 2025-06-01 ile 2026-08-31 arası \$9,337/MWh idi. 2026-09-01'den beri \$3,500/MWh'dir. Kaynak Market Rule 1'dir. ISO-NE'nin FCM sayfası 2026-11-01'de hâlâ 9,337 gösteriyordu. Tarife web tablosundan üstündür. Oranı koyan başvuruyu okumadık.
 - **SPP.** Dolar formülü Attachment AA §14'tedir ve okunamadı. Güncel PRM de doğrulanmadı. Örnekteki yüzde 16 varsayımdır.
@@ -456,7 +459,7 @@ Fiyat bir offer'ın belirttiği üst sınırı aşarsa o sınıra iner. Fayda al
 | Piyasa ve dönem | Yerel fiyat | \$/MW-day | \$/kW-yr | \$/MWh, %60 | \$/MWh, %90 |
 |---|---|---:|---:|---:|---:|
 | PJM 2028/29 | \$325.00/MW-day | 325.00 | 118.63 | 22.57 | 15.05 |
-| PJM 2029/30 tavanı | \$337.83/MW-day | 337.83 | 123.31 | 23.46 | 15.64 |
+| PJM 2029/30 | \$337.83/MW-day | 337.83 | 123.31 | 23.46 | 15.64 |
 | MISO 2026/27, Zone 1-7 | \$126.19/MW-day | 126.19 | 46.06 | 8.76 | 5.84 |
 | MISO 2026/27, Zone 8, 10 | \$116.06/MW-day | 116.06 | 42.36 | 8.06 | 5.37 |
 | NYISO NYC 2025/26 | \$10.98/kW-month | 360.99 | 131.76 | 25.07 | 16.71 |
@@ -465,7 +468,7 @@ Fiyat bir offer'ın belirttiği üst sınırı aşarsa o sınıra iner. Fayda al
 | ERCOT 2025 | Kapasite yok | yok | yok | yok | yok |
 | CAISO, SPP | Yayımlanan fiyat yok | yok | yok | yok | yok |
 
-1. NYC: 10.98 × 32.8767 = **\$360.99/MW-day**. PJM'in \$325.00'ının üstündedir.
+1. NYC: 10.98 × 32.8767 = **\$360.99/MW-day**. PJM'in \$325.00 ve \$337.83 fiyatlarının üstündedir.
 2. ISO-NE: 3.58 × 32.8767 = **\$117.70/MW-day**. Bu, MISO'nun yıllık değerine yakındır, PJM'in üçte birinden biraz fazladır.
 3. Dönemler aynı değildir. Tablo 2025/26 ile 2029/30 arasına yayılır. Bunu fiyat farkı diye okuma.
 4. ERCOT'ta karşılaştırılabilecek en yakın sayı fiyat değildir, gelirdir. Bir gaz türbininin 2025 net geliri Houston'da yaklaşık \$59, Batı Teksas'ta \$177/kW-yr oldu.

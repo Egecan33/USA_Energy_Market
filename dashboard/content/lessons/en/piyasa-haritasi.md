@@ -5,7 +5,7 @@ title: "Seven organized markets and the regions outside them"
 minutes: 20
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-02
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -33,6 +33,9 @@ sources:
   - title: "PJM Manual 11: Energy and Ancillary Services Market Operations"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf"
     section: "Day-ahead takvimi ve real-time dispatch"
+  - title: "PJM, 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF s. 6-9: fiyat, açık, 30 ay önceden yapılan müzayede"
   - title: "PJM, 2029/2030 parameters report"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
     section: "Collar, referans kaynak katsayısı 0.79'dan 0.76'ya"
@@ -41,7 +44,7 @@ sources:
     section: "FPR 0.9232, UCAP katsayısı 0.7668; 2026-10-26 güncellemesi"
   - title: "PJM, RPM auction schedule"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx"
-    section: "2029/30 BRA penceresi, 9-15 Aralık 2026"
+    section: "2029/30 ve 2030/31 BRA pencereleri"
   - title: "Monitoring Analytics, PJM State of the Market Q2 2026, Section 1"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf"
     section: "Kapasite $19.61/MWh, total wholesale cost $114.50/MWh, s. 5, 29"
@@ -222,7 +225,7 @@ Resource adequacy means securing enough resources in advance to meet peak demand
 
 | Market | Footprint, with dated figures | How reliability is paid for | Latest position |
 |---|---|---|---|
-| PJM | 13 states and D.C. | Forward capacity auction (RPM, Reliability Pricing Model). Normally more than 3 years ahead; about 18 months for 2027/28 and 23 months for 2028/29. An LSE can use Fixed Resource Requirement (FRR) instead and demonstrate its own resources | 2028/29 cleared at the cap, \$325.00/MW-day UCAP, and fell 6,831 MW short of the target. Next window: December 9-15, 2026; results December 22 |
+| PJM | 13 states and D.C. | Forward capacity auction (RPM, Reliability Pricing Model). Normally more than 3 years ahead; about 18 months for 2027/28, 23 months for 2028/29 and 30 months for 2029/30. An LSE can use Fixed Resource Requirement (FRR) instead and demonstrate its own resources | 2029/30 cleared at the cap, \$337.83/MW-day UCAP, and fell 16,313 MW short of the target. 2028/29: also at the cap, \$325.00, and 6,831 MW short. Next window: May 12-18, 2027; results May 25 |
 | MISO | From Montana to Michigan and Louisiana, 10 zones, average 2025 load about 78 GW | LSEs meet tariff Module E requirements through bilateral contracts, self-supply or the prompt seasonal Planning Resource Auction | 2026/27 summer \$424.30, annual \$126.19/MW-day. Marginal Direct Loss of Load accreditation planned for 2028/29 |
 | NYISO | New York, four capacity regions | Monthly spot auctions with a demand curve, alongside six-month strip and monthly forward auctions | 2025/26 NYC \$10.98, other regions \$4.28/kW-month |
 | ISO-NE | Six states, all-time peak 28,130 MW | Forward auctions are being replaced by a prompt Annual Capacity Auction. Pay-for-Performance provides the main incentive | Last forward auction: February 2024, \$3.58/kW-month for 2027/28. First prompt auction: May 2028 |
@@ -400,7 +403,7 @@ For PJM, $R = L F$ is the first regional calculation. The RPM curve requirement 
 
 Five limits matter when using these equations.
 
-- **PJM's cap.** $R$ determines quantity; the demand curve around that target determines price. The price collar stays fixed at \$256.75/MW-day on an installed-capacity basis. Divide by the reference resource's accreditation factor to get the UCAP price: 256.75 / 0.79 = \$325.00, 256.75 / 0.76 = \$337.83. December's auction cap is therefore a restatement of the same cap.
+- **PJM's cap.** $R$ determines quantity; the demand curve around that target determines price. The price collar stays fixed at \$256.75/MW-day on an installed-capacity basis. Divide by the reference resource's accreditation factor to get the UCAP price: 256.75 / 0.79 = \$325.00, 256.75 / 0.76 = \$337.83. The 2029/30 auction cleared at that cap in December 2026, so its higher price restates the same ICAP price.
 - **ERCOT's trigger.** If PNM exceeds \$315/kW-yr, or \$315,000/MW, the offer cap falls from \$5,000 to \$2,000/MWh for the rest of the year. The trigger is three times the legacy \$105/kW-yr CONE (cost of new entry). Planning CONE has been \$140/kW-yr since July 2024.
 - **ISO-NE's rate.** $W$ was \$9,337/MWh from 2025-06-01 through 2026-08-31 and has been \$3,500/MWh since 2026-09-01. Market Rule 1 is the source. ISO-NE's FCM page still showed 9,337 on 2026-11-01. The tariff takes precedence over the web table. We have not read the filing that set the rate.
 - **SPP.** The dollar formula is in Attachment AA §14, which could not be read. The current PRM was not verified either. The example assumes 16 percent.
@@ -456,7 +459,7 @@ If the price exceeds an offer's stated upper limit, it is reduced to that limit.
 | Market and period | Local price | \$/MW-day | \$/kW-yr | \$/MWh, 60% | \$/MWh, 90% |
 |---|---|---:|---:|---:|---:|
 | PJM 2028/29 | \$325.00/MW-day | 325.00 | 118.63 | 22.57 | 15.05 |
-| PJM 2029/30 cap | \$337.83/MW-day | 337.83 | 123.31 | 23.46 | 15.64 |
+| PJM 2029/30 | \$337.83/MW-day | 337.83 | 123.31 | 23.46 | 15.64 |
 | MISO 2026/27, Zone 1-7 | \$126.19/MW-day | 126.19 | 46.06 | 8.76 | 5.84 |
 | MISO 2026/27, Zone 8, 10 | \$116.06/MW-day | 116.06 | 42.36 | 8.06 | 5.37 |
 | NYISO NYC 2025/26 | \$10.98/kW-month | 360.99 | 131.76 | 25.07 | 16.71 |
@@ -465,7 +468,7 @@ If the price exceeds an offer's stated upper limit, it is reduced to that limit.
 | ERCOT 2025 | No capacity product | n/a | n/a | n/a | n/a |
 | CAISO, SPP | No published price | n/a | n/a | n/a | n/a |
 
-1. NYC: 10.98 × 32.8767 = **\$360.99/MW-day**, above PJM's \$325.00.
+1. NYC: 10.98 × 32.8767 = **\$360.99/MW-day**, above PJM's \$325.00 and \$337.83.
 2. ISO-NE: 3.58 × 32.8767 = **\$117.70/MW-day**, close to MISO's annual value and a little over a third of PJM's.
 3. The periods differ. The table spans 2025/26 to 2029/30. Do not read it as a price spread.
 4. ERCOT's closest comparable figure is revenue, rather than a price. A gas turbine's 2025 net revenue was about \$59/kW-yr in Houston and \$177/kW-yr in West Texas.

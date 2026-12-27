@@ -5,7 +5,7 @@ title: "RPM talep eğrisi: gereksinim, Net CONE, VRR"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: [vrr-egrisi]
 sources:
   - title: "PJM OATT Attachment DD, sayfa damgası Effective Date 4/29/2026, Docket ER26-1556-000"
@@ -32,6 +32,12 @@ sources:
   - title: "PJM 2028/29 BRA Planning Parameters çalışma kitabı"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Sayfa Planning Parameters"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Executive Summary (s. 6), tavan ve taban (s. 8), Tablo 2 (s. 9)"
+  - title: "PJM 2029/2030 BRA results çalışma kitabı, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results.xlsx"
+    section: "BRA Load Pricing Results: RTO Reliability Requirement"
   - title: "PJM 2028/29 BRA Report, 2026-07-14"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Table 2, sonuç özeti, collar'sız simülasyon"
@@ -82,7 +88,7 @@ quiz:
     why: "EMAAC'ta P2 = 379.92, tavan 337.83'ün üstündedir. Kırılma tavanın üstünde kalır ve kaybolur. Eğri tavandan doğrudan ikinci çizgiye iner, tabana 31,923.8 MW'ta değer. Bu yüzden PJM'in (b) etiketi burada tabanı, (c) etiketi Q3'ü gösterir, (d) boştur. Satırı kırılma sanmak fiyatı yanlış okutur."
 ---
 
-**RPM** (Reliability Pricing Model), PJM'in kapasite piyasasıdır. Talep tarafını alıcılar değil, tarife kurar. PJM bir güvenilirlik hedefini MW'a, yeni bir santralin maliyetini fiyata çevirir. İkisini **VRR curve** (Variable Resource Requirement Curve, değişken kaynak gereksinimi eğrisi) denen tek eğride birleştirir. Kapasite fiyatı, arz ile bu eğrinin kesişiminden çıkar. Son iki ana müzayede eğrinin geçici tavanında temizlendi ve hedefin altında kaldı. 2028/29 **BRA** (Base Residual Auction, ana müzayede) \$325.00/MW-day UCAP fiyatı ve yaklaşık \$16.4 milyar değerle bitti. Burada UCAP kredilendirilmiş MW demektir. Toplam taahhüt hedefin 6,831.3 MW UCAP altında kaldı. Sıradaki 2029/30 BRA penceresi 2026-12-09 ile 2026-12-15 arasında, sonuçlar 2026-12-22'de.
+**RPM** (Reliability Pricing Model), PJM'in kapasite piyasasıdır. Talep tarafını alıcılar değil, tarife kurar. PJM bir güvenilirlik hedefini MW'a, yeni bir santralin maliyetini fiyata çevirir. İkisini **VRR curve** (Variable Resource Requirement Curve, değişken kaynak gereksinimi eğrisi) denen tek eğride birleştirir. Kapasite fiyatı, arz ile bu eğrinin kesişiminden çıkar. Son üç ana müzayede eğrinin geçici tavanında temizlendi ve hedefin altında kaldı. En yeni **BRA** (Base Residual Auction, ana müzayede) 2029/30 içindi: \$337.83/MW-day UCAP fiyatı ve yaklaşık \$16.2 milyar değerle bitti, PJM sonucu 2026-12-22'de yayımladı. Burada UCAP kredilendirilmiş MW demektir. Toplam taahhüt hedefin 16,313.3 MW UCAP altında kaldı. 2028/29 BRA'sında fiyat \$325.00, değer yaklaşık \$16.4 milyar, açık 6,831.3 MW idi.
 
 ## Nasıl çalışır
 
@@ -94,7 +100,7 @@ Zincir yedi halkadır. Her halka bir sonrakinin girdisini üretir.
 4. **Yerel gereksinim.** **LDA** (Locational Deliverability Area), iletim kısıtı olabilecek alt bölgedir. **CETO** (Capacity Emergency Transfer Objective) LDA'nın ithal etmesi gereken MW'dır. **CETL** (Capacity Emergency Transfer Limit) ithal edebileceği MW'dır. CETL < 1.15 × CETO ise veya LDA son üç BRA'dan birinde Locational Price Adder aldıysa, LDA kendi eğrisini alır. MAAC, EMAAC ve SWMAAC her zaman kendi eğrisini alır.
 5. **Maliyet çıpası.** **Reference Resource**, tek GE 7HA türbinli, çift yakıtlı bir **CT**'dir (combustion turbine, gaz türbini). **CONE** (Cost of New Entry) bu santralin levelized yıllık gelir ihtiyacıdır. **Net E&AS Revenue Offset** (Energy and Ancillary Services), santralin enerji ve yan hizmetlerden kazanacağı net gelirin simülasyonudur. **Net CONE** ikisinin farkıdır: kapasiteden gelmesi gereken para.
 6. **Eğri.** Tarife üç nokta tanımlar. Fiyat, gereksinimin biraz altına kadar yüksek kalır. Düşüş gereksinimin hemen altında başlar ve iki eğimli çizgiyle gereksinimin üstünde sıfıra iner. OATT'nin tanımlar bölümü (Part I, §1) eğriyi "a series of maximum prices that can be cleared in a Base Residual Auction" olarak tanımlar: her miktar için ödenebilecek en yüksek fiyat. Attachment DD §5.10(a), temizlenen miktarın gereksinimi aşabileceğini açıkça kabul eder.
-7. **Collar.** 2026/27'den 2029/30'a kadar tarife eğriyi yatay bir tavan ve tabanla keser. Tavan ve taban ICAP cinsinden sabittir: \$256.75 ve \$138.25/MW-day. UCAP fiyatı, referans kaynağın puanına bölünerek çıkar. Tarife 2030/31'den itibaren collar içermez. O yılın BRA penceresi 2027-05-12'de açılıyor. Uzatma olup olmayacağı 2026-11-01 itibarıyla belli değil.
+7. **Collar.** 2026/27'den 2029/30'a kadar tarife eğriyi yatay bir tavan ve tabanla keser. Tavan ve taban ICAP cinsinden sabittir: \$256.75 ve \$138.25/MW-day. UCAP fiyatı, referans kaynağın puanına bölünerek çıkar. Tarife 2030/31'den itibaren collar içermez. O yılın BRA penceresi 2027-05-12'de açılıyor. PJM'in 2026-12-22 tarihli raporu 2029/30'u mevcut kurallarla tavan ve tabanın son yılı sayar (s.8).
 
 Arz tarafı, teklif tavanları ve takas bir sonraki dersin, RPM müzayedesinin konusudur. Burada yalnızca eğriyi kuruyoruz.
 
@@ -216,7 +222,7 @@ Her piyasa aynı soruyu farklı çözer. PJM'in eğrisi idari bir şekildir, hes
 ## Örnek
 
 ::: ornek
-**Gerçek veri, 2029/30 RTO.** Girdiler PJM'in 2026-10-27 tarihli revizyonlu çalışma kitabındandır (2026-11-04'te okundu). Bu müzayede henüz yapılmadı, bu yüzden 7. adımdaki miktarlar temsilîdir. Hesap Python ile çalıştırıldı.
+**Gerçek veri, 2029/30 RTO.** Girdiler PJM'in 2026-10-27 tarihli revizyonlu çalışma kitabındandır (2026-11-04'te okundu). 7. adımdaki miktarlar temsilîdir. Müzayedenin 2026-12-22'de yayımlanan gerçek sonucu 10. adımın sonundadır. Hesap Python ile çalıştırıldı.
 
 **Adım 1, IRM.** $ICAP_{portfolio}$ 203,004 MW, $L^{solved}$ 166,521 MW.
 (203,004 / 166,521 − 1) − 0.015 = 0.219089 − 0.015 = 0.204089. Yayımlanan: %20.4.
@@ -271,6 +277,8 @@ Beşinin ortalaması **\$233,110.89/MW-yr ICAP**, yani 638.660/MW-day. Yayımlan
 **Adım 10, gerçek sonuçla sağlama: 2028/29.** Bu kez sonuç gerçektir. $R_{ref}$ 0.79, CONE 776.14 ve E&AS 450.448 \$/MW-day UCAP, FRR düşülmüş gereksinim 145,149.1 MW.
 $P_1$ = 1.15 × 776.14 − 0.75 × 450.448 = **\$554.72**, $Q_1$ = 143,697.6 MW, $Q_a$ = 146,703.1 MW, yayımlanan 146,703.0. Temizlenen 138,317.8 MW, $Q_1$'in 5,379.8 MW solundadır. Arz bitince dikey uzatılır ve eğriye yükselir, fiyat tavana takılır: **\$325.00**. 138,317.8 × 325 × 365 = \$16.41 milyar, rapor \$16.4 milyar. PJM'in collar'sız simülasyonu \$554.72 buldu. Bu, $P_1$'in tam kendisidir.
 
+**Aynı kontrol, 2029/30.** Müzayede 147,779.5 MW gereksinime karşı 131,466.2 MW temizledi, yani $Q_1$'in 14,835.5 MW solunda. Ham eğri orada $P_1$ = \$594.48'dedir, tavan fiyatı **\$337.83**'te tutar. 131,466.2 × 337.83 × 365 = \$16.21 milyar, rapor \$16.2 milyar. PJM 2026-12-28'e kadar collar'sız simülasyon yayımlamadı.
+
 **Adım 11, kırılmasız eğri: 2029/30 EMAAC.** RR 30,741.7 MW, CONE 809.80 ve E&AS 228.564 \$/MW-day UCAP. $P_1$ = \$759.85, $P_2$ = \$379.92. Tavan 337.83, $P_2$'nin altındadır. Eğri tavandan ikinci çizgiye iner. $Q_a$ = 31,356.1 MW, tabanla kesişim 31,923.8 MW, $Q_3$ = 32,586.2 MW. Üçü de yayımlanan (a), (b), (c) satırlarıdır. 18 eğrinin altısında durum böyledir: EMAAC, PS, PS NORTH, COMED, PL, JCPL.
 
 Aynı kodla 2028/29 ve 2029/30'un yayımlanmış 35 eğrisi yeniden üretildi. En büyük hata \$0.0072/MW-day ve 0.1 MW'tır.
@@ -310,11 +318,11 @@ Referans puanını 0.76'dan aşağı çek, UCAP tavanı yükselirken eğrinin na
 | Eğri | `Planning Parameters` | `Point (a) UCAP Price, $/MW-Day` ile `Point (d)`, `Point (a) UCAP Level, MW` ile `Point (d)` |
 | CONE ve Net CONE | `Net CONE` | `Gross CONE, $/MW-Day, UCAP Price`, `Forward Net E&AS Revenue Offset, $/MW-Year, ICAP`, `Net CONE, $/MW-Day, ICAP Price`, `Net CONE, $/MW-Day, UCAP Price` |
 
-**Sonuçlar:** her BRA'nın results report dosyası, örneğin `2028-2029-bra-results-report.pdf`, Table 2. 2029/30 sonuçları 2026-12-22'de bekleniyor.
+**Sonuçlar:** her BRA'nın results report dosyası, örneğin 2026-12-22'de yayımlanan `2029-2030-bra-results-report.pdf`, Table 2.
 
 **Ayrıştırma tuzağı.** Posted (b) her zaman kırılma değildir. 2029/30'da altı LDA'da (b) taban kesişimi, (c) $Q_3$, (d) boştur. Aynı etiketler aşağıda PRD bloğunda yeniden geçer. Etikete göre okuyan bir ayrıştırıcı değerlerin üstüne boş yazar. Satır okuyucu değil, eğri modeli kur.
 
 **Yerel darboğaz.** 2029/30'da CETL/CETO oranı ComEd için 0.718 (500 / 696), DOM için 0.707 (5,717 / 8,087). PJM WEST 1.050 ile ilk kez modellendi. LDA gereksinimi özdeşliği ComEd'de: 22,663 = 21,967 + 696.
 
-**Takip et.** Çalışma kitabının dipnotu, eğri noktalarının ER26-3515'teki IRAS (Interim Resource Adequacy Service) kabulüne bağlı olduğunu ve güncel eğrilerin BRA'dan 30 gün önce yayımlanacağını söyler, yani yaklaşık 2026-11-09. FERC 2026-10-09'da IRAS'ı ve New Large Load'un VRR eğrisinden çıkarılmasını reddetti (197 FERC ¶ 61,019). Dipnot 2026-11-04'te okunan 2026-10-27 revizyonunda yine de duruyor. BRA'dan önce son dosyayı yeniden indir.
+**Takip et.** Çalışma kitabının dipnotu, eğri noktalarının ER26-3515'teki IRAS (Interim Resource Adequacy Service) kabulüne bağlı olduğunu ve güncel eğrilerin BRA'dan 30 gün önce yayımlanacağını söyler, yani yaklaşık 2026-11-09. FERC 2026-10-09'da IRAS'ı ve New Large Load'un VRR eğrisinden çıkarılmasını reddetti (197 FERC ¶ 61,019). Dipnot 2026-10-27 revizyonunda yine de duruyor ve 2026-12-28'de yayımdaki dosya hâlâ buydu. Yeni eğri gelmedi: sonuç çalışma kitabı aynı 147,779.5 MW gereksinimi kullanır.
 :::

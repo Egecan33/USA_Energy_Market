@@ -5,7 +5,7 @@ title: "LOLE, EUE and ELCC: how much capacity does a megawatt count for?"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -36,6 +36,9 @@ sources:
   - title: "PJM, 2028/2029 Base Residual Auction Results Report (2026-07-14)"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
     section: "Marjinal ELCC'nin 2025/26'dan beri kullanımı"
+  - title: "PJM 2029/2030 Base Residual Auction Report, 2026-12-22"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "PDF sayfaları: Tablo 1 (s. 7), tavan ve taban (s. 8), Tablo 2 (s. 9)"
   - title: "PJM Manual 18: The Capacity Market, Rev. 63"
     url: "https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf"
     section: "5.7.2"
@@ -435,7 +438,7 @@ The same model was also run at full PJM scale, and it did not reproduce PJM. The
 
 ### From installed MW to revenue
 
-The unit and its performance adjustment are illustrative. The class rating and the price cap are real. \$337.83/MW-day UCAP is the cap for the 2029/30 BRA (Base Residual Auction, the main auction), not a clearing price. The auction window runs from 2026-12-09 to 2026-12-15, and results are due 2026-12-22. The cap and floor are temporary: under the text of OATT Att. DD §5.10(a)(i) (2026-04-29), there is no collar from 2030/31 on.
+The unit and its performance adjustment are illustrative. The class rating and the price are real. \$337.83/MW-day UCAP is the clearing price of the 2029/30 BRA (Base Residual Auction, the main auction), posted 2026-12-22. It is also that auction's cap. The auction did not reach the 1-in-10 target: the total reserve margin came out at 8.0%, against the 20.4% this study asks for. The cap and floor are temporary: under the text of OATT Att. DD §5.10(a)(i) (2026-04-29), there is no collar from 2030/31 on.
 
 ::: ornek
 **Step 1: the performance adjustment.** Take a Gas CC with 600 MW of ICAP whose availability in the risky hours is slightly better than its class.
@@ -467,7 +470,7 @@ $$PA_r=\frac{0.8240}{0.8080}=1.0198\approx1.02$$
 | Onshore wind | 37% | 125.00 | \$4,562,394 |
 | Tracking solar | 7% | 23.65 | \$863,156 |
 
-The table sets the performance adjustment to 1 and uses the cap price.
+The table sets the performance adjustment to 1 and uses the 2029/30 clearing price.
 :::
 
 The rating changes the price too. PJM's cap in ICAP terms is \$256.75/MW-day. When the Reference Resource AUCAP factor fell from 79% to 76%, the UCAP cap rose from 256.75 / 0.79 = \$325.00 to 256.75 / 0.76 = \$337.83. The ICAP cap did not change. On the portfolio side, 203,004 MW of ICAP comes down to 155,663 MW of AUCAP, a pool factor of 0.7668. Forecast Pool Requirement (FPR) = 1.204 × 0.7668 = 0.9232. How these numbers enter the requirement is covered in the lesson "The RPM demand curve: requirements, Net CONE and VRR".

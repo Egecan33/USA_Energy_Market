@@ -22,8 +22,11 @@ tags:
 - pillar/wholesale-design
 status: seed
 created: '2026-11-02'
-updated: '2026-11-02'
-sources: []
+updated: '2026-12-28'
+sources:
+- https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf
 ---
 
-> [[PJM Interconnection|PJM]] auction with a Dec. 9-15, 2026 window and results on Dec. 22, under a $337.83 cap.
+> [[PJM Interconnection|PJM]] capacity auction run Dec. 9-15, 2026. It cleared at its \$337.83/MW-day cap in every area and left PJM 16,313.3 MW short.
+
+Results came out on 2026-12-22: 131,466.2 MW cleared, worth \$16.2 billion, with a total reserve margin of 8.0% against a 20.4% target ([BRA report, pp.6-9](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf)). See [[Capacity Market]] for the series of results.
