@@ -152,9 +152,10 @@ Where the source carries its own publish-time column (forecasts, ERCOT correctio
 column is the authority. The ledger lives in `data/cache/usgrid/`, which is git-ignored,
 because the data cannot be republished.
 
-The next step is a scheduled daily snapshot of the datasets that lose history: MISO
-preliminary prices, wind and load forecasts, and ISO-NE preliminary real-time prices. It
-needs a machine with US network access, which is the owner's decision.
+`usgrid snapshot run` stores a dated vintage of each dataset that loses earlier versions, and
+`usgrid snapshot compare` pairs MISO's preliminary prices with the final ones.
+[docs/usgrid-snapshots.md](usgrid-snapshots.md) has the plan, the keys and the scheduling
+commands. Turning the daily schedule on is the owner's decision.
 
 ### Checks
 
@@ -182,7 +183,10 @@ They take plain numbers so they do not depend on any fetch path.
 
 The full layer is the US version of eptr2's `costs.py`: a dated, cited rule table per
 operator, with periods that switch on tariff dates the same way eptr2 switches
-`pre_2026`, `26_01` and `26_02`. Known break dates to encode first:
+`pre_2026`, `26_01` and `26_02`. `usgrid.rules` holds the first ones, for PJM: two-settlement
+energy and the balancing operating reserve credit (energy terms) reproduce published PJM
+examples, and the day-ahead credit is marked unverified.
+[docs/settlement-rules.md](settlement-rules.md) says what is covered. Known break dates:
 
 | Date | Operator | Change |
 |---|---|---|

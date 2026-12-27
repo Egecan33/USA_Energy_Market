@@ -14,11 +14,11 @@ gridstatus method behind it, and adds three things gridstatus leaves to the call
 from __future__ import annotations
 
 import inspect
-import os
 from importlib import import_module
 from typing import Any
 
 from usgrid.catalog import Dataset, get
+from usgrid.env import load_keys
 
 
 class UsgridError(RuntimeError):
@@ -105,13 +105,14 @@ class USGrid:
         return kwargs
 
     def call(self, key: str, date=None, end=None, **params):
-        dataset, func = self.method(key)
-        if self.check_env:
-            missing = [v for v in dataset.env if not os.environ.get(v)]
+        if self.check_env:  # before method(): gridstatus' EIA() and PJM() raise without a key
+            missing = load_keys(get(key).env)
             if missing:
                 raise MissingCredentials(
-                    f"{key} needs {', '.join(missing)} in the environment (see docs/usgrid.md)."
+                    f"{key} needs {', '.join(missing)} in the environment or in .env "
+                    "(see docs/usgrid-snapshots.md)."
                 )
+        dataset, func = self.method(key)
         kwargs = self.build_kwargs(dataset, func, date, end, params)
         frame = func(**kwargs)
         if frame is None or len(frame) == 0:

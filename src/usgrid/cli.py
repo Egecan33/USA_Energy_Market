@@ -17,8 +17,10 @@ from rich.table import Table
 
 from usgrid import catalog, settlement
 from usgrid.learn import PATH
+from usgrid.snapshot_cli import app as snapshot_app
 
 app = typer.Typer(help="US power market data, one call key per dataset.", no_args_is_help=True)
+app.add_typer(snapshot_app, name="snapshot")
 console = Console()
 
 

@@ -66,8 +66,9 @@ def test_snapshot_dataset_rejects_a_date(monkeypatch):
     assert len(c.call("eia-930-grid-monitor")) == 1
 
 
-def test_missing_key_is_named(monkeypatch):
+def test_missing_key_is_named(monkeypatch, tmp_path):
     monkeypatch.delenv("EIA_API_KEY", raising=False)
+    monkeypatch.chdir(tmp_path)  # a real .env in the repo must not answer
     c, _ = client()
     with pytest.raises(MissingCredentials, match="EIA_API_KEY"):
         c.call("eia-930-grid-monitor")

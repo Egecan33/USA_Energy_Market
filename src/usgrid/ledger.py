@@ -61,7 +61,7 @@ class Ledger:
             "params": _norm(params),
             "fetched_at": fetched_at.isoformat(),
             "rows": int(len(frame)),
-            "path": str(path.relative_to(self.root)),
+            "path": path.relative_to(self.root).as_posix(),
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
             "versions": _versions(),
         }
