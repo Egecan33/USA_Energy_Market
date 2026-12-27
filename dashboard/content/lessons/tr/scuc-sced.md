@@ -150,10 +150,10 @@ Saat saat takvim `piyasa-takvimi` dersindedir.
 | 2025-12-05 | ERCOT | RTC+B: SCED enerji ve yan hizmeti birlikte çözer, ORDC adder yerine ASDC (ancillary service demand curve) gelir, ESR state of charge SCED'e girer | Yürürlükte (ikincil kaynak) |
 | 2026-04-01 | SPP | Batı Enterkoneksiyonuna genişleme. Fiyatlama Balancing Authority Area bazında $MEC_b$ kullanır | Yürürlükte |
 | 2026-05-01 | CAISO | EDAM PacifiCorp ile başladı, Portland General Electric 2026-10-01'de katıldı. LMP formülüne etkisi okunamadı | Basın kaynağı |
-| 2026-07-28 | PJM | M11 Rev. 137 | Yürürlükte |
+| 2026-07-28 | PJM | M11 Rev. 137 | 2026-12-01'de yerini Rev. 138 aldı |
 | 2026-10-16 | SPP | Protocols v120a: bekleyen değişiklikler | FERC onayı bekliyor. Bu ders yürürlükteki v120'yi kullanır |
 | 2026 | PJM | Rüzgar ve güneşin gerçek zaman motorlarında dispatch'i (ER26-852-000) | Devam ediyor (arama özeti) |
-| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2, Regulation-Up ve Regulation-Down ayrılır | Planlı. 2026-10-28 oylamasının sonucu doğrulanmadı |
+| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2, Regulation-Up ve Regulation-Down ayrılır | Yürürlükte |
 
 ## Hesap
 

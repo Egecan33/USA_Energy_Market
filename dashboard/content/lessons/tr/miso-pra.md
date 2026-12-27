@@ -3,14 +3,20 @@ id: miso-pra
 track: kapasite
 title: "MISO: mevsimsel müzayede ve RBDC"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 sources:
   - title: "MISO BPM-011 Resource Adequacy, r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
     section: "§2.3, §2.4, §3.2.1, §4.2.1.6, §5.1, §5.3.1, §5.3.2, §5.3.2.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
+  - title: "MISO Tariff, Module E-1 Resource Adequacy (dosya tarihi 2026-12-21)"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_E-1_-_Resource_Adequacy.pdf"
+    section: "§69A.7.1 (2026-03-01), §69A.7.6 (2026-03-01), §69A.7A (2024-06-03), §69A.9.1 (2026-10-18), §69A.10 (2024-06-03)"
+  - title: "MISO Tariff, Module A Common Tariff Provisions"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_A_-_Common_Tariff_Provisions.pdf"
+    section: "§1.Z tanımları: ZRC Near-Shortage Conditions (2026-10-18)"
   - title: "MISO, 2026 Planning Resource Auction Results, 2026-04-28"
     url: "https://cdn.misoenergy.org/2026%20Planning%20Resource%20Auction%20Results754649.pdf"
     section: "Key Highlights"
@@ -25,13 +31,16 @@ sources:
     section: "Planlama yılı klasörleri"
   - title: "PJM Open Access Transmission Tariff, Attachment DD (Reliability Pricing Model)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "§5.10(a)(i) (2026-04-29, ER26-1556)"
+    section: "§5.10(a)(i) (2026-10-31, ER26-3661)"
+  - title: "PJM 2029/2030 Base Residual Auction Report (2026-12-22)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "Table 1 notları: takvim, tavan ve taban"
   - title: "PJM 2026 ELCC/RRS raporu, LOLP Model and ELCC Class Ratings"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
     section: "Tablo 25"
   - title: "NYISO Market Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§5.14.1.2.1 (2026-08-25, ER26-2959)"
+    section: "§5.10.1, §5.10.2 (2026-06-28, ER26-1431), §5.14.1.2.1 (2026-11-30, ER26-3893)"
   - title: "FERC, 194 FERC ¶ 61,249, ER26-925-000, 2026-03-30 (ISO-NE prompt capacity market)"
     url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
     section: "Annual Capacity Auction kabulü"
@@ -185,7 +194,7 @@ Adım 1 iki senaryoyu ayrı çözer ve $u_r$'yi seçer. Adım 2 seçilen eğrile
 
 ERZ fiyatı aynı mantıkla kurulur, ama subregion gölge fiyatları shift factor ile ağırlanır (4.11.b). Bir not: manual kendisini bilgilendirici sayar, Tariff ile çelişirse Tariff geçerlidir.
 
-Bir LRZ birden çok mevsimde kıtlığa veya yakın kıtlığa düşerse 4.12 ve 4.13 devreye girer. Amaç, yerel açığın yıl içinde birkaç kez tam CONE ödetmesini engellemektir. Geçmişte bu riskin somut örneği var: Zone 5, 2024/25 PRA'da spring ve fall'da açık verdi, yıllık fiyatı CONE'un %102'sine çıktı. IMM bunu verimsiz yüksek buluyor ve 1-in-100 kriterinin olduğu mevsimlerde kesinti riskinin çok düşük kaldığını söylüyor. LRZ düzeyinde eğri yoktur. IMM böyle bir eğri öneriyor (2025 State of the Market Report, s.122). IMM'nin durum notuna göre MISO kaygıya katılıyor ve RBDC'nin ilk yılından sonra eğimli zone eğrilerini değerlendirmeyi planladı.
+Bir LRZ birden çok mevsimde kıtlığa veya yakın kıtlığa düşerse 4.12 ve 4.13 devreye girer. Yakın kıtlık, tekliflerin LCR'yi karşıladığı ama fiyatın günlük CONE'u (CONE/365; Tarife Module A) aştığı durumdur. Amaç, yerel açığın yıl içinde birkaç kez tam CONE ödetmesini engellemektir. Düşen fiyat takas olmuş bir teklifin maliyetini karşılamazsa satıcı ZRC Offer Revenue Sufficiency Credit alabilir, bunu o LRZ'deki LSE'ler öder (Tarife §69A.7.6). Geçmişte bu riskin somut örneği var: Zone 5, 2024/25 PRA'da spring ve fall'da açık verdi, yıllık fiyatı CONE'un %102'sine çıktı. IMM bunu verimsiz yüksek buluyor ve 1-in-100 kriterinin olduğu mevsimlerde kesinti riskinin çok düşük kaldığını söylüyor. LRZ düzeyinde eğri yoktur. IMM böyle bir eğri öneriyor (2025 State of the Market Report, s.122). IMM'nin durum notuna göre MISO kaygıya katılıyor ve RBDC'nin ilk yılından sonra eğimli zone eğrilerini değerlendirmeyi planladı.
 
 ### Akreditasyon: MW'ın kendisi
 
@@ -243,7 +252,7 @@ $$FinalPRMR_{LSE}=\sum_{LBA}(CPDf-FRP+FRS)\times(1+TL\%)\times(1+PRM_{RTO}+Adder
 
 CDC, LSE'nin müzayede açılmadan seçtiği bir kaçıştır. Geliri CDC ödemeyen LSE'lere pro rata dağıtılır. Zone kendi LCR'ını kaçırdıysa gelir yalnız o zone'daki LSE'lere gider. MISO CDC'yi sonuçlardan sonraki ilk iş günü uygular.
 
-Opt Out seçen LSE eğriden çıkar. Karşılığında yükümlülüğü PRM artı adder olarak sabitlenir. Adder ilk yıl belirlenir ve seçim o yıl ile sonraki iki PRA'yı kapsar. Eyaletin perakende düzenleyicisi (RERRA) izin vermelidir. LSE'nin RERRA'larından biri bile hayır derse MISO seçimi reddeder (§5.3.2.2). LSE her mevsim için ZRC gösterir. Bu yolu seçince başka katılım yolu kullanamaz, fazla ZRC'sini ise müzayedeye koyabilir. ZRC yetmezse açık CDC'ye girer.
+Opt Out seçen LSE eğriden çıkar. Karşılığında yükümlülüğü PRM artı adder olarak sabitlenir. Adder ilk yıl belirlenir ve seçim o yıl ile sonraki iki PRA'yı kapsar. Eyaletin perakende düzenleyicisi (RERRA) seçimi durdurabilir. Yanıt için 20 iş günü vardır ve Tarife §69A.9.1(e)'ye göre yanıt gelmezse seçim kabul edilmiş sayılır. Ret gelirse Tarife seçimi yalnız o düzenleyicinin altındaki yük için reddeder, BPM-011 §5.3.2.2 ise tek bir ret ile bütün talebin reddedildiğini yazar. Çelişkide Tarife geçerlidir. Eyaleti kendi PRM'ini koyan bir LSE Opt Out seçemez. LSE her mevsim için ZRC gösterir. Bu yolu seçince başka katılım yolu kullanamaz, fazla ZRC'sini ise müzayedeye koyabilir. ZRC yetmezse açık için RBDC Opt Out Deficiency Charge öder, çarpan yine 2.748'dir.
 
 Müzayedenin temizlediği MW şu sırayla paylaşılır (§5.6): önce Opt Out LSE'leri, sonra eyaletin kendi PRM'ini koyduğu LSE'ler, en son kalanlar tahmin paylarıyla. Yani eğrinin fazla temizlediği MW'ı üçüncü grup taşır.
 
@@ -251,8 +260,8 @@ Müzayedenin temizlediği MW şu sırayla paylaşılır (§5.6): önce Opt Out L
 
 | Konu | MISO | PJM | NYISO | ISO-NE |
 |---|---|---|---|---|
-| Vade | Prompt, yaklaşık bir ay | Forward, yaklaşık 23 aya sıkıştı | Aylık spot | Yeni Annual Capacity Auction prompt, ilk Mayıs 2028 |
-| Ürün | Dört mevsim | Yıllık | Aylık, tek yıllık gereksinim | Sezonluk aşama henüz başvurulmadı |
+| Vade | Prompt, yaklaşık bir ay | Forward, sıkışmış: 2028/29 için yaklaşık 23, 2029/30 için 30 ay | Aylık spot | Yeni Annual Capacity Auction prompt, ilk Mayıs 2028 |
+| Ürün | Dört mevsim | Yıllık | Aylık. Tek yıllık gereksinim, 2027/28'den itibaren yaz ve kış için ayrı | Sezonluk aşama henüz başvurulmadı |
 | Eğri şekli | MRI × katsayı | İdari, parçalı doğru | Düz çizgi, sıfır geçişli | MRI eğrileri, MISO'ya en yakın |
 | Tavan | Mevsimde 1 × CONE | 2028/29 ve 2029/30 için collar | 1.5 × peaker maliyeti | Kaynak okunmadı |
 | Çıkış yolu | CDC, FRAP, Opt Out | Fixed Resource Requirement | Kaynak okunmadı | Kaynak okunmadı |
@@ -390,7 +399,7 @@ BPM-011 §5.6 Örnek 1, sistem 100 MW: LSE A Opt Out, 15 MW. LSE B 50 MW, LSE C 
 
 **Mevsim LOLE'lerini toplayıp 0.1 beklemek.** 2026/27 toplamı 0.110'dur. Hedef summer'da 0.10, diğer mevsimlerde taban 0.01 olarak raporlanır. Çalışma yıllık kalibrasyondan sonra fall ve spring'i ayrıca kritere çeker.
 
-**2025/26 fiyatlarını kesin saymak.** MISO Ağustos 2025'te LOLE modelleme hatası buldu ve müzayedeyi yeniden uzlaştırdı. IMM buna karşı çıkıyor: yeniden uzlaştırmanın daha zayıf, yaklaşık "one day in 5 years" hedefli bir müzayedeye dayandığını söylüyor.
+**2025/26 fiyatlarını kesin saymak.** MISO sonuçları yayımladıktan sonra LOLE modelinde bir hata buldu ve müzayedeyi Ağustos 2025'te yeniden uzlaştırdı. IMM buna karşı çıkıyor: yeniden uzlaştırmanın daha zayıf, yaklaşık "one day in 5 years" hedefli bir müzayedeye dayandığını söylüyor.
 :::
 
 ## Veride nerede görürsün
@@ -407,7 +416,7 @@ Kamuya açık belgeler MISO'nun Resource Adequacy sayfasında (`misoenergy.org/p
 | Teklifler | RA sayfası | ZRC fiyat-miktar çiftleri, isimsiz, müzayededen bir ay sonra |
 | Satın alma ve fazla | IMM State of the Market | Tablo 14, Tablo 15: `Capacity Procured`, `Offered Not Cleared`, `LOLE Target`, `Excess Cleared` |
 
-**2027/28 takvimi (Appendix K).** 2026-12-15 adder ve ilk UCAP/ISAC oranı. 2027-01-15 ilk Opt Out planı. 2027-02-17 RERRA'nın Opt Out planını reddetmesi için son gün. 2027-03-10 LSE Opt Out planını teyit eder. 2027-03-19 son ön PRA verisi. 2027-03-26, 08:00 EPT pencere açılır. 2027-03-31, 18:00 EPT kapanır. 2027-04-28 sonuçlar. 2027-04-29 CDC uygulanır. 2027-05-28 teklif ayrıntıları.
+**2027/28 takvimi (Appendix K).** 2026-12-15 adder ve ilk UCAP/ISAC oranı. Kamuya açık Resource Adequacy sayfası 2026-12-28'de ikisine de bağlantı vermiyordu, bu yüzden değerleri burada yok. 2027-01-15 ilk Opt Out planı. 2027-02-17 RERRA'nın Opt Out planını reddetmesi için son gün. 2027-03-10 LSE Opt Out planını teyit eder. 2027-03-19 son ön PRA verisi. 2027-03-26, 08:00 EPT pencere açılır. 2027-03-31, 18:00 EPT kapanır. 2027-04-28 sonuçlar. 2027-04-29 CDC uygulanır. 2027-05-28 teklif ayrıntıları.
 
 Herkese açık olmayanlar: LSE bazında Final PRMR, Initial PRMR ve birim SAC'ı Module E Capacity Tool (MECT) içindedir, giriş ister. PRA kalemleri katılımcının ekstresinde görünür. CDC hacmi için kamuya açık bir kaynak bulunamadı. MISO'nun market report kataloğunda PRA raporu görülmedi, bilinen bir Python istemcisi de yok.
 :::

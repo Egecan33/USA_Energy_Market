@@ -70,8 +70,8 @@ Bunlar ders yazarlarının boşluk olarak bırakacağı, varsayımla doldurmayac
   kodundan.
 - **ISO-NE.** Ek A (azaltım), III.13 (kapasite) ve III.14 (regülasyon) okunamadı. CAR-SA öneridir.
 - **SPP.** Attachment AA, güncel PRM, eksiklik dolar formülü, TCR ve ARR protokolleri.
-- **PJM.** Kayıp duyarlılık denklemi, BORCA ayrıntısı, yıl sonu FTR uplift'i, Manual 21B,
-  regülasyon Phase 2. İki çelişki notta açık: §5.10 nokta 2 ve PAI oranındaki Net CONE.
+- **PJM.** Kayıp duyarlılık denklemi, BORCA ayrıntısı, yıl sonu FTR uplift'i, Manual 21B.
+  İki çelişki notta açık: §5.10 nokta 2 ve PAI oranındaki Net CONE.
 - **MISO.** Module E-1, Schedule 28 LOLP tablosu, Schedule 29A.
 - **Gaz.** CME Bölüm 220 ve Henry Hub son uzlaştırma yöntemi, Inside FERC ve Gas Daily
   algoritmaları, Kaliforniya OFO kuralları. Boru hattı kuralları dört Kinder Morgan tarifesinden
@@ -170,8 +170,8 @@ Bunlar ders yazarlarının boşluk olarak bırakacağı, varsayımla doldurmayac
 | Calculation 3.1: the opportunity cost identity | `ortak-optimizasyon` | tam | E1, E2 MISO'nun yayımladığı örnekler, E3, lab `rezerv-kitlik` |
 | A note on the limits of the identity | `ortak-optimizasyon` | tam | E3'ün iki rejimi |
 | Calculation 4.1: the Order 755 requirement | `regulasyon-pjm` | tam | Kural, denklem değil |
-| Calculation 4.2: PJM regulation today (Phase 1 rules, since 2025-10-01) | `regulasyon-pjm` | tam | E6 |
-| Calculation 4.3: the PJM redesign | `regulasyon-pjm` | kısmi | Phase 2 kuralları okunamadı, plan tarihi 2026-12-01 |
+| Calculation 4.2: PJM regulation today (Phase 1 rules, since 2025-10-01) | `regulasyon-pjm` | tam | E6. Ders 2026-12-28'de Phase 2 kurallarına geçti, Phase 1 tarih tablosunda |
+| Calculation 4.3: the PJM redesign | `regulasyon-pjm` | tam | M11 Rev. 138, M12 Rev. 58, M28 Rev. 105, yürürlük 2026-12-01 |
 | Calculation 4.4: NYISO regulation capacity and movement | `regulasyon-diger` | tam | NYISO MST |
 | Calculation 4.5: MISO regulation and mileage | `regulasyon-diger` | tam | RDF güncel değeri bulunamadı |
 | Calculation 4.6: SPP mileage | `regulasyon-diger` | kısmi | Mileage kuralı okundu, uzlaştırma kılavuzu okunmadı |

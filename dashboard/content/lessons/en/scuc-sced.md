@@ -152,10 +152,10 @@ The hour-by-hour schedule is in the `piyasa-takvimi` lesson.
 | 2025-12-05 | ERCOT | RTC+B: SCED solves energy and ancillary services together, ASDC (ancillary service demand curve) replaces the ORDC adder, and ESR state of charge enters SCED | In effect (secondary source) |
 | 2026-04-01 | SPP | Expansion into the Western Interconnection. Pricing uses $MEC_b$ by Balancing Authority Area | In effect |
 | 2026-05-01 | CAISO | EDAM started with PacifiCorp, and Portland General Electric joined on 2026-10-01. The effect on the LMP formula could not be read | Press source |
-| 2026-07-28 | PJM | M11 Rev. 137 | In effect |
+| 2026-07-28 | PJM | M11 Rev. 137 | Replaced by Rev. 138 on 2026-12-01 |
 | 2026-10-16 | SPP | Protocols v120a: pending changes | Awaiting FERC approval. This lesson uses v120, the text in effect |
 | 2026 | PJM | Dispatch of wind and solar in the real-time engines (ER26-852-000) | In progress (search summary) |
-| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2 splits Regulation-Up and Regulation-Down | Planned. The outcome of the 2026-10-28 vote is not verified |
+| 2026-12-01 | PJM | M11 Rev. 138: Regulation Redesign Phase 2 splits Regulation-Up and Regulation-Down | In effect |
 
 ## Calculation
 

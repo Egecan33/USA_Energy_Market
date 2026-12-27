@@ -4,12 +4,12 @@ track: kapasite
 title: "Scarcity performance: PAI and Pay-for-Performance"
 minutes: 25
 status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [pai-ceza]
 source_metadata_lang: tr
 sources:
-  - title: "PJM OATT, Attachment DD (sayfa tarihi 2026-06-27, ER26-2319-000)"
+  - title: "PJM OATT, Attachment DD (§10A sayfa tarihi 2026-11-08, ER26-3734-001; §10B 2026-06-27, ER26-2319-000)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "§10A(c), (e), (f-1), (g); §10B(b), (c), (d)"
   - title: "PJM Manual 18: The Capacity Market, Rev. 63 (2026-09-24)"
@@ -24,6 +24,9 @@ sources:
   - title: "PJM 2029/2030 Planning Period Parameters for the BRA"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Net CONE, $/MW-Day, ICAP Price"
+  - title: "PJM 2028/2029 Planning Period Parameters for the BRA (2026-07-27)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-planning-period-parameters-for-base-residual-auction.xlsx"
+    section: "Net CONE, $/MW-Day, ICAP Price: RTO, COMED, DOM"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Section 5"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec5.pdf"
     section: "BR × UCAP örneği, PAI eleştirisi"
@@ -33,6 +36,15 @@ sources:
   - title: "ISO-NE Market Rule 1, Sections 13 and 14 (sayfa tarihi 2026-10-01, ER26-3379-000)"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
     section: "III.13.7.2.1, III.13.7.2.3, III.13.7.2.5, III.13.7.2.A, III.13.7.3.1, III.13.7.3.2, III.13.7.4"
+  - title: "ISO-NE Market Rule 1, Sections 1 to 12 (sayfa tarihi 2026-11-01, ER26-105-000)"
+    url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
+    section: "III.2.7A(c), PDF s. 116"
+  - title: "FERC, 196 FERC ¶ 61,172, ER26-3047 (2026-08-31)"
+    url: "https://www.iso-ne.com/static-assets/documents/100038/er26-3047-000.pdf"
+    section: "3,500 dolarlık oranın kabulü, yürürlük 2026-09-01"
+  - title: "FERC, 196 FERC ¶ 61,252, ER26-3379 (2026-09-30)"
+    url: "https://www.iso-ne.com/static-assets/documents/100040/er26-3379-000.pdf"
+    section: "System-Backed Export Charge kabulü, yürürlük 2026-10-01"
   - title: "ISO-NE, PfP ve CAR-SA etkileşimi sunumu (2026-06)"
     url: "https://www.iso-ne.com/static-assets/documents/100036/a04j_2026_06_09-11_mc_rc_carsa_interactions_pfp_presentation.pdf"
     section: "2025-06-24 olayı, stop-loss, oran tavanı"
@@ -74,7 +86,7 @@ quiz:
     why: "The cap pushes the sum of scores to +1,680 MW, so credits exceed charges. III.13.7.4(a) takes the missing money out of positive scores on a monthly basis. The effective rate is 3,500 × 1,500 / 3,180 = 1,651 dollars. The 3,500 answer calculates as if there were no cap."
 ---
 
-A capacity payment is money paid in advance. A resource takes it for a promise: "I will be here when the system is tight." In PJM, the interval where that promise is tested is called a Performance Assessment Interval (PAI). In ISO-NE, the Pay-for-Performance (PfP) rule does the same job. In both markets, every five-minute emergency interval compares each resource with the MW the system expects from it. The difference changes hands between resources at a very high rate. PJM's rate for 2028/29 is 3,130.45 dollars/MWh. ISO-NE's has been 3,500 dollars/MWh since 2026-09-01. During Winter Storm Elliott, PJM charged 1.80 billion dollars over 277 intervals, equal to 45 percent of that year's RPM credits. A capacity model has to price this exposure along with the clearing price.
+A capacity payment is money paid in advance. A resource takes it for a promise: "I will be here when the system is tight." In PJM, the interval where that promise is tested is called a Performance Assessment Interval (PAI). In ISO-NE, the Pay-for-Performance (PfP) rule does the same job. In both markets, every five-minute emergency interval compares each resource with the MW the system expects from it. The difference changes hands between resources at a very high rate. PJM's rate for 2028/29 is 3,130.45 dollars/MWh on the RTO reading (the warning below explains it). ISO-NE's has been 3,500 dollars/MWh since 2026-09-01. During Winter Storm Elliott, PJM charged 1.80 billion dollars over 277 intervals, equal to 45 percent of that year's RPM credits. A capacity model has to price this exposure along with the clearing price.
 
 ## How it works
 
@@ -92,7 +104,7 @@ The mechanism has five steps, and they run in the same order in both markets.
 
 **The ISO-NE trigger (III.13.7.2.1).** A Capacity Scarcity Condition begins when the reserve price reaches the Reserve Constraint Penalty Factor (RCPF) of one of three requirements: Minimum Total Reserve (1,000 dollars), Ten-Minute Reserve (1,500 dollars), Zonal Reserve (250 dollars). The 250 dollar factor on Total Reserve and the 50 dollar factor on Ten-Minute Spinning do not start a condition. Nor does an RCPF that comes only from a ramp limit that does not bind the energy dispatch.
 
-**The debate.** PJM's independent market monitor (IMM) writes that PAI "can never approach the effectiveness of the energy market" and that Elliott showed how weak these incentives are. ISO-NE's monitor says PfP creates "outsized risks from modest shortages" and recommends a rate that rises with the depth of the shortage. The trigger is another weak point. During Winter Storm Fern (2026-01-25), on the IMM's CBL metric, DR resources delivered 1,538 MWh of an expected 2,649 MWh, or 58.1 percent. No PAI was declared, so no charge followed.
+**The debate.** PJM's independent market monitor (IMM) writes that PAI "can never approach the effectiveness of the energy market" and that Elliott showed how weak these incentives are. ISO-NE's external monitor (EMM) says PfP creates "outsized risks from modest shortages" and recommends a rate that rises with the depth of the shortage. The trigger is another weak point. During Winter Storm Fern (2026-01-25), on the IMM's CBL metric, DR resources delivered 1,538 MWh of an expected 2,649 MWh, or 58.1 percent. No PAI was declared, so no charge followed.
 
 ## Calculation
 
@@ -107,7 +119,7 @@ $$Short_{r,i}=\max(Exp_{r,i}-Act_{r,i},\,0)$$
 
 $$Rate=\frac{NetCONE^{ICAP}\times D/30}{N},\qquad Charge_{r,i}=Short_{r,i}\times Rate$$
 
-$$\sum_i Charge_{r,i}\le 1.5\times RCP\times UCAP^{max}_r\times D$$
+$$\sum_i Charge_{r,i}+\sum Charge^{NC}_{r}\le 1.5\times RCP\times UCAP^{max}_r\times D$$
 
 $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qquad Credit_{r,i}=\frac{Bonus_{r,i}}{\sum_r Bonus_{r,i}}\times Pool_i$$
 :::
@@ -127,7 +139,8 @@ $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qqua
 | $D$ | Days in the Delivery Year | days | §10A(e) |
 | $N$ | Settlement intervals in an hour, 12 | intervals/hour | §10A(e) |
 | $Rate$ | Non-Performance Charge Rate. \$/MWh before dividing by $N$, \$/MW-interval after | \$/MW-interval | §10A(e) |
-| $RCP$ | Resource Clearing Price. The RPM Base Residual Auction (BRA) clearing price | \$/MW-day UCAP | §10A(f-1) |
+| $Charge^{NC}_r$ | Non-Curtailment Charge, next section. It shares the same annual limit | \$ | §10A(f-1), §10B |
+| $RCP$ | Resource Clearing Price. The RPM Base Residual Auction (BRA) clearing price of the LDA where the resource sits | \$/MW-day UCAP | §10A(f-1) |
 | $UCAP^{max}_r$ | Highest commitment up to the end of the month | MW | §10A(f-1) |
 | $Sched_{r,i}$ | The MW at which PJM scheduled the unit. LMP Desired MW for a self-scheduled unit | MW | §10A(g), M18 |
 | $Pool_i$ | Charges collected in the interval | \$ | §10A(g) |
@@ -144,7 +157,7 @@ A resource with no capacity commitment has an Expected level of zero, so every M
 | 2028/29, DOM LDA | 135.151 | 1,644.34 | 137.03 |
 
 ::: dikkat
-Which Net CONE sets the rate is an open question. Tariff §10A(e) says "for the LDA and Delivery Year". Manual 18 §8.4A and §9.1.10 say RTO Net CONE after 2025/26. The manual's revision note explains the change as made "to reflect RTO instead of LDA net CONE from previous tariff change". The tariff outranks the manual, but the manual is the more recent statement. This lesson uses RTO. The difference is large: the ComEd rate is 1.77 times the RTO rate, and DOM's is 0.53 times. Confirm with PJM before calculating real money. An LDA, Locational Deliverability Area, is a capacity zone.
+Which Net CONE sets the rate is an open question. Tariff §10A(e) says "for the LDA and Delivery Year". Manual 18 §8.4A and §9.1.10 say RTO Net CONE after 2025/26. The manual's revision note explains the change as made "to reflect RTO instead of LDA net CONE from previous tariff change". The tariff outranks the manual. PJM reissued the §10A page on 2026-11-08, after that manual revision, and the page still says LDA. We found no filing or PJM document that settles the conflict, checked again on 2026-12-28, and this is why the lesson is still a draft. The numbers here use RTO, the reading in PJM's own settlement manual. The difference is large: the ComEd rate is 1.77 times the RTO rate, and DOM's is 0.53 times. Confirm with PJM before calculating real money. An LDA, Locational Deliverability Area, is a capacity zone.
 :::
 
 ::: dikkat
@@ -199,7 +212,7 @@ $$StopLoss=MaxCSO\times\left[3\times(FCA_{cp}-FCA_{sp})-12\times FCA_{cp}\right]
 | $Base_r$ | Monthly Capacity Base Payment, $CSO\times$ clearing price | \$ | III.13.7.1 |
 | $FCA_{sp}$ | Forward Capacity Auction Starting Price. For the limit, $CSO$ is converted to kW | \$/kW-month | III.13.7.3.1 |
 | $FCA_{cp}$ | FCA clearing price | \$/kW-month | III.13.7.3.2 |
-| $MaxCSO$ | The highest CSO in the calculation. The name and the kW unit are the notes' reading | kW | III.13.7.3.2 |
+| $MaxCSO$ | The highest CSO in the calculation. The tariff takes the highest monthly CSO in the commitment period so far. The kW unit is our reading | kW | III.13.7.3.2 |
 
 | Period | PPR, \$/MWh |
 |---|---:|
@@ -235,7 +248,7 @@ $$Charge=NetSBE\times PPR$$
 The charge is negative and does not count as a Capacity Performance Payment. Here too the rule does not write the 5/60 conversion, and the example uses the same reading.
 
 ::: dikkat
-Watch for the old rate. On 2026-11-01, ISO-NE's FCM parameter page still showed 9,337 dollars for 2026-27. The text of tariff III.13.7.2.5 is clear: "Thereafter, the Capacity Performance Payment Rate shall be \$3500/MWh". A tariff outranks a web table, but the filing that changed the rate was not read. Confirm with ISO-NE before calculating real money. A model built on 9,337 is inflated 2.67 times.
+Watch for the old rate. On 2026-12-28, ISO-NE's FCM parameter page still showed 9,337 dollars for 2026-27 and 2027-28. The text of tariff III.13.7.2.5 is clear: "Thereafter, the Capacity Performance Payment Rate shall be \$3500/MWh". A tariff outranks a web table, and FERC accepted the new rate on 2026-08-31, effective 2026-09-01 (196 FERC ¶ 61,172). A model built on 9,337 is inflated 2.67 times.
 :::
 
 ### How the markets differ
@@ -263,12 +276,12 @@ For other markets the notes say this. MISO has no equivalent mechanism: cleared 
 |---|---|---|
 | 2022-12 | During Elliott the annual limit was 1.5 × Net CONE. Today it is 1.5 × the BRA price | Changed |
 | 2025-06-24 | ISO-NE had a Capacity Scarcity Condition. Some resources hit the monthly stop-loss. Per the June 2026 presentation, none has hit the annual limit | Historical |
-| 2026-01 | FERC ruled on a BR cap for ISO-NE in EL25-106. The order itself was not read | Order |
+| 2026-01 | FERC granted a generator complaint in part (EL25-106) and ordered ISO-NE to cap BR at 1.0. This comes from ISO-NE's June 2026 presentation; the order itself was not read | Order |
 | 2026-03-31 | CAR-PD took effect. The auction moves to about one month before delivery. PfP rules did not change. The first Annual Capacity Auction is in May 2028, for 2028/29 | In effect |
 | 2026-06-27 | PJM §10B arrived, applying from 2028/29 | New |
 | 2026-09-01 | ISO-NE rate fell from 9,337 to 3,500 dollars | In effect |
-| 2026-10-01 | ISO-NE tariff pages carry the BR cap, ER26-3379-000. The FERC acceptance order was not read | In the text |
-| 2027 Q2 target | CAR-SA proposal: the BR cap stays at 1, a seasonal stop-loss of "two times its maximum monthly net loss" replaces the annual stop-loss, and the monthly limit stays the same | Proposal; FERC filing expected by year-end |
+| 2026-10-01 | ISO-NE's System-Backed Export Charge took effect (ER26-3379, 196 FERC ¶ 61,252). The tariff pages with this date also carry the BR cap | In effect |
+| 2027 Q2 target | CAR-SA proposal: the BR cap stays at 1, a seasonal stop-loss of "two times its maximum monthly net loss" replaces the annual stop-loss, and the monthly limit stays the same | Proposal; on 2026-12-28 ISO-NE's project page still said the filing is expected in Q4 2026 |
 
 ## Example
 

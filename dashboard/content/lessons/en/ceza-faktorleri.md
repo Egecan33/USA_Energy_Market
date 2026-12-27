@@ -277,7 +277,7 @@ The offer cap comes from FERC Order 831: the higher of \$1,000 and verified cost
 | 2026-10-16 | SPP | Protocols version 120 |
 | 2026-10-23 | ISO-NE | First positive floor in the strike rows in the notes, \$270.17 |
 | 2026-11-01 | ISO-NE | Market Rule 1 pages carry this date, ER26-105-000. What the docket changed was not determined |
-| 2026-12-01 | PJM | Regulation Phase 2 planned, delayed from 2026-10-01 |
+| 2026-12-01 | PJM | Regulation Phase 2 in effect: separate RegUp and RegDn products (M11 Rev. 138) |
 
 ## Example
 

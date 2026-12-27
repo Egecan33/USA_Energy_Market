@@ -434,7 +434,7 @@ PJM alan adları API Guide'dan ve gridstatus kodundan gelir. PJM API burada anah
 ::: dikkat
 **Yakın değişiklikler, 2026-11-01 itibarıyla.**
 
-- **PJM, 2026-12-01.** Regulation Redesign Phase 2 yürürlüğe girer, tarih 2026-10-01'den ertelendi. RegUp ve RegDn ayrılır. Data Miner 26.12 dört yeni besleme ekler, yan hizmet LMP beslemelerinde birleşik etiketleri kaldırır. Eski adı okuyan kod kırılır. Sürüm 25.09 zaten `reg_prices` sütunlarını yeniden adlandırdı.
+- **PJM, 2026-12-01.** Regulation Redesign Phase 2 yürürlüğe girdi. RegUp ve RegDn artık ayrı üründür. Aynı gün canlıya geçen Data Miner 26.12 dört yeni besleme ekledi, yan hizmet LMP beslemelerinde birleşik etiketleri kaldırdı. Eski adı okuyan kod kırılır. Sürüm 25.09 zaten `reg_prices` sütunlarını yeniden adlandırdı.
 - **MISO rapor planı, belirsiz.** MISO fiyat ve yük raporlarını kaldırma planını durdurdu, ama FAQ hâlâ "will eventually discontinue" der. İki metin de tarihsizdir. Yalnız `docs.misoenergy.org` üstüne kurulan bir boru hattı bir gün kaynağını kaybedebilir.
 - **gridstatus 0.37.0 (2026-10-23).** PyPI sürümü MISO'nun anahtarlı ağ geçidine bağlanamaz, çünkü sertifika demeti eskidir. Düzeltme yalnız `main` dalındadır. PJM için `PJM_API_KEY` ister. Kodda PJM sitesinden alınmış gömülü bir anahtar vardır, onu kullanma.
 - **Sürümsüz değişim.** PJM 2025-11-19'da `day_gen_capacity` verisini 2012'den yeniden yükledi, bu beslemede `version_nbr` yok. Yani geçmiş sürüm izi bırakmadan değişebilir. Çektiğin dosyayı çekim tarihi, `Last-Modified` ve varsa `version_nbr` ile sakla.

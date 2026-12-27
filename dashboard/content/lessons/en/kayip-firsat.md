@@ -188,7 +188,7 @@ $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_
 | $OC^{intra}$, $OC^{shoulder}$ | M28's two opportunity cost terms, not broken out here | \$/hour |
 | $C^{cap}$, $C^{mile}$ | Capability and mileage credits | \$, 5 minutes |
 
-On the regulation side the rule is new and still moving. Under Phase 1, which started on 2025-10-01, LOC tracks the Tracking Ramp-Limited Desired MW. Phase 2, according to the IMM, was pushed back from 2026-10-01 to 2026-12-01, so it is not yet live as of this date. If the interval performance score is below 25 percent, both the credit and the LOC are zero.
+On the regulation side the rule is new. Since Phase 1, which started on 2025-10-01, LOC tracks the Tracking Ramp-Limited Desired MW. Phase 2 took effect on 2026-12-01 (M11 Rev. 138, M28 Rev. 105) and split regulation into RegUp and RegDn: LOC is priced separately for each, and settlement computes one LOC credit over both. If a resource holds one product and its interval performance score is below 25 percent, both the credit and the LOC are zero. With both products, the LOC test uses the MW-weighted average score.
 
 ### How the US markets differ
 

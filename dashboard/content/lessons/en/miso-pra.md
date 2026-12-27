@@ -3,15 +3,21 @@ id: miso-pra
 track: kapasite
 title: "MISO seasonal capacity auctions and RBDC"
 minutes: 25
-status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+status: dogrulandi
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
   - title: "MISO BPM-011 Resource Adequacy, r35, yürürlük 2026-10-01"
     url: "https://cdn.misoenergy.org/BPM-011%20Resource%20Adequacy110405.zip"
     section: "§2.3, §2.4, §3.2.1, §4.2.1.6, §5.1, §5.3.1, §5.3.2, §5.3.2.2, §5.4.1, §5.5.1 ila §5.5.8, §5.6, §5.8, Appendix G, Appendix K, Appendix M §1 ila §4, Appendix Y §1"
+  - title: "MISO Tariff, Module E-1 Resource Adequacy (dosya tarihi 2026-12-21)"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_E-1_-_Resource_Adequacy.pdf"
+    section: "§69A.7.1 (2026-03-01), §69A.7.6 (2026-03-01), §69A.7A (2024-06-03), §69A.9.1 (2026-10-18), §69A.10 (2024-06-03)"
+  - title: "MISO Tariff, Module A Common Tariff Provisions"
+    url: "https://docs.misoenergy.org/miso12-legalcontent/Module_A_-_Common_Tariff_Provisions.pdf"
+    section: "§1.Z tanımları: ZRC Near-Shortage Conditions (2026-10-18)"
   - title: "MISO, 2026 Planning Resource Auction Results, 2026-04-28"
     url: "https://cdn.misoenergy.org/2026%20Planning%20Resource%20Auction%20Results754649.pdf"
     section: "Key Highlights"
@@ -26,13 +32,16 @@ sources:
     section: "Planlama yılı klasörleri"
   - title: "PJM Open Access Transmission Tariff, Attachment DD (Reliability Pricing Model)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
-    section: "§5.10(a)(i) (2026-04-29, ER26-1556)"
+    section: "§5.10(a)(i) (2026-10-31, ER26-3661)"
+  - title: "PJM 2029/2030 Base Residual Auction Report (2026-12-22)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf"
+    section: "Table 1 notları: takvim, tavan ve taban"
   - title: "PJM 2026 ELCC/RRS raporu, LOLP Model and ELCC Class Ratings"
     url: "https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/2026-pjm-elcc-rrs.pdf"
     section: "Tablo 25"
   - title: "NYISO Market Services Tariff"
     url: "https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf"
-    section: "§5.14.1.2.1 (2026-08-25, ER26-2959)"
+    section: "§5.10.1, §5.10.2 (2026-06-28, ER26-1431), §5.14.1.2.1 (2026-11-30, ER26-3893)"
   - title: "FERC, 194 FERC ¶ 61,249, ER26-925-000, 2026-03-30 (ISO-NE prompt capacity market)"
     url: "https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf"
     section: "Annual Capacity Auction kabulü"
@@ -186,7 +195,7 @@ Step 1 solves the two scenarios separately and picks $u_r$. Step 2 clears with t
 
 The ERZ price is built the same way, but the subregion shadow prices are weighted by shift factors (4.11.b). One caveat: the manual calls itself informational, and where it conflicts with the Tariff, the Tariff governs.
 
-If an LRZ falls into shortage or near shortage in more than one season, 4.12 and 4.13 apply. The aim is to keep a local shortfall from charging full CONE several times in one year. There is a concrete past case of this risk: Zone 5 was short in spring and fall in the 2024/25 PRA, and its annual price rose to 102% of CONE. The IMM finds this inefficiently high and says loss-of-load risk stayed very low in the seasons that had a 1-in-100 criterion. There is no curve at the LRZ level. The IMM recommends one (2025 State of the Market Report, p.122). By the IMM's status note, MISO agrees with the concern and planned to evaluate sloped zonal curves after the RBDC's first year.
+If an LRZ falls into shortage or near shortage in more than one season, 4.12 and 4.13 apply. Near shortage means that the offers cover the LCR but the price is above the daily CONE (CONE/365; Tariff Module A). The aim is to keep a local shortfall from charging full CONE several times in one year. If the lower price leaves a cleared offer short of its costs, the seller can receive a ZRC Offer Revenue Sufficiency Credit, paid by the LSEs in that LRZ (Tariff §69A.7.6). There is a concrete past case of this risk: Zone 5 was short in spring and fall in the 2024/25 PRA, and its annual price rose to 102% of CONE. The IMM finds this inefficiently high and says loss-of-load risk stayed very low in the seasons that had a 1-in-100 criterion. There is no curve at the LRZ level. The IMM recommends one (2025 State of the Market Report, p.122). By the IMM's status note, MISO agrees with the concern and planned to evaluate sloped zonal curves after the RBDC's first year.
 
 ### Accreditation: the MW itself
 
@@ -244,7 +253,7 @@ $$FinalPRMR_{LSE}=\sum_{LBA}(CPDf-FRP+FRS)\times(1+TL\%)\times(1+PRM_{RTO}+Adder
 
 The CDC is an exit the LSE chooses before the auction opens. Its revenue is shared pro rata among the LSEs that did not pay the CDC. If the zone missed its own LCR, the revenue goes only to the LSEs in that zone. MISO applies the CDC on the first business day after results.
 
-An LSE that chooses Opt Out leaves the curve. In return, its obligation is fixed at the PRM plus the adder. The adder is set in the first year, and the election covers that year and the next two PRAs. The state retail regulator (RERRA) must authorize it; if any one of the LSE's RERRAs says no, MISO denies the election (§5.3.2.2). The LSE shows ZRCs for each season. Once it takes this route it cannot use any other participation option, but it can offer its surplus ZRCs into the auction. If its ZRCs fall short, the gap goes to the CDC.
+An LSE that chooses Opt Out leaves the curve. In return, its obligation is fixed at the PRM plus the adder. The adder is set in the first year, and the election covers that year and the next two PRAs. The state retail regulator (RERRA) can block it. It has 20 business days to answer, and under Tariff §69A.9.1(e) no answer counts as acceptance. On a refusal the Tariff rejects the election for the load under that regulator, while BPM-011 §5.3.2.2 says one refusal denies the whole request. The Tariff governs. An LSE whose state sets its own PRM cannot choose Opt Out. The LSE shows ZRCs for each season. Once it takes this route it cannot use any other participation option, but it can offer its surplus ZRCs into the auction. If its ZRCs fall short, it pays the RBDC Opt Out Deficiency Charge on the gap, with the same 2.748 multiplier.
 
 The MW the auction clears are allocated in this order (§5.6): Opt Out LSEs first, then LSEs whose state set its own PRM, and last everyone else by forecast share. So the third group carries the MW the curve clears above the requirement.
 
@@ -252,8 +261,8 @@ The MW the auction clears are allocated in this order (§5.6): Opt Out LSEs firs
 
 | Topic | MISO | PJM | NYISO | ISO-NE |
 |---|---|---|---|---|
-| Lead time | Prompt, about one month | Forward, compressed to about 23 months | Monthly spot | New Annual Capacity Auction is prompt, first in May 2028 |
-| Product | Four seasons | Annual | Monthly, one annual requirement | Seasonal phase not yet filed |
+| Lead time | Prompt, about one month | Forward, compressed: about 23 months for 2028/29 and 30 for 2029/30 | Monthly spot | New Annual Capacity Auction is prompt, first in May 2028 |
+| Product | Four seasons | Annual | Monthly. One annual requirement; separate summer and winter requirements from 2027/28 | Seasonal phase not yet filed |
 | Curve shape | MRI × factor | Administrative, piecewise linear | Straight line with a zero crossing | MRI curves, closest to MISO |
 | Cap | 1 × CONE per season | Collar for 2028/29 and 2029/30 | 1.5 × peaker cost | Source not read |
 | Way out | CDC, FRAP, Opt Out | Fixed Resource Requirement | Source not read | Source not read |
@@ -391,7 +400,7 @@ BPM-011 §5.6 Example 1, a 100 MW system: LSE A is Opt Out with 15 MW. LSE B has
 
 **Adding up seasonal LOLEs and expecting 0.1.** The 2026/27 sum is 0.110. The target is reported as 0.10 for summer and a floor of 0.01 for the other seasons. After the annual calibration, the study pulls fall and spring to the criterion separately.
 
-**Treating 2025/26 prices as final.** In August 2025 MISO found a LOLE modeling error and resettled the auction. The IMM objects: it says the resettlement rests on a weaker auction targeting roughly "one day in 5 years".
+**Treating 2025/26 prices as final.** After posting the results, MISO found an error in its LOLE model, and it resettled the auction in August 2025. The IMM objects: it says the resettlement rests on a weaker auction targeting roughly "one day in 5 years".
 :::
 
 ## Where to find it in the data
@@ -408,7 +417,7 @@ Public documents are on MISO's Resource Adequacy page (`misoenergy.org/planning/
 | Offers | RA page | ZRC price-quantity pairs, anonymized, one month after the auction |
 | Procurement and excess | IMM State of the Market | Tables 14, 15: `Capacity Procured`, `Offered Not Cleared`, `LOLE Target`, `Excess Cleared` |
 
-**2027/28 schedule (Appendix K).** 2026-12-15: adder and initial UCAP/ISAC ratio. 2027-01-15: initial Opt Out plan. 2027-02-17: last day for a RERRA to deny an Opt Out plan. 2027-03-10: the LSE confirms its Opt Out plan. 2027-03-19: last pre-PRA data. 2027-03-26, 08:00 EPT: window opens. 2027-03-31, 18:00 EPT: window closes. 2027-04-28: results. 2027-04-29: CDC applied. 2027-05-28: offer details.
+**2027/28 schedule (Appendix K).** 2026-12-15: adder and initial UCAP/ISAC ratio. On 2026-12-28 the public Resource Adequacy page linked neither, so their values are not here. 2027-01-15: initial Opt Out plan. 2027-02-17: last day for a RERRA to deny an Opt Out plan. 2027-03-10: the LSE confirms its Opt Out plan. 2027-03-19: last pre-PRA data. 2027-03-26, 08:00 EPT: window opens. 2027-03-31, 18:00 EPT: window closes. 2027-04-28: results. 2027-04-29: CDC applied. 2027-05-28: offer details.
 
 What is not public: LSE-level Final PRMR, Initial PRMR and unit SAC sit in the Module E Capacity Tool (MECT), which requires a login. PRA items appear on the participant's statement. No public source was found for CDC volumes. No PRA report appeared in MISO's market report catalog, and there is no known Python client.
 :::

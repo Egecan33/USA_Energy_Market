@@ -187,7 +187,7 @@ $$C^{LOC}_{r,t}=\max\Big(\frac{Offer+OC^{intra}+OC^{shoulder}}{12}-\big(C^{cap}_
 | $OC^{intra}$, $OC^{shoulder}$ | M28'in iki fırsat maliyeti terimi, burada ayrıştırılmadı | \$/saat |
 | $C^{cap}$, $C^{mile}$ | Capability ve mileage kredileri | \$, 5 dakika |
 
-Regülasyon tarafında kural yenidir ve değişmektedir. 2025-10-01'de başlayan Phase 1 ile LOC, Tracking Ramp-Limited Desired MW'ı izler. Phase 2 ise IMM'e göre 2026-10-01'den 2026-12-01'e ertelendi, yani bu tarihte henüz canlı değildir. Interval performance score yüzde 25'in altındaysa kredi de LOC de sıfırdır.
+Regülasyon tarafında kural yenidir. 2025-10-01'de başlayan Phase 1'den beri LOC, Tracking Ramp-Limited Desired MW'ı izler. Phase 2 2026-12-01'de yürürlüğe girdi (M11 Rev. 138, M28 Rev. 105) ve regülasyonu RegUp ile RegDn'e böldü: LOC her ürün için ayrı fiyatlanır, uzlaştırma ise ikisi için tek LOC credit hesaplar. Kaynak tek ürün taşıyorsa ve interval performance score yüzde 25'in altındaysa kredi de LOC de sıfırdır. İki üründe LOC testi MW ağırlıklı ortalama skora bakar.
 
 ### ABD piyasaları nasıl ayrışır
 

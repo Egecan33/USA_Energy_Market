@@ -120,7 +120,7 @@ Regulation (frekans regülasyonu), kaynağın operatörden gelen AGC sinyalini s
 
 ### SPP: iki yön, iki ürün, fiili telemetri
 
-1. **İki ürün.** Regulation-Up ve Regulation-Down ayrı üründür. Her birinin kendi kapasite MCP'si ve mileage MCP'si vardır. Reg-Up fiyatı rezerv basamaklarının shadow price toplamıdır. Reg-Down bu basamakların dışındadır. Basamak mantığı "MISO, NYISO, SPP: rezerv talep eğrileri" dersindedir. PJM'in 2026-12-01 için planladığı ayrı yukarı ve aşağı piyasa SPP'de zaten vardır.
+1. **İki ürün.** Regulation-Up ve Regulation-Down ayrı üründür. Her birinin kendi kapasite MCP'si ve mileage MCP'si vardır. Reg-Up fiyatı rezerv basamaklarının shadow price toplamıdır. Reg-Down bu basamakların dışındadır. Basamak mantığı "MISO, NYISO, SPP: rezerv talep eğrileri" dersindedir. PJM aynı ayrımı 2026-12-01'de yaptı.
 2. **Teklif.** Regulation-Up Service Offer, Regulation-Up Offer artı Mileage Offer çarpı Mileage Factor'dır. Regulation teklif tavanı 500 dolardır, mileage teklifinin tabanı sıfırdır (8.2.5).
 3. **Factor.** SPP her ay, günün her saati için ayrı bir factor yayımlar. Yani 24 değer vardır. Veri önceki aydan gelir, yayın yeni aydan en az 7 gün öncedir.
 4. **Mileage fiyatı.** Takas olan MW'lar önce deployment önceliğine, sonra mileage teklifine göre sıraya dizilir. Toplam takas MW'ı çarpı factor kadar ilerlenir. Oraya düşen kaynağın teklifi RTBM mileage MCP olur. RTBM, SPP'nin beş dakikalık gerçek zamanlı piyasasıdır.
@@ -274,7 +274,7 @@ Kapasite fiyatı arz kısaysa talep eğrisinden gelir.
 | Soru | NYISO | MISO | SPP | PJM |
 |---|---|---|---|---|
 | Hareket fiyatı | Marjinal movement teklifi | Uygun takas olanların en yüksek teklifi | Beklenen hareket noktasındaki teklif | En yüksek düzeltilmiş teklif |
-| Yönler | Tek ürün | Tek ürün | Up ve Down ayrı | Tek ürün, ayrım 2026-12-01 planında |
+| Yönler | Tek ürün | Tek ürün | Up ve Down ayrı | Up ve Down 2026-12-01'den beri ayrı |
 | Ödenen hareket | Talimatın tamamı | Tabanın üstü | Expected'dan sapma | Tamamı, oran üzerinden |
 | Hareket ölçüsü | Talimat | Target (talimat ile yapılabilirin küçüğü) | Tolerans içinde talimat, dışında fiili | Talimat |
 | Kapasiteye skor | Doğrudan yok, charge ile | Yok | Yok | Var, skorla çarpılır |

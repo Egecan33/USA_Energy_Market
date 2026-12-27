@@ -275,7 +275,7 @@ Teklif tavanı FERC Order 831'den gelir: 1,000 dolar ile doğrulanmış maliyeti
 | 2026-10-16 | SPP | Protocols version 120 |
 | 2026-10-23 | ISO-NE | Notlardaki strike satırlarında floor ilk kez pozitif, $270.17 |
 | 2026-11-01 | ISO-NE | Market Rule 1 sayfaları bu tarihi taşıyor, ER26-105-000. Docket'in neyi değiştirdiği belirlenmedi |
-| 2026-12-01 | PJM | Regülasyon Faz 2 planı, 2026-10-01'den ertelendi |
+| 2026-12-01 | PJM | Regülasyon Faz 2 yürürlükte: RegUp ve RegDn ayrı ürün (M11 Rev. 138) |
 
 ## Örnek
 

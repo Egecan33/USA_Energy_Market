@@ -436,7 +436,7 @@ PJM field names come from the API Guide and the gridstatus code. The PJM API was
 ::: dikkat
 **Upcoming changes, as of 2026-11-01.**
 
-- **PJM, 2026-12-01.** Regulation Redesign Phase 2 takes effect, moved from 2026-10-01. RegUp and RegDn are separated. Data Miner 26.12 adds four new feeds and removes the combined labels from the ancillary service LMP feeds. Code that reads the old names will break. Release 25.09 already renamed the `reg_prices` columns.
+- **PJM, 2026-12-01.** Regulation Redesign Phase 2 took effect. RegUp and RegDn are separate products. Data Miner 26.12, in production since the same day, added four new feeds and removed the combined labels from the ancillary service LMP feeds. Code that reads the old names breaks. Release 25.09 already renamed the `reg_prices` columns.
 - **MISO report plan, uncertain.** MISO paused its plan to remove price and load reports, but the FAQ still says "will eventually discontinue". Neither text is dated. A pipeline built only on `docs.misoenergy.org` could lose its source one day.
 - **gridstatus 0.37.0 (2026-10-23).** The PyPI release cannot connect to MISO's keyed gateway, because its certificate bundle is out of date. The fix is only on the `main` branch. For PJM it needs `PJM_API_KEY`. The code contains an embedded key taken from PJM's site; do not use it.
 - **Unversioned change.** On 2025-11-19 PJM reloaded `day_gen_capacity` data back to 2012, and this feed has no `version_nbr`. So history can change without leaving a version trail. Store each file you pull with its pull date, `Last-Modified` and, where present, `version_nbr`.

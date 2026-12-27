@@ -4,11 +4,11 @@ track: kapasite
 title: "Kıtlık anının hesabı: PAI ve Pay-for-Performance"
 minutes: 25
 status: taslak
-as_of: 2026-11-01
-updated: 2026-11-04
+as_of: 2026-12-28
+updated: 2026-12-28
 labs: [pai-ceza]
 sources:
-  - title: "PJM OATT, Attachment DD (sayfa tarihi 2026-06-27, ER26-2319-000)"
+  - title: "PJM OATT, Attachment DD (§10A sayfa tarihi 2026-11-08, ER26-3734-001; §10B 2026-06-27, ER26-2319-000)"
     url: "https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf"
     section: "§10A(c), (e), (f-1), (g); §10B(b), (c), (d)"
   - title: "PJM Manual 18: The Capacity Market, Rev. 63 (2026-09-24)"
@@ -23,6 +23,9 @@ sources:
   - title: "PJM 2029/2030 Planning Period Parameters for the BRA"
     url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx"
     section: "Net CONE, $/MW-Day, ICAP Price"
+  - title: "PJM 2028/2029 Planning Period Parameters for the BRA (2026-07-27)"
+    url: "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-planning-period-parameters-for-base-residual-auction.xlsx"
+    section: "Net CONE, $/MW-Day, ICAP Price: RTO, COMED, DOM"
   - title: "Monitoring Analytics, PJM State of the Market 2025, Section 5"
     url: "https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec5.pdf"
     section: "BR × UCAP örneği, PAI eleştirisi"
@@ -32,6 +35,15 @@ sources:
   - title: "ISO-NE Market Rule 1, Sections 13 and 14 (sayfa tarihi 2026-10-01, ER26-3379-000)"
     url: "https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf"
     section: "III.13.7.2.1, III.13.7.2.3, III.13.7.2.5, III.13.7.2.A, III.13.7.3.1, III.13.7.3.2, III.13.7.4"
+  - title: "ISO-NE Market Rule 1, Sections 1 to 12 (sayfa tarihi 2026-11-01, ER26-105-000)"
+    url: "https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf"
+    section: "III.2.7A(c), PDF s. 116"
+  - title: "FERC, 196 FERC ¶ 61,172, ER26-3047 (2026-08-31)"
+    url: "https://www.iso-ne.com/static-assets/documents/100038/er26-3047-000.pdf"
+    section: "3,500 dolarlık oranın kabulü, yürürlük 2026-09-01"
+  - title: "FERC, 196 FERC ¶ 61,252, ER26-3379 (2026-09-30)"
+    url: "https://www.iso-ne.com/static-assets/documents/100040/er26-3379-000.pdf"
+    section: "System-Backed Export Charge kabulü, yürürlük 2026-10-01"
   - title: "ISO-NE, PfP ve CAR-SA etkileşimi sunumu (2026-06)"
     url: "https://www.iso-ne.com/static-assets/documents/100036/a04j_2026_06_09-11_mc_rc_carsa_interactions_pfp_presentation.pdf"
     section: "2025-06-24 olayı, stop-loss, oran tavanı"
@@ -73,7 +85,7 @@ quiz:
     why: "Tavan, skor toplamını +1,680 MW'a çıkarır, yani kredi cezayı aşar. III.13.7.4(a) eksik parayı pozitif skorlardan aylık oranla keser. Etkin oran 3,500 × 1,500 / 3,180 = 1,651 dolardır. 3,500 tavan yokmuş gibi hesaplar."
 ---
 
-Kapasite ödemesi önden alınan bir paradır. Kaynak bu parayı "sistem sıkıştığında burada olacağım" sözü için alır. Performance Assessment Interval (PAI) PJM'de bu sözün sınandığı aralığın adıdır. ISO-NE'de aynı işi Pay-for-Performance (PfP) kuralı görür. Her iki piyasa da beş dakikalık acil durum aralığında her kaynağı sistemin ondan beklediği MW ile karşılaştırır. Fark çok yüksek bir oranla kaynaklar arasında el değiştirir. Oran PJM'de 2028/29 için 3,130.45 dolar/MWh, ISO-NE'de 2026-09-01'den beri 3,500 dolar/MWh'tır. Winter Storm Elliott'ta PJM'de 277 aralıkta 1.80 milyar dolar ceza yazıldı. Bu tutar o yılın RPM kredilerinin yüzde 45'ine denk geldi. Yani bir kapasite modelinde fiyat kadar bu ceza da hesaba girmelidir.
+Kapasite ödemesi önden alınan bir paradır. Kaynak bu parayı "sistem sıkıştığında burada olacağım" sözü için alır. Performance Assessment Interval (PAI) PJM'de bu sözün sınandığı aralığın adıdır. ISO-NE'de aynı işi Pay-for-Performance (PfP) kuralı görür. Her iki piyasa da beş dakikalık acil durum aralığında her kaynağı sistemin ondan beklediği MW ile karşılaştırır. Fark çok yüksek bir oranla kaynaklar arasında el değiştirir. Oran PJM'de 2028/29 için RTO okumasıyla 3,130.45 dolar/MWh (aşağıdaki uyarı bunu açıklar), ISO-NE'de 2026-09-01'den beri 3,500 dolar/MWh'tır. Winter Storm Elliott'ta PJM'de 277 aralıkta 1.80 milyar dolar ceza yazıldı. Bu tutar o yılın RPM kredilerinin yüzde 45'ine denk geldi. Yani bir kapasite modelinde fiyat kadar bu ceza da hesaba girmelidir.
 
 ## Nasıl çalışır
 
@@ -91,7 +103,7 @@ Mekanizma beş adımdır ve iki piyasada aynı sırayla işler.
 
 **ISO-NE'de tetikleyici (III.13.7.2.1).** Capacity Scarcity Condition, rezerv fiyatı şu üç gereksinimden birinin Reserve Constraint Penalty Factor (RCPF, rezerv kısıtı ceza faktörü) değerine dayanınca oluşur: Minimum Total Reserve (1,000 dolar), Ten-Minute Reserve (1,500 dolar), Zonal Reserve (250 dolar). Total Reserve'in 250 dolarlık ve Ten-Minute Spinning'in 50 dolarlık faktörü koşul başlatmaz. RCPF yalnız enerji dağıtımını bağlamayan rampa sınırından doğduysa da koşul oluşmaz.
 
-**Tartışma.** PJM'in piyasa izleyicisi (IMM) PAI'nin "can never approach the effectiveness of the energy market" dediğini ve Elliott'ın bu teşviklerin zayıflığını gösterdiğini yazar. ISO-NE'nin izleyicisi PfP'nin "outsized risks from modest shortages" yarattığını söyler ve oranın kıtlığın derinliğiyle artmasını önerir. Bir başka zayıflık tetikleyicidir. Winter Storm Fern'de (2026-01-25) IMM'in CBL ölçüsüne göre DR kaynakları 2,649 MWh beklentinin 1,538 MWh'ını, yani yüzde 58.1'ini teslim etti. PAI ilan edilmediği için ceza çıkmadı.
+**Tartışma.** PJM'in piyasa izleyicisi (IMM), PAI için "can never approach the effectiveness of the energy market" yazar ve Elliott'ın bu teşviklerin zayıflığını gösterdiğini söyler. ISO-NE'nin dış izleyicisi (EMM) PfP'nin "outsized risks from modest shortages" yarattığını söyler ve oranın kıtlığın derinliğiyle artmasını önerir. Bir başka zayıflık tetikleyicidir. Winter Storm Fern'de (2026-01-25) IMM'in CBL ölçüsüne göre DR kaynakları 2,649 MWh beklentinin 1,538 MWh'ını, yani yüzde 58.1'ini teslim etti. PAI ilan edilmediği için ceza çıkmadı.
 
 ## Hesap
 
@@ -106,7 +118,7 @@ $$Short_{r,i}=\max(Exp_{r,i}-Act_{r,i},\,0)$$
 
 $$Rate=\frac{NetCONE^{ICAP}\times D/30}{N},\qquad Charge_{r,i}=Short_{r,i}\times Rate$$
 
-$$\sum_i Charge_{r,i}\le 1.5\times RCP\times UCAP^{max}_r\times D$$
+$$\sum_i Charge_{r,i}+\sum Charge^{NC}_{r}\le 1.5\times RCP\times UCAP^{max}_r\times D$$
 
 $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qquad Credit_{r,i}=\frac{Bonus_{r,i}}{\sum_r Bonus_{r,i}}\times Pool_i$$
 :::
@@ -126,7 +138,8 @@ $$Bonus_{r,i}=\max\left(\min(Act_{r,i},\,Sched_{r,i})-Exp_{r,i},\,0\right),\qqua
 | $D$ | Teslim yılının gün sayısı | gün | §10A(e) |
 | $N$ | Bir saatteki settlement aralığı, 12 | aralık/saat | §10A(e) |
 | $Rate$ | Non-Performance Charge Rate. $N$'ye bölmeden önce \$/MWh, böldükten sonra \$/MW-aralık | \$/MW-aralık | §10A(e) |
-| $RCP$ | Resource Clearing Price. RPM Base Residual Auction (BRA) takas fiyatı | \$/MW-gün UCAP | §10A(f-1) |
+| $Charge^{NC}_r$ | Non-Curtailment Charge, bir sonraki bölüm. Aynı yıllık limiti paylaşır | \$ | §10A(f-1), §10B |
+| $RCP$ | Resource Clearing Price. Kaynağın bulunduğu LDA'nın RPM Base Residual Auction (BRA) takas fiyatı | \$/MW-gün UCAP | §10A(f-1) |
 | $UCAP^{max}_r$ | Ay sonuna kadarki en yüksek taahhüt | MW | §10A(f-1) |
 | $Sched_{r,i}$ | PJM'in üniteyi çizelgelediği MW. Self-schedule ünitede LMP Desired MW | MW | §10A(g), M18 |
 | $Pool_i$ | O aralıkta toplanan ceza | \$ | §10A(g) |
@@ -143,7 +156,7 @@ Kapasite taahhüdü olmayan kaynağın Expected seviyesi sıfırdır. Bu yüzden
 | 2028/29, DOM LDA | 135.151 | 1,644.34 | 137.03 |
 
 ::: dikkat
-Oranın hangi Net CONE ile hesaplanacağı açık bir sorudur. Tarife §10A(e) "for the LDA and Delivery Year" der. Manual 18 §8.4A ve §9.1.10, 2025/26 sonrası için RTO Net CONE der. Manual'in revizyon notu bunu "to reflect RTO instead of LDA net CONE from previous tariff change" diye açıklar. Tarife manualin üstündedir, ama manual daha yeni bir ifadedir. Bu derste RTO kullanılır. Etki büyüktür: ComEd'de oran RTO'nun 1.77 katı, DOM'da 0.53 katıdır. Gerçek para hesabından önce PJM'den doğrula. LDA, Locational Deliverability Area, yani kapasite bölgesidir.
+Oranın hangi Net CONE ile hesaplanacağı açık bir sorudur. Tarife §10A(e) "for the LDA and Delivery Year" der. Manual 18 §8.4A ve §9.1.10, 2025/26 sonrası için RTO Net CONE der. Manual'in revizyon notu bunu "to reflect RTO instead of LDA net CONE from previous tariff change" diye açıklar. Tarife manualin üstündedir. PJM §10A sayfasını 2026-11-08'de, yani manualin bu revizyonundan sonra yeniden yayımladı ve sayfa hâlâ LDA der. Çelişkiyi çözen bir başvuru ya da PJM belgesi bulamadık (2026-12-28'de yeniden bakıldı), ders bu yüzden hâlâ taslaktır. Buradaki sayılar RTO'yu kullanır, çünkü PJM'in kendi uzlaştırma manuali böyle okur. Etki büyüktür: ComEd'de oran RTO'nun 1.77 katı, DOM'da 0.53 katıdır. Gerçek para hesabından önce PJM'den doğrula. LDA, Locational Deliverability Area, yani kapasite bölgesidir.
 :::
 
 ::: dikkat
@@ -198,7 +211,7 @@ $$StopLoss=MaxCSO\times\left[3\times(FCA_{cp}-FCA_{sp})-12\times FCA_{cp}\right]
 | $Base_r$ | Aylık Capacity Base Payment, $CSO\times$ takas fiyatı | \$ | III.13.7.1 |
 | $FCA_{sp}$ | Forward Capacity Auction Starting Price. Limit hesabında $CSO$ kW'a çevrilir | \$/kW-ay | III.13.7.3.1 |
 | $FCA_{cp}$ | FCA takas fiyatı | \$/kW-ay | III.13.7.3.2 |
-| $MaxCSO$ | Hesaba giren en yüksek CSO. Bu ad ve kW birimi notların okumasıdır | kW | III.13.7.3.2 |
+| $MaxCSO$ | Hesaba giren en yüksek CSO. Tarife, taahhüt döneminde o güne kadarki en yüksek aylık CSO'yu alır. kW birimi bizim okumamızdır | kW | III.13.7.3.2 |
 
 | Dönem | PPR, \$/MWh |
 |---|---:|
@@ -234,7 +247,7 @@ $$Charge=NetSBE\times PPR$$
 Ödeme negatiftir ve Capacity Performance Payment sayılmaz. Kural 5/60 çevrimini burada da yazmaz, örnekte aynı okuma kullanılır.
 
 ::: dikkat
-Eski orana dikkat. ISO-NE'nin FCM parametre sayfası 2026-11-01'de 2026-27 için hâlâ 9,337 dolar gösteriyordu. Tarife III.13.7.2.5 metni açıktır: "Thereafter, the Capacity Performance Payment Rate shall be \$3500/MWh". Tarife web tablosunun üstündedir, ama oranı değiştiren başvuru okunmadı. Gerçek para hesabından önce ISO-NE'den doğrula. 9,337 ile kurulmuş bir model 2.67 kat şişiktir.
+Eski orana dikkat. ISO-NE'nin FCM parametre sayfası 2026-12-28'de 2026-27 ve 2027-28 için hâlâ 9,337 dolar gösteriyordu. Tarife III.13.7.2.5 metni açıktır: "Thereafter, the Capacity Performance Payment Rate shall be \$3500/MWh". Tarife web tablosunun üstündedir ve FERC yeni oranı 2026-08-31'de kabul etti, yürürlük 2026-09-01 (196 FERC ¶ 61,172). 9,337 ile kurulmuş bir model 2.67 kat şişiktir.
 :::
 
 ### Piyasalar nasıl ayrılır
@@ -262,12 +275,12 @@ Diğer piyasalar için notların söylediği şudur. MISO'da aynı mekanizma yok
 |---|---|---|
 | 2022-12 | Elliott sırasında yıllık limit 1.5 × Net CONE idi. Bugün 1.5 × BRA fiyatıdır | Değişti |
 | 2025-06-24 | ISO-NE'de Capacity Scarcity Condition oldu. Bazı kaynaklar aylık stop-loss'a ulaştı. Haziran 2026 sunumuna göre yıllık limite ulaşan yok | Tarihsel |
-| 2026-01 | FERC, EL25-106'da ISO-NE için BR tavanı kararı verdi. Kararın kendisi okunmadı | Karar |
+| 2026-01 | FERC bir üretici şikayetini kısmen kabul etti (EL25-106) ve ISO-NE'ye BR'yi 1.0 ile sınırlamasını emretti. Bilgi ISO-NE'nin Haziran 2026 sunumundan, kararın kendisi okunmadı | Karar |
 | 2026-03-31 | CAR-PD yürürlüğe girdi. Müzayede teslimden yaklaşık bir ay önceye geliyor. PfP kuralları değişmedi. İlk Annual Capacity Auction Mayıs 2028'de, 2028/29 için | Yürürlükte |
 | 2026-06-27 | PJM §10B geldi, 2028/29'dan işler | Yeni |
 | 2026-09-01 | ISO-NE oranı 9,337'den 3,500 dolara indi | Yürürlükte |
-| 2026-10-01 | ISO-NE tarife sayfaları BR tavanını taşıyor, ER26-3379-000. FERC kabul kararı okunmadı | Metinde var |
-| 2027 Q2 hedefi | CAR-SA önerisi: BR tavanı 1 kalır, yıllık stop-loss yerine "two times its maximum monthly net loss" tutarında mevsimsel stop-loss gelir, aylık limit aynı kalır | Öneri, FERC başvurusu yıl sonuna kadar bekleniyor |
+| 2026-10-01 | ISO-NE'nin System-Backed Export Charge kuralı yürürlüğe girdi (ER26-3379, 196 FERC ¶ 61,252). Bu tarihli tarife sayfaları BR tavanını da taşıyor | Yürürlükte |
+| 2027 Q2 hedefi | CAR-SA önerisi: BR tavanı 1 kalır, yıllık stop-loss yerine "two times its maximum monthly net loss" tutarında mevsimsel stop-loss gelir, aylık limit aynı kalır | Öneri. ISO-NE'nin proje sayfası 2026-12-28'de başvurunun hâlâ 2026'nın dördüncü çeyreğinde beklendiğini yazıyordu |
 
 ## Örnek
 

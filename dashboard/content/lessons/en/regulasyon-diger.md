@@ -122,7 +122,7 @@ Regulation (frequency regulation) is the service in which a resource follows the
 
 ### SPP: two directions, two products, actual telemetry
 
-1. **Two products.** Regulation-Up and Regulation-Down are separate products. Each has its own capacity MCP and mileage MCP. The Reg-Up price is the sum of the shadow prices of the reserve steps. Reg-Down sits outside those steps. The step logic is in the lesson "MISO, NYISO and SPP reserve demand curves". The separate up and down market PJM plans for 2026-12-01 already exists in SPP.
+1. **Two products.** Regulation-Up and Regulation-Down are separate products. Each has its own capacity MCP and mileage MCP. The Reg-Up price is the sum of the shadow prices of the reserve steps. Reg-Down sits outside those steps. The step logic is in the lesson "MISO, NYISO and SPP reserve demand curves". PJM made the same split on 2026-12-01.
 2. **Offers.** The Regulation-Up Service Offer is the Regulation-Up Offer plus the Mileage Offer times the Mileage Factor. The regulation offer cap is 500 dollars, and the mileage offer floor is zero (8.2.5).
 3. **Factor.** Every month SPP publishes a separate factor for each hour of the day, so there are 24 values. The data come from the previous month, and they are published at least 7 days before the new month starts.
 4. **Mileage price.** Cleared MW are ranked first by deployment priority, then by mileage offer. The stack is walked up to total cleared MW times the factor. The offer of the resource at that point becomes the RTBM mileage MCP. RTBM is SPP's five-minute real-time market.
@@ -276,7 +276,7 @@ When supply is short, the capacity price comes from the demand curve.
 | Question | NYISO | MISO | SPP | PJM |
 |---|---|---|---|---|
 | Movement price | Marginal movement bid | Highest offer among eligible cleared resources | Offer at the expected-movement point | Highest adjusted offer |
-| Directions | One product | One product | Up and Down separate | One product; the split is planned for 2026-12-01 |
+| Directions | One product | One product | Up and Down separate | Up and Down separate since 2026-12-01 |
 | Movement paid | All instructed movement | Above the base | Deviation from expected | All of it, through the ratio |
 | Movement measure | Instruction | Target (the lesser of the instruction and what is achievable) | Instruction inside the tolerance, actual outside it | Instruction |
 | Score applied to capacity | Not directly; through the charge | No | No | Yes, multiplied by the score |
