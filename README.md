@@ -85,7 +85,7 @@ pie showData title Where the transcripts came from
 
 </details>
 
-<sub>This block rebuilds itself with `kb readme build`. Last run 2026-11-04.</sub>
+<sub>This block rebuilds itself with `kb readme build`. Last run 2026-12-28.</sub>
 <!-- kb:readme:end -->
 
 ## From podcast to proof
@@ -205,8 +205,9 @@ flowchart LR
 ```mermaid
 timeline
   title Plan from November 2026
-  Now (Nov-Dec 2026) : PUDL backend for PJM and EQR : Daily data snapshots : Primary-source lesson audits : Weekly podcast sync
-  Q1 2027 : Settlement rule tables : usgrid on PyPI : Battery arbitrage backtester : Dashboard on GitHub Pages
+  Done (Dec 2026) : PUDL backend for PJM and EQR : Daily data snapshots, manual runs : First PJM settlement rules
+  Now : Primary-source lesson audits : Weekly podcast sync : Snapshot schedule
+  Q1 2027 : More settlement rules : usgrid on PyPI : Battery arbitrage backtester : Dashboard on GitHub Pages
   Q2 2027 : FTR and congestion analytics : Capacity auction model : Live market panels : Speaker labels
   H2 2027 : Queue and data-center tracker : Forecast baselines : Prediction scoreboard : Ask-it agent and MCP server
 ```
