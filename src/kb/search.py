@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import contextlib
-import fcntl
 import os
 import re
 import sqlite3
@@ -15,6 +14,7 @@ from pathlib import Path, PurePosixPath
 from kb.citations import cite
 from kb.config import Paths, get_paths
 from kb.graph import Vault, load_vault, string_list
+from kb.locks import lock
 from kb.notes import Note, find_wikilinks
 
 # bm25 divides by row length, so a long note needs a large weight for its title to still win.
@@ -142,8 +142,8 @@ def _rebuild_lock(paths: Paths) -> Iterator[None]:
 
     The kernel drops the lock when its holder exits, so a killed run cannot leave it stuck.
     """
-    with (paths.cache / f".{paths.search_db.name}.lock").open("w") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with (paths.cache / f".{paths.search_db.name}.lock").open("w") as stream:
+        lock(stream)
         yield
 
 

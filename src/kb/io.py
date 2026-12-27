@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import fcntl
 import json
 import os
 import tempfile
@@ -11,13 +10,15 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
+from kb.locks import lock
+
 
 def atomic_write_text(path: Path, text: str) -> None:
     """Write `text` to `path` through a temp file in the same directory, then rename."""
     path.parent.mkdir(parents=True, exist_ok=True)
     handle, temp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
     try:
-        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="\n") as stream:
             stream.write(text)
         os.replace(temp_name, path)
     except BaseException:
@@ -38,7 +39,7 @@ def write_new_text(path: Path, text: str) -> bool:
     path.parent.mkdir(parents=True, exist_ok=True)
     handle, temp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
     try:
-        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="\n") as stream:
             stream.write(text)
         os.link(temp_name, path)  # Unlike a rename, this refuses to replace the target.
     except FileExistsError:
@@ -95,7 +96,7 @@ def append_jsonl(path: Path, record: BaseModel | dict) -> None:
     else:
         line = json.dumps(record, ensure_ascii=False, default=str)
     with path.open("a+b") as stream:
-        fcntl.flock(stream, fcntl.LOCK_EX)
+        lock(stream)
         # A killed writer can leave a last line with no newline. Starting a fresh line keeps
         # this record from being glued to it and lost with it.
         size = stream.seek(0, os.SEEK_END)

@@ -8,7 +8,6 @@ can share the queue as shards, each with its own lock, in-flight marker and part
 
 from __future__ import annotations
 
-import fcntl
 import hashlib
 import json
 import os
@@ -35,6 +34,8 @@ from kb.config import Paths
 from kb.corrections import Correction, correct_segments, fingerprint, load_corrections
 from kb.http import make_client, stream
 from kb.io import append_jsonl, atomic_write_text, read_jsonl_dicts, write_new_model
+from kb.locks import lock as take_lock
+from kb.locks import open_directory, windows_process_alive
 from kb.models import Episode, Segment, Transcript
 from kb.registry import load_shows
 from kb.selection import MAX_PLAUSIBLE_DURATION_SEC, estimated_seconds, load_catalog
@@ -372,6 +373,8 @@ def _owner_alive(owner: _Owner) -> bool:
 
 
 def _process_alive(pid: int) -> bool:
+    if os.name == "nt":
+        return windows_process_alive(pid)  # there os.kill(pid, 0) sends a Ctrl+C
     try:
         os.kill(pid, 0)
     except ProcessLookupError:
@@ -428,9 +431,9 @@ def run_lock(
     lock.parent.mkdir(parents=True, exist_ok=True)
     # flock makes the check and the claim one step, so two runs cannot both reclaim a stale lock.
     # The clearing up shares that step, or it could mistake a shard starting now for a dead one.
-    directory = os.open(lock.parent, os.O_RDONLY)
+    directory = open_directory(lock.parent)
     try:
-        fcntl.flock(directory, fcntl.LOCK_EX)
+        take_lock(directory)
         live = _live_runs(paths)
         selection = _selection_fingerprint(paths)
         for other, owner in live.items():

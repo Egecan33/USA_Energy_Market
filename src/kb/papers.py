@@ -7,7 +7,6 @@ without full text.
 
 from __future__ import annotations
 
-import fcntl
 import hashlib
 import json
 import os
@@ -35,6 +34,7 @@ from tenacity import retry_if_exception
 from kb import http
 from kb.config import Paths, get_paths
 from kb.io import append_jsonl, read_jsonl, write_jsonl
+from kb.locks import lock, open_directory
 from kb.notes import write_note
 from kb.registry import PaperEntry, ReportEntry, load_papers, load_reports
 from kb.textutil import html_to_text, normalize_for_match, slugify
@@ -593,10 +593,10 @@ def fetch_lock(paths: Paths) -> Iterator[None]:
     The system drops a flock when its process ends, so even a kill leaves nothing to clean up.
     """
     paths.cache_papers.mkdir(parents=True, exist_ok=True)
-    directory = os.open(paths.cache_papers, os.O_RDONLY)
+    directory = open_directory(paths.cache_papers)
     try:
         try:
-            fcntl.flock(directory, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            lock(directory, blocking=False)
         except BlockingIOError:
             raise FetchBusy("another run is active") from None
         yield
