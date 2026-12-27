@@ -1,5 +1,6 @@
 """The catalog keeps its own contract and points at things that exist."""
 
+import inspect
 from pathlib import Path
 
 import pytest
@@ -65,14 +66,36 @@ def test_bad_entry_is_rejected():
         })
 
 
+def _check_backend(owner, dataset):
+    assert hasattr(owner, dataset.backend.method), dataset.key
+    names = inspect.signature(getattr(owner, dataset.backend.method)).parameters
+    for name in (*dataset.params, *dataset.backend.kwargs):
+        assert name in names, (dataset.key, name)
+    assert not set(dataset.params) & set(dataset.backend.kwargs), dataset.key
+
+
+def test_every_backend_is_a_known_library():
+    libraries = {d.backend.library for d in catalog.load_catalog().values()}
+    assert libraries == {"gridstatus", catalog.PUDL_LIBRARY}
+
+
 def test_backend_methods_exist_in_installed_gridstatus():
     """Catches catalog drift when gridstatus renames a method. Needs the usgrid extra."""
     gridstatus = pytest.importorskip("gridstatus")
-    import inspect
 
     for d in catalog.load_catalog().values():
-        cls = getattr(gridstatus, d.backend.cls)
-        assert hasattr(cls, d.backend.method), d.key
-        params = inspect.signature(getattr(cls, d.backend.method)).parameters
-        for name in d.params:
-            assert name in params, (d.key, name)
+        if d.backend.library == "gridstatus":
+            _check_backend(getattr(gridstatus, d.backend.cls), d)
+
+
+def test_pudl_entries_match_the_backend_and_say_what_they_are():
+    """Runs without pyarrow: the module imports it only when a client is built."""
+    from usgrid import pudl
+
+    entries = [d for d in catalog.load_catalog().values()
+               if d.backend.library == catalog.PUDL_LIBRARY]
+    assert {"pjm-load-930", "pjm-eqr-da-prices"} <= {d.key for d in entries}
+    for d in entries:
+        _check_backend(getattr(pudl, d.backend.cls), d)
+        assert d.access == "open" and not d.env, d.key
+        assert d.learn and d.pitfalls and d.keys and "PUDL" in d.source_feed, d.key

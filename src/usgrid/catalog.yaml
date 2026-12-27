@@ -2,7 +2,9 @@
 #
 # One entry per call key, in the style of eptr2's path map. The key is what a user passes to
 # `usgrid call <key>`. `backend` names the library method that fetches the data; usgrid never
-# reimplements a fetcher that gridstatus already maintains.
+# reimplements a fetcher that gridstatus already maintains. Entries with library `usgrid.pudl`
+# read PUDL's parquet copies of federal filings and need no key; the release they read is
+# pinned in `src/usgrid/pudl.py`.
 #
 # Facts about access, delays and pitfalls come from
 # `data/reports/EPTR benzeri ABD veri sistemleri.md` (state date 2026-11-01). The
@@ -10,10 +12,11 @@
 # ERCOT, SPP, CAISO, NYISO or PJM API data was read live from Turkey.
 #
 # Fields
-#   operator   pjm | miso | ercot | spp | caiso | nyiso | isone | eia
+#   operator   pjm | miso | ercot | spp | caiso | nyiso | isone | eia | ferc
 #   category   price-da | price-rt | load | load-forecast | generation | renewables-forecast |
 #              constraints | ancillary | outages | queue | interchange | gas | reference
-#   backend    library, class, method, fixed kwargs
+#   backend    library, class, method, fixed kwargs (a caller cannot change those)
+#   keys       columns that identify a row, for --check; default is interval, location, market
 #   resolution native interval of the data
 #   published  when the operator publishes it, in its own words where known
 #   access     open | key | us-only (published geographic restriction) | session
@@ -38,7 +41,7 @@ datasets:
     learn: [lmp-bilesenleri, pjm-miso-veri, piyasa-takvimi]
     source_feed: da_hrl_lmps
     pitfalls:
-      - "PJM does not issue API keys to non-members (owner, 2026-11-02). Keyless alternatives: EIA-930 and FERC EQR via PUDL; see docs/usgrid.md."
+      - "PJM does not issue API keys to non-members (owner, 2026-11-02). Keyless alternatives: pjm-eqr-da-prices and pjm-load-930."
       - "Members get limits of 600 connections per minute; the report lists 6 for non-members and 50,000 rows per call."
       - "Use datetime_beginning_utc as the time key; _ept fields follow daylight saving."
       - "PJM terms prohibit non-members from republishing data. Keep fetched data internal."
@@ -162,6 +165,134 @@ datasets:
     pitfalls:
       - "Manual 33 requires at least three resources per published fuel category; no unit-level output."
 
+  # PJM without a member key: EIA-930 and FERC EQR, through PUDL.
+  pjm-load-930:
+    operator: pjm
+    category: load
+    title: PJM hourly load, forecast and interchange, keyless (EIA-930 via PUDL)
+    backend:
+      library: usgrid.pudl
+      cls: PUDL
+      method: hourly_operations
+      kwargs: {area: PJM, tz: America/New_York}
+    resolution: hourly
+    published: "EIA within 60 minutes of the hour; PUDL copies it with each release, so the pinned release ends weeks back"
+    access: open
+    env: []
+    eptr2: rt-cons
+    learn: [federal-veri, veri-haritasi, surum-saat-tuzaklari]
+    source_feed: "PUDL core_eia930__hourly_operations (EIA-930 balance file)"
+    keys: [Interval Start, Location]
+    params:
+      release: "another PUDL release, e.g. v2026.11.0, to compare vintages"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "EIA and PUDL stamp the end of the hour. Interval Start is one hour earlier, so hour ending 1 is Interval Start 00:00."
+      - "Load is what PJM reported. Load Adjusted is EIA's correction for pseudo-ties and dynamic schedules."
+      - "The column header in EIA's file says MW; the form defines hourly integrated values, so read MWh."
+      - "A survey, not settlement metering: net generation minus interchange missed demand by over 1% in 88.58% of PJM hours in July 2026."
+
+  pjm-fuel-mix-930:
+    operator: pjm
+    category: generation
+    title: PJM hourly generation by source, keyless (EIA-930 via PUDL)
+    backend:
+      library: usgrid.pudl
+      cls: PUDL
+      method: hourly_generation_by_source
+      kwargs: {area: PJM, tz: America/New_York}
+    resolution: hourly
+    published: "EIA by 07:00 ET next day; PUDL copies it with each release"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [federal-veri, veri-haritasi]
+    source_feed: "PUDL core_eia930__hourly_net_generation_by_energy_source (EIA-930 balance file)"
+    keys: [Interval Start, Location, Energy Source]
+    params:
+      release: "another PUDL release, e.g. v2026.11.0"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Every source has a row in every hour. Empty means PJM reports nothing under that name, not zero output."
+      - "From 2024 H2, wind, solar and hydro split into new names by storage. Add them up before comparing with earlier years."
+      - "Sources need not add up to reported net generation: on 2025-02-12 the largest hourly gap was 1,217 MWh."
+
+  pjm-eqr-da-prices:
+    operator: pjm
+    category: price-da
+    title: PJM day-ahead price at one point, keyless (FERC EQR via PUDL)
+    backend:
+      library: usgrid.pudl
+      cls: PUDL
+      method: eqr_prices
+      kwargs: {ba: PJM, buyer: PJM, increment: H, tz: America/New_York}
+    resolution: hourly
+    published: "quarterly; the file for a quarter appears about two months after it ends"
+    access: open
+    env: []
+    eptr2: mcp
+    learn: [lmp-bilesenleri, federal-veri, iki-asamali-uzlasma]
+    source_feed: "PUDL core_ferceqr__transactions (FERC EQR, Form 920)"
+    keys: [Interval Start, Location]
+    params:
+      location: "delivery point, exact text; default WESTERN HUB. List them with pjm-eqr-locations"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Derived, not a PJM price file: the median of what sellers say PJM paid them. Look at Price Min, Price Max and Sellers before trusting an hour."
+      - "Reading hourly sales to PJM as day-ahead is an inference. It reproduced EIA's published Western Hub day-ahead prices (docs/usgrid.md)."
+      - "One total price. EQR has no energy, congestion and loss parts, so the LMP identity check is skipped."
+      - "Only points and hours where a filer sold. A missing hour means no sale, not a zero price."
+      - "On the fall-back day most filings use prevailing time, so its two 01:00 hours cannot be told apart and are left out; --check reports it."
+      - "No version to pin: PUDL replaces the files each quarter and sellers refile. Keep the ETag in frame.attrs['source']."
+
+  pjm-eqr-rt-prices:
+    operator: pjm
+    category: price-rt
+    title: PJM real-time price at one point, keyless (FERC EQR via PUDL)
+    backend:
+      library: usgrid.pudl
+      cls: PUDL
+      method: eqr_prices
+      kwargs: {ba: PJM, buyer: PJM, increment: "5", tz: America/New_York}
+    resolution: 5-minute
+    published: "quarterly; the file for a quarter appears about two months after it ends"
+    access: open
+    env: []
+    eptr2: smp
+    learn: [iki-asamali-uzlasma, uzlasma-araligi, federal-veri]
+    source_feed: "PUDL core_ferceqr__transactions (FERC EQR, Form 920)"
+    keys: [Interval Start, Location]
+    params:
+      location: "delivery point, exact text, e.g. 'CLIFTYCR15.5 KV CC4'. List them with pjm-eqr-locations"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Sellers agree at generator buses. In 2026 Q2 zones, hubs and retail aggregates agreed in only 33.8% of intervals, so do not read those as LMPs."
+      - "The quantities behind these rows look like deviations from day-ahead and are often negative. Only the price is used here."
+      - "Only intervals where a filer sold. A missing interval means no filed sale."
+      - "On the fall-back day most filings use prevailing time, so its two 01:00 hours cannot be told apart and are left out; --check reports it."
+      - "No version to pin: PUDL replaces the files each quarter and sellers refile. Keep the ETag in frame.attrs['source']."
+
+  pjm-eqr-locations:
+    operator: pjm
+    category: reference
+    title: PJM delivery point names in FERC EQR, with row counts (via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: eqr_locations, kwargs: {ba: PJM}}
+    resolution: quarterly
+    published: "quarterly; the file for a quarter appears about two months after it ends"
+    access: open
+    env: []
+    eptr2: null
+    learn: [federal-veri, hub-bolge-fiyati]
+    source_feed: "PUDL core_ferceqr__transactions (FERC EQR, Form 920)"
+    keys: [Quarter, Location]
+    params:
+      contains: "keep names holding this text, e.g. HUB"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Free text from sellers: one place has several spellings, such as WESTERN HUB, Western Hub and PJM West Hub."
+      - "Spaces inside a name count. Copy it exactly into location=."
+      - "Reads one column for the whole quarter, so allow a minute or more."
+
   # ---------------------------------------------------------------- MISO
   miso-da-lmp:
     operator: miso
@@ -282,7 +413,7 @@ datasets:
     learn: [veri-haritasi]
     source_feed: getwindforecast
     pitfalls:
-      - "Only the current vintage is served; a history requires your own daily snapshots."
+      - "Dated files stay up (2025-06-01 answered on 2026-12-28); the daily snapshot is a guard, not the only history."
 
   # ---------------------------------------------------------------- ERCOT
   ercot-spp:
@@ -731,6 +862,98 @@ datasets:
       - "Demand = net generation - interchange fails the 1% test in most PJM and MISO hours (July 2026)."
       - "EIA-930 is hour-ending; EPA CAMPD in PUDL behaves as hour-beginning."
 
+  eia-930-operations:
+    operator: eia
+    category: load
+    title: Hourly demand and interchange by balancing authority, keyless (EIA-930 via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: hourly_operations}
+    resolution: hourly
+    published: "EIA within 60 minutes of the hour; PUDL copies it with each release"
+    access: open
+    env: []
+    eptr2: rt-cons
+    learn: [federal-veri, veri-haritasi]
+    source_feed: "PUDL core_eia930__hourly_operations (EIA-930 balance file)"
+    keys: [Interval Start, Location]
+    params:
+      area: "EIA balancing authority code, or several with commas: PJM, MISO, ERCO, SWPP, CISO, NYIS, ISNE, TVA"
+      tz: "time zone that cuts the day, default UTC"
+      release: "another PUDL release, e.g. v2026.11.0"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "A day is a UTC day unless you pass tz. The pjm-load-930 key uses Eastern days."
+      - "EIA codes differ from ISO names: ERCO, SWPP, CISO, NYIS and ISNE."
+      - "Balancing authorities come and go, and each reports with its own lag, so the last days of a release are uneven."
+      - "Demand = net generation - interchange does not hold for every reporter. In July 2026 it failed the 1% test in 99.87% of MISO hours and in no ERCOT hour."
+
+  eia-930-generation-by-source:
+    operator: eia
+    category: generation
+    title: Hourly generation by source and balancing authority, keyless (EIA-930 via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: hourly_generation_by_source}
+    resolution: hourly
+    published: "EIA by 07:00 ET next day; PUDL copies it with each release"
+    access: open
+    env: []
+    eptr2: rt-gen
+    learn: [federal-veri, veri-haritasi]
+    source_feed: "PUDL core_eia930__hourly_net_generation_by_energy_source (EIA-930 balance file)"
+    keys: [Interval Start, Location, Energy Source]
+    params:
+      area: "EIA balancing authority code, or several with commas"
+      tz: "time zone that cuts the day, default UTC"
+      release: "another PUDL release, e.g. v2026.11.0"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "A day is a UTC day unless you pass tz."
+      - "Empty means the authority reports nothing under that name, not zero output."
+      - "From 2024 H2, wind, solar and hydro split into new names by storage. Add them up before comparing with earlier years."
+
+  eia-860m-generators:
+    operator: eia
+    category: reference
+    title: US generators as of a date, planned and retired too (EIA-860M via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: generators}
+    resolution: monthly
+    published: "EIA monthly, about a month late; PUDL copies it with each release"
+    access: open
+    env: []
+    eptr2: null
+    learn: [federal-veri]
+    source_feed: "PUDL core_eia860m__changelog_generators (EIA-860M)"
+    keys: [plant_id_eia, generator_id]
+    params:
+      state: "two-letter state, or several with commas"
+      area: "EIA balancing authority code, or several with commas"
+      release: "another PUDL release, e.g. v2026.11.0"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Holds every status. Filter operational_status_code: OP is operating, RE is retired, SB is standby."
+      - "The key is plant and generator id together, and generator ids are text. PUDL drops some leading zeros: EIA's 03 is 3 here."
+      - "PUDL stores changes, so report_date is when this description first appeared, not the month you asked for."
+
+  eia-923-generation-fuel:
+    operator: eia
+    category: generation
+    title: Monthly fuel burn and generation by plant (EIA-923 via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: plant_generation}
+    resolution: monthly
+    published: "EIA about two months after the month; PUDL copies it with each release"
+    access: open
+    env: []
+    eptr2: null
+    learn: [federal-veri, spark-isi-orani]
+    source_feed: "PUDL core_eia923__monthly_generation_fuel (EIA-923 Schedule 3)"
+    keys: [report_date, plant_id_eia, energy_source_code, prime_mover_code]
+    params:
+      plant: "EIA plant code, or several with commas"
+      release: "another PUDL release, e.g. v2026.11.0"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Months of the current year come from a sample. In March 2025 the first copy held 84.15% of the final MWh, because small plants arrive with the annual file."
+      - "Some small plants report the whole year in December."
+      - "A plant can lack a month: plant 3 (Barry) has no June 2025 row. Check for gaps before adding up a year."
+
   eia-henry-hub:
     operator: eia
     category: gas
@@ -760,3 +983,33 @@ datasets:
     source_feed: "EIA daily prices page"
     pitfalls:
       - "Power hub prices come from ICE 'with permission'; ERCOT North is not in the file."
+
+  # ---------------------------------------------------------------- FERC
+  ferc-eqr-transactions:
+    operator: ferc
+    category: reference
+    title: Wholesale power sales as sellers filed them (FERC EQR via PUDL)
+    backend: {library: usgrid.pudl, cls: PUDL, method: eqr_transactions}
+    resolution: per transaction
+    published: "quarterly; the file for a quarter appears about two months after it ends"
+    access: open
+    env: []
+    eptr2: null
+    learn: [federal-veri, iki-asamali-uzlasma]
+    source_feed: "PUDL core_ferceqr__transactions (FERC EQR, Form 920)"
+    keys: [Begin Reported, Time Zone, Location, Seller Id, Buyer, Product, Increment, Quantity, Price]
+    params:
+      location: "delivery point, exact text"
+      seller_id: "FERC company id, e.g. C001123. location or seller_id is required"
+      ba: "balancing authority code, e.g. PJM, MISO, ISNE"
+      product: "e.g. ENERGY, CAPACITY, SPINNING RESERVE"
+      increment: "5, 15, H, D, W, M or Y"
+      tz: "time zone that cuts the day, default UTC"
+      max_mb: "read limit in MB of compressed data, default 250"
+    pitfalls:
+      - "Sales inside ERCOT are not filed; FERC has no jurisdiction there."
+      - "No primary key: PUDL warns that many quarters repeat transaction ids, so --check can report duplicates. Do not add up quantities before looking."
+      - "Rows are bilateral deals and market settlements together. Read Buyer, Product, Increment and Rate Units before averaging a price."
+      - "Interval Start is empty where a prevailing-time row falls in the repeated hour of the fall-back day. Begin Reported keeps the filed clock time."
+      - "One quarter is about 3.7 GB (2026 Q3: 164,349,222 rows). A read without location or seller_id is refused."
+      - "PUDL drops about 0.6% of filed rows that do not parse, and replaces the files each quarter."

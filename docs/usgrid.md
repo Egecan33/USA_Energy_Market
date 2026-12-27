@@ -33,7 +33,8 @@ pairs one idea with one dataset, a dashboard lesson and the eptr2 concept it rep
 
 The steps start with ISO-NE and MISO because they were the two nodal price sources that
 worked from Turkey in the report's tests. ERCOT, CAISO and NYISO failed from Turkey, and
-the PJM API needs a key (`PJM_API_KEY`) that, per the owner on 2026-11-02, PJM does not issue to non-members. EIA needs `EIA_API_KEY`. Put keys in `.env`,
+the PJM API needs a key (`PJM_API_KEY`) that, per the owner on 2026-11-02, PJM does not issue
+to non-members. The keyless PJM keys read PUDL instead (see "PUDL backend"). EIA needs `EIA_API_KEY`. Put keys in `.env`,
 which is git-ignored, and export them before calling.
 
 Everyday commands:
@@ -45,6 +46,8 @@ uv run usgrid search --eptr2 smp             # US datasets that play the role of
 uv run usgrid describe miso-da-lmp           # feed, timing, access, lessons, pitfalls
 uv run usgrid call isone-da-lmp --date 2026-10-01 --check --out da.parquet
 uv run usgrid call miso-rt-lmp-hourly-prelim --date yesterday --ledger
+uv run usgrid call pjm-load-930 --date 2025-02-12 --check                    # no key
+uv run usgrid call pjm-eqr-da-prices --date 2025-02-12 --param "location=WESTERN HUB"
 uv run usgrid settle --q-da 100 --p-da 50 --q-rt 125 --p-rt 48
 uv run usgrid capacity --price 325 --fpr 0.9401 --load-factor 0.6
 ```
@@ -91,7 +94,7 @@ distribute code, and let each user fetch with their own key into their own stora
    client.USGrid.call(key, date, end, **params)
         |  error="raise" on ranges, empty frame = error, credential check
         v
-   gridstatus (fetch, maintained upstream)      EIA via gridstatus      (later) PUDL Parquet
+   gridstatus (fetch, maintained upstream)      EIA via gridstatus      pudl.PUDL (parquet, no key)
         |
         v
    ledger ── data/cache/usgrid/<key>/<fetched_at>.parquet + manifest.jsonl  (as-of queries)
@@ -108,15 +111,15 @@ distribute code, and let each user fetch with their own key into their own stora
 | `gridstatus` 0.37 | Fetch backend for all ISOs and EIA | BSD, broadest coverage, maintained; no storage layer, by design |
 | `eptr2` 1.4 | Design reference, not a dependency | The interface to copy: `call(key)`, `list`/`search`/`describe`, CLI, MCP, skills, cost functions on dated rules |
 | `gridstatusio` 0.16 | Not used | Hosted API terms forbid a competing product and treat data as trade secret; fine for private analysis only |
-| PUDL | Planned backend for federal filings | EIA-860/923, EPA CEMS, FERC 714 and EQR as Parquet on anonymous S3; MIT code, CC-BY-4.0 data |
+| PUDL | Second backend, `usgrid.pudl` | EIA-930, 860M, 923 and FERC EQR as Parquet on anonymous S3; MIT code, CC-BY-4.0 data. Read with `pyarrow`, no PUDL package |
 | `pandas`, `pyarrow` | Frames and ledger files | Parquet keeps types and is what PUDL uses |
 
 ### Catalog
 
-`src/usgrid/catalog.yaml` is the US analogue of eptr2's path map: 48 keys across the seven
-ISOs and EIA, named `<operator>-<dataset>`. Each entry records:
+`src/usgrid/catalog.yaml` is the US analogue of eptr2's path map: 58 keys across the seven
+ISOs, EIA and FERC, named `<operator>-<dataset>`. Each entry records:
 
-- backend: gridstatus class and method
+- backend: library, class, method and any fixed arguments (gridstatus or `usgrid.pudl`)
 - source feed name at the operator, e.g. PJM `da_hrl_lmps` or ERCOT `NP6-905-CD`
 - resolution and publication timing
 - access: `open`, `key`, `session` or `us-only`
@@ -128,8 +131,8 @@ ISOs and EIA, named `<operator>-<dataset>`. Each entry records:
 The eptr2 field is a role match, not a claim that the calculation is the same: for example,
 an imbalance price (`mcp-smp-imb`) has no US counterpart at all.
 
-A test checks every backend method against the installed gridstatus, so a rename upstream
-fails CI instead of failing a user.
+A test checks every backend method against the installed gridstatus and `usgrid.pudl`, so a
+rename upstream fails CI instead of failing a user.
 
 ### Client
 
@@ -227,22 +230,84 @@ function, `lmp_rt_prelim_20261015.csv` holds 23 hour-ending labels (14 absent) a
 every date, so its hourly real-time series can silently miss hours. The catalog entry now
 says so; the 5-minute key reads final files.
 
+## PUDL backend
+
+Added 2026-12-28. PUDL (Catalyst Cooperative) publishes cleaned federal filings as parquet in
+a public bucket. `src/usgrid/pudl.py` reads them over https with no key and no download of a
+whole table. `call`, `describe`, `list`, `search` and `--check` work as they do for gridstatus.
+
+| Key | What | Read for one day |
+|---|---|---:|
+| `pjm-load-930` | PJM hourly load, day-ahead forecast, net generation, interchange | 1.5 MB |
+| `pjm-fuel-mix-930` | PJM hourly generation by energy source | 0.2 MB |
+| `pjm-eqr-da-prices` | PJM day-ahead hourly price at one delivery point | 53 MB |
+| `pjm-eqr-rt-prices` | PJM real-time 5-minute price at one delivery point | 31 MB |
+| `pjm-eqr-locations` | Delivery point names in a quarter, with row counts | 18 MB |
+| `eia-930-operations`, `eia-930-generation-by-source` | The EIA-930 tables for any balancing authority | as above |
+| `eia-860m-generators` | Every US generator as of a date | 2.7 MB |
+| `eia-923-generation-fuel` | Monthly fuel burn and generation by plant | 4.4 MB |
+| `ferc-eqr-transactions` | Filed sales, one row each, by location or seller | varies |
+
+EQR sizes are for Western Hub and one Clifty Creek bus in 2025 Q1. They depend on how many
+sellers filed at the point, and the first read of a quarter adds a 4 to 5 MB file index.
+
+**Licence.** CC-BY-4.0 in both PUDL data packages: credit Catalyst Cooperative and the
+source form. PUDL's EQR identity table holds names, phones and emails of filing contacts;
+usgrid does not read it.
+
+**Version.** `RELEASE` in `pudl.py` pins the EIA tables to `v2026.12.0` (data to 2026-12-07),
+the only place it is named. PUDL calls its dated releases archived and stable; its nightly
+build is neither. Pass `release=v2025.9.1` to compare vintages. EQR has no releases: PUDL
+replaces one live set each quarter. Every frame therefore carries `frame.attrs["source"]` with
+the release, URL, ETag, file time and MB read. The command line prints it and the ledger's
+parquet files keep it. A CSV loses it.
+
+**Limits.**
+
+- A read over 250 MB of compressed data is refused before its main download. `max_mb` changes that.
+- EIA-930 in a release ends weeks before today, so there is no `latest`. An empty answer names
+  the period the release covers.
+- EQR is one 3 to 4 GB file per quarter (2026 Q3: 3.65 GB, 164,349,222 rows), published about
+  two months after the quarter. It is readable only by delivery point or seller, and
+  `ferc-eqr-transactions` refuses anything wider. A Western Hub day took 32 to 40 seconds here.
+- An EQR price is the median of what sellers report PJM paid them, not a PJM file. It covers
+  only points and intervals where someone sold. Zones and hubs agree poorly in real time (below).
+- Most EQR rows use prevailing time, so the two 01:00 hours of the fall-back day look the
+  same. Prices leave both out, and `--check` reports 23 hours instead of 25.
+- PUDL drops the leading zero of about 375 EIA-860M generator ids (EIA's `03` is `3`).
+
+**How it was checked, 2026-12-28.** Fetched data stayed in local scratch storage.
+
+| Test | Against | Result |
+|---|---|---|
+| PJM load, 2025-02-12 | EIA's `EIA930_BALANCE_2025_Jan_Jun.csv` | 24 of 24 hours identical, 2,616,219 MWh; forecast, net generation and interchange also identical |
+| PJM generation by source, same day | Same file | All 8 reported sources identical in every hour |
+| Western Hub day-ahead, 2025-02-12 | EIA portal's `pjm_lmp_da_hr_hubs_2025.csv` | 24 of 24 hours identical, $42.548424 to $69.605389 |
+| Western Hub and N Illinois Hub, March 2025 | Same file | 743 of 743 hours identical at each |
+| AEP-Dayton Hub, March 2025 | Same file | 743 of 743 hours within $0.0001 |
+| Dominion Hub, March 2025 | Same file | Only 405 of 743 hours have a sale; those agree within $0.0005 |
+| Western Hub, 2024-11-02 to 11-04 | The 2024 file | 71 of 73 hours identical; the two repeated hours are missing, as designed |
+| Clifty Creek CC4, 5-minute, 2025-02-12 | The other sellers there | 288 intervals, 5 or more sellers each, no disagreement |
+| US generators, September 2025 | EIA-860M September 2025 workbook | 36,584 rows against 36,567; retired rows and MW identical |
+
+Time: EIA and PUDL stamp the **end** of the hour in UTC. Hour ending 1 on 2025-02-12 is 06:00
+UTC, and usgrid returns it as `Interval Start` 00:00 Eastern. Shifting by one hour matched no
+hour. The EIA-930 match shows that PUDL and usgrid carry EIA's numbers without change. It does
+not test the numbers, since both sides start from the same EIA file. The 5-minute prices were
+not compared with a published PJM price.
+
 ### PJM without a key
 
-PJM's API keys are not available to non-members (owner, 2026-11-02), so the `pjm-*` keys
-cannot run for Tideseed today. gridstatus' `pjm.py` also embeds a key for PJM's own web
-viewer; it must not be used. Two keyless routes cover most learning needs:
+PJM's API keys are not available to non-members (owner, 2026-11-02), so the gridstatus `pjm-*`
+keys cannot run for Tideseed today. gridstatus' `pjm.py` also embeds a key for PJM's own web
+viewer; it must not be used. The PUDL keys above cover most learning needs.
 
-- **EIA-930 via PUDL** (CC-BY-4.0, nightly on anonymous S3): PJM hourly demand, day-ahead
-  forecast, interchange and generation by fuel. Read 2026-11-02; data ran to 2026-09-05.
-- **FERC EQR via PUDL**: sellers' filed transactions. In 2026 Q2 (151,747,687 rows), 40.4M are
-  5-minute energy sales to PJM at 1,381 delivery points. At the 1,269 points named as buses
-  (a kV level in the name), every one of 817,612 node-intervals with two or more sellers
-  agreed to within $0.01, so bus lines are usable as PJM real-time 5-minute LMPs as settled.
-  Zones, hubs and retail aggregates agree only 33.8% of the time (median spread $0.14) and
-  should not be read as LMPs. Coverage is only the buses where some filer sold, and the data
-  arrive about a quarter late. Streaming the PJM rows took 57 seconds; aggregate them in
-  DuckDB, since pandas ran out of memory at 15 GB on 40M rows.
+An earlier read of EQR (2026-11-02) shows where its real-time prices can be trusted. In 2026 Q2
+(151,747,687 rows), 40.4M are 5-minute energy sales to PJM at 1,381 delivery points. At the
+1,269 points named as buses (a kV level in the name), every one of 817,612 node-intervals with
+two or more sellers agreed to within $0.01, so bus lines are usable as PJM real-time 5-minute
+LMPs as settled. Zones, hubs and retail aggregates agree only 33.8% of the time (median spread
+$0.14) and should not be read as LMPs.
 
 PJM's public pages (RPM auction reports, planning parameters, Monitoring Analytics reports)
 answered without a key.
@@ -255,7 +320,7 @@ answered without a key.
 | 1 | First live day from a US network: one call per ISO, results recorded in the report | Each ISO's access row moves from secondary to live-tested |
 | 2 | Daily snapshot job for vintage-losing datasets | A week of MISO prelim/final pairs in the ledger |
 | 3 | Dated rule tables: PJM and MISO two-settlement, uplift, FTR funding | Each rule cites a tariff section and reproduces a published example |
-| 4 | PUDL backend for EIA-860/923, CEMS, FERC 714 and EQR | Newark Energy Center reconciliation from the report reproduces |
+| 4 (EIA-930, 860M, 923 and EQR done 2026-12-28) | PUDL backend for EIA-860/923, CEMS, FERC 714 and EQR | PJM load and EQR prices match a published day (done); CEMS and FERC 714 added and the Newark Energy Center reconciliation from the report reproduces (open) |
 | 5 | MCP server and agent skills, mirroring eptr2's | An agent can list, describe, call and settle through MCP |
 
 ## Open questions

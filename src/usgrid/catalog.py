@@ -13,7 +13,7 @@ from typing import Any
 
 import yaml
 
-OPERATORS = ("pjm", "miso", "ercot", "spp", "caiso", "nyiso", "isone", "eia")
+OPERATORS = ("pjm", "miso", "ercot", "spp", "caiso", "nyiso", "isone", "eia", "ferc")
 CATEGORIES = (
     "price-da",
     "price-rt",
@@ -30,6 +30,7 @@ CATEGORIES = (
     "reference",
 )
 ACCESS = ("open", "key", "us-only", "session")
+PUDL_LIBRARY = "usgrid.pudl"
 
 
 @dataclass(frozen=True)
@@ -56,6 +57,16 @@ class Dataset:
     source_feed: str
     pitfalls: tuple[str, ...]
     params: dict[str, str] = field(default_factory=dict)
+    keys: tuple[str, ...] = ()
+
+    @property
+    def release(self) -> str | None:
+        """The pinned PUDL release behind this entry. EQR has one live set and no release."""
+        if self.backend.library != PUDL_LIBRARY or self.backend.method.startswith("eqr_"):
+            return None
+        from usgrid.pudl import RELEASE
+
+        return RELEASE
 
     def as_dict(self) -> dict[str, Any]:
         return {
@@ -72,6 +83,8 @@ class Dataset:
             "learn": list(self.learn),
             "source_feed": self.source_feed,
             "params": dict(self.params),
+            "fixed": dict(self.backend.kwargs),
+            "release": self.release,
             "pitfalls": list(self.pitfalls),
         }
 
@@ -112,6 +125,7 @@ def _parse(key: str, raw: dict[str, Any]) -> Dataset:
         source_feed=str(raw["source_feed"]),
         pitfalls=tuple(raw.get("pitfalls") or ()),
         params=dict(raw.get("params") or {}),
+        keys=tuple(raw.get("keys") or ()),
     )
 
 

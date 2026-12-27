@@ -1,7 +1,8 @@
-"""One call surface over gridstatus: `USGrid().call(key, date, end=None, **params)`.
+"""One call surface over every backend: `USGrid().call(key, date, end=None, **params)`.
 
-usgrid does not fetch anything itself. It looks the key up in the catalog, calls the
-gridstatus method behind it, and adds three things gridstatus leaves to the caller:
+The client looks the key up in the catalog and calls the method behind it: gridstatus for
+operator feeds, `usgrid.pudl` for federal filings. It adds three things gridstatus leaves to
+the caller:
 
 1. Failures are loud. gridstatus' date-range decorator defaults to `error="ignore"`, which
    drops a failed day from a range without saying so. usgrid passes `error="raise"`.
@@ -50,7 +51,8 @@ class USGrid:
     """Catalog-driven client.
 
     `factory` builds the backend object for a dataset. Tests pass a fake; the default
-    imports the library named in the catalog and instantiates the class with no arguments.
+    imports the library named in the catalog and instantiates the class with no arguments,
+    so a new backend is a class with one method per dataset and nothing to register here.
     gridstatus reads PJM_API_KEY and EIA_API_KEY from the environment itself.
     """
 
@@ -92,10 +94,18 @@ class USGrid:
             if hasattr(func, "__wrapped__"):
                 kwargs["error"] = "raise"
         for name, value in params.items():
+            if name in dataset.backend.kwargs:
+                raise UsgridError(
+                    f"{dataset.key} fixes {name}={dataset.backend.kwargs[name]!r}. "
+                    "Use a key that leaves it open."
+                )
             if name not in names:
                 raise UsgridError(
                     f"{dataset.key} does not take {name!r}. It takes: "
-                    + ", ".join(n for n in sig.parameters if n not in ("self", "verbose"))
+                    + ", ".join(
+                        n for n in sig.parameters
+                        if n not in ("self", "verbose") and n not in dataset.backend.kwargs
+                    )
                 )
             kwargs[name] = value
         if "market" in kwargs and isinstance(kwargs["market"], str):

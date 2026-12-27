@@ -36,7 +36,7 @@ def _table(rows: list[catalog.Dataset]) -> Table:
 
 @app.command("list")
 def list_cmd(
-    operator: str | None = typer.Option(None, help="pjm, miso, ercot, spp, caiso, nyiso, isone"),
+    operator: str | None = typer.Option(None, help=", ".join(catalog.OPERATORS)),
     category: str | None = typer.Option(None, help="price-da, price-rt, load, ..."),
 ) -> None:
     """List datasets in the catalog."""
@@ -77,7 +77,7 @@ def call(
     check: bool = typer.Option(False, help="Run the invariant checks on the result"),
     ledger: bool = typer.Option(False, help="Record this fetch in the as-of ledger"),
 ) -> None:
-    """Fetch a dataset through its backend (gridstatus)."""
+    """Fetch a dataset through its backend (gridstatus or PUDL)."""
     from usgrid.client import USGrid
     from usgrid.ledger import Ledger
 
@@ -86,6 +86,8 @@ def call(
     frame = client.call(key, _resolve_date(date_), _resolve_date(end), **params)
     console.print(f"{key}: {len(frame):,} rows, columns: {', '.join(map(str, frame.columns))}")
     console.print(frame.head(10).to_string())
+    if frame.attrs.get("source"):
+        console.print("source: " + json.dumps(frame.attrs["source"], default=str), markup=False)
     if check:
         _run_checks(key, frame)
     if out:
@@ -104,13 +106,18 @@ def _run_checks(key: str, frame) -> None:
     from usgrid import checks
 
     d = catalog.get(key)
-    results = [checks.duplicates(frame)]
+    results = [checks.duplicates(frame, d.keys) if d.keys else checks.duplicates(frame)]
     if d.category in ("price-da", "price-rt"):
         extra = ("GHG",) if d.operator == "caiso" and "GHG" in frame.columns else ()
         results.append(checks.lmp_components(frame, extra=extra))
     minutes = _minutes(d.resolution)
     has_keys = {"Interval Start", "Location"} <= set(frame.columns)
     if minutes and d.operator in checks.MARKET_TZ and has_keys:
+        # Long tables repeat each interval once per series, such as an energy source.
+        series = [k for k in d.keys if k not in ("Interval Start", "Location")]
+        if series:
+            label = frame[["Location", *series]].astype(str).agg(" / ".join, axis=1)
+            frame = frame.assign(Location=label)
         results.append(checks.interval_counts(frame, d.operator, minutes))
     for r in results:
         console.print_json(json.dumps(r, default=str))
