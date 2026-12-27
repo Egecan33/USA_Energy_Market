@@ -1,0 +1,551 @@
+{
+  "episode_id": "catalyst-2025-07-31-pjm-and-the-capacity-crunch",
+  "one_liner": "S&P Global's Steve Piper explains PJM's record 2025 capacity price: lower accreditation, higher reserve targets and data center load met an auction held too close to delivery for new gas plants to respond.",
+  "summary": "Shayle Kann and Steve Piper of S&P Global walk through PJM's July 2025 capacity auction, which cleared at a new cap of about $329/MW-day. Piper starts with the design. A capacity price is meant to be a durable signal beside the five-minute energy price, telling investors to build and older plants to stay. Offers are stacked and matched to a sloped demand curve. The auction was meant to run years ahead, but rule disputes paused it, and it now buys only for the next year. Prices were about $100 in the early 2010s and fell to about $30, which PJM feared was driving retirements too fast. Two things then happened together. PJM cut the reliability value of each resource, so more nameplate had to be stacked to reach the curve, and data center demand surged in and around Northern Virginia. The 2024 auction cleared near $270, and the 2025 one would have gone higher without the cap agreed with Pennsylvania. Piper calls the result a red flag, though an economic one, not a forecast of blackouts. The signal reaches consumers at once, with bills up $20 to $30 a month, but supply slowly: combined-cycle plants are quoted for 2030 to 2032, and the quicker options, wind, solar and storage, are credited with far less capacity. Demand response surprised Kann by not growing, which Piper puts down to accreditation risk and moving rules. He sees the same pattern across US markets: lower accreditation for almost every resource and higher reserve targets, which can only push capacity prices, and the retail bills that carry them, upward.",
+  "why_it_matters": "It separates the two causes of PJM's price jump that are often merged: a rule change in how megawatts are counted, and real load growth. The timing argument also matters for policy, since a price set one year ahead mostly moves money to existing plants while turbine lead times run to 2030 and beyond. Several figures in the interview are rounded or wrong when checked, so use the PJM auction reports for any number.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Steve Piper",
+      "role": "Research director, North American power and renewables",
+      "org": "S&P Global"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:58",
+      "title": "Why capacity markets exist",
+      "summary": "Restructuring paired a five-minute energy price with a longer-term signal for reliable capacity."
+    },
+    {
+      "at": "00:06:47",
+      "title": "How the PJM auction works",
+      "summary": "Existing plants and developers bid, offers are stacked and a sloped demand curve sets the price."
+    },
+    {
+      "at": "00:09:53",
+      "title": "From forward to next-year auctions",
+      "summary": "Rule changes paused auctions and collapsed the forward period."
+    },
+    {
+      "at": "00:11:55",
+      "title": "Low prices, then a surge",
+      "summary": "Low prices raised retirement worries just as data center load accelerated; accreditation changes tightened supply."
+    },
+    {
+      "at": "00:15:38",
+      "title": "The numbers and the cap",
+      "summary": "Prices went from about $30 to $270 and then to a negotiated cap of about $329."
+    },
+    {
+      "at": "00:20:34",
+      "title": "Red flag or economic event",
+      "summary": "The result signals scarcity and higher bills rather than imminent blackouts."
+    },
+    {
+      "at": "00:22:36",
+      "title": "Why supply cannot respond in time",
+      "summary": "Turbine backlogs push new combined-cycle plants to 2030 or later; faster resources count for less."
+    },
+    {
+      "at": "00:24:24",
+      "title": "The missing demand response",
+      "summary": "Accreditation and uncertain rules held demand response flat despite record prices."
+    },
+    {
+      "at": "00:27:54",
+      "title": "A national pattern",
+      "summary": "Operators everywhere cut accreditation and raise reserve targets."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's capacity auction asks existing plants and developers to bid the price they need for future capacity: new entrants price what the market must add to energy revenue to get financing, and older coal or gas plants price what they need to stay open.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:06:47",
+      "quote": "basically bid a price for for their capacity going forward in the future",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market",
+        "Missing Money"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM clears capacity by stacking offers from lowest to highest, roughly 150 GW in total, and finding where the stack crosses the variable resource requirement curve, a demand curve that ties price to the quantity of capacity procured.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:09:53",
+      "quote": "Where does that stack ranked supply cross that demand curve and that is the price that they report out",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Piper says PJM historically ran its capacity auction four years forward so developers could build in time. PJM's tariff design is a base auction three years before the delivery year, so his figure is off by one.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:06:47",
+      "quote": "kind of a four years forward auction where the price signal would be for four years into the future",
+      "concepts": [
+        "Base Residual Auction",
+        "Forward Capacity Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PJM paused its auctions for several years while it revised accreditation and other rules, and never recovered the forward schedule, so in 2024 and 2025 it bought capacity for roughly the next delivery year only.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:09:53",
+      "quote": "now they are in a situation where they are procuring capacity just for the next reliability year",
+      "concepts": [
+        "Base Residual Auction",
+        "Prompt Capacity Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A compressed auction schedule blunts the price signal: combined-cycle projects started in 2025 were quoted for 2030 to 2032, so high prices for the next year cannot bring that supply in time.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:22:36",
+      "quote": "If you want to build the more complex combined cycle generation systems, they're talking about 2030, 2032",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Base Residual Auction",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Years of low PJM capacity prices with high reserve margins were meant to signal that no new capacity was needed, but PJM and stakeholders came to fear that they were pushing plants to retire faster than reliability allowed.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:11:55",
+      "quote": "maybe incentivizing developers to pull capacity off the market to retire generation more quickly than is really appropriate from a reliability standpoint",
+      "concepts": [
+        "Capacity Market",
+        "Planning Reserve Margin",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's accreditation change raised prices from the supply side: each megawatt of nameplate counted for less reliable capacity, so more bids had to be stacked to reach the demand curve, at a higher price.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:14:37",
+      "quote": "your 100 megawws didn't get you 100 megawatts of reliable capability in PJM anymore",
+      "concepts": [
+        "Capacity Accreditation",
+        "Marginal Capacity Accreditation",
+        "Variable Resource Requirement Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM capacity prices were around $100/MW-day in the early 2010s, fell as low as about $30, then cleared close to $270/MW-day in the 2024 auction. Piper calls that eight times the last few auctions, but $270 over $30 is nine times.",
+      "kind": "number",
+      "speaker": "Steve Piper",
+      "at": "00:15:38",
+      "quote": "Last year's clearing price was closer to $270 a megawatt day. So, you know, eight times more than it had been the last few auctions",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM settled with the state of Pennsylvania on a price cap of about $329/MW-day, and the July 2025 auction cleared at that cap, a new record that could have gone higher without it.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:16:44",
+      "quote": "put a new price cap in place uh at about $329 per megawatt day",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kann recalls that PJM's 2024 auction also cleared at its price cap. Piper does not confirm it, and PJM's published result for that auction shows a region-wide price of $269.92/MW-day.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:15:38",
+      "quote": "if I recall in the 2024 auction it hit the cap",
+      "concepts": [
+        "Base Residual Auction"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Capacity prices from the 2024 PJM auction raised bills in Ohio, Pennsylvania and Maryland by about $20 to $30 a month from 2025. The 2025 auction cleared about 20% higher in round numbers ($329 over $270 is 22%), so bills should rise again.",
+      "kind": "number",
+      "speaker": "Steve Piper",
+      "at": "00:20:34",
+      "quote": "Their bills are going up by 20 or 30 bucks a month",
+      "concepts": [
+        "Energy Affordability",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 PJM auction result is a red flag about the need for and cost of new generation, but it is an economic event rather than a sign of imminent blackouts.",
+      "kind": "opinion",
+      "speaker": "Steve Piper",
+      "at": "00:20:34",
+      "quote": "I think you would have to call it a red flag, you know, from the perspective of the need for new generation",
+      "concepts": [
+        "Resource Adequacy",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind, solar and batteries can reach PJM in one to two years, unlike gas turbines, but each megawatt counts for less resource adequacy than dispatchable generation, so speed and accreditation pull in opposite directions.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:22:36",
+      "quote": "they don't provide the same resource adequacy value as conventional dispatchable generation does",
+      "concepts": [
+        "Capacity Accreditation",
+        "Resource Adequacy",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In PJM's 2025 accreditation, 100 MW of gas counted for about 70 MW, 100 MW of solar for about 8 to 10 MW, and 100 MW of demand response for about 60 to 70 MW.",
+      "kind": "number",
+      "speaker": "Steve Piper",
+      "at": "00:24:24",
+      "quote": "if you bring a 100 megawws of gas generation we count that as about 70 megawatts of reserve contribution",
+      "concepts": [
+        "ELCC Class Rating",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Piper says demand response brought about 1 GW to PJM's 2024 auction and slightly less in 2025. Published PJM and market monitor figures show several gigawatts, so the number may refer to something narrower or be a slip.",
+      "kind": "number",
+      "speaker": "Steve Piper",
+      "at": "00:25:39",
+      "quote": "Um, it brought about a gigawatt to the 2024 auction",
+      "concepts": [
+        "Demand Response",
+        "Base Residual Auction"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Demand response did not grow with PJM's record prices because accreditation risk and changing rules make revenue uncertain, including whether data center flexibility or distributed storage may join an aggregation.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:26:44",
+      "quote": "I think there's more risk that goes along with the capacity accreditation",
+      "concepts": [
+        "Demand Response",
+        "Capacity Accreditation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Every US grid operator has re-evaluated accreditation of wind, solar and storage, and the revisions have almost uniformly been downward; battery values are the least settled because duration and technology keep changing.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:27:54",
+      "quote": "those revisions have almost uniformly been lower",
+      "concepts": [
+        "Capacity Accreditation",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity prices are squeezed from both sides when operators lower what each generator counts for and raise the target reserve margin: more is demanded while each megawatt delivers less.",
+      "kind": "mechanism",
+      "speaker": "Steve Piper",
+      "at": "00:29:54",
+      "quote": "we want more, but what generators bring is less",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Capacity Accreditation",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas plants were derated too: Texas reviewed gas generation after Winter Storm Uri and PJM did so after Winter Storm Elliott.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:29:54",
+      "quote": "after wintertorm Elliott PJM took a close look at gas generation made a lot of these revisions",
+      "concepts": [
+        "Winter Storm Elliott",
+        "Winter Storm Uri",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As Northern Virginia becomes congested, data center developers are moving out to western Pennsylvania and North Carolina while staying close to the hub, which spreads PJM's load growth.",
+      "kind": "fact",
+      "speaker": "Steve Piper",
+      "at": "00:13:10",
+      "quote": "developers are are radiating out from that trunk",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity price, early 2010s",
+      "value": "around 100",
+      "unit": "$/MW-day",
+      "as_of": "2012",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:15:38"
+    },
+    {
+      "metric": "PJM capacity price, low point",
+      "value": "about 30",
+      "unit": "$/MW-day",
+      "as_of": "2023",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:15:38"
+    },
+    {
+      "metric": "PJM capacity price, 2024 auction",
+      "value": "closer to 270",
+      "unit": "$/MW-day",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:15:38"
+    },
+    {
+      "metric": "PJM capacity price cap and clearing price, 2025 auction",
+      "value": "about 329",
+      "unit": "$/MW-day",
+      "as_of": "2025-07",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:16:44"
+    },
+    {
+      "metric": "Capacity offered into the PJM auction",
+      "value": "maybe 150",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Monthly bill increase from the 2024 auction",
+      "value": "20 to 30",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "Ohio, Pennsylvania and Maryland",
+      "speaker": "Steve Piper",
+      "at": "00:20:34"
+    },
+    {
+      "metric": "Increase in clearing price from the 2024 to the 2025 auction",
+      "value": "a good 20",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:20:34"
+    },
+    {
+      "metric": "In-service years quoted for new combined-cycle plants",
+      "value": "2030 to 2032",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Steve Piper",
+      "at": "00:22:36"
+    },
+    {
+      "metric": "Accredited capacity per 100 MW of gas generation",
+      "value": "about 70",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:24:24"
+    },
+    {
+      "metric": "Accredited capacity per 100 MW of solar",
+      "value": "8 to 10",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:24:24"
+    },
+    {
+      "metric": "Accredited capacity per 100 MW of demand response",
+      "value": "60 to 70",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:24:24"
+    },
+    {
+      "metric": "Demand response in the 2024 auction, as stated",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2024-07",
+      "region": "PJM",
+      "speaker": "Steve Piper",
+      "at": "00:25:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The accreditation and reserve margin squeeze",
+      "explanation": "Capacity price pressure comes from two dials that regulators turn: how much each megawatt counts and how much is required. Turning both toward caution raises price even with no change in load or plants.",
+      "speaker": "Steve Piper",
+      "at": "00:29:54"
+    },
+    {
+      "name": "Match the forward period to the build time",
+      "explanation": "A price signal works only if it arrives earlier than the lead time of the resource it is meant to call. If the auction is one year ahead and turbines take five or more, the price rewards what already exists.",
+      "speaker": "Steve Piper",
+      "at": "00:22:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Capacity prices in US markets will keep rising as accreditation falls and planning reserve targets increase.",
+      "speaker": "Steve Piper",
+      "at": "00:31:11",
+      "quote": "the prices to incentivize that can really only go in one direction and that's up",
+      "deadline": null
+    },
+    {
+      "text": "PJM customer bills will rise further when the July 2025 auction price takes effect in the 2026/27 delivery year.",
+      "speaker": "Steve Piper",
+      "at": "00:20:34",
+      "quote": "that doesn't pretend the bill's going anywhere but even higher",
+      "deadline": "2027-05-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What a record capacity price means",
+      "position": "It is a significant economic event, not evidence of approaching blackouts and grid failure.",
+      "against": "Media coverage that treats resource adequacy news as blackout risk",
+      "speaker": "Steve Piper",
+      "at": "00:20:34"
+    }
+  ],
+  "concepts": [
+    "Base Residual Auction",
+    "Capacity Market",
+    "Missing Money",
+    "Variable Resource Requirement Curve",
+    "Forward Capacity Market",
+    "Prompt Capacity Auction",
+    "Combined-Cycle Gas Turbine",
+    "Planning Reserve Margin",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Marginal Capacity Accreditation",
+    "PJM Capacity Price Collar",
+    "Energy Affordability",
+    "Speed to Power",
+    "ELCC Class Rating",
+    "Demand Response",
+    "Data Center",
+    "Storage Duration",
+    "Winter Storm Elliott",
+    "Winter Storm Uri",
+    "Load Growth"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "ISO-NE",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "S&P Global",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Siemens Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Steve Piper",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "The market monitor's 2025 capacity report lists 6,265.9 MW of demand response capacity for 2025/26. What does Piper's figure of about 1 GW measure?",
+    "How much of the rise from about $30 to $270/MW-day came from accreditation changes and how much from load growth?",
+    "Would a restored three-year forward auction bring new gas plants when turbine lead times run to 2030 or later?",
+    "What would the July 2025 auction have cleared at without the cap?",
+    "What rules would let a data center offer flexibility as part of a demand response aggregation in PJM?"
+  ]
+}

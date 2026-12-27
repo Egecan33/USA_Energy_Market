@@ -5,7 +5,7 @@ title: "Adequacy without auctions: ERCOT, California and SPP"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -17,7 +17,7 @@ sources:
     section: "(b), üç parçalı güvenilirlik standardı"
   - title: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (2026-06)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "Bölüm I.D, §V.E, s. 119, s. 125, Öneri 2024-1, RTC eki"
+    section: "Bölüm I.D, s. 22-23, §V.E, s. 119, s. 125, Öneri 2024-1, RTC eki"
   - title: "Texas HB 1500, 88. Yasama Dönemi, kabul edilen metin"
     url: "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB01500F.htm"
     section: "PURA §39.1594(a) ile (d)"
@@ -73,6 +73,15 @@ sources:
     url: "https://www.nber.org/system/files/working_papers/w10472/w10472.pdf"
     section: "§3.1, s. 21–26, özellikle Önerme 3. Okunan çalışma metni; 2007 nihai dergi sürümüyle karşılaştırılmadı"
     date: "2004-05"
+  - title: "Catalyst with Shayle Kann, ERCOT batteries: boom, bust, or rebound? (2026-10-01)"
+    url: "https://traffic.megaphone.fm/PSMI4658447325.mp3"
+    section: "7:46, 12:00, 24:03, 27:29. Konuk Modo Energy'den; Modo bu sektöre veri ve tahmin satar"
+  - title: "Energy Capital Podcast, The New Rules Behind ERCOT Prices with Andrew Reimers (2026-02-18)"
+    url: "https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices"
+    section: "29:06, 35:46. Monitörün ERCOT müdür yardımcısı konuşuyor; ERCOT'un görüşü bölümde yok"
+  - title: "Energy Choice Matters, PUCT'nin NPRR 1309 kararı (2026-07-09)"
+    url: "https://www.energychoicematters.com/stories/20260709c.html"
+    section: "NPRR 1309 (DRRS) onayı. Basın haberi, karar metni okunmadı"
 quiz:
   - q: "The gas index is 4.00 dollars/MMBtu. Four 15-minute intervals have RTEP of 3,040, 1,040, 140 and 30 dollars. How many dollars/MW do these four intervals add to PNM?"
     choices: ["1,022.50", "1,025.00", "4,090", "4,100"]
@@ -120,12 +129,18 @@ A set of out-of-market tools also runs alongside the energy price. The price sig
 | RDPA (Reliability Deployment Price Adder) | Corrects for price suppression by out-of-market actions such as RUC (Reliability Unit Commitment) | In force |
 | FFSS | Payment for fuel-backed standby, up to \$54 million a year. Deployed for 470 MW in February 2025 | In force |
 | ERS (Emergency Response Service) | Out-of-market payment to raise supply or cut demand | In force |
-| DRRS (Dispatchable Reliability Reserve Service) | The HB 1500 reserve, proposed under NPRR 1309 | Not yet implemented |
+| DRRS (Dispatchable Reliability Reserve Service) | The HB 1500 reserve, created by NPRR 1309. A separate proposal, NPRR 1310, would add a resource adequacy payment | NPRR 1309 [approved by the PUCT on 2026-07-09](https://www.energychoicematters.com/stories/20260709c.html), not yet implemented. NPRR 1310 was still a proposal in February 2026; its later status was not confirmed |
 | Forward Capacity Procurement | NPRR 1315. The monitor opposed it as "discriminatory out-of-market contracting" | Proposal |
+
+NPRR 1310 shows where the line between a reserve and a capacity payment runs. The monitor broadly supports DRRS as a reserve but wants NPRR 1310 dismissed. Its argument: an hourly product cleared on today's conditions cannot set a purchase target for capacity needed years from now. A scarcity price can guide investment because it is high only when the system really is tight ([Energy Capital Podcast, 2026-02-18, 29:06 and 35:46](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). ERCOT's own case is not heard in that episode.
 
 The standard has three parts. Frequency: one event in ten years or fewer, "0.1 loss of load expectation". Note that the unit is events, not days. Duration: "less than 12 hours", with a 1.00 percent exceedance tolerance. Magnitude: below the amount of load shed that can be safely rotated. LOLE is covered in [LOLE, EUE and ELCC: how much capacity does a megawatt count for?](#ders-lole-elcc).
 
 How the standard should meet the price is an open debate. The monitor says "the VOLL underlying the ASDCs is substantially less than the VOLL implied by a 1-in-10 reliability standard" and recommends \$35,000 to \$40,000/MWh for the shallow-shortage segments. VOLL (Value of Lost Load) is the value of load that goes unserved. The monitor also asks the Commission whether the standard is "a binding requirement" or "an aspirational benchmark". The same report says low-revenue years are "not a threat to resource adequacy". So the monitor writes on both sides. This is a recommendation, not a rule. NERC's 2025 assessment, for its part, rates ERCOT High risk from 2029.
+
+**The price signal at work: batteries (2026-10-01).** ERCOT's battery fleet was built mostly on this signal, without a capacity payment. Modo Energy puts average battery revenue at nearly \$200/kW-yr in 2023 and about \$30 over the last 12 months. A new two-hour battery needs roughly \$100. So revenue fell about 85% and now covers about 30% of the need ([Catalyst, 2026-10-01, 7:46](https://traffic.megaphone.fm/PSMI4658447325.mp3)). Modo blames mostly the fleet's own growth, with the lack of extreme weather as a smaller factor (12:00). Batteries outgrew the reserves ERCOT buys, moved into energy arbitrage and now compete for the same price spread. The monitor uses a different measure and sees the same direction: revenue per unit of storage capacity fell almost 37% in 2025, while total storage revenue rose about 8% ([PDF pp. 44-45](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=44)).
+
+Read these numbers with three cautions. First, 2023 is a poor base year, because the monitor says artificial scarcity from the new ECRS reserve inflated it. Second, low revenue after a building boom is the signal working in reverse. It does not show that adequacy has failed. Third, the signal acts with a lag: the fleet stood at about 14 GW at the start of 2026, and Modo expects 2026 as a whole to add five to six GW. Its model shows revenue clearing \$100 again around 2029 to 2030. That is a forecast from a firm that sells forecasts, and large loads that run their own generation at peak could delay it.
 
 ::: dikkat
 **Read the investment signal together with the revenue gap.** In Joskow and Tirole's model with two demand states, if the energy price cap sits below the competitive scarcity price, the peaker earns too little to cover its fixed cost. A separate capacity payment can close that gap. But **Proposition 3**, which assumes competitive baseload generation, reaches this result only for at most three demand states and at most two states with market power. It also requires that plants running outside the peak be eligible to meet the capacity obligation and receive the payment, and that all load, price-sensitive consumers included, be covered by the obligation and pay the capacity cost. In the three-state example, the cap is set to the competitive price of the lower demand state where market power appears. If market power distorts prices in more states, a single cap and a single capacity payment generally cannot fix every investment and consumption incentive. [§3.1, pp. 21–26](https://www.nber.org/system/files/working_papers/w10472/w10472.pdf#page=21).
@@ -180,6 +195,7 @@ There is no auction price. A shortfall is answered by a tariff payment, not by a
 | 2025-12-05 | SPP workbook manual v11 | In force |
 | 2026 and 2027 | CPUC PRM 18%, previously 17% | In force, from a search summary |
 | 2026-07-02 | CPUC D.26-07-008: Local for 2027-2029, Flexible for 2027. The proposal to trade hourly obligations was rejected, and the PRM moved to Track 2 | New, from a search summary |
+| 2026-07-09 | PUCT approved NPRR 1309, which creates DRRS | Approved, not yet implemented |
 | 2026-08 to 12 | ERCOT reliability standard assessment: results in August and decisions from October to December, as planned | Planned. The August filing was not confirmed in the notes |
 | 2029 | SPP PRM 17% summer, 38% winter | Planned, via NERC |
 

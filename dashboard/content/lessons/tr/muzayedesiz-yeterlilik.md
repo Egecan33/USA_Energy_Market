@@ -5,7 +5,7 @@ title: "Müzayedesiz yeterlilik: ERCOT, Kaliforniya, SPP"
 minutes: 25
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-02
+updated: 2026-12-28
 labs: []
 sources:
   - title: "16 Texas Administrative Code §25.509, LII kopyası (son değişiklik 2023-12-20)"
@@ -16,7 +16,7 @@ sources:
     section: "(b), üç parçalı güvenilirlik standardı"
   - title: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (2026-06)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "Bölüm I.D, §V.E, s. 119, s. 125, Öneri 2024-1, RTC eki"
+    section: "Bölüm I.D, s. 22-23, §V.E, s. 119, s. 125, Öneri 2024-1, RTC eki"
   - title: "Texas HB 1500, 88. Yasama Dönemi, kabul edilen metin"
     url: "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB01500F.htm"
     section: "PURA §39.1594(a) ile (d)"
@@ -72,6 +72,15 @@ sources:
     url: "https://www.nber.org/system/files/working_papers/w10472/w10472.pdf"
     section: "§3.1, s. 21–26, özellikle Önerme 3. Okunan çalışma metni; 2007 nihai dergi sürümüyle karşılaştırılmadı"
     date: "2004-05"
+  - title: "Catalyst with Shayle Kann, ERCOT batteries: boom, bust, or rebound? (2026-10-01)"
+    url: "https://traffic.megaphone.fm/PSMI4658447325.mp3"
+    section: "7:46, 12:00, 24:03, 27:29. Konuk Modo Energy'den; Modo bu sektöre veri ve tahmin satar"
+  - title: "Energy Capital Podcast, The New Rules Behind ERCOT Prices with Andrew Reimers (2026-02-18)"
+    url: "https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices"
+    section: "29:06, 35:46. Monitörün ERCOT müdür yardımcısı konuşuyor; ERCOT'un görüşü bölümde yok"
+  - title: "Energy Choice Matters, PUCT'nin NPRR 1309 kararı (2026-07-09)"
+    url: "https://www.energychoicematters.com/stories/20260709c.html"
+    section: "NPRR 1309 (DRRS) onayı. Basın haberi, karar metni okunmadı"
 quiz:
   - q: "Gaz endeksi $4.00/MMBtu. 15 dakikalık dört aralıkta RTEP $3,040, $1,040, $140 ve $30. Bu dört aralık PNM'e kaç $/MW ekler?"
     choices: ["1,022.50", "1,025.00", "4,090", "4,100"]
@@ -119,12 +128,18 @@ Enerji fiyatının yanında bir dizi piyasa dışı araç da çalışır. Fiyat 
 | RDPA (Reliability Deployment Price Adder) | RUC (Reliability Unit Commitment) gibi piyasa dışı işlemlerin fiyatı bastırmasını düzeltir | Yürürlükte |
 | FFSS | Yakıt güvenceli yedek için ödeme, yılda en çok \$54 milyon. Şubat 2025'te 470 MW için devreye girdi | Yürürlükte |
 | ERS (Emergency Response Service) | Arz artırmaya ya da talep kısmaya piyasa dışı ödeme | Yürürlükte |
-| DRRS (Dispatchable Reliability Reserve Service) | HB 1500 rezervi, NPRR 1309 ile önerildi | Henüz uygulanmadı |
+| DRRS (Dispatchable Reliability Reserve Service) | HB 1500 rezervi, NPRR 1309 ile kuruldu. Ayrı bir öneri olan NPRR 1310, buna kaynak yeterliliği ödemesi ekler | NPRR 1309'u [PUCT 2026-07-09'da onayladı](https://www.energychoicematters.com/stories/20260709c.html), henüz uygulanmadı. NPRR 1310 Şubat 2026'da hâlâ öneriydi; sonraki durumu doğrulanmadı |
 | Forward Capacity Procurement | NPRR 1315. Monitör "discriminatory out-of-market contracting" diye karşı çıktı | Öneri |
+
+NPRR 1310, rezerv ile kapasite ödemesi arasındaki sınırı gösterir. Monitör DRRS'yi rezerv olarak genel hatlarıyla destekler, ama NPRR 1310'un reddedilmesini ister. Gerekçesi şudur: bugünün koşullarıyla kapanan saatlik bir ürün, yıllar sonra gereken kapasite için alım hedefi koyamaz. Kıtlık fiyatı yatırıma yön verebilir, çünkü yalnız sistem gerçekten sıkışınca yükselir ([Energy Capital Podcast, 2026-02-18, 29:06 ve 35:46](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). ERCOT'un kendi savunması o bölümde yok.
 
 Standart üç parçalıdır. Sıklık: on yılda bir olay ya da daha az, "0.1 loss of load expectation". Dikkat, birim gün değil olaydır. Süre: "less than 12 hours", yüzde 1.00 aşım toleransıyla. Büyüklük: güvenle döndürülebilecek yük atma miktarının altında. LOLE ayrıntısı [LOLE ve ELCC dersinde](#ders-lole-elcc).
 
 Standardın fiyatla nasıl buluşacağı açık tartışmadır. Monitör "the VOLL underlying the ASDCs is substantially less than the VOLL implied by a 1-in-10 reliability standard" der ve sığ kıtlık segmentleri için \$35,000 ile \$40,000/MWh önerir. VOLL (Value of Lost Load), karşılanmayan yükün değeridir. Monitör Komisyona standardın "a binding requirement" mi yoksa "an aspirational benchmark" mı olduğunu da sorar. Aynı rapor düşük gelirli yılların "not a threat to resource adequacy" olduğunu söyler. Yani monitör iki tarafa da yazar. Bu bir öneridir, kural değildir. NERC'in 2025 değerlendirmesi ise ERCOT'u 2029'dan itibaren High risk sayar.
+
+**Fiyat sinyali iş başında: bataryalar (2026-10-01).** ERCOT'un batarya filosu, kapasite ödemesi olmadan, büyük ölçüde bu sinyalle kuruldu. Modo Energy ortalama batarya gelirini 2023 için neredeyse \$200/kW-yr, son 12 ay için yaklaşık \$30 olarak verir. Yeni bir iki saatlik bataryanın ihtiyacı kabaca \$100'dır. Yani gelir yaklaşık %85 düştü ve bugün ihtiyacın yaklaşık %30'unu karşılıyor ([Catalyst, 2026-10-01, 7:46](https://traffic.megaphone.fm/PSMI4658447325.mp3)). Modo asıl nedeni filonun kendi büyümesinde görür; aşırı hava olaylarının yaşanmaması daha küçük bir etkendir (12:00). Bataryalar ERCOT'un aldığı rezerv miktarını aştı, enerji arbitrajına geçti ve şimdi aynı fiyat farkı için yarışıyor. Monitör başka bir ölçü kullanır ve aynı yönü görür: depolama kapasitesi başına gelir 2025'te neredeyse %37 düştü, toplam depolama geliri ise yaklaşık %8 arttı ([PDF s. 44-45](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=44)).
+
+Bu sayıları üç uyarıyla oku. Birincisi, 2023 iyi bir baz yıl değildir, çünkü monitöre göre yeni ECRS rezervinin yarattığı yapay kıtlık o yılın gelirini şişirdi. İkincisi, yatırım dalgasından sonra gelen düşük gelir, sinyalin ters yönde çalışmasıdır. Yeterliliğin bozulduğunu göstermez. Üçüncüsü, sinyal gecikmeyle çalışır: filo 2026 başında yaklaşık 14 GW idi ve Modo 2026 toplamında beş ile altı GW eklenmesini bekliyor. Modelinde gelir \$100'ı ancak 2029 ile 2030 dolayında yeniden aşar. Bu, tahmin satan bir firmanın tahminidir. Tepe saatlerde kendi üretimini çalıştıran büyük yükler bunu geciktirebilir.
 
 ::: dikkat
 **Yatırım sinyalini gelir açığıyla birlikte oku.** Joskow ve Tirole'nin iki talep durumlu modelinde, enerji fiyatı tavanı rekabetçi kıtlık fiyatının altında kalırsa peaker'ın sabit maliyetini karşılayacak gelir eksilir. Ayrı bir kapasite ödemesi bu açığı kapatabilir. Ancak rekabetçi baz üretim varsayan **Önerme 3**, bu sonuca en fazla üç talep durumu ve en fazla iki piyasa gücü durumu için ulaşır. Tepe dışında çalışan santrallerin de kapasite yükümlülüğünü karşılamaya ve ödeme almaya uygun olması; fiyata duyarlı tüketiciler dahil bütün yükün yükümlülüğe girmesi ve kapasite maliyetini ödemesi gerekir. Üç durumlu örnekte tavan, piyasa gücü görülen daha düşük talep durumunun rekabetçi fiyatına ayarlanır. Daha çok durumda piyasa gücü fiyatı bozuyorsa, tek bir tavan ile tek bir kapasite ödemesi genellikle bütün yatırım ve tüketim teşviklerini düzeltemez. [§3.1, s. 21–26](https://www.nber.org/system/files/working_papers/w10472/w10472.pdf#page=21).
@@ -179,6 +194,7 @@ Müzayede fiyatı yoktur. Açığın karşılığı piyasada temizlenen bir fiya
 | 2025-12-05 | SPP workbook kılavuzu v11 | Yürürlükte |
 | 2026 ve 2027 | CPUC PRM %18, önceki %17 | Yürürlükte, arama özetinden |
 | 2026-07-02 | CPUC D.26-07-008: Local 2027-2029, Flexible 2027. Saatlik yükümlülük ticareti önerisi reddedildi, PRM Track 2'ye kaldı | Yeni, arama özetinden |
+| 2026-07-09 | PUCT, DRRS'yi kuran NPRR 1309'u onayladı | Onaylandı, henüz uygulanmadı |
 | 2026-08 ile 12 | ERCOT güvenilirlik standardı değerlendirmesi, Ağustos sonuçları ve Ekim-Aralık kararları planlı | Plan. Ağustos dosyalaması notlarda doğrulanmadı |
 | 2029 | SPP PRM %17 yaz, %38 kış | Plan, NERC üzerinden |
 

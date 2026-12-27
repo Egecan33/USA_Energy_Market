@@ -1,0 +1,813 @@
+{
+  "episode_id": "catalyst-2026-10-01-ercot-batteries-boom-bust-or-rebound",
+  "one_liner": "Modo Energy's Brandt Vermillion explains how ERCOT's battery fleet saturated first ancillary services, then arbitrage, cutting revenue from about $200 to $30 per kW-year, and why recovery waits on load growth near 2029 or 2030.",
+  "summary": "Shayle Kann asks Brandt Vermillion, US market lead at Modo Energy, how ERCOT's battery boom turned into a bust and when it might recover. The fleet grew from a couple of hundred megawatts to 17 or 18 GW, mostly merchant, in a market with no capacity payment. Early batteries earned over 90% of revenue from ancillary services. Once installed capacity passed the megawatts ERCOT buys, batteries moved into energy arbitrage, which is now close to 80% of revenue, and there they compete with one another for the same spread. Average revenue went from nearly $200 per kW in 2023 to about $30 over the last year, against roughly $100 that a two-hour project needs. Vermillion blames the build-out more than mild weather. Durations are lengthening from one hour toward two, because short batteries empty into the first peak and miss a second one. Winter Storm Fern showed the same dynamic across days: operators would not recharge at $150 overnight, only about a third of the fleet was charged by morning, and prices reached four figures. Lenders now want a toll, floor, revenue share or swap, but the bid-ask gap between offtakers and developers is wide. The developer thesis is that low prices cure low prices while data centers arrive: 400 to 500 GW want to connect to a 91 GW system. Supply is slowing, with the battery queue stalled at 150 to 160 GW and 13 to 15 GW withdrawn last year after signing interconnection agreements. Modo's production cost model shows volatility returning in a big way around 2029 to 2030, possibly 2028 with extreme weather. Kann's counterpoint is that data centers with their own generation would shave the very peaks batteries need; Vermillion expects 50% to 70% of nameplate to reach the grid. He sees the same saturation coming to other markets, starting with PJM regulation.",
+  "why_it_matters": "This puts numbers on how an energy-only market pays, or fails to pay, for new flexible capacity: a revenue level of about $30 per kW-year against a hurdle near $100, and a described mechanism for how the fleet's own size and state of charge set the scarcity price. Anyone modeling ERCOT revenue needs fleet state of charge, duration mix and behind-the-meter generation as inputs, not just load growth. Modo sells battery benchmarks and forecasts to this industry, so its recovery date is an informed but interested view.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "wholesale-design",
+    "demand-load-growth",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Brandt Vermillion",
+      "role": "US market lead",
+      "org": "Modo Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "The ERCOT battery paradox",
+      "summary": "Kann sets out a fleet that grew from 200 MW to 16.5 GW while average revenue fell 84% from 2023 to 2025."
+    },
+    {
+      "at": "00:03:17",
+      "title": "From ancillary services to arbitrage",
+      "summary": "Vermillion explains the merchant model and how the revenue mix flipped once batteries outgrew ancillary procurement."
+    },
+    {
+      "at": "00:06:35",
+      "title": "Cannibalization and the revenue hurdle",
+      "summary": "More batteries competing for dispatch compress spreads; about $30 per kW-year is well short of the roughly $100 needed."
+    },
+    {
+      "at": "00:08:48",
+      "title": "Who is still standing",
+      "summary": "Some M&A but no full consolidation, because older assets banked good years and large owners can wait."
+    },
+    {
+      "at": "00:10:56",
+      "title": "Build-out or weather",
+      "summary": "Fleet growth explains most of the revenue fall; the lack of extreme weather is a second layer."
+    },
+    {
+      "at": "00:14:06",
+      "title": "Duration and the second peak",
+      "summary": "Batteries lengthen from one toward two hours as secondary price spikes reward stored energy."
+    },
+    {
+      "at": "00:16:21",
+      "title": "Winter Storm Fern",
+      "summary": "Forecast misses and reluctance to recharge left a third of the fleet charged and sent prices into four figures."
+    },
+    {
+      "at": "00:18:30",
+      "title": "Offtake and financing",
+      "summary": "Lenders want tolls, floors, revenue shares or swaps; a wide bid-ask gap makes them hard to sign."
+    },
+    {
+      "at": "00:20:41",
+      "title": "The load growth thesis and a slowing queue",
+      "summary": "Developers bet that data center demand outruns a stalling supply pipeline."
+    },
+    {
+      "at": "00:26:20",
+      "title": "When volatility returns",
+      "summary": "Modo's model points to 2029 or 2030, earlier if extreme weather coincides with faster load."
+    },
+    {
+      "at": "00:28:43",
+      "title": "Behind-the-meter generation",
+      "summary": "On-site gas could shave the peaks that merchant batteries depend on; 50% to 70% of nameplate may reach the grid."
+    },
+    {
+      "at": "00:31:15",
+      "title": "Beyond ERCOT",
+      "summary": "The same saturation path is expected elsewhere, with PJM's shallow regulation market as the current example."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT had about 17 to 18 GW of grid-scale batteries approved for commercial operations as of autumn 2026, with more than 20 GW that had at least finished construction.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:03:17",
+      "quote": "we're talking about 17 or 18 gigawatts. That's fully approved for commercial operations by the grid operator ERCOT",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT grid-scale battery capacity grew from about 200 MW at the start of the decade to 16.5 GW and nearly 29 GWh by the end of June 2026, an average duration of about 1.8 hours (29/16.5).",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02",
+      "quote": "By the end of June this year, it had 16 and a half gigawatts, nearly 29 gigawatt-hours",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Average ERCOT battery revenue fell from nearly $200 per installed kW in 2023, a hot summer with unsaturated ancillary services, to about $30 per installed kW or a little less over the 12 months to autumn 2026, a drop of about 85%.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:46",
+      "quote": "in the last 12 months or so, that's fallen to you know around $30 per installed kilowatt or a little bit less",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Cannibalization",
+        "Realized Revenue Benchmark"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The average ERCOT battery earned about 84% less in 2025 than in 2023, according to the host's introduction; days on which the average battery earned at least 50 cents per kW fell from 58 in 2023 to three in 2025.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02",
+      "quote": "The average ERCOT battery earned something like 84% less in 2025 than it did in 2023",
+      "concepts": [
+        "Merchant Storage",
+        "Realized Revenue Benchmark"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new two-hour battery in ERCOT needs roughly $100 per installed kW a year, perhaps a little less, to be financeable, so revenue near $30 leaves it underwater at less than a third of the hurdle. The rule of thumb moves with battery costs.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:46",
+      "quote": "you're probably looking for roughly 100 per installed kilowatt, maybe a little bit less",
+      "concepts": [
+        "Hurdle Revenue",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2022 and 2023 most ERCOT batteries earned more than 90% of revenue from ancillary services. Minutes later Vermillion puts the 2023 share at between 80% and 90%, so the early-period share is a range, not one figure.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:04:24",
+      "quote": "most batteries were earning, you know, more than 90% of their revenues via ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By 2026 the ERCOT battery revenue mix had flipped to close to 80% energy arbitrage, from 80% to 90% ancillary services in 2023.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:28",
+      "quote": "we've seen it shifting to around close to 80% of revenues coming from energy arbitrage",
+      "concepts": [
+        "Energy Arbitrage",
+        "Ancillary Service Saturation",
+        "Revenue Stacking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ancillary service saturation in ERCOT is a quantity effect: once installed battery capacity exceeds the ancillary megawatts ERCOT procures each hour, the surplus moves into the far deeper energy market, which serves 60 to 80 GW of load at daily peak.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:04:24",
+      "quote": "the amount of actual installed battery capacity started to outweigh the amount of ancillary service capacity",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries cannibalize energy arbitrage the same way they saturated ancillary services: each added megawatt competes for the same discharge dispatch, forces lower offers and shrinks the price spread that paid for it.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:06:35",
+      "quote": "that means you have to offer at increasingly competitive prices against your your competitors, your other batteries that are participating in the market, and that drives the price down",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of the fall in ERCOT battery revenue comes from the size of the fleet rather than mild weather; 2024, 2025 and summer 2026 were average to above-average summers but not extreme.",
+      "kind": "opinion",
+      "speaker": "Brandt Vermillion",
+      "at": "00:12:00",
+      "quote": "the majority of that shift is is definitely more on the the side of the fact that so many batteries have been built",
+      "concepts": [
+        "Battery Cannibalization",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT batteries were built short because there was no capacity market and early ancillary rules set no real duration requirement, so almost all were one-hour; CAISO batteries are mostly at least four hours because its capacity construct counts that duration.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:14:06",
+      "quote": "it was almost exclusively one hour duration batteries, because there were no real rules surrounding your duration requirements and providing ancillary services",
+      "concepts": [
+        "Storage Duration",
+        "Duration Requirement",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Average battery duration in ERCOT rose from close to one hour a few years ago to nearly two hours in 2026, with new projects at 2.5 to 3 hours and a few at four.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:14:06",
+      "quote": "the average duration of batteries in in ERCOT has increased from, you know, close to one hour a few years ago to getting close to two hours now",
+      "concepts": [
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In summer 2026 some of ERCOT's higher prices came from a second real-time peak: short batteries discharged into the hour of the day-ahead peak, ran out of charge, and prices spiked again one or two hours later when wind fell short of forecast or load beat it. Batteries of 2.5 to 3 hours could sell into both spikes.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:16:21",
+      "quote": "there's almost this secondary peak an hour or two later",
+      "concepts": [
+        "State of Charge",
+        "Storage Duration",
+        "Real-Time Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Winter Storm Fern, batteries declined to recharge overnight because real-time prices of about $150/MWh sat above day-ahead prices of about $50. Only about a third of fleet capacity was charged by the next morning, and real-time prices then rose into four figures.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:17:25",
+      "quote": "talking about maybe a third of the fleet's actual capacity that had been charged up ahead of that morning",
+      "concepts": [
+        "State of Charge",
+        "Winter Storm Fern",
+        "Value of Stored Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On the first forecast record-load morning of Winter Storm Fern, ERCOT load came in well below forecast while batteries were full, so real-time prices cleared well below day-ahead and there was little volatility.",
+      "kind": "fact",
+      "speaker": "Brandt Vermillion",
+      "at": "00:17:25",
+      "quote": "you had a bit of a load forecast miss there, where actual load came in well below the forecast",
+      "concepts": [
+        "Winter Storm Fern",
+        "Short-Term Load Forecast",
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A third-party lender will finance an ERCOT battery in 2026 only with some offtake that covers debt service in low-price quarters: a toll, a revenue share, a revenue floor or a swap with a trading house. The cover costs upside, especially at a low strike.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:18:30",
+      "quote": "whether it's a toll or whether it's some kind of revenue share, revenue floor, or even like some kind of swap agreement with a trading house",
+      "concepts": [
+        "Battery Toll",
+        "Floor and Revenue Share",
+        "Proxy Revenue Swap",
+        "Hurdle Revenue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tolling is useful but not the predominant ERCOT offtake because the bid-ask spread is wide: offtakers want long, cheap terms while developers want only a bridge to the return of volatility.",
+      "kind": "opinion",
+      "speaker": "Brandt Vermillion",
+      "at": "00:19:39",
+      "quote": "there is often such a bid-ask spread between the two sides of that agreement at this point",
+      "concepts": [
+        "Battery Toll",
+        "Tolling Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center and other large-load projects asking to connect in ERCOT total 400 to 500 GW, a figure Vermillion calls very much inflated. Even 10% of it, 40 to 50 GW, would add roughly half of the system's 91 GW peak.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:22:45",
+      "quote": "if you know 10% of that connects, like that is that is transformational for the EuroCot network that is peeking at 91 gigawatts as of today",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Large Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's battery interconnection queue has stalled at about 150 to 160 GW after growing by dozens of GW a year.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03",
+      "quote": "just battery project capacity that's in the interconnection queue is kind of stalled out at the 150, 160 gigawatt",
+      "concepts": [
+        "Interconnection Queue",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 13 to 15 GW of ERCOT project capacity was withdrawn in 2025 after signing an interconnection agreement, a milestone that a few years earlier nearly guaranteed completion.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:25:13",
+      "quote": "something like 13 to 15 gigawatts uh of project capacity is actually withdrawn after signing an internet interconnection agreement",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's fleet started 2026 at about 14 GW and should add five to six GW in the year, about the same as in 2025, so growth slows to roughly 36% to 43% from near doubling each year before. Vermillion gives the current operating fleet as 18 to 19 GW here but 17 to 18 GW earlier in the episode.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03",
+      "quote": "we're you know around 18, 19 gigawatts of of commercially operational capacity today",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth may not restore ERCOT volatility if data centers bring behind-the-meter generation or storage, because those units would run at exactly the hours when merchant batteries expect price spikes.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:28:43",
+      "quote": "those are the times that anybody who has something behind the meter is gonna want to fire that thing up",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center",
+        "Coincident Peak"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modo Energy's rough rule of thumb is that 50% to 70% of ERCOT data center nameplate becomes actual grid draw in the long run. Vermillion says the range rests on guesswork and industry conversations.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:31:15",
+      "quote": "something like between I'd say 50 and 70% of nameplate is going to result in like actual grid draw",
+      "concepts": [
+        "Data Center Utilization",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "PJM's redesigned regulation market is only about 600 to 700 MW deep against about 500 MW of batteries in PJM, so one to two GW of batteries would compress prices that now can repay a battery in about a year.",
+      "kind": "number",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:15",
+      "quote": "that market is only say six or seven hundred megawatts deep. PJM's got about 500 megawatts of batteries right now",
+      "concepts": [
+        "Frequency Regulation",
+        "PJM Regulation Phase 1",
+        "Ancillary Service Saturation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A merchant gas turbine in ERCOT faces the same suppressed prices as a battery, so the oversupply slows both kinds of new build and sets up a faster tightening if load arrives.",
+      "kind": "mechanism",
+      "speaker": "Brandt Vermillion",
+      "at": "00:22:45",
+      "quote": "if you were trying to build a merchant gas turbine today, you'd also be looking at the same prices that a battery is looking at",
+      "concepts": [
+        "Merchant Generation",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT grid-scale battery capacity",
+      "value": "about 200",
+      "unit": "MW",
+      "as_of": "2020",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "ERCOT grid-scale battery power capacity",
+      "value": "16.5",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "ERCOT grid-scale battery energy capacity",
+      "value": "nearly 29",
+      "unit": "GWh",
+      "as_of": "2026-06",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "ERCOT battery capacity added in the year",
+      "value": "6",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Fall in average ERCOT battery revenue, 2025 against 2023",
+      "value": "84",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Days the average ERCOT battery earned at least $0.50/kW",
+      "value": "58",
+      "unit": "days",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Days the average ERCOT battery earned at least $0.50/kW",
+      "value": "3",
+      "unit": "days",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Aging coal and gas capacity said to be losing money",
+      "value": "more than 20",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Shayle Kann",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "ERCOT batteries approved for commercial operations",
+      "value": "17 to 18",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "ERCOT batteries with construction completed",
+      "value": "over 20",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:03:17"
+    },
+    {
+      "metric": "Ancillary services share of battery revenue",
+      "value": "more than 90",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:04:24"
+    },
+    {
+      "metric": "Ancillary services share of battery revenue",
+      "value": "80 to 90",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:28"
+    },
+    {
+      "metric": "Energy arbitrage share of battery revenue",
+      "value": "close to 80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:05:28"
+    },
+    {
+      "metric": "Average battery revenue",
+      "value": "nearly 200",
+      "unit": "$/kW-year",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:46"
+    },
+    {
+      "metric": "Average battery revenue, trailing 12 months",
+      "value": "about 30 or a little less",
+      "unit": "$/kW-year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:46"
+    },
+    {
+      "metric": "Revenue a two-hour battery needs to be financeable",
+      "value": "roughly 100",
+      "unit": "$/kW-year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:07:46"
+    },
+    {
+      "metric": "Overnight real-time against day-ahead price in Winter Storm Fern",
+      "value": "about 150 against 50",
+      "unit": "$/MWh",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:17:25"
+    },
+    {
+      "metric": "Share of battery fleet capacity charged before the price-spike morning in Winter Storm Fern",
+      "value": "about one third",
+      "unit": "share",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:17:25"
+    },
+    {
+      "metric": "Large-load projects asking to connect",
+      "value": "400 to 500",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:22:45"
+    },
+    {
+      "metric": "ERCOT peak load",
+      "value": "91",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:22:45"
+    },
+    {
+      "metric": "Battery capacity in the interconnection queue",
+      "value": "150 to 160",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03"
+    },
+    {
+      "metric": "ERCOT operating battery fleet at the start of the year",
+      "value": "about 14",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03"
+    },
+    {
+      "metric": "Expected battery additions in the year",
+      "value": "5 to 6",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03"
+    },
+    {
+      "metric": "Project capacity withdrawn after signing an interconnection agreement",
+      "value": "13 to 15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:25:13"
+    },
+    {
+      "metric": "Modeled year volatility re-emerges in a big way",
+      "value": "2029 to 2030",
+      "unit": "year",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:27:29"
+    },
+    {
+      "metric": "Share of data center nameplate expected as grid draw",
+      "value": "50 to 70",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Brandt Vermillion",
+      "at": "00:31:15"
+    },
+    {
+      "metric": "Depth of the PJM regulation market",
+      "value": "600 to 700",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:15"
+    },
+    {
+      "metric": "Batteries installed in PJM",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shallow market first, deep market second",
+      "explanation": "Storage enters the most lucrative and shallowest product first, saturates it once fleet megawatts pass the procured megawatts, then moves to arbitrage or capacity and compresses that too. Compare fleet size with product depth to see how close the turn is.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:15"
+    },
+    {
+      "name": "Fleet state of charge as the scarcity variable",
+      "explanation": "In a storage-heavy system the price depends on how full the whole fleet is, not only on load and generation. A forecast miss that keeps overnight prices high stops recharging and moves scarcity to the next morning.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:17:25"
+    },
+    {
+      "name": "Low prices cure low prices, with a lag",
+      "explanation": "Developers react to today's price but deliver years later, so supply and demand overshoot one another. The investment question is whether an owner can cover debt until the cycle turns.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:21:43"
+    },
+    {
+      "name": "Offtake as a bridge",
+      "explanation": "A battery developer who expects volatility to return wants the shortest, smallest hedge that covers debt service, while the offtaker wants the longest and cheapest. The gap between them explains why few deals close.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:19:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Modo's production cost model shows ERCOT volatility re-emerging in a big way around 2029 to 2030, enough for batteries to clear $100 per kW-year for at least a couple of years.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:27:29",
+      "quote": "starting to see volatility re-emerge in our model around 2029, 2030, at least in a big way",
+      "deadline": "2030"
+    },
+    {
+      "text": "ERCOT will add about five to six GW of battery capacity in 2026, from a starting fleet of roughly 14 GW.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:24:03",
+      "quote": "by the end of the year, I'd expect we'll get to around five to six gigawatts of new capacity",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Battery development in ERCOT will pull back for at least the next year or two from autumn 2026.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:26:20",
+      "quote": "there are a lot of signs that we will see some of that uh development pullback at least for the next year or two",
+      "deadline": "2028"
+    },
+    {
+      "text": "PJM regulation prices will compress once batteries in PJM reach one to two GW.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:32:15",
+      "quote": "As soon as you get to a gigawatt, two gigawatts of batteries, that should, I'd say compress quite a bit",
+      "deadline": null
+    },
+    {
+      "text": "Data center projects arriving in ERCOT in the next one to three years will lean less on on-site generation than those arriving late in the decade.",
+      "speaker": "Brandt Vermillion",
+      "at": "00:29:59",
+      "quote": "those projects that I think are coming in the next say year to three years are probably going to be leaning less on-site generation",
+      "deadline": "2029"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether load growth restores ERCOT volatility",
+      "position": "Large loads with behind-the-meter capacity may add little to system peak, so volatility might not return despite load growth.",
+      "against": "The developer thesis, relayed by Vermillion, that data center growth resets the ERCOT market",
+      "speaker": "Shayle Kann",
+      "at": "00:28:43"
+    },
+    {
+      "topic": "Cause of the revenue collapse",
+      "position": "The build-out of the battery fleet explains most of the fall; recent summers were average or warmer, just not extreme.",
+      "against": "The view that mild weather explains low battery revenue",
+      "speaker": "Brandt Vermillion",
+      "at": "00:12:00"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Merchant Storage",
+    "Storage Duration",
+    "Battery Cannibalization",
+    "Realized Revenue Benchmark",
+    "Hurdle Revenue",
+    "Ancillary Service",
+    "Revenue Stacking",
+    "Energy Arbitrage",
+    "Ancillary Service Saturation",
+    "Scarcity Pricing",
+    "Duration Requirement",
+    "Energy-Only Market",
+    "State of Charge",
+    "Real-Time Market",
+    "Winter Storm Fern",
+    "Value of Stored Energy",
+    "Short-Term Load Forecast",
+    "Day-Ahead Market",
+    "Battery Toll",
+    "Floor and Revenue Share",
+    "Proxy Revenue Swap",
+    "Tolling Agreement",
+    "Load Interconnection Queue",
+    "Large Load",
+    "Load Growth",
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Behind-the-Meter Generation",
+    "Data Center",
+    "Coincident Peak",
+    "Data Center Utilization",
+    "Long-Term Load Forecast",
+    "Frequency Regulation",
+    "PJM Regulation Phase 1",
+    "Merchant Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Secondary Price Peak",
+      "definition": "A second real-time price spike one or two hours after the main peak, caused by short-duration batteries running out of charge while net load is still high or forecasts miss.",
+      "aliases": [
+        "secondary peak"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Brandt Vermillion",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "The episode gives the operating fleet as 16.5 GW (end of June), 17 to 18 GW and 18 to 19 GW. Which count and date should be used against revenue benchmarks?",
+    "The show notes say revenue fell more than 80% in the past year alone, while the host dates the 84% fall from 2023 to 2025. Which period does the figure cover?",
+    "Does Modo's $100 per kW-year hurdle hold for three- and four-hour systems, and at what battery cost?",
+    "How much of the modeled 2029 to 2030 recovery survives if half of new data center load runs on-site gas at peak?",
+    "Would longer-duration batteries remove the secondary peak that now rewards them?",
+    "How did ERCOT's real-time co-optimization, live since December 2025, change battery revenue? The episode never mentions it."
+  ]
+}

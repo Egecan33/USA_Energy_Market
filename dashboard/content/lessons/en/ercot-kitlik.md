@@ -5,7 +5,7 @@ title: "ERCOT: from ORDC to ASDC"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
-updated: 2026-11-04
+updated: 2026-12-28
 labs: []
 source_metadata_lang: tr
 sources:
@@ -17,7 +17,7 @@ sources:
     section: "s. 15, X 2,000 MW ve VOLL 9,000 dolar (2017 itibarıyla)"
   - title: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (2026-06)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. xi, 7-8, 12, 13, 20, 23, 25, 49, 119, 125, A-4, A-6 ile A-10 (PDF s. 160-168), Tablo A1 ile A3"
+    section: "s. xi, 7-8, 12, 13, 20, 23, 25, 43, 49, 119, 125, 127, 129, 134, A-4, A-6 ile A-10 (PDF s. 160-168), Tablo A1 ile A3"
   - title: "Potomac Economics, FY2025-26 Q3 IMM Quarterly Market Report (2026-07)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/FY2025-26-Q3-IMM_Quarterly_Market_Report.pdf"
     section: "s. 4, açık adder artık üretilmiyor"
@@ -45,6 +45,12 @@ sources:
   - title: "gridstatus CHANGELOG"
     url: "https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md"
     section: "2026-08-27, NPRR1290 ve NPRR1323 ile capped ve uncapped fiyatlar"
+  - title: "Energy Capital Podcast, The New Rules Behind ERCOT Prices with Andrew Reimers (2026-02-18)"
+    url: "https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices"
+    section: "20:36, 40:38, 41:32, 43:25. Monitörün ERCOT müdür yardımcısı konuşuyor; ERCOT'un görüşü bölümde yok"
+  - title: "Energy Choice Matters, PUCT'nin NPRR 1309 kararı (2026-07-09)"
+    url: "https://www.energychoicematters.com/stories/20260709c.html"
+    section: "NPRR 1309 (DRRS) onayı. Basın haberi, karar metni okunmadı"
 quiz:
   - q: "An SCED interval under the ORDC. VOLL is 5,000 dollars, $\\lambda$ is 100 dollars, $\\pi_S=0.20$ and $\\pi_{NS}=0.10$. What is the energy price in dollars per MWh?"
     choices: ["590", "835", "1,570", "5,000"]
@@ -80,6 +86,8 @@ The hour is split into two half-hours. In the first half-hour only online reserv
 
 Generation received the adder as a higher energy price. Reserves that were not deployed received it through the AS imbalance settlement. A QSE (Qualified Scheduling Entity, the party that transacts with ERCOT) that was long on reserves was paid the adder, and one that was short was charged it.
 
+ECRS showed in summer 2023 how costly a fixed reserve could be. The product held thousands of MW outside dispatch, so SCED saw scarcity while capacity sat in reserve ([Energy Capital Podcast, 2026-02-18, 20:36](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). The monitor adds that operators often released ECRS only after scarcity pricing had begun. It estimates the excess cost at about \$12 billion in 2023, \$720 million in 2024 and \$90 million in 2025 ([2025 report, PDF p. 156](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=156)).
+
 **The new design: RTC+B and ASDCs.** RTC+B, Real-Time Co-optimization plus Batteries, went live on 2025-12-05. SCED now solves energy and reserves in the same problem, and battery state of charge enters the model too. The ORDC gave way to an ASDC (Ancillary Service Demand Curve) for each product. The curve sets the penalty price for a shortage of that product. In the monitor's words, "the real-time market can go short on AS in favor of energy when system conditions are tight". The optimization decides whether to hold 1 MW as energy or as reserve using the same price list. Shortage value enters the LMP natively, and no separate adder comes out.
 
 There are four up-reserve products: Reg-Up (regulation up), RRS (Responsive Reserve Service), ECRS (ERCOT Contingency Reserve Service) and NSRS (Non-Spinning Reserve Service). Three rules tie the curves together:
@@ -102,6 +110,7 @@ There are four up-reserve products: Reg-Up (regulation up), RRS (Responsive Rese
 | 2025-12-06 | Virtual AS in the DAM | In effect |
 | 2026-01-21 to 27 | Winter Storm Fern, 45% of NSRS shortage volume | Measurement |
 | 2026 | "ASDC Review", first priority on ERCOT's 2026 list of RTC issues | Open, outcome not in the notes |
+| 2026-07-09 | PUCT approves [NPRR 1309](https://www.energychoicematters.com/stories/20260709c.html), which creates DRRS (Dispatchable Reliability Reserve Service) | Approved, not yet implemented |
 | 2026-08-27 | Uncapped prices published alongside capped prices under NPRR1290 and NPRR1323 | New |
 
 The monitor's criticism is clear. The VOLL behind the ASDCs is far below the value implied by the 1-in-10 reliability standard. The monitor says deep shortages stay at \$5,000 and recommends \$35,000 to \$40,000 for the shallow segments. It finds it "virtually impossible" for curves tied to the AORDC to produce substantial shortage revenue. This is a recommendation, not a rule. The same report calls low net revenue years normal and says they do not threaten resource adequacy. ERCOT's own defense was not in the documents read.
@@ -118,6 +127,16 @@ The first measurements, 2025-12-05 through February 2026, from the monitor's Tab
 | Energy | 5 min | 50.21 | 37.03 | | | |
 
 Prices are in \$/MW-hour, energy in \$/MWh. The monitor reports that RUC commitments fell 80% from a year earlier and that more than 10% of total AS awards can shift between resources within a single SCED interval. Its overall verdict: the system is working largely as expected without major dysfunction, but there are problems with ASDC formulation and duration constraints, most of all for NSRS. These data cover only three months. The notes have no equivalent table for later months.
+
+**What the four-hour rule does to a battery.** A battery can sell only as much reserve as it can sustain for the product's required duration: $r_{\max}=\min(P,\ E/H)$. Here $P$ is power in MW, $E$ is stored energy in MWh and $H$ is the duration rule in hours. Andrew Reimers, who works on ERCOT at the monitor, uses a 100 MW, 100 MWh battery. It can sell 100 MW of energy for an hour, or $100/4=25$ MW of NSRS. For that hour, NSRS has to pay more than $100/25=4$ times the energy price before the battery prefers it. So the battery sells energy, and it is empty if the shortage lasts ([Energy Capital Podcast, 2026-02-18, 43:25](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). The monitor's report makes the same argument and recommends a one-hour rule ([PDF p. 149](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=149)).
+
+Three limits on that reading:
+
+- The factor of four compares a single hour. A battery whose NSRS award is not deployed still holds its charge and can sell again in the next hour. This is our note, not the monitor's.
+- The monitor reports that NSRS cleared on average four times higher than ECRS and eight times higher than RRS, in line with the duration rules ([PDF p. 167](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=167)). Dividing the averages in the table above gives only 1.5 and 2.7. An average of ratios is not a ratio of averages, so do not mix the two.
+- ERCOT keeps the four-hour rule for now. The version of NPRR 1309 that ERCOT's Technical Advisory Committee approved cuts it to two hours once DRRS starts ([PDF p. 65](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=65)). At two hours the same battery could sell 50 MW and the factor falls to two. The PUCT approved NPRR 1309 on 2026-07-09, but the order was not read, so the two-hour term and the start date are unconfirmed.
+
+The monitor's broader fix is a multi-interval real-time market, which looks at least thirty minutes ahead and can hold charge for a more valuable interval ([PDF p. 151](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=151)). It is a recommendation. Reimers says it would take a very long time to pass ERCOT's stakeholder process.
 
 ## Calculation
 

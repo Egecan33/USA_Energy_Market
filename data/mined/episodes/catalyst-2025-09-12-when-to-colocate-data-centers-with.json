@@ -1,0 +1,603 @@
+{
+  "episode_id": "catalyst-2025-09-12-when-to-colocate-data-centers-with",
+  "one_liner": "Data center developer Brian Janous argues that on-site prime power is usually a costly detour, because connecting a load is a peak-capacity problem that storage, demand response and grid upgrades can solve faster.",
+  "summary": "Shayle Kann and Brian Janous, co-founder of Cloverleaf Infrastructure and former head of energy at Microsoft, ask when generation belongs on a data center site. The standard design is a grid connection, a battery bridge and backup generators. The new idea is prime power on site, almost all gas, justified by speed when utilities quote five to seven years. Janous finds the case weaker than the hype. Gas networks are congested too, turbines are scarce, and an island must be overbuilt: 100 MW of computing becomes 120 MW with cooling and 150 MW with a spare unit, while actual use may average 40% to 50%. He puts the result at $150 to $200/MWh against about $20 in ERCOT, where solar and storage have removed the price spikes that once paid for baseload plants. Kann replies that power cost hardly matters beside data center revenue, and Janous agrees that a site with no other option may still build. The deeper disagreement is about the grid. Janous argues that utilities plan for the hottest day and coldest morning, not for 8,760 hours, so a round-the-clock load does not need round-the-clock generation. Transmission moves power through space and storage through time, and either can stand in for a plant. The catch, he admits, is coordination across thousands of utilities. The two then sketch a middle path, in which a 500 MW site with 300 MW of grid capacity covers the gap with generation, storage or 200 MW of demand response in the same zone. They end by rejecting on-site nuclear, which solves neither speed nor cost.",
+  "why_it_matters": "It gives a compact way to test on-site power claims: count overbuild, utilization and the local grid price, then ask what peak hours the project must cover. It also states the planning logic behind flexible interconnection, that a new load is judged at system peak. Janous develops grid-connected sites and works with utilities, so he has a stake in the grid answer, and his cost range is not fully supported by the inputs he gives.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Brian Janous",
+      "role": "Co-founder and chief commercial officer",
+      "org": "Cloverleaf Infrastructure"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:35",
+      "title": "What a data center needs from power",
+      "summary": "High availability, few surprises, and a standard design of grid, battery bridge and backup generators."
+    },
+    {
+      "at": "00:09:30",
+      "title": "The case for on-site prime power",
+      "summary": "Long utility waits and the belief that a constant load needs constant generation."
+    },
+    {
+      "at": "00:10:58",
+      "title": "Why the case is weaker than it looks",
+      "summary": "Gas congestion, equipment lead times and redundancy make islands costly."
+    },
+    {
+      "at": "00:14:03",
+      "title": "Cost against the ERCOT price",
+      "summary": "High capital spread over low utilization against a cheap and calmer energy market."
+    },
+    {
+      "at": "00:15:50",
+      "title": "Speed still wins sometimes",
+      "summary": "Data center revenue can justify costly power if it arrives sooner."
+    },
+    {
+      "at": "00:18:42",
+      "title": "A capacity problem, not an energy problem",
+      "summary": "Utilities test new load at summer and winter peaks, so flexibility unlocks connections."
+    },
+    {
+      "at": "00:24:30",
+      "title": "The orchestration problem",
+      "summary": "Grid solutions need many parties and rules that differ by utility and RTO."
+    },
+    {
+      "at": "00:26:31",
+      "title": "Closing a 200 MW gap",
+      "summary": "On-site generation, storage or local demand response can cover load above the interconnection limit."
+    },
+    {
+      "at": "00:31:36",
+      "title": "Wind, solar and nuclear on site",
+      "summary": "Hybrid campuses fit only where land is cheap, and on-site nuclear is not credible for decades."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The case for on-site prime generation at data centers is speed: if a utility quotes five to seven years for the full connection, building a plant may be faster.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:09:30",
+      "quote": "if I go to a utility and they tell me it's going to be 5 to seven years to get the connection at the scale I want, then maybe it's faster for me to just build my own generation",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On-site gas does not escape congestion, because gas pipelines are congested in many places too, and a data center cannot count on unlimited gas wherever it wants to build.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:10:58",
+      "quote": "it assumes that while there's congestion on the electricity grid, there's not on the gas grid",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Natural Gas Basis",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An islanded data center must overbuild generation to match grid reliability: 100 MW of computing at a power usage effectiveness of 1.2 needs 120 MW, and a spare unit of 20 to 30 MW takes it to 140 to 150 MW.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:12:03",
+      "quote": "It's 100 megawatts of it. You've got a PUE of, let's say, 1.2. So now I'm at 120 megawatts of generation",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Power Usage Effectiveness",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Off-grid gas in Texas would cost a data center $150 to $200/MWh against about $20 for its grid-connected neighbor before transmission and distribution charges, per Janous. His inputs of $2,700/kW, 150 MW and 90 MW average load give only about $51/MWh of capital at an assumed 10% yearly charge; the range needs his 2x overbuild and 40% to 50% utilization.",
+      "kind": "number",
+      "speaker": "Brian Janous",
+      "at": "00:14:03",
+      "quote": "you're paying somewhere between $150 to $200 a megawatt hour 247 and your neighboring data center connected to the grid is paying $20 for that same power",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation",
+        "Data Center Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One data center operator told Janous that its average load over a year is only about 40% to 50% of nameplate capacity.",
+      "kind": "number",
+      "speaker": "Brian Janous",
+      "at": "00:14:03",
+      "quote": "their average actual utilization relative to name plate capacity is like 40 to 50% over the course of a year",
+      "concepts": [
+        "Data Center Utilization",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The merchant case for baseload generation in Texas rested on rare scarcity hours at $5,000 or $9,000/MWh; solar and storage have largely removed those spikes, and with them ERCOT's stand-in for a capacity payment.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:14:03",
+      "quote": "with the massive amounts of solar and storage coming on the grid, which you've probably talked about in another show, we're not seeing those spikes anymore",
+      "concepts": [
+        "Scarcity Pricing",
+        "Energy-Only Market",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity cost barely matters next to data center revenue, so paying far more for on-site power can still be rational when it brings the site online sooner.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:15:50",
+      "quote": "if it does get you faster time to power, that probably is a trade you would make",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Connecting a large load is a capacity problem, not an energy problem: a utility checks whether the new load pushes it past what it can supply on the hottest summer day and coldest winter morning, not all 8,760 hours.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:18:42",
+      "quote": "They look at would the incremental addition of this load on the system cause me to exceed what I can supply on the hottest summer day and the coldest winter morning",
+      "concepts": [
+        "Coincident Peak",
+        "Load Flexibility",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission, storage and generation are partial substitutes: lines move power through space and batteries move it through time, so either can reduce the generation needed behind a constraint.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:19:50",
+      "quote": "the transmission line itself is a substitution for base load power",
+      "concepts": [
+        "Transmission Congestion",
+        "Long-Duration Energy Storage",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A mix of grid-enhancing technologies, storage of varying duration, advanced conductors and virtual power plants can replicate round-the-clock supply for data centers faster and more cheaply than new combined-cycle plants.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:20:55",
+      "quote": "replicate that 24/7 output. I just did it with a dozen different things rather than one thing",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Advanced Conductor",
+        "Virtual Power Plant",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coordination is the weak point of the grid-first approach: it has to be negotiated across roughly 3,000 US utilities and several RTOs with different capacity accreditation rules.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:24:30",
+      "quote": "I have to orchestrate this behind 3,000 different utilities in the United States",
+      "concepts": [
+        "Capacity Accreditation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Partial on-site generation can enlarge a site rather than replace the grid: a 500 MW data center offered 300 MW of interconnection can run more than 200 MW on site so that it never draws above its limit.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:26:31",
+      "quote": "operate it such that you never pull more than your maximum interconnect capacity on the grid",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Large Load Interconnection",
+        "Co-Location"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response could substitute for on-site generation: if a utility can deliver 300 MW to a 500 MW data center, 200 MW of aggregated load reduction inside the same deliverable zone would count as the missing capacity.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:27:43",
+      "quote": "if you can get 200 megawatts of demand response or whatever the number is",
+      "concepts": [
+        "Demand Response",
+        "Capacity Deliverability",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vertically integrated utilities resist virtual power plants because they add no rate base. Janous's answer is to use them as a bridge: the load connects sooner and the utility builds against it later.",
+      "kind": "mechanism",
+      "speaker": "Brian Janous",
+      "at": "00:29:15",
+      "quote": "if I do a VPP then I'm not building anything right",
+      "concepts": [
+        "Virtual Power Plant",
+        "Rate Base",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some AI training sites are dropping backup generators, both because training can absorb an outage and because diesel sets at gigawatt scale would be very hard to permit.",
+      "kind": "fact",
+      "speaker": "Brian Janous",
+      "at": "00:07:06",
+      "quote": "you're not getting diesel generators permitted at that sort of scale anyway",
+      "concepts": [
+        "Data Center",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training can in principle run as an interruptible batch load, but owners will not switch a $20 billion facility on and off; one operator would rather lose a planned week than a few hours every afternoon.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:04:35",
+      "quote": "we'd rather go down for a week than go down for a few hours every afternoon",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most data centers already have on-site backup generation that could in theory supply demand response, but air permits limit how many hours diesel units may run.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:08:30",
+      "quote": "you have limits to how much you can operate those generators if they're diesel anyway",
+      "concepts": [
+        "Data Center",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Behind-the-meter nuclear at data centers has no credible case for the next couple of decades: it is not faster, a new reactor type needs about ten years of operating record, and the site would have its full grid connection by then.",
+      "kind": "opinion",
+      "speaker": "Brian Janous",
+      "at": "00:35:20",
+      "quote": "I don't think there's a credible argument for behind the meter nuclear at a data center in the near future",
+      "concepts": [
+        "Small Modular Reactor",
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned data center campus in Port Washington, Wisconsin",
+      "value": "1.3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Wisconsin",
+      "speaker": "Brian Janous",
+      "at": "00:07:06"
+    },
+    {
+      "metric": "Planned data center campus in Abilene, Texas",
+      "value": "1.4",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brian Janous",
+      "at": "00:07:06"
+    },
+    {
+      "metric": "Utility connection wait that motivates on-site generation",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:09:30"
+    },
+    {
+      "metric": "Power usage effectiveness used in the worked example",
+      "value": "1.2",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Brian Janous",
+      "at": "00:12:03"
+    },
+    {
+      "metric": "Generation for 100 MW of computing with a spare unit",
+      "value": "140 to 150",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Brian Janous",
+      "at": "00:12:03"
+    },
+    {
+      "metric": "Average running load in the worked example",
+      "value": "90",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Average annual utilization of data center nameplate, one operator",
+      "value": "40 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "On-site generation capital cost, rough",
+      "value": "2,700",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Cost of off-grid gas power for a data center",
+      "value": "150 to 200",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Typical real-time energy price, excluding wires charges",
+      "value": "about 20",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Past scarcity price levels",
+      "value": "5,000 or 9,000",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Brian Janous",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Duration of multi-day batteries that could replace transmission",
+      "value": "120 or more",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Brian Janous",
+      "at": "00:19:50"
+    },
+    {
+      "metric": "Utilities in the United States",
+      "value": "3,000",
+      "unit": "utilities",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brian Janous",
+      "at": "00:24:30"
+    },
+    {
+      "metric": "Planned data center campus in Amarillo, Texas",
+      "value": "11",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Brian Janous",
+      "at": "00:31:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Solve for the peak, not for 8,760 hours",
+      "explanation": "Judge a new load by what it adds on the hottest and coldest days. If flexible resources cover those hours, existing capacity can serve the rest of the year.",
+      "speaker": "Brian Janous",
+      "at": "00:18:42"
+    },
+    {
+      "name": "Power moves through space and time",
+      "explanation": "Transmission shifts supply in space and storage shifts it in time. Any mix that delivers energy to the constrained place and hour can replace a local plant.",
+      "speaker": "Brian Janous",
+      "at": "00:19:50"
+    },
+    {
+      "name": "The island overbuild multiplier",
+      "explanation": "Off-grid cost per MWh scales with installed capacity divided by average load. Start from computing load, add cooling overhead, add a spare unit, then divide by real utilization.",
+      "speaker": "Brian Janous",
+      "at": "00:12:03"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data centers will not take up behind-the-meter nuclear at scale, even in the 2030s.",
+      "speaker": "Brian Janous",
+      "at": "00:35:20",
+      "quote": "it's just hard to imagine that that is going to have any type of uptake even in the 2030s",
+      "deadline": "2039"
+    },
+    {
+      "text": "A demand response portfolio will soon be accepted as capacity to connect a large load, which no one had done at real scale by September 2025.",
+      "speaker": "Brian Janous",
+      "at": "00:29:15",
+      "quote": "no one's done it at a at any real scale yet. Um, but I think we're going to see it pretty soon",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a constant load needs constant generation",
+      "position": "Utilities solve for system peaks, so a mix of flexible resources can serve a data center.",
+      "against": "The Trump administration's argument that data centers need more baseload generation",
+      "speaker": "Brian Janous",
+      "at": "00:18:42"
+    },
+    {
+      "topic": "How much connection capacity the grid has left",
+      "position": "There is more headroom on a reasonable time frame than most of the industry assumes.",
+      "against": "Developers who treat on-site generation as unavoidable",
+      "speaker": "Brian Janous",
+      "at": "00:17:41"
+    },
+    {
+      "topic": "Whether higher on-site power cost is decisive",
+      "position": "Speed can outweigh cost because electricity is a small part of data center economics.",
+      "against": "Janous's cost case against off-grid power",
+      "speaker": "Shayle Kann",
+      "at": "00:15:50"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Large Load Interconnection",
+    "Behind-the-Meter Gas Generation",
+    "Natural Gas Basis",
+    "Off-Grid Data Center",
+    "Power Usage Effectiveness",
+    "Data Center Utilization",
+    "Load Factor",
+    "Scarcity Pricing",
+    "Energy-Only Market",
+    "Merchant Generation",
+    "Data Center",
+    "Coincident Peak",
+    "Load Flexibility",
+    "Transmission Congestion",
+    "Long-Duration Energy Storage",
+    "System Headroom",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Virtual Power Plant",
+    "Combined-Cycle Gas Turbine",
+    "Capacity Accreditation",
+    "Co-Location",
+    "Demand Response",
+    "Capacity Deliverability",
+    "Rate Base",
+    "Hyperscale Data Center",
+    "Flexible Data Center",
+    "Small Modular Reactor"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Cloverleaf Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Intersect Power",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "Fermi America",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Switch",
+      "kind": "company"
+    },
+    {
+      "name": "Brian Janous",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Sheldon Kimber",
+      "kind": "person"
+    },
+    {
+      "name": "Rick Perry",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Rethinking Load Growth (referred to on air as Tyler Norris's paper about flexibility)",
+      "author": "Tyler Norris",
+      "at": "00:18:42"
+    }
+  ],
+  "open_questions": [
+    "What gas price, heat rate and financing cost sit behind the $150 to $200/MWh estimate for off-grid power in Texas?",
+    "The $20/MWh comparison leaves out transmission, distribution and any 4CP charges. What is the full delivered gap?",
+    "Has any utility or RTO since accepted aggregated demand response as the capacity that lets a large load connect?",
+    "How often can existing backup generators run under current air permits, and how much peak load could that cover?",
+    "Does the reported 40% to 50% utilization hold for AI training campuses as well as cloud sites?"
+  ]
+}

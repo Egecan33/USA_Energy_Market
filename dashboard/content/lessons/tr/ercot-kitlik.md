@@ -5,6 +5,7 @@ title: "ERCOT: ORDC'den ASDC'ye"
 minutes: 30
 status: taslak
 as_of: 2026-11-01
+updated: 2026-12-28
 labs: []
 sources:
   - title: "ERCOT staff ve W. Hogan, Back Cast of Interim Solution B to Improve Real-Time Scarcity Pricing (2013-03-21)"
@@ -15,7 +16,7 @@ sources:
     section: "s. 15, X 2,000 MW ve VOLL 9,000 dolar (2017 itibarıyla)"
   - title: "Potomac Economics, 2025 State of the Market Report for the ERCOT Electricity Markets (2026-06)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf"
-    section: "s. xi, 7-8, 12, 13, 20, 23, 25, 49, 119, 125, A-4, A-6 ile A-10 (PDF s. 160-168), Tablo A1 ile A3"
+    section: "s. xi, 7-8, 12, 13, 20, 23, 25, 43, 49, 119, 125, 127, 129, 134, A-4, A-6 ile A-10 (PDF s. 160-168), Tablo A1 ile A3"
   - title: "Potomac Economics, FY2025-26 Q3 IMM Quarterly Market Report (2026-07)"
     url: "https://www.potomaceconomics.com/wp-content/uploads/2026/07/FY2025-26-Q3-IMM_Quarterly_Market_Report.pdf"
     section: "s. 4, açık adder artık üretilmiyor"
@@ -43,6 +44,12 @@ sources:
   - title: "gridstatus CHANGELOG"
     url: "https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md"
     section: "2026-08-27, NPRR1290 ve NPRR1323 ile capped ve uncapped fiyatlar"
+  - title: "Energy Capital Podcast, The New Rules Behind ERCOT Prices with Andrew Reimers (2026-02-18)"
+    url: "https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices"
+    section: "20:36, 40:38, 41:32, 43:25. Monitörün ERCOT müdür yardımcısı konuşuyor; ERCOT'un görüşü bölümde yok"
+  - title: "Energy Choice Matters, PUCT'nin NPRR 1309 kararı (2026-07-09)"
+    url: "https://www.energychoicematters.com/stories/20260709c.html"
+    section: "NPRR 1309 (DRRS) onayı. Basın haberi, karar metni okunmadı"
 quiz:
   - q: "ORDC döneminde bir SCED aralığı. VOLL 5,000 dolar, $\\lambda$ 100 dolar, $\\pi_S=0.20$, $\\pi_{NS}=0.10$. Enerji fiyatı kaç dolar/MWh olur?"
     choices: ["590", "835", "1,570", "5,000"]
@@ -78,6 +85,8 @@ Saat iki yarım saate bölünür. İlk yarım saatte yalnız online rezerv yeti�
 
 Üretim adder'ı daha yüksek enerji fiyatı olarak alırdı. Dağıtılmayan rezerv ise AS imbalance takası ile alırdı. QSE (Qualified Scheduling Entity, ERCOT ile işlem yapan temsilci) rezervde uzun ise adder'ı alır, kısa ise öderdi.
 
+Sabitlenmiş rezervin ne kadar pahalıya gelebildiğini 2023 yazında ECRS gösterdi. Ürün binlerce MW'ı dağıtımın dışında tuttu. Kapasite rezervde beklerken SCED kıtlık gördü ([Energy Capital Podcast, 2026-02-18, 20:36](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). Monitör, operatörlerin ECRS'yi çoğu kez ancak kıtlık fiyatı başladıktan sonra serbest bıraktığını ekler. Fazla maliyeti 2023 için yaklaşık \$12 milyar, 2024 için \$720 milyon, 2025 için \$90 milyon olarak tahmin eder ([2025 raporu, PDF s. 156](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=156)).
+
 **Yeni tasarım: RTC+B ve ASDC.** RTC+B, Real-Time Co-optimization plus Batteries, 2025-12-05'te canlıya geçti. SCED artık enerji ve rezervi aynı problemde çözer. Bataryanın şarj durumu da modele girer. ORDC yerine her ürün için bir ASDC (Ancillary Service Demand Curve) gelir. Eğri, o ürünün eksiğine biçilen ceza fiyatını tanımlar. Monitörün sözüyle "the real-time market can go short on AS in favor of energy when system conditions are tight". Optimizasyon, 1 MW'ı enerjide mi rezervde mi tutacağına aynı fiyat listesiyle karar verir. Kıtlık değeri LMP'nin içine doğal yoldan girer ve ayrı bir adder çıkmaz.
 
 Yukarı yönlü dört ürün vardır: Reg-Up (yukarı regülasyon), RRS (Responsive Reserve Service), ECRS (ERCOT Contingency Reserve Service), NSRS (Non-Spinning Reserve Service). Üç kural eğrileri bağlar:
@@ -100,6 +109,7 @@ Yukarı yönlü dört ürün vardır: Reg-Up (yukarı regülasyon), RRS (Respons
 | 2025-12-06 | DAM içinde sanal AS | Yürürlükte |
 | 2026-01-21 ile 27 | Winter Storm Fern, NSRS kıtlık hacminin %45'i | Ölçüm |
 | 2026 | "ASDC Review", ERCOT'un 2026 RTC listesinde ilk öncelik | Açık, sonuç notlarda yok |
+| 2026-07-09 | PUCT, DRRS'yi (Dispatchable Reliability Reserve Service) kuran [NPRR 1309'u](https://www.energychoicematters.com/stories/20260709c.html) onayladı | Onaylandı, henüz uygulanmadı |
 | 2026-08-27 | NPRR1290 ve NPRR1323 ile capped yanında uncapped fiyat yayımı | Yeni |
 
 Monitörün eleştirisi nettir. ASDC'lerin arkasındaki VOLL, 1-in-10 güvenilirlik standardının ima ettiği değerin çok altındadır. Monitör derin kıtlığın 5,000 dolarda kaldığını söyler ve sığ segmentler için 35,000 ile 40,000 dolar önerir. AORDC'ye bağlı eğrilerin önemli kıtlık geliri üretmesini "virtually impossible" bulur. Bu bir öneridir, kural değildir. Aynı rapor düşük net gelirli yılları olağan sayar ve yeterliliği tehdit etmediğini söyler. ERCOT'un kendi savunması okunan belgelerde yok.
@@ -116,6 +126,16 @@ Monitörün eleştirisi nettir. ASDC'lerin arkasındaki VOLL, 1-in-10 güvenilir
 | Enerji | 5 dk | 50.21 | 37.03 | | | |
 
 Fiyatlar \$/MW-saat, enerji \$/MWh. Monitör, RUC taahhütlerinin bir yıl öncesine göre %80 düştüğünü ve toplam AS ödüllerinin %10'undan fazlasının tek bir SCED aralığında kaynak değiştirebildiğini yazar. Genel kanısı: sistem büyük bozukluk olmadan beklendiği gibi çalışıyor, ASDC biçimi ve süre kısıtlarında sorun var, en çok NSRS'te. Bu veri yalnız üç aylıktır. Sonraki aylar için notlarda eşdeğer tablo yok.
+
+**Dört saat kuralı bataryaya ne yapar.** Batarya, bir rezervi ancak o ürünün istediği süre boyunca sürdürebileceği kadar satabilir: $r_{\max}=\min(P,\ E/H)$. Burada $P$ MW cinsinden güç, $E$ MWh cinsinden depolanmış enerji, $H$ saat cinsinden süre kuralıdır. Monitörde ERCOT üzerine çalışan Andrew Reimers 100 MW, 100 MWh'lik bir batarya örneği verir. Bu batarya bir saat boyunca 100 MW enerji ya da $100/4=25$ MW NSRS satabilir. O saat için NSRS'nin tercih edilmesi, enerji fiyatının $100/25=4$ katından fazla ödemesine bağlıdır. Batarya bu yüzden enerji satar ve kıtlık uzarsa boş kalır ([Energy Capital Podcast, 2026-02-18, 43:25](https://www.texasenergyandpower.com/p/the-secret-rules-behind-ercot-prices)). Monitörün raporu aynı gerekçeyi kurar ve bir saatlik kural önerir ([PDF s. 149](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=149)).
+
+Bu okumanın üç sınırı var:
+
+- Dört katsayısı tek bir saati karşılaştırır. NSRS ödülü devreye alınmayan batarya şarjını korur ve sonraki saatte yeniden satabilir. Bu bizim notumuzdur, monitörün değil.
+- Monitör, NSRS'nin ortalamada ECRS'nin dört, RRS'nin sekiz katı fiyattan kapandığını ve bunun süre kurallarıyla uyumlu olduğunu yazar ([PDF s. 167](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=167)). Yukarıdaki tablonun ortalamalarını bölmek ise yalnız 1.5 ve 2.7 verir. Oranların ortalaması, ortalamaların oranı değildir. İkisini karıştırma.
+- ERCOT şimdilik dört saat kuralını koruyor. NPRR 1309'un ERCOT Technical Advisory Committee'nin onayladığı hali, DRRS başlayınca kuralı iki saate indirir ([PDF s. 65](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=65)). İki saatte aynı batarya 50 MW satabilir ve katsayı ikiye düşer. PUCT, NPRR 1309'u 2026-07-09'da onayladı. Karar metni okunmadığı için iki saat hükmü ve başlangıç tarihi doğrulanmadı.
+
+Monitörün daha geniş çözümü çok aralıklı (multi-interval) gerçek zaman piyasasıdır. Bu piyasa en az otuz dakika ileriye bakar ve şarjı daha değerli bir aralık için tutabilir ([PDF s. 151](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf#page=151)). Bu bir öneridir. Reimers, önerinin ERCOT'un paydaş sürecinden geçmesinin çok uzun süreceğini söyler.
 
 ## Hesap
 

@@ -1,0 +1,740 @@
+{
+  "episode_id": "energy-capital-2026-02-18-the-new-rules-behind-ercot-prices",
+  "one_liner": "ERCOT's market monitor argues that extra reserves, duration rules and side programs distort the scarcity price that is supposed to pay for new supply, and that reliability should be bought through that price.",
+  "summary": "Josh Rhodes interviews Andrew Reimers, deputy director for ERCOT at Potomac Economics, the independent market monitor, about how reserve policy shapes prices. Reimers starts with why reserves exist: the real-time market clears every five minutes and does not turn units on, so something must cover fast swings and forecast error. Since 5 December 2025 reserves are co-optimized with energy in real time, and day-ahead awards are only financial. He then explains the design tension. ERCOT is an island with no capacity market, so scarcity pricing is the investment signal. Conservative operations after Winter Storm Uri added reserves and suppressed that signal. In summer 2023 the opposite happened: a new contingency reserve locked thousands of megawatts out of dispatch, prices blew out and the monitor estimated billions in excess cost. The current fight is over DRRS. The monitor broadly backs NPRR 1309, which makes it an operating reserve, and wants NPRR 1310, which adds a resource adequacy payment, dismissed, because an hourly product cannot buy capacity for years ahead. He also doubts load forecasts inflated by officer letters. On batteries, the key idea is opportunity cost. A four-hour rule for non-spin lets a one-hour, 100 MW battery sell only 25 MW of reserve, so it sells energy and arrives empty at the next problem. A multi-interval market would hold that charge back, though it brings an uplift question. He closes with two points: anyone who wants fewer outages is stating a high value of lost load and must accept higher prices, and out-of-market programs such as emergency reserves and residential demand response drain revenue from the price that should drive investment.",
+  "why_it_matters": "The people who audit ERCOT's prices explain here which design choices push prices below or above their efficient level, and why. That tells a trader or developer what to watch: NPRR 1309 and 1310, the non-spin duration rule, and the calibration of reserve demand curves. The battery example gives a formula for when a duration rule moves storage from reserves to energy. The monitor is independent of market participants but is a party to these disputes, and ERCOT's own case is not heard in the episode.",
+  "signal": 5,
+  "pillars": [
+    "wholesale-design",
+    "regional-markets",
+    "storage-flexibility",
+    "reliability-resilience",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Andrew Reimers",
+      "role": "Deputy director for ERCOT",
+      "org": "Potomac Economics"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:24",
+      "title": "What a market monitor does",
+      "summary": "Potomac Economics screens for uncompetitive behavior and recommends design changes, with full access to ERCOT data."
+    },
+    {
+      "at": "00:07:50",
+      "title": "Operating reserves",
+      "summary": "Reserves exist because dispatch clears every five minutes, does not commit units and cannot foresee errors."
+    },
+    {
+      "at": "00:10:09",
+      "title": "Real-time co-optimization",
+      "summary": "Reserve awards moved from physical day-ahead duties to real-time awards with financial day-ahead positions."
+    },
+    {
+      "at": "00:14:37",
+      "title": "Why ERCOT is different",
+      "summary": "An island grid with high renewable and storage shares carries more reserves than NERC minimums."
+    },
+    {
+      "at": "00:16:48",
+      "title": "Conservative operations and price formation",
+      "summary": "Extra reserves after Uri suppress prices; the 2023 contingency reserve rollout inflated them."
+    },
+    {
+      "at": "00:23:01",
+      "title": "DRRS, RUC and NPRR 1309 against 1310",
+      "summary": "The monitor wants DRRS as an operating reserve only and rejects an hourly resource adequacy payment."
+    },
+    {
+      "at": "00:31:08",
+      "title": "Load forecasts and officer letters",
+      "summary": "Statute pushes unproven large loads into the forecast, and the monitor thinks the result is too high."
+    },
+    {
+      "at": "00:36:56",
+      "title": "Solar, wind and the evening window",
+      "summary": "Solar has separated price from peak demand; wind timing and forecast error now matter more."
+    },
+    {
+      "at": "00:40:38",
+      "title": "Batteries, opportunity cost and look-ahead dispatch",
+      "summary": "A multi-interval market would save charge for later; the four-hour non-spin rule does the reverse."
+    },
+    {
+      "at": "00:45:59",
+      "title": "Paying for reliability",
+      "summary": "Low outage tolerance implies a high value of lost load and higher prices."
+    },
+    {
+      "at": "00:49:07",
+      "title": "Out-of-market programs",
+      "summary": "Emergency reserves, firm fuel and residential demand response pull revenue out of the clearing price."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before 5 December 2025 ERCOT bought operating reserves only in the day-ahead market, and an award was effectively a physical duty to carry them in real time. After real-time co-optimization, day-ahead reserve awards are purely financial and the real-time award sets the physical obligation.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:10:46",
+      "quote": "If you do, they are entirely just financial positions and your awards in real time kind of determine what you’re physically obligated to do in real time",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Operating Reserve",
+        "Virtual Ancillary Position"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT launched real-time co-optimization on 5 December 2025, almost two decades after its market monitor recommended it, with no major system issues by February 2026, though the monitor sees some problematic pricing outcomes.",
+      "kind": "fact",
+      "speaker": "Andrew Reimers",
+      "at": "00:10:16",
+      "quote": "on December 5th, real time co-optimization went live and so far we haven’t seen any major system issues",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Independent Market Monitor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's real-time market clears every five minutes, so regulating reserve follows a signal every four seconds to cover faster swings, while slower reserves cover forecast errors in load, wind and solar.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:12:08",
+      "quote": "you’re getting signals every four seconds to adjust your output",
+      "concepts": [
+        "Regulation Up and Regulation Down",
+        "Operating Reserve",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT needs more of its own operating reserves than PJM or CAISO because it is an electrical island that cannot lean on a large synchronized interconnection, and because wind, solar and storage supply a larger share.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:14:37",
+      "quote": "They don’t need necessarily as much of their own operating reserves to keep things stable",
+      "concepts": [
+        "Operating Reserve",
+        "Texas Interconnection",
+        "Conservative Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After Winter Storm Uri, Texas chose to run the grid more conservatively by keeping more operating reserves online, to avoid not only outages but public worry about outages, even though Uri had little to do with operating reserves.",
+      "kind": "fact",
+      "speaker": "Andrew Reimers",
+      "at": "00:17:17",
+      "quote": "not just to avoid outages, but even to avoid the concern about outages",
+      "concepts": [
+        "Conservative Operations",
+        "Winter Storm Uri",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because ERCOT has no capacity construct, revenue for new generation comes from the real-time market through scarcity pricing: an operating reserve demand curve raises prices as reserves tighten and the probability of losing load rises.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:19:12",
+      "quote": "the marginal value of the reserves is going up as they’re becoming more scarce",
+      "concepts": [
+        "Scarcity Pricing",
+        "Operating Reserve Demand Curve",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Carrying large volumes of operating reserves suppresses ERCOT prices and so discourages new generation, which can worsen resource adequacy later if demand grows.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:20:36",
+      "quote": "the way you’re avoiding it is causing prices to be suppressed, which is disincentivizing investments in new generation",
+      "concepts": [
+        "Conservative Operations",
+        "Scarcity Pricing",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In summer 2023, before co-optimization, the new ERCOT Contingency Reserve Service held thousands of megawatts out of the energy market. Dispatch then saw scarcity while capacity sat in reserve, and prices blew out instead of being suppressed.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:20:36",
+      "quote": "the energy market perceived itself as being in scarcity because it couldn’t access those reserves because we didn’t have real-time co-optimization yet",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "Real-Time Co-Optimization",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The market monitor estimated billions of dollars of excess cost from how ERCOT's contingency reserve service was managed in 2023. The episode gives no exact figure.",
+      "kind": "number",
+      "speaker": "Andrew Reimers",
+      "at": "00:21:57",
+      "quote": "we estimated billions of dollars of excess costs caused by how the situation was managed",
+      "concepts": [
+        "ERCOT Contingency Reserve Service",
+        "Independent Market Monitor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reliability unit commitment is disliked in ERCOT because it affects clearing prices, its cost cannot be hedged by load-serving entities, and it starts older plants that would rather save emission allowances, staff and maintenance time for summer.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:23:59",
+      "quote": "the impact it has on clearing prices and because it isn’t hedgeable",
+      "concepts": [
+        "Reliability Unit Commitment",
+        "Uplift"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Dispatchable Reliability Reserve Service began as a Potomac Economics idea for an uncertainty product: a transparent, hedgeable way to commit units a few hours ahead when load is under-forecast and renewables over-forecast.",
+      "kind": "fact",
+      "speaker": "Andrew Reimers",
+      "at": "00:23:01",
+      "quote": "believe it or not, the origins of DRRS also come from a Potomac economics recommendation",
+      "concepts": [
+        "Reliability Unit Commitment",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The ERCOT market monitor gives qualified support to NPRR 1309, which defines DRRS as an operating reserve, and wants NPRR 1310, which adds a resource adequacy payment, dismissed with prejudice (positions as of February 2026).",
+      "kind": "opinion",
+      "speaker": "Andrew Reimers",
+      "at": "00:29:06",
+      "quote": "1310, we recommend that it be. dismissed with prejudice",
+      "concepts": [
+        "Resource Adequacy",
+        "Operating Reserve",
+        "Independent Market Monitor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An hourly capacity product cleared in the day-ahead and real-time markets cannot deliver resource adequacy, the monitor argues, because today's hourly procurement target says nothing reliable about the capacity needed years from now.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:29:06",
+      "quote": "you can’t effectively set procurement targets today to satisfy demand in the future",
+      "concepts": [
+        "Resource Adequacy",
+        "Capacity Mechanism",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Scarcity prices and a capacity-style adder both raise revenue today, but only scarcity prices reflect actual tightness and so tell investors that prices will stay high until capacity is built; paying when the system is not stressed sends no such signal.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:35:46",
+      "quote": "producing prices today based on real-time operating conditions is an effective incentive to build more capacity for the future",
+      "concepts": [
+        "Scarcity Pricing",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's load forecast is probably too high because it includes officer letter load, meaning projects whose developers have signed a statement of intent that transmission utilities pass on to ERCOT.",
+      "kind": "opinion",
+      "speaker": "Andrew Reimers",
+      "at": "00:32:26",
+      "quote": "probably is over forecasting how much load we’re going to have",
+      "concepts": [
+        "Officer Letter",
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar growth broke the link between peak demand and price in ERCOT: elevated prices moved to the evening as the sun sets, and batteries, about 15 GW of them, are quickly competing that away too.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:37:47",
+      "quote": "the massive increase in solar has kind of disconnected the correlation between prices and demand",
+      "concepts": [
+        "Net Load Ramp",
+        "Battery Cannibalization",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind is harder than solar to plan around: solar falls almost every evening on schedule, but if the evening rise in wind arrives 30 to 60 minutes late, ERCOT can face a reliability problem and high prices.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:39:15",
+      "quote": "say that wind picking up is just delayed by 30 minutes to an hour",
+      "concepts": [
+        "Net Load Ramp",
+        "Short-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A multi-interval real-time market that optimizes over the next one or two hours would hold battery charge for a better later use, and the monitor prefers it to covering forecast error by buying more operating reserves.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:40:38",
+      "quote": "if you can run a real time market that looks ahead over the next hour or two hours and sees that you want to reserve some of that battery capacity",
+      "concepts": [
+        "Multi-Interval Real-Time Market",
+        "State of Charge",
+        "Value of Stored Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT requires batteries to hold four hours of energy to sell non-spinning reserve, a duration tied to forecast error over four hours and to the four- and six-hour start times of units it often commits.",
+      "kind": "fact",
+      "speaker": "Andrew Reimers",
+      "at": "00:41:32",
+      "quote": "ERCOT has committed to maintaining a four hour duration requirement for non-spin",
+      "concepts": [
+        "Non-Spinning Reserve Service",
+        "Duration Requirement",
+        "Reliability Unit Commitment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The four-hour rule pushes batteries out of reserves: a 100 MW, 100 MWh battery can sell 100 MW of energy or only 25 MW of non-spin (100 MWh / 4 h), so per hour it prefers energy unless non-spin pays more than four times the energy price, and it then runs out of charge.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:43:25",
+      "quote": "unless the price of non-spend is four times higher than the price of energy, I would just rather sell energy",
+      "concepts": [
+        "Non-Spinning Reserve Service",
+        "Duration Requirement",
+        "State of Charge",
+        "Co-Optimization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The monitor argues that a four-hour non-spin duration is unnecessary, because batteries can cover the first hour while elevated prices call on a gigawatt or more of quick-start gas turbines.",
+      "kind": "opinion",
+      "speaker": "Andrew Reimers",
+      "at": "00:41:32",
+      "quote": "the batteries have more than enough juice to handle things for an hour",
+      "concepts": [
+        "Non-Spinning Reserve Service",
+        "Duration Requirement",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A multi-interval market creates an uplift problem: if the operator holds a battery back for a later interval that turns out cheaper than forecast, someone has to make the owner whole for the lost opportunity.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:44:40",
+      "quote": "you create all this uplift problem as well",
+      "concepts": [
+        "Multi-Interval Real-Time Market",
+        "Uplift",
+        "Lost Opportunity Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Low tolerance for outages means a high value of lost load, and the consistent way to act on it is to recalibrate shortage pricing upward; the reliability that conservative operations seeks therefore has to be paid for through higher electricity prices.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:46:57",
+      "quote": "the only way to do it is ultimately to pay more for electricity",
+      "concepts": [
+        "Value of Lost Load",
+        "Scarcity Pricing",
+        "Conservative Operations"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Out-of-market programs such as emergency reserve service, firm fuel supply service and a proposed residential demand response service pay for behavior that suppresses the energy price, so they pull revenue out of the clearing price and allocate it less efficiently.",
+      "kind": "mechanism",
+      "speaker": "Andrew Reimers",
+      "at": "00:49:07",
+      "quote": "all of these programs ultimately are pulling revenue out of what is set by the energy price",
+      "concepts": [
+        "Emergency Response Service",
+        "Scarcity Pricing",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT reported that crypto miners now hold a huge share of its emergency reserve service. Reimers, who once worked for one, argues that they already cut load when prices rise, so ratepayers buy little extra response.",
+      "kind": "opinion",
+      "speaker": "Andrew Reimers",
+      "at": "00:52:46",
+      "quote": "you’re just funneling all of this extra money to them for something they were going to do anyway",
+      "concepts": [
+        "Emergency Response Service",
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's aggregate distributed energy resource program is a more efficient route for home batteries than the proposed residential demand response program, because each load zone's aggregation is dispatched as one resource at wholesale prices.",
+      "kind": "opinion",
+      "speaker": "Andrew Reimers",
+      "at": "00:51:32",
+      "quote": "That’s a much more efficient solution than this resDR program that our cot has proposed",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Interval between real-time market clearings",
+      "value": "5",
+      "unit": "minutes",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:08:49"
+    },
+    {
+      "metric": "Interval between regulation signals",
+      "value": "4",
+      "unit": "seconds",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:12:08"
+    },
+    {
+      "metric": "Go-live date of real-time co-optimization",
+      "value": "2025-12-05",
+      "unit": "date",
+      "as_of": "2025-12-05",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:10:16"
+    },
+    {
+      "metric": "Share of available generation that must offer into the PJM day-ahead market",
+      "value": "about 95",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "PJM",
+      "speaker": "Andrew Reimers",
+      "at": "00:17:45"
+    },
+    {
+      "metric": "Capacity held out of the energy market by the contingency reserve service",
+      "value": "thousands",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:20:36"
+    },
+    {
+      "metric": "Excess cost attributed to management of the contingency reserve service",
+      "value": "billions",
+      "unit": "$",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:21:57"
+    },
+    {
+      "metric": "Size of the proposed Texas Energy Insurance program",
+      "value": "10",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Josh Rhodes",
+      "at": "00:27:19"
+    },
+    {
+      "metric": "Batteries on the ERCOT network",
+      "value": "about 15",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:37:47"
+    },
+    {
+      "metric": "Typical battery duration at full output",
+      "value": "1 to 2",
+      "unit": "hours",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:37:47"
+    },
+    {
+      "metric": "Duration requirement for storage selling non-spinning reserve",
+      "value": "4",
+      "unit": "hours",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:41:32"
+    },
+    {
+      "metric": "Quick-start gas turbines able to commit within an hour",
+      "value": "1 or more",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:41:32"
+    },
+    {
+      "metric": "Non-spin a 100 MW, 100 MWh battery can sell",
+      "value": "25",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:43:25"
+    },
+    {
+      "metric": "Non-spin to energy price ratio at which the battery is indifferent in one hour",
+      "value": "4",
+      "unit": "ratio",
+      "as_of": "2026-02",
+      "region": "ERCOT",
+      "speaker": "Andrew Reimers",
+      "at": "00:43:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Duration derating turns a reserve into a price ratio",
+      "explanation": "If a reserve needs H hours of stored energy, a battery with E MWh can sell min(P, E/H) MW of it. For a single hour the battery prefers energy unless the reserve price exceeds the energy price times P divided by that quantity. For 100 MW, 100 MWh and four hours the ratio is four.",
+      "speaker": "Andrew Reimers",
+      "at": "00:43:25"
+    },
+    {
+      "name": "Reserves are the seesaw of an energy-only market",
+      "explanation": "Too many reserves in dispatch suppress price and starve investment. Reserves walled off from dispatch create false scarcity and overcharge load. The same policy goal can err in either direction depending on market design.",
+      "speaker": "Andrew Reimers",
+      "at": "00:19:12"
+    },
+    {
+      "name": "Follow the logic of conservatism to its price",
+      "explanation": "A preference for fewer outages is a statement about the value of lost load. Put that value in the demand curves, see what it does to prices, and only then ask whether customers want to pay it.",
+      "speaker": "Andrew Reimers",
+      "at": "00:45:59"
+    },
+    {
+      "name": "Battery dispatch as opportunity cost",
+      "explanation": "A battery's marginal cost now is the best use it gives up later, so a single-interval market that cannot see later intervals will empty it too early.",
+      "speaker": "Andrew Reimers",
+      "at": "00:40:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A multi-interval real-time market would take a very long time to pass through ERCOT's stakeholder process.",
+      "speaker": "Andrew Reimers",
+      "at": "00:44:26",
+      "quote": "It’s something that would take forever to actually make its way through the ERCOT stakeholder process",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether DRRS should carry a resource adequacy payment",
+      "position": "DRRS should be strictly an operating reserve; an hourly capacity product cannot secure future capacity.",
+      "against": "ERCOT's NPRR 1310, which adds a resource adequacy component",
+      "speaker": "Andrew Reimers",
+      "at": "00:29:06"
+    },
+    {
+      "topic": "Duration requirement for non-spinning reserve",
+      "position": "Four hours is not needed because prices can call quick-start gas within the first hour, and the rule drains batteries.",
+      "against": "ERCOT's commitment to a four-hour requirement",
+      "speaker": "Andrew Reimers",
+      "at": "00:41:32"
+    },
+    {
+      "topic": "How much load ERCOT should plan for",
+      "position": "Forecasts built on officer letters probably overstate load growth.",
+      "against": "ERCOT's load forecast, shaped by 2023 legislation",
+      "speaker": "Andrew Reimers",
+      "at": "00:32:26"
+    },
+    {
+      "topic": "Emergency reserve and residential demand response programs",
+      "position": "Investment should be signaled by shortage pricing; side payments suppress it and pay some loads for what they already do.",
+      "against": "Supporters of out-of-market reliability programs in Texas",
+      "speaker": "Andrew Reimers",
+      "at": "00:49:07"
+    }
+  ],
+  "concepts": [
+    "Real-Time Co-Optimization",
+    "Operating Reserve",
+    "Virtual Ancillary Position",
+    "Independent Market Monitor",
+    "Regulation Up and Regulation Down",
+    "Security-Constrained Economic Dispatch",
+    "Texas Interconnection",
+    "Conservative Operations",
+    "Winter Storm Uri",
+    "Scarcity Pricing",
+    "Operating Reserve Demand Curve",
+    "Energy-Only Market",
+    "Resource Adequacy",
+    "ERCOT Contingency Reserve Service",
+    "Reliability Unit Commitment",
+    "Uplift",
+    "Capacity Mechanism",
+    "Missing Money",
+    "Officer Letter",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Net Load Ramp",
+    "Battery Cannibalization",
+    "Duck Curve",
+    "Short-Term Load Forecast",
+    "Multi-Interval Real-Time Market",
+    "State of Charge",
+    "Value of Stored Energy",
+    "Non-Spinning Reserve Service",
+    "Duration Requirement",
+    "Co-Optimization",
+    "Lost Opportunity Cost",
+    "Value of Lost Load",
+    "Emergency Response Service",
+    "Demand Response",
+    "Load Flexibility",
+    "Aggregate Distributed Energy Resource"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dispatchable Reliability Reserve Service",
+      "definition": "A proposed ERCOT reserve product, required by Texas law HB 1500, that would pay offline dispatchable units able to start within hours to cover forecast uncertainty and replace some reliability unit commitments. NPRR 1309 defines it as an operating reserve and NPRR 1310 adds a resource adequacy payment.",
+      "aliases": [
+        "DRRS"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "ISO-NE",
+      "kind": "market"
+    },
+    {
+      "name": "SPP",
+      "kind": "market"
+    },
+    {
+      "name": "Potomac Economics",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "CPS Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Andrew Reimers",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Rhodes",
+      "kind": "person"
+    },
+    {
+      "name": "Will Gorman",
+      "kind": "person"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "2024 State of the Market Report for the ERCOT Electricity Markets",
+      "author": "Potomac Economics",
+      "at": "00:31:57"
+    },
+    {
+      "kind": "paper",
+      "title": "The Quest to Quantify the Value of Lost Load",
+      "author": "Will Gorman",
+      "at": "00:46:28"
+    }
+  ],
+  "open_questions": [
+    "What happened to NPRR 1309 and NPRR 1310 after February 2026?",
+    "Reimers' four-to-one ratio compares one hour of sales. A non-spin award that is never deployed can be sold again in hours two to four, while the discharged battery is empty. What ratio does an ERCOT battery face over a full scarcity event?",
+    "How large was the 2023 contingency reserve cost, which the episode gives only as billions?",
+    "How does ERCOT defend the four-hour rule with data, given its record of committing four- and six-hour start units?",
+    "What share of emergency reserve service is held by crypto miners, and how much would they curtail without payment?",
+    "How would uplift be paid to a battery held back by a look-ahead dispatch that turned out wrong?"
+  ]
+}

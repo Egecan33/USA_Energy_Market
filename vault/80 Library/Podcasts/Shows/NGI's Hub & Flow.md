@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -38,7 +38,7 @@ Trade press selling market data to gas professionals, so it reflects the industr
 - Catalogued episodes: 100
 - Episode notes: 48
 - Transcripts: 48
-- Mined episodes: 10
+- Mined episodes: 11
 
 ## Episodes
 

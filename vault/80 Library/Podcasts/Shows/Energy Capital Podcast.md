@@ -23,7 +23,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -52,7 +52,7 @@ Hosts are a UT Austin researcher and a Texas advanced energy trade group leader,
 - Catalogued episodes: 119
 - Episode notes: 83
 - Transcripts: 83
-- Mined episodes: 13
+- Mined episodes: 14
 
 ## Episodes
 
