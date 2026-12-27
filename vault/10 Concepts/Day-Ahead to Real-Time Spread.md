@@ -15,4 +15,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> The difference between the day-ahead and real-time price for the same location and hour.
+> The difference between the [[Day-Ahead Market|day-ahead]] and real-time price for the same location and hour.

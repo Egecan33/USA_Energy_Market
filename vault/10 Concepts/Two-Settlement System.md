@@ -22,4 +22,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> A settlement design in which day-ahead positions are paid at day-ahead prices and only deviations from them settle at real-time prices.
+> A settlement design in which [[Day-Ahead Market|day-ahead]] positions are paid at day-ahead prices and only deviations from them settle at real-time prices.

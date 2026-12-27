@@ -110,7 +110,7 @@ And it sits behind the offer cap. The \$2,000/MWh [[Hard Offer Cap|hard offer ca
 
 Illustrative inputs from note 11, Calculation 4.1, re-run in Python with HiGHS (SciPy `milp` and `linprog`) for this note. Three units serve four hours. A: 0 to 60 MW at \$20. B: 0 to 40 MW at \$35. C: 20 to 50 MW at \$50, no-load \$200/h, start \$1,000.
 
-1. Day-ahead demand 70, 90, 98, 80 MW. The commitment MILP leaves C off. Cost \$8,230, [[Locational Marginal Pricing|LMP]] \$35 in every hour.
+1. [[Day-Ahead Market|Day-ahead]] demand 70, 90, 98, 80 MW. The commitment MILP leaves C off. Cost \$8,230, [[Locational Marginal Pricing|LMP]] \$35 in every hour.
 2. Real-time demand 72, 92, 112, 82 MW. The MILP commits C in hour 3 only, at its 20 MW minimum. Dispatch A 60, B 32, C 20. Cost \$10,430.
 3. With C fixed on, B is still marginal, so the hour-3 LMP stays **\$35**. C earns $20\times35=\$700$ and costs $1{,}000+200+20\times50=\$2{,}200$.
 4. Make-whole: $\max(0,\,2{,}200-700)=$ **\$1,500**.
@@ -157,4 +157,4 @@ No mined podcast episode yet discusses wholesale make-whole payments; `kb eviden
 
 ## Related
 
-[[Scarcity Pricing]] · [[Lost Opportunity Cost]] · [[Fast-Start Pricing]] · [[Extended Locational Marginal Pricing]] · [[Revenue Sufficiency Guarantee]] · [[Net Commitment Period Compensation]] · [[Bid Production Cost Guarantee]] · [[Day-Ahead Margin Assurance Payment]] · [[Revenue Neutrality Uplift]] · [[Bid Cost Recovery]] · [[Reliability Unit Commitment]] · [[Security-Constrained Unit Commitment]] · [[Two-Settlement System]] · [[Virtual Bidding]] · [[Conservative Operations]] · [[Start-Up Cost]] · [[Hard Offer Cap]] · [[Price Formation]] · [[Winter Storm Fern]] · [[Wholesale Power Market Design Field Guide]]
+[[Scarcity Pricing]] · [[Lost Opportunity Cost]] · [[Fast-Start Pricing]] · [[Extended Locational Marginal Pricing]] · [[Revenue Sufficiency Guarantee]] · [[Net Commitment Period Compensation]] · [[Bid Production Cost Guarantee]] · [[Day-Ahead Margin Assurance Payment]] · [[Revenue Neutrality Uplift]] · [[Bid Cost Recovery]] · [[Reliability Unit Commitment]] · [[Security-Constrained Unit Commitment]] · [[Day-Ahead Market]] · [[Two-Settlement System]] · [[Virtual Bidding]] · [[Conservative Operations]] · [[Start-Up Cost]] · [[Hard Offer Cap]] · [[Price Formation]] · [[Winter Storm Fern]] · [[Wholesale Power Market Design Field Guide]]

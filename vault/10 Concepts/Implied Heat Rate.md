@@ -20,4 +20,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> The power price divided by the gas price, which gives the efficiency at which a gas unit would break even on fuel.
+> The power price divided by the gas price, which gives the efficiency at which a gas unit would break even on fuel, where the [[Spark Spread|spark spread]] is zero.
