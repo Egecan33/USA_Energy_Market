@@ -142,6 +142,29 @@ Skip one-off phrasings, because proposals feed the taxonomy.
 `entities` lists markets, agencies, companies, organizations, people, laws and events that
 matter to the source. Passing mentions do not count.
 
+## Check Your Own Work
+
+The gate only proves that a quote exists. Before you call an extraction finished, compare the
+one-liner, the summary, `why_it_matters`, every prediction, every mental model and every
+high-confidence claim with the source, word by word. On 2026-12-28 a full second reading of 112
+episodes mined without this step found 66 serious errors; 42 random episodes mined with it had
+one. Nearly all were of these kinds:
+
+- Certainty added: the source says "may", "many" or "no decision yet", the extraction says
+  "will", "most" or "decided". Plans and preliminary agreements written as done deals.
+- A rule made from one anecdote or one offhand number, or an example written as a fact.
+- A deadline, unit, year or region the speaker never gave. A prediction without a date gets
+  null, and one that cannot be scored is not a prediction.
+- An inference nobody on air made, in the one-liner, the summary or `why_it_matters`. Leave out
+  outside knowledge and hindsight. If the source looks wrong, lower the confidence and put the
+  check into `open_questions`; never write a correction from memory.
+- A view given to the wrong person, or "all guests" when one was silent.
+- A speaker's stake left out: employer, clients, products, investments, boards.
+- A quote that lacks the number or the point it is meant to support.
+- The strongest argument against the speaker's own case missing, or a closing topic that never
+  became a claim. Read the last ten minutes once more.
+- A mental model with one element more than the source.
+
 ## Finishing
 
 ```bash
