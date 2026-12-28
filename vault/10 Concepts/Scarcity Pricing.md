@@ -17,7 +17,7 @@ tags:
 - pillar/wholesale-design
 status: draft
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 as_of: '2026-11-04'
 sources:
 - https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28
@@ -26,6 +26,10 @@ sources:
 - https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf
 - https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf
 - https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf
+- https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
+- https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+- https://www.ercot.com/files/docs/2025/09/22/Aggregate-Operating-Reserve-Demand-Curve-AORDC-Regression-Fit-Parameters-for-RTC-B-Go-Live.xlsx
+- https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf
 ---
 
 > The raising of energy and reserve prices when [[Operating Reserve|operating reserves]] run short so that prices reflect reliability value.
@@ -46,15 +50,15 @@ $$
 - $\pi_j$: shadow price of reserve requirement $j$, \$/MWh (reserve prices are \$/MW per hour, the same unit).
 - $\mathrm{RPF}_j$: the [[Transmission Constraint Penalty Factor|penalty factor]] or demand-curve value at the shortage depth, \$/MWh.
 
-For a partly loaded unit selling both products, co-optimization gives $\lambda=c_i+\mathrm{MCPC}_p-o_{ip}$: LMP equals energy offer plus reserve price minus reserve offer ([MISO BPM-002-r26 §5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip); derived and tested in note 12, Q3). MISO says this makes a separate opportunity-cost payment "unnecessary".
+For a partly loaded unit selling both products, co-optimization gives $\lambda=c_i+\mathrm{MCPC}_p-o_{ip}$: LMP equals energy offer plus reserve price minus reserve offer ([MISO BPM-002-r27 §5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip); derived and tested in note 12, Q3). MISO says this makes a separate opportunity-cost payment "unnecessary".
 
 The markets differ mainly in the shape and height of the curve, as of 2026-11-01:
 
 | Market | Curve | Top value in the rule | Source |
 |---|---|---|---|
-| [[PJM Interconnection\|PJM]] | Two steps per service, \$850 to the [[Reliability Requirement\|reliability requirement]], \$300 for the next 190 MW plus extra reserves | Sync price capped at \$1,700; [[System Energy Price\|energy component]] capped at \$2,000 + \$1,700 = \$3,700 | [Manual 11 Rev. 137 §2.9, §4.3.3, §4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
-| [[Midcontinent Independent System Operator\|MISO]] | $\$35{,}000\times$[[Loss of Load Probability\|LOLP]], floors \$600 and \$1,100 (below [[Most Severe Single Contingency\|MSSC]]) | \$6,000 ORDC; Pricing [[Value of Lost Load\|VOLL]] \$10,000 | [BPM-002-r26 §5.2.2.1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), effective 2025-09-30 |
-| [[Electric Reliability Council of Texas\|ERCOT]] | [[Ancillary Service Demand Curve\|ASDCs]] per product, summing to a fixed aggregate ORDC defined to 10,000 MW, \$15 floor | [[System-Wide Offer Cap\|System-wide offer cap]] \$5,000 | [ERCOT IMM 2025 SOM, pp.49, 125, A-7](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| [[PJM Interconnection\|PJM]] | Two steps per service, \$850 to the [[Reliability Requirement\|reliability requirement]], \$300 for the next 190 MW plus extra reserves | Sync price capped at \$1,700; [[System Energy Price\|energy component]] capped at \$2,000 + \$1,700 = \$3,700 | [Manual 11 Rev. 138 §2.9, §4.3.3, §4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
+| [[Midcontinent Independent System Operator\|MISO]] | Flat \$600 from the requirement down to the [[Most Severe Single Contingency\|MSSC]]; below it $\$35{,}000\times$[[Loss of Load Probability\|LOLP]], held between \$1,100 and \$6,000. Corrected 2026-12-28 | \$6,000 ORDC; Pricing [[Value of Lost Load\|VOLL]] \$10,000 | [Tariff Schedule 28 §III (46.0.0)](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf), effective 2026-08-04 |
+| [[Electric Reliability Council of Texas\|ERCOT]] | [[Ancillary Service Demand Curve\|ASDCs]] per product, together equal to a fixed aggregate ORDC above 3,000 MW. The curve ends at 10,702 MW; a \$15 floor covers the part that serves the AS Plan. Corrected 2026-12-28 | System Lambda and reserve prices stop at [[Value of Lost Load\|VOLL]], \$5,000. The [[System-Wide Offer Cap\|offer cap]] is \$5,000 day-ahead and \$2,000 in real time | [ERCOT IMM 2025 SOM, pp.49, 125, A-7](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf); [Nodal Protocols §4.4.11, p. 4-78, and §4.4.12, pp. 4-80 to 4-84](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx); [§6.5.7.3(14)(d)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) |
 | [[New York Independent System Operator\|NYISO]] | Steps by location | \$750 [[New York Control Area\|NYCA]] 30-min and 10-min, \$775 spin | [MST §15.3.7, §15.4.7](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | [[ISO New England\|ISO-NE]] | Reserve constraint penalty factors \$50, \$1,500, \$1,000, \$250, plus [[Pay-for-Performance]] | PFP rate \$3,500/MWh since 2026-09-01, cut from \$9,337 | [ISO-NE Primer, p.54](https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf); [196 FERC ¶ 61,172](https://www.iso-ne.com/static-assets/documents/100038/er26-3047-000.pdf) |
 | [[Southwest Power Pool\|SPP]] | Stepped curves via scarcity factors | [[Contingency Reserve\|Contingency reserve]] to \$1,100/MW, [[Frequency Regulation\|regulation]] to \$600/MW | [SPP MMU 2025 SOM, p.106](https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf) |
@@ -77,13 +81,13 @@ $$
 - All prices in \$/MWh. $LSC$: largest single contingency, MW. $k_t$: multiplier, 1.30 from 2023-05-19 to 2026-01-08 and 1.20 from 2026-01-09, per the monitor ([PJM IMM Q2 2026 §10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)); M11 itself does not state it. 3,000: the 30-minute floor, MW.
 - M11 §4.3.3: the [[Transmission Constraint Penalty Factor|penalty factor]] is "the price at which reserves will be valued if the desired reserve MW cannot be met ... and also acts as a price cap beyond which reserves will not be procured through market clearing."
 
-**[[Midcontinent Independent System Operator|MISO]]** ([BPM-002-r26 §5.2.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)):
+**[[Midcontinent Independent System Operator|MISO]]** ([Tariff Schedule 28 §III, version 46.0.0](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf), effective 2026-08-04; the tariff states the curve in words, the cases form is ours):
 
 $$
-\mathrm{[[Operating Reserve Demand Curve|ORDC]]}(R)=\begin{cases}0 & R\ge Req\\ \min\bigl\{6{,}000,\ \max[f(R),\ 35{,}000\cdot \mathrm{[[Loss of Load Probability|LOLP]]}(R)]\bigr\} & R<Req\end{cases}\qquad f(R)=\begin{cases}600 & R\ge [[Most Severe Single Contingency|MSSC]]\\ 1{,}100 & R<MSSC\end{cases}
+\mathrm{ORDC}(R)=\begin{cases}0 & R\ge Req\\ 600 & MSSC\le R<Req\\ \min\bigl\{6{,}000,\ \max[1{,}100,\ 35{,}000\cdot \mathrm{LOLP}(R)]\bigr\} & R<MSSC\end{cases}
 $$
 
-$R$ and $Req$ in MW, prices in \$/MWh. MISO separates the [[Value of Lost Load|VOLL]] that scales the curve (System VOLL, \$35,000) from the VOLL that caps the price (Pricing VOLL, \$10,000).
+$R$, $Req$ and $MSSC$ in MW, prices in \$/MWh. Between the MSSC and the requirement the price is a flat \$600; LOLP enters only below the MSSC. Corrected 2026-12-28: the earlier formula applied LOLP over the whole shortage range. MISO separates the [[Value of Lost Load|VOLL]] that scales the curve (System VOLL, \$35,000) from the VOLL that caps the price (Pricing VOLL, \$10,000).
 
 **[[Electric Reliability Council of Texas|ERCOT]] before [[Real-Time Co-Optimization|RTC]] (2014 to 2025-12-05).** From the 2013 back-cast by ERCOT staff and Hogan ([pp.8, 17](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf)):
 
@@ -99,6 +103,21 @@ $$
 - $X$: minimum contingency level, MW. $\mu,\sigma$: mean and standard deviation of the hourly reserve forecast error, MW; for the online term $\mu'=0.5\mu$ and $\sigma'=0.707\sigma$.
 - $\lambda$: system lambda, \$/MWh. $\Phi$: standard normal CDF. 0.5: the half-hour split.
 - Subtracting $\lambda$ makes the price land exactly on VOLL when both reserves fall below $X$.
+
+**ERCOT since RTC (2025-12-05).** The aggregate curve behind the [[Ancillary Service Demand Curve|ASDCs]], from [Nodal Protocols 4.4.12(6), pp.4-80 to 4-81](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) with the parameters of [ERCOT's file of 2025-09-22](https://www.ercot.com/files/docs/2025/09/22/Aggregate-Operating-Reserve-Demand-Curve-AORDC-Regression-Fit-Parameters-for-RTC-B-Go-Live.xlsx). ERCOT's texts were read on 2026-12-28:
+
+$$
+\mathrm{AORDC}(R)=\begin{cases}\mathrm{VOLL} & R<3{,}000\\ \Bigl[1-\Phi\Bigl(\dfrac{R-3{,}000-675}{1{,}524}\Bigr)\Bigr]\mathrm{VOLL} & R\ge 3{,}000\end{cases}\qquad \mathrm{VOLL}=5{,}000
+$$
+
+| Up-reserves $R$, MW | 3,000 | 4,000 | 5,000 | 6,000 | 7,000 | 8,000 | 9,000 | 10,000 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Price, \$/MW per hour | 3,355.43 | 2,077.82 | 961.54 | 317.78 | 72.82 | 11.35 | 1.19 | 0.08 |
+
+- The four up-reserve curves together equal this curve only above 3,000 MW. Inside the first 3,000 MW they start at or above VOLL.
+- Every MW step left after the AS Plan goes to [[Non-Spinning Reserve Service|Non-Spin]], until the price falls to \$0.01 at 10,702 MW.
+- System Lambda and the reserve prices are capped at VOLL ([6.5.7.3(14)(d)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)), so a \$300 offer plus a \$5,000 shortage value gives \$5,000, not \$5,300. Only congestion can leave one bus above VOLL.
+- VOLL falls to \$2,000, and with it the curve ($\mu^*=532$, $\sigma^*=1{,}634$), under the Emergency Pricing Program and after the [[Peaker Net Margin|peaker net margin]] threshold (4.4.11(1)(a)(i), pp.4-76 to 4-77; 4.4.11.1(3), p.4-79).
 
 ## Why It Matters
 
@@ -120,9 +139,9 @@ Re-run in Python for this note (SciPy `linprog` with HiGHS, `scipy.stats.norm`).
 
 At 500 and 590 MW the \$20 reserve price is pure opportunity cost, $50-30$. At 640 MW the system is 40 MW short and $\mathrm{LMP}=30+850=\$880$: the marginal unit's offer plus the penalty.
 
-**B. [[PJM Interconnection|PJM]]'s cap.** With all three requirements short at the first step, $\pi_{SR}=850$, $\pi_{PR}=850$, $\pi_{30}=300$ and a \$35 marginal offer (note 12, case E5): the raw SRMCP is \$2,000, capped to **\$1,700**; NSRMCP $=\min(1{,}150,1{,}275)=\$1{,}150$; SecRMCP \$300. The LP's LMP of $35+2{,}000=\$2{,}035$ becomes **\$1,735** after the cap. 100 MW of [[Synchronized Reserve|synchronized reserve]] paid at the cap for one five-minute interval earns $100\times1{,}700/12=\$14{,}166.67$.
+**B. [[PJM Interconnection|PJM]]'s cap.** With all three requirements short at the first step, $\pi_{SR}=850$, $\pi_{PR}=850$, $\pi_{30}=300$ and a \$35 marginal offer (note 12, case E5): the raw SRMCP is \$2,000, capped to **\$1,700**; NSRMCP $=\min(1{,}150,1{,}275)=\$1{,}150$; SecRMCP \$300. LMP is $35+2{,}000=$ **\$2,035**: the caps limit what reserve is paid, not LMP, and only the energy component's own \$3,700 ceiling can cut it ([PJM, 2023-03-07, pp.4-6](https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf); [PJM IMM Q3 2026 §3, PDF p.130](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf)). Corrected 2026-12-28 from \$1,735. 100 MW of [[Synchronized Reserve|synchronized reserve]] paid at the cap for one five-minute interval earns $100\times1{,}700/12=\$14{,}166.67$.
 
-**C. [[Electric Reliability Council of Texas|ERCOT]]'s retired adder.** $\mu=-270.54$, $\sigma=1{,}284.96$ (2013 summer hours 15-18), [[Value of Lost Load|VOLL]] \$5,000, $X=2{,}000$ MW, $\lambda=\$60$. These parameters may never have applied together (see below).
+**C. [[Electric Reliability Council of Texas|ERCOT]]'s retired adder.** $\mu=-270.54$, $\sigma=1{,}284.96$ (2013 summer hours 15-18), [[Value of Lost Load|VOLL]] \$5,000, $X=2{,}000$ MW, $\lambda=\$60$. These parameters never applied together (see below).
 
 | $R_S$, MW | $R_{SNS}$, MW | $\pi_S$ | $\pi_{NS}$ | $P_S$, \$/MWh | Energy price, \$/MWh |
 |---:|---:|---:|---:|---:|---:|
@@ -146,7 +165,7 @@ Most of these speakers are describing ERCOT and PJM from a policy or investment 
 ## Open Debates
 
 - **How high should it go?** [[Midcontinent Independent System Operator|MISO]]'s monitor argues for more: shortage prices give flexible resources incentives and reduce reliance on capacity revenue ([MISO IMM 2025 SOM, pp.10, 13](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf)). NYISO's monitor says New York's are too low ([NYISO MMU 2025 SOM, p.193](https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf)). [[PJM Interconnection|PJM]]'s monitor calls PJM's [[Operating Reserve Demand Curve|ORDC]] values "administrative", opposes raising them, and argues higher administrative prices reward inflexible units too ([PJM IMM Q2 2026 §3](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf); [2025 SOM §3, p.12](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec3.pdf)). It lists "extreme ORDCs" among PJM's "arbitrary mechanisms for raising prices" ([Q2 2026 §1, p.6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf)). [[ISO New England|ISO-NE]]'s external monitor wants [[Pay-for-Performance]] to scale with shortage depth, capped at a reasonable [[Value of Lost Load|VOLL]], and says the flat \$3,500 rate only partly answers that ([EMM 2025, pp.9, 15](https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf)).
-- **Is [[Electric Reliability Council of Texas|ERCOT]]'s [[Signal Energy|signal]] being suppressed?** ERCOT's monitor says ancillary requirements are more than double what a reasonable [[Mandatory Reliability Standard|reliability standard]] needs and the demand curves make it "virtually impossible" to earn substantial shortage revenue ([ERCOT IMM 2025 SOM, pp.14, 20](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)). It recommends \$35,000 to \$40,000 for the shallow segments, against a \$5,000 cap for deep shortages (p.xi). The same monitor calls low net-revenue years normal and no threat to adequacy (p.119). ERCOT staff answered at the September 2026 board, but that response was not readable from the research machine.
+- **Is [[Electric Reliability Council of Texas|ERCOT]]'s [[Signal Energy|signal]] being suppressed?** ERCOT's monitor says ancillary requirements are more than double what a reasonable [[Mandatory Reliability Standard|reliability standard]] needs and the demand curves make it "virtually impossible" to earn substantial shortage revenue ([ERCOT IMM 2025 SOM, pp.14, 20](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)). It recommends \$35,000 to \$40,000 for the shallow segments, against a \$5,000 cap for deep shortages (p.xi). The [[Public Utility Commission of Texas|PUCT]] decided on 2026-08-20 that the ASDCs need not stay tied to the aggregate ORDC, and ERCOT expects to propose changes in 2027 ([2026 biennial report, PDF p.11](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf)). The same monitor calls low net-revenue years normal and no threat to adequacy (p.119). ERCOT staff answered at the September 2026 board, but that response was not readable from the research machine.
 - **Can the parameter be set at all?** [[Paul Joskow|Joskow]] and Tirole show that with inelastic load a reserve-ratio mandate leaves price on a knife edge: "a small mistake in the choice of reserve ratio creates wild swings in the market price", so the operator can suppress scarcity rents with almost no change in reliability ([[Reliability and competitive electricity markets|Joskow 2007 p. 45]]). Their alternative, an administered reserve price, still needs substantial discretion.
 - **Does the energy-only result hold at high renewable shares?** The field guide records Joskow doubting it, Hogan saying zero-marginal-cost supply does not change the fundamentals, and Brown et al. arguing the breakdown result depends on inelastic demand ([[Wholesale Power Market Design Field Guide]]).
 
@@ -166,11 +185,11 @@ Most of these speakers are describing ERCOT and PJM from a policy or investment 
 
 ## Source Conflicts and Limits
 
-- **[[Electric Reliability Council of Texas|ERCOT]] [[Operating Reserve Demand Curve|ORDC]] parameters.** Note 12's example mixes 2013 $\mu,\sigma$, $X=2{,}000$ MW and [[Value of Lost Load|VOLL]] \$5,000. `17-verification-calc-a.md` could not confirm later parameters ($X=3{,}000$ MW, a shifted [[Loss of Load Probability|LOLP]] mean) and warns the combination may never have applied. Hogan and Pope report $X=2{,}000$ and VOLL \$9,000 as of 2017. The example above is a formula illustration, not a historical price.
-- **[[Midcontinent Independent System Operator|MISO]]'s floor.** BPM-002 §5.2.2.1 gives the Tier II floor as \$1,100 in one sentence; §5.2 gives \$1,000 plus a \$100 reserve offer cap, which yields \$1,100. Attachment D §7.3.7 still says VOLL is \$3,500. Use r26 §5.2.
+- **[[Electric Reliability Council of Texas|ERCOT]] [[Operating Reserve Demand Curve|ORDC]] parameters.** Note 12's example mixes 2013 $\mu,\sigma$, $X=2{,}000$ MW and [[Value of Lost Load|VOLL]] \$5,000. They never applied together: $X=2{,}000$ MW went with VOLL \$9,000, and from 2022-01-01 $X=3{,}000$ MW went with \$5,000. The [[Loss of Load Probability|LOLP]] mean was shifted by $0.5\sigma$ in two steps, in 2019 and 2020 ([ERCOT 2026 biennial report, PDF p.54](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf), read 2026-12-28). ERCOT plots the last seasonal $\mu,\sigma$ but prints no numbers. The example above is a formula illustration, not a historical price.
+- **[[Midcontinent Independent System Operator|MISO]]'s floor.** BPM-002 §5.2.2.1 gives the Tier II floor as \$1,100 in one sentence; §5.2 gives \$1,000 plus a \$100 reserve offer cap, which yields \$1,100. Attachment D §7.3.7 still says VOLL is \$3,500. Use r27 §5.2.
 - **[[PJM Interconnection|PJM]]'s caps.** M11 §4.4.5.1 says each reserve price "will not exceed the greater of the price cap ... or the sum of the [[Transmission Constraint Penalty Factor|penalty factor]] and the prices for the lower quality reserve products". Read literally in the [[Regional Transmission Organization|RTO]] case, that would void the caps. Note 12 applied the caps and flagged the reading.
 - **PJM's 120% multiplier** comes from the monitor, not M11.
-- **ERCOT's [[Ancillary Service Demand Curve|ASDC]] values** and NPRR 1268/1269 text were not readable; only the \$15 floor and 10,000 MW length are sourced. **[[California Independent System Operator|CAISO]]** is unconfirmed throughout.
+- **ERCOT's curve length.** The monitor writes that the aggregate curve is defined to 10,000 MW (2025 SOM, p.A-7). In the protocol 10,000 MW is a filter on the historical intervals used for the fit, and the curve runs to 10,702 MW. The protocol governs. **[[California Independent System Operator|CAISO]]** is unconfirmed throughout.
 
 ## Related
 

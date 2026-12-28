@@ -72,7 +72,7 @@ where $w_n$ and $g_n$ are cleared withdrawals and injections in MW and $F_l$ is 
 | PJM | `system_energy_price_da`, `congestion_price_da`, `marginal_loss_price_da`, `total_lmp_da` **[P]** — [gridstatus pjm.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py) | Higher congestion price means higher LMP |
 | MISO | LMP, MCC, MLC. MEC is not in the file, so MEC = LMP − MCC − MLC **[L]** — [da_expost file](https://docs.misoenergy.org/marketreports/20261030_da_expost_lmp.csv) | Same |
 | ISO-NE | Locational Marginal Price, Energy, Congestion and Marginal Loss Components **[L]** — [WW_DALMP file](https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/WW_DALMP_ISO_20261030.csv) | Same |
-| NYISO | LBMP, Marginal Cost Losses, Marginal Cost Congestion | Reversed in published files: "a negative congestion number means a higher LMP" **[S]** — [gridstatus nyiso.py comment](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py). The tariff's shadow price is also negative when relaxing a limit lowers cost **[P]** — [NYISO OATT 20.2.4.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf) |
+| NYISO | LBMP, Marginal Cost Losses, Marginal Cost Congestion | Reversed in published files: "a negative congestion number means a higher LMP" **[S]** — [gridstatus nyiso.py comment](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py). Tested 2026-12-28 on EIA's copies of NYISO's zone prices: only the reversed sign gives every zone the same energy price, in 9,312 of 9,312 congested day-ahead hours (January 2024 to June 2025) and 37,327 of 37,327 real-time intervals of 2025 ([EIA day-ahead file](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv)). The tariff's shadow price is also negative when relaxing a limit lowers cost **[P]** — [NYISO OATT 20.2.4.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf) |
 | CAISO | MCE, MCC, MCL, MGHG (greenhouse gas component) **[P]** — [gridstatus caiso.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py). Text of the tariff not read | Not confirmed |
 | ERCOT | Publishes DAM Settlement Point Prices as NP4-190-CD and DAM LMPs by bus as NP4-183-CD **[P]** — [gridstatus ercot.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot.py) | Not confirmed |
 
@@ -125,7 +125,7 @@ For an aggregate sink, the formula becomes $TA=q\sum_i s_i(C_{i}-C_r)$ with $s_i
 | MISO | FTR | DA MCC difference | "Only obligation type FTRs are currently available" **[P]** — [MS-OP-029 r59 C.1, effective 2026-07-01](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) | Peak HE07 to HE22 EST with no daylight saving, off-peak the rest; four seasons in the annual auction **[P]** — [BPM-004 r29 §4.10.8.1, effective 2026-07-31](https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip) |
 | ISO-NE | FTR | DA Congestion Component difference | Options only "When the ISO has the necessary software and hardware" **[P]** | On-peak HE08 to HE23 weekdays except holidays, off-peak the rest **[P]** — [Market Rule 1 III.5.2.4, III.7.3.4, III.7.3.12](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | NYISO | TCC | $(CCPOW-CCPOI)\times TCCMW$, Formula N-4 **[P]** — [OATT 20.2.3](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf) | Obligation: the ISO "shall charge or pay" | Not read |
-| ERCOT | CRR | "Target Payment = (Sink DASPP – Source DASPP) * Quantity" **[S]** — [ERCOT settlement course 2026, search summary](https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf). So ERCOT pays on the whole Settlement Point Price spread, not a congestion component | PTP Obligation, PTP Option **[S]** — [Protocols §7, 2025-12-05 version, search summary](https://www.ercot.com/files/docs/2021/08/01/07-120525_Nodal.docx) | "Each CRR is valid for the full month for which it is purchased", sold in long-term auctions up to 36 months out and in monthly auctions **[P]** — [ERCOT IMM 2025 SOM, p. 65](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| ERCOT | CRR | Day-ahead price at the sink minus the day-ahead price at the source, times MW. So ERCOT pays on the whole price difference, not a congestion component **[P]** — [ERCOT IMM 2025 SOM, pp. 59-60](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), read 2026-12-28. The Protocols' own formula was not read | Obligation and option **[P]** — same, p. 60 | "Each CRR is valid for the full month for which it is purchased", sold in long-term auctions up to 36 months out and in monthly auctions **[P]** — [ERCOT IMM 2025 SOM, p. 65](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 | SPP | TCR, with ARRs allocated to load | Not read in the protocols | Not read | Not read |
 | CAISO | CRR | Not read, host unreachable | Not read | Not read |
 
@@ -403,17 +403,19 @@ ISO-NE, illustrative: DA revenue 900,000, RT revenue −100,000, negative target
 
 NYISO, illustrative: rents 24,000, TCC payments 30,000. TCC holders get all 30,000. Net Congestion Rents is −\$6,000. Under the tariff the part traceable to a facility status change goes to the responsible owner, and the rest goes to all owners by allocation factor.
 
-Real PJM funding **[P]** — [IMM Q2 2026 §13, Tables 13-47 and 13-48](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf):
+Real PJM funding **[P]** — [IMM Q2 2026 §13, Tables 13-47 and 13-48; ARR targets from Table 13-10, p. 975](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf):
 
 | \$ million | 2024/25 | 2025/26 |
 |---|---:|---:|
-| ARR target allocations | 1,448.1 | 1,885.5 |
+| ARR target allocations, all residual ARRs included | 1,468.7 | 1,918.1 |
 | FTR auction revenue | 1,664.9 | 2,158.1 |
 | Hourly congestion revenue | 2,494.9 | 5,652.3 |
 | Net FTR target allocations | 2,731.0 | 5,130.3 |
 | Payout, congestion and ARR surplus | 98.8% | 100.0% |
 | Remaining deficiency | 39.9 | 0 |
 | Remaining surplus to ARR holders | 0 | 762.0 |
+
+Corrected 2026-12-28: this table carried the ARR targets of Table 13-47, \$1,448.1 million and \$1,885.5 million. They leave part of the residual ARRs out. Only the Table 13-10 totals rebuild the auction surplus: 1,664.9 − 1,468.7 = 196.2, and 2,158.1 − 1,918.1 = 240.0 against a published 239.9, which is rounding.
 
 Two warnings on that table. In the 2024/25 column the printed "Positive" and "FTR Target Allocations" rows look swapped, because $3{,}304.4-573.4=2{,}731.0$ and Table 13-48 totals 2,731.0. The printed "Congestion" payout of 75.5% is 2,494.9/3,304.4, so on the net basis it would be 91.4%. In the 2025/26 column, 6,530.4 − 1,400.2 = 5,130.2 against a printed 5,130.3, which is rounding.
 
@@ -466,7 +468,7 @@ One month of a prevailing-flow option: cost \$20,000, values 18,000, 22,000, 26,
 - July 2025: "July ARR funding was deficient for the first time since ARRs were introduced", because residual ARR targets exceeded monthly auction revenue. It was funded later **[P]** — [IMM Q2 2026 §13](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf).
 - 2025/26: FTR profits \$2.2 billion, the highest since at least 2010/11, with financial entities at \$1.6 billion and physical at \$595.3 million **[P]** — same, p. 961.
 - 2025/26: ARRs and self-scheduled FTRs offset 55.7% of congestion **[P]** — same.
-- 2026/27 Annual FTR Auction: net revenue \$3,755.8 million, up 98.2% from \$1,875.3 million **[P]**, reproduced from PJM's files **[L]**.
+- 2026/27 Annual FTR Auction: net revenue \$3,755.8 million, up 98.2% from \$1,895.3 million **[P]** — [IMM Q2 2026 §13, Table 13-47](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf). The \$3,755.8 million is reproduced from PJM's files **[L]**. Corrected 2026-12-28: this line had \$1,875.3 million, which stands only in the report's overview and does not give 98.2%.
 - Financial entities owned 89.2% of FTRs in 2025/26, and self-scheduled FTRs were 3.4% of those held **[P]** — same.
 - PJM M06 Rev. 35 took effect 2026-09-24, with conforming changes for docket ER22-2110 only **[P]** — [M06, Current Revision](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf). Rev. 34 (May 2025) added market suspension rules **[S]**.
 - MISO: BPM-004 r29 effective 2026-07-31, revising the base-loading description in §4.10.8.2 **[P]**. Its monitor recommends cutting the annual auction's share from 90 percent to about one third **[P]** — [MISO IMM 2025 SOM](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf).
@@ -1019,7 +1021,7 @@ The cost line assumes the load settles at DA at the hub and node. Any RT settlem
 
 **Source.** "FTRs do not hedge the FTR owner against payment for losses" **[P]** — [M06 §6.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf). FTRs can be decomposed through a hub: "$(p_2-p_{HUB})+(p_{HUB}-p_1)=(p_2-p_1)$. This provides support for trading at market hubs" **[P]** — [Hogan 2002, p. 28](https://belfercenter.org/sites/default/files/pantheon_files/files/publication/Financial%20Transmission%20Right%20Forumulations.pdf). "FTRs will not protect Market Participants from congestion charges related to Hourly Real-Time Ex Post LMPs" **[P]** — [BPM-004 §4.3(e)](https://cdn.misoenergy.org/BPM-004%20FTR%20and%20ARR49548.zip). "Hubs are aggregations of nodes" **[S]** — [Norton Rose Fulbright, 2020](https://www.projectfinance.law/publications/2020/june/corporate-vppas-risks-and-sensitivities). The hub weight formula is the standard form, and I did not read a hub definition document.
 
-**How markets differ.** ERCOT's CRR settles on the DASPP difference **[S]**, so it would carry whatever is in the settlement point price, with no separate loss component to leave unhedged. ISO-NE's and PJM's rights leave losses out **[P]**. Outside ISO markets, bilateral hubs such as Mid C and Palo Verde appear in the ICE data with no published LMP split **[L]** — [EIA ICE file](https://www.eia.gov/electricity/wholesale/). How basis works there was not researched.
+**How markets differ.** ERCOT's CRR settles on the day-ahead price difference between sink and source **[P]** — [ERCOT IMM 2025 SOM, pp. 59-60](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), so it would carry whatever is in the settlement point price, with no separate loss component to leave unhedged. ISO-NE's and PJM's rights leave losses out **[P]**. Outside ISO markets, bilateral hubs such as Mid C and Palo Verde appear in the ICE data with no published LMP split **[L]** — [EIA ICE file](https://www.eia.gov/electricity/wholesale/). How basis works there was not researched.
 
 **Worked example, real prices.** All inputs from the public files **[L]**.
 

@@ -347,11 +347,11 @@ entities:
   - name: RGGI Allowance
     kind: market
     aliases: [RGA]
-    note: "The RGGI benchmark, which cleared at $37.65 per short ton on September 9, 2026."
+    note: "The RGGI benchmark, which cleared at $38.52 per short ton in Auction 74 on December 2, 2026."
   - name: California Carbon Allowance
     kind: market
     aliases: [California allowance]
-    note: "The California-Quebec benchmark, which settled at $32.48 in August 2026."
+    note: "The California-Quebec benchmark, which settled at $32.88 per metric ton in Auction #49 on November 18, 2026."
   - name: Washington Carbon Allowance
     kind: market
     aliases: [WCA]
@@ -543,7 +543,7 @@ entities:
   - name: Center for Climate and Energy Solutions
     kind: organization
     aliases: [C2ES]
-    note: "Counts RPS adoption at 29 states and DC on an undated page."
+    note: "Its undated page counts an RPS in 29 states and DC; Berkeley Lab's 2026 count is 27 states and DC."
   - name: Energy Institute at Haas
     kind: organization
     aliases: [Haas Energy Institute]
@@ -984,7 +984,7 @@ entities:
   - name: RGGI Auction 73
     kind: event
     aliases: []
-    note: "September 9, 2026 sale at a record $37.65, the first RGGI auction over $1 billion."
+    note: "September 9, 2026 sale at $37.65, a record until Auction 74, and the first RGGI auction over $1 billion."
   - name: 2026 RGGI Reserve Exhaustion
     kind: event
     aliases: []

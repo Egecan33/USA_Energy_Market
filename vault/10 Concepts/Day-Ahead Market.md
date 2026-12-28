@@ -22,7 +22,7 @@ sources:
 - https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip
 - https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf
 - https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf
-- https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip
+- https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip
 - https://www.ecfr.gov/current/title-18/section-35.28
 - https://www.ecfr.gov/current/title-18/section-35.34
 - https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf
@@ -51,7 +51,7 @@ The clock, as of 2026-12-28. All gates are on the day before delivery.
 | Market | Gate closes | Results due | Source |
 |---|---|---|---|
 | [[New York Independent System Operator\|NYISO]] | 5:00 a.m. Eastern | 11:00 a.m. | [MST §4.2.1.1, §4.2.5, PDF pp.107, 123](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
-| [[Southwest Power Pool\|SPP]] | 9:30 a.m. Central | 1:00 p.m., prices after | [Protocols v120a, PDF p.166](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
+| [[Southwest Power Pool\|SPP]] | 9:30 a.m. Central | 1:00 p.m., prices after | [Protocols v121, PDF pp.160-161](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) |
 | [[ISO New England\|ISO-NE]] | 10:30 a.m. Eastern | 1:30 p.m. | [Market Rule 1 III.1.10.1A, III.1.10.8(b), PDF pp.74, 93](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | [[Midcontinent Independent System Operator\|MISO]] | 10:30 a.m. Eastern | 1:30 p.m.; ex-post prices by 4:30 p.m. | [BPM-002 r27, Exhibit 2-1, redline PDF p.37](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) |
 | [[PJM Interconnection\|PJM]] | 11:00 a.m. Eastern | before 1:30 p.m. | [M11 §2.3.1, PDF pp.22-23](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
@@ -197,7 +197,7 @@ Names are from [[US Market Data Systems Field Guide]] and [[Locational Marginal 
 - **[[ISO New England|ISO-NE]]'s premium depends on the definition.** The report's \$5.93 includes the FER price of \$3.95. The [[Locational Marginal Pricing|LMP]] alone gives $67.86-65.87=\$1.99$. The FER average counts January and February 2025 as zero because the product began in March. The same report prints the real-time average as \$65.87 (p.97) and \$65.89 (p.98).
 - **ISO-NE's posting time.** This repository's gas calculation note says "about 13:00 EPT" and its LMP calculation note says 13:30. The tariff says "Not later than 1:30 p.m.", so the first is a typical time at best and the margin to the gas deadline is 30 minutes, not 60, if the operator uses all of it.
 - **Load shares are not one statistic.** [[Electric Reliability Council of Texas|ERCOT]]'s 62% counts energy bought through generator and virtual offers. NYISO's 96% is net scheduled load at peak hours. ISO-NE's figure is an average of cleared demand. The "more than 90%" for other markets is the ERCOT monitor's phrase, with no table behind it.
-- **Versions.** [[Southwest Power Pool|SPP]]'s v120a may carry pending changes, so check v120 for rules in force. MISO's link served revision 27 on 2026-12-28, and older notes here cite revision 26 at the same address.
+- **Versions.** [[Southwest Power Pool|SPP]]'s version in force is 121 of 2026-11-03. Its "a" versions, such as 120a, carry pending changes. MISO's link served revision 27 on 2026-12-28, and older notes here cite revision 26 at the same address.
 - **Not verified.** ERCOT's and [[California Independent System Operator|CAISO]]'s gate times, ERCOT's settlement formula, MISO's clearing formulation in the tariff, and whether settlement formulas outside PJM match the one above term by term. PJM's Operating Agreement was not opened for this note.
 
 ## Related

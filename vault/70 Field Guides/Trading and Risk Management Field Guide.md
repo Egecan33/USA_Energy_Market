@@ -6,7 +6,7 @@ pillars: [trading-risk]
 tags: [pillar/trading-risk]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -300,7 +300,7 @@ Market design now writes options of its own. ISO-NE's day-ahead ancillary schedu
 
 ### Credit at the RTO
 
-[[FERC Order 741]], effective Nov. 26, 2010, requires RTOs to shorten billing and settlement to no more than seven days each, cap [[Unsecured Credit Limit|unsecured credit]] at $50 million per participant, eliminate unsecured credit in FTR markets, clarify the RTO's status as a party to each transaction so it can net, and set minimum participation criteria ([75 FR 65942](https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27129.htm)). PJM's FTR requirement under [[PJM Attachment Q|Attachment Q]]:
+[[FERC Order 741]], effective Nov. 26, 2010, requires RTOs to shorten billing and settlement to no more than seven days each, cap [[Unsecured Credit Limit|unsecured credit]] at $50 million per participant, eliminate unsecured credit in FTR markets, protect their netting in a bankruptcy, and set minimum participation criteria. For the netting, the final rule gives four options: become the central counterparty, take a security interest, propose an equivalent, or set credit on gross obligations ([75 FR 65942, P 116-117](https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27129.htm)). PJM's FTR requirement under [[PJM Attachment Q|Attachment Q]]:
 
 $$
 CR^{FTR} = \max\left\{\max\left(IM - ARR - MTA,\ 0.10\,MWh\right) - RG,\ 0\right\}
@@ -404,7 +404,7 @@ Source: [CFTC COT](https://publicreporting.cftc.gov/resource/kh3c-gbw2.json). Op
 | Day-ahead hourly [[Congestion Revenue\|congestion revenue]] collected | $5,652.3M | [Table 13-47, p.65](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf) |
 | FTR target allocations, net | $5,130.3M | same |
 | [[FTR Auction\|FTR auction]] revenue paid by buyers, all auctions | $2,158.1M | same |
-| ARR credits paid to ARR holders (load) | $1,885.5M | same |
+| ARR target allocations of ARR holders (load), all residual ARRs included | $1,918.1M | [Table 13-10, p.23](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf), read 2026-12-28; Table 13-47 prints $1,885.5M, which leaves part of the residual ARRs out |
 | Remaining surplus distributed to ARR holders | $762.0M | [pp.8, 65](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf) |
 | FTR profits, all participants | $2.2B, up from $897.3M | [p.8](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf) |
 | of which financial entities | $1,578.4M | [Table 13-33, p.47](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf) |
@@ -456,7 +456,7 @@ Three shifts define 2024 to November 2026. [[PJM Interconnection|PJM]] moved fro
 | Western Hub forwards | [[Calendar Strip\|Cal-28]] above $75, from about $55 in January. Cal-30 about $70. Day-ahead 2026 average $72.87 | About Oct. 1, 2026 | [CBRE](https://www.cbre.com/insights/reports/summer-2026-us-energy-market-review) |
 | ERCOT North forwards | Summer on-peak Cal-27 and Cal-28 down about $25 in six weeks | Late Sept. 2026 | [CBRE](https://www.cbre.com/insights/reports/summer-2026-us-energy-market-review) |
 | [[North Path 15 Trading Hub\|NP15]] Cal-27 | About $16/MWh, or 52%, above the 2026 year-to-date index | Early Oct. 2026 | [CBRE](https://www.cbre.com/insights/reports/summer-2026-us-energy-market-review) |
-| PJM [[FTR Auction\|Annual FTR Auction]] | 2026/27 [[Generator Net Revenue\|net revenue]] $3,755.8M, up 98.2% from $1,875.3M | 2026 auction | [§13, p.8](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf) |
+| PJM [[FTR Auction\|Annual FTR Auction]] | 2026/27 [[Generator Net Revenue\|net revenue]] $3,755.8M, up 98.2% from $1,895.3M | 2026 auction | [§13 Table 13-47, p.65](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf), read 2026-12-28; the overview on p.8 prints $1,875.3M, which does not give 98.2% |
 | PJM [[Revenue Adequacy\|FTR funding]] | September payout 88% (-$57.4M). 2026/27 planning period 100% (+$279.1M) | Oct. 28, 2026 deck | [PJM, slide 48](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-05a---1-pjm-market-operations-report---presentation.pdf) |
 | Nodal power | Open interest 1.431B MWh and "~55%" share, Q3 volume 693.3M MWh. 1.506B in June, 1.475B in July, 1.451B in August | Sept. 30, 2026 | [Sept.](https://www.nodalexchange.com/nodal-exchange-achieves-growth-in-all-markets-in-september-2026/); [Aug.](https://www.nodalexchange.com/nodal-achieved-growth-in-power-gas-and-environmental-markets-in-august-2026/); [July](https://www.nodalexchange.com/nodal-exchange-achieves-new-records-in-power-and-environmental-markets-in-july/); [H1](https://www.nodalexchange.com/nodal-exchange-achieves-strong-performance-in-power-gas-and-environmental-futures-in-the-first-half-of-2026/) |
 | Nodal gas | Q3 297.2M MMBtu, +63%. Open interest 40M MMBtu, +338% | Sept. 30, 2026 | [Nodal](https://www.nodalexchange.com/nodal-exchange-achieves-growth-in-all-markets-in-september-2026/) |

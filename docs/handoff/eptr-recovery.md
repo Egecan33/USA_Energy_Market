@@ -18,7 +18,13 @@ Completed sections: R1–R12/T8–T9 (reserves, regulation, DR); K1–K10/T10 (a
 - Independent LP/DP audit rerun reproduced LMP20/40/60, FTR auction objective29300 and constraint price57, nonunique awards, and commitment-constrained tolling25303. The historical Monte Carlo valuation was not rerun and is labelled as prior evidence in G11.
 - Independent read-only reviewers checked reserve/capacity/hedge and tariff/gas arithmetic, units and definitions. Corrections include PPR3500, FRR scenario separation, bonus scheduling cap, NCP700kW eligibility, stop-loss/export scope, credit-transfer depreciation basis, quarterly interest, and storage nonnegative bounds/discounting.
 - Current tax primary documents45Y/48E, P.L.119-21 and IRS Notice2026-15 were opened on recovery. This is not a new audit of all523 original URLs or every current tariff.
-- Open primary-source gaps remain explicit:ERCOT and CAISO detailed settlement/protocol text; SPP deficiency dollars; private gas index methodology and Henry Hub final fixing; full GGF QP; certain tax eligibility details; current clean LCFS text; all-market transmission charges. Posting disputes are preserved, not silently resolved.
+- Open primary-source gaps on 2026-11-02 were: ERCOT and CAISO detailed settlement/protocol text; SPP deficiency dollars; private gas index methodology and Henry Hub final fixing; full GGF QP; certain tax eligibility details; current clean LCFS text; all-market transmission charges. Posting disputes are preserved, not silently resolved.
+- Closed on 2026-12-28, for the lessons (audits in `data/research_notes/audits/lessons-2026-12-28-*.md`):
+  - Gas. The Henry Hub final settlement is a volume-weighted average of 14:00 to 14:30 on the last trading day, as the CFTC described it in 2007. The index method comes from Platts texts of 2009 and 2013 that the CFTC posted: a volume-weighted average, with the median or an assessment when trades are few. **Still open:** CME's current rule and S&P's current method guide were not read, so the lessons give the date of the text they use.
+  - ERCOT Nodal Protocols Sections 2, 4 and 6: energy prices, offer caps, mitigated offer cap, ASDCs and real-time reserve settlement. RUC make-whole, base point deviation and CRR formulas are still open.
+  - CAISO: bid caps, day-ahead times and the gas index only. Settlement text is still open.
+  - SPP deficiency payment (Attachment AA §13, §14.2) and the LCFS regulation, in CARB's unofficial complete text effective 2025-07-01.
+- Transmission charges: the charge determinants of SPP and CAISO were still not read. Full GGF QP and the tax eligibility details were not checked again for this list.
 
 The original main report's systems access results remain dated2026-11-01. Older method sources and interested-party material remain visibly labelled. This report is not upgraded to a verified vault note, and no commit, push or publication was performed by this task.
 
@@ -111,7 +117,7 @@ check('T10 budget gas',420.396*12000*.4/(420.396*12000*.4+500*3000*.55)*505e6*80
 check('T10 hourly topup',.4*500*(13*420.396+1995.938),1492217.2,.01)
 # H: hedges
 check('H1 FTR profit',50*352*(6.35-4.2),37840);check('H1 haircut',50*352*(6.35*.95-4.2),32252)
-check('H3 growth',(3755.8/1875.3-1)*100,100.2773,.001)
+check('H3 growth',(3755.8/1895.3-1)*100,98.1639,.001)  # base corrected 2026-12-28, IMM Q2 2026 Table 13-47
 check('H4 ARR',25*sum([101123.4,101616,98782.99,101775.77]),10082454)
 check('H5 collateral',max(max(1300000-200000-(-150000),.1*2000000)-50000,0),1200000)
 check('H5 virtual',max(50,30)*24*38+20*24*38+100*24*23+100*24*12,147840)
@@ -166,28 +172,28 @@ def lcoe(credit,cash=None):
  pf=(1-TR*pvd*(1-credit/2)-cash)/(1-TR)
  return (crf*pf*1339+20)/(.25*8.76)
 check('U10 noITC',lcoe(0),51.77,.01);check('U10 ITC',lcoe(.3),37.28,.01);check('U10 transfer',lcoe(.3,.3*.92),38.58,.01)
-check('U11 RGGI',7*116.65/2000*37.65,15.37155,.00001)
-check('U11 coal',10*205.57/2000*37.65,38.69855,.00001)
-check('U11 CA import',.428*1.02*32.48,14.17947,.0001);check('U11 CA gas',7*.05291*32.48,12.02962,.00001)
+check('U11 RGGI',7*116.65/2000*38.52,15.72675,.00001)  # price updated 2026-12-28 from 37.65 (Auction 73) to 38.52, RGGI Auction 74 of 2026-12-02
+check('U11 coal',10*205.57/2000*38.52,39.59278,.00001)  # same price update, 2026-12-28
+check('U11 CA import',.428*1.02*32.88,14.35409,.0001);check('U11 CA gas',7*.05291*32.88,12.17777,.00001)  # price updated 2026-12-28 from 32.48 (Auction 48) to 32.88, CARB Auction 49 of 2026-11-18
 check('U11 RPS products',682693*33.2+10638582*29.29+13654235*26.92,701841480.58,.01)
 check('U11 RPS unit',701874446/136542350,5.140343,.000001)
 check('U12 CARBOB',(100.6-75.16)*119.53*1e-6*81,.246308,.000001)
 check('U12 ULSD',(105.76-80.17)*134.47*1e-6*81,.278728,.000001)
-check('U12 EV',(75.16-81/3.4)*3600*3.4*1e-6*81,50.89703,.00001)
+check('U12 EV',(75.16-65.07/3.4)*3600*3.4*1e-6*81,55.54222,.00001)  # grid CI corrected 2026-12-28 from the default 81 to CARB's 2026 value 65.07 (notice of 2026-03-17)
 check('U12 RIN',(.0642-.0079)*2.36+(.155-.0642)*2.25,.337168,.000001)
 check('T12 YEK average',np.mean([423.99,450.45,581.14,526.39,488.86,393.75]),477.43,.01)
 # G: gas
 for n,a,e in [('extraID2',10720/15,714.667),('extraID3',10720/11,974.545),('burn',16*4900+8*2220,96160),('splitEPT',(6*2220+4*4900)/96160*100,34.2346),('splitTR',(6*2220+2*4900)/96160*100,24.0433),('index',(3.05*40000+3.02*25000+2.98*15000+3*30000+2.98*20000)/130000,3.013846),('swing',(39.1/31-1.2)*2500,153.2258)]:check('G '+n,a,e,.001)
-P,f,c,e,a=2.68,.0395,.2075,.0422,.0015
+P,f,c,e,a=2.68,.0395,.2073,.0422,.0015  # c updated 2026-12-28 from .2075, reservation from 804185 to 804060: TGP tariff sheets 14-16, effective 2026-11-01
 V=P*f/(1-f)+c+e+a
-check('G5 fuel',1200000*f/(1-f),49349.30,.01);check('G5 V',V,.3614134,.0000001);check('G5 allin',P+V+804185/1200000,3.7115676,.0000001)
+check('G5 fuel',1200000*f/(1-f),49349.30,.01);check('G5 V',V,.3612134,.0000001);check('G5 allin',P+V+804060/1200000,3.7112634,.0000001)
 check('G5 tracker',9.2/629.2*100,1.46217,.00001)
 for label,rr,Q,days,expected in [('A',.3,50000,151,2233464),('B',.55,50000,75,2048075),('C',.42,30000,151,1876110)]:
  i=.0675/365;check('G6 PV'+label,rr*Q*(1-(1+i)**(-days))/i,expected,1)
 AP=.6*2.6638+.4*2.95;LP=.6*2.5771+.4*2.71;HP=.6*2.76+.4*3.3
 check('G7 short',HP*(75000+75000*1.15+30000*1.3),595944)
 check('G7 long',LP*(75000+75000*.85+30000*.7),420184.035,.001)
-check('G7 TC',180000*(c+e+AP*f/(1-f)),65511.92,.01)
+check('G7 TC',180000*(c+e+AP*f/(1-f)),65475.92,.01)
 check('G8 daily',10000*2*.3361+6000*4*.3361,14788.4)
 check('G11 Kirk',kirk(4.2,2.9,.0087*2+.0104*2.9,.6,.45,.7,.75,.05),1.3198,.0001)
 loaded=174000*.98*23
@@ -272,20 +278,31 @@ bat=linprog(cost,A_eq=eq,b_eq=rhs,bounds=[(0,None)]*4+[(0,1)]*5+[(0,0)],method='
 assert bat.success
 check('U7 battery bill',bat.fun,-.05,.00001)
 
-# ASDC example with four capacity blocks and seven demand blocks.
+# ASDC example with four capacity blocks and ERCOT's AORDC in 1 MW steps.
+# Curve changed 2026-12-28: the invented seven-step curve (LMP 75 at 53,800 MW, 1,060 at 57,500 MW) is replaced by
+# Nodal Protocols 4.4.12(6), text of 2026-12-01, with ERCOT's parameters of 2025-09-22. Checked loads: 53,800 and 59,400 MW.
+def aordc(R,VOLL=5000,mu=675,sigma=1524):
+ return float(VOLL) if R<3000 else VOLL*(1-N((R-3000-mu)/sigma))
+for args,row,end in [((5000,675,1524),[3355.43,2077.82,961.54,317.78,72.82,11.35,1.19,.08],10702),((2000,532,1634),[1255.26,774.56,368.97,130.94,33.80,6.25,.82,.08],10749)]:
+ assert all(abs(aordc(1000*(k+3),*args)-e)<=.005 for k,e in enumerate(row))
+ assert aordc(end,*args)>=.01>aordc(end+1,*args)
+ds=[max(aordc(k),15) if k<=8600 else aordc(k) for k in range(1,10703)]  # $15 floor inside an illustrative 8,600 MW AS Plan
 def asdc(load):
- caps=[50000,8000,1500,500];prices=[25,60,300,1000]
- ds=[5000,3000,1000,300,100,40,15];width=[1000]*6+[4000]
+ caps=[50000,8000,1500,500];prices=[25,60,300,1000];n=8+len(ds)
  c=prices+[0]*4+[-x for x in ds]
  A=[];b=[]
  for j,P in enumerate(caps):
-  row=np.zeros(15);row[j]=row[4+j]=1;A.append(row);b.append(P)
- eq=np.zeros((2,15));eq[0,:4]=1;eq[1,4:8]=1;eq[1,8:]=-1
- return linprog(c,A_ub=A,b_ub=b,A_eq=eq,b_eq=[load,0],bounds=[(0,None)]*8+list(zip([0]*7,width)),method='highs')
-for load,price,req in [(53800,75,6200),(57500,1060,2500)]:
- out=asdc(load);assert out.success
- check(f'R2 ASDC LMP {load}',out.eqlin.marginals[0],price,.00001)
- check(f'R2 ASDC reserves {load}',sum(out.x[4:8]),req,.00001)
+  row=np.zeros(n);row[j]=row[4+j]=1;A.append(row);b.append(P)
+ eq=np.zeros((2,n));eq[0,:4]=1;eq[1,4:8]=1;eq[1,8:]=-1
+ return linprog(c,A_ub=A,b_ub=b,A_eq=eq,b_eq=[load,0],bounds=[(0,None)]*8+[(0,1)]*len(ds),method='highs')
+def asdc_lmp(load):  # cost of one more MW of load, before the cap at VOLL
+ out=asdc(load);more=asdc(load+1);assert out.success and more.success
+ return more.fun-out.fun,sum(out.x[4:8])
+low=asdc_lmp(51800);assert abs(low[0]-75)<=.01 and abs(low[1]-8200)<=.001
+for load,price,req in [(53800,303.89,6200),(59400,5300,600)]:
+ lmp,held=asdc_lmp(load)
+ check(f'R2 ASDC LMP before cap {load}',lmp,price)
+ check(f'R2 ASDC reserves {load}',held,req,.00001)
 print(f'FINAL NEW REPORT CHECKS: {sum(r[-1] for r in rows)}/{len(rows)} passed')
 if any(not r[-1] for r in rows):raise SystemExit(1)
 ```

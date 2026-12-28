@@ -6,7 +6,7 @@ pillars: [retail-affordability]
 tags: [pillar/retail-affordability]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -676,7 +676,7 @@ Four questions test any bill claim: rate or bill, nominal or real, which state a
 | Dec. 9-15, results Dec. 22 | PJM 2029/30 auction, cap $337.83, floor $181.91 | A cap result is expected, so the shortfall is the [[Signal Energy\|signal]] ([PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx)) |
 | Jan. 1, 2027 | Maine municipal [[Community Choice Aggregation\|CCA]] enablement date | New CCA state ([NCCETC dataset](https://www.dsireinsight.com/s/50-States-of-Energy-Affordability-Sept-2026-Actions.xlsx)) |
 | February 2027, expected | NJ [[Basic Generation Service\|BGS]] auction, by [[Pattern Energy\|pattern]] | First read after the December result ([NJ BPU](https://nj.gov/bpu/newsroom/2026/approved/20260212.html)) |
-| Mar. 1-28, 2027 | PJM's proposed backstop window, results May 10. The amended filing of Oct. 29 has no ruling yet | Long-dated cost allocation to data centers ([PJM](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)) |
+| Mar. 1-28, 2027 | PJM's proposed backstop window, results May 10. The amendment, announced Oct. 29 and filed Nov. 9 as ER27-454, had no ruling as of Dec. 22 | Long-dated cost allocation to data centers ([PJM](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/); [PJM answer, pp. 1-2](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf)) |
 | May 12-18, 2027 | PJM 2030/31 auction, results May 25 | No collar on the books ([PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx)) |
 | June 1, 2027 | PJM [[Delivery Year\|delivery year]], NJ BGS rates reset | The 8.1¢ tranche rolls off |
 | July 2027 | [[FirstEnergy]] Ohio's proposed first step | Ohio distribution rates ([Canary](https://www.canarymedia.com/articles/energy-equity/price-hikesfirstenergy-ohio-rate-case)) |
@@ -887,3 +887,4 @@ If Georgia's PSC flips on Nov. 3, expect Southeast load-growth planning to tight
 123. [[One Big Beautiful Bill Act|P.L. 119-21]]. https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf
 124. Turkey, [[Turkish Electricity Market Law 6446|Law 6446]] on the Electricity Market. https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6446.pdf
 125. Pennsylvania House Appropriations Committee, fiscal note on H.B. 1667, PN 4052, Oct. 19, 2026. https://www.palegis.us/WU01/LI/BI/FN/2025/0/HB1667P4052.pdf
+126. PJM, answer in ER27-454, Dec. 22, 2026. https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf

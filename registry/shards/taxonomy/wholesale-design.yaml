@@ -172,7 +172,7 @@ concepts:
     definition: "The Order 831 limit of 2,000 USD/MWh on verified cost-based offers used to calculate LMP, which does not limit make-whole recovery."
   - name: System-Wide Offer Cap
     aliases: [SWCAP, HCAP, LCAP]
-    definition: "ERCOT's market-wide offer limit, 5,000 USD/MWh, which falls to 2,000 USD/MWh once peaker net margin passes a set threshold."
+    definition: "ERCOT's limit on energy offers: 5,000 USD/MWh day-ahead and 2,000 USD/MWh in real time. The day-ahead cap also falls to 2,000 USD/MWh once peaker net margin passes a set threshold."
   - name: Peaker Net Margin
     aliases: [PNM]
     definition: "A benchmark for the annual net revenue a hypothetical gas peaker could earn in ERCOT, used to trigger the lower offer cap."

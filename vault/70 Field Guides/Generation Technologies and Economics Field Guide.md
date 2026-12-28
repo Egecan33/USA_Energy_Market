@@ -6,7 +6,7 @@ pillars: [generation]
 tags: [pillar/generation]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -344,7 +344,7 @@ The status column matters more than the totals. Of 42.4 GW of CCs reported for 2
 
 At Q3 2026 [[GE Vernova]] reported equipment backlog of 64 GW, up from 53, and slot reservations of 58 GW, down from 63 after 13 GW converted, for 122 GW combined. It targets at least 130 GW by year-end. Output ran at 20 GW annualized in Q3 2026 and is planned at 24 GW in 2028 ([8-K](https://www.sec.gov/Archives/edgar/data/0001996810/000199681026000162/gev3q2026form8-k10282026.pdf)). Net additions slowed to 6 GW after double-digit quarters earlier in 2026 ([Utility Dive](https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/)). [[Dora Partners]] expects 126-132 GW of global orders in 2026 ([Latitude](https://www.latitudemedia.com/news/the-new-landscape-for-gas-turbines/)). [[GridLab]], Energy Futures Group and [[Halcyon]] find recent CCs near $2,000/kW against $1,116-1,427/kW for plants finishing in 2026-27 ([APPA summary](https://www.publicpower.org/periodical/article/new-report-finds-rising-cost-new-gas-plants-outpacing-planning-assumptions)). A [[Peaking Power Plant|peaker]] at $584 million for 255 MW is about $2,290/kW ([Canary](https://www.canarymedia.com/articles/fossil-fuels/regulators-reject-duke-gas-plant-north-carolina)).
 
-PJM's 2028/29 auction cleared 138,317.8 MW at the $325 cap, 6,831.3 MW short of the requirement, with 317.1 MW of new generation and 207.6 MW of uprates ([BRA report, pp.6, 10](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf)). [[Federal Energy Regulatory Commission|FERC]] accepted PJM's [[Reliability Backstop Procurement]] on Sept. 29, suspended it to Feb. 28, 2027, and found the $555/MW-day levelized maximum [[Just and Reasonable Standard|just and reasonable]] ([196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf)). An amended filing of Oct. 29, not yet ruled on, sets a window of Mar. 1-28, 2027 for about 6,800 MW on terms of up to 15 years ([PJM](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)), for new resources online by June 1, 2032 ([PJM](https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/)).
+PJM's 2028/29 auction cleared 138,317.8 MW at the $325 cap, 6,831.3 MW short of the requirement, with 317.1 MW of new generation and 207.6 MW of uprates ([BRA report, pp.6, 10](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf)). [[Federal Energy Regulatory Commission|FERC]] accepted PJM's [[Reliability Backstop Procurement]] on Sept. 29, suspended it to Feb. 28, 2027, and found the $555/MW-day levelized maximum [[Just and Reasonable Standard|just and reasonable]] ([196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf)). An amendment announced Oct. 29 and filed Nov. 9 as ER27-454, not ruled on as of Dec. 22 ([PJM answer, pp. 1-2](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf)), sets a window of Mar. 1-28, 2027 for about 6,800 MW on terms of up to 15 years ([PJM](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)), for new resources online by June 1, 2032 ([PJM](https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/)).
 
 ### Coal
 
@@ -450,7 +450,7 @@ Phase 2 at $5,500/kW against $7,000 for Phase 1, Lazard's $67-111 range, and the
 | Jan. 1, 2027 | [Fervo's next two units](https://www.canarymedia.com/articles/geothermal/global-first-next-gen-geothermal-fervo) | [[Enhanced Geothermal System\|EGS]] repeatability |
 | January 2027 | [GE Vernova Q4](https://www.utilitydive.com/news/ge-vernova-in-9b-deal-to-buy-high-voltage-manufacturer-as-gas-turbine-orde/873223/) | The 130-GW target |
 | Early 2027 | [X-energy construction permit](https://www.canarymedia.com/articles/nuclear/federal-funding-x-energy-small-nuclear-reactor) | First high-temperature gas reactor power permit |
-| Mar. 1-28, 2027 | [PJM backstop window](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/) | Filed, not yet ruled on. Sets new-entry price discovery |
+| Mar. 1-28, 2027 | [PJM backstop window](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/) | Filed Nov. 9, 2026, not ruled on as of [Dec. 22](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf). Sets new-entry price discovery |
 | About Apr. 20, 2027 | [Wind Section 232 update](https://www.govinfo.gov/content/pkg/FR-2026-10-28/html/2026-22049.htm) | My arithmetic on the 180 days |
 | 2027 | [Crane target](https://www.powermag.com/nuclear-plant-restarts-show-what-government-can-do-with-a-clear-mandate/) | Firm supply |
 | Dec. 31, 2027 | [Wind and solar placed-in-service cutoff](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) and end of the [metals annex](https://www.govinfo.gov/content/pkg/FR-2026-04-09/html/2026-06960.htm) | Late-stage cliff for projects that did not start in time |
@@ -561,7 +561,7 @@ PJM and [[Independent Market Monitor|market monitor]]
 36. PJM, ELCC class ratings, 2028/29 auction. https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/28-29-bra-elcc-class-ratings.pdf
 37. PJM, ELCC class ratings, 2029/30 auction. https://www.pjm.com/-/media/DotCom/planning/res-adeq/elcc/29-30-bra-elcc-class-ratings.pdf
 38. PJM, [[Reliability Pricing Model|RPM]] auction schedule. https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx
-39. PJM Inside Lines, amended backstop filing, Oct. 29, 2026. https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/
+39. PJM Inside Lines, amended backstop proposal, announced Oct. 29, 2026. https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/
 40. PJM Inside Lines, FERC accepts backstop, 2026. https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/
 
 [[Energy Information Administration|EIA]] and DOE
@@ -683,3 +683,4 @@ Turkish market documents
 143. [[Turkish Capacity Mechanism Regulation|Kapasite Mekanizması]] Yönetmeliği. https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=39153&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5
 144. [[Energy Exchange Istanbul|EPİAŞ]], Transparency Platform electricity service documentation. https://seffaflik.epias.com.tr/electricity-service/technical/en/index.html
 145. EPİAŞ, Gün Öncesi Elektrik Piyasası PTF Belirleme Yöntemi, 2025. https://www.epias.com.tr/wp-content/uploads/2025/03/Gun-Oncesi-Elektrik-Piyasasi-PTF-Belirleme-Yontemi.pdf
+146. PJM, answer in ER27-454, Dec. 22, 2026. https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf

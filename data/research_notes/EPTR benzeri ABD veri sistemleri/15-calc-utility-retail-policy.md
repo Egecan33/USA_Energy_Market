@@ -157,7 +157,7 @@ $f$ is the function (energy, demand, customer), $a_{f,c}$ class $c$'s share of t
 
 **3. Source.** The structure is standard practice; RAP's guide covers it under cost of service and rate design, and RAP notes approaches "vary widely from state to state", with "little guidance" from theory on joint and common costs **[P]** — [RAP Guide, chapter 8](https://www.raponline.org/wp-content/uploads/2023/09/rap-lazar-electricity-regulation-US-june-2016.pdf). The allocation shares below are my inputs. NARUC's cost allocation manual was not read.
 
-**4. How it differs between markets.** California added an income-graduated fixed charge: PG&E's Base Services Charge began 2026-03-01 at $24.15 a month for most customers **[S, repo note]**. FPL charges $10.52 and an inclining second block **[P]** — [FPL tariff, Sheet 8.201](https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf)
+**4. How it differs between markets.** California added an income-graduated fixed charge: PG&E's Base Services Charge began 2026-03-01 at $24.15 a month for most customers **[S, a search summary only; PG&E's site answered 403 on 2026-12-28, so no primary text was read]**. FPL charges $10.52 and an inclining second block **[P]** — [FPL tariff, Sheet 8.201](https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf)
 
 **5. Worked example, illustrative.** Continuing example B: energy 960, customer 210, demand 1,565.0.
 
@@ -259,7 +259,7 @@ AFUDC Ai=2.880% Ae=4.155% total=7.035% on $1,000M CWIP = $70.4M/yr
 ## How are transmission charges computed?
 
 ### Takeaway
-US transmission is a fixed annual cost divided by a peak-based billing determinant, so the money each customer pays depends on their load in a few hours. The divisor differs by market: PJM uses one annual coincident peak, ISO-NE uses each month's peak, ERCOT uses the average of four summer peaks today and has proposed twelve. PJM capacity runs on a separate five-peak ticket. On real 2026 rates, a 500 MW load in the AEP zone pays $30.0M a year, a 2.5 kW household's capacity costs $281 a year, and a 45 MW Texas load saves $2.86M a year by curtailing through four intervals. Turkey's tariff, as far as I could read, has no equivalent peak-hour exposure.
+US transmission is a fixed annual cost divided by a peak-based billing determinant, so the money each customer pays depends on their load in a few hours. The divisor differs by market: PJM uses one annual coincident peak, ISO-NE uses each month's peak, ERCOT uses the average of four summer peaks today; a rule for twelve was adopted 2026-12-17 according to T&D World (adopted text not read). PJM capacity runs on a separate five-peak ticket. On real 2026 rates, a 500 MW load in the AEP zone pays $69.4M a year, a 2.5 kW household's capacity costs $268 a year, and a 45 MW Texas load saves $2.86M a year by curtailing through four intervals. Turkey's tariff, as far as I could read, has no equivalent peak-hour exposure.
 
 ### Cited Findings
 
@@ -299,10 +299,10 @@ ISO-NE excludes load offset by non-Generator-Asset resources and behind-the-mete
 | Same, on-peak hourly | 19,540.13 / 4,160 | $4.70/MWh | $4.70 |
 | Same, Schedule 1A | 1,670,803 / 50,298,413 | $0.0332/MWh | $0.0332 |
 
-[AEP zone 2026](https://docs.aep.com/docs/requiredpostings/TariffFilings/2025/2026EastOpCoAnnualProjection/04%202026%20Projected%20AEP%20Summary%20v2.doc): the rate rises from $56,289.43 to $60,050.97/MW-yr on a requirement of $1,438,572,318, up from $1,257,083,664. Schedule 1A is $0.0233/MWh **[P]**. So:
-1. Implied NSPL = 1,438,572,318 / 60,050.97 = 23,955.9 MW.
-2. A 500 MW load pays 500 × 60,050.97 / 365 = $82,261.60 a day, or **$30.03M a year**.
-3. A household with an illustrative 2.0 kW share pays $120.10 a year, $10.01 a month, or 1.15¢/kWh at 874 kWh a month.
+[AEP zone 2026](https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-january-2026.pdf): $138,848.55/MW-yr on a zonal requirement of $3,292,129,176.97 **[P]**, and [PJM's October 2026 table](https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-october-2026.pdf) shows the same rate. Schedule 1A is $0.0233/MWh **[P]** — [AEP summary](https://docs.aep.com/docs/requiredpostings/TariffFilings/2025/2026EastOpCoAnnualProjection/04%202026%20Projected%20AEP%20Summary%20v2.doc). Corrected 2026-12-28: this note first used $60,050.97, which covers AEP's operating companies only ($1,423,820,533). Load in the zone also pays AEP's transmission companies ($1,864,589,962) and AMP Transmission ($3,718,682). So:
+1. Implied NSPL = 3,292,129,176.97 / 138,848.55 = 23,710.2 MW, the figure the H-26 template cites.
+2. A 500 MW load pays 500 × 138,848.55 / 365 = $190,203.49 a day, or **$69.42M a year**.
+3. A household with an illustrative 2.0 kW share pays $277.70 a year, $23.14 a month, or 2.65¢/kWh at 874 kWh a month.
 
 **6. Published data.** PJM posts zonal NSPLs by November 15 and rates under Billing, Settlements and Credit **[P]** — [Manual 27](https://www.pjm.com/-/media/DotCom/documents/manuals/m27.pdf). PJM's zonal rate equals the sum of owners' requirements over one NSPL, and the rate-setting filings cite it: the 2027 template uses "AEP East Zone Network Service Peak Load (1 CP) 23,710" **[P]** — [H-26 template](https://www.pjm.com/-/media/DotCom/markets-ops/trans-service/jan-to-dec/2027/twv/attachment-b-2027-ptrr-template-pdf.pdf)
 
@@ -322,13 +322,16 @@ $$ADJ = \sum_{p=1}^{6}\left[EXP_p - (REV_p - ADJP1_p - ADJP2_p)\right]$$
 
 $TCOS_{TSP}$ is commission-approved cost of service in \$/yr, $D_m$ demand in the system peak interval of month $m$ in kW, $NWTR_i$ and $BWTR_i$ the new and base wholesale rates in \$/kW-yr, $NL_i$ the utility's 4CP load in kW, $ALLOC$ the class share, $BD$ the class billing determinant over six months in kWh or kW, $EXP_p$ and $REV_p$ transmission expense and TCRF revenue in period $p$, $ADJP1_p$ and $ADJP2_p$ one-sixth of earlier adjustments.
 
+**Status, 2026-12-28.** [T&D World, 2026-12-18](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge) reports that the PUCT adopted 12CP on 2026-12-17 **[S]**. No official text was found on ercot.com on 2026-12-28, and the PUCT order was not read. ERCOT's [report of 2026-12-10](https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf), PDF p. 17, still says the PUCT is reviewing the allocation **[P]**. The formula below is the method as proposed; the final order can differ.
+
 **Formula, proposed.** $r_{TSP} = TCOS_{TSP} / 12CP_{ERCOT}$, with the DSP billed on the previous year's 12CP, and the TCRF numerator becoming the whole cost:
 
 $$TCRF_{class} = \frac{\left[\sum_i (NTSR_i \times DSPL) \times \tfrac{1}{2} \times ALLOC\right] + ADJ}{BD}, \qquad BD^{large}_{min} = \max(\text{contract peak},\ NCP,\ 12CP)$$
 
 **3. Source.**
 - Current rule **[P]**: "average of the 4CP demand that is coincident with the ERCOT 4CP", June to September — [16 TAC 25.192](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192), [16 TAC 25.193](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-193). Interval length today is 15 minutes per NRG **[S]** — [NRG](https://www.nrg.com/assets/documents/energy-policy/nrg-comments-on-transmission-cost-recovery-puct-staff-rfc-1-090925.pdf)
-- Proposal **[P]**, Texas Register 2026-07-24, Project 58000: "replace the four coincident peak (4CP) methodology with a 12 coincident peak (12CP) methodology", with 12CP intervals defined as "The set of 12 30-minute intervals composed of the ERCOT system monthly peak demand interval for each of the 12 calendar months from October 1 of one year through September 30 of the subsequent year". Comments were due 2026-08-11 — [Texas Register](https://www.sos.texas.gov/texreg/archive/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html), [TCRF figure](https://www.sos.texas.gov/texreg/archive/July242026/tables-and-graphics/202602812-1.pdf)
+- Proposal **[P]**, Texas Register 2026-07-24, Project 58000: "replace the four coincident peak (4CP) methodology with a 12 coincident peak (12CP) methodology", with 12CP intervals defined as "The set of 12 30-minute intervals composed of the ERCOT system monthly peak demand interval for each of the 12 calendar months from October 1 of one year through September 30 of the subsequent year". Comments were due 2026-08-11 — [Texas Register](https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html) (address changed; read again 2026-12-28), TCRF figure 202602812-1.pdf (read 2026-11-01; its old address now returns 404)
+- Method and start as proposed **[P]**: load definitions in §25.192(b)(2)-(4), p. 10; ERCOT files the values by December 1 each year, §25.192(f)(1), p. 18; start in §25.192(l), p. 26, with no calendar date: 12CP begins with the order in the next docket that sets the annual transmission charges — [PUCT Project 58000, proposal for publication, 2026-07-09, 37 pages, hosted by ERCOT](https://www.ercot.com/files/docs/2026/07/23/PUCT-Project-58000-pfp_adopted-9-July-2026.pdf). The Texas Register copy numbers the start rule (l)(1)
 - Large load billing, proposed §25.193(d): the greater of contracted peak, highest non-coincident peak in the past year, or 12CP, "for a period of no less than 20 years" **[P]** — same source
 - Background: SB 6 requires rule changes by 2026-12-31, and staff's draft report with six recommendations came out 2026-03-16 **[S]** — [K&L Gates, 2026-03-30](https://www.klgates.com/Request-for-Comments-on-Texas-PUCT-Draft-Report-Regarding-Transmission-Cost-Recovery-in-the-ERCOT-Region-3-30-2026)
 - Tariff application **[P]**: "the monthly per unit cost (TCRF) multiplied times the Retail Customer's appropriate monthly billing determinant (kWh, [4CP kW] [4CP kVA] or [NCP kW] [NCP kVA])" — [AEP Texas tariff, Section 6.1.1.4.1](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Sept_29_2026_RAR_ITR.pdf)
@@ -385,6 +388,7 @@ $L_{c,h}$ is the customer's metered load in each of the five peak hours in MW, $
 4. Daily charge = 4.5604 × 329.17 = **$1,501.13**, or **$547,913 a year**, $112.38 per kW of PLC.
 5. Each 1 MW taken off the five-peak average saves **$112,277 a year**.
 6. Household with 2.5 kW PLC: **$280.95 a year**, $23.41 a month, 2.68¢/kWh at 874 kWh a month. At the 2024/25 price of $28.92 the same household paid $24.68 **[S for that price, repo note]**.
+7. Update 2026-12-28, final values. After the Third Incremental Auction PJM posted an FPR of 0.9291, an AEP zone scaling factor of 0.961985 and a Final Zonal Capacity Price of $329.08 for 2026/27 **[P]** — [results workbook, sheet FZSF-FZCP](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-3ia-results.xlsx). With them the household in item 6 pays **$268.39 a year**, $22.37 a month, 2.56¢/kWh. Calculation 9 uses these values.
 
 **6. Published data.** PJM BRA reports, planning parameters and zonal scaling factors. PJM publishes 5CP dates in mid-October. PLCs by customer are not public. They go from the EDC to the LSE by December 31 before the delivery year **[P]** — [Manual 18](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf)
 
@@ -432,7 +436,7 @@ Zone D pays only because of the load-ratio half. The 13% is close to the real fi
 # A. NITS rate = ATRR / NSPL. Replicate three filed numbers.
 print(f"SMECO {17_086_212/6015.50:,.2f} $/MW-yr (filed 2,840.36)")
 print(f"FE South NITS {150_009_602/8937.6:,.2f} (filed 16,784.10); PTP {150_009_602/7677.0:,.2f} (filed 19,540.13); /12={150_009_602/7677.0/12:,.2f} (filed 1,628.34); /4160={150_009_602/7677.0/4160:.2f}; /8760={150_009_602/7677.0/8760:.2f}")
-nits=60_050.97; atrr=1_438_572_318
+nits=138_848.55; atrr=3_292_129_176.97  # zone total, corrected 2026-12-28
 print(f"AEP implied NSPL {atrr/nits:,.1f} MW")
 print(f"AEP 500 MW LSE daily {500*nits/365:,.2f}; 30-day {30*500*nits/365:,.2f}; year {500*nits:,.0f}")
 h=0.002; print(f"AEP household NSPL 2.0 kW: ${h*nits:,.2f}/yr ${h*nits/12:.2f}/mo {h*nits/(874*12)*100:.2f} c/kWh at 874 kWh/mo")
@@ -482,9 +486,9 @@ print(f"RTEP lower-voltage (100% DFAX) A share {dshare['A']:.2%}")
 ```text
 SMECO 2,840.36 $/MW-yr (filed 2,840.36)
 FE South NITS 16,784.10 (filed 16,784.10); PTP 19,540.13 (filed 19,540.13); /12=1,628.34 (filed 1,628.34); /4160=4.70; /8760=2.23
-AEP implied NSPL 23,955.9 MW
-AEP 500 MW LSE daily 82,261.60; 30-day 2,467,848.08; year 30,025,485
-AEP household NSPL 2.0 kW: $120.10/yr $10.01/mo 1.15 c/kWh at 874 kWh/mo
+AEP implied NSPL 23,710.2 MW
+AEP 500 MW LSE daily 190,203.49; 30-day 5,706,104.79; year 69,424,275
+AEP household NSPL 2.0 kW: $277.70/yr $23.14/mo 2.65 c/kWh at 874 kWh/mo
 Sched 1A check SFC 0.0332 $/MWh (filed 0.0332)
 PLC avg5CP=4.880 x loss=5.0264 x edc=4.8756 UCAP=4.5604 $/day=1,501.13 $/yr=547,913 $/kW-PLC-yr=112.38
 Household 2.5 kW: $280.95/yr $23.41/mo 2.68 c/kWh; at 2024/25 28.92: $24.68/yr
@@ -509,10 +513,10 @@ RTEP lower-voltage (100% DFAX) A share 53.33%
 - **Peak-hour exposure is a financial product in the US.** A 1 MW change at the right hours is worth about $71,500 a year in ERCOT today and about $112,000 a year on the PJM capacity ticket. No Turkish consumer has that signal in anything I read. For Tideseed, a US data product would centre on predicting these hours, the same way eptr2's cost layer centres on KÜPST.
 - **The 12CP proposal cuts the value of a four-interval strategy.** In my example the curtailing customer's bill goes up five-fold, and the large-load minimum removes the option entirely for new large loads.
 - **The tariff's "1/2" exists because the wholesale rate is annual and the update is six-monthly.** A reader using annual billing determinants has to drop it.
-- **The AEP rate moved 6.7% while its requirement moved 14.4%.** So the NSPL denominator rose about 7%, or around 1,600 MW, by my arithmetic from the two filed rate and revenue pairs. Load growth is holding the rate down.
+- **The AEP zone rate moved 6.6% while its requirement moved 13.3%.** From [2025](https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-2025.pdf) to 2026 the rate went from $130,204.25 to $138,848.55 and the requirement from $2,905.9M to $3,292.1M. So the NSPL denominator rose 6.2%, or about 1,390 MW, by my arithmetic. Load growth is holding the rate down. Corrected 2026-12-28 from the operating companies' figures.
 
 ### Gaps
-- **ERCOT final rule.** I could not confirm whether Project 58000 was adopted. The file name of the ERCOT-hosted copy says "adopted 9 July 2026", but the Texas Register text is a proposal with comments due 2026-08-11. That file returned 403.
+- **ERCOT final rule.** Adopted 2026-12-17 according to T&D World **[S]**; the adopted text was not read (update 2026-12-28). On 2026-11-01 I could not confirm adoption. The file name of the ERCOT-hosted copy says "adopted 9 July 2026", but the Texas Register text is a proposal with comments due 2026-08-11. That file returned 403.
 - **Actual ERCOT 4CP values and intervals for 2026, and the current TCOS,** because `ercot.com` and `puc.texas.gov` returned 403.
 - **MISO** Schedules 9, 26 and 26-A, **SPP** Schedule 11 and Highway/Byway, **NYISO** TSC and NTAC, **CAISO** Transmission Access Charge. I recall that CAISO's TAC is a per-MWh charge and that MISO's MVP usage rate is per MWh, but I could not confirm either, so I give no formula.
 - FERC's pro forma OATT Section 34 wording: `ferc.gov` returned 403, and the Tacoma copy extracted as images only.
@@ -542,7 +546,7 @@ $F_{TDU}$ is fixed delivery charges in \$/month, $E$ monthly kWh, $w_j$ each vol
 
 | Regime | Default supply | Wires | Who sets supply price |
 |---|---|---|---|
-| ERCOT competitive area | None; customer picks a retail provider [S, repo note] | TDU tariff, passed through | Retail contract |
+| ERCOT competitive area | None; customer picks a retail provider. Provider of Last Resort is the fallback **[P]** — [16 TAC 25.43](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-43), read 2026-12-28 | TDU tariff, passed through | Retail contract |
 | Massachusetts | Basic Service, fixed or monthly variable | Distribution company | Published rate; procurement method not read |
 | New Jersey | BGS auctions in a ladder | Distribution company | Auction [S, repo note] |
 | California | Utility or community choice aggregator | Investor-owned utility | Commission, or the CCA board [S, repo note] |
@@ -560,20 +564,20 @@ Texas, AEP Central, 1,000 kWh **[P rates, L arithmetic]**:
 | DCRF | 1,000 × 0.003660 | 3.66 |
 | **Delivery I traced** | | **58.16** |
 
-A broker lists all-in AEP Central at $3.24 plus 5.6898¢, or $60.14. So 0.1977¢/kWh sits in riders I did not read, such as the transition and system restoration charges **[S for the broker figure]** — [ElectricityPlans](https://www.electricityplans.com/texas/tdu-delivery-charges/). With an illustrative 9.5¢ energy price the bill is $153.16, or 15.32¢/kWh, and wires are 38%.
+A broker lists all-in AEP Central at $3.24 plus 5.6898¢, or $60.14. So 0.1977¢/kWh sits in riders I did not read on 2026-11-01. Closed 2026-12-28: SRC 0.1217¢, ADFIT −0.0070¢ and Mobile TEEE 0.0830¢ sum to exactly 0.1977¢, and the TC-3 Refund has been zero since 2026-04-30 **[P]** — [AEP Texas tariff, 2026-11-06 edition](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf) **[S for the broker figure]** — [ElectricityPlans](https://www.electricityplans.com/texas/tdu-delivery-charges/). With an illustrative 9.5¢ energy price the bill is $153.16, or 15.32¢/kWh, and wires are 38%.
 
-PJM stack, one household, illustrative energy and ancillaries, real capacity price and AEP zone NITS, 874 kWh:
+PJM stack, one household, illustrative energy and ancillaries, real 2026/27 final capacity values and AEP zone NITS, 874 kWh. Capacity and NITS corrected 2026-12-28:
 
 | Line | Calculation | $/month | ¢/kWh |
 |---|---:|---:|---:|
 | Energy | 0.874 MWh × $45 × 1.05 losses | 41.30 | 4.73 |
-| Capacity | Calculation 7 | 23.41 | 2.68 |
+| Capacity | Calculation 7, item 7 | 22.37 | 2.56 |
 | Ancillaries | 0.874 × $2 | 1.75 | 0.20 |
 | Schedule 1A | 0.874 × $0.0233 | 0.02 | 0.00 |
 | RPS | 0.874 × $5.14 (Pennsylvania's figure, Calculation 19) | 4.49 | 0.51 |
-| **Supply stack** | | **70.97** | **8.12** |
-| Transmission, NITS | Calculation 5 | 10.01 | 1.15 |
-| **With transmission** | | **80.98** | **9.27** |
+| **Supply stack** | | **69.92** | **8.00** |
+| Transmission, NITS | Calculation 5 | 23.14 | 2.65 |
+| **With transmission** | | **93.06** | **10.65** |
 
 Distribution, taxes, retail margin and hedging costs are not included. This is a build-up, not a real bill. It mixes a Pennsylvania RPS cost with AEP zone transmission to show the method.
 
@@ -671,7 +675,7 @@ print(f"AEPTX fixed={cust+meter:.2f} var={dist+tcrf+eecrf+dcrf:.6f} $/kWh delive
 en=.095; print(f"Texas illustrative energy 9.5c: bill={wires+k*en:.2f} avg={(wires+k*en)/k*100:.2f} c/kWh; wires share={wires/(wires+k*en):.1%}")
 # B. PJM restructured stack per household month, 874 kWh, AEP zone, illustrative LMP
 kwh=874; lmp=45.0; loss=1.05; anc=2.0
-energy=kwh/1000*lmp*loss; capac=.0025*1.02*.917*329.17*365/12; nits=.002*60050.97/12; sch1a=kwh/1000*.0233
+energy=kwh/1000*lmp*loss; capac=.0025*.961985*.9291*329.08*365/12; nits=.002*138848.55/12; sch1a=kwh/1000*.0233
 rps=kwh/1000*5.14
 print(f"PJM stack energy={energy:.2f} capacity={capac:.2f} NITS={nits:.2f} sch1A={sch1a:.2f} anc={kwh/1000*anc:.2f} RPS={rps:.2f}")
 sup=energy+capac+sch1a+kwh/1000*anc+rps; print(f"Supply-side sum={sup:.2f} = {sup/kwh*100:.2f} c/kWh; with NITS {(sup+nits)/kwh*100:.2f}")
@@ -720,8 +724,8 @@ print(f"LP status={res.status} {res.message[:40]} bill ${res.fun:.2f} saves ${b0
 ```text
 AEPTX fixed=3.24 var=0.054921 $/kWh delivery@1000=58.16; broker all-in var .056898 => 60.14; riders not read=0.1977 c/kWh
 Texas illustrative energy 9.5c: bill=153.16 avg=15.32 c/kWh; wires share=38.0%
-PJM stack energy=41.30 capacity=23.41 NITS=10.01 sch1A=0.02 anc=1.75 RPS=4.49
-Supply-side sum=70.97 = 8.12 c/kWh; with NITS 9.27
+PJM stack energy=41.30 capacity=22.37 NITS=23.14 sch1A=0.02 anc=1.75 RPS=4.49
+Supply-side sum=69.92 = 8.00 c/kWh; with NITS 10.65
 FPL 1000 kWh {'base': 10.52, 'energy': 78.65, 'fuel': 28.93, 'cons': 1.48, 'cap': 0.52, 'env': 3.45, 'stp': 9.95} total=133.50 avg=13.350 c/kWh
 FPL 1200 kWh {'base': 10.52, 'energy': 96.38, 'fuel': 36.72, 'cons': 1.78, 'cap': 0.62, 'env': 4.14, 'stp': 11.94} total=162.10 avg=13.508 c/kWh
 Monthly use=1150 NEM net=150 $58.88; NBT $253.30; no PV $451.38
@@ -737,7 +741,7 @@ LP status=0 Optimization terminated successfully. (H bill $0.03 saves $5.37/day;
 ### Gaps
 - Massachusetts delivery rates, PECO, PPL, ComEd and PSE&G tariffs: blocked or not found. I give no real restructured all-in bill outside Texas.
 - Florida gross receipts and franchise taxes are not in the sheets I read, so the FPL totals stop before taxes. Texas sales tax and the PUC assessment are also excluded.
-- Rider SRC, TC-3 and NDC values for AEP Texas, which would close the 0.1977¢ difference.
+- AEP Texas riders: closed 2026-12-28, see Calculation 9. NDC, 0.0186¢, is billed only in June.
 - California's actual hourly export rates, the current ACC vintage, and the glide path amounts.
 - Turkish tariff numbers by group, and the SKTT margin formula. EPDK's fatura module exists at a scripted URL I did not attempt.
 
@@ -1167,7 +1171,7 @@ $$Cost_{gal} = s_{CB}P_{D3} + (s_{AB}-s_{CB})P_{D4} + (s_{RF}-s_{AB})P_{D6}$$
 $GV_i$, $DV_i$ are the party's non-renewable gasoline and diesel gallons, $D_{k,i-1}$ deficit carryover, $RFV$ the required volume in gallon-RINs, $SRERV$ the small refinery exemption reallocation volume, $G$, $D$ projected gasoline and diesel, $RG$, $RD$ renewable content, $GE$, $DE$ exempt volumes, $s$ the percentage standards as fractions, $P$ RIN prices. I price other advanced at the D4 price, a simplification.
 
 **3. Source.**
-- LCFS **[P]**: credit and deficit equation, benchmarks, Table 4 energy densities and Table 7-1 values, from CARB's final regulation order, a redline. Gasoline benchmark 75.16 and diesel 80.17 for 2026; 73.72 and 78.63 for 2027; 9.91 and 10.57 from 2045. CARBOB 100.60, ULSD 105.76, California grid 81.00, read from strikeout text where old and new digits run together. CARBOB 119.53 MJ/gal, diesel 134.47 MJ/gal, electricity 3.60 MJ/kWh. From 2027-05-15 an Automatic Acceleration Mechanism can pull benchmarks forward a year if the credit bank exceeds 3 times average quarterly deficits, among other tests — [CARB order](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf). Cornell's copy of 95484 still shows the older 84.52 for 2026, so that copy lags. EER 3.4 for light-duty EVs **[P]** — [17 CCR 95486.1](https://www.law.cornell.edu/regulations/california/17-CCR-95486.1)
+- LCFS **[P]**: credit and deficit equation, benchmarks, Table 4 energy densities and Table 7-1 values, from CARB's final regulation order, a redline. Gasoline benchmark 75.16 and diesel 80.17 for 2026; 73.72 and 78.63 for 2027; 9.91 and 10.57 from 2045. CARBOB 100.60, ULSD 105.76, California grid 65.07 for 2026 ([CARB, 2026-03-17](https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/fuelpathways/comments/2026_elec_update.pdf)). Corrected 2026-12-28: this note first used 81.00, the regulation's default, which is updated every year (70.05 for 2025). The other digits were read from strikeout text and then checked in [CARB's clean text](https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf). CARBOB 119.53 MJ/gal, diesel 134.47 MJ/gal, electricity 3.60 MJ/kWh. From 2027-05-15 an Automatic Acceleration Mechanism can pull benchmarks forward a year if the credit bank exceeds 3 times average quarterly deficits, among other tests — [CARB order](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2024/lcfs2024/fro_atta-1.pdf). Cornell's copy of 95484 still shows the older 84.52 for 2026, so that copy lags. EER 3.4 for light-duty EVs **[P]** — [17 CCR 95486.1](https://www.law.cornell.edu/regulations/california/17-CCR-95486.1)
 - LCFS price: September 2026 average $81 per credit, range $55 to $88 **[P]** — [CARB monthly report](https://ww2.arb.ca.gov/sites/default/files/2026-10/September%202026%20-%20Monthly%20LCFS%20Credit%20Transfer%20Activity.pdf)
 - RFS **[P]**: percentages 0.79 cellulosic, 5.24 biomass-based diesel, 6.42 advanced, 15.50 total for 2026; 0.84, 5.37, 6.61, 15.78 for 2027 — [40 CFR 80.1405](https://www.law.cornell.edu/cfr/text/40/80.1405). RVO formula — [40 CFR 80.1407](https://www.law.cornell.edu/cfr/text/40/80.1407). 2026 volumes 1.36, 8.86, 10.82, 25.82 billion RINs, excluding reallocation, and the percentage equations read from the page image — [91 FR 16390, 16488, 2026-04-01](https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf). This rule removes eRINs.
 - RIN prices: about $2.36 D4 and $2.25 D6 at end-August 2026 **[S, repo note]**. EPA's own weekly series exists, but is chart-only in the page I fetched — [EPA](https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information)
@@ -1180,7 +1184,7 @@ LCFS, 2026 benchmark, $81:
 1. CARBOB: (100.60 − 75.16) × 119.53 × 10⁻⁶ = 0.003041 MT/gal, so **24.6¢/gal**.
 2. ULSD: (105.76 − 80.17) × 134.47 × 10⁻⁶ = 0.003441 MT/gal, so **27.9¢/gal**.
 3. Check: at the 2027 benchmark ULSD is 0.003648 MT/gal, and a reported 31.10¢/gal assessment on 2026-08-31 **[S, repo note]** implies $85.25 per credit, inside September's range.
-4. EV on California grid, 1,000 kWh: (75.16 − 81.00/3.4) × (3,600 × 3.4) × 10⁻⁶ = 0.6284 MT, so **$50.90/MWh, or 5.09¢/kWh**. At zero-CI power: 0.9200 MT, **$74.52/MWh**.
+4. EV on California grid, 1,000 kWh: (75.16 − 65.07/3.4) × (3,600 × 3.4) × 10⁻⁶ = 0.6857 MT, so **$55.54/MWh, or 5.55¢/kWh**. At zero-CI power: 0.9200 MT, **$74.52/MWh**.
 
 RINs, 2026, per obligated gallon:
 1. Conventional share = 15.50 − 6.42 = 9.08%. Other advanced = 6.42 − 0.79 − 5.24 = 0.39%.
@@ -1220,7 +1224,7 @@ cb=(100.60-75.16)*119.53*C; ul=(105.76-80.17)*134.47*C
 print(f"LCFS CARBOB deficit {cb*1000:.3f} kg... {cb:.6f} t/gal -> ${cb*px:.3f}/gal; ULSD {ul:.6f} t/gal -> ${ul*px:.3f}/gal")
 ul27=(105.76-78.63)*134.47*C; print(f"ULSD 2027 {ul27:.6f} t/gal; at $81 {ul27*81*100:.1f} c; implied px for 31.10c = ${.3110/ul27:.2f}")
 kwh=1000; E=kwh*3.60; eer=3.4
-for ci,nm in ((81.00,'grid'),(0,'zero-CI')):
+for ci,nm in ((65.07,'grid'),(0,'zero-CI')):  # grid CI for 2026, corrected 2026-12-28
     cr=(75.16-ci/eer)*(E*eer)*C
     print(f"EV {nm}: {cr:.4f} t per MWh -> ${cr*px:.2f}/MWh = {cr*px/10:.2f} c/kWh")
 # RINs 2026
@@ -1255,7 +1259,7 @@ CA gas CC 0.3704 t/MWh $12.03/MWh; unspecified import 0.428*1.02=0.43656 t/MWh $
 CA gasoline 8.49 kg/gal -> 27.6 c/gal; diesel 10.19 -> 33.1 c/gal
 LCFS CARBOB deficit 3.041 kg... 0.003041 t/gal -> $0.246/gal; ULSD 0.003441 t/gal -> $0.279/gal
 ULSD 2027 0.003648 t/gal; at $81 29.6 c; implied px for 31.10c = $85.25
-EV grid: 0.6284 t per MWh -> $50.90/MWh = 5.09 c/kWh
+EV grid: 0.6857 t per MWh -> $55.54/MWh = 5.55 c/kWh
 EV zero-CI: 0.9200 t per MWh -> $74.52/MWh = 7.45 c/kWh
 RIN shares other-adv 0.0039 conv 0.0908; bbd+oa cost 13.29 c/gal; conv 20.43 c/gal; total before D3 33.72
 1 bn gal RVO 155,000,000 RINs; cost ex D3 $337M; D3 per $1 = 0.79 c/gal
@@ -1275,7 +1279,7 @@ Implied denominator 172.2 bn gal; total need 26.68 bn; implied SRERV_RF 0.86 bn;
 - CAISO's tariff and BPM treatment of the GHG bid adder and default energy bids. The CAISO sibling note also lacks it.
 - Actual marginal unit shares for RGGI states, so full pass-through is unverified.
 - A D3 RIN price from a primary source, and EPA's weekly data as numbers.
-- The June 2026 to May 2027 LCFS maximum price, and whether the fetched CARB order matches the final OAL-approved text in every digit. The order is a redline, so the CARBOB and ULSD values should be checked against a clean copy before quoting.
+- Closed 2026-12-28: the LCFS maximum price is $275.39 from 2026-06-01 ([CARB](https://ww2.arb.ca.gov/resources/documents/lcfs-credit-clearance-market)), and the CARBOB and ULSD values match [CARB's clean text](https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf).
 - Other state RPS prices and ACPs. Pennsylvania is the only state I computed.
 - Washington's cap-and-invest, New York, and Oregon's clean fuels: not read here.
 
@@ -1378,6 +1382,7 @@ $AE$ is the active energy charge, $DB$ the distribution charge, both in TL/kWh, 
 | 2026-09-09 | RGGI record $37.65 | [P] RGGI |
 | 2026-09-25 | PJM owners and states report no agreement on Order 1920 cost allocation | [P] PJM motion |
 | 2026-09-29 | AEP Texas TCRF update | [P] Tariff |
+| 2026-12-17 | T&D World reports that the PUCT adopted 12CP, Project 58000; no official text on ercot.com on 2026-12-28, PUCT order not read | [S] T&D World |
 | 2026-12-31 | Texas SB 6 rule deadline, Treasury table deadline | [S] |
 | 2027-01-01 | RGGI Third Program Review starts | [P] RGGI |
 | 2027-12-31 | Placed-in-service limit for later-start wind and solar | [P] Act |

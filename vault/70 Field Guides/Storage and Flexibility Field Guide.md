@@ -6,7 +6,7 @@ pillars: [storage-flexibility]
 tags: [pillar/storage-flexibility]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -127,7 +127,7 @@ $$
 
 ### PJM regulation, line by line
 
-Since 2025-10-01 PJM has run one regulation signal and one price, jointly optimized with [[Synchronized Reserve|synchronized reserve]] and energy. Demand is 550 MW in non-ramp hours, 650 MW in shoulder hours and 750 MW in ramp hours ([PJM IMM Q2 2026 §10, pp.665, 719-720](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)). Offers have a capability and a performance part, and PJM adds each unit's [[Lost Opportunity Cost|lost opportunity cost]] (LOC). The price comes from the highest total, and the settlement split comes from the highest performance offer among cleared units:
+From 2025-10-01 to 2026-11-30 PJM ran one regulation signal and one price, jointly optimized with [[Synchronized Reserve|synchronized reserve]] and energy. Since 2026-12-01 RegUp and RegDn are separate products, each with its own price ([M11 Rev. 138, §3, effective 2026-12-01](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)). The formulas and H1 2026 figures below describe the single-price design (corrected 2026-12-28). Demand was 550 MW in non-ramp hours, 650 MW in shoulder hours and 750 MW in ramp hours ([PJM IMM Q2 2026 §10, pp.665, 719-720](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)). Offers have a capability and a performance part, and PJM adds each unit's [[Lost Opportunity Cost|lost opportunity cost]] (LOC). The price comes from the highest total, and the settlement split comes from the highest performance offer among cleared units:
 
 $$
 \mathrm{RMCP}_t = \max_{i}\left(o^{\mathrm{cap}}_{i,t} + o^{\mathrm{perf}}_{i,t} + \mathrm{LOC}_{i,t}\right),\quad \mathrm{[[Regulation Market Performance Clearing Price|RMPCP]]}_t = \max_{i}\, o^{\mathrm{perf}}_{i,t},\quad \mathrm{[[Regulation Market Capability Clearing Price|RMCCP]]}_t = \mathrm{RMCP}_t - \mathrm{RMPCP}_t
@@ -157,7 +157,7 @@ The sizing check is just as sobering:
 
 Batteries delivered an average of 172 effective MW over 4,344 hours ([§10, p.731](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)), and 59.3% of regulation MW was self-scheduled ([§10, p.733](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)). This product cannot absorb the gigawatts states want built.
 
-Phase 2 goes live on 2026-12-01. [[Federal Energy Regulatory Commission|FERC]] approved that date after a slip from October 1. It splits the market into RegUp and RegDn, each with its own requirement, offer, performance score, price and settlement; requirements may be asymmetric, offer MW move to 30-minute granularity, and only one product deploys at a time ([PJM MSS deck](https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/mss/2026/20260810/20260810-regulation-phase-2-settlement-impacts.pdf); [PJM Tech Change Forum, Aug. 2026](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20260824-web/item-08---tech-change-forum-report.pdf)).
+Phase 2 went live on 2026-12-01. [[Federal Energy Regulatory Commission|FERC]] approved that date after a slip from October 1. It splits the market into RegUp and RegDn, each with its own requirement, offer, performance score, price and settlement; requirements may be asymmetric, offer MW move to 30-minute granularity, and only one product deploys at a time ([PJM MSS deck](https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/mss/2026/20260810/20260810-regulation-phase-2-settlement-impacts.pdf); [PJM Tech Change Forum, Aug. 2026](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20260824-web/item-08---tech-change-forum-report.pdf)).
 
 ### Capacity is price times accreditation
 

@@ -350,7 +350,7 @@ See the next question for the card and the comparison with UEVM.
 ### Gaps
 - EIA API v2 itself: I could not test any data route without a key, so all route behaviour is documentation or client code.
 - EIA API Terms of Service and FERC, CFTC, EPA CAMPD reuse terms: not read. Redistribution by a commercial product needs checking, especially ICE-sourced and LSEG-sourced series.
-- The Imputed and Adjusted algorithms in EIA-930. The Grid Monitor "about" page renders by JavaScript and gave only navigation text, and no document I read defines them.
+- EIA's own definition of the "(Adjusted)" columns. The imputation itself is documented (corrected 2026-12-28) **[P]** — [About the EIA-930 data, "Imputation"](https://www.eia.gov/electricity/930-content/about.html). Hourly BA values are published as reported. Demand that is missing, negative, zero or at least 1.5 times the BA's past maximum takes the forecast, then the previous hour, then the same hour of the day before; net generation follows the last two steps, and anomalous total interchange becomes 0. In the six-month file the adjusted value equals the imputed one where there is one and the reported one elsewhere **[L]**.
 - Why `www.eia.gov` returned 403 at 18:15 to 18:16 UTC and 200 by about 18:40, and whether a browser would be served by FERC, CME or Williams. I did not test any of that.
 - FERC's EQR native download format, as its hosts were unreachable. PUDL's parquet is what I saw.
 - 2026 flat files on the EIA Portal. Two 2025-era files were last modified 2025-06-24, and whether later files exist is unconfirmed.

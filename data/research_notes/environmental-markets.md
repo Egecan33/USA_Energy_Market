@@ -22,7 +22,7 @@ Three designs sit under this scope. Cap-and-invest programs (RGGI, California, W
 - The program sets a declining limit on large sources, covers about 80% of state emissions and about 400 facilities, and has been linked with Québec since Jan 1, 2014 — [CARB fact sheet, Apr 2026](https://ww2.arb.ca.gov/sites/default/files/2026-04/nc-CAI_FS_2026.pdf); [CARB, Program Linkage](https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/program-linkage)
 - Each quarterly joint auction has a Current Auction and an Advance Auction of a vintage three years out. Bids come in USD or CAD, and consigning sellers are paid the settlement price in USD — [CARB Aug 2026 results](https://ww2.arb.ca.gov/sites/default/files/2026-08/nc-aug_2026_summary_results_report.pdf)
 - Utilities consign freely allocated allowances to auction and receive the proceeds, which is why nearly half of auction supply is utility paper: in Aug 2026, 21.6M of 49.0M current allowances were California entity consignment — [CARB Aug 2026 proceeds report](https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-aug_2026_ca_proceeds_report.pdf)
-- Cost containment layers, per CARB: multi-year compliance periods, banking under holding limits, offsets capped at 4%, rising to 6% starting with 2026 emissions, a two-tier Reserve, and a price ceiling. A Reserve sale is offered when a settlement is at least 60% of the lowest tier price — [CARB, Cost Containment](https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/cost-containment-information)
+- Cost containment layers, per CARB: multi-year compliance periods, banking under holding limits, offsets capped at 4%, rising to 6% starting with 2026 emissions, a two-tier Reserve, and a price ceiling. A Reserve sale is offered when a settlement is at least 80% of the lowest tier price — [CARB, Cost Containment](https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/cost-containment-information), read 2026-12-28. It was 60% until the amended rule took effect on Sept 1, 2026
 - Allowances unsold at auction return only after two consecutive Current Auctions settle above the reserve price — [CARB Nov 2026 auction notice](https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-nov_2026_notice.pdf)
 
 #### Cap-and-invest: Washington
@@ -35,7 +35,7 @@ Three designs sit under this scope. Cap-and-invest programs (RGGI, California, W
 #### RECs, RPS and voluntary procurement
 - A REC is a market instrument representing the property rights to the environmental, social and other non-power attributes of renewable generation, issued per MWh delivered to the grid. It carries data such as fuel type, location, plant vintage and generation vintage — [EPA, RECs](https://www.epa.gov/green-power-markets/renewable-energy-certificates-recs)
 - Because grid electrons are unlabeled, RECs are the instrument consumers must use to substantiate renewable claims on a shared grid — [EPA, RECs](https://www.epa.gov/green-power-markets/renewable-energy-certificates-recs)
-- State standards create compliance demand for RECs. 29 states and DC require utilities to deliver renewable or alternative energy, and many use carve-outs such as solar — [C2ES, undated page](https://www.c2es.org/content/renewable-portfolio-standards/)
+- State standards create compliance demand for RECs. 27 states and DC had a mandatory RPS in April 2026 — [Berkeley Lab, 2026 Data Update, PDF p. 7](https://emp.lbl.gov/sites/default/files/2026-06/State%20Electricity%20Resource%20Standards-2026%20Data%20Update.pdf). EIA counts 28 and DC on a map of December 2025 — [EIA](https://www.eia.gov/energyexplained/renewable-sources/portfolio-standards.php). Many use carve-outs such as solar — [C2ES, undated page](https://www.c2es.org/content/renewable-portfolio-standards/). Corrected 2026-12-28: this note first gave C2ES's undated count of 29
 - SREC prices are set by supply and demand and are typically capped by the solar alternative compliance payment that suppliers pay for each SREC they are short — [Xpansiv Managed Solutions (formerly SRECTrade)](https://ms.xpansiv.com/markets/rps/srec/)
 - Voluntary power is tracked separately from RPS energy. In 2024 about 9.2M customers procured about 315M MWh — [NLR, Voluntary Power Procurement](https://www.nlr.gov/analysis/voluntary-power-procurement)
 
@@ -61,7 +61,7 @@ Three designs sit under this scope. Cap-and-invest programs (RGGI, California, W
 - CARB sets an annual carbon intensity benchmark in gCO2e/MJ that declines over time. Fuels below it earn credits, fuels above it incur deficits, and obligated parties must cover deficits at the end of each compliance period — [Sylvera, May 1 2026](https://www.sylvera.com/blog/lcfs-credit-price)
 - The formula is (CI benchmark − pathway CI) × energy in MJ ÷ 1,000,000 = credits in metric tons — [Sylvera](https://www.sylvera.com/blog/lcfs-credit-price)
 - Pathways are certified by CARB using CA-GREET, and credit generators include renewable diesel, biodiesel, ethanol, renewable natural gas, hydrogen and EV charging — [Sylvera](https://www.sylvera.com/blog/lcfs-credit-price)
-- CARB's maximum credit price, $268.90 for June 2025 to May 2026, caps what obligated parties pay in the mechanism it governs — [Sylvera](https://www.sylvera.com/blog/lcfs-credit-price)
+- CARB's maximum credit price is $275.39 from 2026-06-01 and applies to every transfer. It was $268.90 for June 2025 to May 2026 — [CARB](https://ww2.arb.ca.gov/resources/documents/lcfs-credit-clearance-market), read 2026-12-28
 
 #### EPA authority
 - Vehicles and power plants rest on different sections. CAA section 202(a)(1) carried the 2009 endangerment finding. Section 111 carries the power plant rules, and its standards turn on the "best system of emission reduction" — [EPA supplemental proposal, Sep 17 2026](https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19072.pdf); [EPA final partial repeal, Sep 17 2026](https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf)
@@ -71,30 +71,30 @@ Three designs sit under this scope. Cap-and-invest programs (RGGI, California, W
 - ICVCM's Core Carbon Principles use a two-tick process: a CCP label requires a CCP-Approved methodology under a CCP-Eligible program — [ICVCM, Assessment Status](https://icvcm.org/assessment-status/)
 
 ### Inferences
-**Worked example 1: what RGGI adds to a power bid (calc).** Inputs are EPA's factors of 53.06 kg CO2/MMBtu for gas and 95.52 kg/MMBtu for electric-sector coal — [EPA Emission Factors Hub 2025](https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf) — and the $37.65 per short ton clearing price of Sept 9, 2026. Heat rates are my assumptions.
-- Gas combined cycle at 7.0 MMBtu/MWh: 371 kg, or 0.409 short tons per MWh, times $37.65 = about $15.40/MWh.
-- Coal at 10.0 MMBtu/MWh: 955 kg, or 1.053 short tons per MWh, times $37.65 = about $39.60/MWh.
-- At the Dec 2024 price of $20.05 the same gas unit carried about $8.20/MWh, so the adder has nearly doubled in under two years.
+**Worked example 1: what RGGI adds to a power bid (calc).** Inputs are EPA's factors of 53.06 kg CO2/MMBtu for gas and 95.52 kg/MMBtu for electric-sector coal — [EPA Emission Factors Hub 2025](https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf) — and the $38.52 per short ton clearing price of Dec 2, 2026 (Auction 74). Updated 2026-12-28 from $37.65. Heat rates are my assumptions.
+- Gas combined cycle at 7.0 MMBtu/MWh: 371 kg, or 0.409 short tons per MWh, times $38.52 = about $15.77/MWh.
+- Coal at 10.0 MMBtu/MWh: 955 kg, or 1.053 short tons per MWh, times $38.52 = about $40.56/MWh.
+- At the Dec 2024 price of $20.05 the same gas unit carried about $8.20/MWh, so the adder has nearly doubled in two years.
 
 **Worked example 2: why RGGI's price jumped 40% when the reserve ran out (calc).** In March 2026 the market absorbed 18.2M allowances plus 7.85M CCR allowances at $24.99. In June, with the CCR exhausted, 18.3M allowances cleared at $35.00. The reserve acted as a soft cap at the volume margin. Once it ran out, the supply curve had no extra volume above the trigger until Virginia's 1.148M arrived in September.
 
 **Worked example 3: cap-and-invest cost at the pump (calc).** EPA's factors are 8.78 kg CO2/gal for gasoline and 10.21 kg/gal for diesel — [EPA Emission Factors Hub 2025](https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf). Gross cost if fully passed through, before any allocation or policy offset:
-- California at $32.48: 28.5¢/gal gasoline, 33.2¢/gal diesel.
-- Washington at $39.50: 34.7¢/gal gasoline. At June's $64.56 it was 56.7¢/gal, so the September repricing is worth about 22¢/gal.
+- California at $32.88 (Nov 18, 2026): 28.9¢/gal gasoline, 33.6¢/gal diesel.
+- Washington at $34.87 (Dec 2, 2026): 30.6¢/gal gasoline, 35.6¢/gal diesel. At June's $64.56 gasoline was 56.7¢/gal and at September's $39.50 it was 34.7¢/gal, so the September repricing is worth about 22¢/gal.
 
 **Worked example 4: a refiner's 2026 RIN bill (calc).** Take 1,000,000 gallons of gasoline and diesel at the 2026 standards.
 - Total RVO: 155,000 RINs. Cellulosic: 7,900. BBD: 52,400. Other advanced: 64,200 − 7,900 − 52,400 = 3,900. Conventional: 155,000 − 64,200 = 90,800.
 - At end-August prices of about $2.36 for D4 ([Fastmarkets](https://www.fastmarkets.com/insights/us-fats-oils-markets-gain-rfs-clarity-after-weeks-of-refinery-waiver-uncertainty/)) and $2.25 for D6 ([Argus](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2871795-epa-grants-18-full-refinery-biofuel-exemptions)), the D4-priced 56,300 RINs cost $132,900 and the D6-priced 90,800 cost $204,300, for $337,200 before D3.
 - That is about 34¢ on every obligated gallon, plus D3. A D3 price was not confirmed. The bill is the same in substance whether the refiner buys RINs or blends and keeps them, because a blended RIN has a market value.
 
-**Worked example 5: what a gallon of renewable diesel earns (calc).** Q1 2026 renewable diesel generated 1.9M LCFS credits on 455M gallons ([OPIS, Jul 31 2026](https://www.opis.com/resources/energy-market-news-from-opis/california-lcfs-cumulative-credit-bank-reduced-by-8-46-in-q1-2026/)), or 4.18 credits per 1,000 gallons. At September's $81 that is about 34¢/gal. At 1.6 RINs per gallon and a D4 of $2.36, the RIN value is about $3.78/gal. The RFS is worth about eleven times the LCFS on that gallon at these prices, which is why RIN policy moves feedstock markets more than California rules do. 45Z value is excluded because the final rule is pending.
+**Worked example 5: what a gallon of renewable diesel earns (calc).** Q1 2026 renewable diesel generated 1.9M LCFS credits on 455M gallons ([OPIS, Jul 31 2026](https://www.opis.com/resources/energy-market-news-from-opis/california-lcfs-cumulative-credit-bank-reduced-by-8-46-in-q1-2026/)), or 4.18 credits per 1,000 gallons. At September's $81 that is about 34¢/gal. At 1.7 RINs per gallon, the 2026 value for renewable diesel — [40 CFR 80.1415(b)](https://www.law.cornell.edu/cfr/text/40/80.1415) — and a D4 of $2.36, the RIN value is about $4.01/gal. From 2027 the default is 1.5 — [91 FR 16388, pp. 16448-16449](https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf). Corrected 2026-12-28 from 1.6 and $3.78. The RFS is worth about twelve times the LCFS on that gallon at these prices, which is why RIN policy moves feedstock markets more than California rules do. 45Z value is excluded because the final rule is pending.
 
 **Worked example 6: annual versus hourly claims (illustrative, my assumptions).** A data center uses 8,760 MWh a year, flat. It buys 8,760 MWh of solar RECs from another region. Under 2015 rules it can report 100% renewable, market-based. If that solar produced in about a third of hours, an hourly-matched, same-grid test would cover perhaps a third of load and the reported share would fall accordingly. A company with 70% hourly coverage would report 70% — [OneStopESG, Aug 19 2026](https://onestopesg.com/esg-resources/article/ghg-protocol-scope-2-revision).
 
-**Unit trap.** RGGI's $37.65 per short ton equals about $41.50 per metric ton (calc). On a like basis in September 2026, RGGI was above Washington ($39.50) and California ($32.48). RGGI, long the cheap market, is now the most expensive US carbon price on auction results.
+**Unit trap.** RGGI's $38.52 per short ton equals about $42.46 per metric ton (calc). On a like basis at the last auctions of 2026, RGGI was above Washington ($34.87) and California ($32.88). RGGI, long the cheap market, is now the most expensive US carbon price on auction results.
 
 ### Gaps
-- I could not confirm the 2026 LCFS CI benchmark values, the price cap for June 2026 to May 2027, or how the auto-acceleration mechanism in the 2025 amendments works. Sylvera's example uses an illustrative benchmark of 90.
+- Closed 2026-12-28. The 2026 LCFS benchmarks are 75.16 for gasoline and 80.17 for diesel, and section 95484(b) sets out the acceleration mechanism — [CARB regulation](https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf). The price cap from 2026-06-01 is $275.39 — [CARB](https://ww2.arb.ca.gov/resources/documents/lcfs-credit-clearance-market).
 - I found no current D3 RIN price and no EPA download of weekly RIN prices. EPA's page renders a dashboard I could not read as data.
 - REC tracking system rules (PJM GATS, NEPOOL GIS, ERCOT, WREGIS, M-RETS) were not read for this note.
 
@@ -147,13 +147,14 @@ Compliance buyers pay states, and states mostly recycle the money, so the fights
 ## What changed between 2024 and November 2026? Report the latest figures, rulings, auction results, prices and policy status with exact dates.
 
 ### Takeaway
-Federal climate regulation collapsed and state markets repriced. EPA rescinded the endangerment finding on Feb 18, 2026 and repealed most of the 2024 power plant standards on Sept 17, 2026, with a full repeal proposed. RGGI hit record highs and passed $1B an auction. California was extended to 2045 and rebounded off its floor. Washington fell 44% from its peak on linkage. RINs reached records on a record RFS. Hourly matching became one of two proposed methods instead of the rule.
+Federal climate regulation collapsed and state markets repriced. EPA rescinded the endangerment finding on Feb 18, 2026 and repealed most of the 2024 power plant standards on Sept 17, 2026, with a full repeal proposed. RGGI hit record highs and passed $1B an auction. California was extended to 2045 and rebounded off its floor. Washington fell 44% from its peak by September on linkage, and 51% by December. RINs reached records on a record RFS. Hourly matching became one of two proposed methods instead of the rule.
 
 ### Cited Findings
 
 #### Current status (Nov 1, 2026): RGGI
 | Auction | Date | Offered | CCR sold | Clearing | Proceeds |
 |---|---|---|---|---|---|
+| 74 | 2026-12-02 | 26,132,163 | 0 | $38.52 | $1,006.6M |
 | 73 | 2026-09-09 | 27,389,847 | 1,148,000 | $37.65 | $1,074.4M |
 | 72 | 2026-06-03 | 18,349,699 | 0 | $35.00 | $642.2M |
 | 71 | 2026-03-11 | 18,234,876 | 7,853,278 | $24.99 | $651.9M |
@@ -168,8 +169,8 @@ Federal climate regulation collapsed and state markets repriced. EPA rescinded t
 
 Source: [RGGI, Allowance Prices and Volumes](https://www.rggi.org/auctions/auction-results/prices-volumes)
 
-- Auction 73 was a record price and the first auction over $1B — [EDF, Sep 16 2026](https://blogs.edf.org/climate411/2026/09/16/regional-greenhouse-gas-initiatives-september-auction-raises-over-1-billion-for-investments-in-clean-affordable-energy.md). Bids were 2.6 times the initial offering from 65 bidders, ranging from $2.69 to $190. Virginia supplied 5,740,000 allowances plus all 1,148,000 CCR allowances — [RGGI release, Sep 11 2026](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/73/PR091126_Auction73.pdf)
-- Certain states added about 3.5M set-aside allowances to Auction 73 and expect about 2.2M at Auction 74, which has no CCR — [RGGI release](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/73/PR091126_Auction73.pdf). Auction 74 is projected at 26,132,163 allowances — [RGGI, Upcoming Auctions](https://www.rggi.org/auctions/upcoming-auctions)
+- Auction 73 was a record price at the time and the first auction over $1B — [EDF, Sep 16 2026](https://blogs.edf.org/climate411/2026/09/16/regional-greenhouse-gas-initiatives-september-auction-raises-over-1-billion-for-investments-in-clean-affordable-energy.md). Bids were 2.6 times the initial offering from 65 bidders, ranging from $2.69 to $190. Virginia supplied 5,740,000 allowances plus all 1,148,000 CCR allowances — [RGGI release, Sep 11 2026](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/73/PR091126_Auction73.pdf)
+- Certain states added about 3.5M set-aside allowances to Auction 73 and expect about 2.2M at Auction 74, which has no CCR — [RGGI release](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/73/PR091126_Auction73.pdf). Update 2026-12-28: Auction 74 sold all 26,132,163 allowances at $38.52, a new record, with bids at 2.7 times the supply from 63 bidders — [RGGI release, Dec 4 2026](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/74/PR120426_Auction74.pdf)
 - Q2 2026 secondary prices ranged from $28 to $52. They started near $28, passed $36 in the third week of April, reached $48 in the last week of April, peaked at $52 in the first week of May and fell to $38 by week's end. They sat near $44 before the June auction that cleared at $35, then ended the quarter near $43 — [Potomac Economics, Q2 2026](https://www.rggi.org/sites/default/files/Uploads/Market-Monitor/Quarterly-Reports/MM_Secondary_Market_Report_2026_Q2.pdf)
 - Q2 2026 futures volume was 212M allowances, up 66% year on year. Open interest rose from 104M to 150M. Physical transfers were 21M — [Potomac Economics, Q2 2026](https://www.rggi.org/sites/default/files/Uploads/Market-Monitor/Quarterly-Reports/MM_Secondary_Market_Report_2026_Q2.pdf)
 - The surplus was 55M at end-Q2 2026 (61% of the 2026 cap), projected at 45M by the compliance deadline — [Potomac Economics, supply and demand](https://www.rggi.org/sites/default/files/Uploads/Market-Monitor/Quarterly-Reports/MM_Supply_Demand_Report_2026_Q2.pdf)
@@ -180,6 +181,7 @@ Source: [RGGI, Allowance Prices and Volumes](https://www.rggi.org/auctions/aucti
 #### Current status: California-Québec
 | Auction | Date (year-month) | Current offered | Current sold | Current price | Advance price |
 |---|---|---|---|---|---|
+| #49 | 2026-11 | 49,359,205 | 49,359,205 | $32.88 | $33.32 |
 | #48 | 2026-08 | 49,016,180 | 49,016,180 | $32.48 | $32.75 |
 | #47 | 2026-05 | 49,647,415 | 49,647,415 | $28.81 | $28.76 |
 | #46 | 2026-02 | 54,975,757 | 54,975,757 | $27.94 | $27.94 |
@@ -201,12 +203,13 @@ Source: [CARB, summary of auction results, Aug 2026](https://ww2.arb.ca.gov/site
 - OAL approved the package on Aug 31, 2026, effective Sept 1, 2026 — [CARB rulemaking page](https://ww2.arb.ca.gov/rulemaking/2026/cap-and-invest2026)
 - CARB's April 2026 changes removed post-2030 allowance allocations for a future rulemaking while keeping the caps through 2045 — [CARB fact sheet, Apr 2026](https://ww2.arb.ca.gov/sites/default/files/2026-04/nc-CAI_FS_2026.pdf)
 - CARB issued a Request for Information on the MDI on Oct 26, 2026 — [CARB, MDI](https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/MDI)
-- Auction #49 is Nov 18, 2026, with 49,359,205 current and 6,481,750 advance allowances — [CARB Nov 2026 notice](https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-nov_2026_notice.pdf)
+- Update 2026-12-28: Auction #49 on Nov 18, 2026 sold all 49,359,205 current allowances at $32.88 and all 6,481,750 advance allowances at $33.32. Bids covered 1.46 and 1.82 times the offerings, and the current-auction HHI was 658 — [CARB Nov 2026 results](https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf)
 - Market structure news: Nodal listed cash-settled CCA futures and options on Mar 30, 2026, and compliance entities raised holdings to 462M allowances in Q1 — [Quantum teasers](https://www.qcintel.com/carbon/article/california-quebec-q2-sale-clears-as-expected-ahead-of-carb-hearing-65711.html) [headline only]
 
 #### Current status: Washington
 | Auction | Date | Current price | Future vintage price |
 |---|---|---|---|
+| #16 | 2026-12-02 | $34.87 | $32.08 |
 | #15 | 2026-09-02 | $39.50 | none offered |
 | #14 | 2026-06-03 | $64.56 | $30.00 |
 | #13 | 2026-03-04 | $65.26 | not confirmed |
@@ -220,7 +223,7 @@ Sources: [Ecology 2025 annual review](https://apps.ecology.wa.gov/publications/d
 - Auction #15: 6,284,205 sold, 1.88 times covered, compliance entities 79.19%, HHI 657, floor $27.92 — [Ecology Auction #15 summary](https://apps.ecology.wa.gov/publications/documents/2614063.pdf)
 - First ECR auction, Sept 16, 2026: all 731,000 vintage-2023 allowances sold at $39.50, 2.11 times covered, open only to covered and opt-in entities — [Ecology ECR #1 summary](https://apps.ecology.wa.gov/publications/documents/2614070.pdf)
 - APCR Auction #8, Sept 30, 2026: 172,348 allowances offered at Tier 1 of $65.26, and none sold — [Ecology APCR #8 summary](https://apps.ecology.wa.gov/publications/documents/2614073.pdf)
-- Auction #16 on Dec 2, 2026 offers 11,383,513 current and 2,141,414 advance allowances. Ecology says the increase comes from HB 1975, which has it offer all cap-adjusted allowances for 2023-2026 and 2029 — [Ecology Notice #16](https://apps.ecology.wa.gov/publications/documents/2614093.pdf)
+- Update 2026-12-28: Auction #16 on Dec 2, 2026 sold all 11,383,513 current allowances at $34.87 and all 2,141,414 advance allowances at $32.08, 1.74 and 1.83 times covered, HHI 779 for the current auction — [Ecology Auction #16 summary](https://apps.ecology.wa.gov/publications/documents/2614094.pdf). Ecology says the increase comes from HB 1975, which has it offer all cap-adjusted allowances for 2023-2026 and 2029 — [Ecology Notice #16](https://apps.ecology.wa.gov/publications/documents/2614093.pdf)
 - 2026 tier prices are $65.26 and $83.84 (Tier 2 to be adjusted under HB 1975), and the price ceiling unit fell from $94.85 to $80 — [Ecology 2026 tier notice](https://apps.ecology.wa.gov/publications/documents/2514103.pdf)
 
 #### Current status: linkage
@@ -354,14 +357,16 @@ Source: my tally (calc) of the PROJECTS tab of [Berkeley VROD v2026-08](https://
 - **2026-09-14**: CPS partial repeal signed — [EPA](https://www.epa.gov/stationary-sources-air-pollution/greenhouse-gas-standards-and-guidelines-fossil-fuel-fired-power)
 - **2026-10-13 to 16**: SRE reallocation proposal announced and published — [Hydrocarbon Processing](https://hydrocarbonprocessing.com/news/2026/10/us-epa-proposes-full-reallocation-of-refinery-biofuel-exemptions/); [J. J. Keller](https://jjkellercompliancenetwork.com/news/epa-proposes-reallocating-excess-2025-sres-to-2026-2027)
 - **2026-10-16**: GHGP publishes its Scope 2 status update — [GHGP](https://ghgprotocol.org/blog/scope-2-market-based-method-update-2025-2026-public-consultation-current-status)
+- **2026-11-18**: California settles at $32.88 — [CARB](https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf)
+- **2026-12-02**: RGGI clears a record $38.52, and Washington settles at $34.87 — [RGGI](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/74/PR120426_Auction74.pdf); [Ecology](https://apps.ecology.wa.gov/publications/documents/2614094.pdf)
 
 ### Inferences
 - **RGGI's squeeze is a vintage and timing story more than a long-run scarcity story.** The 45M projected surplus is mostly held by investors, the 2026 CCR is gone, and 2027 vintage futures trade at a discount because they cannot be used for the March 1, 2027 deadline ([Potomac](https://www.rggi.org/sites/default/files/Uploads/Market-Monitor/Quarterly-Reports/MM_Secondary_Market_Report_2026_Q2.pdf)).
-- **2027 looks well supplied at today's prices.** Tier 2 triggers at $29.25, below the June and September 2026 clearing prices. If bids hold, both tiers (30.36M allowances, about 34% of the 2027 cap) could release early in 2027 (calc). Expect the first 2027 auction to be the sharpest test of current prices.
+- **2027 looks well supplied at today's prices.** Tier 2 triggers at $29.25, below the June, September and December 2026 clearing prices. If bids hold, both tiers (30.36M allowances, about 34% of the 2027 cap) could release early in 2027 (calc). Expect the first 2027 auction to be the sharpest test of current prices.
 - **The 2027 cap is flatter on paper than in reality.** The 2026 cap of 90.0M includes half a year of Virginia (11.48M). Adding a full-year Virginia at about 22.96M gives about 101.5M, so the 90.2M cap for 2027 is about 11% lower on a like basis (calc).
-- **Washington has priced in about 80% of linkage.** The WA-CA gap fell from $35.75 (June versus May auctions) to $7.02 (September versus August) (calc). The move came before any linkage effective date, so the remaining $7 is a bet on timing and execution risk. Auction #16's near-doubled supply of 11.4M allowances adds pressure.
-- **California's rally looks like relief more than scarcity.** $32.48 is 16% above the floor, coverage of 1.31 times is thin, and the price remains about 17% below the Reserve sale trigger of about $39.19, which is 60% of $65.31 (calc).
-- **RGGI proceeds through three 2026 auctions total about $2.37B**, already 57% above all of 2025's $1.51B (calc).
+- **Washington has priced in about 80% of linkage.** The WA-CA gap fell from $35.75 (June versus May auctions) to $7.02 (September versus August) (calc). The move came before any linkage effective date. Update 2026-12-28: with Washington at $34.87 on Dec 2 and California at $32.88 on Nov 18 the gap is $1.99, so about 94% has closed (calc). The rest is a bet on timing and execution risk.
+- **California's rally looks like relief more than scarcity.** November's $32.88 is 18% above the floor at 1.46 times coverage, and it is about 37% below the Reserve sale trigger of about $52.25, which is 80% of $65.31 (calc). Corrected 2026-12-28; the trigger was 60%, or $39.19, before Sept 1, 2026.
+- **RGGI proceeds through three 2026 auctions total about $2.37B**, already 57% above all of 2025's $1.51B (calc). With Auction 74 the four 2026 auctions total about $3.38B, 124% above 2025.
 - **LCFS tightening is visible in the data.** Q1 deficits exceeded credits by about 3.0M. At that pace the 35.3M bank would last about 12 quarters (calc, naive). The market is pricing in tightening before bank exhaustion, as prices rose from a $57 Q4 2025 average to $81 in September 2026.
 - **VCM demand is flat and quality-rotating.** Ex-ARB retirements were about 167M in 2024 and 158M in 2025, and through August 2026 they were 110M, an annualized pace of about 165M (calc). The 2024 headline of 222M is inflated by ARB-listed retirements. Issuance exceeded retirement in every year shown, so the overhang keeps growing. The ART jump looks like CORSIA-linked demand, which I could not confirm.
 
@@ -370,9 +375,10 @@ Source: my tally (calc) of the PROJECTS tab of [Berkeley VROD v2026-08](https://
 - The outcome of the Oct 20-22 GHGP TWG workshop is unpublished as far as I could find.
 - I found no merits briefing schedule or ruling in APHA v. EPA. The latest docket item seen is dated Aug 11, 2026. I could not confirm whether the abeyance or stay motions were decided, or whether petitions have been filed against the Sept 17 partial repeal.
 - No confirmed status for Set 3 (2028 onward). The statutory date for 2028 volumes appears to have been Oct 31, 2026, by analogy to the dates EPA cites for 2026 and 2027.
-- Not confirmed: Hawaii SB 2999 signature, Senate action on E15, the Legislature's GGRF appropriation fight in 2026, Québec's rule timing, and any DOJ action against RGGI or WCI under the April 2025 order.
+- Hawaii SB 2999 was signed on 2026-07-15 as Act 258 (Governor of Hawaii, read 2026-12-28).
+- Not confirmed: Senate action on E15, the Legislature's GGRF appropriation fight in 2026, Québec's rule timing, and any DOJ action against RGGI or WCI under the April 2025 order.
 - REC prices could not be confirmed for any market. Flett Exchange returned 403 and Xpansiv's public page shows no table. I report none.
-- LBNL's RPS status report was blocked (403), so no 2025-26 figures for RPS share of load, compliance cost or REC price history appear here. C2ES's count of 29 states plus DC is undated.
+- LBNL's 2026 data update opened on 2026-12-28. It puts RPS compliance cost at about 5% of retail bills on average, below 1% in 7 states and above 10% in 4 — [Berkeley Lab, PDF p. 34](https://emp.lbl.gov/sites/default/files/2026-06/State%20Electricity%20Resource%20Standards-2026%20Data%20Update.pdf). RPS share of load and REC price history are still not covered here.
 - Ecosystem Marketplace's 2026 State of the Voluntary Carbon Market was not reachable, so I have no confirmed average credit price or market value for 2025-26.
 - Washington Initiative 2117's November 2024 result was not re-verified in this run, so it is left out of the timeline.
 
@@ -471,7 +477,7 @@ Most errors come from treating a headline as the economic fact. "Sold out", "cap
 - **GHG Protocol is not 45V.** The tax rule's hourly requirement from 2030 is a separate legal regime — [Treasury](https://www.govinfo.gov/content/pkg/FR-2025-01-10/pdf/2024-31513.pdf)
 - **A REC is not an offset.** EPA treats them as distinct instruments, and a REC conveys attributes of a MWh, not a verified ton avoided — [EPA, RECs](https://www.epa.gov/green-power-markets/renewable-energy-certificates-recs)
 - **Voluntary is not RPS.** NLR counts voluntary power separately from state compliance — [NLR](https://www.nlr.gov/analysis/voluntary-power-procurement)
-- **A RIN is not a physical gallon.** RINs are ethanol-equivalent, and BBD gets about 1.6 per gallon — [EPA fact sheet](https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf)
+- **A RIN is not a physical gallon.** RINs are ethanol-equivalent. In 2026 a gallon of biodiesel earns 1.5 and renewable diesel 1.7 — [40 CFR 80.1415(b)](https://www.law.cornell.edu/cfr/text/40/80.1415). EPA's 1.6 is an average for BBD — [EPA fact sheet](https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf)
 - **15.5% is not the ethanol blend rate.** It is the total nested obligation across all categories — [Set 2 final rule](https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf)
 - **The conventional gap is not zero.** With about 14.4B gallons of ethanol against a 15B implied mandate, other D-codes must fill the gap, the "D6 pull" on D4 — [Crux, Mar 2026](https://www.crux.com/blog/clean-fuels-final-renewable-fuel-standard-volumes); [OPIS, May 12 2026](https://www.opis.com/resources/energy-market-news-from-opis/unprecedented-increase-needed-in-d4-rin-generation-to-meet-2026-27-rvos-analysis/)
 - **RIN costs do fall on the refiner first, but the evidence says the market passes them through**, so high RINs are not a pure refiner loss — [Knittel et al.](https://doi.org/10.1086/692071)
@@ -501,8 +507,8 @@ The next seven weeks are unusually dense: EPA's power plant comment deadline and
 - **Nov 3, 2026**: midterm elections — [Latitude](https://www.latitudemedia.com/news/the-most-pivotal-midterm-races-for-energy/)
 - **November 2026**: Treasury's target for the final 45Z rule — [OPIS](https://www.opis.com/resources/energy-market-news-from-opis/us-treasury-targets-november-for-release-of-final-45z-rule/)
 - **Nov 16, 2026**: partial CPS repeal takes effect — [final rule](https://www.govinfo.gov/content/pkg/FR-2026-09-17/pdf/2026-19071.pdf)
-- **Nov 18, 2026**: California-Québec Auction #49 — [CARB notice](https://ww2.arb.ca.gov/sites/default/files/2026-09/nc-nov_2026_notice.pdf)
-- **Dec 2, 2026**: RGGI Auction 74 — [RGGI](https://www.rggi.org/auctions/upcoming-auctions), and Washington Auction #16, with results Dec 9 — [Ecology](https://apps.ecology.wa.gov/publications/documents/2514100.pdf)
+- **Nov 18, 2026**: California-Québec Auction #49, settled at $32.88 — [CARB](https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf)
+- **Dec 2, 2026**: RGGI Auction 74, cleared at $38.52 — [RGGI](https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/74/PR120426_Auction74.pdf), and Washington Auction #16, settled at $34.87, results Dec 9 — [Ecology](https://apps.ecology.wa.gov/publications/documents/2614094.pdf)
 - **Dec 4, 2026**: comments due on EPA's SRE reallocation — [J. J. Keller](https://jjkellercompliancenetwork.com/news/epa-proposes-reallocating-excess-2025-sres-to-2026-2027)
 - **Dec 5 and Dec 15, 2026**: materials due to, and meeting of, the GHGP ISB on TWG outcomes — [TWG minutes](https://ghgprotocol.org/sites/default/files/2026-10/S2-Meeting23-Minutes-20261006.pdf)
 - **First business day of December**: Washington sets next-year floor. Tier prices also adjust in December — [Ecology Notice #16](https://apps.ecology.wa.gov/publications/documents/2614093.pdf); [Ecology tier notice](https://apps.ecology.wa.gov/publications/documents/2514103.pdf)
@@ -541,10 +547,10 @@ The next seven weeks are unusually dense: EPA's power plant comment deadline and
 - **Scope 2**: whether the TWG settles on tCO2e for both methods, the transition date, and how deliverability and incrementality are defined. GHGP lists these as the workshop's key issues — [GHGP status update](https://ghgprotocol.org/sites/default/files/2026-10/S2-Market-Based-Method-Update-20261006.pdf)
 
 ### Inferences
-- Based on the prior pattern, expect California's Auction #49 results about one week later, around Nov 25, and RGGI's Auction 74 results about Dec 4. Confirm against each notice (calc from Aug 19 to Aug 26, and Sept 9 to Sept 11).
+- Based on the prior pattern, expect California's Auction #49 results about one week later, around Nov 25, and RGGI's Auction 74 results about Dec 4. Confirm against each notice (calc from Aug 19 to Aug 26, and Sept 9 to Sept 11). Both came on those dates.
 - The petition window for the partial CPS repeal should close around Nov 16, 2026, if the usual 60-day Clean Air Act period runs from the Sept 17 publication. This is my inference from the statute as I understand it and not stated in the rule text I read.
 - CARB's weekly and monthly data give the next LCFS prints on about Nov 10 and Dec 8 (second Tuesdays).
-- Three dated tests matter most for positioning. Does California clear above about $32 on Nov 18? Does RGGI absorb 26M allowances with no CCR on Dec 2? Does Washington absorb 11.4M allowances, 81% more than September, without moving toward its floor?
+- Three dated tests matter most for positioning. Does California clear above about $32 on Nov 18? Does RGGI absorb 26M allowances with no CCR on Dec 2? Does Washington absorb 11.4M allowances, 81% more than September, without moving toward its floor? Results, read 2026-12-28: California cleared at $32.88, RGGI sold everything at $38.52, and Washington sold everything but fell to $34.87, $6.95 above its floor.
 - Watch EPA's 100% reallocation choice. Allocating all 770M RINs to 2027 would be more bullish for 2027 than for 2026 RINs, and an even split would tighten 2026 at the margin.
 
 ### Gaps

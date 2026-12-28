@@ -13,8 +13,8 @@ Evidence tags, same meaning as the baseline. **[P]** primary source I read direc
 | SPP | [Protocols v120](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip), [Settlements Calculation Guide 3.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip), [3.3a](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip) | 2026-10-16; 2026-09-18; 2026-10-21 | Full **[P]** |
 | NYISO | [Services Tariff](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf), [OATT](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOOATT.pdf), from the etariff viewer | PDF dated 2026-10-29 | Tariff **[P]**. The Accounting and Billing Manual is on nyiso.com, which did not resolve |
 | ISO-NE | [Section III](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf), [Appendix F](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf), [Manual M-28 Rev 65](https://www.iso-ne.com/static-assets/documents/100020/m_28_revision_65_effective_02_28_25.pdf) | Effective 2026-11-01; manual 2025-02-28 | Full **[P]** |
-| ERCOT | None | | **Not confirmed.** Every `ercot.com` request returned an Incapsula 403, including `robots.txt` and exact PDF URLs **[L]**. Facts below come from the ERCOT monitor's report and search summaries |
-| CAISO | None from CAISO. [BPA EIM workshop files](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) instead | 2018, 2022, 2025 | **Rule text not confirmed.** `caiso.com`, `bpmcm.caiso.com` and `oasis.caiso.com` did not resolve from this network **[L]**, and sibling researchers hit the same wall. BPA gives real-time layers and statement timing **[S]**. No bid cost recovery or day-ahead formula |
+| ERCOT | None | | **Not confirmed on that day.** Every `ercot.com` request returned an Incapsula 403, including `robots.txt` and exact PDF URLs **[L]**. Facts below come from the ERCOT monitor's report and search summaries. Update 2026-12-28: parts of Protocols Sections 4, 6 and 9 (edition of 2026-12-01) have since been read over a connection ERCOT accepts; lines marked **[P]** cite them |
+| CAISO | None from CAISO. [BPA EIM workshop files](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) instead | 2018, 2022, 2025 | **Rule text not confirmed.** `caiso.com`, `bpmcm.caiso.com` and `oasis.caiso.com` did not resolve from this network **[L]**, and sibling researchers hit the same wall. BPA gives real-time layers and statement timing **[S]**. No bid cost recovery or day-ahead formula. Update 2026-12-28: tariff Sections 11 (11.29.7, 11.29.10) and 35 were read for the calendar and price corrections only |
 
 CAISO's real-time layers and statement schedule are covered from [BPA's public EIM workshop files](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf), which I read directly **[S]**. I cross-checked this file against sibling notes 02, 03 and 10 on 2026-11-01.
 
@@ -86,7 +86,7 @@ $W$ is withdrawals and $I$ is injections, both MW. The congestion and loss lines
 | SPP | `#RtEnergy5minAmt` $=\text{RtLmp5minPrc}\times[(\text{RtBillMtr}-\text{DaClrd})+(\text{RtToaBillMtr}-\text{DaToaClrd})-\sum_t\text{RtEnFin}]/12$ | "All charges ... are positive values, and all payments ... negative" | Single LMP line. Bilateral schedules net inside the amount **[P]** [Guide 3.1 §2.6, §2.7.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) |
 | NYISO | $\text{Supplier payment}=\bigl(\min(AE_{iu},RTS_{iu})-DAS_{hu}\bigr)\times LBMP^{RT}_{iu}\times\frac{S_i}{3600}$ when LBMP is positive; with $AE_{iu}$ in place of the min when LBMP is negative or during reserve pickups | Credit positive | Pay is capped at the real-time schedule plus Compensable Overgeneration. See Calculation 3.3. $S_i$ is seconds in the interval **[P]** [MST §4.5.2.1.1-2](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | Location-specific Real-Time Locational Adjusted Net Interchange Deviation × each LMP component | Generation positive, load negative | Three-part. The settlement interval is defined as five minutes **[P]** [Section III.3.2.1(d),(g)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
-| ERCOT | Not confirmed; see Gaps | | Settles in 15-minute intervals **[S, IMM]** |
+| ERCOT | DA, by hour: `DAESAMT` $=-DASPP\times DAES$, `DAEPAMT` $=DASPP\times DAEP$. RT at a hub: `RTEIAMT` $=-RTSPP\times(SSSK+DAEP+RTQQEP-SSSR-DAES-RTQQES)/4$. A Load Zone adds $-RTSPPEW\times(RTMGSOGZ-(RTAML-RTAMLESRNW))$. A Resource Node adds minus the resource's metered energy × meter price, and storage charging | Charge positive, payment negative | 15-minute intervals, one price with no congestion or loss line. $DAEP$, $DAES$ day-ahead purchases and sales, $RTQQEP$, $RTQQES$ trades bought and sold, $SSSK$, $SSSR$ self-schedules, all in MW; $RTAML$ metered load, $RTAMLESRNW$ the storage charging inside it that is not wholesale load, and $RTMGSOGZ$ settlement-only generation, in MWh. Prices in Calculation 2.2 **[P]** [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) §4.6.2.1-2, pp. 4-96 to 4-98; [Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) §6.6.3.1 to §6.6.3.3, pp. 6-167 to 6-187 |
 | CAISO | Three layers: FMM, RTD and uninstructed; see Calculation 1.4 | Varies by document | Reported by BPA, not read in CAISO's tariff **[S]** |
 
 **5. Worked example (illustrative, PJM form).** The plant cleared 100 MW DA at \$50.00 (energy 46, congestion 3, loss 1). It then ran below schedule through a price rise.
@@ -219,7 +219,7 @@ $$
 - $\lambda$: LMP of that run, \$/MWh. Division by 4 or 12 converts MW to MWh.
 - FMM: Fifteen-Minute Market. RTD: Real-Time Dispatch. IIE: Instructed Imbalance Energy. UIE: Uninstructed Imbalance Energy.
 
-**3. Source.** [BPA EIM 101, 2018-09-13, PDF pp. 75, 95-96](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) **[S]**: "Difference between Base Schedules and 15-min Market Schedule (FMM IIE)", CC 64600; "Between 15-min Market Schedules (FMM) and 5-min Real Time Market Dispatch (RTD IIE)", CC 64700; Uninstructed Imbalance, CC 64750. The codes reappear in [BPA's May 2022 workshop, p. 39](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf) **[S]**. Sign varies by document: positive is a credit in the deck, while note 03 reports that BPA's customer file shows a payment as negative.
+**3. Source.** [BPA EIM 101, 2018-09-13, PDF pp. 75, 95-96](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) **[S]**: "Difference between Base Schedules and 15-min Market Schedule (FMM IIE)", CC 64600; "Between 15-min Market Schedules (FMM) and 5-min Real Time Market Dispatch (RTD IIE)", CC 64700; Uninstructed Imbalance, CC 64750. The codes reappear in [BPA's May 2022 workshop, p. 39](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf) **[S]**. CAISO published new charge codes and renumbered some existing ones when EDAM started on 2026-05-01, so the CAISO codes in this note are the older numbers, and I have not read the new list **[S]** [BPA BP-26E Record of Decision, 2026-11-10, PDF p. 13](https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/bp-26e-a-01-bp-26e-rod.pdf), read 2026-12-28. Sign varies by document: positive is a credit in the deck, while note 03 reports that BPA's customer file shows a payment as negative.
 
 **4. How it differs between markets.** Three layers in place of two, because a 15-minute financially binding run sits between the base schedule and the 5-minute dispatch. Deviation from dispatch has its own charge code, priced at the plain RTD LMP. EDAM, live with PacifiCorp since 2026-05-01 **[S]** [Utility Dive](https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/), adds a day-ahead layer that I could not read.
 
@@ -358,7 +358,7 @@ H2 balancing test tolerance, CC 6046: 5% or 2 MW, whichever is greater
 - **For a data product, sign is the first bug to expect.** The same transaction is +372.92 in three ISOs and −372.92 in two, and MISO keeps generator RT energy in a different charge type from load. A US equivalent of eptr2 needs a per-ISO sign and charge-type map.
 
 ### Gaps
-- **ERCOT generator and QSE formulas are not confirmed.** The general structure, DAM energy at DAM price and real-time energy at a 15-minute Real-Time Settlement Point Price, is what I expect. Variable names such as `RTEIAMT` are unverified recollection. Do not quote them. Source to read: [Nodal Protocols, 1 June 2026](https://www.ercot.com/files/docs/2026/05/29/June-1-2026-Nodal-Protocols.pdf), §4.6 and §6.6.3.
+- **ERCOT generator and QSE formulas** were read on 2026-12-28 and are in item 4 of Calculation 1.1 and in Calculation 2.2. Still unread: the bus weights inside hubs and Load Zones, the weights behind `RTSPPEW`, the settlement of point-to-point obligations, RUC amounts (§5.7) and the deviation charge (§6.6.5).
 - **CAISO's day-ahead and load settlement are not confirmed from rule text.** Calculation 1.4 covers the real-time layers through BPA. Unverified recollection only: day-ahead Integrated Forward Market energy settles under charge code 6011. Read the CAISO tariff §11 and the BPM for Settlements and Billing before using it. Note 03 has BPA's load formula with code 64750.
 - I read PJM's rules from Manual 28, not line by line from the Operating Agreement. The manual cites the OA and the Tariff (for example OATT Attachment K Appendix §3.2.3), and the manual does not override them.
 - MISO's definition of the hourly `RT_LMP_EN` used for load does not state its weighting in the pages I read. The example treats load as flat, so it is unaffected, but a load shape would matter.
@@ -403,7 +403,7 @@ That is why flat load is unaffected and a peaker is.
 | NYISO | Hourly | RTD interval, using $S_i/3600$, so a non-standard interval length is handled by seconds | RTD interval by Load Zone | **[P]** [MST §4.5.2-3](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | Hourly | 5-minute. Same 20% and 10 MW flat-profile test as PJM | 5-minute for Load Assets that submit 5-minute meter data. Load Assets on hourly meters are "a flat profile ... equally apportioned over the five-minute intervals in the hour", as in PJM | **[P]** [III.3.2.1.1](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | CAISO | Not confirmed | FMM at MW/4 and RTD at MW/12, both settled, as BPA describes the EIM **[S]**. Order 825 says "CAISO settles its intertie interchange transactions on fifteen-minute intervals" (2016) **[P]** | Not confirmed | [BPA 2018, pp. 95-96](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf), [fn. 33](https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf) |
-| ERCOT | Not confirmed in rule text | 15-minute settlement interval | Not confirmed | **[S, IMM]** [2025 SOM p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| ERCOT | Hourly | 15 minutes, meter price weighted by base point × seconds (Calculation 2.2) | 15 minutes, at the energy-weighted Load Zone price | **[P]** [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) §4.6.2.1-2; [Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) §6.6.3.1(4), §6.6.3.2; **[S, IMM]** [2025 SOM p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 
 Order 825 does not mention ERCOT: a text search of the Federal Register copy finds no hit **[P]**.
 
@@ -421,23 +421,26 @@ Order 825 does not mention ERCOT: a text search of the Federal Register copy fin
 
 **1. What it produces, and who pays.** The 15-minute real-time price at a settlement point and the pay built on it.
 
-**2. Formula (structure only, not confirmed from Protocols).**
+**2. Formula (Nodal Protocols §6.6, added 2026-12-28).** Schedules and trades settle at the first price, metered generation at the second.
 
 $$
-\text{RTSPP}_{p,i}\approx\frac{\sum_{y}\text{LMP}_{p,y}\,\text{TLMP}_{y}}{\sum_{y}\text{TLMP}_{y}}+\text{adders},\qquad
-\text{Pay}_{i}=\text{MWh}_{i}\times\text{RTSPP}_{p,i}
+\text{RTSPP}_{p,i}=\max\Bigl(-251,\ \sum_{y}w_y\,(\text{RTLMP}_{p,y}+\text{RTRDPA}_{y})\Bigr),\qquad w_y=\frac{\text{TLMP}_y}{\sum_y\text{TLMP}_y}
 $$
 
-$y$ indexes dispatch runs in the 15-minute interval $i$, and TLMP is each run's duration in seconds. The time-weighted form, and the term TLMP, are my recollection. [Note 10](10-calc-clearing-lmp.md) records the same recollection with a −\$251 floor, also marked unverified. Both come from model memory, so their agreement is not independent evidence. Search summaries confirm that the settlement uses "Real-Time Settlement Point Price" in \$/MWh for "the 15-minute Settlement Interval" **[S]** [NPRR 285](https://www.ercot.com/files/docs/2010/10/13/285nprr_01_generation_resource_base_point_deviation_charge_c.doc). Treat the rest as unverified.
+$$
+\text{RTRMPR}_{b,i}=\max\Bigl(-251,\ \sum_{y}w^{BP}_y\,\text{RTLMP}_{b,y}+\text{RTRDP}\Bigr),\qquad w^{BP}_y=\frac{b_y\,\text{TLMP}_y}{\sum_y b_y\,\text{TLMP}_y},\qquad b_y=\max\Bigl(0.001,\ \sum_r\max(0,\text{BP}_{r,y})\Bigr)
+$$
 
-**3. Source.** [ERCOT IMM 2025 SOM p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[S, IMM]**, and p. 30 for the 2025-12-05 end of the ORDC adder when "RTC went live". The Protocols could not be opened.
+$y$ indexes SCED runs in the 15-minute interval $i$, and TLMP is each run's duration in seconds. RTRDPA is the energy deployment adder, and RTRDP is the same adder averaged by seconds only. $\text{BP}_{r,y}$ is the base point in MW of resource $r$ behind meter $b$. This note first gave a time-weighted price from memory and applied it to metered generation, which was wrong. The equations above are from [Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), edition of 2026-12-01, §6.6.1.1 (p. 6-139) and §6.6.3.1(4) (section from p. 6-167), read on 2026-12-28 **[P]**. Metered load pays an energy-weighted Load Zone price, RTSPPEW (§6.6.3.2, p. 6-182) **[P]**. Search summaries also say that the settlement uses "Real-Time Settlement Point Price" in \$/MWh for "the 15-minute Settlement Interval" **[S]** [NPRR 285](https://www.ercot.com/files/docs/2010/10/13/285nprr_01_generation_resource_base_point_deviation_charge_c.doc). How buses are weighted inside a hub or a Load Zone was not read.
 
-**4. How it differs.** ERCOT is the only ISO here with a settlement interval longer than its dispatch interval. Within a 15-minute interval, a resource is paid one price on its MWh.
+**3. Source.** [Nodal Protocols, Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) **[P]**. [ERCOT IMM 2025 SOM p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[S, IMM]**, and p. 30 for the 2025-12-05 end of the ORDC adder when "RTC went live". The Protocols could not be opened on 2026-11-01.
+
+**4. How it differs.** ERCOT is the only ISO here with a settlement interval longer than its dispatch interval. Within a 15-minute interval, metered generation is paid one price on its MWh, and that price leans toward the runs in which SCED asked for more output.
 
 **5. Worked example (illustrative).** Three 5-minute runs price at \$25, \$40, \$310.
 1. Time-weighted price: (25 + 40 + 310) / 3 = **\$125.00**.
-2. A flat 10 MWh earns 10 × 125 = \$1,250.00, and 5-minute settlement would pay the same.
-3. The same 10 MWh ramped into the spike (0, 3, 7 MWh) is still paid **\$1,250.00**. Its 5-minute value is \$2,290.00. Order 825's argument, with \$1,040.00 left on the table, applies to ERCOT too.
+2. A 10 MWh trade earns 10 × 125 = **\$1,250.00**, whatever happens inside the 15 minutes. So does metered generation with flat base points.
+3. A generator with base points of 0, 36 and 84 MW produces the same 10 MWh as 0, 3 and 7 MWh. Its meter price is \$228.9983, so it earns **\$2,289.98**. Its 5-minute value is \$2,290.00, and the two cents come from the 0.001 MW minimum. The trade misses \$1,040.00 of that value, the generator almost none, so Order 825's argument does not carry over to ERCOT generation that follows dispatch.
 
 **6. Where it appears.** DAM and real-time settlement point prices are published as ERCOT public reports. `gridstatus` carries `DAM_SETTLEMENT_POINT_PRICES_RTID` and `LMPS_BY_SETTLEMENT_POINT_RTID` constants **[S]** [gridstatus source](https://github.com/gridstatus/gridstatus). I could not test them **[L]**.
 
@@ -461,16 +464,18 @@ load = [100] * 12
 print(f"  5-min {sum(l * p / 12 for l, p in zip(load, lmp)):,.2f}; "
       f"hourly {sum(load) / 12 * sum(lmp) / 12:,.2f} (identical because load is flat)")
 
-print("B3 ERCOT-style 15-minute interval built from 5-minute prices")
+print("B3 ERCOT 15-minute interval: trade against metered generation")
 sced = [25.0, 40.0, 310.0]
-mins = [5, 5, 5]
-rtspp = sum(p * m for p, m in zip(sced, mins)) / sum(mins)
-gen_mwh = 10.0   # metered MWh in the 15 minutes
-print(f"  time-weighted price {rtspp:.2f}; pay {gen_mwh * rtspp:,.2f}; "
-      f"if paid each 5-min on 3.333 MWh {sum(gen_mwh / 3 * p for p in sced):,.2f}")
-ramp = [0.0, 3.0, 7.0]
-print(f"  same 10 MWh, ramped into the spike: paid at interval price {gen_mwh * rtspp:,.2f}; "
-      f"true 5-min value {sum(q * p for q, p in zip(ramp, sced)):,.2f}")
+secs = [300, 300, 300]
+rtspp = sum(p * s for p, s in zip(sced, secs)) / sum(secs)
+gen_mwh = 10.0   # MWh in the 15 minutes
+print(f"  trade: time-weighted price {rtspp:.2f}; pay {gen_mwh * rtspp:,.2f}")
+bp = [0.0, 36.0, 84.0]     # base points, MW
+ramp = [0.0, 3.0, 7.0]     # MWh in each 5 minutes
+w = [max(0.001, max(0.0, b)) * s for b, s in zip(bp, secs)]
+meter = sum(p * x for p, x in zip(sced, w)) / sum(w)
+print(f"  metered, base points 0/36/84 MW: meter price {meter:.4f}; pay {gen_mwh * meter:,.2f}; "
+      f"5-min value {sum(q * p for q, p in zip(ramp, sced)):,.2f}")
 ```
 
 Output:
@@ -481,9 +486,9 @@ B1 hourly-integrated vs 5-minute settlement of a unit that answers a price spike
   captured price: 5-min 300.00, hourly 97.50
 B2 flat load settled over the same hour
   5-min 9,750.00; hourly 9,750.00 (identical because load is flat)
-B3 ERCOT-style 15-minute interval built from 5-minute prices
-  time-weighted price 125.00; pay 1,250.00; if paid each 5-min on 3.333 MWh 1,250.00
-  same 10 MWh, ramped into the spike: paid at interval price 1,250.00; true 5-min value 2,290.00
+B3 ERCOT 15-minute interval: trade against metered generation
+  trade: time-weighted price 125.00; pay 1,250.00
+  metered, base points 0/36/84 MW: meter price 228.9983; pay 2,289.98; 5-min value 2,290.00
 ```
 
 ### Inferences
@@ -902,20 +907,20 @@ Uplift exists because one price cannot pay a unit with start-up and no-load cost
 
 PJM operating reserve rates, \$/MWh, from the monitor's Table 4-13 **[S, IMM]** [Q2 2026 report, PDF p. 16](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf):
 
-| Rate | H1 2025 mean | H1 2026 mean | H1 2026 max |
-|---|---:|---:|---:|
-| Day-ahead | 0.000 | 0.000 | 0.005 |
-| RTO reliability | 0.692 | 1.471 | 55.837 |
-| East reliability | 0.030 | 0.036 | 0.667 |
-| West reliability | 0.002 | 0.011 | 0.313 |
-| RTO deviation | 0.545 | 1.288 | 0.017 (see note) |
-| East deviation | 0.158 | 0.958 | 5.804 |
-| West deviation | 0.018 | 0.034 | 0.446 |
-| Lost opportunity cost | 0.114 | 0.875 | 31.756 |
-| Canceled resources | 0.000 | 0.000 | 0.017 |
-| Dispatch differential LOC | 0.004 | 0.002 | 0.064 |
+| Rate | H1 2025 mean | H1 2026 mean |
+|---|---:|---:|
+| Day-ahead | 0.000 | 0.000 |
+| RTO reliability | 0.692 | 1.471 |
+| East reliability | 0.030 | 0.036 |
+| West reliability | 0.002 | 0.011 |
+| RTO deviation | 0.545 | 1.288 |
+| East deviation | 0.158 | 0.958 |
+| West deviation | 0.018 | 0.034 |
+| Lost opportunity cost | 0.114 | 0.875 |
+| Canceled resources | 0.000 | 0.000 |
+| Dispatch differential LOC | 0.004 | 0.002 |
 
-Note: the RTO deviation maximum as extracted is below its own mean, and it equals the canceled-resources maximum, so that cell looks wrong in the source table or in the PDF layer. I would not use it.
+Note, 2026-12-28: the table's maximum column was here and is removed, with everything computed from it. It prints an RTO deviation maximum of 0.020 for H1 2025 and 0.017 for H1 2026, both below that rate's own mean, and both equal to the canceled resources row. The page image shows the same cells, and the [Q3 2026 report](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf) repeats them for January to September (Table 4-15, PDF p. 18). The other maxima cannot be checked from these reports, so none is quoted.
 
 #### Calculation 4.1: PJM operating reserve credit and charge
 
@@ -1702,7 +1707,7 @@ E6 residuals
 ## 6. What is the settlement timeline in each ISO: meter data, preliminary and final statements, true-ups and resettlement?
 
 ### Takeaway
-Three families exist. MISO and SPP run fixed statement calendars counted in days from the operating day, S7 to S105 and S7 to S120, with invoices weekly. PJM, NYISO and ISO-NE bill weekly and monthly, then true up through load reconciliation, meter correction or a review window of two to five months. The five ISOs whose rules I read close within about a year, except a two-year claim limit on PJM meter errors. CAISO's reported schedule is the longest, with up to seven versions out to 36 months as of 2018. Turkey is monthly: settlement by the 15th of the following month, with corrections up to 12 billing periods through GDDK.
+Three families exist. MISO and SPP run fixed statement calendars counted in days from the operating day, S7 to S105 and S7 to S120, with invoices weekly. PJM, NYISO and ISO-NE bill weekly and monthly, then true up through load reconciliation, meter correction or a review window of two to five months. ERCOT adds a fixed calendar of its own: days 5, 55 and 180 in real time, and one day-ahead statement on the second business day. MISO, SPP, NYISO, ISO-NE and ERCOT close within about a year, and PJM has a two-year claim limit on meter errors. CAISO's calendar is the longest, from T+9B to T+24M, which is 512 business days. Turkey is monthly: settlement by the 15th of the following month, with corrections up to 12 billing periods through GDDK.
 
 ### Cited Findings
 
@@ -1733,8 +1738,8 @@ $\bar{\lambda}$ is the monthly weighted average RT LMP, \$/MWh. The load-weighte
 | SPP | Noon on day 4 for S7 (preceding Friday if a weekend), day 48 for S53, day 110 for S120 | Weekly invoices | S7 "preliminary", S53, S120 "final"; R-statements named by days, for example R200 | Resettlements stop at 330 days, leaving a dispute period before the Tariff's 365-day limit | **[P]** [Protocols v120 §4.5.11-12](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) |
 | NYISO | Generator, tie and sub-zone meters reviewed 55 days from initial invoice, plus 5 days. LSE bus data by day 70, posted by day 75 | Weekly invoice around Wednesday; monthly invoice within 5 business days | Advisory settlement by day 90; corrected invoice around day 120; final LSE data by day 130, posted by day 135, plus 10 and 5 days | Review window of five months from initial invoice, then "finalized" | **[P]** [MST §7.2, §7.4.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | Correction Limit: 101 days from the last Operating Day of the month | Not read in detail | Data Reconciliation Process, then Requested Billing Adjustment for Meter Data Errors | Criteria in III.3.7(f); operational decisions "are not subject to retroactive correction" | **[P]** [III.3.6-III.3.7](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf), [M-28 §6](https://www.iso-ne.com/static-assets/documents/100020/m_28_revision_65_effective_02_28_25.pdf) |
-| ERCOT | Not confirmed | Not confirmed | Not confirmed | Not confirmed | See Gaps |
-| CAISO | "T+7B submission for the initial EIM settlement statement" (2022). If none arrives, "it is standard practice for CAISO to substitute the null values with the Total Expe[cted Energy]" | Statements daily, invoices weekly (2022). "Included on the Invoice following the statement posting date" (2018) | "At least 3, and up to 7, versions": T+3B, T+12B, T+55B, T+9M, T+18M, T+33M, T+36M (2018). First recalculation "at T+70B" (2022) | EDAM: "settlement period of 24-months with five settlement statements" (2025) | **[S]** [BPA 2018, p. 76](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf), [March 2022, pp. 26-27](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf), [May 2022, p. 25](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf), [2025, p. 65](https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf). The sources span seven years and differ, and none is CAISO's calendar |
+| ERCOT | True-Up needs interval meter data: 99% of the ESI IDs with a BUSIDRRQ profile, and 90% at each meter reading entity with at least 20 of them | DAM Statement on the second Business Day, invoiced the same day. Payment to ERCOT by 17:00 on the second Bank Business Day after the invoice, by ERCOT by 17:00 on the next | RTM Initial on day 5, Final on day 55, True-Up on day 180, or the next Business Day. Final and True-Up show differences only. Day-ahead and real-time share one invoice | True-Up by day 365 at the latest. The Board can direct a later resettlement (§9.5.6) | **[P]** [Nodal Protocols, Section 9](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx), 2026-12-01, §9.2.4, p. 9-5; §9.5.4 to §9.5.8, pp. 9-15 to 9-18; §9.6, §9.7, pp. 9-19 to 9-20. Read 2026-12-28 |
+| CAISO | "T+7B submission for the initial EIM settlement statement" (BPA, 2022) **[S]**. Data missing at T+9B is replaced: total expected energy for generation, scheduled demand for load, raised by 15% when actual system demand is more than 15% above schedule | Invoice every Wednesday, due four business days later | T+9B and T+70B always. T+11M, T+21M and T+24M (234, 446 and 512 business days) if necessary | After T+24M only the Governing Board or FERC can order another. Disputes close 22 business days after a statement: T+31B, T+92B, T+256B, T+468B (BPA, 2023) **[S]** | **[P]** [Tariff Section 11](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf), 2026-07-22, 11.29.7.1, PDF pp. 168-170; 11.29.7.3.2, pp. 171-172; 11.29.10, pp. 189-190. Read 2026-12-28. **[S]** [BPA March 2022, pp. 26-27](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf), [BPA EIM practice, H.4](https://www.bpa.gov/-/media/Aep/transmission/business-practices/tbp/eim-bp.pdf). The T+3B to T+36M list in [BPA 2018, p. 76](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) applies only to trading days of 2018 to 2020 (11.29.7.4) |
 
 Payment default: PJM may short-pay net sellers ratably. If recoveries are 97% of the amount due, each seller gets 97% **[P]** [M29 §1.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m29.pdf). Default then flows through a Default Allocation Assessment.
 
@@ -1750,6 +1755,11 @@ Payment default: PJM may short-pay net sellers ratably. If recoveries are 97% of
 PJM meter correction: tie +12 MWh at a monthly \$41.20, generation −4 MWh at \$38.75: 494.40 − 155.00 = **\$339.40**.
 
 **6. Where it appears.** Statement versions are private. Prices can also restate: MISO separates `rt_lmp_prelim` and `rt_lmp_final` **[L]**. On 2026-11-01 the file for 2026-10-30 existed as prelim, while final returned 404. The final for 2026-10-01 existed. ISO-NE's `lmp_rt_final_20261030.csv` returned "No data exists for this period." **[L]**. PJM's Data Miner keeps unverified feeds alongside verified ones, for example `rt_unverified_fivemin_lmps` **[S]** [gridstatus source](https://github.com/gridstatus/gridstatus).
+
+When a price becomes final, read 2026-12-28 **[P]**:
+
+- **ERCOT.** On the second Business Day after the operating day: day-ahead at 10:00 ([Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.5.2(6), p. 4-93), real-time at 16:00 ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.3(7)). Before that a correction needs a change above \$0.05/MWh at a node or \$0.02/MWh at a Load Zone or hub, more than 10 changed prices day-ahead or 50 in real time, or a real-time effect above \$500 (§4.5.2(5), §6.3(5)). After that ERCOT cannot change a price on its own. It must notify the market within 30 days, and the Board decides.
+- **CAISO.** Day-ahead prices can be corrected through the third business day after the trading day, real-time prices through the fifth ([Section 35](https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf), 35.2, PDF p. 2). For a new area the window is 10 business days: day-ahead for at most 180 days after an EDAM entry ([33.35](https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf)), real-time for at most 90 days after an EIM entry ([29.35](https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf)). After that, only FERC, or an error CAISO logged in time, reopens a price (35.3).
 
 **7. Closest Turkish calculation.** Baseline, revision table:
 - Preliminary notice by the 11th and final by the 15th of the following month (Art. 132/A).
@@ -1771,7 +1781,7 @@ Differences: Turkey pays once a month on a single settlement, while the US pays 
 | 2025-10-07, 2025-12-05 | PJM | Filed, then FERC approved, following-dispatch screen for uplift eligibility; implementation expected in H1 2027 | **[S, IMM]** [MMU 2025 §4, PDF pp. 5-6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec4.pdf) |
 | 2025-12-05 | ERCOT | RTC+B go-live; ORDC adder ended; ASDCs replaced it | **[S, IMM]** [PDF p. 30](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 | 2026 | ERCOT | Tables of contents show "Base Point" renamed "Set Point" in §6.6.5 | **[S]** [via search](https://www.ercot.com/mktrules/nprotocols/library) |
-| H1 2026 | PJM | Winter Storm Fern lifts rates: RTO reliability max \$55.837, LOC max \$31.756 | **[S, IMM]** [Q2 2026 §4](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf) |
+| H1 2026 | PJM | Winter Storm Fern lifts rates: the RTO reliability mean goes from \$0.692 in H1 2025 to \$1.471, the LOC mean from \$0.114 to \$0.875 | **[S, IMM]** [Q2 2026 §4](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf) |
 | 2026-03-01 | PJM | M28 Rev 104: Secondary Reserve opportunity cost set to \$0 for units cleared offline | **[P]** [M28 p. 9](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) |
 | 2026-04-01 | SPP | RTO West: settlement by Balancing Authority Area, East and West, with DC tie terms | **[P]** [Guide](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) for the terms; **[S]** [SPP](https://www.spp.org/western-services/rto-expansion/) for the date |
 | 2026-05-01 | CAISO | EDAM live with PacifiCorp | **[S]** [Utility Dive](https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/) |
@@ -1836,8 +1846,8 @@ Live tests for this file, all 2026-11-01, no credentials **[L]**:
 - **PJM's use of a monthly average LMP for meter corrections** means corrections do not reprice the actual hour. Turkey's GDDK recomputes the month in full.
 
 ### Gaps
-- **ERCOT timeline.** Unverified recollection only, and [note 02](02-ercot-spp.md) holds the same from memory: Day-Ahead statements within days, Real-Time Initial around 5 to 10 days, Final around 55 days, True-Up around 180 days. Read Protocols §9.5.
-- **CAISO's current calendar.** BPA's schedules are second-hand and do not fully agree: T+55B against T+70B for the first recalculation, and a slide note of "Meter Data Due! T+48B" whose meaning is unclear. Read the settlements calendar.
+- **ERCOT dispute deadlines** (Protocols Section 9) were not read. The calendar itself was read on 2026-12-28.
+- **CAISO's meter data deadline and dispute deadlines** come from BPA, not from the tariff. The tariff's own calendar was read on 2026-12-28.
 - **ISO-NE invoice timing.** M-28 §9 and the Billing Policy were not read in detail. The Data Reconciliation dates listed in M-28 §6.1.1 were cut off in my extract.
 - **MISO meter data deadlines before S7 and S14** (BPM-005 §2.10.6) were not read.
 
@@ -1914,9 +1924,9 @@ The floating equivalent of k:
 | Quiet day | 0.000 | 0.00% |
 | RTO deviation only, H1 2026 mean | 1.288 | 1.89% |
 | RTO + East + LOC, H1 2026 means | 3.121 | **4.57%** |
-| East maximum day plus RTO and LOC means | 7.967 | 11.66% |
+| Rate that would match Turkey's 10.17% | 6.945 | 10.17% |
 
-Turkey's $k$ is 6% in a deficit, plus KÜPST's 4.17% on this deviation, or 10.17% in all. So at H1 2026 mean rates PJM's wedge is about half of Turkey's on this deviation, and on a bad day it is larger. Turkey's charge is fixed and always one-sided. PJM's floats with what the system actually paid.
+Turkey's $k$ is 6% in a deficit, plus KÜPST's 4.17% on this deviation, or 10.17% in all. So at H1 2026 mean rates PJM's wedge is about half of Turkey's on this deviation. PJM's rates would have to add up to \$6.94/MWh to match it. How often that happens needs the daily rates, which I did not read. Turkey's charge is fixed and always one-sided. PJM's floats with what the system actually paid.
 
 Cross-check: all Turkish prices and KÜPST amounts above match eptr2 1.4.0, run pinned as the baseline prescribes **[L]**. Output below.
 
@@ -2007,7 +2017,8 @@ print("Effective wedge over RT price, short side, 2026 parameters")
 smf = 3400.0
 print(f"  TR k {0.06:.2%}; KUPST adds {0.05 * (30 - 5) / 30:.2%} of base per MWh on 30 MWh; "
       f"PJM floating rate {RATE * FX / smf:.2%}")
-for r in (0.0, 1.288, 3.121, 5.804 + 1.288 + 0.875):
+tr_total = 0.06 + 0.05 * (30 - 5) / 30
+for r in (0.0, 1.288, 3.121, tr_total * smf / FX):
     print(f"  PJM rate {r:6.3f} $/MWh -> wedge {r * FX / smf:6.2%}")
 ```
 
@@ -2040,7 +2051,7 @@ Effective wedge over RT price, short side, 2026 parameters
   PJM rate  0.000 $/MWh -> wedge  0.00%
   PJM rate  1.288 $/MWh -> wedge  1.89%
   PJM rate  3.121 $/MWh -> wedge  4.57%
-  PJM rate  7.967 $/MWh -> wedge 11.66%
+  PJM rate  6.945 $/MWh -> wedge 10.17%
 ```
 
 Cross-check against eptr2:

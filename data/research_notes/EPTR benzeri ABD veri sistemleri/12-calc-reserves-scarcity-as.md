@@ -7,7 +7,7 @@ State of knowledge as of 2026-11-01. The reader knows PTF, SMF and eptr2 and lit
 **Examples are illustrative.** Inputs are made up unless a source is named next to them. Only the rule is sourced.
 
 **Access limits that shaped this note.**
-- `www.ercot.com`, `api.ercot.com`, `www.puc.texas.gov` and `ftp.puc.texas.gov` returned HTTP 403 on every request from this machine. I could not read the ERCOT Nodal Protocols, the ORDC methodology document, or any NPRR, so every ERCOT rule below rests on the ERCOT staff paper of 2013, ERCOT's public API repository, Texas rule text on a legal reprint, and the ERCOT market monitor. I did not try to get past the refusal.
+- `www.ercot.com`, `api.ercot.com`, `www.puc.texas.gov` and `ftp.puc.texas.gov` returned HTTP 403 on every request from this machine. I could not read the ERCOT Nodal Protocols, the ORDC methodology document, or any NPRR, so the first version of the ERCOT rules rested on the ERCOT staff paper of 2013, ERCOT's public API repository, Texas rule text on a legal reprint, and the ERCOT market monitor. I did not try to get past the refusal. On 2026-12-28 ERCOT's own documents were read from another network where the site is open; what changed is marked below with that date.
 - `nyiso.com`, `mis.nyiso.com`, `caiso.com`, `oasis.caiso.com`, `bpmcm.caiso.com` and `westerneim.com` did not resolve from this machine. NYISO's tariff is available through its eTariff viewer, so NYISO is covered. CAISO's tariff and manuals were not reachable by any route, so CAISO is the weakest part of this note.
 - `etariff.ferc.gov` and `portal.spp.org` timed out, the second on two tries. `www.ferc.gov` returned 403, so FERC orders are read from the Federal Register and the eCFR.
 - The session's WebSearch budget ran out after one query. Everything here comes from direct document fetches, with no search engines, proxies or archive services. Document downloads used a browser-style User-Agent header and the endpoint tests a plain one. Neither sent credentials.
@@ -19,7 +19,7 @@ State of knowledge as of 2026-11-01. The reader knows PTF, SMF and eptr2 and lit
 ## How does the operating reserve demand curve work in ERCOT, with its loss of load probability, value of lost load and minimum contingency level, and how did RTC+B replace the adders with ancillary service demand curves?
 
 ### Takeaway
-Until 2025-12-05 ERCOT held reserves fixed in dispatch and added an ORDC price adder equal to half-hourly loss of load probabilities times (VOLL minus system lambda); since then co-optimization prices shortages through a sloped demand curve for each ancillary service, so LMP carries scarcity natively, though the separate reliability deployment adder survives. The four up-reserve curves must sum to a fixed Aggregate ORDC defined out to 10,000 MW with a \$15 floor, and I could not read the actual curve values because ERCOT's site refused every request.
+Until 2025-12-05 ERCOT held reserves fixed in dispatch and added an ORDC price adder equal to half-hourly loss of load probabilities times (VOLL minus system lambda); since then co-optimization prices shortages through a sloped demand curve for each ancillary service, so LMP carries scarcity natively, though the separate reliability deployment adder survives. Above 3,000 MW the four up-reserve curves together equal a fixed Aggregate ORDC, which runs to 10,702 MW at a VOLL of \$5,000; a \$15 floor covers the part that serves the AS Plan. Corrected 2026-12-28 from ERCOT's own texts, see Calculation 1.2; the earlier version gave a 10,000 MW length and no curve values.
 
 ### Cited Findings
 
@@ -67,8 +67,10 @@ $$
 | $X$ tested in the back-cast | 1,375 and 1,750 MW | 2013 | [P] [ERCOT staff and Hogan](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf) |
 | $X$ as implemented | 2,000 MW | As of 2017 | [S] [Hogan and Pope](https://lmpmarketdesign.com/papers/Hogan_Pope_ERCOT_050917.pdf) |
 | VOLL | \$9,000/MWh | As of 2017 | [S] [Hogan and Pope](https://lmpmarketdesign.com/papers/Hogan_Pope_ERCOT_050917.pdf) |
-| High offer cap (HCAP) | \$5,000/MWh and \$5,000/MW per hour | Current rule text | [P] [16 TAC 25.509 on a legal reprint](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) |
-| Low offer cap (LCAP) | \$2,000/MWh, applies once peaker net margin passes three times new entry cost | Current rule text | [P] same source |
+| $X$ and VOLL, last values | 3,000 MW and \$5,000/MWh | 2022-01-01 to 2025-12-04. Added 2026-12-28 | [P] ERCOT ORDC methodology (2024-10-01) §4.1, §4.2; [2026 biennial report](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf) PDF p. 54 |
+| LOLP mean shift | 0.25 $\sigma$ twice, 0.5 $\sigma$ in total; one distribution per season from 2019 | March 2019 and March 2020. Added 2026-12-28 | [P] [2026 biennial report](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf) PDF pp. 54, 55 |
+| High offer cap (HCAP) | \$5,000/MWh and \$5,000/MW per hour for day-ahead offers; real-time offers are capped at \$2,000. Corrected 2026-12-28 | Current rule text | [P] [Nodal Protocols](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) 4.4.11 table and (2), p. 4-78 (2026-12-01); [16 TAC 25.509 on a legal reprint](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) |
+| Low offer cap (LCAP) | \$2,000/MWh, from the second day after peaker net margin passes three times new entry cost to year-end | Current rule text | [P] [Nodal Protocols](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) 4.4.11.1(3), p. 4-79 |
 | $\mu,\sigma$ | Summer hours 15 to 18: −270.54 and 1,284.96 MW | 2013 study values | [P] [Table 11](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf) |
 
 4. **How it differs between markets.** Only ERCOT computed reserve value outside the dispatch. PJM, MISO, NYISO, ISO-NE and SPP put reserve requirements inside the optimization, so the shadow price enters LMP directly (see the next two questions). MISO scales LOLP by a System VOLL of \$35,000 and clamps it. ERCOT scaled by VOLL minus system lambda.
@@ -89,7 +91,7 @@ $$
    | 1,500 | 1,800 | 2,000 | 1.00000 | 1.00000 | 2,470.00 | 4,940.00 | 5,000.00 |
    | 4,000 | 4,800 | 3,000 | 0.10571 | 0.05355 | 132.27 | 393.38 | 453.38 |
 
-   The fourth row shows why $v$ subtracts $\lambda$: with both reserves below $X$, price lands exactly on VOLL. The last row is a sensitivity only, because I could not confirm the later value of $X$. A 1,000 MW rise in $X$ multiplies the adder by nine at the same reserves.
+   The fourth row shows why $v$ subtracts $\lambda$: with both reserves below $X$, price lands exactly on VOLL. The last row uses $X=3{,}000$ MW, the value in force from 2022-01-01 to 2025-12-04 (confirmed 2026-12-28). A 1,000 MW rise in $X$ multiplies the adder by nine at the same reserves.
 
 6. **Published data.** ERCOT report type 13221, "Real-Time ORDC and Reliability Deployment Price Adders and Reserves by SCED Interval", per [gridstatus client code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/ercot.py) **[S]**. Fields per the [CDR schema](https://raw.githubusercontent.com/ercot/api-specs/main/cdr/Current_Day_Reports.xsd) **[P]**. My test of `https://api.ercot.com/api/public-reports` returned 403 **[L]**. The monitor has stopped its adder chart: "With implementation of RTC, there is no longer an explicit shortage price adder calculated or produced by the market software" **[P]** — [ERCOT IMM FY2025-26 Q3 report](https://www.potomaceconomics.com/wp-content/uploads/2026/07/FY2025-26-Q3-IMM_Quarterly_Market_Report.pdf).
 
@@ -101,37 +103,58 @@ $$
 
 1. **What it produces, who pays.** An MCPC (market clearing price for capacity) for each ancillary service in each SCED interval, plus an LMP that includes shortage value. Providers are paid the MCPC on awards. Before RTC, reserves were fixed and SCED could not use them for energy without manual deployment. Now "the real-time market can go short on AS in favor of energy when system conditions are tight" **[P]** — [ERCOT IMM 2025, p. A-6](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
 
-2. **Formula.** I could not read the protocol text, so this is the standard form that the monitor's description implies, not ERCOT's own notation. For up-reserve products $p$ with ASDC $D_p(\cdot)$:
+2. **Formula.** The optimization is the standard form, not ERCOT's own notation. The curve and the cap below it are protocol text. For up-reserve products $p$ with ASDC $D_p(\cdot)$:
 
 $$
 \min\;\sum_i c_i g_i+\sum_{i,p} o_{ip} r_{ip}-\sum_p\int_0^{Q_p} D_p(q)\,dq
 \quad\text{s.t.}\quad \sum_i g_i=L\;[\lambda],\quad \sum_i r_{ip}=Q_p\;[\mathrm{MCPC}_p],\quad g_i+\sum_p r_{ip}\le \bar P_i
 $$
 
-   With a partly loaded unit the LMP becomes $\lambda=c_i+\mathrm{MCPC}_p-o_{ip}$, which the third question derives and tests. The design constraint, as the monitor reports it: the up-reserve curves, aggregated, must equal a fixed curve, $\sum_p D_p(\cdot)=\mathrm{AORDC}(\cdot)$.
+   With a partly loaded unit the LMP becomes $\lambda=c_i+\mathrm{MCPC}_p-o_{ip}$, which the third question derives and tests.
 
-3. **Source and wording.** All **[S]**, from the [ERCOT IMM 2025 report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf):
+   The curve, corrected 2026-12-28 from [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.12(4), (6), (7) and (9), pp. 4-80 to 4-84 **[P]**, with $\mu^*$ and $\sigma^*$ from [ERCOT's parameter file](https://www.ercot.com/files/docs/2025/09/22/Aggregate-Operating-Reserve-Demand-Curve-AORDC-Regression-Fit-Parameters-for-RTC-B-Go-Live.xlsx) of 2025-09-22. ERCOT's texts were read on 2026-12-28 from another network, because ercot.com refuses this one:
+
+$$
+\mathrm{AORDC}(R)=\begin{cases}\mathrm{VOLL}, & R<3{,}000\\ \Big[1-\Phi\Big(\dfrac{R-3{,}000-\mu^*}{\sigma^*}\Big)\Big]\mathrm{VOLL}, & R\ge 3{,}000\end{cases}
+$$
+
+| VOLL | $\mu^*$ | $\sigma^*$ | 3,000 | 4,000 | 5,000 | 6,000 | 7,000 | 8,000 | 9,000 | 10,000 | Last MW at \$0.01 or more |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| \$5,000 | 675 | 1,524 | 3,355.43 | 2,077.82 | 961.54 | 317.78 | 72.82 | 11.35 | 1.19 | 0.08 | 10,702 |
+| \$2,000 | 532 | 1,634 | 1,255.26 | 774.56 | 368.97 | 130.94 | 33.80 | 6.25 | 0.82 | 0.08 | 10,749 |
+
+   I recomputed every value from the formula **[C]**. Four rules go with it:
+   - *Sum rule.* The four up-reserve curves together equal the AORDC only above the minimum contingency level of 3,000 MW. Inside the first 3,000 MW they start at \$9,052 (Reg-Up), \$7,051 (RRS), \$5,050 (ECRS) and \$5,000 (Non-Spin) at a VOLL of \$5,000. Reg-Down is outside the AORDC and flat at VOLL.
+   - *Remainder.* Every 1 MW step left after the AS Plan goes to Non-Spin until the price falls to \$0.01, without the floor. In [ERCOT's tool](https://www.ercot.com/files/docs/2025/10/08/Ancillary-Service-Demand-Curve-ASDC-Generator-and-Visualization-Tool.xlsm) a plan of 9,453 MW leaves 1,250 MW, from about \$0.37 down to \$0.01.
+   - *Floor.* \$15 per MW per hour on every ASDC, only for the part that serves the AS Plan.
+   - *Cap.* System Lambda and the MCPCs are capped at the VOLL in force. A bus LMP above VOLL becomes the greater of VOLL and LMP minus (System Lambda minus VOLL) ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), 6.5.7.3(14)(d)).
+
+   The VOLL behind the curves falls to \$2,000 under the Emergency Pricing Program (System Lambda plus the energy deployment adder at or above \$5,000 for 12 hours in a rolling 24; 4.4.11(1)(a)(i), pp. 4-76 to 4-77) and after the peaker net margin threshold (4.4.11.1(3), p. 4-79).
+
+3. **Source and wording.** The monitor's account **[S]**, from the [ERCOT IMM 2025 report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). Where it differs from item 2, the protocols govern:
    - Go-live: "before RTC went live on December 5, 2025" (p. 8). "ERCOT implemented RTC in December 2025 and discontinued the ORDC."
    - The curves: "When ERCOT implemented RTC, it replaced the ORDC with a set of Ancillary Service Demand Curves (ASDCs) that define the penalty prices for shortages of each ancillary service. The individual ASDCs must aggregate to the same shape as the ORDC by Commission policy" (p. 125).
-   - The aggregate: "The AORDC is a fixed curve that was formulated based on empirical pricing outcomes produced by the ORDC before the implementation of RTC. The AORDC is defined to 10,000 MW" (p. A-7).
+   - The aggregate: "The AORDC is a fixed curve that was formulated based on empirical pricing outcomes produced by the ORDC before the implementation of RTC. The AORDC is defined to 10,000 MW" (p. A-7). In the protocol 10,000 MW is a filter on the historical intervals used for the fit, not the end of the curve.
    - The extension: when the AS Plan for the four up-reserves is under 10,000 MW, "This excess volume is currently assigned to the ASDC for NSRS" (p. A-7). ERCOT procured nearly 1,400 MW of NSRS above plan on average from 2025-12-05 through February 2026 (p. A-8).
    - The floor: "ERCOT imposed a \$15 per MWh floor on any shortages of AS in the day-ahead and real-time markets through NPRR 1269" (p. 49).
-   - NPRR 1268, sponsored by the monitor, also defines ASDCs (p. 12). VOLL behind the curves: the monitor says deep shortages are capped at \$5,000 and recommends \$35,000 to \$40,000 for the shallow segments (p. xi).
-   - "ERCOT lists 'ASDC Review' as its top priority in its inventory of RTC Issues to Consider in 2026" (p. 125).
+   - NPRR 1268, sponsored by the monitor, also defines ASDCs (p. 12); the text in force is Section 4.4.12. VOLL behind the curves: the monitor says deep shortages are capped at \$5,000 and recommends \$35,000 to \$40,000 for the shallow segments (p. xi).
+   - "ERCOT lists 'ASDC Review' as its top priority in its inventory of RTC Issues to Consider in 2026" (p. 125). The PUCT decided on 2026-08-20 that the ASDCs need not stay tied to the AORDC, and ERCOT expects to propose changes in 2027 **[P]** ([2026 biennial report](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf), PDF p. 11).
 
-4. **How it differs between markets.** ERCOT is the only market with a separate sloped curve per product that must also sum to a target shape. PJM uses two steps per service, MISO a sloped curve on total reserves only, NYISO steps, ISO-NE constants, SPP scarcity factors.
+4. **How it differs between markets.** ERCOT is the only market with a separate sloped curve per product that together fit a target shape. PJM uses two steps per service, MISO a sloped curve on total reserves only, NYISO steps, ISO-NE constants, SPP scarcity factors.
 
-5. **Worked example, illustrative, solved with HiGHS** **[C]**. Case E4 in the code. Supply blocks: A 50,000 MW at \$25, B 8,000 MW at \$60, C 1,500 MW at \$300, D 500 MW at \$1,000. The stepped ASDC is mine, except that the \$15 floor and the 10,000 MW length follow the monitor: 1,000 MW steps at \$5,000, \$3,000, \$1,000, \$300, \$100, \$40, then 4,000 MW at \$15.
+5. **Worked example, illustrative, solved with HiGHS** **[C]**. Case E4 in the code. Supply blocks: A 50,000 MW at \$25, B 8,000 MW at \$60, C 1,500 MW at \$300, D 500 MW at \$1,000. The curve is the AORDC at a VOLL of \$5,000 in 1 MW steps, with the \$15 floor inside an illustrative AS Plan of 8,600 MW. One aggregate product is my simplification. Corrected 2026-12-28; the earlier version used an invented stepped curve and gave \$75 at 53,800 MW and \$1,060 at 57,500 MW. The LMP is the change in the objective when load rises by 1 MW.
 
-   | Load | Design | Energy dispatch | Reserves | AS price | LMP |
+   | Load | Design | Energy dispatch | Reserves | AS price | LMP before the cap |
    |---:|---|---|---:|---:|---:|
    | 53,800 | Pre-RTC: 6,000 MW of AS fixed on block B | A 50,000, B 2,000, C 1,500, D 300 | 6,200 | Adder near 0 | \$1,000 + adder |
-   | 53,800 | Post-RTC co-optimized | A 50,000, B 3,800 | 6,200 | \$15 | **\$75** |
-   | 57,500 | Post-RTC co-optimized | A 50,000, B 7,500 | 2,500 | \$1,000 | **\$1,060** |
+   | 51,800 | Post-RTC co-optimized | A 50,000, B 1,800 | 8,200 | \$15 (floor) | **\$75** |
+   | 53,800 | Post-RTC co-optimized | A 50,000, B 3,800 | 6,200 | \$243.89 | **\$303.89** |
+   | 57,500 | Post-RTC co-optimized | A 50,000, B 7,500 | 2,500 | \$5,000 | \$5,060, capped to **\$5,000** |
+   | 59,400 | Post-RTC co-optimized | A 50,000, B 8,000, C 1,400 | 600 | \$5,000 | \$5,300, capped to **\$5,000** |
 
-   In both post-RTC rows LMP minus AS price equals \$60, block B's offer. The first row is deliberately extreme: all AS sits on the cheap block, so energy climbs the stack while cheap capacity idles. That is the monitor's point that the old constraint "often resulted in significantly more expensive energy dispatch solutions" (p. A-6).
+   In the post-RTC rows LMP minus AS price equals the marginal block's offer, \$60 or \$300, before the cap. The first row is deliberately extreme: all AS sits on the cheap block, so energy climbs the stack while cheap capacity idles. That is the monitor's point that the old constraint "often resulted in significantly more expensive energy dispatch solutions" (p. A-6).
 
-6. **Published data.** Report types per [gridstatus code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/ercot.py) **[S]**: 24893 DAM and SCED Ancillary Service Demand Curves (columns `ASType`, `DemandCurvePoint`, `Quantity`, `Price`, `RepeatedHourFlag`); 26382, 26383, 26384 hourly, daily and weekly RUC AS demand curves; 24891 Real-Time Clearing Prices for Capacity by SCED Interval; 24898 the 15-minute version; 24889 RTD Indicative Real-Time MCPC. `NP4-188-CD`, path `/np4-188-cd/dam_clear_price_for_cap`, filters `ancillaryType`, `MCPCFrom`, `MCPCTo` **[P]** — [ERCOT public API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json). That spec, as published, lists no ASDC or real-time MCPC path, so it lags RTC+B. I could not fetch any of these files. A request to `https://api.ercot.com/api/public-reports/np4-188-cd/dam_clear_price_for_cap?size=1` returned 403 **[L]**.
+6. **Published data.** Report types per [gridstatus code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/ercot.py) **[S]**: 24893 DAM and SCED Ancillary Service Demand Curves (columns `ASType`, `DemandCurvePoint`, `Quantity`, `Price`, `RepeatedHourFlag`); 26382, 26383, 26384 hourly, daily and weekly RUC AS demand curves; 24891 Real-Time Clearing Prices for Capacity by SCED Interval; 24898 the 15-minute version; 24889 RTD Indicative Real-Time MCPC. `NP4-188-CD`, path `/np4-188-cd/dam_clear_price_for_cap`, filters `ancillaryType`, `MCPCFrom`, `MCPCTo` **[P]** — [ERCOT public API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json). Corrected 2026-12-28 from "lists no ASDC or real-time MCPC path": the spec read that day lists ASDCs under `/np4-212-cd/dam_sced_as_demand_curves` (RUC versions under NP4-213, 214 and 215-CD) and real-time MCPCs under `/np6-331-cd/rt_clear_price_cap` and `/np6-332-cd/rt_clear_price_cap_sced`. I could not fetch any of these files. A request to `https://api.ercot.com/api/public-reports/np4-188-cd/dam_clear_price_for_cap?size=1` returned 403 **[L]**.
 
 7. **Closest Turkish calculation.** None. Reserves are bought in separate capacity auctions, cleared before the energy markets (see the last question), and the reserve price never enters PTF or SMF.
 
@@ -139,18 +162,33 @@ $$
 
 1. **What it produces, who pays.** Day-ahead AS awards became financial: "AS awards in the day-ahead market now function as financial positions, like energy awards." Virtual AS has been allowed since 2025-12-06 **[S]** — [ERCOT IMM 2025, p. A-4](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). The RDPA survives and "now produces separate price adders for energy and each AS product. The real-time market is run in two instances: one based on realized operating conditions and one counterfactual, as if no reliability actions had been taken. The AS RDPA is the difference in MCPCs for each AS product between these two runs" **[S]** — same source, p. A-10.
 
-2. **Formula.** Two-settlement form, my reading of that statement:
+2. **Formula.** Corrected 2026-12-28 from my two-settlement reading to the protocol text, [Nodal Protocols Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) (2026-12-01), 6.7.2.2, p. 6-323, for Reg-Up **[P]**. Dollars per QSE $q$ and 15-minute interval, positive means the QSE pays:
 
 $$
-\text{Net}=Q^{DA}\cdot\mathrm{MCPC}^{DA}+(Q^{RT}-Q^{DA})\cdot\mathrm{MCPC}^{RT},\qquad
-\mathrm{RDPA}^{AS}_p=\mathrm{MCPC}^{\text{no actions}}_p-\mathrm{MCPC}^{\text{actual}}_p
+\mathrm{RTRUIMBAMT}_q=-\Big[\sum_r\Big(\mathrm{RTRUREV}_{q,r}-\tfrac14\,\mathrm{PCRUR}_{r,q}\,P\Big)-\tfrac14\,\mathrm{DASARUQ}_q\,P+\tfrac14\,(\mathrm{RUTP}_q-\mathrm{RUTS}_q)\,P\Big]
 $$
 
-3. **Source.** The sign of the RDPA difference is my reading; the monitor says only "the difference". The protocol charge types were not readable.
+$$
+\mathrm{RTRUREV}_{q,r}=\tfrac14\,\mathrm{RTRUAWD}_{q,r}\,\mathrm{RTMCPCRUR}_{q,r},\qquad P=\sum_y \mathrm{RNWF}_y\,(\mathrm{RTMCPCRUS}_y+\mathrm{RTRDPARUS}_y)
+$$
+
+| Term | Meaning | Unit |
+|---|---|---|
+| $P$ | RTMCPCRU, the 15-minute Reg-Up price (6.6.1.6(1), p. 6-151) | \$/MW per hour |
+| RTMCPCRUS, RTRDPARUS | MCPC and deployment adder of SCED interval $y$ | \$/MW per hour |
+| RNWF | The interval's share of the 15 minutes, by seconds | none |
+| RTRUAWD, PCRUR | Real-time and day-ahead award of resource $r$ | MW |
+| RTMCPCRUR | The same price, weighted by award × seconds for resource $r$ | \$/MW per hour |
+| DASARUQ | Self-arranged quantity | MW |
+| RUTP, RUTS | Reg-Up trades bought and sold | MW |
+
+   Reg-Down (6.7.2.3), RRS (6.7.2.4), Non-Spin (6.7.2.5) and ECRS (6.7.2.6) have the same form. A day-ahead award with no resource behind it is charged back in full, $\tfrac14\,\mathrm{DARUOAWD}\,P$. The day-ahead leg, award times day-ahead MCPC, still rests on the monitor (p. A-4).
+
+3. **Source.** *RDPA.* The price of the pricing run minus the price of the dispatch, a "positive difference" (6.5.7.3.1(2)(o) and (p)). During firm load shed under EEA Level 3 it is VOLL minus the SCED price. *Who pays.* 6.7.1 (p. 6-317) shares the day-ahead AS cost by real-time hourly load ratio share, and 6.7.3 (p. 6-343) charges the net of the real-time amounts to load by the same share. *Energy price.* $\mathrm{RTSPP}=\max\big(-251,\ \sum_y\mathrm{RNWF}_y(\mathrm{RTLMP}_y+\mathrm{RTRDPA}_y)\big)$ (6.6.1.1, p. 6-139). All **[P]**, read 2026-12-28.
 
 4. **How it differs between markets.** This is the same two-settlement structure NYISO's tariff uses for regulation and reserves. ISO-NE's day-ahead product adds a strike-price close-out.
 
-5. **Worked example** **[C]**. Prices are real averages, Reg-Up \$3.57 day-ahead and \$1.20 real-time, 2025-12-05 through February 2026 (Table A2, which misprints the start as "December 5, 2026") **[P]**. MW are illustrative: 50 MW day-ahead, 40 MW real-time. $50\times 3.57=178.50$; $(40-50)\times 1.20=-12.00$; net **\$166.50** for the hour.
+5. **Worked example** **[C]**. Prices are real averages, Reg-Up \$3.57 day-ahead and \$1.20 real-time, 2025-12-05 through February 2026 (Table A2, which misprints the start as "December 5, 2026") **[P]**. MW are illustrative: 50 MW day-ahead, 40 MW real-time. Day-ahead credit $50\times 3.57=178.50$. Per 15 minutes $\mathrm{RTRUIMBAMT}=-(\tfrac14\cdot40\cdot1.20-\tfrac14\cdot50\cdot1.20)=+3.00$, a charge, so \$12.00 for the hour; net **\$166.50**. The result is unchanged by the 2026-12-28 correction.
 
 6. **Published data.** As in 1.2.
 
@@ -169,20 +207,20 @@ Measured outcomes since go-live, 2025-12-05 through February 2026 **[P]** — [E
 
 ### Inferences
 - **The adder and the ASDC are the same idea in different places.** Under the adder, value was computed after dispatch and could not change dispatch. Under ASDCs it sits in the objective, so the optimizer trades energy against reserves. Same economics, different behaviour during tight hours.
-- **The AORDC constraint turns NSRS into the residual.** Because the aggregate is fixed at 10,000 MW while the AS Plan is often smaller, the last curve absorbs the gap. For a data product, NSRS awards above plan are a modelling artefact to flag, not a sign of tightness.
+- **The AORDC constraint turns NSRS into the residual.** The curve runs to 10,702 MW at a VOLL of \$5,000 while the AS Plan is smaller, and the last curve absorbs the rest at low prices. A plan of 8,600 MW leaves 2,102 MW, from \$3.07 down to \$0.01 (corrected 2026-12-28 from 1,400 MW at the floor). For a data product, NSRS awards above plan are a modelling artefact to flag, not a sign of tightness.
 - **For a price forecaster, the old `RTORPA` history has no direct continuation.** Any backtest crossing 2025-12-05 needs a regime flag. The monitor says it can no longer produce the adder series at all.
-- **\$15 is a real price signal in calm hours.** With shortage prices floored at \$15 on the extended curve, LMP minus AS price can be a marginal offer while AS clears at \$15, as in my E4 row one. I have not measured how often this binds.
+- **\$15 can set the price when reserves sit just under the AS Plan.** The formula gives less than \$15 beyond 7,862 MW, so inside a larger plan the floor binds, as in the 51,800 MW row of E4. The remainder above the plan has no floor. I have not measured how often this binds.
 
 ### Gaps
-- ERCOT's current ORDC methodology text, the seasonal $\mu,\sigma$ tables and breakpoints actually used in 2014 to 2025. I recall later changes (a shift in the LOLP mean by a fraction of $\sigma$ and a higher $X$), but I could not confirm any of them from a readable source, so I did not use them as facts.
-- The numeric AORDC and ASDCs, NPRR 1268 and 1269 text, and how the \$5,000 cap binds when energy offers are added to a \$5,000 ASDC point. My E4 curve is invented apart from two numbers.
+- The seasonal $\mu,\sigma$ in numbers. ERCOT's table NP6-576-ER is no longer served, and the 2026 biennial report plots the values (PDF p. 55, Figure 32) without printing them. The later $X$, VOLL and mean shifts are confirmed, see Calculation 1.1.
+- Closed 2026-12-28: the numeric AORDC, the split into ASDCs, the floor and the cap (Calculation 1.2).
 - Whether the CDR schema on GitHub still reflects production after RTC+B.
-- Who bears AS costs after RTC by exact charge type.
+- Closed 2026-12-28: who bears AS costs after RTC (Calculation 1.3). Still open: the protocol section that pays the day-ahead AS award.
 
 ## How do PJM, MISO, NYISO, ISO-NE, CAISO and SPP price reserve shortages, including penalty factors and demand curves?
 
 ### Takeaway
-Five of the six put a soft reserve requirement inside the dispatch, so a shortage sets a shadow price that flows into LMP: PJM two steps at \$850 and \$300, MISO an LOLP curve floored at \$600 and \$1,100 and capped at \$6,000, NYISO ten steps from \$20 to \$750, ISO-NE constants of \$50 to \$1,500 plus a capacity performance charge, SPP scarcity factors up to \$1,100. CAISO's tariff could not be reached, so its values are unconfirmed.
+Five of the six put a soft reserve requirement inside the dispatch, so a shortage sets a shadow price that flows into LMP: PJM two steps at \$850 and \$300, MISO a flat \$600 step and, below the largest contingency, an LOLP curve held between \$1,100 and \$6,000 (corrected 2026-12-28, see Calculation 2.2), NYISO ten steps from \$20 to \$750, ISO-NE constants of \$50 to \$1,500 plus a capacity performance charge, SPP scarcity factors up to \$1,100. CAISO's tariff could not be reached, so its values are unconfirmed.
 
 ### Cited Findings
 
@@ -190,9 +228,9 @@ Five of the six put a soft reserve requirement inside the dispatch, so a shortag
 
 | Market | Curve shape | Top reserve price in the rule | Additive across products? | Energy offer cap | Source date |
 |---|---|---|---|---|---|
-| ERCOT | Sloped per product, sum fits fixed AORDC | \$5,000 per monitor | Co-optimized | \$5,000 HCAP | Rule current; RTC 2025-12-05 |
+| ERCOT | Sloped per product, together equal to a fixed AORDC above 3,000 MW | Reserve prices capped at VOLL, \$5,000 | Co-optimized | \$5,000 day-ahead, \$2,000 real-time | Nodal Protocols 2026-12-01. Corrected 2026-12-28 |
 | PJM | 2 steps per service | \$850; sync price capped at \$1,700 | Yes, capped | \$2,000 | M11 Rev. 137, 2026-07-28 |
-| MISO | $35{,}000\times$ LOLP, floors \$600 and \$1,100, cap \$6,000 | \$6,000 ORDC; LMP cap \$10,000 | Yes, sum capped at VOLL | \$2,000 hard | BPM-002-r26, 2025-09-30 |
+| MISO | Flat \$600 from the requirement down to the MSSC; below it $35{,}000\times$ LOLP, held between \$1,100 and \$6,000. Corrected 2026-12-28 | \$6,000 ORDC; LMP cap \$10,000 | Yes, sum capped at VOLL | \$1,000, up to \$2,000 if verified | Schedule 28 (46.0.0), 2026-08-04; BPM-002-r27, 2026-09-30 |
 | NYISO | Steps by location | \$750 NYCA 30-min and 10-min, \$775 spin | Yes, cascaded | not read | MST pages 2026-09-16 |
 | ISO-NE | Constants (RCPF) | \$1,500 ten-minute | Yes, cascaded | not read | MR1 pages 2026-11-01 |
 | SPP | Factor × cap | \$1,100 contingency; \$600 regulation | Yes, stated as additive | \$1,000 safety net; \$2,000 virtual | Protocols v120, 2026-10-16 |
@@ -238,14 +276,14 @@ $$
 
 5. **Worked example, illustrative, solved with HiGHS** **[C]**. Case E5. LSC 1,210 MW, the M11 figure; $k=1.2$ gives SR 1,452, PR 2,178, M30 3,000 reliability MW, each plus 190 extended. Units: U1 40,000 MW at \$35 can give 1,000 MW of sync; U2 2,000 MW at \$60 can give 800 MW. Offline: 800 MW non-sync, 1,000 MW secondary, offered at zero.
 
-   | Load | Sync | $\pi_{SR}$ | $\pi_{PR}$ | $\pi_{30}$ | Raw SRMCP | Capped SRMCP | NSRMCP | SecRMCP | LP LMP | LMP after cap |
+   | Load | Sync | $\pi_{SR}$ | $\pi_{PR}$ | $\pi_{30}$ | Raw SRMCP | Capped SRMCP | NSRMCP | SecRMCP | LP LMP | LMP after the \$3,700 ceiling |
    |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
    | 40,000 | 1,642 | 25 | 0 | 0 | 25 | 25 | 0 | 0 | 60 | 60 |
    | 40,500 | 1,500 | 300 | 300 | 0 | 600 | 600 | 300 | 0 | 635 | 635 |
-   | 40,750 | 1,250 | 850 | 850 | 300 | 2,000 | 1,700 | 1,150 | 300 | 2,035 | **1,735** |
-   | 41,100 | 900 | 850 | 850 | 850 | 2,550 | 1,700 | 1,275 | 850 | 2,585 | **1,735** |
+   | 40,750 | 1,250 | 850 | 850 | 300 | 2,000 | 1,700 | 1,150 | 300 | 2,035 | **2,035** |
+   | 41,100 | 900 | 850 | 850 | 850 | 2,550 | 1,700 | 1,275 | 850 | 2,585 | **2,585** |
 
-   The first row has no shortage, and the \$25 is pure opportunity cost: U1 gives up energy margin $60-35$. In row 3, $2{,}035=35+850+850+300$. Removing the \$300 above the cap gives \$1,735, the marginal \$35 offer plus \$1,700. A resource paid sync reserve at the cap for 100 MW over one interval earns $100\times 1{,}700/12=$ **\$14,166.67**.
+   The first row has no shortage, and the \$25 is pure opportunity cost: U1 gives up energy margin $60-35$. In row 3, $2{,}035=35+850+850+300$. The reserve caps limit what reserve is paid, not LMP. The energy component keeps the full sum of the shadow prices, and only its own \$3,700 ceiling can cut it, applied to the pricing run's result outside the optimization **[P]** — [PJM, 2023-03-07, pp. 4-6](https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf); [IMM Q3 2026, section 3, PDF p. 130](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf). Corrected 2026-12-28: rows 3 and 4 gave \$1,735. A resource paid sync reserve at the cap for 100 MW over one interval earns $100\times 1{,}700/12=$ **\$14,166.67**.
 
 6. **Published data.** Data Miner 2 feeds `reserve_market_results` and `da_reserve_market_results`, with fields including `service`, `mcp`, `mcp_capped`, `reg_ccp`, `reg_pcp`, `as_req_mw`, `total_mw`, `as_mw` **[S]** — [gridstatus client code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/pjm.py). M11 names `http://dataminer2.pjm.com/feed/ancillary_services_fivemin_hrl` **[P]**. `https://dataminer2.pjm.com/feed/ancillary_services_fivemin_hrl` returned the page shell, 200, and `https://api.pjm.com/api/v1/ancillary_services_fivemin_hrl?rowCount=1` returned 403 with no key **[L]**. How often: 102 five-minute intervals with shortage pricing on 23 days in January to June 2026, 40 of them in the cold weather including Winter Storm Fern, while 2,330 intervals had at least one RT SCED solution short **[P]** — [IMM Q2 2026, section 3](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec3.pdf).
 
@@ -255,11 +293,10 @@ $$
 
 1. **What it produces, who pays.** MCPs for Regulating, Spinning and Supplemental Reserve, Up and Down Ramp Capability and Short-Term Reserve, for each Reserve Zone and dispatch interval. Under scarcity, "the Demand Curve sets the price and the supply curve determines the amount supplied". Settlement in the Market Settlements guide: amounts are paid to the Asset Owner and costs distributed by the Cost Distribution charge types **[P]** — [BPM-002-r26 section 5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029-r59, effective 2026-07-01](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip).
 
-2. **Formula** **[P]** — BPM-002-r26 sections 5.2.1, 5.2.2, 5.2.3. The clamp below is how I write the prose rule; the actual LOLP table sits in Tariff Schedule 28, which I did not read.
+2. **Formula** **[P]** — [Tariff Schedule 28](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) Section III (46.0.0, effective 2026-08-04) for the curve, BPM-002-r27 section 5.2.3 for the price sums. The cases form is how I write the prose rule. Corrected 2026-12-28: LOLP enters only below the MSSC. The earlier version took the higher of \$600 and $35{,}000\times$ LOLP between the MSSC and the requirement, where the tariff sets a flat \$600. The tariff names the LOLP curve but prints no table; MISO charted it in its [filing of 2026-06-01, PDF p. 18](https://cdn.misoenergy.org/2026-06-01%20Docket%20No.%20ER26-2705-000761282.pdf).
 
 $$
-\mathrm{ORDC}(R)=\begin{cases}0 & R\ge Req\\ \min\Big\{6{,}000,\;\max\big[f(R),\;35{,}000\cdot\mathrm{LOLP}(R)\big]\Big\} & R<Req\end{cases}
-\qquad f(R)=\begin{cases}600 & R\ge MSSC\\ 1{,}100 & R<MSSC\end{cases}
+\mathrm{ORDC}(R)=\begin{cases}0 & R\ge Req\\ 600 & MSSC\le R<Req\\ \min\Big\{6{,}000,\;\max\big[1{,}100,\;35{,}000\cdot\mathrm{LOLP}(R)\big]\Big\} & R<MSSC\end{cases}
 $$
 
 $$
@@ -274,9 +311,9 @@ $$
 |---|---|---|
 | Market-wide Operating Reserve | As above | Stepped in SCED |
 | Regulating Reserve | $\max(100,\ \text{Monthly Average Peaker Proxy Price})$ | Zero at or above requirement |
-| Regulating plus Spinning | \$65 from 90% to 100% of requirement, \$98 below 90% | Three steps with \$0 |
-| Up Ramp Capability | \$5 | Reserve zone minimum \$20 |
-| Short-Term Reserve | \$100 | One step |
+| Regulating plus Spinning | \$98 for any shortage since 2026-08-04 | One step, [Tariff Schedule 28](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) V (46.0.0), 196 FERC ¶ 61,099. Corrected 2026-12-28; before that date \$65 applied from 90% to 100% of requirement |
+| Up Ramp Capability | \$5 to \$96 since 2026-08-04 | The higher of Pricing VOLL × LOLP and \$98 × the probability of missing the Regulating plus Spinning requirement, Schedule 28 VI (46.0.0), 196 FERC ¶ 61,099. Corrected 2026-12-28 from \$5. Reserve zone minimum \$20 (BPM-002-r27, 5.2.2.5) |
+| Short-Term Reserve | \$500 below 2,500 MW cleared, \$478 to 2,600, \$434 to 2,800, \$394 to 2,900, \$393 to 3,000, \$100 from there to the requirement | Six steps, Schedule 28 VIII (46.0.0). Corrected 2026-12-28 from one \$100 step |
 
 | Term | Meaning | Unit |
 |---|---|---|
@@ -288,7 +325,7 @@ $$
 | System VOLL | \$35,000, ORDC scaling, from a composite \$36,888 | \$/MWh |
 | $MSSC$ | Most severe single contingency | MW |
 
-3. **Source and wording.** "There are two kinds of Value of Lost Load: (1) Value of Lost Load – Pricing (Pricing VOLL), which defaults to \$10,000/MWh to be used as a price cap and an administrative price; and (2) Value of Lost Load - System (System VOLL) which shall be equal to \$35,000/MWh to be used to scale the ORDC." Circuit breakers cut Pricing VOLL to \$5,000 after four hours of EEA3 load shedding or when shortage persists at the day-ahead close, then to \$2,000 at a further close. The \$600 floor is the \$500 minimum Tier I emergency floor plus the \$100 contingency reserve offer cap. Revision r26, effective 2025-09-30, says it "contains updates for VOLL and UDE" **[P]** — [BPM-002-r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). The monitor confirms that MISO reformed the curves "to reflect a value of lost load of \$35,000 per MWh, capped at \$10,000 per MWh for deep shortages" **[S]** — [MISO IMM, 2025 State of the Market](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf).
+3. **Source and wording.** "There are two kinds of Value of Lost Load: (1) Value of Lost Load – Pricing (Pricing VOLL), which defaults to \$10,000/MWh to be used as a price cap and an administrative price; and (2) Value of Lost Load - System (System VOLL) which shall be equal to \$35,000/MWh to be used to scale the ORDC." Circuit breakers cut Pricing VOLL to \$5,000 after four hours of EEA3 load shedding or when shortage persists at the day-ahead close, then to \$2,000 at a further close. The \$600 step is the \$500 minimum Tier I emergency floor plus the \$100 contingency reserve offer cap. Revision r26, effective 2025-09-30, says it "contains updates for VOLL and UDE" **[P]** — [BPM-002-r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). The monitor confirms that MISO reformed the curves "to reflect a value of lost load of \$35,000 per MWh, capped at \$10,000 per MWh for deep shortages" **[S]** — [MISO IMM, 2025 State of the Market](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf).
 
    Two errors in the document set, so nobody copies them. Attachment D section 7.3.7 still says VOLL "is currently set at \$3,500 per MWh". Section 5.2.2.1 gives the minimum Tier II floor as \$1,100 in one sentence where section 5.2 gives \$1,000; \$1,000 plus \$100 is what yields the \$1,100 step **[P]** — same zip.
 
@@ -300,8 +337,8 @@ $$
 
    | Cleared reserve | LOLP | $35{,}000\times$LOLP | ORDC price | Which term sets it | LMP with \$60 energy, \$3 reserve offer |
    |---:|---:|---:|---:|---|---:|
-   | 2,300 | 0.0053 | 186 | \$600 | Floor | \$657 |
-   | 1,500 | 0.0478 | 1,673 | \$1,673 | LOLP | \$1,730 |
+   | 2,300 | 0.0053 | 186 | \$600 | Flat step | \$657 |
+   | 1,500 | 0.0478 | 1,673 | \$600 | Flat step; still above the MSSC. Corrected 2026-12-28 from \$1,673 and \$1,730 | \$657 |
    | 1,050 | 0.1217 | 4,259 | \$4,259 | LOLP, floor \$1,100 not binding | \$4,316 |
    | 400 | 0.3284 | 11,493 | \$6,000 | Cap | \$6,057 |
 
@@ -958,7 +995,7 @@ $$
 
    $t$ counts 4-second samples, $O_0$ is initial output, and the formula is my compact writing of the Protocols' steps. 75 is the number of 4-second samples in 5 minutes, 150 in 10 minutes. Movement opposite to the instruction counts as negative mileage, and the interval total cannot be below zero.
 
-3. **Source.** Settlement formulas are in the Settlements User Guide sections 2.7.4 and 2.7.5, which I did not read, and terms are in Attachment AE. Mileage offer floors are \$0 (section 8.2.5).
+3. **Source.** Settlement formulas are in the [Settlements Calculation Guide 3.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) (2026-09-17), sections 2.6.4 and 2.7.4 for Reg-Up, read 2026-12-28; the lesson `regulasyon-diger` works them. Mileage settles at the instructed value when the actual is within the Regulation Mileage Operating Tolerance, 5% in [Attachment AE 1.1 R](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/11933.pdf) (page effective 2026-12-15), and at the actual value otherwise. Corrected 2026-12-28 from "which I did not read". Mileage offer floors are \$0 (section 8.2.5).
 
 4. **How it differs between markets.** SPP measures actual output; PJM's mileage ratio uses the requested signal and accuracy comes through the score.
 
@@ -1056,9 +1093,9 @@ $$
 | Market | Name | Fuel adjustment | Offer share scaled | Effect below threshold | Source |
 |---|---|---|---|---|---|
 | PJM | Net Benefits Threshold | Forward over spot, three fuels | 85% | "will not be compensated" | [P] M11, M28 |
-| SPP | Demand Reduction Threshold Price | Futures over spot, coal, gas, oil | 90% | Not read in Attachment AE | [P] SPP doc |
+| SPP | Demand Reduction Threshold Price | Futures over spot, coal, gas, oil | 90% | An offer may not be below it; dispatched DR is always paid LMP. Corrected 2026-12-28 from "Not read in Attachment AE" | [P] SPP doc; Attachment AE [3.9](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12255.pdf), [8.5.24](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12256.pdf), [8.6.21](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/12258.pdf); [Protocols 121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) 4.2.2.5 |
 | ISO-NE | Demand Reduction Threshold Price | Lesser of gas or heating oil index | Whole threshold | Offers below it are treated as equal to it | [P] MR1 |
-| MISO | Net Benefits Price Threshold | Not read | Not read | Cost falls on the LSE behind the DRR | [P] BPM-026 |
+| MISO | Net Benefits Price Threshold | Coal and gas prices are variables in a regression on historical offers | No fixed share | No energy credit when LMP is below it. Corrected 2026-12-28 from "Cost falls on the LSE behind the DRR" | [P] [Module C](https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf) 38.7.1, 39.3.2C, 40.3.3.4; BPM-026 |
 | NYISO | Monthly Net Benefit Threshold | "changes in fuel prices" | Not stated | Not cost-effective | [P] MST |
 
 5. **Worked examples** **[C]**.
@@ -1341,7 +1378,7 @@ Scale, at 49.77 TL/USD **[C]**: AFL 4,500 TL = \$90.41/MWh. The imbalance ceilin
 
 #### Code
 
-Run from the scratch directory, not the repository: `uv run --no-project --with scipy python scripts/lp_coopt.py`, and the same for `scripts/arith.py`. Versions: scipy 1.11.1, numpy 1.24.3, solver HiGHS through `linprog(method="highs")`.
+Run from the scratch directory, not the repository: `uv run --no-project --with scipy python scripts/lp_coopt.py`, and the same for `scripts/arith.py`. Versions: scipy 1.11.1, numpy 1.24.3, solver HiGHS through `linprog(method="highs")`. On 2026-12-28 case E5 and block C were corrected and both scripts run again with scipy 1.18.1; every other value is unchanged.
 
 `lp_coopt.py`:
 
@@ -1357,6 +1394,7 @@ A requirement written as -sum(r) <= -R therefore has shadow price  -marginal  in
 """
 import numpy as np
 from scipy.optimize import linprog
+from scipy.stats import norm
 import scipy
 print("scipy", scipy.__version__)
 
@@ -1481,11 +1519,21 @@ for L in [700, 950, 1060, 1120, 1170]:
 
 
 # ---------------------------------------------------------------------------
-# E4. ERCOT style: fixed AS awards (pre RTC) against co-optimization with a stepped ASDC (post RTC).
-# Curve below is ILLUSTRATIVE. Only the $15 floor is sourced (NPRR 1269) and the 10,000 MW length (AORDC).
+# E4. ERCOT style: fixed AS awards (pre RTC) against co-optimization with ERCOT's AORDC (post RTC).
+# Curve: Nodal Protocols 4.4.12(6), parameters of 2025-09-22 at a VOLL of 5,000, in 1 MW steps.
+# $15 floor inside an ILLUSTRATIVE 8,600 MW AS Plan. One aggregate product is a simplification.
 # ---------------------------------------------------------------------------
 BL = [("A", 50000, 25), ("B", 8000, 60), ("C", 1500, 300), ("D", 500, 1000)]
-ASDC = [(1000, 5000), (1000, 3000), (1000, 1000), (1000, 300), (1000, 100), (1000, 40), (4000, 15)]  # width MW, $/MW
+VOLL, X, MU, SIG, PLAN = 5000, 3000, 675, 1524, 8600
+
+
+def aordc(k):
+    return float(VOLL) if k < X else VOLL * norm.sf((k - X - MU) / SIG)
+
+
+ASDC, k = [], 1
+while aordc(k) >= 0.01:            # width MW, $/MW
+    ASDC.append((1, max(aordc(k), 15) if k <= PLAN else aordc(k))); k += 1
 
 
 def post_rtc(load):
@@ -1494,15 +1542,17 @@ def post_rtc(load):
     bounds = [(0, b[1]) for b in BL] + [(0, w) for w, p in ASDC]
     Aeq = [[1] * nb + [0] * ns]
     Aub = [[1] * nb + [1] * ns]       # energy plus cleared reserve cannot exceed total capacity
-    r = solve(c, Aub, [sum(b[1] for b in BL)], Aeq, [load], bounds)
-    return r, r.eqlin.marginals[0], -r.ineqlin.marginals[0]
+    return solve(c, Aub, [sum(b[1] for b in BL)], Aeq, [load], bounds)
 
 
-print("\n=== E4  ERCOT style. Blocks A 50,000@25 B 8,000@60 C 1,500@300 D 500@1000. Illustrative ASDC, floor $15 out to 10,000 MW")
-for L in [53800, 57500]:
-    r, lam, mu = post_rtc(L)
-    e = r.x[:4]; res = r.x[4:].sum()
-    print(f"load {L}: energy by block {[round(v) for v in e]}, reserves cleared {res:.0f} MW, LMP={lam:.2f}, AS price={mu:.2f}, LMP - AS price={lam-mu:.2f}")
+print("\n=== E4  ERCOT style. Blocks A 50,000@25 B 8,000@60 C 1,500@300 D 500@1000. AORDC at VOLL 5,000, plan 8,600 MW, floor $15")
+print(f"curve ends at {len(ASDC)} MW, left for Non-Spin {len(ASDC) - PLAN} MW, first step {ASDC[PLAN][1]:.2f}, last step {ASDC[-1][1]:.2f}")
+for L in [51800, 53800, 57500, 59400]:
+    r = post_rtc(L)
+    e = r.x[:4]; res = round(r.x[4:].sum())
+    lam = post_rtc(L + 1).fun - r.fun     # LMP: cost of one more MW of load
+    mu = ASDC[res - 1][1]                 # value of the last MW of reserve
+    print(f"load {L}: energy by block {[round(v) for v in e]}, reserves cleared {res} MW, LMP={lam:.2f}, AS price={mu:.2f}, LMP - AS price={lam-mu:.2f}, capped {min(lam, VOLL):.2f}")
 # pre RTC: 6,000 MW of AS sits on block B and cannot serve energy
 avail = [("A", 50000, 25), ("B", 2000, 60), ("C", 1500, 300), ("D", 500, 1000)]
 left = 53800
@@ -1543,15 +1593,16 @@ def pjm(load):
     return r, r.eqlin.marginals[0], [-m for m in r.ineqlin.marginals[:3]]
 
 
-print("load  | sync nsync sec | shadow SR PR 30 | raw SRMCP NSRMCP SecRMCP | capped SR NS Sec | LMP raw | LMP energy component with cap")
+print("load  | sync nsync sec | shadow SR PR 30 | raw SRMCP NSRMCP SecRMCP | capped SR NS Sec | LMP raw | LMP energy component, ceiling 3700")
 for L in [40000, 40500, 40750, 41100]:
     r, lam, (s1, s2, s3) = pjm(L)
     x = r.x
     sync = x[2] + x[3]
     rawS, rawN, rawT = s1 + s2 + s3, s2 + s3, s3
     capS, capN, capT = min(rawS, SYNC_CAP), min(rawN, NS_CAP), min(rawT, SEC_CAP)
-    # the LP dual is the uncapped LMP; removing the part of the sync price above the cap gives the capped energy component
-    lam_cap = lam - (rawS - capS)
+    # The reserve caps limit what reserve is paid. LMP keeps the full sum of the shadow prices; only the energy
+    # component's own ceiling, 2,000 + 2 * PEN1 = 3,700, can cut it after the pricing run. Corrected 2026-12-28.
+    lam_cap = min(lam, 2000 + SYNC_CAP)
     print(f"{L} | {sync:5.0f} {x[4]:4.0f} {x[5]:5.0f} | {s1:4.0f} {s2:4.0f} {s3:4.0f} | {rawS:6.0f} {rawN:6.0f} {rawT:6.0f} | {capS:6.0f} {capN:6.0f} {capT:6.0f} | {lam:7.0f} | {lam_cap:7.0f}")
 
 
@@ -1604,17 +1655,20 @@ Identity test, for each unit with g>0 and 0<r<Rmax:  reserve price = reserve off
   load 1120, unit B: 2 + (1033.00 - 35) = 1000.00  vs price 1000.00
   load 1170, unit C: 3 + (1077.00 - 80) = 1000.00  vs price 1000.00
 
-=== E4  ERCOT style. Blocks A 50,000@25 B 8,000@60 C 1,500@300 D 500@1000. Illustrative ASDC, floor $15 out to 10,000 MW
-load 53800: energy by block [50000, 3800, 0, 0], reserves cleared 6200 MW, LMP=75.00, AS price=15.00, LMP - AS price=60.00
-load 57500: energy by block [50000, 7500, 0, 0], reserves cleared 2500 MW, LMP=1060.00, AS price=1000.00, LMP - AS price=60.00
+=== E4  ERCOT style. Blocks A 50,000@25 B 8,000@60 C 1,500@300 D 500@1000. AORDC at VOLL 5,000, plan 8,600 MW, floor $15
+curve ends at 10702 MW, left for Non-Spin 2102 MW, first step 3.07, last step 0.01
+load 51800: energy by block [50000, 1800, 0, 0], reserves cleared 8200 MW, LMP=75.00, AS price=15.00, LMP - AS price=60.00, capped 75.00
+load 53800: energy by block [50000, 3800, 0, 0], reserves cleared 6200 MW, LMP=303.89, AS price=243.89, LMP - AS price=60.00, capped 303.89
+load 57500: energy by block [50000, 7500, 0, 0], reserves cleared 2500 MW, LMP=5060.00, AS price=5000.00, LMP - AS price=60.00, capped 5000.00
+load 59400: energy by block [50000, 8000, 1400, 0], reserves cleared 600 MW, LMP=5300.00, AS price=5000.00, LMP - AS price=300.00, capped 5000.00
 pre RTC, load 53800, AS fixed on B: system lambda before adders = 1000
 
 === E5  PJM style. LSC 1210; SR reliability 1452; PR reliability 2178; 30-min reliability 3000; extended +190
-load  | sync nsync sec | shadow SR PR 30 | raw SRMCP NSRMCP SecRMCP | capped SR NS Sec | LMP raw | LMP energy component with cap
+load  | sync nsync sec | shadow SR PR 30 | raw SRMCP NSRMCP SecRMCP | capped SR NS Sec | LMP raw | LMP energy component, ceiling 3700
 40000 |  1642  800  1000 |   25    0    0 |     25      0      0 |     25      0      0 |      60 |      60
 40500 |  1500  800  1000 |  300  300    0 |    600    300      0 |    600    300      0 |     635 |     635
-40750 |  1250  800  1000 |  850  850  300 |   2000   1150    300 |   1700   1150    300 |    2035 |    1735
-41100 |   900  800  1000 |  850  850  850 |   2550   1700    850 |   1700   1275    850 |    2585 |    1735
+40750 |  1250  800  1000 |  850  850  300 |   2000   1150    300 |   1700   1150    300 |    2035 |    2035
+41100 |   900  800  1000 |  850  850  850 |   2550   1700    850 |   1700   1275    850 |    2585 |    2585
 
 === E6  PJM style regulation clearing, requirement 550.0 effective MW, historic mileage 12.0
 R1 battery  MW  200 perf 0.95 eff  190.0  adjCap  18.947 adjLOC   0.000 adjMile  1.263  rank  20.211
@@ -1659,11 +1713,11 @@ print("DA credit", qda*da, " RT balance", (qrt-qda)*rt, " net for the hour", qda
 
 print("\n=== C  MISO ORDC shape. LOLP here is a made-up normal curve, MISO's own curve is a Monte Carlo result")
 def miso_ordc(R, req, mssc, sigma=900, svoll=35000):
+    # Tariff Schedule 28 III (46.0.0): flat 600 from the requirement down to the MSSC, LOLP only below it. Corrected 2026-12-28.
     if R >= req: return 0.0, 0.0
     L = 1 - norm.cdf(R, 0, sigma)
-    raw = svoll*L
-    floor = 1100 if R < mssc else 600
-    return L, min(6000, max(floor, raw))
+    if R >= mssc: return L, 600
+    return L, min(6000, max(1100, svoll*L))
 for R in [2300, 1500, 1050, 400]:
     L, p = miso_ordc(R, 2400, 1100)
     print(f"R={R}: LOLP={L:.4f} 35000*LOLP={35000*L:.0f} ORDC price={p:.0f}  LMP with $60 energy offer and $3 reserve offer={60+p-3:.0f}")
@@ -1836,7 +1890,7 @@ DA credit 178.5  RT balance -12.0  net for the hour 166.5
 
 === C  MISO ORDC shape. LOLP here is a made-up normal curve, MISO's own curve is a Monte Carlo result
 R=2300: LOLP=0.0053 35000*LOLP=186 ORDC price=600  LMP with $60 energy offer and $3 reserve offer=657
-R=1500: LOLP=0.0478 35000*LOLP=1673 ORDC price=1673  LMP with $60 energy offer and $3 reserve offer=1730
+R=1500: LOLP=0.0478 35000*LOLP=1673 ORDC price=600  LMP with $60 energy offer and $3 reserve offer=657
 R=1050: LOLP=0.1217 35000*LOLP=4259 ORDC price=4259  LMP with $60 energy offer and $3 reserve offer=4316
 R=400: LOLP=0.3284 35000*LOLP=11493 ORDC price=6000  LMP with $60 energy offer and $3 reserve offer=6057
 

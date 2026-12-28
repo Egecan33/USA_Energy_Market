@@ -7,7 +7,7 @@ State of knowledge as of 2026-11-01. This note audits [13-calc-capacity-adequacy
 **Bottom line.**
 - The arithmetic in the four notes is very good: 526 checks, one trivial rounding miss, and every optimization re-solved to the same answer.
 - The risk is in stale or incomplete inputs. The worst case is a headline number that has been out of date for two months.
-- **ISO-NE's Performance Payment Rate is \$3,500/MWh, not \$9,337/MWh, for any interval after 2026-08-31.** Everything in note 13 built on \$9,337 is overstated by a factor of 2.67.
+- **ISO-NE's Performance Payment Rate is \$3,500/MWh, not \$9,337/MWh, for any interval after 2026-08-31.** Everything note 13 built on \$9,337 was overstated by a factor of 2.67. Note 13 has used \$3,500 since 2026-12-28.
 - Six corrections change a bill or settlement figure (C1 to C6). Start there.
 
 **How the sources were handled.** PDFs were converted with my own `pdftotext -layout` run. Where a same-day copy already existed in the shared scratchpad, I confirmed by HEAD request that the live file had the identical byte size before using it (log below). No code from the notes was reused. Inputs came from the notes, and every formula was rewritten.
@@ -141,7 +141,7 @@ Ordered by effect on a real number. Each entry overrides the note it names.
 
 ### C1. ISO-NE Performance Payment Rate is \$3,500/MWh, not \$9,337/MWh (high)
 
-- **Note 13 says:** \$9,337/MWh in its Takeaway, Calculation 5.2, the PJM and ISO-NE table, and the first Inference.
+- **Note 13 said:** \$9,337/MWh in its Takeaway, Calculation 5.2, the PJM and ISO-NE table, and the first Inference. Update 2026-12-28: it now uses \$3,500 in the first three places, has withdrawn that Inference, and names \$9,337 only as the earlier rate.
 - **Source:** Market Rule 1 III.13.7.2.5, pages stamped "Effective Date: 10/1/26 – Docket No. ER26-3379-000": "For the period beginning on June 1, 2025 and ending on August 31, 2026, the Capacity Performance Payment Rate shall be \$9337/MWh. Thereafter, the Capacity Performance Payment Rate shall be \$3500/MWh." **[P]**
 - **Conflict to know about:** ISO-NE's FCM parameter page, fetched the same day, still lists 9,337 for CCP 2026-27 **[L]**. A tariff outranks a web table, so I use \$3,500. I did not read the filing that changed the rate. Confirm with ISO-NE before settling real money.
 - **Turkish comparison:** the closest term remains KÜPST (baseline section 6).
@@ -214,9 +214,9 @@ $$3.2966+1.7194+0.1101+0.3660+0.1217-0.0070+0.0830=5.6898\ \text{¢/kWh}$$
 | ADFIT | −0.0070 | Former Central area only |
 | Mobile TEEE | 0.0830 | Effective 2026-09-01 |
 | NDC | 0.0186 | "**only billed in the month of June**", so not in a November bill |
-| TC-3 Refund | −0.1801 | Effective 2026-01-30, for "the term that this schedule is in effect". The broker figure omits it |
+| TC-3 Refund | −0.1801 | Effective 2026-01-30, for "the term that this schedule is in effect". The broker figure omits it. Zero since 2026-04-30, read 2026-12-28 in the [2026-11-06 edition](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf), §6.1.1.2.1.1 **[P]** |
 
-- **Corrected bill at 1,000 kWh:** **\$60.14**, or **\$58.34** if the TC-3 Refund is still running. Its end date is not stated in what I read.
+- **Corrected bill at 1,000 kWh:** **\$60.14**. Update 2026-12-28: this entry also gave \$58.34 in case the TC-3 Refund was still running. It is not: the rider has stood at zero for every class since 2026-04-30 **[P]** — [AEP Texas tariff, 2026-11-06 edition, §6.1.1.2.1.1](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf)
 - With the note's illustrative 9.5¢ energy: \$155.14, wires 38.8%. Note 15's \$153.16 is low by \$1.98.
 
 ### C5. The 12CP comparison uses the wrong rate (high)
@@ -234,7 +234,7 @@ Illustrative, 75,000 MW and 62,000 MW, both my assumptions: rate \$7.205/kW-mont
 | New large load, 100 MW | \$7.15M | **\$8.65M** |
 | Rise for the curtailer against \$0.71M | About 5× | **About 6.2×** |
 
-The direction of the note's conclusion stands, and the size was understated. Whether the 12CP rule was adopted remains unconfirmed.
+The direction of the note's conclusion stands, and the size was understated. Update 2026-12-28: [T&D World](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge) reports that the PUCT adopted 12CP on 2026-12-17 **[S]**. No official text was found on ercot.com on 2026-12-28, and the PUCT order was not read. The formula above is the method as proposed, §25.192(b)(2)-(4), p. 10 of the [proposal](https://www.ercot.com/files/docs/2026/07/23/PUCT-Project-58000-pfp_adopted-9-July-2026.pdf) **[P]**. It sets no calendar date: 12CP begins with the order in the next docket that sets the annual transmission charges (§25.192(l), p. 26).
 
 ### C6. PJM Bonus Performance formula omits the scheduling cap (high)
 
@@ -335,7 +335,7 @@ The winner does not change.
 | l | 16 Calc 1.1 | Evening row "Not read" | 6:15 p.m. received, 6:30 p.m. quick response, 8:30 p.m. confirmations, TGP GT&C Art. IV **[P]** |
 | m | 15 Calc 6 | 4CP sum | §25.192(d) excludes coincident demand "attributable to wholesale storage load" **[P]** |
 | n | 14 Calc 12 | "Impossible" max values | **Explained:** RTO Deviation Max of 0.020 and 0.017 equal the Canceled Resources row, so the IMM's column is a print error. The averages are arithmetically consistent **[P]** |
-| o | 14 Calc 12 | \$3.12 as the hurdle | It is a simple mean of daily rates, and LOC alone peaked at \$31.756 in H1 2026. A typical day is likely far lower. It also omits the Dispatch Differential LOC rate, 0.002 on average, whose payers Table 4-14 does not list |
+| o | 14 Calc 12 | \$3.12 as the hurdle | It is a simple mean of daily rates, and the money is concentrated: January 2026 holds \$91.0m of the \$144.5m in H1 LOC credits (Table 4-6, PDF p. 13). A typical day is likely lower. The LOC maximum quoted here before is out, for the reason in row n. The sum also omits the Dispatch Differential LOC rate, 0.002 on average, which virtuals do not pay: M28 §5.3.6 charges it to real-time load and exports **[P]** |
 
 ### Cross-file definitions
 
@@ -354,23 +354,24 @@ Nothing below should be relied on without a further check. All access results ar
 
 | Item | Why | Effect |
 |---|---|---|
-| **Which Net CONE sets PJM's penalty rate after 2025/26** | Tariff §10A(e) says "for the LDA"; M18 §8.4A and §9.1.10 say RTO. The tariff outranks the manual, and the manual's revision note calls its text a correction | 2028/29: RTO \$3,130.45/MWh; ComEd \$5,544.74; DOM \$1,644.34 **[L]**. Large |
+| **Which Net CONE sets PJM's penalty rate after 2025/26** | Tariff §10A(e) says "for the LDA"; M18 §8.4A and §9.1.10 say RTO. The tariff outranks the manual, and the manual's revision note calls its text a correction. **Settled 2026-12-28:** RTO from 2026/27, accepted in 190 FERC ¶ 61,088, ER25-682, 2025-02-14 **[P]** | 2028/29: RTO \$3,130.45/MWh; ComEd \$5,544.74; DOM \$1,644.34 **[L]**. Large |
 | ISO-NE \$3,500 against the FCM page's 9,337 | Filing that set it not read. Rule text is clear | See C1 |
 | FERC acceptance of ER26-3379, the EL25-106 order, ER26-1556, and ER26-3515 (IRAS) | `ferc.gov` 403; PJM Inside Lines search 403 | Status only |
 | Whether PJM reposts 2029/30 curves with FRR subtracted | Not determinable before posting | See C2 |
 | PJM's 18.6% IRM for 2026/27 | No explanation found | See C11 |
-| 12CP adoption | Texas Register issues of 10-16 and 10-30 show none; 10-02, 10-09 and 10-23 returned 403 | Not proof of absence |
+| 12CP adoption | Texas Register issues of 10-16 and 10-30 show none; 10-02, 10-09 and 10-23 returned 403. **Update 2026-12-28:** [T&D World](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge) reports that the PUCT adopted 12CP on 2026-12-17 **[S]**. No official text was found on ercot.com on 2026-12-28, and the Texas Register issues of 12-18 and 12-25 did not carry it | PUCT order not read |
 | Henry Hub final settlement method | CME Rule 220 and procedures 403. VWAP of the last 30 minutes remains memory **[S]** | Anchor of gas settlement |
 | Inside FERC, Gas Daily and NGI index methods | Not retested; earlier refusals stand | Formulas remain "assumed form" |
 | ERCOT Protocols §7, CRR and PTP settlement | 403 | Monitor and summaries only |
 | CAISO CRR, convergence bids, EDAM | DNS failure | Unread |
 | California RA: slice-of-day rules, penalties, RAAIM | CPUC DNS failure | Note 13 Calc 3.6 stays a sketch |
 | NYISO manuals, Summer 2026 curve, peaker derating | DNS failure. Tariff points confirmed | Partial |
-| SPP deficiency formula | Attachment AA not read. PRM 16% summer, 36% winter, is **[S]** via NERC 2025 LTRA, which adds 17% and 38% for 2029 | Partial |
-| TC-3 Refund end date | Not stated in the sections read | \$1.80 on a 1,000 kWh bill |
+| SPP deficiency formula | Attachment AA not read. PRM 16% summer, 36% winter, is **[S]** via NERC 2025 LTRA, which adds 17% and 38% for 2029. **Read 2026-12-28:** [§14.2](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17057.pdf) and [§13](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17056.pdf), CONE \$139.85/kW-yr. The 16% and 36% are base PRMs; the accredited ones are 7.06% and 15.28% **[P]** | Closed; see note 13, Calculation 3.7 |
+| TC-3 Refund end date | Not stated in the sections read. **Read 2026-12-28:** zero for every class since 2026-04-30, [2026-11-06 edition](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf), §6.1.1.2.1.1 **[P]** | Closed; \$1.80 on a 1,000 kWh bill no longer applies |
 | ISO-NE's 5/60 in the score | The rule says output "during the interval" and pays in \$/MWh. 5/60 follows, but is not printed | Used as in note 13 |
 | 2028/29 PJM CC rating of 0.78 | Not re-read | Affects a 4.0× comparison |
-| Lazard's printed values, National Grid rates, CARB redline digits (100.60, 105.76, 81.00), SNG and EPNG beyond the rows above | Not re-read. Arithmetic rerun only | Note 15 already flags the redline |
+| Lazard's printed values, National Grid rates, SNG and EPNG beyond the rows above | Not re-read. Arithmetic rerun only | Open |
+| CARB redline digits (100.60, 105.76, 81.00) | **Read 2026-12-28** in [CARB's clean text](https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf), Table 7-1. All three match, but 81.00 is a default. The grid CI for 2026 is 65.07 ([CARB, 2026-03-17](https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/fuelpathways/comments/2026_elec_update.pdf)) | Closed; note 15 corrected |
 | Kirk, Margrabe and Turnbull-Wakeman papers | Not opened. Checked by Monte Carlo only | Low |
 | Payers of the Dispatch Differential LOC rate | Table 4-14 silent | About \$0.002/MWh |
 | H-26 Attachment 3 true-up interest | Not read. Regulation applies, see G5 | Low |
@@ -525,7 +526,7 @@ $F$ = \$2.28 customer + \$19.72 metering. $kW_{NCP}$: maximum 15-minute demand i
 | **Total** | | **13,772.97** |
 
 - That is 3.773¢/kWh before energy.
-- With the TC-3 Refund, −\$0.574924/kW on 1,120 kW, it is \$13,129.06.
+- The TC-3 Refund (−\$0.574924/kW on 1,120 kW) does not lower this bill: it has been zero since 2026-04-30. Corrected 2026-12-28; this line gave \$13,129.06 with the refund.
 - Correcting PF to 0.95 saves **\$689.95** a month. The ratchet sits above current demand here, so SRC and ADFIT do not move.
 
 **Published data.** Utility tariff books. **Turkish counterpart:** I found no customer-level 4CP-style charge. Check whether reaktif enerji rules cover the power factor case, which I did not read.

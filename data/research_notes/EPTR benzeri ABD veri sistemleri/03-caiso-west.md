@@ -245,7 +245,7 @@ gridstatus stamps real-time forecasts with fixed offsets before interval start: 
 **Price corrections**
 - **Report:** `PRC_CORR_GRP`, version 1, one trade date per request. Columns: `TRADE_DATE`, `HOUR_ENDING`, `INTERVAL`, `MARKET`, `AFFECTED_AREA`, `CORRECTION_METHOD`, `CORRECTION_COUNT`, `ENERGY_TYPECODE`, `CORRECTION_REASON`, `REPORT_GENERATED`. Markets include `DAM`, `RTD`, `RTPD`. Placeholder rows read "No records found for report." **[S, gridstatus]** — [caiso.py](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/caiso/caiso.py)
 - **Lag:** "A correction is typically generated several days to two weeks after the trade date, so `Report Generated` is the column to use" **[S, gridstatus]** — same.
-- **Windows:** the normal window is 3 business days for DAM and 5 for RTM. CAISO extended both to 10 for 180 days to stabilize EDAM **[S, press, citing CAISO's report]** — [REglobal, 2026-08-03](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/)
+- **Windows:** until the end of the third business day after the trading day for day-ahead prices, and of the fifth for real-time prices **[P]** — [tariff 35.2, p. 2](https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf). New entrants stretch this to 10 business days: day-ahead for at most 180 days after an EDAM entity's first trading day ([33.35, p. 96](https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf)), real-time for at most 90 days after an EIM entity's first day ([29.35, p. 96](https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf)) **[P]**. PacifiCorp's 180 days ended on 2026-10-28 at the latest; Portland General Electric's end on 2027-03-30 at the latest. The tariff does not say whether the longer window covers every area. Later changes need a FERC order, or a processing error logged inside the window: 20 business days, or 30 if an EDAM or EIM area was separated from the market ([35.3, pp. 2-4](https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf)) **[P]**. Read 2026-12-28; corrected from a [press report](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/) that gave 180 days for both markets.
 - **Causes reported in the first month:** incorrect shadow prices, intertie transfer capability constraint errors, GHG pricing defects, and OASIS reporting errors **[S, press]** — same.
 - **Malformed output:** a correction with several reasons puts an unquoted newline in the CSV. That broke parsing of trade date 2026-10-13 from 2026-10-23 until fixed **[S, gridstatus]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
 
@@ -253,12 +253,13 @@ gridstatus stamps real-time forecasts with fixed offsets before interval start: 
 
 | Source and date | Schedule |
 |---|---|
-| BPA 2018 on CAISO | "at least 3, and up to 7, versions": T+3B, T+12B, T+55B, T+9M, T+18M, T+33M, T+36M. A slide note reads "Meter Data Due!" beside T+48B; the layout is ambiguous **[S, BPA 2018]** — [EIM 101](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) |
-| BPA 2022 on CAISO | Meter data for the initial statement at T+7B, first recalculation at T+70B **[S, BPA 2022]** — [March 2022 workshop](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf) |
+| CAISO tariff, 2026-07-22 (in force) | T+9B and T+70B always. T+11M, T+21M and T+24M (234, 446 and 512 business days) if necessary. Invoices every Wednesday, due four business days later **[P]** — [Section 11, 11.29.7.1, p. 169; 11.29.10, pp. 189-190](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) |
+| BPA 2018 on CAISO, calendar of trading days 2018 to 2020 only | "at least 3, and up to 7, versions": T+3B, T+12B, T+55B, T+9M, T+18M, T+33M, T+36M. A slide note reads "Meter Data Due!" beside T+48B; the layout is ambiguous **[S, BPA 2018]** — [EIM 101](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf) |
+| BPA 2022 on CAISO | Meter data due at T+7B for the initial statement, first recalculation at T+70B **[S, BPA 2022]** — [March 2022 workshop](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf) |
 | BPA 2025 on EDAM | "settlement period of 24-months with five settlement statements" **[S, BPA 2025]** — [BPA policy](https://www.bpa.gov/-/media/Aep/projects/day-ahead-market/20250509-dam-final-policy.pdf) |
 | Markets+ Protocols v1.0 | S7, S53, S120 Calendar Days. Resettlements (`R200` means 200 days after) only for software or data error, a granted dispute, or a court or FERC order, up to 330 days, inside a 365-day tariff limit **[P]** — [Protocols](https://www.spp.org/Documents/73199/MarketsPlus%20Protocols%20-%20Combined%20-%20MPEC%20Approved%20as%20of%2020250131.pdf) |
 
-- **Null meter substitution:** when no meter data arrives at T+7B, "it is standard practice for CAISO to substitute the null values with the Total Expected Energy". This gives limited or no uninstructed imbalance on the initial statement, trued up at T+70B **[S, BPA 2022]** — [March 2022 workshop](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf)
+- **Null meter substitution:** when no meter data arrives at T+7B, "it is standard practice for CAISO to substitute the null values with the Total Expected Energy". This gives limited or no uninstructed imbalance on the initial statement, trued up at T+70B **[S, BPA 2022]** — [March 2022 workshop](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220331-eim-workshop.pdf). The tariff puts this fill in the T+9B statement: total expected energy for generation, scheduled demand for load, raised by 15% when actual system demand is more than 15% above schedule **[P]** — [11.29.7.1.1, pp. 169-170](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf)
 - **Cadence for a participant:** statements daily, invoices weekly from CAISO to BPA, then BPA's own monthly bill **[S, BPA 2022]** — [May 2022 workshop](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf)
 - **Markets+ price correction:** if notice comes later than 23:59 five calendar days after the operating day, FERC approval is needed first. Corrected DA results keep the original unit commitment and are provided "in the same manner as the original" in a downloadable file **[P]** — [Protocols](https://www.spp.org/Documents/73199/MarketsPlus%20Protocols%20-%20Combined%20-%20MPEC%20Approved%20as%20of%2020250131.pdf)
 
@@ -272,10 +273,10 @@ gridstatus stamps real-time forecasts with fixed offsets before interval start: 
 
 ### Gaps
 - Whether corrected prices overwrite values in `PRC_LMP`, and whether old values remain retrievable.
-- CAISO's current settlement calendar. My three sources are dated 2018, 2022 and 2025 and do not fully agree.
-- DA bid close time under EDAM, and whether the 180-day window ended or was renewed.
+- Answered 2026-12-28: CAISO's settlement calendar is in tariff [Section 11, 11.29.7.1, p. 169](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) **[P]**, first row of the table above.
+- DA bid close time under EDAM. The 180-day window question is answered under "Price corrections" above.
 - How often the network model changes PNode lists, and how retired nodes appear in history. I expect it to follow model releases, but I found no source.
-- Whether HASP prices settle anything in CAISO proper.
+- Answered 2026-12-28: HASP sets no settlement price **[P]** — [tariff 34.2.1, p. 8](https://www.caiso.com/documents/section-34-real-time-market-as-of-may-1-2026.pdf). An hourly intertie block accepted in HASP keeps its quantity and settles at the FMM price ([34.4, p. 12](https://www.caiso.com/documents/section-34-real-time-market-as-of-may-1-2026.pdf); [11.5, p. 32](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf)). The HASP schedule of a 15-minute bid is advisory, and the FMM replaces it ([34.2.2, p. 9](https://www.caiso.com/documents/section-34-real-time-market-as-of-may-1-2026.pdf)).
 
 ## What are the actual calculations, with a worked example each?
 
@@ -307,6 +308,8 @@ Base schedules themselves are not settled. "Imbalance" means every change from t
 | CC 64600 | FMM Instructed Imbalance Energy (IIE) | FMM schedule − base schedule | FMM LMP, MWh = MW / 4 |
 | CC 64700 | RTD Instructed Imbalance Energy | RTD dispatch − FMM schedule | RTD LMP, MWh = MW / 12 |
 | CC 64750 | RTD Uninstructed Imbalance Energy (UIE) | Meter − expected energy | RTD LMP, MWh = MW / 12 |
+
+CAISO published new charge codes and renumbered some existing ones when EDAM started on 2026-05-01, so the CAISO codes in this note are the numbers in BPA's 2018 and 2022 documents, and I have not read the new list **[S, BPA 2026]** — [BP-26E Record of Decision, 2026-11-10, PDF p. 13](https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/bp-26e-a-01-bp-26e-rod.pdf), read 2026-12-28.
 
 BPA's customer file states the same in formula form, with column letters **[S, BPA 2022]** — [generator example workbook](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/xxxxx-cust-name-gr-gen-resource-imbalance-cc64750-64600-64700-20220513-0611-td20220106-recalc70.xlsx). The data rows in that public example are blank, so only the formulas could be read:
 - `Uninstructed Imbalance Quantity = Meter − RT Expected Energy − FMM Expected Energy − Standard Ramping Energy − Base Schedule`
@@ -853,7 +856,7 @@ How to read these tables:
 | 2026-04-01 | SPP RTO West live. **WEIS discontinued.** EIA codes `SWPW`, `BHBA` added, `WACM`, `WAUW` retired | [P] [SPP](https://www.spp.org/western-services/rto-expansion/), [WEIS](https://www.spp.org/western-services/weis/), [EIA tables](https://www.eia.gov/electricity/930-content/EIA930_Reference_Tables.xlsx) |
 | 2026-04 | Nevada PUC approves NV Energy's EDAM plan for fall 2028 | [S, press] [Utility Dive](https://www.utilitydive.com/news/nevada-puc-nv-energy-caiso-edam-day-ahead-market/816690/) |
 | 2026-04-20 | gridstatus v0.36.0 adds Daily Storage Report and 7-Day RA Outlook | [S, gridstatus] [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md) |
-| 2026-05-01 | **EDAM and DAME live** with PacifiCorp. IR and RC data start. Price correction windows widened to 10 business days for 180 days, around launch | [S, press] [Utility Dive](https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/), [REglobal](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/); [S, gridstatus] |
+| 2026-05-01 | **EDAM and DAME live** with PacifiCorp. IR and RC data start. The day-ahead price correction window can be 10 business days for at most 180 days after each EDAM entity's first day (corrected 2026-12-28; real-time has its own rule, 90 days after EIM entry) | [P] [tariff 33.35](https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf), [29.35](https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf); [S, press] [Utility Dive](https://www.utilitydive.com/news/edam-is-solid-and-stable-so-far-says-caiso/819579/), [REglobal](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/); [S, gridstatus] |
 | 2026-06-01 | First "Western Energy Markets Observations" report | [S, press] [REglobal](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/) |
 | 2026-06-29 | Travis Kavulla joins BPA as Administrator | [S, press] [Utility Dive](https://www.utilitydive.com/news/bpa-bonneville-markets-plus-caiso-edam-kavulla/829789/) |
 | 2026-08-12 | CPUC staff question EDAM load adjustments | [S, press] [Utility Dive](https://www.utilitydive.com/news/caiso-load-balancing-edam-cpuc-staff-powerex/828142/) |
@@ -877,6 +880,6 @@ How to read these tables:
 
 ### Gaps
 - CAISO's own release notes and OASIS version history for 2025 and 2026.
-- The exact start date of the price correction window extension.
+- Answered 2026-12-28: the price correction extension has no single start date. It is counted from each entrant's first day; see "Price corrections" above.
 - Any 2026 changes to OASIS rate limits or retention.
 - The DMM 2025 annual report and any 2026 quarterly reports, none of which were reachable.

@@ -13,7 +13,7 @@ Three limits apply to everything below. Read them first.
 
 1. **No data host of either operator was reachable from here.** This machine geolocates to TR. ERCOT restricts all non-US traffic, and SPP's data hosts drop TCP from this network. Every price, file and header below comes from documents or SPP's own sample files, not from a live pull. I did not use a proxy or VPN to get around either block.
 2. **The web search budget ran out partway through.** The session limit was reached, and the harness said not to replace search by fetching through third-party readers, proxies or archives. So I stopped using the public archive at that point. Pages tagged [P-a] were fetched before that. Everything after came from sites I could reach directly: `developer.ercot.com`, GitHub, `spp.org`, the ERCOT market monitor, Cornell LII and PyPI.
-3. **ERCOT's Nodal Protocols were not read.** They are `.docx` files on `www.ercot.com`, which is blocked. So ERCOT's exact settlement formulas stay in Gaps, while SPP's formulas are verified from Protocols 119 and the Settlements Calculation Guide. The two markets are therefore not documented to the same depth here.
+3. **ERCOT's Nodal Protocols were not read for the first version of this note.** Update 2026-12-28: parts of Sections 2, 4 and 6 (edition of 2026-12-01) have since been read from another network, and the lines that carry that date rest on them. Everything else below still stands as of 2026-11-01. The protocols are `.docx` files on `www.ercot.com`, which is blocked. So ERCOT's exact settlement formulas stay in Gaps, while SPP's formulas are verified from Protocols 119 and the Settlements Calculation Guide. The two markets are therefore not documented to the same depth here.
 
 ## What public data systems does each operator run, and how do you start pulling from each?
 
@@ -263,8 +263,8 @@ Sources: **[P]** — [EWS LMP message](https://developer.ercot.com/applications/
 - **SPP's 5-business-day notice is the practical freeze for prices,** with later changes needing FERC approval. That is a useful analogue to Turkey's 4-hour SMF reconciliation, on a far longer clock.
 
 ### Gaps
-- ERCOT's DAM timing. No document I could reach gives offer close or posting time. From memory only: offers close about 10:00 and results about 13:30 Central. Verify before use.
-- ERCOT settlement cycle: Protocols Section 9, [blocked docx](https://www.ercot.com/files/docs/2023/06/01/09-080126_Nodal.docx). From memory only: DAM statements within days, RTM Initial, Final and True-Up around days 8 to 10, 55 and 180. Verify before use.
+- Answered 2026-12-28: DAM offers are due at 10:00 Central, and results come no later than 13:30 Central **[P]** — [Section 4, 4.5.1(1), p. 4-85; 4.5.2(1) and (2), p. 4-90](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx). Read on 2026-12-28 from another network.
+- Answered 2026-12-28: the DAM statement comes on the second Business Day. RTM Initial comes on day 5 (not 8 to 10), Final on day 55 and True-Up on day 180, or up to day 365 while meter data is missing; each moves to the next Business Day **[P]** — [Section 9, 9.2.4, 9.5.4, 9.5.5 and 9.5.8, pp. 9-5 to 9-18](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx).
 - How ERCOT resource and settlement point names change over time, and how to detect them.
 - How a repriced SPP file appears on the FTP: overwrite, new name, or a repricing folder. I could not look.
 - Whether SPP's RCode stays the same across days. The samples cover one day.
@@ -383,7 +383,7 @@ This comes on top of energy settlement, where the 30 MW deviation already settle
 #### 7. ERCOT offer caps and peaker net margin
 
 - Peaking Operating Cost: POC = 10 × the gas price index, $/MWh. Peaker Net Margin: PNM = Σ[(RTEP − POC) × (minutes in interval / 60)] for intervals with RTEP − POC > 0, from 1 January, posted daily **[P]** — [16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509)
-- Caps: LCAP $2,000/MWh and HCAP $5,000/MWh. The cap starts each year at HCAP and falls to LCAP for the rest of the year once PNM exceeds three times the cost of new entry **[P]** — same. ERCOT reports these in NP4-791-CD, Day-Ahead and Real-Time System Wide-Offer Caps **[P]** — [Release Notes](https://developer.ercot.com/applications/pubapi/relnotes/)
+- Caps, corrected 2026-12-28: day-ahead offers are capped at HCAP, $5,000/MWh, and real-time offers at $2,000/MWh. The $5,000 is also the VOLL that caps the system price. Each year starts at HCAP. Once PNM passes three times the cost of new entry ($315,000/MW), the day-ahead cap and the VOLL fall to LCAP, $2,000/MWh, from the second day after the crossing to year-end **[P]** — [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.11 and 4.4.11.1(3), pp. 4-78 to 4-79, read 2026-12-28 from another network, because ercot.com refuses this one. The Emergency Pricing Program, in force since 2025-12-05, also lowers both to $2,000: it starts after a total of 12 hours at or above $5,000 within a rolling 24 and lasts at least 24 hours **[P]** — same, 4.4.11(1)(a)(i), pp. 4-76 to 4-77. ERCOT reports these in NP4-791-CD, Day-Ahead and Real-Time System Wide-Offer Caps **[P]** — [Release Notes](https://developer.ercot.com/applications/pubapi/relnotes/)
 
 Illustrative: gas index $3 gives POC $30. One 15-minute interval at RTEP $330 adds (330 − 30) × 15/60 = **$75/MW** to PNM. An interval at $25 adds nothing.
 
@@ -399,7 +399,7 @@ The Cornell copy of §25.509, with last listed amendment effective 2023-12-20, s
 - "two distinct prices were added to the LMP to determine settlement prices": the ORDC adder, replaced by ASDCs, and the Reliability Deployment Price Adder, which stays **[P]** — [ERCOT IMM 2025 report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), Appendix, section on RDPA.
 - RDPA is now separate for energy and each AS. "The real-time market is run in two instances: one based on realized operating conditions and one counterfactual, as if no reliability actions had been taken. The AS RDPA is the difference in MCPCs for each AS product between these two runs." **[P]** — same.
 - Illustrative: Non-Spin MCPC 12 actual and 40 counterfactual gives AS RDPA **$28/MW**.
-- ASDCs "effectively replace the ORDC price adder". Individual up-reserve ASDCs must aggregate to the Aggregate ORDC, a fixed curve defined to 10,000 MW. When the AS Plan is below that, excess goes to the Non-Spin curve, so RTC buys extra Non-Spin **[P]** — same.
+- ASDCs "effectively replace the ORDC price adder" **[P]** — same. Corrected 2026-12-28: above 3,000 MW of reserves the up-reserve ASDCs together make up the Aggregate ORDC, a fixed curve that runs until its price falls to $0.01. That is at 10,702 MW with a VOLL of $5,000 and at 10,749 MW with $2,000. It does not end at the 10,000 MW the monitor gives. Every step above the AS Plan goes to the Non-Spin curve, so RTC buys extra Non-Spin **[P]** — [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.12(4), (6) and (7), pp. 4-80 to 4-84, read 2026-12-28 from another network, because ercot.com refuses this one. The formula is in `12-calc-reserves-scarcity-as.md`.
 - RT 15-minute adders report: `RTRDPA`, `RTRDPRU`, `RTRDPRD`, `RTRDPRRS`, `RTRDPECRS`, `RTRDPNS` **[P]** — [EWS message](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/). SCED adders report also carries `SystemLambda`, `RTRDPA` variants, `RTRRUC`, `RTRRMR`, `RTDNCLR`, `RTDERS`, DC tie and `RTBLT*` fields, `RTOLLSL`, `RTOLHSL`, `RTDLL` **[P]** — [EWS message](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%20SCED%20Price%20Adders/). Field meanings are not defined on those pages.
 - ORDC's size in its last year: active 57 hours in 2025, and under $0.02/MWh of the average energy price **[P]** — [ERCOT IMM 2025 report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)
 - ERCOT AS durations and shortage pricing are in that report's Tables A1 and A3. Their figures did not survive text extraction, so I do not quote them.
@@ -411,7 +411,9 @@ The Cornell copy of §25.509, with last listed amendment effective 2023-12-20, s
 - **Battery revenue shifts with these rules.** AS RDPA and duration limits are new revenue terms that any ERCOT storage model must carry.
 
 ### Gaps
-Unverified, from memory, and **not to be quoted as fact**. All sit in Protocols Sections 4, 6 and 9 and could not be read from here: [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-080126_Nodal.docx), [Section 6, version 08/28/26](https://www.ercot.com/files/docs/2024/06/28/06-082826_Nodal.docx), [Section 9](https://www.ercot.com/files/docs/2023/06/01/09-080126_Nodal.docx).
+Update 2026-12-28, Protocols of 2026-12-01. The Resource Node price is the weighted average of SCED LMP plus the energy RDPA, with a floor of −\$251/MWh ([6.6.1.1, p. 6-139](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)). The Load Zone price is in 6.6.1.2, p. 6-142, and metered load settles on a second, energy-weighted price (6.6.3.2, p. 6-182). The energy RDPA is the positive difference between pricing-run and dispatch price (6.5.7.3.1(2)(o) and (p)). The ASDC is confirmed too (note 12). The hub price, losses and the deviation charge below are still unread.
+
+The list as first written, from memory, and **not to be quoted as fact**. All sit in Protocols Sections 4, 6 and 9 and could not be read from here: [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-080126_Nodal.docx), [Section 6, version 08/28/26](https://www.ercot.com/files/docs/2024/06/28/06-082826_Nodal.docx), [Section 9](https://www.ercot.com/files/docs/2023/06/01/09-080126_Nodal.docx).
 - RT Settlement Point Price at a Resource Node as the time-weighted average of SCED LMPs over the 15 minutes, plus adders.
 - Hub price as a simple average of hub bus prices.
 - Load Zone price weighted by State Estimator load.
@@ -617,7 +619,7 @@ ERCOT's RTC+B on 2025-12-05 was a major data break: 28 products added to the Pub
 | 2026-06-24/25 | EWS: `LLCM` added to `AS_TYPE` | [P] [EWS revisions](https://developer.ercot.com/applications/ews/Document%20Revisions/) |
 | 2026-07-30 | EWS 2026-R7: `RTDLL` added to adders; `RTORPA` columns removed from SOG corrections; `DSTFlag` became `RepeatedHourFlag` | [P] same |
 | 2026-06 to 2026-08 | Public API row-store gaps, reported fixed 2026-10-15 | [P] [issue 146](https://github.com/ercot/api-specs/issues/146) |
-| 2026-08-27 | Uncapped prices published with capped ones under NPRR1290 and NPRR1323; uncapped corrections from 2026-09-01. They differ only above Value of Lost Load | [S] [gridstatus CHANGELOG](https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md); [P] commit "2026-R8 Changes for NPRR1290/NPRR1323" in [api-specs](https://github.com/ercot/api-specs/commits/main/) |
+| 2026-08-28 (corrected 2026-12-28 from ERCOT's NPRR pages; the changelog says 08-27) | Uncapped prices published with capped ones under NPRR1290 and NPRR1323; uncapped corrections from 2026-09-01. They differ only above Value of Lost Load | [S] [gridstatus CHANGELOG](https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md); [P] commit "2026-R8 Changes for NPRR1290/NPRR1323" in [api-specs](https://github.com/ercot/api-specs/commits/main/) |
 | 2027-01-28, planned | NPRR1188: `EnergyBidCurve` for Real-Time and DAM, replacing `RTMEnergyBid` | [P] [EWS revisions](https://developer.ercot.com/applications/ews/Document%20Revisions/) |
 
 **RTC+B data products** **[P]** — [Release Notes 2025-R11](https://developer.ercot.com/applications/pubapi/relnotes/)
@@ -636,7 +638,7 @@ ERCOT's RTC+B on 2025-12-05 was a major data break: 28 products added to the Pub
 - Load series: charging MW is excluded from demand after go-live **[P]** — [issue 121](https://github.com/ercot/api-specs/issues/121)
 - A vendor split its AS dataset in two at this date for the same reason **[S]** — [gridstatus CHANGELOG](https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md)
 - Early results: fewer shortages, 80% fewer RUC commitments than the same months a year earlier, and 42% of post-go-live RUC commitments fell in Winter Storm Fern **[P]** — [IMM](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)
-- Dispatchable Reliability Reserve Service remains pending, with NPRR 1309 tied to its start **[P]** — same.
+- Dispatchable Reliability Reserve Service, updated 2026-12-28: the PUCT approved NPRR 1309, which creates it, on 2026-07-09. It is not in force. It applies upon system implementation, a project of 20 to 30 months **[P]** — [PUCT Report, 2026-07-09](https://www.ercot.com/files/docs/2026/07/11/1309NPRR-35-PUCT-Report-070926.docx) and [status page](https://www.ercot.com/mktrules/issues/NPRR1309), read 2026-12-28 from another network, because ercot.com refuses this one.
 
 **SPP timeline**
 

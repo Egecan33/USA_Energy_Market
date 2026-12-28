@@ -6,7 +6,7 @@ pillars: [data-analytics]
 tags: [pillar/data-analytics]
 status: draft
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-28
 as_of: 2026-11-04
 sources:
   - "data/reports/EPTR benzeri ABD veri sistemleri.md"
@@ -90,7 +90,7 @@ Most of these pairings are similar roles, not the same calculation.
 
 | Operator | Main public systems | Scale | Access and limits | Price resolution | Publication lag |
 |---|---|---|---|---|---|
-| PJM | [Data Miner](https://www.pjm.com/markets-and-operations/etools/data-miner-2), Data Viewer, [[Reliability Pricing Model\|RPM]] and FTR files | 112 feeds, 14,099 bus rows, 12 hubs | Free key and PJM account; 600 connections a minute for members, 6 for non-members; 50,000 rows a call | DA hourly, RT 5-minute, by pnode | DA 13:30 EPT on D-1; unverified RT every 5 minutes |
+| PJM | [Data Miner](https://www.pjm.com/markets-and-operations/etools/data-miner-2), Data Viewer, [[Reliability Pricing Model\|RPM]] and FTR files | 112 feeds, 14,098 buses, 12 hubs | Free key and PJM account; 600 connections a minute for members, 6 for non-members; 50,000 rows a call | DA hourly, RT 5-minute, by pnode | DA 13:30 EPT on D-1; unverified RT every 5 minutes |
 | MISO | [Market Reports](https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/), [`public-api`](https://public-api.misoenergy.org/), [Data Exchange](https://help.misoenergy.org/knowledgebase/article/KA-01489/en-us) | 235 report names, 2,628 CPNodes | Files and JSON open; Data Exchange with a key at 100 calls a minute and 24,000 a day, non-US access by IP whitelist only | DA hourly, RT 5-minute | Ex-ante 13:30 EPT, ex-post by 16:30; RT prelim D+1, final about D+4 |
 | ERCOT | [EMIL](http://web.archive.org/web/20261022062255/https://www.ercot.com/mp/data-products/), [Public API](https://developer.ercot.com/applications/pubapi/user-guide/using-api/), 60-day disclosure | At least 208 product IDs; 18,000+ buses, fewer than 1,000 settlement points | Free key and Bearer token; 30 requests a minute; 1,000 files per download; non-US restricted | [[Day-Ahead Market\|DAM]] hourly, [[Security-Constrained Economic Dispatch\|SCED]] [[Locational Marginal Pricing\|LMP]] about 5-minute, settlement price 15-minute | Per run; disclosures at D+2, D+3, D+7, D+60; latency not measurable |
 | SPP | [Portal and FTP](https://www.spp.org/Documents/28853/SPP%20Public%20Data%20Access%2020230707.pdf) | 63 reports, 21 charts; balancing areas `SPP` and `SWPW` | Anonymous web and FTP; no documented REST; no stated limit | DA hourly, RTBM 5-minute | DA after 13:00 CPT; RTBM about 5 minutes before the interval ends |
@@ -104,9 +104,9 @@ The second table puts the internals side by side. Run names, price statuses and 
 |---|---|---|---|---|---|---|
 | PJM | 11:00, 13:30 EPT | RSC, SPD, SFT; RT SCED, LPC, IT SCED | Unverified, verified, settlements verified | `version_nbr`, `row_is_current` | `pnode_id`, quarterly model | Weekly and monthly bills, corrections for two years |
 | MISO | 10:30, 13:30 EPT | [[Security-Constrained Unit Commitment\|SCUC]], SCED, SCED-Pricing; UDS, Ex-Post Calculator | Ex-ante, prelim ex-post, final ex-post | Separate files, prelim deleted, correction packages | EPNode, CPNode | S7, S14, S55, S105 |
-| ERCOT | Not read (Protocols blocked) | DAM, [[Reliability Unit Commitment\|RUC]], SCED, RTD indicative | SCED LMP, 15-minute [[Settlement Point]] Price | NP4-196-M, NP4-197-M: original and corrected | Settlement Point, Electrical Bus, Resource Name | Not read |
+| ERCOT | 10:00, no later than 13:30 CPT ([Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) §4.5.1, §4.5.2, pp. 4-85, 4-90) **[P]** | DAM, [[Reliability Unit Commitment\|RUC]], SCED, RTD indicative | SCED LMP, 15-minute [[Settlement Point]] Price | NP4-196-M, NP4-197-M: original and corrected | Settlement Point, Electrical Bus, Resource Name | DA on business day 2; RT on days 5, 55 and 180, day 365 at the latest ([Section 9](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx)) **[P]** |
 | SPP | 09:30, 13:00 CPT | DA SCED, DA RUC, RTBM SCED; separate dispatch [[And Pricing\|and pricing]] solutions | One posting, flagged estimated or corrected | File reposted, no version field | PNode, Settlement Location, masked RCode | S7, S53, S120, `R<ddd>` up to 330 days |
-| CAISO **[S]** | Close not confirmed, 13:00 PT | [[Improved Forest Management\|IFM]], RUC, HASP, FMM, RTD | Binding and advisory intervals | `PRC_CORR_GRP` | Resource ID and PNode separate | Sources conflict (BPA 2018, 2022, 2025) |
+| CAISO **[S]** | 10:00, 13:00 PT ([Appendix A](https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf), "Market Close", PDF p. 128) **[P]** | [[Improved Forest Management\|IFM]], RUC, HASP, FMM, RTD | Binding and advisory intervals | `PRC_CORR_GRP` | Resource ID and PNode separate | T+9B, T+70B; if needed T+11M, T+21M, T+24M ([Section 11](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) 11.29.7.1) **[P]** |
 | NYISO | 05:00, 11:00 | SCUC, [[Real-Time Co-Optimization\|RTC]], RTD | Price treated as correct unless reserved | Notice process in the tariff | PTID | Open five months, corrected bill around day 120 |
 | ISO-NE | 10:30, 13:30 | Simultaneous DA optimization; RT 5-minute | Prelim, final | Separate files, different schema | Location ID | Meter correction limit 101 days |
 
@@ -118,7 +118,7 @@ In Turkey a `uevcb_id` identifies a unit on its own. In the US the unit, the pri
 |---|---|---|---|---|
 | PJM | `pnode_id` integer; type and subtype fields | Quarterly model (2026: March 11, June 10, Sept. 16); `effective_date`, `termination_date` | `_ept` local, key on `datetime_beginning_utc` | Filter by UTC; Data Miner reads the [[Repeated Hour\|repeated hour]] as standard time **[S]** |
 | MISO | EPNode `U WEC PORTWAS0 PWASH_PW1`, CPNode `AMIL.BWSS_SF` | Quarterly, on the 1st of the month; `Dead_Node_Report` | EST all year, interval-ending label | None; the 2026-11-01 file holds 24 hours |
-| ERCOT | Prefixes `HB_`, `LZ_`, `DC_`; types `RES`, `LZ`, `HUB` | NP4-160-SG mapping list | Texas prevailing time, with offset | `RepeatedHourFlag` instead of `DSTFlag`; `*` inside `Hour Ending` |
+| ERCOT | Prefixes `HB_`, `LZ_`, `DC_`; types `RES`, `LZ`, `HUB` | NP4-160-SG mapping list | Texas prevailing time, with offset | Flag name varies by report: `DSTFlag` in NP4-190-CD and NP6-905-CD, `repeatHourFlag` in NP6-788-CD ([API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json)); `*` inside `Hour Ending` |
 | SPP | Settlement Location up to 25 characters; RCode `1_` offer, `0_` bid | New hub 45 days ahead; mapping file keeps no history | GMT column, `Interval` is interval-ending | `d` suffix in the file name |
 | CAISO **[S]** | `TH_SP15_GEN-APND`; `DLAP_` prefix, `-APND` suffix | `ATL_PNODE_MAP`, weights not read | Query in UTC, `-0000` suffix; `OPR_HR` hour ending | Empty row left in spring |
 | NYISO | PTID, for example `PJM_GEN_KEYSTONE` 24065 | No document found | `Time Zone` column EDT or EST | Repeated hour resolved by location **[S]** |
@@ -132,9 +132,9 @@ Sources: the [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/
 
 The non-member limit makes bulk pulls slow. Six connections a minute at 50,000 rows each is 300,000 rows a minute. At the scale of the [Bus Model](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx), one day of 5-minute nodal data is
 
-$$R = N_{bus} \times I = 14{,}099 \times 288 = 4{,}060{,}512 \text{ rows}, \qquad t = \frac{R}{6 \times 50{,}000\ \text{rows/min}} \approx 13.5 \text{ min}$$
+$$R = N_{bus} \times I = 14{,}098 \times 288 = 4{,}060{,}224 \text{ rows}, \qquad t = \frac{R}{6 \times 50{,}000\ \text{rows/min}} \approx 13.5 \text{ min}$$
 
-where $N_{bus}$ is the number of buses and $I$ the 5-minute intervals in a day. The verification note repeated this arithmetic; the real row count was not measured.
+where $N_{bus}$ is the number of buses and $I$ the 5-minute intervals in a day. The verification note repeated this arithmetic; the real row count was not measured. The bus count was taken again on 2026-12-28 from PJM's file of 2026-09-16; the earlier 14,099 included the header row **[L]**.
 
 The daily cycle is fixed by [M11 rev. 137](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) **[P]**. The window closes at 11:00 EPT on D-1. RSC does mixed-integer commitment over a 48-hour horizon, SPD produces dispatch and LMPs with a linear program, and SFT feeds constraints from the AC contingency check back to SPD. Results come out before 13:30 as `da_hrl_lmps`. In real time, RT SCED dispatches every 5 minutes, LPC reprices the same case with integer relaxation for fast-start units, and IT SCED produces `five_min_itsced_lmps` with a two-hour look-ahead. EPTR has no counterpart to that forward price.
 
@@ -188,13 +188,13 @@ The file traps show up in SPP's own samples **[P, L]**. Some headers have a lead
 
 Unlike EPTR, OASIS is a single endpoint: `https://oasis.caiso.com/oasisapi/SingleZip` takes a `queryname`, a fixed `version` and a `market_run_id`, and returns CSV or XML inside a ZIP. `gridstatus` defines 37 datasets; OASIS's own catalogue could not be read. The version number differs by report (`PRC_LMP` 12, `PRC_INTVL_LMP` 3, `ENE_EIM_TRANSFER_TIE` 4), and the same run has different names in different reports: the 5-minute RTD is `RTM` in `PRC_INTVL_LMP` and `RTD` in `PRC_SPTIE_LMP`. The price column changes too: `MW` in `PRC_LMP`, `PRC` in `PRC_RTPD_LMP`, `VALUE` in `PRC_INTVL_LMP`. Windows are narrow: 31 days for one node, one day for all nodes in DA, one hour in RT. A code comment gives the limit as one request per 5 seconds, which puts a full-node RT year at about 12 hours per report ($8{,}760 \times 5\ \text{s}$).
 
-The worst failure is silent. A "no data" answer comes back as HTTP 200 with XML inside the ZIP, and in `gridstatus` a 429 that survives retries turns into an empty DataFrame, so a rate limit and a report not yet produced look the same. Treat an empty OASIS response as an error. Corrections are tracked through the `PRC_CORR_GRP` report. The normal window is 3 business days for DAM and 5 for [[Real-Time Market|RTM]], raised to 10 business days for 180 days at the start of EDAM ([REglobal](https://reglobal.org/new-us-western-grid-edam-markets-redefining-wholesale-power-across-the-west/)). Whether a [[Price Correction|corrected price]] overwrites the old one is unknown. Resource ID and PNode are separate identifiers: in the [BPA file](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/BPA-EIM-Pricing-Nodes.zip) the PNode of resource `ARW_2_RTLSNKRD_Z1` is `RTLSNKRD_2_Z1GNODE` **[P]**. WEIM and EDAM data come through OASIS, not a separate site. That [[Extended Day-Ahead Market|EDAM]] started on 2026-05-01 with [[PacifiCorp]] and that [[Portland General Electric|PGE]] joined on 2026-10-01 could not be read from a primary text **[S]**.
+The worst failure is silent. A "no data" answer comes back as HTTP 200 with XML inside the ZIP, and in `gridstatus` a 429 that survives retries turns into an empty DataFrame, so a rate limit and a report not yet produced look the same. Treat an empty OASIS response as an error. Corrections are tracked through the `PRC_CORR_GRP` report. The normal window is 3 business days for DAM and 5 for [[Real-Time Market|RTM]] ([Section 35](https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf) 35.2, PDF p. 2) **[P]**. For a new area it is 10 business days: in DAM for at most 180 days after an EDAM entry ([33.35](https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf)), in RTM for at most 90 days after an EIM entry ([29.35](https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf)) **[P]**. Whether a [[Price Correction|corrected price]] overwrites the old one is unknown. Resource ID and PNode are separate identifiers: in the [BPA file](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/BPA-EIM-Pricing-Nodes.zip) the PNode of resource `ARW_2_RTLSNKRD_Z1` is `RTLSNKRD_2_Z1GNODE` **[P]**. WEIM and EDAM data come through OASIS, not a separate site. That [[Extended Day-Ahead Market|EDAM]] started on 2026-05-01 with [[PacifiCorp]] and that [[Portland General Electric|PGE]] joined on 2026-10-01 could not be read from a primary text **[S]**.
 
 ### NYISO: a move between two hosts, and no data file read
 
-No live NYISO data file was read. `*.nyiso.com` failed at DNS, and `oasis-postings.prod.nysdi.com` returned 403 from CloudFront edge `IST50-P1` **[L]**. What is known comes from the [MST tariff](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[P]** and [`gridstatus` code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py) **[S]**. The old archive is a naming rule, not REST: `csv/{dataset}/{YYYYMMDD}{dataset}{_zone or _gen}.csv`, plain CSV for the last 7 days and monthly ZIPs before that. `gridstatus` now reads most series from the new host with the pattern `{FOLDER}/CSV/{YYYY/MM/DD}/{filename}-{YYYYMMDD}.csv`. [PR #960](https://github.com/gridstatus/gridstatus/pull/960) and [#961](https://github.com/gridstatus/gridstatus/pull/961) say MIS stopped updating `isolf` and two BTM files in October 2026; fuel mix stays on MIS. No official NYISO notice of the move was found, so a full migration is unconfirmed.
+No live NYISO data file was read. `*.nyiso.com` failed at DNS, and `oasis-postings.prod.nysdi.com` returned 403 from CloudFront edge `IST50-P1` **[L]**. What is known comes from the [MST tariff](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[P]** and [`gridstatus` code](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py) **[S]**. The old archive is a naming rule, not REST: `csv/{dataset}/{YYYYMMDD}{dataset}{_zone or _gen}.csv`, plain CSV for about the last ten days ([list P-2A](https://mis.nyiso.com/public/P-2Alist.htm), ten daily files on 2026-12-28) **[P]** and monthly ZIPs before that. `gridstatus` now reads most series from the new host with the pattern `{FOLDER}/CSV/{YYYY/MM/DD}/{filename}-{YYYYMMDD}.csv`. [PR #960](https://github.com/gridstatus/gridstatus/pull/960) and [#961](https://github.com/gridstatus/gridstatus/pull/961) say MIS stopped updating `isolf` and two BTM files in October 2026 **[S]**. NYISO's own lists ([P-7](https://mis.nyiso.com/public/P-7list.htm), [P-70A](https://mis.nyiso.com/public/P-70Alist.htm), [P-70C](https://mis.nyiso.com/public/P-70Clist.htm)) show all three updated on 2026-12-27 or 2026-12-28, so MIS has not stopped **[P]**. Release 0.37.0 reads the fuel mix from MIS; by 2026-12-28 the main branch had moved that to the new host too **[S]**. No official NYISO notice of the move was found, so a full migration is unconfirmed.
 
-The tariff side is clear **[P]**. Bids close at 05:00, SCUC sets the DA LBMP, and results are out by 11:00. The clause "All schedules shall be considered proprietary" is the exact opposite of KGÜP. Even so, MST 4.2.5 makes NYISO post the statewide day-ahead energy schedule and the total operating capability forecast on OASIS. So a statewide total of KGÜP and EAK exists at D-1, under an unknown file name. RTD runs every 5 minutes over five time points, and only the first is binding. RTC runs every 15 minutes over a 2.5-hour horizon, commits quick-start units and schedules external transactions **[S]**. Price corrections work by reservation: notice is due by 17:00 the next day for RT and before the operating day starts for DA, then corrections follow within 2 business days for DA and 4 for RT. After that a price changes only by FERC or court order. Bids are released without names after three months (MST 6.3); the files were not seen. The Resource-Specific Uplift Report must give each generator's monthly total within 90 days. One trap: according to `gridstatus`, negative congestion in the raw file means a higher LMP, and the client flips the sign **[S]**.
+The tariff side is clear **[P]**. Bids close at 05:00, SCUC sets the DA LBMP, and results are out by 11:00. The clause "All schedules shall be considered proprietary" is the exact opposite of KGÜP. Even so, MST 4.2.5 makes NYISO post the statewide day-ahead energy schedule and the total operating capability forecast on OASIS. So a statewide total of KGÜP and EAK exists at D-1, under an unknown file name. RTD runs every 5 minutes over five time points, and only the first is binding. RTC runs every 15 minutes over ten points, 15 minutes apart; the tariff gives this period as two hours and fifteen minutes in §2.18 and as two and a half hours in §4.4.1.1 (read 2026-12-28) **[P]**. It commits quick-start units and schedules external transactions **[S]**. Price corrections work by reservation: notice is due by 17:00 the next day for RT and before the operating day starts for DA, then corrections follow within 2 business days for DA and 4 for RT. After that a price changes only by FERC or court order. Bids are released without names after three months (MST 6.3); the files were not seen. The Resource-Specific Uplift Report must give each generator's monthly total within 90 days. One trap: according to `gridstatus`, negative congestion in the raw file means a higher LMP, and the client flips the sign **[S]**.
 
 ### ISO-NE: the most open system from Turkey, with one cookie
 
@@ -368,7 +368,7 @@ The evidence column uses the [L], [P] and [S] tags. Negative rows rest on the te
 | **Balancing** | | | | |
 | SMF (`smp`) | RT LMP: PJM `rt_fivemin_hrl_lmps`, MISO `GetRealTimeFiveMinExPost`, ERCOT NP6-905-CD, SPP `RTBM-LMP-SL`, ISO-NE `lmp_5min_*` | 5-minute, nodal; ERCOT settlement 15-minute; within minutes | Exists, but as an LP output, not a position in an offer stack | L MISO, ISO-NE; P others |
 | System direction (`smp-dir`) | Not in the design. Near indicators: [[Area Control Error\|ACE]], shadow prices, ISO-NE `Marginal Flag` | MISO ACE 30 seconds | None | P, L |
-| Imbalance price (`mcp-smp-imb`) | None. Deviations settle directly at the RT LMP, with no k, l, V or B parameters; the charge is the DA-to-RT difference | Nodal, RT | None | P; ERCOT rule not read |
+| Imbalance price (`mcp-smp-imb`) | None. Deviations settle directly at the RT LMP, with no k, l, V or B parameters; the charge is the DA-to-RT difference | Nodal, RT | None | P; ERCOT [§6.6.3.1-6.6.3.3](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), pp. 6-167 to 6-187 |
 | YAL, YAT, instructions (`bpm-*`) | Unit dispatch is confidential. ERCOT Base Point, operator commitment reports, MISO `RealTimeRSGCommitments` | ERCOT 5-minute, D+60; reports within 30 days | Private | P, L |
 | Imbalance (`imb-qty`, `imb-vol`, `imb-qty-g`) | In participant statements. EQR `5` rows show deviations by seller. No balancing-group (DSG) concept found | 5-minute, quarterly | Private | P, L |
 | KÜPST (no key) | No public series. As rules: SPP URD charge, MISO Excessive/Deficient Energy Deployment Charge, CAISO CC 6045 and 6046 | Participant statement | Private | P; CAISO S |
@@ -429,7 +429,7 @@ An LMP is not an offer. It is a dual variable of a cost minimization: the system
 
 **How to read this chapter.** Each calculation covers seven things: what it produces and who pays, the formula and its terms, the source and effective date, how markets differ, a step-by-step numeric example, where the result is published, and the Turkish equivalent. When one of these is covered under another calculation, the entry points there. Evidence tags are the ones used throughout this guide: **[P]** a primary source that was read, **[L]** a live read-only test, **[S]** a secondary source. In an **illustrative** example the team chose the inputs and only the rule comes from the source. A **live** example uses real data read on 2026-11-01. Unless stated otherwise, prices are \$/MWh, power is MW and money is \$. A dated quantity is converted at the exchange rate of its own date: USDTRY 49.774 for 2026-11-01 (3,633.99 / 73.01), and TEİAŞ's parameter of 46.2878 for June 2026.
 
-**Three general caveats.** [[Electric Reliability Council of Texas|ERCOT]]'s Nodal Protocols returned 403, and [[California Independent System Operator|CAISO]]'s tariff and BPMs gave DNS errors, so no formula for either market should be treated as settled. In [[Southwest Power Pool|SPP]] the text in force is [v120](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip); [v120a](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) carries changes awaiting [[Federal Energy Regulatory Commission|FERC]] approval, so use v120a only for pending text. FERC's 2025 and 2026 orders could not be read, so every date in those years comes from operator documents or monitoring reports. The verification tables at the end of the chapter record which formula was compared with primary text and which example was rerun.
+**Three general caveats.** [[Electric Reliability Council of Texas|ERCOT]]'s Nodal Protocols returned 403, and [[California Independent System Operator|CAISO]]'s tariff and BPMs gave DNS errors, so no formula for either market should be treated as settled. The exception is the text read on 2026-12-28. For CAISO it is the DA times, the offer caps (F14), the settlement calendar (S25) and the price correction windows. For ERCOT it is energy prices and imbalance (F7, F9, S1, S6), offer caps (F14), the settlement calendar (S25), the ASDC curve (R2) and the real-time settlement of reserves (R3). In [[Southwest Power Pool|SPP]] the text in force on 2026-12-28 is [v121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) of 2026-11-03; it replaced v120. The "a" versions, such as [v120a](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip), carry changes awaiting [[Federal Energy Regulatory Commission|FERC]] approval, so use them only for pending text. FERC's 2025 and 2026 orders could not be read, so every date in those years comes from operator documents or monitoring reports. The verification tables at the end of the chapter record which formula was compared with primary text and which example was rerun.
 
 ### Price: SCUC decides who runs, SCED decides at what price
 
@@ -465,7 +465,7 @@ $t$ is the hour, $g$ the resource, $u_{g,t}\in\{0,1\}$ on/off, $v_{g,t}\in\{0,1\
 
 **Source.** [MISO BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), effective 2025-09-30, Attachment B §4.1, §4.2.5.1, §7.2.1.2, §7.2.1.4 **[P]**. For PJM's stages, [OA Sch. 1 §2.6(a)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), effective 2023-06-01 **[P]**.
 
-**Across markets.** MISO publishes the whole model in Attachments B (day-ahead), C (reliability) and D (real-time). PJM runs three stages: Resource Scheduling and Commitment, a more constrained second stage that also runs the TPS test, and Scheduling Pricing and Dispatch. Virtual bids enter day-ahead clearing in PJM, MISO, SPP, NYISO and ISO-NE **[P]**. ERCOT's and CAISO's text could not be read.
+**Across markets.** MISO publishes the whole model in Attachments B (day-ahead), C (reliability) and D (real-time). PJM runs three stages: Resource Scheduling and Commitment, a more constrained second stage that also runs the TPS test, and Scheduling Pricing and Dispatch. Virtual bids enter day-ahead clearing in PJM, MISO, SPP, NYISO and ISO-NE **[P]**. ERCOT's and CAISO's clearing models were not read.
 
 **Example (illustrative).** Three hours, 30 MW of reserve each hour, load 260, 420 and 300 MW. G1: 100-300 MW, \$20, no-load \$500/h, start \$3,000, initially on. G2: 60-200 MW, \$35, no-load \$300/h, start \$1,200, off, minimum run 2 hours. G3: 20-100 MW, \$60, no-load \$100/h, start \$200, off. The MILP and a scan of all 512 commitments give the same answer: total cost \$25,600, G1 on all three hours (260, 300, 240 MW), G2 on in hours two and three (120, 60 MW), G3 off. SCED prices are \$20, \$35 and \$20. Hand check: G1 costs $800\times20+3\times500=\$17{,}500$, G2 costs $180\times35+2\times300+1{,}200=\$8{,}100$, total \$25,600. G2 earns $120\times35+60\times20=\$5{,}400$, so it receives **\$2,700 of make-whole**. G1 earns \$20,500 against a cost of \$17,500 and receives none.
 
@@ -502,7 +502,7 @@ $ATM$ is the Achievable Target MW, $SE$ the state estimator output (MW), and $RR
 | SPP | RTBM SCED, 5 minutes | Intra-Day RUC | Dispatch and pricing solutions run independently **[P]** |
 | NYISO | RTC, RTD | Each RTD has 5 time points over 50 to 60 minutes; only the first binds | Passes 1 and 2; pass 3 is not used **[P]** |
 | ISO-NE | UDS, then the LMP program | | Pricing uses the State Estimator's outcome for the interval **[P]** |
-| ERCOT | SCED, co-optimizing energy and AS since 2025-12-05 | Not verified | **[S]** |
+| ERCOT | SCED, co-optimizing energy and AS since 2025-12-05 **[S]** | Not read | SCED dispatches; a separate pricing run only yields the RDPA ([§6.5.7.3.1(2)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), section from p. 6-78) **[P]** |
 
 The reliability layer differs too. In PJM, offers reopen after day-ahead close until 14:15, then the RAC runs, and intraday runs at 09:00, 14:15 and 18:00 line up with the gas cycle. In MISO, rebids run from 13:30 to 14:30 EPT and the Post-DA RAC runs until 18:00. In SPP the day-ahead RUC starts by 13:45 CPT and the Intra-Day RUC runs at least every four hours. NYISO's RTC evaluates in 15-minute steps **[P]**. Gate closures and result times are in the market-mechanics table of the systems chapters.
 
@@ -549,7 +549,7 @@ $c_i$ is in \$/MWh; $g_i$, $d_i$ and $F_k$ in MW; $S_{i,k}$ is dimensionless; $\
 | PJM | `total_lmp = system_energy_price + congestion_price + marginal_loss_price` | Load-weighted [[Reference Point\|reference bus]] that changes with load | Component adds to LMP **[S]** |
 | MISO | LMP = MEC + [[Marginal Congestion Component\|MCC]] + MLC | Fixed market-load distributed reference; DA weights are fixed demand bids, RT weights the short-term forecast | Adds **[P, L]** |
 | SPP | LMP = MEC + MLC + MCC, MEC by BA area | Distributed load bus | Adds **[P]** |
-| NYISO | Tariff: $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Fixed bus: Marcy 345 kV | **Posted congestion has the opposite sign:** LBMP = energy + loss − congestion **[P]**, sign **[S]** |
+| NYISO | Tariff: $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | Fixed bus: Marcy 345 kV | **Posted congestion has the opposite sign:** LBMP = energy + loss − congestion **[P]**. Tested 2026-12-28 on EIA's copies of NYISO's zone prices: only the reversed sign gives every zone the same energy price, in 9,312 of 9,312 congested day-ahead hours (January 2024 to June 2025) and 37,327 of 37,327 real-time intervals of 2025 ([EIA day-ahead file](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv)) |
 | ISO-NE | LMP = Energy + Congestion + Marginal Loss | One energy value per hour across 1,207 locations **[L]** | Adds **[L]** |
 | ERCOT | LMP only; no component fields | Could not be read | Not published **[P]** |
 | CAISO | LMP = MCE + MCC + MCL + MGHG | Could not be read | Could not be read **[S]** |
@@ -665,7 +665,7 @@ $D_i$ is the load at bus $i$ (MW). NYISO writes it by component: $\gamma_{Z_j}=\
 
 **Source.** BPM-002 r26 §5.1.3, equation 5-13 **[P]**. NYISO MST §17.1.5 **[P]**; the tariff text prints the congestion term as $\gamma_{Li}$, which we read as a typesetting error. M28 Rev. 104 §3 **[P]**.
 
-**Across markets.** In MISO the weights are fixed for the whole day and come from the 24-hour State Estimator average seven days before the operating day, so the zone price does not reflect that day's load shape. PJM has Residual Metered Load aggregates, and DA factors default to the final RT factors. NYISO weights by load within the zone. ERCOT's load zone formula could not be read.
+**Across markets.** In MISO the weights are fixed for the whole day and come from the 24-hour State Estimator average seven days before the operating day, so the zone price does not reflect that day's load shape. PJM has Residual Metered Load aggregates, and DA factors default to the final RT factors. NYISO weights by load within the zone. ERCOT's Load Zone formula is in [Nodal Protocols Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), 6.6.1.2, p. 6-142 (text of 2026-12-01, read 2026-12-28) **[P]**; the formula text is not reproduced here.
 
 **Example (illustrative).** F6's nodes with loads of 120, 300, 60 and 20 MW give weights of 0.24, 0.60, 0.12 and 0.04. The zone is $8.496+19.05+3.432+1.056=\$32.034$, with MLC −0.066 and MCC 2.10. In NYISO the same value appears as −2.10 in the `Marginal Cost Congestion` column, and LBMP = 30 − 0.066 + 2.10.
 
@@ -697,15 +697,21 @@ $\tau_y$ is the length of interval $y$ in minutes. With 12 clean intervals this 
 
 #### F9. ERCOT RT price: what has been verified
 
-**What it produces, who pays.** A 15-minute Settlement Point Price for resource nodes, load zones and hubs. Generators receive it and load pays it. See [[Settlement Point]].
+**What it produces, who pays.** A 15-minute Settlement Point Price for resource nodes, load zones and hubs. Schedules and trades settle at it. Metered generation gets a meter price weighted by base point (S6), and metered load in a Load Zone pays RTSPPEW, a version weighted by energy (§6.6.3.2, p. 6-182). See [[Settlement Point]].
 
-**Formula.** The formula is in Nodal Protocols §6.6, which could not be read. The pre-RTC form is confirmed only by [a search summary of a 2018 ERCOT document](https://www.ercot.com/files/docs/2018/11/28/911NPRR-01_Improved_Calculation_of_Real-Time_LMPs_at_Logical_Resource_Nodes_for_On-Line_Combined_Cycle_Generation_Resources_112818.doc) **[S]**:
+**Formula.** The equation in force since RTC is in [Nodal Protocols, Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) §6.6.1.1 (edition of 2026-12-01, p. 6-139; read 2026-12-28) **[P]**. For a resource node:
+
+$$
+RTSPP=\max\Big[-251,\ \sum_yRNWF_y\,(RTLMP_y+RTRDPA_y)\Big]
+$$
+
+The pre-RTC form is confirmed only by [a search summary of a 2018 ERCOT document](https://www.ercot.com/files/docs/2018/11/28/911NPRR-01_Improved_Calculation_of_Real-Time_LMPs_at_Logical_Resource_Nodes_for_On-Line_Combined_Cycle_Generation_Resources_112818.doc) **[S]**:
 
 $$
 RTSPP_{\text{pre-RTC}}=\max\Big[-251,\ \sum_yRNWF_y\,RTLMP_y+RTORPA+RTORDPA\Big],\qquad RNWF_y=\frac{TLMP_y}{\sum_yTLMP_y}
 $$
 
-$TLMP_y$ is the length of SCED interval $y$ in seconds, $RTORPA$ the ORDC adder and $RTORDPA$ the reliability deployment adder, both in \$/MWh and time-weighted. The equation after 2025-12-05 is not verified and should not be used. What has been verified: the ORDC adder ended and ASDCs replaced it **[S]**; RDPA remains and is split by product, and ERCOT's `RT15MinPriceAdders` message carries `RTRDPA`, `RTRDPRU`, `RTRDPRD`, `RTRDPRRS`, `RTRDPECRS` and `RTRDPNS` but no ORDC field **[P]**. The AS RDPA is the MCPC difference between an actual and a counterfactual run **[S]**; the sign is our reading.
+$TLMP_y$ is the length of SCED interval $y$ in seconds, $RTORPA$ the ORDC adder and $RTORDPA$ the reliability deployment adder, both in \$/MWh and time-weighted. $RTRDPA_y$ is the energy RDPA after RTC. The bus weights inside a hub or a Load Zone were not read. Other verified points: the ORDC adder ended and ASDCs replaced it **[S]**; RDPA remains and is split by product, and ERCOT's `RT15MinPriceAdders` message carries `RTRDPA`, `RTRDPRU`, `RTRDPRD`, `RTRDPRRS`, `RTRDPECRS` and `RTRDPNS` but no ORDC field **[P]**. The AS RDPA is the MCPC difference between an actual and a counterfactual run **[S]**. The sign is in the protocol: the pricing-run price minus the dispatch price, when positive (6.5.7.3.1(2)(o) and (p), read 2026-12-28) **[P]**.
 
 **Source.** [ERCOT API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json), [EWS message](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/) **[P]**. [Potomac 2025 ERCOT SOM](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), PDF pp. 27, 30, 165, 168 **[S]**.
 
@@ -823,7 +829,7 @@ In scarcity the MCP equals the demand curve step $V$, and for the unit moving fr
 
 **Source.** OA Sch. 1 §2.5(a) **[P]**. M11 Rev. 137 §2.9, §4.3.3 **[P]**. [Order 825](https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf) and [18 CFR 35.28(g)(1)(iv)(A)](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28) require shortage pricing "for any interval in which a shortage of energy or operating reserves is indicated during the pricing of resources for that interval" **[P]**. The trigger is the pricing run, not metered reality. That is why in PJM only 102 of the 2,330 RT SCED intervals that showed a shortage produced shortage pricing.
 
-**Across markets.** The full demand-curve mathematics is in R1 to R8. PJM's steps are \$850 and \$300, and the energy component ceiling is \$3,700. MISO's VOLL is \$10,000. ISO-NE's RCPFs are \$250, \$1,000, \$250, \$1,500 and \$50. ERCOT has used a sloped ASDC since 2025-12-05, with a \$5,000 offer cap **[S]**. See also [[Operating Reserve Demand Curve]].
+**Across markets.** The full demand-curve mathematics is in R1 to R8. PJM's steps are \$850 and \$300, and the energy component ceiling is \$3,700. MISO's VOLL is \$10,000. ISO-NE's RCPFs are \$250, \$1,000, \$250, \$1,500 and \$50. ERCOT has used a sloped ASDC since 2025-12-05 **[S]**; System Lambda and reserve prices stop at VOLL, \$5,000 ([Nodal Protocols §6.5.7.3(14)(d)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)) **[P]**. See also [[Operating Reserve Demand Curve]].
 
 **Example (illustrative).** A: \$20, 100 MW, at most 30 MW of reserve. B: \$50, 100 MW, at most 20 MW of reserve. Reserve demand is 25 MW at \$850 and 10 MW more at \$300.
 
@@ -861,9 +867,9 @@ $c_g$ is the submitted incremental offer and $\hat c_g$ the verified cost-based 
 | MISO | \$1,000 soft, \$2,000 hard; offers up to \$9,999.99 accepted **[P]** | −\$500 **[P]** |
 | NYISO | \$1,000, \$2,000 if verified **[P]** | −\$1,000 **[P]** |
 | ISO-NE | \$1,000, \$2,000 if verified **[P]** | [−\$150](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_1/sect_i.pdf); the External Transaction Floor is the same, −\$1,000 for Coordinated External Transactions **[P]** |
-| SPP | In force (v120, PDF p. 350): \$1,000 Safety-Net; a verified offer is **capped** at \$2,000 and the excess goes to make-whole. "Not capped for dispatch" in v120a is pending text **[P]** | −\$500 **[P]** |
-| ERCOT | System cap \$5,000; \$2,000 if PNM exceeds 3 × CONE ([16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509)) **[P]** | Could not be read |
-| CAISO | Could not be read | Could not be read |
+| SPP | In force (v121, 2026-11-03, §8.2.2.3(12), §8.2.5): \$1,000 Safety-Net; a verified offer is **capped** at \$2,000 and the excess goes to make-whole. "Not capped for dispatch" in v120a is pending text **[P]** | −\$500 **[P]** |
+| ERCOT | \$5,000 day-ahead, \$2,000 real-time; the day-ahead cap and VOLL fall to \$2,000 if PNM exceeds 3 × CONE ([Nodal Protocols §4.4.11, pp. 4-78 and 4-79](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx); [16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509)). System Lambda stops at VOLL, but congestion can lift one bus above it ([§6.5.7.3(14)(d)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)) **[P]** | −\$250 ([§4.4.9.3.1(2), p. 4-48](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx)); the real-time settlement point price is floored too, at −\$251 ([§6.6.1.1, p. 6-139](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)) **[P]** |
+| CAISO | \$1,000 soft, \$2,000 hard ([tariff Appendix A, PDF pp. 206 and 102](https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf)) **[P]** | −\$150 ([Section 39, PDF p. 5](https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf)) **[P]** |
 
 **Example (illustrative).**
 
@@ -893,7 +899,7 @@ $$
 
 If $IC\le2{,}000$ the total cannot exceed 2,000; if $IC>2{,}000$ the offer is $IC$. $a$ is in [[Million British Thermal Units|MMBtu]]/MW²h, $b$ in MMBtu/MWh, $PF$ is the performance factor, $TFRC$ the total fuel-related cost (\$/MMBtu), and $VOM$ variable operation and maintenance (\$/MMBtu in the M15 example).
 
-**Source.** [OA Sch. 1 §6.4.2(a)(ii)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), effective 2026-05-26 **[P]**. [M15 Rev. 48](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf), effective 2026-07-15, Attachment B.2 **[P]**.
+**Source.** [OA Sch. 1 §6.4.2(a)(ii)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), effective 2026-05-26 **[P]**. [M15 Rev. 50](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf), effective 2026-12-01, Attachment B.2 **[P]**, read 2026-12-28.
 
 **Across markets.** MISO uses a five-method Reference Level (BPM-009 r25 §6.9), NYISO a reference level with opportunity cost (MST §23.3.1), SPP a participant-submitted Mitigated Energy Offer Curve, and ERCOT a mitigated offer cap **[S]**.
 
@@ -1024,7 +1030,7 @@ ISO-NE's hour labels are local Eastern time, and the [[Repeated Hour|repeated ho
 
 **Source.** Live files **[L]**. BPM-002 PDF p. 25: gate times are in EPT, file hours in EST **[P]**. Field names from [gridstatus](https://github.com/gridstatus/gridstatus) **[S]**.
 
-**Across markets.** ISO-NE: 25 hours on the DST-end day, `02X`. MISO: EST all year, 24 hours. PJM `datetime_beginning_utc`, SPP `GMTInterval`, CAISO `INTERVALSTARTTIME_GMT`, NYISO a `Time Zone` column, ERCOT `RepeatedHourFlag`.
+**Across markets.** ISO-NE: 25 hours on the DST-end day, `02X`. MISO: EST all year, 24 hours. PJM `datetime_beginning_utc`, SPP `GMTIntervalEnd` in the price files, which marks the end of the interval, CAISO `INTERVALSTARTTIME_GMT`, NYISO a `Time Zone` column, ERCOT `DSTFlag` in NP4-190-CD and NP6-905-CD and `repeatHourFlag` in NP6-788-CD ([API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json)).
 
 **Example (live).** MISO HE18 on 2026-07-15 runs 17:00-18:00 EST, which is 18:00-19:00 EDT: in summer, MISO's HE18 is PJM's and ISO-NE's HE19. ISO-NE `.H.INTERNAL_HUB` on 2026-11-01: HE01 \$40.33, HE02 \$37.10, HE02X \$39.49, HE03 \$39.33. That day's file has 30,175 rows, which is the right count, not a duplicate **[L]**.
 
@@ -1205,7 +1211,7 @@ $q^{DA}_{g,h}$ is the MWh cleared DA. It is spread flat over the 12 intervals, s
 | SPP | `#RtEnergy5minAmt` $=\text{RtLmp5minPrc}\times[(\text{RtBillMtr}-\text{DaClrd})+(\text{RtToaBillMtr}-\text{DaToaClrd})-\sum_t\text{RtEnFin}]/12$ | Charge positive | One LMP line. Bilateral schedules net inside the amount **[P]** |
 | NYISO | $(\min(AE_{iu},RTS_{iu})-DAS_{hu})\times LBMP^{RT}_{iu}\times S_i/3600$. When LBMP is negative or reserves are picked up, $AE_{iu}$ replaces the $\min$ | Credit positive | Payment is capped at the RT schedule plus Compensable Overgeneration **[P]** |
 | ISO-NE | Real-Time Adjusted [[Total Interchange\|Net Interchange]] Deviation by location × each LMP component | Generation positive | Settlement interval is 5 minutes **[P]** |
-| ERCOT | Not verified | | 15 minutes **[S]** |
+| ERCOT | Hub: `RTEIAMT` $=-RTSPP\times(SSSK+DAEP+RTQQEP-SSSR-DAES-RTQQES)/4$. A Load Zone adds metered load at a separate price ($RTSPPEW$); a Resource Node adds metered generation at the meter price (S6) | Charge positive | 15 minutes, one SPP line. $DAEP$, $DAES$: DA purchases and sales; $RTQQEP$, $RTQQES$: trades bought and sold; $SSSK$, $SSSR$: self-schedules; all in MW ([§6.6.3.1-6.6.3.3](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), pp. 6-167 to 6-187) **[P]** |
 | CAISO | Three layers, see S4 | Varies by document | Via [[Bonneville Power Administration\|BPA]] **[S]** |
 
 Sources: [MS-OP-029 r59](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) B.1.4, D.1, D.25; [SPP Guide 3.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) §2.6, §2.7.1, published 2026-09-18; NYISO MST §4.5.2.1.1-2; MR1 III.3.2.1(d),(g).
@@ -1286,7 +1292,7 @@ $$
 
 $q^{BS}$ is the base schedule, $q^{FMM}$ the 15-minute schedule, $q^{RTD}_i$ the 5-minute dispatch and $q^{meter}_i$ the meter, all MW. $\lambda$ is the LMP of that run, \$/MWh. Dividing by 4 or 12 turns MW into MWh.
 
-**Source.** [BPA EIM 101, 2018-09-13](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf), PDF pp. 75, 95-96; charge codes from [BPA May 2022](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf) p. 39 **[S]**. CC 64600, 64700, 64750.
+**Source.** [BPA EIM 101, 2018-09-13](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20180913-september-13-2018-eim-101-workshop.pdf), PDF pp. 75, 95-96; charge codes from [BPA May 2022](https://www.bpa.gov/-/media/Aep/projects/energy-imbalance-market/20220526-eim-workshop.pdf) p. 39 **[S]**. CC 64600, 64700, 64750. CAISO published new charge codes and renumbered some existing ones when EDAM started on 2026-05-01 ([BPA BP-26E Record of Decision, 2026-11-10](https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/bp-26e-a-01-bp-26e-rod.pdf), PDF p. 13), so the CC numbers in this guide are the ones in BPA's 2018 and 2022 documents, and the new list was not read **[S]**.
 
 **Across markets.** There are three layers because a financially binding 15-minute run sits between the base schedule and 5-minute dispatch. The DA layer that [[Extended Day-Ahead Market|EDAM]] adds could not be read.
 
@@ -1320,9 +1326,15 @@ $q_i$ is in MW and $\lambda_i$ in \$/MWh. The covariance is the population covar
 
 #### S6. ERCOT 15-minute interval
 
-**What it produces, who pays.** The 15-minute settlement point price and the payment built on it. The formula was not verified, for the reason given in F9. "MWh × RTSPP" is not a general rule. ERCOT training summaries show, at a hub, a negated-price term on DAM purchases, and at a Load Zone a second term priced at the energy-weighted RTSPPEW ([2024_09](https://www.ercot.com/files/docs/2024/05/14/2024_09_Settlement_Energy_and_PTP_Obligations.pdf)) **[S]**.
+**What it produces, who pays.** The 15-minute settlement point price and the payment built on it. Schedules and trades settle at the RTSPP of F9. Metered generation gets a meter price weighted by base point ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) §6.6.3.1(4), edition of 2026-12-01) **[P]**:
 
-**Example (structure only, illustrative).** Three 5-minute runs at \$25, \$40 and \$310. The time-weighted price is \$125.00. A flat 10 MWh receives \$1,250.00. The same 10 MWh produced as 0, 3 and 7 MWh, ramping into the spike, also receives \$1,250.00, although its 5-minute value is \$2,290.00. The Order 825 argument applies to ERCOT too.
+$$
+RTRMPR=\max\Big[-251,\ \sum_yw_y\,RTLMP_y+RTRDP\Big],\qquad w_y=\frac{b_y\,TLMP_y}{\sum_yb_y\,TLMP_y},\qquad b_y=\max\Big(0.001,\ \sum_r\max(0,\,BP_{r,y})\Big)
+$$
+
+$BP_{r,y}$ is the base point SCED gave resource $r$ behind the meter, in MW, and $RTRDP$ is the energy RDPA averaged by seconds only. So "MWh × RTSPP" is not a general rule. ERCOT training summaries show, at a hub, a negated-price term on DAM purchases, and at a Load Zone a second term priced at the energy-weighted RTSPPEW ([2024_09](https://www.ercot.com/files/docs/2024/05/14/2024_09_Settlement_Energy_and_PTP_Obligations.pdf)) **[S]**.
+
+**Example (illustrative).** Three 5-minute runs at \$25, \$40 and \$310, no adder. The time-weighted price is \$125.00, so a 10 MWh trade receives \$1,250.00. A generator with base points of 0, 36 and 84 MW produces the same 10 MWh as 0, 3 and 7 MWh. Its meter price is $(0.001\times25+36\times40+84\times310)/120.001=$ \$228.9983, and it receives **\$2,289.98**. The 5-minute value is \$2,290.00; the two cents come from the 0.001 MW minimum. Generation that follows dispatch is paid for the spike, and a trade is not. Before 2026-12-28 this guide also gave the generator \$1,250.00, which was wrong.
 
 **Published data.** `NP6-905-CD`. Not tested, because ERCOT's network is closed to Turkey.
 
@@ -1520,7 +1532,7 @@ $\Delta=q^{RT}-q^{DA}$ (MWh). $\rho$ is the sum of the deviation and LOC rates: 
 
 The widest gap is where the deviation **helps**. A plant that is short while the system is long reduces the surplus. PJM lets it buy back at the low RT price, so it earns 220,340 TL, more than selling 70 MWh at PTF (210,000 TL). In Turkey the short side pays 3,090 TL, above PTF, however far SMF falls. The Turkish rule is a one-way ratchet: the deviation cannot beat the DA price. That removes both the reward for a helpful deviation and imbalance speculation. We found no regulatory statement on whether removing speculation was the aim.
 
-Floating k equivalent, on a 3,400 TL RT price: a quiet day 0.00%; the [[Regional Transmission Organization|RTO]] deviation rate alone (\$1.288) 1.89%; the three rates (\$3.121) 4.57%; the East maximum day plus RTO and LOC averages (\$7.967) 11.66%. In Turkey this deviation costs k = 6% plus KÜPST 4.17%, a total of 10.17%. At average rates the PJM wedge is about half of Turkey's. On a bad day it is larger. \$3.121 is a simple mean of daily rates. The LOC rate peaked at \$31.756 in H1 2026, and a typical day is much lower. The Dispatch Differential LOC rate (average \$0.002) is not included. In the monitor's table the RTO deviation maximum (0.017) equals the Canceled Resources row. It is a print error in the source and should not be used. The West region rate is \$2.197.
+Floating k equivalent, on a 3,400 TL RT price: a quiet day 0.00%; the [[Regional Transmission Organization|RTO]] deviation rate alone (\$1.288) 1.89%; the three rates (\$3.121) 4.57%. In Turkey this deviation costs k = 6% plus KÜPST 4.17%, a total of 10.17%. At average rates the PJM wedge is about half of Turkey's. PJM's rates would have to add up to \$6.94 to match it. \$3.121 is a simple mean of daily rates, and the money is concentrated: January 2026 holds \$91.0 million of the \$144.5 million in first-half LOC credits (Table 4-6, PDF p. 13) **[S]**. A typical day is most likely below the mean. The Dispatch Differential LOC rate (average \$0.002) is not included. This guide does not use the maximum column of the monitor's table: the H1 2026 RTO deviation maximum (0.017) is below that rate's own mean (1.288) and repeats the Canceled Resources row. The [Q3 2026 report](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf) has the same fault (Table 4-15, PDF p. 18). The West region rate is \$2.197.
 
 **Published data.** Turkey: `mcp-smp-imb`, `imb-qty`, `imb-vol`; no endpoint for KÜPST. PJM: `rt_fivemin_hrl_lmps`, with the rates in the monitor's table. The Turkish price and KÜPST figures match eptr2 1.4.0 **[L]**.
 
@@ -1715,7 +1727,7 @@ $$
 Dev^W_{p,loc,h}=\frac{1}{12}\sum_i\Big|D^{DA}+DEC^{DA}+UTC^{DA}+X^{DA}-D^{RT}-X^{RT}-LR^{DA}\Big|_i
 $$
 
-$Offer$ is the start, no-load and energy offer (\$). $V^{DA}$ and $V^{Bal}$ are DA and [[Real-Time Market|balancing market]] value. $C^{DA\,OR}$ is the DA credit already paid. $R$ is reserve revenue above cost, by product. $MRNO$ is the Market Revenue Neutrality Offset and $C^{React}$ the reactive make-whole (all \$). $D$ is demand, $DEC$ decrements, $UTC$ UTCs at the sink, $X$ exports and $LR$ DA [[Demand Response|load response]] (MW). $seg$ is an operating segment, and $r$ is RTO, East or West. Withdrawal deviations are computed "separately for each zone, hub and interface", so long and short positions in the same zone net. H1 2026 rates (\$/MWh, average and maximum): RTO reliability 1.471 and 55.837; East reliability 0.036 and 0.667; RTO deviation 1.288; East deviation 0.958 and 5.804; West deviation 0.034 and 0.446; LOC 0.875 and 31.756; DD LOC 0.002 and 0.064.
+$Offer$ is the start, no-load and energy offer (\$). $V^{DA}$ and $V^{Bal}$ are DA and [[Real-Time Market|balancing market]] value. $C^{DA\,OR}$ is the DA credit already paid. $R$ is reserve revenue above cost, by product. $MRNO$ is the Market Revenue Neutrality Offset and $C^{React}$ the reactive make-whole (all \$). $D$ is demand, $DEC$ decrements, $UTC$ UTCs at the sink, $X$ exports and $LR$ DA [[Demand Response|load response]] (MW). $seg$ is an operating segment, and $r$ is RTO, East or West. Withdrawal deviations are computed "separately for each zone, hub and interface", so long and short positions in the same zone net. H1 2026 rates (\$/MWh, mean of daily rates): RTO reliability 1.471; East reliability 0.036; RTO deviation 1.288; East deviation 0.958; West deviation 0.034; LOC 0.875; DD LOC 0.002.
 
 **Source.** M28 §5.2.1, §5.3.1-5.3.2.5, PDF pp. 44-49, 61-66 **[P]**. Monitor Q2 2026 Tables 4-13, 4-14 **[S]**.
 
@@ -1897,7 +1909,7 @@ The eight terms are deviation MWh by type. A change in operating limits also cou
 
 **What it produces, who pays.** ERCOT's [[Reliability Unit Commitment|RUC]] guarantee and the clawback of excess revenue. ERCOT charges the cost first to QSEs short of capacity, and the rest to all QSEs by load ratio share **[S]**.
 
-**Formula (structure only; the Protocols could not be read).**
+**Formula (structure only; the RUC section of the Protocols was not read).**
 
 $$
 \text{Make-whole}=\max(\text{Guarantee}-\text{Revenue},\ 0),\qquad\text{Clawback}=\max(\text{Revenue}-\text{Guarantee},\ 0)
@@ -2103,14 +2115,14 @@ $v$ is the statement version. $\bar\lambda$ is the monthly weighted RT LMP (\$/M
 | SPP | Noon on day 4 for S7, day 48 for S53, day 110 for S120 | Weekly | S7, S53, S120; R-statements | Resettlement 330 days, tariff 365 days **[P]** |
 | NYISO | Generator and tie 55 days plus 5; LSE day 70 | Weekly and monthly | Advisory on day 90, corrected invoice around day 120 | Five-month review window **[P]** |
 | ISO-NE | Correction Limit 101 days after month end | Not read | [[Data Reconciliation]], Requested Billing Adjustment | III.3.7(f) **[P]** |
-| ERCOT | Not verified | | | |
-| CAISO | First submission T+7B (2022) | Weekly invoice | 3 to 7 versions between T+3B and T+36M (2018); EDAM 24 months **[S]** | |
+| ERCOT | True-Up needs interval meter data: 99% of the ESI IDs with a BUSIDRRQ profile, and 90% at each meter reading entity with at least 20 of them | DA statement and invoice on business day 2; payment on the second bank business day after the invoice | RT Initial on day 5, Final on day 55, True-Up on day 180 (or the next business day) | True-Up by day 365 at the latest **[P]** |
+| CAISO | Submission by T+7B (BPA, 2022) **[S]**; generation data missing at T+9B is replaced by expected energy | Invoice every Wednesday, due 4 business days later | T+9B and T+70B always; T+11M, T+21M, T+24M (234, 446, 512 business days) if necessary | After T+24M only the Governing Board or FERC **[P]** |
 
-Sources: M29 §1.1, M28 §3.9, §12.1; [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) §2, §2.20.5, effective 2026-07-12; SPP v120 §4.5.11-12; MST §7.2, §7.4.1; MR1 III.3.6-3.7. The BPA sources span seven years and do not fully agree with each other.
+Sources: M29 §1.1, M28 §3.9, §12.1; [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) §2, §2.20.5, effective 2026-07-12; SPP v120 §4.5.11-12; MST §7.2, §7.4.1; MR1 III.3.6-3.7. ERCOT: [Section 9](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx), text of 2026-12-01, pp. 9-5 to 9-20; a day is a calendar day unless the text says otherwise. CAISO: [Section 11](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) 11.29.7.1 and 11.29.10, text of 2026-07-22, PDF pp. 169-173 and 189-190. Both were read on 2026-12-28. The T+3B to T+36M list that BPA showed in 2018 applies only to trading days of 2018-2020 (11.29.7.4).
 
 **Example (illustrative).** A 100 MW hour at \$40.00 in MISO. S7: 96.0 MWh, \$3,840.00. S14: unchanged, increment \$0. S55: 99.0 MWh, increment +\$120.00. S105: 98.5 MWh, increment **−\$20.00**. A PJM meter correction: tie +12 MWh at \$41.20 and generation −4 MWh at \$38.75: $494.40-155.00=$ **\$339.40**.
 
-**Published data.** Statement versions are private. Prices can change too: `rt_lmp_prelim`, `rt_lmp_final`, `rt_unverified_fivemin_lmps`.
+**Published data.** Statement versions are private. Prices can change too: `rt_lmp_prelim`, `rt_lmp_final`, `rt_unverified_fivemin_lmps`. ERCOT prices become final on the second business day after the operating day: DA at 10:00 ([§4.5.2(6)](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), p. 4-93), RT at 16:00 ([§6.3(7)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)) **[P]**. After that, a change is up to the ERCOT Board.
 
 **Turkish equivalent.** Preliminary notice on the 11th of the month, final on the 15th (Art. 132/A). Objections within 60 days (Art. 133(1)), going back 12 billing periods (Art. 133(5),(7)). GDDK, the retroactive adjustment, recalculates the month (Art. 134). Turkey pays once a month on one calculation. The US pays weekly on estimates and then corrects, so a [[Extract Transform Load Pipeline|data pipeline]] must version by statement.
 
@@ -2174,7 +2186,7 @@ $$
 
 $R_S$ is online reserve; $R_{SNS}$ is online reserve plus offline reserve that can arrive within 30 minutes; $X$ is the minimum contingency level; $\mu,\sigma$ are the mean and standard deviation of the reserve forecast error. All are in MW. $\Phi$ is the standard normal distribution function. $VOLL$ (the [[Value of Lost Load]]), $\lambda$ (system lambda), $P_S$ and $P_{NS}$ are in \$/MWh. The 0.5 weights split the hour into two half-hours. Subtracting lambda in $v$ keeps the energy price at VOLL when both probabilities equal 1.
 
-**Source.** [ERCOT/Hogan, 2013-03-21, pp. 8, 17 and 27](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf) **[P]**. The later changes to $X$ and the probability shifts were not all verified. Audit A could not confirm $X=3{,}000$ MW or the shifted [[Loss of Load Probability|LOLP]] mean, and notes that the example mixes a 2013 $\mu,\sigma$ with $X=2{,}000$ and VOLL \$5,000, a combination that may never have applied together.
+**Source.** [ERCOT/Hogan, 2013-03-21, pp. 8, 17 and 27](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf) **[P]**. Later values, confirmed 2026-12-28: $X=3{,}000$ MW and VOLL \$5,000 from 2022-01-01, and a [[Loss of Load Probability|LOLP]] mean shifted by $0.5\sigma$ in two steps, in 2019 and 2020 ([ERCOT 2026 biennial report, PDF p. 54](https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf) **[P]**). ERCOT plots the last seasonal $\mu,\sigma$ but prints no numbers. The example mixes a 2013 $\mu,\sigma$ with $X=2{,}000$ and VOLL \$5,000, which never applied together.
 
 **Example.** Historical $\mu=-270.54$, $\sigma=1{,}284.96$; illustrative $X=2{,}000$, $VOLL=5{,}000$, $\lambda=60$, $R_S=4{,}000$, $R_{SNS}=4{,}800$. Then $v=4{,}940$, $\pi_{NS}=0.00843$, $\pi_S=0.00939$; $P_{NS}=20.83$, $P_S=44.01$, and the energy price is **\$104.01/MWh**. Twenty MW of long reserve is worth about **\$220.06** for 15 minutes. Round only at the end.
 
@@ -2182,31 +2194,49 @@ $R_S$ is online reserve; $R_{SNS}$ is online reserve plus offline reserve that c
 
 #### R2. RTC+B: the ASDC price moves inside the optimization
 
-[The ERCOT IMM 2025 report, Appendix A](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) says [[Real-Time Co-Optimization]] removed the ORDC adder on 2025-12-05 and that [[Ancillary Service Demand Curve|ancillary service demand curves]] (ASDCs) replaced it **[S]**. That is a monitor's account, not a substitute for reading the protocols. With a demand curve $D_p(q)$ for each product and $Q_p$ the reserve procured of that product, the economic model is:
+[The ERCOT IMM 2025 report, Appendix A](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) says [[Real-Time Co-Optimization]] removed the ORDC adder on 2025-12-05 and that [[Ancillary Service Demand Curve|ancillary service demand curves]] (ASDCs) replaced it **[S]**. The curve itself is in [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), 4.4.12, pp. 4-80 to 4-84, text of 2026-12-01, read 2026-12-28 **[P]**. With a demand curve $D_p(q)$ for each product and $Q_p$ the reserve procured of that product, the economic model is:
 
 $$
 \min\left[\sum_i c_i g_i+\sum_{i,p}o_{ip}r_{ip}-\sum_p\int_0^{Q_p}D_p(q)\,dq\right],\quad
 \sum_i g_i=L,\quad\sum_i r_{ip}=Q_p,\quad g_i+\sum_p r_{ip}\le\bar P_i
 $$
 
-$g,r,Q,L,\bar P$ are in MW, $c$ in \$/MWh, $o$ and $D$ in \$/MW-h. Over one hour the objective is in dollars; in a five-minute interval every cost scales by 1/12. Load pays the energy and AS cost; providers receive the award. The aggregate shape of the up-reserve curves must match the AORDC. That is not a rule for building a production table by summing each product's prices at the same MW. The IMM reports that the AORDC is defined out to 10,000 MW, with a \$15/MW-h floor for AS shortfall. The actual breakpoint table could not be read.
+$g,r,Q,L,\bar P$ are in MW, $c$ in \$/MWh, $o$ and $D$ in \$/MW-h. Over one hour the objective is in dollars; in a five-minute interval every cost scales by 1/12. Load pays the energy and AS cost; providers receive the award. Above 3,000 MW the up-reserve curves together equal the AORDC. That is not a rule for summing each product's prices at the same MW: each MW step of the AORDC belongs to one product. For total up-reserve $R$:
 
-**Example.** Illustrative energy blocks: 50,000 MW at \$25, 8,000 at \$60, 1,500 at \$300, 500 at \$1,000. Illustrative reserve curve: 1,000 MW steps at \$5,000, \$3,000, \$1,000, \$300, \$100, \$40, then the last 4,000 MW at \$15. At 53,800 MW of load the joint solution dispatches 50,000 and 3,800 MW of energy and 6,200 MW of reserve. The reserve price is \$15 and the LMP **\$75**. At 57,500 MW of load the same model holds 2,500 MW of reserve, prices AS at \$1,000 and sets the LMP at **\$1,060**. These are not ERCOT price forecasts; the curve is illustrative.
+$$
+AORDC(R)=\begin{cases}VOLL&R<3{,}000\\\left[1-\Phi\left(\dfrac{R-3{,}000-\mu^*}{\sigma^*}\right)\right]VOLL&R\ge3{,}000\end{cases}
+$$
+
+$\mu^*=675$ and $\sigma^*=1{,}524$ MW at a VOLL of \$5,000; 532 and 1,634 at \$2,000 ([ERCOT parameter file, 2025-09-22](https://www.ercot.com/files/docs/2025/09/22/Aggregate-Operating-Reserve-Demand-Curve-AORDC-Regression-Fit-Parameters-for-RTC-B-Go-Live.xlsx) **[P]**).
+
+| $R$, MW | 3,000 | 4,000 | 5,000 | 6,000 | 7,000 | 8,000 | 9,000 | 10,000 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| VOLL \$5,000 | 3,355.43 | 2,077.82 | 961.54 | 317.78 | 72.82 | 11.35 | 1.19 | 0.08 |
+| VOLL \$2,000 | 1,255.26 | 774.56 | 368.97 | 130.94 | 33.80 | 6.25 | 0.82 | 0.08 |
+
+Every step left after the AS Plan goes to Non-Spin until the price falls to \$0.01, at 10,702 MW (10,749 at a VOLL of \$2,000). The \$15/MW-h floor covers only the part of each curve that serves the AS Plan. System Lambda and the reserve prices are capped at VOLL; a bus LMP above VOLL becomes the greater of VOLL and LMP − (System Lambda − VOLL) ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), 6.5.7.3(14)(d) **[P]**). Corrected 2026-12-28: the monitor's 10,000 MW is a filter in the fit, not the end of the curve.
+
+**Example.** Illustrative energy blocks: 50,000 MW at \$25, 8,000 at \$60, 1,500 at \$300, 500 at \$1,000. Reserve is one aggregate product priced on the AORDC at a VOLL of \$5,000, with an illustrative AS Plan of 8,600 MW. At 51,800 MW of load the joint solution holds 8,200 MW of reserve at the \$15 floor, and the LMP is **\$75**. At 53,800 MW it dispatches 50,000 and 3,800 MW of energy and holds 6,200 MW of reserve at \$243.89, so the LMP is **\$303.89**. At 59,400 MW it holds 600 MW at \$5,000. The marginal offer of \$300 would give \$5,300, and the cap makes it **\$5,000**. Corrected 2026-12-28; the earlier version used an invented stepped curve. These are not ERCOT price forecasts.
 
 **Data.** Reports found in client code during the research: 24893 (`ASType`, `DemandCurvePoint`, `Quantity`, `Price`, `RepeatedHourFlag`), and 24891 and 24898 for the RT MCPC **[S]**. The files themselves could not be read. Turkey's separate PFK/SFK (primary and secondary frequency control) tenders do not pass a price into PTF through a shared capacity constraint like this.
 
 #### R3. Two AS settlements and RDPA
 
-The economic reading used for one hour of AS revenue:
+The real-time Reg-Up amount of a QSE for one 15-minute interval, in dollars, positive when the QSE pays ([Nodal Protocols Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), 6.7.2.2, p. 6-323, text of 2026-12-01, read 2026-12-28 **[P]**):
 
 $$
-C=Q^{DA}P^{DA}+(Q^{RT}-Q^{DA})P^{RT},\qquad
-RDPA^{AS}_p=P^{no\ action}_p-P^{actual}_p
+RTRUIMBAMT_q=-\left[\sum_r\left(RTRUREV_{q,r}-\tfrac14PCRUR_{r,q}P\right)-\tfrac14DASARUQ_qP+\tfrac14(RUTP_q-RUTS_q)P\right]
 $$
 
-$Q$ is in MW, $P$ in \$/MW-h, $C$ in dollars. The [[Reliability Deployment Price Adder]] (RDPA) is the gap between the price that would have formed had the reliability action not suppressed it and the price that did form. **The sign of the RDPA difference and the charge-type detail were not verified against the protocols in this research.** Source: [IMM Appendix A, pp. A-4 and A-10](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[S]**.
+$$
+RTRUREV_{q,r}=\tfrac14RTRUAWD_{q,r}\,RTMCPCRUR_{q,r},\qquad P=\sum_yRNWF_y(RTMCPCRUS_y+RTRDPARUS_y)
+$$
 
-Example: 50 MW day-ahead, 40 MW real-time, at the IMM's [[Regulation Up and Regulation Down|Reg-Up]] averages for 2025-12-05 through 2026-02 of \$3.57 and \$1.20. $178.50-12.00=$ **\$166.50/h**. This is an illustrative position priced at average prices, not the settlement of a real hour. Turkey's reserve products have no real-time buy-back leg like this.
+$P$ is the 15-minute Reg-Up price in \$/MW-h: each SCED interval's MCPC plus its deployment adder, weighted by the interval's share of time ($RNWF$). $RTRUAWD$ and $PCRUR$ are the real-time and day-ahead awards of resource $r$, $DASARUQ$ the self-arranged quantity, $RUTP$ and $RUTS$ trades bought and sold, all in MW. $RTMCPCRUR$ is the same price weighted by award. For a plain resource award this is $\tfrac14(Q^{RT}-Q^{DA})P$ received. Reg-Down, RRS, Non-Spin and ECRS use the same form (6.7.2.3 to 6.7.2.6). A day-ahead award with no resource behind it is charged back in full. Load carries the net by load ratio share (6.7.3, p. 6-343). The day-ahead leg, award times day-ahead MCPC, rests on [IMM Appendix A, p. A-4](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[S]**.
+
+The [[Reliability Deployment Price Adder]] (RDPA) is the price of the pricing run minus the price of the dispatch, when that is positive (6.5.7.3.1(2)(o) and (p) **[P]**). During firm load shed under EEA Level 3 it is VOLL minus the SCED price. Corrected 2026-12-28; the earlier version gave a simplified hourly formula and an unverified sign.
+
+Example: 50 MW day-ahead, 40 MW real-time, at the IMM's [[Regulation Up and Regulation Down|Reg-Up]] averages for 2025-12-05 through 2026-02 of \$3.57 and \$1.20. The day-ahead credit is \$178.50. Each interval charges $-(12.00-15.00)=\$3.00$, so \$12.00 for the hour, and $178.50-12.00=$ **\$166.50/h**. This is an illustrative position priced at average prices, not the settlement of a real hour. Turkey's reserve products have no real-time buy-back leg like this.
 
 #### R4. PJM's nested reserves and their caps
 
@@ -2227,7 +2257,7 @@ $$
 
 $LSC$ is the largest single contingency, $G^{largest}$ the largest gas contingency, $a$ the additional heavy-load reserve; all in MW. $s$ is each of the three requirements; $\pi$ is the dual of the matching constraint in \$/MW-h. Source: [M11 Rev.137, 2026-07-28, §2.8–2.9, §4.3–4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) **[P]**. The multiplier $k_t=1.20$ dates from 2026-01-09 and is an operating setting taken from [IMM Q2 2026 §10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf) **[S]**; the manual's table states a single LSC. M11 also contains a "greater of" sentence on how locational prices stack; the simple RTO cap is shown here.
 
-**Example.** With LSC 1,210 MW and the 1.20 multiplier, SR is 1,452, PR 2,178 and M30 3,000 MW. If $\pi_{SR}=850$, $\pi_{PR}=850$ and $\pi_{30}=300$, raw sync is 2,000, capped sync **1,700**, non-sync **1,150**, secondary **300**. With a marginal energy offer of \$35 and a zero AS offer, the energy component becomes **\$1,735/MWh** instead of the raw \$2,035. A five-minute payment for 100 MW of sync is $100\times1{,}700/12=$ **\$14,166.67**. The \$2,000 energy offer cap plus \$1,700 gives \$3,700 in the system energy component; the node's congestion and loss are added on top. Audit A notes that how the \$3,700 ceiling is applied in LPC is a reading of §2.9 and §4.4.5, not a stated method, and M11's "greater of" sentence remains unexplained.
+**Example.** With LSC 1,210 MW and the 1.20 multiplier, SR is 1,452, PR 2,178 and M30 3,000 MW. If $\pi_{SR}=850$, $\pi_{PR}=850$ and $\pi_{30}=300$, raw sync is 2,000, capped sync **1,700**, non-sync **1,150**, secondary **300**. With a marginal energy offer of \$35 and a zero AS offer, the energy component is **\$2,035/MWh**: the caps limit what reserve is paid, not LMP ([PJM, 2023-03-07, pp.4-6](https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf) **[P]**). Corrected 2026-12-28 from \$1,735. A five-minute payment for 100 MW of sync is $100\times1{,}700/12=$ **\$14,166.67**. The \$2,000 energy offer cap plus \$1,700 gives \$3,700 in the system energy component; the node's congestion and loss are added on top. PJM applies the \$3,700 ceiling to the result of the pricing run (LPC), outside the optimization ([IMM Q3 2026 §3, PDF p.130](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf) **[S]**, read 2026-12-28). M11's "greater of" sentence does not lift the reserve caps: the tariff states them without it ([OA Schedule 1, §3.2.3A(d), .001(c), .01(d)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf) **[P]**, read 2026-12-28).
 
 **Settlement.** [M28 Rev.104, §6.2–6.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[P]**:
 
@@ -2252,17 +2282,16 @@ $LRS$ is the load ratio share and $Q^{tot}$ the total assignment (day-ahead if r
 [BPM-002 r26, 2025-09-30, §5.2.2–5.2.5](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) **[P]**:
 
 $$
-ORDC(R)=\begin{cases}0&R\ge Req\\\min\{6{,}000,\max[f(R),35{,}000\,LOLP(R)]\}&R<Req\end{cases},\quad
-f(R)=\begin{cases}600&R\ge [[Most Severe Single Contingency|MSSC]]\\1{,}100&R<MSSC\end{cases}
+ORDC(R)=\begin{cases}0&R\ge Req\\600&MSSC\le R<Req\\\min\{6{,}000,\max[1{,}100,35{,}000\,LOLP(R)]\}&R<MSSC\end{cases}
 $$
 
-$R$, $Req$ and $MSSC$ (most severe single contingency) are in MW; the curve is in \$/MW-h. System VOLL of **\$35,000** scales the curve. Pricing VOLL of **\$10,000/MWh** caps the price and is the EEA3 administrative price. They are not interchangeable. A circuit breaker steps down to \$5,000 and then \$2,000 in a long scarcity. An older \$3,500 value in Appendix D conflicts with the current main section; the main section was used. Schedule 28, which holds the full LOLP table, was not read.
+$R$, $Req$ and $MSSC$ ([[Most Severe Single Contingency|most severe single contingency]]) are in MW; the curve is in \$/MW-h. The curve follows [Tariff Schedule 28 §III (46.0.0, effective 2026-08-04)](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) **[P]**, read 2026-12-28: a flat \$600 between the MSSC and the requirement, with LOLP only below the MSSC. Corrected 2026-12-28; the earlier formula applied LOLP over the whole shortage range. System VOLL of **\$35,000** scales the curve. Pricing VOLL of **\$10,000/MWh** caps the price and is the EEA3 administrative price. They are not interchangeable. A circuit breaker steps down to \$5,000 and then \$2,000 in a long scarcity. An older \$3,500 value in Appendix D conflicts with the current main section; the main section was used. Schedule 28 names the LOLP curve but prints no table of it; MISO charted it in its [filing of 2026-06-01, PDF p. 18](https://cdn.misoenergy.org/2026-06-01%20Docket%20No.%20ER26-2705-000761282.pdf) **[P]**.
 
 $$
 MCP_{REG}=OR+RS+RR+[[Gas-to-Oil Ratio|GOR]]+GRS,\quad MCP_{SPIN,G}=OR+RS+GOR+GRS,\quad MCP_{SUPP,G}=OR+GOR
 $$
 
-$OR$ is the dual of total operating reserve, $RS$ of regulation plus spin, $RR$ of regulation, and $GOR,GRS$ of the generation minimums. Demand-side spin and supplemental drop the generation minimums. The Regulating Reserve curve is $\max(100,MonthlyPeakerProxy)$. The Reg+Spin price is \$65 at 90–100% of requirement met and \$98 below 90%; up-ramp is \$5 (zone minimum \$20); STR is \$100. Any portion of a requirement that is met is priced at zero.
+$OR$ is the dual of total operating reserve, $RS$ of regulation plus spin, $RR$ of regulation, and $GOR,GRS$ of the generation minimums. Demand-side spin and supplemental drop the generation minimums. The Regulating Reserve curve is $\max(100,MonthlyPeakerProxy)$. Since 2026-08-04 the Reg+Spin price is \$98 for any shortage, and up-ramp runs from \$5 to \$96 (zone minimum \$20). STR has six steps by cleared MW: \$500 below 2,500 MW, \$478 to 2,600, \$434 to 2,800, \$394 to 2,900, \$393 to 3,000, and \$100 from there to the requirement ([Schedule 28 §V, §VI, §VIII](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) **[P]**). Corrected 2026-12-28 from \$65 and \$98, \$5 and \$100. Any portion of a requirement that is met is priced at zero.
 
 **Published example.** Load 1,475 MW; two 800 MW units; 50 MW regulation, 100 MW reg plus spin, 150 MW total reserve. BPM §5.2.5.2 was re-solved with HiGHS: G1 675 MW, G2 800 MW; G1 reserves 50 reg + 50 spin + 25 supplemental, leaving 25 MW short. $OR=1{,}100$, $RS=0$, $RR=1$; regulation **\$1,101**, spin and supplemental **\$1,100**, LMP **\$1,117**. One more MW of load adds \$20 of energy, saves \$3 of supplemental and adds \$1,100 of reserve shortage: $20-3+1{,}100=1{,}117$. Audit A reproduced every published value with its own LP.
 
@@ -2748,7 +2777,7 @@ $$
 NPD=Peak-FirmPurchases+FirmSales-DR,\quad RAR=NPD(1+PRM),\quad Deficiency=\max(RAR-TotalCapacity,0)
 $$
 
-$2{,}000-100+40-60=1{,}880$ MW; at an **assumed** 16% PRM → 2,180.8; with 2,110 of capacity, **70.8 MW** short. The current dollar deficiency formula in Attachment AA could not be read. The \$6.06 million from multiplying by the 2018 CONE of \$85.61/kW-year is only a sizing example and **must not be used as a tariff penalty**. (Audit B: SPP's 16% summer and 36% winter PRM are a secondary figure via the [[North American Electric Reliability Corporation|NERC]] 2025 LTRA.) Accreditation, including PBA, ELCC and Fuel Assurance, and the seasonal requirement must be brought onto the same MW basis. Turkish retailers face no compliance test like this.
+$2{,}000-100+40-60=1{,}880$ MW; at an **assumed** 16% PRM → 2,180.8; with 2,110 of capacity, **70.8 MW** short. Corrected 2026-12-28 from Attachment AA §13 and §14 (effective 2026-04-26, ER26-1489): the payment is the shortfall in accredited MW × 1,000 × CONE (\$139.85/kW-year) × 125%, 150% or 200%, and the factor rises as the whole region gets tighter. 70.8 MW would cost \$12.4, \$14.9 or \$19.8 million. The 16% is a base margin (16% summer, 36% winter). The tariff test uses the accredited margin, 7.06% for summer 2026 and 15.28% for winter 2026/27, so this example shows the arithmetic, not a real bill. Accreditation, including PBA, ELCC and Fuel Assurance, and the seasonal requirement must be brought onto the same MW basis. Turkish retailers face no compliance test like this.
 
 #### K9. PJM and ISO-NE performance: the same short interval, different rates and limits
 
@@ -2769,7 +2798,7 @@ $$
 
 $BR$ is the [[Balancing Ratio]]. For DR, expected is its own committed MW. Actual is eligible energy plus reserve and regulation assignments; excusal rules apply separately, and intervals are not netted against each other. $D$ is the number of days in the delivery year; the rate is in \$/MW per five-minute interval. With the 2028/29 RTO Net CONE of 257.297 the rate is **260.87057**; $BR=122{,}000/137{,}000=0.890511$. 500 UCAP MW with actual 120: short **325.25547**; charge **\$84,849.58 per interval**, **\$24.44 million** over 288 intervals. The limit is $1.5\times325\times500\times365=$ **\$88,968,750**.
 
-**Source conflict:** §10A says the rate uses the LDA Net CONE, while M18 says RTO after 2025/26. The tariff outranks the manual, though the manual's revision note calls its text a correction. The RTO example was computed under the RTO assumption; do not treat the same rate as settled for [[Commonwealth Edison|ComEd]] or DOM. Audit B puts the 2028/29 difference at \$3,130.45/MWh (RTO) against \$5,544.74 (ComEd) and \$1,644.34 (DOM). Bonus also carries a scheduling cap:
+**One rate for the whole region (corrected 2026-12-28):** on 2025-02-14 FERC accepted a single rate based on RTO Net CONE from 2026/27 (190 FERC ¶ 61,088, ER25-682), and M18 applies it. PJM's posted §10A page still says "for the LDA". In 2028/29 every LDA, [[Commonwealth Edison|ComEd]] and DOM included, therefore pays \$3,130.45/MWh. Audit B's \$5,544.74 (ComEd) and \$1,644.34 (DOM) show only what the old LDA rule would have given. Bonus also carries a scheduling cap:
 
 $$
 Bonus_{r,i}=\max[\min(Actual_{r,i},Scheduled_{r,i})-Expected_{r,i},0],\quad
@@ -2801,7 +2830,7 @@ For a System-Backed Export, $NetSBE^{gen}=\min(Output+RQS-Export,0)$; for other 
 
 PJM [M18 §9.1.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf) **[P]**: for a daily shortage caused by a fall in AUCAP, the rate is WARCP; for any other shortage it is $WARCP+\max(0.2\,WARCP,20)$ \$/MW-day. WARCP \$325, a 50 MW shortage of which 30 MW comes from an accreditation drop: $30\times325+20\times390=$ **\$17,550/day**. This is not a PAI penalty; it is a separate obligation shortfall.
 
-ERCOT has no [[Capacity Market|capacity auction]]; it relies on energy and AS scarcity revenue ([[Energy-Only Market]]). An assumed CT fixed-cost need of \$140/kW-year, a \$5,000 cap and \$40 variable cost require $140{,}000/(5{,}000-40)=$ **28.23 hours/year** of revenue at the cap. That does not replace a full-year price simulation.
+ERCOT has no [[Capacity Market|capacity auction]]; it relies on energy and AS scarcity revenue ([[Energy-Only Market]]). An assumed CT fixed-cost need of \$140/kW-year, a price at the \$5,000 VOLL limit and \$40 variable cost require $140{,}000/(5{,}000-40)=$ **28.23 hours/year** of revenue at that limit. That does not replace a full-year price simulation.
 
 The circuit breaker under [16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) **[P, statute copy]**:
 
@@ -2809,7 +2838,7 @@ $$
 POC_d=10\,GasIndex_d,\quad PNM_y=\sum_t\max(RTEP_t-POC_d,0)\,minutes_t/60
 $$
 
-The Gas Index is in \$/MMBtu and 10 MMBtu/MWh is the heat-rate proxy; [[Peaker Net Margin]] (PNM) is in **\$/MW**, and the threshold of \$315/kW-year is **\$315,000/MW**. Gas at \$3.20 and four 15-minute prices of 5,000/2,500/60/25 → **\$1,866/MW**. If the threshold is crossed, the system-wide cap drops from \$5,000 to \$2,000 for the rest of the year. Summing 15-minute data without the hour factor overstates by four times. Daily PNM must be published, but the file could not be read.
+The Gas Index is in \$/MMBtu and 10 MMBtu/MWh is the heat-rate proxy; [[Peaker Net Margin]] (PNM) is in **\$/MW**, and the threshold of \$315/kW-year is **\$315,000/MW**. Gas at \$3.20 and four 15-minute prices of 5,000/2,500/60/25 → **\$1,866/MW**. If the threshold is crossed, the day-ahead offer cap and VOLL drop from \$5,000 to \$2,000 from the second day after the crossing, for the rest of the year; the real-time offer cap is \$2,000 already ([Nodal Protocols §4.4.11.1(3), p. 4-79](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx)). Summing 15-minute data without the hour factor overstates by four times. Daily PNM must be published, but the file could not be read.
 
 [16 TAC §25.508](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-508) sets the [[Mandatory Reliability Standard|reliability standard]] at **0.1 events/year**, with duration under 12 hours and a 1% exceedance tolerance; do not confuse it with PJM's 0.1 **days/year**. The [[Performance Credit Mechanism|PCM]] is a program conditioned by [HB1500 §39.1594](https://capitol.texas.gov/tlodocs/88R/billtext/html/HB01500F.htm) **[P]**; there is no implemented clearing formula. Its conditions are a central, single regional price; dispatchable availability; a cap on forward bids; a nonperformance penalty; RTC as a prerequisite; and a \$1 billion annual net limit. A simple scale example: 80,000 MW × 30 eligible hours gives $1\text{ billion}/(80{,}000\times30)=$ **\$416.67/MWh-credit**, and 500 MW × 28 hours = **\$5.833 million**. This is not a full settlement model of the statutory definition; and because of the gross/net cost difference, capping all payments directly at \$1 billion is not a settled rule either. The information that the program is shelved comes from a single trade-press source **[S]**; the date was not confirmed against a primary record. Turkey's capacity top-up grows when PTF is low; the PCM is triggered the opposite way, by availability in tight hours.
 
@@ -2853,7 +2882,7 @@ $$
 Profit=\sum_hActualCredit_h-qP_{auction}
 $$
 
-$q$ is MW, $C$ is the day-ahead congestion component only, in \$/MWh, and $P_{auction}$ is \$/MW for the period. $TA$ is the target allocation in dollars; the actual credit depends on funding. An option pays nothing when the path spread is negative; an obligation pays it. A [[Financial Transmission Right]] needs no [[Physical Delivery|physical delivery]] and does not hedge losses. MISO sells obligations only. NYISO calls the product a TCC. ISO-NE's option service depends on a required software condition. That ERCOT's CRR settles on the total DASPP difference is **[S]**, because the protocol could not be read, and CAISO CRR settlement was not verified.
+$q$ is MW, $C$ is the day-ahead congestion component only, in \$/MWh, and $P_{auction}$ is \$/MW for the period. $TA$ is the target allocation in dollars; the actual credit depends on funding. An option pays nothing when the path spread is negative; an obligation pays it. A [[Financial Transmission Right]] needs no [[Physical Delivery|physical delivery]] and does not hedge losses. MISO sells obligations only. NYISO calls the product a TCC. ISO-NE's option service depends on a required software condition. ERCOT's CRR settles on the total DASPP difference: sink minus source, times quantity ([ERCOT CRR settlement deck, September 2026, p. 40](https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf), read 2026-12-28) **[P]**. The payment can be reduced when the sink is a resource node (pp. 38-46). CAISO CRR settlement was not verified.
 
 Worked example: 50 MW for the 352 peak hours of December 2026, bought at \$4.20/MWh, with a realized average congestion spread of \$6.35. Cost **\$73,920**, target **\$111,760**, profit at full funding **\$37,840**. In a simple case where every positive target is paid at 95%, profit is **\$32,252**. If there are negative targets, one average funding factor cannot be applied to every hour. PJM's public annual auction workbook gives `Cleared MW`, `Obligation MCP`, `Option MCP` and source/sink PNODEID; these must be matched to an actual holding. Turkey has no nodal congestion spread inside its single PTF (Piyasa Takas Fiyatı, the day-ahead clearing price), and a cross-border physical capacity right is not the same product.
 
@@ -2891,7 +2920,7 @@ $$
 
 Bids, offers and prices are \$/MW for the period; the dual $\mu$ is the value of line capacity. Existing rights stay in as fixed flows. In the earlier research's five-bid example the only binding constraint is the AC limit of 500, with dual **57**. Prices: AC 38, BC 19, AB 19, CB −19, AC option 38. Revenue **\$28,500**, objective \$29,300. The awards are not unique, though: AC obligation 650 with BC 0 gives the same result as AC 400 with BC 500. A match on prices and objective does not prove that one cleared-MW portfolio is the right one. Add a second constraint with $D=-1/3$ and dual 30, and the obligation price becomes 38−10 = **28** while the option stays at **38**.
 
-In the earlier live check, PJM round 4's 134,067 obligation rows matched the nodal sink−source price difference, and its 5,296 option rows satisfied option ≥ obligation **[L]**. But round 4's sum of dual × limit could not be fully reconciled with auction revenue once existing positions and round shares were taken into account, and the small theoretical example does not close that gap. 2026/27 revenue of \$3,755.8 million against the earlier \$1,875.3 million is an increase of **100.2773%**, not the 98.2% that note 14 reported. The common ground with PTF clearing in Turkey is the optimization; here the product is a path right, not MWh.
+In the earlier live check, PJM round 4's 134,067 obligation rows matched the nodal sink−source price difference, and its 5,296 option rows satisfied option ≥ obligation **[L]**. But round 4's sum of dual × limit could not be fully reconciled with auction revenue once existing positions and round shares were taken into account, and the small theoretical example does not close that gap. 2026/27 revenue of \$3,755.8 million against \$1,895.3 million for 2025/26 is an increase of **98.1639%** ([IMM Q2 2026 §13, Table 13-47](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec13.pdf), read 2026-12-28). The \$1,875.3 million printed in that report's overview does not give the monitor's own 98.2%. The common ground with PTF clearing in Turkey is the optimization; here the product is a path right, not MWh.
 
 #### H4. ARR allocation, self-scheduling and funding
 
@@ -2953,7 +2982,7 @@ $$
 
 $q$ is hourly MWh and $u$ the uplift rate in \$/MWh. PJM closes in real time at the average of twelve 5-minute LMPs. An [[Up-to Congestion Transaction|UTC]] clears against the total LMP spread within a −\$50/+\$50 bid band and carries the **congestion plus loss** difference; the energy component cancels between two equal-quantity ends. MISO closes a virtual at its [[Pricing Node|CPNode]] against the hourly RT [[Ex-Post Price|ex-post price]]; its spread product is not the same. ERCOT's PTP is economically similar, but its protocol detail was not read.
 
-An East [[Increment Offer|INC]] of 50 MWh at DA \$62.40 against an RT average of \$55.091667 earns a gross **\$365.4167**. Simple averages of H1 2026 daily rates: RTO deviation 1.288 + East 0.958 + LOC 0.875 + canceled resources 0 = 3.121, leaving **\$209.3667**. A [[Decrement Bid|DEC]] at the same place nets **−\$521.4667**. These are not the exact fees of any trading day. The daily LOC rate reached \$31.756, and the payers of the 0.002 average dispatch-differential LOC rate are not clear. Rate and administrative-fee uncertainty belongs in the risk model.
+An East [[Increment Offer|INC]] of 50 MWh at DA \$62.40 against an RT average of \$55.091667 earns a gross **\$365.4167**. Simple averages of H1 2026 daily rates: RTO deviation 1.288 + East 0.958 + LOC 0.875 + canceled resources 0 = 3.121, leaving **\$209.3667**. A [[Decrement Bid|DEC]] at the same place nets **−\$521.4667**. These are not the exact fees of any trading day, because the rates are set day by day. Virtuals do not pay the dispatch-differential LOC rate (0.002 on average): M28 §5.3.6 charges it to real-time load and exports **[P]**. Rate and administrative-fee uncertainty belongs in the risk model.
 
 A 100 MWh UTC with DA source 31.20 / sink 44.70 and RT 30.10 / 50.90 moves the spread from 13.50 to 20.80, a gross 730. The UTC rate is 0 + 1.288 + 0.958 = 2.246, leaving **\$505.40**. It is not charged uplift as a separate INC plus DEC would be. Pool allocation is $Charge_p=C_{pool}Volume_p/\sum Volume$, with volume found after netting at the same location and the withdrawal/injection rules. Public LMP feeds give the open prices; without cleared trades and daily statements net profit cannot be rebuilt. In Turkey the GÖP–GİP spread (day-ahead to intraday) sits between two forward markets; there is no automatic close-out of a virtual at the dispatch price.
 
@@ -3171,7 +3200,7 @@ r_z=ATRR_z/NSPL_z,\quad DailyCharge_i=PLC_i^N r_z/days_y,\quad
 Scaling_d=NSPL^{allocated}/\sum_iUpload_{i,d}
 $$
 
-NSPL and PLC are MW; the annual rate is \$/MW-year. The network PLC comes from the customer's contribution to the zonal **1CP** over the 12 months to October 31; it is not capacity's [[Five Coincident Peak|5CP]] ticket ([[One Coincident Peak]], [[Network Integration Transmission Service]]). With [[American Electric Power|AEP]]'s actual 2026 rate of 60,050.97, 500 MW costs **\$30,025,485/year**, \$82,261.60/day over 365 days. In the FE South filing, 150,009,602 / 8,937.6 = **16,784.10 for NITS**, and the same revenue / 7,677 = **19,540.13 for PTP**. The divisor changes; assuming every PTP rate equals 12CP or NITS automatically is wrong. ISO-NE [OATT II.21](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_2/oatt/sect_ii.pdf) uses the monthly coincident network peak **[P]**; there is no single denominator across ISOs.
+NSPL and PLC are MW; the annual rate is \$/MW-year. The network PLC comes from the customer's contribution to the zonal **1CP** over the 12 months to October 31; it is not capacity's [[Five Coincident Peak|5CP]] ticket ([[One Coincident Peak]], [[Network Integration Transmission Service]]). With the [[American Electric Power|AEP]] zone's 2026 rate of [138,848.55](https://www.pjm.com/-/media/DotCom/markets-ops/settlements/network-integration-trans-service-january-2026.pdf) **[P]**, 500 MW costs **\$69,424,275/year**, \$190,203.49/day over 365 days. Corrected 2026-12-28: the 60,050.97 used here before covers only AEP's operating companies, not the other transmission owners in the zone. In the FE South filing, 150,009,602 / 8,937.6 = **16,784.10 for NITS**, and the same revenue / 7,677 = **19,540.13 for PTP**. The divisor changes; assuming every PTP rate equals 12CP or NITS automatically is wrong. ISO-NE [OATT II.21](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_2/oatt/sect_ii.pdf) uses the monthly coincident network peak **[P]**; there is no single denominator across ISOs.
 
 For a new upgrade's regional cost share, [M14B Rev.59, 2026-04-22, Attachment A](https://www.pjm.com/-/media/DotCom/documents/manuals/m14b.pdf) **[P]**:
 
@@ -3182,7 +3211,7 @@ $$
 
 For a qualifying regional or necessary-lower-voltage project of at least \$5 million, $S_z=0.5LRS_z+0.5S_z^{DFAX}$, where $LRS_z$ is the zone's load-ratio share; other lower-voltage projects of at least \$5m use DFAX, and below that the host zone pays 100%. $w$ is the direction weight from an 8,760-hour production-cost run; this case classification cannot be skipped. \$130m/year cost; peaks of zones A/B/C/D 20/15/10/5 GW; DFAX 0.12/0.05/−0.08/0.004; direction weights 70%/30% → DFAX shares 53.333% / 16.667% / 30% / 0, load shares 40% / 30% / 20% / 10%. Final **46.667% / 23.333% / 25% / 5%** → **\$60.6667 / 30.3333 / 32.5 / 6.5m per year**. See [[Solution-Based Distribution Factor Allocation]] and [[Transmission Cost Allocation]]. It was not verified that Turkey's single transmission tariff line is allocated by a beneficiary-DFAX formula like this. The exact formulas for MISO Schedule 26, SPP [[Highway-Byway Allocation|Highway/Byway]], NYISO TSC/NTAC and CAISO TAC are source gaps.
 
-#### U5. ERCOT 4CP, TCRF and the proposed 12CP
+#### U5. ERCOT 4CP, TCRF and 12CP
 
 [16 TAC 25.192](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-192), [25.193](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-193) **[P]**:
 
@@ -3204,7 +3233,7 @@ $NWTR/BWTR$ are the new and base annual wholesale rates, $NL$ the 4CP kW, $ALLOC
 
 The [AEP Texas 2026-09-29 tariff](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Sept_29_2026_RAR_ITR.pdf) has a transmission-service rate of \$5.956038/kW-month **[P]**. 45,000 kW → **\$3,216,260.52/year**; a customer who drops to 5,000 kW in the four summer intervals pays **\$357,362.28**, saving **\$2,858,898.24**. This schedule-specific determinant does not replace the actual billing rules.
 
-The [2026-07-24 Texas Register, Project 58000](https://www.sos.texas.gov/texreg/archive/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html) **[P, proposal]** proposes a 12-month, 30-minute CP and a new-large-load minimum of $\max(contractPeak,[[Non-Coincident Peak|NCP]],12CP)$. **Adoption was not verified.** For the same total cost the rate also changes:
+The [2026-07-24 Texas Register, Project 58000](https://www.sos.texas.gov/sites/default/files/register/issue-603fee82-2026-07-24/html/July242026/Proposed%20Rules/16.ECONOMIC%20REGULATION.html) **[P, proposal]** proposes a 12-month, 30-minute CP and a new-large-load minimum of $\max(contractPeak,[[Non-Coincident Peak|NCP]],12CP)$. **Status, 2026-12-28:** [T&D World](https://www.tdworld.com/policy/news/55426106/puct-enacts-new-ercot-large-load-transmission-cost-rules-raising-btm-flexibility-concerns-ahead-2028-demand-surge) reports that the PUCT adopted 12CP on 2026-12-17 **[S]**; no official text was found on ercot.com on 2026-12-28 and the PUCT order was not read. This section gives the method as proposed: load definitions in §25.192(b)(2)-(4), p. 10; start in §25.192(l), p. 26, with no calendar date, since 12CP begins with the order in the next docket that sets the annual transmission charges ([proposal, 37 pages](https://www.ercot.com/files/docs/2026/07/23/PUCT-Project-58000-pfp_adopted-9-July-2026.pdf) **[P, proposal]**). For the same total cost the rate also changes:
 
 $$
 r^{12CP}=r^{4CP}\frac{4CP_{system}}{12CP_{system}}
@@ -3214,7 +3243,7 @@ With an assumed 75 GW / 62 GW, the monthly rate is **7.204885**. A 51.3333 MW cu
 
 #### U6. Building residential and commercial bills from the tariff
 
-**[[AEP Texas]] former Central, residential.** Same 2026-09-29 tariff **[P]**: customer 1.27 + meter 1.97 = \$3.24. Distribution 3.2966, TCRF 1.7194, EECRF 0.1101, DCRF 0.3660, SRC 0.1217, ADFIT −0.0070, Mobile TEEE 0.0830, all in **¢/kWh**; total 5.6898. At 1,000 kWh that is **\$60.138 for delivery**; adding an assumed 9.5¢ supply gives **\$155.138**, before tax. If the TC-3 refund of −0.1801¢ is still running, delivery is **\$58.337**. The refund's end date could not be read. NDC of 0.0186¢ is billed only in June, so it was not added to a November bill. This is how the missing riders in the earlier draft's \$58.16 total were closed.
+**[[AEP Texas]] former Central, residential.** Same 2026-09-29 tariff **[P]**: customer 1.27 + meter 1.97 = \$3.24. Distribution 3.2966, TCRF 1.7194, EECRF 0.1101, DCRF 0.3660, SRC 0.1217, ADFIT −0.0070, Mobile TEEE 0.0830, all in **¢/kWh**; total 5.6898. At 1,000 kWh that is **\$60.138 for delivery**; adding an assumed 9.5¢ supply gives **\$155.138**, before tax. The TC-3 refund of −0.1801¢ no longer applies: the rider has stood at zero for every class since 2026-04-30 ([tariff, 2026-11-06 edition, §6.1.1.2.1.1](https://www.aeptexas.com/lib/docs/ratesandtariffs/Texas/AEP_TEXAS_TARIFF_Eff_Nov_6-2026-TC3.pdf)) **[P]**, read 2026-12-28. NDC of 0.0186¢ is billed only in June, so it was not added to a November bill. This is how the missing riders in the earlier draft's \$58.16 total were closed.
 
 **AEP demand-metered commercial.** If $PF<0.95$, $kW^{PF}=0.95kW/PF$; $kW^R=\max(kW_{NCP}^{PF},0.8\max_{prior11mo}kW_{NCP})$. This ratchet applies only to the riders concerned, not to every line:
 
@@ -3222,7 +3251,7 @@ $$
 Bill=22+7.148kW_{NCP}^{PF}+6.232736kW_{4CP}^{PF}+(0.735577+0.17253)kW_{NCP}^{PF}+0.000743E+(0.347697-0.016619)kW^R
 $$
 
-Secondary > 10 kW, former Central, a non-June month: NCP 1,000 kW, 4CP 700, E 365,000 kWh, PF 0.90, prior high 1,400 → NCP 1,055.556, 4CP 738.889, ratchet 1,120. Lines: customer 22; distribution 7,545.11; TCRF 4,605.30; DCRF 776.44; Mobile 182.11; EECRF 271.20; SRC 389.42; ADFIT −18.61 → **\$13,772.97** before supply and tax. With the TC-3 refund (−\$0.574924/kW on the 1,120 kW ratchet) it is **\$13,129.06**; correcting PF to 0.95 saves **\$689.95/month**. The NCP ≥ 700 kW premise rule and 15-minute NCP metering define the scope of this example. See [[Retail Demand Charge]].
+Secondary > 10 kW, former Central, a non-June month: NCP 1,000 kW, 4CP 700, E 365,000 kWh, PF 0.90, prior high 1,400 → NCP 1,055.556, 4CP 738.889, ratchet 1,120. Lines: customer 22; distribution 7,545.11; TCRF 4,605.30; DCRF 776.44; Mobile 182.11; EECRF 271.20; SRC 389.42; ADFIT −18.61 → **\$13,772.97** before supply and tax. The TC-3 refund is zero here too. Correcting PF to 0.95 saves **\$689.95/month**. The NCP ≥ 700 kW premise rule and 15-minute NCP metering define the scope of this example. See [[Retail Demand Charge]].
 
 **[[Florida Power & Light|FPL]] bundled RS-1.** [Tariff Sheets 8.201/8.030, effective 2026-01-01](https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/electric-tariff-section8.pdf) **[P]**. Fixed \$10.52; first 1,000 kWh base 7.865 + fuel 2.893, above that 8.865 + 3.893; conservation 0.148, capacity 0.052, environmental 0.345, storm 0.995 ¢/kWh. 1,000 kWh → **\$133.50**, 1,200 kWh → **\$162.096** before taxes and fees. The former Gulf transition rider is separate and does not apply here. A public tariff book needs a real customer bill and meter determinants alongside it. Turkey's split into active energy + distribution + tax builds a similar total, but each US rider is not a national line item.
 
@@ -3298,22 +3327,22 @@ In Turkey, the YEKF target price and the SMB/DMB cost references are different p
 
 #### U11. Carbon and REC costs
 
-**RGGI.** [Auction 73, 2026-09-09](https://www.rggi.org/auctions/auction-results/prices-volumes) cleared at \$37.65/short ton, and [EIA emission factors](https://www.eia.gov/environment/emissions/co2_vol_mass.php) give natural gas 116.65 lb/MMBtu **[P]** ([[Regional Greenhouse Gas Initiative]]):
+**RGGI.** [Auction 74, 2026-12-02](https://www.rggi.org/auctions/auction-results/prices-volumes) cleared at \$38.52/short ton, and [EIA emission factors](https://www.eia.gov/environment/emissions/co2_vol_mass.php) give natural gas 116.65 lb/MMBtu **[P]** ([[Regional Greenhouse Gas Initiative]]):
 
 $$
 E^{shortton}=HR\,EF_{lb}/2{,}000,\quad CarbonAdder=E\,AllowancePrice
 $$
 
-A CC at 7 MMBtu/MWh emits 0.408275 short ton/MWh → **\$15.37155/MWh**. With gas at 3.50 and VOM 3, the offer is 24.50 + 3 + 15.37155 = **42.87155**. Coal at HR 10 and EF 205.57 → a **\$38.69855/MWh adder**. State program scope and [[Allowance Vintage|allowance vintage]] must be checked separately. It has not been shown that this cost passes fully into LMP.
+A CC at 7 MMBtu/MWh emits 0.408275 short ton/MWh → **\$15.72675/MWh**. With gas at 3.50 and VOM 3, the offer is 24.50 + 3 + 15.72675 = **43.22675**. Coal at HR 10 and EF 205.57 → a **\$39.59278/MWh adder**. State program scope and [[Allowance Vintage|allowance vintage]] must be checked separately. It has not been shown that this cost passes fully into LMP.
 
-**California.** [17 CCR 95111](https://www.law.cornell.edu/regulations/california/17-CCR-95111), [95852](https://www.law.cornell.edu/regulations/california/17-CCR-95852), [August 2026 Auction 48](https://ww2.arb.ca.gov/sites/default/files/2026-08/nc-aug_2026_summary_results_report.pdf) **[P]**:
+**California.** [17 CCR 95111](https://www.law.cornell.edu/regulations/california/17-CCR-95111), [95852](https://www.law.cornell.edu/regulations/california/17-CCR-95852), [Auction 49, 2026-11-18](https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf) **[P]**:
 
 $$
 Covered=Unspecified+(Specified-NotCovered)-RPSAdj-Linked,\quad
 Unspecified=MWh×0.428×1.02
 $$
 
-0.428 metric ton/MWh and a 1.02 transmission-loss multiplier; at an allowance price of \$32.48/metric ton an unspecified import costs **\$14.17947/MWh**. Gas at HR 7 × 52.91 kg/MMBtu / 1,000 × 32.48 → **12.02962**. RGGI's short ton and California's metric ton are not the same unit. The CFR copy's amendment lag and the detail of CAISO GHG bid formation are open source work.
+0.428 metric ton/MWh and a 1.02 transmission-loss multiplier; at an allowance price of \$32.88/metric ton an unspecified import costs **\$14.35409/MWh**. Gas at HR 7 × 52.91 kg/MMBtu / 1,000 × 32.88 → **12.17777**. RGGI's short ton and California's metric ton are not the same unit. The CFR copy's amendment lag and the detail of CAISO GHG bid formation are open source work.
 
 **REC/RPS.** $ComplianceCost=Sales\sum_ks_kP_k$; sales in MWh, obligation $s_k$ as a share, $P_k$ in \$/credit ([[Renewable Portfolio Standard]], [[Renewable Energy Certificate]]). When adding carve-outs, the same solar volume must not be counted twice. [PA 2025 AEPS report](https://pennaeps.com/wp-content/uploads/2026/04/aeps-2025-report_2-5-25_final_-1.pdf) **[P, 2024-06 to 2025-05]**: solar 682,693 × 33.20; Tier I 10,638,582 × 29.29; Tier II 13,654,235 × 26.92. The products of these rounded prices sum to 701,841,480.58; the filed total is 701,874,446. Sales derived from Tier II's 10% obligation are 136,542,350 MWh → **\$5.140343/MWh**. One state's annual cost is not a national monthly adder. Turkey's [[Renewable Energy Resource Guarantee Certificate|YEK-G]] is a voluntary certificate and YEKDEM is consumer-funded support; they are not the same product.
 
@@ -3326,7 +3355,7 @@ LCFS_{credits}=(CI_{standard}-CI_i/[[Energy Economy Ratio|EER]])(Energy_iEER)10^
 Cost_{gal}=(CI_i-CI_{standard})ED10^{-6}P_{LCFS}
 $$
 
-CI is g CO2e/MJ, energy MJ, energy density $ED$ MJ/gal, $EER$ the energy economy ratio and the credit price \$/metric ton. From the redline, 2026 CARBOB 100.60 / benchmark 75.16 / ED 119.53; diesel 105.76 / 80.17 / 134.47; price 81. Result **\$0.246308 / \$0.278728 per gallon**. An EV using 1,000 kWh = 3,600 MJ, EER 3.4, grid CI 81 → **0.6283584 credits**, **\$50.89703**; zero-CI power → 0.9199584 credits and **\$74.51663**. The overlapping digits in the redline's CARBOB/[[Ultra-Low-Sulfur Diesel|ULSD]] rows were not reconfirmed against a clean copy. The example depends on these inputs and is not a current compliance decision.
+CI is g CO2e/MJ, energy MJ, energy density $ED$ MJ/gal, $EER$ the energy economy ratio and the credit price \$/metric ton. From the redline, 2026 CARBOB 100.60 / benchmark 75.16 / ED 119.53; diesel 105.76 / 80.17 / 134.47; price 81. Result **\$0.246308 / \$0.278728 per gallon**. An EV using 1,000 kWh = 3,600 MJ, EER 3.4, 2026 grid CI 65.07 ([CARB, 2026-03-17](https://ww2.arb.ca.gov/sites/default/files/classic/fuels/lcfs/fuelpathways/comments/2026_elec_update.pdf)) → **0.6857064 credits**, **\$55.54222** (corrected 2026-12-28; the first version used 81, the regulation's default); zero-CI power → 0.9199584 credits and **\$74.51663**. The CARBOB/[[Ultra-Low-Sulfur Diesel|ULSD]] values were confirmed against [CARB's clean text](https://ww2.arb.ca.gov/sites/default/files/2025-08/2025_lcfs_fro_oal-approved_unofficial_08112025.pdf) on 2026-12-28. The example depends on these inputs and is not a current compliance decision.
 
 [40 CFR 80.1405–80.1407](https://www.law.cornell.edu/cfr/text/40/80.1407), [2026-04-01 RFS rule](https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06275.pdf) **[P]** ([[Renewable Fuel Standard]]):
 
@@ -3402,7 +3431,7 @@ $$
 VM_t=n10{,}000(S_t-S_{t-1}),\quad Invoice=n10{,}000S_{final},\quad q_{day}=n10{,}000/D
 $$
 
-10 contracts from 2.90 to a 3.40 final → **\$50,000 [[Variation Margin|variation margin]]**. The physical delivery invoice is 340,000; ratable over 31 days, **3,225.806 MMBtu/day**; invoice − VM = 290,000, back to the 2.90 entry price. The [ICE Henry LD1 spec](https://www.ice.com/api/productguide/spec/6590258/pdf) **[P]** confirms the [[New York Mercantile Exchange|NYMEX]] final reference and expiry three business days before the month; [CME Rule 220](https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/2/220.pdf) returned 403 in the earlier research. **The claim that the NYMEX final fixing is a VWAP of the last 30 minutes was not verified.** The old 2,500 MMBtu MNG filing does not replace all the delivery terms of today's 10,000 MMBtu NG. The exact holiday expiry date for the example was not pinned down.
+10 contracts from 2.90 to a 3.40 final → **\$50,000 [[Variation Margin|variation margin]]**. The physical delivery invoice is 340,000; ratable over 31 days, **3,225.806 MMBtu/day**; invoice − VM = 290,000, back to the 2.90 entry price. The [ICE Henry LD1 spec](https://www.ice.com/api/productguide/spec/6590258/pdf) **[P]** confirms the [[New York Mercantile Exchange|NYMEX]] final reference and expiry three business days before the month. **The NYMEX final settlement is the volume-weighted average of trades from 14:00 to 14:30, the closing range, on the last trading day:** [CFTC release 5359-07, 2007-07-25](https://www.cftc.gov/PressRoom/PressReleases/5359-07) **[P]**, which describes 2006 contracts. Under the 2016 text of delivery rule 220104, delivery is F.O.B. at the buyer's interconnection at Henry Hub: [NYMEX Submission 16-080, 2016-07-11](https://www.cftc.gov/sites/default/files/filings/ptc/16/07/ptc071216nymexdcm001.pdf) **[P]**. CME's current settlement procedure was not read; [Rule 220](https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/2/220.pdf) returned 403. The old 2,500 MMBtu MNG filing does not replace all the delivery terms of today's 10,000 MMBtu NG. The exact holiday expiry date for the example was not pinned down.
 
 [ICE Waha Basis Future spec](https://www.ice.com/api/productguide/spec/6590171/pdf) **[P]**, 2,500 MMBtu lot, settling on the monthly Inside FERC − NYMEX difference ([[Waha Hub]], [[Basis Futures]]):
 
@@ -3426,7 +3455,7 @@ $$
 I=\frac{\sum_i p_iv_i+\sum_j(S_{NYMEX}+b_j)v_j}{\sum_iv_i+\sum_jv_j}
 $$
 
-The second term converts physical basis trades. **S&P's exact basis reference, outlier and minimum-data methodology could not be read; this is an assumed VWAP example.** Fixed 3.05 × 40,000; 3.02 × 25,000; 2.98 × 15,000; basis −0.10 × 30,000 and −0.12 × 20,000 with NYMEX 3.10 → 130,000 MMBtu/day, index **\$3.013846/MMBtu** ([[Inside FERC]]). The [[Gas Daily]] "Midpoint" and NGI's "AVG" are not the same publication; that the midpoint is volume-weighted was not confirmed from a primary text.
+The second term converts physical basis trades. **The method comes from older texts by S&P, then called Platts; S&P's current guide could not be read.** [2009 letter to CFTC](https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/frcomment/09-013c003.pdf) and [July 2013 guide, PDF pp. 13–16](https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/swapsubmissioncmegas11-6-13.pdf) **[P]**: the starting point is the volume-weighted average. A basis deal is priced at the final closing value of the expiring NYMEX contract plus the differential. It counts only if it was agreed on one of the first three days of bidweek, east of the Rocky Mountains and not at a Permian point, so Waha was an index of fixed-price trades. Below 25,000 MMBtu/day or five trades, editors may publish an assessment, or no price. The example assumes a point where basis deals count: fixed 3.05 × 40,000; 3.02 × 25,000; 2.98 × 15,000; basis −0.10 × 30,000 and −0.12 × 20,000 with NYMEX 3.10 → 130,000 MMBtu/day, index **\$3.013846/MMBtu** ([[Inside FERC]]). The [[Gas Daily]] "Midpoint" and NGI's "AVG" are not the same publication. The Midpoint is not the middle of the high and the low. It is the volume-weighted average of the reported trades, outliers left out, rounded to the nearest half cent (2013 guide, PDF pp. 14–15).
 
 [ICE Waha Index](https://www.ice.com/api/productguide/spec/6590216/pdf), [Algonquin Swing](https://www.ice.com/api/productguide/spec/6590217/pdf) **[P]**:
 
@@ -3438,7 +3467,7 @@ $$
 
 #### G5. Reservation, commodity and in-kind fuel
 
-[TGP FT-A sheets 14–16, effective 2026-01-01; sheet 32, effective 2026-04-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**. Zone 1→6 maximum monthly reservation \$16.0837/Dth of [[Maximum Daily Quantity|MDQ]], commodity \$0.2075 per delivered Dth, fuel 3.95% of receipts, EPCR 0.0422. A 50,000 Dth/day MDQ contract → reservation **\$804,185/month**, owed even with no flow.
+[TGP FT-A sheets 14–16, effective 2026-11-01 (RP26-1329-000); sheet 32, effective 2026-04-01 (RP26-589-000)](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**, read again on 2026-12-28. Zone 1→6 maximum monthly reservation \$16.0812/Dth of [[Maximum Daily Quantity|MDQ]], commodity \$0.2073 per delivered Dth, fuel 3.95% of receipts, EPCR 0.0422. A 50,000 Dth/day MDQ contract → reservation **\$804,060/month**, owed even with no flow.
 
 $$
 Receipts=Delivered/(1-f),\quad Fuel=Delivered\,f/(1-f)
@@ -3448,7 +3477,7 @@ $$
 V=P_r f/(1-f)+c+e+a,\quad AllIn=P_r+V+ReservationBill/Delivered
 $$
 
-$P_r$ is the receipt gas price in \$/Dth, $f$ the fuel rate, $c$ commodity, $e$ electric power cost, $a$ ACA. $V$ is the variable transport cost; with reservation sunk, the flow test is $P_d-P_r>V$. 30 days at 80% [[Load Factor|load factor]] → D = 1,200,000; receipts **1,249,349.30**, fuel **49,349.30 Dth**. P 2.68 and an **assumed** ACA of 0.0015: V **0.3614134**, flow break-even **3.0414134**, all-in **\$3.7115676/Dth**. With gas at 10, fuel alone is 0.411244; at 30.72, **1.263342**. Adding reservation back into the variable flow decision, once the reservation is already bought, gives a false dispatch signal.
+$P_r$ is the receipt gas price in \$/Dth, $f$ the fuel rate, $c$ commodity, $e$ electric power cost, $a$ ACA. $V$ is the variable transport cost; with reservation sunk, the flow test is $P_d-P_r>V$. 30 days at 80% [[Load Factor|load factor]] → D = 1,200,000; receipts **1,249,349.30**, fuel **49,349.30 Dth**. P 2.68 and an **assumed** ACA of 0.0015: V **0.3612134**, flow break-even **3.0412134**, all-in **\$3.7112634/Dth**. With gas at 10, fuel alone is 0.411244; at 30.72, **1.263342**. Adding reservation back into the variable flow decision, once the reservation is already bought, gives a false dispatch signal.
 
 Fuel tracker, [TGP Article XXXVII §5](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**:
 
@@ -3474,7 +3503,7 @@ $r$ is \$/Dth-day, $Q$ Dth/day, $T,n$ days. Three representative bids at the aud
 | B | 0.55 | 50,000 | 75 | 2,062,500 | 2,048,075 |
 | C | 0.42 | 30,000 | 151 | 1,902,600 | 1,876,110 |
 
-Highest rate picks B; net revenue and PV pick A. B's 0.55 is above the filed daily maximum but may fall within the short-term release scope; the tariff and the offer terms set the rate method. Reservation prorated over 75 days is $16.0837×50{,}000×75×12/365=$ **1,982,921.92**, and the proceeds exceed it by **79,578.08**. Whether a credit above the bill is refunded as cash was not read. Turkey's idle-capacity allocation (Atıl Kapasite) has a similar aim, but a direct shipper-to-shipper resale market was not verified.
+Highest rate picks B; net revenue and PV pick A. B's 0.55 is above the filed daily maximum but may fall within the short-term release scope; the tariff and the offer terms set the rate method. Reservation prorated over 75 days is $16.0812×50{,}000×75×12/365=$ **1,982,613.70**, and the proceeds exceed it by **79,886.30**. TGP credits the releasing shipper with the demand charges it invoices to the replacement shipper, and the tariff states no cap at the releasing shipper's own bill (GT&C Article VI §1.11(i), sheet 339, effective 2016-04-01). Turkey's idle-capacity allocation (Atıl Kapasite) has a similar aim, but a direct shipper-to-shipper resale market was not verified.
 
 #### G7. TGP monthly cash-out: each tier at its own multiplier
 
@@ -3488,7 +3517,7 @@ $$
 
 A short shipper pays HP × (1; 1.15; 1.30; 1.40; 1.50); a long shipper receives LP × (1; 0.85; 0.70; 0.60; 0.50). For J ≤ 2,000 Dth the small-imbalance case uses AP; the lesser-of rule for monthly/operational data and the imbalance-trading options apply separately. **Multiplying all of J by the rate of the last tier reached is wrong.** See [[Imbalance Cash-Out]].
 
-Sch 1.5m, J 180,000 = 12%: 75,000 in the first tier, 75,000 in the second, 30,000 in the third. At HP 2.976 the payable is **595,944**; at LP 2.63026 the receivable is **\$420,184.035**. Note 16's \$420,188.14 cannot be reproduced with the LP given here, so this guide uses the result computed from its own stated inputs. 1,900 × AP 2.77828 = **5,278.732**. The transport component added to the short quantity, $J(c+e+APf/(1-f))$ with c 0.2075, e 0.0422, f 0.0395 → **\$65,511.92**. Invoices are private; monthly cash-out indices are in pipeline postings, and the underlying NGI series is paid. Turkey does not net daily imbalance within the month and carry it the same way.
+Sch 1.5m, J 180,000 = 12%: 75,000 in the first tier, 75,000 in the second, 30,000 in the third. At HP 2.976 the payable is **595,944**; at LP 2.63026 the receivable is **\$420,184.035**. Note 16's \$420,188.14 cannot be reproduced with the LP given here, so this guide uses the result computed from its own stated inputs. 1,900 × AP 2.77828 = **5,278.732**. The transport component added to the short quantity, $J(c+e+APf/(1-f))$ with c 0.2073 (sheet 15, effective 2026-11-01), e 0.0422, f 0.0395 → **\$65,475.92**. Invoices are private; monthly cash-out indices are in pipeline postings, and the underlying NGI series is paid. Turkey does not net daily imbalance within the month and carry it the same way.
 
 #### G8. Daily imbalance and OFOs are not the same charge
 
@@ -3515,7 +3544,7 @@ $$
 Q_{cash}=[|I|-\theta Sch]^+,\quad \theta=0.05/0.03/0\text{ by age of the carried imbalance}
 $$
 
-For an imbalance above 2%, the pipeline's receivable uses $\max(p_1,p_2)$ and the shipper's receivable $\min(p_1,p_2)$; otherwise, where eligible, the average is used. Schedule 1 million, owed 80,000, threshold 5% → 30,000 cashed out and 50,000 carried; p₁ = 2.50, p₂ = 2.90 → **\$87,000**. The rules for small amounts and January cash-out fall outside this example. No single US gas coefficient table can represent these three pipelines.
+For an imbalance above 2%, the pipeline's receivable uses $\max(p_1,p_2)$ and the shipper's receivable $\min(p_1,p_2)$; otherwise, where eligible, the average is used. Schedule 1 million, owed 80,000, threshold 5% → 30,000 cashed out and 50,000 carried; p₁ = 2.50, p₂ = 2.90. The part above the threshold is also priced in tiers (§10.3(d), effective 2017-04-01, read 2026-12-28): 100/110/120/130/140% when owed to the pipeline and 100/90/80/70/60% when owed to the shipper, with bounds at 5, 10, 15 and 20%. 80,000 Dth is 8%, so the 30,000 Dth falls in the second tier: 30,000 × 2.90 × 1.10 = **\$95,700**. If the pipeline owes the shipper the same quantity, 30,000 × 2.50 × 0.90 = **\$67,500**. The rules for small amounts and January cash-out fall outside this example. No single US gas coefficient table can represent these three pipelines.
 
 #### G10. Storage intrinsic value: the ratchet binds as much as the forward spread
 
@@ -3591,7 +3620,7 @@ One real observation for H8's spark and IHR: in the 2026-11-01 fetch, EIA [[Algo
 
 [ISO-NE 2025 AMR Table 4-2](https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf) **[P]**: 2025 DA on-peak LMP 80.69 (including FERP), gas 6.27, fuel + carbon from the spread fit 7.58. Carbon-adjusted IHR 80.69 / 7.58 = **10.64512**; spark at HR 7.8 **\$21.566/MWh**. [[Emission Allowance|Emissions allowance]] \$22.38/short ton × EIA 116.65 lb/MMBtu / 2,000 = **\$1.3053135/MMBtu**; the fit's 1.31 comes from rounded inputs. The rise from 2024's LMP of 46.62 is **34.07**, not note 16's 34.05. Against a gas rise of 3.21 the ratio is **\$10.6137/MWh per \$/MMBtu**; because of the FERP change and the use of averages it cannot be presented as a causal coefficient.
 
-[PJM M15 Rev.48, effective 2026-07-15, §1.7.4, §2.3.2, §2.9](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) **[P]**:
+[PJM M15 Rev. 50, effective 2026-12-01, §1.7.4, §2.2.3, §2.3.2, §2.9](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) **[P]**, read 2026-12-28:
 
 $$
 HR_{inc}=(HeatInput_i-HeatInput_{i-1})/(MW_i-MW_{i-1}),\quad
@@ -3660,15 +3689,15 @@ The report was written in two stages, systems and then calculations. The calcula
 |---|---|---|
 | 00 and 10: clearing, LMP, Turkish baseline | F1–F21, T1–T3 | Older sections kept; corrections in audit note 17 govern |
 | 11: settlement and uplift | S1–S27, T4–T7 | Public prices alone do not reproduce a private unit's settlement |
-| 12: reserves, regulation, DR | R1–R12, T8–T9 | ERCOT protocols and CAISO/ISO-NE regulation details remain open |
+| 12: reserves, regulation, DR | R1–R12, T8–T9 | ERCOT's ASDC and reserve settlement text was read on 2026-12-28; the day-ahead AS payment still rests on the monitor's report. ERCOT, CAISO and ISO-NE regulation details remain open |
 | 13: capacity and reliability | K1–K10, T10 | FRR posting and PJM penalty-rate source conflicts are kept visible; California and SPP gaps flagged |
 | 14: rights, virtuals, hedges, PPA | H1–H12, T11 | Funding, schedule cap, degenerate awards and the off-peak interpretation limit are kept separate |
 | 15: tariffs and incentives | U1–U12, T12 | Depends on tariff vintage and class; does not cover every state or every tax-eligibility case |
-| 16: gas and fuel | G1–G13, T13–T15 | Pipeline-specific; private index methodology and the current Henry Hub fixing not fully verified |
+| 16: gas and fuel | G1–G13, T13–T15 | Pipeline-specific; the Henry Hub final settlement and the S&P index method come from texts dated 2007–2016, and the current CME and S&P texts could not be read |
 
 For the new calculations, **205 checks** on the arithmetic of the stated inputs passed. They include dual and finite-difference checks in five reserve regimes, MISO's published scarcity example, two ASDC solutions, storage with ratchets and a small net-billing battery LP. **617 LaTeX expressions** in the five new sections rendered in KaTeX. In a separate round, the arithmetic and LP/DP scripts of the earlier independent audit were re-run. The known Area 2 rounding difference in note 13, which this guide's examples do not use, is recorded separately. The rolling-intrinsic Monte Carlo result, which was not re-run, is labelled in G11 as a historical research result. None of these checks proves that a formula is the market's current legal rule, or that it fully reproduces a private bill.
 
-The replayable check script and the scope record are in the [recovery record](../../docs/handoff/eptr-recovery.md). Where a primary text could not be opened, the gap was not filled with a formula: ERCOT and CAISO charge types that could not be read, SPP's deficiency dollar formula, GGF's full QP weights, every rider across utilities, and private index rules all still need completing. These are the open verification limits of the finished report.
+The replayable check script and the scope record are in the [recovery record](../../docs/handoff/eptr-recovery.md). Where a primary text could not be opened, the gap was not filled with a formula: ERCOT's charge types for RUC, set point deviation, RENA and CRRs (its energy and reserve settlement was read on 2026-12-28), CAISO's charge types, SPP's deficiency dollar formula, GGF's full QP weights, every rider across utilities, and private index rules all still need completing. These are the open verification limits of the finished report.
 
 ## Access Tests Covered 523 URLs, None From Inside the US
 
@@ -3715,7 +3744,7 @@ The safest structure is a client that users run with their own keys, where Tides
 
 ## US Schemas Keep Breaking
 
-[[Electric Reliability Council of Texas|ERCOT]] broke on 2025-12-05 with [[Real-Time Co-Optimization|RTC+B]], [[Midcontinent Independent System Operator|MISO]] on 2025-12-12 with the JSON switch, [[ISO New England|ISO-NE]] on 2026-03-31 with [prompt capacity](https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf), and [[Southwest Power Pool|SPP]] on 2026-04-01 with `SWPW` **[P, L]**. ERCOT's `Capped*` columns of 2026-08-27, MISO's certificate change of 2026-10-22 and the new [[Open Access Same-Time Information System|OASIS]] groups that came with [[Extended Day-Ahead Market|EDAM]] at [[California Independent System Operator|CAISO]] are dated from the client changelog **[S]**. This calls for a US counterpart of eptr2's `pre_2026`, `26_01` and `26_02` periods: a dated market-design calendar for every operator. A multi-year pipeline cannot work correctly without knowing these dates. The next changes fall within about a month of each other on the [[PJM Interconnection|PJM]] and EPTR sides:
+[[Electric Reliability Council of Texas|ERCOT]] broke on 2025-12-05 with [[Real-Time Co-Optimization|RTC+B]], [[Midcontinent Independent System Operator|MISO]] on 2025-12-12 with the JSON switch, [[ISO New England|ISO-NE]] on 2026-03-31 with [prompt capacity](https://www.iso-ne.com/static-assets/documents/100033/er26-925-000.pdf), and [[Southwest Power Pool|SPP]] on 2026-04-01 with `SWPW` **[P, L]**. ERCOT's `Capped*` columns of 2026-08-28, MISO's certificate change of 2026-10-22 and the new [[Open Access Same-Time Information System|OASIS]] groups that came with [[Extended Day-Ahead Market|EDAM]] at [[California Independent System Operator|CAISO]] are dated from the client changelog **[S]**. This calls for a US counterpart of eptr2's `pre_2026`, `26_01` and `26_02` periods: a dated market-design calendar for every operator. A multi-year pipeline cannot work correctly without knowing these dates. The next changes fall within about a month of each other on the [[PJM Interconnection|PJM]] and EPTR sides:
 
 | Date | System | Change | Evidence |
 |---|---|---|---|

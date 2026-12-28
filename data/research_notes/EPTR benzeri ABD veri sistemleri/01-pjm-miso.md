@@ -64,7 +64,7 @@ PJM runs one public data store, Data Miner, on a documented REST API that needs 
 - **URL:** [UI](https://dataminer2.pjm.com/list), API root `https://api.pjm.com/api/v1/`. The name lost its "2" in 2020 **[P]**, and the guide now cites `https://dataminer.pjm.com`, which timed out for me **[L]** — [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf)
 - **Covers:** 112 distinct feeds documented in the guide: LMPs, ancillary prices and results, load, forecasts, generation by fuel, aggregate outages, constraints, uplift, masked offers, FTR bids, billing determinants, emissions **[P]** — same source. "PJM has consolidated its publicly available data into the Data Miner tool" **[P]** — [Data Availability](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-availability)
 - **Geography:** PJM region, with zones AECO, AEP, APS, ATSI, BGE, COMED, CPL, DAY, DEOK, DOM, DPL, DUKE, DUQ, EKPC, EXTERNAL, JCPL, METED, PECO, PENELEC, PEPCO, PPL, PSEG, RECO **[P]** — [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf)
-- **Price granularity:** `da_hrl_lmps` hourly, `rt_fivemin_hrl_lmps` 5-minute, `rt_hrl_lmps` hourly, each by `pnode_id` with energy, congestion and loss columns **[P]** — same source. 14,099 rows in the Bus Model as of September 2026 **[L]** — [Bus Model](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx). 12 hubs **[L]** — [Hub Definitions](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-hub-definitions.xlsx)
+- **Price granularity:** `da_hrl_lmps` hourly, `rt_fivemin_hrl_lmps` 5-minute, `rt_hrl_lmps` hourly, each by `pnode_id` with energy, congestion and loss columns **[P]** — same source. 14,098 buses in the Bus Model as of September 2026 **[L]** (corrected 2026-12-28 from 14,099, which counted the header row) — [Bus Model](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx). 12 hubs **[L]** — [Hub Definitions](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-hub-definitions.xlsx)
 - **History:** "Historical data older than what is currently posted is not available" **[P]** — [Data Availability](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-availability). Earliest date per feed sits in feed metadata that I could not read without a key.
 - **Delay:** day-ahead LMPs by 13:30 EPT D-1 **[P]** — [M11](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). Unverified LMP feeds update every 5 minutes and dispatch rates every 15 seconds **[P]** — [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf)
 - **Access:** the browser UI is public. The API needs a free key and a PJM tools account. A non-member must email `accountmanager@pjm.com` confirming internal use only **[P]** — same source
@@ -74,7 +74,7 @@ PJM runs one public data store, Data Miner, on a documented REST API that needs 
 - **Licence:** see the access question below. Non-members may not republish **[P]** — [Terms of Use](https://www.pjm.com/-/media/DotCom/etools/edatafeed/data-license-agreement-edata-feed-data-miner-2.pdf)
 - **Python:** `gridstatus` 0.37.0 (2026-10-23), which now requires `PJM_API_KEY` **[S]** — [pjm.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py), [PyPI](https://pypi.org/pypi/gridstatus/json). The guide itself carries Python samples **[P]**.
 - **Traps:**
-  - Archived data needs different queries. `rt_hrl_lmps` and `da_hrl_lmps` archive at 731 days and `rt_fivemin_hrl_lmps` at 186 days. Archived queries must stay inside one UTC calendar year, cannot sort, and filter only on dates, type, `row_is_current` and `version_nbr`, so you cannot pull one pnode's old history directly **[P]** — [Historic Data Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf)
+  - Archived data needs different queries. `rt_hrl_lmps` and `da_hrl_lmps` archive at 731 days and `rt_fivemin_hrl_lmps` at 186 days. Archived queries must stay inside one UTC calendar year, cannot sort, and filter only on dates, type, `row_is_current` and `version_nbr`, so you cannot pull one pnode's old history directly **[P]** — [Historic Data Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf). `rt_fivemin_hrl_lmps` takes no type filter at all, in the archive or outside it **[P]** — same source, section IV (added 2026-12-28)
   - A query spanning the archive boundary errors out **[P]** — same source.
   - LMP rows are versioned. Set `row_is_current=true` or you may double count **[P]** — [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf)
   - `_ept` fields follow daylight saving and `_beginning_` marks interval start, so use `datetime_beginning_utc` as the key **[P]** — same source.
@@ -219,7 +219,7 @@ PJM runs one public data store, Data Miner, on a documented REST API that needs 
 - **URL:** [page](https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/), files at `https://docs.misoenergy.org/marketreports/<name>` **[L]**.
 - **Covers:** 235 report names across Real-Time, Historical MCP, Summary, Day-Ahead, Historical LMP, Offers, Market to Market, EIA, Market Settlements, Bids, Resource Adequacy, FTR **[L]** — catalog query above.
 - **Geography:** MISO footprint; regions North, Central, South; hubs ARKANSAS, ILLINOIS, INDIANA, LOUISIANA, MICHIGAN, MINN, MS, TEXAS; 8 reserve zones **[L]**.
-- **Price granularity:** hourly LMP, MCC and MLC at 2,628 CPNodes: 1,718 Gennode, 440 Loadzone, 424 Hub (including ARR zones), 46 Interface **[L]**. 5-minute in weekly ZIPs. `DA_Load_EPNodes_YYYYMMDD.zip` and `RT_Load_EPNodes_YYYYMMDD.zip` carry about 14,790 load EPNodes **[L]**.
+- **Price granularity:** hourly LMP, MCC and MLC at 2,628 CPNodes on 2026-11-01: 1,718 Gennode, 440 Loadzone, 424 Hub (including ARR zones), 46 Interface **[L]**. Since the December 1 model there are 2,660: 1,745 Gennode, 443 Loadzone, 426 Hub, 46 Interface **[L]** ([file of 2026-12-28](https://docs.misoenergy.org/marketreports/20261228_da_expost_lmp.csv), counted that day). 5-minute in weekly ZIPs. `DA_Load_EPNodes_YYYYMMDD.zip` and `RT_Load_EPNodes_YYYYMMDD.zip` carry about 14,790 load EPNodes **[L]**.
 - **History:** active daily files start 2023-01-01. Older data sits in monthly ZIPs: `YYYYMM_da_lmp_csv.zip` 2005-04 to 2015-02, `YYYYMM_da_expost_lmp_csv.zip` 2015-02 to 2022-12, `YYYYMM_rt_lmp_final_csv.zip` 2005-04 to 2022-12 **[L]**. Daily files for 2020 return 404 **[L]**. Quarterly packs such as `2026_Jul-Sep_DA_LMP.zip` run 28 to 30 MB **[L]**.
 - **Delay:** see the file table below.
 - **Access:** open, no account **[L]**.
@@ -263,7 +263,7 @@ Market Reports traps:
 - **URL:** [notice page](https://www.misoenergy.org/markets-and-operations/rtdataapis/), [index](https://public-api.misoenergy.org/).
 - **Covers:** source data behind the live charts **[P]** — notice page. 38 links in two groups, Operations Displays and Markets Displays **[L]**: ACE, capacity advisory (`Csat*`), fuel mix, total load, wind and solar actual and forecast, NAI, NSI, regional directional transfer, outages ±5 days; `MarketPricing/GetAncillaryServicesMcp`, `GetExAnteLmp`, `GetLmpConsolidatedTable`, `GetRealTimeFiveMinExPost/{Current,Rolling,Previous}`, `BindingConstraints/{RealTime,SubRegional,Reserve}`, `CoordinatedTransactionScheduling`, `RealTimeRSGCommitments`.
 - **Geography:** MISO.
-- **Price granularity:** 5-minute prices at 2,628 CPNodes; 318 nodes in the consolidated table; 30-second ACE **[L]**.
+- **Price granularity:** 5-minute prices at 2,628 CPNodes on 2026-11-01 and 2,660 on 2026-12-27, after the December 1 model; 318 nodes in the consolidated table; 30-second ACE **[L]**.
 - **History:** for prices, today plus yesterday at most **[L]**.
 - **Delay:** ex-ante interval visible about 1 minute after its label, ex-post about 5 minutes later **[L]**.
 - **Access:** open, no key **[L]**.
@@ -437,7 +437,7 @@ The last row comes from the [release notes](https://www.pjm.com/markets-and-oper
 | Lowest level | Bus pnode, integer `pnode_id` | EPNode, one-to-one with a load, generator or transmission node. Name "L CIN 08OBRIEN LD", "U WEC PORTWAS0 PWASH_PW1", "N CWLP EASTDALE 51" |
 | Settlement level | Same pnode, aggregates | CPNode of one or more EPNodes, with name such as `AMIL.BWSS_SF`, at most 14 characters, BA code plus "." plus asset |
 | Types | `pnode_type`: AGGREGATE, BUS, LOCALE. Subtype: AGGREGATE, EHV, EXT, GEN, HUB, INTERFACE, LOAD, RESIDUAL_METERED_EDC, TIE, ZONE | Gennode, Loadzone, Hub, Interface; `.AZ` is reserved for ARR zones |
-| Model update | Quarterly. 2026: Mar 11, Jun 10, Sep 16. 2025: Mar 12, Jun 11, Sep 17, Dec 17 | Quarterly, production Mar 1, Jun 1, Sep 1, Dec 1. New CPNode must start on the first of a month, as FTRs need |
+| Model update | Quarterly. 2026: Mar 11, Jun 10, Sep 16, Dec 16 (the last one added 2026-12-28 from the [LMP Model page](https://www.pjm.com/markets-and-operations/energy/lmp-model-info.aspx), "Bus Model Updates"). 2025: Mar 12, Jun 11, Sep 17, Dec 17 | Quarterly, production Mar 1, Jun 1, Sep 1, Dec 1. New CPNode must start on the first of a month, as FTRs need |
 | Change record | Update workbooks listing buses added and removed, `pnode.effective_date`, `termination_date` (9999-12-31 if active) | `aggregated-pnode?date=` (Data Exchange), `Dead_Node_Report`, `CP Node to Reserve Zone Cross Reference` |
 | Unit link | No public unit ID. Pnode subtype GEN plus station and equipment text | CPNode names are public, while offer data is masked |
 | FTR effect | Deleted pnodes are remapped to electrically equivalent ones, with a posted list | Asset owner to CPNode changes can invalidate financial schedules |
@@ -450,6 +450,7 @@ Sources **[P]**: [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-mine
 - PJM reviews all 5-minute LMPs and ancillary prices "prior to finalizing the LMPs and MCPs for posting and use in settlements".
 - Grounds for recalculation: data input failures, program failures, logging errors, and data input errors.
 - Transmission constraint logs entered or removed with a delay under four LPC intervals: no recalculation. Four or more: recalculate.
+- Deadlines. Notice of a possible error: 12:00 on the second business day after the operating day in real time, 17:00 on the second business day after first publication in day-ahead. Cause and scope: 17:00 on the fifth business day, counted the same way. Corrected results: 17:00 on the 10th calendar day after the operating day. If PJM misses one, the first results are final **[P]** — [OA Schedule 1 §1.10.8(e)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), PDF pp. 303-304, effective 2026-12-01 (added 2026-12-28).
 - Bad EMS distribution or loss factors are replaced from a neighbouring interval, or from electrically equivalent pnodes.
 - If dispatch goes "OFF SCED", LMPs use the last valid approved case, and beyond two hours may be modified further.
 - A failed automated check marks a "Price-Bounding Violation" interval. The prices still publish, and the mark does not by itself mean they are wrong.
@@ -484,7 +485,7 @@ Against Turkey: this is the closest thing to GDDK, but on a fixed calendar and p
 - **MISO's corrected days are a data-quality trap.** The daily `rt_lmp_final` file may stay as first posted while a pack holds the right values. I could not confirm whether the old file is overwritten.
 
 ### Gaps
-- PJM's time of day for moving to verified LMPs, and any tariff deadline. Manual 11 gives the procedure but no clock. The feed page was unreadable.
+- PJM's time of day for moving to verified LMPs. Manual 11 gives the procedure but no clock. The feed page was unreadable. The correction deadlines are in OA Schedule 1 §1.10.8(e), read 2026-12-28 and listed under "Preliminary, final, corrections and versions".
 - How many `version_nbr` values a typical PJM day has.
 - The size of MISO's prelim-to-final revisions: prelim files disappear and I hold no matched pair.
 - The cause and scope of the 2026-07-15 MISO correction. Its notice sat behind a rate-limited page.

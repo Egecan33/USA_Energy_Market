@@ -12,7 +12,7 @@ Evidence tags: **[P]** confirmed by a primary source I read (tariff, manual, FER
 |---|---|---|
 | PJM, MISO, SPP (`www.spp.org`), ISO-NE | Reachable | Primary text read. ISO-NE Section I (definitions) and Appendix A (mitigation) could not be located; five guessed URLs returned 404 |
 | NYISO | `nyiso.com`, `www.nyiso.com`, `mis.nyiso.com`: DNS failure. `nyisoviewer.etariff.biz` works | Tariff read, manuals and live data not |
-| ERCOT | `www.ercot.com`, `data.ercot.com`, `api.ercot.com`: HTTP 403, body "Request unsuccessful. Incapsula incident ID: 338000190056903590-69282473956214003". `developer.ercot.com` works | **Nodal Protocols not read.** ERCOT's API spec on GitHub, its developer pages and the market monitor's report read |
+| ERCOT | `www.ercot.com`, `data.ercot.com`, `api.ercot.com`: HTTP 403, body "Request unsuccessful. Incapsula incident ID: 338000190056903590-69282473956214003". `developer.ercot.com` works | **Nodal Protocols not read on that day.** ERCOT's API spec on GitHub, its developer pages and the market monitor's report read. Update 2026-12-28: parts of Sections 4 and 6 (edition of 2026-12-01) have since been read over a connection ERCOT accepts; the lines that rest on them cite the section and page |
 | CAISO | `caiso.com`, `oasis.caiso.com`, `bpmcm.caiso.com`: DNS failure | **Tariff and BPM not read.** Only an open-source client's code |
 | FERC, SPP portal | `www.ferc.gov` 403; `etariff.ferc.gov` and `portal.spp.org` timed out | FERC rules read through govinfo.gov instead |
 
@@ -242,7 +242,7 @@ $ATM$ is the Achievable Target MW, $SE$ the state estimator output in MW, $RR$ t
 | SPP | RTBM SCED every 5 minutes | Intra-Day RUC | "dispatch solution and pricing solution are executed independent of each other" **[P]** [SPP Marketplace Protocols 120a, 2026-10-16, §3.1.1](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
 | NYISO | RTC, RTD | Each RTD has 5 time points over 50 to 60 minutes; only the first binds | Passes 1 and 2; pass 3 "reserved for future use" **[P]** [NYISO MST, published 2026-10-29, §17.1.2.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | Unit Dispatch System, then an LMP program | | Prices use State Estimator actuals for the interval **[P]** [ISO-NE Market Rule 1, eff. 2026-11-01, III.2.5, III.2.7A(e)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
-| ERCOT | SCED, co-optimizing energy and reserves since 2025-12-05 | Not confirmed | **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 160](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| ERCOT | SCED, co-optimizing energy and reserves since 2025-12-05 | Not read | A separate pricing run only yields the RDPA. **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 160](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf); **[P]** [Nodal Protocols, Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.5.7.3.1(2)(o) and (p), section from p. 6-78 |
 
 5. **Worked example.** E01 above gives the SCED prices \$20, \$35 and \$20. Those are `eqlin.marginals` from the LP with commitment fixed. E02 below adds the network.
 
@@ -259,7 +259,7 @@ $ATM$ is the Achievable Target MW, $SE$ the state estimator output in MW, $RR$ t
 | SPP | 09:30 CPT | By 13:00 CPT | Day-Ahead RUC starts by 13:45 CPT. Intra-Day RUC at least every 4 hours, short-term RUC every 15 minutes as conditions require | RTBM every 5 minutes | **[P]** [SPP Marketplace Protocols 120a, 2026-10-16, §4.3.1, §4.3.2, §4.4.1](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
 | NYISO | 05:00 | 11:00 | RTC evaluates in 15-minute steps | RTD every 5 minutes | **[P]** [NYISO MST, published 2026-10-29, §4.2, §4.4.2, §17.1.2](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | 10:30 | By 13:30 | Re-Offer Period, then reserve adequacy runs | 5-minute Unit Dispatch System | **[P]** [ISO-NE Market Rule 1, eff. 2026-11-01, III.1.10.1A, III.1.10.8, III.1.10.9, III.2.5](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
-| ERCOT | Not read | Not read | DRUC and HRUC exist | SCED | **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 8-9, 74](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| ERCOT | 10:00 Central | No later than 13:30 Central | DRUC and HRUC exist | SCED | **[P]** times, [Nodal Protocols, Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.5.1(1), p. 4-85, §4.5.2(1), (2), p. 4-90; **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 8-9, 74](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 | CAISO | Not read | Not read | Not read | Market names only: DAM, HASP, RTPD, RTM | **[S]** [gridstatus caiso.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py) |
 
 `[baseline]` timing to compare: GÖP orders by 12:30, final PTF at 14:00, KGÜP and DGP offers by 15:30, GİP to 1 hour before delivery **[P]** — [baseline](00-baseline-eptr2.md).
@@ -271,7 +271,7 @@ $ATM$ is the Achievable Target MW, $SE$ the state estimator output in MW, $RR$ t
 
 ### Gaps
 
-- **ERCOT and CAISO gate times.** From memory only **[U]**: ERCOT DAM closes 10:00 with results by 13:30, DRUC near 14:30, HRUC hourly; CAISO runs MPM, IFM and RUC day-ahead, then HASP hourly, a 15-minute market and a 5-minute dispatch. Verify before use. Note 03 records CAISO day-ahead results at about 13:00 PT **[S, note 03]**, and note 02 also found no reachable source for ERCOT DAM timing.
+- **ERCOT and CAISO run times.** The day-ahead times were read on 2026-12-28: ERCOT 10:00 and 13:30 Central (table above), CAISO 10:00 and 13:00 Pacific ([Appendix A](https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf), "Market Close", PDF p. 128) **[P]**. From memory only **[U]**: ERCOT's DRUC near 14:30 and HRUC hourly; CAISO's order of MPM, IFM and RUC day-ahead, then HASP hourly, a 15-minute market and a 5-minute dispatch. Verify those before use.
 - **ISO-NE's reserve adequacy timing** was not traced beyond the Re-Offer Period.
 - **NYISO's RTC cycle time:** the tariff text I read implies 15-minute steps, but I did not find its exact run frequency.
 
@@ -329,7 +329,7 @@ $$
 | PJM | `total_lmp = system_energy_price + congestion_price + marginal_loss_price` | Load-weighted reference bus. "not a fixed location but varies with the distribution of load" | Component adds to LMP | **[S]** [Monitoring Analytics, 2025 PJM SOM, Section 11](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf); field names [gridstatus pjm.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py) |
 | MISO | LMP = MEC + MCC + MLC | "fixed market Load distributed Reference Bus". Day-ahead weights are fixed demand bids, real-time weights the short-term forecast | Component adds; $MCC_i=-\sum Sens_{ik}\mu_k$ | **[P]** [MISO BPM-002 r26, eff. 2025-09-30, §5.1.1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip); **[L]** below |
 | SPP | LMP = MEC + MLC + MCC, MEC by Balancing Authority Area | "the applicable network Distributed Load Bus" | Component adds | **[P]** [SPP Marketplace Protocols 120a, 2026-10-16, §4.5.3.1](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
-| NYISO | Tariff: $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **A fixed bus:** "The NYPA Marcy 345 kV transmission substation is designated as the Reference Bus" | **Posted congestion has the opposite sign.** LBMP = energy + loss − posted congestion | Tariff **[P]** [NYISO MST, published 2026-10-29, §2.18, §17.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). Posted sign **[S]** [gridstatus nyiso.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/nyiso.py): "a negative congestion number means a higher LMP" |
+| NYISO | Tariff: $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$ | **A fixed bus:** "The NYPA Marcy 345 kV transmission substation is designated as the Reference Bus" | **Posted congestion has the opposite sign.** LBMP = energy + loss − posted congestion | Tariff **[P]** [NYISO MST, published 2026-10-29, §2.18, §17.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). Posted sign, updated 2026-12-28: **[P]** [NYISO LBMP deck, pp. 8 and 32](https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6), read from another network; **[L]** [EIA copy of the real-time zone prices](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q1.csv), 37,327 of 37,327 intervals |
 | ISO-NE | LMP = Energy + Congestion + Marginal Loss | Energy Component is one number across all 1,207 locations in each hour **[L]**. The definition sits in Section I, which I could not open | Component adds | **[L]** below |
 | ERCOT | LMP only. `LMPs by Resource Nodes` has `SCEDTimestamp`, `settlementPoint`, `LMP` and no component fields | Not read | Not published in that report | **[P]** [ERCOT public API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json) |
 | CAISO | LMP = MCE + MCC + MCL + MGHG | Not read | Not read | **[S]** [gridstatus caiso.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/caiso/caiso.py) |
@@ -720,14 +720,14 @@ Load-weighted RT LMP at that bus: 74.1833
 ### Gaps
 
 - PJM's loss sensitivity formula. M11 lists "Loss Penalty Factors" as an RT SCED input and says "a normalized distribution of system losses to a network location" [PJM Manual 11 Rev. 137, eff. 2026-07-28, §2.5.3.5, §2.7](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.ashx?la=en) **[P]**, but I found no equation.
-- The NYISO posted sign rests on an open-source client's comment, since `mis.nyiso.com` did not resolve. Confirm against a live row.
+- Answered: the NYISO posted sign first rested on an open-source client's comment. Tested 2026-12-28 on EIA's copies of NYISO's zone prices: only the reversed sign gives every zone the same energy price, in 9,312 of 9,312 congested day-ahead hours (January 2024 to June 2025) and 37,327 of 37,327 real-time intervals of 2025 ([EIA day-ahead file](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv)). NYISO's LBMP training deck states it too (pp. 8 and 32).
 - ERCOT's treatment of losses in LMP, and CAISO's reference and component rules, which need the blocked documents.
 
 ## How are hub, zone, aggregate and load-weighted prices computed, and how does ERCOT turn 5-minute SCED prices into 15-minute settlement point prices?
 
 ### Takeaway
 
-Hub and zone prices are weighted averages of nodal LMPs, and the only real differences are where the weights come from: fixed at MISO hubs, equal at ISO-NE's hub, load-based for zones. Published hourly real-time prices really are the mean of the 5-minute prices: at ISO-NE I confirmed this across 1,207 locations, with a mean gap of \$0.004. For ERCOT I could confirm the structure but not the formula. Real-time co-optimization went live on 2025-12-05, ASDCs replaced the ORDC adder, and the Reliability Deployment Price Adder stays, now split by product. The exact 15-minute equation lives in Nodal Protocols §6.6, which this network cannot open, so the ERCOT formula below is marked unconfirmed.
+Hub and zone prices are weighted averages of nodal LMPs, and the only real differences are where the weights come from: fixed at MISO hubs, equal at ISO-NE's hub, load-based for zones. Published hourly real-time prices really are the mean of the 5-minute prices: at ISO-NE I confirmed this across 1,207 locations, with a mean gap of \$0.004. For ERCOT the 15-minute equation at a resource node is in Nodal Protocols §6.6.1.1, read on 2026-12-28 and given in Calculation 9; the bus weights inside hubs and Load Zones were not read. Real-time co-optimization went live on 2025-12-05, ASDCs replaced the ORDC adder, and the Reliability Deployment Price Adder stays, now split by product.
 
 ### Cited Findings
 
@@ -777,7 +777,7 @@ NYISO writes it by component: $\gamma_{Z_j}=\lambda_R+\gamma_{L,Z_j}+\gamma_{C,Z
 
 3. **Source.** [MISO BPM-002 r26, eff. 2025-09-30, §5.1.3, eq. 5-13](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip): weight is "the ratio of the Load Zone Demand at that EPNode to the total Demand of the Load Zone", and "a common set of weighting factors is used for all 24 hours of the operating day and is based on the average of the 24 hourly State Estimator, seven days prior to the Operating Day" **[P]**. [NYISO MST, published 2026-10-29, §17.1.5](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf): "An eleven (11) zone model", "LBMP for a zone will be calculated as a Load weighted average of the Load bus LBMP components in the zone" **[P]**. As printed, the tariff defines the congestion term with $\gamma_{Li}$ instead of $\gamma_{Ci}$. I read that as a typo, since the text calls it the Congestion Component. [PJM Manual 28 Rev. 104, eff. 2026-03-01, §3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.ashx?la=en): "During the settlements process, load assigned to an LSE at a specified aggregate is further assigned to individual load buses based on the aggregate definition" **[P]**.
 
-4. **Across markets.** MISO's weights are fixed for the day, from load 7 days earlier **[P]**. PJM has Residual Metered Load aggregates with day-ahead factors defaulting to final real-time factors **[P]** — [PJM Manual 28 Rev. 104, eff. 2026-03-01, §3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.ashx?la=en). NYISO weights by load inside each zone **[P]**. ERCOT's load zone prices were not readable, but the IMM reports load-weighted averages by zone **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 29](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). Do not confuse a zone's published price with a retail bill's load-weighted average over time, which also weights by each interval's MW.
+4. **Across markets.** MISO's weights are fixed for the day, from load 7 days earlier **[P]**. PJM has Residual Metered Load aggregates with day-ahead factors defaulting to final real-time factors **[P]** — [PJM Manual 28 Rev. 104, eff. 2026-03-01, §3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.ashx?la=en). NYISO weights by load inside each zone **[P]**. ERCOT's Load Zone price is in [Nodal Protocols, Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.6.1.2, p. 6-142 **[P]**; the bus weights inside a zone were not read. The IMM reports load-weighted averages by zone **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 29](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). Do not confuse a zone's published price with a retail bill's load-weighted average over time, which also weights by each interval's MW.
 
 5. **Worked example, illustrative.**
 
@@ -804,7 +804,7 @@ print("Load weights", np.round(w_zone, 4), "zone LMP", round(zone, 4),
       "zone MLC", round(w_zone @ mlc, 4), "zone MCC", round(w_zone @ mcc, 4))
 print("Identity check: MEC + zone MLC + zone MCC =", round(mec + w_zone @ mlc + w_zone @ mcc, 4))
 
-# NYISO publishes congestion with the opposite sign (secondary source, see notes).
+# NYISO publishes congestion with the opposite sign (NYISO LBMP deck, pp. 8 and 32).
 gamma_c = w_zone @ mcc
 pub = -gamma_c
 print(f"NYISO-style: tariff gamma_C {gamma_c:.4f}, published column {pub:.4f}, "
@@ -844,11 +844,11 @@ $$
 
 $\tau_y$ is the length of interval $y$ in minutes. With 12 clean intervals this is the simple mean.
 
-3. **Source.** [MISO BPM-002 r26, eff. 2025-09-30, §9.1.5.1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip): "Hourly average LMPs are computed to be the time-weighted average of 5-minute interval Real-Time Ex-Post LMPs. Each interval is assigned a 5-minute weight. For instances where an interval is not available, the weight for the missing interval will be assigned to the last successful interval or the next successful Dispatch interval" **[P]**. [ISO-NE Market Rule 1, eff. 2026-11-01, III.2.5(b)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf): "The prices produced at five-minute intervals during an hour will be integrated to determine the nodal Real-Time Prices for that hour" **[P]**.
+3. **Source.** [MISO BPM-002 r26, eff. 2025-09-30, §9.1.5.1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip): "Hourly average LMPs are computed to be the time-weighted average of 5-minute interval Real-Time Ex-Post LMPs. Each interval is assigned a 5-minute weight. For instances where an interval is not available, the weight for the missing interval will be assigned to the last successful interval or the next successful Dispatch interval" **[P]**. Added 2026-12-28 from r27: the example in the same section splits the weight. If 12:25 is missing, 12:20 and 12:30 count 7.5 minutes each. One neighbour takes all of it only at the edge of an hour: if 13:00 is missing, 12:55 counts ten minutes **[P]** — [MISO BPM-002 r27, §9.1.5.1, PDF p. 321](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). [ISO-NE Market Rule 1, eff. 2026-11-01, III.2.5(b)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf): "The prices produced at five-minute intervals during an hour will be integrated to determine the nodal Real-Time Prices for that hour" **[P]**.
 
-4. **Across markets.** PJM settles each 5-minute interval, and a market suspension has its own hourly rules [PJM Operating Agreement Sch. 1, §2.5.2](https://www.pjm.com/directory/merged-tariffs/oa.pdf) **[P]**. MISO re-weights missing intervals, as quoted. ERCOT uses 15-minute settlement intervals **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
+4. **Across markets.** PJM settles each 5-minute interval, and a market suspension has its own hourly rules [PJM Operating Agreement Sch. 1, §2.5.2](https://www.pjm.com/directory/merged-tariffs/oa.pdf) **[P]**. MISO re-weights missing intervals, normally half to each neighbour. ERCOT uses 15-minute settlement intervals **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 27](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
 
-5. **Worked example, live.** ISO-NE hub HE18 on 2026-10-15, twelve published 5-minute LMPs: 74.84, 64.17, 62.56, 64.44, 90.14, 96.24, 96.24, 95.40, 101.92, 104.73, 99.57, 83.78. Their mean is \$86.1692 and the published hourly final is \$86.17 **[L]**. Across 1,207 locations the mean gap is \$0.004, and 99.9% are within one cent **[L]**, as printed by E13 above. The 5-minute file is the prelim series and the hourly file is the final one, so the few gaps above one cent could be corrections. I did not trace them.
+5. **Worked example, live.** ISO-NE hub HE18 on 2026-10-15, twelve published 5-minute LMPs: 74.84, 64.17, 62.56, 64.44, 90.14, 96.24, 96.24, 95.40, 101.92, 104.73, 99.57, 83.78. Their mean is \$86.1692 and the published hourly final is \$86.17 **[L]**. Across 1,207 locations the mean gap is \$0.004, and 99.9% are within one cent **[L]**, as printed by E13 above. The 5-minute file is the prelim series and the hourly file is the final one, so the few gaps above one cent could be corrections. Traced 2026-12-28: the one location above a cent is `.I.ROSETON 345 1`, off by \$0.74. The final 5-minute file lowers its congestion by 2.96 in three intervals, and 3 × 2.96 / 12 = 0.74 **[L]**. With the final file, averaging and rounding each component to a cent and then adding them gives all 1,207 published prices exactly **[L]**.
 
 6. **Published data.** ISO-NE `lmp_5min_YYYYMMDD_HH-HH.csv` with columns `Location ID, Local Time, Energy Component, Congestion Component, Loss Component, LMP`, and `lmp_rt_final_YYYYMMDD.csv` **[L]**. The schema varies by file: `lmp_rt_prelim_...` has `Date, Hour Ending, Location, LMP, Energy, Congestion, Loss`, while `lmp_rt_final_...` matches the day-ahead columns **[L]**. PJM `rt_fivemin_hrl_lmps`, `rt_hrl_lmps` **[S]** [gridstatus pjm.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/pjm.py). MISO `YYYYMMDD_rt_lmp_final.csv` **[S]** [gridstatus miso.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/miso.py).
 
@@ -864,16 +864,78 @@ $\tau_y$ is the length of interval $y$ in minutes. With 12 clean intervals this 
    - "In ERCOT's market design before RTC went live on December 5, 2025, ERCOT did this by adding an ORDC price adder to energy and reserve prices when reserves were low" **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 30](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
    - "These ASDCs effectively replace the ORDC price adder used to produce scarcity pricing in the previous market design" **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 165](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
    - RTC+B also models battery state of charge in SCED, and day-ahead AS awards "now function as financial positions" with virtual AS allowed from 2025-12-06 **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 161-162](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
-   - ASDCs are required to conform to an Aggregate ORDC defined to 10,000 MW, with a \$15/MWh floor on shortages under NPRR 1269 **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 71, 165](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
+   - ASDCs are required to conform to an Aggregate ORDC defined to 10,000 MW, with a \$15/MWh floor on shortages under NPRR 1269 **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 71, 165](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). The protocol runs the curve further, until its price falls to \$0.01/MWh, and applies the \$15 floor only to the part that covers the AS Plan **[P]** — [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.4.12(6), (9), pp. 4-80 to 4-84. Note 12 has the numbers.
    - "The Reliability Deployment Price Adder, which accounts for the price suppression effects of out-of-market actions by ERCOT operators, remains after RTC is implemented but includes a new feature. The RDPA process now produces separate price adders for energy and each AS product" **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 168](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
    - "The real-time market is run in two instances: one based on realized operating conditions and one counterfactual, as if no reliability actions had been taken. The AS RDPA is the difference in MCPCs for each AS product between these two runs" **[S]** — [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 168](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
-   - ERCOT's own message definition for 15-minute adders lists `RTRDPA`, `RTRDPRU`, `RTRDPRD`, `RTRDPRRS`, `RTRDPECRS` and `RTRDPNS`, with no ORDC field **[P]** — [ERCOT EWS message, RT 15-Minute Price Adders](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/). So after RTC+B the 15-minute price is the LMP average plus RDPA, and shortage value sits inside the LMP.
+   - ERCOT's own message definition for 15-minute adders lists `RTRDPA`, `RTRDPRU`, `RTRDPRD`, `RTRDPRRS`, `RTRDPECRS` and `RTRDPNS`, with no ORDC field **[P]** — [ERCOT EWS message, RT 15-Minute Price Adders](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/). So after RTC+B the 15-minute price is the LMP average plus RDPA, and shortage value sits inside the LMP. The protocol text says the same (item 5).
 
-3. **Source.** As above. I could not open [ERCOT Nodal Protocols, HTTP 403 from this network](https://www.ercot.com/mktrules/nprotocols/current), which is the document that holds the formula.
+3. **Source.** As above for the structure. The formula is in [ERCOT Nodal Protocols, Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), edition of 2026-12-01 **[P]**: §6.6.1.1, p. 6-139, for a resource node; §6.6.1.2, p. 6-142, for a Load Zone; §6.6.3.1 to §6.6.3.3, pp. 6-167 to 6-187, for the amounts settled at these prices. It was read on 2026-12-28 over a connection ERCOT accepts. On 2026-11-01 the site returned 403 here, and until 2026-12-28 this note gave the formula from memory.
 
 4. **Across markets.** Other ISOs settle at 5 minutes because Order 825 requires it for RTOs [FERC Order 825, 81 FR 42882](https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf) **[P]**. ERCOT is overseen by the PUCT under PURA **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 143](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf), and as far as I know the FERC rule does not cover it **[U]**.
 
-5. **Worked example.** Moved to Gaps below, because the formula is unconfirmed.
+5. **Formula and worked example.** At a resource node, since RTC+B **[P]**:
+
+$$
+RTSPP=\max\Big[-251,\ \sum_{y}RNWF_y\,(RTLMP_y+RTRDPA_y)\Big],\qquad RNWF_y=\frac{TLMP_y}{\sum_y TLMP_y}
+$$
+
+$TLMP_y$ is the length of SCED interval $y$ in seconds, $RTLMP_y$ its LMP and $RTRDPA_y$ its energy deployment adder. Prices are in \$/MWh. A Load Zone price has the same −\$251 floor (§6.6.1.2). These prices settle trades and day-ahead positions. Metered generation settles at a meter price that also weights by base point, and metered load at an energy-weighted zone price; [note 11](11-calc-settlement-uplift.md), Calculation 2.2, has both.
+
+Before RTC+B two adders stood outside the average, one for reserves and one for reliability deployment. That form is known here only from a search summary of [ERCOT's 2018 document on NPRR 911](https://www.ercot.com/files/docs/2018/11/28/911NPRR-01_Improved_Calculation_of_Real-Time_LMPs_at_Logical_Resource_Nodes_for_On-Line_Combined_Cycle_Generation_Resources_112818.doc) **[S]**:
+
+$$
+RTSPP_{\text{pre-RTC}}=\max\Big[-251,\ \sum_{y}RNWF_y\,RTLMP_y+RTORPA+RTORDPA\Big]
+$$
+
+The example shows one thing: moving a shortage value from an adder into the LMP leaves the 15-minute price unchanged if the value is the same. The hub and Load Zone lines only illustrate a simple mean and a load-weighted mean. They are not ERCOT's rule, because its bus weights were not read.
+
+```python
+# E06: ERCOT 15-minute price from SCED-interval LMPs. Inputs are illustrative.
+# Weights, floor and the post-RTC form: Nodal Protocols 6.6.1.1, p. 6-139, edition of 2026-12-01.
+# The pre-RTC form rests on a search summary of a 2018 ERCOT document.
+secs = [298, 302, 300]                     # length of each SCED interval in the 15 minutes, s
+lmp = [28.40, 31.10, 190.00]               # bus or settlement-point LMP for each SCED run
+ordc = [0.00, 0.00, 12.50]                 # pre-RTC real-time reserve adder, by interval
+rdpa = [0.00, 0.00, 3.00]                  # reliability deployment adder, by interval
+FLOOR = -251.0
+
+weights = [s / sum(secs) for s in secs]
+tw_lmp = sum(w * p for w, p in zip(weights, lmp))
+tw_ordc = sum(w * a for w, a in zip(weights, ordc))
+tw_rdpa = sum(w * a for w, a in zip(weights, rdpa))
+pre = max(FLOOR, tw_lmp + tw_ordc + tw_rdpa)
+print("weights", [round(w, 5) for w in weights])
+print("time-weighted LMP", round(tw_lmp, 4), "adders", round(tw_ordc, 4), round(tw_rdpa, 4))
+print("pre-RTC style price (LMP + ORDC + RDPA):", round(pre, 2))
+
+# After RTC+B the shortage value sits inside the SCED shadow price, so LMP3 already carries it.
+lmp_rtc = [28.40, 31.10, 202.50]
+post = max(FLOOR, sum(w * (p + a) for w, p, a in zip(weights, lmp_rtc, rdpa)))   # RDPA stays
+print("post-RTC style price (LMP with shortage inside, plus RDPA):", round(post, 2))
+
+# AS RDPA: pricing-run MCPC minus dispatch MCPC, when positive (6.5.7.3.1(2)(o) and (p)).
+dispatch, pricing = 12.0, 40.0
+print("AS RDPA =", max(0.0, pricing - dispatch), "$/MW")
+
+# Hub and load zone inside one SCED interval. Illustration only: ERCOT's bus weights were not read.
+hub_bus = [30.10, 29.80, 31.00, 30.50]
+print("Hub interval LMP, simple mean of hub buses:", round(sum(hub_bus) / 4, 4))
+zone_bus, zone_mw = [30.0, 34.0, 28.0], [500.0, 300.0, 200.0]
+z = sum(p * m for p, m in zip(zone_bus, zone_mw)) / sum(zone_mw)
+print("Load-zone interval LMP, load-weighted:", round(z, 4))
+```
+
+Output:
+
+```text
+weights [0.33111, 0.33556, 0.33333]
+time-weighted LMP 83.1727 adders 4.1667 1.0
+pre-RTC style price (LMP + ORDC + RDPA): 88.34
+post-RTC style price (LMP with shortage inside, plus RDPA): 88.34
+AS RDPA = 28.0 $/MW
+Hub interval LMP, simple mean of hub buses: 30.35
+Load-zone interval LMP, load-weighted: 30.8
+```
 
 6. **Published data.**
 
@@ -900,72 +962,7 @@ The first seven rows are **[P]** from [ERCOT public API spec](https://raw.github
 
 ### Gaps
 
-- **ERCOT's exact formula, from memory, not verified [U].** My recollection of Nodal Protocols §6.6.1, before RTC+B, for a Resource Node is:
-
-$$
-RTSPP=\max\Big[-\$251,\ \sum_{y}RNWF_y\,RTLMP_y+RTRSVPOR+RTRDP\Big],\qquad RNWF_y=\frac{TLMP_y}{\sum_y TLMP_y}
-$$
-
-where $TLMP_y$ is the length of SCED interval $y$ in seconds, $RTRSVPOR$ the time-weighted real-time reserve adder, and $RTRDP$ the time-weighted reliability deployment adder. After RTC+B the confirmed facts above imply the reserve term goes and the RDPA term stays:
-
-$$
-RTSPP=\max\Big[-\$251,\ \sum_{y}RNWF_y\,RTLMP_y+RTRDPA\Big]
-$$
-
-The adder's name is confirmed by [ERCOT EWS message, RT 15-Minute Price Adders](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/). The floor, the weights and the exact form are not. **Do not quote this equation. Check it against the current Section 6 of the Protocols.** Note 02 records the same items as unverified **[S, note 02]**. Hubs and load zones use bus-averaged and load-weighted variants that I also could not read.
-
-The example uses that shape so the arithmetic can be followed. It shows one thing that does not depend on the exact text: moving a shortage value from an adder into the LMP leaves the 15-minute price unchanged if the value is the same. The AS RDPA line takes counterfactual minus actual. The IMM says only "the difference", so that sign is my reading, as note 12 also records **[S, note 12]**.
-
-```python
-# E06: ERCOT 15-minute price from SCED-interval LMPs.
-# CAUTION: the weighting and floor below are from memory of Nodal Protocols 6.6.1, which could
-# not be opened from this network, so that part is UNCONFIRMED. Confirmed from the IMM report:
-# the ORDC adder was replaced by ASDCs, and RDPA remains. Inputs are illustrative.
-secs = [298, 302, 300]                     # length of each SCED interval in the 15 minutes, s
-lmp = [28.40, 31.10, 190.00]               # bus or settlement-point LMP for each SCED run
-ordc = [0.00, 0.00, 12.50]                 # pre-RTC real-time reserve adder, by interval
-rdpa = [0.00, 0.00, 3.00]                  # reliability deployment adder, by interval
-FLOOR = -251.0
-
-weights = [s / sum(secs) for s in secs]
-tw_lmp = sum(w * p for w, p in zip(weights, lmp))
-tw_ordc = sum(w * a for w, a in zip(weights, ordc))
-tw_rdpa = sum(w * a for w, a in zip(weights, rdpa))
-pre = max(FLOOR, tw_lmp + tw_ordc + tw_rdpa)
-print("weights", [round(w, 5) for w in weights])
-print("time-weighted LMP", round(tw_lmp, 4), "adders", round(tw_ordc, 4), round(tw_rdpa, 4))
-print("pre-RTC style price (LMP + ORDC + RDPA):", round(pre, 2))
-
-# After RTC+B the shortage value sits inside the SCED shadow price, so LMP3 already carries it.
-lmp_rtc = [28.40, 31.10, 202.50]
-post = max(FLOOR, sum(w * p for w, p in zip(weights, lmp_rtc)) + tw_rdpa)   # RDPA stays
-print("post-RTC style price (LMP with shortage inside, plus RDPA):", round(post, 2))
-
-# AS RDPA: "the difference in MCPCs for each AS product between these two runs".
-actual, counterfactual = 12.0, 40.0
-print("AS RDPA =", counterfactual - actual, "$/MW")
-
-# Hub and load zone inside one SCED interval.
-hub_bus = [30.10, 29.80, 31.00, 30.50]
-print("Hub interval LMP, simple mean of hub buses:", round(sum(hub_bus) / 4, 4))
-zone_bus, zone_mw = [30.0, 34.0, 28.0], [500.0, 300.0, 200.0]
-z = sum(p * m for p, m in zip(zone_bus, zone_mw)) / sum(zone_mw)
-print("Load-zone interval LMP, load-weighted:", round(z, 4))
-```
-
-Output:
-
-```text
-weights [0.33111, 0.33556, 0.33333]
-time-weighted LMP 83.1727 adders 4.1667 1.0
-pre-RTC style price (LMP + ORDC + RDPA): 88.34
-post-RTC style price (LMP with shortage inside, plus RDPA): 88.34
-AS RDPA = 28.0 $/MW
-Hub interval LMP, simple mean of hub buses: 30.35
-Load-zone interval LMP, load-weighted: 30.8
-```
-
-- **ERCOT's load zone and hub formulas,** and the energy RDPA formula. The IMM gives only the AS version.
+- **ERCOT's bus weights inside hubs and Load Zones,** and the weights behind the energy-weighted Load Zone price. The formulas themselves were read on 2026-12-28 (Calculation 9).
 - **ERCOT's ORDC and ASDC numbers.** I have the shape from the IMM report, not the curve parameters. Note 12 goes further on these.
 - **PJM zone aggregates.** I read the hub file, but not the zone and Residual Metered Load factors, which change over time.
 
@@ -1220,7 +1217,7 @@ $c$ energy offer. $\rho$ reserve offer. $V$ value on the reserve demand curve (\
 | ISO-NE | Penalty factors: Zonal \$250, Minimum Total \$1,000, Total including Replacement \$250, Ten-Minute \$1,500, Ten-Minute Spinning \$50, stacking through cascading | **[P]** [ISO-NE Market Rule 1, eff. 2026-11-01, III.2.7A(c)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | NYISO | Operating Reserve and Scarcity Reserve Demand Curves in Rate Schedule 4 | **[P]** [NYISO MST, published 2026-10-29, §17.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | SPP | MCPs sum applicable shadow prices ("price-cascading") plus scarcity | **[P]** [SPP Marketplace Protocols 120a, 2026-10-16, §4.5.3.2](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
-| ERCOT | Sloped ASDCs since 2025-12-05. Offer cap \$5,000, dropping to \$2,000 if peaker net margin exceeds 3 × CONE, \$315/kW-year | **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 125, 165](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
+| ERCOT | Sloped ASDCs since 2025-12-05. Offer cap \$5,000 day-ahead, dropping to \$2,000 if peaker net margin exceeds 3 × CONE, \$315/kW-year; \$2,000 in real time (Calculation 14) | **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 125, 165](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 | CAISO | Not read | |
 
 The full demand-curve math, including MISO's LOLP-based curve, ERCOT's old ORDC and ISO-NE's cascading, is in the sibling [note 12](12-calc-reserves-scarcity-as.md). Its PJM, MISO, ISO-NE and ERCOT figures agree with the ones here on every value I compared.
@@ -1325,8 +1322,8 @@ $c_g$ submitted incremental offer (\$/MWh). $\hat c_g$ verified cost-based incre
 | NYISO | \$1,000, verified to \$2,000 | −\$1,000 | **[P]** [NYISO MST, published 2026-10-29, §21 Attachment F](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
 | ISO-NE | \$1,000, verified to \$2,000 | "Energy Offer Floor". Value is in Section I, not reached | **[P]** [ISO-NE Market Rule 1, eff. 2026-11-01, III.1.9.1.2, III.2.4](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | SPP | "Safety-Net Energy Offer Cap = \$1000/MWh", \$2,000 for LMP. Not capped for dispatch | "Energy Offer Floor = Negative \$500/MWh" | **[P]** [SPP Marketplace Protocols 120a, 2026-10-16, §3.1.1, §8.2.5](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
-| ERCOT | System-wide cap \$5,000, reduced to \$2,000 if peaker net margin exceeds about \$315/kW-year | Not read | **[S]** [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 125](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
-| CAISO | Not read | Not read | |
+| ERCOT | \$5,000 day-ahead, \$2,000 real-time. The day-ahead cap and VOLL fall to \$2,000 once peaker net margin passes \$315,000/MW | Offers −\$250; the real-time settlement point price is floored at −\$251 | **[P]** [Nodal Protocols, Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.4.11, pp. 4-78 to 4-79, §4.4.9.3.1(2), p. 4-48; [Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.6.1.1, p. 6-139 |
+| CAISO | \$1,000 soft, \$2,000 hard | −\$150 | **[P]** [Appendix A](https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf), PDF pp. 206, 102; [Section 39](https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf), PDF p. 5, read 2026-12-28 |
 
 5. **Worked example, illustrative.**
 
@@ -1405,7 +1402,7 @@ $$
 
 $a$, $b$ heat input curve coefficients (MMBtu/MW²h and MMBtu/MWh). $PF$ performance factor. $TFRC$ total fuel-related cost (\$/MMBtu). $VOM$ variable operating and maintenance (\$/MMBtu in that example).
 
-3. **Source.** [PJM Operating Agreement Sch. 1, §6.4.2(a)(ii), eff. 2026-05-26](https://www.pjm.com/directory/merged-tariffs/oa.pdf): "the incremental operating cost of the generation resource ... plus up to the lesser of 10% of such costs or \$100 MWh, the sum of which shall not exceed \$2,000/MWh; and, for offers greater than \$2,000/MWh, the incremental cost" **[P]**. [PJM Manual 15 Rev. 48, eff. 2026-07-15, Attachment B.2, Rev. 48](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.ashx?la=en): "Incremental Cost(\$/MWh) = (2*0.00156391*MW + 9.6894)*PerformanceFactor*(TFRC + VOM)", 142.10 at 50 MW **[P]**. [PJM Operating Agreement Sch. 1, §6.4.2(a)](https://www.pjm.com/directory/merged-tariffs/oa.pdf) also lets a seller specify an LMP-based cap under (i), and has further rules for frequently mitigated units under (iii) **[P]**.
+3. **Source.** [PJM Operating Agreement Sch. 1, §6.4.2(a)(ii), eff. 2026-05-26](https://www.pjm.com/directory/merged-tariffs/oa.pdf): "the incremental operating cost of the generation resource ... plus up to the lesser of 10% of such costs or \$100 MWh, the sum of which shall not exceed \$2,000/MWh; and, for offers greater than \$2,000/MWh, the incremental cost" **[P]**. [PJM Manual 15 Rev. 50, eff. 2026-12-01, Attachment B.2, PDF pp. 130-131](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) (same formula and values as in Rev. 48; compared 2026-12-28): "Incremental Cost(\$/MWh) = (2*0.00156391*MW + 9.6894)*PerformanceFactor*(TFRC + VOM)", 142.10 at 50 MW **[P]**. [PJM Operating Agreement Sch. 1, §6.4.2(a)](https://www.pjm.com/directory/merged-tariffs/oa.pdf) also lets a seller specify an LMP-based cap under (i), and has further rules for frequently mitigated units under (iii) **[P]**.
 
 4. **Across markets.** MISO uses Reference Levels with "five methods" [MISO BPM-009 r25, §6.9](https://cdn.misoenergy.org/BPM-009%20Market%20Monitoring%20and%20Mitigation49600.zip) **[P]**. NYISO uses reference levels with opportunity cost [NYISO MST, published 2026-10-29, §23.3.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[P]**. SPP has participant-submitted Mitigated Energy Offer Curves [SPP Marketplace Protocols 120a, 2026-10-16, §8.2.2.3, §8.2.2.10](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) **[P]**. ERCOT uses mitigated offer caps [Potomac Economics, 2025 ERCOT State of the Market, PDF p. 141](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) **[S]**.
 
@@ -1668,7 +1665,7 @@ At \$55 the dispatch also changes: B drops out, A rises to 350 MW, and C rises t
 - CAISO's local market power mitigation. Not read.
 - NYISO's Constrained Area thresholds (§23.3.1.2.2), which depend on a formula I did not read in full.
 - MISO's Dynamic NCA, which I saw only as a heading.
-- ERCOT's mitigated offer cap formula, and whether the two-step method changed under RTC+B. The IMM's description is in a report on 2025.
+- ERCOT's mitigated offer cap was open on 2026-11-01 and has since been read: [Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.4.9.4.1(1), pp. 4-50 to 4-53. The two-step method is still in the text of 2026-12-01 ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.5.7.3(14)(b), section from p. 6-61) **[P]**. This note does not work through the formula.
 
 ## How do negative prices arise, and what do offer floors do?
 
@@ -1696,7 +1693,7 @@ In a triangle of equal reactances with one binding constraint, the three LMPs ar
    - Penalty route: PJM: "the Congestion Price is set to the specified transmission constraint penalty factor in the event a transmission constraint cannot be controlled below the penalty factor value" [PJM Manual 11 Rev. 137, eff. 2026-07-28, §2.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.ashx?la=en). Defaults are \$30,000/MWh in the day-ahead dispatch run, \$2,000/MWh in the day-ahead pricing run, and \$2,000/MWh in both real-time runs [PJM Manual 11 Rev. 137, eff. 2026-07-28, §2.17](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.ashx?la=en) **[P]**. NYISO: "this Shadow Price shall not exceed the Transmission Shortage Cost", with steps to \$4,000/MWh [NYISO MST, published 2026-10-29, §17.1.1, §17.1.4](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) **[P]**. MISO: Transmission Constraint Demand Curves with Marginal Value Limits [MISO BPM-002 r26, eff. 2025-09-30, §8.2.6.1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) **[P]**.
    - Administrative floor: during a Minimum Generation Emergency, "the affected nodal Real-Time Prices ... shall be set equal to the Energy Offer Floor for all Nodes" [ISO-NE Market Rule 1, eff. 2026-11-01, III.2.5(c)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) **[P]**.
 
-4. **Across markets.** See the floors in Calculation 14. PJM's text gives no numeric floor. ERCOT's settlement floor of −\$251 and offer floor of −\$250 are from memory **[U]**.
+4. **Across markets.** See the floors in Calculation 14. PJM's text gives no numeric floor. ERCOT floors both: offers at −\$250 ([Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), §4.4.9.3.1(2), p. 4-48) and the real-time settlement point price at −\$251 ([Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), §6.6.1.1, p. 6-139) **[P]**.
 
 5. **Worked example, illustrative.**
 
@@ -1772,7 +1769,6 @@ Live **[L]**: MISO's day-ahead for 2026-11-01 had 193 negative node-hours, the l
 
 - PJM's offer floor, if one exists outside M11 and the OA. M11's revision log mentions "generators with negative offers" in a Minimum Generation context, so negative offers are possible.
 - ISO-NE's Energy Offer Floor value.
-- ERCOT and CAISO floors, which need the blocked documents.
 - The current value of the federal production tax credit. My \$30 in E11 is an assumption.
 
 ## How does all this compare with PTF clearing under a single national zone, and with how SMF emerges from balancing instructions?
@@ -1982,7 +1978,7 @@ Background still in force from earlier years, for reference: Orders 825 and 831 
 
 ### Inferences
 
-- **ERCOT is the one to watch for data-model breakage.** A tool that keeps adding an ORDC adder would double-count after RTC+B, since shortage value now sits inside the LMP. A tool that drops all adders would miss RDPA, which stays as `RTRDPA`. I infer both from the IMM's description and the message definition. The Protocols would settle it.
+- **ERCOT is the one to watch for data-model breakage.** A tool that keeps adding an ORDC adder would double-count after RTC+B, since shortage value now sits inside the LMP. A tool that drops all adders would miss RDPA, which stays as `RTRDPA`. The protocol equation confirms both: it has `RTRDPA` and no ORDC term (§6.6.1.1, Calculation 9).
 - **"Current text in force" dates are not change logs.** A date on a tariff section only says when the sheet last changed. Do not read a substantive rule change into it.
 
 ### Gaps

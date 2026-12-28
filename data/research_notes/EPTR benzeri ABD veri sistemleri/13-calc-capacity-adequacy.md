@@ -80,7 +80,7 @@ PJM converts a 1-in-10 reliability target into a demand curve in UCAP MW, clears
 - 2026-06-27: new §10B adds a Non-Curtailment Charge for DR and PRD outside PAIs from 2028/29, Docket ER26-2319 **[P]** — same source.
 - 2026-07-14: the 2028/29 BRA also cleared short, the second auction in a row more than one point below the IRM. The Attachment DD §16 trigger needs three in a row **[P]** — [BRA report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf).
 - 2026-09-29: FERC accepted the Reliability Backstop Procurement (RBP), a one-time procurement, suspended it five months to 2027-02-28 subject to refund, and set a paper hearing and a §206 proceeding (ER26-3380, EL26-108) **[P]** — [FERC order](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf).
-- 2026-10-29: PJM filed an amended RBP: launch 2027-03-01, bids close 03-28, target and supply set 04-28, results 05-10, terms up to 15 years, a MW-weighted cap of \$555/MW-day, target about 6,800 MW to be recalculated, costs allocated by Large Load growth from the 2026 actual summer peak to the 2028/29 forecast **[P]** — [PJM Inside Lines](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/). Eligible resources must be new and in operation by 2032-06-01 **[P]** — [RBP fact sheet](https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/reliability-backstop-procurement-fact-sheet.pdf).
+- 2026-10-29: PJM announced an amended RBP, which it filed on 2026-11-09 as ER27-454 (filing date corrected 2026-12-28 **[P]** — [PJM answer, 2026-12-22, p.1](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf)): launch 2027-03-01, bids close 03-28, target and supply set 04-28, results 05-10, terms up to 15 years, a MW-weighted cap of \$555/MW-day, target about 6,800 MW to be recalculated, costs allocated by Large Load growth from the 2026 actual summer peak to the 2028/29 forecast **[P]** — [PJM Inside Lines](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/). Corrected 2026-12-28: the filing sets the initial target at the lesser of the 2028/29 shortfall and the Large Load growth that electric distributors report, so it can come out below 6,831 MW **[P]** — [PJM answer, ER27-454, 2026-12-22, p.4](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf). Eligible resources must be new and in operation by 2032-06-01 **[P]** — [RBP fact sheet](https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/reliability-backstop-procurement-fact-sheet.pdf).
 - IRAS is Interim Resource Adequacy Service, and the RBP is meant to support it **[P]** — [PJM Inside Lines](https://insidelines.pjm.com/ferc-accepts-pjm-reliability-backstop-proposal/). The 2029/30 VRR points are "subject to adjustment pending FERC acceptance of PJM's IRAS filing in Docket No. ER26-3515" **[P]** — [planning parameters, footnote](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction.xlsx).
 - Reference Resource AUCAP factor fell from 79% to 76%, which alone moves the UCAP cap from \$325.00 to \$337.83 with no change in the ICAP cap **[P]** — [parameters report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf).
 - PJM WEST is newly modeled for 2029/30, and DOM and ComEd have CETL below CETO: 5,717 against 8,087, and 500 against 696. ComEd's CETL fell 68% **[P]** — same source.
@@ -1713,10 +1713,10 @@ $$\forall h,\;m:\quad\sum_r NQC_{r,h,m}+D_h-C_h\ge L_{h,m}\times(1+PRM)$$
 
 #### SPP
 
-**Evidence warning.** SPP's Attachment AA and Planning Criteria were not reachable beyond the single page below, because SPP's document groups load by script.
+**Evidence warning.** SPP's Attachment AA and Planning Criteria were not reachable beyond the single page below, because SPP's document groups load by script. Update 2026-12-28: Attachment AA §5, §13 and §14 were read on SPP's tariff viewer, and the lines marked with that date below use them.
 
 - SPP's Load Responsible Entities (LREs) "are the responsible entities for resource adequacy" under Attachment AA **[P]** — [SPP Resource Adequacy page](https://www.spp.org/engineering/resource-adequacy/).
-- Attachment AA CONE language: \$85.61/kW-yr on a page headed effective 2018-07-01, "based on publicly available information ... of a hypothetical natural gas-fired peaking facility", reviewed by November 1 each year, net revenue excluded **[P, old]** — [CONE page](https://www.spp.org/documents/58599/cone-effective%207-1-2018.pdf). I could not confirm the current value.
+- Attachment AA CONE language: \$85.61/kW-yr on a page headed effective 2018-07-01, "based on publicly available information ... of a hypothetical natural gas-fired peaking facility", reviewed by November 1 each year, net revenue excluded **[P, old]** — [CONE page](https://www.spp.org/documents/58599/cone-effective%207-1-2018.pdf). Corrected 2026-12-28: the current value is \$139.85/kW-yr **[P]** — [Attachment AA §13, effective 2026-04-26, ER26-1489](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17056.pdf).
 - Separate summer and winter processes exist. Winter: workbook due August 1, cure by November 15, final report December 15, deficiency payments calculated December 30. Summer: workbook due February 1, cure by May 15, final report June 15 **[P]** — [winter timeline](https://www.spp.org/documents/74239/winter%20season%20timeline.pdf), [summer timeline](https://www.spp.org/documents/74238/summer%20season%20timeline.pdf).
 - The December 2025 workbook manual adds Performance Based Accreditation (PBA), ELCC, Fuel Assurance (FA) and an "ACAP PRM", which "represents the additional PRM requirement that results after applying the Performance Based Accreditation (PBA) and Fuel Assurance (FA) adjustments to conventional resources" **[P]** — [Workbook manual v11, 2025-12-05](https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx).
 
@@ -1731,10 +1731,10 @@ $$RAR=NPD\times(1+PRM)$$
 
 $$Deficient=\max(RAR-TotalCapacity,\;0)$$
 
-   The manual's wording for Excess and Deficient reverses the subtraction once. I use the logical sign. The dollar formula in Attachment AA §14 was not reachable.
+   The manual's wording for Excess and Deficient reverses the subtraction once. I use the logical sign. Update 2026-12-28: PRM here is the accredited one (ACAP PRM), 7.06% for summer 2026 and 15.28% for winter 2026/27, and capacity is accredited capacity **[P]** — [§5](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17048.pdf), [summer report](https://www.spp.org/Documents/76932/2026%20SPP%20Summer%20Resource%20Adequacy%20Report.pdf), [winter report](https://www.spp.org/Documents/78603/2026%20SPP%20Winter%20Resource%20Adequacy%20Report.pdf). The payment is the larger seasonal amount of deficient MW × 1,000 × CONE × 125%, 150% or 200%, by the area's planning reserve. Through winter 2028/29 a softer curve applies to entities that qualify **[P]** — [§14.2, effective 2026-04-01, ER26-1144](https://sppviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/5TariffSections/17057.pdf).
 3. **Source.** Workbook manual v11 **[P]** — [manual](https://www.spp.org/documents/45078/resource_adequacy_workbook_instruction_manual.docx).
 4. **Across markets.** Like California in having no auction, unlike it in being a single seasonal test. Payment replaces a market price.
-5. **Worked example, illustrative, PRM 16% assumed and unconfirmed [L].** Peak 2,000, purchases 100, sales 40, DR 60: NPD 1,880 MW. RAR 1,880 × 1.16 = 2,180.8 MW. Capacity 2,110 MW. Deficient 70.8 MW. Priced at one year of the old \$85.61/kW-yr CONE, which is my stand-in and not the tariff formula: **\$6.06m**.
+5. **Worked example, illustrative, PRM 16% assumed and unconfirmed [L].** Peak 2,000, purchases 100, sales 40, DR 60: NPD 1,880 MW. RAR 1,880 × 1.16 = 2,180.8 MW. Capacity 2,110 MW. Deficient 70.8 MW. Priced at one year of the old \$85.61/kW-yr CONE, which is my stand-in and not the tariff formula: **\$6.06m**. Superseded 2026-12-28: 16% is the base PRM and does not go with accredited capacity. At 7.06% the same RAR is 2,012.7 MW, so 2,110 MW of accredited capacity would not be short. The lesson `muzayedesiz-yeterlilik`, example 5, works the tariff formula.
 6. **Published data.** SPP Resource Adequacy Reports and LOLE studies in document groups on its RA page (not read).
 7. **Turkish counterpart.** None. A payment set by CONE on a shortfall has no Turkish parallel, since Turkish retailers hold no capacity duty.
 
@@ -1750,8 +1750,8 @@ from scipy.optimize import brentq, linprog
 from scipy.stats import norm
 
 # ------------------------------------------------------------------ ISO-NE
-print("=== ISO-NE Pay-for-Performance (illustrative event, real rate $9,337/MWh) ===")
-PPR, FCA18, START = 9337, 3.580, 14.525
+print("=== ISO-NE Pay-for-Performance (illustrative event, real rate $3,500/MWh since 2026-09-01) ===")
+PPR, FCA18, START = 3500, 3.580, 14.525
 load, rr, csotot = 23000, 2300, 28000
 br = min((load + rr) / csotot, 1.0)
 print(f"BR = ({load:,}+{rr:,})/{csotot:,} = {br:.4f}")
@@ -1766,7 +1766,8 @@ base = 400_000 * FCA18
 stop = 400_000 * START
 print(f"Gas A, 2 hours (24 intervals): ${a:,.0f}; base payment ${base:,.0f}")
 print(f"monthly stop loss if the max clearing price is the $14.525 starting price: ${stop:,.0f}")
-print(f"month net after stop loss: ${base-stop:,.0f}; annual limit 3 x {stop-base:,.0f} = ${3*(stop-base):,.0f}")
+print(f"month net: ${base+max(a,-stop):,.0f}; stop loss {'binds' if a < -stop else 'not reached'}, it takes {stop/(br*400*PPR):.2f} h of outage; "
+      f"annual limit 3 x {stop-base:,.0f} = ${3*(stop-base):,.0f}")
 print("break-even hours of full outage per year at BR 0.9: "
       f"{FCA18*12*1000/(0.9*PPR):.2f} h")
 print("\nBR cap at 1.0 (FERC EL25-106). load+rr = 29,680; CSO 28,000; raw BR "
@@ -1979,7 +1980,7 @@ print(f"  ELCC revenue at cap: solar 10 x 0.102 x 337.83 x 365 = ${10*0.102*337.
       f"4-hr storage 10 x 0.446 x 337.83 x 365 = ${10*0.446*337.83*365:,.0f}")
 kup = 170 / 46.2878
 print(f"  KUPST unit 170 TL = ${kup:.2f}/MWh; PJM 2028/29 rate 3,130.45 is {3130.45/kup:,.0f} times that")
-print(f"  ISO-NE PFP: 9,337 x 0.9 x 6 h = {9337*.9*6:,.0f} $/MW-yr = {9337*.9*6/12000:.2f} $/kW-month")
+print(f"  ISO-NE PFP: {PPR:,} x 0.9 x 6 h = {PPR*.9*6:,.0f} $/MW-yr = {PPR*.9*6/12000:.3f} $/kW-month")
 
 # ------------------------------------------------------------------ Turkey
 print("\n=== Turkey ===")
@@ -2022,20 +2023,20 @@ print(f"  failing the 20% instruction test: month's payment 0; loses e.g. {70.7:
 Output **[L]**:
 
 ```text
-=== ISO-NE Pay-for-Performance (illustrative event, real rate $9,337/MWh) ===
+=== ISO-NE Pay-for-Performance (illustrative event, real rate $3,500/MWh since 2026-09-01) ===
 BR = (23,000+2,300)/28,000 = 0.9036
-  Gas A, tripped     obligation  361.43 actual    0 score  -30.119 MWh  payment $    -281,222
-  CC B, on line      obligation  271.07 actual  300 score    2.411 MWh  payment $      22,509
-  Solar C, no CSO    obligation    0.00 actual   50 score    4.167 MWh  payment $      38,904
-Gas A, 2 hours (24 intervals): $-6,749,317; base payment $1,432,000
+  Gas A, tripped     obligation  361.43 actual    0 score  -30.119 MWh  payment $    -105,417
+  CC B, on line      obligation  271.07 actual  300 score    2.411 MWh  payment $       8,438
+  Solar C, no CSO    obligation    0.00 actual   50 score    4.167 MWh  payment $      14,583
+Gas A, 2 hours (24 intervals): $-2,530,000; base payment $1,432,000
 monthly stop loss if the max clearing price is the $14.525 starting price: $5,810,000
-month net after stop loss: $-4,378,000; annual limit 3 x 4,378,000 = $13,134,000
-break-even hours of full outage per year at BR 0.9: 5.11 h
+month net: $-1,098,000; stop loss not reached, it takes 4.59 h of outage; annual limit 3 x 4,378,000 = $13,134,000
+break-even hours of full outage per year at BR 0.9: 13.64 h
 
 BR cap at 1.0 (FERC EL25-106). load+rr = 29,680; CSO 28,000; raw BR 1.060
   capped: under-performers 1500 MW, over-performers 3180 MW, charges fall short of credits
   net credit gap 1680 MW = load+rr - CSO = 1680 MW
-  if credits are scaled pro rata: effective rate 4,404 $/MWh on over-performance
+  if credits are scaled pro rata: effective rate 1,651 $/MWh on over-performance
 
 CAR-SA seasonal payment rates, memo eq (4), illustrative
   denominator 0.1368; summer 9.556, winter 14.334 $/MRIC-kW-mo
@@ -2141,7 +2142,7 @@ modified BR cap examples from the deck: 1.355, 1.444
   MISO excess: 3.2% of requirement x 1.079 = 3.45 points of peak (MISO says 3.5)
   ELCC revenue at cap: solar 10 x 0.102 x 337.83 x 365 = $125,774; 4-hr storage 10 x 0.446 x 337.83 x 365 = $549,953
   KUPST unit 170 TL = $3.67/MWh; PJM 2028/29 rate 3,130.45 is 852 times that
-  ISO-NE PFP: 9,337 x 0.9 x 6 h = 50,420 $/MW-yr = 4.20 $/kW-month
+  ISO-NE PFP: 3,500 x 0.9 x 6 h = 18,900 $/MW-yr = 1.575 $/kW-month
 
 === Turkey ===
   June 2026 total 1,009,999,999.97 TL over 17 plants; plants at the top value 10
@@ -2171,7 +2172,7 @@ modified BR cap examples from the deck: 1.355, 1.444
 ### Gaps
 - **NYISO:** the ICAP Manual, Summer 2026 curve values, peaker derating factors, level of excess values, the 2026/27 IRM, and why ER26-2959 cut Winter 2026/27 reference points by about 30% in G-J and NYC. `nyiso.com` failed DNS.
 - **California:** every CPUC decision number and text, the SOD counting rules, penalty amounts, RAAIM, the CPM soft offer cap, the PCIA market price benchmark, Local and Flexible requirement values. All unconfirmed.
-- **SPP:** the current PRM (I recall 16% summer and 36% winter from 2026/27, unconfirmed), the current CONE, the deficiency payment formula, PBA and fuel-assurance formulas.
+- **SPP:** PBA and fuel-assurance formulas. The PRM, CONE and deficiency payment were read on 2026-12-28; see the SPP section above.
 - **MISO:** Module E-1 text (my guessed URL 404'd), CONE by zone, RBDC data, the 2026/27 opt-out adder. The 2025/26 day-weighted average differs from the IMM table by \$1.33.
 - **ISO-NE:** Market Rule 1 III.13 text. CAR-SA is a proposal, and its outcome is unknown.
 - Direct loss-of-load accreditation at MISO: BPM-011 r35 contains no such text. Only the IMM and a MISO seminar mention it.
@@ -2189,14 +2190,16 @@ ERCOT pays for adequacy through energy and reserve prices capped at \$5,000/MWh,
 |---|---|---|---|
 | Energy-only design | Shortage revenue is "the primary mechanism that drives revenue and signals investment decisions" | Current | **[S-IMM]** [ERCOT 2025 SOM](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf) |
 | RTC+B | Real-time co-optimization of energy and reserves, live 2025-12-05 | Current | **[S-IMM]** same |
-| ASDCs | Penalty prices for each reserve shortage. Up-reserve curves must aggregate to a fixed Aggregate ORDC, defined to 10,000 MW | Current. "ASDC Review" is ERCOT's top 2026 RTC item | **[S-IMM]** same |
+| ASDCs | Penalty prices for each reserve shortage. Above 3,000 MW of reserves the up-reserve curves together make up a fixed Aggregate ORDC, which runs to 10,702 MW at a VOLL of \$5,000. Corrected 2026-12-28 | Current. "ASDC Review" is ERCOT's top 2026 RTC item | **[P]** [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.12(4), (6) and (7), pp. 4-80 to 4-84; status **[S-IMM]** same |
 | ORDC | Adder ended with RTC. Active 57 hours in 2025, under \$0.02/MWh of the average price | Retired 2025-12-05 | **[S-IMM]** same |
 | RDPA | Adjusts prices for out-of-market reliability actions such as RUC | Current | **[S-IMM]** same |
 | Reliability standard | 16 TAC §25.508, assessed at least every three years | 2026 assessment under way | **[P]** [rule, LII copy](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-508) |
 | FFSS | Paid fuel-backed standby, up to \$54m a year. Deployed for 470 MW in February 2025 | Current | **[S-IMM]** same |
 | ERS | Out-of-market payment to raise supply or cut demand | Current | **[S-IMM]** same |
-| DRRS | HB 1500 reserve, proposed as an operating reserve under NPRR 1309 | Not yet implemented | **[S-IMM]** same |
-| Forward Capacity Procurement | NPRR 1315, opposed by the monitor as "discriminatory out-of-market contracting" | Proposal | **[S-IMM]** same |
+| DRRS | HB 1500 reserve, created as an operating reserve by NPRR 1309. A separate proposal, NPRR 1310, would add a resource adequacy payment | NPRR 1309 approved by the PUCT on 2026-07-09, not in force: it applies upon system implementation, a project of 20 to 30 months. NPRR 1310 still pending on 2026-12-28, with no vote. Updated 2026-12-28 | **[P]** [PUCT Report, 2026-07-09](https://www.ercot.com/files/docs/2026/07/11/1309NPRR-35-PUCT-Report-070926.docx); [NPRR 1310 status page](https://www.ercot.com/mktrules/issues/NPRR1310) |
+| Forward Capacity Procurement | NPRR 1315. ERCOT may buy extra capacity to prevent an expected emergency, up to two years ahead for a local constraint and for the current or next season for a system-wide shortage. The monitor opposed it as "discriminatory out-of-market contracting" | Approved by the PUCT on 2026-07-09, in force since 2026-07-10. Updated 2026-12-28 | **[P]** [PUCT Report, 2026-07-09](https://www.ercot.com/files/docs/2026/07/13/1315NPRR-24-PUCT-Report-070926.docx); [Nodal Protocols Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) (2026-12-01), 6.5.1.1(4) and (5); quote **[S-IMM]** same |
+
+ERCOT's own texts in this table were read 2026-12-28 from another network, because ercot.com refuses this one.
 
 - The monitor's sharpest finding: "the VOLL underlying the ASDCs is substantially less than the VOLL implied by a 1-in-10 reliability standard", and it recommends \$35,000 to \$40,000/MWh for shallow-shortage segments **[S-IMM]** — same source.
 - Timeline as the monitor gave it: ERCOT files RSA results in August 2026, IMM review in September, workshops and Commissioner decisions October to December, "subject to change" **[S-IMM]** — same source. I could not confirm whether the August filing happened.
@@ -2215,9 +2218,9 @@ $$P_{NS}=0.5\,v\,\pi_{NS}(R_{SNS}),\qquad P_{S}=0.5\,v\,\pi_{S}(R_{S})+P_{NS}$$
 
    The monitor states the principle as "the product of VOLL and the probability of load shed". Since 2025-12-05 this is embedded: each reserve product $k$ has a curve $ASDC_k(R_k)$, the co-optimization prices shortage directly, and
 
-$$\sum_{k\in up}ASDC_k\equiv AORDC$$
+$$\sum_{k\in up}ASDC_k\equiv AORDC\qquad\text{(above 3,000 MW)}$$
 
-   by Commission policy. $\lambda$: system energy price, \$/MWh. $R_S$: online reserves. $R_{SNS}$: online plus offline reserves available within 30 minutes. $X$: minimum contingency level. $\mu$, $\sigma$: mean and standard deviation of hourly reserve error. $\Phi$: standard normal CDF. $AORDC$: fixed Aggregate ORDC from pre-RTC outcomes. When the AS Plan is below 10,000 MW, excess volume goes onto the Non-Spin curve.
+   by Commission policy. $\lambda$: system energy price, \$/MWh. $R_S$: online reserves. $R_{SNS}$: online plus offline reserves available within 30 minutes. $X$: minimum contingency level. $\mu$, $\sigma$: mean and standard deviation of hourly reserve error. $\Phi$: standard normal CDF. $AORDC$: fixed Aggregate ORDC from pre-RTC outcomes. The sum adds the curves' quantities at each price. The curve runs to 10,702 MW at a VOLL of \$5,000, and every step above the AS Plan goes onto the Non-Spin curve. Corrected 2026-12-28 from [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.12(4), (6) and (7), pp. 4-80 to 4-84 **[P]**.
 3. **Source.** ERCOT 2025 SOM, Chapter I.D, Recommendation 2024-1, Appendix on RTC **[S-IMM]** — [report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf). Formula: **[S]** — `12-calc-reserves-scarcity-as.md`, Calculation 1.1, reading the [ERCOT staff and Hogan paper, 2013](https://lmpmarketdesign.com/papers/Back_Cast_of_Interim_Solution_B_Improve_Real_Time_Scarcity_Pricing_Whitepaper.pdf). That note is the full treatment of reserve pricing. ERCOT's own methodology documents returned 403 to me. The paper is a 2013 back-cast, not the final protocol.
 4. **Across markets.** PJM, MISO and others also have reserve shortage pricing, but a capacity market carries the fixed-cost signal. In ERCOT, shortage pricing is the signal.
 5. **Worked example, 2013 parameters for summer hours 15 to 18, not current [L].** μ −270.54, σ 1,284.96, X 2,000 MW, VOLL \$5,000, λ \$60, so $v$ = 4,940:
@@ -2241,11 +2244,13 @@ $$\sum_{k\in up}ASDC_k\equiv AORDC$$
 1. **What it produces.** A circuit breaker on the price cap.
 2. **Formula.**
 
-$$PNM_y=\sum_{t\in y}\max(P_t-HR\times FIP_t,0)\quad\text{(form from memory; }HR\text{ unconfirmed)}$$
+$$PNM_y=\sum_{t\in y}\max(RTEP_t-10\times GasIndex_d,0)\times\frac{min_t}{60}$$
 
-$$\text{if }PNM_y>3\times CONE=\$315/kW\text{-yr}:\quad SWCAP\to\$2{,}000\text{ for the rest of the year}$$
+$$PNM_y>3\times CONE=\$315{,}000/MW\text{ on day }d^*:\quad \text{day-ahead offer cap and VOLL}\to\$2{,}000\text{ from day }d^*+2\text{ to year-end}$$
 
-3. **Source.** ERCOT 2025 SOM §V.E: "If PNM exceeds three times the CONE over a calendar year, or \$315 per kW-year, the System-Wide Offer Cap (SWCAP) is reduced from \$5,000 per MWh to \$2,000 per MWh for the rest of that year" **[S-IMM]** — [report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
+   Corrected 2026-12-28 from [16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) and [Nodal Protocols Section 4](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) (2026-12-01), 4.4.11 and 4.4.11.1, pp. 4-78 to 4-79 **[P]**. $RTEP$: ERCOT Hub Average 345 kV price, \$/MWh. $GasIndex$: Katy fuel index price, \$/MMBtu. $min_t$: minutes in the interval. The first line used to be from memory and left out the interval factor. The second used to drop the cap at once. Real-time offers are capped at \$2,000 all year. A second brake, the Emergency Pricing Program, also lowers the day-ahead cap and the VOLL to \$2,000 after a total of 12 hours at or above \$5,000 within a rolling 24 (4.4.11(1)(a)(i), pp. 4-76 to 4-77, in force since 2025-12-05).
+
+3. **Source.** ERCOT 2025 SOM §VII.E: "If PNM exceeds three times the CONE over a calendar year, or \$315 per kW-year, the System-Wide Offer Cap (SWCAP) is reduced from \$5,000 per MWh to \$2,000 per MWh for the rest of that year" **[S-IMM]** — [report](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf).
 4. **Across markets.** No analogue. Others cap offers and auctions, not cumulative rent.
 5. **Worked example, real [L].** 3 × \$105 = \$315/kW-yr. 2025 PNM of about \$79/kW is 25% of the threshold. The threshold has been hit once, on 2021-02-16.
 6. **Published data.** ERCOT's PNM report; the monitor's Figure 57.
@@ -2304,14 +2309,13 @@ $$PC_{r}=\sum_{h\in H}\min(A_{r,h},B_r)$$
 - ERCOT's own ORDC and ASDC methodology, including μ, σ and the 2026 parameters: ERCOT's site returned 403, so the table above is illustrative.
 - 2026 RSA results, and whether ERCOT filed market design options.
 - E3's PCM design and cost numbers. PUCT Interchange returned 403. The \$5.7bn comes from one trade article.
-- The exact PNM formula and heat rate.
 - Texas Energy Fund and SB 6 details beyond the monitor's mention. I did not research them here.
 - The date of the shelving vote from a primary source.
 
 ## How are performance penalties calculated: PJM Performance Assessment Intervals and ISO-NE Pay-for-Performance?
 
 ### Takeaway
-Both markets pay for capacity up front, then in each five-minute emergency interval compare each resource with its share of what the system needed and settle the difference at a very high rate: about \$3,130/MWh in PJM for 2028/29 and \$9,337/MWh in ISO-NE. PJM's Winter Storm Elliott charges of \$1.80bn over 277 intervals, 45% of that year's auction revenue, show the scale, and the balancing ratio is capped at 1.0 in PJM and, by a January 2026 FERC order, in ISO-NE.
+Both markets pay for capacity up front, then in each five-minute emergency interval compare each resource with its share of what the system needed and settle the difference at a very high rate: about \$3,130/MWh in PJM for 2028/29 and \$3,500/MWh in ISO-NE since 2026-09-01. PJM's Winter Storm Elliott charges of \$1.80bn over 277 intervals, 45% of that year's auction revenue, show the scale, and the balancing ratio is capped at 1.0 in PJM and, by a January 2026 FERC order, in ISO-NE.
 
 ### Cited Findings
 
@@ -2367,7 +2371,7 @@ $$CPP_{r,t}=Score_{r,t}\times PPR$$
 
 $$Monthly_r=CSO_r\times P_{clear}+\sum_t CPP_{r,t}$$
 
-   Stop-loss: monthly charges are capped at the "maximum auction clearing price (in \$/kw-m)". Annual loss is capped at "three times its maximum monthly potential net loss". $A$: energy plus designated reserves. $CSO$: Capacity Supply Obligation. $PPR$: Performance Payment Rate, \$9,337/MWh. A capped ratio can leave charges short of credits, and "The ISO's compliance proposal (March MC) will reduce payments for overperformance when a deficiency of CPPs exists". Expected PfP value in an offer: $PPR\times BR\times H$, with $H$ the expected hours.
+   Stop-loss: monthly charges are capped at the "maximum auction clearing price (in \$/kw-m)". Annual loss is capped at "three times its maximum monthly potential net loss". $A$: energy plus designated reserves. $CSO$: Capacity Supply Obligation. $PPR$: Performance Payment Rate, \$3,500/MWh since 2026-09-01. Corrected 2026-12-28: this section used \$9,337/MWh, the rate from 2025-06-01 to 2026-08-31 **[P]** — [Market Rule 1, III.13.7.2.5](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_sec_13_14.pdf). ISO-NE's FCM page still lists 9,337 for 2026-27 **[L]**, and the tariff outranks it. A capped ratio can leave charges short of credits, and "The ISO's compliance proposal (March MC) will reduce payments for overperformance when a deficiency of CPPs exists". Expected PfP value in an offer: $PPR\times BR\times H$, with $H$ the expected hours.
 3. **Source.** [ISO-NE PfP deck, June 2026](https://www.iso-ne.com/static-assets/documents/100036/a04j_2026_06_09-11_mc_rc_carsa_interactions_pfp_presentation.pdf) **[P]**, [offer memo, 2026-07-15](https://www.iso-ne.com/static-assets/documents/100037/a03b_2026_07_21_mc_rc_car-sa_offer_formulation_memo.pdf) **[P]**, [FCM page, rate](https://www.iso-ne.com/markets-operations/markets/forward-capacity-market) **[P]**. Rule text III.13.7.2 was not reachable, so the score formula is my assembly of these. FERC acted in EL25-106 in January 2026, with a proposed compliance date of 2026-10-01. Whether that compliance filing took effect is unconfirmed.
 4. **Across markets.**
 
@@ -2378,7 +2382,7 @@ $$Monthly_r=CSO_r\times P_{clear}+\sum_t CPP_{r,t}$$
 | Ratio numerator | Actual performance plus imports and DR bonus | Load plus reserve requirement |
 | Ratio denominator | Committed generation and storage UCAP | Total CSO |
 | Ratio cap | 1.0 | 1.0, ordered January 2026, compliance proposed for 2026-10-01 |
-| Rate | Net CONE × days / 30, \$3,130/MWh for 2028/29 | Fixed, \$9,337/MWh |
+| Rate | Net CONE × days / 30, \$3,130/MWh for 2028/29 | Fixed, \$3,500/MWh since 2026-09-01 (\$9,337 before) |
 | Annual limit | 1.5 × BRA price × UCAP × days | 3 × maximum monthly net loss |
 | Monthly limit | None in §10A; subsection (f) is reserved | Maximum clearing price |
 | Non-capacity resources | Receive bonus | Receive payment |
@@ -2388,14 +2392,14 @@ $$Monthly_r=CSO_r\times P_{clear}+\sum_t CPP_{r,t}$$
 
 | Resource | CSO | Obligation | Actual | Score, MWh | Payment |
 |---|---:|---:|---:|---:|---:|
-| Gas A, tripped | 400 | 361.43 | 0 | −30.119 | −\$281,222 |
-| CC B | 300 | 271.07 | 300 | 2.411 | \$22,509 |
-| Solar C, no CSO | 0 | 0 | 50 | 4.167 | \$38,904 |
+| Gas A, tripped | 400 | 361.43 | 0 | −30.119 | −\$105,417 |
+| CC B | 300 | 271.07 | 300 | 2.411 | \$8,438 |
+| Solar C, no CSO | 0 | 0 | 50 | 4.167 | \$14,583 |
 
-   - Gas A over 2 hours: −\$6.75m, against a monthly base payment of 400,000 kW × \$3.58 = \$1.432m.
-   - Stop-loss, reading "maximum clearing price" as the \$14.525 starting price (my reading): 400,000 × 14.525 = \$5.81m. Net month: **−\$4.378m**. Annual limit: 3 × 4.378 = \$13.13m.
-   - Break-even: a resource at zero output with BR 0.9 loses a full year of FCA 18 base payment in 5.11 hours.
-   - Cap effect: load plus reserves 29,680 on CSO 28,000 is a raw BR of 1.06, capped to 1.0. With 1,500 MW of under-performance and 3,180 MW of over-performance, credits exceed charges by 1,680 MW. If the shortfall is scaled pro rata (my assumption), the effective rate on over-performance is 9,337 × 1,500 / 3,180 = **\$4,404/MWh**.
+   - Gas A over 2 hours: −\$2.53m, against a monthly base payment of 400,000 kW × \$3.58 = \$1.432m. Net month: **−\$1.098m**.
+   - Stop-loss, reading "maximum clearing price" as the \$14.525 starting price (my reading): 400,000 × 14.525 = \$5.81m. This event does not reach it; that takes 4.59 hours of outage. Largest net monthly loss: 5.81 − 1.432 = \$4.378m. Annual limit: 3 × 4.378 = \$13.13m.
+   - Break-even: a resource at zero output with BR 0.9 loses a full year of FCA 18 base payment in 13.64 hours. At the old rate it was 5.11.
+   - Cap effect: load plus reserves 29,680 on CSO 28,000 is a raw BR of 1.06, capped to 1.0. With 1,500 MW of under-performance and 3,180 MW of over-performance, credits exceed charges by 1,680 MW. If the shortfall is scaled pro rata (my assumption), the effective rate on over-performance is 3,500 × 1,500 / 3,180 = **\$1,651/MWh**.
 6. **Published data.** ISO Express "historical capacity scarcity condition summaries" in the FCM section **[P]**, rate on the FCM parameters page. A Capacity Scarcity Condition occurred on 2025-06-24, and some resources hit monthly stop-loss limits; none has hit the annual one **[P]** — [PfP deck](https://www.iso-ne.com/static-assets/documents/100036/a04j_2026_06_09-11_mc_rc_carsa_interactions_pfp_presentation.pdf).
 7. **Turkish counterpart.** Same as 5.1. The structural similarity worth noting: Turkey's zero-balance mechanism (baseline section 10) also circulates deviation charges, but into TEİAŞ's account rather than directly to over-performers.
 
@@ -2404,14 +2408,14 @@ $$Monthly_r=CSO_r\times P_{clear}+\sum_t CPP_{r,t}$$
 Code: PJM example in `d_pjm_rpm.py`, ISO-NE in `e_other_markets.py`, both listed above.
 
 ### Inferences
-- **Most of the capacity price in these markets is a performance bond.** At \$9,337/MWh, a New England resource risks a year's FCA 18 revenue in about 5 hours of absence. So the expected scarcity exposure, not fixed cost, is often what a competitive offer prices. ISO-NE's own memo builds offers that way.
+- **Withdrawn 2026-12-28: "most of the capacity price in these markets is a performance bond".** It rested on ISO-NE's old rate. At \$3,500/MWh a New England resource loses a year's FCA 18 revenue in about 14 hours of absence, not 5. Six expected scarcity hours at BR 0.9 are worth \$1.575/kW-month against a \$3.58 clearing price. Scarcity exposure is still part of a competitive offer, and ISO-NE's own memo builds offers that way.
 - **A BR above 1 charged units for MW they could never produce.** That was the argument FERC accepted in January 2026. Capping fixes that unfairness but breaks PfP's self-funding, since over-performers then bear the gap.
 - **MRI accreditation raises the BR.** Lower CSO in the denominator pushes it to the cap more often, which is why ISO-NE's cap debate moved with CAR-SA. Accreditation and penalty design are one problem.
 - **Turkey punishes hourly and lightly, the US rarely and heavily.** KÜPST runs on every deviation. PAI runs only in declared emergencies, at about 850 times the unit charge in the baseline's example (\$3,130 against 170 TL, or \$3.67). A Turkish reform importing PAI would change what plants hedge.
 - **Exports matter.** PJM noted during Elliott that flooring net imports at zero holds generators to serving neighbours too. That is relevant to any interconnected market with a performance scheme.
 
 ### Gaps
-- PJM's §10A(e) tariff text still says Net CONE "for the LDA and Delivery Year". Manual 18 §8.4A and §9.1.10 say RTO Net CONE after 2025/26, and its revision note calls that a fix "to reflect RTO instead of LDA net CONE from previous tariff change". The tariff outranks the manual, yet the manual is the later statement. I compute with RTO values and flag this as unresolved.
+- PJM's §10A(e) tariff text still says Net CONE "for the LDA and Delivery Year". Manual 18 §8.4A and §9.1.10 say RTO Net CONE after 2025/26, and its revision note calls that a fix "to reflect RTO instead of LDA net CONE from previous tariff change". The tariff outranks the manual, yet the manual is the later statement. I compute with RTO values. Settled 2026-12-28: FERC accepted one RTO-wide rate from 2026/27 (190 FERC ¶ 61,088, ER25-682, 2025-02-14). The posted §10A(e) page, read on 2026-12-28, still carries the old LDA wording.
 - ISO-NE III.13.7.2 rule text, the exact monthly stop-loss definition, the compliance algorithm for scaling credits, and the outcome of the EL25-106 compliance filing.
 - Elliott's final resolved settlements after complaints. The figures here are as of May to June 2023 billing.
 - Totals for the 2025-06-24 ISO-NE event.

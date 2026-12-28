@@ -6,7 +6,7 @@ pillars: [grid-fundamentals]
 tags: [pillar/grid-fundamentals]
 status: solid
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -377,7 +377,7 @@ Use the monitor's $3,539.7 million for PJM's H1 total [[Transmission Congestion|
 - PJM activated demand response on nine days in 2026, and 15 days across 2025-26 against eight days in 2015-24 ([PJM, Oct. 15, 2026](https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/)).
 - PJM capacity prices: $28.92 (2024/25), $269.92 (2025/26), $329.17 (2026/27), $333.44 (2027/28) and $325.00/MW-day (2028/29), the third straight clear at the cap. The July 14, 2026 auction procured 149,181.6 MW including [[Fixed Resource Requirement|FRR]], 6,831.3 MW below the requirement, for a 14.7% total [[Planning Reserve Margin|reserve margin]] against a 20% target. New or uprated supply was 524.7 MW. Uncapped, PJM simulates $554.72/MW-day, and $776.69 in [[Commonwealth Edison|ComEd]] ([PJM BRA report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf)).
 - The 2029/30 auction runs Dec. 9-15, 2026 under the same collar ([PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf); [POWER](https://www.powermag.com/pjms-2028-2029-capacity-auction-falls-short-of-reliability-standard-for-second-straight-year/)). Posted parameters show a forecast peak of 171,916 MW, up 3.6%, and a [[Reliability Requirement|reliability requirement]] of 158,712 MW, up 1.7% ([PJM 2029/30 parameters report](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf)).
-- [[Reliability Backstop Procurement]]: on Sept. 29, 2026 [[Federal Energy Regulatory Commission|FERC]] accepted PJM's proposal but suspended it to Feb. 28, 2027, subject to refund, with a [[Paper Hearing|paper hearing]] and a [[Federal Power Act Section 206|Section 206]] proceeding ([196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf)). PJM filed an amended proposal Oct. 29 with launch Mar. 1, 2027, bids closing Mar. 28 and results May 10. Costs follow Large Load growth ([PJM, Oct. 29, 2026](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)).
+- [[Reliability Backstop Procurement]]: on Sept. 29, 2026 [[Federal Energy Regulatory Commission|FERC]] accepted PJM's proposal but suspended it to Feb. 28, 2027, subject to refund, with a [[Paper Hearing|paper hearing]] and a [[Federal Power Act Section 206|Section 206]] proceeding ([196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf)). PJM announced an amended proposal on Oct. 29 and filed it on Nov. 9 as ER27-454 ([PJM answer, p. 1](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf)), with launch Mar. 1, 2027, bids closing Mar. 28 and results May 10. Costs follow Large Load growth ([PJM, Oct. 29, 2026](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/)).
 - PJM published its first accepted [[Expedited Interconnection Track]] projects on Oct. 7, 2026: two [[ENGIE]] batteries (1,660 MW) and a gas upgrade, more than 2,100 MW [[Installed Capacity Rating|nameplate]] in total, for mid-2029 ([PJM, Oct. 8, 2026](https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects/)).
 
 ### Reliability record and rules
@@ -404,7 +404,7 @@ Use the monitor's $3,539.7 million for PJM's H1 total [[Transmission Congestion|
 - On Oct. 9, 2026 FERC accepted PJM's [[Large Load]] definition and registry but rejected its [[Interim Resource Adequacy Service]], finding that provisions "appear to dictate which retail customers taking retail service will be curtailed" ([197 FERC ¶ 61,019](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf)).
 - SPP has approved [[High Impact Large Load]] processes and Conditional HILL Service, a [[Non-Firm Transmission Service|non-firm service]] for up to seven years ([Foley](https://www.foley.com/insights/publications/2026/06/ferc-issues-six-tailored-show-cause-orders-to-accelerate-large-load-interconnection/)).
 - Texas: [[Greg Abbott|Gov. Abbott]] ordered a full audit of the [[Interconnection Queue|interconnection queue]] on Aug. 3 ([POWER](https://powermag.com/abbott-orders-full-audit-of-texas-data-center-interconnection-queue-threatens-to-deny-grid-access/)). EIA calls it a moratorium ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=68084)), and CBRE calls it a pause expiring by year-end, with 44 GW of large loads holding conditional capacity ([CBRE](https://www.cbre.com/insights/reports/summer-2026-us-energy-market-review)).
-- The Senate permitting bill [[Bipartisan American Affordability and Jobs Act|BAAJA]] would make computational loads above 20 MW pay both for new lines and for use of the existing grid. It was a bill, not law, as of Oct. 29, with a Senate vote set for Nov. 9 ([Latitude Media](https://www.latitudemedia.com/news/are-data-centers-ready-to-pay-double-to-unclog-the-grid/)).
+- The permitting bill [[Bipartisan American Affordability and Jobs Act|BAAJA]] became Public Law 119-155 on Dec. 3, 2026 ([National Archives](https://www.archives.gov/federal-register/laws/current.html)). By Mar. 3, 2027 FERC must revise its 1994 transmission pricing policy and propose a rule, so that data center customers pay the embedded cost and a reasonable assessment of the incremental cost ([enrolled text, § 2107(a)(3)](https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm)). The bill was reported at 20 MW and up in October ([Latitude Media](https://www.latitudemedia.com/news/are-data-centers-ready-to-pay-double-to-unclog-the-grid/)), but that section has no MW threshold. FERC is to define the eligible customer.
 
 ### Federal emergency orders
 
@@ -529,7 +529,7 @@ Where the evidence points: the value is real when weather differs between region
 
 | Date | Event | Source |
 |---|---|---|
-| Nov. 9, 2026 | PJM [[Fixed Resource Requirement\|FRR]] capacity plan, DR sell offer plan and final [[Distributed Energy Resource\|DER]] plan deadlines. Senate vote on [[Bipartisan American Affordability and Jobs Act\|BAAJA]] | [PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf); [Latitude Media](https://www.latitudemedia.com/news/are-data-centers-ready-to-pay-double-to-unclog-the-grid/) |
+| Nov. 9, 2026 | PJM [[Fixed Resource Requirement\|FRR]] capacity plan, DR sell offer plan and final [[Distributed Energy Resource\|DER]] plan deadlines. Senate vote on [[Bipartisan American Affordability and Jobs Act\|BAAJA]], as scheduled | [PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf); [Latitude Media](https://www.latitudemedia.com/news/are-data-centers-ready-to-pay-double-to-unclog-the-grid/) |
 | Nov. 10, 2026 | Next EIA STEO | [EIA](https://www.eia.gov/outlooks/steo/) |
 | Nov. 14, 2026 | Campbell's order expires, the first renewal since its first order was vacated | [DOE](https://www.energy.gov/articles/energy-secretary-keeps-coal-fired-generation-operational-midwest) |
 | Nov. 16, 2026 | PJM show-cause response, or a [[Federal Power Act Section 205\|Section 205]] filing in its place. Answers due Dec. 16 | [196 FERC ¶ 61,214](https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf) |
@@ -537,6 +537,7 @@ Where the evidence points: the value is real when weather differs between region
 | About mid-November 2026 | NERC Winter Reliability Assessment, not yet posted on Nov. 1. Last year's was dated November 2025 | [NERC WRA 2025-26](https://www.nerc.com/globalassets/our-work/assessments/nerc_wra_2025.pdf) |
 | Nov. 24, 2026 | Electric Power Monthly | [EIA](https://www.eia.gov/electricity/monthly/) |
 | Dec. 1, 2026 | New [[NERC Standard BAL-003-2\|BAL-003]] operating year | [NERC](https://www.nerc.com/globalassets/who-we-are/standing-committees/rstc/rs/ba-fro-allocations-for-oy2026.pdf) |
+| Dec. 3, 2026 | BAAJA approved as Public Law 119-155 | [National Archives](https://www.archives.gov/federal-register/laws/current.html) |
 | Dec. 5, 2026 | One year of [[Real-Time Co-Optimization\|RTC+B]] | [Yes Energy](https://www.yesenergy.com/blog/6-months-in-review-ercot-rtcb) |
 | Dec. 9-15, 2026 | PJM 2029/30 auction window, results Dec. 22 | [PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf) |
 | By Dec. 31, 2026 | NERC [[Computational Load\|computational load]] filing at FERC | [POWER](https://www.powermag.com/ferc-orders-mandatory-nerc-reliability-standards-for-data-center-and-other-computational-loads/) |
@@ -544,7 +545,8 @@ Where the evidence points: the value is real when weather differs between region
 | About Dec. 2026 to Jan. 2027 | NERC LTRA. The 2025 edition arrived Jan. 29, 2026 | [POWER](https://www.powermag.com/nerc-warns-long-term-grid-reliability-risks-mounting-from-surging-demand-lagging-resources) |
 | Feb. 24 to Mar. 2, 2027 | PJM 2027/28 [[Incremental Auction\|third incremental auction]], results Mar. 9 | [PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf) |
 | Feb. 28, 2027 | Suspended backstop tariff takes effect, subject to refund | [196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf) |
-| Mar. 1 to May 10, 2027 | Backstop opens Mar. 1, bids close Mar. 28, target set Apr. 28, results May 10. All depend on FERC acting on the amended filing | [PJM, Oct. 29, 2026](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/) |
+| Mar. 1 to May 10, 2027 | Backstop opens Mar. 1, bids close Mar. 28, target set Apr. 28, results May 10. All depend on FERC acting on the amended filing of Nov. 9 (ER27-454), which PJM asks for by Jan. 29, 2027 | [PJM, Oct. 29, 2026](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/); [PJM answer, pp. 1-2](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf) |
+| Mar. 3, 2027 | FERC's revised transmission pricing policy and proposed rule for data centers due | [Enrolled text, § 2107(a)(3)](https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm) |
 | May 12-18, 2027 | PJM 2030/31 auction, results May 25 | [PJM schedule](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.pdf) |
 
 The list is PJM-heavy because [[Midcontinent Independent System Operator|MISO]], [[Southwest Power Pool|SPP]], NYISO, [[ISO New England|ISO-NE]], CAISO and FERC open-meeting calendars were not retrieved. PJM's schedule is a live workbook and can move.
@@ -713,3 +715,6 @@ Items marked "lead only" were read only up to a paywall. Items marked "snippet" 
 117. [[ISO New England]], Key Grid and Market Stats, read Nov. 1, 2026. https://www.iso-ne.com/about/key-stats/
 118. Resmî Gazete No. 33405, regulation amending the DUY, Oct. 19, 2026. https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-2.pdf
 119. Resmî Gazete No. 33405, EPDK Decisions 14907-14913, Oct. 19, 2026. https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-9.pdf
+120. Bipartisan American Affordability and Jobs Act of 2026, Public Law 119-155, H.R. 2347, enrolled text. https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm
+121. National Archives, Office of the Federal Register, public laws of the current session, read Dec. 28, 2026. https://www.archives.gov/federal-register/laws/current.html
+122. PJM, answer in ER27-454, Dec. 22, 2026. https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261222-er27-454-000.pdf

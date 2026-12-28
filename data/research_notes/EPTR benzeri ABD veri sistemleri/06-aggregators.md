@@ -15,7 +15,7 @@ Limits of this pass, stated first because they shape everything below:
 ## What is the closest US counterpart of eptr2, and how do gridstatus and the hosted GridStatus.io API work inside?
 
 ### Takeaway
-The closest counterpart is a pair from one company. `gridstatus` is the eptr2-shaped open client, reaching ten sources (nine grid operators plus EIA) through 527 `get_*` methods, while the hosted Grid Status API with `gridstatusio` has the eptr2-shaped call, `get_dataset(id, start, end)`. Neither has eptr2's cost calculators, CLI, MCP server or agent skills, but both go past eptr2 on version handling and archive access, because the US has no single EPTR to wrap.
+The closest counterpart is a pair from one company. `gridstatus` is the eptr2-shaped open client, reaching ten sources (nine grid operators plus EIA) through 527 `get_*` methods, while the hosted Grid Status API with `gridstatusio` has the eptr2-shaped call, `get_dataset(id, start, end)`. Neither has eptr2's cost calculators, CLI or agent skills, and the hosted side's MCP server needs an account (corrected 2026-12-28), but both go past eptr2 on version handling and archive access, because the US has no single EPTR to wrap.
 
 ### Cited Findings
 
@@ -164,7 +164,7 @@ client.get_dataset("ercot_fuel_mix", start="2024-06-01", end="2024-06-02", limit
 #### CLI and MCP
 
 - **CLI: none shipped.** Neither package has a `[project.scripts]` section **[P]** — [gridstatus pyproject](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/pyproject.toml), [gridstatusio pyproject](https://github.com/gridstatus/gridstatusio/blob/409698c85c5726239532c350b66a8f868b4c5dde/pyproject.toml). The closest thing is a developer script with `list` and `describe`, run from a checkout through `uv run gridstatus/ercot_api/ercot_api.py` **[P]** — [ERCOT API README](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/ercot_api/README.md)
-- **MCP: none found.** Negative results **[L]**: `mcp.gridstatus.io` does not resolve; GitHub `gridstatus/gridstatus-mcp` and `gridstatus/gridstatusio-mcp` return 404; PyPI `gridstatus-mcp` returns 404; npm `gridstatus-mcp` and `@gridstatus/mcp` return 404. The docs index has no MCP entry **[P]** — [docs index](https://docs.gridstatus.io/llms.txt)
+- **MCP: Grid Status runs a hosted server.** Corrected 2026-12-28 from "none found". The address is `https://api.gridstatus.io/mcp`, you sign in with an account, and the page lists 14 tools, including dataset queries and read-only SQL, limited to the data in your plan **[P]** — [Grid Status docs, MCP server](https://docs.gridstatus.io/developers/ai-agents/mcp-server.md). An anonymous call returned 401 **[L]**. No open-source MCP server was found. Older negative results, 2026-11-01 **[L]**: `mcp.gridstatus.io` does not resolve; GitHub `gridstatus/gridstatus-mcp` and `gridstatus/gridstatusio-mcp` return 404; PyPI `gridstatus-mcp` returns 404; npm `gridstatus-mcp` and `@gridstatus/mcp` return 404. The docs index had no MCP entry on that day **[P]** — [docs index](https://docs.gridstatus.io/llms.txt)
 - **Agent surface it does have.** `llms.txt`, an `ai-plugin.json` manifest, an RFC 9727 `api-catalog`, a public OpenAPI spec, and a docs question interface **[L]** — [llms.txt](https://gridstatus.io/llms.txt), [ai-plugin.json](https://www.gridstatus.io/.well-known/ai-plugin.json), [api-catalog](https://www.gridstatus.io/.well-known/api-catalog)
 - A "Grid Status Labs" early-access programme started 2025-09-25, with no public list of what is in it **[P]** — [changelog](https://docs.gridstatus.io/changelog/september-2025/25-september-release-grid-status-labs.md)
 
@@ -198,7 +198,7 @@ Sources **[P]** — [LMP Dataset Overviews](https://docs.gridstatus.io/data-guid
 | ERCOT | SCED, typically every 5 minutes | `ercot_lmp_by_bus`, `ercot_lmp_by_settlement_point` | Each run | Not the settlement price |
 | ERCOT | 15-minute settlement point price, from LMPs plus adders | `ercot_spp_real_time_15_min` | After the interval | Settlement price |
 | ERCOT | SCED-RTD indicative pass | `ercot_indicative_lmp_by_settlement_point` | Every 5 minutes, next 12 intervals | Forecast |
-| NYISO | Real-Time Commitment (RTC), every 15 minutes, 2.5-hour look-ahead | `nyiso_lmp_real_time_15_min` | Each run | Advisory beyond the binding start |
+| NYISO | Real-Time Commitment (RTC), every 15 minutes, ten points over 2 h 15 min ([MST 2.18](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf); 4.4.1.1 says two and a half hours) | `nyiso_lmp_real_time_15_min` | Each run | Advisory beyond the binding start |
 | NYISO | Real-Time Dispatch (RTD) | `nyiso_lmp_real_time_5_min` | About 5 minutes; off-interval runs possible | Used in settlement |
 | PJM | Real-time 5-minute, all location types | `pjm_lmp_real_time_5_min`. In gridstatus: feed `rt_fivemin_hrl_lmps`, falling back to `rt_unverified_fivemin_lmps` when empty | Verified feed is "delayed ~25 minutes" per the code | `row_is_current` selects the latest version on the first feed |
 | PJM | "Settlements Verified" for aggregate and zonal PNodes | `pjm_settlements_verified_lmp_5_min`, `pjm_settlements_verified_lmp_hourly` | Not stated | Used for settlement; no `Bus` location type |
@@ -279,7 +279,7 @@ All three give the same 26.89, which is what a single system energy price with n
 
 **4. ERCOT congestion is a proxy.** ERCOT's data has "lack of LMP components"; Grid Status shows congestion as the price at a location minus the hub, and "ERCOT ignores losses" **[P]** — [guide](https://docs.gridstatus.io/data-guides/lmp-dataset-overviews.md). Illustrative: node 35.00, hub 30.00, proxy +5.00. This is not an operator figure.
 
-**5. ERCOT's capped and uncapped pair.** Since 2026-08-27 (NPRR1290, NPRR1323) files carry `CappedLMP` and uncapped values. The two "differ only when the price would exceed the Value of Lost Load" **[P]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
+**5. ERCOT's capped and uncapped pair.** Since 2026-08-28 (NPRR1290, NPRR1323) files carry `CappedLMP` and uncapped values. The two "differ only when the price would exceed the Value of Lost Load" **[P]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
 
 **6. Block pricing.** `/block-pricing/{iso}` gives "the time-weighted average price for the block" per day plus `MTD` and month columns, with `pct_change` against the prior period and day-ahead, real-time and DART dataset IDs **[P]** — [OpenAPI](https://api.gridstatus.io/openapi.json). DART means day-ahead minus real-time, a spread with no Turkish equivalent as a published series.
 
@@ -556,7 +556,7 @@ eptr2 column from the [baseline](00-baseline-eptr2.md) at v1.4.0 unless noted.
 | Imbalance or settlement cost calculators | 23 advertised, 54 public functions, dated per-hour rule table | None: zero `def calculate`, zero "imbalance", zero "4CP" in non-test code **[P, my grep]** | ERCOT 4CP Monitor application; no calculator endpoint in the spec **[P]** | Commercial only: Yes Energy PowerCore, Power Settlements SettleCore |
 | Local archive | None in public code. `to_csv` and `to_excel` exports exist, no `parquet`, `sqlite` or `duckdb` in `src` **[P, my grep]** — [17acad6](https://github.com/Tideseed/eptr2/tree/17acad60b84bdaa09eff42156d7e5e5d62a7c72b/src/eptr2) | `save_to` removed in 0.37.0; `load_folder` remains | Bulk CSV about 1 TB, Snowflake, `/csv-exports` | PUDL S3, DuckDB, Zenodo DOIs |
 | CLI | 12 subcommands | None shipped; developer script for ERCOT | None | AWS CLI on PUDL's bucket |
-| MCP server | 18 tools, 2 resources, open | None found | None found | Yes Energy, GridTracker, both commercial |
+| MCP server | 18 tools, 2 resources, open | None found | Hosted, account sign-in, 14 tools (corrected 2026-12-28) | Yes Energy, GridTracker, both commercial |
 | Agent skills | 7, plus Agent Plugin | None for users | `llms.txt`, `ai-plugin.json`, RFC 9727 catalog | PUDL Agent Skill, experimental |
 | As-of or vintage queries | No generic form; `kgup-v1` against `kgup` | `Publish Time` columns per dataset | Yes, full grammar | Yes Energy, Tyba |
 | Rate-limit handling | No 429 retry | Per-source backoff | Retries 429 and 5xx | |
@@ -568,11 +568,11 @@ eptr2 column from the [baseline](00-baseline-eptr2.md) at v1.4.0 unless noted.
 ### Inferences
 - **The calculator gap is the headline.** gridstatus has none of what makes eptr2 special, and it is structurally unlikely to add it. Its stated scope is fetching data.
 - **What a US cost layer would compute** is different from KÜPST. The candidates visible in these sources are ERCOT 4CP exposure and the 15-minute settlement point price with its adders. The per-ISO notes should supply the formulas. There is no single imbalance formula: each operator has its own settlement rules, which is both why it is hard and why nobody open has done it.
-- **MCP is contested at the top, not the bottom.** Two commercial vendors have it, launch dates unknown, and I found no open server for ISO market data.
+- **MCP is contested at the top, not the bottom.** Three commercial vendors have it, Grid Status among them (corrected 2026-12-28), launch dates unknown, and I found no open server for ISO market data.
 - **Correction to the brief:** it lists a local archive among the eptr2 features to compare. The public package does not have one.
 
 ### Gaps
-- Whether Grid Status plans a CLI or MCP. I found no statement. Its Labs programme is opaque.
+- Whether Grid Status plans a CLI. I found no statement. Its MCP server exists, see the 2026-12-28 correction above. Its Labs programme is opaque.
 - Whether any unpublished or GitHub-only MCP wrapper of gridstatus exists. Exact-name lookups cannot rule that out.
 - What the ERCOT 4CP Monitor computes in detail. I read its title only.
 
@@ -587,7 +587,7 @@ Raw data access is crowded at the paid end and held by one strong open project a
 - gridstatus's 0.37.0 release alone lists fixes on all of MISO, NYISO, PJM, CAISO, ERCOT, SPP, AESO, EIA, ISO-NE and IESO **[P]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
 - Paid coverage is deep: Yes Energy claims 90,000+ nodes and 175M+ rows a day **[P, vendor claim]** — [PowerSignals](https://www.yesenergy.com/products/power-signals), [DataSignals](https://www.yesenergy.com/products/datasignals)
 - Non-test code in gridstatus has no calculator **[P, my grep]** — [source tree](https://github.com/gridstatus/gridstatus/tree/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus)
-- Both MCP servers found are commercial **[P]** — [Yes Energy AI](https://www.yesenergy.com/solutions/yes-energy-ai), [GridTracker MCP](https://www.gridtracker.io/mcp)
+- All three MCP servers found are commercial **[P]** — [Yes Energy AI](https://www.yesenergy.com/solutions/yes-energy-ai), [GridTracker MCP](https://www.gridtracker.io/mcp), [Grid Status docs, MCP server](https://docs.gridstatus.io/developers/ai-agents/mcp-server.md)
 - Price corrections as first-class data exist in gridstatus only for ERCOT and CAISO among the feeds I read **[P]** — [ercot.py](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/ercot.py), [caiso.py](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/caiso/caiso.py)
 - The open client dropped its own file output in 0.37.0 **[P]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md)
 - Several gridstatus operator paths need local certificate bundles and weakened TLS to work at all **[P]** — [base.py](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/gridstatus/base.py)
@@ -598,7 +598,7 @@ Raw data access is crowded at the paid end and held by one strong open project a
 |---|---|---|---|
 | New multi-ISO fetch client | Yes | gridstatus is BSD, free and years ahead on edge cases. The changelog shows a large recurring maintenance load | Do not build. Depend on it, or contribute |
 | New hosted normalized API | Yes | Grid Status, Yes Energy and others. Needs an archive you do not own | Do not build |
-| MCP server and CLI over gridstatus | Open | No shipped CLI, no open MCP. Low cost, since gridstatus does the hard part. But Grid Status could ship one quickly, and licensing of hosted data is unknown | Good small entry; low defensibility |
+| MCP server and CLI over gridstatus | Open | No shipped CLI, no open MCP. Low cost, since gridstatus does the hard part. But Grid Status already hosts an MCP server for its account holders, and licensing of hosted data is unknown | Good small entry; low defensibility |
 | Agent skills for US markets | Open | PUDL's covers filings, not markets | Good, cheap, pairs with the above |
 | Settlement and charge calculators | Open | Zero open options found; commercial tools sold as workflow. Mirrors eptr2's "cost layer is the real moat" | Best fit for Tideseed's existing skill |
 | As-of ledger of prices and corrections | Partly open | Hosted has the query, vendors sell vintaging, no open equivalent. Needs continuous collection from day one, since history cannot be backfilled | Valuable, slow to accrue |
@@ -644,7 +644,7 @@ Aggregators moved from fetching data to analytics and agent access, while the un
 | 2026-07-07 | gridstatusio 0.16.0: polars, Python return formats, `get_dataset_metadata`. Free plan row limit stated as 500k | [P] [gridstatusio CHANGELOG](https://github.com/gridstatus/gridstatusio/blob/409698c85c5726239532c350b66a8f868b4c5dde/CHANGELOG.md) |
 | 2026-07-08 | Shift factor exports, Enterprise only | [P] [changelog](https://docs.gridstatus.io/changelog/july-2026/8-july-add-shift-factor-exports-to-application-and-api.md) |
 | 2026-08-15 | PUDL skill last updated | [P] [SKILL.md](https://raw.githubusercontent.com/catalyst-cooperative/agent-skills/main/skills/pudl/SKILL.md) |
-| 2026-08-27 | ERCOT price columns renamed `Capped*`, uncapped values added; 2026-09-01 for correction files | [P] [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md) |
+| 2026-08-28 (corrected 2026-12-28 from ERCOT's NPRR pages; the changelog says 08-27) | ERCOT price columns renamed `Capped*`, uncapped values added; 2026-09-01 for correction files | [P] [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md) |
 | 2026-08-28, 09-18 | PJM Constraints and Outages Map, PJM Outage Explorer | [P] [docs index](https://docs.gridstatus.io/llms.txt) |
 | 2026-09-15 | PJM bus model update exposes stale Data Miner pages | [P] [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/e464ba1ffd9ecfa9ee3a3242ad27288e98fe01d3/CHANGELOG.md) |
 | 2026-09-25 | SPP 23:00 mid-term load file changes | [P] same |

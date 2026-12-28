@@ -25,7 +25,7 @@ as_of: '2026-11-04'
 sources:
 - https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip
 - https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf
-- https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip
+- https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip
 - https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf
 - https://www.pjm.com/directory/merged-tariffs/oa.pdf
 - https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf
@@ -89,9 +89,9 @@ How each market writes it:
 
 | Market | Published identity | Reference | Source |
 |---|---|---|---|
-| [[Midcontinent Independent System Operator\|MISO]] | $LMP_i=MEC_r+MLC_i+MCC_i$, with $MLC_i=-MLSF_i\times MEC_r$ | Load-distributed [[Reference Point\|reference bus]]; $MEC_r=\sum_i D_i LMP_i/\sum_i D_i$ (eq. 5-9) | [BPM-002 r26 §5.1.1, eq. 5-1 to 5-11](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) |
+| [[Midcontinent Independent System Operator\|MISO]] | $LMP_i=MEC_r+MLC_i+MCC_i$, with $MLC_i=-MLSF_i\times MEC_r$ | Load-distributed [[Reference Point\|reference bus]]; $MEC_r=\sum_i D_i LMP_i/\sum_i D_i$ (eq. 5-9) | [BPM-002 r27 §5.1.1, eq. 5-1 to 5-11](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) |
 | NYISO | $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$, $\gamma_{Ci}=-\sum_k GF_{ik}\mu_k$ | Fixed bus: Marcy 345 kV | [NYISO MST §2.18, §17.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) |
-| [[Southwest Power Pool\|SPP]] | $LMP_i=MEC_b+MLC_i+MCC_i$, $MCC_i=-\sum_k Sens_{ik}SP_k$ | Distributed load bus by [[Balancing Authority\|balancing area]] | [Marketplace Protocols 120a §4.5.3.1](https://www.spp.org/Documents/78066/Integrated%20Marketplace%20Protocols%20120a.zip) |
+| [[Southwest Power Pool\|SPP]] | $LMP_i=MEC_b+MLC_i+MCC_i$, $MCC_i=-\sum_k Sens_{ik}SP_k$ | Distributed load bus by [[Balancing Authority\|balancing area]] | [Marketplace Protocols 121 §4.5.3.1, PDF pp.225-226](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) |
 | [[PJM Interconnection\|PJM]] | System energy + congestion + [[Marginal Loss Component\|marginal loss price]] | Load-weighted reference that "varies with the distribution of load" | Words in [OA Sch. 1 §2.5(c)](https://www.pjm.com/directory/merged-tariffs/oa.pdf); split in [Manual 11, pp.13, 22](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
 | [[ISO New England\|ISO-NE]] | Energy + congestion + marginal loss | One energy component across all locations each hour (live check) | [Market Rule 1 III.2.5(a)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf) |
 | [[Electric Reliability Council of Texas\|ERCOT]] | LMP only in the public LMP report; no component fields | Not read | [ERCOT public API spec](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json) |
@@ -106,7 +106,7 @@ The formula is the textbook result of spot pricing theory ([Bohn, Caramanis and 
 - **Congestion surplus.** Load pays $\sum_i \mathrm{LMP}_i d_i$ and generators receive $\sum_i \mathrm{LMP}_i g_i$. Their difference is $\sum_k \mu_k F_k$, the [[Congestion Revenue|congestion revenue]] that funds [[Financial Transmission Right|FTRs]].
 - **Loss surplus.** With quadratic line losses, $\sum_i LF_i P_i=2L$, so charging every MW at the marginal loss rate collects about twice the actual cost of losses, and the excess is refunded. NYISO calls this over-collection "residual loss payments" ([MST §17.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf)). Note 17 confirms the factor of two for quadratic losses with no binding constraint.
 
-**Hourly and 5-minute prices.** Real-time LMPs are computed every 5 minutes. MISO's hourly LMP is the time-weighted average of the 5-minute ex-post prices, with a missing interval's weight moved to a neighbour (BPM-002 §9.1.5.1), and MISO load settles on that hourly value ([MS-OP-029 r59, PDF pp.190, 193](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)). PJM load submits hourly MWh, so it effectively pays the simple hourly mean of 5-minute prices ([PJM Manual 28 §1A.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf); `17-verification-calc-a.md`, C1 and C2).
+**Hourly and 5-minute prices.** Real-time LMPs are computed every 5 minutes. MISO's hourly LMP is the time-weighted average of the 5-minute ex-post prices, with a missing interval's weight moved to a neighbour (BPM-002 §9.1.5.1), and MISO load settles on that hourly value ([MS-OP-029 r61, PDF pp.190, 193](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)). PJM load submits hourly MWh, so it effectively pays the simple hourly mean of 5-minute prices ([PJM Manual 28 §1A.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf); `17-verification-calc-a.md`, C1 and C2).
 
 ## Why It Matters
 
@@ -165,7 +165,7 @@ The PJM, NYISO, SPP and CAISO field names come from open-source client code and 
 
 - **"The LMP is the marginal unit's offer."** Only with no [[Transmission Congestion|binding constraint]]. Behind a constraint it is a combination of offers and can exceed all of them, as bus 3 does at \$60.
 - **"The [[Marginal Congestion Component|congestion component]] measures congestion at a node."** It measures congestion relative to the chosen reference. Move the reference and a node's congestion component changes sign while its LMP does not.
-- **"NYISO congestion has the same sign as everyone else's."** The tariff writes $\gamma_{Ci}=-\sum GF_{ik}\mu_k$, but NYISO posts congestion with the opposite sign: LBMP = energy + loss − posted congestion. Note 17 upgrades this from client code to NYISO training material, still secondary; no live row was tested.
+- **"NYISO congestion has the same sign as everyone else's."** The tariff writes $\gamma_{Ci}=-\sum GF_{ik}\mu_k$, but NYISO posts congestion with the opposite sign: LBMP = energy + loss − posted congestion. NYISO's LBMP training deck says so (pp. 8 and 32). Tested 2026-12-28 on EIA's copies of NYISO's zone prices: only the reversed sign gives every zone the same energy price, in 9,312 of 9,312 congested day-ahead hours (January 2024 to June 2025) and 37,327 of 37,327 real-time intervals of 2025 ([EIA day-ahead file](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv)).
 - **"Hub prices are what load pays."** Hubs are trading references. Load pays zone or nodal prices, and in [[Electric Reliability Council of Texas|ERCOT]]'s West zone in 2025 that was \$4.65 above the system average.
 - **"The hourly real-time price is only for reference."** [[Midcontinent Independent System Operator|MISO]] load settles on it, and [[PJM Interconnection|PJM]] load effectively does (note 17, C2).
 - **"The \$2,000 cap caps the LMP."** It caps offers. Congestion, losses and [[Scarcity Pricing|shortage pricing]] can take the LMP higher.
@@ -173,7 +173,7 @@ The PJM, NYISO, SPP and CAISO field names come from open-source client code and 
 ## Source Conflicts and Limits
 
 - **[[PJM Interconnection|PJM]]'s formula.** PJM's Operating Agreement defines the components in words, and the split is in Manual 11, but note 10 found PJM's equation in neither M11 nor the OA. The [[Reference Point|reference bus]] description rests on the monitor's report ([2025 SOM §11](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec11.pdf)).
-- **[[Southwest Power Pool|SPP]] version.** Note 10 cites Protocols v120a, which carries pending changes. Note 17 says to cite v120 for rules in force, and spot-checked that the LMP identity paragraphs carry no tracked changes. The link above is v120a.
+- **[[Southwest Power Pool|SPP]] version.** Note 10 cites Protocols v120a, which carries pending changes. The version in force since 2026-11-03 is 121, linked above. Its LMP section reads the same as in v120.
 - **[[Electric Reliability Council of Texas|ERCOT]] and [[California Independent System Operator|CAISO]].** ERCOT's Nodal Protocols and CAISO's tariff could not be opened from the research machine on 2026-11-01. ERCOT's 15-minute [[Settlement Point|settlement point]] price formula is unconfirmed beyond its structure: after [[Real-Time Co-Optimization|real-time co-optimization]] went live on 2025-12-05 the [[Operating Reserve Demand Curve|ORDC]] adder was replaced by [[Ancillary Service|ancillary service]] demand curves and the shortage value sits inside the LMP, with the [[Reliability Deployment Price Adder]] kept (note 10, Calculation 9).
 - **The foundations are cited from metadata.** Note 10 did not read Schweppe et al. or Hogan; the wholesale-design audit checked the sign conventions against Bohn, Caramanis and Schweppe 1984 and found no error.
 - **Podcast figures.** No mined episode yet explains how an LMP is computed; the podcast items above are claims about price outcomes, and two come from speakers arguing for a remedy or a fuel. `kb evidence query "locational marginal price"` returned seven items as of 2026-11-04.

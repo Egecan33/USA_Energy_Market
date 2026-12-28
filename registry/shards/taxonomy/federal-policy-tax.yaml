@@ -129,7 +129,7 @@ concepts:
     definition: "A contractual right of a specified foreign entity over production, output, data, access, operation or licensed technology that makes the payer a foreign-influenced entity."
   - name: Publicly Traded Entity Exception
     aliases: [public company carve-out]
-    definition: "The rule switching off foreign-controlled and foreign-influenced ownership, officer and debt tests for regularly traded entities and their 80%-owned subsidiaries."
+    definition: "The rule giving regularly traded entities narrower foreign-controlled and foreign-influenced tests instead of the usual ones. Subsidiaries owned at least 80% get the foreign-influenced part. It is not an exemption."
   - name: Material Assistance Cost Ratio
     aliases: [MACR]
     definition: "The share of a facility's total direct costs of manufactured products that does not come from prohibited foreign entities."
@@ -260,10 +260,10 @@ concepts:
     definition: "The FAA review of tall structures, with a Pentagon check, that now gates onshore wind projects."
   - name: Project Certainty
     aliases: [permit certainty, permitting certainty]
-    definition: "The BAAJA title that bars agencies from revoking or altering permits and adds remedies for developers."
+    definition: "The BAAJA title, law since Dec. 3, 2026, that bars agencies from revoking or altering permits outside listed exceptions and adds court remedies for developers (§§ 1401-1403)."
   - name: Disparate Treatment Claim
     aliases: [disparate treatment suit]
-    definition: "A BAAJA cause of action for a pattern of agency bias against a project type, with damages of 50-100% of expected construction costs."
+    definition: "A BAAJA cause of action, law since Dec. 3, 2026, for a pattern of agency bias against a project type, with damages of 50-100% of expected construction costs (§ 1402)."
   - name: Offshore Lease Buyout
     aliases: [lease buyout, lease refund, offshore lease refund]
     definition: "A federal payment to refund an offshore wind lease bid, with reinvestment in other energy projects."
@@ -429,7 +429,7 @@ entities:
   - name: Bipartisan American Affordability and Jobs Act
     kind: law
     aliases: [BAAJA]
-    note: "The Senate permitting bill with a cloture vote set for Nov. 9, 2026."
+    note: "Permitting law, Public Law 119-155, approved Dec. 3, 2026. It ends the DOE corridor condition for FERC line permits, requires regional and interregional planning, and has data centers pay embedded and incremental grid costs."
   - name: SPEED Act
     kind: law
     aliases: [H.R. 4776]
@@ -449,7 +449,7 @@ entities:
   - name: National Historic Preservation Act
     kind: law
     aliases: [NHPA]
-    note: "Section 106 review is a federal touch point, and BAAJA would change it."
+    note: "Section 106 review is a federal touch point. BAAJA, law since Dec. 3, 2026, narrowed what counts as an undertaking and an adverse effect (§ 2301(b))."
   - name: Outer Continental Shelf Lands Act
     kind: law
     aliases: [OCSLA]
@@ -681,7 +681,7 @@ entities:
   - name: American Council on Renewable Energy
     kind: organization
     aliases: [ACORE]
-    note: "A renewable trade group that supports BAAJA."
+    note: "A renewable trade group that supported BAAJA before it became law."
   - name: Alliance for American Solar Manufacturing and Trade
     kind: organization
     aliases: []
@@ -701,7 +701,7 @@ entities:
   - name: Southern Environmental Law Center
     kind: organization
     aliases: [SELC]
-    note: "Warns that BAAJA's full-capacity language could block pollution rules."
+    note: "Warned that the BAAJA bill's full-capacity language could block pollution rules. The enacted text says normal capacity (§ 1401)."
   - name: Bipartisan Policy Center
     kind: organization
     aliases: [BPC]

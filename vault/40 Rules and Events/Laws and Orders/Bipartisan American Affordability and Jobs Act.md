@@ -19,8 +19,10 @@ tags:
 - pillar/transmission-interconnection
 status: seed
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 sources: []
 ---
 
-> Senate permitting bill that would make data centers pay for new lines and existing grid use, with a vote set for Nov. 9, 2026.
+> Permitting law, Public Law 119-155, approved Dec. 3, 2026. It ends the DOE corridor condition for FERC line permits, requires regional and interregional planning, and has data centers pay embedded and incremental grid costs.
+
+Status, 2026-12-28: approved Dec. 3, 2026 ([National Archives](https://www.archives.gov/federal-register/laws/current.html)). In the [enrolled text](https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm) the terms sit in Division B, Title I: FERC line permits (§ 2101), planning (§ 2103), a ban on a federal [[Right of First Refusal|right of first refusal]] for lines selected in regional or interregional plans for cost allocation, except as a FERC order in effect provides (§ 2105), one interconnection and planning process (§ 2106) and data center costs (§ 2107). FERC owes its first two actions by Mar. 3, 2027 (§ 2107(a)(3)) and June 1, 2027 (§ 2103).

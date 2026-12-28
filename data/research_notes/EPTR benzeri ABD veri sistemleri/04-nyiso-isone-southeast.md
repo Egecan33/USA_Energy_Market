@@ -52,7 +52,7 @@ All `prod.nysdi.com` and `etariff.biz` requests above used normal system DNS and
 
 **Card N3: Decision Support System.** I could not open anything. `dss.nyiso.com` has a public DNS answer, and no document I read describes the system. Treated as unconfirmed under Gaps.
 
-**Card N4: ICAP results.** `icap.nyiso.com` points to `icap.prod.nysdi.com`, which refused the connection **[X]**. The client pulls monthly capacity market reports from yearly document folders, `nyiso.com/documents/20142/{year_code}`, with a hand-kept table of year codes through 2026 (56195933 for 2026) **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py). The market has three auctions and four localities **[S]** — same. Rules: LSEs must take part in the ICAP Spot Market Auction, and the ISO buys against a demand curve **[P]** — [MST 5.14.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). Spot averaged $6.25/kW-month in NYC and $3.37 elsewhere in Q1 2026 **[S]** — [Q1 2026 monitor report](https://www.potomaceconomics.com/wp-content/uploads/2026/07/NYISO-Quarterly-Report_2026Q1_revised_7-20-2026.pdf).
+**Card N4: ICAP results.** `icap.nyiso.com` points to `icap.prod.nysdi.com`, which refused the connection **[X]**. The client pulls monthly capacity market reports from yearly document folders, `nyiso.com/documents/20142/{year_code}`, with a hand-kept table of year codes through 2026 (56195933 for 2026) **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py). The market has three auctions **[S]** — same. Corrected 2026-12-28 from "four localities": there are three Localities, Zone J, Zone K and the G-J group, plus the statewide area **[P]** — [MST 2.12](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). Rules: LSEs must take part in the ICAP Spot Market Auction, and the ISO buys against a demand curve **[P]** — [MST 5.14.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). Spot averaged $6.25/kW-month in NYC and $3.37 elsewhere in Q1 2026 **[S]** — [Q1 2026 monitor report](https://www.potomaceconomics.com/wp-content/uploads/2026/07/NYISO-Quarterly-Report_2026Q1_revised_7-20-2026.pdf).
 
 **Report catalogue (names from client code [S], meaning from tariff [P] where stated)** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py)
 
@@ -77,7 +77,7 @@ All `prod.nysdi.com` and `etariff.biz` requests above used normal system DNS and
 - Security Constrained Unit Commitment, SCUC, sets day-ahead LBMPs. "By 11 a.m." the ISO posts the schedule, and "All schedules shall be considered proprietary" (4.2.5, 17.1).
 - Real-Time Dispatch, RTD, runs every five minutes over five time points. Only the first is binding and the rest are advisory (17.1.2.1.1).
 - RTD sets real-time LBMPs, and Real-Time Commitment, RTC, can set them at proxy buses under certain conditions (17.1).
-- RTC runs every 15 minutes over a 2.5-hour horizon and commits quick-start units and schedules external transactions **[S]** — [2025 monitor report](https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf).
+- RTC runs every 15 minutes over ten points, 15 minutes apart. Corrected 2026-12-28: MST 2.18 gives a period of two hours and fifteen minutes, while MST 4.4.1.1 and the monitor say two and a half hours **[P]** — [MST](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf). It commits quick-start units and schedules external transactions **[S]** — [2025 monitor report](https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf).
 - A daily real-time file mixes rows: 5-minute RTD up to the latest interval, then 15-minute RTC after it **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py).
 
 **IDs** 
@@ -96,8 +96,8 @@ All `prod.nysdi.com` and `etariff.biz` requests above used normal system DNS and
 
 **Time and file traps** **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py)
 - Files carry a `Time Zone` column of EDT or EST where present. Otherwise the repeated hour must be inferred per location.
-- Only the last 7 days are plain CSV. Older days sit in the monthly zip.
-- The load forecast is published the day before at 7:55 a.m.
+- About the last ten days are plain CSV. Older days sit in the monthly zip **[P]** — [MIS list P-2A](https://mis.nyiso.com/public/P-2Alist.htm), ten daily files on 2026-12-28 (corrected 2026-12-28 from 7 days, the client's figure).
+- The load forecast is published daily. NYISO's list shows stamps between 07:10 and 08:25 EST from 2026-12-18 to 2026-12-28 **[P]** — [MIS list P-7](https://mis.nyiso.com/public/P-7list.htm) (corrected 2026-12-28 from "7:55 a.m.", the client's figure).
 - Some columns labelled MWH are really MW.
 - BTM solar estimates arrive about 8 hours after the operating day.
 - The congestion column sign is inverted. See the calculations section.
@@ -108,7 +108,7 @@ All `prod.nysdi.com` and `etariff.biz` requests above used normal system DNS and
 - **EPTR comparison.** `All schedules shall be considered proprietary` is the opposite of KGÜP. Prices are richer than Turkey, unit plans far poorer.
 
 ### Gaps
-- **No live NYISO data file was read.** So I could not confirm column names, delay after the hour, retention, whether MIS still updates, or the sign of the congestion column first-hand.
+- **No live NYISO data file was read.** So I could not confirm column names, delay after the hour or retention first-hand. Update 2026-12-28: the congestion sign is confirmed, see the sign trap in the calculations section. MIS still updates `isolf` and the two behind-the-meter files, by NYISO's own list pages, read from another network ([P-7](https://mis.nyiso.com/public/P-7list.htm)).
 - **DSS.** I could not confirm what it holds, whether it needs an account, or whether it still runs. The two NYISO searches I got did not address it.
 - **`api.nyiso.com`.** A hostname exists. I do not know if it is a public API.
 - **Bid data file names.** The tariff sets the rule, and the catalogue lists "bid data", but I could not confirm the paths.
@@ -218,7 +218,7 @@ Those are brackets, not exact floors.
 | Fri 10-16 | 10-17 00:07 | Mon 10-19 12:38 | 28,968 | 0 | 0 |
 | Thu 10-15 | 10-16 00:07 | 10-16 11:50 | 27,761 | 0 | 0 |
 
-The Hub never changed. Final came on the next business day in 9 of 10 samples, while Monday 10-26 took until Wednesday. An earlier sample, 10-01, finalized at 16:30 on 10-02. Saturday 10-24 and Sunday 10-25 finalized on Monday 10-26. Two days joined on fewer rows, and I did not trace why.
+The Hub never changed. Final came on the next business day in 9 of 10 samples, while Monday 10-26 took until Wednesday. An earlier sample, 10-01, finalized at 16:30 on 10-02. Saturday 10-24 and Sunday 10-25 finalized on Monday 10-26. Two days joined on fewer rows because their preliminary files lack whole hours: HE17 and HE18 on 10-20, HE14 on 10-15. Each missing hour is 1,207 rows, and the final files have all 24 hours **[L]** ([10-20](https://www.iso-ne.com/static-transform/csv/histRpts/rt-lmp/lmp_rt_prelim_20261020.csv), [10-15](https://www.iso-ne.com/static-transform/csv/histRpts/rt-lmp/lmp_rt_prelim_20261015.csv), traced 2026-12-28).
 
 **Correction rules** **[P]** — [Market Rule 1](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf)
 - RT prices post as provisional. Final comes "as soon as practicable" and "shall not exceed five business days" (III.2.9A(a)).
@@ -332,7 +332,7 @@ Public reports required **[P]** — [Market Rules V](https://southeastenergymark
 | Content | Hourly demand forecast, demand, net generation, interchange, generation by fuel, raw and imputed and adjusted, 65 columns. No price | [L] same |
 | Size, delay | 32.4 MB, 178,437 rows. Modified 2026-11-01 15:42 GMT; last demand row ended 00:00 local that day, so about 14 to 15 hours old at my check | [L] same |
 | Access | Bulk file open. A sibling test in this session got `API_KEY_MISSING` from the API, so API needs a free key | [L] |
-| Check | Demand = net generation − interchange: SOCO 21,761 − 2,080 = 19,681, exact; DUK and FPL exact; TVA off by 1 MW | [L] same |
+| Check | Demand = net generation − interchange: it depends on the balancing authority. From 1 July to 27 December 2026 it was exact in all 4,297 SOCO hours, 4,271 of 4,272 DUK hours and 4,273 of 4,295 FPL hours, but in only 279 of 4,297 TVA hours, and TVA was more than 100 MW off in 1,555. Corrected 2026-12-28 from "TVA off by 1 MW", which was one row | [L] same, file dated 2026-12-27 |
 | Trap | UTC offset differs by BA for the same local midnight: SOCO and TVA 05:00 UTC, DUK and FPL 04:00 UTC | [L] same |
 
 **Card S7: EIA ICE hub data.** Republished from ICE, updated biweekly. EIA's text says seven major hubs, while its table lists eight regions: New England Mass Hub, PJM West, Indiana Hub, ERCOT North, Mid-C, NP-15, Palo Verde, SP-15. EIA's table has **no Southeast entry and no New York entry**. Mass Hub, Mid-C, Palo Verde, PJM West, SP15-1 date from 2001 **[P]** — [EIA wholesale page](https://www.eia.gov/electricity/wholesale/)
@@ -462,7 +462,7 @@ Fast-start units that bid flexible get start-up and minimum generation costs add
 - Congestion: −(−0.20 × 50) = +10.00
 - LBMP = 40 − 1.20 + 10.00 = **48.80**
 
-**Sign trap.** The tariff adds γᶜ. But the client says: "In NYISO raw data, a negative congestion number means a higher LMP", so it flips the sign to get LMP = Energy + Loss + Congestion **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py). So in that example the file would show about −10.00. I could not check a live file.
+**Sign trap.** The tariff adds γᶜ. But the client says: "In NYISO raw data, a negative congestion number means a higher LMP", so it flips the sign to get LMP = Energy + Loss + Congestion **[S]** — [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py). So in that example the file would show about −10.00. Confirmed 2026-12-28. NYISO's LBMP deck writes LBMP = Energy + Loss − Congestion **[P]** — [deck, pp. 8 and 32](https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6), read from another network. EIA's copy of the real-time zone prices agrees: in all 37,327 five-minute intervals from 2025-01-01 to 2025-06-23 where congestion differed between zones by at least 5 cents, only the reversed sign gave all 11 zones the same energy price within 2 cents **[L]** — [2025 Q1](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q1.csv), [2025 Q2](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_rt_5min_zones_2025Q2.csv). Day-ahead gives the same result in all 9,312 such hours from 2024-01-01 to 2025-06-24 **[L]** — [2025](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2025.csv), [2024](https://www.eia.gov/electricity/wholesalemarkets/csv/nyiso_lmp_da_hr_zones_2024.csv).
 
 **Zones** **[P]** — [MST 17.1.5](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf): each zone's energy, loss and congestion components are load-weighted averages of load bus components, with weights summing to one. Illustrative: buses at 48.80 and 42.00 with weights 0.6 and 0.4 give 0.6 × 48.80 + 0.4 × 42.00 = **46.08**.
 
@@ -507,7 +507,7 @@ Sources: [DA file](https://www.iso-ne.com/static-transform/csv/histRpts/da-lmp/W
 | HE19 | 60.5567 | 60.56 | −0.0033 | 40.29 to 74.19 |
 | HE20 | 43.7208 | 43.72 | +0.0008 | 38.16 to 54.20 |
 
-The simple mean lands within a cent, but HE17 is not a plain rounding of it, so "integrated" may hide a small component-level step. Sources: [5-min file](https://www.iso-ne.com/static-transform/csv/histRpts/5min-rt-final/lmp_5min_20261029_16-20.csv), [hourly file](https://www.iso-ne.com/static-transform/csv/histRpts/rt-lmp/lmp_rt_final_20261029.csv)
+The simple mean lands within a cent, but HE17 is not a plain rounding of it, so "integrated" hides a component-level step. Resolved 2026-12-28: energy, congestion and loss are each averaged over the 12 intervals and rounded to a cent, then added. That reproduced all 9,656 location-hours checked, HE17 to HE20 on 2026-10-15 and 2026-10-29 **[L]**. Sources: [5-min file](https://www.iso-ne.com/static-transform/csv/histRpts/5min-rt-final/lmp_5min_20261029_16-20.csv), [hourly file](https://www.iso-ne.com/static-transform/csv/histRpts/rt-lmp/lmp_rt_final_20261029.csv)
 
 #### 5. Zonal price, ISO-NE
 
@@ -653,7 +653,7 @@ Illustrative: Bid 40, Offer 30, seller losses 1.00, buyer losses 0.50: 35 + ½ �
 
 ### Inferences
 - **Layer 3 is much thinner here than in Turkey.** Using the baseline's three layers, US energy prices are all layer 1 (optimized). Reserves are close to layer 2 (administered curves in shortage), and there is almost no layer 3 tariff-style energy charge. eptr2's cost calculators have no direct US twin; their nearest analogs are NCPC allocation and PfP.
-- **The strike floor changed the product.** With the strike near $270 against an expected Hub of $50 to $75, expected close-out cost fell from about $5 to about zero in the sampled rows. So what suppliers sell moved from a near-the-money option to a tail option.
+- **The strike floor changed the product.** With the strike near $270 in late October 2026 against an expected Hub that never passed $73.26 in the days checked, expected close-out cost fell from about $5 to about zero in the sampled rows. So what suppliers sell moved from a near-the-money option to a tail option.
 - **The strike is not simply expected Hub + $10 in these columns.** See Gaps.
 - **A PfP rate that fell 62.5% on 2026-09-01** changes the value of winter availability. Any model holding $9,337 is wrong from this date.
 
@@ -733,7 +733,7 @@ Sources for this section are those already cited: NYISO names from [gridstatus](
 | eptr2 key | NYISO | ISO-NE | Southeast |
 |---|---|---|---|
 | `rt-cons` | `pal` 5-min zonal; `palIntegrated` hourly | `fiveminutesystemload`, `hourlysystemdemand`, `fiveminuteestimatedzonalload` with BTM solar | EIA-930 demand, hourly |
-| `load-plan` | `isolf`, published 7:55 a.m. D-1 | `reliabilityregionloadforecast` 09:11 for D+1; `hourlyloadforecast`, `sevendayforecast` | EIA-930 demand forecast |
+| `load-plan` | `isolf`, published daily between 07:10 and 08:25 EST ([MIS list P-7](https://mis.nyiso.com/public/P-7list.htm), read 2026-12-28) | `reliabilityregionloadforecast` 09:11 for D+1; `hourlyloadforecast`, `sevendayforecast` | EIA-930 demand forecast |
 | `uecm` | Not confirmed by name | `whlsecost/hourly` RTLO, M+1 | Form 714 hourly, yearly |
 | `st-uecm`, `su-uecm` | None | None | None found. EIA-861 is annual |
 | `long-term-demand-forecast` | Gold Book | CELT Report, named in the Information Policy | Form 714 forecast |
@@ -809,7 +809,7 @@ ISO-NE changed the most: day-ahead ancillary services (March 2025), the end of f
 | 2026-09-16 | NYISO | Att. B and 4.4 restated under ER26-2567-002; Rate Schedules 3 and 4 under ER25-2382-002 | [P] page stamps; filings unread |
 | 2026-10-01 | NYISO | OASIS front end file last modified | [L] [oasis.prod.nysdi.com](https://oasis.prod.nysdi.com/) |
 | 2026-10-01 | ISO-NE | Market Rule pages under ER26-3379-000 | [P] page stamps; filing unread |
-| 2026-10-12 | NYISO | `isolf` stops on MIS, per client comment | [S] [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py) |
+| 2026-10-12 | NYISO | The client reads `isolf` from the new host, because its comment says MIS stopped. NYISO's own list shows `isolf` updated on MIS on 2026-12-28 at 07:15 EST, so MIS has not stopped (corrected 2026-12-28) | [S] [gridstatus](https://raw.githubusercontent.com/gridstatus/gridstatus/main/gridstatus/nyiso.py); [P] [MIS list P-7](https://mis.nyiso.com/public/P-7list.htm) |
 | 2026-10-22, 10-23 | ISO-NE | GMM columns appear on delivery 10-22 (floor 0.00); floor live 10-23 at $270.17 | [L] strike files |
 | 2026-10-28 | NYISO | MST 4.1 restated, ER26-3648-000 | [P] page stamp; filing unread |
 | 2026-11-01 | ISO-NE | Market Rule 1 and Appendix F stamped ER26-105-000. US standard time returns, first 25-hour file | [P], [L] |
@@ -826,7 +826,7 @@ ISO-NE changed the most: day-ahead ancillary services (March 2025), the end of f
 - **A one-line warning for a Tideseed US product**: these rules change often, by docket, with page-level effective dates, which is the same pattern as Turkey's dated parameter table. A dated per-tariff table is the right design.
 
 ### Gaps
-- **Effective date conflict on the strike floor.** Data shows it live for delivery on 2026-10-23, while the rule page carries "November 1, 2026 – Docket No. ER26-105-000", and the reform filing is ER26-3176-000. I could not open FERC to resolve this, so I cannot say which docket added the floor. FERC's order on ER26-3176 is unread.
+- **Effective date conflict on the strike floor.** Data shows it live for delivery on 2026-10-23, while the rule page carries "November 1, 2026 – Docket No. ER26-105-000", and the reform filing is ER26-3176-000. Resolved 2026-12-28: FERC accepted the floor in ER26-3176-000 on 2026-09-14, effective 2026-10-22 **[P]** — [196 FERC ¶ 61,198, P 20 and 62](https://www.iso-ne.com/static-assets/documents/100039/er26-3176-000.pdf). The floor is set daily and was $161.13 for delivery on 2026-12-28 **[L]**.
 - **What ER26-105-000 changed.** It stamps most of Market Rule 1 and Appendix F, and I did not identify its subject.
 - **Each NYISO docket's subject.** Stamps prove a page changed, not why.
 - **NYISO's own notice on the MIS retirement** and any cutover dates. The evidence is client code only.

@@ -1,6 +1,6 @@
 # US natural gas and fuel markets: how they price, settle and feed power prices
 
-State of knowledge as of 2026-11-01. Written for a reader who knows PTF, SMF and eptr2 well and US gas markets little. Turkish references come from `00-baseline-eptr2.md` unless a source is given.
+State of knowledge as of 2026-11-01, corrected in part on 2026-12-28 from the [lesson audit](../audits/lessons-2026-12-28-gaz.md): TGP FT-A rates, EPNG tiers, the bidweek window, the NYMEX final settlement, the Gas Daily midpoint, PJM Manuals 11 and 15, the Evening nomination times, the heating oil inputs of Calculation 6.5, and the ERCOT, CAISO, MISO and SPP rows. Written for a reader who knows PTF, SMF and eptr2 well and US gas markets little. Turkish references come from `00-baseline-eptr2.md` unless a source is given.
 
 Evidence tags:
 - **[P]** read directly this session in a primary source: tariff, CFR, Federal Register, exchange contract specification, operator manual, Turkish regulation.
@@ -12,7 +12,7 @@ Five limits apply to everything below.
 
 1. **The WebSearch budget ran out after three queries.** The harness said not to route around it, and I did not. Everything here came from direct fetches of URLs I already had, from links on primary pages, from govinfo citation links, or from single-record lookups (Federal Register document JSON, Crossref by DOI). The context-mode server dropped mid-run and a hook then blocked WebFetch, so requests went through Python in the shell. The request log is at the end of the last question.
 2. **Several primary hosts refused access (HTTP 403):** `cmegroup.com`, `ferc.gov`, `spglobal.com`, `naturalgasintel.com`, `socalgas.com`, `pge.com`, `sdge.com`, `1line.williams.com` and the Energy Transfer posting sites. `etariff.ferc.gov` timed out. `oasis.caiso.com` and `mis.nyiso.com` do not resolve from this network. I treated each as a refusal and did not try a browser, proxy or archive.
-3. **What that costs.** CME Rule Chapter 220 itself was not read, S&P's index methodology was not read, and California OFO rules were not read. The Henry Hub final settlement method and the exact Inside FERC and Gas Daily algorithms are marked as unconfirmed where they appear. These are the largest holes in this note.
+3. **What that costs.** The current CME Rule Chapter 220, S&P's current index methodology and California OFO rules were not read. The Henry Hub final settlement and the Inside FERC and Gas Daily methods come from older texts that CFTC posts (2007 to 2016), and each is dated where it appears. These are the largest holes in this note.
 4. **Four filed tariffs stand in for the interstate pipeline system:** Tennessee Gas Pipeline (TGP), Southern Natural (SNG), El Paso Natural Gas (EPNG) and Colorado Interstate Gas (CIG). All four came from Kinder Morgan's own posting site. Rules differ pipeline by pipeline, so these are examples, not a national rule.
 5. **The brief's Turkish terms need correcting.** GÖP is the electricity day-ahead market, not a gas market. Spot gas is SGP, run on the STP platform. GFM is VGP: EPİAŞ's English site labels it "GFM" [P] — [EPİAŞ English pages](https://www.epias.com.tr/en/announcements/market/regarding-the-futures-natural-gas-market-operating-principles-and-procedures/).
 
@@ -46,7 +46,7 @@ where $q_{extra}$ is in Dth/h. With $h_e$ counted from 9:00 a.m. CCT: Intraday 1
 | Cycle (all CCT) | Nomination leaves shipper | Received by pipeline | Quick response | Confirmations | Scheduled quantities | Flow starts | Bumps interruptible? |
 |---|---|---|---|---|---|---|---|
 | Timely (D-1) | 1:00 p.m. | 1:15 p.m. | 1:30 p.m. | 4:30 p.m. | 5:00 p.m. | 9:00 a.m. D | No prior flow to bump |
-| Evening (D-1) | 6:00 p.m. | Not read | Not read | Not read | 9:00 p.m. | 9:00 a.m. D | Yes, interruptible only |
+| Evening (D-1) | 6:00 p.m. | 6:15 p.m. | 6:30 p.m. | 8:30 p.m. | 9:00 p.m. | 9:00 a.m. D | Yes, interruptible only |
 | Intraday 1 (D) | 10:00 a.m. | 10:15 a.m. | 10:30 a.m. | 12:30 p.m. | 1:00 p.m. | 2:00 p.m. | Yes |
 | Intraday 2 (D) | 2:30 p.m. | 2:45 p.m. | 3:00 p.m. | 5:00 p.m. | 5:30 p.m. | 6:00 p.m. | Yes |
 | Intraday 3 (D) | 7:00 p.m. | 7:15 p.m. | 7:30 p.m. | 9:30 p.m. | 10:00 p.m. | 10:00 p.m. | No: "Bumping is not allowed" |
@@ -57,11 +57,13 @@ The Evening row's bumping rule is in Order 809: bumping of interruptible service
 
 | Power market | Day-ahead gate | Results | Slack to Timely 1:00 p.m. CCT | Evidence |
 |---|---|---|---|---|
-| PJM | 11:00 EPT | By 13:30 EPT "or as soon as practicable thereafter" | 30 minutes | [P] [Manual 11 rev. 137, 2026-07-28, p.12](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
+| PJM | 11:00 EPT | By 13:30 EPT "or as soon as practicable thereafter" | 30 minutes | [P] [Manual 11 rev. 138, effective 2026-12-01, p.12](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) |
 | NYISO | 5:00 a.m. EPT | By 11:00 EPT | 180 minutes | [P] gate: [Market Services Tariff §4.2.1.1, published 2026-10-29](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf); [P-r] results: `04-nyiso-isone-southeast.md` |
 | ISO-NE | 10:30 a.m. EPT | About 13:00 EPT | About 60 minutes | [P-r] `04-nyiso-isone-southeast.md`, Market Rule 1 III.1.10.1A |
-| SPP | 09:30 CPT | Not confirmed | Not computed | [P-r] `02-ercot-spp.md` |
-| ERCOT, MISO, CAISO | Not confirmed here | Not confirmed here | Not computed | ERCOT blocked; MISO and CAISO not read |
+| SPP | 09:30 CPT | Schedules by 13:00 CPT, prices after that | 0 minutes at the limit | [P] [Protocols 121, 2026-11-03, §4.3.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) |
+| MISO | 10:30 EPT | 13:30 EPT, preliminary (ex-ante) | 30 minutes | [P] [BPM-002 r27, 2026-09-30, Exhibit 2-1](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) |
+| ERCOT | 10:00 CPT | By 13:30 CPT | −30 minutes at the limit: Timely closes first | [P-r] [Nodal Protocols Section 4, 2026-12-01, 4.5.1(1), p. 4-85; 4.5.2(1), (2), p. 4-90](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx) |
+| CAISO | 10:00 PPT | 13:00 PPT | −120 minutes: Timely closes first | [P-r] [tariff Appendix A, 2026-05-29, "Market Close", PDF p. 128](https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf); [BPM for Market Instruments v96, 2026-12-07, PDF pp. 37-38](https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc) |
 
 NYISO also takes fuel price updates in its bid: "By 4:45 a.m. on the day prior to the Dispatch Day, all Customers ... shall submit Bids that include revised fuel type or fuel price information" **[P]** — [NYISO MST §4.2.1.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf).
 
@@ -163,15 +165,14 @@ print("Sm3 per MMBtu:", round(sm3_per_mmbtu, 3), "| gas day quantity Sm3:", roun
 - **The next data product in the US is the new category.** A public, machine-readable scheduled quantity per power plant is close to a US `ng-tr-*` plus plant join. If pipelines post it uniformly, it may be the first national view of gas-fired plant nominations, by cycle. This depends on how much each pipeline posts, since the standard lists "examples of the data that could be posted".
 
 ### Gaps
-- ERCOT, MISO and CAISO day-ahead gates and results times were not confirmed. ERCOT's site is blocked here and the other two manuals were not read.
-- Exact wording of NAESB 1.3.2 for the Evening cycle was cut off in my extract, so the three middle columns of that row are blank. NAESB's own standards are paid documents and were not read.
+- NAESB's own standards are paid documents and were not read. The Evening row's three middle times were filled in on 2026-12-28 from the TGP tariff, GT&C Art. IV §2(d), effective 2016-04-01.
 - Intrastate pipelines (Texas in particular) are outside Part 284's nomination rule. Their timelines were not checked.
 - The weekend and holiday package: NERC says "gas purchase close dates precede the weekend" [P-r, natural-gas.md], and ICE quotes spot deals as volume per day times days in the contract **[P]**, but I found no primary source stating the three-day Friday trade for Saturday through Monday flow. From memory only [S].
 
 ## How are Henry Hub futures settled, how does basis work, and how are indices such as Inside FERC and Gas Daily formed?
 
 ### Takeaway
-NYMEX Henry Hub stops trading three business days before the delivery month and is the anchor every other contract settles against, but its exact final-settlement algorithm could not be read here. Basis is local index minus NYMEX final, cash-settled on ICE against Inside FERC's bidweek index. Daily risk is cash-settled against Gas Daily, and FERC sets minimum standards on these private surveys without running them. Turkey's GRF is simpler: a published volume-weighted average of exchange trades, with no survey.
+NYMEX Henry Hub stops trading three business days before the delivery month and is the anchor every other contract settles against. Its final settlement is the volume-weighted average of trades from 2:00 to 2:30 p.m. on the last trading day, as CFTC described it in 2007. Basis is local index minus NYMEX final, cash-settled on ICE against Inside FERC's bidweek index. Daily risk is cash-settled against Gas Daily, and FERC sets minimum standards on these private surveys without running them. Turkey's GRF is simpler: a published volume-weighted average of exchange trades, with no survey.
 
 ### Cited Findings
 
@@ -187,12 +188,13 @@ $VM_t$ is variation margin in USD, $Invoice$ the delivery payment in USD, $q_{da
 
 $T_{last}$ is the third business day before the first calendar day of the delivery month.
 
-3. **Source.** I could not read [CME Rule Chapter 220](https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/2/220.pdf) (403). Instead:
+3. **Source.** I could not read the current [CME Rule Chapter 220](https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/2/220.pdf) (403). Instead:
    - Contract size 10,000 MMBtu **[P-r]** — CFTC Commitments of Traders, via [natural-gas.md](../natural-gas.md).
    - ICE's look-alike takes "Settlement price" on the "Last scheduled trading day of the NYMEX Henry Hub Natural Gas Futures Contract", and itself stops "Three Business Days prior to the first calendar day of the Contract Period" **[P]** — [ICE Henry LD1 spec, 2026-11-01](https://www.ice.com/api/productguide/spec/6590258/pdf).
    - The sister physical contract's rule text, filed with the CFTC on 2012-02-09: "No trades ... shall be made after the third business day prior to the first day of the delivery month"; "Delivery shall be made free-on-board ('F.O.B.') at the long position holder's interconnection point at the Henry Hub"; "The final settlement price shall be the basis for delivery"; "All deliveries shall be at as uniform an hourly and daily rate of flow over the course of the delivery month as is possible"; Sabine Pipe Line Co. issues the Henry Hub confirmations; payment falls on "the twentieth day of the month following the delivery month" **[P]** — [NYMEX Submission 12-044, Chapter 1156](https://cftc.gov/stellent/groups/public/@rulesandproducts/documents/ifdocs/rul020912nymex003.pdf).
    - That chapter is for the 2,500 MMBtu MNG contract and is 14 years old. It aggregates into NG, so I treat it as the closest readable text, not as Chapter 220.
-   - **Not confirmed:** how $S_{final}$ is computed. From memory it is a volume-weighted average over the last 30 minutes of the last trading day [S]. No document I could read states this.
+   - Delivery rule 220104 of Chapter 220, as filed in 2016: F.O.B. at the buyer's interconnection at Henry Hub, by flow, by displacement or by transfer inside the hub **[P]** — [NYMEX Submission 16-080, Appendix A, 2016-07-11](https://www.cftc.gov/sites/default/files/filings/ptc/16/07/ptc071216nymexdcm001.pdf), read 2026-12-28.
+   - How $S_{final}$ is computed: the volume-weighted average of trades executed from 2:00 to 2:30 p.m., the closing range, on the expiry day **[P]** — [CFTC release 5359-07, 2007-07-25](https://www.cftc.gov/PressRoom/PressReleases/5359-07), read 2026-12-28. This describes 2006 contracts. CME's current settlement procedure was not read.
 
 4. **How it differs between markets.**
 
@@ -222,19 +224,20 @@ $T_{last}$ is the third business day before the first calendar day of the delive
 
 1. **What it produces, who pays.** One price per location per month, in USD/MMBtu. Physical deals "at index" and ICE basis contracts settle on it, so buyers and sellers across the system pay it. It is a private survey, not an exchange price.
 
-2. **Formula.** Assumed general form, not S&P's text. Let fixed-price trades $(p_i, v_i)$ and physical basis trades $(b_j, v_j)$ be reported for next-month delivery at the location, and let $S_{final}$ be the NYMEX final:
+2. **Formula.** General form, following Platts' [2009 letter to CFTC](https://www.cftc.gov/sites/default/files/idc/groups/public/@lrfederalregister/documents/frcomment/09-013c003.pdf) and its [July 2013 methodology guide](https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/swapsubmissioncmegas11-6-13.pdf), PDF pp. 13-16. Let fixed-price trades $(p_i, v_i)$ and physical basis trades $(b_j, v_j)$ be reported for next-month delivery at the location, and let $S_{final}$ be the NYMEX final:
 
 $$p_j^{conv} = S_{final} + b_j, \qquad I = \frac{\sum_i p_i v_i + \sum_j p_j^{conv} v_j}{\sum_i v_i + \sum_j v_j}$$
 
-$I$ is in USD/MMBtu and $v$ in MMBtu/day. The conversion step and the exact NYMEX reference are from memory [S].
+$I$ is in USD/MMBtu and $v$ in MMBtu/day. The NYMEX reference is the final closing value of the expiring contract, and a basis deal counts only if its differential was agreed on one of the first three days of bidweek **[P]** — 2013 guide, PDF p. 13.
 
 3. **Source.** What is confirmed:
-   - "Bidweek is a time frame occurring during the last five business days of every month at which most next-month contracts are traded" **[P]** — [FERC Revised Policy Statement, 87 FR 25237, fn. 42](https://www.govinfo.gov/link/fr/87/25237?link-type=pdf).
+   - "Bidweek is a time frame occurring during the last five business days of every month at which most next-month contracts are traded" **[P]** — [FERC Revised Policy Statement, 87 FR 25237, fn. 42](https://www.govinfo.gov/link/fr/87/25237?link-type=pdf). The window that sets an index can be shorter: since autumn 2021 several index developers use three days, usually ending on the day the NYMEX contract expires **[P]** — same, ¶39, read 2026-12-28.
    - "Fixed-price natural gas transactions" means "fixed-price next-day delivery, fixed-price next-month delivery, and physical basis transactions (for next-month delivery)" **[P]** — same, fn. 5.
    - Physical basis trades in bidweek "are a significant aspect of wholesale natural gas markets and utilize or could contribute to the formation of price indices" **[P]** — same.
    - Developers must publish "Total volume, the number of transactions, the high/low range of prices, and the weighted average price" **[P]** — same, ¶11. That is the regulator's text behind the volume-weighted form.
    - Published heading used in settlement: "Monthly Bidweek Spot Gas Prices (\$/MMBtu): Southwest: Waha : Index" **[P]** — [ICE Waha Basis spec](https://www.ice.com/api/productguide/spec/6590171/pdf).
-   - S&P's methodology itself returned 403, so outlier rules, minimum data rules and the exact basis conversion are **not confirmed**.
+   - Platts used basis deals east of the Rocky Mountains, but not at the Permian points, so Waha was a fixed-price index **[P]** — 2013 guide, PDF p. 13. The volume-weighted average is the starting point. Below 25,000 MMBtu/day or five trades, editors may publish an assessment, or no price **[P]** — same, PDF p. 16.
+   - S&P's current guide returned 403, so these rules are confirmed as of 2013, not today.
 
 4. **How it differs between markets.** Publishers differ. TGP cash-outs use NGI's "Daily Gas Price Index" **[P]**; SNG averages NGI weekly postings with the Inside F.E.R.C. first-of-month "Index" **[P]** — [SNG GT&C §14.1(d)](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=SNG&fname=SNG_EntireTariff.pdf). FERC's tests for an index used in a tariff, as adopted in 2022: monthly indices need, over 180 continuous days of the last 365, an average of 25,000 MMBtu/day, or ten transactions a month, or ten counterparties a month **[P]** — [87 FR 25237 ¶92](https://www.govinfo.gov/link/fr/87/25237?link-type=pdf). Where trades are thin, a developer may use a "market assessment", which is "market information, other than the trades at the index's specified location", and an index with zero reported volume can still print **[P]** — same, fns. 4 and 98. FERC names Argus, NGI, Natural Gas Week and S&P Global Platts as developers **[P]** — same, fn. 3.
 
@@ -251,7 +254,7 @@ $I$ is in USD/MMBtu and $v$ in MMBtu/day. The conversion step and the exact NYME
 
 1. **What it produces, who pays.** One daily price per location. It settles daily-index physical deals, swing and index futures, pipeline cash-outs and OFO penalties, and it feeds generators' cost-based offers.
 
-2. **Formula.** Same assumed volume-weighted form over next-day fixed-price trades on that trade date. ICE settles on the "Midpoint" column [P]; I could not confirm how S&P defines midpoint [S: I recall it as the volume-weighted average]:
+2. **Formula.** Volume-weighted average of the next-day fixed-price trades reported for that trade date, outliers left out, rounded to the nearest half cent. This is what Gas Daily prints as "Midpoint", the column ICE settles on. It is not the middle of the high and the low **[P]** — [Platts methodology guide, July 2013, Part III, PDF pp. 14-15](https://www.cftc.gov/sites/default/files/idc/groups/public/@otherif/documents/ifdocs/swapsubmissioncmegas11-6-13.pdf), read 2026-12-28; S&P's current guide was not read:
 
 $$I^{GD}_{d} = \frac{\sum_i p_{i,d} \, v_{i,d}}{\sum_i v_{i,d}}$$
 
@@ -433,14 +436,14 @@ print("Effect of a 10% HH rise on BF TL:",round(RF*0.1*HC*0.10*KC,2),"=",round(0
 
 ### Inferences
 - **The settlement chain is one-directional.** Inside FERC trades reference NYMEX; ICE basis references Inside FERC and NYMEX; swing references Gas Daily; pipeline cash-outs reference NGI or Inside FERC. If NYMEX's closing window is mispriced, the error travels through the whole book. ICE LD1 open interest being larger than NYMEX's [P-r] makes this sharper.
-- **Bidweek is a fixing, not a market.** A plant buying "at index" in the next month is exposed to five days of reported trades. Hedging it with a basis contract fixes the price but keeps the reporting risk.
+- **Bidweek is a fixing, not a market.** A plant buying "at index" in the next month is exposed to three to five days of reported trades, depending on the publisher's window. Hedging it with a basis contract fixes the price but keeps the reporting risk.
 - **Reporting is voluntary, and the 2025 withdrawal did not change that.** FERC dropped the proposal to codify the safe harbor while keeping the policy. So US benchmarks depend on voluntary reports plus ICE trade data. That differs sharply from GRF, which is cleared trades only.
 - **For a Tideseed-type product, GRF is reproducible and Inside FERC is not.** A US data product would need licences; a Turkish one needs only trades.
 - **Henry Hub's 10% weight in VGP's base price is small but real.** A base price is only an opening reference, so this says little about where VGP then trades. It does show the designers saw Brent as the main driver, matching BOTAŞ's oil-linked import past. That last link is my reading.
 
 ### Gaps
-- **Henry Hub final settlement method** and the current text of Chapter 220, including delivery tolerance and the current list of Henry Hub interconnects. Refused by CME. Erath, Louisiana as the hub location is from memory [S].
-- **Inside FERC and Gas Daily algorithms.** S&P's guide refused. Outlier rules, minimum data, the midpoint definition, and the NYMEX reference used to convert basis trades are unconfirmed. S&P's 2023 re-approval filing in FERC Docket PL03-3 is cited by FERC [P], but ferc.gov refused it.
+- **CME's current settlement procedure** and the current text of Chapter 220, including delivery tolerance and the current list of Henry Hub interconnects. Refused by CME. The texts used here are from 2007, 2012 and 2016. Erath, Louisiana as the hub location is from memory [S].
+- **Current Inside FERC and Gas Daily methods.** S&P's current guide refused. The rules quoted here are from Platts texts of 2009 and 2013. S&P's 2023 re-approval filing in FERC Docket PL03-3 is cited by FERC [P], but ferc.gov refused it.
 - **Form 552 current field names** and whether reported volumes have fallen. Form data is on ferc.gov.
 - **A 2026 NYMEX final settlement.** No free source reached.
 - **GRF liquidity.** `matchQuantityAmount` was 195 on 2026-10-31, but the field's unit is not documented on this feed. If it is 1000 Sm³, the day's volume would be about 7,080 MMBtu, under FERC's 25,000 MMBtu/day test. I would not rely on that until the unit is confirmed.
@@ -462,7 +465,7 @@ $$Bill_{res} = MDQ \cdot R, \qquad r_{day} = R \cdot \frac{12}{365}, \qquad r_{1
 
 $r_{day}$ is the daily equivalent (USD/Dth-day), $c$ the commodity rate (USD/Dth), and $r_{100\%}$ the 100% load factor rate. The filed maximum is base rate plus surcharges: $R^{max} = R^{base} + s^{res}$ and $c^{max} = c^{base} + s^{com}$.
 
-3. **Source.** "If a reservation fee is charged, it must recover all fixed costs attributable to the firm transportation service, unless the Commission permits the pipeline to recover some of the fixed costs in the volumetric portion of a two-part rate" **[P]** — [18 CFR 284.7(e)](https://www.law.cornell.edu/cfr/text/18/284.7). Rates: [TGP FERC NGA Gas Tariff, Sixth Revised Vol. 1, Sheets 14 to 16, issued 2025-11-18, Docket RP24-333-004, effective 2026-01-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**. Relevant FT-A figures from Zone 1 to Zone 6: base reservation \$16.0460/Dth-month, maximum \$16.0837, daily base \$0.5275, base commodity \$0.2059, maximum \$0.2075, minimum commodity \$0.0300, authorized overrun \$0.7361. Note 4 on Sheet 16 names a PS/GHG surcharge of \$0.0012 daily reservation and \$0.0016 commodity **[P]**.
+3. **Source.** "If a reservation fee is charged, it must recover all fixed costs attributable to the firm transportation service, unless the Commission permits the pipeline to recover some of the fixed costs in the volumetric portion of a two-part rate" **[P]** — [18 CFR 284.7(e)](https://www.law.cornell.edu/cfr/text/18/284.7). Rates: [TGP FERC NGA Gas Tariff, Sixth Revised Vol. 1, Sheets 14 to 16, issued 2026-09-30, Docket RP26-1329-000, effective 2026-11-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**. Relevant FT-A figures from Zone 1 to Zone 6: base reservation \$16.0460/Dth-month, maximum \$16.0812, daily base \$0.5275, base commodity \$0.2059, maximum \$0.2073, minimum commodity \$0.0300, authorized overrun \$0.7359. The gap between base and maximum is the PS/GHG surcharge: \$0.0352 monthly reservation (Sheet 14, note 3) and \$0.0014 commodity (Sheet 15, note 3). Sheet 16, note 4 gives it as \$0.00116 daily reservation and \$0.0014 commodity **[P]**.
 
 4. **How it differs between markets.**
    - **Zone matrix or single rate.** TGP prices a full zone-to-zone matrix. CIG publishes one TF-1 maximum, \$7.4268/Dth-month and \$0.0095 commodity (version effective 2022-04-01) **[P]** — [CIG Statement of Rates](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=CIG&fname=CIG_EntireTariff.pdf).
@@ -470,9 +473,9 @@ $r_{day}$ is the daily equivalent (USD/Dth-day), $c$ the commodity rate (USD/Dth
    - **Interstate or intrastate.** Part 284 covers interstate pipelines. Intrastate systems sit under state regulators [P-r, natural-gas.md], and their rates were not read.
 
 5. **Worked example (illustrative volume, filed rates).** 50,000 Dth/day from Zone 1 to Zone 6 for a 30-day month.
-   - Reservation: 50,000 × 16.0837 = **\$804,185**, owed even at zero flow.
-   - Check on the structure: 16.0460 × 12 / 365 = 0.5275, matching the filed daily base. Surcharge split: 16.0837 − 16.0460 = 0.0377 monthly, and 0.2075 − 0.2059 = 0.0016 commodity.
-   - 100% load factor rate: 0.5288 + 0.2075 = **0.7363 USD/Dth**, within rounding of the filed overrun of 0.7361 [L].
+   - Reservation: 50,000 × 16.0812 = **\$804,060**, owed even at zero flow.
+   - Check on the structure: 16.0460 × 12 / 365 = 0.5275, matching the filed daily base. Surcharge split: 16.0812 − 16.0460 = 0.0352 monthly, and 0.2073 − 0.2059 = 0.0014 commodity, matching the notes on the sheets.
+   - 100% load factor rate: 0.5287 + 0.2073 = **0.7360 USD/Dth**, within rounding of the filed overrun of 0.7359 [L].
 
 6. **Where it appears in published data.** Filed rate sheets on each pipeline's site; `etariff.ferc.gov` (timed out here); quarterly Index of Customers **[P-r]** — [18 CFR 284.13 via natural-gas.md](../natural-gas.md). Actual bills are private.
 
@@ -499,9 +502,9 @@ $R$ is receipts and $F$ fuel retained (Dth). $V$ is variable transport cost (USD
 5. **Worked example (illustrative price and flow, filed rates).** 80% load factor, 30 days, receipt price 2.68.
    - $D$ = 50,000 × 0.8 × 30 = 1,200,000 Dth.
    - $R$ = 1,200,000 / 0.9605 = **1,249,349.3 Dth**, so fuel $F$ = 49,349.3 Dth, worth **\$132,256.12** at 2.68.
-   - Commodity 1,200,000 × 0.2075 = \$249,000. EPCR \$50,640. ACA \$1,800.
-   - $V$ = 2.68 × 0.0395 / 0.9605 + 0.2075 + 0.0422 + 0.0015 = **0.3614 USD/Dth**. Flow when $P_d$ > **3.0414**.
-   - Reservation adds \$804,185 / 1,200,000 = 0.6702, so all-in **3.7116 USD/Dth**.
+   - Commodity 1,200,000 × 0.2073 = \$248,760. EPCR \$50,640. ACA \$1,800.
+   - $V$ = 2.68 × 0.0395 / 0.9605 + 0.2073 + 0.0422 + 0.0015 = **0.3612 USD/Dth**. Flow when $P_d$ > **3.0412**.
+   - Reservation adds \$804,060 / 1,200,000 = 0.6701, so all-in **3.7113 USD/Dth**.
    - Reservation is 72.7% of the cash transport bill at this load factor, before in-kind fuel.
 
    Fuel is not a fixed cost. Per delivered Dth it is \$0.1102 at 2.68, \$0.4112 at 10.00 and **\$1.2633 at 30.72**, which was Henry Hub's EIA spot print for 2026-01-23 [L].
@@ -540,7 +543,7 @@ Economic ceiling on a rational bid (my framing): $r^{*} \approx E[P_d - P_r] - V
 
 Credit to the releasing shipper: $Bill_{net} = Bill_{res} - \text{proceeds}$.
 
-3. **Source.** [TGP GT&C Art. VI §1.6, effective as accepted 2014-05-22](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**: bid methods are "(i) highest rate, (ii) net revenue, or (iii) present value", with $i$ the "then current Federal Energy Regulatory Commission interest rate divided by 365". [18 CFR 284.8](https://www.law.cornell.edu/cfr/text/18/284.8) **[P]**:
+3. **Source.** [TGP GT&C Art. VI §1.6, Sheet 333 effective 2014-06-01 and Sheet 334 effective 2016-04-01](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf) **[P]**: bid methods are "(i) highest rate, (ii) net revenue, or (iii) present value", with $i$ the "then current Federal Energy Regulatory Commission interest rate divided by 365". [18 CFR 284.8](https://www.law.cornell.edu/cfr/text/18/284.8) **[P]**:
    - "no rate limitation applies to the release of capacity for a period of one year or less if the release is to take effect on or before one year from the date on which the pipeline is notified" (b)(2).
    - The pipeline "must allocate released capacity to the person offering the highest rate" (e).
    - "the contract of the shipper releasing capacity will remain in full force and effect, with the net proceeds from any resale to a replacement shipper credited to the releasing shipper's reservation charge" (f).
@@ -558,9 +561,9 @@ Credit to the releasing shipper: $Bill_{net} = Bill_{res} - \text{proceeds}$.
 | C | 0.42 | 30,000 | 151 | 12.7750 | \$1,902,600 | \$1,873,197 |
 
    - Highest-rate test picks **B**; net-revenue and present-value tests pick **A**. So the releasing shipper's choice of method decides the winner.
-   - B's 0.55 exceeds the maximum daily 0.5288. That is lawful because the term is under a year.
-   - If B wins, the releasing shipper owes 16.0837 × 50,000 × 75 × 12 / 365 = \$1,982,921.92 and is credited \$2,062,500, so proceeds exceed the bill by **\$79,578.08**. How a credit above the bill is paid out was not confirmed.
-   - On a \$1.20 spread, the most one should bid is 1.20 − 0.3614 = **0.8386** [L].
+   - B's 0.55 exceeds the maximum daily 0.5287. That is lawful because the term is under a year.
+   - If B wins, the releasing shipper owes 16.0812 × 50,000 × 75 × 12 / 365 = \$1,982,613.70 and is credited \$2,062,500, so proceeds exceed the bill by **\$79,886.30**. The credit equals the demand charges TGP invoices to the replacement shipper, and the tariff states no cap at the releasing shipper's own bill **[P]** — GT&C Art. VI §1.11(i), Sheet 339, effective 2016-04-01.
+   - On a \$1.20 spread, the most one should bid is 1.20 − 0.3612 = **0.8388** [L].
 
 6. **Where it appears in published data.** Releases and offers are posted on pipeline websites as 284.8(d) requires **[P]**, with exempt releases posted by the first nomination (h)(1)(v) **[P]**. Field names were not captured here.
 
@@ -590,14 +593,14 @@ $T$ is allocated and $R$ reserved quantity. $D$ is 1.50 in winter, 1.25 in shoul
    - Per Sm³ flowed 0.648967 TL, or 60.99 TL/MWh(GCV), or **0.3591 USD/MMBtu** at 49.774 TL/USD (the rate implied by EPİAŞ's GRF fields on 2026-10-31).
    - Capacity is 48.8% of the bill, against 72.7% on TGP.
    - Overrun: 1,200,000 allocated against 1,000,000 reserved in winter: 1.5 × 1.2 × 0.259986 × 200,000 = **93,594.96 TL** for that day [L].
-   - Compare: TGP Zone 1 to 6 all-in non-gas cost is 3.7116 − 2.68 = 1.03 USD/Dth at 80% load factor [L].
+   - Compare: TGP Zone 1 to 6 all-in non-gas cost is 3.7113 − 2.68 = 1.03 USD/Dth at 80% load factor [L].
 
 6. **Where it appears in published data.** EPDK decision, BOTAŞ tariff page, `ng-tr-*` capacity endpoints in eptr2 for quantities.
 
-7. **US counterpart, for the reverse reading.** Reservation ≈ kapasite bedeli, usage ≈ hizmet bedeli, overrun ≈ kapasite aşım ücreti, and TGP's authorized overrun of 0.7361 is the 100% load factor rate. Unauthorized overrun is sharper in the US: see CIG in Calculation 4.4.
+7. **US counterpart, for the reverse reading.** Reservation ≈ kapasite bedeli, usage ≈ hizmet bedeli, overrun ≈ kapasite aşım ücreti, and TGP's authorized overrun of 0.7359 is the 100% load factor rate. Unauthorized overrun is sharper in the US: see CIG in Calculation 4.4.
 
 #### Changes in 2025 and 2026 affecting this question
-- TGP's FT-A rates changed effective 2026-01-01 (RP24-333-004) and its fuel effective 2026-04-01 (RP26-589-000) **[P]**. What drove them was not read.
+- TGP's FT-A rates changed effective 2026-01-01 (RP24-333-004) and again effective 2026-11-01 (RP26-1329-000), and its fuel effective 2026-04-01 (RP26-589-000) **[P]**. From Zone 1 to Zone 6, the November change left the base rates as they were and lowered the PS/GHG surcharge: the maximum reservation went from 16.0837 to 16.0812 and the maximum commodity from 0.2075 to 0.2073.
 - EPDK's 2026 BOTAŞ tariff took effect 2026-01-01 **[P]**.
 - BOTAŞ's wholesale tariff of 2026-04-04 sets 18.000000 TL/Sm³ for power generation **[P]** — [BOTAŞ tariff page](https://www.botas.gov.tr/Sayfa/4-nisan-2026-tarihinden-itibaren-gecerli-botas-dogal-gaz-toptan-satis-fiyat-tarifesi/818).
 - FERC proposed raising blanket certificate cost limits on 2026-05-27 **[P-r]** — [natural-gas.md](../natural-gas.md). This concerns construction rather than rates.
@@ -608,9 +611,9 @@ Run from a scratch directory: `python3 q3.py`. Output values are quoted in the c
 
 ```python
 # Q3. Pipeline charges. Rates are TGP's filed FT-A rates (sheets 14, 15, 32). Gas prices and volumes are illustrative.
-res_max = 16.0837      # $/Dth-month, max reservation Z1->Z6, eff. 2026-01-01
+res_max = 16.0812      # $/Dth-month, max reservation Z1->Z6, eff. 2026-11-01
 res_base = 16.0460     # base reservation Z1->Z6
-com_max = 0.2075       # $/Dth, max commodity Z1->Z6
+com_max = 0.2073       # $/Dth, max commodity Z1->Z6, eff. 2026-11-01
 com_base = 0.2059
 epcr = 0.0422          # $/Dth, Z1->Z6, eff. 2026-04-01
 fl = 0.0395            # F&LR Z1->Z6, eff. 2026-04-01
@@ -619,7 +622,7 @@ mdq, days, lf = 50000, 30, 0.80
 gas_z1 = 2.68          # $/Dth at the receipt point
 print("Surcharge split: reservation", round(res_max-res_base,4), "monthly; commodity", round(com_max-com_base,4))
 print("Base check 16.0460*12/365 =",round(res_base*12/365,4),"vs tariff daily base 0.5275")
-print("Daily equivalent of monthly res (x12/365):", round(res_max*12/365,4), "| 100% LF rate:", round(res_max*12/365+com_max,4), "| tariff overrun 0.7361")
+print("Daily equivalent of monthly res (x12/365):", round(res_max*12/365,4), "| 100% LF rate:", round(res_max*12/365+com_max,4), "| tariff overrun 0.7359")
 res_bill = mdq*res_max
 deliv = mdq*lf*days
 rcpt = deliv/(1-fl); fuel_q = rcpt-deliv
@@ -735,13 +738,13 @@ If $I \le 2{,}000$ Dth, cash out at AP instead. On top, the transportation compo
 
 "The price will apply only to volumes within a tier." The percentage uses "the lesser of the monthly imbalance based on Operational Data or the actual monthly imbalance", and trades of offsetting imbalances are allowed up to "seventeen business days after the end of the month" **[P]**. The cash-out is one option: a balancing party can instead elect the storage swing or Auto PAL services (§7, §8, §9) **[P]**.
 
-4. **How it differs between markets.** See Calculations 4.5 and 4.6. Key differences are thresholds of 2,000 Dth on TGP and 5,000 Dth on SNG; a majority test on SNG; and no tiers on EPNG.
+4. **How it differs between markets.** See Calculations 4.5 and 4.6. Key differences are thresholds of 2,000 Dth on TGP and 5,000 Dth on SNG; a majority test on SNG; and on EPNG a carried threshold, with tiers of 110 to 140% or 90 to 60% on the part above 5% (§10.3(d)).
 
 5. **Worked example (illustrative).** Scheduled 1,500,000 Dth, imbalance 180,000 Dth (12%), HP 2.9760, LP 2.6303, AP 2.7783.
    - Negative: 75,000 at 100%, 75,000 at 115%, 30,000 at 130% = **\$595,944.00**, or 3.3108 USD/Dth, 0.5325 over AP.
    - Positive: 75,000 at 100%, 75,000 at 85%, 30,000 at 70% = **\$420,188.14**, or 2.3344 USD/Dth, 0.4439 under AP.
    - Small case: 1,900 Dth at AP = \$5,278.71.
-   - Transportation component to Zone 6: 0.2075 + 0.0422 + 2.7783 × 0.0395 / 0.9605 = 0.3640, or **\$65,511.85** on 180,000 Dth [L].
+   - Transportation component to Zone 6, with the commodity rate effective 2026-11-01 (Sheet 15): 0.2073 + 0.0422 + 2.7783 × 0.0395 / 0.9605 = 0.3638, or **\$65,475.85** on 180,000 Dth [L].
 
 6. **Where it appears in published data.** Private invoices, by the 9th business day on TGP and CIG **[P]**. TGP posts imbalances for trading on its site **[P]**. Operational data is available by 11:00 a.m. CT on the first business day after the production day **[P]**.
 
@@ -828,19 +831,27 @@ The 30.72 row uses EIA's Henry Hub print for 2026-01-23 **[L]** — [EIA series]
 
 #### Calculation 4.6: EPNG's carried thresholds
 
-1. **What it produces, who pays.** A rolling carry rather than a tier: only the part above a shrinking threshold is cashed out.
+1. **What it produces, who pays.** A rolling carry with tiers: only the part above a shrinking threshold is cashed out, and that part is priced in tiers.
 
 2. **Formula.** With scheduled $Sch$, imbalance $I$ (Dth), threshold rate $\theta \in \{5\%, 3\%, 0\%\}$ by months carried, and monthly cash-out indices $p_1$ (month incurred) and $p_2$ (month cashed out):
 
-$$Q_{cash} = \big(|I| - \theta\,Sch\big)^{+}$$
+$$Q_{cash} = \big(|I| - \theta\,Sch\big)^{+}, \qquad CashOut = P \sum_j m_j \Big(\min(|I|, \tau_j Sch) - \max(\tau_{j-1}, \theta)\,Sch\Big)^{+}$$
 
-If the imbalance exceeds 2% of scheduled, value due the Transporter at $\max(p_1, p_2)$ and value due the Shipper at $\min(p_1, p_2)$. Otherwise use the mean of the two.
+If the imbalance exceeds 2% of scheduled, value due the Transporter at $\max(p_1, p_2)$ and value due the Shipper at $\min(p_1, p_2)$. Otherwise use the mean of the two. That gives $P$. The tier multipliers $m_j$, by share of scheduled quantity:
 
-3. **Source.** [EPNG GT&C §10.3, effective 2017-04-01](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf) **[P]**. Under 2,000 Dth, thresholds do not apply, and small balances cash out each January **[P]**.
+| Imbalance tier | Due the pipeline | Due the shipper |
+|---|---:|---:|
+| 0 to 5% | 100% | 100% |
+| Over 5 to 10% | 110% | 90% |
+| Over 10 to 15% | 120% | 80% |
+| Over 15 to 20% | 130% | 70% |
+| Over 20% | 140% | 60% |
 
-4. **How it differs between markets.** EPNG gives time to repair in kind, and the penalty is only the worse of two index prices. On Strained and Critical Operating Conditions, separate charges apply under §11.1.
+3. **Source.** [EPNG GT&C §10.3, effective 2017-04-01](https://pipeline2.kindermorgan.com/Documents/PDFView.aspx?code=EPNG&fname=EPNG_EntireTariff.pdf) **[P]**: thresholds §10.3(a), the two-index rule §10.3(b), tiers §10.3(d), read 2026-12-28. Under 2,000 Dth, thresholds do not apply, and small balances cash out each January **[P]**.
 
-5. **Worked example (illustrative).** Scheduled 1,000,000 Dth, imbalance 80,000 Dth due the pipeline, $p_1$ 2.50, $p_2$ 2.90. Cash out 30,000 Dth at 2.90 = **\$87,000**, and carry 50,000 Dth [L].
+4. **How it differs between markets.** EPNG gives time to repair in kind. What is left above the threshold pays the worse of two index prices, times a tier that is milder than TGP's: at most 140% against 150%. On Strained and Critical Operating Conditions, separate charges apply under §11.1.
+
+5. **Worked example (illustrative).** Scheduled 1,000,000 Dth, imbalance 80,000 Dth due the pipeline, $p_1$ 2.50, $p_2$ 2.90. The imbalance is 8%, so the 30,000 Dth above 5% falls in the 110% tier: 30,000 × 2.90 × 1.10 = **\$95,700**, and 50,000 Dth is carried. If the pipeline owed the shipper instead: 30,000 × 2.50 × 0.90 = **\$67,500** [L].
 
 6. **Where it appears in published data.** Not found as a posted figure.
 
@@ -934,7 +945,7 @@ for name,imb,table,price in (("negative 12%",180_000,TGP_NEG,HP),("positive 12%"
     print(name,dt,"$",round(v,2),"avg $/Dth",round(v/imb,4),"vs AP gap",round(v/imb-AP,4))
 print("Below 2,000 Dth threshold: 1,900 Dth at AP $",round(1900*AP,2))
 # Transportation Component on top, Zone 1 to Zone 6: commodity incl. fuel and surcharges
-tc=0.2075+0.0422+AP*0.0395/(1-0.0395)
+tc=0.2073+0.0422+AP*0.0395/(1-0.0395)   # commodity eff. 2026-11-01
 print("Transportation Component $/Dth",round(tc,4),"on 180,000 Dth $",round(tc*180000,2))
 # 4.3 TGP Daily Imbalance Charge, LMS-MA 7(a)(iii)-(iv); PAL max rate $0.3361
 pal=0.3361; s=100_000; d=26_000
@@ -951,10 +962,13 @@ SNG_NEG=[(0.02,1.00),(0.05,1.00),(0.10,1.15),(0.15,1.25),(0.20,1.40),(9.99,1.50)
 imb=0.06*1_000_000
 v,dt=tiers(imb,1_000_000,SNG_NEG,3.00)
 print("SNG majority $",round(v,2),dt,"| minority at Index 2.80 $",round(imb*2.80,2))
-# 4.6 EPNG: thresholds 5%,3%,0% by month of carry; 2% valuation break; higher/lower of two monthly indices
+# 4.6 EPNG: thresholds 5%,3%,0% by month of carry; 2% valuation break; higher/lower of two monthly indices; tiers 10.3(d)
+EPNG_PIPE=[(0.05,1.00),(0.10,1.10),(0.15,1.20),(0.20,1.30),(9.99,1.40)]   # due the pipeline
+EPNG_SHIP=[(0.05,1.00),(0.10,0.90),(0.15,0.80),(0.20,0.70),(9.99,0.60)]   # due the shipper
+def above(imb,sched,table,price,th): return tiers(imb,sched,table,price)[0]-tiers(th,sched,table,price)[0]
 sch=1_000_000; imb=80_000; th=0.05*sch; q=imb-th
 pm1,pm2=2.50,2.90
-print("EPNG Month 1: cash out",q,"Dth due Transporter at max index",max(pm1,pm2),"$",q*max(pm1,pm2),"carried",th)
+print("EPNG Month 1: cash out",q,"Dth due Transporter $",round(above(imb,sch,EPNG_PIPE,max(pm1,pm2),th),2),"| same size due Shipper $",round(above(imb,sch,EPNG_SHIP,min(pm1,pm2),th),2),"| carried",th)
 # 4.7 Turkish DGAF/DGSF (ŞİD 3.3.3). Live GRF for gas day 2026-10-31 from EPİAŞ dashboard.
 grf=21050.0
 def dg(grf,ida=None,ids=None):
@@ -1377,15 +1391,17 @@ $$IHR_{inc} = \frac{H_i - H_{i-1}}{M_i - M_{i-1}}, \qquad Offer = IHR_{inc} \cdo
 
 $$Adder_{10\%} = \min(0.10 \cdot Offer,\ 100) \text{ if } Offer < 2{,}000, \text{ else } 0, \text{ capped so the sum} \le 2{,}000$$
 
-3. **Source.** [PJM Manual 15 rev. 48, effective 2026-07-15](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) **[P]**:
+3. **Source.** [PJM Manual 15 rev. 50, effective 2026-12-01](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf) **[P]**:
    - §2.3.2: "[Heat Input(i) − Heat Input(i − 1)] / [MWh(i) − MWh(i − 1)] *Total Fuel Related Cost (\$ / MMBtu) + Maintenance Adder (\$ / MWh) + Operating Cost Adder (\$ / MWh) + Opportunity Cost Adder (\$ / MWh)".
    - §1.7.4: "the unit's incremental heat rate (adjusted by the performance factor) times the fuel cost".
    - §2.1: "Performance Factor is the calculated ratio of actual fuel burn to either theoretical fuel burn".
    - §2.9: ten percent adder limits.
-   - §2.2: a Fuel Cost Policy is required; a seller opting into intraday offers "must validate their cost offers once per day", and update if costs change; offers "may be increased but must be decreased" (sic) if costs move.
-   - **Trap in the text:** §2.2.3 defines Total Fuel Related Cost as fuel plus emission allowances plus "MaintenanceAdder + OperatingCostAdder", while §2.3.2 adds those two adders again. I keep them once. Check this against practice before copying it.
+   - §2.2: a Fuel Cost Policy is required; a seller opting into intraday offers "must validate their cost offers once per day". If the cost rose, the offer "may be increased"; if it fell, it "must be decreased". Further intraday updates are optional.
+   - **Trap in the text:** §2.2.3 defines Total Fuel Related Cost as fuel plus emission allowances plus "MaintenanceAdder + OperatingCostAdder", while §2.3.2 adds those two adders again. Count them once: §2.2.4 defines incremental energy cost as incremental heat times performance factor times fuel cost, plus maintenance and operating cost.
 
-4. **How it differs between markets.** NYISO takes bid fuel price updates by 4:45 a.m. **[P]**. Other ISOs use reference levels or fuel indices, which I did not read. CAISO publishes `PRC_FUEL` [P-r, `03-caiso-west.md`], and ERCOT's fuel index rules are unread.
+4. **How it differs between markets.** NYISO takes bid fuel price updates by 4:45 a.m. **[P]**. MISO, SPP and ISO-NE use reference levels or mitigated curves; the lesson `gazdan-lmp-ye` has their sections. The next two were read on 2026-12-28 by another session.
+   - ERCOT: mitigated offer cap = max[GIHR × max(FIP, WAFP), IHR × FPRC + OM], with GIHR 10.5 for units in operation by 2004-01-01 and 14.5 otherwise. IHR is the unit's own verified incremental heat rate, FPRC its fuel price weighted by fuel mix, and OM its approved variable O&M above the low sustained limit, including an emissions cost adjustment. WAFP counts only above FIP + 1 USD/MMBtu + the fuel adder **[P-r]** — [Nodal Protocols Section 4, 2026-12-01, 4.4.9.4.1(1), pp. 4-50 to 4-53](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx). FPRC includes that adder, 0.50 USD/MMBtu by default **[P-r]** — [Verifiable Cost Manual, 2026-12-01, 3.4(1), p. 26](https://www.ercot.com/files/docs/2026/11/18/ERCOT-Verifiable-Cost-Manual-120126.docx). The multipliers ended on 2024-03-01 **[P-r]** — [NPRR1172](https://www.ercot.com/mktrules/issues/NPRR1172). FIP is the daily midpoint or average gas price for the Katy area **[P-r]** — [Section 2, 2026-12-01, p. 2-38](https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx).
+   - CAISO: default energy bids use a gas index. Day-ahead takes the ICE volume-weighted average for next-day gas, reported 8:00 to 9:00 a.m. Pacific one day before the trading day. Real-time takes at least one of NGI, SNL Energy/BTU or Platts Gas Daily, updated 7:00 to 10:00 p.m. Pacific **[P-r]** — [tariff Section 39, 2026-05-01, 39.7.1.1.1.3, PDF pp. 11-13](https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf). It publishes `PRC_FUEL` [P-r, `03-caiso-west.md`].
 
 5. **Worked example (Tetco M3 real, other inputs illustrative).** $H$ 2,220 at 300 MW and 4,900 at 700 MW gives $IHR_{inc}$ = 2,680 / 400 = **6.70 MMBtu/MWh**, below the full-load average of 7.0 because no-load fuel is removed. $PF$ 1.02. Fuel 1.34 + 0.30 delivery = 1.64. Adders 2.00 + 0.50.
    - Offer = 6.70 × 1.02 × 1.64 + 2.50 = **13.708 USD/MWh**.
@@ -1436,15 +1452,15 @@ A two-bus case with West gas 1.34 and East gas 6.27, 3,000 MW load each side and
 
 $$P_g^{*} = \frac{HR_{oil}}{HR_{gas}} \cdot P_{oil}$$
 
-ignoring VOM and carbon. $P_{oil}$ in USD/MMBtu is the USD/gallon price divided by 0.1387 MMBtu/gallon. That heat content is from memory [S].
+ignoring VOM and carbon. $P_{oil}$ in USD/MMBtu is the USD/gallon price divided by 0.13735 MMBtu/gallon. That heat content is 22.45 lb/gallon over 163.45 lb/MMBtu, EIA's CO₂ coefficients for heating oil **[P]** — [EIA CO₂ coefficients](https://www.eia.gov/environment/emissions/co2_vol_mass.php), read 2026-12-28.
 
-3. **Source.** PJM IMM: RTO DA LMP averaged \$362/MWh, RT \$290/MWh, "Gas prices ... Exceeded oil prices for most of the event ... Exceeded \$100/MMBtu on Jan 27 in northeast hubs", uplift \$805 million over the ten days; PJM managed oil and dual-fuel units "to conserve oil for the forecasted peaks" **[P]** — [PJM IMM, Winter Storm Fern, 2026-04-08](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf). Henry Hub spot: 4.00, 4.96, 8.42 and 30.72 for 2026-01-20 to 01-23, then 25.01, 17.19, 9.34, 10.25 and 7.18 for 01-26 to 01-30 **[L]** — [EIA series, release 2026-10-28](https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm). The week's first day is blank, which I read as the 01-19 holiday. An EIA article gives nearly 8.15 on 01-22 and 9.03 on 01-28 [P-r], so those articles and this table differ. ICE day-ahead trades: PJM Western Hub real-time peak delivered 2026-01-27 at \$1,014.40/MWh, and Nepool Mass Hub DA peak delivered 01-28 at \$626.71/MWh **[L]** — [EIA ICE file](https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx). Oil: NY Harbor heating oil 4.66 USD/gallon on 2026-10-29 **[L]** — [EIA daily prices](https://www.eia.gov/todayinenergy/prices.php). That is October, used for illustration, not a January price.
+3. **Source.** PJM IMM: RTO DA LMP averaged \$362/MWh, RT \$290/MWh, "Gas prices ... Exceeded oil prices for most of the event ... Exceeded \$100/MMBtu on Jan 27 in northeast hubs", uplift \$805 million over the ten days; PJM managed oil and dual-fuel units "to conserve oil for the forecasted peaks" **[P]** — [PJM IMM, Winter Storm Fern, 2026-04-08](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf). Henry Hub spot: 4.00, 4.96, 8.42 and 30.72 for 2026-01-20 to 01-23, then 25.01, 17.19, 9.34, 10.25 and 7.18 for 01-26 to 01-30 **[L]** — [EIA series, release 2026-10-28](https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm). The week's first day is blank, which I read as the 01-19 holiday. An EIA article gives nearly 8.15 on 01-22 and 9.03 on 01-28 [P-r], so those articles and this table differ. ICE day-ahead trades: PJM Western Hub real-time peak delivered 2026-01-27 at \$1,014.40/MWh, and Nepool Mass Hub DA peak delivered 01-28 at \$626.71/MWh **[L]** — [EIA ICE file](https://www.eia.gov/electricity/wholesale/xls/ice_electric-2026.xlsx). Oil: NY Harbor No. 2 heating oil spot, 2.221 USD/gallon on 2026-01-27 and 4.657 on 2026-10-29 **[L]** — [EIA series, release 2026-12-23](https://www.eia.gov/dnav/pet/hist/EER_EPD2F_PF4_Y35NY_DPGD.htm), read 2026-12-28. Delivery to the plant is left out, and many oil steam units burn residual oil instead.
 
 4. **How it differs between markets.** New England and PJM have oil backup; Texas and the Southeast less so [S]. PJM's Fuel Cost Policy must say how a seller prices gas when indices are "not sufficiently liquid", for example with "documented quotes for the procurement of natural gas" **[P]** — [Manual 15 §2.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m15.pdf).
 
-5. **Worked example (real oil and heat rates; stack illustrative).** Oil 4.66 / 0.1387 = 33.60 USD/MMBtu.
-   - $P_g^{*}$ against oil steam: 10.319 / 7.0 × 33.60 = **49.53 USD/MMBtu**. Against an oil CT: 13.145 / 7.0 × 33.60 = **63.09**.
-   - So at gas of 100, oil runs ahead of gas. In the LP with gas 100: load 8,000 gives LMP 443.64 with an oil CT marginal and ratio **4.44**; load 9,000 gives 647.10 with the new CC marginal, ratio 6.47; load 12,000 gives 782.00, ratio 7.82 [L].
+5. **Worked example (real oil and heat rates; stack illustrative).** Oil on 2026-01-27: 2.221 / 0.13735 = 16.17 USD/MMBtu.
+   - $P_g^{*}$ against oil steam: 10.319 / 7.0 × 16.17 = **23.84 USD/MMBtu**. Against an oil CT: 13.145 / 7.0 × 16.17 = **30.36**. At the 2026-10-29 price, oil is 33.91 USD/MMBtu and the oil steam switch is 49.99.
+   - So at gas of 100, oil runs ahead of gas. In the LP with gas 100: load 7,000 gives LMP 168.86 with oil steam marginal, ratio 1.69; load 8,000 gives 214.55 with an oil CT marginal and ratio **2.15**; load 9,000 gives 647.10 with the new CC marginal, ratio 6.47; load 12,000 gives 782.00, ratio 7.82 [L].
    - Real check: \$1,014.40 at gas above 100 implies a ratio **below 10.14**, so nothing unusual for a gas unit. The market paid heat rate times very expensive gas [L].
 
 6. **Where it appears in published data.** IMM presentations. EIA's Henry Hub series. ICE's file above. Hub-level gas during the event is on paid feeds, and PJM IMM's slide charts it without a table.
@@ -1527,13 +1543,14 @@ for L in (10000,12500,13300,15000,15800):
     lmp,x=dispatch(L,U)
     m=[u[0] for u,xx in zip(U,x) if 1e-6<xx<u[1]-1e-6]
     print(L,"LMP",round(lmp,2),"marginal",m,"implied LMP/gas",round(lmp/gas,2),"(LMP-VOM)/(gas+co2)",round((lmp-vom)/(gas+co2),3))
-# Fern-style: gas 100, oil at NY Harbor 4.66 $/gal = 33.6 $/MMBtu (EIA 2026-10-29, heat content 0.1387 MMBtu/gal)
-oil2=4.66/0.1387
+# Fern-style: gas 100, oil at NY Harbor 2.221 $/gal = 16.17 $/MMBtu (EIA 2026-01-27, heat content 22.45/163.45 = 0.13735 MMBtu/gal)
+oil2=round(2.221/0.13735,2)
+oct=round(4.657/0.13735,2); print("Oil on 2026-10-29 $/MMBtu",oct,"| switch vs oil steam",round(10.319*oct/7.0,2))
 print("Oil $/MMBtu",round(oil2,2),"| switch price at HR 7.0 vs oil steam 10.319:",round(10.319*oil2/7.0,2),"| vs oil CT 13.145:",round(13.145*oil2/7.0,2))
 gas2=100.
 U2=[("Nuclear",3300,8.0),("Hydro+imports",2500,25.0),("Oil steam",1500,10.319*oil2+vom),("Oil CT",800,13.145*oil2+vom),
     ("CC new",2000,6.451*gas2+vom),("CC avg",5000,7.8*gas2+vom),("Gas steam",1000,10.293*gas2+vom)]
-for L in (8000,9000,12000):
+for L in (7000,8000,9000,12000):
     lmp,x=dispatch(L,U2)
     m=[u[0] for u,xx in zip(U2,x) if 1e-6<xx<u[1]-1e-6]
     print(L,"LMP",round(lmp,2),"marginal",m,"implied",round(lmp/gas2,2))
@@ -1577,7 +1594,7 @@ print("NE sensitivity without FERP:",round((75.67-46.62)/(6.27-3.06),2))
 - PJM's marginal fuel shares for 2025 and 2026, in the IMM's State of the Market report, not read this session.
 - CAISO `PRC_FUEL` and ISO-level hub gas prices for Fern. The CAISO host does not resolve here.
 - ERCOT implied heat rate from Potomac's report, not fetched.
-- CO₂ factor and heat content of heating oil are memory values; the first is supported by the RGGI reconciliation.
+- The CO₂ factor is a memory value, supported by the RGGI reconciliation.
 - Whether EIA's spot rows are for delivery 2026-10-30. The table carries no date.
 - The Henry Hub daily column alignment for January. I read holiday placement by inference, because the extract loses table cells.
 - DMB_GAZ's formula, beyond the parameters listed in the baseline.
@@ -1610,7 +1627,7 @@ Turkey runs the same machinery with fewer, simpler parts: one virtual point, one
 | Spot reference | Inside FERC, Gas Daily, NGI, per hub [P] | GRF, national, published G+1 08:30 [P] | Private survey against public VWAP |
 | Reference fallback | Market assessment, possibly zero volume [P] | Mean of last 7 GRFs [P] | Judgment against rule |
 | Futures | NYMEX NG physical, ICE cash look-alikes [P] | VGP physical only [P] | Same 3-business-day close |
-| Daily mark | Exchange settlement method not read | GGF tiered rule plus QP reconciliation [P] | GGF is fully published |
+| Daily mark | Exchange settlement; the final is the 2:00 to 2:30 p.m. volume-weighted average (CFTC, 2007) [P] | GGF tiered rule plus QP reconciliation [P] | GGF is fully published |
 | Opening price | Not applicable | $BF_i$ with 70% Brent, 20% TTF, 10% Henry Hub [P] | Turkey's formula uses US price directly |
 | Location price | Basis, hub by hub [P] | None, one UDN [P] | Biggest structural gap |
 | Transport rate | Reservation plus commodity by zone, in-kind fuel [P] | Entry and exit stamp plus service fee [P] | Fuel in kind against revenue cap |
@@ -1666,6 +1683,8 @@ In USD the Turkish wedge is larger because its gas costs about four times as muc
 | 2026-07-15, 07-28 | PJM Manuals 15 and 11 revised | [P] PJM |
 | 2026-08-31 to 09-01 | 587-AB compliance filings | [P] KM; FR |
 | 2026-10-19, 10-20 | Turkish power rules change; Decision 14968 includes gas data rows | Baseline |
+| 2026-11-01 | TGP FT-A maximum rates fall with the PS/GHG surcharge (RP26-1329-000) | [P] [TGP](https://pipeline2.kindermorgan.com/Documents/TGP/TGP_EntireTariff.pdf), Sheets 14 to 16 |
+| 2026-12-01 | PJM Manual 11 rev. 138 and Manual 15 rev. 50 | [P] PJM |
 | 2027-01-01 | Gas Electric Coordination postings required; Decision 14968 in force | [P] |
 
 #### Live test log [L]

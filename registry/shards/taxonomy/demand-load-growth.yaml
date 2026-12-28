@@ -187,7 +187,7 @@ concepts:
     definition: "The average of ERCOT's coincident peaks in June through September, which allocates transmission costs."
   - name: Twelve Coincident Peak
     aliases: [12CP]
-    definition: "A transmission allocation method using the peak of each month, advanced in Texas to replace 4CP."
+    definition: "Transmission cost shared on twelve monthly peaks. T&D World reports its adoption in Texas on December 17, 2026; order not read."
   - name: Peak Load Contribution
     aliases: [PLC, capacity ticket, capacity tag]
     definition: "A customer's share of its zone's weather-normalized peak, which sets its capacity obligation in PJM."
@@ -612,7 +612,7 @@ entities:
   - name: Electricity Customer Alliance
     kind: organization
     aliases: []
-    note: "Tech and customer coalition endorsing BAAJA, led by Jeff Dennis."
+    note: "Tech and customer coalition led by Jeff Dennis that endorsed BAAJA before it became law."
   - name: Corporate Energy Buyers Association
     kind: organization
     aliases: [CEBA]
@@ -692,7 +692,7 @@ entities:
   - name: Bipartisan American Affordability and Jobs Act
     kind: law
     aliases: [BAAJA]
-    note: "Senate permitting bill that would make computational loads above 20 MW pay embedded and incremental grid costs."
+    note: "Permitting law, Public Law 119-155, approved Dec. 3, 2026. It ends the DOE corridor condition for FERC line permits, requires regional and interregional planning, and has data centers pay embedded and incremental grid costs."
   - name: Ratepayer Protection Act
     kind: law
     aliases: [H.R. 9340]
@@ -724,7 +724,7 @@ entities:
   - name: FERC 1994 Transmission Pricing Policy
     kind: law
     aliases: []
-    note: "The embedded-or-incremental rule that BAAJA would have FERC rewrite."
+    note: "The embedded-or-incremental rule that BAAJA, law since Dec. 3, 2026, tells FERC to revise by Mar. 3, 2027 (§ 2107(a)(3))."
   - name: 16 TAC §25.192
     kind: law
     aliases: [Texas transmission service rule]
