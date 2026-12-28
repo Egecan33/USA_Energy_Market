@@ -52,7 +52,7 @@ Each document was opened on 2026-12-28 and read from its own text; equations and
 | [BPA transmission rate schedules, BP-26][bpar] | In force since 2025-10-01; Section IV.D changes on 2027-02-01 ([BP-26E][bpab]) |
 | [BPA Open Access Transmission Tariff][bpat] | Effective 2025-10-01 |
 | [BPA EIM Business Practice][bpabp] | Version 5, 2023-05-30 |
-| [ISO-NE Manual M-28][im28] | Revision 65, effective 2025-02-28 |
+| [ISO-NE Manual M-28][im28] | Revision 67, effective 2026-09-01. First read in Revision 65; the section 6 deadlines and the five-month bill are the same in both |
 | [ISO-NE Billing Policy][bill] | Page stamp 2026-10-01 |
 
 ## `artik-paralar`: draft to verified
@@ -317,7 +317,7 @@ Each document was opened on 2026-12-28 and read from its own text; equations and
 | NYISO hard stop | [NYISO MST][nmst] §7.4.1.2, PDF pp. 373-375 | corrected | A challenged invoice closes later; two to six months of evaluation added |
 | NYISO invoices | [NYISO MST][nmst] §7.2.2, PDF pp. 364-365 | confirmed | |
 | ISO-NE 101 days, rerun charges, operator decisions not reopened | [MR1][mr1] III.3.6, III.3.7, PDF pp. 138-140 | confirmed | |
-| ISO-NE statement days; monthly statement after the 9th | [Billing Policy][bill] §1.3, §2.1-2.2, PDF pp. 3-5; [ISO-NE M-28][im28], PDF p. 7 | confirmed | Five-month lag of the reconciliation bill added |
+| ISO-NE statement days; monthly statement after the 9th | [Billing Policy][bill] §1.3, §2.1-2.2, PDF pp. 3-5; [ISO-NE M-28][im28], PDF p. 8 | confirmed | Five-month lag of the reconciliation bill added |
 | ISO-NE "III.3.7(f) criteria" without content | [MR1][mr1] III.3.7(f), PDF p. 140 | corrected | The two conditions are now stated |
 | CAISO calendar, taken from BPA | [Tariff Section 11][s11] 11.29.7.1, p. 169; 11.29.7.4, pp. 172-173; 11.29.10, pp. 189-190 | corrected | T+9B and T+70B always; T+11M, T+21M, T+24M (234, 446, 512 business days) if necessary; invoice every Wednesday. The 36-month list covers trading days of 2018 to 2020 only. Separate session |
 | CAISO first statement: missing meter data filled at T+7B, from BPA | [Tariff Section 11][s11] 11.29.7.1.1, pp. 169-170 | corrected | Filled at T+9B: expected energy for generation, scheduled demand for load. Separate session |
@@ -397,7 +397,7 @@ Each document was opened on 2026-12-28 and read from its own text; equations and
 [rti1]: https://www.rtoinsider.com/147173-pge-edam-entry-smooth-huge-opportunities
 [bpaw]: https://www.bpa.gov/-/media/Aep/rates-tariff/bp-26e/BP-26E-Workshop---Nov-6.pdf
 [bill]: https://www.iso-ne.com/static-assets/documents/2017/09/sect_i_ex_id.pdf
-[im28]: https://www.iso-ne.com/static-assets/documents/100020/m_28_revision_65_effective_02_28_25.pdf
+[im28]: https://www.iso-ne.com/static-assets/documents/100039/manual_28_revision_rev67_effective_09012026.pdf
 [bpabp]: https://www.bpa.gov/-/media/Aep/transmission/business-practices/tbp/eim-bp.pdf
 [mmr]: https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/
 [mplus]: https://www.spp.org/Documents/73199/MarketsPlus%20Protocols%20-%20Combined%20-%20MPEC%20Approved%20as%20of%2020250131.pdf
