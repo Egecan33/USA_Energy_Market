@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2024-04-22-rising-electricity-demand-in-texas-the",
-  "one_liner": "At the 2024 GCPA meeting, Beth Garza, Ken Medlock and Frank O'Sullivan say Texas shows the US its electric future: fast load growth, electric heating peaks and a grid tied to gas it cannot always reach.",
-  "summary": "Ed Crooks records at the Gulf Coast Power Association's spring 2024 meeting in Houston. Beth Garza says ERCOT load kept growing while the rest of the US was flat, and that LNG, industry and data centers now add to it. She credits an open market where a Bitcoin miner can choose its own price limit and investors carry their own mistakes, but says the system operator cannot see what flexible loads and retail programs will do. She blames Winter Storm Uri mostly on gas supply, doubts that new laws rule out a repeat, and worries that gas will be needed in shorter, higher bursts the gas system may not serve. Ken Medlock and Frank O'Sullivan then join. Medlock points out that about 62% of Texas homes heat with electricity, far above the national share, so Texas winters preview other regions. He reads Uri as a chain: load shedding cut power to unlisted compressor stations, storage gas could not flow, and gas plants derated slowly. He says dispatchable plants closed near cities while new supply rose in the west and south without enough lines. O'Sullivan expects many announced loads not to appear, wants system-wide solutions, and cites a UK line that gained 20% capacity from better ratings, which US utility rules do not reward. Both call net zero power by 2035 unrealistic. They expect the Inflation Reduction Act to survive an election because its benefits flow to Republican districts, see a real opening for hydrogen on the Gulf Coast, and criticize the draft hydrogen credit rules on hourly matching.",
-  "why_it_matters": "It is a dated snapshot, before the 2024 election and before large load queues exploded, so its forecasts can now be scored. The most durable parts are Medlock's account of how Uri's gas and power failures fed each other and Garza's point that decentralized demand response is hard for a system operator to see. The view that the Inflation Reduction Act was safe is a useful record of what informed people expected.",
+  "one_liner": "At the GCPA's spring 2024 meeting, Beth Garza, Ken Medlock and Frank O'Sullivan weigh fast Texas load growth; Medlock sees its electric heating peaks as a preview for other regions and Uri as a joint gas and power failure.",
+  "summary": "Ed Crooks records at the Gulf Coast Power Association's spring 2024 meeting in Houston. Beth Garza says ERCOT load kept growing while the rest of the US was flat, and that LNG, industry and data centers now add to it. She credits an open market where a Bitcoin miner can choose its own price limit and investors carry their own mistakes, but says the system operator cannot see what flexible loads and retail programs will do. She blames Winter Storm Uri mostly on gas supply, doubts that new laws rule out a repeat, and worries that gas will be needed in shorter, higher bursts the gas system may not serve. Ken Medlock and Frank O'Sullivan then join. Medlock points out that about 62% of heating in Texas is electric, far above the national share, so Texas winters preview other regions. He reads Uri as a chain: load shedding cut power to unlisted compressor stations, storage gas could not flow, and gas plants derated slowly. He says dispatchable plants closed near cities while new supply rose in the west and south without enough lines. O'Sullivan expects many announced loads not to appear, wants system-wide solutions, and cites a UK line that gained 20% capacity from better ratings, which US utility rules do not reward. Both call net zero power by 2035 unrealistic. Medlock expects the Inflation Reduction Act to survive an election because its benefits flow to Republican districts, and O'Sullivan expects marginal changes. Both see an opening for hydrogen on the Gulf Coast and criticize the draft hydrogen credit rules on hourly matching.",
+  "why_it_matters": "It is a dated snapshot from April 2024, before that year's election, with forecasts that can be scored. The most durable parts are Medlock's account of how gas and power failures fed each other during Uri and Garza's point that decentralized demand response is hard for a system operator to see. Stakes: O'Sullivan invests in clean energy, Medlock's center is a supporting partner of a Gulf Coast hydrogen hub, and Garza speaks from an industry association.",
   "signal": 4,
   "pillars": [
     "regional-markets",
@@ -14,7 +14,7 @@
   "guests": [
     {
       "name": "Beth Garza",
-      "role": "President",
+      "role": "President (speaks for herself on Uri; the association does no advocacy)",
       "org": "Gulf Coast Power Association"
     },
     {
@@ -132,7 +132,7 @@
       "confidence": "medium"
     },
     {
-      "text": "As zero-cost renewables grow, ERCOT will burn gas in fewer hours but at higher peaks, and it is unclear whether the gas system can meet shorter, higher demand.",
+      "text": "Garza expects ERCOT to burn gas in fewer hours but at higher peaks as zero-cost renewables grow, and, as she says without being a gas expert, worries that the gas system may not meet shorter, higher demand.",
       "kind": "forecast",
       "speaker": "Beth Garza",
       "at": "00:11:57",
@@ -205,7 +205,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas added almost no dispatchable capacity in the decade before 2024 while adding wind and solar, which raises how often operators face unexpected shortfalls and so the need for flexible supply.",
+      "text": "Texas added little dispatchable capacity in the decade before 2024 while adding wind and solar, which raises how often operators face unexpected shortfalls and so the need for flexible supply.",
       "kind": "mechanism",
       "speaker": "Ken Medlock",
       "at": "00:26:19",
@@ -263,8 +263,7 @@
       "quote": "they have delivered 20% more capacity on the single line through that type of tech",
       "concepts": [
         "Dynamic Line Rating",
-        "Grid-Enhancing Technology",
-        "Averch-Johnson Effect"
+        "Grid-Enhancing Technology"
       ],
       "confidence": "medium"
     },
@@ -293,6 +292,17 @@
       "confidence": "medium"
     },
     {
+      "text": "O'Sullivan expects a change of administration to matter at the margin: offshore wind, the role of gas and industrial electrification goals would be affected, while the shift to low marginal cost assets continues.",
+      "kind": "forecast",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:40:27",
+      "quote": "we're on a path towards a system that's evolving to more broadly embrace the cost effectiveness of zero marginal cost assets",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Rooftop solar cost about $0.65 a watt in Australia against about $2.30 to $2.40 in the US after the tax credit, because Australia accepts cheap Chinese panels and has lower soft costs.",
       "kind": "number",
       "speaker": "Ed Crooks",
@@ -305,6 +315,26 @@
       "confidence": "low"
     },
     {
+      "text": "Medlock calls bringing critical mineral production back to the US a fool's errand, because a mine takes very long to site and permit; he sees better chances in manufacture and assembly and in supply from friendly nations.",
+      "kind": "opinion",
+      "speaker": "Ken Medlock",
+      "at": "00:47:55",
+      "quote": "it takes forever to you know cite and permit a mine",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most participants in a Rice University working group expected a hydrogen market to develop around Houston even without federal hub money, because hydrogen production, pipelines and storage already exist there.",
+      "kind": "opinion",
+      "speaker": "Ken Medlock",
+      "at": "00:53:14",
+      "quote": "there's already a backbone, there's already hydrogen production",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
       "text": "Draft Treasury rules for the 45V hydrogen credit, with hourly matching and additionality, sharply raise the capital a green hydrogen project needs and make bank financing harder.",
       "kind": "opinion",
       "speaker": "Ken Medlock",
@@ -314,6 +344,15 @@
         "Hourly Matching",
         "Additionality"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "O'Sullivan says the world is far behind what limiting warming to about 2 to 2.5 degrees requires, yet expects real progress on decarbonization within 10 to 15 years, led by profit and with Texas in front.",
+      "kind": "opinion",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:59:21",
+      "quote": "I don't think we're making the adequate strides to address the challenge of climate change",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -346,11 +385,11 @@
       "at": "00:24:10"
     },
     {
-      "metric": "Added load local networks can absorb before major upgrades",
+      "metric": "Added load local networks can absorb before major upgrades, from rough estimates Medlock has seen",
       "value": "10 to 15",
       "unit": "percent",
       "as_of": "2024",
-      "region": "Texas",
+      "region": null,
       "speaker": "Ken Medlock",
       "at": "00:24:10"
     },
@@ -409,7 +448,7 @@
     },
     {
       "name": "Dispatchable capacity as an insurance policy",
-      "explanation": "Intermittent supply is cheap on average but raises how often the system meets an unexpected gap. Callable resources are the premium paid for that, whether gas now or storage later.",
+      "explanation": "Intermittent supply lowers emissions on average but raises how often the system meets an unexpected gap. Resources that can be called on are the insurance against that, natural gas now and storage in the long term.",
       "speaker": "Ken Medlock",
       "at": "00:26:19"
     },
@@ -426,7 +465,7 @@
       "speaker": "Ken Medlock",
       "at": "00:42:47",
       "quote": "I don't think that it's going to be overturned. It's going to be about guidance interpretation",
-      "deadline": "2028-12-31"
+      "deadline": null
     },
     {
       "text": "Almost no US region will have net zero power by 2035.",
@@ -436,11 +475,11 @@
       "deadline": "2035"
     },
     {
-      "text": "The panel of industry speakers at the meeting expected the Texas Energy Fund's gas loan program to be oversubscribed.",
+      "text": "The Texas Energy Fund's gas loan program will be oversubscribed, as a conference panel of four expected; Garza herself waits to see.",
       "speaker": "Beth Garza",
       "at": "00:09:48",
       "quote": "who universally expected that program to be oversubscribed",
-      "deadline": "2025"
+      "deadline": null
     },
     {
       "text": "ERCOT battery capacity will more than double in the year from April 2024.",
@@ -508,7 +547,8 @@
     "Production Tax Credit",
     "Investment Tax Credit",
     "Hourly Matching",
-    "Additionality"
+    "Additionality",
+    "Reshoring"
   ],
   "new_concepts": [],
   "entities": [

@@ -1,8 +1,8 @@
 {
   "episode_id": "transmission-modo-2024-07-04-tolling-agreements-and-the-wider-market",
-  "one_liner": "Ben Guest explains why Gresham House tolled 568 MW of British batteries to Octopus for two years: a utility values the hedge above merchant income, and he expects dispatch reform to lift prices after that.",
-  "summary": "Quentin Scrimshire of Modo interviews Ben Guest, who runs the listed Gresham House Energy Storage Fund, about its 2024 toll with Octopus Energy. The deal covers 568 MW at 14 sites, about 53% of the target portfolio, for a fixed fee that Modo estimates at about £56,000 per MW a year, and the fund keeps capacity market income on top. Guest had refused earlier floor contracts because they priced below any plausible low case and took the capacity revenue. This offer differed because the buyer was a utility. A supplier must balance its own supply and customers, so battery flexibility is worth its market income plus a hedge. He illustrates with a fee 10% above merchant value: about £5,000 per MW a year, or under £1/MWh spread over the year, small against retail prices. Two years reflects his view that the market will repair itself. He places the fault in reserve, not in skip rates: gas plants must be warmed up hours ahead, so the system operator secures them early, while batteries limited by a 30 minute rule cannot be booked in advance. Bulk dispatch, a state of energy rule and a new quick reserve product should fix that as renewables pass 50%. Half the portfolio stays open to keep upside while protecting the debt. The rest covers the fund's share price, about 45% below net asset value, its dividend cut, asset sales to recycle capital, longer durations and interest in California and other markets with contracted revenue.",
-  "why_it_matters": "It is an early, clear account of why utilities outbid optimizers for battery tolls, a structure that later spread to ERCOT and other US markets. The logic of fee equals merchant value plus hedge value, and of choosing tenor and share from a view on the price cycle and debt limits, applies directly to US storage deals. Guest is a fund manager with a listed vehicle to defend, so his forecasts lean hopeful.",
+  "one_liner": "Ben Guest explains why Gresham House tolled 568 MW of British batteries to Octopus for two years: he infers that a utility pays extra for the hedge, and he expects dispatch reform to improve the market within that time.",
+  "summary": "Quentin Scrimshire of Modo interviews Ben Guest, who runs the listed Gresham House Energy Storage Fund, about its 2024 toll with Octopus Energy. The deal covers 568 MW at 14 sites, about 53% of the target portfolio, for a fixed fee that Modo estimates at about £56,000 per MW a year, and the fund keeps capacity market income on top. Guest had refused earlier floor contracts because they priced below any plausible low case and took the capacity revenue. This offer differed because the buyer was a utility. He infers that because a supplier must balance its own supply and customers, battery flexibility is worth its market income plus a hedge. He illustrates with a fee 10% above merchant value: about £5,000 per MW a year, or £1/MWh or less spread over the year, small against retail prices. Two years reflects his view that the market will repair itself. He places the fault in reserve, not in skip rates: gas plants must be warmed up hours ahead, so the system operator secures them early, while batteries limited by a 30 minute rule cannot be booked in advance. Bulk dispatch, a state of energy rule and a new quick reserve product should fix that as renewables pass 50%. Half the portfolio stays open to keep upside while protecting the debt. The rest covers the fund's share price, about 45% below net asset value, its dividend cut, asset sales to recycle capital, longer durations and interest in California and other markets with contracted revenue.",
+  "why_it_matters": "It is a clear seller's account of a battery toll that the guest and host describe as a first of its kind in Britain. The logic of fee equals merchant value plus hedge value, and of choosing tenor and share from a view on the price cycle and debt limits, can be reused for storage deals elsewhere. Guest manages a listed fund and has his own money in it, he had just signed the deal, and Modo sells data to most British battery owners, so the outlook leans hopeful.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -83,7 +83,7 @@
       "confidence": "high"
     },
     {
-      "text": "Modo estimated the Octopus toll at about £56,000 per MW a year, and Guest called that a reasonable figure as a weighted average across durations. Capacity market revenue comes on top and stays with the owner.",
+      "text": "Modo estimated the Octopus toll at about £56,000 per MW a year, and Guest called that a reasonable figure as a weighted average across durations with all tolls running at once. Capacity market revenue comes on top and stays with the owner.",
       "kind": "number",
       "speaker": "Quentin Scrimshire",
       "at": "00:02:26",
@@ -107,7 +107,7 @@
       "confidence": "high"
     },
     {
-      "text": "A utility can pay more for a battery toll than an optimizer because it must balance its own supply and customer demand, so the battery is worth its market income plus protection from imbalance costs.",
+      "text": "Guest infers that a utility can pay more than market value for a battery toll because it must balance its own supply and customer demand, so the battery is worth its market income plus protection from imbalance costs.",
       "kind": "mechanism",
       "speaker": "Ben Guest",
       "at": "00:10:56",
@@ -119,11 +119,11 @@
       "confidence": "medium"
     },
     {
-      "text": "If a toll pays 10% more than merchant income, about £5,000 per MW a year, dividing by 8,760 hours puts the utility's hedge cost below £1/MWh, which is small beside a retail price near £200/MWh.",
+      "text": "In Guest's made-up example, a toll that pays 10% more than merchant income, say £5,000 per MW a year, divided by 8,760 hours, costs the utility £1/MWh or less for its hedge, which is small beside a retail price of around £200/MWh.",
       "kind": "mechanism",
       "speaker": "Ben Guest",
       "at": "00:16:57",
-      "quote": "you divide that through by 8760, which is your hours of the year",
+      "quote": "That number, you know, it's it's a pound or less in the example I've just given you",
       "concepts": [
         "Battery Toll",
         "Hedge Ratio"
@@ -143,7 +143,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Batteries lose British balancing work mainly in reserve: gas plants must be started hours ahead, so the operator books them early, and by real time their flexibility is already paid for.",
+      "text": "Guest thinks batteries lose British balancing work mainly in reserve: gas plants must be started hours ahead, so the operator books them early, and by real time their flexibility is already paid for.",
       "kind": "mechanism",
       "speaker": "Ben Guest",
       "at": "00:21:06",
@@ -152,7 +152,7 @@
         "Combined-Cycle Gas Turbine",
         "Operating Reserve"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "A rule that limits battery instructions to 30 minutes made the operator chain about six batteries to match one three hour gas plant run, so the more transparent gas offer usually won.",
@@ -202,7 +202,7 @@
       "confidence": "high"
     },
     {
-      "text": "The fund's net asset value fell from 155 to 130 pence a share while its share price stood near 70, because higher interest rates, volatile revenue and a dividend cut drove out investors who had bought it for yield.",
+      "text": "The fund's net asset value fell from 155 to 130 pence a share, mostly on lower revenue and also on higher discount rates, while its share price stood near 70 after higher interest rates, volatile revenue and a dividend cut disappointed investors who had bought it for yield.",
       "kind": "number",
       "speaker": "Ben Guest",
       "at": "00:29:23",
@@ -260,6 +260,18 @@
         "Peak Demand"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Gresham House put battery assets up for sale because a fund that trades below its net asset value cannot raise new equity, so it has to recycle capital, and a sale also tests whether the valuation is right.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:45:52",
+      "quote": "capital recycling is is a hot topic in the investment trust sector because you can't raise funds when uh you're trading uh below your nav",
+      "concepts": [
+        "Asset Recycling",
+        "Discount to Net Asset Value"
+      ],
+      "confidence": "high"
     }
   ],
   "numbers": [
@@ -375,7 +387,7 @@
   "mental_models": [
     {
       "name": "Toll price equals merchant value plus hedge value",
-      "explanation": "A buyer with its own supply and customers to balance can pay the expected market income of a battery plus what it saves on imbalance. A pure trader can pay only the first part, less a margin. Look for buyers with a physical book when selling a toll.",
+      "explanation": "A buyer with its own supply and customers to balance can pay the expected market income of a battery plus what it saves on imbalance. By Guest's own inference, that extra value is what makes a toll a win for both sides. Look for buyers with a physical book when selling a toll.",
       "speaker": "Ben Guest",
       "at": "00:15:55"
     },
@@ -387,7 +399,7 @@
     },
     {
       "name": "What can be booked early wins",
-      "explanation": "A system operator facing uncertainty prefers a resource it can secure hours ahead, even at higher cost. A fast resource needs a forward reserve product, or its speed counts for little because the need is already filled.",
+      "explanation": "A system operator facing uncertainty prefers a resource it can secure hours ahead with a known price. A fast resource without a way to be contracted in advance arrives when the need is already filled.",
       "speaker": "Ben Guest",
       "at": "00:21:06"
     }
@@ -399,6 +411,13 @@
       "at": "00:23:20",
       "quote": "are going to sort themselves out over the next two years",
       "deadline": "2026-07"
+    },
+    {
+      "text": "The 30 minute limit on battery instructions in Britain will go away in about a year or a bit less, when the state of energy rule comes in.",
+      "speaker": "Ben Guest",
+      "at": "00:22:15",
+      "quote": "the state of energy rule, which will mean that the 30-minute rule goes away in about a year, a bit less, hopefully",
+      "deadline": "2025-07"
     },
     {
       "text": "Britain will have more than 20 GW of batteries by the end of the decade, and perhaps 50 to 70 GW if demand grows as projected.",

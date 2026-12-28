@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-capital-2024-09-03-integrating-distributed-energy-resilience-solutions-with",
   "one_liner": "After Hurricane Beryl, Arushi Sharma Frank argues that Texas should judge utility resilience spending in one place, and treat home and mobile batteries as system assets, not as a last resort.",
-  "summary": "Doug Lewin interviews Arushi Sharma Frank, who built Tesla's energy policy work in Texas and was vice chair of the state's task force on aggregated distributed resources, weeks after Hurricane Beryl left Houston without power. She expects small batteries to grow first on the distribution system, because transmission and large interconnections are slow and costly. On CenterPoint, she says real improvement takes years and points to Florida, where utilities file storm protection plans on a three-year cycle and compare each hurricane with the last. Texas has no such benchmark, and splits distribution, efficiency, mobile generation and resilience spending among separate filings, so nobody can see whether one program avoids the cost of another. Lewin suggests that Texas's split between wires and generation helps customers own backup. She turns this around: vertically integrated utilities such as Green Mountain Power moved first, because one owner captures every benefit of a battery, while in Texas the value is divided among companies that must cooperate. Her disaster priorities are survivable indoor temperatures first and continuity of service second. She says mobile solar and storage worked in Puerto Rico and in Fayette County, Texas, where fuel generators failed, and that battery duration depends on which loads people keep on. She ends with the pilot for aggregated resources: it pays for stored power and gives utilities their first view of batteries they do not own, but city permits and other barriers still raise the cost for customers.",
+  "summary": "Doug Lewin interviews Arushi Sharma Frank, who built Tesla's energy policy work in Texas and was vice chair of the state's task force on aggregated distributed resources, weeks after Hurricane Beryl left Houston without power. She expects small batteries to grow first on the distribution system, because transmission and large interconnections are slow and costly. On CenterPoint, she says real improvement takes years and points to Florida, where utilities file storm protection plans on a three-year cycle and compare each hurricane with the last. She has seen no such public benchmark in Texas, though Lewin notes that CenterPoint compared itself with Hurricane Ike, and Texas splits distribution, efficiency, mobile generation and resilience spending among separate filings, which hides whether one program avoids the cost of another. Lewin suggests that Texas's split between wires and generation helps customers own backup. She turns this around: vertically integrated utilities such as Green Mountain Power moved first, because one owner captures every benefit of a battery, while in Texas the value is divided among companies that must cooperate. Her disaster priorities are survivable indoor temperatures first and continuity of service second. She says mobile solar and storage worked in Puerto Rico and in Fayette County, Texas, where fuel generators failed, and that battery duration depends on which loads people keep on. She ends with the pilot for aggregated resources: it pays for stored power and gives utilities their first view of batteries they do not own, but city permits and other barriers still raise the cost for customers.",
   "why_it_matters": "It connects storm resilience with rate cases and market design, and explains why the same battery is worth more to a vertically integrated utility than to any one company in Texas. The filing-by-filing map of CenterPoint's spending is useful for anyone who follows Texas utility regulation. Sharma Frank advises storage and technology companies and formerly worked for Tesla, so her comparisons with fuel generators deserve a check against outage data.",
   "signal": 3,
   "pillars": [
@@ -14,7 +14,7 @@
   "guests": [
     {
       "name": "Arushi Sharma Frank",
-      "role": "Founder; former vice chair of the Texas ADER Task Force",
+      "role": "Founder; led Tesla's energy advocacy in Texas from 2020 to 2024; former vice chair of the Texas ADER Task Force",
       "org": "Luminary Strategies"
     }
   ],
@@ -27,7 +27,7 @@
     {
       "at": "p0013",
       "title": "Lessons from Florida for CenterPoint",
-      "summary": "Storm protection plans compare utility performance between hurricanes; Texas has no equivalent."
+      "summary": "Storm protection plans compare utility performance between hurricanes; Sharma Frank has seen no public program like it in Texas."
     },
     {
       "at": "p0026",
@@ -113,10 +113,10 @@
         "Storm Protection Plan",
         "Grid Resilience"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Texas had no public program in 2024 that required a utility to compare its performance between one storm and the next.",
+      "text": "Sharma Frank had not seen any public or commission program in Texas by September 2024 that compares utility performance from storm to storm. Lewin had seen a comparison by CenterPoint with Hurricane Ike of 2008.",
       "kind": "fact",
       "speaker": "Arushi Sharma Frank",
       "at": "p0022",
@@ -149,7 +149,7 @@
         "Transmission and Distribution Utility",
         "Grid Resilience"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Vertically integrated utilities, not competitive markets such as Texas, have paid most fully for distributed batteries; Green Mountain Power in Vermont was the first to offer incentives covering the upfront cost or a battery lease.",
@@ -176,7 +176,7 @@
         "Vertically Integrated Utility",
         "Transmission and Distribution Utility"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "CenterPoint's related spending sits in four separate filings: distribution cost recovery, a battery pilot under energy efficiency, mobile generation under Texas law 39.918, and a resiliency plan, with no plan that joins them.",
@@ -191,7 +191,7 @@
       "confidence": "high"
     },
     {
-      "text": "An integrated plan would show whether a program that puts batteries in 3,000 homes avoids a distribution upgrade, and let the savings go to hardening the lines that failed most in Hurricane Beryl.",
+      "text": "An integrated plan would show whether a program that puts batteries with, for example, 3,000 customers avoids a distribution upgrade, and whether the savings could harden lines to the homes that suffered most in Hurricane Beryl.",
       "kind": "mechanism",
       "speaker": "Arushi Sharma Frank",
       "at": "p0037",
@@ -213,7 +213,7 @@
         "Passive Survivability",
         "Grid Resilience"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "First responders in Texas and Puerto Rico moved to mobile solar and battery cabinets after reciprocating engine generators failed them in disasters, including the emergency manager of Fayette County, Texas.",
@@ -236,7 +236,7 @@
       "concepts": [
         "Battery Energy Storage System"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "People misjudge home backup because news about ERCOT describes two- and four-hour batteries; a household that runs one room and one air conditioner can stretch the same battery about four times as long.",
@@ -275,7 +275,7 @@
       "confidence": "high"
     },
     {
-      "text": "Registration details in the ADER pilot give Texas wires utilities their first data on batteries they do not own, which they can use to predict flows and plan distribution investment.",
+      "text": "Registration details in the ADER pilot give wires utilities in the competitive areas of Texas their first data on batteries they do not own, which they can use to predict flows as the fleet grows and to plan distribution investment.",
       "kind": "mechanism",
       "speaker": "Arushi Sharma Frank",
       "at": "p0057",
@@ -284,10 +284,10 @@
         "Aggregate Distributed Energy Resource",
         "Transmission and Distribution Utility"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Texas customers face about a dozen barriers between them and a home battery, many of them in city permitting and local code approval, not only in market rules or interconnection cost.",
+      "text": "Texas customers face 12 to 15 barriers, by her count, between them and a home battery, many of them in city permitting and local code approval, not only in market rules or interconnection cost.",
       "kind": "fact",
       "speaker": "Arushi Sharma Frank",
       "at": "p0058",
@@ -307,6 +307,52 @@
       "concepts": [
         "Rate Base",
         "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some Texas retailers stay out of the ADER pilot because the service is challenging today, but see it as a first step toward earning from home batteries as front-of-the-meter batteries do.",
+      "kind": "fact",
+      "speaker": "Arushi Sharma Frank",
+      "at": "p0058",
+      "quote": "because the service today is challenging",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators need not adopt full performance-based regulation: it is enough to name a goal, such as fewer and shorter outages in Houston, and tie the utility's profits and compensation to it.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "p0038",
+      "quote": "how do we tie profits and compensation to that goal",
+      "concepts": [
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community storage of 2 to 5 MW on a distribution circuit, as planned in Australia, or retail wheeling over private wires could keep a neighborhood supplied, but private wire projects are politically contested because they avoid utility charges.",
+      "kind": "mechanism",
+      "speaker": "Arushi Sharma Frank",
+      "at": "p0046",
+      "quote": "plopping it down on a distribution circuit and building the infrastructure around it to create the community sharing revenue model",
+      "concepts": [
+        "Grid Resilience",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Colorado opened an omnibus proceeding on Xcel's distribution investments so that the regulator could see all spending in one place; Xcel said it was not sure this was needed, because nine other proceedings already considered those investments.",
+      "kind": "fact",
+      "speaker": "Arushi Sharma Frank",
+      "at": "p0036",
+      "quote": "at least one of the points of an omnibus proceeding around that is to do exactly what the SPP item does in Florida",
+      "concepts": [
+        "Grid Resilience"
       ],
       "confidence": "medium"
     }
@@ -379,13 +425,13 @@
   "mental_models": [
     {
       "name": "One owner, whole value stack",
-      "explanation": "An asset with several kinds of value is built sooner when one party can count all of them. Splitting an industry creates competition but also splits the value, so it needs a deliberate way to add the pieces back together.",
+      "explanation": "A battery near load has several kinds of value. One integrated utility can count all of them; where the industry is split, the owners of each part have to work together to give the customer the full value.",
       "speaker": "Arushi Sharma Frank",
       "at": "p0030"
     },
     {
       "name": "Benchmark storm against storm",
-      "explanation": "Measure resilience spending by comparing outages, poles and restoration time in one storm with the previous similar one. The measure rewards results and exposes money that changed nothing.",
+      "explanation": "Measure resilience spending by comparing outages, downed wires and poles in one hurricane with an earlier one. It took Florida and Puerto Rico years to create the metrics, but the comparison shows what each dollar of capital achieved.",
       "speaker": "Arushi Sharma Frank",
       "at": "p0014"
     },
@@ -397,7 +443,7 @@
     },
     {
       "name": "Match redundancy to the cost of failure",
-      "explanation": "Give each site backup in proportion to the harm from losing it, and make part of the fleet mobile so it can move to the next site. Equal backup everywhere wastes money.",
+      "explanation": "Give each site backup in proportion to the value of the load that would be lost, and make part of the fleet mobile so it can serve the next critical site. Not every site needs a gas generator.",
       "speaker": "Arushi Sharma Frank",
       "at": "p0054"
     }
@@ -418,7 +464,7 @@
       "deadline": null
     },
     {
-      "text": "Texas retailers will lend or lease batteries to customers as the ADER market design matures.",
+      "text": "Texas retailers will have more incentive to lend or lease batteries to customers as the ADER market design matures; Sharma Frank reports this from retailers who are not in the pilot today.",
       "speaker": "Arushi Sharma Frank",
       "at": "p0058",
       "quote": "in the future we’ll have more incentive to tell our customers like, yeah, we’ll loan you a battery",
@@ -555,6 +601,12 @@
       "title": "RMI chart of battery storage services",
       "author": "RMI",
       "at": "p0030"
+    },
+    {
+      "kind": "other",
+      "title": "Talk on mobile resilient power systems at the Clean Energy States Alliance",
+      "author": "Craig Moreau, Fayette County emergency management",
+      "at": "p0042"
     }
   ],
   "open_questions": [

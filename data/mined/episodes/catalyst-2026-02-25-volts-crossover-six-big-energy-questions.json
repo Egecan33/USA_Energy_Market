@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2026-02-25-volts-crossover-six-big-energy-questions",
-  "one_liner": "Shayle Kann and David Roberts trade six questions for the next decade, and the thread is price: scarce, costly electricity could push data centers off the grid and stall the electrification of industry.",
-  "summary": "Shayle Kann and David Roberts of Volts each bring three questions they expect to see answered in five to ten years. Roberts starts with self-driving cars: they are electric and may cut deaths and pollution, but easy travel could raise miles driven and reward sprawl. Kann thinks faster vehicle electrification may outweigh that. Kann then asks how much large load will leave the grid for good. Developers already bring generation or use bridge power, but he means sites with no plan to connect at all. If demand for computing outruns what the grid can serve, some will accept lower reliability in exchange for freedom to build anywhere. Roberts doubts it, because grids are so useful, and wants companies to buy distributed capacity first. Roberts next predicts that everything with a plug will become a grid resource run by software, and fears that homes will inherit the lock-in, ads and subscriptions of today's platforms unless rules require interoperability. Kann's second question is whether electrification is dead for heavy industry. The case for it rested on cheap power, but data centers now take the large sites and push up prices, which shrinks the gap with gas. Both agree that cheaper electricity is the hinge for everything else. Roberts argues that battery and solar recycling will become a strategic mineral source; Kann agrees on value but notes that recycling can only return what was sold about ten years earlier while demand is still climbing. They end on solar geoengineering, which is cheap enough for one rich actor to try, and then on plug-in solar laws and the unplanned solar boom in Pakistan.",
-  "why_it_matters": "The most useful idea for this market is the link between two debates that are usually kept apart. Data centers and heavy industry compete for the same few sites that can take 100 MW or more, so a data center boom can slow industrial electrification even if every forecast for computing turns out wrong. The conversation is opinion between two informed hosts, not research, and most figures are from memory.",
+  "one_liner": "Shayle Kann and David Roberts trade six questions for the next decade, from self-driving cars to geoengineering; scarce, costly electricity could send some data centers off the grid and stall industrial electrification.",
+  "summary": "Shayle Kann and David Roberts of Volts each bring three questions they expect to see answered in five to ten years. Roberts starts with self-driving cars: they are electric and may cut deaths and pollution, but easy travel could raise miles driven and reward sprawl. Kann thinks faster vehicle electrification may outweigh that. Kann then asks how much large load will leave the grid for good. Developers already bring generation or use bridge power, but he means sites with no plan to connect at all. If demand for computing outruns what the grid can serve, some will accept lower reliability in exchange for freedom to build anywhere. Roberts doubts it, because grids are so useful, and wants companies to buy distributed capacity first. Roberts next predicts that everything with a plug will become a grid resource run by software, and fears that homes will inherit the lock-in, ads and subscriptions of today's platforms unless rules require interoperability. Kann's second question is whether electrification is dead for heavy industry. The case for it rested on cheap power, but data centers now take the large sites and push up prices, which shrinks the gap with gas. Both agree that cheaper electricity is the hinge for everything else. Roberts argues that battery and solar recycling will become a strategic mineral source; Kann agrees on value but notes that recycling can only return what was sold about ten years earlier while demand is still climbing. They end on solar geoengineering, which by rough estimates one billionaire could afford to try, and then on plug-in solar laws and the unplanned solar boom in Pakistan.",
+  "why_it_matters": "The most useful idea for this market is the link between data centers and heavy industry: both need the few sites that can take 100 MW or more, and higher power prices weaken the case for electrifying industry. The conversation is opinion between two informed hosts, not research, and most figures are from memory. Kann leads early-stage investing at Energy Impact Partners, which has backed Quilt and Cyclic Materials, two companies he uses as examples, and the show's sponsors include the virtual power plant software firms Uplight and EnergyHub.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -86,7 +86,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Many data center projects in early 2026 already bring their own generation, and others run on bridge power for one to five years until a grid connection arrives; what remains unproven is large load with no plan to connect at all.",
+      "text": "Many data center projects in early 2026 already bring their own generation, and many others plan to run on bridge power for a year, three years or five years until a grid connection arrives; what remains unproven is large load with no plan to connect at all.",
       "kind": "fact",
       "speaker": "Shayle Kann",
       "at": "00:15:08",
@@ -108,7 +108,7 @@
         "Off-Grid Data Center",
         "Speed to Power"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Roberts expects few large loads to leave the grid for good, because grids are very useful and off-grid plans exist mainly as a workaround for the failure to build more grid.",
@@ -134,7 +134,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data center developers who cannot get large plants quickly should pay for distributed capacity in homes and businesses, which Roberts thinks is faster and cheaper than on-site generation if finance and institutions are arranged well.",
+      "text": "Data center developers who cannot get large plants quickly should first get serious about distributed capacity, which Roberts thinks is faster and cheaper than on-site generation if the financial and institutional arrangements are lined up well.",
       "kind": "opinion",
       "speaker": "David Roberts",
       "at": "00:20:10",
@@ -197,7 +197,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Home energy platforms risk the same decline as other software platforms if customers get locked in; Roberts wants interoperability, privacy and transparency rules so a water heater or thermostat can switch providers without penalty.",
+      "text": "Home energy platforms risk the same decline as other software platforms if customers get locked in; Roberts, who calls this a general fear without concrete examples yet, wants interoperability, privacy and transparency rules so devices can switch platforms without penalty.",
       "kind": "opinion",
       "speaker": "David Roberts",
       "at": "00:33:17",
@@ -233,7 +233,7 @@
       "confidence": "high"
     },
     {
-      "text": "Steel and concrete can be made electrochemically with zero emissions, but at much higher cost, and the approach depends on plentiful cheap electricity that does not exist in 2026.",
+      "text": "Steel and concrete can be made electrochemically with zero emissions, but at much higher cost, and electrochemistry depends on plentiful cheap electricity. Roberts treats whether it can replace fuels across industry as a question for 20 years or more.",
       "kind": "fact",
       "speaker": "David Roberts",
       "at": "00:40:35",
@@ -266,7 +266,7 @@
       "confidence": "high"
     },
     {
-      "text": "Recycling rare earth elements can be cheaper than mining them because the scrap holds only the four elements industry uses, while a mine yields the whole group and needs costly separation. Kann counts 16 elements in the group; the usual count is 17.",
+      "text": "Recycling rare earth elements should be cheaper than mining them, because scrap holds only the four elements that industry mainly uses, while a mine yields all 16 by Kann's count and needs complicated separation. Kann's firm has invested in the recycler Cyclic Materials.",
       "kind": "mechanism",
       "speaker": "Shayle Kann",
       "at": "00:51:37",
@@ -297,7 +297,7 @@
       "confidence": "low"
     },
     {
-      "text": "By early 2026 about 25 US states had laws proposed, or announced to be proposed, to legalize plug-in balcony solar that needs no utility permission.",
+      "text": "By early 2026 about 25 US states had laws proposed, or announced to be proposed, to legalize plug-in balcony solar that needs no utility permission, by the last count Roberts had heard. He expects modest output and is more curious whether it draws people into energy.",
       "kind": "number",
       "speaker": "David Roberts",
       "at": "01:00:37",
@@ -308,7 +308,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Pakistan imported solar panels equal to about 40% of its total load in two or three years, an unplanned change that will test how a weak grid copes with very high solar output.",
+      "text": "Pakistan imported solar panels equal to about 40% of its total load in two or three years, as Roberts recalls it, an unplanned change that will test how a weak grid copes with very high solar output.",
       "kind": "number",
       "speaker": "David Roberts",
       "at": "01:03:12",
@@ -317,6 +317,26 @@
         "Behind-the-Meter Solar",
         "Inertia"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium recovered from old batteries goes further in new ones because batteries keep improving, which partly offsets the lag between recycled supply and growing demand, though not enough to catch up.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:51:37",
+      "quote": "the lithium you get out of the old batteries will go farther in the new batteries",
+      "concepts": [
+        "Critical Mineral Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar geoengineering should be explored only in a coordinated way under an international body, but Roberts cannot see how such a regime would be enforced, because the technique is cheap and easy to carry out.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:58:12",
+      "quote": "I can't imagine an international enforcement regime",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -331,8 +351,8 @@
       "at": "00:42:10"
     },
     {
-      "metric": "Time that projects expect to run on bridge power before a grid connection",
-      "value": "1 to 5",
+      "metric": "Example lengths of bridge power before a grid connection, as Kann lists them",
+      "value": "1, 3 or 5",
       "unit": "years",
       "as_of": "2026-02",
       "region": "United States",
@@ -370,7 +390,7 @@
       "metric": "Imported solar panels relative to total load in Pakistan",
       "value": "40",
       "unit": "percent",
-      "as_of": "2026",
+      "as_of": null,
       "region": "Pakistan",
       "speaker": "David Roberts",
       "at": "01:03:12"
@@ -397,13 +417,13 @@
   "mental_models": [
     {
       "name": "Off-grid buys siting with reliability",
-      "explanation": "Leaving the grid is a trade: a load gives up reliability, or pays to overbuild, and gets the freedom to locate anywhere. The trade looks good only when time or sites are scarcer than money.",
+      "explanation": "Leaving the grid is a trade: a load gives up reliability, or pays to overbuild on site, and gets the freedom to locate without the limits of transmission.",
       "speaker": "Shayle Kann",
       "at": "00:17:57"
     },
     {
       "name": "The recycling lag",
-      "explanation": "Recycled supply equals sales from about one product lifetime ago. On the steep part of a growth curve it is always a small share of demand, and it becomes a main source only once growth flattens.",
+      "explanation": "The material available to recycle equals what was sold about ten years ago. Until demand reaches the top of its S-curve, recycling helps but cannot meet the whole need.",
       "speaker": "Shayle Kann",
       "at": "00:49:59"
     },
@@ -416,7 +436,7 @@
   ],
   "predictions": [
     {
-      "text": "US electricity prices will probably rise, not fall, over the three years from early 2026.",
+      "text": "US electricity prices will probably rise, not fall, over the three years from early 2026; Kann allows that the trend could be cyclical and turn back in about five years.",
       "speaker": "Shayle Kann",
       "at": "00:43:13",
       "quote": "electricity prices are probably going up, not down",
@@ -444,7 +464,7 @@
       "deadline": "2031-02-28"
     },
     {
-      "text": "Whether geothermal power beyond traditional hydrothermal pays off on its promise will be known by about 2036.",
+      "text": "By about 2036 it will be known whether geothermal power pays off on its promise: for traditional hydrothermal surely, for enhanced geothermal probably, for super-hot rock perhaps not.",
       "speaker": "David Roberts",
       "at": "00:53:31",
       "quote": "in 10 years we'll know whether geothermal is is big going to pay off the promise",
@@ -476,7 +496,7 @@
     {
       "topic": "Climate effect of self-driving cars",
       "position": "Electrification of fleets may outweigh any rise in miles driven, so the shift is not clearly bad for the climate.",
-      "against": "David Roberts and urbanists who fear sprawl and higher vehicle use",
+      "against": "David Roberts's fear of sprawl and higher vehicle use, though he too says the net effect is unknown",
       "speaker": "Shayle Kann",
       "at": "00:10:14"
     }
@@ -573,6 +593,10 @@
     {
       "name": "Josh Hawley",
       "kind": "person"
+    },
+    {
+      "name": "Quilt",
+      "kind": "company"
     }
   ],
   "references": [

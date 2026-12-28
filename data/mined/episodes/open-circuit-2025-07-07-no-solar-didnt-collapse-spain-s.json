@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2025-07-07-no-solar-didnt-collapse-spain-s",
-  "one_liner": "The April 2025 Iberian blackout was a system management failure: solar oscillations started it, but gas plants missed their voltage duty and Spain had 30 GW of solar with almost no batteries or interconnection.",
-  "summary": "The Open Circuit hosts and Laurent Segalen and Gerard Reid of Redefining Energy discuss the April 28, 2025 blackout, using the report from grid operator Red Electrica. By that account a solar plant sent oscillations through the grid, which should have been manageable, and conventional plants paid to control voltage added to it instead. The collapse took 27 seconds and cut power to 47 million people. Segalen points to structure: Spain added 30 GW of solar in ten years with hardly any batteries or links to the continent, and its 30 GW of gas plants run at about 25% load factor on imported gas, so owners do the minimum and press for more money. Iberdrola blamed the operator in a counter report, and he expects more such reports because insurers will seek someone to charge. Jigar Shah compares the operator to a conductor who failed the orchestra. He adds that operators are trained for a grid built on inertia, that inverters were long barred from giving voltage support, and that operators lack real-time solar data. Reid's contrast is Britain, where the loss of a 1.4 GW interconnector caused no blackout because batteries responded. Everyone expects the scientific finding to take until about 2026. The second half turns to security. Drawing on Carlyle's work and the petrostate and electrostate framing, the guests say Europe is electrifying for independence rather than climate. Shah wants Europe to pay more for solar panels from outside China, Reid would concede solar and cooperate on batteries, and Segalen says most of the value in European projects is already local.",
-  "why_it_matters": "US readers get an early, structured account of a blackout that was used at once as an argument against renewables. The transferable lesson concerns voltage duties and incentives: a generator paid to provide a service, running few hours at thin margins, may not deliver it. The discussion rests on a preliminary operator report that its own participants call political, and most speakers invest in or advocate for clean energy, so treat the causes as provisional.",
+  "one_liner": "The speakers read the April 2025 Iberian blackout as a failure of system management: a solar plant's oscillations began it, but conventional plants missed their voltage duty and Spain had few batteries and weak links.",
+  "summary": "The Open Circuit hosts and Laurent Segalen and Gerard Reid of Redefining Energy discuss the April 28, 2025 blackout, using the report from grid operator Red Electrica. By that account a solar plant sent oscillations through the grid, which should have been manageable, and conventional plants paid to control voltage added to it instead. The collapse took 27 seconds and cut power to 47 million people. Segalen points to structure: Spain added 30 GW of solar in ten years with hardly any batteries or links to the continent, and its 30 GW of gas plants run at about 25% load factor on imported gas, so owners do the minimum and press for more money. Iberdrola blamed the operator in a counter report, and he expects more such reports because insurers will seek someone to charge. Jigar Shah compares the operator to a conductor who failed the orchestra. He adds that operators are trained for a grid built on inertia, that inverters were long barred from giving voltage support, and that operators lack real-time solar data. Reid's contrast is Britain, where the loss of a 1.4 GW interconnector caused no blackout because batteries responded. He does not think solar was directly to blame, but expects such events to become more common as renewable shares rise, because operators are not set up for them. The reports so far are preliminary and political in his view, and he expects the scientific one probably in 2026. The second half turns to security. Drawing on Carlyle's work and the petrostate and electrostate framing, the guests say security now drives Europe's transition more than climate does; Reid sees electrification as the only route to energy independence but is not sure Europe will take it. Shah wants Europe to pay more for solar panels from outside China, Reid would concede solar and cooperate on batteries, and Segalen says most of the value in European projects is already local.",
+  "why_it_matters": "US readers get an early, structured account of a blackout that was used at once as an argument against renewables. The transferable lesson concerns voltage duties and incentives: a generator paid to provide a service, running few hours at thin margins, may not deliver it. The discussion rests on a preliminary operator report that its own participants call political, most speakers invest in or advocate for clean energy, and an inverter and battery maker sponsors the show, so treat the causes as provisional.",
   "signal": 3,
   "pillars": [
     "reliability-resilience",
@@ -94,7 +94,7 @@
       "confidence": "high"
     },
     {
-      "text": "The Iberian blackout differed from South Australia in 2016 and Texas in 2021 because no extreme weather was involved, which points to structure and management as causes.",
+      "text": "The Iberian blackout differed from South Australia in 2016 and Winter Storm Uri in Texas because no extreme weather was involved, which points to structure and management as causes.",
       "kind": "fact",
       "speaker": "Laurent Segalen",
       "at": "00:07:01",
@@ -112,7 +112,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Inverter-based plants can supply voltage and frequency support, but older interconnection standards barred them from doing so, and many inverters installed before the recent IEEE 1547 update still lack the function.",
+      "text": "Inverter-based plants can supply voltage and frequency support, but US standards dating from the 1980s barred solar from doing so; IEEE 1547 was updated only recently, and many installed inverters still lack the function.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "00:11:59",
@@ -157,7 +157,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Spanish conventional generators were legally required to provide voltage control during the April 2025 event and did not, which makes enforcement as important as technology.",
+      "text": "By the grid operator's report, Spanish conventional generators were legally obliged to provide voltage control during the April 2025 event and did not; Lacey leaves open whether that was a failure of enforcement or of communication.",
       "kind": "fact",
       "speaker": "Stephen Lacey",
       "at": "00:30:10",
@@ -234,16 +234,43 @@
       "speaker": "Jigar Shah",
       "at": "00:51:34",
       "quote": "The Europeans love getting solar panels for 9 cents a watt right now from China",
-      "concepts": ["Non-PFE Premium"],
+      "concepts": [],
       "confidence": "medium"
     },
     {
-      "text": "Chinese cells make up less than 10% of the value of a $300,000 battery system Segalen buys in Europe, so most of the value of a clean energy project stays local even with Chinese components.",
+      "text": "In Segalen's own deals, Chinese equipment is less than 10% of the value of a $300,000 battery system assembled in Europe, and panels were about 2,000 euros of a German rooftop job with some 20,000 euros of local value, so he argues most project value stays local.",
       "kind": "number",
       "speaker": "Laurent Segalen",
       "at": "00:57:28",
       "quote": "the value of Chinese equipment is less than 10%",
       "concepts": ["Lithium Iron Phosphate Battery", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the week of July 2, 2025 a heat wave with no wind pushed evening power prices in some European markets to about 1,000 euros per MWh, but the system held, which Reid takes as proof that the blackout was a Spanish problem and not a European one.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:16:24",
+      "quote": "some markets thousand euros a megawatt hour but the system didn't fold over",
+      "concepts": ["Grid Resilience"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Europe can reach energy independence only by electrifying, as the Nordic countries largely have, but it is not clear that it will, because it is tied to US fossil fuels and Germany plans more gas plants, in Reid's view.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:35:49",
+      "quote": "there's only one thing we can do, and that's move towards energy independence. And the only way you can do that is to electrify",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Europe cannot beat China in batteries by going it alone, as the failure of Northvolt after about 10 billion was spent showed, so it should cooperate with South Korean and Japanese firms or enter joint ventures with Chinese ones.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:54:58",
+      "quote": "I actually think you cannot compete by trying to go it alone",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -258,25 +285,26 @@
     { "metric": "ERCOT blackout risk before and after recent additions", "value": "16 to below 1", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Katherine Hamilton", "at": "00:21:24" },
     { "metric": "Thermostats used in the 2017 eclipse response", "value": "750,000", "unit": "thermostats", "as_of": "2017-08", "region": "California", "speaker": "Katherine Hamilton", "at": "00:21:24" },
     { "metric": "Behind-the-meter batteries in California", "value": "3,000", "unit": "MW", "as_of": "2025", "region": "California", "speaker": "Jigar Shah", "at": "00:23:18" },
+    { "metric": "European spending need over ten years, from Carlyle's follow-up report as cited by the host", "value": "9 trillion", "unit": "EUR", "as_of": "2025", "region": "Europe", "speaker": "Stephen Lacey", "at": "00:32:33" },
     { "metric": "Price of Chinese solar panels in Europe", "value": "9", "unit": "cents per watt", "as_of": "2025-07", "region": "Europe", "speaker": "Jigar Shah", "at": "00:51:34" },
     { "metric": "Price of solar panels from Turkey, Jordan, Ethiopia or India", "value": "13", "unit": "cents per watt", "as_of": "2025-07", "region": "Europe", "speaker": "Jigar Shah", "at": "00:51:34" }
   ],
   "mental_models": [
     {
       "name": "The conductor and the orchestra",
-      "explanation": "When many technologies share one grid, a collapse is first a coordination failure. Ask who was scheduling, monitoring and enforcing before asking which technology tripped.",
+      "explanation": "When many technologies share one grid, they have to be coordinated like an orchestra. If the result fails, the blame falls on the conductor first, although each section still has to improve its own playing.",
       "speaker": "Jigar Shah",
       "at": "00:18:24"
     },
     {
       "name": "Thin margins make unreliable backup",
-      "explanation": "A plant kept for system services but run a quarter of the time on expensive fuel has little reason to do more than the minimum. If the system depends on it, the payment and penalty for that service must be explicit.",
+      "explanation": "A plant kept for system services but run a quarter of the time on expensive fuel has little reason to do more than the minimum. Segalen expects the tension between gas operators and the system operator to remain whatever the new decree says.",
       "speaker": "Laurent Segalen",
       "at": "00:18:24"
     },
     {
       "name": "Petrostates and electrostates",
-      "explanation": "Some countries gain energy power through scarcity and control of fuels, others through manufacturing and technology that make energy abundant. The split helps explain trade and security choices better than climate goals do, though exporters like Norway and Canada fit both.",
+      "explanation": "Some countries gain energy power through scarcity and control of fuels, others through manufacturing and technology that make energy abundant. Segalen calls it a useful framework and notes that Canada, Brazil and Norway fit both sides.",
       "speaker": "Stephen Lacey",
       "at": "00:34:34"
     }
@@ -387,6 +415,12 @@
       "title": "The New Joule Order, and its sequel on Europe",
       "author": "Jeff Currie, Carlyle",
       "at": "00:32:33"
+    },
+    {
+      "kind": "other",
+      "title": "Analysis of the split between petrostates and electrostates",
+      "author": "Two Columbia University scholars, not named on air",
+      "at": "00:34:34"
     },
     {
       "kind": "book",

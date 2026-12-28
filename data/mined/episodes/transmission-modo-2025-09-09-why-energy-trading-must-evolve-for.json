@@ -1,8 +1,8 @@
 {
   "episode_id": "transmission-modo-2025-09-09-why-energy-trading-must-evolve-for",
   "one_liner": "Hybrid Greentech's Rasmus Rode Mosbæk says paperwork, not algorithms, is what slows European batteries, and that owners earn most when one optimizer controls the asset, the trading and the market access.",
-  "summary": "Rasmus Rode Mosbæk founded the Danish optimizer Hybrid Greentech in 2018, when few customers believed batteries could pay. By 2023, he says, payback in Denmark was 12 to 18 months. His firm runs batteries, more than 100,000 EV charge points, heat pumps and load banks as one virtual power plant, and is also the balance responsible party and retailer. Denmark is a useful test bed because it sits in two synchronous areas. DK1, in the west, follows the German and continental system with one primary reserve. DK2, in the east, follows the Nordic system, which has fewer consumers to steady frequency and so buys four primary products. Building for both gives him a template for most of Europe; the hard part of expansion is meter data, which Denmark holds in one hub but other countries leave to each distribution operator. On operations, he keeps only a router on site and runs control from the cloud, with a claimed response of 135 milliseconds against a 700 millisecond requirement. He warns that ancillary services wear cells through many small cycles and arbitrage through deep ones, so owners need regular state of health tests. Asked what limits storage, he lists permits: one to three years for grid connection, six months to two years for building permits, then land, fire and technical approvals and separate prequalification for each service. High connection fees push owners to co-locate with solar or build behind the meter. He expects no single winner among optimizers, and answers fears of saturation by saying that when one market fills, rules change and another opens.",
-  "why_it_matters": "The Danish case shows how two reserve designs in one small country change battery revenue and duration choices, which helps when comparing ERCOT, PJM and CAISO ancillary markets. The guest sells vertically integrated optimization, so his claims about response time and fewer intermediaries are partly a sales pitch.",
+  "summary": "Rasmus Rode Mosbæk founded the Danish optimizer Hybrid Greentech in 2018, when few customers believed batteries could pay. By 2023, he says, payback in Denmark was 12 to 18 months. His firm runs batteries, more than 100,000 EV charge points, heat pumps and load banks as one virtual power plant, and is also the balance responsible party and retailer. Denmark is a useful test bed because it sits in two synchronous areas. DK1, in the west, follows the German and continental system with one primary reserve. DK2, in the east, follows the Nordic system, which has fewer consumers to steady frequency and so buys four primary products. Building for both gives him a template for most of Europe; the hard part of expansion is meter data, which Denmark holds in one hub but other countries leave to each distribution operator. On operations, he keeps only a router on site and runs control from the cloud, with a claimed response of 135 milliseconds against a 700 millisecond requirement. He warns that ancillary services wear cells through many small cycles and arbitrage through deep ones, so owners need regular state of health tests. Asked what limits storage, he lists permits: one to three years for grid connection, six months to two years for building permits, then land, fire and technical approvals and separate prequalification for each service. The company now also sells EPC management services to shorten those waits. High connection fees push owners to co-locate with solar or build behind the meter. He expects no single winner among optimizers. On fears of saturation he says he does not know the future, but so far each time a market filled, another changed or opened.",
+  "why_it_matters": "The Danish case shows how two reserve designs in one small country lead to different battery revenue, and how approvals rather than technology can set the pace of storage. The guest sells vertically integrated optimization and permit support, so his claims about response time, fewer intermediaries and paperwork are partly a sales pitch.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -103,7 +103,7 @@
       "confidence": "high"
     },
     {
-      "text": "Denmark split its automatic frequency restoration reserve into separate up and down products in October 2024, which gave batteries a profitable market through mid-2025.",
+      "text": "Denmark split its automatic frequency restoration reserve into separate up and down products in October 2024, which he says has been quite profitable for batteries in the more than half a year since.",
       "kind": "fact",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:07:46",
@@ -190,7 +190,7 @@
       "kind": "mechanism",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:22:33",
-      "quote": "if you introduce multiple API layers from multiple legal entities",
+      "quote": "if you introduce multiple API layers from multiple legal entities, so market uh access for with different market actors, then you introduce operational risk and inefficiencies",
       "concepts": [
         "State of Charge",
         "Optimization Agreement",
@@ -199,7 +199,7 @@
       "confidence": "medium"
     },
     {
-      "text": "An optimizer in Denmark must handle about 15 gate closures over the 48 hours before delivery while managing state of charge live, yet the main obstacle to storage is still paperwork and the waiting between steps.",
+      "text": "A battery optimizer must handle about 15 gate closures over the 48 hours before delivery while managing state of charge live, yet the main obstacle to storage is still paperwork and the waiting between steps.",
       "kind": "opinion",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:23:33",
@@ -208,10 +208,10 @@
         "Permitting Reform",
         "State of Charge"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "A battery in Denmark can wait one to three years for a grid connection agreement, six months to two years for a building permit, about six months for land zoning, three months for fire approval and one to six months for technical approval.",
+      "text": "Asked about Europe, Mosbæk, whose experience is mainly Danish, lists these waits for a battery: sometimes one to three years for a grid connection agreement, six months to two years for a building permit, about six months for land zoning, three for fire approval, one to six for technical approval, and one day to several months to prequalify for each ancillary service.",
       "kind": "number",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35",
@@ -219,10 +219,10 @@
       "concepts": [
         "Interconnection Queue"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "High grid connection fees for standalone batteries have pushed Danish demand since October 2024 toward batteries co-located with solar or placed behind the meter at businesses, which save on those fees.",
+      "text": "High grid connection fees for standalone batteries have pushed the demand Hybrid Greentech sees since October 2024 toward batteries co-located with solar or placed behind the meter at businesses, which save on those fees.",
       "kind": "mechanism",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:25:38",
@@ -234,7 +234,7 @@
       "confidence": "high"
     },
     {
-      "text": "EU technical rules for connecting generators are read differently by each country and system operator, so approval for the same battery is not the same across Europe.",
+      "text": "EU technical rules for connecting generators may be interpreted differently by each country and system operator, which adds to the paperwork for batteries.",
       "kind": "fact",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:26:50",
@@ -277,6 +277,18 @@
         "Battery Energy Storage System"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Danish battery projects were typically 2 to 5 MW with one to two hours in recent years, while systems of 20 to 80 MWh and even several hundred MWh are now planned.",
+      "kind": "number",
+      "speaker": "Rasmus Rode Mosbæk",
+      "at": "00:14:34",
+      "quote": "now we see 30 megawatt-hour, 20 megawatt-hour, 80 and even several hundred megawatt-hour systems planned for deployment",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -330,7 +342,7 @@
       "value": "15 over 48 hours",
       "unit": "gate closures",
       "as_of": "2025-09",
-      "region": "Denmark",
+      "region": "Europe",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:23:33"
     },
@@ -339,7 +351,7 @@
       "value": "1 to 3",
       "unit": "years",
       "as_of": "2025-09",
-      "region": "Denmark",
+      "region": "Europe",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35"
     },
@@ -348,7 +360,7 @@
       "value": "6 to 24",
       "unit": "months",
       "as_of": "2025-09",
-      "region": "Denmark",
+      "region": "Europe",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35"
     },
@@ -357,7 +369,7 @@
       "value": "about 3",
       "unit": "months",
       "as_of": "2025-09",
-      "region": "Denmark",
+      "region": "Europe",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35"
     },
@@ -366,27 +378,36 @@
       "value": "1 to 6",
       "unit": "months",
       "as_of": "2025-09",
-      "region": "Denmark",
+      "region": "Europe",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35"
+    },
+    {
+      "metric": "Size of battery systems planned for deployment",
+      "value": "20 to 80, and up to several hundred",
+      "unit": "MWh",
+      "as_of": "2025-09",
+      "region": "Denmark",
+      "speaker": "Rasmus Rode Mosbæk",
+      "at": "00:14:34"
     }
   ],
   "mental_models": [
     {
       "name": "Small systems need more reserve products",
-      "explanation": "The fewer customers and machines a synchronous area has, the faster its frequency moves, so its operator buys more kinds of fast reserve. Battery revenue depends on the electrical area, not the country.",
+      "explanation": "The fewer consumers a synchronous area has, the more kinds of ancillary service it needs to keep frequency stable. That is why the Nordic side of Denmark has four primary reserve products and the continental side one.",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:06:40"
     },
     {
       "name": "Every link takes a share",
-      "explanation": "Each company between the battery and the market needs part of the revenue and can break the chain. Count the parties in the loop before comparing optimizers' revenue claims.",
+      "explanation": "Each company between the battery and the market needs part of the revenue and can break the chain. So an owner should want as few optimizers and market actors in the loop as possible, says Mosbæk, who sells the integrated version.",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:31:18"
     },
     {
       "name": "Add up the waiting, not the work",
-      "explanation": "Project time is set by the gaps between approvals. List each permit with its usual wait to find where time can be saved, since the tasks themselves are short.",
+      "explanation": "What slows a storage project is paperwork and the waiting time between the paperwork. List each approval with its usual wait to see where time can be saved.",
       "speaker": "Rasmus Rode Mosbæk",
       "at": "00:24:35"
     }

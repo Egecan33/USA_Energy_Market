@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-policy-now-2017-03-14-clearing-the-air-carbon-tax-or",
   "one_liner": "Tax scholar Jim Hines says carbon taxes and cap and trade both work by making emissions cost more; the real choice is between a certain price and a certain quantity, and who keeps the money.",
-  "summary": "Andy Stone asks Jim Hines, a professor of law and economics at the University of Michigan, how a carbon tax compares with cap and trade. Hines says they are closer than they look. A cap fixes the quantity and lets the price move. A tax fixes the price and lets the quantity move. Both discourage emissions by raising their cost. Who pays depends on design: free allowances spare producers a cost they would bear under a tax or an auction, which explains industry's preference. Most permit systems of the time gave allowances away and so raised little money, while a tax always raises revenue, and economists regard it as more efficient than taxing income. That revenue is also the political problem. He uses the control of ozone-depleting chemicals in the 1980s to show a hybrid: limits on output lifted producers' profits as a cartel would, so the US added a tax to take the gain back. Alberta's tax, with rebates to residents, won a broad coalition, and he calls it a model for the US. On competitiveness he warns of leakage: strict rules in a country with cleaner industry can raise world emissions if production moves, so agreements among countries are needed, although each has a reason to cheat. In March 2017 he expects little from the Trump administration, but thinks state programs or budget deficits could push Congress to act. His closing point is price volatility. Sulfur dioxide permit prices swung as much as oil prices, which makes planning hard, and so tax specialists prefer a tax.",
-  "why_it_matters": "It is a clear, compact statement of the price versus quantity choice that still frames RGGI, California and Washington, and of why auctioned allowances became a revenue tool. Its political forecasts are from March 2017 and can be read as a record: Congress has not adopted a carbon price in response to deficits or state programs in the way he thought possible.",
+  "summary": "Andy Stone asks Jim Hines, a professor of law and economics at the University of Michigan, how a carbon tax compares with cap and trade. Hines says they are closer than they look. A cap fixes the quantity and lets the price move. A tax fixes the price and lets the quantity move. Both discourage emissions by raising their cost. Who pays depends on design: free allowances spare producers a cost they would bear under a tax or an auction, which explains industry's preference. Most permit systems of the time gave allowances away and so raised little money, while a tax always raises revenue, and most tax specialists regard it as more efficient than taxing income. That revenue is also the political problem. He uses the control of ozone-depleting chemicals in the 1980s to show a hybrid: limits on output lifted producers' profits as a cartel would, so the US added a tax to take the gain back. Alberta's tax, with rebates to residents, won a broad coalition, and he calls it a model for the US. On competitiveness he warns of leakage: strict rules in a country with cleaner industry can raise world emissions if production moves, so agreements among countries are needed, although each has a reason to cheat. In March 2017 he reports wide doubt that the Trump administration will lead, and offers as conjecture that state programs or budget deficits could push Congress to act. His closing point is price volatility. Sulfur dioxide trading cut emissions and cost less than uniform rules, but permit prices swung as much as oil prices, which makes planning hard, and so he and many tax specialists prefer a tax.",
+  "why_it_matters": "It is a clear, compact statement of the price versus quantity choice, and of how free allowances, auctions and rebates decide who pays and who supports a policy. Its political outlook dates from March 2017 and should be read as a record of that moment. Hines speaks as a tax scholar and says that his field leans toward taxes.",
   "signal": 3,
   "pillars": [
     "environmental-markets",
@@ -209,13 +209,11 @@
       "speaker": "Jim Hines",
       "at": "00:22:32",
       "quote": "any one place has an incentive to cheat on the agreement because most of the cost is borne by others",
-      "concepts": [
-        "Carbon Leakage"
-      ],
+      "concepts": [],
       "confidence": "high"
     },
     {
-      "text": "The European Union's attempt to charge foreign airlines for carbon failed because other countries objected and trade commitments limited it.",
+      "text": "The European Union's attempt to charge foreign airlines for carbon went badly, because other countries objected and world trade commitments limit such charges.",
       "kind": "fact",
       "speaker": "Jim Hines",
       "at": "00:24:40",
@@ -224,6 +222,29 @@
         "Carbon Leakage"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Caps adopted by California and New England could lead Congress to want one national rule, or Congress could do nothing and wait for the states to back off; Hines calls both conjecture.",
+      "kind": "opinion",
+      "speaker": "Jim Hines",
+      "at": "00:26:44",
+      "quote": "Congress may feel like it's better to have it uniform throughout the country",
+      "concepts": [
+        "Cap-and-Invest"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Growing federal deficits may eventually make carbon taxes attractive as revenue even to politicians with little interest in climate change, although Hines saw no sign of it in March 2017.",
+      "kind": "forecast",
+      "speaker": "Jim Hines",
+      "at": "00:28:53",
+      "quote": "the revenue implications of carbon taxes may start to look sufficiently attractive",
+      "concepts": [
+        "Carbon Price",
+        "Federal Gasoline Tax"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Prices of US sulfur dioxide permits have been as volatile as world oil prices, according to a calculation by William Nordhaus, which makes costs hard to plan for.",
@@ -273,31 +294,24 @@
   "mental_models": [
     {
       "name": "Certain price or certain quantity",
-      "explanation": "A regulator facing uncertain abatement cost can fix the price or the quantity, not both. Choose the tax when firms need stable costs, and the cap when exceeding a limit does the most harm.",
+      "explanation": "A regulator can fix the price of emissions or their quantity, not both. A tax gives firms a known cost but no guaranteed total; a cap guarantees the total but leaves the price free to jump.",
       "speaker": "Jim Hines",
       "at": "00:03:27"
     },
     {
       "name": "A cap is a legal cartel",
-      "explanation": "When government limits output of a product, sellers can charge scarcity prices as if they had colluded. Unless the permits are auctioned or the gain is taxed, the limit itself makes incumbents richer.",
+      "explanation": "When government limits output of a product, sellers can charge scarcity prices as if they had colluded. Unless a tax takes the gain back, the limit itself makes the producers richer.",
       "speaker": "Jim Hines",
       "at": "00:14:41"
     }
   ],
   "predictions": [
     {
-      "text": "The Trump administration that took office in 2017 is unlikely to lead on climate with either a carbon tax or cap and trade.",
+      "text": "The Trump administration that took office in 2017 will not lead on climate with either a carbon tax or cap and trade during its term.",
       "speaker": "Jim Hines",
       "at": "00:26:44",
       "quote": "there's quite a bit of skepticism that the Trump administration is going to be out front on these issues",
-      "deadline": "2021-01-20"
-    },
-    {
-      "text": "Growing federal deficits may eventually make carbon taxes attractive as revenue even to politicians with little interest in climate change.",
-      "speaker": "Jim Hines",
-      "at": "00:28:53",
-      "quote": "the revenue implications of carbon taxes may start to look sufficiently attractive",
-      "deadline": null
+      "deadline": "2021-01"
     }
   ],
   "disagreements": [
@@ -338,7 +352,7 @@
     },
     {
       "name": "Acid Rain Program",
-      "definition": "The US cap and trade program for sulfur dioxide from power plants, created in 1990, the first large emissions market.",
+      "definition": "The US cap and trade program for sulfur dioxide, started in the 1990s to reduce acid rain.",
       "aliases": [
         "SO2 trading program",
         "sulfur dioxide allowance program"
@@ -389,7 +403,7 @@
   ],
   "open_questions": [
     "Do price floors, ceilings and allowance reserves in later programs remove most of the volatility that Hines holds against permits?",
-    "How durable was Alberta's coalition once a new provincial government took office?",
+    "How long did Alberta's coalition hold, and how much of it rested on the rebates?",
     "How much production and emissions have moved out of regions that price carbon, in measured data and not in theory?"
   ]
 }

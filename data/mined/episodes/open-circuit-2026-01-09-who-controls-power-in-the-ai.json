@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2026-01-09-who-controls-power-in-the-ai",
   "one_liner": "New co-host Caroline Golin, seven years at Google energy, and Jigar Shah argue that the scarce thing in the AI era is capacity and the option on power, which is why Alphabet bought Intersect rather than another PPA.",
-  "summary": "Caroline Golin joins Open Circuit after leading energy market development at Google, where she says energy went from a side project for a sustainability goal to the main limit on the company's plans. She names three storylines. First, Talen's Susquehanna deal with Amazon made co-location thinkable and forced a question the industry had avoided: what do hyperscalers owe capacity markets? Shah says data centers had lived for a decade on spare capacity left by efficiency and overbuilding and never noticed; Golin answers that they filled plants nobody else would use. Second, large load flexibility. Google began with carbon-aware computing and manual demand response, but she doubts that gigawatt campuses should swing with grid signals, because no price pays an operator to idle chips that lose value in two years. She would rather pay others to be flexible. Third, storage: one battery can smooth training load, ride through faults, firm renewables and defer lines, yet no contract pays for all of it. Shah adds that in Duke's territory solar owners could add batteries but need the utility's permission. The second half covers Alphabet's $4.75 billion purchase of Intersect Power. Golin says it buys control and speed, since an option on power cannot be bought any other way. Shah, an early backer, says Sheldon Kimber refused to sell cheap long contracts and kept projects uncontracted, so there was option value left to buy. He adds that no US gas project is being built merchant. Both note that the co-located model works today only in Texas. They close on AI tools to cut construction cost and on a shortage of electricians.",
-  "why_it_matters": "Golin gives a first-hand account of how a large buyer thought about capacity, flexibility and ownership before the 2025 to 2026 rush, including why chip economics limit demand response at training sites. Her case for paying others to flex, and Shah's for uncontracted projects, both favor businesses they work with, so read them as informed positions rather than neutral findings.",
+  "summary": "Caroline Golin joins Open Circuit after leading energy market development at Google, where she says energy went from a side project for a sustainability goal to the main limit on the company's plans. She names three storylines. First, Talen's Susquehanna deal with Amazon made co-location thinkable and forced a question the industry had avoided: what do hyperscalers owe capacity markets? Shah says data centers have in effect taken capacity from the public since 2012, using slack left by LED lighting, and never cared; Golin answers that they filled plants the industry had overbuilt and nobody else would use. Second, large load flexibility. Google began with carbon-aware computing and manual demand response, but she doubts that gigawatt campuses should swing with grid signals, because she sees no price that would make an operator idle chips that lose value so fast. She would rather pay others to be flexible. Third, storage: one battery can smooth training load, ride through faults, firm renewables and defer lines, yet no contract pays for all of it. Shah adds that in Duke's territory solar owners could add batteries but need the utility's permission. The second half covers Alphabet's $4.75 billion purchase of Intersect Power. Golin says it buys control and speed, since an option on power cannot be bought any other way. Shah, an early backer, says Sheldon Kimber refused to sell cheap long contracts and kept projects uncontracted, so there was option value left to buy. He adds that no US gas project is being built merchant. Golin notes that the co-located model works today only in Texas; Shah thinks SPP is the smartest of the other markets. They close on AI tools to cut construction cost and on a shortage of electricians.",
+  "why_it_matters": "Golin gives a first-hand account of how a large buyer thought about capacity, flexibility and ownership before the 2025 to 2026 rush, including why chip economics limit demand response at training sites. Neither is neutral: Golin negotiated for Google and now runs Envision Energy Advisors, and Shah is a clean energy investor whose former firm, Generate Capital, put the first money behind Intersect's uncontracted strategy.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -36,7 +36,7 @@
     {
       "at": "00:25:55",
       "title": "Permission and bring your own capacity",
-      "summary": "Shah uses Duke's tariff to show that technology and money are ready but permission is missing."
+      "summary": "Shah uses Duke's tariff to show that the technology is ready and money may be, but nobody clearly gives permission."
     },
     {
       "at": "00:28:03",
@@ -112,10 +112,10 @@
         "Capacity Market",
         "Behind-the-Meter Generation"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Data centers grew for about a decade on surplus capacity: the US overbuilt before 2012 and efficient lighting cut demand, so utilities offered discount rates and hyperscaler energy teams never had to plan for a lack of capacity.",
+      "text": "Data centers grew on surplus capacity that the US power industry had overbuilt by about 2012, followed by about ten years with almost no new plants, so hyperscaler energy teams never had to plan for a lack of capacity.",
       "kind": "mechanism",
       "speaker": "Caroline Golin",
       "at": "00:16:03",
@@ -151,7 +151,7 @@
       "confidence": "high"
     },
     {
-      "text": "No grid price could lead a data center operator to stop AI training, because the chips lose value too quickly, while many prices could lead it to pay someone else to reduce demand.",
+      "text": "Golin says no market signal could logically lead a data center operator to stop AI training for a grid need, because the chips depreciate too fast; she would rather see operators pay for flexibility elsewhere on the system.",
       "kind": "mechanism",
       "speaker": "Caroline Golin",
       "at": "00:23:47",
@@ -161,10 +161,10 @@
         "Load Flexibility",
         "Temporal Flexibility"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Golin is not convinced that campuses of one to three gigawatts should move up and down with grid signals, and sees better places on the system to create flexibility, such as distribution networks and commercial customers.",
+      "text": "Golin, a founding member of EPRI's DCFlex program, is not convinced that campuses of one to three gigawatts should move up and down with grid signals, and sees better places on the system to create flexibility, such as distribution networks and commercial customers.",
       "kind": "opinion",
       "speaker": "Caroline Golin",
       "at": "00:22:44",
@@ -239,7 +239,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Intersect founder Sheldon Kimber developed projects with no PPA because he thought 3 cent contracts gave away power worth 7 cents per kWh, and put his full development margin at risk to do it.",
+      "text": "Intersect founder Sheldon Kimber developed projects with no PPA because he thought long contracts gave the power away, and put his full development margin at risk; Shah's then firm Generate Capital backed him, seeing 7 cent power sold for 3 cents per kWh.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "00:42:13",
@@ -290,7 +290,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Three large investors told Shah they would now finance fully merchant batteries, after years of insisting on a return of capital from contracts.",
+      "text": "Three major investors told Shah they are now on board with fully merchant batteries, perhaps with a contract of about two years, after years of insisting on a return of capital from the contracted period.",
       "kind": "fact",
       "speaker": "Jigar Shah",
       "at": "00:49:44",
@@ -325,13 +325,36 @@
       "confidence": "low"
     },
     {
-      "text": "Startups selling equipment to data centers tell Golin they have a prototype at about 30 MW but no workforce to scale to 3 GW.",
+      "text": "Clean tech developers and startups with a prototype working at about 30 MW all tell Golin that they lack the workforce to scale to 3 GW.",
       "kind": "fact",
       "speaker": "Caroline Golin",
       "at": "00:56:07",
       "quote": "Do you have the workforce to scale to the three gigawatt level? And all of them say no",
       "concepts": [
         "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah calls SPP the smartest of MISO, PJM and SPP on co-location because it lets a data center bring its own capacity from up to two substations away.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:50:46",
+      "quote": "they are allowing people to bring your own capacity from two substations away from your data center",
+      "concepts": [
+        "Bring Your Own Capacity",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ford and other US automakers with underused battery plants are turning EV battery lines to stationary storage for data centers and the grid.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:59:27",
+      "quote": "they're repurposing EV battery lines to manufacture stationary storage systems targeting data centers and grid infrastructure",
+      "concepts": [
+        "Battery Energy Storage System"
       ],
       "confidence": "medium"
     }
@@ -350,7 +373,7 @@
       "metric": "Capacity the Talen co-location deal would remove from the PJM market",
       "value": "1,000",
       "unit": "MW",
-      "as_of": "2024",
+      "as_of": null,
       "region": "PJM",
       "speaker": "Jigar Shah",
       "at": "00:13:50"
@@ -431,7 +454,7 @@
       "metric": "EV share of new car sales: United States, Europe, China",
       "value": "about 10, 30 and 50",
       "unit": "percent",
-      "as_of": "2025",
+      "as_of": "2026-01",
       "region": "Global",
       "speaker": "Stephen Lacey",
       "at": "00:59:27"
@@ -446,7 +469,7 @@
     },
     {
       "name": "Pay the cheapest party to flex",
-      "explanation": "Compare the value of an hour of use across customers. If a chip hour is worth far more than any grid price, the operator should pay homes, shops or batteries to move instead of turning itself down.",
+      "explanation": "Compare the value of an hour of use across customers. If a chip hour is worth far more than any grid price, the operator should pay for flexibility on the distribution system or at commercial customers instead of turning itself down.",
       "speaker": "Caroline Golin",
       "at": "00:23:47"
     },
@@ -458,7 +481,7 @@
     },
     {
       "name": "One technology, one contract",
-      "explanation": "When a device can serve four needs but each contract pays for one, the device looks uneconomic in every silo. The missing piece is contract design, not technology.",
+      "explanation": "When a device can serve four needs but each contract pays for one, the device looks uneconomic in every silo. Golin sees integrated contracts as the gap to close, though she also says storage still waits for a technology breakthrough.",
       "speaker": "Caroline Golin",
       "at": "00:31:16"
     }
@@ -472,11 +495,11 @@
       "deadline": "2027-12-31"
     },
     {
-      "text": "At least five or six US states will pass laws in 2026 that force utilities or grid operators to use AI tools to optimize their systems.",
-      "speaker": "Caroline Golin",
+      "text": "At least five or six US states will pass laws that force utilities or grid operators to use AI tools to optimize their systems.",
+      "speaker": "Unclear speaker",
       "at": "01:01:31",
       "quote": "at least five or six states pass legislation that force utilities or grid operators to use AI tools",
-      "deadline": "2026-12-31"
+      "deadline": null
     },
     {
       "text": "Alphabet's acquisition of Intersect Power is expected to close in the first half of 2026.",
@@ -484,13 +507,6 @@
       "at": "00:36:41",
       "quote": "the deal is expected to close in the first half of 2026",
       "deadline": "2026-06-30"
-    },
-    {
-      "text": "Technology companies will keep raising investment in anything that gives them operational flexibility in power supply.",
-      "speaker": "Caroline Golin",
-      "at": "00:46:22",
-      "quote": "anything that does, I think you will see an increasing investment in",
-      "deadline": null
     }
   ],
   "disagreements": [

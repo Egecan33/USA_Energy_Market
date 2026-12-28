@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-markets-podcast-2022-04-14-s2e7-public-citizen-s-tyson-slocum",
-  "one_liner": "Public Citizen's Tyson Slocum argues that markets and monopolies both fail consumers without oversight, and he points to thin gas price indices, unverified outages under scarcity pricing and closed RTO rooms as proof.",
-  "summary": "Bryan Lee interviews Tyson Slocum, energy director at Public Citizen, in April 2022, soon after Russia invaded Ukraine. Slocum's theme is oversight. State renewable mandates and federal tax credits opened the door for wind and solar, then scale cut costs, while cheap fracked gas and flat demand pushed coal aside. Markets alone will not finish the job, he says, and FERC slowed it by accepting price floor rules in PJM and New England that raised costs for consumers. He supports some new transmission, but expects siting to stay hard even with stronger federal powers, and wants developers to win over communities rather than bypass them. He then turns to commodity markets. High margin requirements are a safeguard, so energy traders who asked the European Union for help should get none, and the CFTC should tighten position limits and study automated trading. Winter Storm Uri supplies his strongest evidence. A gas benchmark jumped from about $3 to $1,000 on two reported trades, and FERC has had the authority since 2005 to replace such voluntary indices with a transparent system but has not used it. In ERCOT, he argues, scarcity prices of $9,000/MWh gave owners of several plants a reason to keep some units offline, and NERC accepted their outage reports without checking them. The host objects that many earlier guests reject this view. Slocum would make weatherization a duty, not a paid service. Asked to choose, he prefers markets to monopolies, but says both need better governance, including open RTO meetings and funding for public interest groups at FERC.",
-  "why_it_matters": "The specific complaints outlast the 2022 setting: benchmarks set by a couple of voluntary trades, outage causes that nobody verifies, and stakeholder bodies closed to the public. Each one is a checkable weakness in how US power and gas prices form. Slocum is an advocate for household consumers, and his claim that generators had a motive to withhold power during Uri is an argument about incentives, not a finding that anyone did so.",
+  "one_liner": "Public Citizen's Tyson Slocum argues that neither markets nor monopolies serve consumers well without oversight, citing thin gas price indices, unverified outage reports under scarcity pricing and a closed New England stakeholder process.",
+  "summary": "Bryan Lee interviews Tyson Slocum, energy director at Public Citizen, in April 2022, soon after Russia invaded Ukraine. Slocum's theme is oversight. State renewable mandates and federal tax credits opened the door for wind and solar, then scale cut costs, while cheap fracked gas and flat demand pushed coal aside. Markets alone will not finish the job, he says, and FERC slowed it by accepting price floor rules in PJM and New England that raised costs for consumers. He supports some new transmission, but expects siting to stay hard even with stronger federal powers, and wants developers to win over communities rather than bypass them. He then turns to commodity markets. High margin requirements are a safeguard, so energy traders who asked the European Union for help should get none, and the CFTC should tighten position limits and study automated trading. Winter Storm Uri supplies his strongest evidence. A gas benchmark jumped from about $3 to $1,000 on two reported trades, and FERC has had the authority since 2005 to replace such voluntary indices with a transparent system but has not used it. In ERCOT, he argues, scarcity prices of $9,000/MWh gave owners of several plants a reason to keep some units offline, and NERC accepted their outage reports without checking them. The host objects that many earlier guests reject this view. Slocum would make weatherization a duty, not a paid service. Asked to choose, he prefers markets to monopolies, but says both need better governance, including open RTO meetings and funding for public interest groups at FERC, which would help groups like his own. He also sits on two CFTC advisory committees.",
+  "why_it_matters": "The specific complaints outlast the 2022 setting: benchmarks set by a couple of voluntary trades, outage causes that nobody verifies, and stakeholder bodies closed to the public. Each one is a checkable weakness in how US power and gas prices form. Slocum is an advocate for household consumers whose group could benefit from the FERC intervenor funding he supports, and his claim that generators had a motive to withhold power during Uri is an argument about incentives, not a finding that anyone did so.",
   "signal": 4,
   "pillars": [
     "regulation-institutions",
@@ -134,6 +134,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Building all the transmission that planners call for will stay very challenging even with the expanded federal siting authority in the infrastructure law, so other ways to integrate renewables than large lines deserve attention.",
+      "kind": "forecast",
+      "speaker": "Tyson Slocum",
+      "at": "p0027",
+      "quote": "it's actually going to continue to be very challenging, even with expanded federal siting authority",
+      "concepts": [
+        "Backstop Siting Authority"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Limiting local communities' right to challenge renewable projects, as New York did by law, is the wrong path; developers should offer more benefits and do more to persuade local people.",
       "kind": "opinion",
       "speaker": "Tyson Slocum",
@@ -243,6 +254,17 @@
       "confidence": "high"
     },
     {
+      "text": "Natural gas price indices can be replaced in an orderly way, Slocum argues, because banks, consumer advocates and others on a CFTC advisory committee on which he sits worked out a replacement for the far larger LIBOR benchmark.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0045",
+      "quote": "come up with an orderly process to replace the multitrillion-dollar LIBOR benchmark",
+      "concepts": [
+        "Daily Gas Index"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "ERCOT's scarcity pricing of $9,000/MWh gives an owner of several plants a reason to keep some units offline during a shortage, because bringing enough capacity back would end the high price.",
       "kind": "mechanism",
       "speaker": "Tyson Slocum",
@@ -269,7 +291,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Weatherizing a power plant should be a condition of operating it, not a paid service, because the Federal Power Act treats the power business as affected with the public interest.",
+      "text": "Market signals for new US power plants already point to renewables: citing Energy Information Administration data, Slocum says almost all planned new capacity in 2022 was wind, solar and storage, with little new gas and no new coal.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0050",
+      "quote": "almost all new, planned capacity coming online in the United States, is renewable energy",
+      "concepts": [
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Weatherizing a power plant should be a condition of operating it, not something the market pays extra for, a position Slocum shares with FERC Chairman Richard Glick, because the Federal Power Act treats the power business as affected with the public interest.",
       "kind": "opinion",
       "speaker": "Tyson Slocum",
       "at": "p0051",
@@ -281,7 +314,7 @@
       "confidence": "medium"
     },
     {
-      "text": "RTO rules change so often, partly because power companies in the stakeholder process rewrite them to protect promised returns, that the complexity now hurts efficiency, affordability and reliability.",
+      "text": "RTO rules change so often, partly because power companies in the stakeholder process press for changes that protect the returns they promised investors, that the complexity now hurts efficiency, affordability and reliability.",
       "kind": "opinion",
       "speaker": "Tyson Slocum",
       "at": "p0053",
@@ -292,7 +325,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Asked to choose, Slocum rates markets above monopoly regulation for consumers, citing cost overruns at Georgia Power's nuclear project and the Kemper plant in Mississippi, but says both need better governance.",
+      "text": "Asked to choose, Slocum rates markets above monopoly regulation for consumers, citing Georgia Power's nuclear project and the Kemper plant in Mississippi as boondoggles that left ratepayers with large debts, but says both models need better governance.",
       "kind": "opinion",
       "speaker": "Tyson Slocum",
       "at": "p0056",
@@ -301,6 +334,17 @@
         "Electricity Restructuring",
         "Vertically Integrated Utility",
         "Regulatory Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC should require all RTOs to follow open meetings laws, be subject to the Freedom of Information Act and give every affected stakeholder a meaningful part in decisions.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0058",
+      "quote": "if we have RTOs that are subject to the Freedom of Information Act",
+      "concepts": [
+        "RTO Governance"
       ],
       "confidence": "medium"
     },
@@ -316,7 +360,7 @@
       "confidence": "high"
     },
     {
-      "text": "FERC's Office of Public Participation needs more resources and a rulemaking on intervenor funding before it can help the public take real part in FERC cases.",
+      "text": "FERC's Office of Public Participation needs more resources and a rulemaking on intervenor funding to help the public take part in FERC cases, says Slocum, whose own group could receive such funding.",
       "kind": "opinion",
       "speaker": "Tyson Slocum",
       "at": "p0060",
@@ -326,9 +370,29 @@
         "Intervenor Compensation"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Consumers are half of the electricity system but do not hold half of the voting rights in RTO stakeholder processes, where transmission and generation owners have outsized influence.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0060",
+      "quote": "we don't have 50% of the voting rights or the participation in these systems",
+      "concepts": [
+        "RTO Governance"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
+    {
+      "metric": "Dues-paying members of Public Citizen",
+      "value": "over 500,000",
+      "unit": "members",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0011"
+    },
     {
       "metric": "Renewable share of US electricity",
       "value": "over 20",
@@ -393,64 +457,40 @@
       "at": "p0042"
     },
     {
-      "metric": "ERCOT scarcity price during Winter Storm Uri",
+      "metric": "ERCOT price level in scarcity pricing events, as Slocum states it",
       "value": "9,000",
       "unit": "$/MWh",
-      "as_of": "2021-02",
+      "as_of": null,
       "region": "ERCOT",
       "speaker": "Tyson Slocum",
       "at": "p0046"
-    },
-    {
-      "metric": "Dues-paying members of Public Citizen",
-      "value": "over 500,000",
-      "unit": "members",
-      "as_of": "2022",
-      "region": "United States",
-      "speaker": "Tyson Slocum",
-      "at": "p0011"
     }
   ],
   "mental_models": [
     {
-      "name": "Fleet owners see scarcity differently",
-      "explanation": "A single-plant owner always wants to run in a shortage. An owner of ten plants may earn more by leaving two offline if that keeps the price at its cap. When you judge scarcity pricing, look at who owns more than one unit.",
-      "speaker": "Tyson Slocum",
-      "at": "p0046"
-    },
-    {
       "name": "Policy opens the door, markets scale",
-      "explanation": "A mandate or credit gives a costly technology its first customers, and competition then lowers cost. Credit both, and do not expect the second step to occur without the first.",
+      "explanation": "A mandate or credit gives a costly technology its first customers, and competition then lowers cost. Slocum credits both steps, and says there would have been little room for renewables without the first.",
       "speaker": "Tyson Slocum",
       "at": "p0023"
     },
     {
       "name": "Ask how many trades are behind the price",
-      "explanation": "An index is only as sound as the trades reported to it. When liquidity vanishes, a benchmark that binds thousands of contracts may rest on one or two deals.",
+      "explanation": "An index is only as sound as the trades reported to it. When liquidity vanishes, a benchmark that sets the price for dozens of contract types may rest on two deals.",
       "speaker": "Tyson Slocum",
       "at": "p0042"
-    }
-  ],
-  "predictions": [
-    {
-      "text": "Building all the transmission that planners call for will remain very difficult even with the expanded federal siting authority of the 2021 infrastructure law.",
-      "speaker": "Tyson Slocum",
-      "at": "p0027",
-      "quote": "it's actually going to continue to be very challenging, even with expanded federal siting authority",
-      "deadline": null
-    }
-  ],
-  "disagreements": [
-    {
-      "topic": "Whether ERCOT scarcity pricing encourages reliability",
-      "position": "The design rewards long shortages, because owners of several plants gain if some stay offline.",
-      "against": "Bryan Lee and earlier guests on the show, who hold that high prices bring plants online and guide investment",
-      "speaker": "Tyson Slocum",
-      "at": "p0046"
     },
     {
+      "name": "Fleet owners see scarcity differently",
+      "explanation": "The owner of a single plant has little financial incentive to create scarcity. An owner of ten plants may earn more by leaving two offline if that keeps the price at its cap. The check that follows is to look at who owns more than one unit.",
+      "speaker": "Tyson Slocum",
+      "at": "p0046"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
       "topic": "Whether state-backed renewables distort capacity markets",
-      "position": "Slocum rejects the case for price floors on state-supported resources and says the floors only protect fossil plants.",
+      "position": "Slocum rejects the case for price floors on state-supported resources and says the floors let more expensive fossil plants clear at consumers' cost.",
       "against": "RTOs and incumbent fossil generators who told FERC that subsidized bids were unfairly low",
       "speaker": "Tyson Slocum",
       "at": "p0026"
@@ -461,6 +501,13 @@
       "against": "Large trading and energy companies that asked the European Union for support in March 2022",
       "speaker": "Tyson Slocum",
       "at": "p0038"
+    },
+    {
+      "topic": "Whether ERCOT scarcity pricing encourages reliability",
+      "position": "The design rewards long shortages, because owners of several plants gain if some stay offline.",
+      "against": "Many earlier guests on the show who, Bryan Lee says, would take exception; he frames the ERCOT approach as price signals for investment",
+      "speaker": "Tyson Slocum",
+      "at": "p0046"
     }
   ],
   "concepts": [
@@ -648,6 +695,7 @@
     "Did anyone later verify the outage causes that generators reported to NERC after Winter Storm Uri?",
     "Do outage durations during Uri differ between owners of one plant and owners of many?",
     "Did FERC adopt intervenor funding rules for the Office of Public Participation?",
-    "Has NEPOOL opened its stakeholder meetings to the public or the press since 2022?"
+    "Has NEPOOL opened its stakeholder meetings to the public or the press since 2022?",
+    "Which ERCOT price cap applied during Winter Storm Uri? Bryan Lee speaks of a $5,000 cap and Slocum of $9,000/MWh."
   ]
 }

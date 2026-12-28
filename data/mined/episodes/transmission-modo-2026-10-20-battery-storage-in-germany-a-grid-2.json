@@ -1,8 +1,8 @@
 {
   "episode_id": "transmission-modo-2026-10-20-battery-storage-in-germany-a-grid-2",
-  "one_liner": "A German grid operator facing more than 80 GW of new battery applications on its own network says ranking projects by maturity fixes the queue, but only operating rules and better price signals stop batteries from raising congestion costs.",
-  "summary": "Ed Porter interviews Wilhelm Kiewitt, head of energy economics at 50Hertz, one of Germany's four transmission system operators. Kiewitt starts with the connection queue. Germany allocated grid access to batteries first come, first served, which paid for speed instead of readiness and produced a wave of applications. The four operators have replaced it with a maturity-based scheme that scores land, permits and finance. It does not create capacity, but it should put scarce connections in the hands of projects that will be built. The scale explains the change: 50Hertz went from a handful of requests a year to more than 100, has already reserved 14 GW for batteries, and received about 180 new battery applications this year worth more than 80 GW, roughly Germany's peak load. Kiewitt doubts all of it has a business case and expects most commissioning in the early 2030s. He then turns to cost. Grid spending is rising with offshore connections and a rebuilt network, regulated costs pass through to users, and a government subsidy that softens grid fees is political and temporary. He would not charge batteries for wider reinforcement, because he expects them to lower system costs, and says location and operation matter more for data centers. On market design the two differ: Kiewitt rejects dynamic grid fees as unworkable in practice and wants smaller bidding zones and flexible connection agreements openly debated, while Porter sees dynamic fees as an imperfect proxy worth having. The closing argument is about operation. Large merchant batteries running without limits would add uncertainty and raise the roughly 4 billion euros a year spent on congestion management, so the operators published requirements in May 2026 that try to keep the investment case while making batteries predictable.",
-  "why_it_matters": "Germany is running the same experiment as US grid operators: replacing a serial queue with readiness tests, then finding that connection rules say nothing about where or how batteries run. The numbers show how little a queue total says about what gets built. The view comes from a grid operator with an interest in predictable assets, so the claim that operating limits leave the battery business case intact needs testing against developer evidence.",
+  "one_liner": "A German grid operator facing over 80 GW of new battery applications says ranking projects by maturity should get ready ones connected, but batteries also need operating requirements to lower congestion costs, not raise them.",
+  "summary": "Ed Porter interviews Wilhelm Kiewitt, head of energy economics at 50Hertz, one of Germany's four transmission system operators. Kiewitt starts with the connection queue. Germany allocated grid access to batteries first come, first served, which paid for speed instead of readiness and produced a wave of applications. The four operators have replaced it with a maturity-based scheme that scores land, permits and finance. It does not create capacity, but it should put scarce connections in the hands of projects that will be built. The scale explains the change: 50Hertz went from a handful of requests a year to more than 100, has already reserved 14 GW for batteries, and received about 180 new battery applications this year worth more than 80 GW, roughly Germany's peak load. Kiewitt doubts all of it has a business case and expects a lot of the commissioning in the early 2030s. He then turns to cost. Grid spending is rising with offshore connections and a rebuilt network, regulated costs pass through to users, and a government subsidy that softens grid fees is political and temporary. He would not charge batteries for wider reinforcement, because he expects them to lower system costs, and says location and operation matter more for data centers. On market design the two differ: Kiewitt opposes dynamic grid fees as far too complicated in practice and wants smaller bidding zones and flexible connection agreements openly debated, while Porter sees dynamic fees as an imperfect proxy worth having. The closing argument is about operation. Large merchant batteries running without limits would add uncertainty and raise the roughly 4 billion euros a year spent on congestion management, so the operators published requirements in May 2026 that try to keep the investment case while making batteries predictable.",
+  "why_it_matters": "Germany is replacing a first come, first served queue with readiness tests, a change Porter expects to see in more grids worldwide, and is treating how batteries operate as a second problem that needs its own requirements. The numbers show how far a queue total can stand from what gets built. The view comes from a grid operator with an interest in predictable assets, so the claim that operating limits leave the battery business case intact needs testing against developer evidence.",
   "signal": 3,
   "pillars": [
     "transmission-interconnection",
@@ -65,7 +65,7 @@
   ],
   "claims": [
     {
-      "text": "Germany uses separate grid allocation schemes for power plants, renewables and loads such as electrolysers and industry. Batteries fitted none of them, so the transmission operators created a maturity-based scheme that still needs a legal framework as of October 2026.",
+      "text": "Germany uses separate grid allocation schemes for power plants, renewables and loads such as electrolysers and industry. After a debate over which one should apply to batteries, the transmission operators created a maturity-based scheme that still needs a legal framework as of October 2026.",
       "kind": "fact",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:01:03",
@@ -195,6 +195,17 @@
       "confidence": "high"
     },
     {
+      "text": "Battery developers at the end of the German queue may still have a chance of a connection, because many applicants ahead of them will not build; Porter had judged the chances of late entrants slim.",
+      "kind": "opinion",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:13:42",
+      "quote": "there's a lot of the of the guys before you that in the end will not really build",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "German transmission operators recover every cost the regulator accepts through grid fees charged to distribution operators, who pass them to end users. When the grid fee subsidy ends the operators lose nothing, and end users see a sharp price increase.",
       "kind": "mechanism",
       "speaker": "Wilhelm Kiewitt",
@@ -205,6 +216,17 @@
         "Energy Affordability"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Political pressure on German grid fees is likely to increase, because grid fees are rising sharply while generation is, in Kiewitt's words, only a minor part of the bill.",
+      "kind": "forecast",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:19:27",
+      "quote": "the political pressure on grid fees is going to increase in the future",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Batteries should not pay for wider network upgrades in Germany, in Kiewitt's view, because well-integrated batteries should lower transmission costs. Grid users should carry the upgrade cost.",
@@ -242,10 +264,10 @@
         "Dynamic Grid Fee",
         "Transmission Congestion"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Splitting Germany's single bidding zone would let prices differ between regions and show batteries where electricity is scarce or in excess.",
+      "text": "Splitting Germany's single bidding zone would let prices differ somewhat between regions, \"not a lot, but a bit\", and show batteries where electricity is scarce or in excess.",
       "kind": "mechanism",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:26:08",
@@ -254,7 +276,7 @@
         "Bidding Zone",
         "Transmission Congestion"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Porter would prefer a nodal or zonal market in Germany and treats dynamic grid fees as a second-best proxy that is still better than no locational signal.",
@@ -268,6 +290,30 @@
         "Bidding Zone"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Germany's four transmission operators have started a process with stakeholders and the ministry on market design options from 2030, including flexible connection agreements, feasibility ranges and a split of the single bidding zone.",
+      "kind": "fact",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:27:12",
+      "quote": "discuss about market design options that can actually help system operation",
+      "concepts": [
+        "Flexible Connection Agreement",
+        "Bidding Zone"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kiewitt says transmission operators have not fully understood who stands behind a single battery, including operators, investors, developers and tolling parties, so they are still learning how batteries are financed.",
+      "kind": "opinion",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:30:27",
+      "quote": "the whole way of how batteries are actually financed is something that that grid operators still have to understand",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
     },
     {
       "text": "German grid users pay roughly 4 billion euros a year for congestion management, the cost of the grid being unable to carry scheduled power from where it is made to where it is used.",
@@ -306,19 +352,45 @@
       "confidence": "high"
     },
     {
-      "text": "Kiewitt says transmission operators have not fully understood who stands behind a single battery, including operators, investors, developers and tolling parties, so they are still learning how batteries are financed.",
+      "text": "Electricity prices are a political result and not a natural one, Kiewitt argues, so Germany should discuss lowering them even if that means subsidizing electricity more than today, to keep public support for electrification.",
       "kind": "opinion",
       "speaker": "Wilhelm Kiewitt",
-      "at": "00:30:27",
-      "quote": "the whole way of how batteries are actually financed is something that that grid operators still have to understand",
+      "at": "00:33:42",
+      "quote": "even if it would mean that we have to subsidize electricity even more than we are doing today",
       "concepts": [
-        "Battery Toll",
-        "Merchant Storage"
+        "Energy Affordability"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     }
   ],
   "numbers": [
+    {
+      "metric": "Distribution system operators",
+      "value": "800 plus",
+      "unit": "companies",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "Ed Porter",
+      "at": "00:06:25"
+    },
+    {
+      "metric": "New connection capacity 50Hertz decided to provide to applicants, all technologies",
+      "value": "more than 30",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "50Hertz area, Germany",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:08:31"
+    },
+    {
+      "metric": "Battery capacity with a positive 50Hertz grid reservation",
+      "value": "14",
+      "unit": "GW",
+      "as_of": "2026-10",
+      "region": "50Hertz area, Germany",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:09:32"
+    },
     {
       "metric": "New battery applications at 50Hertz in the 2026 maturity round",
       "value": "roughly 180",
@@ -338,33 +410,6 @@
       "at": "00:10:33"
     },
     {
-      "metric": "Peak load of Germany",
-      "value": "80",
-      "unit": "GW",
-      "as_of": "2026",
-      "region": "Germany",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:11:33"
-    },
-    {
-      "metric": "Battery capacity with a positive 50Hertz grid reservation",
-      "value": "14",
-      "unit": "GW",
-      "as_of": "2026-10",
-      "region": "50Hertz area, Germany",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:09:32"
-    },
-    {
-      "metric": "New connection capacity 50Hertz decided to provide to applicants, all technologies",
-      "value": "more than 30",
-      "unit": "GW",
-      "as_of": "2026",
-      "region": "50Hertz area, Germany",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:08:31"
-    },
-    {
       "metric": "Battery reservations at all four German transmission operators",
       "value": "probably more than 50",
       "unit": "GW",
@@ -372,6 +417,15 @@
       "region": "Germany",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:10:33"
+    },
+    {
+      "metric": "Peak load of Germany",
+      "value": "80",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:11:33"
     },
     {
       "metric": "Modo Energy forecast of German battery capacity in 2050",
@@ -383,15 +437,6 @@
       "at": "00:11:33"
     },
     {
-      "metric": "Annual cost of congestion management",
-      "value": "roughly 4",
-      "unit": "billion euros a year",
-      "as_of": "2026",
-      "region": "Germany",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:31:29"
-    },
-    {
       "metric": "Last year of the grid fee subsidy",
       "value": "2029",
       "unit": "year",
@@ -401,65 +446,58 @@
       "at": "00:16:15"
     },
     {
-      "metric": "Distribution system operators",
-      "value": "800 plus",
-      "unit": "companies",
+      "metric": "Annual cost of congestion management",
+      "value": "roughly 4",
+      "unit": "billion euros a year",
       "as_of": "2026",
       "region": "Germany",
-      "speaker": "Ed Porter",
-      "at": "00:06:25"
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:31:29"
     }
   ],
   "mental_models": [
     {
       "name": "The towel on the sun lounger",
-      "explanation": "A free or cheap place in line will be claimed by everyone who might want it. If the queue rewards speed, its length measures the price of applying and not the demand for connections, so the fix is to test readiness.",
+      "explanation": "First come, first served lets applicants reserve a slot the way holidaymakers put a towel on a sun lounger: it rewards the speed of applying, not the ability to use the connection. The fix is to score readiness, such as land, permits and finance.",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:02:06"
     },
     {
-      "name": "Connection rules and operating rules are separate problems",
-      "explanation": "Maturity scoring decides who gets connected. Separate operating requirements decide whether a connected battery eases or worsens congestion. Using one tool for both jobs either cuts the queue unfairly or leaves operation unmanaged.",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:32:31"
-    },
-    {
       "name": "Proxies pile up",
-      "explanation": "Each small market fix invites another, until even the operator's own experts cannot follow the rules. Deciding on the target system first is cheaper than adding layers of partial signals.",
+      "explanation": "Porter's point is that each small market fix invites another; Kiewitt answers that German rules are already so complicated that his own experts do not follow all of them, and wants simplification and lasting measures built around the target system instead of proxies.",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:29:23"
+    },
+    {
+      "name": "Connection rules and operating rules are separate problems",
+      "explanation": "Maturity scoring decides who gets connected. Separate operating requirements aim to make a connected battery predictable for congestion management, and Kiewitt stresses that they are not meant to shrink the queue.",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:32:31"
     }
   ],
   "predictions": [
     {
-      "text": "Many of the batteries reserved on German transmission grids will be built and connected in the early 2030s and not by 2029.",
+      "text": "A lot of batteries will be built and connected in Germany during the early 2030s, because construction and permits take time after a grid agreement.",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:10:33",
       "quote": "we are going to see a lot of batteries being built and connected during the early 30s",
-      "deadline": "2033-12-31"
-    },
-    {
-      "text": "Political pressure on German grid fees will increase as they take a larger share of the electricity bill.",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:19:27",
-      "quote": "the political pressure on grid fees is going to increase in the future",
       "deadline": null
     }
   ],
   "disagreements": [
-    {
-      "topic": "Dynamic grid fees",
-      "position": "Dynamic grid fees sound good in theory but are too complicated in practice and are not the way to align batteries with the grid.",
-      "against": "Academics and consultants who promote dynamic grid fees, and Ed Porter, who sees them as better than no locational signal",
-      "speaker": "Wilhelm Kiewitt",
-      "at": "00:25:06"
-    },
     {
       "topic": "Charging batteries for wider grid reinforcement",
       "position": "Batteries should not pay more toward wider upgrades, because they should lower system costs once integrated well.",
       "against": "The idea, raised by Porter and under discussion in the German regulator's AgNes process, that specific projects carry more of the reinforcement cost",
       "speaker": "Wilhelm Kiewitt",
       "at": "00:22:38"
+    },
+    {
+      "topic": "Dynamic grid fees",
+      "position": "Dynamic grid fees sound good in theory but are too complicated in practice and are not the way to align batteries with the grid.",
+      "against": "Academics and consultants who promote dynamic grid fees, and Ed Porter, who sees them as better than no locational signal",
+      "speaker": "Wilhelm Kiewitt",
+      "at": "00:25:06"
     }
   ],
   "concepts": [

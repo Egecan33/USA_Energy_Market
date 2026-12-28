@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-policy-now-2026-10-06-paying-more-for-less-the-rising",
-  "one_liner": "Former Massachusetts DPU chair James Van Nostrand argues that gas bills rise while use falls because cost trackers paid utilities to replace $250 billion of pipe with no visible safety gain.",
-  "summary": "Andy Stone asks why US homes burn less gas yet pay more for it. James Van Nostrand, who chaired the Massachusetts DPU from 2023 to 2025 and now works at the Future of Heat Initiative, says throughput is falling because winters are warmer, houses are more efficient and heat pumps have outsold gas furnaces for four years. Meanwhile utilities keep replacing leak-prone pipe, so a bill that was two-thirds commodity around 2010 is now two-thirds delivery. He traces the spending to PHMSA's distribution integrity rule and its 2011 call to action, after which 43 states adopted infrastructure trackers. These give near-immediate recovery and remove the regulatory lag that disciplines costs. His group's July 2026 report counts $250 billion spent over 15 years and finds no change in the trend of safety incidents, which he blames on utilities chasing rate base instead of risk. In Massachusetts the DPU cut the annual cap from 3% to 2.5% of revenue, later 2%, demanded better risk ranking, and required proof that repair, relining and non-pipe options were considered. The harder problem is shrinking the network. One holdout customer can block decommissioning under the obligation to serve, so California's SB 1221 lets two-thirds of a neighborhood decide. He wants integrated gas and electric planning, sees decoupling-style protection as workable for combination utilities, and thermal networks as a possible path for gas-only ones. He dislikes hybrid heating because it keeps the pipes for a few cold days. He ends by calling the claim that fossil fuel is the cheaper path a false narrative, and warns that an unmanaged transition leaves low-income customers paying for the network.",
+  "one_liner": "Former Massachusetts DPU chair James Van Nostrand argues that gas bills rise while use falls because utilities spent $250 billion in 15 years, mainly on pipe replacement sped up by cost trackers, with no visible safety gain.",
+  "summary": "Andy Stone asks why US homes burn less gas yet pay more for it. James Van Nostrand, who chaired the Massachusetts DPU from 2023 to 2025 and now works at the Future of Heat Initiative, says throughput is falling because winters are warmer, houses are more efficient and heat pumps have outsold gas furnaces for four years. Meanwhile utilities keep replacing leak-prone pipe, so a bill that was two-thirds commodity around 2010 is now two-thirds delivery. He traces the spending to PHMSA's distribution integrity rule and its 2011 call to action, after which 43 states adopted infrastructure trackers. These give near-immediate recovery and remove the regulatory lag that disciplines costs. His group's July 2026 report counts $250 billion spent over 15 years and finds no change in the trend of safety incidents, which he blames on utilities chasing rate base instead of risk. In Massachusetts the DPU cut the annual cap from 3% to 2.5% of revenue, later 2%, demanded better risk ranking, and required proof that repair, relining and non-pipe options were considered. The harder problem is shrinking the network. One holdout customer can block decommissioning under the obligation to serve, so California's SB 1221 lets two-thirds of a neighborhood decide in demonstration projects. He wants integrated gas and electric planning, sees decoupling-style protection as workable for combination utilities, and thermal networks as a possible path for gas-only ones. He dislikes hybrid heating because it keeps the pipes for a few cold days. He ends by calling the claim that fossil fuel is the cheaper path a false narrative, and warns that an unmanaged transition leaves low-income customers paying for the network.",
   "why_it_matters": "It gives a regulator's account of how a rate mechanism, not commodity cost, drives gas bills, and names the levers that change it: tracker caps, risk ranking, non-pipe alternatives and the obligation to serve. Anyone modelling gas utility rate base growth or electric winter load should watch how many states follow Massachusetts and California. Van Nostrand now advocates for this outcome, so the safety finding rests on his own group's report.",
   "signal": 4,
   "pillars": [
@@ -77,7 +77,11 @@
       "speaker": "James Van Nostrand",
       "at": "00:08:06",
       "quote": "two-thirds of your bill was the commodity and one third was the delivery 15 years ago and now that's flipped",
-      "concepts": ["Delivery Charge", "Local Distribution Company", "Energy Affordability"],
+      "concepts": [
+        "Delivery Charge",
+        "Local Distribution Company",
+        "Energy Affordability"
+      ],
       "confidence": "high"
     },
     {
@@ -86,7 +90,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:08:06",
       "quote": "the last four years, electric heat pumps have outsold natural gas furnaces",
-      "concepts": ["Heat Pump", "Electrification"],
+      "concepts": [
+        "Heat Pump",
+        "Electrification"
+      ],
       "confidence": "high"
     },
     {
@@ -95,7 +102,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:09:45",
       "quote": "last year spent 33 billion dollars nationwide on capital spending mostly pipe replacement",
-      "concepts": ["Local Distribution Company", "Rate Base Growth"],
+      "concepts": [
+        "Local Distribution Company",
+        "Rate Base Growth"
+      ],
       "confidence": "medium"
     },
     {
@@ -104,7 +114,9 @@
       "speaker": "James Van Nostrand",
       "at": "00:10:51",
       "quote": "you really should help the utilities address this leak-prone pipe by putting in accelerated cost recovery mechanisms in place or infrastructure trackers",
-      "concepts": ["Rate Rider"],
+      "concepts": [
+        "Rate Rider"
+      ],
       "confidence": "high"
     },
     {
@@ -113,7 +125,9 @@
       "speaker": "James Van Nostrand",
       "at": "00:15:16",
       "quote": "43 states did what FIMSA wanted in the call to action. They adopted these infrastructure trackers",
-      "concepts": ["Rate Rider"],
+      "concepts": [
+        "Rate Rider"
+      ],
       "confidence": "medium"
     },
     {
@@ -122,7 +136,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:12:04",
       "quote": "We'd have six months to look at that. End of April, we'd issue an order. And May 1, they'd begin immediately to recover those costs in rates",
-      "concepts": ["Rate Rider", "General Rate Case"],
+      "concepts": [
+        "Rate Rider",
+        "General Rate Case"
+      ],
       "confidence": "high"
     },
     {
@@ -131,7 +148,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:13:09",
       "quote": "there was literally no discernible change in the slope of the line before and after 2011",
-      "concepts": ["Rate Base Growth", "Rate Rider"],
+      "concepts": [
+        "Rate Base Growth",
+        "Rate Rider"
+      ],
       "confidence": "medium"
     },
     {
@@ -140,7 +160,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:13:09",
       "quote": "you utilities did a horrible job of basically aligning their spending on the basis of risk prioritization",
-      "concepts": ["Rate Base", "Averch-Johnson Effect"],
+      "concepts": [
+        "Rate Base",
+        "Averch-Johnson Effect"
+      ],
       "confidence": "medium"
     },
     {
@@ -149,7 +172,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:16:25",
       "quote": "you take away that that regulatory lag, you take away that incentive control cost",
-      "concepts": ["Regulatory Lag", "Rate Rider"],
+      "concepts": [
+        "Regulatory Lag",
+        "Rate Rider"
+      ],
       "confidence": "high"
     },
     {
@@ -158,7 +184,22 @@
       "speaker": "James Van Nostrand",
       "at": "00:16:25",
       "quote": "the spending per mile was going up double-digit inflation every year, and the number of miles addressed was going down",
-      "concepts": ["Rate Rider", "Regulatory Lag"],
+      "concepts": [
+        "Rate Rider",
+        "Regulatory Lag"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Massachusetts DPU's December 2023 future of gas order protected investment already made, but put the burden on gas companies to show that new infrastructure is necessary and that non-pipe alternatives were considered before they recover the cost.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:05:44",
+      "quote": "going forward the gas companies have the burden to show is this additional infrastructure really necessary",
+      "concepts": [
+        "Non-Pipe Alternative",
+        "Local Distribution Company"
+      ],
       "confidence": "high"
     },
     {
@@ -167,7 +208,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:19:39",
       "quote": "we cranked that from 3% down to 2.5%. And the subsequent commission has cranked it down another half percent to two percent",
-      "concepts": ["Rate Rider", "Public Utility Commission"],
+      "concepts": [
+        "Rate Rider",
+        "Public Utility Commission"
+      ],
       "confidence": "high"
     },
     {
@@ -176,7 +220,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:22:05",
       "quote": "National Grid would spend four and a half million dollars a mile to replace the pipe",
-      "concepts": ["Non-Pipe Alternative", "Electrification"],
+      "concepts": [
+        "Non-Pipe Alternative",
+        "Electrification"
+      ],
       "confidence": "medium"
     },
     {
@@ -185,7 +232,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:23:09",
       "quote": "You have that one holdout, then you can't decommission the line and then the savings all go away",
-      "concepts": ["Electric Service Obligation", "Non-Pipe Alternative"],
+      "concepts": [
+        "Electric Service Obligation",
+        "Non-Pipe Alternative"
+      ],
       "confidence": "high"
     },
     {
@@ -194,7 +244,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:24:11",
       "quote": "If two-thirds of the customers agree to give up their gas, that's sufficient",
-      "concepts": ["Non-Pipe Alternative", "Electrification"],
+      "concepts": [
+        "Non-Pipe Alternative",
+        "Electrification"
+      ],
       "confidence": "high"
     },
     {
@@ -203,7 +256,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:26:29",
       "quote": "you may have an opportunity to decommission, but there may not be sufficient capacity on the electric company side to take on that load",
-      "concepts": ["Integrated Gas-Electric Distribution Planning", "Heat Pump"],
+      "concepts": [
+        "Integrated Gas-Electric Distribution Planning",
+        "Heat Pump"
+      ],
       "confidence": "high"
     },
     {
@@ -212,16 +268,23 @@
       "speaker": "James Van Nostrand",
       "at": "00:27:33",
       "quote": "it's very similar to decoupling, which is what we did on energy efficiency",
-      "concepts": ["Revenue Decoupling", "Local Distribution Company"],
+      "concepts": [
+        "Revenue Decoupling",
+        "Local Distribution Company"
+      ],
       "confidence": "high"
     },
     {
-      "text": "Networked geothermal with ground source heat pumps lowers winter electric peaks compared with air source heat pumps and so avoids wires investment, but the first projects, such as Eversource's Framingham loop of about 145 customers, are costly.",
+      "text": "Networked geothermal with ground source heat pumps lowers electric peaks compared with air source heat pumps and so avoids wires investment, but the first projects, such as Eversource's Framingham loop of about 145 customers, are costly.",
       "kind": "mechanism",
       "speaker": "James Van Nostrand",
       "at": "00:29:56",
       "quote": "the efficiencies are so great that the peaks are so much lower",
-      "concepts": ["Thermal Energy Network", "Heat Pump", "Winter Peaking"],
+      "concepts": [
+        "Thermal Energy Network",
+        "Heat Pump",
+        "Winter Peaking"
+      ],
       "confidence": "medium"
     },
     {
@@ -230,7 +293,11 @@
       "speaker": "James Van Nostrand",
       "at": "00:33:31",
       "quote": "you're using that natural gas furnace three or four days of the year, maybe a week of the year",
-      "concepts": ["Heat Pump", "Local Distribution Company", "Fixed Customer Charge"],
+      "concepts": [
+        "Heat Pump",
+        "Local Distribution Company",
+        "Fixed Customer Charge"
+      ],
       "confidence": "medium"
     },
     {
@@ -239,7 +306,10 @@
       "speaker": "James Van Nostrand",
       "at": "00:36:46",
       "quote": "the wind project went forward just because it was a quid pro quo",
-      "concepts": ["Offshore Wind Power", "Interstate Natural Gas Pipeline"],
+      "concepts": [
+        "Offshore Wind Power",
+        "Interstate Natural Gas Pipeline"
+      ],
       "confidence": "medium"
     },
     {
@@ -248,7 +318,11 @@
       "speaker": "James Van Nostrand",
       "at": "00:40:56",
       "quote": "those who are left on the system are going to be bearing these higher and higher delivery costs as the throughput keeps going down",
-      "concepts": ["Cost Shifting", "Energy Burden", "Stranded Cost"],
+      "concepts": [
+        "Cost Shifting",
+        "Energy Burden",
+        "Stranded Cost"
+      ],
       "confidence": "high"
     }
   ],
@@ -329,7 +403,7 @@
       "metric": "Cost to replace gas pipe in Boston",
       "value": "4.5",
       "unit": "million $/mile",
-      "as_of": "2025",
+      "as_of": null,
       "region": "Boston",
       "speaker": "James Van Nostrand",
       "at": "00:22:05"
@@ -344,7 +418,7 @@
       "at": "00:28:45"
     },
     {
-      "metric": "Offshore wind Massachusetts planned over the next decade",
+      "metric": "Offshore wind Massachusetts planned over the next decade, of which 800 MW is finished and most of the rest is halted",
       "value": "5,000",
       "unit": "MW",
       "as_of": "2026",
@@ -386,7 +460,7 @@
     },
     {
       "topic": "Customer choice and the obligation to serve",
-      "position": "Retiring gas lines needs a rule that a supermajority can bind holdouts, or rates will climb as the system empties.",
+      "position": "The obligation to serve has to change so that one holdout cannot stop a line's retirement, as California's two-thirds rule does, or rates will climb as the system empties.",
       "against": "Gas utilities in Massachusetts, which hold that no line can be retired if one customer wants to keep gas",
       "speaker": "James Van Nostrand",
       "at": "00:23:09"
@@ -394,7 +468,7 @@
     {
       "topic": "Hybrid electrification in cold climates",
       "position": "Modern cold-climate heat pumps rarely need a gas backup, and keeping one preserves the cost of the network for a few days of use.",
-      "against": "HVAC contractors and cold-state policymakers who advise keeping a gas furnace as backup",
+      "against": "HVAC contractors who advise keeping a gas furnace as backup",
       "speaker": "James Van Nostrand",
       "at": "00:33:31"
     },
@@ -433,38 +507,93 @@
     {
       "name": "Non-Pipe Alternative",
       "definition": "A measure such as targeted electrification, repair or relining that avoids replacing or expanding a gas distribution main, and can end with the line being retired.",
-      "aliases": ["non-gas pipeline alternative", "non-pipeline alternative", "NPA"]
+      "aliases": [
+        "non-gas pipeline alternative",
+        "non-pipeline alternative",
+        "NPA"
+      ]
     },
     {
       "name": "Heat Pump",
       "definition": "An electric device that moves heat instead of making it, used for space and water heating and for cooling, and the main competitor to the gas furnace.",
-      "aliases": ["electric heat pump", "air source heat pump", "ground source heat pump", "cold climate heat pump"]
+      "aliases": [
+        "electric heat pump",
+        "air source heat pump",
+        "ground source heat pump",
+        "cold climate heat pump"
+      ]
     },
     {
       "name": "Integrated Gas-Electric Distribution Planning",
       "definition": "Joint planning of local gas and electric networks so that regulators can compare replacing gas pipe with electrifying the same customers, given available electric capacity.",
-      "aliases": ["integrated energy planning", "integrated energy plan"]
+      "aliases": [
+        "integrated energy planning",
+        "integrated energy plan"
+      ]
     },
     {
       "name": "Thermal Energy Network",
       "definition": "Shared underground pipes that carry water or another fluid between buildings and ground source heat pumps, sometimes proposed as a new business for gas utilities.",
-      "aliases": ["networked geothermal", "network geothermal", "geothermal network"]
+      "aliases": [
+        "networked geothermal",
+        "network geothermal",
+        "geothermal network"
+      ]
     }
   ],
   "entities": [
-    { "name": "Future of Heat Initiative", "kind": "organization" },
-    { "name": "Kleinman Center for Energy Policy", "kind": "organization" },
-    { "name": "Massachusetts Department of Public Utilities", "kind": "agency" },
-    { "name": "Pipeline and Hazardous Materials Safety Administration", "kind": "agency" },
-    { "name": "National Grid", "kind": "company" },
-    { "name": "Eversource Energy", "kind": "company" },
-    { "name": "Philadelphia Gas Works", "kind": "company" },
-    { "name": "PECO Energy", "kind": "company" },
-    { "name": "California Senate Bill 1221", "kind": "law" },
-    { "name": "Global Warming Solutions Act", "kind": "law" },
-    { "name": "James Van Nostrand", "kind": "person" },
-    { "name": "Andy Stone", "kind": "person" },
-    { "name": "Maura Healey", "kind": "person" }
+    {
+      "name": "Future of Heat Initiative",
+      "kind": "organization"
+    },
+    {
+      "name": "Kleinman Center for Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "Massachusetts Department of Public Utilities",
+      "kind": "agency"
+    },
+    {
+      "name": "Pipeline and Hazardous Materials Safety Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Philadelphia Gas Works",
+      "kind": "company"
+    },
+    {
+      "name": "PECO Energy",
+      "kind": "company"
+    },
+    {
+      "name": "California Senate Bill 1221",
+      "kind": "law"
+    },
+    {
+      "name": "Global Warming Solutions Act",
+      "kind": "law"
+    },
+    {
+      "name": "James Van Nostrand",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Stone",
+      "kind": "person"
+    },
+    {
+      "name": "Maura Healey",
+      "kind": "person"
+    }
   ],
   "references": [
     {
@@ -491,6 +620,7 @@
     "How many states will cap or end gas infrastructure trackers, and what does that do to gas utility rate base growth?",
     "What compensation, if any, should a gas-only utility receive when regulators retire its lines?",
     "Can local electric networks in cold states absorb the winter load from whole streets leaving gas?",
-    "How far can the cost of networked geothermal fall after the first demonstration projects?"
+    "How far can the cost of networked geothermal fall after the first demonstration projects?",
+    "Do the Massachusetts figures fit together: $900 million proposed for 2025 against a cap of 3% of annual revenue would imply about $30 billion of revenue (own arithmetic), so what base does the cap use?"
   ]
 }

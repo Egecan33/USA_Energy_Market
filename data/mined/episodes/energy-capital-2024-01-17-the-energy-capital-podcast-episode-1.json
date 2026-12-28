@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-capital-2024-01-17-the-energy-capital-podcast-episode-1",
-  "one_liner": "Former Texas regulator Will McAdams argues that small, aggregated resources near load, backed by a fair split of distribution costs, will do more for ERCOT reliability than a capacity payment to large plants.",
-  "summary": "Will McAdams, who joined the Texas commission weeks after Winter Storm Uri and left at the end of 2023, looks back with Doug Lewin. He rejects the view that Uri was a market failure and calls it a chain of failures: fast electrification of industry, critical loads that nobody tracked, frozen wind turbines and then curtailment. He is proudest of the weatherization standard, which made generators bear the cost and counts wind chill, and of the virtual power plant pilot, which lets sites under 1 MW sell into ancillary services. He regrets not settling who pays for the distribution grid. Costs now stay with small customers in each utility area while industrial users connect at transmission and pay nothing for it, although future upgrades will serve the whole system, so he would spread them. He expects more volatility before the system improves, since most customers invest only after they see high prices. On energy efficiency he blames a restrictive statute and wants state funds tied to a commission goal, warning that many heat pumps sold in stores act like strip heaters in the cold. On market design he helped stop a Texas capacity market in 2013 and still doubts that capacity payments build new plants, citing PJM, where cheap shale gas did more. He sees the Performance Credit Mechanism as an adder with a $1 billion cap that sits on top of ancillary services, close to his own dispatchable energy credit idea. Large forecast errors in Winter Storm Elliott make him trust markets over central control. In ten to twenty years he expects regional islands of local supply joined by large transmission.",
-  "why_it_matters": "It is a first-hand account of the choices behind ERCOT's design after Uri: weatherization, the ADER pilot and a capped performance credit. The point on distribution cost allocation has gained weight as load grows, because it decides whether households alone pay for a grid that everyone uses. The interview predates the large load surge, so its forecasts can now be checked.",
+  "one_liner": "Former Texas regulator Will McAdams argues that many small resources near load, with distribution costs shared across the system, are a better route to ERCOT reliability than incentives for a fleet of large plants.",
+  "summary": "Will McAdams, who joined the Texas commission weeks after Winter Storm Uri and left at the end of 2023, looks back with Doug Lewin. He rejects the view that Uri was a market failure and calls it a chain of failures: fast electrification of industry, critical loads that nobody tracked, frozen wind turbines and then curtailment. He is proudest of the weatherization standard, which made generators bear the cost and counts wind chill, and of the virtual power plant pilot, which lets sites under 1 MW sell into ancillary services. He regrets not settling who pays for the distribution grid. Costs now stay with small customers in each utility area while industrial users connect at transmission and pay nothing for it, although future upgrades will serve the whole system, so he would spread them. He expects more volatility before the system improves, since most customers invest only after they see high prices. On energy efficiency he blames a restrictive statute and a full agenda, and wants the federal rebate money run by the state energy office tied to a commission goal, warning that many heat pumps sold in stores act like strip heaters in the cold. On market design he helped stop a Texas capacity market in 2013 and still doubts that capacity payments build new plants, citing PJM, where cheap shale gas did more. He sees the Performance Credit Mechanism as an adder with a $1 billion cap that sits on top of ancillary services, close to his own dispatchable energy credit idea. Large forecast errors in Winter Storm Elliott make him trust markets over central control. In ten to twenty years he expects regional islands of local supply joined by large transmission.",
+  "why_it_matters": "It is a first-hand account of the choices behind ERCOT's design after Uri: weatherization, the ADER pilot and a capped performance credit. The point on distribution cost allocation is the least discussed: it decides whether households and small businesses alone pay for upgrades that McAdams says will serve the whole system. He helped write or enforce much of this policy, so he is also judging his own work.",
   "signal": 4,
   "pillars": [
     "regional-markets",
@@ -14,7 +14,7 @@
   "guests": [
     {
       "name": "Will McAdams",
-      "role": "Former commissioner",
+      "role": "Former commissioner (2021 to 2023); earlier Texas Senate energy staffer and construction trade association president",
       "org": "Public Utility Commission of Texas"
     }
   ],
@@ -72,7 +72,7 @@
   ],
   "claims": [
     {
-      "text": "McAdams says Winter Storm Uri was not a market failure but a confluence of events: industrial electrification raised load, critical loads were not tracked, wind froze, and curtailments spread the failure.",
+      "text": "McAdams says Winter Storm Uri was not a market failure but a confluence of events: industrial electrification raised load, critical loads were not tracked, wind froze, and curtailments spread the failure. His list leaves out gas supply, which Lewin raises.",
       "kind": "opinion",
       "speaker": "Will McAdams",
       "at": "p0011",
@@ -123,7 +123,7 @@
       "confidence": "high"
     },
     {
-      "text": "Distribution upgrades should be paid by all ERCOT customers, as transmission is, because resources on the distribution grid will lower wholesale cost and support reliability for everyone, and small customers alone could face a crushing cost.",
+      "text": "Distribution upgrades, which McAdams expects to be dramatic over the next 40 years, should be paid by all ERCOT customers, as transmission is, because resources on the distribution grid will lower wholesale cost and support reliability for everyone, and small customers alone could face a crushing cost.",
       "kind": "opinion",
       "speaker": "Will McAdams",
       "at": "p0016",
@@ -187,7 +187,20 @@
       "confidence": "medium"
     },
     {
-      "text": "McAdams expects price volatility, not policy, to bring customers to invest in flexible resources, because few will act on a hypothetical risk.",
+      "text": "McAdams' first policy pick is to let virtual power plants bid at large scale into ERCOT's ancillary services now; as they grow they would enter the energy market, lower wholesale prices as wind did, and reduce the need for reserves.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "p0106",
+      "quote": "allow broad-based and large-scale bidding of Virtual Power Plants into the current suite of ancillary services",
+      "concepts": [
+        "Virtual Power Plant",
+        "Ancillary Service",
+        "ERCOT Contingency Reserve Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McAdams expects price volatility to push customers to invest in flexible resources, because few will act on a hypothetical risk.",
       "kind": "opinion",
       "speaker": "Will McAdams",
       "at": "p0046",
@@ -211,7 +224,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas energy efficiency programs barely changed after Uri because the state utility law tightly limits what the commission can require, so stronger targets need action by the legislature.",
+      "text": "Texas energy efficiency programs barely changed after Uri, McAdams says, because the state utility law tightly limits what the commission can require and because stabilizing the grid came first; stronger targets need the legislature.",
       "kind": "mechanism",
       "speaker": "Will McAdams",
       "at": "p0057",
@@ -219,7 +232,7 @@
       "concepts": [
         "Public Utility Commission"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "McAdams says 90% of heat pumps sold at large home stores are not variable-speed units and behave like strip heaters in severe cold, which raises winter peaks and the risk of long rotating outages.",
@@ -250,7 +263,7 @@
       "kind": "fact",
       "speaker": "Will McAdams",
       "at": "p0074",
-      "quote": "if we had PCM tomorrow, would you still need that amount, or the suite, of ancillary services that we're developing",
+      "quote": "And they said yes. And the reason they need that is because they need enough behind the house capability",
       "concepts": [
         "Performance Credit Mechanism",
         "Ancillary Service",
@@ -259,7 +272,7 @@
       "confidence": "high"
     },
     {
-      "text": "The $1 billion annual cap makes the Performance Credit Mechanism one more adder on top of ancillary services and the scarcity price curve, paid to resources that perform in high-risk hours instead of a full capacity market.",
+      "text": "The $1 billion net cost cap makes the Performance Credit Mechanism one more adder on top of ancillary services and the scarcity price curve, paid to resources that perform in high-risk hours instead of a full capacity market.",
       "kind": "mechanism",
       "speaker": "Will McAdams",
       "at": "p0076",
@@ -344,10 +357,10 @@
       "at": "p0043"
     },
     {
-      "metric": "Annual net cost cap on the Performance Credit Mechanism",
+      "metric": "Net cost cap set by the legislature on the Performance Credit Mechanism",
       "value": "1",
       "unit": "$ billion",
-      "as_of": "2023",
+      "as_of": "2024-01",
       "region": "ERCOT",
       "speaker": "Doug Lewin",
       "at": "p0073"
@@ -425,10 +438,10 @@
       "deadline": null
     },
     {
-      "text": "ERCOT's distribution system will be upgraded dramatically over 40 years as vehicles, batteries and electric heating spread.",
+      "text": "ERCOT battery capacity will double again soon after January 2024, and solar will reach about 30 GW around the following summer.",
       "speaker": "Will McAdams",
-      "at": "p0016",
-      "quote": "the distribution system is going to be upgraded in a dramatic way over the next 40 years",
+      "at": "p0097",
+      "quote": "We've doubled our battery capacity. We will double it again very soon",
       "deadline": null
     }
   ],

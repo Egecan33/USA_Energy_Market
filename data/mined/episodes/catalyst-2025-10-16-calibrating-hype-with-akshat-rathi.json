@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-10-16-calibrating-hype-with-akshat-rathi",
-  "one_liner": "Shayle Kann and Bloomberg's Akshat Rathi rate climate and grid topics by hype and agree that grid delivery and distributed resources get too little attention while gas plants beside data centers get slightly too much.",
-  "summary": "Shayle Kann and Akshat Rathi of Bloomberg News go through a list of topics and call each one overhyped, underhyped or about right. They start with how to meet load growth. Both think distributed energy resources are underhyped: a first wave ten years ago promised to replace utilities and failed, while the current wave has a concrete job, which is freeing capacity for data centers. Rathi points to Octopus Energy in Britain, which leases electric cars with free miles in return for using the battery. They think gas generation beside data centers is a little overhyped. It will happen, but at a minority of sites, because turbines are scarce and a site that must match cloud uptime needs spare units, batteries and backup on top. Kann then separates the bottlenecks. Generating capacity will not limit US load growth before about 2030, partly because solar with batteries can fill in. Delivery through the grid is the real limit, and Rathi's example is the Netherlands, where 12,000 businesses wait for a connection. They split on transformers. Kann sees an annoyance that new factories and start-ups will ease; Rathi sees housing projects frozen for 18 months and manufacturers unwilling to expand without twenty years of demand. The later part is wider: whether venture capital scales climate technology, how the Paris Agreement works through government policy, and quick verdicts on sodium-ion batteries, advanced geothermal and advanced nuclear. On nuclear, Kann expects an oligopoly like gas turbines and worries that attention is spread over too many designs, while Rathi expects national champions to keep more of them alive.",
-  "why_it_matters": "The useful distinction is between equipment that is slow and equipment that actually limits load growth. If delivery is the constraint, then capacity prices and turbine orders tell only part of the story, and resources that free up existing wires are worth more than their energy. These are two informed opinions rather than data, and Kann invests in one of the technologies he praises.",
+  "one_liner": "Shayle Kann and Bloomberg's Akshat Rathi rate climate and grid topics by hype: both find distributed resources underhyped and gas plants beside data centers slightly overhyped, and Rathi calls grid delivery the most underrated bottleneck.",
+  "summary": "Shayle Kann and Akshat Rathi of Bloomberg News go through a list of topics and call each one overhyped, underhyped or about right. They start with how to meet load growth. Both think distributed energy resources are underhyped: a first wave about ten years ago was meant to cut out utilities and did not, while the current wave is judged by a concrete job, meeting load growth. Rathi points to Octopus Energy in Britain, which leases electric cars with free miles in return for using them as a virtual power plant. Both think gas generation beside data centers is a little overhyped. Kann expects it at a minority of new sites, because a site that must match cloud uptime needs far more than turbines; Rathi adds that turbines are scarce. Kann then argues that generating capacity will probably not limit load growth through about 2030, and Rathi adds that solar with batteries can be built instead of gas. Rathi calls delivery through the grid \"super underhyped\" as a bottleneck; his example is the Netherlands, where 12,000 businesses wait for a connection. They split on transformers. Kann, who invests in a solid-state power electronics maker, sees an annoyance that new factories and start-ups will ease; Rathi sees housing projects frozen for 18 months and manufacturers unwilling to expand without about twenty years of demand. The later part is wider: whether venture capital, which is Kann's own business, scales climate technology, how the Paris Agreement works through government policy, and quick verdicts on sodium-ion batteries, advanced geothermal and advanced nuclear. On nuclear, Rathi calls the hope of a new technology unlocking Europe and North America overhyped, because only Russia and China run civilian small modular reactors. Kann thinks the field will probably end as an oligopoly like gas turbines and worries about too many designs, while Rathi expects national champions to keep more makers alive.",
+  "why_it_matters": "The useful distinction is between equipment that is slow to arrive and equipment that actually limits load growth: Kann puts generating capacity and transformers in the first group, and Rathi puts grid delivery in the second. These are two informed opinions rather than data. Kann works in venture capital at Energy Impact Partners and invests in Heron Power, one of the transformer alternatives he praises.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -72,7 +72,7 @@
       "confidence": "high"
     },
     {
-      "text": "As of October 2025, partnerships are coming in which hyperscalers or data center operators pay aggregators of distributed resources to deliver capacity so that data centers can get onto the grid.",
+      "text": "As of October 2025, Kann expects a wave of partnerships between hyperscalers or data center operators and third-party aggregators of distributed resources, which would deliver capacity so that data centers can get onto the grid.",
       "kind": "forecast",
       "speaker": "Shayle Kann",
       "at": "00:05:03",
@@ -97,7 +97,7 @@
       "confidence": "high"
     },
     {
-      "text": "The first wave of excitement about distributed resources around 2015 promised to decentralize the grid and cut out utilities, which did not happen; the second wave is about supplying capacity for load growth.",
+      "text": "The first wave of excitement about distributed resources, about a decade ago, promised to decentralize the grid and cut out utilities, which did not happen; the second wave is about supplying capacity for load growth.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
       "at": "00:08:09",
@@ -122,7 +122,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A data center that skips the grid queue with its own gas turbines and still wants cloud-level uptime must overbuild turbines, oversize batteries and add backup layers, so the real cost is far above the turbines alone.",
+      "text": "A data center that runs ahead of its grid connection with its own generation and still wants cloud-level uptime cannot just build gas turbines: it must also oversize batteries and perhaps add layers to its backup power system, at a real extra cost.",
       "kind": "mechanism",
       "speaker": "Shayle Kann",
       "at": "00:10:44",
@@ -146,7 +146,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Generating capacity is unlikely to be what limits US load growth through about 2030, even though gas turbine lead times are long, because enough capacity exists in enough places for the next few years.",
+      "text": "Generating capacity is unlikely to be what limits load growth through about 2030, even though gas turbine lead times are long, because enough capacity exists in enough places for the next few years.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
       "at": "00:13:28",
@@ -159,7 +159,7 @@
       "confidence": "medium"
     },
     {
-      "text": "NextEra Energy's chief executive told Rathi that costly gas turbines make solar with batteries more attractive, so utilities can build that instead.",
+      "text": "NextEra Energy's chief executive told Rathi that if gas turbines are that expensive, solar with batteries becomes more attractive and will be built instead.",
       "kind": "mechanism",
       "speaker": "Akshat Rathi",
       "at": "00:13:28",
@@ -182,7 +182,7 @@
       "confidence": "high"
     },
     {
-      "text": "The Netherlands has the highest rooftop solar per person in the world, and it is straining an old local network, so distributed solar can worsen a connection shortage rather than ease it.",
+      "text": "The Netherlands has the highest rooftop solar per person in the world, and Rathi says it is causing real problems on local transmission and distribution networks, much of whose equipment is old.",
       "kind": "fact",
       "speaker": "Akshat Rathi",
       "at": "00:17:36",
@@ -194,7 +194,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Kann thinks transformer shortages slow projects but do not decide whether US load growth is met, because lead times are shorter than for gas turbines and new factories and start-ups will add supply. He invests in one of them, Heron Power.",
+      "text": "Kann thinks transformer shortages slow projects but do not decide whether load growth is met, because lead times are shorter than for gas turbines and new factories and start-ups will add supply. He invests in one of them, Heron Power.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
       "at": "00:18:43",
@@ -217,7 +217,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Transformer makers have been slow to expand since shortages began around 2021 because they want assurance of about 20 years of demand and remember earlier cycles that left them with idle capacity.",
+      "text": "Rathi reports that transformer makers are conservative and will invest only with assurance of about 20 years of demand; Kann adds that long lead times have persisted since 2021 or 2022 and that earlier overinvestment left the makers underused.",
       "kind": "mechanism",
       "speaker": "Akshat Rathi",
       "at": "00:19:50",
@@ -228,7 +228,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Venture capital's main effect in climate technology is to take inventions from the lab to the market, not to scale them; the large sums go to manufacturers such as BYD and to infrastructure projects.",
+      "text": "Relative to the dollars invested, venture capital plays an outsized role in taking climate technology from the lab to the market, says Kann, a venture investor; the large sums go to manufacturers such as BYD and CATL and to infrastructure projects.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
       "at": "00:24:46",
@@ -236,6 +236,15 @@
       "concepts": [
         "First-of-a-Kind Plant"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cuts to US science funding could weaken what venture capital does in climate technology, because venture investors turn a large base of basic research into usable products and that base is shrinking under the current administration.",
+      "kind": "opinion",
+      "speaker": "Akshat Rathi",
+      "at": "00:26:03",
+      "quote": "there is a risk that that thing that VC enables which is translation of this immense amount of basic science into a usable product becomes harder",
+      "concepts": [],
       "confidence": "medium"
     },
     {
@@ -270,7 +279,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Three manufacturers, Siemens, GE and Mitsubishi, control about 70% to 75% of the gas turbine market, and Kann expects nuclear reactors to end up with a similar oligopoly.",
+      "text": "Advanced nuclear is overhyped in Europe and North America, in Rathi's view, because the only countries with functioning civilian small modular reactors are Russia and China, and those two and South Korea are the ones that have been building reactors.",
+      "kind": "opinion",
+      "speaker": "Akshat Rathi",
+      "at": "00:36:13",
+      "quote": "the only countries that have functioning civilian small modular reactors are Russia and China",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three manufacturers control about 70% to 75% of the gas turbine market (Rathi names Siemens, GE and Mitsubishi), and Kann thinks nuclear reactors will probably end up with a similar oligopoly in the long run.",
       "kind": "forecast",
       "speaker": "Shayle Kann",
       "at": "00:37:32",
@@ -282,7 +302,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Nuclear costs fall only if many copies of the same reactor are built, so attention spread over many designs and companies works against the goal and the field needs to be narrowed.",
+      "text": "To come down the cost curve, nuclear needs enough copies of individual reactors to be deployed, so Kann worries that too many designs and companies are being hyped and says the field has to be narrowed.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
       "at": "00:37:32",
@@ -345,7 +365,7 @@
       "value": "70 to 75",
       "unit": "percent",
       "as_of": "2025",
-      "region": "World",
+      "region": null,
       "speaker": "Shayle Kann",
       "at": "00:37:32"
     },
@@ -362,27 +382,27 @@
   "mental_models": [
     {
       "name": "Slow versus rate-limiting",
-      "explanation": "Many inputs to a buildout are late, but only one sets the pace. Ask whether fixing a given shortage would speed up the whole system; if not, it is an annoyance and attention belongs elsewhere.",
+      "explanation": "A shortage can be real and long without being what stops the whole system. Kann applies this test to each bottleneck: transformers are an annoyance to every project, but in his view they are not the rate-limiting factor on meeting load growth.",
       "speaker": "Shayle Kann",
       "at": "00:18:43"
     },
     {
       "name": "Zero to one versus one to a hundred",
-      "explanation": "Inventing a product and making it cheap at scale are separate skills. Rathi borrows this from Dan Wang: America leads the first through science funding and venture capital, China leads the second through manufacturing.",
+      "explanation": "Creating something that did not exist and delivering it at the cheapest possible price are separate skills. Rathi borrows this from Dan Wang: America is good at going from zero to one, helped by its science funding and talent, and China is good at going from one to a hundred.",
       "speaker": "Akshat Rathi",
       "at": "00:26:03"
     }
   ],
   "predictions": [
     {
-      "text": "Most new US data centers will not have generation built on site with them.",
+      "text": "Only a minority of new data centers will have generation co-located with them.",
       "speaker": "Shayle Kann",
       "at": "00:10:44",
-      "quote": "I just don't think it's all going to be colloccated with the with the data centers",
+      "quote": "it's going to end up being the minority of new data centers, not the majority of new data centers",
       "deadline": null
     },
     {
-      "text": "Generating capacity will not be the limiting factor on US load growth through about 2030.",
+      "text": "Generating capacity will not be the rate limiter on load growth at least through about 2030.",
       "speaker": "Shayle Kann",
       "at": "00:13:28",
       "quote": "I don't think that is going to be the rate limiter on load growth at least through like 2030",
@@ -393,7 +413,7 @@
       "speaker": "Shayle Kann",
       "at": "00:18:43",
       "quote": "the lead times are going to come down",
-      "deadline": "2029-12-31"
+      "deadline": null
     },
     {
       "text": "Fervo Energy hopes to have the first 100 MW of its first large geothermal project online in 2026.",
@@ -403,7 +423,7 @@
       "deadline": "2026-12-31"
     },
     {
-      "text": "The nuclear reactor market will end up dominated by a few manufacturers, as gas turbines are.",
+      "text": "In the long run the nuclear reactor market will probably be dominated by a few manufacturers, as gas turbines are.",
       "speaker": "Shayle Kann",
       "at": "00:37:32",
       "quote": "nuclear probably ends up looking like gas turbines look today",

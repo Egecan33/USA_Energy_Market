@@ -2,7 +2,7 @@
   "episode_id": "hub-and-flow-2025-03-28-the-state-of-natural-gas-supply",
   "one_liner": "NGI's Patrick Rau expects US gas producers to answer $4 gas in 2025 with controlled growth of 3.5% to 5%, while LNG plants add about 3 Bcf/d of demand and data center needs stay the widest unknown.",
   "summary": "Kevin Dobbs of Natural Gas Intelligence asks his colleague Patrick Rau what fourth-quarter earnings calls in early 2025 said about gas supply, demand and price. On supply, Rau sees growth but no rush. Prices jumped after a cold start to the year, and the 2026 strip rose too, so he reads it as partly structural; BP even ranked a gassy US play above some oil areas. Yet a Nabors survey pointed to fewer rigs, and listed producers, about two-thirds of US output, still follow capital discipline because investors punish them for flooding the market. If output held at the late March level of 107 Bcf/d, the year would end up 3.5%, and he does not expect more than 5% unless oil prices surge and private drillers respond. EQT planned to stay flat while Expand Energy planned to grow. On demand, he found no bad news in LNG: Plaquemines, Corpus Christi Stage 3 and Golden Pass were on schedule and should lift feedgas by about 3 Bcf/d on average in 2025. Estimates of extra gas burn for data centers by 2030 ran from 1 to 18 Bcf/d, and he expects less than 4. For prices, he puts storage first. Stocks were about 625 Bcf below the year before, which supports prices, but higher output in April and May should close part of that gap. He then lists what could change the view: data center contracts instead of talk, delays at LNG plants, a tariff-driven recession, gas turbine backlogs of four to five years, peace in Ukraine, and LNG projects in Mexico that would run on US gas.",
-  "why_it_matters": "It is a dated but clear baseline for the 2025 gas market, with numbers that can now be scored: production growth, feedgas growth and the storage deficit. The lasting parts are the reasons for a slow supply response, meaning steep early declines and investor discipline, and the warning that turbine backlogs limit gas demand from data centers whatever the forecasts say.",
+  "why_it_matters": "It is a dated but clear baseline for the 2025 gas market, with numbers that can now be scored: production growth, feedgas growth and the storage deficit. The lasting parts are the reasons for a slow supply response, meaning steep early declines and investor discipline, and the warning that turbine backlogs are already changing projections of gas use through 2030. Both speakers work for NGI, which sells the price data they cite.",
   "signal": 3,
   "pillars": [
     "natural-gas",
@@ -66,7 +66,7 @@
       "confidence": "high"
     },
     {
-      "text": "Henry Hub spot gas closed 2024 at $3.39/MMBtu and then averaged $4.19 in the first quarter of 2025, with a daily high of $11.55.",
+      "text": "Henry Hub spot gas closed 2024 at $3.39/MMBtu and averaged $4.19 from the start of 2025 to late March, with a daily high of $11.55, in NGI's own price data.",
       "kind": "number",
       "speaker": "Patrick Rau",
       "at": "00:02:16",
@@ -99,7 +99,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Because shale wells decline very steeply, their first two years of output largely decide what a well earns, which gives producers a strong reason to start wells when prices are high.",
+      "text": "Because shale wells decline very steeply, their first two years of output largely decide the cash flow a well earns, which gives producers a good reason to time new wells carefully.",
       "kind": "mechanism",
       "speaker": "Patrick Rau",
       "at": "00:04:23",
@@ -110,7 +110,7 @@
       "confidence": "high"
     },
     {
-      "text": "Publicly traded producers account for roughly two-thirds of US oil and gas output and add supply only in small steps, because investors punish them when extra production pushes gas prices back down.",
+      "text": "Publicly traded producers account for roughly two-thirds of US oil and gas output, by NGI's estimate, and are likely to add supply only in small steps, because investors punish them when extra production pushes gas prices back down.",
       "kind": "mechanism",
       "speaker": "Patrick Rau",
       "at": "00:04:23",
@@ -143,7 +143,7 @@
       "confidence": "high"
     },
     {
-      "text": "The count of active frac crews stood at 210 to 215 in March 2025, below the 230 to 240 that ran before the winter break, so producers had room to raise output without new equipment.",
+      "text": "The count of active frac spreads stood at 210 to 215 in March 2025, below the 230 to 240 that ran before the winter break; a return to that level would let producers raise 2025 output by more than the 3.5% run rate.",
       "kind": "number",
       "speaker": "Patrick Rau",
       "at": "00:06:33",
@@ -189,6 +189,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Forecasters disagree more about US power demand over the next five years than about any other part of the gas balance, Rau says, so signed data center projects could move gas prices either way.",
+      "kind": "opinion",
+      "speaker": "Patrick Rau",
+      "at": "00:14:02",
+      "quote": "there is just more disagreement on the potential direction of power demand over the next five years",
+      "concepts": [
+        "Data Center",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Gas in storage has the strongest statistical link to short-term US gas prices of any indicator Rau follows, so a deficit to last year and to the five-year average at winter's end usually supports prices.",
       "kind": "mechanism",
       "speaker": "Patrick Rau",
@@ -211,7 +223,7 @@
       "confidence": "high"
     },
     {
-      "text": "If output held near 107 Bcf/d, production in April and May 2025 would run 5 to 7 Bcf/d above the year before and close part of the storage deficit, a headwind for prices before summer.",
+      "text": "If output held near 107 Bcf/d, production on some days in April and especially May 2025 would run 5 to 7 Bcf/d above the year before, which would help close the storage deficit and be a headwind for prices before summer.",
       "kind": "mechanism",
       "speaker": "Patrick Rau",
       "at": "00:11:57",
@@ -220,7 +232,7 @@
         "Working Gas",
         "Dry Natural Gas Production"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "A recession caused by tariffs would cut gas demand, but the lower oil prices that follow would also reduce associated gas from oil wells, which partly offsets the loss.",
@@ -234,7 +246,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Gas turbine backlogs of four to five years or more were already lowering projections of gas use through 2030, because some data center builders cannot get gas generation when they want it.",
+      "text": "Gas turbine backlogs have grown to four to five years or more, which Rau says is already affecting projections of gas use through 2030, because a number of data center builders may not get gas generation when they want it.",
       "kind": "mechanism",
       "speaker": "Patrick Rau",
       "at": "00:15:03",
@@ -243,7 +255,7 @@
         "Gas Turbine Lead Time",
         "Power Burn"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "In March 2025 forward prices kept US LNG cargoes profitable to both Europe and Asia for more than a year ahead, helped by historically low tanker rates.",
@@ -256,6 +268,18 @@
         "Liquefied Natural Gas"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "How many new US LNG projects reach a final investment decision is a longer-term question for gas demand; Rau notes that Trump is trying to speed the process up and that talks on the long-dormant Alaska LNG project have resumed.",
+      "kind": "fact",
+      "speaker": "Patrick Rau",
+      "at": "00:17:11",
+      "quote": "one case in point is just to revive Alaska LNG project",
+      "concepts": [
+        "Final Investment Decision",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "New LNG plants and power demand in Mexico would draw on US gas, because Pemex carries heavy debt and has cut spending, so a jump in Mexican gas output looks unlikely.",
@@ -298,7 +322,7 @@
       "at": "00:02:16"
     },
     {
-      "metric": "Henry Hub April to December strip",
+      "metric": "Henry Hub April to December 2025 strip (the speaker says 2024, apparently a slip)",
       "value": "almost 4.50",
       "unit": "$/MMBtu",
       "as_of": "2025-03",
@@ -352,6 +376,15 @@
       "at": "00:06:33"
     },
     {
+      "metric": "Active frac spreads before the winter break",
+      "value": "230 to 240",
+      "unit": "crews",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:06:33"
+    },
+    {
       "metric": "Expected rise in average feedgas demand",
       "value": "about 3",
       "unit": "Bcf/d",
@@ -392,7 +425,7 @@
       "value": "4 to 5",
       "unit": "years",
       "as_of": "2025-03",
-      "region": "United States",
+      "region": null,
       "speaker": "Patrick Rau",
       "at": "00:15:03"
     },
@@ -409,7 +442,7 @@
   "mental_models": [
     {
       "name": "Run-rate arithmetic for annual growth",
-      "explanation": "Hold the latest production level flat for the rest of the year and compare the resulting average with last year. The answer shows how much growth is already locked in before any new drilling.",
+      "explanation": "Hold the latest production level flat for the rest of the year and compare the resulting annual average with last year. Rau uses the answer, 3.5%, as a base and then asks what could push growth above it, such as more frac spreads, a few rigs or efficiency gains.",
       "speaker": "Patrick Rau",
       "at": "00:05:31"
     },

@@ -1,8 +1,8 @@
 {
   "episode_id": "shift-key-2024-09-11-a-beginners-guide-to-the-interconnection",
-  "one_liner": "Tyler Norris and Claire Wayner explain that US interconnection is slow because each queue study must find and assign major grid upgrades, and that energy-only connection now with proactive planning later would clear it.",
-  "summary": "Robinson Meyer and Jesse Jenkins ask Tyler Norris of Duke and Claire Wayner of RMI how a power plant gets onto the US grid. At the end of 2023 about 1,570 GW of generation and over 1,000 GW of storage were waiting. Norris walks through the steps: a request, studies under severely stressed conditions, a bill for whatever upgrades those studies find, a second local study, and an agreement. That takes about three years on average, and construction takes three to five more. Wayner says the serial method suited a few large gas plants, not thousands of small ones, because every withdrawal forces a restudy. Since results are unpredictable, developers file many requests and expect to build few, which adds to the load; Norris prefers to read this as a market signal, not spam. The costs reach consumers. Fewer new plants meant a higher PJM capacity price in 2024, and Jenkins cites a study that puts the avoidable part at about $9 billion. ERCOT is the counterexample. It connects projects without assigning them deep upgrades, curtails them when needed, and then builds lines where plants actually appear. Norris wants FERC to make a similar energy-only option workable elsewhere, with the choice to buy capacity status later. Wayner sets out FERC Order 2023, which brings clusters, readiness tests and penalties, and points to grid-enhancing technologies and reuse of retired plant sites. Norris doubts that clusters will save much while the queue still has to allocate network costs. Jenkins adds that charging generators for upgrades that also benefit customers breaks the beneficiary-pays principle. All agree that the lasting answer is transmission planned ahead of need.",
-  "why_it_matters": "This is one of the clearest short explanations of why queue reform and transmission planning are the same problem. The key idea is that a queue which must allocate network upgrades will always restudy, so faster software and clusters help only at the margin. Some figures date from September 2024, and Norris worked for a solar developer, which gives him a view from the applicant's side.",
+  "one_liner": "Tyler Norris and Claire Wayner explain that US interconnection is slow because queue studies must find and assign major grid upgrades; Norris wants an easier energy-only option now, and both see proactive planning as the lasting fix.",
+  "summary": "Robinson Meyer and Jesse Jenkins ask Tyler Norris of Duke and Claire Wayner of RMI how a power plant gets onto the US grid. At the end of 2023 about 1,570 GW of generation and over 1,000 GW of storage were waiting. Norris walks through the steps: a request, studies under severely stressed conditions, a bill for whatever upgrades those studies find, a second local study, and an agreement. That takes about three years on average, and construction takes three to five more. Wayner says the serial method suited a few large gas plants, not thousands of small ones, because every withdrawal forces a restudy. Since results are unpredictable, developers file many requests and expect to build few, which adds to the load; Norris prefers to read this as a market signal, not spam. The costs reach consumers. Wayner links the jump in PJM's 2024 capacity price to queue delays, and Jenkins cites a study that puts the avoidable part at as much as $9 billion. ERCOT is the counterexample. It connects projects without assigning them deep upgrades, curtails them when needed, and then builds lines where plants actually appear. Norris wants FERC to make a similar energy-only option workable elsewhere, with the choice to buy capacity status later. Wayner sets out FERC Order 2023, which brings clusters, readiness tests and penalties, and points to grid-enhancing technologies and reuse of retired plant sites. Norris says the jury is still out on whether clusters save time, and sees basic inefficiency as long as the queue has to allocate network costs. Jenkins adds that charging generators for upgrades that also benefit customers breaks the beneficiary-pays principle. All agree that the lasting answer is transmission planned ahead of need.",
+  "why_it_matters": "This is a clear short explanation of why queue reform and transmission planning are the same problem. The key idea, in Norris's words a fundamental inefficiency, is a queue that has to identify and allocate network upgrade costs, which leaves clusters and faster software working around the cause. Figures date from September 2024. Norris worked for a solar developer and serves as an expert witness on interconnection, and Wayner's employer RMI promotes clean energy, so the applicants' side is better represented than the grid operators'.",
   "signal": 4,
   "pillars": [
     "transmission-interconnection",
@@ -172,7 +172,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Because study results are unpredictable, developers submit many requests and expect only about 5% to 10% to pay off, much like a venture capital portfolio, which swells the queue further.",
+      "text": "Because study results are unpredictable, developers submit as many requests as they can manage; Norris compares it to a venture capital portfolio in which perhaps 5% to 10% of the bets pay off. The extra requests swell the queue further.",
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:22:20",
@@ -195,7 +195,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PJM's 2024 capacity auction will cost customers about $14.5 billion for one year, at least five times the previous auctions, and Wayner traces part of the shortage of supply to interconnection delays.",
+      "text": "PJM's 2024 capacity auction will cost customers about $14.5 billion for one year, roughly five times or more the previous auctions, and Wayner traces the shortage of supply behind it to interconnection queue delays.",
       "kind": "number",
       "speaker": "Jesse Jenkins",
       "at": "00:27:41",
@@ -262,7 +262,7 @@
       "kind": "opinion",
       "speaker": "Tyler Norris",
       "at": "00:33:05",
-      "quote": "it's much faster to get projects online",
+      "quote": "It's much lower cost, it's much faster to get projects online",
       "concepts": [
         "Energy Resource Interconnection Service",
         "Energy-Only Resource"
@@ -319,6 +319,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Norris argues that Congress, in a permitting reform package, should signal to FERC to start another interconnection rulemaking on the energy-only option and should fund FERC properly, because the agency is short of staff.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:45:00",
+      "quote": "couldn't send a signal to FERC that it would like it at minimum to initiate another rulemaking to explore these ideas",
+      "concepts": [
+        "Energy Resource Interconnection Service"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Automation from firms such as Pearl Street Technologies, which MISO and SPP were considering in 2024, has cut parts of interconnection study work from weeks or months to days or hours.",
       "kind": "fact",
       "speaker": "Claire Wayner",
@@ -341,7 +352,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Charging generators 100% of deep network upgrade costs breaks the beneficiary-pays principle, because added supply lowers prices for customers too, and it kills projects whose total benefits exceed their costs.",
+      "text": "Clean repowering, meaning new clean plants at the connection points of retiring fossil plants, can come online faster if grid operators offer fast-track rules, because a generator was already there and the study scope can be much smaller.",
+      "kind": "mechanism",
+      "speaker": "Claire Wayner",
+      "at": "00:47:05",
+      "quote": "you basically take the location of old fossil plants and you swap those out for clean energy",
+      "concepts": [
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charging generators 100% of deep network upgrade costs breaks the beneficiary-pays principle, because added supply lowers prices for customers too, and it can push out projects whose total benefits exceed their costs.",
       "kind": "mechanism",
       "speaker": "Jesse Jenkins",
       "at": "00:49:29",
@@ -354,7 +376,18 @@
       "confidence": "high"
     },
     {
-      "text": "Fervo Energy reported a flow rate of 120 kg per second at Cape Station in Utah in September 2024, enough for over 10 MW from one production well and above the 110 kg per second that a national laboratory had assumed for 2050.",
+      "text": "CarbonCapture Inc. paused its Project Bison direct air capture plant in Wyoming in 2024 and is looking at other states, citing competition from data centers for renewable power; Jenkins was surprised, since he knew of no data centers in Wyoming.",
+      "kind": "fact",
+      "speaker": "Robinson Meyer",
+      "at": "01:00:14",
+      "quote": "in Wyoming it faces high competition for renewable energy from rapidly growing data centers",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo Energy reported a flow rate of 120 kg per second at Cape Station in Utah in September 2024, enough for over 10 MW of electricity, triple the per-well output of its Nevada pilot and above the 110 kg per second that the National Renewable Energy Laboratory had assumed for 2050.",
       "kind": "number",
       "speaker": "Jesse Jenkins",
       "at": "01:05:47",
@@ -362,7 +395,7 @@
       "concepts": [
         "Enhanced Geothermal System"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -448,6 +481,15 @@
       "at": "00:29:56"
     },
     {
+      "metric": "Savings per person in PJM's area from that lower capacity price, as stated",
+      "value": "about 165",
+      "unit": "$/person",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Jesse Jenkins",
+      "at": "00:29:56"
+    },
+    {
       "metric": "Interconnection timeline implied by FERC Order 2023",
       "value": "just over 1",
       "unit": "years",
@@ -493,12 +535,12 @@
     },
     {
       "name": "The queue as a venture portfolio",
-      "explanation": "When the cost of each option is low and the outcome unpredictable, a rational developer files many requests. The flood of requests is a result of bad information, so better cost certainty shrinks the queue more than higher fees.",
+      "explanation": "A developer who cannot predict what a study will find spreads bets over many positions, as a venture capitalist does, and counts on a few to pay for the rest. The operator must study all of them as if they were real, which adds to the delay.",
       "speaker": "Tyler Norris",
       "at": "00:22:20"
     },
     {
-      "name": "Market rules are never fuel neutral",
+      "name": "Grid processes are hard to keep fuel neutral",
       "explanation": "A process designed around one kind of plant carries hidden assumptions about size, number and location. When the resource mix changes, the same neutral-looking rule can block the newcomers.",
       "speaker": "Robinson Meyer",
       "at": "00:53:59"
@@ -506,25 +548,25 @@
   ],
   "predictions": [
     {
-      "text": "FERC Order 2023's deadlines should cut the interconnection study timeline to just over a year, unless withdrawals force restudies.",
+      "text": "In theory, FERC Order 2023's deadlines should cut the interconnection timeline to just over a year, unless withdrawals force restudies.",
       "speaker": "Claire Wayner",
       "at": "00:40:42",
       "quote": "should cut the interconnection timeline down to just over a year now",
       "deadline": null
     },
     {
-      "text": "FERC will not start another interconnection rulemaking in the near future, according to the general understanding in September 2024.",
+      "text": "FERC has no intention of starting another interconnection rulemaking in the near future, according to the general understanding in September 2024, though Norris adds that this could change.",
       "speaker": "Tyler Norris",
       "at": "00:45:00",
       "quote": "there is no intention at FERC to issue to pursue another rulemaking on interconnection any time in the near future",
-      "deadline": "2026-09-11"
+      "deadline": null
     },
     {
-      "text": "Enhanced geothermal could reach gigawatt-scale development across the western United States later in the 2020s.",
+      "text": "Jenkins hopes that enhanced geothermal will show the potential for gigawatt-scale development across the western United States later in this decade.",
       "speaker": "Jesse Jenkins",
       "at": "01:06:56",
       "quote": "we'll hopefully see the potential for gigawatt scale development later in this decade across the Western US",
-      "deadline": "2030-12-31"
+      "deadline": "2029-12-31"
     }
   ],
   "disagreements": [
@@ -688,12 +730,19 @@
       "title": "FERC Order 2023",
       "author": "Federal Energy Regulatory Commission",
       "at": "00:39:31"
+    },
+    {
+      "kind": "paper",
+      "title": "Study on energy-only interconnection rules (linked in the show notes)",
+      "author": "Tyler Norris",
+      "at": "00:32:02"
     }
   ],
   "open_questions": [
     "Would energy-only plants outside ERCOT earn enough to be financed once curtailment and lost capacity revenue are counted?",
     "Did the cluster process under FERC Order 2023 shorten study times, or did restudies absorb the gain?",
     "How should deep network upgrade costs be split between generators and customers?",
-    "How much does an energy-only generator reduce the risk of load shedding even without capacity status?"
+    "How much does an energy-only generator reduce the risk of load shedding even without capacity status?",
+    "What did PJM's 2024 capacity auction cost exactly? The $14.5 billion was recalled on air, and the stated savings of $9 billion and $165 for each of 65 million people do not match each other."
   ]
 }

@@ -1,8 +1,8 @@
 {
   "episode_id": "usea-power-sector-2025-04-15-usea-power-sector-podcast-episode-130",
-  "one_liner": "American Clean Power's Molly Croll argues that floating wind off California is worth its long timeline for its evening and winter output, but transmission and ports, which the state controls, must be settled first.",
-  "summary": "Herman Trabish interviews Molly Croll, who directs Pacific offshore wind for the American Clean Power Association, the industry's trade group. Croll makes the case on four grounds. Production comes first: she puts capacity factors near 50 percent, with strong output in the evening, at night and in winter, when solar is weak, and cites Pacific Northwest National Laboratory modeling that offshore wind holds up in heat waves that slow land-based wind. Scale is second, with five projects of up to 2 GW each in a state running short of easy sites on land. Third is diversity of supply chains, and fourth is jobs, which she sees as a condition for lasting political support. She then turns to the grid. The California ISO approved $4.6 billion of lines in 2024, which serve about 1.6 GW near Humboldt. The five leases could hold up to 10 GW, and the central coast, with up to 6 GW, lacks enough capacity even if the Diablo Canyon nuclear plant retires, so she asks for planning around several retirement dates. Turbines must float because the seabed drops quickly off California. They would be about 15 MW each, taller than the Golden Gate Bridge, held by mooring lines 20 to 30 miles from shore. On opposition, she says a lease is only the right to submit a plan, not a permit to build, and that several layers of federal and state review follow. She attributes much East Coast opposition to fossil fuel funding. With a hostile federal administration, the industry's plan is to spend the next four or five years on what the state can do: ports and transmission.",
-  "why_it_matters": "It sets out what California can and cannot do for offshore wind while federal policy is hostile. The gap is clear in her numbers: approved lines cover about 1.6 GW against a planning target of 7.6 GW and lease capacity near 10 GW. Croll speaks for the industry, gives no cost per MWh and was not pressed on it, so the economic case remains open.",
+  "one_liner": "American Clean Power's Molly Croll argues that floating wind off California is worth its long timeline for its evening and winter output, and that the state should use the next four or five years to get ports and transmission ready.",
+  "summary": "Herman Trabish interviews Molly Croll, who directs Pacific offshore wind for the American Clean Power Association, the industry's trade group. Croll makes the case on four grounds. Production comes first: she puts capacity factors near 50 percent, with strong output in the evening, at night and in winter, when solar is weak, and cites Pacific Northwest National Laboratory modeling that offshore wind holds up in heat waves that slow land-based wind. Scale is second, with five projects of up to 2 GW each in a state running short of easy sites on land. Third is diversity of supply chains, and fourth is jobs, which she sees as a condition for lasting political support. She then turns to the grid. The California ISO approved $4.6 billion of lines in 2024, which serve about 1.6 GW near Humboldt. The five leases could hold up to 10 GW, and the central coast, with up to 6 GW, lacks enough grid capacity for them. When the Diablo Canyon nuclear plant will retire is uncertain, so she asks for planning around several scenarios. Turbines must float because the seabed drops quickly off California. They would be about 15 MW each, taller than the Golden Gate Bridge, held by mooring lines 20 to 30 miles from shore. On opposition, she says a lease is only the right to submit a plan, not a permit to build, and that several layers of federal and state review follow. She attributes much East Coast opposition to fossil fuel funding. Given federal headwinds, the industry's plan is to spend the next four or five years on what the state can do: ports and transmission.",
+  "why_it_matters": "It sets out what California can and cannot do for offshore wind while federal support is weak. The gap is clear in her numbers: approved lines cover about 1.6 GW against 7.6 GW authorized for state procurement and lease capacity near 10 GW. Croll speaks for the industry, and gives no cost figure. The host, himself friendly to the technology, asked twice whether it is cost-effective and got no answer, so the economic case remains open.",
   "signal": 2,
   "pillars": [
     "generation",
@@ -63,7 +63,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Offshore wind off California produces most in the evening and at night, so it complements solar and fills the hours when net demand is highest.",
+      "text": "Offshore wind off California produces most in the evening and at night, so Croll calls it a great complement to the duck curve, meaning demand minus solar output.",
       "kind": "mechanism",
       "speaker": "Molly Croll",
       "at": "00:01:10",
@@ -71,6 +71,17 @@
       "concepts": [
         "Duck Curve",
         "Net Load",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind performs well in California's winter months, when electric heating is expected to raise demand.",
+      "kind": "mechanism",
+      "speaker": "Molly Croll",
+      "at": "00:01:10",
+      "quote": "offshore wind performs really well in winter months in California",
+      "concepts": [
         "Offshore Wind Power"
       ],
       "confidence": "medium"
@@ -85,6 +96,15 @@
         "Offshore Wind Power",
         "Onshore Wind Power"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Despite fast growth in solar and batteries, California still relies in most hours of the year on some combination of fossil resources, nuclear and imports.",
+      "kind": "fact",
+      "speaker": "Molly Croll",
+      "at": "00:01:10",
+      "quote": "most hours of the year, I should say, on some combination of fossil resources, nuclear, and imports",
+      "concepts": [],
       "confidence": "medium"
     },
     {
@@ -145,7 +165,7 @@
       "kind": "fact",
       "speaker": "Molly Croll",
       "at": "00:09:50",
-      "quote": "10 gigawatts kind of being like the max capacity from the five lease areas",
+      "quote": "The 4.6 billion that you refer to is for uh 1.6 6 gawatts of humbult area offshore wind",
       "concepts": [
         "Offshore Wind Power",
         "Regional Transmission Planning"
@@ -163,6 +183,17 @@
         "Offshore Wind Power"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "A group led by Robert Mitchell is trying to build an offshore cable that would carry central coast wind power to Los Angeles, one possible way around the weak onshore grid there. The project was still in the works in 2025.",
+      "kind": "fact",
+      "speaker": "Herman K. Trabish",
+      "at": "00:12:47",
+      "quote": "trying to build a an offshore cable to deliver that central coast uh wind power to Los Angeles",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Offshore wind off California has to float because the continental shelf drops off quickly, unlike the East Coast, where shallow water allows turbines fixed to the seabed.",
@@ -207,7 +238,7 @@
       "confidence": "low"
     },
     {
-      "text": "Because California projects are more than a decade from completion, the industry can use a hostile federal term to work on what the state controls: port readiness and transmission over the next four or five years.",
+      "text": "Because California projects are more than a decade from completion, the industry is focusing on what the state can do over the next four or five years, port readiness and transmission, whether or not it has a strong federal partner.",
       "kind": "opinion",
       "speaker": "Molly Croll",
       "at": "00:19:36",
@@ -233,6 +264,24 @@
       "metric": "State goal for offshore wind",
       "value": "25",
       "unit": "GW",
+      "as_of": "2025-04",
+      "region": "California",
+      "speaker": "Molly Croll",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "Jobs estimated at 7.6 GW of California offshore wind",
+      "value": "1,300",
+      "unit": "jobs",
+      "as_of": "2025-04",
+      "region": "California",
+      "speaker": "Molly Croll",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "Jobs estimated at 25 GW of California offshore wind",
+      "value": "upwards of 8,000",
+      "unit": "jobs",
       "as_of": "2025-04",
       "region": "California",
       "speaker": "Molly Croll",
@@ -295,8 +344,8 @@
   ],
   "mental_models": [
     {
-      "name": "Use a hostile federal term for state homework",
-      "explanation": "When a project takes a decade or more, one unfriendly administration matters less than whether ports and lines are ready afterward. Early-stage developers can shift effort to steps that need no federal approval.",
+      "name": "Use a weak federal period for state homework",
+      "explanation": "A project at the early end of a timeline of a decade or more can use a period without a strong federal partner to advance what the state can do, such as port readiness and transmission.",
       "speaker": "Molly Croll",
       "at": "00:19:36"
     }
@@ -306,7 +355,7 @@
     {
       "topic": "Environmental harm from offshore wind",
       "position": "Offshore wind is among the most regulated US maritime industries, and no project proceeds without strict wildlife protection.",
-      "against": "Opponents who say it kills whales or pollutes, whom Croll links to fossil fuel funding",
+      "against": "Opponents' claims, raised by the host, that it kills whales or pollutes. Croll links much of the East Coast opposition to fossil fuel funding",
       "speaker": "Molly Croll",
       "at": "00:16:22"
     }

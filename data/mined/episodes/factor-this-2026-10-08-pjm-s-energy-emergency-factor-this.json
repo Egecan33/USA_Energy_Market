@@ -1,7 +1,7 @@
 {
   "episode_id": "factor-this-2026-10-08-pjm-s-energy-emergency-factor-this",
-  "one_liner": "Clean energy advocates say PJM's shortfall is a process failure: capacity waits in a queue that hides its costs, while a new regime curtails data centers first unless they bring capacity that is truly new.",
-  "summary": "Recorded on September 30, 2026 with sponsor Advanced Energy United, this panel looks at how PJM can close a capacity gap put at more than 6.8 GW by 2028. Jon Gordon says clean projects were meant to replace retiring plants, but the interconnection queue stalled them for years while demand kept growing. Adam Stern of Clearway explains why the queue swells. Developers learn their upgrade costs only after entering, so they enter many projects to find out, and costs and dates can still move after the agreement is signed. Kimaya Abreu of Voltus then describes PJM's answer to data center load. Large loads starting after June 1, 2027 would not be covered by the regular capacity auction, would be curtailed before other emergency steps, and could escape that risk only by funding new capacity, including distributed batteries. She adds that the earlier price cap protected bills but weakened the signal to build. The backstop procurement meant for the same purpose has slipped from September toward February after FERC questioned its details, and Gordon stresses that no customer class has ever been singled out for interruption. Stern worries about a further PJM proposal to study loads and generators together, because without co-location it could add upgrades and delay projects that are ready; he prefers SPP's single integrated study with a fee known in advance. Abreu asks for access to residential meter data, credit for the transmission value of distributed resources, and a market design that stops treating demand as a sidekick. All three return to certainty. Six or seven linked reforms, a governance dispute with the states, and doubts about how much data center load is real make it hard to finance assets with 30-year lives.",
+  "one_liner": "Clean energy companies blame much of PJM's capacity gap on a slow queue that hides its costs, and explain a planned regime that would curtail new data centers first unless they bring capacity that is truly new.",
+  "summary": "Recorded on September 30, 2026 with sponsor Advanced Energy United, this panel looks at how PJM can close a capacity gap that PJM puts at more than 6.8 GW as soon as 2028. Jon Gordon says clean projects were meant to replace retiring plants, but the interconnection queue stalled them for years while demand kept growing. Adam Stern of Clearway explains why the queue swells. Developers learn their upgrade costs only after entering, so they enter many projects to find out, and costs and dates can still move after the agreement is signed. Kimaya Abreu of Voltus then describes PJM's answer to data center load. Large loads starting after June 1, 2027 would not be covered by the regular capacity auction, would be curtailed before other emergency steps, and could escape that risk only by funding new capacity, including distributed batteries. She adds that the earlier price cap protected bills but weakened the signal to build. The backstop procurement meant for the same purpose has slipped from September toward February after FERC questioned its details, and Gordon stresses that no customer class has ever been singled out for interruption. Stern worries about a further PJM proposal to study loads and generators together, because without co-location it could add upgrades and delay projects that are ready; he prefers SPP's single integrated study with a fee known in advance. Abreu asks for access to residential meter data, credit for the transmission value of distributed resources, and a market design that stops treating demand as a sidekick. Gordon adds that PJM needs a change of culture, while crediting its staff and saying the market still saves consumers money. All three return to uncertainty. Six or seven linked reforms, a governance dispute with the states, and doubts about how much data center load is real make it hard to finance assets with 30-year lives.",
   "why_it_matters": "It is a compact description, from people working in the stakeholder process, of how PJM's curtail-first rules are meant to push data centers toward new capacity. It also shows the weak points: state authority over curtailment, who pays if a data center never arrives, and rules changing in several places at once. All guests sell or promote clean and distributed resources, and events were moving weekly, so check the FERC dockets for current status.",
   "signal": 3,
   "pillars": [
@@ -75,6 +75,11 @@
       "summary": "Gas plants take seven or eight years, so scarcity and high prices are the risk."
     },
     {
+      "at": "00:41:18",
+      "title": "Permitting reform and transmission",
+      "summary": "Stern links federal permitting reform to the transmission that all generation needs."
+    },
+    {
       "at": "00:46:14",
       "title": "Phantom load and stranded cost",
       "summary": "Collateral and default rules decide who pays if data centers do not appear."
@@ -100,7 +105,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Interconnection queues swell because developers cannot learn their upgrade costs until they enter. They submit many projects to discover the cost and expect to finish only a few.",
+      "text": "One big reason interconnection queues swell, Stern says, is that developers cannot learn their upgrade costs until they enter. They submit many projects to discover the cost and expect to finish only a few.",
       "kind": "mechanism",
       "speaker": "Adam Stern",
       "at": "00:06:21",
@@ -110,7 +115,7 @@
         "Cluster Study",
         "Network Upgrade"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Cost and schedule uncertainty after an interconnection agreement is signed hurts a project more than uncertainty at the start, because that is when the developer must promise customers a price and a delivery date.",
@@ -122,7 +127,7 @@
         "Large Generator Interconnection Agreement",
         "Network Upgrade"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Virtual power plants can reach the PJM system faster than new generation because distributed resources connect through local distribution processes and skip the PJM queue, and many already exist at homes and businesses.",
@@ -151,7 +156,18 @@
       "confidence": "high"
     },
     {
-      "text": "The PJM capacity price cap pushed by Pennsylvania Governor Josh Shapiro held down bills but weakened the market signal to build enough capacity for load growth.",
+      "text": "FERC approved the general concept of PJM's reliability backstop procurement but objected to details, so the September 2026 start was missed and Gordon expects February 2027.",
+      "kind": "fact",
+      "speaker": "Jon Gordon",
+      "at": "00:13:09",
+      "quote": "it looks like uh they're shooting for February now for that reliability backstop procurement",
+      "concepts": [
+        "Reliability Backstop Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The PJM capacity price cap, which Abreu attributes to Pennsylvania Governor Josh Shapiro, held down bills but weakened the market signal to build enough capacity for load growth.",
       "kind": "mechanism",
       "speaker": "Kimaya Abreu",
       "at": "00:13:49",
@@ -164,7 +180,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Under PJM's interim resource adequacy service, new large loads from about June 1, 2027 are left out of the regular capacity auction and are first to be curtailed, before other emergency procedures.",
+      "text": "Under PJM's planned interim resource adequacy service, new large loads from about June 1, 2027 would be left out of the regular capacity auction and would be the first to be curtailed, before other emergency procedures.",
       "kind": "mechanism",
       "speaker": "Kimaya Abreu",
       "at": "00:14:52",
@@ -174,10 +190,10 @@
         "Connect and Manage",
         "Non-Firm Load Service"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "A data center can buy its way out of first curtailment in PJM only with capacity that is new to the system, a rule meant to stop it from taking supply that already serves existing customers. New distributed resources qualify.",
+      "text": "Under the same plan a data center could buy its way out of first curtailment in PJM only with capacity that is new to the system, a rule meant to stop it from taking supply that already serves existing customers. New distributed resources would qualify.",
       "kind": "mechanism",
       "speaker": "Kimaya Abreu",
       "at": "00:14:52",
@@ -187,16 +203,17 @@
         "Additionality",
         "Interim Resource Adequacy Service"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "FERC approved the general concept of PJM's reliability backstop procurement but objected to details, so the September 2026 start was missed and Gordon expects February 2027.",
-      "kind": "fact",
-      "speaker": "Jon Gordon",
-      "at": "00:13:09",
-      "quote": "it looks like uh they're shooting for February now for that reliability backstop procurement",
+      "text": "PJM cannot make curtailment of large loads work by itself. States may have to change regulations or pass laws, which slows a process that federal and state leaders want done quickly.",
+      "kind": "mechanism",
+      "speaker": "Adam Stern",
+      "at": "00:19:38",
+      "quote": "there's a big active role for the states in what they need to do in terms of like changing new regulations",
       "concepts": [
-        "Reliability Backstop Procurement"
+        "Connect and Manage",
+        "Interim Resource Adequacy Service"
       ],
       "confidence": "medium"
     },
@@ -214,19 +231,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PJM cannot make curtailment of large loads work by itself. States may have to change regulations or pass laws, which slows a process that federal and state leaders want done quickly.",
-      "kind": "mechanism",
-      "speaker": "Adam Stern",
-      "at": "00:19:38",
-      "quote": "there's a big active role for the states in what they need to do in terms of like changing new regulations",
-      "concepts": [
-        "Connect and Manage",
-        "Interim Resource Adequacy Service"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "text": "The capacity price spike made PJM states realize they had almost no authority over the grid operator, and a FERC mediation in 2026 is deciding what voice they should have in PJM policy.",
+      "text": "The capacity price spike made PJM states realize they had almost no authority over the grid operator, and a FERC mediation in 2026 is meant to settle what voice they should have in PJM policy.",
       "kind": "fact",
       "speaker": "Jon Gordon",
       "at": "00:23:35",
@@ -234,6 +239,15 @@
       "concepts": [
         "Capacity Market"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM members voted out a governance proposal on September 30, 2026, which lets PJM ask FERC for more time. FERC has threatened to settle the question itself if PJM cannot, and the final governance is still open.",
+      "kind": "fact",
+      "speaker": "Jon Gordon",
+      "at": "00:25:24",
+      "quote": "FERC has threatened PJM that if they can't figure it out for themselves FERC will figure it out for them",
+      "concepts": [],
       "confidence": "medium"
     },
     {
@@ -263,7 +277,7 @@
       "confidence": "medium"
     },
     {
-      "text": "SPP's consolidated planning process studies generation, load and regional transmission together and gives developers an interconnection fee before they enter, which may be the first binding cost certainty of its kind.",
+      "text": "SPP's consolidated planning process studies generation, load and regional transmission together and gives developers an interconnection fee before they enter, which Stern thinks may be the first binding cost certainty of its kind.",
       "kind": "fact",
       "speaker": "Adam Stern",
       "at": "00:30:59",
@@ -276,7 +290,7 @@
       "confidence": "high"
     },
     {
-      "text": "Batteries at businesses near a new load can absorb some of its local impact and avoid network upgrades, a transmission benefit of distributed resources that market rules do not yet recognize.",
+      "text": "Batteries at businesses near a new load might absorb some of its local impact and avoid network upgrades, a transmission benefit of distributed resources that is only starting to be studied.",
       "kind": "mechanism",
       "speaker": "Kimaya Abreu",
       "at": "00:32:43",
@@ -314,6 +328,28 @@
       "confidence": "high"
     },
     {
+      "text": "The PJM region lags behind other parts of the country in using and paying for distributed resources, according to Gordon, who sees work for the states on utility data and for PJM on compensation.",
+      "kind": "opinion",
+      "speaker": "Jon Gordon",
+      "at": "00:37:28",
+      "quote": "the PGM region is really lagging behind other parts of the country",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the reforms do not come, Gordon says there is real concern about rolling blackouts, power shortages and very high prices in PJM in 2028 and beyond.",
+      "kind": "forecast",
+      "speaker": "Jon Gordon",
+      "at": "00:39:03",
+      "quote": "there's real concern about you know rolling blackouts and and actual power shortages",
+      "concepts": [
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "A new natural gas plant takes seven or eight years to build with 2026 supply chains, far beyond the 2028 date when PJM expects a shortfall. The transcript puts this under the host's label, but the answer is Gordon's.",
       "kind": "number",
       "speaker": "Jon Gordon",
@@ -326,7 +362,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Collateral and default terms are a central issue in PJM's backstop procurement, because a generator that builds for a data center which never arrives is left with the asset.",
+      "text": "Permitting has been one of the biggest barriers to new transmission, which Stern says is needed by all kinds of generation, relieves congestion and lowers costs. He says many in his industry have strongly supported permitting reform.",
+      "kind": "opinion",
+      "speaker": "Adam Stern",
+      "at": "00:42:40",
+      "quote": "one of the biggest barriers to seeing that transmission build out has been uh permitting",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Collateral and default terms are part of what is holding up PJM's backstop procurement, because a generator that builds for a data center which never arrives could be left with the asset.",
       "kind": "mechanism",
       "speaker": "Jon Gordon",
       "at": "00:46:42",
@@ -339,7 +386,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Six or seven linked PJM reforms were under way at once in autumn 2026, split between FERC and stakeholder meetings, and market participants could not tell how the incentives combine, for example non-firm transmission service with interim resource adequacy service.",
+      "text": "Stern wants PJM's capacity accreditation to be reliable and not fall sharply within a couple of years, so that the value of renewables and storage is recognized. He puts interconnection reform and transmission ahead of drastic market redesign.",
+      "kind": "opinion",
+      "speaker": "Adam Stern",
+      "at": "00:49:03",
+      "quote": "is not going to fall off a cliff in a couple of years",
+      "concepts": [
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Six or seven linked PJM reforms were under way at once in autumn 2026, split between FERC and stakeholder meetings, and market participants found it difficult to see how the incentives combine, for example non-firm transmission service with interim resource adequacy service.",
       "kind": "opinion",
       "speaker": "Kimaya Abreu",
       "at": "00:51:24",
@@ -347,17 +405,6 @@
       "concepts": [
         "Non-Firm Transmission Service",
         "Interim Resource Adequacy Service"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "text": "PJM kept its old study methods while annual interconnection requests rose from about a hundred to several thousand, and Gordon says the lasting fix is cultural as much as technical.",
-      "kind": "opinion",
-      "speaker": "Jon Gordon",
-      "at": "00:56:33",
-      "quote": "maybe a hundred interconnection requests in a year to to several thousand",
-      "concepts": [
-        "Interconnection Queue"
       ],
       "confidence": "medium"
     },
@@ -374,7 +421,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Commercial and industrial sites are the largest untapped place for batteries: Abreu puts them at about 60% of load but only about 1% of installed US battery capacity. She offers both figures from memory.",
+      "text": "PJM kept doing interconnection studies the same way while annual requests rose from maybe a hundred to several thousand. Gordon says PJM needs a change of culture and sees early signs of improvement under new leadership.",
+      "kind": "opinion",
+      "speaker": "Jon Gordon",
+      "at": "00:56:33",
+      "quote": "maybe a hundred interconnection requests in a year to to several thousand",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commercial and industrial sites are a large and barely used place for batteries: Abreu puts them at about 60% of load but only about 1% of installed US battery capacity. She offers both figures from memory.",
       "kind": "number",
       "speaker": "Kimaya Abreu",
       "at": "01:00:56",
@@ -384,6 +442,15 @@
         "Load Flexibility"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Despite its problems PJM still brings massive savings to consumers every day, says Gordon, whose group supports PJM as a regional grid operator and wants it reformed.",
+      "kind": "opinion",
+      "speaker": "Jon Gordon",
+      "at": "01:02:32",
+      "quote": "in spite of all these problems, it still brings massive savings to consumers every day",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -397,7 +464,7 @@
       "at": "00:00:40"
     },
     {
-      "metric": "People served in PJM's footprint",
+      "metric": "Customers under PJM's purview, as stated by the host",
       "value": "67",
       "unit": "million",
       "as_of": "2026",
@@ -419,7 +486,7 @@
       "value": "100",
       "unit": "MW",
       "as_of": "2025",
-      "region": "PJM",
+      "region": null,
       "speaker": "Kimaya Abreu",
       "at": "00:10:25"
     },
@@ -442,6 +509,15 @@
       "at": "00:27:35"
     },
     {
+      "metric": "Virtual power plant dispatch in California described as a record",
+      "value": "some 580",
+      "unit": "MW",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Paul Gerke",
+      "at": "00:38:21"
+    },
+    {
       "metric": "Time to build a natural gas plant",
       "value": "7 to 8",
       "unit": "years",
@@ -451,22 +527,22 @@
       "at": "00:39:24"
     },
     {
-      "metric": "Virtual power plant dispatch in California described as a record",
-      "value": "some 580",
-      "unit": "MW",
-      "as_of": "2026",
-      "region": "California",
-      "speaker": "Paul Gerke",
-      "at": "00:38:21"
-    },
-    {
-      "metric": "PJM peak load as stated by Abreu, well below PJM's published summer peaks",
+      "metric": "Current PJM peak load as stated by Abreu, approximate and from memory",
       "value": "like 90",
       "unit": "GW",
       "as_of": "2026",
       "region": "PJM",
       "speaker": "Kimaya Abreu",
       "at": "00:43:58"
+    },
+    {
+      "metric": "Yearly load growth that counted as large over the last 20 years",
+      "value": "a percent or two",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jon Gordon",
+      "at": "00:47:48"
     },
     {
       "metric": "Share of grid load at commercial and industrial sites, from memory",
@@ -489,16 +565,16 @@
   ],
   "mental_models": [
     {
-      "name": "The checkout line without prices",
-      "explanation": "A shopper who learns the total only at the till will fill several carts and abandon most. A queue that reveals cost only after entry works the same way, so publishing the price first shortens the line more than faster cashiers do.",
-      "speaker": "Adam Stern",
-      "at": "00:58:50"
-    },
-    {
       "name": "The curtailment stick",
       "explanation": "Give new load quick access but make it first to be cut, then let it buy firm service only with new supply. The risk of interruption, and not a price signal from the central market, pays for capacity.",
       "speaker": "Kimaya Abreu",
       "at": "00:15:57"
+    },
+    {
+      "name": "The checkout line without prices",
+      "explanation": "A shopper with a recipe plans to spend $20 and learns at the checkout that the ingredients cost $100,000. A queue that reveals cost only after entry works the same way, and the host adds that people who go home without groceries become the ghost projects in the queue.",
+      "speaker": "Adam Stern",
+      "at": "00:58:50"
     },
     {
       "name": "Demand as half of the grid",
@@ -516,18 +592,11 @@
       "deadline": "2028-12-31"
     },
     {
-      "text": "PJM's reliability backstop procurement will start around February 2027 and not in September 2026.",
+      "text": "PJM's reliability backstop procurement will start around February 2027 and not in September 2026, according to PJM's aim as Gordon understands it.",
       "speaker": "Jon Gordon",
       "at": "00:13:09",
       "quote": "they're shooting for February now for that reliability backstop procurement",
-      "deadline": "2027-03-31"
-    },
-    {
-      "text": "Without faster reform PJM faces a real risk of rolling blackouts and very high prices from 2028.",
-      "speaker": "Jon Gordon",
-      "at": "00:39:03",
-      "quote": "there's real concern about you know rolling blackouts and and actual power shortages",
-      "deadline": "2029-12-31"
+      "deadline": "2027-02-28"
     }
   ],
   "disagreements": [
@@ -540,7 +609,7 @@
     },
     {
       "topic": "Relying on natural gas to meet the 2028 shortfall",
-      "position": "Gas plants take seven or eight years and cannot arrive in time, while clean and distributed resources can.",
+      "position": "Gas plants take seven or eight years and cannot arrive in time, while distributed resources can be deployed very quickly and clean energy is generally faster to market.",
       "against": "PJM's reliance on traditional resources",
       "speaker": "Jon Gordon",
       "at": "00:39:24"
@@ -674,6 +743,9 @@
     "Who pays if a data center defaults after a generator has been procured for it?",
     "How will a load on non-firm transmission service be treated if it also takes interim resource adequacy service?",
     "Will PJM's combined study of loads and generators meet a 12-month target without larger upgrades?",
-    "How much distributed capacity can count as new under PJM's rules, and how will that be verified?"
+    "How much distributed capacity can count as new under PJM's rules, and how will that be verified?",
+    "Abreu puts PJM's current peak at about 90 GW. Does that match PJM's published peak load?",
+    "Does Abreu's 1% figure cover all US batteries or only those at customer sites? She says the rest is residential, which leaves no room for grid-scale batteries.",
+    "Is the backstop procurement now planned for February 2027, as Gordon says, or March, as Abreu mentions?"
   ]
 }

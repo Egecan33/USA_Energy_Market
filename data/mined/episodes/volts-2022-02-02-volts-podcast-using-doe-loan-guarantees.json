@@ -1,8 +1,8 @@
 {
   "episode_id": "volts-2022-02-02-volts-podcast-using-doe-loan-guarantees",
   "one_liner": "Jigar Shah explains the DOE Loan Programs Office as lender to proven technology that banks will not yet study: price each deal's risk, do the diligence once, and let private debt follow after the first few projects.",
-  "summary": "David Roberts interviews Jigar Shah, then head of the Department of Energy's Loan Programs Office (LPO). Shah places the office in a gap for debt, not equity. DOE research brings a technology to the point where it works, but banks will not learn its details for one project, so first projects cannot borrow. The office offers money and, more importantly, diligence that banks trust. He defends the record: about $35 billion of loans and $1.02 billion of losses, Solyndra included, with the Treasury earning interest of around $500 million a year. Pricing works deal by deal. Every borrower pays the Treasury rate plus three eighths of a point, then a charge for the risk of loss, and typical borrowers are rated below investment grade with a 15 to 20% chance of failure. Since plain wind and solar can now borrow from banks, the office must learn to lend against merchant prices and monthly credit markets. Large loans to solar in 2010 to 2012 show the pattern he wants to repeat, although full acceptance by investors took until 2019. The limits in 2022 were political proof and ready projects, not technology: 77 applications asked for about $60 billion, but almost none came from geothermal or hydropower developers. He also explains how the office can fund virtual power plants. Aggregation counts as the innovation, and repayment rests on households' credit scores instead of uncertain market revenue. His larger claim is that tax credits, federal loans and state mandates together form an American industrial policy that works and should be used on purpose.",
-  "why_it_matters": "It is a first-hand account, by the person in charge, of how federal loan guarantees are priced and why they exist, and it gives a test for any new energy technology: is it short of science, equity, debt or projects? The setting is early 2022, before the Inflation Reduction Act expanded the office, and the loss and profit figures come from its own director, so they need checking against DOE's portfolio reports.",
+  "summary": "David Roberts interviews Jigar Shah, then head of the Department of Energy's Loan Programs Office (LPO). Shah places the office in a gap for debt, not equity. DOE research brings a technology to the point where it works, but banks will not learn its details for one project, so first projects cannot borrow. He agrees with Roberts that the office's main service is less the money than the diligence, which banks trust. He defends the record: about $35 billion of loans and $1.02 billion of losses, Solyndra included, with the Treasury earning interest of around $500 million a year. Pricing works deal by deal. Every borrower pays the Treasury rate plus three eighths of a point, then a charge for the risk of loss, and typical borrowers are rated below investment grade with a 15 to 20% chance of failure. Since projects with a firm power contract can now borrow from banks, the office must learn to lend against merchant prices and monthly credit markets. Early loans to large solar plants show the pattern, although full acceptance by investors took until 2019. Two limits stood out in early 2022. Congress wanted proof that the office worked before adding money, and some sectors had no ready projects: 77 applications asked for about $60 billion, but almost none came from geothermal or hydropower developers. He also explains how the office can fund virtual power plants. Aggregation counts as the innovation, and repayment rests on households' credit scores instead of uncertain market revenue. His larger claim is that tax credits, federal loans and state regulation together form an American approach to commercialization that works and should be used more methodically.",
+  "why_it_matters": "It is a first-hand account, by the person in charge, of how federal loan guarantees are priced and why they exist, and of which clean energy sectors had projects ready in early 2022. Shah has a stake: he is defending his own office while Congress weighs giving it more money, and he earlier founded a solar company and invested in behind-the-meter storage. The loss, interest and cost figures come from him alone, so they need checking against DOE's portfolio reports.",
   "signal": 4,
   "pillars": [
     "federal-policy-tax",
@@ -102,7 +102,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The DOE loan office had lent about $35 billion by early 2022 and lost about $1.02 billion, Solyndra included, or roughly 3% of the amount lent.",
+      "text": "The DOE loan office had done about $35 billion of deals by early 2022 and lost about $1.02 billion, Solyndra included, by its director's own count; it had reserved almost $6 billion for losses and did not expect much more.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "p0016",
@@ -110,10 +110,10 @@
       "concepts": [
         "Federal Loan Guarantee"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "A project with a firm 20-year power purchase agreement no longer needs a DOE loan, so the office now has to underwrite fuels and industrial projects that sell into merchant markets without long contracts.",
+      "text": "A project with a firm 20-year power purchase agreement generally no longer comes to the DOE loan office, so the office has to learn to underwrite fuels and industrial projects that sell without long fixed-price contracts.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "p0017",
@@ -137,7 +137,7 @@
       "confidence": "high"
     },
     {
-      "text": "New projects at the DOE loan office are typically rated double B or single B, with a 15 to 20% risk of failure, unlike other federal lenders that stay with investment-grade borrowers.",
+      "text": "New projects at the DOE loan office are on average rated double B or single B, with a 15 to 20% risk of failure, while other federal lenders generally stay with investment-grade borrowers.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "p0021",
@@ -160,14 +160,14 @@
       "confidence": "high"
     },
     {
-      "text": "After federal loans backed the first large US solar plants around 2012, private finance took years to follow: competition began in 2014, liquidity improved in 2016 and all institutional investors accepted the asset only in 2019.",
+      "text": "After federal loans backed large US solar plants, private finance took years to follow: Shah dates a modest competitive market to 2014, more liquidity to 2016 and full acceptance by institutional investors, at 2.5% interest, to 2019.",
       "kind": "fact",
       "speaker": "Jigar Shah",
       "at": "p0027",
       "quote": "It wasn't until 2019 that you had full acceptance by all institutional investors",
       "concepts": [
         "Federal Loan Guarantee",
-        "Weighted Average Cost of Capital"
+        "Project Finance"
       ],
       "confidence": "medium"
     },
@@ -195,7 +195,7 @@
       "confidence": "high"
     },
     {
-      "text": "Learning curves come from policy working in sequence: federal credits and loans pay for the first plants, and state mandates, such as those for green cement, create demand for the next ones.",
+      "text": "Much of the learning curve after a first plant comes from a mix of policy: the federal government gives tax credits and demonstration money, and states set mandates, such as those considered for green cement, which make plants fundable.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "p0038",
@@ -203,6 +203,42 @@
       "concepts": [
         "Learning Rate",
         "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The DOE loan office had about $10 billion of applications from aviation fuel and biofuel, about $10 billion from advanced nuclear and $5 billion from carbon storage by early 2022, plus $3 to $4 billion from critical minerals and battery recycling.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "p0040",
+      "quote": "We’ve gotten $10 billion worth of applications from the sustainable aviation fuel and biofuel space",
+      "concepts": [
+        "Federal Loan Guarantee",
+        "Sustainable Aviation Fuel",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2021 infrastructure law gave the DOE loan office no new money but wider authority, including carbon dioxide pipelines and heavy vehicles, and may waive its innovation test when a state entity supports the applicant.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "p0031",
+      "quote": "if a state entity supports the applicant, it actually moves away from the innovation requirements of our office",
+      "concepts": [
+        "Federal Loan Guarantee",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storing carbon dioxide from ethanol and chemical plants in deep wells is well understood, Shah says, citing Illinois wells that bury 1 million tons a year; he does not claim to know how to do it for power plants.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0064",
+      "quote": "from ethanol plants or chemical plants, we know how to do that really well",
+      "concepts": [
+        "Carbon Capture and Storage"
       ],
       "confidence": "medium"
     },
@@ -219,7 +255,7 @@
       "confidence": "high"
     },
     {
-      "text": "Firm low-carbon plants such as geothermal need about 7 cents per kWh, against 1.8 cents for wind and solar, and Shah says the gap is justified because they use existing lines at 60% or more capacity factor and avoid costly new transmission.",
+      "text": "Flexible baseload plants such as geothermal need about 7 cents per kWh, against about 1.8 cents for wind and solar, and Shah says the gap is justified because they run at 60% or more capacity factor on existing lines and avoid costly new transmission.",
       "kind": "opinion",
       "speaker": "Jigar Shah",
       "at": "p0044",
@@ -232,7 +268,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Early NREL results showed that transmission along federal highways would cost about 1.2 to 1.9 times normal lines, which turns a claim that lines are impossible into a question of price.",
+      "text": "Early NREL results shown to Shah put transmission along federal highways at about 1.2 to 1.9 times the cost of normal lines, depending on obstructions, which turns a claim that lines are impossible into a question of price.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "p0047",
@@ -253,10 +289,21 @@
         "DER Aggregation",
         "Federal Loan Guarantee"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Loans to virtual power plants can be repaid without market reform because households make fixed payments, around $20 a month, for their equipment, so the credit risk rests on consumer credit scores and not on wholesale revenue.",
+      "text": "Battery control software changes so fast that some owners of behind-the-meter batteries have hired a new operating platform every year, says Shah, an early investor in that market.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "p0054",
+      "quote": "some owners of batteries have hired a new platform to operate their batteries every year",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Loans to virtual power plants have a reasonable prospect of repayment without market reform, because most of the repayment rests on households that agree to fixed payments, around $20 a month, and on their credit scores, not on market revenue.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "p0056",
@@ -265,10 +312,10 @@
         "Virtual Power Plant",
         "DER Aggregation"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Shah says flexible demand can replace gas peakers for grid balancing at about a tenth of the cost, and that such reliability services make up about 10% of the US electricity bill.",
+      "text": "Shah says paying customers for flexible demand is 90% cheaper than paying gas peakers for the same reliability services, which he puts at 10% of the whole electricity bill; he gives no source for either figure.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "p0069",
@@ -308,6 +355,15 @@
       "region": "United States",
       "speaker": "Jigar Shah",
       "at": "p0012"
+    },
+    {
+      "metric": "Money the DOE loan office has to work with",
+      "value": "about 40",
+      "unit": "billion $",
+      "as_of": "2022-02",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0002"
     },
     {
       "metric": "Base interest rate on DOE loans, Treasury plus three eighths of a point",
@@ -385,7 +441,7 @@
   "mental_models": [
     {
       "name": "The debt valley of death",
-      "explanation": "Ask what a new technology is missing. If it works and can raise equity but no bank will study it for one deal, the gap is debt, and the fix is one trusted lender that does the diligence so that others can copy it.",
+      "explanation": "Most talk of the valley of death is about raising equity. Shah looks at the next gap: the technology works, but no bank will study it for one deal, so it cannot borrow at the scale that infrastructure needs. The loan office exists to fill that gap.",
       "speaker": "Jigar Shah",
       "at": "p0010"
     },
@@ -397,7 +453,7 @@
     },
     {
       "name": "Break the first-mover circle",
-      "explanation": "Regulators wait for evidence of flexible load, and companies wait for the rules. A lender whose repayment does not depend on the rules can go first, and the installed megawatts then argue for the change.",
+      "explanation": "Rules for flexible demand depend on companies showing that they control load, and companies need the rules to earn from it. A lender whose repayment does not depend on the rules can go first, and borrowers then take their growing megawatts to the regulator.",
       "speaker": "Jigar Shah",
       "at": "p0056"
     }
@@ -418,7 +474,7 @@
       "deadline": null
     },
     {
-      "text": "The cost of direct air capture could fall from about $500 to $100 a ton before 2030, according to companies that spoke to Shah.",
+      "text": "Shah says there is a known way to cut direct air capture from about $500 to $200 a ton, and several people have told him they can reach the government's $100 goal before 2030.",
       "speaker": "Jigar Shah",
       "at": "p0064",
       "quote": "there are several people who are telling me that they think they can get it done before 2030",
@@ -428,17 +484,24 @@
   "disagreements": [
     {
       "topic": "Whether the loan office takes too much risk",
-      "position": "Losses of about 3% on hard-to-finance deals would compare well with any commercial bank, and many observers think the office takes too little risk.",
-      "against": "Critics who used Solyndra's failure to argue that the government gambles with public money",
+      "position": "A loss of $1.02 billion on about $35 billion of hard-to-finance deals would stand up against any commercial bank, and a lot of people suggest the office takes too little risk.",
+      "against": "The right-wing critique, as Roberts describes it, that the office takes too many risks and loses money",
       "speaker": "Jigar Shah",
       "at": "p0016"
     },
     {
       "topic": "Whether new transmission is too difficult to build",
-      "position": "It is more expensive, not more difficult, and once the cost is known it can be weighed against firm clean plants.",
-      "against": "David Roberts's remark that a large transmission build-out is politically harder than any new technology",
+      "position": "It is more expensive, not more difficult, and once the cost is known it can be weighed against the alternatives.",
+      "against": "David Roberts's remark that a large transmission build-out is in some ways politically harder than any of the new technologies",
       "speaker": "Jigar Shah",
       "at": "p0047"
+    },
+    {
+      "topic": "Whether virtual power plants can overcome their obstacles",
+      "position": "They are 90 percent cheaper than paying gas peakers, so it makes no sense for anyone to ignore them.",
+      "against": "David Roberts's doubt that they can get past a tangle of logistical, regulatory and financial obstacles",
+      "speaker": "Jigar Shah",
+      "at": "p0069"
     }
   ],
   "concepts": [
@@ -461,7 +524,8 @@
     "Sustainable Aviation Fuel",
     "Direct Air Capture",
     "Carbon Capture and Storage",
-    "Small Modular Reactor"
+    "Small Modular Reactor",
+    "Behind-the-Meter Storage"
   ],
   "new_concepts": [
     {
@@ -543,6 +607,12 @@
       "title": "NREL study of transmission along federal highway rights-of-way",
       "author": "National Renewable Energy Laboratory",
       "at": "p0047"
+    },
+    {
+      "kind": "report",
+      "title": "UC Berkeley or Princeton decarbonization study, cited for the 7 cent price of flexible baseload",
+      "author": null,
+      "at": "p0044"
     }
   ],
   "open_questions": [
@@ -550,6 +620,7 @@
     "Did loans to virtual power plants perform as Shah expected, with household credit covering repayment?",
     "What did NREL's final report say about the cost of transmission along highways?",
     "How has the loss rate changed since 2022 on loans to first-of-a-kind projects?",
-    "Which of the target sectors now borrows from commercial banks without federal support?"
+    "Which of the target sectors now borrows from commercial banks without federal support?",
+    "What is the source for the claims that demand flexibility is 90% cheaper than peakers and that balancing services are 10% of the electricity bill?"
   ]
 }

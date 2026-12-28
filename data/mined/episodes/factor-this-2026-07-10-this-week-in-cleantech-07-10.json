@@ -1,7 +1,7 @@
 {
   "episode_id": "factor-this-2026-07-10-this-week-in-cleantech-07-10",
-  "one_liner": "The Financial Times' Martha Muir reports that US clean energy PPA prices could rise 40% to 120% as tax credits end, with hyperscaler demand and supply chain costs pushing smaller buyers out.",
-  "summary": "Paul Gerke hosts a weekly news roundup without his usual partner Mike Casey. He first summarizes four stories. Researchers in Maine study tree microbes that consume methane. In India, about a third of 54.8 GW of newly built renewable capacity relies on temporary grid access, and curtailment reaches 50% to 60% at peak solar hours because transmission is late. European climate tech companies raise plenty of money for mature assets but stall at the Series B stage. A European heat wave shows how roads, rails and cables need to adapt. The main segment is an interview with Martha Muir of the Financial Times. She expects US clean energy power purchase agreements to cost 40% to 120% more over the next few years, depending on region. She names three causes. Wind and solar projects that start construction after July 4, 2026 lose the tax credits. Demand from data centers and electrification keeps growing. Transformers, labor and interconnection are scarce and slow. Developers told her that the loss of credits alone is manageable, because it only corrects the price to what it should have been. Hyperscalers can pay the higher prices, so industrial buyers that use these contracts as a hedge or to match their fossil fuel use are squeezed out. Asked whether subsidies will return under Democrats, she says part of the industry would prefer stable rules without credits to constant change, and notes that solar should still lead US capacity additions through 2030. Gerke adds that storage credits remain in place.",
+  "one_liner": "The Financial Times' Martha Muir reports that US clean energy PPA prices will rise about 40% to 120% as tax credits end, with hyperscaler demand and supply chain costs squeezing other buyers.",
+  "summary": "Paul Gerke hosts a weekly news roundup without his usual partner Mike Casey. He first summarizes four stories. Researchers in Maine study tree microbes that consume methane. In India, about a third of 54.8 GW of newly built renewable capacity relies on temporary grid access, and curtailment reaches 50% to 60% at peak solar hours, mostly in the western states, because transmission is late. European climate funds raise more than US ones, but mostly for mature assets, and few startups reach a Series B. A European heat wave shows how roads, rails and cables need to adapt. The main segment is an interview with Martha Muir of the Financial Times. She expects US clean energy power purchase agreements to cost 40% to 120% more over the next few years, depending on region. She names three causes. Wind and solar projects that start construction after July 4, 2026 lose the tax credits. Demand from data centers and electrification keeps growing. Transformers, labor and interconnection are scarce and slow. Developers told her that the loss of credits alone is manageable, because it only corrects the price to what it should have been. Hyperscalers can pay the higher prices, so industrial buyers that use these contracts as a hedge or to match their fossil fuel use are squeezed. Asked whether subsidies will return under Democrats, she says it is hard to tell, can imagine an industry that prefers stable rules without credits to constant change, and notes that solar should still lead US capacity additions through 2030. Gerke adds that storage credits remain in place.",
   "why_it_matters": "The price range and its three causes give buyers a frame for clean power contracts signed after the July 2026 construction deadline. The point about hyperscalers outbidding industrial buyers matters for anyone selling hedges or supply to mid-sized companies. Most of the episode is second-hand news summary, so the original articles are the better source for any number.",
   "signal": 2,
   "pillars": [
@@ -67,7 +67,7 @@
       "confidence": "medium"
     },
     {
-      "text": "US wind and solar projects that begin construction after July 4, 2026 do not qualify for the federal tax credits kept from the Inflation Reduction Act, which Muir ranks as the largest driver of higher PPA prices.",
+      "text": "US wind and solar projects that begin construction after July 4, 2026 do not qualify for the Biden-era tax credits, which had taken about 30% off costs. Muir ranks this as the largest driver of higher PPA prices.",
       "kind": "fact",
       "speaker": "Martha Muir",
       "at": "00:08:45",
@@ -80,7 +80,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Some US developers see the end of wind and solar tax credits as a correction of PPA prices to their true level, and worry more about supply chain costs.",
+      "text": "Many in the US industry say they can manage the end of wind and solar tax credits, as a correction of PPA prices to what they should have been; supply chain costs are also pushing prices up.",
       "kind": "opinion",
       "speaker": "Martha Muir",
       "at": "00:10:57",
@@ -101,7 +101,7 @@
         "Interconnection Queue",
         "Power Purchase Agreement"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "The median interconnection time for a US utility-scale project was above 60 months in 2025, by data that Gerke recalls without naming the source.",
@@ -115,7 +115,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Hyperscalers can pay more for clean energy PPAs than other companies, so solar and wind developers prefer to sell to them and other buyers find little left.",
+      "text": "Hyperscalers can pay very high prices for clean energy PPAs, so solar and wind developers might prefer to sell to them, and other buyers are being squeezed.",
       "kind": "mechanism",
       "speaker": "Martha Muir",
       "at": "00:09:52",
@@ -127,7 +127,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Large industrial companies buy clean energy PPAs to match their fossil fuel use or to hedge against power prices, so losing contracts to hyperscalers also removes a risk management tool.",
+      "text": "Large industrial companies may buy clean energy PPAs to match their fossil fuel use or to hedge against power prices, and now compete for them with hyperscalers, as they do for land and other resources.",
       "kind": "mechanism",
       "speaker": "Martha Muir",
       "at": "00:12:08",
@@ -139,7 +139,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Repeated changes in US clean energy tax policy may hurt developers more than the loss of the credits, because projects cannot be priced while rules are being written.",
+      "text": "Constant uncertainty over US clean energy tax policy may do more damage than the loss of the credits, in Muir's view, because the industry keeps waiting for the terms of new bills.",
       "kind": "opinion",
       "speaker": "Martha Muir",
       "at": "00:13:21",
@@ -151,7 +151,7 @@
       "confidence": "medium"
     },
     {
-      "text": "About a third of 54.8 GW of recently commissioned renewable capacity in India uses temporary grid access, and curtailment reaches 50% to 60% in prime solar hours, according to the ratings agency ICRA.",
+      "text": "About a third of 54.8 GW of recently commissioned renewable capacity in India uses temporary grid access, and curtailment reaches 50% to 60% in prime solar hours, according to the ratings agency ICRA. Western states are worst; the south sees little curtailment.",
       "kind": "number",
       "speaker": "Paul Gerke",
       "at": "00:03:36",
@@ -180,6 +180,17 @@
       "at": "00:05:15",
       "quote": "Only 15% of European climate tech companies that raised a seed round from 2010 to 2020 actually made it to a series B",
       "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US tax credits for battery storage were left in place through 2030, so developers can still claim them when adding batteries to wind and solar sites, while battery costs keep falling.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:15:19",
+      "quote": "battery energy storage, is becoming cheaper, and their subsidies were untouched",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
       "confidence": "medium"
     }
   ],
@@ -246,12 +257,21 @@
       "region": "United States",
       "speaker": "Paul Gerke",
       "at": "00:05:15"
+    },
+    {
+      "metric": "European climate companies waiting to raise a Series B, up from 220 in 2020",
+      "value": "533",
+      "unit": "companies",
+      "as_of": "2025-06",
+      "region": "Europe",
+      "speaker": "Paul Gerke",
+      "at": "00:05:15"
     }
   ],
   "mental_models": [
     {
       "name": "Certainty can be worth more than the subsidy",
-      "explanation": "A stable rule can be priced into a contract, even an unfavorable one. A generous rule that may change must be discounted for risk, so its value to a developer is smaller than its face amount.",
+      "explanation": "A stable rule without a subsidy may serve an industry better than a subsidy that keeps changing, because people know what they are dealing with. Gerke adds that certainty is easier to price.",
       "speaker": "Martha Muir",
       "at": "00:13:21"
     }

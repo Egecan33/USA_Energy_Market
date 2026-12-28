@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-10-21-frontier-forum-the-new-power-map",
-  "one_liner": "In a branded Latitude Studios session, Bloom Energy's CEO argues that AI data centers will run on captive onsite power as refineries and smelters do, because grid expansion cannot match their speed or be paid for by the public.",
-  "summary": "This is an edited Frontier Forum by Latitude Studios in which Stephen Lacey interviews KR Sridhar, founder and CEO of the fuel cell maker Bloom Energy. It is a vendor's case and should be read that way. Sridhar says the grid remains valuable and that any data center able to connect should do so, because a connection is cheap insurance. He agrees that using spare grid capacity beats building your own. His argument is that spare capacity was paid for by the public, and that the public will not pay for new capacity built for a few hyperscalers. Even with permitting solved, copper, transformers and skilled labor could not deliver the wires in time. He then compares AI data centers with steel, cement, paper and refining, where very large and continuous loads have long kept their own power plants for reliability and for the grid's own safety. He expects microgrids that mix fuel cells for base load, engines or turbines for peaks and several kinds of storage for fast swings. He also expects inference to become about 90 percent of AI load within three to four years, at 5 to 30 MW sites near cities, where the distribution grid is the bottleneck. The customer problems he lists are volatile loads, the move to 800-volt direct current and cooling. On climate, he says sustainability has dropped from a top-three goal to a bottom-three one, although customers still want a later path through carbon capture. He ranks carbon capture well ahead of green hydrogen for power generation.",
-  "why_it_matters": "It states the strongest vendor argument for onsite power clearly enough to test: captive power is normal for heavy industry, and public money will not fund capacity for private use. The inference forecast matters most, since many 5 to 30 MW urban loads would shift the constraint from transmission to distribution. Every figure on fuel cells, customer sentiment and emissions comes from a company that sells the product, so none of it should be used without a second source.",
+  "one_liner": "In a branded Latitude Studios session, Bloom Energy's CEO argues that AI data centers will need captive onsite power as refineries and steel mills do, because grid expansion cannot match their speed or be paid for by the public.",
+  "summary": "This is an edited Frontier Forum by Latitude Studios in which Stephen Lacey interviews KR Sridhar, founder and CEO of the fuel cell maker Bloom Energy. It is a vendor's case and should be read that way. Sridhar says the grid remains valuable and that any data center able to connect should do so, because a connection is cheap insurance. He agrees that using spare grid capacity beats building your own. His argument is that spare capacity was paid for by the public, and that the public will not pay for new capacity built for a few hyperscalers. Even with permitting solved, copper, transformers and skilled labor could not deliver the wires in time. He then compares AI data centers with steel, cement, paper and refining, where very large and continuous loads have long kept their own power plants for reliability and for the grid's own safety. He expects microgrids that mix fuel cells for base load, engines or turbines for peaks and several kinds of storage for fast swings. He also expects inference to become about 90 percent of AI load within three to four years, at 5 to 30 MW sites near cities, where the distribution grid is the bottleneck. The customer problems he lists are volatile loads, the move to 800-volt direct current and cooling. On climate, he says sustainability has dropped from a top-three goal to a bottom-three one, although customers still want a later path through carbon capture. He ranks carbon capture well ahead of green hydrogen for power generation, and says AI cannot be powered without natural gas. He closes with the claim that every US government will agree the country cannot afford to lose the AI race.",
+  "why_it_matters": "It states the strongest vendor argument for onsite power clearly enough to test: captive power is normal for heavy industry, and public money will not fund capacity for private use. The inference forecast matters most, since many 5 to 30 MW urban loads would shift the constraint from transmission to distribution. Every figure on fuel cells, customer sentiment and emissions comes from the company that sells the product or from a session made with it, so none of it should be used without a second source.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -61,6 +61,11 @@
       "at": "00:27:55",
       "title": "Customers and digital twins",
       "summary": "Customers mix grid and islanded setups, and each fuel cell stack reports performance data."
+    },
+    {
+      "at": "00:31:55",
+      "title": "Why losing the AI race is not an option",
+      "summary": "Sridhar links AI leadership to economic growth, manufacturing and national security."
     }
   ],
   "claims": [
@@ -187,7 +192,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data centers are moving toward an 800-volt direct current bus into the rack, which would remove conversion steps for any source that produces direct current natively.",
+      "text": "Data center customers are working on a shift to an 800-volt direct current bus into the rack, and Sridhar thinks the industry will go there, which would remove conversion steps for any source that produces direct current natively.",
       "kind": "mechanism",
       "speaker": "KR Sridhar",
       "at": "00:16:56",
@@ -222,7 +227,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data center interest in carbon capture depends on local geology suited to storage, on cost and on Class VI wells being ready, so vendors offer it as a later add-on.",
+      "text": "Data center interest in carbon capture depends on local geology suited to storage, on cost and on not slowing the project; Bloom offers it as an add-on for about two years later, when Class VI wells and other equipment should be ready.",
       "kind": "mechanism",
       "speaker": "KR Sridhar",
       "at": "00:22:48",
@@ -245,7 +250,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Gas supply is ample for onsite generation in the US, but the last-mile pipeline connection can take weeks in some states and years in others, with New York named as the hard case.",
+      "text": "Gas supply is ample for onsite generation in the US, but the last-mile pipeline connection can take weeks in some states and years in others; Sridhar names New York two years earlier as a hard case and says attitudes are changing.",
       "kind": "fact",
       "speaker": "KR Sridhar",
       "at": "00:26:21",
@@ -254,6 +259,42 @@
         "Behind-the-Meter Gas Generation"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Bloom Energy says its fuel cells powered an eBay data center from 2013 for more than ten years without losing power once, running islanded because the local grid lacked the capacity.",
+      "kind": "fact",
+      "speaker": "KR Sridhar",
+      "at": "00:27:55",
+      "quote": "having run that data center without losing power even once for over a 10-year period of islanded solution",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Solid Oxide Fuel Cell"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "AI growth cannot be powered without natural gas, and Bloom says its fuel cells have a lower carbon footprint on gas than any other onsite generation technology.",
+      "kind": "opinion",
+      "speaker": "KR Sridhar",
+      "at": "00:18:40",
+      "quote": "With natural gas, we have a lower carbon footprint compared to any other on-site generation technology",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Solid Oxide Fuel Cell"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Bloom says it never tied its supply chain to one country and does not depend on the suppliers that limit turbine and engine makers, and that making direct current at the right voltage reduces its need for copper and transformers.",
+      "kind": "opinion",
+      "speaker": "KR Sridhar",
+      "at": "00:26:21",
+      "quote": "we are decoupled from that supply chain because of the completely different way that our technology works",
+      "concepts": [
+        "Transformer Lead Time",
+        "Gas Turbine Lead Time"
+      ],
+      "confidence": "low"
     },
     {
       "text": "A grid connection is worth having even for a data center whose main supply is onsite, because it is insurance that costs little next to the total investment.",
@@ -333,7 +374,16 @@
       "at": "00:29:53"
     },
     {
-      "metric": "Time to deliver onsite fuel cells for Oracle cloud data centers, as put by the host",
+      "metric": "Share of Bloom Energy's fuel cells sited at data centers",
+      "value": "about a third",
+      "unit": "share",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Time to deliver onsite fuel cells for Oracle cloud data centers, put by the host as uncertain",
       "value": "90",
       "unit": "days",
       "as_of": "2025",
@@ -345,13 +395,13 @@
   "mental_models": [
     {
       "name": "AI factories follow the factory rule",
-      "explanation": "Compare a data center with other plants of the same electrical size and continuity. Steel mills, refineries and paper mills generally keep their own power, so grid-only data centers look like the exception that ends once the load is large enough.",
+      "explanation": "Compare a data center with other factories that have very large loads. Steel mills, refineries and paper mills keep their own power, so data centers have been the exception and, in Sridhar's view, will now have to follow the rule.",
       "speaker": "KR Sridhar",
       "at": "00:08:34"
     },
     {
       "name": "Highways and surface streets",
-      "explanation": "Transmission is the highway and distribution is the street network. Moving load closer to cities avoids the highway only to meet slower streets, so check the distribution limit before assuming that small sites are easy.",
+      "explanation": "Transmission is the highway and distribution is the street network. If the highway is congested, the surface streets are worse, so small AI sites inside cities do not escape the grid problem.",
       "speaker": "KR Sridhar",
       "at": "00:15:39"
     },
@@ -371,7 +421,7 @@
       "deadline": "2029-10-31"
     },
     {
-      "text": "Data center operators that adopt onsite direct current power will not switch back to the grid as their main supply.",
+      "text": "Data center operators that get used to onsite direct current power will not switch back.",
       "speaker": "KR Sridhar",
       "at": "00:04:16",
       "quote": "digitally purpose-built on-site power, they're not going to switch back",
@@ -382,7 +432,7 @@
     {
       "topic": "Whether large data centers will mostly be grid connected",
       "position": "Grid power is best where spare capacity exists, but it cannot be expanded fast enough or at public cost, so onsite power will carry much of the growth.",
-      "against": "Analysts who say that off-grid data centers will be rare because the grid offers scale, lower cost and unused capacity",
+      "against": "People, as Lacey puts their case, who expect off-grid data centers to be rare because the grid offers scale, optionality and unused capacity, while an off-grid system must be overbuilt and costs more",
       "speaker": "KR Sridhar",
       "at": "00:05:30"
     }
@@ -505,6 +555,7 @@
     }
   ],
   "open_questions": [
+    "Sridhar calls the eBay site islanded and also says the grid was connected. How much did the site rely on the grid?",
     "What does onsite fuel cell power cost per MWh against grid supply plus backup? The session gives no price.",
     "Who answered Bloom's survey, and how was the question about disconnected power worded?",
     "How would many 5 to 30 MW inference sites in one city be served by the distribution grid?",

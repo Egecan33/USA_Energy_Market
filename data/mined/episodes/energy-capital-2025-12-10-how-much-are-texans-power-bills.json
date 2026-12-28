@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-capital-2025-12-10-how-much-are-texans-power-bills",
-  "one_liner": "TEPRI's Margo Weisz says Texas residential power prices rose 29% in five years and will rise about as much again by 2030, driven more by wires than by generation, taking low-income households toward 9% of income.",
-  "summary": "Doug Lewin interviews Margo Weisz, who runs the Texas Energy Poverty Research Institute (TEPRI), about its household survey and its new forecast of ERCOT electricity prices. In the 2023 survey of 6,500 low and moderate income Texans, 65% cut back on essential use to save money and 12% said they had been disconnected in the past year. Texas does not publish disconnection data, so nobody can check that figure. Weisz argues that much of this effort is wasted. People switch off air conditioning in the afternoon, when solar makes power cheap, instead of in the evening. The forecast finds that rates were flat from 2010 to 2020, rose 29% from 2020 to 2025, and will rise nearly 30% more by 2030. Gas prices, storm damage and wires spending drove the past increase. Transmission and distribution have grown from about 28% to almost 40% of the bill, with close to $90 billion of further investment approved, while solar and batteries hold generation costs down until about 2028. The average low and moderate income household would go from 6.7% of income for electricity to almost 9%, some $850 a year above what TEPRI calls affordable. Both speakers point to cost allocation as part of the problem: large users can cut a year's transmission charge by reducing load in four summer peak intervals, and households cannot. The Public Utility Commission is reviewing that method under Senate Bill 6. Their remedies are efficiency aimed at rental housing, better communication of when to save, virtual power plants in apartments and state bill assistance, since federal aid reaches few who qualify.",
-  "why_it_matters": "Texas is often cited as the cheap power state, and this forecast says the pressure on bills comes from the regulated wires part, which wholesale competition does not discipline. That makes the review of four coincident peak allocation a retail affordability question as well as an industrial one. TEPRI is an advocate for low-income customers and the forecast is its own model, which leaves out new storms, so the numbers should be read beside utility filings.",
+  "one_liner": "TEPRI's Margo Weisz says Texas residential power prices rose 29% in five years and projects almost as much again by 2030, with grid spending a growing part of the bill, taking low-income households toward 9% of income.",
+  "summary": "Doug Lewin interviews Margo Weisz, who runs the Texas Energy Poverty Research Institute (TEPRI), about its household survey and its new forecast of ERCOT electricity prices. In the 2023 survey of 6,500 low and moderate income Texans, 65% cut back on essential use to save money and 12% said they had been disconnected in the past year. Texas does not publish disconnection data, so nobody can check that figure. Weisz argues that this effort may save them little, for example when people switch off air conditioning in the afternoon, when solar makes power cheap, instead of in the evening. The forecast finds that rates were flat from 2010 to 2020, rose 29% from 2020 to 2025, and will rise nearly 30% more by 2030. Gas prices, storm damage and wires spending drove the past increase. Transmission and distribution have grown from about 28% to almost 40% of the bill, with close to $90 billion of further investment approved, while solar and batteries hold generation costs down until about 2028. The average low and moderate income household would go from 6.7% of income for electricity to almost 9%; Weisz puts the average gap to an affordable bill at about $850 a year. Both speakers point to cost allocation as part of the problem: large users can cut a year's transmission charge by reducing load in four summer peak intervals, and households cannot. The Public Utility Commission is reviewing that method under Senate Bill 6. Their remedies are efficiency aimed at rental housing, better communication of when to save, virtual power plants in apartments and state bill assistance, since federal aid reaches few who qualify.",
+  "why_it_matters": "The forecast says that much of the pressure on Texas bills comes from the transmission and distribution part, even while solar and batteries hold generation costs down. That makes the review of four coincident peak allocation a household affordability question as well as an industrial one. TEPRI speaks for low-income customers, sells a customer eligibility tool to the four largest utilities, and relies on its own model, which leaves out new storms, so the projection is an advocate's estimate that Weisz calls conservative.",
   "signal": 3,
   "pillars": [
     "retail-affordability",
@@ -66,7 +66,7 @@
   ],
   "claims": [
     {
-      "text": "Low and moderate income Texans often cut energy use at the wrong hours, switching off air conditioning in the afternoon when solar makes power cheap instead of in the evening, so the hardship brings them little saving and little help to the grid.",
+      "text": "Low and moderate income Texans who limit energy use may be doing it at the wrong hours, for example switching off air conditioning in the afternoon when solar makes power cheap instead of around five o'clock, so they may save little and help the grid little.",
       "kind": "mechanism",
       "speaker": "Margo Weisz",
       "at": "00:04:16",
@@ -74,6 +74,17 @@
       "concepts": [
         "Demand Response",
         "Energy Insecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bandera Electric Co-op built software that tells members in real time when to change their energy use, and Weisz says it had a huge effect on bills; TEPRI plans to study it in 2026 and gave no figure.",
+      "kind": "fact",
+      "speaker": "Margo Weisz",
+      "at": "00:06:39",
+      "quote": "they were able to make tremendous impact on their members’ bills by feeding them the information",
+      "concepts": [
+        "Demand Response"
       ],
       "confidence": "medium"
     },
@@ -101,11 +112,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas does not track or publish power disconnection data as some other states do, so the scale of shutoffs is unknown to policymakers.",
+      "text": "Texas does not track power disconnections in public data as some other states do; Lewin says the figures are measured but not reported, so the scale of shutoffs is unknown to policymakers.",
       "kind": "fact",
       "speaker": "Margo Weisz",
       "at": "00:08:27",
-      "quote": "other states actually track their disconnection data",
+      "quote": "other states actually track their disconnection data, but we don’t do that in Texas",
       "concepts": [
         "Utility Disconnection"
       ],
@@ -234,7 +245,7 @@
       "confidence": "high"
     },
     {
-      "text": "Close to $90 billion of transmission and distribution investment had been approved in Texas by late 2025, which Weisz names as the main pressure on bills to 2030.",
+      "text": "Close to $90 billion of transmission and distribution investment had been approved in Texas by late 2025, which Weisz expects to push bills up, since that part is already about 40% of the bill.",
       "kind": "number",
       "speaker": "Margo Weisz",
       "at": "00:28:25",
@@ -258,7 +269,7 @@
       "confidence": "medium"
     },
     {
-      "text": "By 2030 the average low and moderate income Texas household would pay about $850 a year more for electricity than TEPRI considers affordable, and those at 30% of area median income or below about $1,500 more.",
+      "text": "The average low and moderate income Texas household pays about $850 a year more for electricity than TEPRI considers affordable, and those at 30% of area median income or below about $1,500 more. Weisz gave no year for the gap, right after her 2030 projection.",
       "kind": "number",
       "speaker": "Margo Weisz",
       "at": "00:34:14",
@@ -293,6 +304,28 @@
       "confidence": "medium"
     },
     {
+      "text": "Virtual power plants in low-income apartments are less mature than TEPRI expected: it has put solar and storage on two multifamily sites and is still talking with a retail provider about connecting the batteries, with many kinks to work out.",
+      "kind": "fact",
+      "speaker": "Margo Weisz",
+      "at": "00:37:11",
+      "quote": "we’ve just recently put some solar and storage on two multifamily sites",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT projects that co-optimizing ancillary services with real-time energy, due to go live on December 5, 2025, will save a couple of billion dollars; TEPRI left such possible savings out of its price model because they are hard to predict.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:30:54",
+      "quote": "ERCOT projects that will save a couple billion dollars",
+      "concepts": [
+        "Real-Time Co-Optimization"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Replacing resistance heating in apartments with mini-split heat pumps cuts winter peak for a few hundred dollars per kilowatt, against a few thousand dollars per kilowatt for a new gas plant.",
       "kind": "number",
       "speaker": "Doug Lewin",
@@ -323,6 +356,15 @@
       "region": "Texas",
       "speaker": "Margo Weisz",
       "at": "00:08:56"
+    },
+    {
+      "metric": "Low and moderate income households that received a disconnection notice",
+      "value": "about 30",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:07:56"
     },
     {
       "metric": "Low and moderate income households in Texas",
@@ -361,6 +403,15 @@
       "at": "00:21:12"
     },
     {
+      "metric": "Transmission and distribution share of the residential bill, 10 to 15 years earlier",
+      "value": "28",
+      "unit": "percent",
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:21:12"
+    },
+    {
       "metric": "Approved transmission and distribution investment",
       "value": "close to 90",
       "unit": "billion $",
@@ -391,7 +442,7 @@
       "metric": "Average gap between electricity cost and an affordable level",
       "value": "about 850",
       "unit": "$/year",
-      "as_of": "2030",
+      "as_of": null,
       "region": "Texas",
       "speaker": "Margo Weisz",
       "at": "00:33:51"
@@ -408,8 +459,8 @@
   ],
   "mental_models": [
     {
-      "name": "Follow the regulated share of the bill",
-      "explanation": "Falling wholesale costs only move the generation part of a bill. When wires reach about 40% and grow faster than the rest, the bill rises even in a market with cheap energy, so forecast each part on its own.",
+      "name": "Watch the wires share of the bill",
+      "explanation": "Cheap afternoon energy only lowers the generation part of a bill. When transmission and distribution reach about 40% of the bill and are rising quickly, the bill can go up even while generation costs move toward zero at some hours.",
       "speaker": "Margo Weisz",
       "at": "00:19:36"
     },
@@ -436,7 +487,7 @@
       "deadline": "2030-12-31"
     },
     {
-      "text": "The Texas Public Utility Commission will have a draft plan on reallocating transmission costs by the end of 2026.",
+      "text": "The Texas Public Utility Commission will have some sort of draft plan on the allocation of transmission costs by the end of 2026; Lewin adds that it may only be a report with options.",
       "speaker": "Margo Weisz",
       "at": "00:22:34",
       "quote": "by the end of 2026, there will be some sort of a draft plan",

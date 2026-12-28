@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2025-07-14-americas-building-bottleneck",
   "one_liner": "Brian Deese argues that US growth is now limited by the capacity to build, that most delay comes from state and local process, and that every permitting step should have to justify its existence from zero.",
-  "summary": "Brian Deese, who ran the National Economic Council from 2021 to 2023, joins Stephen Lacey, Jigar Shah and Katherine Hamilton a week after Congress passed the July 2025 tax and spending law. His premise is that, for the first time in generations, US growth is limited by the ability to build physical things, because electricity demand is rising again, AI needs scale, and world trade is fragmenting. He says the obstacles are stacked, and both parties added to them. His method is zero-based budgeting for process: assume no step is needed and make each one defend itself, without cutting the staff who run the steps that remain. Shah adds that fast lanes for favored projects miss the cost that review imposes on ordinary ones. Deese expects AI to take much of the cost out of site studies and environmental documents. The talk then turns to politics. Hamilton explains that the new law gives wind and solar projects a year to start construction or a 2027 deadline to be in service, and that pending Treasury rules on construction starts and foreign entities could do further damage. Shah is blunt that wind and solar lost because they had little political power: they invest more than oil and gas, spend far less on influence, and ignored counties that banned them. He also notes that storage and most other credits survived. Deese draws the lesson that batteries were sold as security, and that clean energy must win on strength and reliability as well as cost. He closes by placing 80% of project obstacles at state, municipal and local level, where reform can be copied from place to place.",
-  "why_it_matters": "It is a clear statement of the view that permitting reform is mainly a state and local job, from someone who designed federal industrial policy. For project risk, the useful signals are the count of counties with bans and the reading of which credits survived the 2025 law. The speakers share a political side and several figures are round numbers without a source.",
+  "summary": "Brian Deese, who ran the National Economic Council from 2021 to 2023, joins Stephen Lacey, Jigar Shah and Katherine Hamilton a week after Congress passed the July 2025 tax and spending law. His premise is that, for the first time in decades, US growth is limited by the ability to build physical things, because electricity demand is rising again, AI needs scale, and world trade is fragmenting. He says the obstacles are stacked, and both parties added to them. His method is zero-based budgeting for process: assume no step is needed and make each one defend itself, without cutting the staff who run the steps that remain. Shah adds that fast lanes for favored projects miss the cost that review imposes on ordinary ones. Deese expects AI to take much of the cost out of site studies and environmental documents. The talk then turns to politics. Hamilton explains that the new law gives wind and solar projects a year to start construction or a 2027 deadline to be in service, and that pending Treasury rules on construction starts and foreign entities could do further damage. Shah is blunt that wind and solar lost because they had little political power: they invest more than oil and gas, spend far less on influence, and ignored counties that banned them. He also notes that storage and most other credits survived. Deese draws the lesson that batteries were sold as security, and that clean energy must win on strength and reliability as well as cost. He closes by placing 80% of project obstacles at state, municipal and local level, where reform can be copied from place to place, and by pointing to the chance to get more out of the existing energy system.",
+  "why_it_matters": "It is a clear statement of the view that permitting reform is mainly a state and local job, from a former White House economic policy chief who helped make the policies he defends. It also records which credits the speakers think survived the 2025 law and which rules were still open. Deese served Presidents Obama and Biden, Hamilton speaks for clients in the industry, and several figures are round numbers without a source.",
   "signal": 3,
   "pillars": [
     "federal-policy-tax",
@@ -77,7 +77,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Electricity transmission shows how building fights are lost: the public debate is full of acronyms, so voters never hear that blocking a line means higher electricity prices for them.",
+      "text": "Deese says transmission fights are hard to win because most of the debate is full of acronyms and not about what matters to people: whether they pay higher electricity prices and have less money for groceries.",
       "kind": "opinion",
       "speaker": "Brian Deese",
       "at": "00:11:36",
@@ -111,6 +111,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Deese thinks it is possible that the ten years from 2025 bring more progress on building than the 50 years before, because thinking in a number of blue states is changing quickly and demand growth and rising prices add pressure.",
+      "kind": "opinion",
+      "speaker": "Brian Deese",
+      "at": "00:18:09",
+      "quote": "in that 10-year period, we made more progress than we had in the prior 50 years",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Fast-tracking favored projects misses the wider cost of regulation, because even exempt projects pay consultants, about $85,000 in Shah's example, to prove that they qualify for the exemption.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
@@ -122,11 +133,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Deese says a site study that costs about $250,000 and takes three months is the kind of work that AI tools can now do for far less, as they have in other sectors, if regulators accept the results.",
+      "text": "Deese says a site study that takes three months and costs about $250,000 is the kind of work where AI tools can take out radical cost, as in other sectors, if the rules allow it. He gives no measured saving.",
       "kind": "opinion",
       "speaker": "Brian Deese",
       "at": "00:21:21",
-      "quote": "AIdriven technology is coming in and taking radical cost out",
+      "quote": "your business is to take three months and charge $250,000 for a study",
       "concepts": [
         "Permitting Reform",
         "Environmental Impact Statement"
@@ -139,6 +150,17 @@
       "speaker": "Brian Deese",
       "at": "00:26:46",
       "quote": "what you end up with is a higher share of the subsidy going to developers",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permitting reform faces resistance because many groups draw their power from being able to force developers to negotiate with their constituency through unnecessary process, and Shah expects giving that up to be a very hard conversation.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:27:52",
+      "quote": "people who define their power by the ability to force people to negotiate with their constituency through unnecessary process",
       "concepts": [
         "Permitting Reform"
       ],
@@ -181,7 +203,7 @@
       "confidence": "high"
     },
     {
-      "text": "Clean energy investors spend about twice as much capital a year as the US oil and gas sector but apparently only about one twelfth as much on political influence, which Shah blames for the industry's losses in the 2025 tax law.",
+      "text": "Shah says clean energy deploys about twice as much capital a year as the US oil and gas sector but spends a small fraction as much on political influence (one twelfth, if the transcript's \"12th\" is right), which he blames for the industry's losses in the 2025 tax law.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "00:39:40",
@@ -252,6 +274,17 @@
       "concepts": [
         "Energy Security",
         "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hamilton expects the 2025 tax law and the pending rules on construction starts and foreign entities to slow clean energy and raise its difficulty, for other technologies as well as wind and solar, but not to stop it.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:53:45",
+      "quote": "it's going to actually make it harder for the other technologies as well",
+      "concepts": [
+        "Prohibited Foreign Entity"
       ],
       "confidence": "medium"
     },
@@ -361,34 +394,27 @@
     },
     {
       "name": "Subsidy into a fixed supply",
-      "explanation": "If rules hold supply fixed, more subsidy raises the return on the same projects instead of the number of projects. Fix the constraint first, then judge the subsidy.",
+      "explanation": "If it is really hard to build, more subsidy does not bring more units; it raises the share of the subsidy that goes to developers of the same stock. Deese's example is the low-income housing tax credit.",
       "speaker": "Brian Deese",
       "at": "00:26:46"
     },
     {
       "name": "Win on economics and on instinct",
-      "explanation": "Policy lasts when people both see the money and feel the strength. A technology framed as security or independence keeps support that a purely economic case loses.",
+      "explanation": "A policy has to win on jobs, wealth and household cost, and also on a gut sense of strength, security and reliability. Deese's example is batteries, which he thinks did better in the 2025 law partly because they were tied to economic security.",
       "speaker": "Brian Deese",
       "at": "00:46:22"
     }
   ],
   "predictions": [
     {
-      "text": "After the 2026 midterm elections, Congress will extend the Section 45X manufacturing credit for producers that need it.",
+      "text": "After the midterm elections, Congress will grant extensions of the Section 45X manufacturing credit to the extent that manufacturers in members' districts need them.",
       "speaker": "Jigar Shah",
       "at": "00:47:55",
       "quote": "to the extent there are any manufacturers in people's districts that need extensions of 45x that Congress will willfully grant it",
-      "deadline": "2028-12-31"
+      "deadline": null
     },
     {
-      "text": "The ten years from 2025 may bring more progress on the capacity to build than the 50 years before.",
-      "speaker": "Brian Deese",
-      "at": "00:18:09",
-      "quote": "in that 10-year period, we made more progress than we had in the prior 50 years",
-      "deadline": "2035-07-14"
-    },
-    {
-      "text": "Every US distributed generation and microgrid project will be able to move forward under the July 2025 tax law.",
+      "text": "Every US distributed generation and microgrid project is going to move forward under the July 2025 tax law.",
       "speaker": "Jigar Shah",
       "at": "00:27:52",
       "quote": "every every distributed generation and micro grid project is going to move forward now",
@@ -494,10 +520,6 @@
       "kind": "organization"
     },
     {
-      "name": "Grain Belt Express",
-      "kind": "company"
-    },
-    {
       "name": "PJM Interconnection",
       "kind": "market"
     },
@@ -540,6 +562,7 @@
     "How did Treasury define the start of construction and foreign entity compliance after the 45-day deadline?",
     "What evidence supports the estimate that 80% of project obstacles are state and local?",
     "Which states have removed permitting steps outright, and did build times fall?",
-    "Will regulators accept AI-assisted site studies and environmental documents, and under what checks?"
+    "Will regulators accept AI-assisted site studies and environmental documents, and under what checks?",
+    "Does clean energy spend one twelfth or one half as much on political influence as oil and gas? The transcript's \"12th\" is unclear and no source is given."
   ]
 }

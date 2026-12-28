@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-markets-podcast-2023-08-20-s3e16-ferc-commissioner-mark-christie-calls",
   "one_liner": "FERC's Mark Christie wants capacity markets, not nodal energy pricing, put on trial after 25 years, and prefers utilities that plan and own supply under state regulators; host Bryan Lee disputes his reading of rates and Uri.",
-  "summary": "Recorded in August 2023, this is an argument between FERC Commissioner Mark Christie and host Bryan Lee, who favors competitive markets. Christie first praises FERC's new interconnection rule for moving ready projects ahead of speculative ones, and defends state control of transmission siting. On markets he draws a line. Locational pricing in real-time and day-ahead energy markets saves money by dispatching the cheapest units, and the best thing RTOs did was to become balancing authorities over wide areas. Capacity markets are the weak point. They are administrative constructs with set demand curves, and they are losing plants: PJM met a 131 GW peak in Winter Storm Elliott and expects to lose 40 GW or more within a few years. Energy-only markets are no answer, since a $9,000 price during a storm cannot build a plant the next day or pay for winterizing. Lee replies that Uri was a gas supply failure, and that Elliott caused outages in the monopoly states to the south while PJM held. Christie prefers self-supply through state-regulated resource planning, where one utility has an obligation to serve and a regulator can call it to account. He also says multistate capacity markets cannot reconcile clashing state policies, and that FERC's old Standard Market Design was an invasion of state authority. The two then disagree over whether restructuring saved money: Christie compares rate levels, which are lower in states outside RTOs, while Lee compares how inflation-adjusted rates changed over time. Christie recounts Virginia's failed retail competition and its return to regulation in 2007. He ends by granting that regulated monopolies invite lobbying, but calls them probably the least-bad option.",
-  "why_it_matters": "It states clearly the view of a sitting commissioner who separated energy pricing, which he would keep, from capacity markets, which he would replace. The same questions about PJM returned with the later price spikes. The dispute over rates also shows how much depends on method: level comparisons favor traditional states and trend comparisons favor restructured ones. Christie speaks from 17 years as a Virginia regulator, and Lee is open about his support for markets.",
+  "summary": "Recorded in August 2023, this is an argument between FERC Commissioner Mark Christie and host Bryan Lee, who favors competitive markets. Christie first praises FERC's new interconnection rule for moving ready projects ahead of speculative ones, and defends state control of transmission siting. On markets he draws a line. Locational pricing in real-time and day-ahead energy markets saves money by dispatching the cheapest units, and the best thing RTOs did was to become balancing authorities over wide areas. Capacity markets are the weak point. They are administrative constructs with set demand curves, and they are losing plants: PJM met a 131 GW peak in Winter Storm Elliott and expects to lose 40 GW or more within a few years. Energy-only markets are no answer, since a $9,000 price during a storm cannot build a plant the next day or pay for winterizing. Lee replies that Uri was a gas supply failure, and that Elliott caused outages in the monopoly states to the south while PJM held. Christie prefers self-supply through state-regulated resource planning, where one utility has an obligation to serve and a regulator can call it to account. He also says clashing state policies make multistate capacity markets hard to run, and that FERC's old Standard Market Design was an invasion of state authority. The two then disagree over whether restructuring saved money: Christie compares rate levels, which he says are generally lower in states outside RTOs, though he grants that savings against a state's own hypothetical past are a fair question, while Lee compares how inflation-adjusted rates changed over time. Christie recounts Virginia's failed retail competition and its return to regulation in 2007. He ends by granting that regulated monopolies invite lobbying, but calls them probably the least-bad option.",
+  "why_it_matters": "It states clearly the view of a sitting commissioner who separated energy pricing, which he would keep, from capacity markets, which he wants re-examined first and would rather see give way to state-regulated planning. The dispute over rates also shows how much depends on method: level comparisons favor traditional states and trend comparisons favor restructured ones. Christie speaks from 17 years as a Virginia regulator, and Lee, who has worked at FERC and Exelon, is open about his support for markets.",
   "signal": 4,
   "pillars": [
     "wholesale-design",
@@ -181,6 +181,18 @@
       "confidence": "medium"
     },
     {
+      "text": "RTOs do not need a three-year forward capacity market. The product can be annual or seasonal, and the Southwest Power Pool runs without a capacity market at all.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "p0037",
+      "quote": "You can have a shorter term capacity market. Seasonal or even annual",
+      "concepts": [
+        "Capacity Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
       "text": "State subsidies fit easily in a single-state RTO such as New York or California, but in PJM or MISO one state's policies change capacity prices for all the others, which makes a multistate capacity market hard to run.",
       "kind": "mechanism",
       "speaker": "Mark Christie",
@@ -188,8 +200,7 @@
       "quote": "Trying to run a market like a capacity market when you have all the different state laws that are affecting that market is the challenge",
       "concepts": [
         "Capacity Market",
-        "Regional Transmission Organization",
-        "Minimum Offer Price Rule"
+        "Regional Transmission Organization"
       ],
       "confidence": "high"
     },
@@ -218,7 +229,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Adjusted for inflation, electric rates in restructured states have been stable or lower over time while rates in monopoly states rose, which Bryan Lee calls a fairer test than comparing levels, since restructured states started higher.",
+      "text": "Whether a restructured state saved money against what it would have paid without the change is a good but hypothetical question, Christie grants. He insists only that such states did not beat the states that never restructured.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0049",
+      "quote": "That's a hypothetical question because they didn't stay in the model",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adjusted for inflation, electric rates in restructured states have been stable or lower over time while rates in monopoly states rose, which Bryan Lee calls a fairer test than comparing levels, since restructured states started higher. He cites the method of the late Phil O'Connor, first applied when Lee was at Exelon.",
       "kind": "opinion",
       "speaker": "Bryan Lee",
       "at": "p0054",
@@ -226,6 +248,19 @@
       "concepts": [
         "Real Electricity Price",
         "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas and Pennsylvania had electric rates above the national average before restructuring and well below it afterward, according to Lee, who concedes that retail competition itself has not really benefited consumers outside Texas.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0057",
+      "quote": "both of those states had rates that were above the national average before restructuring",
+      "concepts": [
+        "Electricity Restructuring",
+        "Retail Choice",
+        "Average Retail Price"
       ],
       "confidence": "medium"
     },
@@ -329,6 +364,29 @@
         "Cost-of-Service Regulation"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Had Texas stayed with vertically integrated utilities, it may well have procured enough supply for Winter Storm Uri through rate base, Christie argues, while Lee thinks the outages would have happened anyway. Both call it a hypothetical.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0071",
+      "quote": "they may well have procured the resources because they would have paid for them through rate base",
+      "concepts": [
+        "Winter Storm Uri",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "An energy-only market without price caps will not serve consumers well in the long run, either on the prices they pay or on reliability.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0069",
+      "quote": "I think that an energy-only market with no price caps is not going to serve consumers in the long run",
+      "concepts": [
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -372,7 +430,7 @@
       "metric": "Transmission permitting cases Christie heard as a Virginia regulator",
       "value": "over 100",
       "unit": "cases",
-      "as_of": "2021",
+      "as_of": null,
       "region": "Virginia",
       "speaker": "Mark Christie",
       "at": "p0007"
@@ -387,7 +445,7 @@
     },
     {
       "name": "The best bad option",
-      "explanation": "No regulatory model delivers both perfect reliability and lowest cost. State openly which tradeoffs each one makes, then choose the one whose failures are easiest to live with and correct.",
+      "explanation": "No regulatory model delivers both perfect reliability and lowest cost. State openly which tradeoffs each one makes, then choose the least bad on balance.",
       "speaker": "Mark Christie",
       "at": "p0092"
     },
@@ -400,17 +458,10 @@
   ],
   "predictions": [
     {
-      "text": "PJM will lose about 40 GW of generating capacity within a few years of 2023.",
+      "text": "PJM will lose about 40 GW of generating capacity in the next few years, by PJM's own projection as Christie reports it in August 2023.",
       "speaker": "Mark Christie",
       "at": "p0023",
       "quote": "in the next few years, they're going to lose 40 gigawatts of generating capacity",
-      "deadline": "2030-12-31"
-    },
-    {
-      "text": "An energy-only market without price caps will not serve consumers well in the long run on either price or reliability.",
-      "speaker": "Mark Christie",
-      "at": "p0069",
-      "quote": "I think that an energy-only market with no price caps is not going to serve consumers in the long run",
       "deadline": null
     }
   ],

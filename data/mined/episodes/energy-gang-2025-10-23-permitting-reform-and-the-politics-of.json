@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2025-10-23-permitting-reform-and-the-politics-of",
-  "one_liner": "US grid reform needs two fixes, not one: NEPA and its litigation slow every project, while interregional transmission fails earlier because no one is made to plan it, so weak legislation moves paper and no lines.",
-  "summary": "Ed Crooks records at the ACORE Grid Forum in Washington during the October 2025 shutdown. Former FERC general counsel Matt Christiansen separates the common problem from the specific ones. Any major project faces years of NEPA review and then near certain litigation, and both parties now see that. He argues that extra process does not help host communities as much as a share of the benefits would, and that federal siting makes sense for multi-state lines whose benefits no single state can see. The panel then divides permitting from transmission. Elizabeth Horner, a former Senate Environment and Public Works counsel, notes that different committees own each half, and that long records meant to survive review give opponents more to attack. Daniel Palken of Arnold Ventures says transmission usually dies before permitting: since FERC Order 1000 in 2011, he counts zero lines planned between regions, and the Plains and Eastern line drowned in a record of more than 100,000 pages. He faults Congress for policies that round down to zero, citing three transmission provisions in the 2005 Energy Policy Act that led to no permitted lines, and prefers the Manchin and Barrasso approach of ordering regions to pair up and plan, backed by a simpler backstop authority. Texas is his counterexample: easier siting, quick interconnection and transmission built ahead of load. The group sees load growth, manufacturing and bills widening the coalition. Palken cites Lawrence Berkeley work showing states with faster load growth saw rates fall from 2019 to 2024, but warns that this came from spare capacity that is now used up. Jeremy Horan of ACORE wants certainty and court deadlines.",
-  "why_it_matters": "The distinction between a planning failure and a permitting failure is the key to judging any reform bill: faster NEPA reviews do nothing for interregional lines that were never proposed. The round down to zero test is a practical way to read new transmission provisions. The speakers include a former negotiator of the Manchin and Barrasso bill and a renewable trade group, so the diagnosis is informed but comes from people who want legislation to pass.",
+  "one_liner": "US grid reform needs two fixes, not one: NEPA and its litigation slow almost any major project, while interregional transmission often fails earlier because the lines are never planned, so weak legislation moves paper and no lines.",
+  "summary": "Ed Crooks records at the ACORE Grid Forum in Washington during the October 2025 shutdown. Former FERC general counsel Matt Christiansen separates the common problem from the specific ones. Any major project faces years of NEPA review and then near certain litigation, and both parties now see that. He argues that extra process does not help host communities as much as a share of the benefits would, and that federal siting makes sense for multi-state lines whose benefits no single state can see. The panel then divides permitting from transmission. Elizabeth Horner, a former Senate Environment and Public Works counsel, notes that different committees own each half, and that long records meant to survive review give opponents more to attack. Daniel Palken of Arnold Ventures says transmission often dies before permitting: since FERC Order 1000 in 2011, he counts zero lines planned between regions, and the Plains and Eastern line drowned in a record of more than 100,000 pages. He faults Congress for policies that round down to zero, citing three transmission provisions in the 2005 Energy Policy Act that led to no permitted lines, and prefers the Manchin and Barrasso approach of ordering regions to pair up and plan, backed by a simpler backstop authority. Texas is his counterexample: easier siting, quick interconnection and transmission built ahead of load. The group sees load growth, manufacturing and bills widening the coalition. Palken cites Lawrence Berkeley work showing states with faster load growth saw rates fall from 2019 to 2024, but warns that the future is probably the opposite, because that growth was modest and fell in states that already had spare capacity. Jeremy Horan of ACORE wants certainty and court deadlines. On prospects, Christiansen thinks a bill can reach 60 Senate votes only if it covers many kinds of infrastructure, Horan's best case is a package with about 80 votes, and Horner sees the surface transportation bill as a possible vehicle.",
+  "why_it_matters": "The distinction between a planning failure and a permitting failure is the key to judging any reform bill: faster NEPA reviews do nothing for interregional lines that were never proposed. The round down to zero test is a practical way to read new transmission provisions. The speakers include a former negotiator of the Manchin and Barrasso bill whose foundation now funds groups working on infrastructure policy, two law firm partners, and the renewable trade group that hosted the event, so the diagnosis is informed but comes from people who want legislation to pass.",
   "signal": 4,
   "pillars": [
     "transmission-interconnection",
@@ -87,7 +87,7 @@
   ],
   "claims": [
     {
-      "text": "Almost every major US energy project faces at least one lawsuit after approval, usually with NEPA claims, and long prescriptive records let those suits delay the final investment decision.",
+      "text": "Almost every major US energy project faces at least one lawsuit, often with NEPA claims, and prescriptive rules and voluminous records let those suits delay the final investment decision.",
       "kind": "mechanism",
       "speaker": "Matt Christiansen",
       "at": "00:04:19",
@@ -132,7 +132,7 @@
       "confidence": "high"
     },
     {
-      "text": "US transmission usually fails before permitting, because a line has to be planned and have a developer before anyone can apply for a permit.",
+      "text": "US transmission often fails before permitting, because a line has to be planned and have a developer before anyone can apply for a permit.",
       "kind": "mechanism",
       "speaker": "Daniel Palken",
       "at": "00:20:59",
@@ -168,7 +168,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Agencies face a catch 22 in court: a short record looks careless, but a 10,000-page record almost always contains statements that opponents can set against each other.",
+      "text": "Agencies face a catch 22 in court: they have to be thorough, but a record of 10,000 pages will hold something an opponent can argue conflicts with another statement.",
       "kind": "mechanism",
       "speaker": "Elizabeth Horner",
       "at": "00:23:09",
@@ -237,7 +237,7 @@
       "at": "00:39:06",
       "quote": "The states that grew load more had rates go down",
       "concepts": ["Load Growth", "Energy Affordability", "Real Electricity Price"],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "The link between load growth and lower rates from 2019 to 2024 will probably reverse, because that growth was modest and concentrated in states that already had spare grid capacity.",
@@ -265,6 +265,15 @@
       "quote": "certainly some shot clocks or timelines would be helpful on the judicial review and other things",
       "concepts": ["Project Certainty", "Interconnection Queue"],
       "confidence": "high"
+    },
+    {
+      "text": "A US permitting bill can get 60 Senate votes only if it helps many types of infrastructure at once, not just electric transmission, gas pipelines or oil and gas, in the view of former FERC general counsel Matt Christiansen.",
+      "kind": "opinion",
+      "speaker": "Matt Christiansen",
+      "at": "00:15:30",
+      "quote": "It's gonna have to have a broad basis in terms of the types of infrastructure that it facilitates",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -276,6 +285,7 @@
     { "metric": "Litigation record for the Plains and Eastern line", "value": "over 100,000", "unit": "pages", "as_of": null, "region": "United States", "speaker": "Daniel Palken", "at": "00:22:03" },
     { "metric": "Transmission lines permitted under the 2005 Energy Policy Act provisions", "value": "0", "unit": "lines", "as_of": "2025-10", "region": "United States", "speaker": "Daniel Palken", "at": "00:27:14" },
     { "metric": "Texas annual load growth over the past decade", "value": "2 to 3", "unit": "percent per year", "as_of": "2025", "region": "Texas", "speaker": "Daniel Palken", "at": "00:32:46" },
+    { "metric": "Annual load growth that roughly 49 states are struggling to handle, in Palken's rough count", "value": "2 to 4", "unit": "percent per year", "as_of": "2025-10", "region": "United States", "speaker": "Daniel Palken", "at": "00:32:46" },
     { "metric": "Texas spending on long-range high-voltage transmission portfolios", "value": "about 8 billion", "unit": "$", "as_of": null, "region": "Texas", "speaker": "Daniel Palken", "at": "00:33:46" }
   ],
   "mental_models": [
@@ -287,7 +297,7 @@
     },
     {
       "name": "The state aperture problem",
-      "explanation": "A reviewer who sees only the local costs and a fraction of the benefits will reject projects that are worth building overall. The decision should sit at the level of government where most benefits are visible.",
+      "explanation": "A reviewer who sees only the local costs and a fraction of the benefits has too narrow a view of projects that are worth building overall. The decision should sit at the level of government where most benefits are visible.",
       "speaker": "Matt Christiansen",
       "at": "00:12:11"
     },
@@ -304,7 +314,7 @@
       "speaker": "Matt Christiansen",
       "at": "00:09:57",
       "quote": "I suspect that will be a through line that runs through a number of the commission's major initiatives over the next few years",
-      "deadline": "2028-12-31"
+      "deadline": null
     },
     {
       "text": "The relationship in which states with faster load growth see lower rates will probably reverse in the coming years.",

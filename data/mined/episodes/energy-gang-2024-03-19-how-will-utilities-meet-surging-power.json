@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2024-03-19-how-will-utilities-meet-surging-power",
   "one_liner": "In March 2024 the panel sees US data center growth being met by cheap gas and cheap solar together, argues flexible demand is untested rather than weak, and defends 1.5 C as a stretch goal.",
-  "summary": "Ed Crooks, Amy Myers Jaffe of New York University and Samantha Gross of Brookings discuss three subjects. The first is demand. US consumption was flat for about 15 years and is rising again with AI data centers now proposed at gigawatt scale, new factories and electrification. Utilities answer with renewables and gas. Jaffe notes that gas had fallen to about $1.50 per MMBtu and that a tariff holiday had pulled 54 GW of solar modules into the country against normal demand of 33 GW, so two cheap options compete. By her account solar beats gas with carbon capture even at $2 gas, though the panel notes this does not hold against gas without capture. Gross adds that cheap gas is an American condition and that electrification always meant a bigger grid. Technology companies are moving from annual certificates to hourly matching, and new SEC disclosure rules may make their claims more accurate, but small reactors and advanced geothermal are not yet ready at scale. When Crooks says utilities think flexible demand is too small to matter, both guests disagree: Jaffe blames the utility earnings model, and Gross says nobody has really tried, and that automation is what would make it work. The second subject is the 1.5 C limit. Gross stresses that warming has no cliff and that the expected path has moved from about 4 C to about 2.5 C. Jaffe fears that dropping the target would release companies from their pledges. The third is Chinese electric vehicles, where falling prices put pressure on US makers while charging, not range, holds back American buyers.",
-  "why_it_matters": "The episode is a useful time marker. It shows how the data center demand story was framed in early 2024, before capacity prices and large load tariffs dominated the debate, when gas under $2 made new gas plants look easy. The argument over demand flexibility is still open. Much of the rest is general climate discussion, and the solar and SEC points reflect policies of that moment.",
+  "summary": "Ed Crooks, Amy Myers Jaffe of New York University and Samantha Gross of Brookings discuss three subjects. The first is demand. US consumption was flat for about 15 years and is rising again with AI data centers now proposed at gigawatt scale, new factories and electrification. Utilities answer with renewables and gas, and Jaffe says every new gas plant is justified as backup for renewables. Jaffe notes that gas had fallen to about $1.50 per MMBtu and that a tariff holiday had pulled 54 GW of solar modules into the country against normal demand of 33 GW, so two cheap options compete. By her account solar beats gas with carbon capture even at $2 gas, though the discussion notes at once that it does not beat gas without capture. Gross adds that cheap gas is mainly an American condition and that electrification always meant a bigger grid. Technology companies are moving from annual certificates to hourly matching, and new SEC disclosure rules may make their claims more accurate, but small reactors and advanced geothermal are not yet ready at scale. When Crooks reports the utility view that flexible demand helps but is too small to solve the problem, both guests disagree: Jaffe blames the utility earnings model, and Gross says nobody has really tried, and that automation is what would make it work. The second subject is the 1.5 C limit. Gross stresses that warming has no cliff and that the expected path has moved from about 4 C to somewhere near 2.5 C, and warns that punitive policy could lose the public. Crooks asks whether it would be more honest to give up a target nobody expects to hit; Jaffe fears that dropping it would release companies from their pledges. The third is Chinese electric vehicles, where falling prices put pressure on US makers while charging, not range, holds back American buyers.",
+  "why_it_matters": "The episode is a useful time marker. It shows how the data center demand story was framed in early 2024, when gas was under $2 and solar modules were in surplus. The argument over demand flexibility, between a view heard from utilities and two academics who say it has not been tried, is the part most worth keeping. Much of the rest is general climate discussion, and the solar and SEC points reflect policies of that moment.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -103,7 +103,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Modeling that Jaffe requested from Robbie Orvis shows solar with Inflation Reduction Act credits still beating gas with carbon capture in 2030 when the gas price falls from $3.50 to $2; the panel notes it does not beat gas without capture.",
+      "text": "Modeling that Jaffe requested from Robbie Orvis shows solar with Inflation Reduction Act credits still beating gas with carbon capture in 2030 when the gas price falls from $3.50 to $2; it does not beat gas without capture, as is pointed out right after.",
       "kind": "number",
       "speaker": "Amy Myers Jaffe",
       "at": "00:06:23",
@@ -112,7 +112,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Getting to zero carbon always required a much larger power system as well as a cleaner one, and planners gave too little thought to the size question.",
+      "text": "Getting to zero carbon always required a much larger power system as well as a cleaner one, and people working on the transition gave too little thought to the size question.",
       "kind": "opinion",
       "speaker": "Samantha Gross",
       "at": "00:08:36",
@@ -121,7 +121,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Direct price competition between solar and gas is mostly a US condition, because gas became a premium fuel in Europe and Asia after Russian supply was lost and Europe bid for LNG.",
+      "text": "Intense price competition between solar and gas is somewhat unique to the US, because gas became a premium fuel in Europe and Asia after Russian supply was lost and Europe bid for LNG.",
       "kind": "mechanism",
       "speaker": "Samantha Gross",
       "at": "00:09:37",
@@ -139,16 +139,16 @@
       "confidence": "high"
     },
     {
-      "text": "Small reactors and advanced geothermal could not meet near-term data center demand in 2024, since no small reactor ran in the US, enriched fuel was short and Fervo still had to repeat its first project.",
+      "text": "Small reactors and advanced geothermal were not ready to scale for data centers in early 2024: no small reactor ran in the US, their enriched fuel was a problem, and Fervo still had to prove its first project and then find further sites.",
       "kind": "opinion",
       "speaker": "Amy Myers Jaffe",
       "at": "00:15:02",
       "quote": "it's not a technology that's off the shelf",
       "concepts": ["Small Modular Reactor", "High-Assay Low-Enriched Uranium", "Enhanced Geothermal System"],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Biofuels are a poor choice for data center backup because waste oils are limited and should go to uses that have no other low-carbon option.",
+      "text": "Biofuels are a poor choice for data center backup because of land use, competition with other uses and the limited supply of waste oils, which should go where they are needed most.",
       "kind": "opinion",
       "speaker": "Samantha Gross",
       "at": "00:13:53",
@@ -157,7 +157,7 @@
       "confidence": "medium"
     },
     {
-      "text": "US utilities undervalue flexible demand because executives earn more by raising electricity use, which makes it a pricing reform problem rather than a technical limit.",
+      "text": "US utilities undervalue flexible demand because the job of their executives has been to raise electricity use so that the utility earns more, which Jaffe calls a pricing reform problem.",
       "kind": "opinion",
       "speaker": "Amy Myers Jaffe",
       "at": "00:23:34",
@@ -166,7 +166,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The potential of US demand management is unknown because it has barely been tried, and households will take part only if it is automated, simple and cheaper.",
+      "text": "The potential of US demand management is unknown because it has barely been tried, and Gross thinks households would take part if it were automated, simple and cheaper.",
       "kind": "opinion",
       "speaker": "Samantha Gross",
       "at": "00:24:55",
@@ -184,7 +184,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Expected global warming has fallen from a path of about 4 C or more a decade ago to about 2.5 C, which Gross uses to argue that climate policy has worked even if 1.5 C is missed.",
+      "text": "Expected global warming has fallen from a path of about 4 C or more a decade ago to about 2.5 C, which Gross uses to argue that progress is real even if 1.5 C is very hard to reach.",
       "kind": "fact",
       "speaker": "Samantha Gross",
       "at": "00:30:29",
@@ -202,12 +202,39 @@
       "confidence": "medium"
     },
     {
-      "text": "Charger availability has replaced driving range as the main worry for US electric vehicle buyers, and private chargers do not pay until more vehicles are sold.",
+      "text": "Charger availability has replaced driving range as the main worry for US electric vehicle buyers, and chargers are less economic than one would like until more vehicles are on the road, a chicken and egg problem where she sees a role for government.",
       "kind": "mechanism",
       "speaker": "Samantha Gross",
       "at": "00:51:08",
       "quote": "we're not even talking about range anxiety anymore. We're talking about charger anxiety.",
       "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utilities announced many new gas plants by early 2024, and the case made for each of them was backup for renewable power, according to Jaffe.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:11:42",
+      "quote": "the theory behind every single one of them has to do with uh backup of renewables",
+      "concepts": ["Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers underuse time-of-day demand management: companies are only tinkering with shifting their heaviest processing, although Jaffe sees a lot of potential.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:15:02",
+      "quote": "I personally think that we're underutilizing sort of time of day demand management",
+      "concepts": ["Demand Response", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price competition in China's electric vehicle market is so fierce that makers may be exporting to find profit; if they sell abroad at a loss to win share, as Gross says happened with solar panels and critical minerals, US and European makers will struggle.",
+      "kind": "opinion",
+      "speaker": "Samantha Gross",
+      "at": "00:48:49",
+      "quote": "they are selling at a loss to try to gain market share and to push out competitors",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -215,37 +242,38 @@
     { "metric": "Low point of US natural gas price in early 2024", "value": "1.50", "unit": "$/MMBtu", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:04:17" },
     { "metric": "Gas production cut by Chesapeake and EQT", "value": "about 1", "unit": "Bcf/d", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:04:17" },
     { "metric": "Solar module imports during the tariff holiday", "value": "about 54", "unit": "GW", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
-    { "metric": "Normal annual demand for solar modules", "value": "33", "unit": "GW", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
+    { "metric": "Normal US demand for solar modules, as cited", "value": "33", "unit": "GW", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
     { "metric": "New gas plant proposed by Georgia Power", "value": "1,400", "unit": "MW", "as_of": "2024-03", "region": "Georgia", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
-    { "metric": "Global energy-related CO2 emissions, IEA; the speaker says added, but the figure is the annual total", "value": "37 billion", "unit": "tonnes", "as_of": "2023", "region": "World", "speaker": "Amy Myers Jaffe", "at": "00:31:30" },
+    { "metric": "Global energy-related CO2 emissions added in 2023, IEA figure as cited", "value": "37 billion", "unit": "tonnes", "as_of": "2023", "region": "World", "speaker": "Amy Myers Jaffe", "at": "00:31:30" },
     { "metric": "Yearly emissions cut needed to 2030 on a 1.5 C path", "value": "8", "unit": "percent per year", "as_of": "2030", "region": "World", "speaker": "Amy Myers Jaffe", "at": "00:32:32" },
     { "metric": "Growth in China's new energy vehicle sales, January and February 2024", "value": "37.5", "unit": "percent", "as_of": "2024-02", "region": "China", "speaker": "Ed Crooks", "at": "00:44:30" },
+    { "metric": "Price of a BYD Yuan Plus in China, as cited", "value": "less than 17,000", "unit": "$", "as_of": "2024-03", "region": "China", "speaker": "Ed Crooks", "at": "00:45:40" },
     { "metric": "Average BYD price cut, Reuters estimate", "value": "17", "unit": "percent", "as_of": "2024-03", "region": "China", "speaker": "Ed Crooks", "at": "00:44:30" }
   ],
   "mental_models": [
     {
       "name": "Untested is not the same as small",
-      "explanation": "When an industry says a resource plays only a minor role, ask whether it was measured under a serious program or simply never offered. A low observed share may describe effort and incentives, not potential.",
+      "explanation": "When an industry says a resource plays only a minor role, ask whether anyone has made a serious effort to use it. A small role so far may describe lack of effort, not lack of potential.",
       "speaker": "Samantha Gross",
       "at": "00:24:55"
     },
     {
       "name": "Plan for uses not yet invented",
-      "explanation": "Demand forecasts built only from known uses will be low over long periods, because cheap new capability creates new consumption. A credible decarbonization plan has to work with rising and unknown demand.",
+      "explanation": "Technology keeps producing uses of energy that nobody foresaw, as the internet did. A path to net zero therefore has to work with new and unknown demand turning up all the time.",
       "speaker": "Ed Crooks",
       "at": "00:19:16"
     }
   ],
   "predictions": [
     {
-      "text": "A second Trump administration would oppose electric vehicles and try to slow their adoption.",
+      "text": "If Trump returned to the White House, his administration would oppose electric vehicles and try to slow their adoption.",
       "speaker": "Ed Crooks",
       "at": "00:52:12",
       "quote": "we would see an administration that is very much set against EVs and is trying to slow adoption",
-      "deadline": "2029-01-20"
+      "deadline": null
     },
     {
-      "text": "Large data center operators will use more dedicated low-carbon supply deals and fewer purchased certificates.",
+      "text": "Large data center operators may use more dedicated low-carbon supply deals and buy fewer certificates.",
       "speaker": "Samantha Gross",
       "at": "00:13:53",
       "quote": "I think you may see more of these bespoke solutions than going out and buying wrecks like you see today",
@@ -321,6 +349,7 @@
     }
   ],
   "open_questions": [
+    "The show notes say US gas-fired capacity is on course to rise 25% over 15 years, but nobody gives that figure on air. What is its basis?",
     "How much electricity does AI-based demand management use compared with the demand it shifts?",
     "What share of peak would US households shift if the program were automatic and paid?",
     "How far did gas prices under $2 in early 2024 shape the utility gas plans announced that year?"

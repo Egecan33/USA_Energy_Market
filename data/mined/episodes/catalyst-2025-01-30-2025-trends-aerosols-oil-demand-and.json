@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2025-01-30-2025-trends-aerosols-oil-demand-and",
-  "one_liner": "Nat Bullard's 2025 data deck shows trends that contradict their headlines: cleaner air added warming, the US was already energy dominant, China imports more oil while its demand peaks, and carbon removal has too many startups.",
-  "summary": "Shayle Kann picks slides from Nat Bullard's annual 200-slide deck and asks him to explain them. This is the first of two parts. They begin with aerosols. Sulfur dioxide from coal plants and ship fuel has been hiding about 0.57 degrees C of warming out of nearly 1.9, and that cover is being removed. The shipping rule gets the attention, but China's scrubbers cut far more, from about 35 to 40 million tons a year to about 10 in a decade. Both men think the climate effect was predictable and simply outside the regulators' frame. On energy flows, Bullard says the United States now exports, net, about as much energy as it imported in the early 1980s, which makes \"energy dominance\" an odd goal, and notes that the state has little direct control over output compared with a Saudi Aramco. China has become the largest oil importer, at more than 13 million barrels a day in 2023, while its apparent demand seems to have peaked that same year, so future growth would have to come from petrochemicals and jet fuel. On ESG, talk and money have separated: Larry Fink's letter went from about 45 mentions of climate and sustainability in 2020 to about five in 2024, while ESG funds still hold close to 5% of global fund assets. Bullard calls ESG a set of issues to screen for and not a reason to invest. Last, they turn to carbon removal, where about 500 startups exist and nearly 80 were founded in 2021, while voluntary credit issuance halved from more than 300 million. Kann expects a shakeout, with technology companies' rising emissions as the one possible source of new demand.",
+  "one_liner": "Nat Bullard's 2025 data deck shows trends behind the headlines: cleaner air has uncovered warming, the US is already a very large net energy exporter, and China is the top oil importer although its demand may have peaked in 2023.",
+  "summary": "Shayle Kann picks slides from Nat Bullard's annual 200-slide deck and asks him to explain them. This is the first of two parts. They begin with aerosols. Sulfur dioxide from coal plants and ship fuel has been hiding about 0.57 degrees C of warming out of nearly 1.9, and that cover is being removed. The shipping rule gets the attention, but China's scrubbers cut far more, from about 35 to 40 million tons a year to about 10 in a decade. Bullard thinks the climate effect was predictable and simply outside the regulators' frame. On energy flows, Bullard says the United States now exports, net, about as much energy as it imported in the early 1980s, which makes \"energy dominance\" an odd goal, and notes that the state has little direct control over output compared with a Saudi Aramco. China has become the largest oil importer, at more than 13 million barrels a day in 2023, while its apparent demand seems to have peaked that same year, so future growth would have to come from petrochemicals and jet fuel. On ESG, talk and money have separated: Larry Fink's letter went from about 45 mentions of climate and sustainability in 2020 to about five in 2024, while ESG funds still hold close to 5% of global fund assets. Bullard calls ESG a set of issues to screen for and not a reason to invest. Last, they turn to carbon removal, where about 500 startups exist and nearly 80 were founded in 2021, while voluntary credit issuance halved from more than 300 million. Kann expects a shakeout, with technology companies' rising emissions as a possible source of new demand.",
   "why_it_matters": "The method is worth keeping: put two related series next to each other, such as imports and demand, or rhetoric and assets, and see where they part. The carbon removal section is the most direct for energy markets, because it ties demand for removal credits to how much gas-fired power data centers buy. The figures are read from slides in conversation, often by eye, so take exact values from the deck.",
   "signal": 3,
   "pillars": [
@@ -116,6 +116,17 @@
       "confidence": "medium"
     },
     {
+      "text": "The United States still imports millions of barrels of oil a day because of how its refineries and oil market are structured, so its export position is a net figure.",
+      "kind": "mechanism",
+      "speaker": "Nat Bullard",
+      "at": "00:15:49",
+      "quote": "We still import millions of barrels of oil a day for structural oil market and refining capability reasons",
+      "concepts": [
+        "Crude Slate"
+      ],
+      "confidence": "high"
+    },
+    {
       "text": "By January 2025 US net energy exports over twelve months were about equal to US net imports in the early 1980s, driven in particular by LNG.",
       "kind": "number",
       "speaker": "Nat Bullard",
@@ -123,17 +134,6 @@
       "quote": "we now export about as much energy on a trailing 12-month basis as we imported in the early 1980s",
       "concepts": [
         "Liquefied Natural Gas"
-      ],
-      "confidence": "high"
-    },
-    {
-      "text": "The United States still imports millions of barrels of crude a day because of how its refineries and oil market are structured, so its export position is a net figure and not independence from imports.",
-      "kind": "mechanism",
-      "speaker": "Nat Bullard",
-      "at": "00:15:49",
-      "quote": "We still import millions of barrels of oil a day for structural oil market and refining capability reasons",
-      "concepts": [
-        "Crude Slate"
       ],
       "confidence": "high"
     },
@@ -170,7 +170,7 @@
       "confidence": "medium"
     },
     {
-      "text": "China's oil demand is flattening mostly because of transport, including heavy-duty vehicles as well as cars. Its oil industry expects petrochemicals and aviation fuel to be the remaining growth areas.",
+      "text": "If China's oil demand has peaked, a lot of the reason is transport, including heavy-duty vehicles as well as cars, and some is industrial. Its oil industry expects petrochemicals and aviation fuel to be the remaining growth areas.",
       "kind": "mechanism",
       "speaker": "Nat Bullard",
       "at": "00:20:15",
@@ -246,6 +246,17 @@
       "confidence": "high"
     },
     {
+      "text": "The fall in voluntary carbon credit issuance and in new carbon removal startups since 2021 is probably healthy to some extent, Bullard says, because the earlier rise lacked fundamentals.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:31:00",
+      "quote": "You need to settle me in towards a healthier, a healthier state of market",
+      "concepts": [
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Technology companies are the largest buyers of carbon removal, so the gas-fired power they use for AI should raise their purchases if they mean to keep their climate targets. Kann sees no strong evidence of that yet.",
       "kind": "opinion",
       "speaker": "Shayle Kann",
@@ -253,6 +264,17 @@
       "quote": "to the extent that they're serious about this, you you'd imagine it actually amps up their CDR procurement",
       "concepts": [
         "Carbon Removal",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Companies with net zero targets had already seen their emissions rise for a couple of years by January 2025, before the full surge in their electricity demand, Bullard says.",
+      "kind": "fact",
+      "speaker": "Nat Bullard",
+      "at": "00:33:15",
+      "quote": "the companies that have had a net zero target for their emissions have seen their emissions trend reversing and going up for the last couple of years",
+      "concepts": [
         "Data Center"
       ],
       "confidence": "medium"
@@ -290,7 +312,7 @@
       "metric": "Marine sulfur dioxide emissions, peak and recent, read by eye",
       "value": "13 to 3 or 4",
       "unit": "million tons a year",
-      "as_of": "2024",
+      "as_of": null,
       "region": "Global",
       "speaker": "Shayle Kann",
       "at": "00:10:43"
@@ -361,45 +383,45 @@
   ],
   "mental_models": [
     {
+      "name": "Rules made in separate rooms",
+      "explanation": "The marine sulfur rule was argued as an air quality matter while its climate side effect was already known to atmospheric scientists, because the two groups do not talk to each other. The general lesson, to ask which other field has studied a rule's side effects, is an inference.",
+      "speaker": "Nat Bullard",
+      "at": "00:13:47"
+    },
+    {
       "name": "Imports are not demand",
-      "explanation": "A country can import more of a fuel while using less, because refining and re-export sit between the two. Track refinery runs and product exports before reading import growth as consumption growth.",
+      "explanation": "Oil imports and oil demand are correlated but not the same thing: China can be the largest importer while its apparent demand, measured by refinery runs, has peaked, because part of the output may be exported as fuel or go into petrochemicals.",
       "speaker": "Nat Bullard",
       "at": "00:19:10"
     },
     {
       "name": "Issues are not drivers",
-      "explanation": "A screen tells an investor what to avoid. A driver explains why a product wins on cost or availability. Mixing the two leads to labels that move with politics and say little about returns.",
+      "explanation": "A screen tells an investor what to avoid. A driver explains why a product wins on cost or availability. Bullard says pairing them makes rhetorical sense but not necessarily strategic or practical sense.",
       "speaker": "Nat Bullard",
       "at": "00:25:26"
-    },
-    {
-      "name": "Rules made in separate rooms",
-      "explanation": "A regulator solving one problem can worsen another that experts elsewhere understand well. Ask which other field has already studied the side effect before the rule is final.",
-      "speaker": "Nat Bullard",
-      "at": "00:13:47"
     }
   ],
   "predictions": [
     {
-      "text": "The voluntary carbon market, and carbon removal in particular, faces a reckoning in which some of the roughly 500 startups fail.",
+      "text": "The ESG share of global fund assets is unlikely to keep rising over the next few years, though Kann adds that this may be a US-centric view.",
+      "speaker": "Shayle Kann",
+      "at": "00:24:24",
+      "quote": "It's hard for me to imagine it continues to go up over the next few years",
+      "deadline": null
+    },
+    {
+      "text": "The voluntary carbon market, and carbon removal in particular, very likely faces a reckoning, because there are too many startups for the number of buyers.",
       "speaker": "Shayle Kann",
       "at": "00:32:14",
       "quote": "the overwhelming likelihood is that we are in for a bit of a reckoning in that market",
       "deadline": null
     },
     {
-      "text": "The ESG share of global fund assets will not keep rising over the next few years.",
-      "speaker": "Shayle Kann",
-      "at": "00:24:24",
-      "quote": "It's hard for me to imagine it continues to go up over the next few years",
-      "deadline": "2028-12-31"
-    },
-    {
-      "text": "Technology companies will build or buy a lot more natural gas power in the next few years because of AI.",
+      "text": "Technology companies will probably build or buy a lot more natural gas power in the next few years because of AI.",
       "speaker": "Shayle Kann",
       "at": "00:32:14",
       "quote": "build a lot more natural gas, probably, or buy a lot more power from natural gas in the next few years because of AI",
-      "deadline": "2028-12-31"
+      "deadline": null
     }
   ],
   "disagreements": [

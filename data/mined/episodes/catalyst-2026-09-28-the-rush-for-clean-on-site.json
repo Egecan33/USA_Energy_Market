@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2026-09-28-the-rush-for-clean-on-site",
-  "one_liner": "In a sponsored talk, Bloom Energy's Aman Joshi argues that large loads now buy on-site fuel cells as permanent power, judged on delivered cost, air permits and community acceptance rather than LCOE.",
-  "summary": "This is partner content paid for by Bloom Energy, recorded as a Latitude Media Frontier Forum with Stephen Lacey, so it is best read as the fuel cell seller's case. Aman Joshi, Bloom's chief commercial officer and a former GE turbine executive, says turbine and engine makers all depend on the same lower-tier suppliers, so their output cannot grow as fast as demand. Bloom's own customer surveys show the share expecting to need on-site power by 2030 rising from about 13% in 2024 to about 35% in April 2026. Joshi says most customers now treat that power as permanent, not as a bridge to a later grid connection. His cost argument is that six or eight cent power is a price at the generator: step-up transformers, high voltage lines, substations and distribution all sit on top, and new grid buildout will raise them. He then turns to local opposition. A 1 GW combined-cycle plant, by his arithmetic, emits about 720 pounds of NOx and uses about 4.5 million gallons of water a day, while fuel cells do not burn fuel. He cites Oracle's New Mexico project, about 2.5 GW, which dropped turbines for Bloom after community feedback. LCOE, he argues, is the wrong measure on site, because it leaves out the overbuild needed for three or four nines, the batteries or dummy workloads needed to follow AI load, and water and emissions. He extends the case to factories, hospitals and food plants, and ends by comparing central power to the landline phone. Methane leakage, carbon emissions, stack replacement and gas supply risk are not discussed.",
+  "one_liner": "In a sponsored talk, Bloom Energy's Aman Joshi argues that most of its customers now buy on-site fuel cells as permanent power, and that such power should be judged on delivered cost, reliability and community acceptance, not LCOE.",
+  "summary": "This is partner content paid for by Bloom Energy, recorded as a Latitude Media Frontier Forum with Stephen Lacey, so it is best read as the fuel cell seller's case. Aman Joshi, Bloom's chief commercial officer and a former GE turbine executive, says turbine and engine makers all depend on the same lower-tier suppliers, so their output cannot grow as fast as demand. Bloom's own customer surveys show the share expecting to need on-site power by 2030 rising from about 13% in 2024 to about 35% in April 2026; a second question, on planning their own energy needs around it, drew 50%. Joshi says most customers now treat that power as permanent, not as a bridge to a later grid connection. His cost argument is that six or eight cent power is a price at the generator: step-up transformers, high voltage lines, substations and distribution all sit on top, and new grid buildout will raise them. Lacey puts the skeptics' view to him, that going fully off-grid is far costlier and more complicated and many will not do it; Joshi answers that only combustion equipment makes it complicated. He then turns to local opposition. A 1 GW combined-cycle plant, by his arithmetic, emits about 720 pounds of NOx and uses about 4.5 million gallons of water a day, while fuel cells do not burn fuel. He cites Oracle's New Mexico project, about 2.5 GW, which dropped turbines for Bloom after community feedback. LCOE, he argues, is the wrong measure on site, because it leaves out the overbuild needed for three or four nines, the batteries or dummy workloads needed to follow AI load, and water and emissions. He extends the case to factories, hospitals and food plants, and ends by comparing central power to the landline phone. Methane leakage, carbon emissions, stack replacement and gas supply risk are not discussed.",
   "why_it_matters": "It shows how on-site power is being sold to data centers and factories in 2026: as permanent supply, compared on delivered dollars and permit risk instead of LCOE. The Oracle switch and the survey trend are useful market signals, but every cost comparison comes from the vendor, without a fuel cell price, efficiency or carbon figure to check it against.",
   "signal": 2,
   "pillars": [
@@ -103,8 +103,8 @@
       "confidence": "medium"
     },
     {
-      "text": "Early in 2025 data center customers still chose combustion generators because they expected to run them only until the grid arrived; once they saw the plants as permanent, they began to weigh emissions, water and noise very differently.",
-      "kind": "mechanism",
+      "text": "In Joshi's impression, data center customers early in 2025 still chose combustion generators because they saw them as a bridge until the grid arrived; now that they see on-site plants as permanent, they evaluate the technologies very differently.",
+      "kind": "opinion",
       "speaker": "Aman Joshi",
       "at": "00:16:51",
       "quote": "in early 2025, data center customers were still going with combustion technologies, thinking that it's just a bridge to the grid becoming available",
@@ -138,7 +138,7 @@
       "confidence": "low"
     },
     {
-      "text": "A 1 GW combined-cycle plant running all day at 0.03 pounds of NOx per MWh emits about 720 pounds of NOx a day (1,000 MW times 24 hours times 0.03).",
+      "text": "By Bloom Energy's arithmetic, a 1 GW combined-cycle plant running all day at 0.03 pounds of NOx per MWh emits about 720 pounds of NOx a day (1,000 MW times 24 hours times 0.03).",
       "kind": "number",
       "speaker": "Aman Joshi",
       "at": "00:12:39",
@@ -149,18 +149,18 @@
       "confidence": "medium"
     },
     {
-      "text": "A 1 GW combined-cycle plant using about 190 gallons of water per MWh consumes about 4.5 million gallons a day, which helps explain community opposition to large on-site gas plants.",
+      "text": "By Bloom Energy's arithmetic, a 1 GW combined-cycle plant using about 190 gallons of water per MWh consumes about 4.5 million gallons a day, which helps explain community opposition to large on-site gas plants.",
       "kind": "number",
       "speaker": "Aman Joshi",
       "at": "00:13:41",
-      "quote": "a combined cycle turbine would use more or less about 190 gallons per megawatt-hour",
+      "quote": "about 190 gallons per megawatt-hour, give or take for a gigawatt of project. You do the same math, that's about 4.5-ish million gallons per day",
       "concepts": [
         "Combined-Cycle Gas Turbine"
       ],
       "confidence": "medium"
     },
     {
-      "text": "Oracle switched its New Mexico data center project, about 2.5 GW at a single site, from combined and open cycle turbines to Bloom fuel cells in 2026, partly in response to community feedback.",
+      "text": "Oracle switched its New Mexico data center project, about 2.5 GW at a single site, from combined and open cycle turbines to Bloom fuel cells in 2026, partly in response to community feedback; the fuel cell plant was still to be built.",
       "kind": "fact",
       "speaker": "Aman Joshi",
       "at": "00:15:45",
@@ -172,7 +172,7 @@
       "confidence": "high"
     },
     {
-      "text": "LCOE was built for grid-connected power. For on-site supply it has to be adjusted for the overbuild needed to reach three or four nines of reliability, for emissions and water, and for the ability to follow AI load.",
+      "text": "Bloom Energy argues that LCOE is a concept for grid-connected power and misleads for on-site supply unless it is adjusted for the overbuild needed to reach three or four nines of reliability, for emissions and water, and for the ability to follow AI load.",
       "kind": "mechanism",
       "speaker": "Aman Joshi",
       "at": "00:23:55",
@@ -180,7 +180,7 @@
       "concepts": [
         "Levelized Cost of Energy"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "On-site plants that cannot follow AI load need batteries or dummy workloads run in the racks to smooth demand, and Joshi says the dummy workloads waste 15% to 20% of the energy.",
@@ -229,6 +229,18 @@
         "Large Load"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "On-site plants for data centers will become more efficient in design, with 800 volt DC distribution, already announced by Nvidia and many hyperscalers, and absorption chillers that use the plant's heat for cooling.",
+      "kind": "forecast",
+      "speaker": "Aman Joshi",
+      "at": "00:17:53",
+      "quote": "already been announced by Nvidia and a lot of hyperscalers, 800 volt DC architecture is coming",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -237,7 +249,7 @@
       "value": "13-ish",
       "unit": "percent",
       "as_of": "2024",
-      "region": "United States",
+      "region": null,
       "speaker": "Aman Joshi",
       "at": "00:01:07"
     },
@@ -246,7 +258,16 @@
       "value": "more like 35",
       "unit": "percent",
       "as_of": "2026-04",
-      "region": "United States",
+      "region": null,
+      "speaker": "Aman Joshi",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Bloom survey respondents who said they plan their own energy needs on on-site power by 2030",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": null,
       "speaker": "Aman Joshi",
       "at": "00:01:07"
     },
@@ -341,7 +362,7 @@
     },
     {
       "name": "A bridge that becomes permanent gets judged differently",
-      "explanation": "Equipment bought for two or three years is chosen on speed alone. Once the buyer expects to keep it for decades, air permits, water, noise and maintenance decide the choice, so the assumed length of use drives the technology.",
+      "explanation": "A buyer who expects on-site generators to run only two to five years, until the grid shows up, accepts technology that the same buyer evaluates very differently once the plant is seen as permanent. Ask how long the owner expects to run it.",
       "speaker": "Aman Joshi",
       "at": "00:17:53"
     }
@@ -372,7 +393,7 @@
   "disagreements": [
     {
       "topic": "How many customers will go fully off-grid",
-      "position": "On-site power is complicated only with combustion equipment; solid state fuel cells are simpler than grid power, so the market will not be severely limited.",
+      "position": "On-site power is complicated only with combustion equipment; solid state fuel cells are simpler than grid power, and decentralizing will improve reliability as it did for telephones.",
       "against": "Skeptics, as put by Stephen Lacey, who expect off-grid power to be costlier and more complicated and most customers to avoid it",
       "speaker": "Aman Joshi",
       "at": "00:10:30"
@@ -412,11 +433,11 @@
       ]
     },
     {
-      "name": "Solid Oxide Fuel Cell",
-      "definition": "A high temperature solid state device that turns natural gas or hydrogen into electricity by an electrochemical reaction instead of combustion, which avoids most NOx, water use and noise.",
+      "name": "On-Site Fuel Cell",
+      "definition": "A solid state device without rotating equipment that turns natural gas into electricity at the customer's site without combustion, which its makers say means almost no NOx, no water use in operation and little noise.",
       "aliases": [
-        "SOFC",
-        "gas fuel cell"
+        "gas fuel cell",
+        "fuel cell power"
       ]
     }
   ],

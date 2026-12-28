@@ -1,7 +1,7 @@
 {
   "episode_id": "open-circuit-2025-10-03-is-this-moment-for-distributed-energy",
-  "one_liner": "Distributed energy is now cheap and reliable enough to count as capacity, so the open question is whether utilities plan it into the grid or customers install it around them; the panel says state law will decide.",
-  "summary": "Stephen Lacey sets two pictures side by side. Andy Lubershane of Energy Impact Partners argues that distributed resources have become dispatchable capacity, while the Edison Electric Institute's report on over $1 trillion of utility spending barely mentions them. Katherine Hamilton recalls that her utility used storage rates and demand response in the 1980s and 1990s because it needed them, so the deciding factor is what the utility wants and can earn on. Jigar Shah frames the cost problem as utilization: utility assets run at about 40%, down from about 60%, so each kilowatt-hour carries more fixed cost. Load growth could reverse that, but only if about half of planned spending is replaced by cheaper local options. Tim Hade says distributed resources are inevitable, either to prevent grid failure or after it. The group criticizes governors who threaten to leave PJM without technical demands, such as Order 2222 or connect and manage, and says utility executives privately want laws that force cheaper options, which they cannot offer Wall Street on their own. Weak utility software is another brake, and Hade expects technology companies that need capacity to help fix it. California is the warning case. Its battery program, DSGS, brought almost 550 MW and may lose funding, while Shah calls it a patch over state rules that undercount batteries, and Hade says nobody can forecast resource adequacy revenue. The industry's own fault is soft cost, about half of project cost, which Hade thinks AI tools can cut by 30% to 50%. Shah expects more states to pass laws like California's in 2026.",
+  "one_liner": "Andy Lubershane argues distributed energy now counts as real capacity; the panel debates whether utilities will plan it into the grid or customers will install it around them, and Jigar Shah sees state law as the way through.",
+  "summary": "Stephen Lacey sets two pictures side by side. Andy Lubershane of Energy Impact Partners argues that distributed resources have become dispatchable capacity, while the Edison Electric Institute's report on over $1 trillion of utility spending barely mentions them. Katherine Hamilton recalls that her utility used thermal storage rates and demand response around 1990 because it needed them, so the deciding factor is what the utility wants and can earn on. Jigar Shah frames the cost problem as utilization: utility assets run at about 40%, down from about 60%, so each kilowatt-hour carries more fixed cost. Load growth could reverse that, but only if about half of planned spending is replaced by cheaper local options. Tim Hade says distributed resources are inevitable, either to prevent grid failure or after it. Shah criticizes governors who threaten to leave PJM without technical demands, such as Order 2222 or connect and manage, while Hamilton faults a PJM structure in which supply companies hold the vote. Shah adds that utility executives privately want laws that force cheaper options, which they cannot offer Wall Street on their own. Weak utility software is another brake, and Hade expects technology companies that need capacity to help fix it. California is the warning case. Its virtual power plant program, DSGS, brought almost 550 MW and may lose funding, while Shah calls it a patch over state rules that undercount batteries, and Hade says nobody can forecast resource adequacy revenue. The industry's own fault is soft cost, about half of project cost, which Hade thinks AI tools can cut by 30% to 50%. Shah expects more states to pass laws like California's in 2026.",
   "why_it_matters": "The episode names the levers that decide whether distributed capacity scales: utilization of existing wires, state statute, market access under Order 2222, utility software and soft costs. Three of the four speakers build, finance or advise distributed energy companies, and several figures are given from memory, so use it for the argument and check the numbers elsewhere.",
   "signal": 3,
   "pillars": [
@@ -13,7 +13,7 @@
   "guests": [
     {
       "name": "Tim Hade",
-      "role": "Co-founder",
+      "role": "Co-founder; former co-founder and COO of Scale Microgrids; senior adviser at 38 North Solutions",
       "org": "Brightfield Infrastructure"
     }
   ],
@@ -26,7 +26,7 @@
     {
       "at": "00:09:36",
       "title": "Utilities decide, and customers can leave",
-      "summary": "Hamilton says utilities used these tools when they wanted them, and Shah says the death spiral risk is real."
+      "summary": "Hamilton says her utility used these tools when it wanted them, and Shah says the death spiral risk is real."
     },
     {
       "at": "00:14:03",
@@ -66,7 +66,7 @@
     {
       "at": "01:05:06",
       "title": "The next ten years",
-      "summary": "The speakers expect state laws, a more local grid and customers who act with or without permission."
+      "summary": "Hade bets on a more distributed and better ranked US system, Hamilton hopes it can heal political divisions, and Shah expects consumer bills of rights to spread by state law."
     }
   ],
   "claims": [
@@ -84,7 +84,7 @@
       "confidence": "high"
     },
     {
-      "text": "Whether distributed resources get used depends mostly on whether the utility wants them and will pay for them: in the late 1980s and early 1990s utilities ran storage rates and demand response to gain time to build substations.",
+      "text": "Whether distributed resources get used depends mostly on whether the utility wants them and will pay for them: in the late 1980s and early 1990s Hamilton's own utility ran thermal storage rates and demand response to gain time to build substations.",
       "kind": "opinion",
       "speaker": "Katherine Hamilton",
       "at": "00:09:36",
@@ -133,7 +133,7 @@
       "confidence": "low"
     },
     {
-      "text": "Shah says utilization of US utility assets has fallen from roughly 60% to about 40% in 2025, so each kilowatt-hour has to pay for more fixed plant, which pushes rates up.",
+      "text": "Shah says utilization of US utility assets has fallen from roughly 60% to about 40% in 2025, so each kilowatt-hour has to pay for more fixed plant; he thinks load growth could bring it back to 60% by 2030 if optional spending is replaced.",
       "kind": "mechanism",
       "speaker": "Jigar Shah",
       "at": "00:17:43",
@@ -143,7 +143,7 @@
         "Energy Affordability",
         "Load Growth"
       ],
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "text": "Shah claims about half of planned utility spending is optional and could be replaced by distributed resources at a 90% discount.",
@@ -179,6 +179,18 @@
         "Connect and Manage",
         "Grid-Enhancing Technology",
         "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's rules favor existing suppliers, Hamilton argues, because the companies that own supply are its members and hold the say, while homes and small businesses that want to join a virtual power plant have no power; Pennsylvania's governor and others asked for more say over the board.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:24:19",
+      "quote": "they're the ones that have the say, not the homeowners and small businesses",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Virtual Power Plant"
       ],
       "confidence": "medium"
     },
@@ -246,6 +258,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Hade expects utility software for managing distributed resources to get much better by about 2028, because technology companies that need capacity now have a reason to help fix it.",
+      "kind": "forecast",
+      "speaker": "Tim Hade",
+      "at": "00:40:29",
+      "quote": "software platforms are going to get a lot better over the next uh you know 2 three years",
+      "concepts": [
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "FERC Order 2222 is slow to take effect because grid operators must change bidding parameters, locational rules, metering and telemetry, and then coordinate all of it with each utility.",
       "kind": "mechanism",
       "speaker": "Katherine Hamilton",
@@ -258,7 +282,7 @@
       "confidence": "high"
     },
     {
-      "text": "California's Demand Side Grid Support program brought almost 550 MW from existing home and business batteries, but had about $15 million left in fall 2025 against a need of about $75 million.",
+      "text": "California's Demand Side Grid Support program brought almost 550 MW from existing customer-owned assets, but had about $15 million left in fall 2025 against a need of about $75 million; backers hoped to compete for up to $1 billion from cap-and-trade reserves.",
       "kind": "number",
       "speaker": "Katherine Hamilton",
       "at": "00:41:56",
@@ -283,7 +307,7 @@
       "confidence": "medium"
     },
     {
-      "text": "California's resource adequacy market is so complex that a battery developer cannot forecast ten years of revenue; Hade spent about $150,000 on consultants and still found the answer turned on assumptions such as Diablo Canyon's relicensing.",
+      "text": "Hade, a developer, says California's resource adequacy market is too complex to forecast ten years of battery revenue: he spent something like $150,000 on consultants and still found the answer turned on assumptions such as Diablo Canyon's relicensing.",
       "kind": "fact",
       "speaker": "Tim Hade",
       "at": "00:54:20",
@@ -292,7 +316,7 @@
         "Resource Adequacy",
         "Merchant Storage"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Unsubsidized residential solar costs about $1.90 per watt in Texas and about $4 in New York, a gap Shah blames on permitting and other business costs that New York has not reformed.",
@@ -315,6 +339,30 @@
       "concepts": [
         "Soft Costs",
         "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade puts a reasonable cut in soft costs from AI tools at 30% to 50%, below the 80% some companies claim, through faster contracts, modeling, engineering drawings and permits.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:59:03",
+      "quote": "in the work I'm doing like 30 to 50% is probably reasonable",
+      "concepts": [
+        "Soft Costs",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 budget law ended the solar tax credit that home and business projects used but kept the battery credit, which Hade calls a pleasant surprise for a business now centered on batteries.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:59:03",
+      "quote": "You lost the solar tax credit, but you didn't lose the battery tax credit",
+      "concepts": [
+        "Investment Tax Credit",
+        "Behind-the-Meter Storage"
       ],
       "confidence": "medium"
     },
@@ -467,18 +515,27 @@
       "region": "United States",
       "speaker": "Jigar Shah",
       "at": "01:03:04"
+    },
+    {
+      "metric": "US electricity system rank, World Economic Forum, as recalled",
+      "value": "19th",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:14:03"
     }
   ],
   "mental_models": [
     {
       "name": "Rates are a utilization problem",
-      "explanation": "A grid is mostly fixed cost, so the rate depends on how many kilowatt-hours pass through it. Before approving new plant, ask what would raise the use of what exists, because load that fits in spare hours lowers rates and load that needs new plant raises them.",
+      "explanation": "Utilities recover plant cost over the kilowatt-hours that pass through it, so falling use of existing assets raises the price of each one. Before approving new plant, split the plan into necessary replacement and optional growth, and ask what would raise the use of what exists.",
       "speaker": "Jigar Shah",
       "at": "00:18:30"
     },
     {
       "name": "A law as cover",
-      "explanation": "When an executive cannot tell investors that a cheaper option is better, a mandate lets the company act without taking the blame. The reform to look for is the one that insiders privately ask to be forced on them.",
+      "explanation": "When executives cannot tell investors that a cheaper option is better, a mandate lets the company act without taking the blame. Shah says utility chiefs ask for such laws in private, and that regulators say they can act once a law exists.",
       "speaker": "Jigar Shah",
       "at": "00:28:01"
     },
@@ -502,14 +559,7 @@
       "speaker": "Tim Hade",
       "at": "00:47:15",
       "quote": "this is going to be a massive issue in the 2026 gubernatorial election",
-      "deadline": "2026-11-03"
-    },
-    {
-      "text": "Utility software for managing distributed resources will improve greatly by about 2028.",
-      "speaker": "Tim Hade",
-      "at": "00:40:29",
-      "quote": "software platforms are going to get a lot better over the next uh you know 2 three years",
-      "deadline": "2028-10"
+      "deadline": "2026"
     },
     {
       "text": "US electricity rates will rise by another 25% over the four years to late 2029.",
@@ -517,6 +567,13 @@
       "at": "01:03:04",
       "quote": "another 25% rate increases that are coming over the next four years",
       "deadline": "2029-10"
+    },
+    {
+      "text": "By about 2035 the US electricity system will rank closer to first in the world than to the 19th place that Hade says the World Economic Forum gave it.",
+      "speaker": "Tim Hade",
+      "at": "01:06:43",
+      "quote": "we're going to be closer to having the number one electricity system in the world",
+      "deadline": "2035-10"
     }
   ],
   "disagreements": [
@@ -529,7 +586,7 @@
     },
     {
       "topic": "Leaving PJM",
-      "position": "States gain from sharing power, and Pennsylvania in particular exports it, so exit would hurt everyone.",
+      "position": "States gain from sharing power, for example between Illinois and Virginia, so exit would hurt everyone; Hamilton adds that Pennsylvania is a net exporter that needs buyers.",
       "against": "Governors who threatened to withdraw, led by Pennsylvania's Josh Shapiro",
       "speaker": "Jigar Shah",
       "at": "00:22:10"
@@ -673,6 +730,12 @@
       "title": "Quarterly EnergySage report on residential solar prices",
       "author": "EnergySage",
       "at": "01:01:04"
+    },
+    {
+      "kind": "other",
+      "title": "Foreign Affairs article calling the situation an electricity crisis",
+      "author": "Brian Deese",
+      "at": "00:14:03"
     }
   ],
   "open_questions": [
