@@ -13,6 +13,9 @@ from kb.models import Show
 EntityKind = Literal["market", "agency", "company", "organization", "person", "law", "event"]
 Importance = Literal["seminal", "core", "recent", "supporting"]
 
+# libyaml reads the 1.6 MB of registry files about ten times faster than the pure Python loader.
+_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
 
 class Pillar(BaseModel):
     id: str
@@ -78,7 +81,7 @@ class ReportEntry(BaseModel):
 def _load_yaml(path) -> dict:
     if not path.exists():
         return {}
-    return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return yaml.load(path.read_text(encoding="utf-8"), Loader=_LOADER) or {}
 
 
 def load_shows(paths: Paths | None = None) -> list[Show]:
