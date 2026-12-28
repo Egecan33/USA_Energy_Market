@@ -1,0 +1,403 @@
+# MISO settlement rules, dated and cited. Same fields as pjm.yaml.
+#
+# The functions that read these params are in usgrid.settlement_miso, the tests in
+# tests/test_usgrid_rules_miso.py and the explanation in docs/settlement-rules-miso.md.
+#
+# MISO keeps its formulas in two attachments of BPM-005 Market Settlements: MS-OP-029, the
+# Market Settlements calculation guide, and MS-OP-031, the Post Operating Processor guide.
+# Both sit in the BPM-005 zip. The tariff wins over all of them (MS-OP-029 r61, PDF p. 393).
+
+market: miso
+
+rules:
+
+  - id: miso.energy.virtual-two-settlement
+    name: Two-settlement energy, virtual supply offer or virtual demand bid at one node
+    versions:
+
+      - effective_from: 2022-06-06
+        effective_to: 2024-06-02
+        from_basis: earliest-source
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (redline posted 2023-01-31, showing Revision 46)
+          revision: 46
+          revision_date: 2022-06-06
+          section: "B.13, D.17"
+          pages: "129-130, 332-333"
+          url: https://cdn.misoenergy.org/20230131%20SUG%20Item%20XX%20Market%20Settlements%205%20Minute%20Calculation%20Guide627710.pdf
+          opened: 2026-12-28
+        formula: "DA_VIRT_EN = v * p_da; RT_VIRT_EN = -v * p_rt; one hour at a time"
+        units: "v in MWh for the hour; p_da, p_rt hourly LMP in $/MWh; amounts in $"
+        sign: >-
+          v is positive for a cleared demand bid and negative for a cleared supply offer.
+          A positive amount is a charge to the asset owner, a negative one a credit.
+        params:
+          forced_off_adjustment: false
+        status: verified
+        examples:
+          - document: "MISO BPM-002, Energy and Operating Reserve Markets, Revision 27, Exhibits 4-44 and 4-46"
+            date: 2026-09-30
+            pages: "191, 193"
+            url: https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip
+            reproduces: "90 MW supply offer: -$900, $990, net $90 charge. 10 MW demand bid: $200, -$250, net $50 credit"
+            carried_over: "Both formulas read the same in Revisions 46 and 61 of MS-OP-029, apart from the forced-off adjustment added on 2024-06-03. No BPM-002 edition from this period was opened."
+        notes:
+          - "The rule is older than this start date. Revision 46 is the oldest text we opened."
+          - "MISO rounds each hourly amount to the cent."
+
+      - effective_from: 2024-06-03
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 61
+          revision_date: 2026-11-11
+          section: "B.13, D.17"
+          pages: "128-129, 323-324"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          DA_VIRT_EN = v * p_da; RT_VIRT_EN = -v * p_rt + FOA_VIRT_ADJ; one hour at a time.
+          FOA_VIRT_ADJ = v * (p_rt - p_da) at a node flagged as a forced-off asset, else 0.
+        units: "v in MWh for the hour; p_da, p_rt hourly LMP in $/MWh; amounts in $"
+        sign: >-
+          v is positive for a cleared demand bid and negative for a cleared supply offer.
+          A positive amount is a charge to the asset owner, a negative one a credit.
+        params:
+          forced_off_adjustment: true
+        status: verified
+        examples:
+          - document: "MISO BPM-002, Energy and Operating Reserve Markets, Revision 27, Exhibits 4-44 and 4-46"
+            date: 2026-09-30
+            pages: "191, 193"
+            url: https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip
+            reproduces: "90 MW supply offer: -$900, $990, net $90 charge. 10 MW demand bid: $200, -$250, net $50 credit"
+        notes:
+          - "Start date: the forced-off asset (FOA) settlement, effective 2024-06-03 in MS-OP-029 r51 (r61, PDF p. 394) and in tariff section 40.2.18A."
+          - "The published examples have no forced-off adjustment, so that term is not checked."
+          - "The zip holds the main BPM-002 r27 only as a redline. The same exhibits are in the clean r26, PDF pp. 177 and 179."
+          - "Exhibit 4-46 prints the 10 MW volume as '$10 MW'. The text under it and the $200 result confirm 10 MW."
+          - "MISO rounds each hourly amount to the cent."
+
+  - id: miso.energy.load-two-settlement
+    name: Two-settlement energy, load at one node, hourly
+    versions:
+
+      - effective_from: 2022-06-06
+        effective_to: 2024-06-02
+        from_basis: earliest-source
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (redline posted 2023-01-31, showing Revision 46)
+          revision: 46
+          revision_date: 2022-06-06
+          section: "B.1, D.1"
+          pages: "46-47, 195-197"
+          url: https://cdn.misoenergy.org/20230131%20SUG%20Item%20XX%20Market%20Settlements%205%20Minute%20Calculation%20Guide627710.pdf
+          opened: 2026-12-28
+        formula: >-
+          DA_ASSET_EN = (da + f_da) * p_da.
+          RT_ASSET_EN = (meter - da + f_rt + dr) * p_rt.
+        units: >-
+          da, meter in MWh withdrawn in the hour; f_da, f_rt MWh sold less bought at the node through
+          financial schedules and carved-out grandfathered agreements; dr in MWh, the demand response
+          adjusted volume; p_da, p_rt hourly LMP in $/MWh; amounts in $
+        sign: "A withdrawal is positive. A positive amount is a charge to the asset owner, a negative one a credit."
+        params:
+          demand_response_adder: true
+          forced_off_adjustment: false
+        status: unverified
+        status_note: >-
+          No worked example for load was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or BPM-002 r27.
+          BPM-002's Exhibit 4-46 has the same arithmetic but settles a virtual bid.
+        examples: []
+        notes:
+          - "The rule is older than this start date. Revision 46 is the oldest text we opened."
+          - "p_rt is MISO's hourly real-time LMP. Load is not settled by five-minute interval."
+
+      - effective_from: 2024-06-03
+        effective_to: 2025-07-18
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (draft redline posted 2025-07-28, old text of Revision 53)
+          revision: 53
+          revision_date: 2025-04-30
+          section: "B.1, D.1"
+          pages: "46-47, 194-196"
+          url: https://cdn.misoenergy.org/20250728%20SUG%20Item%2005%20Draft%20BPM-005%20Market%20Settlements%205%20Minute%20Calculation%20Guide%20(MSC-2024-6)_redlines705644.pdf
+          opened: 2026-12-28
+        formula: >-
+          DA_ASSET_EN = (da + f_da) * p_da.
+          RT_ASSET_EN = d * p_rt + FOA_LOAD_ADJ, with d = meter - da + f_rt + dr.
+          FOA_LOAD_ADJ = -min(d + red, 0) * (p_rt - p_da) at a load zone flagged as forced off, else 0.
+        units: >-
+          da, meter in MWh withdrawn in the hour; f_da, f_rt MWh sold less bought at the node through
+          financial schedules and carved-out grandfathered agreements; dr in MWh, the demand response
+          adjusted volume; red in MWh, the load MISO ordered off (load shedding, load modifying resources
+          and emergency demand response); p_da, p_rt hourly LMP in $/MWh; amounts in $
+        sign: "A withdrawal is positive. A positive amount is a charge to the asset owner, a negative one a credit."
+        params:
+          demand_response_adder: true
+          forced_off_adjustment: true
+        status: unverified
+        status_note: >-
+          No worked example for load was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or BPM-002 r27.
+          BPM-002's Exhibit 4-46 has the same arithmetic but settles a virtual bid.
+        examples: []
+        notes:
+          - "Start date: the forced-off asset (FOA) settlement, effective 2024-06-03 in MS-OP-029 r51 (r61, PDF p. 394) and in tariff section 40.2.18A."
+
+      - effective_from: 2025-07-19
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 61
+          revision_date: 2026-11-11
+          section: "B.1, D.1"
+          pages: "46-48, 190-193"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          DA_ASSET_EN = (da + f_da) * p_da.
+          RT_ASSET_EN = d * p_rt + FOA_LOAD_ADJ, with d = meter - da + f_rt.
+          FOA_LOAD_ADJ = -min(d + red, 0) * (p_rt - p_da) at a load zone flagged as forced off, else 0.
+        units: >-
+          da, meter in MWh withdrawn in the hour; f_da, f_rt MWh sold less bought at the node through
+          financial schedules and carved-out grandfathered agreements; red in MWh, the load MISO ordered
+          off (load shedding, load modifying resources and emergency demand response); p_da, p_rt hourly
+          LMP in $/MWh; amounts in $
+        sign: "A withdrawal is positive. A positive amount is a charge to the asset owner, a negative one a credit."
+        params:
+          demand_response_adder: false
+          forced_off_adjustment: true
+        status: unverified
+        status_note: >-
+          No worked example for load was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or BPM-002 r27.
+          BPM-002's Exhibit 4-46 has the same arithmetic but settles a virtual bid.
+        examples: []
+        notes:
+          - "Start date: MS-OP-029 r54, 2025-07-19, docket ER25-1729-000 (r61, PDF p. 394). The redline posted 2025-07-28 strikes the demand response term out (PDF p. 195)."
+          - "Tariff Module C section 40.3.3.1, effective 2025-07-19, states the same charge on the hourly real-time LMP (Module C, PDF p. 550): https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf"
+          - "meter includes any residual load assigned to the node. MISO estimates it when no meter data is submitted."
+
+  - id: miso.energy.generator-two-settlement
+    name: Two-settlement energy, generation resource at one node, five-minute real time
+    versions:
+
+      - effective_from: 2018-07-01
+        effective_to: 2024-06-02
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (redline posted 2023-01-31, showing Revision 46)
+          revision: 46
+          revision_date: 2022-06-06
+          section: "B.1, D.25"
+          pages: "46-47, 359-360"
+          url: https://cdn.misoenergy.org/20230131%20SUG%20Item%20XX%20Market%20Settlements%205%20Minute%20Calculation%20Guide627710.pdf
+          opened: 2026-12-28
+        formula: >-
+          DA_ASSET_EN = -(da - f_da) * p_da.
+          RT_ASM_NXE = -(sum over the hour's 12 intervals i of (nxe[i] - da - f_rt) * p_rt[i]) / 12.
+        units: >-
+          da in MWh injected in the hour, held flat as MW; nxe[i] Non-Excessive Energy in MW; f_da, f_rt MWh
+          sold less bought at the node through financial schedules and carved-out grandfathered agreements;
+          p_da, p_rt[i] in $/MWh; amounts in $
+        sign: >-
+          An injection is positive here. MISO's own schedule volume is negative for supply.
+          A positive amount is a charge to the asset owner, a negative one a credit.
+        params:
+          intervals_per_hour: 12
+          forced_off_zero_intervals: null
+        status: unverified
+        status_note: >-
+          No worked example for a generator was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or BPM-002 r27.
+          BPM-002's Exhibit 4-44 settles a virtual offer, hourly.
+        examples: []
+        notes:
+          - "Start date: MS-OP-029 r34, 2018-07-01, 'Updated for 5 minute settlements' (r61, PDF p. 396). The hourly rule before it was not opened, so it is not encoded."
+          - "Revision 46 is the oldest text we opened. The revision history (r61, PDF pp. 394-396) names no change to section D.25 in r35 to r45."
+          - "Revision 46 added electric storage. Storage, demand response and transmission-only storage settle differently and are not covered."
+
+      - effective_from: 2024-06-03
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 61
+          revision_date: 2026-11-11
+          section: "B.1, D.25"
+          pages: "46-48, 349-353"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          DA_ASSET_EN = -(da - f_da) * p_da.
+          RT_ASM_NXE = -(sum over the hour's 12 intervals i of (nxe[i] - da - f_rt) * p_rt[i]) / 12 + FOA_NXE_ADJ.
+          FOA_NXE_ADJ = -(sum over intervals with nxe[i] = 0 of max(da + f_rt, 0) * (p_rt[i] - p_da)) / 12
+          for a forced-off asset with nxe[i] = 0 in at least 6 intervals of the hour, else 0.
+        units: >-
+          da in MWh injected in the hour, held flat as MW; nxe[i] Non-Excessive Energy in MW; f_da, f_rt MWh
+          sold less bought at the node through financial schedules and carved-out grandfathered agreements;
+          p_da, p_rt[i] in $/MWh; amounts in $
+        sign: >-
+          An injection is positive here. MISO's own schedule volume is negative for supply.
+          A positive amount is a charge to the asset owner, a negative one a credit.
+        params:
+          intervals_per_hour: 12
+          forced_off_zero_intervals: 6
+        status: unverified
+        status_note: >-
+          No worked example for a generator was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or BPM-002 r27.
+          BPM-002's Exhibit 4-44 settles a virtual offer, hourly.
+        examples: []
+        notes:
+          - "Start date: the forced-off asset (FOA) settlement, effective 2024-06-03 in MS-OP-029 r51 (r61, PDF p. 394) and in tariff section 40.2.18A."
+          - "Tariff Module C section 40.3.3.3.a.i, effective 2026-06-01, states the same credit and charge (Module C, PDF pp. 584-585): https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf. Its forced-off adjustment is for a resource with no actual injection, and section 40.2.18A sends the settlement to Schedule 54."
+          - "Tariff Schedule 54, effective 2024-06-03, holds the six-interval test (section B.1, PDF p. 2) and the same adjustment formula (section C.2, PDF pp. 5-8): https://docs.misoenergy.org/miso12-legalcontent/Schedule_54_-_Forced-Off_Asset_Event_Settlement_Adjustments.pdf. It does not say that the six intervals must fall in one hour; the guide does (PDF p. 350)."
+          - "Energy above the Excessive Energy Threshold is not in nxe. It settles at the Excessive Energy Price in another charge type (MS-OP-031 r51, PDF pp. 38-42)."
+
+  - id: miso.uplift.day-ahead-rsg-make-whole
+    name: Day-ahead revenue sufficiency guarantee make-whole payment, one resource, one operating day
+    versions:
+
+      - effective_from: 2021-12-07
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 61
+          revision_date: 2026-11-11
+          section: "B.12"
+          pages: "113-121"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          payment = max(0, cost - value), summed over all eligible hours of the operating day.
+          cost = start-up + sum of (offer(q) + no-load) + operating reserve offer cost.
+          value = sum of q * p_da + regulating, spinning, supplemental, up-ramp, down-ramp and short-term reserve revenue.
+        units: "q day-ahead schedule in MWh for the hour; p_da in $/MWh; offer(q) and no-load in $/h; the rest in $"
+        sign: "Positive is paid to the asset owner. Never negative. The DA_RSG_MWP line on a statement shows it as a negative amount."
+        params:
+          revenue_products: [regulating, spinning, supplemental, up-ramp, down-ramp, short-term]
+        status: unverified
+        status_note: >-
+          No worked example of the payment was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or in
+          the 2024 and 2025 stakeholder decks we opened (listed in docs/settlement-rules-miso.md).
+        examples: []
+        notes:
+          - "Start date: MS-OP-029 r41, 2021-12-07, added Short-Term Reserve to section B.12 (r61, PDF p. 395). Text from before it was not opened."
+          - "Revision 46 (2022-06-06) has the same formula. Revision 48 (2023-04-01) only changed how amounts mitigated by the market monitor are found."
+          - "Tariff Module C section 39.3.2B, effective 2022-06-06, sets the same daily test (Module C, PDF pp. 320-323): https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf"
+          - "offer(q) is the area under the offer curve from 0 to q (MS-OP-031 r51, PDF p. 59). In hours still held by the prior day's minimum run time, MISO uses the lower of the two days' offers (PDF p. 64)."
+          - "Must-run hours are not eligible. MISO spreads the payment evenly over the eligible hours and rounds each hour to the cent."
+
+  - id: miso.uplift.real-time-rsg-make-whole
+    name: Real-time revenue sufficiency guarantee make-whole payment, one resource, one commitment period
+    versions:
+
+      - effective_from: 2021-12-07
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: MISO MS-OP-029, Market Settlements 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 61
+          revision_date: 2026-11-11
+          section: "D.15"
+          pages: "308-317"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          payment = max(0, cost - value), once per commitment period within the operating day.
+          cost = start-up + sum over intervals i of (offer(e[i]) + no-load) * m[i] / 60 + operating reserve offer cost.
+          value = sum over intervals i of e[i] * p_rt[i] * m[i] / 60 + other real-time revenue.
+          e[i] = nxe[i], less the spinning reserve deployed in interval i.
+        units: >-
+          nxe[i] Non-Excessive Energy injected and deployed spinning reserve in MW; m[i] committed minutes in the
+          interval, 0 to 5; p_rt[i] in $/MWh; offer(e) and no-load in $/h; the rest in $
+        sign: "Positive is paid to the asset owner. Never negative. The RT_RSG_MWP line on a statement shows it as a negative amount."
+        params:
+          intervals_per_hour: 12
+          revenue_products:
+            - regulating
+            - regulation-deployment
+            - spinning
+            - supplemental
+            - contingency-reserve-adjustment
+            - ramp-capability
+            - short-term
+            - short-term-adjustment
+            - additional-energy-margin
+        status: unverified
+        status_note: >-
+          No worked example of the payment was found in BPM-005 r29, MS-OP-029 r61, MS-OP-031 r51 or in
+          the 2024 and 2025 stakeholder decks we opened (listed in docs/settlement-rules-miso.md).
+        examples: []
+        notes:
+          - "Start date: MS-OP-029 r41, 2021-12-07, added Short-Term Reserve to section D.15 (r61, PDF p. 395). Text from before it was not opened."
+          - "The interval sums are in MS-OP-031 r51, sections D.7.3 and D.7.4 (PDF pp. 55-61), from the same zip. They read the same in its Revision 44, 2025-01-10."
+          - "The no-load term follows the wording on MS-OP-031 r51 PDF pp. 59 and 64. The guide prints no formula for it."
+          - "Tariff Module C sections 40.2.19 and 40.3.3.3.c set the same test per contiguous commitment period and keep energy deployed from spinning reserve out of it (Module C, PDF pp. 532-533, 590-598): https://docs.misoenergy.org/miso12-legalcontent/Module_C_-_Energy_and_Operating_Reserve_Markets.pdf"
+          - "MISO uses the minimum of the Hourly Production Costs on the As-Committed and As-Dispatched Offers (MS-OP-031 r51, PDF p. 63). The offer in each interval is an input, so the caller picks the cheaper one. The guide does not say whether the minimum is taken hour by hour or once for the whole period, and tariff section 40.2.19 does not mention the choice. Start-up cost always comes from the As-Committed Offer (PDF p. 54)."
+          - "Hours inside a day-ahead commitment and must-run hours are not eligible. A resource that fails the full payment criteria gets a reduced payment (PDF pp. 61-63), which is not encoded."
+
+  - id: miso.uplift.rsg-start-up-state
+    name: Start-up state (hot, intermediate or cold) that sets the start-up cost in a make-whole payment
+    versions:
+
+      - effective_from: 2025-01-10
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: MISO MS-OP-031, Post Operating Processor 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 51
+          revision_date: 2026-12-01
+          section: "D.7.2"
+          pages: "49-51"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: >-
+          cold if off >= hot_to_cold + cold_start; else intermediate if off >= hot_to_intermediate +
+          intermediate_start; else hot.
+        units: "all in hours; off is the time from shutdown to the start of the commitment period"
+        sign: "None. The result names the start-up offer that applies."
+        params: {}
+        status: verified
+        examples:
+          - document: "MISO MS-OP-031 r51, Start-Up Cost Determination Examples"
+            date: 2026-12-01
+            pages: "51"
+            url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+            reproduces: "all five cases: hot, intermediate, cold, hot, intermediate"
+        notes:
+          - "The rule is older than this start date. Revision 44, 2025-01-10, is the oldest text we opened, with the same rule and examples (PDF pp. 49-50): https://cdn.misoenergy.org/20250728%20SUG%20Item%2005%20Draft%20BPM-005%20Post%20Operating%20Processor%205%20Minute%20Calculation%20Guide%20(MSC-2024-6)_redlines705611.pdf"
+          - "This picks the start-up offer. Whether a start is paid at all, and how a cancelled start is prorated, is on PDF pp. 51-55 and is not encoded."
+
+  - id: miso.uplift.block-curve-cost
+    name: Offer cost of cleared virtual supply, or willingness to pay of a cleared demand bid, for the hourly make-whole test
+    versions:
+
+      - effective_from: 2025-01-10
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: MISO MS-OP-031, Post Operating Processor 5 Minute Calculation Guide (in the BPM-005 zip)
+          revision: 51
+          revision_date: 2026-12-01
+          section: "D.7.5.4"
+          pages: "73-79"
+          url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+          opened: 2026-12-28
+        formula: "sum over blocks in order of min(block MW, cleared MW not yet used) * block price"
+        units: "blocks in MW with a price in $/MWh; cleared volume in MWh for the hour; result in $"
+        sign: "Positive for positive prices: what the offer asked for, or what the bid was willing to pay."
+        params: {}
+        status: verified
+        examples:
+          - document: "MISO MS-OP-031 r51, ELMP MWP Production Cost or Willingness-to-Pay Calculation Examples"
+            date: 2026-12-01
+            pages: "75-79"
+            url: https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip
+            reproduces: "demand bid cleared at 3, 60 and 65 MW: $90, $1,450, $1,550. Supply offer cleared at 3 and 35 MW: $60, $775"
+        notes:
+          - "The rule is older than this start date. Revision 44, 2025-01-10, is the oldest text we opened, with the same examples (PDF pp. 72-78)."
+          - "The last example's closing sentence says 45 MW. Its worked lines use 35 MW, and so does the $775."
+          - "The payment built on it is max(0, cost - revenue) for an offer and max(0, charge - willingness to pay) for a bid, hour by hour (PDF pp. 70-73). MISO works no example of the payment."

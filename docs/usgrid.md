@@ -186,10 +186,18 @@ They take plain numbers so they do not depend on any fetch path.
 
 The full layer is the US version of eptr2's `costs.py`: a dated, cited rule table per
 operator, with periods that switch on tariff dates the same way eptr2 switches
-`pre_2026`, `26_01` and `26_02`. `usgrid.rules` holds the first ones, for PJM: two-settlement
-energy and the balancing operating reserve credit (energy terms) reproduce published PJM
-examples, and the day-ahead credit is marked unverified.
-[docs/settlement-rules.md](settlement-rules.md) says what is covered. Known break dates:
+`pre_2026`, `26_01` and `26_02`. `usgrid.rules` holds the first ones, for PJM, MISO, SPP and ISO New England:
+two-settlement energy and uplift. Each rule says whether a published example reproduces it
+(`verified`) or not (`unverified`). What is covered: [PJM](settlement-rules.md),
+[MISO](settlement-rules-miso.md), [SPP](settlement-rules-spp.md) and
+[ISO-NE](settlement-rules-isone.md).
+
+Two tools sit on top. `usgrid battery` back tests a battery on hourly day-ahead and real-time
+prices, with perfect foresight and with known prices only
+([battery-backtest.md](battery-backtest.md)). `usgrid spreads` compares day-ahead with real-time
+prices at a hub or node and lists every missing hour ([spread-monitor.md](spread-monitor.md)).
+
+Known break dates:
 
 | Date | Operator | Change |
 |---|---|---|
@@ -228,7 +236,8 @@ The ISO-NE failure is real and sits at the source. Fetched through gridstatus' o
 function, `lmp_rt_prelim_20261015.csv` holds 23 hour-ending labels (14 absent) and
 `lmp_rt_final_20261015.csv` holds all 24. gridstatus 0.37 reads the preliminary file for
 every date, so its hourly real-time series can silently miss hours. The catalog entry now
-says so; the 5-minute key reads final files.
+says so; the 5-minute key in gridstatus 0.37 reads preliminary files too. `usgrid spreads`
+reads the final hourly file.
 
 ## PUDL backend
 

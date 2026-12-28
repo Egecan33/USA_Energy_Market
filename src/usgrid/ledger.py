@@ -54,6 +54,10 @@ class Ledger:
         fetched_at = self.clock()
         stamp = fetched_at.strftime("%Y%m%dT%H%M%S%fZ")
         path = self.root / key / f"{stamp}.parquet"
+        n = 1
+        while path.exists():  # two records in one clock tick must not share a file
+            path = self.root / key / f"{stamp}-{n}.parquet"
+            n += 1
         path.parent.mkdir(parents=True, exist_ok=True)
         frame.to_parquet(path, index=False)
         entry = {

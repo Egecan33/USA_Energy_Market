@@ -292,3 +292,318 @@ rules:
           - "The offset came in with fast-start pricing (Revision 85, 2021-09-01) to stop commitment costs being paid twice."
           - "The outer floor at zero is our reading. The manual does not state it."
           - "target_bal is an input. Its real-time revenue term is worded differently in Revisions 85 and 105 (Revision 93, 2023-09-21, corrected it), so compute it from the revision in force."
+
+  - id: pjm.uplift.day-ahead-operating-reserve-charge
+    name: Day-ahead operating reserve charge, one member's share of the day's credits
+    versions:
+
+      - effective_from: 2017-06-01
+        effective_to: 2020-10-31
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting (redline showing the hourly text)
+          revision: 76
+          revision_date: 2017-06-01
+          section: "5.3"
+          pages: "50-51"
+          url: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf
+          opened: 2026-12-28
+        formula: >-
+          charge = credits * member base / PJM base, over the day.
+          base = cleared day-ahead demand + decrement bids + day-ahead exports.
+        units: "credits and charge in $ for the operating day; base in MWh for the operating day; credits / PJM base is the day-ahead rate in $/MWh"
+        sign: "Positive is paid by the member."
+        params:
+          base: [demand, decrement, export]
+          base_less: []
+        status: unverified
+        status_note: "The PJM Market Monitor publishes the average rate ($0.019/MWh for 2019), but not the MWh it is divided by. No example with both was found."
+        examples: []
+        notes:
+          - "The rule is older than this start date. Revision 76 is the oldest charge text we opened. Section 5.3 has the same base in Revisions 80 and 82 (2019-07-25)."
+          - "One RTO-wide rate. There is no East or West day-ahead rate."
+          - "Credits for black start, reactive services and transfer interface control are left out and charged on other bases."
+          - "Revision 103 (2026-01-22) subtracts day-ahead load response bids and calls that a clarification. The text of this period does not mention it, so the table leaves it out."
+
+      - effective_from: 2020-11-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.3.1"
+          pages: "66"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          charge = credits * member base / PJM base, over the day.
+          base = cleared day-ahead demand + decrement bids + up-to congestion transactions at the sink
+          + day-ahead exports - cleared day-ahead load response bids.
+        units: "credits and charge in $ for the operating day; base in MWh for the operating day; credits / PJM base is the day-ahead rate in $/MWh"
+        sign: "Positive is paid by the member."
+        params:
+          base: [demand, decrement, up-to-congestion, export]
+          base_less: [load-response]
+        status: unverified
+        status_note: "The PJM Market Monitor publishes the average rate ($0.016/MWh for 2021), but not the MWh it is divided by. No example with both was found."
+        examples: []
+        notes:
+          - "Start date: the PJM Market Monitor dates uplift charges on up-to congestion transactions to 2020-11-01 (2021 State of the Market Report, section 4, PDF pp. 1, 5, 24: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2021/2021-som-pjm-sec4.pdf). FERC ordered it in EL14-37 (172 FERC 61,046). Manual 28 followed in Revision 84, dated 2020-12-17, which gives no earlier date."
+          - "Load response bids are subtracted for a load-serving entity whose load they reduced. Revision 103 (2026-01-22) wrote this in and calls it a clarification, not a change, so no break date is set for it. Revisions 84 and 88 do not mention it."
+          - "Day-ahead exports exclude dynamic transfers. The cost shared out also includes some unallocated charges and day-ahead load response shortfalls (Operating Agreement, Schedule 1, section 3.2.3(c)-(d), PDF pp. 356-357: https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf)."
+          - "One RTO-wide rate. Credits for black start, reactive services and transfer interface control are left out and charged on other bases (sections 5.3.4 and 5.3.5)."
+
+  - id: pjm.uplift.balancing-operating-reserve-charge
+    name: Balancing operating reserve charge by region, for reliability or for deviations
+    versions:
+
+      - effective_from: 2017-06-01
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.3.2, 5.3.2.1, 5.3.2.2"
+          pages: "66-68"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          charge = sum over regions r in (RTO, East, West) of credits[r] * member MWh[r] / PJM MWh[r], over the day.
+          Reliability credits are shared over real-time load + real-time exports, deviation credits over deviations.
+          The RTO MWh include the East and West MWh, so a MWh in the East pays the RTO rate plus the East rate.
+        units: "credits and charge in $ for the operating day; MWh for the operating day; credits[r] / PJM MWh[r] is the region's rate in $/MWh"
+        sign: "Positive is paid by the member."
+        params:
+          regions: [RTO, East, West]
+          whole: RTO
+        status: verified
+        examples:
+          - document: "PJM Market Monitor, 2019 State of the Market Report for PJM, section 4"
+            date: 2020-03-12
+            pages: "20-21, 23"
+            url: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2019/2019-som-pjm-sec4.pdf
+            reproduces: "average 2019 rate paid by one MWh of deviation, INC and real-time load in the East and West, from the year's charges and MWh"
+          - document: "PJM Market Monitor, 2020 State of the Market Report for PJM, section 4"
+            date: 2021-03-11
+            pages: "21, 23-24"
+            url: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2020/2020-som-pjm-sec4.pdf
+            reproduces: "average 2020 rate paid by one MWh of deviation, INC and real-time load in the East and West, from the year's charges and MWh"
+          - document: "PJM Market Monitor, 2021 State of the Market Report for PJM, section 4"
+            date: 2022-03-10
+            pages: "22, 24-25"
+            url: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2021/2021-som-pjm-sec4.pdf
+            reproduces: "average 2021 rate paid by one MWh of deviation, INC and real-time load in the East and West, from the year's charges and MWh"
+        notes:
+          - "PJM sets these rates each operating day. The examples apply the formula to a year's dollars and MWh, so they check the bases and how the regional rates add up, not one day's bill. The example dates are the creation dates of the PDF files."
+          - "The rule is older than this start date. The oldest charge text we opened is Revision 76, 2017-06-01 (section 5.3, PDF pp. 50-54: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf). The split by region reads the same there and in Revisions 80, 82, 84 and 88."
+          - "East and West credits are those for constraints on lines of 345 kV or less. Lost opportunity cost, cancellation, transaction and demand resource credits go into the RTO deviation credits."
+          - "East: AEC, BGE, Dominion, DPL, JCPL, ME, PECO, Penelec, PEPCO, PPL, PSEG, RE. West: AEP, APS, ATSI, ComEd, DEOK, DUQ, DAY, EKPC, OVEC. Revision 84 (2020-12-17) does not list OVEC; Revision 85 (2021-09-01) does."
+          - "PJM decides which credits are for reliability and which for deviations (Manual 11 Rev 138, section 2.14, PDF pp. 78-79). That split is an input here."
+          - "If PJM declares a real-time market suspension for any hour, the day's whole cost goes to real-time load plus exports. Revision 99 (2025-05-21) added this."
+          - "The Market Monitor's 2017 report is not used as an example. Its table of average rates adds up to $0.380 for an INC in the East, but its table per transaction prints $0.355, and it does not say why (section 4, PDF p. 11: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2017/2017-som-pjm-sec4.pdf)."
+
+  - id: pjm.uplift.withdrawal-injection-deviation
+    name: Withdrawal or injection deviation of one customer account at one zone, hub or interface, one hour
+    versions:
+
+      - effective_from: 2017-06-01
+        effective_to: 2018-03-31
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting (redline showing the hourly text)
+          revision: 76
+          revision_date: 2017-06-01
+          section: "5.3"
+          pages: "53-54"
+          url: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf
+          opened: 2026-12-28
+        formula: >-
+          deviation = |day-ahead - real-time|, one hour at a time.
+          Withdrawals: demand + decrement bids + exports and internal bilateral sales, against load + exports and internal bilateral sales.
+          Injections: increment offers + imports and internal bilateral purchases, against imports and internal bilateral purchases.
+        units: "MWh per hour"
+        sign: "Never negative. Withdrawals and injections do not offset each other, and neither do two locations."
+        params:
+          intervals_per_hour: 1
+          withdrawal: [demand, decrement, export, internal-bilateral]
+          withdrawal_less: []
+          injection: [increment, import, internal-bilateral]
+          injection_less: []
+        status: unverified
+        status_note: "No published example that works a member's deviation in MWh was found."
+        examples: []
+        notes:
+          - "The rule is older than this start date. Revision 76 is the oldest charge text we opened."
+          - "The manual says sale and purchase transactions. That these included internal bilateral transactions is shown by the Market Monitor's 2017 table of deviations by transaction type (2017 State of the Market Report, section 4, Table 4-16, PDF p. 13: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2017/2017-som-pjm-sec4.pdf)."
+          - "Hubs and aggregates fully inside a zone net with that zone. Dynamically scheduled exports are left out."
+          - "A withdrawal below its day-ahead value does not count in an hour with a primary or synchronized reserve shortage, or when PJM asks for emergency load reductions to avoid one."
+          - "Revision 103 (2026-01-22) subtracts day-ahead load response bids and calls that a clarification. The text of this period does not mention it, so the table leaves it out."
+
+      - effective_from: 2018-04-01
+        effective_to: 2018-10-31
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 80
+          revision_date: 2018-06-01
+          section: "5.3"
+          pages: "50-51"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m28/m28v80-operating-agreement-accounting-06-01-2018.ashx
+          opened: 2026-12-28
+        formula: >-
+          deviation = sum over the hour's 12 intervals i of |day-ahead - real-time[i]| / 12.
+          Withdrawals: demand + decrement bids + exports and internal bilateral sales, against load + exports and internal bilateral sales.
+          Injections: increment offers + imports and internal bilateral purchases, against imports and internal bilateral purchases.
+        units: "day-ahead and real-time[i] in MW; deviation in MWh for the hour"
+        sign: "Never negative. Withdrawals and injections do not offset each other, and neither do two locations."
+        params:
+          intervals_per_hour: 12
+          withdrawal: [demand, decrement, export, internal-bilateral]
+          withdrawal_less: []
+          injection: [increment, import, internal-bilateral]
+          injection_less: []
+        status: unverified
+        status_note: "No published example that works a member's deviation in MWh was found."
+        examples: []
+        notes:
+          - "Start date: Revisions 78 and 79, both 2018-04-01, moved Manual 28 to five-minute settlement (Rev 105, PDF p. 180)."
+          - "The absolute value is taken in each interval, so deviations of opposite sign inside an hour do not cancel."
+          - "Hubs and aggregates fully inside a zone net with that zone. Dynamically scheduled exports are left out."
+          - "A withdrawal below its day-ahead value does not count in an interval with a primary or synchronized reserve shortage, or when PJM asks for emergency load reductions to avoid one."
+          - "Revision 103 (2026-01-22) subtracts day-ahead load response bids and calls that a clarification. The text of this period does not mention it, so the table leaves it out."
+
+      - effective_from: 2018-11-01
+        effective_to: 2020-10-31
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 82
+          revision_date: 2019-07-25
+          section: "5.3"
+          pages: "50-51"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/archive/m28/m28v82-operating-agreement-accounting-07-25-2019.ashx
+          opened: 2026-12-28
+        formula: >-
+          deviation = sum over the hour's 12 intervals i of |day-ahead - real-time[i]| / 12.
+          Withdrawals: demand + decrement bids + exports, against load + exports.
+          Injections: increment offers + imports, against imports.
+        units: "day-ahead and real-time[i] in MW; deviation in MWh for the hour"
+        sign: "Never negative. Withdrawals and injections do not offset each other, and neither do two locations."
+        params:
+          intervals_per_hour: 12
+          withdrawal: [demand, decrement, export]
+          withdrawal_less: []
+          injection: [increment, import]
+          injection_less: []
+        status: unverified
+        status_note: "No published example that works a member's deviation in MWh was found."
+        examples: []
+        notes:
+          - "Start date: internal bilateral transactions are excluded from 2018-11-01 under FERC order ER18-86-002 (Rev 105, sections 5.3.2.4 and 5.3.2.5, PDF pp. 70-71). Revision 82 does not mention the exclusion."
+          - "The absolute value is taken in each interval, so deviations of opposite sign inside an hour do not cancel."
+          - "Hubs and aggregates fully inside a zone net with that zone. Dynamically scheduled exports are left out."
+          - "A withdrawal below its day-ahead value does not count in an interval with a primary or synchronized reserve shortage, or when PJM asks for emergency load reductions to avoid one."
+          - "Revision 103 (2026-01-22) subtracts day-ahead load response bids and calls that a clarification. The text of this period does not mention it, so the table leaves it out."
+
+      - effective_from: 2020-11-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.3.2.4, 5.3.2.5"
+          pages: "70-71"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          deviation = sum over the hour's 12 intervals i of |day-ahead - real-time[i]| / 12.
+          Withdrawals: demand + decrement bids + up-to congestion transactions at the sink + exports
+          - cleared day-ahead load response bids, against load + exports.
+          Injections: increment offers + imports, against imports.
+        units: "day-ahead and real-time[i] in MW; deviation in MWh for the hour"
+        sign: "Never negative. Withdrawals and injections do not offset each other, and neither do two locations."
+        params:
+          intervals_per_hour: 12
+          withdrawal: [demand, decrement, up-to-congestion, export]
+          withdrawal_less: [load-response]
+          injection: [increment, import]
+          injection_less: []
+        status: unverified
+        status_note: "No published example that works a member's deviation in MWh was found. PJM only says that a cleared 10 MW INC with no real-time position is a deviation (PJM filing ER18-86-000, 2017-10-17, footnote 24, PDF p. 7: https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/2361/20171017-er18-86-000.pdf)."
+        examples: []
+        notes:
+          - "Start date: the PJM Market Monitor dates uplift charges on up-to congestion transactions to 2020-11-01 (2021 State of the Market Report, section 4, PDF pp. 1, 5, 24: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2021/2021-som-pjm-sec4.pdf). Manual 28 followed in Revision 84, dated 2020-12-17, which gives no earlier date."
+          - "An up-to congestion transaction counts once, as a decrement bid at its sink. Its source is not an injection deviation (172 FERC 61,046: https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2020/20200716-el14-37-000.ashx)."
+          - "Load response bids are subtracted for a load-serving entity whose load they reduced. Revision 103 (2026-01-22) wrote this in and calls it a clarification, not a change, so no break date is set for it. Revisions 84 and 88 do not mention it."
+          - "The absolute value is taken in each interval, so deviations of opposite sign inside an hour do not cancel (Operating Agreement, Schedule 1, section 3.2.3(h), PDF pp. 362-364: https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf)."
+          - "Hubs and aggregates fully inside a zone net with that zone. Dynamically scheduled exports are left out. So are load cuts by price responsive demand that follow a submitted curve."
+          - "A withdrawal below its day-ahead value does not count in an interval with a primary or synchronized reserve shortage, or when PJM asks for emergency load reductions to avoid one."
+
+  - id: pjm.uplift.generator-deviation
+    name: Generator deviation from dispatch or schedule, one resource, one hour
+    versions:
+
+      - effective_from: 2017-06-01
+        effective_to: 2018-03-31
+        from_basis: earliest-source
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting (redline showing the hourly text)
+          revision: 76
+          revision_date: 2017-06-01
+          section: "5.3"
+          pages: "51-52"
+          url: https://www.pjm.com/-/media/DotCom/markets-ops/settlements/msrs/5-minute-settlements/redline-manual-28-operating-agreement-accounting.pdf
+          opened: 2026-12-28
+        formula: >-
+          deviation = |real-time - reference|, one hour at a time.
+          It is 0 if it is at most 5% of the reference, or below 5 MWh.
+          Reference for a dispatchable unit off dispatch by more than 10%: ramp-limited desired; by more than 20%: LMP desired.
+        units: "MWh per hour"
+        sign: "Never negative. Output above and below the reference both count."
+        params:
+          intervals_per_hour: 1
+          tolerance_ratio: 0.05
+          minimum_mwh: 5
+        status: unverified
+        status_note: "No published example that works a generator's deviation in MWh was found."
+        examples: []
+        notes:
+          - "The rule is older than this start date. Revision 76 is the oldest charge text we opened."
+          - "The reference is day-ahead MWh for a unit that tripped, did not run its schedule, is self-scheduled without dispatch above its minimum, or is not dispatchable in either market. It is LMP desired MWh for a unit that is dispatchable day-ahead and fixed in real time."
+          - "Hours in which PJM assigned the unit regulation are left out. So are hours in which PJM assigned it synchronized or non-synchronized reserve and it ran below its day-ahead schedule."
+
+      - effective_from: 2018-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: PJM Manual 28, Operating Agreement Accounting
+          revision: 105
+          revision_date: 2026-12-01
+          section: "5.3.2.3"
+          pages: "68-69"
+          url: https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+          opened: 2026-12-28
+        formula: >-
+          deviation = sum over the hour's 12 intervals i of d[i] / 12, and 0 if that is below 5 MWh.
+          d[i] = |real-time[i] - reference[i]|, and 0 if that is at most 5% of reference[i].
+          Reference for a dispatchable unit off dispatch by more than 10%: ramp-limited desired; by more than 20%: dispatch LMP desired.
+        units: "real-time[i] and reference[i] in MW; deviation in MWh for the hour"
+        sign: "Never negative. Output above and below the reference both count."
+        params:
+          intervals_per_hour: 12
+          tolerance_ratio: 0.05
+          minimum_mwh: 5
+        status: unverified
+        status_note: "No published example that works a generator's deviation in MWh was found."
+        examples: []
+        notes:
+          - "Start date: Revisions 78 and 79, both 2018-04-01, moved Manual 28 to five-minute settlement (Rev 105, PDF p. 180). The thresholds read the same in Revisions 80, 84, 88 and 105."
+          - "A unit whose output lies between its ramp-limited desired MW and its dispatch signal is following dispatch and has no deviation. Percent off dispatch is an input here, because neither the manual (PDF pp. 50-51) nor the Operating Agreement says what the MW difference is divided by."
+          - "The reference is day-ahead MW for a unit that tripped, did not run its schedule, is self-scheduled without dispatch above its minimum, or is not dispatchable in either market. It is dispatch LMP desired MW for a unit that is dispatchable day-ahead and fixed in real time."
+          - "It is also dispatch LMP desired MW for a unit whose real-time limits are tighter than its day-ahead limits by the margins in section 5.3.2.3, when that MW falls outside the real-time limits."
+          - "Intervals in which the unit was assigned regulation, or responded to a synchronized reserve event, are left out. So are some reserve assignments that held it below its day-ahead schedule. Revision 88 (2022-10-01) added secondary reserve to that list."
+          - "Units at a single bus in one customer account can offset each other before this formula."
+          - "This will change. FERC accepted new uplift rules on 2025-12-05 (ER26-59-000), and PJM expects to apply them in the first half of 2027 (2026 Q3 State of the Market Report, section 4, PDF pp. 4, 7: https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec4.pdf). PJM's proposal replaces the desired MW values used here (MIC 2025-03-05 item 04-1, PDF pp. 6, 14). We did not open the filing itself."

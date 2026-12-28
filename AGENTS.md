@@ -152,9 +152,15 @@ Last updated 2026-12-28.
 - #33 phase 4: `usgrid.pudl` reads EIA-930, EIA-860M, EIA-923 and FERC EQR without a key (10 new
   catalog keys, EIA release pinned). PJM load and Western Hub day-ahead prices match EIA's
   published files for 2025-02-12 hour by hour. CEMS and FERC 714 are open.
-- #33 phase 3: `usgrid.rules` holds dated, cited PJM rules. Two-settlement energy and the balancing
-  operating reserve credit (energy terms) reproduce published PJM examples; the day-ahead credit is
-  unverified. Uplift charges, lost opportunity cost and other markets are open.
+- #33 phase 3: `usgrid.rules` holds dated, cited rules for PJM (credits and charges), MISO, SPP and
+  ISO-NE. A `verified` rule reproduces a published example. MISO load and generator energy, both MISO
+  RSG payments, PJM's day-ahead credit and charge and PJM deviation MWh are `unverified`. SPP's
+  examples date from 2012 and are marked `carried_over`. PJM lost opportunity cost is open.
+- `usgrid battery` (docs/battery-backtest.md): exact dispatch on day-ahead prices, then real-time
+  re-dispatch. A hand-computed day and the energy balance are tested; ancillary services are open.
+- `usgrid spreads` (docs/spread-monitor.md): day-ahead to real-time spreads, run live for November
+  2026 at ISO-NE and MISO hubs. SPP is not run, its host times out. The interval is too narrow when
+  days resemble each other, and the report says by how much.
 - #33 phase 2: `usgrid snapshot run/list/compare` stores dated vintages of feeds that lose versions;
   the first live run stored 13. `EIA_API_KEY` is read from the environment or `.env`. Turning on the
   schedule (docs/usgrid-snapshots.md) is the owner's step; a week of MISO pairs needs about two weeks.

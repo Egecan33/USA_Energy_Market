@@ -769,8 +769,8 @@ datasets:
     source_feed: lmp_rt_prelim
     pitfalls:
       - "gridstatus 0.37 reads the preliminary file (lmp_rt_prelim_YYYYMMDD.csv) for every date, even after the final is out."
-      - "Live 2026-11-02: the prelim file for 2026-10-15 lacked hour ending 14 at all 1,207 locations; the final file had all 24 hours. Run --check, or use isone-rt-lmp-5min, which reads the final 5-minute files."
-      - "Prelim and final files use different schemas. A not-yet-final RT file returns 404."
+      - "Live 2026-11-02: the prelim file for 2026-10-15 lacked hour ending 14 at all 1,207 locations; the final file had all 24 hours. Run --check, or use `usgrid spreads`, which reads the final hourly file."
+      - "Prelim and final files use different schemas. A not-yet-final RT file answers 200 with the text `No data exists for this period.` (seen 2026-12-28)."
 
   isone-rt-lmp-5min:
     operator: isone
@@ -784,7 +784,8 @@ datasets:
     eptr2: smp
     learn: [nyiso-isone-veri]
     source_feed: lmp_5min
-    pitfalls: []
+    pitfalls:
+      - "gridstatus 0.37 reads the preliminary 5-minute files and skips a four-hour block that fails to load, so hours can be missing without an error."
 
   isone-load:
     operator: isone

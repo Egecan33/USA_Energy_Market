@@ -80,6 +80,16 @@ def test_unknown_parameter_lists_the_real_ones():
         c.call("isone-da-lmp", "2026-10-01", node="4000")
 
 
+def test_ledger_keeps_two_records_of_the_same_clock_tick(tmp_path):
+    at = datetime(2026, 11, 1, 12, tzinfo=UTC)
+    ledger = Ledger(tmp_path, clock=lambda: at)
+    first = ledger.record("isone-da-lmp", pd.DataFrame({"lmp": [1.0]}), {"date": "2026-10-01"})
+    second = ledger.record("isone-da-lmp", pd.DataFrame({"lmp": [2.0]}), {"date": "2026-10-02"})
+    assert first["path"] != second["path"]
+    assert pd.read_parquet(tmp_path / first["path"])["lmp"].tolist() == [1.0]
+    assert pd.read_parquet(tmp_path / second["path"])["lmp"].tolist() == [2.0]
+
+
 def test_ledger_returns_what_was_known_at_a_time(tmp_path):
     times = iter([datetime(2026, 11, 1, 12, tzinfo=UTC), datetime(2026, 11, 2, 12, tzinfo=UTC)])
     ledger = Ledger(tmp_path, clock=lambda: next(times))

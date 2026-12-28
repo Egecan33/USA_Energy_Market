@@ -16,11 +16,15 @@ from rich.console import Console
 from rich.table import Table
 
 from usgrid import catalog, settlement
+from usgrid.battery_cli import app as battery_app
 from usgrid.learn import PATH
 from usgrid.snapshot_cli import app as snapshot_app
+from usgrid.spreads_cli import app as spreads_app
 
 app = typer.Typer(help="US power market data, one call key per dataset.", no_args_is_help=True)
 app.add_typer(snapshot_app, name="snapshot")
+app.add_typer(battery_app, name="battery")
+app.add_typer(spreads_app, name="spreads")
 console = Console()
 
 

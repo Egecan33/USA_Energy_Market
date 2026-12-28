@@ -1,0 +1,413 @@
+# SPP settlement rules, dated and cited. Same fields as pjm.yaml.
+#
+# Every sign is SPP's own: a positive amount is a charge to the Market Participant, a negative one
+# a payment to it. Load is positive and Resource output negative. PJM's file does the opposite.
+# docs/settlement-rules-spp.md lists what is covered, what is not and why each date was chosen.
+#
+# SPP's formulas moved. Through Protocols 116 (2026-01-23) they were in section 4.5 of the
+# Integrated Marketplace Protocols. With the RTO expansion on 2026-04-01 they went to the
+# Settlements Calculation Guide, which details the charge types of tariff Attachment AE, sections
+# 8.5 to 8.12, for information only (Guide 3.1, p. 10). The tariff itself was not opened. Every page
+# number is a PDF page number.
+#
+# Examples: SPP printed worked settlements in Appendix F of the Protocols before the market opened.
+# Its history says at version 18.1 (2014-02-06) that staff would revise them to match revised
+# calculations and put them back (Protocols 23, PDF p. 3). In edition 121 Appendix F is still
+# "Reserved for Future Use". So each example here is used only for terms that have not changed.
+
+market: spp
+
+rules:
+
+  - id: spp.energy.day-ahead-asset
+    name: Day-ahead asset energy amount, load or Resource at one Settlement Location, one hour
+    versions:
+
+      - effective_from: 2014-03-01
+        effective_to: 2026-03-31
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Protocols
+          revision: 116
+          revision_date: 2026-01-23
+          section: "4.5.8.1"
+          pages: "267-269"
+          url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+          opened: 2026-12-28
+        formula: "A = p_da * (q_da - sum of b)"
+        units: "p_da in $/MWh; q_da and b in MWh for the hour; A in $"
+        sign: >-
+          Positive A is a charge, negative A a payment. Cleared load is positive, cleared Resource
+          output negative. b is a Bilateral Settlement Schedule for Energy: positive for the buyer,
+          negative for the seller.
+        params:
+          intervals_per_hour: 1
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.1.1
+            date: 2012-08-31
+            pages: "612-614"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "the three asset energy lines: $4,500, -$2,475 and $11,250"
+            carried_over: "Written before the market opened. Section 4.5.8.1 of that edition (PDF p. 168) has the formula used here."
+        notes:
+          - "Start date: the Integrated Marketplace went live on 2014-03-01 (Protocols 23, 2014-12-04, revision history, PDF p. 4)."
+          - "Editions 23 (PDF p. 214), 100 (p. 262) and 116 (p. 267) have the same formula, except that 116 lists the cleared MWh of a storage as transmission-only asset as a separate term of the sum. The day that term took effect was not found. It is zero anywhere else."
+
+      - effective_from: 2026-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Settlements Calculation Guide
+          revision: 3.1
+          revision_date: 2026-09-18
+          section: "2.1, 2.6.1"
+          pages: "11-12, 21-24"
+          url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+          opened: 2026-12-28
+        formula: "A = p_da * (q_da - sum of b), for each SPP Balancing Authority Area"
+        units: "p_da in $/MWh; q_da and b in MWh for the hour; A in $"
+        sign: >-
+          Positive A is a charge, negative A a payment. Cleared load is positive, cleared Resource
+          output negative. b is a Bilateral Settlement Schedule for Energy: positive for the buyer,
+          negative for the seller.
+        params:
+          intervals_per_hour: 1
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.1.1
+            date: 2012-08-31
+            pages: "612-614"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "the three asset energy lines: $4,500, -$2,475 and $11,250"
+            carried_over: "Written before the market opened. Apart from the Balancing Authority Area index and the storage as transmission-only term, section 2.6.1 of the Guide has the same formula. No newer example was found."
+        notes:
+          - "Start date: the Guide's revision history dates its go-live edition for the RTO Expansion Project 2026-04-01 (PDF p. 816). Protocols 117 has the same date and no settlement formulas (history in Protocols 121, PDF p. 527)."
+          - "The change adds the Balancing Authority Area as an index. The arithmetic at one location is the same as before."
+
+  - id: spp.energy.real-time-asset
+    name: Real-time asset energy amount, load or Resource at one Settlement Location, one Dispatch Interval
+    versions:
+
+      - effective_from: 2014-03-01
+        effective_to: 2026-03-31
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Protocols
+          revision: 116
+          revision_date: 2026-01-23
+          section: "4.5.9.1"
+          pages: "517-520"
+          url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+          opened: 2026-12-28
+        formula: "A[i] = p_rt[i] * (q_rt[i] - q_da - sum of b) / 12, for each five-minute Dispatch Interval i"
+        units: "p_rt[i] in $/MWh; q_rt[i] in MW; q_da and b in MWh for the hour, used as MW in each interval; A[i] in $"
+        sign: >-
+          Positive A is a charge, negative A a payment. Load is positive, Resource output negative.
+          b is a real-time Bilateral Settlement Schedule for Energy: positive for the buyer,
+          negative for the seller.
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.1.2
+            date: 2012-08-31
+            pages: "617, 620-621"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "the three asset energy lines: $0, $68.75 and -$16.25"
+            carried_over: "Written before the market opened. Section 4.5.9.1 of that edition (PDF p. 267) has the formula used here."
+        notes:
+          - "Start date: the Integrated Marketplace went live on 2014-03-01 (Protocols 23, 2014-12-04, revision history, PDF p. 4)."
+          - "Editions 23 (PDF p. 347), 35 (pp. 350-351), 100 (p. 492) and 116 (p. 517) have the same formula, except that 116 adds the same deviation for a storage as transmission-only asset. The day that term took effect was not found."
+          - "q_rt is the billable meter: the adjusted meter plus SPP's calibration share. Calibration is not encoded."
+
+      - effective_from: 2026-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Settlements Calculation Guide
+          revision: 3.1
+          revision_date: 2026-09-18
+          section: "2.1, 2.7.1"
+          pages: "11-12, 295-308"
+          url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+          opened: 2026-12-28
+        formula: "A[i] = p_rt[i] * (q_rt[i] - q_da - sum of b) / 12, for each five-minute Dispatch Interval i and SPP Balancing Authority Area"
+        units: "p_rt[i] in $/MWh; q_rt[i] in MW; q_da and b in MWh for the hour, used as MW in each interval; A[i] in $"
+        sign: >-
+          Positive A is a charge, negative A a payment. Load is positive, Resource output negative.
+          b is a real-time Bilateral Settlement Schedule for Energy: positive for the buyer,
+          negative for the seller.
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.1.2
+            date: 2012-08-31
+            pages: "617, 620-621"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "the three asset energy lines: $0, $68.75 and -$16.25"
+            carried_over: "Written before the market opened. Apart from the Balancing Authority Area index and the storage as transmission-only term, section 2.7.1 of the Guide has the same formula. No newer example was found."
+        notes:
+          - "Start date: the Guide's revision history dates its go-live edition for the RTO Expansion Project 2026-04-01 (PDF p. 816). A later revision, 2.3 (2026-07-06), changed section 2.7.1 with effect from operating date 2026-04-01; this is the text of revision 3.1, which includes it."
+          - "q_rt is the billable meter: the adjusted meter plus SPP's calibration share. Calibration is not encoded."
+
+  - id: spp.energy.hourly-meter-profile
+    name: Hourly meter reading spread over twelve Dispatch Intervals on the State Estimator's shape
+    versions:
+
+      - effective_from: 2014-03-01
+        effective_to: 2026-03-31
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Protocols
+          revision: 116
+          revision_date: 2026-01-23
+          section: "4.5.9, 4.5.9.1"
+          pages: "507, 520"
+          url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+          opened: 2026-12-28
+        formula: >-
+          m[i] = e[i] + (M - sum of e / 12) * w[i] * 12,
+          with w[i] = abs(e[i]) / sum of abs(e), or 1/12 when every e is zero.
+        units: "M in MWh for the hour; e[i] (State Estimator) and m[i] in MW; w has no unit"
+        sign: "The sign of the meter: load positive, Resource output negative. The twelve m[i] average to M."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 116, Exhibit 4-23
+            date: 2026-01-23
+            pages: "507"
+            url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+            reproduces: "a Resource with an hourly reading of -80 MWh: all twelve interval values"
+        notes:
+          - "Start date: the Integrated Marketplace went live on 2014-03-01 (Protocols 23, 2014-12-04, revision history, PDF p. 4). Edition 23 has the same formula (PDF p. 349) and the same example (p. 339)."
+          - "Used when the participant registered hourly metering. A submitted five-minute reading comes first, and the State Estimator value alone is the fallback."
+          - "The load gross-up for demand response and the loss term for top-down loads, which SPP adds after this step, are not encoded."
+
+      - effective_from: 2026-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Settlements Calculation Guide
+          revision: 3.1
+          revision_date: 2026-09-18
+          section: "2.7, 2.7.1"
+          pages: "292-293, 296-298"
+          url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+          opened: 2026-12-28
+        formula: >-
+          m[i] = e[i] + (M - sum of e / 12) * w[i] * 12,
+          with w[i] = abs(e[i]) / sum of abs(e), or 1/12 when every e is zero.
+        units: "M in MWh for the hour; e[i] (State Estimator) and m[i] in MW; w has no unit"
+        sign: "The sign of the meter: load positive, Resource output negative. The twelve m[i] average to M."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Settlements Calculation Guide 3.1, Exhibit 2-3
+            date: 2026-09-18
+            pages: "293"
+            url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+            reproduces: "a Resource with an hourly reading of -80 MWh: all twelve interval values"
+        notes:
+          - "Start date: the Guide's go-live edition for the RTO Expansion Project (revision history, PDF p. 816). Formula and example did not change; the document did."
+          - "Used when the participant registered hourly metering. A submitted five-minute reading comes first, and the State Estimator value alone is the fallback."
+          - "The load gross-up for demand response and the loss term for top-down loads, which SPP adds after this step, are not encoded."
+
+  - id: spp.uplift.day-ahead-make-whole
+    name: Day-ahead make whole payment, one Resource, one eligibility period
+    versions:
+
+      - effective_from: 2026-01-23
+        effective_to: 2026-03-31
+        from_basis: earliest-source
+        source:
+          document: SPP Integrated Marketplace Protocols
+          revision: 116
+          revision_date: 2026-01-23
+          section: "4.5.8.12"
+          pages: "337-359"
+          url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+          opened: 2026-12-28
+        formula: >-
+          A = -max(0, C + sum over eligible hours of (cost + revenue)).
+          cost = no-load + energy offer cost of the cleared MWh + sum over reserves of mw * offer + other cost.
+          revenue = p_da * q_da - sum over reserves of mw * mcp + other amounts.
+          C = eligible start-up share + transition + RUC remainder - avoided self-commitment cost.
+          Start-up share = S * min(1, hours / d), with d = the lesser of the Minimum Run Time rounded up to an hour and 24 hours;
+          the rest of S goes to the adjacent period of the next Operating Day.
+        units: "q_da in MWh for the hour; mw in MW for the hour; p_da in $/MWh; offer and mcp in $/MW; the rest in $"
+        sign: >-
+          A is negative, a payment to the Market Participant, or zero. q_da is negative for output,
+          so energy revenue is negative. Costs are positive.
+        params:
+          intervals_per_hour: 1
+          reserve_products: [regulation-up, regulation-down, spinning, supplemental]
+          start_up_rounding: up
+          start_up_max_hours: 24
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.6.1
+            date: 2012-08-31
+            pages: "660-662"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "scenarios 1 to 3: payments of $16,500, $1,000 and $2,450, and $0 for the last two periods"
+            carried_over: "Written before the market opened. The terms it uses (start-up, transition, no-load, energy and four reserves against revenue, floored at zero for the period) are the same in section 4.5.8.12 of edition 116."
+          - document: SPP Integrated Marketplace Protocols 23, section 4.5.8.12
+            date: 2014-12-04
+            pages: "271-272"
+            url: https://www.spp.org/documents/23693/integrated%20marketplace%20protocols%2023.pdf
+            reproduces: "start-up split only: $10,000 over a 10-hour minimum run, $2,000 before midnight and $8,000 after"
+            carried_over: "A whole number of hours, so rounding does not matter. The split is the same in edition 116 (PDF p. 340)."
+        notes:
+          - "The rule is older than this start date. Edition 100 (2023-10-16, PDF pp. 326-349) has the same core formula, but the editions between were not compared. Edition 23 (2014) rounded the Minimum Run Time down; 100 and 116 round it up. The day of that change was not found."
+          - "Not checked by any example: regulation mileage, ramp and uncertainty amounts, product substitution, combined cycle buy-back and avoided self-commitment cost. The function takes them as dollar inputs."
+          - "Not encoded: the revenue rule for a commitment extended only to honor its Minimum Run Time (term d), storage withdrawals, and which hours and start-ups are eligible."
+
+      - effective_from: 2026-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Settlements Calculation Guide
+          revision: 3.1
+          revision_date: 2026-09-18
+          section: "2.6.12"
+          pages: "95-119"
+          url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+          opened: 2026-12-28
+        formula: >-
+          A = -max(0, C + sum over eligible hours of (cost + revenue)), for each SPP Balancing Authority Area.
+          cost = no-load + energy offer cost of the cleared MWh + sum over reserves of mw * offer + other cost.
+          revenue = p_da * q_da - sum over reserves of mw * mcp + other amounts.
+          C = eligible start-up share + transition + RUC remainder - avoided self-commitment cost.
+          Start-up share = S * min(1, hours / d), with d = the lesser of the Minimum Run Time rounded up to an hour and 24 hours;
+          the rest of S goes to the adjacent period of the next Operating Day.
+        units: "q_da in MWh for the hour; mw in MW for the hour; p_da in $/MWh; offer and mcp in $/MW; the rest in $"
+        sign: >-
+          A is negative, a payment to the Market Participant, or zero. q_da is negative for output,
+          so energy revenue is negative. Costs are positive.
+        params:
+          intervals_per_hour: 1
+          reserve_products: [regulation-up, regulation-down, spinning, supplemental]
+          start_up_rounding: up
+          start_up_max_hours: 24
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.6.1
+            date: 2012-08-31
+            pages: "660-662"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "scenarios 1 to 3: payments of $16,500, $1,000 and $2,450, and $0 for the last two periods"
+            carried_over: "Written before the market opened. The terms it uses (start-up, transition, no-load, energy and four reserves against revenue, floored at zero for the period) are the same in section 2.6.12 of the Guide. No newer example was found."
+          - document: SPP Integrated Marketplace Protocols 23, section 4.5.8.12
+            date: 2014-12-04
+            pages: "271-272"
+            url: https://www.spp.org/documents/23693/integrated%20marketplace%20protocols%2023.pdf
+            reproduces: "start-up split only: $10,000 over a 10-hour minimum run, $2,000 before midnight and $8,000 after"
+            carried_over: "A whole number of hours, so rounding does not matter. The split is the same in the Guide (PDF pp. 99-100)."
+        notes:
+          - "Start date: the Guide's revision history dates its go-live edition for the RTO Expansion Project 2026-04-01 (PDF p. 816). The core formula and the start-up split are those of Protocols 116 plus the area index."
+          - "Not checked by any example: regulation mileage, ramp and uncertainty amounts, product substitution, combined cycle buy-back and avoided self-commitment cost. The function takes them as dollar inputs."
+          - "Not encoded: the revenue rule for a commitment extended only to honor its Minimum Run Time (term d), storage withdrawals, and which hours and start-ups are eligible."
+
+  - id: spp.uplift.ruc-make-whole
+    name: RUC make whole payment, one Resource, one eligibility period
+    versions:
+
+      - effective_from: 2026-01-23
+        effective_to: 2026-03-31
+        from_basis: earliest-source
+        source:
+          document: SPP Integrated Marketplace Protocols
+          revision: 116
+          revision_date: 2026-01-23
+          section: "4.5.9.8"
+          pages: "563-599"
+          url: https://www.spp.org/Documents/75791/Integrated%20Marketplace%20Protocols%20116.zip
+          opened: 2026-12-28
+        formula: >-
+          A = -max(0, C + sum over eligible Dispatch Intervals i of (cost[i] + revenue[i] - disallowed[i])).
+          cost[i] = (no-load - day-ahead no-load + energy offer cost of the metered MW - day-ahead offer cost of min(metered, cleared)
+          + sum over reserves of (mw * offer - min(mw, da_mw) * da_offer)) / 12 + other cost.
+          revenue[i] = (p_rt * min(0, q_rt - q_da) - sum over reserves of max(0, mw - da_mw) * mcp) / 12 + other amounts.
+          C = eligible start-up share + transition - avoided self-commitment cost.
+          Start-up share = S * min(1, intervals / d), with d = the lesser of the hours of RUC commitment within the Minimum Run Time
+          times 12, rounded down to an interval, and 288; the rest of S goes to the adjacent period that follows.
+        units: "q_rt, q_da, mw, da_mw in MW; p_rt in $/MWh; offer, da_offer, mcp in $/MW per hour; no-load and energy offer cost in $/h; the rest in $"
+        sign: >-
+          A is negative, a payment to the Market Participant, or zero. q_rt and q_da are negative for
+          output, so energy revenue is negative. Costs and disallowed costs are positive.
+        params:
+          intervals_per_hour: 12
+          reserve_products: [regulation-up, regulation-down, spinning, supplemental]
+          start_up_rounding: down
+          start_up_max_hours: 24
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.6.2
+            date: 2012-08-31
+            pages: "663-664, 666-667, 670-673"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "scenarios 1, 3, 5 and 6: payments of $1,925, $633, $3,200 and $9,160, with prices that move inside the hour. Scenario 6 subtracts printed disallowed costs in 13 intervals"
+            carried_over: "Written before the market opened. The terms it uses (start-up, transition, no-load, energy and four reserves net of the day-ahead position, out-of-merit and regulation adjustments) are the same in section 4.5.9.8 of edition 116."
+          - document: SPP Integrated Marketplace Protocols 23, section 4.5.9.8
+            date: 2014-12-04
+            pages: "386"
+            url: https://www.spp.org/documents/23693/integrated%20marketplace%20protocols%2023.pdf
+            reproduces: "start-up split only: $12,000 over a 10-hour minimum run, $2,400 before midnight and $9,600 after"
+            carried_over: "The whole minimum run is a RUC commitment, so today's wording gives the same 120 intervals (edition 116, PDF p. 567)."
+        notes:
+          - "The rule is older than this start date. Edition 100 (2023-10-16, PDF pp. 537-572) has the same core formula, but the editions between were not compared."
+          - "Disallowed costs (uninstructed deviation, Manual control mode, raised minimum limit) are an input. Scenario 6 checks that they are subtracted. It does not check how SPP works them out: the desired quantities behind its printed amounts come from a random function in SPP's spreadsheet (PDF pp. 672-673)."
+          - "Not checked by any example: mileage, ramp and uncertainty amounts, product substitution, combined cycle buy-back and avoided self-commitment cost."
+          - "Not encoded: a cancelled start, the revenue rule for a commitment extended only to honor its Minimum Run Time (term n), storage withdrawals, and which intervals and start-ups are eligible."
+
+      - effective_from: 2026-04-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: SPP Integrated Marketplace Settlements Calculation Guide
+          revision: 3.1
+          revision_date: 2026-09-18
+          section: "2.7.8"
+          pages: "345-384"
+          url: https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip
+          opened: 2026-12-28
+        formula: >-
+          A = -max(0, C + sum over eligible Dispatch Intervals i of (cost[i] + revenue[i] - disallowed[i])), for each SPP Balancing Authority Area.
+          cost[i] = (no-load - day-ahead no-load + energy offer cost of the metered MW - day-ahead offer cost of min(metered, cleared)
+          + sum over reserves of (mw * offer - min(mw, da_mw) * da_offer)) / 12 + other cost.
+          revenue[i] = (p_rt * min(0, q_rt - q_da) - sum over reserves of max(0, mw - da_mw) * mcp) / 12 + other amounts.
+          C = eligible start-up share + transition - avoided self-commitment cost.
+          Start-up share = S * min(1, intervals / d), with d = the lesser of the hours of RUC commitment within the Minimum Run Time
+          times 12, rounded down to an interval, and 288; the rest of S goes to the adjacent period that follows.
+        units: "q_rt, q_da, mw, da_mw in MW; p_rt in $/MWh; offer, da_offer, mcp in $/MW per hour; no-load and energy offer cost in $/h; the rest in $"
+        sign: >-
+          A is negative, a payment to the Market Participant, or zero. q_rt and q_da are negative for
+          output, so energy revenue is negative. Costs and disallowed costs are positive.
+        params:
+          intervals_per_hour: 12
+          reserve_products: [regulation-up, regulation-down, spinning, supplemental]
+          start_up_rounding: down
+          start_up_max_hours: 24
+        status: verified
+        examples:
+          - document: SPP Integrated Marketplace Protocols 11.1, Appendix F, section 3.6.2
+            date: 2012-08-31
+            pages: "663-664, 666-667, 670-673"
+            url: https://www.spp.org/documents/17960/integrated%20marketplace%20protocols%2011%201.pdf
+            reproduces: "scenarios 1, 3, 5 and 6: payments of $1,925, $633, $3,200 and $9,160, with prices that move inside the hour. Scenario 6 subtracts printed disallowed costs in 13 intervals"
+            carried_over: "Written before the market opened. The terms it uses (start-up, transition, no-load, energy and four reserves net of the day-ahead position, out-of-merit and regulation adjustments) are the same in section 2.7.8 of the Guide. No newer example was found."
+          - document: SPP Integrated Marketplace Protocols 23, section 4.5.9.8
+            date: 2014-12-04
+            pages: "386"
+            url: https://www.spp.org/documents/23693/integrated%20marketplace%20protocols%2023.pdf
+            reproduces: "start-up split only: $12,000 over a 10-hour minimum run, $2,400 before midnight and $9,600 after"
+            carried_over: "The whole minimum run is a RUC commitment, so today's wording gives the same 120 intervals (Guide, PDF pp. 349-350)."
+        notes:
+          - "Start date: the Guide's revision history dates its go-live edition for the RTO Expansion Project 2026-04-01 (PDF p. 816). The core formula and the start-up split are those of Protocols 116 plus the area index."
+          - "Disallowed costs (uninstructed deviation, Manual control mode, raised minimum limit) are an input. Scenario 6 checks that they are subtracted. It does not check how SPP works them out: the desired quantities behind its printed amounts come from a random function in SPP's spreadsheet (PDF pp. 672-673)."
+          - "Not checked by any example: mileage, ramp and uncertainty amounts, product substitution, combined cycle buy-back and avoided self-commitment cost."
+          - "Not encoded: a cancelled start, the revenue rule for a commitment extended only to honor its Minimum Run Time (term n), storage withdrawals, and which intervals and start-ups are eligible."

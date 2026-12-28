@@ -18,14 +18,23 @@ from usgrid.settlement import SegmentInterval as Interval
 ENERGY = "pjm.energy.two-settlement"
 BOR = "pjm.uplift.balancing-operating-reserve-credit"
 DA_OR = "pjm.uplift.day-ahead-operating-reserve-credit"
+BOR_CHARGE = "pjm.uplift.balancing-operating-reserve-charge"
+DA_CHARGE = "pjm.uplift.day-ahead-operating-reserve-charge"
+WI_DEV = "pjm.uplift.withdrawal-injection-deviation"
+GEN_DEV = "pjm.uplift.generator-deviation"
+
+
+def _pjm_rules():
+    """PJM's part of the table. Other markets have their own rules and tests."""
+    return {k: vs for k, vs in rules.load_rules().items() if k.startswith("pjm.")}
 
 
 # ------------------------------------------------------------------ the table
 
 
 def test_table_loads_with_a_citation_for_every_version():
-    table = rules.load_rules()
-    assert set(table) == {ENERGY, BOR, DA_OR}
+    table = _pjm_rules()
+    assert set(table) == {ENERGY, BOR, DA_OR, BOR_CHARGE, DA_CHARGE, WI_DEV, GEN_DEV}
     for versions in table.values():
         for v in versions:
             assert v.market == "pjm"
@@ -36,8 +45,16 @@ def test_table_loads_with_a_citation_for_every_version():
 
 
 def test_statuses_say_what_is_verified():
-    status = {k: {v.status for v in vs} for k, vs in rules.load_rules().items()}
-    assert status == {ENERGY: {"verified"}, BOR: {"verified"}, DA_OR: {"unverified"}}
+    status = {k: {v.status for v in vs} for k, vs in _pjm_rules().items()}
+    assert status == {
+        ENERGY: {"verified"},
+        BOR: {"verified"},
+        DA_OR: {"unverified"},
+        BOR_CHARGE: {"verified"},
+        DA_CHARGE: {"unverified"},
+        WI_DEV: {"unverified"},
+        GEN_DEV: {"unverified"},
+    }
 
 
 @pytest.mark.parametrize(
@@ -48,6 +65,11 @@ def test_statuses_say_what_is_verified():
         (BOR, date(2022, 9, 30)),  # reserve price formation, Rev 88
         (BOR, date(2026, 11, 30)),  # Rev 105
         (DA_OR, date(2021, 8, 31)),  # fast-start offset, Rev 85
+        (DA_CHARGE, date(2020, 10, 31)),  # up-to congestion transactions pay uplift, EL14-37
+        (WI_DEV, date(2018, 3, 31)),
+        (WI_DEV, date(2018, 10, 31)),  # internal bilaterals out, ER18-86-002
+        (WI_DEV, date(2020, 10, 31)),
+        (GEN_DEV, date(2018, 3, 31)),
     ],
 )
 def test_versions_switch_overnight_on_the_break_date(rule_id, last_day):
@@ -390,3 +412,196 @@ def test_day_ahead_operating_reserve_offset_follows_the_rule_text():
         credit(3000, 2000, on=date(2021, 9, 1))
     with pytest.raises(ValueError, match="does not take"):
         credit(3000, 2000, on=date(2021, 8, 31), balancing_target=400)
+
+
+# ------------------------------------------------------------------ the charge side of uplift
+
+# PJM Market Monitor, State of the Market Reports, section 4. A year's charges in $ and MWh by
+# region, and the average rates the Monitor prints for one MWh. PJM sets rates every day, so
+# this checks which MWh each cost is divided by and how the regional rates add up, not a bill.
+# 2019: Table 4-31 (PDF p. 20), Table 4-35 (p. 23), rates in Tables 4-32 and 4-33 (p. 21).
+# 2020: Table 4-31 (PDF p. 21), Table 4-35 (p. 24), rates in Table 4-33 (p. 23).
+# 2021: Table 4-33 (PDF p. 22), Table 4-37 (p. 25), rates in Tables 4-34 and 4-35 (p. 24).
+MONITOR_YEARS = [
+    pytest.param(
+        date(2019, 12, 31),
+        {"RTO": 45.3e6, "East": 2.3e6, "West": 0.8e6},
+        {"RTO": 154_353e3, "East": 77_490e3, "West": 75_664e3},
+        {"East": 0.323, "West": 0.303},
+        id="2019-deviation",
+    ),
+    pytest.param(
+        date(2019, 12, 31),
+        {"RTO": 19.1e6, "East": 1.4e6, "West": 0.6e6},
+        {"RTO": 804_803e3, "East": 382_582e3, "West": 422_221e3},
+        {"East": 0.027, "West": 0.025},
+        id="2019-reliability",
+    ),
+    pytest.param(
+        date(2020, 12, 31),
+        {"RTO": 45.9e6, "East": 3.9e6, "West": 0.5e6},
+        {"RTO": 164_551e3, "East": 78_556e3, "West": 85_004e3},
+        {"East": 0.329, "West": 0.285},
+        id="2020-deviation",
+    ),
+    pytest.param(
+        date(2020, 12, 31),
+        {"RTO": 23.2e6, "East": 3.7e6, "West": 0.3e6},
+        {"RTO": 782_875e3, "East": 368_364e3, "West": 414_510e3},
+        {"East": 0.040, "West": 0.030},
+        id="2020-reliability",
+    ),
+    pytest.param(
+        date(2021, 12, 31),
+        {"RTO": 88.7e6, "East": 6.0e6, "West": 1.0e6},
+        {"RTO": 217_861e3, "East": 100_194e3, "West": 114_946e3},
+        {"East": 0.467, "West": 0.416},
+        id="2021-deviation",
+    ),
+    pytest.param(
+        date(2021, 12, 31),
+        {"RTO": 57.3e6, "East": 4.9e6, "West": 0.6e6},
+        {"RTO": 803_908e3, "East": 385_016e3, "West": 418_892e3},
+        {"East": 0.084, "West": 0.073},
+        id="2021-reliability",
+    ),
+]
+
+
+@pytest.mark.parametrize(("day", "credits", "pjm_mwh", "published"), MONITOR_YEARS)
+def test_market_monitor_average_rate_paid_by_one_mwh(day, credits, pjm_mwh, published):
+    """One MWh in the East or West pays the RTO rate plus its region's rate.
+
+    The published charges are rounded to $0.1 million and the published rates to $0.001. The
+    tolerance is what that rounding allows. In the East the RTO rate alone falls outside it, so
+    those cases show that the regional rate is added. The West's rate is small: its 2020
+    reliability rate ($0.0007) is lost in the rounding.
+    """
+    for region, rate in published.items():
+        one = s.pjm_balancing_operating_reserve_charge(
+            credits, {"RTO": 1, region: 1}, pjm_mwh, on=day
+        )
+        rounding = 0.05e6 / pjm_mwh["RTO"] + 0.05e6 / pjm_mwh[region] + 0.0005
+        assert one.total == pytest.approx(rate, abs=rounding)
+        if region == "East":
+            assert one.charges["RTO"] != pytest.approx(rate, abs=rounding)
+
+
+def test_regional_charges_add_up_to_the_credits():
+    """Our own numbers: two members, one in each region, plus an export in neither."""
+    credits = {"RTO": 1000, "East": 90}
+    pjm = {"RTO": 100, "East": 30, "West": 60}
+    members = [{"RTO": 30, "East": 30}, {"RTO": 60, "West": 60}, {"RTO": 10}]
+    day = date(2026, 12, 1)
+    totals = [
+        s.pjm_balancing_operating_reserve_charge(credits, m, pjm, on=day).total for m in members
+    ]
+    assert totals == pytest.approx([390, 600, 100])
+    assert sum(totals) == pytest.approx(1090)
+
+
+def test_regional_charge_refuses_inputs_that_cannot_be_right():
+    """Our own numbers. The RTO row has to include the East and West rows."""
+    charge = s.pjm_balancing_operating_reserve_charge
+    day = date(2026, 12, 1)
+    with pytest.raises(ValueError, match="South"):
+        charge({"South": 1}, {"RTO": 1}, {"RTO": 1}, on=day)
+    with pytest.raises(ValueError, match="member_mwh: RTO must include"):
+        charge({"RTO": 1}, {"East": 1}, {"RTO": 1}, on=day)
+    with pytest.raises(ValueError, match="West has credits but no MWh"):
+        charge({"West": 1}, {"RTO": 1}, {"RTO": 1}, on=day)
+    with pytest.raises(rules.NoRuleInForce):
+        charge({"RTO": 1}, {"RTO": 1}, {"RTO": 1}, on=date(2017, 5, 31))
+
+
+# No published example works the MWh below, so these tests check the code against the rule text
+# with our own numbers. They do not show that PJM gets the same result.
+
+
+def test_day_ahead_charge_base_gains_up_to_congestion_in_november_2020():
+    """Manual 28 Rev 76 PDF pp. 50-51 and Rev 105 section 5.3.1, PDF p. 66. Our own numbers."""
+    charge = s.pjm_day_ahead_operating_reserve_charge
+    member = {"demand": 60, "decrement": 30, "export": 10}
+    pjm = {"demand": 900, "decrement": 60, "export": 40}
+    assert charge(500, member, pjm, on=date(2020, 10, 31)) == pytest.approx(50)
+    with pytest.raises(ValueError, match="up-to-congestion"):
+        charge(500, {"up-to-congestion": 50}, pjm, on=date(2020, 10, 31))
+    pjm |= {"up-to-congestion": 270, "load-response": 20}
+    day = date(2020, 11, 1)
+    assert charge(500, {"up-to-congestion": 50}, pjm, on=day) == pytest.approx(20)
+    assert charge(500, {"demand": 60, "load-response": 10}, pjm, on=day) == pytest.approx(20)
+    with pytest.raises(ValueError, match="positive"):
+        charge(500, member, {}, on=day)
+
+
+def test_withdrawal_deviation_is_absolute_in_each_interval():
+    """Manual 28 Rev 105 section 5.3.2.4, PDF p. 70. Our own numbers.
+
+    Load is 12 MW over the schedule for half the hour and 12 MW under it for the other half. An
+    hourly value nets to zero; five-minute intervals give 12 MWh. In a reserve shortage only the
+    half above the schedule counts.
+    """
+    day_ahead = {"demand": 90, "decrement": 10}
+    load = [112] * 6 + [88] * 6
+    deviation = s.pjm_withdrawal_deviation
+    assert deviation(day_ahead, [100], on=date(2018, 3, 31)) == 0
+    assert deviation(day_ahead, load, on=date(2018, 4, 1)) == pytest.approx(12)
+    short = deviation(day_ahead, load, on=date(2026, 12, 1), shortage=[True] * 12)
+    assert short == pytest.approx(6)
+    with pytest.raises(ValueError, match="12 interval"):
+        deviation(day_ahead, [100], on=date(2018, 4, 1))
+
+
+def test_what_counts_as_a_deviation_follows_the_date():
+    """Manual 28 Rev 105 sections 5.3.2.4 and 5.3.2.5, PDF pp. 70-71. Our own numbers."""
+    withdrawal, injection = s.pjm_withdrawal_deviation, s.pjm_injection_deviation
+    idle = [0] * 12
+    for kind, first, last in [
+        ("internal-bilateral", date(2018, 4, 1), date(2018, 10, 31)),
+        ("up-to-congestion", date(2020, 11, 1), date(2026, 12, 1)),
+    ]:
+        assert withdrawal({kind: 10}, idle, on=first) == pytest.approx(10)
+        assert withdrawal({kind: 10}, idle, on=last) == pytest.approx(10)
+    for day in (date(2018, 11, 1), date(2026, 12, 1)):
+        with pytest.raises(ValueError, match="internal-bilateral"):
+            withdrawal({"internal-bilateral": 10}, idle, on=day)
+        with pytest.raises(ValueError, match="internal-bilateral"):
+            injection({"internal-bilateral": 10}, idle, on=day)
+    with pytest.raises(ValueError, match="up-to-congestion"):
+        withdrawal({"up-to-congestion": 10}, idle, on=date(2020, 10, 31))
+    with pytest.raises(ValueError, match="up-to-congestion"):
+        injection({"up-to-congestion": 10}, idle, on=date(2020, 11, 1))
+    reduced = {"demand": 100, "load-response": 10}
+    assert withdrawal(reduced, [90] * 12, on=date(2026, 12, 1)) == 0
+
+
+@pytest.mark.parametrize(("day", "n"), [(date(2017, 10, 17), 1), (date(2020, 11, 1), 12)])
+def test_cleared_increment_offer_is_a_deviation(day, n):
+    """PJM filing ER18-86-000, 2017-10-17, footnote 24, PDF p. 7: a cleared 10 MW INC with 0 MW in
+    real time.
+
+    PJM says it is a deviation and gives no MWh. Ten MWh for the hour is our reading.
+    """
+    assert s.pjm_injection_deviation({"increment": 10}, [0] * n, on=day) == 10
+
+
+def test_the_increment_offer_statement_is_cited_to_the_filing_that_makes_it():
+    """It is PJM's sentence in ER18-86-000. FERC's order 172 FERC 61,046 does not contain it."""
+    note = rules.rule(WI_DEV, on=date(2026, 12, 1)).status_note
+    assert "ER18-86-000" in note and "61,046" not in note
+
+
+def test_generator_deviation_thresholds():
+    """Manual 28 Rev 76 PDF pp. 51-52 and Rev 105 section 5.3.2.3, PDF p. 69. Our own numbers."""
+    deviation = s.pjm_generator_deviation
+    day = date(2026, 12, 1)
+    assert deviation([105] * 12, [100] * 12, on=day) == 0  # 5% of the reference: not counted
+    assert deviation([106] * 12, [100] * 12, on=day) == pytest.approx(6)
+    assert deviation([94] * 6 + [106] * 6, [100] * 12, on=day) == pytest.approx(6)
+    assert deviation([110] * 5 + [100] * 7, [100] * 12, on=day) == 0  # 4.2 MWh, below 5
+    assert deviation([110] * 6 + [100] * 6, [100] * 12, on=day) == pytest.approx(5)
+    assert deviation([110] * 12, [None] * 6 + [100] * 6, on=day) == pytest.approx(5)
+    assert deviation([0] * 12, [50] * 12, on=day) == pytest.approx(50)  # tripped
+    assert deviation([110], [100], on=date(2018, 3, 31)) == 10
+    with pytest.raises(ValueError, match="1 interval"):
+        deviation([110] * 12, [100] * 12, on=date(2018, 3, 31))

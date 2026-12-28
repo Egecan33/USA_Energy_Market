@@ -18,7 +18,7 @@ from typing import Any
 
 import yaml
 
-MARKETS = ("pjm",)
+MARKETS = ("pjm", "miso", "spp", "isone")
 STATUSES = ("verified", "unverified")
 FROM_BASES = ("rule-change", "earliest-source")
 
@@ -36,7 +36,7 @@ class Source:
     """The text a rule version was read from. `opened` is the day we read the URL."""
 
     document: str
-    revision: int
+    revision: int | float
     revision_date: date
     section: str
     pages: str

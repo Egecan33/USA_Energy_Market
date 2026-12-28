@@ -1,0 +1,488 @@
+# ISO-NE settlement rules, dated and cited. Same fields as pjm.yaml.
+#
+# The functions that read these params are in usgrid.settlement_isone, the tests in
+# tests/test_usgrid_rules_isone.py and the explanation in docs/settlement-rules-isone.md.
+#
+# Most of the formulas are in the tariff, not in a manual. Manual M-28 has numbered revisions; from
+# 2017 it points to Market Rule 1 for energy and to its Appendix F for NCPC. Tariff sheets and
+# filings have no revision number, so `revision` holds their date as yyyymmdd: 20261101 is the
+# sheet effective 2026-11-01. The docket is in `document`.
+#
+# NCPC is Net Commitment Period Compensation, ISO-NE's uplift. Supply is positive and load
+# negative. A positive result is a credit to the participant, a negative one a charge.
+
+market: isone
+
+rules:
+
+  - id: isone.energy.two-settlement
+    name: Two-settlement energy, day-ahead position plus real-time deviation at one location
+    versions:
+
+      - effective_from: 2003-03-01
+        effective_to: 2017-02-28
+        from_basis: rule-change
+        source:
+          document: ISO New England Manual M-28, Market Rule 1 Accounting
+          revision: 59
+          revision_date: 2015-12-15
+          section: "3.1.4, 3.1.5, 3.2"
+          pages: "42-48"
+          url: https://www.iso-ne.com/static-assets/documents/2017/02/m28_market-rule-1-accounting_rev59_20151215.pdf
+          opened: 2026-12-28
+        formula: "S = q_da * p_da + (q_rt - q_da) * p_rt, one hour at a time"
+        units: "q_da, q_rt in MWh per hour; p_da, p_rt in $/MWh; S in $"
+        sign: >-
+          Generation, imports and INCs are positive MW; load, exports and DECs are negative MW.
+          Positive S is a credit to the participant, negative S a charge. A cleared INC or DEC has
+          q_rt = 0.
+        params:
+          intervals_per_hour: 1
+        status: verified
+        examples:
+          - document: "ISO New England, Settlements Issues Forum Q4 2016"
+            date: 2016-12-08
+            pages: "16-19"
+            url: https://www.iso-ne.com/static-assets/documents/2016/12/2016q4_sif_presentation.pdf
+            reproduces: "the hourly way: 50 MWh at $36 for $1,800, a day-ahead sale of $4,000 with a -$1,800 deviation, and -$1,800 of load"
+        notes:
+          - "Start date: Manual M-28 took effect on 2003-03-01 (Revision 67, PDF p. 41). Its revision history lists no change to this formula up to Revision 59 (PDF pp. 41-59)."
+          - "p is the full LMP. The manual states the energy, congestion and loss components as three lines with the same MWh."
+          - "At the external interface with 15-minute scheduling, real-time energy settled in 15-minute intervals before 2017-03-01 (ER16-1838 redline, PDF p. 211: https://www.iso-ne.com/static-assets/documents/2016/06/er16-1838-000.pdf). The function does not cover that interface in this period."
+
+      - effective_from: 2017-03-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Manual M-28, Market Rule 1 Accounting
+          revision: 67
+          revision_date: 2026-09-01
+          section: "2.1.1, 2.2.1"
+          pages: "9-10"
+          url: https://www.iso-ne.com/static-assets/documents/100039/manual_28_revision_rev67_effective_09012026.pdf
+          opened: 2026-12-28
+        formula: "S = q_da * p_da + sum over the hour's 12 intervals i of (q_rt[i] - q_da) * p_rt[i] / 12"
+        units: "q_da in MWh for the hour, the same MW in every interval; q_rt[i] in MW; p_da, p_rt[i] in $/MWh; S in $"
+        sign: >-
+          Generation, imports and INCs are positive MW; load, exports and DECs are negative MW.
+          Positive S is a credit to the participant, negative S a charge. A cleared INC or DEC has
+          q_rt = 0.
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: "ISO New England Internal Market Monitor, An Overview of New England's Wholesale Electricity Markets"
+            date: 2025-05-23
+            pages: "35-36"
+            url: https://www.iso-ne.com/static-assets/documents/100023/imm-markets-primer.pdf
+            reproduces: "load, DEC, dispatchable load and generator: day-ahead and real-time lines, and the real-time total of -$200"
+          - document: "ISO New England, Settlements Issues Forum Q4 2016"
+            date: 2016-12-08
+            pages: "16-19, 21, 44"
+            url: https://www.iso-ne.com/static-assets/documents/2016/12/2016q4_sif_presentation.pdf
+            reproduces: "one hour with prices from $25 to $47: $2,100, -$1,500, -$1,800, $1,650 and $600"
+            carried_over: "ISO-NE published it twelve weeks early to show the five-minute settlement that began on 2017-03-01"
+        notes:
+          - "The formula is in Market Rule 1, sections III.3.1 and III.3.2.1 (sheets effective 2026-11-01, ER26-105-000, PDF pp. 120-127: https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf). The manual sections cited here state the quantities and point there."
+          - "Start date: ISO-NE's list of closed projects dates Subhourly Real-Time Settlement, ER16-1838, to 2017-03-01 (PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The list calls its dates estimated earliest effective dates; the filing asks for the same day (PDF p. 2)."
+          - "q_rt[i] is the Metered Quantity For Settlement, rule isone.energy.metered-quantity."
+          - "MWh times the published hourly average LMP is not the settlement when both move inside the hour. ISO-NE's own example gives $1,800 that way and $2,100 by interval."
+          - "From 2025-03-01 cleared physical supply is also paid the Forecast Energy Requirement Price on its day-ahead MWh (section III.3.2.1(q)(4), PDF pp. 129-130). That is a separate line and is not in S."
+          - "The primer prints $3,375 for an import of 100 MWh at $45. The product is $4,500, so that line and the day-ahead total that contains it are not used."
+
+  - id: isone.energy.metered-quantity
+    name: Metered Quantity For Settlement, the five-minute MW behind an hourly meter reading
+    versions:
+
+      - effective_from: 2017-03-01
+        effective_to: 2017-07-31
+        from_basis: rule-change
+        source:
+          document: ISO New England and NEPOOL, Sub-Hourly Settlement revisions to Market Rule 1, ER16-1838-000 (clean sheets)
+          revision: 20160602
+          revision_date: 2016-06-02
+          section: "III.3.2.1.1"
+          pages: "475-476"
+          url: https://www.iso-ne.com/static-assets/documents/2016/06/er16-1838-000.pdf
+          opened: 2026-12-28
+        formula: >-
+          With telemetry t[i], its hourly average T and the hourly meter reading M:
+          if |T - M| > 0.20 * |M| and |T - M| > 10 MW, q[i] = M, a flat profile;
+          otherwise q[i] = t[i] * M / T.
+          Without telemetry, q[i] = M.
+        units: "t[i], T, q[i] in MW; M in MWh for the hour"
+        sign: "Same sign as the meter reading: positive for generation, negative for load."
+        params:
+          intervals_per_hour: 12
+          variance_ratio: 0.20
+          variance_mw: 10
+          five_minute_meter_data: false
+        status: verified
+        examples:
+          - document: "ISO New England, Settlements Issues Forum Q4 2016"
+            date: 2016-12-08
+            pages: "12-13, 19"
+            url: https://www.iso-ne.com/static-assets/documents/2016/12/2016q4_sif_presentation.pdf
+            reproduces: "telemetry averaging 40 MW scaled by 1.125 to a 45 MWh reading, a second hour with factor 1.00, and flat load"
+            carried_over: "ISO-NE published it twelve weeks early to show the profiling that began on 2017-03-01"
+        notes:
+          - "Start date: the same project as five-minute settlement, 2017-03-01 (closed projects list, PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf)."
+          - "Both limits must be passed for a flat profile. No published example fails the test, so the switch to a flat profile is checked against the text only."
+          - "External interfaces use the scheduled value adjusted for curtailment, not this formula."
+
+      - effective_from: 2017-08-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Sections 1 to 12 (ER26-105-000)
+          revision: 20261101
+          revision_date: 2026-11-01
+          section: "III.3.2.1.1"
+          pages: "131-132"
+          url: https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf
+          opened: 2026-12-28
+        formula: >-
+          With five-minute revenue meter data m[i]: q[i] = m[i].
+          With an hourly meter reading M, telemetry t[i] and its hourly average T:
+          if |T - M| > 0.20 * |M| and |T - M| > 10 MW, q[i] = M, a flat profile;
+          otherwise q[i] = t[i] * M / T.
+          Without telemetry, and for load with an hourly meter, q[i] = M.
+        units: "m[i], t[i], T, q[i] in MW; M in MWh for the hour"
+        sign: "Same sign as the meter reading: positive for generation, negative for load."
+        params:
+          intervals_per_hour: 12
+          variance_ratio: 0.20
+          variance_mw: 10
+          five_minute_meter_data: true
+        status: verified
+        examples:
+          - document: "ISO New England, Settlements Issues Forum Q4 2016"
+            date: 2016-12-08
+            pages: "12-13, 19"
+            url: https://www.iso-ne.com/static-assets/documents/2016/12/2016q4_sif_presentation.pdf
+            reproduces: "telemetry averaging 40 MW scaled by 1.125 to a 45 MWh reading, a second hour with factor 1.00, and flat load"
+            carried_over: "the 2017-08-01 change added five-minute meter data and left the telemetry profile as it was"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates Enable Subhourly Revenue Quality Metering Submittals, ER17-1706, to 2017-08-01 (PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The filing shows the added text (PDF p. 14: https://www.iso-ne.com/static-assets/documents/2017/05/mr1_rev_5-minute_rqm_data.pdf)."
+          - "The current text says the telemetry is adjusted by a scale factor without defining it. The 2016 text defines it as the hourly meter reading over the hourly average telemetry."
+          - "Both limits must be passed for a flat profile. No published example fails the test, so the switch to a flat profile is checked against the text only."
+          - "A Continuous Storage Facility takes the test on the net of its generator and its load. Demand response has its own calculation. External interfaces use the scheduled value adjusted for curtailment."
+
+  - id: isone.ncpc.day-ahead-credit
+    name: Day-ahead NCPC credit, one generator, one settlement period of contiguous cleared hours
+    versions:
+
+      - effective_from: 2014-12-03
+        effective_to: 2025-02-28
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F (sheets in part 2 of the NCPC filing for sub-hourly settlement)
+          revision: 20161227
+          revision_date: 2016-12-27
+          section: "III.F.2.1"
+          pages: "112-114"
+          url: https://www.iso-ne.com/static-assets/documents/2016/12/part_2_of_two-part_filing_of_ncpc_revisions_shs.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, sum over the period's hours of cost[h] - revenue[h]).
+          cost = energy offer at the cleared MW + start-up share + no-load; revenue = cleared MW * p_da.
+          Fast start generator below its Maximum Number of Daily Starts: sum over hours of max(0, cost[h] - revenue[h]).
+        units: "cleared MW per hour; p_da in $/MWh; costs, revenues and credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          ancillary_services: false
+        status: verified
+        examples:
+          - document: "ISO New England, DASI conforming changes filing, testimony on day-ahead NCPC"
+            date: 2024-08-27
+            pages: "27-28"
+            url: https://www.iso-ne.com/static-assets/documents/100014/dasi_conforming_changes.pdf
+            reproduces: "four hours with net revenue of -$125, -$125, $100 and $100: credit $50"
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "101-103"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "credits of $0 and $340 for a slow unit, $30 and $340 by the hour for a fast start unit, and $0 when a self-schedule joins the two commitments"
+            carried_over: "ISO-NE published it six months early to show the credits that began on 2014-12-03"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates NCPC Payments and Energy Market Offer Flexibility to 2014-12-03 (PDF p. 10: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The Internal Market Monitor also dates the new rules to December 2014 (2015 Annual Markets Report, PDF pp. 22, 95: https://www.iso-ne.com/static-assets/documents/2016/05/2015_imm_amr_final_5_25_2016.pdf)."
+          - "The start-up fee is spread equally over the hours from the start of the commitment to the end of the commitment period in which the minimum run time expires."
+          - "A self-scheduled hour has no start-up or no-load cost, and its energy up to the Economic Minimum Limit is costed at the Energy Offer Floor, -$150/MWh in the example."
+          - "The daily-starts condition is in this December 2016 text but not in the sheets filed on 2015-09-24 (PDF p. 230: https://www.iso-ne.com/static-assets/documents/2015/09/er15-2716-000_fast_start.pdf). No document we opened dates it. Before it, every fast start hour was settled on its own."
+          - "The example date of the 2014 deck is the last-modified date of the PDF file."
+
+      - effective_from: 2025-03-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F, NCPC Accounting (ER26-105-000)
+          revision: 20261101
+          revision_date: 2026-11-01
+          section: "III.F.2.1"
+          pages: "10-13"
+          url: https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, sum over the period's hours of cost[h] - revenue[h]).
+          cost = energy offer at the cleared MW + start-up share + no-load + ancillary service offer price * award.
+          revenue = cleared MW * (p_da + FER price) + day-ahead ancillary services credit.
+          Fast start generator below its Maximum Number of Daily Starts, or continuous storage:
+          sum over hours of max(0, cost[h] - revenue[h]).
+        units: "cleared MW and awards per hour; p_da and the FER (Forecast Energy Requirement) price in $/MWh; costs, revenues and credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          ancillary_services: true
+        status: verified
+        examples:
+          - document: "ISO New England, DASI conforming changes filing, testimony on day-ahead NCPC"
+            date: 2024-08-27
+            pages: "33-35"
+            url: https://www.iso-ne.com/static-assets/documents/100014/dasi_conforming_changes.pdf
+            reproduces: "ten-minute spinning reserve cost of $50 and revenue of $60, and a credit that falls from $50 to $30 with $5 an hour of net reserve revenue"
+            carried_over: "the filing explains the rule that began on 2025-03-01"
+        notes:
+          - "Start date: ISO-NE's project page gives operating date 2025-03-01 for day-ahead ancillary services (https://www.iso-ne.com/participate/support/participant-readiness-outlook/day-ahead-ancillary-services-initiative). The tariff change itself is dated 2025-02-28, the day the offers for 2025-03-01 were due (closed projects list, PDF p. 5: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf)."
+          - "No published example has an FER price above zero, so that term is checked against the text only."
+          - "The settlement period is still set by cleared energy. Hours with an ancillary award but no energy are outside it."
+          - "In a self-scheduled hour the energy up to the Economic Minimum Limit is costed at the lower of the Energy Offer Floor and the day-ahead LMP (section III.F.1(b), PDF p. 6)."
+
+  - id: isone.ncpc.real-time-commitment-credit
+    name: Real-time commitment NCPC credit, one generator, one settlement period of contiguous operation
+    versions:
+
+      - effective_from: 2014-12-03
+        effective_to: 2016-01-31
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F (sheets in the fast-start pricing filing, ER15-2716-000)
+          revision: 20150924
+          revision_date: 2015-09-24
+          section: "III.F.2.2.2"
+          pages: "230-233"
+          url: https://www.iso-ne.com/static-assets/documents/2015/09/er15-2716-000_fast_start.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = sum over commitment periods of max(0, cost - revenue) in the part with minimum run time
+          + (max(0, largest running total of net revenue) - final total of net revenue) over the remaining hours.
+          cost = energy offer at min(metered, EDP) + start-up share + no-load.
+          revenue = p_rt * min(metered, EDP), or p_rt * metered when no dispatch credit applies and p_rt >= 0,
+          + the amount by which dispatch revenue exceeds dispatch cost.
+          Fast start generator: sum over hours of max(0, cost - revenue).
+        units: "metered output and EDP (Economic Dispatch Point) in MWh per hour; p_rt in $/MWh; costs, revenues and credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 1
+          day_ahead_hours_excluded: false
+          fast_start_by_hour: true
+          opportunity_cost_credits: false
+        status: verified
+        examples:
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "96-99, 105, 107-110"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "slow units: $400, $180 + $70 and $120 + $0 + $10; a fast start unit by the hour: $40 and $160; an energy cost of $1,110 on two different offers"
+            carried_over: "ISO-NE published it six months early to show the credits that began on 2014-12-03"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates NCPC Payments and Energy Market Offer Flexibility to 2014-12-03 (PDF p. 10: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The Internal Market Monitor also dates the new rules to December 2014 (2015 Annual Markets Report, PDF pp. 22, 95: https://www.iso-ne.com/static-assets/documents/2016/05/2015_imm_amr_final_5_25_2016.pdf)."
+          - "In this period a unit scheduled day-ahead could collect both the day-ahead and the real-time credit for the same commitment (2015 Annual Markets Report, PDF p. 22)."
+          - "The start-up fee is spread equally over the hours from release for dispatch to the end of the commitment period in which the minimum run time expires."
+          - "Two offers can make up the energy cost: up to the Economic Minimum Limit the one used to commit the unit, above it the one used to dispatch it (section III.F.1(a), PDF p. 225). `offer` has to be that combined cost."
+          - "In a self-scheduled hour start-up, no-load and the energy cost up to the Economic Minimum Limit are $0, and revenue on that energy is left out."
+          - "The cited sheets also show, underlined, a revenue term for Rapid Response Pricing Opportunity Cost credits. The filing asked for it from 2017-03-31, so it is not part of this version."
+          - "The example date is the last-modified date of the PDF file."
+
+      - effective_from: 2016-02-01
+        effective_to: 2017-02-28
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F (existing text in the redline of the sub-hourly settlement filing, ER16-1838-000)
+          revision: 20160602
+          revision_date: 2016-06-02
+          section: "III.F.2.2.2"
+          pages: "253-257"
+          url: https://www.iso-ne.com/static-assets/documents/2016/06/er16-1838-000.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = sum over commitment periods of max(0, cost - revenue) in the part with minimum run time
+          + (max(0, largest running total of net revenue) - final total of net revenue) over the remaining hours.
+          cost = energy offer at min(metered, EDP) + start-up share + no-load.
+          revenue = p_rt * min(metered, EDP), or p_rt * metered when no dispatch credit applies and p_rt >= 0,
+          + the amount by which dispatch revenue exceeds dispatch cost.
+          In an hour with a day-ahead commitment, start-up, no-load and the energy cost up to the Economic Minimum
+          Limit are $0, and revenue on that energy counts only if positive. Fast start generators are exempt from this.
+          Fast start generator: sum over hours of max(0, cost - revenue).
+        units: "metered output and EDP (Economic Dispatch Point) in MWh per hour; p_rt in $/MWh; costs, revenues and credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 1
+          day_ahead_hours_excluded: true
+          fast_start_by_hour: true
+          opportunity_cost_credits: false
+        status: verified
+        examples:
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "96-99, 105, 107-110"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "slow units: $400, $180 + $70 and $120 + $0 + $10; a fast start unit by the hour: $40 and $160; an energy cost of $1,110 on two different offers"
+            carried_over: "the 2016-02-01 change only touches hours with a day-ahead commitment, and these examples are read as having none"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates NCPC Modifications to 2016-02-01 (PDF p. 9: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The Internal Market Monitor says the revised rules, ER16-250-000, went into effect in February 2016 (2015 Annual Markets Report, PDF p. 22: https://www.iso-ne.com/static-assets/documents/2016/05/2015_imm_amr_final_5_25_2016.pdf)."
+          - "No published example works an hour with a day-ahead commitment, so that part is checked against the text only."
+          - "The day-ahead exception does not apply to the cost of a restart that ISO-NE asks for after a trip."
+          - "Two offers can make up the energy cost: up to the Economic Minimum Limit the one used to commit the unit, above it the one used to dispatch it (section III.F.1(a), PDF p. 248). `offer` has to be that combined cost."
+          - "In a self-scheduled hour start-up, no-load and the energy cost up to the Economic Minimum Limit are $0, and revenue on that energy is left out."
+
+      - effective_from: 2017-03-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F, NCPC Accounting (ER26-105-000)
+          revision: 20261101
+          revision_date: 2026-11-01
+          section: "III.F.2.2.2"
+          pages: "14-22"
+          url: https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = sum over commitment periods of max(0, cost - revenue) in the part with minimum run time
+          + (max(0, largest running total of net revenue) - final total of net revenue) over the remaining intervals.
+          Per five-minute interval, with $/h amounts divided by 12:
+          cost = energy offer at min(metered, EDP) + start-up share + no-load.
+          revenue = p_rt * min(metered, EDP), or p_rt * metered when no dispatch credit applies and p_rt >= 0,
+          + the amount by which dispatch revenue exceeds dispatch cost
+          + dispatch lost opportunity cost and Rapid Response Pricing Opportunity Cost credits.
+          In an hour with a day-ahead commitment, start-up, no-load and the energy cost up to the Economic Minimum
+          Limit are $0, and revenue on that energy counts only if positive. Fast start generators are exempt from this.
+        units: "metered output and EDP (Economic Dispatch Point) in MW; p_rt in $/MWh; start-up share and no-load in $/h; credits in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+          day_ahead_hours_excluded: true
+          fast_start_by_hour: false
+          opportunity_cost_credits: true
+        status: verified
+        examples:
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "96-99, 107-110"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "slow units, each hour held flat over 12 intervals: $400, $180 + $70 and $120 + $0 + $10; an energy cost of $1,110 on two different offers"
+            carried_over: "the two-part formula is the same in the current sheets; only the interval changed, and these examples are read as having no day-ahead commitment"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates Subhourly Real-Time Settlement, ER16-1838, and NCPC Modifications for Sub-Hourly Settlement, ER17-680, to 2017-03-01 (PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf)."
+          - "The hour-by-hour credit for fast start generators ended on this date: ER16-1838 strikes section III.F.2.2.2.6 (redline, PDF p. 257: https://www.iso-ne.com/static-assets/documents/2016/06/er16-1838-000.pdf). They now use the same two-part formula."
+          - "ISO-NE's calculation summary, version 8.0, effective 2026-11-01, states the same formula with $/h amounts divided by 12 (PDF pp. 4-6: https://www.iso-ne.com/static-assets/documents/2017/02/rt_ncpc_calculation_summary.pdf)."
+          - "No published example has prices that move inside the hour, a day-ahead commitment or an opportunity cost credit. Those parts are checked against the text only."
+          - "While an offered ramp rate holds the EDP up, the cost MW is capped at the output the unit should have ramped down to, not at the EDP (section III.F.2.2.2.2.1(a), PDF p. 15). The closed projects list dates that change to 2017-12-01, ER17-2569. The function does not work it out."
+          - "The day-ahead exception does not apply to the start-up fee of a restart that ISO-NE asks for after a trip."
+          - "Two offers can make up the energy cost: up to the Economic Minimum Limit the one used to commit the unit, above it the one used to dispatch it (section III.F.1(a), PDF p. 5). `offer` has to be that combined cost."
+          - "In a self-scheduled interval start-up, no-load and the energy cost up to the Economic Minimum Limit are $0, and revenue on that energy is left out."
+
+  - id: isone.ncpc.real-time-dispatch-credit
+    name: Real-time dispatch NCPC credit, one generator dispatched above its Economic Dispatch Point
+    versions:
+
+      - effective_from: 2014-12-03
+        effective_to: 2017-02-28
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F (sheets in the fast-start pricing filing, ER15-2716-000)
+          revision: 20150924
+          revision_date: 2015-09-24
+          section: "III.F.2.2.3"
+          pages: "233-234"
+          url: https://www.iso-ne.com/static-assets/documents/2015/09/er15-2716-000_fast_start.pdf
+          opened: 2026-12-28
+        formula: >-
+          In each hour with metered > EDP and DDP > EDP: credit = max(0, cost - revenue).
+          cost = energy offer from EDP up to min(metered, DDP).
+          revenue = p_rt * (metered - EDP), or p_rt * (min(metered, DDP) - EDP) when p_rt < 0.
+        units: "metered output, EDP (Economic Dispatch Point) and DDP (Desired Dispatch Point) in MWh per hour; p_rt in $/MWh; credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 1
+        status: verified
+        examples:
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "96-99"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "8 MW dispatched above the EDP at a $50 offer and a $49 price: credit $8; an energy cost of $450 on a sloped offer"
+            carried_over: "ISO-NE published it six months early to show the credits that began on 2014-12-03"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates NCPC Payments and Energy Market Offer Flexibility to 2014-12-03 (PDF p. 10: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf)."
+          - "In this period the revenue also takes in part of the regulation opportunity cost of a unit on regulation. The function leaves that out, so do not use it for regulating hours."
+          - "Hours before release for dispatch and after release for shutdown are left out."
+          - "The published case has output equal to the DDP. Output above the DDP and negative prices are checked against the text only."
+
+      - effective_from: 2017-03-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F, NCPC Accounting (ER26-105-000)
+          revision: 20261101
+          revision_date: 2026-11-01
+          section: "III.F.2.2.1(b), III.F.2.2.3"
+          pages: "13-14, 22-25"
+          url: https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf
+          opened: 2026-12-28
+        formula: >-
+          In each five-minute interval with metered > EDP and DDP > EDP: credit = max(0, cost - revenue) / 12.
+          cost = energy offer from EDP up to min(metered, DDP), in $/h.
+          revenue = p_rt * (metered - EDP), or p_rt * (min(metered, DDP) - EDP) when p_rt < 0.
+        units: "metered output, EDP (Economic Dispatch Point) and DDP (Desired Dispatch Point) in MW; p_rt in $/MWh; credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: "ISO New England, Complete Summary of NCPC Redesign for Out-of-Merit Operation to Address Offer Flexibility"
+            date: 2014-06-04
+            pages: "96-99"
+            url: https://www.iso-ne.com/static-assets/documents/stlmnts/qrtly_stlmnts_mtrls/ncpc_redesign_pmts.pdf
+            reproduces: "8 MW dispatched above the EDP at a $50 offer and a $49 price, held flat over 12 intervals: credit $8; an energy cost of $450 on a sloped offer"
+            carried_over: "the formula is the same in the current sheets; only the interval changed"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates Subhourly Real-Time Settlement, ER16-1838, to 2017-03-01 (PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf)."
+          - "The current sheets set the credit to zero in an interval in which the generator provided regulation. The December 2016 sheets still counted part of the regulation opportunity cost as revenue. No document we opened dates the change, so do not use the function for regulating intervals."
+          - "Intervals before release for dispatch and after release for shutdown are left out."
+          - "The published case has output equal to the DDP. Output above the DDP and negative prices are checked against the text only."
+
+  - id: isone.ncpc.dispatch-lost-opportunity-cost-credit
+    name: Real-time dispatch lost opportunity cost NCPC credit, one generator, one five-minute interval
+    versions:
+
+      - effective_from: 2017-03-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: ISO New England Market Rule 1, Appendix F, NCPC Accounting (ER26-105-000)
+          revision: 20261101
+          revision_date: 2026-11-01
+          section: "III.F.2.2.1(c), III.F.2.2.5"
+          pages: "14, 25-27"
+          url: https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf
+          opened: 2026-12-28
+        formula: >-
+          credit = max(0, best - actual - Rapid Response Pricing Opportunity Cost credit), per five-minute interval.
+          profit(q) = (p_rt * q - energy offer at q) / 12.
+          best = profit(EDP) + reserve revenue at the EDP.
+          actual = max(profit(metered), profit(DDP)) + settled reserve MW * reserve clearing price / 12.
+        units: "metered output, EDP (Economic Dispatch Point) and DDP (Desired Dispatch Point) in MW; prices in $/MWh; energy offer in $/h; credit in $"
+        sign: "Positive is paid to the generator. Never negative."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: "ISO New England, NCPC Modifications for Subhourly Settlement (NEPOOL Markets Committee item A4, PowerPoint)"
+            date: 2016-09-13
+            pages: "8"
+            url: https://www.iso-ne.com/static-assets/documents/2016/09/a4_presentation_ncpc_modifications_subhourly_settlement.pptx
+            reproduces: "a unit ramping from 100 to 75 MW at a $30 price: best profit $104, actual $94, credit $10, all rounded to the dollar"
+            carried_over: "ISO-NE published it before the filing to show the credit that began on 2017-03-01"
+        notes:
+          - "Start date: ISO-NE's list of closed projects dates NCPC Modifications for Sub-Hourly Settlement, ER17-680, to 2017-03-01 (PDF p. 8: https://www.iso-ne.com/static-assets/documents/100006/closed_market_design_projects.pdf). The credit first appears in that filing (PDF pp. 121-122: https://www.iso-ne.com/static-assets/documents/2016/12/part_2_of_two-part_filing_of_ncpc_revisions_shs.pdf)."
+          - "The example has no reserve revenue and no Rapid Response Pricing credit. Those terms are checked against the text only. Its page number is a slide number."
+          - "The credit is zero in an interval in which the unit was postured or provided regulation. The function does not test that."

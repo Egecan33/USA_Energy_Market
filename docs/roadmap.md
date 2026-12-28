@@ -30,9 +30,9 @@ market data, and the tools in the products lane turn that data into decisions pe
 
 | Lane | Item | Done when |
 |---|---|---|
-| 1 | Settlement rule tables in `src/usgrid/rules/`: PJM two-settlement and the balancing uplift credit are in (2026-12-28); uplift charges and other markets are next | Each rule reproduces a published PJM example as a test |
+| 1 | Settlement rule tables in `src/usgrid/rules/`: PJM energy, uplift credits and charges, and MISO, SPP and ISO-NE energy and make-whole rules are in (2026-12-28); lost opportunity cost and the other markets are next | Each rule reproduces a published PJM example as a test |
 | 1 | Publish `usgrid` to PyPI with docs and the learning tour | `pip install usgrid` runs `usgrid tour` |
-| 2 | Battery arbitrage backtester: day-ahead and real-time energy plus ancillary services, by node | A dispatch optimizer replays a historical year and matches a hand-checked day |
+| 2 | Battery arbitrage backtester: day-ahead and real-time energy plus ancillary services, by node (energy done 2026-12-28; ancillary services are open) | A dispatch optimizer replays a historical year and matches a hand-checked day |
 | 2 | Day-ahead to real-time spread monitor across ISOs | Spread distributions by node and hour, refreshed daily |
 | 3 | Host the dashboard on GitHub Pages | A public URL serves the English lessons and calculators |
 
