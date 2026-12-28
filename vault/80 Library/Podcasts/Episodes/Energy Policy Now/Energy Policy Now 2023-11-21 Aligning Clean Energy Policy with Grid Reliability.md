@@ -67,7 +67,7 @@ It separates two questions that are often mixed: whether there is enough capacit
   > you have enough entities that have signed up for what are called firm transmission contracts
 - Firm pipeline contracts did not protect all gas users in the storm of the 2022-23 winter: wells froze, production fell, and even holders of firm capacity were curtailed. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t001307|Energy Policy Now 13:07]]; fact, high confidence)
   > that's because there were production challenges at the wellhead
-- Many US electric systems are expected to move from summer to winter peaks as heating electrifies, which would make existing winter gas supply problems worse unless planning changes. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t001307|Energy Policy Now 13:07]]; forecast, medium confidence)
+- Many US electric systems are expected to move from summer to winter peaks through the energy transition, which could make existing winter gas supply problems worse unless planning changes. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t001307|Energy Policy Now 13:07]]; forecast, medium confidence)
   > a lot of these electric systems are going to start to become [[Winter Peaking|winter peaking]] systems
 - Planning to a [[Planning Reserve Margin|reserve margin]] worked when most plants were dispatchable and similar. It is no longer sufficient when renewables vary, batteries run down and gas plants may lack fuel, because uncertainty now sits in supply as well as load. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t002105|Energy Policy Now 21:05]]; mechanism, high confidence)
   > just making sure that you have what you need to meet load plus a little bit more, no longer sufficient
@@ -79,7 +79,7 @@ It separates two questions that are often mixed: whether there is enough capacit
   > we still need gas to be produced, we still need sufficient pipeline capacity to transport that gas
 - Fully replacing gas in balancing the US grid will take some new technology, such as hydrogen, longer-duration storage or geothermal, beyond the batteries and load shifting already expected, says Kelli Joseph. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t001520|Energy Policy Now 15:20]]; opinion, medium confidence)
   > to get to the point where we fully can replace gas, we really need some kind of new technology
-- US regional grid operators publish transition studies showing what resource mix would keep state policy targets reliable, but no process links those studies to the bodies that set the targets. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t002534|Energy Policy Now 25:34]]; fact, medium confidence)
+- US regional grid operators publish transition studies showing what resource mix would keep state policy targets reliable, but the link between those studies and the bodies that set policy is still missing, says Joseph, who sees California's joint inquiry, where the grid operator helps shape policy, as a useful model. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t002534|Energy Policy Now 25:34]]; fact, medium confidence)
   > what's missing still is the link between those analyses, those studies and the entities that are actually setting policies
 - New York had, by late 2023, opened a proceeding on the dispatchable zero-emission resources needed to complete its transition, since studies show a gap even in a system of mostly renewables and storage. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t002851|Energy Policy Now 28:51]]; fact, high confidence)
   > you still have a gap between those resources and what's needed to enable the reliable transition
@@ -87,6 +87,8 @@ It separates two questions that are often mixed: whether there is enough capacit
   > we have concerns about the timing of the assumptions in here
 - US power markets have never really been able to rely on prices alone to meet reliability targets; they have needed an added mechanism such as a [[Capacity Market|capacity market]] or an [[Operating Reserve Demand Curve|operating reserve demand curve]]. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t003304|Energy Policy Now 33:04]]; mechanism, medium confidence)
   > we've never really been able to rely on prices alone to meet reliability targets
+- NERC is looking at which ancillary and other grid reliability services renewables can provide, and Joseph says the timing FERC has set for working this out is the early 2030s. (Kelli Joseph, [[Energy Policy Now 2023-11-21 Aligning Clean Energy Policy with Grid Reliability (Transcript)#^t001520|Energy Policy Now 15:20]]; fact, medium confidence)
+  > The timing that FERC has set for them to figure that out is in the early 2030s
 
 ## Numbers
 
@@ -115,6 +117,7 @@ It separates two questions that are often mixed: whether there is enough capacit
 
 - [[Resource Adequacy]]
 - [[Operating Reliability]]
+- [[Ancillary Service]]
 - [[Planning Reserve Margin]]
 - [[Loss of Load Expectation]]
 - [[Operating Reserve]]

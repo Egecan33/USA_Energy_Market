@@ -38,7 +38,7 @@ In December 2017 the [[US Department of Energy|Department of Energy]] had asked 
 
 ## Why It Matters
 
-It is a plain explanation, from the operator itself, of why an electricity price can fall below the cost of units needed to serve load, and of what changes when those units may set it. The trade is visible in the numbers: a modest cut in [[Uplift|uplift]] against a much larger rise in energy payments, which consumers would bear and generators receive. Bresler was arguing for his own organization's proposal, and no consumer or independent economist was on air. This is a 2017 record, so later rule changes are not reflected.
+It is a plain explanation, from the operator itself, of why an electricity price can fall below the cost of units needed to serve load, and of what changes when those units may set it. The trade is visible in the numbers: a modest cut in [[Uplift|uplift]] against a much larger rise in energy payments, which would add to generator revenues. Bresler was arguing for his own organization's proposal, and no consumer or independent economist was on air. This is a 2017 record, so later rule changes are not reflected.
 
 ## Episode Map
 
@@ -87,6 +87,10 @@ It is a plain explanation, from the operator itself, of why an electricity price
   > you can look at that as the flexible resource today being penalized for being flexible
 - Other US grid operators had introduced extended LMP for inflexible but fast-responding units by 2017, but some economists held that it was not understood well enough for the market-wide use PJM planned. (Christina Simeone, [[Energy Policy Now 2017-12-12 Grid Operator PJM Talks Details of Energy Price Formation (Transcript)#^t003055|Energy Policy Now 30:55]]; fact, medium confidence)
   > some economists believe that extended LMP is not yet well enough understood for the kind of wide-scale implementation envisioned by PJM
+- Asked whether extended LMP is understood well enough for market-wide use, Bresler answers that other grid operators have used it successfully and cut uplift, and that Harvard's [[William Hogan]] wrote a letter of support for PJM's paper. (Stu Bresler, [[Energy Policy Now 2017-12-12 Grid Operator PJM Talks Details of Energy Price Formation (Transcript)#^t003155|Energy Policy Now 31:55]]; opinion, medium confidence)
+  > other [[Independent System Operator|ISOs]] and [[Regional Transmission Organization|RTOs]] have already started down this path and have done so successfully
+- PJM's 2017 price formation proposal also includes enhanced [[Scarcity Pricing|shortage pricing]], which Bresler mentions only in passing near the end. (Stu Bresler, [[Energy Policy Now 2017-12-12 Grid Operator PJM Talks Details of Energy Price Formation (Transcript)#^t003359|Energy Policy Now 33:59]]; fact, high confidence)
+  > part of our proposal as well is enhanced shortage pricing
 
 ## Numbers
 

@@ -175,3 +175,4 @@ It gives an oil analyst the terms needed to read freight: rates are a [[Signal E
 - Can freight on routes such as CPC be used as a leading indicator of exports, and by how many days?
 - How far would an end to sanctions raise compliant tanker demand once the order book, which McGee sizes at 6 to 7 million b/d of crude, is delivered?
 - How much of a freight spike near Hormuz reflects real risk and how much is owners waiting for higher rates?
+- Is part of the talk missing from the transcript? The show notes promise Worldscale, the Baltic Exchange benchmarks and the major trade routes, and McGee refers to routes he mentioned earlier, but the transcript does not contain that discussion.

@@ -71,7 +71,9 @@ It is a compact list of who is adding [[Permian Basin|Permian]] [[Natural Gas Li
   > brought a second phase online in 2026, boosting total throughput to 350,000 barrels per day
 - [[ExxonMobil]] acquired a 40% interest in Enterprise's Bahia NGL system, tying one of the Permian's largest producers to dedicated downstream takeaway. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000838|RBN Energy Blogcast 8:38]]; fact, high confidence)
   > later acquired a 40% ownership interest in the system
-- Permian NGL takeaway was very tight in 2024 and has since loosened with the start of [[Targa Resources|Targa]]'s Daytona and Enterprise's Bahia pipelines. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000948|RBN Energy Blogcast 9:48]]; fact, high confidence)
+- [[Targa Resources|Targa]]'s Speedway NGL pipeline is designed for an initial capacity of roughly 500,000 barrels per day and can be expanded to about 1 million barrels per day. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000838|RBN Energy Blogcast 8:38]]; fact, high confidence)
+  > with expansion capability to about 1 million barrels per day
+- Permian NGL takeaway was very tight in 2024 and has since loosened with the start of Targa's Daytona and Enterprise's Bahia pipelines. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000948|RBN Energy Blogcast 9:48]]; fact, high confidence)
   > takeaway capacity was very tight in 2024 but has since loosened
 - New NGL pipelines do not eliminate infrastructure risk; they shift part of it from basin takeaway to downstream fractionation and export capacity on the [[US Gulf Coast|Gulf Coast]]. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000948|RBN Energy Blogcast 9:48]]; opinion, medium confidence)
   > Y-grade pipeline additions do not eliminate infrastructure risk
@@ -108,6 +110,8 @@ It is a compact list of who is adding [[Permian Basin|Permian]] [[Natural Gas Li
   > another 7 BCF per day of incremental capacity expected to be added across the Permian by 2029
 - [ ] The BANGL pipeline expansion to 300,000 barrels per day will be online in the fourth quarter of 2026. **Deadline:** 2026-12-31. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000726|RBN Energy Blogcast 7:26]])
   > an expansion to 300,000 barrels per day expected online in Q4 2026
+- [ ] The BANGL system's extension to Texas City will be online in 2028. **Deadline:** 2028. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000726|RBN Energy Blogcast 7:26]])
+  > Texas City extension expected online in 2028
 - [ ] [[Targa Resources|Targa]] will finish the Speedway NGL pipeline in the third quarter of 2027, by the company's own expectation. **Deadline:** 2027-09-30. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000838|RBN Energy Blogcast 8:38]])
   > Targa said it expects to finish its work on the line in Q327
 - [ ] Enterprise will expand the Bahia NGL pipeline from 600,000 to 1 million barrels per day in the fourth quarter of 2027. **Deadline:** 2027-12-31. (Lisa Scheidler, [[RBN Energy Blogcast 2026-10-05 Movin’ On – The Infrastructure That Keeps Permian NGLs Flowing (Transcript)#^t000838|RBN Energy Blogcast 8:38]])

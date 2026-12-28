@@ -89,6 +89,8 @@ Kann, who invests in early-stage companies at Energy Impact Partners, argues tha
   > In 2013, we built nearly 4,000 miles of high voltage transmission in the United States
 - Pushback against data centers is reaching the power infrastructure around them: Allsup heard people near an Indiana project object to the roads needed to build substations, not just to the data center itself. (Maeve Allsup, [[Catalyst with Shayle Kann 2026-06-25 How data centers are complicating transmission expansion (Transcript)#^t002200|Catalyst with Shayle Kann 22:00]]; fact, medium confidence)
   > all of the roads that will need to be built to build these substations, not just the data center itself
+- FERC is considering, through an advance notice of proposed rulemaking, how to make data centers cover all of the grid upgrade costs they need. Allsup says it is still open whether FERC and PJM will change how PJM allocates transmission costs. (Maeve Allsup, [[Catalyst with Shayle Kann 2026-06-25 How data centers are complicating transmission expansion (Transcript)#^t001841|Catalyst with Shayle Kann 18:41]]; fact, medium confidence)
+  > how to make sure that data centers can cover 100% of the grid upgrade costs that they need
 
 ## Numbers
 

@@ -83,7 +83,7 @@ It explains how a political decision on one project can reach the price of unrel
   > in Texas has gone down 82% the last two years right because batteries have taken the volatility
 - Engineering and construction contractors Shah spoke with at the September 2025 RE+ show all said they were fully booked through 2026 and short of workers such as electricians, laborers and operating engineers. (Jigar Shah, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t003211|Open Circuit 32:11]]; fact, medium confidence)
   > they are fully booked out through 26
-- Amory Lovins argues that the AI boom will not rescue nuclear power: [[Data Center|data center]] demand is exaggerated, renewables can mostly meet it at lower cost, and new reactors keep arriving years late and over budget. (Stephen Lacey, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t003540|Open Circuit 35:40]]; opinion, medium confidence)
+- Amory Lovins argues that the AI boom will not rescue nuclear power, as Lacey summarizes him: [[Data Center|data center]] demand is real but may be exaggerated, renewables can mostly meet it at lower cost, and new reactors keep arriving years late and over budget. (Stephen Lacey, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t003540|Open Circuit 35:40]]; opinion, medium confidence)
   > He called it a bubble within a bubble
 - Of roughly 150 nuclear companies or projects being floated in 2025, Shah considers only about five or six real, meaning they have commercial contracts, such as [[Google]] with [[Kairos Power|Kairos]] and Ontario Power Generation's four 300 MW reactors at Darlington. (Jigar Shah, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t004317|Open Circuit 43:17]]; opinion, medium confidence)
   > of the 150 names that have been floated I think I named six or five
@@ -126,7 +126,7 @@ It explains how a political decision on one project can reach the price of unrel
 
 - **Routine permit risk travels to the final price:** Investors do not need to see a project canceled to charge more. Doubt about a routine sign-off reaches [[Development Capital|development capital]] first, then the cost of all later capital, and finally the power price a buyer signs. ([[Jigar Shah]], [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t001639|Open Circuit 16:39]])
 - **Contract, finance and offtake filter:** Sort announced projects by whether there is a commercial contract, financing and an [[Power Purchase Agreement|offtake agreement]] underneath. Shah applies it to nuclear and keeps about six of 150 names. (Jigar Shah, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t004317|Open Circuit 43:17]])
-- **Plan slowly, build once:** Citing Bent Flyvbjerg, Shah says large projects should spend about 10% of the budget up front on planning, because rushing into construction is what causes overruns. (Jigar Shah, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t003728|Open Circuit 37:28]])
+- **Plan slowly, build once:** Citing Bent Flyvbjerg, Shah says large projects should spend about 10% of the budget up front, measure several times before cutting once, and not rush into building. (Jigar Shah, [[Open Circuit 2025-09-12 Trump’s offshore wind war shakes investors (Transcript)#^t003728|Open Circuit 37:28]])
 
 ## Predictions
 

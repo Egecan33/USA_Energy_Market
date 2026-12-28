@@ -65,7 +65,7 @@ A signed [[Interconnection|interconnection]] agreement is not the end of the wai
   > I don't think we know yet how much it will fix the Q problem
 - MISO has reformed its [[Interconnection Queue|interconnection queue]] about five or six times, each time raising requirements and the money developers must put in to show that a project is serious. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t002107|The POWER Podcast 21:07]]; fact, high confidence)
   > MISO has gone through Q reform about five or six times and kind of ratcheted up the requirements at each time
-- Interconnection reform has put many requirements on developers and too few on transmission owners, Soholt argues; developers need timely system information and correct models before making major financial decisions. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t002215|The POWER Podcast 22:15]]; opinion, medium confidence)
+- Interconnection reform has put many requirements on developers, while enough cooperation from transmission owners has been missing, Soholt argues; developers need timely system information and correct models before making major financial decisions. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t002215|The POWER Podcast 22:15]]; opinion, medium confidence)
   > the one thing that we hope to have more cooperation with is on the transmission owner side
 - Wind, solar and even storage can be built much faster than major new transmission, so Soholt urges MISO to use bold assumptions about future need in the long-range scenarios it plans around. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t001054|The POWER Podcast 10:54]]; mechanism, high confidence)
   > much more quickly than we can add significant new transmission
@@ -96,7 +96,7 @@ A signed [[Interconnection|interconnection]] agreement is not the end of the wai
 ## Mental Models
 
 - **Everything has to line up:** A project is a set of parallel tasks with expiry dates: land, studies, parts, money and a buyer. A delay in one lets another lapse, so the cost of a slow queue includes work that must be done twice. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t000306|The POWER Podcast 3:06]])
-- **Obligations on one side only:** Raising deposits and proof for applicants does not speed a process that also depends on the grid owner's data and equipment orders. Check which party controls each delay before adding requirements. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t002215|The POWER Podcast 22:15]])
+- **Obligations on one side only:** Reform has raised costs and requirements for applicants, but the process also depends on timely data and equipment from the grid owner. Ask who has control over each thing that needs fixing. (Beth Soholt, [[The POWER Podcast 2024-04-19 159. Navigating the Interconnection Queue Is One of Many Challenges (Transcript)#^t002215|The POWER Podcast 22:15]])
 
 ## Disagreements
 

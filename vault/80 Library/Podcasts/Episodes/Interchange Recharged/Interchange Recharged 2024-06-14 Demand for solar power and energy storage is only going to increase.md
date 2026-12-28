@@ -113,7 +113,7 @@ The California figures show two different levers at work: a purchase order place
 ## Mental Models
 
 - **Fit the incentive to the grid's need and the customer's payback:** Tesfai's test for a customer incentive has two parts: the owner can pay off the system in a reasonable time, and the design rewards what the grid lacks, which in California is supply at the evening [[Net Load|net peak]]. (Leuwam Tesfai, [[Interchange Recharged 2024-06-14 Demand for solar power and energy storage is only going to increase (Transcript)#^t002014|Interchange Recharged 20:14]])
-- **Volume is king, velocity is queen:** When returns are thin, Laughlin expects money to come from the size of the deal flow and the speed at which projects move, not from the margin on any one of them. (Shaun Laughlin, [[Interchange Recharged 2024-06-14 Demand for solar power and energy storage is only going to increase (Transcript)#^t005658|Interchange Recharged 56:58]])
+- **Volume is king, velocity is queen:** With return targets that have to be realistic, Laughlin expects the volume of deals, in storage as well as solar, to drive the market: a pipeline that is large and moves fast gets traction somewhere. (Shaun Laughlin, [[Interchange Recharged 2024-06-14 Demand for solar power and energy storage is only going to increase (Transcript)#^t005658|Interchange Recharged 56:58]])
 
 ## Predictions
 

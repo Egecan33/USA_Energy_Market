@@ -50,8 +50,8 @@ It shows how a permit deadline changes who can finance an [[Liquefied Natural Ga
 
 ## Key Claims
 
-- On April 21, 2023, [[US Department of Energy|DOE]] denied [[Lake Charles LNG]] a second extension of its export deadline and said it would consider extensions only for projects under construction whose delay is caused by circumstances outside their control. (Alex Munton, [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance (Transcript)#^t000635|NGI's Hub & Flow 6:35]]; fact, high confidence)
-  > a new policy statement that sets the rules by which future decisions or future applications will be judged
+- On April 21, 2023, [[US Department of Energy|DOE]] denied [[Lake Charles LNG]] a second extension of its export deadline and said it would consider extensions only for projects under construction whose delay is caused by circumstances outside their control. (Alex Munton, [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance (Transcript)#^t000751|NGI's Hub & Flow 7:51]]; fact, high confidence)
+  > the project is under construction and can demonstrate extenuating circumstances which justify a further extension of time
 - Every DOE permit to export [[Liquefied Natural Gas|LNG]] to countries without a US free trade agreement has the same seven-year deadline to begin production, after which the permit expires. (Alex Munton, [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance (Transcript)#^t000635|NGI's Hub & Flow 6:35]]; mechanism, high confidence)
   > They all have a seven-year deadline by which the LNG project needs to have started production, otherwise the permit expires
 - A large US LNG project without permission to export to non-free trade agreement countries is not commercially viable, because it is shut out of most of the world's LNG importers. (Alex Munton, [[NGI's Hub & Flow 2023-07-14 High Stakes U.S. LNG Projects Face Uncertain Future as DOE Toughens Stance (Transcript)#^t000751|NGI's Hub & Flow 7:51]]; mechanism, high confidence)

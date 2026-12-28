@@ -37,7 +37,7 @@ This episode is sponsored by PowerSecure, which sells [[Microgrid|microgrids]] a
 
 ## Why It Matters
 
-It gives a short checklist for utility programs that pay customers for backup generation or storage: firm assets, multi-year contracts, fuel cover and fast enrollment. The market size and growth figures come from a vendor without a source, and the interview does not discuss costs, local air permits or programs that failed.
+It gives a short checklist for utility programs that pay customers for backup generation or storage: firm assets, multi-year contracts, fuel cover and fast enrollment. The market size and growth figures come from a vendor without a source, and the interview gives no cost figures and does not discuss local air permits or programs that failed.
 
 ## Episode Map
 

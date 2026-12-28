@@ -25,9 +25,9 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Nuclear chemist and author Tim Gregory argues that wind and solar cannot reach net zero alone and that nuclear costs in the West are too high because it stopped building, not because the technology must be expensive.
+> Sellafield scientist and author Tim Gregory argues that wind and solar cannot reach net zero alone and that nuclear costs in the West are too high because it stopped building, not because the technology must be expensive.
 
-[[The POWER Podcast]] · 2025-08-21 · Guests: [[Tim Gregory]] (Nuclear chemist and author of Going Nuclear, Sellafield) · [Listen](https://soundcloud.com/user-755104578/197-debunking-nuclear-powers-biggest-misconceptions-and-why-its-needed-today) · [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)|Transcript]]
+[[The POWER Podcast]] · 2025-08-21 · Guests: [[Tim Gregory]] (Laboratory scientist and author of Going Nuclear, Sellafield) · [Listen](https://soundcloud.com/user-755104578/197-debunking-nuclear-powers-biggest-misconceptions-and-why-its-needed-today) · [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)|Transcript]]
 
 ## Summary
 
@@ -74,7 +74,7 @@ It collects the main pro-nuclear arguments in quotable form, together with the p
   > it's about four times less carbon intensive than solar power
 - Large upfront costs of nuclear plants are spread over very long lives: many European reactors are more than 40 years old, and some US plants have licenses extended to 80 years. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t001655|The POWER Podcast 16:55]]; fact, high confidence)
   > In the US, some have just had their licenses extended up to 80 years
-- Small modular reactors could be 80 to 95% factory-built and assembled on site in one or two years, which would lower their price through mass production, but no country has yet achieved that. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t001835|The POWER Podcast 18:35]]; mechanism, high confidence)
+- Small modular reactors could be 80 to 95% factory-built and assembled on site in one or two years, which would lower their price through mass production, but no country has yet achieved that. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t001835|The POWER Podcast 18:35]]; mechanism, medium confidence)
   > no nation has yet achieved the dream of mass production for nuclear reactors
 - Gregory rates public acceptance as one of the biggest hurdles to nuclear power, because voters who support it will elect politicians who act on it. He adds that overregulation is probably a problem too. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t002211|The POWER Podcast 22:11]]; opinion, medium confidence)
   > of course overregulation probably is one as well
@@ -106,7 +106,7 @@ It collects the main pro-nuclear arguments in quotable form, together with the p
 
 ## Mental Models
 
-- **Divide the footprint by the output:** Judge a power source by emissions, waste or deaths [[Per-Unit Voltage|per unit]] of energy delivered over its life, not by the total from building it. A large plant has a big construction footprint and a very large output. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t001520|The POWER Podcast 15:20]])
+- **Divide the footprint by the output:** Judge a power source by its carbon emissions [[Per-Unit Voltage|per unit]] of energy delivered, not by the total from building it. A large plant has a big construction footprint and a very large output. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t001520|The POWER Podcast 15:20]])
 - **Building skill decays when you stop:** Reactor costs fall when many are built in a row and rise when a country pauses for decades. A high first cost after a pause measures lost practice as well as the technology. (Tim Gregory, [[The POWER Podcast 2025-08-21 197. Debunking Nuclear Power’s Biggest Misconceptions and Why It’s Needed (Transcript)#^t002825|The POWER Podcast 28:25]])
 
 ## Predictions

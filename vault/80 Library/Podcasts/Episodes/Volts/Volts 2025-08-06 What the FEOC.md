@@ -91,6 +91,8 @@ It explains the design logic behind foreign entity rules from people who wrote t
   > we're sunsetting financial support to really important clean energy sectors
 - Roberts says the sourcing rules apply only to clean energy: a type of natural gas drill bit comes almost entirely from China, at about 99% of supply by his account, and faces no such restriction. (David Roberts, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0057|Volts ¶57]]; fact, low confidence)
   > China has like 99% of the supply chain for this particular kind of drill bit
+- Munilla says the only way to build diversified critical mineral and clean technology supply chains over the next ten years is with allies and partners, far beyond the G7, and that trade policy, financial incentives and public investment have to be aligned with that goal. (Isabel Munilla, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0094|Volts ¶94]]; opinion, medium confidence)
+  > working with allies and partners to create these supply chains to diversify in many, many ways
 
 ## Numbers
 
@@ -106,7 +108,7 @@ It explains the design logic behind foreign entity rules from people who wrote t
 ## Mental Models
 
 - **Match the stick to the carrot:** A sourcing restriction on a subsidy changes behavior only while the subsidy is worth more than the cost of proving compliance. Raise the burden or the clawback risk too far and firms give up the subsidy, so the restriction works as a repeal. (Jake Higdon, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0048|Volts ¶48]])
-- **Three different supply chain dangers:** Roberts separates a global shock that stops all trade, concentration that creates single points of failure and deliberate use of dependence as a weapon. Each calls for a different amount of domestic supply, so it helps to ask which one a policy is meant to address. (David Roberts, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0011|Volts ¶11]])
+- **Three different supply chain dangers:** Roberts separates a global shock that stops all trade, concentration that creates single points of failure and deliberate use of dependence as a weapon. How much domestic supply is needed against the first two is open to argument, he says, and he doubts the third. (David Roberts, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0011|Volts ¶11]])
 - **Run the playbook in reverse:** China took technologies invented in the US and scaled them up. A country that is behind can do the same through licenses and joint work, so rules that forbid learning from the leader can lock in the gap. (Jake Higdon, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0082|Volts ¶82]])
 
 ## Predictions

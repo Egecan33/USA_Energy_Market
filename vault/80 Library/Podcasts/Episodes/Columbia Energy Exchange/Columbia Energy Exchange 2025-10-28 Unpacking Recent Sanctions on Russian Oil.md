@@ -45,7 +45,7 @@ It gives a way to judge an oil sanction by its mechanics: who is named, whether 
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000018|untimed]] **Precedent and evasion:** Mitrova points to Gazprom Neft's recovery, parallel payment networks and the [[Shadow Fleet|shadow fleet]].
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000027|untimed]] **Is the market complacent:** Sternoff adds up Indian, Chinese state, Turkish and pipeline volumes that could be at risk.
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000036|untimed]] **A loose market gives room:** An expected winter surplus could absorb a disruption for a few quarters.
-- [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000041|untimed]] **How Russia would respond:** Mitrova expects renamed exporters and lower well use, not a deliberate cut.
+- [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000041|untimed]] **How Russia would respond:** Mitrova expects renamed exporters and perhaps lower well use, not a deliberate cut.
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000044|untimed]] **A better design:** Nephew compares designations with the 2012 to 2013 Iran approach of import cuts plus bank pressure.
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000052|untimed]] **The Trump and Putin [[Signal Energy|signal]]:** The step is read as negotiating leverage with room to escalate, tied to China and India.
 - [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000100|untimed]] **[[Effective Spare Capacity|Spare capacity]]:** Real spare capacity sits mainly in Saudi Arabia and the UAE, and Russia may be short of its own quota.
@@ -83,7 +83,7 @@ It gives a way to judge an oil sanction by its mechanics: who is named, whether 
   > somewhere between two to four and a half million barrels per day on a Q4 '25 and Q1 '26 basis
 - For most of 2025 the expected oil surplus did not show up in the market because China absorbed most of it into strategic stocks; by late October [[Backwardation|backwardation]] had nearly gone. (Daniel Sternoff, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000036|Columbia Energy Exchange untimed]]; fact, medium confidence)
   > most of the surplus has been absorbed into China that has been building strategic stocks
-- Russia is unlikely to cut output on purpose to lift prices, because its 2020 cuts showed that restoring production is difficult and costly in Russian geology; Mitrova expects wells to run at low use and exports to continue under other company names. (Tatiana Mitrova, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000041|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
+- Russia is unlikely to cut output on purpose to lift prices, because its 2020 cuts showed that restoring production is difficult and costly in Russian geology; Mitrova says companies might run wells at 20% to 30% instead of stopping them, and expects exports to continue under other company names. (Tatiana Mitrova, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000041|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
   > recovering this production in Russian geology is very difficult and costly
 - Company-by-company listings leak, so in 2012 and 2013 the United States pressed buyers of Iranian oil to cut imports 20% every six months and pressed banks to hold back the revenue. Nephew suggests a similar design for Russia. (Richard Nephew, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000044|Columbia Energy Exchange untimed]]; mechanism, high confidence)
   > we found that individual designations just had too many leaks
@@ -105,6 +105,8 @@ It gives a way to judge an oil sanction by its mechanics: who is named, whether 
   > they're subject to crude import quotas that Beijing doles out and they're basically done for the year
 - The EU's 19th sanctions package moved its deadline to stop Russian [[Liquefied Natural Gas|LNG]] forward by a year, which Nephew calls significant beside the US oil measures. (Richard Nephew, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000116|Columbia Energy Exchange untimed]]; fact, high confidence)
   > moving up the deadlines on LNG for instance, and when Europe is going to be cutting itself off from that by a year
+- If a loss of Russian supply lasted into 2026 while US shale output flattened, the oil market could tighten three or four quarters after October 2025, Sternoff says, because it is not clear that OPEC has much [[Effective Spare Capacity|spare capacity]] beyond its Gulf members. (Daniel Sternoff, [[Columbia Energy Exchange 2025-10-28 Unpacking Recent Sanctions on Russian Oil (Transcript)#^t000100|Columbia Energy Exchange untimed]]; forecast, medium confidence)
+  > then that sets the seeds potentially for a tighter market
 
 ## Numbers
 
@@ -180,3 +182,4 @@ It gives a way to judge an oil sanction by its mechanics: who is named, whether 
 - Did the United States name any Indian, Chinese or Turkish buyers or banks under secondary sanctions?
 - Would bank pressure of the kind used on Iran in 2012 and 2013 work on Russia, given its non-dollar payment channels?
 - What price discount did Urals carry after the sanctions, and how much revenue did Russia lose?
+- Mitrova says Lukoil's overseas arm is like a third of its production. Does that rough spoken figure hold, and does it cover oil output or the whole business?

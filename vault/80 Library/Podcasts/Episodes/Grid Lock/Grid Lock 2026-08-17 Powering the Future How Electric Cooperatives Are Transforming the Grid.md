@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Oklahoma [[Electric Cooperative]]'s Nick Shumaker credits a reported 70% cut in outages to stronger overhead poles, early replacement of failing parts and automatic rerouting, not to burying lines.
+> Oklahoma [[Electric Cooperative]]'s Nick Shumaker credits a reported 70% cut in outages to stronger overhead poles and early replacement of failing parts, not to burying lines; automatic rerouting then cut outages further on four feeders.
 
 [[Grid Lock]] · 2026-08-17 · Guests: [[Nick Shumaker]] (Manager of system engineering; national chair of [[National Rural Electric Cooperative Association|NRECA]]'s Transmission and Distribution Engineering Committee; co-founder and CEO of GridVantage, Oklahoma Electric Cooperative) · [Listen](https://api.riverside.com/hosting-analytics/media/cf27669e792d94ddf2c35705d3cd68f0aebd109eafe7e2ebfd29f6647c1841ad/eyJlcGlzb2RlSWQiOiI4NzJjMzhiMi0wODg4LTRjZTQtOWQzMC1mNGJhZmYxM2I3NTQiLCJwb2RjYXN0SWQiOiJiMGZlYmVjMy05ZDhiLTQ4NWMtOGZhZC1kZjZhMWI1YzVhZDYiLCJhY2NvdW50SWQiOiI2NzMxNTExMDY2NDIyODA5Nzc3OTk4OGIiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE3NjhlY2IzOGQ5MTlmZGQ3YTBhOGFiL2dyaWQtbG9jay1jb21wb3Nlci0yMDI2LTgtOF9fNC00LTU5Lm1wMyJ9.mp3) · [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)|Transcript]]
 
@@ -92,6 +92,8 @@ It gives a working engineer's cost logic for [[Distribution Reliability|distribu
   > Undergrounding our main arteries has never seemed like a cost effective way
 - OEC says it lost 15 poles in its latest comparable storm on the reinforced west side of its system, where it once lost 400 to 500. Shumaker notes that no two storms are exactly the same. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0089|Grid Lock ¶89]]; number, medium confidence)
   > now this last storm we lost fifteen
+- Shumaker expects a dynamic, load-driven grid in which cars, home batteries and solar both take in and give back power, and he is meeting [[Virtual Power Plant|virtual power plant]] vendors. He says a Florida co-op with much local solar kept people on during a hurricane by isolating part of its grid. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0055|Grid Lock ¶55]]; forecast, medium confidence)
+  > I think the future is a super, super dynamic, load driven
 - OEC charges members a fixed cost plus a variable cost per kilowatt-hour. Shumaker says this leaves the co-op with no incentive to sell more electricity, so it can help members cut use or add solar. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0132|Grid Lock ¶132]]; mechanism, medium confidence)
   > I'm not incentivized to sell you any more electricity
 - Utility data often exists but cannot be used: OEC's meters save voltages to a new Excel file every hour, about 10,000 files, so an engineer with many duties may need a week to answer one question. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0107|Grid Lock ¶107]]; fact, high confidence)
@@ -106,6 +108,8 @@ It gives a working engineer's cost logic for [[Distribution Reliability|distribu
   > All three of them came in with different controls and different batteries and different components
 - Utility staff are rarely blamed for a decision they did not make and rarely praised for a good one, which pushes the industry to put off risky investments just as delay is becoming more costly. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0138|Grid Lock ¶138]]; opinion, medium confidence)
   > I rarely get in pro in trouble for a decision I didn't make
+- Many utilities have trouble hiring trained people, line workers included, and some hesitate to invest in people who may leave. Shumaker calls the workforce very worrisome and is working through the co-op association NRECA on a program for new employees and a fellowship with universities. (Nick Shumaker, [[Grid Lock 2026-08-17 Powering the Future How Electric Cooperatives Are Transforming the Grid (Transcript)#^p0144|Grid Lock ¶144]]; opinion, medium confidence)
+  > workforce is is is something that's very
 
 ## Numbers
 

@@ -35,7 +35,7 @@ Weeks after the [[Inflation Reduction Act]] was signed, Shayle Kann asks Sam Jaf
 
 ## Why It Matters
 
-It is a dated but clear account of how the 2022 law was expected to work before [[US Department of the Treasury|Treasury]] wrote its rules, and its forecasts for 2023 and 2024 can now be scored. The point that lasts is the split between car batteries and grid batteries, which left stationary storage dependent on Chinese cells. Jaffe advises companies planning these factories, and several of his descriptions of the credit rules are loose, so check any threshold against the statute.
+It is a dated but clear account of how the 2022 law was expected to work before [[US Department of the Treasury|Treasury]] wrote its rules, and its forecasts for 2023 and 2024 can now be scored. The point that lasts is the split between car batteries and grid batteries, which Jaffe expected to leave stationary storage [[Reliant Energy|reliant]] on Chinese cells. Jaffe advises companies planning these factories, and several of his descriptions of the credit rules are loose, so check any threshold against the statute.
 
 ## Episode Map
 
@@ -56,6 +56,8 @@ It is a dated but clear account of how the 2022 law was expected to work before 
   > in North America or free trade partner country of the United States then you qualify for this tax credit
 - Because the credit thresholds rise every year, an electric vehicle model can qualify for a half of the credit one year and lose it the next unless its supply chain keeps moving to approved countries. (Sam Jaffe, [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)#^t001232|Catalyst with Shayle Kann 12:32]]; mechanism, high confidence)
   > you could qualify for it one year and then not get it the next year
+- Jaffe says the minerals half of the vehicle credit starts at 40% from the United States or its free trade partners and rises by 10% a year to a cap of 80% by 2027. Most conversion of mined lithium to battery grade takes place in China. (Sam Jaffe, [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)#^t000918|Catalyst with Shayle Kann 9:18]]; fact, medium confidence)
+  > starts at 40% and again goes up by 10% each year and reaches a cap of 80% by 2027
 - The [[Advanced Manufacturing Production Credit|45X]] production credit pays $35 per kWh for battery cells made in the United States, for vehicles or stationary storage, and Kann adds that a further $10 per kWh for modules can be stacked on top. (Sam Jaffe, [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)#^t001913|Catalyst with Shayle Kann 19:13]]; number, high confidence)
   > we will give you $35 a kilowatt-hour to produce a battery in the United States
 - With average vehicle cells at about $140 per kWh in September 2022, the $35 production credit plus tariffs of 4.5% to 12% on Chinese cells gives US-made cells roughly a 30% to 40% price advantage, by Jaffe's estimate. (Sam Jaffe, [[Catalyst with Shayle Kann 2022-09-29 Is the Inflation Reduction Act a win for EVs and batteries (Transcript)#^t002120|Catalyst with Shayle Kann 21:20]]; number, medium confidence)

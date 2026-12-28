@@ -68,6 +68,8 @@ It gives a clear checklist for reading any permitting text that appears: what co
   > one of the big obstacles is, you know, this the cancellation and the revocation and the failure to grant permits
 - Permit interference has run in both directions: Trump has done much more to revoke permits of existing projects, while Biden revoked Keystone XL and otherwise relied on proactive limits such as leasing and [[Liquefied Natural Gas|LNG]] pauses. (Daniel Palken, [[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)#^t001340|Shift Key with Robinson Meyer 13:40]]; opinion, medium confidence)
   > It less took the form of revocations and more took the form of proactive restrictions
+- The next Congress is likely to be harder ground for a bipartisan permitting deal: the committee leaders who are negotiating in good faith will partly change, and it leads into a presidential election. (Daniel Palken, [[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)#^t001454|Shift Key with Robinson Meyer 14:54]]; forecast, medium confidence)
+  > Next Congress is likely to be a less hospitable environment to a bipartisan permitting deal
 - Transmission is close to a synonym for [[System Headroom|headroom]]: a systematically upgraded grid can take a new generator or load without triggering a hundred thermal faults, years of study and tens to hundreds of millions of dollars of upgrades. (Daniel Palken, [[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)#^t002439|Shift Key with Robinson Meyer 24:39]]; mechanism, high confidence)
   > I almost think of it as synonymous with headroom
 - A generator connecting in [[NorthWestern Energy|northwestern]] North Dakota, in [[Southwest Power Pool|SPP]], triggered grid upgrades up to a thousand miles away, including in the Missouri territory of the cooperative Associated, because power flows follow physics and not operator borders. (Daniel Palken, [[Shift Key with Robinson Meyer 2026-07-29 What a Permitting Reform Deal Could Look Like (Transcript)#^t002543|Shift Key with Robinson Meyer 25:43]]; fact, medium confidence)
@@ -200,3 +202,4 @@ It gives a clear checklist for reading any permitting text that appears: what co
 - Will the Senate text require any interregional transfer capability, or only planning and siting changes?
 - What would tribes accept in a reform of the [[National Historic Preservation Act]]? Palken had not spoken to them.
 - Can the [[SunZia]] line still be ordered to shut down under the pending litigation?
+- Are the simple-cycle gas units at data centers really only about 20% efficient, as Palken says? His factor of three against grid gas depends on it.

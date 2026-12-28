@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 > In this free preview, former [[Public Utility Commission of Texas|Texas PUC]] chair Becky Klein says the 1999 restructuring worked from a clear goal of a competitive, [[Energy-Only Market|energy-only market]], and that Texas in 2024 must settle its first principles again.
 
-[[Energy Capital Podcast]] · 2024-06-22 · Guests: [[Becky Klein]] (Former chair, Public Utility Commission of Texas; founder and board member of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute, Texas Energy Poverty Research Institute) · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe) · [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
+[[Energy Capital Podcast]] · 2024-06-22 · Guests: [[Becky Klein]] (Former chair, Public Utility Commission of Texas; founder and board member of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute; former chair of the Lower Colorado River Authority; board member of several water utility and energy companies, not named in the source, Texas Energy Poverty Research Institute) · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe) · [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
 
 ## Summary
 
@@ -39,7 +39,7 @@ This is a re-upload of an episode first released on June 19, 2024, and only the 
 
 ## Why It Matters
 
-The preview offers a first-hand account of how Texas restructuring was sequenced and a simple test for market reform: agree on the destination before changing the rules. It is thin on evidence and stops before the substance on Uri, affordability and [[Energy Insecurity|energy poverty]]. Klein's own answer on Uri is not in this text; the view that it was a performance problem is Lewin's description of her earlier statements.
+The preview offers a first-hand account of how Texas restructuring was sequenced and a simple test for market reform: agree on the destination before changing the rules. It is thin on evidence and stops before the substance on Uri, affordability and [[Energy Insecurity|energy poverty]]. Klein sits on the boards of several energy companies, which Lewin mentions without naming them, so she may have a stake in the market design she discusses. Her own answer on Uri is not in this text; the view that it was a performance problem is Lewin's description of her earlier statements.
 
 ## Episode Map
 
@@ -67,10 +67,12 @@ The preview offers a first-hand account of how Texas restructuring was sequenced
   > an emphasis on on a centrally planned system versus sending a market signal
 - Lewin reports that Klein has said [[Winter Storm Uri]] was much more about how existing capacity performed than about too little capacity; her own answer falls outside the free preview. (Doug Lewin, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001425|Energy Capital Podcast 14:25]]; opinion, low confidence)
   > much more about performance of the capacity we had
+- Ideas that move Texas away from an energy-only, competitive market need a set process and method to assess them, Klein says. She expects a point where the state decides that they will not work and goes on improving the market it has. The passage has no speaker label but reads as hers. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001304|Energy Capital Podcast 13:04]]; opinion, medium confidence)
+  > playing around with these other ideas that are getting away from an energy only and more competitive market structure
 
 ## Mental Models
 
-- **Destination first, guardrails second:** Agree on what kind of market you want before arguing about rules. With a settled goal, each rule can be judged by whether it keeps the market on that road; without one, changes pull in different directions. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]])
+- **Destination first, guardrails second:** Be clear first about where the market is going and in what framework; the rest follows from that. The guardrails come second, and they have to be widened as technology, population and climate change. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]])
 
 ## Predictions
 

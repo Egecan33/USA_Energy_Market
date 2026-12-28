@@ -63,9 +63,11 @@ For energy readers the useful part is short: the market snapshot of early Decemb
   > the reason why gas is up at $5, the prompt price is because cold weather is upon us
 - Oilfield service shares rise before earnings recover: Tillery says most of the sector's gains have historically come before earnings hit bottom, and its share index rose about 15% in a quarter when oil fell by almost double digits. (Jeff Tillery, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t000616|C.O.B. Tuesday 6:16]]; fact, medium confidence)
   > the vast majority of the the upside is achieved before earnings ever bottom
+- After a very strong 2025 for new power technologies such as [[Small Modular Reactor|small modular reactor]] companies, Tillery expects 2026 to sort out those with real staying power from those that flounder. (Jeff Tillery, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t000616|C.O.B. Tuesday 6:16]]; forecast, medium confidence)
+  > it feels like 2026 there's going to be a sorting out of those technologies
 - Existing US power producers face [[Load Growth|demand growth]] and large investment opportunities on one side and cost inflation, project execution and customer rate pressure on the other, and it is open how investors will react. (Jeff Tillery, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t000616|C.O.B. Tuesday 6:16]]; opinion, medium confidence)
   > how do investors react to significant capex as it comes to fruition and projects have to be executed
-- Lehenbauer says the [[Federal Reserve]] should have cut rates a quarter point at a time since March 2025 and should already be at about 3%, because it took about two years to raise them from under 2% to 4.5%. (Kruti Lehenbauer, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t002004|C.O.B. Tuesday 20:04]]; opinion, low confidence)
+- Lehenbauer says the [[Federal Reserve]] should have cut rates a quarter point at a time since March 2025 and should already be at about 3%. It took about two years to raise them from under 2% to 4.5%, she reasons, so it should take no more than two to bring them back to 2%. (Kruti Lehenbauer, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t002004|C.O.B. Tuesday 20:04]]; opinion, low confidence)
   > since March by now we should have been down to maybe 3%
 - Lehenbauer blames the growth of US federal debt on interest rate increases she calls irresponsible, together with government spending added by both parties. (Kruti Lehenbauer, [[C.O.B. Tuesday 2025-12-03 The Expectation That Everything Has To Exponentially Rise Is Foolish (Transcript)#^t001310|C.O.B. Tuesday 13:10]]; opinion, low confidence)
   > there were some very irresponsible decisions made in raising the interest rates in a claim to combat inflation but actually has made the debt worse
@@ -124,6 +126,7 @@ For energy readers the useful part is short: the market snapshot of early Decemb
 - [[Electrification]]
 - [[Electric Vehicle Charging Load]]
 - [[Load Growth]]
+- [[Small Modular Reactor]]
 
 ## Entities
 

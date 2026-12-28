@@ -86,7 +86,7 @@ It explains how two similar products can diverge: one is pulled by exports and t
   > It also limits tax credits to feed stocks produced in the US, Canada, and Mexico
 - [[Renewable Diesel|Renewable diesel]] makes up over 70% of diesel use in California according to the state air board's latest data, as cited in August 2025. (Aaron Tucker, [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t001734|Oil Markets 17:34]]; number, medium confidence)
   > renewable diesel consumption is over uh 70% of consumption within the state
-- Results among renewable diesel makers split by feedstock in 2025: Diamond Green Diesel and FutureFuel idled plants over poor margins and input prices, while Montana Renewables raised output and cited lower costs. (Jeff Mower, [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t001840|Oil Markets 18:40]]; fact, medium confidence)
+- Results among renewable diesel makers diverged in 2025: Diamond Green Diesel and FutureFuel idled plants over poor margins and input prices, while Montana Renewables raised output and cited lower costs. Mower is not sure what Montana's inputs are; Aaron Tucker puts the spread down to feedstock sources and scale. (Jeff Mower, [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t001840|Oil Markets 18:40]]; fact, medium confidence)
   > they both idled plants temporarily and both both citing poor margins
 - A higher [[Renewable Volume Obligation|renewable volume obligation]] cost, up over 70% in a year after [[Environmental Protection Agency|EPA]]'s June 2025 proposal by S&P's own assessment, encourages US refiners to make more jet fuel in place of diesel and gasoline. (Benjamin Peyton, [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t002047|Oil Markets 20:47]]; mechanism, high confidence)
   > that lends itself to increasing the amount of jet fuel production in the US as opposed to road fuels
@@ -98,7 +98,7 @@ It explains how two similar products can diverge: one is pulled by exports and t
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | [[US Gulf Coast\|Gulf Coast]] diesel shipped to Northwest Europe, period not stated | just over 43 | million barrels | 2025-08 | US Gulf Coast to Northwest Europe | Aaron Tucker | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000211\|Oil Markets 2:11]] |
-| Weekly rise in [[New York Harbor]] diesel differentials | over 10 | cents/gallon | 2025-07 | New York Harbor | Aaron Tucker | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000102\|Oil Markets 1:02]] |
+| Weekly rise in [[New York Harbor]] diesel differentials | over 10 | cents/gallon | 2025 | New York Harbor | Aaron Tucker | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000102\|Oil Markets 1:02]] |
 | Diesel share of cars in the US | about 3 | percent | 2025 | United States | Aaron Tucker | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000211\|Oil Markets 2:11]] |
 | Diesel share of cars in Europe | about 30 | percent | 2025 | Europe | Aaron Tucker | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000211\|Oil Markets 2:11]] |
 | Record daily airport security throughput | over 3 | million people | 2025-06-22 | United States | Benjamin Peyton | [[Oil Markets 2025-08-14 What's in store for US diesel and jet (Transcript)#^t000414\|Oil Markets 4:14]] |

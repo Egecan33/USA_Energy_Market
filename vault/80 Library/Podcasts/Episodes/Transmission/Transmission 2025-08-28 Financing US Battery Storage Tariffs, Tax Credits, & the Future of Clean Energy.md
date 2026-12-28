@@ -63,7 +63,7 @@ It is a storage owner's own account of why merchant revenue in the two largest U
   > having that be the bulk of your revenues for a a platform of our size doesn't seem like the right approach to us
 - [[Interconnection]] queues in [[PJM Interconnection|PJM]] and [[Midcontinent Independent System Operator|MISO]] are so long that GridStor expects to enter those markets by buying advanced projects, not by starting new ones. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t000436|Transmission 4:36]]; mechanism, high confidence)
   > we're likely to enter those markets through an M&A approach as opposed to Greenfield
-- [[Data Center|Data center]] companies care more about speed and certainty than any other power buyer, says Taylor, who spent seven years at [[Google]], and they have the credit to back large commitments made quickly. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t000912|Transmission 9:12]]; opinion, medium confidence)
+- Unlike utilities and most other power buyers, [[Data Center|data center]] companies care much more about speed and certainty than about anything else, says Taylor, who spent seven years at [[Google]], and they have the credit to back large commitments made quickly. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t000912|Transmission 9:12]]; opinion, medium confidence)
   > they care much more about speed and certainty than anything else
 - In August 2025 Taylor put a new gas turbine at five years out on a good day and a battery build at nine months, and so saw batteries plus something else as the only near-term source of new US capacity. He sells batteries. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t001101|Transmission 11:01]]; opinion, medium confidence)
   > batteries plus something else are really the only near-term source of of of uh of capacity
@@ -101,6 +101,8 @@ It is a storage owner's own account of why merchant revenue in the two largest U
   > you should go to where the demand is and you want to be on the right side of a transmission constraint
 - Borrowing as much as banks will lend suits wind and solar but may not suit merchant batteries, because uncertain revenue would leave lenders with a say in how the battery is run. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t004453|Transmission 44:53]]; opinion, medium confidence)
   > you basically got to operate your battery with a team of creditors
+- Taylor looks for the next big storage markets in states with renewable energy mandates at or near 100%, which he expects to double down and to need a lot of batteries. He says such states hold most of the US population and so most of the load. (Chris Taylor, [[Transmission 2025-08-28 Financing US Battery Storage Tariffs, Tax Credits, & the Future of Clean Energy (Transcript)#^t004727|Transmission 47:27]]; opinion, medium confidence)
+  > I'm very bullish on states with 100% or close to it renewable energy mandates
 
 ## Numbers
 
@@ -171,6 +173,7 @@ It is a storage owner's own account of why merchant revenue in the two largest U
 - [[Transmission Congestion]]
 - [[Co-Located Storage]]
 - [[Local Resource Adequacy]]
+- [[Clean Energy Standard]]
 
 ## Entities
 

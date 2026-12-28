@@ -94,6 +94,8 @@ It gives comparable 2026 revenue levels for US and foreign battery markets with 
   > It's much more about execution than it is about picking the right play
 - Both hosts say the people doing best with batteries come from gas trading and not from wind and solar, since batteries earn more when the grid has problems. (Gerard Reid, [[Redefining Energy 2026-09-07 245. BESS Who is making money - Sep26 (Transcript)#^t003408|Redefining Energy 34:08]]; opinion, low confidence)
   > The people who are really making the money on this are the guys that come from the gas trading area
+- Porter expects large battery fleets to carry a grid through short shocks such as the sudden loss of data center load. With fleets of 20 to 30 GW, which he imagines about five years ahead, a 3 GW drop for an hour would be no problem. (Ed Porter, [[Redefining Energy 2026-09-07 245. BESS Who is making money - Sep26 (Transcript)#^t001503|Redefining Energy 15:03]]; opinion, medium confidence)
+  > provided we've got these battery fleets there, they will get us through these kind of short-term issues
 
 ## Numbers
 

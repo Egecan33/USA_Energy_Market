@@ -35,7 +35,7 @@ Allen Hall, Joel Saxum and Phil Totaro discuss the week's news; there is no gues
 
 ## Why It Matters
 
-This is a record of how people in the wind business read the first week of the second Trump term, more than a source of evidence. The one argument worth keeping is cumulative: each blocked option in the Northeast may look reasonable alone, but together they leave few ways to serve new electric load. The legal and geopolitical statements are opinions of non-specialists, and Saxum says so himself about maritime law.
+This is a record of how people in the wind business read the first week of the second Trump term, more than a source of evidence. The one argument worth keeping is cumulative: the options blocked in the Northeast together leave few ways to serve new electric load. The legal and geopolitical statements are opinions of non-specialists, and Saxum says so himself about maritime law.
 
 ## Episode Map
 
@@ -67,10 +67,14 @@ This is a record of how people in the wind business read the first week of the s
   > They’re shooting over to Europe where it’s three times the price
 - [[GE Vernova]] plans to build about 20 GW of gas turbines a year from 2027. Hall expects the plants to go to places such as the Midwest and not to the East Coast. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0021|The Uptime Wind Energy Podcast ¶21]]; number, medium confidence)
   > Vernova plans on creating or building about 20 gigawatts worth of gas turbines. a year starting in 2027
+- Hall says a Chinese university, which Saxum names as Lishui University, filed a patent about three or four years before January 2025 for a device to cut underwater cables. The hosts connect it to recent cable damage near Finland and Germany, but that link is only their suspicion. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0023|The Uptime Wind Energy Podcast ¶23]]; fact, medium confidence)
+  > the Chinese university that filed a patent about three or four years ago for a device to cut underwater cables
 - Undersea cables have little physical protection from a large ship: once a dragged anchor crosses a cable on the seabed, the cable is cut, says Saxum from experience with offshore survey crews. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0031|The Uptime Wind Energy Podcast ¶31]]; mechanism, medium confidence)
   > as long as that anchor comes across that cable on the bottom, it’s cut, that’s it
 - The January 2025 order on offshore wind did more than pause new activity, Totaro points out: it lets the Interior Secretary and Attorney General review past lease auctions and potentially rescind the results. (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0038|The Uptime Wind Energy Podcast ¶38]]; fact, medium confidence)
   > can go back and review any of the lease auctions that have already been held and potentially rescind the results of the lease
+- Undoing the [[Inflation Reduction Act]] would be close to impossible, Hall and Saxum say, because laws passed by Congress change slowly and, in Saxum's view, too many jobs and too much money are tied up in renewables. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0043|The Uptime Wind Energy Podcast ¶43]]; opinion, medium confidence)
+  > way too many jobs and too much financial economy stuff tied up in that to squish it
 - US oil and gas drilling follows price, not political permission. In January 2025 prices were low, and the [[Rig Count|rig count]] was about 40 below the same day a year earlier. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0050|The Uptime Wind Energy Podcast ¶50]]; mechanism, medium confidence)
   > It’s down 40 rigs from last year on this same day. And that has to do with pricing
 
@@ -84,7 +88,7 @@ This is a record of how people in the wind business read the first week of the s
 
 ## Mental Models
 
-- **Add up the vetoes:** Review supply options as a set. Each refusal, of a pipeline, a rail route, a power line or a wind farm, may be defensible alone, but the test is whether any workable option remains after all of them. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]])
+- **Add up the vetoes:** Review supply options as a set: the pipeline, the rail route, the power line and the wind farm. The test is not any single refusal but whether a workable option remains after all of them. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]])
 
 ## Predictions
 

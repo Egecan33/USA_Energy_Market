@@ -98,7 +98,7 @@ It shows how a small utility can organize for load many times its own size: sepa
 | Highest single load at Rappahannock before data centers (stated as "our all-time load highest peak") | about 40 | MW | 2025 | Virginia | Peter Muhoro | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t000725\|SunCast 7:25]] |
 | [[PJM Interconnection\|PJM]] reserves that Muhoro compares with his co-op's expected growth | about 16,000 | MW | 2024-12 | PJM | Peter Muhoro | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001712\|SunCast 17:12]] |
 | SMUD [[Peak Demand\|peak load]] | about 3,300 | MW | 2025 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001250\|SunCast 12:50]] |
-| People served by SMUD (stated as customers) | about 1.5 million | people | 2025 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001250\|SunCast 12:50]] |
+| Customers served by SMUD, as stated by Lau | about 1.5 million | customers | 2025 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001250\|SunCast 12:50]] |
 | Load SMUD shifted by phone calls in the heat wave | about 174 | MW | 2022 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001501\|SunCast 15:01]] |
 | SMUD payment per [[Behind-the-Meter Storage\|home battery]], with a $10,000 limit | 5,000 | $ | 2025 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t001501\|SunCast 15:01]] |
 | SMUD's yearly spending on customer programs for under-resourced communities | almost 20 million | $/year | 2025 | Sacramento | Paul Lau | [[SunCast 2026-01-06 889 Why Co-ops and Public Utilities Are Winning the Load Growth Race (Transcript)#^t002225\|SunCast 22:25]] |
@@ -165,3 +165,4 @@ It shows how a small utility can organize for load many times its own size: sepa
 - What collateral, minimum payment and term does Rappahannock's large-power tariff require? The episode gives the aim, not the terms.
 - Where will the power for 4.2 GW of contracted load come from if [[PJM Interconnection|PJM]] reserves are already shrinking?
 - Will SMUD's customer-funded upgrade model pay large customers back, and over what period?
+- Does the 1.5 million customers given for SMUD mean customer accounts or people served?

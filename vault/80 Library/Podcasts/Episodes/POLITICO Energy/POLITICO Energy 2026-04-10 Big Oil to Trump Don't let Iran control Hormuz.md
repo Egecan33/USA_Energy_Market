@@ -46,7 +46,7 @@ It puts a rough cost on a tolled strait, about $2.5 million a tanker including i
 - [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000104|1:04]] **Hormuz after the ceasefire:** A ceasefire was announced, yet few ships were moving through the strait.
 - [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000311|3:11]] **Who is lobbying and why:** Oil and shipping companies oppose Iranian control and a toll of about $2 million a ship.
 - [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000521|5:21]] **Legal and diplomatic objections:** Maritime law, sanctions and the risk that other countries copy the toll.
-- [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000623|6:23]] **The administration's answer:** Private assurances, an undisclosed second Iranian list, and the president's idea of a joint venture.
+- [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000623|6:23]] **The administration's answer:** A private reply that the concern was noted, an undisclosed second Iranian list, and the president's idea of a joint venture.
 - [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000841|8:41]] **News items:** A European poll on renewable energy and an [[Energy Information Administration|EIA]] outlook of flat US energy use to 2050.
 
 ## Key Claims
@@ -61,8 +61,8 @@ It puts a rough cost on a tolled strait, about $2.5 million a tanker including i
   > probably bring the total, I was told, to $2.5 million per tanker to go through
 - Paying Iran a toll would face two legal obstacles: maritime law treats Hormuz as an international waterway open to free navigation, and payments to sanctioned Iranian officials would break US sanctions. (Ben Lefebvre, [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000521|POLITICO Energy 5:21]]; mechanism, medium confidence)
   > the maritime law has Hormuz down as a international, you know, free navigation area
-- The oil industry warned that accepting a toll in Hormuz would set a precedent that other countries could copy in other straits. (Ben Lefebvre, [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000521|POLITICO Energy 5:21]]; opinion, medium confidence)
-  > what's to stop anybody from doing it anywhere
+- The oil industry warned that accepting a toll in Hormuz would set a precedent that other countries could copy in other straits. (Ben Lefebvre, [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000418|POLITICO Energy 4:18]]; opinion, medium confidence)
+  > basically imagine this scenario spreading to other areas
 - [[Donald Trump|President Trump]], asked about Iranian tolls in Hormuz, told a journalist that the US might consider a joint venture on them instead of ruling them out. (Ben Lefebvre, [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000736|POLITICO Energy 7:36]]; fact, medium confidence)
   > he told the reporter that maybe we should consider a joint venture
 - Leaving Iran in control of Hormuz would, in Lefebvre's judgment, be a huge change in world security because it would give up the free navigation that the US Navy enforces. (Ben Lefebvre, [[POLITICO Energy 2026-04-10 Big Oil to Trump Don't let Iran control Hormuz (Transcript)#^t000841|POLITICO Energy 8:41]]; opinion, medium confidence)

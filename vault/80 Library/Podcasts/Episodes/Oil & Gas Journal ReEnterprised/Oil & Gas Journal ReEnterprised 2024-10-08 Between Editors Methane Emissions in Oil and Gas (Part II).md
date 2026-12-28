@@ -92,7 +92,7 @@ It is a plain guide to how the limits, the reporting rule and the fee fit togeth
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Waste Emissions Charge\|Waste emissions charge]], starting rate | 900 | $/metric ton of methane | 2024 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t000931\|Oil & Gas Journal ReEnterprised 9:31]] |
+| [[Waste Emissions Charge\|Waste emissions charge]], starting rate | 900 | $/metric ton of methane | 2025 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t000931\|Oil & Gas Journal ReEnterprised 9:31]] |
 | Waste emissions charge, 2026 rate | 1,500 | $/metric ton of methane | 2026 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001034\|Oil & Gas Journal ReEnterprised 10:34]] |
 | Market value of a ton of methane at $2.43/[[Million British Thermal Units\|MMBtu]], speaker's estimate | 125 | $/ton | 2024-06 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001034\|Oil & Gas Journal ReEnterprised 10:34]] |
 | One metric ton of methane spread over 24 hours, speaker's estimate | 50,000 | standard cubic feet per day |  |  | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001530\|Oil & Gas Journal ReEnterprised 15:30]] |
@@ -100,7 +100,7 @@ It is a plain guide to how the limits, the reporting rule and the fee fit togeth
 | [[Super Emitter Program\|Super emitter]] threshold | 100 | kilograms of methane per hour | 2024 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001838\|Oil & Gas Journal ReEnterprised 18:38]] |
 | Emissions threshold below which the charge does not apply | 25,000 | tons CO2 equivalent per year | 2024 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t002042\|Oil & Gas Journal ReEnterprised 20:42]] |
 | Assumed duration when a release's start date is unknown, reported as changed from 182 | 92 | days | 2024-06 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t002247\|Oil & Gas Journal ReEnterprised 22:47]] |
-| [[Inflation Reduction Act]] credits and grants for methane reduction | 1.55 | billion $ | 2022 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001034\|Oil & Gas Journal ReEnterprised 10:34]] |
+| [[Inflation Reduction Act]] credits and grants for methane reduction | 1.55 | billion $ | 2024 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001034\|Oil & Gas Journal ReEnterprised 10:34]] |
 | Additional grants aimed at smaller companies | 850 | million $ | 2024-06-21 | United States | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t002407\|Oil & Gas Journal ReEnterprised 24:07]] |
 | Texas producers' [[Methane Intensity\|methane intensity]], industry group figure | 0.12 | percent | 2022 | Texas | Alex Procyk | [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t003215\|Oil & Gas Journal ReEnterprised 32:15]] |
 
@@ -120,7 +120,7 @@ It is a plain guide to how the limits, the reporting rule and the fee fit togeth
 
 - **How heavy the [[Waste Emissions Charge|methane fee]] is:** At $900 a ton the fee looks like a bargain next to the damage from releasing the gas. Against: Alex Procyk's view that the fee is heavy and could bankrupt companies (Robert Brelsford, [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001219|Oil & Gas Journal ReEnterprised 12:19]])
 - **Whether a new administration can change the rules:** It can slow them through delay and appointments even without legal power to undo them. Against: A contact who told Procyk that a new administration could do nothing about the rules (Alex Procyk, [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t003630|Oil & Gas Journal ReEnterprised 36:30]])
-- **Who may police methane:** Third-party data should count only after government verification. Against: Reporting of large releases by outside groups such as the [[Environmental Defense Fund]], as put by the American Petroleum Institute (Alex Procyk, [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001942|Oil & Gas Journal ReEnterprised 19:42]])
+- **Who may police methane:** The American Petroleum Institute, as quoted by Procyk, says third-party data should be verified by government regulators, with [[Environmental Protection Agency|EPA]] as the authority. Against: Treating outside groups such as the [[Environmental Defense Fund]] as an authority on methane emissions (Alex Procyk, [[Oil & Gas Journal ReEnterprised 2024-10-08 Between Editors Methane Emissions in Oil and Gas (Part II) (Transcript)#^t001942|Oil & Gas Journal ReEnterprised 19:42]])
 
 ## Concepts
 
@@ -155,3 +155,4 @@ It is a plain guide to how the limits, the reporting rule and the fee fit togeth
 - Can satellite or laser readings be calibrated well enough to support a fee?
 - Is $850 million enough for small producers to install monitoring that can prove when a leak began?
 - How many companies above and below the 25,000 ton threshold had to pay the charge in its first year?
+- Which year does the $900 rate cover? Procyk first says 2024, then corrects himself to 2025, with $1,500 in 2026.

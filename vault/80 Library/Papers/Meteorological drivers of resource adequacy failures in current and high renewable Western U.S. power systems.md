@@ -62,7 +62,7 @@ A linked modeling chain, not an empirical study of outages. A deterministic [[Ca
   > is 2.4 in each case. This target value reflects the
 - In the 2019 weather year case, moving from 9% to 60% wind and solar takes [[Western Electricity Coordinating Council|WECC]] capacity from 20 GW to 103 GW of wind, 16 GW to 70 GW of solar and 5 GW to 7 GW of storage, while gas combined-cycle capacity falls from 49 GW to 35 GW. (p. 4)
   > increase from 20 GW, 16 GW, 5 GW to 103 GW, 70 GW, and 7 GW
-- The weather year used changes the fleet that a planning model builds. At 60% renewables, solar capacity ranges from 27 GW with 2017 weather to 70 GW with 2019 weather, storage from 7 GW (2019) to 19 GW (2018), and gas combined-cycle from 35 GW to 45 GW. (p. 4)
+- The weather year used changes the fleet that a planning model builds, above all its solar and storage. At 60% renewables, solar capacity ranges from 27 GW with 2017 weather to 70 GW with 2019 weather, and storage from 7 GW (2019) to 19 GW (2018). The authors say gas combined-cycle (35 to 45 GW) and wind (95 to 116 GW) do not differ significantly between years. (p. 4)
   > across weather years, e.g., ranging from 27 GW in 2017 to 70 GW in
 - In the 2019 weather year the balance between patterns shifts as renewables grow. Cumulative loss-of-load probability tied to WP 7 rises from 0.3 to 1.1 between 9% and 60% renewables, while WP 8 falls from 1.2 to 0.9 and WP 6 from 0.7 to 0.5. (p. 4)
   > the cumulative [[Loss of Load Probability|LOLP]] driven by WP 7 increases from 0.3 to 1.1
@@ -99,7 +99,7 @@ A linked modeling chain, not an empirical study of outages. A deterministic [[Ca
 
 - Miner's inference: adequacy studies for the West should check that their stress periods include regional high-pressure patterns, not only the highest load hours.
 - Miner's inference: imports are a weaker hedge when the same [[Pattern Energy|pattern]] covers the whole region, since any risk hours in other [[Western Electricity Coordinating Council|WECC]] regions coincided with those in CAMX in all but one modeled scenario.
-- Miner's inference: results from a planning model run on one weather year deserve caution, given how far solar, storage and gas capacity moved between years here.
+- Miner's inference: results from a planning model run on one weather year deserve caution, given how far solar and storage capacity moved between years here.
 
 ## Concepts
 

@@ -112,7 +112,7 @@ It shows how a large Texas wires company argues its case: more load, more wires,
 | Share of Houston's power imported on the hottest and coldest days | almost 70 | percent | 2024 | Houston | Jason Ryan | [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions (Transcript)#^p0033\|Energy Capital Podcast ¶33]] |
 | Federal home energy rebate funds expected for Texas | 690 | $ million | 2024 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions (Transcript)#^p0030\|Energy Capital Podcast ¶30]] |
 | Rain in the Houston area during Hurricane Harvey | more than 50 | inches | 2017 | Houston | Jason Ryan | [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions (Transcript)#^p0041\|Energy Capital Podcast ¶41]] |
-| Projects proposed under Minnesota's Natural Gas Innovation Act | 18 | projects | 2024 | Minnesota | Jason Ryan | [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions (Transcript)#^p0045\|Energy Capital Podcast ¶45]] |
+| Projects proposed under Minnesota's Natural Gas Innovation Act, from memory | about 18 | projects | 2024 | Minnesota | Jason Ryan | [[Energy Capital Podcast 2024-02-15 Distributed Energy Resources and all-of-the-above energy solutions (Transcript)#^p0045\|Energy Capital Podcast ¶45]] |
 
 ## Mental Models
 

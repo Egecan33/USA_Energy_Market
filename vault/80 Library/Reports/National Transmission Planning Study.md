@@ -79,12 +79,14 @@ Read all 37 pages of the executive summary; the six chapters behind it are separ
   > occurs in 75% of the sensitivity cases (with 90% emissions reductions and Mid-Demand assumptions) by 2035
 - The savings assume regions fully coordinate planning and use of transmission, which goes beyond current practice. The study calls complete coordination optimistic, given existing difficulties in using interregional lines, and says those difficulties would likely grow with more interregional transmission. (p. 34)
   > complete coordination is optimistic given the challenges with coordinating the use of existing interregional transmission
+- The power flow tests cover the [[Western Interconnection]] only. For a 90% decarbonized system with 70% of its energy from wind and solar, they find that selected typical contingencies on new lines cause no significant risk, even when those lines are highly loaded. Storage supplies a substantial part of the [[Primary Frequency Response|primary frequency response]] after the modeled large plant outages. The study calls this a preliminary indication of robustness. (p. 25)
+  > decarbonized systems can withstand selected typical contingencies on new-build transmission lines even when lines are highly loaded
 - The study makes no judgment on the relative likelihood of its scenarios. They test the role of transmission across a wide range of futures and do not predict one. (p. 17)
   > no judgment about the relative likelihood of different scenarios or assumptions
 
 ## Mental Models
 
-- **Value against a constrained world:** The study isolates the value of transmission by comparing least-cost systems that may build interregional lines with one that may not. The saving is the cost of the constraint, so the choice of reference case matters as much as the result (page 15).
+- **Value against a constrained world:** The study isolates the value of transmission by comparing least-cost systems that may build interregional lines with one that may not. The saving is the cost of the constraint (page 15). Inference made for this extraction: the choice of reference case therefore matters as much as the result.
 - **Sharing across weather systems:** When one part of the grid is short, another is likely to have [[Effective Spare Capacity|spare capacity]]. Lines that span distances larger than weather systems let regions share that capacity and smooth renewable output, which lowers the cost of meeting adequacy targets (pages 9 and 18).
 - **From zones to nodes:** A [[Zonal Model|zonal model]] picks how much capacity to add between regions. A [[Nodal Model|nodal model]] then turns it into specific lines, and power flow and stress models test whether the network holds. Each step adds realism to fewer scenarios (pages 14 to 16).
 - **Robust interfaces, not favorite lines:** Instead of trusting one optimum, look for the interfaces that expand in most sensitivity cases. High Opportunity Transmission applies this with a 75% rule (page 28).

@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 > Doug Lewin tells Suncast's Nico Johnson that solar and storage won in Texas because its market dispatches the cheapest resource and lets prices spike, and that a 2025 permitting bill was the biggest threat to that growth.
 
-[[Energy Capital Podcast]] · 2025-05-07 · Guests: [[Nico Johnson]] (Host, Suncast) · [Listen](https://www.texasenergyandpower.com/p/texas-renewable-energy-growth-with) · [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)|Transcript]]
+[[Energy Capital Podcast]] · 2025-05-07 · Guests: [[Nico Johnson]] (Host; earlier worked at Trina, Suncast) · [Listen](https://www.texasenergyandpower.com/p/texas-renewable-energy-growth-with) · [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)|Transcript]]
 
 ## Summary
 
@@ -87,7 +87,7 @@ It is a clear account of why [[Merchant Storage|merchant storage]] and solar cam
   > probably the most restrictive onerous permitting requirements for both wind and solar in the country
 - New gas plants have become the alternative in Texas: they take longer and cost more than solar and storage, and the state is trying to subsidize them. (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002034|Energy Capital Podcast 20:34]]; opinion, medium confidence)
   > Texas is actually trying to subsidize new gas plants
-- Johnson, who had dismissed US solar manufacturing as uneconomic, now thinks its return is durable for at least 10 to 15 years, driven by buyers who demand domestic supply, state competition for jobs and a policy shift. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002801|Energy Capital Podcast 28:01]]; opinion, low confidence)
+- Johnson, who had dismissed US solar manufacturing as uneconomic, now thinks its return is durable for at least 10 to 15 years, driven by buyers who demand domestic supply, state competition for jobs and a policy shift. He has an interest in the sector: he once worked at Trina, has friends who own or manage module makers and offers manufacturers advertising on his platform. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002801|Energy Capital Podcast 28:01]]; opinion, low confidence)
   > So I think it's at least 10, 15 years durable
 - Houston brings in about 60 to 70% of its power from other parts of Texas over constrained lines, which Lewin sees as a market reason to build distributed generation locally. (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003332|Energy Capital Podcast 33:32]]; number, medium confidence)
   > something like 60 to 70% of the power coming into Houston is coming in from other parts of the state
@@ -115,7 +115,7 @@ It is a clear account of why [[Merchant Storage|merchant storage]] and solar cam
 ## Mental Models
 
 - **The second mouse gets the cheese:** Early adopters pay to bring a technology down its cost curve, and a later market that simply buys the cheapest resource collects much of the benefit. Lewin applies it to California and Texas solar. (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t000845|Energy Capital Podcast 8:45]])
-- **Arbitrage is a moment, not a market:** A price spread that attracts capital is reduced by the capital it attracts. A lasting storage business needs growing demand or other services, not only today's spread. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001243|Energy Capital Podcast 12:43]])
+- **Arbitrage is a moment, not a market:** A price spread that attracts capital is reduced by the capital it attracts. Lewin answers that large [[Load Growth|load growth]] can offset this for solar and storage. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001243|Energy Capital Podcast 12:43]])
 
 ## Predictions
 
@@ -130,7 +130,7 @@ It is a clear account of why [[Merchant Storage|merchant storage]] and solar cam
 
 ## Disagreements
 
-- **Oil and gas against renewables:** There is no us versus them, since oil and gas capital owns large solar developers and its skills are needed for the transition. Against: The view that clean energy must defeat the oil and gas industry (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002126|Energy Capital Podcast 21:26]])
+- **Oil and gas against renewables:** There is no us versus them, since oil and gas companies are majority investors in two of the largest US solar developers. Lewin agrees and adds that the balance sheets, engineering and financial expertise of oil and gas companies will be needed in the transition. Against: The view that clean energy must defeat the oil and gas industry (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002126|Energy Capital Podcast 21:26]])
 - **[[Permitting Reform|Permitting reform]] that targets one technology:** Permitting should be eased across the board. A state cannot want energy dominance and squash renewables at the same time. Against: Supporters of Texas Senate Bill 819 (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001701|Energy Capital Podcast 17:01]])
 - **Whether the Texas battery boom can last:** Large [[Load Growth|load growth]] can absorb new solar and storage, even if storage growth slows in the short term. Against: Johnson's point that [[Energy Arbitrage|battery arbitrage]] will eat its own lunch (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001413|Energy Capital Podcast 14:13]])
 

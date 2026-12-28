@@ -39,7 +39,7 @@ Ed Crooks hosts Swetha Sundaram of the developer RWE, Julia Souder of the Long D
 
 ## Why It Matters
 
-It records what a developer and a trade group expected in March 2025, before the outcome of the tax credit debate was known, so later data can be held against it. The disagreement over what counts as long duration also matters in practice, because targets and tenders depend on the definition. Most cost and market size figures come from parties who sell or promote storage.
+It records what a developer and a trade group expected in March 2025, before the outcome of the tax credit debate was known, so later data can be held against it. The guests also disagree on what counts as long duration, so any figure for that category needs its definition beside it. Most cost and market size figures come from parties who sell or promote storage.
 
 ## Episode Map
 
@@ -86,6 +86,8 @@ It records what a developer and a trade group expected in March 2025, before the
   > I don't think we'll see an extreme reversal of trends by any means
 - Souder says long-duration storage in the US is not paid for services it can give, such as [[Black Start Service|black start]], load following, frequency response and [[Inertia|inertia]], and that paying for them would lower project risk. (Julia Souder, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t004506|Energy Gang 45:06]]; opinion, medium confidence)
   > all these components do not get paid for their services today
+- The US is behind many other countries on long-duration storage, says Souder, whose council represents the industry. She points to Australia's capacity investment scheme and to projects at scale in China, and welcomes state targets in Massachusetts, New York and California. (Julia Souder, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t004506|Energy Gang 45:06]]; opinion, medium confidence)
+  > The US is is behind many other countries in the world
 - Souder argues that [[Levelized Cost of Storage|levelized cost of storage]] should not be used to judge long-duration storage and that [[Effective Load Carrying Capability|effective load carrying capability]] is an imperfect measure too. She offers no replacement metric. (Julia Souder, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t004607|Energy Gang 46:07]]; opinion, medium confidence)
   > levelized cost of storage does not work for long-duration storage
 
@@ -107,7 +109,7 @@ It records what a developer and a trade group expected in March 2025, before the
 
 - **Horses for courses:** Match the storage type to the job: site size, hours needed, heat or power, and the constraint it relieves. An eight-hour battery and seasonal storage cannot replace each other. (Melissa Lott, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t001827|Energy Gang 18:27]])
 - **Storage as the midfield:** Think of variable renewables, firm plants and storage as positions on one team. Storage links the others, so its value depends on what it connects and not on its own cost per megawatt-hour. (Melissa Lott, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t002759|Energy Gang 27:59]])
-- **Store heat when heat is what you need:** Turning waste heat into electricity and back loses energy. If a factory uses heat, storing it directly may be the simpler choice, though it gets less attention than batteries. (Melissa Lott, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t004812|Energy Gang 48:12]])
+- **Store heat when heat is what you need:** If a factory needs heat in the end, ask why its waste heat should be converted into something else first. Heat that would be thrown away can be stored directly, though it gets less attention than electricity. (Melissa Lott, [[Energy Gang 2025-03-04 Flexible, fast-responding and reliable – the growth of energy storage seems (Transcript)#^t004812|Energy Gang 48:12]])
 
 ## Predictions
 

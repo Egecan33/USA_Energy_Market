@@ -58,6 +58,8 @@ It gives a producer adviser's case for why US oil volumes held up at prices the 
 
 - Curtis argues that oil at $58.67 [[West Texas Intermediate|WTI]] on December 2, 2025 should easily have been at $65, because the market priced almost no premium for geopolitical risk from Russia, Venezuela, Iran and China. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t000311|The PetroNerds Podcast 3:11]]; opinion, medium confidence)
   > I'm still of the mind that we should be at $65 oil easily, given the amount of geopolitical risk
+- Curtis saw a lasting peace deal between Russia and Ukraine as far off in early December 2025, and argued that Ukrainian strikes on Russian refineries, terminals and three tankers should by themselves have lifted oil prices. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t000618|The PetroNerds Podcast 6:18]]; opinion, medium confidence)
+  > oil prices should be higher based on that alone
 - Even while calling oil underpriced, Curtis concedes the market was well supplied in late 2025, with US output at 13.84 million barrels a day in [[Energy Information Administration|EIA]]'s September data, published at the end of November. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t002101|The PetroNerds Podcast 21:01]]; number, high confidence)
   > We are now at 13 point eight four million barrels a day as the data from the end of November from the EIA
 - Lea and Eddy counties in New Mexico accounted for about 2.35 million barrels a day of oil in late 2025, growth that came despite strict state [[Frequency Regulation|regulation]], prices in the $60s and repeated calls that the state had peaked. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t002101|The PetroNerds Podcast 21:01]]; number, medium confidence)
@@ -88,7 +90,7 @@ It gives a producer adviser's case for why US oil volumes held up at prices the 
   > we have these faster drilling times, we have longer laterals, and all these things are compounding together
 - US operators are not [[Refracturing|refracturing]] wells in earnest, Curtis says, because completion costs are high, even though drilling and completion costs in late 2025 were very low as operators squeezed service companies. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t004633|The PetroNerds Podcast 46:33]]; opinion, medium confidence)
   > We're not refracking in earnest, and that's because one completion costs are really expensive
-- Curtis's October 2025 advice to gas producers was to hedge when Henry Hub reached the high threes or close to $4, because forward prices sat below the current price (she calls this [[Contango|contango]]; the usual term is [[Backwardation|backwardation]]) and she feared they would hold out for more. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t004633|The PetroNerds Podcast 46:33]]; opinion, medium confidence)
+- Curtis's October 2025 advice to gas producers was to hedge when Henry Hub reached the high threes or close to $4, because forward prices sat below the current price (she calls this [[Contango|contango]]) and she feared they would hold out for more. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t004633|The PetroNerds Podcast 46:33]]; opinion, medium confidence)
   > when we start seeing high threes or even close to four, that's probably a good time to hedge
 - Curtis blames rising US electricity prices on retiring coal while adding wind and solar, a trend she dates to 2020, before AI. She offers no test of other causes such as grid spending, and grants that AI load now adds strain. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t005259|The PetroNerds Podcast 52:59]]; opinion, low confidence)
   > that is because we were decommissioning coal and we were adding wind and solar
@@ -106,6 +108,8 @@ It gives a producer adviser's case for why US oil volumes held up at prices the 
   > It costs about on average $18 an MCF for the residential consumer
 - Asked for the biggest upstream risk beyond price volatility, Curtis names not knowing where prices stand and not hedging when they spike, which matters most for small and mid-sized producers. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t012221|The PetroNerds Podcast 1:22:21]]; opinion, medium confidence)
   > one of the biggest risks is not understanding where we're at for prices and not hedging when you could
+- Curtis warns producers against misreading AI demand for gas: the price spike the Energy Information Administration projects for 2026 is driven by LNG exports, not power demand, because the agency shows a lot of wind and solar on the power side. She does not vouch for that projection. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t012326|The PetroNerds Podcast 1:23:26]]; opinion, medium confidence)
+  > It's not driven on power demand
 - Curtis says the oil and gas industry lobbied hard for crude exports, which made today's shale industry possible, but is not doing the same to get more gas into power generation. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-04 Russia, Risk, and Oil Prices (Transcript)#^t012428|The PetroNerds Podcast 1:24:28]]; opinion, medium confidence)
   > the oil and gas industry is not lobbying or understanding the same implication for power
 
@@ -215,3 +219,4 @@ It gives a producer adviser's case for why US oil volumes held up at prices the 
 - At what sustained price would US output fall, given that Curtis puts the line at $50 to $55?
 - How much of the rise in US electricity prices since 2020 can be traced to coal retirements and renewables rather than to grid spending and fuel costs?
 - If companies produce more than the industry expects, how long could any geopolitical rally last?
+- Curtis calls a curve with lower forward gas prices [[Contango|contango]] and one with higher forward oil prices [[Backwardation|backwardation]]. Are the two terms swapped?

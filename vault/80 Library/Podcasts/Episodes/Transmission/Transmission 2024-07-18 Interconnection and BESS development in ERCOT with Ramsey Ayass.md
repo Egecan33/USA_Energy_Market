@@ -85,6 +85,8 @@ It explains [[Connect and Manage|connect and manage]] from someone who has done 
   > the ancillary market is getting close, perhaps to saturation, but uh, but there's still plenty of opportunities
 - West Texas has a poor name with lenders because of [[Transmission Congestion|congestion]] toward the big cities, but Ayass expects oil and gas growth and [[Large Load|large loads]] locating there because of that congestion to improve its prospects. (Ramsey Ayass, [[Transmission 2024-07-18 Interconnection and BESS development in ERCOT with Ramsey Ayass (Transcript)#^t003623|Transmission 36:23]]; opinion, low confidence)
   > a lot of large loads that are siding in West Texas because of this issue
+- Treatment of network upgrades is a main difference between US grid operators, Ayass says. [[California Independent System Operator|CAISO]] has many categories, some refundable up to a value such as $70,000 per MW, some paid by the developer and some put into rate base, while in ERCOT a developer cannot really fund its own network upgrades. (Ramsey Ayass, [[Transmission 2024-07-18 Interconnection and BESS development in ERCOT with Ramsey Ayass (Transcript)#^t001404|Transmission 14:04]]; mechanism, medium confidence)
+  > some of them are reimbursable up to like a certain value, like $70,000 per megawatt
 
 ## Numbers
 

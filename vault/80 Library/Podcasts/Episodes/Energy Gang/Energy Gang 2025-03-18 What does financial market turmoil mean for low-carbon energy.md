@@ -53,6 +53,7 @@ It offers practical tests for demand claims: count signed deals, ask what utiliz
 - [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t003933|39:33]] **Trust, flexibility and [[Data Center|data center]] economics:** Hyperscalers doubt promises of later [[Carbon Capture and Storage|carbon capture]], and chip costs explain round-the-clock use.
 - [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t004933|49:33]] **Big Oil changes course:** [[BP]] and Shell cut back on power; the guests differ on whether strategy or execution was at fault.
 - [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t005700|57:00]] **Oil prices and the energy economy:** Policy, [[Organization of the Petroleum Exporting Countries|OPEC]], the Ukraine war talks and recession risk point to lower prices in Jaffe's view.
+- [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t010424|1:04:24]] **Free electrons: shipping and old forecasts:** Jaffe on China's weight in clean shipping, and Crooks on what Shell's 1993 scenarios got right and wrong.
 
 ## Key Claims
 
@@ -104,6 +105,8 @@ It offers practical tests for demand claims: count signed deals, ask what utiliz
   > The US counterparts trade at like 2x, their European counterparts
 - Jaffe sees low oil prices as basically bad for the whole energy sector: clean technology investment falls, shale profits thin, and rival [[Liquefied Natural Gas|LNG]] priced against oil becomes more competitive with US cargoes. (Amy Myers Jaffe, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t010217|Energy Gang 1:02:17]]; mechanism, medium confidence)
   > low oil prices is basically bad for everyone
+- China controls most of today's commercial shipping fleet by Jaffe's account, so its choice of clean fuel, such as green ammonia or biofuels, will set the global standard for shipping, whatever the United States does. (Amy Myers Jaffe, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t010850|Energy Gang 1:08:50]]; opinion, medium confidence)
+  > the choices that they make are going to set the global standard
 
 ## Numbers
 
@@ -127,7 +130,7 @@ It offers practical tests for demand claims: count signed deals, ask what utiliz
 
 - **Where are the deals?:** Test a scarcity story by looking for signed contracts. If buyers are desperate and sellers can earn a large premium, announcements should follow quickly; when they do not, one side doubts the demand or the price. (Shanu Mathew, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t002539|Energy Gang 25:39]])
 - **Put the overbuild risk on the one making the bet:** Nobody knows the final load number, so choose the structure that holds up if it is wrong: whoever profits from scarcity or causes the build should pay for the asset if demand disappears. (Shanu Mathew, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t002642|Energy Gang 26:42]])
-- **Compare energy cost with what sits idle:** A load is flexible only if the saving beats the cost of idle equipment. With short-lived chips dominating [[Data Center|data center]] cost, a price discount rarely does, but earlier access to power can. (Shanu Mathew, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t004616|Energy Gang 46:16]])
+- **Compare energy cost with what sits idle:** Weigh the price of energy against the cost of the equipment that would stand idle. In a [[Data Center|data center]] short-lived chips dominate the cost, so there is little incentive to be flexible, but earlier access to power can change that. (Shanu Mathew, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t004616|Energy Gang 46:16]])
 - **Go back to old forecasts:** Jaffe revisits her scenarios with clients about five years later, separating errors of analysis from outside shocks, and uses the result to prepare for the next surprise. (Amy Myers Jaffe, [[Energy Gang 2025-03-18 What does financial market turmoil mean for low-carbon energy (Transcript)#^t011200|Energy Gang 1:12:00]])
 
 ## Predictions

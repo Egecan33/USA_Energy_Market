@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> NGI's Patrick Rau reads first quarter 2023 earnings calls and warns that [[US Department of Energy|DOE]]'s firm seven-year export deadline and tighter financing may mean fewer US [[Liquefied Natural Gas|LNG]] investment decisions than expected, which could help Mexico and Canada.
+> NGI's Patrick Rau reads first quarter 2023 earnings calls and warns that [[US Department of Energy|DOE]]'s seven-year export deadline and tighter financing may mean fewer US [[Liquefied Natural Gas|LNG]] investment decisions than expected, while projects in Mexico and Canada advance.
 
 [[NGI's Hub & Flow]] · 2023-05-19 · [Listen](https://hubflow.podbean.com/e/lng-takeaways-from-1q23-north-american-natural-gas-earnings-calls/) · [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls (Transcript)|Transcript]]
 
@@ -53,7 +53,7 @@ It is a dated snapshot of how the US [[Liquefied Natural Gas|LNG]] project queue
   > the U.S. Department of Energy has denied their application for an in-service extension, citing a lack of progress on the project
 - In 2023 DOE reaffirmed that US LNG projects should start exporting within seven years of authorization, and said it would consider an extension only if construction has started and circumstances outside the project's control caused the delay. (Patrick Rau, [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls (Transcript)#^t000224|NGI's Hub & Flow 2:24]]; fact, high confidence)
   > unless a project has both started construction and can demonstrate that extenuating circumstances outside of its control are to blame for delays
-- Rau expects DOE's stance on export deadlines to weigh most on partly contracted US projects approved early, whose financing is also threatened by rising interest rates and bank trouble. (Patrick Rau, [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls (Transcript)#^t000331|NGI's Hub & Flow 3:31]]; opinion, medium confidence)
+- Rau says DOE's stance on export deadlines could have major effects on US investment decisions, particularly for partly contracted projects approved early, whose financing is also threatened by rising interest rates and bank trouble. (Patrick Rau, [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls (Transcript)#^t000331|NGI's Hub & Flow 3:31]]; opinion, medium confidence)
   > particularly for the partially subscribed projects that were approved by DOE earlier in the process
 - NextDecade chief executive Matthew Schatzman, quoted by NGI in May 2023, said less LNG would be built than people think because of physical limits on how fast the industry can go, not because of weak demand. (Patrick Rau, [[NGI's Hub & Flow 2023-05-19 LNG Takeaways from 1Q23 North American Natural Gas Earnings Calls (Transcript)#^t000331|NGI's Hub & Flow 3:31]]; opinion, medium confidence)
   > I think there are some physical limitations on how fast we can go

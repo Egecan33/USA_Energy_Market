@@ -29,13 +29,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> New Energy Secretary Chris Wright sets out his case for more gas, open coal plants and faster building: judge an energy system by how well it serves people, and by what it delivers at [[Peak Demand|peak demand]].
+> New Energy Secretary Chris Wright sets out his case for more gas, keeping existing power plants open and faster building: judge an energy system by how well it serves people, and by what it delivers at [[Peak Demand|peak demand]].
 
 [[C.O.B. Tuesday]] · 2025-03-10 · Guests: [[Chris Wright]] (US Secretary of Energy, former head of Liberty Energy, [[US Department of Energy]]) · [Listen](https://www.buzzsprout.com/1120160/episodes/16760482-if-you-get-energy-wrong-nothing-else-matters-featuring-u-s-energy-secretary-chris-wright.mp3) · [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)|Transcript]]
 
 ## Summary
 
-Weeks into the job and at the start of CERAWeek 2025, Energy Secretary [[Chris Wright]] explains his approach to Veriten's Maynard Holt and Mike Bradley, who introduce him as a good friend. He says gas supplied about 40% of the growth in world energy use over 15 years, while the US went from the largest net importer to the largest net exporter with far fewer rigs. From that history he argues that doubling US exports in five or six years need not raise prices at home. On electricity, he says average prices rose more than 20% in four years with little [[Load Growth|demand growth]], and blames political mandates for weather-dependent sources. His main evidence is one hour: [[PJM Interconnection|PJM]]'s peak before dawn on 21 January 2025, when gas supplied 44%, nuclear and coal 22% each, and wind and solar 2% together. Because AI will add large demand, he wants existing plants kept open and new supply added fast, so data centers do not outbid households. He describes two blocked pipelines, Constitution and [[Northeast Supply Enhancement]], as simple fixes for New England and Long Island, and Puerto Rico's grid as an urgent case study. Europe is his warning: he says most of Britain's emission cut came from using less energy as industry moved abroad. Nuclear needs a government nudge and will not solve the next five or ten years. On climate he accepts that carbon dioxide is warming the planet, but says net zero by 2050 has no chance and costs far more than it returns. He admits the limits of his office too: lasting change goes through Congress, and he will not remove everything he would like to.
+Weeks into the job and at the start of CERAWeek 2025, Energy Secretary [[Chris Wright]] explains his approach to Veriten's Maynard Holt and Mike Bradley, who introduce him as a good friend. He says gas supplied about 40% of the growth in world energy use over 15 years, while the US went from the largest net importer to the largest net exporter with far fewer rigs. From that history he argues that doubling US exports in five or six years need not raise prices at home. On electricity, he says average prices rose more than 20% in four years with little [[Load Growth|demand growth]], and blames political mandates for weather-dependent sources. His main evidence is one hour: [[PJM Interconnection|PJM]]'s peak before dawn on 21 January 2025, when gas supplied 44%, nuclear and coal 22% each, and wind and solar 2% together. Because AI will add large demand, he wants existing plants kept open and new supply added fast, so data centers do not outbid households. He describes two blocked pipelines, Constitution and [[Northeast Supply Enhancement]], as simple fixes for New England and Long Island, and Puerto Rico's grid as an urgent case study. Europe is his warning: he says most of Britain's emission cut came from using less energy as industry moved abroad. Nuclear needs a government nudge and will not solve the next five or ten years. On climate he accepts that carbon dioxide is warming the planet, but says there is zero chance of solving it by 2050 and that trying costs far more than it returns. He admits the limits of his office too: lasting change goes through Congress, and he will not remove everything he would like to.
 
 ## Why It Matters
 
@@ -52,7 +52,7 @@ This is an early statement of the reasoning Wright brought to the department: pe
 - [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t002413|24:13]] **New England and blocked pipelines:** Cold spells push gas to homes and oil to power plants; two pipelines would help.
 - [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t002814|28:14]] **Running the department:** Wright wants the national labs to focus on science and expects lasting change to need Congress.
 - [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t003617|36:17]] **Europe, nuclear and Africa:** Britain's emission cuts are read as lost industry; nuclear is a long project; Africa needs coal and gas.
-- [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t004220|42:20]] **Climate views:** Warming is real, but Wright rejects a 2050 net-zero goal on cost and feasibility.
+- [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t004220|42:20]] **Climate views:** Warming is real, but Wright sees zero chance of solving it by 2050 and calls the attempt too costly.
 
 ## Key Claims
 
@@ -68,7 +68,7 @@ This is an early statement of the reasoning Wright brought to the department: pe
   > I'll make the maybe crazy prediction that we see it get to 50% of us electricity in the in the next several years
 - Average US electricity prices rose well over 20% in the four years to March 2025 with very little [[Load Growth|demand growth]]. Wright says the fuel cost of gas, nuclear and coal did not rise, and blames political mandates for intermittent sources. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t001006|C.O.B. Tuesday 10:06]]; opinion, low confidence)
   > we've seen well over a 20% rise in the [[Average Retail Price|average price of electricity]] even though we've seen very little demand growth
-- At [[PJM Interconnection|PJM]]'s early morning peak on 21 January 2025, Wright says supply was 44% gas, 22% nuclear, 22% coal, 6% hydro, 4% oil, 2% wind and zero solar. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t001208|C.O.B. Tuesday 12:08]]; number, high confidence)
+- At [[PJM Interconnection|PJM]]'s early morning peak on 21 January 2025, Wright says supply was 44% gas, 22% nuclear, 22% coal, 6% hydro, 4% oil, 2% wind and zero solar. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t001208|C.O.B. Tuesday 12:08]]; number, medium confidence)
   > 44% of the electricity on pjm came from natural gas 22% from nuclear 22% from coal 6% from Hydro 4% from oil
 - [[Peak Demand|Peak demand]] is the design criterion for a power grid, Wright argues, so a source absent at the peak leaves the need for all other plants unchanged and makes the whole system more expensive. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t001208|C.O.B. Tuesday 12:08]]; mechanism, medium confidence)
   > the grid you needed to meet that that demand moment was the same whether you had wind or solar or not
@@ -80,7 +80,7 @@ This is an early statement of the reasoning Wright brought to the department: pe
   > we've got to make it easier first to keep open our existing power plants and then how can we add new capacity as rapidly as possible
 - Wright expects AI to speed up drug discovery and [[Fusion Energy|fusion energy]] research, with large advances in fusion in the next few years, and argues that the US must lead in AI for economic and national defense reasons. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t001609|C.O.B. Tuesday 16:09]]; opinion, low confidence)
   > you're going to see huge advancements in Fusion in the next few years
-- Puerto Rico had received about $18 billion from Congress to rebuild its grid after the hurricane seven years earlier, but almost none was spent, while power cost about 40 cents per kWh with frequent blackouts. Wright blames the prior administration's choice to fund only renewables. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t002212|C.O.B. Tuesday 22:12]]; opinion, low confidence)
+- Congress allocated about $18 billion, by Wright's recollection, to rebuild Puerto Rico's grid after the hurricane seven years earlier, but almost none was spent, while power cost about 40 cents per kWh with frequent blackouts. Wright blames the prior administration's choice to fund only renewables. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t002212|C.O.B. Tuesday 22:12]]; opinion, low confidence)
   > almost none of that money has been spent they got 40 cents a kilowatt hour electricity large significant blackouts all the time
 - In New England cold spells, gas goes to home heating first, which pulls it away from power plants, and oil can then supply up to 20% of the region's electricity at high cost. (Chris Wright, [[C.O.B. Tuesday 2025-03-10 If You Get Energy Wrong, Nothing Else Matters Featuring U.S. Energy Secretary (Transcript)#^t002413|C.O.B. Tuesday 24:13]]; mechanism, high confidence)
   > New England and those cold spikes oil becomes oil can be up to 20% of their total electricity
@@ -171,7 +171,6 @@ This is an early statement of the reasoning Wright brought to the department: pe
 - [[Takeaway Capacity]]
 - [[Carbon Leakage]]
 - [[Clean Firm Power]]
-- [[Federal Permitting Nexus]]
 - [[Independent Power Producer]]
 
 ## Entities
@@ -202,3 +201,4 @@ This is an early statement of the reasoning Wright brought to the department: pe
 - How do the department's own export studies compare with his estimate of 15 or 16 more rigs for doubled exports?
 - How much of Puerto Rico's $18 billion was obligated or spent by March 2025, and on which projects?
 - What share of the drop in UK energy use came from efficiency and not from lost industry?
+- Do PJM's own records confirm the date, the hour (Wright says 4 or 5 a.m.) and the fuel shares he gives for the 21 January 2025 peak?

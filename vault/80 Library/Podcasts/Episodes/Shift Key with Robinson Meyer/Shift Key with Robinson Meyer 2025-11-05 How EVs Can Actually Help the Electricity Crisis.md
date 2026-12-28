@@ -101,6 +101,10 @@ The episode separates two problems that are often merged: moving charging to che
   > gets to treat Weave Grid as exactly the same as rate-basing another transformer
 - Cost-of-service utilities are biased against flexibility that avoids capital spending, since they earn a return on capital but only pass through operating expense. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)#^t010136|Shift Key with Robinson Meyer 1:01:36]]; mechanism, high confidence)
   > they're going to be systematically biased against turning to your solution to avoid investing in capital
+- Connected vehicles and chargers need clear security guidance and standards, because hostile actors could hack them and push their load the wrong way, which would endanger the grid. (Apoorv Bhargava, [[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)#^t010555|Shift Key with Robinson Meyer 1:05:55]]; opinion, medium confidence)
+  > if bad actors, if bad state actors, if anybody gets involved and hacks these things and makes them go in the wrong direction
+- Federal climate programs under Biden aimed at the right outcomes but carried so much process that small firms struggled to apply and incumbents gained, says Bhargava, whose startup has about 70 to 75 people. (Apoorv Bhargava, [[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)#^t010800|Shift Key with Robinson Meyer 1:08:00]]; opinion, medium confidence)
+  > the sheer amount of process around it made it really, really hard
 - The EV share of US vehicle sales fell from about 12% in September 2025 to about 5% in October, the first month after the $7,500 federal tax credit ended, by early JD Power and [[S&P Global]] Mobility estimates. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-11-05 How EVs Can Actually Help the Electricity Crisis (Transcript)#^t011022|Shift Key with Robinson Meyer 1:10:22]]; number, high confidence)
   > the EV market share plummeted from about 12% of vehicles sold in September to only 5% in October
 

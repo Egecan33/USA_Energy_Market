@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Wind-industry hosts reject the radar rationale for the December 2025 pause of five US [[Offshore Wind Power|offshore wind]] projects and say the lasting damage is that approvals and contracts no longer make a project safe.
+> Allen Hall and Joel Saxum reject the radar rationale for the December 2025 pause of five US [[Offshore Wind Power|offshore wind]] projects, and Rosemary Barnes says approvals and contracts no longer make a project in any technology feel safe.
 
 [[The Uptime Wind Energy Podcast]] · 2025-12-30 · [Listen](https://weatherguardwind.com/trump-offshore-drone-ban/) · [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)|Transcript]]
 
@@ -33,7 +33,7 @@ Allen Hall, Joel Saxum and Rosemary Barnes, who host a wind-service trade podcas
 
 ## Why It Matters
 
-The useful idea is Barnes's: the pause raises the risk of any long project that depends on federal approval, not only [[Offshore Wind Power|offshore wind]]. The hosts work in the wind industry and none of them claims to know what the classified reports say, so their verdict on the radar argument is informed opinion, not a finding. For operators, the drone ban is the practical item, because it sets a slow deadline for inspection fleets built on DJI hardware.
+The useful idea is Barnes's: the pause raises the risk of any long project that depends on federal approval, not only [[Offshore Wind Power|offshore wind]]. The hosts work in the wind industry, the show is sponsored by Weather Guard Lightning Tech, which sells lightning protection for turbines, and none of the hosts claims to know what the classified reports say, so their verdict on the radar argument is informed opinion, not a finding. For operators, the drone ban is the practical item, because it sets a slow deadline for inspection fleets built on DJI hardware.
 
 ## Episode Map
 

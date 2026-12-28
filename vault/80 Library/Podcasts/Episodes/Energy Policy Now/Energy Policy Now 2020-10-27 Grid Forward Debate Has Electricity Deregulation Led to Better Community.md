@@ -28,7 +28,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> In a 2020 debate, a former Alberta regulator and a former [[Southern Company]] executive agree on wholesale competition and regulated wires, but split on residential [[Retail Choice|retail choice]] and on whether markets bring enough capacity.
+> In a 2020 debate, a former Alberta regulator and a former [[Southern Company]] executive agree on wholesale competition and regulated wires, but split on [[Retail Choice|retail choice]] for households and on whether regulated utilities innovate enough.
 
 [[Energy Policy Now]] · 2020-10-27 · Guests: [[Mark Kolesar]] (Managing principal, former chairman of the Alberta Utilities Commission, Kolesar Buchanan and Associates), [[Bruce Edelston]] (President, former vice president for energy policy at Southern Company, Energy Policy Group) · [Listen](https://kleinmanenergy.upenn.edu/energy-policy-now/grid-forward-debate-has-electricity-deregulation-led-better-community-outcomes) · [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)|Transcript]]
 
@@ -82,6 +82,8 @@ It separates the parts of [[Electricity Restructuring|deregulation]] that even a
   > New entrants have generally been the ones to promote green energy alternatives
 - Edelston supports wholesale competition and wider geographic dispatch, because the larger the area dispatched jointly, the lower the cost for customers. (Bruce Edelston, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0038|Energy Policy Now ¶38]]; mechanism, medium confidence)
   > the larger the area where joint dispatch or [[Security-Constrained Economic Dispatch|economic dispatch]] occurs, the lower the cost for customers
+- Competition for regulated utilities is already arriving almost everywhere through distributed generation and self-supply, Kolesar argues, so regulators have no choice but to work toward an orderly transition to a more competitive market. (Mark Kolesar, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0015|Energy Policy Now ¶15]]; opinion, medium confidence)
+  > competition for the regulated utility is already happening in electricity markets virtually everywhere
 
 ## Numbers
 
@@ -93,7 +95,7 @@ It separates the parts of [[Electricity Restructuring|deregulation]] that even a
 
 ## Mental Models
 
-- **Four markets, not one:** Ask which part is being deregulated: wholesale energy, capacity, retail supply or wires. Agreement is wide on competitive energy and regulated wires, and most of the dispute sits in retail supply and capacity. (Bruce Edelston, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0018|Energy Policy Now ¶18]])
+- **Four markets, not one:** Ask which part is being deregulated: wholesale energy, capacity, retail supply or wires. Agreement is wide on competitive energy and regulated wires, and Edelston places the major problems in retail supply and capacity. (Bruce Edelston, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0018|Energy Policy Now ¶18]])
 - **Innovation as discovery:** New products appear when a supplier has a reason to look for them. Without a rival, a utility may match an innovation once it exists but has little incentive to find it first. (Mark Kolesar, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0040|Energy Policy Now ¶40]])
 - **[[Frequency Regulation|Regulation]] as an insurance policy:** [[Cost-of-Service Regulation|Cost-of-service regulation]] charges customers a premium for assured reserve margins. The question is not whether it costs more but whether the avoided worst case is worth the premium. (Bruce Edelston, [[Energy Policy Now 2020-10-27 Grid Forward Debate Has Electricity Deregulation Led to Better Community (Transcript)#^p0020|Energy Policy Now ¶20]])
 
@@ -134,6 +136,7 @@ It separates the parts of [[Electricity Restructuring|deregulation]] that even a
 - [[Dynamic Pricing]]
 - [[Voluntary Green Power Procurement]]
 - [[Security-Constrained Economic Dispatch]]
+- [[Distributed Energy Resource]]
 
 ## Entities
 

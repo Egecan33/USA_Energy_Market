@@ -82,7 +82,7 @@ It explains why cheap gas alone does not produce on-site power deals: the produc
   > There's not necessarily a proven model, economic model to make these things work on the scale
 - In Texas the regulatory issues for [[Behind-the-Meter Gas Generation|behind-the-meter gas]] projects are fairly clear, according to Clark, while the commercial terms among many parties are what still has to be sorted out. (Bryan Clark, [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002716|NGI's Hub & Flow 27:16]]; opinion, medium confidence)
   > the regulatory issues are fairly clear-cut and can be addressed easily
-- [[Energy Transfer]] announced in February 2025 a sale of up to about 500,000 [[Million British Thermal Units|MMBtu]]/d to a data center developer for a behind-the-meter project, but no generation supplier had been announced, and Clark cites stories of five- to seven-year waits for gas turbines. (Bryan Clark, [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002833|NGI's Hub & Flow 28:33]]; fact, medium confidence)
+- [[Energy Transfer]] announced in February 2025 that it would be able to sell almost 500,000 [[Million British Thermal Units|MMBtu]]/d to a data center developer for a behind-the-meter project, but no generation supplier had been announced, and Clark cites stories of five- to seven-year waits for gas turbines. (Bryan Clark, [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002833|NGI's Hub & Flow 28:33]]; fact, medium confidence)
   > you hear stories about five to seven years out to get a gas turbine
 
 ## Numbers
@@ -95,7 +95,7 @@ It explains why cheap gas alone does not produce on-site power deals: the produc
 | Waha forward price for next winter | about 4 | $/MMBtu | 2025-07 | Waha | Chris Newman | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t000919\|NGI's Hub & Flow 9:19]] |
 | Share of a Permian producer's revenue that comes from oil | 90 to 95 | percent | 2025 | Permian Basin | Bryan Clark | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t001241\|NGI's Hub & Flow 12:41]] |
 | Energy as a share of a [[Data Center\|data center]]'s overall capital outlay, as Berg has heard | 20 or less | percent | 2025 |  | Jared Berg | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t001717\|NGI's Hub & Flow 17:17]] |
-| Gas supply in [[Energy Transfer]]'s announced data center deal | about 0.5 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2025-02 | Texas | Bryan Clark | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002833\|NGI's Hub & Flow 28:33]] |
+| Gas supply in [[Energy Transfer]]'s proposed data center project | about 0.5 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2025-02 | Texas | Bryan Clark | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002833\|NGI's Hub & Flow 28:33]] |
 | Wait for a new gas turbine, anecdotal | 5 to 7 | years | 2025 |  | Bryan Clark | [[NGI's Hub & Flow 2025-07-17 Stranded No More – Permian Basin Data Centers Tapping Associated Natural (Transcript)#^t002833\|NGI's Hub & Flow 28:33]] |
 
 ## Mental Models
@@ -129,7 +129,6 @@ It explains why cheap gas alone does not produce on-site power deals: the produc
 - [[Retail Electric Provider]]
 - [[Counterparty Credit Risk]]
 - [[Off-Grid Data Center]]
-- [[Slot Reservation Agreement]]
 
 ## Entities
 

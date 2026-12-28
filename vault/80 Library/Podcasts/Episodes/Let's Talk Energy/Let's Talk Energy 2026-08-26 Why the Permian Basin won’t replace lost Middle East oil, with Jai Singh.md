@@ -88,6 +88,8 @@ It separates two questions that are often merged: whether the [[Permian Basin|Pe
   > drilling will still be oil focused
 - If [[Waha Hub|Waha]] gas fetched three or four dollars, the added revenue would lower the oil price at which a Permian well breaks even, so gas prices are becoming part of oil drilling decisions. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003301|Let's Talk Energy 33:01]]; mechanism, high confidence)
   > three or four bucks for your Waha sometime in the future, that changes your oil uh breakeven
+- ExxonMobil signed a 20-year gathering, processing and transportation agreement with [[Targa Resources|Targa]] in the week of the August 2026 recording to handle a massive increase in Permian gas, after saying on its earnings call that it was not particularly interested in targeting gassier formations. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003301|Let's Talk Energy 33:01]]; fact, high confidence)
+  > went out and signed a 20-year gathering processing and transportation agreement with Targa
 - Producers increasingly commit to pipeline projects such as [[WhiteWater]]'s Solitude, twin 48-inch lines from the Permian to Katy, so that they do not have to pay others to take gas at Waha. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003408|Let's Talk Energy 34:08]]; mechanism, medium confidence)
   > would rather like commit to like this uh this [[Solitude Pipeline|solitude pipeline]] project than risk
 - Singh says associated gas from the Permian is probably the most important input for modeling [[Henry Hub]], and that without it US gas prices would be very high as [[Data Center|data center]], power and [[Liquefied Natural Gas|LNG]] demand grows. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003620|Let's Talk Energy 36:20]]; opinion, medium confidence)
@@ -113,12 +115,12 @@ It separates two questions that are often merged: whether the [[Permian Basin|Pe
 | Waha gas price | a bit less than 2 | $/MMBtu | 2026-08 | Permian Basin | Noah Brenner | [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t002826\|Let's Talk Energy 28:26]] |
 | Waha discount to [[Henry Hub]] | basically 1 | $/MMBtu | 2026-08 | Permian Basin | Jai Singh | [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003201\|Let's Talk Energy 32:01]] |
 | Planned scale of the [[Solitude Pipeline\|Solitude pipeline]] system, as recalled by Singh | 5 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-08 | Permian Basin to Katy | Jai Singh | [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003408\|Let's Talk Energy 34:08]] |
-| Peak Permian gas output in Rystad's base case, reached in the 2030s | 36 or 37 | Bcf/d | 2030 | Permian Basin | Jai Singh | [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003620\|Let's Talk Energy 36:20]] |
+| Peak Permian gas output in Rystad's base case, reached in the 2030s | 36 or 37 | Bcf/d |  | Permian Basin | Jai Singh | [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003620\|Let's Talk Energy 36:20]] |
 
 ## Mental Models
 
 - **Drill to fill:** A returns-focused owner sets the drilling pace by the pipes and plants it already has. Extra price does not bring extra oil unless it also pays for new gathering and processing. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t000726|Let's Talk Energy 7:26]])
-- **The [[Permian Basin|Permian]] as a giant conventional project:** For the largest companies, shale has become a long, planned development in which facilities and capital are staged over years, so it reacts to a price spike much as a big field would. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t001953|Let's Talk Energy 19:53]])
+- **The [[Permian Basin|Permian]] as a giant conventional project:** For the super majors the Permian now works like one giant conventional project, so facilities and capital deployment can be managed in a more structured and efficient way. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t001953|Let's Talk Energy 19:53]])
 - **Inventory is a snapshot:** A count of remaining good wells depends on today's cost and recovery. Both move, so tiers should be read as a current estimate and not as a fixed stock being used up. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t001247|Let's Talk Energy 12:47]])
 - **Breakeven of the well, not of the oil:** Operators judge the return on the whole well. When the gas stream turns from a cost into revenue, the oil price they need falls. (Jai Singh, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003301|Let's Talk Energy 33:01]])
 
@@ -130,6 +132,8 @@ It separates two questions that are often merged: whether the [[Permian Basin|Pe
   > 36 or 37 BCF per day from the Permian peak in the 2030s
 - [ ] Mergers between public Permian and shale companies will continue, perhaps including smaller mid-cap Permian firms. (Matthew Bernstein, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t002408|Let's Talk Energy 24:08]])
   > that next phase is going to continue perhaps even with some um, you know, smaller uh mid-cap um Permian companies
+- [ ] Permian oil production will keep growing, though modestly, into the early 2030s, as the host sums up the Rystad view. (Noah Brenner, [[Let's Talk Energy 2026-08-26 Why the Permian Basin won’t replace lost Middle East oil, with Jai Singh (Transcript)#^t003832|Let's Talk Energy 38:32]])
+  > the basin will continue to grow, albeit modestly, into the early 2030s
 
 ## Disagreements
 

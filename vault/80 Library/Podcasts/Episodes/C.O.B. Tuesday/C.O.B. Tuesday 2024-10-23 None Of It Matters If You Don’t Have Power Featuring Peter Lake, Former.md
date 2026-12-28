@@ -114,6 +114,8 @@ It is a first-hand account of how Texas regulators rebuilt [[Electric Reliabilit
   > If you want access to the money, you've got to show us how you're gonna provide reliable power
 - Jeff Tillery warned in October 2024 that nuclear sentiment had changed so fast, after Three Mile Island and tech company contracts, that investors should watch supply chain, regulatory, fuel and commercial limits. (Jeff Tillery, [[C.O.B. Tuesday 2024-10-23 None Of It Matters If You Don’t Have Power Featuring Peter Lake, Former (Transcript)#^t000321|C.O.B. Tuesday 3:21]]; opinion, medium confidence)
   > don't know if we're going into overhyped territory
+- Lake wants the same realism about thermal plants as about renewables: natural gas plants are very complex machines and also suffer forced derates. (Peter Lake, [[C.O.B. Tuesday 2024-10-23 None Of It Matters If You Don’t Have Power Featuring Peter Lake, Former (Transcript)#^t005833|C.O.B. Tuesday 58:33]]; opinion, medium confidence)
+  > Natural gas plants have forced D rates, they're incredibly complex machines
 
 ## Numbers
 

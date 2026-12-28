@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Deputy Energy Secretary James Danly sets out the case for keeping coal plants open through emergency orders and $850 million of upgrades, and says new coal builds need a commercial case before [[US Department of Energy|DOE]] lends to them.
+> Deputy Energy Secretary James Danly sets out the case for keeping coal plants open through emergency orders and $850 million of upgrades, and says [[US Department of Energy|DOE]] would back new coal builds, with loans possible, if there is a commercial case.
 
 [[Coal Nation]] · 2026-08-10 · Guests: [[James Danly]] (Deputy Secretary of Energy, US Department of Energy) · [Listen](https://4e97cb44-8962-4b66-b4b8-f8b577e17868.libsyn.com/episode-20-grid-reliability-and-the-future-of-coal-with-james-danly) · [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)|Transcript]]
 
@@ -73,7 +73,7 @@ It is a first-hand statement of how [[US Department of Energy|DOE]] justified it
   > they got right up to the brink of needing to, and then thankfully before the end of the day, they didn't
 - Upgrading existing coal plants beats replacing them, in Danly's view, because the sites already exist and a longer life can be had for a fraction of the billions a replacement would cost. (James Danly, [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)#^t001158|Coal Nation 11:58]]; opinion, medium confidence)
   > it would be folly to engage in the billions of dollars of replacement cost if for a fraction of that you could simply upgrade the fleet that exists
-- DOE would back a new greenfield coal plant only if there is a commercial case for it, and Danly invites developers to discuss loans from the Energy Dominance Financing Office. (James Danly, [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)#^t001158|Coal Nation 11:58]]; fact, high confidence)
+- DOE would be completely behind a new greenfield coal plant if there is a commercial case for it, and Danly invites developers to discuss loans from the Energy Dominance Financing Office. (James Danly, [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)#^t001158|Coal Nation 11:58]]; fact, high confidence)
   > if there is a commercial case to be made for it, the DOE would be completely behind such a thing
 - Large new loads now arrive in months where a factory once waited years for its connection, so the existing generation fleet has to carry the gap while new plants and lines are built. (James Danly, [[Coal Nation 2026-08-10 Episode 20 Grid Reliability and the Future of Coal with James Danly (Transcript)#^t001505|Coal Nation 15:05]]; mechanism, medium confidence)
   > you need to be able to take advantage, at least in the interim, of the pre existing generation fleet

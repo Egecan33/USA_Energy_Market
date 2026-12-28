@@ -87,13 +87,15 @@ It splits [[PJM Interconnection|PJM]]'s capacity bill into a part caused by tigh
   > PGM's board overrode this because they thought that the alternative that was supported by the membership wouldn't procure enough power
 - Data centers should make electricity cheaper, because power systems have very high fixed costs that more demand can spread and because data centers can afford to invest in the system. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t001856|SemiAnalysis Weekly 18:56]]; opinion, medium confidence)
   > the more demand you have, the more you can spread that fixed cost out across everyone
+- Better deployment of batteries is probably a very big wasted opportunity on the electricity system, Boswall says, and could do a lot to bring down the price of electricity. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t002321|SemiAnalysis Weekly 23:21]]; opinion, medium confidence)
+  > There's a huge amount of opportunity for bringing down the price of electricity through better deployment of batteries
 - PJM's [[Interconnection|interconnection]] studies are slow partly because they test whether a plant can deliver across a very large area; Boswall says many grids only require delivery to a large enough local area. He adds he is not certain that this leads PJM to overbuild wires. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t002321|SemiAnalysis Weekly 23:21]]; mechanism, medium confidence)
   > it does these deliverability studies that work across a very large area
 - Many of the voters in PJM's stakeholder process are existing generators that earn windfalls from constrained supply, though Boswall thinks a lot of them also want to build new plants. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t003205|SemiAnalysis Weekly 32:05]]; opinion, medium confidence)
   > They're getting windfalls off this kind of constrained uh supply and and increased price
 - About 10% of PJM's system, made up of [[Vertically Integrated Utility|vertically integrated utilities]] that cover their own demand with their own supply, does not take part in the capacity auction. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t003704|SemiAnalysis Weekly 37:04]]; number, medium confidence)
   > like 10% of the system doesn't even participate in this auction
-- The case against SemiAnalysis's critique, stated by Boswall himself, is that overpaying for more capacity than needed is acceptable because electricity is too important to risk a shortfall. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t004020|SemiAnalysis Weekly 40:20]]; opinion, high confidence)
+- The case against SemiAnalysis's critique, raised by host Jordan Nanos and spelled out by Boswall, is that overpaying for more capacity than needed is acceptable because electricity is too important to risk a shortfall. (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t004020|SemiAnalysis Weekly 40:20]]; opinion, high confidence)
   > the counterargument is uh you can't be too careful
 
 ## Numbers
@@ -132,7 +134,7 @@ It splits [[PJM Interconnection|PJM]]'s capacity bill into a part caused by tigh
 
 - **What drives [[PJM Interconnection|PJM]]'s price increases:** Auction design that constrains supply and overstates need is the cause; data centers are blamed because market design is a harder story to tell. Against: News coverage, mostly sourced to PJM, that says data centers raise electricity rates (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t000202|SemiAnalysis Weekly 2:02]])
 - **Who should sign the emergency auction contracts:** Data centers should take on the liability directly, as the member-backed design proposed, instead of PJM contracting and passing it on. Against: PJM's board, which overrode the members because it thought their design would not procure enough power (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t002954|SemiAnalysis Weekly 29:54]])
-- **Whether PJM's size is the problem:** Being large is good for a grid because it brings economies of scale; what cannot function is PJM's bureaucracy and governance. Against: A simple reading of the [[Federal Energy Regulatory Commission|FERC]] chair's remark that PJM is too big to function (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t003305|SemiAnalysis Weekly 33:05]])
+- **Whether PJM's size is the problem:** Being large is good for a grid because it brings economies of scale; what cannot function is PJM's bureaucracy and governance. Against: The idea that physical size itself is the fault; Boswall says he basically agrees with the [[Federal Energy Regulatory Commission|FERC]] chair that PJM is too big to function, and reads that as a remark about governance (Robert Boswall, [[SemiAnalysis Weekly 2026-08-20 Ep. 026 - PJM's $12B Modeling Mistake Is Hitting Ratepayers Again (Transcript)#^t003305|SemiAnalysis Weekly 33:05]])
 
 ## Concepts
 
@@ -168,6 +170,7 @@ It splits [[PJM Interconnection|PJM]]'s capacity bill into a part caused by tigh
 - [[Fixed Resource Requirement]]
 - [[Vertically Integrated Utility]]
 - [[Planning Reserve Margin]]
+- [[Battery Energy Storage System]]
 
 ## Entities
 

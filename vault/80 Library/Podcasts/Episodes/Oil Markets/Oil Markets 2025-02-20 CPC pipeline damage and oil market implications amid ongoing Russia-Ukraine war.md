@@ -35,7 +35,7 @@ Joel Hanley hosts three [[S&P Global Commodity Insights|Platts]] colleagues days
 
 ## Why It Matters
 
-It shows how one export route through a country at war ties Kazakhstan's oil, and Europe's [[Sweet Crude Oil|sweet crude]] supply, to the conflict. It also shows that the price effect of an outage depends on the state of the market it hits: ample sweet crude and storage muted the first reaction. The views come from [[S&P Global Commodity Insights|Platts]], which assesses the prices it discusses, and were recorded within days of the strike, so the outage figures are early estimates.
+It shows how one export route through a country at war ties Kazakhstan's oil, and Europe's [[Sweet Crude Oil|sweet crude]] supply, to the conflict. The first price reaction was muted: traders wanted to see how much flow would be lost and for how long, and port storage delays the effect. That an oversupplied sweet market also softened the reaction is our inference. The views come from [[S&P Global Commodity Insights|Platts]], which assesses the prices it discusses, and were recorded within days of the strike, so the outage figures are early estimates.
 
 ## Episode Map
 
@@ -56,12 +56,14 @@ It shows how one export route through a country at war ties Kazakhstan's oil, an
   > the flows through the pipeline uh apparently are going to be reduced by 30% or thereabouts
 - Large storage tanks at the port of Novorossiysk give CPC exports a short buffer, so loadings do not fall at once when the pipeline is disrupted. (Nick Coleman, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000416|Oil Markets 4:16]]; mechanism, high confidence)
   > There is a bit of a buffer there because there are storage facilities
-- Kazakh CPC Blend is not under sanctions although it moves through Russia, so buyers avoid the complications of Russian Urals crude, which also differs in quality. (Nick Coleman, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000206|Oil Markets 2:06]]; fact, high confidence)
+- Kazakh CPC Blend is not under sanctions although it moves through Russia, so it carries far fewer complications than Russian Urals crude, which also differs in quality. (Nick Coleman, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000206|Oil Markets 2:06]]; fact, high confidence)
   > it's an unsanctioned oil grade, so the complications attached to Russian oil are much less
 - CPC Blend generally trades at a discount to [[Dated Brent]] even though it is a light sweet grade, and Hanley ties this to its large volume. (Joel Hanley, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000416|Oil Markets 4:16]]; fact, high confidence)
   > despite being licensed sweet, has often traded at a discount to dated
 - Traders in Mediterranean [[Sweet Crude Oil|sweet crude]] showed no immediate alarm after the CPC strike and wanted time to judge how much flow would be lost and for how long. (Luke Stuart, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000520|Oil Markets 5:20]]; fact, high confidence)
   > have so far not reacted with any immediate concern to the joint attack
+- In February 2025 several light sweet crude grades held no premium over heavy sour grades, which Hanley links to the [[Organization of the Petroleum Exporting Countries|OPEC]] situation and to sanctions pressure on Russia. (Joel Hanley, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000520|Oil Markets 5:20]]; opinion, medium confidence)
+  > absolutely not at a premium to to heavy sour grades given the OPEC situation
 - [[S&P Global Commodity Insights|Platts]] assessed CPC Blend at a $4 a barrel discount to Dated Brent on February 13, 2025, four days before the strike, the steepest discount since March 2023. (Luke Stuart, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t001311|Oil Markets 13:11]]; number, high confidence)
   > the steepest discount we've seen since March 2023
 - Mediterranean sweet crude was weak in early 2025 because planned and unplanned refinery outages cut demand while CPC Blend output rose significantly; some February Azeri Light cargoes slipped into March. (Luke Stuart, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t001311|Oil Markets 13:11]]; mechanism, high confidence)
@@ -97,7 +99,7 @@ It shows how one export route through a country at war ties Kazakhstan's oil, an
 
 ## Mental Models
 
-- **The same outage in a long or a short market:** The price effect of lost supply depends on the market it hits. With refineries down, [[Sweet Crude Oil|sweet crude]] plentiful and tanks at the port, a 30% cut in a big grade first draws a wait-and-see response. (Joel Hanley, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000520|Oil Markets 5:20]])
+- **The same outage in a long or a short market:** Hanley points out that a loss of about 30% falls into a market where several light sweet grades hold no premium over heavy sour ones, so an outage has to be read together with the market it hits. That the surplus muted the reaction is our inference; Stuart's reasons for the wait-and-see mood were port storage and doubt about the size and length of the loss. (Joel Hanley, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000520|Oil Markets 5:20]])
 - **Possible is not optimal:** An alternative route has to be judged on legal limits, ship size, handling cost and blending effects as well as on whether oil can physically move. Workarounds protect volume for a time but cost price. (Nick Coleman, [[Oil Markets 2025-02-20 CPC pipeline damage and oil market implications amid ongoing Russia-Ukraine war (Transcript)#^t000955|Oil Markets 9:55]])
 
 ## Predictions
@@ -117,6 +119,7 @@ It shows how one export route through a country at war ties Kazakhstan's oil, an
 - [[Refinery Turnaround]]
 - [[Refinery Utilization]]
 - [[Export Arbitrage]]
+- [[Sour Crude Oil]]
 
 ## Entities
 

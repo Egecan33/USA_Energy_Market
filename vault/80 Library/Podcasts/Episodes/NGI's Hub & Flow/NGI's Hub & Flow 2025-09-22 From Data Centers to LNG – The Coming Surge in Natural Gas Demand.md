@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> NGI's Leticia Gonzales says US gas demand is set to rise from [[Liquefied Natural Gas|LNG]] and data centers, but the [[Data Center|data center]] part is so uncertain, and pipeline space so tight, that forward prices may not carry all the upside risk.
+> NGI's Leticia Gonzales says US gas demand is set to rise from [[Liquefied Natural Gas|LNG]] and data centers, that nobody yet knows how much data centers will add, and that forward prices probably leave out some upside risk.
 
 [[NGI's Hub & Flow]] · 2025-09-22 · Guests: [[Leticia Gonzales]] (Managing director of North American natural gas pricing, [[Natural Gas Intelligence]]) · [Listen](https://hubflow.podbean.com/e/from-data-centers-to-lng-%e2%80%93-the-coming-surge-in-natural-gas-demand/) · [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)|Transcript]]
 
@@ -60,14 +60,14 @@ The episode shows how wide the range of [[Data Center|data center]] gas demand s
   > there's some projects that aren't even announced until they're well under construction
 - Lower 48 gas production was near 107 Bcf/d in September 2025, close to record levels, and one conference analyst said it would probably need to reach about 111 Bcf/d in 2026 to keep pace with demand. (Kevin Dobbs, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000635|NGI's Hub & Flow 6:35]]; number, medium confidence)
   > production probably need to reach about 111 BCF per day next year
-- [[Permian Basin|Permian]] [[Associated Natural Gas|associated gas]] grew by more than 2 Bcf/d in 2025, but NGI expected growth of less than 1 Bcf/d in 2026 as rigs left the basin. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000635|NGI's Hub & Flow 6:35]]; forecast, medium confidence)
+- [[Permian Basin|Permian]] [[Associated Natural Gas|associated gas]] grew by more than 2 Bcf/d in 2025, but NGI expected growth of less than 1 Bcf/d in 2026 as rigs left the basin. Gonzales adds that [[Organization of the Petroleum Exporting Countries|OPEC]]'s return of oil supply may also affect associated gas. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000635|NGI's Hub & Flow 6:35]]; forecast, medium confidence)
   > we're looking at growth of less than one BCF per day in 2026
-- Jack Weixel of East Daley Analytics estimated that [[Haynesville Shale|Haynesville]] gas production would grow by nearly 2.5 Bcf/d in 2026, helped by new pipelines, with Appalachia adding close to another half. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000739|NGI's Hub & Flow 7:39]]; forecast, medium confidence)
+- Jack Weixel of East Daley Analytics estimated that [[Haynesville Shale|Haynesville]] gas production would grow by nearly 2.5 Bcf/d in 2026, helped by new pipelines. Gonzales herself expects Appalachia to add close to another half. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000739|NGI's Hub & Flow 7:39]]; forecast, medium confidence)
   > he estimated that Haynesville production would grow by nearly two and a half BCF per day in 2026
 - A warm winter can cut next year's gas supply growth: less gas leaves storage, prices fall short of the [[Forward Curve|forward curve]] and producers in areas like the Haynesville hold back, which Gonzales says is what happened in 2025. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000739|NGI's Hub & Flow 7:39]]; mechanism, medium confidence)
   > if we get a warm winter, we could see less gas being withdrawn from storage
-- NGI's [[Henry Hub]] forward price for the start of the 2026 [[Injection Season|injection season]] rose from a little over $3 to around $3.50 between September 2024 and September 2025, which Gonzales puts down largely to [[Liquefied Natural Gas|LNG]] buildout and partly to data centers. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000947|NGI's Hub & Flow 9:47]]; number, high confidence)
-  > that April, May timeframe at a little more than $3
+- NGI's [[Henry Hub]] forward price for the start of the 2026 [[Injection Season|injection season]] rose from a little over $3 to around $3.50 (transcribed as $350) between September 2024 and September 2025. Gonzales says higher prices run through the end of the decade, largely because of [[Liquefied Natural Gas|LNG]] buildout and partly because of data centers. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000947|NGI's Hub & Flow 9:47]]; number, high confidence)
+  > at a little more than $3. Today that number is around $350
 - Gonzales judges that the Henry Hub curve in September 2025, which peaked in summer 2026, probably did not price in all the upside risk. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000947|NGI's Hub & Flow 9:47]]; opinion, medium confidence)
   > there's probably some upside risk that's not currently being priced into the market
 
@@ -89,7 +89,7 @@ The episode shows how wide the range of [[Data Center|data center]] gas demand s
 
 ## Mental Models
 
-- **Demand counts err in both directions:** A pipeline of announced projects can overcount, because one project is shopped in several places, and undercount, because others stay unannounced until construction. Check both before trusting a total. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000426|NGI's Hub & Flow 4:26]])
+- **Demand counts err in both directions:** A pipeline of announced projects can overcount, because one project is shopped in several places, and undercount, because others stay unannounced until construction. (Leticia Gonzales, [[NGI's Hub & Flow 2025-09-22 From Data Centers to LNG – The Coming Surge in Natural Gas Demand (Transcript)#^t000426|NGI's Hub & Flow 4:26]])
 
 ## Predictions
 

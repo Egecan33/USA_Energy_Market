@@ -25,11 +25,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-This audio version of a Housley Carr blog asks whether the Mancos Shale can revive gas production in the San Juan Basin of New Mexico and Colorado. The basin made nearly 4.5 [[Billion Cubic Feet per Day|Bcf/d]] in 2000, about 8 percent of US onshore gas, and about 2 Bcf/d in recent years. Horizontal Mancos wells changed the direction for a time: output went from under 100 MMcf/d in early 2021 to more than 500 MMcf/d in the winter of 2025 to 2026, then slipped below 400 in the spring. Producers blame low regional prices and, after the Iran conflict, a move of drilling toward oil elsewhere. The case for growth comes from companies with a stake in it. Mach Natural Resources, which bought into the basin in 2025 for $771 million, says its wells rival the [[Haynesville Shale|Haynesville]] and [[Appalachian Basin|Marcellus]] and that the cost of a three-mile well has fallen from nearly $20 million to under $15 million. Logos Energy, which Sixth Street bought in June 2026 for about $1 billion, reports record 30-day rates. The case for patience is price. TXO Partners says it needs $3.50 to $4 per [[Million British Thermal Units|MMBtu]] in the basin and will probably not drill in 2027. San Juan gas has recently sold 40 cents to $1.10 below [[Henry Hub]]. [[RBN Energy|RBN]]'s view is that pipelines toward Arizona, including one planned by Tallgrass, could lift local prices and with them drilling. The pipeline details are left for a later blog, and the last part of the recording is about Dolly Parton.
+This audio version of a Housley Carr blog asks whether the Mancos Shale can revive gas production in the San Juan Basin of New Mexico and Colorado. The basin made nearly 4.5 [[Billion Cubic Feet per Day|Bcf/d]] in 2000, about 8 percent of US onshore gas, and about 2 Bcf/d in recent years. Output from horizontal Mancos wells grew: it went from under 100 MMcf/d in early 2021 to more than 500 MMcf/d in the winter of 2025 to 2026, then slipped below 400 in the spring. Producers blame low regional prices and, after the Iran conflict, a move of drilling toward oil elsewhere. The case for growth comes from companies with a stake in it. Mach Natural Resources, which bought into the basin in 2025 for $771 million, says its wells rival the [[Haynesville Shale|Haynesville]] and [[Appalachian Basin|Marcellus]] and that the cost of a three-mile well has fallen from nearly $20 million to under $15 million. Logos Energy, which Sixth Street bought in June 2026 for about $1 billion, reports record 30-day rates. The case for patience is price. TXO Partners says it needs $3.50 to $4 per [[Million British Thermal Units|MMBtu]] in the basin and will probably not drill in 2027. San Juan gas has recently sold 40 cents to $1.10 below [[Henry Hub]]. [[RBN Energy|RBN]]'s view is that pipelines toward Arizona, including one planned by Tallgrass, could lift local prices and with them drilling. The pipeline details are left for a later blog, and the last part of the recording is about Dolly Parton.
 
 ## Why It Matters
 
-The Mancos is a test of whether good wells matter without a good local price. For Southwest power and gas buyers, the signals to watch are the San Juan discount to [[Henry Hub]] and firm commitments for pipeline capacity toward Arizona. Much of the well data comes from producers with acreage to promote.
+The blog sets strong Mancos well results against weak local gas prices. For Southwest power and gas buyers, the signals to watch are the San Juan discount to [[Henry Hub]] and firm commitments for pipeline capacity toward Arizona. Much of the well data comes from producers with acreage to promote.
 
 ## Episode Map
 
@@ -62,12 +62,14 @@ The Mancos is a test of whether good wells matter without a good local price. Fo
   > these results demonstrate the consistency of the Mancos reservoir across its acreage in both New Mexico and Colorado
 - TXO Partners has put off Mancos drilling each year because of prices, and thinks it needs a realized price of $3.50 to $4 per [[Million British Thermal Units|MMBtu]] in the basin before it commits meaningful capital. ([[Brent Crude Oil|Brent]] Clum, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; number, high confidence)
   > we probably need a $3.50 to $4 per million BTUs, realized price in the basin
-- San Juan Basin gas has recently sold at $0.40 to $1.10 per MMBtu below [[Henry Hub]], with the widest discount in the shoulder months when power demand is lower. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; number, high confidence)
+- San Juan Basin gas has recently sold at $0.40 to $1.10 per MMBtu below [[Henry Hub]], with a wider discount in the shoulder months when power demand is lower. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; number, high confidence)
   > generally between 40 cents and $1.10 per million BTU in recent months, with a wider basis during the shoulder months
 - More pipeline access to Arizona and beyond, where power and [[Liquefied Natural Gas|LNG]] demand is growing, could raise San Juan prices and so spur more Mancos drilling. Tallgrass Energy is planning a large-diameter line out of the play. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; mechanism, medium confidence)
   > Enhanced access to those markets could help boost San Juan prices, and, with that, spur more Manco shale production
 - [[RBN Energy|RBN]] expects that the Mancos production breakout some predict is likely still a year or two away, and maybe more. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000111|RBN Energy Blogcast 1:11]]; forecast, medium confidence)
   > it's likely that the production breakouts some are predicting may still be a year or two away, and maybe more
+- Logos Energy reported in January 2026 that the production it operates in the San Juan Basin had tripled since 2022 and that it had drilled 28 of the basin's top 36 producing wells, ranked by peak monthly production. These are the company's own figures. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000533|RBN Energy Blogcast 5:33]]; number, medium confidence)
+  > its operated production had tripled since 2022
 
 ## Numbers
 
@@ -86,7 +88,7 @@ The Mancos is a test of whether good wells matter without a good local price. Fo
 
 ## Mental Models
 
-- **Judge a play by its local price, not its wells:** Strong initial rates and falling costs do not bring drilling if the price paid in the basin, after the discount to the national benchmark, is below what producers need. Pipeline access changes that price. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]])
+- **Judge a play by its local price, not its wells:** A reading of the blog's TXO Partners and pipeline passages, not a rule Carr states: strong initial rates and falling costs do not bring drilling if the price paid in the basin, after the discount to [[Henry Hub]], is below what producers say they need. More pipeline access could change that price. (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000736|RBN Energy Blogcast 7:36]])
 
 ## Predictions
 
@@ -99,7 +101,7 @@ The Mancos is a test of whether good wells matter without a good local price. Fo
 
 ## Disagreements
 
-- **How soon the Mancos will grow:** A breakout is likely still a year or two away, and maybe more, because prices do not yet support drilling. Against: Producers and others who predict breakout growth (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000111|RBN Energy Blogcast 1:11]])
+- **How soon the Mancos will grow:** A breakout is likely still a year or two away, and maybe more. Against: Producers and others who predict breakout growth (Housley Carr, [[RBN Energy Blogcast 2026-08-31 Here You Come Again – Is Gas Production in the San Juan Basin’s Mancos (Transcript)#^t000111|RBN Energy Blogcast 1:11]])
 
 ## Concepts
 

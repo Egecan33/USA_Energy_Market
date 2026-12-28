@@ -172,4 +172,4 @@ It offers a clear alternative to charging clean energy to electric bills: same b
 - What price would the state's first [[Offshore Wind Power|offshore wind]] tender bring, and how large a subsidy would the budget have to carry?
 - Would a state budget under pressure keep paying for a contract that costs more than the market?
 - Which cost sharing method for the shared offshore line would [[Federal Energy Regulatory Commission|FERC]] and [[PJM Interconnection|PJM]] accept?
-- Can the model work in states with regressive tax systems, such as Washington, where taxes may be no fairer than rates?
+- How much fairer would the model be in states with regressive tax systems, such as Washington, where Roberts assumes taxes are only a little more progressive than electric rates?

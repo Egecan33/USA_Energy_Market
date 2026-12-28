@@ -58,7 +58,7 @@ It records what the [[Carbon Capture and Storage|carbon capture]] lobby saw as i
   > those tax credits are already causing direct investments in congressional districts across the country
 - More than 160 organizations, including energy companies, labor unions and environmental nonprofits, signed the coalition's letter asking congressional leaders to keep bipartisan support for carbon management and 45Q. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000317|USEA Power Sector Podcast 3:17]]; number, high confidence)
   > we have over 160 signitories
-- Rising power demand from [[Electrification|electrification]], AI and data centers has nearly reversed interest in [[Carbon Capture and Storage|carbon capture]] for power plants, because it can offer electricity that is both firm and low-carbon. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000634|USEA Power Sector Podcast 6:34]]; opinion, medium confidence)
+- Rising power demand from [[Electrification|electrification]], AI and data centers has turned the conversation on [[Carbon Capture and Storage|carbon capture]] for power plants almost 180 degrees, toward much more attention, because it can offer electricity that is both firm and clean. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000634|USEA Power Sector Podcast 6:34]]; opinion, medium confidence)
   > we want that power to be clean and needs to be firm. And so that's where carbon capture starts to enter the conversation
 - Stolark cites a [[Corporate Energy Buyers Association|Clean Energy Buyers Association]] and [[Wood Mackenzie]] report that expects electricity demand to grow 7% a year, compounded, and corporate demand for clean power to reach 275 GW by 2035. She does not give the area or period for the growth rate. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000634|USEA Power Sector Podcast 6:34]]; number, medium confidence)
   > corporate demand for clean power is expected to reach 275 gigawatts by 2035
@@ -70,6 +70,8 @@ It records what the [[Carbon Capture and Storage|carbon capture]] lobby saw as i
   > where the permitting conversation is most live is around um class 6 wells
 - Carbon dioxide pipelines are permitted state by state, and Stolark says the difficulty of moving through that patchwork has caused project delays and cancellations. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t001210|USEA Power Sector Podcast 12:10]]; mechanism, high confidence)
   > We've seen project delays and cancellations um because of just difficulties moving through kind of a patchwork process
+- The [[US Department of Energy|Department of Energy]] is up for reauthorization in 2025 through the Energy Act, last passed in 2020. Stolark sees a chance for agreement there on some carbon management technologies, but does not want to predict what will happen. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t001344|USEA Power Sector Podcast 13:44]]; opinion, medium confidence)
+  > we are up for reauthorization of uh the department of energy through the energy act
 
 ## Numbers
 

@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Nautilus Solar's Laura Stern says [[Community Solar|community solar]] spreads offtake risk over many replaceable subscribers, and that high power prices and state policy, more than sunshine, decided where it grew by 2019.
+> Nautilus Solar's Laura Stern says [[Community Solar|community solar]] spreads offtake risk over many replaceable subscribers, and that high power prices and state policy, more than sunshine, decided where solar grew by 2019.
 
 [[The POWER Podcast]] · 2019-01-26 · Guests: [[Laura Stern]] (President and Co-Founder, Nautilus Solar Energy) · [Listen](https://soundcloud.com/user-755104578/community-solar-power-offers-the-best-of-both-worlds-laura-stern) · [[The POWER Podcast 2019-01-26 23. Community Solar Power Offers the ‘Best of Both Worlds’ - Laura Stern (Transcript)|Transcript]]
 
@@ -37,7 +37,7 @@ Laura Stern, president and co-founder of Nautilus Solar Energy, explains [[Commu
 
 ## Why It Matters
 
-It records the original case for [[Community Solar|community solar]] as a credit story: many small customers instead of one strong one, with the utility bill as the payment channel. That case can be compared with how developers describe the same business years later. Stern sells and finances these projects, so her view of subscriber risk and market growth is that of an interested party.
+It records the original case for [[Community Solar|community solar]] as a credit story: many small customers instead of one strong one, who get a credit on the utility bill and pay the project separately. That case can be compared with how developers describe the same business years later. Stern sells and finances these projects, so her view of subscriber risk and market growth is that of an interested party.
 
 ## Episode Map
 

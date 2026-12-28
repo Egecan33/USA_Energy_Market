@@ -37,13 +37,13 @@ updated: '2026-12-28'
 
 ## Why It Matters
 
-For reactor developers the interview shows which risks the regulator believes it is removing and which ones remain with financing, supply chains, fuel and labor. For anyone judging safety credibility, it records the chairman's answers on White House influence and staff losses while the agency's workforce is shrinking. All performance claims are his own, and the interview does not test them against an outside source.
+For reactor developers the interview shows which risks the regulator believes it is removing and which ones remain with financing, supply chains, fuel and labor. For anyone judging safety credibility, it records the chairman's answers on White House influence and staff losses while the agency's workforce is shrinking. All performance claims are his own, and the interview does not test them against an outside source. Before becoming chairman he worked for a nuclear utility, after almost 24 years at the agency.
 
 ## Episode Map
 
 - [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000106|1:06]] **What differs from the last renaissance:** In the 2000s the agency hired; now it is rewriting how it reaches safety decisions.
 - [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000315|3:15]] **Small reactors and other bottlenecks:** A few small reactors will not meet demand, and financing, supply chain and workforce sit outside the regulator.
-- [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000518|5:18]] **New kinds of applicants:** Startups, microreactors and factory-built designs join a field once made up of utilities.
+- [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000518|5:18]] **New kinds of applicants:** Startups, microreactors and factory-built designs join a field that was largely made up of electric utilities.
 - [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000725|7:25]] **Speed and safety:** [[Ho Nieh|Nieh]] wants to remove old conservatism while keeping safety as the core mission.
 - [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t000831|8:31]] **Staff losses and results:** He cites early completion of rules and reviews and describes efforts to recruit and keep people.
 - [[POLITICO Energy 2026-06-22 NRC chair Nieh on America’s nuclear comeback, safety concerns and more (Transcript)#^t001241|12:41]] **Independence and White House influence:** Tamborrino raises the removal of a commissioner and draft rule reviews; Nieh rejects the idea of pressure.

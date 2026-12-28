@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 > Elementl Power CEO Chris Colbert argues new US nuclear needs a developer between reactor makers, utilities and tech buyers, with buyers like [[Google]] funding early development and three repeat projects to push costs down.
 
-[[Catalyst with Shayle Kann]] · 2025-05-09 · Guests: [[Chris Colbert]] (Co-founder and CEO, Elementl Power) · [Listen](https://traffic.megaphone.fm/PSMI2246629710.mp3?updated=1746760439) · [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)|Transcript]]
+[[Catalyst with Shayle Kann]] · 2025-05-09 · Guests: [[Chris Colbert]] (Co-founder and CEO; former NuScale Power executive, Elementl Power) · [Listen](https://traffic.megaphone.fm/PSMI2246629710.mp3?updated=1746760439) · [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)|Transcript]]
 
 ## Summary
 
@@ -108,6 +108,7 @@ It lays out a specific business model for new nuclear, with who pays for which r
 | Estimated premium of the first plant over that cost, developer estimate | 15 to 20 | percent | 2025-05 | United States | Chris Colbert | [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003553\|Catalyst with Shayle Kann 35:53]] |
 | Cost of Vogtle Unit 4 below Unit 3, from memory | about 40 | percent |  | Georgia | Chris Colbert | [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003301\|Catalyst with Shayle Kann 33:01]] |
 | Capacity Elementl now looks to have under way by 2030, against an original goal of 1 GW under construction | 4.2 | GW | 2030 | United States | Chris Colbert | [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003433\|Catalyst with Shayle Kann 34:33]] |
+| Elementl's capacity goal for 2040, after 10 GW by 2035 | 100 | GW | 2040 | United States | Chris Colbert | [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003433\|Catalyst with Shayle Kann 34:33]] |
 
 ## Mental Models
 
@@ -117,7 +118,7 @@ It lays out a specific business model for new nuclear, with who pays for which r
 
 ## Predictions
 
-- [ ] Elementl will have 10 GW by 2035. Its stated goals count capacity under construction in 2030, so the measure for 2035 is not fully defined. **Deadline:** 2035-12-31. (Chris Colbert, [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003729|Catalyst with Shayle Kann 37:29]])
+- [ ] Elementl will have 10 GW by 2035. Its goals were 1 GW under construction by 2030, 10 GW by 2035 and 100 GW by 2040, so the measure for 2035 is not fully defined. **Deadline:** 2035-12-31. (Chris Colbert, [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t003729|Catalyst with Shayle Kann 37:29]])
   > I expect to have 10 gigawattes by 2035, and you can hold me to it
 - [ ] On Elementl's schedule, its first plant starts construction in 2029 and operates by 2032 or 2033. **Deadline:** 2033-12-31. (Chris Colbert, [[Catalyst with Shayle Kann 2025-05-09 The U.S. nuclear groundswell (Transcript)#^t002633|Catalyst with Shayle Kann 26:33]])
   > 29 we start construction and by 32 33 we're operating the plant

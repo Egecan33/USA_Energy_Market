@@ -82,7 +82,7 @@ Several states now consider hosting nuclear waste in return for industry, someth
 
 ## Mental Models
 
-- **Read the vague word first:** When an agreement uses a term that nobody can define, the open point is usually the hardest one. Here 'disposition' leaves the length of waste storage undecided, so that is the term to follow. (Nico Portuondo, [[POLITICO Energy 2026-08-07 The surprising race for America’s nuclear waste (Transcript)#^t000615|POLITICO Energy 6:15]])
+- **Read the vague word first:** When an agreement uses a term that nobody can define, ask what the term leaves open. Here 'disposition' leaves the length of waste storage undecided, so that is the point to follow. The general rule is the miner's inference; Portuondo speaks only about this word. (Nico Portuondo, [[POLITICO Energy 2026-08-07 The surprising race for America’s nuclear waste (Transcript)#^t000615|POLITICO Energy 6:15]])
 
 ## Predictions
 

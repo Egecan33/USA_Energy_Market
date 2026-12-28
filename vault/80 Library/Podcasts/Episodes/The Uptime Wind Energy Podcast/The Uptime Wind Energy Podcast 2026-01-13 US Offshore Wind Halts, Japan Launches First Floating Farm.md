@@ -42,7 +42,7 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0006|¶6]] **Who cleans up abandoned steel:** The hosts compare lease bonds and removal practice in oil and gas with half-built wind foundations.
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0014|¶14]] **Massachusetts contract delays:** Two contracts won in September 2024 remain unsigned, and idle ships and workers add to the cost.
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|¶21]] **Japan's Goto [[Floating Offshore Wind|floating wind]] farm:** Eight small turbines on hybrid spar foundations begin operating; the panel weighs small against large machines.
-- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0036|¶36]] **Baltic Sea cable cutting:** Finland seized a ship that dragged its anchor; the hosts discuss monitoring and hidden vessel ownership.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0036|¶36]] **Baltic Sea cable cutting:** Finland seized a ship that investigators say dragged its anchor across a cable; the hosts discuss monitoring and hidden vessel ownership.
 
 ## Key Claims
 

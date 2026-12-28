@@ -33,7 +33,7 @@ Companies most often cited local supply chains, customers and skilled workers. T
 
 They argue that tariffs alone are a crude tool and see an overvalued dollar as the main cause of the US cost gap. They want a lower dollar, workforce training, automation and stable policy.
 
-The figures are announcements, adjusted upward for estimated underreporting. The authors estimate that 1.8 million of 2.8 million jobs announced since 2010 have been filled. The report gives no electricity demand, investment value or project timing.
+The figures are announcements, adjusted upward for estimated underreporting. The authors estimate that 1.8 million of 2.8 million jobs announced since 2010 have been filled. The report gives no electricity demand, no investment value by project and no project timing.
 
 ## Question
 
@@ -57,6 +57,8 @@ Counts from the [[Reshoring]] Initiative's own database of more than 8,000 cases
   > 1 Transportation Equipment 48,786 198 9% 20% 30%
 - Computer and electronic products, the group that includes semiconductors, fell from 35 percent of announced jobs in 2024 to 18 percent in 2025. The report says the lower rank reflects faster growth elsewhere, not weaker chip investment. With a total only about 5 percent lower, the shares imply announced jobs in this group roughly halved (our arithmetic), so the table does not support that reading. (p. 9)
   > 2 Computer & Electronic Products 44,877 240 35% 18% 20%
+- Chemicals, the group that includes pharmaceuticals, rose from 9 percent of announced jobs in 2024 to 15 percent in 2025 (37,265 jobs), with 12 percent in the 2026 projection. The report calls pharmaceuticals a major growth industry, but says some of this investment is probably an effort to minimize tariffs and ease pressure to lower US drug prices, and that many large plans remain conditional on policy. (p. 9)
+  > 3 Chemicals (incl. pharmaceuticals) 37,265 269 9% 15% 12%
 - Data centers are not counted as manufacturing, but the report calls the equipment that goes into them an important driver of factory investment in chips, electrical equipment, power systems, cooling and networking hardware. It gives no job figure for this effect. (p. 11)
   > the production of the equipment to install in the data centers is an important driver of manufacturing investment across multiple industries.
 - High-tech and medium-high-tech products made up 81 percent of jobs announced in 2025 (36 and 45 percent) and 70 percent of cases. The 2026 projection is 79 percent of jobs. (p. 11)
@@ -67,6 +69,8 @@ Counts from the [[Reshoring]] Initiative's own database of more than 8,000 cases
   > 1 TX 31,910 160 199 14% 13%
 - Asia is the largest source of announced jobs, but Western Europe is gaining. Among 2025 jobs with a reported origin, Asia had 50 percent and South Korea alone 23 percent. Western Europe rises from 27 percent to 40 percent in the 2026 projection. The report thinks this likely reflects geopolitical uncertainty, high energy costs in parts of Europe, tariffs and closeness to US customers. (p. 20)
   > This shift likely reflects continued geopolitical uncertainty, high energy costs in parts of Europe, tariffs, and the growing attractiveness of locating production closer to the U.S. consumer market.
+- The report counts more than 240,000 announced jobs a year for five years, but the investment data it reprints declined. Manufacturing inward foreign direct investment in the US fell from $142.6 billion in 2022 to $115.1 billion in 2023 and $109.6 billion in 2024 (current dollars, OECD data). The report cautions that these figures include acquisitions, reinvested earnings and intercompany transactions, so they do not directly measure new factories. (p. 18)
+  > United States 142.6 115.1 109.6
 - Companies most often cited local supply chains (608 citations), closeness to customers (516) and skilled workers (472) as reasons in 2025. Government incentives fell from 752 citations in 2024 to 469. Infrastructure rose from 119 to 237. The US price of natural gas, chemicals or electricity was cited only 18 times and ranked 23rd. (p. 13)
   > U.S. Price of Natural Gas/Chemicals/Electricity 23 16 18 0
 - Tariff citations rose from 11 in 2024 to 146 in 2025, then fell to a projected 49 for 2026, after the [[US Supreme Court|Supreme Court]] ruled in February 2026 that the [[International Emergency Economic Powers Act]] did not authorize the tariffs. The authors caution that companies may cite tariffs to align with the administration as well as for project economics. (p. 15)

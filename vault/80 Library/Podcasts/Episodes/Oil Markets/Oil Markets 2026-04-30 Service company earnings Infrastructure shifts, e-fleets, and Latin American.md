@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> First-quarter 2026 service company results show high oil prices pulling money into gas infrastructure, gas-powered frac fleets and Latin America, while US producers hold output flat.
+> First-quarter 2026 service company results show flat or falling North American revenue beside record gas and power orders; the diesel-gas price gap is shifting frac fleets, Latin America grows, and US producers hold output flat.
 
 [[Oil Markets]] · 2026-04-30 · Guests: [[Binish Azhar]] (Midstream and upstream oil editor, [[S&P Global]] Energy), [[Sheky Espejo]] (Mexico energy editor, S&P Global Energy), [[J. Robinson]] (Natural gas editor, S&P Global Energy) · [Listen](https://globaloil.libsyn.com/service-company-earnings-infrastructure-shifts-e-fleets-and-latin-american-growth) · [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)|Transcript]]
 
@@ -56,11 +56,11 @@ It separates a price spike from an investment [[Signal Energy|signal]]: a steepl
   > booked 1.2 billion in LNG equipment orders
 - Many LNG developers aim to reach final investment decisions faster in 2026, because US permitting has been streamlined and the [[2026 Iran War|Iran war]] made buyers value the United States as a reliable supplier; [[Demand Destruction|demand destruction]] is a worry. (J. Robinson, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000304|Oil Markets 3:04]]; opinion, medium confidence)
   > a lot of the LNG companies are looking at reaching [[Final Investment Decision|FID]] quicker this year
-- US crude exports may have reached a record of about six million barrels a day in mid-April 2026, yet service and midstream companies reported no renewed spending on crude export terminals. (Binish Azhar, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000406|Oil Markets 4:06]]; fact, medium confidence)
+- Recent earnings reports showed no price trigger strong enough to revive spending on US crude export terminals, even though, as host Jeff Mower notes, exports may have reached a record of about six million barrels a day in mid-April 2026. (Binish Azhar, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000406|Oil Markets 4:06]]; fact, medium confidence)
   > there hasn't been a price trigger um that has been enough to reinvigorate CapEx towards these export terminals
 - A strongly backwardated oil curve makes it hard to approve long-lived export capacity, because the high price sits at the front and could be temporary. (Jeff Mower, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000406|Oil Markets 4:06]]; mechanism, high confidence)
   > we've definitely had high prices at the front of the curve, but the market's very backwardated
-- The gap between diesel at roughly $4 a gallon and [[Permian Basin|Permian]] gas that had turned negative gives frac operators a strong reason to run equipment on natural gas. (Jeff Mower, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000513|Oil Markets 5:13]]; mechanism, high confidence)
+- The gap between diesel, for which Mower uses $4 a gallon as an illustration, and [[Permian Basin|Permian]] gas that had turned negative gives frac operators a strong reason to run equipment on natural gas. (Jeff Mower, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000513|Oil Markets 5:13]]; mechanism, high confidence)
   > You're gonna have an incentive to you know switch that equipment over to natural gas
 - Patterson-UTI expects more than 15% of its active frac horsepower to run entirely on natural gas and around 90% at least partly on gas by the end of 2026. (Binish Azhar, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000621|Oil Markets 6:21]]; number, high confidence)
   > more than 15% of its active horsepower is going to be powered entirely by natural gas, and around 90% will be powered at least partially by natural gas
@@ -109,8 +109,8 @@ It separates a price spike from an investment [[Signal Energy|signal]]: a steepl
 
 ## Mental Models
 
-- **A by-product has its own price:** [[Associated Natural Gas|Associated gas]] is supplied because oil pays for the well. Its price can go below zero without stopping supply, so the fix comes from pipelines or from lower oil drilling and not from the gas price. (J. Robinson, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000830|Oil Markets 8:30]])
-- **Look at the curve before the [[Capital Plan|capital plan]]:** A spike in the [[Front-Month Contract|front month]] does not justify an asset that needs years to pay back. If the later months stay low, expect more use of existing capacity and not new building. (Jeff Mower, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000406|Oil Markets 4:06]])
+- **A by-product has its own price:** [[Associated Natural Gas|Associated gas]] is supplied because oil pays for the well. Its price can go below zero without stopping supply, so the fix comes from new pipelines and not from the gas price. (J. Robinson, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000830|Oil Markets 8:30]])
+- **Look at the curve before the [[Capital Plan|capital plan]]:** When high prices sit at the front of a steeply [[Backwardation|backwardated curve]], the spike may be temporary, so it is hard to base a decision on new export terminals on it. (Jeff Mower, [[Oil Markets 2026-04-30 Service company earnings Infrastructure shifts, e-fleets, and Latin American (Transcript)#^t000406|Oil Markets 4:06]])
 
 ## Predictions
 

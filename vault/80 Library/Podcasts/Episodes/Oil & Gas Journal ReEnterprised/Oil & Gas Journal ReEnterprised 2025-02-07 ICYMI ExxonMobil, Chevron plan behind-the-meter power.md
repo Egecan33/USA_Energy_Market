@@ -35,12 +35,12 @@ Mikaila Adams, managing editor at Oil & Gas Journal, reads a short news analysis
 
 ## Why It Matters
 
-It records the first concrete dates and sizes that two oil majors gave for selling power to data centers, so they can be checked: [[Chevron Corporation|Chevron]]'s end 2027 start and [[ExxonMobil|Exxon]]'s 2028 plant with capture into 2029. It also shows how two offers that sound alike differ, since only one was committed to [[Carbon Capture and Storage|carbon capture]].
+It records the dates and sizes that two oil majors gave in late 2024 and early 2025 for selling power to data centers, so they can be checked: [[Chevron Corporation|Chevron]]'s end 2027 start and [[ExxonMobil|Exxon]]'s 2028 plant with capture into 2029. It also shows how two offers that sound alike differ, since only one was committed to [[Carbon Capture and Storage|carbon capture]].
 
 ## Episode Map
 
 - [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000103|1:03]] **Two oil majors enter power:** [[ExxonMobil|Exxon]] and [[Chevron Corporation|Chevron]] announce gas plants for data centers within about a month of each other.
-- [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000328|3:28]] **What behind the meter means here:** The plants would not be connected to the grid, unlike most data centers, which buy renewable credits for grid power.
+- [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000328|3:28]] **What behind the meter means here:** The plants would not be connected to the grid, unlike the many data centers that are on the grid today and buy renewable credits.
 - [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000437|4:37]] **Site, capture and design differences:** [[Enverus]] points to a possible Exxon site near Baton Rouge; Chevron keeps capture and grid sales as later options.
 - [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000643|6:43]] **Timelines:** Avoiding [[Interconnection|interconnection]] queues supports targets of 2027 for Chevron and 2028 for Exxon.
 - [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000752|7:52]] **The carbon storage permit:** Class VI permits have taken 46 months, so Chevron's 2027 date is probably for gas power alone.
@@ -49,7 +49,7 @@ It records the first concrete dates and sizes that two oil majors gave for selli
 ## Key Claims
 
 - [[ExxonMobil]] outlined in December 2024 a 1.5 GW gas plant that would serve data centers behind the meter and capture and store 90% of its emissions. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000103|Oil & Gas Journal ReEnterprised 1:03]]; fact, high confidence)
-  > noting a 1.5 gigawatt behind the meter project aimed at supplying 24 7 [[Clean Firm Power|clean firm power]] with a [[Carbon Capture and Storage|carbon capture and storage]] component
+  > noting a 1.5 gigawatt behind the meter project aimed at supplying 24 7 [[Clean Firm Power|clean firm power]] with a [[Carbon Capture and Storage|carbon capture and storage]] component, capable of capturing and storing 90% of the plant's emissions
 - [[Chevron Corporation|Chevron]] and Engine No. 1 agreed in January 2025 to develop gas power for US data centers, with up to 4 GW planned, first service targeted by the end of 2027, and room to expand. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000752|Oil & Gas Journal ReEnterprised 7:52]]; fact, high confidence)
   > The plan is to deliver up to 4 gigawatts with initial in-service targeted by end 2027
 - Chevron reserved slots for seven [[GE Vernova]] gas turbines, with deliveries starting in late 2026, while it was still choosing sites and talking to customers. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000643|Oil & Gas Journal ReEnterprised 6:43]]; fact, high confidence)
@@ -66,7 +66,7 @@ It records the first concrete dates and sizes that two oil majors gave for selli
   > which has taken 46 months historically to gain approval by the Environmental Protection Agency
 - A [[Lawrence Berkeley National Laboratory]] report from December 2024 put data centers at about 4.4% of US electricity use in 2023 and 6.7% to 12% by 2028. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000220|Oil & Gas Journal ReEnterprised 2:20]]; number, high confidence)
   > expected to consume about 6.7 to 12% of total U.S. electricity by 2028
-- ExxonMobil CEO Darren Woods said ordinary utility returns on power generation would not compete in the company's portfolio, and that its system to capture, transport and store CO2 is the reason to enter the business. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t001002|Oil & Gas Journal ReEnterprised 10:02]]; opinion, high confidence)
+- ExxonMobil CEO Darren Woods said ordinary utility returns on power generation would not compete in the company's portfolio, and that its system to capture, transport and store CO2 is a huge advantage that adds value for hyperscalers wanting decarbonized power. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t001002|Oil & Gas Journal ReEnterprised 10:02]]; opinion, high confidence)
   > utility returns for power generation wouldn't compete in the company's portfolio
 - Enverus expected little short-term effect from the more efficient DeepSeek AI model on power demand, but some long-term effect on capital spending. Exxon said it had not changed customer talks by early 2025. (Mikaila Adams, [[Oil & Gas Journal ReEnterprised 2025-02-07 ICYMI ExxonMobil, Chevron plan behind-the-meter power (Transcript)#^t000857|Oil & Gas Journal ReEnterprised 8:57]]; opinion, medium confidence)
   > long term, he said, there will be impacts to capital spending as AI efficiency improves

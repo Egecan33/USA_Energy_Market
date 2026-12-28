@@ -88,6 +88,8 @@ It records the solar industry's negotiating position days before the Senate rele
   > They're able to take longer maintenance because there is so much solar
 - The federal solar [[Investment Tax Credit|investment tax credit]] was enacted in 2005 under President George W. Bush and, Gallagher says, extended by every president since, including [[Donald Trump]] in his first term. (Sean Gallagher, [[Energy Capital Podcast 2025-06-19 Economic Eclipse Congress Tries to Block the Sun with SEIA's Sean (Transcript)#^t003725|Energy Capital Podcast 37:25]]; fact, medium confidence)
   > Those tax credits have been extended by every president since
+- Gallagher of SEIA, the solar trade group, says residential solar really requires the [[Internal Revenue Code Section 25D|25D]] homeowner credit, which SEIA has been lobbying Congress to keep along with the other solar credits. (Sean Gallagher, [[Energy Capital Podcast 2025-06-19 Economic Eclipse Congress Tries to Block the Sun with SEIA's Sean (Transcript)#^t004822|Energy Capital Podcast 48:22]]; opinion, medium confidence)
+  > residential solar really requires that 25D credit
 
 ## Numbers
 
@@ -138,6 +140,7 @@ It records the solar industry's negotiating position days before the Senate rele
 - [[Planned Outage]]
 - [[Scarcity Pricing]]
 - [[Energy Affordability]]
+- [[Behind-the-Meter Solar]]
 
 ## Entities
 
@@ -168,3 +171,4 @@ It records the solar industry's negotiating position days before the Senate rele
 - How many of the planned US cell, wafer and polysilicon factories went ahead after 2025?
 - How will the Texas commission write the firming, cost allocation and distributed [[Interconnection|interconnection]] rules that Giese expected to follow the session?
 - Is the longer spring and fall maintenance that Lewin sees visible in [[Electric Reliability Council of Texas|ERCOT]] outage data across several years?
+- How does SEIA's projected loss of 34,000 Texas jobs by the end of the decade fit with the figure of over 12,000 people that Giese says work in Texas solar and storage now?

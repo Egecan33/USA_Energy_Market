@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 > Jigar Shah, then head of [[US Department of Energy|DOE]]'s loan office, says it exists for technologies that already work but that banks still fear, and explains in 2022 how such loans were priced and why few applications were ready.
 
-[[Currents]] · 2022-06-15 · Guests: [[Jigar Shah]] (Director, [[Office of Energy Dominance Financing|Loan Programs Office]], US Department of Energy) · [Listen](https://www.spreaker.com/episode/ep193-doe-loan-program-office-update--51742764) · [[Currents 2022-06-15 Ep193 DOE Loan Program Office Update (Transcript)|Transcript]]
+[[Currents]] · 2022-06-15 · Guests: [[Jigar Shah]] (Director, [[Office of Energy Dominance Financing|Loan Programs Office]]; founder of SunEdison and, as introduced, co-founder and president of Generate Capital, US Department of Energy) · [Listen](https://www.spreaker.com/episode/ep193-doe-loan-program-office-update--51742764) · [[Currents 2022-06-15 Ep193 DOE Loan Program Office Update (Transcript)|Transcript]]
 
 ## Summary
 
@@ -37,7 +37,7 @@ Todd Alexander of [[Norton Rose Fulbright]] interviews [[Jigar Shah]] about the 
 
 ## Why It Matters
 
-The mechanics are useful beyond 2022: how a federal loan turns a loss estimate into an interest cost, what size makes sense, and what the office checks first. The market view is a snapshot from before the [[Inflation Reduction Act]], given by the program's own director, who wanted more applicants, to a law firm partner who has worked on such loans. The high hopes for hydrogen, waste-based [[Jet Fuel|jet fuel]] and 300 reactors by 2035 should be read as intentions and checked against what was built.
+The mechanics are useful beyond 2022: how a federal loan turns a loss estimate into an interest cost, what size makes sense, and what the office checks first. The market view is a snapshot from June 2022, given by the program's own director, who wanted more applicants, to a law firm partner who has worked on such loans. The high hopes for hydrogen, waste-based [[Jet Fuel|jet fuel]] and 300 reactors by 2035 should be read as intentions and checked against what was built.
 
 ## Episode Map
 
@@ -86,6 +86,8 @@ The mechanics are useful beyond 2022: how a federal loan turns a loss estimate i
   > I think they're all planning for 300 new nuclear reactors mostly small modular reactors to meet their decarbonization goals by 2035
 - Most applications to the loan office lack basic analysis such as a market study; a well-structured one can finish in six to eight months. (Jigar Shah, [[Currents 2022-06-15 Ep193 DOE Loan Program Office Update (Transcript)#^t003403|Currents 34:03]]; fact, high confidence)
   > the vast majority of the applications that we receive are missing fairly fundamental analyses around market studies
+- The loan office had just approved a hydrogen project in Delta, Utah, in June 2022; Shah cites Mitt Romney's praise for it as a sign that the program will be less political and more bipartisan. (Jigar Shah, [[Currents 2022-06-15 Ep193 DOE Loan Program Office Update (Transcript)#^t002153|Currents 21:53]]; fact, medium confidence)
+  > the hydrogen project that we just got approval on, Mitt Romney had a lot of nice things to say about it for the Delta Utah project
 
 ## Numbers
 

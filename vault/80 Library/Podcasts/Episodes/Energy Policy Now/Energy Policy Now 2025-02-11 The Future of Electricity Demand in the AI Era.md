@@ -89,6 +89,8 @@ It links two debates that are often held apart: who pays if data centers do not 
   > they still want to consume as much power as anybody can possibly provide
 - [[Federal Energy Regulatory Commission|FERC]] Chairman Mark Christie, a skeptic on transmission, voted for [[FERC Order 1920-A|Order 1920-A]] after winning a larger role for states, so Gramlich expected FERC to carry the regional planning rule through. (Rob Gramlich, [[Energy Policy Now 2025-02-11 The Future of Electricity Demand in the AI Era (Transcript)#^t003631|Energy Policy Now 36:31]]; opinion, medium confidence)
   > He got some major changes to it to involve states
+- On-site gas, or hybrids of solar, storage and gas next to the load, are probably the next quickest co-location options after nuclear sites, and Gramlich expects plenty of them, though he warns against overstating co-location as a whole. (Rob Gramlich, [[Energy Policy Now 2025-02-11 The Future of Electricity Demand in the AI Era (Transcript)#^t001731|Energy Policy Now 17:31]]; forecast, medium confidence)
+  > hybrid solar storage gas options that I think will be pursued
 
 ## Numbers
 

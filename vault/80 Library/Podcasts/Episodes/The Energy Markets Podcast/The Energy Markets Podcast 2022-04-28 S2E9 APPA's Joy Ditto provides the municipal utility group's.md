@@ -65,6 +65,8 @@ It records [[Public Power Utility|public power]]'s position before [[Elective Pa
   > Those tax credits only flow to private-sector entities that have a tax liability
 - Giving public power and rural co-ops an incentive comparable to the tax credits would let close to 30% of the electric sector do more clean energy itself, according to APPA. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0012|The Energy Markets Podcast ¶12]]; opinion, medium confidence)
   > would enable close to 30% of the electric sector to really be unleashed
+- Ditto says public power is the most reliable of the three types of US utility, citing federal [[Energy Information Administration|EIA]] data and APPA's own analysis. She gives no figures. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0017|The Energy Markets Podcast ¶17]]; opinion, low confidence)
+  > We are more reliable by far than our colleagues elsewhere
 - Public power and rural co-ops together own a majority of the Vogtle nuclear plant in Georgia, about 55%, while [[Southern Company]] operates it. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0019|The Energy Markets Podcast ¶19]]; fact, medium confidence)
   > We are 55% of that plant
 - Large nuclear is hard to justify over five years but pays off over a longer period, says APPA's Ditto, who still expects the future to lie more in smaller and advanced reactors that need less capital. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0024|The Energy Markets Podcast ¶24]]; opinion, medium confidence)
@@ -106,8 +108,8 @@ It records [[Public Power Utility|public power]]'s position before [[Elective Pa
 
 ## Mental Models
 
-- **Three legs of the stool:** Judge an energy policy on sustainability, affordability and reliability together. If one leg fails, support for the others falls too, so a plan needs a way to pause and correct. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0009|The Energy Markets Podcast ¶9]])
-- **The credible alternative:** An option has value even if it is never used. A town that can form its own utility gets better terms from the existing one, because the threat is real. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0065|The Energy Markets Podcast ¶65]])
+- **Three legs of the stool:** Judge an energy policy on sustainability, affordability and reliability together. Ditto says the last two are often left out, and wants a plan to include off-ramps, a way to pause if costs or reliability go wrong. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0009|The Energy Markets Podcast ¶9]])
+- **The credible alternative:** An option has value even if it is never used. A town that studies forming its own utility can sometimes bring the existing one to the table and negotiate better service. (Joy Ditto, [[The Energy Markets Podcast 2022-04-28 S2E9 APPA's Joy Ditto provides the municipal utility group's (Transcript)#^p0065|The Energy Markets Podcast ¶65]])
 
 ## Disagreements
 

@@ -97,7 +97,7 @@ It sets out, two days after the announcement, which approvals the [[NextEra Ener
 
 ## Mental Models
 
-- **Nothing is free in a merger:** Treat an upfront customer credit as the price a buyer pays for approval, and ask what later rate increases or loss of local priority it is meant to offset. (Adam Aton, [[POLITICO Energy 2026-05-20 The biggest power merger in U.S. history is all about data centers (Transcript)#^t000518|POLITICO Energy 5:18]])
+- **Nothing is free in a merger:** Treat an upfront customer credit as a sweetener to win approval and ask, as skeptics of this deal do, what it will really cost customers in return. (Adam Aton, [[POLITICO Energy 2026-05-20 The biggest power merger in U.S. history is all about data centers (Transcript)#^t000518|POLITICO Energy 5:18]])
 
 ## Predictions
 

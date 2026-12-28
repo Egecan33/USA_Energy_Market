@@ -40,7 +40,7 @@ Maynard Holt visits USC to talk with Shon Hiatt, who directs the Zage Business o
 
 ## Why It Matters
 
-It is a compact statement of the pragmatic, pro-supply view that shapes current US energy policy debate, from people who present to the Senate and place capital. The most useful points are small ones: [[Uranium Enrichment|enrichment]] suppliers want long contracts that small reactor startups cannot sign, and capital favors reactors with price-insensitive customers. Views on coal, gas and [[Frequency Regulation|regulation]] come from advocates with stakes and are mostly asserted, not tested.
+It is a compact statement of the pragmatic, pro-supply view that shapes current US energy policy debate, from people who present to the Senate and place capital. The most useful points are small ones: [[Uranium Enrichment|enrichment]] suppliers want long contracts that small reactor startups cannot sign, and capital favors reactors with price-insensitive customers. Views on coal, gas and [[Frequency Regulation|regulation]] come from people with stakes: Zage invests in out-of-favor energy, and Hiatt is a fellow of the Hamm Institute for American Energy. They are mostly asserted, not tested.
 
 ## Episode Map
 
@@ -95,6 +95,8 @@ It is a compact statement of the pragmatic, pro-supply view that shapes current 
   > are we really going to rebuild the the whole transmission chain
 - Large energy projects face the risk that one election reverses the policy they were built on, so Hiatt wants Congress to pass laws clear enough that the next president cannot reinterpret them. (Shon Hiatt, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t004512|C.O.B. Tuesday 45:12]]; opinion, medium confidence)
   > it has to be laws that are very clear with very little ambiguity for the next president to interpret it
+- Hiatt's USC program is working with the Hamm Institute for American Energy and the National Center for Energy Analytics on policy proposals for Congress and the White House. He has briefed the Senate energy committee twice, on data centers and on converting gas peakers to full-time combined-cycle plants. (Shon Hiatt, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t004512|C.O.B. Tuesday 45:12]]; fact, high confidence)
+  > the conversion of gas peers to full-time [[Combined-Cycle Gas Turbine|combined cycle]] natural gas
 - Hiatt says staff at the [[California Public Utilities Commission]] told him they know state policies are driving higher power prices, and that a large California energy company's CEO blamed mandates such as the [[Renewable Portfolio Standard|renewable portfolio standard]]. (Shon Hiatt, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t005013|C.O.B. Tuesday 50:13]]; fact, medium confidence)
   > We know that it's our policies that are leading to this price increase
 - Zage expects the AI build-out to be mainly a US and China story and is cautious about investing in Europe, where he thinks government will be part of what restricts growth. (Ray Zage, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t004748|C.O.B. Tuesday 47:48]]; opinion, medium confidence)
@@ -116,7 +118,7 @@ It is a compact statement of the pragmatic, pro-supply view that shapes current 
 
 - **Five factors in balance:** Judge any energy choice on security, safety, affordability, reliability and cleanliness at once. Pushing one factor too far, as Hiatt says Europe did with decarbonization, shows up as a cost in the others. (Shon Hiatt, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t000714|C.O.B. Tuesday 7:14]])
 - **The cigar butt that is still a whole cigar:** An out-of-favor sector can be priced as if it were ending while its demand stays flat or grows. Zage looks for energy assets that are ignored, cheap and still needed. (Ray Zage, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t002519|C.O.B. Tuesday 25:19]])
-- **One election away:** For projects that cost billions, the main political risk is a reversal after the next election, so the durability of a law counts more than how generous it is today. Hiatt and Zage both ask for certainty before capital. (Ray Zage, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t004403|C.O.B. Tuesday 44:03]])
+- **One election away:** For projects that cost billions, the main political risk is a reversal after the next election, so investors need laws that will last. Hiatt and Zage both ask for certainty before capital. (Ray Zage, [[C.O.B. Tuesday 2025-10-01 Everyone Is Trying To Learn About Energy So They Can Get Hired Featuring Ray (Transcript)#^t004403|C.O.B. Tuesday 44:03]])
 
 ## Predictions
 
@@ -146,6 +148,7 @@ It is a compact statement of the pragmatic, pro-supply view that shapes current 
 - [[Nuclear Plant Restart]]
 - [[Energy Affordability]]
 - [[Renewable Portfolio Standard]]
+- [[Combined-Cycle Gas Turbine]]
 
 ## Entities
 

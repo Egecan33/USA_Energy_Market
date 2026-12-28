@@ -35,7 +35,7 @@ Aaron Larson of POWER magazine interviews Dagmar Thien, who manages conventional
 
 ## Why It Matters
 
-It is a supplier's view of the part of a nuclear plant that gets little attention, the turbine island and the controls. The most useful points are that a turbine upgrade can add output without a reactor uprate, and that replacing obsolete safety controls is slow because every change must be requalified. [[Siemens Energy]] sells all of these products and services, the interview is friendly, and almost no costs or figures are given.
+It is a supplier's view of the part of a nuclear plant that gets little attention, the turbine island and the controls. The most useful points are that a turbine upgrade can add output without a reactor uprate, and that replacing obsolete safety controls takes much more effort than other controls, because each replacement must be shown to be at least as safe. [[Siemens Energy]] sells all of these products and services, the interview is friendly, and almost no costs or figures are given.
 
 ## Episode Map
 

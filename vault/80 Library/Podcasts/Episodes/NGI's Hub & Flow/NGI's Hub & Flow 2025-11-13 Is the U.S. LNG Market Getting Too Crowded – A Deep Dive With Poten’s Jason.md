@@ -39,9 +39,9 @@ Feer separates who carries the risk in a surplus: projects and banks are paid wh
 
 ## Episode Map
 
-- [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000111|1:11]] **Delays are certain, but solvable with money:** Labor shortages and tariffs may slow projects; owners can pay to recover time.
+- [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000111|1:11]] **Delays are likely, but mostly solvable with money:** Labor shortages and tariffs may slow projects; owners can pay to recover time.
 - [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000313|3:13]] **A 50% increase in supply:** More than 200 million tons is due by about 2030 in a market of roughly 420 million.
-- [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000419|4:19]] **Balanced today, with an elevated curve:** Forward prices stay above $9 until early 2028, helped by Europe's exit from Russian [[Liquefied Natural Gas|LNG]].
+- [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000419|4:19]] **Balanced today, with an elevated curve:** Forward prices stay above $9 until early 2028; Europe's decision to back out of Russian [[Liquefied Natural Gas|LNG]] gives people hope of stronger demand.
 - [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t000742|7:42]] **How long a surplus could last:** Poten's baseline scenario shows seasonal cancellations around 2028 to 2030, depending on Asian price response.
 - [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t001059|10:59]] **Financing is not the constraint:** Bank margins are steady near 250 basis points; buyers' willingness to sign is what limits new projects.
 - [[NGI's Hub & Flow 2025-11-13 Is the U.S. LNG Market Getting Too Crowded – A Deep Dive With Poten’s Jason (Transcript)#^t001422|14:22]] **A gap before the next wave:** After the few projects near a decision, others lack permits or customers.

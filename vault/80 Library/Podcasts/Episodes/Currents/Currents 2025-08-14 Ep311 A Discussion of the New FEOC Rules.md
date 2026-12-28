@@ -57,7 +57,7 @@ It lists the exact points where the statute was still open in August 2025: traci
   > there are cost ratio thresholds that are a lot more forgiving than any single material from a PFE
 - Payments under an intellectual property agreement now risk giving a foreign entity [[Effective Control|effective control]] only if the agreement relates to the facility itself, which Sweeney describes as narrowed a little from earlier drafts. (Kyle Sweeney, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t000414|Currents 4:14]]; mechanism, medium confidence)
   > the IP agreement actually has to relate to the facility
-- The enacted debt test looks at whom debt was issued to, not who holds it later, which matters because debt is traded and issuers lose track of the holders. (Kyle Sweeney, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t000414|Currents 4:14]]; mechanism, high confidence)
+- The enacted debt test looks at whom debt was issued to, not who holds it later, Sweeney says. The next speaker, evidently Costa, adds why this matters: debt is commonly traded and issuers soon lose track of who owns it. (Kyle Sweeney, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t000414|Currents 4:14]]; mechanism, high confidence)
   > it's not debt held by or ultimately held by but who debt is issued to
 - The foreign entity rules in the 2025 budget law are much broader and more complicated than those the Biden [[US Department of the Treasury|Treasury]] wrote for the 30D electric vehicle credit or faced under the CHIPS and Science Act. (Kristina Costa, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t000517|Currents 5:17]]; opinion, medium confidence)
   > these are still rules that are much more complicated and much broader than anything that we were contending with
@@ -83,6 +83,10 @@ It lists the exact points where the statute was still open in August 2025: traci
   > there's going to be a big contraction in the pool of potential customers for US manufacturers
 - Costa sees no apparent legal basis for Treasury to define commenced construction differently for wind and solar, because Congress did not separate technologies and the term is used across the tax code. (Kristina Costa, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t002426|Currents 24:26]]; opinion, medium confidence)
   > there really doesn't appear to be a legal basis on which to differentiate commenced construction treatment by technology or by credit
+- China installed 60 GW of new solar in the first quarter of 2025, which Costa, citing reports, says is more new capacity than the United States was slated to add from all sources in the whole year. (Kristina Costa, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t001939|Currents 19:39]]; number, medium confidence)
+  > they installed 60 gigawatts of new solar in the first quarter of 2025
+- The [[One Big Beautiful Bill Act]] phases out wind and solar credits very rapidly, phases down the 45X manufacturing credit a little early, ends the once permanent [[Critical Mineral|critical minerals]] credit in the early 2030s and ends electric vehicle credits after September 30, 2025, Costa says. (Kristina Costa, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t001939|Currents 19:39]]; fact, high confidence)
+  > the electric vehicle credits go away after September 30th of this year
 
 ## Numbers
 
@@ -101,7 +105,7 @@ It lists the exact points where the statute was still open in August 2025: traci
 
 ## Predictions
 
-- [ ] [[US Department of the Treasury|Treasury]] will not issue much of substance on the foreign entity rules within the 45 days set by the executive order. **Deadline:** 2025-08. (Seth Hanlon, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t001714|Currents 17:14]])
+- [ ] [[US Department of the Treasury|Treasury]] will not issue much of substance on the foreign entity rules within the 45 days set by the executive order, whose date is not given on air. (Seth Hanlon, [[Currents 2025-08-14 Ep311 A Discussion of the New FEOC Rules (Transcript)#^t001714|Currents 17:14]])
   > I wouldn't expect much at all of substance in 45 days
 
 ## Disagreements

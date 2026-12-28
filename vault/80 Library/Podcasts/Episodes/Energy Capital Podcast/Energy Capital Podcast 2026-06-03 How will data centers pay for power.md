@@ -98,7 +98,7 @@ The episode gives a clear test for any [[Large Load Tariff|large load tariff]]: 
   > in the event of a default, can be residual value to the estate makes everything a lot more financeable
 - Loads that do not demand firm grid service, bring adequate generation, or pay others for flexibility do not necessarily impose the same incremental capital costs, so Kavulla would put them near the front of the interconnection line; his employer [[Base Power]] would benefit. (Travis Kavulla, [[Energy Capital Podcast 2026-06-03 How will data centers pay for power (Transcript)#^p0049|Energy Capital Podcast ¶49]]; opinion, medium confidence)
   > you are not necessarily imposing the same incremental capital expenditure costs on the grid
-- Data centers may have the highest [[Value of Lost Load|value of lost load]] of any customer, so it makes little sense to source interruptions from them on site; they should be able to pay others to be flexible on their behalf. (Travis Kavulla, [[Energy Capital Podcast 2026-06-03 How will data centers pay for power (Transcript)#^p0052|Energy Capital Podcast ¶52]]; opinion, medium confidence)
+- Data centers may have the highest [[Value of Lost Load|value of lost load]] of any customer, so it makes little sense to source interruptions from them on site; they should be able to pay others to be flexible on their behalf; his employer Base Power would benefit. (Travis Kavulla, [[Energy Capital Podcast 2026-06-03 How will data centers pay for power (Transcript)#^p0052|Energy Capital Podcast ¶52]]; opinion, medium confidence)
   > they should be able to pay other people to be flexible on their behalf
 
 ## Numbers

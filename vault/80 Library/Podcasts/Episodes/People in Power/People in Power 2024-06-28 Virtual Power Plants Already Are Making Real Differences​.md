@@ -80,6 +80,8 @@ It gives first-hand early results from a utility program and shows how a clean e
   > you guys have to get out of coal by the end of 2025
 - Third-party companies can sell customers batteries, group them into a virtual power plant and sell the capacity to a utility, a role Catchpole compares to an [[Independent Power Producer|independent power producer]]. (Dan Catchpole, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t001032|People in Power 10:32]]; mechanism, medium confidence)
   > I sell the batteries and I array get all the customers to come together as a VPP, and then I sell my capacity to the utility
+- Everything takes a long time in the power industry, but virtual power plants can move much faster than other resources because small home batteries need no siting and little or no environmental approval. (Unclear speaker, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t000930|People in Power 9:30]]; opinion, medium confidence)
+  > they can move so much more quickly on this stuff
 
 ## Numbers
 
@@ -97,7 +99,7 @@ It gives first-hand early results from a utility program and shows how a clean e
 ## Mental Models
 
 - **Energy orchestration:** Treat each customer device as an instrument and the utility as the conductor: value comes less from any single device than from programs, prices and signals that make many of them move together. (Aaron August, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t001515|People in Power 15:15]])
-- **Four tests for a customer program:** A flexibility program has to be easy, obvious, relevant and rewarding. August argues that missing any one of them loses the customer, so check each before blaming low enrollment on price. (Aaron August, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t002630|People in Power 26:30]])
+- **Four tests for a customer program:** A flexibility program has to be easy, obvious, relevant and rewarding. August argues that missing any one of them misses the opportunity to help a customer take part. (Aaron August, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t002630|People in Power 26:30]])
 
 ## Predictions
 
@@ -108,7 +110,7 @@ It gives first-hand early results from a utility program and shows how a clean e
 
 ## Disagreements
 
-- **Whether [[Virtual Power Plant|virtual power plants]] can grow as fast as promised:** It is hard to see how a resource expands so dramatically in about six years, given how slowly the power industry moves. Against: The [[US Department of Energy|Department of Energy]]'s 2030 outlook and the utility's own ambitions (Dan Catchpole, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t000930|People in Power 9:30]])
+- **Whether [[Virtual Power Plant|virtual power plants]] can grow as fast as promised:** It is hard to see how a resource expands so dramatically in about six years. Against: The [[US Department of Energy|Department of Energy]]'s 2030 outlook and the utility's own ambitions (Dan Catchpole, [[People in Power 2024-06-28 Virtual Power Plants Already Are Making Real Differences​ (Transcript)#^t000930|People in Power 9:30]])
 
 ## Concepts
 

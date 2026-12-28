@@ -96,10 +96,12 @@ It is a developer's account of a two-step route to market: license and build a s
 ## Mental Models
 
 - **Demonstrate small, then sell large:** Use a small licensed unit to collect the regulator's data, test suppliers and learn costs, while designing it from the start so that as much as possible carries over to the commercial product. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t001850|The POWER Podcast 18:50]])
-- **Partner instead of building capability:** Rather than create an engineering firm or a vessel factory, a new reactor company can contract with firms that have done that work for decades, and keep only the design and the program in-house. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t002311|The POWER Podcast 23:11]])
+- **Partner instead of building capability:** Rather than create an engineering firm or a vessel factory, a new reactor company can contract with firms that have done that work for decades. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t002311|The POWER Podcast 23:11]])
 
 ## Predictions
 
+- [ ] Natura will file the second-stage application for its Abilene research reactor, which follows the construction permit, with the [[Nuclear Regulatory Commission]] in the second quarter of 2025. **Deadline:** 2025-06-30. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t002000|The POWER Podcast 20:00]])
+  > We'll do that second quarter of this year
 - [ ] Natura's research reactor at Abilene Christian University will go critical in 2026 or, more likely, early 2027. **Deadline:** 2027-06. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t002000|The POWER Podcast 20:00]])
   > we expect the demonstration or research reactor to go critical 2026, more likely early 2027
 - [ ] Commercial advanced reactors will be deployed before 2030, perhaps sooner, depending on licensing and capital. **Deadline:** 2029-12-31. (Doug Robison, [[The POWER Podcast 2025-03-04 184. Nuclear Power Renaissance Underway in West Texas (Transcript)#^t002209|The POWER Podcast 22:09]])

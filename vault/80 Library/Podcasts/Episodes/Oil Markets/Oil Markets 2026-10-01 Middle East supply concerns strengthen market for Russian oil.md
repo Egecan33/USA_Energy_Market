@@ -102,8 +102,8 @@ US diesel exports have become the main backfill for lost Middle East and Russian
 
 ## Mental Models
 
-- **Legal ban or physical limit:** When exports fall, ask which constraint binds. If refining capacity is gone, lifting an export ban returns little supply, so policy headlines move expectations more than volumes. (Rebeka Foley, [[Oil Markets 2026-10-01 Middle East supply concerns strengthen market for Russian oil (Transcript)#^t000419|Oil Markets 4:19]])
-- **The port price absorbs the risk:** With delivered prices set by competing grades, added freight, delay and war risk come off the seller's price at the loading port. Comparing two ports for the same crude shows what the market charges for risk. (Jan Kedzior, [[Oil Markets 2026-10-01 Middle East supply concerns strengthen market for Russian oil (Transcript)#^t000316|Oil Markets 3:16]])
+- **Legal ban or physical limit:** When exports fall, ask which constraint binds. If refining capacity is gone, lifting an export ban returns little supply. (Rebeka Foley, [[Oil Markets 2026-10-01 Middle East supply concerns strengthen market for Russian oil (Transcript)#^t000419|Oil Markets 4:19]])
+- **The port price absorbs the risk:** Delivered prices often stay broadly unchanged, so added freight, delay and war risk come off the seller's price at the loading port. Comparing two ports for the same crude shows what the market charges for risk. (Jan Kedzior, [[Oil Markets 2026-10-01 Middle East supply concerns strengthen market for Russian oil (Transcript)#^t000316|Oil Markets 3:16]])
 
 ## Predictions
 

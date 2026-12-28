@@ -77,7 +77,7 @@ It moves the [[Sodium-Ion Battery|sodium-ion]] question from cell price to lifet
   > somewhere between $15 to $30 per kilowatt hour more expensive than equivalent LFP
 - NFPP cells with hard carbon anodes degrade at 45 to 60 degrees Celsius about as much as LFP cells do at 25 degrees, which matters in grid storage because removing heat is one of the hardest design problems. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t002617|Catalyst with Shayle Kann 26:17]]; mechanism, medium confidence)
   > this cell is pretty comfortable and shows similar degradation performance at those temperatures that LFP does at 25° C
-- NFPP cells burn colder than LFP in [[Thermal Runaway|thermal runaway]] and vent gas with about 50% less hydrogen, so a system needs less safety equipment, according to Peak Energy's CEO. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t002800|Catalyst with Shayle Kann 28:00]]; mechanism, medium confidence)
+- NFPP cells burn colder than LFP in [[Thermal Runaway|thermal runaway]] and vent gas with about 50% less hydrogen, so a system needs less safety equipment, according to Peak Energy's CEO. He also says they start to self-heat at a lower temperature than LFP. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t002800|Catalyst with Shayle Kann 28:00]]; mechanism, medium confidence)
   > when it goes into thermal runaway, it burns colder uh, than LFP
 - In a hot region, cooling a typical LFP storage container takes on the order of 50 MWh of electricity a year, and the pumps, fans and filters are the parts that break and need maintenance. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t003110|Catalyst with Shayle Kann 31:10]]; number, medium confidence)
   > about 50 megawatt hour uh for a for given like equivalent um unit or like block container
@@ -117,7 +117,7 @@ It moves the [[Sodium-Ion Battery|sodium-ion]] question from cell price to lifet
 
 ## Mental Models
 
-- **Compare storage at three levels:** Judge a battery by cell cost, then installed system cost, then lifetime cost of ownership. A chemistry can lose at the first level, come close at the second and win at the third if it removes equipment and upkeep. (Shayle Kann, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t003455|Catalyst with Shayle Kann 34:55]])
+- **Compare storage at three levels:** Kann walks the comparison through three levels: cell cost, installed system cost and lifetime cost of ownership. In Mossburg's case [[Sodium-Ion Battery|sodium-ion]] loses at the first, comes close at the second and wins at the third because it removes equipment and upkeep. (Shayle Kann, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t003455|Catalyst with Shayle Kann 34:55]])
 - **The best part is no part:** Use a property of the cell, here heat tolerance, to delete whole subsystems instead of making them cheaper. Each part removed saves cost, space, power and a failure point. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t003110|Catalyst with Shayle Kann 31:10]])
 - **Similar enough to scale:** A new technology that fits existing factories, operators and finance can reach scale with less risk than one that is better on paper but unfamiliar, so its reachable market is larger from the start. (Landon Mossburg, [[Catalyst with Shayle Kann 2025-08-14 The case for sodium-ion (Transcript)#^t001345|Catalyst with Shayle Kann 13:45]])
 
@@ -168,3 +168,4 @@ It moves the [[Sodium-Ion Battery|sodium-ion]] question from cell price to lifet
 - How will NFPP cells age over 20 years, given about one year of calendar testing?
 - Will independent data from the Denver project confirm the auxiliary power and maintenance savings?
 - Would high-temperature [[Lithium Iron Phosphate Battery|LFP]], which Mossburg says Peak is also working on, remove [[Sodium-Ion Battery|sodium-ion]]'s advantage?
+- Mossburg says NFPP cells start to self-heat at a lower temperature than LFP while calling them easier to design for safety. Is that a misstatement, and how do the two compare in independent tests?

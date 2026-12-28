@@ -49,7 +49,7 @@ Dutch separates the average price from the tail: California can be oversupplied 
 
 ## Key Claims
 
-- Spring snowmelt in the Sierra and the Pacific Northwest raises hydroelectric output, which in a normal year displaces up to about 800,000 [[Million British Thermal Units|MMBtu]] of gas demand in April, May and into June. (David Dutch, [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay (Transcript)#^t000041|NGI's Hub & Flow 0:41]]; mechanism, medium confidence)
+- Spring snowmelt in the Sierra and the Pacific Northwest raises hydroelectric output, which in a normal year displaces up to about 800,000 [[Million British Thermal Units|MMBtu]] of gas demand in April, May and into June. In 2026 he expects little of that in June, after a very poor western winter. (David Dutch, [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay (Transcript)#^t000041|NGI's Hub & Flow 0:41]]; mechanism, medium confidence)
   > that displaces on a normal year up to about 800,000 MMBTUs of gas
 - California had around 22,000 MW of renewable energy in 2026, against about 7,000 to 8,000 MW fifteen years earlier, by David Dutch's estimate. (David Dutch, [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay (Transcript)#^t000041|NGI's Hub & Flow 0:41]]; number, low confidence)
   > you've got around 22 thousand megawatts of renewable energy out in California today
@@ -83,6 +83,8 @@ Dutch separates the average price from the tail: California can be oversupplied 
   > that's gonna be almost all gobbled up by the couple of big hyperscaler AI facilities
 - The El Paso South Mainline trading point on the California-Arizona border is an early warning for Southern California: a spike there means Arizona needs to keep the gas, and Southern California prices tend to follow. (David Dutch, [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay (Transcript)#^t001844|NGI's Hub & Flow 18:44]]; mechanism, medium confidence)
   > If that explodes to the upside, that tells you that Arizona really needs to keep the gas home
+- Dutch calls this one of the most structurally bullish gas markets he has seen in 35 years, because of LNG and AI demand. For California he expects extreme volatility on hot and cold days and ample supply on normal ones. (David Dutch, [[NGI's Hub & Flow 2026-06-11 Are California’s Low Natural Gas Prices Here to Stay (Transcript)#^t002142|NGI's Hub & Flow 21:42]]; opinion, medium confidence)
+  > to me this is one of the most structurally bullish markets I've seen in my thirty-five years in the marketplace
 
 ## Numbers
 

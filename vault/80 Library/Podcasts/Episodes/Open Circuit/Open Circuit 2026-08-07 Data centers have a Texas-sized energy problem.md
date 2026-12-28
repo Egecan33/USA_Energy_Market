@@ -68,7 +68,7 @@ The hosts treat the pauses as a short window in which someone will write the ter
   > without having a really clear sense of what doing it right means
 - State and federal [[Large Load|large load]] proposals still differ on the same few design choices: which loads are covered and at what size, how [[Cost Causation|cost causation]] is defined, whether there are [[Minimum Billing Demand|take-or-pay]] obligations, what flexibility is required, and what is asked on [[Clean Firm Power|clean firm power]]. (Jane Flegal, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t001348|Open Circuit 13:48]]; fact, high confidence)
   > Do you have some kind of take or pay obligations?
-- Shah says ERCOT's [[Batch Zero]], for which submissions were due by August 7, 2026, has in effect been delayed by the Texas pause, probably until after the November election. (Jigar Shah, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t001448|Open Circuit 14:48]]; fact, medium confidence)
+- Shah says ERCOT's [[Batch Zero]], for which submissions were due by August 7, 2026, has in effect been delayed by the Texas pause, probably until after the November election, though he says it may be picked up at the commission's August 20 meeting. (Jigar Shah, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t001448|Open Circuit 14:48]]; fact, medium confidence)
   > look at batch zero, right? This extraordinary effort in Texas, basically delayed now until after the election
 - Virginia's State Corporation Commission assigned most of a transmission cost that [[Federal Energy Regulatory Commission|FERC]] requires the state to recover to the [[Large Load Tariff|data center tariff]] in August 2026. Shah says the residential share fell from about $3 a month to 94 cents. (Jigar Shah, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t001659|Open Circuit 16:59]]; number, medium confidence)
   > Now it's only gonna be 94 cents to residential customers and the rest to data centers
@@ -100,6 +100,8 @@ The hosts treat the pauses as a short window in which someone will write the ter
   > more than 90% of all corporate clean energy bought in Q1 was what was by four technology companies
 - Shah says about 300 loan applications left in the [[Federal Loan Guarantee|DOE loan]] office pipeline when his team departed needed offtake agreements, so the useful corporate role is signing those agreements for technologies such as geothermal, nuclear, clean steel and cement. (Jigar Shah, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t005826|Open Circuit 58:26]]; opinion, medium confidence)
   > Those loan applications needed off-take agreements, right?
+- Flegal thinks the risk of overbuilding transmission that proves uneconomic is highly overstated, certainly when set against the risk of underbuilding it in the United States. (Jane Flegal, [[Open Circuit 2026-08-07 Data centers have a Texas-sized energy problem (Transcript)#^t002638|Open Circuit 26:38]]; opinion, medium confidence)
+  > I just think that risk is highly overstated
 
 ## Numbers
 

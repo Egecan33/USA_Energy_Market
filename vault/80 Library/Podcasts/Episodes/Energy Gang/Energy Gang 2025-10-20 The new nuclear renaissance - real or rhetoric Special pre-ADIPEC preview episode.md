@@ -91,7 +91,7 @@ It gives the industry's own ranking of what is real today: work on existing reac
 ## Mental Models
 
 - **Projects versus programs:** Building one plant every decade means relearning the work each time, because suppliers and trained workers move on. A steady program of repeated units keeps them and allows costs and schedules to improve. (Sama Bilbao y León, [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)#^t001248|Energy Gang 12:48]])
-- **Delivery mechanism, not technology:** Judge a [[Small Modular Reactor|small modular reactor]] by whether it can be manufactured in series and shipped with little site work. If the physics is familiar and only the delivery changes, the main risk is in the factory and the order book, not in the reactor. (Sama Bilbao y León, [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)#^t001619|Energy Gang 16:19]])
+- **Delivery mechanism, not technology:** What is new about small modular reactors is how they are delivered: a standard design, mostly manufactured in series in a factory and shipped to a site that needs little civil work. For the water-cooled designs, fuel, pumps and pipes are the same as in today's reactors. (Sama Bilbao y León, [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)#^t001619|Energy Gang 16:19]])
 
 ## Predictions
 
@@ -101,6 +101,8 @@ It gives the industry's own ranking of what is real today: work on existing reac
   > we expect before the end of this year
 - [ ] Prototypes of more innovative reactors, such as gas-cooled and molten salt designs, will appear before the end of the decade. **Deadline:** 2030-12-31. (Sama Bilbao y León, [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)#^t002148|Energy Gang 21:48]])
   > we will see prototypes before the end of this decade
+- [ ] Water-cooled small modular reactors will be deployed at some scale this decade, or at the latest early in the next. (Sama Bilbao y León, [[Energy Gang 2025-10-20 The new nuclear renaissance - real or rhetoric Special pre-ADIPEC preview episode (Transcript)#^t002350|Energy Gang 23:50]])
+  > those reactors will be uh deployed at some scale this decade, certainly early next decade
 
 ## Disagreements
 

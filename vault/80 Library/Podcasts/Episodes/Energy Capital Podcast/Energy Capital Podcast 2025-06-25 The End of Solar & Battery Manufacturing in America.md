@@ -67,7 +67,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
   > I think that will be the end of investment for any manufacturing in the state related to those technologies
 - Under the Senate draft, a solar project that starts construction in 2026 must show that at least 40 percent of its equipment cost comes from outside [[Prohibited Foreign Entity|foreign entities of concern]]. The ratio is total equipment cost minus cost from those countries, divided by total equipment cost, not total project cost. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|Energy Capital Podcast 38:59]]; mechanism, high confidence)
   > total cost minus cost that's come from FEOC countries over total cost that no less than 40%
-- Bayatli supports limits on foreign entities of concern but calls the House version unworkable, because it expected the whole supply chain, down to components of components, to separate from China at once. He finds the Senate's percentages workable, with more paperwork from every supplier. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|Energy Capital Podcast 38:59]]; opinion, medium confidence)
+- Bayatli supports limits on foreign entities of concern but calls the House version unworkable, because it expected the whole supply chain, down to components of components, to separate from China at once. On a first reading, two days after release, he finds the Senate's percentages workable, with more paperwork from every supplier, and says he may still change his mind. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|Energy Capital Podcast 38:59]]; opinion, medium confidence)
   > they expect you to be completely decoupled from China overnight
 - A buyer ordering a large gas turbine from a main supplier in mid-2025 faced a delivery time of five to six years, or 2031 to 2032 at best, according to Bayatli, whose company develops solar and storage. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]]; number, medium confidence)
   > you are talking about five, six years delivery lead time
@@ -79,7 +79,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
   > It's probably very small percentage is imported from China. I'm talking about one to 2% roughly
 - Bayatli dates US trade barriers on Chinese panels to [[Section 301 of the Trade Act|Section 301]] tariffs in 2011. Checked 2026-12-28 against the Federal Register: the [[Antidumping and Countervailing Duty|antidumping and countervailing duty]] orders on Chinese solar cells date from December 7, 2012 (77 FR 73018 and 73017), and the Section 301 tariffs from 2018 (83 FR 40823). (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; fact, low confidence)
   > they put 301 tariffs against solar panels at that time
-- Bayatli says factories choose Texas because power is cheap, credits that to high wind and solar output and light [[Frequency Regulation|regulation]], and calls [[Electric Reliability Council of Texas|ERCOT]] the lowest-priced power market in the US. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001948|Energy Capital Podcast 19:48]]; opinion, medium confidence)
+- Bayatli says factories choose Texas because power is cheap, which he credits to high wind and solar output, and because the state does not over-regulate. He calls [[Electric Reliability Council of Texas|ERCOT]] the lowest-priced power market in the US. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001948|Energy Capital Podcast 19:48]]; opinion, medium confidence)
   > We have a good penetration of solar and wind in the state of Texas
 - Before 2022 the US made only 1 or 2 GW of solar cells a year, and by mid-2025 announced plans reached tens of gigawatts, perhaps 40 or 50 GW, in Lewin's recollection, which Bayatli confirmed in general terms. (Doug Lewin, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001007|Energy Capital Podcast 10:07]]; number, low confidence)
   > maybe as high as like 40 or 50 gigawatts of announcements
@@ -87,6 +87,8 @@ It explains a link that is easy to miss in tax debates: a production credit for 
   > The bill, as it passed the House, actually worsens the debt when dynamic scoring is taken into place
 - Texas lawmakers ended the 2025 session without passing bills on renewable siting and dispatchable generation that Bayatli says would have killed solar and storage development in the state. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005306|Energy Capital Podcast 53:06]]; fact, medium confidence)
   > eventually decided not to pass any of those bad bills
+- Bayatli suggests a slower phase-out than the Senate draft: the full credit for construction starts in 2025, then perhaps 75, 50 and 25 percent before it reaches zero. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|Energy Capital Podcast 27:39]]; opinion, medium confidence)
+  > maybe 75%, maybe 50%, maybe 25% and go to zero
 
 ## Numbers
 
@@ -109,7 +111,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
 ## Mental Models
 
 - **A supply credit needs a demand credit:** Paying factories to produce works only if buyers have a reason to choose the domestic product at a higher price. When judging an industrial policy, check both sides: removing the buyer's incentive can empty the producer's one while leaving it on paper. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|Energy Capital Podcast 27:39]])
-- **Policy horizon versus investment cycle:** Add up the time for board approval, financing, construction and payback. If a policy is likely to be reversed before that total has passed, the investment does not happen, whatever the size of the incentive. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]])
+- **Policy horizon versus investment cycle:** Add up the time for board approval, financing, construction and payback. If a policy is likely to be reversed before that total has passed, the investment does not happen. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]])
 
 ## Predictions
 

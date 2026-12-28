@@ -40,7 +40,7 @@ Dan Testa of [[S&P Global]] presents two interviews about US [[Battery Energy St
 
 ## Why It Matters
 
-It separates two storage businesses that are often discussed together: daily shifting with lithium cells, which is already scaling, and multi-day reliability, which has one announced large project and little operating record. Both guests put the next step in market design, so [[PJM Interconnection|PJM]]'s treatment of storage in its [[Large Load|large load]] rules is a concrete thing to watch. The growth and factory figures come from a trade group and a manufacturer and should be checked.
+It separates two storage businesses that are often discussed together: daily shifting with lithium cells, which is already scaling, and multi-day reliability, which has two announced projects, of 300 MW and 120 MW, and little operating record. Both guests put the next step in market design, so [[PJM Interconnection|PJM]]'s treatment of storage in its [[Large Load|large load]] rules is a concrete thing to watch. The growth and factory figures come from a trade group and a manufacturer and should be checked.
 
 ## Episode Map
 
@@ -94,6 +94,8 @@ It separates two storage businesses that are often discussed together: daily shi
   > typically that kind of financing does not take any tech risk or any scale-up risk
 - [[Vertically Integrated Utility|Vertically integrated utilities]] can buy multi-day storage before wholesale markets do, because they run their own internal planning and price reliability in many ways, for which market designs have no equivalent yet. (Mateo Jaramillo, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t002544|Energy Evolution 25:44]]; mechanism, medium confidence)
   > they run their own internal markets and they price reliability in many ways
+- The tax law that cut back renewable credits left those for storage in place. Form Energy's CEO says his company made its case to federal officials as a reliability asset and as a US manufacturer with 85% [[Domestic Content Bonus|domestic content]] and no reliance on China. (Mateo Jaramillo, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t002237|Energy Evolution 22:37]]; fact, medium confidence)
+  > storage, I think properly was sort of put in the category of those, let's call them baseload or reliability type assets
 
 ## Numbers
 
@@ -116,7 +118,7 @@ It separates two storage businesses that are often discussed together: daily shi
 ## Mental Models
 
 - **Cost sets duration:** A battery's useful duration is an economic limit, not only a technical one. As the cost [[Per-Unit Voltage|per unit]] of energy falls, longer and rarer discharges start to pay, so different chemistries serve different problems. (Mateo Jaramillo, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t001702|Energy Evolution 17:02]])
-- **Cheapest megawatt replaces the most expensive:** Storage does not make energy. It moves low-cost supply into high-cost hours, so its value depends on the gap between the two and on how much of the existing system stands idle. (Noah Roberts, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t000524|Energy Evolution 5:24]])
+- **Cheapest megawatt replaces the most expensive:** Storage moves low-cost supply into high-cost hours: each megawatt built takes the cheapest megawatt and replaces the most expensive one with it, which Roberts also links to better use of the grid. (Noah Roberts, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t000524|Energy Evolution 5:24]])
 - **Sell first to the buyer who can value it:** A new technology without a market price for its main benefit goes first to buyers who plan for that benefit themselves. The operating record then opens cheaper finance and, later, market revenue. (Mateo Jaramillo, [[Energy Evolution 2026-06-09 How battery storage is transforming the power grid (Transcript)#^t002442|Energy Evolution 24:42]])
 
 ## Predictions

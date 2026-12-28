@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Fluence Energy|Fluence]] president John Zahurancik says US-made [[Battery Energy Storage System|battery storage]] is becoming real, but factory scale-up, unfinished content rules, tariffs and fast-changing cell sizes now decide whether a project meets its online date.
+> [[Fluence Energy|Fluence]] president John Zahurancik says US-made [[Battery Energy Storage System|battery storage]] is becoming real, but factory scale-up, unfinished content rules, possible tariffs, uneven safety knowledge and fast-changing cells still pose risks for developers.
 
 [[SunCast]] · 2024-10-08 · Guests: [[John Zahurancik]] (President, Fluence Energy) · [Listen](https://resourcelabs.co/suncast-episodes/749-45x-tra-things-to-worry-about-with-battery-storage-in-2025) · [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)|Transcript]]
 
@@ -37,7 +37,7 @@ He is open about what is unsettled. The rules are about 90% written, and it is s
 
 His main point on project risk is delay. Once revenue is secured, the hard part is a firm online date at a known cost, and tariffs, freight swings, permitting, uneven knowledge of battery safety and field labor all threaten it. On fire, he argues that failures will happen across millions of cells and that the goal is to contain them as ordinary equipment failures.
 
-He expects lithium to take most growth for the next five years, with new chemistries beginning at durations beyond ten hours. He does not expect policy to be reversed after the election, because factories sit in Republican districts too.
+He expects lithium to take most growth for the next five years, with new chemistries beginning at durations beyond ten hours. He does not expect policy to be reversed after the election, because storage and renewables now make economic sense and factories sit in Republican districts too.
 
 ## Why It Matters
 
@@ -70,7 +70,7 @@ It is a supplier's view, just before the November 2024 election, of what stood b
   > I think the financers are coming to the table, but but there's just a few deals done so far
 - The [[Tax Credit Transfer|tax credit transfer]] market widens the funding for storage beyond the few investors that control much of [[Tax Equity|tax equity]]; sellers accept a small discount in exchange for simplicity and more buyers. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t000628|SunCast 6:28]]; mechanism, medium confidence)
   > People are taking a little bit of a discount on that transfer, but I think they're finding that the uh simplicity of it, the ease, and the expanded market have some benefits
-- Once a storage project has secured revenue, its biggest risk is reaching a firm online date, because common problems rarely stop projects but often cause long delays. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t000839|SunCast 8:39]]; mechanism, medium confidence)
+- Once a storage project has secured revenue, its biggest risk is reaching a firm online date: common problems do not always stop a project, but they often lead to long delays. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t000839|SunCast 8:39]]; mechanism, medium confidence)
   > once you've secured a revenue source, the the big risk then becomes how do I ensure that I achieve the project viability at a firm fixed online date
 - Uncertain tariff timing leaves storage developers exposed to import costs that change after a project is secured, which Zahurancik presents as an argument for domestic content. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t000939|SunCast 9:39]]; opinion, medium confidence)
   > I think that's another plug for domestic content and taking some of those risks out
@@ -84,11 +84,11 @@ It is a supplier's view, just before the November 2024 election, of what stood b
   > when you start to go beyond 10 hours, we're probably are talking about some kind of novel chemistry
 - Novel [[Long-Duration Energy Storage|long-duration storage]] is held back mainly by lack of scale: one-off pilots do not bring the cost cuts or the financing that volume does, so each technology needs a first use case that unlocks scale. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t001805|SunCast 18:05]]; mechanism, medium confidence)
   > When it's a one-off small pilot project, it doesn't get the same um competitive drive, it doesn't get the same economic drive
-- Zahurancik expected US storage policy to be adjusted, not reversed, after the 2024 election, because it offers climate benefits to one party and jobs and factories to the other. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002120|SunCast 21:20]]; forecast, low confidence)
+- Zahurancik expected US storage policy to be adjusted, not reversed, after the 2024 election, because he sees storage and renewables as past the economic tipping point and because the policy offers climate benefits to one party and jobs and factories to the other. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002120|SunCast 21:20]]; forecast, low confidence)
   > we'll see adjustments, whether that's changes in tariff policy or maybe there's a change in the way we go forward with some of these rules, but I don't think we're going back
 - Storage buyers worried that forced labor trade enforcement would reach batteries as it had solar panels; Fluence says cell shipments had not been detained that way so far and that it traces suppliers from the start. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002220|SunCast 22:20]]; fact, medium confidence)
   > We we haven't had the kind of uh sequestering of cells coming into the country that we had with panels
-- A supply chain moves only for policy that investors believe will last; a domestic manufacturing incentive with one to three years of life would not persuade companies to build factories. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002326|SunCast 23:26]]; mechanism, medium confidence)
+- A supply chain moves only for policy that investors believe will last; with only one to three years of life ahead of a domestic manufacturing policy, it is very difficult to get the supply chain to shift. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002326|SunCast 23:26]]; mechanism, medium confidence)
   > It's very, very difficult to get the supply chain to shift over something that has a year or two or three of legs behind it
 - Local content rules are spreading beyond the US, with Canada and India cited, so storage suppliers must plan for zones of cooperation instead of one global market. (John Zahurancik, [[SunCast 2024-10-08 749 45X-tra Things To Worry About With Battery Storage In 2025, John Zahurancik (Transcript)#^t002431|SunCast 24:31]]; opinion, medium confidence)
   > Seems like we're moving more to a world where there's zones of cooperation, right?

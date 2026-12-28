@@ -42,7 +42,7 @@ Todd Glass of Wilson Sonsini moderates a New York forum panel with Vantage, Alig
 
 ## Why It Matters
 
-It shows what buyers of power said they would and would not pay for in spring 2025: a premium for early delivery that fades once the grid connection arrives. That limits how much long-lived [[Behind-the-Meter Generation|on-site generation]] the premium can support. The panel has no utility or consumer voice, so the claim that data centers can lower rates was challenged only by the moderator.
+It shows what buyers of power said they would and would not pay for in spring 2025: a premium for early delivery that fades once the grid connection arrives. That limits how much long-lived [[Behind-the-Meter Generation|on-site generation]] the premium can support. The panel has no utility or consumer voice, and nobody on air challenged the claim that data centers can lower rates.
 
 ## Episode Map
 
@@ -59,7 +59,9 @@ It shows what buyers of power said they would and would not pay for in spring 20
 
 ## Key Claims
 
-- Aligned's Colton Brown says [[Data Center|data center]] demand is real but a large part of what sits in utility load queues will not materialize. (Colton Brown, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t001822|New Project Media (NPM) Interconnections 18:22]]; opinion, high confidence)
+- Between 50 and 70% of the demand behind [[Data Center|data center]] growth still comes from traditional data storage, cloud applications and the digitization of organizations, not from AI, says Michael Diverio of [[Blackstone]], which owns the data center company QTS. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t001433|New Project Media (NPM) Interconnections 14:33]]; number, medium confidence)
+  > somewhere between 50 and 70 percent of that demand coming from traditional
+- Aligned's Colton Brown says data center demand is real but a large part of what sits in utility load queues will not materialize. (Colton Brown, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t001822|New Project Media (NPM) Interconnections 18:22]]; opinion, high confidence)
   > a whole lot of demand uh in the queue on the in the [[Load Interconnection Queue|load queue]] uh that will not materialize
 - As of spring 2025 there was no public counterpart to generation queues for [[Large Load|large loads]], so developers pieced together the load queue from utility conversations and earnings reports. (Colton Brown, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t001822|New Project Media (NPM) Interconnections 18:22]]; fact, high confidence)
   > There is no equivalent on the load side
@@ -75,7 +77,7 @@ It shows what buyers of power said they would and would not pay for in spring 20
   > Over the coming 36 to 48 months, I think the bottleneck is really going to be more uh generation resource availability
 - A turbine supplier told one data center panelist that no gas turbines were sold in 2022, and that by 2025 supply was sold out through 2029. (Unclear speaker, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t002558|New Project Media (NPM) Interconnections 25:58]]; fact, low confidence)
   > now they're sold out through 2029
-- Interconnection for data centers that used to take one to two years takes five to seven in certain top markets, against 18 to 24 months to build the data center, while customers ask for 2027 delivery; he calls it a misalignment of timelines. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t002704|New Project Media (NPM) Interconnections 27:04]]; number, medium confidence)
+- Interconnection for data centers that used to take one to two years takes five to seven in certain top markets, against 18 to 24 months to build the data center, while customers ask for 2027 delivery. Michael Diverio of Blackstone calls it a misalignment of timelines. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t002704|New Project Media (NPM) Interconnections 27:04]]; number, medium confidence)
   > historically that was one to two years, and certain tier one markets, that's five to seven years now
 - A 50 MW data center can cost as much as $700 million to build, and the computing equipment inside costs about two and a half times that and is replaced every three to five years by the hyperscaler. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t002704|New Project Media (NPM) Interconnections 27:04]]; number, medium confidence)
   > that could be as much as a $700 million dollar build-out
@@ -89,7 +91,7 @@ It shows what buyers of power said they would and would not pay for in spring 20
   > you kind of all of a sudden have a single point of failure for that asset, which is the data center offtake
 - Blue Owl prefers partnerships on specific assets over combining data center and power companies, because the value comes from shared location, development skill, transmission rights and local relationships. (Nate Serota, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t003828|New Project Media (NPM) Interconnections 38:28]]; opinion, high confidence)
   > each of those projects to have their own independent path to monetization
-- [[Blackstone]]'s QTS keeps to data centers and sells grid power rather than building its own generation, although Blackstone also owns gas pipelines, utilities and a large stake in [[Invenergy]]. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t003609|New Project Media (NPM) Interconnections 36:09]]; fact, high confidence)
+- Blackstone's QTS keeps to data centers and sells grid power rather than building its own generation, although Blackstone also owns gas pipelines, utilities and a large stake in [[Invenergy]]. (Michael Diverio, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t003609|New Project Media (NPM) Interconnections 36:09]]; fact, high confidence)
   > We do not build, you know, power islands
 - Large upfront payments to utilities without a guaranteed connection date push data centers behind the meter: a developer facing a $1 billion payment and at least five years of waiting will put the money into a project it can finish now. (Unclear speaker, [[New Project Media (NPM) Interconnections 2025-05-06 NPM Interconnections (US) – Episode 147 Data Center (Transcript)#^t004142|New Project Media (NPM) Interconnections 41:42]]; mechanism, medium confidence)
   > if the barrier's too high, I mean that's what happens

@@ -57,7 +57,7 @@ It explains why [[Offshore Wind Power|offshore wind]] contracts failed before an
 
 - Of the 22 power purchase or offshore renewable credit agreements that East Coast states had signed for [[Offshore Wind Power|offshore wind]], 15 had failed by 2024, before any change in federal policy. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001051|Energy Policy Now 10:51]]; number, high confidence)
   > of those 22 that were signed, by 2024, 15 of those had failed
-- Offshore wind contracts failed because the price was set years before equipment was bought: projects take about a decade from lease to operation, and inflation, supply chains and interest rates doubled costs in between. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001259|Energy Policy Now 12:59]]; mechanism, high confidence)
+- Offshore wind contracts failed because the price was set years before equipment was bought: projects take roughly a decade, starting from the federal lease, and inflation, supply chains and interest rates doubled costs in between. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001259|Energy Policy Now 12:59]]; mechanism, high confidence)
   > the cost of offshore wind doubled during that time period
 - The first Massachusetts and New York offshore wind solicitations had no inflation adjustment, although other renewable contracts had used one, partly because developers used to low European interest rates did not push for it. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001727|Energy Policy Now 17:27]]; fact, high confidence)
   > the developers weren't pushing for it in the initial solicitations
@@ -69,7 +69,7 @@ It explains why [[Offshore Wind Power|offshore wind]] contracts failed before an
   > for a long time period, 20 years, you will have a stable revenue source from this asset
 - About 19 GW of US offshore wind has federal approval and about 5.9 GW is being installed; Wilson says approved projects not yet under way will not go forward. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t000524|Energy Policy Now 5:24]]; forecast, medium confidence)
   > They are are not going to go forward
-- Cable landing points became the most contentious part of offshore wind for communities in New Jersey, New York and Massachusetts, which surprised developers from Europe. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001951|Energy Policy Now 19:51]]; fact, medium confidence)
+- Cable landing points became incredibly contentious in New Jersey, New York and Massachusetts, which surprised developers from Europe. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001951|Energy Policy Now 19:51]]; fact, medium confidence)
   > many of these landings, especially for the projects in New Jersey and New York, Massachusetts as well, became incredibly contentious
 - New Jersey chose to plan grouped landing sites for its 11 GW goal instead of one connection per project, because fewer sites are easier for the grid and save cost. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001951|Energy Policy Now 19:51]]; fact, high confidence)
   > they would need to have not 11 sites, a radial [[Interconnection|interconnection]], each project interconnected
@@ -113,7 +113,7 @@ It explains why [[Offshore Wind Power|offshore wind]] contracts failed before an
 
 - **Rules, tools and jewels:** Judge an energy technology on three layers: the tools (the hardware), the rules (policy and institutions) and the jewels (the energy services delivered). A good tool fails when the rules keep moving. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t000218|Energy Policy Now 2:18]])
 - **Megaproject lens:** Projects above a billion dollars are usually late, politically contentious and hard to finish on time, so a plan for many of them at once has to budget for institutions and delay, not only for equipment. Wilson takes this from a Danish megaproject researcher. (Elizabeth Wilson, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t000625|Energy Policy Now 6:25]])
-- **Price date against purchase date:** The risk in a fixed-price contract is the time between agreeing the price and buying the materials. The longer that gap, the more the contract needs an adjustment formula. (Andy Stone, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001401|Energy Policy Now 14:01]])
+- **Price date against purchase date:** The risk in a fixed-price contract is the time between agreeing the price and buying the materials. Input costs can rise in between and leave the project uneconomic. (Andy Stone, [[Energy Policy Now 2025-11-04 U.S. Offshore Wind at an Impasse (Transcript)#^t001401|Energy Policy Now 14:01]])
 
 ## Predictions
 

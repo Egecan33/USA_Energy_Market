@@ -57,7 +57,7 @@ It shows what happens to renewable contracts when midday solar is no longer scar
   > what we're probably witnessing is the end of the simple PPA
 - European PPA buyers want power at night and in the morning, so developers combine wind, solar and some storage. About 20% of 2024 deals already combined technologies. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000303|Redefining Energy 3:03]]; number, high confidence)
   > already twenty percent of the deals last year we're like that is that you combine different renewable technologies
-- Corporate buyers signed about 80% of European PPA deals in 2024, more than 300 deals, and over 150 of those buyers were new to the market, according to Pexapark. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000416|Redefining Energy 4:16]]; number, high confidence)
+- Corporate buyers signed about 80% of European PPA deals in 2024, more than 300 deals, and over 150 of those buyers were new to the market, according to Pexapark. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000416|Redefining Energy 4:16]]; number, medium confidence)
   > more than hundred and fifty of the corporate buyers are first time buyers in the market
 - The average European PPA fell below 50 MW in 2024 from 70 to 80 MW before, so reported PPA volume dropped to about 15 GW, although the plants behind those contracts total about 20 GW. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000416|Redefining Energy 4:16]]; number, high confidence)
   > the average deal is now below fifty megawatt used to be seventy eighty
@@ -69,7 +69,7 @@ It shows what happens to renewable contracts when midday solar is no longer scar
   > Twenty four seven is the holy grail. It's still a wallet buster in most markets
 - Independent renewable portfolio managers disappeared in Europe over the two years to early 2025, as [[KKR]] and other large private equity firms bought platforms to gain scale. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000738|Redefining Energy 7:38]]; fact, medium confidence)
   > we have witnessed over the last two years the end of the independent portfolio manager
-- Two battery structures are emerging in European PPAs. In one, the battery backs a volume commitment in high-value hours; in the other, the buyer takes control of both assets and pays a premium over the PPA price. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001208|Redefining Energy 12:08]]; mechanism, high confidence)
+- Pedretti describes two extremes among the few battery structures emerging in European PPAs. In one, the battery backs a volume commitment in high-value hours; in the other, the buyer takes control of both assets and pays a premium over the PPA price. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001208|Redefining Energy 12:08]]; mechanism, high confidence)
   > you just hand over both assets to the off taker, who then optimizes and you just get a premium on top of your PPA price
 - Batteries saturated [[Ancillary Service|ancillary service]] markets in [[Electric Reliability Council of Texas|ERCOT]] and the UK within two to three years, so Pedretti expects arbitrage to be the main revenue for [[Standalone Storage|standalone storage]] tolls. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001240|Redefining Energy 12:40]]; mechanism, high confidence)
   > batteries within two three years took over the ancillary service market and basically have flattened that out
@@ -87,7 +87,7 @@ It shows what happens to renewable contracts when midday solar is no longer scar
   > Germany is one price zone wherever you feed in the same price
 - The easy corporate volume in Europe has been contracted, so growth depends on smaller buyers or on profiles that match consumption. The US differs because electricity demand itself is growing, from AI and from industry moving back. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001808|Redefining Energy 18:08]]; opinion, medium confidence)
   > The easy volume on the corporate side has gone
-- Laurent Segalen, who speaks as an infrastructure investor, prefers standalone storage tolls that swap a fixed return for the upside, since co-located batteries share a grid connection with solar and miss opportunities. (Laurent Segalen, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001001|Redefining Energy 10:01]]; opinion, medium confidence)
+- Laurent Segalen, who speaks as an infrastructure investor, favors standalone storage tolls: he gives up much of the upside in exchange for a set return, while co-located batteries share a grid connection with solar and miss opportunities. (Laurent Segalen, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001001|Redefining Energy 10:01]]; opinion, medium confidence)
   > co location, there's a lot of opportunities you miss because you are co located
 - Segalen argues that European PPAs mostly replace existing fixed contracts, because [[Data Center|data center]] building and reindustrialization are weak and governments intervene more, which leaves less room for private deals. (Laurent Segalen, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t002204|Redefining Energy 22:04]]; opinion, medium confidence)
   > governments are intervening more and more, so there's probably less room for the private market around those PPAs
@@ -95,6 +95,8 @@ It shows what happens to renewable contracts when midday solar is no longer scar
   > the biggest player in the European market was Amazon
 - European PPA prices remain tied to gas, because gas is still a major driver of wholesale power prices and those prices feed into PPA prices. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t002023|Redefining Energy 20:23]]; mechanism, high confidence)
   > the gas is still a major contributor to wholesale prices, and wholesale prices contribute to PPA prices
+- Pexapark's five predictions for 2025, as Gerard Reid reads them out: [[Negative Pricing|negative price]] clauses become standard, multi-technology PPAs double, battery offtakes expand, utility PPA volumes flatten and corporate PPA volumes are uncertain. The transcript is garbled at this point. (Gerard Reid, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001740|Redefining Energy 17:40]]; forecast, medium confidence)
+  > negative price clauses, standardize, multi technology PPA is double
 
 ## Numbers
 
@@ -114,7 +116,7 @@ It shows what happens to renewable contracts when midday solar is no longer scar
 
 ## Mental Models
 
-- **From cheap production to the shape the buyer needs:** A technology market matures in two steps. First it proves it can produce cheaply, then buyers have enough of the simple product and pay only for the hours they lack. The premium moves from generation to shaping. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000219|Redefining Energy 2:19]])
+- **From cheap production to the shape the buyer needs:** European renewables have matured in two steps, as Pedretti tells it. First producers showed they could build cheaply. Now demand for the standalone solar profile is saturated in some markets, so they must work to deliver the firmer profile that clients want. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t000219|Redefining Energy 2:19]])
 - **Storage is a trade on spreads, not on price level:** A battery earns from the gap between low and high prices, so the average price says little about its value. The gap can close fast, partly because other batteries are built to use it. (Luca Pedretti, [[Redefining Energy 2025-03-03 171. PPAs and Tolling lessons for the future - Mar25 (Transcript)#^t001437|Redefining Energy 14:37]])
 
 ## Predictions
@@ -172,3 +174,4 @@ It shows what happens to renewable contracts when midday solar is no longer scar
 - When will US solar regions show the same drop in demand for standalone solar PPAs that Spain saw?
 - How do toll prices react when four or five gigawatts of storage remove most [[Negative Pricing|negative price]] hours?
 - Why are large technology companies other than [[Amazon]], [[Google]] and [[Microsoft]] mostly absent from European [[Power Purchase Agreement|PPA]] lists?
+- How many European PPAs were signed in 2024? Pedretti says more than 300, while the show notes give a rise of 16% or 37 deals, which by our own arithmetic would mean about 268.

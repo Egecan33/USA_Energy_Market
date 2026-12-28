@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Utility chiefs from [[Exelon]] and [[Entergy]] argue at EEI 2025 that storm hardening pays once lost economic activity is counted, and that industrial growth can spread its cost over more customers.
+> [[Entergy]]'s Drew Marsh argues at EEI 2025 that storm hardening pays once lost economic activity is counted and that industrial growth spreads storm costs over a larger base; [[Exelon]]'s Calvin Butler stresses reliability and affordability.
 
 [[Electric Perspectives Podcast]] · 2025-06-26 · Guests: [[Calvin Butler]] (President and CEO; chair of the [[Edison Electric Institute]], Exelon), [[Drew Marsh]] (Chair and CEO, Entergy), [[Phillip May]] (President and CEO, Entergy Louisiana) · [Listen](https://ElectricPerspectives.podbean.com/e/eei-2025-highlights-grid-resilience-energy-affordability-and-demand-growth/) · [[Electric Perspectives Podcast 2025-06-26 EEI 2025 Highlights Grid Resilience, Energy Affordability, and (Transcript)|Transcript]]
 
@@ -100,7 +100,7 @@ It shows the argument utilities now use to win approval for early replacement of
 
 ## Mental Models
 
-- **Widen the [[Avoided Cost|avoided cost]]:** A hardening project looks too expensive if only the utility's repair bill is counted. Adding what the outage costs customers changes the question from whether to invest to how fast. The method depends on who estimates those customer costs. (Drew Marsh, [[Electric Perspectives Podcast 2025-06-26 EEI 2025 Highlights Grid Resilience, Energy Affordability, and (Transcript)#^t001600|Electric Perspectives Podcast 16:00]])
+- **Widen the [[Avoided Cost|avoided cost]]:** A hardening project looks too expensive if only the utility's repair bill is counted. Adding what the outage costs customers changes the question from whether to invest to how fast. That the result depends on who estimates those customer costs is an inference, not a point made on air. (Drew Marsh, [[Electric Perspectives Podcast 2025-06-26 EEI 2025 Highlights Grid Resilience, Energy Affordability, and (Transcript)#^t001600|Electric Perspectives Podcast 16:00]])
 - **Standards change faster than equipment:** A new building standard protects only what is built after it. Without a program to replace old equipment early, the grid stays as strong as the rules of past decades. (Phillip May, [[Electric Perspectives Podcast 2025-06-26 EEI 2025 Highlights Grid Resilience, Energy Affordability, and (Transcript)#^t002225|Electric Perspectives Podcast 22:25]])
 
 ## Predictions

@@ -35,7 +35,7 @@ Andrew Baker of [[Natural Gas Intelligence]] (NGI) debriefs his colleague Christ
 
 ## Why It Matters
 
-For US gas, Mexico is a large buyer that kept growing through tariffs and weak economic forecasts, and one that can take more cheap [[Waha Hub|Waha]] gas as pipelines expand. For Mexico, the same facts describe a power system that depends on one neighbor's supply and prices, a risk the conversation notes only lightly.
+For US gas, Mexico is a large buyer that kept growing through tariffs and weak economic forecasts, and one that can take more cheap [[Waha Hub|Waha]] gas as pipelines expand. For Mexico, both speakers call access to such cheap gas a privileged position; the same facts describe a power system that depends on one neighbor's supply and prices, a risk they barely discuss.
 
 ## Episode Map
 
@@ -87,11 +87,11 @@ For US gas, Mexico is a large buyer that kept growing through tariffs and weak e
 
 ## Predictions
 
-- [ ] [[Sempra]]'s [[Energia Costa Azul|Energia Costa Azul LNG]] export project on Mexico's Pacific coast will come online early in 2026. **Deadline:** 2026. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000540|NGI's Hub & Flow 5:40]])
+- [ ] [[Sempra]]'s [[Energia Costa Azul|Energia Costa Azul LNG]] export project on Mexico's Pacific coast is set to come online early in 2026. **Deadline:** 2026. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000540|NGI's Hub & Flow 5:40]])
   > which is set to come online early next year
-- [ ] Pemex may sign 17 mixed contracts with private companies by the end of 2026. **Deadline:** 2026-12-31. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000950|NGI's Hub & Flow 9:50]])
+- [ ] Pemex officials think they might sign 17 mixed contracts with private companies in 2025 and 2026, as Lenton reports it. **Deadline:** 2026-12-31. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000950|NGI's Hub & Flow 9:50]])
   > they might sign 17 mixed contracts
-- [ ] Four new combined-cycle gas plants will come online in Mexico in 2025, three in the center and one in the southeast. **Deadline:** 2025-12-31. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000436|NGI's Hub & Flow 4:36]])
+- [ ] Four new combined-cycle gas plants are projected to come online in Mexico in 2025, three in the center and one in the southeast. **Deadline:** 2025-12-31. (Christopher Lenton, [[NGI's Hub & Flow 2025-05-30 What’s Driving Mexico’s Record Natural Gas Imports (Transcript)#^t000436|NGI's Hub & Flow 4:36]])
   > I think four are projected to come online this year
 
 ## Concepts

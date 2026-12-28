@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Mike Bradley opens with markets over [[Donald Trump|President Trump]]'s first 100 days, when oil fell about $15 a barrel and the power producer index fell about 18%, and calls the previous day's blackout in Spain and Portugal a wake-up call for the US. The guests are three leaders of the [[Bipartisan Policy Center]] (BPC): president Margaret Spellings, fiscal expert Bill Hoagland and energy head David Hill, a former general counsel of [[US Department of Energy|DOE]] and NRG.
+Mike Bradley opens with markets over [[Donald Trump|President Trump]]'s first 100 days, when oil fell about $15 a barrel and the power producer index fell about 18%, and calls the previous day's blackout in Spain and Portugal a wake-up call for the US. The guests are three leaders of the [[Bipartisan Policy Center]] (BPC): president Margaret Spellings, fiscal expert Bill Hoagland and energy head David Hill, a former general counsel of [[US Department of Energy|DOE]] and NRG who, Holt says, is also on the [[New York Independent System Operator|New York ISO]].
 
 Most of the hour is about how Washington works. Hoagland says Congress has not passed all its annual spending bills on time since, he thinks, 1996 and governs by continuing resolutions, while interest on $36 trillion of debt now exceeds defense or Medicare spending. The large programs are driven by demographics and politically untouchable, so the squeeze falls on investment in education, science and energy. He compares the debt to termites under a porch: unseen until someone falls through.
 
@@ -66,7 +66,7 @@ The energy content is thin but the framing is useful: it links investment in pow
   > that improve the opportunity for for bipartisanship or or a broad-based group to agree on some solutions forward
 - One day after the April 2025 blackout in Spain and Portugal, Hill said major oscillations had been reported on the system but the cause was not yet known. (David Hill, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t002526|C.O.B. Tuesday 25:26]]; fact, medium confidence)
   > some major oscillations on the system, but they don't yet know exactly what caused that
-- Bradley says US power demand could grow 40% to 60% in the next four or five years, which he compares to the last 80 years of growth. He cites no source and the figure looks high. (Michael Bradley, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t002420|C.O.B. Tuesday 24:20]]; forecast, low confidence)
+- Bradley says US power demand is going to grow by basically 40% to 60% in the next four or five years, which he compares to the last 80 years of growth. He cites no source and the figure looks high. (Michael Bradley, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t002420|C.O.B. Tuesday 24:20]]; forecast, low confidence)
   > the growth in power is going to be basically 40, 50, 60% over the next four or five years
 - Hill says much of what is needed for grid reliability is [[Permitting Reform|permitting reform]], meaning the ability to modernise, upgrade and build more generation, transmission and distribution. (David Hill, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t002526|C.O.B. Tuesday 25:26]]; opinion, medium confidence)
   > the ability to actually both modernize, upgrade, and build more of what we've what we've got in the power system
@@ -88,6 +88,8 @@ The energy content is thin but the framing is useful: it links investment in pow
   > really was a factor that changed I believe Trump's decision as it relates to the tariffs
 - Over President Trump's first 100 days [[West Texas Intermediate|WTI]] fell about $15 to roughly $61 a barrel while [[US Gulf Coast|Gulf Coast]] refining margins rose about 60% to roughly $24 a barrel, even though refiner shares fell about 15%. (Michael Bradley, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t000115|C.O.B. Tuesday 1:15]]; number, high confidence)
   > WTI prices is now at around $61 per barrel. That's down $15 a barrel since he took office
+- Spellings says federal rules swing between administrations, with energy as one of many examples, links this to the certainty investors need, and expects it to push Congress to step up and do its job. (Margaret Spellings, [[C.O.B. Tuesday 2025-04-30 The Termites Are Out There Under Your Porch Featuring the Bipartisan Policy (Transcript)#^t001854|C.O.B. Tuesday 18:54]]; opinion, medium confidence)
+  > you can get whiplash from how we enforce, you know, Title 9 in one administration versus the other
 
 ## Numbers
 

@@ -41,7 +41,7 @@ On [[Frequency Regulation|regulation]] he welcomes the 34 states that now have s
 
 ## Why It Matters
 
-It states clearly a criticism often heard from program operators: that rules written to create [[Virtual Power Plant|virtual power plants]] can also keep them small. The evidence is thin, since it comes from a founder at the start of selling software to the utilities he describes, so the 20% share and the claim about structure need independent support.
+It states clearly a criticism from someone who has run such programs: that rules written to create [[Virtual Power Plant|virtual power plants]] can also keep them small. The evidence is thin, since it comes from a founder at the start of selling software to the utilities he describes, so the 20% share and the claim about structure need independent support.
 
 ## Episode Map
 
@@ -61,7 +61,7 @@ It states clearly a criticism often heard from program operators: that rules wri
   > that's only 20% of the market opportunity today
 - Participation in flexibility programs is a two-sided problem: grid operators have lacked simple tools to build programs, and consumers have not been interested in the way those programs were designed and run. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t000627|Build, Repeat. (A Paces Podcast) 6:27]]; mechanism, medium confidence)
   > it hasn't been simple for grid operators to build programs
-- Grasso, who ran large residential [[Virtual Power Plant|virtual power plants]], says no tool he used was simple for both fleet operator and consumer and also showed consumers in real time what their participation earned. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t000518|Build, Repeat. (A Paces Podcast) 5:18]]; opinion, medium confidence)
+- Grasso, who ran large residential [[Virtual Power Plant|virtual power plants]] and now sells a platform of his own, says no tool he used was simple for both fleet operator and consumer and also showed consumers in real time what their participation earned. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t000518|Build, Repeat. (A Paces Podcast) 5:18]]; opinion, medium confidence)
   > what I never found in the market was a product that was super simple to use
 - Visibility behind the utility meter lets a utility offer products it could not offer before, such as flat-price EV charging, or incentives to charge and discharge devices at useful times. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t001153|Build, Repeat. (A Paces Podcast) 11:53]]; mechanism, medium confidence)
   > with your ability to see past the utility meter, you are suddenly unlocking a whole set of new capabilities
@@ -77,8 +77,8 @@ It states clearly a criticism often heard from program operators: that rules wri
   > today's view of that community and what that edge data center is doing in that community is going to be different
 - Data centers will pay very large sums to avoid curtailment, so McWalter argues that programs should find who values power most at each hour instead of asking every load for the same cut. (James McWalter, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t002031|Build, Repeat. (A Paces Podcast) 20:31]]; opinion, medium confidence)
   > very happy to pay an incredible amount of money to not curtail
-- Fixed windows, such as assuming high demand from 4 to 9 p.m., ignore weather and local conditions on the day, so renewable output is curtailed when flexible devices could have used it. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t002031|Build, Repeat. (A Paces Podcast) 20:31]]; mechanism, medium confidence)
-  > we live in a very static world
+- Fixed windows, such as assuming high demand from 4 to 9 p.m., ignore what is happening in the local market on the day, such as over- or underproduction, so renewable output is curtailed when flexible devices could have used it. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t002031|Build, Repeat. (A Paces Podcast) 20:31]]; mechanism, medium confidence)
+  > we can't have any renewables between four and nine p.m.
 - By August 2026, 34 US states had some type of structured virtual power plant program, which Grasso traces to [[FERC Order 2222]]. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t002237|Build, Repeat. (A Paces Podcast) 22:37]]; number, medium confidence)
   > 34 states, you have some type of structured virtual power plant program
 - Structured state virtual power plant programs hold back participation, in Grasso's view, because their rules add complexity that utilities and customers will not work through. (Michael Grasso, [[Build, Repeat. (A Paces Podcast) 2026-08-20 Coordinating the Decentralized Grid Michael Grasso on (Transcript)#^t002339|Build, Repeat. (A Paces Podcast) 23:39]]; opinion, medium confidence)

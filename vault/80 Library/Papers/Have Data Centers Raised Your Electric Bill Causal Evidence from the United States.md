@@ -38,7 +38,7 @@ State correlations cannot settle the question, because developers choose where t
 
 Their preferred estimate is that doubling [[Data Center|data center]] capacity lowers average residential prices by 3.5%, with a wide interval of 1.4% to 12.1%. For 2019 to 2024 alone the effect is about half as large. Effects on commercial and industrial prices are substantially smaller.
 
-Supporting evidence shows utility costs rising less than demand, and higher business demand going with lower residential prices. The authors note that this [[Pattern Energy|pattern]] also fits reverse causality.
+Supporting evidence shows utility costs rising less than demand, and higher business demand going with lower residential prices. The authors note that the cost [[Pattern Energy|pattern]] also fits reverse causality.
 
 The result has limits the authors state. Simple regressions give effects close to zero, year-to-year changes show no effect, the instrument is weak by a common rule of thumb in the main specification, and national effects such as gas prices are excluded. They warn that turbine and transformer shortages, tariffs, stalled permits or overbuilding for demand that never arrives could turn the effect around.
 
@@ -80,7 +80,7 @@ Panel of contiguous US states for 2015 to 2024 (480 state-years), using [[Energy
   > most plausibly, economies of scale from improved T&D capital utilization
 - The authors warn that the effect could reverse. Gas turbine backlogs, transformer shortages, solar tariffs and stalled federal approvals raise the cost of new supply, in some cases possibly above that of existing supply. If these limits are temporary, they say price increases can be avoided by delaying [[Interconnection|interconnection]] or charging the inflated added cost to data centers. (p. 1)
   > We caution that future supply constraints could reverse the effect
-- The result depends on demand that lasts. If [[Computational Load|data center load]] falls well short of forecasts, utilities would have overbuilt and would spread fixed costs over fewer kWh, which reverses the mechanism. The paper cites Kansas, Michigan and Delaware as states seeking minimum bills or long-term contracts from new [[Large Load|large loads]]. (p. 23)
+- The result depends on demand that lasts. If [[Computational Load|data center load]] falls well short of forecasts, utilities would have overbuilt and would spread fixed costs over fewer kWh, which reverses the mechanism. Even if the load does arrive, capacity built ahead of it could raise average costs for a time. The paper cites Kansas, Michigan and Delaware as states seeking minimum bills or long-term contracts from new [[Large Load|large loads]]. (p. 23)
   > utilities risk overbuilding capacity whose fixed costs would be spread across fewer kWhs
 - The study excludes effects that reach all states at once, such as higher natural gas prices. The authors expect these were small, since data centers indirectly used about 2% of US gas in 2024 by their rough calculation. (p. 23)
   > our results exclude national-level effects of data center electricity demand such as natural gas price effects
@@ -104,7 +104,7 @@ Panel of contiguous US states for 2015 to 2024 (480 state-years), using [[Energy
 - The outcome is a state average price for residential customers of bundled providers. The paper observes neither individual bills nor rate structures, so it cannot show effects near a specific cluster of data centers or in one utility's territory.
 - National effects are excluded, and spillovers to neighboring states could not be measured reliably (first-stage F of 0.6).
 - The 160% and 6% illustration for 2019 to 2024 matches the full-sample coefficient. With the paper's own 2019 to 2024 coefficient of -0.017 the same arithmetic would give roughly 3% (inference).
-- The start year of the [[Data Center|data center]] measure is given as 2018 in the text on page 14 and as 2015 in the note to Table 2. The utility cost regressions use 414 to 440 observations although the text describes 366 utilities over ten years; the paper does not explain the gap.
+- The start year of the [[Data Center|data center]] measure is given as 2018 in the text on page 14 and as 2015 in the note to Table 2. The utility cost regressions use 414 to 440 observations although the text describes 366 utilities over ten years; the paper says only that the count depends on missing data.
 - Within single utilities the cost estimates are imprecise; for generation capital cost the 95% interval for residential demand runs from -0.79 to 1.95.
 
 ## Implications

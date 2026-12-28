@@ -88,6 +88,8 @@ The durable part is the arithmetic of new gas in early 2025: turbine delivery da
   > whatever wholesale prices go above this price dispatch my power wall
 - An [[RMI]] report proposes pairing solar, wind and batteries with an existing gas plant's grid connection, so that the gas plant runs only when the other sources cannot cover the need. (Katherine Hamilton, [[Open Circuit 2025-02-28 Musk takes a chainsaw to 'energy dominance' (Transcript)#^t005640|Open Circuit 56:40]]; mechanism, medium confidence)
   > take an existing gas plant because they've got a good [[Interconnection|interconnection]] use that interconnection
+- Solar and wind developers are moving toward capacity by building batteries, and almost no solar or wind is now added without them, says Jigar Shah, who invests in clean energy. He gives no source. (Jigar Shah, [[Open Circuit 2025-02-28 Musk takes a chainsaw to 'energy dominance' (Transcript)#^t010044|Open Circuit 1:00:44]]; opinion, low confidence)
+  > the amount of solar and wind that's being added right now that doesn't have batteries associated with it is almost zero
 
 ## Numbers
 
@@ -133,6 +135,7 @@ The durable part is the arithmetic of new gas in early 2025: turbine delivery da
 - [[Energy-Only Market]]
 - [[Storage Duration]]
 - [[Battery Energy Storage System]]
+- [[Hybrid Power Plant]]
 - [[Firm Transportation]]
 - [[Interruptible Transportation]]
 - [[Virtual Power Plant]]

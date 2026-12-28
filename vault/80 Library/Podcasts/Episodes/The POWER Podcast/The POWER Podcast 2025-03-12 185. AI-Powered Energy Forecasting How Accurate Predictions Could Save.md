@@ -104,7 +104,7 @@ The hedging point outlasts the sales pitch: if standard on-peak and off-peak pro
 
 ## Mental Models
 
-- **Binary power prices:** With much solar and wind, prices cluster at two ends: near zero when renewables are abundant and very high when they fade together. The average price then says little, and value lies in covering the scarce hours. (Sean Kelly, [[The POWER Podcast 2025-03-12 185. AI-Powered Energy Forecasting How Accurate Predictions Could Save (Transcript)#^t002136|The POWER Podcast 21:36]])
+- **Binary power prices:** With much solar and wind, Kelly expects prices at two ends, about $10 or about $1,000: low in sunny midday hours that nobody wants to own, high when sun and wind fade together and batteries have to show up. Inference from this: the average price says little. (Sean Kelly, [[The POWER Podcast 2025-03-12 185. AI-Powered Energy Forecasting How Accurate Predictions Could Save (Transcript)#^t002136|The POWER Podcast 21:36]])
 - **A forecast is worth what you can still trade on it:** An accurate forecast the day before often comes too late because positions are already set. Accuracy several days ahead has more value, since the buyer can still act. (Sean Kelly, [[The POWER Podcast 2025-03-12 185. AI-Powered Energy Forecasting How Accurate Predictions Could Save (Transcript)#^t001532|The POWER Podcast 15:32]])
 
 ## Predictions

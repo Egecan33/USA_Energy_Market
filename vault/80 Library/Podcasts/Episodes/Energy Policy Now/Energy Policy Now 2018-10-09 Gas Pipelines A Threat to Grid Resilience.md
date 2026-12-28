@@ -49,7 +49,7 @@ It separates three risks: physical failure, missing firm contracts and cyber att
 
 ## Key Claims
 
-- Hederman said in October 2018 that there had never been a successful cyber attack on a pipeline, so experts drew their lessons from two attacks on the electric system in Ukraine. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000418|Energy Policy Now 4:18]]; fact, medium confidence)
+- Hederman said in October 2018 that there had never been a successful cyber attack on a pipeline. Much of what is known about attacks on electric systems comes from two incidents in Ukraine, he adds, and pipelines have no comparable case. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000418|Energy Policy Now 4:18]]; fact, medium confidence)
   > there's never been a successful cyber attack on a pipeline
 - Gas pipeline failures do not cascade as electric failures can: operators close valves and isolate the damaged section, while the [[Northeast Blackout of 2003|2003 blackout]] began with a tree on a line in Ohio and cut power to 50 million people. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000418|Energy Policy Now 4:18]]; mechanism, high confidence)
   > If a section of a pipe goes, you turn some valves and you've isolated the problem
@@ -57,7 +57,7 @@ It separates three risks: physical failure, missing firm contracts and cyber att
   > we're not sure about the defense perimeter around the gas industry
 - In 2018 electricity and oil and gas each had their own information sharing body for cyber threats, but as far as Hederman could tell there was none that brought all three together. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000317|Energy Policy Now 3:17]]; fact, medium confidence)
   > it doesn't sound like there's still one that brings oil, gas, and electricity together to share
-- New England's gas shortage on some days of the winter of 2017/18 was a contract issue, not a reliability issue: nobody had bought firm winter capacity on the pipelines. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000729|Energy Policy Now 7:29]]; mechanism, medium confidence)
+- New England's gas shortage on some days of the winter of 2017/18 was a contract issue, not a reliability issue, in Hederman's view: nobody had bought firm winter capacity on the pipelines. He also says that New England has prevented the building of more pipeline capacity. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000729|Energy Policy Now 7:29]]; mechanism, medium confidence)
   > So it wasn't a reliability issue, it was a contract issue
 - An [[Energy Information Administration|EIA]] assessment of the winter 2017/18 bomb cyclone concluded that gas availability did not fail and that the system in general worked well, and Hederman thinks [[PJM Interconnection|PJM]] found its own system in good shape. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000729|Energy Policy Now 7:29]]; fact, medium confidence)
   > concluded that the gas availability did not fail and in general everything worked pretty well
@@ -71,10 +71,12 @@ It separates three risks: physical failure, missing firm contracts and cyber att
   > it wasn't that long ago that the coal piles were getting very low
 - Gas interruptions under firm supply contracts are rare enough to count as de minimis, and the mix of generation fuels in 2018 was the most diverse it had ever been, which Hederman sets against the case for fuel security payments to coal and nuclear plants. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001304|Energy Policy Now 13:04]]; opinion, medium confidence)
   > the most diverse in the mix of different fuels for generation today than we've ever been
-- [[North American Electric Reliability Corporation|NERC]] standards do not apply to low-voltage distribution, so smart meters, connected devices and demand-side systems are open entry points for malware that state regulators must learn to oversee. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001408|Energy Policy Now 14:08]]; mechanism, high confidence)
+- [[North American Electric Reliability Corporation|NERC]] standards do not apply to low-voltage distribution, so smart meters, connected devices and demand-side systems offer many potential entry points for malware that state regulators must learn to oversee. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001408|Energy Policy Now 14:08]]; mechanism, high confidence)
   > NERC standards do not apply in the low voltage distribution world
 - Hederman proposes that independent experts audit each utility against a cyber maturity scale, with a higher level expected of utilities in large cities. The [[Edison Electric Institute]] partly funded the work behind this idea. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001515|Energy Policy Now 15:15]]; opinion, medium confidence)
   > it has to be uh audited by uh objective and capable third party
+- Hederman says a hidden cyber war is already under way, and that the danger of mutually assured chaos has not yet made leaders back off as mutually assured destruction did after the Cuban Missile Crisis. Defense therefore cannot stop until there is some greater agreement. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001616|Energy Policy Now 16:16]]; opinion, medium confidence)
+  > the danger of mutually assured chaos doesn't seem to be rattling the cages of the leaders the same way yet
 - Hederman, a former pipeline executive, sees the dispute over information sharing between generators and pipelines as customer relations, to be worked out by the parties unless market power is involved. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001826|Energy Policy Now 18:26]]; opinion, medium confidence)
   > I don't think it's a place for the uh regulators to jump in if it's just a matter of uh customer dispute
 
@@ -90,7 +92,7 @@ It separates three risks: physical failure, missing firm contracts and cyber att
 ## Mental Models
 
 - **Physical shortage or contract shortage:** When fuel does not arrive, ask first whether the pipe failed or whether nobody paid for firm delivery. Hederman puts New England's difficult winter days in the second group: the gas supply had not been contracted. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t000729|Energy Policy Now 7:29]])
-- **Maturity matched to consequence:** Rate cyber readiness on a zero to five scale through an independent audit, and set the required level by what a breach would do. A small, secure utility may be fine at two while one in a major city should reach four or five. The weakest link is still a way in. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001515|Energy Policy Now 15:15]])
+- **Maturity level matched to the utility:** Rate cyber readiness on a zero to five scale through an independent audit, and do not expect the same level everywhere. Level two may be acceptable for a small, relatively secure utility, while one in Chicago, New York, Los Angeles or Washington might want four or five. The weakest link is still a way in. (Bill Hederman, [[Energy Policy Now 2018-10-09 Gas Pipelines A Threat to Grid Resilience (Transcript)#^t001515|Energy Policy Now 15:15]])
 
 ## Disagreements
 

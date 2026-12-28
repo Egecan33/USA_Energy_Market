@@ -35,7 +35,7 @@ Andy Stone asks Scott Moore, who directs China programs at the University of Pen
 
 ## Why It Matters
 
-It separates three arguments that are often mixed in debates on clean energy subsidies: lowest cost, domestic jobs and security of supply. Each leads to a different policy, and Moore says that the first one favors Chinese imports. The weak point for US supply chains is the refining step, not the mine. His evidence is mostly judgment and recollection, and he is wrong on one point that can be checked: the IRA passed Congress without Republican votes. Checked 2026-12-28 against House roll call 420 of August 12, 2022 (220 to 207) and press reports of the Senate vote of August 7 (51 to 50). No one speaks for the administration.
+It separates three arguments that are often mixed in debates on clean energy subsidies: lowest cost, domestic jobs and security of supply. Each leads to a different policy, and Moore says that the first one favors Chinese imports. The weak point for US supply chains is the refining step, not the mine. His evidence is mostly judgment and recollection, and he is wrong on one point that can be checked: the IRA passed Congress without Republican votes. Checked 2026-12-28 against House roll call 420 of August 12, 2022 (220 to 207) and press reports of the Senate vote of August 7 (51 to 50). Moore draws his view of climate diplomacy from a recent period in the US government; he returned fully to Penn in February of the year before the recording. No one speaks for the administration.
 
 ## Episode Map
 

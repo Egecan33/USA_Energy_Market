@@ -38,7 +38,7 @@ Andy Stone interviews Angela Ferritto of the Pennsylvania AFL-CIO and Robert Bai
 
 ## Why It Matters
 
-Both guests describe direct talks with the governor and legislators over the state's energy bills, and the interview shows the terms they bring: wage rules, in-state credits, permanent jobs and no [[Carbon Price|carbon price]] that threatens running plants. It also gives a labor account of why the [[Inflation Reduction Act]] won little credit in the 2024 election: the campaign did not explain it, and few members had seen work from it.
+Bair describes direct talks with the governor and legislators over the state's energy bills, and the interview shows the terms they bring: wage rules, in-state credits, permanent jobs and no [[Carbon Price|carbon price]] that threatens running plants. It also gives a labor account of why the [[Inflation Reduction Act]] won little credit in the 2024 election: the campaign did not explain it, and few members had seen work from it.
 
 ## Episode Map
 
@@ -56,6 +56,8 @@ Both guests describe direct talks with the governor and legislators over the sta
 
 - Clean energy construction jobs do not replace fossil plant jobs one for one: Bair says a 100 MW solar field cannot be compared with running a 3.5 GW coal plant, and never will be. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t001803|Energy Policy Now 18:03]]; opinion, high confidence)
   > You can't compare what it takes to operate a coal-fired powerhouse running at 3.5 gigawatts to the jobs created after you put in a 100 megawatt solar field
+- Bair says new reactors would bring Pennsylvania manufacturing jobs as well as construction work: [[Westinghouse Electric Company|Westinghouse]] said at a Pittsburgh energy summit that it had committed to building 10 [[AP1000]] reactors across the United States, and companies in the state make most of what one needs. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t001803|Energy Policy Now 18:03]]; opinion, medium confidence)
+  > they committed to building 10 new AP 1000 reactors for deployment across the United States
 - Bair says an 800 MW solar field on 8,400 acres takes 24 to 36 months to build and an 800 MW gas plant 24 months, with similar labor. His gas figure starts only once the turbine is on site, so it leaves out the wait for the turbine. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t002017|Energy Policy Now 20:17]]; number, medium confidence)
   > If I'm putting in 800 megawatt natural gas plant, once my turbine's there, 24 months
 - Nuclear plants appeal to unions because they need full crews on three shifts every day of the year. Bair puts one plant's staff at about 750 people, which he also gives as the reason nuclear is the most expensive power to produce. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003506|Energy Policy Now 35:06]]; mechanism, medium confidence)
@@ -66,7 +68,7 @@ Both guests describe direct talks with the governor and legislators over the sta
   > somebody learning to install solar panels is already equipped as an electrician to just add a new skill
 - Projects that take tax credits or other public money should pay prevailing wage to union and non-union workers alike, Bair argues, because solar was for years built with no wage rules and as cheaply as possible. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t002851|Energy Policy Now 28:51]]; opinion, high confidence)
   > if you're getting your tax credits, you should be paying prevailing wage
-- Pennsylvania's renewable standard dates from 2004. The Lightning Plan would set a 35% renewable target for 2035, which Bair calls very ambitious and would prefer somewhat lower, warning that a target the state cannot hit could stifle development. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003157|Energy Policy Now 31:57]]; opinion, high confidence)
+- Pennsylvania's renewable standard has not been updated since 2004. The Lightning Plan would set a 35% renewable target for 2035, which Bair calls very ambitious and would prefer somewhat lower, warning that a target the state cannot hit could stifle development. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003157|Energy Policy Now 31:57]]; opinion, high confidence)
   > Putting a target in at 35% is very ambitious
 - Under Pennsylvania's renewable standard a distribution company can meet its Tier 1 obligation with credits from a solar developer in, for example, Indiana. The building trades would want that border closed so that the standard buys jobs in Pennsylvania. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003157|Energy Policy Now 31:57]]; mechanism, high confidence)
   > We would probably want to see some of the borders closed on tier one
@@ -74,7 +76,7 @@ Both guests describe direct talks with the governor and legislators over the sta
   > you're not going to get the AEPS as long as you're getting your federal PTC
 - Bair sued to stop Pennsylvania joining [[Regional Greenhouse Gas Initiative|RGGI]], first as a union business manager and then as building trades president. He argues that a carbon cost with power at $25 to $30/MWh could have closed plants, and that paying to pollute does not in itself cut emissions. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003825|Energy Policy Now 38:25]]; opinion, medium confidence)
   > When power is selling for $25 to $30 a megawatt-hour, it had a massive amount of potential to cause a loss of generation
-- Union Energy supports market-based carbon reduction only when it comes with labor protections, reinvestment in affected communities and strong job standards, a softer line than Bair's opposition to RGGI. (Angela Ferritto, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t004453|Energy Policy Now 44:53]]; opinion, high confidence)
+- Union Energy supports market-based carbon reduction only when it comes with labor protections, reinvestment in affected communities and strong job standards. (Angela Ferritto, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t004453|Energy Policy Now 44:53]]; opinion, high confidence)
   > only if they come with real commitments for labor protections, reinvestment in the affected communities, and strong job standards
 - Pennsylvania has identified about 28,000 abandoned wells that Bair says leak methane, and he puts the real number at 150,000 to 200,000 after a meeting with the state environment department. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t004029|Energy Policy Now 40:29]]; number, medium confidence)
   > We have 28,000 identified abandoned wells that are just spewing methane into the environment
@@ -111,7 +113,7 @@ Both guests describe direct talks with the governor and legislators over the sta
 ## Mental Models
 
 - **Count the jobs that stay:** Judge an energy project for labor by the staff it needs after construction, not only by who builds it. Two projects that take similar time and labor to build can differ greatly in how many people they employ afterwards. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t001803|Energy Policy Now 18:03]])
-- **A plan each side half likes:** Bair reads a bill that labor and environmental groups each half support as a good starting point, because both have reasons to keep bargaining rather than block it. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003258|Energy Policy Now 32:58]])
+- **A plan each side half likes:** Bair reads a bill that labor and environmental groups each half support as probably a pretty good start. (Robert Bair, [[Energy Policy Now 2025-10-07 Union Leaders Push Clean Energy Jobs Agenda in Pennsylvania (Transcript)#^t003258|Energy Policy Now 32:58]])
 
 ## Predictions
 

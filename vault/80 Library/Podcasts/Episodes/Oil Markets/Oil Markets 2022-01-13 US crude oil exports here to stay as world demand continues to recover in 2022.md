@@ -49,7 +49,7 @@ It is a clean example of how excess pipeline capacity shows up in a price: the g
 - [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)#^t000309|3:09]] **Which grades are exported:** [[WTI Midland]] leads, with [[Eagle Ford Shale|Eagle Ford]], Canadian heavy crudes and Mars behind it.
 - [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)#^t000414|4:14]] **[[Permian Basin|Permian]] pipelines from shortage to surplus:** Capacity lagged output in 2018 and overshot it by 2020.
 - [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)#^t000749|7:49]] **The Houston to Midland spread:** Excess capacity has pushed the spread below the lowest committed tariff.
-- [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)#^t000854|8:54]] **Forecast for 2022:** Output and exports partly recover, with steady demand from Europe and Asia.
+- [[Oil Markets 2022-01-13 US crude oil exports here to stay as world demand continues to recover in 2022 (Transcript)#^t000854|8:54]] **Forecast for 2022:** Output and exports partly recover, with a base level of demand from Europe and continued flows to other recent buyers.
 
 ## Key Claims
 

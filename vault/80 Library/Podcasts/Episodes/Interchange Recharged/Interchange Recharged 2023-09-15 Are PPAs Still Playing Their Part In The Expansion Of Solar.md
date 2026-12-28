@@ -62,7 +62,7 @@ The interview is about Europe and dates from 2023, so its value for a US reader 
   > we can decide ourselves which projects to build out, how to monetize them, how to make money from them
 - Capital flowed into solar in 2022 while other sectors, including technology, found it hard to raise money; Overholm welcomed it but saw a risk of bubble tendencies. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t000418|Interchange Recharged 4:18]]; opinion, medium confidence)
   > the amount of capital interest in solar has been just growing immensely
-- The European market for solar assets already in operation was crowded with capital in 2023 because those assets are de-risked, so Alight avoided it and bought only where it had an unusual skill, as with three small solar assets from Vattenfall. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t000418|Interchange Recharged 4:18]]; opinion, medium confidence)
+- The market for solar assets already in operation was crowded with capital in 2023, by what Overholm hears, because those assets are de-risked. Alight does not usually buy there and does so only where it has an unusual skill, as with three small solar assets from Vattenfall. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t000418|Interchange Recharged 4:18]]; opinion, medium confidence)
   > I hear that that that market is very frothy
 - Bundling all of a large company's rooftops in one framework deal makes solar big enough for its management to care about, both in money and in environmental targets, where a single rooftop is often too small a decision. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t000843|Interchange Recharged 8:43]]; mechanism, medium confidence)
   > doing one solar rooftop can sometimes feel like it's a too small decision to care about
@@ -96,12 +96,7 @@ The interview is about Europe and dates from 2023, so its value for a US reader 
 ## Mental Models
 
 - **Your market is set by everyone else's pipeline:** In a shallow market such as frequency services, the right business model depends not only on your own project but on what others are known to be building and how, because the depth of demand is uncertain. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t001820|Interchange Recharged 18:20]])
-- **The solar coaster:** Solar has swung between boom and bust since the first German [[Feed-In Tariff|feed-in tariffs]]. Taking on capital and a strong equity partner while times are good lets a company ride through the low periods. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t004142|Interchange Recharged 41:42]])
-
-## Predictions
-
-- [ ] Many more batteries will be put online, using many different business models. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t001820|Interchange Recharged 18:20]])
-  > gonna put a lot more batteries online and and and it's gonna be done in so many different ways
+- **The solar coaster:** Solar has swung between boom and bust since the first German [[Feed-In Tariff|feed-in tariffs]]. Taking on a lot of capital and a strong equity partner lets a company ride through the low periods. (Harald Overholm, [[Interchange Recharged 2023-09-15 Are PPAs Still Playing Their Part In The Expansion Of Solar (Transcript)#^t004142|Interchange Recharged 41:42]])
 
 ## Disagreements
 
@@ -136,5 +131,5 @@ The interview is about Europe and dates from 2023, so its value for a US reader 
 
 - Will customers renew, or buy the system, when Europe's first power purchase agreements expire? Overholm has no case yet and only secondhand evidence from the US.
 - What revenue replaces frequency services for co-located batteries once that market fills?
-- Did buyers' preference for stability over savings last after European power prices fell from their 2022 peak?
+- Did buyers' preference for stability over savings last beyond the shock of COVID and the war in Ukraine?
 - Where outside China could polysilicon be made at a cost that developers would accept?

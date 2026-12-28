@@ -36,7 +36,7 @@ Bridget van Dorsten interviews Shannon Miller, CEO of Mainspring Energy, and Wil
 
 ## Why It Matters
 
-It shows how a large plant owner is approaching New York's need for dispatchable zero-emission power: a very small trial with a fuel-flexible machine, not a commitment to hydrogen. The useful idea is the timing risk between a plant and its fuel, which applies to any hydrogen-ready asset. The performance claims come from the manufacturer and its customer, and independent measurements are planned from Stony Brook University during the [[Test Year|test year]].
+It shows how a large plant owner is approaching New York's need for dispatchable zero-emission power: a very small trial with a fuel-flexible machine, not a commitment to hydrogen. The useful idea is the timing risk between a plant and its fuel, which applies to any hydrogen-ready asset. The performance claims come from the manufacturer and its customer, and Stony Brook University, a partner in the project, is to measure emissions and efficiency during the [[Test Year|test year]].
 
 ## Episode Map
 
@@ -86,6 +86,8 @@ It shows how a large plant owner is approaching New York's need for dispatchable
   > produced in the United States today isn't even enough to power a 500 megawatt um facility
 - Demand for linear generators is strong from industrial customers, data centers and utilities for the same reason, says Mainspring's CEO: they cannot get power fast enough, a need made stronger by AI and [[Electrification|electrification]]. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t003509|Interchange Recharged 35:09]]; opinion, medium confidence)
   > they're all trying to solve the same problem. They can't get power fast enough
+- As carbon markets develop, a generator that switches fuel in real time could run on hydrogen when the carbon value is high and on natural gas otherwise, provided both fuels are on hand, says Will Hazelip. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t002236|Interchange Recharged 22:36]]; mechanism, medium confidence)
+  > it gives you that ability to make the trade-offs in real time
 
 ## Numbers
 

@@ -84,7 +84,7 @@ It puts sizes and dates on the expansions that Appalachian producers and southea
 
 ## Mental Models
 
-- **Sort pipeline projects by where they start and end:** A long list of projects makes sense once grouped by role: moving gas inside the producing area, raising the capacity of a whole system, or carrying gas on from the end of another line. Projects in the last group depend on the line that feeds them. (Housley Carr, [[RBN Energy Blogcast 2026-06-15 Movin’ Out – Several Northeast Gas Pipeline Projects Focus on (Transcript)#^t000102|RBN Energy Blogcast 1:02]])
+- **Sort pipeline projects by where they start and end:** A long list of projects makes sense once grouped by role: moving gas inside the producing area, raising the capacity of a whole system, or carrying gas on from the end of another line. (Housley Carr, [[RBN Energy Blogcast 2026-06-15 Movin’ Out – Several Northeast Gas Pipeline Projects Focus on (Transcript)#^t000102|RBN Energy Blogcast 1:02]])
 
 ## Predictions
 

@@ -104,7 +104,7 @@ It lays out the case for home batteries as grid capacity rather than as a consum
 ## Mental Models
 
 - **Own the battery and the incentive flips:** A seller of home batteries wants many small units at a price people will pay. An owner that earns from the grid wants as much storage as possible at each site, which is also what a customer worried about long outages wants. (Zach Dell, [[Transmission 2025-04-15 Distributed batteries for grid resilience Zach Dell (CEO & Founder @ Base Power) (Transcript)#^t000716|Transmission 7:16]])
-- **Use sites that are already connected:** If the queue for new connections is the bottleneck, place the asset behind connections that exist. The land, wires and location near load come with the site, and speed replaces economies of scale as the advantage. (Zach Dell, [[Transmission 2025-04-15 Distributed batteries for grid resilience Zach Dell (CEO & Founder @ Base Power) (Transcript)#^t000411|Transmission 4:11]])
+- **Use sites that are already connected:** If the queue for new connections is the bottleneck, place the asset behind connections that exist. The land, the connection and a location near load come with the site, which Dell says makes deployment faster and cheaper. (Zach Dell, [[Transmission 2025-04-15 Distributed batteries for grid resilience Zach Dell (CEO & Founder @ Base Power) (Transcript)#^t000411|Transmission 4:11]])
 
 ## Predictions
 

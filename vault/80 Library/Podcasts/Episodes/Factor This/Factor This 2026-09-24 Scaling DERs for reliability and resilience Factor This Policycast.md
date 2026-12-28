@@ -85,6 +85,8 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
   > The biggest benefit for everyone with a meter attached is the benefit derived to the system
 - Some EnergyHub clients can now dispatch customer devices from their grid control software instead of a separate customer program platform, with the first live uses in summer 2026. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004048|Factor This 40:48]]; fact, high confidence)
   > I have clients that can dispatch our edge derm aggregations of resources from their gridderm software
+- Success means that utilities count distributed resources as a normal part of resource planning and fill the rest with projects that take longer to build, says Heins of [[Advanced Energy United]], the trade group that co-produces the show. (Emma Heins, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004312|Factor This 43:12]]; opinion, medium confidence)
+  > we can pull X number of megawatts from DERs and VPPs
 - The proof that flexibility has matured will be planners postponing named upgrades because of it; EnergyHub says some clients already defer such projects by two to three years. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004404|Factor This 44:04]]; opinion, medium confidence)
   > we can defer that upgrade for two to three years
 - Rapid [[Data Center|data center]] growth weakens the deferral case: with [[Large Load|large loads]] doubling the size of Alliant's Iowa utility in about five years, [[Load Flexibility|flexible load]] would be part of the resource plan and might shrink projects without postponing them. (Kahri Gerke, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004535|Factor This 45:35]]; opinion, high confidence)
@@ -176,3 +178,4 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
 - How do opt-out rates change on the third or fourth event in the same week?
 - How much load did [[Alliant Energy|Alliant]]'s automatically enrolled customers shed without any device, and did it last?
 - Which named grid projects have been deferred because of customer flexibility, and for how long?
+- Jackson cites a Connected Solutions performance payment of around $300 per kWh. The unit looks doubtful; what does the program actually pay, and on what basis?

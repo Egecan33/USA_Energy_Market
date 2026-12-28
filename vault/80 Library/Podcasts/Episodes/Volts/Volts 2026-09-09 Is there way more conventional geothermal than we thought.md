@@ -97,10 +97,12 @@ If the founders are right, a [[Clean Firm Power|clean firm resource]] that has b
   > we can deliver the 100 megawatts from any of those sites or from a combination of any of those sites
 - New hyperscaler demand for carbon-free baseload is one of the main reasons NV Energy sought geothermal power in Nevada, while Zanskar's sales to PNM in New Mexico serve the utility's own needs. (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0123|Volts ¶123]]; fact, medium confidence)
   > one of the primary reasons NV Energy was seeking out geothermal power is because of new hyperscaler demand in their geography
-- Zanskar's CEO says geothermal would already beat other power sources without subsidies, using current drilling technology and the company's own cost of capital, if developers knew exactly where to drill and never missed. That makes exploration risk the cost to remove. (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0145|Volts ¶145]]; opinion, low confidence)
+- Zanskar's CEO says geothermal would already beat other power sources without subsidies, using current drilling technology and the company's own cost of capital, if developers knew exactly where to drill and never missed. (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0145|Volts ¶145]]; opinion, low confidence)
   > if you just knew exactly where to drill every time and you never missed, it would already be cheaper than all of those other power sources on an unsubsidized basis
 - Geothermal growth depends on federal land policy. Roberts says 90% of identified resources are on public land, and Edwards says slow and outdated [[Frequency Regulation|regulation]] by that single landlord is the frustration, although both recent administrations improved permitting. (Joel Edwards, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0150|Volts ¶150]]; fact, medium confidence)
   > For geothermal to scale, it needs access to public lands
+- Permeable rock may exist much deeper than expected: very deep scientific wells such as those in Germany and Russia, at 10 km or more, ran into water that their teams did not expect. Edwards therefore will not rule out geothermal systems even in Iowa, where nobody has drilled below a certain depth. (Joel Edwards, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0137|Volts ¶137]]; mechanism, medium confidence)
+  > they all ran into conditions that they didn’t expect particularly those wells ran into water
 
 ## Numbers
 
@@ -123,6 +125,7 @@ If the founders are right, a [[Clean Firm Power|clean firm resource]] that has b
 | Ormat geothermal contract with NV Energy, as Roberts recalls it | 150 | MW | 2026 | Nevada | David Roberts | [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0122\|Volts ¶122]] |
 | Share of identified geothermal resources on public land | 90 | percent | 2026 | United States | David Roberts | [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0149\|Volts ¶149]] |
 | Depth reached by some conventional oil and gas well fields | 20,000 | feet | 2026 |  | Joel Edwards | [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0143\|Volts ¶143]] |
+| Time since a greenfield geothermal power plant was last turned on | about 10 | years | 2026 | United States | Carl Hoiland | [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0154\|Volts ¶154]] |
 
 ## Mental Models
 
@@ -142,7 +145,7 @@ If the founders are right, a [[Clean Firm Power|clean firm resource]] that has b
 ## Disagreements
 
 - **How much [[Hydrothermal Geothermal Power|conventional geothermal]] is left in the US:** The best resources are more likely still ahead, as with oil, where the Ghawar field was found long after the first declarations of peak oil. Against: The skeptical case, put by Roberts, that the big fields are found and only small pockets remain (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0127|Volts ¶127]])
-- **Conventional versus [[Enhanced Geothermal System|enhanced geothermal]] on cost:** Natural permeability gives higher flow and lower cost than anything engineered so far, so conventional sites sit lower on the cost curve. Against: The view that enhanced geothermal is the main route to scale; no named opponent (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0075|Volts ¶75]])
+- **Conventional versus [[Enhanced Geothermal System|enhanced geothermal]] on cost:** Natural permeability gives higher flow and lower cost than anything engineered so far, so conventional sites sit lower on the cost curve. Against: Enhanced geothermal, which makes its own permeability by fracturing. Nobody on the show argues for it; Hoiland says he does not doubt that it works, only where it fits on the cost curve (Carl Hoiland, [[Volts 2026-09-09 Is there way more conventional geothermal than we thought (Transcript)#^p0075|Volts ¶75]])
 
 ## Concepts
 

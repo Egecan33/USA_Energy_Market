@@ -41,7 +41,7 @@ In the second half Asim Haque of [[PJM Interconnection|PJM]] describes a system 
 
 ## Why It Matters
 
-It is a senior [[PJM Interconnection|PJM]] official's own account of where the constraint sits in mid-2025: after the queue, in permitting, financing and supply chains, not in the studies. He also names the two disputes he expects next in wholesale policy: how [[Large Load|large loads]] join the system and who pays, and how much responsibility restructured states carry for bringing supply. He speaks for PJM, whose queue is, in his words, often blamed, so the scapegoat argument is also a defence of his employer. The hosts have stakes too: Chatterjee works for a clean technology developer and Hurlbut's fund Overture looks at grid technology companies.
+It is a senior [[PJM Interconnection|PJM]] official's own account of where the constraint sits in mid-2025: after the queue, in permitting, financing and supply chains, not in the studies. He also names the two disputes he expects next in wholesale policy: how [[Large Load|large loads]] join the system and who pays, and how much responsibility restructured states carry for bringing supply. He speaks for PJM, whose queue is, in his words, often blamed, so the scapegoat argument is also a defence of his employer. The hosts have stakes too: Chatterjee works for a clean technology developer and Hurlbut's fund Overture looks at grid technology companies. Julia Pyper says on air that she and Chatterjee are both with companies that work on [[Virtual Power Plant|virtual power plant]] services, a topic they raise with Haque.
 
 ## Episode Map
 

@@ -61,10 +61,12 @@ It is a compact statement of how the [[Long-Duration Energy Storage|long-duratio
   > long-duration energy storage technologies paired with renewables reduce global industrial greenhouse gases by 65%
 - [[Thermal Energy Storage|Thermal energy storage]] could save $540 billion a year, says Souder, who leads the storage industry's council. The interview does not say what costs this covers or by when. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t000856|USEA Power Sector Podcast 8:56]]; number, low confidence)
   > You can see 540 billion US dollars a year with thermal energy storage
-- Off-grid industrial sites are early users of long-duration storage: a gold mine in Australia cut the use of backup diesel generators and saved capital and operating cost, according to the council's report. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t000749|USEA Power Sector Podcast 7:49]]; fact, medium confidence)
+- The council's most recent report highlights a gold mine in Australia that saves money by not using backup diesel generators, which Souder says also helps with capital and operating costs. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t000749|USEA Power Sector Podcast 7:49]]; fact, medium confidence)
   > we highlighted a gold mine in Australia where you can really see that you're getting benefits of cost savings with not using backup diesel generators
 - Long-duration storage deserves the kind of support that made wind and solar cheap: long-term market signals such as targets and carbon prices, revenue mechanisms, and help for new technology. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t001100|USEA Power Sector Podcast 11:00]]; opinion, medium confidence)
   > We saw solar and wind become the cheapest forms of new energy generation because of supportive financing and market structures
+- Souder says the [[Inflation Reduction Act]]'s technology-neutral tax credits, due to start at the end of 2024, will definitely help long-duration storage. She leads the technology's trade group. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t001100|USEA Power Sector Podcast 11:00]]; opinion, medium confidence)
+  > They will definitely help. And this is really critical because we created a policy toolkit
 - The storage industry's goals are eight terawatts of long-duration storage by 2040 and two to four terawatts of all storage types within six years, to support the 11 terawatts of renewables that more than 130 countries want by 2030. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t001316|USEA Power Sector Podcast 13:16]]; number, medium confidence)
   > to scale long-duration stores to meet eight terawatts by 2040
 
@@ -82,7 +84,7 @@ It is a compact statement of how the [[Long-Duration Energy Storage|long-duratio
 
 ## Mental Models
 
-- **Match the storage family to the gap:** Ask first how long the shortage lasts: hours overnight, a windless few days, or a season. Each length points to a different storage family, so storage should not be compared as one product. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t000519|USEA Power Sector Podcast 5:19]])
+- **Match the storage family to the gap:** Ask first how long the shortage lasts: hours overnight, a windless few days, or a season. Each length points to a different storage family. (Julia Souder, [[USEA Power Sector Podcast 2024-05-29 USEA Power Sector Podcast 47 Long Duration Energy Storage Council (Transcript)#^t000519|USEA Power Sector Podcast 5:19]])
 
 ## Concepts
 

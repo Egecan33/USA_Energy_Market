@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 > A month into office, Louisiana regulator Davante Lewis explains why he voted against [[Entergy]]'s $1.5 billion storm recovery: costs can be real and still fail prudence if the utility neglected its system beforehand.
 
-[[The Energy Markets Podcast]] · 2023-02-04 · Guests: [[Davante Lewis]] (Commissioner, Louisiana [[Public Utility Commission|Public Service Commission]]) · [Listen](https://www.buzzsprout.com/1568110/episodes/12182245-emp-s3e3-davante-lewis-newly-elected-to-the-louisiana-psc-talks-about-his-mission-to-ensure-the-clean-energy-transition-is-a-just-transition.mp3) · [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)|Transcript]]
+[[The Energy Markets Podcast]] · 2023-02-04 · Guests: [[Davante Lewis]] (Commissioner; also works at the Louisiana Budget Project, a policy think tank, Louisiana [[Public Utility Commission|Public Service Commission]]) · [Listen](https://www.buzzsprout.com/1568110/episodes/12182245-emp-s3e3-davante-lewis-newly-elected-to-the-louisiana-psc-talks-about-his-mission-to-ensure-the-clean-energy-transition-is-a-just-transition.mp3) · [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)|Transcript]]
 
 ## Summary
 
@@ -70,7 +70,9 @@ The two-part prudence test is a clear example of how an elected commissioner may
   > we have a great opportunity outside on the Gulf of Mexico in some of our shallow waters
 - Competition in Louisiana is likely to start with generation for electric cooperatives, where companies such as [[NextEra Energy|NextEra]] now challenge Entergy's role as the main power supplier. (Davante Lewis, [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)#^p0023|The Energy Markets Podcast ¶23]]; forecast, medium confidence)
   > that is the first dabble that Louisiana will see into the market especially with the co-ops
-- Texas after its 2021 winter storm shows that competition needs rules to protect customers from extreme prices, although people want choice as a way to lower their bills, Lewis argues. (Davante Lewis, [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)#^p0023|The Energy Markets Podcast ¶23]]; opinion, medium confidence)
+- Lewis says he often favors [[Municipalization|municipalization]], where local governments run the utility for their area, and that it may be time to consider splitting Entergy in Louisiana into smaller subsidiaries. (Davante Lewis, [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)#^p0024|The Energy Markets Podcast ¶24]]; opinion, medium confidence)
+  > breaking up into Entergy in Louisiana into smaller subsidiaries
+- Texas after its winter storm shows that competition needs rules to protect customers from extreme prices, although people want choice as a way to lower their bills, Lewis argues. (Davante Lewis, [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)#^p0023|The Energy Markets Podcast ¶23]]; opinion, medium confidence)
   > there are some lessons to be learned about how to deregulate and bring in competition in a way that also protects consumers
 - Louisiana utilities charged average late fees of around $16 per customer in early 2023, against a national average of around $5.30, by Lewis's figures. (Davante Lewis, [[The Energy Markets Podcast 2023-02-04 EMP S3E3 Davante Lewis, newly elected to the Louisiana PSC, talks (Transcript)#^p0037|The Energy Markets Podcast ¶37]]; number, medium confidence)
   > The average late fee per customer Louisiana is around $16

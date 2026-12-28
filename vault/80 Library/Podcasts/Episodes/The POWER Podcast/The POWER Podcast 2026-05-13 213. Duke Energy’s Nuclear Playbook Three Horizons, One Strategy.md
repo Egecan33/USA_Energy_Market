@@ -35,7 +35,7 @@ Aaron Larson interviews Steven Capps, chief nuclear officer of [[Duke Energy]], 
 
 ## Why It Matters
 
-It shows the order in which one of the largest US nuclear operators is spending: life extension and uprates first, new reactors only once the economics are settled. For readers tracking Carolinas supply, the firm item is about 300 MW from uprates, while the 2037 date is a planning entry and not a commitment. No costs, customer impacts or schedules for the uprates are given.
+It shows the order in which a utility with 11 nuclear units is spending: life extension and uprates first, new reactors later, with economics as probably the biggest consideration. For readers tracking Carolinas supply, the firm item is about 300 MW from uprates, while the 2037 date is a planning entry and not a commitment. No costs, customer impacts or schedules for the uprates are given.
 
 ## Episode Map
 
@@ -62,9 +62,9 @@ It shows the order in which one of the largest US nuclear operators is spending:
   > increase the output uh of each one of those units approximately 75 MW
 - A [[Nuclear Power Uprate|nuclear uprate]] raises the reactor's licensed heat output after analysis and licensing, which lets the operator load more highly enriched fuel and turn the extra heat into electricity. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000836|The POWER Podcast 8:36]]; mechanism, high confidence)
   > we will essentially increase the the allowed MW thermal output of the plant
-- Most of the hardware work in an uprate is on the turbine side of the plant: feedwater heaters, moisture separator reheaters, and large pumps and motors must be replaced to carry the extra power. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000729|The POWER Podcast 7:29]]; mechanism, high confidence)
+- The uprates at McGuire and Catawba 1 need new secondary-side equipment, such as feedwater heaters, moisture separator reheaters and some large pumps and motors, to carry the extra power. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000729|The POWER Podcast 7:29]]; mechanism, high confidence)
   > Think things like feed water heaters, moisture separator reheaters, some of the large secondary uh pumps and motors
-- All of Duke Energy's uprates together, including smaller measurement-based ones at Oconee and Brunswick, will add about 300 MW, which Capps equates to one [[Small Modular Reactor|small modular reactor]]. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000938|The POWER Podcast 9:38]]; number, high confidence)
+- The uprates at McGuire and Catawba, together with smaller measurement-based ones that Duke Energy has done or is doing at Oconee and Brunswick, give about 300 MW, which Capps equates to one [[Small Modular Reactor|small modular reactor]]. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000938|The POWER Podcast 9:38]]; number, high confidence)
   > we'll get about 300 MW of capacity, which is the equivalent of a small modular reactor
 - As of May 2026 Duke Energy had made no decision on new nuclear plants, though its resource plan lists new nuclear in the Carolinas in 2037 and it is studying several sites and technologies. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t000420|The POWER Podcast 4:20]]; fact, high confidence)
   > We have an [[Integrated Resource Plan|integrated resource plan]] that currently reflects new nuclear in the Carolinas in 2037
@@ -84,7 +84,7 @@ It shows the order in which one of the largest US nuclear operators is spending:
 
 ## Mental Models
 
-- **Today, tomorrow and the future:** Sort a fleet strategy by horizon: operate what exists safely and cheaply, then add life and output to it, then plan new units. Each step is less certain than the one before, so commitments should thin out with distance. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t001410|The POWER Podcast 14:10]])
+- **Today, tomorrow and the future:** Sort a fleet strategy by horizon: today is safe, reliable and cost-effective operation of the existing fleet, tomorrow is license renewal and uprates that add life and output, and the future is new nuclear. (Steven Capps, [[The POWER Podcast 2026-05-13 213. Duke Energy’s Nuclear Playbook Three Horizons, One Strategy (Transcript)#^t001410|The POWER Podcast 14:10]])
 
 ## Predictions
 

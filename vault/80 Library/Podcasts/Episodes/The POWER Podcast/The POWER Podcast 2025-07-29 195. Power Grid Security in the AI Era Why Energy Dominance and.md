@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> A trade editor and a cybersecurity professor agree that a spread-out grid widens the attack surface but adds redundancy, and that too many people in the power industry treat cybersecurity as someone else's job.
+> Aaron Larson and Frank Cilluffo discuss how a more spread-out grid is more exposed to attack, though Cilluffo sees added redundancy, and agree that many in the power industry treat cybersecurity as someone else's job.
 
 [[The POWER Podcast]] · 2025-07-29 · Guests: [[Frank Cilluffo]] (Director, and Professor of Practice at Auburn University, McCrary Institute for Cyber and Critical Infrastructure Security) · [Listen](https://soundcloud.com/user-755104578/195-power-grid-security-in-the-ai-era-why-energy-dominance-and-cybersecurity-cant-be-separated) · [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)|Transcript]]
 
@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 This is a joint episode of The POWER Podcast and the McCrary Institute's Cyber Focus, a friendly exchange between Aaron Larson of POWER magazine and Frank Cilluffo of Auburn University, not an interview with an outside expert. Larson describes a grid that has moved in about a decade from large central stations with one-way flows to many smaller solar, wind and storage sites. Cilluffo answers that this expands the attack surface but can also add redundancy, because there is no longer one target. He calls power the most critical infrastructure and ties AI leadership to energy leadership.
 
-Much of the middle is a tour of new supply. Larson covers reactor restarts, small and micro reactors, state support in Wyoming, Texas and New York, deep geothermal, fusion and space-based solar, and is optimistic about nearly all of them. He says he is not a fusion expert, yet suggests [[Fusion Energy|fusion energy]] could be in use as early as the early 2030s. On demand he explains that decades of flat load hid real growth, which efficiency and [[Behind-the-Meter Solar|rooftop solar]] absorbed, and that there is now much less left to save. Cilluffo argues for steady research budgets and says China treats energy as part of the technology race.
+Much of the middle is a tour of new supply. Larson covers reactor restarts, small and micro reactors, state support in Wyoming, Texas and New York, deep geothermal, fusion and space-based solar, and is optimistic about nearly all of them. He says he is not a fusion expert, yet suggests [[Fusion Energy|fusion energy]] could be in use as early as the early 2030s. On demand he explains that decades of flat load hid real growth, which efficiency and [[Behind-the-Meter Solar|rooftop solar]] absorbed, and that there is now much less left to save. Cilluffo warns against deep cuts in research budgets and says China treats energy as part of the technology race.
 
 The security point comes near the end. Larson says he does not see enough readers worried about cybersecurity: people know it matters but think it belongs to the IT staff. Cilluffo cites Volt Typhoon, a Chinese actor that he says was already inside US infrastructure, as the reason to design security in from the start.
 
@@ -67,6 +67,8 @@ The episode is mostly general, but two points are worth keeping: the double effe
   > any accident at one facility is an accident at all facilities
 - New York announced plans for another nuclear plant around the time of the recording, without naming a site. (Aaron Larson, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t001242|The POWER Podcast 12:42]]; fact, high confidence)
   > they're planning to build another nuclear plant in New York. They didn't announce a site
+- China is developing more wind, nuclear and solar than anywhere else in the world, Larson says, and he argues that the US cannot let it take the lead in fields the US was long involved in, such as nuclear power. (Aaron Larson, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t001602|The POWER Podcast 16:02]]; opinion, medium confidence)
+  > They really are developing more wind and more nuclear and more solar than anywhere else in the world
 - [[Offshore Wind Power|Offshore wind]] is still very expensive in the US, but Larson expects the economics to improve once projects move beyond first-of-a-kind builds. (Aaron Larson, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t001242|The POWER Podcast 12:42]]; opinion, medium confidence)
   > offshore wind is right now still very expensive
 - US electricity demand looked stagnant for decades because its growth was absorbed by [[Behind-the-Meter Solar|behind-the-meter solar]] and [[Energy Efficiency|energy efficiency]], not because there was no growth. (Aaron Larson, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t002252|The POWER Podcast 22:52]]; mechanism, medium confidence)
@@ -92,7 +94,7 @@ The episode is mostly general, but two points are worth keeping: the double effe
 
 ## Mental Models
 
-- **More targets, smaller prizes:** Spreading generation over many sites raises the number of entry points for an attacker and lowers what any one of them is worth. Security planning has to weigh both effects instead of calling distribution safer or weaker. (Frank Cilluffo, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t000335|The POWER Podcast 3:35]])
+- **Wider attack surface, no single bullseye:** Spreading generation over many sites expands the attack surface, but it also builds in redundancy, because there is no longer just one target. That security planning should weigh both effects is the miner's inference. (Frank Cilluffo, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t000335|The POWER Podcast 3:35]])
 - **Policy without resources is rhetoric:** A stated priority counts only when money follows it. Cilluffo applies this to energy and technology research, from both federal and private sources. (Frank Cilluffo, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t002724|The POWER Podcast 27:24]])
 
 ## Predictions
@@ -136,7 +138,7 @@ The episode is mostly general, but two points are worth keeping: the double effe
 ## Referenced Sources
 
 - The POWER Podcast episode with [[X-energy]]'s Clay Sell, Aaron Larson (podcast, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t000647|The POWER Podcast 6:47]])
-- POWER magazine commentary by Frank Cilluffo and Kyle Klein, May 2025 issue, Frank Cilluffo and Kyle Klein (other, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t003319|The POWER Podcast 33:19]])
+- POWER magazine commentary by Frank Cilluffo and Kyle Klein, May issue as Larson recalls, Frank Cilluffo and Kyle Klein (other, [[The POWER Podcast 2025-07-29 195. Power Grid Security in the AI Era Why Energy Dominance and (Transcript)#^t003319|The POWER Podcast 33:19]])
 
 ## Open Questions
 

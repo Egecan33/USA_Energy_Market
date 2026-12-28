@@ -88,7 +88,7 @@ The first panel gives a practical list of what an energy investor must check whe
   > We've hired over 300 people, uh, out of a total that's closer to 600 at the site
 - A [[Clean Transition Tariff|clean transition tariff]] lets a large customer contract with a specific generator through its utility, with the aim that other ratepayers are not harmed. Transmission cost was the part that had long held [[NV Energy]]'s draft back. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; mechanism, medium confidence)
   > how do we make sure that the transmission part of this doesn't adversely impact rateayers
-- Owens says the clean transition tariff was recently approved by the California [[Public Utility Commission|PUC]]. The tariff is NV Energy's, a Nevada utility, so the state she names looks like a slip; that correction is ours. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; fact, low confidence)
+- Owens says the clean transition tariff was recently approved by the California [[Public Utility Commission|PUC]]. The episode describes the tariff as NV Energy's, so the commission she names is doubtful. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; fact, low confidence)
   > recently approved by the California PUC
 - AI has made demand for firm capacity bigger and faster, but Simmons says it has not changed the nature of [[Form Energy]]'s pipeline, much of which is utilities; the need for firm power existed before AI because of vehicles, [[Heat Pump|heat pumps]] and general use. (Sam Simmons, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003622|Open Circuit 36:22]]; fact, medium confidence)
   > the last 12 months hasn't changed the nature of the pipeline that much
@@ -200,3 +200,4 @@ The first panel gives a practical list of what an energy investor must check whe
 - Will other investor-owned utilities copy the [[Clean Transition Tariff|clean transition tariff]], and will it keep transmission costs away from other customers?
 - How large is the market for loads that can move to the power compared with loads tied to a site?
 - What rule would clear speculative requests from [[Interconnection|interconnection]] queues without blocking real projects?
+- Which state commission approved the clean transition tariff? Owens says the California [[Public Utility Commission|PUC]], although the tariff is described as [[NV Energy]]'s.

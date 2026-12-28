@@ -101,6 +101,8 @@ These are early operating results for [[Extended Day-Ahead Market|EDAM]] and the
   > now we have this this marginal energy component that's different in different BAs
 - CAISO's chief operating officer says EDAM started more smoothly than he expected, but the first settlements, run nine days after each operating day, showed items to fix. A second settlement cycle for May 1 onward began on August 11, 2026. (Mark Rothleder, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t011250|Frequency Band 1:12:50]]; fact, medium confidence)
   > we had identified some things that we need to address when we get to settlements
+- The new greenhouse gas pricing was not complete in August 2026: a planned net export constraint was still not in place, if Waldoch remembers correctly. (Connor Waldoch, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t010011|Frequency Band 1:00:11]]; fact, low confidence)
+  > net export constraint is is still not in place if I remember
 
 ## Numbers
 
@@ -123,7 +125,7 @@ These are early operating results for [[Extended Day-Ahead Market|EDAM]] and the
 
 - **A reserve should have the shape of the risk:** To check a new uncertainty product, ask when the operator is least sure of supply and load, then see whether hourly procurement peaks in the same hours. Rothleder tests the [[Imbalance Reserve|imbalance reserve]] chart against his own sense of sunrise and sunset. (Mark Rothleder, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t001630|Frequency Band 16:30]])
 - **Held-back output is [[System Headroom|headroom]]:** A plant dispatched below what it could produce can move up later. This is why a source of uncertainty such as solar can also sell upward reserve, provided that local [[Transmission Congestion|congestion]] is not what holds it down. (Mark Rothleder, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t002052|Frequency Band 20:52]])
-- **Judge a market product by the manual actions it replaces:** Low or zero prices do not show whether a new product works. A better measure is whether operators intervene less outside the market at the same load level. (Mark Rothleder, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t004317|Frequency Band 43:17]])
+- **Judge a market product by the manual actions it replaces:** A useful test of a new reserve product is whether operators intervene less outside the market at the same load level, which is how Rothleder reads the before-and-after chart. That low or zero prices alone do not settle the question is the miner's inference. (Mark Rothleder, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t004317|Frequency Band 43:17]])
 - **A cost can be priced as a negative outside or a positive inside:** A policy cost that applies in one area can be subtracted from prices elsewhere or added to prices there, and the intended result is the same. The positive form extends more easily once several areas have the policy. (Connor Waldoch, [[Frequency Band 2026-08-25 Frequency Band - S1 E5 EDAM by the Numbers (Transcript)#^t010011|Frequency Band 1:00:11]])
 
 ## Predictions

@@ -39,7 +39,7 @@ Stephen Lacey, [[Jigar Shah]] and guest co-host Tim Hade test a [[SemiAnalysis]]
 
 ## Why It Matters
 
-The episode gives a concrete way to test behind-the-meter forecasts: subtract what is not already permitted, financed and under construction, then check part lead times and labor. It also shows where the argument is weaker. Hade sells [[Load Flexibility|load flexibility]] and Shah is an investor, their [[System Headroom|headroom]] figure is second-hand, and Hade answers a behind-the-meter forecast as if it were a forecast of fully islanded sites.
+The episode gives a concrete way to test behind-the-meter forecasts: subtract what is not already permitted, financed and under construction, then check part lead times and labor. It also shows where the argument is weaker. Hade sells [[Load Flexibility|load flexibility]], Shah is an investor and the producer, Latitude Media, promotes its own flexibility conference in the episode. Their [[System Headroom|headroom]] figure is second-hand, and Hade answers a behind-the-meter forecast as if it were a forecast of fully islanded sites.
 
 ## Episode Map
 
@@ -107,6 +107,10 @@ The episode gives a concrete way to test behind-the-meter forecasts: subtract wh
   > magically found 650 megawatts of underused capacity that national grid in New York didn't know was there
 - Research reports that say data centers do not raise rates are undercut by utilities themselves, which Shah says cite [[Computational Load|data center load]] growth in earnings calls, resource plans and requests for 15% rate increases. (Jigar Shah, [[Open Circuit 2026-07-17 The off-grid data center fantasy (Transcript)#^t010428|Open Circuit 1:04:28]]; opinion, medium confidence)
   > are deliberately blaming the data centers for those rate increases
+- Shah worries that batteries will go only to industrial sites. He wants them in homes, churches, food banks, schools and emergency centers too, because data centers need the trust of the communities they enter. (Jigar Shah, [[Open Circuit 2026-07-17 The off-grid data center fantasy (Transcript)#^t004912|Open Circuit 49:12]]; opinion, medium confidence)
+  > we don't focus on figuring out how to give people residential home batteries
+- Hade says he read that New York's governor became the first to sign a formal [[Data Center Moratorium|data center moratorium]], in July 2026, and thinks it lasts one year. (Tim Hade, [[Open Circuit 2026-07-17 The off-grid data center fantasy (Transcript)#^t010319|Open Circuit 1:03:19]]; fact, medium confidence)
+  > became the first governor to sign uh a formal data center moratorium, which I think is for one year
 
 ## Numbers
 

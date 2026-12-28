@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Lily Bermel's modeling finds OB3 keeps about three quarters of the clean capacity and two thirds of the power sector emissions cuts of the Biden-era policy path, so she puts permitting ahead of restoring wind and solar credits.
+> Lily Bermel's report on [[Energy Innovation]] model runs finds OB3 keeps about three quarters of the clean capacity and two thirds of the power sector emissions cuts of the Biden-era path, so she puts permitting ahead of wind and solar credits.
 
 [[Shift Key with Robinson Meyer]] · 2026-07-06 · Guests: [[Lily Bermel]] (Visiting fellow, author of the "Glass Half Full" report; former climate policy advisor at the State Department, Columbia Center on Global Energy Policy) · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2026-07-06 The New Paper Arguing Biden’s Power Sector Emissions Cuts Are (Transcript)|Transcript]]
 

@@ -34,7 +34,7 @@ This is partner content, produced with and for Shoals Technologies Group, which 
 
 ## Why It Matters
 
-It shows how a component supplier sees the [[Data Center|data center]] battery changing from short backup to load smoothing and grid buffering, and why the split between UPS teams and power developers may leave storage capacity idle. Treat it as vendor marketing: no customer, project or cost figure is named, and no one argues the case for staying with AC. Ponnadurai's walk through a traditional site also says a substation transformer turns DC into AC, which is not what a transformer does, so do not use it as a technical reference. Checked 2026-12-28 against [[Energy Information Administration|EIA]]'s page on electricity delivery: substation transformers step voltage up or down.
+It shows how a component supplier sees the [[Data Center|data center]] battery changing from short backup to load smoothing and grid buffering, and why Berg sees the split between UPS teams and power developers as a missed opportunity. Treat it as vendor marketing: no customer, project or cost figure is named, and no one argues the case for staying with AC. Ponnadurai's walk through a traditional site also says a substation transformer turns DC into AC, which is not what a transformer does, so do not use it as a technical reference. Checked 2026-12-28 against [[Energy Information Administration|EIA]]'s page on electricity delivery: substation transformers step voltage up or down.
 
 ## Episode Map
 
@@ -63,7 +63,7 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
   > that's why we see the ride-through requirements that we have now
 - Batteries on the generation side of a data center and batteries on its medium-voltage UPS side are typically two different applications today, which Berg sees as a missed opportunity because the two teams could share one asset. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t000946|Open Circuit 9:46]]; opinion, medium confidence)
   > it seems like a missed opportunity for the power developers to not be talking to the medium voltage UPS folks directly
-- A two-hour battery does not cost twice as much as a one-hour battery, so a data center could oversize its UPS battery, let a power developer use most of it and hold a set share in reserve for backup. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t000946|Open Circuit 9:46]]; mechanism, medium confidence)
+- A two-hour battery does not cost twice as much as a one-hour battery, so a data center could oversize its UPS battery, let a power developer use part of it and keep a certain amount in reserve for backup. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t000946|Open Circuit 9:46]]; mechanism, medium confidence)
   > I know that a two-hour battery doesn't cost twice as much
 - Gigawatt-scale data center sites are larger in power terms than many utility-scale plants, so Ponnadurai asks why they could not help the grid as well as buffer it, serving both sides of the meter. (Kishan Ponnadurai, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001050|Open Circuit 10:50]]; opinion, low confidence)
   > why aren't we looking at that at that site as a as a means to help the grid more

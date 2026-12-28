@@ -35,7 +35,7 @@ Nirmal Mulaikal and James Bikales review a week in late June 2026 that brought t
 
 ## Why It Matters
 
-It separates the crude market's recovery from the slower one at the pump, a gap that turns into political risk for oil companies whichever party governs. The traffic, price and cost figures date from June 25 and 26, 2026, while the ceasefire was still temporary.
+It separates the crude market's recovery from the slower one at the pump, a gap over which politicians have accused the oil industry of gouging for decades. The traffic, price and cost figures date from June 25 and 26, 2026, while the ceasefire was still temporary.
 
 ## Episode Map
 

@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> SolarEdge's Yaron Binder argues that lithium-ion batteries turn the uninterruptible power supply from idle insurance into on-site storage that can shift load, use more [[Behind-the-Meter Solar|rooftop solar]] and avoid a costly panel upgrade.
+> SolarEdge's Yaron Binder argues that lithium-ion batteries turn the uninterruptible power supply from idle insurance into on-site storage that can shift load, use more [[Behind-the-Meter Solar|rooftop solar]] and defer a costly panel upgrade.
 
 [[The POWER Podcast]] · 2022-04-14 · Guests: [[Yaron Binder]] (Vice president of product management, SolarEdge Critical Power) · [Listen](https://soundcloud.com/user-755104578/114-yaron-binder-vp-product-management-with-solaredge-critical-power) · [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)|Transcript]]
 
@@ -33,11 +33,11 @@ Yaron Binder manages products in the critical power division of SolarEdge, which
 
 His main point is about the battery. Older lead-acid units could not be cycled often, so they waited for an outage. Lithium-ion can cycle daily, which lets the same hardware do more. It can take a site off the grid as [[Demand Response|demand response]], or store midday solar for the evening where exported power earns less than power used on site. A fixed reserve, say 10 to 15 minutes, always stays for backup. The limit is that such units are usually not allowed to export to the grid, so all the value sits behind the meter.
 
-He gives two cases. Some customers buy one to two hours of battery to avoid running a diesel generator. One hospital used the battery only for the start-up peak of two scanners and so avoided a very expensive distribution panel upgrade. He closes with security: remote monitoring helps service but opens a path for hackers. No costs, payback periods or measured savings are given.
+He gives two cases. Some customers buy one to two hours of battery to avoid running a diesel generator. One hospital used the battery only for the start-up peak of two scanners and so deferred a very expensive distribution panel upgrade. He closes with security: remote monitoring helps service but opens a path for hackers. No costs, payback periods or measured savings are given.
 
 ## Why It Matters
 
-Many sites already own power electronics, wiring and batteries that sit idle. If part of that battery can be cycled, storage value can be had without a second system, though only behind the meter while export is barred. The claims come from a vendor without numbers, so the case has to be tested against battery wear, tariffs and the reserve each site needs.
+A site that buys backup power pays for power electronics, wiring and a battery that otherwise sit idle. If it chooses a larger lithium-ion battery and cycles part of it, storage value can be had without a second system, though only behind the meter while export is barred. The claims come from a vendor without numbers, so the case has to be tested against battery wear, tariffs and the reserve each site needs.
 
 ## Episode Map
 
@@ -45,7 +45,7 @@ Many sites already own power electronics, wiring and batteries that sit idle. If
 - [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t000223|2:23]] **Monolithic against modular:** Trade-offs in reliability, maintenance and cost, and the size range where each is used.
 - [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t000801|8:01]] **From insurance to storage:** Lithium-ion batteries allow daily cycling, so a UPS can act as [[Demand Response|demand response]] but not export.
 - [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001005|10:05]] **Pairing with [[Behind-the-Meter Solar|rooftop solar]]:** A bigger battery raises on-site use of solar while a fixed reserve protects the load.
-- [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001328|13:28]] **Two uses in practice:** Longer backup in place of a generator, and a hospital that avoided a panel upgrade.
+- [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001328|13:28]] **Two uses in practice:** Longer backup in place of a generator, and a hospital that deferred a panel upgrade.
 - [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001544|15:44]] **Technology and cybersecurity:** Silicon carbide, lithium-ion's lead and the risk of remote monitoring.
 
 ## Key Claims
@@ -60,7 +60,7 @@ Many sites already own power electronics, wiring and batteries that sit idle. If
   > because of the differences in tariff between what you get by locally using your PV rather than exporting it back to the grid
 - Combining backup and storage in one system avoids paying twice for power electronics, wiring and a distribution panel, and a full battery at the time of an outage gives longer backup than a separate UPS would. (Yaron Binder, [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001328|The POWER Podcast 13:28]]; mechanism, medium confidence)
   > use the UPS as that charger and discharger also for that energy storage system rather than now doing all this work again
-- A hospital avoided a very expensive distribution panel upgrade by running the start-up peak of two medical scanners from the UPS battery and recharging it once the scanners drew less power. (Yaron Binder, [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001544|The POWER Podcast 15:44]]; fact, medium confidence)
+- A hospital deferred a very expensive distribution panel upgrade by running the start-up peak of two medical scanners from the UPS battery and recharging it once the scanners drew less power. (Yaron Binder, [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001544|The POWER Podcast 15:44]]; fact, medium confidence)
   > we were able to use that battery and defer that uh infrastructure upgrade
 - Some customers install one to two hours of UPS battery, where 10 to 15 minutes was usual, so that they can drop the on-site generator and its fuel, maintenance and emissions. (Yaron Binder, [[The POWER Podcast 2022-04-14 114. How a UPS Can Provide a Return on Investment as an Energy Storage (Transcript)#^t001328|The POWER Podcast 13:28]]; fact, medium confidence)
   > people putting in larger backup times, one hour, two hours, with the explicit uh reason of trying to eliminate the use of the generator on site

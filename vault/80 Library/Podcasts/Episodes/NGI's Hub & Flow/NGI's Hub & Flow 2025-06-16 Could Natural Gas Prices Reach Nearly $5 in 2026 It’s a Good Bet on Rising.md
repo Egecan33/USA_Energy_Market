@@ -85,8 +85,10 @@ It is a dated snapshot that can now be scored: the forecast, the [[Forward Curve
   > we're about 115 Bs higher than we were versus the previous five-year average
 - [[Salt Cavern Storage|Salt cavern storage]] suits a market shaped by LNG because it can run several injection and withdrawal cycles, while depleted reservoirs and aquifers tend to run one. It can also absorb supply that arrives faster as production cycle times fall. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t001716|NGI's Hub & Flow 17:16]]; mechanism, high confidence)
   > they offer multi-cycle injection withdrawal capability
-- Storage rates were high enough by mid-2025 to start serious talks on new sites, but Rau says activity centered on expanding existing salt facilities such as Pine Prairie, Tres Palacios, Egan and Moss Bluff. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t001716|NGI's Hub & Flow 17:16]]; fact, medium confidence)
+- Storage rates seemed to be creeping high enough by mid-2025 to start serious talks on new sites, but Rau says activity centered on expanding existing salt facilities such as Pine Prairie, Tres Palacios, Egan and Moss Bluff. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t001716|NGI's Hub & Flow 17:16]]; fact, medium confidence)
   > I think activity is centered more on expanding existing capacity
+- Rau expects the Midwest and maybe Appalachia to need more gas storage, above all near growing data centers that need power [[Around-the-Clock Strip|around the clock]], though he sees the biggest opportunity in [[US Gulf Coast|Gulf Coast]] salt formations. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t001822|NGI's Hub & Flow 18:22]]; forecast, medium confidence)
+  > I think we're gonna need more storage in the Midwest and maybe Appalachia
 
 ## Numbers
 
@@ -122,6 +124,8 @@ It is a dated snapshot that can now be scored: the forecast, the [[Forward Curve
   > US gas consumption is gonna be 115 BCF a day for 2025, and that would be roughly 4% higher year over year
 - [ ] [[Golden Pass LNG]] Train 1 is expected online by the end of 2025, though [[ExxonMobil]] said it could slip into the beginning of 2026. **Deadline:** 2025-12-31. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t000948|NGI's Hub & Flow 9:48]])
   > train one of that's expected online here by the end of the year
+- [ ] Utilities will probably sell more of their non-core businesses over the next few quarters, to help fund the investment that higher [[Load Growth|load growth]] requires. (Patrick Rau, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t001510|NGI's Hub & Flow 15:10]])
+  > I think we'll probably see a step up in the degree of that happen here over the next uh few quarters
 - [ ] [[Henry Hub]] spot prices will average $4.90 in 2026. This is the EIA's June 2025 forecast as quoted by Davis; Rau calls it pretty bullish. **Deadline:** 2026-12-31. (Carolyn Davis, [[NGI's Hub & Flow 2025-06-16 Could Natural Gas Prices Reach Nearly $5 in 2026 It’s a Good Bet on Rising (Transcript)#^t000117|NGI's Hub & Flow 1:17]])
   > climb to an average of $4.90 in 2026
 

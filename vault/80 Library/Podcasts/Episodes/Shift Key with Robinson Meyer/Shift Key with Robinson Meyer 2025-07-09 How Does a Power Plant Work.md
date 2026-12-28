@@ -111,7 +111,7 @@ It links plant physics to market facts that matter to anyone who follows US powe
 ## Mental Models
 
 - **Exploit a gradient:** Every power source works because something wants to move from a high state to a low one: heat to cold, water downhill, high voltage to low. A power plant is a device placed in that path that takes out part of the flow as useful work. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-07-09 How Does a Power Plant Work (Transcript)#^t001628|Shift Key with Robinson Meyer 16:28]])
-- **Match cost structure to running hours:** A plant that runs rarely should be cheap to build even if its fuel is costly, and a plant that runs all the time can justify high capital cost for cheap energy. This explains why several plant types exist side by side. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-07-09 How Does a Power Plant Work (Transcript)#^t003650|Shift Key with Robinson Meyer 36:50]])
+- **Match cost structure to running hours:** A plant that runs rarely should have a low fixed cost, and a high variable cost is acceptable because it runs only when power is very valuable. That is why simple gas turbines come on after cheaper nuclear and coal plants are fully used. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-07-09 How Does a Power Plant Work (Transcript)#^t003650|Shift Key with Robinson Meyer 36:50]])
 
 ## Disagreements
 

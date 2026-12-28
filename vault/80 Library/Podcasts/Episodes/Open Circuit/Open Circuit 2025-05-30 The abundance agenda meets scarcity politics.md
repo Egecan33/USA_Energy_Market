@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> The panel argues that the House's May 2025 repeal of IRA credits would raise power prices more than it would stop solar and storage, and that a second IRA should pay for results and give government the capacity to deliver.
+> [[Jigar Shah]] argues the House's May 2025 repeal of IRA credits would raise power prices more than it would stop solar and storage; Costa Samaras wants a second IRA to pay for results and build government capacity.
 
 [[Open Circuit]] · 2025-05-30 · Guests: [[Costa Samaras]] (Director, Scott Institute for [[Energy Innovation]]; former chief adviser for the clean energy transition in the Biden White House, Carnegie Mellon University) · [Listen](https://traffic.megaphone.fm/PSMI2224773732.mp3?updated=1751301245) · [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)|Transcript]]
 
@@ -44,7 +44,7 @@ It is a useful record of what clean energy insiders criticized in their own law:
 ## Episode Map
 
 - [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t000527|5:27]] **What the House bill does:** Hamilton explains reconciliation, the credit cutoffs, the foreign entity rules and the rescission of unspent funds.
-- [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t001153|11:53]] **Senate prospects:** About eight senators object to parts of the bill, but Hamilton expects a text close to the House version.
+- [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t001153|11:53]] **Senate prospects:** About eight senators object to parts of the bill, but Hamilton expects a text close to the House version, while Shah's Senate contacts call it unworkable and say they must start over.
 - [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t001520|15:20]] **Affordability and the 2030 supply gap:** Shah says only solar and storage can meet growth to 2030, so the bill raises cost and does not stop building.
 - [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t002708|27:08]] **Do cheap technologies need credits?:** Lacey raises the question; the panel answers with tech neutrality, underinvestment and the case for a gradual phase-out.
 - [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t003214|32:14]] **Why the IRA's political theory failed:** The panel debates whether investment in Republican districts was ever meant to protect the law.
@@ -69,9 +69,11 @@ It is a useful record of what clean energy insiders criticized in their own law:
   > 81% of everything we added to the
 - Shah says technologies that cannot be commercialized in the US more often than not end up in China. His example is the bankrupt battery maker A123, whose sale he says the first Trump administration approved. Checked 2026-12-28 against [[Bloomberg]] (January 29, 2013): the government cleared the sale to Wanxiang that month, under Obama, not Trump. (Jigar Shah, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t001921|Open Circuit 19:21]]; opinion, low confidence)
   > those technologies more often than not end up in Chinese hands
+- Shah argues that delaying solar and storage is an immediate reliability risk: he says ten states are already deemed close to rolling blackouts, and waiting until 2030 for new gas plants would not protect them in a long spell of heat or cold. (Jigar Shah, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t002434|Open Circuit 24:34]]; opinion, medium confidence)
+  > The way to solve it is to build a bunch of solar and [[Battery Energy Storage System|battery storage]] this year
 - Hamilton defends the technology-neutral credit against the charge that solar is cheap enough: it also covers storage, geothermal, [[Conventional Hydropower|hydropower]] and nuclear, so removing one technology would mean rewriting the tax code. (Katherine Hamilton, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t002837|Open Circuit 28:37]]; mechanism, high confidence)
   > you'd have to peel them out and rewrite the tax code
-- Shah says he has pushed to phase out solar and wind tax credits since 2012, partly because about $1.8 billion a year goes to intermediaries that structure tax equity, but argues that a sudden end would leave the country short of power. (Jigar Shah, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t003040|Open Circuit 30:40]]; opinion, medium confidence)
+- Shah says he has pushed to phase out solar and wind tax credits since 2012, partly because about $1.8 billion a year goes to intermediaries that structure tax equity, a group he says he belongs to, but argues that a sudden end would leave the country short of power. (Jigar Shah, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t003040|Open Circuit 30:40]]; opinion, medium confidence)
   > I certainly have been pushing to phase out the solar and wind tax credit since 2012
 - About 80% of the investment encouraged by the [[Inflation Reduction Act]] went to Republican states and districts, by Hamilton's figure, yet House Republicans who had written letters to defend the credits voted for the bill that cut them. (Katherine Hamilton, [[Open Circuit 2025-05-30 The abundance agenda meets scarcity politics (Transcript)#^t003214|Open Circuit 32:14]]; fact, medium confidence)
   > 80% of the investment is going to red states and districts

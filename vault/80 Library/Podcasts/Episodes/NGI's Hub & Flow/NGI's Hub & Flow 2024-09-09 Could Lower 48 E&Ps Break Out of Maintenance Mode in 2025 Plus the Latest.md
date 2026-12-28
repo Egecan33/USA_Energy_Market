@@ -60,12 +60,16 @@ Rau shows how to test a consensus growth number: check who is left out of the sa
   > drilled but uncompleted wells within the lower 48 grown by more than they have in the Haynesville since the start of 2023
 - Public producers tend to set guidance they can beat, Rau says, and recent efficiency gains should let them keep beating it, so consensus estimates lean low. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000838|NGI's Hub & Flow 8:38]]; opinion, medium confidence)
   > It is far, far more common to hear public say they beat their production guidance than fall short of it
-- Wall Street's 2025 path had public producers' daily gas output in the first quarter 4.5% above the second quarter of 2024 and then rising only slightly, which Rau thinks requires curtailed supply to return before the end of 2024. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000944|NGI's Hub & Flow 9:44]]; number, medium confidence)
+- Even if public producers pass 5% growth in 2025, Rau does not expect growth above the maintenance range to become the norm. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000838|NGI's Hub & Flow 8:38]]; opinion, medium confidence)
+  > I certainly don't expect this to be the norm going forward
+- Wall Street's 2025 path had public producers' daily gas output in the first quarter 4.5% above the second quarter of 2024 and then rising only slightly, which Rau thinks requires curtailed supply to return before the end of 2024 and new wells to come online faster in the first half of 2025. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000944|NGI's Hub & Flow 9:44]]; number, medium confidence)
   > the only way I see that happen is if producers rush to restore curtailed and delayed production before the end of 2024
 - The delay of [[Golden Pass LNG]], with 2 to 2.5 Bcf/d of [[Feedgas|feedgas]] needs, from summer 2025 to early 2026 removed some of the urgency for US producers to drill. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000944|NGI's Hub & Flow 9:44]]; mechanism, medium confidence)
   > pushed back, excuse me, from the summer of 2025 into early 2026, that reduces some of the urgency to drill as well
 - Liberty Energy CEO [[Chris Wright]] said in the second quarter 2024 earnings season, as quoted by Rau, that US gas activity was too low even to keep production flat and that growth in 2025 would likely be modest. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000324|NGI's Hub & Flow 3:24]]; opinion, medium confidence)
   > it would not support even flat natural gas production because it overshot
+- Some producers appeared to be waiting for pending mergers to close before resuming activity. Rau quotes Patterson-UTI CEO Andy Hendricks, who said such deals bring a short pause while the combined companies decide how to operate. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t000324|NGI's Hub & Flow 3:24]]; mechanism, medium confidence)
+  > you have a little bit of a pause in activity as the operational arms of these companies pull themselves together
 - Rau estimates that the industry consensus for added Lower 48 gas demand from data centers by 2030 fell from about 6.5 Bcf/d after first quarter 2024 earnings to about 4.5 Bcf/d by September 2024. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t001200|NGI's Hub & Flow 12:00]]; number, medium confidence)
   > Now I think the consensus, it's more like four and a half BCF a day by 2030
 - Even the lower [[Data Center|data center]] estimate would help US gas-fired demand grow by nearly 2% a year through 2030 by Rau's estimate, while a year earlier many forecasters expected [[Power Burn|gas burn]] to decline because of renewables. (Patrick Rau, [[NGI's Hub & Flow 2024-09-09 Could Lower 48 E&Ps Break Out of Maintenance Mode in 2025 Plus the Latest (Transcript)#^t001200|NGI's Hub & Flow 12:00]]; forecast, medium confidence)
@@ -131,6 +135,7 @@ Rau shows how to test a consensus growth number: check who is left out of the sa
 - [[Henry Hub]] (market)
 - Patrick Rau (person)
 - [[Chris Wright]] (person)
+- Andy Hendricks (person)
 
 ## Open Questions
 

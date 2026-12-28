@@ -35,7 +35,7 @@ In a live interview at a mid-Atlantic solar and storage conference in May 2025, 
 
 ## Why It Matters
 
-It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules built on fuel cost miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind [[PJM Interconnection|PJM]]'s rule is mentioned but not argued.
+It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules written for conventional generators miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind [[PJM Interconnection|PJM]]'s rule is mentioned but not argued.
 
 ## Episode Map
 
@@ -52,7 +52,7 @@ It gives a compact explanation of why a battery's true cost in an hour is the la
   > discharging their entire battery in this low price periods, then you forego the opportunity to sell at the high price periods
 - As of May 2025, [[PJM Interconnection|PJM]]'s [[Market Power Mitigation|market power mitigation]] rules did not let batteries include their opportunity cost in energy offers, according to [[The Brattle Group|Brattle]]'s report for the [[American Clean Power Association]]. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; fact, high confidence)
   > because of market mitigation rules in PJM, they aren't allowed to do that
-- PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators, whose costs work differently. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; mechanism, medium confidence)
+- PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; mechanism, medium confidence)
   > these market rules are built off of mitigating market power for traditional generators
 - Other US grid operators have found ways to address market power and still let storage reflect its opportunity cost, which Brattle offers to PJM as models. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; fact, medium confidence)
   > how other [[Regional Transmission Organization|RTOs]] had also dealt with market power, but allowed storage resources to reflect their opportunity costs today
@@ -81,7 +81,7 @@ It gives a compact explanation of why a battery's true cost in an hour is the la
 
 ## Mental Models
 
-- **A battery's fuel is the sale it gives up:** A conventional plant's offer is built on fuel. A battery's real cost in any hour is the best later price it can no longer reach once it is empty, so rules that only accept physical costs misprice it. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]])
+- **A battery's fuel is the sale it gives up:** A battery's real cost in any hour is the later high price it can no longer reach once it is empty, so rules that do not let it bid that cost misprice it. The comparison with fuel in the name is the miner's; Patel only says the rules were built for traditional generators. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]])
 - **Buy the service, not the exception:** If an operator keeps paying plants outside the market for the same need, that need should become a product. Then the price shows its value and any resource that can provide it can compete. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000725|Solar Maverick Podcast 7:25]])
 
 ## Disagreements

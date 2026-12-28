@@ -42,7 +42,7 @@ It shows how a regulated utility argues for storage: reliability, lower fleet ru
 ## Episode Map
 
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000106|1:06]] **The team and its role:** Meeks's developers originate [[Standalone Storage|standalone storage]] projects across [[Duke Energy|Duke]]'s regulated states.
-- [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000423|4:23]] **Carolinas: storage in place of a line:** A regional plan used a gas plant redesign, batteries and solar to avoid a transmission line.
+- [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000423|4:23]] **Carolinas: storage in place of a line:** A regional plan used a gas plant redesign, batteries and solar to defer a transmission line.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000541|5:41]] **Hot Springs [[Microgrid|microgrid]]:** An inverter-only microgrid serves the whole system daily and backs up a remote town.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000755|7:55]] **The Swiss Army knife:** Storage supplies capacity, arbitrage, wires deferral and support for nuclear and gas plants.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t001109|11:09]] **Florida and the Midwest:** Florida's site plan selected batteries; Indiana has three small units that dispatch into [[Midcontinent Independent System Operator|MISO]].

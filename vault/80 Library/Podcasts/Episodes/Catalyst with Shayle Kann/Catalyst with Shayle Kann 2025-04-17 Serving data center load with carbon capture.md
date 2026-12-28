@@ -106,7 +106,7 @@ It sets out the cost basis and the siting test for gas with capture as a [[Data 
 ## Mental Models
 
 - **Choose the right denominator:** The ranking of capture options flips with the unit. Dollars per ton favors concentrated streams like coal, while dollars per megawatt-hour favors gas, and the power buyer pays the second one. (Julio Friedmann, [[Catalyst with Shayle Kann 2025-04-17 Serving data center load with carbon capture (Transcript)#^t000816|Catalyst with Shayle Kann 8:16]])
-- **Capture ready against capture committed:** A label that keeps an option open costs little and promises nothing. Judge a low-carbon plan by whether money, storage and a date are attached to the second stage. (Julio Friedmann, [[Catalyst with Shayle Kann 2025-04-17 Serving data center load with carbon capture (Transcript)#^t001321|Catalyst with Shayle Kann 13:21]])
+- **Capture ready against capture committed:** A capture-ready label does not mean capture will be built. Friedmann says the field has to move from capture ready to capture committed, and that skepticism is reasonable until an owner commits to do the capture. (Julio Friedmann, [[Catalyst with Shayle Kann 2025-04-17 Serving data center load with carbon capture (Transcript)#^t001321|Catalyst with Shayle Kann 13:21]])
 - **One more circle in the siting diagram:** [[Data Center|Data center]] sites must already satisfy power, fiber, land and community consent. Each added requirement, such as CO2 storage, shrinks the overlap, so it must be checked at the start and not after the site is chosen. (Julio Friedmann, [[Catalyst with Shayle Kann 2025-04-17 Serving data center load with carbon capture (Transcript)#^t001632|Catalyst with Shayle Kann 16:32]])
 
 ## Predictions

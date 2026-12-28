@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Nat Bullard's 2024 data deck shows solar and storage still accelerating, while financing, not hardware, now decides project cost, and small tax credit sales trade at far deeper discounts than large ones.
+> Nat Bullard's 2024 data deck shows solar and storage still accelerating, while higher rates make financing a larger share of renewable project cost, and small tax credit sales trade at far deeper discounts than large ones.
 
 [[Catalyst with Shayle Kann]] · 2024-02-08 · Guests: [[Nat Bullard]] (Independent climate technology analyst and writer; formerly at [[BloombergNEF]]) · [Listen](https://traffic.megaphone.fm/PSMI3718532802.mp3?updated=1707370046) · [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of (Transcript)|Transcript]]
 
@@ -80,7 +80,7 @@ It gives early price points for the [[Tax Credit Transfer|tax credit transfer]] 
   > the single biggest never could have to move that is the risk-free rate itself
 - A strategy long a clean energy fund and short a traditional energy fund earned excess returns in 2018 to 2020, 160% in the last year, then lost about 77% in 2021 and kept losing through September 2023, per Bernstein. (Nat Bullard, [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of (Transcript)#^t003022|Catalyst with Shayle Kann 30:22]]; number, medium confidence)
   > kind of Unwound so it would have really stung in 2021
-- Gains in clean energy shares do not require losses in fossil fuel shares: in some periods both did well, and money leaving oil and gas may go to real estate or technology for yield or liquidity instead of clean energy. (Nat Bullard, [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of (Transcript)#^t003222|Catalyst with Shayle Kann 32:22]]; opinion, medium confidence)
+- Gains in clean energy shares do not require losses in fossil fuel shares: Kann notes that both did well in some periods, and Bullard that money leaving oil and gas may go to real estate or technology for yield or liquidity instead of clean energy. (Nat Bullard, [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of (Transcript)#^t003222|Catalyst with Shayle Kann 32:22]]; opinion, medium confidence)
   > false sense of correlation between if long this then short that
 - All ten of the largest battery cell makers are in Asia, which has about 94% of world production; unlike solar, the business is not only Chinese, since South Korean and Japanese firms still rank in the top five. (Shayle Kann, [[Catalyst with Shayle Kann 2024-02-08 2024 trends batteries, transferable tax credits, and the cost of (Transcript)#^t003424|Catalyst with Shayle Kann 34:24]]; number, high confidence)
   > all 10 of the top 10 largest battery cell manufacturers are now in Asia

@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Turning captured carbon into products makes most sense for chemicals, which cannot do without carbon, and least for fuels, where the fossil rival is simple and cheap; policy still mostly rewards storage.
+> Dioxycle's CEO, who sells the technology, says turning captured carbon into products suits chemicals, which cannot do without carbon, and not fuels, whose fossil rival is cheap; policy still mostly rewards storage.
 
 [[Energy Gang]] · 2025-09-22 · Guests: [[Sarah Lamaison]] (CEO and co-founder, Dioxycle), [[Tim van den Bergh]] (Climate tech innovation lead, World Economic Forum), [[John Ferrier]] (Senior research analyst, [[Carbon Capture and Storage|carbon capture]], utilization and storage, [[Wood Mackenzie]]) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/13638ea2-3274-4ced-9e68-83832bcc49cd.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)|Transcript]]
 
@@ -37,7 +37,7 @@ Ed Crooks discusses [[Carbon Capture and Storage|carbon capture]] and utilizatio
 
 ## Why It Matters
 
-The episode gives a usable filter for CCU proposals: how complex the incumbent process is, how much electricity each ton of product needs, and whether the credit in that country treats captured carbon fairly. It also shows how much siting depends on policy, since the same process is penalized in Europe and paid in the US. The guests have a stake. Lamaison sells the technology, her company won an award from a World Economic Forum program, and the forum and [[Wood Mackenzie]] were publishing a joint CCU report that day. No independent critic took part.
+The episode gives a usable filter for CCU proposals: how complex the incumbent process is, how much electricity each ton of product needs, and whether the credit in that country treats captured carbon fairly. It also shows how much siting depends on policy, since the same process is penalized in Europe and paid in the US. The guests have a stake. Lamaison sells the technology, her company won an award from a joint program of the World Economic Forum and the Saudi energy ministry, and the forum and [[Wood Mackenzie]] were publishing a joint CCU report that day. No independent critic took part.
 
 ## Episode Map
 
@@ -106,7 +106,7 @@ The episode gives a usable filter for CCU proposals: how complex the incumbent p
 
 ## Mental Models
 
-- **Attack complexity, not simplicity:** A new process has the best chance where the incumbent needs many costly steps, and the worst where the incumbent is cheap to extract and barely refined. Compare the number of steps being replaced before comparing the climate benefit. (Sarah Lamaison, [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)#^t002825|Energy Gang 28:25]])
+- **Attack complexity, not simplicity:** A new process has the best chance where the incumbent needs many costly steps, and the worst where the incumbent is cheap to extract and barely refined. (Sarah Lamaison, [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)#^t002825|Energy Gang 28:25]])
 - **Dollars per ton against electrons per ton:** Rank possible products by market price per ton against the electricity each ton needs. Oxygen-rich molecules such as formic acid are heavy and need few electrons, so margins can be better; ethylene needs more electrons but has a far more complex and capital-heavy incumbent. (Sarah Lamaison, [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)#^t002937|Energy Gang 29:37]])
 - **Same end, different start:** When two products meet the same fate at the end of life, compare only how they were made. Reusing one stream of fossil carbon for a second product means less carbon is extracted overall. (Sarah Lamaison, [[Energy Gang 2025-09-22 Carbon capture could be an important tool for tackling climate change. Can we (Transcript)#^t002100|Energy Gang 21:00]])
 

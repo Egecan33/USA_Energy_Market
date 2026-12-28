@@ -93,6 +93,8 @@ It puts numbers on a policy question that is usually argued by slogan, and it na
   > if you cannot have any sort of response on that [[Computational Load|data center load]], then the amount of capacity you have to build to serve that is really large
 - Texas should pay for the attributes its grid needs, such as demand response or flexible thermal output, instead of punishing technologies for attributes it dislikes, Beaufils argues. (Olivier Beaufils, [[Energy Capital Podcast 2025-05-15 The Impact of Limiting Renewables in Texas with Olivier Beaufils (Transcript)#^t004514|Energy Capital Podcast 45:14]]; opinion, medium confidence)
   > rather than try to punish certain technologies for having attributes that we don't like
+- If data centers could be flexible for 1% of their energy use, 15 GW of data center demand could connect without new supply capacity, according to a [[Duke Energy|Duke]] University study by [[Tyler Norris]] and colleagues as Lewin recalls it. (Doug Lewin, [[Energy Capital Podcast 2025-05-15 The Impact of Limiting Renewables in Texas with Olivier Beaufils (Transcript)#^t002510|Energy Capital Podcast 25:10]]; number, medium confidence)
+  > If 1 % of the energy use of data centers were to be flexible, then 15 gigawatts of data center capacity could come online
 
 ## Numbers
 

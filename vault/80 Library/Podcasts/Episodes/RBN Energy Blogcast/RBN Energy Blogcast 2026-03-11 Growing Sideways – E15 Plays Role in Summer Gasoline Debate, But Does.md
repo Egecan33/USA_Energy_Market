@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] argues that wider [[E15 Gasoline|E15]] sales did not lift US [[Fuel Ethanol|ethanol]] use in 2025 and probably will not in 2026, because demand stayed near 900,000 barrels a day while record output went to exports.
+> [[RBN Energy|RBN]] argues that policies to widen [[E15 Gasoline|E15]] sales did not lift US [[Fuel Ethanol|ethanol]] use in 2025 and probably will not in 2026: demand stayed near 900,000 barrels a day, and most of the growth in record output was exported.
 
 [[RBN Energy Blogcast]] · 2026-03-11 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10790/combined.mp3) · [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)|Transcript]]
 
@@ -39,9 +39,9 @@ It separates two things that are often merged in [[E15 Gasoline|E15]] news: perm
 
 - [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000102|1:02]] **What [[E15 Gasoline|E15]] is and who may use it:** E15 is approved for most light vehicles from 2001 onward, but few stations sell it and several uses are banned.
 - [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000210|2:10]] **Vapor pressure rules in the Midwest:** Eight states gave up the E10 allowance, so both blends must meet the same summer limit.
-- [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000315|3:15]] **Emergency waiver and refinery logistics:** A nationwide waiver came on top of the state change and complicated the switch between winter and summer gasoline.
+- [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000315|3:15]] **Emergency waiver and refinery logistics:** A nationwide waiver came on top of the state change, and vapor pressure rules for only part of the country complicate the switch between winter and summer gasoline.
 - [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000416|4:16]] **The political bargain:** Biofuel groups want year-round E15 and refiners want [[Renewable Fuel Standard]] relief; a House council seeks a deal.
-- [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000531|5:31]] **What the 2025 data showed:** Domestic [[Fuel Ethanol|ethanol]] use stayed flat while record production went mostly to export.
+- [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000531|5:31]] **What the 2025 data showed:** Domestic [[Fuel Ethanol|ethanol]] use stayed flat, and most of the growth in record production was exported.
 - [[RBN Energy Blogcast 2026-03-11 Growing Sideways – E15 Plays Role in Summer Gasoline Debate, But Does (Transcript)#^t000745|7:45]] **Three reasons E15 stays small:** Small refiner uncertainty, driver habits and higher costs keep growth out of [[RBN Energy|RBN]]'s base case.
 
 ## Key Claims

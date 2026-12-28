@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Crux]] CEO Alfred Johnson says transferable tax credits opened clean energy finance to small projects and new technologies, survived the 2025 budget law intact, and will shift from wind and solar toward other credits by 2028.
+> [[Crux]] CEO Alfred Johnson says transferable tax credits opened clean energy finance to small projects and new technologies, survived the 2025 budget law intact, and will shift from wind and solar toward other credits by 2028 or 2029.
 
 [[Interchange Recharged]] · 2025-08-12 · Guests: [[Alfred Johnson]] (CEO and co-founder, Crux) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/eb379c49-a55e-441c-a553-94b2fed31faf.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-08-12 Transferable tax credits for renewable projects has created a $52 (Transcript)|Transcript]]
 
@@ -84,7 +84,7 @@ The interview explains in plain terms how the US moved from a [[Tax Equity|tax e
   > We've done transactions smaller than $100,000, and we've done transactions up to the hundreds of millions
 - Transferability gave nuclear, advanced manufacturing, critical minerals, biofuels and carbon capture access to capital that tax equity had not provided, and these credits are a growing share of the transfer market. (Alfred Johnson, [[Interchange Recharged 2025-08-12 Transferable tax credits for renewable projects has created a $52 (Transcript)#^t002314|Interchange Recharged 23:14]]; fact, medium confidence)
   > those other categories of credits are making up an increasingly large segment of the transferable credit market
-- The debt raised to build clean energy projects is a significant multiple of the money raised by selling their tax credits, which is why Crux has moved into development, construction and permanent financing. (Alfred Johnson, [[Interchange Recharged 2025-08-12 Transferable tax credits for renewable projects has created a $52 (Transcript)#^t002638|Interchange Recharged 26:38]]; fact, high confidence)
+- The debt raised to build clean energy projects is a significant multiple of the money raised by selling their tax credits, says Johnson, whose company Crux now also helps clients raise that debt. (Alfred Johnson, [[Interchange Recharged 2025-08-12 Transferable tax credits for renewable projects has created a $52 (Transcript)#^t002638|Interchange Recharged 26:38]]; fact, high confidence)
   > the debt capital that goes into building all of these projects is a significant multiple to the amount that is raised via the sale of tax credits
 - Johnson recalls that the [[Energy Information Administration|EIA]] expected average power prices across US grid operators to be about 7% higher in 2025 than in 2024, and says prices could rise by 20% or more in areas like [[PJM Interconnection|PJM]], which he reads as a [[Signal Energy|signal]] to build. (Alfred Johnson, [[Interchange Recharged 2025-08-12 Transferable tax credits for renewable projects has created a $52 (Transcript)#^t002748|Interchange Recharged 27:48]]; number, medium confidence)
   > average price increases across all of the [[Independent System Operator|ISOs]] in 2025 at about 7% higher than 2024

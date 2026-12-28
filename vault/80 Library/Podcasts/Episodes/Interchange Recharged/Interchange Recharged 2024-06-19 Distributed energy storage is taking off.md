@@ -64,7 +64,7 @@ It gives a short, usable checklist for judging a state as a market for customer-
   > the largest storage, the pencils for them is let's say 40 megawatts, they want to do 40
 - Cavan rates Texas as about the best state for building distributed storage, and New York as mixed: good on ownership and [[Interconnection|interconnection]], with municipal and county pushback on siting solar and storage. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001059|Interchange Recharged 10:59]]; opinion, medium confidence)
   > you see some pushback on the siding of you know, either solar or storage or both
-- A long-term owner of storage cannot build one-year or three-year state incentive programs into its expected revenue; predictable program structure matters more than a fixed price or a 20 to 30 year contract. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001059|Interchange Recharged 10:59]]; mechanism, high confidence)
+- A long-term owner of storage finds it hard to build one-year or three-year state incentive programs into its expected revenue; predictable program structure matters more than a fixed price or a 20 to 30 year contract. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001059|Interchange Recharged 10:59]]; mechanism, high confidence)
   > whether the base economics are predictable. And by predictable, I do not mean fixed
 - New York's [[Value of Distributed Energy Resources|value of distributed energy resources]] tariff helps developers because its basic structure has stayed the same for years even though some of the numbers in it change. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001200|Interchange Recharged 12:00]]; opinion, medium confidence)
   > the bones of that program have been essentially fixed for quite a while now
@@ -96,7 +96,7 @@ It gives a short, usable checklist for judging a state as a market for customer-
 ## Mental Models
 
 - **Can we build it, and does it pencil:** Judge a state for customer-sited storage in two steps. First ownership, siting, permitting and [[Interconnection|interconnection]]. Then whether base revenue is predictable and whether spare battery cycles can reach the wholesale market. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t000957|Interchange Recharged 9:57]])
-- **Predictable is not the same as fixed:** A long-term owner can work with changing values if the structure of a program stays in place. A generous program that ends after a year or three is worth less than a stable one with moving numbers. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001059|Interchange Recharged 10:59]])
+- **Predictable is not the same as fixed:** A long-term owner can work with changing values if the structure of a program stays in place. Incentive programs that last only one or three years are hard for such an owner to count on. (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001059|Interchange Recharged 10:59]])
 
 ## Predictions
 
@@ -105,7 +105,7 @@ It gives a short, usable checklist for judging a state as a market for customer-
 
 ## Disagreements
 
-- **Who should own industrial storage:** Industrial customers want a specialist to own and run the battery, so size limits on third-party ownership are out of date. Against: The assumption behind state carve-outs that customers above a few megawatts would want to own their systems (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001406|Interchange Recharged 14:06]])
+- **Who should own industrial storage:** Industrial customers almost always want Convergent to own the battery, so the assumption behind the size limits has not held in Cavan's experience. Against: The assumption behind state carve-outs that customers above a few megawatts would want to own their systems (Peter Cavan, [[Interchange Recharged 2024-06-19 Distributed energy storage is taking off (Transcript)#^t001406|Interchange Recharged 14:06]])
 
 ## Concepts
 

@@ -62,7 +62,7 @@ It is a compact baseline of what price reporters expected for 2026 just before t
   > It could be around 300,000 barrels per day, which means a larger portion of the global supply surplus will need to be stored elsewhere
 - Chinese gasoline and diesel demand may already have peaked or declined in 2025 as electric cars pass 50% of new sales and trucks use more [[Liquefied Natural Gas|LNG]]; petrochemical feedstock is what keeps total oil demand growing slightly. (Sambit Mohanty, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t000523|Oil Markets 5:23]]; fact, medium confidence)
   > While gasoline and diesel demand may have already peaked or declined in 2025
-- The Trump administration wants more US oil production and low oil prices at once. Mower thinks low prices matter most to Trump, and producers complain in [[Federal Reserve Bank of Dallas|Dallas Fed]] surveys that prices in the mid $50s are bad for business. (Jeff Mower, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t000625|Oil Markets 6:25]]; opinion, medium confidence)
+- The Trump administration wants more US oil production and low oil prices at once. Mower thinks low prices matter most to Trump, while some producers say in the [[Federal Reserve Bank of Dallas|Dallas Fed]] survey that prices in the mid $50s do not help their business. (Jeff Mower, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t000625|Oil Markets 6:25]]; opinion, medium confidence)
   > what Trump, I think wants more than anything is low prices, right?
 - US crude output is steady at about 13.5 million barrels a day, and S&P Global Energy analysts expect a small fall to 13.2 million in 2027, still above the 12.9 million of 2023. (Jeff Mower, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t000730|Oil Markets 7:30]]; forecast, medium confidence)
   > will drop a bit to 13.2 in 2027
@@ -76,7 +76,7 @@ It is a compact baseline of what price reporters expected for 2026 just before t
   > is anybody's guess at this moment
 - Russian Urals crude fell by nearly $15 a barrel against [[Dated Brent]] between late November and early December 2025, both at Russian ports and delivered to India, while flows to the usual buyers had not visibly changed. (John Morley, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t001457|Oil Markets 14:57]]; number, high confidence)
   > drop by nearly $15 per barrel versus data brand
-- New sanctions first change bargaining power: buyers of Russian crude can demand bigger discounts, and Morley expects those discounts may shrink again if buyers become comfortable in 2026. (John Morley, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t001457|Oil Markets 14:57]]; mechanism, medium confidence)
+- New sanctions first change bargaining power: buyers of Russian crude can demand bigger discounts, and Morley leaves open whether those discounts will shrink again in 2026 if buyers become comfortable. (John Morley, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t001457|Oil Markets 14:57]]; mechanism, medium confidence)
   > it always kind of changes the dynamic of the negotiating position
 - Diesel was much more volatile than crude in late 2025, because of sanctions, Ukrainian attacks on Russian refineries, a market that was already fairly tight and cold weather in the US. (Jeff Mower, [[Oil Markets 2025-12-12 Sanctions, tariffs and shifting trade flows a look at global oil markets in 2026 (Transcript)#^t001601|Oil Markets 16:01]]; fact, medium confidence)
   > it's very, very volatile diesel markets
@@ -179,3 +179,4 @@ It is a compact baseline of what price reporters expected for 2026 just before t
 - Did India, Turkey and China cut Russian crude or their fuel sales to Europe after the EU ban took effect?
 - If China's stock building slowed in 2026, where was the surplus stored and what did that do to prices?
 - Can a West African price hub form while one refinery supplies most of the volume?
+- Mower dates the legislation that limits large tankers on British Columbia's northern coast to 2015. Which law does he mean, and is the year right?

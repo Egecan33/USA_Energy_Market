@@ -55,7 +55,7 @@ It lays out the case that reliability advocates were taking to [[Federal Energy 
 
 ## Key Claims
 
-- The United States lost about 1% of its dispatchable generating capacity per year over the decade to 2025, because plants retired without dispatchable replacements, which Popik calls disorderly retirement. (Thomas Popik, [[C.O.B. Tuesday 2025-09-24 You Can’t Squeeze Blood Out Of A Stone Featuring Thomas Popik, Foundation for (Transcript)#^t001744|C.O.B. Tuesday 17:44]]; number, medium confidence)
+- The United States lost about 1% of its dispatchable generating capacity per year over the decade to 2025, because plants retired without dispatchable replacements, which Popik says regulators call disorderly retirement. (Thomas Popik, [[C.O.B. Tuesday 2025-09-24 You Can’t Squeeze Blood Out Of A Stone Featuring Thomas Popik, Foundation for (Transcript)#^t001744|C.O.B. Tuesday 17:44]]; number, medium confidence)
   > we've been losing about 1% per year of dispatchable capacity over the past decade
 - Flat US load hid the loss of dispatchable capacity: the country was drawing down an excess built before electricity markets existed, and Popik says that excess was essentially gone by 2024. (Thomas Popik, [[C.O.B. Tuesday 2025-09-24 You Can’t Squeeze Blood Out Of A Stone Featuring Thomas Popik, Foundation for (Transcript)#^t002239|C.O.B. Tuesday 22:39]]; mechanism, medium confidence)
   > when we got to the year 2024, we've essentially run through that excess capacity

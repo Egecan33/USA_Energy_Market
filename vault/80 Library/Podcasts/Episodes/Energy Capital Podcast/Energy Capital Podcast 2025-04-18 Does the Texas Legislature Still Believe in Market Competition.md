@@ -41,7 +41,7 @@ It gives a compact version of the market side in the 2025 Texas session, with th
 
 - [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000000|0:00]] **From doubling to tripling:** [[Electric Reliability Council of Texas|ERCOT]]'s new projections and the question whether the present market can respond.
 - [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000152|1:52]] **Bills that would change the market:** Lewin says three Senate bills would make it harder to add supply, while Anchía and Vegas agree every resource is needed.
-- [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|3:08]] **When new gas can arrive:** Vegas puts scaled thermal supply around 2029 and 2030; Lewin computes a gap of 34 GW.
+- [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|3:08]] **When new gas can arrive:** Vegas puts new thermal supply around 2029 and 2030; Lewin computes a gap of 34 GW.
 - [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000547|5:47]] **Bilateral contracts instead of subsidies:** Data centers can pay suppliers directly, which Lewin contrasts with the [[Texas Energy Fund]]'s bonus.
 - [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000709|7:09]] **Do lawmakers trust markets:** Lewin challenges conservative leaders to leave the market structure alone.
 
@@ -53,7 +53,7 @@ It gives a compact version of the market side in the 2025 Texas session, with th
   > very well suited to support the growth trajectories that we're seeing
 - Texas Senate Bills 819, 715 and 388 would make it harder for new generation to get online in ERCOT, according to Doug Lewin, who opposes them. (Doug Lewin, [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000152|Energy Capital Podcast 1:52]]; opinion, medium confidence)
   > make it harder for new generation sources to get online
-- New gas generation in ERCOT is expected at scale only around 2029 and 2030, because of normal construction time plus supply chain constraints, Pablo Vegas said in April 2025. (Pablo Vegas, [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|Energy Capital Podcast 3:08]]; forecast, high confidence)
+- New gas generation in ERCOT is expected mostly around 2029 and 2030, because of normal construction time plus supply chain constraints, Pablo Vegas said in April 2025. (Pablo Vegas, [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|Energy Capital Podcast 3:08]]; forecast, high confidence)
   > 2029 2030 that's when we're looking at getting more gas onto the system
 - If ERCOT load grows by 44 GW and at most about 10 GW of new gas arrives by 2030, some 34 GW must come from elsewhere, so limiting renewables would limit the Texas economy, in Doug Lewin's arithmetic. (Doug Lewin, [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000434|Energy Capital Podcast 4:34]]; opinion, medium confidence)
   > we might get 10 by 2030. Where's the other 34 coming from?
@@ -80,7 +80,7 @@ It gives a compact version of the market side in the 2025 Texas session, with th
 
 ## Predictions
 
-- [ ] More gas generation will reach the [[Electric Reliability Council of Texas|ERCOT]] system at scale in about 2029 and 2030, not earlier. **Deadline:** 2030. ([[Pablo Vegas]], [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|Energy Capital Podcast 3:08]])
+- [ ] More gas generation will reach the [[Electric Reliability Council of Texas|ERCOT]] system in about 2029 and 2030; Vegas first named 2028 to 2030, then the last two years. **Deadline:** 2030. ([[Pablo Vegas]], [[Energy Capital Podcast 2025-04-18 Does the Texas Legislature Still Believe in Market Competition (Transcript)#^t000308|Energy Capital Podcast 3:08]])
   > it's definitely in the 28 29 2030 years
 
 ## Disagreements

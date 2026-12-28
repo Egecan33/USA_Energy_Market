@@ -65,7 +65,7 @@ It shows where a chokepoint risk appears in product prices while near-term suppl
   > the crude oil feedstock shortage would likely impact September production
 - A supply crunch may bring export protection back in Asia: China's cargoes might not appear in August, Thailand's plans might not go through, and South Korea's permission to export at the previous year's volume could change. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000518|Oil Markets 5:18]]; forecast, low confidence)
   > we may see Asian exporters face the return of protectionism policies
-- Gasoil cargoes split in price by loading point in July 2026: those loaded inside the Strait of Hormuz reached a double-digit discount while those loaded outside moved to a double-digit premium. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000518|Oil Markets 5:18]]; number, medium confidence)
+- Gasoil cargoes split in price by loading point in July 2026: those loaded inside the Strait of Hormuz reached a double-digit discount while those loaded outside moved to a double-digit premium. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000518|Oil Markets 5:18]]; number, low confidence)
   > inside of Hermos cargoes reached a double digit discount and outside moved up to a double digit premium
 - The spread that signals gasoil arbitrage between Singapore and Europe widened from about minus $70 on July 6 to beyond minus $100 on July 15, 2026, which favors shipments to Europe but has to cover higher freight. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000619|Oil Markets 6:19]]; number, medium confidence)
   > that spread actually widened from minus 70s uh on July 6th
@@ -77,7 +77,7 @@ It shows where a chokepoint risk appears in product prices while near-term suppl
   > China's likely to keep inventories to fulfill domestic demand instead
 - Fewer Chinese gasoline exports would also remove demand, because some of the largest buyers in South and Southeast Asia are unwilling to pay too high a premium. (Rachelle Teo, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000836|Oil Markets 8:36]]; mechanism, medium confidence)
   > unwilling to pay too high a premium for gasoline cargoes, so fewer Chinese exports would mean players being taken out of the demand pool
-- Naphtha demand has some support from gasoline blending: Indonesia, Asia's largest buyer of lower octane gasoline, was showing interest in prompt cargoes in July 2026. (Joshua Ong, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000942|Oil Markets 9:42]]; mechanism, medium confidence)
+- Naphtha demand could get some support from gasoline blending: Indonesia, Asia's largest buyer of lower octane gasoline, was showing interest in prompt cargoes in July 2026. (Joshua Ong, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000942|Oil Markets 9:42]]; mechanism, medium confidence)
   > Indonesia, the largest buyer of lower octane gasoline in Asia
 - Asian naphtha is very vulnerable because the region relies on Middle Eastern supply and Russian naphtha has become dearer after Ukrainian strikes on refineries, though crackers have already cut run rates, which could moderate demand. (Joshua Ong, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t001043|Oil Markets 10:43]]; mechanism, medium confidence)
   > crackers have already lowered run rates since the start of the war
@@ -107,8 +107,8 @@ It shows where a chokepoint risk appears in product prices while near-term suppl
 
 ## Mental Models
 
-- **Two prices for one fuel:** When a chokepoint is at risk, the same product splits into two markets by loading point. The gap between the inside discount and the outside premium can serve as a running measure of how the market prices passage. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000518|Oil Markets 5:18]])
-- **The exporter's home-supply test:** Good margins do not guarantee exports. A government first asks whether crude supply covers domestic needs, so forecast its product exports from its crude security before looking at margins. (Rachelle Teo, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000836|Oil Markets 8:36]])
+- **Two prices for one fuel:** When a chokepoint is at risk, the same product splits into two markets by loading point. Inference by the note writer: the gap between the inside discount and the outside premium can serve as a running measure of how the market prices passage. (Wanda Wang, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000518|Oil Markets 5:18]])
+- **The exporter's home-supply test:** Good margins do not guarantee exports. Market participants told [[S&P Global Commodity Insights|Platts]] that Beijing's choice depends on how it views its crude supply. Inference by the note writer: look at a government's crude security before margins when forecasting its product exports. (Rachelle Teo, [[Oil Markets 2026-07-23 Asian refined products markets in focus as Strait of Hormuz uncertainty returns (Transcript)#^t000836|Oil Markets 8:36]])
 
 ## Predictions
 
@@ -145,4 +145,5 @@ It shows where a chokepoint risk appears in product prices while near-term suppl
 - Will China restrict clean product exports from August 2026 to protect domestic supply?
 - How long will the price gap last between cargoes loaded inside and outside the strait?
 - Will Russia's export ban be extended beyond July 2026?
+- Did the gasoil split between inside and outside cargoes come with the reclosure of the strait? The transcript has Wang say it came when the strait was 'reopened', while the context is the return of hostilities.
 - Would a disruption at Bab al-Mandab close the arbitrage from Asia to Europe?

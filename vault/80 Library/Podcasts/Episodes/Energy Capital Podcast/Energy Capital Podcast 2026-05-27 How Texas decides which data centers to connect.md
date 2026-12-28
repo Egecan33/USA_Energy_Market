@@ -129,7 +129,7 @@ Anyone with a Texas [[Large Load|large load]] project needs three separate answe
 
 - [ ] [[Electric Reliability Council of Texas|ERCOT]]'s [[Batch Zero|batch zero]], through regional planning comments and board approval, will finish in September 2027, or in December 2027 if later years are studied in more detail. **Deadline:** 2027-12-31. (Tiffany Wu, [[Energy Capital Podcast 2026-05-27 How Texas decides which data centers to connect (Transcript)#^p0057|Energy Capital Podcast ¶57]])
   > It was either gonna be September twenty twenty seven or it’s December twenty twenty seven
-- [ ] The ERCOT board will approve the batch zero revision request at its June 1, 2026 meeting. **Deadline:** 2026-06-30. (Tiffany Wu, [[Energy Capital Podcast 2026-05-27 How Texas decides which data centers to connect (Transcript)#^p0020|Energy Capital Podcast ¶20]])
+- [ ] The ERCOT board will approve the batch zero revision request at its June 1, 2026 meeting. **Deadline:** 2026-06-01. (Tiffany Wu, [[Energy Capital Podcast 2026-05-27 How Texas decides which data centers to connect (Transcript)#^p0020|Energy Capital Podcast ¶20]])
   > which I assume they will approve, the revision request
 - [ ] ERCOT's batch one, the round after batch zero, will not start until about spring 2027. **Deadline:** 2027-06-30. (Tiffany Wu, [[Energy Capital Podcast 2026-05-27 How Texas decides which data centers to connect (Transcript)#^p0079|Energy Capital Podcast ¶79]])
   > batch one won’t get started until I think the spring of twenty twenty seven or something like that

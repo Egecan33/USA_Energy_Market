@@ -82,11 +82,11 @@ It offers a reusable method for a real gap in the data: much of the new Texas pi
 ## Mental Models
 
 - **See the hidden pipe through its neighbors:** When an asset does not report, look at what it touches. A price move at the constrained hub, new points in the databases of connected interstate lines and higher flow at the far end together show that it is running. Each sign is partial; agreement between them is the evidence. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000316|RBN Energy Blogcast 3:16]])
-- **New capacity can move the source, not the total:** A pipeline that ends in a constrained area does not raise deliveries until the next section is expanded. Until then, producers at both ends compete for the same space, so compare total outflow with the split between sources. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000424|RBN Energy Blogcast 4:24]])
+- **New capacity can move the source, not the total:** A pipeline that ends in a constrained area does not raise deliveries until the next section is expanded. Until then, producers in different parts of the region that feed the same line compete for its space, so compare total outflow with the split between sources. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000424|RBN Energy Blogcast 4:24]])
 
 ## Predictions
 
-- [ ] [[Waha Hub|Waha]] gas prices have likely seen the last of negative averages for years to come, because of the capacity opened in 2026 and more to follow. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
+- [ ] [[Waha Hub|Waha]] gas prices have likely seen the last of negative prices for years to come, because of the capacity opened in 2026 and more to follow. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
   > the basin has likely seen the last of negative prices for years to come
 - [ ] [[Transcontinental Gas Pipe Line|Transco]]'s [[Southeast Supply Enhancement]] will enter service in the second half of 2027. **Deadline:** 2027-12-31. (Lindsay Schneider, [[RBN Energy Blogcast 2026-09-21 Wise Up – How Pipeline Flow Data Can Help You Pull Meaning from Complex (Transcript)#^t000533|RBN Energy Blogcast 5:33]])
   > is due online in the second half of 2027

@@ -83,6 +83,8 @@ The interview separates two shocks that are often merged: an oil disruption that
   > It's almost all repairing what we have, upgrading what we have. Very little of it is building new capacity
 - Placing supply close to load, behind the meter, is emerging as an answer to delivery limits, but it does not remove the physical bottlenecks on moving large amounts of new power, Ernest Moniz says. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t002425|Energy Evolution 24:25]]; opinion, medium confidence)
   > we are seeing new solutions develop in which supply is located very close to the load, behind the meter
+- Europe's strong move to renewables in recent years has helped dampen the effect of the 2026 natural gas crisis there, Ernest Moniz says, which is one reason he expects the energy security lesson to have some impact this time. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000913|Energy Evolution 9:13]]; mechanism, medium confidence)
+  > strong move to renewables over the last years has helped dampen the impacts of especially the gas, natural gas crisis
 
 ## Numbers
 
@@ -103,7 +105,7 @@ The interview separates two shocks that are often merged: an oil disruption that
 ## Mental Models
 
 - **Flow shock or capacity shock:** A blocked route recovers soon after it reopens. Destroyed equipment does not. Sort each part of a supply crisis into one or the other before judging how long high prices will last. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000538|Energy Evolution 5:38]])
-- **Climate, security and affordability as one conversation:** A policy judged on only one of the three will meet the other two later. Fuel shocks and extreme weather both reach consumers through their bills, which gives the three a common measure. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001122|Energy Evolution 11:22]])
+- **Climate, security and affordability as one conversation:** Think of climate, security, equity and affordability as one conversation and not as separate ideas. Consumers feel the war's fuel shock directly, and more of them connect global warming with extreme weather that costs money today. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001122|Energy Evolution 11:22]])
 - **Onesies and twosies against an order book:** Building one or two units of a new technology proves little about scale. Look for a grouped order large enough to justify a supply chain, and for someone able to carry the cost risk of the first units. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001802|Energy Evolution 18:02]])
 
 ## Predictions

@@ -37,7 +37,7 @@ Mark Christie, two months into his time as [[Federal Energy Regulatory Commissio
 
 ## Why It Matters
 
-It sets out a sitting chairman's concrete test for transmission incentives and names formula rates with a [[Presumption of Prudence|presumption of prudence]] as the larger problem for consumers. That gives readers a way to judge later [[Federal Energy Regulatory Commission|FERC]] orders on incentives. These are Christie's own long-held views, first formed as a Virginia regulator and stated in concurrences; the interview does not claim that a majority of the commission shares them, and nobody on air makes the case for incentives.
+It sets out a sitting chairman's concrete test for transmission incentives and names formula rates with a [[Presumption of Prudence|presumption of prudence]], which sit outside the incentive statute, as one of the biggest incentives of all. That gives readers a way to judge later [[Federal Energy Regulatory Commission|FERC]] orders on incentives. These are Christie's own long-held views, first formed as a Virginia regulator and stated in concurrences; the interview does not claim that a majority of the commission shares them, and nobody on air makes the case for incentives.
 
 ## Episode Map
 
@@ -80,7 +80,7 @@ It sets out a sitting chairman's concrete test for transmission incentives and n
 
 ## Mental Models
 
-- **Look at who carries the burden of proof:** The same transmission charge can be lightly or strictly reviewed depending on whether the utility must prove its cost was prudent or a challenger must prove it was not. Check that rule, and who can afford to contest it, before trusting that a rate was reviewed. (Mark Christie, [[Public Power Now 2025-03-24 FERC Chairman Mark Christie Discusses Priorities, Details Concerns Tied to (Transcript)#^t000702|Public Power Now 7:02]])
+- **Look at who carries the burden of proof:** The same transmission charge can be lightly or strictly reviewed depending on whether the utility must prove its cost was prudent or a challenger must prove it was not. At [[Federal Energy Regulatory Commission|FERC]] that burden falls on challengers, and consumer advocates rarely have the resources to carry a case there. (Mark Christie, [[Public Power Now 2025-03-24 FERC Chairman Mark Christie Discusses Priorities, Details Concerns Tied to (Transcript)#^t000702|Public Power Now 7:02]])
 
 ## Disagreements
 

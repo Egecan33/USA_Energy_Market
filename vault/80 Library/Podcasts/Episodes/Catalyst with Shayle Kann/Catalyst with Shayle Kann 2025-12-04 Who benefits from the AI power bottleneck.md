@@ -86,6 +86,8 @@ Statements about AI power demand reach planners, regulators and investors mostly
   > energy prices actually aren't supportive of building new gas plants, which may or may not be true
 - US [[Liquefied Natural Gas|LNG]] exporters lose if data center power demand lifts domestic gas prices, since their model is to buy cheap US gas and sell it into dearer Asian or European markets, and new gas plants compete for the same supply. (Shanu Mathew, [[Catalyst with Shayle Kann 2025-12-04 Who benefits from the AI power bottleneck (Transcript)#^t002820|Catalyst with Shayle Kann 28:20]]; mechanism, high confidence)
   > the ARB gets less interesting if domestic gas prices rise
+- Gas producers may have reason to talk down demand, Mathew suggests while thinking aloud: if everyone chases a glut, the extra production keeps a lid on prices that producers want to see rise. (Shanu Mathew, [[Catalyst with Shayle Kann 2025-12-04 Who benefits from the AI power bottleneck (Transcript)#^t003021|Catalyst with Shayle Kann 30:21]]; mechanism, medium confidence)
+  > bring on more production that actually keeps a lid on your prices when you want prices to be rising
 - By late 2025 investors had moved from asking where AI power demand comes from to asking whether about half a trillion dollars a year of spending earns a positive return, and whether AI would grow as fast without constraints. (Shanu Mathew, [[Catalyst with Shayle Kann 2025-12-04 Who benefits from the AI power bottleneck (Transcript)#^t003318|Catalyst with Shayle Kann 33:18]]; opinion, medium confidence)
   > which is on the order of half a trillion dollars now a year is that generating positive ROIC
 

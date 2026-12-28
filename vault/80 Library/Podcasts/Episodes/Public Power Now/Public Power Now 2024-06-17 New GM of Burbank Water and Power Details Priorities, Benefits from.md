@@ -37,7 +37,7 @@ Mandip Samra, who became general manager of Burbank Water and Power in May 2024 
 
 ## Why It Matters
 
-It shows how a small [[Public Power Utility|municipal utility]] outside the [[California Independent System Operator|California ISO]] sees the same pressures as larger ones, with fewer options: it plans around Los Angeles's transmission and must spread its contracts with care. The battery is a pilot in size, so read it as a learning exercise, not as evidence on [[Long-Duration Energy Storage|long-duration storage]] economics.
+It shows how a small [[Public Power Utility|municipal utility]] outside the [[California Independent System Operator|California ISO]] sees the same pressures as larger ones: it plans around Los Angeles's transmission and must spread its contracts with care. The battery is a pilot in size, so read it as a learning exercise, not as evidence on [[Long-Duration Energy Storage|long-duration storage]] economics.
 
 ## Episode Map
 
@@ -50,7 +50,7 @@ It shows how a small [[Public Power Utility|municipal utility]] outside the [[Ca
 
 ## Key Claims
 
-- Burbank Water and Power's iron flow battery, commissioned in May 2024, is rated at 75 kW, connected directly to a 265 kW solar array on its campus, and holds six to eight hours of charge. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t000634|Public Power Now 6:34]]; fact, high confidence)
+- Burbank Water and Power's iron flow battery, whose commissioning was announced in late May 2024, is rated at 75 kW, connected directly to a 265 kW solar array on its campus, and holds six to eight hours of charge. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t000634|Public Power Now 6:34]]; fact, high confidence)
   > that iron flow battery, which is 75 kilowatts, is directly connected to that solar array
 - Burbank bought its long-duration battery largely to learn how to operate one and to move campus solar output into peak and super-peak hours based on energy prices. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t000634|Public Power Now 6:34]]; mechanism, high confidence)
   > we can store the energy there for that long and use it during the super peak and peak hours
@@ -62,7 +62,7 @@ It shows how a small [[Public Power Utility|municipal utility]] outside the [[Ca
   > We are part of our Los Angeles balancing authority
 - Burbank's 2024 [[Integrated Resource Plan|integrated resource plan]] also supports investment in a [[Small Modular Reactor|small modular reactor]] outside California, possibly with partners, where the utility has transmission. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001045|Public Power Now 10:45]]; fact, high confidence)
   > investment in a small modular reactor outside the state of California
-- Renewable energy prices offered to Burbank rose 2 to 2.5 times between 2019 and mid-2024, and several projects under negotiation fell through after COVID, which Samra expects to lead to rate increases. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001250|Public Power Now 12:50]]; number, medium confidence)
+- Renewable energy prices offered to Burbank rose 2 to 2.5 times between 2019 and mid-2024, and a lot of projects under negotiation fell through after COVID, which Samra expects to lead to rate increases. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001250|Public Power Now 12:50]]; number, medium confidence)
   > we're seeing two to two and a half fold increase in renewable costs
 - Supply chain, labor and [[Interconnection Queue|interconnection queue]] problems in every balancing authority add years of delay to new resources, which makes it hard to meet both renewable mandates and energy needs. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001250|Public Power Now 12:50]]; opinion, medium confidence)
   > you just have years of delays, which makes it a challenge to really meet
@@ -72,8 +72,10 @@ It shows how a small [[Public Power Utility|municipal utility]] outside the [[Ca
   > Do I focus on uh hydrogen for that? Do I look to redo that resource?
 - One of Burbank's solar resources can drop from 40 MW to zero within an hour under cloud cover, an example the utility used to explain resource trade-offs to its stakeholders. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001454|Public Power Now 14:54]]; number, high confidence)
   > goes down from 40 megawatts all the way down to zero in a matter of one hour
-- A small utility should spread its resources by technology, location and contract length, so that a cloudy day, a fire on a transmission path or a cluster of contract expiries does not remove many of them together. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001555|Public Power Now 15:55]]; mechanism, high confidence)
+- A utility should spread its resources by technology, location and contract length, so that a cloudy day, a fire on a transmission path or a cluster of contract expiries does not remove many of them together. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001555|Public Power Now 15:55]]; mechanism, high confidence)
   > You don't want them to all expire at the same time
+- California's Senate Bill 350, passed in 2015, talks about diversifying resources, Samra says, so a utility cannot rely on solar or wind alone and also has to look at geothermal, biomass, landfill gas and solar with batteries. (Mandip Samra, [[Public Power Now 2024-06-17 New GM of Burbank Water and Power Details Priorities, Benefits from (Transcript)#^t001454|Public Power Now 14:54]]; fact, medium confidence)
+  > one of the things it talks about is diversification of resources
 
 ## Numbers
 

@@ -69,7 +69,7 @@ It is a compact statement of the independent power producers' position in spring
   > there is still going to be a substantial need for natural gas fired or other dispatchable generation
 - Policy that swings every two or four years makes 30-year power plant investments very difficult, so generators value stable rules. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001454|The POWER Podcast 14:54]]; opinion, medium confidence)
   > The pendulum going too far one direction or the other every two or four years
-- EPSA told [[Environmental Protection Agency|EPA]] that [[Carbon Capture and Storage|carbon capture]] was not ready as a compliance standard for its power plant rule: it had been tried on coal units but never deployed on natural gas units, and not at large scale. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001700|The POWER Podcast 17:00]]; opinion, medium confidence)
+- EPSA told [[Environmental Protection Agency|EPA]] that [[Carbon Capture and Storage|carbon capture]] was not ready as a compliance standard for its power plant rule: it had been tried on coal units but never deployed on natural gas units, and not at large scale. He adds that EPSA members do not oppose the technology: some invested in Petra Nova, which he calls the only US capture project that was functional, and some take part in [[US Department of Energy|Department of Energy]] programs. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001700|The POWER Podcast 17:00]]; opinion, medium confidence)
   > It's not been deployed to natural gas units before, it's been attempted on coal facilities before
 - EPA's April 2024 carbon rule could have a perverse effect: by limiting how much plants can run, it may make higher-emitting, less efficient units run more than cleaner, more efficient ones. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001800|The POWER Podcast 18:00]]; mechanism, medium confidence)
   > having units that are higher emitting and lower efficient run more than lower emitting, higher efficient units
@@ -101,6 +101,8 @@ It is a compact statement of the independent power producers' position in spring
 
 - [ ] [[Environmental Protection Agency|EPA]]'s April 2024 power plant rules will be challenged in court. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001800|The POWER Podcast 18:00]])
   > now we are certain that litigation will follow as a result of the publication of the rule
+- [ ] EPA will return in 2025 to the part of its power plant rule for existing resources that it dropped from the April 2024 version. **Deadline:** 2025-12-31. (Todd Snitchler, [[The POWER Podcast 2024-05-14 161. How Regulatory Burdens and Misguided Incentives Are Degrading Power (Transcript)#^t001555|The POWER Podcast 15:55]])
+  > I think they're going to come back to that in 2025
 
 ## Disagreements
 

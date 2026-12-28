@@ -46,7 +46,7 @@ The paper describes a system [[Google]] runs in production to move delay-toleran
 
 The optimizer minimizes a weighted sum of expected carbon and daily power peaks. It must keep each cluster's daily flexible work constant, respect circuit breaker and contract limits, and miss the daily work target no more than about one day a month. That reliability rule means planning on the 97th percentile of demand, so clusters with less predictable load can be shaped less.
 
-The results are modest. In two example clusters, [[Load Flexibility|flexible load]] fell by about half in peak carbon hours, but total power fell about 8%, for six hours in one and three in the other. In a randomized experiment on one campus from February 2021, average cluster power fell 1-2% in the highest-carbon hours. The paper gives no figure for emissions avoided.
+The results are modest. In one example cluster [[Load Flexibility|flexible load]] fell by about half in peak carbon hours, and in a second the capacity curve fell by almost half, but total power fell only about 8%, for six hours in the first and three in the second. In a randomized experiment on one campus from February 2021, average cluster power fell 1-2% in the highest-carbon hours. The paper gives no figure for emissions avoided.
 
 All the authors work for Google, which funded the study. They present the method as easy for other operators to adopt and say shifting work between locations comes next.
 
@@ -72,7 +72,7 @@ System description with operational data. Daily pipelines forecast cluster load 
   > cannot be violated more often than one day per month when
 - In example cluster X, the curve cut flexible load by roughly 50% in peak carbon hours, but total power fell only 8%, for about six hours. [[Effective Spare Capacity|Spare capacity]] held for forecast error put the curve about 18% above average load. (p. 9)
   > driving an 8% drop in power during the hours with peak carbon
-- Predictable load is worth more. In example cluster Y, less certain forecasts put the curve about 33% above average load. The cut in flexible load was almost as deep and power also fell roughly 8%, but for three hours and not six, so the carbon benefit was smaller. (p. 9)
+- Predictable load is worth more. In example cluster Y, less certain forecasts put the curve about 33% above average load. The curve itself still dropped by almost 50% in peak carbon hours and power also fell roughly 8%, but for three hours and not six, so the carbon benefit was smaller. (p. 9)
   > average value of the VCC is about 33% higher than the average
 - Google's load is predictable a day ahead in total. Median errors for inflexible use, total reservations and the reservations-to-usage ratio are under 10% for more than 90% of clusters. Daily flexible use has larger errors, and rare cases with very high errors, where shaping was inactive or ineffective, were left out of the chart. (p. 9)
   > are smaller than 10% for more than 90% of the clusters.
@@ -88,7 +88,7 @@ System description with operational data. Daily pipelines forecast cluster load 
 ## Mental Models
 
 - **Shape the limit, not the job:** [[Google]] does not decide when each job runs. It lowers the hourly capacity the scheduler may use and lets the queue do the rest. The grid side and the computing side meet in one number per hour, so either can change without redesigning the other.
-- **From [[Load Flexibility|flexible load]] to total power:** A deep cut in flexible load becomes a small cut in total power, because most load does not move. In the examples a 50% cut in flexible load gave 8% less power, and across a whole campus the average was 1-2% in the targeted hours. A flexibility claim should say which of these it means.
+- **From [[Load Flexibility|flexible load]] to total power:** A deep cut in flexible load becomes a small cut in total power. The likely reason is that much of the load does not move (miner's inference; the paper does not state the flexible share). In one example cluster a 50% cut in flexible load gave 8% less power, and across a whole campus the average was 1-2% in the targeted hours. A flexibility claim should say which of these it means.
 - **Forecast error uses up flexibility:** Capacity must cover the 97th percentile of demand to keep the service promise. The wider the forecast error, the higher the limit sits above real load and the less it can bind. Better prediction therefore creates more usable flexibility from the same jobs.
 
 ## Limitations

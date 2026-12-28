@@ -24,7 +24,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[S&P Global Commodity Insights|Platts]] reporters explain why the UK's Lindsey refinery failed in June 2025 while margins held up: it was small and geared to gasoline, in a market short of diesel and jet and facing carbon costs and new rivals abroad.
+> [[S&P Global Commodity Insights|Platts]] reporters discuss what may have left the UK's Lindsey refinery exposed when it filed for insolvency in June 2025: a tilt to gasoline in a market short of diesel and jet, carbon costs and new rivals abroad.
 
 [[Oil Markets]] · 2025-07-17 · Guests: [[Elza Turner]] (Refinery reporter, S&P Global Commodity Insights), [[Kelly Norways]] (Downstream news reporter, S&P Global Commodity Insights) · [Listen](https://globaloil.libsyn.com/second-uk-refinery-collapse-puts-focus-on-survivors) · [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)|Transcript]]
 
@@ -32,13 +32,13 @@ updated: '2026-12-28'
 
 Gary Clark of [[S&P Global Commodity Insights|Platts]] asks two colleagues, refinery reporter Elza Turner and downstream reporter Kelly Norways, what the insolvency of the UK's 108,000 barrel a day Lindsey refinery means. It filed on 29 June 2025, less than half a year after Grangemouth in Scotland began to shut. Turner says the filing surprised the government too, and that it was odd because Lindsey had just finished maintenance. Retail fuel supply was briefly disrupted and the plant was still in some stage of operation.
 
-Norways puts it in a longer trend. A closure would leave four UK refineries in a country that already imports about half its diesel and two-thirds of its [[Jet Fuel|jet fuel]]. Lindsey was exposed because it leaned toward gasoline, which the UK exports. Survivors are investing: Fawley in diesel, and Stanlow $1.2 billion to cut emissions by 95%. She calls that a gamble, since refiners pay carbon costs on only 40% of emissions today and rely on the government to protect them from cheaper, dirtier imports.
+Norways puts it in a longer trend. A closure would leave four UK refineries in a country that already imports about half its diesel and two-thirds of its [[Jet Fuel|jet fuel]]. One reason Lindsey may have been more exposed is that it leaned toward gasoline, which the UK exports. Survivors are investing: Fawley in diesel, and Stanlow $1.2 billion to cut emissions by 95%. She calls that a gamble, since refiners pay carbon costs on only 40% of emissions today and rely on the government to protect them from cheaper, dirtier imports.
 
 Competition comes from Dangote in Nigeria, new plants in the Middle East and China, and about seven expansions in India. Turner sees no obvious further European closures for the moment, while the longer trend is contraction as fuel demand falls. Platts expected third-quarter cracks of about $13 a barrel for gasoline and $15 for diesel, both $2 above the year before, and early closures would help those who stay. Size, petrochemical links and a product mix that fits local demand favour survival. Norways ends with a caution: demand policy, such as engine phase-out dates, keeps changing.
 
 ## Why It Matters
 
-It shows that a refinery can fail in a year of reasonable margins if its product mix and scale are wrong, which is a useful test for older plants elsewhere. It also names the variables to follow: diesel and jet import dependence, carbon cost relief, and how fast new capacity east of Suez arrives.
+It suggests that product mix and scale can leave a refinery exposed even in a year of reasonable margins, a useful test for older plants elsewhere, although the reporters do not settle why Lindsey failed and one calls it confusing. It also names the variables to follow: diesel and jet import dependence, carbon cost relief, and how fast new capacity east of Suez arrives.
 
 ## Episode Map
 
@@ -55,9 +55,9 @@ It shows that a refinery can fail in a year of reasonable margins if its product
   > 108,000 barrels per day Lindsay refinery, which filed for insolvency on June the 29th
 - If Lindsey closes, the UK will have four refineries left, continuing a long decline in which Milford Haven and Coryton had already shut and Lindsey itself had halved its capacity under TotalEnergies. (Kelly Norways, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000325|Oil Markets 3:25]]; fact, high confidence)
   > that would leave behind just four refineries in the UK
-- Before Lindsey's failure the UK already imported about 50% of its diesel and roughly two-thirds of its [[Jet Fuel|jet fuel]], so each closure raises its need for foreign [[Middle Distillate|middle distillate]]. (Kelly Norways, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000426|Oil Markets 4:26]]; number, high confidence)
+- Before Lindsey's failure the UK already imported about 50% of its diesel and roughly two-thirds of its [[Jet Fuel|jet fuel]], so each closure raises its need for foreign [[Middle Distillate|middle distillate]]; imports had jumped to record levels in the months before this July 2025 episode. (Kelly Norways, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000426|Oil Markets 4:26]]; number, high confidence)
   > already the UK was importing about 50% of its diesel and roughly two-thirds of its jet supply
-- Lindsey was more exposed than other UK plants partly because it was geared toward gasoline, which the UK exports on a net basis, while the country is short of diesel and jet fuel. (Kelly Norways, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000426|Oil Markets 4:26]]; mechanism, medium confidence)
+- Lindsey may have been more exposed than other UK plants partly because it was geared toward gasoline, which the UK exports on a net basis, while the country is short of diesel and jet fuel. (Kelly Norways, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000426|Oil Markets 4:26]]; mechanism, medium confidence)
   > it was kind of geared towards gasoline, which we export as a country on a net basis
 - Postponed maintenance is one sign that a refinery may close, because the work is expensive; Lindsey's insolvency was confusing because it said it had finished maintenance earlier in 2025. (Elza Turner, [[Oil Markets 2025-07-17 Second UK refinery collapse puts focus on survivors (Transcript)#^t000946|Oil Markets 9:46]]; mechanism, medium confidence)
   > One sign to look for is if refineries uh postpone maintenance because maintenance is quite an expensive undertaking

@@ -99,6 +99,10 @@ It shows a restructured state adding central planning after advocates argued tha
   > I’m not convinced we ever needed to or should be talking about climate right now
 - A requirement that data centers bring their own new clean energy was considered for the 2025 Illinois act and dropped because it was slowing the whole bill. (John Delurey, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0174|Volts ¶174]]; fact, high confidence)
   > It became clear that this was bogging down the momentum of the full bill
+- The 2025 Illinois act adds storage to the state's low-income solar program, Illinois [[Solar for All Termination|Solar for All]], so that a site such as a food pantry can become a resilience hub and potentially earn money from its battery through the virtual power plant. (John Delurey, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0113|Volts ¶113]]; fact, high confidence)
+  > Now we have this opportunity to follow all of these successful low-income solar projects with storage
+- The 2025 Illinois act also improves the state's compensation framework for interveners, which Delurey calls a small but significant change. (John Delurey, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0117|Volts ¶117]]; fact, medium confidence)
+  > we improve our intervener compensation framework in Illinois
 
 ## Numbers
 
@@ -122,7 +126,7 @@ It shows a restructured state adding central planning after advocates argued tha
 
 ## Mental Models
 
-- **Goals without a pilot:** A state can have targets for renewables, closures and bills and still have nobody responsible for making them fit together. In a [[Electricity Restructuring|restructured market]], someone has to fly the plane; Illinois gives that seat to its regulator so policy can adjust between big laws. (Kady McFadden, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0050|Volts ¶50]])
+- **Goals without a pilot:** A state can have many energy goals and still have no one flying the plane. Instead of relying on a giant bill every three to four years, Illinois gives its regulator a planning role so that policy can adjust between big laws. (Kady McFadden, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0050|Volts ¶50]])
 - **Market carrots tuned by a plan:** A restructured state cannot order plants, but it can model the least-cost portfolio and then adjust incentives and procurement to move private developers toward it. Planning steers the market instead of replacing it. (John Delurey, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0032|Volts ¶32]])
 - **Ship the simple version first:** To avoid getting stuck at the regulator, start with a fixed daily schedule for batteries and solar that already exist, and build the full [[Virtual Power Plant|virtual power plant]] tariff while the simple program delivers savings. (John Delurey, [[Volts 2025-12-03 How Illinois passed its third big clean-energy bill in a decade (Transcript)#^p0090|Volts ¶90]])
 
@@ -204,5 +208,5 @@ It shows a restructured state adding central planning after advocates argued tha
 - Will the first state plan keep the 2030 fossil closure schedule or recommend delays?
 - How far can the commission go in signing full power purchase agreements, given bill text its supporters call ambiguous?
 - What happens politically if bills keep rising for two or three years after an act that was sold on affordability?
-- What would it cost Illinois to leave [[PJM Interconnection|PJM]] and [[Midcontinent Independent System Operator|MISO]], and who would carry the existing transmission obligations?
+- What would Illinois gain or lose with a single-state grid operator, compared with staying split between [[PJM Interconnection|PJM]] and [[Midcontinent Independent System Operator|MISO]]?
 - Who will pay for transmission built for data centers under the planned second bill?

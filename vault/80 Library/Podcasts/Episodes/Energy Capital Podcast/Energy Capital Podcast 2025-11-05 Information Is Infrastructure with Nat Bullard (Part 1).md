@@ -37,7 +37,7 @@ Doug Lewin talks with Nat Bullard, co-founder of [[Halcyon]], a company that sel
 
 ## Why It Matters
 
-The gap between 22 and 78 GW in the same state, both official, shows how much a [[Long-Term Load Forecast|load forecast]] reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from approved filings are verified but trail the market, so a comparison based on them flatters new gas. [[Halcyon]] sells this kind of data, and Bullard is its co-founder.
+The gap between 22 and 78 GW in the same state, both official, shows how much a [[Long-Term Load Forecast|load forecast]] reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from regulatory filings are verified but run below what buyers are now being quoted, so a comparison based on them may understate the cost of new gas. [[Halcyon]] sells this kind of data, and Bullard is its co-founder.
 
 ## Episode Map
 
@@ -95,12 +95,12 @@ The gap between 22 and 78 GW in the same state, both official, shows how much a 
 | Average disclosed [[Combined-Cycle Gas Turbine\|combined-cycle plant]] cost | over 2,000 | $/kW | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416\|Energy Capital Podcast 34:16]] |
 | Disclosed [[Combustion Turbine\|combustion turbine]] plant cost | 1,200 to 1,400 | $/kW | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416\|Energy Capital Podcast 34:16]] |
 | Share of world vehicles made in China | about 40 | percent | 2025 | China | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002340\|Energy Capital Podcast 23:40]] |
-| BYD share of Singapore car market | 0.1 | percent | 2021-12 | Singapore | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002903\|Energy Capital Podcast 29:03]] |
+| BYD share of the Singapore car market, less than four years before it became the country's largest single car brand | 0.1 | percent | 2021-12 | Singapore | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002903\|Energy Capital Podcast 29:03]] |
 
 ## Mental Models
 
 - **Two official forecasts, one reality:** When two bodies publish different forecasts of the same thing, neither is simply wrong; each serves a purpose. Ask what each forecaster gains from the number, then track approved energizations and studies to see which one has to expand or contract. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]])
-- **Revealed cost versus quoted cost:** Costs disclosed to a regulator are verified but lag, and quotes are current but unverified. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]])
+- **Revealed cost versus quoted cost:** Costs disclosed to a regulator are verified, and quotes are higher but nobody will put them on record. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]])
 - **Well priced and less well priced information:** Facts everybody already knows, like the cost of a solar module, add little. Value lies in adjacent facts that few have noticed, such as trade flows of Chinese modules into Africa. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001957|Energy Capital Podcast 19:57]])
 
 ## Predictions
@@ -159,6 +159,6 @@ The gap between 22 and 78 GW in the same state, both official, shows how much a 
 ## Open Questions
 
 - How much of the 78 GW in the transmission providers' forecast is the same compute counted at more than one site?
-- How far below current quotes are the disclosed gas plant costs, and how long is the lag?
+- How far below current quotes are the disclosed gas plant costs?
 - Which resources would replace a [[Combined-Cycle Gas Turbine|combined-cycle plant]] that costs $2,500 per kW, and at what level of reliability?
 - Will other states adopt a rule that forces developers to disclose duplicate load requests?

@@ -69,6 +69,8 @@ For anyone who reviews solar projects, it names practical questions: when the wi
   > different offerings and products on the EBOS side is where you gain that flexibility to really make those changes and repower the site
 - LaFleur says older US solar markets such as California and North Carolina, with plants 15 to 20 years old, are starting to show degraded components that were not necessarily designed for a 30 to 40 year life. (Stephen LaFleur, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t002034|Energy Gang 20:34]]; fact, low confidence)
   > we're starting to see some of the degradation of these components
+- In a solar repowering, above-ground wiring is easier to reach and swap than buried wiring, which has to be dug up again, according to LaFleur, whose company Shoals sells above-ground systems. (Stephen LaFleur, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t002034|Energy Gang 20:34]]; mechanism, low confidence)
+  > the above ground access gives us that much, we're much more readily available and ready to change out and swap when needed
 - Solar plants use hundreds of miles of cable, while battery sites are compact and need more recombiners and enclosures and less cable, so the two call for different supplier strengths. (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t002258|Energy Gang 22:58]]; fact, high confidence)
   > you have a lot more recombiners and enclosures and a lot less cable necessarily
 - Solar buyers focused on lowest upfront cost five to seven years before mid-2025; since then operations and maintenance teams have gained more influence over initial design after living with those plants. (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t002401|Energy Gang 24:01]]; fact, medium confidence)
@@ -84,11 +86,11 @@ For anyone who reviews solar projects, it names practical questions: when the wi
 
 ## Mental Models
 
-- **Early choice versus open bidding:** Keeping a design neutral maximizes the number of bidders but gives up each supplier's best features. Choosing a supplier early does the reverse. (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t000621|Energy Gang 6:21]])
+- **Early choice versus open bidding:** Keeping a design neutral maximizes the number of bidders but gives up each supplier's best features. Choosing early lets the design be framed around one supplier's product, which Reasor says can add one to five percent of optimization. (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t000621|Energy Gang 6:21]])
 
 ## Disagreements
 
-- **How broadly 2 kV solar pays off:** It works almost everywhere electrically, but tracker geometry can make it less efficient at some sites, and his firm has not fully evaluated this. Against: Stephen LaFleur's simpler case that higher voltage means fewer strings and lower losses (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t001405|Energy Gang 14:05]])
+- **How broadly 2 kV solar pays off:** Two kilovolts suits nearly all sites, but tracker geometry can make it less efficient at some, and his firm has not fully evaluated this. Against: Host Ed Crooks's reading that 2 kV systems may suit some uses but not others (Grant Reasor, [[Energy Gang 2025-06-24 EBOS the unsung hero that’s accelerating clean energy deployment How Shoals is (Transcript)#^t001405|Energy Gang 14:05]])
 
 ## Concepts
 

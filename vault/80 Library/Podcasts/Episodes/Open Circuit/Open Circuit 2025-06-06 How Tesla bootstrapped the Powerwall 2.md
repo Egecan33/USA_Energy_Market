@@ -48,11 +48,13 @@ It shows how a storage business can depend on a larger parent for cells, staff a
 
 ## Key Claims
 
-- Expected cuts to [[Net Energy Metering|net metering]] in markets such as Hawaii and California made a good battery offer close to existential for SolarCity, and that request led [[Tesla]] to build the first Powerwall. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000755|Open Circuit 7:55]]; mechanism, high confidence)
+- [[Tesla]]'s vehicle business heavily supported its energy business for many years before the energy side made serious profits and sent cash back to the company. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000340|Open Circuit 3:40]]; fact, high confidence)
+  > The energy business was heavily supported by the vehicle business through many years to be frank
+- Expected cuts to [[Net Energy Metering|net metering]] in markets such as Hawaii and California made a good battery offer close to existential for SolarCity, and that request led Tesla to build the first Powerwall. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000755|Open Circuit 7:55]]; mechanism, high confidence)
   > they knew that it was almost existential to them to have a great battery offering
 - Tesla made the first Powerwall compatible with many inverter brands because SolarCity worked with several vendors and Tesla had neither the team nor the time to develop its own grid-interactive backup inverter. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000755|Open Circuit 7:55]]; mechanism, high confidence)
   > We didn't have the time to develop a grid interactive inverter that could back up a house
-- Before the first Powerwall, Tesla and SolarCity put roughly a thousand improvised systems based on Model S battery modules into homes, in a trial tied to California's self-generation incentive. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000612|Open Circuit 6:12]]; fact, medium confidence)
+- Before the first Powerwall, Tesla and SolarCity put roughly a thousand improvised systems based on Model S battery modules into homes, in what Baglino describes as a self-generation incentive trial program. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000612|Open Circuit 6:12]]; fact, medium confidence)
   > I think we did a thousand of these early systems with with Solar City
 - Planned wildfire shutoffs in California turned the [[Behind-the-Meter Storage|home battery]] into a backup power product as well as a way to use [[Behind-the-Meter Solar|rooftop solar]]. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000914|Open Circuit 9:14]]; mechanism, medium confidence)
   > but also about providing you some amount of energy resiliency, [[Energy Security|energy security]]
@@ -86,6 +88,8 @@ It shows how a storage business can depend on a larger parent for cells, staff a
   > 2024 Tesla alone did 30 gatt hours
 - Fixed grid infrastructure gives the most value when it is used in both directions and near capacity all day, which calls for storage both at the edge and at the center of the grid. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000509|Open Circuit 5:09]]; opinion, medium confidence)
   > energy and storage really on both sides, both at the edge and and at the
+- Baglino says Tesla's energy business could not have got where it did without Elon Musk, who backed it early, pushed for large projects such as Hornsdale and held that Tesla should not be in the business if it stayed small. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t003454|Open Circuit 34:54]]; opinion, medium confidence)
+  > we're not going to do this business if it's going to be small
 
 ## Numbers
 

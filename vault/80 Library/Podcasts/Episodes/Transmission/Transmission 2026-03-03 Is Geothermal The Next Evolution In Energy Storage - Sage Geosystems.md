@@ -94,6 +94,8 @@ Taff gives concrete markers to test the technology against: cost by scale, the g
   > the resource for conventional geothermal, which was about 40 gigawatts, to the resource for next generation geothermal, which is about 5.5 terawatts
 - Taff argues that storage placed at congested points on the grid could help with [[Transmission Congestion|congestion]] and unmet peaks without new transmission lines, which take years to permit and build. (Cindy Taff, [[Transmission 2026-03-03 Is Geothermal The Next Evolution In Energy Storage - Sage Geosystems (Transcript)#^t003542|Transmission 35:42]]; opinion, medium confidence)
   > if you have storage that you can place strategically along the transmission where you have problems like congestion
+- Taff says geothermal wells, and even the shallower storage wells, can also supply heat directly without using electricity, and that Sage is working with a European partner on a district heating project meant to replace heat from burning trash. (Cindy Taff, [[Transmission 2026-03-03 Is Geothermal The Next Evolution In Energy Storage - Sage Geosystems (Transcript)#^t003913|Transmission 39:13]]; fact, medium confidence)
+  > we are working with a partner in Europe to deliver a district heating project
 
 ## Numbers
 

@@ -51,7 +51,7 @@ It shows how a large owner of [[Behind-the-Meter Solar|distributed solar]] react
 
 ## Key Claims
 
-- EDPR directs 40% to 50% of its global investment to North America, its largest renewable market, and has invested more than $18 billion there since 2007. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418|Solar Maverick Podcast 4:18]]; number, high confidence)
+- EDPR directs 40% to 50% of its global investment to North America, which Barreto calls its key market for renewables, and has invested more than $18 billion there since 2007. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418|Solar Maverick Podcast 4:18]]; number, high confidence)
   > we deploy 40 to 50 percent of our capital of our investment envelopes
 - EDPR's North American distributed generation unit had about 300 MW operating in June 2025 and planned to add 70 to 100 MW a year, split between behind-the-meter commercial projects and [[Community Solar|community solar]]. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418|Solar Maverick Podcast 4:18]]; number, high confidence)
   > Our intention is to keep growing, let's say at 70 to 100 megawatts per year

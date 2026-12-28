@@ -82,12 +82,16 @@ It shows how the design of a tax credit, not only its rate, decides who can use 
   > that was really restricted to these big banks, truly four or five of the major banks
 - By May 2025 most sales of US clean energy tax credits brought over 90 [[Tax Credit Transfer Price|cents on the dollar]], so ending [[Tax Credit Transfer|transferability]] would leave less of each public dollar reaching projects. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t004608|Shift Key with Robinson Meyer 46:08]]; number, medium confidence)
   > 90 plus cents on the dollar for most of these transactions
+- The first House draft does not appear to touch [[Elective Pay|direct pay]], the provision that pays credits to nonprofits, governments and other bodies that owe no tax. Jenkins and a co-speaker find no change to it while reading the text on air. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t004608|Shift Key with Robinson Meyer 46:08]]; fact, medium confidence)
+  > there's no repeal of direct pay that I see
 - Transferability matters most where tax equity partnerships fit badly, such as regulated nuclear plants and factories whose output and credits vary from month to month. (Luke Bassett, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t005042|Shift Key with Robinson Meyer 50:42]]; mechanism, medium confidence)
   > transferability enables companies that have month-to-month production quotas and outputs utilize the credits
 - Jenkins estimates that ending the vehicle credits would cut US electric vehicle demand by about 30% by 2027 and 40% by 2030, enough to make every US battery plant not due online by the end of 2025 redundant. These are model results, with an error range he does not give. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t002853|Shift Key with Robinson Meyer 28:53]]; forecast, medium confidence)
   > will shrink by 30% by 2027, 40% by 2030 is our estimate
 - The draft would shorten support for existing nuclear plants too: their production credit, which shrinks as market revenue rises, would hold full value only through 2028 and end by 2031, instead of running through 2032. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t004709|Shift Key with Robinson Meyer 47:09]]; fact, high confidence)
   > it now is only full value through 2028 and then steps down 20% per year through 2030
+- In the first House draft the [[Clean Hydrogen Production Credit|clean hydrogen production credit]] (45V) ends at the close of 2025. The manufacturing credit ([[Advanced Manufacturing Production Credit|45X]]) is gone after 2031, and its wind component part stops in 2027. (Unclear speaker, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t004812|Shift Key with Robinson Meyer 48:12]]; fact, medium confidence)
+  > the clean hydrogen [[Production Tax Credit|production tax credit]], gone at the end of this year
 - Three House Republican groups pull the bill in different ways: members who want the IRA kept, the Freedom Caucus that wants deeper cuts, and members seeking a larger state and local tax deduction, some of whom also belong to the first group. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-05-13 The Fight Over the Inflation Reduction Act Has Arrived (Transcript)#^t005145|Shift Key with Robinson Meyer 51:45]]; opinion, medium confidence)
   > There's actually three different coalitions that matter here in the House
 
@@ -160,6 +164,8 @@ It shows how the design of a tax credit, not only its rate, decides who can use 
 - John Curtis (person)
 - [[Heatmap]] (organization)
 - REPEAT Project (organization)
+- [[Clean Hydrogen Production Credit]] (law)
+- [[Advanced Manufacturing Production Credit]] (law)
 
 ## Referenced Sources
 

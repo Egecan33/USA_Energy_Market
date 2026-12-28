@@ -68,7 +68,7 @@ Robb states the change in method behind much of [[North American Electric Reliab
   > they'll all trip off and amplify it and turn kind of a nothing burger into a really serious event
 - In summer 2024 [[North American Electric Reliability Corporation|NERC]]'s board used a power in its bylaws to take the inverter standard out of the usual comment and ballot cycle; a technical conference with all parties produced a standard that passed the next ballot, under a deadline set by [[Federal Energy Regulatory Commission|FERC]]. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t001432|People in Power 14:32]]; fact, high confidence)
   > the board invoked its authority under a well-established part of our bylaws to take the inverter standard development onto a different path
-- NERC is extending registration from generators of 75 MW and above to smaller inverter-based plants. Robb recalls the new line as 25 MW and, he thinks, 100 kV; NERC's published Category 2 threshold is 20 MVA at 60 kV, so his figures look approximate. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t001648|People in Power 16:48]]; fact, low confidence)
+- NERC is extending registration from generators of 75 MW and above to smaller inverter-based plants. Robb recalls the new line as 25 MW and, he thinks, 100 kV. He gives the figures from memory, so they may be approximate. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t001648|People in Power 16:48]]; fact, low confidence)
   > concluded we needed to drop down to 25 megawatts and I think 100 KV and above
 - Organized power markets do not have a real mechanism for generators to recover the capital and operating cost of winterizing for storms like Uri and [[Winter Storm Elliott|Elliott]], according to Robb, who adds that he is not a market design expert. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t002317|People in Power 23:17]]; opinion, medium confidence)
   > there's not really a mechanism for them to recover that in the markets
@@ -98,6 +98,8 @@ Robb states the change in method behind much of [[North American Electric Reliab
   > we're pushing all of our work to move away from simple capacity metrics and really start to look at wide area energy availability
 - Robb calls grid-forming inverters a bit of a science project, with good but not perfect results in places like Hawaii and Australia, and wants plants that supply [[Inertia|inertia]] and voltage, gas above all, kept until alternatives are proven. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t004316|People in Power 43:16]]; opinion, medium confidence)
   > it's a little bit of a science project at this point
+- The drivers of load growth differ by region, Robb says, so in some cases states will have to play a very big role beside federal action: the issues in New England are not those of Southern California, Texas or Minnesota. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t004521|People in Power 45:21]]; opinion, medium confidence)
+  > drivers of load growth are different as you move across
 
 ## Numbers
 
@@ -115,7 +117,7 @@ Robb states the change in method behind much of [[North American Electric Reliab
 
 - **Random failures against common failures:** A [[Planning Reserve Margin|reserve margin]] works when outages are independent. When one weather system cuts wind, solar and gas supply at once, extra capacity of the same kind does not help, so test energy and fuel in every hour. ([[Jim Robb]], [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t004053|People in Power 40:53]])
 - **Know what to do, then make sure it is done:** Reliable performance needs two parts: the technical content of a practice and an accountability mechanism that makes people follow it consistently. Guidelines without enforcement supply only the first. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t003524|People in Power 35:24]])
-- **Batteries as time machines:** Count storage as a way to move energy between hours, not as a source of it. Its value depends on there being surplus energy to move, which is harder in winter. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t000909|People in Power 9:09]])
+- **Batteries as time machines:** Count storage as a way to move energy between hours, not as a source of it. Robb calls solar and batteries a spectacular resource for summer, but says solar matches winter load poorly. (Jim Robb, [[People in Power 2025-04-24 Jim Robb, president and CEO of the North American Electric Reliability (Transcript)#^t000909|People in Power 9:09]])
 
 ## Disagreements
 
@@ -195,3 +197,4 @@ Robb states the change in method behind much of [[North American Electric Reliab
 - Would markets that paid for winterization and [[Firm Fuel|firm fuel]] have made mandatory standards unnecessary?
 - What metric will replace the [[Planning Reserve Margin|reserve margin]], and how will regulators use it to approve investment?
 - How much synchronous generation must stay until grid-forming inverters are proven at scale?
+- Does [[North American Electric Reliability Corporation|NERC]]'s published registration threshold for smaller inverter-based plants match the 25 MW and 100 kV that Robb recalls?

@@ -63,7 +63,7 @@ It records what a [[Price Reporting Agency|price reporting agency]]'s own analys
   > What they decided to do on November the third was to delay that take up by an a further month
 - Crude prices in the low to mid 70s in November 2024 were below the level that S&P Global thinks many OPEC+ members need to balance their budgets, which added to pressure to bring barrels back. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000634|Oil Markets 6:34]]; opinion, medium confidence)
   > We think the fiscal break-even oil prices of a lot of OPEC+ producers
-- Iraq, Kazakhstan, Russia, the UAE and Gabon all produced above their OPEC+ quotas in 2024, and [[Organization of the Petroleum Exporting Countries|OPEC]] sources told S&P Global that full compliance would have left lower stocks and higher prices. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000634|Oil Markets 6:34]]; fact, medium confidence)
+- Iraq, Kazakhstan, Russia, the UAE and Gabon have all produced above their OPEC+ quotas, Mitchell says, and [[Organization of the Petroleum Exporting Countries|OPEC]] sources told S&P Global that full compliance would have left lower stocks and higher prices. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000634|Oil Markets 6:34]]; fact, medium confidence)
   > had everyone stuck to their production quotas that inventories would be much lower
 - The UAE had negotiated a higher production baseline worth 300,000 barrels a day, to be phased in from January 2025, which shows how members bargain for room to grow inside a group that is cutting. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000634|Oil Markets 6:34]]; fact, high confidence)
   > they're supposed to have a 300,000 barrel per day production increase coming gradually from January
@@ -75,8 +75,10 @@ It records what a [[Price Reporting Agency|price reporting agency]]'s own analys
   > Now majors have really got a hold of it, and I think that that's going to be hard to shift
 - Online OPEC+ meetings, used for the full group in late 2023 and mid-2024, cut down leaks to reporters and may also show power moving towards Saudi Arabia and Russia. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001747|Oil Markets 17:47]]; opinion, medium confidence)
   > maybe the consolidation of power further around kind of the two key de facto leaders, really being Russia and Saudi Arabia
-- Saudi Arabia carried the heaviest part of the OPEC+ cuts while paying for a very large economic programme, so how long it is willing to stay the main cutter is a key uncertainty for 2025. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001641|Oil Markets 16:41]]; opinion, medium confidence)
+- Saudi Arabia carried the heaviest part of the OPEC+ cuts while paying for a very large economic programme, so how long it is willing to stay the main cutter is a point to watch closely in the coming months, in Mitchell's view. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001641|Oil Markets 16:41]]; opinion, medium confidence)
   > the role that Saudi Arabia is happy to continue playing or not as kind of the main um cutter of production
+- A one-month delay of the OPEC+ increase can at first look supportive for prices, Hashempour says, but if the market reads later increases as weak commitment to price stability the [[Signal Energy|signal]] turns bearish, and mixed messages from ministers do not help. (Payam Hashempour, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001417|Oil Markets 14:17]]; mechanism, medium confidence)
+  > a lack of commitment to maintaining price stability then that could lead to a bearish signal to the market
 
 ## Numbers
 
@@ -92,7 +94,7 @@ It records what a [[Price Reporting Agency|price reporting agency]]'s own analys
 
 ## Mental Models
 
-- **Quota against investment:** A production cap is also a cap on what foreign investors can earn. Members that need outside capital will therefore push for more room, overproduce or leave, whatever the group's price goal. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001315|Oil Markets 13:15]])
+- **Quota against investment:** A production cap is also a cap on what foreign investors can earn. Members that need outside capital may therefore push for more room, overproduce or, like Angola, leave. (Charlie Mitchell, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t001315|Oil Markets 13:15]])
 - **Presidents act through sanctions, prices act on drilling:** To judge an election's effect on oil, separate what a president can change soon, such as enforcement against other producers, from domestic output, which policy touches only indirectly through the climate for investment. (Payam Hashempour, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000208|Oil Markets 2:08]])
 
 ## Predictions
@@ -104,7 +106,7 @@ It records what a [[Price Reporting Agency|price reporting agency]]'s own analys
 
 ## Disagreements
 
-- **What a president can do to oil output:** Price is the main driver, so the election should not change the 2025 US production outlook. Against: The expectation, raised by the host, that Trump's drill, baby, drill attitude will lift output (Payam Hashempour, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000208|Oil Markets 2:08]])
+- **What a president can do to oil output:** Price is the main driver, so the election should not change the 2025 US production outlook. Against: The general expectation that Trump's drill, baby, drill attitude will lift output; the host does not argue this and notes that output was already 13.5 million barrels a day before Trump took office (Payam Hashempour, [[Oil Markets 2024-11-07 Price, not the president OPEC+ policy as Trump returns (Transcript)#^t000208|Oil Markets 2:08]])
 
 ## Concepts
 

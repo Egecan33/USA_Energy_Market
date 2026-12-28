@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> At a Houston [[Carbon Capture and Storage|CCUS]] conference a banker and a lawyer say the [[Carbon Oxide Sequestration Credit|45Q]] credit is secure but CO2 transport and permitting hold projects back, and a meter supplier argues that credits should rest on measured mass.
+> At a Houston [[Carbon Capture and Storage|CCUS]] conference a banker and a lawyer say the [[Carbon Oxide Sequestration Credit|45Q]] credit is in place but CO2 transport and permitting hold projects back, and a meter supplier argues that credits should rest on measured mass.
 
 [[Interchange Recharged]] · 2025-10-08 · Guests: [[Omer Farooq]] (Head of asset finance for sustainable, core and digital infrastructure, [[Bank of America]]), [[Liz McGinley]] (Partner, Bracewell LLP), [[Shahul Hameed]] (Vice President, Global Oil & Gas Measurement Instrumentation, Emerson) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/44d2b46f-8fba-436a-a935-942359e1d80e.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)|Transcript]]
 
@@ -120,7 +120,7 @@ For anyone judging US [[Carbon Capture and Storage|carbon capture]], the episode
 ## Mental Models
 
 - **A disposal business has no commodity buyer:** A solar plant sells power to an offtaker, but a storage project buries its product. Its value rests on what someone pays for the act of storing: a tax credit or an offset. That makes policy and proof of storage, not a commodity price, the main revenue risk. (Omer Farooq, [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)#^t000821|Interchange Recharged 8:21]])
-- **Concentration and distance:** Rank capture projects by how concentrated the CO2 stream is and how far it must travel to storage or use. [[Fuel Ethanol|Ethanol]] and gas processing score well on both, and long pipelines weaken the economics. (Omer Farooq, [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)#^t000933|Interchange Recharged 9:33]])
+- **Concentration and distance:** Rank capture projects by how concentrated the CO2 stream is and how far it must travel to storage or use. By his account [[Fuel Ethanol|ethanol]] often scores well on both, and long pipelines weaken the economics. Hameed makes the same case for gas processing. (Omer Farooq, [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)#^t000933|Interchange Recharged 9:33]])
 - **Communicate by exception:** Field instruments can flood operators with data. Send only the readings that need action, so that a set of a hundred points where ninety need nothing becomes ten. (Shahul Hameed, [[Interchange Recharged 2025-10-08 Can finance and policy unlock the carbon capture boom Recorded live at (Transcript)#^t004645|Interchange Recharged 46:45]])
 
 ## Predictions

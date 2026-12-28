@@ -55,7 +55,7 @@ It records what an industry engineer thought stood in the way of US [[Offshore W
   > as it stands at the moment about eight years to get from auction to first power
 - Competition among joint ventures entering the US market pushed up offshore wind auction prices, as in the New York Bight round; Cowland reads this as developer confidence but also as a new benchmark for future auctions. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t000210|The POWER Podcast 2:10]]; mechanism, high confidence)
   > you're then starting to see sort of higher auction prices that are hitting in in the US
-- Local content rules and lowest cost pull against each other in offshore wind, because a developed country such as the US will not get the lowest cost from its local supply chain; Cowland still calls local content fundamental. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t000310|The POWER Podcast 3:10]]; mechanism, medium confidence)
+- Local content rules and lowest cost pull against each other in offshore wind, because a developed country such as the US will not get the lowest cost from its local supply chain; Cowland still calls local content fundamental and looks for the answer in innovation and digitally enabled platforms. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t000310|The POWER Podcast 3:10]]; mechanism, medium confidence)
   > you're not going to get that from the from the local supply chain
 - The offshore wind supply chain is global and short of capacity, so Cowland expects the US to struggle to draw on it in the second half of the 2020s, when the US and Asia are set to dominate demand. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t000629|The POWER Podcast 6:29]]; forecast, medium confidence)
   > I think the US is going to really struggle to struggle to pull on that sort of global supply chain
@@ -73,7 +73,7 @@ It records what an industry engineer thought stood in the way of US [[Offshore W
   > we need to blend the expertise that we have in that oil and gas that sector and blend it with the knowledge that's within the wind sector
 - In 2022 floating wind was significantly more expensive than fixed-bottom offshore wind, whose prices were falling sharply, as in the UK's fourth auction round; Cowland expected floating to need a few more years to gain traction. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t001928|The POWER Podcast 19:28]]; fact, high confidence)
   > it's significantly more expensive at the moment than fixed the fixed structures
-- Maintenance is an open problem for floating wind: some designs can be unplugged and towed to port, but others, such as tension-leg platforms, must be repaired far offshore in shorter access windows. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t002415|The POWER Podcast 24:15]]; mechanism, high confidence)
+- Maintenance is an open problem for floating wind: some designs can be unplugged and towed to port, but others, such as tension-leg platforms, must be maintained far offshore, where wave conditions are more severe and the window for access will be different. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t002415|The POWER Podcast 24:15]]; mechanism, high confidence)
   > you're gonna have to then start to think about actually we're gonna have to maintain these offshore
 - Floating wind farms seen so far stay relatively close to shore because the loads on mooring chains, array cables and export cables in deeper water still need proven technology. (Chris Cowland, [[The POWER Podcast 2022-08-11 119. How to Overcome Challenges to the U.S.’s Offshore Wind Energy Goals (Transcript)#^t002521|The POWER Podcast 25:21]]; fact, medium confidence)
   > Once we've got that technology readiness absolutely nailed, that's when we'll see things start to really start to push further and further offshore
@@ -128,7 +128,7 @@ It records what an industry engineer thought stood in the way of US [[Offshore W
 - Chris Cowland (person)
 - Aaron Larson (person)
 - New York Bight [[Offshore Wind Power|Offshore Wind]] Lease Auction (event)
-- Shell (company)
+- [[Shell plc]] (company)
 - [[BP]] (company)
 
 ## Open Questions

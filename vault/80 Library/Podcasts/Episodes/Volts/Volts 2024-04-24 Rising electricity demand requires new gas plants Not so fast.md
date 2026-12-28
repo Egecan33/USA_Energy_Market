@@ -42,7 +42,7 @@ They begin with the forecasts. [[Load Growth|Demand growth]] estimates doubled b
 
 Gas plants take three to five years to permit and build, they say, while the real need is a short winter peak. Their alternatives are to reuse grid connections at old coal sites, place generation and storage near load, replace wires with advanced conductors, rate lines dynamically, share reserves across Southeastern utilities, move [[Electric Resistance Heating|resistance heating]] to [[Heat Pump|heat pumps]] and reward flexible industrial load.
 
-They blame incentives for the preference for gas. Utilities earn on capital they build, some also own gas pipelines, and commissions lack the staff to check long resource plans. Gimon concedes that data centers have little reason to flex while chips are scarce, and that fixed delivery charges give industry no reward for flexibility. For the long term they want new transmission and clean firm technologies, and Gimon stresses that they are not proposing to shut existing gas, only not to add to it.
+They blame incentives for the preference for gas. Utilities earn on capital they build, some also own gas pipelines, and many commissions lack the staff to check long resource plans. Gimon concedes that data centers have little reason to flex while chips are scarce, and that fixed delivery charges give industry no reward for flexibility. For the long term they want new transmission and clean firm technologies, and Gimon stresses that they are not proposing to shut existing gas, only not to add to it.
 
 ## Why It Matters
 
@@ -68,7 +68,7 @@ It is an early, broad statement, from April 2024, of the case against answering 
   > a doubling over something flat may not be as big as everybody is thinking
 - In [[North American Electric Reliability Corporation|NERC]] data reviewed for [[Energy Innovation]]'s report, the regions with the most new load by percentage are the Northwest and Southwest, not the Southeastern regions that call loudest for new gas plants. (Michelle Solomon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0010|Volts ¶10]]; fact, medium confidence)
   > the regions where it sees the most new load by percentage are not lining up with the regions that are kind of sounding the alarm about load growth and gas plants
-- Solomon suspects that utilities raised the alarm over load growth in spring 2024 partly because [[Environmental Protection Agency|EPA]] rules on new gas plants were about to come out. She offers no evidence beyond the timing. (Michelle Solomon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0008|Volts ¶8]]; opinion, low confidence)
+- Solomon suspects that utilities raised the alarm over load growth in spring 2024 partly because [[Environmental Protection Agency|EPA]] rules on new gas plants were about to come out. Her evidence is the timing and the concern that many utilities had voiced about those rules. (Michelle Solomon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0008|Volts ¶8]]; opinion, low confidence)
   > kind of spinning up hype right now, right before the rules come out
 - Gimon says [[Duke Energy]]'s resource plan holds back solar by assumption: it caps the number of projects that can connect and assumes each is only 50 to 75 MW, though much larger solar projects exist. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0015|Volts ¶15]]; fact, medium confidence)
   > they're assuming that the interconnected projects are only of the 50 megawatts to 75 megawatts size
@@ -110,6 +110,8 @@ It is an early, broad statement, from April 2024, of the case against answering 
   > you have to kind of run them as much as you can while you have them
 - Energy Innovation's position is not to shut gas plants at once but to add no more, because each new plant in the [[Rate Base|rate base]] makes the later move away from gas harder. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0116|Volts ¶116]]; opinion, high confidence)
   > What we're saying is we already have a lot of gas. We don't need to add more
+- States that attract clean energy investment and develop wind and solar will have an economic advantage in the coming decades, Gimon argues, and once others see it, utilities will find it harder to argue against following them. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0124|Volts ¶124]]; opinion, medium confidence)
+  > the states that are going to thrive and do well in the next decades are the ones that can attract investment in clean energy technologies in their state
 
 ## Numbers
 

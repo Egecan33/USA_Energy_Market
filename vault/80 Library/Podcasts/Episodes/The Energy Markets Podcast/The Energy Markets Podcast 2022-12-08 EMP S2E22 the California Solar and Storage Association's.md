@@ -85,6 +85,8 @@ It records the [[Behind-the-Meter Solar|rooftop solar]] industry's case just bef
   > they clearly concluded that it was not Enron causing the crisis but taking advantage of the crisis
 - Utilities should run the wires as a shared network and earn profit from how well they manage power flows, not from how much they build, but Del Chiaro says no state has fully done it. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0032|The Energy Markets Podcast ¶32]]; opinion, medium confidence)
   > their profits were based on how well they manage the sharing of the electrons, not based on how many of those roadways they build
+- California could usher in a new era for distributed energy by changing net metering gradually, giving incentives for batteries, removing barriers from permitting to [[Interconnection|interconnection]] and building a million solar-charged batteries in five to seven years, argues Bernadette Del Chiaro, who leads the state's solar and storage association. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0035|The Energy Markets Podcast ¶35]]; opinion, medium confidence)
+  > we were to build a million sun-charged batteries in the next five to seven years
 
 ## Numbers
 
@@ -101,7 +103,7 @@ It records the [[Behind-the-Meter Solar|rooftop solar]] industry's case just bef
 ## Mental Models
 
 - **Change the credit no faster than the substitute can scale:** If policy wants customers to move from exporting solar to storing it, the [[Export Compensation Rate|export credit]] should fall at the pace batteries become available and affordable. A sudden cut removes the first market before the second exists. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0024|The Energy Markets Podcast ¶24]])
-- **Charge fixed costs to everyone, or not at all:** A fixed cost of the grid should be recovered from all customers through a charge based on real costs. A fee on one group, sized by its solar system, works as a penalty on that choice. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0023|The Energy Markets Podcast ¶23]])
+- **Charge fixed costs to everyone:** A fixed cost of the grid should be recovered from all customers through a charge based on real costs. A fee on one group, sized by its solar system, works as a penalty on that choice. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0023|The Energy Markets Podcast ¶23]])
 - **Utility as the internet for electrons:** Separate ownership of the network from the business of supply, and pay the network owner for how well it manages sharing, not for the amount it builds. (Bernadette Del Chiaro, [[The Energy Markets Podcast 2022-12-08 EMP S2E22 the California Solar and Storage Association's (Transcript)#^p0032|The Energy Markets Podcast ¶32]])
 
 ## Predictions

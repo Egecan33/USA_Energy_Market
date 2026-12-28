@@ -38,7 +38,7 @@ On supply, Canadians were very confident, with the [[Trans Mountain Pipeline|Tra
 
 ## Why It Matters
 
-It records what oil executives were saying in March 2024: confidence built on [[Effective Spare Capacity|spare capacity]] that one group of producers controls, and a wish for predictable carbon policy. It is conversation among editors about what they heard in different rooms, so most points are second-hand and some figures are loose.
+It records what oil executives were saying in March 2024: confidence built on [[Effective Spare Capacity|spare capacity]] that is mostly held back by Saudi Arabia, and a wish for predictable carbon policy. It is conversation among editors about what they heard in different rooms, so most points are second-hand and some figures are loose.
 
 ## Episode Map
 
@@ -62,13 +62,13 @@ It records what oil executives were saying in March 2024: confidence built on [[
   > we tried green hydrogen, it was too expensive, and we shut it down
 - The [[Inflation Reduction Act]]'s subsidies let industries find their own transition solutions, while Europe's rule-based approach tends to pick winners without much history behind the choice. (Richard Swann, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000636|Oil Markets 6:36]]; opinion, medium confidence)
   > It's not prescriptive. It's just essentially chucking money everywhere to a degree.
-- Producers that already spend on decarbonization want penalties as well as subsidies, because competitors who do nothing gain and neither shareholders nor the market reward the effort. (Dave Ernsberger, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000737|Oil Markets 7:37]]; mechanism, medium confidence)
+- Some producers that already spend on decarbonization want penalties as well as subsidies, because competitors who do nothing gain and neither shareholders nor the market reward the effort. (Dave Ernsberger, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000737|Oil Markets 7:37]]; mechanism, medium confidence)
   > nobody else seems to be doing this, and you know, we're not getting rewarded by shareholders or the market
-- Several CERAWeek panelists criticized the Inflation Reduction Act's $85 per ton carbon capture credit as too small to support projects. (Jeff Mower, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000737|Oil Markets 7:37]]; fact, medium confidence)
+- A few CERAWeek panelists criticized the Inflation Reduction Act's $85 per ton carbon capture credit as too small to support projects. (Jeff Mower, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000737|Oil Markets 7:37]]; fact, medium confidence)
   > carrot for carbon in the IRA was criticized by a few panelists
 - Conventional oil companies on one 2024 panel agreed that they would like a [[Carbon Price|carbon tax]]; Swann reads this as a wish for predictable and consistent rules across voluntary and mandatory programs. (Richard Swann, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000840|Oil Markets 8:40]]; opinion, medium confidence)
   > The point is they want the predictability.
-- Canada's Pathways Alliance of six large oil producers says it needs assurance about carbon prices many years ahead before it can commit to carbon capture projects. (Jeff Mower, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000840|Oil Markets 8:40]]; fact, medium confidence)
+- Canada's Pathways Alliance of six large oil producers says it needs assurance about carbon prices many years ahead, given the time and money that carbon capture projects take. (Jeff Mower, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000840|Oil Markets 8:40]]; fact, medium confidence)
   > They want that assurance that you know what's the carbon price gonna be uh not just now, but what's it gonna be years and years from now
 - Alberta's energy minister spoke at CERAWeek 2024 of doubling Canadian crude output, first to six and then to eight million barrels a day, but Mower says this seems to hinge on a very large carbon capture project because the crude is carbon intensive. (Jeff Mower, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000945|Oil Markets 9:45]]; forecast, low confidence)
   > we could double Canadian crude production
@@ -97,7 +97,7 @@ It records what oil executives were saying in March 2024: confidence built on [[
 
 ## Predictions
 
-- [ ] Peace talks in Ukraine would push energy prices down and lead Saudi Arabia to stop holding back oil supply. (Dave Ernsberger, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t001550|Oil Markets 15:50]])
+- [ ] If a new Trump administration forces peace talks in Ukraine, energy prices might start to fall, and that would be the trigger for Saudi Arabia to stop holding back oil supply. (Dave Ernsberger, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t001550|Oil Markets 15:50]])
   > for me that's the point where the Saudis throw in the cars and say, right, we're coming back to the market now
 - [ ] The [[Trans Mountain Pipeline|Trans Mountain pipeline]] expansion will start operating in the second quarter of 2024. **Deadline:** 2024-06. (Dave Ernsberger, [[Oil Markets 2024-03-22 Bonus episode At CERAWeek, oil producers seek incentives for energy transition (Transcript)#^t000945|Oil Markets 9:45]])
   > the pipeline's gonna start up sometime in Q2

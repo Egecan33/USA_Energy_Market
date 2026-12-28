@@ -110,7 +110,7 @@ It sets out dated, checkable milestones for one of only two US advanced reactor 
 ## Mental Models
 
 - **No more dry holes:** Capital poured into shale once new technology made each well a near-certain success. Robison expects the same in nuclear when a license for a repeated design becomes routine and the outcome is no longer a gamble. (Doug Robison, [[Energy Capital Podcast 2025-03-20 New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell (Transcript)#^t003936|Energy Capital Podcast 39:36]])
-- **Remove one constraint and the design changes:** Taking high pressure out of a reactor also takes out thick vessels, giant forgings and containment domes. Look for the single condition that forces most of a system's cost. (Doug Robison, [[Energy Capital Podcast 2025-03-20 New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell (Transcript)#^t000729|Energy Capital Podcast 7:29]])
+- **Remove one constraint and the design changes:** Taking high pressure out of a reactor also takes out thick vessels, giant forgings and containment domes. Robison says that this one fact changes everything from a safety standpoint. (Doug Robison, [[Energy Capital Podcast 2025-03-20 New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell (Transcript)#^t000729|Energy Capital Podcast 7:29]])
 - **The industry goes where it is manufactured:** Oil and gas wealth depends on having the right rock. Advanced nuclear does not depend on geology, so it will favor whichever state becomes the center for making the reactors. (Doug Robison, [[Energy Capital Podcast 2025-03-20 New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell (Transcript)#^t002138|Energy Capital Podcast 21:38]])
 
 ## Predictions

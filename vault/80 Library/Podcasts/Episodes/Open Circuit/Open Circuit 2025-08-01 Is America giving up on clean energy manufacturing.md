@@ -91,6 +91,8 @@ It shows what counts of announced or cancelled projects can hide: on Shiao's acc
   > you're going to have to shift those supply chains to be able to meet the fiat rules
 - Policy that slows clean energy deployment also undermines domestic factories, because it removes their home market and the affordable power that manufacturers and data centers need. (MJ Shiao, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005730|Open Circuit 57:30]]; opinion, medium confidence)
   > destroy the domestic end market for those products
+- Shah says countries such as Canada, the UK, the EU and Australia are aggressively courting clean energy companies in the United States, including foreign firms that had come for the [[Inflation Reduction Act]] and are now returning home. (Jigar Shah, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005236|Open Circuit 52:36]]; opinion, medium confidence)
+  > you are seeing a very aggressive stance from countries from around the world to come attract our companies
 
 ## Numbers
 

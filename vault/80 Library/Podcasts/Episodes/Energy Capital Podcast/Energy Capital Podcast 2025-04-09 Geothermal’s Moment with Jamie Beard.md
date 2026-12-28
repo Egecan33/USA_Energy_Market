@@ -84,6 +84,8 @@ It lays out the promotional case for next-generation geothermal in early 2025 an
   > the best I can guess is they probably signed at $100 per megawatt hour
 - Geothermal growth could hit a ceiling above ground: it uses turbines different from gas plants, very few suppliers make them, and some early developers have already secured supply. (Jamie Beard, [[Energy Capital Podcast 2025-04-09 Geothermal’s Moment with Jamie Beard (Transcript)#^t004101|Energy Capital Podcast 41:01]]; mechanism, medium confidence)
   > actually hitting a ceiling because we can't build the surface equipment because there's no supply chain
+- Beard wants geothermal cooling, hybrid systems and co-production tried in pilot projects at data centers over the next five years, and refers to 50% efficiency reductions from geothermal cooling without explaining the figure. (Jamie Beard, [[Energy Capital Podcast 2025-04-09 Geothermal’s Moment with Jamie Beard (Transcript)#^t003217|Energy Capital Podcast 32:17]]; opinion, low confidence)
+  > Let's do the 50 % efficiency reductions with geothermal cooling
 
 ## Numbers
 

@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] explains why [[US Gulf Coast|Gulf Coast]] gas storage rates have risen from 5 cents toward 30 cents per [[Dekatherm|dekatherm]] a month: [[Liquefied Natural Gas|LNG]] terminals are buying fast salt cavern space as insurance against outages, and traders are priced out.
+> [[RBN Energy|RBN]] explains why [[US Gulf Coast|Gulf Coast]] gas storage rates have risen from 5 cents toward 30 cents per [[Dekatherm|dekatherm]] a month: [[Liquefied Natural Gas|LNG]] terminals are buying fast salt cavern space as insurance against outages, and are pricing traders out.
 
 [[RBN Energy Blogcast]] · 2026-10-09 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-11168/combined.mp3) · [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)|Transcript]]
 
@@ -71,7 +71,7 @@ It shows a change in who sets the storage price. [[Liquefied Natural Gas|LNG]] t
   > has already been lined up by terminal operators
 - The Gulf Coast will need tens of Bcf of additional gas storage over the next five years, mostly for LNG projects starting in 2029 and the early 2030s, though [[RBN Energy|RBN]] calls the total a moving target. (Housley Carr, [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000529|RBN Energy Blogcast 5:29]]; forecast, medium confidence)
   > Tens of billions of cubic feet of additional storage capacity will be needed along the Gulf Coast over the next five years
-- New Gulf Coast storage should be built first beside existing salt caverns, where brine ponds, header systems and pipeline links are in place; new sites face harder economics and may have to wait until the best expansions are done. (Housley Carr, [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000640|RBN Energy Blogcast 6:40]]; opinion, medium confidence)
+- RBN expects at least the next group of Gulf Coast storage projects to be built beside existing salt caverns, where brine ponds, header systems and pipeline links are in place; new sites face harder economics and may have to wait until the best expansions are done. (Housley Carr, [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000640|RBN Energy Blogcast 6:40]]; forecast, medium confidence)
   > we expect at least the next tranche projects will be brownfield ones
 
 ## Numbers
@@ -79,7 +79,7 @@ It shows a change in who sets the storage price. [[Liquefied Natural Gas|LNG]] t
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | [[US Gulf Coast\|Gulf Coast]] gas storage capacity under development | more than 350 | Bcf | 2026-10 | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000108\|RBN Energy Blogcast 1:08]] |
-| Firm storage rate, second half of the 2000s | above 15 | cents/[[Dekatherm\|Dth]] per month | 2008 | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000213\|RBN Energy Blogcast 2:13]] |
+| Firm storage rate, second half of the 2000s | above 15 | cents/[[Dekatherm\|Dth]] per month |  | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000213\|RBN Energy Blogcast 2:13]] |
 | Firm storage rate, low point | 5 | cents/Dth per month | 2020 | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000319\|RBN Energy Blogcast 3:19]] |
 | Firm storage rate, recent level | past 25, toward 30 | cents/Dth per month | 2026-10 | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000319\|RBN Energy Blogcast 3:19]] |
 | Gas stranded when liquefaction trains trip offline | at least several hundred | MMcf/d | 2026 | US Gulf Coast | Housley Carr | [[RBN Energy Blogcast 2026-10-09 Long Time – What’s Driving the Gulf Coast Gas Storage Buildout and How (Transcript)#^t000423\|RBN Energy Blogcast 4:23]] |
@@ -129,5 +129,5 @@ It shows a change in who sets the storage price. [[Liquefied Natural Gas|LNG]] t
 
 - What happens to storage rates if [[Liquefied Natural Gas|LNG]] projects planned for 2029 to 2031 are delayed or cancelled?
 - How much storage will gas plants built for data centers contract for, and will they pay LNG-level rates?
-- How many days of [[Feedgas|feedgas]] should an LNG terminal be able to store? [[RBN Energy|RBN]] says there is no fixed rule.
+- How many days of [[Feedgas|feedgas]] should an LNG terminal be able to store? [[RBN Energy|RBN]] says there is no hard rule, but that many operators want at least a few days' worth.
 - At what rate do new-site salt caverns become economic?

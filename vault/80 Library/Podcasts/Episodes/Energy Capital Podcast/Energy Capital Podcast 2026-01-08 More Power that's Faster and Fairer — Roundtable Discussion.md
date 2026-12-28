@@ -37,7 +37,7 @@ This is the first roundtable of the Energy Capital Podcast, with hosts Matt Boms
 
 ## Why It Matters
 
-The useful idea is Rhodes's comparison with buying a house at the top of the market: infrastructure bought at peak prices stays in rates after the market corrects, so who shares the cost matters as much as how fast it is built. The rest is a snapshot of how the three saw the market at the end of 2025. All of them speak in favor of renewables, storage or distributed resources, and no opposing view is present.
+The useful idea is Rhodes's comparison with buying a house at the top of the market: infrastructure bought at peak prices stays in rates after the market corrects, which raises the question of how to share the cost. The rest is a snapshot of how the three saw the market at the end of 2025. All of them speak in favor of renewables, storage or distributed resources, and no opposing view is present.
 
 ## Episode Map
 
@@ -51,7 +51,9 @@ The useful idea is Rhodes's comparison with buying a house at the top of the mar
 
 ## Key Claims
 
-- [[Electric Reliability Council of Texas|ERCOT]]'s [[Peak Demand|peak demand]] was about 85.5 GW at the end of 2025 while about 225 GW of [[Large Load|large load]] sat in the queue for 2030, and Rhodes argues there is no way to triple the grid in five years. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000952|Energy Capital Podcast 9:52]]; number, high confidence)
+- Spenrath's biggest energy story of 2025 was federal policy: changes affecting wind, solar, batteries and the [[Solar for All Termination|Solar for All]] program followed the [[One Big Beautiful Bill Act]], and she calls them fairly negative for renewables. (Micalah Spenrath, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000816|Energy Capital Podcast 8:16]]; opinion, medium confidence)
+  > the changes to federal policy related to a lot of different energy technologies
+- [[Electric Reliability Council of Texas|ERCOT]]'s [[Peak Demand|peak demand]] stands at about 85.5 GW, against about 225 GW of [[Large Load|large load]] in the queue by 2030, Rhodes said at the end of 2025, and he argues there is no way to triple the grid in five years. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000952|Energy Capital Podcast 9:52]]; number, high confidence)
   > there’s 225 gigawatts of large load in the cube by 2030
 - [[Texas House Bill 5066]] let utilities submit load projections that Boms calls inflated, and ERCOT then adjusted them because operators need a realistic number to plan generation and transmission. (Matt Boms, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001146|Energy Capital Podcast 11:46]]; opinion, medium confidence)
   > ERCOT came in and adjusted those projections and took a serious look at how much of this load is legitimate
@@ -59,7 +61,7 @@ The useful idea is Rhodes's comparison with buying a house at the top of the mar
   > There’s no one individual project or group of projects that would justify this
 - Data centers now pay for whichever megawatts arrive fastest, but Rhodes expects them eventually to compete with each other on the unit cost of energy, which he thinks leads toward the lowest-cost supply, solar and storage at the time of recording. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001527|Energy Capital Podcast 15:27]]; forecast, medium confidence)
   > eventually they’re going to have to compete with each other once they get it
-- Natural gas power plants cost about two and a half times what they did a few years ago, and transformers about double, according to Rhodes at the end of 2025. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]]; number, medium confidence)
+- Natural gas power plants cost about two and a half times what they did a few years ago, and transformers about double, according to Rhodes at the end of 2025. He is also a commissioner for Austin Energy and speaks in that role here. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]]; number, medium confidence)
   > natural gas power plants are two and a half times what they cost a few years ago
 - Building grid infrastructure at peak equipment prices raises bills for a long time, because the cost is locked in like a mortgage and does not adjust when the market corrects. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]]; mechanism, high confidence)
   > If we buy a bunch of expensive stuff right now, we’re gonna pay for it for a long time
@@ -88,7 +90,7 @@ The useful idea is Rhodes's comparison with buying a house at the top of the mar
 
 ## Mental Models
 
-- **Buying the house at the top of the market:** Infrastructure bought at peak prices is a fixed principal that customers keep paying after prices fall. Speed therefore has a long-lived cost, and the question of who shares it should be settled before the purchase. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]])
+- **Buying the house at the top of the market:** Infrastructure bought at peak prices is a fixed principal that customers keep paying after prices fall. Speed therefore has a long-lived cost, and Rhodes asks how that cost can be shared or the work done differently than in the past. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]])
 
 ## Predictions
 

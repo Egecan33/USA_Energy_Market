@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Two Uber executives say the cost and scarcity of public charging holds back EV drivers, while its robotaxi charging sites are steady loads of three to eight megawatts that need new transformers and sometimes stopgap gas power.
+> Two Uber executives say the cost and scarcity of public charging holds back EV drivers, while its robotaxi charging sites are steady loads of three to eight megawatts that sometimes need new transformers or stopgap gas power.
 
 [[Energy Gang]] · 2026-04-28 · Guests: [[Andrew Cornelia]] (Global head of [[Electrification|electrification]] and sustainability, Uber), [[Samarth Kedrawal]] (Global head of fleet and autonomous vehicles, Uber), [[Amy Myers Jaffe]] (Director, Energy, Climate Justice and Sustainability Lab, New York University) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9a3e8d6f-b9a4-4637-9944-3f03708bbd42.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)|Transcript]]
 
@@ -98,6 +98,8 @@ Autonomous fleet charging is a new kind of urban load: small next to a [[Data Ce
   > it takes four to six months of sustained high gasoline prices before people start to change their car buying preferences
 - Austin and Atlanta, where Uber offers Waymo's autonomous cars, are growing at almost twice the average rate of Uber's other US markets, and driver earnings there show better trends. (Samarth Kedrawal, [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t005916|Energy Gang 59:16]]; number, low confidence)
   > those two markets are growing almost twice the average growth rate of our undermarkets in the US
+- Jaffe expects autonomous vehicles to become more and more popular in cities if public anxiety about them is overcome, and says a climate resilience plan will be critical to their business success. (Amy Myers Jaffe, [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t005813|Energy Gang 58:13]]; opinion, medium confidence)
+  > what's your climate resilience plan for AVs, I think is gonna be very critical to the business success of them
 
 ## Numbers
 

@@ -43,7 +43,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000108|1:08]] **Vogtle's record and new federal support:** Testa sets out the delays and overruns at Vogtle, then the federal plan to finance long-lead parts for up to ten reactors.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000323|3:23]] **[[Cameco]] across the [[Nuclear Fuel Cycle|fuel cycle]]:** Isaac describes a business that runs from uranium mines to [[Nuclear Fuel Fabrication|fuel fabrication]] and, through [[Westinghouse Electric Company|Westinghouse]], reactors.
-- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000524|5:24]] **Nuclear fuel and [[Energy Security|energy security]]:** Fuel can be stocked for years and the Middle East is not part of the supply chain, but uranium depends heavily on trade.
+- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000524|5:24]] **Nuclear fuel and [[Energy Security|energy security]]:** A plant could run about three years without a fuel delivery and the Middle East is not part of the supply chain, but uranium depends heavily on trade.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000947|9:47]] **Five risks of a new reactor:** He argues that the [[AP1000]] removes four of the five main risks and that standard, repeated builds manage the last.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001354|13:54]] **What Vogtle taught:** The second unit cost a third less than the first by his figures; the mistake was stopping.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001612|16:12]] **Why other countries move first:** Canada and several European states can decide through a minister and a regulated utility; the US cannot.
@@ -84,6 +84,8 @@ The bronze medal argument explains why strong demand and federal interest have n
   > Poland has chosen the AP 1000 for six reactors. Bulgaria has chosen the AP 1000 for two
 - Despite years of optimistic forecasts from the nuclear industry, US utilities had made very few actual commitments to new large reactors as of June 2026. (Dan Testa, [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t002132|Energy Evolution 21:32]]; fact, high confidence)
   > there remain very few actual project announcements and commitments from utilities
+- North Carolina lawmakers were advancing a bill in June 2026 that would bar the retirement of large baseload gas or coal plants until a nuclear facility of at least 1 GW has been approved, Testa reports. (Dan Testa, [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t002132|Energy Evolution 21:32]]; fact, medium confidence)
+  > would prohibit the retirement of any large baseload gas-fired or coal-fired power plants until a nuclear facility with at least one gigawatt of capacity has been approved
 
 ## Numbers
 
@@ -125,6 +127,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 - [[Front End of the Fuel Cycle]]
 - [[Nuclear Fuel Fabrication]]
 - [[Uranium Ore Concentrate]]
+- [[Planned Coal Retirement]]
 
 ## Entities
 

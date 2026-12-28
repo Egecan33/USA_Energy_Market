@@ -92,7 +92,7 @@ It is a compact guide to what an [[Integrated Resource Plan|integrated resource 
 ## Mental Models
 
 - **Separate the process from its tools:** When planning fails, ask whether the institution is wrong or only its data and models. A public least cost proceeding can survive new conditions if the forecasts, reliability models and scenarios inside it are replaced. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000546|USEA Power Sector Podcast 5:46]])
-- **Sophistication against access:** Each gain in model detail can cost public scrutiny, because fewer outsiders can follow or challenge the result. Better analytics need matching effort to keep stakeholders able to intervene. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000230|USEA Power Sector Podcast 2:30]])
+- **Sophistication against access:** New loads and weather call for more complex tools, data and analytics, but that complexity makes it much harder for stakeholders to intervene successfully in a public planning process. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000230|USEA Power Sector Podcast 2:30]])
 - **Talk or merge:** Two routes lead to system-wide planning: let separate plans exchange assumptions until they fit, or build one model that covers all. The second works only where one company controls every layer. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t001854|USEA Power Sector Podcast 18:54]])
 
 ## Disagreements

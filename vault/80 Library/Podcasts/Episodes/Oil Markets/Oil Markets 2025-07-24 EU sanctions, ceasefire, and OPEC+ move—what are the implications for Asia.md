@@ -68,26 +68,28 @@ It explains the design of the Russian [[Oil Sanctions|oil sanctions]] in plain t
   > Even 20 year old vessels which are being sold, they are selling at a higher price than they were selling
 - Europe is short of diesel and has been cutting refining capacity, so barring Indian fuel made from Russian crude could reshuffle trade: more from the Middle East to Europe, and Indian diesel to new outlets. (Dan Colover, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001046|Oil Markets 10:46]]; mechanism, medium confidence)
   > Europe is fundamentally short diesel and has been cutting back on refining capacity in recent years
-- The EU ban on fuels made from Russian crude is hard to enforce, because refineries run crude from many countries at once and no established system links a product back to the crude it came from. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001253|Oil Markets 12:53]]; mechanism, high confidence)
+- The EU ban on fuels made from Russian crude is hard to enforce: Kapoor says refineries run crude from many countries at once, which makes tracing extremely difficult, and Mohanty notes that no foolproof tracing system exists. Kapoor expects some dispensation until October, with the main effect in 2026. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001253|Oil Markets 12:53]]; mechanism, high confidence)
   > Certain refiners who are using Russian cargoes are also using crude cargoes from Middle East, West Africa, even Latin America
 - Oil stored in tanks abroad can be relabeled when it leaves, and Colover is not sure anyone has ever had to prove which crude a refined product was made from. (Dan Colover, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001046|Oil Markets 10:46]]; fact, medium confidence)
   > once barrels go into a tank somewhere else and then they come out again, they can be relabeled
 - Russia's share of India's crude imports rose from about 2% to around 35%, so switching away would raise Indian refiners' costs as other buyers compete for the same replacement barrels. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001355|Oil Markets 13:55]]; number, high confidence)
-  > higher cost for Indian refineries for sure if they have to source elsewhere because Russian crude is cheaper
-- Some compliant tankers had begun to return to the Suez route in the second quarter of 2025, mostly with refined products, until the Houthis sank the Magic Seas and the Eternity C. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001714|Oil Markets 17:14]]; fact, high confidence)
+  > from 2% uh in the import basket, we had 35, 40 percent
+- Some compliant tankers had begun to return to the Suez route in the second quarter of 2025, mostly with refined products. After the Houthis sank the Magic Seas and the Eternity C, Kapoor saw no disruption to flows as such but a further delay to the return to normal. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001714|Oil Markets 17:14]]; fact, high confidence)
   > They were effectively sunk in the Red Sea, right, after being struck by the by the Houthis
 - S&P's shipping head saw a closure of the Strait of Hormuz in mid-2025 as very unlikely but very high impact, noting that Iran's own exports, Gulf producers and China all depend on it. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001817|Oil Markets 18:17]]; opinion, medium confidence)
   > Never say never, but in our view, very low probability and very high risk event
 - The sanctions on Russian oil were designed to cut Moscow's revenue while letting the oil flow, so that world prices stay in check. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t002137|Oil Markets 21:37]]; mechanism, high confidence)
   > keeping the Russian oil revenues lower, but letting the oil flow
-- A 100% US tariff on buyers of Russian oil would upset that design, since India and China could not replace the barrels quickly even with [[Effective Spare Capacity|OPEC spare capacity]]. Kapoor thinks the July 2025 threat may be a negotiating tactic. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t002137|Oil Markets 21:37]]; opinion, medium confidence)
+- A 100% US tariff on buyers of Russian oil, threatened on July 14, 2025 if Russia made no peace deal within 50 days, would upset that design, since India and China could not replace the barrels quickly even with [[Effective Spare Capacity|OPEC spare capacity]]. Kapoor thinks the threat may be a negotiating tactic. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t002137|Oil Markets 21:37]]; opinion, medium confidence)
   > There is no other supplies, even with [[Organization of the Petroleum Exporting Countries|OPEC]] capacity coming online, even with the spare capacity
 - Geopolitical shocks moved oil prices less in 2025 than they would have in a deficit, because surplus supply gave the market a cushion that absorbs spikes. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t002241|Oil Markets 22:41]]; mechanism, high confidence)
   > If you were in deficit, then you would certainly have a much higher impact on the price as well as the much higher risk premium
 - Extra OPEC+ exports lifted the market for very large crude carriers in the months to July 2025, helped by a premium from the Hormuz tension, while product tankers stayed subdued. (Rahul Kapoor, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t001922|Oil Markets 19:22]]; fact, high confidence)
   > got a pretty good uh I would sell [[Uplift|uplift]] over the last few months
-- Asian refiners had a wide choice of crude in mid-2025, from Canada, Brazil and the [[US Gulf Coast]] as well as the Middle East, and India had doubled its purchases from the United States. (Sambit Mohanty, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t000410|Oil Markets 4:10]]; fact, medium confidence)
-  > India has uh doubled its crude purchases from the United States
+- Colover says Asian refiners had a wide choice of crude in mid-2025, from Canada, Brazil and the [[US Gulf Coast]] as well as the Middle East; Mohanty adds that India had doubled its crude purchases from the United States. (Dan Colover, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t000410|Oil Markets 4:10]]; fact, medium confidence)
+  > refiners in Asia now have a wealth of choice on which crude they will process
+- The Israel-Iran ceasefire appeared to hold in July 2025, but Colover, who is based in the Middle East, says the region was still waiting for a long-term resolution, with Houthi attacks, Gaza, Syria and the Russia-Ukraine war unresolved around it. (Dan Colover, [[Oil Markets 2025-07-24 EU sanctions, ceasefire, and OPEC+ move—what are the implications for Asia (Transcript)#^t002030|Oil Markets 20:30]]; opinion, medium confidence)
+  > there's definitely a lot of things going on in the periphery
 
 ## Numbers
 
@@ -129,7 +131,7 @@ It explains the design of the Russian [[Oil Sanctions|oil sanctions]] in plain t
 - [[Middle Distillate]]
 - [[Oil Supply Shock]]
 - [[Crude Oil Benchmark]]
-- [[Ship-to-Ship Transfer]]
+- [[Shadow Fleet]]
 
 ## Entities
 

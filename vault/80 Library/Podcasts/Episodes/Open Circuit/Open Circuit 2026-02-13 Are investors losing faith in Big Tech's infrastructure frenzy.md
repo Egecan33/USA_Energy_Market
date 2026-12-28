@@ -53,7 +53,7 @@ It frames [[Data Center|data center]] growth as a financing and political questi
 
 - The largest US technology companies plan around $650 billion of capital spending in 2026, about 60% more than in 2025. (Stephen Lacey, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t000518|Open Circuit 5:18]]; number, high confidence)
   > around $650 billion. That's a 60% increase over last year
-- [[Google]], [[Microsoft]], [[Amazon]] and [[Meta Platforms|Meta]] together lost about $950 billion of market value in the week after their fourth-quarter 2025 earnings, after years in which investors rewarded their record spending. (Stephen Lacey, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t000518|Open Circuit 5:18]]; number, high confidence)
+- [[Google]], [[Microsoft]], [[Amazon]] and [[Meta Platforms|Meta]] together lost about $950 billion of market value in the week after their fourth-quarter 2025 earnings, although investors had rewarded their record spending at the start of the AI race. (Stephen Lacey, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t000518|Open Circuit 5:18]]; number, high confidence)
   > those four companies lost $950 billion in value last week
 - Golin says tech companies became reluctant infrastructure companies out of need, and that sophisticated capital partners should take that burden from them, because they were never designed to build infrastructure. (Caroline Golin, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t000734|Open Circuit 7:34]]; opinion, medium confidence)
   > stronger capital partners with sophistication for the tech companies to take the burden off of them becoming these infrastructure companies
@@ -81,6 +81,8 @@ It frames [[Data Center|data center]] growth as a financing and political questi
   > There isn't a single state in the country that needs to pass legislation to allow its utilities
 - Golin thinks the main reason for putting data centers in space is to escape regulation and politics on Earth, more than a shortage of power in the US. (Caroline Golin, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t004604|Open Circuit 46:04]]; opinion, low confidence)
   > the ultimate motivation has less to do with we can't get enough power in the US
+- Golin says too little is said about the materials that orbital data centers would need, and how to extract, refine and process them. She calls this the sleeping Achilles heel. (Caroline Golin, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t004604|Open Circuit 46:04]]; opinion, medium confidence)
+  > the one thing we aren't really talking about is the materials that would be needed to do that
 - Because latency is higher in space, orbital data centers would suit batch processing and model training, not inference or consumer applications, and they would still face temperature control, repair and launch constraints. (Stephen Lacey, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t004705|Open Circuit 47:05]]; mechanism, medium confidence)
   > we're talking about batch processing and model training, not inference or other consumer applications
 - US [[Behind-the-Meter Solar|rooftop solar]] has market push but no market pull: Shah says it sells through door-to-door salespeople who earn $5,000 to $10,000 in commission, not through customers asking for it. (Jigar Shah, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t005428|Open Circuit 54:28]]; opinion, medium confidence)
@@ -91,6 +93,8 @@ It frames [[Data Center|data center]] growth as a financing and political questi
   > jumps to 70% if the panels are made in the United States and not tied to China
 - Shah argues that the clean power trade group ACP has relied on appeasement and backroom deals, and that the industry should instead publicly blame the president for higher bills, as the oil lobby API did with Biden. (Jigar Shah, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t010305|Open Circuit 1:03:05]]; opinion, medium confidence)
   > I've been very disappointed by the tact that's been taken by you know, like ACP and others around appeasement
+- Shah says polling shows Democrats seen as more reliable than Republicans on keeping energy costs down for the first time in 35 years. He names no poll. (Jigar Shah, [[Open Circuit 2026-02-13 Are investors losing faith in Big Tech's infrastructure frenzy (Transcript)#^t010405|Open Circuit 1:04:05]]; fact, low confidence)
+  > for the first time in 35 years, Democrats are being viewed as more reliable on keeping energy costs down than Republicans
 
 ## Numbers
 

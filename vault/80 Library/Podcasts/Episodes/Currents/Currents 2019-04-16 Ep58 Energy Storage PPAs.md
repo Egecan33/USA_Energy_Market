@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Norton Rose Fulbright]]'s Kat Gamache explains in 2019 why a battery contract cannot be a copied wind or solar [[Power Purchase Agreement|PPA]]: it must settle charging, losses, exact product hours, operator experience and who pays for replacement cells.
+> [[Norton Rose Fulbright]]'s Kat Gamache explains in 2019 why a battery contract cannot be a copied wind or solar [[Power Purchase Agreement|PPA]]: it must settle charging, losses, exact product hours, operator experience and how worn-out batteries are replaced.
 
 [[Currents]] · 2019-04-16 · Guests: [[Kat Gamache]] (Senior counsel, who drafts and negotiates storage PPAs for developers and also represents lenders, Norton Rose Fulbright) · [Listen](https://www.spreaker.com/episode/ep58-energy-storage-ppas--51743025) · [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)|Transcript]]
 
@@ -33,7 +33,7 @@ Todd Alexander of the law firm [[Norton Rose Fulbright]] interviews his colleagu
 
 ## Why It Matters
 
-It is a practical checklist for reading or drafting a storage offtake contract, and most of the items (charging duty, losses, product hours, [[Battery Augmentation|augmentation]] cash) do not depend on the year. The market and tax points are dated to 2019. As outside context, the 2022 [[Inflation Reduction Act]] later gave [[Standalone Storage|standalone storage]] its own tax credit, which removed one of the two reasons she gives for pairing.
+It is a practical checklist for reading or drafting a storage offtake contract, and most of the items (charging duty, losses, product hours, [[Battery Augmentation|augmentation]] cash) do not depend on the year. The market and tax points are dated to 2019.
 
 ## Episode Map
 
@@ -61,9 +61,9 @@ It is a practical checklist for reading or drafting a storage offtake contract, 
   > it would be prudent in that circumstance to account for the losses, the round trip losses
 - Four hours was a typical duration for lithium-ion storage in US contracts in 2019, though some uses need more and others mainly need fast ramping. Cobalt supply was a concern. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t000758|Currents 7:58]]; fact, high confidence)
   > four hours has been uh pretty typical, but again, it goes back to the the product that you need it for
-- Storage contract pricing follows the product. A shifting product can pay [[Per-Unit Voltage|per unit]] delivered in set hours, which rewards charging when power is cheap and selling when the buyer values it, while an availability product can pay a flat fee. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t000859|Currents 8:59]]; mechanism, high confidence)
+- Storage contract pricing follows the product. A shifting product can pay [[Per-Unit Voltage|per unit]] delivered in set hours, which encourages charging at certain times of day and selling when the buyer values the power more, while an availability product can pay a flat fee. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t000859|Currents 8:59]]; mechanism, high confidence)
   > with a shifting product, you might have a variable payment based on the quantity of electricity put to the grid for a certain time of day
-- A New England utility that faced a costly transmission upgrade published its price and asked storage developers to beat it, spelling out the hours, capacity and number of calls it wanted. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001000|Currents 10:00]]; fact, high confidence)
+- A New England utility that faced a costly transmission upgrade published its price and asked storage developers to beat it, spelling out the times of day, the maximum capacity and how many hours it would call on the battery. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001000|Currents 10:00]]; fact, high confidence)
   > it issued an RFP and said what that price was, and it said, hey, storage developers, come and give me a better price
 - When a buyer reserves only certain hours, a battery owner can take a fixed monthly fee for those hours and sell energy and [[Ancillary Service|ancillary services]] at market prices the rest of the time, which improves the project's economics. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001115|Currents 11:15]]; mechanism, high confidence)
   > they would be getting a essentially fixed monthly fee just for being there
@@ -71,7 +71,7 @@ It is a practical checklist for reading or drafting a storage offtake contract, 
   > the off taker under that particular [[Power Purchase Agreement|PPA]] has no other rights at any other time
 - One 2019 [[Behind-the-Meter Storage|behind-the-meter battery]] deal earned three payments at once: an incentive, a payment for reducing customers' demand from the grid, and an energy management contract with the host customer. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001324|Currents 13:24]]; fact, high confidence)
   > So that was three revenue streams right there
-- Lithium-ion cells wear out before a normal PPA ends. Some contracts give the battery a shorter term than the paired plant, but by 2019 more developers planned to replace the batteries during the term. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001424|Currents 14:24]]; fact, high confidence)
+- Lithium-ion batteries wear out before a normal PPA ends, in about five to ten years or sooner in some cases. Some contracts give the battery a shorter term than the paired plant, but by 2019 more developers planned to replace the batteries during the term. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001424|Currents 14:24]]; fact, high confidence)
   > developers are just planning on replacing the batteries
 - Some lenders worry whether a storage project will have enough cash when batteries need replacing, for example in five years, and how the developer justifies the amount set aside. (Kat Gamache, [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001525|Currents 15:25]]; fact, high confidence)
   > ensuring that s sufficient cash is going to be there in five years when you need to replace the batteries
@@ -83,6 +83,7 @@ It is a practical checklist for reading or drafting a storage offtake contract, 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Typical duration of contracted lithium-ion storage | 4 | hours | 2019 | United States | Kat Gamache | [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t000758\|Currents 7:58]] |
+| Time until the batteries in a storage contract need replacing | 5 to 10, sometimes less | years | 2019 |  | Kat Gamache | [[Currents 2019-04-16 Ep58 Energy Storage PPAs (Transcript)#^t001424\|Currents 14:24]] |
 
 ## Mental Models
 
@@ -132,3 +133,4 @@ It is a practical checklist for reading or drafting a storage offtake contract, 
 - Did federal regulators later settle whether a grid-charged battery can keep [[Public Utility Regulatory Policies Act|PURPA]] status?
 - Which operator experience tests do current storage contracts use in place of the old wind ones?
 - Did the New England utility choose storage over its transmission upgrade?
+- Does [[Standalone Storage|standalone storage]] now qualify for its own tax credit, and does that remove one of the two reasons Gamache gives for pairing?

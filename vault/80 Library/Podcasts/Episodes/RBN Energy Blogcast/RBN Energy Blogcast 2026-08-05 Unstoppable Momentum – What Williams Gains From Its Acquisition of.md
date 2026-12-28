@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Why It Matters
 
-If the deal closes, one company will own gathering in the [[Haynesville Shale|Haynesville]], two pipelines into the [[Gillis Hub|Gillis hub]], long-haul [[Transcontinental Gas Pipe Line|Transco]] capacity and part of an [[Liquefied Natural Gas|LNG]] project and its supply line. That is a useful example of a pipeline company building a chain from the wellhead to export. The figures on Momentum's assets come from the companies' announcements, and the piece raises no concerns about valuation, competition or lower gas prices.
+If the deal closes, one company will own gathering in the [[Haynesville Shale|Haynesville]], two pipelines into the [[Gillis Hub|Gillis hub]], long-haul [[Transcontinental Gas Pipe Line|Transco]] capacity and part of an [[Liquefied Natural Gas|LNG]] project and its supply line. That is a useful example of a pipeline company building a chain from the wellhead to export. The totals for Momentum's platform are Williams's own figures, and the piece raises no concerns about valuation, competition or lower gas prices.
 
 ## Episode Map
 

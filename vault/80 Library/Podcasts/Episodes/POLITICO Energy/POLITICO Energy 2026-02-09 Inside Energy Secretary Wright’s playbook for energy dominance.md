@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 > Energy Secretary Chris Wright argues that steady new demand such as data centers lowers power prices, while wind, solar and state renewable mandates raise them by paying for a second grid.
 
-[[POLITICO Energy]] · 2026-02-09 · Guests: [[Chris Wright]] (US Secretary of Energy, [[US Department of Energy]]) · [Listen](https://traffic.megaphone.fm/POLL1110987889.mp3?updated=1770478637) · [[POLITICO Energy 2026-02-09 Inside Energy Secretary Wright’s playbook for energy dominance (Transcript)|Transcript]]
+[[POLITICO Energy]] · 2026-02-09 · Guests: [[Chris Wright]] (US Secretary of Energy; built his career in shale before taking office, [[US Department of Energy]]) · [Listen](https://traffic.megaphone.fm/POLL1110987889.mp3?updated=1770478637) · [[POLITICO Energy 2026-02-09 Inside Energy Secretary Wright’s playbook for energy dominance (Transcript)|Transcript]]
 
 ## Summary
 
@@ -43,7 +43,7 @@ Pressed on gas failures in [[Winter Storm Uri]], he concedes big mistakes in win
 
 ## Why It Matters
 
-It sets out the reasoning behind federal energy policy in early 2026: judge resources at the peak hour, and treat [[Load Growth|load growth]] as a cure for high rates. The state comparisons come from the official defending the policy and are given without sources or controls for other causes, so they are claims to test. The reactor date is specific enough to score.
+It sets out the reasoning behind federal energy policy in early 2026: judge resources at the peak hour, and treat [[Load Growth|load growth]] as a cure for high rates. The state comparisons come from the official defending the policy, who built his career in the shale industry and calls oil and gas "my business", and are given without sources or controls for other causes, so they are claims to test. The reactor date is specific enough to score.
 
 ## Episode Map
 

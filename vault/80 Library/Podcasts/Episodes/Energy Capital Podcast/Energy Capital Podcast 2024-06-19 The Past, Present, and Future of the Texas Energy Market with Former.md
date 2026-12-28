@@ -29,7 +29,7 @@ updated: '2026-12-28'
 > [!warning] Free preview
 > The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
-> In a free preview, former Texas utility commission chair Becky Klein argues that [[Electric Reliability Council of Texas|ERCOT]] market design works only if leaders first settle on principles, as they did when they chose competition and an [[Energy-Only Market|energy-only market]].
+> In a free preview, former Texas utility commission chair Becky Klein argues that [[Electric Reliability Council of Texas|ERCOT]] market design comes down to first principles: settle the direction first, as Texas did when it chose competition and an [[Energy-Only Market|energy-only market]].
 
 [[Energy Capital Podcast]] · 2024-06-19 · Guests: [[Becky Klein]] (Former chair, [[Public Utility Commission of Texas]]; founder and board member of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute, Texas Energy Poverty Research Institute) · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the) · [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
 
@@ -62,12 +62,14 @@ It gives a first-hand account of how Texas restructuring was agreed and shows th
   > those are the principles that we ought to be adhering to now
 - Texas policy has drifted toward central planning instead of sending a market [[Signal Energy|signal]] and letting the market respond, according to host Doug Lewin. (Doug Lewin, [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001304|Energy Capital Podcast 13:04]]; opinion, low confidence)
   > an emphasis on on a centrally planned system versus sending a market signal
+- Klein expects the review of alternative market designs to end with a decision that they will not work for Texas, followed by further improvement of the existing design. (Becky Klein, [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001304|Energy Capital Podcast 13:04]]; opinion, medium confidence)
+  > we'll get to a point where there will be a decision as to okay that's not going to work for us
 - [[Winter Storm Uri]] was more a failure of the performance and flexibility of existing capacity than a shortage of capacity, a view Lewin attributes to Klein; the preview ends before she confirms it. (Doug Lewin, [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001425|Energy Capital Podcast 14:25]]; opinion, low confidence)
   > much more about performance of the capacity we had, sort of a lack of operational performance
 
 ## Mental Models
 
-- **First principles, then guardrails:** Agree on the direction before arguing about rules. Once the goal is fixed, such as a competitive [[Energy-Only Market|energy-only market]], regulators set guardrails and widen or move them as technology and demand change, without reopening the goal each time. (Becky Klein, [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]])
+- **First principles, then guardrails:** Agree on the direction before arguing about rules. Once the goal is fixed, such as a competitive [[Energy-Only Market|energy-only market]], regulators set guardrails and widen or move them as technology and demand change. (Becky Klein, [[Energy Capital Podcast 2024-06-19 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]])
 
 ## Predictions
 

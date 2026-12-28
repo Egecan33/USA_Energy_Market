@@ -83,7 +83,7 @@ It gives a mechanism for how slow approvals can raise both cost and emissions: t
   > older generation units that are running longer than we expected
 - Homer says the emissions result surprised people who saw the study most: they expected that building less would lower emissions, but the need for reliability means burning whatever is available to keep the lights on. (Rob Homer, [[USEA Power Sector Podcast 2026-06-29 USEPF The Impact of Permitting Delays in the PJM Market (Transcript)#^t002725|USEA Power Sector Podcast 27:25]]; opinion, medium confidence)
   > we figured if we built less then emissions would be better
-- Batteries were missing from the study's new-build charts. Homer, asked by an [[Electric Power Research Institute|EPRI]] modeler, called it probably a reporting oversight and guessed that battery build in the constrained cases was perhaps 10 to 15% lower. (Rob Homer, [[USEA Power Sector Podcast 2026-06-29 USEPF The Impact of Permitting Delays in the PJM Market (Transcript)#^t002949|USEA Power Sector Podcast 29:49]]; fact, high confidence)
+- Batteries were missing from the study's new-build charts. Homer, asked by an [[Electric Power Research Institute|EPRI]] modeler, called it probably a reporting oversight. He first expected battery build in the constrained cases to be nearly the same, then guessed it was perhaps 10 to 15% lower. (Rob Homer, [[USEA Power Sector Podcast 2026-06-29 USEPF The Impact of Permitting Delays in the PJM Market (Transcript)#^t002949|USEA Power Sector Podcast 29:49]]; fact, medium confidence)
   > So that's probably just an oversight on the reporting side of things
 
 ## Numbers

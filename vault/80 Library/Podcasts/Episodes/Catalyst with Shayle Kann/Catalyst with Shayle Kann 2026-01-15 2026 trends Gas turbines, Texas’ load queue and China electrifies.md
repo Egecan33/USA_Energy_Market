@@ -129,7 +129,7 @@ It puts figures on two things that bear on US power prices: what a new gas plant
 
 ## Mental Models
 
-- **Read cost by [[Delivery Year|delivery year]], not by announcement:** A plant cost series ordered by the year each project comes online, and updated as filings change, shows what the market expects to pay in the future. A single average of announced costs hides the slope. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-15 2026 trends Gas turbines, Texas’ load queue and China electrifies (Transcript)#^t002242|Catalyst with Shayle Kann 22:42]])
+- **Read cost by [[Delivery Year|delivery year]], not by announcement:** A plant cost series ordered by the year each project comes online, and updated as filings change, shows what the market expects to pay in the future. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-15 2026 trends Gas turbines, Texas’ load queue and China electrifies (Transcript)#^t002242|Catalyst with Shayle Kann 22:42]])
 - **Ask what each forecaster is paid for:** When two informed parties forecast the same quantity and differ widely, compare what information each counts and how each earns money. A party paid to build assets has a reason to forecast high. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-15 2026 trends Gas turbines, Texas’ load queue and China electrifies (Transcript)#^t003904|Catalyst with Shayle Kann 39:04]])
 - **What would need to be true:** Test a large forecast by restating it as a comparison and listing the conditions it needs, for example whether Texas in 2030 would use as much power as a third of the United States does today. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-15 2026 trends Gas turbines, Texas’ load queue and China electrifies (Transcript)#^t004128|Catalyst with Shayle Kann 41:28]])
 

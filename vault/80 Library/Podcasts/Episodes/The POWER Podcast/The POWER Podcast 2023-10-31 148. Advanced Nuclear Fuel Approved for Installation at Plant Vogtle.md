@@ -81,7 +81,7 @@ It explains why a one-point rise in [[Uranium Enrichment|enrichment]] matters: t
 
 ## Mental Models
 
-- **A technical limit that is really a regulatory line:** Some limits matter less for physics than for the number of licenses written around them. The first project past the line has to prove the paperwork, and its most useful output is the list of rules that got in the way. (Johnathan Chavers, [[The POWER Podcast 2023-10-31 148. Advanced Nuclear Fuel Approved for Installation at Plant Vogtle (Transcript)#^t000308|The POWER Podcast 3:08]])
+- **A technical limit that is really a regulatory line:** Some limits matter less for physics than for the number of licenses written around them. The first project past the line shows that it can be done under the existing rules and finds where those rules are inefficient. (Johnathan Chavers, [[The POWER Podcast 2023-10-31 148. Advanced Nuclear Fuel Approved for Installation at Plant Vogtle (Transcript)#^t000308|The POWER Podcast 3:08]])
 
 ## Predictions
 
@@ -128,3 +128,4 @@ It explains why a one-point rise in [[Uranium Enrichment|enrichment]] matters: t
 - Did the assemblies go into Vogtle in 2025 as planned, and what has their performance been?
 - How will the [[Nuclear Regulatory Commission|NRC]] change its rules for fuel above 5%, and how much time would that save the next applicants?
 - How much extra output would existing reactors gain from longer cycles and higher [[Fuel Burnup|burnup]]?
+- Host Aaron Larson says Quad Cities already ran a two-year refueling schedule on 5% fuel. For how many US plants is enrichment above 5% really needed to reach 24 months?

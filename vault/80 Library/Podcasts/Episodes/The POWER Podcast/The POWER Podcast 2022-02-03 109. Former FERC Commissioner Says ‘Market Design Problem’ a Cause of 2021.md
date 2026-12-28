@@ -41,7 +41,7 @@ He asks for honesty about 100% clean energy claims based on offsets, since the g
 
 ## Why It Matters
 
-It is a clear early statement of the missing-incentive reading of Uri, from someone who voted on market rules, and it names the question of who is obliged to serve in an [[Organized Wholesale Market|organized market]]. He now advises energy clients, and the interviewer does not challenge him, so the [[Federal Energy Regulatory Commission|FERC]] and [[North American Electric Reliability Corporation|NERC]] findings on freezing and fuel should be read beside it.
+It is a clear early statement of the missing-incentive reading of Uri, from someone who voted on market rules, and it names the question of who is obliged to serve in an [[Organized Wholesale Market|organized market]]. He now advises energy clients, and before his time in government he represented electric and gas utilities before state commissions, which bears on his praise for the [[Vertically Integrated Utility|vertically integrated]] model; the interviewer does not challenge him, so the [[Federal Energy Regulatory Commission|FERC]] and [[North American Electric Reliability Corporation|NERC]] findings on freezing and fuel should be read beside it.
 
 ## Episode Map
 
@@ -76,7 +76,7 @@ It is a clear early statement of the missing-incentive reading of Uri, from some
   > the problems of rhetoric and uh policy decisions getting ahead of what's actually happening
 - McNamee says the [[Vertically Integrated Utility|vertically integrated utilities]] of the US Southeast achieve affordability, reliability and clean energy goals together, partly through [[Integrated Resource Plan|integrated resource planning]], and that [[Energy Information Administration|EIA]] data show all-in prices there tend to be below those in [[Regional Transmission Organization|RTO]] markets. (Bernard McNamee, [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t001808|The POWER Podcast 18:08]]; opinion, medium confidence)
   > the cost on a per kilowatt-hour for power in the southeast tends to be less than in the RTO markets
-- A vertically integrated utility has an obligation to serve under state oversight, whereas in FERC-regulated wholesale markets nobody really does: a generator may choose not to bid and at most pay a penalty. (Bernard McNamee, [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t001909|The POWER Podcast 19:09]]; mechanism, medium confidence)
+- A vertically integrated utility has an obligation to serve under state oversight, whereas in FERC-regulated wholesale markets nobody really does: a generator may choose not to bid and may pay a penalty. (Bernard McNamee, [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t001909|The POWER Podcast 19:09]]; mechanism, medium confidence)
   > nobody really has an obligation to serve
 - Different regional power models are an advantage for the US, in McNamee's view, because states can compare what works, and one national model would not suit such varied resources and loads. (Bernard McNamee, [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t002022|The POWER Podcast 20:22]]; opinion, medium confidence)
   > having a more diverse way of [[Frequency Regulation|regulation]] of electricity is actually beneficial to the country
@@ -89,7 +89,7 @@ It is a clear early statement of the missing-incentive reading of Uri, from some
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Liquefied Natural Gas\|LNG]] export facilities approved within a year of the [[Federal Energy Regulatory Commission\|FERC]] compromise | 14 | facilities | 2020 | United States | Bernard McNamee | [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t000322\|The POWER Podcast 3:22]] |
+| [[Liquefied Natural Gas\|LNG]] export facilities approved within a year of the [[Federal Energy Regulatory Commission\|FERC]] compromise | 14 | facilities |  | United States | Bernard McNamee | [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t000322\|The POWER Podcast 3:22]] |
 | FERC orders issued per year | about 1,000 | orders/year | 2020 | United States | Bernard McNamee | [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t000212\|The POWER Podcast 2:12]] |
 | Natural gas share of electricity | about 40 | percent | 2022 | United States | Bernard McNamee | [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t001343\|The POWER Podcast 13:43]] |
 | Nuclear share of electricity | 20 | percent | 2022 | United States | Bernard McNamee | [[The POWER Podcast 2022-02-03 109. Former FERC Commissioner Says ‘Market Design Problem’ a Cause of 2021 (Transcript)#^t001343\|The POWER Podcast 13:43]] |

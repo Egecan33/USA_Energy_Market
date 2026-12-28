@@ -26,7 +26,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Electric Power Research Institute|EPRI]] and [[Google]] say data centers can cut load for short periods when the grid is stressed, and that the missing pieces are proof on live sites, utility programs and a common [[Signal Energy|signal]] protocol.
+> [[Electric Power Research Institute|EPRI]] and [[Google]] say data centers can cut load when the grid is stressed, and that the missing pieces are proof on live sites, utility programs and a common [[Signal Energy|signal]] protocol.
 
 [[EPRI Current]] · 2025-06-18 · Guests: [[David Porter]] (Vice president of [[Electrification|electrification]] and sustainable energy strategy, Electric Power Research Institute), [[Briana Kobor]] (Head of energy market innovation, Google) · [Listen](https://epricurrent.podbean.com/e/54-balancing-ai-growth-with-grid-reliability-inside-epri-s-dcflex-initiative/) · [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)|Transcript]]
 
@@ -63,7 +63,7 @@ It shows what stood between a promising idea and a planning resource in mid-2025
   > it's only going to be part of the picture for what we need to solve
 - DCFlex's Arizona project, with [[Arizona Public Service]], [[Salt River Project]] and [[Emerald AI]], aims to scale a data center's load down by 25%. Porter gives several hundred megawatts as its size without saying whether that is the site or the cut, and reports no result yet. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001310|EPRI Current 13:10]]; fact, medium confidence)
   > we'll be able to scale down the full load on that data center by 25%
-- All of the first DCFlex projects run in production data centers, not in a laboratory, which makes the evidence stronger but puts the participating companies' operations at risk during tests. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001416|EPRI Current 14:16]]; fact, high confidence)
+- All of the first DCFlex projects run in production data centers, not in a laboratory. Porter says the participating companies take on a lot of risk by doing so. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001416|EPRI Current 14:16]]; fact, high confidence)
   > These are all taking place in production facilities. We're not doing lab tests
 - DCFlex will test [[Renewable Diesel|hydrotreated vegetable oil]] in backup generators because air rules treat it the same as diesel. If monitoring proves it cleaner, generators might be allowed to run for longer. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001524|EPRI Current 15:24]]; mechanism, medium confidence)
   > We may be able to enable longer runtimes with that versus diesel
@@ -79,8 +79,10 @@ It shows what stood between a promising idea and a planning resource in mid-2025
   > grid emergencies don't necessarily light up a day ahead of time so we can prepare for them
 - Global companies do not want a different signal format for every utility, so DCFlex aims to develop standard communication and control protocols that would let more kinds of [[Large Load|large load]] take part. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t002414|EPRI Current 24:14]]; mechanism, medium confidence)
   > develop those standard protocols that then can work with Google and their peers and other large loads
-- Google is investing in [[Enhanced Geothermal System|enhanced geothermal]] and advanced nuclear, but Kobor says these are still a couple of years out and that [[Energy Efficiency|energy efficiency]] and [[Demand Response|demand response]] are the only clean flexible resources available at scale today. She does not mention batteries. (Briana Kobor, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t002731|EPRI Current 27:31]]; opinion, low confidence)
+- Google is investing in [[Enhanced Geothermal System|enhanced geothermal]] and advanced nuclear, but Kobor says these are still a couple of years out and that [[Energy Efficiency|energy efficiency]] and [[Demand Response|demand response]] are the only clean flexible resources available at scale today. She does not weigh batteries against them here. (Briana Kobor, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t002731|EPRI Current 27:31]]; opinion, low confidence)
   > the only clean, flexible resource that is available today at scale is energy efficiency and demand response
+- Kobor argues that if data centers with a high [[Load Factor|load factor]] can cut their use at the peak, all ratepayers benefit, because grid assets are better used and renewables are easier to integrate. (Briana Kobor, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t002731|EPRI Current 27:31]]; opinion, medium confidence)
+  > if we can really start to reduce on the peak, we start to see massive benefits for all ratepayers for better utilization of assets
 
 ## Numbers
 
@@ -92,7 +94,7 @@ It shows what stood between a promising idea and a planning resource in mid-2025
 
 ## Mental Models
 
-- **Three tests for flexible computing:** Ask whether the load really falls when called, whether customers still get their products on time while it does, and how long the cut can last. A site that passes only the first is not yet something a planner can rely on. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001524|EPRI Current 15:24]])
+- **Three tests for flexible computing:** Ask whether the load really falls when called, whether customers still get their products on time while it does, and how long the cut can last. (David Porter, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t001524|EPRI Current 15:24]])
 - **From favor to program:** Load cuts agreed by phone between people who know each other can help in one storm but cannot be planned around. Turning them into a resource takes fixed signals, contract terms and a role in the planners' models. (Briana Kobor, [[EPRI Current 2025-06-18 54. Balancing AI Growth with Grid Flexibility Inside EPRI’s DCFlex Initiative (Transcript)#^t002059|EPRI Current 20:59]])
 
 ## Disagreements

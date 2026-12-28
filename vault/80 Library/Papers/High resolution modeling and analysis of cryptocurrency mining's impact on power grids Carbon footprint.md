@@ -38,7 +38,7 @@ Ali Menati, Xiangtian Zheng, Kiyeob Lee, Ranyu Shi, Pengwei Du, Chanan Singh, Le
 
 ## Summary
 
-The authors, mostly at Texas A&M with one co-author from [[Electric Reliability Council of Texas|ERCOT]], ask how cryptocurrency mining affects carbon emissions, reliability and prices on the Texas grid. They argue that earlier studies relied on aggregate monthly or regional data. They combine ERCOT measurements of twenty large flexible loads with a synthetic 2,000-bus Texas model.
+The authors, mostly at Texas A&M with one co-author from [[Electric Reliability Council of Texas|ERCOT]], ask how cryptocurrency mining affects carbon emissions, reliability and prices on the Texas grid. They say most recent studies and reports relied on aggregated data, such as monthly or regional power use. They combine ERCOT measurements of twenty large flexible loads with a synthetic 2,000-bus Texas model.
 
 In the real data, mining load moved strongly against prices and [[Net Load|net load]] from July 7 to 21, 2022, but hardly at all over the whole period from January 2021 to October 2022. The authors cannot tell whether miners were following [[Demand Response|demand response]] orders or reacting to prices.
 
@@ -80,7 +80,7 @@ Correlations use [[Electric Reliability Council of Texas|ERCOT]] SCADA data for 
   > complete or even partial flexibility, could potentially mitigate reliability incidents and completely offset the adverse impact of new mining loads
 - Simulated mines that run only when the LMP at their bus is below $40/MWh leave county-level prices almost the same as with no mines, in the instance the paper shows. Constant mining load at the same locations changes prices significantly. (p. 5)
   > almost identical that there only is negligible difference in LMPs whereas there are significant changes in Fig. 4-b
-- Over 61 simulated summer days in 2020, with 100 MW or 600 MW of mining added at selected locations, average hourly LMPs could rise significantly when the mines ran constantly and may not do so when they were price-responsive. (p. 12)
+- Over 61 simulated summer days in 2020, with 100 MW or 600 MW of mining added at selected locations, average hourly LMPs could rise significantly when the mines ran constantly and may not do so when they were price-responsive. The figure behind this shows price-responsive runs at 100 MW only; the 600 MW cases are all constant load. (p. 12)
   > LMPs could become significantly higher when constant mining loads are added to the synthetic Texas grid, however, LMPs may not become significantly higher when the loads are price-responsive
 - The price disruption is not specific to crypto. The authors say any [[Load Growth|load growth]] would cause the same effect and that they single out mining because it is growing at an unprecedented pace. (p. 5)
   > any types of load growth will lead to the same disruptions

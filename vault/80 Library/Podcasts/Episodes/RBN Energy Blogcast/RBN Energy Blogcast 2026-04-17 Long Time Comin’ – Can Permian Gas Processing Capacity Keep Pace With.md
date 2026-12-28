@@ -53,7 +53,7 @@ It moves attention from pipelines to plants. A higher [[Waha Hub|Waha]] price si
   > the need to develop new capacity to process the increasing volumes of [[Associated Natural Gas|associated gas]] from Permian wells
 - Nearly 10 Bcf/d of new Permian gas processing capacity came online from 2022 to 2025 and another 1.4 Bcf/d in the first quarter of 2026, just over half of it in the [[Delaware Basin]]. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000219|RBN Energy Blogcast 2:19]]; number, high confidence)
   > another 1.4 BCF per day started up in Q1 2026
-- More than 50 new, relocated or expanded gas processing plants started in the Permian between 2022 and early 2026, led by [[Targa Resources]] and [[Energy Transfer]] with 11 each and Enterprise Products Partners with eight. The audio garbles Energy Transfer's name. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000327|RBN Energy Blogcast 3:27]]; number, medium confidence)
+- More than 50 new, relocated or expanded gas processing plants started in the Permian between 2022 and early 2026, including 11 each from [[Targa Resources]] and [[Energy Transfer]] and eight from Enterprise Products Partners. The audio garbles Energy Transfer's name. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000327|RBN Energy Blogcast 3:27]]; number, medium confidence)
   > more than 50 new or relocated processing plants and expansions came online during that period
 - At least 4 Bcf/d more Permian processing capacity is under development for start-up between the second quarter of 2026 and mid-2028, about 2 Bcf/d of it in the [[Midland Basin]], and no announced project has a date after that. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000327|RBN Energy Blogcast 3:27]]; number, high confidence)
   > No projects announced so far have online dates past Q2 2028
@@ -83,7 +83,7 @@ It moves attention from pipelines to plants. A higher [[Waha Hub|Waha]] price si
 
 ## Mental Models
 
-- **The bottleneck moves along the chain:** Relieving one limit raises output until the next one binds. When pipelines ended the [[Permian Basin|Permian]]'s takeaway shortage, better prices would encourage more gas, and processing plants would become the next constraint to watch. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000219|RBN Energy Blogcast 2:19]])
+- **The bottleneck moves along the chain:** Relieving one limit raises output until the next one binds. If new pipelines end the [[Permian Basin|Permian]]'s takeaway shortage, better prices would encourage more gas, and processing plants would become the next constraint to watch. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000219|RBN Energy Blogcast 2:19]])
 
 ## Predictions
 
@@ -91,7 +91,7 @@ It moves attention from pipelines to plants. A higher [[Waha Hub|Waha]] price si
   > to $1.28 per million BTU in 2027 and 70 cents per million BTU in 2028
 - [ ] Waha will trade at an average discount to Henry Hub of about $0.70/MMBtu in 2028. **Deadline:** 2028-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000108|RBN Energy Blogcast 1:08]])
   > 70 cents per million BTU in 2028
-- [ ] Nine new gas processing plants and two expansions, about 2.4 [[Billion Cubic Feet per Day|Bcf/d]] together, will start in the [[Permian Basin|Permian]] by the end of 2026. **Deadline:** 2026-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000327|RBN Energy Blogcast 3:27]])
+- [ ] Nine new gas processing plants and two expansions, about 2.4 [[Billion Cubic Feet per Day|Bcf/d]] together, are slated to start in the [[Permian Basin|Permian]] by the end of 2026. **Deadline:** 2026-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000327|RBN Energy Blogcast 3:27]])
   > are slated to come online by the end of this year
 - [ ] Provided takeaway limits are resolved and Waha prices stay strong, the [[Delaware Basin]] will need 4 to 6 Bcf/d of processing capacity beyond announced projects by the middle of the 2030s. **Deadline:** 2035. (Housley Carr, [[RBN Energy Blogcast 2026-04-17 Long Time Comin’ – Can Permian Gas Processing Capacity Keep Pace With (Transcript)#^t000634|RBN Energy Blogcast 6:34]])
   > will require 4-6 BCF per day of additional processing capacity, beyond what's already planned

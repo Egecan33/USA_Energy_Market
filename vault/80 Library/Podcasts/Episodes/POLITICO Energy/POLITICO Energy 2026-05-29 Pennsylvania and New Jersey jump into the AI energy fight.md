@@ -64,7 +64,7 @@ It marks a move by large [[PJM Interconnection|PJM]] states from welcoming data 
   > he's threatened to pull his state out of PJM Interconnection
 - Both governors are trying to keep the economic benefit of data centers while answering growing community opposition, and Tamborrino sees this as the next wave in how governors talk about the subject. (Kelsey Tamborrino, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000624|POLITICO Energy 6:24]]; opinion, medium confidence)
   > trying to navigate this balance between economic benefits and wanting investment in their state, but also confronting the growing community backlash
-- Ohio's Republican governor asked on the same day for a pause in considering data center tax exemption requests, which suggests that states of both parties see tax incentives as leverage over data center growth. (Kelsey Tamborrino, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000833|POLITICO Energy 8:33]]; fact, high confidence)
+- Ohio's Republican governor asked on the same day for a pause in considering data center tax exemption requests, which Tamborrino reads as part of a broader question of how states can use tax incentives as leverage to reach their goals. (Kelsey Tamborrino, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000833|POLITICO Energy 8:33]]; fact, high confidence)
   > call for a pause of consideration of data center tax exemption requests while the state grapples with the growth of data centers
 - In late May 2026 the US House planned to vote the following week on a bipartisan package of bills to ease geothermal permitting. (Nirmal Mulaikal, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000933|POLITICO Energy 9:33]]; fact, high confidence)
   > The House is planning to vote on a bipartisan package of bills next week aimed at easing the permitting process for geothermal energy
@@ -80,7 +80,7 @@ It marks a move by large [[PJM Interconnection|PJM]] states from welcoming data 
 
 ## Mental Models
 
-- **Voluntary standard, conditional benefit:** A state can publish standards without making a rule and still gain influence if tax breaks and fast permits go only to those who comply. The force of the standard equals the value of the benefit withheld. (Kelsey Tamborrino, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000417|POLITICO Energy 4:17]])
+- **Voluntary standard, conditional benefit:** A state can publish standards without making a rule and still gain influence if tax breaks and fast permits go only to those who comply. Tamborrino adds that a law tying the tax breaks to the standards would be more of a forcing mechanism. (Kelsey Tamborrino, [[POLITICO Energy 2026-05-29 Pennsylvania and New Jersey jump into the AI energy fight (Transcript)#^t000417|POLITICO Energy 4:17]])
 
 ## Concepts
 

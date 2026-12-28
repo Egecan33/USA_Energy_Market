@@ -78,7 +78,7 @@ It shows where the real conflict over [[FERC Order 1920|Order 1920]] lay: not in
   > there were a couple of court decisions that really defanged it and rendered it useless
 - Order 1977 lets a state finish its siting process before FERC steps in, which is slower than the parallel process first proposed but won a 3-0 vote. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0099|Volts ¶99]]; fact, high confidence)
   > do a sequential process, let the states fully do their thing, and then FERC steps in
-- Most people expect federal siting permits to be used rarely if ever; the main effect is pressure in cases such as Pennsylvania rejecting a line because most of its benefits went to other states. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0097|Volts ¶97]]; opinion, medium confidence)
+- Most people think federal siting permits may rarely, if ever, be used; the main effect is pressure in cases such as Pennsylvania rejecting a line because most of its benefits went to other states. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0097|Volts ¶97]]; opinion, medium confidence)
   > it's sort of a "carry a big stick" type of policy that may rarely, if ever, actually be used
 - The [[US Department of Energy|Department of Energy]]'s Transmission Facilitation Program makes the government an anchor customer that helps a line attract private subscribers. It has $2.5 billion of authority, against $20 billion in the original proposal. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0117|Volts ¶117]]; mechanism, high confidence)
   > they've got $2.5 billion authorized to use for that program
@@ -96,6 +96,8 @@ It shows where the real conflict over [[FERC Order 1920|Order 1920]] lay: not in
   > you have to go through the full NEPA at each separate stage
 - Lawyers Gramlich has spoken with call Order 1920 as legally bulletproof as it can be made, but he is not a lawyer and says that does not assure what any given court will do. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0113|Volts ¶113]]; opinion, low confidence)
   > being legally bulletproof by itself doesn't assure what any, you know, random judge from a bad circuit
+- FERC could next require dynamic line ratings on existing lines, says Gramlich, who could see something like that happening in the near term. He argues that they get more out of the existing grid even if no new line is built. (Rob Gramlich, [[Volts 2024-05-24 FERC's new rule and other exciting transmission news (Transcript)#^p0150|Volts ¶150]]; opinion, medium confidence)
+  > there are really good proposals to say where and when dynamic line ratings could be required
 
 ## Numbers
 

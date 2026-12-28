@@ -155,6 +155,7 @@ It is a dated forecast with numbers that can be scored: 34 GW in 2030 as base, 2
 ## Open Questions
 
 - How does actual US [[Computational Load|data center load]] compare with the 2024 path from 17 GW to 34 GW in 2030?
-- Why are the high-case gas figures larger than the 7 GW per [[Billion Cubic Feet per Day|Bcf/d]] rule gives for the added load?
+- Kearl's base case adds 14 GW by 2030, but he also states it as 17 GW today to 34 GW, a rise of 17 GW. Which starting point does the 2 [[Billion Cubic Feet per Day|Bcf/d]] gas figure use?
+- Why are the high-case gas figures larger than the 7 GW per Bcf/d rule gives for the added load?
 - How much of new data center load replaces retired industrial load on the same connection?
 - How much do chip efficiency and three-year equipment refresh reduce requests for new power?

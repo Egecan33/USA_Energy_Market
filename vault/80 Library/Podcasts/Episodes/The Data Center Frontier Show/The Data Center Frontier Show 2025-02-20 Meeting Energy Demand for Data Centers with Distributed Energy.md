@@ -87,7 +87,7 @@ It shows the pitch that [[Data Center|data center]] developers were hearing in e
 ## Mental Models
 
 - **Bridge now, plug in later:** When the preferred supply is years away, build a flexible system that works today and leave a designed connection for the later technology, so that waiting is not the only way to get it. (Adib Nasle, [[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy (Transcript)#^t000336|The Data Center Frontier Show 3:36]])
-- **Promise maker, promise keeper:** Planning software makes promises on cost and performance, and investors commit money on them. Operating software then has to keep those promises, so the two phases should use the same model. (Adib Nasle, [[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy (Transcript)#^t002058|The Data Center Frontier Show 20:58]])
+- **Promise maker, promise keeper:** Planning software makes promises on cost and performance, and investors commit money on them. Operating software then has to keep those promises, and Xendee sells software for both phases. (Adib Nasle, [[The Data Center Frontier Show 2025-02-20 Meeting Energy Demand for Data Centers with Distributed Energy (Transcript)#^t002058|The Data Center Frontier Show 20:58]])
 
 ## Predictions
 

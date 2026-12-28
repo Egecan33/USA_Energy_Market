@@ -70,6 +70,8 @@ The episode fixes a set of official expectations from early 2023 that can now be
   > Do you think that the Nuclear Regulatory Commission is fit for purpose for a build-out like this?
 - Perez argues that nuclear should not be deregulated. Other industries should instead meet the same standard: if gas plants had to capture and account for all their waste, their operating cost would look different. (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002220|Energy Gang 22:20]]; opinion, medium confidence)
   > If we were doing the same for natural gas plants, I think the price of operating a natural gas plant would be different
+- Perez defends nuclear on cost: Finland's new plant came almost 20 years late, yet he says prices there were projected to fall from 70 euros per megawatt-hour in 2022 to 50. He accepts that such installations cost $20 to 30 billion. (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002220|Energy Gang 22:20]]; number, low confidence)
+  > we're you have a 20-year delay almost, but it's still projected to have lower electricity prices
 - Small modular reactors aim to cut cost by moving construction to a factory. Huff compares it to building airplanes instead of airports, and says on-site construction is part of the reason gigawatt plants are so expensive. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002532|Energy Gang 25:32]]; mechanism, medium confidence)
   > you're sort of building reactors like airplanes rather than airports
 - In January 2023 the [[US Department of Energy|Energy Department]] was sharing the cost of three commercial reactor projects aimed at about 2030: a six-unit NuScale plant, [[TerraPower]]'s Natrium, which might slip because of fuel, and [[X-energy]]'s Xe-100. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002842|Energy Gang 28:42]]; fact, high confidence)
@@ -114,7 +116,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
 
 - **Three buckets for a net zero grid:** Sort resources into variable renewables, storage and firm dispatchable power, then test what a plan costs with one bucket removed. The total bill for round-the-clock supply matters, not the cheapest single unit of energy. (Melissa Lott, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t004900|Energy Gang 49:00]])
 - **Airplanes, not airports:** Products made repeatedly in a factory get cheaper with practice, while large projects built on site start over each time. The case for small reactors rests on becoming the first kind. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002532|Energy Gang 25:32]])
-- **The speed of trust:** Projects that depend on public consent move only as fast as institutions keep their promises. Missed budgets and unmoved waste slow the next project as much as technical problems do. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003816|Energy Gang 38:16]])
+- **The speed of trust:** Nuclear projects move only as fast as the public trusts the institutions behind them. Lott recalls the phrase from Steph Spears and applies it to Huff's point that spent fuel and cost overruns are matters of trust. (Melissa Lott, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003920|Energy Gang 39:20]])
 
 ## Predictions
 
@@ -185,3 +187,4 @@ The episode fixes a set of official expectations from early 2023 that can now be
 - Do factory-built small reactors come out cheaper per MWh than another large unit at an existing site?
 - What would the total cost of a doubled nuclear fleet be, and who would carry the overruns? The panel does not say.
 - Will any community volunteer to host [[Consolidated Interim Storage|interim storage]] for spent fuel?
+- Where do Perez's Finnish power prices come from? A fall from 70 to 50 euros per megawatt-hour is about 29%, not the almost 40% he gives, and the transcript garbles the year.

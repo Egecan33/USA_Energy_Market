@@ -72,6 +72,8 @@ The useful idea is that renewable standards, permitting habits and rate expectat
   > You really need to get at least to eight and more likely up to 10 and 12
 - [[PJM Interconnection|PJM]]'s latest forecast in late 2025 had total electricity demand in its footprint growing 60% over ten years, as Jennings cites it. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t002023|Pipeliners Podcast 20:23]]; number, medium confidence)
   > they expect total electricity demand in this grid and it in this footprint to grow 60% in the next 10 years
+- Russel Treat doubts that most data centers will be built in PJM's area despite its 60% growth forecast, because power costs too much there; he expects them closer to fuel sources and where permitting is easier. He calls it his own assertion. (Russel Treat, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t002023|Pipeliners Podcast 20:23]]; opinion, low confidence)
+  > most of the data center build is not going to happen in that area because the cost of power is too high
 - Gas will be a critical part of serving data centers and factories for at least five to ten years, according to API's gas markets head, because these loads run [[Around-the-Clock Strip|around the clock]] and new combined-cycle plants can run about 90% of the time. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t002238|Pipeliners Podcast 22:38]]; forecast, medium confidence)
   > gas is going to be a critical part of the solution to meeting this demand
 - Coal is badly placed to meet new US load: production is about half of the former billion tons a year, much of the workforce has gone and some rail spurs to power plants have been removed. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t002341|Pipeliners Podcast 23:41]]; opinion, medium confidence)
@@ -104,7 +106,7 @@ The useful idea is that renewable standards, permitting habits and rate expectat
 
 ## Mental Models
 
-- **Rules written for flat demand:** Renewable targets, permitting pace and rate expectations set in a no-growth period worked because each new megawatt replaced an old one. When load grows, the same rule needs two megawatts instead of one, so check when a policy was written before assuming it still works. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t003122|Pipeliners Podcast 31:22]])
+- **Rules written for flat demand:** State renewable targets set in a no-growth period were simple to meet because each new megawatt replaced an old one. When load grows, the same rule needs two megawatts instead of one, so check when a policy was written before assuming it still works. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t003122|Pipeliners Podcast 31:22]])
 - **Shape can matter more than size:** A new load that is small in annual energy can still be hard to serve if it peaks at sunset or in winter. Ask when the load arrives as well as how large it is. (Rob Jennings, [[Pipeliners Podcast 2025-11-11 Episode 414 Growing Electricity Demand is a Pipeline Opportunity with Rob (Transcript)#^t001710|Pipeliners Podcast 17:10]])
 
 ## Predictions

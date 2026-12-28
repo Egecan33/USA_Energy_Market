@@ -35,7 +35,7 @@ Gregg Dixon, co-founder and CEO of [[Voltus]], explains his company's business t
 
 ## Why It Matters
 
-The side gig point is the useful one: forecasts of distributed resources should start from customers' own reasons to invest, with market revenue as a supplement. The episode is a vendor's pitch. Dixon's retention, satisfaction and savings figures are his own, and nobody on air asks about payment levels, measurement of performance, or how often such resources fail to deliver.
+The side gig point is the useful one: forecasts of distributed resources should start from customers' own reasons to invest, with market revenue as a supplement. The episode is a vendor's pitch. Dixon's retention and satisfaction figures are his own, and nobody on air asks about payment levels, measurement of performance, or how often such resources fail to deliver.
 
 ## Episode Map
 

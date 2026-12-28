@@ -38,7 +38,7 @@ Alan Armstrong ran the pipeline company Williams before he was appointed in Marc
 
 ## Why It Matters
 
-It shows where the 2026 Senate talks stood in May: which legal fixes a pipeline veteran wants, and, by Hurlbut's account, that Senate Democrats wanted protection against pulled permits in return. The warning that Section 401 would hit transmission after federal siting is worth tracking for anyone planning interstate lines. Armstrong's stake is plain, since his examples come from the company he used to run.
+It shows where the 2026 Senate talks stood in May: which legal fixes a pipeline veteran wants, and, by Hurlbut's account, that Senate Democrats wanted protection against pulled permits in return. The warning that Section 401 would hit transmission after federal siting is worth tracking for anyone planning interstate lines. Armstrong's stake is plain, since his examples come from the company he used to run. The hosts have stakes too: Chatterjee works for the clean technology developer Palmetto, Pyper for the fintech company GoodLeap, and Hurlbut invests through energy funds.
 
 ## Episode Map
 
@@ -93,6 +93,8 @@ It shows where the 2026 Senate talks stood in May: which legal fixes a pipeline 
   > The clean energy deployments happening at an enormous scale in Texas. And that's because it's easier to build
 - Steve McBee says the clean energy industry is losing politically because it focuses on products and neglects its public message and political power, a gap his new group Amped is meant to fill. (Steve McBee, [[Political Climate 2026-05-25 The Year of Permitting Reform Sen. Armstrong Makes the Case (Transcript)#^t000745|Political Climate 7:45]]; opinion, medium confidence)
   > you have to be excellent commercially, but you also have to organize your political power
+- Chatterjee argues that China's most significant advantage over the United States in what he calls an economic and national security race is that it lacks the US permitting and building obstacles. (Neil Chatterjee, [[Political Climate 2026-05-25 The Year of Permitting Reform Sen. Armstrong Makes the Case (Transcript)#^t004909|Political Climate 49:09]]; opinion, medium confidence)
+  > they don't have the permitting obstacles, the building obstacles that we have here in the US
 
 ## Numbers
 

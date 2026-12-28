@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> NORD/LB director Brandon Faber explains how senior lenders size battery debt: contracted revenue brings cheap, deep bank money, while merchant risk means tighter structures, fewer banks and roughly double the margin.
+> NORD/LB director Brandon Faber explains how senior lenders size battery debt: contracted revenue brings cheap, deep bank money, while merchant risk means tighter structures, fewer banks and margins of 3% or even 4% instead of under 2%.
 
 [[Transmission]] · 2025-02-27 · Guests: [[Brandon Faber]] (Director, NORD/LB) · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=bqo0nrm4r7) · [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)|Transcript]]
 
@@ -73,7 +73,7 @@ It gives a lender's own checklist for battery projects and an openly stated pric
   > you could be on the hook for serious penalties or even termination of the contract
 - In California, a battery with only a [[Resource Adequacy|resource adequacy]] contract has a fixed payment for capacity and leaves about 30% to 50% of its revenue merchant, while a toll bundles capacity, arbitrage and ancillary revenue into one fixed payment. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t002118|Transmission 21:18]]; number, high confidence)
   > 30 to 50% will be operating merchant
-- Massachusetts made batteries bankable through its Clean Peak Standard, whose certificates can be sold under contract and can provide significant cash flow; without a way to contract revenue, wide deployment would be hard to finance. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t002118|Transmission 21:18]]; mechanism, high confidence)
+- Massachusetts made batteries bankable through its Clean Peak Standard, whose certificates can be sold under contract and can provide significant cash flow; without a way to contract revenue, wide deployment would be hard to finance. NORD/LB recently financed a large battery there. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t002118|Transmission 21:18]]; mechanism, high confidence)
   > Massachusetts, for example, has found a way to bring bankability to their market
 - NORD/LB generally lends to batteries from around [[Notice to Proceed|notice to proceed]], when permits and [[Interconnection|interconnection]] are settled, through construction and for about five years after [[Commercial Operation Date|commercial operation]]. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t002233|Transmission 22:33]]; fact, high confidence)
   > we generally come in at what's called around notice to proceed
@@ -89,6 +89,8 @@ It gives a lender's own checklist for battery projects and an openly stated pric
   > we have seen projects come across our desk with 50% ITC assumptions
 - Faber says he is sure that tax credit adders led to some projects that should not be built on normal economics, and argues that durable growth depends more on bipartisan support than on heavy subsidy. He opposes ending the credits at once. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t003126|Transmission 31:26]]; opinion, medium confidence)
   > there are projects out there that I'm sure that are being built that shouldn't be built on a normal cases
+- Faber expects remarkable growth in battery storage and renewables over the next few years whatever happens in the White House, because of power demand from AI and [[Electrification|electrification]]; he calls this a personal view. (Brandon Faber, [[Transmission 2025-02-27 Securing debt for battery energy storage with Brandon Faber (Director @ NORD LB) 2 (Transcript)#^t003539|Transmission 35:39]]; forecast, medium confidence)
+  > will have remarkable growth uh to come over the next few years
 
 ## Numbers
 

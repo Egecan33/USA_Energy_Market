@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Two hydrocarbon advocates argue that $55 oil and $3.90 gas in December 2025 were oversold, and that US power bills rose because states swapped coal for wind and solar.
+> Trisha Curtis argues that $55 oil and $3.90 gas in December 2025 were oversold; she and Jason Isaac, both hydrocarbon advocates, blame higher US power bills on states swapping coal for wind and solar.
 
 [[The PetroNerds Podcast]] · 2025-12-18 · Guests: [[Jason Isaac]] (Founder, American Energy Institute) · [Listen](https://petronerds.com/coal-for-christmas-and-oil-price-drop/) · [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)|Transcript]]
 
@@ -68,7 +68,7 @@ It is a clear statement of the pro-coal, pro-producer case made by supporters of
   > we would be way better off at $70 a barrel for the whole U.S. economy than at $55 a barrel
 - US [[Liquefied Natural Gas|LNG]] exports rose from an average of about 15 Bcf a day in August and September 2025 to essentially 20 Bcf a day in November, and Curtis credits that increase for the gas price spike from the high $3 range to over $5. She gives no source. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t002528|The PetroNerds Podcast 25:28]]; number, medium confidence)
   > that number has risen to essentially 20 BCF a day in the month of November
-- Before the 2025 jump in LNG exports, US gas prices fell whenever storage filled to its five-year average, so storage against that average was the main price [[Signal Energy|signal]]. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004020|The PetroNerds Podcast 40:20]]; mechanism, medium confidence)
+- Before the 2025 jump in LNG exports, Curtis says, US gas prices came down whenever storage filled to its five-year average, which happens when winters are not very cold. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004020|The PetroNerds Podcast 40:20]]; mechanism, medium confidence)
   > whenever storage levels would get full, that's when you saw prices come down
 - A $5 gas price draws out supply: Curtis says northeastern producers such as [[EQT Corporation|EQT]] had held back output, and rigs lost from oil had moved to gas by late 2025. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004020|The PetroNerds Podcast 40:20]]; mechanism, medium confidence)
   > We've now stabilized the [[Rig Count|rig count]], we've lost some rigs and oil, those went to natural gas
@@ -84,7 +84,7 @@ It is a clear statement of the pro-coal, pro-producer case made by supporters of
   > they want to, because then they can pass on the cost of the ratepayers
 - As of March 2025 about 3.4 million California utility meters, which Isaac equates to 8 to 10 million people, were behind on their electric or gas bills by nearly $700 each. He gives no source. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t002941|The PetroNerds Podcast 29:41]]; number, medium confidence)
   > it's 3.4 million meters, representing between eight to 10 million Californians alone are behind on their bill
-- Isaac cites a 30% rise between 2022 and 2023 in people losing electricity service for nonpayment and a 76% rise for natural gas, with about five million people disconnected in 2023. The region and source are not stated clearly. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t002836|The PetroNerds Podcast 28:36]]; number, low confidence)
+- Isaac cites a 30% rise between 2022 and 2023 in people losing electricity service and a 76% rise for natural gas, with about five million people disconnected in 2023. The region and source are not stated clearly. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t002836|The PetroNerds Podcast 28:36]]; number, low confidence)
   > there was a 30% increase in people that were losing their electricity
 - Isaac says the Texas market design has directed $130 billion over ten years into what he calls unreliable generation, and that wind, solar and batteries are now more than half of the Texas grid. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t003504|The PetroNerds Podcast 35:04]]; number, low confidence)
   > has directed $130 billion into unreliable sources of electric generation
@@ -92,6 +92,8 @@ It is a clear statement of the pro-coal, pro-producer case made by supporters of
   > your guaranteed nine percent rate of return is now down to three percent
 - Failed bets land on different people in different industries: Ford's shareholders carry its EV write-down, while a utility can recover a bad investment from its customers. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t003504|The PetroNerds Podcast 35:04]]; mechanism, medium confidence)
   > They're wasting billions of dollars because they know they can get ratepayers to recoup it
+- Isaac opposes [[Blackstone]]'s attempt to buy the Texas New Mexico Power company: he says American Energy Works, the affiliated group he calls 'our C4', is working to stop it. His criticism of utilities and their financial owners should be read with that campaign in mind. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t003504|The PetroNerds Podcast 35:04]]; fact, medium confidence)
+  > is trying to stop that from happening here in Texas and New Mexico
 - Nuclear power is steady baseload output in Curtis's view, but new nuclear is still far from fixing US power prices, so she wants more coal and gas on the grid first. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t003920|The PetroNerds Podcast 39:20]]; opinion, medium confidence)
   > You're ways out from from fixing our problems in in electricity
 - In late 2025 the oil surplus sat on the water rather than in onshore inventories. Curtis puts this down to war, sanctions and rerouted ships, with cargoes waiting for buyers, and not to collapsing demand. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004435|The PetroNerds Podcast 44:35]]; mechanism, medium confidence)
@@ -136,7 +138,7 @@ It is a clear statement of the pro-coal, pro-producer case made by supporters of
 
 ## Mental Models
 
-- **Cheap labor needs cheap power:** Curtis explains China's manufacturing strength by two inputs held together: low-cost labor and low-cost electricity. A country with only the first, she says of parts of Africa, does not become a manufacturing power. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004640|The PetroNerds Podcast 46:40]])
+- **Cheap labor needs cheap power:** Curtis, citing an interview with the unnamed author of a book on Africa, says manufacturing needs two inputs held together: low-cost labor and low-cost electricity. China has both, she says, while Africa has the labor without the power. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004640|The PetroNerds Podcast 46:40]])
 - **Who carries a failed bet:** Ask who pays when an investment fails. A carmaker writes it down and its shareholders absorb it; a regulated utility can recover it from customers, so it faces less pressure to stop. (Jason Isaac, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t003504|The PetroNerds Podcast 35:04]])
 - **Test the reason against the timing:** When a headline is offered as the cause of a price move, check whether the move began before the news. Curtis calls the unemployment figure confirmation bias because oil was already falling before it came out. (Trisha Curtis, [[The PetroNerds Podcast 2025-12-18 Coal for Christmas and Oil Price Drop (Transcript)#^t004126|The PetroNerds Podcast 41:26]])
 

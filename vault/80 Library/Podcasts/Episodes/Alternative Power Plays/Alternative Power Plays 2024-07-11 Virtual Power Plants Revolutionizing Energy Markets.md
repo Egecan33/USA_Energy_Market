@@ -37,7 +37,7 @@ John Povilaitis interviews Sarah Minczeski Delisle, who leads government affairs
 
 ## Why It Matters
 
-It shows how a [[Virtual Power Plant|virtual power plant]] earns money in practice: a utility contract, a software platform and payments that lower the price of the battery. The policy list names what can stop growth, above all the cost of proving performance to regulators and grid operators. The payments and savings come from a vendor and from a report it helped with, so they need a check against program documents before use.
+It shows how a [[Virtual Power Plant|virtual power plant]] earns money in practice: a utility contract, a software platform and payments that lower the price of the battery. The policy list names what can slow growth, including permitting delays, changing rules and the cost of proving performance to regulators and grid operators. The payments and savings come from a vendor and from a report it helped with, so they need a check against program documents before use.
 
 ## Episode Map
 
@@ -97,7 +97,7 @@ It shows how a [[Virtual Power Plant|virtual power plant]] earns money in practi
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Swell [[Virtual Power Plant\|virtual power plant]] contracts | 14 | contracts | 2024-07 | United States | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t000323\|Alternative Power Plays 3:23]] |
-| Swell Series B funding round | 120 | million $ |  | United States | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t000323\|Alternative Power Plays 3:23]] |
+| Swell Series B funding round | 120 | million $ | 2020 | United States | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t000323\|Alternative Power Plays 3:23]] |
 | US [[Peak Demand\|peak demand]] need by 2030 as cited by the guest | 200 | GW | 2030 | United States | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t000743\|Alternative Power Plays 7:43]] |
 | Net cost advantage of 60 GW of virtual power plants over a decade, [[The Brattle Group\|Brattle]] | 15 to 35 | billion $ |  | United States | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t000848\|Alternative Power Plays 8:48]] |
 | Average Hawaii program payment with two home batteries | 50 | $/month | 2024 | Hawaii | Sarah Minczeski Delisle | [[Alternative Power Plays 2024-07-11 Virtual Power Plants Revolutionizing Energy Markets (Transcript)#^t001828\|Alternative Power Plays 18:28]] |
@@ -152,3 +152,4 @@ It shows how a [[Virtual Power Plant|virtual power plant]] earns money in practi
 - Delisle says California customers cannot be paid for exports to the grid. How does that fit with the state's [[Net Billing|net billing tariff]]?
 - Which measurement method would satisfy commissions and grid operators at a lower cost?
 - How much of a battery's cost do avoided distribution upgrades cover when a utility measures them?
+- When did Swell close its $120 million Series B round? The transcript gives 2020 in a garbled sentence, so the year needs checking.

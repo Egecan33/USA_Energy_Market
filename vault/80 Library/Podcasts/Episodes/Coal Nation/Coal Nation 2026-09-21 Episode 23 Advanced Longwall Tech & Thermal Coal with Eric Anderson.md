@@ -78,7 +78,7 @@ It gives a clear, first-hand picture of how a modern US [[Longwall Mining|longwa
 
 ## Disagreements
 
-- **Role of coal in the power mix:** Reliable and affordable power needs coal and gas for baseload, with renewables where they fit. Against: People who thought the country could move straight to renewables, as described by Arthun (Emily Arthun, [[Coal Nation 2026-09-21 Episode 23 Advanced Longwall Tech & Thermal Coal with Eric Anderson (Transcript)#^t001347|Coal Nation 13:47]])
+- **Role of coal in the power mix:** A jump straight to renewables ignores the strain on the grid, the need for baseload power and the part coal plays in it. Against: People who thought the country could move straight to renewables, as described by Arthun (Emily Arthun, [[Coal Nation 2026-09-21 Episode 23 Advanced Longwall Tech & Thermal Coal with Eric Anderson (Transcript)#^t001347|Coal Nation 13:47]])
 
 ## Concepts
 

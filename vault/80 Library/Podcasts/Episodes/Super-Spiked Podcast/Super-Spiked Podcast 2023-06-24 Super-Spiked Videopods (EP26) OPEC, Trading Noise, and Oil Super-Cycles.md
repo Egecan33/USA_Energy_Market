@@ -60,7 +60,7 @@ It gives a simple test for any oil market argument: ask whether it is about the 
   > they've usually reduced the period by which you've had a steep Contango and inventories are full
 - The non-OPEC oil cost curve flattened during the shale revolution of 2009 to 2017 and has started to steepen since, which Murti reads, from [[Goldman Sachs]] work he once contributed to, as a sign that new large projects will be needed at some point. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000827|Super-Spiked Podcast 8:27]]; mechanism, medium confidence)
   > you're starting to see the cost curve steepen. These are all signs that at some point we are probably going to need a new greenfield cycle
-- The test for shale maturity is output relative to drilling: as of mid-2023 [[Permian Basin|Permian]] supply still rose and fell with the [[Rig Count|rig count]], so the disappointment that would lift long-dated oil prices had not begun. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000827|Super-Spiked Podcast 8:27]]; mechanism, high confidence)
+- The test for shale maturity is output relative to drilling: as of mid-2023 [[Permian Basin|Permian]] supply still rose and fell with the [[Rig Count|rig count]], so the disappointment that would lift long-dated oil prices had not begun. Murti thinks it is coming but does not say whether in one year or in five. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000827|Super-Spiked Podcast 8:27]]; mechanism, high confidence)
   > That needs to start breaking in the direction of less supply relative to rig count. We've not seen that yet
 - Sixty-month forward oil rallied from the COVID low to June 2022 but in June 2023 was still in the range it had held since 2015, which Murti takes as evidence that no supercycle had started. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000932|Super-Spiked Podcast 9:32]]; fact, high confidence)
   > it basically looks like it's still in the same range it was since 2015
@@ -68,7 +68,7 @@ It gives a simple test for any oil market argument: ask whether it is about the 
   > if the Permian can grow 300,000 barrels a day, and you get some creep in Brazil and growth in Guiana and growth in Canada
 - A supercycle also needs a world economy strong enough that demand does not weaken as prices rise, and in mid-2023 Murti saw lackluster growth in the US, Europe and China. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000209|Super-Spiked Podcast 2:09]]; mechanism, medium confidence)
   > can we get back to an environment where GDP is strong and where the oil price doesn't matter as much
-- High oil prices did not protect producers' profitability: from 2006 to 2014 prices rose or stayed high while the sector's returns on capital collapsed, a [[Pattern Energy|pattern]] Murti calls the quadrilateral of death. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t001137|Super-Spiked Podcast 11:37]]; fact, high confidence)
+- High oil prices did not protect producers' profitability: returns rose with prices from 2002 to 2006, but from 2006 to 2014 prices rose or stayed high while the sector's returns on capital collapsed, a [[Pattern Energy|pattern]] Murti calls the quadrilateral of death. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t001137|Super-Spiked Podcast 11:37]]; fact, high confidence)
   > oil either went up a bunch or simply stayed high and returns collapsed
 - A volatile market without a supercycle may be the best setting for sustained returns on capital, at least for the top quarter of oil companies. Murti offers this as a question more than a finding. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000209|Super-Spiked Podcast 2:09]]; opinion, medium confidence)
   > Maybe it's the Goldilocks for return on capital sustainability
@@ -96,10 +96,8 @@ It gives a simple test for any oil market argument: ask whether it is about the 
 
 ## Predictions
 
-- [ ] The [[Permian Basin|Permian]] can probably keep grinding along for several more years after 2023, so its maturity will not suddenly lift long-dated oil prices. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000932|Super-Spiked Podcast 9:32]])
+- [ ] The [[Permian Basin|Permian]] can probably keep grinding along for several more years after 2023; Murti is a little skeptical that non-[[Organization of the Petroleum Exporting Countries|OPEC]] maturity will suddenly lift long-dated oil prices. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000932|Super-Spiked Podcast 9:32]])
   > I am believer that permian can probably grind it out itself for several more years
-- [ ] Permian supply will at some point disappoint relative to the [[Rig Count|rig count]]; Murti says it is coming but not whether this year, next year or five years from 2023. (Arjun Murti, [[Super-Spiked Podcast 2023-06-24 Super-Spiked Videopods (EP26) OPEC, Trading Noise, and Oil Super-Cycles (Transcript)#^t000827|Super-Spiked Podcast 8:27]])
-  > I do think it's coming, but there's a big difference as to whether it's coming this year, next year, or five years from now
 
 ## Disagreements
 

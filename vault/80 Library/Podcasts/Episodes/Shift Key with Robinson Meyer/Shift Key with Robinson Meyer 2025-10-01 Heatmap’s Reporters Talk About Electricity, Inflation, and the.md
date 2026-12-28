@@ -96,6 +96,8 @@ It draws a line that affordability campaigns tend to blur: cheap new generation 
   > I know exactly how it feels when you have an energy project that's close to getting built, getting stopped
 - Meyer says the [[US Department of Energy|Energy Department]] will spend $625 billion on the coal industry, including $350 million for recommissioning and retrofits. The department announced $625 million, so 'billion' appears to be a slip. Checked 2026-12-28 against the Energy Department's press release of September 2025. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-10-01 Heatmap’s Reporters Talk About Electricity, Inflation, and the (Transcript)#^t005734|Shift Key with Robinson Meyer 57:34]]; number, low confidence)
   > it would spend $625 billion dollars, public dollars, to help America's coal industry
+- Climate policy costs are part of New York electricity rates but are not the main driver of them, as Meyer recalls a state utility regulator telling Heatmap at its Climate Week event. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-10-01 Heatmap’s Reporters Talk About Electricity, Inflation, and the (Transcript)#^t001917|Shift Key with Robinson Meyer 19:17]]; opinion, medium confidence)
+  > it's in there, but it is not the number one driver
 
 ## Numbers
 

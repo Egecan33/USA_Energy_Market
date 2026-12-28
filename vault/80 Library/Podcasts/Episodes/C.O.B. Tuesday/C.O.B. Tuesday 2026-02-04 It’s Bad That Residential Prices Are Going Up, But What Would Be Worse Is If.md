@@ -56,6 +56,8 @@ The same [[Data Center|data center]] can push rates down in one state and up in 
 
 ## Key Claims
 
+- Merchant gas plants built after US wholesale [[Electricity Restructuring|deregulation]] were a higher-cost source than existing coal and nuclear and were overbuilt, by Murchie's account; the surplus later backed up wind and solar, and gas plant utilization has risen from the high 30s or low 40s to the mid to upper 60s, which he calls essentially full capacity. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t002251|C.O.B. Tuesday 22:51]]; mechanism, medium confidence)
+  > Those utilization rates are now in the mid to upper 60s which is full capacity essentially for them
 - Jim Murchie says US wholesale power costs about 6 cents/kWh at the plant gate, roughly what it cost in the mid-1980s, so after 3.3 times general inflation it is down by about two thirds in real terms over 40 years. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t002441|C.O.B. Tuesday 24:41]]; number, medium confidence)
   > wholesale price of electricity adjusted for inflation are down by 2/3 over the last 40 years
 - In the mid-1980s power was about two thirds of a US residential customer's cost and delivery one third; Murchie says the shares have since flipped, because monopoly poles and wires costs kept growing with inflation. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t002441|C.O.B. Tuesday 24:41]]; fact, medium confidence)
@@ -64,7 +66,7 @@ The same [[Data Center|data center]] can push rates down in one state and up in 
   > It would explain only 1.5 of the 4 1.5 cent increase that residential customers on average in the US have experienced
 - The distribution part of a US residential bill works as a catch-all for everything that is not generation or transmission: line crews, storm repair, accounting, legal, customer service, property taxes, income taxes and state programs. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t003124|C.O.B. Tuesday 31:24]]; mechanism, high confidence)
   > And so all of that tends to get thrown into that last mile or two on the distribution category.
-- Energy Income Partners reports a 95% correlation between states' electricity distribution costs and their cost-of-living index, after grouping states into ten deciles of five. Murchie's reason is that distribution is labor-heavy while generation and transmission are not. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t003124|C.O.B. Tuesday 31:24]]; number, medium confidence)
+- Energy Income Partners reports a 95% correlation with states' cost-of-living index after grouping states into ten deciles of five; Murchie states it first for distribution costs and then for residential rates. His reason is that distribution is labor-heavy while generation and transmission are not. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t003124|C.O.B. Tuesday 31:24]]; number, medium confidence)
   > there is this 95% correlation between the distribution costs of the different states and that state's cost of living index
 - Fixed grid costs are divided by kilowatt hours sold, so a state with growing demand such as Texas gets better rate arithmetic than California, where Murchie says demand has not grown or has been shrinking. (Jim Murchie, [[C.O.B. Tuesday 2026-02-04 It’s Bad That Residential Prices Are Going Up, But What Would Be Worse Is If (Transcript)#^t003348|C.O.B. Tuesday 33:48]]; mechanism, medium confidence)
   > We have much better arithmetic in Texas where demand is growing than California where it was shrinking.
@@ -208,7 +210,7 @@ The same [[Data Center|data center]] can push rates down in one state and up in 
 
 - Murchie says peak US demand is 105% more than at the trough and then speaks of ratios of 1.3 or 1.4 to one in some places. Which figure is right?
 - He calls the Texas [[Large Load|large load]] curtailment law Senate Bill 7. Is that the correct bill number?
-- How much of the 95% correlation between distribution cost and cost of living survives if the 50 states are not first grouped into deciles?
+- Does the 95% correlation with cost of living refer to distribution costs or to whole residential rates, and how much of it survives if the 50 states are not first grouped into deciles?
 - In deregulated states, how much of the roughly 3 cent rise in industrial prices comes from [[Data Center|data center]] demand and how much from fuel, retirements and capacity prices?
 - Will the [[Entergy]] and [[AES Corporation|AES]] claims that new load lowers bills hold if gas prices rise or the campuses do not reach full build?
 - What will the [[Environmental Protection Agency|EPA]] decide on the proposed rules that would let backup engines run when the shortage is outside their own area?

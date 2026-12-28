@@ -53,7 +53,7 @@ It gives a compact account of three separate routes to storage growth: paid serv
 ## Key Claims
 
 - US [[Battery Energy Storage System|battery storage]] grew from under 300 MW in total in July 2015 to more than 10 GW of installations in 2024, a figure Burwen gives from memory. The first year with 1 GW of installations was 2020. (Jason Burwen, [[Green Giants Titans of Clean Energy Podcast 2025-02-28 Unlocking the Future of Energy Storage Policy (Transcript)#^t000328|Green Giants Titans of Clean Energy Podcast 3:28]]; number, medium confidence)
-  > 2020 was the first year that the industry achieved one gigawatt of annual installations
+  > And now I think 2024, the numbers, I’m pretty sure we broke 10 gigawatts
 - Burwen says the US added more gigawatts of battery storage in 2024 than of wind or of natural gas plants, though he did not have exact numbers at hand. (Jason Burwen, [[Green Giants Titans of Clean Energy Podcast 2025-02-28 Unlocking the Future of Energy Storage Policy (Transcript)#^t001651|Green Giants Titans of Clean Energy Podcast 16:51]]; number, medium confidence)
   > more gigawatts of battery storage were deployed than wind or natural gas power plants
 - Early US batteries earned money from fast [[Frequency Regulation|frequency regulation]] in [[PJM Interconnection|PJM]] and Texas, where market rules had been changed to value quick response; a battery can answer a frequency deviation in a quarter of a second. (Jason Burwen, [[Green Giants Titans of Clean Energy Podcast 2025-02-28 Unlocking the Future of Energy Storage Policy (Transcript)#^t000909|Green Giants Titans of Clean Energy Podcast 9:09]]; mechanism, high confidence)

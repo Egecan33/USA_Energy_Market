@@ -74,7 +74,7 @@ The useful part is the diagnosis: a plus or minus 10% estimate at [[Final Invest
   > There's no real incentive structure for an EPC to want better software
 - Unlimited Industries says it keeps all project data in one model and lets engineers hand design tasks, such as comparing belt and pneumatic conveyance, to language-model agents that can use its simulation and vendor tools. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t002540|Catalyst with Shayle Kann 25:40]]; fact, medium confidence)
   > There's like one underlying data model
-- Design normally takes six to nine months of a data center project's critical path, so speed is the main reason Modon starts with data centers. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t002740|Catalyst with Shayle Kann 27:40]]; number, medium confidence)
+- Design normally takes six to nine months of a data center project's critical path. Modon says speed matters especially for these projects and that his firm can massively shorten that time. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t002740|Catalyst with Shayle Kann 27:40]]; number, medium confidence)
   > instead of the design portion taking call it 6 to9 months of your critical path
 - Unlimited Industries says its contracts carry an explicit no-change-order term, which it can bear because it completes 100% of the engineering before committing to a price. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t002848|Catalyst with Shayle Kann 28:48]]; fact, medium confidence)
   > We literally put like no change orders in our contracts
@@ -82,7 +82,7 @@ The useful part is the diagnosis: a plus or minus 10% estimate at [[Final Invest
   > Let's go either purchase everything or let's design hedges from a cost perspective
 - Industry fixed-price contracts often are not firm in practice, because somewhere in a very long contract the developer has gone out of scope and voided the price. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t003248|Catalyst with Shayle Kann 32:48]]; opinion, medium confidence)
   > a fixed firm doesn't really mean a fixed firm
-- Subcontractors remain an open risk for a no-change-order model: Unlimited relies on local general contractors and trades for its first projects and intends to bring as much as possible in house later. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t003356|Catalyst with Shayle Kann 33:56]]; fact, high confidence)
+- Unlimited Industries relies on local general contractors and trades for its first projects and intends to bring as much as possible in house later. Asked whether its no-change-order rule passes down to them, Modon says fuller design definition avoids the usual difficulty of getting a fixed price from subcontractors. (Alex Modon, [[Catalyst with Shayle Kann 2025-12-11 Can AI revolutionize EPC (Transcript)#^t003356|Catalyst with Shayle Kann 33:56]]; fact, medium confidence)
   > for these initial projects as we take we are working with like the local GC or even the trades
 
 ## Numbers

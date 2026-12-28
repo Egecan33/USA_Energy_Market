@@ -61,19 +61,21 @@ It records, with dates and figures, the main Russian grade trading above the pri
   > the European refiners were taking the cheaper Eurals barrels instead
 - Asian demand for discounted Russian crude pushed some heavier Middle Eastern [[Sour Crude Oil|sour crude]] to Europe, a reversal of the usual trade. (Emma Kettley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000525|Oil Markets 5:25]]; mechanism, high confidence)
   > we've seen Middle Eastern heavier, sour barrels also coming into Europe
-- Urals crude fell by about $30 to $40 a barrel against [[Brent Crude Oil|Brent]] within a few trading sessions after the 2022 invasion, as European buyers sanctioned themselves before any legal ban. (Joel Hanley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000525|Oil Markets 5:25]]; number, medium confidence)
+- Urals crude fell by about $30 to $40 a barrel against [[Brent Crude Oil|Brent]] within a few trading sessions after the 2022 invasion; Hanley says prices in Europe then failed to recover because of self-sanctioning and, later, legal sanctions. (Joel Hanley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000525|Oil Markets 5:25]]; number, medium confidence)
   > we saw Euros at a differential to Brent drop by $30, $40, seemingly overnight
 - OPEC+ cuts distorted the usual gap between Brent and Dubai prices, because they took sour crude from the East, where it was needed, while light [[Sweet Crude Oil|sweet crude]] was ample in the weaker economies of the West. (Joel Hanley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000525|Oil Markets 5:25]]; mechanism, medium confidence)
   > there's less sour crude oil in the east where it's actually really needed
 - Platts assessed Urals above $70 a barrel on August 8, 2023, well over the $60 cap, as the tight sour market and OPEC+ cuts narrowed its discount to [[Dated Brent]]. (Emma Kettley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000950|Oil Markets 9:50]]; number, high confidence)
   > As of August eighth, we are in the above seventy dollars a barrel at this point in time
-- Western governments had taken no step by August 2023 against Russian crude trading above the cap, and recent measures only dealt with compliance with earlier rules. (Rosemary Griffin, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000632|Oil Markets 6:32]]; fact, high confidence)
+- Western governments had taken no step by August 2023 against Russian crude trading above the cap, and the most recent sanctions focused on compliance with earlier rules. (Rosemary Griffin, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000632|Oil Markets 6:32]]; fact, high confidence)
   > any moves to kind of respond to Russian crude trading above the price cap
-- Attacks near Novorossiysk threaten Kazakhstan's exports as well as Russia's, since Kazakhstan ships most of its crude through that port; insurance costs may rise and some European refiners were discussing alternatives to CPC Blend. (Rosemary Griffin, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000740|Oil Markets 7:40]]; mechanism, high confidence)
+- Attacks near Novorossiysk threaten Kazakhstan's exports as well as Russia's, since Kazakhstan ships most of its crude through that port; insurance costs may also rise. (Rosemary Griffin, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000740|Oil Markets 7:40]]; mechanism, high confidence)
   > that could affect Kazakhstan, which ships most of its crude via Novorosysk as well as Russia
+- After the Black Sea attacks of summer 2023 the market was discussing whether European refiners would look for alternatives to CPC Blend, in case cargoes could not load or arrive, which would affect the value of other sour and light sweet grades such as [[WTI Midland]]. (Emma Kettley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000950|Oil Markets 9:50]]; mechanism, medium confidence)
+  > there are discussions in the market as to whether European refiners start to look at alternative grades
 - Kazakhstan's KEBCO crude has the same quality as Russian Urals and loads at the same ports, but with four or five cargoes a month it is far too small to replace Urals in Europe. (John Morley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t001155|Oil Markets 11:55]]; fact, high confidence)
   > it's a much smaller grade of crude oil that we're looking at, but it's the exact same quality
-- Indian refiners first bought Urals almost only against Dated Brent and later more often against Dubai, whose quality is closer to Urals, so the benchmark of the trade shifted with its destination. (John Morley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t001257|Oil Markets 12:57]]; fact, high confidence)
+- Indian refiners first bought Urals almost only against Dated Brent and later more often against Dubai, whose quality is closer to Urals; Platts believes they still buy against both. (John Morley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t001257|Oil Markets 12:57]]; fact, high confidence)
   > we have seen a lot more purchases of Russian crude versus Platz Dubai
 
 ## Numbers
@@ -90,7 +92,7 @@ It records, with dates and figures, the main Russian grade trading above the pri
 ## Mental Models
 
 - **An embargo swaps partners:** When one big buyer stops taking a grade, the barrels find another buyer at a discount, and part of that buyer's former supply moves to the first. (Emma Kettley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t000525|Oil Markets 5:25]])
-- **The benchmark follows the buyer:** A crude that changes its market may be priced against a new marker. Check what buyers actually trade against before using an older price series. (John Morley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t001257|Oil Markets 12:57]])
+- **The benchmark follows the buyer:** A crude that changes its market may come to be priced against another marker, as Urals sold to India did in part with Dubai. Inference by the note writer: check what buyers actually trade against before using an older price series. (John Morley, [[Oil Markets 2023-08-10 European oil markets after the Russian embargo (part 1) (Transcript)#^t001257|Oil Markets 12:57]])
 
 ## Predictions
 

@@ -74,7 +74,7 @@ The interview gives a simple test for any [[Large Load Tariff|data center tariff
   > whether or not the Public Service Commission will compel Meta to provide more information
 - In the 1950s and 1960s a new power plant was cheaper than the existing fleet, so new demand lowered average costs; today new infrastructure is expensive, so shared costs from new load probably raise everyone's rates. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t001619|Energy Central 16:19]]; mechanism, high confidence)
   > a utility building a new power plant, you could actually lower the costs for everyone
-- Discounted industrial rates were justified by lasting local jobs, and it is not clear that data centers create many jobs once construction ends. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t001729|Energy Central 17:29]]; opinion, low confidence)
+- Discounted industrial rates were justified as an economic boon for everyone, and it is not clear that data centers create many jobs once construction ends. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t001729|Energy Central 17:29]]; opinion, low confidence)
   > it's not clear that these are, you know, real, real job creators
 - Some US utilities see their load rising by 30, 40, 50 or even 100 percent because of data centers alone, a scale that old economic development discounts were not made for. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t001832|Energy Central 18:32]]; number, medium confidence)
   > there are some utilities now that are seeing their loads with these new data centers increase by 30, 40, 50, 100%
@@ -96,6 +96,8 @@ The interview gives a simple test for any [[Large Load Tariff|data center tariff
   > you're going to pay for the full cost of all of those upgrades
 - Data center demand is driving more gas-fired generation and keeping or bringing back old coal and oil plants, which adds greenhouse gas emissions and other environmental costs. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t003243|Energy Central 32:43]]; fact, medium confidence)
   > we're seeing a surge of natural gas fire generation due to data centers
+- Federal regulators' basic rule for sharing regional transmission costs is that those who benefit pay in proportion to the benefit. Peskoe says data centers are the main or only beneficiaries of the new projects, yet the costs are still shared, and calls [[Cost Causation|cost causation]] exactly the right principle. (Ari Peskoe, [[Energy Central 2026-08-25 Harvard Law Expert Explains How AI Data Centers Could Change Your Electricity (Transcript)#^t001939|Energy Central 19:39]]; mechanism, medium confidence)
+  > if you're benefiting from the new projects, then you pay for those projects in proportion of the benefits you receive
 
 ## Numbers
 

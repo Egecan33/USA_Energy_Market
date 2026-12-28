@@ -39,7 +39,7 @@ Todd Snitchler, head of the competitive power suppliers' trade group EPSA, inter
 
 ## Why It Matters
 
-It is a guide to reading [[Energy Information Administration|EIA]] numbers from the person responsible for them: check whether a figure is data, a short-term forecast or a long-term projection, and which laws the case assumes. Anyone quoting the 2025 [[Annual Energy Outlook]] as a government prediction, or as if it included the [[One Big Beautiful Bill Act]], is misreading it.
+It is a guide to reading [[Energy Information Administration|EIA]] numbers from the official who leads the agency's energy analysis: check whether a figure is data, a short-term forecast or a long-term projection, and which laws the case assumes. Anyone quoting the 2025 [[Annual Energy Outlook]] as a government prediction, or as if it included the [[One Big Beautiful Bill Act]], is misreading it.
 
 ## Episode Map
 

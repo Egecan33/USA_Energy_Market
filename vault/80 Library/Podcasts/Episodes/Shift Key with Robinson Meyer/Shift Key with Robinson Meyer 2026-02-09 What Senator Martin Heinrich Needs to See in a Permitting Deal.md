@@ -52,7 +52,7 @@ Any Senate permitting deal has to pass through Heinrich, so his conditions are a
 
 ## Key Claims
 
-- Heinrich says the biggest obstacle to a 2026 permitting deal is the Trump administration's unwillingness to follow the normal rules and laws, not a dispute over the text of a bill. ([[Martin Heinrich]], [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t000306|Shift Key with Robinson Meyer 3:06]]; opinion, high confidence)
+- Heinrich says the biggest obstacle to a 2026 permitting deal is the Trump administration's unwillingness to follow the normal rules and laws. ([[Martin Heinrich]], [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t000306|Shift Key with Robinson Meyer 3:06]]; opinion, high confidence)
   > the biggest obstacle is just the unwillingness of this administration to sort of play by the normal rules and laws
 - Courts have stepped in against federal stop work orders on fully permitted [[Offshore Wind Power|offshore wind]] projects, some of them about 80% complete, and the work is moving forward again. (Martin Heinrich, [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t000410|Shift Key with Robinson Meyer 4:10]]; fact, high confidence)
   > The courts have intervened and said, No, you can't do this
@@ -92,6 +92,10 @@ Any Senate permitting deal has to pass through Heinrich, so his conditions are a
   > they're gonna pay a premium for the power so that they're not raising rates on the surrounding community
 - Heinrich's transmission wish list is regional planning that works, incentives for [[Grid-Enhancing Technology|grid-enhancing technologies]] to get more from existing lines and a tax credit for regional transmission. (Martin Heinrich, [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t003109|Shift Key with Robinson Meyer 31:09]]; opinion, high confidence)
   > I would love to see a tax credit for building in a regional transmission
+- Heinrich says he supported the permitting package that was passed out of committee about two years earlier, and that it did well at joining clean energy and oil and gas interests around permit certainty. (Martin Heinrich, [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t002219|Shift Key with Robinson Meyer 22:19]]; opinion, medium confidence)
+  > I think that was done well in the permitting package that we passed out of committee two years ago
+- Heinrich says the US has put much capital into exporting oil and gas because it has not invested in the kind of refining technology that would let the fuel be used at home and lower prices. (Martin Heinrich, [[Shift Key with Robinson Meyer 2026-02-09 What Senator Martin Heinrich Needs to See in a Permitting Deal (Transcript)#^t002326|Shift Key with Robinson Meyer 23:26]]; opinion, medium confidence)
+  > we haven't put capital into the kind of refining technology that would allow it to be used here and lower people's prices
 
 ## Numbers
 

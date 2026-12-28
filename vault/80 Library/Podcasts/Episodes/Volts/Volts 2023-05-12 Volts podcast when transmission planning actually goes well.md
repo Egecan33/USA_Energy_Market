@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Lauren Azar, a former Wisconsin utility commissioner who has worked with the environmental sector in [[Midcontinent Independent System Operator|MISO]]'s process, explains the first tranche of its Long Range Transmission Plan: 18 lines, about 2,000 miles and $10 billion. MISO builds hypothetical worlds 20 years out and looks for lines that serve both a mild and an aggressive one, though this portfolio used only the mildest, which disappointed her. She sorts opponents into four groups. Integrated utilities lose money when cheaper imports idle their plants. Some utilities prefer costly generators to cheap lines because profit follows [[Rate Base|rate base]]. Large consumers want low costs now. Others object on political grounds. Supporters include transmission-only companies, developers, environmental groups and, this time, state regulators. On cost, MISO reused the rule from its 2011 [[Multi-Value Project|Multi-Value Projects]], a postage stamp that spreads cost by usage, and each zone is estimated to save at least $2.1 for every dollar over 20 years. MISO South wants cost matched to specific benefits, which she thinks suits small lines but is less accurate for regional ones. Only about $1 billion is likely to go to competitive bidding, which she accepts as a trade for speed, since approvals and land take most of the ten years a US line needs. She is confident in the lines because nearly all of the 2011 projects are in service, but notes that MISO South has long pushed back on regional lines. She ends by calling US transmission rules a patchwork that only Congress can replace.
+Lauren Azar, a former Wisconsin utility commissioner who has worked with the environmental sector in [[Midcontinent Independent System Operator|MISO]]'s process, explains the first tranche of its Long Range Transmission Plan: 18 lines, about 2,000 miles and $10 billion. MISO builds hypothetical worlds 20 years out and looks for lines that serve both a mild and an aggressive one, though this portfolio used only the mildest, which disappointed her. She sorts opponents into four groups. Integrated utilities lose money when cheaper imports idle their plants. Some utilities prefer costly generators to cheap lines because profit follows [[Rate Base|rate base]]. Large consumers want low costs now. Others object on political grounds. Supporters include transmission-only companies, developers, environmental groups and, this time, state regulators. On cost, MISO reused the rule from its 2011 [[Multi-Value Project|Multi-Value Projects]], a postage stamp that spreads cost by usage, and each zone is estimated to save at least $2.1 for every dollar over 20 years. MISO South wants cost matched to specific benefits, which she thinks suits small lines but is less accurate for regional ones. Only about $1 billion is likely to go to competitive bidding, which she accepts as a trade for speed. A US line needs about ten years, most of them for approvals and land. She is confident in the lines because nearly all of the 2011 projects are in service, but notes that MISO South has long pushed back on regional lines. She ends by calling US transmission rules a patchwork that only Congress can replace.
 
 ## Why It Matters
 
@@ -93,6 +93,10 @@ It is a clear account, from someone who led the earlier cost allocation work, of
   > started doing serious [[Interregional Transmission Planning|interregional transmission planning]] based on their interconnection queue delays
 - US transmission policy is a patchwork that needs action by Congress, in Azar's view. Unless federal money pays for much of it, states must be at the table, because power cost affects their economic development. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0124|Volts ¶124]]; opinion, medium confidence)
   > it just continues to be a patchwork, and we just continue to put new patches on it
+- [[Regional Transmission Planning|Regional transmission planning]] needs to happen every few years, Azar says; the gap between MISO's 2011 portfolio and the next one in 2022 was a problem in itself. She also thinks the most aggressive scenario, Future 3, could go further. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0116|Volts ¶116]]; opinion, medium confidence)
+  > One of the improvements is this needs to happen every few years
+- If the US cannot have a national transmission plan, it needs at least a plan for each whole [[Interconnection|interconnection]], which Azar calls the cheapest way overall to enable the change already under way. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0130|Volts ¶130]]; opinion, medium confidence)
+  > if not a national plan, at least we need interconnection-wide plans
 
 ## Numbers
 
@@ -113,7 +117,7 @@ It is a clear account, from someone who led the earlier cost allocation work, of
 ## Mental Models
 
 - **Plausible bookends:** When the future is too uncertain to forecast, describe a mild and an aggressive version that are both believable and choose investments that work in each. Later plans can then add to earlier ones as the path becomes clearer. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0007|Volts ¶7]])
-- **Sort opponents by what they would lose:** Resistance to a project with clear net benefits is easier to understand by asking what each group stands to lose: running hours for its plants, future [[Rate Base|rate base]], cash today or a political position. Each calls for a different answer. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0017|Volts ¶17]])
+- **Sort opponents by what they would lose:** Resistance to a project with clear net benefits is easier to understand by asking what each group stands to lose: running hours for its plants, future [[Rate Base|rate base]], cash today or a political position. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0017|Volts ¶17]])
 - **Match the cost rule to the purpose:** Trace costs to specific beneficiaries when a line solves a local problem, and spread them widely when it supports a whole region. Precision on benefits that are shared and hard to assign can make the split less accurate. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0072|Volts ¶72]])
 
 ## Predictions
@@ -167,7 +171,6 @@ It is a clear account, from someone who led the earlier cost allocation work, of
 - American Transmission Company (company)
 - [[ITC Holdings]] (company)
 - [[Winter Storm Uri]] (event)
-- [[FERC Order 1920]] (law)
 
 ## Referenced Sources
 

@@ -52,7 +52,7 @@ It separates two questions that are often mixed: whether [[Load Flexibility|dema
 
 ## Key Claims
 
-- A [[Virtual Power Plant|virtual power plant]] is a group of distributed energy resources, such as storage and building controls, that is dispatched together and can serve in place of a power plant, mostly by lowering load when the grid is short. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t000212|Redefining Energy 2:12]]; fact, high confidence)
+- A [[Virtual Power Plant|virtual power plant]] is a group of distributed energy resources, such as storage and building controls, that is dispatched together and can serve in place of a power plant, by reducing load or using those resources when the grid needs more power. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t000212|Redefining Energy 2:12]]; fact, high confidence)
   > it's an aggregation of distributed energy resources that can serve in lieu of an actual power plant
 - Aggregators sell the same distributed assets across time frames: forward capacity years ahead, monthly procurements, day-ahead and real-time energy, and frequency response. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t000358|Redefining Energy 3:58]]; mechanism, high confidence)
   > in three years, this is going to be there. It's the equivalent of committing to building a power plant
@@ -80,6 +80,8 @@ It separates two questions that are often mixed: whether [[Load Flexibility|dema
   > you're selling an expensive stink. Let us help you make it cheaper for your clients
 - Voltus uses AI to forecast customer loads and grid needs and adjust dispatch in real time, with the aim of earning more from the same assets. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t002212|Redefining Energy 22:12]]; fact, medium confidence)
   > adjusting in real time to the forecast of what our loads are doing
+- Virtual power plants will be central to an energy transition with far more renewables, and in five years people will say they enabled the needed [[Load Growth|load growth]] and supported reliability, predicts Guernsey, whose company sells this service. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t002342|Redefining Energy 23:42]]; forecast, low confidence)
+  > Five years from now, we'll look back and we'll say we enabled the load growth we needed
 - Laurent Segalen doubts the profitability of demand platforms: EnerNOC may not have grown after Enel bought it, Swell Energy failed after raising $100 million, and customers with their own batteries may manage without a platform. (Laurent Segalen, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t002510|Redefining Energy 25:10]]; opinion, medium confidence)
   > I can't wrap my head around the profitability of such platform
 - Segalen sees value in a virtual power plant only if it optimizes every day. One that waits for a January cold snap or a July heat wave would work about 20 days a year, which he does not think supports a business. (Laurent Segalen, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t002719|Redefining Energy 27:19]]; opinion, medium confidence)
@@ -99,7 +101,7 @@ It separates two questions that are often mixed: whether [[Load Flexibility|dema
 
 ## Mental Models
 
-- **The lasagna of flexibility:** Build a reliable resource from layers with different limits. Some loads can be called every day for minutes, others only in rare events, and the stack is worth more than any single layer. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t000710|Redefining Energy 7:10]])
+- **The lasagna of flexibility:** Host Laurent Segalen compares the customer mix to a lasagna: a lower layer that can be called every day, and others that are more complex. Guernsey's point is that stacking assets with different strengths and weaknesses gives a sum better than its parts. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t000710|Redefining Energy 7:10]])
 - **Not all hours cost the same:** Paying one average price hides large differences between hours, like a salad bar that charges by weight. Savings come from finding the few hours that cost the most and moving use away from them. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t001618|Redefining Energy 16:18]])
 - **Respect the primary use, then sell the idle time:** Every asset exists for a main purpose that no grid payment will displace. Flexibility is the time outside that purpose, so start from the owner's non-negotiable needs and price the rest. (Dana Guernsey, [[Redefining Energy 2024-10-21 155. VPP & DER - Oct24 (Transcript)#^t001811|Redefining Energy 18:11]])
 

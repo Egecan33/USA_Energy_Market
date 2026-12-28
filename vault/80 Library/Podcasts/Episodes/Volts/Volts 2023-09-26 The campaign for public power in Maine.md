@@ -112,7 +112,7 @@ It sets out the full argument for statewide public ownership of wires utilities,
 
 ## Mental Models
 
-- **Renting versus owning the grid:** Paying an [[Investor-Owned Utility|investor-owned utility]]'s equity return is like paying rent, while a public buyout financed with revenue bonds is like a mortgage: costs can fall even with interest. Whether it works depends on the purchase price and the borrowing rate. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0026|Volts ¶26]])
+- **Renting versus owning the grid:** Paying an [[Investor-Owned Utility|investor-owned utility]]'s equity return is like paying rent, while a public buyout financed with revenue bonds is like a mortgage: costs can fall even with interest. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0026|Volts ¶26]])
 - **Fix the incentive, not the symptom:** If a company earns more by building more, each new rule for efficiency or local energy fights its basic interest. At some point it is worth asking whether the ownership structure should change instead. (David Roberts, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0022|Volts ¶22]])
 - **Gold plating before a sale:** When a regulated owner expects a court to value its assets at a multiple, it gains from investing just before the sale. A takeover plan needs stronger review of late spending. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0103|Volts ¶103]])
 

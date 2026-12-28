@@ -114,7 +114,7 @@ It is a first-hand account from the regulator behind both the Texas market and [
 
 ## Mental Models
 
-- **Three-legged stool of a power market:** A market needs balanced rules, robust infrastructure and vigilant oversight. When one fails, check the other two: Wood reads California's crisis as weak infrastructure and unbalanced rules, with poor oversight at the end. (Pat Wood III, [[The Energy Markets Podcast 2022-04-17 S2E8 Former FERC and PUCT Chairman Pat Wood discusses (Transcript)#^p0081|The Energy Markets Podcast ¶81]])
+- **Three-legged stool of a power market:** A market needs balanced rules, robust infrastructure and vigilant oversight. Wood reads California's crisis as weak infrastructure and unbalanced rules, with poor oversight at the end. (Pat Wood III, [[The Energy Markets Podcast 2022-04-17 S2E8 Former FERC and PUCT Chairman Pat Wood discusses (Transcript)#^p0081|The Energy Markets Podcast ¶81]])
 - **Fix the order of the transition:** Secure supply chains, then clean the grid, then electrify heat and transport. Doing it in reverse burns more gas in power plants and deepens reliance on hostile suppliers. (Pat Wood III, [[The Energy Markets Podcast 2022-04-17 S2E8 Former FERC and PUCT Chairman Pat Wood discusses (Transcript)#^p0078|The Energy Markets Podcast ¶78]])
 - **Plant the flag deep:** Set an ambitious goal well past what is achievable at once, so that any movement toward it counts as progress. Wood applies it to the 2035 clean grid goal and to his own market reforms. (Pat Wood III, [[The Energy Markets Podcast 2022-04-17 S2E8 Former FERC and PUCT Chairman Pat Wood discusses (Transcript)#^p0009|The Energy Markets Podcast ¶9]])
 

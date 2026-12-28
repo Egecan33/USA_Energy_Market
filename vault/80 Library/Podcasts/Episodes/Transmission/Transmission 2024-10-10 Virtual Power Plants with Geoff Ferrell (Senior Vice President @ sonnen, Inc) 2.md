@@ -89,6 +89,8 @@ The contrast between enrolled and dependable megawatts explains why two programs
   > Is that car home? Is it plugged in? Does it have reservoir?
 - Sonnen already earns money in Europe by varying how fast electric cars charge in response to price or frequency signals, without drawing power out of the car. (Geoff Ferrell, [[Transmission 2024-10-10 Virtual Power Plants with Geoff Ferrell (Senior Vice President @ sonnen, Inc) 2 (Transcript)#^t003738|Transmission 37:38]]; fact, high confidence)
   > the ability to vary the rate of charge of an EV, not necessarily pulling from the EV
+- Ferrell says buying a car is much easier than buying solar with storage for a home, which still takes a very skilled seller, and that the industry has to make these systems easier to understand, sell and adopt. (Geoff Ferrell, [[Transmission 2024-10-10 Virtual Power Plants with Geoff Ferrell (Senior Vice President @ sonnen, Inc) 2 (Transcript)#^t004050|Transmission 40:50]]; opinion, medium confidence)
+  > you could buy a car much easier than you can solar in an energy storage system for your home today
 
 ## Numbers
 

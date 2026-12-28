@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Federal Energy Regulatory Commission|FERC]] Chairman Mark Christie says US reliability is threatened by rising [[Data Center|data center]] demand and the loss of dispatchable plants, and that fast-growing local transmission projects escape review of need and cost.
+> [[Federal Energy Regulatory Commission|FERC]] Chairman Mark Christie says US reliability is threatened by rising [[Data Center|data center]] demand and the loss of dispatchable plants, and that regional operators do not vet fast-growing local transmission projects for need or cost.
 
 [[Energy Evolution]] · 2025-03-12 · Guests: [[Mark Christie]] (Chairman, Federal Energy Regulatory Commission) · [Listen](https://batterymetals.libsyn.com/ceraweek-ferc-chairman-lays-out-demand-challenge-facing-us-grids) · [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)|Transcript]]
 
@@ -39,7 +39,7 @@ In a short interview during CERAWeek in March 2025, [[Federal Energy Regulatory 
 
 ## Why It Matters
 
-The chairman of the federal regulator says in plain terms that capacity markets are administrative designs and that a large, growing part of transmission spending is not reviewed. Both point to possible policy work, though he commits to no specific action and gives no figures for either problem.
+The chairman of the federal regulator says in plain terms that capacity markets are administrative designs and that regional operators do not vet the fastest-growing part of transmission spending. Both point to possible policy work, though he commits to no specific action and gives no figures for either problem.
 
 ## Episode Map
 
@@ -52,8 +52,8 @@ The chairman of the federal regulator says in plain terms that capacity markets 
 
 ## Key Claims
 
-- The largest challenge for the US power system is reliability, as demand rises while dispatchable generation is lost, according to [[Federal Energy Regulatory Commission|FERC]] Chairman Mark Christie in March 2025. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000625|Energy Evolution 6:25]]; opinion, high confidence)
-  > We're not building enough new dispatchable resources
+- The largest challenge for the US power system is reliability, as demand rises while dispatchable generation is lost, according to [[Federal Energy Regulatory Commission|FERC]] Chairman Mark Christie in March 2025. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000312|Energy Evolution 3:12]]; opinion, high confidence)
+  > the biggest overall challenge that we face as a country and that we face here at FERC comes under the heading of reliability
 - US electricity demand was essentially flat for most of the 20 years before 2025 and is now growing in some places at rates not seen in 25 years, driven largely by data centers. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000521|Energy Evolution 5:21]]; fact, high confidence)
   > for most of those 20 years, demand was essentially flat
 - Data centers running AI may use about ten times the power of conventional ones, depending on the application, by Christie's rough estimate. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000521|Energy Evolution 5:21]]; number, low confidence)
@@ -62,7 +62,7 @@ The chairman of the federal regulator says in plain terms that capacity markets 
   > If we're in an RTO, the issue is largely markets, and FERC regulates those markets
 - Capacity markets are administrative constructs with some market features, not true markets, so plant retirements should be examined as a possible failure of the construct, Christie argues. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000728|Energy Evolution 7:28]]; opinion, high confidence)
   > When you move towards capacity markets, they're not really markets as much as they're these administrative constructs
-- Many US generating units are retiring with years of useful, depreciable life remaining, which Christie says calls existing arrangements into question. The losses are largely coal but include natural gas. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000829|Energy Evolution 8:29]]; fact, high confidence)
+- Many US generating units are retiring with years of useful, depreciable life remaining, which Christie says calls existing arrangements into question. A lot of the lost plants are coal, but natural gas plants are going as well. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000829|Energy Evolution 8:29]]; fact, high confidence)
   > a lot of these units that are retiring, I would add this, they have years of useful life remaining
 - The purpose of a utility system is to provide reliable power at the least cost to consumers, because most Americans buy from a monopoly; Christie uses this as his test for every regulatory question. (Mark Christie, [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t001044|Energy Evolution 10:44]]; opinion, high confidence)
   > the purpose of a utility system is to provide reliable power at the least cost to consumers
@@ -81,7 +81,7 @@ The chairman of the federal regulator says in plain terms that capacity markets 
 | --- | --- | --- | --- | --- | --- | --- |
 | Power use of one very large [[Data Center\|data center]], as an example | 2 to 3 | GW | 2025-03 | United States | Mark Christie | [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000312\|Energy Evolution 3:12]] |
 | Power use of an AI data center relative to a conventional one, rough | maybe 10 | times | 2025-03 | United States | Mark Christie | [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000521\|Energy Evolution 5:21]] |
-| Transmission permit cases Christie decided as a Virginia regulator, nearly all approved | over 100 | cases |  | Virginia | Mark Christie | [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000932\|Energy Evolution 9:32]] |
+| Transmission permit cases Christie decided as a Virginia regulator; he thinks he voted to approve every one | over 100 | cases |  | Virginia | Mark Christie | [[Energy Evolution 2025-03-12 CERAWeek FERC chairman lays out demand challenge facing US grids (Transcript)#^t000932\|Energy Evolution 9:32]] |
 
 ## Mental Models
 

@@ -83,6 +83,10 @@ It gives a [[Public Power Utility|municipal utility]]'s own numbers for the choi
   > That's actually like a little behind where the Texas market is
 - New [[US Department of the Treasury|Treasury]] guidance in August 2025 removed the [[Five Percent Safe Harbor|5% safe harbor]], so solar projects must begin [[Physical Work Test|physical work]] and continue it to keep the tax credit, and foreign entity rules start in January 2026. Lewin calls this a four or five month window. (Doug Lewin, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t001804|Energy Capital Podcast 18:04]]; fact, medium confidence)
   > you've got this like four or fivemonth window to really get these things started and keep them going
+- [[Data Center|Data center]] growth could potentially double CPS Energy's peak demand over the next 5 to 10 years, Lewin says in his introduction. The show notes speak of requests that would triple the utility's size, and the free preview ends before the topic is discussed. (Doug Lewin, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t000000|Energy Capital Podcast 0:00]]; forecast, low confidence)
+  > potentially even double the size of their peak demand over the next 5 to 10 years
+- [[Energy Information Administration|EIA]]'s short-term outlook in August 2025 sees natural gas prices at about $4 to $5, as Lewin reads it, against about $2 to $2.50 over the previous two years, which makes the fuel savings from new wind and solar considerable. (Doug Lewin, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t001804|Energy Capital Podcast 18:04]]; number, medium confidence)
+  > natural gas prices at four to five
 
 ## Numbers
 
@@ -104,8 +108,8 @@ It gives a [[Public Power Utility|municipal utility]]'s own numbers for the choi
 
 ## Mental Models
 
-- **Add resources and grow into them:** With steady [[Load Growth|load growth]], a utility can contract supply whenever the price is good, in modest blocks, and let demand catch up, instead of waiting for a shortage and buying everything at once. (Rudy Garza, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t001608|Energy Capital Podcast 16:08]])
-- **Dispatchability is a range:** Dispatchable is not all or nothing. A plant from the 1960s with scarce spare parts is less dependable than a newer one, so age and condition matter as much as fuel type. (Doug Lewin, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t000753|Energy Capital Podcast 7:53]])
+- **Add resources and grow into them:** With steady [[Load Growth|load growth]], a utility can contract supply whenever the price is good, in modest blocks, and let demand catch up. (Rudy Garza, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t001608|Energy Capital Podcast 16:08]])
+- **Dispatchability is a range:** Dispatchable is not all or nothing. A plant from the 1960s with scarce spare parts is less dependable than a newer one, so the age of a plant matters. (Doug Lewin, [[Energy Capital Podcast 2025-08-28 One of the Hottest Data Center Markets in the Country with CPS (Transcript)#^t000753|Energy Capital Podcast 7:53]])
 
 ## Predictions
 
@@ -141,6 +145,7 @@ It gives a [[Public Power Utility|municipal utility]]'s own numbers for the choi
 - [[Beginning of Construction]]
 - [[Prohibited Foreign Entity]]
 - [[Combined-Cycle Gas Turbine]]
+- [[Data Center]]
 
 ## Entities
 

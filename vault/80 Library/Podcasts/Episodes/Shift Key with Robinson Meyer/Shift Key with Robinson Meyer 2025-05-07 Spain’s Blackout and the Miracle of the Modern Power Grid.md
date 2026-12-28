@@ -91,6 +91,10 @@ It gives a clean way to split the renewables question in two: what starts a dist
   > an investment of over $21.8 billion in expanding regional transmission in the northern portion of their grid
 - Transmission between the Midwest and the East Coast is consistently constrained where it crosses the Appalachian Mountains, so moving more Midwest power east requires expanding those paths. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-07 Spain’s Blackout and the Miracle of the Modern Power Grid (Transcript)#^t010116|Shift Key with Robinson Meyer 1:01:16]]; fact, medium confidence)
   > those lines are at max capacity
+- The [[Bureau of Land Management]] permitted the Elizabeth solar project in Yuma County, Arizona and let a second Arizona solar project proceed, the first renewable permits under the second Trump administration, Meyer says, citing his own outlet [[Heatmap]]. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-05-07 Spain’s Blackout and the Miracle of the Modern Power Grid (Transcript)#^t010217|Shift Key with Robinson Meyer 1:02:17]]; fact, medium confidence)
+  > These are the first renewable permits granted by the Trump administration
+- Meyer calls Trump administration energy policy a recipe for higher electricity prices: gas exports are encouraged, which pushes gas prices up, while other supply that would ease the strain is held back. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-05-07 Spain’s Blackout and the Miracle of the Modern Power Grid (Transcript)#^t010746|Shift Key with Robinson Meyer 1:07:46]]; opinion, medium confidence)
+  > It's like a recipe for higher electricity prices
 
 ## Numbers
 
@@ -147,6 +151,8 @@ It gives a clean way to split the renewables question in two: what starts a dist
 - [[765-Kilovolt Transmission]]
 - [[Transmission Congestion]]
 - [[Interregional Transmission Planning]]
+- [[Federal Permitting Nexus]]
+- [[Energy Affordability]]
 
 ## Entities
 

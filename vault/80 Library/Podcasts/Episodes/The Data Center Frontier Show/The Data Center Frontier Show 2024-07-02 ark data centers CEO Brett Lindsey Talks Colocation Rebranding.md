@@ -53,7 +53,7 @@ It gives a small operator's view of the power shortage in [[Data Center|data cen
   > if you hadn't already reserved your power, you could be years into the future
 - AI data center customers are less tied to a location than other users. They ask first for space, a built shell, land and power that can grow, such as one megawatt more each quarter for two years. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t000903|The Data Center Frontier Show 9:03]]; mechanism, medium confidence)
   > they're going to need you know a megawatt a quarter over the next two years
-- ark data centers says it has reserved utility power in each of its markets ahead of customers, including up to 20 MW available in Green Bay, Wisconsin. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t000903|The Data Center Frontier Show 9:03]]; fact, high confidence)
+- ark data centers says it has been getting power commitments from local utilities over the past year and is doing so in each of its markets, including up to 20 MW available in Green Bay, Wisconsin. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t000903|The Data Center Frontier Show 9:03]]; fact, high confidence)
   > in Green Bay, for example, we have up to 20 megawatts of available power
 - AI cloud companies' requests grew fast in the first half of 2024, from deployments of perhaps 2 to 8 MW to a firm such as [[CoreWeave]] asking for about 15 MW to begin and up to 30 MW. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t000335|The Data Center Frontier Show 3:35]]; number, medium confidence)
   > core weave might not be saying that they need like 15 megawatts to begin and up to 30 megawatts
@@ -71,6 +71,8 @@ It gives a small operator's view of the power shortage in [[Data Center|data cen
   > that necessitated a new contract with that customer for a new 10-year period to help cover the cost
 - Data centers cannot simply hire experienced staff, so ark looks to electricians, HVAC workers and even high school graduates and trains them. Its CEO says this is somewhat easier in smaller markets than in Northern Virginia or Atlanta. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t002346|The Data Center Frontier Show 23:46]]; opinion, medium confidence)
   > I think they're coming out of the skilled trades directly, and then you're educating them on how to morph that into the data center
+- Lindsey expects large customers, especially Fortune 1000 companies, to start requiring that partners such as data center operators meet set ESG metrics, which would drive investment, although ESG has come in and out of importance for some customers. (Brett Lindsey, [[The Data Center Frontier Show 2024-07-02 ark data centers CEO Brett Lindsey Talks Colocation Rebranding (Transcript)#^t001558|The Data Center Frontier Show 15:58]]; forecast, medium confidence)
+  > they're gonna start to dictate and require that their partners have certain metrics that are being met
 
 ## Numbers
 

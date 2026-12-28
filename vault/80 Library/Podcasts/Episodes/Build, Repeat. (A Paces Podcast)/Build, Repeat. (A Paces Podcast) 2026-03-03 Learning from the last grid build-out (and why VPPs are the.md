@@ -63,7 +63,7 @@ It offers a concrete answer to the clash between large customers who want speed 
 - Demand-side management and long-distance transmission raised the average [[Capacity Factor|capacity factor]] of US power plants by 18% over 20 years, so utilities sold more energy without peak growing as much, which helped lower prices. (Mark Dyson, [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)#^t000932|Build, Repeat. (A Paces Podcast) 9:32]]; mechanism, medium confidence)
   > they increased the average capacity factor of power plants by 18% over 20 years
 - In an indicative [[RMI]] case, adding 14 GW of round-the-clock [[Data Center|data center]] demand to Texas strains the system only in about 300 hours a year; in the other hours existing plants can serve it. (Mark Dyson, [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)#^t001305|Build, Repeat. (A Paces Podcast) 13:05]]; number, medium confidence)
-  > What if we wanted to add 14 gigawatts of data center demand year-round?
+  > It turns out you only really run into trouble a couple hundred hours of the year
 - [[Virtual Power Plant|Virtual power plants]] suit customers who value speed, Dyson argues, because they are deployed in months at a pace of megawatts to tens of megawatts a month, and can be bought in steps as load appears, without a large payment on day one. (Mark Dyson, [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)#^t001413|Build, Repeat. (A Paces Podcast) 14:13]]; mechanism, medium confidence)
   > You can sign checks as you build up the capacity, as the load actually shows up
 - A [[The Brattle Group|Brattle Group]] study from a couple of years before 2026 put virtual power plants 40 to 60% cheaper than gas plants or batteries for the same peaking service, according to Dyson, who adds that gas plant prices have doubled or tripled since. (Mark Dyson, [[Build, Repeat. (A Paces Podcast) 2026-03-03 Learning from the last grid build-out (and why VPPs are the (Transcript)#^t001515|Build, Repeat. (A Paces Podcast) 15:15]]; number, medium confidence)
@@ -164,7 +164,6 @@ It offers a concrete answer to the clash between large customers who want speed 
 - [[PJM Interconnection]] (market)
 - [[Southwest Power Pool]] (market)
 - [[Winter Storm Fern]] (event)
-- [[Tyler Norris]] (person)
 - [[One Big Beautiful Bill Act]] (law)
 
 ## Referenced Sources

@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[US Department of the Treasury|Treasury]]'s first foreign entity guidance makes supply chain proof a condition for finance, while New York's queues show batteries crowding [[Consolidated Edison|Con Edison]] and withdrawing upstate where towns block permits.
+> [[US Department of the Treasury|Treasury]]'s first foreign entity guidance makes supply chain proof a condition for finance, while New York's queues show batteries crowding [[Consolidated Edison|Con Edison]] and withdrawing across the state as towns block permits.
 
 [[Solar Maverick Podcast]] · 2026-03-02 · Guests: [[David Magid]] (Co-host of The League and renewable energy executive) · [Listen](https://solarmaverick.podbean.com/e/smp-266-how-feoc-guidance-impacts-clean-energy-ny-interconnection-trends/) · [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)|Transcript]]
 
@@ -79,7 +79,7 @@ It gives a practitioner's map of where [[Behind-the-Meter Solar|distributed sola
   > in the neighborhood of 40 cents uh a watt plus
 - [[National Grid]] has New York's largest utility territory and a huge distributed queue, dominated by a few developers with 70 to 90 MW or more of [[Community Solar|community solar]] each, plus many 5 MW batteries near Niagara Falls whose economics and permits Magid doubts. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t001203|Solar Maverick Podcast 12:03]]; fact, medium confidence)
   > National grid is really dominated by a few players who have 70, 90 plus megawatts of community solar projects
-- In the Orange and Rockland area, community solar returns are weak because of the state's [[Distributed Energy Resource|distributed resource]] tariff, land cost and high interconnection cost, so developers are turning to 5 MW batteries. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t001203|Solar Maverick Podcast 12:03]]; fact, medium confidence)
+- In the Orange and Rockland area, community solar returns are weak because of the state's [[Distributed Energy Resource|distributed resource]] tariff, land cost and high interconnection cost, while many community solar developers are pivoting to 5 MW batteries. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t001203|Solar Maverick Podcast 12:03]]; fact, medium confidence)
   > When you look at the Veter tariff in ONR and the cost of lands, you don't really get a good thresholds
 - Moratoriums aimed at large batteries can also stop small ones, because a town may see a 5 MW site in the same way as a project of 100 MW or more. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t001100|Solar Maverick Podcast 11:00]]; opinion, medium confidence)
   > are going to look identical to 100 plus megawatt projects from the municipality standpoint
@@ -101,7 +101,7 @@ It gives a practitioner's map of where [[Behind-the-Meter Solar|distributed sola
 
 ## Mental Models
 
-- **Read a queue by who can get a permit:** Drawn from Magid's review by utility: queue size says how many applied, not how many will be built. Check the local permit process, the cost of holding the position and the number of towns involved; places with one clear process keep their projects. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t000750|Solar Maverick Podcast 7:50]])
+- **Read a queue by who can get a permit:** Drawn from Magid's review by utility: queue size says how many applied, not how many will be built. Check the local permit process, the cost of holding the position and the number of towns involved; a place with one clear process is easier to permit in than one split among many towns. (David Magid, [[Solar Maverick Podcast 2026-03-02 SMP 266 How FEOC Guidance Impacts Clean Energy & NY Interconnection (Transcript)#^t000750|Solar Maverick Podcast 7:50]])
 
 ## Predictions
 

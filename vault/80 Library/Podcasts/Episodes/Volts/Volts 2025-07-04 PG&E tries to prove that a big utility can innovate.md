@@ -92,6 +92,8 @@ It shows a large utility treating flexibility as a faster way to collect revenue
   > they have the trust of the customers where we don't
 - California's EPIC program gives utilities innovation money that cannot be used for anything else. Nakayama says peers elsewhere want the same and that without protected funds this work is very hard to do. (Quinn Nakayama, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0155|Volts ¶155]]; fact, high confidence)
   > takes funding that can't be used for anything else except for innovation and research into development
+- Nakayama wants to pair startups with PG&E's established vendors and with venture investors, so that the vendor takes on the software integration risk and the investor gets a possible exit; a pitch event on a handful of problem statements was planned for later in 2025. (Quinn Nakayama, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0148|Volts ¶148]]; opinion, medium confidence)
+  > have them take on that type of software integration risk
 
 ## Numbers
 
@@ -159,7 +161,7 @@ It shows a large utility treating flexibility as a faster way to collect revenue
 
 ## Referenced Sources
 
-- California Burning, Katherine Blunt (book, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0002|Volts ¶2]])
+- California Burning, Katharine Blunt (book, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0002|Volts ¶2]])
 - [[Pacific Gas and Electric|PG&E]] R&D strategy report, Pacific Gas and Electric (report, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0025|Volts ¶25]])
 - Abundance, Ezra Klein and Derek Thompson (book, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0039|Volts ¶39]])
 - Nicholas Institute paper on flexible data centers, Nicholas Institute (paper, [[Volts 2025-07-04 PG&E tries to prove that a big utility can innovate (Transcript)#^p0074|Volts ¶74]])

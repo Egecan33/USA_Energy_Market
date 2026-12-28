@@ -111,7 +111,7 @@ The episode gives a checklist for reading oil-on-water headlines: ask whether sh
   > Why you need to store light sweet crude when you are exporting 3 million
 - A falling ruble helps Russian oil companies, because most of their costs are paid in rubles while crude is priced in dollars, and taxes are a larger cost than production. Alhajji illustrates with $22 of production cost against $25 to $27 of tax per barrel. (Anas Alhajji, [[C.O.B. Tuesday 2025-11-05 Either There Is An Agenda, Or There Is A Serious Problem In Their Models With (Transcript)#^t010846|C.O.B. Tuesday 1:08:46]]; mechanism, medium confidence)
   > their cost basically goes down when the ruble goes down because most of their cost is a ruble
-- Sanctions on Russia, Iran and Venezuela can backfire by stirring nationalism, which raises how much hardship the public will accept, so Alhajji thinks forecasts of a collapse in their exports rest on Western assumptions. (Anas Alhajji, [[C.O.B. Tuesday 2025-11-05 Either There Is An Agenda, Or There Is A Serious Problem In Their Models With (Transcript)#^t010430|C.O.B. Tuesday 1:04:30]]; opinion, low confidence)
+- Sanctions on Russia, Iran and Venezuela can backfire by stirring nationalism, which raises how much hardship the public will accept, so Alhajji thinks the expectation that suffering will make them give in rests on Western assumptions. (Anas Alhajji, [[C.O.B. Tuesday 2025-11-05 Either There Is An Agenda, Or There Is A Serious Problem In Their Models With (Transcript)#^t010430|C.O.B. Tuesday 1:04:30]]; opinion, low confidence)
   > when you instigate nationalism, the threshold for pain of the public increases
 
 ## Numbers

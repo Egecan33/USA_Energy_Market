@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Prometheus Hyperscale's founders describe a 1 GW Wyoming campus built up in stages: utility supply first, then contracted distributed generation and gas engines on their own ranch, and [[Oklo]] reactors only when the land runs out.
+> Prometheus Hyperscale's CEO describes a 1 GW Wyoming campus powered in stages: utility supply, then contracted distributed generation, then solar backed by gas engines on the ranch, and [[Oklo]] reactors only when the land runs out.
 
 [[The Data Center Frontier Show]] · 2024-09-24 · Guests: [[Trenton Thornock]] (Founder of Wyoming Hyperscale and Chief Executive Officer, Prometheus Hyperscale), [[Trevor Neilson]] (President, Prometheus Hyperscale), [[John Gross]] (President; responsible for the project's liquid cooling, J.M. Gross Engineering) · [Listen](https://thedatacenterfrontiershow.podbean.com/e/prometheus-hyperscale-expands-data-center-horizons-to-1-gw/) · [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)|Transcript]]
 
@@ -68,7 +68,7 @@ It shows how a landowner who is new to [[Data Center|data center]] development p
   > to actually go and get the electrons that are coming from the wind switch gear
 - Wyoming's legislature streamlined state-level permitting for small modular reactors in 2020, but that does not change the [[Nuclear Regulatory Commission]]'s process, and [[TerraPower]], not [[Oklo]], is the first mover there. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t001916|The Data Center Frontier Show 19:16]]; fact, medium confidence)
   > at the state level, there's a very streamlined process for permitting SMRs
-- The planned gigawatt comes in layers: utility supply as the base, a 140 MW distributed generation contract, up to 860 MW more on 4,000 of the ranch's 12,000 acres with gas reciprocating engines as backup, and Oklo reactors once that land is used. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t002030|The Data Center Frontier Show 20:30]]; fact, medium confidence)
+- The planned gigawatt comes in layers: utility supply as the base, a 140 MW distributed generation contract, up to 860 MW more on 4,000 of the ranch's 12,000 acres from solar with gas reciprocating engines as backup, and Oklo reactors once that land is used. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t002030|The Data Center Frontier Show 20:30]]; fact, medium confidence)
   > We can do 860 megawatts more on our own land bank on gas pipelines that are already in the ground
 - Buying land next to a gas transmission line does not give a data center the right to connect to it, since a [[Federal Energy Regulatory Commission|FERC]] permitting process comes first; the Prometheus ranch already has connections through a refinery on the property. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t002030|The Data Center Frontier Show 20:30]]; fact, medium confidence)
   > there's a whole permitting process that you've got to go through before you can start pulling in Nat gas gen sets
@@ -97,7 +97,7 @@ It shows how a landowner who is new to [[Data Center|data center]] development p
 
 ## Mental Models
 
-- **Power, then fiber, then water:** Screen a [[Data Center|data center]] site in order: confirm the power, confirm long-haul fiber, then confirm that local water supports the cooling design. Failing an early test ends the review before money goes into land. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t002457|The Data Center Frontier Show 24:57]])
+- **Power, then fiber, then water:** Screen a [[Data Center|data center]] site in order: confirm the power, then confirm long-haul fiber, and only then move forward. Thornock also checks that the local aquifer can support the cooling design; placing water third is the note writer's ordering. (Trenton Thornock, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t002457|The Data Center Frontier Show 24:57]])
 - **Design for the refresh, not the chip:** When a building outlives several generations of equipment, the design target is the ability to swap one cooling method for another, not the best fit for the current processor. (John Gross, [[The Data Center Frontier Show 2024-09-24 Prometheus Hyperscale Expands Data Center Horizons to 1 GW (Transcript)#^t001546|The Data Center Frontier Show 15:46]])
 
 ## Predictions

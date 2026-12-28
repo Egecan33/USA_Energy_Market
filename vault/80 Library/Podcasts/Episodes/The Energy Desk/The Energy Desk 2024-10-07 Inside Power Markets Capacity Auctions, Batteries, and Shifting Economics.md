@@ -60,7 +60,7 @@ It ties three trends to one question, what pays for capacity that is needed only
   > the thing that really actually made it a significant difference in these auctions is they reduced even for gas plants
 - A PJM capacity rating converts [[Installed Capacity Rating|nameplate]] into accredited megawatts: 100 MW of [[Onshore Wind Power|onshore wind]] at a 35% rating counts as 35 MW in the auction. (Alex Melvin, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000310|The Energy Desk 3:10]]; mechanism, high confidence)
   > your effective capacity for that auction would be 35 megawatts of capacity, not the 100 megawatts of nameplate wind
-- PJM capacity ratings quoted for 2026 were 95% for nuclear, 84% for coal, about 61% for gas and [[Offshore Wind Power|offshore wind]], 35% for onshore wind, falling to a forecast 15% by 2034, and 7 to 11% for solar. (Alex Melvin, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000418|The Energy Desk 4:18]]; number, medium confidence)
+- PJM capacity ratings as Melvin quoted them in October 2024: nuclear 95%, coal 84% and gas down to 61% "this year"; for 2026, [[Offshore Wind Power|offshore wind]] 61% and onshore wind 35%, with onshore forecast to fall to 15% by 2034; and solar 7 to 11% for the next few years. (Alex Melvin, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000418|The Energy Desk 4:18]]; number, medium confidence)
   > nuclear is at 95, kind of holding steady, coal 84, gas down to 61% this year
 - [[Reliability Must-Run|Reliability must-run]] plants in PJM were not required to bid in the 2024 capacity auction. Because the auction is very inelastic, leaving them out makes prices clear much higher and rewards owners of existing plants, critics say. (Rishi Sahay, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000520|The Energy Desk 5:20]]; mechanism, high confidence)
   > because it's very inelastic structure, prices will clear much higher and they will get rewarded
@@ -84,7 +84,7 @@ It ties three trends to one question, what pays for capacity that is needed only
   > today there is no other technology we can name that would at scale uh replace the thermal fleet
 - New gas plants faced difficult economics in 2024: renewables cut the hours they run, and a federal rule would require new plants to capture 90% of carbon emissions by 2032, which almost no plant then did. (Rishi Sahay, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002115|The Energy Desk 21:15]]; fact, medium confidence)
   > capture and storage technology by 2032 that would capture 90% of your emissions
-- The end of [[Chevron Deference|Chevron deference]] in 2024 makes it uncertain whether the [[Environmental Protection Agency|EPA]] [[Carbon Capture and Storage|carbon capture]] requirement for gas plants will last, in Melvin's view. (Alex Melvin, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002338|The Energy Desk 23:38]]; opinion, medium confidence)
+- The [[US Supreme Court|Supreme Court]]'s 2024 case on [[Chevron Deference|Chevron deference]] makes it uncertain whether the [[Environmental Protection Agency|EPA]] [[Carbon Capture and Storage|carbon capture]] requirement for gas plants will last, in Melvin's view. (Alex Melvin, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002338|The Energy Desk 23:38]]; opinion, medium confidence)
   > I wonder what the sticking power of that CCS mandate would be for, say, 2032
 - [[Load Growth|Load growth]], retiring dispatchable plants and hard-to-build transmission together point to higher power prices and bills, because thermal plants are leaving in some cases without a replacement. (Rishi Sahay, [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002541|The Energy Desk 25:41]]; forecast, medium confidence)
   > that all makes for a mix of generally speaking, higher prices, higher electricity bills
@@ -93,8 +93,8 @@ It ties three trends to one question, what pays for capacity that is needed only
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[PJM Interconnection\|PJM]] capacity price, 2024 auction, general region | just under 270 | $/MW-day | 2024-07 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000005\|The Energy Desk 0:05]] |
-| PJM capacity price in some zones, 2024 auction | over 440 | $/MW-day | 2024-07 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000005\|The Energy Desk 0:05]] |
+| [[PJM Interconnection\|PJM]] capacity price, 2024 auction, general region | just under 270 | $/MW-day | 2024 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000005\|The Energy Desk 0:05]] |
+| PJM capacity price in some zones, 2024 auction | over 440 | $/MW-day | 2024 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000005\|The Energy Desk 0:05]] |
 | PJM capacity price, prior auction | just under 29 | $/MW-day | 2023 | PJM | Rishi Sahay | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000208\|The Energy Desk 2:08]] |
 | Increase in PJM's 2030 [[Peak Demand\|peak load]] expectation | 10 | percent | 2024 | PJM | Rishi Sahay | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000208\|The Energy Desk 2:08]] |
 | PJM capacity rating, [[Onshore Wind Power\|onshore wind]] | 35 | percent | 2026 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t000418\|The Energy Desk 4:18]] |
@@ -105,6 +105,8 @@ It ties three trends to one question, what pays for capacity that is needed only
 | Batteries expected online in Texas at year end | about 10 | GW | 2024-12 | [[Electric Reliability Council of Texas\|ERCOT]] | Rishi Sahay | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t001044\|The Energy Desk 10:44]] |
 | New York [[Battery Energy Storage System\|battery storage]] target | 6 | GW | 2030 | New York | Rishi Sahay | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t001255\|The Energy Desk 12:55]] |
 | Gas in US [[Interconnection\|interconnection]] queues, rough scale | 5 to 10 | GW per year | 2024 | United States | Rishi Sahay | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002115\|The Energy Desk 21:15]] |
+| PJM coal and gas capacity retired over the last few years, as Melvin states it | about 54.5 | GW | 2024-10 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002338\|The Energy Desk 23:38]] |
+| PJM thermal capacity retired over the last few years, as Melvin states it | over 62 | GW | 2024-10 | PJM | Alex Melvin | [[The Energy Desk 2024-10-07 Inside Power Markets Capacity Auctions, Batteries, and Shifting Economics (Transcript)#^t002338\|The Energy Desk 23:38]] |
 
 ## Mental Models
 
@@ -180,3 +182,4 @@ It ties three trends to one question, what pays for capacity that is needed only
 - What market product would pay for storage of 20 hours or more?
 - How wide must daily price spreads be for new batteries to earn enough once ancillary income is gone?
 - Which resource will planners rely on for a week of low wind and solar if new gas plants are not built?
+- Over which years did PJM retire the 54.5 GW of coal and gas and the 62 GW of thermal capacity that Melvin cites, and how do the two figures relate? He gives no source.

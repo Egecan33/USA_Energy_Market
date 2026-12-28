@@ -71,7 +71,7 @@ It gives a dated snapshot of what moves US [[Feedgas|feedgas]] from day to day: 
   > they've really been reaping the benefits of uh people seeking more uh future stable LG volumes
 - Delfin LNG reached a [[Final Investment Decision|final investment decision]] in 2026, which gives the Lower 48 its first officially sanctioned and licensed offshore LNG export terminal. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t000534|NGI's Hub & Flow 5:34]]; fact, high confidence)
   > the lower 48 now has its first uh officially sanctioned and licensed offshore export terminal
-- [[Freeport LNG]] was still taking about 1.07 Bcf/d during maintenance in early August 2026, a level Dick associates with one train being offline, and its interruptions tend to move [[Henry Hub]] because one train is a large block of demand. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t000907|NGI's Hub & Flow 9:07]]; mechanism, medium confidence)
+- [[Freeport LNG]] was still taking about 1.07 Bcf/d during maintenance in early August 2026, a level Dick associates with one train being offline, and he calls that a large move in demand. Host Chris Lenton observes that trouble at Freeport seems to swing [[Henry Hub]] prices. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t000907|NGI's Hub & Flow 9:07]]; mechanism, medium confidence)
   > This is typically the level that you would see whenever they report an outage at one particular train
 - Freeport LNG is unusual because it is an electric-powered facility, which has presented some problems in South Texas; Dick's gut check is that it has been a little more stable in 2026, apart from maintenance. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t000907|NGI's Hub & Flow 9:07]]; opinion, medium confidence)
   > an electric powered facility, and so that has presented some problems in South Texas
@@ -88,7 +88,7 @@ It gives a dated snapshot of what moves US [[Feedgas|feedgas]] from day to day: 
 - The volume of new LNG capacity that has reached the market is still tempering prices during the 2026 Hormuz crisis, compared with the period after Russia's invasion of Ukraine. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t001840|NGI's Hub & Flow 18:40]]; opinion, medium confidence)
   > just the sheer mass of of extra capacity that hit the market, I think, is still tempering prices
 - The expected LNG supply surplus has moved outward and has not disappeared, because construction on the [[US Gulf Coast|Gulf Coast]] continues; the supply peak is probably closer to 2033 to 2035 than to 2030. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t001956|NGI's Hub & Flow 19:56]]; forecast, medium confidence)
-  > there's no doubt that the volumes are gonna hit the market at some point
+  > instead of like peak supply in 2030 that announced more like 2033, 35, that's probably more likely
 
 ## Numbers
 
@@ -116,7 +116,7 @@ It gives a dated snapshot of what moves US [[Feedgas|feedgas]] from day to day: 
 
 ## Predictions
 
-- [ ] The peak of the coming [[Liquefied Natural Gas|LNG]] supply wave will arrive around 2033 to 2035 instead of 2030. **Deadline:** 2035. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t001956|NGI's Hub & Flow 19:56]])
+- [ ] The peak of the coming [[Liquefied Natural Gas|LNG]] supply wave will probably arrive around 2033 to 2035 instead of 2030. **Deadline:** 2035. (Jacob Dick, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t001956|NGI's Hub & Flow 19:56]])
   > more like 2033, 35, that's probably more likely
 - [ ] LNG may account for about 30% of total US gas demand within five or six years. **Deadline:** 2032. (Chris Lenton, [[NGI's Hub & Flow 2026-08-06 Strait Talk How Geopolitics & Feedgas Demand Are Reshaping North American (Transcript)#^t000752|NGI's Hub & Flow 7:52]])
   > we're looking at maybe 30% of total US demand in the next five or six years

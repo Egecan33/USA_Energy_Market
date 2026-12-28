@@ -39,7 +39,7 @@ Rich Powell heads the [[Corporate Energy Buyers Association|Clean Energy Buyers 
 
 ## Why It Matters
 
-The interview records what large corporate buyers feared from the 2025 tax bill before the Senate changed it, with numbers that can be checked against later prices. It also states plainly the gap in corporate clean energy buying: cheap variable supply is plentiful in the queues, while power for every hour of the year still depends on technologies without commercial scale. The price figures come from modeling commissioned by the association.
+The interview records what large corporate buyers feared from the 2025 tax bill before the Senate took it up, with numbers that can be checked against later prices. It also states plainly the gap in corporate clean energy buying: cheap variable supply is plentiful in the queues, while power for every hour of the year still depends on technologies without commercial scale. The price figures come from modeling commissioned by the association.
 
 ## Episode Map
 
@@ -61,7 +61,7 @@ The interview records what large corporate buyers feared from the 2025 tax bill 
   > nationwide, electricity bills go up about 8%
 - The same modeling shows uneven effects by state if the credits end: significant double-digit increases in the Carolinas and Illinois, and about 20% in Maine. (Rich Powell, [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)#^t000717|Energy Evolution 7:17]]; number, medium confidence)
   > Maine for a couple of reasons is sort of more in the 20%
-- Losing clean energy credits raises costs beyond the power bill: older gas plants run more, which pushes up gas prices for home heating and industry, while higher commercial rates feed into goods such as groceries. (Rich Powell, [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)#^t000822|Energy Evolution 8:22]]; mechanism, medium confidence)
+- Losing clean energy credits raises costs beyond the power bill: older gas plants run more, which pushes up gas prices for home heating and industry, while higher commercial rates feed into goods such as groceries. Powell also cites significant hits to GDP in a number of states and job effects often in the thousands, even tens of thousands, in key states. (Rich Powell, [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)#^t000822|Energy Evolution 8:22]]; mechanism, medium confidence)
   > that also increases the costs of natural gas across the whole economy
 - The House budget bill of May 2025 would have required projects to be completed by 2028 to receive technology-neutral credits, instead of only having started construction, with the credits ending in 2028 rather than 2033, a hard test for projects with long build times. This was a House draft and not final law. (Rich Powell, [[Energy Evolution 2025-06-10 Buying clean energy in an age of growing electricity demand (Transcript)#^t001126|Energy Evolution 11:26]]; fact, medium confidence)
   > the project has to be completed by 2028
@@ -150,7 +150,7 @@ The interview records what large corporate buyers feared from the 2025 tax bill 
 
 ## Open Questions
 
-- How much of the modeled 8% increase applies under the tax law as it was finally passed?
+- How much of the modeled 8% increase applies under whatever version of the bill becomes law?
 - What gas price and [[Load Growth|load growth]] did the consultant assume, and how sensitive is the result to them?
 - Which clean firm technology will corporate buyers sign for at scale first, and at what premium?
 - How many of the 1,500 GW in the queues would be built even with quick [[Interconnection|interconnection]]?

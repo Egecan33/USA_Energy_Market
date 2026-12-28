@@ -87,7 +87,7 @@ It is a useful counterweight to the idea that factory-built modules or small rea
 ## Mental Models
 
 - **A project is a production system:** Look at a project as a set of linked steps that turn an owner's need into output, and manage inventory, sequence and flow across design, fabrication and installation. This is not the same as calling construction manufacturing, which Zabelle rejects. (Todd Zabelle, [[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)#^t001505|The POWER Podcast 15:05]])
-- **Builders in sheds:** Moving work into a factory changes the location, not the method. If the shop is run like a construction site, it adds transport, temporary supports and work in process without a gain in productivity. (Todd Zabelle, [[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)#^t001822|The POWER Podcast 18:22]])
+- **Builders in sheds:** Moving work into a factory changes the location, not the method. If the shop is run like a construction site, it adds logistics, temporary supports and work in process. (Todd Zabelle, [[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)#^t001822|The POWER Podcast 18:22]])
 - **Design to a cost:** Set clear requirements and a financial model first and make the design fit them, in place of repeatedly pricing whatever the design has become. (Todd Zabelle, [[The POWER Podcast 2024-02-15 155. Improving Nuclear Plant Construction Processes How to Build Projects (Transcript)#^t002133|The POWER Podcast 21:33]])
 
 ## Disagreements

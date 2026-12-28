@@ -60,7 +60,7 @@ It shows how companies active in the [[Electric Reliability Council of Texas|ERC
 
 - [[Electric Reliability Council of Texas|ERCOT]]'s roughly 190 GW [[Load Interconnection Queue|large load queue]] does not describe the next five years, says Yates, who serves [[Large Load|large loads]]; she wonders whether 5, 10, 15 or 20% of it is real and what generation can keep up with. (Maura Yates, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t000332|Energy Capital Podcast 3:32]]; opinion, medium confidence)
   > 190 gigs in the queue, we know that’s not real
-- Large load meters in ERCOT now reach 800 MW on a single meter, while a few years ago a 10 MW customer was considered big. (Maura Yates, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t000332|Energy Capital Podcast 3:32]]; number, high confidence)
+- Yates says her firm is looking at ERCOT loads of 800 MW on a single meter, while 10 MW used to be considered big. (Maura Yates, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t000332|Energy Capital Podcast 3:32]]; number, high confidence)
   > we are looking at meters that are 800 megawatts on a single meter
 - ERCOT's energy consumption has been rising while its [[Peak Demand|peak demand]] has not increased in the last couple of years; Lewin puts this down partly to weather and partly to changing use patterns. (Doug Lewin, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t000642|Energy Capital Podcast 6:42]]; fact, medium confidence)
   > we are seeing increased use and consumption while demand has actually not increased the last couple of years
@@ -94,7 +94,7 @@ It shows how companies active in the [[Electric Reliability Council of Texas|ERC
   > Sometimes it shows in our large loads that that load never curtailed in our initial settles
 - Inefficient electric heating in Texas homes is a serious problem for retailers' risk management and load forecasting; Lewin's top policy would be to replace resistance heat with efficient [[Heat Pump|heat pumps]] through competitive incentives. (Tom McGinn, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003713|Energy Capital Podcast 37:13]]; opinion, medium confidence)
   > inefficient heating in general in the mass market space is a serious issue that we see in risk management and load forecasting
-- Many data centers are moving to closed-loop cooling to save water, but reusing the water takes more electricity to keep it cool, and some behind-the-meter thermal plants also need water. (Hayden Stanley, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003553|Energy Capital Podcast 35:53]]; mechanism, medium confidence)
+- Many data centers are moving to closed-loop cooling to save water, Stanley says, and some behind-the-meter thermal plants also need water. Lewin adds that reusing the water takes more electricity to keep it cool. (Hayden Stanley, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003553|Energy Capital Podcast 35:53]]; mechanism, medium confidence)
   > A lot of the data centers are moving to closed-loop designs to alleviate that
 
 ## Numbers

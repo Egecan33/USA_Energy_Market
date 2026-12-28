@@ -21,7 +21,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy]] says [[WTI Midland]] became more consistent overall after joining the [[Brent Crude Oil|Brent]] basket, yet [[Permian Basin|Permian]] growth, blending and trace metals make on-spec delivery harder and put trust in the benchmark at stake.
+> [[RBN Energy]] says the [[Brent Crude Oil|Brent]] benchmark became more consistent overall with [[WTI Midland]] in its basket, yet [[Permian Basin|Permian]] growth, blending and trace metals make on-spec delivery harder and put trust in the grade at stake.
 
 [[RBN Energy Blogcast]] · 2026-09-24 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-11129/combined.mp3) · [[RBN Energy Blogcast 2026-09-24 A Matter of Trust – Variations in Crude Oil Quality Make On-Spec (Transcript)|Transcript]]
 

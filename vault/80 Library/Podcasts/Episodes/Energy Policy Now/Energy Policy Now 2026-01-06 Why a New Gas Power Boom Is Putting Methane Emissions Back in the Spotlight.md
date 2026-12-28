@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 > [[Environmental Defense Fund|EDF]]'s Mark Brownstein argues that methane losses from US gas are fixable and unevenly spread, and that Washington is suspending the rules just as Europe and Japan begin asking gas sellers for emissions data.
 
-[[Energy Policy Now]] · 2026-01-06 · Guests: [[Mark Brownstein]] (Senior Vice President for Energy Transition, Environmental Defense Fund) · [Listen](https://omny.fm/shows/energy-policy-now/why-a-new-gas-power-boom-is-putting-methane-emissions-back-in-the-spotlight) · [[Energy Policy Now 2026-01-06 Why a New Gas Power Boom Is Putting Methane Emissions Back in the Spotlight (Transcript)|Transcript]]
+[[Energy Policy Now]] · 2026-01-06 · Guests: [[Mark Brownstein]] (Senior Vice President for Energy Transition; member of the Kleinman Center's Board of Advisors, Environmental Defense Fund) · [Listen](https://omny.fm/shows/energy-policy-now/why-a-new-gas-power-boom-is-putting-methane-emissions-back-in-the-spotlight) · [[Energy Policy Now 2026-01-06 Why a New Gas Power Boom Is Putting Methane Emissions Back in the Spotlight (Transcript)|Transcript]]
 
 ## Summary
 
@@ -37,7 +37,7 @@ Andy Stone interviews Mark Brownstein of the [[Environmental Defense Fund]] (EDF
 
 ## Why It Matters
 
-For anyone selling US [[Liquefied Natural Gas|LNG]], the useful point is the split between basins: if Europe sets an import standard, gas from the [[Appalachian Basin|Marcellus]] and gas from the [[Permian Basin|Permian]] may not be treated alike, and measured data will decide which is which. The EU standard, its level and its penalty were all still undecided at the time of recording. Brownstein is an advocate whose organization built several of the tools he cites, and nobody on air argued the industry's case against the rules.
+For anyone selling US [[Liquefied Natural Gas|LNG]], the useful point is the split between basins: if Europe sets an import standard, gas from the [[Appalachian Basin|Marcellus]] and gas from the [[Permian Basin|Permian]] may not be treated alike, and measured data will decide which is which. The EU standard, its level and its penalty were all still undecided at the time of recording. Brownstein is an advocate whose organization built several of the tools he cites, he sits on the advisory board of the center behind the podcast, and nobody on air argued the industry's case against the rules.
 
 ## Episode Map
 

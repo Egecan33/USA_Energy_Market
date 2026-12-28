@@ -31,7 +31,7 @@ This audio version of an [[RBN Energy]] blog by Housley Carr is part two of a re
 
 ## Why It Matters
 
-It gives a dated list of projects that can be checked against later company reports, and one structural fact: control of new [[Permian Basin|Permian]] [[Natural Gas Liquid|NGL]] capacity is concentrated in six integrated companies. The growth comes from the higher gas and NGL content of newer wells while crude output stays flat. The list relies on company plans and on [[RBN Energy|RBN]]'s own subscription data.
+It gives a dated list of projects that can be checked against later company reports, and one structural fact: control of new [[Permian Basin|Permian]] [[Natural Gas Liquid|NGL]] capacity is concentrated in six integrated companies. The growth comes from the higher gas and NGL content of newer wells while crude output stays flat. The list relies on company plans and on [[RBN Energy|RBN]]'s own weekly Permian report.
 
 ## Episode Map
 
@@ -63,7 +63,7 @@ It gives a dated list of projects that can be checked against later company repo
   > is building a 400,000 barrels per day LPG export terminal in Texas City
 - MPLX's Permian processing capacity will reach about 1.7 Bcf/d when its 300 MMcf/d Secretariat 2 plant starts up, scheduled for the second half of 2028. (Housley Carr, [[RBN Energy Blogcast 2026-06-09 Calling All NGLs – Permian’s ‘Wellhead-to-Water’ Midstreamers Dominate (Transcript)#^t000425|RBN Energy Blogcast 4:25]]; number, high confidence)
   > MPLX's Permian processing capacity will total about 1.7 BCF per day
-- Phillips 66, best known for refining, has become a major NGL company through acquisitions and organic growth, with about 1.7 Bcf/d of Permian processing and more than 1 million b/d of fractionation. (Housley Carr, [[RBN Energy Blogcast 2026-06-09 Calling All NGLs – Permian’s ‘Wellhead-to-Water’ Midstreamers Dominate (Transcript)#^t000629|RBN Energy Blogcast 6:29]]; fact, high confidence)
+- Phillips 66, best known for refining, has become a major midstream company through acquisitions and organic growth, with about 1.7 Bcf/d of Permian processing and more than 1 million b/d of fractionation. (Housley Carr, [[RBN Energy Blogcast 2026-06-09 Calling All NGLs – Permian’s ‘Wellhead-to-Water’ Midstreamers Dominate (Transcript)#^t000629|RBN Energy Blogcast 6:29]]; fact, high confidence)
   > more than 1,000,000 barrels per day of fractionation capacity
 - More Permian processing plants, NGL pipelines, fractionators and export projects are likely to be announced, because nearly all of the midstream companies reviewed said on recent earnings calls that interest remains strong. (Housley Carr, [[RBN Energy Blogcast 2026-06-09 Calling All NGLs – Permian’s ‘Wellhead-to-Water’ Midstreamers Dominate (Transcript)#^t000841|RBN Energy Blogcast 8:41]]; forecast, medium confidence)
   > interest in additional gas processing capacity in the Permian remains strong

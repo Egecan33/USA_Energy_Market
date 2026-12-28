@@ -105,7 +105,7 @@ It moves attention from power plants and data centers to distribution spending a
 ## Mental Models
 
 - **Ibuprofen for the grid:** Efficiency and [[Grid-Enhancing Technology|grid-enhancing technology]] give quick relief and should come first, but they do not cure the need for investment. Use them up, then build, so that new capital is spent only where it is needed. ([[Charles Hua]], [[POLITICO Energy 2026-03-09 Why rising utility bills are becoming a political flashpoint (Transcript)#^t001056|POLITICO Energy 10:56]])
-- **[[Large Load|Large load]] as cost sharer or cost driver:** A new [[Data Center|data center]] lowers everyone's price only if it fills spare room on the existing grid and so spreads fixed costs. The same load on a badly used grid triggers new spending and raises bills. (Charles Hua, [[POLITICO Energy 2026-03-09 Why rising utility bills are becoming a political flashpoint (Transcript)#^t000950|POLITICO Energy 9:50]])
+- **[[Large Load|Large load]] as cost sharer or cost driver:** A new [[Data Center|data center]] can put downward pressure on everyone's price by spreading the grid's fixed costs over more users. Hua says this depends on utilities first getting the most out of the existing grid. (Charles Hua, [[POLITICO Energy 2026-03-09 Why rising utility bills are becoming a political flashpoint (Transcript)#^t000950|POLITICO Energy 9:50]])
 
 ## Predictions
 

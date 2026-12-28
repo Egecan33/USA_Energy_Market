@@ -41,7 +41,7 @@ Publicly, established firms support the goals. Privately, they and the more adva
 
 ## Why It Matters
 
-It identifies the point on which the new licensing route depends: whether commercial reactors can count as national security assets and so avoid full [[Nuclear Regulatory Commission|NRC]] review. It also explains why faster approval may not be welcome to firms that have already invested in the NRC process. The industry's private worries come from unnamed sources through one reporter, and no company or [[US Department of Energy|DOE]] official speaks in the episode.
+It identifies the point on which the new licensing route depends: whether commercial reactors can count as national security assets and so avoid full [[Nuclear Regulatory Commission|NRC]] review. It also explains why faster approval may not be welcome to firms that have already made progress in the NRC process. The industry's private worries come from unnamed sources through one reporter, and no company or [[US Department of Energy|DOE]] official speaks in the episode.
 
 ## Episode Map
 
@@ -86,7 +86,7 @@ It identifies the point on which the new licensing route depends: whether commer
 
 ## Mental Models
 
-- **Read the applicant list, not only the winners:** Before calling a government programme biased, ask who applied. A list of winners may show which firms needed the shortcut and which already had a working route. (AJ Camacho, [[POLITICO Energy 2025-08-22 Trump wants more nuclear power. He’s also dividing the industry (Transcript)#^t000317|POLITICO Energy 3:17]])
+- **Read the applicant list, not only the winners:** Before calling a government program biased, ask who applied. Camacho's reporting suggests that the pilot's list shows who wanted to take part more than who was preferred. (AJ Camacho, [[POLITICO Energy 2025-08-22 Trump wants more nuclear power. He’s also dividing the industry (Transcript)#^t000317|POLITICO Energy 3:17]])
 - **Independence as an industry asset:** A slow and independent regulator costs time but supplies public trust. If firms bypass it, one accident can hurt every company, including those that kept to the strict route. (AJ Camacho, [[POLITICO Energy 2025-08-22 Trump wants more nuclear power. He’s also dividing the industry (Transcript)#^t000627|POLITICO Energy 6:27]])
 
 ## Disagreements

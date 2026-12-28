@@ -103,7 +103,7 @@ It states the trade plainly: more cost and less accredited capacity in exchange 
 
 ## Mental Models
 
-- **Speed bought with cost and accreditation:** Compare small and large resources on three axes: time to build, cost per accredited megawatt and avoided grid spending. Small resources lose on the second, so they are worth it only where time and location value are high. (Pier LaFarge, [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)#^t002638|Catalyst with Shayle Kann 26:38]])
+- **Speed bought with cost and accreditation:** Compare small and large resources on three axes: time to build, cost per accredited megawatt and avoided grid spending. Small resources lose on the second; LaFarge's case is that speed and avoided grid spending can outweigh the gap. (Pier LaFarge, [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)#^t002638|Catalyst with Shayle Kann 26:38]])
 - **Stack the bricks of value by location:** Start with avoided generation, add [[Transmission Congestion|congestion]], then each piece of local equipment that no longer needs replacing. The total differs by feeder, so the first question is where to build and not only how much. (Pier LaFarge, [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)#^t002944|Catalyst with Shayle Kann 29:44]])
 - **True for one plant, not for the system:** A substitution that works for one unit can fail when everything is substituted, because the rest of the grid was covering the gaps. Test any equivalence claim at both scales. (Shayle Kann, [[Catalyst with Shayle Kann 2025-01-09 Making DERs work for load growth (Transcript)#^t003426|Catalyst with Shayle Kann 34:26]])
 

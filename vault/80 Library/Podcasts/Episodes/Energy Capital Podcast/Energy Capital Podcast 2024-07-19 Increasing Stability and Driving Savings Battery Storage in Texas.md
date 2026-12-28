@@ -73,6 +73,8 @@ It documents how one often-quoted number, the $750 million, was built, so reader
   > they have to consider their fuel costs, their ramp up time
 - Batteries do not only lower prices: Beaufils says battery offers have also produced some of the higher prices in ERCOT when the system is tight. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0014|Energy Capital Podcast ¶14]]; fact, medium confidence)
   > we've also seen batteries offer, also generate some of those higher prices
+- High prices will return to ERCOT: new batteries and gas plants backed by the [[Texas Energy Fund]] may give the system a wide margin for a few years, but Beaufils says that lasts only until load catches up. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0014|Energy Capital Podcast ¶14]]; forecast, medium confidence)
+  > that only lasts until load catches up
 - ERCOT's tight period has moved from about 3 to 7 pm toward 7 to 9 pm as solar grew: solar fades at sunset before the wind has ramped up, leaving a two to three hour window of high [[Net Load|net load]]. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0021|Energy Capital Podcast ¶21]]; mechanism, high confidence)
   > you have a two to three hour window where suddenly your net load is becoming quite high
 - On September 6, 2023, ERCOT batteries averaged 1.4 GW from 7 to 8 pm and reached 2 GW in one 15-minute period, the highest hour of battery discharge that day, as ERCOT declared a level 2 emergency. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0034|Energy Capital Podcast ¶34]]; number, high confidence)
@@ -83,7 +85,7 @@ It documents how one often-quoted number, the $750 million, was built, so reader
   > rolling outages across ERCOT for probably no more than an hour
 - Aurora's modeling shows ERCOT needing about 38 GW of capacity with a [[Load Factor|load factor]] above 30% in 2035, against about 55 GW of [[Combined-Cycle Gas Turbine|combined cycle]] and coal plants now, plus potential for 20 GW of flexible gas and 20 GW of storage. (Doug Lewin, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0026|Energy Capital Podcast ¶26]]; forecast, medium confidence)
   > We probably only need about 38 of that in 2035
-- Batteries and gas are not a zero-sum trade in a growing ERCOT system: Aurora sees a continued need for flexible peaking gas to cover longer events that one, two or four hour batteries are not suited for, while coal loses its role. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0028|Energy Capital Podcast ¶28]]; opinion, medium confidence)
+- Batteries and gas are not a zero-sum trade in a growing ERCOT system: Aurora sees a continued need for flexible peaking gas to cover longer events that one, two or four hour batteries are not suited for, while inflexible coal plants are less needed. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0028|Energy Capital Podcast ¶28]]; opinion, medium confidence)
   > we're seeing in our modeling a continued need for gas, but gas that is more flexible
 - The 150 GW ERCOT load figure discussed in 2024 is not a forecast but a stack of all [[Large Load Interconnection|load interconnection]] requests at transmission providers, a number of which will not turn into projects. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0030|Energy Capital Podcast ¶30]]; fact, high confidence)
   > It is just a stack up of all of the load interconnection requests
@@ -123,6 +125,8 @@ It documents how one often-quoted number, the $750 million, was built, so reader
   > we do see for our system emerging, especially in the 2030s, naturally, even without market design changes
 - [ ] The cost of the [[ERCOT Contingency Reserve Service]] will fall as more batteries provide it, as happened in the other fast services. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0017|Energy Capital Podcast ¶17]])
   > we fully expect the ECRS service to see the exact same dynamic
+- [ ] In summer 2024 the report's findings on ERCOT batteries are likely to be repeated, probably on a bigger scale, with batteries providing more critical energy and [[Ancillary Service|ancillary services]]. **Deadline:** 2024-09. (Olivier Beaufils, [[Energy Capital Podcast 2024-07-19 Increasing Stability and Driving Savings Battery Storage in Texas (Transcript)#^p0041|Energy Capital Podcast ¶41]])
+  > probably even in a bigger scale with batteries providing more of that critical energy
 
 ## Disagreements
 

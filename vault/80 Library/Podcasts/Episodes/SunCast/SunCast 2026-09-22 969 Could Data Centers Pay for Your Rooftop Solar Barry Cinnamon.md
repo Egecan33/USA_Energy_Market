@@ -84,11 +84,13 @@ The idea links two debates that usually run apart, [[Data Center|data center]] g
 | Claimed time to build the distributed capacity | 2 | years | 2026 | United States | Barry Cinnamon | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000513\|SunCast 5:13]] |
 | Capacity in California credited mainly to rooftop solar | 15 | GW |  | California | Barry Cinnamon | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000309\|SunCast 3:09]] |
 | Installed cost of solar and storage in Australia, from the previous episode | 2 | $/W | 2026 | Australia | Nico Johnson | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000000\|SunCast 0:00]] |
+| Installed cost of solar and storage in the US, from the previous episode, as transcribed (doubtful beside $2 a watt in Australia) | closer to 550 | $/W | 2026 | United States | Nico Johnson | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000000\|SunCast 0:00]] |
 | Share of an apartment's use that an 800-watt kit could offset | 20 | percent | 2026 | United States | Barry Cinnamon | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t001428\|SunCast 14:28]] |
+| Yearly value to a family of a [[Plug-In Solar\|plug-in solar]] kit funded by the state of California, as the host recalls an earlier podcast analysis | 1,000 | $ per year |  | California | Nico Johnson | [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t001428\|SunCast 14:28]] |
 
 ## Mental Models
 
-- **Walnuts and peanuts:** A jar full of walnuts still has room for peanuts. A grid with no space for another large plant may still take many small ones close to the load. The picture ignores limits on local lines, so it is a prompt and not a proof. (Barry Cinnamon, [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000309|SunCast 3:09]])
+- **Walnuts and peanuts:** A jar full of walnuts still has room for peanuts. A grid with no space for another large plant may still take many small ones close to the load. (Barry Cinnamon, [[SunCast 2026-09-22 969 Could Data Centers Pay for Your Rooftop Solar Barry Cinnamon (Transcript)#^t000309|SunCast 3:09]])
 
 ## Predictions
 
@@ -131,3 +133,4 @@ The idea links two debates that usually run apart, [[Data Center|data center]] g
 - Does the $1 a watt include the customer's own spending, or only the data center's share?
 - What evidence supports the 15 GW figure for California, and how much came from rooftops?
 - Did California pass a [[Plug-In Solar|plug-in solar]] law in its 2026 session?
+- What US cost of solar and storage did part one give? The transcript reads $550 a watt, which cannot be compared sensibly with $2 a watt in Australia.

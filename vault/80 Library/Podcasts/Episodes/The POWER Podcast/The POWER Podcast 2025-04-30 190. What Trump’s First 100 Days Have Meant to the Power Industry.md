@@ -37,7 +37,7 @@ Aaron Larson of POWER magazine asks Greg Lavigne, a Sidley Austin partner who re
 
 ## Why It Matters
 
-It captures how developers' counsel read the policy shock at the time, before the tax credit debate was settled: the damage came from uncertainty more than from the level of any tariff. Lavigne's clients own and finance renewable projects, so his confidence in the asset class is not neutral.
+It captures how developers' counsel read the policy shock at the time, before the tax credit debate was settled: what developers asked for first was certainty about cost. Lavigne's clients own and finance renewable projects, so his confidence in the asset class is not neutral.
 
 ## Episode Map
 
@@ -54,7 +54,7 @@ It captures how developers' counsel read the policy shock at the time, before th
 
 - Lavigne ranks tariffs and a possible trade war as the most impactful act of Trump's first 100 days in 2025 for power developers, because supply chains decide whether they can deliver projects. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000101|The POWER Podcast 1:01]]; opinion, high confidence)
   > supply chain is absolutely critical to their ability to execute on developing important infrastructure assets
-- Uncertainty does more harm to developers than the tariff itself: they can reprice contracts and rework supply chains, but only if they know the new cost will last. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000239|The POWER Podcast 2:39]]; mechanism, high confidence)
+- Power developers can absorb a new tariff by repricing contracts and reworking supply chains, Lavigne says, but they first need some certainty that the new cost will last. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000239|The POWER Podcast 2:39]]; mechanism, medium confidence)
   > require some level of certainty about if I do absorb these changes is this my new reality
 - US battery and solar projects are exposed to tariffs because much of both supply chains comes from Southeast Asia, while export limits on rare earth materials also make it harder to build a domestic chain. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000507|The POWER Podcast 5:07]]; mechanism, high confidence)
   > so much of our battery supply chain and so much of our solar supply chain comes from Southeast Asia
@@ -88,6 +88,8 @@ It captures how developers' counsel read the policy shock at the time, before th
   > we actually are really in a demand growth cycle for the first time
 - Lavigne calls the trade war the clearest risk to the power sector, and thinks a quick settlement with China would unlock investment; he adds that leaving US debt policy unchanged also carried significant risk. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t002715|The POWER Podcast 27:15]]; opinion, medium confidence)
   > risk is very clearly the gambit that the administration is taking with respect to this trade war
+- Lavigne supports policies that bring advanced manufacturing and rare earth refining to the United States for energy and domestic security, finds the argument more complicated for steel, and says he has little insight into how it could be done. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t002514|The POWER Podcast 25:14]]; opinion, medium confidence)
+  > [[Reshoring|onshoring]] of sophisticated manufacturing and core infrastructure
 
 ## Numbers
 
@@ -99,7 +101,7 @@ It captures how developers' counsel read the policy shock at the time, before th
 
 ## Mental Models
 
-- **Certainty before cost:** Developers can absorb a higher cost if they believe it is the new reality. Each change makes them step back, rework supply chains and reprice contracts, so a cost that keeps moving hurts more than one that is known. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000239|The POWER Podcast 2:39]])
+- **Certainty before cost:** Developers can absorb a higher cost if they believe it is the new reality. Each change makes them step back, rework supply chains and reprice contracts, so a cost that keeps moving is hard to plan around. (Greg Lavigne, [[The POWER Podcast 2025-04-30 190. What Trump’s First 100 Days Have Meant to the Power Industry (Transcript)#^t000239|The POWER Podcast 2:39]])
 
 ## Predictions
 

@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] says gas use in five Southeast states has outgrown their pipelines, making the region one of the few places priced above [[Henry Hub]], just as [[Liquefied Natural Gas|LNG]] exporters compete for the same supply and new gas plants add demand.
+> [[RBN Energy|RBN]] says gas use in five Southeast states has strained their pipelines, making the region one of the few places priced above [[Henry Hub]], just as [[Liquefied Natural Gas|LNG]] exporters compete for the same supply and new gas plants add demand.
 
 [[RBN Energy Blogcast]] · 2026-04-28 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10865/combined.mp3) · [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)|Transcript]]
 
@@ -61,7 +61,7 @@ It gathers in one place the demand, plant and pipeline figures behind the Southe
   > are planning to have more than 5,200 MW of gas-fired capacity that will come online over the next five years
 - [[Florida Power & Light]] plans 3,946 MW of new gas capacity from 2026 to 2035, all combustion turbines, next to more than 12,000 MW of solar and nearly 7,500 MW of [[Battery Energy Storage System|battery storage]]. (Heather Wallace, [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000441|RBN Energy Blogcast 4:41]]; forecast, high confidence)
   > FPL plans to add another 3,946 MW of gas-fired generating capacity, all of it in the form of CTs
-- [[RBN Energy|RBN]] doubts that FPL's plan to eliminate carbon emissions by 2045, partly by running its gas fleet on green hydrogen, will hold. (Heather Wallace, [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000441|RBN Energy Blogcast 4:41]]; opinion, low confidence)
+- [[RBN Energy|RBN]] leaves open whether FPL's plan to eliminate carbon emissions by 2045, through a large solar and battery build-out and by moving its gas fleet to green hydrogen, will hold up. (Heather Wallace, [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000441|RBN Energy Blogcast 4:41]]; opinion, low confidence)
   > Time will tell if that plan holds up.
 - Pipeline capacity into and through the Southeast has barely kept up with gas demand growth, although Sabal Trail gave Florida a third large inbound line in 2017 and was expanded to 1 Bcf/d in 2020. (Heather Wallace, [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000619|RBN Energy Blogcast 6:19]]; fact, high confidence)
   > pipeline capacity into and through the Southeast has barely kept up with gas demand growth
@@ -74,8 +74,8 @@ It gathers in one place the demand, plant and pipeline figures behind the Southe
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gas consumption in five Southeast states | 11 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2025 | MS, AL, FL, GA, SC | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000104\|RBN Energy Blogcast 1:04]] |
-| Share of US gas consumption, five Southeast states | about 12 | percent | 2025 | MS, AL, FL, GA, SC | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000104\|RBN Energy Blogcast 1:04]] |
+| Gas consumption in five Southeast states | 11 | [[Billion Cubic Feet per Day\|Bcf/d]] |  | MS, AL, FL, GA, SC | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000104\|RBN Energy Blogcast 1:04]] |
+| Share of US gas consumption, five Southeast states | about 12 | percent |  | MS, AL, FL, GA, SC | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000104\|RBN Energy Blogcast 1:04]] |
 | Growth in total gas use since 2008, Florida | 74 | percent | 2025 | Florida | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000218\|RBN Energy Blogcast 2:18]] |
 | Growth in total gas use since 2008, Georgia | 80 | percent | 2025 | Georgia | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000218\|RBN Energy Blogcast 2:18]] |
 | Florida power sector gas use | more than 3.8 | Bcf/d | 2025 | Florida | Heather Wallace | [[RBN Energy Blogcast 2026-04-28 The Big Picture – Rising Southeast Gas Demand Spurs Pipeline Projects (Transcript)#^t000218\|RBN Energy Blogcast 2:18]] |

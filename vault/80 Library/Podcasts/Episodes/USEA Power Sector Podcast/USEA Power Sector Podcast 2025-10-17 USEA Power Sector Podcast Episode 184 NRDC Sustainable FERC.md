@@ -27,7 +27,7 @@ updated: '2026-12-28'
 
 > [[Natural Resources Defense Council|NRDC]]'s Kelsie Gomanie says California's AB 825 clears one of the biggest obstacles to wider western power markets by letting an independent regional body, not [[California Independent System Operator|CAISO]]'s board, set the rules for the [[Energy Imbalance Market|EIM]] and [[Extended Day-Ahead Market|EDAM]].
 
-[[USEA Power Sector Podcast]] · 2025-10-17 · Guests: [[Kelsie Gomanie]] (Western markets advocate, Sustainable [[Federal Energy Regulatory Commission|FERC]] Project, Natural Resources Defense Council) · [Listen](https://podcasters.spotify.com/pod/show/us-energy-association/episodes/USEA-Power-Sector-Podcast-Episode-184-NRDC-Sustainable-FERC-Projects-Western-Markets-Advocate-Kelsie-Gomanie-e39luad) · [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)|Transcript]]
+[[USEA Power Sector Podcast]] · 2025-10-17 · Guests: [[Kelsie Gomanie]] (Western markets advocate, Sustainable [[Federal Energy Regulatory Commission|FERC]] Project; before 2022 a government affairs analyst at a multinational energy developer and operator, Natural Resources Defense Council) · [Listen](https://podcasters.spotify.com/pod/show/us-energy-association/episodes/USEA-Power-Sector-Podcast-Episode-184-NRDC-Sustainable-FERC-Projects-Western-Markets-Advocate-Kelsie-Gomanie-e39luad) · [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)|Transcript]]
 
 ## Summary
 
@@ -35,7 +35,7 @@ Only the free part of this interview was published; the final exchange is for su
 
 ## Why It Matters
 
-It explains in plain terms what AB 825 does and does not do: it moves rulemaking for two voluntary markets and does not create a western [[Regional Transmission Organization|RTO]]. The savings figures come from an advocate and are not sourced on air. The host mentions the worries of California labor and of fossil fuel producers in the Northwest, but the free part gives no opponent a voice.
+It explains in plain terms what AB 825 does and does not do: it lets California's utilities join a new regional organization that makes the rules for two voluntary markets, and it does not create a western [[Regional Transmission Organization|RTO]]. The savings figures come from an advocate and are not sourced on air. The host mentions the worries of California labor and of fossil fuel producers in the Northwest, but the free part gives no opponent a voice.
 
 ## Episode Map
 
@@ -49,7 +49,7 @@ It explains in plain terms what AB 825 does and does not do: it moves rulemaking
 
 - [[California Independent System Operator|CAISO]]'s [[Energy Imbalance Market]], launched in 2014 with [[PacifiCorp]] as the first participant, replaces each utility balancing alone with a pool that finds the lowest-cost real-time power across a wider area. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000125|USEA Power Sector Podcast 1:25]]; mechanism, high confidence)
   > Instead of each utility balancing supply and demand on its own every hour of every day
-- By late 2025 the western Energy Imbalance Market covered about 80% of the western region, from the Pacific Northwest to the [[Desert Southwest Pipeline|desert Southwest]]. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000125|USEA Power Sector Podcast 1:25]]; number, medium confidence)
+- By late 2025 the western Energy Imbalance Market covered about 80% of the western region, from the Pacific Northwest to the [[Desert Southwest Pipeline|desert Southwest]]; Trabish restates this as 80% of the electricity used in the West, and Gomanie agrees. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000125|USEA Power Sector Podcast 1:25]]; number, medium confidence)
   > today it covers about 80% of the western region
 - The western Energy Imbalance Market handles only real-time trades, which are less than 10% of electricity transactions, so a [[Day-Ahead Market|day-ahead market]] can reach a much larger share of trade. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000250|USEA Power Sector Podcast 2:50]]; number, high confidence)
   > it does only account for about less than 10% of electricity transactions
@@ -65,7 +65,7 @@ It explains in plain terms what AB 825 does and does not do: it moves rulemaking
   > it authorizes California utilities to join this new regional organization
 - AB 825 leaves climate laws, procurement, transmission planning and [[Resource Adequacy|resource adequacy]] to the states, and Gomanie says that protection applies to every state with participants, not only California. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000917|USEA Power Sector Podcast 9:17]]; fact, high confidence)
   > policies including climate laws, procurement, transmission planning and and resource adequacy
-- AB 825 took long to write because stakeholders had to be satisfied, says Trabish: California labor worried about jobs leaving the state, and some fossil fuel producers in the Pacific Northwest worried about California-style limits. (Herman K. Trabish, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t001135|USEA Power Sector Podcast 11:35]]; fact, medium confidence)
+- AB 825 took a lot of work to write because stakeholders had to be satisfied, says Trabish: California labor worried about jobs leaving the state, and some fossil fuel producers in the Pacific Northwest worried about California-style limits. (Herman K. Trabish, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t001135|USEA Power Sector Podcast 11:35]]; fact, medium confidence)
   > labor in California was concerned about whether jobs would stay in state or go out of state
 - Gomanie credits the Energy Imbalance Market in large part for California and its neighbors avoiding large outages in the record heat of September 2022. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t001422|USEA Power Sector Podcast 14:22]]; opinion, medium confidence)
   > avoided largecale power outages during record-breaking heat thanks in large part to the EIM
@@ -73,12 +73,14 @@ It explains in plain terms what AB 825 does and does not do: it moves rulemaking
   > California alone stands to receive a billion dollars in annual benefits from EDAM expansion
 - The Pathways Initiative is not a [[Regional Transmission Organization|regional transmission organization]]. It covers governance of the real-time and day-ahead markets only, with the option of adding RTO services such as transmission planning left open for later. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t001612|USEA Power Sector Podcast 16:12]]; fact, high confidence)
   > it is not an RTO. Um the door was intentionally left open for pathways to one day offer additional services
+- The day-ahead market EDAM can use existing renewable plants more efficiently, says Gomanie, whose employer supports regional markets: it reduces solar and [[Renewable Curtailment|wind curtailment]] and reliance on fossil fuels, and so cuts greenhouse gas emissions. (Kelsie Gomanie, [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t001612|USEA Power Sector Podcast 16:12]]; mechanism, medium confidence)
+  > reduce solar and wind curtailment and reduce reliance on fossil fuels
 
 ## Numbers
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Share of the western region covered by the [[Energy Imbalance Market]] | about 80 | percent | 2025-10 | Western United States | Kelsie Gomanie | [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000125\|USEA Power Sector Podcast 1:25]] |
+| Share of the western region covered by the [[Energy Imbalance Market]], which Trabish restates as a share of electricity used in the West | about 80 | percent | 2025-10 | Western United States | Kelsie Gomanie | [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000125\|USEA Power Sector Podcast 1:25]] |
 | Share of electricity transactions that occur in real time | less than 10 | percent | 2025-10 | Western United States | Kelsie Gomanie | [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000250\|USEA Power Sector Podcast 2:50]] |
 | Customer savings from the Energy Imbalance Market since 2014 | more than 7 | billion $ | 2025-10 | Western United States | Kelsie Gomanie | [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000250\|USEA Power Sector Podcast 2:50]] |
 | Carbon emissions avoided by the Energy Imbalance Market | 1 | million tons | 2025-10 | Western United States | Kelsie Gomanie | [[USEA Power Sector Podcast 2025-10-17 USEA Power Sector Podcast Episode 184 NRDC Sustainable FERC (Transcript)#^t000250\|USEA Power Sector Podcast 2:50]] |

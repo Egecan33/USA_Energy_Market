@@ -113,6 +113,7 @@ It gives a clear list of what any diesel replacement at a [[Data Center|data cen
 | Usable energy [[Per-Unit Voltage\|per unit]] of volume, aluminum against diesel, company claim | about 2 | times | 2026 |  | Richard Wang | [[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)#^t001810\|Catalyst with Shayle Kann 18:10]] |
 | Efficiency of an idling military diesel generator | maybe down to 25 | percent | 2026 |  | Richard Wang | [[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)#^t002529\|Catalyst with Shayle Kann 25:29]] |
 | Fuel volume saved for a typical military generator, company claim | about 70 | percent | 2026 |  | Richard Wang | [[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)#^t002631\|Catalyst with Shayle Kann 26:31]] |
+| Energy cost assumed for smelting metal fuel in regions with abundant solar and wind, company vision | 1 | cents/kWh |  |  | Richard Wang | [[Catalyst with Shayle Kann 2026-08-27 The rise of metal fuels (Transcript)#^t003604\|Catalyst with Shayle Kann 36:04]] |
 
 ## Mental Models
 

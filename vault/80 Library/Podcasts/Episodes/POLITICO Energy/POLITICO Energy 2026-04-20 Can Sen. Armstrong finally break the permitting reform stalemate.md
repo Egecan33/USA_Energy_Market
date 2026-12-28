@@ -53,7 +53,7 @@ It shows what one industry-backed voice wants inside a permitting deal: protecti
 ## Key Claims
 
 - Consumers bear the cost of blocked energy infrastructure, through higher cost of capital and rising utility bills, more than the companies that fail to build it. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t000209|POLITICO Energy 2:09]]; opinion, medium confidence)
-  > including the blockage of infrastructure, which is super expensive because it really raises the cost of capital
+  > the cost today that's being imparted really against consumers
 - Passing some federal permitting bill is not very difficult in 2026, Armstrong says; the hard part is making it effective and durable enough to change how infrastructure gets built. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t000826|POLITICO Energy 8:26]]; opinion, medium confidence)
   > the real issue is making sure that we've gotten as an effective bill as possible
 - Once a project holds a certificate it should be able to proceed, and courts should not be able to vacate its permit, least of all after the infrastructure has been installed. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t001038|POLITICO Energy 10:38]]; opinion, medium confidence)
@@ -96,7 +96,7 @@ It shows what one industry-backed voice wants inside a permitting deal: protecti
 ## Mental Models
 
 - **Abundance is worthless without connection:** Cheap supply and high prices can sit close together when no wire or pipe joins them. The same gap explains negative power prices in one place and the most expensive winter gas in another, so look at connections before resources. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t000935|POLITICO Energy 9:35]])
-- **Judge a permitting bill by durability:** Ask whether a reform still protects a project after a change of administration or a lawsuit. A bill that passes but leaves issued permits open to reversal changes little. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t001250|POLITICO Energy 12:50]])
+- **Judge a permitting bill by durability:** Passing a bill is the easier part, so ask whether it is meaningful and durable, and whether people get the lasting reform they think they are getting. For Armstrong that includes permits that courts cannot void later. (Alan Armstrong, [[POLITICO Energy 2026-04-20 Can Sen. Armstrong finally break the permitting reform stalemate (Transcript)#^t001250|POLITICO Energy 12:50]])
 
 ## Predictions
 

@@ -35,7 +35,7 @@ This is partner content: Powin, a US storage integrator, paid for the episode, a
 
 ## Why It Matters
 
-The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the [[Interconnection|interconnection]]. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Checked 2026-12-28 against [[Bloomberg]] Law and Energy-Storage.news: Powin, another storage supplier, filed for Chapter 11 in New Jersey in June 2025, about two months later.
+The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the [[Interconnection|interconnection]]. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Checked 2026-12-28 against [[Bloomberg]] Law and Energy-Storage.news: Powin itself, the guest's company and the sponsor, filed for Chapter 11 in New Jersey in June 2025, about two months later.
 
 ## Episode Map
 
@@ -75,6 +75,8 @@ The useful parts are the seller's description of how tariff risk is pushed along
   > it remains to be seen if if it'll ever hit the cost points that will allow it to be adopted
 - Grid batteries add communication links that can serve as access points for attackers, and Waters expects cyber security to become a significant issue for storage within two to three years. (Jeff Waters, [[Catalyst with Shayle Kann 2025-04-23 What’s next for the battery storage boom partner content (Transcript)#^t001704|Catalyst with Shayle Kann 17:04]]; forecast, medium confidence)
   > it does create access points for bad actors
+- Policy is what worries Waters most: he says the storage industry should expect two really bad years in every five or six, usually because of policy. Companies need to adapt to tax credit, tariff and content rule changes, and to move to other supply chains if China shuts off exports. (Jeff Waters, [[Catalyst with Shayle Kann 2025-04-23 What’s next for the battery storage boom partner content (Transcript)#^t001704|Catalyst with Shayle Kann 17:04]]; opinion, medium confidence)
+  > if we do have a shutdown coming out of China, are we able to pivot to other supply chains
 
 ## Numbers
 
@@ -92,7 +94,7 @@ The useful parts are the seller's description of how tariff risk is pushed along
 
 ## Mental Models
 
-- **Follow the risk down the contract chain:** When a cost cannot be forecast, each party tries to hand it to the next: buyer to developer, developer to integrator, integrator to cell supplier. If nobody's margin can carry it, the market stops, even though demand has not changed. (Jeff Waters, [[Catalyst with Shayle Kann 2025-04-23 What’s next for the battery storage boom partner content (Transcript)#^t001205|Catalyst with Shayle Kann 12:05]])
+- **Follow the risk down the contract chain:** When a cost cannot be forecast, each party tries to hand it to the next: buyer to developer, then developer to integrator and cell supplier. If nobody's margin can carry it, the market stops, even though demand has not changed. (Jeff Waters, [[Catalyst with Shayle Kann 2025-04-23 What’s next for the battery storage boom partner content (Transcript)#^t001205|Catalyst with Shayle Kann 12:05]])
 - **Size to the [[Interconnection|interconnection]]:** When a permitted grid connection is the scarce asset and equipment gets cheaper, it pays to fill the connection completely, so project size grows with queue scarcity and not only with demand for storage. (Jeff Waters, [[Catalyst with Shayle Kann 2025-04-23 What’s next for the battery storage boom partner content (Transcript)#^t000722|Catalyst with Shayle Kann 7:22]])
 
 ## Predictions

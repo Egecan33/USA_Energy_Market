@@ -89,7 +89,7 @@ It explains two [[California Independent System Operator|CAISO]] designs in the 
 
 ## Mental Models
 
-- **Transmission as a leading indicator:** Because lines take longest to build, plan them first and use them to [[Signal Energy|signal]] where generation should go, instead of waiting for generation requests and building behind them. ([[Elliot Mainzer]], [[USEA Power Sector Podcast 2025-11-24 Don't Forget This USEA Power Sector Podcast Episode 34 CA ISO (Transcript)#^t000522|USEA Power Sector Podcast 5:22]])
+- **Transmission as a leading indicator:** Because transmission has such long lead times, plan it ahead and let it guide where resources are developed, so that it leads and does not lag. ([[Elliot Mainzer]], [[USEA Power Sector Podcast 2025-11-24 Don't Forget This USEA Power Sector Podcast Episode 34 CA ISO (Transcript)#^t000522|USEA Power Sector Podcast 5:22]])
 - **A long map with shorter steps:** Set a broad 20-year picture of the grid, then derive each 10-year plan from it. Trabish restates it as knowing the path while breaking it into pieces that can respond to change. (Elliot Mainzer, [[USEA Power Sector Podcast 2025-11-24 Don't Forget This USEA Power Sector Podcast Episode 34 CA ISO (Transcript)#^t000214|USEA Power Sector Podcast 2:14]])
 
 ## Disagreements

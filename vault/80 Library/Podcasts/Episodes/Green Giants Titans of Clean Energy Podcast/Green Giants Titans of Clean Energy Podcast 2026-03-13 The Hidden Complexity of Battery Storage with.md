@@ -37,7 +37,7 @@ Lennart Hinrichs runs the Americas for TWAICE, which sells battery analytics, an
 
 ## Why It Matters
 
-It gives storage owners and lenders a list of places where capacity disappears between the cell and the [[Point of Interconnection|point of interconnection]], and it links those losses to penalties, warranties and [[Tolling Agreement|tolling]] invoices. The points on service agreements that a supplier can hardly breach, and on guarantees lost when a supplier fails, apply to contracts signed before construction. The guest sells the remedy, so the revenue figures are vendor figures.
+It gives storage owners and lenders a list of places where capacity disappears between the cell and the [[Point of Interconnection|point of interconnection]], and it links those losses to penalties, warranties and [[Tolling Agreement|tolling]] invoices. The points on service agreements that a supplier can hardly breach, and on guarantees lost when a supplier fails, concern contracts that are fixed up front. The guest sells the remedy, so the revenue figures are vendor figures.
 
 ## Episode Map
 
@@ -67,6 +67,8 @@ It gives storage owners and lenders a list of places where capacity disappears b
   > we brought back, I think the equivalent of one million dollars in revenue to that asset per year
 - Battery warranties are often back to back, so an integrator that owes damages to the owner can claim against the cell maker, but Hinrichs says they are never perfect and leave each party with its own share or a deductible. (Lennart Hinrichs, [[Green Giants Titans of Clean Energy Podcast 2026-03-13 The Hidden Complexity of Battery Storage with (Transcript)#^t001924|Green Giants Titans of Clean Energy Podcast 19:24]]; mechanism, medium confidence)
   > you see these kind of back-to-back warranties that you have very often in this industry. They're never perfect
+- At a second California storage site TWAICE's software did not really improve performance, but by the vendor's account it let staff plan maintenance instead of chasing alerts, and root cause analysis that used to take two months was available at once. (Lennart Hinrichs, [[Green Giants Titans of Clean Energy Podcast 2026-03-13 The Hidden Complexity of Battery Storage with (Transcript)#^t002132|Green Giants Titans of Clean Energy Podcast 21:32]]; fact, low confidence)
+  > root cause analysis that used to take us two months to figure out what went wrong, suddenly were available
 - A 30 MWh battery system in Germany produces in the order of two billion cell data points a day, which Hinrichs says is magnitudes more than anything seen in solar. (Lennart Hinrichs, [[Green Giants Titans of Clean Energy Podcast 2026-03-13 The Hidden Complexity of Battery Storage with (Transcript)#^t001508|Green Giants Titans of Clean Energy Podcast 15:08]]; number, medium confidence)
   > has two billion data points, I think. Something somewhere in that magnitude per day, just sell data
 - In a TWAICE survey of about 117 active battery operators, 85% said they own and can access their data and another 10% were working on it, yet making that data usable was still one of the main challenges. (Lennart Hinrichs, [[Green Giants Titans of Clean Energy Podcast 2026-03-13 The Hidden Complexity of Battery Storage with (Transcript)#^t002652|Green Giants Titans of Clean Energy Podcast 26:52]]; number, medium confidence)

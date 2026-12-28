@@ -99,8 +99,8 @@ It sets out the argument that small resources should be valued by their effect o
 ## Mental Models
 
 - **Cost is not value:** Compare resources by what they save the whole system, not by cost per kilowatt-hour. A dearer unit at the right place and time can be worth more than a cheaper one far from demand. (David Roberts, [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)#^t001859|Volts 18:59]])
-- **What the model cannot see gets no value:** Planning models that treat local grids as fixed demand will never choose resources located there. Before trusting a result that leaves an option out, check whether the model was able to pick it. (David Roberts, [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)#^t000604|Volts 6:04]])
-- **Complements, not rivals:** Small local resources steady demand, which lets the grid absorb more variable output from large plants. A choice framed as one or the other can miss that each raises the value of the other. (David Roberts, [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)#^t000502|Volts 5:02]])
+- **What the model cannot see gets no value:** Planning models that leave out local distribution grids cannot show what resources there are worth. Once Vibrant's model could see those grids and had local resources as an option, it chose large amounts of them. (David Roberts, [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)#^t000604|Volts 6:04]])
+- **Complements, not rivals:** Small local resources steady demand, which lets the grid absorb more variable output from large plants. A choice framed as one or the other can miss that more of the small makes room for more of the large. (David Roberts, [[Volts 2021-05-28 Rooftop solar and home batteries make a clean grid vastly more affordable (Transcript)#^t000502|Volts 5:02]])
 
 ## Predictions
 

@@ -89,7 +89,7 @@ The cost comparison isolates what the US can change without better hardware: per
   > that was needing rate increases. They make money by deploying capital
 - With flat demand, rooftop solar and utilities fought over a fixed pie; Jenkins hopes that [[Load Growth|load growth]] lets them become partners, provided rate design and utility incentives change. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t004239|Shift Key with Robinson Meyer 42:39]]; opinion, medium confidence)
   > utilities feel threatened in their existing business model by the growth of alternatives like rooftop solar
-- Less than 600 MW of wind was installed in the United States in the first quarter of 2024; at that pace the year would be the worst for wind additions since 2013, though [[Energy Information Administration|EIA]] still projected about 7 GW. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t004819|Shift Key with Robinson Meyer 48:19]]; number, high confidence)
+- Less than 600 MW of wind was installed in the United States in the first quarter of 2024; at that pace the year would be the worst for wind additions since 2013. Jesse Jenkins adds that [[Energy Information Administration|EIA]] was still projecting about 7 GW. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t004819|Shift Key with Robinson Meyer 48:19]]; number, high confidence)
   > there were less than 600 megawatts of wind installed in the US during the first quarter of 2024
 
 ## Numbers
@@ -107,6 +107,8 @@ The cost comparison isolates what the US can change without better hardware: per
 | [[Peak Demand\|Peak demand]] that [[Virtual Power Plant\|virtual power plants]] could address by 2030, [[US Department of Energy\|DOE]] estimate | 10 to 20 | percent | 2030 | United States | Mary Powell | [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t002640\|Shift Key with Robinson Meyer 26:40]] |
 | Annual grid savings from virtual power plants by 2030, DOE estimate | 10 billion | $ per year | 2030 | United States | Mary Powell | [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t002640\|Shift Key with Robinson Meyer 26:40]] |
 | Utility-scale renewable capacity installed in the quarter | 5,585 | MW | 2024-03 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t004819\|Shift Key with Robinson Meyer 48:19]] |
+| New capacity utilities forecast they need over the next five years | 38 | GW | 2024 | United States | Mary Powell | [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t000629\|Shift Key with Robinson Meyer 6:29]] |
+| Expected growth in residential energy demand by 2050 | 22 | percent | 2050 | United States | Mary Powell | [[Shift Key with Robinson Meyer 2024-05-22 How to Unlock Super Cheap Rooftop Solar (Transcript)#^t000736\|Shift Key with Robinson Meyer 7:36]] |
 
 ## Mental Models
 

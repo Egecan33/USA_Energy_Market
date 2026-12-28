@@ -37,7 +37,7 @@ Andy Stone interviews Brandon Burke, policy director of a nonprofit whose sole p
 
 ## Why It Matters
 
-It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission is as much a question of cost allocation as of engineering, and the free rider example applies to any state-driven resource in a multi-state market. Burke represents the industry and does not discuss what ratepayers would pay for the 30 GW, or the case against it. His forecasts can now be checked.
+It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission is as much a question of cost allocation as of engineering, and the free rider example applies to any state-driven resource in a multi-state market. Burke represents the industry and does not discuss what ratepayers would pay for the 30 GW, or the case against it. His forecast for the mid-2020s can now be checked; the one for 2030 cannot yet.
 
 ## Episode Map
 
@@ -67,7 +67,7 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
   > it has a wide and gently-sloping outer continental shelf
 - As of November 2020 East Coast states had committed to just under 30 GW of offshore wind by 2035, and just over 9 GW of projects had offtake arrangements; Europe took 29 years to reach about 22 GW. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0021|Energy Policy Now ¶21]]; number, high confidence)
   > East Coast states have committed to bring online just under 30,000 megawatts, or 30 gigawatts of offshore wind capacity, by 2035
-- With about a third of the 2035 offshore wind goal contracted, the best onshore connection points were already becoming scarce, because most coastal transmission cannot take such large injections. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0021|Energy Policy Now ¶21]]; fact, medium confidence)
+- With about a third of the 2035 offshore wind goal contracted, the best onshore connection points were already becoming scarce, partly because transmission in many coastal regions cannot take such large injections. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0021|Energy Policy Now ¶21]]; fact, medium confidence)
   > the optimal onshore [[Interconnection|interconnection]] points becoming scarcer and scarcer
 - All of the more than 9 GW of US offshore wind with offtake in 2020 planned dedicated generator lead lines. That is faster and less risky for each project but may give a poor overall layout once second- and third-round projects connect. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0023|Energy Policy Now ¶23]]; mechanism, high confidence)
   > it may result in a suboptimal transmission configuration, particularly once second or third round offshore wind projects begin to interconnect
@@ -89,6 +89,8 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
   > should also consider state offshore wind goals to be mandates that must be accounted for
 - Offshore wind connected in northern New Jersey affects the New York grid and the reverse, so Burke says planning between grid operators needs to be better synchronized. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0037|Energy Policy Now ¶37]]; mechanism, medium confidence)
   > injections into PJM and northern New Jersey do have impacts in NYISO, across the seam, and vice versa
+- Burke suggests building offshore transmission the way the interstate highway system was built, with federal leadership and funding, so that a system serving several grid operators spreads its cost over as many users as possible. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0038|Energy Policy Now ¶38]]; opinion, medium confidence)
+  > the federal government could really provide significant leadership and funding
 
 ## Numbers
 
@@ -167,7 +169,7 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
 ## Referenced Sources
 
 - [[Offshore Wind Power|Offshore wind]] transmission white paper (October 26, 2020), Business Network for Offshore Wind (report, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0007|Energy Policy Now ¶7]])
-- Global Offshore Wind Report 2020 (cited as an August 2020 report), Global Wind Energy Council (report, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0013|Energy Policy Now ¶13]])
+- August 2020 report on the global offshore wind industry, Global Wind Energy Council (report, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0013|Energy Policy Now ¶13]])
 
 ## Open Questions
 

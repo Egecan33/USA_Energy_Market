@@ -100,6 +100,8 @@ It is a compact statement of the generators' case in the fight over who builds [
   > that generation should just be very top of the interconnection queue
 - No governor or state commissioner that Thomas has heard has called for scrapping PJM's capacity market, though he accepts that a ninefold price increase is hard to defend. (Glen Thomas, [[Energy Solutions A Podcast From EPSA 2025-10-03 From the Summit to the Grid PJM, States & What’s Next (Transcript)#^t003123|Energy Solutions A Podcast From EPSA 31:23]]; opinion, medium confidence)
   > I've yet to hear a governor or even a state commissioner stand up and say, let's get rid of the capacity markets
+- PJM would gain from a states' committee on the New England model, Phillips argues, in which governors nominate people who report back to them, because it builds trust and puts someone who knows the details into the stakeholder process. (Marji Phillips, [[Energy Solutions A Podcast From EPSA 2025-10-03 From the Summit to the Grid PJM, States & What’s Next (Transcript)#^t004510|Energy Solutions A Podcast From EPSA 45:10]]; opinion, medium confidence)
+  > I really like the NESCO model in New England because it's about trust
 
 ## Numbers
 

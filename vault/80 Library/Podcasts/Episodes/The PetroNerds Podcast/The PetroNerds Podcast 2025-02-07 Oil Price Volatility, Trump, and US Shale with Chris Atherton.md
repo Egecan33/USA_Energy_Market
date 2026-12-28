@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Days into Trump's second term, EnergyNet's Chris Atherton says range-bound prices, not high ones, get oil deals done, while host Trisha Curtis argues [[Capital Discipline|capital discipline]] and a crowded well map will not stop US growth.
+> Days into Trump's second term, EnergyNet's Chris Atherton says range-bound prices get oil deals done, while host Trisha Curtis argues [[Capital Discipline|capital discipline]] and a crowded well map will not stop US growth.
 
 [[The PetroNerds Podcast]] · 2025-02-07 · Guests: [[Chris Atherton]] (CEO, Efficient Markets (EnergyNet)) · [Listen](https://petronerds.com/oil-price-volatility-trump-and-us-shale-with-chris-atherton/) · [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)|Transcript]]
 
@@ -91,7 +91,7 @@ It records how a deal broker and a shale bull read the same facts at the start o
   > We have never asked Saudi or Russia to produce twelve million barrels a day consistently
 - A US tariff on Canadian crude would tend to raise the global oil price and not just hurt Midwest refiners, Curtis argues, because crude is a fluid global market, unlike pipeline-bound natural gas; short-term regional pain is still possible. (Trisha Curtis, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t004248|The PetroNerds Podcast 42:48]]; mechanism, medium confidence)
   > if we have tariffs on Canadian crude if it the prices get jacked up then global prices get jacked up
-- The US takes about 4 million barrels a day of Canadian crude, mostly by pipeline, which is why Curtis concedes a tariff on Canada could be felt differently from sanctions on seaborne Russian crude. (Trisha Curtis, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t004455|The PetroNerds Podcast 44:55]]; number, medium confidence)
+- The US takes about 4 million barrels a day of Canadian crude, mostly by pipeline, which is why Curtis concedes a tariff on Canada could be felt differently from the price cap on Russian crude. (Trisha Curtis, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t004455|The PetroNerds Podcast 44:55]]; number, medium confidence)
   > like four million barrels today of Canadian imports, which comes down via pipeline
 - [[US Gulf Coast|Gulf Coast]] refiners invested heavily in [[Delayed Coking|coking]] capacity to capture the discount on heavy, [[Sour Crude Oil|high-sulfur crude]] and turn the bottom of the barrel into more diesel. (Trisha Curtis, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t004136|The PetroNerds Podcast 41:36]]; mechanism, high confidence)
   > invested so heavily in coking capacity was so they could capture the discount for [[Heavy Crude Oil|heavy crude]]
@@ -111,6 +111,8 @@ It records how a deal broker and a shale bull read the same facts at the start o
   > much significantly lower uh than even the the uh Trump won administration or even the Obama administration
 - In January 2025 many US producers were reluctant to hedge much oil production, while Atherton expected a flurry of gas hedging, with companies still drilling expensive wells simply because their hedges are locked in. (Chris Atherton, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t010920|The PetroNerds Podcast 1:09:20]]; opinion, medium confidence)
   > a lot of companies are reluctant to hedge too much uh oil production
+- The US industry overreacts to price swings, Curtis argues: producers should hedge when prices rise and should not drop rigs if oil falls to $55 a barrel, because history favors drilling through a decline. (Trisha Curtis, [[The PetroNerds Podcast 2025-02-07 Oil Price Volatility, Trump, and US Shale with Chris Atherton (Transcript)#^t010818|The PetroNerds Podcast 1:08:18]]; opinion, low confidence)
+  > Don't drop the rigs if you go to fifty-five dollar oil
 
 ## Numbers
 

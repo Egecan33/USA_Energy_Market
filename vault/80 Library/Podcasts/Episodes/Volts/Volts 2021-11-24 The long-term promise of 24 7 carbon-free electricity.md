@@ -62,7 +62,7 @@ It gives concrete numbers for a choice that large power buyers still face: in th
   > getting from 90 to 100% CFE, sees costs rapidly escalate, especially for the last 2%
 - For the few hours that wind, solar and batteries cannot cover, plants with low fixed and high variable costs, such as gas with [[Carbon Capture and Storage|carbon capture]] or hydrogen turbines, are cheaper than nuclear, geothermal or [[Long-Duration Energy Storage|long-duration storage]], because they would run rarely. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000919|Volts 9:19]]; mechanism, medium confidence)
   > that turns out to be much cheaper when the sources are run at low utilization rates
-- The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because its funder, [[Google]], did not ask for it. The comparison with that strategy therefore stays open. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000248|Volts 2:48]]; fact, high confidence)
+- The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because it would have been a lot of extra work and the funder, [[Google]], did not ask or pay for it. The comparison with that strategy therefore stays open. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000248|Volts 2:48]]; fact, high confidence)
   > the lab did not model a procurement strategy optimized to reduce maximum carbon emissions
 - Under the emissionality view, a company could cut more emissions with the same money by buying clean power on dirtier grids, instead of matching its own hours or its own annual use. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001020|Volts 10:20]]; opinion, medium confidence)
   > companies could reduce more emissions with the same amount of money by directing that money to dirtier grids
@@ -70,13 +70,15 @@ It gives concrete numbers for a choice that large power buyers still face: in th
   > 1.9 to 2.3 gigawatts of clean firm generation and long duration energy storage capacity is deployed in California
 - Roberts worries that 24/7 buying turns attention to the last 10% to 20% of grid decarbonization before the first 80% is secured with cheap wind and solar, though he adds that he does not worry about it too much. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001533|Volts 15:33]]; opinion, medium confidence)
   > before we have the first 80% locked in
+- The Princeton report says 24/7 procurement is likely to do for clean firm resources what 100% annual matching helped do for wind and solar: turn expensive alternatives into mainstream affordable options. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001318|Volts 13:18]]; forecast, medium confidence)
+  > 24 7 procurement is likely to have similar transformative impacts on clean firm resources
 
 ## Numbers
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hourly carbon-free score of an average grid customer in the model | 64 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354\|Volts 3:54]] |
-| Hourly carbon-free score of an average grid customer in the model | 22 | percent | 2021-11 | [[PJM Interconnection\|PJM]] | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000500\|Volts 5:00]] |
+| Baseline hourly carbon-free score of any grid customer in the model, before any buying | 64 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354\|Volts 3:54]] |
+| Baseline hourly carbon-free score of any grid customer in the model, before any buying | 22 | percent | 2021-11 | [[PJM Interconnection\|PJM]] | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000500\|Volts 5:00]] |
 | Hourly carbon-free score reached by 100% annual matching | 75 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354\|Volts 3:54]] |
 | Hourly carbon-free score reached by 100% annual matching | 62 | percent | 2021-11 | PJM | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000500\|Volts 5:00]] |
 | Modeled cost premium of 24/7 over annual matching, current technology | 64 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808\|Volts 8:08]] |
@@ -88,7 +90,7 @@ It gives concrete numbers for a choice that large power buyers still face: in th
 ## Mental Models
 
 - **Volume effect and timing effect:** Split the gain from [[Hourly Matching|hourly matching]] in two: more clean energy bought in total, and energy bought at better hours. The timing part is small on grids where the marginal plant is almost always fossil. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000605|Volts 6:05]])
-- **Match the cost structure to the running hours:** Supply that runs rarely should be cheap to build even if it is costly to run. Supply that is costly to build needs many hours to pay off. This explains why gas with [[Carbon Capture and Storage|carbon capture]] beats nuclear for the last few hours in the model. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808|Volts 8:08]])
+- **Match the cost structure to the running hours:** Supply that runs rarely should be cheap to build even if it is costly to run. This explains why gas with [[Carbon Capture and Storage|carbon capture]] beats nuclear for the last few hours in the model. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808|Volts 8:08]])
 
 ## Disagreements
 

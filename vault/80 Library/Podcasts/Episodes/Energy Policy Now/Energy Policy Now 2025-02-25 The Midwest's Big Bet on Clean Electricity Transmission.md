@@ -80,7 +80,7 @@ It shows how one US region got large shared lines approved, at a time when [[FER
   > we could have a capacity deficit as early as uh the next planning year
 - MISO's regional resource assessment calls for about 20 GW of new resources every year for 20 years, while only about 6 GW came online in 2024. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t002440|Energy Policy Now 24:40]]; number, high confidence)
   > we should have approximately 20 gigawatts of new resources come on every year
-- Weak backbone transmission raises the [[Network Upgrade|network upgrade]] cost charged to each new generator, so late lines either make projects unprofitable or leave their output undelivered and congestion costs higher. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t002545|Energy Policy Now 25:45]]; mechanism, high confidence)
+- Weak backbone transmission raises the [[Network Upgrade|network upgrade]] cost charged to each new generator, so late lines can make projects unprofitable, or leave their output undelivered and congestion costs higher. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t002545|Energy Policy Now 25:45]]; mechanism, high confidence)
   > those costs increase if there's not sufficient backbone transmission to actually help carry the generation output
 - The Tranche 2.1 lines could enable about 118 to 120 GW of new resources, close to MISO's present peak capacity of about 127 GW; Johnson gave the figure from memory and said he would need to check it. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t002648|Energy Policy Now 26:48]]; number, medium confidence)
   > 118 gigawatts, 120 gigawatts of new resources
@@ -90,6 +90,8 @@ It shows how one US region got large shared lines approved, at a time when [[FER
   > they were able to move roughly 14 gigawatts into MISO
 - For regional transmission, deciding who pays is harder than the engineering, and success needs committed grid operator leadership, transmission owners who look beyond their own systems, and compromise in which nobody gets everything. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t004108|Energy Policy Now 41:08]]; opinion, high confidence)
   > challenging really becomes who's going to pay for it
+- MISO's planned Tranche 4 is meant to increase power transfer between its Midwest and South subregions, which agreements with the so-called joint parties limit today. Johnson calls this very important in emergency conditions. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t003055|Energy Policy Now 30:55]]; fact, high confidence)
+  > expanding the ability for energy to flow between our two subregions, which today is contractually limited
 
 ## Numbers
 
@@ -111,8 +113,8 @@ It shows how one US region got large shared lines approved, at a time when [[FER
 
 ## Mental Models
 
-- **Least-regrets portfolio:** Design infrastructure to the middle scenario, then test whether it still pays off in the low one. If it does, higher demand only adds value and the main regret, overbuilding, is limited. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t001010|Energy Policy Now 10:10]])
-- **Solve who pays first:** Planning, siting and permitting all depend on cost allocation, so agree on it before asking for approval and not after the lines are chosen. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t001542|Energy Policy Now 15:42]])
+- **Least-regrets portfolio:** Design infrastructure to the middle scenario, then test whether it still pays off in the low one. If it does, the portfolio works under several cases, and higher demand only adds value. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t001010|Energy Policy Now 10:10]])
+- **Solve who pays first:** Planning, siting and permitting all depend on cost allocation, so agree on it before asking the board for approval. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t001542|Energy Policy Now 15:42]])
 - **Backbone first, cheaper connections later:** When the high-voltage network lags, each new plant must pay for upgrades that a regional line would have covered. (Aubrey Johnson, [[Energy Policy Now 2025-02-25 The Midwest's Big Bet on Clean Electricity Transmission (Transcript)#^t002545|Energy Policy Now 25:45]])
 
 ## Predictions

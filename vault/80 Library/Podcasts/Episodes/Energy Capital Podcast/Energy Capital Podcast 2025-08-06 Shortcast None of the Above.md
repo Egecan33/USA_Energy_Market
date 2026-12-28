@@ -94,7 +94,7 @@ It is a clear statement, from a Texas advocate, of the conflict between federal 
   > Texas going to see 14% [[Load Growth|demand growth]] in 2026
 - [ ] New advanced nuclear power will take at least five to seven years from mid-2025 to arrive. **Deadline:** 2030. (Doug Lewin, [[Energy Capital Podcast 2025-08-06 Shortcast None of the Above (Transcript)#^t000431|Energy Capital Podcast 4:31]])
   > it'll take at least 5 to seven years, and almost certainly longer than that
-- [ ] New US gas generation over the rest of the president's term will be limited to plants already contracted. **Deadline:** 2029-01. (Doug Lewin, [[Energy Capital Podcast 2025-08-06 Shortcast None of the Above (Transcript)#^t001528|Energy Capital Podcast 15:28]])
+- [ ] Not much new US gas generation will be built over the rest of the president's term; some that is already contracted will be. **Deadline:** 2029-01. (Doug Lewin, [[Energy Capital Podcast 2025-08-06 Shortcast None of the Above (Transcript)#^t001528|Energy Capital Podcast 15:28]])
   > You'll get some new gas in the next three and a half years that has already been contracted will be built
 
 ## Disagreements

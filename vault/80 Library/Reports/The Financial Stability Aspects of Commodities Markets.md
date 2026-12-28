@@ -29,11 +29,11 @@ The Financial Stability Board (FSB) looks at how stress in crude oil, natural ga
 
 The shock worked through liquidity first. Higher prices and volatility raised margin requirements, some clearing members asked clients for more than the clearing houses did, and trading liquidity thinned. Commodity firms drew on bank credit lines and other borrowing. The system as a whole was largely able to absorb this, with limited effect on the rest of finance. The exception was the London Metal Exchange nickel market, where trading was suspended and trades were cancelled.
 
-Firms then adapted. Some activity in Europe moved from centrally cleared exchange trading to largely uncleared bilateral trades, which need less margin but carry more [[Counterparty Credit Risk|counterparty credit risk]]. There are also signs that some firms hedged less, or with poorer matches, which raises market risk. The evidence on the size of the shift is mixed.
+Firms then adapted. Some activity in Europe moved from centrally cleared exchange trading to largely uncleared bilateral trades, which can need less margin but tend to carry more [[Counterparty Credit Risk|counterparty credit risk]]. There are also signs that some firms hedged less, or with poorer matches, which raises market risk. The evidence on the size of the shift is mixed.
 
 The report's main takeaway is concentration: a few traders, lending banks, clearing members, clearing houses and principal trading firms carry much of the activity. Together with leverage, uneven margin practice and opaque bilateral markets, this could spread losses. Bank exposure to commodity traders looks manageable in aggregate but is much higher at some banks.
 
-The FSB calls for continued monitoring, better preparation by commodity firms for sudden margin calls, and work on data gaps that make these channels hard to measure.
+The FSB calls for continued monitoring of commodity markets and of how well commodity firms are prepared for sudden margin increases, and for work on data gaps that make these channels hard to measure.
 
 ## Question
 
@@ -63,7 +63,7 @@ Descriptive assessment by an international body. It combines EU and UK trade rep
   > Over the period from 4-7 March members had posted nearly $16 billion in margin to the [[Core Carbon Principles|CCP]], LME Clear.
 - Large commodity traders hold assets of about 3.5 times equity on average (2022 sample), and some far more. Some of the most leveraged also lean on liabilities due within 12 months. Six traders with data get at least 65% of their debt from banks, two of them 90%. (p. 11)
   > On average, large commodities traders’ assets are around 3.5 times equity, though financial leverage can be significantly higher in some cases
-- Bank lending to 27 large commodity traders equals 2 to 6% of common equity tier 1 capital for the euro area, UK and US banking sectors (Q2 2022). The five largest euro area lenders to these traders average 15%, with similar levels at Swiss banks. (p. 23)
+- Bank credit exposure (term loans, trade credit and committed credit lines) to 27 large commodity traders equals 2 to 6% of common equity tier 1 capital for the euro area, UK and US banking sectors (Q2 2022). The five largest euro area lenders to these traders average 15%, with similar levels at Swiss banks. (p. 23)
   > banking sectors in the Euro area, UK and US are relatively limited at 2-6% of common equity tier 1 (CET1) capital (Graph 10, panel 1). 21 Nevertheless, some individual banks can have much higher exposures, with the five banks lending the most to commodities traders having an average exposure of 15% of CET1 in the Euro area
 - Syndicated lending to commodity firms is skewed toward a few banks. Taking 33 loans from 2020 to 2022 with bank-level data and 52 more where equal shares are assumed, five banks account for one third of the exposure, ten for half and twenty for three quarters. The FSB notes that such loans may not represent all bank lending. (p. 24)
   > there is still a skewed picture with five banks accounting for one-third of the total exposure, 10 banks for half of the exposure and 20 banks for three-quarters of the exposure.
@@ -92,15 +92,15 @@ Descriptive assessment by an international body. It combines EU and UK trade rep
 
 - **Risk moves when margin is avoided:** A firm facing margin calls can choose cleared trades (cash risk), bilateral trades (credit risk) or less hedging (price risk). The FSB describes 2022 as a move from the first toward the other two, not as a reduction in total risk.
 - **Prudent alone, harmful together:** Higher margin, tighter credit limits and smaller market-making positions each protect the institution that takes the step. When all react to the same shock, liquidity falls and losses can spread.
-- **Follow the cash chain:** Margin runs from [[Central Counterparty|clearing house]] to clearing member to client, and often back to a bank credit line. Stress shows at the link that must pay first on short notice, so timing and any extra multiplier matter as much as the final gain or loss on the position.
-- **Fine on average, concentrated underneath:** Sector totals can look manageable while a few banks, traders or clearing members hold most of the exposure. The report checks each average against the top five or a concentration index.
+- **Follow the cash chain:** Margin runs from [[Central Counterparty|clearing house]] to clearing member to client, and often back to a bank credit line. Stress shows at the link that must pay first on short notice. It follows that timing and any extra multiplier can matter as well as the final gain or loss on the position (miner's inference).
+- **Fine on average, concentrated underneath:** Sector totals can look manageable while a few banks, traders or clearing members hold most of the exposure. The report sets several of its totals against the largest five firms or a concentration index.
 
 ## Limitations
 
 - Electricity markets are explicitly excluded because they tend to be more domestic. Any use for power trading is an extension by the reader.
 - The mapping covers mainly European oil and gas derivatives. Physically settled energy trades on organized trading facilities are missing from the trade repository data, though the report says they are a significant part of energy firms' non-cleared hedging.
 - Gross notional figures overstate risk because they ignore netting and can count intermediated trades more than once. The report says this about its own bank exposure range of 220 to 310% of core capital.
-- Several key points rest on market intelligence without published numbers, including client margin multipliers, use of credit lines and reduced hedging. How clients funded margin calls is largely unknown.
+- Several key points rest on market intelligence with little published data, including client margin multipliers, use of credit lines and reduced hedging. How clients funded margin calls is largely unknown.
 - Margin data use different regulator methods, are not comprehensive and cannot be used to compare the size of [[Initial Margin|initial margin]] between regions.
 - The report leaves out the macroeconomic effects of higher commodity prices and any indirect financial stability effect from them.
 - It dates from February 2023 and describes 2022 conditions. It does not test how later margin or market structure changes would perform.

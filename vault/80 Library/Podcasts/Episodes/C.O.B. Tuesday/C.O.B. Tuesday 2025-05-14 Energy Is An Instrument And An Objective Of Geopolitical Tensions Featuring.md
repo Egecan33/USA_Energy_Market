@@ -89,6 +89,8 @@ For a US reader the useful parts are the reading of [[OPEC+]] as a political [[S
   > NRG buying LS power $12 billion deal for roughly 13 gawatts of natural gas generation
 - [[West Texas Intermediate|WTI]] fell from about $73 on April 2, 2025 to a low of $55 and was back at $63 by mid-May; Bradley saw some companies deferring spending but no wholesale cuts in drilling or capital budgets. (Michael Bradley, [[C.O.B. Tuesday 2025-05-14 Energy Is An Instrument And An Objective Of Geopolitical Tensions Featuring (Transcript)#^t000223|C.O.B. Tuesday 2:23]]; number, high confidence)
   > to a low of 55. Now it's back to $63
+- Sassi expects a multipolar order with regional rivalries, but says energy markets invite interdependence between countries, which could change it for the better, and that oil, gas and green manufacturing companies must understand the political consequences of their strategies. (Francesco Sassi, [[C.O.B. Tuesday 2025-05-14 Energy Is An Instrument And An Objective Of Geopolitical Tensions Featuring (Transcript)#^t004837|C.O.B. Tuesday 48:37]]; opinion, medium confidence)
+  > energy markets invite to have energy interdependencies and so political interdependencies between countries
 
 ## Numbers
 

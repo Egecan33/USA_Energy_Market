@@ -42,7 +42,7 @@ It shows how a major consultancy built its 2025 oil balance in the middle of the
 - [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002035|20:35]] **Mexico and [[Heavy Crude Oil|heavy crude]]:** Falling Mexican output and lost Venezuelan barrels leave [[US Gulf Coast|Gulf Coast]] refiners looking for heavy oil.
 - [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002243|22:43]] **Russia, Venezuela and Iran:** Which sanctions changes would move supply, with Iran the most important.
 - [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002609|26:09]] **China and [[Peak Demand|peak demand]]:** Chinese fuel demand turns, India leads growth and the global peak is set at 2032.
-- [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003032|30:32]] **Tariffs and 2025 demand:** Four versions of the 2025 growth forecast in a few weeks.
+- [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003032|30:32]] **Tariffs and 2025 demand:** Four versions of the 2025 growth forecast since the start of the year.
 - [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003349|33:49]] **Canada seen from London:** Demand for Canadian heavy crude and LPG, but doubts about growth in output.
 
 ## Key Claims
@@ -75,7 +75,7 @@ It shows how a major consultancy built its 2025 oil balance in the middle of the
   > to fill up those secondary units that those complex US Gulf Coast refiners rely on
 - Relaxing US sanctions on Russia would not add much oil to the world market, in Irwin's view, because OPEC+ policy rather than sanctions has limited Russian output; the sanctions were built to cut revenue, not volume. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002318|ARC Energy Ideas 23:18]]; opinion, medium confidence)
   > it's been their adherence to OPEC plus policy that's restricted their output into global markets
-- Trump's threat of a 25% tariff on any country buying Venezuelan crude worked quickly: Repsol, Eni, Reliance and [[Chevron Corporation|Chevron]] stepped back, leaving mostly China's independent refiners to take the oil. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002318|ARC Energy Ideas 23:18]]; fact, medium confidence)
+- Trump's threat of a 25% tariff on any country buying Venezuelan crude has been quite effective, Irwin says: Repsol, Eni, Reliance and [[Chevron Corporation|Chevron]] stepped back, leaving mostly China's independent refiners to take the oil. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002318|ARC Energy Ideas 23:18]]; fact, medium confidence)
   > subject to 25% tariff has actually been quite effective
 - Iran is the most important sanctions variable for oil supply: exports fell to as little as 400,000 barrels a day in Trump's first term, came close to two million in some months under Biden, and ran at 1.7 to 1.8 million in May 2025. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t002423|ARC Energy Ideas 24:23]]; number, medium confidence)
   > got those Iranian exports as low as 400,000 barrels a day
@@ -85,7 +85,7 @@ It shows how a major consultancy built its 2025 oil balance in the middle of the
   > we're back to about 800,000 barrels a day of oil demand growth
 - Over the 16 months to May 2025 the Paris Agreement and net zero rarely came up in Energy Aspects' meetings, after being a regular topic before; Irwin sees a pendulum that may be at one extreme. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003253|ARC Energy Ideas 32:53]]; fact, medium confidence)
   > over, say, the trailing 16 months, it has rarely come up
-- International buyers want more Canadian heavy crude and LPG, but traders do not expect much growth: 100,000 to 200,000 barrels a day for 2025 and into 2026, with somewhat more room if a 150,000 barrel-a-day Mainline expansion goes ahead. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003416|ARC Energy Ideas 34:16]]; forecast, medium confidence)
+- International buyers want more Canadian heavy crude and LPG, but Irwin finds nobody abroad very bullish on output growth. Energy Aspects itself expects 100,000 to 200,000 barrels a day for 2025 and into 2026, with somewhat more room if a 150,000 barrel-a-day Mainline expansion goes ahead. (Jeremy Irwin, [[ARC Energy Ideas 2025-05-13 Oil Price Volatility Recession Fears and OPEC+ Surprise (Transcript)#^t003416|ARC Energy Ideas 34:16]]; forecast, medium confidence)
   > I don't think anyone internationally is willing to be too bullish on Canada's ability to grow outright production
 
 ## Numbers

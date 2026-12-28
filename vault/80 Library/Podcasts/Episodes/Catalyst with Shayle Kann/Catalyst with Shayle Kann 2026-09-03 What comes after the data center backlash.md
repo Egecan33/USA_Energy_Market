@@ -99,6 +99,8 @@ It gives a clean test for bring-your-own-capacity rules: does the policy make th
   > a bunch of things that don't make sense in an unconstrained world might make a lot of sense in a constrained world
 - Even buyers who are desperate for capacity want size: the smallest site Janous has heard them accept is 50 MW, and he expects most computation to stay in data centers of 100 MW or more. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t004131|Catalyst with Shayle Kann 41:31]]; number, medium confidence)
   > The lowest I've ever heard is like it's but it's got to be 50 megawatts
+- Data centers can bring large local benefits when they arrive slowly: in Quincy, Washington, which took almost 20 years to reach about a gigawatt, unemployment fell from about 29% to 6%, according to a news story recalled by Janous, who develops data center sites. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000410|Catalyst with Shayle Kann 4:10]]; number, low confidence)
+  > their unemployment rate has gone from like 29% to six percent
 
 ## Numbers
 

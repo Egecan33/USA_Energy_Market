@@ -37,7 +37,7 @@ Bryan Lee interviews Mark Rothleder, chief operating officer of the [[California
 
 ## Why It Matters
 
-It is an early statement of the logic behind [[Extended Day-Ahead Market|EDAM]] from the operator that would run it: capture the trading and diversity gains first and leave governance for later. The savings are modeled, assume that all 38 balancing areas join and that friction between them is removed, and were promoted by the party offering the market, so actual results should be compared with a smaller footprint. The point about outdated inputs to reliability studies still applies to any [[Loss of Load Expectation|one-in-ten standard]].
+It is an early statement of the logic behind [[Extended Day-Ahead Market|EDAM]] from the operator that would run it: capture the trading and diversity gains first and leave transmission control and joint planning for later. The savings are modeled, assume that all 38 balancing areas join and that friction between them is removed, and were promoted by the party offering the market, so actual results should be compared with a smaller footprint. The point about outdated inputs to reliability studies still applies to any [[Loss of Load Expectation|one-in-ten standard]].
 
 ## Episode Map
 
@@ -47,7 +47,7 @@ It is an early statement of the logic behind [[Extended Day-Ahead Market|EDAM]] 
 - [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0021|¶21]] **Old resistance, new interest:** Memories of the Western energy crisis remain, but the changing resource mix has made utilities more open to cooperation.
 - [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0025|¶25]] **The [[Inflation Reduction Act]]:** The law speeds up renewables and transmission, which makes efficient market use of those assets more valuable.
 - [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0030|¶30]] **California's operating experience:** Batteries now shift midday surplus to the evening, while extreme weather strains every resource and dates the planning models.
-- [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0040|¶40]] **Demand, devices and security:** Automatic price response is preferred over manual [[Demand Response|demand response]], with cybersecurity and physical hardening as conditions.
+- [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0040|¶40]] **Demand, devices and security:** Automatic price response is preferred over manual [[Demand Response|demand response]], provided devices are secure; physical hardening of the grid is expected to continue.
 
 ## Key Claims
 
@@ -81,6 +81,8 @@ It is an early statement of the logic behind [[Extended Day-Ahead Market|EDAM]] 
   > The state of California has set up a strategic reserve to cover those events
 - Sending prices directly to devices that respond on their own should scale better than asking people to change a thermostat, and gives a more accurate and faster [[Demand Response|demand response]]. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0041|The Energy Markets Podcast ¶41]]; opinion, medium confidence)
   > it's more effective to have prices-to-devices and let the devices automatically respond to those signals
+- Rothleder calls the [[Inflation Reduction Act]] another accelerant to the transition: he expects it to add renewables and probably help fund transmission in the West, which makes an efficient regional market more useful for moving that supply to demand. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0026|The Energy Markets Podcast ¶26]]; opinion, medium confidence)
+  > it just is another accelerant to the transition
 
 ## Numbers
 
@@ -98,8 +100,8 @@ It is an early statement of the logic behind [[Extended Day-Ahead Market|EDAM]] 
 
 ## Mental Models
 
-- **Take the trading gains first:** Regional integration can be split into steps, with real-time balancing, then day-ahead scheduling, then shared control. Each step gives a benefit by itself, and members can stop where the loss of local control outweighs the gain. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0020|The Energy Markets Podcast ¶20]])
-- **Diversity as capacity:** Pooling areas with different peak hours lowers the capacity they need together. The benefit comes from the difference in timing, so it shrinks if every area peaks in the same hour. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0006|The Energy Markets Podcast ¶6]])
+- **Take the trading gains first:** Regional integration can be split into steps, with real-time balancing, then day-ahead scheduling, then shared control. Each step gives a benefit by itself, and some members may go no further than the day-ahead step. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0020|The Energy Markets Podcast ¶20]])
+- **Diversity as capacity:** Pooling areas with different peak hours lowers the capacity they need together. The benefit comes from the difference in timing. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0006|The Energy Markets Podcast ¶6]])
 - **Carry a margin for old assumptions:** When a reliability study rests on patterns that are changing, treat the gap as a risk of its own: hold extra capacity or an outside-the-market reserve until the inputs are updated. (Mark Rothleder, [[The Energy Markets Podcast 2022-12-14 S2E23 With a study finding an enhanced market structure in the (Transcript)#^p0036|The Energy Markets Podcast ¶36]])
 
 ## Predictions

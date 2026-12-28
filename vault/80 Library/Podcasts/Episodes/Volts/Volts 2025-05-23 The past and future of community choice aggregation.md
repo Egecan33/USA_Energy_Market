@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> MCE chief Dawn Weisz says California's community choice agencies can buy cleaner power at lower cost than [[Pacific Gas and Electric|PG&E]] most of the time, but wires costs, missing utility data and narrow mandates limit what they can do for bills.
+> MCE chief Dawn Weisz says her California community choice agency beats [[Pacific Gas and Electric|PG&E]] on price about 75% of the time with cleaner power, but wires costs, missing utility data and narrow mandates limit what it can do for bills.
 
 [[Volts]] · 2025-05-23 · Guests: [[Dawn Weisz]] (Head of the agency since she helped launch it in 2010, MCE Clean Energy) · [Listen](https://www.volts.wtf/p/the-past-and-future-of-community) · [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)|Transcript]]
 
@@ -73,7 +73,7 @@ It shows from the inside where a community choice agency's control ends: it can 
   > PG&E put $45 million into a ballot initiative called Prop 16
 - Participation was about 80% to 83% in MCE's first enrollment, where PG&E campaigned against it, and is around 93% in communities that joined later without such a campaign; the gap has lasted. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0066|Volts ¶66]]; number, medium confidence)
   > the communities that received that negative marketing back in 2010 still have lower participation rates
-- PG&E does not tell MCE when it expects large new loads such as data centers, although MCE must buy the generation for them, so MCE runs its own load forecasts. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0078|Volts ¶78]]; fact, high confidence)
+- PG&E does not tell MCE when it expects large new loads such as data centers, although MCE must buy the generation for them. MCE has always run its own load forecasts. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0078|Volts ¶78]]; fact, high confidence)
   > we aren't getting informed by PG&E when they have big loads anticipated, like data centers
 - MCE's [[Managed Charging|managed EV charging]] program has thousands of customers and has moved 96% of participants' charging off peak; it tries to steer as much as possible into midday, when it has a lot of solar. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0094|Volts ¶94]]; number, medium confidence)
   > We've been able to shift 96% of participants' EV charging off of peak periods
@@ -87,6 +87,8 @@ It shows from the inside where a community choice agency's control ends: it can 
   > we're going through a very complex process that was really set up for a large generator
 - Weisz, who supports western regional coordination, says it would cut curtailment of California solar and wind by 10% and in-state gas power by 31%, on top of the $800 million a year that interstate trading already saves. She names no study. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0146|Volts ¶146]]; forecast, medium confidence)
   > With regional coordination, we would see 10% less curtailment of California's solar and wind
+- In some other states, community choice agencies often leave customer service, billing and procurement to one third-party vendor. Weisz calls that a bit more volatile than California's model, where local government agencies are built to stay. (Dawn Weisz, [[Volts 2025-05-23 The past and future of community choice aggregation (Transcript)#^p0156|Volts ¶156]]; opinion, medium confidence)
+  > that's a bit of a more volatile model and it doesn't allow for as much continuity as we've seen in California
 
 ## Numbers
 

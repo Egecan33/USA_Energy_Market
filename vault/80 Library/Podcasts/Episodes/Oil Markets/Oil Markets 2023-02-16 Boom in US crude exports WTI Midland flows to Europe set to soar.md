@@ -87,7 +87,7 @@ It explains how one large [[Light Crude Oil|light crude]] stream can weaken some
 
 ## Mental Models
 
-- **Push and pull of an arbitrage:** Split a trade flow into reasons barrels leave (maintenance, full stocks, weak demand) and reasons they are wanted (margins, freight, spread). A record needs both sides at once. (David Lewis, [[Oil Markets 2023-02-16 Boom in US crude exports WTI Midland flows to Europe set to soar (Transcript)#^t000105|Oil Markets 1:05]])
+- **Push and pull of an arbitrage:** Split a trade flow into reasons barrels leave (maintenance, full stocks, weak demand) and reasons they are wanted (margins, freight, spread). In early 2023 both sides worked at once. (David Lewis, [[Oil Markets 2023-02-16 Boom in US crude exports WTI Midland flows to Europe set to soar (Transcript)#^t000105|Oil Markets 1:05]])
 - **Refineries saturate on one grade:** A refinery tuned to a product mix can absorb only so much of a [[Light Crude Oil|light crude]]. Past that point more of it raises the value of the heavier or sourer barrels needed to balance it. (David Lewis, [[Oil Markets 2023-02-16 Boom in US crude exports WTI Midland flows to Europe set to soar (Transcript)#^t001051|Oil Markets 10:51]])
 
 ## Predictions

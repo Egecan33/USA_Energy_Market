@@ -60,7 +60,7 @@ It gives a way to discount the small reactor pipeline: by Rystad's grading only 
   > if it's a proven technology then they will be receiving a a higher grade
 - Natura Resources holds what Robison says is one of only two reactor construction permits issued by the [[Nuclear Regulatory Commission]] to date (January 2026), granted in September 2024 for a molten salt test reactor in Abilene. (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t000336|Let's Talk Energy 3:36]]; fact, medium confidence)
   > we got the construction permit in September of 2024
-- Natura chose molten salt because [[Oak Ridge National Laboratory]] had demonstrated it in the 1960s, before the US moved on to light-water reactors for military purposes. (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t001204|Let's Talk Energy 12:04]]; fact, high confidence)
+- The research lab at Abilene Christian University, which Robison funded, chose molten salt because [[Oak Ridge National Laboratory]] had demonstrated it in the 1960s, before the US moved on to light-water reactors for military purposes. (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t001204|Let's Talk Energy 12:04]]; fact, high confidence)
   > chose molten salt technology because it had been demonstrated at Oakidge National Lab
 - Small reactors can be placed near Texas cities where power is needed, while much of the state's wind and solar sits in West Texas and needs costly transmission to reach them. (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t000827|Let's Talk Energy 8:27]]; opinion, medium confidence)
   > the small modular reactors give the ability to deploy power exactly where it is needed near the metropolitan areas
@@ -117,12 +117,10 @@ It gives a way to discount the small reactor pipeline: by Rystad's grading only 
 
 - [ ] Natura's molten salt demonstration reactor in Abilene will be built in 2026 and go critical by the end of 2026 or early 2027. **Deadline:** 2027-03. (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t000336|Let's Talk Energy 3:36]])
   > We expect the reactor to be built in 2026 and go critical either at this end of this year or the first of next year
+- [ ] China is commissioning a new [[Small Modular Reactor|small modular reactor]], the Linglong project, in 2026. **Deadline:** 2026-12. (Carlos Torres Diaz, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t002434|Let's Talk Energy 24:34]])
+  > China is commissioning a new project called Linglong this year
 - [ ] Global nuclear capacity could reach close to 800 GW by 2050, up from about 440 GW. **Deadline:** 2050. (Carlos Torres Diaz, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t000508|Let's Talk Energy 5:08]])
   > nuclear capacity could be reaching close to 800 gawatt by 2050
-
-## Disagreements
-
-- **Cost of small reactor power:** Natura's [[Molten Salt Reactor|molten salt reactors]] are expected to match or beat about $50 per MWh, although this is still speculative. Against: Carlos Torres Diaz's range of about $60 to $100 per MWh for small modular reactors (Douglass Robison, [[Let's Talk Energy 2026-01-28 Next-gen nuclear and the rise of SMRs, with Carlos Torres Diaz and Natura (Transcript)#^t001817|Let's Talk Energy 18:17]])
 
 ## Concepts
 

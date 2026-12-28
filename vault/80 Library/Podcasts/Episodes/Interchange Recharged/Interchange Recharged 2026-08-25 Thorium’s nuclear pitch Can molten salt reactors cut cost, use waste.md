@@ -76,7 +76,7 @@ It is a clear statement of an uncommon reactor business model, with prices that 
 - An aluminum plant with its own power can stop smelting and sell to the grid in the dearest 10% of hours, which Pedersen says can bring in 40 or 50% of a year's revenue in some cases. A [[Data Center|data center]] would not, because its main cost is the chips. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t002831|Interchange Recharged 28:31]]; mechanism, low confidence)
   > almost like 40 or 50% of the revenue from the year in just those 10% of the hours
 - Pedersen says data centers use 0.7% of the world's energy in 2026. He offers it to argue that they are a small part of the market, though growing fast in the US. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t002626|Interchange Recharged 26:26]]; number, medium confidence)
-  > it's still less than one percent of global energy that is being used by data centers
+  > only zero zero.7% of the world's uh energy use goes towards all data centers
 - Pedersen argues that no energy source in use can grow enough to supply ten times today's total, giving about five times for conventional nuclear and 10 to 20 times for wind and solar as rough limits, and that thorium could reach 100 times total use. These are his estimates, with no study cited. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t001455|Interchange Recharged 14:55]]; opinion, low confidence)
   > the energy technologies we're using today is just not able to scale to 10x we need to invent something else
 - Investors fear nuclear because plants have been closed for political reasons soon after opening, a risk Pedersen says airports and other projects of similar cost rarely face. The host offers Mexico City's cancelled airport as a counterexample. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t003413|Interchange Recharged 34:13]]; mechanism, medium confidence)
@@ -110,6 +110,8 @@ It is a clear statement of an uncommon reactor business model, with prices that 
   > probably by 2040 maybe we'll have increased the total energy production nuclear energy production by 10 or 15%
 - [ ] World nuclear energy production could double by 2045, which Pedersen calls a guess. **Deadline:** 2045-12-31. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t003056|Interchange Recharged 30:56]])
   > I'm just guessing now but 2045 maybe we can double the total amount of nuclear energy in the world
+- [ ] Nuclear energy will become the world's primary energy source, taking over from coal, oil and gas in the next 20 to 40 years, says Pedersen, whose company is developing a reactor. (Thomas Jam Pedersen, [[Interchange Recharged 2026-08-25 Thorium’s nuclear pitch Can molten salt reactors cut cost, use waste (Transcript)#^t003831|Interchange Recharged 38:31]])
+  > nuclear energy will be our primary energy source on this planet
 
 ## Disagreements
 

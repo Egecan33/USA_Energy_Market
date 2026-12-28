@@ -33,7 +33,7 @@ In the first Coal Trader episode the two hosts, who publish a coal investing new
 
 ## Why It Matters
 
-It gives a compact way to compare US basins: heat, sulfur, seam thickness and transport explain why a $14 ton and a $79 ton both exist, and which mines earn money at current prices. The hosts promote a coal investing newsletter, Aldina says he owns [[Alliance Resource Partners]], and the prices are spot figures quoted from memory in July 2025, so treat the margins as rough and the stock views as interested.
+It gives a compact way to compare US basins: heat, sulfur, seam thickness and transport explain why a $14 ton and a $79 ton both exist, and which mines earn money at current prices. The hosts promote a coal investing newsletter, Aldina says he owns [[Alliance Resource Partners]], and the prices are rough spot figures given in conversation in July 2025, so treat the margins as rough and the stock views as interested.
 
 ## Episode Map
 
@@ -116,7 +116,7 @@ It gives a compact way to compare US basins: heat, sulfur, seam thickness and tr
 ## Mental Models
 
 - **Quality sets price, geology and transport set margin:** Read any coal mine through four questions: how hot and how sulfurous is the coal, how thick is the seam, how does it reach a buyer, and what fuel does it compete with there. Together they explain why cheap coal can earn little and expensive coal can earn a lot. (Matt Warder, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t001544|The Coal Trader 15:44]])
-- **Coal's rival changes by region:** [[Thermal Coal|Thermal coal]] competes with [[Henry Hub]] or regional gas in the US, with [[Title Transfer Facility|TTF]] gas in Europe and with the [[Japan Korea Marker|JKM]] [[Liquefied Natural Gas|LNG]] price in Northeast Asia. The switching price in each region matters more than one global coal price. (Joe Aldina, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t002543|The Coal Trader 25:43]])
+- **Coal's rival changes by region:** [[Thermal Coal|Thermal coal]] competes with [[Henry Hub]] or regional gas in the US, with [[Title Transfer Facility|TTF]] gas in Europe and with the [[Japan Korea Marker|JKM]] [[Liquefied Natural Gas|LNG]] price in Northeast Asia. In Northeast Asia, for example, Aldina puts the LNG price that would favor gas at $7 to $8. (Joe Aldina, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t002543|The Coal Trader 25:43]])
 
 ## Predictions
 
@@ -124,7 +124,9 @@ It gives a compact way to compare US basins: heat, sulfur, seam thickness and tr
   > coal demand is gonna hit a global all-time record in 2025
 - [ ] [[Thermal Coal|Thermal coal]] prices bottomed in summer 2025 and will rise incrementally. (Joe Aldina, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t002804|The Coal Trader 28:04]])
   > I think thermal's bottomed, it's gonna go up incrementally
-- [ ] [[Metallurgical Coal|Met coal]] benchmark prices will return to $225 to $250 a ton once China addresses its steel overcapacity. (Matt Warder, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t003649|The Coal Trader 36:49]])
+- [ ] The Australian premium low-volatile [[Metallurgical Coal|met coal]] benchmark, at about $178 in late July 2025, is about to move up to the mid-$190s or low $200s as buyers restock, though Warder thinks such moves are probably short-term until China curbs steel exports. (Matt Warder, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t003219|The Coal Trader 32:19]])
+  > it is about to move back up into the mid-190s to to low 200s
+- [ ] Met coal benchmark prices will return to $225 to $250 a ton once China addresses its steel overcapacity. (Matt Warder, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t003649|The Coal Trader 36:49]])
   > our view is that that prices will return into the 225 to 250 range
 - [ ] The coal price cycle turns up for both met and thermal coal between the second half of 2025 and mid-2026. **Deadline:** 2026-06. (Matt Warder, [[The Coal Trader 2025-07-28 Episode 1 U.S. Thermal vs. Met Coal Markets, Pricing Benchmarks & Equity (Transcript)#^t004009|The Coal Trader 40:09]])
   > we'd be looking about the back half of 2025 to the middle of 26

@@ -76,7 +76,7 @@ It gives a compact argument for valuing plants by revenue and portfolio effect, 
   > We can operate reliably down to about 10%. There are efficiency gains though as you move up to 30
 - System operators lean on any flexible resource to balance many needs, so using batteries for every ramp and frequency deviation can degrade their capacity; engines can take some cycling where it is not cost-effective for the battery. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t001326|The POWER Podcast 13:26]]; mechanism, medium confidence)
   > trying not to burn them out through frequent cycling
-- The [[Inflation Reduction Act]] slowed hydrogen in power, in Meeusen's view, because its incentives reward only 100% clean generation and give nothing for partial blends of 20% to 40% that would build experience. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t001556|The POWER Podcast 15:56]]; opinion, medium confidence)
+- The [[Inflation Reduction Act]] could have done more to speed up hydrogen in power, in Meeusen's view, because its incentives apply only at 100% and offer little for partial blends of 20% to 40% that would build experience. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t001556|The POWER Podcast 15:56]]; opinion, medium confidence)
   > There's not really an incentive for some of those partial blends
 - A field test with WEC and [[Electric Power Research Institute|EPRI]] ran a Wärtsilä engine on 25% hydrogen by volume and cut carbon emissions by about 9%, with other emissions within normal limits and no real engine modifications. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t001706|The POWER Podcast 17:06]]; number, high confidence)
   > Carbon emission reductions were about 9%
@@ -100,6 +100,8 @@ It gives a compact argument for valuing plants by revenue and portfolio effect, 
   > when they shut those lines down, Humboldt becomes a very isolated load
 - Installed cost per megawatt can mislead a planner, because a plant that derates in heat or cold earns less accredited capacity and forces the owner to buy more; cost per megawatt of resource adequacy capacity is the better comparison. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t003212|The POWER Podcast 32:12]]; mechanism, high confidence)
   > Are we getting the installed cost per megawatt or the installed cost for each megawatt of resource adequacy capacity
+- Meeusen says Wärtsilä's engines do not lose capacity in extreme heat or cold, while ambient temperature can cut the output of other technologies significantly; this is the vendor's own claim, given without figures. (Karl Meeusen, [[The POWER Podcast 2024-12-19 178. Why LVOE May Be a Better Decision-Making Tool Than LCOE for Power (Transcript)#^t003212|The POWER Podcast 32:12]]; fact, low confidence)
+  > The engines don't derate in the heat. They don't derate in the cold.
 
 ## Numbers
 

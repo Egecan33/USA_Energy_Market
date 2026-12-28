@@ -81,6 +81,8 @@ It is a clear record of how a fast-growing loan-based installer sold [[Behind-th
   > Over 60% of our customers are Republican
 - Some utilities were discussing pilots in 2021 that would pay battery owners an annual fee and a premium price for the right to draw on stored power on a set number of days a year. (Jayson Waller, [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)#^t002528|The POWER Podcast 25:28]]; fact, medium confidence)
   > they'll actually buy power from them X amount of days a year and pay a premium
+- Waller says Nevada and Arizona ended net metering and then reversed after opposition, and that [[Duke Energy]], in his home state, just extended it because it sees savings, while Michigan, Georgia and Tennessee do not have it. (Jayson Waller, [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)#^t002016|The POWER Podcast 20:16]]; fact, medium confidence)
+  > you saw Arizona flip the switch, say we're not gonna do net metering, and then they turn around and flipped it back
 
 ## Numbers
 
@@ -99,7 +101,7 @@ It is a clear record of how a fast-growing loan-based installer sold [[Behind-th
 
 ## Mental Models
 
-- **Price of power times output, not sunshine:** Rank a [[Behind-the-Meter Solar|rooftop solar]] market by local retail price multiplied by expected output. A cloudy state with expensive power can beat a sunny one with cheap power. (Jayson Waller, [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)#^t000837|The POWER Podcast 8:37]])
+- **Price of power before sunshine:** Rank a [[Behind-the-Meter Solar|rooftop solar]] market by weighing the local retail price against expected output, not by sunshine alone. A cloudy state with expensive power can beat a sunny one with cheap power. (Jayson Waller, [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)#^t000837|The POWER Podcast 8:37]])
 - **Size to self-consumption when exports pay little:** If the utility credits exports far below the retail price, build a smaller array and store the surplus so that every unit offsets a retail purchase. (Jayson Waller, [[The POWER Podcast 2021-12-02 103. Rooftop Solar and Energy Storage Are Not Republican or Democrat (Transcript)#^t002016|The POWER Podcast 20:16]])
 
 ## Predictions

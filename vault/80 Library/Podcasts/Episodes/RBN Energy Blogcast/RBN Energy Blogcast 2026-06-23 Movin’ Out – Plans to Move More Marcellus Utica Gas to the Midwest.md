@@ -29,11 +29,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Housley Carr closes [[RBN Energy|RBN]]'s review of pipeline projects around the [[Appalachian Basin|Marcellus]] and Utica with those that run into Ohio and beyond. Large lines already carry Appalachian gas west: Rockies Express at up to 2.6 [[Billion Cubic Feet per Day|Bcf/d]], Rover at 3.425 Bcf/d and Nexus at 1.4 Bcf/d, along with Texas Eastern and ANR. RBN argues that rising demand will require still more. One of the largest plans is [[Boardwalk Pipelines|Boardwalk]]'s two-part Borealis. One leg would run 198 miles from Clarington to Lebanon, Ohio, and carry 2 Bcf/d more; the other would run 264 miles to Slaughters, Kentucky, mostly beside the Texas Gas system, and carry 1.75 Bcf/d more. Boardwalk plans to file at [[Federal Energy Regulatory Commission|FERC]] in the second half of 2027 and finish in late 2029 or early 2030. [[EQT Corporation|EQT]] plans a short connector of 400 MMcf/d to Clarington by the end of 2026. It expects [[Dry Natural Gas Production|dry gas]] in eastern Ohio to be largely depleted by the end of the decade and pipeline contracts to expire, which would open room for its own gas. A second group of projects starts at hubs in western Ohio or feeds from the same systems. A lateral would let [[Vistra]]'s Miami Fort plant change from coal to gas, [[TC Energy]]'s Heartland and Northwoods projects would expand ANR in Illinois, Wisconsin and Michigan, and [[Enbridge]]'s Ridgeline would serve a new [[Tennessee Valley Authority|TVA]] gas plant in Tennessee. Further south, Kosci Junction, [[Mississippi Crossing]] and South System Expansion 4 would also rely in part on Appalachian gas. RBN describes how these projects connect but does not judge which ones could fail.
+Housley Carr closes [[RBN Energy|RBN]]'s review of pipeline projects around the [[Appalachian Basin|Marcellus]] and Utica with those that run into Ohio and beyond. Large lines already carry Appalachian gas west: Rockies Express at up to 2.6 [[Billion Cubic Feet per Day|Bcf/d]], Rover at 3.425 Bcf/d and Nexus at 1.4 Bcf/d, along with Texas Eastern and ANR. RBN argues that rising demand will require still more. One of the largest plans is [[Boardwalk Pipelines|Boardwalk]]'s two-part Borealis. One leg would run 198 miles from Clarington to Lebanon, Ohio, and carry 2 Bcf/d more; the other would run 264 miles to Slaughters, Kentucky, mostly beside the Texas Gas system, and carry 1.75 Bcf/d more. Boardwalk plans to file at [[Federal Energy Regulatory Commission|FERC]] in the second half of 2027 and finish in late 2029 or early 2030. [[EQT Corporation|EQT]] plans a short connector of 400 MMcf/d to Clarington by the end of 2026. It expects [[Dry Natural Gas Production|dry gas]] in eastern Ohio to be largely depleted by the end of the decade and pipeline contracts to expire, which would open room for its own gas. A second group of projects starts at hubs in western Ohio or feeds from the same systems. A lateral would let [[Vistra]]'s Miami Fort plant change from coal to gas, [[TC Energy]]'s Heartland and Northwoods projects would expand ANR in Illinois, Wisconsin and Michigan, and [[Enbridge]]'s Ridgeline would serve a new [[Tennessee Valley Authority|TVA]] gas plant in Tennessee. Further south, Kosci Junction, on which Boardwalk has already taken a [[Final Investment Decision|final investment decision]], [[Mississippi Crossing]] and South System Expansion 4 would also rely in part on Appalachian gas. RBN describes how these projects connect but does not judge which ones could fail.
 
 ## Why It Matters
 
-It is a compact list of routes, sizes and planned dates, useful for tracking when Appalachian gas can reach new power and industrial demand and how far it may compete with [[US Gulf Coast|Gulf Coast]] supply. The dates and capacities are the developers' own, and Borealis had not yet been filed at [[Federal Energy Regulatory Commission|FERC]]. [[EQT Corporation|EQT]]'s view of Ohio comes from its own earnings call. [[RBN Energy|RBN]] gives no estimate of the chance that projects slip, are canceled or compete for the same demand.
+It is a compact list of routes, sizes and planned dates, useful for tracking when Appalachian gas can reach new power and industrial demand. The dates and capacities are the developers' own, and Borealis had not yet been filed at [[Federal Energy Regulatory Commission|FERC]]. [[EQT Corporation|EQT]]'s view of Ohio comes from its own earnings call. [[RBN Energy|RBN]] gives no estimate of the chance that projects slip, are canceled or compete for the same demand.
 
 ## Episode Map
 
@@ -94,7 +94,7 @@ It is a compact list of routes, sizes and planned dates, useful for tracking whe
 
 ## Mental Models
 
-- **Supply-side lines and hub-side lines:** Sort projects by where they start. Some gather new supply from the basin to a hub, others carry gas from a hub to demand. The first kind supports the second, so read their schedules together. (Housley Carr, [[RBN Energy Blogcast 2026-06-23 Movin’ Out – Plans to Move More Marcellus Utica Gas to the Midwest (Transcript)#^t000624|RBN Energy Blogcast 6:24]])
+- **Supply-side lines and hub-side lines:** Sort projects by where they start. Some gather new supply from the basin to a hub, others carry gas from a hub to demand. [[RBN Energy|RBN]] says the first kind supports the development of the second; reading their schedules together is the extraction's inference. (Housley Carr, [[RBN Energy Blogcast 2026-06-23 Movin’ Out – Plans to Move More Marcellus Utica Gas to the Midwest (Transcript)#^t000624|RBN Energy Blogcast 6:24]])
 
 ## Predictions
 
@@ -117,7 +117,6 @@ It is a compact list of routes, sizes and planned dates, useful for tracking whe
 - [[Dry Natural Gas Production]]
 - [[Firm Transportation]]
 - Coal-to-Gas Conversion
-- [[Combined-Cycle Gas Turbine]]
 
 ## Entities
 

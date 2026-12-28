@@ -23,7 +23,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[S&P Global Commodity Insights|Platts]] reporters say European refinery closures and firm US demand pushed gasoline shipping profits across the Atlantic to two-year highs in May 2025, while Nigeria's Dangote refinery redraws the trade.
+> [[S&P Global Commodity Insights|Platts]] reporters say US gasoline demand, stronger even than a tight European market, opened the widest transatlantic price gap in about two years in May 2025, while Nigeria's Dangote refinery redraws the trade.
 
 [[Oil Markets]] · 2025-06-05 · Guests: [[Matthew Tracey-Cook]] (European gasoline and West African products specialist, Platts, S&P Global Commodity Insights) · [Listen](https://globaloil.libsyn.com/atlantic-gasoline-heats-up-amid-refinery-shifts-and-us-demand) · [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)|Transcript]]
 
@@ -78,7 +78,7 @@ It links three things a US gasoline follower should watch together: European clo
 | Transatlantic physical gasoline spread, [[New York Harbor]] over ARA barges | about 90 | $, basis not stated | 2025-05-20 | Atlantic Basin | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000318\|Oil Markets 3:18]] |
 | July to August European gasoline [[Backwardation\|backwardation]] a year earlier | around 5 | $, basis not stated | 2024-05 | Northwest Europe | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000425\|Oil Markets 4:25]] |
 | Gasoline booked from Europe to the US over two weeks in May | 700,000 to 750,000 | metric tons | 2025-05 | Europe to United States | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000528\|Oil Markets 5:28]] |
-| US gasoline production against a year earlier | 3 or 4 higher | percentage points | 2025-05 | United States | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000528\|Oil Markets 5:28]] |
+| [[US Gulf Coast\|Gulf Coast]] gasoline production against a year earlier | 3 or 4 higher | percentage points | 2025-05 | US Gulf Coast | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000528\|Oil Markets 5:28]] |
 | Dangote crude distillation capacity, as stated | 617,000 | barrels per day | 2025 | Nigeria | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000630\|Oil Markets 6:30]] |
 | [[Jet Fuel\|Jet fuel]] share of Dangote cargoes loaded in May | around 90 | percent | 2025-05 | Nigeria | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000630\|Oil Markets 6:30]] |
 | Dangote gasoline output, estimated | most likely under 200,000 | barrels per day | 2025-06 | Nigeria | Matthew Tracey-Cook | [[Oil Markets 2025-06-05 Atlantic gasoline heats up amid refinery shifts and US demand (Transcript)#^t000732\|Oil Markets 7:32]] |

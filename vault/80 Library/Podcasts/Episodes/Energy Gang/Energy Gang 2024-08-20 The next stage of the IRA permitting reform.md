@@ -107,7 +107,7 @@ It lays out the main objections to pairing clean and fossil permitting in one bi
 
 ## Mental Models
 
-- **Move the argument before the approval:** If people can object only after a permit is granted, every deadline looks like a denial of rights and every lawsuit looks like delay. Put participation before the decision and the later limits become easier to accept. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001510|Energy Gang 15:10]])
+- **Move the argument before the approval:** If many people can take part only after a project is approved, the fight turns to how long they have to oppose it. Put participation before the approval, repair the balance of power there, and then let approved projects move forward. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001510|Energy Gang 15:10]])
 - **Scarce removal goes to the hardest emissions:** Treat [[Carbon Removal|carbon removal]] as a limited resource. Each ton used on an emission that could have been avoided raises the total removal needed and leaves less for emissions with no alternative. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t004636|Energy Gang 46:36]])
 
 ## Predictions

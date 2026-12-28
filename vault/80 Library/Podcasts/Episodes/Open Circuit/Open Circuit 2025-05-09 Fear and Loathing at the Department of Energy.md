@@ -40,7 +40,7 @@ Stephen Lacey, [[Jigar Shah]] and Katherine Hamilton are joined by Latitude Medi
 
 ## Why It Matters
 
-It shows that federal energy lending depends on a specific skill, underwriting projects without fixed-price offtake, that took four years to hire and was leaving within months. The account is one-sided: Shah ran the loan office under Biden, Hamilton once worked at [[US Department of Energy|DOE]]'s renewable energy lab, Allsup relies on unnamed staff, and nobody from the administration speaks. Staff counts and loan statuses are a snapshot from early May 2025 and changed quickly, so check them against later records.
+It shows that federal energy lending depends on a specific skill, underwriting projects without fixed-price offtake, that took four years to hire and was leaving within months. The account is one-sided: Shah ran the loan office under Biden and is a clean energy investor, Hamilton once worked at [[US Department of Energy|DOE]]'s renewable energy lab, Allsup relies on unnamed staff, and nobody from the administration speaks. Staff counts and loan statuses are a snapshot from early May 2025 and changed quickly, so check them against later records.
 
 ## Episode Map
 
@@ -88,7 +88,7 @@ It shows that federal energy lending depends on a specific skill, underwriting p
   > Please remove the wind part of your application
 - Shah calls the [[Grain Belt Express]] probably the only transmission line ready to help [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]], both of which carry reliability warnings, and says he has heard talk of ending its conditional DOE commitment. (Jigar Shah, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003409|Open Circuit 34:09]]; opinion, medium confidence)
   > Grain Belt's probably the only transmission line ready to go right now
-- Uncertainty over whether the Loan Programs Office is open makes it very hard for geothermal developers to raise equity, because investors do not know where the senior debt for billions of dollars of projects would come from. (Jigar Shah, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003743|Open Circuit 37:43]]; mechanism, medium confidence)
+- Uncertainty over whether the Loan Programs Office is open makes it very hard for geothermal developers to raise money, because people do not know where the senior debt for billions of dollars of projects would come from. (Jigar Shah, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003743|Open Circuit 37:43]]; mechanism, medium confidence)
   > it is very hard to raise money because people don't know whether the loan programs office is open
 - Makers of grid hardware and other products that fit the administration's goals told Allsup they are holding off on US factory expansions and equipment purchases because they cannot tell what will happen to federal support. (Maeve Allsup, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004250|Open Circuit 42:50]]; fact, medium confidence)
   > They're holding off on planned factory expansions
@@ -100,6 +100,8 @@ It shows that federal energy lending depends on a specific skill, underwriting p
   > not a single one of the offices that project 2025 recommends eliminating were named as essential offices
 - Shah says [[GE Vernova]] will only debottleneck its South Carolina gas turbine plant and not build a new one, because it sees no clear federal plan for turbines; this is his reading of an earnings call. (Jigar Shah, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004740|Open Circuit 47:40]]; opinion, low confidence)
   > they're just going to debottleneck the gas turbine plant they have in South Carolina
+- Allsup says the people she talks to at DOE do not believe Energy Secretary [[Chris Wright]] is steering the department, and have no sense that he has the final say on much of anything. (Maeve Allsup, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004740|Open Circuit 47:40]]; fact, medium confidence)
+  > there is no sense that he has the final say on pretty much anything
 
 ## Numbers
 
@@ -120,21 +122,21 @@ It shows that federal energy lending depends on a specific skill, underwriting p
 
 ## Mental Models
 
-- **The relay from lab to scale:** Each [[US Department of Energy|DOE]] office covers one stage: ARPA-E for early ideas, the technology offices for testing, the demonstration and grid offices for first projects, the loan office for scale. Removing one stage strands what the earlier stages paid for. (Katherine Hamilton, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003743|Open Circuit 37:43]])
-- **Offtake decides the underwriting:** The difficulty of a public energy loan comes less from the technology than from who has promised to buy the output and at what price. A 20-year fixed contract is simple to lend against; a buyer who pays the market price is not. ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t001141|Open Circuit 11:41]])
-- **Leaders leave first, then everyone:** When pressure removes senior staff, the people below lose both direction and confidence, and further exits speed up. A target headcount set at the start can be overshot because nobody wants to be last on a sinking ship. (Maeve Allsup, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t002600|Open Circuit 26:00]])
+- **The relay from lab to scale:** Each [[US Department of Energy|DOE]] office covers one stage: ARPA-E for early ideas, the technology offices for testing, the demonstration and grid offices for first projects, the loan office for scale. (Katherine Hamilton, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003743|Open Circuit 37:43]])
+- **Offtake decides the underwriting:** How risky a public energy loan is depends on who has promised to buy the output and at what price. A 20-year fixed contract is simple to lend against; a buyer who pays the market price is not. ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t001141|Open Circuit 11:41]])
+- **Leaders leave first, then everyone:** When pressure removes senior staff, the people below lose both direction and confidence, and further exits speed up. People told her they did not want to be the only one left on a sinking ship. (Maeve Allsup, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t002600|Open Circuit 26:00]])
 
 ## Predictions
 
 - [ ] Congress will reject the president's [[US Department of Energy|DOE]] budget proposal, and the appropriations bills will reflect the priorities of members' own states and districts. (Katherine Hamilton, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004943|Open Circuit 49:43]])
   > I expect that Congress will say no
-- [ ] Clean energy will remain more than 90% of what is added to the US grid despite the cuts at DOE. ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004602|Open Circuit 46:02]])
+- [ ] Shah, a clean energy investor, thinks clean energy will still be more than 90% of what is added to the US grid despite the cuts at DOE. ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004602|Open Circuit 46:02]])
   > I still think we're going to be 90 plus% of everything that gets added to the grid
 
 ## Disagreements
 
 - **Whether [[US Department of Energy|DOE]]'s changes serve its stated priorities:** The administration removed or scared off the staff first and is only now working out its goals, which she calls ready, fire, aim. Against: [[Chris Wright|Secretary Wright]]'s testimony that the department will expand nuclear, the grid and [[Critical Mineral|critical minerals]] (Katherine Hamilton, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t002943|Open Circuit 29:43]])
-- **Lending for coal plants:** New coal power is not cheap, so it cannot be about affordability, and the purpose is unclear. Against: The president's executive order on using the loan office to rebuild coal plants ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003409|Open Circuit 34:09]])
+- **Lending for coal plants:** Rebuilt coal power is not cheap, so he is not sure that affordability is the aim, and the purpose is unclear. Against: The president's executive order on using the loan office to rebuild coal plants ([[Jigar Shah]], [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t003409|Open Circuit 34:09]])
 - **Tariffs as a manufacturing policy:** Tariffs that may be gone tomorrow are not a four-year strategy, and nobody has explained which tools a company should use to build a US factory. Against: Administration officials who present tariffs as the way to bring manufacturing back (Jigar Shah, [[Open Circuit 2025-05-09 Fear and Loathing at the Department of Energy (Transcript)#^t004122|Open Circuit 41:22]])
 
 ## Concepts

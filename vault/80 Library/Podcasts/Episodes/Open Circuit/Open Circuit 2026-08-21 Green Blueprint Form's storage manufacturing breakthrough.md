@@ -115,11 +115,6 @@ It is a first-hand account of what stands between a working battery cell and a f
 - **Keep your distance from the falling incumbent:** When the leading technology keeps getting cheaper, a challenger needs a cost target far enough below it that the incumbent's progress does not erase the advantage. (Mateo Jaramillo, [[Open Circuit 2026-08-21 Green Blueprint Form's storage manufacturing breakthrough (Transcript)#^t000723|Open Circuit 7:23]])
 - **Electrochemistry and manufacturing are one problem:** A new battery chemistry is not understood until it is made at relevant scale, throughput, yield and cost, so in his view it makes little sense to develop it in one place and produce it overseas. (Mateo Jaramillo, [[Open Circuit 2026-08-21 Green Blueprint Form's storage manufacturing breakthrough (Transcript)#^t001957|Open Circuit 19:57]])
 
-## Predictions
-
-- [ ] [[Form Energy]]'s iron-air system will get to the $20/kWh [[All-In Price|all-in cost]] it has targeted since its founding; the CEO says only that the company is headed towards it and gives no date. (Mateo Jaramillo, [[Open Circuit 2026-08-21 Green Blueprint Form's storage manufacturing breakthrough (Transcript)#^t000825|Open Circuit 8:25]])
-  > we feel is still very much the entitlement there that we're that we're headed towards
-
 ## Disagreements
 
 - **Where to manufacture a new battery:** A company still inventing its electrochemistry should own its production on site in the US, because developing here and making it overseas does not make sense. Against: The approach Pierpoint sees at other battery companies, which partner with manufacturing capacity in China (Mateo Jaramillo, [[Open Circuit 2026-08-21 Green Blueprint Form's storage manufacturing breakthrough (Transcript)#^t001854|Open Circuit 18:54]])

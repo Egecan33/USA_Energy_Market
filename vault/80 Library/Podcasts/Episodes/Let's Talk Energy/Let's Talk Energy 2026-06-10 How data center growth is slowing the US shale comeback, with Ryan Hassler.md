@@ -36,7 +36,7 @@ Noah Brenner asks what a modest US shale recovery would need from oilfield servi
 
 ## Why It Matters
 
-It describes a channel through which [[Data Center|data center]] power demand can slow oil and gas activity: competition for technicians, engines, chips and capital inside the same service companies. It also gives dated forecasts for rigs, frac fleets and service inflation that can be checked at the end of 2026. Patterson invests in production services and Rystad sells service cost data, so both have an interest in the topic.
+It describes a channel through which [[Data Center|data center]] power demand can slow oil and gas activity: competition for technicians and microchips, and for capital inside the same service companies. It also gives dated forecasts for rigs, frac fleets and service inflation that can be checked at the end of 2026. Patterson invests in production services and Rystad sells service cost data, so both have an interest in the topic.
 
 ## Episode Map
 
@@ -119,10 +119,10 @@ It describes a channel through which [[Data Center|data center]] power demand ca
 
 ## Mental Models
 
-- **Watch the back of the curve:** Producers with [[Capital Discipline|capital discipline]] respond to the price six to twelve months out, not to the prompt price. A spike that the curve does not carry forward brings announcements but little activity. (Ryan Hassler, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t001019|Let's Talk Energy 10:19]])
+- **Watch the back of the curve:** Producers with [[Capital Discipline|capital discipline]] respond to the price six to twelve months out, not to the prompt price. A spike that the curve does not carry forward gets a muted response. (Ryan Hassler, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t001019|Let's Talk Energy 10:19]])
 - **Oil against power for the same dollar:** A service company compares the return on reviving an idle frac fleet with the return on power equipment. When power pays more, oil producers have to offer a higher price to get capacity back. (Roe Patterson, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t001811|Let's Talk Energy 18:11]])
-- **Margin talk, utilization behavior:** Service companies say they will hold out for margin, but operating leverage pushes them to place one more unit. In a segment with low barriers to entry this tends to give back price gains. (Roe Patterson, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t002022|Let's Talk Energy 20:22]])
-- **Reactivation cost curve:** Equipment idled recently returns cheaply, and each further unit costs more. The size of the demand [[Signal Energy|signal]] therefore decides whether capacity or price adjusts first. (Ryan Hassler, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t001337|Let's Talk Energy 13:37]])
+- **Margin talk, utilization behavior:** Service companies say they will hold out for margin, but operating leverage pushes them to place one more unit. The related point that low barriers to entry in [[Hydraulic Fracturing|fracking]] have eroded margins in past cycles is Ryan Hassler's. (Roe Patterson, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t002022|Let's Talk Energy 20:22]])
+- **Reactivation cost curve:** Equipment idled recently returns cheaply, and each further unit costs more. Hassler puts that step at about 30 rigs. (Ryan Hassler, [[Let's Talk Energy 2026-06-10 How data center growth is slowing the US shale comeback, with Ryan Hassler (Transcript)#^t001337|Let's Talk Energy 13:37]])
 
 ## Predictions
 

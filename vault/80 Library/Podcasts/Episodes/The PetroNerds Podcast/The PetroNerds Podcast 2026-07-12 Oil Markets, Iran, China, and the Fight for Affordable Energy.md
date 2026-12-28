@@ -88,7 +88,7 @@ If Curtis is right about China, the cushion that kept prices down in 2026 was a 
   > the world demand was probably not 104 million barrels a day
 - Curtis puts Chinese oil demand somewhere between 13 and 16 million barrels a day, below the 17 million she attributes to the IEA and others, and suspects China also produces more than it reports. She cites no dataset. (Trisha Curtis, [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)#^t003341|The PetroNerds Podcast 33:41]]; number, low confidence)
   > It's not 17 million barrels a day, as the IEA and everyone contends
-- Iran was sending China about two million barrels a day before the war, and Curtis says trade data hid it by listing the barrels as exports from Malaysia or Oman. Her aside that Malaysia produces no crude is an overstatement. (Trisha Curtis, [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)#^t002828|The PetroNerds Podcast 28:28]]; fact, medium confidence)
+- Iran was sending China about two million barrels a day before the war, and Curtis says trade data hid it by listing the barrels as exports from Malaysia or Oman. (Trisha Curtis, [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)#^t002828|The PetroNerds Podcast 28:28]]; fact, medium confidence)
   > Iran was exporting two million barrels a day to to China
 - China exported over a million barrels a day of gasoline, diesel and [[Jet Fuel|jet fuel]] before the conflict and then cut that sharply; Curtis thinks it now releases cargoes case by case where it gains leverage. (Trisha Curtis, [[The PetroNerds Podcast 2026-07-12 Oil Markets, Iran, China, and the Fight for Affordable Energy (Transcript)#^t003135|The PetroNerds Podcast 31:35]]; number, medium confidence)
   > they were exporting over a million barrels a day of refined product pre-conflict
@@ -204,6 +204,7 @@ If Curtis is right about China, the cushion that kept prices down in 2026 was a 
 
 ## Open Questions
 
+- Curtis says in passing that Malaysia produces no crude. Is that right, and how much of the crude recorded as Malaysian exports to China is Iranian?
 - What evidence, such as satellite tank data, would separate a Chinese stock draw from a pause in stockpiling?
 - At what price and pace will the US and its allies refill their strategic reserves, and will that hold up prices as Curtis expects?
 - When will China return to the crude market, and how many barrels a day would it take back?

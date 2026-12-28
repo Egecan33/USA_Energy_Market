@@ -35,7 +35,7 @@ Joel Hanley and three [[S&P Global Commodity Insights|Platts]] colleagues discus
 
 ## Why It Matters
 
-It shows how to read an [[OPEC+]] announcement: subtract the output the group was already failing to produce, then ask which grade of crude is lost. The answer here, mostly sour barrels, explains why Asian and Mediterranean refiners feel a cut more than the headline price suggests. The speakers work for the agency that publishes several of the price assessments they quote.
+It shows how to read an [[OPEC+]] announcement: check how far the group already produces below its caps, then ask which grade of crude is lost. The answer here, mostly sour barrels, is why Asian refiners were expected to face the most competition and why European sour supply, already tight, was a worry. The speakers work for the agency that publishes several of the price assessments they quote.
 
 ## Episode Map
 
@@ -102,10 +102,11 @@ It shows how to read an [[OPEC+]] announcement: subtract the output the group wa
 | Urals discount to [[ICE Brent Futures\|ICE Brent]], delivered to northeast China | around 10 | $/bbl | 2023-04 | China | Luke Stuart | [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t000738\|Oil Markets 7:38]] |
 | Iraqi and Kurdish crude lost to the Mediterranean when Turkey stopped exports, stated without a time unit | around 450,000 | barrels | 2023-03 | Mediterranean | Luke Stuart | [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t001109\|Oil Markets 11:09]] |
 | US crude exports to Europe | about 1.8 | million b/d | 2023 | Europe | Joel Hanley | [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t001109\|Oil Markets 11:09]] |
+| Share of the announced cuts from Saudi Arabia and Russia together | around 1 | million b/d | 2023-04-02 | OPEC+ | Joel Hanley | [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t000000\|Oil Markets 0:00]] |
 
 ## Mental Models
 
-- **Announced cut against real cut:** A quota cut removes oil only if the country was producing at its quota. Take the announced figure, subtract the output already missing, and use the rest to judge the effect on supply. (Rosemary Griffin, [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t001323|Oil Markets 13:23]])
+- **Announced cut against real cut:** A quota cut removes oil only if the country was producing at its quota. Set the announced figure beside the output already missing before judging the effect on supply. Griffin gives both figures but no formula; the rule is inferred from them. (Rosemary Griffin, [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t001323|Oil Markets 13:23]])
 - **Ask which grade is lost:** Crudes are not interchangeable for a refinery. A cut that falls mostly on sour barrels tightens sour grades and hits the refiners set up to run them, even if total supply changes less. (Luke Stuart, [[Oil Markets 2023-04-05 OPEC+ oil production cuts shake oil markets (Transcript)#^t000632|Oil Markets 6:32]])
 
 ## Predictions

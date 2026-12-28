@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> New [[American Clean Power Association|American Clean Power]] chair David Carroll says federal permitting blocks that reach private land and the pulling of issued permits hurt the industry more than losing tax credits, and asks for technology-neutral rules.
+> New [[American Clean Power Association|American Clean Power]] chair David Carroll says federal steps that block permits, even on private land, threaten the industry more than losing tax credits, calls pulling issued permits dangerous, and asks for technology-neutral rules.
 
 [[POLITICO Energy]] · 2026-02-23 · Guests: [[David Carroll]] (Chair of the Board, American Clean Power Association; chief executive of [[ENGIE]] North America, American Clean Power Association) · [Listen](https://traffic.megaphone.fm/POLL7559853575.mp3?updated=1771614021) · [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)|Transcript]]
 
@@ -39,7 +39,7 @@ Kelsey Tamborrino interviews David Carroll on his first day as chair of the [[Am
 
 ## Why It Matters
 
-It shows how the main US clean power lobby ranked its problems in early 2026: permitting and legal certainty first, tax credits second. For developers the practical [[Signal Energy|signal]] is the redesign of projects to avoid any federal approval. For everyone who holds a federal permit, the dispute over withdrawn [[Offshore Wind Power|offshore wind]] permits tests whether a completed approval can be relied on. The figures are advocacy numbers given without sources.
+It shows how the main US clean power lobby ranked its problems in early 2026: permitting and legal certainty first, tax credits second. For developers the practical [[Signal Energy|signal]] is the redesign of projects to need as little federal approval as possible. For everyone who holds a federal permit, the dispute over withdrawn [[Offshore Wind Power|offshore wind]] permits tests whether a completed approval can be relied on. The figures are advocacy numbers given without sources.
 
 ## Episode Map
 
@@ -60,8 +60,8 @@ It shows how the main US clean power lobby ranked its problems in early 2026: pe
   > 27 of the 69 impact private lands, which is really unprecedented
 - The US clean power lobby ranks permitting blocks above the loss of tax credits: Carroll says the industry can work with the new tax policy, while federal steps on bird and aviation approvals stop projects even on private land. (David Carroll, [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)#^t001354|POLITICO Energy 13:54]]; opinion, high confidence)
   > It's really the other direct actions to stop the ability to permit projects on private land
-- Developers are pausing projects and redesigning others to avoid needing any federal approval, because defense mitigation agreements and wildlife reviews have stalled without explanation. (David Carroll, [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)#^t002031|POLITICO Energy 20:31]]; fact, high confidence)
-  > working to redesign projects so that we don't have the [[Federal Permitting Nexus|federal nexus]] as much as possible
+- Developers are pausing projects and redesigning others to avoid a [[Federal Permitting Nexus|federal nexus]] as much as possible, because defense mitigation agreements and wildlife reviews have stalled without explanation. (David Carroll, [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)#^t002031|POLITICO Energy 20:31]]; fact, high confidence)
+  > working to redesign projects so that we don't have the federal nexus as much as possible
 - Withdrawing permits that were already issued puts any industry with federal approvals at risk, offshore oil and gas included. Many of the [[Offshore Wind Power|offshore wind]] leases were signed in the first Trump administration, and companies have invested hundreds of millions to billions of dollars. (David Carroll, [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)#^t001608|POLITICO Energy 16:08]]; opinion, medium confidence)
   > an administration that goes back and pulls a permit, and many of these leases actually were signed in the first Trump administration
 - Carroll separates two government choices: ending future offshore wind leasing, which he calls perfectly acceptable, and reversing valid permits, which he does not accept. (David Carroll, [[POLITICO Energy 2026-02-23 The American Clean Power Association’s playbook for Trump (Transcript)#^t001714|POLITICO Energy 17:14]]; opinion, high confidence)
@@ -139,7 +139,6 @@ It shows how the main US clean power lobby ranked its problems in early 2026: pe
 - [[National Environmental Policy Act]] (law)
 - [[One Big Beautiful Bill Act]] (law)
 - American Petroleum Institute (organization)
-- [[Google-Intersect Acquisition]] (event)
 
 ## Referenced Sources
 

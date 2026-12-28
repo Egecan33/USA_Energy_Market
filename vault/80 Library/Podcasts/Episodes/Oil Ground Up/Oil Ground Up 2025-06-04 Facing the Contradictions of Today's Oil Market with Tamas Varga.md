@@ -106,7 +106,7 @@ It gives a clear method for a market where spreads and prices disagree: read tim
 
 ## Mental Models
 
-- **Two markets in one curve:** Treat time spreads as the vote of physical traders on today's supply and flat price as the vote of financial investors on the future. When they disagree, both can be right about their own horizon. (Tamas Varga, [[Oil Ground Up 2025-06-04 Facing the Contradictions of Today's Oil Market with Tamas Varga (Transcript)#^t002044|Oil Ground Up 20:44]])
+- **Two markets in one curve:** Treat time spreads as the vote of physical traders on today's supply and flat price as the vote of financial investors on the future. Varga offers this as a possible reason why the two diverged in 2025. (Tamas Varga, [[Oil Ground Up 2025-06-04 Facing the Contradictions of Today's Oil Market with Tamas Varga (Transcript)#^t002044|Oil Ground Up 20:44]])
 - **Compare the call, not the level:** When agencies disagree on absolute balances, ask whether each expects the need for [[OPEC+]] oil to grow from last year. If none does and output rises, stocks should grow faster or fall more slowly than last year, whichever level is right. (Tamas Varga, [[Oil Ground Up 2025-06-04 Facing the Contradictions of Today's Oil Market with Tamas Varga (Transcript)#^t003958|Oil Ground Up 39:58]])
 - **Market share leads to stocks, stocks lead to price:** Follow the chain: a producer that targets share must raise output, output loosens the balance, a loose balance raises stocks, and stocks pull prices down. (Tamas Varga, [[Oil Ground Up 2025-06-04 Facing the Contradictions of Today's Oil Market with Tamas Varga (Transcript)#^t002927|Oil Ground Up 29:27]])
 

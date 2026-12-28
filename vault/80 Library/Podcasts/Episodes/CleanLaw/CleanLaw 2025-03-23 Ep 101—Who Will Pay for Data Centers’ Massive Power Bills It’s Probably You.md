@@ -30,7 +30,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Ari Peskoe and Eliza Martin of Harvard argue that secret utility contracts, state cost allocation and regional transmission rules can move [[Data Center|data center]] costs and risks onto other ratepayers, though the size cannot be seen.
+> Ari Peskoe and Eliza Martin of Harvard argue that secret utility contracts, state cost allocation and regional transmission rules can move [[Data Center|data center]] costs and risks onto other ratepayers, though the size is very hard to measure.
 
 [[CleanLaw]] · 2025-03-23 · Guests: [[Eliza Martin]] (Legal fellow, Environmental and Energy Law Program, Harvard Law School), [[Ari Peskoe]] (Director, Electricity Law Initiative; host and co-author, Harvard Law School) · [Listen](https://soundcloud.com/user-995691545/who-will-pay-for-data-centers-massive-power-bills-its-probably-you) · [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)|Transcript]]
 
@@ -71,7 +71,7 @@ The episode turns a general worry about data centers and bills into specific pla
   > Duke had come up with a plan to shift the costs of that discount to other Duke rate payers
 - [[Special Contract|Special contracts]] were meant for large customers who could use [[Effective Spare Capacity|spare capacity]] and so lower costs for everyone; data centers are so big that a utility must build to serve them, and any loss on the deal can be moved to captive customers. (Eliza Martin, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001421|CleanLaw 14:21]]; mechanism, medium confidence)
   > there's no way for a utility to serve these customers without having to build out their infrastructure
-- The size of any data center subsidy cannot be measured, because utilities claim confidentiality for special contracts and regulators in some states release them fully blacked out or without prices and load. (Eliza Martin, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001639|CleanLaw 16:39]]; fact, high confidence)
+- The size of any data center subsidy is very hard to measure, because utilities claim confidentiality for special contracts and regulators in some states release them fully blacked out or without prices and load. (Eliza Martin, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001639|CleanLaw 16:39]]; fact, high confidence)
   > we know that these exist, but it's really difficult to measure the wealth subsidy that's sort of being offered
 - [[Entergy]] planned more than 2 GW of gas-fired plants in Louisiana for a [[Meta Platforms|Meta]] data center, about twice New Orleans's peak summer demand, and took the position that it did not have to file the Meta contract with state regulators. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001851|CleanLaw 18:51]]; fact, high confidence)
   > Entergy has taken the position that it does not have to file this contract with the [[Public Utility Commission|public service commission]]
@@ -87,10 +87,14 @@ The episode turns a general worry about data centers and bills into specific pla
   > if data centers are paying for part of the regional transmission system, then perhaps that means the rest of us can pay somewhat less
 - Regulators should stop approving special contracts for data centers and use open tariff proceedings, even though a tariff case still leaves a fight over cost allocation. (Eliza Martin, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t002850|CleanLaw 28:50]]; opinion, medium confidence)
   > Get rid of special contracts for data centers
+- A Mississippi law passed in 2024 to attract a $15 billion [[Amazon]] data center says explicitly that regulators have no authority to review the contract between Entergy and Amazon. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t002953|CleanLaw 29:53]]; fact, high confidence)
+  > the legislature says explicitly in the law that regulators have no authority to review the contract
 - Requiring data centers to buy from independent generators would keep ratepayers out of the deal, because the two companies would divide the cost and risk between them; utilities still dominate generation in about 35 states and resist this. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t003055|CleanLaw 30:55]]; opinion, medium confidence)
   > we can protect consumers by requiring the data centers to sign contracts with a generation company that completely takes consumers out of the contract
 - A study for Virginia's legislature found that data centers were roughly covering their costs so far, but projected that this would stop being true as growth continues and that other customers would start to subsidize them. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t003314|CleanLaw 33:14]]; fact, medium confidence)
   > so far the data centers were paying for their energy costs, but they projected that that was no longer going to hold true in the immediate future
+- Peskoe argues that easy profits from data centers give utilities another reason to delay reforms they already disfavor, such as technologies that get more out of the existing grid and better links between utility systems, because their business model rewards large capital projects. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t003524|CleanLaw 35:24]]; opinion, medium confidence)
+  > it's just another reason to kick the can down the road on some of these hard to achieve reforms
 
 ## Numbers
 
@@ -112,8 +116,8 @@ The episode turns a general worry about data centers and bills into specific pla
 ## Mental Models
 
 - **Follow the discount:** When a regulated monopoly gives one customer a cheap deal, ask where the shortfall goes. If the utility can recover total costs from customers who cannot leave, a discount for a mobile customer becomes a charge on the captive ones. ([[Ari Peskoe]], [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t000904|CleanLaw 9:04]])
-- **Cost transfer and risk transfer:** A deal can be fair on price and still harm others if they carry the loss when the customer leaves or uses less than planned. Check exit terms and minimum payments, not only the rate. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001851|CleanLaw 18:51]])
-- **The regulator as a veto point:** A commission that rules on one contract may in practice be asked to block an investment the governor has promoted. That pressure helps explain why review can be light even when the law allows more. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001111|CleanLaw 11:11]])
+- **Cost transfer and risk transfer:** A deal can be fair on price and still harm others if they carry the loss when the customer leaves or uses less than planned. In the Louisiana example the open question is who holds that risk, because the contract terms are unknown. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001851|CleanLaw 18:51]])
+- **The regulator as a veto point:** A commission that rules on one contract may in practice be asked to block an investment the governor has promoted. That political momentum may give utilities some extra leeway. (Ari Peskoe, [[CleanLaw 2025-03-23 Ep 101—Who Will Pay for Data Centers’ Massive Power Bills It’s Probably You (Transcript)#^t001111|CleanLaw 11:11]])
 
 ## Predictions
 

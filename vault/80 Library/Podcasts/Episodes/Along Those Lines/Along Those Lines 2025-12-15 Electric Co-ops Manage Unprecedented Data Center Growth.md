@@ -87,7 +87,7 @@ Some requests could double or triple a co-op's peak, so a single project can res
   > They wanted it in six months, and they wanted it to all be powered by renewable generation
 - Because data centers need fewer workers than traditional industrial projects, rural communities that usually lose projects over workforce size can compete for them, with local tax revenue rather than jobs as the main gain. (JD Lowery, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t002749|Along Those Lines 27:49]]; mechanism, medium confidence)
   > because there's less numbers needed and going back to the workforce need
-- Two or three Indiana counties shut down votes on data center projects that would have been significant, some of them in Wabash Valley members' territory. (Jeff Conrad, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t002958|Along Those Lines 29:58]]; fact, high confidence)
+- Two or three Indiana counties shut down potential data center projects that would have been significant, some of them in Wabash Valley members' territory. The transcript is garbled here ("potential votes that were going to come in"), so what exactly was stopped is uncertain. (Jeff Conrad, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t002958|Along Those Lines 29:58]]; fact, medium confidence)
   > We've seen two or three counties within the state of Indiana where they've center kind of shut down potential votes
 - Arkansas is due to lose two coal plants with about 3,500 MW, shared among several owners, in 2028 and 2030, although Lowery says their useful life runs through 2045. (JD Lowery, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t003200|Along Those Lines 32:00]]; fact, high confidence)
   > we're losing two coal fired facilities in 2028 2030 and that's about 3500 megawatts of generation being lost
@@ -95,6 +95,12 @@ Some requests could double or triple a co-op's peak, so a single project can res
   > It allows them to finance it during the construction rather than when the project is completed
 - Arkansas Electric set up a power intensive user process for requests of 50 MW or more that requires a deposit, because planners were spending large amounts of time on projects that were not serious. (JD Lowery, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t003524|Along Those Lines 35:24]]; mechanism, high confidence)
   > They have to pay uh a deposit as part of that process
+- Wabash Valley Power Alliance had secured one very significant [[Computational Load|data center load]] by December 2025, under a non-disclosure agreement and not yet publicly announced. (Jeff Conrad, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t001404|Along Those Lines 14:04]]; fact, high confidence)
+  > we have secured one large load in particular, a data center. We are under an NDA
+- By December 2025 no data center had yet located in Arkansas co-op territory, though one or two had in the state, according to Lowery. (JD Lowery, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t002857|Along Those Lines 28:57]]; fact, high confidence)
+  > we have not had a data centered land just yet in co-op territory
+- Lowery calls supply chain problems for transmission equipment, such as switchgear and breakers, one of the biggest obstacles for his co-op and many utilities, and says incentives for domestic production could cut lead times. (JD Lowery, [[Along Those Lines 2025-12-15 Electric Co-ops Manage Unprecedented Data Center Growth (Transcript)#^t003423|Along Those Lines 34:23]]; opinion, medium confidence)
+  > one of the biggest hangups for us in a lot of utilities is the supply chain issues that we're finding for transmission equipment
 
 ## Numbers
 
@@ -175,3 +181,4 @@ Some requests could double or triple a co-op's peak, so a single project can res
 - What share of [[Data Center|data center]] customers accept [[Interruptible Transportation|interruptible service]], and how often would they be interrupted?
 - Will Arkansas co-ops use the construction-period cost recovery that Act 373 allows?
 - Do existing co-op members see lower or steadier rates after a data center connects, as the guests expect?
+- What did the two or three Indiana counties stop: projects, loads or votes? The transcript of Conrad's sentence is garbled.

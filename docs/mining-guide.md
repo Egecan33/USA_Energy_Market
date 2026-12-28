@@ -147,8 +147,8 @@ matter to the source. Passing mentions do not count.
 The gate only proves that a quote exists. Before you call an extraction finished, compare the
 one-liner, the summary, `why_it_matters`, every prediction, every mental model and every
 high-confidence claim with the source, word by word. On 2026-12-28 a full second reading of 112
-episodes mined without this step found 66 serious errors; 42 random episodes mined with it had
-one. Nearly all were of these kinds:
+episodes mined without this step found 66 serious errors; 872 episodes mined with it had 51. So
+the step helps and does not replace a second reader. Nearly all errors were of these kinds:
 
 - Certainty added: the source says "may", "many" or "no decision yet", the extraction says
   "will", "most" or "decided". Plans and preliminary agreements written as done deals.

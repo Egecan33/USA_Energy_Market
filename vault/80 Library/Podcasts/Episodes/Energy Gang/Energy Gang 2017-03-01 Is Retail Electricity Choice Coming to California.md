@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> In March 2017 [[California Public Utilities Commission|CPUC]] president Michael Picker said Californians were already leaving utility supply through solar, community programs and storage, so the state should discuss [[Retail Choice|retail choice]] before it arrives unplanned.
+> In March 2017 [[California Public Utilities Commission|CPUC]] president Michael Picker said technology and commodity renewable power were already drawing customer load away from California's utilities, so the state should discuss [[Retail Choice|retail choice]] before it arrives unplanned.
 
 [[Energy Gang]] · 2017-03-01 · Guests: [[Michael Picker]] (President, California Public Utilities Commission) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9b8a861e-249a-47b5-a19e-37803b290b09.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2017-03-01 Is Retail Electricity Choice Coming to California (Transcript)|Transcript]]
 

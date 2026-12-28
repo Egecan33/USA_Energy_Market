@@ -106,7 +106,7 @@ It shows how a leading climate campaigner now frames the case: price, speed and 
 
 ## Mental Models
 
-- **Technology against commodity:** A manufactured technology gets cheaper as more is built; an extracted commodity gets harder to reach over time. When the two compete, the technology's price keeps moving in one direction, so timing matters more than direction. (Bill McKibben, [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t001136|Energy Capital Podcast 11:36]])
+- **Technology against commodity:** A manufactured technology gets cheaper as more is built; an extracted commodity gets harder to reach over time. When the two compete, the technology's price keeps moving in one direction. (Bill McKibben, [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t001136|Energy Capital Podcast 11:36]])
 - **The Costco of energy, not the Whole Foods:** People still see clean energy as nice but pricey. Presenting it as cheap, sold in bulk and on the shelf changes who listens and which arguments are needed. (Bill McKibben, [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t003516|Energy Capital Podcast 35:16]])
 - **Economics gives the direction, physics gives the deadline:** Cost may settle an energy transition in the end, but a physical deadline makes the pace count. That is why delay from permitting or politics is a real cost even if the destination is certain. (Bill McKibben, [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t003516|Energy Capital Podcast 35:16]])
 

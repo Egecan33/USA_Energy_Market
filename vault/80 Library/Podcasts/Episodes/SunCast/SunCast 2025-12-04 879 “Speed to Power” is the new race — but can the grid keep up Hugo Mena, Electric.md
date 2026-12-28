@@ -35,7 +35,7 @@ updated: '2026-12-28'
 
 Nico Johnson talks on a live stage with Hugo Mena, chief growth officer of Electric Power Engineers (EPE), a consultancy that sells [[Interconnection|interconnection]] and grid design work to developers, utilities and data centers. Mena says [[Speed to Power|speed to power]] is what sets [[Data Center|data center]] companies apart today. His firm's approach has three steps. First find the location where the utility can connect the load with the least effect on the system. If the grid can supply only part of the need, add generation behind the meter. If there is no capacity, pair the data center with generation developers and build an isolated [[Microgrid|microgrid]], which may connect to the grid three to five years later.
 
-Johnson worries that fast builders will create assets that cannot be financed or connected later. Mena accepts that this could happen but expects most large users to want a grid connection in the long run, so EPE designs isolated systems to [[Federal Energy Regulatory Commission|FERC]], [[North American Electric Reliability Corporation|NERC]] and system operator requirements from the start. He explains his phrase best available electron: it may be neither the cleanest nor the cheapest, but the one that can be online first, combined with others to run [[Around-the-Clock Strip|around the clock]]. Storage is quicker to build than gas plants, gas is needed, and nuclear is still at pilot stage for the next three to five years.
+Johnson worries that fast builders will create assets that cannot be financed or connected later. Mena accepts that this could happen but believes that data centers in a hurry still aim for a grid connection in the long run, so EPE designs isolated systems to [[Federal Energy Regulatory Commission|FERC]], [[North American Electric Reliability Corporation|NERC]] and system operator requirements from the start. He explains his phrase best available electron: it may be neither the cleanest nor the cheapest, but the one that can be online first, combined with others to run [[Around-the-Clock Strip|around the clock]]. Storage is quicker to build than gas plants, gas is needed, and nuclear is still at pilot stage for the next three to five years.
 
 His advice is to developers to use tax incentives now but plan for 2029 and later, to utilities to get more from existing lines while building new ones, and to investors to fund wind, solar and storage while preparing for a market without credits.
 
@@ -78,22 +78,24 @@ The order of steps is a compact picture of how [[Large Load|large loads]] are be
   > also be thinking about what's coming, you know, 2029, 30 and beyond
 - Mena advises utilities to use [[Grid-Enhancing Technology|grid-enhancing technologies]] to get the maximum from existing assets while planning and building new transmission lines. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t001043|SunCast 10:43]]; opinion, medium confidence)
   > allow us to utilize the existing assets uh to their maximum capacity
+- Mena advises companies that scale energy projects to spread their portfolio across regions to find the best ones. He credits his own firm's growth to diversified services and client types, which carried it through ups and downs in single industries. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t001415|SunCast 14:15]]; opinion, medium confidence)
+  > think about the different regions that you can play, diversify your portfolio
 
 ## Numbers
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Time before an isolated [[Data Center\|data center]] [[Microgrid\|microgrid]] might connect to the grid | 3 to 5 | years | 2025 | United States | Hugo Mena | [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000205\|SunCast 2:05]] |
+| Time before an isolated [[Data Center\|data center]] [[Microgrid\|microgrid]] might connect to the grid | 3 to 5 | years | 2025 |  | Hugo Mena | [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000205\|SunCast 2:05]] |
 | [[Capacity Factor\|Capacity factor]] of hybrid renewable systems, quoted from an earlier guest | 70 percentile range | percent | 2025 |  | Nico Johnson | [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000628\|SunCast 6:28]] |
 
 ## Mental Models
 
-- **Best available electron:** When a customer values time most, rank supply options by how soon they can deliver, then blend them for round-the-clock output. Cost and carbon become second-order criteria until the load is served. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000525|SunCast 5:25]])
-- **Build isolated, design connected:** Treat an off-grid system as a first phase. Meeting grid rules at the design stage keeps the option of connecting later and avoids an asset that no operator will accept. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000415|SunCast 4:15]])
+- **Best available electron:** When a customer values time most, rank supply options by how soon they can deliver, then blend them for round-the-clock output. The result may be neither the cleanest nor the cheapest source. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000525|SunCast 5:25]])
+- **Build isolated, design connected:** Treat an off-grid system as a first phase. Meeting grid rules at the design stage keeps the option of connecting later, which Mena says would give the [[Data Center|data center]] a more resilient power supply. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000415|SunCast 4:15]])
 
 ## Predictions
 
-- [ ] Nuclear pilot projects will be installed in the US in the three to five years after late 2025. **Deadline:** 2030. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000628|SunCast 6:28]])
+- [ ] Nuclear pilot projects will be installed in the three to five years after late 2025. **Deadline:** 2030. (Hugo Mena, [[SunCast 2025-12-04 879 “Speed to Power” is the new race — but can the grid keep up Hugo Mena, Electric (Transcript)#^t000628|SunCast 6:28]])
   > projects that are gonna be installed in the next, let's say, three to five years
 
 ## Disagreements

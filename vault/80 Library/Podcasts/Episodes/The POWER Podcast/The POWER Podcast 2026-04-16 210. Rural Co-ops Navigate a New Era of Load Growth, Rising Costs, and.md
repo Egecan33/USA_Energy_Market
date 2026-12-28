@@ -82,6 +82,10 @@ Co-ops serve 42 million people, and their position on data centers is conditiona
   > it's going to come to a point where there isn't a deal, and the answer's going to be no
 - Roughly 200 US electric co-ops now sell broadband, because they already invest in fiber networks for their electric systems and for-profit companies do not find it worthwhile to serve sparse areas. (Jim Matheson, [[The POWER Podcast 2026-04-16 210. Rural Co-ops Navigate a New Era of Load Growth, Rising Costs, and (Transcript)#^t002115|The POWER Podcast 21:15]]; fact, high confidence)
   > we have roughly 200 of our members across the country are now in the broadband business
+- Matheson says he has heard of no shortage of access to capital for electric cooperatives. They fund projects with debt, and he says the capital markets recognize their stability and creditworthiness. (Jim Matheson, [[The POWER Podcast 2026-04-16 210. Rural Co-ops Navigate a New Era of Load Growth, Rising Costs, and (Transcript)#^t001223|The POWER Podcast 12:23]]; opinion, medium confidence)
+  > I have heard no indication of any shortage of access to capital for electric cooperatives
+- Matheson sees real bipartisan consensus in Congress in 2026 to do something about [[Permitting Reform|permitting reform]], which he says was not the case in the past. (Jim Matheson, [[The POWER Podcast 2026-04-16 210. Rural Co-ops Navigate a New Era of Load Growth, Rising Costs, and (Transcript)#^t001536|The POWER Podcast 15:36]]; opinion, medium confidence)
+  > I see real consensus in Congress in a bipartisan way to do something about permitting reform
 
 ## Numbers
 

@@ -110,10 +110,10 @@ It is a clear record of how Senate rules shape energy policy: a mandate becomes 
 
 ## Predictions
 
-- [ ] The [[Budget Reconciliation|reconciliation bill]] carrying the clean electricity program will be settled within about two and a half months of July 21, 2021, since it needs to pass before the end of September. **Deadline:** 2021-10. (Jesse Jenkins, [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work (Transcript)#^t004201|Interchange Recharged 42:01]])
+- [ ] The [[Budget Reconciliation|reconciliation bill]] carrying the clean electricity program will be settled within about two and a half months of July 21, 2021, since it needs to pass before the end of September. **Deadline:** 2021-09-30. (Jesse Jenkins, [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work (Transcript)#^t004201|Interchange Recharged 42:01]])
   > So this is gonna happen really in the next two and a half months
 - [ ] If the clean electricity policy is not passed in 2021, the United States is unlikely to achieve its 2030 emissions reduction goals. **Deadline:** 2030. (Jesse Jenkins, [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work (Transcript)#^t003856|Interchange Recharged 38:56]])
-  > If we don't win and we don't move this policy forward this year, it is unlikely that we're gonna move
+  > it is unlikely that we're gonna move, uh, we're gonna achieve the overall um, you know, emissions reduction goals by 2030
 - [ ] A large clean energy tax credit package, probably on the order of a couple hundred billion dollars, will be part of the final reconciliation bill. (Jesse Jenkins, [[Interchange Recharged 2021-07-22 How Biden's Clean Electricity Standard Might Work (Transcript)#^t001218|Interchange Recharged 12:18]])
   > So there will be some big tax credit policy
 

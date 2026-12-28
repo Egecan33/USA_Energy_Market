@@ -72,7 +72,7 @@ It shows how one mid-size solar owner reacted to policy uncertainty in early 202
   > We're generally not getting too involved in the development of new projects that include storage outside of California or Hawaii
 - Projects about ten years old with a 20-year or longer power contract can be repowered: if the contract price is good enough, new high-efficiency modules yield more energy for the rest of the term. (Robb Jetty, [[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)#^t002440|Solar Maverick Podcast 24:40]]; mechanism, medium confidence)
   > depending on the value of that [[Power Purchase Agreement|PPA]] you can actually within the economics make upgrades to the system through new modules
-- A second kind of [[Wind Repowering|repowering]] is distressed assets, often left behind by failed companies, where repairing trackers, inverters or transformers returns a project to intended output. (Robb Jetty, [[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)#^t002626|Solar Maverick Podcast 26:26]]; mechanism, medium confidence)
+- A second kind of [[Wind Repowering|repowering]] is distressed assets, in an industry where companies have come and gone, where repairing trackers, inverters or transformers returns a project to intended output. (Robb Jetty, [[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)#^t002626|Solar Maverick Podcast 26:26]]; mechanism, medium confidence)
   > fix that equipment be it trackers or inverters or you know transformers
 - Jetty expects New York's solar market to stay strong despite saturation in [[Community Solar|community solar]], because the state still has a long way to go to meet its [[Renewable Portfolio Standard|renewable portfolio standard]]. (Robb Jetty, [[Solar Maverick Podcast 2025-07-24 SMP 224 How REC Solar Is Navigating Market Uncertainty, Load Growth (Transcript)#^t002835|Solar Maverick Podcast 28:35]]; forecast, medium confidence)
   > there's actually a large amount of headway still to meeting their overall RPS goals
@@ -136,5 +136,5 @@ It shows how one mid-size solar owner reacted to policy uncertainty in early 202
 ## Open Questions
 
 - How much more does [[Wind Repowering|repowering]] a ten-year-old project produce, and at what cost per watt?
-- How did the July 2025 federal tax credit changes affect [[Renewable Energy Certificate|REC]] Solar's greenfield plans?
+- What did federal tax policy after the March 2025 recording do to [[Renewable Energy Certificate|REC]] Solar's greenfield plans?
 - How large is the time advantage of a 20 MW over a 200 MW project in [[PJM Interconnection|PJM]]'s queue?

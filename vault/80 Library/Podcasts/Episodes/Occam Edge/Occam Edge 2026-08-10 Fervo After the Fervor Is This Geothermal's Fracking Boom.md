@@ -90,6 +90,8 @@ It gives a short watch list for judging [[Enhanced Geothermal System|enhanced ge
   > if your drilling crews perform brilliantly and finish the wells early, but the grid connection is delayed by two years
 - The hosts say the remaining risk for enhanced geothermal has largely moved from the deep subsurface to surface project management, although their own watch list still includes heat decline, water loss and basin geology. (Unclear speaker, [[Occam Edge 2026-08-10 Fervo After the Fervor Is This Geothermal's Fracking Boom (Transcript)#^t001944|Occam Edge 19:44]]; opinion, low confidence)
   > The residual risk for EGS has largely migrated out of the deep subsurface and into surface-level project management
+- Enhanced geothermal borrows the tools of [[Hydraulic Fracturing|fracking]] and could meet the same public backlash over heavy water use and induced seismicity. The hosts leave open whether clean power will change that reaction. (Unclear speaker, [[Occam Edge 2026-08-10 Fervo After the Fervor Is This Geothermal's Fracking Boom (Transcript)#^t002147|Occam Edge 21:47]]; opinion, medium confidence)
+  > to the induced seismicity, the minor man-made earthquakes triggered by injecting high pressure fluids deep underground
 
 ## Numbers
 

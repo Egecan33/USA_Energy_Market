@@ -53,7 +53,7 @@ It gives a way to sort arguments over [[Liquefied Natural Gas|LNG]] exports by a
 
 ## Key Claims
 
-- There is no single industry view on the [[2024 LNG Permit Pause|2024 LNG permit pause]]: US gas buyers, owners of existing [[Liquefied Natural Gas|LNG]] permits and competing exporters gain from it, while gas buyers in Europe and Asia lose. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t000108|Super-Spiked Podcast 1:08]]; mechanism, medium confidence)
+- There is no single industry view on the [[2024 LNG Permit Pause|2024 LNG permit pause]]: US gas buyers, owners of existing [[Liquefied Natural Gas|LNG]] permits and competing exporters may welcome it, while gas buyers in Europe and Asia may not. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t000108|Super-Spiked Podcast 1:08]]; mechanism, medium confidence)
   > There's no such thing as a singular industry view.
 - The effect of the LNG permit pause on Europe is overstated, because Europe's long-term gas demand is almost certainly falling and Russian gas could return, which makes Europe a weak basis for major LNG spending. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t000210|Super-Spiked Podcast 2:10]]; opinion, medium confidence)
   > there are real questions on what is long-term European gas demand. It's almost certainly headed down.
@@ -71,7 +71,7 @@ It gives a way to sort arguments over [[Liquefied Natural Gas|LNG]] exports by a
   > it can often be that lowest common denominator that does set the image
 - Displacing coal in India, China and Southeast Asia is the goal that could unite climate and energy supporters, using LNG, nuclear and renewables; Murti says he does not mean US coal plants. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t001045|Super-Spiked Podcast 10:45]]; opinion, medium confidence)
   > I'm not talking about US coal plants, I'm talking about India, China, and the rest of Southeast Asia
-- Saudi Arabia stopped a plan to raise oil capacity from 12 to 13 million barrels a day, but Murti's view is that its real sustainable capacity is about 10.5 million, the most it has sustained. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t001255|Super-Spiked Podcast 12:55]]; number, medium confidence)
+- Saudi Arabia paused a plan to raise oil capacity from 12 to 13 million barrels a day, but Murti's view is that its real sustainable capacity is about 10.5 million, the most it has sustained. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t001255|Super-Spiked Podcast 12:55]]; number, medium confidence)
   > my personal view of Saudi capacity is 10 and a half
 - Since COVID, Saudi Arabia and [[OPEC+]] have managed inventories to keep oil in [[Backwardation|backwardation]], with spot prices well above long-dated prices. (Arjun Murti, [[Super-Spiked Podcast 2024-02-03 Super-Spiked Videopods (EP36) Pause LNG Permits, Saudi Capacity, TSLA (Transcript)#^t001357|Super-Spiked Podcast 13:57]]; mechanism, medium confidence)
   > there's been an explicit effort on the part of the Saudi and OPEC+ to manage inventories so that we continue to stay in backwardation

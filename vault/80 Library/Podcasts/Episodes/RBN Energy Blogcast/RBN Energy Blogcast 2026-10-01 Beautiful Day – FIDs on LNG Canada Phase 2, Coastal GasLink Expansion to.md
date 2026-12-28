@@ -33,7 +33,7 @@ This [[RBN Energy|RBN]] blog follows the [[Final Investment Decision|final inves
 
 ## Why It Matters
 
-For the US market the liquids point matters most: [[Oil Sands|oil sands]] producers rely heavily on US natural gasoline, so more Montney condensate could cost US producers sales, a step the blog leaves unsaid. The project also adds a large block of Pacific [[Liquefied Natural Gas|LNG]] supply in the early 2030s, a period when other new capacity is expected. That point is also outside context, not something the blog discusses.
+For the US market the liquids point matters most: [[Oil Sands|oil sands]] producers now rely heavily on natural gasoline piped in from the US, so more Montney condensate could cost US producers sales, an inference the blog leaves unsaid. For Western Canada, the decisions give Montney producers another 1.8 [[Billion Cubic Feet per Day|Bcf/d]] of planned demand and an expanded pipeline to reach it.
 
 ## Episode Map
 

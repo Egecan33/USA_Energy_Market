@@ -90,7 +90,7 @@ It records the developer side of a fight over how California would pay for [[Com
 
 ## Mental Models
 
-- **Price method before program:** A renewable program is only as useful as the price it pays. Look first at the formula, and at whether the same formula has already attracted projects elsewhere, before judging the program by its aims. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]])
+- **Price method before program:** A renewable program is only as useful as the price it pays. Look first at the formula, and at whether the same formula has already attracted projects, before judging the program by its aims. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]])
 - **Developer skills, not technology:** A greenfield developer's real product is a site with permits, grid capacity and a revenue contract. Any asset that needs the same four things, such as a truck charging depot, is a natural next market. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001427|Currents 14:27]])
 
 ## Disagreements

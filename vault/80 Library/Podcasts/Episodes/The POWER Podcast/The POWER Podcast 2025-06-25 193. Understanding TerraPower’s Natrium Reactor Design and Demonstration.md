@@ -46,7 +46,7 @@ Natrium tests two ideas that others could copy: selling flexible power from a re
 - [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t000707|7:07]] **Keeping the salt liquid:** Tanks hold heat for a long time; pipes need electric heat tracing with backup diesel power.
 - [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t001026|10:26]] **Project status in Wyoming:** Engineering is at its peak, licensing is ahead of schedule and the first support buildings are under way.
 - [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t001608|16:08]] **Components and fuel supply:** Large parts and the first HALU core rely on suppliers abroad because domestic options miss the schedule.
-- [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002334|23:34]] **Reasons for optimism and concern:** Risk-informed licensing and digital tools help; inexperienced suppliers are the main worry.
+- [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002334|23:34]] **Reasons for optimism and concern:** Risk-informed licensing and digital tools help; inexperienced suppliers are a worry.
 - [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002910|29:10]] **Customers and workforce:** Data centers, industry and utilities are all asking, and coal plant workers can move to the non-nuclear side.
 
 ## Key Claims
@@ -67,6 +67,8 @@ Natrium tests two ideas that others could copy: selling flexible power from a re
   > it's looking like that's going to be significantly earlier than that
 - TerraPower bought most Natrium components from US companies but went abroad for the largest, such as the reactor vessel and vessel head, because US suppliers could not meet the schedule, not because they could not make them. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t001608|The POWER Podcast 16:08]]; fact, high confidence)
   > the US suppliers weren't really able to meet the schedule
+- Williams calls the federal government TerraPower's number one partner on Natrium, says such public-private partnership is key for first-of-a-kind projects, and adds that it brings access to the national laboratories. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002133|The POWER Podcast 21:33]]; fact, high confidence)
+  > the number one partnership is the federal government
 - As of June 2025 the [[US Department of Energy|Department of Energy]]'s HALU Availability Program did not look able to deliver enough fuel in time for Natrium's first core in Wyoming, though TerraPower was still in talks and had not ruled it out. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t001739|The POWER Podcast 17:39]]; fact, high confidence)
   > So far it does not look like that program is going to deliver HALO to us in time for the Wyoming plant
 - US commercial suppliers also looked unable to meet the schedule, so TerraPower contracted with ASP Isotopes, which has plants in South Africa, as its primary schedule-compliant source for the first Natrium core and for later cores. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t001933|The POWER Podcast 19:33]]; fact, high confidence)
@@ -75,7 +77,7 @@ Natrium tests two ideas that others could copy: selling flexible power from a re
   > we are working domestically here with a company called Frammatome to stand up a metallization plant
 - Williams credits the NRC's risk-informed licensing modernization, which sorts equipment by whether it performs a safety function, with allowing cost savings and helping the agency run ahead of schedule on Natrium. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002334|The POWER Podcast 23:34]]; opinion, medium confidence)
   > with the NRC being ahead of schedule really kind of demonstrates that the benefits of that
-- Williams's main worry for Natrium is that many suppliers have never made this kind of equipment before, so TerraPower plans to place its own engineers in their factories to solve problems quickly. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002709|The POWER Podcast 27:09]]; opinion, high confidence)
+- One worry Williams names for Natrium is that much of the supply chain is new to making this kind of equipment, so TerraPower is putting some of its own engineers in the manufacturers' plants to solve problems quickly. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002709|The POWER Podcast 27:09]]; opinion, high confidence)
   > I just really worry that a lot of the supply chain is new to making these uh pieces of equipment
 - High performance computing, which TerraPower bought early, removed a historical obstacle to sodium fast reactors, whose core design needs many repeated calculations; Williams also cites cloud computing and digital work packages as schedule aids. (Eric Williams, [[The POWER Podcast 2025-06-25 193. Understanding TerraPower’s Natrium Reactor Design and Demonstration (Transcript)#^t002514|The POWER Podcast 25:14]]; mechanism, medium confidence)
   > sodium fast reactors were were a bit held back historically because of the lack of high performance computing solutions
@@ -122,6 +124,7 @@ Natrium tests two ideas that others could copy: selling flexible power from a re
 - [[Capacity Factor]]
 - [[Data Center]]
 - [[Planned Coal Retirement]]
+- [[First-of-a-Kind Plant]]
 
 ## Entities
 

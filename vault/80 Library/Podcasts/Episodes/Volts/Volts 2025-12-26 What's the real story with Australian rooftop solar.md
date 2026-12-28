@@ -72,7 +72,7 @@ It locates the US cost problem in rules that state commissions and local authori
   > This is emphatically not about cheap labor. This is about red tape
 - An Australian rooftop job takes as few as one or two truck rolls, against what Griffith believes is five or six in the US, and one crew can finish one or two systems a day by grouping jobs on the same street. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0034|Volts ¶34]]; number, medium confidence)
   > something like five or six truck rolls per solar installation. In Australia, it’s as few as one or two
-- Australia inspects rooftop solar on a statistical basis, with no pre-inspection, and relies on a training and certification process for all installers. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0056|Volts ¶56]]; fact, high confidence)
+- Australia does not inspect rooftop solar before installation. Griffith says the great majority of systems are inspected, but also that inspection is done statistically, backed by a training and certification process for all installers. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0056|Volts ¶56]]; fact, medium confidence)
   > We do the inspection statistically and we have a training and certification process for all of our installers
 - Australia's small-scale scheme, started in 2011, pays an incentive based on location, system size and the years left until 2030, so support shrinks every year and ends on a date chosen as the point where solar should beat the grid without help. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0082|Volts ¶82]]; mechanism, high confidence)
   > It gets smaller and smaller every year
@@ -98,6 +98,8 @@ It locates the US cost problem in rules that state commissions and local authori
   > That raised the price of electricity because it increased the overhead
 - Griffith says the barrier to wider household [[Electrification|electrification]] in Australia is access to credit rather than poor economics, so the next policy step is financing that does not depend on a household's credit score. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0112|Volts ¶112]]; opinion, medium confidence)
   > Australians are limited by credit access more than they are limited by the economics working
+- Griffith argues that rooftop solar at 2 to 3 US cents a kWh plus [[Battery Energy Storage System|battery storage]] heading toward 5 cents beats the price of electricity everywhere in the US. He adds that rooftop solar cannot do the whole job and that he does not encourage people to leave the grid. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0211|Volts ¶211]]; opinion, low confidence)
+  > [[Levelized Cost of Storage|Levelized cost of storage]] looks like it’s going to hit 5 cents a kilowatt hour
 
 ## Numbers
 
@@ -120,13 +122,13 @@ It locates the US cost problem in rules that state commissions and local authori
 
 ## Mental Models
 
-- **Delay becomes marketing cost:** Every week between a customer's yes and a working system gives time for doubt. Cancelled sales are paid for by the ones that close, so slow approvals appear in the accounts as customer acquisition cost. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0151|Volts ¶151]])
+- **Delay becomes marketing cost:** Every week between a customer's yes and a working system gives time for doubt, and some buyers pull out. Slow permits, inspection and [[Interconnection|interconnection]] therefore appear in the accounts as customer acquisition cost. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0151|Volts ¶151]])
 - **Walk the bottlenecks from toaster to turbine:** Trace power back from the appliance circuit to the home panel, the pole transformer, the substation and transmission. Some storage and control at each narrow point lifts the use of the whole system and spreads fixed cost over more energy. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0165|Volts ¶165]])
 - **Subsidy that counts down to a date:** Fix an end date where the technology should stand alone, then scale support to the years remaining. The incentive falls by itself, without a yearly political decision. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0082|Volts ¶82]])
 
 ## Predictions
 
-- [ ] Australia's battery rebate pool, which Griffith thinks was planned for about five years, will be used up by the middle of 2026, a projection he passes on from others. **Deadline:** 2026-06-30. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0088|Volts ¶88]])
+- [ ] Australia's battery rebate pool, which Griffith thinks was planned for about five years, will be used up by the middle of 2026, a projection he passes on from others. He adds that the program may end up being evergreen. **Deadline:** 2026-06-30. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0088|Volts ¶88]])
   > in under one year they’ll clear all of those batteries
 - [ ] New Zealand will probably be the first country with an electricity market properly shaped for [[Behind-the-Meter Solar|rooftop solar]] and batteries. (Saul Griffith, [[Volts 2025-12-26 What's the real story with Australian rooftop solar (Transcript)#^p0203|Volts ¶203]])
   > Probably the first country in the world that will have the right-shaped electricity market for this new world will be New Zealand
@@ -159,6 +161,7 @@ It locates the US cost problem in rules that state commissions and local authori
 - [[Plug-In Solar]]
 - [[Energy Affordability]]
 - [[Natural Monopoly]]
+- [[Levelized Cost of Storage]]
 
 ## Entities
 

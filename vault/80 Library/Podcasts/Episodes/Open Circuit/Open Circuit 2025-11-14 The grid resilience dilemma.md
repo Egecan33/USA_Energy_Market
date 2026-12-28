@@ -78,7 +78,7 @@ Resilience is turning into a large capital category without an agreed test of va
   > the issue is they're replacing equipment that still has not been depreciated
 - Hamm says utilities adopt resilience technology faster than other tools because they will take a technology risk to avoid an enterprise risk, and wildfire threatens the whole business. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t002535|Open Circuit 25:35]]; mechanism, medium confidence)
   > utilities are more willing to take a technology risk to to avoid an enterprise risk
-- Better data on asset health and local weather lets a utility replace the specific poles most at risk with steel or composite instead of replacing all wood poles, which costs more per pole upfront but less for customers in the long run. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t002854|Open Circuit 28:54]]; mechanism, medium confidence)
+- Better data on asset health and local weather lets a utility replace the specific poles most at risk with steel or composite instead of replacing all wood poles, which might cost more upfront but less for customers in the long run. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t002854|Open Circuit 28:54]]; mechanism, medium confidence)
   > actually it's these specific poles that we should replace with steel or composite
 - [[CenterPoint Energy|CenterPoint]] asked for $5.75 billion for its Houston resilience plan and settled with intervenors at $3.2 billion, but the Texas commission rejected the settlement and cut it to $2.7 billion. Hamm's reading is that the commission felt it lacked the data to justify all of it. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t003409|Open Circuit 34:09]]; fact, high confidence)
   > the Texas Commission actually trimmed it even further down to 2.7 billion
@@ -100,6 +100,8 @@ Resilience is turning into a large capital category without an agreed test of va
   > we have one in five households now that are behind on at least one energy bill
 - A [[Rate Freeze|rate freeze]] hits resilience hardest: with a fixed budget, a utility funds [[Load Growth|load growth]] and reliability first and defers resilience spending. (Jigar Shah, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t005404|Open Circuit 54:04]]; mechanism, medium confidence)
   > Resiliency is the thing that they're going to push off for three years
+- Investors tell startups that they will not fund companies selling to electric utilities because there have been no successful exits, Shah says, so utilities' behavior as customers is central to whether these companies can raise money. (Jigar Shah, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t005404|Open Circuit 54:04]]; opinion, medium confidence)
+  > no we're not going to fund you because we know that that's where dreams go to die
 
 ## Numbers
 
@@ -122,8 +124,8 @@ Resilience is turning into a large capital category without an agreed test of va
 
 ## Mental Models
 
-- **Technology risk against enterprise risk:** A cautious buyer adopts an unproven tool when doing nothing threatens the whole company. Wildfire liability does that for utilities, so sales cycles there are shorter than for tools that only save money. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t002535|Open Circuit 25:35]])
-- **Order of operations:** Rank measures by how fast and cheaply they cut the harm. Shutoffs plus local backup such as fire station [[Microgrid|microgrids]] may come first, with long [[Undergrounding|undergrounding]] projects judged afterward on whether they are still worth it. (Katherine Hamilton, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t001607|Open Circuit 16:07]])
+- **Technology risk against enterprise risk:** A cautious buyer adopts an unproven tool when doing nothing threatens the whole company. Wildfire liability does that for utilities, so they adopt resilience tools much faster than they historically adopted tools for other issues. (Julia Hamm, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t002535|Open Circuit 25:35]])
+- **Order of operations:** Ask what has to be done first and which investments are the best to make first. Shutoffs plus local backup such as fire station [[Microgrid|microgrids]] may come first, with long [[Undergrounding|undergrounding]] projects judged afterward on whether they are still worth it. (Katherine Hamilton, [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t001607|Open Circuit 16:07]])
 - **Resilience is the last claim on a frozen budget:** [[Load Growth|Load growth]] and reliability cannot wait, so when rates are frozen the spending that protects against rare events is what gets deferred. ([[Jigar Shah]], [[Open Circuit 2025-11-14 The grid resilience dilemma (Transcript)#^t005404|Open Circuit 54:04]])
 
 ## Predictions

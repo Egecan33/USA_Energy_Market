@@ -33,7 +33,7 @@ Rory Johnston talks with Gregory Brew of Eurasia Group a few weeks after the US-
 
 ## Why It Matters
 
-It gives oil analysts a way to read Hormuz traffic after the war: watch which route ships use and who escorts them, not only how many pass. If a closure is now a recurring yearly risk instead of a never-seen event, bypass routes and inventories carry more value than they did before the war. The probabilities are judgments by two analysts, not model output.
+It gives oil analysts a way to read Hormuz traffic after the war: watch which route ships use and who escorts them, not only how many pass. Both speakers now treat a closure as a recurring yearly risk instead of a never-seen event, and Brew expects that to speed up the building of routes around the strait. The probabilities are judgments by two analysts, not model output.
 
 ## Episode Map
 

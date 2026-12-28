@@ -67,6 +67,11 @@ It is a clear, small example of how a [[Public Power Utility|municipal utility]]
 | Expected useful life, iron flow compared with lithium-ion | 25 versus 10 | years | 2024-04 |  | Mandip Samra | [[Public Power Now 2024-04-01 Benefits of Iron Flow Battery Storage Technology Detailed by Burbank Water (Transcript)#^t000329\|Public Power Now 3:29]] |
 | Lithium-ion power in one shipping container | 1 | MW | 2024-04 |  | Mandip Samra | [[Public Power Now 2024-04-01 Benefits of Iron Flow Battery Storage Technology Detailed by Burbank Water (Transcript)#^t000329\|Public Power Now 3:29]] |
 
+## Predictions
+
+- [ ] A green hydrogen project with on-site storage in natural salt formations, not named in this part of the interview, will come online in 2025 as one of the largest hydrogen storage deployments in the US. **Deadline:** 2025-12-31. (Mandip Samra, [[Public Power Now 2024-04-01 Benefits of Iron Flow Battery Storage Technology Detailed by Burbank Water (Transcript)#^t000728|Public Power Now 7:28]])
+  > This will be one of the largest deployments of hydrogen storage in the US when it comes online in 2025
+
 ## Concepts
 
 - [[Long-Duration Energy Storage]]

@@ -109,6 +109,8 @@ It records a state's reasoning for taking port risk that private operators would
   > there is a big disconnect on what's going on on the screen from a crack standpoint and what the refiners are saying
 - First-quarter 2023 reports showed US producers enlarging share repurchases and moving away from variable dividends as their way of returning capital. (Michael Bradley, [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t000323|C.O.B. Tuesday 3:23]]; fact, medium confidence)
   > a focus on share buybacks and really more away from the variable dividends
+- NJEDA expects offshore wind to bring tens of thousands of new jobs in construction, operations, manufacturing, research and professional services, which Sullivan calls the biggest job opportunity for New Jersey in probably a generation. He cites no study or timetable. (Tim Sullivan, [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t001726|C.O.B. Tuesday 17:26]]; forecast, low confidence)
+  > tens of thousands of new jobs across lots of different kinds of jobs
 
 ## Numbers
 
@@ -130,7 +132,7 @@ It records a state's reasoning for taking port risk that private operators would
 | Quay load-bearing capacity of the wind port | 6200 | pounds per square foot | 2023 | New Jersey | Tim Sullivan | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t004837\|C.O.B. Tuesday 48:37]] |
 | Nuclear share of New Jersey power | about 40 | percent | 2023 | New Jersey | Jonathan Kennedy | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t002603\|C.O.B. Tuesday 26:03]] |
 | Solar share of New Jersey power, stated from memory | 10 to 15 | percent | 2023 | New Jersey | Tim Sullivan | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t005150\|C.O.B. Tuesday 51:50]] |
-| Residential electricity price, New Jersey, host's estimate | 12 to 14 | cents/kWh | 2023 | New Jersey | Michael Bradley | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t003637\|C.O.B. Tuesday 36:37]] |
+| Residential electricity price, New Jersey, host's estimate (he puts New York at about 20) | 12 to 14 | cents/kWh | 2023 | New Jersey | Michael Bradley | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t003637\|C.O.B. Tuesday 36:37]] |
 | Oilfield cost inflation inside producers' 2023 capex budgets | 8 to 12 | percent | 2023 | United States | Michael Bradley | [[C.O.B. Tuesday 2023-05-10 We Want New Jersey To Be 'The Houston' Of Offshore Wind Featuring Tim (Transcript)#^t000431\|C.O.B. Tuesday 4:31]] |
 
 ## Mental Models

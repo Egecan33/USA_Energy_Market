@@ -114,6 +114,8 @@ It gives a usable filter for nuclear news: ask which document was submitted, acc
   > I don't think a lot of reactors really are on pace for that July 4th milestone
 - [ ] Several companies could get [[Nuclear Construction Permit|NRC construction permit]] decisions for commercial reactors in late 2026 or 2027, with [[TerraPower]], [[X-energy]] and [[Kairos Power|Kairos]] close, if the [[Nuclear Regulatory Commission|NRC]] meets its short review targets. **Deadline:** 2027-12-31. (Katy Huff, [[Catalyst with Shayle Kann 2026-02-05 The path to market for new nuclear reactors (Transcript)#^t003303|Catalyst with Shayle Kann 33:03]])
   > neck andneck for construction permit decisions for real commercial reactors, you know, late this year or 2027
+- [ ] Radiant's Kaleidos [[Microreactor|microreactor]] will in 2026 be the first new commercial reactor design to achieve a fueled test in over 50 years, according to the company's website as Kann recalls it. Huff equates a fueled test with the hot full power test. **Deadline:** 2026-12-31. (Shayle Kann, [[Catalyst with Shayle Kann 2026-02-05 The path to market for new nuclear reactors (Transcript)#^t002458|Catalyst with Shayle Kann 24:58]])
+  > will be the first new commercial reactor designed to achieve a fueled test in over 50 years
 
 ## Disagreements
 

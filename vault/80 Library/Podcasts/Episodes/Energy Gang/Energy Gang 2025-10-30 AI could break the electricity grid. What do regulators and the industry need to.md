@@ -31,7 +31,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Former [[Federal Energy Regulatory Commission|FERC]] chairman Neil Chatterjee, [[KKR]]'s Cecilio Velasco and NYU's Amy Myers Jaffe agree that swings in federal policy, more than any one fuel, threaten the investment the US grid needs.
+> Former [[Federal Energy Regulatory Commission|FERC]] chairman Neil Chatterjee and [[KKR]]'s Cecilio Velasco say swings in federal policy threaten the investment the US grid needs; NYU's Amy Myers Jaffe also wants politics out of grid decisions.
 
 [[Energy Gang]] · 2025-10-30 · Guests: [[Neil Chatterjee]] (Former FERC chairman; chief government affairs officer at a clean tech company and industry advisor at KKR, Palmetto), [[Cecilio Velasco]] (Managing director, infrastructure, KKR), [[Amy Myers Jaffe]] (Director, Energy, Climate Justice and Sustainability Lab, New York University) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b5df5d9e-965a-4caa-8857-305ef8a56193.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)|Transcript]]
 
@@ -87,7 +87,7 @@ It records a former [[Federal Energy Regulatory Commission|FERC]] chairman and a
   > were ultimately dispatched in the middle of the heat wave we had this summer
 - With gas turbine supply sold out for years, [[Hybrid Power Plant|solar plus storage]] backed by gas peakers is the quickest capacity the US can add. Chatterjee, who says so, works for a clean energy company. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t002851|Energy Gang 28:51]]; opinion, medium confidence)
   > It's solar plus storage with gas peakers. That is the quickest thing that we can get onto the grid
-- Solar and storage suits the [[Desert Southwest Pipeline|Desert Southwest]], with cheap land, strong sun and little gas or water, but is probably not the most competitive choice in the snowy Northeast, so KKR sees no single best resource. (Cecilio Velasco, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t003058|Energy Gang 30:58]]; opinion, medium confidence)
+- Solar and storage suits the [[Desert Southwest Pipeline|Desert Southwest]], with plenty of land, strong sun and little gas or water, but is probably not the most competitive choice in the snowy Northeast, so KKR sees no single best resource. (Cecilio Velasco, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t003058|Energy Gang 30:58]]; opinion, medium confidence)
   > So solar and storage is a pretty easy, quick to deploy, applicable solution, like pretty competitive on a time and cost basis
 - KKR's infrastructure money looks at operating or restarting nuclear plants alongside experienced operators, and leaves first-of-a-kind reactors to capital that takes venture-type risk. (Cecilio Velasco, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t003510|Energy Gang 35:10]]; fact, high confidence)
   > it would be a little more on, you know, operating, kind of restarting or whatnot
@@ -99,12 +99,16 @@ It records a former [[Federal Energy Regulatory Commission|FERC]] chairman and a
   > data centers are less than half. And of that, the majority of it is cloud, and you have more visibility
 - US energy policy since the [[Energy Policy Act of 2005]] has mostly been made through the tax code and [[Budget Reconciliation|budget reconciliation]], which Chatterjee calls an unstable basis for long-lived investment. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t004530|Energy Gang 45:30]]; opinion, medium confidence)
   > most energy policy has been done vis-a-vis the tax code or budget reconciliation, which is not stable
+- AI adds a new grid problem because inference and other AI work can cause sudden surges or changes in electricity demand that are hard to predict, Jaffe says. (Amy Myers Jaffe, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t004632|Energy Gang 46:32]]; mechanism, medium confidence)
+  > it can cause a surge, a sudden surge or sudden change in electricity demand
+- US [[Offshore Wind Power|offshore wind]] was already vulnerable to start with, Jaffe says: with high interest rates and supply chain problems, people were having to renegotiate terms. (Amy Myers Jaffe, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t005256|Energy Gang 52:56]]; opinion, medium confidence)
+  > people were having to renegotiate terms as it was
 
 ## Numbers
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Expected US power [[Load Growth\|demand growth]] to the end of the decade, as recalled | about 2.5 | percent | 2030 | United States | Cecilio Velasco | [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t001516\|Energy Gang 15:16]] |
+| Expected US power [[Load Growth\|demand growth]] to the end of the decade, as recalled; Velasco did not say the unit or whether it is per year | about 2.5 | percent | 2030 | United States | Cecilio Velasco | [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t001516\|Energy Gang 15:16]] |
 | [[PJM Interconnection\|PJM]] outages relative to [[California Independent System Operator\|CAISO]] and [[Electric Reliability Council of Texas\|ERCOT]] over the past decade, student analysis | 3 to 5 | times | 2025 | PJM | Amy Myers Jaffe | [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t001206\|Energy Gang 12:06]] |
 | Dispatchable generation retiring in the [[US Department of Energy\|Energy Department]]'s July 2025 report | about 100 | GW | 2025-07 | United States | Ed Crooks | [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t002523\|Energy Gang 25:23]] |
 | Generation being added in the same report, of which 20 GW gas and 120 GW solar | about 200 | GW | 2025-07 | United States | Ed Crooks | [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t002523\|Energy Gang 25:23]] |
@@ -114,8 +118,8 @@ It records a former [[Federal Energy Regulatory Commission|FERC]] chairman and a
 
 ## Mental Models
 
-- **Regulatory stability as an investment input:** Long-lived assets are financed against rules expected to hold longer than one administration. The structure of an agency, such as staggered bipartisan terms, is therefore part of the cost of capital, and a rule with good content but an uncertain life attracts little money. ([[Neil Chatterjee]], [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t001952|Energy Gang 19:52]])
-- **State B problem:** For a line from a resource-rich state to a load center, ask what the state in the middle gets. Diffuse benefits such as lower [[Transmission Congestion|congestion]] may justify a cost share on paper, but the state that neither sells nor uses the power has the strongest reason to block it. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t002419|Energy Gang 24:19]])
+- **Regulatory stability as an investment input:** Private capital wants rules that outlast one administration. Chatterjee argues that five [[Federal Energy Regulatory Commission|FERC]] commissioners on staggered terms, with no more than three from one party, give investors that certainty, while an agency whose rules flip with each president is maddening for them. ([[Neil Chatterjee]], [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t001952|Energy Gang 19:52]])
+- **State B problem:** For a line from a resource-rich state to a load center, ask what the state in the middle gets. Lower [[Transmission Congestion|congestion]] may justify a cost share on paper, but it is really hard to tell people who neither make nor use the power that they must host the line and pay part of it. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t002419|Energy Gang 24:19]])
 - **Security, affordability, responsibility:** Judge a resource mix on three tests at once: does it avoid reliance on one solution, does it fit the system at reasonable cost, and can the host community live with it. Different regions will weigh the three differently. (Cecilio Velasco, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t003201|Energy Gang 32:01]])
 
 ## Predictions

@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Norton Rose Fulbright]]'s Bob Shapiro explains how [[PJM Interconnection|PJM]]'s 2022 queue overhaul and [[Federal Energy Regulatory Commission|FERC]]'s proposed rule both move from first come, first served to clustered, first-ready studies, which speeds review but favors deep pockets.
+> [[Norton Rose Fulbright]]'s Bob Shapiro explains how [[PJM Interconnection|PJM]]'s 2022 queue overhaul and [[Federal Energy Regulatory Commission|FERC]]'s proposed rule both move from first come, first served to clustered, first-ready studies, meant to speed review but favoring deep pockets.
 
 [[Currents]] · 2022-07-21 · Guests: [[Bob Shapiro]] (Partner, Washington office, Norton Rose Fulbright) · [Listen](https://www.spreaker.com/episode/ep194-new-pjm-regulations-and-ferc-rules--51742791) · [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)|Transcript]]
 
@@ -82,6 +82,8 @@ It is a clear before and after of US [[Interconnection|interconnection]] rules a
   > an executed binding term sheet for a contract based on the sale of the completed facility
 - Under FERC's 2022 proposal a developer without site control could pay $10,000 per MW instead, with a floor of $500,000 and a ceiling of $2 million, on top of study deposits. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t001959|Currents 19:59]]; number, high confidence)
   > you have to put up $10,000 a megawatt, subject to a floor of $500,000 on the ceiling of $2 million
+- FERC's 2022 proposal, unlike PJM's, would still let a project suspend for up to three years, but counted from the [[Commercial Operation Date|commercial operation date]] in its original request, not from a later date. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t002100|Currents 21:00]]; fact, high confidence)
+  > You still get the three year up to three years to suspend, but the three years is based on the COD date you put in your initial request
 - FERC proposed a firm 150-day deadline for interconnection studies with a $500 per day penalty on the transmission provider, where PJM offered only reasonable efforts; Shapiro thinks the penalty is too small. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t002210|Currents 22:10]]; fact, high confidence)
   > the [[Regional Transmission Organization|RTO]] has to pay $500 a day for delay, um, which doesn't sound like much
 - FERC's proposed interconnection rule would not cover [[Electric Reliability Council of Texas|ERCOT]], which is outside its jurisdiction, but would bind municipal utilities and cooperatives that use the interconnected grid through reciprocity tariffs. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t000223|Currents 2:23]]; fact, high confidence)
@@ -106,7 +108,7 @@ It is a clear before and after of US [[Interconnection|interconnection]] rules a
 ## Mental Models
 
 - **First ready, not first in line:** When places in a queue are cheap, the queue fills with options rather than projects. Asking for rising deposits and repeated proof at each gate turns the queue into a test of commitment, at the price of favoring those with capital. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t000325|Currents 3:25]])
-- **Shared cost, shared fate:** Pooling projects spreads an upgrade that would otherwise fall on the first mover, but it ties each project to its neighbors. One exit can raise the others' bill or remove it. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t001536|Currents 15:36]])
+- **Shared cost, shared fate:** Pooling projects spreads an upgrade that would otherwise fall on the first mover, but it ties each project to its neighbors. One exit can raise the others' bill or remove it. The cost-sharing half is Todd Alexander's point, which Shapiro accepts; the dependence half is Shapiro's. (Bob Shapiro, [[Currents 2022-07-21 Ep194 New PJM Regulations and FERC Rules (Transcript)#^t001536|Currents 15:36]])
 
 ## Predictions
 

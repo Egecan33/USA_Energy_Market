@@ -163,3 +163,4 @@ It states the advocates' case in Texas clearly: the energy market already gives 
 - Does the zero-outage result in Aurora's study survive if data centers bring less generation or less flexibility than assumed?
 - Which assumptions drive the $2,000 per ratepayer estimate, and will the planned [[Electric Reliability Council of Texas|ERCOT]]-wide study confirm it?
 - Will critical facilities know about the backup power program and apply once it opens?
+- Why do the show notes give savings of about $279 per family per year, which would be about $2,800 over ten years, when Boms says about $2,000 per ratepayer over ten years on air?

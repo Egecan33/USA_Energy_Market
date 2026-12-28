@@ -91,7 +91,7 @@ Descriptive synthesis of public data, not a causal study: [[Energy Information A
   > rate base, from $1.11 trillion in 2019 to $1.25 trillion in 2024 in real 2025$
 - Aggregate affordability and household hardship tell different stories. Residential electricity was 1.25% of US personal expenditure in 2025, near an all-time low but slightly above 2024 (p. 10). Average electricity burdens still exceed 5% of income for lower-income households (data through 2024), one in six households are behind on energy bills, and utility [[Utility Arrearage|arrears]] reached $21 billion in May 2025. (p. 15)
   > 1-in-6 households are behind on their energy bills; utility arrearages reached $21 billion in May
-- Statements that data centers will lower other customers' bills are utility or regulator estimates tied to specific deals, such as Georgia's condition of $8.50 a month off residential bills in 2029 to 2031, or [[DTE Energy|DTE]]'s estimate of 8% lower residential costs. The authors stress these are possible or stated benefits and that new tariffs may fail to fully protect other customers. (p. 55)
+- Statements that data centers will lower other customers' bills are utility or regulator figures, most of them tied to specific deals or approvals, such as Georgia's condition of $8.50 a month off residential bills in 2029 to 2031, or [[DTE Energy|DTE]]'s estimate of 8% lower residential costs. The authors stress these are possible or stated benefits and that new tariffs may fail to fully protect other customers. (p. 55)
   > Emphasizing the point that these are possible or stated benefits, there is risk that the new tariff structures will be insufficient to fully protect other customers
 
 ## Mental Models
@@ -109,7 +109,7 @@ Descriptive synthesis of public data, not a causal study: [[Energy Information A
 - Distribution and business operations price effects are rough approximations from [[FERC Form 1]] costs, and that distribution data cannot be used for year-over-year price impacts (pp. 24, 31).
 - Year-over-year drivers were judged from filings, news and other analyses, are subject to state ratemaking quirks, and may change with a longer window (p. 19).
 - The [[Rate Request|rate request]] data cover major base rate cases of investor-owned utilities only and mostly leave out fuel, storm and other limited-term charges (p. 58).
-- Storm, wildfire and [[Net Energy Metering|net metering]] figures mix actual, proposed and projected values for a subset of utilities. The authors say the storm and wildfire data should only illustrate the range (p. 34).
+- Storm and wildfire figures cover a subset of utilities, and the wildfire figures mix actual, proposed and projected values. The authors say these data should only illustrate the range (p. 34).
 - Household burden data run only through 2024, and state-level burden data are not available (pp. 15-16).
 - State values in maps and charts, including the January 2025 to January 2026 changes, are missing from the extracted text.
 - The work was funded by the U.S. [[US Department of Energy|Department of Energy]], and [[The Brattle Group]] is a consulting firm whose own estimates are among the sources cited (pp. 1, 32).

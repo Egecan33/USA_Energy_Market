@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Electric Power Research Institute|EPRI]]'s Jeremy Renshaw explains why the Open Power AI Consortium is building smaller, power-specific AI models: general tools misread grid terms, and an accuracy that wins praise elsewhere is far too low for the power industry.
+> [[Electric Power Research Institute|EPRI]]'s Jeremy Renshaw explains why the Open Power AI Consortium is building smaller, power-specific AI models: general tools may misread grid terms, and an accuracy that wins praise elsewhere is far too low for the power industry.
 
 [[The POWER Podcast]] · 2025-08-07 · Guests: [[Jeremy Renshaw]] (Executive Director, AI and [[Quantum Commodity Intelligence|Quantum]], Electric Power Research Institute) · [Listen](https://soundcloud.com/user-755104578/196-building-chatgpt-for-the-power-industry-epri-leads-the-way) · [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)|Transcript]]
 
@@ -75,7 +75,7 @@ It shows how the utility industry's own research body frames AI adoption: shared
   > if a model that's 1% of that size could get you an equally if not better response
 - EPRI's separate DCFlex initiative studies data centers as flexible grid resources, including replacing diesel generators with clean generation or running them on clean fuel. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t002441|The POWER Podcast 24:41]]; fact, high confidence)
   > utilize data centers as a flexible grid resource
-- AI could make [[Demand Response|demand response]] hard to notice by stacking very many small actions, such as five to ten minutes without air conditioning or a slightly dimmed television, instead of long interruptions for a few customers. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t002039|The POWER Podcast 20:39]]; mechanism, medium confidence)
+- AI could make [[Demand Response|demand response]] hard to notice by stacking very many small actions, such as five to ten minutes without air conditioning or a slightly dimmed television, instead of switching off air conditioning for 30 minutes or an hour. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t002039|The POWER Podcast 20:39]]; mechanism, medium confidence)
   > if you stack up a very large number of very small changes, you can have significant impacts on the grid
 - EPRI, [[Google]] and French grid operator [[Round-Trip Efficiency|RTE]] ran a challenge for several years that tested reinforcement learning in simulated power grids. Renshaw says the methods could optimize specific grids, and that scaling them up is the next question. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t001927|The POWER Podcast 19:27]]; fact, medium confidence)
   > looking at reinforcement learning techniques in simulated power grids
@@ -90,7 +90,7 @@ It shows how the utility industry's own research body frames AI adoption: shared
 ## Mental Models
 
 - **99% is not good enough:** Judge an AI tool by the failure rate its use can bear, not by its benchmark score. A 1% error is a triumph in general use and a disaster for a grid or a nuclear plant. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t000510|The POWER Podcast 5:10]])
-- **Lining up to be fourth:** Utilities adopt a technology after others have proved it. Whoever sells to them should plan for references, explainable results and a way to trace failures. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t001359|The POWER Podcast 13:59]])
+- **Lining up to be fourth:** Energy companies rarely want to go first; they want a robust, proven tool before they start. Renshaw therefore wants AI tools to be explainable and repeatable, with a way to trace how and why something went wrong. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t001359|The POWER Podcast 13:59]])
 - **Laughed at, then normal:** Renshaw recalls that drones, cloud computing and AI were each dismissed by the industry and later became routine together. He uses this [[Pattern Energy|pattern]] to argue for early attention to new tools. (Jeremy Renshaw, [[The POWER Podcast 2025-08-07 196. Building ChatGPT for the Power Industry EPRI Leads the Way (Transcript)#^t002929|The POWER Podcast 29:29]])
 
 ## Predictions

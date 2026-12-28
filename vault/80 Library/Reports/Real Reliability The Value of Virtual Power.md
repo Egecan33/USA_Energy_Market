@@ -71,7 +71,7 @@ All 36 pages of Volume I, the summary report, were read. The study simulates an 
   > In markets with higher T&D costs or higher GHG emissions costs, the
 - Brattle limits its own result: the economic competitiveness of battery storage and VPPs will vary from one market to the next and depends on how costs decline. (p. 27)
   > VPPs will vary from one market to the next, and also will depend on the
-- Adoption forecasts cited for the U.S. from the report's undated 'present' to 2030: [[Behind-the-Meter Solar|rooftop solar]] 27 GW to 83 GW, behind-the-meter batteries 2 GW to 27 GW, light-duty electric vehicles 3 million to 26 million, and homes with smart thermostats 10% to 34%. (p. 10)
+- Adoption forecasts cited for the U.S. from the report's undated 'present' to 2030: residential [[Behind-the-Meter Solar|rooftop solar]] 27 GW to 83 GW, behind-the-meter batteries 2 GW to 27 GW, light-duty electric vehicles 3 million to 26 million, and homes with smart thermostats 10% to 34%. (p. 10)
   > 27 GW 83 GW 2 GW 27 GW
 - The U.S. added about 110 GW of capacity for resource adequacy in 2012 to 2021, over $120 billion at an assumed $1,100 per kW in 2022 dollars. The gas part of this includes combined cycles built for both resource adequacy and energy value, so it is not a pure reliability cost. (p. 8)
   > $120 billion estimate assumes 110 GW at an average installed cost of approximately

@@ -81,6 +81,8 @@ It gives a country-by-country baseline of Gulf refining capacity and product exp
   > these numbers are still small in relation to the volume of lost barrels from the Persian Gulf
 - The oil market was oversupplied before the [[Strait of Hormuz Closure|Hormuz closure]], with crude in the $60s a barrel even though China was adding more than 1 million barrels a day to its strategic reserve. (Housley Carr, [[RBN Energy Blogcast 2026-03-30 Stuck in a (Gulf) You Can’t Get Out Of – The Triple-Whammy Impacts of (Transcript)#^t001106|RBN Energy Blogcast 11:06]]; fact, medium confidence)
   > the world was long crude oil/slash products prior to the Hormuz closure
+- In Qatar, parts of the Ras Laffan industrial city were hit hard, including two liquefaction trains at [[QatarEnergy]]'s [[Liquefied Natural Gas|LNG]] export plant and parts of the Pearl gas-to-liquids plant. RBN knows of no confirmed damage to the 292,000 barrel a day Laffan refinery. (Housley Carr, [[RBN Energy Blogcast 2026-03-30 Stuck in a (Gulf) You Can’t Get Out Of – The Triple-Whammy Impacts of (Transcript)#^t000638|RBN Energy Blogcast 6:38]]; fact, medium confidence)
+  > including two liquefaction trains at Qatar Energy's massive LNG export facility
 
 ## Numbers
 
@@ -100,7 +102,7 @@ It gives a country-by-country baseline of Gulf refining capacity and product exp
 
 ## Mental Models
 
-- **Three channels of a refining shock:** When a producing region is cut off, count three losses separately: products that cannot leave, plants that are damaged, and crude that refiners elsewhere no longer receive. Each has a different recovery time and hits different buyers. (Housley Carr, [[RBN Energy Blogcast 2026-03-30 Stuck in a (Gulf) You Can’t Get Out Of – The Triple-Whammy Impacts of (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
+- **Three channels of a refining shock:** When a producing region is cut off, count three losses separately: products that cannot leave, plants that are damaged, and crude that refiners elsewhere no longer receive. The blog expects stranded products to flow again soon after the strait reopens, while damaged plants need time that depends on how badly they were hit. (Housley Carr, [[RBN Energy Blogcast 2026-03-30 Stuck in a (Gulf) You Can’t Get Out Of – The Triple-Whammy Impacts of (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
 
 ## Predictions
 
@@ -116,6 +118,7 @@ It gives a country-by-country baseline of Gulf refining capacity and product exp
 - [[Natural Gas Liquid]]
 - LPG Export Terminal
 - [[Hormuz Bypass]]
+- [[Liquefied Natural Gas]]
 
 ## Entities
 

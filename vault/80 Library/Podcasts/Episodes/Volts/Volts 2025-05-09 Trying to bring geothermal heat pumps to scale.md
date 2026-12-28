@@ -51,7 +51,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 ## Key Claims
 
-- Dandelion Energy will install ground-source [[Heat Pump|heat pumps]] in 1,500 Lennar homes across 14 communities in the Denver suburbs; its president knows of no other US residential project on a similar scale. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; fact, high confidence)
+- Dandelion Energy will install ground-source [[Heat Pump|heat pumps]] in 1,500 Lennar homes across 14 communities in the Denver suburbs over about two years; its president knows of no other US residential project on a similar scale. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; fact, high confidence)
   > the 1,500 homes will be across 14 different communities in the suburbs of Denver
 - Much of the cost of residential geothermal drilling is transporting, setting up and taking down the rig, so drilling many homes in one area spreads that cost and makes each borehole far cheaper than a one-off job. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; mechanism, high confidence)
   > a lot of the cost of drilling is getting the rig there, setting it up, figuring out what you're drilling into, taking it down
@@ -85,6 +85,8 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
   > They're all going to be heating at the same time. They're all going to be cooling at the same time
 - Ground-source systems are already less expensive than any alternative in many parts of the Northeast, the Mid-Atlantic and Colorado, but very few people know it, claims the president of Dandelion, which sells them. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0130|Volts ¶130]]; opinion, low confidence)
   > even though geo is less expensive than anything else right now in many parts of the Northeast, in Colorado, and in the Mid-Atlantic
+- Dandelion's president says other top-10 US home builders have also committed to ground-source heat pumps, though not all of its builder customers want to be named. This is a company statement without names or volumes. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0136|Volts ¶136]]; fact, low confidence)
+  > we do have other top 10 home builders that are committed to doing this
 
 ## Numbers
 

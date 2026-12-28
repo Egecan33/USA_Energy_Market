@@ -86,19 +86,19 @@ The useful idea is the planning test: the same peak calls for a different answer
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Eligible residential customers [[Public Service Enterprise Group\|PSEG]] Long Island aimed to move to time-of-day rates | 900 plus thousand | customers | 2026 | Long Island, New York | Lou DeBrino | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000323\|Open Circuit 3:23]] |
-| Utilities and energy providers Bidgely has worked with, per the show's sponsored narration | over 45 | utilities and energy providers | 2026 | Global | Stephen Lacey | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000108\|Open Circuit 1:08]] |
+| Utilities and energy providers Bidgely has worked with, per the show's sponsored narration (Nielsen later says close to 45) | over 45 | utilities and energy providers | 2026 | Global | Unclear speaker | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000108\|Open Circuit 1:08]] |
 | [[Advanced Metering Infrastructure\|AMI]] 2.0 meters Bidgely says it is working on with meter manufacturers | close to two million | meters | 2026 | United States | Ted Nielsen | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000917\|Open Circuit 9:17]] |
 | Smart meter reading interval used for appliance disaggregation | 15 | minutes | 2026 | Long Island, New York | Lou DeBrino | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000917\|Open Circuit 9:17]] |
 | Bidgely patents in machine learning disaggregation, company figure | close to two dozen | patents | 2026 |  | Ted Nielsen | [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000446\|Open Circuit 4:46]] |
 
 ## Mental Models
 
-- **The credit card statement test:** A bill that states only a total gives a customer nothing to act on. Itemize it by appliance and hour, and the customer can connect cost to behavior before a time-varying rate applies. (Ted Nielsen, [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000446|Open Circuit 4:46]])
+- **The credit card statement test:** A bill that states only a total gives a customer nothing to act on. Itemize it by appliance and hour, and the customer can connect cost to behavior before a time-varying rate applies. Nielsen credits the analogy to DeBrino and his team. (Ted Nielsen, [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t000446|Open Circuit 4:46]])
 - **Ask why an asset is stressed, not only when:** Seeing that a feeder is overloaded is easy. Whether to build or to pay customers to shift depends on which end uses cause the peak, because comfort loads barely move and vehicle charging often can. (Ted Nielsen, [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t001550|Open Circuit 15:50]])
 
 ## Disagreements
 
-- **How to inform customers about energy use:** Customer-specific appliance data is more useful than comparing a home with its neighbors, which angered some customers and rarely compared similar homes. Against: The neighbor-comparison paper report [[Public Service Enterprise Group|PSEG]] Long Island used to send (Lou DeBrino, [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t001019|Open Circuit 10:19]])
+- **How to inform customers about energy use:** Customer-specific appliance data is more useful than comparing a home with its neighbors, which could anger customers and in many cases did not compare similar homes. Against: The neighbor-comparison paper report [[Public Service Enterprise Group|PSEG]] Long Island used to send (Lou DeBrino, [[Open Circuit 2026-07-14 Turning customer data into grid intelligence partner content (Transcript)#^t001019|Open Circuit 10:19]])
 
 ## Concepts
 

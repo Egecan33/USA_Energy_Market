@@ -83,6 +83,8 @@ The interview describes a concrete structure for turning [[Transmission Congesti
   > You might use cash-based credit enhancements and letters of credit
 - Power plant developers should consider splitting their output between a data center and the grid or another buyer, instead of relying on one traditional offtaker. (John Belizaire, [[Currents 2026-01-15 Ep330 Using Curtailed Power for Data Centers (Transcript)#^t003341|Currents 33:41]]; opinion, medium confidence)
   > Maybe you sell some of your power to the data center and some to the grid or some to another off taker
+- A very big surge in new power plants, renewable and non-renewable, is still to come because of the technology wave behind AI, says Belizaire, whose company develops data centers beside power plants. (John Belizaire, [[Currents 2026-01-15 Ep330 Using Curtailed Power for Data Centers (Transcript)#^t003341|Currents 33:41]]; forecast, low confidence)
+  > you're still going to see a very big surge in the development of power, both renewable and non-renewable on the grid
 
 ## Numbers
 
@@ -98,7 +100,7 @@ The interview describes a concrete structure for turning [[Transmission Congesti
 
 ## Mental Models
 
-- **The McDonald's and Burger King problem:** Rivals who all search for the best location end up side by side and spoil it for each other. In wind and solar, the best resource area fills with projects until the shared grid connection becomes the limit. (John Belizaire, [[Currents 2026-01-15 Ep330 Using Curtailed Power for Data Centers (Transcript)#^t000319|Currents 3:19]])
+- **The McDonald's and Burger King problem:** Rivals who all search for the best location end up side by side and spoil it for each other. In wind and solar, the best resource areas fill with projects side by side that all face curtailment. Host Todd Alexander adds the cause: the area gets overbuilt and transmission is missing. (John Belizaire, [[Currents 2026-01-15 Ep330 Using Curtailed Power for Data Centers (Transcript)#^t000319|Currents 3:19]])
 - **Move the load to the power:** The usual question is how to bring electricity to data centers near population centers. Reversing it, and moving computing that can tolerate distance and pauses to places with spare power, avoids some of the wait for the grid. (John Belizaire, [[Currents 2026-01-15 Ep330 Using Curtailed Power for Data Centers (Transcript)#^t001110|Currents 11:10]])
 
 ## Predictions

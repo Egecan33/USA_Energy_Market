@@ -77,7 +77,7 @@ It records the 2022 sales case for mobile, on-site gas units for customers, such
   > we are supporting [[Electric Reliability Council of Texas|ERCOT]] in the region by having a bunch of our mobile units at different substations
 - A 30 MW mobile turbine can be dismantled, moved and reassembled in as little as two days, Shah says, and is often ready before the rest of the plant. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t001401|The POWER Podcast 14:01]]; number, medium confidence)
   > relocate it and reassemble the whole thing in as little as two days, basically
-- A 70 MW aeroderivative plant in the US Northeast fits on about three quarters of an acre, where Shah estimates solar would give 100 to 200 kW and a four-hour battery about 15 MW. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t001513|The POWER Podcast 15:13]]; number, medium confidence)
+- A 70 MW aeroderivative plant in the US Northeast, due to go commercial in 2023, will take barely three quarters of an acre, where Shah estimates solar would give 100 to 200 kW and a four-hour battery about 15 MW. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t001513|The POWER Podcast 15:13]]; number, medium confidence)
   > 70 megawatt of reliable and dispatchable power in a footprint that's you know barely three quarters of an acre
 - Green hydrogen made from excess renewable power could cover seasonal gaps in renewable output and be burned in gas turbines, Shah argues, provided enough of it is produced. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t001728|The POWER Podcast 17:28]]; opinion, low confidence)
   > Now, large-scale energy storage will enable utilities to compensate for long-term seasonal availability variation of renewable resources
@@ -107,7 +107,7 @@ It records the 2022 sales case for mobile, on-site gas units for customers, such
 
 ## Mental Models
 
-- **Peaking and reverse peaking:** A shortage can come from either side. In classic peaking demand climbs past supply; in reverse peaking demand is steady and supply falls away. Ask which side is moving before you choose the plant. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t000309|The POWER Podcast 3:09]])
+- **Peaking and reverse peaking:** A shortage can come from either side. In classic peaking demand climbs past supply; in reverse peaking demand is steady and supply falls away. (Harsh Shah, [[The POWER Podcast 2022-09-28 121. Four Important Ways Aero-Derivative Gas Turbines Are Being Utilized (Transcript)#^t000309|The POWER Podcast 3:09]])
 
 ## Predictions
 
@@ -153,3 +153,4 @@ It records the 2022 sales case for mobile, on-site gas units for customers, such
 - Did the FT4000 and FT8 turbines reach 30% hydrogen capability by 2025?
 - What do these units cost per kilowatt and per megawatt-hour next to batteries or larger peakers? Shah calls them very affordable but gives no figure.
 - Shah links China's mining ban to September 2019 while giving a US share for August 2021. When did the ban take effect, and what drove the shift?
+- How fast is a mobile unit really on line? Shah says as little as two days to move and reassemble one, while the show notes say emergency power in nine days or less upon arrival.

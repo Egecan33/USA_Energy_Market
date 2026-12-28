@@ -33,7 +33,7 @@ Shayle Kann interviews Carlos Araque, CEO and co-founder of Quaise Energy, about
 
 ## Why It Matters
 
-It gives dated milestones that can be checked, and it separates two risks that are easily merged: opening permeability in hot rock, which decides the first project, and drilling cheaply at extreme temperature, which decides whether the resource works far from volcanic regions. The cost and output figures are the targets of a startup CEO who is raising money, with no flow test yet behind them. Kann raised the question of how fast output would decline, and Araque gave no [[Production Decline Rate|decline rate]].
+It gives dated milestones that can be checked, and it separates two risks that are easily merged: opening permeability in hot rock, which decides the first project, and drilling cheaply at extreme temperature, which decides whether the resource works far from volcanic regions. The cost and output figures are the targets of the CEO of a startup whose wells cost tens of millions of dollars each, with no flow test yet behind them. Kann raised the question of how fast output would decline, and Araque gave no [[Production Decline Rate|decline rate]].
 
 ## Episode Map
 

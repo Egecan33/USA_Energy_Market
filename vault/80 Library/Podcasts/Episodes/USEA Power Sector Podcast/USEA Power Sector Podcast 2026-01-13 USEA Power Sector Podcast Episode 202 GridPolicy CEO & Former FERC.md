@@ -76,7 +76,7 @@ The [[Entergy]] story is a first-hand account of an independent, [[Federal Energ
   > that act has never been effectively used
 - States' fear of losing jurisdiction, seen in the reaction to FERC's advance rulemaking on [[Large Load Interconnection|large load interconnection]], is an obstacle that federal transmission policy has to work through with them. (Jon Wellinghoff, [[USEA Power Sector Podcast 2026-01-13 USEA Power Sector Podcast Episode 202 GridPolicy CEO & Former FERC (Transcript)#^t001113|USEA Power Sector Podcast 11:13]]; opinion, medium confidence)
   > states are very concerned obviously about you know their jurisdiction being taken away
-- Wellinghoff knows of no other country that plans transmission state by state. He contrasts the US with China, whose linked grid carries solar and wind from its north and west to eastern load centers. (Jon Wellinghoff, [[USEA Power Sector Podcast 2026-01-13 USEA Power Sector Podcast Episode 202 GridPolicy CEO & Former FERC (Transcript)#^t001313|USEA Power Sector Podcast 13:13]]; opinion, medium confidence)
+- Wellinghoff knows of no other country that plans transmission state by state. He contrasts the US with China, whose linked grid carries solar and wind from Mongolia, as he puts it, and the western provinces to eastern load centers. (Jon Wellinghoff, [[USEA Power Sector Podcast 2026-01-13 USEA Power Sector Podcast Episode 202 GridPolicy CEO & Former FERC (Transcript)#^t001313|USEA Power Sector Podcast 13:13]]; opinion, medium confidence)
   > there is no other country that I know of on the globe that plans transmission on a statebystate basis
 
 ## Numbers

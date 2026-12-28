@@ -99,6 +99,8 @@ It is the [[Electric Reliability Council of Texas|ERCOT]] market designer's own 
   > trying to find a solution that works for that particular region is more effective than trying to use a solution created in another region
 - ERCOT sees widespread home batteries as an opportunity if they join a program and respond to price signals, and as a challenge if their operation stays invisible to the grid operator. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t004238|Transmission 42:38]]; opinion, medium confidence)
   > It's better to have those visibility on those resources than to lack the visibility on those resources
+- ERCOT spent the past year working with stakeholders on a market design framework that names the attributes it wants, such as flexibility, dispatchability, resiliency, affordability and efficiency, and uses it to judge products like DRRS. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t004341|Transmission 43:41]]; fact, high confidence)
+  > over the past year, we've been working with stakeholders to describe a framework to help us identify what attributes we want our market to have
 
 ## Numbers
 
@@ -119,8 +121,8 @@ It is the [[Electric Reliability Council of Texas|ERCOT]] market designer's own 
 
 ## Mental Models
 
-- **Leaving the house when it is on fire:** A price that rises only during the shortage tells people to act when it is too late to build. Ask of any market [[Signal Energy|signal]] whether it arrives before the response time of the resource it is meant to call. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t001038|Transmission 10:38]])
-- **Victim of its own success:** High prices attract a technology until its own volume removes the spikes and it competes mainly with copies of itself. Judge a market by who the marginal competitor is, not only by its past prices. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t001138|Transmission 11:38]])
+- **Leaving the house when it is on fire:** A price that rises only during the shortage tells people to act when it is too late to build. Collins wants better signals in advance of an event, for example ahead of [[Computational Load|data center load]] growth. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t001038|Transmission 10:38]])
+- **Victim of its own success:** High prices attract a technology until its own volume removes the spikes and it competes mainly with copies of itself. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t001138|Transmission 11:38]])
 - **Fit the design to the region:** Several designs can reach the same outcome. What works depends on the structure of the participants and what they will accept, so a local solution tends to beat one imported from another market. (Keith Collins, [[Transmission 2026-02-03 Why ERCOT's $5k Price Spikes Are Actually Good for Reliability (ERCOT) 2 (Transcript)#^t003714|Transmission 37:14]])
 
 ## Predictions

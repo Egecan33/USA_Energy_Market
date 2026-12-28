@@ -70,6 +70,8 @@ It gives a provider's list of the process steps that make US [[Behind-the-Meter 
   > we were selling at like 30% below the utility
 - Powell says the [[Inflation Reduction Act]] helped Sunrun most through a long and stable extension of the federal tax credit, ahead of the [[Energy Community Bonus|energy community]], low-income and [[Domestic Content Bonus|domestic content]] adders that were still reaching the market in 2023. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0062|Volts ¶62]]; fact, high confidence)
   > the most significant impact on us was just the extension of the federal tax credit
+- Powell says most US households that install solar have low or moderate incomes, despite what people think. She gives no source, and Sunrun hopes to use the tax credit adder for such customers. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0062|Volts ¶62]]; fact, low confidence)
+  > the majority of households installing solar are low and modern income households in the United States
 - Critics of [[Net Energy Metering|net metering]] argue that when solar owners wipe out their bills, the fixed costs of the grid fall on customers who cannot afford solar. Roberts presents this as the critics' case, not as his own finding. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0063|Volts ¶63]]; mechanism, medium confidence)
   > all the fixed costs of maintaining the grid get lumped onto who remains
 - Powell counters that solar customers tend to be the first to add electric vehicles, [[Heat Pump|heat pumps]] and induction stoves, so that in many cases a solar home ended up using more utility load than before. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0065|Volts ¶65]]; mechanism, medium confidence)
@@ -109,7 +111,7 @@ It gives a provider's list of the process steps that make US [[Behind-the-Meter 
 
 - **Asset lens against threat lens:** Asking how a new technology can become valuable to the system gives a different answer from asking how to cope with a disruption. Powell uses this to explain why utilities facing the same [[Behind-the-Meter Solar|rooftop solar]] reach opposite policies. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0064|Volts ¶64]])
 - **Flatten the peak instead of chasing it:** A grid built for the worst minute of a rare day stands partly idle. Coordinating many small loads and batteries lowers the peak itself, so less has to be built for it. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0075|Volts ¶75]])
-- **Graceful degradation:** A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Reliability planning should compare how resources fail, not only their size. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0084|Volts ¶84]])
+- **Graceful degradation:** A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Roberts uses the system architecture term "degrades gracefully" for a [[Virtual Power Plant|virtual power plant]], against a gas plant with one point of failure. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0084|Volts ¶84]])
 
 ## Predictions
 
@@ -170,6 +172,7 @@ It gives a provider's list of the process steps that make US [[Behind-the-Meter 
 
 - How large is the [[Cost Shifting|cost shift]] from [[Net Energy Metering|net metering]] once added electric load is counted? Powell gives no figure.
 - How many megawatts did the 2023 [[Pacific Gas and Electric|PG&E]] battery program deliver at peak, and how many customers took part?
-- How should solar owners be paid when they defer a grid project? Both speakers say no clear mechanism exists.
+- How should solar owners be paid when they defer a grid project? Roberts knows of no mechanism, and Powell says it can happen but does not describe one.
 - What will it cost [[Sunrun]] to remove and recycle the systems it owns?
 - Which utilities still block meter collars, and on what grounds?
+- Do low and moderate income households make up most US solar adopters, as Powell says without a source?

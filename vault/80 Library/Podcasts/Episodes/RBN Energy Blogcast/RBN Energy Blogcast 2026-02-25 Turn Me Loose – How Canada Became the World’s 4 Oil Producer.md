@@ -21,7 +21,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] traces Canada's record 5.6 MMb/d of crude and condensate to Alberta's [[Oil Sands|oil sands]], where growth since 2018 has come from expansions and better use of existing sites instead of new projects.
+> [[RBN Energy|RBN]] traces Canada's record 5.6 MMb/d of crude and condensate to Alberta's [[Oil Sands|oil sands]], where growth since 2018 has come from expansions and better use of existing sites instead of new sites.
 
 [[RBN Energy Blogcast]] · 2026-02-25 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10747/combined.mp3) · [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)|Transcript]]
 
@@ -31,11 +31,11 @@ This narrated [[RBN Energy|RBN]] blog by Mike Dunn is the first of a series on C
 
 ## Why It Matters
 
-It is a compact production baseline for anyone who follows [[Heavy Crude Oil|heavy crude]] differentials: what grew, why it kept growing without new projects, and how much must be exported. Alberta's output also swings by 500,000 to 800,000 barrels a day within a year, so a monthly change is not always a trend. [[RBN Energy|RBN]] sells market data and consulting, and this part describes supply only; the price and pipeline analysis is in later posts.
+It is a compact production baseline for anyone who follows [[Heavy Crude Oil|heavy crude]] differentials: what grew, why it kept growing without new sites, and how much must be exported. Alberta's output also swings by 500,000 to 800,000 barrels a day within a year, so a monthly change is not always a trend. [[RBN Energy|RBN]] sells market data and consulting, and this part describes supply only; the price and pipeline analysis is in later posts.
 
 ## Episode Map
 
-- [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)#^t000002|0:02]] **Record output and where it comes from:** Canada nears 5.6 million barrels a day, almost all from the western basin, broken down by type of crude.
+- [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)#^t000002|0:02]] **Record output and where it comes from:** Canada reaches 5.6 million barrels a day, almost all from the western basin, broken down by type of crude.
 - [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)#^t000221|2:21]] **How the [[Oil Sands|oil sands]] were built:** High prices, US pipeline links and steam-assisted recovery drew investment in the 2000s.
 - [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)#^t000336|3:36]] **From greenfield to brownfield:** Foreign majors left, capacity additions slowed, and existing sites were run harder.
 - [[RBN Energy Blogcast 2026-02-25 Turn Me Loose – How Canada Became the World’s 4 Oil Producer (Transcript)#^t000553|5:53]] **Condensate and [[Diluent|diluent]]:** Montney liquids grew because bitumen producers pay a premium for diluent.

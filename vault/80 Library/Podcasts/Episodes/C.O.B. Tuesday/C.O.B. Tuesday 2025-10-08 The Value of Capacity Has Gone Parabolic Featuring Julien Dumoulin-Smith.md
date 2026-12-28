@@ -67,7 +67,7 @@ It gives a way to read power markets without a published capacity price: the cos
   > I'll tell you about eight years of growth because I've now signed a counterparty, which is a big tech company
 - Tech companies contract for power rather than buy power companies because they do not want to be capital intensive or [[Federal Energy Regulatory Commission|FERC]] regulated; if they were committed to owning such assets, they would build or buy plants outright. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t001831|C.O.B. Tuesday 18:31]]; opinion, medium confidence)
   > Like they don't want to be FERC regulated, A.
-- The main reason there are fewer [[Data Center|data center]] contracts with existing power plants than investors expected is political palatability: states do not take kindly to a plant being pulled from the grid for one customer. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t002242|C.O.B. Tuesday 22:42]]; opinion, medium confidence)
+- The main reason there are fewer [[Data Center|data center]] contracts with existing power plants than investors expected is political palatability: states may not take kindly to a plant being pulled from the grid for one customer. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t002242|C.O.B. Tuesday 22:42]]; opinion, medium confidence)
   > maybe the states don't take too kindly to it either
 - [[Vistra]] paired its plan to commit a nuclear plant to a data center with an offer to give Texas a new gas plant, which Dumoulin-Smith says shows how the company and the state have adapted to each other. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t002242|C.O.B. Tuesday 22:42]]; fact, medium confidence)
   > I'm going to have to give trade you, the state, proverbially, a new gas plant
@@ -156,6 +156,8 @@ It gives a way to read power markets without a published capacity price: the cos
   > That's not tomorrow. That's a 26, 27, 28 story, right?
 - [ ] The gas turbine supply constraint will start to ease going into the 2030s, helped by a modest supply expansion and by buyers unwilling to pay top dollar. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t004039|C.O.B. Tuesday 40:39]])
   > by the time you get into the 2030s, the narrative of being supply constrained starts to um dissipate
+- [ ] Independent power producers will bring their most substantive [[Data Center|data center]] contract updates so far; Dumoulin-Smith calls every company in the sector ripe for one. (Julien Dumoulin-Smith, [[C.O.B. Tuesday 2025-10-08 The Value of Capacity Has Gone Parabolic Featuring Julien Dumoulin-Smith (Transcript)#^t005929|C.O.B. Tuesday 59:29]])
+  > I would say every single company is ripe for real, the most substantive updates of data centers they have seen thus far
 
 ## Disagreements
 

@@ -96,6 +96,8 @@ Readers of the weekly positioning reports learn that the labels mislead: produce
   > there is a fair amount of shorts, oil shorts being held as part of what I call crisis alpha portfolio
 - Oil could draw buyers who want inflation protection: Bouchouev cites a paper that ranks it first among assets in periods of high unexpected inflation, and says the oil-to-gold ratio is at a hundred-year low. (Ilia Bouchouev, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t005049|Oil Ground Up 50:49]]; opinion, medium confidence)
   > oil uh to gold ratio is at a hundred year low
+- Professional oil traders still held bullish spreads in September 2025, Bouchouev says, because visible inventories had not risen after more than a year of oversupply talk and geopolitical risk made short spreads a poor bet, although the consensus is that the curve must flip to contango in 2026. (Ilia Bouchouev, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t003315|Oil Ground Up 33:15]]; mechanism, medium confidence)
+  > so far the inventories haven't even bugged in a visible inventories
 
 ## Numbers
 
@@ -165,7 +167,7 @@ Readers of the weekly positioning reports learn that the labels mislead: produce
 - Virtual Barrels, Ilia Bouchouev (book, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t000122|Oil Ground Up 1:22]])
 - [[Commitments of Traders Report|Commitments of Traders report]], [[Commodity Futures Trading Commission]] (dataset, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t000858|Oil Ground Up 8:58]])
 - Virtual Barrels YouTube channel, Ilia Bouchouev (other, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t001526|Oil Ground Up 15:26]])
-- Oil quantamental series, Oxford Institute for Energy Studies (paper, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t002653|Oil Ground Up 26:53]])
+- Oil quantamental series, Ilia Bouchouev, published with the Oxford Institute for Energy Studies (paper, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t002653|Oil Ground Up 26:53]])
 - [[Short-Term Energy Outlook 2|Short-Term Energy Outlook]], [[Energy Information Administration]] (report, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t004105|Oil Ground Up 41:05]])
 - Paper ranking asset performance in periods of high unexpected inflation (paper, [[Oil Ground Up 2025-09-17 Unpacking Oil's Virtual Barrel and How 'Fast Money' Drives Oil Prices (Transcript)#^t004946|Oil Ground Up 49:46]])
 

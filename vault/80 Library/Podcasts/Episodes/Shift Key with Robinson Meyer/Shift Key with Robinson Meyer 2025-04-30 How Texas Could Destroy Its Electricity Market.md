@@ -39,7 +39,7 @@ Robinson Meyer and Jesse Jenkins ask Doug Lewin, an Austin clean energy consulta
 
 ## Why It Matters
 
-Resource-specific firming is an idea Lewin expects to spread to other states, and this episode gives the clearest case against it: backup sized to system risk costs less than backup sized to each plant. It also shows how a retroactive rule would reach ordinary businesses through change-in-law clauses in power contracts. Lewin advises clients on clean energy and speaks as an opponent of the bills, and the cost estimates come from him, from Jenkins or from studies by business groups on the same side.
+Resource-specific firming is an idea Lewin expects to spread to other states, and this episode gives a detailed case against it: backup sized to system risk costs less than backup sized to each plant. It also shows how a retroactive rule would reach ordinary businesses through change-in-law clauses in power contracts. Lewin advises clients on clean energy and speaks as an opponent of the bills, and the cost estimates come from him, from Jenkins or from studies by business groups on the same side.
 
 ## Episode Map
 
@@ -92,6 +92,8 @@ Resource-specific firming is an idea Lewin expects to spread to other states, an
   > We have them at seven or eight in the evening
 - [[Electric Resistance Heating|Electric resistance heating]] makes winter peaks hard to manage in Texas: an apartment on a very cold day can use as much power as a 3,000 square foot house on a 100-degree day, which is why Lewin wants efficiency joined to [[Demand Response|demand response]]. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t004105|Shift Key with Robinson Meyer 41:05]]; mechanism, medium confidence)
   > an apartment on a cold, cold day is using as much power as a 3,000 square foot house is using on a hundred degree day
+- Most projections, even midline ones, put future Texas load growth at 9% or 10%, Lewin says, roughly the pace of the 1950s and 1960s when air conditioning was arriving. He names no source. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t004105|Shift Key with Robinson Meyer 41:05]]; forecast, medium confidence)
+  > most of the projections, even the midline projections, are Texas will be at a nine or 10% growth
 - An [[Aurora Energy Research]] study for the Texas Association of Business found that some of the bills could lead to up to 3 GW of summer outages and add about $200 a year to residential bills, as cited by Lewin. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t002945|Shift Key with Robinson Meyer 29:45]]; number, medium confidence)
   > we would have up to three gigawatts worth of outages in the summer
 - Wind, solar and storage projects already built in Texas will pay landowners and local governments about $20 to $25 billion over their lifetimes, according to University of Texas research cited by Lewin. Some rural Republicans cited local benefits in opposing a firming bill. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t001341|Shift Key with Robinson Meyer 13:41]]; number, medium confidence)
@@ -115,7 +117,7 @@ Resource-specific firming is an idea Lewin expects to spread to other states, an
 
 ## Mental Models
 
-- **Firm the system, not the plant:** Plants fail at different times and for different reasons, so shared backup covers many of them. Assigning backup plant by plant buys the same insurance many times over. Set reserves by the risk of the whole and then argue about cost shares. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t001655|Shift Key with Robinson Meyer 16:55]])
+- **Firm the system, not the plant:** Set the amount of backup by the risk the whole system faces, not by the type of each resource. Making every plant carry its own backup is far less economically efficient; a hearing witness Lewin quotes called the result a thousand mini ERCOTs. (Doug Lewin, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t001655|Shift Key with Robinson Meyer 16:55]])
 - **The basketball team test:** Judge a power mix as a team with different roles, not by asking each player to do every job. Expecting wind to act like gas, or gas to act like solar, misses the aim, which is a set of resources that together meet demand. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-04-30 How Texas Could Destroy Its Electricity Market (Transcript)#^t003655|Shift Key with Robinson Meyer 36:55]])
 
 ## Predictions

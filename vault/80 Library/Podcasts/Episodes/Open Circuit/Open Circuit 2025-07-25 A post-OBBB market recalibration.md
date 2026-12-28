@@ -54,7 +54,7 @@ For developers the message is that eligibility risk now sits in guidance and per
 
 ## Key Claims
 
-- [[Rhodium Group]] projected that the 2025 tax law would cut US clean energy capacity additions by 57 to 62%, as read out by Hamilton. She says by 2025, which is probably a slip for a later year. (Katherine Hamilton, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t000647|Open Circuit 6:47]]; number, medium confidence)
+- [[Rhodium Group]] projected that the 2025 tax law would cut US clean energy capacity additions by 57 to 62%, as read out by Hamilton. She says by 2025, which is probably a slip for a later year. (Katherine Hamilton, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t000647|Open Circuit 6:47]]; number, low confidence)
   > a decrease in clean energy capacity additions um of 57 to 62%
 - Princeton's REPEAT project projected that the 2025 tax law would reduce cumulative US clean energy and fuels investment by half a trillion dollars between 2025 and 2035, and clean generation by 820 TWh by 2035. (Katherine Hamilton, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t000647|Open Circuit 6:47]]; number, medium confidence)
   > reduced clean energy generation by 820 terowatt hours by 2035
@@ -94,6 +94,8 @@ For developers the message is that eligibility risk now sits in guidance and per
   > data centers are already upwards of 25% of electricity demand
 - Samaras proposes smart AI fast lanes: data center projects opt in, and private and philanthropic money, routed through a DOE-linked foundation, adds clean supply or community grid upgrades to what the developer builds. (Costa Samaras, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t005431|Open Circuit 54:31]]; opinion, medium confidence)
   > Come to us with uh an opportunity to build a bunch of clean energy and we'll double it
+- Rising US electricity costs come largely from many years of underinvestment in transmission and distribution and not from generation, one panelist argues, so keeping old coal plants running will not help. (Unclear speaker, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t004208|Open Circuit 42:08]]; opinion, medium confidence)
+  > it's been because of the disinvestment over many years of transmission and distribution
 
 ## Numbers
 
@@ -185,3 +187,4 @@ For developers the message is that eligibility risk now sits in guidance and per
 - Would a regional version of the [[US Department of Energy|DOE]] study still show a large rise in outage hours? The panel offers no alternative estimate.
 - What would cover the gap if storage and transmission are not built in time and old plants retire anyway?
 - Would developers accept fees or conditions for AI fast lanes, and who would fund the added investment?
+- By which year does [[Rhodium Group|Rhodium]]'s 57 to 62% cut in clean capacity additions apply? Hamilton says 2025, while the show notes speak of as much as 60% over the next decade.

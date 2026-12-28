@@ -31,7 +31,7 @@ updated: '2026-12-28'
 > [!warning] Free preview
 > The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
-> Bandera [[Electric Cooperative|Electric Co-op]]'s John Padalino says his rural Texas system peaks at about 170 MW in summer but has hit 290 MW in winter, so better insulation and control of home devices matter as much as new supply.
+> Bandera [[Electric Cooperative|Electric Co-op]]'s John Padalino says his rural Texas system peaks at about 170 MW in summer but has hit 290 MW in winter, so Texas must also work on the demand side, with better insulation and control of home devices.
 
 [[Energy Capital Podcast]] · 2024-03-07 · Guests: [[John Padalino]] (Member of the [[Public Utility Commission of Texas|Texas PUC]]'s aggregated [[Distributed Energy Resource|distributed energy resource]] task force, Bandera Electric Cooperative) · [Listen](https://www.texasenergyandpower.com/p/electric-co-ops-and-local-power-with) · [[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino (Transcript)|Transcript]]
 
@@ -99,7 +99,7 @@ It puts real system numbers behind the claim that parts of Texas are now [[Winte
 
 ## Disagreements
 
-- **Where Texas looks for reliability:** Demand-side work on homes and controlled devices deserves as much thought as supply. Against: Legislative reform efforts that Padalino says focused solely on the supply side (John Padalino, [[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino (Transcript)#^t001728|Energy Capital Podcast 17:28]])
+- **Where Texas looks for reliability:** Texas also has to think about the demand side: better insulated homes and controlled devices. Against: Legislative reform efforts that Padalino says focused solely on the supply side (John Padalino, [[Energy Capital Podcast 2024-03-07 Electric Co-Ops and Local Power with John Padalino (Transcript)#^t001728|Energy Capital Podcast 17:28]])
 
 ## Concepts
 

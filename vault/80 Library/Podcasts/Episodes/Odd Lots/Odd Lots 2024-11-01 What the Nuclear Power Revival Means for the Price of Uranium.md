@@ -53,7 +53,7 @@ It gives a compact argument for why uranium prices can rise without hurting nucl
 
 ## Key Claims
 
-- The uranium market is about 200 million pounds a year, or 100,000 tons, so ten years of world uranium supply would fit in one year of copper output from Escondida, the largest copper mine. (Bob Brackett, [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium (Transcript)#^t000758|Odd Lots 7:58]]; number, high confidence)
+- The uranium market is about 200 million pounds a year, or 100,000 tons, so ten years of world uranium supply would fit in one year of copper output from Escondida, the largest copper mine. He says "one hundred thousand kilotons", but his own division of pounds by 2,000 gives 100,000 tons. (Bob Brackett, [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium (Transcript)#^t000758|Odd Lots 7:58]]; number, medium confidence)
   > you could fit ten of the entire uranium industry within a single copper mind
 - Most uranium is drilled for rather than mined in pits: wells send fluid into a sandstone reservoir and the dissolved uranium is pumped up and processed into [[Uranium Ore Concentrate|yellowcake]]. (Bob Brackett, [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium (Transcript)#^t000452|Odd Lots 4:52]]; mechanism, high confidence)
   > the majority of uranium [[Yellow Cake plc|yellow cake]] U three eight comes out of the ground through insituo leaching
@@ -91,6 +91,8 @@ It gives a compact argument for why uranium prices can rise without hurting nucl
   > you could take a million or two barrels off the market from Iran
 - Governments are unlikely to release uranium stockpiles or warhead material because prices are high; Brackett expects them to treat uranium as a strategic reserve, as they do gold. (Bob Brackett, [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium (Transcript)#^t003926|Odd Lots 39:26]]; opinion, medium confidence)
   > it's highly unlikely that governments are like, let's make a quick buck
+- New uranium supply should start with mines reactivated in the US and Canada, which need little capital and are closer to home, while Brackett expects the larger volumes to come in the end from Namibia, Russia and Kazakhstan. (Bob Brackett, [[Odd Lots 2024-11-01 What the Nuclear Power Revival Means for the Price of Uranium (Transcript)#^t001702|Odd Lots 17:02]]; forecast, medium confidence)
+  > Russia, Kazakhstan have endowments, and that's where this supply is ultimately going to come from
 
 ## Numbers
 
@@ -174,3 +176,4 @@ It gives a compact argument for why uranium prices can rise without hurting nucl
 - Will falling solar and battery costs weaken the appetite for nuclear power, as Tracy Alloway suggests?
 - Will tech company money bring small modular reactors forward enough to change uranium demand?
 - Will most new lithium come from old oil fields through direct extraction or from high-altitude brines?
+- Is annual world uranium supply 100,000 tons? Brackett says "one hundred thousand kilotons", which does not fit the 200 million pounds he starts from.

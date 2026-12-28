@@ -69,7 +69,7 @@ It is a compact, first-hand explanation of how a physical [[Crude Oil Benchmark|
   > as the global product demand contracts, then we're expecting that those cracks will start to fall again
 - Traders in March 2020 expected an oversupply of around 10 million barrels, from falling demand and extra Saudi output, and were pricing it in. The speaker gives no time unit. (Emma Kettley, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000518|Oil Markets 5:18]]; number, low confidence)
   > they're expecting that to be you know 10 million barrel supply
-- Nigerian grades that normally sell at a premium to Dated Brent fell to deep discounts in March 2020, with Qua Iboe assessed at minus $2.75 a barrel, because European demand had dried up. (Nicholas Baldwin, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000623|Oil Markets 6:23]]; number, high confidence)
+- Nigerian grades that normally sell at a premium to Dated Brent fell to deep discounts in March 2020, with Bonny Light and Qua Iboe assessed at minus $2.75 a barrel, because European demand had dried up. (Nicholas Baldwin, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000623|Oil Markets 6:23]]; number, high confidence)
   > we last assessed at minus $2.75 per barrel to dated brand
 - Nigeria cut its official selling prices by $5 to $6 a barrel in a month, to more than $3 below Dated Brent; traders thought this would limit losses for term buyers more than raise demand. (Nicholas Baldwin, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000727|Oil Markets 7:27]]; number, high confidence)
   > down a between five and six dollars a barrel on the previous month
@@ -79,6 +79,8 @@ It is a compact, first-hand explanation of how a physical [[Crude Oil Benchmark|
   > almost 100% of the 40s loading program was was heading to Asia
 - Between 1 and 1.5 million barrels a day of US crude was expected to land in Europe in April and into May 2020, which added to the surplus there. (Emma Kettley, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000937|Oil Markets 9:37]]; number, medium confidence)
   > between 1 million and 1.5 million barrels a day of US crude expected to land in Europe
+- Libyan output was a further risk in late March 2020: Kettley says that if production there came back online, the extra barrels would only worsen the oversupply. (Emma Kettley, [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t001046|Oil Markets 10:46]]; opinion, medium confidence)
+  > that's only going to exacerbate the oversupply situation
 
 ## Numbers
 
@@ -87,7 +89,7 @@ It is a compact, first-hand explanation of how a physical [[Crude Oil Benchmark|
 | [[Dated Brent]] assessment | nearly 22 | $/bbl | 2020-03-23 | North Sea | Joel Hanley | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000000\|Oil Markets 0:00]] |
 | Dated Brent trading range from the last quarter of 2019 to mid-February 2020 | 55 to 75 | $/bbl | 2020-02 | North Sea | Joel Hanley | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000000\|Oil Markets 0:00]] |
 | Fall in Dated Brent in less than three weeks | over 50 | percent | 2020-03 | North Sea | Emma Kettley | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000107\|Oil Markets 1:07]] |
-| Qua Iboe differential to Dated Brent | -2.75 | $/bbl | 2020-03 | Nigeria | Nicholas Baldwin | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000623\|Oil Markets 6:23]] |
+| Bonny Light and Qua Iboe differential to Dated Brent | -2.75 | $/bbl | 2020-03 | Nigeria | Nicholas Baldwin | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000623\|Oil Markets 6:23]] |
 | Cut in Nigerian official selling prices from the previous month | 5 to 6 | $/bbl | 2020-03 | Nigeria | Nicholas Baldwin | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000727\|Oil Markets 7:27]] |
 | Nigerian crude production, host's estimate | nearly 2 million | barrels per day | 2020-03 | Nigeria | Joel Hanley | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000623\|Oil Markets 6:23]] |
 | US crude expected to arrive in Europe | 1 to 1.5 million | barrels per day | 2020-04 | Europe | Emma Kettley | [[Oil Markets 2020-03-26 Crude oil markets and coronavirus face off (Transcript)#^t000937\|Oil Markets 9:37]] |

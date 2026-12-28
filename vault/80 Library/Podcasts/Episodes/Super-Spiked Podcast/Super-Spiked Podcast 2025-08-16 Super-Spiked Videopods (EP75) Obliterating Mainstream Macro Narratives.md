@@ -78,8 +78,8 @@ The useful idea is the link from published demand outlooks to the cost of capita
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Usual growth in world gas demand over ten years, history since 1990 | 25 to 30 | percent per decade | 2024 | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537\|Super-Spiked Podcast 5:37]] |
-| Recent growth in world gas demand over ten years | around 20 | percent per decade | 2024 | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537\|Super-Spiked Podcast 5:37]] |
+| Usual growth in world gas demand over ten years, history since 1990 | 25 to 30 | percent per decade |  | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537\|Super-Spiked Podcast 5:37]] |
+| Recent growth in world gas demand over ten years | around 20 | percent per decade |  | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537\|Super-Spiked Podcast 5:37]] |
 | Year of peak gas demand in the [[International Energy Agency\|IEA]] World Energy Outlook, as read by Murti | 2030 | year | 2025-08 | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000409\|Super-Spiked Podcast 4:09]] |
 | Market value of each of the two largest US independent gas producers | 25 to 30 | billion $ | 2025-08 | United States | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t001220\|Super-Spiked Podcast 12:20]] |
 | Life of an [[Liquefied Natural Gas\|LNG]] business | 25 to 30 plus | years | 2025-08 | Global | Arjun Murti | [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t001404\|Super-Spiked Podcast 14:04]] |
@@ -87,7 +87,7 @@ The useful idea is the link from published demand outlooks to the cost of capita
 ## Mental Models
 
 - **Energy's hierarchy of needs:** Order what energy users want: first that it is available and reliable, then that it is affordable, and at country level that it is secure. A forecast that starts from any other goal will misread behaviour. (Arjun Murti, [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000208|Super-Spiked Podcast 2:08]])
-- **Rolling ten-year growth test:** Turn a long forecast into ten-year growth rates and set them beside history. A line that looks gentle in absolute terms may hide a break with every past decade, which the forecaster should have to explain. (Arjun Murti, [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537|Super-Spiked Podcast 5:37]])
+- **Rolling ten-year growth test:** Turn a long forecast into ten-year growth rates and set them beside history. Murti uses it to show that all three outlooks he plots assume a slowdown from the 20% to 30% per decade seen so far. (Arjun Murti, [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t000537|Super-Spiked Podcast 5:37]])
 - **Forecasts move the cost of capital:** In an industry that borrows for decades, a widely used demand outlook is not only a prediction. By shaping what lenders believe, it can affect which projects get built. (Arjun Murti, [[Super-Spiked Podcast 2025-08-16 Super-Spiked Videopods (EP75) Obliterating Mainstream Macro Narratives (Transcript)#^t001220|Super-Spiked Podcast 12:20]])
 
 ## Predictions

@@ -59,11 +59,11 @@ Bottom-up model of a state-of-the-art lithium-ion cell factory (Degen and Schüt
   > of 30–55 kWhprod per kWhcell of battery cell when considering only the
 - With today's production know-how, post-lithium-ion cells are calculated to need 10.6 to 23.0 kWh per kWh of cell capacity, against 20.3 to 37.5 kWh for lithium-ion cells. Polymer solid state cells are at the low end and [[Sodium-Ion Battery|sodium-ion]] cells at the high end. These cells are not yet made at industrial scale, so the values are estimates. (p. 5)
   > know-how, PLIB cell production will require less energy (10.6–23.0 kWhprod
-- All lithium-ion and sodium-ion cells use the same average factory energy, 5.2 kWh per square metre of electrode, so their differences per kWh of cell come only from areal energy density: the more energy a square metre of cell holds, the fewer square metres have to be coated, dried and processed. (p. 3)
+- All lithium-ion and sodium-ion cells use the same average factory energy, 5.2 kWh per square metre of electrode, so their differences per kWh of cell come only from areal energy density: the more energy a square metre of cell holds, the fewer square metres have to be coated, dried and processed. Solid state cells need more energy per square metre (5.8 to 9.6 kWh) but less per kWh of cell, because they hold more energy per area. Lithium-sulfur (3.7) and lithium-air (3.5) cells need less per square metre but a comparable amount per kWh of cell (p. 7). (p. 3)
   > energy consumption of 5.2 kWhprod per m2cell in production. That means
 - In lithium-ion cell production today, the production steps of coating, drying and formation use the most energy, and the dry rooms, which keep air humidity very low, are the largest single energy consumer. (p. 2)
   > and formation, with the dry rooms being the largest energy consumer.
-- If the best combination of new production technologies were fully industrialized by 2040, energy per square metre of electrode would fall by 42.5 to 57.0 percent depending on chemistry. The experts considered full adoption unlikely, so the trend case assumes 80 percent and the minimum case 60 percent. (p. 5)
+- If the best combination of new production technologies were fully industrialized by 2040, energy per square metre of electrode would fall by 42.5 to 57.0 percent depending on chemistry. According to the expert workshops full adoption might be unlikely, so the trend case assumes 80 percent and the minimum case 60 percent. (p. 5)
   > between 42.5% and 57.0% savings in energy consumption per produced
 - Some of the savings swap gas for power. Dry coating is assumed to remove all thermal energy at the drying step but raise the machine's electricity use by 310 percent, and laser or near-infrared drying by 566 percent, while still cutting total factory energy per area of a lithium-ion cell by 18.2 and 12.3 percent. (p. 6)
   > No liquid has to be dried anymore, +310% −100%
@@ -94,7 +94,7 @@ Bottom-up model of a state-of-the-art lithium-ion cell factory (Degen and Schüt
 - The 2040 case depends on assumed adoption: 60 to 100 percent use of the new technologies, and [[Heat Pump|heat pumps]] in 60 percent of factories with a coefficient of performance of 1.5 to 2.5.
 - The paper has small internal inconsistencies. It says [[Lithium Iron Phosphate Battery|lithium iron phosphate]] and [[Sodium-Ion Battery|sodium-ion]] cells have the highest energy per kWh of cell (p. 8), but its own Figure 6 shows sodium-ion at 23.02 kWh, below NMC532 (29.24) and NMC622 (26.83). It calls learning effects less important than heat pumps although the quoted range is larger. The per-kWh reduction is given as 62 to 71 percent on page 5 and 62 to 70 percent on page 7. Learning is assumed at 3 to 5 percent per doubling in the methods but labelled 2 to 4 percent in Figure 5.
 - Demand and market share forecasts come from other sources published up to 2022. The study uses 2022 as its technology baseline.
-- The lead author works at a Fraunhofer institution for battery cell production, and one of the paper's conclusions is to invest more in production technology. The authors declare no competing interests.
+- The lead author works at a Fraunhofer institution for battery cell production, and one of the paper's conclusions is to invest more in production technology. The German Federal Ministry of Education and Research funded the work (grant 03XP0256, p. 12). The authors declare no competing interests.
 - Supplementary notes, tables and source data files are not in the extracted text. Most figure values are unreadable in the extraction; only the printed values of Figure 6 and Table 1 were used.
 
 ## Implications
@@ -102,7 +102,7 @@ Bottom-up model of a state-of-the-art lithium-ion cell factory (Degen and Schüt
 - To size a cell factory, multiply planned annual cell output by the intensity for its chemistry and technology year. As the miner's own arithmetic, 30 GWh a year of NMC811 cells at 22.45 kWh per kWh is about 670 GWh a year of electricity and gas together.
 - Ask for the electricity share, heat source and drying technology before turning such a figure into grid load. A move from gas drying to dry coating or [[Heat Pump|heat pumps]] lowers total energy but shifts demand towards the grid (inference from Table 1 and the heat pump assumption).
 - A switch from nickel-based to [[Lithium Iron Phosphate Battery|lithium iron phosphate]] cells raises factory energy for the same GWh of output, so chemistry announcements matter for load estimates.
-- Treat the 130,000 GWh figure as an upper reference with frozen technology, and quote it together with the 44,600 GWh improvement case and the year 2040.
+- Treat the 130,000 GWh figure as a frozen-technology reference for the middle demand scenario, not as a ceiling, and quote it together with the 44,600 GWh improvement case and the year 2040.
 
 ## Concepts
 

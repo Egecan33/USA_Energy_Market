@@ -35,7 +35,7 @@ Joel Santisteban, chief executive of Ecosuite, describes his company's platform 
 
 ## Why It Matters
 
-The Pepco pilot is a concrete case of trading some inverter control for faster grid access, a route that other distribution utilities could follow. The point about up-front tax credits also offers one reason why small solar portfolios underperform their forecasts. All performance figures and claims of leadership here come from the vendor and were not challenged.
+The Pepco pilot is a concrete case of trading some inverter control for faster grid access, a route that other distribution utilities could follow. The point about up-front tax credits also offers one reason why solar portfolios underperform. All performance figures and claims of leadership here come from the vendor and were not challenged. Ecosuite was spun out of developer EcoG and is open to investors, and the host has shown projects to EcoG's founder and invests in AI companies outside energy.
 
 ## Episode Map
 
@@ -131,5 +131,5 @@ The Pepco pilot is a concrete case of trading some inverter control for faster g
 
 - How much faster did projects in the Pepco pilot connect, and how much energy did they give up to curtailment?
 - What does the 80 to 90 percent rate for predicting inverter outages measure, and on how many inverters?
-- How large is the average gap between underwritten and actual output for small commercial solar portfolios?
+- How large is the average gap between underwritten and actual output for [[Behind-the-Meter Solar|distributed solar]] portfolios?
 - Who is liable when a utility command through a third-party device cuts a project's revenue?

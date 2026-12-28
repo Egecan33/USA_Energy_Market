@@ -37,7 +37,7 @@ It is a dated snapshot, from the end of April 2026, of how one oil trader read t
 
 ## Episode Map
 
-- [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000521|5:21]] **Why the UAE left now:** Elguindi calls it an old dispute settled at the least disruptive time, and more political than economic.
+- [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000521|5:21]] **Why the UAE chose to leave now:** Elguindi calls it an old dispute settled at the least disruptive time, and more political than economic.
 - [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000627|6:27]] **What it means for Saudi Arabia and [[Organization of the Petroleum Exporting Countries|OPEC]]:** Capacity after the crisis is unknown, so market management questions matter in three to five years.
 - [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000947|9:47]] **Futures against physical markets:** Futures sit below their early March high while physical prices [[Signal Energy|signal]] a long outage.
 - [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t001209|12:09]] **How the shortage moves west:** Different buying cycles brought the effect to Asia first and to US inventories only in late April.
@@ -47,7 +47,7 @@ It is a dated snapshot, from the end of April 2026, of how one oil trader read t
 
 ## Key Claims
 
-- Elguindi says the UAE left [[Organization of the Petroleum Exporting Countries|OPEC]] in April 2026 because the Hormuz crisis made it the least disruptive moment to do something it had wanted for five or six years. (Yasser Elguindi, [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000521|Columbia Energy Exchange 5:21]]; opinion, medium confidence)
+- Elguindi says the UAE announced its exit from [[Organization of the Petroleum Exporting Countries|OPEC]] in April 2026 because the Hormuz crisis made it the least disruptive moment to do something it had wanted for five or six years. (Yasser Elguindi, [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000521|Columbia Energy Exchange 5:21]]; opinion, medium confidence)
   > this would be the least disruptive time to allow this to happen
 - Elguindi sees the UAE's exit from OPEC as political: frustration with how its neighbors responded to Iran's strikes, which hit the UAE more than any other country, rather than a dispute about oil volumes. (Yasser Elguindi, [[Columbia Energy Exchange 2026-04-29 Iran Conflict Brief Why the UAE Is Leaving OPEC Now (Transcript)#^t000627|Columbia Energy Exchange 6:27]]; opinion, medium confidence)
   > this is much more of a political story than it is an economic or oil market story

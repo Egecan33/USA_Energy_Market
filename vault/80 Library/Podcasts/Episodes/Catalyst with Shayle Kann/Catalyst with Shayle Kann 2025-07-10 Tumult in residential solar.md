@@ -67,7 +67,7 @@ It explains the shift from loans to leases as a direct result of who may claim t
   > you're not going to get the tax credit after the end of this year
 - Under the final One Big Beautiful Bill Act, residential solar leasing companies keep the credit through 2027 and storage in theory keeps it for the original life of the IRA, a better result than the industry feared a month earlier. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t001432|Catalyst with Shayle Kann 14:32]]; fact, high confidence)
   > leasing companies are going to be eligible to continue to participate through 2027
-- Leasing companies already outnumbered loan or self-financed sales by about two to one before the 2025 law, so roughly a third of US residential solar must switch financing or disappear. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t001612|Catalyst with Shayle Kann 16:12]]; number, medium confidence)
+- Leasing companies already outnumbered loan or self-financed sales by about two to one before the 2025 law, in broad strokes; he leaves open how much of the remaining third disappears and how much moves to leasing. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t001612|Catalyst with Shayle Kann 16:12]]; number, medium confidence)
   > you've got a 2 to1 ratio um already of leasing companies versus folks doing um you know loans
 - Higher interest rates and the IRA's [[Domestic Content Bonus|domestic content]] and [[Energy Community Bonus|energy community]] bonuses, which only leasing companies could claim, had already moved residential solar from loans to leases; the 2025 law will magnify that. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t002552|Catalyst with Shayle Kann 25:52]]; mechanism, high confidence)
   > which only authorized domestic contents and only authorized energy communities to leasing companies
@@ -87,6 +87,8 @@ It explains the shift from loans to leases as a direct result of who may claim t
   > I think the storage only market's modest
 - Because the storage credit outlasts the solar credit and may conceivably cover inverters and power electronics too, residential companies are likely to design leases that pass through a storage credit beside uncredited solar. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t003242|Catalyst with Shayle Kann 32:42]]; mechanism, medium confidence)
   > you can still sell solar and storage and then take a tax credit only on the storage piece
+- New entrants made US residential solar brutally competitive, which Dumoulin-Smith calls probably the unsung story of the last couple of years: they include private firms from abroad that bring their own equipment and tie lease terms to it. (Julien Dumoulin-Smith, [[Catalyst with Shayle Kann 2025-07-10 Tumult in residential solar (Transcript)#^t000857|Catalyst with Shayle Kann 8:57]]; opinion, medium confidence)
+  > various private folks from abroad coming in um with their own equipment tethering leasing terms to that equipment
 
 ## Numbers
 

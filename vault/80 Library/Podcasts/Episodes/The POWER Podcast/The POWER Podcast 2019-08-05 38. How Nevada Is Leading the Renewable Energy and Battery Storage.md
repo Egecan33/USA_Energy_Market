@@ -101,8 +101,8 @@ It captures an early example of utility contracts that treat solar with batterie
 
 ## Mental Models
 
-- **Leave the energy, keep the wires:** A large customer can separate two purchases: energy from any supplier, delivery from the utility. The policy question is then narrow and useful: which costs built for that customer still have to be paid, and by whom. (Curt Ledford, [[The POWER Podcast 2019-08-05 38. How Nevada Is Leading the Renewable Energy and Battery Storage (Transcript)#^t001351|The POWER Podcast 13:51]])
-- **Kick-start, then let go:** Judge an incentive by its purpose. If it was meant to start an industry, ask whether installations would continue without it before renewing the money. (Curt Ledford, [[The POWER Podcast 2019-08-05 38. How Nevada Is Leading the Renewable Energy and Battery Storage (Transcript)#^t002022|The POWER Podcast 20:22]])
+- **Leave the energy, keep the wires:** A large customer can separate two purchases: energy from any supplier, delivery from the utility. The policy question is then who pays for what, and who bears which costs, when a customer departs. (Curt Ledford, [[The POWER Podcast 2019-08-05 38. How Nevada Is Leading the Renewable Energy and Battery Storage (Transcript)#^t001351|The POWER Podcast 13:51]])
+- **Kick-start, then let go:** Judge an incentive by its purpose. Legislators told Ledford that the rooftop money was meant to kick-start an industry, and asked whether it had done so and still needed support. He agrees with their reasoning. (Curt Ledford, [[The POWER Podcast 2019-08-05 38. How Nevada Is Leading the Renewable Energy and Battery Storage (Transcript)#^t002022|The POWER Podcast 20:22]])
 
 ## Predictions
 

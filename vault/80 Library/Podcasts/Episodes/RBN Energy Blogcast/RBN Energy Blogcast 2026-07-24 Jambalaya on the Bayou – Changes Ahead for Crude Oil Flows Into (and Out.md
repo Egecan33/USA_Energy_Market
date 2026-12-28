@@ -89,7 +89,7 @@ The balance gives a 2025 baseline to compare with flows after the Bayou Bridge e
 
 ## Mental Models
 
-- **Regional crude balance:** Write production plus inflows on one side and refinery runs plus outflows on the other. If the two totals match, the map of flows is complete, and it becomes a baseline for seeing which flow gives way when a pipeline or refinery expands. (Housley Carr, [[RBN Energy Blogcast 2026-07-24 Jambalaya on the Bayou – Changes Ahead for Crude Oil Flows Into (and Out (Transcript)#^t000326|RBN Energy Blogcast 3:26]])
+- **Regional crude balance:** Write production plus inflows on one side and refinery runs plus outflows on the other; the two totals should match. The result is a baseline for recognizing how flows change when a pipeline or refinery expands. (Housley Carr, [[RBN Energy Blogcast 2026-07-24 Jambalaya on the Bayou – Changes Ahead for Crude Oil Flows Into (and Out (Transcript)#^t000326|RBN Energy Blogcast 3:26]])
 - **Destination region or transit region:** Divide local refinery demand by total supply. A high share (74% to 84% in southern Louisiana) means the region consumes its crude, and a low share (36% in the northwest) means it mostly passes oil to others. (Housley Carr, [[RBN Energy Blogcast 2026-07-24 Jambalaya on the Bayou – Changes Ahead for Crude Oil Flows Into (and Out (Transcript)#^t001019|RBN Energy Blogcast 10:19]])
 
 ## Predictions

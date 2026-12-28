@@ -83,7 +83,7 @@ It explains why the longer tax credit window for storage in the 2025 law could b
   > it was like six months to a year, if I'm not mistaken
 - Stockpiling panels before the 2026 foreign entity rules ties up capital and warehouse space, adds breakage from double handling, and can strand equipment if a permit or grid connection fails or the technology changes. (Kelsey Coffman, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t002506|Interchange Recharged 25:06]]; mechanism, high confidence)
   > you don't just want to expend that capital and then not be able to get the return
-- US module capacity could match forecast demand in 2025, the host says, but announced cell capacity is small and wafer capacity much smaller, so the solar supply chain is not independent. (Sylvia Leyva Martinez, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t002921|Interchange Recharged 29:21]]; fact, medium confidence)
+- US module capacity can match the demand Wood Mackenzie forecasts for the next few years, the host says, but announced cell capacity is small and wafer capacity much smaller, so the solar supply chain is not independent. (Sylvia Leyva Martinez, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t002921|Interchange Recharged 29:21]]; fact, medium confidence)
   > capacity can actually match the total demand, at least the one that we are forecasting over the next few years
 - Developers compare the total cost of a tariffed import with a domestic product, so US factories must reach or approach price parity before tariffs move orders to them. (Kelsey Coffman, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t003029|Interchange Recharged 30:29]]; mechanism, high confidence)
   > they have to either like at least reach parity or get close to it for that to start making sense
@@ -93,6 +93,8 @@ It explains why the longer tax credit window for storage in the 2025 law could b
   > utilities started like having to look internationally because of all the supply chain issues
 - As developers rush to start and finish construction under the 2025 law, Coffman expects labor to become the next bottleneck after materials. (Kelsey Coffman, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t002056|Interchange Recharged 20:56]]; forecast, medium confidence)
   > where will we get the labor to do the projects because that becomes the next bottleneck
+- Several US renewable energy investments have been canceled, including battery factories around February 2025, and Coffman calls it a definite risk that investment goes elsewhere because of tariffs and changes to the [[Inflation Reduction Act]]. (Kelsey Coffman, [[Interchange Recharged 2025-07-29 What’s the forecast for energy projects as the Big Beautiful Bill (Transcript)#^t000624|Interchange Recharged 6:24]]; opinion, medium confidence)
+  > it's a definite risk that investment can go elsewhere
 
 ## Numbers
 

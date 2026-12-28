@@ -60,7 +60,7 @@ It shows how the right [[Storage Duration|battery duration]] depends on what is 
 - Four hours is the standard [[Storage Duration|battery duration]] in California and in many regulated markets in the US and abroad; most of what Fluence sells is two or four hours. (Suzanne Leta, [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000515|Energy Capital Podcast 5:15]]; fact, high confidence)
   > it's actually more like a 4-hour duration. That's the standard duration
 - Need is shifting toward batteries of four hours and more as renewables and storage grow and [[Data Center|data center]] demand rises, with 8 to 12 hours the useful range and [[Multi-Day Storage|multi-day storage]] an important niche. (Suzanne Leta, [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000515|Energy Capital Podcast 5:15]]; opinion, medium confidence)
-  > There are some niche and important applications for multi-day
+  > we're seeing a shift toward the need toward sort of flow 4hour plus duration
 - For durations of 8 to about 12 hours, lithium iron phosphate is more cost competitive than almost any other storage technology, in part because of recent cost declines. Fluence sells these systems, and no cost figures were given. (Suzanne Leta, [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000716|Energy Capital Podcast 7:16]]; opinion, medium confidence)
   > it is actually much more cost competitive than pretty much any other technology
 - Lithium iron phosphate's advantage in longer durations is strongest when charging and discharging do not have to happen over matching periods. (Suzanne Leta, [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000716|Energy Capital Podcast 7:16]]; mechanism, medium confidence)
@@ -85,7 +85,7 @@ It shows how the right [[Storage Duration|battery duration]] depends on what is 
 | Typical [[Standalone Storage\|standalone battery]] duration in [[Electric Reliability Council of Texas\|ERCOT]] | 1 to 2 | hours | 2025-04 | ERCOT | Suzanne Leta | [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000515\|Energy Capital Podcast 5:15]] |
 | Standard [[Storage Duration\|battery duration]] in California and many regulated markets | 4 | hours | 2025-04 | California and regulated US markets | Suzanne Leta | [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000515\|Energy Capital Podcast 5:15]] |
 | [[CPS Energy]] batteries in development, power | 500 | MW | 2025-04 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000909\|Energy Capital Podcast 9:09]] |
-| CPS Energy batteries in development, energy | 2 | GWh | 2025-04 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000909\|Energy Capital Podcast 9:09]] |
+| CPS Energy batteries in development, energy | over 2 | GWh | 2025-04 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-04-24 How Batteries Are Reshaping the Texas Grid with Suzanne Leta (Transcript)#^t000909\|Energy Capital Podcast 9:09]] |
 
 ## Mental Models
 
@@ -128,4 +128,4 @@ It shows how the right [[Storage Duration|battery duration]] depends on what is 
 
 - How often do second evening price spikes occur in [[Electric Reliability Council of Texas|ERCOT]], and would they pay for two more hours of storage?
 - At what duration does [[Lithium Iron Phosphate Battery|lithium iron phosphate]] stop being the cheapest storage option?
-- How will ERCOT battery revenue change as [[Ancillary Service|ancillary services]] saturate and four-hour projects such as those of [[CPS Energy]] arrive?
+- How will ERCOT battery revenue change as more storage is built and longer projects such as those of [[CPS Energy]] arrive?

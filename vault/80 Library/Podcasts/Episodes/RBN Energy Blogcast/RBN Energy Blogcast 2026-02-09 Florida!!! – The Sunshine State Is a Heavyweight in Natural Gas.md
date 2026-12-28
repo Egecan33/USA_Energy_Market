@@ -33,7 +33,7 @@ Housley Carr of [[RBN Energy]] profiles Florida's gas market in the audio versio
 
 ## Why It Matters
 
-Florida depends on a few long pipelines for most of its power fuel, and the tight period is the summer peak. The piece gives the capacity, owner and supply source of each line in one place. It leaves the main question, whether more capacity is needed, for the reader to judge from the plant plans.
+Florida produces virtually no gas and brings it in mainly through three long-haul pipelines, which come close to capacity at the summer peak. The piece gives the capacity, owner and supply source of each line in one place. It leaves the main question, whether more capacity is needed, for the reader to judge from the plant plans.
 
 ## Episode Map
 
@@ -42,7 +42,7 @@ Florida depends on a few long pipelines for most of its power fuel, and the tigh
 - [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas (Transcript)#^t000308|3:08]] **Three pipelines:** Florida Gas Transmission, Gulfstream and Sabal Trail, with their capacities, owners and expansions.
 - [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas (Transcript)#^t000615|6:15]] **Peak use and supply sources:** Lines approach capacity in summer, plants have backup fuel, and most gas comes from the [[US Gulf Coast|Gulf Coast]].
 - [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas (Transcript)#^t000731|7:31]] **Projects that could bring more gas:** [[Kinder Morgan]] and [[Boardwalk Pipelines|Boardwalk]] projects would move more Appalachian gas into the Southeast.
-- [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas (Transcript)#^t000832|8:32]] **Is more capacity needed:** Two new gas plants are planned, but the large utilities put solar first until the 2030s.
+- [[RBN Energy Blogcast 2026-02-09 Florida!!! – The Sunshine State Is a Heavyweight in Natural Gas (Transcript)#^t000832|8:32]] **Is more capacity needed:** One new gas plant is being built and another is planned, but the large utilities put solar first until the 2030s.
 
 ## Key Claims
 

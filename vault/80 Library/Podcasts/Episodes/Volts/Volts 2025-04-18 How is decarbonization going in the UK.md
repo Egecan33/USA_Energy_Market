@@ -39,7 +39,7 @@ David Roberts asks Lucy Yu, who runs the Centre for Net Zero, a nonprofit resear
 
 ## Why It Matters
 
-It is a compact outside comparison for US readers: policy sequence removed coal, but a single price zone hides the value of cheap wind and of flexible demand. (US nodal markets already price by location. Checked 2026-12-28 against [[Federal Energy Regulatory Commission|FERC]]'s explainer on western markets: the [[Locational Marginal Pricing|locational marginal price]] is the price at each location on the grid.) Yu's center was founded by Octopus, which sells the tariffs, EV charging and [[Heat Pump|heat pumps]] she describes, and the pricing decision was still open in April 2025.
+It is a compact outside comparison for US readers: policy sequence removed coal, but a single price zone hides the value of cheap wind and of flexible demand. (US nodal markets already price by location. Checked 2026-12-28 against [[Federal Energy Regulatory Commission|FERC]]'s explainer on western markets: the [[Locational Marginal Pricing|locational marginal price]] is the price at each location on the grid.) Yu's center was founded by Octopus, an electricity retailer that also owns [[Onshore Wind Power|onshore wind]] turbines, so several of her points touch its business, and the pricing decision was still open in April 2025.
 
 ## Episode Map
 
@@ -82,6 +82,8 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
   > going from about 15 gigawatts of [[Installed Capacity Rating|installed capacity]] of offshore wind today to around 50 by 2030
 - Octopus Energy has had over 20,000 requests for a local wind turbine since 2021, when it began discounting power for customers near its turbines at windy times; Yu, whose center Octopus founded, reads this as support for wind that shares benefits. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0065|Volts ¶65]]; number, medium confidence)
   > over 20,000 individual requests for people asking for a local wind turbine in their community
+- The UK's Clean Power 2030 plan restructures the queue for grid connections with the aim of halving connection timelines by 2030. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0081|Volts ¶81]]; fact, high confidence)
+  > the queue is effectively being reformed or restructured with the aim of halving grid connection timelines by 2030
 - UK market reform is a choice between zonal pricing, which sets prices by regional supply and demand, and a lighter change to national pricing; the debate weighs signals for new investment against efficient operation of the system. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0103|Volts ¶103]]; mechanism, high confidence)
   > it's a trade-off between the optimal signals for investment and the efficient operation of the system
 - In a Centre for Net Zero trial on public EV chargers, a 40% price cut brought a 100% increase in charging and created new demand at times of excess renewable output; the full analysis had not been published. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0109|Volts ¶109]]; number, medium confidence)
@@ -99,6 +101,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
+| Low-carbon share of electricity, UK government target | 95 | percent | 2030 | United Kingdom | David Roberts | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0007\|Volts ¶7]] |
 | Share of UK homes with [[Heat Pump\|heat pumps]] | 1 to 2 | percent | 2025-04 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0008\|Volts ¶8]] |
 | Heat pump installations needed per year by 2028, Climate Change Committee | as many as 600,000 | installations/year | 2028 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0012\|Volts ¶12]] |
 | Additional heat pump installers needed by 2028, Centre for Net Zero model estimate | 25,000 to 30,000 | installers | 2028 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0016\|Volts ¶16]] |

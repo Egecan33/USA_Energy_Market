@@ -78,6 +78,8 @@ Optimization models and simulation, no econometric identification. A multi-perio
   > segment market model reduces storage profits because it is
 - If the real battery has SoC-dependent limits but the market models it with one segment, large storage volumes can raise system cost instead of lowering it. In this test the increase came primarily from an assumed $50/MWh penalty for dispatch instructions the battery could not follow. (p. 8)
   > increased the system cost at high storage capacity cases, which
+- When the battery's real limits depend on SoC, more segments again gave lower system cost, average price and price volatility in the ISO New England test, and the improvement over one segment was larger than with constant parameters. One-segment bidding still earned storage more at low capacity. Modeling segments also improved system cost savings in multi-period dispatch (p. 9). (p. 8)
+  > costs, average price, and price volatility. Yet, the improvement
 - Adding segments has negligible effect on solution time when battery parameters do not depend on SoC, because the problem stays a linear program. With SoC-dependent parameters the problem is non-convex, needs binary variables and takes significantly longer to solve. (p. 9)
   > negligible impacts over the computation time. However, in the
 - Battery capacity connected to CAISO rose from 488 MW at the end of 2020 to 4,367 MW in September 2022. The paper, citing CAISO documents that include its public queue as of May 2021, expected nearly 10 GW in 2026. (p. 1)

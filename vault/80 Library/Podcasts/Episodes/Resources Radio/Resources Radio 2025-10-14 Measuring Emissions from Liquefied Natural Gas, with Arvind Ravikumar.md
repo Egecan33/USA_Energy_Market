@@ -89,6 +89,8 @@ It changes the unit of analysis for [[Liquefied Natural Gas|LNG]] and gas procur
   > almost all routine emissions can be eliminated
 - Methane fixes that are cost-effective in the United States may not be available in a country such as Nigeria for lack of technology or finance, or because they do not suit tropical conditions. (Arvind Ravikumar, [[Resources Radio 2025-10-14 Measuring Emissions from Liquefied Natural Gas, with Arvind Ravikumar (Transcript)#^t002506|Resources Radio 25:06]]; mechanism, medium confidence)
   > something that is cost effective and possible in the United States might not even be an option in a place like Nigeria
+- Ravikumar asks how much of the forecast AI power demand is real. He says an article called AI as Normal Technology changed his thinking: it argues that AI will spread at the slow pace at which organizations adopt new technology, not at the pace at which chips improve. (Arvind Ravikumar, [[Resources Radio 2025-10-14 Measuring Emissions from Liquefied Natural Gas, with Arvind Ravikumar (Transcript)#^t002923|Resources Radio 29:23]]; opinion, medium confidence)
+  > completely shifted my thinking on AI was an article called AI as Normal Technology
 
 ## Numbers
 

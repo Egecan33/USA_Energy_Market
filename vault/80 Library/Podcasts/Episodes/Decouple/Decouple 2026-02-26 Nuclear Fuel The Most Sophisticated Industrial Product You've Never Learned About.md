@@ -92,7 +92,7 @@ Seely presents the HALU problem as one of contracts: enrichers want multi-year v
   > it's a very small line producing around 900 kilograms a year
 - Keefer estimates current world HALU use at five or six metric tons a year, about one ton for research reactors and four to five for Russia's icebreaker fleet, against an older Department of Energy estimate of 30 to 40 tons a year for a future US advanced reactor fleet. (Chris Keefer, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t005206|Decouple 52:06]]; number, low confidence)
   > we're sitting at maybe five or six um tons of of uh HALU use per year
-- One kilogram of HALU at up to 20% needs around 40 to 45 kilograms of natural uranium, passing through about 4.5 kilograms of [[Low-Enriched Uranium|LEU]]. Seely also says 4.5 kilograms of natural uranium make one kilogram of LEU, which does not fit that chain, so treat the LEU feed figure as a slip. (Michael Seely, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t005826|Decouple 58:26]]; number, medium confidence)
+- One kilogram of HALU at up to 20% needs around 40 to 45 kilograms of natural uranium, passing through about 4.5 kilograms of [[Low-Enriched Uranium|LEU]]. Seely also says 4.5 kilograms of natural uranium make one kilogram of LEU, which does not fit that chain, so check both feed figures before using them. (Michael Seely, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t005826|Decouple 58:26]]; number, low confidence)
   > you need around 40, 45 kilograms of material uh in order to start uh with natural uranium
 - Most of the enrichment work for HALU is spent getting from natural uranium to about 5%. Seely puts that step at about 36 [[Separative Work Unit|SWU]] and the step to 20% at about six more, and cites Centrus for a ratio of about six LEU cascades feeding each HALU cascade. (Michael Seely, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t005927|Decouple 59:27]]; mechanism, medium confidence)
   > You need about six supporting um low enrichment cascades in order to provide the enriched material
@@ -104,6 +104,8 @@ Seely presents the HALU problem as one of contracts: enrichers want multi-year v
   > now you have to do it in smaller batches
 - Uranium dioxide powder cannot be pressed to final size, so pellets are pressed oversized, sintered in a furnace until the grains fuse and shrink, polished and inspected for composition, chips and density, then sealed in rods backfilled with helium. (Michael Seely, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t011645|Decouple 1:16:45]]; mechanism, high confidence)
   > it goes into a furnace and they sinter it at high temperature for a specific amount of time
+- Keefer understands the real risk at enrichment sites to be hydrofluoric acid more than criticality. Seely says that in conversion and [[Deconversion|deconversion]] the reaction with water gives off heat but is slow and controllable, that leaks must not happen, and that visitors are normally kept out of those areas. (Michael Seely, [[Decouple 2026-02-26 Nuclear Fuel The Most Sophisticated Industrial Product You've Never Learned About (Transcript)#^t011205|Decouple 1:12:05]]; opinion, medium confidence)
+  > it's manageable, but it does have to be carefully controlled
 
 ## Numbers
 
@@ -182,3 +184,4 @@ Seely presents the HALU problem as one of contracts: enrichers want multi-year v
 - How much would [[Low-Enriched Uranium Plus|LEU Plus]] have to save on outages and replacement power to cover a fuel premium of 1.5 to 2.5 times?
 - Which facilities will be licensed to fabricate fuel above 5% at commercial scale, and what will the smaller batches cost?
 - The show notes say HALU takes six times the [[Separative Work Unit|separative work]] of conventional fuel, while Seely describes six more SWU and a six-to-one cascade ratio. Which figure is right for a kilogram of product?
+- How much natural uranium does one kilogram of [[Low-Enriched Uranium|LEU]] take? Seely says about 4.5 kilograms, but his HALU chain of 40 to 45 kilograms of natural uranium for about 4.5 kilograms of LEU implies about ten.

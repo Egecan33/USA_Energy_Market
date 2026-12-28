@@ -52,7 +52,7 @@ Most debate on [[PJM Interconnection|PJM]] prices is about load forecasts and ac
 - [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t000934|9:34]] **Accreditation and penalties:** [[Effective Load Carrying Capability|ELCC]] converts [[Installed Capacity Rating|nameplate]] to dependable capacity, and penalties can remove the plants they aim to discipline.
 - [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t001239|12:39]] **Data centers:** Lower accreditation meets rapid [[Load Growth|load growth]]; the [[Independent Market Monitor|market monitor]] puts the [[Data Center|data center]] effect at about $9 billion.
 - [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t001758|17:58]] **Renewables, Texas and bilateral deals:** Capacity revenue matters more for old thermal plants as renewables grow, and Texas pays for scarcity in the energy price instead.
-- [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002206|22:06]] **Who is really responsible:** States and the federal government hold powers that PJM is blamed for lacking.
+- [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002206|22:06]] **Who is really responsible:** PJM is blamed for matters that state and federal governments control.
 - [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002516|25:16]] **Secret ending: cost of capital:** He explains how financing cost is estimated from public companies and how it loops back into capacity prices.
 
 ## Key Claims
@@ -115,8 +115,8 @@ Most debate on [[PJM Interconnection|PJM]] prices is about load forecasts and ac
 ## Mental Models
 
 - **Capacity as an insurance premium with a call option:** The buyer pays a plant to exist in case it is needed. In exchange there should be a [[Strike Price|strike price]] above which the plant gives up extra energy revenue, so that neither side is paid or charged twice. (Nick Sorokin, [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002001|Back On The Grid 20:01]])
-- **A market made of estimates:** List every administrative input to a capacity price: [[Long-Term Load Forecast|load forecast]], accreditation, [[Cost of New Entry|cost of new entry]], financing cost and curve shape. Each is a best guess, so a dispute over the price is usually a dispute over one of them. (Nick Sorokin, [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002415|Back On The Grid 24:15]])
-- **Who holds the authority:** Before blaming a grid operator, ask who controls siting, retail rates, new lines and subsidies. If it is the states or Washington, reforming the operator will not solve the problem alone. (Nick Sorokin, [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002206|Back On The Grid 22:06]])
+- **A market made of estimates:** List every administrative input to a capacity price: [[Long-Term Load Forecast|load forecast]], accreditation, [[Cost of New Entry|cost of new entry]], financing cost and curve shape. Each is an educated guess, and Sorokin sees many ways to challenge them. (Nick Sorokin, [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002415|Back On The Grid 24:15]])
+- **Who holds the authority:** Before blaming a grid operator, ask who controls siting, retail rates, new lines and incentives. In [[PJM Interconnection|PJM]] these belong to the states or the federal government. (Nick Sorokin, [[Back On The Grid 2025-10-27 PJM Is Dead (Transcript)#^t002206|Back On The Grid 22:06]])
 
 ## Predictions
 

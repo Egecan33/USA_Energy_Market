@@ -35,7 +35,7 @@ NGI's Jacob Dick interviews Charif Souki, co-founder and former chief executive 
 
 ## Why It Matters
 
-Souki gives a simple cost stack for judging whether an [[Liquefied Natural Gas|LNG]] project's fee covers its real cost, and he names sourcing and moving gas to the terminal as a cost the first projects did not face. He founded two LNG developers and his figures are round and unsourced, so treat $4 as an informed rule of thumb. He does not discuss what happens if the spread to Europe narrows, which is the main risk of the model he recommends.
+Souki gives a simple cost stack for judging whether an [[Liquefied Natural Gas|LNG]] project's fee covers its real cost, and he adds sourcing and moving gas to the terminal, because ten years ago it was unusual for one company to need that much physical gas. He founded two LNG developers and his figures are round and unsourced, so treat $4 as an informed rule of thumb. He does not discuss what happens if the spread to Europe narrows, which is the main risk of the model he recommends.
 
 ## Episode Map
 
@@ -78,6 +78,8 @@ Souki gives a simple cost stack for judging whether an [[Liquefied Natural Gas|L
   > it costs you three dollars and fifty cents at least to justify uh building a new facility
 - LNG plants have changed how gas must be bought: in 2016 one of the largest US physical buyers took less than 1 Bcf/d, while he puts LNG companies' combined need at 30 to 35 Bcf/d (NGI counted about 18 that month), so they must plan their own pipelines because liquidity points cannot supply them on demand. (Charif Souki, [[NGI's Hub & Flow 2025-11-24 Industry Veteran Charif Souki Breaks Down the New Global Energy Order With (Transcript)#^t001833|NGI's Hub & Flow 18:33]]; mechanism, medium confidence)
   > the liquidity points at the United States are not geared for this
+- Souki says US LNG that can be on the water for $6 to $7 is the equivalent of about $50, which makes it very attractive worldwide. The transcript garbles what the $50 refers to; a barrel of oil is the likely reading. (Charif Souki, [[NGI's Hub & Flow 2025-11-24 Industry Veteran Charif Souki Breaks Down the New Global Energy Order With (Transcript)#^t001833|NGI's Hub & Flow 18:33]]; number, low confidence)
+  > if you can be on the water for between six and seven dollars, it's the equivalent of about $50
 - Souki says many existing LNG terminals charge a lot less than $4/MMBtu, which he calls unsustainable, and that second-generation projects are in difficulty because new plants cost closer to $1,000 per ton than the $500 to $600 of Sabine Pass and Corpus Christi. (Charif Souki, [[NGI's Hub & Flow 2025-11-24 Industry Veteran Charif Souki Breaks Down the New Global Energy Order With (Transcript)#^t002053|NGI's Hub & Flow 20:53]]; opinion, medium confidence)
   > And a lot of the existing terminals are asking for a lot less than that, and I don't think it's sustainable.
 - With US gas near $4 and European gas near $10 in late 2025, Souki says the spread leaves room for a very nice return, but he does not expect long-term contracts that justify construction, so new LNG capital must accept more merchant risk. (Charif Souki, [[NGI's Hub & Flow 2025-11-24 Industry Veteran Charif Souki Breaks Down the New Global Energy Order With (Transcript)#^t002218|NGI's Hub & Flow 22:18]]; opinion, medium confidence)
@@ -158,3 +160,4 @@ Souki gives a simple cost stack for judging whether an [[Liquefied Natural Gas|L
 - Which existing US terminals charge fees well below Souki's $3.50 to $4, and how are they covering higher operating and supply costs?
 - Will producers with [[Associated Natural Gas|associated gas]] pay for LNG capacity themselves, and on what terms?
 - How much does it cost to build the pipelines and storage that a 1 [[Billion Cubic Feet per Day|Bcf/d]] LNG buyer needs, now that hubs cannot supply it on short notice?
+- Does Souki's comparison of $6 to $7 LNG with about $50 mean a barrel of oil? The transcript garbles the unit.

@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[ISO New England]]'s Anne George says [[Offshore Wind Power|offshore wind]] helps especially in winter by sparing scarce gas and oil, while the region shifts to a seasonal, closer-in [[Capacity Market|capacity auction]] and seeks lines to reach northern Maine wind.
+> [[ISO New England]]'s Anne George says [[Offshore Wind Power|offshore wind]] helps especially in winter by sparing scarce gas and oil, while the region shifts to a seasonal, closer-in [[Capacity Market|capacity auction]] and seeks lines to reach wind in Maine.
 
 [[USEA Power Sector Podcast]] · 2025-04-24 · Guests: [[Anne George]] (Vice President and Chief External Affairs and Communications Officer, ISO New England) · [Listen](https://podcasters.spotify.com/pod/show/us-energy-association/episodes/USEA-Power-Sector-Podcast-Episode-133-ISO-New-England-VP--Chief-External-Affairs--Communications-Officer-Anne-George-e31uvk0) · [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)|Transcript]]
 
@@ -89,13 +89,13 @@ It shows the operator's own reasoning for valuing [[Offshore Wind Power|offshore
 ## Mental Models
 
 - **Three variables of adequacy:** Reliability in a growing system depends on the pace of three things together: [[Load Growth|demand growth]], retirement of current supply and arrival of new supply. Trouble comes when one runs ahead of the others. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t000210|USEA Power Sector Podcast 2:10]])
-- **Wind as saved fuel:** In a system short of winter fuel, value a wind farm by the gas and oil it leaves for calm days, and not only by its output at the peak hour. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t001332|USEA Power Sector Podcast 13:32]])
+- **Wind as saved fuel:** In a system short of winter fuel, value a wind farm by the gas and oil it leaves for calm days. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t001332|USEA Power Sector Podcast 13:32]])
 
 ## Predictions
 
 - [ ] Electricity consumption in New England will rise about 17% over ten years. **Deadline:** 2035. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t000108|USEA Power Sector Podcast 1:08]])
   > We're looking at approximately 17% increase in electricity consumption
-- [ ] [[ISO New England]] expects to be ready to announce the winner of its northern Maine transmission request for proposals in 2026. **Deadline:** 2026-12-31. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t002044|USEA Power Sector Podcast 20:44]])
+- [ ] [[ISO New England]] expects to be ready to announce the winner of its transmission request for proposals, aimed at [[Onshore Wind Power|onshore wind]] in the northern part of the system and Maine in particular, in 2026. **Deadline:** 2026-12-31. (Anne George, [[USEA Power Sector Podcast 2025-04-24 USEA Power Sector Podcast Episode 133 ISO New England VP & Chief (Transcript)#^t002044|USEA Power Sector Podcast 20:44]])
   > So in 2026, we'll be ready to announce the winner of that proposal
 
 ## Disagreements

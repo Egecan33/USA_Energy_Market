@@ -35,7 +35,7 @@ This [[S&P Global Commodity Insights|Platts]] episode, recorded in mid-February 
 
 ## Why It Matters
 
-It documents, in the words of the price reporter, how a US crude grade was designed into the world's main [[Crude Oil Benchmark|oil benchmark]], including the freight, tax and timing problems that shaped the rules. It also shows that refinery demand for [[Middle Distillate|distillate]] and discounts for sulfur, not only sanctions fear, weighed on Russian crude in early 2022.
+It documents, in the words of the price reporter, how a US crude grade was proposed for the [[Brent Crude Oil|Brent]] benchmark, including the freight, tax and timing problems that shaped the rules. It also shows that refinery demand for [[Middle Distillate|distillate]] and discounts for sulfur, not only sanctions fear, weighed on Russian crude in early 2022.
 
 ## Episode Map
 
@@ -56,7 +56,7 @@ It documents, in the words of the price reporter, how a US crude grade was desig
   > jet and diesel is boosting refinery appetite for sweet grades such as Azeri Light, which can be refined more easily and cheaply
 - Azeri Light's premium over Urals reached about $8 a barrel in February 2022, its highest in more than a decade. (Iain Stevenson, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000418|Oil Markets 4:18]]; number, high confidence)
   > The premium of Azeri Light over Euros is currently at its highest for over a decade, for example, at around $8 a barrel
-- Some traders think the IMO 2020 sulfur limit on ship fuel, whose effect was short-lived at first, is starting to show as demand recovers, lowering the value of [[Sour Crude Oil|high-sulfur crude]] such as Urals. (Iain Stevenson, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000418|Oil Markets 4:18]]; opinion, low confidence)
+- Some traders think the IMO 2020 sulfur limit on ship fuel, whose effect was short-lived at first, may begin to show as demand recovers, lowering the value of [[Sour Crude Oil|high-sulfur crude]] such as Urals. (Iain Stevenson, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000418|Oil Markets 4:18]]; opinion, low confidence)
   > The blink and you'll miss them effects of IMO 2020 have also been referenced by some trading sources
 - Record low Urals prices make the grade competitive in Asia even with the long voyage, but steep [[Brent Crude Oil|Brent]] [[Backwardation|backwardation]] and a wide Brent premium over Dubai limit that trade. (Iain Stevenson, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000525|Oil Markets 5:25]]; mechanism, medium confidence)
   > Asia may actually be in a position to take advantage of this
@@ -97,14 +97,14 @@ It documents, in the words of the price reporter, how a US crude grade was desig
 
 ## Mental Models
 
-- **[[Backwardation]] shortens supply lines:** When prompt prices are far above later ones, every day at sea costs money. Buyers favor nearby grades and time long-haul cargoes to avoid crossing into a cheaper month, so the shape of the curve decides which crude moves. (Emma Kettley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000730|Oil Markets 7:30]])
+- **[[Backwardation]] shortens supply lines:** When prompt prices are far above later ones, every day at sea costs money. Buyers favor nearby grades and time long-haul cargoes to avoid crossing into a cheaper month, so the shape of the curve helps decide which crude moves. (Emma Kettley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000730|Oil Markets 7:30]])
 - **Differentials widen with the flat price:** Gaps between grades tend to be wide when crude is expensive and narrow when it is cheap, so part of a record spread can come from the price level and not from quality. (Joel Hanley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000834|Oil Markets 8:34]])
 
 ## Predictions
 
 - [ ] The sweet and [[Sour Crude Oil|sour crude]] spread in Europe will narrow; Hanley says it is surely only a matter of time but does not know when. (Joel Hanley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000939|Oil Markets 9:39]])
   > surely it's only a matter of time before we see it uh eroding a bit
-- [ ] [[Brent Crude Oil|North Sea crude]] differentials will hold relatively firm through March 2022, with perhaps a little pressure from more [[WTI Midland]] arrivals late in the month. **Deadline:** 2022-03-31. (Emma Kettley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000730|Oil Markets 7:30]])
+- [ ] [[Brent Crude Oil|North Sea crude]] differentials will hold relatively firm for now, with perhaps a little pressure from more [[WTI Midland]] arrivals in the second half of March 2022; the host notes that this is no firm prediction. (Emma Kettley, [[Oil Markets 2022-02-17 Crude oil markets soar while Russian sellers count the cost (Transcript)#^t000730|Oil Markets 7:30]])
   > values are gonna hold relatively firm as this demand continues
 
 ## Concepts

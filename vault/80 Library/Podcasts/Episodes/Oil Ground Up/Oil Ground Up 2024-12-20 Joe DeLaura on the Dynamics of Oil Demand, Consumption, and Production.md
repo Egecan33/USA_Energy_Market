@@ -92,6 +92,8 @@ The gasoline and diesel split is a concrete way to think about refinery margins 
   > whenever there's too much demand, there's no way to get outside supply, and this is what causes the power in Texas to spike
 - US reactors are said to cost six to ten times more than those in France or South Korea, partly because the US stopped building and lost skills and labor that those countries kept. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t002838|Oil Ground Up 28:38]]; number, low confidence)
   > it's like six to ten times more expensive to build a reactor here than in France or in South Korea
+- DeLaura says the whole world would be on track for its 2050 climate targets if the US, China and India held their coal use, and that switching from coal to natural gas halves CO2 emissions. He gives no source for either. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t003047|Oil Ground Up 30:47]]; opinion, low confidence)
+  > the entire world would be on track to hit the 2050 climate targets
 - DeLaura puts renewables at about 3.5% to 4% of total energy supply after 20 years of investment, with 92% still from oil, coal, gas and wood, and expects the transition to take two to three decades. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t003612|Oil Ground Up 36:12]]; number, low confidence)
   > gotten us to maybe 3.5%, 4% of our total energy supply is renewable
 
@@ -115,7 +117,7 @@ The gasoline and diesel split is a concrete way to think about refinery margins 
 
 ## Mental Models
 
-- **The great divergence:** When two products come from the same process in fixed shares but only one has growing demand, their margins separate: the wanted product must earn more to carry the unwanted one. DeLaura applies this to diesel and gasoline. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t000547|Oil Ground Up 5:47]])
+- **The great divergence:** When two products come from the same process in fixed shares but only one has growing demand, their margins separate. DeLaura expects diesel margins to widen and gasoline margins to shrink, because a refinery still has to make the gasoline to get the diesel. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t000547|Oil Ground Up 5:47]])
 - **Cracks as a hedging [[Signal Energy|signal]]:** A fuel buyer can watch the refining margin on diesel, not the outright price, to decide when to add cover, buying more protection when the margin is low by recent standards. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t002219|Oil Ground Up 22:19]])
 - **Breakeven distance:** Measure how far price sits above the highest-cost producer's breakeven. With shale at $55 to $62 and oil near $68, small declines would already hit drilling, whatever politicians want. (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t000904|Oil Ground Up 9:04]])
 
@@ -132,7 +134,7 @@ The gasoline and diesel split is a concrete way to think about refinery margins 
 
 - **Whether a pro-drilling president raises US oil output:** Drilling follows price against breakeven, so political support changes little without direct payments. Against: The 'drill baby drill' expectation after the 2024 election (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t000800|Oil Ground Up 8:00]])
 - **Whether Texas should keep a separate grid:** [[Electric Reliability Council of Texas|ERCOT]] should connect to one of the larger grids to reduce price spikes and accept federal rules. Against: Texas's preference for grid independence (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t003252|Oil Ground Up 32:52]])
-- **Single-technology advocacy:** Hydrogen, nuclear, solar, wind and gas each have a part, so energy should be managed as a portfolio. Against: Supporters of hydrogen, nuclear or renewables who back only their own technology (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t002735|Oil Ground Up 27:35]])
+- **Single-technology advocacy:** Hydrogen, nuclear, solar and wind each have a part to play. It is the host, Tony Greer, who calls this running energy as a portfolio. Against: Supporters of hydrogen, nuclear or renewables who back only their own technology (Joe DeLaura, [[Oil Ground Up 2024-12-20 Joe DeLaura on the Dynamics of Oil Demand, Consumption, and Production (Transcript)#^t002735|Oil Ground Up 27:35]])
 
 ## Concepts
 
@@ -179,3 +181,4 @@ The gasoline and diesel split is a concrete way to think about refinery margins 
 - Is the finding that one in five battery vehicle buyers used the credit consistent with leasing data, which would capture credits claimed by lessors?
 - What share of [[Electric Reliability Council of Texas|ERCOT]] price spikes would more ties to other grids actually have prevented?
 - Will Asian buying on price dips really hold a floor under [[Henry Hub]] once large new export capacity arrives?
+- DeLaura's statement that holding coal use in the US, China and India would put the world on track for 2050 targets looks very strong. Is 'held' what he said, and which study supports it?

@@ -89,6 +89,8 @@ It is a dated set of price, production and storage forecasts from one analytics 
   > to what extent does that discourage you know ENPs from you know following through on their um their their drilling plans
 - In a tight gas market, a change in the weather forecast can bring algorithmic traders in quickly and push the front-month price up, so cash prices around Henry Hub become more volatile. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t002207|NGI's Hub & Flow 22:07]]; mechanism, medium confidence)
   > all of a sudden you've got you know algo traders rushing into the market
+- [[Golden Pass LNG]] should not have much trouble finding gas, Weixel says, because two pipelines due in 2025, Williams's Louisiana Energy Gateway and Momentum's NG3, can deliver to the Gillis and Starks markets in Louisiana. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t002436|NGI's Hub & Flow 24:36]]; forecast, medium confidence)
+  > Golden Pass shouldn't have a lot of trouble sourcing supply
 - Weixel, who sits on the board of Energy Outreach Colorado, which speaks for low-income customers, says utilities should buy gas when it is cheap, never on the spot market in winter, and calls fuel cost adjustments easily avoidable. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t002657|NGI's Hub & Flow 26:57]]; opinion, medium confidence)
   > pay attention to where the market is going and buy when gas is cheap
 
@@ -112,8 +114,8 @@ It is a dated set of price, production and storage forecasts from one analytics 
 
 ## Mental Models
 
-- **Rig chicken:** When prices rise after a slump, each producer gains if the others stay disciplined and loses if everyone drills. Watching who adds rigs first, and who has a reason to wait, says more about future supply than the price alone. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t000823|NGI's Hub & Flow 8:23]])
-- **Buy when it is cheap, not when it is needed:** A buyer who can pass costs through later has a weak reason to lock in low prices. The cost of that inattention shows up in winter bills, so the cheap period, not the shortage, is when procurement should be judged. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t002657|NGI's Hub & Flow 26:57]])
+- **Rig chicken:** When prices rise, producers wait to see who flinches first and adds rigs. Expand and Sabine had moved, others might follow, and Aethon had a reason to wait because it might be sold. Early movers are a sign of how much supply may follow. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t000823|NGI's Hub & Flow 8:23]])
+- **Buy when it is cheap, not when it is needed:** A buyer who can pass costs through later has a weaker reason to lock in low prices. Weixel tells utilities to watch where the market is going, buy when gas is cheap and never rely on the spot market in winter. (Jack Weixel, [[NGI's Hub & Flow 2025-04-08 Will Rising NatGas Prices Drive Production to Meet LNG Demand – or Will the (Transcript)#^t002657|NGI's Hub & Flow 26:57]])
 
 ## Predictions
 

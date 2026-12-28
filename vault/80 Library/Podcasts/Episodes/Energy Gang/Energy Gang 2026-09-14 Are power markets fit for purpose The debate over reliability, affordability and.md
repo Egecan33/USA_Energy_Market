@@ -98,6 +98,8 @@ It is the direct reply from a large [[Independent Power Producer|independent pow
   > [[Exelon]] and other regulated utilities can build generation today in many PJM states. They just have to do it through their competitive affiliates
 - Utility-owned, rate-based generation would not arrive faster than competitive plants, Doré argues, because supply chain and [[Interconnection Queue|interconnection queue]] delays hold up both. (Stacey Doré, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t005322|Energy Gang 53:22]]; opinion, medium confidence)
   > there's no evidence that if even if utilities were allowed to build rate-based generation today that they can do so any faster or more efficiently than [[Independent Power Producer|IPPs]] can
+- Part of the bottleneck is that transmission and distribution companies did not invest for years, Jaffe argues; now that they must, residential rates will rise at once. Crooks notes that no wires company was present to answer. (Amy Myers Jaffe, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t010206|Energy Gang 1:02:06]]; opinion, medium confidence)
+  > It is the equipment and the investment that was not made at the distribution level
 - Vistra's coal plant Sandow 5 in Texas opened in 2009 and closed in 2018 after renewables growth pushed prices down. Shareholders absorbed the billion dollars of investment, because the plant was built at the company's own risk. (Stacey Doré, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t010536|Energy Gang 1:05:36]]; fact, high confidence)
   > Our shareholders ate that billion dollars, not customers
 - Prices in restructured US states rose 30% less than in regulated states, according to a 2024 FTI study that Doré cites from a campaign by EPSA, the competitive generators' trade association. (Stacey Doré, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t002637|Energy Gang 26:37]]; number, low confidence)
@@ -114,6 +116,8 @@ It is the direct reply from a large [[Independent Power Producer|independent pow
   > we hit an all-time peak load in ERCOT by more than 6,000 megawatts
 - Policymakers should settle how costs are divided among customer classes before debating new generation, Jaffe argues, because the allocation formulas can be changed and some of the affordability problem may then go away. (Amy Myers Jaffe, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t011053|Energy Gang 1:10:53]]; opinion, medium confidence)
   > we should do cost allocation first and then see what other parts of the problem just go away
+- Both market models can be gamed, in Jaffe's closing view: traders have done it in ERCOT because its forward market is thin, and some regulated utilities do it to keep competitors out of distribution. (Amy Myers Jaffe, [[Energy Gang 2026-09-14 Are power markets fit for purpose The debate over reliability, affordability and (Transcript)#^t011620|Energy Gang 1:16:20]]; opinion, medium confidence)
+  > in some of the [[Vertically Integrated Utility|vertically integrated]] markets, the regulated utility is gaming the system
 
 ## Numbers
 

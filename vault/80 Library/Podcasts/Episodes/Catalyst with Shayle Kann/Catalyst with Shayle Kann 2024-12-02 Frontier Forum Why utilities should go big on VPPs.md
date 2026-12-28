@@ -76,6 +76,8 @@ It describes how a utility came to treat customer devices as a planning resource
   > you don't have a lot of EVs plugged in during the traditional sort of summer late afternoon peak
 - After decades of [[Energy Efficiency|energy efficiency]] gains, many utility planning teams have lost practice in planning for [[Load Growth|load growth]], utilities tell EnergyHub. (Seth Frader-Thompson, [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001916|Catalyst with Shayle Kann 19:16]]; opinion, medium confidence)
   > a lot of planning teams have not been focused on planning for load growth
+- Looking about ten years ahead, Carnes speaks of a goal of a gigawatt of virtual power plant capacity, with visibility at the grid edge and AI dispatch that takes the customer's experience into account. (Kerri Carnes, [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t002017|Catalyst with Shayle Kann 20:17]]; forecast, medium confidence)
+  > having a goal to get to a gigawatt
 - Frader-Thompson says the innovation that matters most for virtual power plants is cultural: the utilities that succeed iterate quickly and shut down what fails, a habit utilities have historically not been rewarded for. (Seth Frader-Thompson, [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t002343|Catalyst with Shayle Kann 23:43]]; opinion, medium confidence)
   > They've all gotten good at iteration
 
@@ -88,8 +90,8 @@ It describes how a utility came to treat customer devices as a planning resource
 | Reliability of virtual power plants over tens of thousands of events, EnergyHub claim | 99.9 plus | percent | 2024 |  | Seth Frader-Thompson | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t000627\|Catalyst with Shayle Kann 6:27]] |
 | Share of APS customers in virtual power plant programs | closing in on 10 | percent | 2024 | Arizona | Seth Frader-Thompson | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t000934\|Catalyst with Shayle Kann 9:34]] |
 | Ratio of on-peak to off-peak price in APS's [[Time-of-Use Rate\|time-of-use rate]], approximate | 3 or 4 to 1 | ratio | 2024 | Arizona | Seth Frader-Thompson | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001357\|Catalyst with Shayle Kann 13:57]] |
-| APS [[Peak Demand\|peak demand]] anticipated by 2031, as stated by the host | more than 13 | GW | 2031 | Arizona | Stephen Lacey | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001502\|Catalyst with Shayle Kann 15:02]] |
-| Growth in APS peak demand to 2031, as stated by the host | about 40 | percent | 2031 | Arizona | Stephen Lacey | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001610\|Catalyst with Shayle Kann 16:10]] |
+| APS [[Peak Demand\|peak demand]] anticipated by 2031, as stated by the host, who calls it 'an additional peak'; read here as the total | more than 13 | GW | 2031 | Arizona | Stephen Lacey | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001502\|Catalyst with Shayle Kann 15:02]] |
+| Growth in APS peak demand to 2031, as stated by the host; base year not given | about 40 | percent | 2031 | Arizona | Stephen Lacey | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001610\|Catalyst with Shayle Kann 16:10]] |
 | Utilities working with EnergyHub | over 70 | utilities | 2024-12 | North America | Stephen Lacey | [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t002655\|Catalyst with Shayle Kann 26:55]] |
 
 ## Mental Models
@@ -99,7 +101,7 @@ It describes how a utility came to treat customer devices as a planning resource
 
 ## Predictions
 
-- [ ] [[Arizona Public Service|APS]] [[Peak Demand|peak demand]] will rise about 40%, to more than 13 GW, by 2031, a utility forecast repeated by the host. **Deadline:** 2031. (Stephen Lacey, [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001502|Catalyst with Shayle Kann 15:02]])
+- [ ] [[Arizona Public Service|APS]] [[Peak Demand|peak demand]] will reach more than 13 GW by 2031, about a 40% increase, a utility forecast as the host repeats it. He says 'an additional peak', which is read here as the total peak. **Deadline:** 2031. (Stephen Lacey, [[Catalyst with Shayle Kann 2024-12-02 Frontier Forum Why utilities should go big on VPPs (Transcript)#^t001502|Catalyst with Shayle Kann 15:02]])
   > by 2031, you anticipate an additional peak of more than 13 gigawatts
 
 ## Disagreements
@@ -146,3 +148,4 @@ It describes how a utility came to treat customer devices as a planning resource
 - What does the program cost per kW compared with a peaking plant or a [[Battery Energy Storage System|grid battery]]?
 - How often can thermostats be called in a long heat wave before customers leave the program?
 - Has any utility signed a [[Data Center|data center]] on the promise that a virtual power plant will cover its non-firm hours?
+- The host speaks of 'an additional peak of more than 13 gigawatts' by 2031, while the show notes say [[Peak Demand|peak demand]] will grow 40% in the next five years. Is 13 GW the total peak, and from which base year is the 40% counted?

@@ -79,6 +79,10 @@ Texas utilities are asking for billions in resiliency spending, and the open iss
   > Center points is 5.75 over three years proposed, not approved
 - Texas House Bill 2555 is good policy overall but a bit of a blank check, in Lewin's view, because regulators and other parties lack the data that utilities hold on their own systems. (Doug Lewin, [[Energy Capital Podcast 2025-03-06 Using AI to Strengthen the Grid with Mary Cleary (Transcript)#^t004340|Energy Capital Podcast 43:40]]; opinion, medium confidence)
   > What I worry about 2555 is it's a little bit of a blank check
+- Lewin suggests running a severe storm through a predictive model to set an expected outage length, then paying a utility a performance incentive for beating that benchmark; Cleary says only that this is not out of the realm of possibility. (Doug Lewin, [[Energy Capital Podcast 2025-03-06 Using AI to Strengthen the Grid with Mary Cleary (Transcript)#^t002931|Energy Capital Podcast 29:31]]; opinion, medium confidence)
+  > the better you do against that benchmark, there could actually be a performance incentive potentially
+- Cleary, whose company works with Texas utilities, says the state's resiliency approach sets it well apart from other states, because it looks at many hazards together while many utilities elsewhere still think through very narrow lenses. (Mary Cleary, [[Energy Capital Podcast 2025-03-06 Using AI to Strengthen the Grid with Mary Cleary (Transcript)#^t004552|Energy Capital Podcast 45:52]]; opinion, low confidence)
+  > I think it sets Texas very well apart from other states in this country
 
 ## Numbers
 

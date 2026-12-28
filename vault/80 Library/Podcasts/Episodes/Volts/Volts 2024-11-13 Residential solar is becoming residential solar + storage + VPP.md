@@ -41,7 +41,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 
 ## Episode Map
 
-- [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0004|¶4]] **From solar panels to a lifestyle company:** Storage attachment rose from about 12% to 56% of installed customers after a deliberate pivot.
+- [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0004|¶4]] **From solar panels to a lifestyle company:** The share of new customers taking storage rose from about 12% to 56% after a deliberate pivot.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0012|¶12]] **Cars and chargers:** EV chargers are a small line used to start [[Electrification|electrification]], with a [[Vehicle-to-Grid|vehicle-to-grid]] pilot in Maryland.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0015|¶15]] **California's [[Net Energy Metering|net metering]] change:** Powell supports the move towards storage and condemns the abrupt way it was done.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0025|¶25]] **Scale of the distributed power plant:** More than 20,000 customers are in programs, with automatic enrollment in California.
@@ -53,7 +53,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 
 ## Key Claims
 
-- [[Sunrun]]'s share of installed customers with storage reached 56% in late 2024, up from about 12% of buyers taking anything besides solar when Powell became CEO. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0008|Volts ¶8]]; number, high confidence)
+- In late 2024, 56% of the customers [[Sunrun]] was installing took storage with solar, up from about 12% of buyers taking anything besides solar when Powell became CEO. Most of its existing customers were still solar only. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0008|Volts ¶8]]; number, high confidence)
   > now 56% of our installed customers have [[Hybrid Power Plant|solar plus storage]]
 - Sunrun had 7.6 GW of solar and 1.8 GWh of storage installed on homes by November 2024. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0026|Volts ¶26]]; number, high confidence)
   > we're sitting on top of 7.6 gigawatts of solar and 1.8 gigawatt-hours of storage already
@@ -77,7 +77,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
   > the worst case is it's a bill swap
 - Customers often use more electricity after they go solar because they feel better about it, a [[Pattern Energy|pattern]] Powell also saw with efficient light bulbs, so Sunrun is moving to size systems for where use is heading. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0047|Volts ¶47]]; mechanism, medium confidence)
   > they go solar and then they immediately start using more energy
-- Powell wants the company that controls the home's total electric load, with the car included, since that position allows it to coordinate and dispatch everything to suit the customer's rates and life. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0062|Volts ¶62]]; opinion, medium confidence)
+- Powell wants Sunrun to be the company that controls the home's total electric load, with the car included, since that position allows it to coordinate and dispatch everything to suit the customer's rates and life. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0062|Volts ¶62]]; opinion, medium confidence)
   > the one that actually owns the space around controlling the electric load of the home
 - One Maryland customer earned $1,700 in credits by backing up the grid with a Ford F-150 Lightning, in a Sunrun pilot Roberts describes as three customers. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0012|Volts ¶12]]; number, medium confidence)
   > he's gotten seventeen hundred dollars in credits
@@ -94,7 +94,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Sunrun]] installed customers with [[Hybrid Power Plant\|solar plus storage]] | 56 | percent | 2024-10 | United States | Mary Powell | [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0008\|Volts ¶8]] |
+| Customers taking [[Hybrid Power Plant\|solar plus storage]] among those [[Sunrun]] was installing, not its whole base | 56 | percent | 2024-10 | United States | Mary Powell | [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0008\|Volts ¶8]] |
 | Sunrun buyers who took a product besides solar before the pivot | about 12 | percent |  | United States | Mary Powell | [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0008\|Volts ¶8]] |
 | Sunrun installed solar capacity | 7.6 | GW | 2024-10 | United States | Mary Powell | [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0026\|Volts ¶26]] |
 | Sunrun installed storage | 1.8 | GWh | 2024-10 | United States | Mary Powell | [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0026\|Volts ¶26]] |
@@ -114,7 +114,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 
 ## Predictions
 
-- [ ] Regulators will push US utilities to use home solar and storage fleets in a dramatic way within three to five years of late 2024. **Deadline:** 2029-11. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0040|Volts ¶40]])
+- [ ] Regulators will likely push US utilities to use home solar and storage fleets in a very dramatic way within three to five years of October 2024. **Deadline:** 2029-10. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0040|Volts ¶40]])
   > regulators will likely be pushing utilities to leverage resources like we have in a very dramatic way in the next three to five years
 - [ ] Grid program payments will become enough on their own to persuade homeowners without outage problems to buy a battery. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0040|Volts ¶40]])
   > Not yet, but that is 100% coming, in my view

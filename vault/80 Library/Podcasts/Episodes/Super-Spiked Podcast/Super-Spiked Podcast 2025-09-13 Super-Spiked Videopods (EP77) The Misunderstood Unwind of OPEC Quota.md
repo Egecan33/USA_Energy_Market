@@ -95,6 +95,8 @@ It is a clear record of the bull case against the 2025 oil glut consensus, with 
   > I'm going to say it's a tail risk that oil kind of crashes to 50 and stays there for a little bit
 - Outside the IEA's numbers, Murti sees liquids demand growing in Africa, Latin America, the Middle East, India and Southeast Asia, with the OECD flat and not falling, which makes him less dependent on China for a positive view. (Arjun Murti, [[Super-Spiked Podcast 2025-09-13 Super-Spiked Videopods (EP77) The Misunderstood Unwind of OPEC Quota (Transcript)#^t002506|Super-Spiked Podcast 25:06]]; opinion, medium confidence)
   > The OECD looks flat. It doesn't look down
+- Murti sees oil sentiment in September 2025 as far too bearish and risk as skewed to the upside, first for sector sentiment and, once the fourth quarter has passed, for oil prices as well. He gives no price level or date. (Arjun Murti, [[Super-Spiked Podcast 2025-09-13 Super-Spiked Videopods (EP77) The Misunderstood Unwind of OPEC Quota (Transcript)#^t002506|Super-Spiked Podcast 25:06]]; opinion, medium confidence)
+  > risk to me is skewed to the upside for sector sentiment and inevitably once we get through this period to oil prices as well
 
 ## Numbers
 
@@ -117,8 +119,6 @@ It is a clear record of the bull case against the 2025 oil glut consensus, with 
 
 - [ ] While global growth is weak, oil stays bounded between about $60 to $65 and about $75 to $80 or more, with a crash to $50 only a tail risk. (Arjun Murti, [[Super-Spiked Podcast 2025-09-13 Super-Spiked Videopods (EP77) The Misunderstood Unwind of OPEC Quota (Transcript)#^t002350|Super-Spiked Podcast 23:50]])
   > which we're going to call 60 to 65 at the low end where China's coming into the market
-- [ ] After the fourth quarter of 2025, risks to sentiment and then to oil prices are skewed to the upside. (Arjun Murti, [[Super-Spiked Podcast 2025-09-13 Super-Spiked Videopods (EP77) The Misunderstood Unwind of OPEC Quota (Transcript)#^t002506|Super-Spiked Podcast 25:06]])
-  > inevitably once we get through this period to oil prices as well
 
 ## Disagreements
 

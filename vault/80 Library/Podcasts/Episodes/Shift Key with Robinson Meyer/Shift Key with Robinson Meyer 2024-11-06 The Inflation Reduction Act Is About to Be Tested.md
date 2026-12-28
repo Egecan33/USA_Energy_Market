@@ -100,6 +100,10 @@ It is a dated record of what two close observers of US climate policy expected o
   > it will be in California, not in Oregon
 - US policy can slow deployment and raise import costs, but it cannot undo the global cost declines in solar, wind and batteries, because other markets, above all China, keep scaling them. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t004208|Shift Key with Robinson Meyer 42:08]]; opinion, medium confidence)
   > we're not going to turn the clock back on the cost declines that we've seen in those industries
+- A Trump win makes the nonprofit banks set up by the IRA's [[Greenhouse Gas Reduction Fund]] more important, the hosts had argued earlier, because they have rolling authority to fund decarbonization independently of the federal government. Meyer says that theory will now be tested. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001158|Shift Key with Robinson Meyer 11:58]]; opinion, medium confidence)
+  > they would have a kind of rolling authority to fund decarbonization efforts independent of the federal government
+- The morning after the November 2024 election, Washington's Initiative 2066, which would restrict cities' ability to regulate natural gas hookups, led by two points with just over half of the vote in and was undecided. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003253|Shift Key with Robinson Meyer 32:53]]; fact, low confidence)
+  > which would restrict cities' ability to regulate natural gas hookups is leading by two points
 
 ## Numbers
 
@@ -123,8 +127,8 @@ It is a dated record of what two close observers of US climate policy expected o
 
 - [ ] Some IRA tax policies are likely to be revised or rescinded in the 2025 debate on extending the Trump tax cuts. **Deadline:** 2025-12-31. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000416|Shift Key with Robinson Meyer 4:16]])
   > it's likely that we will see some of the tax policies you know revised or even rescinded
-- [ ] The Energy [[Permitting Reform]] Act will not move forward in the lame-duck session after the 2024 election. **Deadline:** 2025-01. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002526|Shift Key with Robinson Meyer 25:26]])
-  > it certainly will not move forward in the same context as the EPRA negotiations
+- [ ] The Energy [[Permitting Reform]] Act will not move forward in the lame-duck session after the 2024 election. **Deadline:** 2025-01. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002422|Shift Key with Robinson Meyer 24:22]])
+  > there's no upside for uh for the Republicans to move forward in a lame duck session
 - [ ] Trump will withdraw the US from the Paris Agreement again. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002156|Shift Key with Robinson Meyer 21:56]])
   > [[Donald Trump]] will once again withdraw the U.S. from the Paris Agreement
 - [ ] Trump will try to impound at least some of the remaining IRA funding, symbolically if not in substance. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001406|Shift Key with Robinson Meyer 14:06]])

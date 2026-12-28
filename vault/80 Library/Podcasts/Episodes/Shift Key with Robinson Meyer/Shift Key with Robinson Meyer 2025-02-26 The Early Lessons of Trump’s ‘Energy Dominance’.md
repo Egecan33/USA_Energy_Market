@@ -35,7 +35,7 @@ Hosts Robinson Meyer and Jesse Jenkins revisit their post-election view that con
 
 ## Why It Matters
 
-It is a dated baseline for how two close observers read federal energy risk in February 2025, before Congress acted on the tax credits. The lasting parts are the distinction between impounded and contracted funds, and the argument that doubling [[Liquefied Natural Gas|LNG]] exports while adding gas demand at home exposes US power prices to global markets.
+It is a dated baseline for how two close observers read federal energy risk in February 2025, while the fate of the tax credits was still open. The lasting parts are the distinction between impounded and contracted funds, and the argument that doubling [[Liquefied Natural Gas|LNG]] exports while adding gas demand at home exposes US power prices to global markets.
 
 ## Episode Map
 
@@ -69,7 +69,7 @@ It is a dated baseline for how two close observers read federal energy risk in F
   > It's because prices are too low to sustain additional production
 - The most coherent reading of the administration's power policy is a belief that the US grid has too much intermittent supply and lacks firm, round-the-clock power; Meyer presents it as others' thesis. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002145|Shift Key with Robinson Meyer 21:45]]; opinion, medium confidence)
   > what the U.S. grid lacks at the moment is like what we would call firm 24-7 electricity
-- New US gas plants cannot be sped up much, because all the major turbine makers are tied up in contracts for at least five years. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002353|Shift Key with Robinson Meyer 23:53]]; fact, medium confidence)
+- Jenkins says it is unclear that anything could get more US gas plants built than are already coming, because all the major turbine makers are tied up in contracts for at least five years. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002353|Shift Key with Robinson Meyer 23:53]]; fact, medium confidence)
   > locked up in contracts for at least the next five plus years
 - Even if the US needs more firm capacity, slowing wind, solar and batteries does not help, because they supply most new capacity, wind and solar cut energy costs and batteries relieve peaks and the grid. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002353|Shift Key with Robinson Meyer 23:53]]; opinion, medium confidence)
   > there's no rational argument to say we want less of this stuff
@@ -83,7 +83,7 @@ It is a dated baseline for how two close observers read federal energy risk in F
   > the LNG bet and the expand oil and gas drilling bet only works if energy prices go up
 - A NEMA standard issued in February 2025 defines the technical terms for electric cars to send power to the grid; before it, cars could mostly only back up a home or single appliances, and regulatory approval, control systems and payment are still missing. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003112|Shift Key with Robinson Meyer 31:12]]; fact, high confidence)
   > unveiled a new standard last week for bi-directional EV charging
-- A typical electric car battery of 60 to 80 kWh holds three to four days of an average US household's electricity by Jenkins's estimate, so sharing even 10% to 25% across a neighborhood would be a large local resource. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003540|Shift Key with Robinson Meyer 35:40]]; number, medium confidence)
+- A typical electric car battery of 60 to 80 kWh holds three to four days of an average US household's electricity by Jenkins's estimate, so sharing even 10% to 25% across a neighborhood would be a large local resource. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003540|Shift Key with Robinson Meyer 35:40]]; number, low confidence)
   > three to four days worth of your house's electricity sitting in your battery
 - Rivian's CFO reported about $300 million of regulatory credit sales in 2024 and projected a similar amount for 2025; Meyer says such credits and battery manufacturing tax credits are the main revenues of electric carmakers besides cars. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t004058|Shift Key with Robinson Meyer 40:58]]; mechanism, high confidence)
   > earned about 300 million dollars in regulatory credit sales in 2024
@@ -168,3 +168,4 @@ It is a dated baseline for how two close observers read federal energy risk in F
 - Can US gas production grow as fast as [[Liquefied Natural Gas|LNG]] export capacity without higher domestic prices?
 - If the [[Endangerment Finding|endangerment finding]] is withdrawn, what authority over greenhouse gases would [[Environmental Protection Agency|EPA]] keep?
 - Who will pay car owners for exported power, and through which program, now that a technical standard exists?
+- Jenkins says a 60 to 80 kWh car battery holds three to four days of household use, but at the just over 1 kW he gives as average use it would last about two and a half to three. Which figure is right?

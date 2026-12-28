@@ -37,7 +37,7 @@ Herman Trabish interviews Jen Downing, senior adviser at [[US Department of Ener
 
 ## Why It Matters
 
-It is a short and clear statement of the federal case for [[Virtual Power Plant|virtual power plants]] in 2023, from the lead author of the [[US Department of Energy|DOE]] paper. The incentive argument, return on capital against pass-through of operating cost, is its most reusable part. The numbers are DOE projections from that year, and the claim that these plants can replace gas peakers comes from the episode title, not from tested evidence given on air.
+It is a short and clear statement of the federal case for [[Virtual Power Plant|virtual power plants]] in 2023, from the lead author of the [[US Department of Energy|DOE]] paper. The incentive argument, return on capital against pass-through of operating cost, is its most reusable part. The numbers are DOE projections from that year. That these plants can replace gas peakers is the claim of the episode title; Downing argues for it on air with reasons and examples, but gives no tested performance data.
 
 ## Episode Map
 

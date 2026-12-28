@@ -98,6 +98,8 @@ It gives a way to test claims about what raises power bills: the answer changes 
   > studies we've done in the past have identified about 200 gigawatts of untapped demand flexibility potential nationally
 - Flexibility funded by data centers faces unsettled rules: how much of it is really incremental, how much can be credited to the data center, and what the incentive should be. Hledik worries that these will take years to answer. (Ryan Hledik, [[Energy Policy Now 2026-06-09 Is a New Era of Electricity Prices Beginning (Transcript)#^t003846|Energy Policy Now 38:46]]; opinion, medium confidence)
   > it's going to take years for us to work through some of the new regulatory questions that emerge around that
+- Higher PJM capacity prices are the market working as intended, in Hledik's view: demand outpaces supply, and prices rise to attract more supply. He doubts that the market was designed for load growth this sudden and says market design issues remain. (Ryan Hledik, [[Energy Policy Now 2026-06-09 Is a New Era of Electricity Prices Beginning (Transcript)#^t002221|Energy Policy Now 22:21]]; opinion, medium confidence)
+  > this is kind of the market doing what it's supposed to do
 
 ## Numbers
 

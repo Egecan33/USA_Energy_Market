@@ -91,7 +91,7 @@ It shows that a utility can call on customer devices for reasons that never appe
 | Residential customers in Eversource's demand programs | about 70,000 | customers | 2025 | New England | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t000515\|SunCast 5:15]] |
 | Commercial and industrial customers in Eversource's demand programs | about 350 to 400 | customers | 2025 | New England | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t000515\|SunCast 5:15]] |
 | Peak draw of a typical single-family home | 3 to 4 | kW | 2025 | New England | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t001136\|SunCast 11:36]] |
-| Draw of the speaker's own electric car when charging at home | 12 | kW | 2025 | New England | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t001136\|SunCast 11:36]] |
+| Draw of the speaker's own electric car when charging at home | 12 | kW |  | New England | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t001136\|SunCast 11:36]] |
 | Energy saved by efficiency programs over the last 12 to 15 years | 15 | TWh | 2025 | Massachusetts | Tilak Subrahmanian | [[SunCast 2025-04-22 807 Say Goodbye to 'Virtual Power Plants' — Embrace Demand Flexibility (Transcript)#^t002225\|SunCast 22:25]] |
 
 ## Mental Models

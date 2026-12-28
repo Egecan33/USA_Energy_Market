@@ -35,7 +35,7 @@ John Farrell of the Institute for Local Self-Reliance, a group that campaigns fo
 
 ## Why It Matters
 
-It states the design question behind state [[Virtual Power Plant|virtual power plant]] laws in simple terms: the terms of the utility call and the data that must be shared matter more than the devices. It is a sponsor's case for a pending bill, made to a friendly host, so the savings and reliability claims still need evidence.
+It states the design question behind state [[Virtual Power Plant|virtual power plant]] laws in simple terms: the terms of the utility call and the data that must be shared have to be set out clearly, whoever ends up owning the devices. It is a sponsor's case for a pending bill, made to a friendly host, so the savings and reliability claims still need evidence.
 
 ## Episode Map
 
@@ -54,7 +54,7 @@ It states the design question behind state [[Virtual Power Plant|virtual power p
   > There's no difference to the utility, but there's a tremendous difference to the value that a customer can receive
 - Kraft's Minnesota bill would set up a tariff that works as an interface between the utility and third-party aggregators: how much is needed, how fast, how it is paid and what data the utility must share. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000440|Local Energy Rules 4:40]]; fact, high confidence)
   > we need to create an interface, call it a tariff, that will define how a utility will work with the third party aggregator
-- Distributed energy grows fastest under clear, stable rules, Kraft argues, pointing to Minnesota's [[Net Energy Metering|net metering]] and [[Community Solar|community solar]] programs. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000541|Local Energy Rules 5:41]]; opinion, medium confidence)
+- Distributed energy markets grow when the rules are clear and consistent, Kraft argues, pointing to Minnesota's [[Net Energy Metering|net metering]] and [[Community Solar|community solar]] programs. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000541|Local Energy Rules 5:41]]; opinion, medium confidence)
   > probably one of the best markets in the country because we defined some really clear rules
 - Who should own distributed resources, the utility or others, is still unsettled in Minnesota's regulatory setting, and Kraft would have customers and aggregators get clear information whichever way it is decided. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000541|Local Energy Rules 5:41]]; fact, high confidence)
   > There's a lot of discussion about well, who should own what
@@ -84,7 +84,7 @@ It states the design question behind state [[Virtual Power Plant|virtual power p
 ## Mental Models
 
 - **Tariff as an interface:** Define the connection between a slow incumbent and fast outside firms, stating the call, the speed, the price and the data, and leave each side free to innovate behind it. Growth is then not limited by the incumbent's pace. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000440|Local Energy Rules 4:40]])
-- **From mainframe to internet:** Computing moved from large central machines to many small ones, and the grid may be doing the same, which shifts flexibility and value toward the edges. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000329|Local Energy Rules 3:29]])
+- **From mainframe to internet:** Computing moved from large central machines to many small ones, and Kraft says the same is now happening in the grid, which shifts flexibility and value toward the edges. (Larry Kraft, [[Local Energy Rules 2025-12-03 Leveraging Virtual Power Plants To Lower Costs — (Bonus) Episode 258 of (Transcript)#^t000329|Local Energy Rules 3:29]])
 
 ## Disagreements
 

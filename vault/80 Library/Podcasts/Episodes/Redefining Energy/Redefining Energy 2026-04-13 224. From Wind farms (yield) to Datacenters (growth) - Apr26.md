@@ -74,7 +74,7 @@ It shows a yield investor redefining itself as a supplier of energy-ready [[Data
   > There's very very few places in Europe today where you can go off grid
 - Shares of the listed Greencoat fund rose about 20% in the weeks after it announced its data center and storage strategy at the start of March 2026; O'Donnell attributes the rise to demand for a growth plan. (Paul O'Donnell, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002206|Redefining Energy 22:06]]; number, medium confidence)
   > since then the share price is up about twenty percent
-- Rising interest rates hurt yieldcos because their dividends now compete with government bonds and other assets that offer a similar yield. (Laurent Segalen, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002440|Redefining Energy 24:40]]; mechanism, high confidence)
+- Rising interest rates hurt yieldcos because their dividends now have to compete with other assets that offer a similar yield, Segalen says; Reid later names government bonds as one of them. (Laurent Segalen, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002440|Redefining Energy 24:40]]; mechanism, high confidence)
   > it has been hurt by rising interest rates, so everybody's competing for the same yield
 - Reid doubts that a fund run by a separate manager is the right structure for a growth strategy, since the managers are not in the same boat as shareholders, and wonders if such businesses will become independent power producers. (Gerard Reid, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002700|Redefining Energy 27:00]]; opinion, medium confidence)
   > The only question I have over is whether it's the correct structure to go forward with
@@ -96,8 +96,8 @@ It shows a yield investor redefining itself as a supplier of energy-ready [[Data
 
 ## Mental Models
 
-- **Yield to growth:** A fund built on contracted income loses its appeal when interest rates rise and contracts end. It can shrink and defend the dividend, or use its sites, grid connections and skills to develop something new. The second path needs different people and a different risk appetite. (Laurent Segalen, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002440|Redefining Energy 24:40]])
-- **The grid connection is the asset:** An operating wind or solar farm holds land and a grid connection that new entrants must wait for. Adding storage or a buyer to that site earns more from what is already paid for. (Paul O'Donnell, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t000822|Redefining Energy 8:22]])
+- **Yield to growth:** A fund built on dividends loses its appeal when interest rates rise. It can sell assets to defend the dividend, which Reid says many yieldcos are doing, or develop something new beside its renewable assets, as Greencoat plans with data centers. (Laurent Segalen, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t002440|Redefining Energy 24:40]])
+- **The grid connection is the asset:** An operating wind or solar farm already holds land and a grid connection. Adding storage to that site costs little beyond the batteries and earns more from what is already paid for. (Paul O'Donnell, [[Redefining Energy 2026-04-13 224. From Wind farms (yield) to Datacenters (growth) - Apr26 (Transcript)#^t000822|Redefining Energy 8:22]])
 
 ## Disagreements
 

@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Rob Gramlich says US transmission has better plans but no proven turnaround: the 2024 uptick was old lines finishing, and data centers will not fund a shared grid that also serves their rivals.
+> Rob Gramlich says US transmission has better plans but no proven turnaround: the 2024 uptick was old lines finishing, and data centers have little incentive to fund a shared grid that also serves their rivals.
 
 [[Catalyst with Shayle Kann]] · 2025-11-20 · Guests: [[Rob Gramlich]] (Founder and president, [[Grid Strategies]]) · [Listen](https://traffic.megaphone.fm/PSMI5128630931.mp3?updated=1763604096) · [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)|Transcript]]
 
@@ -72,11 +72,11 @@ It warns against reading one good year of line miles as a trend, and gives a cle
   > what's access to a grid if it has no capacity for you
 - Kann objects that the Energy Secretary's letter to FERC on large load access has almost nothing in it about building transmission. (Shayle Kann, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001221|Catalyst with Shayle Kann 12:21]]; opinion, medium confidence)
   > it doesn't really have anything about transmission in it, right?
-- [[Southwest Power Pool|SPP]] approved a transmission plan of about $8.6 billion with a [[765-Kilovolt Transmission|765 kV]] backbone in November 2025; Gramlich calls it huge but says it was cut back from a version closer to $20 billion. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001859|Catalyst with Shayle Kann 18:59]]; fact, medium confidence)
-  > So, you know, it got unfortunately cut back
+- [[Southwest Power Pool|SPP]] approved a transmission plan with a [[765-Kilovolt Transmission|765 kV]] backbone shortly before this November 2025 episode. Kann recalls a cost of about $8.6 billion; Gramlich calls the plan huge but says it was cut back from a version closer to $20 billion. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001727|Catalyst with Shayle Kann 17:27]]; fact, medium confidence)
+  > it might be closer to the 10 billion version rather than the $20 billion version
 - Gramlich attributes the cancelled [[Federal Loan Guarantee|DOE loan guarantee]] for the [[Grain Belt Express]] to a senator who raised that one loan with the president, and not to a general lack of federal support for transmission. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002014|Catalyst with Shayle Kann 20:14]]; opinion, medium confidence)
   > a senator decided to use his minutes in the Oval Office to talk about a specific loan to a specific transmission line
-- Four regions, SPP, [[Midcontinent Independent System Operator|MISO]], [[PJM Interconnection|PJM]] and [[Electric Reliability Council of Texas|ERCOT]], were planning 765 kV lines in late 2025, the first time in many decades that the highest AC voltage has been planned at this scale. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002135|Catalyst with Shayle Kann 21:35]]; fact, high confidence)
+- Four regions, SPP, [[Midcontinent Independent System Operator|MISO]], [[PJM Interconnection|PJM]] and [[Electric Reliability Council of Texas|ERCOT]], were planning 765 kV lines in late 2025, the first time in many decades that the highest AC voltage has been planned. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002135|Catalyst with Shayle Kann 21:35]]; fact, high confidence)
   > that's four regions who are for the first time in many decades doing the highest AC voltage transmission lines
 - [[California Independent System Operator|California ISO]] is, in Gramlich's account, about the only US region that has kept building transmission without a pause. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002240|Catalyst with Shayle Kann 22:40]]; fact, medium confidence)
   > They're the only one who have kind of gone non-stop on transmission
@@ -90,10 +90,12 @@ It warns against reading one good year of line miles as a trend, and gives a cle
   > which is very fast because you don't need a new right ofway for that
 - Grid-enhancing technologies and reconductoring do not fully solve the transmission shortage; new lines are still needed alongside them. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002624|Catalyst with Shayle Kann 26:24]]; opinion, high confidence)
   > they don't fully solve the problem. It's not like you don't need new transmission as well
-- Merchant developers such as [[Grid United]] and [[Invenergy]] build interregional lines by collecting voluntary subscriptions from utilities along the route or at its ends, going ahead only if enough of them agree to pay. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|Catalyst with Shayle Kann 28:17]]; mechanism, high confidence)
+- Merchant developers such as [[Grid United]] and [[Invenergy]] are trying to build interregional lines by collecting voluntary subscriptions from utilities along the route or at its ends, going ahead only if enough of them agree to pay. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|Catalyst with Shayle Kann 28:17]]; mechanism, high confidence)
   > they kind of pass the hat to utilities and say, "Hey, would you pay this much?"
 - Voluntary subscription can fund some interregional lines on very high-value paths but, in Gramlich's view, not anywhere near the optimal amount. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|Catalyst with Shayle Kann 28:17]]; opinion, medium confidence)
   > I don't think that's enough to build anywhere near the optimal amount
+- A new line from Quebec into New England is finally going forward after difficult court decisions and opposition, one of several US lines Gramlich finds promising in late 2025. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002240|Catalyst with Shayle Kann 22:40]]; fact, medium confidence)
+  > from Quebec into New England is finally going forward
 
 ## Numbers
 
@@ -109,8 +111,8 @@ It warns against reading one good year of line miles as a trend, and gives a cle
 
 ## Mental Models
 
-- **Completed miles look backward:** Line miles energized in a year reflect decisions made 10 to 15 years before. To judge where transmission is heading, look at approved plans, cost allocation and permits, not at the latest completion count. ([[Rob Gramlich]], [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t000705|Catalyst with Shayle Kann 7:05]])
-- **Rivals do not fund the shared road:** When every buyer needs a network but each competes with the others, private money goes to assets one buyer can keep for itself, such as on-site generators. The shared asset needs a public planner or a mandatory cost share. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001442|Catalyst with Shayle Kann 14:42]])
+- **Completed miles look backward:** Line miles finished in one year can come from projects begun 10 or 15 years before. The jump in 2024 therefore does not show that transmission is turning around now. ([[Rob Gramlich]], [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t000705|Catalyst with Shayle Kann 7:05]])
+- **Rivals do not fund the shared road:** When every buyer needs a network but each competes hard with the others, none has much incentive to work on an asset its rivals can use just as much. Gramlich calls this a classic public good problem and a reason for government leadership. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001442|Catalyst with Shayle Kann 14:42]])
 - **Access implies capacity:** A rule that grants [[Large Load|large loads]] access to the grid is only worth something if the grid has room. A government that pushes for access has therefore made the case for expansion, whether or not it says so. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001221|Catalyst with Shayle Kann 12:21]])
 
 ## Predictions
@@ -127,7 +129,7 @@ It warns against reading one good year of line miles as a trend, and gives a cle
 ## Disagreements
 
 - **What the [[Grain Belt Express|Grain Belt]] loan cancellation means:** It was a unique case of one senator raising one loan with the president, so it says little about federal support for transmission. Against: Many people who read the cancellation as a sign that the administration does not care about transmission ([[Rob Gramlich]], [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002014|Catalyst with Shayle Kann 20:14]])
-- **What data centers want from the grid:** Hyperscalers want full network transmission service with its reliability, not a permanent life on their own generators. Against: Press coverage that centres on [[Behind-the-Meter Generation|on-site generation]] options (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001026|Catalyst with Shayle Kann 10:26]])
+- **What data centers want from the grid:** Hyperscalers want full network transmission service with the backup and reliability it provides. Against: Press coverage that centres on [[Behind-the-Meter Generation|on-site generation]] options (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001026|Catalyst with Shayle Kann 10:26]])
 
 ## Concepts
 

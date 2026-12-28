@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Perch Energy's Sandhya Murali says [[Community Solar|community solar]] depends less on panels than on billing, crediting and customer trust, and that utility consolidated billing would make low-income projects easier to finance.
+> Perch Energy's Sandhya Murali says [[Community Solar|community solar]] stands or falls on customer trust, which rests on clear billing and crediting, and that utility consolidated billing would make low-income projects easier to finance.
 
 [[Green Giants Titans of Clean Energy Podcast]] · 2026-05-22 · Guests: [[Sandhya Murali]] (Chief Strategy and Marketing Officer; co-founder of Solstice, Perch Energy) · [Listen](https://www.buzzsprout.com/2277253/episodes/19208718-community-solar-s-hidden-engine-trust-access-and-scale-with-sandhya-murali.mp3) · [[Green Giants Titans of Clean Energy Podcast 2026-05-22 Community Solar’s Hidden Engine Trust, Access (Transcript)|Transcript]]
 
@@ -85,7 +85,7 @@ It explains in plain terms why the billing method, a detail of state program rul
   > policies that can change quickly or have retroactive effects, I think that's really what happened in Maine
 - Murali would ask state regulators for three things: consolidated billing as the default, standard and simple low-income enrollment by self-attestation, and programs that pay any distributed renewable resource, including storage. (Sandhya Murali, [[Green Giants Titans of Clean Energy Podcast 2026-05-22 Community Solar’s Hidden Engine Trust, Access (Transcript)#^t002951|Green Giants Titans of Clean Energy Podcast 29:51]]; opinion, high confidence)
   > first would be make consolidated billing a standard in any market in every market
-- Murali claims that mid-scale solar, including community solar, is the fastest resource to deploy and the only one that can deploy at scale, and that New York is adding more of it than utility-scale or [[Behind-the-Meter Solar|rooftop solar]]. No data is given. (Sandhya Murali, [[Green Giants Titans of Clean Energy Podcast 2026-05-22 Community Solar’s Hidden Engine Trust, Access (Transcript)#^t003028|Green Giants Titans of Clean Energy Podcast 30:28]]; opinion, low confidence)
+- Murali claims that mid-scale solar, including community solar, is the fastest resource to deploy and the only one that can deploy at scale, and that New York is adding more of it than utility-scale or [[Behind-the-Meter Solar|rooftop solar]]. She wants it to be among the first answers to [[Computational Load|data center load]] growth. No data is given. (Sandhya Murali, [[Green Giants Titans of Clean Energy Podcast 2026-05-22 Community Solar’s Hidden Engine Trust, Access (Transcript)#^t003028|Green Giants Titans of Clean Energy Podcast 30:28]]; opinion, low confidence)
   > mid-scale solar, including community solar, is going to be the fastest to deploy and the only energy resource that can deploy at scale
 - Community solar is unlikely to dominate new US capacity over the next five years. Murali says its role is to make the transition affordable, distributed and open to more people. (Sandhya Murali, [[Green Giants Titans of Clean Energy Podcast 2026-05-22 Community Solar’s Hidden Engine Trust, Access (Transcript)#^t003206|Green Giants Titans of Clean Energy Podcast 32:06]]; forecast, medium confidence)
   > I don't think community solar is gonna dominate total capacity additions

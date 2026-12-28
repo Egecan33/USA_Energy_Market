@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> The hosts weigh Carlyle's New Joule Order thesis that security, not climate, now drives energy investment, and warn that canceled US grants teach companies not to rely on Washington as a partner.
+> The hosts weigh Carlyle's New Joule Order thesis that security, not climate, now drives energy investment, and warn that canceling signed US grants would teach companies not to rely on Washington.
 
 [[Open Circuit]] · 2025-04-04 · Guests: [[Katherine Hamilton]] (Co-host; co-founder and chair, 38 North Solutions) · [Listen](https://traffic.megaphone.fm/PSMI1855219960.mp3?updated=1751301312) · [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)|Transcript]]
 
@@ -47,7 +47,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
 - [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002011|20:11]] **Security and climate together:** The hosts debate whether net zero was useful and whether less globalization slows clean energy.
 - [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002829|28:29]] **[[Tolling Agreement|Tolling]] and trading assets:** Assets are sorted by how they earn money and carry risk instead of by how green they are.
 - [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t003507|35:07]] **A new test for projects:** Shah says investors now ask about pollution, affordability and resilience; Hamilton adds supply chains.
-- [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t004311|43:11]] **The grant hit lists:** Signed [[US Department of Energy|Department of Energy]] awards are under political review, with cancellations concentrated in blue states.
+- [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t004311|43:11]] **The grant hit lists:** Signed [[US Department of Energy|Department of Energy]] awards are under political review, with the listed projects mostly in blue states.
 - [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t004734|47:34]] **The cost of broken trust:** Shah and Hamilton explain what public-private programs had begun to do for large firms and utilities.
 - [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t005813|58:13]] **Temperature check:** Companies look to other countries and states; the hosts think the sector will do well and the US less so.
 
@@ -91,6 +91,8 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
   > what we have is a 773 page contract and then like nothing changes for 20 years in that contract
 - The federal program that helps 6.7 million low-income households with heating and cooling bills lost basically all the staff who managed it in the spring 2025 cuts, according to Hamilton. (Katherine Hamilton, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t005612|Open Circuit 56:12]]; fact, medium confidence)
   > this program helps 6.7 million households um to cover their heating and cooling costs
+- Shah, an investor, says clean technology has never been stronger, with investment up by what he thinks is 80% from a year earlier. In his view the loser from the federal cuts is America, not the sector. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t005813|Open Circuit 58:13]]; opinion, low confidence)
+  > clean tech has never been stronger
 
 ## Numbers
 
@@ -110,7 +112,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
 ## Mental Models
 
 - **[[Tolling Agreement|Tolling]] against trading:** Sort assets by how they earn, not by how green they are. A tolling asset sells at a fixed price and suits cheap debt; a trading asset lives on price spreads and needs more equity. One technology can be either, depending on its contract. (Stephen Lacey, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002942|Open Circuit 29:42]])
-- **Same result, different goal:** A country can cut emissions while aiming only at secure and local supply. When a shared goal loses political support, look for another goal that leads to many of the same investments. (Katherine Hamilton, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002123|Open Circuit 21:23]])
+- **Same result, different goal:** Different goals can produce the same result: a country can aim at [[Energy Security|energy security]] and end up closer to net zero. Hamilton uses this to argue that security and climate need not be a choice. (Katherine Hamilton, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002123|Open Circuit 21:23]])
 - **Fuel imports as lost investment:** For a country that must buy dollars to buy fuel, each import competes with machines and technology that would raise output. That makes local energy attractive even if climate is not a concern. ([[Jigar Shah]], [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t004125|Open Circuit 41:25]])
 
 ## Predictions

@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Freedom Solar CEO Bret Biggart expects a hard drop in Texas home solar when the 30% credit ends in 2025, but argues prepaid third-party contracts, rising power prices and demand for backup power can soften it.
+> Freedom Solar CEO Bret Biggart expects home solar demand to fall after the 30% credit ends in 2025, though he cannot say how far, and argues prepaid third-party contracts and rising power prices can soften the drop.
 
 [[Energy Capital Podcast]] · 2025-10-08 · Guests: [[Bret Biggart]] (CEO and co-founder, Freedom Solar) · [Listen](https://www.texasenergyandpower.com/p/solar-after-the-cliff-with-bret-biggart) · [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)|Transcript]]
 
@@ -55,7 +55,7 @@ It gives an installer's own view of how the residential market may move from own
 
 - The 30% federal tax credit for customer-owned residential solar ends for projects not completed by the end of 2025, dropping to zero in January 2026. (Bret Biggart, [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t000816|Energy Capital Podcast 8:16]]; fact, high confidence)
   > If it’s not done by the end of the year, it goes to zero starting in January
-- Annual reports and industry followers expected US residential solar demand to fall by about 60% to 70% from 2026 after the tax credit ends, as Bret Biggart summarized them in September 2025. (Bret Biggart, [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t000816|Energy Capital Podcast 8:16]]; forecast, medium confidence)
+- Annual reports and industry followers expected residential solar demand to fall by about 60% to 70% from 2026 after the tax credit ends, as Bret Biggart summarized them in September 2025. (Bret Biggart, [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t000816|Energy Capital Podcast 8:16]]; forecast, medium confidence)
   > anywhere from like a 60 to 70% kind of cliff in terms of drop of demand starting in 2026
 - Third-party ownership lets home solar keep using a federal credit on the commercial side for a couple of years after the residential credit ends, with the value passed on to homeowners through leases or power contracts. (Bret Biggart, [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t001203|Energy Capital Podcast 12:03]]; mechanism, high confidence)
   > take advantage of the tax credit that exists on the commercial side for the next couple of years and allows that to flow through to the residential side
@@ -96,7 +96,7 @@ It gives an installer's own view of how the residential market may move from own
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Expected fall in residential solar demand from 2026 | 60 to 70 | percent | 2026 | United States | Bret Biggart | [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t000816\|Energy Capital Podcast 8:16]] |
+| Expected fall in residential solar demand from 2026 | 60 to 70 | percent | 2026 |  | Bret Biggart | [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t000816\|Energy Capital Podcast 8:16]] |
 | Example home system cost after the 2025 tax credit | 18,000 | $ | 2025 | Houston, Texas | Bret Biggart | [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t001203\|Energy Capital Podcast 12:03]] |
 | Same example system in 2026 under a prepaid [[Power Purchase Agreement\|power purchase agreement]] | 14,000 | $ | 2026 | Houston, Texas | Bret Biggart | [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t001203\|Energy Capital Podcast 12:03]] |
 | Electricity price increase utilities expect for next year | 5 | percent | 2026 | Texas | Bret Biggart | [[Energy Capital Podcast 2025-10-08 Beyond the Tax Credit Cliff with Freedom Solar CEO Bret Biggart (Transcript)#^t001203\|Energy Capital Podcast 12:03]] |

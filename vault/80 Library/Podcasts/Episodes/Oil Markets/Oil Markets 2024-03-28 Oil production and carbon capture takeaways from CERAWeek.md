@@ -71,7 +71,7 @@ It shows why leasing policy moves offshore output slowly: production this decade
   > it takes a couple of years or a year and a half to to do that
 - Offshore producers, with Woodside as one example, have been concerned about the future of US Gulf leasing for the last three years, especially if President Biden won another term. (Starr Spencer, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t000641|Oil Markets 6:41]]; fact, medium confidence)
   > really concerned about the future of leasing and especially if Biden gets in office again
-- Nine [[Carbon Capture and Storage|carbon capture]] projects were canceled in 2023 and four reached a [[Final Investment Decision|final investment decision]], according to S&P Global Commodity Insights data. The region covered is not stated. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t000849|Oil Markets 8:49]]; number, high confidence)
+- Nine [[Carbon Capture and Storage|carbon capture]] projects were canceled in 2023 and four reached a [[Final Investment Decision|final investment decision]], according to S&P Global Commodity Insights data. The region covered is not stated. Mower adds that S&P Global still expects total capacity of large carbon capture and hub projects to rise. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t000849|Oil Markets 8:49]]; number, high confidence)
   > nine projects were canceled in 2023 and four CCS projects saw final investment decision
 - The [[Environmental Protection Agency|EPA]] gave Louisiana authority over Class VI carbon storage well permits in January 2024, and approvals are expected to be faster under the state than under the EPA. Mower puts Louisiana at more than 50 projects in application. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t000951|Oil Markets 9:51]]; fact, high confidence)
   > EPA gave authority to Louisiana over the class six underground injection wells licensing
@@ -85,10 +85,14 @@ It shows why leasing policy moves offshore output slowly: production this decade
   > a big critique of of the oil and gas industry was this project focus approach to CCS
 - South Dakota's [[US Supreme Court|Supreme Court]] is to decide whether captured carbon is a commodity and whether Summit Carbon Solutions is a common carrier, which would settle if it can use eminent domain and could set a precedent for other [[CO2 Pipeline|CO2 pipelines]]. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t001359|Oil Markets 13:59]]; fact, high confidence)
   > whether the carbon is a commodity and if summit is a common carrier
+- Summit Carbon Solutions has brought its CO2 pipeline back to North Dakota's [[Public Utility Commission|Public Service Commission]] after the project had been scrapped, with the route adjusted for landowners' concerns about landslide and fire hazard areas. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t001359|Oil Markets 13:59]]; fact, medium confidence)
+  > has been brought forward again to North Dakota's Public Service Commission
 - Summit Carbon Solutions says it has acquired over 80% of its pipeline route voluntarily, so eminent domain would be needed for the remaining share, about 20%. (Binish Azhar, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t001506|Oil Markets 15:06]]; number, medium confidence)
   > over 80% of their pipeline route has been voluntarily acquired already
 - Pathways Alliance plans to start building its Canadian carbon capture hub in the fourth quarter of 2025 and to store carbon by 2029 or 2030, but Mower believes it is still seeking a [[Contract for Differences|contract for difference]] that would guarantee a [[Carbon Price|carbon price]]. (Jeff Mower, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t001608|Oil Markets 16:08]]; fact, medium confidence)
   > plan to start uh storing carbon by 2029 or 2030
+- Mower reports that some people at CERAWeek 2024 expected the US carbon capture credits to stay in place under a Trump administration, which he thinks might affect offshore leasing more than the credits. (Jeff Mower, [[Oil Markets 2024-03-28 Oil production and carbon capture takeaways from CERAWeek (Transcript)#^t001608|Oil Markets 16:08]]; opinion, medium confidence)
+  > That's something that would likely stick
 
 ## Numbers
 

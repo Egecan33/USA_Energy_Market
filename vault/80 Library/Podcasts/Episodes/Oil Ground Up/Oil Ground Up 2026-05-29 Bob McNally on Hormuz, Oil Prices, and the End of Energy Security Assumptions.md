@@ -37,7 +37,7 @@ Host Rory Johnston, who long doubted a closure, adds the counterweight: a simple
 
 ## Why It Matters
 
-The episode sets out testable conditions for the 2026 [[Oil Supply Shock|oil shock]]: what a paper reopening would and would not restore, which month separates a price spike from forced demand reduction, and which indicators to watch. It also argues that Gulf supply now carries a lasting security risk, which McNally sees as a structural tailwind for hydrocarbon investment in the Americas. Rapidan sells this kind of analysis, and its own model had assumed a shorter closure and a US military response that did not come.
+The episode sets out testable conditions for the 2026 [[Oil Supply Shock|oil shock]]: what a paper reopening would and would not restore, which month separates a price spike from forced demand reduction, and which indicators to watch. It also argues that Gulf supply now carries a lasting security risk, which McNally sees as a structural tailwind for hydrocarbon investment in the Americas. Rapidan sells this kind of analysis, and its own model had assumed a shorter closure and a US military response from the first day, which by his account began only later and was then suspended.
 
 ## Episode Map
 
@@ -77,7 +77,7 @@ The episode sets out testable conditions for the 2026 [[Oil Supply Shock|oil sho
   > You know, it's four months
 - In Rapidan's May 2026 base case, with Hormuz flows restarting in July, [[Brent Crude Oil|Brent]] would still rise to quarterly averages of about $115 to $120 with daily prints in the $130s or higher, because the market had yet to register large inventory draws. (Bob McNally, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t003826|Oil Ground Up 38:26]]; forecast, medium confidence)
   > 115, 120, I think quarterly averages, prints uh in the 130 daily prints even higher
-- Rapidan's alternative case delays reopening from July to August 2026: OECD stocks would fall to about 2.2 (billion barrels implied, unit not stated) or below, and crude would have to rise until demand falls, as in 2008. (Bob McNally, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t003927|Oil Ground Up 39:27]]; forecast, medium confidence)
+- Rapidan's alternative case postpones the July 2026 reopening by a month, so that August is lost as well: OECD stocks would fall to about 2.2 (billion barrels implied, unit not stated) or below, and crude would have to rise until demand falls, as in 2008. (Bob McNally, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t003927|Oil Ground Up 39:27]]; forecast, medium confidence)
   > OECD stocks getting down to 2.2 or below, and nobody knows what those operational minima are
 - When oil supply cannot be replaced from production or stocks, the market balances mainly through slower economic growth, because oil demand responds little to price but strongly to GDP. (Bob McNally, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t004029|Oil Ground Up 40:29]]; mechanism, medium confidence)
   > we know how inelastic demand is to price, but very uh elastic to GDP
@@ -97,6 +97,8 @@ The episode sets out testable conditions for the 2026 [[Oil Supply Shock|oil sho
   > if you use that model right now, it basically says we're not only fair value, we might actually be overpriced right now on the barrel
 - China's crude imports were down about five million barrels a day in spring 2026, which eased the shortage for other buyers; Johnston thinks any sharp new price rise would need China to return to the market. (Rory Johnston, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t010308|Oil Ground Up 1:03:08]]; number, medium confidence)
   > I think the fact that they're down five million barrels a day of crude imports
+- McNally fears that the 2026 Hormuz shock will not pass without a widespread economic problem, although this is not Rapidan's base case. (Bob McNally, [[Oil Ground Up 2026-05-29 Bob McNally on Hormuz, Oil Prices, and the End of Energy Security Assumptions (Transcript)#^t005840|Oil Ground Up 58:40]]; forecast, medium confidence)
+  > I'm afraid we're really not gonna get through this without uh unfortunately uh a widespread economic problem
 
 ## Numbers
 

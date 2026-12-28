@@ -93,6 +93,8 @@ It gives a clear design rule for flexibility procurement, define the need and no
   > The most precious commodity for them on site is space
 - As of November 2025 the ACE model had no completed deal: Piclo was working with a couple of parties toward a first proof of concept in the US or UK, because the utility sector follows precedent. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0100|Volts ¶100]]; fact, high confidence)
   > We’re exploring where we can get the first proof of concept
+- If businesses and people get AI agents that bid for them, the number of participants in flexibility markets may explode. Johnston would put his money on this as the most disruptive change ahead, but says no one knows how it will play out. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0108|Volts ¶108]]; forecast, low confidence)
+  > We may see an explosion in the number of participants in the market
 
 ## Numbers
 
