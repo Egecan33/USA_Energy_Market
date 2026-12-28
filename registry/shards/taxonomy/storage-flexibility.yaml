@@ -323,6 +323,38 @@ concepts:
   - name: AI UPS
     aliases: [grid-isolating UPS, battery UPS]
     definition: "A battery placed between the grid and a data center so that the grid sees steady charging and the campus sees clean power."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Non-Wires Alternative
+    aliases: [NWA, non-wires alternatives, non-wires solution, non-wire alternative]
+    definition: "Use of storage, flexible load or other local resources to defer or avoid a transmission or distribution upgrade."
+  - name: Microgrid
+    aliases: [microgrids, community microgrid, micro grid]
+    no_autolink: [micro grid]
+    definition: "A local group of generators, storage and loads with its own controls that can run connected to the grid or separated from it."
+  - name: Vehicle-to-Grid
+    aliases: [V2G, bidirectional charging, V2H, vehicle-to-home]
+    no_autolink: [V2H, vehicle-to-home]
+    definition: "Use of a parked electric vehicle's battery to send power back to the grid, or in related forms to a home."
+  - name: Distributed Energy Resource Management System
+    aliases: [DERMS, grid DERMS, edge DERMS]
+    definition: "Software a utility uses to enroll, forecast and dispatch distributed devices and to coordinate them with grid constraints."
+  - name: Distributed Capacity Procurement
+    aliases: [utility-led virtual power plant, utility-owned distributed batteries, DCP]
+    no_autolink: [DCP]
+    definition: "A program in which a utility buys or owns distributed resources, mainly batteries, across its territory as grid capacity."
+  - name: Managed Charging
+    aliases: [managed EV charging, smart charging, V1G]
+    definition: "Control of when and how fast electric vehicles charge, within the driver's needs, to cut cost or relieve the grid without sending power back."
+  - name: Plug-In Battery
+    aliases: [plug-in batteries, plug-in storage, plug-and-play battery]
+    definition: "A small battery that connects through an ordinary wall outlet to back up an appliance or cut a bill."
+  - name: Storage as a Transmission Resource
+    aliases: [storage as a transmission asset, storage as transmission, battery as transmission asset]
+    definition: "Storage placed on a constrained line or substation to raise what the existing network can deliver, in place of or ahead of new wires."
+  - name: Thermal Energy Storage
+    aliases: [heat battery, thermal battery, thermal storage, heat storage]
+    no_autolink: [heat storage]
+    definition: "Storing energy as heat or cold in a material such as brick, rock, salt or water for later use as heat, steam or electricity."
 
 entities:
   # Markets, zones and benchmarks

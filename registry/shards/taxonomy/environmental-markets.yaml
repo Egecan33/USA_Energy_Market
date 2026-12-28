@@ -313,6 +313,18 @@ concepts:
   - name: Ozone Season NOx Allowance
     aliases: [CSAPR allowance, NOx allowance]
     definition: "A tradable permit for summertime nitrogen oxide emissions under federal interstate transport rules."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Class VI Well
+    aliases: [Class VI permit, Class VI injection well, Class 6 well]
+    no_autolink: [Class 6 well]
+    definition: "The federal well class for injecting carbon dioxide underground for permanent storage, permitted by the EPA or a state with primacy."
+  - name: CO2 Pipeline
+    aliases: [CO2 pipelines, carbon dioxide pipeline, carbon pipeline]
+    definition: "A pipeline that carries compressed carbon dioxide from a capture site to storage or to an oil field."
+  - name: Geologic CO2 Storage
+    aliases: [geologic sequestration, dedicated geologic storage, geologic storage]
+    no_autolink: [geologic storage]
+    definition: "Permanent injection of captured carbon dioxide into deep rock such as saline aquifers or depleted gas fields."
 
 entities:
   # Carbon markets and benchmarks

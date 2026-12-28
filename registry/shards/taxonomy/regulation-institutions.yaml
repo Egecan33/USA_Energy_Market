@@ -298,6 +298,26 @@ concepts:
   - name: Environmental Impact Statement
     aliases: [EIS]
     definition: "The detailed review NEPA requires for major federal actions, on which Seven County gave agencies substantial deference."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: RTO Governance
+    aliases: [ISO governance, PJM governance, RTO stakeholder governance, stakeholder process]
+    no_autolink: [stakeholder process]
+    definition: "The rules that set how a grid operator's board, member committees and states make decisions and file them at FERC."
+  - name: Distribution System Operator
+    aliases: [distribution-level system operator, distributed system operator, DSO, local market operator]
+    no_autolink: [DSO, local market operator]
+    definition: "An entity that runs the local grid actively and coordinates distributed resources below the transmission connection."
+  - name: Social License to Operate
+    aliases: [social license, social license to build]
+    definition: "Ongoing community acceptance of a project or industry, separate from legal permits, whose loss invites delay or tighter rules."
+  - name: Clean Water Act Section 401 Certification
+    aliases: [Section 401 certification, Section 401 water quality certification, "401 certification", Section 401, water quality certification]
+    no_autolink: [Section 401, water quality certification]
+    definition: "A state's certification that a federally permitted project meets water quality standards, which the state can condition or refuse."
+  - name: Vacatur
+    aliases: [vacated order, vacated certificate, certificate vacatur, vacate]
+    no_autolink: [vacate]
+    definition: "A court order that sets aside an agency decision, which can strip a project of its permit even after construction."
 
 entities:
   # Markets

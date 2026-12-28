@@ -305,6 +305,21 @@ concepts:
   - name: Certificate of Public Convenience and Necessity
     aliases: [CPCN]
     definition: "The state approval that typically authorizes a utility to build a transmission line."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Competitive Renewable Energy Zones
+    aliases: [CREZ, CREZ lines, Competitive Renewable Energy Zone]
+    definition: "The Texas program that picked windy areas and built transmission to them before the plants were developed."
+  - name: Transformer Lead Time
+    aliases: [transformer shortage, transformer backlog, transformer wait time]
+    definition: "The wait between ordering a power transformer and receiving it, a common limit on grid expansion because few firms make them."
+  - name: Flexible Interconnection
+    aliases: [flexible interconnection agreement, non-firm interconnection, flexible service connection, flexible connection]
+    no_autolink: [flexible connection]
+    definition: "A grid connection granted sooner or at lower cost because the utility may limit its use at constrained times."
+  - name: Local Siting Opposition
+    aliases: [NIMBY, NIMBYism, local opposition, community opposition]
+    no_autolink: [local opposition, community opposition]
+    definition: "Resistance by residents or local governments to hosting energy projects because of views, noise, land use or other local effects."
 
 entities:
   # Markets

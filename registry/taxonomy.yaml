@@ -412,6 +412,13 @@ concepts:
   - federal-policy-tax
   - generation
   definition: A company- or country-specific duty that offsets dumping margins or foreign subsidies, set by Commerce after a USITC injury finding.
+- name: AP1000
+  aliases:
+  - Westinghouse AP1000
+  - AP-1000
+  pillars:
+  - coal-nuclear-fuel
+  definition: Westinghouse's pressurized water reactor of about 1,100 MW with passive safety, used in the US at Vogtle Units 3 and 4.
 - name: API Gravity
   aliases:
   - degrees API
@@ -1107,6 +1114,26 @@ concepts:
   pillars:
   - oil-refined-products
   definition: The price of Brent less the price of WTI, which widens with seaborne shocks and narrows when Cushing tightens.
+- name: Bridge Power
+  aliases:
+  - bridging power
+  - bridge-to-grid power
+  - bridge generation
+  pillars:
+  - demand-load-growth
+  definition: Temporary supply, usually on-site generation, that serves a large load until its permanent grid connection is ready.
+  no_autolink:
+  - bridge generation
+- name: Budget Reconciliation
+  aliases:
+  - reconciliation bill
+  - reconciliation process
+  - Byrd rule
+  pillars:
+  - federal-policy-tax
+  definition: A congressional procedure that lets a tax and spending bill pass the Senate by simple majority, provided each provision has a budget effect.
+  no_autolink:
+  - Byrd rule
 - name: Bulk Electric System
   aliases:
   - BES
@@ -1376,6 +1403,14 @@ concepts:
   pillars:
   - environmental-markets
   definition: The allowance cost per MWh a generator includes in its offer, equal to allowance price times heat rate times emission factor.
+- name: Carbon Border Adjustment
+  aliases:
+  - CBAM
+  - carbon border adjustment mechanism
+  - carbon border fee
+  pillars:
+  - federal-policy-tax
+  definition: A charge on imports based on the emissions from making them, set to match what domestic producers pay for carbon.
 - name: Carbon Capture and Storage
   aliases:
   - CCS
@@ -1517,6 +1552,15 @@ concepts:
   - regulation-institutions
   - transmission-interconnection
   definition: The authorization a natural gas pipeline needs under Natural Gas Act Section 7, which carries federal eminent domain.
+- name: Certified Low-Leak Natural Gas
+  aliases:
+  - certified gas
+  - responsibly sourced gas
+  - differentiated gas
+  - low-leak gas
+  pillars:
+  - natural-gas
+  definition: Gas sold with third-party certification of low methane emissions, so that buyers can tell it apart from ordinary gas.
 - name: Change Order
   aliases:
   - contract change order
@@ -1551,6 +1595,16 @@ concepts:
   pillars:
   - reliability-resilience
   definition: The resources a wildfire fund has available to pay eligible claims, the number that rating agencies track.
+- name: Class VI Well
+  aliases:
+  - Class VI permit
+  - Class VI injection well
+  - Class 6 well
+  pillars:
+  - environmental-markets
+  definition: The federal well class for injecting carbon dioxide underground for permanent storage, permitted by the EPA or a state with primacy.
+  no_autolink:
+  - Class 6 well
 - name: Clean Air Markets Program Data
   aliases:
   - CAMPD
@@ -1584,6 +1638,38 @@ concepts:
   pillars:
   - environmental-markets
   definition: A state program on the LCFS model, operating in California, Oregon, Washington and New Mexico.
+- name: Clean Transition Tariff
+  aliases:
+  - clean transition tariffs
+  - CTT
+  pillars:
+  - retail-affordability
+  definition: A tariff that lets a large customer contract through its utility for new clean firm supply and carry that cost itself.
+  no_autolink:
+  - CTT
+- name: Clean Water Act Section 401 Certification
+  aliases:
+  - Section 401 certification
+  - Section 401 water quality certification
+  - 401 certification
+  - Section 401
+  - water quality certification
+  pillars:
+  - regulation-institutions
+  definition: A state's certification that a federally permitted project meets water quality standards, which the state can condition or refuse.
+  no_autolink:
+  - Section 401
+  - water quality certification
+- name: Closed-Loop Data Center Cooling
+  aliases:
+  - closed-loop cooling
+  - closed loop cooling
+  pillars:
+  - demand-load-growth
+  definition: Data center cooling that recirculates fluid in a sealed loop, which cuts water use and can raise electricity use.
+  no_autolink:
+  - closed-loop cooling
+  - closed loop cooling
 - name: Cluster Restudy
   aliases:
   - restudy
@@ -1623,6 +1709,14 @@ concepts:
   pillars:
   - wholesale-design
   definition: Scheduling energy and reserves in one solve so that a MW goes to whichever use has the higher value.
+- name: CO2 Pipeline
+  aliases:
+  - CO2 pipelines
+  - carbon dioxide pipeline
+  - carbon pipeline
+  pillars:
+  - environmental-markets
+  definition: A pipeline that carries compressed carbon dioxide from a capture site to storage or to an oil field.
 - name: Coal Export Terminal
   aliases:
   - coal terminal
@@ -1716,6 +1810,14 @@ concepts:
   pillars:
   - demand-load-growth
   definition: Security a customer posts so that a utility can recover costs if the customer defaults.
+- name: Combined Heat and Power
+  aliases:
+  - CHP
+  - cogeneration
+  - trigeneration
+  pillars:
+  - generation
+  definition: On-site generation that also uses the waste heat for heating or cooling, which raises total fuel efficiency.
 - name: Combined-Cycle Gas Turbine
   aliases:
   - CCGT
@@ -1781,6 +1883,14 @@ concepts:
   pillars:
   - environmental-markets
   definition: An Oregon compliance credit bought by contributing funds to approved entities that finance local emission reductions.
+- name: Community Solar
+  aliases:
+  - shared solar
+  - community solar garden
+  - solar garden
+  pillars:
+  - project-finance-development
+  definition: A shared solar project on the distribution network whose output is credited to the bills of its subscribers.
 - name: Competitive Equity Auction
   aliases:
   - equity auction
@@ -1789,6 +1899,14 @@ concepts:
   - retail-affordability
   - utilities-finance
   definition: A proposed mechanism in which investors bid the return they require on a slice of a utility's equity, with the clearing return setting the authorized ROE.
+- name: Competitive Renewable Energy Zones
+  aliases:
+  - CREZ
+  - CREZ lines
+  - Competitive Renewable Energy Zone
+  pillars:
+  - transmission-interconnection
+  definition: The Texas program that picked windy areas and built transmission to them before the plants were developed.
 - name: Competitive Retail Supplier
   aliases:
   - retail electric supplier
@@ -2284,6 +2402,16 @@ concepts:
   pillars:
   - reliability-resilience
   definition: A mandatory NERC standard for the cyber and physical security of bulk system assets.
+- name: Critical Mineral
+  aliases:
+  - critical minerals
+  - rare earths
+  - critical materials
+  pillars:
+  - natural-gas
+  definition: A mineral, such as a rare earth or lithium, that is essential to energy or defense supply chains and exposed to concentrated supply.
+  no_autolink:
+  - critical materials
 - name: Critical Notice
   aliases:
   - pipeline critical notice
@@ -2467,6 +2595,14 @@ concepts:
   pillars:
   - demand-load-growth
   definition: A facility housing computing equipment together with its power and cooling systems.
+- name: Data Center Community Opposition
+  aliases:
+  - data center backlash
+  - local opposition to data centers
+  - data center zoning opposition
+  pillars:
+  - demand-load-growth
+  definition: Local resistance to proposed data centers through protests, zoning fights and hearings, which can delay or cancel projects.
 - name: Data Center Consumption Fee
   aliases:
   - Pennsylvania data center fee
@@ -2831,6 +2967,13 @@ concepts:
   pillars:
   - oil-refined-products
   definition: A proposed cap or ban on US diesel exports, floated in September 2026 and not enacted as of 2026-11-01.
+- name: Diluent
+  aliases:
+  - diluents
+  - dilbit blending
+  pillars:
+  - oil-refined-products
+  definition: A light hydrocarbon, usually condensate, blended with bitumen or heavy crude so that it can flow through a pipeline.
 - name: Direct Air Capture
   aliases:
   - DAC
@@ -2903,6 +3046,16 @@ concepts:
   pillars:
   - federal-policy-tax
   definition: A BAAJA cause of action, law since Dec. 3, 2026, for a pattern of agency bias against a project type, with damages of 50-100% of expected construction costs (§ 1402).
+- name: Distributed Capacity Procurement
+  aliases:
+  - utility-led virtual power plant
+  - utility-owned distributed batteries
+  - DCP
+  pillars:
+  - storage-flexibility
+  definition: A program in which a utility buys or owns distributed resources, mainly batteries, across its territory as grid capacity.
+  no_autolink:
+  - DCP
 - name: Distributed Energy Resource
   aliases:
   - DER
@@ -2910,6 +3063,14 @@ concepts:
   pillars:
   - storage-flexibility
   definition: A small generator, battery or controllable load connected at distribution level or behind the meter.
+- name: Distributed Energy Resource Management System
+  aliases:
+  - DERMS
+  - grid DERMS
+  - edge DERMS
+  pillars:
+  - storage-flexibility
+  definition: Software a utility uses to enroll, forecast and dispatch distributed devices and to coordinate them with grid constraints.
 - name: Distribution Factor Analysis
   pillars:
   - transmission-interconnection
@@ -2920,6 +3081,18 @@ concepts:
   pillars:
   - reliability-resilience
   definition: The continuity of service on local wires, measured by SAIDI, SAIFI and CAIDI and overseen by state commissions.
+- name: Distribution System Operator
+  aliases:
+  - distribution-level system operator
+  - distributed system operator
+  - DSO
+  - local market operator
+  pillars:
+  - regulation-institutions
+  definition: An entity that runs the local grid actively and coordinates distributed resources below the transmission connection.
+  no_autolink:
+  - DSO
+  - local market operator
 - name: Dividend Reinvestment Plan
   aliases:
   - DRIP
@@ -2968,6 +3141,18 @@ concepts:
   pillars:
   - oil-refined-products
   definition: A well that has been drilled but not yet fractured, which works as an inventory of near-term production.
+- name: Drilling Inventory
+  aliases:
+  - well inventory
+  - net drilling locations
+  - drilling locations
+  - inventory depth
+  pillars:
+  - oil-refined-products
+  definition: The undrilled well locations a producer or basin still holds, usually ranked by break-even price.
+  no_autolink:
+  - drilling locations
+  - inventory depth
 - name: Dry Cask Storage
   aliases:
   - dry storage
@@ -3005,6 +3190,14 @@ concepts:
   pillars:
   - grid-fundamentals
   definition: The daily net-load shape with a midday trough from solar and a steep evening ramp.
+- name: Dunkelflaute
+  aliases:
+  - dark doldrums
+  - renewable drought
+  - wind drought
+  pillars:
+  - regional-markets
+  definition: A German term for a dark period with little wind, when solar and wind output are both low and other resources must carry the load.
 - name: Duplicate Load Request
   aliases:
   - duplicative request
@@ -3063,6 +3256,19 @@ concepts:
   pillars:
   - wholesale-design
   definition: Offering above competitive levels to raise the clearing price on the rest of a supplier's portfolio.
+- name: Edge Data Center
+  aliases:
+  - edge data centers
+  - edge computing
+  - edge compute
+  - edge inference
+  pillars:
+  - demand-load-growth
+  definition: A small data center placed near users or spare grid capacity instead of on one large campus.
+  no_autolink:
+  - edge computing
+  - edge compute
+  - edge inference
 - name: Effective Control
   aliases:
   - effective control test
@@ -3138,6 +3344,18 @@ concepts:
   pillars:
   - data-analytics
   definition: FERC's quarterly filing in which wholesale sellers report contract terms and transaction prices, excluding sales within ERCOT, Alaska and Hawaii.
+- name: Electric Resistance Heating
+  aliases:
+  - resistance heating
+  - electric strip heat
+  - resistance heat
+  - strip heat
+  pillars:
+  - demand-load-growth
+  definition: Heating that turns electricity directly into heat, which draws far more power than a heat pump and raises winter peaks.
+  no_autolink:
+  - resistance heat
+  - strip heat
 - name: Electric RIN
   aliases:
   - eRIN
@@ -3213,6 +3431,16 @@ concepts:
   pillars:
   - data-analytics
   definition: The electronic record of an interchange transaction, showing its path, parties and scheduled energy, held in databases that are not public.
+- name: Electrostate
+  aliases:
+  - electro-state
+  - electric state
+  pillars:
+  - generation
+  definition: A country whose energy position rests on making and using electric technologies, as opposed to a petrostate.
+  no_autolink:
+  - electro-state
+  - electric state
 - name: Eligible Customer
   aliases:
   - transmission Eligible Customer
@@ -3307,6 +3535,15 @@ concepts:
   pillars:
   - trading-risk
   definition: A rule that lets a non-financial party hedging commercial risk elect out of mandatory swap clearing.
+- name: Energy Addition
+  aliases:
+  - energy addition thesis
+  - energy expansion
+  pillars:
+  - natural-gas
+  definition: The pattern in which new energy sources add to total use instead of replacing older fuels in absolute terms.
+  no_autolink:
+  - energy expansion
 - name: Energy Affordability
   aliases:
   - utility affordability
@@ -3365,6 +3602,18 @@ concepts:
   pillars:
   - environmental-markets
   definition: A dimensionless LCFS factor that credits a drivetrain's efficiency relative to the fuel it displaces.
+- name: Energy Efficiency
+  aliases:
+  - end-use efficiency
+  - energy efficiency programs
+  - efficiency programs
+  - efficiency measures
+  pillars:
+  - demand-load-growth
+  definition: Getting the same service from less energy through better equipment, buildings or operation.
+  no_autolink:
+  - efficiency programs
+  - efficiency measures
 - name: Energy Emergency Alert
   aliases:
   - EEA
@@ -3401,6 +3650,15 @@ concepts:
   pillars:
   - transmission-interconnection
   definition: Interconnection service that lets a generator deliver its output on an as-available basis using existing capacity.
+- name: Energy Security
+  aliases:
+  - security of energy supply
+  - energy sovereignty
+  pillars:
+  - natural-gas
+  definition: The ability of a country to get the energy it needs at tolerable prices despite supply disruptions or hostile suppliers.
+  no_autolink:
+  - energy sovereignty
 - name: Energy Services Agreement
   aliases:
   - capacity-backed energy services agreement
@@ -3501,6 +3759,17 @@ concepts:
   - grid-fundamentals
   - storage-flexibility
   definition: An ERCOT reserve deployed within 10 minutes, introduced in June 2023, whose duration requirement fell from two hours to one with RTC.
+- name: Essential Reliability Services
+  aliases:
+  - essential reliability service
+  - reliability services
+  - reliability attributes
+  pillars:
+  - reliability-resilience
+  definition: Grid services beyond energy and capacity, such as frequency and voltage support, inertia, ramping and black start.
+  no_autolink:
+  - reliability services
+  - reliability attributes
 - name: Ex-Ante Price
   aliases:
   - ex-ante LMP
@@ -3702,6 +3971,16 @@ concepts:
   definition: The split in the Federal Power Act that gives FERC interstate transmission and wholesale sales and leaves retail sales, local distribution and generation facilities outside its reach.
   no_autolink:
   - bright line
+- name: Feed-In Tariff
+  aliases:
+  - feed-in tariffs
+  - feed-in rate
+  - FIT
+  pillars:
+  - retail-affordability
+  definition: A policy that pays small generators a fixed price for each unit of power they send to the grid, usually under a long contract.
+  no_autolink:
+  - FIT
 - name: Feedgas
   aliases:
   - LNG feedgas
@@ -3987,12 +4266,30 @@ concepts:
   pillars:
   - storage-flexibility
   definition: A data center that can reliably cut grid draw during system stress, through workload shifting, onsite supply or a battery.
+- name: Flexible Interconnection
+  aliases:
+  - flexible interconnection agreement
+  - non-firm interconnection
+  - flexible service connection
+  - flexible connection
+  pillars:
+  - transmission-interconnection
+  definition: A grid connection granted sooner or at lower cost because the utility may limit its use at constrained times.
+  no_autolink:
+  - flexible connection
 - name: Flexible Resource Adequacy
   aliases:
   - flexible RA
   pillars:
   - capacity-adequacy
   definition: California's requirement to hold capacity able to meet the largest three-hour ramp.
+- name: Floating Offshore Wind
+  aliases:
+  - floating wind
+  - floating wind turbine
+  pillars:
+  - generation
+  definition: Offshore wind turbines on moored floating platforms, used where the water is too deep for fixed foundations.
 - name: Floor and Revenue Share
   aliases:
   - floor plus share
@@ -4322,6 +4619,14 @@ concepts:
   pillars:
   - utilities-finance
   definition: Operating cash flow before working capital changes, as adjusted by a rating agency.
+- name: Fusion Energy
+  aliases:
+  - fusion power
+  - nuclear fusion
+  - commercial fusion
+  pillars:
+  - generation
+  definition: Power production from merging light atomic nuclei, mainly by magnetic or inertial confinement, not yet in commercial use.
 - name: Futures Contract
   aliases:
   - futures
@@ -4366,6 +4671,14 @@ concepts:
   - nomination
   - nominations
   - nom
+- name: Gas Turbine Lead Time
+  aliases:
+  - gas turbine shortage
+  - gas turbine backlog
+  - turbine backlog
+  pillars:
+  - generation
+  definition: The wait between ordering a large gas turbine and receiving it, set by the few makers' production slots and order backlog.
 - name: Gas-Electric Coordination
   aliases:
   - gas-electric harmonization
@@ -4449,6 +4762,15 @@ concepts:
   pillars:
   - generation
   definition: A plant's revenue from energy, capacity, ancillary services and subsidies less its short-run marginal cost of production.
+- name: Generator Weatherization
+  aliases:
+  - power plant weatherization
+  - winterization
+  pillars:
+  - reliability-resilience
+  definition: Insulation, heating and tested procedures that keep power plants and their fuel supply running in severe weather.
+  no_autolink:
+  - winterization
 - name: GenX
   aliases:
   - GenX.jl
@@ -4457,6 +4779,37 @@ concepts:
   definition: An open-source capacity expansion model written in Julia and JuMP.
   no_autolink:
   - GenX
+- name: Geologic CO2 Storage
+  aliases:
+  - geologic sequestration
+  - dedicated geologic storage
+  - geologic storage
+  pillars:
+  - environmental-markets
+  definition: Permanent injection of captured carbon dioxide into deep rock such as saline aquifers or depleted gas fields.
+  no_autolink:
+  - geologic storage
+- name: Geopolitical Risk Premium
+  aliases:
+  - geopolitical premium
+  - war premium
+  - war risk premium in oil
+  pillars:
+  - oil-refined-products
+  definition: The part of an oil or gas price that reflects fear of a future supply loss from conflict, not a loss that has happened.
+  no_autolink:
+  - war risk premium in oil
+- name: Geopolitical Super Vol
+  aliases:
+  - geopolitical super volatility
+  - super vol
+  - supervol
+  pillars:
+  - oil-refined-products
+  definition: Arjun Murti's term for a period in which geopolitical events swing nearby oil prices widely while long-dated prices stay in a band.
+  no_autolink:
+  - super vol
+  - supervol
 - name: Global Forecast System
   aliases:
   - GFS
@@ -4486,6 +4839,13 @@ concepts:
   pillars:
   - environmental-markets
   definition: An energy attribute certificate stamped with the hour of generation, used for hourly matching.
+- name: Green Premium
+  aliases:
+  - green premiums
+  - low-carbon premium
+  pillars:
+  - project-finance-development
+  definition: The extra cost of a low-carbon product or technology over the conventional one it would replace.
 - name: Grid Frequency
   aliases:
   - system frequency
@@ -4578,6 +4938,14 @@ concepts:
   pillars:
   - natural-gas
   definition: The energy in a unit of gas, about 1.04 MMBtu per Mcf in recent EIA data.
+- name: Heat Pump
+  aliases:
+  - heat pumps
+  - air source heat pump
+  - industrial heat pump
+  pillars:
+  - demand-load-growth
+  definition: Equipment that moves heat instead of making it, so it heats and cools with less electricity than resistance heating.
 - name: Heat Rate
   aliases:
   - Btu/kWh
@@ -4651,6 +5019,14 @@ concepts:
   pillars:
   - generation
   definition: A reactor cooled by helium and fueled with coated particles, operating at high outlet temperature.
+- name: High-Voltage DC Data Center Architecture
+  aliases:
+  - 800-volt DC
+  - 800 VDC
+  - 800 V DC data center
+  pillars:
+  - demand-load-growth
+  definition: A data center power design that carries direct current, for example at 800 volts, to the racks to cut conversion steps and copper.
 - name: High-Voltage Direct Current Transmission
   aliases:
   - HVDC
@@ -5340,6 +5716,15 @@ concepts:
   pillars:
   - oil-refined-products
   definition: Kerosene-range fuel for aircraft that competes with diesel for the same part of the barrel.
+- name: Jevons Paradox
+  aliases:
+  - Jevons principle
+  - rebound effect
+  pillars:
+  - demand-load-growth
+  definition: The tendency for efficiency gains to raise total use of a resource because each unit of output becomes cheaper.
+  no_autolink:
+  - rebound effect
 - name: Junior Subordinated Note
   aliases:
   - junior subordinated debenture
@@ -5603,6 +5988,13 @@ concepts:
   pillars:
   - natural-gas
   definition: The gas held inside a pipeline, which operators raise or lower to meet short-term swings.
+- name: Linear Generator
+  aliases:
+  - linear generators
+  - Mainspring linear generator
+  pillars:
+  - generation
+  definition: A generator in which a moving part travels in a straight line through a coil to make electricity, with no crankshaft or turbine.
 - name: Linear No-Threshold Model
   aliases:
   - LNT
@@ -5664,6 +6056,16 @@ concepts:
   pillars:
   - natural-gas
   definition: The price an LNG seller gets after subtracting shipping and regasification from a destination price.
+- name: LNG Portfolio Player
+  aliases:
+  - LNG aggregator
+  - portfolio LNG seller
+  - portfolio player
+  pillars:
+  - natural-gas
+  definition: A company that buys LNG from several sources and resells it on varied terms, taking the price and volume risk between the two sides.
+  no_autolink:
+  - portfolio player
 - name: Load Adjustment
   aliases:
   - Large Load Adjustment
@@ -5789,6 +6191,18 @@ concepts:
   pillars:
   - regional-markets
   definition: One of MISO's ten capacity zones.
+- name: Local Siting Opposition
+  aliases:
+  - NIMBY
+  - NIMBYism
+  - local opposition
+  - community opposition
+  pillars:
+  - transmission-interconnection
+  definition: Resistance by residents or local governments to hosting energy projects because of views, noise, land use or other local effects.
+  no_autolink:
+  - local opposition
+  - community opposition
 - name: Location-Based Method
   aliases:
   - location-based Scope 2
@@ -6035,6 +6449,14 @@ concepts:
   pillars:
   - regulation-institutions
   definition: The rule that agencies need clear congressional authorization for decisions of vast economic or political significance.
+- name: Managed Charging
+  aliases:
+  - managed EV charging
+  - smart charging
+  - V1G
+  pillars:
+  - storage-flexibility
+  definition: Control of when and how fast electric vehicles charge, within the driver's needs, to cut cost or relieve the grid without sending power back.
 - name: Managed Money Position
   aliases:
   - managed money
@@ -6369,6 +6791,23 @@ concepts:
   pillars:
   - coal-nuclear-fuel
   definition: The carbon fuel and reductant made by baking met coal, charged into blast furnaces.
+- name: Methane Intensity
+  aliases:
+  - methane emissions intensity
+  - methane intensity score
+  pillars:
+  - natural-gas
+  definition: Methane emitted per unit of oil or gas produced or delivered, used to compare suppliers and to set thresholds.
+- name: Microgrid
+  aliases:
+  - microgrids
+  - community microgrid
+  - micro grid
+  pillars:
+  - storage-flexibility
+  definition: A local group of generators, storage and loads with its own controls that can run connected to the grid or separated from it.
+  no_autolink:
+  - micro grid
 - name: Microreactor
   aliases:
   - micro reactor
@@ -6500,6 +6939,16 @@ concepts:
   - federal-policy-tax
   - project-finance-development
   definition: The federal tax depreciation system that assigns assets to recovery classes, including a 5-year class for 45Y and 48E property.
+- name: Molten Salt Reactor
+  aliases:
+  - molten salt reactors
+  - liquid-fueled molten salt reactor
+  - MSR
+  pillars:
+  - coal-nuclear-fuel
+  definition: A reactor cooled by liquid salt at high temperature and low pressure, in some designs with the fuel dissolved in the salt.
+  no_autolink:
+  - MSR
 - name: Momentary Cessation
   pillars:
   - reliability-resilience
@@ -6934,6 +7383,15 @@ concepts:
   - grid-fundamentals
   - wholesale-design
   definition: Reserve from offline resources that can start and deliver within a set time, commonly 10 or 30 minutes.
+- name: Non-Wires Alternative
+  aliases:
+  - NWA
+  - non-wires alternatives
+  - non-wires solution
+  - non-wire alternative
+  pillars:
+  - storage-flexibility
+  definition: Use of storage, flexible load or other local resources to defer or avoid a transmission or distribution upgrade.
 - name: Nonbypassable Charge
   aliases:
   - non-bypassable charge
@@ -6970,6 +7428,12 @@ concepts:
   pillars:
   - project-finance-development
   definition: The instruction that releases a contractor to start full construction and usually marks the point where construction debt can fund.
+- name: Nuclear Construction Permit
+  aliases:
+  - NRC construction permit
+  pillars:
+  - coal-nuclear-fuel
+  definition: Nuclear Regulatory Commission approval to build a reactor at a site, granted before a separate operating license.
 - name: Nuclear Credit Reduction Amount
   aliases:
   - 45U reduction amount
@@ -6996,6 +7460,13 @@ concepts:
   pillars:
   - coal-nuclear-fuel
   definition: Chemically separating usable uranium and plutonium from used fuel to make new fuel.
+- name: Nuclear Licensing Reform
+  aliases:
+  - NRC reform
+  - NRC modernization
+  pillars:
+  - coal-nuclear-fuel
+  definition: Changes to how the Nuclear Regulatory Commission reviews reactors, such as fixed deadlines and simpler rules for new designs.
 - name: Nuclear Lifecycle Innovation Campus
   aliases:
   - lifecycle campus
@@ -7128,6 +7599,25 @@ concepts:
   pillars:
   - oil-refined-products
   definition: Oil output stopped because barrels cannot reach a market or storage is full, as in the Gulf during the Hormuz closure.
+- name: Oil Sanctions
+  aliases:
+  - sanctioned crude
+  - oil export sanctions
+  - crude sanctions
+  - energy sanctions
+  pillars:
+  - oil-refined-products
+  definition: Government limits on buying, shipping or financing a country's oil, whose effect depends on exemptions and enforcement.
+  no_autolink:
+  - energy sanctions
+- name: Oil Sands
+  aliases:
+  - oilsands
+  - Alberta oil sands
+  - tar sands
+  pillars:
+  - oil-refined-products
+  definition: Alberta deposits of bitumen, recovered by mining or steam injection, then upgraded or diluted so that it can move by pipeline.
 - name: Oil Supply Shock
   aliases:
   - oil shock
@@ -7390,6 +7880,16 @@ concepts:
   pillars:
   - project-finance-development
   definition: A partnership that gives a tax investor most credits and losses until a target return is reached, then flips most of the economics to the sponsor.
+- name: Passive Safety
+  aliases:
+  - passive safety system
+  - passively safe reactor
+  - inherent safety
+  pillars:
+  - coal-nuclear-fuel
+  definition: Reactor design in which gravity, air circulation and other natural forces remove heat without operator action or outside power.
+  no_autolink:
+  - inherent safety
 - name: Patronage Capital
   aliases:
   - capital credits
@@ -7445,6 +7945,14 @@ concepts:
   definition: An end-use customer's share of its zone's weather-normalized summer peak, which sets its capacity obligation.
   no_autolink:
   - PLC
+- name: Peak Oil Demand
+  aliases:
+  - oil demand peak
+  - peak demand for oil
+  - global oil demand peak
+  pillars:
+  - oil-refined-products
+  definition: The point after which oil consumption stops growing for good, whose timing forecasters dispute.
 - name: Peak Time Rebate
   aliases:
   - peak-time rebate
@@ -7521,6 +8029,14 @@ concepts:
   definition: A regulatory approach that ties some utility revenue or return to measured outcomes rather than to cost alone.
   no_autolink:
   - PBR
+- name: Permitting Reform
+  aliases:
+  - permitting overhaul
+  - permit reform
+  - federal permitting reform
+  pillars:
+  - federal-policy-tax
+  definition: Changes to siting, review and court rules meant to shorten the time needed to approve energy infrastructure, clean or fossil.
 - name: Perpetual Futures
   aliases:
   - perpetuals
@@ -7595,6 +8111,16 @@ concepts:
   - generation
   - project-finance-development
   definition: The test that construction has begun when work of a significant nature is performed, judged by its nature and not by amount or cost.
+- name: Pipeline Flow Reversal
+  aliases:
+  - pipeline reversal
+  - reversed pipeline
+  - line reversal
+  pillars:
+  - oil-refined-products
+  definition: Changing the direction of flow on an existing pipeline so that it serves a new basin or market without a new route.
+  no_autolink:
+  - line reversal
 - name: Pipeline Force Majeure
   aliases:
   - gas force majeure
@@ -7697,6 +8223,14 @@ concepts:
   pillars:
   - data-analytics
   definition: Energy Exemplar's commercial simulation engine for zonal and nodal power market modeling, from intra-hour to long term.
+- name: Plug-In Battery
+  aliases:
+  - plug-in batteries
+  - plug-in storage
+  - plug-and-play battery
+  pillars:
+  - storage-flexibility
+  definition: A small battery that connects through an ordinary wall outlet to back up an appliance or cut a bill.
 - name: Plug-In Solar
   aliases:
   - balcony solar
@@ -8009,6 +8543,14 @@ concepts:
   pillars:
   - oil-refined-products
   definition: The increase in volume between crude input and product output, about 6.3% at US refineries in 2023.
+- name: Produced Water
+  aliases:
+  - oilfield wastewater
+  - oilfield produced water
+  - produced water reuse
+  pillars:
+  - oil-refined-products
+  definition: Salty water that comes to the surface with oil and gas, mostly reinjected and increasingly considered for treatment and reuse.
 - name: Producer Curtailment
   aliases:
   - production curtailment
@@ -9199,6 +9741,17 @@ concepts:
   definition: A mineral owner's share of production or revenue, paid free of drilling and operating cost.
   no_autolink:
   - royalty
+- name: RTO Governance
+  aliases:
+  - ISO governance
+  - PJM governance
+  - RTO stakeholder governance
+  - stakeholder process
+  pillars:
+  - regulation-institutions
+  definition: The rules that set how a grid operator's board, member committees and states make decisions and file them at FERC.
+  no_autolink:
+  - stakeholder process
 - name: Rule Against Retroactive Ratemaking
   aliases:
   - retroactive ratemaking
@@ -9212,6 +9765,18 @@ concepts:
   pillars:
   - coal-nuclear-fuel
   definition: A capped DOE exemption allowing Russian LEU imports under the 2024 ban, available only until Jan. 1, 2028.
+- name: Russian Oil Price Cap
+  aliases:
+  - price cap on Russian oil
+  - G7 price cap
+  - oil price cap
+  - price cap mechanism
+  pillars:
+  - oil-refined-products
+  definition: A G7 rule in force since December 2022 that allows Western shipping and insurance for Russian crude only below a set price.
+  no_autolink:
+  - oil price cap
+  - price cap mechanism
 - name: Safe-Harbored Pipeline
   aliases:
   - safe-harbored capacity
@@ -9479,6 +10044,18 @@ concepts:
   pillars:
   - data-analytics
   definition: A location at which a market settles energy, usually far fewer in number than the buses in its network model.
+- name: Shadow Fleet
+  aliases:
+  - dark fleet
+  - grey fleet
+  - gray fleet
+  - dark vessels
+  pillars:
+  - oil-refined-products
+  definition: Tankers with hidden ownership, insurance or position that carry sanctioned oil outside the mainstream shipping system.
+  no_autolink:
+  - gray fleet
+  - dark vessels
 - name: Shadow Price
   aliases:
   - constraint shadow price
@@ -9641,6 +10218,13 @@ concepts:
   pillars:
   - environmental-markets
   definition: An estimate of the monetized damage from one additional ton of emissions.
+- name: Social License to Operate
+  aliases:
+  - social license
+  - social license to build
+  pillars:
+  - regulation-institutions
+  definition: Ongoing community acceptance of a project or industry, separate from legal permits, whose loss invites delay or tighter rules.
 - name: Societal Benefits Charge
   aliases:
   - public benefits charge
@@ -9655,6 +10239,16 @@ concepts:
   pillars:
   - storage-flexibility
   definition: A battery that uses sodium in place of lithium, offered partly as a route around lithium supply chains.
+- name: Soft Costs
+  aliases:
+  - solar soft costs
+  - solar soft cost
+  - soft cost
+  pillars:
+  - project-finance-development
+  definition: The part of an installed energy system's price that is not hardware, mainly permitting, design, labor and customer acquisition.
+  no_autolink:
+  - soft cost
 - name: Soft Offer Cap
   aliases:
   - soft cap
@@ -9677,6 +10271,16 @@ concepts:
   pillars:
   - environmental-markets
   definition: A REC from solar generation that meets a state's solar requirement, usually capped by a solar alternative compliance payment.
+- name: Solid Oxide Fuel Cell
+  aliases:
+  - SOFC
+  - solid oxide fuel cells
+  - Bloom box
+  pillars:
+  - generation
+  definition: A high-temperature fuel cell that turns natural gas, biogas or hydrogen into electricity without combustion.
+  no_autolink:
+  - Bloom box
 - name: Solution-Based Distribution Factor Allocation
   aliases:
   - solution-based DFAX
@@ -9707,6 +10311,14 @@ concepts:
   pillars:
   - demand-load-growth
   definition: Moving compute workloads to other locations to use cheaper or less constrained power.
+- name: Special Contract
+  aliases:
+  - special contracts
+  - special rate contract
+  - negotiated rate contract
+  pillars:
+  - retail-affordability
+  definition: A service agreement negotiated between a utility and one large customer in place of a published tariff, usually with commission approval.
 - name: Special Purpose Vehicle
   aliases:
   - SPV
@@ -9862,6 +10474,14 @@ concepts:
   - capacity-adequacy
   - reliability-resilience
   definition: The cap on a resource's yearly charges, set in PJM at 1.5 times the auction price times days in the year times committed UCAP.
+- name: Storage as a Transmission Resource
+  aliases:
+  - storage as a transmission asset
+  - storage as transmission
+  - battery as transmission asset
+  pillars:
+  - storage-flexibility
+  definition: Storage placed on a constrained line or substation to raise what the existing network can deliver, in place of or ahead of new wires.
 - name: Storage Duration
   aliases:
   - battery duration
@@ -9913,6 +10533,17 @@ concepts:
   pillars:
   - oil-refined-products
   definition: A loan of reserve crude that the borrower repays later in barrels, with a premium.
+- name: Strategic Reliability Reserve
+  aliases:
+  - California Strategic Reliability Reserve
+  - strategic reserve
+  - SRR
+  pillars:
+  - regional-markets
+  definition: California's state-run reserve of generation and demand resources held outside the normal market for extreme events.
+  no_autolink:
+  - strategic reserve
+  - SRR
 - name: Strategic Uranium Reserve
   aliases:
   - domestic uranium reserve
@@ -10137,6 +10768,17 @@ concepts:
   pillars:
   - reliability-resilience
   definition: A Texas utility filing for hardening capex with accelerated recovery, as in CenterPoint's plan approved at about $2.7 billion.
+- name: System Utilization
+  aliases:
+  - grid utilization
+  - power system utilization
+  - system underutilization
+  - asset utilization
+  pillars:
+  - retail-affordability
+  definition: The share of a power system's capability used over time; raising it spreads fixed costs over more sales.
+  no_autolink:
+  - asset utilization
 - name: System-Wide Offer Cap
   aliases:
   - SWCAP
@@ -10273,6 +10915,17 @@ concepts:
   pillars:
   - utilities-finance
   definition: The federal requirement that a regulated utility spread the benefit of accelerated tax depreciation over the asset's book life to remain eligible for it.
+- name: Teapot Refinery
+  aliases:
+  - teapot refineries
+  - Chinese teapots
+  - Chinese independent refinery
+  - teapots
+  pillars:
+  - oil-refined-products
+  definition: A small independent Chinese refinery, often in Shandong, and a main buyer of discounted sanctioned crude.
+  no_autolink:
+  - teapots
 - name: Teaser Rate
   aliases:
   - introductory rate
@@ -10347,6 +11000,17 @@ concepts:
   pillars:
   - coal-nuclear-fuel
   definition: Coal burned for its heat, mainly to raise steam in power plant boilers.
+- name: Thermal Energy Storage
+  aliases:
+  - heat battery
+  - thermal battery
+  - thermal storage
+  - heat storage
+  pillars:
+  - storage-flexibility
+  definition: Storing energy as heat or cold in a material such as brick, rock, salt or water for later use as heat, steam or electricity.
+  no_autolink:
+  - heat storage
 - name: Thermal Limit
   aliases:
   - thermal rating
@@ -10496,6 +11160,14 @@ concepts:
   pillars:
   - project-finance-development
   definition: A short loan repaid from the proceeds of a future tax credit sale.
+- name: Transformer Lead Time
+  aliases:
+  - transformer shortage
+  - transformer backlog
+  - transformer wait time
+  pillars:
+  - transmission-interconnection
+  definition: The wait between ordering a power transformer and receiving it, a common limit on grid expansion because few firms make them.
 - name: Transmission and Distribution Utility
   aliases:
   - TDU
@@ -10812,6 +11484,14 @@ concepts:
   pillars:
   - coal-nuclear-fuel
   definition: An assessed price for near-term uranium delivery, published by UxC and TradeTech from private deals and offers.
+- name: US-Mexico Pipeline Gas Exports
+  aliases:
+  - Mexican pipeline exports
+  - pipeline gas exports to Mexico
+  - pipeline exports to Mexico
+  pillars:
+  - natural-gas
+  definition: Natural gas sent by pipeline from the United States, mainly Texas, to Mexico, which uses it for power generation and industry.
 - name: Usage Charge
   aliases:
   - commodity charge
@@ -10854,6 +11534,17 @@ concepts:
   definition: A parent company that owns one or more utilities, overseen since PUHCA's repeal mainly through books-and-records access and merger review.
   no_autolink:
   - holding company
+- name: Vacatur
+  aliases:
+  - vacated order
+  - vacated certificate
+  - certificate vacatur
+  - vacate
+  pillars:
+  - regulation-institutions
+  definition: A court order that sets aside an agency decision, which can strip a project of its permit even after construction.
+  no_autolink:
+  - vacate
 - name: Value at Risk
   aliases:
   - VaR
@@ -10868,6 +11559,18 @@ concepts:
   pillars:
   - generation
   definition: A variable resource's output-weighted average price divided by the time-weighted average price in the same market.
+- name: Value of Distributed Energy Resources
+  aliases:
+  - VDER
+  - value of DER
+  - value stack
+  - value of solar
+  pillars:
+  - retail-affordability
+  definition: New York's method of paying distributed resources through a stack of separately calculated value components.
+  no_autolink:
+  - value stack
+  - value of solar
 - name: Value of Lost Load
   aliases:
   - VOLL
@@ -10910,6 +11613,27 @@ concepts:
   definition: The daily cash a clearing house moves from the losing side to the winning side of a futures position.
   no_autolink:
   - VM
+- name: Vegetation Management
+  aliases:
+  - tree trimming
+  - veg management
+  pillars:
+  - reliability-resilience
+  definition: Inspecting, trimming and removing trees near power lines to prevent outages and fires, usually a utility operating expense.
+  no_autolink:
+  - veg management
+- name: Vehicle-to-Grid
+  aliases:
+  - V2G
+  - bidirectional charging
+  - V2H
+  - vehicle-to-home
+  pillars:
+  - storage-flexibility
+  definition: Use of a parked electric vehicle's battery to send power back to the grid, or in related forms to a home.
+  no_autolink:
+  - V2H
+  - vehicle-to-home
 - name: Velocity Suite
   aliases:
   - Energy Velocity
@@ -11037,6 +11761,16 @@ concepts:
   pillars:
   - wholesale-design
   definition: A plan a large ERCOT supplier files with the PUCT that gives a safe harbor for specified offers.
+- name: War Risk Premium
+  aliases:
+  - war risk insurance
+  - additional war risk premium
+  - war risk cover
+  pillars:
+  - oil-refined-products
+  definition: The extra price of insuring a ship and its cargo through a conflict zone, which can rise until voyages stop.
+  no_autolink:
+  - war risk cover
 - name: Waste Emissions Charge
   aliases:
   - methane fee
@@ -11069,6 +11803,13 @@ concepts:
   - regulation-institutions
   - utilities-finance
   definition: The return on total capital, weighted by the shares of debt and equity, which in ratemaking is grossed up for income tax on the equity portion.
+- name: Western Canadian Sedimentary Basin
+  aliases:
+  - WCSB
+  - Western Canada Sedimentary Basin
+  pillars:
+  - oil-refined-products
+  definition: The oil and gas basin under Alberta and neighboring provinces that supplies most Canadian production.
 - name: Wholesale Market Participation Agreement
   aliases:
   - WMPA
@@ -12230,6 +12971,15 @@ entities:
   pillars:
   - natural-gas
   note: 2.5 Bcf/d WhiteWater-led line to Agua Dulce; still under construction in EIA's August tracker and in-service date unconfirmed.
+- name: Blackfin Pipeline
+  kind: company
+  aliases:
+  - Blackfin
+  pillars:
+  - natural-gas
+  note: Gas line of WhiteWater and Venture Global from Colorado County to Jasper County, Texas, where it meets CP Express, as described in 2026 episodes.
+  no_autolink:
+  - Blackfin
 - name: BlackRock
   kind: company
   pillars:
@@ -20834,6 +21584,15 @@ entities:
   pillars:
   - federal-policy-tax
   note: The AD/CVD case on India, Indonesia and Laos, with USITC injury found in Oct. 2026.
+- name: Solitude Pipeline
+  kind: company
+  aliases:
+  - Solitude
+  pillars:
+  - natural-gas
+  note: WhiteWater-led twin 48-inch gas line planned from the Waha hub to the Katy area, as described in 2026 episodes.
+  no_autolink:
+  - Solitude
 - name: Solstice Advanced Materials
   kind: company
   pillars:
@@ -21476,6 +22235,15 @@ entities:
   pillars:
   - retail-affordability
   note: Georgia commissioner who resigned on Sept. 4, 2026 and began lobbying for DC Blox.
+- name: Trident Pipeline
+  kind: company
+  aliases:
+  - Trident
+  pillars:
+  - natural-gas
+  note: Kinder Morgan gas line from Katy toward Port Arthur, planned in two phases in 2027 and 2028, as described in 2026 episodes.
+  no_autolink:
+  - Trident
 - name: TRISO-X
   kind: company
   pillars:

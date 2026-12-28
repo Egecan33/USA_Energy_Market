@@ -292,6 +292,24 @@ concepts:
   - name: Surplus Plutonium Disposition
     aliases: [surplus plutonium]
     definition: "Disposing of or reusing weapons-program plutonium, which DOE offered in 2025 as a feedstock for advanced reactor fuel."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: AP1000
+    aliases: [Westinghouse AP1000, AP-1000]
+    definition: "Westinghouse's pressurized water reactor of about 1,100 MW with passive safety, used in the US at Vogtle Units 3 and 4."
+  - name: Molten Salt Reactor
+    aliases: [molten salt reactors, liquid-fueled molten salt reactor, MSR]
+    no_autolink: [MSR]
+    definition: "A reactor cooled by liquid salt at high temperature and low pressure, in some designs with the fuel dissolved in the salt."
+  - name: Passive Safety
+    aliases: [passive safety system, passively safe reactor, inherent safety]
+    no_autolink: [inherent safety]
+    definition: "Reactor design in which gravity, air circulation and other natural forces remove heat without operator action or outside power."
+  - name: Nuclear Construction Permit
+    aliases: [NRC construction permit]
+    definition: "Nuclear Regulatory Commission approval to build a reactor at a site, granted before a separate operating license."
+  - name: Nuclear Licensing Reform
+    aliases: [NRC reform, NRC modernization]
+    definition: "Changes to how the Nuclear Regulatory Commission reviews reactors, such as fixed deadlines and simpler rules for new designs."
 
 entities:
   # Basins, benchmarks and markets

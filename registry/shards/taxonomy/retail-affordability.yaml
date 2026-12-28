@@ -295,6 +295,27 @@ concepts:
   - name: Alternative Compliance Payment
     aliases: [alternative compliance payments, solar ACP, RPS ACP]
     definition: "A per-MWh payment that an RPS supplier may make instead of retiring a REC, a pool New Jersey and Massachusetts have tapped for bill relief."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Clean Transition Tariff
+    aliases: [clean transition tariffs, CTT]
+    no_autolink: [CTT]
+    definition: "A tariff that lets a large customer contract through its utility for new clean firm supply and carry that cost itself."
+  - name: Special Contract
+    aliases: [special contracts, special rate contract, negotiated rate contract]
+    definition: "A service agreement negotiated between a utility and one large customer in place of a published tariff, usually with commission approval."
+  - name: System Utilization
+    aliases: [grid utilization, power system utilization, system underutilization, asset utilization]
+    no_autolink: [asset utilization]
+    definition: "The share of a power system's capability used over time; raising it spreads fixed costs over more sales."
+  - name: Value of Distributed Energy Resources
+    aliases: [VDER, value of DER, value stack, value of solar]
+    no_autolink: [value stack, value of solar]
+    definition: "New York's method of paying distributed resources through a stack of separately calculated value components."
+  - name: Feed-In Tariff
+    aliases: [feed-in tariffs, feed-in rate, FIT]
+    no_autolink: [FIT]
+    definition: "A policy that pays small generators a fixed price for each unit of power they send to the grid, usually under a long contract."
+
 entities:
   # Markets
   - name: PJM Interconnection

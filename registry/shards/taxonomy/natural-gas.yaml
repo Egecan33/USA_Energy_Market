@@ -320,6 +320,32 @@ concepts:
   - name: Behind-the-Meter Gas Generation
     aliases: [onsite gas, onsite gas power, behind-the-meter gas]
     definition: "Gas-fired generation built at a large load such as a data center, usually to avoid waiting for grid service."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Energy Security
+    aliases: [security of energy supply, energy sovereignty]
+    no_autolink: [energy sovereignty]
+    definition: "The ability of a country to get the energy it needs at tolerable prices despite supply disruptions or hostile suppliers."
+  - name: Energy Addition
+    aliases: [energy addition thesis, energy expansion]
+    no_autolink: [energy expansion]
+    definition: "The pattern in which new energy sources add to total use instead of replacing older fuels in absolute terms."
+  - name: Methane Intensity
+    aliases: [methane emissions intensity, methane intensity score]
+    definition: "Methane emitted per unit of oil or gas produced or delivered, used to compare suppliers and to set thresholds."
+  - name: US-Mexico Pipeline Gas Exports
+    aliases: [Mexican pipeline exports, pipeline gas exports to Mexico, pipeline exports to Mexico]
+    definition: "Natural gas sent by pipeline from the United States, mainly Texas, to Mexico, which uses it for power generation and industry."
+  - name: Certified Low-Leak Natural Gas
+    aliases: [certified gas, responsibly sourced gas, differentiated gas, low-leak gas]
+    definition: "Gas sold with third-party certification of low methane emissions, so that buyers can tell it apart from ordinary gas."
+  - name: LNG Portfolio Player
+    aliases: [LNG aggregator, portfolio LNG seller, portfolio player]
+    no_autolink: [portfolio player]
+    definition: "A company that buys LNG from several sources and resells it on varied terms, taking the price and volume risk between the two sides."
+  - name: Critical Mineral
+    aliases: [critical minerals, rare earths, critical materials]
+    no_autolink: [critical materials]
+    definition: "A mineral, such as a rare earth or lithium, that is essential to energy or defense supply chains and exposed to concentrated supply."
 
 entities:
   # Hubs, benchmarks, basins and exchanges
@@ -925,3 +951,18 @@ entities:
     kind: event
     aliases: []
     note: "Merger expected to close in early 2027; terms unconfirmed."
+  - name: Blackfin Pipeline
+    kind: company
+    aliases: [Blackfin]
+    no_autolink: [Blackfin]
+    note: "Gas line of WhiteWater and Venture Global from Colorado County to Jasper County, Texas, where it meets CP Express, as described in 2026 episodes."
+  - name: Solitude Pipeline
+    kind: company
+    aliases: [Solitude]
+    no_autolink: [Solitude]
+    note: "WhiteWater-led twin 48-inch gas line planned from the Waha hub to the Katy area, as described in 2026 episodes."
+  - name: Trident Pipeline
+    kind: company
+    aliases: [Trident]
+    no_autolink: [Trident]
+    note: "Kinder Morgan gas line from Katy toward Port Arthur, planned in two phases in 2027 and 2028, as described in 2026 episodes."

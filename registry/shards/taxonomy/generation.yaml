@@ -317,6 +317,30 @@ concepts:
   - name: Zero-Emission Credit
     aliases: [ZEC]
     definition: "A state payment per MWh to nuclear plants for their carbon-free attribute."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Gas Turbine Lead Time
+    aliases: [gas turbine shortage, gas turbine backlog, turbine backlog]
+    definition: "The wait between ordering a large gas turbine and receiving it, set by the few makers' production slots and order backlog."
+  - name: Solid Oxide Fuel Cell
+    aliases: [SOFC, solid oxide fuel cells, Bloom box]
+    no_autolink: [Bloom box]
+    definition: "A high-temperature fuel cell that turns natural gas, biogas or hydrogen into electricity without combustion."
+  - name: Linear Generator
+    aliases: [linear generators, Mainspring linear generator]
+    definition: "A generator in which a moving part travels in a straight line through a coil to make electricity, with no crankshaft or turbine."
+  - name: Combined Heat and Power
+    aliases: [CHP, cogeneration, trigeneration]
+    definition: "On-site generation that also uses the waste heat for heating or cooling, which raises total fuel efficiency."
+  - name: Floating Offshore Wind
+    aliases: [floating wind, floating wind turbine]
+    definition: "Offshore wind turbines on moored floating platforms, used where the water is too deep for fixed foundations."
+  - name: Fusion Energy
+    aliases: [fusion power, nuclear fusion, commercial fusion]
+    definition: "Power production from merging light atomic nuclei, mainly by magnetic or inertial confinement, not yet in commercial use."
+  - name: Electrostate
+    aliases: [electro-state, electric state]
+    no_autolink: [electro-state, electric state]
+    definition: "A country whose energy position rests on making and using electric technologies, as opposed to a petrostate."
 
 entities:
   # Markets, hubs and basins

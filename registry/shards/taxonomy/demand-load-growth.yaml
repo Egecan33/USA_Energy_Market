@@ -312,6 +312,40 @@ concepts:
   - name: Electric Vehicle Charging Load
     aliases: [EV charging load, EV load]
     definition: "Electricity used to charge plug-in vehicles, which EIA estimates separately from its sector surveys."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Data Center Community Opposition
+    aliases: [data center backlash, local opposition to data centers, data center zoning opposition]
+    definition: "Local resistance to proposed data centers through protests, zoning fights and hearings, which can delay or cancel projects."
+  - name: Heat Pump
+    aliases: [heat pumps, air source heat pump, industrial heat pump]
+    definition: "Equipment that moves heat instead of making it, so it heats and cools with less electricity than resistance heating."
+  - name: Electric Resistance Heating
+    aliases: [resistance heating, electric strip heat, resistance heat, strip heat]
+    no_autolink: [resistance heat, strip heat]
+    definition: "Heating that turns electricity directly into heat, which draws far more power than a heat pump and raises winter peaks."
+  - name: Bridge Power
+    aliases: [bridging power, bridge-to-grid power, bridge generation]
+    no_autolink: [bridge generation]
+    definition: "Temporary supply, usually on-site generation, that serves a large load until its permanent grid connection is ready."
+  - name: Energy Efficiency
+    aliases: [end-use efficiency, energy efficiency programs, efficiency programs, efficiency measures]
+    no_autolink: [efficiency programs, efficiency measures]
+    definition: "Getting the same service from less energy through better equipment, buildings or operation."
+  - name: Jevons Paradox
+    aliases: [Jevons principle, rebound effect]
+    no_autolink: [rebound effect]
+    definition: "The tendency for efficiency gains to raise total use of a resource because each unit of output becomes cheaper."
+  - name: Closed-Loop Data Center Cooling
+    aliases: [closed-loop cooling, closed loop cooling]
+    no_autolink: [closed loop cooling]
+    definition: "Data center cooling that recirculates fluid in a sealed loop, which cuts water use and can raise electricity use."
+  - name: Edge Data Center
+    aliases: [edge data centers, edge computing, edge compute, edge inference]
+    no_autolink: [edge computing, edge compute, edge inference]
+    definition: "A small data center placed near users or spare grid capacity instead of on one large campus."
+  - name: High-Voltage DC Data Center Architecture
+    aliases: ["800-volt DC", "800 VDC", "800 V DC data center"]
+    definition: "A data center power design that carries direct current, for example at 800 volts, to the racks to cut conversion steps and copper."
 
 entities:
   # Markets

@@ -317,6 +317,19 @@ concepts:
   - name: Low-Impact BES Cyber System
     aliases: [low-impact cyber asset]
     definition: "A NERC category for cyber systems at smaller sites, whose aggregate risk from coordinated attacks is the basis for Order 918."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Generator Weatherization
+    aliases: [power plant weatherization, winterization]
+    no_autolink: [winterization]
+    definition: "Insulation, heating and tested procedures that keep power plants and their fuel supply running in severe weather."
+  - name: Vegetation Management
+    aliases: [tree trimming, veg management]
+    no_autolink: [veg management]
+    definition: "Inspecting, trimming and removing trees near power lines to prevent outages and fires, usually a utility operating expense."
+  - name: Essential Reliability Services
+    aliases: [essential reliability service, reliability services, reliability attributes]
+    no_autolink: [reliability services, reliability attributes]
+    definition: "Grid services beyond energy and capacity, such as frequency and voltage support, inertia, ramping and black start."
 
 entities:
   # Markets

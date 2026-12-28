@@ -316,6 +316,17 @@ concepts:
   - name: Construction Contingency
     aliases: [construction contingency budget]
     definition: "Budget set aside for cost overruns, which lenders treat as the first cushion for tariff and change-order risk."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Community Solar
+    aliases: [shared solar, community solar garden, solar garden]
+    definition: "A shared solar project on the distribution network whose output is credited to the bills of its subscribers."
+  - name: Soft Costs
+    aliases: [solar soft costs, solar soft cost, soft cost]
+    no_autolink: [soft cost]
+    definition: "The part of an installed energy system's price that is not hardware, mainly permitting, design, labor and customer acquisition."
+  - name: Green Premium
+    aliases: [green premiums, low-carbon premium]
+    definition: "The extra cost of a low-carbon product or technology over the conventional one it would replace."
 
 entities:
   # Markets and benchmarks

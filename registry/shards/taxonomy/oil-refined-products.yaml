@@ -286,6 +286,58 @@ concepts:
   - name: Oil Supply Shock
     aliases: [oil shock, supply shock]
     definition: "An unexpected change in oil availability, which has different price and economic effects from a demand shock."
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Peak Oil Demand
+    aliases: [oil demand peak, peak demand for oil, global oil demand peak]
+    definition: "The point after which oil consumption stops growing for good, whose timing forecasters dispute."
+  - name: Geopolitical Risk Premium
+    aliases: [geopolitical premium, war premium, war risk premium in oil]
+    no_autolink: [war risk premium in oil]
+    definition: "The part of an oil or gas price that reflects fear of a future supply loss from conflict, not a loss that has happened."
+  - name: War Risk Premium
+    aliases: [war risk insurance, additional war risk premium, war risk cover]
+    no_autolink: [war risk cover]
+    definition: "The extra price of insuring a ship and its cargo through a conflict zone, which can rise until voyages stop."
+  - name: Geopolitical Super Vol
+    aliases: [geopolitical super volatility, super vol, supervol]
+    no_autolink: [super vol, supervol]
+    definition: "Arjun Murti's term for a period in which geopolitical events swing nearby oil prices widely while long-dated prices stay in a band."
+  - name: Western Canadian Sedimentary Basin
+    aliases: [WCSB, Western Canada Sedimentary Basin]
+    definition: "The oil and gas basin under Alberta and neighboring provinces that supplies most Canadian production."
+  - name: Oil Sands
+    aliases: [oilsands, Alberta oil sands, tar sands]
+    definition: "Alberta deposits of bitumen, recovered by mining or steam injection, then upgraded or diluted so that it can move by pipeline."
+  - name: Diluent
+    aliases: [diluents, dilbit blending]
+    definition: "A light hydrocarbon, usually condensate, blended with bitumen or heavy crude so that it can flow through a pipeline."
+  - name: Drilling Inventory
+    aliases: [well inventory, net drilling locations, drilling locations, inventory depth]
+    no_autolink: [drilling locations, inventory depth]
+    definition: "The undrilled well locations a producer or basin still holds, usually ranked by break-even price."
+  - name: Produced Water
+    aliases: [oilfield wastewater, oilfield produced water, produced water reuse]
+    definition: "Salty water that comes to the surface with oil and gas, mostly reinjected and increasingly considered for treatment and reuse."
+  - name: Oil Sanctions
+    aliases: [sanctioned crude, oil export sanctions, crude sanctions, energy sanctions]
+    no_autolink: [energy sanctions]
+    definition: "Government limits on buying, shipping or financing a country's oil, whose effect depends on exemptions and enforcement."
+  - name: Russian Oil Price Cap
+    aliases: [price cap on Russian oil, G7 price cap, oil price cap, price cap mechanism]
+    no_autolink: [oil price cap, price cap mechanism]
+    definition: "A G7 rule in force since December 2022 that allows Western shipping and insurance for Russian crude only below a set price."
+  - name: Shadow Fleet
+    aliases: [dark fleet, grey fleet, gray fleet, dark vessels]
+    no_autolink: [gray fleet, dark vessels]
+    definition: "Tankers with hidden ownership, insurance or position that carry sanctioned oil outside the mainstream shipping system."
+  - name: Teapot Refinery
+    aliases: [teapot refineries, Chinese teapots, Chinese independent refinery, teapots]
+    no_autolink: [teapots]
+    definition: "A small independent Chinese refinery, often in Shandong, and a main buyer of discounted sanctioned crude."
+  - name: Pipeline Flow Reversal
+    aliases: [pipeline reversal, reversed pipeline, line reversal]
+    no_autolink: [line reversal]
+    definition: "Changing the direction of flow on an existing pipeline so that it serves a new basin or market without a new route."
 
 entities:
   - name: West Texas Intermediate

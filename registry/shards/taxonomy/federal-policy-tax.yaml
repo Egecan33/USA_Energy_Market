@@ -286,6 +286,18 @@ concepts:
 # because this pillar's sources use it for both. The natural-gas shard already maps EDF to the fund.
 # ITC is left out of the US International Trade Commission for the same reason: it means Investment Tax Credit.
 # ESA is left out of the Endangered Species Act: the demand-load shard uses it for Electric Service Agreement.
+  # Proposed by five or more mined sources, added 2026-12-28
+  - name: Permitting Reform
+    aliases: [permitting overhaul, permit reform, federal permitting reform]
+    definition: "Changes to siting, review and court rules meant to shorten the time needed to approve energy infrastructure, clean or fossil."
+  - name: Budget Reconciliation
+    aliases: [reconciliation bill, reconciliation process, Byrd rule]
+    no_autolink: [Byrd rule]
+    definition: "A congressional procedure that lets a tax and spending bill pass the Senate by simple majority, provided each provision has a budget effect."
+  - name: Carbon Border Adjustment
+    aliases: [CBAM, carbon border adjustment mechanism, carbon border fee]
+    definition: "A charge on imports based on the emissions from making them, set to match what domestic producers pay for carbon."
+
 entities:
   # Agencies
   - name: US Department of the Treasury
