@@ -25,8 +25,10 @@ a time zone.
 
 ## What is covered
 
-Only PJM so far, all from [Manual 28](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)
-and its earlier revisions.
+This page covers PJM, all from
+[Manual 28](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) and its earlier revisions.
+Other markets have their own pages: [ERCOT](settlement-rules-ercot.md),
+[NYISO](settlement-rules-nyiso.md) and [CAISO](settlement-rules-caiso.md).
 
 | Rule id | Periods | Status | Published examples reproduced |
 |---|---|---|---|
@@ -72,8 +74,9 @@ reactive revenue. The table holds the full formula for each period. Two details 
 | Date | Market | Change | In the tables? |
 |---|---|---|---|
 | 2026-12-01 | PJM | Regulation splits into RegUp and RegDn, and flexible-resource lost opportunity cost changes ([Manual 28 Rev 105](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), PDF p. 9) | Yes, as a new version of the balancing credit. Its eligibility text changed; its formula did not. Two-settlement energy is unaffected |
-| 2025-12-05 | ERCOT | RTC+B in production ([ERCOT API release notes](https://developer.ercot.com/applications/pubapi/relnotes/)) | No ERCOT rule is encoded yet |
+| 2025-12-05 | ERCOT | RTC+B in production ([ERCOT API release notes](https://developer.ercot.com/applications/pubapi/relnotes/)) | Yes. The [ERCOT rules](settlement-rules-ercot.md) start on this day and refuse earlier ones |
 | 2025-12-12 | MISO | Real-time feeds in JSON only ([MISO](https://www.misoenergy.org/markets-and-operations/rtdataapis/)) | No. It changes a data format, not a settlement rule |
+| 2026-05-01 | CAISO | New versions of the energy charge code guides ([CC 6011, 6460, 6470](settlement-rules-caiso.md)) | Yes, as new versions. The energy formulas did not change |
 | 2026-04-01 | SPP | RTO expansion into the West ([SPP](https://www.spp.org/western-services/weis/)) | No SPP rule is encoded yet. The page confirms the date, not the `SWPW` code |
 
 ## What is not verified

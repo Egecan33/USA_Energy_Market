@@ -2,7 +2,8 @@
 
 The tables are YAML files next to this module, one per market. `rule` returns the version in
 force on a date and refuses a date it has no version for, so a calculation never falls back on
-today's rule by accident. The functions that use these rules live in `usgrid.settlement`.
+today's rule by accident. The functions that use these rules live in `usgrid.settlement` for
+PJM and in `usgrid.settlement_<market>` for the others.
 docs/settlement-rules.md says what is covered, what is not verified and how to add a rule.
 """
 
@@ -18,7 +19,7 @@ from typing import Any
 
 import yaml
 
-MARKETS = ("pjm",)
+MARKETS = ("pjm", "ercot", "nyiso", "caiso")
 STATUSES = ("verified", "unverified")
 FROM_BASES = ("rule-change", "earliest-source")
 
@@ -33,10 +34,13 @@ class NoRuleInForce(LookupError):
 
 @dataclass(frozen=True)
 class Source:
-    """The text a rule version was read from. `opened` is the day we read the URL."""
+    """The text a rule version was read from. `opened` is the day we read the URL.
+
+    `revision` is a number at PJM and the operator's own label elsewhere, such as "6.0.2".
+    """
 
     document: str
-    revision: int
+    revision: int | str
     revision_date: date
     section: str
     pages: str

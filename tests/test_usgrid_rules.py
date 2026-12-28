@@ -23,8 +23,12 @@ DA_OR = "pjm.uplift.day-ahead-operating-reserve-credit"
 # ------------------------------------------------------------------ the table
 
 
+def pjm_rules():
+    return {k: v for k, v in rules.load_rules().items() if k.startswith("pjm.")}
+
+
 def test_table_loads_with_a_citation_for_every_version():
-    table = rules.load_rules()
+    table = pjm_rules()
     assert set(table) == {ENERGY, BOR, DA_OR}
     for versions in table.values():
         for v in versions:
@@ -36,7 +40,7 @@ def test_table_loads_with_a_citation_for_every_version():
 
 
 def test_statuses_say_what_is_verified():
-    status = {k: {v.status for v in vs} for k, vs in rules.load_rules().items()}
+    status = {k: {v.status for v in vs} for k, vs in pjm_rules().items()}
     assert status == {ENERGY: {"verified"}, BOR: {"verified"}, DA_OR: {"unverified"}}
 
 

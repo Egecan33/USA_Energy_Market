@@ -1,0 +1,83 @@
+# NYISO settlement rules, dated and cited. Read through `usgrid.rules.rule(id, on=date)`.
+#
+# pjm.yaml explains every field. What differs here:
+#   revision   the manual's version label
+#   pages      PDF page numbers. The printed page number is 23 lower
+#   sign       positive is paid to the customer. Injections are positive MW and withdrawals are
+#              negative MW, as in NYISO's own course slides
+#
+# The versions start on 2026-07-01, the effective date of the only manual version we opened.
+
+market: nyiso
+
+rules:
+
+  - id: nyiso.energy.two-settlement
+    name: Two-settlement energy, day-ahead schedule plus real-time deviation at one location
+    versions:
+
+      - effective_from: 2026-07-01
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: NYISO Manual 14, Accounting and Billing Manual
+          revision: "8.0"
+          revision_date: 2026-07-01
+          section: "4.1.3, 6.1.1, 6.1.2, Appendix B.1, B.2, B.9, J.1, J.5"
+          pages: "54-56, 95-96, 152-154, 159, 214, 216"
+          url: https://www.nyiso.com/documents/20142/2923231/acctbillmnl.pdf
+          opened: 2026-12-28
+        formula: >-
+          S = q_da * p_da * 1 hour + sum over the hour's RTD intervals i of
+          (q_rt[i] - q_da) * p_rt[i] * s[i] / 3600,
+          with p = LBMP energy component + losses component - congestion component.
+        units: "q_da, q_rt[i] in MW; p in $/MWh; s[i], the length of the interval, in seconds; S in $"
+        sign: >-
+          Positive S is paid to the customer. An injection (generator, virtual supply) has positive
+          MW and a withdrawal (load, virtual load) negative MW. The manual writes withdrawals as
+          positive MW in Appendix J, where a positive result is a charge.
+        params:
+          seconds_per_hour: 3600
+          nominal_interval_seconds: 300
+        status: verified
+        examples:
+          - document: "NYISO, Energy Marketplace (New York Market Orientation Course)"
+            date: 2026-10-20
+            pages: "7-14"
+            url: https://www.nyiso.com/documents/20142/3037451/2-Energy-Marketplace.pdf/5f7d9870-a07f-bb21-19b1-ffb34ded64c7
+            reproduces: "a power supplier and a load-serving entity in three scenarios each: day-ahead, real-time and total dollars"
+        notes:
+          - "The rule is older than this start date. Earlier manual versions were not opened."
+          - "The examples settle a whole hour at one price, so they check quantities, prices and sign. No published example with prices that move inside the hour was found."
+          - "NYISO's congestion component has the opposite sign to PJM's, so it is subtracted. Pass the full LBMP, which already includes it."
+          - "Energy sold or bought through bilateral transactions settles through extra terms in Appendices B and J. The code does not take them."
+          - "For a generator, q_rt is the settlement basis in `nyiso.energy.generator-settlement-basis`, not simply the meter."
+          - "Appendix J.5 says the interval length is in hours, then divides it by 3,600 seconds. Appendix B says seconds, which is what the formula needs."
+
+  - id: nyiso.energy.generator-settlement-basis
+    name: Real-time MW a generator is settled on, ordinary dispatch interval
+    versions:
+
+      - effective_from: 2026-07-01
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: NYISO Manual 14, Accounting and Billing Manual
+          revision: "8.0"
+          revision_date: 2026-07-01
+          section: "4.1.3.3, Appendix B.2"
+          pages: "55-56, 153-154"
+          url: https://www.nyiso.com/documents/20142/2923231/acctbillmnl.pdf
+          opened: 2026-12-28
+        formula: "EIWB = min(actual, ramped base point + 0.03 * upper operating limit), and the limit is 0 when the base point is 0"
+        units: "MW, average over the RTD interval"
+        sign: "Positive is an injection."
+        params:
+          overgeneration_share: 0.03
+        status: unverified
+        status_note: "No published worked example was found. The formula is read from the manual's text."
+        examples: []
+        notes:
+          - "Only the default case. Appendix B.2 pays all actual output in pick-up intervals and the three after them, for most out-of-merit types, for wind and solar without an output limit, and when the real-time price is negative and the unit has no regulation schedule."
+          - "A unit scheduled for regulation is held to its average AGC base point instead, with no 3% allowance."
+          - "Section 4.1.3.3 lets NYISO change the 3%. It calls the limit the Normal Upper Operating Limit; Appendix B.2 says Upper Operating Limit."
